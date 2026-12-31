@@ -1,6 +1,6 @@
 # 蝙蝠侠阿卡姆中文 Wiki _(arkham-chs)_
 
-[![网站页面：阿卡姆之城](docs/site.jpg)](https://nexus469.github.io/arkham-chs/)
+[![网站首页](docs/site.jpg)](https://nexus469.github.io/arkham-chs/)
 
 《蝙蝠侠：阿卡姆》系列七部作品的中英对照文本，以及简体中文补丁的构建代码。
 

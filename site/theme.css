@@ -25,6 +25,7 @@ html{scroll-padding-top:calc(4rem + var(--cv))}
 .top nav a:nth-child(1){--i:url(images/ui/bat.png)}
 .top nav a:nth-child(2){--i:url(images/ui/person.png)}
 .top nav a:nth-child(3){--i:url(images/ui/glossary.png)}
+.top .gh{display:inline-flex;align-items:center;gap:.4rem;align-self:center;color:var(--mute);font-weight:600;font-size:.92rem;white-space:nowrap}.top .gh:hover{color:#fff;text-decoration:none}.top .gh svg{width:1.3em;height:1.3em}@media(max-width:52rem){.top form{flex:1 0 calc(100% - 4rem);width:auto}.top .gh{font-size:0;gap:0}.top .gh svg{width:1.6rem;height:1.6rem}}
 .top nav a:hover{color:var(--ink);border-color:var(--glow);text-decoration:none}
 .top nav a.on{color:#fff;border:1px solid var(--glow);outline-color:var(--glow);background:linear-gradient(#0b2a33,#2b6d7a);box-shadow:0 0 14px rgba(110,220,235,.45)}
 .top input,.find,.filt select,select{border-radius:0;border-color:#35545d;background:#06141a}.top input:focus,.find:focus{outline:1px solid var(--glow);outline-offset:2px;box-shadow:0 0 12px rgba(110,220,235,.35)}
