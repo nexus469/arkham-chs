@@ -1,0 +1,444 @@
+# 资料 › 武器装备：同一件东西在各作里的说明，逐件对的。分法：谁的 → （载具、同伴、敌人再分一层）→ 哪一件 → 变种。build.py 的 gears() 读它。
+# ## 页名 | 大类 | 一句说明
+# = 小组名（蝙蝠侠那类不分小组，只有一层）
+# [锚点] 中文 | 英文 | 一句“是什么”（本站写的）；前面带 + 的是上一件的变种。下面每行：“作品: 编号 编号…”主说明，“作品> 编号…”升级，“作品-”游戏里有这件但没有说明文字
+# 编号写最后一段就行；同一作里重名的多写一段。阿卡姆骑士的文件里留着《阿卡姆之城》没用上的旧说明（不带下划线的 …Desc、音波蝙蝠镖、JammerMine…），不要收
+## batman | 蝙蝠侠装备 | 蝙蝠侠随身携带的装备和战衣。罗宾、蝙蝠女等人共用的装备亦收录于此。
+[batarang] 蝙蝠镖 | Batarang | 蝙蝠侠的标志性武器，全系列均有登场。可击晕敌人，也可触发远处的开关。
+asylum> BatarangStunTimeDesc ComboBatarangDesc
+city: Upgrade/BatarangDesc
+origins: Batman_BatarangLongDesc
+origins> Batman_BatarangDamageDesc Batman_BatarangStunTimeDesc
+blackgate: INV_BATARANG_DESCRIPTION
+knight: RBatarangBmDescription
+knight> BatarangCombatDamage_Desc BatarangStunDuration_Desc SpecialComboBatarang_Desc GadgetsWhileGlidingBatarang_Desc
+vr-
+shadow: ui_waynetechskill_gadgets_batarang_desc
+shadow> ui_waynetechskill_combat_specialcombobatarang_desc
++[multi-batarang] 多重蝙蝠镖 | Twin / Triple Batarang | 同时锁定两个或三个目标并一齐投出，需升级解锁。
+asylum: BatarangTarget2Desc BatarangTarget3Desc
+origins: Batman_MultiTargetBatarangDoubleDesc Batman_MultiTargetBatarangTrippleDesc
+knight: BatarangTwinBatarang_Desc BatarangTrippleBatarang_Desc
+shadow: ui_waynetechskill_gadgets_twinbatarang_desc ui_waynetechskill_gadgets_triplebatarang_desc
++[remote-batarang] 遥控蝙蝠镖 | Remote Control Batarang | 投出后仍可操控飞行方向，用于触发掩体后方的开关或攻击敌人。
+asylum: BatarangSteerDesc
+city: Upgrade/RCBatarangDesc
+city> RCBatarangBoostDesc
+origins: Batman_RemoteControlBatarangDesc
+origins> Batman_RemoteControlBatarangBoostDesc
+knight: Rbatarang_ControllableDescription
+shadow-
++[reverse-batarang] 回旋蝙蝠镖 | Reverse Batarang | 绕行后从背后命中敌人，使其误判蝙蝠侠的方位。
+city: Upgrade/ReverseBatarangDesc
+origins: Batman_BatarangReverseDesc
+knight: Upgrade/ReverseBatarang_Desc
+knight> BatarangReverseMK2_Desc
++[sonic-batarang] 音波蝙蝠镖 | Sonic Batarang | 落地后发出声响，吸引敌人前往查看。
+asylum: Upgrade/SonicBatarangDesc
+city: Upgrade/SonicBatarangDesc
+origins: Batman_SonicBatarangDesc
+shadow: ui_waynetechskill_gadgets_sonicbatarang_desc
++[sonic-shock-batarang] 音波电击蝙蝠镖 | Sonic Shock Batarang | 音波蝙蝠镖的升级型，可在敌人靠近后引爆，将其击晕。
+asylum: SonicBatarangExpDesc
+city: SonicBatarangShockDesc
+origins: Batman_SonicBatarangShockDesc
+shadow: ui_waynetechskill_gadgets_sonicshockbatarang_desc
++[shock-batarang] 电击蝙蝠镖 | Shock Batarang | 仅见于《阿卡姆起源 黑门监狱》。命中时放电，可为装置供电或使其短路。
+blackgate: INV_SHOCKBATARANG_DESCRIPTION POPUP_SHOCK_DESCRIPTION
++[thermal-batarang] 热能蝙蝠镖 | Thermal Batarang | 仅见于《阿卡姆起源》DLC“冰冷的心”。投出前先行充热，用于击碎冰层。
+origins: Tuto_HeatBatarang_2 Hint_FrozenVantagePoint Tuto_Stalagtite
+origins> Tuto_MultiBatarang Tuto_RemoteBatarang_1
+[explosive-gel] 爆炸凝胶 | Explosive Gel | 喷涂后引爆的炸药，用于破坏脆弱的墙体，也可作为陷阱使用。
+asylum: GadgetExplanation/ExplosiveGel ExplosiveGel_Desc_1
+asylum> ExplodeSoloDesc ProximityMineDesc
+city: QuickGelDesc
+origins: Batman_ExplosiveGelDesc
+origins> Batman_ExplosiveGelProximityDetonatorDesc Batman_ExplosiveGelMultipleFrequencyDetonatorDesc
+knight: RGooSprayBmDescription
+knight> ExplosiveGelRadius_Desc ExplosiveGelStunDuration_Desc ExplosiveGelInstantTD_Desc SpecialComboExplosiveGel_Desc GadgetsWhileGlidingGel_Desc
+shadow: ui_waynetechskill_gadgets_explosivegel_desc
+shadow> ui_waynetechskill_gadgets_quickfiregel_desc ui_waynetechskill_gadgets_explosivegelpower_desc
++[gel-launcher] 凝胶发射器 | Gel Launcher | 仅见于《阿卡姆起源 黑门监狱》。可将装罐的爆炸凝胶射向远处。
+blackgate: INV_GELLAUNCHER_DESCRIPTION
+blackgate> INV_PROXIMITYGEL_DESCRIPTION INV_GLUEGEL_DESCRIPTION
+[smoke-pellet] 烟雾弹 | Smoke Pellet / Smoke Bomb | 释放烟雾，用于在遭到射击时脱身，或趁乱击倒敌人。
+city: SmokePelletsDesc
+origins: Batman_SmokePelletsDesc
+origins> Batman_SmokePelletsRadiusDesc Batman_SmokePelletsDurationDesc
+knight: RSmokeBombBmDescription
+knight> SmokePelletAOE_Desc SmokePelletDuration_Desc MoveSmokeTakedown_Desc
+shadow: ui_waynetechskill_gadgets_smokebomb_desc
+shadow> ui_waynetechskill_gadgets_smokeduration_desc
+[freeze-blast] 冰冻弹 | Freeze Blast | 引发冰冻爆炸，将敌人冻结，也可封堵蒸汽或在水面制造冰台。
+city: QuickBlastDesc
+city> FreezeBlastProximityDesc
+knight: RFreezeSprayBmDescription
+knight> FreezeBlastProximity_Desc FreezeGrenadeDuration_Desc SpecialComboFreezeBlast_Desc GadgetsWhileGlidingFreezeBlast_Desc
++[freeze-cluster] 冰冻集束弹 | Freeze Cluster | 冰冻弹的升级型，可同时冻结多名敌人。
+city: Upgrade/FreezeBlastExplosionDesc
+knight: FreezeCluster_Desc
+knight> FreezeClusterMine_Desc
+[glue-grenade] 粘胶弹 | Glue Grenade | 《阿卡姆起源》中与冰冻弹作用相近的装备，可困住敌人、封堵蒸汽或制造浮筏。
+origins: Batman_GlueGrenadeDesc
+origins> Batman_GlueGrenadeProximityMineDesc Batman_GlueGrenadeClusterDesc Batman_GlueGrenadeClusterProximityMineDesc Batman_GlueGrenadeDurationDesc
+[concussion-detonator] 震荡雷管 | Concussion Detonator | 仅见于《阿卡姆起源》。引爆后使范围内的敌人陷入眩晕。
+origins: Batman_ConcussionDetonatorDesc
+origins> Batman_ConcussionDetonatorDurationDesc Batman_ConcussionDetonatorRadiusDesc
+[rec] 遥控电荷枪 | Remote Electrical Charge (REC) | 发射电荷，可为电机和电动门供电，也可电击敌人。
+city: QuickRECDesc
+knight: RMagneticBlastBmDescription
+knight> SpecialComboREC_Desc GadgetsWhileGlidingREC_Desc
+[shock-gloves] 电击手套 | Shock Gloves | 通过格斗蓄积电能，充满后可突破敌人的护甲与格挡。
+origins: Batman_ShockGlovesDesc
+origins> Batman_ShockGlovesCounterStunStickDesc Batman_ShockGlovesCounterShieldDesc Batman_ShockGlovesRegenerationTimeDesc Batman_ShockGlovesAdditionalPunchesDesc
+shadow: ui_waynetechskill_combat_shockgloves_desc
+shadow> ui_waynetechskill_combat_shockglovecounter_desc ui_waynetechskill_combat_shockglovecapacity_desc
+[thermal-gloves] 加热手套 | Thermal Gloves | 仅见于《阿卡姆起源》DLC“冰冷的心”。内置于XE战衣，可融化冰层，其打击无法格挡。
+origins: Tuto_FrozenNPCs LoadCashDLCCh5/1 LoadCashDLCCh5/11
+[grapnel-gun] 抓钩枪 | Grapnel Gun | 射向屋檐、石像鬼等高处，将使用者牵引至该处，是最基本的移动装备。
+city: Upgrade/GrappleDesc
+origins: Batman_GrappleGunDesc
+blackgate: INV_GRAPNEL_DESCRIPTION
+knight: MoveGrapple_Desc
+asylum-
+vr-
+shadow: ui_waynetechskill_gadgets_grapnelgun_desc
++[grapnel-boost] 抓钩加速 | Grapnel Boost | 抓钩枪的升级，加快收绳速度，将使用者弹射至目标上空并接续滑翔。
+city: Upgrade/GrappleBoostDesc
+city> GrappleTDDesc
+origins: Batman_GrapnelBoostDesc
+origins> Batman_GrapnelBoostTakeDownDesc
+knight: MoveGrappleBoost_Desc
+knight> MoveGrappleBoostMK2_Desc GrappleBoostMK3_Desc GrappleBoostMK4_Desc GrappleBoostTd_Desc
+[batclaw] 蝙蝠爪 | Batclaw | 射出钩爪，抓取远处的物体或将敌人拉至近前。
+asylum: GadgetExplanation/BatClaw
+city: Upgrade/BatclawDesc
+city> Upgrade/BatclawDisarmDesc
+origins: Batman_BatclawDesc
+origins> Batman_BatclawDisarmDesc
+blackgate: INV_BATCLAW_DESCRIPTION
+knight: RHarpoonGunBmDescription
+knight> BatclawDisarmGun_Desc BatclawDisarmShield_Desc BatclawSuperStun_Desc SpecialComboBatclaw_Desc
+shadow: ui_waynetechskill_gadgets_batclaw_desc
+shadow> ui_waynetechskill_gadgets_batclawdisarm_desc ui_waynetechskill_gadgets_batclawslam_desc
++[ultra-batclaw] 强力蝙蝠爪 | Ultra Batclaw | 《阿卡姆疯人院》中蝙蝠爪的升级型，可同时射出三只钩爪，拉倒脆弱的墙体。
+asylum: UltraBatClaw_Desc_1 UltraBatClaw_Stats_1
+[line-launcher] 绳索发射器 | Line Launcher | 在两处墙面之间架设绳索并沿绳滑行，升级后可在绳索上行走。
+asylum: LineLauncher_Desc_1 LineLauncher_Stats_1
+city: Upgrade/LineLauncherDesc
+city> LineLauncherTightropeDesc
+blackgate: INV_LINELAUNCHER_DESCRIPTION
+blackgate> INV_TIGHTROPE_DESCRIPTION
+knight: RLineLauncherBmDescription
+knight> MoveLineLaunchPerch_Desc MoveLineLauncherTakedown_Desc
+[remote-claw] 遥控爪 | Remote Claw | 仅见于《阿卡姆起源》，取自丧钟。可在两个目标之间拉起绳索，使敌人相撞或将其悬吊。
+origins: Batman_RemoteClawDesc
+origins> Batman_RemoteClawRopeAndZiplineTakedownDesc Batman_RemoteClawRemoteTakedownDesc Batman_RemoteClawAdditionalWireDesc
+[cryptographic-sequencer] 密码序列器 | Cryptographic Sequencer | 用于破解门禁和安保控制台，部分作品中还可接收加密的无线电广播。
+asylum-
+asylum> ResonatorEasyDesc ResonatorRangeDesc
+city: CryptographicSeqDesc
+city> ResonatorEasyDesc ResonatorRangeDesc
+origins: Batman_CryptographicSequencerDesc
+origins> Batman_CryptographicSequencerPowerAmplifierDesc Batman_CryptographicSequencerRangeAmplifierDesc
+blackgate: INV_CRYPTO_DESCRIPTION
+[remote-hacking-device] 远程黑客装置 | Remote Hacking Device | 《阿卡姆骑士》中取代密码序列器的装备，可远程开门、操控设备，升级后可干扰无人机的侦测。
+knight: RRHDBmDescription RRHDBmDescription_Upgraded
+knight> RHDDroneHackMK2_Desc RHDSimplify_Desc
+[decoder] 解码器 | Decoder | 《阿卡姆之影》中用于破解安保控制台的装置。
+shadow: ui_waynetechskill_gadgets_decoder_desc
+[disruptor] 干扰器 | Disruptor | 远程破坏敌人的枪械、地雷和电子设备，使用者开火时才会察觉。
+city: JammerWeaponJamDesc
+city> JammerMineDeactivateDesc Gadgets/Freeze_Gun_Jammer1
+origins: Batman_WeaponDisruptorDesc
+origins> Batman_WeaponDisruptorDetonateMineDesc Batman_WeaponDisruptorWeaponBoxDesc Batman_WeaponDisruptorTannoyBoxDesc Batman_WeaponDisruptorExtraAmmoDesc
+knight: RDisruptorSniperBmDescription
+knight> DisruptorSabMine_Desc DisruptorSabStunSticks_Desc DisruptorSabMedic_Desc DisruptorSabSGDispenser_Desc DisruptorSabDrone_Desc DisruptorMiniDroneCont_Desc DisruptorSabDectModeJam_Desc DisruptorSabDectModeDect_Desc DisruptorSabInvis_Desc DisruptorSabAmmo_Desc
+shadow: ui_waynetechskill_gadgets_disruptor_desc
+shadow> ui_waynetechskill_gadgets_disruptorjammer_desc ui_waynetechskill_gadgets_disruptorammo_desc
+[voice-synthesizer] 语音合成器 | Voice Synthesizer | 仅见于《阿卡姆骑士》。模仿他人声音以通过语音识别，或向敌人下达虚假命令。
+knight: RVoiceSynthesiserBmDescription
+[batsuit] 蝙蝠战衣 | Batsuit | 兼具防护与装备功能，头罩可用于扫描，披风可用于滑翔。
+asylum: Upgrade/Health1Desc
+asylum> Upgrade/Health2Desc Upgrade/Health3Desc Upgrade/Health4Desc
+blackgate: INV_ORIGINS_DESCRIPTION
+blackgate> INV_ARMOR_DESCRIPTION INV_HEAVYGAUNTLETS_DESCRIPTION
+knight: LiquidArmourBody TriweaveBody
+knight> Upgrade/Batsuit_Desc
+origins> Batman_HeatSignatureMaskDesc
+city-
+vr-
+shadow-
++[xe-suit] XE战衣 | Extreme Environment Suit | 《阿卡姆起源》DLC“冰冷的心”中的抗寒战衣，内置加热手套。
+origins: Tuto_CryoZoneOldSuit LoadCashDLCCh5/5
+[cape] 披风 | Cape | 展开后可滑翔，战斗中可用于击晕敌人。
+city: Upgrade/GlideDesc
+city> Upgrade/StunDesc
+origins: Batman_GlideDesc
+origins> Batman_CapeStunDesc
+knight: MoveGlide_Desc
+knight> MoveCapeStun_Desc
+asylum-
+blackgate-
+shadow: ui_waynetechskill_batsuit_glide_desc
+shadow> ui_waynetechskill_combat_capestun_desc
+## vehicles | 蝙蝠侠载具 | 蝙蝠车上的武器和装置主要出自《阿卡姆骑士》，仅该作可由玩家驾驶。
+= 车载武器
+[60mm-cannon] 60毫米火炮 | 60mm Cannon | 蝙蝠车战斗模式的主炮，用于对付无人坦克。
+knight: MoveBatmobile60mmCannon_Desc
+knight> BmblHeavyCannonReload_Desc BmblHeavyCannonReload2_Desc BmblHeavyCannonBodyShot_Desc BmblHeavyCannonHeadShot_Desc BmblHeavyCannonLure_Desc
+[vulcan-gun] 火神机枪 | Vulcan Gun | 速射机枪，用于对付飞行无人机和拦截导弹。
+knight: MoveBatmobileVulcanGun_Desc
+knight> BmblVulcanGunPower_Desc BmblVulcanGunAccuracy_Desc
+[riot-suppressor] 防暴枪 | Riot Suppressor | 针对徒步敌人的非致命武器。
+knight: MoveBatmobileRiotSuppressor_Desc
+[missile-barrage] 导弹齐射 | Missile Barrage | 副武器，可锁定多个目标并同时发射导弹。
+knight: MoveBatmobileMissileBarrage_Desc
+[emp] 电磁脉冲 | EMP | 副武器，使附近的无人机短暂瘫痪。
+knight: MoveBatmobileEMP_Desc
+[drone-virus] 无人机病毒 | Drone Virus | 副武器，使受感染的无人机攻击其友军。
+knight: MoveBatmobileDroneVirus_Desc
+[pursuit-immobilizer] 追击瘫痪弹 | Pursuit Immobilizer | 追击时使用的小型导弹，用于瘫痪敌方车辆。
+knight: MoveBatmobilePursuitWeaponary_Desc
+knight> Upgrade/Tracker_Desc
+[weapon-generator] 武器能量发生器 | Weapon Energy Generator | 为副武器储存能量的装置，摧毁无人机即可充能。
+knight> BmblEnergyAbsorbtion1_Desc BmblEnergyAbsorbtion2_Desc BmblGeneratorShielding1_Desc BmblGeneratorShielding2_Desc
+= 车载装置
+[power-winch] 动力绞盘 | Power Winch | 可拉倒墙体、拖动重物，并为机械供电。
+knight: MoveBatmobilePowerWinch_Desc
+[forensics-scanner] 取证扫描仪 | Forensics Scanner | 扫描路面，追踪轮胎痕迹等线索。
+knight: MoveBatmobileForensicsTracking_Desc
+[sonar] 声呐 | Sonar | 探测建筑内部和地下的结构。
+knight: BatmobileSonar_BodyText1
+[batmobile-remote] 蝙蝠车遥控器 | Batmobile Remote | 使蝙蝠侠在车外也能操控蝙蝠车行驶和作战。
+knight: RBatmobileRemoteBmDescription
+[afterburner] 加力推进器 | Afterburner | 大幅提高车速，用于追击和飞跃。
+knight: Upgrade/Boost_Desc
+knight> BmblBoostCharge1_Desc BmblBoostCharge2_Desc BmblRamCharge_Desc
+[dodge-thrusters] 闪避推进器 | Dodge Thrusters | 战斗模式中向侧方快速位移，以躲避炮火。
+knight: Upgrade/Thrusters_Desc
+knight> BmblDoubleDodge_Desc
+[eject] 弹射座椅 | Eject | 将驾驶者弹射至空中并接续滑翔。
+knight: SlingshotEject_Desc
+knight> BmblSuperEject1_Desc BmblSuperEject2_Desc ChuteEject_Desc
+= 其他载具
+[batwing] 蝙蝠战机 | Batwing | 蝙蝠侠的飞机，主要用于运输和空投装备。
+asylum-
+city-
+origins-
+knight-
+vr-
+shadow-
+[batboat] 蝙蝠艇 | Batboat | 仅在台词和资料中提及。
+city-
+shadow-
+## allies | 其他角色装备 | 其他可操控角色的专属装备。与蝙蝠侠共用的装备见“蝙蝠侠装备”。
+= 罗宾
+[shuriken] 手里剑 | Shuriken | 罗宾的投掷武器，作用相当于蝙蝠镖。
+city-
+origins-
+knight: RBatarangRbDescription
+[bullet-shield] 防弹盾 | Bullet Shield | 由长棍展开的盾牌，可抵挡子弹，也可用于冲撞。
+city-
+origins-
+knight: RRobinStaffShieldDescription
+[snap-flash] 闪光贴片 | Snap-Flash | 可贴附于敌人或墙面的小型炸药，延时引爆。
+city-
+origins-
+knight: RRobinStickyBombDescription
+[zip-kick] 飞索踢 | Zip Kick | 以绳索钩住远处的敌人，将自身拉近并施以踢击。
+city-
+origins-
+knight: RRobinBatClawDescription
+= 夜翼
+[escrima-sticks] 短棍 | Escrima Sticks | 夜翼的一对带电短棍，也可投掷使用。
+city-
+origins-
+knight: RNightwingSticksBounceThrowDescription
+[electrical-blast] 电流冲击 | Electrical Blast | 以短棍释放电流，击晕近处的敌人。
+city-
+knight: RNightwingSticksDescription
+[wing-ding] 夜翼镖 | Wing-Ding | 夜翼的投掷武器，作用相当于蝙蝠镖。
+city-
+knight-
+[wrist-dart] 腕镖 | Wrist Dart | 从手腕发射的飞镖。
+city-
+knight-
+= 猫女
+[whip] 长鞭 | Whip | 可绊倒敌人或夺走其武器，也可用于摆荡移动。
+city: CWQuickWhipDesc
+city> CWWhipSwingDesc
+knight: RCwBullWhipDescription
+[bolas] 流星索 | Bolas | 两端系有重球的绳索，投出后缠绕敌人腿部。
+city: CWQuickBolasDesc
+knight: RCwBolasDescription
+[caltrops] 地刺 | Caltrops | 撒布于地面的陷阱，使踩中的敌人倒地。
+city: CWCaltropsDesc
+knight: RCwCaltropsDescription
+= 红头罩
+[dual-handguns] 双枪 | Dual Handguns | 红头罩的主要武器。与蝙蝠侠不同，他会使用致命武力。
+knight-
+[flash-bang] 闪光弹 | Flash Bang Grenade | 作用相当于烟雾弹，用于脱身。
+knight-
+= 哈莉·奎茵
+[jack-in-the-box] 玩偶盒 | Jack-in-the-Box | 外形为玩具的炸弹，可遥控引爆。
+knight-
+[snare-trap] 套索陷阱 | Snare Trap | 布置于地面的陷阱，使踩中的敌人倒地。
+knight-
+[laughing-gas] 笑气 | Laughing Gas | 投入人群后使敌人短时间失去行动能力。
+knight-
+= 丧钟
+[ballistic-staff] 射弹长棍 | Ballistic Staff | 丧钟的长棍，兼具近战和射击功能。
+origins: LoadCombatTipDK/9 LoadCombatTipDK/6
+[neural-gas] 神经毒气弹 | Neural Gas Pellet / Grenade | 贴附于敌人身上，释放毒气使其陷入混乱。
+origins: LoadCombatTipDK/10 PredGoal_91_Desc
+[deathstroke-stun-grenade] 眩晕手榴弹 | Stun Grenade | 作用相当于烟雾弹，用于扰乱敌人和脱身。
+origins: PredGoal_61_Desc_DK
+[deathstroke-bomb] 感应炸弹 | Proximity Bomb | 作用相当于爆炸凝胶。
+origins-
+= 小丑
+[razor-cards] 刀片纸牌 | Razor Cards | 小丑的投掷武器，边缘锋利，可同时投出多张。
+origins-
+= 青年布鲁斯·韦恩
+[kujiki-bomb] 九字烟雾弹 | Kujiki Bomb | 仅见于《阿卡姆起源》DLC“启蒙”。忍者使用的烟雾弹，用于脱身。
+origins-
+## enemies | 敌方武器与设备 | 敌方使用的武器、无人机和军用设备，说明多出自侦探模式的扫描信息。
+= 手持武器
+[stun-baton] 电击棒 | Stun Baton | 带电的近战武器，正面攻击持有者会遭到电击，须从背后或上方进攻。
+asylum-
+city-
+origins-
+knight-
+shadow-
+[freeze-gun] 急冻枪 | Freeze Gun | 急冻人的武器，在《阿卡姆之城》中一度落入企鹅人手中。
+city-
+[molotov] 燃烧瓶 | Molotov Cocktail | 投掷后燃烧的燃料瓶。
+origins-
+shadow-
+[titan-gun] 泰坦枪 | Titan Gun | 小丑用于向手下注射泰坦药剂的武器。
+asylum-
+vr: AA/3/DESC
+[sword-of-sin] 罪恶之剑 | Sword of Sin | 死亡天使迈克尔·莱恩的燃烧之剑。
+city: Bios/Azrael/ATTRIB_02
+[katana] 武士刀 | Katana | 丧钟的佩刀。
+origins: DeathstrokeSword
+= 随身设备
+[jammer-backpack] 干扰背包 | Jammer | 背负式设备，使附近区域的侦探模式失效。
+origins-
+knight-
+shadow: hud_detectivevision_scaninfo_jammer
+[thermal-goggles] 热成像护目镜 | Thermal Goggles | 可发现隐藏于制高点的蝙蝠侠。
+city-
+shadow: hud_detectivevision_scaninfo_thermalgoggles
+[explosive-vest] 炸弹背心 | Explosive Vest | 由民兵头目穿戴，须在其引爆之前将其制服。
+knight: Main_Ch08_S04_Hideout_B1_Bm_Spot_Vest_01
+= 地面无人机
+[rattler] 响尾蛇 | Rattler | 最常见的无人坦克，机动性强，装甲较轻。
+knight: RattlerDrone_Desc
++[twin-rattler] 双管响尾蛇 | Twin Rattler | 响尾蛇的强化型，装有双联火炮。
+knight: TwinRattDrone_Desc
+[diamondback] 菱斑蛇 | Diamondback | 装甲较厚的无人坦克，装有三联发射系统。
+knight: DiamondbackDrone_Desc
+[mamba] 曼巴 | Mamba | 可发射追踪导弹的无人坦克。
+knight: MambaDrone_Desc
+[python] 巨蟒 | Python | 固定式导弹平台。
+knight: PythonDrone_Desc
+knight> PythonDroneLR_Desc
+[cobra] 眼镜蛇 | Cobra | 重装甲坦克，正面防护极强，须从背后偷袭。
+knight: CobraDrone_Desc
+= 飞行无人机
+[dragon] 飞龙 | Dragon | 可发射导弹的突击飞行器。
+knight: DragonDrone_Desc
+[serpent] 巨蛇 | Serpent | 在上空巡逻的无人机，机腹装有机枪。
+knight: SerpentDrone_Desc
+[boa] 巨蚺 | Boa | 在室内巡逻的小型无人机，由操控员遥控。
+knight: PredatorDroneMini_Desc
+[relay-drone] 中继无人机 | Relay Drone | 为其他无人机中转数据，内有无人机安全协议。
+knight: RelayDrone_Desc
+[heat-seeking-drone] 热追踪无人机 | Heat-Seeking Drone | 急冻人释放的小型无人机，会自动追踪目标。
+city: FreezeSeeker
+= 炮塔与爆炸物
+[sentry-gun] 哨戒炮 | Sentry Gun | 自动炮塔，发现目标后立即开火，可从背后停用。
+city: Detective/Turret
+origins: Detective/Turret
+blackgate-
+knight: Detective/Turret
+knight> UndeployedTurret
+[proximity-mine] 感应地雷 | Proximity Mine | 有人靠近即爆炸，可用干扰器远程引爆。
+city: Detective/TripWire
+origins: Detective/TripWire
+shadow: hud_detectivevision_scaninfo_proximitymine
++[vantage-point-bomb] 制高点诡雷 | Trapped Vantage Point | 设于石像鬼等制高点，用于伏击蝙蝠侠。
+asylum: Scenery/VantagePointBomb
+city: Detective/VantagePointBomb
+origins: Detective/VantagePointBomb
+knight: Detective/VantagePointBomb
+shadow: hud_detectivevision_scaninfo_vabtagepointtrapped
+[shock-mine] 电击地雷 | Shock Mine | 民兵针对蝙蝠车布设的地雷，经破坏后可转而攻击民兵车辆。
+knight: ShockMine_Desc
+[checkpoint-drone] 检查站无人机 | Checkpoint Drone | 部署于检查站的固定式武器。
+knight: CheckpointDrone_Desc
+[watchtower-gun] 瞭望塔炮台 | Watchtower Gun | 瞭望塔上的对空炮台。
+knight: WatchTower_Desc
+[anti-aircraft-gun] 防空炮 | Anti-aircraft Gun | 《阿卡姆之影》中的自动防空炮，由韦恩科技制造。
+shadow: hud_detectivevision_scaninfo_antiaircraftgun
+[rat-bomb] 老鼠炸弹 | Rat Bomb | 鼠王信徒投放的机械老鼠，靠近即爆炸，可用蝙蝠镖提前击毁。
+shadow: ui_database_ratbomb_desc_category ui_database_ratbomb_desc_generic
+[anarky-bomb] 安纳奇的炸弹 | Anarky's Bomb | 安纳奇在城中安放的炸弹，须在限时内拆除。
+origins: AnarkyBombInfo
+[firefly-bomb] 萤火虫的炸弹 | Firefly's Bomb | 萤火虫在先锋桥上安放的大型炸弹。
+origins: FireFlyBomb
+= 车辆与大型武器
+[apc] 装甲运兵车 | Armored Personnel Carrier (APC) | 民兵高级指挥层乘坐的车辆。
+knight: AKAPC_Desc
+[excavator] 挖掘机 | Excavator | 阿卡姆骑士在隧道中用于追击蝙蝠车的工程机械。
+knight: AKExcavator_Desc
+[transport-helicopter] 运输直升机 | Transport Helicopter | 民兵用于运送人员和车辆的重型直升机。
+knight: IncChinookDetail
+[cloudburst] 云爆 | Cloudburst | 可使恐惧毒素扩散至全城的装置，搭载于阿卡姆骑士的坦克上。
+knight: AKCommanderTank_Desc
+## multiplayer | 联机版武器与装备 | 《阿卡姆起源》联机版专用，多数由小丑和贝恩两个帮派的成员使用。
+= 枪械
+[assault-rifle] 突击步枪 | Assault Rifle | 射速高，适合近距离。
+origins: CUST_RAssaultRifle01Tg_desc
+[battle-rifle] 战斗步枪 | Battle Rifle | 射速、精准度和伤害比较均衡。
+origins: CUST_RAssaultRifle02Tg_desc
+[light-machine-gun] 轻机枪 | Light Machine Gun | 伤害高，射速低。
+origins: CUST_RAssaultRifle03Tg_desc
+[machine-pistol] 冲锋手枪 | Machine Pistol | 射速很高，单发伤害低。
+origins: CUST_RSMG01Tg_desc
+[submachine-gun] 冲锋枪 | Submachine Gun | 各项性能均衡。
+origins: CUST_RSMG02Tg_desc
+[automatic-shotgun] 自动霰弹枪 | Automatic Shotgun | 装填快，散射大。
+origins: CUST_RShotgun01Tg_desc
+[pump-action-shotgun] 泵动式霰弹枪 | Pump-Action Shotgun | 装填较慢，伤害更高。
+origins: CUST_RShotgun02Tg_desc
+[sawn-off-shotgun] 短管霰弹枪 | Sawn-Off Shotgun | 极近距离伤害巨大。
+origins: CUST_RShotgun03Tg_desc
+[marksman-rifle] 精确射手步枪 | Marksman Rifle | 半自动，射程远。
+origins: CUST_RSniper01Tg_desc
+[heavy-sniper-rifle] 重型狙击步枪 | Heavy Sniper Rifle | 远距离伤害很高。
+origins: CUST_RSniper02Tg_desc
+[backup-sidearm] 备用随身手枪 | Backup Sidearm | 弹药无限。
+origins: CUST_RSideArm01TG_desc
+= 特殊装备
+[dual-nailguns] 双持钉枪 | Dual Wield Nailguns | 双手各持一把，近距离使用。
+origins: CUST_RDualWield01Tg_desc
+origins> CUST_RDualWield02Tg_desc CUST_RDualWield03Tg_desc CUST_RDualWield04Tg_desc CUST_RDualWield05Tg_desc
+[tactical-dart] 战术飞镖 | Tactical Dart | 用弩发射的感应地雷，能击晕并追踪敌人。
+origins: CUST_RTacticalDart01Tg_desc
+origins> CUST_RTacticalDart02Tg_desc CUST_RTacticalDart03Tg_desc CUST_RTacticalDart04Tg_desc CUST_RTacticalDart05Tg_desc CUST_RTacticalDart06Tg_desc
+[rc-airship-bomb] 遥控飞艇炸弹 | RC Airship Bomb | 遥控的爆炸飞艇。
+origins: CUST_GDThugRCHelicopter1_desc
+origins> CUST_GDThugRCHelicopter2_desc CUST_GDThugRCHelicopter3_desc CUST_GDThugRCHelicopter4_desc CUST_GDThugRCHelicopter5_desc
+[surprise-youre-dead] 惊喜！你死了！ | Surprise, You're Dead! | 小丑帮派使用的爆炸诡雷。
+origins: CUST_GDThugSurpriseYoureDead1_desc
+origins> CUST_GDThugSurpriseYoureDead2_desc CUST_GDThugSurpriseYoureDead3_desc CUST_GDThugSurpriseYoureDead4_desc CUST_GDThugSurpriseYoureDead5_desc
+[uav] 无人机 | UAV | 可操控的无人驾驶飞行器，能发射火箭弹。
+origins: CUST_GDThugUAV1_desc
+origins> CUST_GDThugUAV2_desc CUST_GDThugUAV3_desc CUST_GDThugUAV4_desc CUST_GDThugUAV5_desc
+[ultrasonic-pulse] 超声波脉冲 | Ultrasonic Pulse | 充能后伤害并击晕周围的敌人。
+origins: CUST_GDThugUltrasonicPulse1_desc
+origins> CUST_GDThugUltrasonicPulse2_desc CUST_GDThugUltrasonicPulse3_desc CUST_GDThugUltrasonicPulse4_desc CUST_GDThugUltrasonicPulse5_desc
+[scrambler] 扰频器 | Scrambler | 安放在控制点上，使它恢复中立，并成为下一个激活的目标。蝙蝠侠和罗宾一方使用。
+origins: GDGIGangland.Hero/2

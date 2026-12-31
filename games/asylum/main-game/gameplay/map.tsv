@@ -1,0 +1,183 @@
+id	scene	speaker	en	zh
+Frontend/LevelDesc/Admin_A	Frontend/LevelDesc		Main Hall	主厅
+Frontend/LevelDesc/Admin_B1	Frontend/LevelDesc		Library	图书馆
+Frontend/LevelDesc/Admin_B1V1	Frontend/LevelDesc		Ventilation system	通风系统
+Frontend/LevelDesc/Admin_B1V2	Frontend/LevelDesc		Ventilation system	通风系统
+Frontend/LevelDesc/Admin_B1V3	Frontend/LevelDesc		Ventilation system	通风系统
+Frontend/LevelDesc/Admin_B2	Frontend/LevelDesc		Arkham Records Room	阿卡姆档案室
+Frontend/LevelDesc/Admin_B2V1	Frontend/LevelDesc		Ventilation system	通风系统
+Frontend/LevelDesc/Admin_B2V2	Frontend/LevelDesc		Ventilation system	通风系统
+Frontend/LevelDesc/Admin_B3	Frontend/LevelDesc		Dr. Young's Office	杨医生办公室
+Frontend/LevelDesc/Admin_B3C5V1	Frontend/LevelDesc		Ventilation system	通风系统
+Frontend/LevelDesc/Admin_B3V1	Frontend/LevelDesc		Ventilation system	通风系统
+Frontend/LevelDesc/Admin_B4	Frontend/LevelDesc		Warden's Office	院长办公室
+Frontend/LevelDesc/Admin_B5	Frontend/LevelDesc		Old Record Room	旧档案室
+Frontend/LevelDesc/Admin_C1	Frontend/LevelDesc		Mansion Entrance Hall	老宅门厅
+Frontend/LevelDesc/Admin_C3	Frontend/LevelDesc		South Corridor	南走廊
+Frontend/LevelDesc/Admin_C3V1	Frontend/LevelDesc		Ventilation System	通风系统
+Frontend/LevelDesc/Admin_C3V2	Frontend/LevelDesc		Alcove	凹室
+Frontend/LevelDesc/Admin_C4	Frontend/LevelDesc		East Wing Corridor	东翼走廊
+Frontend/LevelDesc/Admin_C4V1	Frontend/LevelDesc		Alcove	凹室
+Frontend/LevelDesc/Admin_C5	Frontend/LevelDesc		North Corridor	北走廊
+Frontend/LevelDesc/Admin_C5V1	Frontend/LevelDesc		Ventilation system	通风系统
+Frontend/LevelDesc/Admin_C5V2	Frontend/LevelDesc		Ventilation system	通风系统
+Frontend/LevelDesc/Admin_C6	Frontend/LevelDesc		Abandoned Boiler House and Access	废弃锅炉房与入口
+Frontend/LevelDesc/Admin_C8	Frontend/LevelDesc		West Wing Corridor	西翼走廊
+Frontend/LevelDesc/Admin_C8V1	Frontend/LevelDesc		Alcove	凹室
+Frontend/LevelDesc/Admin_C9	Frontend/LevelDesc		Wayne Manor	韦恩庄园
+Frontend/LevelDesc/Cave_A	Frontend/LevelDesc		Main Sewer Junction	下水道总汇
+Frontend/LevelDesc/Cave_A_Desc	Frontend/LevelDesc		Main Sewer Junction	下水道总汇
+Frontend/LevelDesc/Cave_AV1	Frontend/LevelDesc		Pump Control Room	水泵控制室
+Frontend/LevelDesc/Cave_B1	Frontend/LevelDesc		The Batcave	蝙蝠洞
+Frontend/LevelDesc/Cave_B1_Desc	Frontend/LevelDesc		The Batcave	蝙蝠洞
+Frontend/LevelDesc/Cave_B2	Frontend/LevelDesc		Sewer Overflow Pipe	下水道溢流管
+Frontend/LevelDesc/Cave_B3	Frontend/LevelDesc		Pump Room	泵房
+Frontend/LevelDesc/Cave_B5	Frontend/LevelDesc		Croc's Lair	杀手鳄的巢穴
+Frontend/LevelDesc/Cave_B6	Frontend/LevelDesc		Control Room	控制室
+Frontend/LevelDesc/Cave_B6V1	Frontend/LevelDesc		Ventilation System	通风系统
+Frontend/LevelDesc/Cave_B6V2	Frontend/LevelDesc		Alcove	凹室
+Frontend/LevelDesc/Cave_B6V3	Frontend/LevelDesc		Alcove	凹室
+Frontend/LevelDesc/Cave_C1	Frontend/LevelDesc		Old Sewer	旧下水道
+Frontend/LevelDesc/Cave_C1_Desc	Frontend/LevelDesc		Old Sewer	旧下水道
+Frontend/LevelDesc/Cave_C2	Frontend/LevelDesc		Control Room Access	控制室入口
+Frontend/LevelDesc/Cave_C3	Frontend/LevelDesc		Abandoned tunnels	废弃隧道
+Frontend/LevelDesc/Cave_C5	Frontend/LevelDesc		Surface Access	地面出入口
+Frontend/LevelDesc/Cave_C6	Frontend/LevelDesc		Pressure Control Junction	压力控制枢纽
+Frontend/LevelDesc/Cave_C7	Frontend/LevelDesc		Abandoned Surface Access	废弃地面出入口
+Frontend/LevelDesc/Cell_A1	Frontend/LevelDesc		Main Cell Block	主牢房区
+Frontend/LevelDesc/Cell_A1V1	Frontend/LevelDesc		Generator Access	发电机入口
+Frontend/LevelDesc/Cell_A1V2	Frontend/LevelDesc		Guard Access	警卫入口
+Frontend/LevelDesc/Cell_B1	Frontend/LevelDesc		Extreme Incarceration	特级禁闭区
+Frontend/LevelDesc/Cell_B2	Frontend/LevelDesc		Security Control Room	安保控制室
+Frontend/LevelDesc/Cell_B3	Frontend/LevelDesc		Guard Room	警卫室
+Frontend/LevelDesc/Cell_B3V1	Frontend/LevelDesc		Ventilation system	通风系统
+Frontend/LevelDesc/Cell_B4	Frontend/LevelDesc		Day Room	日间活动室
+Frontend/LevelDesc/Cell_B5	Frontend/LevelDesc		Vehicle Depot	车库
+Frontend/LevelDesc/Cell_B7	Frontend/LevelDesc		Joker Throne Room	小丑王座室
+Frontend/LevelDesc/Cell_C1	Frontend/LevelDesc		The Green Mile	绿里
+Frontend/LevelDesc/Cell_C2	Frontend/LevelDesc		Controlled Access	管制通道
+Frontend/LevelDesc/Cell_C4	Frontend/LevelDesc		Day Room Access	日间活动室入口
+Frontend/LevelDesc/Cell_C5	Frontend/LevelDesc		Transportation Corridor	运输走廊
+Frontend/LevelDesc/Cell_C6	Frontend/LevelDesc		Cells Access	牢房入口
+Frontend/LevelDesc/Garden_A	Frontend/LevelDesc		Botanical Glasshouse	植物温室
+Frontend/LevelDesc/Garden_A1V1	Frontend/LevelDesc		Ventilation system	通风系统
+Frontend/LevelDesc/Garden_B1	Frontend/LevelDesc		Glasshouse Generator Room	温室发电机房
+Frontend/LevelDesc/Garden_B2	Frontend/LevelDesc		Secret Garden	秘密花园
+Frontend/LevelDesc/Garden_B3	Frontend/LevelDesc		Aviary	鸟舍
+Frontend/LevelDesc/Garden_B3V1	Frontend/LevelDesc		Ventilation system	通风系统
+Frontend/LevelDesc/Garden_B3V2	Frontend/LevelDesc		Ventilation system	通风系统
+Frontend/LevelDesc/Garden_B3V3	Frontend/LevelDesc		Ventilation system	通风系统
+Frontend/LevelDesc/Garden_B3V4	Frontend/LevelDesc		Ventilation system	通风系统
+Frontend/LevelDesc/Garden_B4	Frontend/LevelDesc		Abandoned Chamber	废弃密室
+Frontend/LevelDesc/Garden_B5	Frontend/LevelDesc		Titan Production Facility	泰坦工厂
+Frontend/LevelDesc/Garden_B6	Frontend/LevelDesc		Elizabeth Arkham Glasshouse	伊丽莎白·阿卡姆温室
+Frontend/LevelDesc/Garden_B7	Frontend/LevelDesc		Elizabeth Arkham Glasshouse	伊丽莎白·阿卡姆温室
+Frontend/LevelDesc/Garden_C1	Frontend/LevelDesc		Glasshouse Entrance	温室入口
+Frontend/LevelDesc/Garden_C1V1	Frontend/LevelDesc		Drainage System	排水系统
+Frontend/LevelDesc/Garden_C2	Frontend/LevelDesc		Flooded Corridor	积水走廊
+Frontend/LevelDesc/Garden_C2V1	Frontend/LevelDesc		Ventilation system	通风系统
+Frontend/LevelDesc/Garden_C3	Frontend/LevelDesc		Statue Corridor	雕像走廊
+Frontend/LevelDesc/Garden_C4	Frontend/LevelDesc		Secret Corridor	秘密走廊
+Frontend/LevelDesc/Garden_C5	Frontend/LevelDesc		Blocked Corridor	堵塞的走廊
+Frontend/LevelDesc/Garden_C6	Frontend/LevelDesc		Aviary Corridor	鸟舍走廊
+Frontend/LevelDesc/Garden_S3	Frontend/LevelDesc		Scarecrow Boss -Stage 3	稻草人头目 - 第3阶段
+Frontend/LevelDesc/Max_A1	Frontend/LevelDesc		Intensive Treatment Lobby	强化治疗区大厅
+Frontend/LevelDesc/Max_A1_Desc	Frontend/LevelDesc		Intensive Treatment Lobby	强化治疗区大厅
+Frontend/LevelDesc/Max_B1	Frontend/LevelDesc		Secure Transit	安保通道
+Frontend/LevelDesc/Max_B1C1V1	Frontend/LevelDesc		Ventilation system	通风系统
+Frontend/LevelDesc/Max_B3	Frontend/LevelDesc		Holding Cells	拘留室
+Frontend/LevelDesc/Max_B3V1	Frontend/LevelDesc		Ventilation system	通风系统
+Frontend/LevelDesc/Max_B4	Frontend/LevelDesc		Patient Pacification Chamber	病人压制室
+Frontend/LevelDesc/Max_B5	Frontend/LevelDesc		Decontamination	净化室
+Frontend/LevelDesc/Max_B5V1	Frontend/LevelDesc		Ventilation system	通风系统
+Frontend/LevelDesc/Max_B6	Frontend/LevelDesc		Secure Treatment Transfer	安全治疗中转区
+Frontend/LevelDesc/Max_B7	Frontend/LevelDesc		Maximum Security Chamber	最高戒备牢房
+Frontend/LevelDesc/Max_C0	Frontend/LevelDesc		Maximum Security Entrance	最高戒备区入口
+Frontend/LevelDesc/Max_C1	Frontend/LevelDesc		Cell Block Transfer	牢房区中转
+Frontend/LevelDesc/Max_C1A1V1	Frontend/LevelDesc		Ventilation system	通风系统
+Frontend/LevelDesc/Max_C3	Frontend/LevelDesc		Security Corridor	安保走廊
+Frontend/LevelDesc/Max_C4	Frontend/LevelDesc		Maximum Security Connection	最高戒备区连接通道
+Frontend/LevelDesc/Max_C5	Frontend/LevelDesc		Transfer Loop	环形中转通道
+Frontend/LevelDesc/Max_C6	Frontend/LevelDesc		Processing Corridor	登记处走廊
+Frontend/LevelDesc/Max_C6B4V1	Frontend/LevelDesc		Ventilation system	通风系统
+Frontend/LevelDesc/Max_C8	Frontend/LevelDesc		Utility Corridor	公用设施走廊
+Frontend/LevelDesc/Max_C9	Frontend/LevelDesc		Maintenance Access	检修入口
+Frontend/LevelDesc/Max_C9A1V1	Frontend/LevelDesc		Ventilation system	通风系统
+Frontend/LevelDesc/Max_S4	Frontend/LevelDesc		Scarecrow Boss -Stage 4	稻草人头目 - 第4阶段
+Frontend/LevelDesc/Medical_A	Frontend/LevelDesc		Sanatorium	疗养区
+Frontend/LevelDesc/Medical_AV1	Frontend/LevelDesc		Ventilation system	通风系统
+Frontend/LevelDesc/Medical_AV2	Frontend/LevelDesc		Ventilation system	通风系统
+Frontend/LevelDesc/Medical_AV3	Frontend/LevelDesc		Ventilation system	通风系统
+Frontend/LevelDesc/Medical_B1	Frontend/LevelDesc		Patient Observation	病人观察室
+Frontend/LevelDesc/Medical_B1V1	Frontend/LevelDesc		Ventilation system	通风系统
+Frontend/LevelDesc/Medical_B1V2	Frontend/LevelDesc		Ventilation system	通风系统
+Frontend/LevelDesc/Medical_B2	Frontend/LevelDesc		Surgery Room	手术室
+Frontend/LevelDesc/Medical_B3	Frontend/LevelDesc		X-Ray Room	X光室
+Frontend/LevelDesc/Medical_B4	Frontend/LevelDesc		Secure Access	安保入口
+Frontend/LevelDesc/Medical_B4AV1	Frontend/LevelDesc		Ventilation system	通风系统
+Frontend/LevelDesc/Medical_B4C2V1	Frontend/LevelDesc		Maintenance Access	检修入口
+Frontend/LevelDesc/Medical_B5	Frontend/LevelDesc		Morgue	停尸房
+Frontend/LevelDesc/Medical_B6	Frontend/LevelDesc		Experimental Chamber	实验室
+Frontend/LevelDesc/Medical_B6V1	Frontend/LevelDesc		Ventilation system	通风系统
+Frontend/LevelDesc/Medical_B6V3	Frontend/LevelDesc		Ventilation system	通风系统
+Frontend/LevelDesc/Medical_B7	Frontend/LevelDesc		Boiler Room	锅炉房
+Frontend/LevelDesc/Medical_B8	Frontend/LevelDesc		Morgue	停尸房
+Frontend/LevelDesc/Medical_B9	Frontend/LevelDesc		Secret Laboratory	秘密实验室
+Frontend/LevelDesc/Medical_C0	Frontend/LevelDesc		Maintenance Access	检修入口
+Frontend/LevelDesc/Medical_C0V1	Frontend/LevelDesc		Ventilation system	通风系统
+Frontend/LevelDesc/Medical_C0V2	Frontend/LevelDesc		Ventilation system	通风系统
+Frontend/LevelDesc/Medical_C1	Frontend/LevelDesc		Upper Corridor	上层走廊
+Frontend/LevelDesc/Medical_C1V1	Frontend/LevelDesc		Ventilation system	通风系统
+Frontend/LevelDesc/Medical_C2	Frontend/LevelDesc		Lower Corridor	下层走廊
+Frontend/LevelDesc/Medical_C2V1	Frontend/LevelDesc		Ventilation system	通风系统
+Frontend/LevelDesc/Medical_C3	Frontend/LevelDesc		Secret Corridor	秘密走廊
+Frontend/LevelDesc/Medical_C4	Frontend/LevelDesc		Secure Corridor	安保走廊
+Frontend/LevelDesc/Medical_C5	Frontend/LevelDesc		Medical Foyer	医疗大楼门厅
+Frontend/LevelDesc/Medical_C6	Frontend/LevelDesc		Upper Corridor	上层走廊
+Frontend/LevelDesc/Overworld_A1	Frontend/LevelDesc		Arkham West	阿卡姆岛西
+Frontend/LevelDesc/Overworld_A1_Cell	Frontend/LevelDesc		Penitentiary	监狱
+Frontend/LevelDesc/Overworld_A1_Medical	Frontend/LevelDesc		Medical Wing	医疗区
+Frontend/LevelDesc/Overworld_A2	Frontend/LevelDesc		Arkham North	阿卡姆岛北
+Frontend/LevelDesc/Overworld_A2_Cave	Frontend/LevelDesc		Cave System	洞穴系统
+Frontend/LevelDesc/Overworld_A2_Max	Frontend/LevelDesc		Intensive Treatment	强化治疗区
+Frontend/LevelDesc/Overworld_A3	Frontend/LevelDesc		Arkham East	阿卡姆岛东
+Frontend/LevelDesc/Overworld_A3_Admin	Frontend/LevelDesc		Arkham Mansion	阿卡姆老宅
+Frontend/LevelDesc/Overworld_A3_Garden	Frontend/LevelDesc		Botanical Gardens	植物园
+Frontend/LevelDesc/Overworld_C3	Frontend/LevelDesc		Abandoned Tunnel	废弃隧道
+Frontend/LevelDesc/Visitor_B1	Frontend/LevelDesc		Throne Room	王座室
+Frontend/LevelDesc/Visitor_B2	Frontend/LevelDesc		Penitentiary	监狱
+Frontend/LevelDesc/Visitor_C1	Frontend/LevelDesc		Visitor Room	探视室
+GFxUI/Map/Admin	GFxUI/Map		Arkham Mansion	阿卡姆老宅
+GFxUI/Map/Arkham	GFxUI/Map		Arkham	阿卡姆
+GFxUI/Map/Batmobile	GFxUI/Map		Batmobile	蝙蝠车
+GFxUI/Map/Cave	GFxUI/Map		Caves	洞穴
+GFxUI/Map/Cell	GFxUI/Map		Penitentiary	监狱
+GFxUI/Map/CH2_ScanCrimeScene	GFxUI/Map		Head to this location, and see what you can find.	前往这个地点，看看能找到什么。
+GFxUI/Map/Close	GFxUI/Map		Close	关闭
+GFxUI/Map/CrocsLair	GFxUI/Map		Croc's Lair	杀手鳄的巢穴
+GFxUI/Map/DeadmansPoint	GFxUI/Map		Deadman's Point	死人崖
+GFxUI/Map/East	GFxUI/Map		East	东
+GFxUI/Map/ExitToOverworld	GFxUI/Map		Exit	出口
+GFxUI/Map/Garden	GFxUI/Map		Botanical Gardens	植物园
+GFxUI/Map/HideRiddler	GFxUI/Map		Hide ?	隐藏 ?
+GFxUI/Map/MapObj_InSubMap	GFxUI/Map		There is something to do at this location!	这个地点有事可做！
+GFxUI/Map/MapUnavailable	GFxUI/Map		MAP NOT AVAILABLE	地图不可用
+GFxUI/Map/Max	GFxUI/Map		Intensive Treatment	强化治疗区
+GFxUI/Map/Medical	GFxUI/Map		Medical Facility	医疗大楼
+GFxUI/Map/North	GFxUI/Map		North	北
+GFxUI/Map/Objectives	GFxUI/Map		OBJECTIVES	目标
+GFxUI/Map/Overworld	GFxUI/Map		Arkham Island	阿卡姆岛
+GFxUI/Map/OverworldEast	GFxUI/Map		Arkham Island, East	阿卡姆岛东
+GFxUI/Map/OverworldNorth	GFxUI/Map		Arkham Island, North	阿卡姆岛北
+GFxUI/Map/OverworldWest	GFxUI/Map		Arkham Island, West	阿卡姆岛西
+GFxUI/Map/Pan	GFxUI/Map		Pan	平移
+GFxUI/Map/ShowAll	GFxUI/Map		Show all	全部显示
+GFxUI/Map/ShowBatman	GFxUI/Map		Show Batman	显示蝙蝠侠
+GFxUI/Map/ShowRiddler	GFxUI/Map		Show ?	显示 ?
+GFxUI/Map/Title	GFxUI/Map		Map & Objectives	地图与目标
+GFxUI/Map/View	GFxUI/Map		View	查看
+GFxUI/Map/Visitor	GFxUI/Map		Visitor Center	访客中心
+GFxUI/Map/West	GFxUI/Map		West	西
+GFxUI/Map/Zoom	GFxUI/Map		Zoom	缩放
+GFxUI/Map/ZoomIn	GFxUI/Map		Zoom in	放大
+GFxUI/Map/ZoomOut	GFxUI/Map		Zoom out	缩小

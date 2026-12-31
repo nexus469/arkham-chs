@@ -1,0 +1,527 @@
+id	scene	speaker	en	zh
+GFxUI/AutoVista/BatmobileEject	GFxUI/AutoVista		Batmobile Ejection System	蝙蝠车弹射系统
+GFxUI/AutoVista/BatmobileEMP	GFxUI/AutoVista		EMP	电磁脉冲
+GFxUI/AutoVista/BatmobileEMP_BodyText1	GFxUI/AutoVista		Short-range tactical electromagnetic blast	近距离战术电磁冲击
+GFxUI/AutoVista/BatmobileEMP_BodyText2	GFxUI/AutoVista		Temporarily disables drone targeting systems	使无人机瞄准系统暂时失效
+GFxUI/AutoVista/BatmobileGenerator	GFxUI/AutoVista		GENERATOR	发生器
+GFxUI/AutoVista/BatmobileGenerator1	GFxUI/AutoVista		WEAPONS GENERATOR MK III	武器能量发生器 Mk III
+GFxUI/AutoVista/BatmobileGenerator1_BodyText1	GFxUI/AutoVista		Overcharges weapons and increases offensive capability	使武器过度充能，提升攻击能力
+GFxUI/AutoVista/BatmobileGenerator1_BodyText2	GFxUI/AutoVista		Destroy targets to store weapon energy	摧毁目标以储存武器能量
+GFxUI/AutoVista/BatmobileGenerator2	GFxUI/AutoVista		WEAPONS GENERATOR MK IV	武器能量发生器 Mk IV
+GFxUI/AutoVista/BatmobileGenerator2_BodyText1	GFxUI/AutoVista		Super-charges weapons to maximum offensive capability	使武器超级充能，将攻击能力提到最高
+GFxUI/AutoVista/BatmobileGenerator2_BodyText2	GFxUI/AutoVista		Destroy targets to store weapon energy	摧毁目标以储存武器能量
+GFxUI/AutoVista/BatmobileGenerator_BodyText1	GFxUI/AutoVista		Magnetic pressures of 100n	磁压100n
+GFxUI/AutoVista/BatmobileGenerator_BodyText2	GFxUI/AutoVista		Super-charges weapons	使武器超级充能
+GFxUI/AutoVista/BatmobileHacker	GFxUI/AutoVista		DRONE VIRUS	无人机病毒
+GFxUI/AutoVista/BatmobileHacker_BodyText1	GFxUI/AutoVista		Wirelessly transmitted polymorphic virus	无线传输的多态病毒
+GFxUI/AutoVista/BatmobileHacker_BodyText2	GFxUI/AutoVista		Infected unit will target and destroy other drones	受感染的单位会瞄准并摧毁其他无人机
+GFxUI/AutoVista/BatmobileInterface	GFxUI/AutoVista		BATMOBILE INTERFACE	蝙蝠车界面
+GFxUI/AutoVista/BatmobileInterfaceBody	GFxUI/AutoVista		Symbiotic integration between the Batmobile and Batsuit’s subsystems allowing for use of the electromagnetic ejection mechanism.	蝙蝠车与蝙蝠战衣的子系统共生整合，可以使用电磁弹射机构。
+GFxUI/AutoVista/BatmobileMissiles	GFxUI/AutoVista		MISSILES	导弹
+GFxUI/AutoVista/BatmobileMissiles_BodyText1	GFxUI/AutoVista		Payload: 5gm high explosive cl-20/hmx cocrystal	装药：5克CL-20/HMX共晶高爆炸药
+GFxUI/AutoVista/BatmobileMissiles_BodyText2	GFxUI/AutoVista		Guidance: laser/infrared homing	制导：激光/红外寻的
+GFxUI/AutoVista/BatmobileSonar	GFxUI/AutoVista		SONAR	声呐
+GFxUI/AutoVista/BatmobileSonar_BodyText1	GFxUI/AutoVista		Delivers ultrasonic scan through buildings or below ground	可穿透建筑或地下进行超声波扫描
+GFxUI/AutoVista/BatmobileSonar_BodyText2	GFxUI/AutoVista		Subsurface topographical imaging	地下地形成像
+GFxUI/AutoVista/Batsuit	GFxUI/AutoVista		BATSUIT V8.03	蝙蝠战衣 V8.03
+GFxUI/AutoVista/CollarBarrierDesc	GFxUI/AutoVista		Designed by Riddler to curtail captives’ movement. Will cause custom-designed explosive device to detonate if threshold is crossed.	由谜语人设计，用来限制俘虏的行动。一旦越过界线，特制的爆炸装置就会起爆。
+GFxUI/AutoVista/Disruptor	GFxUI/AutoVista		DISRUPTOR	干扰器
+GFxUI/AutoVista/DisruptorBodyText1	GFxUI/AutoVista		Weapon and equipment sabotage capabilities	能破坏武器和装备
+GFxUI/AutoVista/DisruptorBodyText2	GFxUI/AutoVista		Vehicle pursuit tracking system	车辆追击追踪系统
+GFxUI/AutoVista/DisruptorBodyText3	GFxUI/AutoVista		Drone Machine Scrambler	无人机扰乱器
+GFxUI/AutoVista/DisruptorDrone	GFxUI/AutoVista		RHD - DRONE HACKER	远程黑客装置 - 无人机入侵器
+GFxUI/AutoVista/DisruptorDroneBodyText1	GFxUI/AutoVista		Temporarily disables drone targeting	使无人机的瞄准暂时失效
+GFxUI/AutoVista/DisruptorDroneBodyText2	GFxUI/AutoVista		Device can only disable one drone at any time	装置每次只能使一架无人机失效
+GFxUI/AutoVista/FearTakedowns	GFxUI/AutoVista		Fear Multi-Takedowns	恐惧多重击倒
+GFxUI/AutoVista/FreeFlowCounters	GFxUI/AutoVista		FREEFLOW THROW COUNTERS	自由流投掷反击
+GFxUI/AutoVista/Freeze	GFxUI/AutoVista		FREEZE  BLAST	冰冻弹
+GFxUI/AutoVista/Freeze_BodyText1	GFxUI/AutoVista		Temporarily incapacitates enemies	使敌人暂时失去行动能力
+GFxUI/AutoVista/Freeze_BodyText2	GFxUI/AutoVista		Solidifies high temperature gas outlets	冻结高温气体的出口
+GFxUI/AutoVista/GrapnelBoost	GFxUI/AutoVista		Grapnel Boost Mk II	抓钩加速 Mk II
+GFxUI/AutoVista/GrapnelBoostMk2	GFxUI/AutoVista		GRAPNEL BOOST MK II	抓钩加速 Mk II
+GFxUI/AutoVista/GrappleBody	GFxUI/AutoVista		Redesigned pneumatic gadget, capable of launching user significantly higher and at greater velocity following a grapple.	重新设计的气动装备，使用抓钩后能把使用者弹射得更高、更快。
+GFxUI/AutoVista/LiquidArmourBody	GFxUI/AutoVista		Increased flexibility over fiber or ceramic-based alternatives, allowing for multiple unaware targets to be neutralized in quick succession.	比纤维或陶瓷材料更柔韧，可以迅速接连解决多个毫无察觉的目标。
+GFxUI/AutoVista/LiquidBody	GFxUI/AutoVista		LIQUID BODY ARMOR LAYER	液态防弹衣层
+GFxUI/AutoVista/PowerCell	GFxUI/AutoVista		POWER CELL	能量电池
+GFxUI/AutoVista/PowerCellBodyText1	GFxUI/AutoVista		Highly stable energy source	高度稳定的能源
+GFxUI/AutoVista/PowerCellBodyText2	GFxUI/AutoVista		WayneTech compatible	兼容韦恩科技
+GFxUI/AutoVista/Rec_BodyText1	GFxUI/AutoVista		Delivers high-voltage charge to shock enemies	释放高压电荷，电击敌人
+GFxUI/AutoVista/Rec_BodyText2	GFxUI/AutoVista		Activate or deactivate generators and electrical equipment	启动或关闭发电机和电气设备
+GFxUI/AutoVista/RemoteElectricalCharge	GFxUI/AutoVista		REMOTE ELECTRICAL CHARGE	遥控电荷枪
+GFxUI/AutoVista/RHD	GFxUI/AutoVista		REMOTE HACKING DEVICE	远程黑客装置
+GFxUI/AutoVista/RHDBodyText1	GFxUI/AutoVista		Security code descrambler and multi-hack tool	安全密码解码器兼多用途入侵工具
+GFxUI/AutoVista/RHDBodyText2	GFxUI/AutoVista		Remotely triggers environmental objects and traps	远程触发环境物体和陷阱
+GFxUI/AutoVista/RiddlerBarrier	GFxUI/AutoVista		COLLAR BARRIER	项圈屏障
+GFxUI/AutoVista/ShockAbsorb	GFxUI/AutoVista		RESPONSIVE SHOCK ABSORPTION	响应式减震
+GFxUI/AutoVista/ShockBody	GFxUI/AutoVista		WayneTech Smart MR-fluid hardens in response to impact, creating opportunity for more effective counter-attacks to melee assailants.	韦恩科技的智能磁流变液受到冲击时会硬化，为近战反击创造更有效的机会。
+GFxUI/AutoVista/Triweave	GFxUI/AutoVista		TRI-WEAVE BODYSUIT	三重编织紧身衣
+GFxUI/AutoVista/TriweaveBody	GFxUI/AutoVista		Titanium-dipped mesh over a layer of MR fluid-based liquid body armor. Designed to withstand up to 6gs of acceleration to increase navigational capability.	在磁流变液液态防弹衣外层，覆盖浸钛网布。可承受高达6G的加速度，提升移动能力。
+GFxUI/AutoVista/UpgradeOverview	GFxUI/AutoVista		UPGRADES OVERVIEW	升级总览
+GFxUI/AutoVista/VoiceSynth	GFxUI/AutoVista		VOICE SYNTHESIZER	语音合成器
+GFxUI/AutoVista/VoiceSynthBodyText1	GFxUI/AutoVista		Mimics enemy vocal commands	模仿敌人的语音命令
+GFxUI/AutoVista/VoiceSynthBodyText2	GFxUI/AutoVista		Bypasses security systems	绕过安保系统
+GFxUI/AutoVista/Winch	GFxUI/AutoVista		POWER WINCH	动力绞盘
+GFxUI/AutoVista/WinchBodyText1	GFxUI/AutoVista		Pulls down obstacles and moves heavy obstructions	拉倒障碍物，移动沉重的阻挡物
+GFxUI/AutoVista/WinchBodyText2	GFxUI/AutoVista		Delivers high-powered AC electrical energy supply	输送高功率交流电
+GFxUI/AutoVista/WinchMainText	GFxUI/AutoVista		High-torque motorized winch with galvanized high-tensile cable and multipurpose grapple claw. Conductive central filament allows cable to supply power to compatible machinery…	高扭矩电动绞盘，配有镀锌高强度缆绳和多用途抓钩爪。缆绳中央的导电芯可以为兼容的机械供电……
+GFxUI/CONCEPT/Ace01	GFxUI/CONCEPT		CENTRAL MIXING CHAMBERS	中央混合室
+GFxUI/CONCEPT/Ace01_Desc	GFxUI/CONCEPT		ACE Chemicals	ACE化工厂
+GFxUI/CONCEPT/Ace03	GFxUI/CONCEPT		LOADING BAY	装卸区
+GFxUI/CONCEPT/Ace03_Desc	GFxUI/CONCEPT		ACE Chemicals	ACE化工厂
+GFxUI/CONCEPT/Ace04	GFxUI/CONCEPT		PUMP STATION	泵站
+GFxUI/CONCEPT/Ace04_Desc	GFxUI/CONCEPT		ACE Chemicals	ACE化工厂
+GFxUI/CONCEPT/Ace05	GFxUI/CONCEPT		CONFRONTATION	对峙
+GFxUI/CONCEPT/Ace05_Desc	GFxUI/CONCEPT		ACE Chemicals	ACE化工厂
+GFxUI/CONCEPT/Ace06	GFxUI/CONCEPT		TRANSPORT TUNNELS	运输隧道
+GFxUI/CONCEPT/Ace06_Desc	GFxUI/CONCEPT		ACE Chemicals	ACE化工厂
+GFxUI/CONCEPT/Ace07	GFxUI/CONCEPT		CONTROL ROOM	控制室
+GFxUI/CONCEPT/Ace07_Desc	GFxUI/CONCEPT		ACE Chemicals	ACE化工厂
+GFxUI/CONCEPT/Ace10	GFxUI/CONCEPT		ACE CHEMICALS FACTORY	ACE化工厂
+GFxUI/CONCEPT/Ace10_Desc	GFxUI/CONCEPT		Exterior	外景
+GFxUI/CONCEPT/Bank02	GFxUI/CONCEPT		BANK OF GOTHAM	哥谭银行
+GFxUI/CONCEPT/Bank02_Desc	GFxUI/CONCEPT		Miagani Branch	米亚加尼分行
+GFxUI/CONCEPT/Bank03	GFxUI/CONCEPT		BANK HEIST	银行劫案
+GFxUI/CONCEPT/Bank03_Desc	GFxUI/CONCEPT		Bank of Gotham	哥谭银行
+GFxUI/CONCEPT/Batman01	GFxUI/CONCEPT		NIGHTMARE BATMAN	噩梦蝙蝠侠
+GFxUI/CONCEPT/Batman01_Desc	GFxUI/CONCEPT		Is It Real?	这是真的吗？
+GFxUI/CONCEPT/CityX01	GFxUI/CONCEPT		EVACUATION	疏散
+GFxUI/CONCEPT/CityX01_Desc	GFxUI/CONCEPT		Miagani Island	米亚加尼岛
+GFxUI/CONCEPT/CityX02	GFxUI/CONCEPT		GCT BUILDING	GCT大楼
+GFxUI/CONCEPT/CityX02_Desc	GFxUI/CONCEPT		Miagani Island	米亚加尼岛
+GFxUI/CONCEPT/CityX03	GFxUI/CONCEPT		LONE PROTECTOR	孤独的守护者
+GFxUI/CONCEPT/CityX03_Desc	GFxUI/CONCEPT		Miagani Island	米亚加尼岛
+GFxUI/CONCEPT/CityX04	GFxUI/CONCEPT		STANDING SENTINEL	伫立的哨兵
+GFxUI/CONCEPT/CityX04_Desc	GFxUI/CONCEPT		Pre-evacuation	疏散之前
+GFxUI/CONCEPT/CityX05	GFxUI/CONCEPT		NIGHT FLIGHT	夜航
+GFxUI/CONCEPT/CityX05_Desc	GFxUI/CONCEPT		By Mainland Bridge	大陆桥旁
+GFxUI/CONCEPT/CityX06	GFxUI/CONCEPT		GOTHAM SKYLINE	哥谭天际线
+GFxUI/CONCEPT/CityX06_Desc	GFxUI/CONCEPT		View From Mainland	从大陆眺望
+GFxUI/CONCEPT/Cityx07	GFxUI/CONCEPT		GRIDLOCKED	水泄不通
+GFxUI/CONCEPT/CityX07_Desc	GFxUI/CONCEPT		Railway Terminal	铁路总站
+GFxUI/CONCEPT/CityX08	GFxUI/CONCEPT		BAT’S EYE VIEW	蝙蝠视角
+GFxUI/CONCEPT/Cityx08_Desc	GFxUI/CONCEPT		Early Concept	早期概念
+GFxUI/CONCEPT/CityX09	GFxUI/CONCEPT		CITY LIVING	都市生活
+GFxUI/CONCEPT/CityX09_Desc	GFxUI/CONCEPT		Off Grand Avenue	格兰德大道旁
+GFxUI/CONCEPT/CityX10	GFxUI/CONCEPT		FLYING HIGH	高空飞行
+GFxUI/CONCEPT/CityX10_Desc	GFxUI/CONCEPT		Beneath Stagg’s Airship	斯塔格的飞艇下方
+GFxUI/CONCEPT/CityX11	GFxUI/CONCEPT		SURVEYING HIS DOMAIN	巡视他的领地
+GFxUI/CONCEPT/CityX11_Desc	GFxUI/CONCEPT		Grand Avenue	格兰德大道
+GFxUI/CONCEPT/CityX12	GFxUI/CONCEPT		ON THE SHOULDERS OF GIANTS	站在巨人的肩膀上
+GFxUI/CONCEPT/CityX12_Desc	GFxUI/CONCEPT		Bridge Concept	桥梁概念
+GFxUI/CONCEPT/CityY01	GFxUI/CONCEPT		FOUNDERS’ ISLAND	创始人岛
+GFxUI/CONCEPT/CityY01_Desc	GFxUI/CONCEPT		View From Miagani	从米亚加尼岛眺望
+GFxUI/CONCEPT/CityY02	GFxUI/CONCEPT		GOTHAM’S REBIRTH	哥谭重生
+GFxUI/CONCEPT/CityY02_Desc	GFxUI/CONCEPT		Founders’ Island	创始人岛
+GFxUI/CONCEPT/CityY03	GFxUI/CONCEPT		PENITENCE BRIDGE	忏悔桥
+GFxUI/CONCEPT/CityY03_Desc	GFxUI/CONCEPT		Founders’ Island	创始人岛
+GFxUI/CONCEPT/CityY04	GFxUI/CONCEPT		THE OLD CITY	旧城
+GFxUI/CONCEPT/CityY04_Desc	GFxUI/CONCEPT		Beneath Founders’	创始人岛地下
+GFxUI/CONCEPT/CityZ01	GFxUI/CONCEPT		BLEAKE ISLAND	布里克岛
+GFxUI/CONCEPT/CityZ01_Desc	GFxUI/CONCEPT		Occupation Concept	占领概念
+GFxUI/CONCEPT/CityZ02	GFxUI/CONCEPT		DISUSED WATERWAY	废弃水道
+GFxUI/CONCEPT/CityZ02_Desc	GFxUI/CONCEPT		Bleake Island	布里克岛
+GFxUI/CONCEPT/CityZ03	GFxUI/CONCEPT		ABANDONED	荒废
+GFxUI/CONCEPT/CityZ03_Desc	GFxUI/CONCEPT		Bleake Island	布里克岛
+GFxUI/CONCEPT/Clocktower01	GFxUI/CONCEPT		ORACLE’S HIDEOUT	神谕的藏身处
+GFxUI/CONCEPT/Clocktower01_Desc	GFxUI/CONCEPT		Gotham Clock Tower	哥谭钟楼
+GFxUI/CONCEPT/Clocktower02	GFxUI/CONCEPT		CLOCK TOWER	钟楼
+GFxUI/CONCEPT/Clocktower02_Desc	GFxUI/CONCEPT		Bleake Island	布里克岛
+GFxUI/CONCEPT/GCPD01	GFxUI/CONCEPT		SUPER-VILLAIN CELLS	超级反派牢房
+GFxUI/CONCEPT/GCPD01_Desc	GFxUI/CONCEPT		GCPD	GCPD
+GFxUI/CONCEPT/Hideout01	GFxUI/CONCEPT		ACCESS TUNNELS	通行隧道
+GFxUI/CONCEPT/Hideout01_Desc	GFxUI/CONCEPT		Arkham Knight HQ	阿卡姆骑士总部
+GFxUI/CONCEPT/Hideout02	GFxUI/CONCEPT		BRIEFING ROOM	简报室
+GFxUI/CONCEPT/Hideout02_Desc	GFxUI/CONCEPT		Arkham Knight HQ	阿卡姆骑士总部
+GFxUI/CONCEPT/Hideout03	GFxUI/CONCEPT		ROOFTOP CONFRONTATION	屋顶对峙
+GFxUI/CONCEPT/Hideout03_Desc	GFxUI/CONCEPT		Arkham Knight HQ	阿卡姆骑士总部
+GFxUI/CONCEPT/Hideout04	GFxUI/CONCEPT		HIDEOUT ENTRANCE	藏身处入口
+GFxUI/CONCEPT/Hideout04_Desc	GFxUI/CONCEPT		Arkham Knight HQ	阿卡姆骑士总部
+GFxUI/CONCEPT/Hideout05	GFxUI/CONCEPT		EXCAVATOR BATTLE	挖掘机之战
+GFxUI/CONCEPT/Hideout05_Desc	GFxUI/CONCEPT		Arkham Knight HQ	阿卡姆骑士总部
+GFxUI/CONCEPT/Hideout06	GFxUI/CONCEPT		FAN CONTROL ROOM	风扇控制室
+GFxUI/CONCEPT/Hideout06_Desc	GFxUI/CONCEPT		Arkham Knight HQ	阿卡姆骑士总部
+GFxUI/CONCEPT/Hideout07	GFxUI/CONCEPT		EXCAVATOR REVEAL	挖掘机登场
+GFxUI/CONCEPT/Hideout07_Desc	GFxUI/CONCEPT		Arkham Knight HQ	阿卡姆骑士总部
+GFxUI/CONCEPT/Ivy01	GFxUI/CONCEPT		BOTANICAL GARDENS	植物园
+GFxUI/CONCEPT/Ivy01_Desc	GFxUI/CONCEPT		Ivy Takeover	毒藤女占领
+GFxUI/CONCEPT/Ivy02	GFxUI/CONCEPT		IVY PLANTS	毒藤女的植物
+GFxUI/CONCEPT/Ivy02_Desc	GFxUI/CONCEPT		Combating Fear Toxin	对抗恐惧毒素
+GFxUI/CONCEPT/JokerBoss01	GFxUI/CONCEPT		ARKHAM ASYLUM	阿卡姆疯人院
+GFxUI/CONCEPT/JokerBoss01_Desc	GFxUI/CONCEPT		Main Hall	主厅
+GFxUI/CONCEPT/JokerBoss02	GFxUI/CONCEPT		CRIME ALLEY	犯罪巷
+GFxUI/CONCEPT/JokerBoss02_Desc	GFxUI/CONCEPT		Wayne Murder Crime Scene	韦恩夫妇谋杀案现场
+GFxUI/CONCEPT/JokerBoss03	GFxUI/CONCEPT		SCARECROW’S MEETING	稻草人的会议
+GFxUI/CONCEPT/JokerBoss03_Desc	GFxUI/CONCEPT		Arkham Asylum	阿卡姆疯人院
+GFxUI/CONCEPT/Movie01	GFxUI/CONCEPT		MOVIE SETS	电影布景
+GFxUI/CONCEPT/Movie01_Desc	GFxUI/CONCEPT		Panessa Studios	潘尼萨制片厂
+GFxUI/CONCEPT/Movie02	GFxUI/CONCEPT		GAME SHOW SET	游戏节目布景
+GFxUI/CONCEPT/Movie02_Desc	GFxUI/CONCEPT		Panessa Studios	潘尼萨制片厂
+GFxUI/CONCEPT/Movie04	GFxUI/CONCEPT		HAUNTED HOUSE SET	鬼屋布景
+GFxUI/CONCEPT/Movie04_Desc	GFxUI/CONCEPT		Panessa Studios	潘尼萨制片厂
+GFxUI/CONCEPT/Movie06	GFxUI/CONCEPT		QUARANTINE CELLS	隔离牢房
+GFxUI/CONCEPT/Movie06_Desc	GFxUI/CONCEPT		Panessa Studios	潘尼萨制片厂
+GFxUI/CONCEPT/Movie07	GFxUI/CONCEPT		PANESSA STUDIOS	潘尼萨制片厂
+GFxUI/CONCEPT/Movie07_Desc	GFxUI/CONCEPT		Exterior	外景
+GFxUI/CONCEPT/Penguin01	GFxUI/CONCEPT		PENGUIN WEAPONS CACHE	企鹅人武器库
+GFxUI/CONCEPT/Penguin01_Desc	GFxUI/CONCEPT		Converted Repair Shop	改造过的维修店
+GFxUI/CONCEPT/Pyg01	GFxUI/CONCEPT		PRETTY DOLLS PARLOR	漂亮娃娃美容院
+GFxUI/CONCEPT/Pyg01_Desc	GFxUI/CONCEPT		Professor Pyg’s Hideout	猪面教授的藏身处
+GFxUI/CONCEPT/RacetrackBurton01	GFxUI/CONCEPT		GOTHAM 1989	哥谭1989
+GFxUI/CONCEPT/RacetrackBurton01_Desc	GFxUI/CONCEPT		Movie Set Racetrack	电影布景赛道
+GFxUI/CONCEPT/RacetrackClassic01	GFxUI/CONCEPT		1960s TV SERIES BATMOBILE	1960年代电视剧版蝙蝠车
+GFxUI/CONCEPT/RacetrackClassic01_Desc	GFxUI/CONCEPT		Movie Set Racetrack	电影布景赛道
+GFxUI/CONCEPT/RacetrackTumbler01	GFxUI/CONCEPT		GOTHAM NARROWS	哥谭窄岛
+GFxUI/CONCEPT/RacetrackTumbler01_Desc	GFxUI/CONCEPT		2008 Tumbler Batmobile Racetrack	2008年Tumbler蝙蝠车赛道
+GFxUI/CONCEPT/RacetrackWaynetech01	GFxUI/CONCEPT		WAYNETECH TUNNELS	韦恩科技隧道
+GFxUI/CONCEPT/RacetrackWaynetech01_Desc	GFxUI/CONCEPT		Batmobile Test Track	蝙蝠车测试赛道
+GFxUI/CONCEPT/Riddler01	GFxUI/CONCEPT		RIDDLER ROBOT	谜语机器人
+GFxUI/CONCEPT/Riddler01_Desc	GFxUI/CONCEPT		Orphanage Main Hall	孤儿院主厅
+GFxUI/CONCEPT/Riddler03	GFxUI/CONCEPT		PINKNEY ORPHANAGE	平克尼孤儿院
+GFxUI/CONCEPT/Riddler03_Desc	GFxUI/CONCEPT		Exterior	外景
+GFxUI/CONCEPT/Riddler04	GFxUI/CONCEPT		RIDDLER PUZZLE ROOM	谜语人谜题室
+GFxUI/CONCEPT/Riddler04_Desc	GFxUI/CONCEPT		Pinkney Orphanage	平克尼孤儿院
+GFxUI/CONCEPT/Stagg01	GFxUI/CONCEPT		HUMAN TESTING	人体实验
+GFxUI/CONCEPT/Stagg01_Desc	GFxUI/CONCEPT		Stagg Airships	斯塔格飞艇
+GFxUI/CONCEPT/Stagg02	GFxUI/CONCEPT		STAGG AIRSHIPS	斯塔格飞艇
+GFxUI/CONCEPT/Stagg02_Desc	GFxUI/CONCEPT		Mooring near Wayne Tower	停泊在韦恩大厦附近
+GFxUI/CONCEPT/Stagg03	GFxUI/CONCEPT		OBSERVATION DECK	观景甲板
+GFxUI/CONCEPT/Stagg03_Desc	GFxUI/CONCEPT		Stagg Airships	斯塔格飞艇
+GFxUI/CONCEPT/Stagg04	GFxUI/CONCEPT		CLOUDBURST CHAMBER	云爆室
+GFxUI/CONCEPT/Stagg04_Desc	GFxUI/CONCEPT		Stagg Airships	斯塔格飞艇
+GFxUI/CONCEPT/WayneManor01	GFxUI/CONCEPT		WAYNE MANOR	韦恩庄园
+GFxUI/CONCEPT/WayneManor01_Desc	GFxUI/CONCEPT		The Press Awaits	媒体守候
+GFxUI/CONCEPT/WayneOffice01	GFxUI/CONCEPT		BRUCE WAYNE’S OFFICE	布鲁斯·韦恩的办公室
+GFxUI/CONCEPT/WayneOffice01_Desc	GFxUI/CONCEPT		Wayne Tower	韦恩大厦
+GFxUI/Concepts/BlackfireDesc	GFxUI/Concepts		Character Trophies & Bios	角色奖杯与人物档案
+GFxUI/Concepts/BlackfireTitle	GFxUI/Concepts		DEACON BLACKFIRE REWARDS UNLOCKED	黑火执事奖励已解锁
+GFxUI/Concepts/JokerDesc	GFxUI/Concepts		Bios & Audio Files	人物档案与音频文件
+GFxUI/Concepts/JokerTitle	GFxUI/Concepts		JOKER REWARDS UNLOCKED	小丑奖励已解锁
+GFxUI/Concepts/KnightfallDesc	GFxUI/Concepts		Concept Images, Character Trophies & Vehicle Trophies	概念图、角色奖杯与载具奖杯
+GFxUI/Concepts/KnightfallTitle	GFxUI/Concepts		KNIGHTFALL REWARDS UNLOCKED	骑士陨落奖励已解锁
+GFxUI/Concepts/ManBatDesc	GFxUI/Concepts		Character Trophies & Bios	角色奖杯与人物档案
+GFxUI/Concepts/ManBatTitle	GFxUI/Concepts		MAN-BAT REWARDS UNLOCKED	人蝠奖励已解锁
+GFxUI/Concepts/PygDesc	GFxUI/Concepts		Character Trophies, Bios & Audio Files	角色奖杯、人物档案与音频文件
+GFxUI/Concepts/PygTitle	GFxUI/Concepts		PROFESSOR PYG REWARDS UNLOCKED	猪面教授奖励已解锁
+GFxUI/Concepts/ScarecrowDesc	GFxUI/Concepts		Concept Images, Character Trophies, Bios & Vehicle Trophies	概念图、角色奖杯、人物档案与载具奖杯
+GFxUI/Concepts/ScarecrowTitle	GFxUI/Concepts		SCARECROW REWARDS UNLOCKED	稻草人奖励已解锁
+GFxUI/Concepts/Unlocked	GFxUI/Concepts		NEW CONCEPT ART UNLOCKED	已解锁新的概念图
+GFxUI/Showcase/AaronCash	GFxUI/Showcase		AARON CASH	亚伦·凯什
+GFxUI/Showcase/AaronCash_Desc	GFxUI/Showcase		GCPD Headquarters Operations Chief	GCPD总部行动主管
+GFxUI/Showcase/ACEWorker	GFxUI/Showcase		ACE WORKERS	ACE化工厂工人
+GFxUI/Showcase/ACEWorker_Desc	GFxUI/Showcase		Employee of Ace Chemicals	ACE化工厂员工
+GFxUI/Showcase/AKAirborneDrone	GFxUI/Showcase		SERPENT DRONE	巨蛇无人机
+GFxUI/Showcase/AKAirborneDrone_Desc	GFxUI/Showcase		Militia surveillance aircraft	民兵监视飞行器
+GFxUI/Showcase/AKAPC	GFxUI/Showcase		MILITIA APC	民兵装甲运兵车
+GFxUI/Showcase/AKAPC_Desc	GFxUI/Showcase		Transport for the militia’s senior command	民兵高级指挥层的座车
+GFxUI/Showcase/AKAttackChopper	GFxUI/Showcase		ARKHAM KNIGHT’S GUNSHIP	阿卡姆骑士的武装直升机
+GFxUI/Showcase/AKAttackChopper_Desc	GFxUI/Showcase		Automated attack aircraft	自动攻击飞行器
+GFxUI/Showcase/AKCheckpointCommander	GFxUI/Showcase		MILITIA CHECKPOINT COMMANDER	民兵检查站指挥官
+GFxUI/Showcase/AKCheckpointCommander_Desc	GFxUI/Showcase		Senior officer and checkpoint mine operator	高级军官兼检查站地雷操作员
+GFxUI/Showcase/AKCombatExpert	GFxUI/Showcase		COMBAT SPECIALISTS	格斗专家
+GFxUI/Showcase/AKCombatExpert_Desc	GFxUI/Showcase		Highly trained special forces militia unit	训练有素的民兵特种部队
+GFxUI/Showcase/AKCommanderTank	GFxUI/Showcase		CLOUDBURST TANK	云爆坦克
+GFxUI/Showcase/AKCommanderTank_Desc	GFxUI/Showcase		Arkham Knight’s assault vehicle	阿卡姆骑士的突击车辆
+GFxUI/Showcase/AKExcavator	GFxUI/Showcase		EXCAVATOR	挖掘机
+GFxUI/Showcase/AKExcavator_Desc	GFxUI/Showcase		Heavy construction vehicle	重型工程车辆
+GFxUI/Showcase/AKHeavyTank	GFxUI/Showcase		COBRA DRONE	眼镜蛇无人机
+GFxUI/Showcase/AKHeavyTank_Desc	GFxUI/Showcase		Militia heavy armor tank	民兵重装甲坦克
+GFxUI/Showcase/AKHumvee	GFxUI/Showcase		ARMORED VEHICLE	装甲车
+GFxUI/Showcase/AKHumvee_Desc	GFxUI/Showcase		Militia personnel transport	民兵人员运输车
+GFxUI/Showcase/AKInvisibilitySuit	GFxUI/Showcase		ARKHAM KNIGHT’S PERSONAL GUARD	阿卡姆骑士的私人卫队
+GFxUI/Showcase/AKInvisibilitySuit_Desc	GFxUI/Showcase		Combat bodysuit renders the wearer invisible to Detective Mode	战斗紧身衣能让穿着者在侦探模式中隐形
+GFxUI/Showcase/AKLightTank	GFxUI/Showcase		RATTLER DRONE	响尾蛇无人机
+GFxUI/Showcase/AKLightTank_Desc	GFxUI/Showcase		Militia assault tank	民兵突击坦克
+GFxUI/Showcase/AKLightTankArmour	GFxUI/Showcase		DIAMONDBACK DRONE	菱斑蛇无人机
+GFxUI/Showcase/AKLightTankArmour_Desc	GFxUI/Showcase		Armored infantry tank	装甲步兵坦克
+GFxUI/Showcase/AKLightTankDoubleBarrel	GFxUI/Showcase		TWIN RATTLER DRONE	双管响尾蛇无人机
+GFxUI/Showcase/AKLightTankDoubleBarrel_Desc	GFxUI/Showcase		Heavy fire support tank	重火力支援坦克
+GFxUI/Showcase/AKLightTankMissile	GFxUI/Showcase		MAMBA DRONE	曼巴无人机
+GFxUI/Showcase/AKLightTankMissile_Desc	GFxUI/Showcase		Mobile missile platform	移动导弹平台
+GFxUI/Showcase/AKMilitia	GFxUI/Showcase		MILITIA	民兵
+GFxUI/Showcase/AKMilitia_Desc	GFxUI/Showcase		Gotham City’s occupying force	哥谭市的占领军
+GFxUI/Showcase/AKMiniGunner	GFxUI/Showcase		MINI-GUNNERS	转管机枪手
+GFxUI/Showcase/AKMiniGunner_Desc	GFxUI/Showcase		Militia heavy weapons unit	民兵重武器部队
+GFxUI/Showcase/AKMiniPredatorDrone	GFxUI/Showcase		BOA SENTRY DRONE	巨蚺哨戒无人机
+GFxUI/Showcase/AKMiniPredatorDrone_Desc	GFxUI/Showcase		Remote control surveillance device	遥控监视装置
+GFxUI/Showcase/AKMissileLauncher	GFxUI/Showcase		PYTHON DRONE	巨蟒无人机
+GFxUI/Showcase/AKMissileLauncher_Desc	GFxUI/Showcase		Static missile platform	固定式导弹平台
+GFxUI/Showcase/AKMultiWeapon	GFxUI/Showcase		MILITIA BRUTE WEAPONS EXPERT	民兵壮汉武器专家
+GFxUI/Showcase/AKMultiWeapon_Desc	GFxUI/Showcase		Arm-blade, shield and electroshock capabilities	具备臂刃、盾牌和电击能力
+GFxUI/Showcase/AKPredatorDrone	GFxUI/Showcase		DRAGON DRONE	飞龙无人机
+GFxUI/Showcase/AKPredatorDrone_Desc	GFxUI/Showcase		Rapid assault aircraft	快速突击飞行器
+GFxUI/Showcase/AKRadar	GFxUI/Showcase		MILITIA RADAR	民兵雷达
+GFxUI/Showcase/AKRadar_Desc	GFxUI/Showcase		Used to track the Batmobile	用于追踪蝙蝠车
+GFxUI/Showcase/AKRedhood	GFxUI/Showcase		RED HOOD	红头罩
+GFxUI/Showcase/AKRedhood_Desc	GFxUI/Showcase		Vigilante and secret identity of Jason Todd	义警，杰森·托德的秘密身份
+GFxUI/Showcase/AKRelayDrone	GFxUI/Showcase		RELAY DRONE	中继无人机
+GFxUI/Showcase/AKRelayDrone_Desc	GFxUI/Showcase		Data transfer aircraft	数据传输飞行器
+GFxUI/Showcase/AlbertKing	GFxUI/Showcase		ALBERT KING	阿尔伯特·金
+GFxUI/Showcase/AlbertKing_Desc	GFxUI/Showcase		Joker infected and former champion boxer AKA The Gotham Goliath	小丑感染者，前拳击冠军，绰号“哥谭歌利亚”
+GFxUI/Showcase/Alfred	GFxUI/Showcase		ALFRED PENNYWORTH	阿尔弗雷德·潘尼沃斯
+GFxUI/Showcase/Alfred_Desc	GFxUI/Showcase		Employee of the Wayne Estate and butler to Bruce Wayne	受雇于韦恩家，布鲁斯·韦恩的管家
+GFxUI/Showcase/ArkhamKnight	GFxUI/Showcase		ARKHAM KNIGHT	阿卡姆骑士
+GFxUI/Showcase/ArkhamKnight_Desc	GFxUI/Showcase		Leader of the occupying militia force	民兵占领军的首领
+GFxUI/Showcase/Azrael	GFxUI/Showcase		AZRAEL	死亡天使
+GFxUI/Showcase/Azrael_Desc	GFxUI/Showcase		Protector for The Order of St Dumas	圣杜马教团的守护者
+GFxUI/Showcase/Batman1970	GFxUI/Showcase		1970s BATMAN SKIN	1970年代版蝙蝠侠皮肤
+GFxUI/Showcase/Batman1970_Desc	GFxUI/Showcase		Back in blue	重回蓝色
+GFxUI/Showcase/Batman1stAppear	GFxUI/Showcase		1ST APPEARANCE BATMAN SKIN	初次登场版蝙蝠侠皮肤
+GFxUI/Showcase/Batman1stAppear_Desc	GFxUI/Showcase		1939 Style	1939年款
+GFxUI/Showcase/BatmanA	GFxUI/Showcase		BATMAN	蝙蝠侠
+GFxUI/Showcase/BatmanA_Desc	GFxUI/Showcase		YEARS OF TRAINING AND LOTS OF MONEY	多年的训练，加上很多钱
+GFxUI/Showcase/BatmanAsylum	GFxUI/Showcase		ORIGINAL ARKHAM BATMAN SKIN	初代阿卡姆蝙蝠侠皮肤
+GFxUI/Showcase/BatmanAsylum_Desc	GFxUI/Showcase		Where it began	一切开始的地方
+GFxUI/Showcase/BatmanB	GFxUI/Showcase		BATMAN UNMASKED	摘下面具的蝙蝠侠
+GFxUI/Showcase/BatmanB_Desc	GFxUI/Showcase		THE MAN BEHIND THE MASK	面具背后的人
+GFxUI/Showcase/BatmanBeyond	GFxUI/Showcase		BATMAN BEYOND SKIN	未来蝙蝠侠皮肤
+GFxUI/Showcase/BatmanBeyond_Desc	GFxUI/Showcase		2039 Style	2039年款
+GFxUI/Showcase/BatmanBurton	GFxUI/Showcase		1989 MOVIE BATMAN SKIN	1989年电影版蝙蝠侠皮肤
+GFxUI/Showcase/BatmanBurton_Desc	GFxUI/Showcase		Nice outfit	这身行头不错
+GFxUI/Showcase/BatmanClassicTV	GFxUI/Showcase		CLASSIC TV SERIES BATMAN SKIN	经典电视剧版蝙蝠侠皮肤
+GFxUI/Showcase/BatmanClassicTV_Desc	GFxUI/Showcase		The Batphone’s ringing	蝙蝠电话响了
+GFxUI/Showcase/BatmanDarkKnight	GFxUI/Showcase		2008 MOVIE BATMAN SKIN	2008年电影版蝙蝠侠皮肤
+GFxUI/Showcase/BatmanDarkKnight_Desc	GFxUI/Showcase		He’s not wearing hockey pads	他穿的可不是冰球护具
+GFxUI/Showcase/BatmanDKReturns	GFxUI/Showcase		DARK KNIGHT RETURNS BATMAN SKIN	《黑暗骑士归来》版蝙蝠侠皮肤
+GFxUI/Showcase/BatmanDKReturns_desc	GFxUI/Showcase		Still fits	依然合身
+GFxUI/Showcase/BatmanDKVariant	GFxUI/Showcase		ARKHAM ORIGINS BATMAN SKIN	《阿卡姆起源》版蝙蝠侠皮肤
+GFxUI/Showcase/BatmanDKVariant_Desc	GFxUI/Showcase		The early years	早年岁月
+GFxUI/Showcase/BatmanEarth2	GFxUI/Showcase		EARTH 2 DARK KNIGHT SKIN	地球2黑暗骑士皮肤
+GFxUI/Showcase/BatmanEarth2_Desc	GFxUI/Showcase		Worn by Thomas Wayne	托马斯·韦恩穿过
+GFxUI/Showcase/BatmanFlashParadox	GFxUI/Showcase		BATMAN FLASHPOINT SKIN	《闪点》版蝙蝠侠皮肤
+GFxUI/Showcase/BatmanFlashParadox_Desc	GFxUI/Showcase		Like father, like son	有其父必有其子
+GFxUI/Showcase/BatmanGothamKnight	GFxUI/Showcase		ANIME BATMAN SKIN	动漫版蝙蝠侠皮肤
+GFxUI/Showcase/BatmanGothamKnight_Desc	GFxUI/Showcase		Field Tested	经过实地测试
+GFxUI/Showcase/BatmanInc	GFxUI/Showcase		BATMAN INC. SKIN	《蝙蝠侠群英会》版蝙蝠侠皮肤
+GFxUI/Showcase/BatmanInc_Desc	GFxUI/Showcase		Going Global	走向全球
+GFxUI/Showcase/BatmanJusticel3000	GFxUI/Showcase		JUSTICE LEAGUE 3000 BATMAN SKIN	《正义联盟3000》版蝙蝠侠皮肤
+GFxUI/Showcase/BatmanJusticel3000_Desc	GFxUI/Showcase		New suit, old genes	新战衣，旧基因
+GFxUI/Showcase/BatmanMK2	GFxUI/Showcase		BATSUIT V7.43	蝙蝠战衣 V7.43
+GFxUI/Showcase/BatmanMK2_Desc	GFxUI/Showcase		Post Arkham City	阿卡姆之城之后
+GFxUI/Showcase/BatmanMK8	GFxUI/Showcase		BATSUIT V8.03	蝙蝠战衣 V8.03
+GFxUI/Showcase/BatmanMK8_Desc	GFxUI/Showcase		A new suit for a new enemy	新战衣，迎战新敌人
+GFxUI/Showcase/BatmanNew52	GFxUI/Showcase		NEW 52 BATMAN SKIN	新52版蝙蝠侠皮肤
+GFxUI/Showcase/BatmanNew52_Desc	GFxUI/Showcase		Contemporary fashion	当代时尚
+GFxUI/Showcase/BatmanNoel	GFxUI/Showcase		BATMAN NOEL SKIN	《蝙蝠侠：诺埃尔》版蝙蝠侠皮肤
+GFxUI/Showcase/BatmanNoel_Desc	GFxUI/Showcase		Merry Christmas	圣诞快乐
+GFxUI/Showcase/BatmanPre52	GFxUI/Showcase		ICONIC GREY & BLACK BATMAN SKIN	经典灰黑蝙蝠侠皮肤
+GFxUI/Showcase/BatmanPre52_Desc	GFxUI/Showcase		Heir to the cowl	头罩继承者
+GFxUI/Showcase/BatmanPristine	GFxUI/Showcase		BATSUIT V8.04	蝙蝠战衣 V8.04
+GFxUI/Showcase/BatmanPristine_Desc	GFxUI/Showcase		Pristine Edition - Resistant to wear and tear	崭新版 - 不会磨损破旧
+GFxUI/Showcase/BatmanSnyder	GFxUI/Showcase		2016 BATMAN V SUPERMAN BATMAN SKIN	2016年《蝙蝠侠大战超人》版蝙蝠侠皮肤
+GFxUI/Showcase/BatmanSnyder_Desc	GFxUI/Showcase		New threads	新行头
+GFxUI/Showcase/BatmanTheBatman	GFxUI/Showcase		THE BATMAN SKIN - 2022	新蝙蝠侠皮肤 - 2022
+GFxUI/Showcase/BatmanTheBatman_Desc	GFxUI/Showcase		I am the shadows.	我就是暗影。
+GFxUI/Showcase/BatmanUnmasked	GFxUI/Showcase		BATMAN UNMASKED	摘下面具的蝙蝠侠
+GFxUI/Showcase/BatmanUnmasked_Desc	GFxUI/Showcase		The Dark Knight’s true identity revealed as Bruce Wayne	黑暗骑士的真实身份曝光：布鲁斯·韦恩
+GFxUI/Showcase/BatmanZurEnArrh	GFxUI/Showcase		ZUR EN ARRH BATMAN SKIN	Zur-En-Arrh蝙蝠侠皮肤
+GFxUI/Showcase/BatmanZurEnArrh_Desc	GFxUI/Showcase		Back-up personality. Use with caution.	备用人格。请谨慎使用。
+GFxUI/Showcase/Batmobile	GFxUI/Showcase		BATMOBILE	蝙蝠车
+GFxUI/Showcase/Batmobile1966	GFxUI/Showcase		BATMOBILE 1966	1966年蝙蝠车
+GFxUI/Showcase/Batmobile1966_Desc	GFxUI/Showcase		Blast from the past	昔日重现
+GFxUI/Showcase/Batmobile_Desc	GFxUI/Showcase		Be the Batman	成为蝙蝠侠
+GFxUI/Showcase/BatmobileAsylum	GFxUI/Showcase		ORIGINAL ARKHAM BATMOBILE	初代阿卡姆蝙蝠车
+GFxUI/Showcase/BatmobileAsylum_Desc	GFxUI/Showcase		Low mileage	里程数很低
+GFxUI/Showcase/BatmobileBurton	GFxUI/Showcase		1989 MOVIE BATMOBILE	1989年电影版蝙蝠车
+GFxUI/Showcase/BatmobileBurton_Desc	GFxUI/Showcase		A wonderful toy	一件绝妙的玩具
+GFxUI/Showcase/BatmobileClassic	GFxUI/Showcase		1960S TV SERIES BATMOBILE	1960年代电视剧版蝙蝠车
+GFxUI/Showcase/BatmobileClassic_Desc	GFxUI/Showcase		1960s Style	1960年代款
+GFxUI/Showcase/BatmobileComic	GFxUI/Showcase		1970S BATMAN THEMED BATMOBILE SKIN	1970年代蝙蝠侠主题蝙蝠车皮肤
+GFxUI/Showcase/BatmobileComic_Desc	GFxUI/Showcase		Retro ride	复古座驾
+GFxUI/Showcase/BatmobileJokerfied	GFxUI/Showcase		JOKERMOBILE	小丑车
+GFxUI/Showcase/BatmobileJokerfied_Desc	GFxUI/Showcase		Not hallucinating anymore	这次不是幻觉
+GFxUI/Showcase/BatmobileMK2	GFxUI/Showcase		BATMOBILE MK II	蝙蝠车 Mk II
+GFxUI/Showcase/BatmobileMK2_Desc	GFxUI/Showcase		Who needs paint?	谁还需要喷漆？
+GFxUI/Showcase/BatmobilePrototype	GFxUI/Showcase		PROTOTYPE BATMOBILE	蝙蝠车原型
+GFxUI/Showcase/BatmobilePrototype_Desc	GFxUI/Showcase		Version 0.5 of the modern design	现代设计的0.5版
+GFxUI/Showcase/BatmobileRedRobin	GFxUI/Showcase		ROBIN THEMED BATMOBILE SKIN	罗宾主题蝙蝠车皮肤
+GFxUI/Showcase/BatmobileRedRobin_Desc	GFxUI/Showcase		Boy racer	飙车小子
+GFxUI/Showcase/BatmobileRiddler	GFxUI/Showcase		RIDDLER THEMED BATMOBILE SKIN	谜语人主题蝙蝠车皮肤
+GFxUI/Showcase/BatmobileRiddler_Desc	GFxUI/Showcase		Enigmatic	谜一般的
+GFxUI/Showcase/BatmobileRocksteady	GFxUI/Showcase		ROCKSTEADY THEMED BATMOBILE SKIN	ROCKSTEADY主题蝙蝠车皮肤
+GFxUI/Showcase/BatmobileRocksteady_Desc	GFxUI/Showcase		Vanity plated	个性车牌
+GFxUI/Showcase/Batmobiles	GFxUI/Showcase		BATMOBILES	蝙蝠车
+GFxUI/Showcase/BatmobileSnyder	GFxUI/Showcase		2016 BATMAN V SUPERMAN BATMOBILE	2016年《蝙蝠侠大战超人》版蝙蝠车
+GFxUI/Showcase/BatmobileSnyder_Desc	GFxUI/Showcase		Do you speed? You will	你会飙车吗？你会的
+GFxUI/Showcase/BatmobileTumbler	GFxUI/Showcase		2008 TUMBLER BATMOBILE	2008年Tumbler蝙蝠车
+GFxUI/Showcase/BatmobileTumbler_Desc	GFxUI/Showcase		It comes in black	有黑色款
+GFxUI/Showcase/Batpod	GFxUI/Showcase		BATPOD	蝙蝠舱
+GFxUI/Showcase/Batpod_Desc	GFxUI/Showcase		Used for the aerial delivery of supplies	用于空投补给
+GFxUI/Showcase/Batwing	GFxUI/Showcase		BATWING	蝙蝠战机
+GFxUI/Showcase/Batwing_Desc	GFxUI/Showcase		Assault and reconnaissance aircraft	突击与侦察飞机
+GFxUI/Showcase/BlackfireCult	GFxUI/Showcase		CULT MEMBERS	邪教成员
+GFxUI/Showcase/BlackfireCult_Desc	GFxUI/Showcase		Recruited by Deacon Blackfire	由黑火执事招募
+GFxUI/Showcase/Catwoman	GFxUI/Showcase		CATWOMAN	猫女
+GFxUI/Showcase/Catwoman90s	GFxUI/Showcase		1990s CATWOMAN SKIN	1990年代版猫女皮肤
+GFxUI/Showcase/Catwoman90s_Desc	GFxUI/Showcase		Purrfect	喵得完美
+GFxUI/Showcase/Catwoman_Desc	GFxUI/Showcase		Master thief AKA Selina Kyle	神偷，真名瑟琳娜·凯尔
+GFxUI/Showcase/CatwomanClassicTV	GFxUI/Showcase		CLASSIC TV SERIES CATWOMAN SKIN	经典电视剧版猫女皮肤
+GFxUI/Showcase/CatwomanClassicTV_Desc	GFxUI/Showcase		Meow	喵
+GFxUI/Showcase/Characters	GFxUI/Showcase		CHARACTERS	角色
+GFxUI/Showcase/Chimp	GFxUI/Showcase		PRIMATES	灵长类动物
+GFxUI/Showcase/Chimp_Desc	GFxUI/Showcase		Stagg test subjects	斯塔格的实验对象
+GFxUI/Showcase/ChristinaBell	GFxUI/Showcase		CHRISTINA BELL	克里斯蒂娜·贝尔
+GFxUI/Showcase/ChristinaBell_Desc	GFxUI/Showcase		Joker infected and former executive of Queen Industries	小丑感染者，前奎恩工业高管
+GFxUI/Showcase/Civilian	GFxUI/Showcase		CIVILIANS	平民
+GFxUI/Showcase/Civilian_Desc	GFxUI/Showcase		Inhabitants of Gotham	哥谭居民
+GFxUI/Showcase/DeaconBlackfire	GFxUI/Showcase		DEACON BLACKFIRE	黑火执事
+GFxUI/Showcase/DeaconBlackfire_Desc	GFxUI/Showcase		Cult leader and religious zealot	邪教头目，宗教狂热分子
+GFxUI/Showcase/Deathstroke	GFxUI/Showcase		DEATHSTROKE	丧钟
+GFxUI/Showcase/Deathstroke_Desc	GFxUI/Showcase		Premier Assassin AKA Slade Wilson	顶尖刺客，真名斯莱德·威尔逊
+GFxUI/Showcase/DemonCivilian	GFxUI/Showcase		DEMON	恶魔
+GFxUI/Showcase/DemonCivilian_Desc	GFxUI/Showcase		The hallucinatory effects of fear toxin exposure	接触恐惧毒素产生的幻觉
+GFxUI/Showcase/DLCBatmanComplete	GFxUI/Showcase		BATSUIT V8.05	蝙蝠战衣 V8.05
+GFxUI/Showcase/DLCBatmanComplete_Desc	GFxUI/Showcase		Prestige Edition - for those who give 240%	尊享版 - 献给付出240%的人
+GFxUI/Showcase/DLCHarleyQuinn	GFxUI/Showcase		HARLEY QUINN	哈莉·奎茵
+GFxUI/Showcase/DLCHarleyQuinn_Desc	GFxUI/Showcase		Psychiatrist turned super-villain AKA Dr. Harleen Frances Quinzel, M.D.	从精神科医生变成超级反派，真名哈琳·弗朗西丝·奎泽尔医学博士
+GFxUI/Showcase/DLCHarleyQuinnBT	GFxUI/Showcase		CLASSIC HARLEY QUINN SKIN	经典哈莉·奎茵皮肤
+GFxUI/Showcase/DLCHarleyQuinnBT_Desc	GFxUI/Showcase		Clown Princess	小丑公主
+GFxUI/Showcase/DLCKillerCroc	GFxUI/Showcase		KILLER CROC	杀手鳄
+GFxUI/Showcase/DLCKillerCroc_Desc	GFxUI/Showcase		Cannibalistic murderer Waylon Jones	食人杀人魔韦伦·琼斯
+GFxUI/Showcase/DLCLOA_Loyalists	GFxUI/Showcase		LOYALIST ASSASSINS	忠诚派刺客
+GFxUI/Showcase/DLCLOA_Loyalists_Desc	GFxUI/Showcase		Ra’s al Ghul’s faithful warriors	拉斯·阿勒古尔的忠实战士
+GFxUI/Showcase/DLCLOA_Rebels	GFxUI/Showcase		REBEL ASSASSINS	反叛派刺客
+GFxUI/Showcase/DLCLOA_Rebels_Desc	GFxUI/Showcase		League Of Assassin Rebels	刺客联盟反叛派
+GFxUI/Showcase/DLCLOA_Thugs	GFxUI/Showcase		LEAGUE OF ASSASSINS INITIATES	刺客联盟新成员
+GFxUI/Showcase/DLCLOA_Thugs_Desc	GFxUI/Showcase		Novice Assassins	见习刺客
+GFxUI/Showcase/DLCMadHatter	GFxUI/Showcase		MAD HATTER	疯帽匠
+GFxUI/Showcase/DLCMadHatter_Desc	GFxUI/Showcase		Master of mind control AKA Jervis Tetch	精神控制大师，真名杰维斯·泰奇
+GFxUI/Showcase/DLCMr_Freeze	GFxUI/Showcase		MR. FREEZE	急冻人
+GFxUI/Showcase/DLCMr_Freeze_Desc	GFxUI/Showcase		Genius scientist, husband of Nora Fries	天才科学家，诺拉·弗莱斯的丈夫
+GFxUI/Showcase/DLCNora	GFxUI/Showcase		NORA FRIES	诺拉·弗莱斯
+GFxUI/Showcase/DLCNora_Desc	GFxUI/Showcase		Terminally ill wife of Mr. Freeze	急冻人身患绝症的妻子
+GFxUI/Showcase/DLCNyssa_Raatko	GFxUI/Showcase		NYSSA RAATKO	妮莎·拉特科
+GFxUI/Showcase/DLCNyssa_Raatko_Desc	GFxUI/Showcase		Leader of League Of Assassins rebel faction	刺客联盟反叛派首领
+GFxUI/Showcase/DLCPrison_Guards	GFxUI/Showcase		IRON HEIGHTS GUARDS	铁之峰狱警
+GFxUI/Showcase/DLCPrison_Guards_Desc	GFxUI/Showcase		Airship prison security	监狱飞艇保安
+GFxUI/Showcase/DLCPrisoners	GFxUI/Showcase		IRON HEIGHTS PRISONERS	铁之峰囚犯
+GFxUI/Showcase/DLCPrisoners_Desc	GFxUI/Showcase		Airship captives	飞艇上的在押犯人
+GFxUI/Showcase/DLCRas_Al_Ghul	GFxUI/Showcase		RA’S AL GHUL	拉斯·阿勒古尔
+GFxUI/Showcase/DLCRas_Al_Ghul_Desc	GFxUI/Showcase		Leader of the League Of Assassins	刺客联盟首领
+GFxUI/Showcase/DLCRedHood	GFxUI/Showcase		RED HOOD	红头罩
+GFxUI/Showcase/DLCRedHood_Desc	GFxUI/Showcase		Vigilante and former Robin AKA Jason Todd	义警，前任罗宾，真名杰森·托德
+GFxUI/Showcase/DLCRedHoodAK	GFxUI/Showcase		ARKHAM KNIGHT	阿卡姆骑士
+GFxUI/Showcase/DLCRedHoodAK_Desc	GFxUI/Showcase		Militia Commander	民兵指挥官
+GFxUI/Showcase/Dollotrons	GFxUI/Showcase		DOLLOTRONS	玩偶人
+GFxUI/Showcase/Dollotrons_Desc	GFxUI/Showcase		Professor Pyg victims	猪面教授的受害者
+GFxUI/Showcase/DumpsterTruck	GFxUI/Showcase		HELL’S GATE REFUSE TRUCK	地狱门垃圾车
+GFxUI/Showcase/DumpsterTruck_Desc	GFxUI/Showcase		Two-Face crew heist vehicle	双面人团伙的作案车辆
+GFxUI/Showcase/EpilogueFamily	GFxUI/Showcase		FAMILY	一家人
+GFxUI/Showcase/EpilogueFamily_Desc	GFxUI/Showcase		Wealthy citizens	富有的市民
+GFxUI/Showcase/Excavator	GFxUI/Showcase		EXCAVATOR	挖掘机
+GFxUI/Showcase/Excavator_Desc	GFxUI/Showcase		If you see this thing… RUN!	看见这东西……快跑！
+GFxUI/Showcase/Firefly	GFxUI/Showcase		FIREFLY	萤火虫
+GFxUI/Showcase/Firefly_Desc	GFxUI/Showcase		Pyromaniac and arsonist AKA Garfield Lynns	纵火狂，真名加菲尔德·林斯
+GFxUI/Showcase/Firemen	GFxUI/Showcase		FIREFIGHTERS	消防员
+GFxUI/Showcase/Firemen_Desc	GFxUI/Showcase		Members of the Gotham City Fire Department	哥谭市消防局成员
+GFxUI/Showcase/GCPDFemale	GFxUI/Showcase		ARMED POLICE	武装警察
+GFxUI/Showcase/GCPDFemale_Desc	GFxUI/Showcase		GCPD Tactical Weapons Unit	GCPD战术武器小队
+GFxUI/Showcase/GCPDMale	GFxUI/Showcase		POLICE OFFICERS	警察
+GFxUI/Showcase/GCPDMale_Desc	GFxUI/Showcase		Members of the Gotham City Police Department	GCPD成员
+GFxUI/Showcase/Gordon	GFxUI/Showcase		JIM GORDON	吉姆·戈登
+GFxUI/Showcase/Gordon_Desc	GFxUI/Showcase		Gotham City Police Commissioner	GCPD局长
+GFxUI/Showcase/HarleyArmoured	GFxUI/Showcase		BRUTES	壮汉
+GFxUI/Showcase/HarleyArmoured_Desc	GFxUI/Showcase		The biggest and toughest of Harley’s men	哈莉手下最高大、最强悍的人
+GFxUI/Showcase/HarleyMinigun	GFxUI/Showcase		MINI-GUN BRUTES	转管机枪壮汉
+GFxUI/Showcase/HarleyMinigun_Desc	GFxUI/Showcase		Harley’s frontline firepower	哈莉的前线火力
+GFxUI/Showcase/HarleyQuinn	GFxUI/Showcase		HARLEY QUINN	哈莉·奎茵
+GFxUI/Showcase/HarleyQuinn_Desc	GFxUI/Showcase		Former accomplice of the Joker AKA Dr. Harleen Quinzel	小丑的前同伙，真名哈琳·奎泽尔医生
+GFxUI/Showcase/HarleyThug	GFxUI/Showcase		THUGS	混混
+GFxUI/Showcase/HarleyThug_Desc	GFxUI/Showcase		Harley Quinn’s henchmen	哈莉·奎茵的手下
+GFxUI/Showcase/HenryAdams	GFxUI/Showcase		HENRY ADAMS	亨利·亚当斯
+GFxUI/Showcase/HenryAdams_Desc	GFxUI/Showcase		Joker infected and headmaster of the McCallum Academy	小丑感染者，麦卡伦学院校长
+GFxUI/Showcase/Hush	GFxUI/Showcase		HUSH	缄默
+GFxUI/Showcase/Hush_Desc	GFxUI/Showcase		Adversary of Bruce Wayne AKA Thomas Elliot	布鲁斯·韦恩的敌人，真名托马斯·埃利奥特
+GFxUI/Showcase/JackRyder	GFxUI/Showcase		JACK RYDER	杰克·莱德
+GFxUI/Showcase/JackRyder_Desc	GFxUI/Showcase		Journalist and former talk show host	记者，前脱口秀主持人
+GFxUI/Showcase/JasonToddRobin	GFxUI/Showcase		JASON TODD	杰森·托德
+GFxUI/Showcase/JasonToddRobin_Desc	GFxUI/Showcase		Deceased former Robin	已故的前任罗宾
+GFxUI/Showcase/JohnnyCharisma	GFxUI/Showcase		JOHNNY CHARISMA	约翰尼·卡里斯玛
+GFxUI/Showcase/JohnnyCharisma_Desc	GFxUI/Showcase		Joker infected and entertainer AKA Jonathan Browne	小丑感染者，艺人，真名乔纳森·布朗
+GFxUI/Showcase/Joker	GFxUI/Showcase		JOKER	小丑
+GFxUI/Showcase/Joker_Desc	GFxUI/Showcase		Batman’s arch nemesis	蝙蝠侠的宿敌
+GFxUI/Showcase/JokerSick	GFxUI/Showcase		SICK JOKER	病中的小丑
+GFxUI/Showcase/JokerSick_Desc	GFxUI/Showcase		Suffering the effects of Titan overdose	饱受泰坦过量之苦
+GFxUI/Showcase/JokerYoung	GFxUI/Showcase		YOUNG JOKER	年轻的小丑
+GFxUI/Showcase/JokerYoung_Desc	GFxUI/Showcase		The Clown Prince of Crime	犯罪界的小丑王子
+GFxUI/Showcase/KirkLangstrom	GFxUI/Showcase		KIRK LANGSTROM	柯克·朗斯托姆
+GFxUI/Showcase/KirkLangstrom_Desc	GFxUI/Showcase		Scientist specializing in chiropterology	专攻翼手目动物的科学家
+GFxUI/Showcase/LuciusFox	GFxUI/Showcase		LUCIUS FOX	卢修斯·福克斯
+GFxUI/Showcase/LuciusFox_Desc	GFxUI/Showcase		CEO of Wayne Enterprises	韦恩企业首席执行官
+GFxUI/Showcase/Manbat	GFxUI/Showcase		MAN-BAT	人蝠
+GFxUI/Showcase/Manbat_Desc	GFxUI/Showcase		Formerly Dr. Kirk Langstrom	原为柯克·朗斯托姆博士
+GFxUI/Showcase/Nightwing	GFxUI/Showcase		NIGHTWING	夜翼
+GFxUI/Showcase/Nightwing_Desc	GFxUI/Showcase		Blüdhaven crime fighter AKA Dick Grayson	布鲁德海文的打击犯罪者，真名迪克·格雷森
+GFxUI/Showcase/NightwingArkhamCity	GFxUI/Showcase		ORIGINAL ARKHAM NIGHTWING SKIN	初代阿卡姆夜翼皮肤
+GFxUI/Showcase/NightwingArkhamCity_Desc	GFxUI/Showcase		City boy	都市小子
+GFxUI/Showcase/NightwingNew52	GFxUI/Showcase		NEW 52 NIGHTWING SKIN	新52版夜翼皮肤
+GFxUI/Showcase/NightwingNew52_Desc	GFxUI/Showcase		Blüdhaven Red	布鲁德海文红
+GFxUI/Showcase/Oracle	GFxUI/Showcase		ORACLE	神谕
+GFxUI/Showcase/Oracle_Desc	GFxUI/Showcase		Batman sidekick AKA Barbara Gordon	蝙蝠侠的搭档，真名芭芭拉·戈登
+GFxUI/Showcase/Paramedic	GFxUI/Showcase		PARAMEDICS	急救员
+GFxUI/Showcase/Paramedic_Desc	GFxUI/Showcase		Members of Gotham City emergency services	哥谭市急救部门成员
+GFxUI/Showcase/Penguin	GFxUI/Showcase		PENGUIN	企鹅人
+GFxUI/Showcase/Penguin_Desc	GFxUI/Showcase		Gotham crime lord AKA Oswald Cobblepot	哥谭犯罪头目，真名奥斯瓦尔德·科波特
+GFxUI/Showcase/PenguinArmoured	GFxUI/Showcase		PENGUIN BRUTES	企鹅人壮汉
+GFxUI/Showcase/PenguinArmoured_Desc	GFxUI/Showcase		The biggest and toughest of Penguin’s men	企鹅人手下最高大、最强悍的人
+GFxUI/Showcase/PenguinThug	GFxUI/Showcase		PENGUIN THUGS	企鹅人混混
+GFxUI/Showcase/PenguinThug_Desc	GFxUI/Showcase		Recruited from Gotham’s criminal underworld	从哥谭黑道招募
+GFxUI/Showcase/PenguinVan	GFxUI/Showcase		NORTH REFRIGERATION TRUCK	北极制冷货车
+GFxUI/Showcase/PenguinVan_Desc	GFxUI/Showcase		Penguin’s weapons transport	企鹅人的武器运输车
+GFxUI/Showcase/Players	GFxUI/Showcase		PLAYERS	玩家角色
+GFxUI/Showcase/PoisonIvy	GFxUI/Showcase		POISON IVY	毒藤女
+GFxUI/Showcase/PoisonIvy_Desc	GFxUI/Showcase		Metahuman formerly known as Dr. Pamela Isley	超能力者，原为帕梅拉·艾斯利博士
+GFxUI/Showcase/PoliceCar	GFxUI/Showcase		POLICE CAR	警车
+GFxUI/Showcase/PoliceCar_Desc	GFxUI/Showcase		GCPD transport vehicle	GCPD运输车辆
+GFxUI/Showcase/PoliceHelicopter	GFxUI/Showcase		POLICE HELICOPTER	警用直升机
+GFxUI/Showcase/PoliceHelicopter_Desc	GFxUI/Showcase		GCPD aircraft	GCPD飞行器
+GFxUI/Showcase/Pyg	GFxUI/Showcase		PROFESSOR PYG	猪面教授
+GFxUI/Showcase/Pyg_Desc	GFxUI/Showcase		Circus boss AKA Lazlo Valentin	马戏团老板，真名拉兹洛·瓦伦丁
+GFxUI/Showcase/RaceOnly	GFxUI/Showcase		RACE ONLY	仅限竞速
+GFxUI/Showcase/Reporter	GFxUI/Showcase		REPORTERS	记者
+GFxUI/Showcase/Reporter_Desc	GFxUI/Showcase		Assorted members of Gotham’s press	哥谭各路媒体成员
+GFxUI/Showcase/Riddler	GFxUI/Showcase		RIDDLER	谜语人
+GFxUI/Showcase/Riddler_Desc	GFxUI/Showcase		Evil genius AKA Edward Nigma	邪恶天才，真名爱德华·尼格玛
+GFxUI/Showcase/RiddlerMech	GFxUI/Showcase		RIDDLER MECH	谜语人机甲
+GFxUI/Showcase/RiddlerMech_Desc	GFxUI/Showcase		Built for the sole purpose of killing Batman	只为杀死蝙蝠侠而造
+GFxUI/Showcase/RiddlerRobot	GFxUI/Showcase		RIDDLER ROBOT	谜语机器人
+GFxUI/Showcase/RiddlerRobot_Desc	GFxUI/Showcase		Riddler’s mechanized army	谜语人的机械大军
+GFxUI/Showcase/Rioters	GFxUI/Showcase		RIOTERS	暴徒
+GFxUI/Showcase/Rioters_Desc	GFxUI/Showcase		Petty criminals out to see Gotham burn	想看哥谭陷入火海的小毛贼
+GFxUI/Showcase/Robin	GFxUI/Showcase		ROBIN	罗宾
+GFxUI/Showcase/Robin_Desc	GFxUI/Showcase		Batman’s sidekick AKA Tim Drake	蝙蝠侠的搭档，真名蒂姆·德雷克
+GFxUI/Showcase/RobinA	GFxUI/Showcase		ROBIN	罗宾
+GFxUI/Showcase/RobinA_Desc	GFxUI/Showcase		EVERY HERO NEEDS A SIDEKICK	每位英雄都需要一个搭档
+GFxUI/Showcase/RobinClassicTV	GFxUI/Showcase		CLASSIC TV SERIES ROBIN SKIN	经典电视剧版罗宾皮肤
+GFxUI/Showcase/RobinClassicTV_Desc	GFxUI/Showcase		Holy Costume Party!	我的化装舞会呀！
+GFxUI/Showcase/RobinDickGrson52	GFxUI/Showcase		NEW 52 ROBIN SKIN	新52版罗宾皮肤
+GFxUI/Showcase/RobinDickGrson52_Desc	GFxUI/Showcase		The new original	新的初代
+GFxUI/Showcase/RobinOneYearLater	GFxUI/Showcase		ONE YEAR LATER ROBIN SKIN	《一年之后》版罗宾皮肤
+GFxUI/Showcase/RobinOneYearLater_Desc	GFxUI/Showcase		Older, wiser	更年长，更睿智
+GFxUI/Showcase/RobinTimDrake	GFxUI/Showcase		ORIGINAL TIM DRAKE ROBIN SKIN	初代蒂姆·德雷克罗宾皮肤
+GFxUI/Showcase/RobinTimDrake_desc	GFxUI/Showcase		Boy Wonder, Teen Titan	神奇小子，少年泰坦
+GFxUI/Showcase/Scarecrow	GFxUI/Showcase		SCARECROW	稻草人
+GFxUI/Showcase/Scarecrow_Desc	GFxUI/Showcase		Super-villain and master of fear AKA Dr. Jonathan Crane	超级反派，恐惧大师，真名乔纳森·克莱恩博士
+GFxUI/Showcase/SchoolBus	GFxUI/Showcase		SCHOOL BUS	校车
+GFxUI/Showcase/SchoolBus_Desc	GFxUI/Showcase		Repurposed to transport civilians during the evacuation	疏散期间改作运送平民
+GFxUI/Showcase/SimonStagg	GFxUI/Showcase		SIMON STAGG	西蒙·斯塔格
+GFxUI/Showcase/SimonStagg_Desc	GFxUI/Showcase		CEO of Stagg Enterprises	斯塔格企业首席执行官
+GFxUI/Showcase/StaggScientist	GFxUI/Showcase		DECEASED SCIENTISTS	死去的科学家
+GFxUI/Showcase/StaggScientist_Desc	GFxUI/Showcase		Former researchers for Stagg Enterprises	斯塔格企业前研究员
+GFxUI/Showcase/SWATVan	GFxUI/Showcase		SWAT VAN	特警车
+GFxUI/Showcase/SWATVan_Desc	GFxUI/Showcase		GCPD tactical unit transport	GCPD战术小队运输车
+GFxUI/Showcase/Taxi	GFxUI/Showcase		TAXI	出租车
+GFxUI/Showcase/Taxi_Desc	GFxUI/Showcase		Stolen and used by rioters during the occupation	占领期间被暴徒偷走使用
+GFxUI/Showcase/ThumbActive	GFxUI/Showcase		ACTIVE	使用中
+GFxUI/Showcase/TwoFace	GFxUI/Showcase		TWO-FACE	双面人
+GFxUI/Showcase/TwoFace_Desc	GFxUI/Showcase		Super-villain and former district attorney Harvey Dent	超级反派，前地方检察官哈维·丹特
+GFxUI/Showcase/TwoFaceThug	GFxUI/Showcase		TWO-FACE THUGS	双面人混混
+GFxUI/Showcase/TwoFaceThug_Desc	GFxUI/Showcase		Bank heist crew	银行劫匪
+GFxUI/Showcase/Unlocked	GFxUI/Showcase		CHARACTER SHOWCASE UNLOCKED	角色展示已解锁
+GFxUI/Showcase/Vehicles	GFxUI/Showcase		VEHICLES	载具
+GFxUI/Showcase/VickyVale	GFxUI/Showcase		VICKY VALE	维琪·维尔
+GFxUI/Showcase/VickyVale_Desc	GFxUI/Showcase		Reporter and news anchor	记者兼新闻主播
+GFxUI/Showcase/Waitress	GFxUI/Showcase		WAITRESS	女招待
+GFxUI/Showcase/Waitress_Desc	GFxUI/Showcase		Employee at Pauli’s Diner	保利餐馆员工
+GFxUI/Gallery/ImageUnlocked	GFxUI/Gallery		Concept Art Unlocked	概念图已解锁
+GFxUI/Gallery/ImageUnlockedDesc	GFxUI/Gallery		A new Concept Image has been unlocked in the Gallery	图库中解锁了一幅新的概念图
+GFxUI/Gallery/View	GFxUI/Gallery		View	查看

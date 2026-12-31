@@ -1,0 +1,237 @@
+id	scene	speaker	en	zh
+N3_AW_EscortHarleen_HarleyLetIn_QUNZL_010	护送奎泽尔/N3_AW_EscortHarleen_HarleyLetIn	奎泽尔医生	Took ya long enough.	你可真够慢的。
+N3_AW_EscortHarleen_HarleyLetIn_QUNZL_020	护送奎泽尔/N3_AW_EscortHarleen_HarleyLetIn	奎泽尔医生	The creep's in here.	那个变态就在里面。
+N3_AW_EscortHarleen_CardScan_QUNZL_010	护送奎泽尔/N3_AW_EscortHarleen_CardScan	奎泽尔医生	Crane's pass worked earlier today!	克莱恩的通行证今天早些时候还能用！
+N3_AW_EscortHarleen_CardScan_BATMN_020	护送奎泽尔/N3_AW_EscortHarleen_CardScan	蝙蝠侠	Crane must have updated the code manually.	克莱恩一定是手动更新了代码。
+N3_AW_EscortHarleen_CardScan_BATMN_030	护送奎泽尔/N3_AW_EscortHarleen_CardScan	蝙蝠侠	If I scan your access card to extract the base algorithm, I should be able to crack it with my Decoder.	我扫描你的门禁卡，提取基础算法，应该就能用解码器破解。
+N3_AW_EscortHarleen_CardScan_QUNZL_040	护送奎泽尔/N3_AW_EscortHarleen_CardScan	奎泽尔医生	Go for it, big shot.	那就上吧，大人物。
+N3_AW_EscortHarleen_Antechamber_ALFRD_010	护送奎泽尔/N3_AW_EscortHarleen_Antechamber	阿尔弗雷德	You've reached the antechamber. One more set of doors between here and Crane's Office.	您已经到前厅了。离克莱恩的办公室只剩一道门。
+N3_AW_EscortHarleen_Monologue_QUNZL_010	护送奎泽尔/N3_AW_EscortHarleen_Monologue	奎泽尔医生	"A professor of mine used to say, ""The evil within us will emerge from the shadows."""	我以前有位教授常说，“我们内心的邪恶，会从暗影中浮现。”
+N3_AW_EscortHarleen_Monologue_QUNZL_020	护送奎泽尔/N3_AW_EscortHarleen_Monologue	奎泽尔医生	Crane's the worst of ‘em, for sure, but he’s not the only one. You saw how TYGER pushes me around, literally?	克莱恩绝对是其中最坏的，但坏人不止他一个。你也看见了，TYGER那帮人是怎么欺负我的，都动上手了！
+N3_AW_EscortHarleen_Monologue_QUNZL_030	护送奎泽尔/N3_AW_EscortHarleen_Monologue	奎泽尔医生	And the patients. Now I can put up with quite a lot, but the lack of respect gets a little trying.	还有病人。我其实很能忍，但总是不受尊重，也有点叫人心烦。
+N3_AW_EscortHarleen_Monologue_BATMN_040	护送奎泽尔/N3_AW_EscortHarleen_Monologue	蝙蝠侠	You do good work.	你做得很好。
+N3_AW_EscortHarleen_Monologue_QUNZL_050	护送奎泽尔/N3_AW_EscortHarleen_Monologue	奎泽尔医生	"Ooh, you should hear the things they call me. ""Missy Q."" ""Pumpkin pie."" ""Harley Quinn!"""	哦，你该听听他们都怎么叫我。“奎小妹”。“南瓜派”。“哈莉·奎茵！”
+N3_AW_EscortHarleen_Monologue_QUNZL_060	护送奎泽尔/N3_AW_EscortHarleen_Monologue	奎泽尔医生	Sometimes I don’t even think they know I’m a doctor!	有时候，我觉得他们根本不知道我是个医生！
+N3_AW_EscortHarleen_Monologue_QUNZL_070	护送奎泽尔/N3_AW_EscortHarleen_Monologue	奎泽尔医生	Maybe I should wear a mask like you. Then everyone would know who I am.	也许我该像你一样戴个面具。那样大家就都知道我是谁了。
+N3_AW_EscortHarleen_Monologue_BATMN_080	护送奎泽尔/N3_AW_EscortHarleen_Monologue	蝙蝠侠	I don't recommend it.	我不建议。
+N3_AW_EscortHarleen_Monologue_QUNZL_090	护送奎泽尔/N3_AW_EscortHarleen_Monologue	奎泽尔医生	Don’t get me wrong. I love my patients. I want to help them. I really do.	别误会。我爱我的病人。我想帮他们。真的。
+N3_AW_EscortHarleen_Monologue_QUNZL_100	护送奎泽尔/N3_AW_EscortHarleen_Monologue	奎泽尔医生	If I could get through to even just one, that would be enough.	只要我能打动哪怕一个人，就足够了。
+N3_AW_EscortHarleen_Monologue_QUNZL_110	护送奎泽尔/N3_AW_EscortHarleen_Monologue	奎泽尔医生	Just one.	就一个。
+N3_AW_EscortHarleen_Monologue_QUNZL_120	护送奎泽尔/N3_AW_EscortHarleen_Monologue	奎泽尔医生	Sorry. I tend to ramble when I’m nervous.	抱歉。我一紧张就爱唠叨。
+N3_AW_EscortHarleen_DontLeaveHerA_BATMN_010	护送奎泽尔/N3_AW_EscortHarleen_DontLeaveHerA	蝙蝠侠	Quinzel's risking everything to get me to Crane's office. I can't leave her now.	奎泽尔豁出一切，要带我去克莱恩的办公室。我现在不能丢下她。
+N3_AW_EscortHarleen_DontLeaveHerB_BATMN_010	护送奎泽尔/N3_AW_EscortHarleen_DontLeaveHerB	蝙蝠侠	Once Quinzel and I reach Crane's office, I'll be one step closer to catching the Rat King.	等我和奎泽尔到了克莱恩的办公室，离抓住鼠王就更近一步。
+N3_AW_EscortHarleen_DontLeaveHerC_QUNZL_010	护送奎泽尔/N3_AW_EscortHarleen_DontLeaveHerC	奎泽尔医生	Hey, Batman! Crane's office is this way.	嘿，蝙蝠侠！克莱恩的办公室在这边。
+N3_AW_EscortHarleen_LockedDoor_BATMN_010	护送奎泽尔/N3_AW_EscortHarleen_LockedDoor	蝙蝠侠	Locked from the other side.	从另一侧锁住了。
+N3_AW_EscortHarleen_LockedDoor_ALFRD_020	护送奎泽尔/N3_AW_EscortHarleen_LockedDoor	阿尔弗雷德	If you find your way out to those sniper towers, perhaps a way in will present itself?	如果您能找到路去外面那些狙击塔楼，或许就会发现进来的办法？
+N3_AW_EscortHarleen_LockedDoorNudges_BATMN_010	护送奎泽尔/N3_AW_EscortHarleen_LockedDoorNudges	蝙蝠侠	The direct path is locked. I'll take out the snipers and find a way around.	直走的路锁住了。我去解决狙击手，再找条路绕过去。
+N3_AW_EscortHarleen_LockedDoorNudges_BATMN_020	护送奎泽尔/N3_AW_EscortHarleen_LockedDoorNudges	蝙蝠侠	I need to protect Quinzel. Once I take out those snipers, I'll look for a way around this door.	我得保护奎泽尔。解决那些狙击手之后，我再找条路绕过这扇门。
+N3_AW_EscortHarleen_LockedDoorNudges_BATMN_030	护送奎泽尔/N3_AW_EscortHarleen_LockedDoorNudges	蝙蝠侠	We can't get through this door. First, I'll take out the snipers. Then I'll find another way around.	我们过不了这扇门。我先解决狙击手。然后我再另找一条路绕过去。
+N3_AW_EscortHarleen_LockedDoorNudges_BATMN_040	护送奎泽尔/N3_AW_EscortHarleen_LockedDoorNudges	蝙蝠侠	I'll go back outside to see if I can find a way around the door.	我回外面去，看能不能找到绕过这扇门的路。
+N3_AW_EscortHarleen_LockedDoorThirtySecondNudge_ALFRD_010	护送奎泽尔/N3_AW_EscortHarleen_LockedDoorThirtySecondNudge	阿尔弗雷德	Have you tried looking up, sir?	您试过抬头看吗，先生？
+N3_AW_EscortHarleen_OpensTheDoor_QUNZL_010	护送奎泽尔/N3_AW_EscortHarleen_OpensTheDoor	奎泽尔医生	There!	好了！
+N3_AW_EscortHarleen_SniperShot_QUNZL_010	护送奎泽尔/N3_AW_EscortHarleen_SniperShot	奎泽尔医生	Oh! Holy Toledo!	哦！我的老天！
+N3_AW_EscortHarleen_SniperShot_QUNZL_020	护送奎泽尔/N3_AW_EscortHarleen_SniperShot	奎泽尔医生	I think I'll let you handle this one.	我看这个还是交给你吧。
+N3_AW_EscortHarleen_SniperShot_BATMN_030	护送奎泽尔/N3_AW_EscortHarleen_SniperShot	蝙蝠侠	Snipers.	狙击手。
+N3_AW_EscortHarleen_SniperShot_BATMN_040	护送奎泽尔/N3_AW_EscortHarleen_SniperShot	蝙蝠侠	I'll use cover to make it down this hallway without getting shot.	我利用掩体穿过这条走廊，不让他们打中。
+N3_AW_EscortHarleen_SniperEavesdropping_SIJHN_010	护送奎泽尔/N3_AW_EscortHarleen_SniperEavesdropping	狱警西	Stay sharp. Crane said to handle him by any means necessary.	提高警惕。克莱恩说了，不择手段也要收拾他。
+N3_AW_EscortHarleen_SniperEavesdropping_WARIG_020	护送奎泽尔/N3_AW_EscortHarleen_SniperEavesdropping	狱警韦林	About time someone signed off on the big guns.	早就该有人批准咱们用重武器了。
+N3_AW_EscortHarleen_SniperEavesdroppingTrailing_WARIG_010	护送奎泽尔/N3_AW_EscortHarleen_SniperEavesdroppingTrailing	狱警韦林	When the Bat's down, grab Quinzel.	等蝙蝠倒下，就去抓奎泽尔。
+N3_AW_EscortHarleen_SniperEavesdroppingTrailing_SIJHN_020	护送奎泽尔/N3_AW_EscortHarleen_SniperEavesdroppingTrailing	狱警西	Ya hear that, Doc? No one's gonna be around to save you a second time!	你听见了吗，医生？没人会来救你第二次了！
+N3_AW_EscortHarleen_SnipersDown_BATMN_010	护送奎泽尔/N3_AW_EscortHarleen_SnipersDown	蝙蝠侠	Snipers are down. Quinzel's clear.	狙击手都解决了。奎泽尔安全了。
+N3_AW_EscortHarleen_SnipersDown_BATMN_020	护送奎泽尔/N3_AW_EscortHarleen_SnipersDown	蝙蝠侠	I'll open the door from inside.	我从里面开门。
+N3_AW_EscortHarleen_SniperTowerNudges_BATMN_010	护送奎泽尔/N3_AW_EscortHarleen_SniperTowerNudges	蝙蝠侠	I'll glide kick through the window into Crane's office.	我用滑翔踢穿过窗户，进入克莱恩的办公室。
+N3_AW_EscortHarleen_SniperTowerNudges_BATMN_020	护送奎泽尔/N3_AW_EscortHarleen_SniperTowerNudges	蝙蝠侠	Crane's office. I can glide kick down.	克莱恩的办公室。我可以用滑翔踢下去。
+N3_AW_EscortHarleen_SniperTowerNudges_BATMN_030	护送奎泽尔/N3_AW_EscortHarleen_SniperTowerNudges	蝙蝠侠	The way to Crane's office is clear. A glide kick will get me inside.	通往克莱恩办公室的路畅通了。我用滑翔踢就能进去。
+N3_AW_EscortHarleen_HarleyAtDoorNudges_QUNZL_010	护送奎泽尔/N3_AW_EscortHarleen_HarleyAtDoorNudges	奎泽尔医生	Lemme in!	让我进去！
+N3_AW_EscortHarleen_HarleyAtDoorNudges_QUNZL_020	护送奎泽尔/N3_AW_EscortHarleen_HarleyAtDoorNudges	奎泽尔医生	Ya can't do this one by yourself, Batman!	这回你可没法一个人干，蝙蝠侠！
+N3_AW_EscortHarleen_HarleyIgnored_BATMN_010	护送奎泽尔/N3_AW_EscortHarleen_HarleyIgnored	蝙蝠侠	Another Level 2 Lock. I need Quinzel's card.	又是二级锁。我需要奎泽尔的卡。
+N3_AW_EscortHarleen_HarleyIgnoredNudge_BATMN_010	护送奎泽尔/N3_AW_EscortHarleen_HarleyIgnoredNudge	蝙蝠侠	I'll let Quinzel in so I can open Crane's Office.	我得让奎泽尔进来，才能打开克莱恩的办公室。
+N3_AW_EscortHarleen_CraneOfficeNudges_BATMN_010	护送奎泽尔/N3_AW_EscortHarleen_CraneOfficeNudges	蝙蝠侠	I need to investigate Crane's office.	我得调查克莱恩的办公室。
+N3_AW_EscortHarleen_CraneOfficeNudges_BATMN_020	护送奎泽尔/N3_AW_EscortHarleen_CraneOfficeNudges	蝙蝠侠	I can't let Quinzel talk to Crane alone... for both their sakes.	我不能让奎泽尔单独跟克莱恩谈……这是为了他们两个好。
+N3_AW_EscortHarleen_CraneOfficeNudges_BATMN_030	护送奎泽尔/N3_AW_EscortHarleen_CraneOfficeNudges	蝙蝠侠	Dr. Quinzel put her life at risk to get me into Crane's office. I need to finish the investigation.	为了让我进克莱恩的办公室，奎泽尔医生冒了生命危险。我得完成调查。
+N3_AW_CranesOffice_HarleyIntro_QUNZL_010	克莱恩的办公室/N3_AW_CranesOffice_HarleyIntro	奎泽尔医生	Crane's gone! Where'd he go with my patient?	克莱恩不见了！他把我的病人带到哪去了？
+N3_AW_CranesOffice_HarleyConvoInvite_QUNZL_010	克莱恩的办公室/N3_AW_CranesOffice_HarleyConvoInvite	奎泽尔医生	I never should'a let Crane's cronies drag me outta here.	我就不该让克莱恩的狗腿子把我拖出去。
+N3_AW_CranesOffice_HarleyConvoNudge_BATMN_010	克莱恩的办公室/N3_AW_CranesOffice_HarleyConvoNudge	蝙蝠侠	I'll talk to Dr. Quinzel and find out what happened here.	我和奎泽尔医生谈谈，弄清楚这里发生了什么。
+N3_AW_CranesOffice_HarleyConvo_BATMN_010	克莱恩的办公室/N3_AW_CranesOffice_HarleyConvo	蝙蝠侠	You and Crane had an argument. What happened?	你和克莱恩起过争执。发生了什么？
+N3_AW_CranesOffice_HarleyConvo_QUNZL_020	克莱恩的办公室/N3_AW_CranesOffice_HarleyConvo	奎泽尔医生	What happened was I walked in on Crane torturing one of my patients!	发生的事就是，我撞见克莱恩在折磨我的一个病人！
+N3_AW_CranesOffice_HarleyConvo_BATMN_030	克莱恩的办公室/N3_AW_CranesOffice_HarleyConvo	蝙蝠侠	Who?	谁？
+N3_AW_CranesOffice_HarleyConvo_QUNZL_040	克莱恩的办公室/N3_AW_CranesOffice_HarleyConvo	奎泽尔医生	Nunya. As in Nunya Business. Doctor/patient confidentiality still means something to me.	关妮。就是“关妮什么事”的关妮。医生对病人的保密义务，在我这里还是算数的。
+N3_AW_CranesOffice_HarleyConvo_QUNZL_060	克莱恩的办公室/N3_AW_CranesOffice_HarleyConvo	奎泽尔医生	Anyway, I threaten to blow the whistle, an' he pulls a gun! I grabbed a baseball bat to defend myself, he pulls the trigger and it shatters to pieces. He nearly killed me!	总之，我威胁说要揭发他，他就掏出了枪！我抓起球棒自卫，他一扣扳机，球棒就碎成了渣。他差点杀了我！
+N3_AW_CranesOffice_HarleyConvoEnd_QUNZL_010	克莱恩的办公室/N3_AW_CranesOffice_HarleyConvoEnd	奎泽尔医生	Talk about an occupational hazard. The rest of it's a blur... God knows where he went, or where he took my patient. We gotta find him, Batman.	这工作风险可真大。后面的事我记不清了……天知道他去了哪，又把我的病人带到了哪。我们得找到他，蝙蝠侠。
+N3_AW_CranesOffice_HarleyConvoFollowup_QUNZL_010	克莱恩的办公室/N3_AW_CranesOffice_HarleyConvoFollowup	奎泽尔医生	Help me find Crane. The creep's dangerous. He could hurt my patient.	帮我找到克莱恩。那个变态很危险。他会伤害我的病人。
+N3_AW_CranesOffice_DetectiveViewPrompt_BATMN_010	克莱恩的办公室/N3_AW_CranesOffice_DetectiveViewPrompt	蝙蝠侠	I'll search the area for evidence of Crane's whereabouts. Setting up a perimeter now.	我在这片区域搜寻证据，查出克莱恩的下落。现在划定现场范围。
+N3_AW_CranesOffice_BulletScan_BATMN_010	克莱恩的办公室/N3_AW_CranesOffice_BulletScan	蝙蝠侠	.38 caliber bullet, fired from a revolver. If Quinzel was Crane's target, the bullet wouldn't be lodged at such a high angle. Quinzel isn't telling the whole truth.	点三八口径子弹，由左轮手枪射出。如果克莱恩瞄准的是奎泽尔，子弹不会嵌在这么高的角度。奎泽尔没有说出全部实情。
+N3_AW_CranesOffice_BatScan_BATMN_010	克莱恩的办公室/N3_AW_CranesOffice_BatScan	蝙蝠侠	Prints are a match for Dr. Quinzel. Small traces of gun powder residue on this bat, but the damage isn't from a bullet's impact. This was done with blunt force. Quinzel's self-defense story doesn't add up.	指纹和奎泽尔医生吻合。球棒上有微量火药残留，但损坏不是子弹造成的。是钝力造成的。奎泽尔自卫的说法站不住脚。
+N3_AW_CranesOffice_DeskScan_BATMN_010	克莱恩的办公室/N3_AW_CranesOffice_DeskScan	蝙蝠侠	Quinzel wasn't just defending herself. She knocked the gun from Crane's hand before he fired, sending the bullet through the painting, and the gun to the floor.	奎泽尔不只是在自卫。她在克莱恩开枪前打掉了他手里的枪，子弹打穿了画，枪掉在地上。
+N3_AW_CranesOffice_DeskScan_BATMN_020	克莱恩的办公室/N3_AW_CranesOffice_DeskScan	蝙蝠侠	She then swung the bat into the desk with incredible force. Quinzel's adrenaline must have been off the charts.	然后她用惊人的力气，把球棒砸在了办公桌上。奎泽尔当时的肾上腺素一定爆表了。
+N3_AW_CranesOffice_DeskScan_ALFRD_030	克莱恩的办公室/N3_AW_CranesOffice_DeskScan	阿尔弗雷德	If I may, sir, perhaps she hid the truth out of embarrassment. People with the best of intentions can lose control. I've seen it happen.	恕我多嘴，先生，或许她是因为难为情，才隐瞒了实情。再好的人也会失控。我亲眼见过。
+N3_AW_CranesOffice_DeskScan_BATMN_040	克莱恩的办公室/N3_AW_CranesOffice_DeskScan	蝙蝠侠	Maybe.	也许吧。
+N3_AW_CranesOffice_DeskScan_BATMN_050	克莱恩的办公室/N3_AW_CranesOffice_DeskScan	蝙蝠侠	I'll keep looking for evidence of Dr. Crane's whereabouts.	我继续找能查出克莱恩医生下落的证据。
+N3_AW_CranesOffice_WeskerPrintScan_BATMN_010	克莱恩的办公室/N3_AW_CranesOffice_WeskerPrintScan	蝙蝠侠	Fingerprints on the chair belong to Arnold Wesker...the inmate with the ventriloquist dummy. I saw him in Group Therapy.	椅子上的指纹属于阿诺德·韦斯克……那个带着腹语木偶的囚犯。我在团体治疗上见过他。
+N3_AW_CranesOffice_WeskerPrintScan_BATMN_020	克莱恩的办公室/N3_AW_CranesOffice_WeskerPrintScan	蝙蝠侠	Crane's prints on the floor suggest he dropped something.	地板上克莱恩的脚印表明，他掉了什么东西。
+N3_AW_CranesOffice_WeskerPrintScan_BATMN_025	克莱恩的办公室/N3_AW_CranesOffice_WeskerPrintScan	蝙蝠侠	Wesker winced in fear, digging his nails into the armrests.	韦斯克吓得缩成一团，指甲抠进了扶手。
+N3_AW_CranesOffice_WeskerPrintScan_BATMN_030	克莱恩的办公室/N3_AW_CranesOffice_WeskerPrintScan	蝙蝠侠	Crane was preparing a drug before Quinzel put a stop to it, prompting Crane to reach for his gun. What medication was Crane about to give Wesker?	克莱恩正在配药，被奎泽尔打断，于是伸手去拿枪。克莱恩当时要给韦斯克用什么药？
+N3_AW_CranesOffice_AcroleinScan_BATMN_010	克莱恩的办公室/N3_AW_CranesOffice_AcroleinScan	蝙蝠侠	I thought I recognized the smell. The hole in this rug came from acrolein, a highly toxic chemical.	我就觉得这气味熟悉。地毯上的洞是丙烯醛造成的，一种剧毒化学品。
+N3_AW_CranesOffice_AcroleinScan_BATMN_020	克莱恩的办公室/N3_AW_CranesOffice_AcroleinScan	蝙蝠侠	Crane wouldn't have used acrolein by itself. He must've mixed this with another chemical to administer the drug. A chemical trace will reveal if there's acrolein anywhere else in the room.	克莱恩不会单独使用丙烯醛。他一定是把它和另一种化学品混合，才用来给药。化学追踪能查出房间里别处还有没有丙烯醛。
+N3_AW_CranesOffice_ReagentBottleScan_BATMN_010	克莱恩的办公室/N3_AW_CranesOffice_ReagentBottleScan	蝙蝠侠	The compound containing acrolein was stored in this bottle. Crane must've left it behind by accident.	含丙烯醛的化合物就装在这个瓶子里。一定是克莱恩不小心落下的。
+N3_AW_CranesOffice_TimelineScrubIntro_BATMN_010	克莱恩的办公室/N3_AW_CranesOffice_TimelineScrubIntro	蝙蝠侠	I'll review the evidence and determine what Crane dropped on the floor.	我来梳理证据，查出克莱恩掉在地上的是什么。
+N3_AW_CranesOffice_TimelineScrub_BATMN_010	克莱恩的办公室/N3_AW_CranesOffice_TimelineScrub	蝙蝠侠	Wesker was catatonic, but I'm detecting traces of nails and skin in the arm rests.	韦斯克当时处于紧张性木僵，但我检测到扶手里有微量指甲和皮屑。
+N3_AW_CranesOffice_TimelineScrub_BATMN_020	克莱恩的办公室/N3_AW_CranesOffice_TimelineScrub	蝙蝠侠	Crane was preparing a drug before Quinzel put a stop to it. What was Crane about to give Wesker?	克莱恩正在配药，被奎泽尔打断。他当时要给韦斯克用什么？
+N3_AW_CranesOffice_TimelineScrub_BATMN_030	克莱恩的办公室/N3_AW_CranesOffice_TimelineScrub	蝙蝠侠	Looks like he dropped it.	看来他把它掉在地上了。
+N3_AW_CranesOffice_TimeScrubNudge_BATMN_030	克莱恩的办公室/N3_AW_CranesOffice_TimeScrubNudge	蝙蝠侠	Crane dropped something. I'll review the evidence to identify it.	克莱恩掉了什么东西。我来梳理证据，查出是什么。
+N3_AW_CranesOffice_HarleenResponses_QUNZL_010	克莱恩的办公室/N3_AW_CranesOffice_HarleenResponses	奎泽尔医生	What are you doing, exactly?	你到底在干什么？
+N3_AW_CranesOffice_HarleenResponses_QUNZL_020	克莱恩的办公室/N3_AW_CranesOffice_HarleenResponses	奎泽尔医生	Are you some kind of detective?	你是什么侦探之类的吗？
+N3_AW_CranesOffice_HarleenResponses_QUNZL_030	克莱恩的办公室/N3_AW_CranesOffice_HarleenResponses	奎泽尔医生	I knew Crane was up to no good. But did anyone listen? No.	我就知道克莱恩不安好心。可有人听我的吗？没有。
+N3_AW_CranesOffice_HarleenResponses_QUNZL_040	克莱恩的办公室/N3_AW_CranesOffice_HarleenResponses	奎泽尔医生	What are you gawking at? You running some kind of test or something?	你盯着什么看呢？你在做什么测试吗？
+N3_AW_CranesOffice_HarleenResponses_QUNZL_050	克莱恩的办公室/N3_AW_CranesOffice_HarleenResponses	奎泽尔医生	Are you sure I can't help you, Bats?	你确定不用我帮忙吗，蝙蝠仔？
+N3_AW_CranesOffice_HarleenResponses_QUNZL_060	克莱恩的办公室/N3_AW_CranesOffice_HarleenResponses	奎泽尔医生	Can you pleeeease hurry up? We gotta find Crane!	你能不能快——点？我们得去找克莱恩！
+N3_AW_CranesOffice_PopQuizTyger_BATMN_010	克莱恩的办公室/N3_AW_CranesOffice_PopQuizTyger	蝙蝠侠	Whatever Crane's up to, it's above TYGER's pay grade. Searching their database won't help me.	不管克莱恩在搞什么，都不是TYGER的级别能接触到的。搜他们的数据库帮不了我。
+N3_AW_CranesOffice_PopQuizQuinzel_BATMN_010	克莱恩的办公室/N3_AW_CranesOffice_PopQuizQuinzel	蝙蝠侠	Quinzel lied about acting in self-defense, but the evidence backs up the rest of her story. Her files are of no use.	奎泽尔说自己是自卫，那是谎话，但其余的说法都有证据支持。她的文件派不上用场。
+N3_AW_CranesOffice_PopQuizUmbra_BATMN_010	克莱恩的办公室/N3_AW_CranesOffice_PopQuizUmbra	蝙蝠侠	Project Umbra...these files have a unique encryption signature. Whatever Crane was working on was top secret.	暗影计划……这些文件有独特的加密签名。不管克莱恩在研究什么，都是最高机密。
+N3_AW_CranesOffice_PopQuizUmbra_BATMN_020	克莱恩的办公室/N3_AW_CranesOffice_PopQuizUmbra	蝙蝠侠	The files contain months of research on an experimental formula. Crane was using Wesker as a test subject.	文件里是一种实验配方好几个月的研究。克莱恩拿韦斯克当受试者。
+N3_AW_CranesOffice_PopQuizUmbra_BATMN_030	克莱恩的办公室/N3_AW_CranesOffice_PopQuizUmbra	蝙蝠侠	"Alfred, sending you information on something called ""Project Umbra."" Crane's been experimenting on inmates."	阿尔弗雷德，我发给你一些“暗影计划”的资料。克莱恩一直在拿囚犯做实验。
+N3_AW_CranesOffice_PopQuizUmbra_ALFRD_040	克莱恩的办公室/N3_AW_CranesOffice_PopQuizUmbra	阿尔弗雷德	Receiving, sir.	正在接收，先生。
+N3_AW_CranesOffice_PopQuizNudge_BATMN_010	克莱恩的办公室/N3_AW_CranesOffice_PopQuizNudge	蝙蝠侠	I need to figure out which of Crane's files to search.	我得弄清该搜克莱恩的哪些文件。
+N3_AW_CranesOffice_PopQuizWesker_BATMN_010	克莱恩的办公室/N3_AW_CranesOffice_PopQuizWesker	蝙蝠侠	Crane was experimenting on Arnold Wesker. If I keep searching Crane's computer, I might find out more.	克莱恩在拿阿诺德·韦斯克做实验。我继续搜克莱恩的电脑，也许能查到更多。
+N3_AW_CranesOffice_PopQuizAcrolein_BATMN_010	克莱恩的办公室/N3_AW_CranesOffice_PopQuizAcrolein	蝙蝠侠	Crane left traces of the chemical acrolein. Performing a targeted search on his computer can tell me more about he was doing.	克莱恩留下了微量的丙烯醛。在他的电脑上定向搜索，我就能进一步了解他在做什么。
+N3_AW_CranesOffice_PopQuizReagent_BATMN_010	克莱恩的办公室/N3_AW_CranesOffice_PopQuizReagent	蝙蝠侠	There's not enough residue in this bottle to perform a field test. A targeted search of his computer should provide context, but l need to look in the right place.	瓶子里的残留不够做现场检测。定向搜索他的电脑应该能看出来龙去脉，但我得找对地方。
+N3_AW_CranesOffice_BeforeDecorderPuzzle_BATMN_010	克莱恩的办公室/N3_AW_CranesOffice_BeforeDecorderPuzzle	蝙蝠侠	There must be more evidence here about Crane's experiments. I'll keep looking.	这里一定还有更多克莱恩做实验的证据。我继续找。
+N3_AW_CranesOffice_DecoderPuzzleNudge_BATMN_010	克莱恩的办公室/N3_AW_CranesOffice_DecoderPuzzleNudge	蝙蝠侠	I'll use the Decoder to hack Crane's computer for files on his experiments.	我用解码器破解克莱恩的电脑，找他的实验文件。
+N3_AW_CranesOffice_DecoderCompleted_BATMN_010	克莱恩的办公室/N3_AW_CranesOffice_DecoderCompleted	蝙蝠侠	No time for a full diagnostic. I'll run a targeted search for files related to Crane's experiments.	没时间全面诊断了。我来定向搜索和克莱恩实验有关的文件。
+N3_AW_CranesOffice_AccessGranted_CRANE_010	克莱恩的办公室/N3_AW_CranesOffice_AccessGranted	克莱恩医生	Umbra records updated. Access granted, you handsome devil.	暗影记录已更新。准许进入，你这英俊的魔鬼。
+N3_AW_CranesOffice_AccessGranted_QUNZL_030	克莱恩的办公室/N3_AW_CranesOffice_AccessGranted	奎泽尔医生	Eww.	呃。
+N3_AW_CranesOffice_SecretLayerOpen_QUNZL_010	克莱恩的办公室/N3_AW_CranesOffice_SecretLayerOpen	奎泽尔医生	Holy Toledo! This way, Bats!	我的老天！这边，蝙蝠仔！
+N3_AW_CranesOffice_SecretLayerOpen_QUNZL_020	克莱恩的办公室/N3_AW_CranesOffice_SecretLayerOpen	奎泽尔医生	C'mon, through here!	快来，从这走！
+N3_AW_CranesOffice_SecretLayerOpenConvo_QUNZL_010	克莱恩的办公室/N3_AW_CranesOffice_SecretLayerOpenConvo	奎泽尔医生	I'll stay here. Just find Crane and give him a swift kick in the you-know-whats for me.	我留在这。你只管找到克莱恩，替我往他那个地方狠狠踹上一脚。
+N3_AW_HydroponicsHall_HarleyIntro_QUNZL_010	水培厅/N3_AW_HydroponicsHall_HarleyIntro	奎泽尔医生	I knew he had a secret lab!	我就知道他有个秘密实验室！
+N3_AW_HydroponicsHall_HarleyIntro_QUNZL_020	水培厅/N3_AW_HydroponicsHall_HarleyIntro	奎泽尔医生	And what is that stench?	这是什么臭味？
+N3_AW_HydroponicsHall_HarleyIntro_QUNZL_030	水培厅/N3_AW_HydroponicsHall_HarleyIntro	奎泽尔医生	I think you're taking foul deeds a little too literally, Crane!	我看你是把“臭名昭著”理解得太字面了，克莱恩！
+N3_AW_HydroponicsHall_DontLeaveYet_BATMN_010	水培厅/N3_AW_HydroponicsHall_DontLeaveYet	蝙蝠侠	I need to stop Crane.	我得阻止克莱恩。
+N3_AW_HydroponicsHall_HarleyWindow_QUNZL_010	水培厅/N3_AW_HydroponicsHall_HarleyWindow	奎泽尔医生	Hey! Crane! Hey!	嘿！克莱恩！嘿！
+N3_AW_HydroponicsHall_HarleyWindow_QUNZL_020	水培厅/N3_AW_HydroponicsHall_HarleyWindow	奎泽尔医生	Over here, sicko psycho!	看这边，变态疯子！
+N3_AW_HydroponicsHall_HarleyWindowProx_QUNZL_010	水培厅/N3_AW_HydroponicsHall_HarleyWindowProx	奎泽尔医生	That’s right. No more Miss Professional, ‘less you mean the part where I professionally kick your–AAH!	没错。别再指望什么专业女士了，除非你是说，我要很专业地踹你的——啊！
+N3_AW_HydroponicsHall_HarleyWindowOneOffA_QUNZL_010	水培厅/N3_AW_HydroponicsHall_HarleyWindowOneOffA	奎泽尔医生	That’s right, I know what you are, King Rat-fink!	没错，我知道你是什么东西，臭老鼠王！
+N3_AW_HydroponicsHall_HarleyWindowOneOffB_QUNZL_010	水培厅/N3_AW_HydroponicsHall_HarleyWindowOneOffB	奎泽尔医生	I know what you are!	我知道你是什么东西！
+N3_AW_HydroponicsHall_HarleyWindowOneOffC_QUNZL_010	水培厅/N3_AW_HydroponicsHall_HarleyWindowOneOffC	奎泽尔医生	You’re not a psychiatrist! You’re a psycho sadist!	你不是精神科医生！你是精神变态！
+N3_AW_HydroponicsHall_HarleyWindowOneOffD_QUNZL_010	水培厅/N3_AW_HydroponicsHall_HarleyWindowOneOffD	奎泽尔医生	You’re not even a crane! You're a rat! A Rat King!	你根本不配叫克莱恩！你就是只老鼠！鼠王！
+N3_AW_HydroponicsHall_HarleyWindowOneOffE_QUNZL_010	水培厅/N3_AW_HydroponicsHall_HarleyWindowOneOffE	奎泽尔医生	Hey, Crane! Hey cray cray! Hey, Dr. Cray Cray? No that’s not right but—	嘿，克莱恩！嘿，疯癫鬼！嘿，疯癫癫医生？不对，这么叫不对，不过——
+N3_AW_HydroponicsHall_HarleyWindowOneOffE_QUNZL_020	水培厅/N3_AW_HydroponicsHall_HarleyWindowOneOffE	奎泽尔医生	Hey, Dr. Cray Cray? No that’s not right but—	嘿，疯癫癫医生？不对，这么叫不对，不过——
+N3_AW_HydroponicsHall_HarleyWindowOneOffE_QUNZL_030	水培厅/N3_AW_HydroponicsHall_HarleyWindowOneOffE	奎泽尔医生	Whoa, anyone else feel strange here?	哇，还有谁觉得不太对劲吗？
+N3_AW_HydroponicsHall_WayAroundDoor_BATMN_010	水培厅/N3_AW_HydroponicsHall_WayAroundDoor	蝙蝠侠	I need to find another way in.	我得另找一条路进去。
+N3_AW_HydroponicsHall_WayAroundDoor_BATMN_020	水培厅/N3_AW_HydroponicsHall_WayAroundDoor	蝙蝠侠	Locked. I'll go around.	锁住了。我绕过去。
+N3_AW_HydroponicsHall_WayAroundDoor_BATMN_030	水培厅/N3_AW_HydroponicsHall_WayAroundDoor	蝙蝠侠	I need another way into Crane's lab.	我得另找一条路进克莱恩的实验室。
+N3_AW_HydroponicsHall_ScarecrowMask_QUNZL_010	水培厅/N3_AW_HydroponicsHall_ScarecrowMask	奎泽尔医生	It’s him! You see that, Bats? It’s him!	是他！你看见了吗，蝙蝠仔？是他！
+N3_AW_HydroponicsHall_ScarecrowMask_QUNZL_020	水培厅/N3_AW_HydroponicsHall_ScarecrowMask	奎泽尔医生	He’s the Rat King! I knew it! We gotta get Wesker out of there before he kills him!	他就是鼠王！我就知道！我们得赶在他杀掉韦斯克之前，把韦斯克救出来！
+N3_ANY_BrandenPAs_Taunts_BRNDN_010	布兰登的广播（随机）/N3_ANY_BrandenPAs_Taunts	霍华德·布兰登	See something, do something. No reports. Red tape is for losers.	看到情况，就动手。不用写报告。繁文缛节是给窝囊废准备的。
+N3_ANY_BrandenPAs_Taunts_BRNDN_020	布兰登的广播（随机）/N3_ANY_BrandenPAs_Taunts	霍华德·布兰登	"Any ""entrepreneurs"" left over from my purge better keep your noses clean."	我清洗之后还剩下的“创业者”，都给我老实点。
+N3_ANY_BrandenPAs_Taunts_BRNDN_030	布兰登的广播（随机）/N3_ANY_BrandenPAs_Taunts	霍华德·布兰登	GCPD's full of guys who want real action. I can replace any of you on a moment's notice.	GCPD里多的是想真刀真枪干的人。我随时可以换掉你们任何一个。
+N3_ANY_BrandenPAs_Taunts_BRNDN_040	布兰登的广播（随机）/N3_ANY_BrandenPAs_Taunts	霍华德·布兰登	Shoot to kill, punch to break bone. If anyone asks, the inmate started it.	开枪就打死，出拳就打断骨头。有人问起，就说是囚犯先动的手。
+N3_ANY_BrandenPAs_Taunts_BRNDN_050	布兰登的广播（随机）/N3_ANY_BrandenPAs_Taunts	霍华德·布兰登	Give new prisoners priority treatment. And make it clear, Batman ain't gonna save 'em.	给新来的囚犯优先待遇。让他们弄清楚，蝙蝠侠不会来救他们。
+N3_ANY_BrandenPAs_Taunts_BRNDN_060	布兰登的广播（随机）/N3_ANY_BrandenPAs_Taunts	霍华德·布兰登	"For any of you here with ""principles"" remember: if these inmates get their way, you won't live long enough to get paid."	你们当中讲“原则”的都记住：要是让这些囚犯得逞，你们活不到领工资那天。
+N3_ANY_BrandenPAs_Taunts_BRNDN_070	布兰登的广播（随机）/N3_ANY_BrandenPAs_Taunts	霍华德·布兰登	If I see any of you holdin' back, I'm sendin' ya straight to Gordon and the GCPD.	你们谁要是让我看见手下留情，我就直接把他送到戈登和GCPD那里去。
+N3_ANY_BrandenPAs_Taunts_BRNDN_080	布兰登的广播（随机）/N3_ANY_BrandenPAs_Taunts	霍华德·布兰登	You losers get a performance bonus when you do your jobs right. To this day, TYGER's never had to cut a check for that.	你们这些废物把活干好，就有绩效奖金。到今天为止，TYGER还没为这个开过一张支票。
+N3_ANY_BrandenPAs_ManDownUndetected_BRNDN_010	布兰登的广播（随机）/N3_ANY_BrandenPAs_ManDownUndetected	霍华德·布兰登	A heart monitor went dark. Find who it is.	有个心率监测器黑了。查清是谁。
+N3_ANY_BrandenPAs_ManDownUndetected_BRNDN_020	布兰登的广播（随机）/N3_ANY_BrandenPAs_ManDownUndetected	霍华德·布兰登	Someone's knocked out.	有人被打晕了。
+N3_ANY_BrandenPAs_ManDownUndetected_BRNDN_030	布兰登的广播（随机）/N3_ANY_BrandenPAs_ManDownUndetected	霍华德·布兰登	Look alive down there!	下面的，都精神点！
+N3_ANY_BrandenPAs_ManDownUndetected_BRNDN_040	布兰登的广播（随机）/N3_ANY_BrandenPAs_ManDownUndetected	霍华德·布兰登	You oughta be ashamed.	你们真该害臊。
+N3_ANY_BrandenPAs_ManDownUndetected_BRNDN_050	布兰登的广播（随机）/N3_ANY_BrandenPAs_ManDownUndetected	霍华德·布兰登	Keep it together.	都稳住。
+N3_ANY_BrandenPAs_ManDownUndetected_BRNDN_060	布兰登的广播（随机）/N3_ANY_BrandenPAs_ManDownUndetected	霍华德·布兰登	Someone's offline. Find 'im.	有人断线了。找到他。
+N3_ANY_BrandenPAs_ManDownUndetected_BRNDN_070	布兰登的广播（随机）/N3_ANY_BrandenPAs_ManDownUndetected	霍华德·布兰登	Makin' me look bad up here.	你们让我在上面很没面子。
+N3_ANY_BrandenPAs_ManDownUndetected_BRNDN_080	布兰登的广播（随机）/N3_ANY_BrandenPAs_ManDownUndetected	霍华德·布兰登	A radio's offline. Report!	有个无线电断线了。报告！
+N3_ANY_BrandenPAs_ManDownUndetected_BRNDN_090	布兰登的广播（随机）/N3_ANY_BrandenPAs_ManDownUndetected	霍华德·布兰登	Watch your backs.	小心背后。
+N3_ANY_BrandenPAs_ManDownUndetected_BRNDN_100	布兰登的广播（随机）/N3_ANY_BrandenPAs_ManDownUndetected	霍华德·布兰登	Man down!	有人倒下了！
+N3_ANY_BrandenPAs_PlayerDiscovered_BRNDN_010	布兰登的广播（随机）/N3_ANY_BrandenPAs_PlayerDiscovered	霍华德·布兰登	There he is!	他在那！
+N3_ANY_BrandenPAs_PlayerDiscovered_BRNDN_020	布兰登的广播（随机）/N3_ANY_BrandenPAs_PlayerDiscovered	霍华德·布兰登	Light him up!	朝他开火！
+N3_ANY_BrandenPAs_PlayerDiscovered_BRNDN_030	布兰登的广播（随机）/N3_ANY_BrandenPAs_PlayerDiscovered	霍华德·布兰登	You're dead, Batman!	你死定了，蝙蝠侠！
+N3_ANY_BrandenPAs_PlayerDiscovered_BRNDN_040	布兰登的广播（随机）/N3_ANY_BrandenPAs_PlayerDiscovered	霍华德·布兰登	Back for more, Bat?	还没挨够吗，蝙蝠？
+N3_ANY_BrandenPAs_PlayerDiscovered_BRNDN_050	布兰登的广播（随机）/N3_ANY_BrandenPAs_PlayerDiscovered	霍华德·布兰登	There! Kill him this time!	在那！这次一定要杀了他！
+N3_ANY_BrandenPAs_PlayerDiscovered_BRNDN_060	布兰登的广播（随机）/N3_ANY_BrandenPAs_PlayerDiscovered	霍华德·布兰登	Stepped in it now, Batman.	你这下可惹上大麻烦了，蝙蝠侠。
+N3_ANY_BrandenPAs_PlayerDiscovered_BRNDN_070	布兰登的广播（随机）/N3_ANY_BrandenPAs_PlayerDiscovered	霍华德·布兰登	Don't move, freak!	不许动，怪胎！
+N3_ANY_BrandenPAs_AlertMode_BRNDN_010	布兰登的广播（随机）/N3_ANY_BrandenPAs_AlertMode	霍华德·布兰登	Bolton never had him runnin' like this!	博尔顿可从没把他追成这样！
+N3_ANY_BrandenPAs_AlertMode_BRNDN_020	布兰登的广播（随机）/N3_ANY_BrandenPAs_AlertMode	霍华德·布兰登	Don't let up!	别停手！
+N3_ANY_BrandenPAs_AlertMode_BRNDN_030	布兰登的广播（随机）/N3_ANY_BrandenPAs_AlertMode	霍华德·布兰登	Bout time I get to watch you die!	我总算能看着你死了！
+N3_ANY_BrandenPAs_AlertMode_BRNDN_040	布兰登的广播（随机）/N3_ANY_BrandenPAs_AlertMode	霍华德·布兰登	Make him bleed!	让他流血！
+N3_ANY_BrandenPAs_AlertMode_BRNDN_050	布兰登的广播（随机）/N3_ANY_BrandenPAs_AlertMode	霍华德·布兰登	Can't outrun a bullet, Bat!	你跑不过子弹，蝙蝠！
+N3_ANY_BrandenPAs_AlertMode_BRNDN_060	布兰登的广播（随机）/N3_ANY_BrandenPAs_AlertMode	霍华德·布兰登	Anyone who takes down that bastard gets a huge payday!	谁放倒那个混蛋，就能大赚一笔！
+N3_ANY_BrandenPAs_AlertMode_BRNDN_070	布兰登的广播（随机）/N3_ANY_BrandenPAs_AlertMode	霍华德·布兰登	Bag him and tag him!	把他装进裹尸袋！
+N3_ANY_BrandenPAs_RegainStealth_BRNDN_010	布兰登的广播（随机）/N3_ANY_BrandenPAs_RegainStealth	霍华德·布兰登	You lost him? Do I gotta do everything myself?	你们把他跟丢了？难道什么都得我亲自来？
+N3_ANY_BrandenPAs_RegainStealth_BRNDN_020	布兰登的广播（随机）/N3_ANY_BrandenPAs_RegainStealth	霍华德·布兰登	He'll come back. He always does.	他会回来的。他总会回来。
+N3_ANY_BrandenPAs_RegainStealth_BRNDN_030	布兰登的广播（随机）/N3_ANY_BrandenPAs_RegainStealth	霍华德·布兰登	Find him. And don't forget to look up, you morons.	找到他。别忘了抬头看，你们这些白痴。
+N3_ANY_BrandenPAs_RegainStealth_BRNDN_040	布兰登的广播（随机）/N3_ANY_BrandenPAs_RegainStealth	霍华德·布兰登	Coward! We got a score to settle.	懦夫！咱们还有笔账要算。
+N3_ANY_BrandenPAs_RegainStealth_BRNDN_050	布兰登的广播（随机）/N3_ANY_BrandenPAs_RegainStealth	霍华德·布兰登	TYGER ain't the SWAT team. We'll kill ya and skip the paperwork.	TYGER可不是特警队。我们会直接杀了你，连文件都省了。
+N3_ANY_BrandenPAs_RegainStealth_BRNDN_060	布兰登的广播（随机）/N3_ANY_BrandenPAs_RegainStealth	霍华德·布兰登	You better run, Bats. I don't forgive what you did to me over Christmas.	你最好快跑，蝙蝠仔。你圣诞节对我干的事，我可没原谅你。
+N3_ANY_BrandenPAs_EncounterEnd_BRNDN_010	布兰登的广播（随机）/N3_ANY_BrandenPAs_EncounterEnd	霍华德·布兰登	You all suck. Anyone else, if you see him, kill him! Guy's got a million bounties on his head.	你们都烂透了。其他人，你们看见他就杀！他脑袋上可挂着一百万份悬赏。
+N3_ANY_BrandenPAs_EncounterEnd_BRNDN_020	布兰登的广播（随机）/N3_ANY_BrandenPAs_EncounterEnd	霍华德·布兰登	Idiots.	白痴。
+N3_ANY_BrandenPAs_EncounterEnd_BRNDN_030	布兰登的广播（随机）/N3_ANY_BrandenPAs_EncounterEnd	霍华德·布兰登	Ugh. First SWAT, then TYGER. I gotta get better friends.	呃。先是特警队，再是TYGER。我得交些像样的朋友。
+N3_AW_BatmanEntersLab_BATMN_020	密室中的韦斯克/N3_AW_BatmanEntersLab	蝙蝠侠	I should talk to Wesker.	我该和韦斯克谈谈。
+N3_AW_WeskerSings_WESKR_010	密室中的韦斯克/N3_AW_WeskerSings	阿诺德·韦斯克	Whatever happens...	不管发生什么……
+N3_AW_WeskerSings_WESKR_020	密室中的韦斯克/N3_AW_WeskerSings	阿诺德·韦斯克	...we got us!	……我们还有彼此！
+N3_AW_WeskerSings_WESKR_030	密室中的韦斯克/N3_AW_WeskerSings	阿诺德·韦斯克	Closer than pages stuck in a book.	比夹在书里的书页还要亲。
+N3_AW_WeskerSings_WESKR_040	密室中的韦斯克/N3_AW_WeskerSings	阿诺德·韦斯克	Closer than ripples and something, oh...	比涟漪和什么还要亲，哦……
+N3_AW_WeskerSings_WESKR_050	密室中的韦斯克/N3_AW_WeskerSings	阿诺德·韦斯克	Something down the avenue.	什么沿着大街走。
+N3_AW_WeskerSings_WESKR_060	密室中的韦斯克/N3_AW_WeskerSings	阿诺德·韦斯克	Wherever you find me—	无论你在哪里找到我——
+N3_AW_WeskerSings_WOODY_080	密室中的韦斯克/N3_AW_WeskerSings	伍迪（韦斯克的木偶）	You'll find Woody!	你就会找到伍迪！
+N3_AW_WeskerSings_WOODY_090	密室中的韦斯克/N3_AW_WeskerSings	伍迪（韦斯克的木偶）	Just look...	只要你看……
+N3_AW_WeskerSings_WOODY_110	密室中的韦斯克/N3_AW_WeskerSings	伍迪（韦斯克的木偶）	Dum, dum-dum-dum...	咚，咚咚咚……
+N3_AW_WeskerSings_WOODY_120	密室中的韦斯克/N3_AW_WeskerSings	伍迪（韦斯克的木偶）	Duh-dum, duh-dum, duh-dum!	嘟咚，嘟咚，嘟咚！
+N3_AW_WeskerSings_WOODY_130	密室中的韦斯克/N3_AW_WeskerSings	伍迪（韦斯克的木偶）	Ah dumpa-dum...	啊，咚啪咚……
+N3_AW_WeskerSings_SoftLock_BATMN_010	密室中的韦斯克/N3_AW_WeskerSings_SoftLock	蝙蝠侠	This isn't the way to Crane.	这不是去找克莱恩的路。
+N3_AW_WeskerSings_SoftLock_BATMN_020	密室中的韦斯克/N3_AW_WeskerSings_SoftLock	蝙蝠侠	Crane's not this way.	克莱恩不在这边。
+N3_AW_WeskerSings_SoftLock_BATMN_030	密室中的韦斯克/N3_AW_WeskerSings_SoftLock	蝙蝠侠	No need to go back. Crane's up ahead.	没必要回去。克莱恩就在前面。
+N3_AW_TalkToWesker_BATMN_010	密室中的韦斯克/N3_AW_TalkToWesker	蝙蝠侠	Where's Crane?	克莱恩在哪？
+N3_AW_TalkToWesker_WESKR_020	密室中的韦斯克/N3_AW_TalkToWesker	阿诺德·韦斯克	Oh ho, wha-?	哦嚯，什么？
+N3_AW_TalkToWesker_WESKR_030	密室中的韦斯克/N3_AW_TalkToWesker	阿诺德·韦斯克	Where's Woody?	伍迪呢？
+N3_AW_TalkToWesker_WESKR_040	密室中的韦斯克/N3_AW_TalkToWesker	阿诺德·韦斯克	Oh, oh!	哦，哦！
+N3_AW_TalkToWesker_WESKR_050	密室中的韦斯克/N3_AW_TalkToWesker	阿诺德·韦斯克	What are... What are you doing here, Batman?	你在……你在这里干什么，蝙蝠侠？
+N3_AW_TalkToWesker_BATMN_060	密室中的韦斯克/N3_AW_TalkToWesker	蝙蝠侠	Dr. Crane was hurting you.	克莱恩医生在伤害你。
+N3_AW_TalkToWesker_BATMN_070	密室中的韦斯克/N3_AW_TalkToWesker	蝙蝠侠	Where did he go?	他去哪了？
+N3_AW_TalkToWesker_WESKR_080	密室中的韦斯克/N3_AW_TalkToWesker	阿诺德·韦斯克	Right through that door.	就从那扇门过去了。
+N3_AW_TalkToWesker_WESKR_090	密室中的韦斯克/N3_AW_TalkToWesker	阿诺德·韦斯克	But he wasn't hurting me. He was...	但他没有伤害我。他是在……
+N3_AW_TalkToWesker_WESKR_100	密室中的韦斯克/N3_AW_TalkToWesker	阿诺德·韦斯克	...helping me.	……帮我。
+N3_AW_TalkToWesker_BATMN_110	密室中的韦斯克/N3_AW_TalkToWesker	蝙蝠侠	Stay here.	待在这里。
+N3_AW_TalkToWesker_BATMN_120	密室中的韦斯克/N3_AW_TalkToWesker	蝙蝠侠	I'll find him.	我去找他。
+N3_AW_TalkToWesker_Nudges_WESKR_010	密室中的韦斯克/N3_AW_TalkToWesker_Nudges	阿诺德·韦斯克	Where's Woody gone to?	伍迪去哪了？
+N3_AW_TalkToWesker_Nudges_WESKR_020	密室中的韦斯克/N3_AW_TalkToWesker_Nudges	阿诺德·韦斯克	I can't talk unless I have Woody.	没有伍迪，我没法说话。
+N3_AW_TalkToWesker_Nudges_WESKR_030	密室中的韦斯克/N3_AW_TalkToWesker_Nudges	阿诺德·韦斯克	I won't say anything at all without...without Woody.	我什么都不会说的，要是没有……没有伍迪。
+N3_AW_DrCraneWhispers_CRANE_010	克莱恩的低语/N3_AW_DrCraneWhispers	克莱恩医生	Your true nature hides in the shadows.	你的真实本性，藏在暗影之中。
+N3_AW_DrCraneWhispers_CRANE_020	克莱恩的低语/N3_AW_DrCraneWhispers	克莱恩医生	The light binds you to the charm of your mimeo apostate.	光将你束缚于那油印叛教者的魅力。
+N3_AW_DrCraneWhispers_CRANE_030	克莱恩的低语/N3_AW_DrCraneWhispers	克莱恩医生	When the Rat King arrives, he will take the form of an inmate.	鼠王到来时，他会以囚犯的模样现身。
+N3_AW_DrCraneWhispers_CRANE_040	克莱恩的低语/N3_AW_DrCraneWhispers	克莱恩医生	The weight of his death in my arms, then on the world.	他死亡的重量，先在我怀中，再压在世界之上。
+N3_AW_DrCraneWhispers_CRANE_050	克莱恩的低语/N3_AW_DrCraneWhispers	克莱恩医生	Seventh century.	第七世纪。
+N3_AW_DrCraneWhispers_CRANE_060	克莱恩的低语/N3_AW_DrCraneWhispers	克莱恩医生	Memories make a mess of things.	记忆把事情弄得一团糟。
+N3_AW_DrCraneWhispers_CRANE_070	克莱恩的低语/N3_AW_DrCraneWhispers	克莱恩医生	Your psyche requires near-constant recalibration.	你的心灵需要近乎不断的重新校准。
+N3_AW_DrCraneWhispers_CRANE_080	克莱恩的低语/N3_AW_DrCraneWhispers	克莱恩医生	Expect some dizziness and look out for static charge.	会有些头晕，请留意静电。
+N3_AW_DrCraneWhispers_CRANE_090	克莱恩的低语/N3_AW_DrCraneWhispers	克莱恩医生	A poet’s pledge.	诗人的誓言。
+N3_AW_DrCraneWhispers_CRANE_100	克莱恩的低语/N3_AW_DrCraneWhispers	克莱恩医生	Your shadow at morning striding behind you, or your shadow at evening rising to meet you.	早晨，你的影子在身后迈步；傍晚，你的影子起身迎接你。
+N3_AW_DrCraneWhispers_CRANE_110	克莱恩的低语/N3_AW_DrCraneWhispers	克莱恩医生	The arrival is set for midnight.	抵达定在午夜。
+N3_AW_DrCraneWhispers_CRANE_120	克莱恩的低语/N3_AW_DrCraneWhispers	克莱恩医生	Prepare the arrival of the alabaster man.	准备迎接雪花石膏之人。
+N3_AW_DrCraneWhispers_CRANE_130	克莱恩的低语/N3_AW_DrCraneWhispers	克莱恩医生	Coordinates remain for second sweep of corpus callosum.	胼胝体第二次扫描的坐标仍在。
+N3_AW_DrCraneWhispers_CRANE_140	克莱恩的低语/N3_AW_DrCraneWhispers	克莱恩医生	Watch the sky for electromagnetic disciples.	注意天空，提防电磁门徒。
+N3_AW_DrCraneWhispers_CRANE_150	克莱恩的低语/N3_AW_DrCraneWhispers	克莱恩医生	Everything is ready on the dark side of the moon. The shadow needs your attention now, Batman.	月球的暗面，一切都已就绪。暗影现在需要你的关注，蝙蝠侠。
+N3_AW_DrCraneWhispers_CRANE_160	克莱恩的低语/N3_AW_DrCraneWhispers	克莱恩医生	You will elevate the threat level in anticipation of the creature.	你会提高威胁等级，等待那生物到来。
+N3_AW_DrCraneWhispers_CRANE_170	克莱恩的低语/N3_AW_DrCraneWhispers	克莱恩医生	Simon Messenger is the Rat King.	西蒙·梅辛杰就是鼠王。
+N3_AW_DrCraneWhispers_CRANE_180	克莱恩的低语/N3_AW_DrCraneWhispers	克莱恩医生	Never trust a bird that doesn’t eat spiders.	永远别相信不吃蜘蛛的鸟。
+N3_AW_DrCraneWhispers_CRANE_190	克莱恩的低语/N3_AW_DrCraneWhispers	克莱恩医生	Hardwired sedition.	固化的煽动。
+N3_AW_DrCraneWhispers_CRANE_200	克莱恩的低语/N3_AW_DrCraneWhispers	克莱恩医生	The sadness will last forever.	悲伤将永远持续。
+N3_AW_DrCraneWhispers_CRANE_210	克莱恩的低语/N3_AW_DrCraneWhispers	克莱恩医生	Go south one degree.	向南一度。
+N3_AW_DrCraneWhispers_CRANE_220	克莱恩的低语/N3_AW_DrCraneWhispers	克莱恩医生	A new day’s nightmare.	新一天的噩梦。
+N3_AW_DrCraneWhispers_CRANE_230	克莱恩的低语/N3_AW_DrCraneWhispers	克莱恩医生	Watch your step. Or we will watch it for you.	小心脚下。否则我们会替你小心。
+N3_AW_DrCraneWhispers_CRANE_240	克莱恩的低语/N3_AW_DrCraneWhispers	克莱恩医生	Come back, even as shadow. Even as dream.	回来吧，哪怕只是影子。哪怕只是梦。
+N3_AW_DrCraneWhispers_CRANE_250	克莱恩的低语/N3_AW_DrCraneWhispers	克莱恩医生	Make the darkness conscious.	让黑暗浮现于意识。
+N3_AW_DrCraneWhispers_CRANE_260	克莱恩的低语/N3_AW_DrCraneWhispers	克莱恩医生	All above the burning ledge.	全都在燃烧的边缘之上。
+N3_AW_DrCraneWhispers_CRANE_270	克莱恩的低语/N3_AW_DrCraneWhispers	克莱恩医生	Adoxography.	琐物美文。
+N3_AW_DrCraneWhispers_CRANE_280	克莱恩的低语/N3_AW_DrCraneWhispers	克莱恩医生	Rapid fire tollbooth.	速射收费站。
+N3_AW_DrCraneWhispers_CRANE_290	克莱恩的低语/N3_AW_DrCraneWhispers	克莱恩医生	Immortality feeding its young.	永生哺育着它的幼崽。
+N3_AW_DrCraneWhispers_CRANE_300	克莱恩的低语/N3_AW_DrCraneWhispers	克莱恩医生	Howling, inverted acrimony.	嚎叫的，倒置的怨毒。
+N3_AW_DrCraneWhispers_CRANE_310	克莱恩的低语/N3_AW_DrCraneWhispers	克莱恩医生	Scratch from record.	从记录中删去。
+N3_AW_DrCraneWhispers_CRANE_320	克莱恩的低语/N3_AW_DrCraneWhispers	克莱恩医生	Dormant glossolalia.	休眠的灵语。
+N3_AW_DrCraneWhispers_CRANE_330	克莱恩的低语/N3_AW_DrCraneWhispers	克莱恩医生	One time it happened that way.	有一次就是那样发生的。
+N3_AW_DrCraneWhispers_CRANE_340	克莱恩的低语/N3_AW_DrCraneWhispers	克莱恩医生	Avoid eye contact with returning missionary.	避免和归来的传教士目光接触。
+N3_AW_DrCraneWhispers_CRANE_350	克莱恩的低语/N3_AW_DrCraneWhispers	克莱恩医生	I don't know.	我不知道。
+N3_AW_CranesLab_CatwomanEcho_SLINA_010	回声/N3_AW_CranesLab_CatwomanEcho	瑟琳娜·凯尔	We can stay here and chat all day, or you can get moving. Since the bombs I placed have timers on them, I know which one I'd suggest.	我们可以在这里聊上一整天，你也可以赶紧行动。既然我放的炸弹都有定时器，我知道该建议你选哪个。
+N3_AW_CranesLab_CatwomanEcho_BATMN_020	回声/N3_AW_CranesLab_CatwomanEcho	蝙蝠侠	This isn't over.	这事还没完。
+N3_AW_CranesLab_CatwomanEcho_SLINA_030	回声/N3_AW_CranesLab_CatwomanEcho	瑟琳娜·凯尔	I sure hope not.	我可真希望没完。
+N3_AW_CranesLab_CatwomanEcho_BATMN_035	回声/N3_AW_CranesLab_CatwomanEcho	蝙蝠侠	Whoever hired Catwoman was powerful enough to cover her tracks. There’s no trace of her time here.	雇猫女的人很有势力，足以抹掉她的踪迹。她在这里待过，却没有任何痕迹。
+N3_AW_CranesLab_CatwomanEcho_ALFRD_040	回声/N3_AW_CranesLab_CatwomanEcho	阿尔弗雷德	I recall her escape. Distracting the Batman with explosives. Impressive for a common thief.	我记得她逃走的事。用炸药引开蝙蝠侠。对一个普通小偷来说，真了不起。
+N3_AW_CranesLab_CatwomanEcho_BATMN_050	回声/N3_AW_CranesLab_CatwomanEcho	蝙蝠侠	Nothing common about her. She knew I'd prioritize the bombs.	她一点也不普通。她知道我会先去处理炸弹。
+N3_AW_CranesLab_CatwomanEcho_ALFRD_060	回声/N3_AW_CranesLab_CatwomanEcho	阿尔弗雷德	Yes. And I imagine her rather impractical costume had no bearing on your decision to allow her escape.	是的。想必她那身颇不实用的服装，和您决定放她走毫无关系。

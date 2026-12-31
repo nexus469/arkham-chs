@@ -1,0 +1,606 @@
+id	scene	speaker	en	zh
+online/SDCharacterCustomization/Appearance/CustomisationAppearanceArchetype_desc	SDCharacterCustomization/Appearance		Choose your Elite character's body type.	选择你的精英角色的体型。
+online/SDCharacterCustomization/Appearance/CustomisationAppearanceFaceGear_desc	SDCharacterCustomization/Appearance		More gear can be purchased in Penguin's Black Market.	更多服饰可以在企鹅人的黑市购买。
+online/SDCharacterCustomization/Appearance/CustomisationAppearanceFacePaint_desc	SDCharacterCustomization/Appearance		More gear can be purchased in Penguin's Black Market.	更多服饰可以在企鹅人的黑市购买。
+online/SDCharacterCustomization/Appearance/CustomisationAppearanceFacialHair_desc	SDCharacterCustomization/Appearance		More gear can be purchased in Penguin's Black Market.	更多服饰可以在企鹅人的黑市购买。
+online/SDCharacterCustomization/Appearance/CustomisationAppearanceHair_desc	SDCharacterCustomization/Appearance		More gear can be purchased in Penguin's Black Market.	更多服饰可以在企鹅人的黑市购买。
+online/SDCharacterCustomization/Appearance/CustomisationAppearanceLower_desc	SDCharacterCustomization/Appearance		More gear can be purchased in Penguin's Black Market.	更多服饰可以在企鹅人的黑市购买。
+online/SDCharacterCustomization/Appearance/CustomisationAppearanceTattoo_desc	SDCharacterCustomization/Appearance		More gear can be purchased in Penguin's Black Market.	更多服饰可以在企鹅人的黑市购买。
+online/SDCharacterCustomization/Appearance/CustomisationAppearanceUndershirt_desc	SDCharacterCustomization/Appearance		More gear can be purchased in Penguin's Black Market.	更多服饰可以在企鹅人的黑市购买。
+online/SDCharacterCustomization/Appearance/CustomisationAppearanceUpper_desc	SDCharacterCustomization/Appearance		More gear can be purchased in Penguin's Black Market.	更多服饰可以在企鹅人的黑市购买。
+online/SDCharacterCustomization/Archetype/Average	SDCharacterCustomization/Archetype		Wiseguy	滑头
+online/SDCharacterCustomization/Archetype/Average_Desc	SDCharacterCustomization/Archetype		N/A	无
+online/SDCharacterCustomization/Archetype/Beefy	SDCharacterCustomization/Archetype		Beefy	壮汉
+online/SDCharacterCustomization/Archetype/Beefy_Desc	SDCharacterCustomization/Archetype		N/A	无
+online/SDCharacterCustomization/Archetype/Biker	SDCharacterCustomization/Archetype		Biker	飞车党
+online/SDCharacterCustomization/Archetype/Biker_Desc	SDCharacterCustomization/Archetype		N/A	无
+online/SDCharacterCustomization/Archetype/Black_Heavy	SDCharacterCustomization/Archetype		Tiny	小不点
+online/SDCharacterCustomization/Archetype/Black_Heavy_Desc	SDCharacterCustomization/Archetype		N/A	无
+online/SDCharacterCustomization/Archetype/Bones	SDCharacterCustomization/Archetype		Bones	骨头架
+online/SDCharacterCustomization/Archetype/Bones_Desc	SDCharacterCustomization/Archetype		N/A	无
+online/SDCharacterCustomization/Archetype/Chocolate	SDCharacterCustomization/Archetype		Bruiser	打手
+online/SDCharacterCustomization/Archetype/Chocolate_Desc	SDCharacterCustomization/Archetype		N/A	无
+online/SDCharacterCustomization/Archetype/Crash	SDCharacterCustomization/Archetype		Crash	莽撞鬼
+online/SDCharacterCustomization/Archetype/Crash_Desc	SDCharacterCustomization/Archetype		N/A	无
+online/SDCharacterCustomization/Archetype/Heavy	SDCharacterCustomization/Archetype		Oaf	傻大个
+online/SDCharacterCustomization/Archetype/Heavy_Desc	SDCharacterCustomization/Archetype		N/A	无
+online/SDCharacterCustomization/Archetype/Maddog	SDCharacterCustomization/Archetype		Mad Dog	疯狗
+online/SDCharacterCustomization/Archetype/Maddog_Desc	SDCharacterCustomization/Archetype		N/A	无
+online/SDCharacterCustomization/Archetype/Meathead	SDCharacterCustomization/Archetype		Meat Head	蠢货
+online/SDCharacterCustomization/Archetype/Meathead_Desc	SDCharacterCustomization/Archetype		N/A	无
+online/SDCharacterCustomization/Archetype/Melt	SDCharacterCustomization/Archetype		Melt	烂脸
+online/SDCharacterCustomization/Archetype/Melt_Desc	SDCharacterCustomization/Archetype		N/A	无
+online/SDCharacterCustomization/Archetype/Mex	SDCharacterCustomization/Archetype		Craggy	糙汉
+online/SDCharacterCustomization/Archetype/Mex_Desc	SDCharacterCustomization/Archetype		N/A	无
+online/SDCharacterCustomization/Archetype/NewBeef	SDCharacterCustomization/Archetype		Brick	砖头
+online/SDCharacterCustomization/Archetype/NewBeef_Desc	SDCharacterCustomization/Archetype		N/A	无
+online/SDCharacterCustomization/Archetype/Ratface	SDCharacterCustomization/Archetype		Rat Face	老鼠脸
+online/SDCharacterCustomization/Archetype/Ratface_Desc	SDCharacterCustomization/Archetype		N/A	无
+online/SDCharacterCustomization/Archetype/Roids	SDCharacterCustomization/Archetype		Rage	暴怒
+online/SDCharacterCustomization/Archetype/Roids_Desc	SDCharacterCustomization/Archetype		N/A	无
+online/SDCharacterCustomization/Archetype/Samoan	SDCharacterCustomization/Archetype		Heavy	重磅
+online/SDCharacterCustomization/Archetype/Samoan_Desc	SDCharacterCustomization/Archetype		N/A	无
+online/SDCharacterCustomization/Archetype/Scarface	SDCharacterCustomization/Archetype		Scar Face	疤脸
+online/SDCharacterCustomization/Archetype/Scarface_Desc	SDCharacterCustomization/Archetype		N/A	无
+online/SDCharacterCustomization/Archetype/Skinny	SDCharacterCustomization/Archetype		Skinny	瘦猴
+online/SDCharacterCustomization/Archetype/Skinny_Desc	SDCharacterCustomization/Archetype		N/A	无
+online/SDCharacterCustomization/Archetype/Yakuza	SDCharacterCustomization/Archetype		Sneer	冷笑
+online/SDCharacterCustomization/Archetype/Yakuza_Desc	SDCharacterCustomization/Archetype		N/A	无
+online/SDCharacterCustomization/CustomisationMenuTitle/CustomisationAppear	SDCharacterCustomization/CustomisationMenuTitle		APPEARANCE	外观
+online/SDCharacterCustomization/CustomisationMenuTitle/CustomisationArchetype	SDCharacterCustomization/CustomisationMenuTitle		ARCHETYPE	体型原型
+online/SDCharacterCustomization/CustomisationMenuTitle/CustomisationBatman	SDCharacterCustomization/CustomisationMenuTitle		BATMAN	蝙蝠侠
+online/SDCharacterCustomization/CustomisationMenuTitle/CustomisationColour	SDCharacterCustomization/CustomisationMenuTitle		COLOR	颜色
+online/SDCharacterCustomization/CustomisationMenuTitle/CustomisationConsumables	SDCharacterCustomization/CustomisationMenuTitle		CONSUMABLES	消耗品
+online/SDCharacterCustomization/CustomisationMenuTitle/CustomisationFaceGear	SDCharacterCustomization/CustomisationMenuTitle		HEAD GEAR	头饰
+online/SDCharacterCustomization/CustomisationMenuTitle/CustomisationFacePaint	SDCharacterCustomization/CustomisationMenuTitle		FACE PAINT	脸部彩绘
+online/SDCharacterCustomization/CustomisationMenuTitle/CustomisationFacialHair	SDCharacterCustomization/CustomisationMenuTitle		FACIAL HAIR	胡须
+online/SDCharacterCustomization/CustomisationMenuTitle/CustomisationHair	SDCharacterCustomization/CustomisationMenuTitle		HAIR	头发
+online/SDCharacterCustomization/CustomisationMenuTitle/CustomisationLoadoutItems	SDCharacterCustomization/CustomisationMenuTitle		ITEMS	物品
+online/SDCharacterCustomization/CustomisationMenuTitle/CustomisationLoadoutWeapons	SDCharacterCustomization/CustomisationMenuTitle		WEAPON	武器
+online/SDCharacterCustomization/CustomisationMenuTitle/CustomisationLoadoutWeaponSkin	SDCharacterCustomization/CustomisationMenuTitle		WEAPON SKIN	武器皮肤
+online/SDCharacterCustomization/CustomisationMenuTitle/CustomisationLower	SDCharacterCustomization/CustomisationMenuTitle		LOWER	下装
+online/SDCharacterCustomization/CustomisationMenuTitle/CustomisationMain	SDCharacterCustomization/CustomisationMenuTitle		ELITE PROFILES	精英档案
+online/SDCharacterCustomization/CustomisationMenuTitle/CustomisationProfile	SDCharacterCustomization/CustomisationMenuTitle		CHARACTER LOADOUTS	角色配装
+online/SDCharacterCustomization/CustomisationMenuTitle/CustomisationRobin	SDCharacterCustomization/CustomisationMenuTitle		ROBIN	罗宾
+online/SDCharacterCustomization/CustomisationMenuTitle/CustomisationTattoo	SDCharacterCustomization/CustomisationMenuTitle		TATTOO	纹身
+online/SDCharacterCustomization/CustomisationMenuTitle/CustomisationUnderShirt	SDCharacterCustomization/CustomisationMenuTitle		UNDERSHIRT	内衬
+online/SDCharacterCustomization/CustomisationMenuTitle/CustomisationUpper	SDCharacterCustomization/CustomisationMenuTitle		UPPER	上装
+online/SDCharacterCustomization/CustomisationMenuTitle/PlayerLevel	SDCharacterCustomization/CustomisationMenuTitle		PLAYER LEVEL	玩家等级
+online/SDCharacterCustomization/FaceGear/Bane_Goggles_01	SDCharacterCustomization/FaceGear		Black Goggles	黑色护目镜
+online/SDCharacterCustomization/FaceGear/Bane_Goggles_01_Desc	SDCharacterCustomization/FaceGear		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/FaceGear/Bane_Goggles_01_Skin1	SDCharacterCustomization/FaceGear		Urban Goggles	都市护目镜
+online/SDCharacterCustomization/FaceGear/Bane_Goggles_01_Skin2	SDCharacterCustomization/FaceGear		Desert Goggles	沙漠护目镜
+online/SDCharacterCustomization/FaceGear/Bane_Hat_02	SDCharacterCustomization/FaceGear		Olive Spec Ops Cap	橄榄色特种行动帽
+online/SDCharacterCustomization/FaceGear/Bane_Hat_02_Desc	SDCharacterCustomization/FaceGear		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/FaceGear/Bane_Hat_02_Skin1	SDCharacterCustomization/FaceGear		Urban Spec Ops Cap	都市特种行动帽
+online/SDCharacterCustomization/FaceGear/Bane_Hat_02_Skin2	SDCharacterCustomization/FaceGear		Black Spec Ops Cap	黑色特种行动帽
+online/SDCharacterCustomization/FaceGear/Bane_Hat_03	SDCharacterCustomization/FaceGear		Black Beret	黑色贝雷帽
+online/SDCharacterCustomization/FaceGear/Bane_Hat_03_Desc	SDCharacterCustomization/FaceGear		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/FaceGear/Bane_Hat_03_Skin1	SDCharacterCustomization/FaceGear		Green Beret	绿色贝雷帽
+online/SDCharacterCustomization/FaceGear/Bane_Hat_03_Skin2	SDCharacterCustomization/FaceGear		Camo Beret	迷彩贝雷帽
+online/SDCharacterCustomization/FaceGear/Bane_Mask_01	SDCharacterCustomization/FaceGear		Black Balaclava	黑色头套
+online/SDCharacterCustomization/FaceGear/Bane_Mask_01_Desc	SDCharacterCustomization/FaceGear		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/FaceGear/Bane_Mask_01_RetailExclusive	SDCharacterCustomization/FaceGear		Special Forces Balaclava	特种部队头套
+online/SDCharacterCustomization/FaceGear/Bane_Mask_01_RetailExclusive_Desc	SDCharacterCustomization/FaceGear		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/FaceGear/Bane_Mask_01_Skin1	SDCharacterCustomization/FaceGear		Bane Mask Balaclava	贝恩面具头套
+online/SDCharacterCustomization/FaceGear/Bane_Mask_01_Skin2	SDCharacterCustomization/FaceGear		Camo Balaclava	迷彩头套
+online/SDCharacterCustomization/FaceGear/Bane_Mask_03	SDCharacterCustomization/FaceGear		Black Face Mask	黑色面罩
+online/SDCharacterCustomization/FaceGear/Bane_Mask_03_Desc	SDCharacterCustomization/FaceGear		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/FaceGear/Bane_Mask_03_Skin1	SDCharacterCustomization/FaceGear		Urban Face Mask	都市面罩
+online/SDCharacterCustomization/FaceGear/Bane_Mask_03_Skin2	SDCharacterCustomization/FaceGear		Desert Face Mask	沙漠面罩
+online/SDCharacterCustomization/FaceGear/Bane_Mask_04	SDCharacterCustomization/FaceGear		Black Skull Helmet	黑色骷髅头盔
+online/SDCharacterCustomization/FaceGear/Bane_Mask_04_Desc	SDCharacterCustomization/FaceGear		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/FaceGear/Bane_Mask_04_Skin1	SDCharacterCustomization/FaceGear		Desert Skull Helmet	沙漠骷髅头盔
+online/SDCharacterCustomization/FaceGear/Bane_Mask_04_Skin2	SDCharacterCustomization/FaceGear		Olive Skull Helmet	橄榄色骷髅头盔
+online/SDCharacterCustomization/FaceGear/Bane_Mask_05	SDCharacterCustomization/FaceGear		Wrestling Mask	摔跤面具
+online/SDCharacterCustomization/FaceGear/Bane_Mask_05_Desc	SDCharacterCustomization/FaceGear		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/FaceGear/Bane_Mask_05_Skin1	SDCharacterCustomization/FaceGear		Wrestling Mask - Skin 1	摔跤面具 - 皮肤1
+online/SDCharacterCustomization/FaceGear/Bane_Mask_05_Skin2	SDCharacterCustomization/FaceGear		Wrestling Mask - Skin 2	摔跤面具 - 皮肤2
+online/SDCharacterCustomization/FaceGear/Bane_Mask_06	SDCharacterCustomization/FaceGear		SWAT Helmet	特警头盔
+online/SDCharacterCustomization/FaceGear/Bane_Mask_06_Desc	SDCharacterCustomization/FaceGear		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/FaceGear/Bane_Mask_07	SDCharacterCustomization/FaceGear		Scrunched Balaclava	卷起的头套
+online/SDCharacterCustomization/FaceGear/Bane_Mask_07_Desc	SDCharacterCustomization/FaceGear		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/FaceGear/Joker_Bandana_01	SDCharacterCustomization/FaceGear		Prison Bandana	囚犯头巾
+online/SDCharacterCustomization/FaceGear/Joker_Bandana_01_Desc	SDCharacterCustomization/FaceGear		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/FaceGear/Joker_Mask_01	SDCharacterCustomization/FaceGear		Mauve-Eyed Pointy Mask	紫红眼尖面具
+online/SDCharacterCustomization/FaceGear/Joker_Mask_01_Desc	SDCharacterCustomization/FaceGear		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/FaceGear/Joker_Mask_01_Skin1	SDCharacterCustomization/FaceGear		Bearded Pointy Mask	大胡子尖面具
+online/SDCharacterCustomization/FaceGear/Joker_Mask_01_Skin2	SDCharacterCustomization/FaceGear		Bloodstripe Pointy Mask	血纹尖面具
+online/SDCharacterCustomization/FaceGear/Joker_Mask_03	SDCharacterCustomization/FaceGear		Broken Rosey Mask	破碎红脸蛋面具
+online/SDCharacterCustomization/FaceGear/Joker_Mask_03_Desc	SDCharacterCustomization/FaceGear		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/FaceGear/Joker_Mask_03_RetailExclusive	SDCharacterCustomization/FaceGear		Broken Vandal Mask	破碎涂鸦面具
+online/SDCharacterCustomization/FaceGear/Joker_Mask_03_RetailExclusive_Desc	SDCharacterCustomization/FaceGear		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/FaceGear/Joker_Mask_03_Skin1	SDCharacterCustomization/FaceGear		Broken Splotch Mask	破碎斑点面具
+online/SDCharacterCustomization/FaceGear/Joker_Mask_03_Skin2	SDCharacterCustomization/FaceGear		Broken Tic Tac Toe Mask	破碎井字棋面具
+online/SDCharacterCustomization/FaceGear/Joker_Mask_06	SDCharacterCustomization/FaceGear		Silent Stitched Mask	沉默缝线面具
+online/SDCharacterCustomization/FaceGear/Joker_Mask_06_Desc	SDCharacterCustomization/FaceGear		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/FaceGear/Joker_Mask_06_Skin1	SDCharacterCustomization/FaceGear		Toothy Stitched Mask	龇牙缝线面具
+online/SDCharacterCustomization/FaceGear/Joker_Mask_06_Skin2	SDCharacterCustomization/FaceGear		Clown Stitched Mask	小丑缝线面具
+online/SDCharacterCustomization/FaceGear/Joker_Mask_07	SDCharacterCustomization/FaceGear		Blue-Eye Pug Mask	蓝眼哈巴狗面具
+online/SDCharacterCustomization/FaceGear/Joker_Mask_07_Desc	SDCharacterCustomization/FaceGear		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/FaceGear/Joker_Mask_07_Skin1	SDCharacterCustomization/FaceGear		Red Spiral Pug Mask	红螺旋哈巴狗面具
+online/SDCharacterCustomization/FaceGear/Joker_Mask_07_Skin2	SDCharacterCustomization/FaceGear		X-Mouth Pug Mask	叉嘴哈巴狗面具
+online/SDCharacterCustomization/FaceGear/Joker_Mask_09	SDCharacterCustomization/FaceGear		Red Spiral Egghead Mask	红螺旋蛋头面具
+online/SDCharacterCustomization/FaceGear/Joker_Mask_09_Desc	SDCharacterCustomization/FaceGear		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/FaceGear/Joker_Mask_09_Skin1	SDCharacterCustomization/FaceGear		Black Spiral Egghead Mask	黑螺旋蛋头面具
+online/SDCharacterCustomization/FaceGear/Joker_Mask_09_Skin2	SDCharacterCustomization/FaceGear		Blue-Eyed Egghead Mask	蓝眼蛋头面具
+online/SDCharacterCustomization/FaceGear/Joker_Mask_10	SDCharacterCustomization/FaceGear		Happy Plate Mask	笑脸盘子面具
+online/SDCharacterCustomization/FaceGear/Joker_Mask_10_Desc	SDCharacterCustomization/FaceGear		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/FaceGear/Joker_Mask_10_Skin1	SDCharacterCustomization/FaceGear		Bullseye Plate Mask	靶心盘子面具
+online/SDCharacterCustomization/FaceGear/Joker_Mask_10_Skin2	SDCharacterCustomization/FaceGear		Green X Plate Mask	绿叉盘子面具
+online/SDCharacterCustomization/FaceGear/Joker_Mask_11	SDCharacterCustomization/FaceGear		Taped Headgear	胶带头饰
+online/SDCharacterCustomization/FaceGear/Joker_Mask_11_Desc-1	SDCharacterCustomization/FaceGear		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/FacePaint/Bane_FacePaint_01	SDCharacterCustomization/FacePaint		Anti-Glare Face Paint	防眩光脸部彩绘
+online/SDCharacterCustomization/FacePaint/Bane_FacePaint_01_Desc	SDCharacterCustomization/FacePaint		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/FacePaint/Bane_FacePaint_02	SDCharacterCustomization/FacePaint		Tactical Stripe Face Paint	战术条纹脸部彩绘
+online/SDCharacterCustomization/FacePaint/Bane_FacePaint_02_Desc	SDCharacterCustomization/FacePaint		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/FacePaint/Bane_FacePaint_03	SDCharacterCustomization/FacePaint		Tiger Stripe Face Paint	虎纹脸部彩绘
+online/SDCharacterCustomization/FacePaint/Bane_FacePaint_03_Desc	SDCharacterCustomization/FacePaint		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/FacePaint/Bane_FacePaint_04	SDCharacterCustomization/FacePaint		Bane Symbol Face Paint	贝恩标志脸部彩绘
+online/SDCharacterCustomization/FacePaint/Bane_FacePaint_04_Desc	SDCharacterCustomization/FacePaint		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/FacePaint/Bane_FacePaint_05	SDCharacterCustomization/FacePaint		Spec Ops Face Paint	特种行动脸部彩绘
+online/SDCharacterCustomization/FacePaint/Bane_FacePaint_05_Desc	SDCharacterCustomization/FacePaint		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/FacePaint/Bane_FacePaint_06	SDCharacterCustomization/FacePaint		Placeholder Face Paint 4	占位脸部彩绘4
+online/SDCharacterCustomization/FacePaint/Bane_FacePaint_06_Desc	SDCharacterCustomization/FacePaint		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/FacePaint/Joker_FacePaint_01	SDCharacterCustomization/FacePaint		Smiley Face Paint	笑脸脸部彩绘
+online/SDCharacterCustomization/FacePaint/Joker_FacePaint_01_Desc	SDCharacterCustomization/FacePaint		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/FacePaint/Joker_FacePaint_03	SDCharacterCustomization/FacePaint		Sad Face Paint	哭脸脸部彩绘
+online/SDCharacterCustomization/FacePaint/Joker_FacePaint_03_Desc	SDCharacterCustomization/FacePaint		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/FacePaint/Joker_FacePaint_04	SDCharacterCustomization/FacePaint		Dead Eye Face Paint	死人眼脸部彩绘
+online/SDCharacterCustomization/FacePaint/Joker_FacePaint_04_Desc	SDCharacterCustomization/FacePaint		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/FacePaint/Joker_FacePaint_06	SDCharacterCustomization/FacePaint		Black Eye Face Paint	黑眼圈脸部彩绘
+online/SDCharacterCustomization/FacePaint/Joker_FacePaint_06_Desc	SDCharacterCustomization/FacePaint		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/FacePaint/Joker_Facepaint_07	SDCharacterCustomization/FacePaint		Mime Face Paint	哑剧脸部彩绘
+online/SDCharacterCustomization/FacePaint/Joker_Facepaint_07_Desc	SDCharacterCustomization/FacePaint		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/FacePaint/Joker_FacePaint_08	SDCharacterCustomization/FacePaint		Upside Down Face Paint	颠倒脸部彩绘
+online/SDCharacterCustomization/FacePaint/Joker_FacePaint_08_Desc	SDCharacterCustomization/FacePaint		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/FacialHair/FacialHair_01	SDCharacterCustomization/FacialHair		Long Goatee	长山羊胡
+online/SDCharacterCustomization/FacialHair/FacialHair_01_Desc	SDCharacterCustomization/FacialHair		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/FacialHair/FacialHair_02	SDCharacterCustomization/FacialHair		Biker Beard	飞车党大胡子
+online/SDCharacterCustomization/FacialHair/FacialHair_02_Desc	SDCharacterCustomization/FacialHair		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/FacialHair/FacialHair_03	SDCharacterCustomization/FacialHair		Handlebar Chops	八字胡连鬓角
+online/SDCharacterCustomization/FacialHair/FacialHair_03_Desc	SDCharacterCustomization/FacialHair		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/FacialHair/FacialHair_04	SDCharacterCustomization/FacialHair		Trimmed Beard	修剪过的大胡子
+online/SDCharacterCustomization/FacialHair/FacialHair_04_Desc	SDCharacterCustomization/FacialHair		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/FacialHair/FacialHair_05	SDCharacterCustomization/FacialHair		Goatee	山羊胡
+online/SDCharacterCustomization/FacialHair/FacialHair_05_Desc	SDCharacterCustomization/FacialHair		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/FacialHair/FacialHair_06	SDCharacterCustomization/FacialHair		Mustache	小胡子
+online/SDCharacterCustomization/FacialHair/FacialHair_06_Desc	SDCharacterCustomization/FacialHair		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/FacialHair/FacialHair_07	SDCharacterCustomization/FacialHair		Stubble	胡茬
+online/SDCharacterCustomization/FacialHair/FacialHair_07_Desc	SDCharacterCustomization/FacialHair		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/FacialHair/FacialHair_08	SDCharacterCustomization/FacialHair		Short Goatee	短山羊胡
+online/SDCharacterCustomization/FacialHair/FacialHair_08_Desc	SDCharacterCustomization/FacialHair		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/FacialHair/FacialHair_09	SDCharacterCustomization/FacialHair		Mutton Chops	羊排络腮胡
+online/SDCharacterCustomization/FacialHair/FacialHair_09_Desc	SDCharacterCustomization/FacialHair		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/FacialHair/FacialHair_10	SDCharacterCustomization/FacialHair		Lamb Chops	小羊排络腮胡
+online/SDCharacterCustomization/FacialHair/FacialHair_10_Desc	SDCharacterCustomization/FacialHair		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/Hair/Bane_Hair_01	SDCharacterCustomization/Hair		Trimmed Hair	修剪整齐的头发
+online/SDCharacterCustomization/Hair/Bane_Hair_01_Desc	SDCharacterCustomization/Hair		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/Hair/Bane_Hair_02	SDCharacterCustomization/Hair		Buzz Cut	平头
+online/SDCharacterCustomization/Hair/Bane_Hair_02_Desc	SDCharacterCustomization/Hair		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/Hair/Bane_Hair_03	SDCharacterCustomization/Hair		Military Mohawk	军人莫西干头
+online/SDCharacterCustomization/Hair/Bane_Hair_03_Desc	SDCharacterCustomization/Hair		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/Hair/Bane_Hair_04	SDCharacterCustomization/Hair		Slicked-Back Hair	大背头
+online/SDCharacterCustomization/Hair/Bane_Hair_04_Desc	SDCharacterCustomization/Hair		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/Hair/Bane_Hair_05	SDCharacterCustomization/Hair		Savage	野人头
+online/SDCharacterCustomization/Hair/Bane_Hair_05_Desc	SDCharacterCustomization/Hair		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/Hair/Bane_Hair_06	SDCharacterCustomization/Hair		Ponytail	马尾
+online/SDCharacterCustomization/Hair/Bane_Hair_06_Desc	SDCharacterCustomization/Hair		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/Hair/Joker_Hair_01	SDCharacterCustomization/Hair		Psychobilly Pompadour	疯狂摇滚飞机头
+online/SDCharacterCustomization/Hair/Joker_Hair_01_Desc	SDCharacterCustomization/Hair		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/Hair/Joker_Hair_02	SDCharacterCustomization/Hair		Scraggly Hair	乱蓬蓬的头发
+online/SDCharacterCustomization/Hair/Joker_Hair_02_Desc	SDCharacterCustomization/Hair		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/Hair/Joker_Hair_03	SDCharacterCustomization/Hair		Dreads Ponytail	脏辫马尾
+online/SDCharacterCustomization/Hair/Joker_Hair_03_Desc	SDCharacterCustomization/Hair		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/Hair/Joker_Hair_04	SDCharacterCustomization/Hair		Corn Rows	玉米辫
+online/SDCharacterCustomization/Hair/Joker_Hair_04_Desc	SDCharacterCustomization/Hair		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/Hair/Joker_Hair_05	SDCharacterCustomization/Hair		Tufts	几撮毛
+online/SDCharacterCustomization/Hair/Joker_Hair_05_Desc	SDCharacterCustomization/Hair		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/Hair/Joker_Hair_06	SDCharacterCustomization/Hair		Double Mohawk	双排莫西干头
+online/SDCharacterCustomization/Hair/Joker_Hair_06_Desc	SDCharacterCustomization/Hair		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/Hair/Joker_Hair_07	SDCharacterCustomization/Hair		Messy Dreads	凌乱脏辫
+online/SDCharacterCustomization/Hair/Joker_Hair_07_Desc	SDCharacterCustomization/Hair		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/Hair/Joker_Hair_08	SDCharacterCustomization/Hair		Punk Mohawk	朋克莫西干头
+online/SDCharacterCustomization/Hair/Joker_Hair_08_Desc	SDCharacterCustomization/Hair		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/Hair/Joker_Hair_09	SDCharacterCustomization/Hair		Creepy Hair	诡异头发
+online/SDCharacterCustomization/Hair/Joker_Hair_09_Desc	SDCharacterCustomization/Hair		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/HeroSkin/Batman_1_Million	SDCharacterCustomization/HeroSkin		Batman One Million	百万蝙蝠侠
+online/SDCharacterCustomization/HeroSkin/Batman_1_Million_desc	SDCharacterCustomization/HeroSkin		Batman of the 853rd Century as he appears in the Batman: One Million comics.	来自853世纪的蝙蝠侠，出自漫画《百万蝙蝠侠》。
+online/SDCharacterCustomization/HeroSkin/Batman_1970	SDCharacterCustomization/HeroSkin		1970s Batman	1970年代版蝙蝠侠
+online/SDCharacterCustomization/HeroSkin/Batman_1970_desc	SDCharacterCustomization/HeroSkin		Batman as he appeared in comics of the 1970s.	1970年代漫画中的蝙蝠侠。
+online/SDCharacterCustomization/HeroSkin/Batman_1st_Appearance	SDCharacterCustomization/HeroSkin		1st Appearance Batman	初次登场版蝙蝠侠
+online/SDCharacterCustomization/HeroSkin/Batman_1st_Appearance_desc	SDCharacterCustomization/HeroSkin		Batman as he first appeared in Detective Comics #27, 1939.	1939年《侦探漫画》#27中首次登场的蝙蝠侠。
+online/SDCharacterCustomization/HeroSkin/Batman_60s_TVShow	SDCharacterCustomization/HeroSkin		Classic TV Series Batman	经典电视剧版蝙蝠侠
+online/SDCharacterCustomization/HeroSkin/Batman_60s_TVShow_desc	SDCharacterCustomization/HeroSkin		Classic 1960s TV show Batman.	1960年代经典电视剧中的蝙蝠侠。
+online/SDCharacterCustomization/HeroSkin/Batman_AC	SDCharacterCustomization/HeroSkin		Arkham City Batman	《阿卡姆之城》版蝙蝠侠
+online/SDCharacterCustomization/HeroSkin/Batman_AC_desc	SDCharacterCustomization/HeroSkin		Batman as he appears in the 2011 videogame Arkham City.	2011年电子游戏《阿卡姆之城》中的蝙蝠侠。
+online/SDCharacterCustomization/HeroSkin/Batman_AS	SDCharacterCustomization/HeroSkin		Animated Series Batman	动画版蝙蝠侠
+online/SDCharacterCustomization/HeroSkin/Batman_AS_desc	SDCharacterCustomization/HeroSkin		Batman as he appears in the TV show Batman: The Animated Series.	电视剧集《蝙蝠侠：动画系列》中的蝙蝠侠。
+online/SDCharacterCustomization/HeroSkin/Batman_Beyond	SDCharacterCustomization/HeroSkin		Batman Beyond	未来蝙蝠侠
+online/SDCharacterCustomization/HeroSkin/Batman_Beyond_desc	SDCharacterCustomization/HeroSkin		Batman as he appears in the animated TV series set in 2039's Neo-Gotham.	以2039年新哥谭为背景的动画电视剧集中的蝙蝠侠。
+online/SDCharacterCustomization/HeroSkin/Batman_Blackest_Night	SDCharacterCustomization/HeroSkin		Blackest Night Batman	《至黑之夜》版蝙蝠侠
+online/SDCharacterCustomization/HeroSkin/Batman_Blackest_Night_desc	SDCharacterCustomization/HeroSkin		The Black Lantern comics Batman. \n\nOnce unlocked, this skin can also be used in Arkham Origins™ Single Player Challenges.	“黑灯”漫画中的蝙蝠侠。\n\n解锁后，此皮肤也可在《阿卡姆起源™》单人挑战中使用。
+online/SDCharacterCustomization/HeroSkin/Batman_BrightestDay	SDCharacterCustomization/HeroSkin		Batman Brightest Day	《至明之日》版蝙蝠侠
+online/SDCharacterCustomization/HeroSkin/Batman_BrightestDay_desc	SDCharacterCustomization/HeroSkin		The White Lantern comics Batman.	“白灯”漫画中的蝙蝠侠。
+online/SDCharacterCustomization/HeroSkin/Batman_Corps	SDCharacterCustomization/HeroSkin		Sinestro Corps Batman	塞尼斯托军团版蝙蝠侠
+online/SDCharacterCustomization/HeroSkin/Batman_Corps_desc	SDCharacterCustomization/HeroSkin		Batman as he appears when a member of the Sinestro Corps.	身为塞尼斯托军团成员的蝙蝠侠。
+online/SDCharacterCustomization/HeroSkin/Batman_Dark_Knight	SDCharacterCustomization/HeroSkin		Dark Knight Returns	《黑暗骑士归来》版蝙蝠侠
+online/SDCharacterCustomization/HeroSkin/Batman_Dark_Knight_desc	SDCharacterCustomization/HeroSkin		Batman as he appears in 1986 comic The Dark Knight Returns.	1986年漫画《黑暗骑士归来》中的蝙蝠侠。
+online/SDCharacterCustomization/HeroSkin/Batman_DarkKnight	SDCharacterCustomization/HeroSkin		Arkham Origins™ Dark Knight	《阿卡姆起源™》版黑暗骑士
+online/SDCharacterCustomization/HeroSkin/Batman_DarkKnight_desc	SDCharacterCustomization/HeroSkin		Batman Dark Knight variant as he appears in 2013 videogame Arkham Origins™.	2013年电子游戏《阿卡姆起源™》中的黑暗骑士造型蝙蝠侠。
+online/SDCharacterCustomization/HeroSkin/Batman_Earth_1	SDCharacterCustomization/HeroSkin		Earth One Batman	《一号地球》版蝙蝠侠
+online/SDCharacterCustomization/HeroSkin/Batman_Earth_1_desc	SDCharacterCustomization/HeroSkin		Batman as he appears in 2012 comic Batman: Earth One.	2012年漫画《蝙蝠侠：一号地球》中的蝙蝠侠。
+online/SDCharacterCustomization/HeroSkin/Batman_Earth_Two	SDCharacterCustomization/HeroSkin		Earth 2 Batman	地球2蝙蝠侠
+online/SDCharacterCustomization/HeroSkin/Batman_Earth_Two_Alt	SDCharacterCustomization/HeroSkin		Earth 2 Dark Knight	地球2黑暗骑士
+online/SDCharacterCustomization/HeroSkin/Batman_Earth_Two_Alt_desc	SDCharacterCustomization/HeroSkin		Alt. version of the Batman from Earth 2, a parallel world in the DC comics Universe.	地球2蝙蝠侠的另一造型。地球2是DC漫画宇宙中的平行世界。
+online/SDCharacterCustomization/HeroSkin/Batman_Earth_Two_desc	SDCharacterCustomization/HeroSkin		The Batman from Earth 2, a parallel world in the DC comics Universe.	来自地球2的蝙蝠侠。地球2是DC漫画宇宙中的平行世界。
+online/SDCharacterCustomization/HeroSkin/Batman_Gaslight	SDCharacterCustomization/HeroSkin		Gotham By Gaslight Batman	《煤气灯下的哥谭》版蝙蝠侠
+online/SDCharacterCustomization/HeroSkin/Batman_Gaslight_desc	SDCharacterCustomization/HeroSkin		Batman as he appears in 1989’s alternative industrial revolution Gotham By Gaslight comics.	1989年以另一段工业革命历史为背景的漫画《煤气灯下的哥谭》中的蝙蝠侠。
+online/SDCharacterCustomization/HeroSkin/Batman_Inc	SDCharacterCustomization/HeroSkin		Batman Incorporated	《蝙蝠侠群英会》版蝙蝠侠
+online/SDCharacterCustomization/HeroSkin/Batman_Inc_desc	SDCharacterCustomization/HeroSkin		Batman as he appears in the 2010 Batman Incorporated comics.	2010年漫画《蝙蝠侠群英会》中的蝙蝠侠。
+online/SDCharacterCustomization/HeroSkin/Batman_Injustice	SDCharacterCustomization/HeroSkin		Injustice Batman	《不义联盟》版蝙蝠侠
+online/SDCharacterCustomization/HeroSkin/Batman_Injustice_desc	SDCharacterCustomization/HeroSkin		Batman as he appears in the 2013 videogame Injustice: Gods Among Us.	2013年电子游戏《不义联盟：人间之神》中的蝙蝠侠。
+online/SDCharacterCustomization/HeroSkin/Batman_Knightfall	SDCharacterCustomization/HeroSkin		Knightfall Batman	《骑士陨落》版蝙蝠侠
+online/SDCharacterCustomization/HeroSkin/Batman_Knightfall_desc	SDCharacterCustomization/HeroSkin		The Batman who beat Bane in the 1993 comic Batman: Knightfall.	1993年漫画《蝙蝠侠：骑士陨落》中打败贝恩的蝙蝠侠。
+online/SDCharacterCustomization/HeroSkin/Batman_Long_Halloween	SDCharacterCustomization/HeroSkin		Long Halloween Batman	《漫长的万圣节》版蝙蝠侠
+online/SDCharacterCustomization/HeroSkin/Batman_Long_Halloween_desc	SDCharacterCustomization/HeroSkin		Batman as he appears in the 1996 comic Batman: The Long Halloween comics.	1996年漫画《蝙蝠侠：漫长的万圣节》中的蝙蝠侠。
+online/SDCharacterCustomization/HeroSkin/Batman_New_52_Graphic	SDCharacterCustomization/HeroSkin		New 52 Batman	新52版蝙蝠侠
+online/SDCharacterCustomization/HeroSkin/Batman_New_52_Graphic_desc	SDCharacterCustomization/HeroSkin		Batman as he appears in the 2011 relaunched, rebooted comics.	2011年重启漫画中的蝙蝠侠。
+online/SDCharacterCustomization/HeroSkin/Batman_New_52_Metallic	SDCharacterCustomization/HeroSkin		New 52 Batman: Metallic	新52金属版蝙蝠侠
+online/SDCharacterCustomization/HeroSkin/Batman_New_52_Metallic_desc	SDCharacterCustomization/HeroSkin		Batman as he appears in the 2011 relaunched, rebooted comics: Metallic variant.	2011年重启漫画中的蝙蝠侠：金属版。
+online/SDCharacterCustomization/HeroSkin/Batman_Noel	SDCharacterCustomization/HeroSkin		Batman: Noël	《诺埃尔》版蝙蝠侠
+online/SDCharacterCustomization/HeroSkin/Batman_Noel_desc	SDCharacterCustomization/HeroSkin		Batman as he appears in the 2011 comic Batman: Noël.	2011年漫画《蝙蝠侠：诺埃尔》中的蝙蝠侠。
+online/SDCharacterCustomization/HeroSkin/Batman_OZ	SDCharacterCustomization/HeroSkin		Arkham Origins™ Batman	《阿卡姆起源™》版蝙蝠侠
+online/SDCharacterCustomization/HeroSkin/Batman_OZ_desc	SDCharacterCustomization/HeroSkin		Batman as he appears in 2013 videogame Arkham Origins™.	2013年电子游戏《阿卡姆起源™》中的蝙蝠侠。
+online/SDCharacterCustomization/HeroSkin/Batman_Red_Son	SDCharacterCustomization/HeroSkin		Red Son Batman	《红色之子》版蝙蝠侠
+online/SDCharacterCustomization/HeroSkin/Batman_Red_Son_desc	SDCharacterCustomization/HeroSkin		Soviet dissident Batman from the 2003 Superman: Red Son comic.	2003年漫画《超人：红色之子》中的苏联异见者蝙蝠侠。
+online/SDCharacterCustomization/HeroSkin/Batman_Round_Table	SDCharacterCustomization/HeroSkin		Dark Knight of the Round Table	圆桌黑暗骑士
+online/SDCharacterCustomization/HeroSkin/Batman_Round_Table_desc	SDCharacterCustomization/HeroSkin		Arthurian legend Bruce of Waynsmoor, from the Earth-395 comics of 1998.	亚瑟王传说中的韦恩斯摩尔的布鲁斯，出自1998年的“地球-395”漫画。
+online/SDCharacterCustomization/HeroSkin/Batman_ThrillKiller	SDCharacterCustomization/HeroSkin		ThrillKiller Batman	《惊悚杀手》版蝙蝠侠
+online/SDCharacterCustomization/HeroSkin/Batman_ThrillKiller_desc	SDCharacterCustomization/HeroSkin		Batman as he appears in Earth-37 1960s Elseworlds comics.	以1960年代为背景的“地球-37”《异世界》漫画中的蝙蝠侠。
+online/SDCharacterCustomization/HeroSkin/Batman_Worst_Nightmare	SDCharacterCustomization/HeroSkin		Worst Nightmare Batman	最可怕的噩梦蝙蝠侠
+online/SDCharacterCustomization/HeroSkin/Batman_Worst_Nightmare_desc	SDCharacterCustomization/HeroSkin		Batman as he appears in Joker’s nightmares in the 2013 videogame Arkham Origins™.	2013年电子游戏《阿卡姆起源™》中，小丑噩梦里的蝙蝠侠。
+online/SDCharacterCustomization/HeroSkin/Batman_Year_One	SDCharacterCustomization/HeroSkin		Year One Batman	《第一年》版蝙蝠侠
+online/SDCharacterCustomization/HeroSkin/Batman_Year_One_desc	SDCharacterCustomization/HeroSkin		Batman as he appears in 1987 comic Batman: Year One.	1987年漫画《蝙蝠侠：第一年》中的蝙蝠侠。
+online/SDCharacterCustomization/HeroSkin/Robin_AC	SDCharacterCustomization/HeroSkin		Arkham City Robin	《阿卡姆之城》版罗宾
+online/SDCharacterCustomization/HeroSkin/Robin_AC_desc	SDCharacterCustomization/HeroSkin		Robin as he appears in the 2011 videogame Arkham City.	2011年电子游戏《阿卡姆之城》中的罗宾。
+online/SDCharacterCustomization/HeroSkin/Robin_AS	SDCharacterCustomization/HeroSkin		Animated Series Robin	动画版罗宾
+online/SDCharacterCustomization/HeroSkin/Robin_AS_desc	SDCharacterCustomization/HeroSkin		Dick Grayson's Robin from Batman: The Animated Series.	《蝙蝠侠：动画系列》中迪克·格雷森扮演的罗宾。
+online/SDCharacterCustomization/HeroSkin/Robin_OZ	SDCharacterCustomization/HeroSkin		Arkham Origins™ Robin	《阿卡姆起源™》版罗宾
+online/SDCharacterCustomization/HeroSkin/Robin_OZ_Alt	SDCharacterCustomization/HeroSkin		Arkham Origins™ Robin Alt.	《阿卡姆起源™》版罗宾（另一造型）
+online/SDCharacterCustomization/HeroSkin/Robin_OZ_Alt_desc	SDCharacterCustomization/HeroSkin		Alternate version of Robin as he appears in the 2013 videogame Arkham Origins™.	2013年电子游戏《阿卡姆起源™》中罗宾的另一造型。
+online/SDCharacterCustomization/HeroSkin/Robin_OZ_desc	SDCharacterCustomization/HeroSkin		Robin as he appears in the 2013 videogame Arkham Origins™.	2013年电子游戏《阿卡姆起源™》中的罗宾。
+online/SDCharacterCustomization/HeroSkin/Robin_Red	SDCharacterCustomization/HeroSkin		Red Robin	红罗宾
+online/SDCharacterCustomization/HeroSkin/Robin_Red_desc	SDCharacterCustomization/HeroSkin		Tim Drake's new identity in the Teen Titans comics.	蒂姆·德雷克在漫画《少年泰坦》中的新身份。
+online/SDCharacterCustomization/HeroSkin/Robin_TimDrake_1990	SDCharacterCustomization/HeroSkin		Classic Tim Drake Robin	经典蒂姆·德雷克版罗宾
+online/SDCharacterCustomization/HeroSkin/Robin_TimDrake_1990_desc	SDCharacterCustomization/HeroSkin		Tim Drake as he appeared in comics of the 1990s.	1990年代漫画中的蒂姆·德雷克。
+online/SDCharacterCustomization/HeroSkin/Robin_TimDrake_2000	SDCharacterCustomization/HeroSkin		One Year Later Robin	《一年之后》版罗宾
+online/SDCharacterCustomization/HeroSkin/Robin_TimDrake_2000_desc	SDCharacterCustomization/HeroSkin		Tim Drake as he appeared in comics of the 2000s.	2000年代漫画中的蒂姆·德雷克。
+online/SDCharacterCustomization/Item/CUST_GDThugRCHelicopter1	SDCharacterCustomization/Item		RC Airship Bomb v1	遥控飞艇炸弹v1
+online/SDCharacterCustomization/Item/CUST_GDThugRCHelicopter1_desc	SDCharacterCustomization/Item		v1: Standard\nThis variant has the shortest cooldown duration.\n\nRemote-Controlled explosive airship, which detonates a Frag Grenade on contact or when triggered or when damaged.	v1：标准\n这种遥控飞艇的冷却时间最短。\n\n遥控的爆炸飞艇，碰到物体、手动触发或受到伤害时，会引爆一颗破片手榴弹。
+online/SDCharacterCustomization/Item/CUST_GDThugRCHelicopter2	SDCharacterCustomization/Item		RC Airship Bomb v2	遥控飞艇炸弹v2
+online/SDCharacterCustomization/Item/CUST_GDThugRCHelicopter2_desc	SDCharacterCustomization/Item		v2: Focused\nWith this variant of the RC Airship, the Frag explosion radius is smaller but causes more damage. The cooldown is slightly longer to compensate.\n\nRemote-Controlled explosive airship, which detonates a Frag Grenade on contact or when triggered or when damaged.	v2：集中\n这种遥控飞艇的破片爆炸范围较小，但伤害更高。作为代价，冷却时间略长。\n\n遥控的爆炸飞艇，碰到物体、手动触发或受到伤害时，会引爆一颗破片手榴弹。
+online/SDCharacterCustomization/Item/CUST_GDThugRCHelicopter3	SDCharacterCustomization/Item		RC Airship Bomb v3	遥控飞艇炸弹v3
+online/SDCharacterCustomization/Item/CUST_GDThugRCHelicopter3_desc	SDCharacterCustomization/Item		v3: Bigger Bang\nWith this variant of the RC Airship, the Frag explosion has a wider effective radius. The cooldown is slightly longer to compensate.\n\nRemote-Controlled explosive airship, which detonates a Frag Grenade on contact or when triggered or when damaged.	v3：更大爆炸\n这种遥控飞艇的破片爆炸有效范围更大。作为代价，冷却时间略长。\n\n遥控的爆炸飞艇，碰到物体、手动触发或受到伤害时，会引爆一颗破片手榴弹。
+online/SDCharacterCustomization/Item/CUST_GDThugRCHelicopter4	SDCharacterCustomization/Item		RC Airship Bomb v4	遥控飞艇炸弹v4
+online/SDCharacterCustomization/Item/CUST_GDThugRCHelicopter4_desc	SDCharacterCustomization/Item		v4: Endurance\nWith this variant of the RC Airship, it can be flown for longer before it automatically self-destructs. The cooldown is slightly longer to compensate.\n\nRemote-Controlled explosive airship, which detonates a Frag Grenade on contact or when triggered or when damaged.	v4：续航\n这种遥控飞艇能飞行更久，之后才会自动自毁。作为代价，冷却时间略长。\n\n遥控的爆炸飞艇，碰到物体、手动触发或受到伤害时，会引爆一颗破片手榴弹。
+online/SDCharacterCustomization/Item/CUST_GDThugRCHelicopter5	SDCharacterCustomization/Item		RC Airship Bomb v5	遥控飞艇炸弹v5
+online/SDCharacterCustomization/Item/CUST_GDThugRCHelicopter5_desc	SDCharacterCustomization/Item		v5: Stun\nWith this variant of the RC Airship, the Frag explosion stuns enemies over a larger area. The cooldown is slightly longer to compensate.\n\nRemote-Controlled explosive airship, which detonates a Frag Grenade on contact or when triggered or when damaged.	v5：击晕\n这种遥控飞艇的破片爆炸能在更大范围内击晕敌人。作为代价，冷却时间略长。\n\n遥控的爆炸飞艇，碰到物体、手动触发或受到伤害时，会引爆一颗破片手榴弹。
+online/SDCharacterCustomization/Item/CUST_GDThugSurpriseYoureDead1	SDCharacterCustomization/Item		Surprise, You're Dead! v1	惊喜！你死了！v1
+online/SDCharacterCustomization/Item/CUST_GDThugSurpriseYoureDead1_desc	SDCharacterCustomization/Item		v1: Standard\nThis variant of Surprise, You're Dead! has the shortest cooldown duration.\nJoker explosive boobytrap, used as a Fragmentation landmine. You can only deploy 1 at a time.	v1：标准\n这种“惊喜！你死了！”的冷却时间最短。\n小丑的爆炸诡雷，当作破片地雷使用。一次只能布置1个。
+online/SDCharacterCustomization/Item/CUST_GDThugSurpriseYoureDead2	SDCharacterCustomization/Item		Surprise, You're Dead! v2	惊喜！你死了！v2
+online/SDCharacterCustomization/Item/CUST_GDThugSurpriseYoureDead2_desc	SDCharacterCustomization/Item		v2: Focused\nWith this variant of Surprise, You're Dead! the Frag explosion has a smaller radius but does more damage. The cooldown is slightly longer to compensate.\nJoker explosive boobytrap, used as a Fragmentation landmine. You can only deploy 1 at a time.	v2：集中\n这种“惊喜！你死了！”的破片爆炸范围较小，但伤害更高。作为代价，冷却时间略长。\n小丑的爆炸诡雷，当作破片地雷使用。一次只能布置1个。
+online/SDCharacterCustomization/Item/CUST_GDThugSurpriseYoureDead3	SDCharacterCustomization/Item		Surprise, You're Dead! v3	惊喜！你死了！v3
+online/SDCharacterCustomization/Item/CUST_GDThugSurpriseYoureDead3_desc	SDCharacterCustomization/Item		v3: Flash\nWith this variant of Surprise, You're Dead! the explosion will temporarily blind enemies but do no actual damage. The cooldown is slightly longer to compensate.\nJoker explosive boobytrap, used as a landmine. You can only deploy 1 at a time.	v3：闪光\n这种“惊喜！你死了！”的爆炸会让敌人暂时失明，但不会造成实际伤害。作为代价，冷却时间略长。\n小丑的爆炸诡雷，当作地雷使用。一次只能布置1个。
+online/SDCharacterCustomization/Item/CUST_GDThugSurpriseYoureDead4	SDCharacterCustomization/Item		Surprise, You're Dead! v4	惊喜！你死了！v4
+online/SDCharacterCustomization/Item/CUST_GDThugSurpriseYoureDead4_desc	SDCharacterCustomization/Item		v4: Stun\nWith this variant of Surprise, You're Dead! the explosion will stun enemies over a wide area. The cooldown is slightly longer to compensate.\nJoker explosive boobytrap, used as a landmine. You can only deploy 1 at a time.	v4：击晕\n这种“惊喜！你死了！”的爆炸能在大范围内击晕敌人。作为代价，冷却时间略长。\n小丑的爆炸诡雷，当作地雷使用。一次只能布置1个。
+online/SDCharacterCustomization/Item/CUST_GDThugSurpriseYoureDead5	SDCharacterCustomization/Item		Surprise, You're Dead! v5	惊喜！你死了！v5
+online/SDCharacterCustomization/Item/CUST_GDThugSurpriseYoureDead5_desc	SDCharacterCustomization/Item		v5: Bigger Bang\nWith this variant of Surprise, You're Dead! the Frag damage has a greater effective radius. The cooldown is slightly longer to compensate.\nJoker explosive boobytrap, used as a Fragmentation landmine. You can only deploy 1 at a time.	v5：更大爆炸\n这种“惊喜！你死了！”的破片伤害有效范围更大。作为代价，冷却时间略长。\n小丑的爆炸诡雷，当作破片地雷使用。一次只能布置1个。
+online/SDCharacterCustomization/Item/CUST_GDThugUAV1	SDCharacterCustomization/Item		UAV v1	无人机v1
+online/SDCharacterCustomization/Item/CUST_GDThugUAV1_desc	SDCharacterCustomization/Item		v1: Standard\nThis variant of the UAV has the shortest cooldown duration.\nDeploys a pilotable Unmanned Aerial Vehicle (UAV). It fires mini-rockets which need a moment to range-find before launching. The UAV self-destructs after a while, or when hit by enemy fire.	v1：标准\n这种无人机的冷却时间最短。\n部署可操控的无人驾驶飞行器（UAV）。它会发射微型火箭弹，发射前需要片刻时间测距。无人机过一段时间，或被敌人击中后，就会自毁。
+online/SDCharacterCustomization/Item/CUST_GDThugUAV2	SDCharacterCustomization/Item		UAV v2	无人机v2
+online/SDCharacterCustomization/Item/CUST_GDThugUAV2_desc	SDCharacterCustomization/Item		v2: Fire Faster\nThis variant of the UAV has a faster firing sequence when firing its rockets. The cooldown is slightly longer to compensate.\nDeploys a pilotable Unmanned Aerial Vehicle (UAV). It fires mini-rockets which need a moment to range-find before launching. The UAV self-destructs after a while, or when hit by enemy fire.	v2：更快开火\n这种无人机发射火箭弹的过程更快。作为代价，冷却时间略长。\n部署可操控的无人驾驶飞行器（UAV）。它会发射微型火箭弹，发射前需要片刻时间测距。无人机过一段时间，或被敌人击中后，就会自毁。
+online/SDCharacterCustomization/Item/CUST_GDThugUAV3	SDCharacterCustomization/Item		UAV v3	无人机v3
+online/SDCharacterCustomization/Item/CUST_GDThugUAV3_desc	SDCharacterCustomization/Item		v3: Range-Find Faster\nThis variant of the UAV has a faster range-finder for firing its rockets. The cooldown is slightly longer to compensate.\nDeploys a pilotable Unmanned Aerial Vehicle (UAV). It fires mini-rockets which need a moment to range-find before launching. The UAV self-destructs after a while, or when hit by enemy fire.	v3：更快测距\n这种无人机发射火箭弹前的测距更快。作为代价，冷却时间略长。\n部署可操控的无人驾驶飞行器（UAV）。它会发射微型火箭弹，发射前需要片刻时间测距。无人机过一段时间，或被敌人击中后，就会自毁。
+online/SDCharacterCustomization/Item/CUST_GDThugUAV4	SDCharacterCustomization/Item		UAV v4	无人机v4
+online/SDCharacterCustomization/Item/CUST_GDThugUAV4_desc	SDCharacterCustomization/Item		v4: Bigger Bang\nThis variant of the UAV has rockets with a larger splash damage radius. The cooldown is slightly longer to compensate.\nDeploys a pilotable Unmanned Aerial Vehicle (UAV). It fires mini-rockets which need a moment to range-find before launching. The UAV self-destructs after a while, or when hit by enemy fire.	v4：更大爆炸\n这种无人机的火箭弹溅射伤害范围更大。作为代价，冷却时间略长。\n部署可操控的无人驾驶飞行器（UAV）。它会发射微型火箭弹，发射前需要片刻时间测距。无人机过一段时间，或被敌人击中后，就会自毁。
+online/SDCharacterCustomization/Item/CUST_GDThugUAV5	SDCharacterCustomization/Item		UAV v5	无人机v5
+online/SDCharacterCustomization/Item/CUST_GDThugUAV5_desc	SDCharacterCustomization/Item		v5: Faster Rockets\nThis variant of the UAV has rockets that travel more quickly. The cooldown is slightly longer to compensate.\nDeploys a pilotable Unmanned Aerial Vehicle (UAV). It fires mini-rockets which need a moment to range-find before launching. The UAV self-destructs after a while, or when hit by enemy fire.	v5：更快火箭弹\n这种无人机的火箭弹飞行速度更快。作为代价，冷却时间略长。\n部署可操控的无人驾驶飞行器（UAV）。它会发射微型火箭弹，发射前需要片刻时间测距。无人机过一段时间，或被敌人击中后，就会自毁。
+online/SDCharacterCustomization/Item/CUST_GDThugUltrasonicPulse1	SDCharacterCustomization/Item		Ultrasonic Pulse v1	超声波脉冲v1
+online/SDCharacterCustomization/Item/CUST_GDThugUltrasonicPulse1_desc	SDCharacterCustomization/Item		v1: Standard\nThis variant of the Ultrasonic Pulse has the shortest cooldown duration.\nUltrasonic shock weapon. Takes a moment to charge and deploy before damaging and stunning all hostiles in its blast radius.	v1：标准\n这种超声波脉冲的冷却时间最短。\n超声波冲击武器。需要片刻时间充能和部署，然后伤害并击晕爆炸范围内的所有敌人。
+online/SDCharacterCustomization/Item/CUST_GDThugUltrasonicPulse2	SDCharacterCustomization/Item		Ultrasonic Pulse v2	超声波脉冲v2
+online/SDCharacterCustomization/Item/CUST_GDThugUltrasonicPulse2_desc	SDCharacterCustomization/Item		v2: Shorter Charge\nThis variant of the Ultrasonic Pulse requires a shorter charge time. The cooldown is slightly longer to compensate.\nUltrasonic shock weapon. Takes a moment to charge and deploy before damaging and stunning all hostiles in its blast radius.	v2：更短充能\n这种超声波脉冲需要的充能时间更短。作为代价，冷却时间略长。\n超声波冲击武器。需要片刻时间充能和部署，然后伤害并击晕爆炸范围内的所有敌人。
+online/SDCharacterCustomization/Item/CUST_GDThugUltrasonicPulse3	SDCharacterCustomization/Item		Ultrasonic Pulse v3	超声波脉冲v3
+online/SDCharacterCustomization/Item/CUST_GDThugUltrasonicPulse3_desc	SDCharacterCustomization/Item		v3: Wider Radius\nThis variant of the Ultrasonic Pulse has a larger shock wave. The cooldown is slightly longer to compensate.\nUltrasonic shock weapon. Takes a moment to charge and deploy before damaging and stunning all hostiles in its blast radius.	v3：更大范围\n这种超声波脉冲的冲击波更大。作为代价，冷却时间略长。\n超声波冲击武器。需要片刻时间充能和部署，然后伤害并击晕爆炸范围内的所有敌人。
+online/SDCharacterCustomization/Item/CUST_GDThugUltrasonicPulse4	SDCharacterCustomization/Item		Ultrasonic Pulse v4	超声波脉冲v4
+online/SDCharacterCustomization/Item/CUST_GDThugUltrasonicPulse4_desc	SDCharacterCustomization/Item		v4: Stun Longer\nThis variant of the Ultrasonic Pulse has a shock wave that stuns an enemy caught in it for a longer time. The cooldown is slightly longer to compensate.\nUltrasonic shock weapon. Takes a moment to charge and deploy before damaging and stunning all hostiles in its blast radius.	v4：更久击晕\n这种超声波脉冲的冲击波，会让范围内的敌人眩晕更久。作为代价，冷却时间略长。\n超声波冲击武器。需要片刻时间充能和部署，然后伤害并击晕爆炸范围内的所有敌人。
+online/SDCharacterCustomization/Item/CUST_GDThugUltrasonicPulse5	SDCharacterCustomization/Item		Ultrasonic Pulse v5	超声波脉冲v5
+online/SDCharacterCustomization/Item/CUST_GDThugUltrasonicPulse5_desc	SDCharacterCustomization/Item		v5: More Damage\nThis variant of the Ultrasonic Pulse has a shock wave that damages an enemy caught in it more. The cooldown is slightly longer to compensate.\nUltrasonic shock weapon. Takes a moment to charge and deploy before damaging and stunning all hostiles in its blast radius.	v5：更高伤害\n这种超声波脉冲的冲击波，对范围内的敌人伤害更高。作为代价，冷却时间略长。\n超声波冲击武器。需要片刻时间充能和部署，然后伤害并击晕爆炸范围内的所有敌人。
+online/SDCharacterCustomization/Item/CUST_GDThugUltrasonicPulse6	SDCharacterCustomization/Item		Ultrasonic Pulse - Quick-Draw	超声波脉冲 - 快速拔出
+online/SDCharacterCustomization/Item/CUST_RDualWield01Tg	SDCharacterCustomization/Item		Dual Wield Nailguns v1	双持钉枪v1
+online/SDCharacterCustomization/Item/CUST_RDualWield01Tg_desc	SDCharacterCustomization/Item		v1: Standard\nThis variant of the Dual Wield Nailguns has the shortest cooldown duration.\nAkimbo Nailguns make you lethal at short range, but limit your mobility.	v1：标准\n这种双持钉枪的冷却时间最短。\n双手各持一把钉枪，近距离极具杀伤力，但会限制你的行动。
+online/SDCharacterCustomization/Item/CUST_RDualWield02Tg	SDCharacterCustomization/Item		Dual Wield Nailguns v2	双持钉枪v2
+online/SDCharacterCustomization/Item/CUST_RDualWield02Tg_desc	SDCharacterCustomization/Item		v2: Fire Longer\nThis variant of the Dual Wield Nailguns has significantly increased duration. The cooldown is slightly longer to compensate.\nAkimbo Nailguns make you lethal at short range, but limit your mobility.	v2：更久开火\n这种双持钉枪的持续时间大幅延长。作为代价，冷却时间略长。\n双手各持一把钉枪，近距离极具杀伤力，但会限制你的行动。
+online/SDCharacterCustomization/Item/CUST_RDualWield03Tg	SDCharacterCustomization/Item		Dual Wield Nailguns v3	双持钉枪v3
+online/SDCharacterCustomization/Item/CUST_RDualWield03Tg_desc	SDCharacterCustomization/Item		v3: Reduced Recoil\nThis variant of the Dual Wield Nailguns has significantly decreased recoil. The cooldown is slightly longer to compensate.\nAkimbo Nailguns make you lethal at short range, but limit your mobility.	v3：减小后坐力\n这种双持钉枪的后坐力大幅减小。作为代价，冷却时间略长。\n双手各持一把钉枪，近距离极具杀伤力，但会限制你的行动。
+online/SDCharacterCustomization/Item/CUST_RDualWield04Tg	SDCharacterCustomization/Item		Dual Wield Nailguns v4	双持钉枪v4
+online/SDCharacterCustomization/Item/CUST_RDualWield04Tg_desc	SDCharacterCustomization/Item		v4: No Movement Spread\nThis variant of the Dual Wield Nailguns does not have any spread penalty for movement. The cooldown is slightly longer to compensate.\nAkimbo Nailguns make you lethal at short range, but limit your mobility.	v4：移动不散射\n这种双持钉枪在移动时不会增加散射。作为代价，冷却时间略长。\n双手各持一把钉枪，近距离极具杀伤力，但会限制你的行动。
+online/SDCharacterCustomization/Item/CUST_RDualWield05Tg	SDCharacterCustomization/Item		Dual Wield Nailguns v5	双持钉枪v5
+online/SDCharacterCustomization/Item/CUST_RDualWield05Tg_desc	SDCharacterCustomization/Item		v5: Faster Reloads\nThis variant of the Dual Wield Nailguns can be reloaded significantly more quickly. The cooldown is slightly longer to compensate.\nAkimbo Nailguns make you lethal at short range, but limit your mobility.	v5：更快换弹匣\n这种双持钉枪的换弹匣速度大幅加快。作为代价，冷却时间略长。\n双手各持一把钉枪，近距离极具杀伤力，但会限制你的行动。
+online/SDCharacterCustomization/Item/CUST_RDualWield06Tg	SDCharacterCustomization/Item		Dual Wield - Quick-Draw	双持 - 快速拔出
+online/SDCharacterCustomization/Item/CUST_RGrenadeTg	SDCharacterCustomization/Item		Frag Grenades	破片手榴弹
+online/SDCharacterCustomization/Item/CUST_RRocketLauncher01Tg	SDCharacterCustomization/Item		Rocket Launcher	火箭发射器
+online/SDCharacterCustomization/Item/CUST_RSyringeLauncher01Tg	SDCharacterCustomization/Item		Syringe Launcher	注射器发射器
+online/SDCharacterCustomization/Item/CUST_RTacticalDart01Tg	SDCharacterCustomization/Item		Tactical Dart v1	战术飞镖v1
+online/SDCharacterCustomization/Item/CUST_RTacticalDart01Tg_desc	SDCharacterCustomization/Item		v1: Standard \nThis variant of the Tactical Dart has the shortest cooldown duration.\nCrossbow-launched proximity mine which stuns enemies and lets you track them even when out of line of sight. Carrying the launcher will slow you down.	v1：标准\n这种战术飞镖的冷却时间最短。\n由弩发射的感应地雷，能击晕敌人，即使敌人不在视线内，也能追踪他们。携带发射器会减慢你的速度。
+online/SDCharacterCustomization/Item/CUST_RTacticalDart02Tg	SDCharacterCustomization/Item		Tactical Dart v2	战术飞镖v2
+online/SDCharacterCustomization/Item/CUST_RTacticalDart02Tg_desc	SDCharacterCustomization/Item		v2: Longer Duration\nThis variant of the Tactical Dart has an electro-magnetic signature that lasts considerably longer. The cooldown is slightly longer to compensate.\nCrossbow-launched proximity mine which stuns enemies and lets you track them even when out of line of sight. Carrying the launcher will slow you down.	v2：更长持续时间\n这种战术飞镖的电磁信号持续时间长得多。作为代价，冷却时间略长。\n由弩发射的感应地雷，能击晕敌人，即使敌人不在视线内，也能追踪他们。携带发射器会减慢你的速度。
+online/SDCharacterCustomization/Item/CUST_RTacticalDart03Tg	SDCharacterCustomization/Item		Tactical Dart v3	战术飞镖v3
+online/SDCharacterCustomization/Item/CUST_RTacticalDart03Tg_desc	SDCharacterCustomization/Item		v3: Double Dart\nThis variant of the Tactical Dart allows two darts to be active at a time. The cooldown is slightly longer to compensate.\nCrossbow-launched proximity mine which stuns enemies and lets you track them even when out of line of sight. Carrying the launcher will slow you down.	v3：双镖\n这种战术飞镖可以同时有两枚生效。作为代价，冷却时间略长。\n由弩发射的感应地雷，能击晕敌人，即使敌人不在视线内，也能追踪他们。携带发射器会减慢你的速度。
+online/SDCharacterCustomization/Item/CUST_RTacticalDart04Tg	SDCharacterCustomization/Item		Tactical Dart v4	战术飞镖v4
+online/SDCharacterCustomization/Item/CUST_RTacticalDart04Tg_desc	SDCharacterCustomization/Item		v4: Wider Effective Radius\nThis variant of the Tactical Dart has double the effective radius. The cooldown is slightly longer to compensate.\nCrossbow-launched proximity mine which stuns enemies and lets you track them even when out of line of sight. Carrying the launcher will slow you down.	v4：更大有效范围\n这种战术飞镖的有效范围是原来的两倍。作为代价，冷却时间略长。\n由弩发射的感应地雷，能击晕敌人，即使敌人不在视线内，也能追踪他们。携带发射器会减慢你的速度。
+online/SDCharacterCustomization/Item/CUST_RTacticalDart05Tg	SDCharacterCustomization/Item		Tactical Dart v5	战术飞镖v5
+online/SDCharacterCustomization/Item/CUST_RTacticalDart05Tg_desc	SDCharacterCustomization/Item		v5: Longer Stun\nThis variant of the Tactical Dart stuns an enemy for considerably longer when triggered. The cooldown is slightly longer to compensate.\nCrossbow-launched proximity mine which stuns enemies and lets you track them even when out of line of sight. Carrying the launcher will slow you down.	v5：更久击晕\n这种战术飞镖触发时，会让敌人眩晕的时间长得多。作为代价，冷却时间略长。\n由弩发射的感应地雷，能击晕敌人，即使敌人不在视线内，也能追踪他们。携带发射器会减慢你的速度。
+online/SDCharacterCustomization/Item/CUST_RTacticalDart06Tg	SDCharacterCustomization/Item		Tactical Dart - Quick-Draw	战术飞镖 - 快速拔出
+online/SDCharacterCustomization/Item/CUST_RTacticalDart06Tg_desc	SDCharacterCustomization/Item		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/Item/CUST_RThermalGogglesTg	SDCharacterCustomization/Item		Enhanced Vision	增强视野
+online/SDCharacterCustomization/Item/CUST_RThermalGogglesTg_desc	SDCharacterCustomization/Item		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/Lower/Bane_Pants_01	SDCharacterCustomization/Lower		Black Fatigue Pants	黑色作训裤
+online/SDCharacterCustomization/Lower/Bane_Pants_01_Desc	SDCharacterCustomization/Lower		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/Lower/Bane_Pants_01_Skin1	SDCharacterCustomization/Lower		Desert Fatigue Pants	沙漠作训裤
+online/SDCharacterCustomization/Lower/Bane_Pants_01_Skin2	SDCharacterCustomization/Lower		Urban Fatigue Pants	都市作训裤
+online/SDCharacterCustomization/Lower/Bane_Pants_02	SDCharacterCustomization/Lower		Black Spec Ops Pants	黑色特种行动裤
+online/SDCharacterCustomization/Lower/Bane_Pants_02_Desc	SDCharacterCustomization/Lower		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/Lower/Bane_Pants_02_Skin1	SDCharacterCustomization/Lower		Desert Spec Ops Pants	沙漠特种行动裤
+online/SDCharacterCustomization/Lower/Bane_Pants_02_Skin2	SDCharacterCustomization/Lower		Urban Spec Ops Pants	都市特种行动裤
+online/SDCharacterCustomization/Lower/Bane_Pants_03	SDCharacterCustomization/Lower		Black Dreadnaught Pants	黑色无畏裤
+online/SDCharacterCustomization/Lower/Bane_Pants_03_Desc	SDCharacterCustomization/Lower		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/Lower/Bane_Pants_03_Skin1	SDCharacterCustomization/Lower		Desert Dreadnaught Pants	沙漠无畏裤
+online/SDCharacterCustomization/Lower/Bane_Pants_03_Skin2	SDCharacterCustomization/Lower		Urban Dreadnaught Pants	都市无畏裤
+online/SDCharacterCustomization/Lower/Bane_Pants_04	SDCharacterCustomization/Lower		Black Tactical Pants	黑色战术裤
+online/SDCharacterCustomization/Lower/Bane_Pants_04_Desc	SDCharacterCustomization/Lower		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/Lower/Bane_Pants_04_Skin1	SDCharacterCustomization/Lower		Forest Tactical Pants	森林战术裤
+online/SDCharacterCustomization/Lower/Bane_Pants_04_Skin2	SDCharacterCustomization/Lower		Urban Tactical Pants	都市战术裤
+online/SDCharacterCustomization/Lower/Joker_Pants_01	SDCharacterCustomization/Lower		Red Prison Pants	红色囚裤
+online/SDCharacterCustomization/Lower/Joker_Pants_01_Desc	SDCharacterCustomization/Lower		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/Lower/Joker_Pants_01_Skin1	SDCharacterCustomization/Lower		Gray Prison Pants	灰色囚裤
+online/SDCharacterCustomization/Lower/Joker_Pants_01_Skin2	SDCharacterCustomization/Lower		Tartan Prison Pants	格子囚裤
+online/SDCharacterCustomization/Lower/Joker_Pants_02	SDCharacterCustomization/Lower		Skinny Black Jeans	黑色紧身牛仔裤
+online/SDCharacterCustomization/Lower/Joker_Pants_02_Desc	SDCharacterCustomization/Lower		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/Lower/Joker_Pants_02_Skin1	SDCharacterCustomization/Lower		Skinny Blue Jeans	蓝色紧身牛仔裤
+online/SDCharacterCustomization/Lower/Joker_Pants_02_Skin2	SDCharacterCustomization/Lower		Skinny Grey Jeans	灰色紧身牛仔裤
+online/SDCharacterCustomization/Lower/Joker_Pants_03	SDCharacterCustomization/Lower		Blue Work Pants	蓝色工装裤
+online/SDCharacterCustomization/Lower/Joker_Pants_03_Desc	SDCharacterCustomization/Lower		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/Lower/Joker_Pants_03_Skin1	SDCharacterCustomization/Lower		Skeleton Work Pants	骷髅工装裤
+online/SDCharacterCustomization/Lower/Joker_Pants_03_Skin2	SDCharacterCustomization/Lower		Stripy Work Pants	条纹工装裤
+online/SDCharacterCustomization/Lower/Joker_Pants_04	SDCharacterCustomization/Lower		Black Biker Pants	黑色飞车党裤
+online/SDCharacterCustomization/Lower/Joker_Pants_04_Desc	SDCharacterCustomization/Lower		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/Lower/Joker_Pants_04_Skin1	SDCharacterCustomization/Lower		Psycho Biker Pants	疯子飞车党裤
+online/SDCharacterCustomization/Lower/Joker_Pants_04_Skin2	SDCharacterCustomization/Lower		Gambler Biker Pants	赌徒飞车党裤
+online/SDCharacterCustomization/None/None	SDCharacterCustomization/None		None	无
+online/SDCharacterCustomization/None/NoneCustomisationFaceGear_desc	SDCharacterCustomization/None		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/None/NoneCustomisationFacePaint_desc	SDCharacterCustomization/None		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/None/NoneCustomisationFacialHair_desc	SDCharacterCustomization/None		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/None/NoneCustomisationHair_desc	SDCharacterCustomization/None		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/None/NoneCustomisationTattoo_desc	SDCharacterCustomization/None		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/None/NoneCustomisationUnderShirt_desc	SDCharacterCustomization/None		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/None/NoneCustomisationUpper_desc	SDCharacterCustomization/None		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/Overlays/Bane_Jumper_01	SDCharacterCustomization/Overlays		Black Jumper	黑色毛衣
+online/SDCharacterCustomization/Overlays/Bane_Jumper_01_Desc	SDCharacterCustomization/Overlays		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/Overlays/Bane_Jumper_01a	SDCharacterCustomization/Overlays		Olive Jumper	橄榄色毛衣
+online/SDCharacterCustomization/Overlays/Bane_Jumper_01a_Desc	SDCharacterCustomization/Overlays		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/Overlays/Bane_Muscle_Vest_01	SDCharacterCustomization/Overlays		Muscle Vest	健美背心
+online/SDCharacterCustomization/Overlays/Bane_Muscle_Vest_01_Desc	SDCharacterCustomization/Overlays		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/Overlays/Bane_Muscle_Vest_01a	SDCharacterCustomization/Overlays		Pain Vest	痛苦背心
+online/SDCharacterCustomization/Overlays/Bane_Muscle_Vest_01a_Desc	SDCharacterCustomization/Overlays		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/Overlays/Bane_Muscle_Vest_01b	SDCharacterCustomization/Overlays		Skull Vest	骷髅背心
+online/SDCharacterCustomization/Overlays/Bane_Muscle_Vest_01b_Desc	SDCharacterCustomization/Overlays		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/Overlays/Bane_Overlay_02	SDCharacterCustomization/Overlays		Stealth	潜行
+online/SDCharacterCustomization/Overlays/Bane_Overlay_02_Desc	SDCharacterCustomization/Overlays		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/Overlays/Bane_Tshirt_01	SDCharacterCustomization/Overlays		T-Shirt	T恤
+online/SDCharacterCustomization/Overlays/Bane_Tshirt_01_Desc	SDCharacterCustomization/Overlays		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/Overlays/Bane_Vest_01	SDCharacterCustomization/Overlays		Vest	背心
+online/SDCharacterCustomization/Overlays/Bane_Vest_01_Desc	SDCharacterCustomization/Overlays		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/Overlays/Joker_Bandages_01	SDCharacterCustomization/Overlays		Bandages	绷带
+online/SDCharacterCustomization/Overlays/Joker_Bandages_01_Desc	SDCharacterCustomization/Overlays		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/Overlays/Joker_Longsleeve_01	SDCharacterCustomization/Overlays		Purple Striped Longsleeve	紫色条纹长袖衫
+online/SDCharacterCustomization/Overlays/Joker_Longsleeve_01_Desc	SDCharacterCustomization/Overlays		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/Overlays/Joker_Longsleeve_01a	SDCharacterCustomization/Overlays		Purple Longsleeve	紫色长袖衫
+online/SDCharacterCustomization/Overlays/Joker_Longsleeve_01a_Desc	SDCharacterCustomization/Overlays		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/Overlays/Joker_Longsleeve_01b	SDCharacterCustomization/Overlays		Red Longsleeve	红色长袖衫
+online/SDCharacterCustomization/Overlays/Joker_Longsleeve_01b_Desc	SDCharacterCustomization/Overlays		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/Overlays/Joker_Tshirt_01	SDCharacterCustomization/Overlays		Sad Face T-Shirt	哭脸T恤
+online/SDCharacterCustomization/Overlays/Joker_Tshirt_01_Desc	SDCharacterCustomization/Overlays		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/Overlays/Joker_Tshirt_02	SDCharacterCustomization/Overlays		Purple T-Shirt	紫色T恤
+online/SDCharacterCustomization/Overlays/Joker_Tshirt_02_Desc	SDCharacterCustomization/Overlays		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/Overlays/Joker_Vest_01	SDCharacterCustomization/Overlays		Vest	背心
+online/SDCharacterCustomization/Overlays/Joker_Vest_01_Desc	SDCharacterCustomization/Overlays		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/Popup/SlotClashMsg	SDCharacterCustomization/Popup		You can't equip this item as it is already equipped in the other item slot.	无法装备此物品，因为另一个物品栏位已装备了它。
+online/SDCharacterCustomization/Popup/SlotClashTitle	SDCharacterCustomization/Popup		Already Equipped.	已装备。
+online/SDCharacterCustomization/Popup/TypeClashMsg	SDCharacterCustomization/Popup		You can't equip this item as there is one of the same type already equipped in the other item slot.	无法装备此物品，因为另一个物品栏位已装备了同类物品。
+online/SDCharacterCustomization/Popup/TypeClashTitle	SDCharacterCustomization/Popup		Type Already Equipped.	已装备同类物品。
+online/SDCharacterCustomization/Tattoo/Bane_Tattoo_01	SDCharacterCustomization/Tattoo		Tribal Tattoo	部落纹身
+online/SDCharacterCustomization/Tattoo/Bane_Tattoo_01_Desc	SDCharacterCustomization/Tattoo		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/Tattoo/Bane_Tattoo_02	SDCharacterCustomization/Tattoo		Chains Tattoo	锁链纹身
+online/SDCharacterCustomization/Tattoo/Bane_Tattoo_02_Desc	SDCharacterCustomization/Tattoo		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/Tattoo/Bane_Tattoo_03	SDCharacterCustomization/Tattoo		Warrior Tattoo	战士纹身
+online/SDCharacterCustomization/Tattoo/Bane_Tattoo_03_Desc	SDCharacterCustomization/Tattoo		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/Tattoo/Bane_Tattoo_04	SDCharacterCustomization/Tattoo		Prison Tattoo	监狱纹身
+online/SDCharacterCustomization/Tattoo/Bane_Tattoo_04_Desc	SDCharacterCustomization/Tattoo		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/Tattoo/Bane_Tattoo_05	SDCharacterCustomization/Tattoo		Full Body Tattoo	全身纹身
+online/SDCharacterCustomization/Tattoo/Bane_Tattoo_05_Desc	SDCharacterCustomization/Tattoo		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/Tattoo/Bane_Tattoo_06	SDCharacterCustomization/Tattoo		Outlaw Tattoo	亡命徒纹身
+online/SDCharacterCustomization/Tattoo/Bane_Tattoo_06_Desc	SDCharacterCustomization/Tattoo		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/Tattoo/Joker_Tattoo_01	SDCharacterCustomization/Tattoo		Elemental Tattoo	元素纹身
+online/SDCharacterCustomization/Tattoo/Joker_Tattoo_01_Desc	SDCharacterCustomization/Tattoo		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/Tattoo/Joker_Tattoo_02	SDCharacterCustomization/Tattoo		Wildcard Tattoo	百搭牌纹身
+online/SDCharacterCustomization/Tattoo/Joker_Tattoo_02_Desc	SDCharacterCustomization/Tattoo		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/Tattoo/Joker_Tattoo_03	SDCharacterCustomization/Tattoo		Harley Tattoo	哈莉纹身
+online/SDCharacterCustomization/Tattoo/Joker_Tattoo_03_Desc	SDCharacterCustomization/Tattoo		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/Tattoo/Joker_Tattoo_04	SDCharacterCustomization/Tattoo		Joker Tattoo	小丑纹身
+online/SDCharacterCustomization/Tattoo/Joker_Tattoo_04_Desc	SDCharacterCustomization/Tattoo		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/Tattoo/Joker_Tattoo_05	SDCharacterCustomization/Tattoo		Psychotic Tattoo	疯狂纹身
+online/SDCharacterCustomization/Tattoo/Joker_Tattoo_05_Desc	SDCharacterCustomization/Tattoo		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/Tattoo/Joker_Tattoo_06	SDCharacterCustomization/Tattoo		Vortex Tattoo	漩涡纹身
+online/SDCharacterCustomization/Tattoo/Joker_Tattoo_06_Desc	SDCharacterCustomization/Tattoo		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/Upper/Bane_Upper_01	SDCharacterCustomization/Upper		Black Tactical Vest	黑色战术背心
+online/SDCharacterCustomization/Upper/Bane_Upper_01_Desc	SDCharacterCustomization/Upper		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/Upper/Bane_Upper_01_Skin1	SDCharacterCustomization/Upper		Camo Tactical Vest	迷彩战术背心
+online/SDCharacterCustomization/Upper/Bane_Upper_01_Skin2	SDCharacterCustomization/Upper		Urban Tactical Vest	都市战术背心
+online/SDCharacterCustomization/Upper/Bane_Upper_02	SDCharacterCustomization/Upper		Black Padded Vest	黑色加厚背心
+online/SDCharacterCustomization/Upper/Bane_Upper_02_Desc	SDCharacterCustomization/Upper		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/Upper/Bane_Upper_02_RetailExclusive	SDCharacterCustomization/Upper		Special Forces Padded Vest	特种部队加厚背心
+online/SDCharacterCustomization/Upper/Bane_Upper_02_RetailExclusive_Desc	SDCharacterCustomization/Upper		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/Upper/Bane_Upper_02_Skin1	SDCharacterCustomization/Upper		Urban Padded Vest	都市加厚背心
+online/SDCharacterCustomization/Upper/Bane_Upper_02_Skin2	SDCharacterCustomization/Upper		Forest Padded Vest	森林加厚背心
+online/SDCharacterCustomization/Upper/Bane_Upper_03	SDCharacterCustomization/Upper		Olive Dreadnaught	橄榄色无畏甲
+online/SDCharacterCustomization/Upper/Bane_Upper_03_Desc	SDCharacterCustomization/Upper		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/Upper/Bane_Upper_03_Skin1	SDCharacterCustomization/Upper		Urban Dreadnaught	都市无畏甲
+online/SDCharacterCustomization/Upper/Bane_Upper_03_Skin2	SDCharacterCustomization/Upper		Desert Dreadnaught	沙漠无畏甲
+online/SDCharacterCustomization/Upper/Bane_Upper_04	SDCharacterCustomization/Upper		Muted Spec Ops Vest	暗色特种行动背心
+online/SDCharacterCustomization/Upper/Bane_Upper_04_Desc	SDCharacterCustomization/Upper		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/Upper/Bane_Upper_04_Skin1	SDCharacterCustomization/Upper		Desert Spec Ops Vest	沙漠特种行动背心
+online/SDCharacterCustomization/Upper/Bane_Upper_04_Skin2	SDCharacterCustomization/Upper		Urban Spec Ops Vest	都市特种行动背心
+online/SDCharacterCustomization/Upper/Bane_Upper_05	SDCharacterCustomization/Upper		Desert Combat Webbing	沙漠战斗携行具
+online/SDCharacterCustomization/Upper/Bane_Upper_05_Desc	SDCharacterCustomization/Upper		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/Upper/Bane_Upper_05_Skin1	SDCharacterCustomization/Upper		Digital Combat Webbing	数码迷彩战斗携行具
+online/SDCharacterCustomization/Upper/Bane_Upper_05_Skin2	SDCharacterCustomization/Upper		Black Combat Webbing	黑色战斗携行具
+online/SDCharacterCustomization/Upper/Bane_Upper_06	SDCharacterCustomization/Upper		Olive Sharpshooter	橄榄色神枪手
+online/SDCharacterCustomization/Upper/Bane_Upper_06_Desc	SDCharacterCustomization/Upper		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/Upper/Bane_Upper_06_Skin1	SDCharacterCustomization/Upper		Urban Sharpshooter	都市神枪手
+online/SDCharacterCustomization/Upper/Bane_Upper_06_Skin2	SDCharacterCustomization/Upper		Desert Sharpshooter	沙漠神枪手
+online/SDCharacterCustomization/Upper/Bane_Upper_07	SDCharacterCustomization/Upper		Black Cargo Vest	黑色多袋背心
+online/SDCharacterCustomization/Upper/Bane_Upper_07_Desc	SDCharacterCustomization/Upper		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/Upper/Bane_Upper_07_Skin1	SDCharacterCustomization/Upper		Olive Cargo Vest	橄榄色多袋背心
+online/SDCharacterCustomization/Upper/Bane_Upper_07_Skin2	SDCharacterCustomization/Upper		Urban Cargo Vest	都市多袋背心
+online/SDCharacterCustomization/Upper/Bane_Upper_08	SDCharacterCustomization/Upper		Olive Tech Elite	橄榄色技术精英
+online/SDCharacterCustomization/Upper/Bane_Upper_08_Desc	SDCharacterCustomization/Upper		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/Upper/Bane_Upper_08_Skin1	SDCharacterCustomization/Upper		Urban Tech Elite	都市技术精英
+online/SDCharacterCustomization/Upper/Bane_Upper_08_Skin2	SDCharacterCustomization/Upper		Desert Tech Elite	沙漠技术精英
+online/SDCharacterCustomization/Upper/Bane_Upper_09	SDCharacterCustomization/Upper		SWAT Armour	特警护甲
+online/SDCharacterCustomization/Upper/Bane_Upper_09_Desc	SDCharacterCustomization/Upper		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/Upper/Bane_Upper_10	SDCharacterCustomization/Upper		Riot Vest	防暴背心
+online/SDCharacterCustomization/Upper/Bane_Upper_10_Desc	SDCharacterCustomization/Upper		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/Upper/Joker_Hood_01	SDCharacterCustomization/Upper		Purple Hoodie	紫色连帽衫
+online/SDCharacterCustomization/Upper/Joker_Hood_01_Desc	SDCharacterCustomization/Upper		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/Upper/Joker_Hood_01_RetailExclusive	SDCharacterCustomization/Upper		Vandal Hoodie	涂鸦连帽衫
+online/SDCharacterCustomization/Upper/Joker_Hood_01_RetailExclusive_Desc	SDCharacterCustomization/Upper		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/Upper/Joker_Hood_01_Skin1	SDCharacterCustomization/Upper		Striped Hoodie	条纹连帽衫
+online/SDCharacterCustomization/Upper/Joker_Hood_01_Skin2	SDCharacterCustomization/Upper		Red Hoodie	红色连帽衫
+online/SDCharacterCustomization/Upper/Joker_Jacket_01	SDCharacterCustomization/Upper		Red Biker Jacket	红色飞车党夹克
+online/SDCharacterCustomization/Upper/Joker_Jacket_01_Desc	SDCharacterCustomization/Upper		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/Upper/Joker_Jacket_01_Skin1	SDCharacterCustomization/Upper		Green Biker Jacket	绿色飞车党夹克
+online/SDCharacterCustomization/Upper/Joker_Jacket_01_Skin2	SDCharacterCustomization/Upper		Purple Biker Jacket	紫色飞车党夹克
+online/SDCharacterCustomization/Upper/Joker_Jacket_02	SDCharacterCustomization/Upper		Green Trench Coat	绿色风衣
+online/SDCharacterCustomization/Upper/Joker_Jacket_02_Desc	SDCharacterCustomization/Upper		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/Upper/Joker_Jacket_02_Skin1	SDCharacterCustomization/Upper		Purple Trench Coat	紫色风衣
+online/SDCharacterCustomization/Upper/Joker_Jacket_02_Skin2	SDCharacterCustomization/Upper		Red Trench Coat	红色风衣
+online/SDCharacterCustomization/Upper/Joker_Upper_03	SDCharacterCustomization/Upper		Red Boiler Suit	红色连体工装
+online/SDCharacterCustomization/Upper/Joker_Upper_03_Desc	SDCharacterCustomization/Upper		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/Upper/Joker_Upper_03_Skin1	SDCharacterCustomization/Upper		Gray Boiler Suit	灰色连体工装
+online/SDCharacterCustomization/Upper/Joker_Upper_03_Skin2	SDCharacterCustomization/Upper		Green Boiler Suit	绿色连体工装
+online/SDCharacterCustomization/Upper/Joker_Upper_04	SDCharacterCustomization/Upper		Salvaged Barb Wire Vest	废料铁丝网背心
+online/SDCharacterCustomization/Upper/Joker_Upper_04_Desc	SDCharacterCustomization/Upper		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/Upper/Joker_Upper_04_Skin1	SDCharacterCustomization/Upper		Crimson Barb Wire Vest	深红铁丝网背心
+online/SDCharacterCustomization/Upper/Joker_Upper_04_Skin2	SDCharacterCustomization/Upper		Green Barb Wire Vest	绿色铁丝网背心
+online/SDCharacterCustomization/Upper/Joker_Upper_06	SDCharacterCustomization/Upper		I-SCREAM Biker Vest	“我尖叫”飞车党背心
+online/SDCharacterCustomization/Upper/Joker_Upper_06_Desc	SDCharacterCustomization/Upper		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/Upper/Joker_Upper_06_Skin1	SDCharacterCustomization/Upper		Joker Face Biker Vest	小丑脸飞车党背心
+online/SDCharacterCustomization/Upper/Joker_Upper_06_Skin2	SDCharacterCustomization/Upper		Lunatic Biker Vest	疯子飞车党背心
+online/SDCharacterCustomization/Upper/Joker_Upper_07	SDCharacterCustomization/Upper		Purple Parka	紫色派克大衣
+online/SDCharacterCustomization/Upper/Joker_Upper_07_Desc	SDCharacterCustomization/Upper		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/Upper/Joker_Upper_07_Skin1	SDCharacterCustomization/Upper		Red Parka	红色派克大衣
+online/SDCharacterCustomization/Upper/Joker_Upper_07_Skin2	SDCharacterCustomization/Upper		Green Parka	绿色派克大衣
+online/SDCharacterCustomization/Upper/Joker_Upper_08	SDCharacterCustomization/Upper		Swirly Rain Coat	漩涡雨衣
+online/SDCharacterCustomization/Upper/Joker_Upper_08_Desc	SDCharacterCustomization/Upper		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/Upper/Joker_Upper_08_Skin1	SDCharacterCustomization/Upper		Olive Drab Rain Coat	橄榄绿雨衣
+online/SDCharacterCustomization/Upper/Joker_Upper_08_Skin2	SDCharacterCustomization/Upper		GCPD Rain Coat	GCPD雨衣
+online/SDCharacterCustomization/Upper/Joker_Upper_09	SDCharacterCustomization/Upper		Prison Jumpsuit	连体囚服
+online/SDCharacterCustomization/Upper/Joker_Upper_09_Desc	SDCharacterCustomization/Upper		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/Upper/Joker_Upper_10	SDCharacterCustomization/Upper		Joker Flak Vest	小丑防弹背心
+online/SDCharacterCustomization/Upper/Joker_Upper_10_Desc	SDCharacterCustomization/Upper		Does not affect gameplay.	不影响游戏玩法。
+online/SDCharacterCustomization/Weapon/CUST_RAssaultRifle01Tg	SDCharacterCustomization/Weapon		Assault Rifle	突击步枪
+online/SDCharacterCustomization/Weapon/CUST_RAssaultRifle01Tg_desc	SDCharacterCustomization/Weapon		The Assault Rifle has a high rate of fire, but does relatively little damage per hit and recoil is severe if the trigger is held continuously. Only use long bursts at very close range.	突击步枪射速高，但单发伤害较低，持续扣住扳机时后坐力很大。只有在极近距离才适合长点射。
+online/SDCharacterCustomization/Weapon/CUST_RAssaultRifle02Tg	SDCharacterCustomization/Weapon		Battle Rifle	战斗步枪
+online/SDCharacterCustomization/Weapon/CUST_RAssaultRifle02Tg_desc	SDCharacterCustomization/Weapon		The Battle Rifle is a good compromise between rate of fire, accuracy and damage. Recoil is severe: at any sort of distance, use short bursts.	战斗步枪在射速、精准度和伤害之间取得了良好的平衡。后坐力很大：只要稍有距离，就用短点射。
+online/SDCharacterCustomization/Weapon/CUST_RAssaultRifle03Tg	SDCharacterCustomization/Weapon		Light Machine Gun	轻机枪
+online/SDCharacterCustomization/Weapon/CUST_RAssaultRifle03Tg_desc	SDCharacterCustomization/Weapon		The Light Machine Gun (LMG) has a low rate of fire, and is slow to reload but does a lot of damage.	轻机枪（LMG）射速低，换弹匣慢，但伤害很高。
+online/SDCharacterCustomization/Weapon/CUST_RJokerGunTg	SDCharacterCustomization/Weapon		Ace of Spades Pistol	黑桃A手枪
+online/SDCharacterCustomization/Weapon/CUST_RJokerGunTg2	SDCharacterCustomization/Weapon		King of Hearts Pistol	红心K手枪
+online/SDCharacterCustomization/Weapon/CUST_RShotgun01Tg	SDCharacterCustomization/Weapon		Automatic Shotgun	自动霰弹枪
+online/SDCharacterCustomization/Weapon/CUST_RShotgun01Tg_desc	SDCharacterCustomization/Weapon		The Automatic Shotgun has a fast reload but does less damage per blast, has a lot of spread and suffers from excessive recoil if fired too fast.	自动霰弹枪装填快，但单发伤害较低，散射大，射击太快时后坐力过大。
+online/SDCharacterCustomization/Weapon/CUST_RShotgun02Tg	SDCharacterCustomization/Weapon		Pump-Action Shotgun	泵动式霰弹枪
+online/SDCharacterCustomization/Weapon/CUST_RShotgun02Tg_desc	SDCharacterCustomization/Weapon		The Pump-Action Shotgun has a slower reload than the Automatic Shotgun but does more damage with less spread and not as much recoil.	泵动式霰弹枪装填比自动霰弹枪慢，但伤害更高，散射更小，后坐力也没那么大。
+online/SDCharacterCustomization/Weapon/CUST_RShotgun03Tg	SDCharacterCustomization/Weapon		Sawn-Off Shotgun	短管霰弹枪
+online/SDCharacterCustomization/Weapon/CUST_RShotgun03Tg_desc	SDCharacterCustomization/Weapon		The Sawn-Off Shotgun is inaccurate and slow to reload, but does massive damage... as long as the target is at very close short range.	短管霰弹枪精准度差，装填慢，但伤害巨大……前提是目标在极近的距离内。
+online/SDCharacterCustomization/Weapon/CUST_RSideArm01TG	SDCharacterCustomization/Weapon		Backup Sidearm	备用随身手枪
+online/SDCharacterCustomization/Weapon/CUST_RSideArm01TG_desc	SDCharacterCustomization/Weapon		The Backup Sidearm has low damage and fire rate, but it has unlimited ammo and it's accurate enough to be useful in short, medium or long range combat.	备用随身手枪伤害和射速都低，但弹药无限，精准度也足以在近、中、远距离的战斗中派上用场。
+online/SDCharacterCustomization/Weapon/CUST_RSMG01Tg	SDCharacterCustomization/Weapon		Machine Pistol	冲锋手枪
+online/SDCharacterCustomization/Weapon/CUST_RSMG01Tg_desc	SDCharacterCustomization/Weapon		The Machine Pistol does relatively little damage per hit, has high recoil and is not very accurate but makes up for it with a high rate of fire.	冲锋手枪单发伤害较低，后坐力大，精准度也不太高，但射速很高，足以弥补。
+online/SDCharacterCustomization/Weapon/CUST_RSMG02Tg	SDCharacterCustomization/Weapon		Submachine Gun	冲锋枪
+online/SDCharacterCustomization/Weapon/CUST_RSMG02Tg_desc	SDCharacterCustomization/Weapon		The Submachine Gun is a good compromise between rate of fire, accuracy, recoil and damage.	冲锋枪在射速、精准度、后坐力和伤害之间取得了良好的平衡。
+online/SDCharacterCustomization/Weapon/CUST_RSniper01Tg	SDCharacterCustomization/Weapon		Marksman Rifle	精确射手步枪
+online/SDCharacterCustomization/Weapon/CUST_RSniper01Tg_desc	SDCharacterCustomization/Weapon		The semi-auto Marksman Rifle doesn't do much more damage than an Assault Rifle but has better range and is more accurate.	半自动的精确射手步枪，伤害比突击步枪高不了多少，但射程更远，也更精准。
+online/SDCharacterCustomization/Weapon/CUST_RSniper02Tg	SDCharacterCustomization/Weapon		Heavy Sniper Rifle	重型狙击步枪
+online/SDCharacterCustomization/Weapon/CUST_RSniper02Tg_desc	SDCharacterCustomization/Weapon		The Heavy Sniper Rifle has a relatively slow reload and quite serious recoil but it's accurate and does heavy damage at long range.	重型狙击步枪换弹匣较慢，后坐力也相当大，但很精准，远距离伤害很高。
+online/SDCharacterCustomization/Weapon/CUST_WeaponLocked	SDCharacterCustomization/Weapon		LOCKED	未解锁
+online/SDCharacterCustomization/WeaponSkin/DefaultSkin	SDCharacterCustomization/WeaponSkin		Default	默认
+online/SDCharacterCustomization/WeaponSkin/DefaultSkin_desc	SDCharacterCustomization/WeaponSkin		The standard no-frills weapon finish.	标准的朴素武器涂装。
+online/SDCharacterCustomization/WeaponSkin/SkinSet01	SDCharacterCustomization/WeaponSkin		Paint-Splattered	泼溅油漆
+online/SDCharacterCustomization/WeaponSkin/SkinSet01_desc	SDCharacterCustomization/WeaponSkin		High-Visibility custom paint-job.	醒目的定制涂装。
+online/SDCharacterCustomization/WeaponSkin/SkinSet02	SDCharacterCustomization/WeaponSkin		GCPD	GCPD
+online/SDCharacterCustomization/WeaponSkin/SkinSet02_desc	SDCharacterCustomization/WeaponSkin		Weapons acquired from corrupt elements within Gotham City Police Department, finished in the standard GCPD colors.	从哥谭市警察局腐败分子手中弄来的武器，涂装为GCPD的标准配色。
+online/SDCharacterCustomization/WeaponSkin/SkinSet03	SDCharacterCustomization/WeaponSkin		Gold And Ivory	黄金与象牙
+online/SDCharacterCustomization/WeaponSkin/SkinSet03_desc	SDCharacterCustomization/WeaponSkin		Custom De Luxe finish.	定制豪华涂装。
+online/SDCharacterCustomization/WeaponSkin/SkinSet04	SDCharacterCustomization/WeaponSkin		Camo And Gold	迷彩与黄金
+online/SDCharacterCustomization/WeaponSkin/SkinSet04_desc	SDCharacterCustomization/WeaponSkin		Camouflaged, but with a touch of luxury. An intercepted shipment from Sionis Industries.	带伪装，又透着一丝奢华。从西昂尼斯工业截获的货物。
+online/SDCharacterCustomization/WeaponSkin/SkinSet05	SDCharacterCustomization/WeaponSkin		Ornate And Engraved	华丽雕花
+online/SDCharacterCustomization/WeaponSkin/SkinSet05_desc	SDCharacterCustomization/WeaponSkin		Masterpieces of the gunsmith's work.	枪匠手艺的杰作。
+online/SDStore/BlindBox/CobblepotBox	SDStore/BlindBox		Cobblepot Box	科波特盒子
+online/SDStore/BlindBox/CobblepotBox_Desc	SDStore/BlindBox		Contains:\n\n- 3 Universal Consumables	内含：\n\n- 3个通用消耗品
+online/SDStore/BlindBox/CobblepotCase	SDStore/BlindBox		Cobblepot Case	科波特手提箱
+online/SDStore/BlindBox/CobblepotCase_Desc	SDStore/BlindBox		Contains:\n\n- 3 Gear Items\n- 2 Universal Consumables\n\nIf all Gear and Gear+ Items have been unlocked, Consumables will be provided instead.	内含：\n\n- 3件服饰\n- 2个通用消耗品\n\n如果所有服饰和服饰+都已解锁，则改为提供消耗品。
+online/SDStore/BlindBox/CobblepotCrate	SDStore/BlindBox		Cobblepot Crate	科波特板条箱
+online/SDStore/BlindBox/CobblepotCrate_Desc	SDStore/BlindBox		Contains:\n\n- 3 Gear Items\n- 2 Universal Consumables\n- 2 Elite Consumables\n\nIf all Gear and Gear+ Items have been unlocked, Consumables will be provided instead.	内含：\n\n- 3件服饰\n- 2个通用消耗品\n- 2个精英消耗品\n\n如果所有服饰和服饰+都已解锁，则改为提供消耗品。
+online/SDStore/BlindBox/CobblepotPremiumContainer	SDStore/BlindBox		Cobblepot Premium Container	科波特高级货柜
+online/SDStore/BlindBox/CobblepotPremiumContainer_Desc	SDStore/BlindBox		Contains:\n\n- 3 Gear Items\n- 3 Gear+ Items\n- 2 Universal Consumables\n- 2 Elite Consumables\n\nIf all Gear and Gear+ Items have been unlocked, Consumables will be provided instead.	内含：\n\n- 3件服饰\n- 3件服饰+\n- 2个通用消耗品\n- 2个精英消耗品\n\n如果所有服饰和服饰+都已解锁，则改为提供消耗品。
+online/SDStore/BlindBox/CobblepotSatchel	SDStore/BlindBox		Cobblepot Satchel	科波特挎包
+online/SDStore/BlindBox/CobblepotSatchel_Desc	SDStore/BlindBox		Contains:\n\n- 3 Gear Items\n- No Consumables\n\nIf all Gear and Gear+ Items have been unlocked, Consumables will be provided instead.	内含：\n\n- 3件服饰\n- 没有消耗品\n\n如果所有服饰和服饰+都已解锁，则改为提供消耗品。
+online/SDStore/Consumable/AbilityBoost	SDStore/Consumable		Ability Boost	能力强化
+online/SDStore/Consumable/AbilityBoost_Desc	SDStore/Consumable		Abilities cool down faster as an Elite.	身为精英时，能力冷却得更快。
+online/SDStore/Consumable/CreditBoost	SDStore/Consumable		Credit Boost	点数强化
+online/SDStore/Consumable/CreditBoost_Desc	SDStore/Consumable		Completed matches earn more Arkham Credits.	完成比赛可以获得更多阿卡姆点数。
+online/SDStore/Consumable/DashRecoveryBoost	SDStore/Consumable		Dash Recovery Boost	冲刺恢复强化
+online/SDStore/Consumable/DashRecoveryBoost_Desc	SDStore/Consumable		Dash recovery rate is increased as an Elite.	身为精英时，冲刺恢复得更快。
+online/SDStore/Consumable/EnhancedVisionDampener	SDStore/Consumable		Enhanced Vision Dampener	增强视野屏蔽
+online/SDStore/Consumable/EnhancedVisionDampener_Desc	SDStore/Consumable		Further decreases visibility in the enemy's Enhanced Vision when you're in cover as an Elite.	身为精英时，躲在掩体里，在敌人的增强视野中会更加不显眼。
+online/SDStore/Consumable/EvadeBoost	SDStore/Consumable		Evade Boost	闪避强化
+online/SDStore/Consumable/EvadeBoost_Desc	SDStore/Consumable		During evade roll incoming damage is reduced as an Elite.	身为精英时，闪避翻滚过程中受到的伤害降低。
+online/SDStore/Consumable/GrenadeDamageBoost	SDStore/Consumable		Grenade Damage Boost	手榴弹伤害强化
+online/SDStore/Consumable/GrenadeDamageBoost_Desc	SDStore/Consumable		Grenade damage is increased as an Elite.	身为精英时，手榴弹伤害提高。
+online/SDStore/Consumable/GrenadeProtectionBoost	SDStore/Consumable		Grenade Protection Boost	手榴弹防护强化
+online/SDStore/Consumable/GrenadeProtectionBoost_Desc	SDStore/Consumable		Take less damage from grenades as an Elite.	身为精英时，受到的手榴弹伤害降低。
+online/SDStore/Consumable/HeadshotProtectionBoost	SDStore/Consumable		Headshot Protection Boost	爆头防护强化
+online/SDStore/Consumable/HeadshotProtectionBoost_Desc	SDStore/Consumable		Take less damage from headshots as an Elite.	身为精英时，受到的爆头伤害降低。
+online/SDStore/Consumable/HealthRegenerationBoost	SDStore/Consumable		Health Regeneration Boost	生命值恢复强化
+online/SDStore/Consumable/HealthRegenerationBoost_Desc	SDStore/Consumable		Health regeneration delay is reduced as an Elite.	身为精英时，生命值恢复前的等待时间缩短。
+online/SDStore/Consumable/MeleeStrengthBoost	SDStore/Consumable		Melee Strength Boost	近战力量强化
+online/SDStore/Consumable/MeleeStrengthBoost_Desc	SDStore/Consumable		Melee strength increased as an Elite.	身为精英时，近战力量提高。
+online/SDStore/Consumable/RespawnBoost	SDStore/Consumable		Respawn Boost	重生强化
+online/SDStore/Consumable/RespawnBoost_Desc	SDStore/Consumable		Respawn wait is reduced if it is above the minimum respawn time as an Elite.	身为精英时，重生等待时间如果高于最短重生时间，就会缩短。
+online/SDStore/Consumable/WeaponSkillBoost	SDStore/Consumable		Weapon Skill Boost	武器熟练度强化
+online/SDStore/Consumable/WeaponSkillBoost_Desc	SDStore/Consumable		Completed matches earn more weapon skill.	完成比赛可以获得更多武器熟练度。
+online/SDStore/Consumable/XPBoost	SDStore/Consumable		XP Boost	经验值强化
+online/SDStore/Consumable/XPBoost_Desc	SDStore/Consumable		Completed matches earn more XP overall.	完成比赛可以获得更多总经验值。
+online/SDStore/FirstPartyConsumable/AttacheCase	SDStore/FirstPartyConsumable		Arkham Credits Attaché Case	阿卡姆点数公文包
+online/SDStore/FirstPartyConsumable/AttacheCase_Desc	SDStore/FirstPartyConsumable		23,000 Arkham Credits	23,000阿卡姆点数
+online/SDStore/FirstPartyConsumable/BillFold	SDStore/FirstPartyConsumable		Arkham Credits Billfold	阿卡姆点数钱夹
+online/SDStore/FirstPartyConsumable/BillFold_Desc	SDStore/FirstPartyConsumable		2,000 Arkham Credits	2,000阿卡姆点数
+online/SDStore/FirstPartyConsumable/Envelope	SDStore/FirstPartyConsumable		Arkham Credits Envelope	阿卡姆点数信封
+online/SDStore/FirstPartyConsumable/Envelope_Desc	SDStore/FirstPartyConsumable		11,000 Arkham Credits	11,000阿卡姆点数
+online/SDStore/FirstPartyConsumable/Vault	SDStore/FirstPartyConsumable		Arkham Credits Vault	阿卡姆点数金库
+online/SDStore/FirstPartyConsumable/Vault_Desc	SDStore/FirstPartyConsumable		48,000 Arkham Credits	48,000阿卡姆点数
+online/Store/ItemDescription/GoldenRifle	Store/ItemDescription		A more deadly version of the Assault Rifle, with an appearance to match.	更致命的突击步枪，外观也同样出众。
+online/Store/ItemDescription/GoldenShotgun	Store/ItemDescription		A more deadly version of the Automatic Shotgun, with an appearance to match.	更致命的自动霰弹枪，外观也同样出众。
+online/Store/ItemName/Store_GoldenRifle	Store/ItemName		GOLDEN RIFLE	黄金步枪
+online/Store/ItemName/Store_GoldenShotgun	Store/ItemName		GOLDEN SHOTGUN	黄金霰弹枪

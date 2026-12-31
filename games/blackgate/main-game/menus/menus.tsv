@@ -1,0 +1,156 @@
+id	scene	speaker	en	zh
+DC_BAT_COMPUTER_TEXT	主菜单、设置、错误信息		%SELECT%BATCOMPUTER	%SELECT%蝙蝠电脑
+FE_STARTSCREEN_EXIT	主菜单、设置、错误信息		EXIT TO DESKTOP	退出到桌面
+FE_STARTSCREEN_TOUCH_TO_START	主菜单、设置、错误信息		START GAME	开始游戏
+GENERIC_ERROR_OFFLINE	主菜单、设置、错误信息		An internet connection is required to access online features. Please check your connection and try again.	在线功能需要互联网连接。请检查连接后重试。
+GENERIC_ERROR_OFFLINE_TITLE	主菜单、设置、错误信息		Offline	离线
+GENERIC_ERROR_UNDERAGE	主菜单、设置、错误信息		Online services are disabled due to your parental control restrictions.	由于家长控制限制，在线服务已停用。
+INV_BATCLAW_HOWTO	主菜单、设置、错误信息		%GADGETSELECTUP% to equip Batclaw, %GADGETAIM% (Hold) to select target and %GADGETFIRE% to fire.	按 %GADGETSELECTUP% 装备蝙蝠爪，按住 %GADGETAIM% 选择目标，按 %GADGETFIRE% 发射。
+PLATFORM_PROMPT_TOGGLE_DETECTIVEMODE	主菜单、设置、错误信息		Tap %ANALYZER% to toggle Detective Mode	按一下 %ANALYZER% 开关侦探模式
+PLATFORM_PROMPT_USE_ANALYZER	主菜单、设置、错误信息		Press and Hold %ANALYZER% to use Analyzer	按住 %ANALYZER% 使用分析仪
+POPUP_GEL_GLUE_HOWTO	主菜单、设置、错误信息		%GADGETSELECTLEFT% to equip Gel Launcher, %GADGETAIM% (Hold) to select target and %GADGETFIRE% to fire.%GADGETQUICKFIRE% (Tap) to quick fire. Explosions spread adhesive gel.	按 %GADGETSELECTLEFT% 装备凝胶发射器，按住 %GADGETAIM% 选择目标，按 %GADGETFIRE% 发射。按一下 %GADGETQUICKFIRE% 快速发射。爆炸会让粘胶扩散开来。
+POPUP_GEL_LAUNCHER_HOWTO	主菜单、设置、错误信息		%GADGETSELECTLEFT% to equip Gel Launcher, %GADGETAIM% (Hold) to select target and %GADGETFIRE% to fire.%GADGETQUICKFIRE% (Tap) to quick fire. %GADGETAIM% (Hold) + corresponding action button to detonate.	按 %GADGETSELECTLEFT% 装备凝胶发射器，按住 %GADGETAIM% 选择目标，按 %GADGETFIRE% 发射。按一下 %GADGETQUICKFIRE% 快速发射。按住 %GADGETAIM%，再按对应的动作键引爆。
+POPUP_GEL_PROXIMITY_HOWTO	主菜单、设置、错误信息		%GADGETSELECTLEFT% to equip Gel Launcher, %GADGETAIM% (Hold) to select target and %GADGETFIRE% to fire. %GADGETQUICKFIRE% (Tap) to quick fire. Launched Gel cartridges explode when approached by enemies.	按 %GADGETSELECTLEFT% 装备凝胶发射器，按住 %GADGETAIM% 选择目标，按 %GADGETFIRE% 发射。按一下 %GADGETQUICKFIRE% 快速发射。有敌人靠近时，发射出去的凝胶弹就会爆炸。
+POPUP_LINELAUNCHER_HOWTO	主菜单、设置、错误信息		%GADGETSELECTRIGHT% to equip Line Launcher, %GADGETAIM% (Hold) to ready and %GADGETFIRE% to launch. %GADGETQUICKFIRE% (Tap) to quick fire. %DROP% to drop from line.	按 %GADGETSELECTRIGHT% 装备绳索发射器，按住 %GADGETAIM% 准备，按 %GADGETFIRE% 发射。按一下 %GADGETQUICKFIRE% 快速发射。按 %DROP% 从缆绳上落下。
+POPUP_SHOCK_HOWTO	主菜单、设置、错误信息		%GADGETSELECTDOWN% to equip Batarang, %GADGETAIM% to select target and %GADGETFIRE% to throw Batarang. %GADGETQUICKFIRE% (Tap) to quick fire.	按 %GADGETSELECTDOWN% 装备蝙蝠镖，用 %GADGETAIM% 选择目标，按 %GADGETFIRE% 投掷蝙蝠镖。按一下 %GADGETQUICKFIRE% 快速投掷。
+POPUP_TIGHTROPE_HOWTO	主菜单、设置、错误信息		%GADGETSELECTRIGHT% to equip Line Launcher, %GADGETAIM% (Hold) to ready and %GADGETFIRE% to launch. %GADGETQUICKFIRE% (Tap) to quick fire. %DROP% to drop off line. %ACTION% to climb onto line.	按 %GADGETSELECTRIGHT% 装备绳索发射器，按住 %GADGETAIM% 准备，按 %GADGETFIRE% 发射。按一下 %GADGETQUICKFIRE% 快速发射。按 %DROP% 从缆绳上落下。按 %ACTION% 爬上缆绳。
+UI_FE_NEW_GAME_PLUS_DESCRIPTION	主菜单、设置、错误信息		Start the game over from the beginning to defeat the bosses in a different order. You can unlock new items and see new in-game movies! You'll lose your upgrades and game progress, but keep collected detective cases, Batsuit pieces, and gallery unlocks. \n\nOnce you start New Game Plus, there's no going back. Continue?	从头开始新的一轮游戏，按不同的顺序击败头目。可以解锁新物品，看到新的过场动画！你会失去升级和游戏进度，但会保留已收集的侦探案件、蝙蝠战衣部件和图库解锁内容。\n\n一旦开始新游戏+，就无法回头。要继续吗？
+UI_FRONT_END_AUTO_SAVE	主菜单、设置、错误信息		THIS GAME SAVES DATA AUTOMATICALLY AT CERTAIN POINTS. PLEASE DO NOT TURN THE POWER OFF WHILE THIS ICON IS DISPLAYED.	本游戏会在特定时刻自动保存数据。显示此图标时，请勿关闭电源。
+UI_PM_ADVANCED_TITLE	主菜单、设置、错误信息		ADVANCED	高级
+UI_PM_ANTIALIAS_TITLE	主菜单、设置、错误信息		ANTI ALIASING	抗锯齿
+UI_PM_BLOOM_TITLE	主菜单、设置、错误信息		BLOOM	泛光
+UI_PM_CONTROLS_GAMEPAD	主菜单、设置、错误信息		CONTROLS:  GAMEPAD	操作：手柄
+UI_PM_CONTROLS_KEYBOARD	主菜单、设置、错误信息		CONTROLS:  KEYBOARD	操作：键盘
+UI_PM_DEPTHOFFIELD_TITLE	主菜单、设置、错误信息		DEPTH OF FIELD	景深
+UI_PM_FULLSCREEN_NO	主菜单、设置、错误信息		WINDOWED »	窗口 »
+UI_PM_FULLSCREEN_TITLE	主菜单、设置、错误信息		DISPLAY TYPE	显示方式
+UI_PM_FULLSCREEN_YES	主菜单、设置、错误信息		« FULLSCREEN	« 全屏
+UI_PM_GADGETQUICKFIRE	主菜单、设置、错误信息		GADGET QUICKFIRE	速射装备
+UI_PM_GENERIC_OFF	主菜单、设置、错误信息		OFF »	关 »
+UI_PM_GENERIC_ON	主菜单、设置、错误信息		« ON	« 开
+UI_PM_MOVE_BACKWARD	主菜单、设置、错误信息		DOWN	向下
+UI_PM_MOVE_FORWARD	主菜单、设置、错误信息		UP	向上
+UI_PM_MOVE_LEFT	主菜单、设置、错误信息		LEFT	向左
+UI_PM_MOVE_RIGHT	主菜单、设置、错误信息		RIGHT	向右
+UI_PM_REMAP_ADDITIONALBINDING	主菜单、设置、错误信息		CUSTOM	自定义
+UI_PM_REMAP_CLEAR	主菜单、设置、错误信息		Clear Binding	清除绑定
+UI_PM_REMAP_CLOSE	主菜单、设置、错误信息		Close	关闭
+UI_PM_REMAP_COMBATCONTROLS	主菜单、设置、错误信息		COMBAT CONTROLS: KEYBOARD	格斗操作：键盘
+UI_PM_REMAP_GAMEPADCONTROLS	主菜单、设置、错误信息		GAMEPAD CONTROLS	手柄操作
+UI_PM_REMAP_HOWTO	主菜单、设置、错误信息		Click on any custom key binding to remap an additional input for that action.	点击任意自定义按键，可以为该动作再绑定一个按键。
+UI_PM_REMAP_INSCTRUCTIONS	主菜单、设置、错误信息		Press any key to bind	请按下要绑定的按键
+UI_PM_REMAP_MOVEMENTCONTROLS	主菜单、设置、错误信息		MOVEMENT CONTROLS: KEYBOARD	移动操作：键盘
+UI_PM_REMAP_NOREBIND	主菜单、设置、错误信息		This key can not be rebound	此按键无法重新绑定
+UI_PM_REMAP_PRIMARYBINDING	主菜单、设置、错误信息		PRIMARY	主要
+UI_PM_RESOLUTION_TITLE	主菜单、设置、错误信息		SCREEN RESOLUTION	屏幕分辨率
+UI_PM_SELECT_GAMEPAD	主菜单、设置、错误信息		%MENUPAGEPREV%GAMEPAD	%MENUPAGEPREV%手柄
+UI_PM_SELECT_KEYBOARD	主菜单、设置、错误信息		%MENUPAGENEXT%KEYBOARD	%MENUPAGENEXT%键盘
+UI_PM_SHADOWS_TITLE	主菜单、设置、错误信息		SHADOWS	阴影
+UI_PM_TEXTURE_NO	主菜单、设置、错误信息		LOW »	低 »
+UI_PM_TEXTURE_TITLE	主菜单、设置、错误信息		TEXTURE QUALITY	纹理质量
+UI_PM_TEXTURE_YES	主菜单、设置、错误信息		« HIGH	« 高
+UI_PM_VSYNC_TITLE	主菜单、设置、错误信息		V SYNC	垂直同步
+UI_POPUP_CRYPTO_HELP	主菜单、设置、错误信息		Use the Crypto Sequencer to hack security consoles. Locate the correct code with %LEFTANALOG% and press %CONFIRM% to hack.	用密码序列器入侵安保控制台。用 %LEFTANALOG% 找到正确的密码，再按 %CONFIRM% 入侵。
+UI_PROMPT_AIM_BATARANG	主菜单、设置、错误信息		%GADGETAIM% (Hold) - Display Batarang Targets	%GADGETAIM%（按住）显示蝙蝠镖目标
+UI_PROMPT_CROUCH_HOLD	主菜单、设置、错误信息		%CROUCH% (Hold) - Crouch	%CROUCH%（按住）蹲下
+UI_PROMPT_GLIDE	主菜单、设置、错误信息		%ACTION% (Hold) - Glide	%ACTION%（按住）滑翔
+UI_PROMPT_OPEN_TAP	主菜单、设置、错误信息		%MASHACTION% (Tap) - Open	%MASHACTION%（连按）打开
+UI_PROMPT_PULL_TAP	主菜单、设置、错误信息		%MASHACTION% (Tap) - Pull	%MASHACTION%（连按）拉动
+UI_PROMPT_RUN_&_GLIDE	主菜单、设置、错误信息		%ACTION% (Hold) - Run and Glide	%ACTION%（按住）奔跑和滑翔
+UI_PROMPT_SEARCH	主菜单、设置、错误信息		%ACTION% (Hold) - Search	%ACTION%（按住）搜查
+UI_PROMPT_SMASH	主菜单、设置、错误信息		%ACTION% (Hold) - Smash	%ACTION%（按住）砸碎
+UI_PROMPT_TIGHTROPE_TUTORIAL	主菜单、设置、错误信息		Press %ACTION% during Line Launch to climb Tightrope	在滑索上按 %ACTION% 爬上钢索
+WBID_ERROR_GENERIC	主菜单、设置、错误信息		WBID encountered an error during the processing of your request. Please try again.	WBID在处理你的请求时出错。请重试。
+WBID_ERROR_UNAVAILABLE	主菜单、设置、错误信息		The WBID service is not available. Please try again later.	WBID服务不可用。请稍后再试。
+LB_MAIN_ERROR_TITLE	主菜单、设置、错误信息		Network Error	网络错误
+UI_FE_CONCEPT_VIEWER_MOVE	主菜单、设置、错误信息		%LEFTANALOG%%DARKGRAY%MOVE	%LEFTANALOG%%DARKGRAY%移动
+UI_FE_CONCEPT_VIEWER_ZOOM	主菜单、设置、错误信息		%LEFTSHOULDER%%RIGHTSHOULDER%%DARKGRAY%ZOOM	%LEFTSHOULDER%%RIGHTSHOULDER%%DARKGRAY%缩放
+UI_FE_DELETE_SAVE_GAME_CANCEL	主菜单、设置、错误信息		NO	否
+UI_FE_DELETE_SAVE_GAME_CONFIRM	主菜单、设置、错误信息		YES	是
+UI_FE_DELETING_SAVE_GAME_PROGRESS	主菜单、设置、错误信息		DELETING...	正在删除……
+UI_FE_DESCTUCTIVE_DESC	主菜单、设置、错误信息		Are you sure you want to exit the game?	确定要退出游戏吗？
+UI_FE_GALLERY_LOCKED_TITLE	主菜单、设置、错误信息		LOCKED	未解锁
+UI_FE_GAME_COMPLETION	主菜单、设置、错误信息		%COMPLETION_PERCENTAGE%%% COMPLETE	已完成%COMPLETION_PERCENTAGE%%%
+UI_FE_MAIN_MENU_TITLE	主菜单、设置、错误信息		MAIN MENU	主菜单
+UI_FE_NEW_GAME_PLUS_TITLE	主菜单、设置、错误信息		NEW GAME PLUS UNLOCKED	已解锁新游戏+
+UI_FE_NEW_RETURN_TO_MENU	主菜单、设置、错误信息		CANCEL	取消
+UI_FE_NEW_START_NEW_GAME_PLUS	主菜单、设置、错误信息		START NEW GAME PLUS	开始新游戏+
+UI_FE_POPUP_CANCEL	主菜单、设置、错误信息		%CANCEL%CANCEL	%CANCEL%取消
+UI_FE_POPUP_CONTINUE	主菜单、设置、错误信息		%CONFIRM%CONTINUE	%CONFIRM%继续
+UI_FE_SAVE_SLOT_ONE	主菜单、设置、错误信息		SAVE SLOT 1	存档位1
+UI_FE_SAVE_SLOT_THREE	主菜单、设置、错误信息		SAVE SLOT 3	存档位3
+UI_FE_SAVE_SLOT_TWO	主菜单、设置、错误信息		SAVE SLOT 2	存档位2
+UI_FE_TIME_PLAYED	主菜单、设置、错误信息		TIME: %PLAY_TIME%	时间：%PLAY_TIME%
+UI_FE_WBID_ACCEPT	主菜单、设置、错误信息		%CONFIRM%%DARKGRAY%ACCEPT	%CONFIRM%%DARKGRAY%接受
+UI_FE_WBID_CANCEL	主菜单、设置、错误信息		CANCEL	取消
+UI_FE_WBID_CONTINUE	主菜单、设置、错误信息		CONTINUE	继续
+UI_FE_WBID_EMAIL	主菜单、设置、错误信息		EMAIL	邮箱
+UI_FE_WBID_LOGIN	主菜单、设置、错误信息		LOG IN	登录
+UI_FE_WBID_LOGIN_HOWTO	主菜单、设置、错误信息		Please enter your email address and password to continue.	请输入你的邮箱地址和密码后继续。
+UI_FE_WBID_PASSWORD	主菜单、设置、错误信息		PASSWORD	密码
+UI_FE_WBID_PASSWORD_CONFIRM	主菜单、设置、错误信息		CONFIRM PASSWORD	确认密码
+UI_FE_WBID_REGISTER	主菜单、设置、错误信息		REGISTER	注册
+UI_FE_WBID_REGISTER_HOWTO	主菜单、设置、错误信息		Please enter a valid email address and password to create a new WBID account.	请输入有效的邮箱地址和密码，创建新的WBID账号。
+UI_FE_WBID_REGISTER_TITLE	主菜单、设置、错误信息		REGISTER NEW ACCOUNT	注册新账号
+UI_FE_WBID_RESET	主菜单、设置、错误信息		RESET PASSWORD	重置密码
+UI_FE_WBID_RESET_HOWTO	主菜单、设置、错误信息		Please enter your valid WBID email address to continue.	请输入有效的WBID邮箱地址后继续。
+UI_FE_WBID_TERMSOFSERVICE	主菜单、设置、错误信息		text text text text text text text text text text text texttext text text text text texttext text text text text texttext text text text text texttext text text text text texttext text text text text texttext text text text text texttext text text text text texttext text text text text texttext text text text text texttext text text text text texttext text text text text texttext text text text text texttext text text text text texttext text text text text texttext text text text text texttext text text text text texttext text text text text texttext text text text text texttext text text text text texttext text text text text texttext text text text text texttext text text text text texttext text text text text texttext text text text text texttext text text text text texttext text text text text texttext text text text text texttext text text text text texttext text text text text texttext text text text text texttext text text text text texttext text text text text texttext text text text text texttext text text text text texttext text text text text texttext text text text text texttext text text text text texttext text text text text texttext text text text text texttext text text text text texttext text text text text texttext text text text text texttext text text text text texttext text text text text texttext text text text text texttext text text text text texttext text text text text texttext text text text text texttext text text text text texttext text text text text texttext text text text text texttext text text text text text	text text text text text text text text text text text texttext text text text text texttext text text text text texttext text text text text texttext text text text text texttext text text text text texttext text text text text texttext text text text text texttext text text text text texttext text text text text texttext text text text text texttext text text text text texttext text text text text texttext text text text text texttext text text text text texttext text text text text texttext text text text text texttext text text text text texttext text text text text texttext text text text text texttext text text text text texttext text text text text texttext text text text text texttext text text text text texttext text text text text texttext text text text text texttext text text text text texttext text text text text texttext text text text text texttext text text text text texttext text text text text texttext text text text text texttext text text text text texttext text text text text texttext text text text text texttext text text text text texttext text text text text texttext text text text text texttext text text text text texttext text text text text texttext text text text text texttext text text text text texttext text text text text texttext text text text text texttext text text text text texttext text text text text texttext text text text text texttext text text text text texttext text text text text texttext text text text text texttext text text text text texttext text text text text texttext text text text text text
+UI_FE_WBID_TITLE	主菜单、设置、错误信息		WBID	WBID
+UI_FE_WBID_TITLE_VERIFIED	主菜单、设置、错误信息		WBID - BATSUIT UNLOCKED	WBID - 已解锁蝙蝠战衣
+UI_FE_WBID_TITLELOGGEDIN	主菜单、设置、错误信息		WBID - LOGGED IN	WBID - 已登录
+UI_FRONT_END_AVSETTINGS	主菜单、设置、错误信息		AUDIO / VIDEO SETTINGS	音频/视频设置
+UI_FRONT_END_CONCEPT_GALLERY	主菜单、设置、错误信息		CONCEPT GALLERY	概念图库
+UI_FRONT_END_CONTINUE_GAME	主菜单、设置、错误信息		CONTINUE	继续
+UI_FRONT_END_CREDITS	主菜单、设置、错误信息		CREDITS	制作人员
+UI_FRONT_END_DELETE_SAVE_GAME	主菜单、设置、错误信息		ARE YOU SURE YOU WANT TO DELETE THIS SAVE FILE?	确定要删除此存档吗？
+UI_FRONT_END_DIFF_HARD	主菜单、设置、错误信息		HARD	困难
+UI_FRONT_END_DIFF_HARD_DESC	主菜单、设置、错误信息		FOR ADVANCED PLAYERS	适合高水平玩家
+UI_FRONT_END_DIFF_NORMAL	主菜单、设置、错误信息		NORMAL	普通
+UI_FRONT_END_DIFF_NORMAL_DESC	主菜单、设置、错误信息		STANDARD DIFFICULTY	标准难度
+UI_FRONT_END_DISPLAY_APPLY	主菜单、设置、错误信息		%CONFIRM%APPLY	%CONFIRM%应用
+UI_FRONT_END_DISPLAY_REVERT	主菜单、设置、错误信息		%CANCEL%REVERT	%CANCEL%还原
+UI_FRONT_END_DISPLAY_WARNING	主菜单、设置、错误信息		The video resolution has changed. Do you want to keep this setting?	视频分辨率已更改。要保留此设置吗？
+UI_FRONT_END_HINTBAR_APPLY	主菜单、设置、错误信息		%MENUAPPLY%%DARKGRAY%APPLY	%MENUAPPLY%%DARKGRAY%应用
+UI_FRONT_END_HINTBAR_BACK	主菜单、设置、错误信息		%CANCEL%%DARKGRAY%BACK	%CANCEL%%DARKGRAY%返回
+UI_FRONT_END_HINTBAR_DELETE	主菜单、设置、错误信息		%MENUDELETE%%DARKGRAY%DELETE	%MENUDELETE%%DARKGRAY%删除
+UI_FRONT_END_HINTBAR_PLAY	主菜单、设置、错误信息		%CONFIRM%%DARKGRAY%PLAY	%CONFIRM%%DARKGRAY%播放
+UI_FRONT_END_HINTBAR_SELECT	主菜单、设置、错误信息		%CONFIRM%%DARKGRAY%SELECT	%CONFIRM%%DARKGRAY%选择
+UI_FRONT_END_HINTBAR_ZOOM	主菜单、设置、错误信息		%CONFIRM%%DARKGRAY%ZOOM	%CONFIRM%%DARKGRAY%缩放
+UI_FRONT_END_LOCATION_ADMIN	主菜单、设置、错误信息		ADMIN	行政楼
+UI_FRONT_END_LOCATION_ARKHAM	主菜单、设置、错误信息		ARKHAM	阿卡姆分区
+UI_FRONT_END_LOCATION_CELLBLOCKS	主菜单、设置、错误信息		CELL BLOCKS	牢房区
+UI_FRONT_END_LOCATION_GOTHAM	主菜单、设置、错误信息		GOTHAM	哥谭
+UI_FRONT_END_LOCATION_INDUSTRIAL	主菜单、设置、错误信息		INDUSTRIAL	工业区
+UI_FRONT_END_LOCATION_LIGHTHOUSE	主菜单、设置、错误信息		LIGHTHOUSE	灯塔
+UI_FRONT_END_MOVIE_GALLERY	主菜单、设置、错误信息		MOVIE GALLERY	影片库
+UI_FRONT_END_NAME	主菜单、设置、错误信息		What it does.	功能说明。
+UI_FRONT_END_NEW_GAME	主菜单、设置、错误信息		NEW GAME	新游戏
+UI_FRONT_END_NEW_GAME_PLUS	主菜单、设置、错误信息		NEW GAME PLUS	新游戏+
+UI_FRONT_END_OPTIONS	主菜单、设置、错误信息		OPTIONS	选项
+UI_FRONT_END_SAVE_GAME_EMPTY	主菜单、设置、错误信息		EMPTY	空
+UI_FRONT_END_SELECT_SAVE_GAME	主菜单、设置、错误信息		SELECT SAVE GAME	选择存档
+WBID_ERROR_DEACTIVATED	主菜单、设置、错误信息		You cannot log in with your WBID since it has been deactivated. If you believe this is an error, please contact support at http://support.wbgames.com.	你的WBID已停用，无法登录。如果你认为这是错误，请联系客服：http://support.wbgames.com
+WBID_ERROR_DEACTIVATED_TITLE	主菜单、设置、错误信息		WBID Deactivated	WBID已停用
+WBID_ERROR_EMAIL	主菜单、设置、错误信息		The email address you have entered is not a valid email address. Please re-enter.	你输入的不是有效的邮箱地址。请重新输入。
+WBID_ERROR_EMAIL_TITLE	主菜单、设置、错误信息		Invalid Email Address	邮箱地址无效
+WBID_ERROR_EMAILDUPE	主菜单、设置、错误信息		Your email address is already a registered WBID. Please enter your existing WBID and password, or reset your password if you have forgotten it.	你的邮箱地址已注册过WBID。请输入已有的WBID和密码；如果忘记了密码，请重置。
+WBID_ERROR_GENERIC_TITLE	主菜单、设置、错误信息		WBID Error	WBID错误
+WBID_ERROR_PASSMISMATCH	主菜单、设置、错误信息		Your passwords don't match. Please re-enter.	两次输入的密码不一致。请重新输入。
+WBID_ERROR_PASSWORD	主菜单、设置、错误信息		Password must be 6-32 characters including letters and numbers.	密码必须为6-32个字符，并包含字母和数字。
+WBID_ERROR_PASSWORD_TITLE	主菜单、设置、错误信息		Invalid Password	密码无效
+WBID_ERROR_PASSWORDRESET	主菜单、设置、错误信息		No WBID account is linked to the provided email address.	没有与所填邮箱地址关联的WBID账号。
+WBID_ERROR_REGION	主菜单、设置、错误信息		You cannot create or log in with your WBID due to regional restrictions. If you believe this is an error, please contact support at http://support.wbgames.com.	由于地区限制，你无法创建WBID或用它登录。如果你认为这是错误，请联系客服：http://support.wbgames.com
+WBID_ERROR_REGION_TITLE	主菜单、设置、错误信息		Invalid Region	地区无效
+WBID_ERROR_RESET_FAILURE	主菜单、设置、错误信息		Password reset failed, please enter the email address associated to your WBID.	密码重置失败，请输入与你的WBID关联的邮箱地址。
+WBID_ERROR_UNDERAGE	主菜单、设置、错误信息		We are sorry, this title does not support WBID in your region. If you believe this is an error, please contact support at http://support.wbgames.com.	很抱歉，本游戏在你所在的地区不支持WBID。如果你认为这是错误，请联系客服：http://support.wbgames.com
+WBID_ERROR_UNDERAGE_TITLE	主菜单、设置、错误信息		Age Restriction	年龄限制
+WBID_PASSWORD_RESET_SUCCESS	主菜单、设置、错误信息		An email has been sent to the address you entered. \n\nPlease follow the link inside to reset your WBID password.	我们已向你输入的地址发送了一封邮件。\n\n请点击其中的链接，重置你的WBID密码。
+WBID_POPUP_LINKED	主菜单、设置、错误信息		Your WBID was successfully logged in but it has not yet been verified. Please verify your WBID and log in again.	你的WBID已成功登录，但尚未验证。请验证你的WBID，然后重新登录。
+WBID_POPUP_LINKED_TITLE	主菜单、设置、错误信息		WBID NOT VERIFIED	WBID未验证
+WBID_POPUP_NEW	主菜单、设置、错误信息		Congratulations, your WBID was successfully created and a message has been sent to this email address for verification.	恭喜，你的WBID已创建成功，我们已向此邮箱地址发送了一封验证邮件。
+WBID_POPUP_NEW_TITLE	主菜单、设置、错误信息		WBID CREATED	WBID已创建
+WBID_POPUP_RESET	主菜单、设置、错误信息		Password reset sent to email address associated to your WBID.	密码重置邮件已发送到与你的WBID关联的邮箱地址。
+WBID_POPUP_VERIFIED	主菜单、设置、错误信息		Your WBID has been successfully verified.\n\nYou are now logged in with your WBID.	你的WBID已验证成功。\n\n你现在已用WBID登录。
+WBID_POPUP_VERIFIED_TITLE	主菜单、设置、错误信息		WBID VERIFIED	WBID已验证
+WBID_PP_TITLE	主菜单、设置、错误信息		WBID - Privacy Policy	WBID - 隐私政策
+WBID_TOS_TITLE	主菜单、设置、错误信息		WBID - Terms of Service	WBID - 服务条款

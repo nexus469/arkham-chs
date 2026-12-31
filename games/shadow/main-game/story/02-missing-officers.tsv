@@ -1,0 +1,248 @@
+id	scene	speaker	en	zh
+N0_SEW_TransitionToSewer_BRACK_010	进入下水道/N0_SEW_TransitionToSewer	亚历山德拉·布拉克特	I'm Alexandra Brackett, reporting live from the streets of Gotham where tonight's Fourth of July celebrations are marred by shocking violence.	我是亚历山德拉·布拉克特，在哥谭街头为你现场报道，今晚的独立日庆典被骇人的暴力蒙上了阴影。
+N0_SEW_TransitionToSewer_BRACK_020	进入下水道/N0_SEW_TransitionToSewer	亚历山德拉·布拉克特	Police continue to search for the elusive Rat King, an unidentified terrorist leader whose followers have brought our city to the brink of destruction.	警方仍在搜捕行踪不定的鼠王。这名恐怖组织头目身份不明，他的追随者已将我们的城市推向毁灭边缘。
+N0_SEW_TheRatSituation_BATMN_010	进入下水道/N0_SEW_TheRatSituation	蝙蝠侠	Alfred, what's the situation?	阿尔弗雷德，情况怎么样？
+N0_SEW_TheRatSituation_ALFRD_020	进入下水道/N0_SEW_TheRatSituation	阿尔弗雷德	Quite the Rat infestation, sir. GCPD sent a squad to flush them out, but the police have gone silent.	鼠患相当严重，先生。GCPD派了一支小队去清剿他们，但小队现在已经联系不上了。
+N0_SEW_RiverView_ALFRD_010	进入下水道/N0_SEW_RiverView	阿尔弗雷德	Nesting this close to the docks. Bold.	在离码头这么近的地方筑巢。真大胆。
+N0_SEW_RiverView_BATMN_020	进入下水道/N0_SEW_RiverView	蝙蝠侠	Reckless.	是鲁莽。
+N0_SEW_RiverView_BATMN_030	进入下水道/N0_SEW_RiverView	蝙蝠侠	It's like they want to get caught.	就好像他们想被抓一样。
+N0_SEW_PumpControlRoom_Intro_ALFRD_010	进入下水道/N0_SEW_PumpControlRoom_Intro	阿尔弗雷德	Plans show a duct connects to the Pump Room.	图纸显示，有条通风管通往水泵房。
+N0_SEW_PumpControlRoom_Intro_ALFRD_020	进入下水道/N0_SEW_PumpControlRoom_Intro	阿尔弗雷德	Check the walls. Or follow your nose.	检查一下墙壁。或者跟着您的鼻子走。
+N0_SEW_PumpControlRoom_Intro_BATMN_030	进入下水道/N0_SEW_PumpControlRoom_Intro	蝙蝠侠	I'll look for the vent.	我来找通风口。
+N0_SEW_PumpControlRoom_Nudge_ALFRD_010	进入下水道/N0_SEW_PumpControlRoom_Nudge	阿尔弗雷德	A shoddily bolted grate. It should break easily.	有块格栅螺栓上得很马虎。应该一砸就开。
+N0_SEW_PumpControlRoom_Nudge_ALFRD_020	进入下水道/N0_SEW_PumpControlRoom_Nudge	阿尔弗雷德	Gotham Utility plans show a duct connecting your location with the Pump Room.	哥谭公用事业的图纸显示，有条通风管连接您所在的位置和水泵房。
+N0_SEW_PumpControlRoom_Nudge_BATMN_030	进入下水道/N0_SEW_PumpControlRoom_Nudge	蝙蝠侠	I need to get into that Pump Room.	我得进入那间水泵房。
+N0_SEW_PumpControlRoom_Nudge_ALFRD_040	进入下水道/N0_SEW_PumpControlRoom_Nudge	阿尔弗雷德	There's a grate at ground level on the far wall. Break it to get into the Pump Room.	对面墙上贴近地面的地方有块格栅。砸开它，就能进入水泵房。
+N0_SEW_PumpControlRoom_Nudge_BATMN_050	进入下水道/N0_SEW_PumpControlRoom_Nudge	蝙蝠侠	I need to find a vent access panel.	我得找到通风口的检修盖板。
+N0_SEW_PumpControlRoom_Nudge_BATMN_060	进入下水道/N0_SEW_PumpControlRoom_Nudge	蝙蝠侠	I can enter the vents around here somewhere.	我应该能从附近什么地方进入通风管。
+N0_SEW_PumpControlRoom_GrateGrab_ALFRD_010	进入下水道/N0_SEW_PumpControlRoom_GrateGrab	阿尔弗雷德	No need to be gentle.	不必手下留情。
+N0_SEW_PumpRoom_Enter_ALFRD_010	进入下水道/N0_SEW_PumpRoom_Enter	阿尔弗雷德	Gotham has a warehouse in the Cauldron full of these grates. Seems the City budgets for quantity over quality.	哥谭市在坩埚区有座仓库，里面堆满了这种格栅。看来市政府做预算，重量不重质。
+N0_SEW_PumpHall_Nudge_BATMN_010	进入下水道/N0_SEW_PumpHall_Nudge	蝙蝠侠	Someone repaired this wall in a hurry.	这面墙是匆忙补上的。
+N0_SEW_PumpHall_Nudge_BATMN_030	进入下水道/N0_SEW_PumpHall_Nudge	蝙蝠侠	Those Rats set up camp in the Control Room. They must have come through here.	那些老鼠在控制室扎了营。他们一定是从这里过来的。
+N0_SEW_BatboatPOI_BATMN_010	进入下水道/N0_SEW_BatboatPOI	蝙蝠侠	Alfred, call the Batboat home once I've cleared the area.	阿尔弗雷德，等我清空这片区域，就叫蝙蝠艇自己回家。
+N0_SEW_BatboatPOI_ALFRD_020	进入下水道/N0_SEW_BatboatPOI	阿尔弗雷德	Of course, Master Bruce.	没问题，布鲁斯少爷。
+N0_SEW_PatrolBoat_BATMN_010	跟踪老鼠的巡逻船/N0_SEW_PatrolBoat	蝙蝠侠	Patrol boat, but no GCPD.	有巡逻艇，却没有GCPD的人。
+N0_SEW_PatrolBoatRadio_DISPA_010	跟踪老鼠的巡逻船/N0_SEW_PatrolBoatRadio	调度中心	10-62 please respond.	10-62，请回话。
+N0_SEW_PatrolBoatRadio_DISPA_020	跟踪老鼠的巡逻船/N0_SEW_PatrolBoatRadio	调度中心	Officers Pettit, Foley, Hutch.	佩蒂特，弗利，哈奇警官。
+N0_SEW_PatrolBoatRadio_DISPA_030	跟踪老鼠的巡逻船/N0_SEW_PatrolBoatRadio	调度中心	Dispatch to Marine Unit, please respond.	调度中心呼叫水警队，请回话。
+N0_SEW_PatrolBoat_SewerMap_BATMN_010	跟踪老鼠的巡逻船/N0_SEW_PatrolBoat_SewerMap	蝙蝠侠	Alfred, add this to your schematics of the Sewers.	阿尔弗雷德，把这个加进你的下水道图纸。
+N0_SEW_PatrolBoat_SewerMap_BATMN_015	跟踪老鼠的巡逻船/N0_SEW_PatrolBoat_SewerMap	蝙蝠侠	The Rats marked the locations of their hostages.	老鼠们标出了关押人质的位置。
+N0_SEW_PatrolBoat_SewerMap_ALFRD_020	跟踪老鼠的巡逻船/N0_SEW_PatrolBoat_SewerMap	阿尔弗雷德	Yes, sir. Check your map.	好的，先生。请查看您的地图。
+N0_SEW_PatrolBoatTrailing1_DISPA_010	跟踪老鼠的巡逻船/N0_SEW_PatrolBoatTrailing1	调度中心	Distress call, Bowery.	求救电话，包厘街。
+N0_SEW_PatrolBoatTrailing1_DISPA_020	跟踪老鼠的巡逻船/N0_SEW_PatrolBoatTrailing1	调度中心	Reports of voices in the walls.	有人报告墙里有说话声。
+N0_SEW_PatrolBoatTrailing1_GCPD1_030	跟踪老鼠的巡逻船/N0_SEW_PatrolBoatTrailing1	GCPD警官	Someone started celebratin' early.	有人提前喝上庆祝酒了。
+N0_SEW_PatrolBoatTrailing1_GCPD1_040	跟踪老鼠的巡逻船/N0_SEW_PatrolBoatTrailing1	GCPD警官	I'll check it out.	我去看看。
+N0_SEW_PatrolBoatTrailing2_DISPA_010	跟踪老鼠的巡逻船/N0_SEW_PatrolBoatTrailing2	调度中心	Distress call, Jezebel Guns.	求救电话，耶洗别枪械店。
+N0_SEW_PatrolBoatTrailing2_DISPA_020	跟踪老鼠的巡逻船/N0_SEW_PatrolBoatTrailing2	调度中心	Suspicious individuals loitering.	有可疑人员逗留。
+N0_SEW_PatrolBoatTrailing2_GCPD1_030	跟踪老鼠的巡逻船/N0_SEW_PatrolBoatTrailing2	GCPD警官	It's the Bowery. They're all suspicious.	那可是包厘街。他们人人都可疑。
+N0_SEW_PatrolBoatTrailing3_DISPA_010	跟踪老鼠的巡逻船/N0_SEW_PatrolBoatTrailing3	调度中心	Theater break-in. Officers in area, please investigate.	剧院有人闯入。附近警员请前往查看。
+N0_SEW_PatrolBoatTrailing4_DISPA_020	跟踪老鼠的巡逻船/N0_SEW_PatrolBoatTrailing4	调度中心	"...5'4"", runner westbound on Perdition Bridge, white shoes, crowbar..."	……身高五英尺四英寸，在沉沦桥上向西逃跑，白鞋，撬棍……
+N0_SEW_PatrolBoatTrailing4_DISPA_030	跟踪老鼠的巡逻船/N0_SEW_PatrolBoatTrailing4	调度中心	All units, all units respond to a robbery.	所有单位，所有单位，前往处理一起抢劫。
+N0_SEW_PatrolBoatTrailing4_DISPA_040	跟踪老鼠的巡逻船/N0_SEW_PatrolBoatTrailing4	调度中心	...11-25, head to radio room...	……11-25，前往无线电室……
+N0_SEW_PatrolBoatTrailing4_DISPA_050	跟踪老鼠的巡逻船/N0_SEW_PatrolBoatTrailing4	调度中心	...two adults fighting in front of a school...	……两名成年人在学校门前打架……
+N0_SEW_PatrolBoatTrailing4_DISPA_060	跟踪老鼠的巡逻船/N0_SEW_PatrolBoatTrailing4	调度中心	...2421, 2-4-2-1 West Donovan...	……2421，2-4-2-1，西多诺万街……
+N0_SEW_PatrolBoatTrailing4_DISPA_070	跟踪老鼠的巡逻船/N0_SEW_PatrolBoatTrailing4	调度中心	...a 78-year-old...	……一名78岁的……
+N0_SEW_PatrolBoatTrailing4_DISPA_080	跟踪老鼠的巡逻船/N0_SEW_PatrolBoatTrailing4	调度中心	...uh, 46-311 white sedan...	……呃，46-311，白色轿车……
+N0_SEW_PatrolBoatTrailing4_DISPA_090	跟踪老鼠的巡逻船/N0_SEW_PatrolBoatTrailing4	调度中心	...9033, 9-0-3-3 South Kingslet...	……9033，9-0-3-3，南金斯莱特街……
+N0_SEW_PatrolBoatTrailing4_DISPA_110	跟踪老鼠的巡逻船/N0_SEW_PatrolBoatTrailing4	调度中心	...I prefer not to...	……我还是不说了……
+N0_SEW_PatrolBoatTrailing4_DISPA_120	跟踪老鼠的巡逻船/N0_SEW_PatrolBoatTrailing4	调度中心	...Send a Cantonese interpreter...	……派一名粤语翻译……
+N0_SEW_PatrolBoatTrailing4_DISPA_130	跟踪老鼠的巡逻船/N0_SEW_PatrolBoatTrailing4	调度中心	...Rooftop 8317, officer needs backup...	……屋顶，8317，警员需要支援……
+N0_SEW_Junction_Nudge_BATMN_010	跟踪老鼠的巡逻船/N0_SEW_Junction_Nudge	蝙蝠侠	Locked.	锁住了。
+N0_SEW_Junction_Nudge_BATMN_020	跟踪老鼠的巡逻船/N0_SEW_Junction_Nudge	蝙蝠侠	There must be another way besides that door.	除了那扇门，一定还有别的路。
+N0_SEW_Junction_Nudge_BATMN_030	跟踪老鼠的巡逻船/N0_SEW_Junction_Nudge	蝙蝠侠	Door's locked. I need a different way around.	门锁住了。我得绕别的路。
+N0_SEW_Junction_Nudge_BATMN_040	跟踪老鼠的巡逻船/N0_SEW_Junction_Nudge	蝙蝠侠	I need another way around that locked door. I should explore the hall going the other way.	我得绕过那扇锁住的门。我应该沿着走廊往另一头找找。
+N0_SEW_Junction_Map_ALFRD_010	跟踪老鼠的巡逻船/N0_SEW_Junction_Map	阿尔弗雷德	Multiple drainage points.	排水口有好几处。
+N0_SEW_Junction_Map_BATMN_020	跟踪老鼠的巡逻船/N0_SEW_Junction_Map	蝙蝠侠	That many ways out means more than one way in.	出路这么多，入口也就不止一个。
+N0_SEW_Junction_Map_ALFRD_030	跟踪老鼠的巡逻船/N0_SEW_Junction_Map	阿尔弗雷德	I'll ready the disinfectant for your Batsuit.	我会给您的蝙蝠战衣备好消毒水。
+N0_SEW_WhitingGravesPrompt_BATMN_010	怀廷与格雷夫斯/N0_SEW_WhitingGravesPrompt	蝙蝠侠	Those Rats are mine.	那些老鼠归我了。
+N0_SEW_WhitingGravesBoatTalk_WHTNG_010	怀廷与格雷夫斯/N0_SEW_WhitingGravesBoatTalk	怀廷	Bet that cop boat handles like a brick.	那艘警船开起来准跟砖头似的。
+N0_SEW_WhitingGravesBoatTalk_GRAVE_020	怀廷与格雷夫斯/N0_SEW_WhitingGravesBoatTalk	格雷夫斯	Long as it don't float like one.	只要浮起来不像砖头就行。
+N0_SEW_WhitingGravesBoatTalk_WHTNG_030	怀廷与格雷夫斯/N0_SEW_WhitingGravesBoatTalk	怀廷	Bet they got flare guns too.	他们肯定还有信号枪。
+N0_SEW_WhitingGravesBoatTalk_GRAVE_040	怀廷与格雷夫斯/N0_SEW_WhitingGravesBoatTalk	格雷夫斯	*laugh* Let's show the harbor a happy 4th of July.	（笑）咱们来祝整个港口独立日快乐。
+N0_SEW_WhitingGravesDoorWarning_GRAVE_010	怀廷与格雷夫斯/N0_SEW_WhitingGravesDoorWarning	格雷夫斯	It's the Bat!	蝙蝠来了！
+N0_SEW_WhitingGravesDoorLockdownA_WHTNG_010	怀廷与格雷夫斯/N0_SEW_WhitingGravesDoorLockdownA	怀廷	Lock it down!	锁门！
+N0_SEW_WhitingGravesDoorLockdownA_GRAVE_020	怀廷与格雷夫斯/N0_SEW_WhitingGravesDoorLockdownA	格雷夫斯	Let me in first!	先让我进去！
+N0_SEW_WhitingGravesDoorLockdownB_WHTNG_010	怀廷与格雷夫斯/N0_SEW_WhitingGravesDoorLockdownB	怀廷	Try'n get past this!	有本事你就过来！
+N0_SEW_WhitingGravesDoorLockdownB_GRAVE_020	怀廷与格雷夫斯/N0_SEW_WhitingGravesDoorLockdownB	格雷夫斯	Don't jinx it.	别乌鸦嘴。
+N0_SEW_WhitingGravesDoorChatterA_GRAVE_010	怀廷与格雷夫斯/N0_SEW_WhitingGravesDoorChatterA	格雷夫斯	Tell the boys to kill those cops quick!	叫弟兄们赶紧杀了那些警察！
+N0_SEW_WhitingGravesDoorChatterA_GRAVE_020	怀廷与格雷夫斯/N0_SEW_WhitingGravesDoorChatterA	格雷夫斯	The Bat's here.	蝙蝠来了。
+N0_SEW_WhitingGravesDoorChatterB_GRAVE_010	怀廷与格雷夫斯/N0_SEW_WhitingGravesDoorChatterB	格雷夫斯	Our King speaks!	我们的王发话了！
+N0_SEW_WhitingGravesDoorChatterB_WHTNG_020	怀廷与格雷夫斯/N0_SEW_WhitingGravesDoorChatterB	怀廷	It's started?	开始了？
+N0_SEW_WhitingGravesDoorChatterB_WHTNG_030	怀廷与格雷夫斯/N0_SEW_WhitingGravesDoorChatterB	怀廷	Shit. This is high pri.	该死。这可是头等大事。
+N0_SEW_WhitingGravesDoorChatterB_WHTNG_040	怀廷与格雷夫斯/N0_SEW_WhitingGravesDoorChatterB	怀廷	Pull some help. Watch this door.	叫些人手来。看好这扇门。
+N0_SEW_WhitingGravesBarracksBridge_GRAVE_010	怀廷与格雷夫斯/N0_SEW_WhitingGravesBarracksBridge	格雷夫斯	Push!	推！
+N0_SEW_RatQuarters_Enter_BATMN_010	老鼠的住处/N0_SEW_RatQuarters_Enter	蝙蝠侠	The smell...	这气味……
+N0_SEW_RatQuarters_Enter_ALFRD_020	老鼠的住处/N0_SEW_RatQuarters_Enter	阿尔弗雷德	The Rats can outreek even Gotham's sewage. Impressive.	老鼠们竟然比哥谭的污水还臭。了不起。
+N0_SEW_RatQuarters_Chess_ALFRD_010	老鼠的住处/N0_SEW_RatQuarters_Chess	阿尔弗雷德	Someone's practiced taking hostages.	看来有人练习过怎么劫持人质。
+N0_SEW_RatQuarters_Chess_BATMN_020	老鼠的住处/N0_SEW_RatQuarters_Chess	蝙蝠侠	Tonight they played the wrong game.	今晚他们下错了棋。
+N0_SEW_RatQuarters_Manifesto_BATMN_010	老鼠的住处/N0_SEW_RatQuarters_Manifesto	蝙蝠侠	A manifesto.	一份宣言。
+N0_SEW_RatQuarters_LedgeNudge_BATMN_010	老鼠的住处/N0_SEW_RatQuarters_LedgeNudge	蝙蝠侠	Too far to jump.	太远了，跳不过去。
+N0_SEW_RatQuarters_LedgeNudge_BATMN_020	老鼠的住处/N0_SEW_RatQuarters_LedgeNudge	蝙蝠侠	I can glide across with my cape.	我可以用披风滑翔过去。
+N0_SEW_RatQuarters_LedgeNudge_BATMN_030	老鼠的住处/N0_SEW_RatQuarters_LedgeNudge	蝙蝠侠	I need to cross this gap.	我得越过这道缺口。
+N0_SEW_RatQuarters_LedgeNudge_BATMN_040	老鼠的住处/N0_SEW_RatQuarters_LedgeNudge	蝙蝠侠	It's too wide to jump, but I can glide across with my cape.	太宽了，跳不过去，但我可以用披风滑翔过去。
+N0_SEW_FindRatRadio_PreFight_BATMN_010	老鼠的住处/N0_SEW_FindRatRadio_PreFight	蝙蝠侠	Rat propaganda.	老鼠的宣传。
+N0_SEW_FindRatRadio_PostFight_BATMN_010	老鼠的住处/N0_SEW_FindRatRadio_PostFight	蝙蝠侠	Rat King propaganda.	鼠王的宣传。
+N0_SEW_FindRatRadio_Riposte_ALFRD_010	老鼠的住处/N0_SEW_FindRatRadio_Riposte	阿尔弗雷德	Silence is golden.	沉默是金。
+N0_SEW_FindRatRadio_Riposte_BATMN_020	老鼠的住处/N0_SEW_FindRatRadio_Riposte	蝙蝠侠	I'll destroy any radios that I find.	找到多少收音机，我就毁掉多少。
+N0_SEW_CentralJunction_Nudge_BATMN_010	中央枢纽/N0_SEW_CentralJunction_Nudge	蝙蝠侠	That elevator has an emergency release.	那部电梯有紧急释放装置。
+N0_SEW_CentralJunction_Nudge_BATMN_020	中央枢纽/N0_SEW_CentralJunction_Nudge	蝙蝠侠	I need to be higher to glide across.	我得站得更高，才能滑翔过去。
+N0_SEW_CentralJunction_Nudge_BATMN_030	中央枢纽/N0_SEW_CentralJunction_Nudge	蝙蝠侠	The Rats scuttled their bridge.	老鼠们毁掉了自己的桥。
+N0_SEW_CentralJunction_Nudge_BATMN_040	中央枢纽/N0_SEW_CentralJunction_Nudge	蝙蝠侠	If I hit the elevator's emergency release with my Batarang, I can drop it, climb up, and glide across.	用蝙蝠镖击中电梯的紧急释放装置，我就能让它落下来，再爬上去，滑翔过去。
+N0_SEW_CentralJunction_Nudge_BATMN_050	中央枢纽/N0_SEW_CentralJunction_Nudge	蝙蝠侠	The Batarang will free the jammed elevator.	蝙蝠镖能让卡住的电梯松开。
+N0_SEW_CentralJunction_Nudge_BATMN_060	中央枢纽/N0_SEW_CentralJunction_Nudge	蝙蝠侠	If I grapple to the elevator, I can glide down to Chemical Storage access.	用抓钩登上电梯，我就能滑翔到化学品仓库的入口。
+N0_SEW_CentralJunction_Nudge_BATMN_070	中央枢纽/N0_SEW_CentralJunction_Nudge	蝙蝠侠	I can glide down to the Chemical Storage access door from here.	我可以从这里滑翔到化学品仓库的入口。
+N0_SEW_CentralJunction_JobSecurity_ALFRD_010	中央枢纽/N0_SEW_CentralJunction_JobSecurity	阿尔弗雷德	Gotham's civil engineers thank you for their job security.	哥谭的土木工程师感谢您保住了他们的饭碗。
+N0_SEW_CentralJunctionCombat_Hallway_BATMN_010	中央枢纽/N0_SEW_CentralJunctionCombat_Hallway	蝙蝠侠	The Rat King's signal is strong enough to reach down here.	鼠王的信号很强，连这下面都收得到。
+N0_SEW_CentralJunctionCombat_Hallway_BATMN_013	中央枢纽/N0_SEW_CentralJunctionCombat_Hallway	蝙蝠侠	The Rat King's sermon.	鼠王的布道。
+N0_SEW_CentralJunctionCombat_Hallway_BATMN_017	中央枢纽/N0_SEW_CentralJunctionCombat_Hallway	蝙蝠侠	The Rat King's broadcast.	鼠王的广播。
+N0_SEW_CentralJunctionCombat_Hallway_ALFRD_020	中央枢纽/N0_SEW_CentralJunctionCombat_Hallway	阿尔弗雷德	All manner of refuse runs through Gotham's sewers.	哥谭的下水道里什么垃圾都有。
+N0_SEW_CentralJunctionCombat_Hallway_ALFRD_030	中央枢纽/N0_SEW_CentralJunctionCombat_Hallway	阿尔弗雷德	I'll triangulate the source.	我来用三角定位找信号源。
+N0_SEW_CentralJunctionCombat_RatChatter_SBAST_010	中央枢纽/N0_SEW_CentralJunctionCombat_RatChatter	塞巴斯蒂安	On your toes. Trouble's coming.	打起精神。麻烦来了。
+N0_SEW_CentralJunctionCombat_RatChatter_SBAST_020	中央枢纽/N0_SEW_CentralJunctionCombat_RatChatter	塞巴斯蒂安	Johnny's got the cops one level up.	约翰尼押着警察，就在上一层。
+N0_SEW_CentralJunctionCombat_RatChatter_BULRD_030	中央枢纽/N0_SEW_CentralJunctionCombat_RatChatter	布拉德	Hope he shoots the loudmouth first.	希望他先毙了那个大嗓门。
+N0_SEW_CentralJunctionCombat_RatChatter_SBAST_060	中央枢纽/N0_SEW_CentralJunctionCombat_RatChatter	塞巴斯蒂安	How we gettin' out of here anyway?	话说咱们怎么从这出去？
+N0_SEW_CentralJunctionCombat_RatChatter_BULRD_070	中央枢纽/N0_SEW_CentralJunctionCombat_RatChatter	布拉德	Johnny took the ropes with him again?!	约翰尼又把绳子带走了？！
+N0_SEW_CentralJunctionCombat_ThrowMeTheRope_SBAST_010	中央枢纽/N0_SEW_CentralJunctionCombat_ThrowMeTheRope	塞巴斯蒂安	About time. Throw me the rope—	总算来了。把绳子扔给我——
+N0_SEW_CentralJunctionCombat_ThrowMeTheRope_SBAST_020	中央枢纽/N0_SEW_CentralJunctionCombat_ThrowMeTheRope	塞巴斯蒂安	Hey, on your feet!	嘿，都起来！
+N0_SEW_CentralJunctionCombat_RatDefeated_BATMN_010	中央枢纽/N0_SEW_CentralJunctionCombat_RatDefeated	蝙蝠侠	I need to find those hostages.	我得找到那些人质。
+N0_SEW_CentralJunctionCombat_RatDefeated_BATMN_020	中央枢纽/N0_SEW_CentralJunctionCombat_RatDefeated	蝙蝠侠	That Rat said they're one level up.	那只老鼠说他们就在上一层。
+N0_SEW_CentralJunctionCombat_LeverNudge_BATMN_010	中央枢纽/N0_SEW_CentralJunctionCombat_LeverNudge	蝙蝠侠	I need to use Detective Vision here.	我得在这里用侦探模式。
+N0_SEW_CentralJunctionCombat_LeverNudge_BATMN_020	中央枢纽/N0_SEW_CentralJunctionCombat_LeverNudge	蝙蝠侠	There must be a way up.	一定有办法上去。
+N0_SEW_CentralJunctionCombat_LeverNudge_BATMN_030	中央枢纽/N0_SEW_CentralJunctionCombat_LeverNudge	蝙蝠侠	That Rat will kill those hostages. I need to get to the surface.	那只老鼠会杀了人质。我得赶到地面上去。
+N0_SEW_CentralJunctionCombat_LeverNudge_BATMN_040	中央枢纽/N0_SEW_CentralJunctionCombat_LeverNudge	蝙蝠侠	If I follow the cables highlighted in Detective Vision to the source, I can open the gate. Then I can rescue those hostages.	沿着侦探模式中标出的电缆找到源头，我就能打开大门，去救那些人质。
+N0_SEW_WhitingGravesJunctionBridge_WHTNG_010	中央枢纽/N0_SEW_WhitingGravesJunctionBridge	怀廷	Is knocking down our bridges a good idea?	把咱们自己的桥推倒，这主意好吗？
+N0_SEW_WhitingGravesJunctionBridge_GRAVE_020	中央枢纽/N0_SEW_WhitingGravesJunctionBridge	格雷夫斯	We follow our King forward...not backward.	我们跟着王向前走……不走回头路。
+N0_SEW_JunctionBridgePOI_BATMN_010	中央枢纽/N0_SEW_JunctionBridgePOI	蝙蝠侠	They're sabotaging their bridges to stop me. Nice try.	他们破坏自己的桥来阻止我。想得美。
+N0_SEW_WhitingGravesJunctionChatter_GRAVE_010	中央枢纽/N0_SEW_WhitingGravesJunctionChatter	格雷夫斯	How come we got no heads up about the Bat?	蝙蝠要来，怎么没人通知咱们？
+N0_SEW_WhitingGravesJunctionChatter_WHTNG_030	中央枢纽/N0_SEW_WhitingGravesJunctionChatter	怀廷	The Bat don't exactly work with the cops.	蝙蝠又不算跟警察一伙的。
+N0_SEW_WhitingGravesJunctionChatter_GRAVE_040	中央枢纽/N0_SEW_WhitingGravesJunctionChatter	格雷夫斯	Ain't they on the same side?	他们不是一边的吗？
+N0_SEW_WhitingGravesJunctionChatter_WHTNG_050	中央枢纽/N0_SEW_WhitingGravesJunctionChatter	怀廷	Gordon and the Bat, maybe. Everyone else? Hell no.	戈登跟蝙蝠也许是。其他人？怎么可能。
+N0_SEW_WhitingGravesJunctionChatter_FiveMoreMinutes_GRAVE_010	中央枢纽/N0_SEW_WhitingGravesJunctionChatter_FiveMoreMinutes	格雷夫斯	Imma give Batman five more minutes to show.	我再给蝙蝠侠五分钟，看他来不来。
+N0_SEW_WhitingGravesJunctionChatter_FiveMoreMinutes_WHTNG_020	中央枢纽/N0_SEW_WhitingGravesJunctionChatter_FiveMoreMinutes	怀廷	Nah, too quiet already. I don't trust it.	算了吧，已经太安静了。我觉得有诈。
+N0_SEW_WhitingGravesJunctionChatter_FiveMoreMinutes_GRAVE_030	中央枢纽/N0_SEW_WhitingGravesJunctionChatter_FiveMoreMinutes	格雷夫斯	Suit yourself. I'm itchin' to kill a cop.	随你便。我手痒，想宰个警察。
+N0_SEW_WhitingGravesJunctionChatter_FiveMoreMinutes_WHTNG_040	中央枢纽/N0_SEW_WhitingGravesJunctionChatter_FiveMoreMinutes	怀廷	Copy that.	收到。
+N0_SEW_WhitingGravesShadowSpotted_GRAVE_010	中央枢纽/N0_SEW_WhitingGravesShadowSpotted	格雷夫斯	What the hell?!	什么鬼东西？！
+N0_SEW_WhitingGravesShadowSpotted_WHTNG_020	中央枢纽/N0_SEW_WhitingGravesShadowSpotted	怀廷	He's here!	他来了！
+N0_SEW_CisternPuzzle_BATMN_010	中央枢纽/N0_SEW_CisternPuzzle	蝙蝠侠	The cistern underneath me filled with water.	我脚下的蓄水池灌满了水。
+N0_SEW_CisternPuzzle_BATMN_020	中央枢纽/N0_SEW_CisternPuzzle	蝙蝠侠	The cistern below me is empty.	我脚下的蓄水池是空的。
+N0_SEW_CisternPuzzle_BATMN_030	中央枢纽/N0_SEW_CisternPuzzle	蝙蝠侠	Overflow release. If there's any extra water in the cistern, it'll flow into this basin.	溢流阀。如果蓄水池里有多余的水，就会流进这个水槽。
+N0_SEW_CisternPuzzle_BATMN_040	中央枢纽/N0_SEW_CisternPuzzle	蝙蝠侠	Something's down there. Doesn't look related to the hostages.	下面有东西。看起来和人质无关。
+N0_SEW_CisternPuzzle_BATMN_050	中央枢纽/N0_SEW_CisternPuzzle	蝙蝠侠	Something's down there.	下面有东西。
+N0_SEW_CisternPuzzle_BATMN_060	中央枢纽/N0_SEW_CisternPuzzle	蝙蝠侠	I need more water to fill the basin.	要灌满水槽，我还需要更多的水。
+N0_SEW_PatrolBoatReturn1_GCPD1_010	运河通道/N0_SEW_PatrolBoatReturn1	GCPD警官	Officer on scene at Bank of Gotham.	警员已到达哥谭银行现场。
+N0_SEW_PatrolBoatReturn1_GCPD1_020	运河通道/N0_SEW_PatrolBoatReturn1	GCPD警官	"No ""noises in walls."""	没有什么“墙里的声音”。
+N0_SEW_PatrolBoatReturn1_GCPD1_030	运河通道/N0_SEW_PatrolBoatReturn1	GCPD警官	Writing manager a citation for... What the hell?	正在给经理开罚单，因为……什么鬼东西？
+N0_SEW_PatrolBoatReturn1_DISPA_040	运河通道/N0_SEW_PatrolBoatReturn1	调度中心	Officer respond.	警员请回话。
+N0_SEW_PatrolBoatReturn1_DISPA_045	运河通道/N0_SEW_PatrolBoatReturn1	调度中心	Officer respond.	警员请回话。
+N0_SEW_PatrolBoatReturn1_DISPA_050	运河通道/N0_SEW_PatrolBoatReturn1	调度中心	Complete report, respond.	请完成报告，回话。
+N0_SEW_PatrolBoatReturn2_DISPA_010	运河通道/N0_SEW_PatrolBoatReturn2	调度中心	Distress call from The Bowery.	包厘街求救电话。
+N0_SEW_PatrolBoatReturn2_DISPA_020	运河通道/N0_SEW_PatrolBoatReturn2	调度中心	Shots fired, owner standing his ground.	有人开枪，店主正持枪自卫。
+N0_SEW_PatrolBoatReturn2_DISPA_030	运河通道/N0_SEW_PatrolBoatReturn2	调度中心	Provide support.	请前往支援。
+N0_SEW_PatrolBoatReturn3_DISPA_010	运河通道/N0_SEW_PatrolBoatReturn3	调度中心	Trespassers have taken over the theater.	一群闯入者占领了剧院。
+N0_SEW_PatrolBoatReturn3_DISPA_020	运河通道/N0_SEW_PatrolBoatReturn3	调度中心	Perps are armed and...preparing a movie.	嫌犯持有武器，而且……正准备放电影。
+N0_SEW_PatrolBoatReturn3_DISPA_030	运河通道/N0_SEW_PatrolBoatReturn3	调度中心	Investigate.	请前往调查。
+N0_SEW_RiverAccessCorridor_FoundYou_BATMN_010	运河通道/N0_SEW_RiverAccessCorridor_FoundYou	蝙蝠侠	Found you.	找到你们了。
+N0_SEW_RiverAccessCorridor_Boat_BATMN_010	运河通道/N0_SEW_RiverAccessCorridor_Boat	蝙蝠侠	Now the cops can get back to their boat.	现在警察可以回到他们的船上了。
+N0_SEW_RiverAccessCorridor_Boat_BATMN_020	运河通道/N0_SEW_RiverAccessCorridor_Boat	蝙蝠侠	Once they're free.	等他们获救之后。
+N0_SEW_RiverAccessCorridor_FoundYouAlt_BATMN_010	运河通道/N0_SEW_RiverAccessCorridor_FoundYouAlt	蝙蝠侠	Found you!	找到你们了！
+N0_SEW_RiverAccessCorridor_FoundThem_BATMN_010	运河通道/N0_SEW_RiverAccessCorridor_FoundThem	蝙蝠侠	Found them.	找到他们了。
+N0_SEW_WhitingGravesCorridorBatarang_GRAVE_010	运河通道/N0_SEW_WhitingGravesCorridorBatarang	格雷夫斯	Ow! Son of a bitch!	哎哟！狗娘养的！
+N0_SEW_WhitingGravesCorridorShadow_WHTNG_010	运河通道/N0_SEW_WhitingGravesCorridorShadow	怀廷	What the—!?	什么？！
+N0_SEW_WhitingGravesCorridorCombatA_WHTNG_010	运河通道/N0_SEW_WhitingGravesCorridorCombatA	怀廷	Dropping that bridge didn't do shit.	把那座桥弄塌屁用没有。
+N0_SEW_WhitingGravesCorridorCombatA_WHTNG_020	运河通道/N0_SEW_WhitingGravesCorridorCombatA	怀廷	*sigh* We're bad at this.	（叹气）咱们真不是干这行的料。
+N0_SEW_WhitingGravesCorridorCombatB_WHTNG_010	运河通道/N0_SEW_WhitingGravesCorridorCombatB	怀廷	I hate guard duty.	我讨厌站岗。
+N0_SEW_CathedralRatKingRadio_RATKG_010	救出第一名人质/N0_SEW_CathedralRatKingRadio	鼠王	We are Rats. We come from nothing. Have nothing. So we fear nothing.	我们是老鼠。我们从一无所有中来。我们一无所有。所以我们一无所惧。
+N0_SEW_CathedralRatKingRadio_RATKG_020	救出第一名人质/N0_SEW_CathedralRatKingRadio	鼠王	The police on the other hand, have everything to fear, as they have so much to lose.	警察却相反，他们什么都怕，因为他们能失去的太多。
+N0_SEW_CathedralRatKingRadio_RATKG_030	救出第一名人质/N0_SEW_CathedralRatKingRadio	鼠王	Gotham’s war chest is a trough, and these greedy piggies have their faces buried in it.	哥谭的军费就是一座食槽，那些贪婪的小猪正把脸埋在里面。
+N0_SEW_CathedralRatKingRadio_RATKG_040	救出第一名人质/N0_SEW_CathedralRatKingRadio	鼠王	Each year, new tanks, new tear gas, new attack helicopters.	每一年，都有新的坦克，新的催泪瓦斯，新的武装直升机。
+N0_SEW_CathedralRatKingRadio_RATKG_050	救出第一名人质/N0_SEW_CathedralRatKingRadio	鼠王	Tonight we take their toys away. Then we turn them on the pigs.	今晚，我们夺走他们的玩具。再拿来对付那些猪。
+N0_SEW_CathedralRatKingRadio_RATKG_060	救出第一名人质/N0_SEW_CathedralRatKingRadio	鼠王	Shoot them, stick them, roast them over the coals of a city in flames.	开枪打，用刀捅，把他们架在这座燃烧之城的炭火上烤。
+N0_SEW_CombatLadderClimb_GCPD2_010	救出第一名人质/N0_SEW_CombatLadderClimb	GCPD警官	Don't leave us!	别丢下我们！
+N0_SEW_FirstHostageIdle1_OFFOL_010	救出第一名人质/N0_SEW_FirstHostageIdle1	警官	Oh! Batman!	哦！蝙蝠侠！
+N0_SEW_FirstHostageIdle1_OFFOL_020	救出第一名人质/N0_SEW_FirstHostageIdle1	警官	Thank God, it's you.	谢天谢地，是你。
+N0_SEW_FirstHostageIdle2_OFFOL_010	救出第一名人质/N0_SEW_FirstHostageIdle2	警官	Help us, please!	救救我们，求你了！
+N0_SEW_FirstHostageIdle3_OFFOL_010	救出第一名人质/N0_SEW_FirstHostageIdle3	警官	Batman...	蝙蝠侠……
+N0_SEW_FirstHostageIdle3_OFFOL_020	救出第一名人质/N0_SEW_FirstHostageIdle3	警官	We could use a hand over here.	来这边帮我们一把。
+N0_SEW_FirstHostageIdle4_OFFOL_010	救出第一名人质/N0_SEW_FirstHostageIdle4	警官	Don't just leave us here, Batman!	别把我们丢在这里，蝙蝠侠！
+N0_SEW_FirstHostageIdle4_OFFOL_020	救出第一名人质/N0_SEW_FirstHostageIdle4	警官	If the Rats find us, we're as good as dead.	要是被老鼠发现，我们就死定了。
+N0_SEW_FirstHostageRescue_DoorLocked_BATMN_010	救出第一名人质/N0_SEW_FirstHostageRescue_DoorLocked	蝙蝠侠	It's locked.	锁住了。
+N0_SEW_FirstHostageRescue_DoorLocked_BATMN_020	救出第一名人质/N0_SEW_FirstHostageRescue_DoorLocked	蝙蝠侠	Locked from the other side. There must be a way around.	从另一侧锁住的。一定有办法绕过去。
+N0_SEW_FirstHostageRescue_DoorLocked_BATMN_030	救出第一名人质/N0_SEW_FirstHostageRescue_DoorLocked	蝙蝠侠	Locked from the other side.	从另一侧锁住了。
+N0_SEW_FirstHostageRescue_DoorLocked_BATMN_040	救出第一名人质/N0_SEW_FirstHostageRescue_DoorLocked	蝙蝠侠	I'll find another way around.	我另找一条路绕过去。
+N0_SEW_FirstHostageRescue_WindowNudge_BATMN_010	救出第一名人质/N0_SEW_FirstHostageRescue_WindowNudge	蝙蝠侠	They aren't looking up. I can use that ledge.	他们没有抬头看。我可以利用那处平台。
+N0_SEW_FirstHostageRescue_WindowNudge_BATMN_020	救出第一名人质/N0_SEW_FirstHostageRescue_WindowNudge	蝙蝠侠	I can survey the room from that ledge.	我可以在那处平台上观察整个房间。
+N0_SEW_FirstHostageRescue_WindowNudge_BATMN_030	救出第一名人质/N0_SEW_FirstHostageRescue_WindowNudge	蝙蝠侠	They're distracted.	他们的注意力不在这边。
+N0_SEW_FirstHostageRescue_WindowNudge_BATMN_040	救出第一名人质/N0_SEW_FirstHostageRescue_WindowNudge	蝙蝠侠	My Grapnel Gun can reach that ledge. I'll get the drop on them from there.	我的抓钩枪够得到那处平台。我可以从那里给他们来个突袭。
+N0_SEW_FirstHostageRescue_Batarang_TELEM_010	救出第一名人质/N0_SEW_FirstHostageRescue_Batarang	泰勒曼	Dammit!	该死！
+N0_SEW_FirstHostageRescue_Batarang_BASIL_020	救出第一名人质/N0_SEW_FirstHostageRescue_Batarang	巴西利科	There, the window!	在那里，窗户！
+N0_SEW_FirstHostageRescue_RatRadioBatman_RATKG_010	救出第一名人质/N0_SEW_FirstHostageRescue_RatRadioBatman	鼠王	The Batman.	蝙蝠侠。
+N0_SEW_FirstHostageRescue_RatRadioBatman_RATKG_020	救出第一名人质/N0_SEW_FirstHostageRescue_RatRadioBatman	鼠王	A rat with wings? A cop with a cape.	长翅膀的老鼠？不过是披披风的警察。
+N0_SEW_FirstHostageRescue_GrapnelShout_BASIL_010	救出第一名人质/N0_SEW_FirstHostageRescue_GrapnelShout	巴西利科	He's going up!	他上去了！
+N0_SEW_FirstHostageRescue_WatchOut_MONTE_010	救出第一名人质/N0_SEW_FirstHostageRescue_WatchOut	蒙特威尔第	Watch your head!	小心头顶！
+N0_SEW_FirstHostageRescue_WatchOut_BASIL_020	救出第一名人质/N0_SEW_FirstHostageRescue_WatchOut	巴西利科	Take cover!	找掩护！
+N0_SEW_FirstHostageRescue_RatRadioTauntA_RATKG_010	救出第一名人质/N0_SEW_FirstHostageRescue_RatRadioTauntA	鼠王	Join us!	加入我们！
+N0_SEW_FirstHostageRescue_RatRadioTauntC_RATKG_010	救出第一名人质/N0_SEW_FirstHostageRescue_RatRadioTauntC	鼠王	Sweet communion!	多么甜美的圣餐！
+N0_SEW_FirstHostageRescue_RatRadioTauntC_RATKG_020	救出第一名人质/N0_SEW_FirstHostageRescue_RatRadioTauntC	鼠王	Bleed the body of the Bat!	放干蝙蝠身上的血！
+N0_SEW_FirstHostageRescue_PoliceCheer_OFFOL_010	救出第一名人质/N0_SEW_FirstHostageRescue_PoliceCheer	警官	Hell yeah, Batman!	太棒了，蝙蝠侠！
+N0_SEW_FirstHostageRescue_PoliceCheer_BASIL_020	救出第一名人质/N0_SEW_FirstHostageRescue_PoliceCheer	巴西利科	I'm killing you last, pig!	我要最后一个杀你，死猪！
+N0_SEW_FirstHostageRescue_Outro_RATKG_010	救出第一名人质/N0_SEW_FirstHostageRescue_Outro	鼠王	By attacking those who’ve nothing, you accomplish nothing.	攻击一无所有的人，你什么也得不到。
+N0_SEW_FirstHostageRescue_Outro_RATKG_020	救出第一名人质/N0_SEW_FirstHostageRescue_Outro	鼠王	You punch down. We rise up!	你们往下踩。我们就往上站！
+N0_SEW_FirstHostageRescue_Softlock_BATMN_010	救出第一名人质/N0_SEW_FirstHostageRescue_Softlock	蝙蝠侠	Hostages come first. There must be a way into that room.	人质优先。一定有办法进入那个房间。
+N0_SEW_FirstHostageRescue_Softlock_BATMN_020	救出第一名人质/N0_SEW_FirstHostageRescue_Softlock	蝙蝠侠	I need to rescue the hostages.	我得去救人质。
+N0_SEW_FirstHostageRescue_Softlock_BATMN_030	救出第一名人质/N0_SEW_FirstHostageRescue_Softlock	蝙蝠侠	I'll find another way to get to the hostages.	我另找一条路去救人质。
+N0_SEW_FirstHostageRescue_OFFOL_080	救出第一名人质/N0_SEW_FirstHostageRescue	警官	We're almost there. Come on!	快弄好了。加把劲！
+N0_SEW_FirstHostageRescue_GCPD2_090	救出第一名人质/N0_SEW_FirstHostageRescue	GCPD警官	You got it?	弄好了吗？
+N0_SEW_FirstHostageAfter_OFFOL_010	救出第一名人质/N0_SEW_FirstHostageAfter	警官	Thanks, Batman.	谢了，蝙蝠侠。
+N0_SEW_FirstHostageAfter_OFFOL_020	救出第一名人质/N0_SEW_FirstHostageAfter	警官	The Rats took two other guys further down.	老鼠把另外两个人带到更深处去了。
+N0_SEW_FirstHostageAfter_OFFOL_030	救出第一名人质/N0_SEW_FirstHostageAfter	警官	They're good officers.	他们都是好警察。
+N0_SEW_FirstHostageAfter_BATMN_040	救出第一名人质/N0_SEW_FirstHostageAfter	蝙蝠侠	What are their names?	他们叫什么名字？
+N0_SEW_FirstHostageAfter_OFFOL_050	救出第一名人质/N0_SEW_FirstHostageAfter	警官	Pettit and Marks.	佩蒂特和马克斯。
+N0_SEW_FirstHostageAfter_OFFOL_060	救出第一名人质/N0_SEW_FirstHostageAfter	警官	Can't miss 'em.	你一眼就能认出他们。
+N0_SEW_FirstHostageAfter_OFFOL_070	救出第一名人质/N0_SEW_FirstHostageAfter	警官	Pettit has enough attitude for all the Rats combined.	佩蒂特那脾气，比所有老鼠加起来还大。
+N0_SEW_FirstHostageAfter_BATMN_080	救出第一名人质/N0_SEW_FirstHostageAfter	蝙蝠侠	I'll find them.	我会找到他们。
+N0_SEW_FirstHostageAfter_OFFOL_090	救出第一名人质/N0_SEW_FirstHostageAfter	警官	Thanks.	谢谢你。
+N0_SEW_FirstHostageAfterIdle1_OFFOL_010	救出第一名人质/N0_SEW_FirstHostageAfterIdle1	警官	I'll take care of these guys.	这些家伙交给我。
+N0_SEW_FirstHostageAfterIdle1_OFFOL_020	救出第一名人质/N0_SEW_FirstHostageAfterIdle1	警官	You go find the rest.	你去找其他人。
+N0_SEW_FirstHostageAfterIdle2_OFFOL_010	救出第一名人质/N0_SEW_FirstHostageAfterIdle2	警官	Thank you, Batman.	谢谢你，蝙蝠侠。
+N0_SEW_FirstHostageAfterIdle2_OFFOL_020	救出第一名人质/N0_SEW_FirstHostageAfterIdle2	警官	You really saved our asses.	你真是救了我们的命。
+N0_SEW_FirstHostageLeaving_OFFOL_010	救出第一名人质/N0_SEW_FirstHostageLeaving	警官	Catch your breath.	先喘口气。
+N0_SEW_FirstHostageLeaving_OFFOL_020	救出第一名人质/N0_SEW_FirstHostageLeaving	警官	Then grab the Rats' equipment and head back to the boat.	然后拿上老鼠们的装备，回船上去。
+N0_SEW_FirstHostage_Nudge_BATMN_010	救出第一名人质/N0_SEW_FirstHostage_Nudge	蝙蝠侠	I should free the hostages first.	我应该先解救人质。
+N0_SEW_FirstHostage_Nudge_BATMN_020	救出第一名人质/N0_SEW_FirstHostage_Nudge	蝙蝠侠	The officers are dead if the Rats wake up. I'll free them before I leave.	要是老鼠醒来，那些警察就没命了。离开前我得先救他们。
+N0_SEW_FinalHostageGun_SHFTY_030	最后一名人质/N0_SEW_FinalHostageGun	阿尔瓦罗	Easy there. You don't gotta do this.	别冲动。你没必要这么做。
+N0_SEW_FinalHostageGun_OFPET_050	最后一名人质/N0_SEW_FinalHostageGun	佩蒂特警官	Like you didn’t have to kill Marks!	你们也没必要杀马克斯！
+N0_SEW_FinalHostageGun_SHFTY_060	最后一名人质/N0_SEW_FinalHostageGun	阿尔瓦罗	That wasn't me!	那不是我干的！
+N0_SEW_FinalHostageGun_OFPET_070	最后一名人质/N0_SEW_FinalHostageGun	佩蒂特警官	Who ordered you to do it?	是谁命令你干的？
+N0_SEW_FinalHostageGun_OFPET_080	最后一名人质/N0_SEW_FinalHostageGun	佩蒂特警官	Orders from your king?	你们那个王的命令？
+N0_SEW_FinalHostageGun_SHFTY_090	最后一名人质/N0_SEW_FinalHostageGun	阿尔瓦罗	I told you. That wasn’t me, man!	我告诉过你了。不是我干的，哥们！
+N0_SEW_FinalHostageGun_OFPET_100	最后一名人质/N0_SEW_FinalHostageGun	佩蒂特警官	You or another Rat.	是你，还是别的老鼠。
+N0_SEW_FinalHostageGun_OFPET_110	最后一名人质/N0_SEW_FinalHostageGun	佩蒂特警官	What’s the difference?!	有什么区别？！
+N0_SEW_FinalHostageGun_SHFTY_120	最后一名人质/N0_SEW_FinalHostageGun	阿尔瓦罗	Hey, hey. You’re a cop!	嘿，嘿。你可是警察！
+N0_SEW_FinalHostageGun_SHFTY_130	最后一名人质/N0_SEW_FinalHostageGun	阿尔瓦罗	You shoot me, that’s murder!	你开枪打我，那就是谋杀！
+N0_SEW_FinalHostageGun_OFPET_140	最后一名人质/N0_SEW_FinalHostageGun	佩蒂特警官	What are you guys planning?	你们在策划什么？
+N0_SEW_FinalHostageGun_OFPET_150	最后一名人质/N0_SEW_FinalHostageGun	佩蒂特警官	"What’s this...""Day of Wrath?"""	这个……“愤怒之日”是什么？
+N0_SEW_FinalHostageGun_SHFTY_160	最后一名人质/N0_SEW_FinalHostageGun	阿尔瓦罗	We just want what’s ours.	我们只要我们应得的。
+N0_SEW_FinalHostageGun_OFPET_170	最后一名人质/N0_SEW_FinalHostageGun	佩蒂特警官	I'll give you what's yours, you sick bastard!	我这就给你应得的，你这变态混蛋！
+N0_SEW_FinalHostageGun_OFPET_180	最后一名人质/N0_SEW_FinalHostageGun	佩蒂特警官	Right between the eyes!	就打你眉心！
+N0_SEW_FinalHostageGun_SHFTY_190	最后一名人质/N0_SEW_FinalHostageGun	阿尔瓦罗	You’re the sick one!	变态的是你们！
+N0_SEW_FinalHostageGun_SHFTY_200	最后一名人质/N0_SEW_FinalHostageGun	阿尔瓦罗	With your courts and your jails...	你们的法庭，你们的监狱……
+N0_SEW_FinalHostageGun_SHFTY_210	最后一名人质/N0_SEW_FinalHostageGun	阿尔瓦罗	And your boots on our necks!	还有你们踩在我们脖子上的靴子！
+N0_SEW_FinalHostageGun_SHFTY_220	最后一名人质/N0_SEW_FinalHostageGun	阿尔瓦罗	You...you try to put us away...	你们……你们想把我们都关起来……
+N0_SEW_FinalHostageGun_SHFTY_230	最后一名人质/N0_SEW_FinalHostageGun	阿尔瓦罗	But there's too many of us!	可我们的人太多了！
+N0_SEW_FinalHostageGun_SHFTY_240	最后一名人质/N0_SEW_FinalHostageGun	阿尔瓦罗	Your time's almost over, you pig!	你们的日子快到头了，你这头猪！
+N0_SEW_FinalHostageGun_OFPET_250	最后一名人质/N0_SEW_FinalHostageGun	佩蒂特警官	Enough!	够了！
+N0_SEW_FinalHostageBatman_SHFTY_050	最后一名人质/N0_SEW_FinalHostageBatman	阿尔瓦罗	Thanks...	谢了……
+N0_SEW_FinalHostageBatman_SHFTY_060	最后一名人质/N0_SEW_FinalHostageBatman	阿尔瓦罗	But you’re still going down, freak!	可你还是得完蛋，怪胎！
+N0_SEW_FinalHostage_LongFight_SHFTY_010	最后一名人质/N0_SEW_FinalHostage_LongFight	阿尔瓦罗	Join the right side a' history, Bat!	站到历史正确的一边来，蝙蝠！
+N0_SEW_FinalHostage_LongFight_BATMN_020	最后一名人质/N0_SEW_FinalHostage_LongFight	蝙蝠侠	You're a criminal.	你是个罪犯。
+N0_SEW_FinalHostage_StayDown_BATMN_010	最后一名人质/N0_SEW_FinalHostage_StayDown	蝙蝠侠	Stay down.	别起来。
+N0_SEW_FinalHostage_Radio_DISPA_010	最后一名人质/N0_SEW_FinalHostage_Radio	调度中心	Didn't get your last message. Please respond.	没收到你的上一条消息。请回话。
+N0_SEW_FinalHostage_Radio_GCPD1_020	最后一名人质/N0_SEW_FinalHostage_Radio	GCPD警官	Whoever's hearin' this, they're everywhere.	不管谁在听，他们到处都是。
+N0_SEW_FinalHostage_Radio_GCPD1_030	最后一名人质/N0_SEW_FinalHostage_Radio	GCPD警官	They trashed the Bowery. Still looting. Streets are lost, pulling out.	他们砸了包厘街。还在抢。街道已经失守，我们撤退。
+N0_SEW_FinalHostage_ExplosionEcho_GCPD1_010	最后一名人质/N0_SEW_FinalHostage_ExplosionEcho	GCPD警官	Cruiser's toast, leaving on foot.	警车毁了，我们步行撤离。
+N0_SEW_FinalHostage_ExplosionEcho_DISPA_012	最后一名人质/N0_SEW_FinalHostage_ExplosionEcho	调度中心	Unit 54. Where are you?	54号单位。你们在哪？
+N0_SEW_FinalHostage_ExplosionEcho_DISPA_013	最后一名人质/N0_SEW_FinalHostage_ExplosionEcho	调度中心	Report of train hijacking. Suspect armed. Weapon is bow n' arrow.	有人报告列车遭劫。嫌犯持有武器。武器是弓箭。
+N0_SEW_FinalHostage_ExplosionEcho_BATMN_015	最后一名人质/N0_SEW_FinalHostage_ExplosionEcho	蝙蝠侠	One officer's down, another stunned.	一名警员牺牲，另一名惊魂未定。
+N0_SEW_FinalHostage_ExplosionEcho_BATMN_020	最后一名人质/N0_SEW_FinalHostage_ExplosionEcho	蝙蝠侠	I have to get to the Bowery. Now.	我必须赶去包厘街。马上。
+N0_SEW_FinalHostage_ExplosionEcho_ALFRD_030	最后一名人质/N0_SEW_FinalHostage_ExplosionEcho	阿尔弗雷德	These plans for the Old Gotham Sewers show a path that leads... Well, it doesn't say.	老哥谭下水道的图纸显示，有条路通往……嗯，上面没写。
+N0_SEW_FinalHostage_ExplosionEcho_ALFRD_040	最后一名人质/N0_SEW_FinalHostage_ExplosionEcho	阿尔弗雷德	But it's up.	不过是往上走的。

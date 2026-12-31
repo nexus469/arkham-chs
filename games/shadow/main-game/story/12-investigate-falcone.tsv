@@ -1,0 +1,363 @@
+id	scene	speaker	en	zh
+D1_GEN_WakeUp_MATCH_010	醒来，公共休息室/D1_GEN_WakeUp	马龙	All right. Gather intel, find the Rats, and see what they know about the Rat King.	好了。收集情报，找到老鼠，看看他们知道鼠王的什么事。
+D1_GEN_WakeUp_MATCH_020	醒来，公共休息室/D1_GEN_WakeUp	马龙	All right. Gather intel, find out about this Rat King.	好了。收集情报，查清这个鼠王。
+D1_GEN_WakeUp_MATCH_030	醒来，公共休息室/D1_GEN_WakeUp	马龙	I hear Falcone's built a little empire for himself in Blackgate. I'll start with him.	我听说法尔科内在黑门监狱给自己建了个小帝国。我就从他开始。
+D1_GEN_WakeUp_OpenDoors_BOLES_010	醒来，公共休息室/D1_GEN_WakeUp_OpenDoors	弗兰克·波尔斯	Open all cell doors on block B!	打开B区所有牢门！
+D1_GEN_CommonRoomTVD1_VICKI_010	醒来，公共休息室/D1_GEN_CommonRoomTVD1	维琪·维尔	Hello, I’m Vicki Vale. Multiple Gotham streets remain closed at this hour as the cleanup from the July 4th riots continues.	大家好，我是维琪·维尔。七月四日暴乱的清理工作仍在继续，此刻哥谭多条街道依然封闭。
+D1_GEN_CommonRoomTVD1_VICKI_020	醒来，公共休息室/D1_GEN_CommonRoomTVD1	维琪·维尔	No one who was there will ever forget how a celebration of our nation’s independence turned into a night of horror when the Rat Cult overran our fair city, burning and looting at will.	当时在场的人永远不会忘记，一场庆祝我们国家独立的活动，如何变成了恐怖之夜，老鼠教团席卷我们美丽的城市，肆意焚烧抢掠。
+D1_GEN_CommonRoomTVD1_VICKI_030	醒来，公共休息室/D1_GEN_CommonRoomTVD1	维琪·维尔	Earlier I asked Commissioner Gordon what the shell-shocked citizens of Gotham can expect tonight.	早些时候，我问了戈登局长，饱受惊吓的哥谭市民今晚会面对什么情况。
+D1_GEN_CommonRoomTVD1_GORDN_040	醒来，公共休息室/D1_GEN_CommonRoomTVD1	詹姆斯·戈登	The Gotham City Police Department is in full control. Everyone should feel completely safe, day or night.	哥谭市警察局已经完全控制局势。不论白天黑夜，所有人都应该感到绝对安全。
+D1_GEN_CommonRoomTVD1_VICKI_050	醒来，公共休息室/D1_GEN_CommonRoomTVD1	维琪·维尔	With all due respect, Commissioner, July 4th saw rioting, an attempt on the life of the District Attorney, and Batman himself seemingly involved in the death of a Rat leader.	恕我直言，局长，七月四日发生了暴乱，有人企图谋杀地方检察官，而蝙蝠侠本人似乎也牵涉一名老鼠头目的死亡。
+D1_GEN_CommonRoomTVD1_VICKI_060	醒来，公共休息室/D1_GEN_CommonRoomTVD1	维琪·维尔	How can anyone feel safe after that?	经过这些事，谁还能觉得安全？
+D1_GEN_CommonRoomTVD1_GORDN_070	醒来，公共休息室/D1_GEN_CommonRoomTVD1	詹姆斯·戈登	I cannot comment on ongoing investigations—and believe me, all those things are being investigated.	我不能对正在进行的调查发表评论——而且相信我，这些事全都在调查。
+D1_GEN_CommonRoomTVD1_GORDN_080	醒来，公共休息室/D1_GEN_CommonRoomTVD1	詹姆斯·戈登	What I can tell you is that since the riots, the GCPD and District Attorney Dent’s office have been working tirelessly to find and arrest every Rat involved in the events of that night.	我能告诉你的是，暴乱之后，GCPD和丹特检察官的办公室一直在不懈努力，要找到并逮捕每一个参与当晚事件的老鼠。
+D1_GEN_CommonRoomTVD1_GORDN_090	醒来，公共休息室/D1_GEN_CommonRoomTVD1	詹姆斯·戈登	We’ve sent a large number of offenders to Blackgate Prison already, with more being processed as we speak.	我们已经把大批罪犯送进黑门监狱，就在我们说话的时候，还有更多人正在办理收押。
+D1_GEN_CommonRoomTVD1_GORDN_100	醒来，公共休息室/D1_GEN_CommonRoomTVD1	詹姆斯·戈登	The perpetrators are behind bars. Gotham can rest easy.	行凶者已经入狱。哥谭可以安心了。
+D1_GEN_CommonRoomTVD1_VICKI_110	醒来，公共休息室/D1_GEN_CommonRoomTVD1	维琪·维尔	And yet, what we found on the roof of the GCPD building could give anyone nightmares.	然而，我们在GCPD大楼屋顶上发现的东西，足以让任何人做噩梦。
+D1_GEN_CommonRoomTVD1_OFHUT_120	醒来，公共休息室/D1_GEN_CommonRoomTVD1	警官	Rat just climbed up here and torched the Bat Signal.	有只老鼠就这么爬上来，把蝙蝠信号灯给烧了。
+D1_GEN_CommonRoomTVD1_OFHUT_130	醒来，公共休息室/D1_GEN_CommonRoomTVD1	警官	There used to be limits, y’know? But if they’ll do this, where does it stop?	以前做事总有个底线，你知道吧？可他们连这种事都干得出来，到哪才算完？
+D1_GEN_CommonRoomTVD1_VICKI_140	醒来，公共休息室/D1_GEN_CommonRoomTVD1	维琪·维尔	Where indeed. One can only wonder…is nothing safe in Gotham?	到哪才算完呢。人们不禁要问……哥谭还有安全的东西吗？
+D1_GEN_CommonRoomTVD1_VICKI_150	醒来，公共休息室/D1_GEN_CommonRoomTVD1	维琪·维尔	And now, a heartwarming story about a cat rescue in the East End that got an anonymous donation of fifty thousand dollars — cash.	接下来是一则暖心故事，东区一家猫咪救助站收到了一笔五万美元的匿名捐款——是现金。
+D1_GEN_PrisonJusticeV2_Main_TURNR_010	醒来，公共休息室/D1_GEN_PrisonJusticeV2_Main	本·特纳	Vibrating Palm Technique. Master Kirigi, right?	震颤掌。基里吉大师，对吧？
+D1_GEN_PrisonJusticeV2_Main_MATCH_020	醒来，公共休息室/D1_GEN_PrisonJusticeV2_Main	马龙	Kiri-who?	基里什么？
+D1_GEN_PrisonJusticeV2_Main_MATCH_030	醒来，公共休息室/D1_GEN_PrisonJusticeV2_Main	马龙	Jeez, pal, I must have knocked a couple screws loose.	天哪，伙计，我肯定是把你脑子打松了几颗螺丝。
+D1_GEN_PrisonJusticeV2_Main_TURNR_040	醒来，公共休息室/D1_GEN_PrisonJusticeV2_Main	本·特纳	Whatever.	随便你吧。
+D1_GEN_PrisonJusticeV2_Main_TURNR_050	醒来，公共休息室/D1_GEN_PrisonJusticeV2_Main	本·特纳	You can help me.	你可以帮我。
+D1_GEN_PrisonJusticeV2_Main_MATCH_060	醒来，公共休息室/D1_GEN_PrisonJusticeV2_Main	马龙	And why the hell would I do that?	我凭什么要帮你？
+D1_GEN_PrisonJusticeV2_Main_TURNR_070	醒来，公共休息室/D1_GEN_PrisonJusticeV2_Main	本·特纳	Cause at some point, we wanted to save the world from the evil that would destroy it.	因为我们都曾经想过，要把这个世界从毁灭它的邪恶手里救出来。
+D1_GEN_PrisonJusticeV2_Main_MATCH_080	醒来，公共休息室/D1_GEN_PrisonJusticeV2_Main	马龙	Not sure I follow, but I've made enough enemies today.	我不太懂你的意思，不过今天我树的敌已经够多了。
+D1_GEN_PrisonJusticeV2_Main_TURNR_090	醒来，公共休息室/D1_GEN_PrisonJusticeV2_Main	本·特纳	Good.	很好。
+D1_GEN_PrisonJusticeV2_Main_TURNR_100	醒来，公共休息室/D1_GEN_PrisonJusticeV2_Main	本·特纳	When you're ready to talk about our...shared history, let me know.	等你愿意谈谈我们……共同的过去，就告诉我。
+D1_GEN_PrisonJusticeV2_Main_TURNR_110	醒来，公共休息室/D1_GEN_PrisonJusticeV2_Main	本·特纳	In the meantime, I can help you stay alive in here. Come see me if you need any advice.	在那之前，我可以帮你在这里活下去。你需要建议的话就来找我。
+D1_GEN_PrisonJusticeV2_ReturnA_TURNR_010	醒来，公共休息室/D1_GEN_PrisonJusticeV2_ReturnA	本·特纳	I had to test you, Malone. Don't worry, you passed.	我得试试你，马龙。别担心，你通过了。
+D1_GEN_PrisonJusticeV2_ReturnB_TURNR_010	醒来，公共休息室/D1_GEN_PrisonJusticeV2_ReturnB	本·特纳	We'll talk more soon.	我们很快再聊。
+D1_GEN_PrisonJusticeV2_Prox_TURNR_010	醒来，公共休息室/D1_GEN_PrisonJusticeV2_Prox	本·特纳	Come here.	过来。
+D1_GEN_YardAccess_BRNDN_010	布兰登的差事/D1_GEN_YardAccess	霍华德·布兰登	Well? Better get on it.	怎么？还不快去。
+D1_GEN_YardAccess_MATCH_020	布兰登的差事/D1_GEN_YardAccess	马龙	I'm lookin' for Falcone. He out in the Yard?	我在找法尔科内。他在放风场吗？
+D1_GEN_YardAccess_BRNDN_030	布兰登的差事/D1_GEN_YardAccess	霍华德·布兰登	Like I said, Yard's closed. Get outta here.	我说过了，放风场关了。滚开。
+D1_GEN_YardAccess_BRNDN_040	布兰登的差事/D1_GEN_YardAccess	霍华德·布兰登	Get outta here before I change my mind.	趁我还没改主意，赶紧滚。
+D1_GEN_BrandenConvo_Intro_BRNDN_010	布兰登的差事/D1_GEN_BrandenConvo_Intro	霍华德·布兰登	Each new face is uglier'n the last.	新来的一个比一个丑。
+D1_GEN_BrandenConvo_Intro_BRNDN_020	布兰登的差事/D1_GEN_BrandenConvo_Intro	霍华德·布兰登	C'mon. Don't waste my time.	快点。别浪费我的时间。
+D1_GEN_BrandenConvo_Nudge_BRNDN_010	布兰登的差事/D1_GEN_BrandenConvo_Nudge	霍华德·布兰登	You want in, you go through me.	你想进去，就得过我这关。
+D1_GEN_BrandenConvo_Nudge_BRNDN_020	布兰登的差事/D1_GEN_BrandenConvo_Nudge	霍华德·布兰登	Is he stupid? Yard's closed.	他是傻子吗？放风场关了。
+D1_GEN_BrandenConvo_Nudge_BRNDN_030	布兰登的差事/D1_GEN_BrandenConvo_Nudge	霍华德·布兰登	Somebody must've hit him in the head. Over here, idiot!	准是谁打了他的脑袋。这边，白痴！
+D1_GEN_BrandenConvo_Guarding_BRNDN_003	布兰登的差事/D1_GEN_BrandenConvo_Guarding	霍华德·布兰登	Back off, maggot!	退后，蛆虫！
+D1_GEN_BrandenConvo_Guarding_MATCH_005	布兰登的差事/D1_GEN_BrandenConvo_Guarding	马龙	Whoa! Easy, boss.	哇！别激动，头儿。
+D1_GEN_BrandenConvo_Guarding_MATCH_007	布兰登的差事/D1_GEN_BrandenConvo_Guarding	马龙	Just need to get into the Yard.	我只是要去放风场。
+D1_GEN_BrandenConvo_Guarding_BRNDN_010	布兰登的差事/D1_GEN_BrandenConvo_Guarding	霍华德·布兰登	The Yard's closed to you.	放风场不对你开放。
+D1_GEN_BrandenQuest_Start_BRNDN_010	布兰登的差事/D1_GEN_BrandenQuest_Start	霍华德·布兰登	You got a problem?	你有问题？
+D1_GEN_BrandenQuest_ResponseA_MATCH_010	布兰登的差事/D1_GEN_BrandenQuest_ResponseA	马龙	Well, that depends on who you ask.	那得看你问谁了。
+D1_GEN_BrandenQuest_ResponseA_BRNDN_010	布兰登的差事/D1_GEN_BrandenQuest_ResponseA	霍华德·布兰登	I'm asking you, smartass.	我问的就是你，机灵鬼。
+D1_GEN_BrandenQuest_ResponseA_BRNDN_020	布兰登的差事/D1_GEN_BrandenQuest_ResponseA	霍华德·布兰登	And I don't appreciate the lip.	而且我不喜欢别人顶嘴。
+D1_GEN_BrandenQuest_ResponseB_MATCH_010	布兰登的差事/D1_GEN_BrandenQuest_ResponseB	马龙	Other than being stuck in here?	除了被困在这里吗？
+D1_GEN_BrandenQuest_ResponseB_BRNDN_010	布兰登的差事/D1_GEN_BrandenQuest_ResponseB	霍华德·布兰登	You don't step off, you're gonna have one.	你再不走开，就真有问题了。
+D1_GEN_BrandenQuest_ResponseB_MATCH_015	布兰登的差事/D1_GEN_BrandenQuest_ResponseB	马龙	I got no problems, boss.	我没问题，头儿。
+D1_GEN_BrandenQuest_ResponseB_BRNDN_020	布兰登的差事/D1_GEN_BrandenQuest_ResponseB	霍华德·布兰登	You don't step off, you're gonna have one.	你再不走开，就真有问题了。
+D1_GEN_BrandenQuest_Details_MATCH_010	布兰登的差事/D1_GEN_BrandenQuest_Details	马龙	You know, I think we got off on the wrong foot.	你看，我觉得咱们一开始就没处好。
+D1_GEN_BrandenQuest_Details_MATCH_015	布兰登的差事/D1_GEN_BrandenQuest_Details	马龙	Officer... Why is the Yard closed?	警官……放风场为什么关了？
+D1_GEN_BrandenQuest_Details_BRNDN_020	布兰登的差事/D1_GEN_BrandenQuest_Details	霍华德·布兰登	Because I said so.	因为我说了算。
+D1_GEN_BrandenQuest_Details_BRNDN_025	布兰登的差事/D1_GEN_BrandenQuest_Details	霍华德·布兰登	You wanna work out? Go make someone your punching bag.	你想锻炼？去找个人当你的沙袋吧。
+D1_GEN_BrandenQuest_Details_MATCH_030	布兰登的差事/D1_GEN_BrandenQuest_Details	马龙	Maybe there's something I could do so you might, ah...	也许我能做点什么，让你，呃……
+D1_GEN_BrandenQuest_Details_MATCH_035	布兰登的差事/D1_GEN_BrandenQuest_Details	马龙	See it in your heart to let me through?	你就不能发发善心，放我过去？
+D1_GEN_BrandenQuest_Details_BRNDN_040	布兰登的差事/D1_GEN_BrandenQuest_Details	霍华德·布兰登	The penalty for bribing a public officer is a week in Solitary.	贿赂公职人员，要关一个星期禁闭。
+D1_GEN_BrandenQuest_Details_BRNDN_050	布兰登的差事/D1_GEN_BrandenQuest_Details	霍华德·布兰登	So you're lucky I'm a private contractor.	算你走运，我是私营承包商。
+D1_GEN_BrandenQuest_Details_BRNDN_060	布兰登的差事/D1_GEN_BrandenQuest_Details	霍华德·布兰登	TYGER conducts surprise contraband inspections.	TYGER会突击检查违禁品。
+D1_GEN_BrandenQuest_Details_BRNDN_065	布兰登的差事/D1_GEN_BrandenQuest_Details	霍华德·布兰登	My quota's a little short lately.	最近我的指标差了一点。
+D1_GEN_BrandenQuest_Details_BRNDN_070	布兰登的差事/D1_GEN_BrandenQuest_Details	霍华德·布兰登	You bring me something illegal, then maybe...	你给我弄点违禁的东西来，那也许……
+D1_GEN_BrandenQuest_Details_BRNDN_075	布兰登的差事/D1_GEN_BrandenQuest_Details	霍华德·布兰登	...maybe I let you into the Yard.	……也许我就放你进放风场。
+D1_GEN_BrandenQuest_Details_MATCH_080	布兰登的差事/D1_GEN_BrandenQuest_Details	马龙	Contraband...	违禁品……
+D1_GEN_BrandenQuest_Details_MATCH_085	布兰登的差事/D1_GEN_BrandenQuest_Details	马龙	How do I know you're not just gonna plant it in my cell?	我怎么知道你不会转头就塞进我的牢房栽赃？
+D1_GEN_BrandenQuest_Details_BRNDN_090	布兰登的差事/D1_GEN_BrandenQuest_Details	霍华德·布兰登	Guess you don't.	你确实不知道。
+D1_GEN_BrandenQuest_Details_BRNDN_100	布兰登的差事/D1_GEN_BrandenQuest_Details	霍华德·布兰登	Welcome to Blackgate.	欢迎来到黑门监狱。
+D1_GEN_BrandenQuest_Details_BRNDN_110	布兰登的差事/D1_GEN_BrandenQuest_Details	霍华德·布兰登	Come back when you found something.	你找到东西再回来。
+D1_GEN_AnnouncmentPA_Contraband_ROBIN_010	布兰登的差事/D1_GEN_AnnouncmentPA_Contraband	狱警罗宾斯	Attention TYGER, send a contraband inspection team to Joe at the Commissary. Contraband inspection to the Commissary.	TYGER请注意，派一支违禁品检查小组去小卖部找乔。小卖部，检查违禁品。
+D1_GEN_Showers_MATCH_010	布兰登的差事/D1_GEN_Showers	马龙	I need to find a weapon, somehow.	我得想办法找件武器。
+D1_GEN_Showers_MATCH_020	布兰登的差事/D1_GEN_Showers	马龙	That guy said something about contraband in the Commissary. I should look there.	那家伙说小卖部有违禁品什么的。我该去那找找。
+D1_GEN_ShowerVignette_NOVIC_035	布兰登的差事/D1_GEN_ShowerVignette	狱警诺维克	Third violation.	第三次违规了。
+D1_GEN_ShowerVignette_BAZZZ_065	布兰登的差事/D1_GEN_ShowerVignette	巴辛斯基	He's the one tradin’ contraband!	交易违禁品的是他！
+D1_GEN_ShowerVignette_Linger_DOMIN_010	布兰登的差事/D1_GEN_ShowerVignette_Linger	狱警多米尼克	Get outta here!	滚出去！
+D1_GEN_ShowerVignette_InteruptA_DOMIN_010	布兰登的差事/D1_GEN_ShowerVignette_InteruptA	狱警多米尼克	Moron.	白痴。
+D1_GEN_ShowerVignette_InteruptA_DOMIN_030	布兰登的差事/D1_GEN_ShowerVignette_InteruptA	狱警多米尼克	More where that came from.	还有的是。
+D1_GEN_ShowerVignette_InteruptB_DOMIN_020	布兰登的差事/D1_GEN_ShowerVignette_InteruptB	狱警多米尼克	I can do this all day.	我能这么打上一整天。
+D1_GEN_ContrabandWait_BRNDN_010	布兰登的差事/D1_GEN_ContrabandWait	霍华德·布兰登	Still no contraband? Don't bother me again unless you got what I want.	还是没有违禁品？你没弄到我要的东西，就别再来烦我。
+D1_GEN_ContrabandWait_NudgeA_BRNDN_010	布兰登的差事/D1_GEN_ContrabandWait_NudgeA	霍华德·布兰登	No entry without playin' ball, Malone.	不合作就别想进去，马龙。
+D1_GEN_ContrabandWait_NudgeA_BRNDN_020	布兰登的差事/D1_GEN_ContrabandWait_NudgeA	霍华德·布兰登	Guy's as dumb as he is ugly.	这家伙又丑又蠢。
+D1_GEN_ContrabandWait_NudgeB_MATCH_010	布兰登的差事/D1_GEN_ContrabandWait_NudgeB	马龙	Branden ain't gonna budge. I better get him what he wants.	布兰登不会松口的。我最好还是把他要的东西弄来。
+D1_GEN_ContrabandWait_NudgeC_MATCH_010	布兰登的差事/D1_GEN_ContrabandWait_NudgeC	马龙	I gotta find Falcone. Word is he's in the Yard.	我得找到法尔科内。听说他在放风场。
+D1_GEN_ContrabandAcquired_EavesdropA_SIJHN_010	布兰登的差事/D1_GEN_ContrabandAcquired_EavesdropA	狱警西	Bolton's brutal.	博尔顿真狠。
+D1_GEN_ContrabandAcquired_EavesdropA_DEAMR_020	布兰登的差事/D1_GEN_ContrabandAcquired_EavesdropA	狱警迪默	That just means we get to be also.	那就说明咱们也可以狠。
+D1_GEN_ContrabandAcquired_EavesdropB_SIJHN_010	布兰登的差事/D1_GEN_ContrabandAcquired_EavesdropB	狱警西	I hate every one of 'em in here.	这里的每一个囚犯我都讨厌。
+D1_GEN_ContrabandAcquired_EavesdropB_DEAMR_020	布兰登的差事/D1_GEN_ContrabandAcquired_EavesdropB	狱警迪默	They hate us too.	他们也讨厌咱们。
+D1_GEN_ContrabandAcquired_EavesdropB_SIJHN_030	布兰登的差事/D1_GEN_ContrabandAcquired_EavesdropB	狱警西	Good thing we got the stun batons then.	还好咱们有电击棒。
+D1_GEN_BrandenQuest_EmptyHanded_BRNDN_010	布兰登的差事/D1_GEN_BrandenQuest_EmptyHanded	霍华德·布兰登	You got what I asked for?	我要的东西你带来了吗？
+D1_GEN_BrandenQuest_EmptyHanded_BRNDN_020	布兰登的差事/D1_GEN_BrandenQuest_EmptyHanded	霍华德·布兰登	No?	没有？
+D1_GEN_BrandenQuest_EmptyHanded_BRNDN_025	布兰登的差事/D1_GEN_BrandenQuest_EmptyHanded	霍华德·布兰登	Then buzz off, dummy.	那就滚，蠢货。
+D1_GEN_BrandenQuest_EmptyHanded_BRNDN_030	布兰登的差事/D1_GEN_BrandenQuest_EmptyHanded	霍华德·布兰登	Bring me something...	给我带点东西来……
+D1_GEN_BrandenQuest_EmptyHanded_BRNDN_040	布兰登的差事/D1_GEN_BrandenQuest_EmptyHanded	霍华德·布兰登	...or don't come back.	……不然就别回来。
+D1_GEN_BrandenQuest_Complete_BRNDN_005	布兰登的差事/D1_GEN_BrandenQuest_Complete	霍华德·布兰登	Got what I need?	我要的东西弄到了？
+D1_GEN_BrandenQuest_Complete_MATCH_010	布兰登的差事/D1_GEN_BrandenQuest_Complete	马龙	Yeah, boss.	弄到了，头儿。
+D1_GEN_BrandenQuest_Complete_MATCH_015	布兰登的差事/D1_GEN_BrandenQuest_Complete	马龙	I think one of the other inmates dropped this.	我看这是别的囚犯掉的。
+D1_GEN_BrandenQuest_Complete_BRNDN_020	布兰登的差事/D1_GEN_BrandenQuest_Complete	霍华德·布兰登	Put it in the drawer.	放进抽屉里。
+D1_GEN_BrandenQuest_Complete_BRNDN_030	布兰登的差事/D1_GEN_BrandenQuest_Complete	霍华德·布兰登	Ah, this will do nicely.	啊，这东西正合适。
+D1_GEN_BrandenQuest_Complete_MATCH_040	布兰登的差事/D1_GEN_BrandenQuest_Complete	马龙	So are you going to let me in the Yard now?	那你现在可以放我进放风场了吧？
+D1_GEN_BrandenQuest_Complete_BRNDN_050	布兰登的差事/D1_GEN_BrandenQuest_Complete	霍华德·布兰登	All right.	行吧。
+D1_GEN_BrandenQuest_Complete_BRNDN_060	布兰登的差事/D1_GEN_BrandenQuest_Complete	霍华德·布兰登	But don't do nothing stupid in there...	不过别在里面干蠢事……
+D1_GEN_BrandenQuest_Complete_BRNDN_070	布兰登的差事/D1_GEN_BrandenQuest_Complete	霍华德·布兰登	Like start a fight.	比如跟人打架。
+D1_GEN_BrandenQuest_Complete_MATCH_080	布兰登的差事/D1_GEN_BrandenQuest_Complete	马龙	Oh, I wouldn't dream of it.	哦，我哪敢啊。
+D1_GEN_PostBranden_ShowersCleared_BOLTN_010	布兰登的差事/D1_GEN_PostBranden_ShowersCleared	莱尔·博尔顿	Disciplinary detail, where are you? Check in. And save some for me.	惩戒小队，你们在哪？报告情况。还有，给我留几个。
+D1_GEN_YamashiroIntro_NudgeA_TAKEO_010	会见山城猛夫/D1_GEN_YamashiroIntro_NudgeA	山城猛夫	You look like a man on a mission.	你看起来像是有任务在身。
+D1_GEN_YamashiroIntro_NudgeA_TAKEO_020	会见山城猛夫/D1_GEN_YamashiroIntro_NudgeA	山城猛夫	Hold on to that, whatever it is.	不管那是什么，都抓紧了。
+D1_GEN_YamashiroIntro_NudgeA_TAKEO_030	会见山城猛夫/D1_GEN_YamashiroIntro_NudgeA	山城猛夫	Easy to lose track of what matters in here.	在这里很容易忘掉什么才重要。
+D1_GEN_YamashiroIntro_NudgeB_TAKEO_010	会见山城猛夫/D1_GEN_YamashiroIntro_NudgeB	山城猛夫	Nice tattoo.	纹身不错。
+D1_GEN_YamashiroIntro_NudgeB_TAKEO_010#2	会见山城猛夫/D1_GEN_YamashiroIntro_NudgeB	山城猛夫	The guard said move, so go on.	守卫都叫你走了，那就走吧。
+D1_GEN_YamashiroIntro_NudgeB_TAKEO_020	会见山城猛夫/D1_GEN_YamashiroIntro_NudgeB	山城猛夫	Maybe one day you'll get a beauty like mine.	也许哪天你也能纹个像我这么漂亮的。
+D1_GEN_YamashiroIntro_NudgeB_TAKEO_020#2	会见山城猛夫/D1_GEN_YamashiroIntro_NudgeB	山城猛夫	Small talk ain't worth a night in Solitary.	为了闲聊关一晚禁闭，可不值得。
+D1_GEN_YamashiroIntro_NudgeB_TAKEO_030	会见山城猛夫/D1_GEN_YamashiroIntro_NudgeB	山城猛夫	Let that fire spread.	让那把火烧起来吧。
+D1_GEN_YamashiroIntro_ConversationPart1_TAKEO_030	会见山城猛夫/D1_GEN_YamashiroIntro_ConversationPart1	山城猛夫	Hey. New guy without a Rat mask on him. Got a name?	嘿。没戴老鼠面具的新人。你有名字吗？
+D1_GEN_YamashiroIntro_Option1A_MATCH_010	会见山城猛夫/D1_GEN_YamashiroIntro_Option1A	马龙	Malone.	马龙。
+D1_GEN_YamashiroIntro_Option1A_MATCH_020	会见山城猛夫/D1_GEN_YamashiroIntro_Option1A	马龙	Irving Malone.	欧文·马龙。
+D1_GEN_YamashiroIntro_Option1A_TAKEO_030	会见山城猛夫/D1_GEN_YamashiroIntro_Option1A	山城猛夫	Irving?	欧文？
+D1_GEN_YamashiroIntro_Option1A_TAKEO_040	会见山城猛夫/D1_GEN_YamashiroIntro_Option1A	山城猛夫	"Buddy, you do not look like an ""Irving"" to me."	哥们，我怎么看你都不像个“欧文”。
+D1_GEN_YamashiroIntro_Option1B_MATCH_010	会见山城猛夫/D1_GEN_YamashiroIntro_Option1B	马龙	Who the hell wants to know?	你他妈是谁啊？
+D1_GEN_YamashiroIntro_Option1B_TAKEO_030	会见山城猛夫/D1_GEN_YamashiroIntro_Option1B	山城猛夫	Easy, big fella.	别激动，大块头。
+D1_GEN_YamashiroIntro_Option1B_TAKEO_040	会见山城猛夫/D1_GEN_YamashiroIntro_Option1B	山城猛夫	I'm just trying to be a good neighbor.	我只是想做个好邻居。
+D1_GEN_YamashiroIntro_ConversationPart2_TAKEO_010	会见山城猛夫/D1_GEN_YamashiroIntro_ConversationPart2	山城猛夫	Takeo Yamashiro.	山城猛夫。
+D1_GEN_YamashiroIntro_ConversationPart2_TAKEO_020	会见山城猛夫/D1_GEN_YamashiroIntro_ConversationPart2	山城猛夫	Transferred in from the 'Haven a couple weeks back.	几周前刚从海文转过来的。
+D1_GEN_YamashiroIntro_ConversationPart2_TAKEO_030	会见山城猛夫/D1_GEN_YamashiroIntro_ConversationPart2	山城猛夫	What they get you for?	他们拿什么罪名抓你的？
+D1_GEN_YamashiroIntro_ConversationPart2_MATCH_040	会见山城猛夫/D1_GEN_YamashiroIntro_ConversationPart2	马龙	Arson.	纵火。
+D1_GEN_YamashiroIntro_ConversationPart2_MATCH_050	会见山城猛夫/D1_GEN_YamashiroIntro_ConversationPart2	马龙	Tossed a Molotov on that spotlight the cops use to scare the people into thinking the Batman's gonna get them.	我往警察那盏探照灯上扔了个燃烧瓶，就是他们用来吓唬人，让大家以为蝙蝠侠会来抓他们的那盏。
+D1_GEN_YamashiroIntro_ConversationPart2_TAKEO_060	会见山城猛夫/D1_GEN_YamashiroIntro_ConversationPart2	山城猛夫	Setting fire to the pigsty, huh?	火烧猪圈，是吧？
+D1_GEN_YamashiroIntro_ConversationPart2_TAKEO_070	会见山城猛夫/D1_GEN_YamashiroIntro_ConversationPart2	山城猛夫	All right...	行啊……
+D1_GEN_YamashiroIntro_ConversationPart2_TAKEO_090	会见山城猛夫/D1_GEN_YamashiroIntro_ConversationPart2	山城猛夫	"""Matches."""	“火柴”。
+D1_GEN_YamashiroIntro_ConversationPart2_TAKEO_100	会见山城猛夫/D1_GEN_YamashiroIntro_ConversationPart2	山城猛夫	That ought to score you some points.	这应该能给你加不少分。
+D1_GEN_YamashiroIntro_ConversationPart2_TAKEO_110	会见山城猛夫/D1_GEN_YamashiroIntro_ConversationPart2	山城猛夫	You, uh, running with a crew in here?	你，呃，在这里跟哪个帮派混？
+D1_GEN_YamashiroIntro_Option2A_MATCH_010	会见山城猛夫/D1_GEN_YamashiroIntro_Option2A	马龙	Nah.	没有。
+D1_GEN_YamashiroIntro_Option2A_MATCH_020	会见山城猛夫/D1_GEN_YamashiroIntro_Option2A	马龙	Trying to keep to myself. Just do my time.	我就想一个人待着。安安分分服完我的刑。
+D1_GEN_YamashiroIntro_Option2A_TAKEO_030	会见山城猛夫/D1_GEN_YamashiroIntro_Option2A	山城猛夫	In Blackgate?	在黑门监狱？
+D1_GEN_YamashiroIntro_Option2A_TAKEO_040	会见山城猛夫/D1_GEN_YamashiroIntro_Option2A	山城猛夫	Good luck with that.	那祝你好运。
+D1_GEN_YamashiroIntro_Option2A_TAKEO_050	会见山城猛夫/D1_GEN_YamashiroIntro_Option2A	山城猛夫	If you don't have somebody watching your back, you're gonna find a knife in it before long.	要是没人替你看着背后，用不了多久，你背上就会多把刀子。
+D1_GEN_YamashiroIntro_Option2A_TAKEO_060	会见山城猛夫/D1_GEN_YamashiroIntro_Option2A	山城猛夫	If you want a better chance at surviving your sentence...	你要是想活到刑满……
+D1_GEN_YamashiroIntro_Option2A_TAKEO_070	会见山城猛夫/D1_GEN_YamashiroIntro_Option2A	山城猛夫	I hear Falcone's looking for some muscle.	我听说法尔科内在招打手。
+D1_GEN_YamashiroIntro_Option2B_MATCH_010	会见山城猛夫/D1_GEN_YamashiroIntro_Option2B	马龙	I'm looking to join up with Falcone.	我想去投靠法尔科内。
+D1_GEN_YamashiroIntro_Option2B_TAKEO_020	会见山城猛夫/D1_GEN_YamashiroIntro_Option2B	山城猛夫	The Roman, huh?	罗马人，是吧？
+D1_GEN_YamashiroIntro_Option2B_TAKEO_030	会见山城猛夫/D1_GEN_YamashiroIntro_Option2B	山城猛夫	You don't seem like the type.	你看着不像那种人。
+D1_GEN_YamashiroIntro_Option2B_TAKEO_040	会见山城猛夫/D1_GEN_YamashiroIntro_Option2B	山城猛夫	But I guess he's looking for muscle these days.	不过我猜他最近正缺打手。
+D1_GEN_YamashiroIntro_Option2B_TAKEO_050	会见山城猛夫/D1_GEN_YamashiroIntro_Option2B	山城猛夫	Uh, no offense.	呃，没有冒犯你的意思。
+D1_GEN_YamashiroIntro_ConversationPart3_MATCH_010	会见山城猛夫/D1_GEN_YamashiroIntro_ConversationPart3	马龙	You know where I can find him?	你知道我在哪能找到他吗？
+D1_GEN_YamashiroIntro_ConversationPart3_TAKEO_020	会见山城猛夫/D1_GEN_YamashiroIntro_ConversationPart3	山城猛夫	He, uh, takes a walk through the Yard after breakfast.	他，呃，吃完早饭会在放风场散步。
+D1_GEN_YamashiroIntro_ConversationPart3_TAKEO_030	会见山城猛夫/D1_GEN_YamashiroIntro_ConversationPart3	山城猛夫	Word of warning, though.	不过提醒你一句。
+D1_GEN_YamashiroIntro_ConversationPart3_TAKEO_040	会见山城猛夫/D1_GEN_YamashiroIntro_ConversationPart3	山城猛夫	He likes his privacy.	他喜欢清静。
+D1_GEN_YamashiroIntro_ConversationPart3_TAKEO_050	会见山城猛夫/D1_GEN_YamashiroIntro_ConversationPart3	山城猛夫	And his boys make sure he gets it.	他的手下会保证他清静。
+D1_GEN_YamashiroIntro_ConversationPart3_MITCH_060	会见山城猛夫/D1_GEN_YamashiroIntro_ConversationPart3	狱警米切尔	Keep it moving, Yamashiro.	走你的，山城。
+D1_GEN_YamashiroIntro_ConversationPart3_MITCH_070	会见山城猛夫/D1_GEN_YamashiroIntro_ConversationPart3	狱警米切尔	You wanna make friends? Do it in the Yard.	你想交朋友？去放风场交。
+D1_GEN_YamashiroIntro_ConversationPart3_TAKEO_080	会见山城猛夫/D1_GEN_YamashiroIntro_ConversationPart3	山城猛夫	Catch you later...	回头见……
+D1_GEN_YamashiroIntro_ConversationPart3_TAKEO_090	会见山城猛夫/D1_GEN_YamashiroIntro_ConversationPart3	山城猛夫	"""Matches."""	“火柴”。
+D1_GEN_YamashiroIntro_ConversationPart3_TAKEO_100	会见山城猛夫/D1_GEN_YamashiroIntro_ConversationPart3	山城猛夫	Hit me up if you need any help out there.	你在外面要是需要帮忙，就来找我。
+D1_YRD_AskGuard_JAMES_005	会见山城猛夫/D1_YRD_AskGuard	詹姆斯	Whadda you want?	你想干嘛？
+D1_YRD_AskGuard_MATCH_010	会见山城猛夫/D1_YRD_AskGuard	马龙	I got a question for Falcone.	我有个问题要问法尔科内。
+D1_YRD_AskGuard_JAMES_020	会见山城猛夫/D1_YRD_AskGuard	詹姆斯	Oh good, I got your answer: buzz off.	哦，好啊，你要的答案来了：滚开。
+D1_YRD_AskGuard_Nudge_JAMES_010	会见山城猛夫/D1_YRD_AskGuard_Nudge	詹姆斯	You ain't speakin' to the boss. Step off, or get stepped on.	你别想跟老板说话。走开，不然就踩扁你。
+D1_YRD_YamashiroHelps_TAKEO_030	会见山城猛夫/D1_YRD_YamashiroHelps	山城猛夫	Noticed you dropping eaves on Falcone and Captain Bolton.	我注意到你在偷听法尔科内和博尔顿队长说话。
+D1_YRD_YamashiroHelps_MATCH_035	会见山城猛夫/D1_YRD_YamashiroHelps	马龙	What?	什么？
+D1_YRD_YamashiroHelps_TAKEO_037	会见山城猛夫/D1_YRD_YamashiroHelps	山城猛夫	"""What?"""	“什么？”
+D1_YRD_YamashiroHelps_TAKEO_040	会见山城猛夫/D1_YRD_YamashiroHelps	山城猛夫	If you wanna hear what they're saying...	你要是想听听他们说什么……
+D1_YRD_YamashiroHelps_TAKEO_041	会见山城猛夫/D1_YRD_YamashiroHelps	山城猛夫	I might be able to help you out.	我也许能帮上你的忙。
+D1_YRD_YamashiroHelps_TAKEO_045	会见山城猛夫/D1_YRD_YamashiroHelps	山城猛夫	Round the corner here.	从这边拐过去。
+D1_YRD_YamashiroHelps_TAKEO_050	会见山城猛夫/D1_YRD_YamashiroHelps	山城猛夫	Right through there...	就从那里钻过去……
+D1_YRD_YamashiroHelps_TAKEO_051	会见山城猛夫/D1_YRD_YamashiroHelps	山城猛夫	Matches.	火柴。
+D1_YRD_YamashiroHelps_TAKEO_060	会见山城猛夫/D1_YRD_YamashiroHelps	山城猛夫	You're good.	没人，你去吧。
+D1_YRD_YamashiroIdle_TAKEO_010	会见山城猛夫/D1_YRD_YamashiroIdle	山城猛夫	Go on.	去啊。
+D1_YRD_YamashiroIdle_TAKEO_011	会见山城猛夫/D1_YRD_YamashiroIdle	山城猛夫	They’re not gonna hang out there forever.	他们不会一直待在那的。
+D1_YRD_YamashiroIdle_TAKEO_020	会见山城猛夫/D1_YRD_YamashiroIdle	山城猛夫	Hey, I’m just giving you the 4-1-1.	嘿，我只是给你透个风。
+D1_YRD_YamashiroIdle_TAKEO_021	会见山城猛夫/D1_YRD_YamashiroIdle	山城猛夫	Don’t expect a guided tour.	别指望我当导游。
+D1_YRD_YamashiroIdle_TAKEO_030	会见山城猛夫/D1_YRD_YamashiroIdle	山城猛夫	Yo. You better hurry.	喂。你最好快点。
+D1_YRD_YamashiroIdle_TAKEO_031	会见山城猛夫/D1_YRD_YamashiroIdle	山城猛夫	You never know if a chance like this will come up again.	谁知道还有没有下一次这样的机会。
+D1_YRD_YamashiroIdle_TAKEO_040	会见山城猛夫/D1_YRD_YamashiroIdle	山城猛夫	Dude, you're good.	哥们，没人看见你。
+D1_YRD_YamashiroIdle_TAKEO_041	会见山城猛夫/D1_YRD_YamashiroIdle	山城猛夫	Get in there.	快进去。
+D1_YRD_NakanoFenceSBP_A_TAKEO_010	会见山城猛夫/D1_YRD_NakanoFenceSBP_A	山城猛夫	The coast is clear. Better get going.	没人看着。快走吧。
+D1_YRD_NakanoFenceSBP_B_TAKEO_010	会见山城猛夫/D1_YRD_NakanoFenceSBP_B	山城猛夫	Hey, hurry up or you'll miss Falcone and Bolton.	嘿，快点，不然你就赶不上法尔科内和博尔顿了。
+D1_YRD_StairGuardDialog_PEARS_020	会见山城猛夫/D1_YRD_StairGuardDialog	狱警皮尔逊	Eyes forward, scumbag.	眼睛看前面，人渣。
+D1_YRD_IntuitTrackerNudge_MATCH_010	窃听法尔科内与博尔顿/D1_YRD_IntuitTrackerNudge	马龙	Falcone's here somewhere. I can track him down if I Concentrate.	法尔科内就在这里某个地方。只要我集中精神，就能追踪到他。
+D1_YRD_IntuitTrackerNudge_MATCH_020	窃听法尔科内与博尔顿/D1_YRD_IntuitTrackerNudge	马龙	I should Concentrate to find Falcone.	我该集中精神，找到法尔科内。
+D1_YRD_Eavesdropping1_BOLTN_002	窃听法尔科内与博尔顿/D1_YRD_Eavesdropping1	莱尔·博尔顿	Carmine, Carmine, Carmine...	卡迈恩，卡迈恩，卡迈恩……
+D1_YRD_Eavesdropping1_BOLTN_005	窃听法尔科内与博尔顿/D1_YRD_Eavesdropping1	莱尔·博尔顿	Let's you and I take a walk.	咱们俩去走走。
+D1_YRD_Eavesdropping1_FALCN_007	窃听法尔科内与博尔顿/D1_YRD_Eavesdropping1	卡迈恩·法尔科内	Ugh, walk.	唉，还得走路。
+D1_YRD_Eavesdropping2_BOLTN_010	窃听法尔科内与博尔顿/D1_YRD_Eavesdropping2	莱尔·博尔顿	Too bad, Mr. Falcone.	真遗憾，法尔科内先生。
+D1_YRD_Eavesdropping2_BOLTN_013	窃听法尔科内与博尔顿/D1_YRD_Eavesdropping2	莱尔·博尔顿	Your problems aren't TYGER's priority.	你的问题不是TYGER的首要任务。
+D1_YRD_Eavesdropping2_BOLTN_017	窃听法尔科内与博尔顿/D1_YRD_Eavesdropping2	莱尔·博尔顿	My guys have a prison to run.	我的人还要管理一座监狱。
+D1_YRD_Eavesdropping2_FALCN_020	窃听法尔科内与博尔顿/D1_YRD_Eavesdropping2	卡迈恩·法尔科内	"""Your"" guys? Ha!"	“你的”人？哈！
+D1_YRD_Eavesdropping2_FALCN_022	窃听法尔科内与博尔顿/D1_YRD_Eavesdropping2	卡迈恩·法尔科内	Once upon a time these were my guys.	曾几何时，他们都是我的人。
+D1_YRD_Eavesdropping2_FALCN_025	窃听法尔科内与博尔顿/D1_YRD_Eavesdropping2	卡迈恩·法尔科内	Once upon a time, these tigers were greedy little pigs...	曾几何时，这些老虎不过是一群贪吃的小猪……
+D1_YRD_Eavesdropping2_FALCN_027	窃听法尔科内与博尔顿/D1_YRD_Eavesdropping2	卡迈恩·法尔科内	Eating the scraps I fed them.	吃着我喂给他们的残羹剩饭。
+D1_YRD_Eavesdropping2_FALCN_030	窃听法尔科内与博尔顿/D1_YRD_Eavesdropping2	卡迈恩·法尔科内	Oh, don't look at me like that, Martinez.	哦，别用那种眼神看我，马丁内斯。
+D1_YRD_Eavesdropping2_FALCN_035	窃听法尔科内与博尔顿/D1_YRD_Eavesdropping2	卡迈恩·法尔科内	If you were any more corrupt, you'd still be a cop.	你要是再腐败一点，现在还能当警察呢。
+D1_YRD_Eavesdropping2_BOLTN_040	窃听法尔科内与博尔顿/D1_YRD_Eavesdropping2	莱尔·博尔顿	Carmine!	卡迈恩！
+D1_YRD_Eavesdropping3_FALCN_020	窃听法尔科内与博尔顿/D1_YRD_Eavesdropping3	卡迈恩·法尔科内	I tell ya, Bolton, I'm feeling pretty goddamn disrespected.	我跟你说，博尔顿，我觉得自己他妈的很不受尊重。
+D1_YRD_Eavesdropping3_FALCN_023	窃听法尔科内与博尔顿/D1_YRD_Eavesdropping3	卡迈恩·法尔科内	Six months ago, no one in here had the sand to come at me.	六个月前，这里没人有种找我麻烦。
+D1_YRD_Eavesdropping3_FALCN_025	窃听法尔科内与博尔顿/D1_YRD_Eavesdropping3	卡迈恩·法尔科内	"This morning, one of your guys calls me ""Mr. Falcohn!"""	今天早上，你有个手下管我叫“法尔康先生！”
+D1_YRD_Eavesdropping3_FALCN_030	窃听法尔科内与博尔顿/D1_YRD_Eavesdropping3	卡迈恩·法尔科内	Ingrates can't even get my name right!	这帮忘恩负义的东西，连我的名字都叫不对！
+D1_GUT_Eavesdropping4_FALCN_010	窃听法尔科内与博尔顿/D1_GUT_Eavesdropping4	卡迈恩·法尔科内	My empire ain't what it used to be.	我的帝国不比从前了。
+D1_GUT_Eavesdropping4_FALCN_013	窃听法尔科内与博尔顿/D1_GUT_Eavesdropping4	卡迈恩·法尔科内	I may be prideful, but I ain't stupid.	我也许骄傲，但我不蠢。
+D1_GUT_Eavesdropping4_FALCN_017	窃听法尔科内与博尔顿/D1_GUT_Eavesdropping4	卡迈恩·法尔科内	And neither is this Rat King.	这个鼠王也不蠢。
+D1_GUT_Eavesdropping4_BOLTN_020	窃听法尔科内与博尔顿/D1_GUT_Eavesdropping4	莱尔·博尔顿	You still think it was him?	你还觉得是他干的？
+D1_GUT_Eavesdropping4_FALCN_030	窃听法尔科内与博尔顿/D1_GUT_Eavesdropping4	卡迈恩·法尔科内	Who tried to kill me last week?	上周想杀我的那个？
+D1_GUT_Eavesdropping4_FALCN_032	窃听法尔科内与博尔顿/D1_GUT_Eavesdropping4	卡迈恩·法尔科内	Bet your ass I do.	我敢拿命打赌就是他。
+D1_GUT_Eavesdropping4_FALCN_034	窃听法尔科内与博尔顿/D1_GUT_Eavesdropping4	卡迈恩·法尔科内	You heard his rants...	你听过他那些疯话……
+D1_GUT_Eavesdropping4_FALCN_035	窃听法尔科内与博尔顿/D1_GUT_Eavesdropping4	卡迈恩·法尔科内	And he's coming back to finish the job.	他还会回来把事办完。
+D1_GUT_Eavesdropping4_FALCN_036	窃听法尔科内与博尔顿/D1_GUT_Eavesdropping4	卡迈恩·法尔科内	"""The cops, the courts, the clink!"""	“警察，法庭，大牢！”
+D1_GUT_Eavesdropping4_FALCN_037	窃听法尔科内与博尔顿/D1_GUT_Eavesdropping4	卡迈恩·法尔科内	Tonight!	就在今晚！
+D1_GUT_Eavesdropping4_FALCN_038	窃听法尔科内与博尔顿/D1_GUT_Eavesdropping4	卡迈恩·法尔科内	He can’t take this prison till I’m out of the picture.	只要我还在，他就夺不走这座监狱。
+D1_GUT_Eavesdropping4_BOLTN_040	窃听法尔科内与博尔顿/D1_GUT_Eavesdropping4	莱尔·博尔顿	You seem sure of that.	你好像很肯定。
+D1_GUT_Eavesdropping4_FALCN_050	窃听法尔科内与博尔顿/D1_GUT_Eavesdropping4	卡迈恩·法尔科内	I'm sure that he's running out of time.	我肯定的是，他快没时间了。
+D1_GUT_Eavesdropping4_FALCN_055	窃听法尔科内与博尔顿/D1_GUT_Eavesdropping4	卡迈恩·法尔科内	Less than a week until his Day of Wrath.	离他的愤怒之日，已经不到一周。
+D1_GUT_Eavesdropping4_BOLTN_060	窃听法尔科内与博尔顿/D1_GUT_Eavesdropping4	莱尔·博尔顿	The Rat King is targeting public officials in Gotham...	鼠王的目标是哥谭的公职人员……
+D1_GUT_Eavesdropping4_BOLTN_065	窃听法尔科内与博尔顿/D1_GUT_Eavesdropping4	莱尔·博尔顿	Not washed-up mobsters in Blackgate.	不是黑门监狱里过气的黑帮分子。
+D1_GUT_Eavesdropping4_FALCN_070	窃听法尔科内与博尔顿/D1_GUT_Eavesdropping4	卡迈恩·法尔科内	Hey, he only tried to kill me because he knew he couldn't take me alive!	嘿，他想杀我，只是因为他知道没法活捉我！
+D1_GUT_Eavesdropping4_FALCN_080	窃听法尔科内与博尔顿/D1_GUT_Eavesdropping4	卡迈恩·法尔科内	I saw him...	我看见他了……
+D1_GUT_Eavesdropping4_FALCN_083	窃听法尔科内与博尔顿/D1_GUT_Eavesdropping4	卡迈恩·法尔科内	With my own eyes, Bolton.	我亲眼看见的，博尔顿。
+D1_GUT_Eavesdropping4_FALCN_087	窃听法尔科内与博尔顿/D1_GUT_Eavesdropping4	卡迈恩·法尔科内	I know who the Rat King is.	我知道鼠王是谁。
+D1_GUT_Eavesdropping4_BOLTN_090	窃听法尔科内与博尔顿/D1_GUT_Eavesdropping4	莱尔·博尔顿	Tell me.	告诉我。
+D1_GUT_Eavesdropping4_FALCN_100	窃听法尔科内与博尔顿/D1_GUT_Eavesdropping4	卡迈恩·法尔科内	Lean in.	凑近点。
+D1_GUT_Eavesdropping4_BOLTN_110	窃听法尔科内与博尔顿/D1_GUT_Eavesdropping4	莱尔·博尔顿	Interesting.	有意思。
+D1_GUT_Eavesdropping4_BOLTN_120	窃听法尔科内与博尔顿/D1_GUT_Eavesdropping4	莱尔·博尔顿	What do you want from me?	你想要我做什么？
+D1_GUT_Eavesdropping5_BOLTN_005	窃听法尔科内与博尔顿/D1_GUT_Eavesdropping5	莱尔·博尔顿	Protection?	保护？
+D1_GUT_Eavesdropping5_BOLTN_007	窃听法尔科内与博尔顿/D1_GUT_Eavesdropping5	莱尔·博尔顿	You have that.	你已经有了。
+D1_GUT_Eavesdropping5_BOLTN_010	窃听法尔科内与博尔顿/D1_GUT_Eavesdropping5	莱尔·博尔顿	As you like to point out, half the screws in Blackgate are in your pocket.	你自己最爱说，黑门监狱一半的看守都被你收买了。
+D1_GUT_Eavesdropping5_FALCN_013	窃听法尔科内与博尔顿/D1_GUT_Eavesdropping5	卡迈恩·法尔科内	TYGER can't protect me with stun batons and bad breath.	TYGER光靠电击棒和口臭可保护不了我。
+D1_GUT_Eavesdropping5_FALCN_017	窃听法尔科内与博尔顿/D1_GUT_Eavesdropping5	卡迈恩·法尔科内	I'm asking you to share the big guns.	我要你把重武器也分我用用。
+D1_GUT_Eavesdropping5_FALCN_020	窃听法尔科内与博尔顿/D1_GUT_Eavesdropping5	卡迈恩·法尔科内	Nah, nah, nah.	不不不。
+D1_GUT_Eavesdropping5_BOLTN_030	窃听法尔科内与博尔顿/D1_GUT_Eavesdropping5	莱尔·博尔顿	I don't know what you're talking about.	我不知道你在说什么。
+D1_GUT_Eavesdropping5_FALCN_040	窃听法尔科内与博尔顿/D1_GUT_Eavesdropping5	卡迈恩·法尔科内	Don't play dumb.	别装傻。
+D1_GUT_Eavesdropping5_FALCN_043	窃听法尔科内与博尔顿/D1_GUT_Eavesdropping5	卡迈恩·法尔科内	I own the shipping yards.	货运码头是我的。
+D1_GUT_Eavesdropping5_FALCN_047	窃听法尔科内与博尔顿/D1_GUT_Eavesdropping5	卡迈恩·法尔科内	I see what you're bringing in.	你们运进来什么，我看得一清二楚。
+D1_GUT_Eavesdropping5_FALCN_050	窃听法尔科内与博尔顿/D1_GUT_Eavesdropping5	卡迈恩·法尔科内	Hand grenades.	手榴弹。
+D1_GUT_Eavesdropping5_FALCN_055	窃听法尔科内与博尔顿/D1_GUT_Eavesdropping5	卡迈恩·法尔科内	Anti-aircraft, a freaking Gatling cannon!	防空炮，还有他妈的加特林机炮！
+D1_GUT_Eavesdropping5_BOLTN_060	窃听法尔科内与博尔顿/D1_GUT_Eavesdropping5	莱尔·博尔顿	What about it?	那又怎样？
+D1_GUT_Eavesdropping5_FALCN_070	窃听法尔科内与博尔顿/D1_GUT_Eavesdropping5	卡迈恩·法尔科内	Give me what I need to protect myself.	把我自卫需要的东西给我。
+D1_GUT_Eavesdropping5_BOLTN_080	窃听法尔科内与博尔顿/D1_GUT_Eavesdropping5	莱尔·博尔顿	I'm not arming you or your men.	我不会给你和你的人发武器。
+D1_GUT_Eavesdropping5_FALCN_090	窃听法尔科内与博尔顿/D1_GUT_Eavesdropping5	卡迈恩·法尔科内	We're all on the same team here, Bolton.	咱们都是一伙的，博尔顿。
+D1_GUT_Eavesdropping5_FALCN_100	窃听法尔科内与博尔顿/D1_GUT_Eavesdropping5	卡迈恩·法尔科内	Turn a blind eye tonight.	今晚，睁一只眼闭一只眼就行。
+D1_GUT_Eavesdropping5_YamashiroRats_TAKEO_010	窃听法尔科内与博尔顿/D1_GUT_Eavesdropping5_YamashiroRats	山城猛夫	Hey!	嘿！
+D1_GUT_Eavesdropping5_YamashiroRats_TAKEO_020	窃听法尔科内与博尔顿/D1_GUT_Eavesdropping5_YamashiroRats	山城猛夫	Hey, hey, hey!	嘿，嘿，嘿！
+D1_GUT_Eavesdropping5_YamashiroRats_TAKEO_030	窃听法尔科内与博尔顿/D1_GUT_Eavesdropping5_YamashiroRats	山城猛夫	There's a rat in the wall!	墙里有只老鼠！
+D1_GUT_Eavesdropping5_YamashiroRats_TAKEO_040	窃听法尔科内与博尔顿/D1_GUT_Eavesdropping5_YamashiroRats	山城猛夫	Get him!	抓住他！
+D1_GUT_YamashiroTaunt_TAKEO_010	放风场遇袭/D1_GUT_YamashiroTaunt	山城猛夫	This guy ain’t who he says he is!	这家伙的身份是假的！
+D1_GUT_YamashiroTaunt_TAKEO_020	放风场遇袭/D1_GUT_YamashiroTaunt	山城猛夫	He was gonna kill the Roman!	他想杀罗马人！
+D1_GUT_YamashiroTaunt_TAKEO_030	放风场遇袭/D1_GUT_YamashiroTaunt	山城猛夫	The hell were you thinking, Matches?!	你到底在想什么，火柴？！
+D1_GUT_YamashiroTaunt_TAKEO_040	放风场遇袭/D1_GUT_YamashiroTaunt	山城猛夫	Knock this traitor out!	把这个叛徒打晕！
+D1_GUT_YamashiroTaunt_TAKEO_050	放风场遇袭/D1_GUT_YamashiroTaunt	山城猛夫	He’s a Rat if I ever seen one!	他要不是老鼠，谁还是老鼠！
+D1_GUT_DefendYourself_MATCH_010	放风场遇袭/D1_GUT_DefendYourself	马龙	Yamashiro—	山城——
+D1_GUT_DefendYourself_Taunt_TAKEO_010	放风场遇袭/D1_GUT_DefendYourself_Taunt	山城猛夫	"Cool off, ""Matches."""	冷静点，“火柴”。
+D1_GUT_DefendYourself_ToInfirmary_BOLTN_010	放风场遇袭/D1_GUT_DefendYourself_ToInfirmary	莱尔·博尔顿	Infirmary. He's Dr. Thompkins' problem now.	送医务室。他现在归汤普金斯医生管了。
+D1_GUT_BoltonTasesMatches_BOLTN_020	放风场遇袭/D1_GUT_BoltonTasesMatches	莱尔·博尔顿	No abusing prisoners!	不许虐待囚犯！
+D1_GUT_BoltonTasesMatches_BOLTN_030	放风场遇袭/D1_GUT_BoltonTasesMatches	莱尔·博尔顿	That’s my job.	那是我的活。
+D1_GEN_BoltonAnnouncmentPA_InfirmaryBeds_BOLTN_010	放风场遇袭/D1_GEN_BoltonAnnouncmentPA_InfirmaryBeds	莱尔·博尔顿	Infirmary beds go to TYGER first. So if you want medical care...don't fight back.	医务室的床位优先给TYGER。所以，你们想得到治疗……就别还手。
+D1_GEN_BoltonAnnouncmentPA_InfirmaryBeds_BOLTN_020	放风场遇袭/D1_GEN_BoltonAnnouncmentPA_InfirmaryBeds	莱尔·博尔顿	"Anyone who so much as whispers the word ""riot"" will be eating through a straw."	谁要是敢小声提一句“暴动”，以后就只能用吸管吃饭。
+D1_GEN_BoltonAnnouncmentPA_InfirmaryBeds_BOLTN_030	放风场遇袭/D1_GEN_BoltonAnnouncmentPA_InfirmaryBeds	莱尔·博尔顿	If you even think about escaping, we already know.	你们只要动一动越狱的念头，我们就已经知道了。
+D1_GEN_BoltonAnnouncmentPA_InfirmaryBeds_BOLTN_040	放风场遇袭/D1_GEN_BoltonAnnouncmentPA_InfirmaryBeds	莱尔·博尔顿	Anyone attempting to take their own life will be moved to Solitary. You're not getting out of here that easy.	任何企图自杀的人都会被关进禁闭区。你们想这么轻松就离开这里，没门。
+D1_YRD_MaloneBeforeInfirmary_Nudge_MATCH_010	放风场遇袭/D1_YRD_MaloneBeforeInfirmary_Nudge	马龙	Time to find Carmine Falcone.	该去找卡迈恩·法尔科内了。
+D1_YRD_MaloneBeforeInfirmary_Nudge_MATCH_020	放风场遇袭/D1_YRD_MaloneBeforeInfirmary_Nudge	马龙	Falcone's around here somewhere.	法尔科内就在附近。
+D1_YRD_MaloneBeforeInfirmary_Nudge_MATCH_030	放风场遇袭/D1_YRD_MaloneBeforeInfirmary_Nudge	马龙	Gotta talk to Falcone.	得跟法尔科内谈谈。
+D1_YRD_MaloneBeforeInfirmary_TryInfirmaty_MATCH_010	放风场遇袭/D1_YRD_MaloneBeforeInfirmary_TryInfirmaty	马龙	Leslie's busy.	莱丝莉在忙。
+D1_YRD_MaloneBeforeInfirmary_TryInfirmaty_MATCH_020	放风场遇袭/D1_YRD_MaloneBeforeInfirmary_TryInfirmaty	马龙	Other people need Leslie too.	别人也需要莱丝莉。
+D1_YRD_MaloneBeforeInfirmary_TryInfirmaty_MATCH_030	放风场遇袭/D1_YRD_MaloneBeforeInfirmary_TryInfirmaty	马龙	Shouldn't bother Leslie at work.	莱丝莉在工作，不该打扰她。
+D1_YRD_MaloneBeforeInfirmary_BigNudge_MATCH_010	放风场遇袭/D1_YRD_MaloneBeforeInfirmary_BigNudge	马龙	Sounds like Falcone's doin' good in Blackgate. Maybe too good. He might be a lead, and he's hiring.	听起来法尔科内在黑门混得挺好。也许太好了。他可能是条线索，而且他在招人。
+D1_YRD_MaloneBeforeInfirmary_BigNudge_MATCH_020	放风场遇袭/D1_YRD_MaloneBeforeInfirmary_BigNudge	马龙	Falcone's a good lead. I'll look for him. Get in his good graces.	法尔科内是条好线索。我去找他。讨他的欢心。
+D1_YRD_MaloneBeforeInfirmary_BigNudge_MATCH_030	放风场遇袭/D1_YRD_MaloneBeforeInfirmary_BigNudge	马龙	Falcone's around here somewhere. Could be my lead on the Rat King. Or the Rat King himself.	法尔科内就在附近。可能是我找到鼠王的线索。也可能他自己就是鼠王。
+D1_GEN_InfirmarySceneIntro_HARVY_010	医务室会见莱丝莉/D1_GEN_InfirmarySceneIntro	哈维·丹特	There's a face only a mother could love.	这张脸，也就只有亲妈才爱得起来。
+D1_GEN_InfirmarySceneIntro_HARVY_020	医务室会见莱丝莉/D1_GEN_InfirmarySceneIntro	哈维·丹特	What's this one's story?	这家伙什么情况？
+D1_GEN_InfirmarySceneIntro_LESLI_030	医务室会见莱丝莉/D1_GEN_InfirmarySceneIntro	莱丝莉·汤普金斯	Got into a brawl with some of the other inmates.	跟几个囚犯打了一架。
+D1_GEN_InfirmarySceneIntro_LESLI_040	医务室会见莱丝莉/D1_GEN_InfirmarySceneIntro	莱丝莉·汤普金斯	Until Bolton intervened.	后来博尔顿插手了。
+D1_GEN_InfirmarySceneIntro_HARVY_050	医务室会见莱丝莉/D1_GEN_InfirmarySceneIntro	哈维·丹特	Oof.	嘶。
+D1_GEN_InfirmarySceneIntro_HARVY_060	医务室会见莱丝莉/D1_GEN_InfirmarySceneIntro	哈维·丹特	Well... Live by the sword...	唉……玩火者……
+D1_GEN_InfirmarySceneIntro_LESLI_070	医务室会见莱丝莉/D1_GEN_InfirmarySceneIntro	莱丝莉·汤普金斯	Where's your empathy, Harvey?	你的同理心呢，哈维？
+D1_GEN_InfirmarySceneIntro_HARVY_080	医务室会见莱丝莉/D1_GEN_InfirmarySceneIntro	哈维·丹特	Really?	不是吧？
+D1_GEN_InfirmarySceneIntro_LESLI_110	医务室会见莱丝莉/D1_GEN_InfirmarySceneIntro	莱丝莉·汤普金斯	He's coming to. Let's go.	他快醒了。我们走吧。
+D1_GEN_InfirmarySceneIntro_LESLI_130	医务室会见莱丝莉/D1_GEN_InfirmarySceneIntro	莱丝莉·汤普金斯	I know.	我知道。
+D1_GEN_InfirmarySceneIntro_HARVY_140	医务室会见莱丝莉/D1_GEN_InfirmarySceneIntro	哈维·丹特	And...you sure you're OK?	那……你确定你没事？
+D1_GEN_InfirmarySceneIntro_LESLI_150	医务室会见莱丝莉/D1_GEN_InfirmarySceneIntro	莱丝莉·汤普金斯	I'm good. Are you good?	我很好。你呢？
+D1_GEN_InfirmarySceneIntro_HARVY_160	医务室会见莱丝莉/D1_GEN_InfirmarySceneIntro	哈维·丹特	I'm..I'm OK.	我……我没事。
+D1_GEN_InfirmarySceneIntro_LESLI_170	医务室会见莱丝莉/D1_GEN_InfirmarySceneIntro	莱丝莉·汤普金斯	All right.	那就好。
+D1_GEN_InfirmarySceneIntro_LESLI_180	医务室会见莱丝莉/D1_GEN_InfirmarySceneIntro	莱丝莉·汤普金斯	Remember, Harvey.	记住，哈维。
+D1_GEN_InfirmarySceneIntro_LESLI_190	医务室会见莱丝莉/D1_GEN_InfirmarySceneIntro	莱丝莉·汤普金斯	Don't be angry.	别被怒火左右。
+D1_GEN_InfirmarySceneIntro_HARVY_200	医务室会见莱丝莉/D1_GEN_InfirmarySceneIntro	哈维·丹特	I know.	我知道。
+D1_GEN_InfirmarySceneIntro_LESLI_210	医务室会见莱丝莉/D1_GEN_InfirmarySceneIntro	莱丝莉·汤普金斯	Be good.	守住善良。
+D1_GEN_InfirmarySceneIntro_HARVY_220	医务室会见莱丝莉/D1_GEN_InfirmarySceneIntro	哈维·丹特	Be good...	守住善良……
+D1_GEN_InfirmarySceneConversation_LESLI_020	医务室会见莱丝莉/D1_GEN_InfirmarySceneConversation	莱丝莉·汤普金斯	Mr. Malone.	马龙先生。
+D1_GEN_InfirmarySceneConversation_LESLI_030	医务室会见莱丝莉/D1_GEN_InfirmarySceneConversation	莱丝莉·汤普金斯	Welcome back to the land of the living.	欢迎回到人世。
+D1_GEN_InfirmarySceneConversation_LESLI_040	医务室会见莱丝莉/D1_GEN_InfirmarySceneConversation	莱丝莉·汤普金斯	Let's see what the damage is.	让我看看伤得怎么样。
+D1_GEN_InfirmarySceneConversation_LESLI_050	医务室会见莱丝莉/D1_GEN_InfirmarySceneConversation	莱丝莉·汤普金斯	Bring your X-ray over here.	把你的X光片拿过来。
+D1_GEN_InfirmarySceneConversation_OptionA_MATCH_010	医务室会见莱丝莉/D1_GEN_InfirmarySceneConversation_OptionA	马龙	Harvey stop by often?	哈维常来吗？
+D1_GEN_InfirmarySceneConversation_OptionA_LESLI_020	医务室会见莱丝莉/D1_GEN_InfirmarySceneConversation_OptionA	莱丝莉·汤普金斯	Not as much as I'd like.	没有我希望的那么常来。
+D1_GEN_InfirmarySceneConversation_OptionA_LESLI_030	医务室会见莱丝莉/D1_GEN_InfirmarySceneConversation_OptionA	莱丝莉·汤普金斯	More than you.	比你来得多。
+D1_GEN_InfirmarySceneConversation_OptionA_LESLI_040	医务室会见莱丝莉/D1_GEN_InfirmarySceneConversation_OptionA	莱丝莉·汤普金斯	But I'm happy you're here.	不过你能来，我很高兴。
+D1_GEN_InfirmarySceneConversation_OptionA_LESLI_050	医务室会见莱丝莉/D1_GEN_InfirmarySceneConversation_OptionA	莱丝莉·汤普金斯	Despite the circumstances.	虽然是在这种情况下。
+D1_GEN_InfirmarySceneConversation_OptionA_LESLI_060	医务室会见莱丝莉/D1_GEN_InfirmarySceneConversation_OptionA	莱丝莉·汤普金斯	Your X-ray. On the wall, beside the bed.	你的X光片。在墙上，床旁边。
+D1_GEN_InfirmarySceneConversation_OptionA_LESLI_070	医务室会见莱丝莉/D1_GEN_InfirmarySceneConversation_OptionA	莱丝莉·汤普金斯	Bring it to me?	拿给我好吗？
+D1_GEN_InfirmarySceneConversation_OptionB_MATCH_010	医务室会见莱丝莉/D1_GEN_InfirmarySceneConversation_OptionB	马龙	Harvey's putting his life in danger coming here.	哈维来这里，是在拿他的命冒险。
+D1_GEN_InfirmarySceneConversation_OptionB_MATCH_020	医务室会见莱丝莉/D1_GEN_InfirmarySceneConversation_OptionB	马龙	And yours.	还有你的命。
+D1_GEN_InfirmarySceneConversation_OptionB_LESLI_030	医务室会见莱丝莉/D1_GEN_InfirmarySceneConversation_OptionB	莱丝莉·汤普金斯	Harvey's not a child.	哈维不是孩子了。
+D1_GEN_InfirmarySceneConversation_OptionB_LESLI_040	医务室会见莱丝莉/D1_GEN_InfirmarySceneConversation_OptionB	莱丝莉·汤普金斯	He knows the risks.	他清楚有什么风险。
+D1_GEN_InfirmarySceneConversation_OptionB_LESLI_050	医务室会见莱丝莉/D1_GEN_InfirmarySceneConversation_OptionB	莱丝莉·汤普金斯	Same as all of us.	我们大家都一样。
+D1_GEN_InfirmarySceneConversation_OptionB_LESLI_060	医务室会见莱丝莉/D1_GEN_InfirmarySceneConversation_OptionB	莱丝莉·汤普金斯	Your X-ray. On the wall, beside the bed.	你的X光片。在墙上，床旁边。
+D1_GEN_InfirmarySceneConversation_OptionB_LESLI_070	医务室会见莱丝莉/D1_GEN_InfirmarySceneConversation_OptionB	莱丝莉·汤普金斯	Bring it to me.	拿给我。
+D1_GEN_InfirmarySceneConversationContd_MATCH_010	医务室会见莱丝莉/D1_GEN_InfirmarySceneConversationContd	马龙	I need to get to Falcone.	我得接近法尔科内。
+D1_GEN_InfirmarySceneConversationContd_LESLI_020	医务室会见莱丝莉/D1_GEN_InfirmarySceneConversationContd	莱丝莉·汤普金斯	Why?	为什么？
+D1_GEN_InfirmarySceneConversationContd_LESLI_030	医务室会见莱丝莉/D1_GEN_InfirmarySceneConversationContd	莱丝莉·汤普金斯	So you can beat the truth out of him?	好让你把真相从他嘴里打出来？
+D1_GEN_InfirmarySceneConversationContd_LESLI_040	医务室会见莱丝莉/D1_GEN_InfirmarySceneConversationContd	莱丝莉·汤普金斯	You know, is it justice you're after...	你要的到底是正义……
+D1_GEN_InfirmarySceneConversationContd_LESLI_050	医务室会见莱丝莉/D1_GEN_InfirmarySceneConversationContd	莱丝莉·汤普金斯	Or vengeance?	还是复仇？
+D1_GEN_InfirmarySceneConversationContd_MATCH_060	医务室会见莱丝莉/D1_GEN_InfirmarySceneConversationContd	马龙	Leslie, spare me the sermon. I—	莱丝莉，别给我讲道理了。我——
+D1_GEN_InfirmarySceneConversationContd_LESLI_070	医务室会见莱丝莉/D1_GEN_InfirmarySceneConversationContd	莱丝莉·汤普金斯	Don't use that fake voice with me.	别用那个假嗓子跟我说话。
+D1_GEN_InfirmarySceneConversationContd_MATCH_080	医务室会见莱丝莉/D1_GEN_InfirmarySceneConversationContd	马龙	Falcone knows who the Rat King is—	法尔科内知道鼠王是谁——
+D1_GEN_InfirmarySceneConversationContd_LESLI_090	医务室会见莱丝莉/D1_GEN_InfirmarySceneConversationContd	莱丝莉·汤普金斯	Or that one.	那个嗓子也不行。
+D1_GEN_InfirmarySceneConversationContd_MATCH_100	医务室会见莱丝莉/D1_GEN_InfirmarySceneConversationContd	马龙	*sigh* Fine.	（叹气）好吧。
+D1_GEN_InfirmarySceneConversationContd_MATCH_110	医务室会见莱丝莉/D1_GEN_InfirmarySceneConversationContd	马龙	All right, Leslie.	行了，莱丝莉。
+D1_GEN_InfirmarySceneXRay_LESLI_010	医务室会见莱丝莉/D1_GEN_InfirmarySceneXRay	莱丝莉·汤普金斯	Fractured ribs.	肋骨骨折。
+D1_GEN_InfirmarySceneXRay_LESLI_020	医务室会见莱丝莉/D1_GEN_InfirmarySceneXRay	莱丝莉·汤普金斯	I'll get you something for it.	我给你找点药。
+D1_GEN_InfirmarySceneXRay_LESLI_030	医务室会见莱丝莉/D1_GEN_InfirmarySceneXRay	莱丝莉·汤普金斯	There's medicine in that cabinet there.	药在那边的柜子里。
+D1_GEN_InfirmarySceneXRay_LESLI_040	医务室会见莱丝莉/D1_GEN_InfirmarySceneXRay	莱丝莉·汤普金斯	Bring it to me?	拿给我好吗？
+D1_GEN_InfirmarySceneXRay_LESLI_045	医务室会见莱丝莉/D1_GEN_InfirmarySceneXRay	莱丝莉·汤普金斯	The medicine vial, bring it to me.	那个药瓶，拿给我。
+D1_GEN_InfirmarySceneXRay_LESLI_050	医务室会见莱丝莉/D1_GEN_InfirmarySceneXRay	莱丝莉·汤普金斯	This isn't just morality, Bruce.	这不只是道德问题，布鲁斯。
+D1_GEN_InfirmarySceneXRay_LESLI_060	医务室会见莱丝莉/D1_GEN_InfirmarySceneXRay	莱丝莉·汤普金斯	It's strategy.	也是策略。
+D1_GEN_InfirmarySceneXRay_LESLI_070	医务室会见莱丝莉/D1_GEN_InfirmarySceneXRay	莱丝莉·汤普金斯	Y'know, you're in here because what you were doing out there wasn't working.	你会来这里，就是因为你在外面的那套办法不管用。
+D1_GEN_InfirmarySceneXRay_LESLI_080	医务室会见莱丝莉/D1_GEN_InfirmarySceneXRay	莱丝莉·汤普金斯	I'm proud of you for that.	你能明白这一点，我为你骄傲。
+D1_GEN_InfirmarySceneXRay_LESLI_090	医务室会见莱丝莉/D1_GEN_InfirmarySceneXRay	莱丝莉·汤普金斯	There are walls around people...	人的心里有墙……
+D1_GEN_InfirmarySceneXRay_LESLI_100	医务室会见莱丝莉/D1_GEN_InfirmarySceneXRay	莱丝莉·汤普金斯	You can't just break down with your fists.	不是你用拳头就能打破的。
+D1_GEN_InfirmarySceneXRay_LESLI_110	医务室会见莱丝莉/D1_GEN_InfirmarySceneXRay	莱丝莉·汤普金斯	The Rats would give up their lives before they give up their king.	老鼠们宁可丢掉性命，也不会供出他们的王。
+D1_GEN_InfirmarySceneXRay_MATCH_120	医务室会见莱丝莉/D1_GEN_InfirmarySceneXRay	马龙	Not Falcone.	法尔科内不一样。
+D1_GEN_InfirmarySceneXRay_MATCH_130	医务室会见莱丝莉/D1_GEN_InfirmarySceneXRay	马龙	He'll talk.	他会开口的。
+D1_GEN_InfirmarySceneXRay_MATCH_140	医务室会见莱丝莉/D1_GEN_InfirmarySceneXRay	马龙	I'll do it.	我自己来。
+D1_GEN_InfirmarySceneXRay_LESLI_150	医务室会见莱丝莉/D1_GEN_InfirmarySceneXRay	莱丝莉·汤普金斯	Suit yourself.	随你吧。
+D1_GEN_InfirmarySceneXRay_LESLI_160	医务室会见莱丝莉/D1_GEN_InfirmarySceneXRay	莱丝莉·汤普金斯	Here. You do the honors.	给。你自己动手。
+D1_GEN_InfirmarySceneXRay_MedicineNudge_LESLI_010	医务室会见莱丝莉/D1_GEN_InfirmarySceneXRay_MedicineNudge	莱丝莉·汤普金斯	You're in pain. Take the medicine.	你很疼。把药打了。
+D1_GEN_InfirmarySceneXRay_MedicineNudge_LESLI_020	医务室会见莱丝莉/D1_GEN_InfirmarySceneXRay_MedicineNudge	莱丝莉·汤普金斯	I hate to see you hurting, Bruce. Take the medicine.	我不愿看你受苦，布鲁斯。把药打了。
+D1_GEN_InfirmarySceneOutro_HOBBS_010	医务室会见莱丝莉/D1_GEN_InfirmarySceneOutro	狱警霍布斯	You OK in there, Doc?	你在里面没事吧，医生？
+D1_GEN_InfirmarySceneOutro_LESLI_020	医务室会见莱丝莉/D1_GEN_InfirmarySceneOutro	莱丝莉·汤普金斯	Almost finished, thanks!	快好了，谢谢！
+D1_GEN_InfirmarySceneOutro_LESLI_030	医务室会见莱丝莉/D1_GEN_InfirmarySceneOutro	莱丝莉·汤普金斯	Alfred sent you a care package.	阿尔弗雷德给你寄了个爱心包裹。
+D1_GEN_InfirmarySceneOutro_LESLI_040	医务室会见莱丝莉/D1_GEN_InfirmarySceneOutro	莱丝莉·汤普金斯	It's waiting for you inside your cell.	就在你的牢房里等着你。
+D1_GEN_InfirmarySceneOutro_LESLI_050	医务室会见莱丝莉/D1_GEN_InfirmarySceneOutro	莱丝莉·汤普金斯	Good luck out there, Mr. Malone.	祝你在外面好运，马龙先生。
+D1_GEN_InfirmarySceneOutro_MATCH_060	医务室会见莱丝莉/D1_GEN_InfirmarySceneOutro	马龙	What's that?	那是什么？
+D1_GEN_InfirmarySceneOutro_LESLI_070	医务室会见莱丝莉/D1_GEN_InfirmarySceneOutro	莱丝莉·汤普金斯	A reminder.	一个提醒。
+D1_GEN_MaloneYamashiro_SumUp_MATCH_010	返回牢房/D1_GEN_MaloneYamashiro_SumUp	马龙	Sounds like Falcone's doin' well in Blackgate. Maybe too well. He's a good lead, and he's hiring.	听起来法尔科内在黑门混得不错。也许太不错了。他是条好线索，而且他在招人。
+D1_GEN_MaloneYamashiro_Nudge_MATCH_010	返回牢房/D1_GEN_MaloneYamashiro_Nudge	马龙	Falcone's a strong lead. I'll look for him.	法尔科内是条有力的线索。我去找他。
+D1_GEN_MaloneYamashiro_Nudge_MATCH_020	返回牢房/D1_GEN_MaloneYamashiro_Nudge	马龙	Gotta find Falcone. Batman, Gordon, and Dent put him in here recently. He's around somewhere.	得找到法尔科内。蝙蝠侠，戈登和丹特不久前才把他关进来。他就在附近。
+D1_GEN_MaloneYamashiro_Nudge_MATCH_030	返回牢房/D1_GEN_MaloneYamashiro_Nudge	马龙	Time to find the Rat King. Carmine Falcone's the biggest boss in here. He's my first lead.	该去找鼠王了。卡迈恩·法尔科内是这里最大的老大。他是我的第一条线索。
+D1_GEN_ReturnToCell_PostLeslieShortButtonPressA_LESLI_010	返回牢房/D1_GEN_ReturnToCell_PostLeslieShortButtonPressA	莱丝莉·汤普金斯	Remember, don't be angry, Mr. Malone. Be good.	记住，别被怒火左右，马龙先生。守住善良。
+D1_GEN_ReturnToCell_PostLeslieShortButtonPressB_LESLI_010	返回牢房/D1_GEN_ReturnToCell_PostLeslieShortButtonPressB	莱丝莉·汤普金斯	You should head out. My other patients need me, too.	你该走了。别的病人也需要我。
+D1_GEN_ReturnToCell_MatchesMonologue_MATCH_010	返回牢房/D1_GEN_ReturnToCell_MatchesMonologue	马龙	Falcone knows something about the Rat King, but Matches Malone can't get close to him.	法尔科内知道鼠王的一些事，可“火柴”马龙没法接近他。
+D1_GEN_ReturnToCell_MatchesMonologue_MATCH_020	返回牢房/D1_GEN_ReturnToCell_MatchesMonologue	马龙	Time to see what Alfred left in my cell.	该去看看阿尔弗雷德在我牢房里留了什么。
+N1_ANY_VicSageRadioBroadcast_FrankAndPaul_VSAGE_010	维克·塞奇的电台/N1_ANY_VicSageRadioBroadcast_FrankAndPaul	维克·塞奇	Welcome back. This is Vic Sage, as always challenging you to “Ask the Question.” Frank from the East End, you’re on the air.	欢迎回来。我是维克·塞奇，一如既往地请你“提出疑问”。来自东区的弗兰克，你的电话接进来了。
+N1_ANY_VicSageRadioBroadcast_FrankAndPaul_FRANK_020	维克·塞奇的电台/N1_ANY_VicSageRadioBroadcast_FrankAndPaul	弗兰克	Yeah, Vic, whaddaya make of this Rat King? My wife says he’s a terrorist. My son thinks he’s some kinda folk hero.	哎，维克，你怎么看这个鼠王？我老婆说他是恐怖分子。我儿子觉得他是什么民间英雄。
+N1_ANY_VicSageRadioBroadcast_FrankAndPaul_VSAGE_030	维克·塞奇的电台/N1_ANY_VicSageRadioBroadcast_FrankAndPaul	维克·塞奇	That’s all very convenient, isn’t it? Your wife sounds scared. Scared people buy pepper spray, security cameras...a little something from Jezebel Guns, maybe...	这一切都来得太巧了，不是吗？你妻子听起来很害怕。害怕的人会买防狼喷雾，买监控摄像头……也许还会去耶洗别枪械店买点什么……
+N1_ANY_VicSageRadioBroadcast_FrankAndPaul_VSAGE_040	维克·塞奇的电台/N1_ANY_VicSageRadioBroadcast_FrankAndPaul	维克·塞奇	Good for the economy, right? And your kid? Couple of Rat meetups, a little looting...	对经济有好处，对吧？那你的孩子呢？参加几次老鼠聚会，抢点东西……
+N1_ANY_VicSageRadioBroadcast_FrankAndPaul_VSAGE_050	维克·塞奇的电台/N1_ANY_VicSageRadioBroadcast_FrankAndPaul	维克·塞奇	Pretty soon he’s just another anarchist with a rap sheet. Easy to track, easy to control.	用不了多久，他就只是又一个有案底的无政府主义者。容易追踪，容易控制。
+N1_ANY_VicSageRadioBroadcast_FrankAndPaul_FRANK_060	维克·塞奇的电台/N1_ANY_VicSageRadioBroadcast_FrankAndPaul	弗兰克	You're saying it’s all a set-up?	你是说，这全是个圈套？
+N1_ANY_VicSageRadioBroadcast_FrankAndPaul_VSAGE_070	维克·塞奇的电台/N1_ANY_VicSageRadioBroadcast_FrankAndPaul	维克·塞奇	I’m saying why trust a general who won’t go into battle with his troops? And who benefits? That’s always the question.	我是说，一个不肯和部队一起上战场的将军，凭什么信任他？还有，谁会得利？疑问永远是这个。
+N1_ANY_VicSageRadioBroadcast_FrankAndPaul_FRANK_080	维克·塞奇的电台/N1_ANY_VicSageRadioBroadcast_FrankAndPaul	弗兰克	Oh, here’s the teen wonder himself. Hey Paulie, c’mere. C'mere. Tell the man why you’re so in love with the Rat King.	哦，天才少年本人来了。嘿，保利，过来。过来。跟人家说说，你为什么这么迷鼠王。
+N1_ANY_VicSageRadioBroadcast_FrankAndPaul_VSAGE_090	维克·塞奇的电台/N1_ANY_VicSageRadioBroadcast_FrankAndPaul	维克·塞奇	Vic Sage here, Paul. You’ve never met the Rat King. You don’t know his name. How can you put your trust in someone you know so little about?	我是维克·塞奇，保罗。你从没见过鼠王。你不知道他的名字。你对一个人了解得这么少，怎么能信任他？
+N1_ANY_VicSageRadioBroadcast_FrankAndPaul_PAULY_100	维克·塞奇的电台/N1_ANY_VicSageRadioBroadcast_FrankAndPaul	保罗	As opposed to who? You? Some washed-up reporter who got fired from his last three jobs?	那我该信谁？你吗？一个连丢了三份工作的过气记者？
+N1_ANY_VicSageRadioBroadcast_FrankAndPaul_VSAGE_110	维克·塞奇的电台/N1_ANY_VicSageRadioBroadcast_FrankAndPaul	维克·塞奇	Well, Paul, reporting on the people pulling society’s strings isn’t great for job security. I’m not afraid to ask questions, and follow the answers...wherever they lead.	嗯，保罗，报道那些在幕后操纵社会的人，对保住饭碗确实没好处。我不怕提出疑问，也不怕追寻答案……不管答案通向哪里。
+N1_ANY_VicSageRadioBroadcast_FrankAndPaul_VSAGE_120	维克·塞奇的电台/N1_ANY_VicSageRadioBroadcast_FrankAndPaul	维克·塞奇	My question stands: why put your trust in the Rat King?	我的疑问没变：你为什么要信任鼠王？
+N1_ANY_VicSageRadioBroadcast_FrankAndPaul_PAULY_130	维克·塞奇的电台/N1_ANY_VicSageRadioBroadcast_FrankAndPaul	保罗	Because he’s dead on about the corruption in Gotham! While the politicians are busy runnin’ their mouths, HE rallies the people to rise up!	因为哥谭的腐败，他说得一点没错！政客们忙着耍嘴皮子的时候，“他”在号召人民站起来！
+N1_ANY_VicSageRadioBroadcast_FrankAndPaul_VSAGE_140	维克·塞奇的电台/N1_ANY_VicSageRadioBroadcast_FrankAndPaul	维克·塞奇	And there you have it. You feel voiceless, and think he gives you a voice. You feel powerless, and think he empowers you.	你看，问题就在这。你觉得没人听你说话，就以为他在替你发声。你觉得无能为力，就以为他给了你力量。
+N1_ANY_VicSageRadioBroadcast_FrankAndPaul_VSAGE_150	维克·塞奇的电台/N1_ANY_VicSageRadioBroadcast_FrankAndPaul	维克·塞奇	But you’ll defend him without question. On my show, we don’t do anything without question. Best of luck to you, Paul. You’re gonna need it.	但你会一句疑问都没有，就维护他。在我的节目里，什么事都得先提出疑问。祝你好运，保罗。你用得着的。

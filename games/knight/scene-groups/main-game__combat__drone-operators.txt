@@ -1,0 +1,132 @@
+# 无人机操作员喊话页的排法。民兵是操控无人机坦克的中士；_dual 是跟上司一问一答，_ak 骑士、_ds 丧钟、_serg 中士。步骤名前加 @ 的是对话
+cut drone_
+= 主线坦克战 | 战斗途中操作员与骑士、稻草人的通讯，大致按剧情先后排列；部分仅有代号，次序未必准确。
+== 骑士与稻草人的通讯
+@隧道入口: destroyed_all_tunnel
+@钟楼: status_report_clocktower_*
+@攻入米亚加尼岛: destroyed_all_bridge
+@导弹发射架的控制室: status_report_launcher1_*
+@植物园：首次守卫毒藤女的植物: status_report_botanical_conv_*
+@植物园：后续: status_report_botanical2_*
+@植物园：战后: destroyed_all_botanical
+@集装箱堆场: status_report_yard_outer_* status_report_yard_inner_* destroyed_all_yard_inner
+@圣灵教堂墓园: status_report_graveyard_* destroyed_all_graveyard
+@守卫GCPD: status_report_gcpd_* destroyed_all_gcpd
+地点未注明: status_report_beacon_* status_report_heavy_can_*
+= 对战阿卡姆骑士的云爆坦克 | 须避开坦克正面，击毁其四根冷却管。
+== 骑士与稻草人的争执
+@第一根冷却管: commander_coolant_1_ak_sc
+@第二根冷却管: commander_coolant_2_ak_sc
+@第三根冷却管: commander_coolant_3_ak_sc
+== 骑士对蝙蝠侠
+第一根冷却管: commander_coolant_1_hit commander_coolant_1_chase commander_coolant_1_search
+第二根冷却管: commander_coolant_2_hit commander_coolant_2_chase commander_coolant_2_search
+第三根冷却管: commander_coolant_3_*
+第四根冷却管：发射导弹: commander_coolant_4_*
+发现目标: commander_spotted
+听见异响: commander_heard_sound_ak
+命中蝙蝠车: commander_hit_batmobile_ak
+失去目标: commander_target_lost_ak
+试图入侵其坦克: commander_hack_ak
+使用电磁脉冲: commander_emp_ak
+== 骑士与中士的问答
+@巡逻: commander_patrol_dual_*
+@听见异响: commander_heard_sound_dual_*
+@失去目标: commander_target_lost_investigate_dual_* commander_investigate_failed_dual_*
+@无人机遭入侵: commander_hack_dual_*
+@电磁脉冲: commander_emp_a commander_emp_b
+== 中士
+发现目标: commander_engage_serg
+命中蝙蝠车: commander_hit_batmobile_serg
+失去目标: commander_target_lost_serg
+电磁脉冲: commander_emp_serg
+= 对战丧钟的坦克 | 流程与对战骑士相近，由丧钟指挥。
+== 丧钟对蝙蝠侠
+第一阶段: commander_ds_stage_1_*
+第二阶段: commander_ds_stage_2_*
+第三阶段: commander_ds_stage_3_*
+第四阶段：发射导弹: commander_ds_stage_4_*
+巡逻: commander_ds_patrol
+听见异响: commander_ds_heard_sound
+发现目标: commander_ds_spotted
+命中蝙蝠车: commander_ds_hit_batmobile
+失去目标: commander_ds_target_lost commander_ds_investigate_failed
+试图入侵其坦克: commander_ds_hack
+使用电磁脉冲: commander_ds_emp
+== 丧钟与中士的问答
+@无人机遭入侵: hack_dual_*
+@电磁脉冲: emp_dual_*
+== 中士
+命中蝙蝠车: commander_ds_hit_bat_serg
+失去目标: commander_ds_target_lost_serg commander_ds_inv_failed
+损失一辆眼镜蛇，不派支援: commander_ds_serg_none
+损失一辆眼镜蛇，增派一辆: commander_ds_serg_one
+损失一辆眼镜蛇，增派两辆: commander_ds_serg_two
+= 日常坦克战 | 在城中遭遇无人坦克时的台词。
+== 骑士与中士的问答
+@巡逻: patrol_dual_*
+@听见异响: heard_sound_dual_*
+@未发现目标: investigate_failed_dual_*
+@360度扫描: threesixty_scan_announce_dual_*
+@开战: engage_multi_dual_*
+@失去目标: target_lost_dual_*
+@损失一架: destroyed_dual_*
+@首次遭电磁脉冲命中: emp_first
+@首次遭入侵: hack_first
+@首次同时损失多架: barrage_first
+== 骑士对蝙蝠侠
+巡逻: patrol_ak
+听见异响: heard_sound_ak
+开战: engage_multi_ak engage_single_ak
+失去目标: target_lost_ak
+== 中士
+巡逻: patrol_serg
+听见异响: heard_sound_serg
+未发现目标: investigate_failed_serg
+360度扫描: threesixty_scan_announce_serg
+开战: engage_multi_serg engage_single_serg
+包抄: flank_serg
+命中蝙蝠车: bat_hit_serg
+摧毁蝙蝠车: target_destroyed_serg
+失去目标: target_lost_serg
+== 中士报告损失
+受击但仍可作战: hit_not_dead_serg
+损失一架: destroyed_serg
+同时损失多架: barrage_serg
+遭电磁脉冲命中: emp_serg
+遭入侵: hack_serg
+全部损失: destroyed_all_gen_serg
+== 眼镜蛇坦克
+剩余数量: heavy_countdown
+损失一辆，不派支援: heavy_response_serg_none
+损失一辆，增派一辆: heavy_response_serg_one
+损失一辆，增派两辆: heavy_response_serg_two
+= 位置报告 | 按地点录制的短句，每句独立。
+== 四座桥
+慈悲桥: city_landmarks_bridge_landmark_01_engage_multi city_landmarks_bridge_landmark_01_destroyed
+沉沦桥: city_landmarks_bridge_landmark_02_engage_multi city_landmarks_bridge_landmark_02_destroyed
+忏悔桥: city_landmarks_bridge_landmark_03_engage_multi city_landmarks_bridge_landmark_03_destroyed
+救赎桥: city_landmarks_bridge_landmark_04_engage_multi city_landmarks_bridge_landmark_04_destroyed
+== 布里克岛
+唐人街: city_landmarks_city_x_landmark_01_engage_multi city_landmarks_city_x_landmark_01_destroyed
+坩埚区: city_landmarks_city_x_landmark_02_engage_multi city_landmarks_city_x_landmark_02_destroyed
+制片厂: city_landmarks_city_x_landmark_03_engage_multi city_landmarks_city_x_landmark_03_destroyed
+钟楼: city_landmarks_city_x_landmark_04_engage_multi city_landmarks_city_x_landmark_04_destroyed
+法尔科内货运场: city_landmarks_city_x_landmark_05_engage_multi city_landmarks_city_x_landmark_05_destroyed
+运河: city_landmarks_city_x_landmark_06_engage_multi city_landmarks_city_x_landmark_06_destroyed
+== 米亚加尼岛
+金士顿: city_landmarks_city_y_landmark_01_engage_multi city_landmarks_city_y_landmark_01_destroyed
+布里斯托尔: city_landmarks_city_y_landmark_02_engage_multi city_landmarks_city_y_landmark_02_destroyed
+格兰德大道: city_landmarks_city_y_landmark_03_engage_multi city_landmarks_city_y_landmark_03_destroyed
+平克尼孤儿院: city_landmarks_city_y_landmark_05_engage_multi city_landmarks_city_y_landmark_05_destroyed
+韦恩大厦: city_landmarks_city_y_landmark_06_engage_multi city_landmarks_city_y_landmark_06_destroyed
+拉内拉赫渡轮码头: city_landmarks_city_y_landmark_07_engage_multi city_landmarks_city_y_landmark_07_destroyed
+埃利奥特纪念医院: city_landmarks_city_y_landmark_08_engage_multi city_landmarks_city_y_landmark_08_destroyed
+植物园: city_landmarks_city_y_landmark_09_engage_multi city_landmarks_city_y_landmark_09_destroyed
+== 创始人岛
+赖克高地: city_landmarks_city_z_landmark_01_engage_multi city_landmarks_city_z_landmark_01_destroyed
+德雷舍尔: city_landmarks_city_z_landmark_02_engage_multi city_landmarks_city_z_landmark_02_destroyed
+奥蒂斯堡: city_landmarks_city_z_landmark_03_engage_multi city_landmarks_city_z_landmark_03_destroyed
+亚当斯港: city_landmarks_city_z_landmark_04_engage_multi city_landmarks_city_z_landmark_04_destroyed
+圣灵教堂: city_landmarks_city_z_landmark_05_engage_multi city_landmarks_city_z_landmark_05_destroyed
+韦恩广场: city_landmarks_city_z_landmark_06_engage_multi city_landmarks_city_z_landmark_06_destroyed

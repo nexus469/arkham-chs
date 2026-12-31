@@ -1,0 +1,78 @@
+id	scene	speaker	en	zh
+hobo_conv_01	SIDE_HUSH/hobo_conv	蝙蝠侠	Why did you kill him?	你为什么要杀他？
+hobo_conv_02	SIDE_HUSH/hobo_conv	政治犯2	It wasn't me. I'm not a killer, I'm a plumber for God's sake. You've gotta believe me.	不是我干的。我不是凶手，天哪，我是个水管工。你得相信我啊。
+hobo_conv_03	SIDE_HUSH/hobo_conv	蝙蝠侠	I don't have to believe anything. Tell me what you saw.	我没必要相信什么。跟我说说你看见了什么。
+hobo_conv_04	SIDE_HUSH/hobo_conv	政治犯2	There was this guy. He dropped the body there. He was weird looking, you won't believe me but... well, he looked like Bruce Wayne.	有个人。他把尸体扔在那儿。他样子怪怪的，说了你也不信，不过……唉，他长得像布鲁斯·韦恩。
+hobo_conv_05	SIDE_HUSH/hobo_conv	蝙蝠侠	What?	什么？
+hobo_conv_06	SIDE_HUSH/hobo_conv	政治犯2	I know. Someone must have got to him. He was covered in cuts and bruises but I'm sure it was him. The poor guy must have a target the size of Gotham City painted on him. Looked like he'd been attacked by pretty much everyone in Arkham.	是啊。肯定是有人对他下手了。他浑身是伤，青一块紫一块的，不过我敢说就是他。那可怜的家伙，身上准是画了个哥谭市那么大的靶子。看样子，阿卡姆里差不多人人都打过他。
+VIC1_SCANFACE_01	SIDE_HUSH/VIC1_SCANFACE	蝙蝠侠	"The victim's face has been removed and the head wrapped in bandages. There have been three murders in Gotham over the last month with the same MO. The press have nicknamed the killer the ""Identity Thief."" If he's now in Arkham City, I need to track him down and stop him."	受害者的脸被割掉了，头上缠着绷带。最近一个月，哥谭发生了三起作案手法相同的命案。媒体给凶手起了个外号，叫“身份窃贼”。如果他现在就在阿卡姆之城，我得追踪到他，阻止他。
+VIC1_SCANBLOOD_01	SIDE_HUSH/VIC1_SCANBLOOD	蝙蝠侠	The attack left the victim bleeding profusely. The murderer is likely to have trace elements of the blood on them without realizing.	受害者遭到袭击后大量出血。凶手身上很可能沾有微量血迹，自己却没有察觉。
+VIC1_BOTH_SCANNED_01	SIDE_HUSH/VIC1_BOTH_SCANNED	蝙蝠侠	I'll filter the scanner to track the victim's blood particles. That should lead me to the last person to see the victim alive. Maybe even the killer himself.	我来调整扫描仪，筛出受害者的血液微粒来追踪。这样应该能找到受害者死前最后见过的人。也许就是凶手本人。
+SEE_VIC2_01	SIDE_HUSH/SEE_VIC2	蝙蝠侠	"Looks like another victim of the ""Identity Thief."" I need to scan the area to see if there are any more clues to his identity and whereabouts."	看来又是“身份窃贼”的受害者。我得扫描这片区域，看有没有更多线索，能查出他的身份和下落。
+VIC2_SCANFACE_01	SIDE_HUSH/VIC2_SCANFACE	蝙蝠侠	The M.O. is the same as for the previous victim. First the killer paralyzes the vocal chords and then removes the face before bandaging up the head. It's definitely him and it looks like he's stepping up his attacks. A crime with this level of precision requires weeks of premeditation. These aren't just random attacks.	作案手法跟上一名受害者一样。凶手先麻痹声带，再割下脸，然后把头包扎起来。绝对是他，而且看来他在加快下手。这么精密的犯罪，需要预谋好几个星期。这些不是随机作案。
+VIC2_SCANPRINT_01	SIDE_HUSH/VIC2_SCANPRINT	蝙蝠侠	Oracle, I've reconstructed a clean set of fingerprints, but there's no match to anything in the Gotham criminal databases. I'm uploading the prints to you now. Check these against every record in the country.	神谕，我还原了一组清晰的指纹，但在哥谭的罪犯数据库里找不到匹配。我正把指纹上传给你。跟全国所有的记录比对一下。
+VIC2_BOTH_SCANNED_01	SIDE_HUSH/VIC2_BOTH_SCANNED	神谕	Batman, I've found a match for the print, but there must be a mistake. This can't be correct.	蝙蝠侠，我匹配到指纹了，不过肯定是弄错了。这不可能。
+VIC2_BOTH_SCANNED_02	SIDE_HUSH/VIC2_BOTH_SCANNED	蝙蝠侠	Who do the prints belong to?	指纹是谁的？
+VIC2_BOTH_SCANNED_03	SIDE_HUSH/VIC2_BOTH_SCANNED	神谕	You. These are Bruce Wayne's fingerprints. How is that possible?	是你的。这是布鲁斯·韦恩的指纹。怎么会这样？
+VIC2_BOTH_SCANNED_04	SIDE_HUSH/VIC2_BOTH_SCANNED	蝙蝠侠	I have no idea.	我不知道。
+VIC2_BOTH_SCANNED_POST_01	SIDE_HUSH/VIC2_BOTH_SCANNED_POST	神谕	Bruce, I don't know how to say this, but...	布鲁斯，我不知道该怎么说，可是……
+VIC2_BOTH_SCANNED_POST_02	SIDE_HUSH/VIC2_BOTH_SCANNED_POST	蝙蝠侠	What's wrong, Barbara?	怎么了，芭芭拉？
+VIC2_BOTH_SCANNED_POST_03	SIDE_HUSH/VIC2_BOTH_SCANNED_POST	神谕	I've been thinking about the Identity Theft case. Don't get angry, but how can you actually be sure that it wasn't you who killed those people? I mean, they were your fingerprints at the scene.	我一直在想身份盗窃案。你别生气，可你怎么能确定，杀那些人的不是你？我是说，现场确实是你的指纹。
+VIC2_BOTH_SCANNED_POST_04	SIDE_HUSH/VIC2_BOTH_SCANNED_POST	蝙蝠侠	What did you say?	你说什么？
+VIC2_BOTH_SCANNED_POST_05	SIDE_HUSH/VIC2_BOTH_SCANNED_POST	神谕	Not intentionally, but you're clearly not well. That place is full of maniacs who could take advantage of a situation like that. Think about it, what if Crane got to you again? You know Strange's reputation, maybe he planted the idea back when you met him. I don't like it, but...	不是说你存心的，可你明显状态不好。那地方到处是疯子，都可能趁你这样的时候下手。你想想，万一又是克莱恩对你动了手脚呢？斯特兰奇是什么名声，你也知道，没准你见到他那会儿，他就把念头植进去了。我也不愿意这么想，可是……
+VIC2_BOTH_SCANNED_POST_06	SIDE_HUSH/VIC2_BOTH_SCANNED_POST	蝙蝠侠	It wasn't me. I'm sure it wasn't.	不是我。我确定不是。
+VIC2_BOTH_SCANNED_POST_07	SIDE_HUSH/VIC2_BOTH_SCANNED_POST	神谕	Yeah, of course. I'm sorry. I just, well, you know.	对，当然不是。对不起。我只是，唉，你明白的。
+SEE_VIC3_01	SIDE_HUSH/SEE_VIC3	蝙蝠侠	Another victim. Sooner or later the killer will slip up. Let's hope it's this time.	又一名受害者。凶手早晚会露出马脚。但愿就是这一次。
+VIC3_SCANFACE_01	SIDE_HUSH/VIC3_SCANFACE	蝙蝠侠	As with the others, the victim's face was removed pre-mortem with surgical precision. The care taken suggests the killer is more concerned with the parts he's taking than what he leaves behind.	跟其他几个一样，受害者是在生前被割掉了脸，手法有如外科手术般精准。下手这么仔细，说明凶手更在乎他拿走的部分，而不是留下的部分。
+VIC3_SCANBLEACH_01	SIDE_HUSH/VIC3_SCANBLEACH	蝙蝠侠	Someone has taken a lot of care to cover their tracks. They used bleach to destroy any forensic evidence at the crime scene.	有人费了很大工夫掩盖痕迹。他用漂白剂毁掉了犯罪现场的所有取证线索。
+VIC3_BOTHSCANNED_01	SIDE_HUSH/VIC3_BOTHSCANNED	蝙蝠侠	Sometimes the lack of evidence is all you need. I'll filter for particles of the bleach and see who was so determined to cover their tracks.	有时候，没有证据就是最好的证据。我来筛出漂白剂的微粒，看看是谁这么拼命要掩盖痕迹。
+Hush_SS_01_01	INTERROGATION/Hush_SS_01	蝙蝠侠	You killed that man and dumped his body back there. Why did you take his face?	你杀了那个人，把他的尸体扔在那边。你为什么要割走他的脸？
+Hush_SS_01_02	INTERROGATION/Hush_SS_01	囚犯12	It wasn't me! I just dumped the body. He told me to use bleach to clean it up.	不是我干的！我只是扔了尸体。他叫我用漂白剂清理干净。
+Hush_SS_01_03	INTERROGATION/Hush_SS_01	蝙蝠侠	Who told you?	谁叫你的？
+Hush_SS_01_04	INTERROGATION/Hush_SS_01	囚犯12	Wayne. You know? The rich guy.	韦恩啊。你知道吧？那个有钱人。
+Hush_SS_01_05	INTERROGATION/Hush_SS_01	蝙蝠侠	You're lying to me.	你在骗我。
+Hush_SS_01_06	INTERROGATION/Hush_SS_01	囚犯12	I'm not. There's an alleyway near the courtroom. That's where he is. He's crazy, man, you don't want to go in there.	我没有。法院旁边有条小巷。他就在那儿。他疯了，伙计，你不会想进去的。
+CHURCH_FMdoc_IDLE1_01	SIDE_HUSH/CHURCH_FMdoc_IDLE1	蝙蝠侠	What happened to this prisoner?	这个囚犯怎么了？
+CHURCH_FMdoc_IDLE1_02	SIDE_HUSH/CHURCH_FMdoc_IDLE1	亚当·滨崎	He's not a prisoner, he's a doctor.	他不是囚犯，他是医生。
+CHURCH_FMdoc_IDLE1_03	SIDE_HUSH/CHURCH_FMdoc_IDLE1	蝙蝠侠	Was he attacked?	他遭人袭击了？
+CHURCH_FMdoc_IDLE1_04	SIDE_HUSH/CHURCH_FMdoc_IDLE1	亚当·滨崎	No. It's terrible, really. He transferred here, but I think it was too much for him. We didn't realize he was losing it. He... we should have noticed.	不是。说起来真惨。他是调过来的，可我想他受不了这里。我们没发觉他快崩溃了。他……我们早该注意到的。
+CHURCH_FMdoc_IDLE1_05	SIDE_HUSH/CHURCH_FMdoc_IDLE1	蝙蝠侠	Noticed what?	注意到什么？
+CHURCH_FMdoc_IDLE1_06	SIDE_HUSH/CHURCH_FMdoc_IDLE1	亚当·滨崎	He was stealing supplies... anesthetics mostly. He used them when he... When he cut his own face off. I found him. He was sitting in the corner, laughing. His face was missing. I wrapped him up, sedated him.	他一直在偷医疗用品……主要是麻醉剂。他用在……用在割掉自己脸的时候。是我发现他的。他坐在角落里，一直在笑。他的脸已经没了。我给他包扎好，打了镇静剂。
+CHURCH_FMdoc_IDLE1_07	SIDE_HUSH/CHURCH_FMdoc_IDLE1	亚当·滨崎	Who knows what's in that case he's holding onto. We couldn't pry it loose.	谁知道他抱着的那个箱子里是什么。我们掰都掰不开。
+TapeReveal_01	SIDE_HUSH/TapeReveal	托马斯·埃利奥特	This is the journal of Doctor Thomas Elliot.	这是托马斯·埃利奥特医生的日志。
+TapeReveal_02	SIDE_HUSH/TapeReveal	托马斯·埃利奥特	My work is complete. The pain, though still present, has been worth it. He will suffer for what he did to me. He will suffer the way I have suffered.	我的作品完成了。疼痛虽然还在，但一切都值得。他对我做过那样的事，他会受尽折磨。他会尝到我尝过的苦。
+TapeReveal_03	SIDE_HUSH/TapeReveal	托马斯·埃利奥特	As I look in the mirror, I understand how Leonardo felt when he finished the Mona Lisa, how Michelangelo felt when David was complete. My work has taken too long, but now it's time for my masterpiece to be unveiled. My new face is ready.	看着镜子里的自己，我明白了达·芬奇画完《蒙娜丽莎》时的心情，明白了米开朗琪罗雕完《大卫》时的心情。我的作品花了太长时间，但现在，是时候揭开我的杰作了。我的新面孔已经准备好。
+TapeReveal_TAPE_SIDE_HUSH_FINAL	SIDE_HUSH/TapeReveal	托马斯·埃利奥特	This is the journal of Doctor Thomas Elliot. My work is complete. The pain, though still present, has been worth it. He will suffer for what he did to me. He will suffer the way I have suffered. This is the journal of Doctor Thomas Elliot. My work is complete. The pain, though still present, has been worth it. He will suffer for what he did to me. He will suffer the way I have suffered. As I look in the mirror, I understand how Leonardo felt when he finished the Mona Lisa, how Michelangelo felt when David was complete. My work has taken too long, but now it's time for my masterpiece to be unveiled. My new face is ready.	这是托马斯·埃利奥特医生的日志。我的作品完成了。疼痛虽然还在，但一切都值得。他对我做过那样的事，他会受尽折磨。他会尝到我尝过的苦。这是托马斯·埃利奥特医生的日志。我的作品完成了。疼痛虽然还在，但一切都值得。他对我做过那样的事，他会受尽折磨。他会尝到我尝过的苦。看着镜子里的自己，我明白了达·芬奇画完《蒙娜丽莎》时的心情，明白了米开朗琪罗雕完《大卫》时的心情。我的作品花了太长时间，但现在，是时候揭开我的杰作了。我的新面孔已经准备好。
+Hush_speech_01	SIDE_HUSH/Hush_speech	托马斯·埃利奥特	I couldn't have put it better myself. I take it you're here to stop me?	说得太好了，换我也不过如此。你是来阻止我的吧？
+Hush_speech_02	SIDE_HUSH/Hush_speech	蝙蝠侠	What do you think?	你觉得呢？
+Hush_speech_03	SIDE_HUSH/Hush_speech	托马斯·埃利奥特	I think you're too late.	我觉得你来晚了。
+Hush_speech_04	SIDE_HUSH/Hush_speech	蝙蝠侠	You're a killer. A psychopath. I will stop you.	你是杀人犯。是个精神变态。我会阻止你的。
+Hush_speech_05	SIDE_HUSH/Hush_speech	托马斯·埃利奥特	Really?	是吗？
+Hush_speech_06	SIDE_HUSH/Hush_speech	蝙蝠侠	But... you look... just like...	可是……你长得……就像……
+Hush_speech_07	SIDE_HUSH/Hush_speech	托马斯·埃利奥特	Bruce Wayne? It took time, of course. To find the perfect donors. To graft on the flesh and, finally, to lose myself in order to create this.	布鲁斯·韦恩？当然，这花了不少时间。要找到完美的供体，要把皮肉移植上去，最后，还要舍弃原来的自己，才能造就这一切。
+Hush_speech_08	SIDE_HUSH/Hush_speech	蝙蝠侠	Six people died.	死了六个人。
+Hush_speech_09	SIDE_HUSH/Hush_speech	托马斯·埃利奥特	Unfortunate but necessary to complete my plan.	很不幸，但为了完成我的计划，必须如此。
+Hush_speech_10	SIDE_HUSH/Hush_speech	蝙蝠侠	Why?	为什么？
+Hush_speech_11	SIDE_HUSH/Hush_speech	托马斯·埃利奥特	Would you believe good, old-fashioned revenge? To be honest, I don't care if you do. Wayne will suffer and you will not stop me.	如果我说，是老派的复仇，你信吗？说实话，你信不信我都不在乎。韦恩会受尽折磨，而你阻止不了我。
+Hush_speech_13	SIDE_HUSH/Hush_speech	托马斯·埃利奥特	I can see you have your hands full with Arkham City, but it's time for me to leave. Pray we do not meet again. Next time I will not be in such a generous mood.	我看得出来，阿卡姆之城已经让你忙不过来了，不过我该走了。祈祷我们不要再见面吧。下一次，我可不会这么大方。
+BM_post_hush_OR_01	SIDE_HUSH/BM_post_hush_OR	蝙蝠侠	Close the file on the Identity Thief, Oracle.	身份窃贼的案子可以结了，神谕。
+BM_post_hush_OR_02	SIDE_HUSH/BM_post_hush_OR	神谕	Have you caught him?	你抓到他了？
+BM_post_hush_OR_03	SIDE_HUSH/BM_post_hush_OR	蝙蝠侠	No. Prepare a new file on Doctor Thomas Elliot. I'm uploading all the details from his surgery.	没有。给托马斯·埃利奥特医生建一份新档案。我正在上传他手术的全部细节。
+BM_post_hush_OR_04	SIDE_HUSH/BM_post_hush_OR	神谕	Elliot? The famous surgeon? Didn't you used to be friends?	埃利奥特？那个有名的外科医生？你们以前不是朋友吗？
+BM_post_hush_OR_04a	SIDE_HUSH/BM_post_hush_OR	蝙蝠侠	We were. A long time ago.	我们以前是。很久以前的事了。
+BM_post_hush_OR_04b	SIDE_HUSH/BM_post_hush_OR	神谕	"So he was the ""Identity Thief?"" Hang on. This says he used the faces he collected to make a new one that looks like yours, I mean, Bruce Wayne's. Is he crazy? No offense. Are you going after him?"	这么说，他就是“身份窃贼”？等等。这上面说，他用收集来的脸拼成了一张新脸，跟你的……我是说，跟布鲁斯·韦恩的一模一样。他疯了吗？没有冒犯的意思。你要去追他吗？
+BM_post_hush_OR_05	SIDE_HUSH/BM_post_hush_OR	蝙蝠侠	He's gone. He's left Arkham City. I'll hunt him down tomorrow.	他走了。已经离开了阿卡姆之城。明天我再去追捕他。
+CHURCH_RADIO_WAYNE_01	SIDE_HUSH/CHURCH_RADIO_WAYNE	主持人	More news on the hour's most dramatic story.	继续关注本时段最轰动的新闻。
+CHURCH_RADIO_WAYNE_02	SIDE_HUSH/CHURCH_RADIO_WAYNE	主持人	We now have confirmation that Bruce Wayne was indeed arrested and thrown into Arkham City.	现已证实，布鲁斯·韦恩的确遭到逮捕，被关进了阿卡姆之城。
+CHURCH_RADIO_WAYNE_03	SIDE_HUSH/CHURCH_RADIO_WAYNE	主持人	Why? That is the question that everyone is asking right now.	为什么？这是此刻所有人都在问的问题。
+CHURCH_RADIO_WAYNE_04	SIDE_HUSH/CHURCH_RADIO_WAYNE	主持人	You can be sure that Wayne's lawyers are currently at the front of that line. We'll have more news as it breaks, as well as an eyewitness report from Jack Ryder as soon as we can.	可以肯定，眼下问得最急的，就是韦恩的律师们。如有新的消息，我们会及时播报，并会尽快为您带来杰克·莱德的现场目击报道。
+CHURCH_RADIO_WAYNE_05	SIDE_HUSH/CHURCH_RADIO_WAYNE	主持人	What's that? Oh no. It appears that Jack Ryder has also been arrested and taken into Arkham City. Rest assured, we are working hard to bring you all the news from this breaking story as fast as we can.	什么？糟糕。看来杰克·莱德也遭到逮捕，被带进了阿卡姆之城。请放心，我们正在全力以赴，尽快为您带来这一突发事件的全部消息。
+CHURCH_RADIO_WAYNE_06	SIDE_HUSH/CHURCH_RADIO_WAYNE	主持人	More as it happens.	有新进展，我们随时播报。
+hobo_conv_idles_01	SIDE_HUSH/hobo_conv_idles	政治犯2	Whoever cut up Wayne knew what he was doing.	把韦恩割成那样的人，手法很在行。
+hobo_conv_idles_02	SIDE_HUSH/hobo_conv_idles	政治犯2	I guess Wayne must have snapped. Can't blame the guy. God knows how I lasted this long.	看来韦恩是崩溃了。也不能怪他。天知道我是怎么撑到现在的。
+hobo_conv_idles_03	SIDE_HUSH/hobo_conv_idles	政治犯2	Why would Wayne do that to someone's face though? It's weird, right? All those bandages. His father was a famous doctor, but Bruce wastes all his time on money and models.	可韦恩干吗要对人家的脸下那种手？真怪，对吧？缠了那么多绷带。他父亲是个有名的医生，可布鲁斯整天把时间浪费在钱和模特身上。
+CHURCH_FMdoc_IDLE1_loops_01	SIDE_HUSH/CHURCH_FMdoc_IDLE1_loops	亚当·滨崎	We can't unwrap the bandages. It's too dangerous for him.	我们不能拆绷带。那样对他太危险了。
+CHURCH_FMdoc_IDLE1_loops_02	SIDE_HUSH/CHURCH_FMdoc_IDLE1_loops	亚当·滨崎	I never really knew him. He was quiet. Kept to himself.	我从来没真正了解过他。他不爱说话，总是一个人待着。
+CHURCH_FMdoc_IDLE1_loops_03	SIDE_HUSH/CHURCH_FMdoc_IDLE1_loops	亚当·滨崎	What do you think is in the case?	你觉得那箱子里是什么？
+CHURCH_FMdoc_IDLE1_loops_04	SIDE_HUSH/CHURCH_FMdoc_IDLE1_loops	亚当·滨崎	How crazy do you have to be to cut your own face off?	得疯成什么样，才会割掉自己的脸啊？
+SEE_VIC1_01	SIDE_HUSH/SEE_VIC1	蝙蝠侠	I should scan the crime scene to determine the cause of death.	我该扫描犯罪现场，确定死因。

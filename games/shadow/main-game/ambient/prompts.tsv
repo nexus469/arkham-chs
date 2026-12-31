@@ -1,0 +1,447 @@
+id	scene	speaker	en	zh
+A9_ANY_GenericNudges_BreakTheWall_BATMN_010	操作提示/A9_ANY_GenericNudges_BreakTheWall	蝙蝠侠	This wall is weak.	这面墙很脆弱。
+A9_ANY_GenericNudges_BreakTheWall_BATMN_020	操作提示/A9_ANY_GenericNudges_BreakTheWall	蝙蝠侠	I can break through this wall.	我可以打穿这面墙。
+A9_ANY_GenericNudges_BreakTheWall_BATMN_030	操作提示/A9_ANY_GenericNudges_BreakTheWall	蝙蝠侠	This segment of the wall is weak.	这一段墙很脆弱。
+A9_ANY_GenericNudges_BreakTheWall_BATMN_040	操作提示/A9_ANY_GenericNudges_BreakTheWall	蝙蝠侠	This wall is damaged.	这面墙有损坏。
+A9_ANY_GenericNudges_BreakTheWall_BATMN_050	操作提示/A9_ANY_GenericNudges_BreakTheWall	蝙蝠侠	With some pressure, this wall will collapse.	施加一点压力，这面墙就会塌。
+A9_ANY_GenericNudges_BreakTheWall_BATMN_060	操作提示/A9_ANY_GenericNudges_BreakTheWall	蝙蝠侠	The wall is weaker here.	墙的这一处比较脆弱。
+A9_ANY_GenericNudges_UseTheDecoder_BATMN_010	操作提示/A9_ANY_GenericNudges_UseTheDecoder	蝙蝠侠	The Decoder will unlock this terminal.	解码器能解锁这台终端。
+A9_ANY_GenericNudges_UseTheDecoder_BATMN_020	操作提示/A9_ANY_GenericNudges_UseTheDecoder	蝙蝠侠	I can crack this with the Decoder.	我可以用解码器破解。
+A9_ANY_GenericNudges_UseTheDecoder_BATMN_030	操作提示/A9_ANY_GenericNudges_UseTheDecoder	蝙蝠侠	Encrypted. I can break it with the Decoder.	加密了。我可以用解码器破解。
+A9_ANY_GenericNudges_UseTheDecoder_BATMN_040	操作提示/A9_ANY_GenericNudges_UseTheDecoder	蝙蝠侠	The Decoder can open the way.	解码器能打开去路。
+A9_ANY_GenericNudges_UseTheDecoder_BATMN_050	操作提示/A9_ANY_GenericNudges_UseTheDecoder	蝙蝠侠	I'm locked out. I can use the Decoder.	我被锁在外面了。我可以用解码器。
+A9_ANY_GenericNudges_UseTheDecoder_BATMN_060	操作提示/A9_ANY_GenericNudges_UseTheDecoder	蝙蝠侠	I can break the terminal's encryption with the Decoder	我可以用解码器破解终端的加密。
+A9_ANY_GenericNudges_UseTheDecoder_BATMN_070	操作提示/A9_ANY_GenericNudges_UseTheDecoder	蝙蝠侠	The Decoder can crack the terminal and open the way.	解码器能破解终端，打开去路。
+A9_ANY_GenericNudges_NeedDecoderUpgrade_BATMN_010	操作提示/A9_ANY_GenericNudges_NeedDecoderUpgrade	蝙蝠侠	Enhanced encryption. The Decoder can't hack this.	加密增强了。解码器破解不了。
+A9_ANY_GenericNudges_NeedDecoderUpgrade_BATMN_020	操作提示/A9_ANY_GenericNudges_NeedDecoderUpgrade	蝙蝠侠	I need updated codes to hack this.	我需要更新过的代码才能破解。
+A9_ANY_GenericNudges_NeedDecoderUpgrade_BATMN_030	操作提示/A9_ANY_GenericNudges_NeedDecoderUpgrade	蝙蝠侠	The Decoder needs advanced codes to decrypt this terminal.	解码器需要高级代码，才能解密这台终端。
+A9_ANY_GenericNudges_NeedDecoderUpgrade_BATMN_040	操作提示/A9_ANY_GenericNudges_NeedDecoderUpgrade	蝙蝠侠	Security on this terminal's too strong. I need new codes.	这台终端的安保太强。我需要新代码。
+A9_ANY_GenericNudges_NeedDecoderUpgrade_BATMN_050	操作提示/A9_ANY_GenericNudges_NeedDecoderUpgrade	蝙蝠侠	The Decoder can't decrypt this terminal. Yet.	解码器无法解密这台终端。暂时不行。
+A9_ANY_GenericNudges_NeedDecoderUpgrade_BATMN_060	操作提示/A9_ANY_GenericNudges_NeedDecoderUpgrade	蝙蝠侠	Heightened security. The Decoder's locked out of this one.	安保升级了。解码器进不去这台。
+A9_ANY_GenericNudges_NeedDecoderUpgrade_BATMN_070	操作提示/A9_ANY_GenericNudges_NeedDecoderUpgrade	蝙蝠侠	This terminal has higher security. I need new codes to decrypt it.	这台终端的安全级别更高。我需要新代码才能解密。
+A9_ANY_GenericNudges_HowToDecode_BATMN_010	操作提示/A9_ANY_GenericNudges_HowToDecode	蝙蝠侠	I need to find the right position and rotation to decode the signal.	我得找到正确的位置和旋转角度，才能解码信号。
+A9_ANY_GenericNudges_HowToDecode_BATMN_020	操作提示/A9_ANY_GenericNudges_HowToDecode	蝙蝠侠	I can decode the signal by finding the right position and rotating.	我找到正确的位置，再旋转，就能解码信号。
+A9_ANY_GenericNudges_HowToDecode_BATMN_030	操作提示/A9_ANY_GenericNudges_HowToDecode	蝙蝠侠	I need to find the right position then rotate.	我得先找到正确的位置，再旋转。
+A9_ANY_GenericNudges_HowToDecode_BATMN_040	操作提示/A9_ANY_GenericNudges_HowToDecode	蝙蝠侠	Once I find the signal position, I need to rotate to the right angle.	找到信号位置之后，我得旋转到正确的角度。
+A9_ANY_GenericNudges_HowToDecode_BATMN_050	操作提示/A9_ANY_GenericNudges_HowToDecode	蝙蝠侠	I need to rotate to the right angle and find the signal position.	我得旋转到正确的角度，并找到信号位置。
+A9_ANY_GenericNudges_HowToDecode_BATMN_060	操作提示/A9_ANY_GenericNudges_HowToDecode	蝙蝠侠	The signal position and rotation need to be in place.	信号的位置和旋转角度都得对上。
+A9_ANY_GenericNudges_HowToDecode_BATMN_070	操作提示/A9_ANY_GenericNudges_HowToDecode	蝙蝠侠	Signal position and rotation... that will get me in.	信号的位置和旋转角度……对上了，我就能进去。
+A9_ANY_GenericNudges_UseExplosiveGel_BATMN_010	操作提示/A9_ANY_GenericNudges_UseExplosiveGel	蝙蝠侠	I can use Explosive Gel to destroy weakened structures.	我可以用爆炸凝胶摧毁脆弱的结构。
+A9_ANY_GenericNudges_UseExplosiveGel_BATMN_020	操作提示/A9_ANY_GenericNudges_UseExplosiveGel	蝙蝠侠	Explosive Gel could destroy this.	爆炸凝胶能摧毁这个。
+A9_ANY_GenericNudges_UseExplosiveGel_BATMN_030	操作提示/A9_ANY_GenericNudges_UseExplosiveGel	蝙蝠侠	I can break through with Explosive Gel.	我可以用爆炸凝胶炸开。
+A9_ANY_GenericNudges_UseExplosiveGel_BATMN_040	操作提示/A9_ANY_GenericNudges_UseExplosiveGel	蝙蝠侠	Explosive Gel will punch through weak walls and Limpet locks.	爆炸凝胶能炸开脆弱的墙壁和吸附锁。
+A9_ANY_GenericNudges_UseExplosiveGel_BATMN_050	操作提示/A9_ANY_GenericNudges_UseExplosiveGel	蝙蝠侠	I can blow open damaged walls, floors, and ceilings with Explosive Gel.	我可以用爆炸凝胶炸开损坏的墙壁，地板和天花板。
+A9_ANY_GenericNudges_UseExplosiveGel_BATMN_060	操作提示/A9_ANY_GenericNudges_UseExplosiveGel	蝙蝠侠	Well-placed Explosive Gel can make a path.	爆炸凝胶放对地方，就能开出一条路。
+A9_ANY_GenericNudges_UseExplosiveGel_BATMN_070	操作提示/A9_ANY_GenericNudges_UseExplosiveGel	蝙蝠侠	A blast from Explosive Gel can break through.	用爆炸凝胶一炸，就能打通。
+A9_ANY_GenericNudges_UseGrapnelGun_BATMN_010	操作提示/A9_ANY_GenericNudges_UseGrapnelGun	蝙蝠侠	The Grapnel Gun will get me to higher ground.	抓钩枪能带我到高处。
+A9_ANY_GenericNudges_UseGrapnelGun_BATMN_020	操作提示/A9_ANY_GenericNudges_UseGrapnelGun	蝙蝠侠	I can access higher ledges with the Grapnel Gun.	我可以用抓钩枪登上更高的平台。
+A9_ANY_GenericNudges_UseGrapnelGun_BATMN_030	操作提示/A9_ANY_GenericNudges_UseGrapnelGun	蝙蝠侠	I need to get higher. I can use the Grapnel Gun.	我得去更高的地方。我可以用抓钩枪。
+A9_ANY_GenericNudges_UseGrapnelGun_BATMN_040	操作提示/A9_ANY_GenericNudges_UseGrapnelGun	蝙蝠侠	The Grapnel Gun can zip me to a sturdy ledge.	抓钩枪能把我拉到牢固的平台上。
+A9_ANY_GenericNudges_UseGrapnelGun_BATMN_050	操作提示/A9_ANY_GenericNudges_UseGrapnelGun	蝙蝠侠	The Grapnel Gun will take me places too high to climb.	太高爬不上去的地方，抓钩枪能带我去。
+A9_ANY_GenericNudges_UseGrapnelGun_BATMN_060	操作提示/A9_ANY_GenericNudges_UseGrapnelGun	蝙蝠侠	I can reach a higher vantage point with the Grapnel Gun.	用抓钩枪，我就能到达更高的制高点。
+A9_ANY_GenericNudges_UseGrapnelGun_BATMN_070	操作提示/A9_ANY_GenericNudges_UseGrapnelGun	蝙蝠侠	From the right ledge, I can get up using the Grapnel Gun.	找准平台，我就能用抓钩枪上去。
+A9_ANY_GenericNudges_UseBatarang_BATMN_010	操作提示/A9_ANY_GenericNudges_UseBatarang	蝙蝠侠	My Batarang can hit targets that are out of reach.	我的蝙蝠镖能击中够不到的目标。
+A9_ANY_GenericNudges_UseBatarang_BATMN_020	操作提示/A9_ANY_GenericNudges_UseBatarang	蝙蝠侠	I can hit that with my Batarang.	我可以用蝙蝠镖击中它。
+A9_ANY_GenericNudges_UseBatarang_BATMN_030	操作提示/A9_ANY_GenericNudges_UseBatarang	蝙蝠侠	My Batarang can reach places I can't.	我去不了的地方，蝙蝠镖能到。
+A9_ANY_GenericNudges_UseBatarang_BATMN_040	操作提示/A9_ANY_GenericNudges_UseBatarang	蝙蝠侠	The Batarang has range my other tools don't.	蝙蝠镖的射程比我其他的工具都远。
+A9_ANY_GenericNudges_UseBatarang_BATMN_050	操作提示/A9_ANY_GenericNudges_UseBatarang	蝙蝠侠	I can hit distant buttons with my Batarang.	我可以用蝙蝠镖击中远处的按钮。
+A9_ANY_GenericNudges_UseBatarang_BATMN_060	操作提示/A9_ANY_GenericNudges_UseBatarang	蝙蝠侠	Too far to reach. The Batarang can hit it.	太远了，够不到。蝙蝠镖能击中它。
+A9_ANY_GenericNudges_UseBatarang_BATMN_070	操作提示/A9_ANY_GenericNudges_UseBatarang	蝙蝠侠	A well-placed Batarang can hit that.	蝙蝠镖投得准，就能击中它。
+A9_ANY_GenericNudges_UseShockGloves_BATMN_010	操作提示/A9_ANY_GenericNudges_UseShockGloves	蝙蝠侠	My Shock Gloves can bring this equipment online.	我的电击手套能让这台设备重新运转。
+A9_ANY_GenericNudges_UseShockGloves_BATMN_020	操作提示/A9_ANY_GenericNudges_UseShockGloves	蝙蝠侠	The generator's down. My Shock Gloves can fix that.	发电机停了。我的电击手套能解决。
+A9_ANY_GenericNudges_UseShockGloves_BATMN_030	操作提示/A9_ANY_GenericNudges_UseShockGloves	蝙蝠侠	My Shock Gloves can give this generator the charge it needs.	我的电击手套能给这台发电机提供所需的电量。
+A9_ANY_GenericNudges_UseShockGloves_BATMN_040	操作提示/A9_ANY_GenericNudges_UseShockGloves	蝙蝠侠	My Shock Gloves can charge this generator.	我的电击手套能给这台发电机充电。
+A9_ANY_GenericNudges_UseShockGloves_BATMN_050	操作提示/A9_ANY_GenericNudges_UseShockGloves	蝙蝠侠	I'll bring this generator online with my Shock Gloves.	我用电击手套启动这台发电机。
+A9_ANY_GenericNudges_UseShockGloves_BATMN_060	操作提示/A9_ANY_GenericNudges_UseShockGloves	蝙蝠侠	My Shock Gloves will give this generator the juice it needs.	我的电击手套能给这台发电机供上电。
+A9_ANY_GenericNudges_UseShockGloves_BATMN_070	操作提示/A9_ANY_GenericNudges_UseShockGloves	蝙蝠侠	I need to power the generator. Shock Gloves will do the trick.	我得给发电机供电。电击手套就能办到。
+A9_ANY_GenericNudges_UseBatclaw_BATMN_010	操作提示/A9_ANY_GenericNudges_UseBatclaw	蝙蝠侠	The Batclaw could open a way forward...	蝙蝠爪也许能打开一条去路……
+A9_ANY_GenericNudges_UseBatclaw_BATMN_020	操作提示/A9_ANY_GenericNudges_UseBatclaw	蝙蝠侠	The Batclaw can destroy out-of-reach grates.	蝙蝠爪能破坏够不到的格栅。
+A9_ANY_GenericNudges_UseBatclaw_BATMN_030	操作提示/A9_ANY_GenericNudges_UseBatclaw	蝙蝠侠	I can find an out-of-the-way vent with the Batclaw.	偏僻的通风口，我可以用蝙蝠爪打开。
+A9_ANY_GenericNudges_UseBatclaw_BATMN_040	操作提示/A9_ANY_GenericNudges_UseBatclaw	蝙蝠侠	The Batclaw can open a grate.	蝙蝠爪能打开格栅。
+A9_ANY_GenericNudges_UseBatclaw_BATMN_050	操作提示/A9_ANY_GenericNudges_UseBatclaw	蝙蝠侠	That grate's out of reach. I can pull it down with the Batclaw.	那道格栅够不到。我可以用蝙蝠爪把它拽下来。
+A9_ANY_GenericNudges_UseBatclaw_BATMN_060	操作提示/A9_ANY_GenericNudges_UseBatclaw	蝙蝠侠	The Batclaw will tear that grate off.	蝙蝠爪能把那道格栅扯掉。
+A9_ANY_GenericNudges_UseBatclaw_BATMN_070	操作提示/A9_ANY_GenericNudges_UseBatclaw	蝙蝠侠	My Batclaw can create a path.	我的蝙蝠爪能开出一条路。
+A9_ANY_GenericNudges_UseDecoderSignalFinder_BATMN_010	操作提示/A9_ANY_GenericNudges_UseDecoderSignalFinder	蝙蝠侠	I'm sensing a nearby signal... The Decoder can pinpoint it.	我感应到附近有信号……解码器能精确定位。
+A9_ANY_GenericNudges_UseDecoderSignalFinder_BATMN_020	操作提示/A9_ANY_GenericNudges_UseDecoderSignalFinder	蝙蝠侠	There's a signal nearby. The Decoder can isolate it.	附近有信号。解码器能把它分离出来。
+A9_ANY_GenericNudges_UseDecoderSignalFinder_BATMN_030	操作提示/A9_ANY_GenericNudges_UseDecoderSignalFinder	蝙蝠侠	The Decoder can find any signals in the area.	解码器能找出这片区域的所有信号。
+A9_ANY_GenericNudges_UseDecoderSignalFinder_BATMN_040	操作提示/A9_ANY_GenericNudges_UseDecoderSignalFinder	蝙蝠侠	The Decoder's Signal Finder can pinpoint new intel.	解码器的信号搜寻功能，能精确定位新情报。
+A9_ANY_GenericNudges_UseDecoderSignalFinder_BATMN_050	操作提示/A9_ANY_GenericNudges_UseDecoderSignalFinder	蝙蝠侠	I'm picking up a trace signal with the cowl. The Decoder can locate it.	我的头罩捕捉到了微弱信号。解码器能定位它。
+A9_ANY_GenericNudges_UseDecoderSignalFinder_BATMN_060	操作提示/A9_ANY_GenericNudges_UseDecoderSignalFinder	蝙蝠侠	There might be a signal trace around. I can check with the Decoder.	附近也许有信号的痕迹。我可以用解码器查一查。
+A9_ANY_GenericNudges_UseDecoderSignalFinder_BATMN_070	操作提示/A9_ANY_GenericNudges_UseDecoderSignalFinder	蝙蝠侠	I can find intel signals with the Decoder.	我可以用解码器搜寻情报信号。
+A9_ANY_GenericNudges_UseDetectiveVision_BATMN_010	操作提示/A9_ANY_GenericNudges_UseDetectiveVision	蝙蝠侠	Detective Vision will show me more.	侦探模式能让我看到更多。
+A9_ANY_GenericNudges_UseDetectiveVision_BATMN_020	操作提示/A9_ANY_GenericNudges_UseDetectiveVision	蝙蝠侠	I'll look around in Detective Vision.	我用侦探模式四处看看。
+A9_ANY_GenericNudges_UseDetectiveVision_BATMN_030	操作提示/A9_ANY_GenericNudges_UseDetectiveVision	蝙蝠侠	I can see more with Detective Vision.	用侦探模式，我能看到更多。
+A9_ANY_GenericNudges_UseDetectiveVision_BATMN_040	操作提示/A9_ANY_GenericNudges_UseDetectiveVision	蝙蝠侠	I can trace wires with Detective Vision.	我可以用侦探模式追踪电线。
+A9_ANY_GenericNudges_UseDetectiveVision_BATMN_050	操作提示/A9_ANY_GenericNudges_UseDetectiveVision	蝙蝠侠	Nothing yet. I should try Detective Vision.	还没有发现。我应该试试侦探模式。
+A9_ANY_GenericNudges_UseDetectiveVision_BATMN_060	操作提示/A9_ANY_GenericNudges_UseDetectiveVision	蝙蝠侠	There's more here. I can investigate with Detective Vision.	这里不止这些。我可以用侦探模式调查。
+A9_ANY_GenericNudges_UseDetectiveVision_BATMN_070	操作提示/A9_ANY_GenericNudges_UseDetectiveVision	蝙蝠侠	Detective Vision can show me a way forward.	侦探模式能给我指出去路。
+A9_ANY_GenericNudges_WrongSideLimpetLock_BATMN_010	操作提示/A9_ANY_GenericNudges_WrongSideLimpetLock	蝙蝠侠	This door's locked from the other side.	这扇门从另一侧锁住了。
+A9_ANY_GenericNudges_WrongSideLimpetLock_BATMN_020	操作提示/A9_ANY_GenericNudges_WrongSideLimpetLock	蝙蝠侠	This door may have limpet locks on the other side.	这扇门的另一侧可能装了吸附锁。
+A9_ANY_GenericNudges_WrongSideLimpetLock_BATMN_030	操作提示/A9_ANY_GenericNudges_WrongSideLimpetLock	蝙蝠侠	If this door has limpet locks on the other side, I can blow them up when I get around it.	如果这扇门的另一侧装了吸附锁，等我绕过去，就能把它们炸掉。
+A9_ANY_GenericNudges_WrongSideLimpetLock_BATMN_040	操作提示/A9_ANY_GenericNudges_WrongSideLimpetLock	蝙蝠侠	Locked from the other side. I'll find another way around.	从另一侧锁住了。我另找一条路绕过去。
+A9_ANY_GenericNudges_WrongSideLimpetLock_BATMN_050	操作提示/A9_ANY_GenericNudges_WrongSideLimpetLock	蝙蝠侠	Explosive Gel can destroy any Limpet Locks on the other side of this door. I'll find a way around first.	爆炸凝胶能摧毁这扇门另一侧的吸附锁。我先找条路绕过去。
+A9_ANY_GenericNudges_WrongSideLimpetLock_BATMN_060	操作提示/A9_ANY_GenericNudges_WrongSideLimpetLock	蝙蝠侠	It won't open. I need to go around and destroy any Limpet locks on the other side.	打不开。我得绕过去，摧毁另一侧的吸附锁。
+A9_ANY_GenericNudges_BadGrapplePoint_BATMN_010	操作提示/A9_ANY_GenericNudges_BadGrapplePoint	蝙蝠侠	Grappling up there is a bad idea.	抓钩上那里可不是好主意。
+A9_ANY_GenericNudges_BadGrapplePoint_BATMN_020	操作提示/A9_ANY_GenericNudges_BadGrapplePoint	蝙蝠侠	I'll get injured if I grapple up there.	抓钩上去的话，我会受伤。
+A9_ANY_GenericNudges_BadGrapplePoint_BATMN_030	操作提示/A9_ANY_GenericNudges_BadGrapplePoint	蝙蝠侠	That ledge is too dangerous to grapple to.	那处平台太危险，不能抓钩过去。
+A9_ANY_GenericNudges_BadGrapplePoint_BATMN_040	操作提示/A9_ANY_GenericNudges_BadGrapplePoint	蝙蝠侠	If I grapple up there, I'll get hurt.	要是抓钩上那里，我会受伤的。
+A9_ANY_GenericNudges_BadGrapplePoint_BATMN_050	操作提示/A9_ANY_GenericNudges_BadGrapplePoint	蝙蝠侠	No good. Grappling up there will injure me.	不行。抓钩上那里会让我受伤。
+A9_ANY_GenericNudges_BadGrapplePoint_BATMN_060	操作提示/A9_ANY_GenericNudges_BadGrapplePoint	蝙蝠侠	Grappling to that ledge won't work.	抓钩到那处平台行不通。
+A9_ANY_GenericNudges_BatmanNeedMoreEvidence_BATMN_010	操作提示/A9_ANY_GenericNudges_BatmanNeedMoreEvidence	蝙蝠侠	I need more evidence to draw a conclusion.	我需要更多证据才能下结论。
+A9_ANY_GenericNudges_BatmanNeedMoreEvidence_BATMN_020	操作提示/A9_ANY_GenericNudges_BatmanNeedMoreEvidence	蝙蝠侠	A little more searching will complete my investigation.	再搜一搜，我就能完成调查。
+A9_ANY_GenericNudges_BatmanNeedMoreEvidence_BATMN_030	操作提示/A9_ANY_GenericNudges_BatmanNeedMoreEvidence	蝙蝠侠	I need to look for more evidence.	我得寻找更多证据。
+A9_ANY_GenericNudges_BatmanNeedMoreEvidence_BATMN_040	操作提示/A9_ANY_GenericNudges_BatmanNeedMoreEvidence	蝙蝠侠	Almost there. I need more evidence.	快了。我需要更多证据。
+A9_ANY_GenericNudges_MaloneNeedMoreEvidence_MATCH_010	操作提示/A9_ANY_GenericNudges_MaloneNeedMoreEvidence	马龙	Might be more to find here.	这里可能还有别的线索。
+A9_ANY_GenericNudges_MaloneNeedMoreEvidence_MATCH_020	操作提示/A9_ANY_GenericNudges_MaloneNeedMoreEvidence	马龙	Gotta search a little more.	得再搜一搜。
+A9_ANY_GenericNudges_MaloneNeedMoreEvidence_MATCH_030	操作提示/A9_ANY_GenericNudges_MaloneNeedMoreEvidence	马龙	I need more evidence.	我需要更多证据。
+A9_ANY_GenericNudges_MaloneNeedMoreEvidence_MATCH_040	操作提示/A9_ANY_GenericNudges_MaloneNeedMoreEvidence	马龙	Can't draw a conclusion with what I got. Need more evidence.	就凭我手上这些，下不了结论。需要更多证据。
+A9_ANY_GenericNudges_BatmanLastPieceOfEvidence_BATMN_010	操作提示/A9_ANY_GenericNudges_BatmanLastPieceOfEvidence	蝙蝠侠	I've almost got a complete picture. I need a little more evidence.	我已经快拼出全貌了。我还需要一点证据。
+A9_ANY_GenericNudges_BatmanLastPieceOfEvidence_BATMN_020	操作提示/A9_ANY_GenericNudges_BatmanLastPieceOfEvidence	蝙蝠侠	I'm close. A little more searching will complete my investigation.	我很接近了。再搜一搜，我就能完成调查。
+A9_ANY_GenericNudges_BatmanLastPieceOfEvidence_BATMN_030	操作提示/A9_ANY_GenericNudges_BatmanLastPieceOfEvidence	蝙蝠侠	Almost there. One more piece of evidence will seal this.	快了。再有一件证据，就能定论。
+A9_ANY_GenericNudges_BatmanLastPieceOfEvidence_BATMN_040	操作提示/A9_ANY_GenericNudges_BatmanLastPieceOfEvidence	蝙蝠侠	I need to look a little more. I'm still missing something.	我得再找找。我还缺点什么。
+A9_ANY_GenericNudges_MaloneLastPieceOfEvidence_MATCH_010	操作提示/A9_ANY_GenericNudges_MaloneLastPieceOfEvidence	马龙	Nearly there. Gotta search a little more.	差不多了。得再搜一搜。
+A9_ANY_GenericNudges_MaloneLastPieceOfEvidence_MATCH_020	操作提示/A9_ANY_GenericNudges_MaloneLastPieceOfEvidence	马龙	Almost got it. I need one more piece of evidence.	就快成了。我还需要一件证据。
+A9_ANY_GenericNudges_MaloneLastPieceOfEvidence_MATCH_030	操作提示/A9_ANY_GenericNudges_MaloneLastPieceOfEvidence	马龙	Gotta keep looking. One more should do it.	得接着找。再来一件就够了。
+A9_ANY_GenericNudges_MaloneLastPieceOfEvidence_MATCH_040	操作提示/A9_ANY_GenericNudges_MaloneLastPieceOfEvidence	马龙	Gut says I'm close. Gotta find the clincher evidence.	直觉告诉我快了。得找到决定性的证据。
+A9_ANY_OutOfReachNudges_Rats_SCARL_010	操作提示/A9_ANY_OutOfReachNudges_Rats	斯卡拉蒂	Runnin' away, Bats?	想跑啊，蝙蝠仔？
+A9_ANY_OutOfReachNudges_Rats_SCARL_020	操作提示/A9_ANY_OutOfReachNudges_Rats	斯卡拉蒂	Coward!	懦夫！
+A9_ANY_OutOfReachNudges_Rats_SCARL_030	操作提示/A9_ANY_OutOfReachNudges_Rats	斯卡拉蒂	Step up!	过来啊！
+A9_ANY_OutOfReachNudges_Rats_SCARL_040	操作提示/A9_ANY_OutOfReachNudges_Rats	斯卡拉蒂	That's right, you keep your distance!	这就对了，你离远点！
+A9_ANY_OutOfReachNudges_Rats_SCARL_050	操作提示/A9_ANY_OutOfReachNudges_Rats	斯卡拉蒂	You ain't nothin'!	你算个屁！
+A9_ANY_OutOfReachNudges_Tyger_MITCH_010	操作提示/A9_ANY_OutOfReachNudges_Tyger	狱警米切尔	Gettin' second thoughts? Smart.	改主意了？算你聪明。
+A9_ANY_OutOfReachNudges_Tyger_MITCH_020	操作提示/A9_ANY_OutOfReachNudges_Tyger	狱警米切尔	Cold feet, Batman?	怕了，蝙蝠侠？
+A9_ANY_OutOfReachNudges_Tyger_MITCH_030	操作提示/A9_ANY_OutOfReachNudges_Tyger	狱警米切尔	*laugh* All talk, no action, Bat.	（笑）光说不练啊，蝙蝠。
+A9_ANY_OutOfReachNudges_Tyger_MITCH_040	操作提示/A9_ANY_OutOfReachNudges_Tyger	狱警米切尔	You runnin' away? Bat knows what's good for him.	你要跑？蝙蝠还挺识相。
+A9_ANY_OutOfReachNudges_Tyger_MITCH_050	操作提示/A9_ANY_OutOfReachNudges_Tyger	狱警米切尔	That all you got?	你就这点本事？
+A9_ANY_GenericNudges_WrongWayLines_BATMN_010	操作提示/A9_ANY_GenericNudges_WrongWayLines	蝙蝠侠	This isn't the way.	不是这条路。
+A9_ANY_GenericNudges_WrongWayLines_BATMN_020	操作提示/A9_ANY_GenericNudges_WrongWayLines	蝙蝠侠	I need to keep moving.	我得继续走。
+A9_ANY_GenericNudges_WrongWayLines_BATMN_030	操作提示/A9_ANY_GenericNudges_WrongWayLines	蝙蝠侠	I'm wasting time.	我在浪费时间。
+A9_ANY_GenericNudges_WrongWayLines_BATMN_040	操作提示/A9_ANY_GenericNudges_WrongWayLines	蝙蝠侠	Wrong way.	走错了。
+A9_ANY_GenericNudges_WrongWayLines_BATMN_050	操作提示/A9_ANY_GenericNudges_WrongWayLines	蝙蝠侠	This doesn't relate to my investigation.	这和我的调查无关。
+A9_ANY_GenericNudges_WrongWayLines_BATMN_060	操作提示/A9_ANY_GenericNudges_WrongWayLines	蝙蝠侠	Not here.	不是这里。
+A9_ANY_GenericNudges_WrongWayLines_BATMN_070	操作提示/A9_ANY_GenericNudges_WrongWayLines	蝙蝠侠	The trail's cold this way.	这边没有线索了。
+A9_ANY_GenericNudges_WrongWayLines_BATMN_080	操作提示/A9_ANY_GenericNudges_WrongWayLines	蝙蝠侠	I have to hurry.	我得赶快。
+A9_ANY_GenericNudges_WrongWayLines_BATMN_090	操作提示/A9_ANY_GenericNudges_WrongWayLines	蝙蝠侠	I need to search elsewhere.	我得去别处找。
+A9_ANY_GenericNudges_WrongWayLines_BATMN_100	操作提示/A9_ANY_GenericNudges_WrongWayLines	蝙蝠侠	I'm off track.	我偏离方向了。
+A9_ANY_GenericNudges_WrongWayLines_BATMN_110	操作提示/A9_ANY_GenericNudges_WrongWayLines	蝙蝠侠	I need to re-focus.	我得重新集中注意力。
+A9_ANY_GenericNudges_WrongWayLines_BATMN_120	操作提示/A9_ANY_GenericNudges_WrongWayLines	蝙蝠侠	I'm turned around.	我绕晕了。
+A9_ANY_GenericNudges_WrongWayLines_BATMN_130	操作提示/A9_ANY_GenericNudges_WrongWayLines	蝙蝠侠	Dead end.	死路。
+A9_ANY_GenericNudges_WrongWayLines_BATMN_140	操作提示/A9_ANY_GenericNudges_WrongWayLines	蝙蝠侠	Not this way.	不是这边。
+A9_ANY_GenericNudges_TimelineScrub_BATMN_010	操作提示/A9_ANY_GenericNudges_TimelineScrub	蝙蝠侠	I need to review the evidence once more.	我得再查看一遍证据。
+A9_GEN_TryToLeaveCellDaytimeSoftblock_MATCH_010	操作提示/A9_GEN_TryToLeaveCellDaytimeSoftblock	马龙	Better wait until nightfall before going out there.	最好等天黑了再出去。
+A9_GEN_TryToLeaveCellDaytimeSoftblock_MATCH_020	操作提示/A9_GEN_TryToLeaveCellDaytimeSoftblock	马龙	Someone'll clock me if I leave now.	我现在出去会被人看见。
+A9_GEN_TryToLeaveCellDaytimeSoftblock_MATCH_030	操作提示/A9_GEN_TryToLeaveCellDaytimeSoftblock	马龙	Right place, wrong time.	地方对了，时候不对。
+A9_ANY_GenericNudges_UseIntuitionMode_BATMN_010	操作提示/A9_ANY_GenericNudges_UseIntuitionMode	蝙蝠侠	Concentrating will show me more.	集中精神，我就能看到更多。
+A9_ANY_GenericNudges_UseIntuitionMode_BATMN_020	操作提示/A9_ANY_GenericNudges_UseIntuitionMode	蝙蝠侠	I'll look around and Concentrate.	我集中精神，四处看看。
+A9_ANY_GenericNudges_UseIntuitionMode_BATMN_030	操作提示/A9_ANY_GenericNudges_UseIntuitionMode	蝙蝠侠	I can see more if I Concentrate.	只要集中精神，我就能看到更多。
+A9_ANY_GenericNudges_UseIntuitionMode_BATMN_040	操作提示/A9_ANY_GenericNudges_UseIntuitionMode	蝙蝠侠	Nothing yet. Should try Concentrating.	还没有发现。应该试试集中精神。
+A9_ANY_GenericNudges_UseIntuitionMode_BATMN_050	操作提示/A9_ANY_GenericNudges_UseIntuitionMode	蝙蝠侠	There's more here. I can investigate if I Concentrate.	这里不止这些。只要集中精神，我就能调查。
+A9_ANY_GenericNudges_UseIntuitionMode_BATMN_060	操作提示/A9_ANY_GenericNudges_UseIntuitionMode	蝙蝠侠	Concentrating can show me a way forward.	集中精神，我就能找到去路。
+A9_GEN_GenericSoftlock_BATMN_010	操作提示/A9_GEN_GenericSoftlock	蝙蝠侠	I don't need to go this way.	我不用走这边。
+A9_GEN_GenericSoftlock_BATMN_020	操作提示/A9_GEN_GenericSoftlock	蝙蝠侠	No need to go through here.	没必要从这里过去。
+A9_GEN_GenericSoftlock_BATMN_030	操作提示/A9_GEN_GenericSoftlock	蝙蝠侠	I'd better find a way around.	我最好找条路绕过去。
+A9_GEN_GenericSoftlock_BATMN_040	操作提示/A9_GEN_GenericSoftlock	蝙蝠侠	This isn't the way.	不是这条路。
+A9_GEN_GenericSoftlock_BATMN_050	操作提示/A9_GEN_GenericSoftlock	蝙蝠侠	Not this way.	不是这边。
+A9_GEN_GenericSoftlock_BATMN_060	操作提示/A9_GEN_GenericSoftlock	蝙蝠侠	This isn't my way forward.	我的去路不在这边。
+A9_GEN_GenericSoftlock_BATMN_070	操作提示/A9_GEN_GenericSoftlock	蝙蝠侠	I need to stay focused.	我得保持专注。
+A9_ANY_HaveASeat_ALFRD_020	操作提示/A9_ANY_HaveASeat	阿尔弗雷德	Even heroes need to rest from time to time.	就连英雄也需要时不时休息一下。
+A9_ANY_BatcomputerCheckinNudge_BATMN_010	操作提示/A9_ANY_BatcomputerCheckinNudge	蝙蝠侠	I should connect with Alfred at the Batcomputer.	我应该用蝙蝠电脑联系阿尔弗雷德。
+A9_ANY_BatcomputerCheckinNudge_BATMN_020	操作提示/A9_ANY_BatcomputerCheckinNudge	蝙蝠侠	I need to talk to Alfred at the Batcomputer first.	我得先用蝙蝠电脑和阿尔弗雷德谈谈。
+A9_ANY_BatcomputerCheckinNudge_BATMN_030	操作提示/A9_ANY_BatcomputerCheckinNudge	蝙蝠侠	I need to establish my base of operations at the Batcomputer.	我得用蝙蝠电脑建立行动基地。
+A9_ANY_GenericNudges_DetVisScan_BATMN_010	操作提示/A9_ANY_GenericNudges_DetVisScan	蝙蝠侠	I should scan here in Detective Vision.	我应该用侦探模式扫描这里。
+A9_ANY_GenericNudges_DetVisScan_BATMN_020	操作提示/A9_ANY_GenericNudges_DetVisScan	蝙蝠侠	I need to scan in Detective Vision.	我得用侦探模式扫描。
+A9_ANY_GenericNudges_DetVisScan_BATMN_030	操作提示/A9_ANY_GenericNudges_DetVisScan	蝙蝠侠	I can scan this with Detective Vision.	我可以用侦探模式扫描它。
+A9_ANY_GenericNudges_DetVisScan_BATMN_040	操作提示/A9_ANY_GenericNudges_DetVisScan	蝙蝠侠	I need more intel. I should scan in Detective Vision.	我需要更多情报。我应该用侦探模式扫描。
+A9_GEN_LockedDoorNudge_WILCO_010	操作提示/A9_GEN_LockedDoorNudge	狱警威尔科克斯	Hey, get away from there.	嘿，离那里远点。
+A9_GEN_LockedDoorNudge_KOHRT_010	操作提示/A9_GEN_LockedDoorNudge	狱警科尔	Where d'you think you're going?	你想去哪？
+A9_GEN_LockedDoorNudge_WILCO_020	操作提示/A9_GEN_LockedDoorNudge	狱警威尔科克斯	Turn around, inmate.	转过身去，囚犯。
+A9_GEN_LockedDoorNudge_KOHRT_020	操作提示/A9_GEN_LockedDoorNudge	狱警科尔	Door's closed for a reason.	门关着是有原因的。
+A9_GEN_LockedDoorNudge_WILCO_030	操作提示/A9_GEN_LockedDoorNudge	狱警威尔科克斯	Door's closed.	门关了。
+A9_GEN_LockedDoorNudge_KOHRT_030	操作提示/A9_GEN_LockedDoorNudge	狱警科尔	Turn around, and walk away.	转过身，走开。
+A9_GEN_LockedDoorNudge_WILCO_040	操作提示/A9_GEN_LockedDoorNudge	狱警威尔科克斯	"What part of ""off limits"" do you not understand?"	“禁止入内”，你哪个字听不懂？
+A9_GEN_LockedDoorNudge_KOHRT_040	操作提示/A9_GEN_LockedDoorNudge	狱警科尔	Curiosity landed the cat in the infirmary for three weeks, inmate.	好奇心让猫在医务室躺了三个星期，囚犯。
+A9_ANY_GenericNudges_YouGotTwoHands_BATMN_010	操作提示/A9_ANY_GenericNudges_YouGotTwoHands	蝙蝠侠	If I hold the lever with one hand, I can throw the Batarang with the other.	我可以用一只手拉住拉杆，另一只手投出蝙蝠镖。
+A9_ANY_GenericNudges_YouGotTwoHands_BATMN_020	操作提示/A9_ANY_GenericNudges_YouGotTwoHands	蝙蝠侠	I can hold the lever in place with one hand and throw the Batarang with the other.	我可以一只手固定拉杆，另一只手投出蝙蝠镖。
+A9_ANY_GenericNudges_YouGotTwoHands_BATMN_030	操作提示/A9_ANY_GenericNudges_YouGotTwoHands	蝙蝠侠	I only need one hand to throw the Batarang. I can hold a lever with the other.	我投蝙蝠镖只需要一只手。我可以用另一只手拉住拉杆。
+A9_ANY_GenericNudges_BackupGeneratorScan_BATMN_010	操作提示/A9_ANY_GenericNudges_BackupGeneratorScan	蝙蝠侠	I’ll scan the backup generator in detective vision.	我用侦探模式扫描备用发电机。
+A9_ANY_GenericNudges_BackupGeneratorScan_BATMN_020	操作提示/A9_ANY_GenericNudges_BackupGeneratorScan	蝙蝠侠	I can scan this backup generator using detective vision.	我可以用侦探模式扫描这台备用发电机。
+A9_ANY_GenericNudges_BackupGeneratorScan_BATMN_030	操作提示/A9_ANY_GenericNudges_BackupGeneratorScan	蝙蝠侠	In detective vision, I’ll be able to scan the backup generator.	在侦探模式下，我就能扫描备用发电机。
+A9_ANY_UnlockAchievementBeforeBatclaw_BATMN_010	操作提示/A9_ANY_UnlockAchievementBeforeBatclaw	蝙蝠侠	Didn't even need a gadget to find this one.	找这个，连装备都用不着。
+A9_ANY_CombatNudges_UnarmedStrikeFirst_BATMN_010	战斗提示/A9_ANY_CombatNudges_UnarmedStrikeFirst	蝙蝠侠	I'll have the advantage by striking first.	先出手，我就能占上风。
+A9_ANY_CombatNudges_UnarmedStrikeFirst_BATMN_020	战斗提示/A9_ANY_CombatNudges_UnarmedStrikeFirst	蝙蝠侠	If I strike first, I can control the fight.	如果我先出手，就能掌控战局。
+A9_ANY_CombatNudges_UnarmedStrikeFirst_BATMN_030	战斗提示/A9_ANY_CombatNudges_UnarmedStrikeFirst	蝙蝠侠	I can catch them in a combo by striking first.	先出手，我就能用连击缠住他们。
+A9_ANY_CombatNudges_UnarmedUseCombo_BATMN_010	战斗提示/A9_ANY_CombatNudges_UnarmedUseCombo	蝙蝠侠	I'll keep them staggered if I time my punches.	把握好出拳时机，我就能让他们一直站不稳。
+A9_ANY_CombatNudges_UnarmedUseCombo_BATMN_020	战斗提示/A9_ANY_CombatNudges_UnarmedUseCombo	蝙蝠侠	They can't react if I time my punches right.	我把握好出拳时机，他们就来不及反应。
+A9_ANY_CombatNudges_UnarmedUseCombo_BATMN_030	战斗提示/A9_ANY_CombatNudges_UnarmedUseCombo	蝙蝠侠	If I time my punches right, I'll control the fight.	把握好出拳时机，我就能掌控战局。
+A9_ANY_CombatNudges_UnarmedCounter_BATMN_010	战斗提示/A9_ANY_CombatNudges_UnarmedCounter	蝙蝠侠	These amateurs telegraph every move. I can counter them easily.	这些外行，每一招都让人提前看穿。我能轻松反击他们。
+A9_ANY_CombatNudges_UnarmedCounter_BATMN_020	战斗提示/A9_ANY_CombatNudges_UnarmedCounter	蝙蝠侠	I can send them reeling with a well-timed counter.	反击的时机抓准了，我就能让他们踉跄后退。
+A9_ANY_CombatNudges_UnarmedCounter_BATMN_030	战斗提示/A9_ANY_CombatNudges_UnarmedCounter	蝙蝠侠	When they punch, a counter will send them off balance.	他们出拳时，反击能让他们失去平衡。
+A9_ANY_CombatNudges_AmoredCapeStun_BATMN_010	战斗提示/A9_ANY_CombatNudges_AmoredCapeStun	蝙蝠侠	I'll stun them with my cape and break down their armor.	我用披风击晕他们，再打碎他们的护甲。
+A9_ANY_CombatNudges_AmoredCapeStun_BATMN_020	战斗提示/A9_ANY_CombatNudges_AmoredCapeStun	蝙蝠侠	That armor will break with successive hits. I'll stun them with my cape.	连续击打就能打碎那身护甲。我先用披风击晕他们。
+A9_ANY_CombatNudges_AmoredCapeStun_BATMN_030	战斗提示/A9_ANY_CombatNudges_AmoredCapeStun	蝙蝠侠	I can dizzy them with a swing of my cape, then punch through their armor.	我可以挥动披风让他们晕眩，再打穿他们的护甲。
+A9_ANY_CombatNudges_KnivesHeadDodge_BATMN_010	战斗提示/A9_ANY_CombatNudges_KnivesHeadDodge	蝙蝠侠	They slice fast, but I dodge faster.	他们挥刀很快，但我躲得更快。
+A9_ANY_CombatNudges_KnivesHeadDodge_BATMN_020	战斗提示/A9_ANY_CombatNudges_KnivesHeadDodge	蝙蝠侠	I'll weave through their knives then counterattack.	我在刀锋间闪身，然后反击。
+A9_ANY_CombatNudges_KnivesHeadDodge_BATMN_030	战斗提示/A9_ANY_CombatNudges_KnivesHeadDodge	蝙蝠侠	I'll dodge their knives then counterattack.	我先躲开他们的刀，再反击。
+A9_ANY_CombatNudges_RiotShieldCharge_BATMN_010	战斗提示/A9_ANY_CombatNudges_RiotShieldCharge	蝙蝠侠	I can stun them with my cape, charge, and attack from behind.	我可以用披风击晕他们，冲过去，再从背后攻击。
+A9_ANY_CombatNudges_RiotShieldCharge_BATMN_020	战斗提示/A9_ANY_CombatNudges_RiotShieldCharge	蝙蝠侠	Their shields leave them exposed from behind. I can swing my cape then charge them.	他们拿着盾牌，背后却毫无防护。我可以挥动披风，再朝他们冲过去。
+A9_ANY_CombatNudges_RiotShieldCharge_BATMN_030	战斗提示/A9_ANY_CombatNudges_RiotShieldCharge	蝙蝠侠	I can charge at them after swinging my cape, then attack from behind.	挥动披风之后，我可以朝他们冲过去，从背后攻击。
+A9_ANY_CombatNudges_StunBatonLeapOver_BATMN_010	战斗提示/A9_ANY_CombatNudges_StunBatonLeapOver	蝙蝠侠	Their batons have reach. I'll leap over and attack from behind.	他们的电击棒够得远。我跳过去，从背后攻击。
+A9_ANY_CombatNudges_StunBatonLeapOver_BATMN_020	战斗提示/A9_ANY_CombatNudges_StunBatonLeapOver	蝙蝠侠	I can't get past their stun batons, but I can leap over and attack from behind.	我突破不了他们的电击棒，但可以跳过去，从背后攻击。
+A9_ANY_CombatNudges_StunBatonLeapOver_BATMN_030	战斗提示/A9_ANY_CombatNudges_StunBatonLeapOver	蝙蝠侠	Their batons can't stun me if I leap over. I'll attack them from behind.	跳过去，他们的电击棒就电不到我。我从背后攻击他们。
+A9_ANY_CombatNudges_SMGEvade_BATMN_010	战斗提示/A9_ANY_CombatNudges_SMGEvade	蝙蝠侠	My armor can't take much gunfire. I need to sidestep.	我的护甲挨不了多少子弹。我得往旁边闪。
+A9_ANY_CombatNudges_SMGEvade_BATMN_020	战斗提示/A9_ANY_CombatNudges_SMGEvade	蝙蝠侠	They're firing from the hip. I can sidestep their aim.	他们在腰射。往旁边闪，我就能避开他们的准星。
+A9_ANY_CombatNudges_SMGEvade_BATMN_030	战斗提示/A9_ANY_CombatNudges_SMGEvade	蝙蝠侠	If I sidestep, those bullets won't touch me.	只要往旁边闪，那些子弹就碰不到我。
+A9_ANY_PredatorNudges_StealthTakedown_BATMN_010	潜行提示/A9_ANY_PredatorNudges_StealthTakedown	蝙蝠侠	I can approach undetected from behind and take them down quietly.	我可以从背后悄悄接近，无声地击倒他们。
+A9_ANY_PredatorNudges_StealthTakedown_BATMN_020	潜行提示/A9_ANY_PredatorNudges_StealthTakedown	蝙蝠侠	I can sneak behind them and take them down.	我可以潜到他们背后，把他们击倒。
+A9_ANY_PredatorNudges_StealthTakedown_BATMN_030	潜行提示/A9_ANY_PredatorNudges_StealthTakedown	蝙蝠侠	I can take these guys down quietly if I sneak behind them.	只要潜到背后，我就能无声地击倒这些人。
+A9_ANY_PredatorNudges_GrateTakedown_BATMN_010	潜行提示/A9_ANY_PredatorNudges_GrateTakedown	蝙蝠侠	II'll use the floor grates. Catch them off guard.	我利用地板格栅。打他们个措手不及。
+A9_ANY_PredatorNudges_GrateTakedown_BATMN_020	潜行提示/A9_ANY_PredatorNudges_GrateTakedown	蝙蝠侠	They're not watching the grates. I can surprise them from below.	他们没留意格栅。我可以从下面偷袭他们。
+A9_ANY_PredatorNudges_GrateTakedown_BATMN_030	潜行提示/A9_ANY_PredatorNudges_GrateTakedown	蝙蝠侠	I can attack from below using the floor grates.	利用地板格栅，我可以从下面攻击。
+A9_ANY_PredatorNudges_VentTakedown_BATMN_010	潜行提示/A9_ANY_PredatorNudges_VentTakedown	蝙蝠侠	I can catch them off guard with an attack from the walls. I'll use the vents.	我可以从墙里出击，打他们个措手不及。我利用通风口。
+A9_ANY_PredatorNudges_VentTakedown_BATMN_020	潜行提示/A9_ANY_PredatorNudges_VentTakedown	蝙蝠侠	They're not watching the vents. I can surprise them from the walls.	他们没留意通风口。我可以从墙里偷袭他们。
+A9_ANY_PredatorNudges_VentTakedown_BATMN_030	潜行提示/A9_ANY_PredatorNudges_VentTakedown	蝙蝠侠	I can attack by surprise from the vents in the wall.	我可以从墙上的通风口发动偷袭。
+A9_ANY_PredatorNudges_PerchTakedown_BATMN_010	潜行提示/A9_ANY_PredatorNudges_PerchTakedown	蝙蝠侠	If I hang from a perch, I can take out an enemy below.	从制高点倒挂下去，我就能解决下方的敌人。
+A9_ANY_PredatorNudges_PerchTakedown_BATMN_020	潜行提示/A9_ANY_PredatorNudges_PerchTakedown	蝙蝠侠	I can attack from above if I hang from a perch.	倒挂在制高点上，我就能从上方攻击。
+A9_ANY_PredatorNudges_PerchTakedown_BATMN_030	潜行提示/A9_ANY_PredatorNudges_PerchTakedown	蝙蝠侠	They aren't looking up. I can attack by hanging from a perch.	他们没有抬头看。我可以从制高点倒挂下去攻击。
+A9_ANY_PredatorNudges_EscapeAndHide_BATMN_010	潜行提示/A9_ANY_PredatorNudges_EscapeAndHide	蝙蝠侠	I'll need cover if I'm spotted.	要是被发现，我得有掩体。
+A9_ANY_PredatorNudges_EscapeAndHide_BATMN_020	潜行提示/A9_ANY_PredatorNudges_EscapeAndHide	蝙蝠侠	They won't let up if I'm seen. I need to find cover.	一旦我被看见，他们就不会罢休。我得找掩体。
+A9_ANY_PredatorNudges_EscapeAndHide_BATMN_030	潜行提示/A9_ANY_PredatorNudges_EscapeAndHide	蝙蝠侠	If they spot me, I'll break their line of sight with cover.	要是被他们发现，我就利用掩体脱离他们的视线。
+A9_ANY_PredatorNudges_ShotIfSeen_BATMN_010	潜行提示/A9_ANY_PredatorNudges_ShotIfSeen	蝙蝠侠	I need to keep a low profile.	我得保持低调。
+A9_ANY_PredatorNudges_ShotIfSeen_BATMN_020	潜行提示/A9_ANY_PredatorNudges_ShotIfSeen	蝙蝠侠	I won't last long against those guns. Time for stealth.	面对那些枪，我撑不了多久。该潜行了。
+A9_ANY_PredatorNudges_ShotIfSeen_BATMN_030	潜行提示/A9_ANY_PredatorNudges_ShotIfSeen	蝙蝠侠	I need to stay out of their line of sight.	我得待在他们的视线之外。
+A9_ANY_PredatorNudges_ShotIfSeen_BATMN_040	潜行提示/A9_ANY_PredatorNudges_ShotIfSeen	蝙蝠侠	Taking guns head-on is suicide. I need to keep out of sight.	正面对抗枪械等于自杀。我得躲开他们的视线。
+A9_ANY_PredatorNudges_ShotIfSeen_BATMN_050	潜行提示/A9_ANY_PredatorNudges_ShotIfSeen	蝙蝠侠	I can't let them see me.	不能让他们看见我。
+A9_ANY_PredatorNudges_ShotIfSeen_BATMN_060	潜行提示/A9_ANY_PredatorNudges_ShotIfSeen	蝙蝠侠	They'll shoot on sight. Can't let them see me.	他们一看见我就会开枪。不能让他们看见我。
+A9_ANY_PredatorNudges_ShotIfSeen_BATMN_070	潜行提示/A9_ANY_PredatorNudges_ShotIfSeen	蝙蝠侠	They'll be hard to shake if I'm spotted. I'll keep out of sight.	我要是被发现，就很难甩掉他们。我得躲开他们的视线。
+A9_ANY_PredatorNudges_DetectiveVisionForEnemies_BATMN_010	潜行提示/A9_ANY_PredatorNudges_DetectiveVisionForEnemies	蝙蝠侠	Detective Vision can pick up the vital signs of hidden enemies.	侦探模式能探测到隐藏敌人的生命体征。
+A9_ANY_PredatorNudges_DetectiveVisionForEnemies_BATMN_020	潜行提示/A9_ANY_PredatorNudges_DetectiveVisionForEnemies	蝙蝠侠	There must be more on patrol. I can find them with Detective Vision.	巡逻的肯定还有别人。我可以用侦探模式找出他们。
+A9_ANY_PredatorNudges_DetectiveVisionForEnemies_BATMN_030	潜行提示/A9_ANY_PredatorNudges_DetectiveVisionForEnemies	蝙蝠侠	I can't see everyone here. Detective Vision will show their positions.	我看不到这里的所有人。侦探模式能显示他们的位置。
+A9_ANY_PredatorNudges_DetonateWall_BATMN_010	潜行提示/A9_ANY_PredatorNudges_DetonateWall	蝙蝠侠	If a patrol walks on the other side of this wall, I can take them down by destroying it with Explosive Gel.	如果有巡逻的人走到这面墙的另一侧，我用爆炸凝胶炸掉墙，就能击倒他们。
+A9_ANY_PredatorNudges_DetonateWall_BATMN_020	潜行提示/A9_ANY_PredatorNudges_DetonateWall	蝙蝠侠	This wall is weak. I can attack an enemy on the other side by destroying it with Explosive Gel.	这面墙很脆弱。用爆炸凝胶炸掉它，我就能攻击另一侧的敌人。
+A9_ANY_PredatorNudges_DetonateWall_BATMN_030	潜行提示/A9_ANY_PredatorNudges_DetonateWall	蝙蝠侠	If I destroy this wall with Explosive Gel, the debris will take out anyone on the other side.	我用爆炸凝胶炸掉这面墙，碎块就能击倒另一侧的人。
+A9_ANY_PredatorNudges_SonicBatarangDistract_BATMN_010	潜行提示/A9_ANY_PredatorNudges_SonicBatarangDistract	蝙蝠侠	I can distract them with the Sonic Batarang, then attack while their backs are turned.	我可以用音波蝙蝠镖引开他们，趁他们转过身时攻击。
+A9_ANY_PredatorNudges_SonicBatarangDistract_BATMN_020	潜行提示/A9_ANY_PredatorNudges_SonicBatarangDistract	蝙蝠侠	These guys have a tight formation. I can distract them with the Sonic Batarang.	这些人靠得很紧。我可以用音波蝙蝠镖引开他们。
+A9_ANY_PredatorNudges_SonicBatarangDistract_BATMN_030	潜行提示/A9_ANY_PredatorNudges_SonicBatarangDistract	蝙蝠侠	The Sonic Batarang will break these guys up. I can pick them off one by one.	音波蝙蝠镖能把这些人分开。我可以逐个解决他们。
+A9_ANY_PredatorNudges_Disruptor_BATMN_010	潜行提示/A9_ANY_PredatorNudges_Disruptor	蝙蝠侠	I can disarm those guys with the Disruptor then attack.	我可以用干扰器废掉他们的武器，再攻击。
+A9_ANY_PredatorNudges_Disruptor_BATMN_020	潜行提示/A9_ANY_PredatorNudges_Disruptor	蝙蝠侠	The Disruptor will jam their guns.	干扰器能让他们的枪卡壳。
+A9_ANY_PredatorNudges_Disruptor_BATMN_030	潜行提示/A9_ANY_PredatorNudges_Disruptor	蝙蝠侠	If I jam their guns with the Disruptor, I'll have a window for a frontal attack.	用干扰器让他们的枪卡壳，我就有机会正面攻击。
+A9_ANY_PredatorNudges_DestroyJammer_BATMN_010	潜行提示/A9_ANY_PredatorNudges_DestroyJammer	蝙蝠侠	Detective Vision's jammed. I can fix it by taking out the guard with the antenna.	侦探模式受到了干扰。我解决那个带天线的守卫，就能恢复。
+A9_ANY_PredatorNudges_DestroyJammer_BATMN_020	潜行提示/A9_ANY_PredatorNudges_DestroyJammer	蝙蝠侠	That guy's antenna is jamming Detective Vision. I need to take him out.	那家伙的天线在干扰侦探模式。我得解决他。
+A9_ANY_PredatorNudges_DestroyJammer_BATMN_030	潜行提示/A9_ANY_PredatorNudges_DestroyJammer	蝙蝠侠	If I take out the guard with the antenna, I can use Detective Vision again.	解决那个带天线的守卫，我就能重新使用侦探模式。
+A9_ANY_PredatorNudges_ThermalVisors_BATMN_010	潜行提示/A9_ANY_PredatorNudges_ThermalVisors	蝙蝠侠	Those thermal visors will give me away, no matter how dark the room.	不管房间多暗，那些热成像护目镜都会让我暴露。
+A9_ANY_PredatorNudges_ThermalVisors_BATMN_020	潜行提示/A9_ANY_PredatorNudges_ThermalVisors	蝙蝠侠	Thermal visors. Those patrols can see me in the dark.	热成像护目镜。那些巡逻的人能在黑暗中看见我。
+A9_ANY_PredatorNudges_ThermalVisors_BATMN_030	潜行提示/A9_ANY_PredatorNudges_ThermalVisors	蝙蝠侠	If I stay on a single perch, those patrols will see me with their thermal visors.	如果一直待在同一个制高点，巡逻的人会用热成像护目镜发现我。
+A9_ANY_PredatorNudges_PrioritizeSnipers_BATMN_010	潜行提示/A9_ANY_PredatorNudges_PrioritizeSnipers	蝙蝠侠	I'll take control of the area if I take out the snipers first.	先解决狙击手，我就能控制这片区域。
+A9_ANY_PredatorNudges_PrioritizeSnipers_BATMN_020	潜行提示/A9_ANY_PredatorNudges_PrioritizeSnipers	蝙蝠侠	Snipers can see the whole area. I need to take them down first.	狙击手能看见整片区域。我得先击倒他们。
+A9_ANY_PredatorNudges_PrioritizeSnipers_BATMN_030	潜行提示/A9_ANY_PredatorNudges_PrioritizeSnipers	蝙蝠侠	Those snipers will compromise my position. They need to go down first.	那些狙击手会暴露我的位置。得先击倒他们。
+A9_ANY_PredatorNudges_PerchBombs_BATMN_010	潜行提示/A9_ANY_PredatorNudges_PerchBombs	蝙蝠侠	If I land on that perch, the proximity bomb will explode.	如果我落在那个制高点上，感应炸弹就会爆炸。
+A9_ANY_PredatorNudges_PerchBombs_BATMN_020	潜行提示/A9_ANY_PredatorNudges_PerchBombs	蝙蝠侠	Someone placed a proximity bomb on that perch.	有人在那个制高点上放了感应炸弹。
+A9_ANY_PredatorNudges_PerchBombs_BATMN_030	潜行提示/A9_ANY_PredatorNudges_PerchBombs	蝙蝠侠	Proximity bombs on the perches. They'll blow up if I land nearby.	制高点上有感应炸弹。我落在附近，它们就会爆炸。
+D1_YRD_RPGTownPOI_FacloneEavesdrop_MATCH_010	马龙在各处的观察/D1_YRD_RPGTownPOI_FacloneEavesdrop	马龙	What's Falcone doing with Blackgate's head of security? If I'm going to listen in, I'll need to get closer.	法尔科内跟黑门监狱的安保主管在干什么？要想偷听，我得靠近点。
+A9_GEN_RPGTownPOI_BenTurnerCell_MATCH_010	马龙在各处的观察/A9_GEN_RPGTownPOI_BenTurnerCell	马龙	This cell belongs to Ben Turner... Bronze Tiger. Penguin forced him to fight me during the last prison break. Turner's dangerous, but he's no criminal. He could be useful.	这间牢房是本·特纳的……青铜虎。上次越狱的时候，企鹅人逼他跟我打过。特纳很危险，但他不是罪犯。他可能用得上。
+A9_MAX_RPGTownPOI_PenguinCell_MATCH_010	马龙在各处的观察/A9_MAX_RPGTownPOI_PenguinCell	马龙	The Penguin's old cell. Cobblepot walked free after he turned state's evidence on Falcone. Who knows how many schemes he cooked up in here.	企鹅人以前的牢房。科波特转做污点证人指证法尔科内，然后就自由了。谁知道他在这里策划过多少阴谋。
+A9_GEN_RPGTownPOI_CommonRoom_MATCH_010	马龙在各处的观察/A9_GEN_RPGTownPOI_CommonRoom	马龙	TYGER Security took control of Blackgate this year. I don't know much about them, but they're a new private security firm with connections to a city planner named Quincy Sharpe.	TYGER安保今年接管了黑门监狱。我对他们了解不多，只知道这是家新的私人安保公司，跟一个叫昆西·夏普的城市规划官有关系。
+A9_ANY_RPGTownPOI_SecurityCamera_MATCH_010	马龙在各处的观察/A9_ANY_RPGTownPOI_SecurityCamera	马龙	I don't have the cover of night to hide my tracks here. I need to walk, talk, and act like a convict.	在这里没有夜色替我掩护行踪。我走路，说话，做事，都得像个囚犯。
+A9_GEN_RPGTownPOI_CommonRoomTV_MATCH_010	马龙在各处的观察/A9_GEN_RPGTownPOI_CommonRoomTV	马龙	Cuz of Batman, Shrike became a martyr. I hope Mr. Malone can undo the damage.	因为蝙蝠侠，伯劳鸟成了殉道者。但愿马龙先生能弥补损失。
+D1_GEN_RPGTownPOI_BrandenYardAccess_MATCH_010	马龙在各处的观察/D1_GEN_RPGTownPOI_BrandenYardAccess	马龙	Howard Branden. The GCPD puke who tried to hunt down Batman last Christmas. He's not the only dirty ex-cop TYGER has on their payroll.	霍华德·布兰登。去年圣诞节想猎杀蝙蝠侠的GCPD败类。TYGER花钱养的黑警可不止他一个。
+A9_YRD_RPGTownPOI_FerrisBoyle_MATCH_010	马龙在各处的观察/A9_YRD_RPGTownPOI_FerrisBoyle	马龙	"Bruce Wayne's old rival Ferris Boyle. Doing hard time for kidnapping Victor Fries's wife Nora. So much for the ""People"" Company."	布鲁斯·韦恩的老对头费里斯·博伊尔。因为绑架维克托·弗莱斯的妻子诺拉，正在坐牢。什么“人民的”公司，不过如此。
+A9_YRD_RPGTownPOI_IanChase_MATCH_010	马龙在各处的观察/A9_YRD_RPGTownPOI_IanChase	马龙	Ian Chase. Mobster and high society type, not to mention a remorseless murderer and a coward. He might deserve worse than Blackgate.	伊恩·蔡斯。既混黑帮，又混上流社会，更是个毫无悔意的杀人犯和懦夫。关在黑门监狱，也许还便宜他了。
+A9_YRD_RPGTownPOI_AndrewCarter_MATCH_010	马龙在各处的观察/A9_YRD_RPGTownPOI_AndrewCarter	马龙	Andrew Carter. A Venom-fueled member of Bane's militia, until Batman put him away for murder. A lot less dangerous now that he's off that drug.	安德鲁·卡特。贝恩民兵的一员，靠毒液增强体能，后来蝙蝠侠以谋杀罪把他送进了监狱。戒了那种药，他就没那么危险了。
+A9_YRD_RPGTownPOI_GymBlocker_MATCH_010	马龙在各处的观察/A9_YRD_RPGTownPOI_GymBlocker	马龙	These inmates will risk death to protect their rep. I can't risk causing trouble. I better steer clear.	这些囚犯为了保住名声，连死都不怕。我不能冒险惹事。我还是躲远点好。
+D2_YRD_RPGTownPOI_BasilicoYard_MATCH_010	马龙在各处的观察/D2_YRD_RPGTownPOI_BasilicoYard	马龙	This loudmouth wasn't preaching when I first got here. Now he's drawn a crowd. The Rats' influence must be growing.	我刚来的时候，这个大嗓门还没在布道。现在他都有一群听众了。老鼠的影响力肯定在扩大。
+A9_GEN_RPGTownPOI_WardenLibrary_MATCH_010	马龙在各处的观察/A9_GEN_RPGTownPOI_WardenLibrary	马龙	Martin Joseph was always in over his head. No wonder he didn't last long as Warden.	马丁·约瑟夫一直力不从心。难怪他这个典狱长没当多久。
+A9_MAX_RPGTownPOI_MaxSecSign_MATCH_010	马龙在各处的观察/A9_MAX_RPGTownPOI_MaxSecSign	马龙	Maximum Security. The Falcone family's holed up in that wing of the prison.	最高戒备区。法尔科内家族就盘踞在监狱的那一侧。
+A9_ADM_RPGTownPOI_AdminSign_MATCH_010	马龙在各处的观察/A9_ADM_RPGTownPOI_AdminSign	马龙	TYGER Adminstration. Bolton's keeping an eye on every inmate he can. Including me.	TYGER行政区。博尔顿在盯着每一个他盯得过来的囚犯。包括我。
+A9_ROW_RPGTownPOI_DeathRowSign_MATCH_010	马龙在各处的观察/A9_ROW_RPGTownPOI_DeathRowSign	马龙	Death Row. TYGER' threw the Rats into the most brutal wing of the prison.	死囚区。TYGER把老鼠扔进了监狱里最残酷的区域。
+A9_GDN_RPGTownPOI_GardenSign_MATCH_010	马龙在各处的观察/A9_GDN_RPGTownPOI_GardenSign	马龙	The Garden leads to Blackgate's Arkham Ward...and TYGER's new Head of Psychiatry, Dr. Jonathan Crane.	花园通往黑门监狱的阿卡姆病区……还有TYGER新任的精神科主任，乔纳森·克莱恩医生。
+A9_AW_RPGTownPOI_BalconySnipers_MATCH_010	马龙在各处的观察/A9_AW_RPGTownPOI_BalconySnipers	马龙	These snipers could take me down fast. I better behave myself...least when I'm out in the open.	这些狙击手能很快把我放倒。我最好规矩点……至少在空旷的地方。
+A9_ANY_RPGTownPOI_Gargoyles_MATCH_010	马龙在各处的观察/A9_ANY_RPGTownPOI_Gargoyles	马龙	Gargoyles. Lucky me.	石像鬼。算我走运。
+A9_YRD_RPGTownPOI_YardBird_MATCH_010	马龙在各处的观察/A9_YRD_RPGTownPOI_YardBird	马龙	Bird. Batman had a dust up with him last Christmas. Glad to see GCPD put him where he belongs.	伯德。去年圣诞节，蝙蝠侠跟他干过一架。很高兴看到GCPD把他关到了该待的地方。
+A9_GEN_RPGTownPOI_SolitarySign_MATCH_010	马龙在各处的观察/A9_GEN_RPGTownPOI_SolitarySign	马龙	Solitary wing. Blackgate's most notorious inmates are locked away there.	禁闭区。黑门监狱最臭名昭著的囚犯都锁在那里。
+A9_ANY_CombatChallenge_Intro_BATMN_010	挑战开场/A9_ANY_CombatChallenge_Intro	蝙蝠侠	Let's go.	来吧。
+A9_ANY_CombatChallenge_Intro_BATMN_020	挑战开场/A9_ANY_CombatChallenge_Intro	蝙蝠侠	You're not up for this.	你们不是对手。
+A9_ANY_CombatChallenge_Intro_BATMN_030	挑战开场/A9_ANY_CombatChallenge_Intro	蝙蝠侠	You started this fight. I'll end it.	这一架是你们挑起的。由我来结束。
+A9_ANY_CombatChallenge_Intro_BATMN_040	挑战开场/A9_ANY_CombatChallenge_Intro	蝙蝠侠	Stand down...or else.	退下……否则后果自负。
+A9_ANY_CombatChallenge_Intro_BATMN_050	挑战开场/A9_ANY_CombatChallenge_Intro	蝙蝠侠	You look scared. Trust your instincts.	你们看起来很害怕。相信你们的直觉。
+A9_ANY_CombatChallenge_Intro_BATMN_060	挑战开场/A9_ANY_CombatChallenge_Intro	蝙蝠侠	You're a stain on Gotham.	你们是哥谭的污点。
+A9_ANY_CombatChallenge_Intro_BATMN_070	挑战开场/A9_ANY_CombatChallenge_Intro	蝙蝠侠	Ready to lose?	准备好输了吗？
+A9_ANY_CombatChallenge_Intro_BATMN_080	挑战开场/A9_ANY_CombatChallenge_Intro	蝙蝠侠	Stop talking. Start running.	别说了。快跑吧。
+A9_ANY_CombatChallenge_Intro_BATMN_090	挑战开场/A9_ANY_CombatChallenge_Intro	蝙蝠侠	There's still time to back down.	现在退下还来得及。
+A9_ANY_CombatChallenge_Intro_BATMN_100	挑战开场/A9_ANY_CombatChallenge_Intro	蝙蝠侠	You've committed your last crime.	你们再也没有机会犯罪了。
+A9_ANY_CombatChallenge_Intro_BATMN_110	挑战开场/A9_ANY_CombatChallenge_Intro	蝙蝠侠	I'll give you the fight you're looking for.	你们想打架，我奉陪。
+A9_ANY_PredatorChallenge_Intro_BATMN_010	挑战开场/A9_ANY_PredatorChallenge_Intro	蝙蝠侠	They'll never see me coming.	他们不会发现我的。
+A9_ANY_PredatorChallenge_Intro_BATMN_020	挑战开场/A9_ANY_PredatorChallenge_Intro	蝙蝠侠	They're going down.	他们输定了。
+A9_ANY_PredatorChallenge_Intro_BATMN_030	挑战开场/A9_ANY_PredatorChallenge_Intro	蝙蝠侠	They can't shoot what they can't see.	他们看不见的东西，就打不中。
+A9_ANY_PredatorChallenge_Intro_BATMN_040	挑战开场/A9_ANY_PredatorChallenge_Intro	蝙蝠侠	I'll make this quick.	我会速战速决。
+A9_ANY_PredatorChallenge_Intro_BATMN_050	挑战开场/A9_ANY_PredatorChallenge_Intro	蝙蝠侠	Time to say goodnight.	该说晚安了。
+A9_ANY_PredatorChallenge_Intro_BATMN_060	挑战开场/A9_ANY_PredatorChallenge_Intro	蝙蝠侠	Guns won't help them.	枪帮不了他们。
+A9_ANY_PredatorChallenge_Intro_BATMN_070	挑战开场/A9_ANY_PredatorChallenge_Intro	蝙蝠侠	I strike from the shadows.	我从暗影中出击。
+A9_ANY_PredatorChallenge_Intro_BATMN_080	挑战开场/A9_ANY_PredatorChallenge_Intro	蝙蝠侠	They can't hide from me.	他们躲不过我。
+A9_ANY_PredatorChallenge_Intro_BATMN_090	挑战开场/A9_ANY_PredatorChallenge_Intro	蝙蝠侠	I'll take them apart one by one.	我会逐个解决他们。
+A9_ANY_PredatorChallenge_Intro_BATMN_100	挑战开场/A9_ANY_PredatorChallenge_Intro	蝙蝠侠	Outclassed and outmatched.	他们不够格，也不是对手。
+A9_ANY_PredatorChallenge_Intro_BATMN_110	挑战开场/A9_ANY_PredatorChallenge_Intro	蝙蝠侠	Those guns won't protect them.	那些枪保护不了他们。
+A9_ANY_Collectible_RatKingIdolPartOneBeforeReveal_BATMN_010	首次发现收集品/A9_ANY_Collectible_RatKingIdolPartOneBeforeReveal	蝙蝠侠	A Rat sculpture.	一尊老鼠雕像。
+A9_ANY_Collectible_RatKingIdolPartOneAfterReveal_BATMN_010	首次发现收集品/A9_ANY_Collectible_RatKingIdolPartOneAfterReveal	蝙蝠侠	A Rat King sculpture.	一尊鼠王雕像。
+A9_ANY_Collectible_RatKingIdolPartTwo_ALFRD_010	首次发现收集品/A9_ANY_Collectible_RatKingIdolPartTwo	阿尔弗雷德	Not quite a Golden Calf, but an idol is an idol.	算不上金牛犊，但神像终归是神像。
+A9_ANY_Collectible_RatKingIdolPartTwo_BATMN_020	首次发现收集品/A9_ANY_Collectible_RatKingIdolPartTwo	蝙蝠侠	Or a waypoint for the Rats to meet up. I'll destroy any I find.	也可能是老鼠们碰头的路标。我见到就会毁掉。
+A9_ANY_Collectible_FirstRatMapPartOneBlackgate_BATMN_010	首次发现收集品/A9_ANY_Collectible_FirstRatMapPartOneBlackgate	蝙蝠侠	A partial map of Blackgate.	黑门监狱的部分地图。
+A9_ANY_Collectible_FirstRatMapPartOneBowery_BATMN_010	首次发现收集品/A9_ANY_Collectible_FirstRatMapPartOneBowery	蝙蝠侠	A map of the Bowery.	包厘街的地图。
+A9_ANY_Collectible_FirstRatMapPartOneMAX_BATMN_010	首次发现收集品/A9_ANY_Collectible_FirstRatMapPartOneMAX	蝙蝠侠	A map of Max Security.	最高戒备区的地图。
+A9_ANY_Collectible_FirstRatMapPartOneROW_BATMN_010	首次发现收集品/A9_ANY_Collectible_FirstRatMapPartOneROW	蝙蝠侠	A map of Death Row	死囚区的地图。
+A9_ANY_Collectible_FirstRatMapPartOneAW_BATMN_010	首次发现收集品/A9_ANY_Collectible_FirstRatMapPartOneAW	蝙蝠侠	A map of Arkham Ward.	阿卡姆病区的地图。
+A9_ANY_Collectible_FirstRatMapPartOneSHP_BATMN_010	首次发现收集品/A9_ANY_Collectible_FirstRatMapPartOneSHP	蝙蝠侠	A map of the Liberty Ship.	自由轮的地图。
+A9_ANY_Collectible_FirstRatMapPartTwo_BATMN_010	首次发现收集品/A9_ANY_Collectible_FirstRatMapPartTwo	蝙蝠侠	I can scan this with Detective Vision.	我可以用侦探模式扫描它。
+A9_ANY_Collectible_FirstRatMapPartThree_ALFRD_010	首次发现收集品/A9_ANY_Collectible_FirstRatMapPartThree	阿尔弗雷德	Defaced by the Rats, as expected.	不出所料，被老鼠们涂画过。
+A9_ANY_Collectible_FirstRatMapPartThree_BATMN_020	首次发现收集品/A9_ANY_Collectible_FirstRatMapPartThree	蝙蝠侠	These markings could be codes for drop sites.	这些标记可能是投放地点的暗号。
+A9_ANY_Collectible_FirstRatMapPartThree_ALFRD_030	首次发现收集品/A9_ANY_Collectible_FirstRatMapPartThree	阿尔弗雷德	I'll add them to your map, sir.	我会把它们加到您的地图上，先生。
+A9_ANY_Collectible_StDumasSigilPartOne_BATMN_010	首次发现收集品/A9_ANY_Collectible_StDumasSigilPartOne	蝙蝠侠	This symbol...	这个符号……
+A9_ANY_Collectible_StDumasSigilPartOne_BATMN_020	首次发现收集品/A9_ANY_Collectible_StDumasSigilPartOne	蝙蝠侠	I can scan and reconstruct it in Detective Vision.	我可以用侦探模式扫描并还原它。
+A9_ANY_Collectible_StDumasSigilPartTwoA_ALFRD_010	首次发现收集品/A9_ANY_Collectible_StDumasSigilPartTwoA	阿尔弗雷德	Quite a find! Cyrus Pinkney documented several at the turn of the century but lost his notes in a fire. I thought them a figment of his imagination.	了不起的发现！赛勒斯·平克尼在世纪之交记录过几枚，但笔记毁于一场火灾。我还以为那是他凭空想象出来的。
+A9_ANY_Collectible_StDumasSigilPartTwoA_BATMN_020	首次发现收集品/A9_ANY_Collectible_StDumasSigilPartTwoA	蝙蝠侠	It's too old for the Rat King.	它太古老了，不会是鼠王的。
+A9_ANY_Collectible_StDumasSigilPartTwoA_ALFRD_030	首次发现收集品/A9_ANY_Collectible_StDumasSigilPartTwoA	阿尔弗雷德	Regardless, I'll send these to Gotham University, courtesy of the Wayne Foundation. Perhaps we'll uncover deeper mysteries in Blackgate than what's in the dinner meat.	不管怎样，我会以韦恩基金会的名义，把它们送到哥谭大学。或许在黑门监狱，我们能揭开比晚餐那块肉的成分更深奥的谜团。
+A9_ANY_Collectible_StDumasSigilPartTwoA_BATMN_040	首次发现收集品/A9_ANY_Collectible_StDumasSigilPartTwoA	蝙蝠侠	All right. I'll send any more that I find.	好。再找到，我就发给你。
+A9_ANY_Collectible_StDumasSigilPartTwoA_ALFRD_050	首次发现收集品/A9_ANY_Collectible_StDumasSigilPartTwoA	阿尔弗雷德	Thrilling, sir.	真叫人激动，先生。
+A9_ANY_Collectible_StDumasSigilPartTwoB_ALFRD_010	首次发现收集品/A9_ANY_Collectible_StDumasSigilPartTwoB	阿尔弗雷德	Quite a find! That's as old as Blackgate Island itself.	了不起的发现！它和黑门岛本身一样古老。
+A9_ANY_Collectible_FirstPatientInterviewTape_BATMN_010	首次发现收集品/A9_ANY_Collectible_FirstPatientInterviewTape	蝙蝠侠	A tape with interviews from patient sessions.	一盘病人谈话治疗的录音带。
+A9_ANY_Collectible_FirstPatientInterviewTape_ALFRD_020	首次发现收集品/A9_ANY_Collectible_FirstPatientInterviewTape	阿尔弗雷德	Needless to say, listening to this will run foul of medical ethics.	不用说，听这个有违医学伦理。
+A9_ANY_Collectible_FirstPatientInterviewTape_BATMN_030	首次发现收集品/A9_ANY_Collectible_FirstPatientInterviewTape	蝙蝠侠	This is an investigation, Alfred. I need all the info I can get.	这是调查，阿尔弗雷德。能弄到的情报我都需要。
+A9_ANY_DestroyFirstRKR_MATCH_010	首次发现收集品/A9_ANY_DestroyFirstRKR	马龙	Rat King propaganda.	鼠王的宣传。
+A9_ANY_DestroyFirstRKR_MATCH_020	首次发现收集品/A9_ANY_DestroyFirstRKR	马龙	Better destroy any of these I find.	我再找到这种东西，最好都毁掉。
+A9_ANY_DestroyFirstRKIdol_MATCH_010	首次发现收集品/A9_ANY_DestroyFirstRKIdol	马龙	A Rat King sculpture.	一尊鼠王雕像。
+A9_ANY_DestroyFirstRKIdol_MATCH_020	首次发现收集品/A9_ANY_DestroyFirstRKIdol	马龙	Might signify a meet-up point. If I find more, I'll break 'em.	可能标着碰头的地点。再找到，我就把它们都砸了。
+A9_ANY_FindFirstSDCard_MATCH_010	首次发现收集品/A9_ANY_FindFirstSDCard	马龙	An SD Card. I got nothin' that'll read this now.	一张SD卡。我现在没有能读它的东西。
+A9_ANY_FindFirstSDCard_BATMN_010	首次发现收集品/A9_ANY_FindFirstSDCard	蝙蝠侠	An SD card.	一张SD卡。
+A9_ANY_FindFirstSDCard_MATCH_020	首次发现收集品/A9_ANY_FindFirstSDCard	马龙	Better come back as The Bat.	最好以蝙蝠的身份再来。
+A9_ANY_FindFirstSDCard_BATMN_020	首次发现收集品/A9_ANY_FindFirstSDCard	蝙蝠侠	I can insert this into my gauntlet.	我可以把它插进臂铠。
+A9_ANY_FindFirstRatMap_MATCH_010	首次发现收集品/A9_ANY_FindFirstRatMap	马龙	Alfred can archive this if The Bat scans it.	要是蝙蝠扫描了它，阿尔弗雷德就能归档。
+A9_ANY_FindFirstRatMap_MATCH_020	首次发现收集品/A9_ANY_FindFirstRatMap	马龙	I'll come back to it.	我回头再来。
+A9_ANY_Collectible_FirstRatMapPartOneGotham_BATMN_010	首次发现收集品/A9_ANY_Collectible_FirstRatMapPartOneGotham	蝙蝠侠	Partial map of Gotham.	哥谭的部分地图。
+A9_BAT_SuitUp_StartUp_COMPY_010	换装/A9_BAT_SuitUp_StartUp	蝙蝠电脑	Biometric signature required.	需要生物特征验证。
+A9_BAT_SuitUp_BatsuitDeploy_COMPY_010	换装/A9_BAT_SuitUp_BatsuitDeploy	蝙蝠电脑	Suitup sequence initiated. Batsuit ready.	着装程序已启动。蝙蝠战衣准备就绪。
+A9_BAT_SuitUp_BatCowlDeploy_COMPY_010	换装/A9_BAT_SuitUp_BatCowlDeploy	蝙蝠电脑	Please equip cowl.	请戴上头罩。
+A9_BAT_SuitUp_BatsuitComplete_COMPY_010	换装/A9_BAT_SuitUp_BatsuitComplete	蝙蝠电脑	Batsuit calibration complete. Welcome, Batman.	蝙蝠战衣校准完成。欢迎，蝙蝠侠。
+A9_BAT_SuitUp_MatchesSuit_COMPY_010	换装/A9_BAT_SuitUp_MatchesSuit	蝙蝠电脑	Disguise prepared: Irving Malone. Batman, please remove your cowl.	伪装已备妥：欧文·马龙。蝙蝠侠，请摘下头罩。
+A9_BAT_SuitUp_MatchesSuitEquip_COMPY_010	换装/A9_BAT_SuitUp_MatchesSuitEquip	蝙蝠电脑	Please equip disguise.	请穿戴伪装。
+A9_BAT_SuitUp_MatchesFinish_COMPY_010	换装/A9_BAT_SuitUp_MatchesFinish	蝙蝠电脑	Disguise complete. Goodbye, Mister Malone.	伪装完成。再见，马龙先生。
+A9_ANY_MissionStatement_BATMN_010	蝙蝠侠的独白/A9_ANY_MissionStatement	蝙蝠侠	This Rat cult spreads through Gotham like a plague. I have to stop it, even if it consumes me.	这个老鼠教团像瘟疫一样在哥谭蔓延。我必须阻止它，哪怕它会吞噬我。
+A9_ANY_MissionStatement_RATKG_010	蝙蝠侠的独白/A9_ANY_MissionStatement	鼠王	A corrupt system has failed you. Are you not angry?! Bite back!	腐败的体制辜负了你们。你们不愤怒吗？！咬回去！
+A9_ANY_MissionStatement_HARVY_010	蝙蝠侠的独白/A9_ANY_MissionStatement	哈维·丹特	This Rat King could be anywhere. A face in the crowd. A foot soldier in his own fanatical mob. Jim, so how the hell do we find him?	这个鼠王可能在任何地方。人群中的一张脸。他自己那帮狂热暴徒里的一个小卒。吉姆，我们到底怎么找到他？
+A9_ANY_MissionStatement_GORDN_010	蝙蝠侠的独白/A9_ANY_MissionStatement	詹姆斯·戈登	Targets are all city employees: Civil servants, government officials, officers of the state.	目标都是市政雇员：公务员，政府官员，州政府官员。
+A9_ANY_MissionStatement_QUNZL_010	蝙蝠侠的独白/A9_ANY_MissionStatement	奎泽尔医生	We repress our rage, our fears, it feeds the shadow deep inside us.	我们压抑自己的愤怒，自己的恐惧，这会喂养我们内心深处的暗影。
+A9_ANY_MissionStatement_BATMN_020	蝙蝠侠的独白/A9_ANY_MissionStatement	蝙蝠侠	My city's become infested with a new cult. These rats think they can hide from me.	我的城市里滋生出一个新的教团。这些老鼠以为他们躲得过我。
+A9_ANY_MissionStatement_RATKG_020	蝙蝠侠的独白/A9_ANY_MissionStatement	鼠王	City hall turns to ash. No one dares stand against the Rats now.	市政厅化为灰烬。现在没有人敢和老鼠作对。
+A9_ANY_MissionStatement_HARVY_020	蝙蝠侠的独白/A9_ANY_MissionStatement	哈维·丹特	This Rat King could be anywhere. They’ve been planning, hiding in the shadows, behind their masks. Jim, how the hell do we find him?	这个鼠王可能在任何地方。他们一直在谋划，躲在暗影里，躲在面具后面。吉姆，我们到底怎么找到他？
+A9_ANY_MissionStatement_GORDN_020	蝙蝠侠的独白/A9_ANY_MissionStatement	詹姆斯·戈登	It pains me to say it, but not everyone in blue can be trusted these days...city employees, civil servants, public officials.	说来让我痛心，但这年头，不是每个穿警服的都信得过……市政雇员，公务员，政府官员。
+A9_ANY_MissionStatement_QUNZL_020	蝙蝠侠的独白/A9_ANY_MissionStatement	奎泽尔医生	The shadow is our repressed id—the darkness that lies within.	暗影是我们被压抑的本我——藏在内心的黑暗。
+A9_ANY_MissionStatement_BATMN_030	蝙蝠侠的独白/A9_ANY_MissionStatement	蝙蝠侠	The Rat King is using terror to grow his cult.  I’ll show them the meaning of fear.	鼠王利用恐怖壮大他的教团。我会让他们明白什么叫恐惧。
+A9_ANY_MissionStatement_RATKG_030	蝙蝠侠的独白/A9_ANY_MissionStatement	鼠王	The corrupt system falls. They have no power against the Rats.	腐败的体制正在倒塌。他们奈何不了老鼠。
+A9_ANY_MissionStatement_HARVY_030	蝙蝠侠的独白/A9_ANY_MissionStatement	哈维·丹特	This Rat King could be anywhere. His cult is out there, destroying the city, hiding behind their masks. Jim, how the hell do we find him?	这个鼠王可能在任何地方。他的教团就在外面，毁坏这座城市，躲在面具后面。吉姆，我们到底怎么找到他？
+A9_ANY_MissionStatement_GORDN_030	蝙蝠侠的独白/A9_ANY_MissionStatement	詹姆斯·戈登	Targets are all city employees. Civil servants. Public officials. Attacks are getting bigger, bolder...deadlier.	目标都是市政雇员。公务员。政府官员。袭击规模越来越大，越来越猖狂……越来越致命。
+A9_ANY_MissionStatement_QUNZL_030	蝙蝠侠的独白/A9_ANY_MissionStatement	奎泽尔医生	The shadow is our repressed id—the darkness that lies within us all.	暗影是我们被压抑的本我——藏在我们每个人内心的黑暗。
+A9_ANY_MissionStatement_BATMN_040	蝙蝠侠的独白/A9_ANY_MissionStatement	蝙蝠侠	This Rat King is taking over Gotham. I won’t let that happen. No matter the cost.	这个鼠王正在占领哥谭。我不会让他得逞。不惜任何代价。
+A9_ANY_MissionStatement_RATKG_040	蝙蝠侠的独白/A9_ANY_MissionStatement	鼠王	The corrupt cops cannot stop the Rats. Who dares stand against us now?	腐败的警察阻止不了老鼠。现在还有谁敢和我们作对？
+A9_ANY_MissionStatement_HARVY_040	蝙蝠侠的独白/A9_ANY_MissionStatement	哈维·丹特	This Rat King could be anywhere. They're planning the next targets, hiding behind their masks. Jim, how the hell do we find him?	这个鼠王可能在任何地方。他们正在谋划下一个目标，躲在面具后面。吉姆，我们到底怎么找到他？
+A9_ANY_MissionStatement_GORDN_040	蝙蝠侠的独白/A9_ANY_MissionStatement	詹姆斯·戈登	We know they're well-organized...But we know almost nothing about who's behind it.	我们知道他们组织严密……但幕后主使是谁，我们几乎一无所知。
+A9_ANY_MissionStatement_QUNZL_040	蝙蝠侠的独白/A9_ANY_MissionStatement	奎泽尔医生	Pushed way down is our repressed id—the darknes that lies within us all.	压在最深处的，是我们被压抑的本我——藏在我们每个人内心的黑暗。
+A9_ANY_MissionStatement_BATMN_050	蝙蝠侠的独白/A9_ANY_MissionStatement	蝙蝠侠	The Rats are burning down the city. There’s too much at stake. They need to be stopped.	老鼠们正在把这座城市烧毁。事关重大。必须阻止他们。
+A9_ANY_MissionStatement_RATKG_050	蝙蝠侠的独白/A9_ANY_MissionStatement	鼠王	The Rats shall cleanse these streets. Nothing can stop us now.	老鼠将涤净这些街道。现在什么也阻止不了我们。
+A9_ANY_MissionStatement_HARVY_050	蝙蝠侠的独白/A9_ANY_MissionStatement	哈维·丹特	This Rat King could be anywhere. He's up to something with his cult, hiding behind their masks. Jim, how the hell do we find him?	这个鼠王可能在任何地方。他和他的教团在图谋什么，躲在面具后面。吉姆，我们到底怎么找到他？
+A9_ANY_MissionStatement_GORDN_050	蝙蝠侠的独白/A9_ANY_MissionStatement	詹姆斯·戈登	I cannot comment on ongoing investigations—and believe me, all those things are being investigated.	我不能对正在进行的调查发表评论——而且相信我，这些事全都在调查。
+A9_ANY_MissionStatement_QUNZL_050	蝙蝠侠的独白/A9_ANY_MissionStatement	奎泽尔医生	Our repressed id hides from the light—the darkness that lies within us all.	我们被压抑的本我躲避着光——藏在我们每个人内心的黑暗。
+A9_ANY_MissionStatement_HARVY_060	蝙蝠侠的独白/A9_ANY_MissionStatement	哈维·丹特	This Rat King could be anywhere. Even his most devoted followers have never seen seen his face. Jim, how the hell do we find him?	这个鼠王可能在任何地方。就连他最忠诚的信徒，也从没见过他的脸。吉姆，我们到底怎么找到他？
+A9_ANY_MissionStatement_GORDN_060	蝙蝠侠的独白/A9_ANY_MissionStatement	詹姆斯·戈登	Targets are all city employees. Civil servants. Public officials. I want this done by the book!	目标都是市政雇员。公务员。政府官员。这件事我要照规矩来！
+A9_ANY_MissionStatement_QUNZL_060	蝙蝠侠的独白/A9_ANY_MissionStatement	奎泽尔医生	Beware the repressed id—a primal rage buried deep in our subconscious.	当心被压抑的本我——深埋在我们潜意识里的原始狂怒。
+A9_ANY_MissionStatement_HARVY_070	蝙蝠侠的独白/A9_ANY_MissionStatement	哈维·丹特	This Rat King could be anywhere. What hunches we have lead to more dead ends.  Jim, how the hell do we find him.	这个鼠王可能在任何地方。我们的种种猜测，都只通向更多的死路。吉姆，我们到底怎么找到他。
+A9_ANY_MissionStatement_GORDN_070	蝙蝠侠的独白/A9_ANY_MissionStatement	詹姆斯·戈登	I want names, people. I want names!	我要名字，伙计们。我要名字！
+A9_ANY_MissionStatement_QUNZL_070	蝙蝠侠的独白/A9_ANY_MissionStatement	奎泽尔医生	Our repressed ids push the light out—creating a shadow within us all.	我们被压抑的本我把光推开——在我们每个人心里形成一道暗影。
+A9_ANY_MissionStatement_HARVY_080	蝙蝠侠的独白/A9_ANY_MissionStatement	哈维·丹特	This Rat King could be anywhere. His network of thugs seems to span across the entire city.  Jim, how the hell do we find him?	这个鼠王可能在任何地方。他的暴徒网络似乎遍布全城。吉姆，我们到底怎么找到他？
+A9_ANY_MissionStatement_GORDN_080	蝙蝠侠的独白/A9_ANY_MissionStatement	詹姆斯·戈登	Believing that elaborate conspiracies are behind all the chaos beats facing the truth. That this is just the world we live in.	相信这一切混乱背后都有精心策划的阴谋，总好过面对真相。真相就是，我们生活的世界就是这样。
+A9_ANY_MissionStatement_QUNZL_080	蝙蝠侠的独白/A9_ANY_MissionStatement	奎泽尔医生	The id, your fears and desires, they create a darkness, a shadow within you.	本我，你的恐惧和欲望，它们在你心里形成黑暗，形成一道暗影。
+A9_ANY_MissionStatement_HARVY_090	蝙蝠侠的独白/A9_ANY_MissionStatement	哈维·丹特	This Rat King could be anywhere. Every clue we rundown, every rat hole we find  leads to more unanswered questions. Jim, how the hell do we find him.	这个鼠王可能在任何地方。我们追查的每条线索，找到的每个鼠洞，都只带来更多没有答案的问题。吉姆，我们到底怎么找到他。
+A9_ANY_MissionStatement_QUNZL_090	蝙蝠侠的独白/A9_ANY_MissionStatement	奎泽尔医生	We repress our rage, our fear, creating a shadow deep inside.	我们压抑自己的愤怒，自己的恐惧，在内心深处形成一道暗影。
+A9_ANY_MissionStatement_HARVY_100	蝙蝠侠的独白/A9_ANY_MissionStatement	哈维·丹特	This Rat King could be anywhere. We need to build a case, get boots on the ground. Jim, we need to figure out his next step.	这个鼠王可能在任何地方。我们得搜集罪证，派人去一线。吉姆，我们得弄清他的下一步。
+A9_ANY_MissionStatement_QUNZL_100	蝙蝠侠的独白/A9_ANY_MissionStatement	奎泽尔医生	The shadow is our repressed id. A projection of our base desire, our subconscious fears.	暗影是我们被压抑的本我。是我们原始欲望和潜意识恐惧的投射。
+A9_ANY_MissionStatement_QUNZL_110	蝙蝠侠的独白/A9_ANY_MissionStatement	奎泽尔医生	The shadow is our repressed id. A primal rage buried deep in our subconscious.	暗影是我们被压抑的本我。深埋在我们潜意识里的原始狂怒。
+A9_ANY_MissionStatement_QUNZL_120	蝙蝠侠的独白/A9_ANY_MissionStatement	奎泽尔医生	The shadow is our repressed id. An abyss that can consume anyone who stares too long.	暗影是我们被压抑的本我。一道深渊，谁凝视得太久，就会被它吞噬。
+A9_ANY_MissionStatement_Batman_060	蝙蝠侠的独白/A9_ANY_MissionStatement_Batman	蝙蝠侠	The Rat King is drawing Gotham into his shadow. I’ve got to stop him, even if the darkness consumes me too.	鼠王正把哥谭拖进他的暗影。我必须阻止他，哪怕黑暗也会吞噬我。
+A9_ANY_MissionStatement_Batman_070	蝙蝠侠的独白/A9_ANY_MissionStatement_Batman	蝙蝠侠	The Rat King is tearing Gotham apart. To stop him, there may be no pulling me back from this.	鼠王正在撕裂哥谭。为了阻止他，我也许再也回不了头。
+A9_ANY_MissionStatement_Batman_080	蝙蝠侠的独白/A9_ANY_MissionStatement_Batman	蝙蝠侠	Gotham is falling into the abyss. I’ll take the Rat King down, no matter how close it takes me to the edge.	哥谭正在坠入深渊。我会击败鼠王，不管这会让我离边缘多近。
+Tutorial_SIM_AlfredResponses_PositiveReinforcementA_ALFRD_010	训练模拟器/Tutorial_SIM_AlfredResponses_PositiveReinforcementA	阿尔弗雷德	Excellent, sir.	很好，先生。
+Tutorial_SIM_AlfredResponses_PositiveReinforcementB_ALFRD_010	训练模拟器/Tutorial_SIM_AlfredResponses_PositiveReinforcementB	阿尔弗雷德	Brilliant.	精彩。
+Tutorial_SIM_AlfredResponses_PositiveReinforcementC_ALFRD_010	训练模拟器/Tutorial_SIM_AlfredResponses_PositiveReinforcementC	阿尔弗雷德	Impressive, sir.	了不起，先生。
+Tutorial_SIM_AlfredResponses_PositiveReinforcementD_ALFRD_010	训练模拟器/Tutorial_SIM_AlfredResponses_PositiveReinforcementD	阿尔弗雷德	Smashing.	漂亮。
+Tutorial_SIM_AlfredResponses_PositiveReinforcementE_ALFRD_010	训练模拟器/Tutorial_SIM_AlfredResponses_PositiveReinforcementE	阿尔弗雷德	Wonderful.	太好了。
+Tutorial_SIM_AlfredResponses_PositiveReinforcementF_ALFRD_010	训练模拟器/Tutorial_SIM_AlfredResponses_PositiveReinforcementF	阿尔弗雷德	Capital.	妙极了。
+A9_ANY_BoltonPA_Speech_BOLTN_010	博尔顿的广播/A9_ANY_BoltonPA_Speech	莱尔·博尔顿	Attention. All new inmates are now the property of TYGER Security...which means you're mine.	注意。所有新囚犯，现在都是TYGER安保的财产……也就是说，你们归我了。
+A9_ANY_BoltonPA_Speech_BOLTN_020	博尔顿的广播/A9_ANY_BoltonPA_Speech	莱尔·博尔顿	You're here because of your utter disregard for society, and yourselves.	你们之所以在这里，是因为你们完全不把社会，也不把自己当回事。
+A9_ANY_BoltonPA_Speech_BOLTN_030	博尔顿的广播/A9_ANY_BoltonPA_Speech	莱尔·博尔顿	You may not respect the law, but you will respect me, and will follow my rules to the letter.	你们可以不尊重法律，但必须尊重我，而且要不折不扣地遵守我的规矩。
+A9_ANY_BoltonPA_Speech_BOLTN_040	博尔顿的广播/A9_ANY_BoltonPA_Speech	莱尔·博尔顿	Rule number one: obey any and all posted signage and verbal commands issued by TYGER personnel. Failure to comply will be met with extreme force.	规矩第一条：服从一切张贴的标识，以及TYGER人员下达的口头命令。不服从者，将以极端武力处置。
+A9_ANY_BoltonPA_Speech_BOLTN_050	博尔顿的广播/A9_ANY_BoltonPA_Speech	莱尔·博尔顿	Rule number two: submit to medical and psychiatric examinations upon request. Failure to comply will be met with extreme force.	规矩第二条：按要求接受身体检查和精神检查。不服从者，将以极端武力处置。
+A9_ANY_BoltonPA_Speech_BOLTN_060	博尔顿的广播/A9_ANY_BoltonPA_Speech	莱尔·博尔顿	Rule number three: obey our absolute jurisdiction over Blackgate Prison by the Gotham City Council.	规矩第三条：服从我们由哥谭市议会授予的，对黑门监狱的绝对管辖权。
+A9_ANY_BoltonPA_Speech_BOLTN_070	博尔顿的广播/A9_ANY_BoltonPA_Speech	莱尔·博尔顿	If TYGER approaches you for any reason, immediately assume a kneeling position, with hands behind your head.	如果TYGER因任何理由靠近你，立刻跪下，双手抱头。
+A9_ANY_BoltonPA_Speech_BOLTN_080	博尔顿的广播/A9_ANY_BoltonPA_Speech	莱尔·博尔顿	Failure to comply will be met with—you guessed it—extreme force.	不服从者，将以——你们猜对了——极端武力处置。
+A9_ANY_BoltonPA_Speech_BOLTN_090	博尔顿的广播/A9_ANY_BoltonPA_Speech	莱尔·博尔顿	These rules are lawful per our contract with the Gotham City Department of Corrections.	依据我们与哥谭市惩教局签订的合同，这些规矩合法有效。
+A9_ANY_BoltonPA_Speech_BOLTN_100	博尔顿的广播/A9_ANY_BoltonPA_Speech	莱尔·博尔顿	This is your first and final warning.	这是给你们的第一次警告，也是最后一次。
+A9_ANY_BoltonPA_OneOffs_BOLTN_010	博尔顿的广播/A9_ANY_BoltonPA_OneOffs	莱尔·博尔顿	Attention. It doesn’t matter who you were on the outside. In Blackgate, you're mine.	注意。你们在外面是什么人，不重要。在黑门监狱，你们归我。
+A9_ANY_BoltonPA_OneOffs_BOLTN_020	博尔顿的广播/A9_ANY_BoltonPA_OneOffs	莱尔·博尔顿	You will learn respect before you earn respect.	你们想赢得尊重，先学会尊重。
+A9_ANY_BoltonPA_OneOffs_BOLTN_030	博尔顿的广播/A9_ANY_BoltonPA_OneOffs	莱尔·博尔顿	Inmates will obey all orders issued by TYGER personnel without question. Failure to comply will be met with extreme force.	囚犯必须无条件服从TYGER人员下达的一切命令。不服从者，将以极端武力处置。
+A9_ANY_BoltonPA_OneOffs_BOLTN_040	博尔顿的广播/A9_ANY_BoltonPA_OneOffs	莱尔·博尔顿	Do not approach the facility's perimeter. Any attempt to do so will be considered an attempt to escape, and met with extreme force.	不得靠近监狱外围。任何此类举动都将被视为企图越狱，并以极端武力处置。
+A9_ANY_BoltonPA_OneOffs_BOLTN_050	博尔顿的广播/A9_ANY_BoltonPA_OneOffs	莱尔·博尔顿	Dr. Crane would like me to advise you that all inmates must submit to psychiatric examination on demand. He thinks he can make you a better person. I do not.	克莱恩医生要我告诉你们，所有囚犯都必须按要求接受精神检查。他认为他能让你们变成更好的人。我可不这么认为。
+A9_ANY_BoltonPA_OneOffs_BOLTN_060	博尔顿的广播/A9_ANY_BoltonPA_OneOffs	莱尔·博尔顿	For those who missed the memo: TYGER personnel have absolute jurisdiction within Blackgate Prison. No objections, no appeals, and no pardons for good behavior. Any failure to do as you’re told will be met with extreme force.	没看到通知的都听好：TYGER人员在黑门监狱内拥有绝对管辖权。不许反对，不许上诉，表现好也不会赦免。凡是不听吩咐的，都将以极端武力处置。
+A9_ANY_BoltonPA_OneOffs_BOLTN_070	博尔顿的广播/A9_ANY_BoltonPA_OneOffs	莱尔·博尔顿	Attention. This is your daily reminder that the lawful citizens of Gotham can’t stand your kind polluting their streets. That’s why you’re my problem now.	注意。每日提醒：哥谭守法的市民，受不了你们这种人污染他们的街道。所以你们现在成了我的麻烦。
+A9_ANY_BoltonPA_OneOffs_BOLTN_080	博尔顿的广播/A9_ANY_BoltonPA_OneOffs	莱尔·博尔顿	You reek of crime and I'm the deodorant!	你们浑身散发着犯罪的臭味，而我就是除臭剂！
+A9_ANY_COHowellPatrol_HOWEL_010	狱警豪厄尔巡逻/A9_ANY_COHowellPatrol	狱警豪厄尔	I dare the Bat to show his face.	我倒要看看蝙蝠敢不敢露面。
+A9_ANY_COHowellPatrol_HOWEL_020	狱警豪厄尔巡逻/A9_ANY_COHowellPatrol	狱警豪厄尔	Blackgate's history of riots are about as bad as its history of Batman.	黑门监狱的暴动史，跟它的蝙蝠侠史差不多一样糟。
+A9_ANY_COHowellPatrol_HOWEL_030	狱警豪厄尔巡逻/A9_ANY_COHowellPatrol	狱警豪厄尔	Batman cleans up the city, we clean up Batman. Boom. Gotham's fixed.	蝙蝠侠清理城市，我们清理蝙蝠侠。砰。哥谭就修好了。
+A9_ANY_COHowellPatrol_HOWEL_040	狱警豪厄尔巡逻/A9_ANY_COHowellPatrol	狱警豪厄尔	I'm workin' doubles this week so I can take the Day of Wrath off.	我这星期上双班，好在愤怒之日那天休假。
+A9_ANY_COHowellPatrol_HOWEL_050	狱警豪厄尔巡逻/A9_ANY_COHowellPatrol	狱警豪厄尔	Hm, oddly quiet 'round here.	嗯，这边安静得有点怪。
+A9_ANY_COHowellPatrol_HOWEL_060	狱警豪厄尔巡逻/A9_ANY_COHowellPatrol	狱警豪厄尔	You see that pathetic school of new fish at Intake this morning?	你们看见今早入监处那群可怜巴巴的菜鸟了吗？
+A9_ANY_COHowellPatrol_HOWEL_070	狱警豪厄尔巡逻/A9_ANY_COHowellPatrol	狱警豪厄尔	If the Bat's really willin' to kill, all bets are off.	要是蝙蝠真的愿意杀人，那可就什么都说不准了。
+A9_ANY_COHowellPatrol_HOWEL_080	狱警豪厄尔巡逻/A9_ANY_COHowellPatrol	狱警豪厄尔	No one's found the source of these Rat King broadcasts? They need to pull the plug on that shit fast.	还没人查到鼠王广播的来源吗？他们得赶紧把那鬼东西掐了。
+A9_ANY_COHowellPatrol_HOWEL_090	狱警豪厄尔巡逻/A9_ANY_COHowellPatrol	狱警豪厄尔	If Batman wants to make Blackgate his new home, he should have his own cell.	蝙蝠侠要是想把黑门监狱当新家，就该给他一间自己的牢房。
+A9_ANY_COHowellPatrol_HOWEL_100	狱警豪厄尔巡逻/A9_ANY_COHowellPatrol	狱警豪厄尔	Keep your ears peeled and your eyes to the ground, boys.	耳朵瞪大，眼睛竖起来，弟兄们。
+A9_ANY_COHowellPatrol_HOWEL_110	狱警豪厄尔巡逻/A9_ANY_COHowellPatrol	狱警豪厄尔	Anyone wanna place bets on who the Rat King is?	有人想赌赌鼠王是谁吗？
+A9_ANY_COHowellPatrol_HOWEL_120	狱警豪厄尔巡逻/A9_ANY_COHowellPatrol	狱警豪厄尔	I been doomsday preppin' for years and this Day of Wrath stuff still has me spooked.	我为世界末日囤了好几年东西，可这个愤怒之日还是让我心里发毛。
+A9_ANY_COHowellPatrol_HOWEL_130	狱警豪厄尔巡逻/A9_ANY_COHowellPatrol	狱警豪厄尔	Batman's close, I can feel it.	蝙蝠侠就在附近，我感觉得到。
+A9_ANY_COHowellPatrol_HOWEL_140	狱警豪厄尔巡逻/A9_ANY_COHowellPatrol	狱警豪厄尔	"I hear some of the guys are phoning in sick cuz of this Day of Wrath. Callin' it the ""TYGER Flu."""	我听说有些弟兄因为愤怒之日打电话请病假。管它叫“TYGER流感”。
+A9_ANY_COHowellPatrol_HOWEL_150	狱警豪厄尔巡逻/A9_ANY_COHowellPatrol	狱警豪厄尔	My shift ends at dawn. Just wanna get back to birdwatching.	我天亮就下班。只想回去接着观鸟。
+A9_AW_QuinzelResigns_QUNZL_010	各处观察/A9_AW_QuinzelResigns	奎泽尔医生	To Whoever is in Charge at this Dump:	致这个破地方的负责人，不管你是谁：
+A9_AW_QuinzelResigns_QUNZL_020	各处观察/A9_AW_QuinzelResigns	奎泽尔医生	I am writing to inform you of my decision to resign from my position as the only psychiatrist worth a damn at Blackgate Prison, effective immediately.	我写信通知你，我决定辞去黑门监狱唯一一个还算像样的精神科医生的职务，即刻生效。
+A9_AW_QuinzelResigns_QUNZL_030	各处观察/A9_AW_QuinzelResigns	奎泽尔医生	This was not an easy decision for me to make, mostly because I didn't even get to make a decision 'cause of that rat-fink Crane.	对我来说，这个决定并不容易，主要是因为我根本没机会做决定，都怪克莱恩那个鼠辈。
+A9_AW_QuinzelResigns_QUNZL_040	各处观察/A9_AW_QuinzelResigns	奎泽尔医生	While I cannot disclose any details due to confidentiality, I WOULD like to disclose my boot in his face.	虽然出于保密，我不能透露任何细节，但我“很想”透露透露我的靴子踹在他脸上的样子。
+A9_AW_QuinzelResigns_QUNZL_050	各处观察/A9_AW_QuinzelResigns	奎泽尔医生	And look, none of this was my patients' fault. I hope I managed to make a deep connection with at least one of them.	还有，听着，这些都不是我病人的错。但愿我至少和他们当中的一个，建立了深厚的联系。
+A9_AW_QuinzelResigns_QUNZL_060	各处观察/A9_AW_QuinzelResigns	奎泽尔医生	Maybe we can all meet again someplace better than this shitshow.	也许有一天，我们都能在比这个烂摊子更好的地方再见。
+A9_AW_QuinzelResigns_QUNZL_070	各处观察/A9_AW_QuinzelResigns	奎泽尔医生	Sincerely, Dr. Quinzel	此致，奎泽尔医生
+N3_AW_DrCraneWhispers_CRANE_360	各处观察/N3_AW_DrCraneWhispers	克莱恩医生	Your parents' deaths were chilling, but child's play compared to what happens next.	你父母的死令人胆寒，可和接下来的事相比，不过是儿戏。
+N3_AW_DrCraneWhispers_CRANE_370	各处观察/N3_AW_DrCraneWhispers	克莱恩医生	What do you believe in? Win? Great!	你相信什么？赢？很好！
+N3_AW_DrCraneWhispers_CRANE_380	各处观察/N3_AW_DrCraneWhispers	克莱恩医生	This hen also has parts.	这只母鸡也有零件。
+A9_ANY_BatsuitPOI_BATMN_010	各处观察/A9_ANY_BatsuitPOI	蝙蝠侠	The prototype suit's in good shape. Give Lucius my thanks.	原型战衣状态很好。替我谢谢卢修斯。
+A9_ANY_BatsuitPOI_ALFRD_020	各处观察/A9_ANY_BatsuitPOI	阿尔弗雷德	Excellent, sir.	太好了，先生。
+A9_ANY_BatsuitPOI_BATMN_030	各处观察/A9_ANY_BatsuitPOI	蝙蝠侠	It's lighter—built from interlocking microfibers rather than solid shielding, but it can still take a bullet or two.	它更轻了——用的是交错的微纤维，不是坚硬的护板，但还是能挡一两颗子弹。
+A9_ANY_BatsuitPOI_BATMN_040	各处观察/A9_ANY_BatsuitPOI	蝙蝠侠	The Batrang is keyed to the suit's magnetic field for a quick return after each throw. Now I only need to carry one.	蝙蝠镖和战衣的磁场相匹配，每次投出后都能迅速返回。现在我只需要带一枚。
+A9_ANY_BatsuitPOI_BATMN_050	各处观察/A9_ANY_BatsuitPOI	蝙蝠侠	Lucius also loaded smoke bombs into the guantlet holsters. Frees up space on the belt.	卢修斯还在臂铠的套槽里装了烟雾弹。腰带上就腾出了空间。
+A9_ANY_BatsuitPOI_BATMN_060	各处观察/A9_ANY_BatsuitPOI	蝙蝠侠	TYGER thinks they know my moves. They're wrong.	TYGER以为他们了解我的招数。他们错了。
+A9_ANY_YardCouchPOI_BATMN_010	各处观察/A9_ANY_YardCouchPOI	蝙蝠侠	Someone thinks he's a king. This is definitely Falcone's.	有人以为自己是国王。这肯定是法尔科内的。
+A9_ANY_BatcaveStatuePOI_BATMN_010	各处观察/A9_ANY_BatcaveStatuePOI	蝙蝠侠	I feel like it's watching me.	我感觉它在看着我。
+A9_ANY_RiotSpikesPOI_BATMN_010	各处观察/A9_ANY_RiotSpikesPOI	蝙蝠侠	These riot control spikes were in the floor last time I was here. Now they're supporting the roof. Blackgate went cheap on reconstruction.	我上次来的时候，这些防暴尖刺还在地板里。现在它们撑着屋顶。黑门监狱重建时真是能省则省。
+A9_ANY_TygerLogoPOI_BATMN_010	各处观察/A9_ANY_TygerLogoPOI	蝙蝠侠	TYGER's marking their territory.	TYGER在标记自己的地盘。
+A9_ANY_StorageLockersPOI_BATMN_010	各处观察/A9_ANY_StorageLockersPOI	蝙蝠侠	These lockers must be where they put items confiscated during prisoner intake.	囚犯入监时没收的物品，一定就放在这些储物柜里。
+A9_ANY_BarracksBedsPOI_BATMN_010	各处观察/A9_ANY_BarracksBedsPOI	蝙蝠侠	Hardly better than the inmates'. No wonder guards are stealing.	不比囚犯的好多少。难怪守卫会偷东西。
+A9_ANY_YardStatuePOI_BATMN_010	各处观察/A9_ANY_YardStatuePOI	蝙蝠侠	Lady Justice and her Hawk of Vengeance.	正义女神与她的复仇之鹰。
+A9_ANY_JumbotronPOI_BATMN_010	各处观察/A9_ANY_JumbotronPOI	蝙蝠侠	Bolton broadcasts to the condemned in Death Row. One last twist of the knife before they pull the switch.	博尔顿向死囚区的死刑犯播放讲话。在他们合上电闸之前，最后再捅一刀。
+A9_ANY_WardGardenStatuePOI_BATMN_010	各处观察/A9_ANY_WardGardenStatuePOI	蝙蝠侠	This would be grim anywhere else. In Blackgate, it's a comfort.	换作别处，这会显得阴森。在黑门监狱，它却是一种慰藉。
+A9_ANY_WardGardenLabyrinthPOI_BATMN_010	各处观察/A9_ANY_WardGardenLabyrinthPOI	蝙蝠侠	A labyrinth. Where the lost feel like they belong.	一座迷宫。让迷失的人觉得自己有了归属。
+A9_ANY_LizArkhamStatuePOI_BATMN_010	各处观察/A9_ANY_LizArkhamStatuePOI	蝙蝠侠	Elizabeth Arkham.	伊丽莎白·阿卡姆。
+A9_ANY_QuinzelRoom1POI_BATMN_010	各处观察/A9_ANY_QuinzelRoom1POI	蝙蝠侠	Ransacked. Even in Arkham Ward, Blackgate is still Blackgate.	被洗劫过。就算在阿卡姆病区，黑门监狱也还是黑门监狱。
+A9_ANY_QuinzelRoom2POI_BATMN_010	各处观察/A9_ANY_QuinzelRoom2POI	蝙蝠侠	Someone loves order.	有人热爱秩序。
+A9_ANY_BatcaveSkullPOI_BATMN_010	各处观察/A9_ANY_BatcaveSkullPOI	蝙蝠侠	Graverobbers picked over this place long ago.	盗墓贼很久以前就把这里搜刮过了。
+A9_ANY_MaloneMaskPOI_BATMN_010	各处观察/A9_ANY_MaloneMaskPOI	蝙蝠侠	Experimental silicone polymer. Simulates flesh. Even bruises. Which is ideal, because that's one punchable face.	实验性有机硅聚合物。能模拟皮肉。连淤青都行。那正合适，因为这张脸真是欠揍。
+A9_ANY_MuseumVO_MaloneSkipsOut_MATCH_010	各处观察/A9_ANY_MuseumVO_MaloneSkipsOut	马龙	Enough history. Time to get back to the present.	历史看够了。该回到现在了。
+D4_YRD_MeetFalconeInYard_GuardDirection_HOWEL_010	各处观察/D4_YRD_MeetFalconeInYard_GuardDirection	狱警豪厄尔	Hey, you looking for Falcone? He's back there.	嘿，你在找法尔科内？他在那后面。
+A9_GEN_MaloneCell_DesktoyBlackMask_MATCH_010	各处观察/A9_GEN_MaloneCell_DesktoyBlackMask	马龙	Black Mask’s mask. A lot less punchable when Sionis ain't wearing it.	黑面具的面具。不戴在西昂尼斯脸上，就没那么欠揍了。
+A9_GEN_MaloneCell_DesktoyEnigma_MATCH_010	各处观察/A9_GEN_MaloneCell_DesktoyEnigma	马龙	An Enigma datapack. Incriminating.	一个英格玛数据包。能定罪的东西。
+A9_GEN_MaloneCell_DesktoyJoker_MATCH_010	各处观察/A9_GEN_MaloneCell_DesktoyJoker	马龙	Joker teeth. As if I haven’t heard enough from that chatterbox freak.	小丑假牙。好像我听那个话匣子怪胎说得还不够多似的。
+A9_GEN_MaloneCell_GreyGhostComic_MATCH_010	各处观察/A9_GEN_MaloneCell_GreyGhostComic	马龙	Gray Ghost. Now this one takes me back.	“灰色幽灵”。这本真让我想起从前。
+A9_GEN_MaloneCell_DesktoySnowglobe_MATCH_010	各处观察/A9_GEN_MaloneCell_DesktoySnowglobe	马龙	Cozy. Like Christmas in July.	真温馨。就像七月里过圣诞。
+A9_GEN_MaloneCell_DesktoyRatMask_MATCH_010	各处观察/A9_GEN_MaloneCell_DesktoyRatMask	马龙	Sometimes a mask reveals more than it hides.	有时候，面具暴露的比它掩盖的更多。
+A9_GEN_MaloneCell_DesktoyPenguin_MATCH_010	各处观察/A9_GEN_MaloneCell_DesktoyPenguin	马龙	The Penguin. One bird who belongs in a cage.	企鹅人。一只该关进笼子的鸟。

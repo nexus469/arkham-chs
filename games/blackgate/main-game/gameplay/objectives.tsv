@@ -1,0 +1,47 @@
+id	scene	speaker	en	zh
+UI_HINT_GAME_00	任务目标		Capture Catwoman	抓住猫女
+UI_HINT_GAME_02A	任务目标		Follow Penguin's blood trail	跟踪企鹅人的血迹
+UI_HINT_GAME_10A	任务目标		Follow Black Mask farther into Industrial	追踪黑面具，深入工业区
+UI_HINT_GAME_11A	任务目标		Use Alpha Code to activate pistons	用阿尔法密钥启动活塞
+UI_HINT_GAME_15A	任务目标		Disable Joker's explosives	拆除小丑的炸药
+UI_HINT_GAME_15B	任务目标		Rescue the hostages	营救人质
+UI_HINT_GAME_15C	任务目标		Disable the junction boxes	停用接线盒
+UI_HINT_MAP_01	任务目标		Go to exercise yard	前往放风场
+UI_HINT_MAP_01A	任务目标		Investigate storage locker	调查储藏室
+UI_HINT_MAP_02B	任务目标		Follow Penguin's blood trail	跟踪企鹅人的血迹
+UI_HINT_MAP_03	任务目标		Go through Lighthouse to get Penguin	穿过灯塔，去抓企鹅人
+UI_HINT_MAP_04	任务目标		Go to Administration building	前往行政楼
+UI_HINT_MAP_05	任务目标		Find the warden	找到典狱长
+UI_HINT_MAP_06	任务目标		Investigate Admin construction area	调查行政楼施工区
+UI_HINT_MAP_07A	任务目标		Rescue the warden	营救典狱长
+UI_HINT_MAP_07B	任务目标		Rescue the warden	营救典狱长
+UI_HINT_MAP_08	任务目标		Explore the Admin basement	探索行政楼地下室
+UI_HINT_MAP_09	任务目标		Find secret entrance to warden's office	找到典狱长办公室的秘密入口
+UI_HINT_MAP_10B	任务目标		Follow Black Mask farther into Industrial	追踪黑面具，深入工业区
+UI_HINT_MAP_11B	任务目标		Get power back on in Industrial	恢复工业区的供电
+UI_HINT_MAP_12	任务目标		Get security key from the dead guard	从死去的狱警身上拿到安保门禁卡
+UI_HINT_MAP_13	任务目标		Go to munitions depot	前往武器库
+UI_HINT_MAP_14	任务目标		Go to Arkham Wing	前往阿卡姆分区
+UI_HINT_MAP_15A	任务目标		Disable Joker's explosives	拆除小丑的炸药
+UI_HINT_MAP_15A1	任务目标		Disable Joker's explosives	拆除小丑的炸药
+UI_HINT_MAP_15A2	任务目标		Disable Joker's explosives	拆除小丑的炸药
+UI_HINT_MAP_15A3	任务目标		Disable Joker's explosives	拆除小丑的炸药
+UI_HINT_MAP_15A4	任务目标		Disable Joker's explosives	拆除小丑的炸药
+UI_HINT_MAP_15A5	任务目标		Disable Joker's explosives	拆除小丑的炸药
+UI_HINT_MAP_15B	任务目标		Rescue the hostages	营救人质
+UI_HINT_MAP_15B1	任务目标		Rescue the hostages	营救人质
+UI_HINT_MAP_15B2	任务目标		Rescue the hostages	营救人质
+UI_HINT_MAP_15B3	任务目标		Rescue the hostages	营救人质
+UI_HINT_MAP_15B4	任务目标		Rescue the hostages	营救人质
+UI_HINT_MAP_15B5	任务目标		Rescue the hostages	营救人质
+UI_HINT_MAP_15C	任务目标		Disable the junction boxes	停用接线盒
+UI_HINT_MAP_15C1	任务目标		Disable the junction boxes	停用接线盒
+UI_HINT_MAP_15C2	任务目标		Disable the junction boxes	停用接线盒
+UI_HINT_MAP_15C3	任务目标		Disable the junction boxes	停用接线盒
+UI_HINT_MAP_15C4	任务目标		Disable the junction boxes	停用接线盒
+UI_HINT_MAP_15C5	任务目标		Disable the junction boxes	停用接线盒
+UI_HINT_MAP_16	任务目标		Go after Catwoman	追赶猫女
+UI_HINT_MAP_18	任务目标		Explore the Sewers	探索下水道
+UI_HINT_MAP_HINTNAME	任务目标		Generic Map Hint	通用地图提示
+UI_HINT_NOTIFICATION_MAP_UPDATED	任务目标		Map Updated %SELECT%	地图已更新 %SELECT%
+UI_HINT_NOTIFICATION_OBJECTIVE_UPDATED	任务目标		Objective Updated	目标已更新

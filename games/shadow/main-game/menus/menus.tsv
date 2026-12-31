@@ -1,0 +1,532 @@
+id	scene	speaker	en	zh
+ui_menus_pause_waynetech	菜单和设置		WayneTech	韦恩科技
+ui_menus_challenges_location_monarch	菜单和设置		Monarch Theatre	君主剧院
+ui_menus_challenges_location_floodedboiler	菜单和设置		Flooded Boiler	积水锅炉房
+ui_menus_challenges_location_aftdeck	菜单和设置		Aft Deck	后甲板
+ui_menus_challenges_location_transfer	菜单和设置		Transfer	移送区
+ui_menus_challenges_location_processing	菜单和设置		Processing	收押区
+ui_menus_challenges_location_glasshouse	菜单和设置		Glasshouse	玻璃温室
+st: ui_menus_options_audio_label_subtitles	菜单和设置		Subtitles	字幕
+st: ui_menus_options_audio_label_subtitlesdirection	菜单和设置		Direction	方向
+st: ui_menus_options_audio_label_subtitlesspeakername	菜单和设置		Speaker Name	说话人姓名
+ui_menu_options_audio_label_volumemaster	菜单和设置		Master Volume	主音量
+ui_menu_options_audio_label_volumemusic	菜单和设置		Music Volume	音乐音量
+ui_menu_options_audio_label_volumesfx	菜单和设置		Sound Effects Volume	音效音量
+ui_menu_options_audio_label_volumevo	菜单和设置		Voice Volume	语音音量
+ui_menus_artraining_basictraining_desc	菜单和设置		Practice the basics. A safe place to get good.	练习基本功。安全地磨练身手。
+ui_menus_artraining_button_startbasictraining	菜单和设置		Start Basic Training	开始基础训练
+ui_menus_artraining_combatchallenges	菜单和设置		Combat Challenges	格斗挑战
+ui_menus_artraining_combatchallenges_desc	菜单和设置		Duke it out and mix it up. Vary your gadgets and combat moves over four rounds for a high score.	放手大打一场。在四个回合里变换装备和格斗招式，争取高分。
+ui_menus_artraining_predatorchallenges	菜单和设置		Predator Challenges	猎手挑战
+ui_menus_artraining_predchallenges_desc	菜单和设置		Strike from the shadows. Clear the bonus objectives quickly for a higher score.	从暗影中出击。迅速完成额外目标，争取更高分数。
+ui_menus_artraining_trainingsim	菜单和设置		Basic Training	基础训练
+ui_menus_batcave_gothamspawner_bank	菜单和设置		Funding the Cult	资助教团
+ui_menus_batcave_gothamspawner_boatdock	菜单和设置		Infestation	鼠患
+ui_menus_batcave_gothamspawner_monarchext	菜单和设置		Showtime	好戏开场
+ui_menus_batcave_returntogotham	菜单和设置		Return to Gotham	返回哥谭
+ui_menus_batcave_returntogotham_desc	菜单和设置		Select destination:	选择目的地：
+ui_menus_button_back	菜单和设置		Back	返回
+ui_menus_button_exit	菜单和设置		Exit	退出
+ui_menus_button_exit_returntobatcave	菜单和设置		Return to Batcave	返回蝙蝠洞
+ui_menus_challenges_combatobj	菜单和设置		Earn a minimum combat score of <color=yellow>{0}</color>.	战斗得分达到<color=yellow>{0}</color>以上。
+ui_menus_challenges_location_guardtower	菜单和设置		Arkham's Finest	阿卡姆精英
+ui_menus_challenges_location_helipad	菜单和设置		Helipad	停机坪
+ui_menus_challenges_location_warehouse	菜单和设置		Right to Bear Arms	持枪权
+ui_menus_challenges_location_watchtower	菜单和设置		Watch Tower	瞭望塔
+ui_menus_challenges_name_aftdeck	菜单和设置		Stowaway Brawl	偷渡客斗殴
+ui_menus_challenges_name_floodedboiler	菜单和设置		Big House Revival	大牢重开张
+ui_menus_challenges_name_glasshouse	菜单和设置		The Disorderlies	捣乱护工
+ui_menus_challenges_name_monarch	菜单和设置		The Premiere	首映礼
+ui_menus_challenges_name_processing	菜单和设置		The Hangmen	绞刑手
+ui_menus_challenges_name_transfer	菜单和设置		The Roman's Guard	罗马人的卫队
+ui_menus_challenges_personalbest	菜单和设置		Personal Best:	个人最佳：
+ui_menus_chapterselect_c00	菜单和设置		Prologue: Gotham	序章：哥谭
+ui_menus_chapterselect_c01	菜单和设置		Day 1: Max Security	第1天：最高戒备区
+ui_menus_chapterselect_c02	菜单和设置		Day 2: Death Row	第2天：死囚区
+ui_menus_chapterselect_c03	菜单和设置		Day 3: Arkham Ward	第3天：阿卡姆病区
+ui_menus_chapterselect_c04	菜单和设置		Day 4: Day of Wrath	第4天：愤怒之日
+ui_menus_comfort_preset	菜单和设置		VR Preset	VR预设
+ui_menus_comfort_preset_desc	菜单和设置		Presets for VR Comfort options:\n\n<color=yellow>[Comfort] - [Balanced] - [Immersive]</color>	VR舒适度选项的预设：\n\n<color=yellow>[舒适] - [均衡] - [沉浸]</color>
+ui_menus_comfort_preset_vrbeginner	菜单和设置		Comfort	舒适
+ui_menus_comfort_preset_vrbeginner_desc	菜单和设置		For VR beginners	适合VR新手
+ui_menus_comfort_preset_vrexpert	菜单和设置		Immersive	沉浸
+ui_menus_comfort_preset_vrexpert_desc	菜单和设置		For VR experts	适合VR高手
+ui_menus_comfort_preset_vrplayer	菜单和设置		Balanced	均衡
+ui_menus_comfort_preset_vrplayer_desc	菜单和设置		For VR players	适合VR玩家
+ui_menus_context_profilefocus	菜单和设置		Profile Options	存档选项
+ui_menus_context_profileselection	菜单和设置		Saved Game Files	游戏存档
+ui_menus_context_title_home	菜单和设置		Main Menu	主菜单
+ui_menus_context_title_initialoptions	菜单和设置		New User Setup	新用户设置
+ui_menus_context_title_startnewgame	菜单和设置		New Game	新游戏
+ui_menus_context_title_startnewgameplus	菜单和设置		Begin New Game+	开始新游戏+
+ui_menus_controlsdiagram_crouch_slide	菜单和设置		Crouch	蹲下
+ui_menus_controlsdiagram_detectivemode_envanalysis	菜单和设置		Contextual Input	情境操作
+ui_menus_controlsdiagram_dropattack_specialcombo_startconvo	菜单和设置		Contextual Input	情境操作
+ui_menus_controlsdiagram_grapnel_usegadget	菜单和设置		Use Held Object / Grapple	使用手中物品 / 抓钩
+ui_menus_controlsdiagram_move_strafe	菜单和设置		Move \nClick - Sprint / Evade	移动\n按下 - 冲刺 / 闪避
+ui_menus_controlsdiagram_sprint_evade	菜单和设置		Sprint / Evade	冲刺 / 闪避
+ui_menus_controlsdiagram_turn_spin180_mantle	菜单和设置		Turn / Mantle Up\nClick - Crouch	转向 / 攀上\n按下 - 蹲下
+ui_menus_controlsdiagram_usegadget	菜单和设置		Use Held Object	使用手中物品
+ui_menus_database_allcategories	菜单和设置		All Categories	全部类别
+ui_menus_database_echoes	菜单和设置		Echoes	回声
+ui_menus_database_keyinventory	菜单和设置		Key Inventory	重要物品
+ui_menus_database_patienttapes	菜单和设置		Patient Tapes	病人录音带
+ui_menus_database_ratbombs	菜单和设置		Rat Bombs	老鼠炸弹
+ui_menus_database_ratkingidols	菜单和设置		Rat King Idols	鼠王神像
+ui_menus_database_ratradios	菜单和设置		Rat Radios	老鼠收音机
+ui_menus_database_ratmaps	菜单和设置		Rat Maps	老鼠地图
+ui_menus_database_stdumas	菜单和设置		Ancient Runes	古代符文
+ui_menus_database_totalallcategories	菜单和设置		All Categories: {0}/{1}	全部类别：{0}/{1}
+ui_menus_database_totalcurrcategory	菜单和设置		Current Category: {0}/{1}	当前类别：{0}/{1}
+ui_menus_desc_notimplemented	菜单和设置		[Not yet implemented]	[尚未实装]
+ui_menus_devmenu	菜单和设置		[Developer Menu]	[开发者菜单]
+ui_menus_devpanel_compassoverlay	菜单和设置		Toggle Compass Overlay	开关指南针叠加层
+ui_menus_devpanel_streamingstateoverlay	菜单和设置		Toggle Streaming State Overlay	开关流式加载状态叠加层
+ui_menus_devpanel_swapenv	菜单和设置		Swap Visual Style	切换画面风格
+ui_menus_devpanel_unstickplayer	菜单和设置		Unstick Player	解除玩家卡住
+ui_menus_devtray_essentialdebuginfo	菜单和设置		Toggle Essential Debug Info Overlay	开关基本调试信息叠加层
+ui_menus_devtray_loadedsectorsoverlay	菜单和设置		Toggle Loaded Sectors Overlay	开关已加载区域叠加层
+ui_menus_exit_quittomain	菜单和设置		Exit to Main Menu	退出到主菜单
+ui_menus_exit_reloadcheckpoint	菜单和设置		Reload Last Checkpoint	读取最近的检查点
+ui_menus_exit_restartchallenge	菜单和设置		Restart Challenge	重新开始挑战
+ui_menus_exit_restarttraining	菜单和设置		Restart Training Module	重新开始训练模块
+ui_menus_exit_returntobatcave	菜单和设置		Return to Batcave	返回蝙蝠洞
+ui_menus_home_saveslotinfo	菜单和设置		Save Slot {0}\n{1:P} Completed	存档位{0}\n已完成{1:P}
+ui_menus_main_home_artraining	菜单和设置		Training	训练
+ui_menus_main_home_challenges	菜单和设置		Challenges	挑战
+ui_menus_main_home_characterviewer	菜单和设置		Character Viewer	人物观赏
+ui_menus_main_home_continuegame	菜单和设置		Continue Campaign	继续战役
+ui_menus_main_home_newgameplus	菜单和设置		New Game+	新游戏+
+ui_menus_main_home_options	菜单和设置		Options	选项
+ui_menus_main_home_quitapp	菜单和设置		Exit	退出
+ui_menus_map_abovedeck_level_description	菜单和设置		Above Deck	甲板上
+ui_menus_map_belowdeck_level_description	菜单和设置		Below Deck	甲板下
+ui_menus_map_ground_level_description	菜单和设置		Ground	地面
+ui_menus_map_move	菜单和设置		Pan	平移
+ui_menus_map_recenter	菜单和设置		Re-center	重新居中
+ui_menus_map_roof_level_description	菜单和设置		Roof	屋顶
+ui_menus_map_underground_level_description	菜单和设置		Underground	地下
+ui_menus_map_zoom	菜单和设置		Zoom	缩放
+ui_menus_option_comfort_angleCalibrate_desc	菜单和设置		Calibrate the vertical angle of your straight-ahead gaze pointer.	校准正前方视线指针的垂直角度。
+ui_menus_option_comfort_angleCalibrationScreen_desc	菜单和设置		Press up or down on the left thumbstick to adjust the reticle.\n\nLook directly forward and move the reticle so that it lines up with your center of vision.	上推或下推左摇杆来调整准星。\n\n目视正前方，移动准星，使它对准视野中心。
+ui_menus_options_accessibility_colorblindemulation	菜单和设置		Colorblind Emulation (debug)	色盲模拟（调试）
+ui_menus_options_accessibility_colorblindmode	菜单和设置		Colorblind Mode	色盲模式
+ui_menus_options_accessibility_colorblindmode_deu	菜单和设置		Deuteranopia	绿色盲
+ui_menus_options_accessibility_colorblindmode_off	菜单和设置		Off	关
+ui_menus_options_accessibility_colorblindmode_pro	菜单和设置		Protonopia	红色盲
+ui_menus_options_accessibility_colorblindmode_tri	菜单和设置		Tritanopia	蓝色盲
+ui_menus_options_accessibility_controllervibrationstrength	菜单和设置		Vibration Strength	震动强度
+ui_menus_options_accessibility_controllervibration_medium	菜单和设置		Medium	中
+ui_menus_options_accessibility_controllervibration_off	菜单和设置		Off	关
+ui_menus_options_accessibility_controllervibration_strong	菜单和设置		Strong	强
+ui_menus_options_accessibility_controllervibration_weak	菜单和设置		Weak	弱
+ui_menus_options_accessibility_desc_swapexplosivegelcryptosequencer	菜单和设置		Swaps the Explosive Gel to the left holster and the Decoder to the right holster when <color=yellow>on</color>.	<color=yellow>开启</color>后，爆炸凝胶换到左侧枪套，解码器换到右侧枪套。
+ui_menus_options_accessibility_desc_swapforearmreadout	菜单和设置		Moves the Forearm Readout from the left gauntlet to the right when <color=yellow>on</color>.	<color=yellow>开启</color>后，前臂显示屏从左臂铠移到右臂铠。
+ui_menus_options_accessibility_desc_swapgrapnelgun	菜单和设置		Moves the Grapnel Gun to the left arm when <color=yellow>on</color>.	<color=yellow>开启</color>后，抓钩枪移到左臂。
+ui_menus_options_accessibility_desc_swapsmokebombs	菜单和设置		Moves the Smoke Bombs from the left gauntlet to the right when <color=yellow>on</color>.\n\nSetting this to the opposite of your dominant hand can make it easier to grab and throw a Smoke Bomb.	<color=yellow>开启</color>后，烟雾弹从左臂铠移到右臂铠。\n\n把它设在惯用手的另一侧，抓取和投掷烟雾弹会更容易。
+ui_menus_options_accessibility_controllervibrationenabled	菜单和设置		Controller Vibration	控制器震动
+ui_menus_options_accessibility_swapbuttons_yb	菜单和设置		Swap Y and B Buttons	交换Y键和B键
+ui_menus_options_accessibility_swapexplosivegelcryptosequencer	菜单和设置		Swap Explosive Gel & Decoder	交换爆炸凝胶和解码器
+ui_menus_options_accessibility_swapforearmreadout	菜单和设置		Swap Forearm Readout	交换前臂显示屏
+ui_menus_options_accessibility_swapgrapnelgun	菜单和设置		Swap Grapnel Arm	交换抓钩手臂
+ui_menus_options_accessibility_swapsmokebombs	菜单和设置		Swap Smoke Bombs	交换烟雾弹
+ui_menus_options_audio	菜单和设置		Audio Options	音频选项
+ui_menus_options_audio_desc_subtitles	菜单和设置		Toggles subtitles <color=yellow>on</color> or <color=yellow>off</color>.	<color=yellow>开启</color>或<color=yellow>关闭</color>字幕。
+ui_menus_options_audio_desc_volumemaster	菜单和设置		Specifies the volume level of the game.\n\n<color=yellow>[0% - 100%]</color>	设置游戏的总音量。\n\n<color=yellow>[0% - 100%]</color>
+ui_menus_options_audio_desc_volumemusic	菜单和设置		Specifies the volume level for background music.\n\n<color=yellow>[0% - 100%]</color>	设置背景音乐的音量。\n\n<color=yellow>[0% - 100%]</color>
+ui_menus_options_audio_desc_volumesfx	菜单和设置		Specifies the volume level for sound effects.\n\n<color=yellow>[0% - 100%]</color>	设置音效的音量。\n\n<color=yellow>[0% - 100%]</color>
+ui_menus_options_audio_desc_volumevo	菜单和设置		Specifies the volume level for voice overs.\n\n<color=yellow>[0% - 100%]</color>	设置语音的音量。\n\n<color=yellow>[0% - 100%]</color>
+ui_menus_options_audio_label_subtitlessize	菜单和设置		Size	大小
+ui_menus_options_audio_label_subtitlessoundeffects	菜单和设置		Sound Effects	音效
+ui_menus_options_audio_subtitles_sizelarge	菜单和设置		Large	大
+ui_menus_options_audio_subtitles_sizemedium	菜单和设置		Medium	中
+ui_menus_options_audio_subtitles_sizesmall	菜单和设置		Small	小
+ui_menus_options_batch_custom	菜单和设置		Custom	自定义
+ui_menus_options_comfort	菜单和设置		Comfort Options	舒适度选项
+ui_menus_options_comfort_180turnfadetoblack	菜单和设置		Turn 180 Fade to Black	180度转身淡出至黑屏
+ui_menus_options_comfort_aimoffset	菜单和设置		Aim Angle Offset	瞄准角度偏移
+ui_menus_options_comfort_cinemavignette	菜单和设置		Cinematic Vignette	过场动画暗角
+ui_menus_options_comfort_crouchvignette	菜单和设置		Crouch Vignette	蹲下暗角
+ui_menus_options_comfort_desc_180turnfadetoblack	菜单和设置		Toggles fades to black on 180 turns.	开关180度转身时的黑屏淡出。
+ui_menus_options_comfort_desc_aimoffset	菜单和设置		Adjusts the vertical angle of your straight-ahead gaze pointer.\n\nTo calibrate, adjust this value until the aim reticle is directly forward.	调整正前方视线指针的垂直角度。\n\n校准时调整此数值，直到瞄准准星位于正前方。
+ui_menus_options_comfort_desc_cinemavignette	菜单和设置		Intensity of the screen vignette effect while in a cinematic sequence.\n\n<color=yellow>[Off - Low - Medium - High]</color>\n\nHigher intensity may help reduce motion sickness.	过场动画期间画面暗角效果的强度。\n\n<color=yellow>[关 - 低 - 中 - 高]</color>\n\n强度越高，越有助于减轻晕动症。
+ui_menus_options_comfort_desc_crouchvignette	菜单和设置		Intensity of the screen vignette effect while crouching:\n\n<color=yellow>[Off - Low - Medium - High]</color>\n\nHigher intensity may help reduce motion sickness.	蹲下时画面暗角效果的强度：\n\n<color=yellow>[关 - 低 - 中 - 高]</color>\n\n强度越高，越有助于减轻晕动症。
+ui_menus_options_comfort_desc_dominanthand	菜单和设置		Toggles the dominant hand between <color=yellow>right</color> and <color=yellow>left</color>.	在<color=yellow>右手</color>和<color=yellow>左手</color>之间切换惯用手。
+ui_menus_options_comfort_desc_fallingvignette	菜单和设置		Intensity of the screen vignette effect while falling:\n\n<color=yellow>[Off - Low - Medium - High]</color>\n\nHigher intensity may help reduce motion sickness.	下落时画面暗角效果的强度：\n\n<color=yellow>[关 - 低 - 中 - 高]</color>\n\n强度越高，越有助于减轻晕动症。
+ui_menus_options_comfort_desc_forcegrab	菜单和设置		Method of grabbing interactable objects from a distance:\n\n<color=yellow>Palm:</color> Aim with your hands, palm facing towards the object.\n\n<color=yellow>Point:</color> Aim with your hands, index finger pointing at the object.	远距离抓取可互动物品的方式：\n\n<color=yellow>手掌：</color>用手瞄准，掌心朝向物品。\n\n<color=yellow>食指：</color>用手瞄准，食指指向物品。
+ui_menus_options_comfort_desc_hangingvignette	菜单和设置		Intensity of the screen vignette effect while hanging from a perch.\n\n<color=yellow>[Off - Low - Medium - High]</color>\n\nHigher intensity may help reduce motion sickness.	从制高点倒挂时画面暗角效果的强度。\n\n<color=yellow>[关 - 低 - 中 - 高]</color>\n\n强度越高，越有助于减轻晕动症。
+ui_menus_options_comfort_desc_hipwidth	菜单和设置		Sets the width for the detection area for the hip holsters to different body types.\n\n<color=yellow>[Default], [Wide], or [Wider]</color>\n\nAdjust this setting if you find it hard to grab gadgets from your hip holsters.	按不同体型设置腰侧枪套感应区的宽度。\n\n<color=yellow>[默认]，[宽]或[更宽]</color>\n\n如果很难抓到腰侧枪套里的装备，请调整此设置。
+ui_menus_options_comfort_desc_impactvignette	菜单和设置		Intensity of the screen vignette effect while being forcibly moved by an impact or explosion:\n\n<color=yellow>[Off - Low - Medium - High]</color>\n\nHigher intensity may help reduce motion sickness.	被冲击或爆炸强行推动时画面暗角效果的强度：\n\n<color=yellow>[关 - 低 - 中 - 高]</color>\n\n强度越高，越有助于减轻晕动症。
+ui_menus_options_comfort_desc_locomotionvignette	菜单和设置		Intensity of the screen vignette effect while in motion:\n\n<color=yellow>[Off - Low - Medium - High]</color>\n\nHigher intensity may help reduce motion sickness.	移动时画面暗角效果的强度：\n\n<color=yellow>[关 - 低 - 中 - 高]</color>\n\n强度越高，越有助于减轻晕动症。
+ui_menus_options_comfort_desc_rotatevignette	菜单和设置		Intensity of the screen vignette effect when using the controller to rotate:\n\n<color=yellow>[Off - Low - Medium - High]</color>\n\nHigher intensity may help reduce motion sickness.	用控制器转向时画面暗角效果的强度：\n\n<color=yellow>[关 - 低 - 中 - 高]</color>\n\n强度越高，越有助于减轻晕动症。
+ui_menus_options_comfort_desc_screenshake	菜单和设置		Toggles screen shaking effects on or off.	开关画面震动效果。
+ui_menus_options_comfort_desc_seatedmode	菜单和设置		Moves the gadget holsters upward to make them easier to grab while playing seated.\n\n<color=yellow>[Off - On]</color>	把装备枪套上移，坐着游玩时更容易抓取。\n\n<color=yellow>[关 - 开]</color>
+ui_menus_options_comfort_desc_targetingangle	菜单和设置		"Select this to enter a calibration screen to adjust your ""center of vision"" angle up or down.\n\nAdjust this if you find your aim reticle for Batarangs to be too high or too low."	选择此项进入校准画面，上下调整“视野中心”的角度。\n\n如果觉得蝙蝠镖的瞄准准星偏高或偏低，请调整此项。
+ui_menus_options_comfort_desc_turnangle	菜单和设置		Rotation angle for Snap Turns or Step Turns:\n\n<color=yellow>[30 - 45 - 60 - 90]</color>	瞬间转向或分步转向的旋转角度：\n\n<color=yellow>[30 - 45 - 60 - 90]</color>
+ui_menus_options_comfort_desc_turnmethod	菜单和设置		Method of rotating your facing when using the control stick:\n\n<color=yellow>Snap Turns:</color> Tap to instantly rotate by a specified angle.\n\n<color=yellow>Step Turns:</color> Tap to rotate by a specified angle at a specified speed.\n\n<color=yellow>Smooth Turns:</color> Hold to continuously rotate at a specified speed.	用摇杆转动朝向的方式：\n\n<color=yellow>瞬间转向：</color>轻推，立即旋转指定角度。\n\n<color=yellow>分步转向：</color>轻推，以指定速度旋转指定角度。\n\n<color=yellow>平滑转向：</color>按住，以指定速度持续旋转。
+ui_menus_options_comfort_desc_turnspeed	菜单和设置		Rotation speed for Smooth Turns or Step Turns:\n\n<color=yellow>[1 (slowest) - 10 (fastest)]</color>\n\nFaster speeds may help reduce motion sickness.	平滑转向或分步转向的旋转速度：\n\n<color=yellow>[1（最慢）- 10（最快）]</color>\n\n速度越快，越有助于减轻晕动症。
+ui_menus_options_comfort_dominanthand	菜单和设置		Dominant Hand	惯用手
+ui_menus_options_comfort_dominanthandsetting_left	菜单和设置		Left	左
+ui_menus_options_comfort_dominanthandsetting_right	菜单和设置		Right	右
+ui_menus_options_comfort_fallingvignette	菜单和设置		Falling Vignette	下落暗角
+ui_menus_options_comfort_forcegrabmode	菜单和设置		Object Grab Input	抓取物品方式
+ui_menus_options_comfort_forcegrabsetting_gaze	菜单和设置		Gaze	视线
+ui_menus_options_comfort_forcegrabsetting_palm	菜单和设置		Palm	手掌
+ui_menus_options_comfort_forcegrabsetting_point	菜单和设置		Point	食指
+ui_menus_options_comfort_grapnelgun_left	菜单和设置		Left Arm	左臂
+ui_menus_options_comfort_grapnelgun_right	菜单和设置		Right Arm	右臂
+ui_menus_options_comfort_hangingvignette	菜单和设置		Hanging Vignette	倒挂暗角
+ui_menus_options_comfort_hipholster_default	菜单和设置		Default	默认
+ui_menus_options_comfort_hipholster_flipped	菜单和设置		Flipped	对调
+ui_menus_options_comfort_hipwidth	菜单和设置		Hip Width	腰部宽度
+ui_menus_options_comfort_hipwidth_default	菜单和设置		Default	默认
+ui_menus_options_comfort_hipwidth_wide	菜单和设置		Wide	宽
+ui_menus_options_comfort_hipwidth_wider	菜单和设置		Wider	更宽
+ui_menus_options_comfort_involuntarymotionvignette	菜单和设置		Involuntary Motion Vignette	被动位移暗角
+ui_menus_options_comfort_locomotionvignette	菜单和设置		Locomotion Vignette	移动暗角
+ui_menus_options_comfort_rotatevignette	菜单和设置		Rotation Vignette	转向暗角
+ui_menus_options_comfort_screenshake	菜单和设置		Screen Shake	画面震动
+ui_menus_options_comfort_seatedmode	菜单和设置		Seated Mode	坐姿模式
+ui_menus_options_comfort_smokebombholster_left	菜单和设置		Left Arm	左臂
+ui_menus_options_comfort_smokebombholster_right	菜单和设置		Right Arm	右臂
+ui_menus_options_comfort_swapcontrolsticks	菜单和设置		Swap Control Sticks	交换摇杆
+ui_menus_options_comfort_targetingangle_calibrate	菜单和设置		Calibrate	校准
+ui_menus_options_comfort_turnangle	菜单和设置		Turn Angle	转向角度
+ui_menus_options_comfort_turnmethod	菜单和设置		Turn Method	转向方式
+ui_menus_options_comfort_turnspeed	菜单和设置		Turn Speed	转向速度
+ui_menus_options_comfort_turntypesetting_smooth	菜单和设置		Smooth Turns	平滑转向
+ui_menus_options_comfort_turntypesetting_snap	菜单和设置		Snap Turns	瞬间转向
+ui_menus_options_comfort_turntypesetting_step	菜单和设置		Step Turns	分步转向
+ui_menus_options_controls	菜单和设置		Controls Options	操作选项
+ui_menus_options_desc_disableanglerangeinputs	菜单和设置		Disables inputs related to toggling on the Angle Ruler and Range Finder.	禁用与开启角度尺和测距仪有关的按键。
+ui_menus_options_difficulty	菜单和设置		Difficulty Options	难度选项
+ui_menus_options_difficulty_desc_combat	菜单和设置		Adjusts enemy attack aggression and damage dealt.\n\n<color=yellow>[Easy - Normal - Hard]</color>\n\nHigher intensity may help reduce motion sickness.	调整敌人的攻击欲望和造成的伤害。\n\n<color=yellow>[简单 - 普通 - 困难]</color>\n\n强度越高，越有助于减轻晕动症。
+ui_menus_options_difficulty_desc_easy	菜单和设置		For novice crime fighters or those new to the action adventure genre. Enemies are no match for the strength, gadgets, and intelligence of The Batman.	适合初出茅庐的打击犯罪者，或刚接触动作冒险类游戏的玩家。敌人完全不是蝙蝠侠力量，装备和智慧的对手。
+ui_menus_options_difficulty_desc_hard	菜单和设置		A challenging difficulty for skilled Caped Crusaders. Enemies are faster, tougher, and more dangerous right from the start!	为身手老练的披风斗士准备的高难度。敌人从一开始就更快，更强悍，更危险！
+ui_menus_options_difficulty_desc_hintfrequency	菜单和设置		Changes the frequency of puzzle and navigation hints.	改变解谜和导航提示的出现频率。
+ui_menus_options_difficulty_desc_investigation	菜单和设置		Affects voice over and Detective Vision hints.\n\n<color=yellow>[Easy - Normal - Hard]</color>\n\n[Not yet implemented]\n\nHigher intensity may help reduce motion sickness.	影响语音提示和侦探模式提示。\n\n<color=yellow>[简单 - 普通 - 困难]</color>\n\n[尚未实装]\n\n强度越高，越有助于减轻晕动症。
+ui_menus_options_difficulty_desc_normal	菜单和设置		A balanced difficulty option suitable for most players. Enemies are tough and aggressive but you are The Batman, ready to bring justice to the streets.	难度均衡，适合大多数玩家。敌人强悍好斗，但你是蝙蝠侠，随时准备为街头带来正义。
+ui_menus_options_difficulty_desc_stealth	菜单和设置		Adjusts enemy perception cones and time.\n\n<color=yellow>[Easy - Normal - Hard]</color>\n\n[Not yet implemented]\n\nHigher intensity may help reduce motion sickness.	调整敌人的视野范围和察觉时间。\n\n<color=yellow>[简单 - 普通 - 困难]</color>\n\n[尚未实装]\n\n强度越高，越有助于减轻晕动症。
+ui_menus_options_difficulty_label_combat	菜单和设置		Combat Difficulty	战斗难度
+ui_menus_options_difficulty_label_easy	菜单和设置		Easy	简单
+ui_menus_options_difficulty_label_hard	菜单和设置		Hard	困难
+ui_menus_options_difficulty_label_hintfrequency	菜单和设置		Hint Frequency	提示频率
+ui_menus_options_difficulty_label_investigation	菜单和设置		Investigation Difficulty	调查难度
+ui_menus_options_difficulty_label_medium	菜单和设置		Normal	普通
+ui_menus_options_difficulty_label_stealth	菜单和设置		Stealth Difficulty	潜行难度
+ui_menus_options_exit	菜单和设置		Exit	退出
+ui_menus_options_globalsetting_high	菜单和设置		High	高
+ui_menus_options_globalsetting_low	菜单和设置		Low	低
+ui_menus_options_globalsetting_medium	菜单和设置		Medium	中
+ui_menus_options_globalsetting_off	菜单和设置		Off	关
+ui_menus_options_globalsetting_on	菜单和设置		On	开
+ui_menus_options_language	菜单和设置		Language Options	语言选项
+ui_menus_options_language_english	菜单和设置		English	英语
+ui_menus_options_language_french	菜单和设置		French	法语
+ui_menus_options_language_german	菜单和设置		German	德语
+ui_menus_options_language_japanese	菜单和设置		Japanese	日语
+ui_menus_options_language_skorean	菜单和设置		Korean	韩语
+ui_menus_options_language_spanish_spain	菜单和设置		Spanish	西班牙语
+ui_menus_options_other	菜单和设置		Other Options	其他选项
+ui_menus_options_other_analytics	菜单和设置		Analytics Agreement	数据分析协议
+ui_menus_options_turn180setting_hold	菜单和设置		Hold	按住
+ui_menus_options_turn180setting_tap	菜单和设置		Tap	轻推
+ui_menus_options_turn180setting_disable	菜单和设置		Disable	禁用
+ui_menus_options_tabs_audio	菜单和设置		Audio	音频
+ui_menus_options_tabs_comfort	菜单和设置		Comfort	舒适度
+ui_menus_options_tabs_controls	菜单和设置		Controls	操作
+ui_menus_options_tabs_difficulty	菜单和设置		Difficulty	难度
+ui_menus_options_tabs_language	菜单和设置		Language	语言
+ui_menus_options_tabs_other	菜单和设置		Other	其他
+ui_menus_other_deletealldata	菜单和设置		Delete All Data	删除所有数据
+ui_menus_pause_challengestagelanding	菜单和设置		Active AR Challenge	当前AR挑战
+ui_menus_pause_trainingsimlanding	菜单和设置		Training	训练
+ui_menus_popup_deletealldata_confirm	菜单和设置		Delete	删除
+ui_menus_popup_deletealldata_message	菜单和设置		WARNING: Deletes all save files and restarts the application. Are you sure you want to proceed?	警告：将删除所有存档并重新启动程序。确定要继续吗？
+ui_menus_popup_erasesaveslot_confirm	菜单和设置		Erase	清除
+ui_menus_popup_erasesaveslot_message	菜单和设置		By erasing, all progress for the selected save slot will be lost.	清除后，所选存档位的全部进度都会丢失。
+ui_menus_popup_exittobasictraining_confirm	菜单和设置		Enter Training	进入训练
+ui_menus_popup_exittobasictraining_message	菜单和设置		Some unsaved progress may be lost when entering the Basic Training simulator. Continue?	进入基础训练模拟器后，部分未保存的进度可能会丢失。要继续吗？
+ui_menus_popup_exittomain_confirm	菜单和设置		Exit	退出
+ui_menus_popup_exittomain_message	菜单和设置		Are you sure you want to quit? Any unsaved progress will be lost.	确定要退出吗？所有未保存的进度都会丢失。
+ui_menus_popup_general_cancel	菜单和设置		Cancel	取消
+ui_menus_popup_quitapp_confirm	菜单和设置		Exit	退出
+ui_menus_popup_quitapp_message	菜单和设置		Exit the game?	要退出游戏吗？
+ui_menus_popup_restartcheckpoint_confirm	菜单和设置		Restart	重新开始
+ui_menus_popup_restartcheckpoint_message	菜单和设置		Restart from latest checkpoint? Any unsaved progress will be lost.	要从最近的检查点重新开始吗？所有未保存的进度都会丢失。
+ui_menus_popup_returntobatcave_message	菜单和设置		Return to the Batcave?	要返回蝙蝠洞吗？
+ui_menus_predatortactics_AerialAssault_description	菜单和设置		Glide Kick an enemy and then knock him out on the ground.	用滑翔踢踢中一名敌人，再趁他倒地时将其击昏。
+ui_menus_predatortactics_AerialAssault_name	菜单和设置		Aerial Assault	空中突袭
+ui_menus_predatortactics_ArmorPiercing_description	菜单和设置		Take out the armored enemy first.	首先解决穿护甲的敌人。
+ui_menus_predatortactics_ArmorPiercing_name	菜单和设置		Armor Piercing	穿甲
+ui_menus_predatortactics_BlastZone_description	菜单和设置		Explode a weak wall into an enemy to knock him out.	炸开脆弱的墙壁，把墙后的敌人击昏。
+ui_menus_predatortactics_BlastZone_name	菜单和设置		Blast Zone	爆破区
+ui_menus_predatortactics_BoomBox_description	菜单和设置		Use Explosive Gel to stun an enemy getting a weapon from the Weapons Crate.	用爆炸凝胶震晕正从武器箱取武器的敌人。
+ui_menus_predatortactics_BoomBox_name	菜单和设置		Boom Box	爆炸箱
+ui_menus_predatortactics_BreakingAndEntering_description	菜单和设置		Perform a takedown through a weak wooden wall.	穿过脆弱的木墙施展一次击倒。
+ui_menus_predatortactics_BreakingAndEntering_name	菜单和设置		Breaking and Entering	破墙而入
+ui_menus_predatortactics_BreakYourFall_description	菜单和设置		Perform a Drop Attack by falling on top of an enemy from a ledge or glide then knock him out on the ground.	从平台边缘或滑翔中落到敌人身上，施展坠落攻击，再趁他倒地时将其击昏。
+ui_menus_predatortactics_BreakYourFall_name	菜单和设置		Break Your Fall	有人垫背
+ui_menus_predatortactics_BringingDownTheRoof_description	菜单和设置		Explode a weak ceiling onto an enemy to knock him out.	炸塌敌人头顶脆弱的天花板，把他击昏。
+ui_menus_predatortactics_BringingDownTheRoof_name	菜单和设置		Bringing Down the Roof	天塌下来
+ui_menus_predatortactics_BulletProof_description	菜单和设置		Take down all enemies without taking damage.	不受任何伤害，击倒所有敌人。
+ui_menus_predatortactics_BulletProof_name	菜单和设置		Bullet Proof	刀枪不入
+ui_menus_predatortactics_ChaosTheory_description	菜单和设置		Perform an inverted takedown on an enemy equipped with thermal goggles.	对戴热成像护目镜的敌人施展一次倒挂击倒。
+ui_menus_predatortactics_ChaosTheory_name	菜单和设置		Chaos Theory	混沌理论
+ui_menus_predatortactics_ConfiscatedWeapon_description	菜单和设置		Disarm an enemy with the Batclaw and take him down.	用蝙蝠爪缴下敌人的武器，再将他击倒。
+ui_menus_predatortactics_ConfiscatedWeapon_name	菜单和设置		Confiscated Weapon	没收武器
+ui_menus_predatortactics_CrowdControl_description	菜单和设置		Take down 3 enemies at once with one wall using Explosive Gel.	用爆炸凝胶炸开一面墙，同时击倒3名敌人。
+ui_menus_predatortactics_CrowdControl_name	菜单和设置		Crowd Control	人群控制
+ui_menus_predatortactics_DontTouchThatDial_description	菜单和设置		Take down the enemy carrying the Jammer backpack last.	把背着干扰背包的敌人留到最后击倒。
+ui_menus_predatortactics_DontTouchThatDial_name	菜单和设置		Don't Touch That Dial	别换台
+ui_menus_predatortactics_FireHazard_description	菜单和设置		Explode a fire extinguisher and perform a takedown on an enemy caught in the smoke	引爆灭火器，对困在烟雾中的敌人施展一次击倒
+ui_menus_predatortactics_FireHazard_name	菜单和设置		Fire Hazard	火灾隐患
+ui_menus_predatortactics_FistsofFury_description	菜单和设置		Take down an enemy with a beatdown.	用猛击击倒一名敌人。
+ui_menus_predatortactics_FistsofFury_name	菜单和设置		Fists of Fury	狂怒铁拳
+ui_menus_predatortactics_GrateMoves_description	菜单和设置		Jump out of a floor grate and take down an enemy.	跳出地板格栅，击倒一名敌人。
+ui_menus_predatortactics_GrateMoves_name	菜单和设置		Grate Moves	格外精彩
+ui_menus_predatortactics_GrateThenGrab_description	菜单和设置		Exit a floor grate and take down an enemy without being detected.	从地板格栅出来，在不被发现的情况下击倒一名敌人。
+ui_menus_predatortactics_GrateThenGrab_name	菜单和设置		Grate Then Grab	出栅擒敌
+ui_menus_predatortactics_HangTime_description	菜单和设置		Perform an Inverted Takedown from a vantage point.	从制高点施展一次倒挂击倒。
+ui_menus_predatortactics_HangTime_name	菜单和设置		Hang Time	倒挂时刻
+ui_menus_predatortactics_HaveaNiceTrip_description	菜单和设置		Slide into an enemy and then knock him out on the ground.	滑铲撞倒一名敌人，再趁他倒地时将其击昏。
+ui_menus_predatortactics_HaveaNiceTrip_name	菜单和设置		Have a Nice Trip	一路走好
+ui_menus_predatortactics_HitandRun_description	菜单和设置		Punch an armed enemy.	出拳击中一名持枪敌人。
+ui_menus_predatortactics_HitandRun_name	菜单和设置		Hit and Run	打了就跑
+ui_menus_predatortactics_KnockKnock_description	菜单和设置		Distract an enemy using a Batarang and perform a Silent Takedown while he is distracted.	用蝙蝠镖引开一名敌人的注意，趁他分心时施展一次无声击倒。
+ui_menus_predatortactics_KnockKnock_name	菜单和设置		Knock Knock	咚咚咚
+ui_menus_predatortactics_MindYourHead_description	菜单和设置		Knock down an enemy with a Batarang and then take him down.	用蝙蝠镖打倒一名敌人，再将他击倒。
+ui_menus_predatortactics_MindYourHead_name	菜单和设置		Mind Your Head	小心脑袋
+ui_menus_predatortactics_RoundTheBend_description	菜单和设置		Use Corner Cover to hide and then take down an approaching enemy.	利用转角掩体藏身，击倒靠近的敌人。
+ui_menus_predatortactics_RoundTheBend_name	菜单和设置		Round the Bend	转角遇袭
+ui_menus_predatortactics_ScareTactics_description	菜单和设置		Appear out of nowhere to surprise a terrified enemy.	突然现身，吓一名惊恐的敌人一跳。
+ui_menus_predatortactics_ScareTactics_name	菜单和设置		Scare Tactics	恐吓战术
+ui_menus_predatortactics_SilenceIsGolden_description	菜单和设置		Sneak up behind a henchman and perform a Silent Takedown.	悄悄绕到一名手下背后，施展一次无声击倒。
+ui_menus_predatortactics_SilenceIsGolden_name	菜单和设置		Silence Is Golden	沉默是金
+ui_menus_predatortactics_SkullCracker_description	菜单和设置		Sneak up behind two enemies and perform a double takedown.	悄悄绕到两名敌人背后，施展一次双重击倒。
+ui_menus_predatortactics_SkullCracker_name	菜单和设置		Skull Cracker	碰头开瓢
+ui_menus_predatortactics_SmashandGrab_description	菜单和设置		Perform an Inverted Takedown from a vantage point through the glass ceiling.	从制高点穿过玻璃天花板，施展一次倒挂击倒。
+ui_menus_predatortactics_SmashandGrab_name	菜单和设置		Smash and Grab	破窗擒贼
+ui_menus_predatortactics_SmashLanding_description	菜单和设置		Drop through a Ceiling Grate onto an enemy below to take him down.	穿过天花板格栅落到下方敌人身上，将他击倒。
+ui_menus_predatortactics_SmashLanding_name	菜单和设置		Smash Landing	强行着陆
+ui_menus_predatortactics_SmokeDetector_description	菜单和设置		Use the smoke pellet to create a smoke cloud and take down an enemy as he panics in the smoke.	用烟雾弹制造烟雾，趁敌人在烟雾中惊慌时将他击倒。
+ui_menus_predatortactics_SmokeDetector_name	菜单和设置		Smoke Detector	烟雾探测器
+ui_menus_predatortactics_TaketheBait_description	菜单和设置		Attract an enemy with the Sonic Batarang and take him down (upgrade required).	用音波蝙蝠镖引来一名敌人，再将他击倒（需升级）。
+ui_menus_predatortactics_TaketheBait_name	菜单和设置		Take the Bait	愿者上钩
+ui_menus_predatortactics_TheMagicNumber_description	菜单和设置		Use the Multi-Batarang to knock down 3 henchmen with one throw.	一次投出多重蝙蝠镖，打翻3名手下。
+ui_menus_predatortactics_TheMagicNumber_name	菜单和设置		The Magic Number	神奇数字
+ui_menus_predatortactics_ThreeForThree_description	菜单和设置		Take down 3 enemies with 3 different walls at once using Explosive Gel.	用爆炸凝胶同时炸开3面不同的墙，击倒3名敌人。
+ui_menus_predatortactics_ThreeForThree_name	菜单和设置		Three for Three	三发三中
+ui_menus_predatortactics_ThreeStrikes_description	菜单和设置		Strike three different armed enemies	击中三名不同的持枪敌人
+ui_menus_predatortactics_ThreeStrikes_name	菜单和设置		Three Strikes	三振出局
+ui_menus_predatortactics_TwoforTwo_description	菜单和设置		Take down 2 enemies with 2 different walls at once using Explosive Gel.	用爆炸凝胶同时炸开2面不同的墙，击倒2名敌人。
+ui_menus_predatortactics_TwoforTwo_name	菜单和设置		Two for Two	两发两中
+ui_menus_predatortactics_VentingAnger_description	菜单和设置		Perform a Takedown through a vent cover.	穿过通风口盖施展一次击倒。
+ui_menus_predatortactics_VentingAnger_name	菜单和设置		Venting Anger	通风泄愤
+ui_menus_predatortactics_WatchYourStep_description	菜单和设置		Spray the Explosive Gel on the floor to stun a patrolling enemy.	把爆炸凝胶喷在地上，震晕巡逻的敌人。
+ui_menus_predatortactics_WatchYourStep_name	菜单和设置		Watch Your Step	小心脚下
+ui_menus_predatortactics_WeaponJam_description	菜单和设置		Disrupt an enemy's gun with the Disruptor and take him down when his gun jams (upgrade required).	用干扰器干扰敌人的枪，趁他的枪卡壳时将他击倒（需要升级）。
+ui_menus_predatortactics_WeaponJam_name	菜单和设置		Weapon Jam	枪械卡壳
+ui_menus_predatortactics_WhatGoesUp_description	菜单和设置		When an enemy climbs to the top of a ladder, detonate explosive gel to send him flying back down.	敌人爬到梯子顶端时引爆爆炸凝胶，把他炸飞下去。
+ui_menus_predatortactics_WhatGoesUp_name	菜单和设置		What Goes Up	有上必有下
+ui_menus_profileselect_continue	菜单和设置		Continue	继续
+ui_menus_profileselect_empty	菜单和设置		EMPTY	空
+ui_menus_profileselect_erase	菜单和设置		Erase	清除
+ui_menus_resume	菜单和设置		Resume	继续游戏
+ui_menus_shortcut_button_dualvis	菜单和设置		Toggle Dual Visuals	开关双重画面
+ui_menus_shortcut_button_mrmode	菜单和设置		Mixed Reality Mode	混合现实模式
+ui_menus_shortcut_seatedmode	菜单和设置		Seated Mode [{0}]	坐姿模式 [{0}]
+ui_menus_trainingsim_combat	菜单和设置		Combat Modules	格斗模块
+ui_menus_trainingsim_main	菜单和设置		Training Simulator	训练模拟器
+ui_menus_tray_button_application	菜单和设置		Settings	设置
+ui_menus_tray_button_areamap	菜单和设置		Map	地图
+ui_menus_tray_button_database	菜单和设置		Database	数据库
+ui_menus_tray_button_investigations	菜单和设置		Investigations	调查
+ui_menus_tray_button_missions	菜单和设置		Missions	任务
+ui_menus_tray_button_options	菜单和设置		Options	选项
+ui_menus_tray_button_quittotitle	菜单和设置		Exit	退出
+ui_menus_waynetech_acquired	菜单和设置		Acquired	已获得
+ui_menus_waynetech_purchase	菜单和设置		Purchase	购买
+ui_menus_devtray_toggleocclusionculling	菜单和设置		Toggle Occlusion Culling	开关遮挡剔除
+ui_menus_options_cheas_shoulderdeadzonecomboonly	菜单和设置		Shoulder Deadzone Combo Only	肩部死区仅限连击
+ui_menus_artraining_predatortraining	菜单和设置		Predator Training	猎手训练
+ui_menus_artraining_combattraining	菜单和设置		Combat Training	格斗训练
+ui_menus_archallenges	菜单和设置		Challenges	挑战
+ui_menus_challenges_currentscore	菜单和设置		Current Score:	当前得分：
+ui_menus_challenges_currenttime	菜单和设置		Current Time:	当前时间：
+ui_menus_challenges_combatminscore	菜单和设置		Minimum Combat Score	最低战斗得分
+ui_menus_options_combowidget_color_yellow	菜单和设置		Yellow	黄色
+ui_menus_options_combowidget_color_blue	菜单和设置		Blue	蓝色
+ui_menus_options_gameplay_combowidgetcolor	菜单和设置		Combat Widgets Color	战斗提示颜色
+ui_menus_options_gameplay_combowidgetcolor_desc	菜单和设置		Changes the color of the combat prompts.\n\n<color=yellow>[Yellow - Blue]</color>	改变战斗提示的颜色。\n\n<color=yellow>[黄色 - 蓝色]</color>
+ui_menu_options_gameplay_widgetbrightness	菜单和设置		Combat Widgets Brightness	战斗提示亮度
+ui_menu_options_gameplay_widgetbrightness_desc	菜单和设置		Specifies the brightness of the combat prompts.\n\n<color=yellow>[0% - 100%]</color>	设置战斗提示的亮度。\n\n<color=yellow>[0% - 100%]</color>
+ui_menus_batcave_gothamspawner_jezroof	菜单和设置		Gunrunning	军火走私
+ui_menus_batcave_gothamspawner_aptext	菜单和设置		Room with a View	看得见风景的房间
+ChapterTitle_DaysUntil_D0	菜单和设置		6 DAYS UNTIL THE DAY OF WRATH	距愤怒之日还有6天
+ChapterTitle_DaysUntil_D1	菜单和设置		5 DAYS UNTIL THE DAY OF WRATH	距愤怒之日还有5天
+ChapterTitle_DaysUntil_D2	菜单和设置		4 DAYS UNTIL THE DAY OF WRATH	距愤怒之日还有4天
+ChapterTitle_DaysUntil_D3	菜单和设置		3 DAYS UNTIL THE DAY OF WRATH	距愤怒之日还有3天
+ChapterTitle_DaysUntil_D3_B	菜单和设置		2 DAYS UNTIL THE DAY OF WRATH	距愤怒之日还有2天
+ChapterTitle_DaysUntil_D3_C3	菜单和设置		1 DAY UNTIL THE DAY OF WRATH	距愤怒之日还有1天
+ui_menus_artraining_predtraining_desc	菜单和设置		String them up and take them out. Master the skills required to prevail in predator encounters.	把他们吊起来，逐个击倒。掌握在猎手遭遇战中取胜的技巧。
+ui_menus_artraining_combattraining_desc	菜单和设置		Punch counter win. Master the skills required to prevail in combat.	出拳，反击，取胜。掌握在战斗中取胜的技巧。
+ui_menus_options_accessibility_desc_swapscontrolsticks	菜单和设置		"Swaps movement to the right stick and rotation to the left stick when <color=""yellow"">on</color>."	"<color=""yellow"">开启</color>后，右摇杆负责移动，左摇杆负责转向。"
+ui_menus_options_accessibility_controllervibrationenabled_desc	菜单和设置		Toggle to enable/disable controller vibration.	开启或关闭控制器震动。
+ui_menus_options_accessibility_controllervibrationstrength_desc	菜单和设置		Controls the strength of the controller vibration effect:\n\n<color=yellow>[Strong] - [Medium] - [Weak] - [Off]</color>	调节控制器震动效果的强度：\n\n<color=yellow>[强] - [中] - [弱] - [关]</color>
+ui_menu_options_comfort_widgetbrightness_alt	菜单和设置		Combat Prompt Brightness	战斗提示亮度
+ui_menus_options_comfort_combowidgetcolor_alt	菜单和设置		Combat Prompt Color	战斗提示颜色
+ui_menus_options_audio_label_subtitlessize_desc	菜单和设置		Changes the size of the subtitles:\n\n<color=yellow>[Large] - [Medium] - [Small]</color>	改变字幕的大小：\n\n<color=yellow>[大] - [中] - [小]</color>
+st: ui_menus_options_audio_label_subtitlesdirection_desc	菜单和设置		Adds an indicator to the subtitles showing the direction of the speaker.	在字幕上添加指示标记，显示说话人所在的方向。
+st: ui_menus_options_audio_label_subtitlesspeakername_desc	菜单和设置		Specifies whether to show the speaker's name over subtitles.	设置是否在字幕上方显示说话人的姓名。
+ui_menus_options_audio_label_subtitlessoundeffects_desc	菜单和设置		Specifies whether sound effects will be captioned as subtitles.	设置是否用字幕标注音效。
+ChapterTitle_DaysUntil_ZERO	菜单和设置		THE DAY OF WRATH	愤怒之日
+ui_menus_header_initialoptions_vrpreset	菜单和设置		Comfort Preset	舒适度预设
+ui_menus_header_initialoptions_difficulty	菜单和设置		Select Difficulty	选择难度
+ui_menus_header_initialoptions_vrpreset_confirm	菜单和设置		Confirm VR Comfort Options	确认VR舒适度选项
+ui_menus_options_accessibility_swapinvertedperchhangcontrols	菜单和设置		Swap Inverted Perch Hang Controls	交换倒挂操控
+ui_menus_options_comfort_speedlines	菜单和设置		Speed Line Effects	速度线效果
+ui_menus_options_comfort_desc_speedlines	菜单和设置		Toggle to enable or disable Speed Line effects when moving quickly.	开启或关闭快速移动时的速度线效果。
+ui_menus_options_accessibility_desc_swapinvertedperchhangcontrols	菜单和设置		Toggle to swap the exit/return inputs while in inverted perch hang mode.	交换倒挂状态下“离开”和“返回”的按键。
+ui_menus_options_comfort_turn180method	菜单和设置		Turn 180 Method	180度转身方式
+ui_menus_options_comfort_desc_turn180method	菜单和设置		Method of activating a 180 turn:\n\n<color=yellow>Hold:</color> Hold right stick down to activate 180 turn.\n\n<color=yellow>Tap:</color> Tap right stick down to activate 180 turn.\n\n<color=yellow>Disable:</color> Disable 180 turns.	触发180度转身的方式：\n\n<color=yellow>按住：</color>向下按住右摇杆，触发180度转身。\n\n<color=yellow>轻推：</color>向下轻推右摇杆，触发180度转身。\n\n<color=yellow>禁用：</color>禁用180度转身。
+ui_menus_challenges_stagelocked_header	菜单和设置		[Stage unavailable]	[关卡不可用]
+ui_menus_challenges_stagelocked_body	菜单和设置		Continue story to unlock	继续剧情以解锁
+ui_menus_popup_restartchallenge_message	菜单和设置		Restart challenge? Current score will not be saved.	要重新开始挑战吗？当前得分不会保存。
+ui_menus_popup_restarttraining_message	菜单和设置		Restart the current training module?	要重新开始当前训练模块吗？
+ui_menus_title_tos	菜单和设置		Terms of Service	服务条款
+ui_menus_title_tos_url	菜单和设置		https://www.meta.com/legal/quest/games-terms-of-service/	https://www.meta.com/legal/quest/games-terms-of-service/
+ui_menus_title_tos_accept	菜单和设置		Accept	接受
+ui_menus_title_tos_instructions	菜单和设置		Please review and accept the Terms of Service.	请阅读并接受服务条款。
+ui_menus_title_pp	菜单和设置		Privacy Policy	隐私政策
+ui_menus_title_pp_url	菜单和设置		https://www.meta.com/legal/privacy-policy/	https://www.meta.com/legal/privacy-policy/
+ui_menus_title_pp_instructions	菜单和设置		Please review and accept our Privacy Policy.	请阅读并接受我们的隐私政策。
+ui_menus_title_modifyprofile	菜单和设置		Modify Saved Game File	管理游戏存档
+ui_menus_profileselect_erased	菜单和设置		Erased	已清除
+ui_menus_popup_restorebackup_message	菜单和设置		This action will replace all saved progress for this slot with the selected backup file. Continue?	此操作会用所选备份文件覆盖该存档位的全部进度。要继续吗？
+ui_menus_popup_restorebackup_confirm	菜单和设置		Restore	恢复
+ui_menus_options_comfort_desc_dynamicres	菜单和设置		While ON, helps maintain frame rate while rendering at an optimal resolution. Automatically adjusts resolution during heavy GPU work and increases image quality when possible.	开启后，有助于在以最佳分辨率渲染的同时保持帧率。显卡负载较重时自动调整分辨率，条件允许时提高画质。
+ui_menus_options_comfort_dynamicres	菜单和设置		Dynamic Resolution	动态分辨率
+ui_menus_title_regionselect	菜单和设置		Select Region	选择地区
+ui_menus_title_regionselect_americas	菜单和设置		Americas	美洲
+ui_menus_title_regionselect_europe	菜单和设置		Europe	欧洲
+ui_menus_title_regionselect_japan	菜单和设置		Japan	日本
+ui_menus_title_regionselect_skorea	菜单和设置		South Korea	韩国
+ui_menus_title_regionselect_other	菜单和设置		Other	其他
+ui_menus_title_tos_acknowledge	菜单和设置		Acknowledge	确认
+ui_menus_options_language_spanish_latam	菜单和设置		Latin American Spanish	拉丁美洲西班牙语
+ui_menus_options_language_italian	菜单和设置		Italian	意大利语
+ui_menus_loading	菜单和设置		Loading	载入中
+ui_menus_options_comfort_battledamage	菜单和设置		Pristine Batsuit	崭新蝙蝠战衣
+ui_menus_options_comfort_pristineedition_desc	菜单和设置		Batsuit V3.73 - Resistant to wear and tear.	蝙蝠战衣V3.73 - 耐磨抗损。
+ui_menus_pause_lastsave_days	菜单和设置		Last Checkpoint: {0} days ago	上个检查点：{0}天前
+ui_menus_pause_lastsave_mins	菜单和设置		Last Checkpoint: {0} minutes ago	上个检查点：{0}分钟前
+ui_menus_pause_lastsave_hrs	菜单和设置		Last Checkpoint: {0} hours ago	上个检查点：{0}小时前
+ui_menus_pause_lastsave_undermin	菜单和设置		Last Checkpoint: Less than 1 minute ago	上个检查点：不到1分钟前
+ui_menus_pause_lastsave_mins_singular	菜单和设置		Last Checkpoint: 1 minute ago	上个检查点：1分钟前
+ui_menus_pause_lastsave_hrs_singular	菜单和设置		Last Checkpoint: 1 hour ago	上个检查点：1小时前
+ui_menus_pause_lastsave_days_singular	菜单和设置		Last Checkpoint: 1 day ago	上个检查点：1天前
+ui_menus_challenges_location_falconewarehouse	菜单和设置		Fallen Empire	陨落帝国
+ui_menu_savedgamefiles_modify	菜单和设置		Modify	管理
+ui_menu_savedgamefiles_restore	菜单和设置		Restore	恢复
+ui_menu_savedgamefiles_erase	菜单和设置		Erase	清除
+ui_menus_wayntech_nextupgradexp	菜单和设置		{0} XP to next upgrade point	距下个升级点还需{0}经验值
+ui_menus_waynetech_upgradepoints	菜单和设置		WayneTech Upgrade Points:	韦恩科技升级点：
+ui_menu_popup_returntogotham_message	菜单和设置		Revisit this memory of Gotham?	要重温这段哥谭的记忆吗？
+ui_menus_popup_returntogotham_confirm	菜单和设置		Revisit	重温
+menus_calibrate_height	菜单和设置		HOLD <sprite=0 color=#EFC315> TO <color=#EFC315>CALIBRATE HEIGHT</color>	按住<sprite=0 color=#EFC315><color=#EFC315>校准身高</color>
+ui_menus_popup_returntobatcave_confirm	菜单和设置		Return	返回
+ui_menus_challenges_leaderboard	菜单和设置		Leaderboard	排行榜
+ui_menus_challenges_leaderboard_global	菜单和设置		Global	全球
+ui_menus_challenges_leaderboard_friends	菜单和设置		Friends	好友
+ui_menus_challenges_leaderboard_top	菜单和设置		Top	榜首
+ui_menus_challenges_leaderboard_self	菜单和设置		Self	自己
+ui_menus_challenges_leaderboard_refreshing	菜单和设置		Refreshing...	刷新中……
+ui_menus_challenges_leaderboard_predscoring	菜单和设置		All 3 Predator Challenge objectives must be completed for score to be submitted to Leaderboards.	必须完成全部3个猎手挑战目标，得分才会提交到排行榜。
+ui_menus_pause_paused	菜单和设置		Paused	已暂停
+ui_menus_initialoptions_startnewgame	菜单和设置		Begin New Game	开始新游戏
+ui_menus_controls_grab	菜单和设置		Grab Gadget / Object	抓取装备 / 物品
+ui_menus_controls_grabcape	菜单和设置		Grab Cape / Cowl	抓住披风 / 头罩
+ui_menus_controls_menu_left	菜单和设置		Game Menu (TAP)\nHeight Calibration (HOLD)	游戏菜单（轻按）\n校准身高（按住）
+ui_menus_controls_menu_right	菜单和设置		Meta Menu	Meta菜单
+ui_menus_generic_start	菜单和设置		Start	开始
+ui_menus_title_modifyprofile_backups	菜单和设置		Backup Save Files	备份存档
+ChapterTitle_DaysUntil_D7	菜单和设置		7 DAYS UNTIL THE DAY OF WRATH	距愤怒之日还有7天
+ui_menus_options_comfort_mute_nudges	菜单和设置		Hints	提示
+ui_menus_options_gameplay_hints_desc	菜单和设置		Toggles whether hint VO will play.	开关提示语音。
+ui_menus_challenges_names_fightclub	菜单和设置		Rumble on Deck	甲板混战
+ui_menus_options_tabs_gameplay	菜单和设置		Gameplay	玩法
+ui_menus_options_gameplay	菜单和设置		Gameplay Options	玩法选项
+ui_menus_map_unavailable	菜单和设置		Map Unavailable	地图不可用
+ui_menus_options_gameplay_visualprogression_desc	菜单和设置		Enables or disables visual battle damage on the player.	开启或关闭玩家身上的战斗损伤外观。
+ui_menus_options_gameplay_visualprogression	菜单和设置		Battle Damage	战斗损伤
+ui_menus_artraining_combat_module1	菜单和设置		1) Strikes	1) 打击
+ui_menus_artraining_combat_module2	菜单和设置		2) Combos	2) 连击
+ui_menus_artraining_combat_module3	菜单和设置		3) Counters	3) 反击
+ui_menus_artraining_pred_module1	菜单和设置		1) Defensive Smoke Bomb	1) 防御用烟雾弹
+ui_menus_artraining_pred_module2	菜单和设置		2) Defensive Evasion	2) 防御闪避
+ui_menus_artraining_pred_module3	菜单和设置		3) Silent Takedowns	3) 无声击倒
+ui_menus_artraining_pred_module4	菜单和设置		4) Predator Practice	4) 猎手实战
+ui_menus_artraining_combat_module4	菜单和设置		4) Combat Practice	4) 格斗实战
+ui_menus_options_gameplay_levelupreminder_desc	菜单和设置		Enables or disables the level up reminder in the HUD when skill points are available.	有可用技能点时，开启或关闭HUD中的升级提醒。
+ui_menus_options_gameplay_levelupreminder	菜单和设置		Level Up Reminder	升级提醒
+ui_menus_options_gameplay_crouchoverlay_desc	菜单和设置		Enables or disables the cowl overlay in the HUD when crouched.	开启或关闭蹲下时HUD中的头罩叠加画面。
+ui_menus_options_gameplay_crouchoverlay	菜单和设置		Crouch Overlay	蹲下叠加画面
+ui_menus_options_gameplay_inputprompts_desc	菜单和设置		Enables or disables button input prompts in the HUD.	开启或关闭HUD中的按键提示。
+ui_menus_options_gameplay_inputprompts	菜单和设置		Input Prompts	按键提示
+ui_vo_pack_popup_message	菜单和设置		Your detected system language is {0}. Would you like to download the voice pack for it?	检测到系统语言为{0}。要下载对应的语音包吗？
+ui_vo_pack_popup_button_yes	菜单和设置		Yes	是
+ui_vo_pack_popup_button_no	菜单和设置		No	否
+ui_options_language_text	菜单和设置		Text	文字
+ui_options_language_vo	菜单和设置		Voice	语音
+ui_vo_pack_downloaded	菜单和设置		Language pack downloaded.	语言包已下载。
+ui_vo_pack_downloaded_failed_space	菜单和设置		Not enough disk space to download language pack.	磁盘空间不足，无法下载语言包。
+ui_menus_challenges_name_endlesscombat	菜单和设置		Cage Match	铁笼赛
+ui_menus_challenges_name_endlesspredator	菜单和设置		Hothouse	温室
+ui_characterviewer_rotate_instructions	菜单和设置		Hold <sprite=22> and drag pointer to rotate	按住<sprite=22>并拖动指针来旋转
+ui_menus_lanugage_vo_download	菜单和设置		Download Voice Pack	下载语音包
+ui_menus_lanugage_vo_cancel	菜单和设置		Cancel Voice Pack Download	取消下载语音包
+ui_menus_lanugage_vo_uninstall	菜单和设置		Uninstall Voice Pack	卸载语音包
+ui_menus_lanugage_vo_verifying	菜单和设置		Verifying Voice Pack...	正在验证语音包……
+ui_menus_lanugage_vo_downloading	菜单和设置		Downloading Voice Pack...	正在下载语音包……
+ui_menus_cv_toggleui	菜单和设置		Toggle Interface	开关界面
+ui_menus_popup_newgameplus_message	菜单和设置		IMPORTANT: Gadgets and story progress will be reset, but WayneTech skill points and XP will be maintained. Proceed?	重要提示：装备和剧情进度会重置，但韦恩科技技能点和经验值会保留。要继续吗？
+ui_menus_title_newgameplus_desc	菜单和设置		NEW GAME+\nPlay the story again, but this time with all earned XP, upgrades, and collectables.\nEncounter better armed enemies in tough new configurations right from the start!\n\nIMPORTANT:\nStory progress will be reset on this save slot!\nYou will be returned to the start of the story, but XP and WayneTech skill points will be maintained. Proceed?	新游戏+\n再次体验剧情，这次可保留已获得的全部经验值，升级和收集品。\n从一开始就会遇到装备更精良，阵容更棘手的敌人！\n\n重要提示：\n此存档位的剧情进度会重置！\n你会回到剧情开头，但经验值和韦恩科技技能点会保留。要继续吗？
+ui_menus_options_gameplay_inputPromptFormat_full	菜单和设置		Full	完整
+ui_menus_options_gameplay_inputPromptFormat_simple	菜单和设置		Simple	简单
+ui_menus_options_gameplay_inputPromptFormat_desc	菜单和设置		Changes the format of the input prompts.\n\n<color=yellow>Full Controller Face</color>\n\n<color=yellow>Simple Button Prompt</color>	改变按键提示的样式。\n\n<color=yellow>完整控制器面板</color>\n\n<color=yellow>简单按键提示</color>
+ui_menus_options_gameplay_inputpromptFormat	菜单和设置		Input Prompt Format	按键提示样式
+ui_menus_options_gameplay_goldsuit	菜单和设置		Prestige Edition	尊享版
+ui_menus_options_gameplay_prestigeedition_desc	菜单和设置		Batsuit V3.74 - For those who rise to the challenge.	蝙蝠战衣V3.74 - 献给迎难而上的人。
+ui_menus_challenges_location_gardens	菜单和设置		Infinite Predator	无尽猎手
+ui_menus_challenges_location_fightclub	菜单和设置		Infinite Combat	无尽格斗
+ui_menus_predatortactics_InfiniteOne_name	菜单和设置		6 Takedowns	6次击倒
+ui_menus_predatortactics_InfiniteOne_description	菜单和设置		Take out 6 TYGER Guards within the time limit	在限时内解决6名TYGER守卫
+ui_menus_predatortactics_InfiniteTwo_name	菜单和设置		12 Takedowns	12次击倒
+ui_menus_predatortactics_InfiniteTwo_description	菜单和设置		Take out 12 TYGER Guards within the time limit	在限时内解决12名TYGER守卫
+ui_menus_predatortactics_InfiniteThree_name	菜单和设置		20 Takedowns	20次击倒
+ui_menus_predatortactics_InfiniteThree_description	菜单和设置		Take out 20 TYGER Guards within the time limit	在限时内解决20名TYGER守卫
+ui_menus_artraining_combatchallenges_infinite_desc	菜单和设置		Survive as long as you can against an endless wave of enemies in this punishing combat challenge.	在这场严酷的格斗挑战中，面对无穷无尽的敌人，尽可能坚持下去。
+ui_menus_artraining_predchallenges_infinite_desc	菜单和设置		Survive as long as you can against an endless wave of armed enemies in this punishing predator challenge.	在这场严酷的猎手挑战中，面对无穷无尽的持枪敌人，尽可能坚持下去。
+ui_menus_artraining_predchallenges_infinite_takedown	菜单和设置		Takedowns	击倒数
+ui_menus_options_difficulty_label_extreme	菜单和设置		Extreme	极限
+ui_menus_main_home_continuenewgameplus	菜单和设置		Continue New Game+	继续新游戏+
+ui_menus_popup_newgameplus_messagelong	菜单和设置		IMPORTANT:\nStory progress will be reset on this save slot!\n\n\nYou will be returned to the start of the story, but XP and WayneTech skill points will be maintained. Proceed?	重要提示：\n此存档位的剧情进度会重置！\n\n\n你会回到剧情开头，但经验值和韦恩科技技能点会保留。要继续吗？
+ui_menus_options_difficulty_label_iatk	菜单和设置		I Am The Knight	我即骑士
+ui_menus_options_difficulty_desc_extreme	菜单和设置		A challenge that will push Batman to the limit. This should only be attempted by players who are experts or very brave!	把蝙蝠侠逼到极限的挑战。只有高手或勇气过人的玩家才应该尝试！
+ui_menus_options_difficulty_desc_iatk	菜单和设置		The ultimate challenge, only for the true Dark Knight. Enemies are merciless and Batman has but one life to live!	终极挑战，只属于真正的黑暗骑士。敌人冷酷无情，而蝙蝠侠只有一条命！
+ui_menus_options_difficulty_popup_iatk_start	菜单和设置		WARNING: HARDCORE ONLY. Play the story at the highest difficulty with NO retries available. When you are defeated in this mode your save will be reset! Proceed?	警告：仅限硬核玩家。以最高难度体验剧情，而且“不能”重试。在此模式中被击败，存档就会重置！要继续吗？
+ui_menus_options_difficulty_popup_iatk_change	菜单和设置		WARNING: You will not be able to change your difficulty back to I Am the Knight mode without starting the story over. Proceed?	警告：除非重新开始剧情，否则难度无法再改回“我即骑士”模式。要继续吗？
+ui_menus_challenges_names_archives	菜单和设置		Stalking TYGER	追猎TYGER
+ui_menus_challenges_names_dissection	菜单和设置		Architect of Fear	恐惧建筑师
+ui_menus_challenges_names_oasis	菜单和设置		Quiet Reflection	静思
+ui_menus_gameover_tip_iatk	菜单和设置		I AM THE KNIGHT: Batman has fallen. Your story ends here.	我即骑士：蝙蝠侠倒下了。你的故事到此为止。
+ui_menus_challenges_name_aftdeck_extreme	菜单和设置		Stowaway Brawl - Extreme	偷渡客斗殴 - 极限
+ui_menus_challenges_location_monarch_extreme	菜单和设置		The Premiere - Extreme	首映礼 - 极限
+ui_menus_challenges_location_falconewarehouse_extreme	菜单和设置		Fallen Empire - Extreme	陨落帝国 - 极限
+ui_menus_challenges_names_fightclub_extreme	菜单和设置		Rumble on Deck - Extreme	甲板混战 - 极限
+ui_menus_challenges_name_processing_extreme	菜单和设置		The Hangmen - Extreme	绞刑手 - 极限
+ui_menus_challenges_location_warehouse_extreme	菜单和设置		Right to Bear Arms - Extreme	持枪权 - 极限
+ui_menus_challenges_name_SBM	菜单和设置		Crane's Nightmare	克莱恩的噩梦
+ui_menus_options_controls_hipholstersize	菜单和设置		Hip Holster Size	腰侧枪套大小
+ui_menus_options_controls_desc_hipholstersize	菜单和设置		Sets the size of the player's hip holsters. Change this setting to adjust how hand grabs are detected on your hip holsters. Higher values allow your hands to be further away when grabbing holstered items, and smaller values mean your hands need to be closer to be detected.	设置玩家腰侧枪套的大小。更改此设置可调整腰侧枪套对抓取动作的感应范围。数值越大，手离枪套较远时也能抓到物品；数值越小，手就必须离得更近才能感应到。

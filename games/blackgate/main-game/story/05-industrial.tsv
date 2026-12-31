@@ -1,0 +1,52 @@
+id	scene	speaker	en	zh
+Play_THUG_BM_VO_IG_001a	工业区：黑面具要引爆发电机/Play_THUG_BM_VO_IG_001a	黑面具混混	Any Joker goons show their faces, shoot first and laugh later, got it?	只要有小丑的打手露脸，先开枪，后发笑，明白没有？
+Play_THUG_BM_VO_IG_001b	工业区：黑面具要引爆发电机/Play_THUG_BM_VO_IG_001b	黑面具混混	Why's the boss so worried about the Joker?	老大干吗这么担心小丑？
+Play_THUG_BM_VO_IG_001c	工业区：黑面具要引爆发电机/Play_THUG_BM_VO_IG_001c	黑面具混混	Who cares? If it's got a red nose and floppy shoes, just kill it.	管他呢。只要是红鼻子、大头鞋的，杀了就是。
+Play_THUG_JOKER_VO_IG_001a	工业区：黑面具要引爆发电机/Play_THUG_JOKER_VO_IG_001a	小丑混混	Heads up. Boss said he should be coming through any minute.	都注意了。老大说，他随时会从这儿过来。
+Play_THUG_JOKER_VO_IG_001b	工业区：黑面具要引爆发电机/Play_THUG_JOKER_VO_IG_001b	小丑混混	Who's coming through?	谁会过来？
+Play_THUG_JOKER_VO_IG_001c	工业区：黑面具要引爆发电机/Play_THUG_JOKER_VO_IG_001c	小丑混混	Batman, you idiot.	蝙蝠侠啊，你这白痴。
+Play_THUG_JOKER_VO_IG_001d	工业区：黑面具要引爆发电机/Play_THUG_JOKER_VO_IG_001d	小丑混混	Batman? For real?	蝙蝠侠？真的假的？
+Play_THUG_JOKER_VO_IG_001e	工业区：黑面具要引爆发电机/Play_THUG_JOKER_VO_IG_001e	小丑混混	Why, you want an autograph? Just shoot anything that moves.	怎么，你还想要签名啊？见到会动的，开枪就是了。
+17_Run_In_Black_Mask	黑面具启动过载/17_Run_In_Black_Mask	黑面具	The board's locked down? It can't be reversed?	控制台锁死了？没法逆转了？
+17_Run_In_Black_Mask/1	黑面具启动过载/17_Run_In_Black_Mask	人质	N-no... Can I go now?	没——没法了……我现在可以走了吗？
+17_Run_In_Black_Mask/2	黑面具启动过载/17_Run_In_Black_Mask	黑面具	Yes.	可以。
+17_Run_In_Black_Mask/3	黑面具启动过载/17_Run_In_Black_Mask	蝙蝠侠	Full overload on all prison generators. Sionis is a lunatic!	监狱的发电机全部过载。西昂尼斯是个疯子！
+Play_BM_VO_IG_008	工业区：黑面具要引爆发电机/Play_BM_VO_IG_008	蝙蝠侠	Better get after Black Mask before this situation boils over.	得赶紧去追黑面具，免得局面失控。
+Play_BM_CW_VO_HUD_008a	工业区：黑面具要引爆发电机/Play_BM_CW_VO_HUD_008a	蝙蝠侠	Black Mask's overloading Blackgate's generators, trying to start a chain reaction.	黑面具正在让黑门的发电机过载，想引发连锁反应。
+Play_BM_CW_VO_HUD_008b	工业区：黑面具要引爆发电机/Play_BM_CW_VO_HUD_008b	猫女	Good for him. The only generator you need to worry about is the one for the Arkham Wing, and that one's still off!	随他去呗。你要操心的发电机，只有阿卡姆分区那一台，那台到现在还没开呢！
+Play_BM_CW_VO_HUD_008c	工业区：黑面具要引爆发电机/Play_BM_CW_VO_HUD_008c	蝙蝠侠	If I can't stop that overload, the Arkham Wing won't even exist. This whole place will go up.	如果我阻止不了过载，阿卡姆分区就不复存在了。这整个地方都会炸上天。
+Play_BM_CW_VO_HUD_008d	工业区：黑面具要引爆发电机/Play_BM_CW_VO_HUD_008d	猫女	Yeah, well, I don't plan to be here if and when that happens. Do what you gotta do, but we need the power on to open the Arkham Wing.	是啊，不过，真要出了那种事，我可不打算待在这儿。该做什么你就去做，但要打开阿卡姆分区，我们得有电。
+Play_BM_VO_IG_010	工业区：黑面具要引爆发电机/Play_BM_VO_IG_010	蝙蝠侠	Here's where I can turn the area's power back on, but I don't have the prison's security override code.	在这里可以恢复这片区域的供电，可我没有监狱的安全覆写密码。
+Play_BM_VO_IG_010/1	工业区：黑面具要引爆发电机/Play_BM_VO_IG_010	蝙蝠侠	Wait, the engineer Black Mask killed dropped a key card.  That might be just what I need.	等等，被黑面具杀掉的那个工程师，身上掉下一张门禁卡。我要的也许就是它。
+Play_BM_VO_IG_009	工业区：黑面具要引爆发电机/Play_BM_VO_IG_009	蝙蝠侠	Black Mask must've overridden the other generators to re-route more power.	黑面具一定是接管了其他发电机，好调来更多电力。
+Play_BM_VO_IG_020	工业区：黑面具要引爆发电机/Play_BM_VO_IG_020	蝙蝠侠	I can't get to Black Mask unless I stabilize these generators.	不先稳住这些发电机，我就没法接近黑面具。
+Play_BM_CW_VO_HUD_007a	工业区：黑面具要引爆发电机/Play_BM_CW_VO_HUD_007a	蝙蝠侠	That gear needs to be locked in place. Catwoman, you know of any weapons depots in the area?	得把那个齿轮卡住。猫女，你知不知道这附近有没有武器库？
+Play_BM_CW_VO_HUD_007b	工业区：黑面具要引爆发电机/Play_BM_CW_VO_HUD_007b	猫女	I did see some kind of vault in the Cell Blocks, but it had some WayneTech locks on it, and I didn't want to spend time cracking 'em.	我倒是在牢房区见过一座什么库房，不过上面装着韦恩科技的锁，我懒得花时间去撬。
+Play_BM_CW_VO_HUD_007c	工业区：黑面具要引爆发电机/Play_BM_CW_VO_HUD_007c	蝙蝠侠	Probably a munitions lock-up. That may help.	大概是存放军火的地方。那也许有用。
+18_Black_Mask_Intro	打黑面具/18_Black_Mask_Intro	蝙蝠侠	Every one of your gangland rivals is in Blackgate.	你黑道上的对手，全都在黑门。
+18_Black_Mask_Intro/1	打黑面具/18_Black_Mask_Intro	蝙蝠侠	Blowing this place leaves you the last man standing... if you escape. Do I have that right, Black Mask?	炸了这里，最后一个还站着的人就是你……前提是你逃得出去。我说得对吗，黑面具？
+18_Black_Mask_Intro/2	打黑面具/18_Black_Mask_Intro	黑面具	You hit the nail on the head. I came to this hole to close the books on my competitors—especially the Joker.	你说得一点没错。我来这个鬼地方，是要跟我的竞争对手算总账，尤其是小丑。
+18_Black_Mask_Intro/3	打黑面具/18_Black_Mask_Intro	黑面具	And I can't let you stand in my way.	我不能让你挡我的路。
+18_Black_Mask_Intro/4	打黑面具/18_Black_Mask_Intro	蝙蝠侠	There are innocent lives at stake. I'm not letting you leave them to die.	这关系到无辜的人命。我不会让你走，丢下他们等死。
+18_Black_Mask_Intro/5	打黑面具/18_Black_Mask_Intro	黑面具	Come on now, did you think there's even a prayer of you stabilizing these generators in time?	得了吧，你还真觉得，自己有希望及时稳住这些发电机？
+18_Black_Mask_Intro/6	打黑面具/18_Black_Mask_Intro	蝙蝠侠	You hit the nail on the head.	你说得一点没错。
+19_Black_Mask_Outro	黑面具落网/19_Black_Mask_Outro	蝙蝠侠	Normal power flow restored across the prison.	整座监狱的供电恢复正常。
+19_Black_Mask_Outro/1	黑面具落网/19_Black_Mask_Outro	蝙蝠侠	Now let's get the generator to the Arkham Wing back online...	现在，让阿卡姆分区的发电机恢复运转……
+19_Black_Mask_Outro/2	黑面具落网/19_Black_Mask_Outro	蝙蝠侠	"So much for the ""last man standing."""	还说什么“最后一个还站着的人”。
+Play_BM_CW_VO_HUD_011a	黑面具落网/Play_BM_CW_VO_HUD_011a	猫女	Since I'm still purring, I guess you got a handle on those generators.	既然我还能咕噜咕噜叫，看来那些发电机，你搞定了。
+Play_BM_CW_VO_HUD_011b	黑面具落网/Play_BM_CW_VO_HUD_011b	蝙蝠侠	Got the Arkham generator running now, too.	阿卡姆分区的发电机，现在也转起来了。
+Play_BM_CW_VO_HUD_011c_1	黑面具落网/Play_BM_CW_VO_HUD_011c_1	猫女	Blue ribbon for the Bat. Who's next on your to-do list? Joker or Penguin?	给我们的蝙蝠颁个头奖。你的待办清单上，下一个是谁？小丑还是企鹅人？
+Play_BM_VO_IG_021	工业区：黑面具要引爆发电机/Play_BM_VO_IG_021	蝙蝠侠	Grundy.	格兰迪。
+Play_BM_CW_VO_HUD_011c_2	黑面具落网/Play_BM_CW_VO_HUD_011c_2	猫女	We'll save the high-fives for later... Right now, you've got to run down the Joker.	我们先把击掌庆祝留到以后吧……现在，你得去把小丑揪出来。
+Play_BM_CW_VO_HUD_011c_3	黑面具落网/Play_BM_CW_VO_HUD_011c_3	猫女	That's my Bat... Penguin's still waddling around out there, though. Can't have that.	真是我的好蝙蝠……不过，企鹅人还在外头摇摇摆摆地晃悠呢。这可不行。
+Play_BLMA_VO_IG_001	打黑面具/Play_BLMA_VO_IG_001	黑面具	You can't stay in the dark forever!	你不可能永远躲在黑暗里！
+Play_BLMA_VO_IG_002	打黑面具/Play_BLMA_VO_IG_002	黑面具	Where are you?	你在哪儿？
+Play_BLMA_VO_IG_003	打黑面具/Play_BLMA_VO_IG_003	黑面具	Get out here, you coward!	给我出来，你这个胆小鬼！
+Play_BLMA_VO_IG_004	打黑面具/Play_BLMA_VO_IG_004	黑面具	Come on out, Bats!	出来啊，蝙蝠仔！
+Play_BM_VO_HINT_10ab	工业区：黑面具要引爆发电机/Play_BM_VO_HINT_10ab	蝙蝠侠	Black Mask is heading deeper into the Industrial Facility. He'll lead me right to the generator room.	黑面具正往工业区深处去。他会直接把我带到发电机房。
+Play_BM_VO_HINT_11a	工业区：黑面具要引爆发电机/Play_BM_VO_HINT_11a	蝙蝠侠	I need to return power to the Industrial Area. That's the only way I can get to Black Mask.	我得恢复工业区的供电。只有这样，我才能找到黑面具。
+Play_BM_VO_HINT_11b	工业区：黑面具要引爆发电机/Play_BM_VO_HINT_11b	蝙蝠侠	Now that I have the right Crypto codes, I can get the Industrial Facility's power back on and find Black Mask.	现在我有了对的密码，可以恢复工业区的供电，去找黑面具了。
+Play_BM_VO_HINT_12	工业区：黑面具要引爆发电机/Play_BM_VO_HINT_12	蝙蝠侠	I have to get the power back on in the Industrial Facility.	我得恢复工业区的供电。
+Play_BM_VO_HINT_12/1	工业区：黑面具要引爆发电机/Play_BM_VO_HINT_12	蝙蝠侠	The engineer Black Mask killed dropped a security key card.	被黑面具杀掉的那个工程师，身上掉下一张安保门禁卡。
+Play_BM_VO_HINT_12/2	工业区：黑面具要引爆发电机/Play_BM_VO_HINT_12	蝙蝠侠	That might be just what I need.	我要的也许就是它。
+Play_BM_VO_HINT_13	工业区：黑面具要引爆发电机/Play_BM_VO_HINT_13	蝙蝠侠	I should check out that munitions depot Catwoman mentioned.	我该去看看猫女提到的那个武器库。

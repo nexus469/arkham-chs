@@ -1,0 +1,40 @@
+id	scene	speaker	en	zh
+INTRO1_01	SIDE_MADHATTER/INTRO1	疯帽匠	More tea, Batman?	再来点茶吗，蝙蝠侠？
+INTRO1_02	SIDE_MADHATTER/INTRO1	蝙蝠侠	Where am I? What's going on?	我在哪儿？怎么回事？
+INTRO1_03	SIDE_MADHATTER/INTRO1	疯帽匠	What a question. Shall I tell him? Oh, he looks so confused, maybe I should. Well, it's simple really. I planted a teeny tiny little idea in your head. A sort of remote hypnotic suggestion. Very complicated stuff. I'm sure you wouldn't understand but as you can see, it worked.	问得好呀。我要不要告诉他呢？哦，他看起来糊里糊涂的，也许该告诉他。其实很简单。我在你脑袋里种下了一个小小的、小小的念头。算是一种远程催眠暗示。这东西非常复杂。你肯定听不懂，不过你也看见了，它成功了。
+INTRO1_04	SIDE_MADHATTER/INTRO1	疯帽匠	You're mine now. You're mine and there's nothing that Strange can do about it. Are you not going to drink your tea? It's special tea. My special tea. My speciality.	你现在是我的了。你是我的，斯特兰奇一点办法都没有。你不喝茶吗？这是特制的茶。我特制的茶。我的拿手好茶。
+INTRO1_05	SIDE_MADHATTER/INTRO1	蝙蝠侠	Go to hell, Jervis.	去死吧，杰维斯。
+INTRO1_06	SIDE_MADHATTER/INTRO1	疯帽匠	Simply put, I made you see what you wanted most. What was it? Tell me, tell me. Tell me...so predictable. Just like Alice. Never doing what I want without ludicrous amounts of psychoactive controls. Well, if that's what's necessary, it's a good job that you've already taken them. All we need now is a finishing touch. A special new hat. Just...For...You.	简单来说，我让你看见了你最想要的东西。是什么呀？告诉我，告诉我。告诉我……一猜就中。跟爱丽丝一模一样。她不用上多得离谱的精神控制药，就从来不肯照我说的做。好吧，要是非这样不可，那幸好你已经喝下去了。现在就差最后一步了。一顶特别的新帽子。专门……给……你的。
+INTRO2_01	SIDE_MADHATTER/INTRO2	疯帽匠	You're on a train. It's moving through the beautiful, peaceful forest and you feel sleepy.	你在一列火车上。它正穿过美丽宁静的森林，你觉得困了。
+INTRO3_01	SIDE_MADHATTER/INTRO3	疯帽匠	You're too tired to keep your eyes open. They feel like lead.	你累得睁不开眼睛。眼皮像灌了铅一样。
+INTRO4_01	SIDE_MADHATTER/INTRO4	疯帽匠	Oh, he's fighting it. You don't want to be late, do you? They're all waiting for you. You really must let go.	哦，他还在抵抗。你不想迟到吧？大家都在等你呢。你真的别再撑着了。
+MY_SOLDIER_01	SIDE_MADHATTER/MY_SOLDIER	疯帽匠	You are my soldier now, Batman. You will do everything I say.	你现在是我的士兵了，蝙蝠侠。我说什么，你就做什么。
+MY_SOLDIER_02	SIDE_MADHATTER/MY_SOLDIER	疯帽匠	You will do anything I want.	我要你做什么，你就会做什么。
+MY_SOLDIER_03	SIDE_MADHATTER/MY_SOLDIER	疯帽匠	You will obey me and me alone.	你要服从我，而且只服从我。
+Break_control_01	SIDE_MADHATTER/Break_control	疯帽匠	No, no, no, no! This isn't right. You can't be doing this!	不，不，不，不！不该是这样。你不可以这样！
+Break_control_02	SIDE_MADHATTER/Break_control	疯帽匠	Get him!	抓住他！
+BREAKHAT_01	SIDE_MADHATTER/BREAKHAT	疯帽匠	No! My Hat. My beautiful hat. What have you done!	不！我的帽子。我漂亮的帽子。你干了什么！
+POST_FIGHT_01	SIDE_MADHATTER/POST_FIGHT	蝙蝠侠	Don't ever try to get in my head again, Hatter.	别再想钻进我的脑袋，帽匠。
+POST_FIGHT_02	SIDE_MADHATTER/POST_FIGHT	疯帽匠	But you don't understand. I need you. I can't win without you.	可你不明白。我需要你。没有你，我赢不了。
+POST_FIGHT_03	SIDE_MADHATTER/POST_FIGHT	蝙蝠侠	Then you lose. I'm not your slave. Not now, not ever.	那你就输吧。我不是你的奴隶。现在不是，以后也不是。
+HYNO_IDLES_01	SIDE_MADHATTER/HYNO_IDLES	疯帽匠	Don't fight it!	别抵抗！
+HYNO_IDLES_10	SIDE_MADHATTER/HYNO_IDLES	疯帽匠	Imagine you are falling...	想象你正在往下坠……
+HYNO_IDLES_11	SIDE_MADHATTER/HYNO_IDLES	疯帽匠	Sleep...	睡吧……
+HYNO_IDLES_02	SIDE_MADHATTER/HYNO_IDLES	疯帽匠	Stop fighting it!	别再抵抗了！
+HYNO_IDLES_03	SIDE_MADHATTER/HYNO_IDLES	疯帽匠	You can't fight it!	你抵抗不了的！
+HYNO_IDLES_04	SIDE_MADHATTER/HYNO_IDLES	疯帽匠	You feel sleepy. So very sleepy.	你困了。好困，好困。
+HYNO_IDLES_05	SIDE_MADHATTER/HYNO_IDLES	疯帽匠	Relax...	放松……
+HYNO_IDLES_06	SIDE_MADHATTER/HYNO_IDLES	疯帽匠	Close your eyes...	闭上眼睛……
+HYNO_IDLES_07	SIDE_MADHATTER/HYNO_IDLES	疯帽匠	Let all your troubles fade away.	让你所有的烦恼都消散吧。
+HYNO_IDLES_08	SIDE_MADHATTER/HYNO_IDLES	疯帽匠	Imagine you are far away....	想象你去了很远、很远的地方……
+HYNO_IDLES_09	SIDE_MADHATTER/HYNO_IDLES	疯帽匠	You must be asleep before Alice gets here.	爱丽丝到之前，你一定要睡着。
+FIGHT_IDLES_01	SIDE_MADHATTER/FIGHT_IDLES	疯帽匠	Stop fighting.	别打了。
+FIGHT_IDLES_02	SIDE_MADHATTER/FIGHT_IDLES	疯帽匠	You cannot win.	你赢不了的。
+FIGHT_IDLES_03	SIDE_MADHATTER/FIGHT_IDLES	疯帽匠	You're mind belongs to me now.	你的心智现在属于我了。
+FIGHT_IDLES_04	SIDE_MADHATTER/FIGHT_IDLES	疯帽匠	Stop him. Stop him.	拦住他。拦住他。
+FIGHT_IDLES_05	SIDE_MADHATTER/FIGHT_IDLES	疯帽匠	You're running out of time!	你快没时间了！
+FIGHT_IDLES_06	SIDE_MADHATTER/FIGHT_IDLES	疯帽匠	Alice will be here soon, Batman. You don't want to miss her, do you?	爱丽丝很快就要来了，蝙蝠侠。你不想错过她吧？
+FIGHT_IDLES_07	SIDE_MADHATTER/FIGHT_IDLES	疯帽匠	My hats are special. They make everyone do what I want. Everyone!	我的帽子很特别。戴上它们，人人都会照我说的做。人人都会！
+POST_FIGHT_IDLES_01	SIDE_MADHATTER/POST_FIGHT_IDLES	疯帽匠	My lovely hat. Ruined.	我可爱的帽子。毁了。
+POST_FIGHT_IDLES_02	SIDE_MADHATTER/POST_FIGHT_IDLES	疯帽匠	Alice will be so angry. I've let her down terribly.	爱丽丝会很生气的。我太让她失望了。
+POST_FIGHT_IDLES_04	SIDE_MADHATTER/POST_FIGHT_IDLES	疯帽匠	Why did you do it, I just wanted a friend.	你为什么要这样，我只是想要个朋友。

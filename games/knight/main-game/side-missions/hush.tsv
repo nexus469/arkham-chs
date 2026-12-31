@@ -1,0 +1,77 @@
+id	scene	speaker	en	zh
+Main_Miss_Wheel_Hush_A_01	main_miss_wheel_hush_a	蝙蝠侠	Lucius is out of contact. I don’t like it. I’m going to investigate.	卢修斯失去联系了。我不喜欢这样。我去调查。
+Main_Miss_Wheel_Hush_A_03	main_miss_wheel_hush_a	阿尔弗雷德	Wayne Tower is locked down, sir. The only way in will be using the elevator in the underground parking garage.	韦恩大厦被封锁了，先生。唯一的入口，是地下停车场的电梯。
+Side_Hush_Secretary_Greeting_01	side_hush_secretary_greeting	市民	Mister Wayne? I thought you managed to get out. It sounds terrible out there. What are we going to do?	韦恩先生？我还以为您已经出去了。外头听起来糟透了。我们该怎么办？
+Side_Hush_Secretary_Greeting_02	side_hush_secretary_greeting	缄默	Don’t worry. This will be over soon.	别担心。很快就会结束。
+Side_Hush_Lucius_Greeting_01	side_hush_lucius_greeting	卢修斯·福克斯	Mister Wayne? I just finished securing the building. Is something wrong?	韦恩先生？我刚把大楼的安保弄完。出什么事了吗？
+Side_Hush_Lucius_Greeting_02	side_hush_lucius_greeting	卢修斯·福克斯	Anything I can help you with, sir?	您有什么需要我帮忙的吗，先生？
+Side_Hush_Lucius_Greeting_03	side_hush_lucius_greeting	卢修斯·福克斯	I didn’t think you’d be coming back here tonight. Is there something I missed?	我没想到您今晚还会回来。有什么我漏掉的吗？
+Side_Hush_Lucius_Greeting_04	side_hush_lucius_greeting	卢修斯·福克斯	Having trouble logging on?	登录不进去吗？
+Side_Hush_Lucius_Greeting_05	side_hush_lucius_greeting	卢修斯·福克斯	Mister Wayne?	韦恩先生？
+Side_Hush_Lucius_Greeting_06	side_hush_lucius_greeting	卢修斯·福克斯	Sir? Are you alright?	先生？您没事吧？
+Side_Hush_Lucius_Computer_01	side_hush_lucius_computer	蝙蝠电脑	Identity confirmed.	身份已确认。
+Side_Hush_Lucius_Computer_02	side_hush_lucius_computer	蝙蝠电脑	Good evening, Mister Fox.	晚上好，福克斯先生。
+Scenes_Tv_Hush_Hush_Lucius_01	scenes_tv_hush_hush_lucius	缄默	So, I finally have your attention. Come and join the party. If you try anything stupid, Wayne Enterprises will be looking for a new CEO.	这么说，我总算引起你的注意了。来参加派对吧。你要是敢耍花样，韦恩企业就得去物色新的首席执行官了。
+Scenes_Gauntlet_Alfred_Hush_Post_Cctv_01b	scenes_gauntlet_alfred_hush_post_cctv	蝙蝠侠	Alfred, I’m at Wayne Tower. We had an intruder earlier tonight. He’s taken Lucius.	阿尔弗雷德，我在韦恩大厦。今晚早些时候有人闯入。他劫持了卢修斯。
+Scenes_Gauntlet_Alfred_Hush_Post_Cctv_02b	scenes_gauntlet_alfred_hush_post_cctv	阿尔弗雷德	My word. Any idea who it is?	天哪。知道是谁吗？
+Scenes_Gauntlet_Alfred_Hush_Post_Cctv_03	scenes_gauntlet_alfred_hush_post_cctv	蝙蝠侠	The Identity Thief. Thomas Elliot.	身份窃贼。托马斯·埃利奥特。
+Scenes_Gauntlet_Alfred_Hush_Post_Cctv_04	scenes_gauntlet_alfred_hush_post_cctv	阿尔弗雷德	The surgeon? Good lord, I remember when the two of you were inseparable.	那个外科医生？老天，我记得您二位当年形影不离。
+Scenes_Gauntlet_Alfred_Hush_Post_Cctv_05	scenes_gauntlet_alfred_hush_post_cctv	蝙蝠侠	In a way we still are. He reconstructed his face using grafts from his victims. He looks identical to Bruce Wayne.	从某种意义上说，我们现在也是。他用受害者的皮肤重塑了自己的脸。他看起来跟布鲁斯·韦恩一模一样。
+Scenes_Gauntlet_Alfred_Hush_Post_Cctv_06	scenes_gauntlet_alfred_hush_post_cctv	阿尔弗雷德	Why on Earth would he do such a thing?	他到底为什么要做这种事？
+Scenes_Gauntlet_Alfred_Hush_Post_Cctv_07	scenes_gauntlet_alfred_hush_post_cctv	蝙蝠侠	He says it’s personal. I’m about to find out why.	他说这是私人恩怨。我这就去弄清原因。
+Scenes_Gauntlet_Alfred_Hush_Post_Cctv_10	scenes_gauntlet_alfred_hush_post_cctv	阿尔弗雷德	Don’t do anything you might regret, sir.	别做会让您后悔的事，先生。
+Side_Hush_Secretary_Idles_01	side_hush_secretary_idles	市民	Bruce Wayne’s gone crazy! He’s taken Mister Fox. Please, do something.	布鲁斯·韦恩疯了！他劫持了福克斯先生。求求你，做点什么吧。
+Side_Hush_Secretary_Idles_02	side_hush_secretary_idles	市民	Please, Batman. I think he’s going to kill him.	求求你，蝙蝠侠。我想他会杀了他的。
+Side_Hush_Batman_Confronts_Hush_01	side_hush_batman_confronts_hush	蝙蝠侠	Let him go.	放开他。
+Side_Hush_Batman_Confronts_Hush_02	side_hush_batman_confronts_hush	缄默	We’re just negotiating, aren’t we, Mister Fox? I have a job for you, Batman. Bring me Bruce Wayne or I bring down this tower.	我们只是在谈判，对吧，福克斯先生？我有个活儿给你，蝙蝠侠。把布鲁斯·韦恩带来，不然我就把这座大厦炸塌。
+Side_Hush_Batman_Confronts_Hush_03	side_hush_batman_confronts_hush	蝙蝠侠	Why Wayne? The two of you were friends.	为什么是韦恩？你们俩曾经是朋友。
+Side_Hush_Batman_Confronts_Hush_04	side_hush_batman_confronts_hush	缄默	That brat’s family destroyed me, and now I will destroy him.	那个小崽子的家族毁了我，现在，我要毁了他。
+Side_Hush_Batman_Confronts_Hush_05	side_hush_batman_confronts_hush	蝙蝠侠	The Waynes stood by you.	韦恩家一直站在你这边。
+Side_Hush_Batman_Confronts_Hush_06	side_hush_batman_confronts_hush	缄默	Ah yes. The great surgeon Thomas Wayne. To think he was once my idol. Until he ruined everything.	啊，是啊。伟大的外科医生托马斯·韦恩。想想看，他曾经是我的偶像。直到他毁了一切。
+Side_Hush_Batman_Confronts_Hush_07	side_hush_batman_confronts_hush	蝙蝠侠	He did all he could to save your parents after the crash. I’m sorry you lost your father, but he saved your mother’s life.	车祸之后，他竭尽全力救你的父母。我很遗憾你失去了父亲，但他救了你母亲的命。
+Side_Hush_Batman_Confronts_Hush_08	side_hush_batman_confronts_hush	缄默	He denied me what was rightfully mine!	他夺走了本该属于我的东西！
+Side_Hush_Batman_Confronts_Hush_09	side_hush_batman_confronts_hush	蝙蝠侠	The car crash wasn’t an accident, it was you. You wanted to kill them.	那场车祸不是意外，是你干的。你想杀了他们。
+Side_Hush_Batman_Confronts_Hush_10	side_hush_batman_confronts_hush	缄默	I only want what I deserve! Bruce Wayne had his riches handed to him on a plate. He never had to fight for anything in his life! Now bring me Wayne, or I’ll destroy this tower and everything he stands for!	我只要我应得的！布鲁斯·韦恩的财富是别人端着盘子送到他手上的。他这辈子从来不用为任何东西拼命！现在，把韦恩带来，不然我就毁了这座大厦，毁掉他所代表的一切！
+Side_Hush_Batman_Confronts_Hush_11	side_hush_batman_confronts_hush	蝙蝠侠	Take your best shot, Tommy.	你有本事就使出来吧，汤米。
+Side_Hush_Batman_Confronts_Hush_12	side_hush_batman_confronts_hush	缄默	Bruce… that’s impossible.	布鲁斯……这不可能。
+Side_Hush_Batman_Confronts_Hush_14	side_hush_batman_confronts_hush	缄默	My face…	我的脸……
+Side_Hush_Hush_Standoff_01	side_hush_hush_standoff	缄默	I should’ve known…	我早该知道……
+Side_Hush_Hush_Standoff_02	side_hush_hush_standoff	缄默	You always had a dark side, Bruce. We both did.	你一直都有阴暗的一面，布鲁斯。咱们俩都有。
+Side_Hush_Hush_Standoff_03	side_hush_hush_standoff	缄默	Stay back or I’ll kill him.	退后，不然我杀了他。
+Side_Hush_Hush_Standoff_04	side_hush_hush_standoff	缄默	I’ll do it!	我说到做到！
+Side_Hush_Bm_Standoff_01	side_hush_bm_standoff	蝙蝠侠	He’s getting edgy.	他越来越烦躁了。
+Side_Hush_Bm_Standoff_02	side_hush_bm_standoff	蝙蝠侠	When he turns the gun on me I’ll have a split second to disarm him.	等他把枪转向我，我会有一瞬间的机会缴下它。
+Side_Hush_Bm_Standoff_03	side_hush_bm_standoff	蝙蝠侠	Too early and he’ll kill Lucius.	太早，他会杀了卢修斯。
+Side_Hush_Bm_Standoff_04	side_hush_bm_standoff	蝙蝠侠	Too late and he’ll get a shot off.	太晚，他会开枪。
+Side_Hush_Lucius_Post_Tkdn_Norm_01	side_hush_lucius_post_tkdn_norm	卢修斯·福克斯	You cut it close, sir, but I never doubted you.	您可真险，先生，不过我从没怀疑过您。
+Side_Hush_Bm_Lucius_Post_Fight_01	side_hush_bm_lucius_post_fight	卢修斯·福克斯	You have my apologies. Rest assured, I’ll be reviewing our security.	请接受我的歉意。请放心，我会重新检查我们的安保。
+Side_Hush_Bm_Lucius_Post_Fight_02	side_hush_bm_lucius_post_fight	蝙蝠侠	It’s alright, Lucius. Are you hurt?	没事，卢修斯。你受伤了吗？
+Side_Hush_Bm_Lucius_Post_Fight_03	side_hush_bm_lucius_post_fight	卢修斯·福克斯	I’ll be fine, Mister Wayne. I guess that makes me the lucky one.	我没事，韦恩先生。看来，我算是走运的那个。
+Side_Hush_Bm_Lucius_Post_Fight_04	side_hush_bm_lucius_post_fight	蝙蝠侠	It’s not your fault, Lucius. I can’t take him to GCPD. Have him locked in the vault here.	这不怪你，卢修斯。我不能把他带去GCPD。让人把他锁在这里的金库里。
+Side_Hush_Bm_Lucius_Post_Fight_05	side_hush_bm_lucius_post_fight	卢修斯·福克斯	Of course, sir. Leave it to me.	当然，先生。交给我吧。
+Side_Hush_Bm_Alf_Post_Fight_01	side_hush_bm_alf_post_fight	蝙蝠侠	Alfred, I’ve detained Elliot at Wayne Tower. I’ll have him brought to trial when this is over.	阿尔弗雷德，我在韦恩大厦拘住了埃利奥特。等这一切结束，我会让他受审。
+Side_Hush_Bm_Alf_Post_Fight_02	side_hush_bm_alf_post_fight	阿尔弗雷德	Oh, thank God. And what of Mister Fox?	哦，谢天谢地。那福克斯先生呢？
+Side_Hush_Bm_Alf_Post_Fight_03	side_hush_bm_alf_post_fight	蝙蝠侠	He’s fine.	他没事。
+Side_Hush_Bm_Alf_Post_Fight_04	side_hush_bm_alf_post_fight	阿尔弗雷德	Oh, that is good news. We’ll ensure Mister Elliot sees justice for his crimes when this is over.	哦，真是好消息。等一切结束，我们会确保埃利奥特先生为他的罪行接受正义的审判。
+Main_Miss_Wheel_Hush_All_Done_01	main_miss_wheel_hush_all_done	阿尔弗雷德	Mr Elliot is secured in Wayne Tower, sir. He won’t be causing anymore harm tonight.	埃利奥特先生已经关在韦恩大厦了，先生。今晚他不会再作恶了。
+Side_Hush_Lucius_Post_Tkdn_Vfast_01	side_hush_lucius_post_tkdn_vfast	卢修斯·福克斯	That’s as fast as I’ve ever seen you, sir. It needed to be.	这是我见过您最快的一次，先生。也不得不快。
+Side_Hush_Lucius_Post_Tkdn_Fast_01	side_hush_lucius_post_tkdn_fast	卢修斯·福克斯	I see tonight’s events have done nothing to dull your reflexes.	看来今晚的事，丝毫没让您的反应变迟钝。
+Side_Hush_Lucius_Post_Tkdn_Slow_01	side_hush_lucius_post_tkdn_slow	卢修斯·福克斯	Close call. Maybe that suit needs another upgrade.	好险。也许那身战衣又该升级了。
+Side_Hush_Bm_Lucius_Post_Fight_Wayne_01	side_hush_bm_lucius_post_fight_wayne	蝙蝠侠	I take it you didn’t see the news.	看来你没看新闻。
+Side_Hush_Bm_Lucius_Post_Fight_Wayne_02	side_hush_bm_lucius_post_fight_wayne	卢修斯·福克斯	Not recently, no sir.	最近没有，先生。
+Side_Hush_Bm_Lucius_Post_Fight_Wayne_03	side_hush_bm_lucius_post_fight_wayne	蝙蝠侠	It’s over, Lucius. The world knows who I am.	结束了，卢修斯。全世界都知道我是谁了。
+Side_Hush_Bm_Lucius_Post_Fight_Wayne_04	side_hush_bm_lucius_post_fight_wayne	卢修斯·福克斯	I… I don’t know what to say, Mister Wayne. What does this mean for Batman?	我……我不知道该说什么，韦恩先生。那蝙蝠侠怎么办？
+Side_Hush_Bm_Lucius_Post_Fight_Wayne_05	side_hush_bm_lucius_post_fight_wayne	蝙蝠侠	After tonight there will be no more Batman.	今晚之后，就不会再有蝙蝠侠了。
+Side_Hush_Bm_Lucius_Post_Fight_Wayne_06	side_hush_bm_lucius_post_fight_wayne	卢修斯·福克斯	I’m sure you know what you’re doing, sir. I know you’d never abandon Gotham. If there’s anything you need me to do. Anything at all…	我相信您清楚自己在做什么，先生。我知道您绝不会抛弃哥谭。如果您有什么需要我做的。任何事……
+Side_Hush_Bm_Lucius_Post_Fight_Wayne_07	side_hush_bm_lucius_post_fight_wayne	蝙蝠侠	Thanks Lucius.	谢谢，卢修斯。
+Side_Hush_Bm_Lucius_Return_01	side_hush_bm_lucius_return	卢修斯·福克斯	I saw the news, Mister Wayne. I… I don’t know what to say…	我看到新闻了，韦恩先生。我……我不知道该说什么……
+Side_Hush_Bm_Lucius_Return_02	side_hush_bm_lucius_return	蝙蝠侠	It’s over, Lucius. After tonight there will be no more Batman.	结束了，卢修斯。今晚之后，就不会再有蝙蝠侠了。
+Side_Hush_Bm_Lucius_Return_03	side_hush_bm_lucius_return	卢修斯·福克斯	Whatever you’re planning, sir, I’m sure you’re fully prepared. I know you would never abandon this city. If there’s anything you need, anything at all.	不管您在计划什么，先生，我相信您都做好了万全准备。我知道您绝不会抛弃这座城市。如果您有什么需要，任何事都行。
+Side_Hush_Bm_Lucius_Return_04	side_hush_bm_lucius_return	蝙蝠侠	Thanks Lucius. For everything.	谢谢，卢修斯。谢谢你做的一切。
+Main_Miss_Wheel_Hush_B_01	main_miss_wheel_hush_b	阿尔弗雷德	Mr. Elliot is secured in Wayne Tower, sir. He won’t be causing anymore harm tonight.	埃利奥特先生已经关在韦恩大厦了，先生。今晚他不会再作恶了。
+Side_Hush_Lucius_Idles_Post_Fight_01	side_hush_lucius_idles_post_fight	卢修斯·福克斯	I guess now we know what happened to the Identity Thief you were tracking in Arkham City.	看来现在我们知道，您在阿卡姆之城追查的那个身份窃贼后来怎么样了。
+Side_Hush_Lucius_Idles_Post_Fight_02	side_hush_lucius_idles_post_fight	卢修斯·福克斯	I’ve gotta hand it to him, he had me fooled for a minute there.	不得不佩服他，有那么一会儿，他真把我骗过去了。
+Side_Hush_Lucius_Os_Post_Fight_01	side_hush_lucius_os_post_fight	卢修斯·福克斯	It never ceases to amaze me, the lengths some people will go to pursue some twisted notion of revenge.	有些人为了追求某种扭曲的复仇，能走到什么地步，总是让我惊讶不已。
+Side_Hush_Lucius_Os_Post_Fight_02	side_hush_lucius_os_post_fight	卢修斯·福克斯	I’m sorry about the decanter, sir. I know it belonged to your father.	那个醒酒器的事，我很抱歉，先生。我知道那是您父亲的。
+Side_Hush_Batman_Shutter_Thought_01	side_hush_batman_shutter_thought	蝙蝠侠	The office is locked down. I’ll need to enter via the elevator in the underground parking lot.	办公室封锁了。我得从地下停车场的电梯进去。
+Side_Hush_Bm_Lift_01	side_hush_bm_lift	蝙蝠侠	I can leave via the balcony in the main office.	我可以从主办公室的阳台离开。

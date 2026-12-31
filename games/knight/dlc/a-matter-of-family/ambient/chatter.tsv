@@ -1,0 +1,651 @@
+id	scene	speaker	en	zh
+Dlc_Bg_Extras_Heroes_Genchat1_01	dlc_bg_extras_heroes_genchat1	罗宾	How’d you get so good with computers?	你的电脑技术怎么这么厉害？
+Dlc_Bg_Extras_Heroes_Genchat1_02	dlc_bg_extras_heroes_genchat1	蝙蝠女	Books.	看书。
+Dlc_Bg_Extras_Heroes_Genchat1_03	dlc_bg_extras_heroes_genchat1	罗宾	Ahhh… books… I’ve heard of those.	啊……书啊……我听说过那玩意儿。
+Dlc_Bg_Extras_Heroes_Genchat1_04	dlc_bg_extras_heroes_genchat1	蝙蝠女	Tim.	蒂姆。
+Dlc_Bg_Extras_Heroes_Genchat1_05	dlc_bg_extras_heroes_genchat1	罗宾	Yeah?	嗯？
+Dlc_Bg_Extras_Heroes_Genchat1_06	dlc_bg_extras_heroes_genchat1	蝙蝠女	Not now.	现在别闹。
+Dlc_Bg_Extras_Hostage_Hostageone_Callouts_Merry_04	dlc_bg_extras_hostage_hostageone_callouts_merry	人质	Help! We’re gonna drown!	救命！我们要淹死了！
+Dlc_Bg_Extras_Hostage_Hostageone_Callouts_Merry_03	dlc_bg_extras_hostage_hostageone_callouts_merry	人质	Get us out of here!	快放我们出去！
+Dlc_Bg_Extras_Hostage_Hostageone_Callouts_Merry_05	dlc_bg_extras_hostage_hostageone_callouts_merry	人质	Get us out of this freckin tank!	把我们从这见鬼的水箱里弄出去！
+Dlc_Bg_Extras_Hostage_Hostageone_Saved_02	dlc_bg_extras_hostage_hostageone_saved	人质	Listen. I heard Joker’s men talking about some trap for you, Batgirl. He wants to kill you and Robin for Batman as some sort of sick Valentine’s gift. The guy’s crazy! Really freckin crazy!	听着。我听见小丑的手下在说，给你设了什么陷阱，蝙蝠女。他想杀了你和罗宾，当作变态的情人节礼物送给蝙蝠侠。那家伙疯了！真是见鬼的疯了！
+Dlc_Bg_Extras_Hostage_Hostageone_Saved_01	dlc_bg_extras_hostage_hostageone_saved	人质	What the hell went wrong with that guy? He ain’t human. He ain’t even a bit human. Not a bit… not a damn bit…	那家伙到底是哪儿出了毛病？他不是人。他连一点人样都没有。一点都没有……该死的一点都没有……
+Dlc_Bg_Extras_Hostage_Hostageone_Saved_07	dlc_bg_extras_hostage_hostageone_saved	人质	Find Gordon.	去找戈登。
+Dlc_Bg_Extras_Hostage_Hostageone_Saved_06	dlc_bg_extras_hostage_hostageone_saved	人质	Find Gordon, before it’s too late.	去找戈登，不然就来不及了。
+Dlc_Bg_Extras_Hostage_Hostageone_Saved_08	dlc_bg_extras_hostage_hostageone_saved	人质	He needs to be put down. You know who I’m talking about.	得除掉他才行。你知道我说的是谁。
+Dlc_Bg_Extras_Hostage_Hostageone_Saved_04	dlc_bg_extras_hostage_hostageone_saved	人质	Thanks, Batgirl. I think Joker’s got the commissioner. Whatever he’s got planned it ain’t gonna be pretty.	谢谢你，蝙蝠女。我想小丑抓走了局长。不管他在盘算什么，都不会是好事。
+Dlc_Bg_Extras_Hostage_Hostageone_Saved_03	dlc_bg_extras_hostage_hostageone_saved	人质	Man am I glad to see you! I thought I was a goner!	天啊，见到你真高兴！我还以为自己死定了！
+Dlc_Bg_Extras_Hostage_Hostagethree_Callouts_Merry_03	dlc_bg_extras_hostage_hostagethree_callouts_merry	人质	Get me outta here!	放我出去！
+Dlc_Bg_Extras_Hostage_Hostagethree_Callouts_Merry_02	dlc_bg_extras_hostage_hostagethree_callouts_merry	人质	Free us!	放了我们！
+Dlc_Bg_Extras_Hostage_Hostagethree_Callouts_Merry_05	dlc_bg_extras_hostage_hostagethree_callouts_merry	人质	The water’s rising!	水在往上涨！
+Dlc_Bg_Extras_Hostage_Hostagethree_Callouts_Merry_04	dlc_bg_extras_hostage_hostagethree_callouts_merry	人质	I don’t want to drown!	我不想淹死！
+Dlc_Bg_Extras_Hostage_Hostagetwo_Callouts_Merry_04	dlc_bg_extras_hostage_hostagetwo_callouts_merry	人质	The tank’s filling!	水箱要灌满了！
+Dlc_Bg_Extras_Hostage_Hostagetwo_Callouts_Merry_03	dlc_bg_extras_hostage_hostagetwo_callouts_merry	人质	We’re doomed!	我们完了！
+Dlc_Bg_Extras_Hostage_Hostagetwo_Callouts_Merry_02	dlc_bg_extras_hostage_hostagetwo_callouts_merry	人质	Get us out of this tank!	把我们从水箱里弄出去！
+Dlc_Bg_Extras_Hostage_Hostagetwo_Callouts_Merry_05	dlc_bg_extras_hostage_hostagetwo_callouts_merry	人质	Come on Batgirl!	快点，蝙蝠女！
+Dlc_Bg_Extras_Hostage_Hostagetwo_Saved_05	dlc_bg_extras_hostage_hostagetwo_saved	人质	You need to find the commissioner. Who knows what Joker’s doing to him!	你得找到局长。谁知道小丑在怎么折磨他！
+Dlc_Bg_Extras_Hostage_Hostagetwo_Saved_04	dlc_bg_extras_hostage_hostagetwo_saved	人质	Get Joker.	抓住小丑。
+Dlc_Bg_Extras_Hostage_Hostagetwo_Saved_01	dlc_bg_extras_hostage_hostagetwo_saved	人质	Joker’s one sick puppy! When you find him… save us a lot of grief… just put an end to his madness.	小丑就是个变态！等你找到他……给我们大家省点苦头……直接了结他的疯狂吧。
+Dlc_Bg_Extras_Hostage_Hostagetwo_Saved_03	dlc_bg_extras_hostage_hostagetwo_saved	人质	I’m okay, Batgirl. But I can’t say the same for Gordon. Joker’s got’ em and is planning something sick.	我没事，蝙蝠女。但戈登就难说了。小丑抓了他，正在盘算什么变态的事。
+Dlc_Bg_Extras_Hostage_Hostagetwo_Saved_02	dlc_bg_extras_hostage_hostagetwo_saved	人质	That freckin Joker. He’s never gonna stop. Not till he’s dead!	那个见鬼的小丑。他永远不会停手。除非他死了！
+Dlc_Bg_Extras_Hq_Surprise_03	dlc_bg_extras_hq_surprise	哈莉·奎茵	Surprise, B-Girl!	惊喜吧，蝙蝠小妞！
+Dlc_Bg_Extras_Hq_Surprise_05	dlc_bg_extras_hq_surprise	哈莉·奎茵	Is it me or do you just keep falling for our tricks?!	是我的错觉，还是你老是上我们的当？！
+Dlc_Bg_Extras_Hq_Surprise_04	dlc_bg_extras_hq_surprise	哈莉·奎茵	Haaah! Aren’t we full of surprises!	哈！我们是不是惊喜不断啊！
+Dlc_Bg_Extras_Hq_Surprise_02	dlc_bg_extras_hq_surprise	哈莉·奎茵	Haaa! You should have seen your face!	哈！你真该看看自己的表情！
+Dlc_Bg_Extras_Thugs_Bumpercars_01	dlc_bg_extras_thugs_bumpercars	小丑混混	Be fun if we could get these cars to work.	咱们要是能让这些车动起来，一定很好玩。
+Dlc_Bg_Extras_Thugs_Bumpercars_02	dlc_bg_extras_thugs_bumpercars	小丑混混	You guys wouldn’t stand a chance. I’d take you all down.	你们几个毫无胜算。我能把你们全撞趴下。
+Dlc_Bg_Extras_Thugs_Bumpercars_03	dlc_bg_extras_thugs_bumpercars	小丑混混	I dunno. I used to be state champ.	难说。我以前可是州冠军。
+Dlc_Bg_Extras_Thugs_Bumpercars_04	dlc_bg_extras_thugs_bumpercars	小丑混混	Bullcrap! Bumper cars ain’t even a sport.	胡扯！碰碰车根本就不是体育项目。
+Dlc_Bg_Extras_Thugs_Bumpercars_05	dlc_bg_extras_thugs_bumpercars	小丑混混	Not anymore. But it used to be.	现在不是了。以前是。
+Dlc_Bg_Extras_Thugs_Bumpercars_06	dlc_bg_extras_thugs_bumpercars	小丑混混	Really? Bumper cars? I never knew that.	真的？碰碰车？我还真不知道。
+Dlc_Bg_Extras_Thugs_Bumpercars_07	dlc_bg_extras_thugs_bumpercars	小丑混混	Well I guess you learn something new every day. Not only was I state bumper car champion but I nearly went to the Olympics.	看来真是每天都能学到新东西。我不光是州碰碰车冠军，还差点去了奥运会。
+Dlc_Bg_Extras_Thugs_Bumpercars_08	dlc_bg_extras_thugs_bumpercars	小丑混混	Olympics? You serious?	奥运会？你说真的？
+Dlc_Bg_Extras_Thugs_Bumpercars_09	dlc_bg_extras_thugs_bumpercars	小丑混混	Hey, do I look like The Joker to you? Of course, I’m serious. All I’m saying you’re lucky these cars don’t work cause I’d take you all to school.	嘿，你看我像小丑吗？我当然是说真的。我就说一句，算你们走运，这些车动不了，不然我非给你们好好上一课。
+Dlc_Bg_Extras_Thugs_Bumpercars_10	dlc_bg_extras_thugs_bumpercars	小丑混混	Hey, you guys heard what happened to Paulie?	嘿，你们听说保利出什么事了吗？
+Dlc_Bg_Extras_Thugs_Bumpercars_11	dlc_bg_extras_thugs_bumpercars	小丑混混	Yeah. The Joker set him on fire cause he was thinking of leaving to go work for The Penguin.	听说了。小丑放火把他烧了，因为他想走人，去给企鹅人干活。
+Dlc_Bg_Extras_Thugs_Bumpercars_12	dlc_bg_extras_thugs_bumpercars	小丑混混	The Penguin? Really.	企鹅人？真的假的。
+Dlc_Bg_Extras_Thugs_Bumpercars_13	dlc_bg_extras_thugs_bumpercars	小丑混混	Between us, I heard Penguin pays more, much more.	这话只在咱们之间说，我听说企鹅人给得更多，多得多。
+Dlc_Bg_Extras_Thugs_Bumpercars_14	dlc_bg_extras_thugs_bumpercars	小丑混混	Yeah. I actually heard he’s a pretty decent boss.	是啊。我还听说他这个老板挺不错的。
+Dlc_Bg_Extras_Thugs_Bumpercars_15	dlc_bg_extras_thugs_bumpercars	小丑混混	That’s not what I heard. I heard you do a lot more hours and that it’s hard to keep a healthy work-life balance working for The Penguin.	我听到的可不是这样。我听说给企鹅人干活，工时长得多，很难兼顾工作和生活。
+Dlc_Bg_Extras_Thugs_Bumpercars_16	dlc_bg_extras_thugs_bumpercars	小丑混混	Personally, I’d rather make less and have more time.	要我说，我宁可少赚点，多点时间。
+Dlc_Bg_Extras_Thugs_Bumpercars_17	dlc_bg_extras_thugs_bumpercars	小丑混混	What do you care? You do nothing in your spare time.	你在乎什么？你闲着的时候什么都不干。
+Dlc_Bg_Extras_Thugs_Bumpercars_18	dlc_bg_extras_thugs_bumpercars	小丑混混	I got hobbies.	我有爱好。
+Dlc_Bg_Extras_Thugs_Bumpercars_19	dlc_bg_extras_thugs_bumpercars	小丑混混	Like what?	比如什么？
+Dlc_Bg_Extras_Thugs_Bumpercars_20	dlc_bg_extras_thugs_bumpercars	小丑混混	Like hobbies.	比如爱好。
+Dlc_Bg_Extras_Thugs_Bumpercars_21	dlc_bg_extras_thugs_bumpercars	小丑混混	What hobbies?	什么爱好？
+Dlc_Bg_Extras_Thugs_Bumpercars_22	dlc_bg_extras_thugs_bumpercars	小丑混混	Hobbies.	爱好。
+Dlc_Bg_Extras_Thugs_Bumpercars_23	dlc_bg_extras_thugs_bumpercars	小丑混混	You ain’t got no hobbies.	你根本没有爱好。
+Dlc_Bg_Extras_Thugs_Bumpercars_24	dlc_bg_extras_thugs_bumpercars	小丑混混	TV.	看电视。
+Dlc_Bg_Extras_Thugs_Bumpercars_25	dlc_bg_extras_thugs_bumpercars	小丑混混	TV ain’t a hobby.	看电视不算爱好。
+Dlc_Bg_Extras_Thugs_Bumpercars_26	dlc_bg_extras_thugs_bumpercars	小丑混混	Sure it is, and it takes up a lot of my time.	当然算，而且很花我的时间。
+Dlc_Bg_Extras_Thugs_Bumpercars_27	dlc_bg_extras_thugs_bumpercars	小丑混混	I bet.	我信。
+Dlc_Bg_Extras_Thugs_Ducks_01	dlc_bg_extras_thugs_ducks	小丑混混	Man you know who was good at shooting ducks…? Paulie.	老兄，你知道谁打鸭子厉害吗……？保利。
+Dlc_Bg_Extras_Thugs_Ducks_02	dlc_bg_extras_thugs_ducks	小丑混混	Too bad what happened to him.	他那事真是可惜。
+Dlc_Bg_Extras_Thugs_Ducks_03	dlc_bg_extras_thugs_ducks	小丑混混	You’re telling me.	可不是嘛。
+Dlc_Bg_Extras_Thugs_Ducks_04	dlc_bg_extras_thugs_ducks	小丑混混	Well, you don’t try to imitate The Joker’s laugh in front of him… that’s just suicide.	哎，谁会在小丑面前学他笑啊……那就是找死。
+Dlc_Bg_Extras_Thugs_Ducks_05	dlc_bg_extras_thugs_ducks	小丑混混	I think he did it without thinking. Just slipped out.	我看他是没过脑子。一不小心就笑出来了。
+Dlc_Bg_Extras_Thugs_Ducks_06	dlc_bg_extras_thugs_ducks	小丑混混	That’s what you get for making fun of the boss behind his back.	背后拿老板开玩笑，就是这个下场。
+Dlc_Bg_Extras_Thugs_Ducks_07	dlc_bg_extras_thugs_ducks	小丑混混	You think you could do his laugh?	你觉得你能学他笑吗？
+Dlc_Bg_Extras_Thugs_Ducks_08	dlc_bg_extras_thugs_ducks	小丑混混	I could pull it off.	我学得来。
+Dlc_Bg_Extras_Thugs_Ducks_09	dlc_bg_extras_thugs_ducks	小丑混混	How’s this?	这个怎么样？
+Dlc_Bg_Extras_Thugs_Ducks_11	dlc_bg_extras_thugs_ducks	小丑混混	How about this?	那这个呢？
+Dlc_Bg_Extras_Thugs_Ducks_13	dlc_bg_extras_thugs_ducks	小丑混混	I got it. Listen.	我会了。听着。
+Dlc_Bg_Extras_Thugs_Ducks_15	dlc_bg_extras_thugs_ducks	小丑混混	Nononono, wait for it…	不不不不，等一下……
+Dlc_Bg_Extras_Thugs_Ducks_17	dlc_bg_extras_thugs_ducks	哈莉·奎茵	What’s so funny?	什么事这么好笑？
+Dlc_Bg_Extras_Thugs_Ducks_18	dlc_bg_extras_thugs_ducks	小丑混混	Nothing.	没什么。
+Dlc_Bg_Extras_Thugs_Ducks_19	dlc_bg_extras_thugs_ducks	小丑混混	We was just laughing.	我们就是笑笑。
+Dlc_Bg_Extras_Thugs_Ducks_20	dlc_bg_extras_thugs_ducks	哈莉·奎茵	Quit fooling and keep your eyes out for Batgirl!	别胡闹了，给我盯紧蝙蝠女！
+Dlc_Bg_Extras_Thugs_Ducks_21	dlc_bg_extras_thugs_ducks	小丑混混	You think The Joker heard us?	你觉得小丑听见我们了吗？
+Dlc_Bg_Extras_Thugs_Ducks_22	dlc_bg_extras_thugs_ducks	小丑混混	If he did, we’ll end up like Paulie.	他要是听见了，咱们就会落得跟保利一样。
+Dlc_Bg_Extras_Thugs_Ducks_23	dlc_bg_extras_thugs_ducks	小丑混混	I don’t think he heard.	我看他没听见。
+Dlc_Bg_Extras_Thugs_Ducks_24	dlc_bg_extras_thugs_ducks	小丑混混	Nah… he didn’t hear.	没有……他没听见。
+Dlc_Bg_Extras_Thugs_Ducks_25	dlc_bg_extras_thugs_ducks	小丑混混	You think he heard?	你觉得他听见了吗？
+Dlc_Bg_Extras_Thugs_Ducks_26	dlc_bg_extras_thugs_ducks	小丑混混	Nah. We’re good.	没有。咱们没事。
+Dlc_Bg_Extras_Thugs_Ducks_27	dlc_bg_extras_thugs_ducks	小丑混混	Harley heard… maybe The Joker heard, too.	哈莉听见了……说不定小丑也听见了。
+Dlc_Bg_Extras_Thugs_Ducks_28	dlc_bg_extras_thugs_ducks	小丑混混	Quit worrying. You’re making me nervous.	别担心了。你把我都弄紧张了。
+Dlc_Bg_Extras_Thugs_Ducks_29	dlc_bg_extras_thugs_ducks	小丑混混	I’m just saying.	我就是说说。
+Dlc_Bg_Extras_Thugs_Ducks_30	dlc_bg_extras_thugs_ducks	小丑混混	Quit it. He didn’t hear. We’re good.	别说了。他没听见。咱们没事。
+Dlc_Bg_Extras_Thugs_Ducks_31	dlc_bg_extras_thugs_ducks	小丑混混	You’re probably right.	你大概是对的。
+Dlc_Bg_Extras_Thugs_Ducks_32	dlc_bg_extras_thugs_ducks	小丑混混	I am right. Now stop making me nervous for nothing.	我就是对的。别再没事找事让我紧张了。
+Dlc_Bg_Extras_Thugs_Ducks_33	dlc_bg_extras_thugs_ducks	小丑混混	I just don’t want to end up like Paulie.	我只是不想落得跟保利一样。
+Dlc_Bg_Extras_Thugs_Ducks_34	dlc_bg_extras_thugs_ducks	小丑混混	You won’t.	你不会的。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_1_End_01	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_1_end	小丑混混	Don’t be like that.	别这样嘛。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_1_End_02	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_1_end	小丑混混	Stop being negative.	别这么消极。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_1_End_03	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_1_end	小丑混混	Stop being a downer.	别扫兴了。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_1_End_04	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_1_end	小丑混混	Be a little more optimistic man.	乐观一点嘛，老兄。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_1_Begin_01	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_1_begin	小丑混混	Not sure we’ll get her.	不知道咱们能不能抓到她。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_1_Begin_02	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_1_begin	小丑混混	I’m starting to have my doubts.	我开始有点怀疑了。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_1_Begin_03	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_1_begin	小丑混混	I have my doubts.	我很怀疑。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_1_Begin_04	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_1_begin	小丑混混	I don’t think we’re gonna get her.	我看咱们抓不到她。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_2_End_01	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_2_end	小丑混混	We’ll get her.	咱们会抓到她的。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_2_End_02	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_2_end	小丑混混	I’m not worried. I’m sure we’ll get her.	我不担心。咱们肯定会抓到她。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_2_End_03	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_2_end	小丑混混	Don’t worry. We’ll get her.	别担心。咱们会抓到她的。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_2_End_04	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_2_end	小丑混混	Quit worrying. We’ll get her.	别担心了。咱们会抓到她的。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_2_Begin_01	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_2_begin	小丑混混	Joker will kill us if we don’t get her.	抓不到她，小丑会杀了咱们的。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_2_Begin_02	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_2_begin	小丑混混	Joker said he’s gonna turn us all into hotdogs if we don’t get her.	小丑说了，抓不到她，就把咱们全做成热狗。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_2_Begin_03	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_2_begin	小丑混混	Joker’s gonna whack us if we don’t find her.	找不到她，小丑会干掉咱们的。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_2_Begin_04	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_2_begin	小丑混混	Joker’s gonna fry us if we don’t get her.	抓不到她，小丑会把咱们电焦的。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_3_End_01	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_3_end	小丑混混	She doesn’t stand chance.	她毫无胜算。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_3_End_02	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_3_end	小丑混混	She’s got no chance.	她一点机会都没有。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_3_End_03	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_3_end	小丑混混	I think she’s scared.	我看她怕了。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_3_End_04	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_3_end	小丑混混	She knows she’s got no chance.	她知道自己一点机会都没有。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_3_Begin_01	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_3_begin	小丑混混	I’m ready for her!	我准备好对付她了！
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_3_Begin_02	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_3_begin	小丑混混	Batgirl! More like chicken-girl! Bock-bock!	蝙蝠女！我看是小鸡女！咯咯咯！
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_3_Begin_03	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_3_begin	小丑混混	Come on out! I know you’re there!	出来吧！我知道你在那儿！
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_3_Begin_04	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_3_begin	小丑混混	Come on! Don’t be scared!	来嘛！别怕！
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_4_End_01	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_4_end	小丑混混	I can feel it too.	我也感觉到了。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_4_End_02	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_4_end	小丑混混	Yeah. I feel it too. Like we’re being watched.	是啊。我也感觉到了。好像有人在盯着咱们。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_4_End_03	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_4_end	小丑混混	It might be what we ate before.	可能是咱们刚才吃的东西闹的。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_4_End_04	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_4_end	小丑混混	There’s something in the air.	气氛有点不对。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_4_Begin_01	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_4_begin	小丑混混	I’m feeling a bit nervous.	我有点紧张。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_4_Begin_02	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_4_begin	小丑混混	Starting to feel butterflies in my gut.	我心里开始七上八下了。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_4_Begin_03	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_4_begin	小丑混混	Feel strange inside.	心里怪怪的。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_4_Begin_04	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_4_begin	小丑混混	I’m getting that feeling again.	我又有那种感觉了。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_5_End_01	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_5_end	小丑混混	Stop being stupid.	别犯傻了。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_5_End_02	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_5_end	小丑混混	Ah come on man, that’s just stupid.	啊，得了吧，老兄，这也太蠢了。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_5_End_03	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_5_end	小丑混混	Don’t say that too loud.	这话别说那么大声。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_5_End_04	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_5_end	小丑混混	I’d keep quiet if I were you.	我要是你，就会闭嘴。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_5_Begin_01	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_5_begin	小丑混混	Why doesn’t Joker just shoot her and be done with it?	小丑干吗不直接一枪打死她，不就完事了？
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_5_Begin_02	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_5_begin	小丑混混	What the hell is wrong with Joker? You take a gun and you shoot her. End of story. And I don’t have to miss valentine’s.	小丑到底有什么毛病？拿把枪，朝她开一枪。完事。我也不用错过情人节了。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_5_Begin_03	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_5_begin	小丑混混	Why go to all this trouble. There are easier ways to hurt Batman.	干吗费这么大劲？想伤害蝙蝠侠，有更简单的办法。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_5_Begin_04	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_5_begin	小丑混混	Why doesn’t he just shoot Batman? Why all this crap?	他干吗不直接朝蝙蝠侠开枪？搞这么多屁事干什么？
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_6_End_01	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_6_end	小丑混混	Quiet. We have a job to do.	安静。咱们还有活要干。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_6_End_02	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_6_end	小丑混混	You talk too much man. That’s gonna get you in trouble.	你话太多了，老兄。你早晚会惹上麻烦的。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_6_End_03	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_6_end	小丑混混	Shut up. No one cares.	闭嘴。没人在乎。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_6_End_04	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_6_end	小丑混混	I don’t want to hear it.	我不想听。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_6_Begin_01	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_6_begin	小丑混混	I don’t know why I signed up with a clown in a purple suit.	我也不知道自己怎么会跟一个穿紫西装的小丑入伙。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_6_Begin_02	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_6_begin	小丑混混	I wonder how many purple suits Joker has?	不知道小丑有多少套紫西装？
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_6_Begin_03	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_6_begin	小丑混混	Man, it’s hard to meet anyone in this line of work.	唉，干咱们这行，想找个对象真难。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_6_Begin_04	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_6_begin	小丑混混	How am I gonna make it up to the old lady?	我该怎么跟我老婆赔罪啊？
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_7_End_01	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_7_end	小丑混混	You can get in trouble talking like that.	你这么说话会惹上麻烦的。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_7_End_02	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_7_end	小丑混混	I wouldn’t say that too loud.	换了我，这话可不会说那么大声。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_7_End_03	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_7_end	小丑混混	Those are dangerous words. I’d be careful if I were you.	这话很危险。我要是你，就会小心点。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_7_End_04	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_7_end	小丑混混	Hey. Keep it down. You’re gonna get us in trouble.	嘿。小声点。你会让咱们惹上麻烦的。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_7_Begin_01	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_7_begin	小丑混混	Has The Joker ever told a joke? Because he ain’t really that funny.	小丑到底讲过笑话吗？他其实没那么好笑。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_7_Begin_02	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_7_begin	小丑混混	Truth is I never really found Joker funny.	说真的，我从来没觉得小丑好笑。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_7_Begin_03	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_7_begin	小丑混混	You know who I wouldn’t mind getting to know…? Harley… she does it for me…	你知道我想跟谁多认识认识吗……？哈莉……她真对我胃口……
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_7_Begin_04	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_7_begin	小丑混混	You know something’s really wrong with the Joker. Sometimes I wonder what it would be like to work for Black Mask.	跟你说，小丑是真有毛病。有时候我会想，给黑面具干活会是什么样。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_8_End_01	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_8_end	小丑混混	I hear that.	可不是。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_8_End_02	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_8_end	小丑混混	Tell me about it.	可不是嘛。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_8_End_03	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_8_end	小丑混混	You’re telling me.	还用你说。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_8_End_04	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_8_end	小丑混混	Yeah.	是啊。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_8_Begin_01	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_8_begin	小丑混混	Why does everything have to be so over the top with the Joker? He should just keep it simple.	怎么什么事到了小丑手里，都得搞得这么夸张？他就该简单点。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_8_Begin_02	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_8_begin	小丑混混	Diamonds are forever. Bullcrap! Not unless forever is THREE MONTHS. I better get my ring back.	钻石恒久远。胡扯！除非恒久远就是“三个月”。我那枚戒指最好能要回来。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_8_Begin_03	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_8_begin	小丑混混	Valentine’s feels kinda lonely when you’re alone.	一个人过情人节，有点孤单。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_8_Begin_04	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_8_begin	小丑混混	It’s always weird with Harley and Joker around Valentine’s.	一到情人节，哈莉和小丑就总是怪怪的。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_9_End_01	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_9_end	小丑混混	Sometimes.	有时候吧。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_9_End_02	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_9_end	小丑混混	Sometimes.	有时候吧。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_9_End_03	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_9_end	小丑混混	Sometimes.	有时候吧。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_9_End_04	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_9_end	小丑混混	Sometimes.	有时候吧。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_9_Begin_01	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_9_begin	小丑混混	You ever think you’d end up doing this crap for the rest of your life?	你想过自己会一辈子干这种屁事吗？
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_9_Begin_02	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_9_begin	小丑混混	I’m not sure I want to do this anymore… You ever wonder what would have happened to ya had you stayed in school?	我不知道自己还想不想干这个了……你想过吗，要是当初没退学，现在会是什么样？
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_9_Begin_03	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_9_begin	小丑混混	I should go back to school. That would give me better opportunities. You ever want to go back to school? Start all over?	我该回去上学。那样我的机会更多。你想过回去上学吗？从头再来？
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_9_Begin_04	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_9_begin	小丑混混	You ever think what it would be like to work for The Penguin or Black Mask?	你想过给企鹅人或者黑面具干活会是什么样吗？
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_10_End_01	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_10_end	小丑混混	You don’t want to know.	你不会想知道的。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_10_End_02	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_10_end	小丑混混	Let’s not talk about it.	咱们别说这个了。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_10_End_03	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_10_end	小丑混混	That’s not something I want to talk about.	这事我不想谈。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_10_End_04	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_10_end	小丑混混	I just ate man. I don’t wanna think about that.	我刚吃完饭，老兄。我可不想去想那个。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_10_Begin_01	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_10_begin	小丑混混	What did Joker ever do with that other Robin?	小丑到底把另一个罗宾怎么样了？
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_10_Begin_02	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_10_begin	小丑混混	Did the boss really do all those things to Robin?	老大真对罗宾做了那些事吗？
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_10_Begin_03	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_10_begin	小丑混混	You ever hear what happened to the other sidekick?	你听说过另一个跟班出了什么事吗？
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_10_Begin_04	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_10_begin	小丑混混	Did the Joker really do all those things to Robin?	小丑真对罗宾做了那些事吗？
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_11_End_01	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_11_end	小丑混混	You’re telling me.	可不是嘛。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_11_End_02	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_11_end	小丑混混	I hear ya.	说得是。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_11_End_03	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_11_end	小丑混混	Maybe.	也许吧。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_11_End_04	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_11_end	小丑混混	Makes sense.	有道理。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_11_Begin_01	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_11_begin	小丑混混	This is one crazy Valentine’s.	这个情人节可真疯狂。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_11_Begin_02	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_11_begin	小丑混混	I’m tired of Joker’s abuse. We should form a frekin union. Then we’d see.	我受够小丑虐待我们了。咱们该成立个见鬼的工会。到时候走着瞧。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_11_Begin_03	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_11_begin	小丑混混	Joker can be a little extreme at times. This is really out there even for him.	小丑有时候是有点极端。可这次就算对他来说，也太离谱了。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_11_Begin_04	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_11_begin	小丑混混	All this just to drive Batman nuts. If you ask me, he’s already nuts.	搞这么多，就为了把蝙蝠侠逼疯。要我说，他早就疯了。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_12_End_01	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_12_end	小丑混混	Yup.	没错。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_12_End_02	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_12_end	小丑混混	Yup.	没错。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_12_End_03	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_12_end	小丑混混	That’s for sure.	那是肯定的。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_12_End_04	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_12_end	小丑混混	You think?	还用你说？
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_12_Begin_01	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_12_begin	小丑混混	Craziest Valentine’s ever.	有史以来最疯狂的情人节。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_12_Begin_02	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_12_begin	小丑混混	Sometimes Joker goes a little too far.	有时候小丑有点过头了。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_12_Begin_03	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_12_begin	小丑混混	He really has it in for the whole Batfamily.	他真是跟整个蝙蝠家族过不去。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_12_Begin_04	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_12_begin	小丑混混	Well, one thing’s for sure. Joker sure knows how to show someone he cares.	唉，有一点可以肯定。小丑真是懂得怎么表达自己在乎一个人。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_13_End_01	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_13_end	小丑混混	Don’t be scared!	别怕！
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_13_End_02	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_13_end	小丑混混	You got nothing to fear.	你没什么好怕的。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_13_End_03	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_13_end	小丑混混	You got nothing to lose!	你又不会有什么损失！
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_13_End_04	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_13_end	小丑混混	Come on!	来啊！
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_13_Begin_01	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_13_begin	小丑混混	Show yourself Batgirl!	现身吧，蝙蝠女！
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_13_Begin_02	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_13_begin	小丑混混	Come out, Batgirl.	出来吧，蝙蝠女。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_13_Begin_03	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_13_begin	小丑混混	Come on, Batgirl. Let’s do this!	来啊，蝙蝠女。动手吧！
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_13_Begin_04	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_13_begin	小丑混混	Hey Batgirl! Come here I wanna kiss ya!	嘿，蝙蝠女！过来，我想亲亲你！
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_14_End_01	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_14_end	小丑混混	We’ll get her.	咱们会抓到她的。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_14_End_02	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_14_end	小丑混混	She can’t hide forever.	她躲不了一辈子。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_14_End_03	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_14_end	小丑混混	We’ll get her!	咱们会抓到她的！
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_14_End_04	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_14_end	小丑混混	We’ll find her.	咱们会找到她的。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_14_Begin_01	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_14_begin	小丑混混	We better get her.	咱们最好抓到她。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_14_Begin_02	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_14_begin	小丑混混	She’s hiding!	她躲起来了！
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_14_Begin_03	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_14_begin	小丑混混	She’s gotta come out at some point.	她早晚得出来。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_14_Begin_04	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_14_begin	小丑混混	Hey Batgirl!	嘿，蝙蝠女！
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_15_End_01	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_15_end	小丑混混	Maybe.	也许吧。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_15_End_02	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_15_end	小丑混混	Maybe.	也许吧。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_15_End_03	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_15_end	小丑混混	Maybe.	也许吧。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_15_End_04	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_15_end	小丑混混	Maybe.	也许吧。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_15_Begin_01	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_15_begin	小丑混混	You think we gotta chance?	你觉得咱们有机会吗？
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_15_Begin_02	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_15_begin	小丑混混	You think we’ll get her?	你觉得咱们能抓到她吗？
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_15_Begin_03	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_15_begin	小丑混混	You think she’s looking at us now?	你觉得她现在在看着咱们吗？
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_15_Begin_04	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_15_begin	小丑混混	We’ll get you, Batgirl!	我们会抓到你的，蝙蝠女！
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_16_End_01	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_16_end	小丑混混	Makes sense.	有道理。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_16_End_02	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_16_end	小丑混混	That makes sense.	有道理。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_16_End_03	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_16_end	小丑混混	Makes sense.	有道理。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_16_End_04	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_16_end	小丑混混	That makes sense.	有道理。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_16_Begin_01	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_16_begin	小丑混混	If I were Joker, I’d just hire Deadshot and let him take care of her.	我要是小丑，就直接雇死亡射手来收拾她。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_16_Begin_02	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_16_begin	小丑混混	He should just hire Deathstroke and be done with it!	他就该雇丧钟来，不就完事了！
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_16_Begin_03	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_16_begin	小丑混混	You wanna grab a drink after this?	你完事以后想去喝一杯吗？
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_16_Begin_04	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_16_begin	小丑混混	He should just shoot Batman and be done with it!	他就该直接朝蝙蝠侠开枪，不就完事了！
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_17_End_01	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_17_end	小丑混混	Bring it on!	放马过来！
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_17_End_02	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_17_end	小丑混混	I’m ready!	我准备好了！
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_17_End_03	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_17_end	小丑混混	Bring it on!	放马过来！
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_17_End_04	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_17_end	小丑混混	Bring it!	放马过来！
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_17_Begin_01	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_17_begin	小丑混混	I think Batgirl might be a challenge!	我看蝙蝠女可能不太好对付！
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_17_Begin_02	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_17_begin	小丑混混	This may be a bit of a challenge!	这可能有点难度！
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_17_Begin_03	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_17_begin	小丑混混	I think she’s actually gonna give us a challenge.	我看她还真会给咱们出点难题。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_17_Begin_04	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_17_begin	小丑混混	This might just be a challenge.	这可能还真有点难度。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_18_End_01	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_18_end	小丑混混	I’m ready!	我准备好了！
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_18_End_02	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_18_end	小丑混混	I’m ready!	我准备好了！
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_18_End_03	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_18_end	小丑混混	I’m ready!	我准备好了！
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_18_End_04	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_18_end	小丑混混	I’m ready for her.	我准备好对付她了。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_18_Begin_01	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_18_begin	小丑混混	Hope you’re ready. I think she’s coming.	希望你准备好了。我看她要来了。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_18_Begin_02	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_18_begin	小丑混混	Getting a feeling she’s coming.	我有预感，她要来了。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_18_Begin_03	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_18_begin	小丑混混	I’m sensing she’s close… real close…	我感觉她很近……非常近……
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_18_Begin_04	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_18_begin	小丑混混	She’s close. I can tell. The hairs on my back are tingling.	她就在附近。我看得出来。我背上的汗毛都竖起来了。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_19_End_01	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_19_end	小丑混混	Me too.	我也是。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_19_End_02	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_19_end	小丑混混	Me too.	我也是。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_19_End_03	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_19_end	小丑混混	Yeah me too.	是啊，我也是。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_19_End_04	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_19_end	小丑混混	Yeah me too.	是啊，我也是。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_19_Begin_01	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_19_begin	小丑混混	I like their gadgets.	我喜欢他们的装备。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_19_Begin_02	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_19_begin	小丑混混	I wish I had a batarang.	我要是有个蝙蝠镖就好了。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_19_Begin_03	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_19_begin	小丑混混	I wish I had a cape.	我要是有件披风就好了。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_19_Begin_04	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_19_begin	小丑混混	I wish I had their gadgets.	我要是有他们的装备就好了。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_21_End_01	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_21_end	小丑混混	I wish I found a million bucks.	我要是能捡到一百万就好了。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_21_End_02	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_21_end	小丑混混	Me too.	我也是。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_21_End_03	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_21_end	小丑混混	Me too.	我也是。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_21_End_04	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_21_end	小丑混混	Me too.	我也是。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_21_Begin_01	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_21_begin	小丑混混	I wish I found a million bucks.	我要是能捡到一百万就好了。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_21_Begin_02	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_21_begin	小丑混混	I wish I studied more.	我当初要是多念点书就好了。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_21_Begin_03	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_21_begin	小丑混混	Shoulda stayed in school.	当初真不该退学。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_21_Begin_04	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_21_begin	小丑混混	I wish I stayed in school.	我当初要是没退学就好了。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_22_End_01	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_22_end	小丑混混	Yup.	嗯。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_22_End_02	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_22_end	小丑混混	Nah.	没。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_22_End_03	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_22_end	小丑混混	Yeah.	是啊。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_22_End_04	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_22_end	小丑混混	Nope.	没有。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_22_Begin_01	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_22_begin	小丑混混	Did you buy a lottery ticket?	你买彩票了吗？
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_22_Begin_02	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_22_begin	小丑混混	Did you get a ticket?	你买彩票了吗？
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_22_Begin_03	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_22_begin	小丑混混	You hungry?	你饿吗？
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_22_Begin_04	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_22_begin	小丑混混	You tired?	你累吗？
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_23_End_01	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_23_end	小丑混混	She doesn’t have the guts to face us.	她没胆子面对咱们。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_23_End_02	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_23_end	小丑混混	I think she’s scared.	我看她怕了。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_23_End_03	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_23_end	小丑混混	She’s scared.	她怕了。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_23_End_04	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_23_end	小丑混混	She’s chicken.	她是个胆小鬼。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_23_Begin_01	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_23_begin	小丑混混	She must be here somewhere.	她肯定在这儿的什么地方。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_23_Begin_02	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_23_begin	小丑混混	Where are you, Batgirl?	你在哪儿，蝙蝠女？
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_23_Begin_03	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_23_begin	小丑混混	Where the heck are you, Batgirl?	你到底在哪儿，蝙蝠女？
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_23_Begin_04	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_23_begin	小丑混混	Why don’t you just come out?	你干吗不出来呢？
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_24_End_01	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_24_end	小丑混混	Yeah.	是啊。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_24_End_02	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_24_end	小丑混混	Yup.	没错。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_24_End_03	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_24_end	小丑混混	Yup.	没错。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_24_End_04	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_24_end	小丑混混	Yup.	没错。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_24_Begin_01	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_24_begin	小丑混混	They’re like Yin and Yang… you know what I mean?	他们就像阴和阳……你懂我的意思吗？
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_24_Begin_02	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_24_begin	小丑混混	It’s like they were made for each other.	他们就像天生一对。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_24_Begin_03	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_24_begin	小丑混混	If he didn’t hate him so much I’d say he loved him.	要不是他那么恨他，我都要说他爱他了。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_24_Begin_04	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_24_begin	小丑混混	They should just get married.	他们干脆结婚算了。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_25_End_01	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_25_end	小丑混混	Yeah. He will.	是啊。他会的。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_25_End_02	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_25_end	小丑混混	Yeah. He will.	是啊。他会的。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_25_End_03	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_25_end	小丑混混	Yeah. He will.	是啊。他会的。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_25_End_04	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_25_end	小丑混混	Yeah. He will.	是啊。他会的。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_25_Begin_01	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_25_begin	小丑混混	I wonder if he’ll really kill us if we don’t get her?	抓不到她，不知道他会不会真的杀了咱们？
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_25_Begin_02	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_25_begin	小丑混混	He’ll kill us if we don’t get her.	抓不到她，他会杀了咱们的。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_25_Begin_03	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_25_begin	小丑混混	You think he’ll do the things he said he’d do if we don’t get her?	你觉得咱们要是抓不到她，他说过的那些事真会做出来吗？
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_25_Begin_04	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_25_begin	小丑混混	You think he’ll kill us if we don’t get her?	你觉得要是抓不到她，他会杀了咱们吗？
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_26_End_01	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_26_end	小丑混混	Will do.	好的。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_26_End_02	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_26_end	小丑混混	Sure thing.	没问题。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_26_End_03	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_26_end	小丑混混	On it.	马上办。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_26_End_04	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_26_end	小丑混混	Will do.	好的。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_26_Begin_01	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_26_begin	小丑混混	Check the area out! She’s gotta be close by.	检查这一带！她肯定就在附近。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_26_Begin_02	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_26_begin	小丑混混	My baddy-sense is telling me she’s close by. Check the area.	我的坏蛋感应告诉我，她就在附近。检查这一带。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_26_Begin_03	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_26_begin	小丑混混	Check the area.	检查这一带。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_26_Begin_04	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_26_begin	小丑混混	Scan the area. I think she’s watching us.	扫描这一带。我看她在看着咱们。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_27_End_01	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_27_end	小丑混混	Beats me.	我哪知道。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_27_End_02	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_27_end	小丑混混	I have no idea.	我不知道。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_27_End_03	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_27_end	小丑混混	You tell me.	你说呢。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_27_End_04	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_27_end	小丑混混	Beats me.	我哪知道。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_27_Begin_01	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_27_begin	小丑混混	Where is she?	她在哪儿？
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_27_Begin_02	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_27_begin	小丑混混	Where is she at?	她在哪儿呢？
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_27_Begin_03	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_27_begin	小丑混混	Where is Batgirl?	蝙蝠女在哪儿？
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_27_Begin_04	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_27_begin	小丑混混	Where’s Batgirl?	蝙蝠女在哪儿？
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_28_End_01	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_28_end	小丑混混	Nah.	没有。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_28_End_02	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_28_end	小丑混混	Nah.	没有。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_28_End_03	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_28_end	小丑混混	Nah.	没有。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_28_End_04	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_28_end	小丑混混	Nah.	没有。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_28_Begin_01	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_28_begin	小丑混混	You see her?	你看见她了吗？
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_28_Begin_02	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_28_begin	小丑混混	You got that twenty you owe me?	你欠我的那二十块带来了吗？
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_28_Begin_03	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_28_begin	小丑混混	You see Paulie around?	你看见保利了吗？
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_28_Begin_04	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_28_begin	小丑混混	You get flowers for your girl?	你给女朋友买花了吗？
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_29_End_01	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_29_end	小丑混混	We’ll find her.	咱们会找到她的。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_29_End_02	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_29_end	小丑混混	We’ll get her.	咱们会抓到她的。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_29_End_03	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_29_end	小丑混混	Be patient. We’ll get her.	耐心点。咱们会抓到她的。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_29_End_04	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_29_end	小丑混混	Patience. We’ll get her.	耐心点。咱们会抓到她的。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_29_Begin_01	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_29_begin	小丑混混	This is taking way too much time.	这也太费时间了。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_29_Begin_02	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_29_begin	小丑混混	This is taking too long.	太花时间了。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_29_Begin_03	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_29_begin	小丑混混	This is taking longer than I thought.	花的时间比我想的长。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_29_Begin_04	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_29_begin	小丑混混	Man this is taking long!	唉，这也太久了！
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_30_End_01	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_30_end	小丑混混	Yeah.	嗯。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_30_End_02	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_30_end	小丑混混	Sure.	当然。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_30_End_03	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_30_end	小丑混混	Sure.	当然。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_30_End_04	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_30_end	小丑混混	Yeah.	嗯。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_30_Begin_01	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_30_begin	小丑混混	You good?	你没事吧？
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_30_Begin_02	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_30_begin	小丑混混	You think we’ll get her?	你觉得咱们能抓到她吗？
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_30_Begin_03	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_30_begin	小丑混混	You okay?	你还好吗？
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_30_Begin_04	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_30_begin	小丑混混	You doing good?	你还行吧？
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_32_End_01	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_32_end	小丑混混	We’ll see.	走着瞧吧。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_32_End_02	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_32_end	小丑混混	We’ll see.	走着瞧吧。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_32_End_03	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_32_end	小丑混混	We’ll see.	走着瞧吧。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_32_End_04	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_32_end	小丑混混	We’ll see.	走着瞧吧。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_32_Begin_01	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_32_begin	小丑混混	She thinks she pretty damn smart.	她还以为自己聪明得要命。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_32_Begin_02	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_32_begin	小丑混混	She’s pretty sharp this one.	这丫头精得很。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_32_Begin_03	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_32_begin	小丑混混	Wouldn’t want to be Batgirl right now.	我可不想在这时候当蝙蝠女。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_32_Begin_04	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_32_begin	小丑混混	Gotta admit… she’s pretty clever this one.	不得不说……这丫头挺聪明的。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_33_End_01	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_33_end	小丑混混	Who cares?	谁在乎啊？
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_33_End_02	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_33_end	小丑混混	I don’t care.	我不在乎。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_33_End_03	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_33_end	小丑混混	I don’t care.	我不在乎。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_33_End_04	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_33_end	小丑混混	Who cares?	谁在乎啊？
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_33_Begin_01	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_33_begin	小丑混混	Ever wonder what the fascination with Bats is?	你想过没有，他们怎么就对蝙蝠这么着迷？
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_33_Begin_02	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_33_begin	小丑混混	Why Bats eh? Are Bats natural vigilantes? Or maybe Batman and Batgirl are blind and that’s why they’re whooping us in the dark.	为什么是蝙蝠，啊？蝙蝠是天生的义警吗？说不定蝙蝠侠和蝙蝠女都是瞎子，所以才能摸着黑把咱们揍得这么惨。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_33_Begin_03	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_33_begin	小丑混混	Why Bats? Why not Spiders?	为什么是蝙蝠？怎么不是蜘蛛？
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_33_Begin_04	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_33_begin	小丑混混	Don’t let me forget to pick up a flower after we whack this Bat-chick. Does it have to be a rose? Does it have to be red?	等咱们干掉这个蝙蝠妞，记得提醒我去买枝花。非得是玫瑰吗？非得是红的吗？
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_34_End_01	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_34_end	小丑混混	The night ain’t over.	今晚还没完呢。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_34_End_02	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_34_end	小丑混混	We ain’t finished yet.	咱们还没完事呢。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_34_End_03	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_34_end	小丑混混	You wait and see. Night ain’t over yet.	你等着瞧吧。今晚还没完呢。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_34_End_04	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_34_end	小丑混混	We ain’t done yet.	咱们还没完呢。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_34_Begin_01	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_34_begin	小丑混混	Careful. This Batgirl is pretty clever.	小心。这个蝙蝠女很聪明。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_34_Begin_02	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_34_begin	小丑混混	Batgirl is sneaky. S-N-E-E-K-Y! Sneaky!	蝙蝠女很狡猾。绞丝旁的绞，三点水的滑！狡猾！
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_34_Begin_03	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_34_begin	小丑混混	She might just survive this.	她说不定还真能活下来。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_34_Begin_04	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_34_begin	小丑混混	She’s pretty tough. We might not get her.	她真够能打的。咱们说不定抓不到她。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_35_End_01	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_35_end	小丑混混	Yeah, I know what you mean.	是啊，我懂你的意思。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_35_End_02	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_35_end	小丑混混	Hey… don’t make me think eh? Not now.	嘿……别让我动脑子，行吗？现在不行。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_35_End_03	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_35_end	小丑混混	I don’t want to think about it.	我不想去想这个。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_35_End_04	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_35_end	小丑混混	Stop talking crap.	别说屁话了。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_35_Begin_01	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_35_begin	小丑混混	Sometimes I wonder if this is all worth it.	有时候我会想，这一切到底值不值得。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_35_Begin_02	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_35_begin	小丑混混	Sometimes I just don’t know if all this means anything.	有时候我真不知道这一切有没有意义。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_35_Begin_03	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_35_begin	小丑混混	Sometimes I wonder why I joined up with the Joker. You ever wonder that?	有时候我会想，自己怎么就跟了小丑。你想过没有？
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_35_Begin_04	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_35_begin	小丑混混	Valentine’s day must be pretty rough for Poison Ivy. I wonder how she deals with it.You think roses feel pain?	情人节对毒藤女来说肯定很难熬。我不知道她是怎么过的。你觉得玫瑰会疼吗？
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_36_End_01	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_36_end	小丑混混	You’re telling me.	可不是嘛。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_36_End_02	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_36_end	小丑混混	I know what you mean.	我懂你的意思。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_36_End_03	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_36_end	小丑混混	You and I both.	我也一样。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_36_End_04	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_36_end	小丑混混	You’re telling me.	可不是嘛。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_36_Begin_01	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_36_begin	小丑混混	Cold night.	今晚真冷。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_36_Begin_02	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_36_begin	小丑混混	This place gives me the creeps.	这地方让我心里发毛。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_36_Begin_03	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_36_begin	小丑混混	I feel like I’m being watched.	我觉得有人在盯着我。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_36_Begin_04	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_36_begin	小丑混混	This feels like a dream.	感觉像在做梦。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_37_End_01	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_37_end	小丑混混	Not yet.	还没有。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_37_End_02	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_37_end	小丑混混	No. Not yet.	没有。还没有。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_37_End_03	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_37_end	小丑混混	Not yet. Be patient.	还没有。耐心点。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_37_End_04	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_37_end	小丑混混	Not yet. We need to be patient.	还没有。咱们得有耐心。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_37_Begin_01	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_37_begin	小丑混混	You remember what you wanted to tell me?	你想起来要跟我说什么了吗？
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_37_Begin_02	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_37_begin	小丑混混	Is it time?	到时候了吗？
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_37_Begin_03	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_37_begin	小丑混混	Did he call us in?	他叫咱们进去了吗？
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_37_Begin_04	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_37_begin	小丑混混	Is the thing going down yet?	那事开始了没有？
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_38_End_01	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_38_end	小丑混混	Nope.	没有。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_38_End_02	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_38_end	小丑混混	I didn’t see anything.	我什么都没看见。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_38_End_03	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_38_end	小丑混混	Nothing.	什么都没有。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_38_End_04	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_38_end	小丑混混	Nada.	啥都没有。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_38_Begin_01	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_38_begin	小丑混混	Any sign of her?	有她的踪影吗？
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_38_Begin_02	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_38_begin	小丑混混	Any sign of her?	有她的踪影吗？
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_38_Begin_03	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_38_begin	小丑混混	Any sign of her?	有她的踪影吗？
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_38_Begin_04	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_38_begin	小丑混混	Any sign of her?	有她的踪影吗？
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_39_End_01	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_39_end	小丑混混	Until we get her.	等咱们抓到她为止。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_39_End_02	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_39_end	小丑混混	Till we get the love birds.	等咱们抓到那对小情侣为止。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_39_End_03	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_39_end	小丑混混	Till the Joker says we can go home.	等小丑说咱们可以回家为止。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_39_End_04	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_39_end	小丑混混	Shouldn’t be much longer.	应该不会太久了。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_39_Begin_01	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_39_begin	小丑混混	How long we got to stay here?	咱们得在这儿待多久？
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_39_Begin_02	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_39_begin	小丑混混	How long we got to stay here?	咱们得在这儿待多久？
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_39_Begin_03	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_39_begin	小丑混混	How long do we gotta stay here?	咱们得在这儿待多久？
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_39_Begin_04	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_39_begin	小丑混混	How long we got to stay here?	咱们得在这儿待多久？
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_40_End_01	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_40_end	小丑混混	Wish I knew.	我要是知道就好了。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_40_End_02	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_40_end	小丑混混	Wish I knew.	我要是知道就好了。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_40_End_03	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_40_end	小丑混混	Wish I knew.	我要是知道就好了。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_40_End_04	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_40_end	小丑混混	Wish I knew.	我要是知道就好了。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_40_Begin_01	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_40_begin	小丑混混	What’s the Joker up to?	小丑在打什么主意？
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_40_Begin_02	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_40_begin	小丑混混	How long you think all this is gonna take?	你觉得这些事得弄多久？
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_40_Begin_03	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_40_begin	小丑混混	Is the Joker planning to pay us overtime?	小丑打算给咱们加班费吗？
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_40_Begin_04	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_40_begin	小丑混混	How is the Joker paying for all this?	小丑搞这么多，钱是哪儿来的？
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_41_End_01	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_41_end	小丑混混	Don’t believe everything you read in the news. It’s entertainment, not the truth.	别看到什么新闻都信。那是娱乐，不是真相。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_41_End_02	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_41_end	小丑混混	Don’t believe everything you read in the news.	别看到什么新闻都信。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_41_End_03	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_41_end	小丑混混	Don’t believe everything you read in the news. It’s all about ratings, not facts.	别看到什么新闻都信。他们只在乎收视率，不在乎事实。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_41_End_04	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_41_end	小丑混混	Don’t believe everything you read in the news.	别看到什么新闻都信。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_41_Begin_01	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_41_begin	小丑混混	You hear about the guy with the green mask and arrows?	你听说那个戴绿面罩、射箭的家伙了吗？
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_41_Begin_02	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_41_begin	小丑混混	You hear about the guy in Metropolis who leapt over the building?	你听说大都会那个一下跳过大楼的家伙了吗？
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_41_Begin_03	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_41_begin	小丑混混	You read that thing that fast food is actually bad for you.	你看过那篇东西吗，说快餐其实对身体不好。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Pre_Bg_Convo_41_Begin_04	dlc_bg_extras_thugs_gen_convo_pre_bg_convo_41_begin	小丑混混	You see that report about the ice bergs melting and global warming. It’s kinda scary.	你看过那篇报道吗，说冰山融化、全球变暖的。怪吓人的。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Seen_Bg_Convo_1_End_01	dlc_bg_extras_thugs_gen_convo_seen_bg_convo_1_end	小丑混混	That’s what I’m doing.	我正盯着呢。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Seen_Bg_Convo_1_End_02	dlc_bg_extras_thugs_gen_convo_seen_bg_convo_1_end	小丑混混	That’s what I’m doing.	我正盯着呢。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Seen_Bg_Convo_1_End_03	dlc_bg_extras_thugs_gen_convo_seen_bg_convo_1_end	小丑混混	You got it.	知道了。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Seen_Bg_Convo_1_End_04	dlc_bg_extras_thugs_gen_convo_seen_bg_convo_1_end	小丑混混	That’s what I’m doing.	我正盯着呢。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Seen_Bg_Convo_1_Begin_01	dlc_bg_extras_thugs_gen_convo_seen_bg_convo_1_begin	小丑混混	Keep an eye out!	留点神！
+Dlc_Bg_Extras_Thugs_Gen_Convo_Seen_Bg_Convo_1_Begin_02	dlc_bg_extras_thugs_gen_convo_seen_bg_convo_1_begin	小丑混混	Keep an eye out!	留点神！
+Dlc_Bg_Extras_Thugs_Gen_Convo_Seen_Bg_Convo_1_Begin_03	dlc_bg_extras_thugs_gen_convo_seen_bg_convo_1_begin	小丑混混	Keep an eye out!	留点神！
+Dlc_Bg_Extras_Thugs_Gen_Convo_Seen_Bg_Convo_1_Begin_04	dlc_bg_extras_thugs_gen_convo_seen_bg_convo_1_begin	小丑混混	Keep an eye out!	留点神！
+Dlc_Bg_Extras_Thugs_Gen_Convo_Seen_Bg_Convo_2_End_01	dlc_bg_extras_thugs_gen_convo_seen_bg_convo_2_end	小丑混混	I know.	我知道。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Seen_Bg_Convo_2_End_02	dlc_bg_extras_thugs_gen_convo_seen_bg_convo_2_end	小丑混混	I know.	我知道。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Seen_Bg_Convo_2_End_03	dlc_bg_extras_thugs_gen_convo_seen_bg_convo_2_end	小丑混混	I know.	我知道。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Seen_Bg_Convo_2_End_04	dlc_bg_extras_thugs_gen_convo_seen_bg_convo_2_end	小丑混混	I know.	我知道。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Seen_Bg_Convo_2_Begin_01	dlc_bg_extras_thugs_gen_convo_seen_bg_convo_2_begin	小丑混混	Careful. She’s tricky.	小心。她很狡猾。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Seen_Bg_Convo_2_Begin_02	dlc_bg_extras_thugs_gen_convo_seen_bg_convo_2_begin	小丑混混	Careful. She’s tricky.	小心。她很狡猾。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Seen_Bg_Convo_2_Begin_03	dlc_bg_extras_thugs_gen_convo_seen_bg_convo_2_begin	小丑混混	Careful. She’s pretty smart.	小心。她很聪明。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Seen_Bg_Convo_2_Begin_04	dlc_bg_extras_thugs_gen_convo_seen_bg_convo_2_begin	小丑混混	Careful. She’s tough this one.	小心。这丫头很能打。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Seen_Bg_Convo_3_End_01	dlc_bg_extras_thugs_gen_convo_seen_bg_convo_3_end	小丑混混	I think so.	我看能。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Seen_Bg_Convo_3_End_02	dlc_bg_extras_thugs_gen_convo_seen_bg_convo_3_end	小丑混混	Yea, of course.	能啊，当然了。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Seen_Bg_Convo_3_End_03	dlc_bg_extras_thugs_gen_convo_seen_bg_convo_3_end	小丑混混	No doubt.	肯定能。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Seen_Bg_Convo_3_End_04	dlc_bg_extras_thugs_gen_convo_seen_bg_convo_3_end	小丑混混	She doesn’t stand a chance.	她毫无胜算。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Seen_Bg_Convo_3_Begin_01	dlc_bg_extras_thugs_gen_convo_seen_bg_convo_3_begin	小丑混混	You think we’ll get her?	你觉得咱们能抓到她吗？
+Dlc_Bg_Extras_Thugs_Gen_Convo_Seen_Bg_Convo_3_Begin_02	dlc_bg_extras_thugs_gen_convo_seen_bg_convo_3_begin	小丑混混	You think we’ll get her?	你觉得咱们能抓到她吗？
+Dlc_Bg_Extras_Thugs_Gen_Convo_Seen_Bg_Convo_3_Begin_03	dlc_bg_extras_thugs_gen_convo_seen_bg_convo_3_begin	小丑混混	You think we’ll get her?	你觉得咱们能抓到她吗？
+Dlc_Bg_Extras_Thugs_Gen_Convo_Seen_Bg_Convo_3_Begin_04	dlc_bg_extras_thugs_gen_convo_seen_bg_convo_3_begin	小丑混混	You think we’ll get her?	你觉得咱们能抓到她吗？
+Dlc_Bg_Extras_Thugs_Gen_Convo_Seen_Bg_Convo_4_End_01	dlc_bg_extras_thugs_gen_convo_seen_bg_convo_4_end	小丑混混	We’ll see about that.	那就走着瞧吧。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Seen_Bg_Convo_4_End_02	dlc_bg_extras_thugs_gen_convo_seen_bg_convo_4_end	小丑混混	We’ll see about that.	那就走着瞧吧。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Seen_Bg_Convo_4_End_03	dlc_bg_extras_thugs_gen_convo_seen_bg_convo_4_end	小丑混混	We’ll see about that.	那就走着瞧吧。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Seen_Bg_Convo_4_End_04	dlc_bg_extras_thugs_gen_convo_seen_bg_convo_4_end	小丑混混	We’ll see about that.	那就走着瞧吧。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Seen_Bg_Convo_4_Begin_01	dlc_bg_extras_thugs_gen_convo_seen_bg_convo_4_begin	小丑混混	She thinks she’s slick.	她以为自己很滑头。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Seen_Bg_Convo_4_Begin_02	dlc_bg_extras_thugs_gen_convo_seen_bg_convo_4_begin	小丑混混	She thinks she’s better than us.	她以为自己比咱们强。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Seen_Bg_Convo_4_Begin_03	dlc_bg_extras_thugs_gen_convo_seen_bg_convo_4_begin	小丑混混	She thinks she can take us.	她以为自己打得过咱们。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Seen_Bg_Convo_4_Begin_04	dlc_bg_extras_thugs_gen_convo_seen_bg_convo_4_begin	小丑混混	She thinks she’s pretty tough.	她以为自己很能打。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Seen_Bg_Convo_5_End_01	dlc_bg_extras_thugs_gen_convo_seen_bg_convo_5_end	小丑混混	What’s a Red Herring?	什么叫假线索？
+Dlc_Bg_Extras_Thugs_Gen_Convo_Seen_Bg_Convo_5_End_02	dlc_bg_extras_thugs_gen_convo_seen_bg_convo_5_end	小丑混混	I hope so.	但愿如此。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Seen_Bg_Convo_5_End_03	dlc_bg_extras_thugs_gen_convo_seen_bg_convo_5_end	小丑混混	I think so.	应该是吧。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Seen_Bg_Convo_5_End_04	dlc_bg_extras_thugs_gen_convo_seen_bg_convo_5_end	小丑混混	Last I heard.	上次我听说是这样。
+Dlc_Bg_Extras_Thugs_Gen_Convo_Seen_Bg_Convo_5_Begin_01	dlc_bg_extras_thugs_gen_convo_seen_bg_convo_5_begin	小丑混混	Is Batman still chasing Joker’s Red Herring?	蝙蝠侠还在追小丑放的假线索吗？
+Dlc_Bg_Extras_Thugs_Gen_Convo_Seen_Bg_Convo_5_Begin_02	dlc_bg_extras_thugs_gen_convo_seen_bg_convo_5_begin	小丑混混	Hey, you think Batman still chasing Joker’s Red Herring?	嘿，你说蝙蝠侠还在追小丑放的假线索吗？
+Dlc_Bg_Extras_Thugs_Gen_Convo_Seen_Bg_Convo_5_Begin_03	dlc_bg_extras_thugs_gen_convo_seen_bg_convo_5_begin	小丑混混	Is Batman still chasing Joker’s Red Herring?	蝙蝠侠还在追小丑放的假线索吗？
+Dlc_Bg_Extras_Thugs_Gen_Convo_Seen_Bg_Convo_5_Begin_04	dlc_bg_extras_thugs_gen_convo_seen_bg_convo_5_begin	小丑混混	Is Batman still chasing Joker’s Red Herring?	蝙蝠侠还在追小丑放的假线索吗？
+Dlc_Bg_Extras_Thugs_Specific_Convo_2man_Actor_A_02	dlc_bg_extras_thugs_specific_convo_2man_actor_a	小丑混混	I need to take a day tomorrow.	我明天得请一天假。
+Dlc_Bg_Extras_Thugs_Specific_Convo_2man_Actor_A_01	dlc_bg_extras_thugs_specific_convo_2man_actor_a	小丑混混	You think The Joker would give me the day off tomorrow?	你觉得小丑明天会让我休一天吗？
+Dlc_Bg_Extras_Thugs_Specific_Convo_2man_Actor_A_04	dlc_bg_extras_thugs_specific_convo_2man_actor_a	小丑混混	Need you to cover for me tomorrow.	明天得请你替我顶一下。
+Dlc_Bg_Extras_Thugs_Specific_Convo_2man_Actor_A_03	dlc_bg_extras_thugs_specific_convo_2man_actor_a	小丑混混	Gonna take a day off tomorrow.	我明天要请一天假。
+Dlc_Bg_Extras_Thugs_Specific_Convo_2man_Actor_B_03	dlc_bg_extras_thugs_specific_convo_2man_actor_b	小丑混混	What’s so important?	什么事这么重要？
+Dlc_Bg_Extras_Thugs_Specific_Convo_2man_Actor_B_01	dlc_bg_extras_thugs_specific_convo_2man_actor_b	小丑混混	For what?	为了什么事？
+Dlc_Bg_Extras_Thugs_Specific_Convo_2man_Actor_B_04	dlc_bg_extras_thugs_specific_convo_2man_actor_b	小丑混混	Why? What’s going on?	为什么？怎么了？
+Dlc_Bg_Extras_Thugs_Specific_Convo_2man_Actor_B_02	dlc_bg_extras_thugs_specific_convo_2man_actor_b	小丑混混	What for?	干什么去？
+Dlc_Bg_Extras_Thugs_Specific_Convo_2man_Actor_C_01	dlc_bg_extras_thugs_specific_convo_2man_actor_c	小丑混混	I got a part as ’Soldier Thug 1’ in a pretty cool video game. Check it out. Reloading! I’m relaoding! Damn it! Need to reload!	有个很酷的电子游戏找我演“士兵混混一号”。你听听。换弹！我在换弹！该死！得换弹了！
+Dlc_Bg_Extras_Thugs_Specific_Convo_2man_Actor_C_03	dlc_bg_extras_thugs_specific_convo_2man_actor_c	小丑混混	I got a part as ’Heavy Soldier’ in a video game. Took me a while but I got it. You want some! Come and get some! Fire! Yaaaaah!	有个电子游戏找我演“重装士兵”。费了我不少工夫，不过总算拿到了。你想尝尝这个吗？！想挨揍就来啊！开火！啊——！
+Dlc_Bg_Extras_Thugs_Specific_Convo_2man_Actor_C_02	dlc_bg_extras_thugs_specific_convo_2man_actor_c	小丑混混	I got a part as ’Soldier Medic ’ in a video game. I’ve been practicing. Hold on! I’ll revive you! He needs to be revived! Somebody revive him!	有个电子游戏找我演“医疗兵”。我一直在练习。撑住！我来救醒你！得把他救醒！谁去救醒他！
+Dlc_Bg_Extras_Thugs_Specific_Convo_2man_Actor_C_04	dlc_bg_extras_thugs_specific_convo_2man_actor_c	小丑混混	I got a part as ’Dumb Soldier’ in a video game. Listen to this. Taking cover! Get cover! I need cover! Need to find cover!	有个电子游戏找我演“笨蛋士兵”。你听听。找掩护！快隐蔽！我需要掩护！得找个掩护！
+Dlc_Bg_Extras_Thugs_Specific_Convo_2man_Actor_D_01	dlc_bg_extras_thugs_specific_convo_2man_actor_d	小丑混混	Not bad. Not bad. I think you nailed it.	不错。不错。我看你演得很到位。
+Dlc_Bg_Extras_Thugs_Specific_Convo_2man_Actor_D_02	dlc_bg_extras_thugs_specific_convo_2man_actor_d	小丑混混	You know what. I actually believed you. You sold it.	跟你说。我真信你了。你演得真像。
+Dlc_Bg_Extras_Thugs_Specific_Convo_2man_Actor_D_03	dlc_bg_extras_thugs_specific_convo_2man_actor_d	小丑混混	Pretty good. Didn’t know you were taking your acting career so seriously.	挺好的。没想到你对演戏这么认真。
+Dlc_Bg_Extras_Thugs_Specific_Convo_2man_Actor_D_04	dlc_bg_extras_thugs_specific_convo_2man_actor_d	小丑混混	Good stuff. You really got into character.	真不错。你真入戏了。
+Dlc_Bg_Extras_Thugs_Specific_Convo_2man_Batman_01_A_03	dlc_bg_extras_thugs_specific_convo_2man_batman_01_a	小丑混混	What if I told you who Batman was?	要是我告诉你蝙蝠侠是谁呢？
+Dlc_Bg_Extras_Thugs_Specific_Convo_2man_Batman_01_A_02	dlc_bg_extras_thugs_specific_convo_2man_batman_01_a	小丑混混	I know who Batman is.	我知道蝙蝠侠是谁。
+Dlc_Bg_Extras_Thugs_Specific_Convo_2man_Batman_01_A_01	dlc_bg_extras_thugs_specific_convo_2man_batman_01_a	小丑混混	I think I figured out who Batman is.	我好像弄明白蝙蝠侠是谁了。
+Dlc_Bg_Extras_Thugs_Specific_Convo_2man_Batman_01_A_04	dlc_bg_extras_thugs_specific_convo_2man_batman_01_a	小丑混混	Gonna tell you something but keep it to yourself. I know who Batman is. Or I think I do.	跟你说件事，你可别往外说。我知道蝙蝠侠是谁。至少我觉得我知道。
+Dlc_Bg_Extras_Thugs_Specific_Convo_2man_Batman_01_B_02	dlc_bg_extras_thugs_specific_convo_2man_batman_01_b	小丑混混	Okay. Who?	好吧。是谁？
+Dlc_Bg_Extras_Thugs_Specific_Convo_2man_Batman_01_B_03	dlc_bg_extras_thugs_specific_convo_2man_batman_01_b	小丑混混	You have my attention.	说来听听。
+Dlc_Bg_Extras_Thugs_Specific_Convo_2man_Batman_01_B_01	dlc_bg_extras_thugs_specific_convo_2man_batman_01_b	小丑混混	That’ll make it easier to kill ’em. Who?	那要杀他就容易多了。是谁？
+Dlc_Bg_Extras_Thugs_Specific_Convo_2man_Batman_01_B_04	dlc_bg_extras_thugs_specific_convo_2man_batman_01_b	小丑混混	You know who Batman is?	你知道蝙蝠侠是谁？
+Dlc_Bg_Extras_Thugs_Specific_Convo_2man_Batman_01_C_03	dlc_bg_extras_thugs_specific_convo_2man_batman_01_c	小丑混混	Batman is… The Joker. Think about. You can’t tell me who’s crazier because they’re both the same person! They’re equal parts crazy !	蝙蝠侠就是……小丑。你想想看。你说不出他们俩谁更疯，因为他们就是同一个人！两边疯得一模一样！
+Dlc_Bg_Extras_Thugs_Specific_Convo_2man_Batman_01_C_02	dlc_bg_extras_thugs_specific_convo_2man_batman_01_c	小丑混混	The Joker. The Joker is Batman and Batman is the Joker. It just makes sense.	小丑。小丑就是蝙蝠侠，蝙蝠侠就是小丑。这样就全说得通了。
+Dlc_Bg_Extras_Thugs_Specific_Convo_2man_Batman_01_C_04	dlc_bg_extras_thugs_specific_convo_2man_batman_01_c	小丑混混	I think Joker is Batman.	我看小丑就是蝙蝠侠。
+Dlc_Bg_Extras_Thugs_Specific_Convo_2man_Batman_01_C_01	dlc_bg_extras_thugs_specific_convo_2man_batman_01_c	小丑混混	The Joker. I think the Joker’s just chasing himself.	小丑。我看小丑就是在自己追自己。
+Dlc_Bg_Extras_Thugs_Specific_Convo_2man_Batman_01_D_02	dlc_bg_extras_thugs_specific_convo_2man_batman_01_d	小丑混混	That’s crazy talk. Joker is many things but he ain’t a schitzophreno-whatever!	这是疯话。小丑什么都可能是，可他不是精神分裂那什么的！
+Dlc_Bg_Extras_Thugs_Specific_Convo_2man_Batman_01_D_03	dlc_bg_extras_thugs_specific_convo_2man_batman_01_d	小丑混混	I never thought of that. But if that’s true. This is all for nothing.	我还真没想过。可要真是这样，这一切不就都白搭了。
+Dlc_Bg_Extras_Thugs_Specific_Convo_2man_Batman_01_D_04	dlc_bg_extras_thugs_specific_convo_2man_batman_01_d	小丑混混	Of course not! Batman isn’t white like Joker. We’d see that through the mask, you meathead! Guess again, man. Oh wait… Maybe we get Batgirl and force her to tell us.	当然不是！蝙蝠侠又不像小丑那么白。隔着面具咱们也看得出来，你这蠢货！再猜，老兄。哦，等等……说不定咱们可以抓住蝙蝠女，逼她说出来。
+Dlc_Bg_Extras_Thugs_Specific_Convo_2man_Batman_01_D_01	dlc_bg_extras_thugs_specific_convo_2man_batman_01_d	小丑混混	The Joker. And Batgirl is Harley! Bullcrap! I’ve seen them both in the same room together.	小丑。那蝙蝠女就是哈莉喽！胡扯！我见过他们俩待在同一个房间里。
+Dlc_Bg_Extras_Thugs_Specific_Convo_2man_Batman_02_A_03	dlc_bg_extras_thugs_specific_convo_2man_batman_02_a	小丑混混	Breaking the law to serve the law.	为了维护法律而犯法。
+Dlc_Bg_Extras_Thugs_Specific_Convo_2man_Batman_02_A_01	dlc_bg_extras_thugs_specific_convo_2man_batman_02_a	小丑混混	I wonder if he’s starting his own gang of criminals to catch criminals?	不知道他是不是要自己拉一帮罪犯，去抓罪犯？
+Dlc_Bg_Extras_Thugs_Specific_Convo_2man_Batman_02_A_04	dlc_bg_extras_thugs_specific_convo_2man_batman_02_a	小丑混混	Becoming a criminal to bring down criminals. He’s kinda two-faced if you ask me.	为了打倒罪犯，自己变成罪犯。要我说，他有点两面派。
+Dlc_Bg_Extras_Thugs_Specific_Convo_2man_Batman_02_A_02	dlc_bg_extras_thugs_specific_convo_2man_batman_02_a	小丑混混	All he’s doing is starting another gang of criminals to catch criminals.	他不过就是又拉了一帮罪犯来抓罪犯。
+Dlc_Bg_Extras_Thugs_Specific_Convo_2man_Batman_02_B_02	dlc_bg_extras_thugs_specific_convo_2man_batman_02_b	小丑混混	What are you talking about?	你在说什么？
+Dlc_Bg_Extras_Thugs_Specific_Convo_2man_Batman_02_B_01	dlc_bg_extras_thugs_specific_convo_2man_batman_02_b	小丑混混	Who?	谁？
+Dlc_Bg_Extras_Thugs_Specific_Convo_2man_Batman_02_B_04	dlc_bg_extras_thugs_specific_convo_2man_batman_02_b	小丑混混	Who you talking about.	你说的是谁？
+Dlc_Bg_Extras_Thugs_Specific_Convo_2man_Batman_02_B_03	dlc_bg_extras_thugs_specific_convo_2man_batman_02_b	小丑混混	What are you talking about?	你在说什么？
+Dlc_Bg_Extras_Thugs_Specific_Convo_2man_Batman_02_C_02	dlc_bg_extras_thugs_specific_convo_2man_batman_02_c	小丑混混	Who do you think? Batman. Robin. Batgirl.	还能有谁？蝙蝠侠。罗宾。蝙蝠女。
+Dlc_Bg_Extras_Thugs_Specific_Convo_2man_Batman_02_C_03	dlc_bg_extras_thugs_specific_convo_2man_batman_02_c	小丑混混	The vigilantes. Batman. Robin. Batgirl. Criminals catching criminals.	那帮义警。蝙蝠侠。罗宾。蝙蝠女。罪犯抓罪犯。
+Dlc_Bg_Extras_Thugs_Specific_Convo_2man_Batman_02_C_04	dlc_bg_extras_thugs_specific_convo_2man_batman_02_c	小丑混混	Isn’t it obvious. The criminals who watch over criminals. Batman. Robin. Nightwing. Batgirl.	这不是明摆着吗？盯着罪犯的罪犯。蝙蝠侠。罗宾。夜翼。蝙蝠女。
+Dlc_Bg_Extras_Thugs_Specific_Convo_2man_Batman_02_C_01	dlc_bg_extras_thugs_specific_convo_2man_batman_02_c	小丑混混	Batman. Robin. Nightwing. Batgirl.	蝙蝠侠。罗宾。夜翼。蝙蝠女。
+Dlc_Bg_Extras_Thugs_Specific_Convo_2man_Batman_02_D_03	dlc_bg_extras_thugs_specific_convo_2man_batman_02_d	小丑混混	My guess is something happened to them as kids and now they’re crazy.	我猜他们小时候出过什么事，所以现在都疯了。
+Dlc_Bg_Extras_Thugs_Specific_Convo_2man_Batman_02_D_02	dlc_bg_extras_thugs_specific_convo_2man_batman_02_d	小丑混混	Why does he get to break the law and we can’t. I can see why Batman gets under Joker’s skin.	凭什么他能犯法，咱们就不能？难怪蝙蝠侠让小丑那么恼火。
+Dlc_Bg_Extras_Thugs_Specific_Convo_2man_Batman_02_D_04	dlc_bg_extras_thugs_specific_convo_2man_batman_02_d	小丑混混	Yeah. I guess my question is, if they’re watching us, who’s watching them?	是啊。我想问的是，他们盯着咱们，那谁盯着他们？
+Dlc_Bg_Extras_Thugs_Specific_Convo_2man_Batman_02_D_01	dlc_bg_extras_thugs_specific_convo_2man_batman_02_d	小丑混混	So who’s gonna catch the gang of criminals who catch the criminals?	那么，谁来抓这帮抓罪犯的罪犯呢？
+Dlc_Bg_Extras_Thugs_Specific_Convo_2man_Poem_A_02	dlc_bg_extras_thugs_specific_convo_2man_poem_a	小丑混混	Wanna help me with a poem for my lady? I’m kinda stuck.	想不想帮我给我女朋友写首诗？我有点卡住了。
+Dlc_Bg_Extras_Thugs_Specific_Convo_2man_Poem_A_01	dlc_bg_extras_thugs_specific_convo_2man_poem_a	小丑混混	You know anything about poetry. I’m kinda blocked.	你懂诗吗？我有点写不下去了。
+Dlc_Bg_Extras_Thugs_Specific_Convo_2man_Poem_A_04	dlc_bg_extras_thugs_specific_convo_2man_poem_a	小丑混混	Help me out a sec. I’m working on a poem for my girl.	帮我个忙，就一会儿。我在给我女朋友写诗。
+Dlc_Bg_Extras_Thugs_Specific_Convo_2man_Poem_A_03	dlc_bg_extras_thugs_specific_convo_2man_poem_a	小丑混混	Got a sec. I need help with this poem I’m writing for my girl for Valentine’s day.	有空吗？我在给我女朋友写情人节的诗，需要帮忙。
+Dlc_Bg_Extras_Thugs_Specific_Convo_2man_Poem_B_03	dlc_bg_extras_thugs_specific_convo_2man_poem_b	小丑混混	I’ll try but don’t tell no one.	我试试，但你别跟别人说。
+Dlc_Bg_Extras_Thugs_Specific_Convo_2man_Poem_B_01	dlc_bg_extras_thugs_specific_convo_2man_poem_b	小丑混混	What’cha got?	你写了什么？
+Dlc_Bg_Extras_Thugs_Specific_Convo_2man_Poem_B_04	dlc_bg_extras_thugs_specific_convo_2man_poem_b	小丑混混	Sure. But don’t tell nobody.	行啊。但你别跟别人说。
+Dlc_Bg_Extras_Thugs_Specific_Convo_2man_Poem_B_02	dlc_bg_extras_thugs_specific_convo_2man_poem_b	小丑混混	Go for it, Mozart.	念吧，莫扎特。
+Dlc_Bg_Extras_Thugs_Specific_Convo_2man_Poem_C_01	dlc_bg_extras_thugs_specific_convo_2man_poem_c	小丑混混	Snowflakes of rose petals drifting in airy soup. It’s a heykoo so it don’t need no rhyme.	玫瑰花瓣的雪花，在轻飘飘的汤里漂荡。这是“拍句”，所以不用押韵。
+Dlc_Bg_Extras_Thugs_Specific_Convo_2man_Poem_C_03	dlc_bg_extras_thugs_specific_convo_2man_poem_c	小丑混混	Valentine roses gushing through the sky. No one feels the stones in my shoes. It doesn’t have to rhyme. It’s a Hakai poem.	情人节的玫瑰喷涌过天空。没有人感觉得到我鞋里的石头。不用押韵的。这是“排句”。
+Dlc_Bg_Extras_Thugs_Specific_Convo_2man_Poem_C_02	dlc_bg_extras_thugs_specific_convo_2man_poem_c	小丑混混	Rose petals floating down and down and down.That’s the first image of my Habkoo. I need another.	玫瑰花瓣飘啊飘，往下，往下，再往下。这是我这首“牌句”的第一个意象。我还得再来一个。
+Dlc_Bg_Extras_Thugs_Specific_Convo_2man_Poem_C_04	dlc_bg_extras_thugs_specific_convo_2man_poem_c	小丑混混	Valentine hearts fill the sky like clouds. Red rizards scatter about. Doesn’t have to rhyme or make sense. It’s a Hamkoo poem. You just has to feel it.	情人节的红心像云一样填满天空。红色的蜥蜴四处乱窜。不用押韵，也不用说得通。这是“派句”。你只要去感受就行了。
+Dlc_Bg_Extras_Thugs_Specific_Convo_2man_Poem_D_01	dlc_bg_extras_thugs_specific_convo_2man_poem_d	小丑混混	I think it’s called a Haiku, and don’t waste your time. Just buy a card.	我看那叫俳句吧，别浪费时间了。买张贺卡就行。
+Dlc_Bg_Extras_Thugs_Specific_Convo_2man_Poem_D_02	dlc_bg_extras_thugs_specific_convo_2man_poem_d	小丑混混	Sorry, man. Can’t help you. I’ve never been good with words.	抱歉，老兄。帮不了你。我一向不会用词。
+Dlc_Bg_Extras_Thugs_Specific_Convo_2man_Poem_D_03	dlc_bg_extras_thugs_specific_convo_2man_poem_d	小丑混混	Can’t help, man. Just buy a frekin card.	帮不了，老兄。去买张见鬼的贺卡就行了。
+Dlc_Bg_Extras_Thugs_Specific_Convo_2man_Poem_D_04	dlc_bg_extras_thugs_specific_convo_2man_poem_d	小丑混混	Does nothing for me. Can’t help ya man. Wait. How about “Roses are red, violents are blue, when I shoot somebody I think of you’?	我没什么感觉。帮不了你，老兄。等等。“玫瑰是红的，紫罗兰是蓝的，朝人开枪的时候，我心里是想你的”，这个怎么样？
+Dlc_Bg_Extras_Thugs_Specific_Convo_2man_White_Roses_A_02	dlc_bg_extras_thugs_specific_convo_2man_white_roses_a	小丑混混	Bought a dozen white roses for valentines for the ol’shoe.	情人节给老相好买了一打白玫瑰。
+Dlc_Bg_Extras_Thugs_Specific_Convo_2man_White_Roses_A_03	dlc_bg_extras_thugs_specific_convo_2man_white_roses_a	小丑混混	Flower lady ran out of red roses so I bought her white ones instead.	卖花的红玫瑰卖完了，我就给她买了白的。
+Dlc_Bg_Extras_Thugs_Specific_Convo_2man_White_Roses_A_04	dlc_bg_extras_thugs_specific_convo_2man_white_roses_a	小丑混混	Got her white roses this year.	今年给她买了白玫瑰。
+Dlc_Bg_Extras_Thugs_Specific_Convo_2man_White_Roses_A_01	dlc_bg_extras_thugs_specific_convo_2man_white_roses_a	小丑混混	This year, it’s white roses for the lady.	今年给我女人送的是白玫瑰。
+Dlc_Bg_Extras_Thugs_Specific_Convo_2man_White_Roses_B_01	dlc_bg_extras_thugs_specific_convo_2man_white_roses_b	小丑混混	White roses? You just wanna be her friend? That’s what a white rose means.	白玫瑰？你只想跟她做朋友吗？白玫瑰就是这个意思。
+Dlc_Bg_Extras_Thugs_Specific_Convo_2man_White_Roses_B_03	dlc_bg_extras_thugs_specific_convo_2man_white_roses_b	小丑混混	Why would you buy white roses? White roses means you’re friends.	你干吗买白玫瑰？白玫瑰的意思是你们是朋友。
+Dlc_Bg_Extras_Thugs_Specific_Convo_2man_White_Roses_B_02	dlc_bg_extras_thugs_specific_convo_2man_white_roses_b	小丑混混	White? That means you’re just friends.	白的？那就是说你们只是朋友。
+Dlc_Bg_Extras_Thugs_Specific_Convo_2man_White_Roses_B_04	dlc_bg_extras_thugs_specific_convo_2man_white_roses_b	小丑混混	But you’re more than friends. White roses means you only see her as a friend.	可你们不只是朋友啊。白玫瑰的意思是你只把她当朋友。
+Dlc_Bg_Extras_Thugs_Specific_Convo_2man_White_Roses_C_03	dlc_bg_extras_thugs_specific_convo_2man_white_roses_c	小丑混混	That’s it. She’s gonna break up with me.	这下完了。她要跟我分手了。
+Dlc_Bg_Extras_Thugs_Specific_Convo_2man_White_Roses_C_01	dlc_bg_extras_thugs_specific_convo_2man_white_roses_c	小丑混混	Ah, crap. I’m in trouble.	啊，糟了。我有麻烦了。
+Dlc_Bg_Extras_Thugs_Specific_Convo_2man_White_Roses_C_04	dlc_bg_extras_thugs_specific_convo_2man_white_roses_c	小丑混混	Crap! She’s gonna leave me for sure! I screwed it up again!	糟了！她肯定要离开我了！我又搞砸了！
+Dlc_Bg_Extras_Thugs_Specific_Convo_2man_White_Roses_C_02	dlc_bg_extras_thugs_specific_convo_2man_white_roses_c	小丑混混	Ah man. She’s gonna kill me.	唉。她会杀了我的。
+Dlc_Bg_Extras_Thugs_Specific_Convo_2man_White_Roses_D_03	dlc_bg_extras_thugs_specific_convo_2man_white_roses_d	小丑混混	You need to get red roses. Red.	你得去弄红玫瑰。红的。
+Dlc_Bg_Extras_Thugs_Specific_Convo_2man_White_Roses_D_02	dlc_bg_extras_thugs_specific_convo_2man_white_roses_d	小丑混混	Maybe dip them in something red.	要不拿什么红的东西蘸一蘸。
+Dlc_Bg_Extras_Thugs_Specific_Convo_2man_White_Roses_D_01	dlc_bg_extras_thugs_specific_convo_2man_white_roses_d	小丑混混	Just get her a red rose. Steal one if you have to. It’s worth it.	给她弄枝红玫瑰就行了。实在不行就偷一枝。值得的。
+Dlc_Bg_Extras_Thugs_Specific_Convo_2man_White_Roses_D_04	dlc_bg_extras_thugs_specific_convo_2man_white_roses_d	小丑混混	I don’t know. I’d get a red rose if I were you.	我不知道。我要是你，就弄枝红玫瑰。
+Dlc_Bg_Extras_Thugs_Specific_Convo_4man_Batman_03_A_01	dlc_bg_extras_thugs_specific_convo_4man_batman_03_a	小丑混混	We better get her man.	咱们最好抓到她，老兄。
+Dlc_Bg_Extras_Thugs_Specific_Convo_4man_Batman_03_A_02	dlc_bg_extras_thugs_specific_convo_4man_batman_03_a	小丑混混	I’m gonna show that Batgirl!	我要给那个蝙蝠女点厉害瞧瞧！
+Dlc_Bg_Extras_Thugs_Specific_Convo_4man_Batman_03_A_03	dlc_bg_extras_thugs_specific_convo_4man_batman_03_a	小丑混混	Pisses me off! Another freckin vigilante! And a girl!	气死我了！又来一个见鬼的义警！还是个女孩！
+Dlc_Bg_Extras_Thugs_Specific_Convo_4man_Batman_03_A_04	dlc_bg_extras_thugs_specific_convo_4man_batman_03_a	小丑混混	Freckin Batgirl. Who does she think she is?	见鬼的蝙蝠女。她以为她是谁？
+Dlc_Bg_Extras_Thugs_Specific_Convo_4man_Batman_03_B_01	dlc_bg_extras_thugs_specific_convo_4man_batman_03_b	小丑混混	I despise vigilantes. Freckin Batman. Look what he started!	我最恨义警。见鬼的蝙蝠侠。看看他开的好头！
+Dlc_Bg_Extras_Thugs_Specific_Convo_4man_Batman_03_B_02	dlc_bg_extras_thugs_specific_convo_4man_batman_03_b	小丑混混	Vigilantes make me sick. Especially the one who started it all. Batman!	义警让我恶心。尤其是带头的那个。蝙蝠侠！
+Dlc_Bg_Extras_Thugs_Specific_Convo_4man_Batman_03_B_03	dlc_bg_extras_thugs_specific_convo_4man_batman_03_b	小丑混混	Vigilantes are going to be the curse of this city. You watch.	义警会成为这座城市的祸害。你等着瞧。
+Dlc_Bg_Extras_Thugs_Specific_Convo_4man_Batman_03_B_04	dlc_bg_extras_thugs_specific_convo_4man_batman_03_b	小丑混混	I hate vigilantes. They’re giving Gotham a bad name.	我讨厌义警。他们败坏哥谭的名声。
+Dlc_Bg_Extras_Thugs_Specific_Convo_4man_Batman_03_C_01	dlc_bg_extras_thugs_specific_convo_4man_batman_03_c	小丑混混	Man, if the GCPD won’t do anything, I’m glad the Joker’s taking matters into his own hands.	唉，既然GCPD什么都不管，幸好还有小丑亲自出手。
+Dlc_Bg_Extras_Thugs_Specific_Convo_4man_Batman_03_C_02	dlc_bg_extras_thugs_specific_convo_4man_batman_03_c	小丑混混	Well, GCPD won’t do anything so I for one am happy as hell The Joker is. He cares, man. He won’t let Gotham go to the vigilantes. This used to be a good wholesome place to do crime. Now look at it!	唉，GCPD什么都不管，所以小丑肯管，我可高兴坏了。他在乎，老兄。他不会让哥谭落到义警手里。这儿以前可是个犯罪的好地方，风气正得很。现在你再看看！
+Dlc_Bg_Extras_Thugs_Specific_Convo_4man_Batman_03_C_03	dlc_bg_extras_thugs_specific_convo_4man_batman_03_c	小丑混混	Cops won’t do anything. It’s disgusting how corrupt they are.	警察什么都不管。他们腐败得让人恶心。
+Dlc_Bg_Extras_Thugs_Specific_Convo_4man_Batman_03_C_04	dlc_bg_extras_thugs_specific_convo_4man_batman_03_c	小丑混混	Cops don’t even care. They’re working with’ em. That’s how bad it is.	警察根本不在乎。他们跟义警是一伙的。都糟到这个地步了。
+Dlc_Bg_Extras_Thugs_Specific_Convo_4man_Batman_03_D_01	dlc_bg_extras_thugs_specific_convo_4man_batman_03_d	小丑混混	Yeah, but The Joker can be a little extreme.	是啊，可小丑有时候有点极端。
+Dlc_Bg_Extras_Thugs_Specific_Convo_4man_Batman_03_D_02	dlc_bg_extras_thugs_specific_convo_4man_batman_03_d	小丑混混	I know, but sometimes he gets an idea in his head and he takes it to a whole other level. Still, better Joker than Batman.	我知道，可有时候他脑子里冒出个主意，就会做得太过火。不过小丑总比蝙蝠侠强。
+Dlc_Bg_Extras_Thugs_Specific_Convo_4man_Batman_03_D_03	dlc_bg_extras_thugs_specific_convo_4man_batman_03_d	小丑混混	At least there’s the Joker. He’ll protect Gotham from the vigilantes.	至少还有小丑。他会保护哥谭，不让义警祸害。
+Dlc_Bg_Extras_Thugs_Specific_Convo_4man_Batman_03_D_04	dlc_bg_extras_thugs_specific_convo_4man_batman_03_d	小丑混混	Say what you want about the Joker, but he’s doing the right thing. Can’t lose Gotham to the vigilantes.	小丑怎么样随你说，可他做的是对的。不能把哥谭输给义警。
+Dlc_Bg_Extras_Thugs_Specific_Convo_4man_Bonus_A_01	dlc_bg_extras_thugs_specific_convo_4man_bonus_a	小丑混混	Did you get your yearly bonus?	你拿到年终奖了吗？
+Dlc_Bg_Extras_Thugs_Specific_Convo_4man_Bonus_A_02	dlc_bg_extras_thugs_specific_convo_4man_bonus_a	小丑混混	I didn’t get a bonus this year.	我今年没拿到奖金。
+Dlc_Bg_Extras_Thugs_Specific_Convo_4man_Bonus_A_03	dlc_bg_extras_thugs_specific_convo_4man_bonus_a	小丑混混	Crap, man. I didn’t get a bonus this year. I was counting on it.	糟了，老兄。我今年没拿到奖金。我还指望着那笔钱呢。
+Dlc_Bg_Extras_Thugs_Specific_Convo_4man_Bonus_A_04	dlc_bg_extras_thugs_specific_convo_4man_bonus_a	小丑混混	Damn. I didn’t get a bonus this year.	该死。我今年没拿到奖金。
+Dlc_Bg_Extras_Thugs_Specific_Convo_4man_Bonus_B_01	dlc_bg_extras_thugs_specific_convo_4man_bonus_b	小丑混混	Yeah right. Joker doesn’t give a yearly bonus. What do you think this is?	得了吧。小丑不发年终奖。你以为这是什么地方？
+Dlc_Bg_Extras_Thugs_Specific_Convo_4man_Bonus_B_02	dlc_bg_extras_thugs_specific_convo_4man_bonus_b	小丑混混	No bonuses with the Joker.	跟着小丑可没有奖金。
+Dlc_Bg_Extras_Thugs_Specific_Convo_4man_Bonus_B_03	dlc_bg_extras_thugs_specific_convo_4man_bonus_b	小丑混混	You think the Joker’s gonna give you a bonus?	你以为小丑会给你发奖金？
+Dlc_Bg_Extras_Thugs_Specific_Convo_4man_Bonus_B_04	dlc_bg_extras_thugs_specific_convo_4man_bonus_b	小丑混混	Yeah, sure. Who did? No bonus with the Joker.	是啊，可不。谁拿到了？跟着小丑可没有奖金。
+Dlc_Bg_Extras_Thugs_Specific_Convo_4man_Bonus_C_01	dlc_bg_extras_thugs_specific_convo_4man_bonus_c	小丑混混	I heard he gives a gold watch if you last five years.	我听说你要是能撑五年，他会送一块金表。
+Dlc_Bg_Extras_Thugs_Specific_Convo_4man_Bonus_C_02	dlc_bg_extras_thugs_specific_convo_4man_bonus_c	小丑混混	He throws you a party if you last five years and gives you a gold watch.	你要是能撑五年，他会给你开个派对，再送你一块金表。
+Dlc_Bg_Extras_Thugs_Specific_Convo_4man_Bonus_C_03	dlc_bg_extras_thugs_specific_convo_4man_bonus_c	小丑混混	You get a gold watch with an alarm with his laugh. It’s a real collector’s piece.	会送你一块金表，闹铃是他的笑声。那可是真正的收藏品。
+Dlc_Bg_Extras_Thugs_Specific_Convo_4man_Bonus_C_04	dlc_bg_extras_thugs_specific_convo_4man_bonus_c	小丑混混	I hear you get a gold watch after five years with an alarm. It’s got his laugh.	我听说干满五年会送一块带闹铃的金表。铃声是他的笑声。
+Dlc_Bg_Extras_Thugs_Specific_Convo_4man_Bonus_D_01	dlc_bg_extras_thugs_specific_convo_4man_bonus_d	小丑混混	I’ll last.	我能撑到。
+Dlc_Bg_Extras_Thugs_Specific_Convo_4man_Bonus_D_02	dlc_bg_extras_thugs_specific_convo_4man_bonus_d	小丑混混	I’d prefer a bonus.	我宁可要奖金。
+Dlc_Bg_Extras_Thugs_Specific_Convo_4man_Bonus_D_03	dlc_bg_extras_thugs_specific_convo_4man_bonus_d	小丑混混	Who cares about a gold watch? It’s probably fake anyways.	谁稀罕金表？说不定还是假的。
+Dlc_Bg_Extras_Thugs_Specific_Convo_4man_Bonus_D_04	dlc_bg_extras_thugs_specific_convo_4man_bonus_d	小丑混混	I doubt that. That’s kinda creepy. Probably kills you after he gives it to you and recycles the watch.	我才不信。怪瘆人的。说不定他把表给你以后就杀了你，再把表收回去给下一个人。
+Dlc_Bg_Extras_Thugs_Specific_Convo_4man_Butterfly_A_01	dlc_bg_extras_thugs_specific_convo_4man_butterfly_a	小丑混混	I can’t take this job anymore. Just not me.	这活我干不下去了。真不适合我。
+Dlc_Bg_Extras_Thugs_Specific_Convo_4man_Butterfly_A_02	dlc_bg_extras_thugs_specific_convo_4man_butterfly_a	小丑混混	Having a hard time coming to work. It’s like I don’t even want to be here anymore.	来上工越来越难熬了。我好像都不想待在这儿了。
+Dlc_Bg_Extras_Thugs_Specific_Convo_4man_Butterfly_A_03	dlc_bg_extras_thugs_specific_convo_4man_butterfly_a	小丑混混	I’m hating work more and more every day.	我一天比一天讨厌上工。
+Dlc_Bg_Extras_Thugs_Specific_Convo_4man_Butterfly_A_04	dlc_bg_extras_thugs_specific_convo_4man_butterfly_a	小丑混混	Feeling weird about all this. It ain’t what it used to be.	这一切都让我觉得怪怪的。跟以前不一样了。
+Dlc_Bg_Extras_Thugs_Specific_Convo_4man_Butterfly_B_01	dlc_bg_extras_thugs_specific_convo_4man_butterfly_b	小丑混混	It’s cause you need to find your ’food plant’. This hunting Batgirl isn’t doing it for you.	那是因为你得找到自己的“寄主植物”。抓蝙蝠女这活不适合你。
+Dlc_Bg_Extras_Thugs_Specific_Convo_4man_Butterfly_B_02	dlc_bg_extras_thugs_specific_convo_4man_butterfly_b	小丑混混	You just need to find your ’food plant’, man.	你只是得找到自己的“寄主植物”，老兄。
+Dlc_Bg_Extras_Thugs_Specific_Convo_4man_Butterfly_B_03	dlc_bg_extras_thugs_specific_convo_4man_butterfly_b	小丑混混	Let’s face it. This just ain’t your ’food plant’.	面对现实吧。这儿不是你的“寄主植物”。
+Dlc_Bg_Extras_Thugs_Specific_Convo_4man_Butterfly_B_04	dlc_bg_extras_thugs_specific_convo_4man_butterfly_b	小丑混混	Just ain’t your ’food plant’.	就是说，这儿不是你的“寄主植物”。
+Dlc_Bg_Extras_Thugs_Specific_Convo_4man_Butterfly_C_01	dlc_bg_extras_thugs_specific_convo_4man_butterfly_c	小丑混混	What the hell is that? A food plant?	那到底是什么？寄主植物？
+Dlc_Bg_Extras_Thugs_Specific_Convo_4man_Butterfly_C_02	dlc_bg_extras_thugs_specific_convo_4man_butterfly_c	小丑混混	I don’t even know what that is. A food plant?	我都不知道那是什么。寄主植物？
+Dlc_Bg_Extras_Thugs_Specific_Convo_4man_Butterfly_C_03	dlc_bg_extras_thugs_specific_convo_4man_butterfly_c	小丑混混	What? What are you talking about? Food plant?	什么？你在说什么？寄主植物？
+Dlc_Bg_Extras_Thugs_Specific_Convo_4man_Butterfly_C_04	dlc_bg_extras_thugs_specific_convo_4man_butterfly_c	小丑混混	Food plant? What’cha talking about?	寄主植物？你在说什么？
+Dlc_Bg_Extras_Thugs_Specific_Convo_4man_Butterfly_D_01	dlc_bg_extras_thugs_specific_convo_4man_butterfly_d	小丑混混	That special thing that will fulfill you and help you turn into a butterfly. Be a butterfly, man. Do what ya gotta do.	就是那样特别的东西，能让你满足，帮你变成蝴蝶。当一只蝴蝶吧，老兄。你该做什么就去做。
+Dlc_Bg_Extras_Thugs_Specific_Convo_4man_Butterfly_D_02	dlc_bg_extras_thugs_specific_convo_4man_butterfly_d	小丑混混	It’s the one food caterpillars need to eat to become butterflies. Maybe that’s like our jobs. That one job that was meant for you. Maybe you’re not being you.	毛毛虫得吃那一种东西，才能变成蝴蝶。说不定咱们的工作也一样。总有一份工作是为你准备的。说不定你现在没在做自己。
+Dlc_Bg_Extras_Thugs_Specific_Convo_4man_Butterfly_D_03	dlc_bg_extras_thugs_specific_convo_4man_butterfly_d	小丑混混	I don’t care how you feel about work. Focus on Batgirl or else Joker will kill us all.	我不管你对这活有什么感受。集中精神对付蝙蝠女，不然小丑会把咱们全杀了。
+Dlc_Bg_Extras_Thugs_Specific_Convo_4man_Butterfly_D_04	dlc_bg_extras_thugs_specific_convo_4man_butterfly_d	小丑混混	Doesn’t matter. Focus on Batgirl or it’s over for all of us.	无所谓。集中精神对付蝙蝠女，不然咱们全都完蛋。
+Dlc_Bg_Extras_Thugs_Specific_Convo_4man_Flowers_A_01	dlc_bg_extras_thugs_specific_convo_4man_flowers_a	小丑混混	I don’t even know what kind of flowers to get?	我都不知道该买什么花。
+Dlc_Bg_Extras_Thugs_Specific_Convo_4man_Flowers_A_02	dlc_bg_extras_thugs_specific_convo_4man_flowers_a	小丑混混	What flowers do I get, man? I don’t know flowers.	我该买什么花，老兄？我不懂花。
+Dlc_Bg_Extras_Thugs_Specific_Convo_4man_Flowers_A_03	dlc_bg_extras_thugs_specific_convo_4man_flowers_a	小丑混混	I have to get flowers and I don’t know what she wants.	我得去买花，可我不知道她想要什么。
+Dlc_Bg_Extras_Thugs_Specific_Convo_4man_Flowers_A_04	dlc_bg_extras_thugs_specific_convo_4man_flowers_a	小丑混混	I still have to get flowers.	我还得去买花。
+Dlc_Bg_Extras_Thugs_Specific_Convo_4man_Flowers_B_01	dlc_bg_extras_thugs_specific_convo_4man_flowers_b	小丑混混	Roses. It’s not hard.	玫瑰。这有什么难的。
+Dlc_Bg_Extras_Thugs_Specific_Convo_4man_Flowers_B_02	dlc_bg_extras_thugs_specific_convo_4man_flowers_b	小丑混混	Just get roses.	买玫瑰就行了。
+Dlc_Bg_Extras_Thugs_Specific_Convo_4man_Flowers_B_03	dlc_bg_extras_thugs_specific_convo_4man_flowers_b	小丑混混	Get a red rose.	买枝红玫瑰。
+Dlc_Bg_Extras_Thugs_Specific_Convo_4man_Flowers_B_04	dlc_bg_extras_thugs_specific_convo_4man_flowers_b	小丑混混	Get a rose. Red one.	买枝玫瑰。红的。
+Dlc_Bg_Extras_Thugs_Specific_Convo_4man_Flowers_C_01	dlc_bg_extras_thugs_specific_convo_4man_flowers_c	小丑混混	Red not white.	红的，别买白的。
+Dlc_Bg_Extras_Thugs_Specific_Convo_4man_Flowers_C_02	dlc_bg_extras_thugs_specific_convo_4man_flowers_c	小丑混混	Make sure they’re red.	一定要红的。
+Dlc_Bg_Extras_Thugs_Specific_Convo_4man_Flowers_C_03	dlc_bg_extras_thugs_specific_convo_4man_flowers_c	小丑混混	No other color but red.	除了红的，别的颜色都不行。
+Dlc_Bg_Extras_Thugs_Specific_Convo_4man_Flowers_C_04	dlc_bg_extras_thugs_specific_convo_4man_flowers_c	小丑混混	Needs to be red. Each color means something different. Kinda like a girly code.	得是红的。每种颜色的意思都不一样。有点像女孩子的暗号。
+Dlc_Bg_Extras_Thugs_Specific_Convo_4man_Flowers_D_01	dlc_bg_extras_thugs_specific_convo_4man_flowers_d	小丑混混	Red roses. Classic. Anything else is lame.	红玫瑰。经典。别的都逊。
+Dlc_Bg_Extras_Thugs_Specific_Convo_4man_Flowers_D_02	dlc_bg_extras_thugs_specific_convo_4man_flowers_d	小丑混混	Don’t overthink it, man. One red rose. It’s all you need.	别想太多，老兄。一枝红玫瑰。这就够了。
+Dlc_Bg_Extras_Thugs_Specific_Convo_4man_Flowers_D_03	dlc_bg_extras_thugs_specific_convo_4man_flowers_d	小丑混混	You should be fine with a red rose.	红玫瑰应该就行了。
+Dlc_Bg_Extras_Thugs_Specific_Convo_4man_Flowers_D_04	dlc_bg_extras_thugs_specific_convo_4man_flowers_d	小丑混混	You’ll be good with a red rose.	红玫瑰就没问题。
+Dlc_Bg_Extras_Thugs_Specific_Convo_4man_Gcpd_A_01	dlc_bg_extras_thugs_specific_convo_4man_gcpd_a	小丑混混	You pass the test.	你考试过了没有？
+Dlc_Bg_Extras_Thugs_Specific_Convo_4man_Gcpd_A_02	dlc_bg_extras_thugs_specific_convo_4man_gcpd_a	小丑混混	How’d the test go?	考试考得怎么样？
+Dlc_Bg_Extras_Thugs_Specific_Convo_4man_Gcpd_A_03	dlc_bg_extras_thugs_specific_convo_4man_gcpd_a	小丑混混	You still trying to join the GCPD? How’d you do on that test?	你还想进GCPD吗？那个考试你考得怎么样？
+Dlc_Bg_Extras_Thugs_Specific_Convo_4man_Gcpd_A_04	dlc_bg_extras_thugs_specific_convo_4man_gcpd_a	小丑混混	You pass that test or what?	那个考试你到底过了没有？
+Dlc_Bg_Extras_Thugs_Specific_Convo_4man_Gcpd_B_01	dlc_bg_extras_thugs_specific_convo_4man_gcpd_b	小丑混混	Marks were too high for GCPD.	分数太高，GCPD不要。
+Dlc_Bg_Extras_Thugs_Specific_Convo_4man_Gcpd_B_02	dlc_bg_extras_thugs_specific_convo_4man_gcpd_b	小丑混混	Aced it. But they said my IQ was too high to be a cop.	考得棒极了。可他们说我智商太高，当不了警察。
+Dlc_Bg_Extras_Thugs_Specific_Convo_4man_Gcpd_B_03	dlc_bg_extras_thugs_specific_convo_4man_gcpd_b	小丑混混	Unfortunately, I aced it. GCPD said I was too smart to be a beat cop.	很不幸，我考得棒极了。GCPD说我太聪明，当不了巡警。
+Dlc_Bg_Extras_Thugs_Specific_Convo_4man_Gcpd_B_04	dlc_bg_extras_thugs_specific_convo_4man_gcpd_b	小丑混混	I freckin aced it. But that screwed me cause they don’t want smart cops.	真见鬼，我考得好极了。可就是这个害了我，因为他们不要聪明的警察。
+Dlc_Bg_Extras_Thugs_Specific_Convo_4man_Gcpd_C_01	dlc_bg_extras_thugs_specific_convo_4man_gcpd_c	小丑混混	Too high?	太高？
+Dlc_Bg_Extras_Thugs_Specific_Convo_4man_Gcpd_C_02	dlc_bg_extras_thugs_specific_convo_4man_gcpd_c	小丑混混	Really? Your IQ can’t be too high to be a cop?	真的？智商太高还能当不了警察？
+Dlc_Bg_Extras_Thugs_Specific_Convo_4man_Gcpd_C_03	dlc_bg_extras_thugs_specific_convo_4man_gcpd_c	小丑混混	That’s strange.	真奇怪。
+Dlc_Bg_Extras_Thugs_Specific_Convo_4man_Gcpd_C_04	dlc_bg_extras_thugs_specific_convo_4man_gcpd_c	小丑混混	That doesn’t make any sense.	这根本说不通啊。
+Dlc_Bg_Extras_Thugs_Specific_Convo_4man_Gcpd_D_01	dlc_bg_extras_thugs_specific_convo_4man_gcpd_d	小丑混混	Apparently you can be too smart to be a cop. Something about getting bored fast and quitting.	看来人还真能聪明到当不了警察。好像是说很快就会觉得无聊，然后辞职。
+Dlc_Bg_Extras_Thugs_Specific_Convo_4man_Gcpd_D_02	dlc_bg_extras_thugs_specific_convo_4man_gcpd_d	小丑混混	Yeah. Your IQ can’t be too low, cause you’re not smart enough, or too high cause you’ll get bored too fast. You gotta be just right like Goldilocks’s porridge.	是啊。智商太低不行，因为你不够聪明；太高也不行，因为你很快就会觉得无聊。得刚刚好，就像《金发姑娘和三只熊》里的那碗粥。
+Dlc_Bg_Extras_Thugs_Specific_Convo_4man_Gcpd_D_03	dlc_bg_extras_thugs_specific_convo_4man_gcpd_d	小丑混混	It is what it is. They won’t invest all that trainning on a smart guy who’ll just end up quitting out of boredom. Next time just need to make more mistakes.	就是这么回事。他们不会花那么多训练在一个聪明人身上，反正他最后会因为无聊辞职。下次多答错几题就行了。
+Dlc_Bg_Extras_Thugs_Specific_Convo_4man_Gcpd_D_04	dlc_bg_extras_thugs_specific_convo_4man_gcpd_d	小丑混混	Yeah man. GCPD won’t invest all that money on an intellectual who’ll just end up quitting out of boredom.	是啊，老兄。GCPD不会把那么多钱花在一个高智商的人身上，反正他最后会因为无聊辞职。
+Dlc_Bg_Extras_Thugs_Specific_Convo_4man_Tried_On_Harley_A_01	dlc_bg_extras_thugs_specific_convo_4man_tried_on_harley_a	小丑混混	You know what we gotta do to quit?	你知道咱们要退出得怎么做吗？
+Dlc_Bg_Extras_Thugs_Specific_Convo_4man_Tried_On_Harley_A_02	dlc_bg_extras_thugs_specific_convo_4man_tried_on_harley_a	小丑混混	Anybody ever just quit Joker’s gang?	有人退出过小丑帮吗？
+Dlc_Bg_Extras_Thugs_Specific_Convo_4man_Tried_On_Harley_A_03	dlc_bg_extras_thugs_specific_convo_4man_tried_on_harley_a	小丑混混	I’ve been thinking of quitting. Try something else.	我一直在想要不要退出。试试别的。
+Dlc_Bg_Extras_Thugs_Specific_Convo_4man_Tried_On_Harley_A_04	dlc_bg_extras_thugs_specific_convo_4man_tried_on_harley_a	小丑混混	Don’t know if I’m cut for this anymore. Thinking of quitting.	不知道我还适不适合干这个。我在想要不要退出。
+Dlc_Bg_Extras_Thugs_Specific_Convo_4man_Tried_On_Harley_B_01	dlc_bg_extras_thugs_specific_convo_4man_tried_on_harley_b	小丑混混	Can’t quit. What are you kidding?	不能退出。你开什么玩笑？
+Dlc_Bg_Extras_Thugs_Specific_Convo_4man_Tried_On_Harley_B_02	dlc_bg_extras_thugs_specific_convo_4man_tried_on_harley_b	小丑混混	There’s no out. You just gotta be happy.	没有退路。你只能高高兴兴地干。
+Dlc_Bg_Extras_Thugs_Specific_Convo_4man_Tried_On_Harley_B_03	dlc_bg_extras_thugs_specific_convo_4man_tried_on_harley_b	小丑混混	Only one way out of Joker’s gang.	要离开小丑帮，只有一条路。
+Dlc_Bg_Extras_Thugs_Specific_Convo_4man_Tried_On_Harley_B_04	dlc_bg_extras_thugs_specific_convo_4man_tried_on_harley_b	小丑混混	Stop talking like a moron. You can’t quit.	别像白痴一样说话。你退不了的。
+Dlc_Bg_Extras_Thugs_Specific_Convo_4man_Tried_On_Harley_C_01	dlc_bg_extras_thugs_specific_convo_4man_tried_on_harley_c	小丑混混	Last guy who tried was beaten and diced!	上一个想退出的，被毒打一顿，剁成了肉丁！
+Dlc_Bg_Extras_Thugs_Specific_Convo_4man_Tried_On_Harley_C_02	dlc_bg_extras_thugs_specific_convo_4man_tried_on_harley_c	小丑混混	Didn’t what’s his name try. Joker tortured him for days before he finally ended him.	那个叫什么来着的，不是试过吗？小丑折磨了他好几天，才了结他。
+Dlc_Bg_Extras_Thugs_Specific_Convo_4man_Tried_On_Harley_C_03	dlc_bg_extras_thugs_specific_convo_4man_tried_on_harley_c	小丑混混	Look at what happened to Jimbo when he tried. And Joker liked Jimbo.	看看金博想退出的时候是什么下场。小丑还挺喜欢金博呢。
+Dlc_Bg_Extras_Thugs_Specific_Convo_4man_Tried_On_Harley_C_04	dlc_bg_extras_thugs_specific_convo_4man_tried_on_harley_c	小丑混混	One guy tried. Joker made him suffer for days then threw what was left of him in the river.	有个家伙试过。小丑让他受了好几天罪，再把他剩下的部分扔进了河里。
+Dlc_Bg_Extras_Thugs_Specific_Convo_4man_Tried_On_Harley_D_01	dlc_bg_extras_thugs_specific_convo_4man_tried_on_harley_d	小丑混混	I thought that’s because he tried to hit on Harley.	我还以为那是因为他想泡哈莉。
+Dlc_Bg_Extras_Thugs_Specific_Convo_4man_Tried_On_Harley_D_02	dlc_bg_extras_thugs_specific_convo_4man_tried_on_harley_d	小丑混混	I thought that was because of something he said to Harley.	我还以为那是因为他对哈莉说了什么。
+Dlc_Bg_Extras_Thugs_Specific_Convo_4man_Tried_On_Harley_D_03	dlc_bg_extras_thugs_specific_convo_4man_tried_on_harley_d	小丑混混	That’s cause he tried to kiss Harley. He wanted to take her away. Marry her. And all this time I thought Joker didn’t care about that chick.	那是因为他想亲哈莉。他想带她走。娶她。我还一直以为小丑不在乎那个妞呢。
+Dlc_Bg_Extras_Thugs_Specific_Convo_4man_Tried_On_Harley_D_04	dlc_bg_extras_thugs_specific_convo_4man_tried_on_harley_d	小丑混混	He made a move on Joker’s girl. What do you expect?	他对小丑的女人下手。你以为会怎么样？
+Dlc_Bg_Extras_Thugs_Specific_Convo_4man_Valentines_A_01	dlc_bg_extras_thugs_specific_convo_4man_valentines_a	小丑混混	You doing something after?	完事以后你有事吗？
+Dlc_Bg_Extras_Thugs_Specific_Convo_4man_Valentines_A_02	dlc_bg_extras_thugs_specific_convo_4man_valentines_a	小丑混混	You doing anything for Valentine’s?	情人节你有什么安排吗？
+Dlc_Bg_Extras_Thugs_Specific_Convo_4man_Valentines_A_03	dlc_bg_extras_thugs_specific_convo_4man_valentines_a	小丑混混	You got something planned?	你有什么打算吗？
+Dlc_Bg_Extras_Thugs_Specific_Convo_4man_Valentines_A_04	dlc_bg_extras_thugs_specific_convo_4man_valentines_a	小丑混混	You got something planned out after we kill Batgirl?	等咱们杀了蝙蝠女，你有什么安排吗？
+Dlc_Bg_Extras_Thugs_Specific_Convo_4man_Valentines_B_01	dlc_bg_extras_thugs_specific_convo_4man_valentines_b	小丑混混	Hell ya. You can’t miss valentine’s even if she pretends like it doesn’t matter. It matters.	当然有。就算她假装无所谓，情人节也不能错过。其实很要紧。
+Dlc_Bg_Extras_Thugs_Specific_Convo_4man_Valentines_B_02	dlc_bg_extras_thugs_specific_convo_4man_valentines_b	小丑混混	Damn right.	那还用说。
+Dlc_Bg_Extras_Thugs_Specific_Convo_4man_Valentines_B_03	dlc_bg_extras_thugs_specific_convo_4man_valentines_b	小丑混混	Hell ya.	当然有。
+Dlc_Bg_Extras_Thugs_Specific_Convo_4man_Valentines_B_04	dlc_bg_extras_thugs_specific_convo_4man_valentines_b	小丑混混	You kidding me? Of course.	你开什么玩笑？当然有。
+Dlc_Bg_Extras_Thugs_Specific_Convo_4man_Valentines_C_01	dlc_bg_extras_thugs_specific_convo_4man_valentines_c	小丑混混	Painted something for her.	我给她画了幅画。
+Dlc_Bg_Extras_Thugs_Specific_Convo_4man_Valentines_C_02	dlc_bg_extras_thugs_specific_convo_4man_valentines_c	小丑混混	Made her a card with the kids.	我跟孩子们一起给她做了张贺卡。
+Dlc_Bg_Extras_Thugs_Specific_Convo_4man_Valentines_C_03	dlc_bg_extras_thugs_specific_convo_4man_valentines_c	小丑混混	Bought her flowers and chocolate. I guess I’m old fashioned like that.	我给她买了花和巧克力。看来我就是这么老派。
+Dlc_Bg_Extras_Thugs_Specific_Convo_4man_Valentines_C_04	dlc_bg_extras_thugs_specific_convo_4man_valentines_c	小丑混混	I thought I’d bring my girl Batgirl’s mask, if the Joker lets me take it.	我想把蝙蝠女的面具带给我女朋友，要是小丑肯让我拿走的话。
+Dlc_Bg_Extras_Thugs_Specific_Convo_4man_Valentines_D_01	dlc_bg_extras_thugs_specific_convo_4man_valentines_d	小丑混混	She should like that.	她应该会喜欢的。
+Dlc_Bg_Extras_Thugs_Specific_Convo_4man_Valentines_D_02	dlc_bg_extras_thugs_specific_convo_4man_valentines_d	小丑混混	I’m sure she’ll love that.	她肯定会喜欢的。
+Dlc_Bg_Extras_Thugs_Specific_Convo_4man_Valentines_D_03	dlc_bg_extras_thugs_specific_convo_4man_valentines_d	小丑混混	What does it matter anyway. It’s the thought that counts.	其实有什么要紧呢？心意最重要。
+Dlc_Bg_Extras_Thugs_Specific_Convo_4man_Valentines_D_04	dlc_bg_extras_thugs_specific_convo_4man_valentines_d	小丑混混	Ooo, she’ll like that.	哦，她会喜欢的。
+Dlc_Bg_Extras_Thugs_Strongman_01	dlc_bg_extras_thugs_strongman	小丑混混	So how does this thing work?	那么，这玩意儿怎么玩？
+Dlc_Bg_Extras_Thugs_Strongman_02	dlc_bg_extras_thugs_strongman	小丑混混	I have no idea. All I know is this park was designed by a kid.	我不知道。我只知道这座游乐园是一个小孩设计的。
+Dlc_Bg_Extras_Thugs_Strongman_03	dlc_bg_extras_thugs_strongman	小丑混混	I think I read about that. The girl’s dad was like a billionaire.	我好像在哪儿看到过。那女孩的爸爸好像是个亿万富翁。
+Dlc_Bg_Extras_Thugs_Strongman_04	dlc_bg_extras_thugs_strongman	小丑混混	Guilty dad with lots of money builds a park for his dying kid.	有钱的老爸心里有愧，给快要死的孩子建了座游乐园。
+Dlc_Bg_Extras_Thugs_Strongman_05	dlc_bg_extras_thugs_strongman	小丑混混	I guess that explains this.	看来这就说得通了。
+Dlc_Bg_Extras_Thugs_Strongman_06	dlc_bg_extras_thugs_strongman	小丑混混	Well… no lack of imagination that’s for sure.	嗯……想象力倒是不缺，这点没得说。
+Dlc_Bg_Extras_Thugs_Strongman_07	dlc_bg_extras_thugs_strongman	小丑混混	Maybe you have to hit the bullseye with a smaller hammer to get the bigger one to work.	说不定得先用小锤子砸中靶心，大锤子才会动。
+Dlc_Bg_Extras_Thugs_Strongman_08	dlc_bg_extras_thugs_strongman	小丑混混	Could be. Or maybe you have to throw a boulder on it?	有可能。要不就是得往上面扔块大石头？
+Dlc_Bg_Extras_Thugs_Strongman_09	dlc_bg_extras_thugs_strongman	小丑混混	What if you have to jump on it? Don’t kids like to jump off things?	会不会是得跳到上面去？小孩不是都喜欢从高处往下跳吗？
+Dlc_Bg_Extras_Thugs_Strongman_10	dlc_bg_extras_thugs_strongman	小丑混混	Yeah, but jump off what?	是啊，可从哪儿跳呢？
+Dlc_Bg_Extras_Thugs_Strongman2_11	dlc_bg_extras_thugs_strongman2	小丑混混	You hear Paulie was secretly working for Black Mask? I didn’t see that one coming.	你听说保利偷偷给黑面具干活了吗？我真没想到。
+Dlc_Bg_Extras_Thugs_Strongman2_12	dlc_bg_extras_thugs_strongman2	小丑混混	So that’s why The Joker did what he did.	难怪小丑会那么做。
+Dlc_Bg_Extras_Thugs_Strongman2_13	dlc_bg_extras_thugs_strongman2	小丑混混	What did he do?	他做了什么？
+Dlc_Bg_Extras_Thugs_Strongman2_14	dlc_bg_extras_thugs_strongman2	小丑混混	I heard he flayed him, rolled him in honey, and tossed him in a pig pen.	我听说他剥了他的皮，把他在蜂蜜里滚了一圈，再扔进猪圈。
+Dlc_Bg_Extras_Thugs_Strongman2_15	dlc_bg_extras_thugs_strongman2	小丑混混	Wo. That’s extreme.	哇。这也太极端了。
+Dlc_Bg_Extras_Thugs_Strongman2_16	dlc_bg_extras_thugs_strongman2	小丑混混	Not for The Joker.	对小丑来说不算。

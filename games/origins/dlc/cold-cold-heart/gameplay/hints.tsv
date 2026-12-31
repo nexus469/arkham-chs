@@ -1,0 +1,68 @@
+id	scene	speaker	en	zh
+DLCFreeze/HelpText/MHeatGloveCivilianRescue	DLCFreeze/HelpText		Break ice	破冰
+DLCFreeze/HelpText/MHeatGloveSmashVent	DLCFreeze/HelpText		Break ice	破冰
+DLCFreeze/HelpText/MHeatGloveHeatUp	DLCFreeze/HelpText		Break ice	破冰
+DLCFreeze/HelpText/TakeCryoCoolant	DLCFreeze/HelpText		Take Cryocoolant	拿取低温冷却剂
+DLCFreeze/HelpText/PickUpTDC	DLCFreeze/HelpText		Retrieve cryodrill component	取回低温钻机零件
+DLCFreeze/HelpText/Analyze	DLCFreeze/HelpText		Analyze	分析
+DLCFreeze/HelpText/Shove	DLCFreeze/HelpText		Shove	推开
+DLCFreeze/HelpText/IceSmashTakedown	DLCFreeze/HelpText		Ice Smash Takedown	碎冰击倒
+DLCFreeze/HelpText/EvadeIce	DLCFreeze/HelpText		Evade Ice Beam	闪避冰冻光束
+DLCFreeze/HelpText/HeatGenerator	DLCFreeze/HelpText		Heat	加热
+FRONTEND/HelpText/MHeatGloveCivilianRescue	FRONTEND/HelpText		Break ice	破冰
+FRONTEND/HelpText/MHeatGloveSmashVent	FRONTEND/HelpText		Break ice	破冰
+FRONTEND/HelpText/MHeatGloveHeatUp	FRONTEND/HelpText		Break ice	破冰
+FRONTEND/HelpText/TakeCryoCoolant	FRONTEND/HelpText		Take Cryocoolant	拿取低温冷却剂
+FRONTEND/HelpText/IceSmashTakedown	FRONTEND/HelpText		Ice Smash Takedown	碎冰击倒
+FRONTEND/HelpText/EvadeIce	FRONTEND/HelpText		Evade Ice Beam	闪避冰冻光束
+FRONTEND/HelpText/Analyze	FRONTEND/HelpText		Analyze	分析
+FRONTEND/HelpText/PickUpTDC	FRONTEND/HelpText		Retrieve cryodrill component	取回低温钻机零件
+FRONTEND/HelpText/Shove	FRONTEND/HelpText		Shove	推开
+FRONTEND/HelpText/BreakIce	FRONTEND/HelpText		Break Ice	破冰
+FRONTEND/HelpText/Tuto_HeatBatarang_1	FRONTEND/HelpText		Select the Thermal Batarang in the gadget wheel.	在装备轮盘中选择热能蝙蝠镖。
+FRONTEND/HelpText/Tuto_HeatBatarang_2	FRONTEND/HelpText		Wait for the Thermal Batarang to get Thermocharged, then throw it at the switch to shatter the ice.	等热能蝙蝠镖热充能完成，再掷向开关，把冰打碎。
+FRONTEND/HelpText/Tuto_HeatBatarang_3	FRONTEND/HelpText		Use a Thermal Batarang to break the ice covering the keypad.	用热能蝙蝠镖打碎覆盖键盘的冰。
+FRONTEND/HelpText/Tuto_RemoteBatarang_1	FRONTEND/HelpText		Wait for the Thermal Remote Batarang to get Thermocharged, then throw and direct it to the frozen switch.	等遥控热能蝙蝠镖热充能完成，再掷出去，把它引向冰封开关。
+FRONTEND/HelpText/Tuto_MultiBatarang	FRONTEND/HelpText		Wait for the Triple Thermal Batarang to get Thermocharged, then throw them to hit multiple targets simultaneously.	等三重热能蝙蝠镖热充能完成，再掷出去，同时命中多个目标。
+FRONTEND/HelpText/Tuto_FrozenNPCs	FRONTEND/HelpText		Use the thermal gloves in your XE Suit to thaw out the frozen civilian.	用XE战衣的加热手套，给冰封的市民解冻。
+FRONTEND/HelpText/Crtl_HeatBatarang	FRONTEND/HelpText		Thermocharge Batarang [LT] (Hold)	给蝙蝠镖热充能 [LT]（按住）
+FRONTEND/HelpText/Crtl_RmtHeatBatarang	FRONTEND/HelpText		Thermocharge Remote Batarang [LT] (Hold)	给遥控蝙蝠镖热充能 [LT]（按住）
+FRONTEND/HelpText/Crtl_MultiHeatBatarang	FRONTEND/HelpText		Thermocharge Triple Batarang [LT] (Hold)	给三重蝙蝠镖热充能 [LT]（按住）
+FRONTEND/HelpText/Hint_FrozenVantagePoint	FRONTEND/HelpText		Throw a Thermocharged Batarang to shatter the cryogenic ice.	掷出热充能的蝙蝠镖，打碎低温冰。
+FRONTEND/HelpText/Hint_FrozenVantagePointNoGrapple	FRONTEND/HelpText		Unable to grapple due to cryogenic ice.	被低温冰封住，无法用抓钩。
+FRONTEND/HelpText/Tuto_CryoZoneOldSuit	FRONTEND/HelpText		Without the protection of your Extreme Environment Suit, standing in cryovapor mist will quickly drain your health.	没有极端环境战衣的保护，站在低温蒸汽的雾气里，会迅速消耗你的生命值。
+FRONTEND/HelpText/Tuto_CryoZoneNewSuit	FRONTEND/HelpText		Thermal Coils in your XE Suit will protect you from the damaging cold of cryogenic vapors.	XE战衣里的加热线圈，会保护你不受低温蒸汽寒气的伤害。
+FRONTEND/HelpText/Tuto_Stalagtite	FRONTEND/HelpText		Throw a Thermocharged Batarang at a cryogenic stalactite to drop it in on unsuspecting enemies below.	把热充能的蝙蝠镖掷向低温冰锥，让它砸在下面毫无防备的敌人头上。
+FRONTEND/HelpText/Reward_AnarkyRiotComplete	FRONTEND/HelpText		Reward Unlocked: Quick-fire Thermal Batarang.	奖励已解锁：速射热能蝙蝠镖。
+FRONTEND/HelpText/Reward_AnarkyTagComplete	FRONTEND/HelpText		Reward Unlocked: Thermal Gloves charge speed and duration increased.	奖励已解锁：加热手套的充能速度和持续时间提升。
+FRONTEND/HelpText/Reward_FrozenNPCComplete	FRONTEND/HelpText		Reward Unlocked: Ice Escape Shockwave.	奖励已解锁：破冰冲击波。
+FRONTEND/HelpText/MapDesc_AnarkyRiotReward	FRONTEND/HelpText		Unlock: Quick-fire Thermal Batarang	解锁：速射热能蝙蝠镖
+FRONTEND/HelpText/MapDesc_AnarkyTagReward	FRONTEND/HelpText		Unlock: Thermal Glove Upgrade	解锁：加热手套升级
+FRONTEND/HelpText/MapDesc_FrozenNPCReward	FRONTEND/HelpText		Unlock: Ice Escape Shockwave	解锁：破冰冲击波
+FRONTEND/HelpText/Side_AnarkyRiotTitle	FRONTEND/HelpText		Activist Riots	活动分子骚乱
+FRONTEND/HelpText/Side_AnarkyRiotStart	FRONTEND/HelpText		Stop the riots started by Anarky's Activists in South Gotham	阻止安纳奇的活动分子在南哥谭挑起的骚乱
+FRONTEND/HelpText/Side_AnarkyRiotUpdate	FRONTEND/HelpText		Activist Riots Stopped: x/y	已阻止活动分子骚乱：x/y
+FRONTEND/HelpText/Side_AnarkyRiotComplete	FRONTEND/HelpText		Stop Activist Riots Completed	阻止活动分子骚乱已完成
+FRONTEND/HelpText/Map_AnarkyRiotTitle	FRONTEND/HelpText		Activist Riots	活动分子骚乱
+FRONTEND/HelpText/Map_AnarkyRiotObjective	FRONTEND/HelpText		Stop the Activist Riot	阻止活动分子骚乱
+FRONTEND/HelpText/Side_AnarkyTagTitle	FRONTEND/HelpText		Activist Tags	活动分子涂鸦
+FRONTEND/HelpText/Side_AnarkyTagUpdate	FRONTEND/HelpText		Activist Tags Found: x/y	已找到活动分子涂鸦：x/y
+FRONTEND/HelpText/Side_AnarkyTagComplete	FRONTEND/HelpText		Find Activist Tags Completed	寻找活动分子涂鸦已完成
+FRONTEND/HelpText/Side_FrozenNPCTitle	FRONTEND/HelpText		Victims in Ice	冰中受害者
+FRONTEND/HelpText/Side_FrozenNPCUpdate	FRONTEND/HelpText		Frozen Victims Rescued: x/y	已营救冰封受害者：x/y
+FRONTEND/HelpText/Side_FrozenNPCComplete	FRONTEND/HelpText		Rescue Frozen Victims	营救冰封受害者
+FRONTEND/HelpText/Map_FrozenNPCTitle	FRONTEND/HelpText		Side Mission - Rescue the Frozen Victims	支线任务 - 营救冰封受害者
+FRONTEND/HelpText/Map_FrozenNPCObjective	FRONTEND/HelpText		Free the Frozen Victim	放出冰封受害者
+FRONTEND/HelpText/ThermochargeBatarangPrompt	FRONTEND/HelpText		Thermocharge Batarang (Hold)	给蝙蝠镖热充能（按住）
+FRONTEND/HelpText/UseThermalDrill	FRONTEND/HelpText		Use Cryodrill	使用低温钻机
+FRONTEND/HelpText/ReminderFreezeIceWall	FRONTEND/HelpText		Ice walls hide you from Mr.Freeze and can be used to execute a takedown.	冰墙能让急冻人看不见你，还可以用来施展击倒。
+FRONTEND/HelpText/ReminderFreezeRopeTakedown	FRONTEND/HelpText		Use your Remote Claw to set up Mr. Freeze for a tight rope or zipline takedown.	用遥控爪架好绳索，对急冻人施展钢索击倒或滑索击倒。
+FRONTEND/HelpText/ReminderFreezeTakedown	FRONTEND/HelpText		Try different takedowns on Mr. Freeze - through ice walls and vents, from tight ropes, or from corners.	对急冻人试试不同的击倒：隔着冰墙，从通风口，从钢索上，或者从转角。
+FRONTEND/HelpText/ReminderFreezeNoFight	FRONTEND/HelpText		Mr. Freeze cannot be defeated in a brawl. Use stealth and takedown.	硬拼打不败急冻人。要用潜行和击倒。
+FRONTEND/HelpText/ReminderFreezeFrozenVantagePoint	FRONTEND/HelpText		Use your Thermal Batarang to break the ice on frozen vantage point.	用热能蝙蝠镖打碎冰封制高点上的冰。
+FRONTEND/HelpText/ReminderFreezeThugs	FRONTEND/HelpText		Take out the thugs protecting Mr. Freeze to make approaching him easier.	先解决保护急冻人的混混，接近他会更容易。
+FRONTEND/HelpText/ReminderFreezeNoSilentTakedown	FRONTEND/HelpText		Once Mr. Freeze's suit is damaged, cryofluid leaking will prevent you from doing a silent takedown.	急冻人的战衣一受损，漏出的低温液就会让你无法施展无声击倒。
+FRONTEND/HelpText/ReminderFreezeCornerTakedown	FRONTEND/HelpText		Use corners to stay of sight and execute a corner takedown on Mr. Freeze.	利用转角藏身，对急冻人施展转角击倒。
+FRONTEND/HelpText/ActivateDrill	FRONTEND/HelpText		Break the ice	破冰
+FRONTEND/HelpText/TalkGothCorpGuard	FRONTEND/HelpText		Talk to GothCorp Security Guard	与哥谭集团保安交谈
+FRONTEND/HelpText/MShockGlovesCharge	FRONTEND/HelpText		Charge	充能

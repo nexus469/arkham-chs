@@ -1,0 +1,107 @@
+id	scene	speaker	en	zh
+Frontend/Upgrades/Gel	Frontend/Upgrades		Upgrade available for the Explosive Gel.	爆炸凝胶有可用升级。
+Frontend/Upgrades/Resonator	Frontend/Upgrades		Upgrades are available for the Cryptographic Sequencer.	密码序列器有可用升级。
+Frontend/Upgrades/Sonic	Frontend/Upgrades		Upgrade available for the Batarang.	蝙蝠镖有可用升级。
+Frontend/Upgrades/Title	Frontend/Upgrades		New Upgrade Available	有新的可用升级
+GFxUI/CombatMoves/Batarang	GFxUI/CombatMoves		Combo Batarang	连击蝙蝠镖
+GFxUI/CombatMoves/Batclaw	GFxUI/CombatMoves		Batclaw Strike	蝙蝠爪打击
+GFxUI/CombatMoves/Counter	GFxUI/CombatMoves		Counter	反击
+GFxUI/CombatMoves/Evade	GFxUI/CombatMoves		Evade	闪避
+GFxUI/CombatMoves/GroundTakedown	GFxUI/CombatMoves		Ground Pound	重击地面
+GFxUI/CombatMoves/JokerGun	GFxUI/CombatMoves		Boooooom!	轰——！
+GFxUI/CombatMoves/PowerStrike	GFxUI/CombatMoves		Power Strike	强力打击
+GFxUI/CombatMoves/Redirect	GFxUI/CombatMoves		Redirect	变向
+GFxUI/CombatMoves/Strike	GFxUI/CombatMoves		Strike	打击
+GFxUI/CombatMoves/Stun	GFxUI/CombatMoves		Stun	击晕
+GFxUI/CombatMoves/Takedown	GFxUI/CombatMoves		Takedown	击倒
+GFxUI/CombatMoves/Throw	GFxUI/CombatMoves		Throw	投掷
+GFxUI/CombatMoves/ThrowKnockdown	GFxUI/CombatMoves		Knock Down	打倒
+GFxUI/CombatMoves/ThrowRingOut	GFxUI/CombatMoves		Ring Out	击出场外
+GFxUI/CombatMoves/VenomFinish	GFxUI/CombatMoves		Titan Takedown	泰坦击倒
+GFxUI/CombatMoves/VenomRide	GFxUI/CombatMoves		Rodeo Strike	骑乘打击
+GFxUI/CombatMoves/VenomStrike	GFxUI/CombatMoves		Collateral Damage	附带损伤
+GFxUI/Upgrade/AnytimeTd	GFxUI/Upgrade		Special Combo Takedown	特殊技：击倒
+GFxUI/Upgrade/AnytimeTdDesc	GFxUI/Upgrade		Allows Batman to perform an unblockable instant Takedown after achieving a combo score of x8. Batman can continue to chain attacks after a Special Combo move.	连击得分达到x8后，蝙蝠侠可以施展一次无法格挡的瞬间击倒。施展特殊技后，蝙蝠侠可以继续连击。
+GFxUI/Upgrade/AVAILABLE	GFxUI/Upgrade		Upgrade Available	有可用升级
+GFxUI/Upgrade/BatarangSteer	GFxUI/Upgrade		Remote Control Batarang	遥控蝙蝠镖
+GFxUI/Upgrade/BatarangSteerDesc	GFxUI/Upgrade		Special Batarang that can be directly controlled by Batman after being released. Once thrown, requires a short recharge period before it can be used again.	特制的蝙蝠镖，掷出后可由蝙蝠侠直接操控。每次投掷后，需要短时间充能，才能再次使用。
+GFxUI/Upgrade/BatarangStunTime	GFxUI/Upgrade		Batarang Power	蝙蝠镖威力
+GFxUI/Upgrade/BatarangStunTimeDesc	GFxUI/Upgrade		Upgrades the standard Batarang power, increasing the time an assailant stays down when hit.	升级标准蝙蝠镖的威力，延长敌人被击中后倒地的时间。
+GFxUI/Upgrade/BatarangTarget2	GFxUI/Upgrade		Twin Batarang	双重蝙蝠镖
+GFxUI/Upgrade/BatarangTarget2Desc	GFxUI/Upgrade		Allows two targets to be taken out simultaneously. Once thrown, requires a short period of time before it can be used again. Also upgrades Combo Batarang.	可以同时解决两个目标。每次投掷后，需要过一小段时间，才能再次使用。同时升级连击蝙蝠镖。
+GFxUI/Upgrade/BatarangTarget3	GFxUI/Upgrade		Triple Batarang	三重蝙蝠镖
+GFxUI/Upgrade/BatarangTarget3Desc	GFxUI/Upgrade		Allows three targets to be taken out simultaneously. Once thrown, requires a short period of time before it can be used again. Also upgrades Combo Batarang.	可以同时解决三个目标。每次投掷后，需要过一小段时间，才能再次使用。同时升级连击蝙蝠镖。
+GFxUI/Upgrade/CombatThrow	GFxUI/Upgrade		Special Combo Throw	特殊技：投掷
+GFxUI/Upgrade/CombatThrowDesc	GFxUI/Upgrade		Allows Batman to perform an unblockable grab and throw after achieving a combo score of x8. Can be directed to inflict damage on multiple targets. Batman can continue to chain attacks after a Special Combo move.	连击得分达到x8后，蝙蝠侠可以施展一次无法格挡的抓投。可以选择方向，伤害多个目标。施展特殊技后，蝙蝠侠可以继续连击。
+GFxUI/Upgrade/ComboBatarang	GFxUI/Upgrade		Combo Batarang	连击蝙蝠镖
+GFxUI/Upgrade/ComboBatarangDesc	GFxUI/Upgrade		Powers up the Batarang during combos so that it can be used to knock down thugs.	在连击中强化蝙蝠镖，可用来打倒混混。
+GFxUI/Upgrade/ComboBoost	GFxUI/Upgrade		Special Combo Boost	特殊技强化
+GFxUI/Upgrade/ComboBoostDesc	GFxUI/Upgrade		Allows Special Combo Moves to be executed after achieving a combo score of x5 instead of x8.	连击得分达到x5就能施展特殊技，不必等到x8。
+GFxUI/Upgrade/ControlDetails	GFxUI/Upgrade		CONTROLS	操作
+GFxUI/Upgrade/CurrentXP	GFxUI/Upgrade		Current XP	当前经验值
+GFxUI/Upgrade/DoublePowerCombo	GFxUI/Upgrade		Critical Combo Strikes	精准连击打击
+GFxUI/Upgrade/DoublePowerComboDesc	GFxUI/Upgrade		Doubles the power of normal combo strikes when strikes are timed perfectly. Increases combo score by x2 for each strike, allowing for quicker activation of Special Combo Moves.	把握好打击的时机，普通连击打击的威力就会加倍。每次打击使连击得分增加x2，更快启动特殊技。
+GFxUI/Upgrade/ExplodeSolo	GFxUI/Upgrade		Multiple Frequency Detonator	多频引爆器
+GFxUI/Upgrade/ExplodeSoloDesc	GFxUI/Upgrade		Allows selective detonation of Explosive Gel. Useful for advanced Takedown tactics.	可以选择引爆哪一处爆炸凝胶。适合高级击倒战术。
+GFxUI/Upgrade/FloorGrateTd	GFxUI/Upgrade		Grate Attack	格栅攻击
+GFxUI/Upgrade/FloorGrateTdDesc	GFxUI/Upgrade		Attack an assailant from a floor grate.	从地板格栅中攻击敌人。
+GFxUI/Upgrade/HangAttackTd	GFxUI/Upgrade		Inverted Takedown	倒挂击倒
+GFxUI/Upgrade/HangAttackTdDesc	GFxUI/Upgrade		Allows Batman to swoop down and grab assailants as they pass under gargoyles and leave them strung up underneath.	敌人从石像鬼下方经过时，蝙蝠侠可以俯冲而下抓住他们，把他们吊在下面。
+GFxUI/Upgrade/Health1	GFxUI/Upgrade		Armor Upgrade V1	护甲升级V1
+GFxUI/Upgrade/Health1Desc	GFxUI/Upgrade		Military grade spun para-aramid fibers molded into the Batsuit chest piece provide greater protection from attack.	蝙蝠战衣胸甲内嵌军用级对位芳纶纤维，抵御攻击的能力更强。
+GFxUI/Upgrade/Health2	GFxUI/Upgrade		Armor Upgrade V2	护甲升级V2
+GFxUI/Upgrade/Health2Desc	GFxUI/Upgrade		Super lightweight nano-engineered polymer plating incorporated into the Batsuit creates a more resilient outer shell.	蝙蝠战衣加入超轻纳米聚合物镀层，外壳更加坚韧。
+GFxUI/Upgrade/Health3	GFxUI/Upgrade		Armor Upgrade V3	护甲升级V3
+GFxUI/Upgrade/Health3Desc	GFxUI/Upgrade		Ultra strong micro plating developed by WayneTech, layered between the regular armor and the undersuit.	韦恩科技研发的超强微型镀层，夹在普通护甲与内衬之间。
+GFxUI/Upgrade/Health4	GFxUI/Upgrade		Armor Upgrade V4	护甲升级V4
+GFxUI/Upgrade/Health4Desc	GFxUI/Upgrade		Batsuit soaked in top secret prototype formula, developed by Lucius Fox at WayneTech. Durability is massively increased without additional weight while retaining full movement and flexibility.	蝙蝠战衣经绝密的原型药剂浸泡，药剂由韦恩科技的卢修斯·福克斯研发。耐用度大幅提高，重量不增加，动作依然自如灵活。
+GFxUI/Upgrade/Level	GFxUI/Upgrade		Level	等级
+GFxUI/Upgrade/Locked	GFxUI/Upgrade		Not Available.	不可用。
+GFxUI/Upgrade/LockedDesc	GFxUI/Upgrade		This item is not yet available.	此项目尚不可用。
+GFxUI/Upgrade/Points	GFxUI/Upgrade		Upgrades Available:	可用升级：
+GFxUI/Upgrade/PromptAim	GFxUI/Upgrade		Aim	瞄准
+GFxUI/Upgrade/PromptAnytime	GFxUI/Upgrade		Takedown	击倒
+GFxUI/Upgrade/PromptCancel	GFxUI/Upgrade		Cancel	取消
+GFxUI/Upgrade/PromptClose	GFxUI/Upgrade		Close	关闭
+GFxUI/Upgrade/PromptContinue	GFxUI/Upgrade		Continue	继续
+GFxUI/Upgrade/PromptDetonate	GFxUI/Upgrade		Detonate	引爆
+GFxUI/Upgrade/PromptDetonteCharge	GFxUI/Upgrade		Detonate specific charge	引爆指定炸药
+GFxUI/Upgrade/PromptDirection	GFxUI/Upgrade		Choose direction to throw	选择投掷方向
+GFxUI/Upgrade/PromptDoublePower	GFxUI/Upgrade		Press the strike button once immediately after the contact point of a previous combo blow to unleash a critical combo strike.	在上一次连击打中的瞬间，立即按一下打击键，即可使出精准连击打击。
+GFxUI/Upgrade/PromptHang	GFxUI/Upgrade		Hang from gargoyle	悬挂在石像鬼上
+GFxUI/Upgrade/PromptHangAttack	GFxUI/Upgrade		Inverted Takedown	倒挂击倒
+GFxUI/Upgrade/PromptMove	GFxUI/Upgrade		Move	移动
+GFxUI/Upgrade/PromptSelect	GFxUI/Upgrade		Choose	选择
+GFxUI/Upgrade/PromptSelectGadget	GFxUI/Upgrade		Select Gadget	选择装备
+GFxUI/Upgrade/PromptSteer	GFxUI/Upgrade		Steer	操控方向
+GFxUI/Upgrade/PromptThrow	GFxUI/Upgrade		Throw	投掷
+GFxUI/Upgrade/PromptUnlock	GFxUI/Upgrade		Unlock	解锁
+GFxUI/Upgrade/PromptUpgrade	GFxUI/Upgrade		Upgrade	升级
+GFxUI/Upgrade/PromptView	GFxUI/Upgrade		View	查看
+GFxUI/Upgrade/PromptZoom	GFxUI/Upgrade		Zoom in on charge to be detonated	放大要引爆的炸药
+GFxUI/Upgrade/ProximityMine	GFxUI/Upgrade		Auto Proximity Detonation	自动感应引爆
+GFxUI/Upgrade/ProximityMineDesc	GFxUI/Upgrade		Upgrades the Explosive Gel to automatically detonate if nearby threat detected. Temporarily incapacitates targets.	升级爆炸凝胶，检测到附近有威胁时自动引爆。可使目标暂时失去行动能力。
+GFxUI/Upgrade/RailDrag	GFxUI/Upgrade		Ledge Attack	边缘攻击
+GFxUI/Upgrade/RailDragDesc	GFxUI/Upgrade		Pull assailants from walkways and ledges while hanging below them.	悬挂在下方时，把走道和边缘上的敌人拉下来。
+GFxUI/Upgrade/ResonatorEasy	GFxUI/Upgrade		Cryptographic Power Amplifier	密码功率放大器
+GFxUI/Upgrade/ResonatorEasyDesc	GFxUI/Upgrade		Increases the power of the Cryptographic Sequencer, allowing easier deciphering of security systems.	提高密码序列器的功率，更容易破解安保系统。
+GFxUI/Upgrade/ResonatorRange	GFxUI/Upgrade		Cryptographic Range Amplifier	密码范围放大器
+GFxUI/Upgrade/ResonatorRangeDesc	GFxUI/Upgrade		Increases effective range of the Cryptographic Sequencer, allowing Batman to override out of reach Control Points and open up access to areas that would otherwise be inaccessible.	扩大密码序列器的有效范围，蝙蝠侠可以破解够不到的控制点，进入原本无法到达的区域。
+GFxUI/Upgrade/Secret	GFxUI/Upgrade		Mystery Item.	神秘项目。
+GFxUI/Upgrade/SecretDesc	GFxUI/Upgrade		You'll get a surprise when you unlock this item.	解锁此项目时会有惊喜。
+GFxUI/Upgrade/SelectOneItem	GFxUI/Upgrade		Select item to unlock.	选择要解锁的项目。
+GFxUI/Upgrade/SonicBatarang	GFxUI/Upgrade		Sonic Batarang	音波蝙蝠镖
+GFxUI/Upgrade/SonicBatarangDesc	GFxUI/Upgrade		Tuned to resonate at the exact frequency of the nearest Arkham suicide collar, attracting that henchman. Useful for luring a target into a trap or away from an area of importance. Once thrown, requires a short recharge period before it can be used again.	调到与最近的阿卡姆自杀警报项圈完全相同的频率产生共振，吸引那名手下。适合把目标引进陷阱，或引离重要区域。每次投掷后，需要短时间充能，才能再次使用。
+GFxUI/Upgrade/SonicBatarangExp	GFxUI/Upgrade		Sonic Shock Batarang	音波电击蝙蝠镖
+GFxUI/Upgrade/SonicBatarangExpDesc	GFxUI/Upgrade		Upgrade to the Sonic Batarang. Allows this to be detonated once thrown to overload the suicide collar of a nearby henchman, incapacitating him. However, the residual interference will stop any further Sonic Batarangs from being effective in this location.	音波蝙蝠镖的升级版。掷出后可以引爆，使附近一名手下的自杀警报项圈过载，令其失去行动能力。但残留的干扰会使之后的音波蝙蝠镖在此处失效。
+GFxUI/Upgrade/StunDesc	GFxUI/Upgrade		Useful to distract an assailant when other attacks fail.	其他攻击无效时，可以用来干扰敌人。
+GFxUI/Upgrade/StunTitle	GFxUI/Upgrade		Stun Attack	击晕攻击
+GFxUI/Upgrade/Target4	GFxUI/Upgrade		Four Batarangs	四重蝙蝠镖
+GFxUI/Upgrade/Target4Desc	GFxUI/Upgrade		Throw Batarangs at four targets at once.	一次向四个目标投掷蝙蝠镖。
+GFxUI/Upgrade/Title	GFxUI/Upgrade		WAYNETECH	韦恩科技
+GFxUI/Upgrade/UNLOCK_title	GFxUI/Upgrade		Congratulations!	恭喜！
+GFxUI/Upgrade/UNLOCK1	GFxUI/Upgrade		You have unlocked a WayneTech upgrade.	你解锁了一项韦恩科技升级。
+GFxUI/Upgrade/UNLOCK2	GFxUI/Upgrade		Fill the XP meter to upgrade the Batsuit and gain enhanced skills.	攒满经验值计量条，升级蝙蝠战衣，获得强化技能。
+GFxUI/Upgrade/UNLOCK3	GFxUI/Upgrade		Select your upgrade from the WayneTech selection screen.	从韦恩科技选择画面选择你的升级。
+GFxUI/Upgrade/UPG	GFxUI/Upgrade		UPGRADED	已升级
+GFxUI/Upgrade/WayneTech	GFxUI/Upgrade		WayneTech Systems	韦恩科技系统

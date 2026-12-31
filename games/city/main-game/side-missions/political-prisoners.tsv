@@ -1,0 +1,82 @@
+id	scene	speaker	en	zh
+A_conv_01	Bully/A_conv	囚犯1	You don't need to cry, fish. You just need to do what I tell you to do, right?	你用不着哭，新来的。我叫你干什么，你就干什么，懂吗？
+A_conv_02	Bully/A_conv	囚犯1	And listen, you really don't want to go pissin' me off, 'cause I got friends in here. I'll find out. And if I do, I'll hunt you down and carve out your eyes. Understand?	还有，听着，你真别惹我生气，我在这里头有的是朋友。我会知道的。要是让我知道了，我就把你揪出来，挖掉你的眼睛。懂吗？
+A_conv_03	Bully/A_conv	政治犯1	OK, OK! Please, don't hurt me.	好的，好的！求求你，别伤害我。
+A_conv_04	Bully/A_conv	囚犯1	I can't guarantee that.	这我可保证不了。
+A_conv_05	Bully/A_conv	政治犯1	I'll do it. I promise!	我会做的。我保证！
+aHobo1_scream_02	Bully/aHobo1_scream	政治犯1	Help!	救命！
+aHobo1_scream_03	Bully/aHobo1_scream	政治犯1	Stop! Please!	住手！求求你！
+aHobo1_scream_04	Bully/aHobo1_scream	政治犯1	Someone! Help me!	来人啊！救救我！
+aHobo1_scream_08	Bully/aHobo1_scream	政治犯1	Help me!	救救我！
+aHobo1_scream_09	Bully/aHobo1_scream	政治犯1	Please!	求求你！
+aHobo1_thanks_01	Bully/aHobo1_thanks	政治犯1	Thank you.	谢谢你。
+aHobo1_thanks_02	Bully/aHobo1_thanks	政治犯1	I thought he was going to kill me. Thanks.	我还以为他要杀了我。谢谢。
+aHobo1_thanks_03	Bully/aHobo1_thanks	政治犯1	Batman, thank you.	蝙蝠侠，谢谢你。
+aHobo1_thanks_04	Bully/aHobo1_thanks	政治犯1	Thank you. I'm going to find some place safe to hide from these animals.	谢谢你。我得找个安全的地方，躲开这帮畜生。
+aHobo1_thanks_05	Bully/aHobo1_thanks	政治犯1	I can't believe you saved me.	我真不敢相信，你救了我。
+B_conv_01	Bully/B_conv	囚犯2	Don't lie to me! I don't like it when people lie to me.	别骗我！我不喜欢别人骗我。
+B_conv_02	Bully/B_conv	政治犯1	I'm not! Please don't hurt me!	我没有！求求你，别伤害我！
+B_conv_03	Bully/B_conv	囚犯2	Why don't I believe you? Oh, that's right. You're just some maggot who'll say anything to get out of a beating. Now, what do I need to break before you do what I want?	我怎么就不信你呢？哦，对了。你不过是条蛆，为了少挨一顿打，什么话都说得出来。那么，我得打断你哪儿，你才肯照我说的做？
+B_conv_04	Bully/B_conv	政治犯1	You don't! Please! I'll do it!	不用！求求你！我做！
+B_conv_05	Bully/B_conv	囚犯2	Didn't doubt it for a second. Now do what said. Go and join up with Joker's crew. Find out what's going on with them. If you don't come back with information, I'll have five, no, ten, yeah, I'll have ten of my buddies break every bone in your body. Understand? Good.	我早就料到了。现在照我说的去做。去加入小丑那伙人。弄清楚他们在干什么。你要是没带消息回来，我就叫五个，不，十个，对，叫我十个弟兄，把你全身的骨头都打断。懂吗？很好。
+C_conv_01	Bully/C_conv	囚犯3	I don't care what you did out there. In here, you're mine. By the time I'm done with you, you'll be begging me to kill you.	我不管你在外面是干什么的。在这里头，你就是我的。等我收拾完你，你会求我杀了你。
+C_conv_02	Bully/C_conv	政治犯1	Oh, God, please. Don't do this!	天哪，求求你。不要这样！
+C_conv_03	Bully/C_conv	囚犯3	Looks like I've got me a cry baby. What's wrong, cry baby? Do you want your momma? Well I don't mind? I'll take her too.	看来我抓了个爱哭鬼。怎么了，爱哭鬼？你想妈妈了？我倒不介意，连她也一起要了。
+C_conv_04	Bully/C_conv	政治犯1	No....Don't, please!	不……不要，求求你！
+C_conv_05	Bully/C_conv	囚犯3	Oh, you're gonna be fun, maggot. Let's see how many tears you can cry.	哦，你一定很好玩，小蛆。让我看看你能哭出多少眼泪来。
+D_conv_01	Bully/D_conv	囚犯8	How much more can you take, little girl?	你还能撑多久啊，小姑娘？
+D_conv_02	Bully/D_conv	政治犯1	Please...help me!	求求你……救救我！
+D_conv_03	Bully/D_conv	囚犯8	No one's coming, little girl. You either do what I want, or I'll kill you here and now. It's just, if you make me kill you, I'm gonna take my time. I've got a reputation to keep up, know what I mean?	没人会来的，小姑娘。你要么照我说的做，要么我现在就在这儿杀了你。只不过，你要是逼我动手，我会慢慢来。我得维护我的名声啊，你懂我意思吧？
+D_conv_04	Bully/D_conv	政治犯1	No, no, please, no.	不，不，求求你，不要。
+D_conv_05	Bully/D_conv	囚犯8	Then I guess you'll do what I want and find me some food. Any food you find, you bring to me first, you understand?	那看来你会照我说的做，去给我找吃的了。你找到什么吃的，都先拿来给我，懂吗？
+E_conv_01	Bully/E_conv	囚犯1	Stop trying to get away. You can't run. I'll find you.	别想逃走了。你跑不掉的。我会找到你。
+E_conv_02	Bully/E_conv	政治犯1	I'm not. Please. I did what you said. I tried. I couldn't find any food.	我没有。求求你。我照你说的做了。我试过了。我一点吃的都没找到。
+E_conv_03	Bully/E_conv	囚犯1	Well you're gonna have to try harder, aren't you? How about I break a few bones to remind you what's waiting if you fail me again.	那你就得再加把劲了，对不对？要不我打断你几根骨头，提醒你再让我失望是什么下场。
+E_conv_04	Bully/E_conv	政治犯1	No, I'll do it. You don't need to hurt me again.	不用，我会做的。你不用再打我了。
+E_conv_05	Bully/E_conv	囚犯1	I know, I know. It's just, I like hurting people like you. So I'm gonna. Buckle up!	我知道，我知道。只是，我就喜欢打你这种人。所以我要打了。准备好吧！
+F_conv_01	Bully/F_conv	囚犯2	People like you don't make the boss happy. And the last thing I need today, is Joker being unhappy.	你这种人，可讨不了老大的欢心。今天我最不想看见的，就是小丑不高兴。
+F_conv_02	Bully/F_conv	政治犯1	Joker? Oh, no! Sorry... I'm sorry.	小丑？哦，不！对不起……对不起。
+F_conv_03	Bully/F_conv	囚犯2	Don't tell me you didn't know. I told you. I said go and find out what the others are planning.	别跟我说你不知道。我告诉过你。我说了，去弄清楚其他人在打什么主意。
+F_conv_04	Bully/F_conv	政治犯1	I didn't know it was for the Joker! I swear!	我不知道是小丑要的！我发誓！
+F_conv_05	Bully/F_conv	囚犯2	Well you do now. He wouldn't want me to let you go without being taught a lesson so brace yourself. This is gonna hurt.	那现在你知道了。我不给你点教训就放你走，他可不会乐意，所以你做好准备。会很疼的。
+G_Conv_01	Bully/G_Conv	囚犯3	What the hell are doing?! I told you not to come back empty handed.	你他妈在干什么？！我跟你说过，别空着手回来。
+G_Conv_02	Bully/G_Conv	政治犯1	I couldn't get in there. I tried, I swear! Please!	我进不去那儿。我试过了，我发誓！求求你！
+G_Conv_03	Bully/G_Conv	囚犯3	You should've tried harder. All you had to do was get me some meds from the church. How hard is that?	你该再加把劲的。我只是叫你从教堂给我弄点药来。有多难啊？
+G_Conv_04	Bully/G_Conv	政治犯1	Then why don't you go?	那你干吗不自己去？
+G_Conv_05	Bully/G_Conv	囚犯3	Did you just talk back to me? I think you did. Oh, man, I thought I'd taught not to smart mouth me. I guess you're gonna need a little more schoolin'. Not a problem. Sounds like I need to beat some respect into you.	你刚才是在跟我顶嘴？我看是。哎呀，我还以为我教过你，别跟我耍嘴皮子。看来还得给你补补课。没问题。看来得把“尊重”两个字给你揍进脑子里。
+H_conv_01	Bully/H_conv	囚犯8	Where are my damn smokes? I thought I told you to go and get me some. What happened?	我的烟呢？我不是叫你去给我弄点来吗？怎么回事？
+H_conv_02	Bully/H_conv	政治犯1	I couldn't find any. Please. It's not my fault!	我一根都没找到。求求你。不怪我！
+H_conv_03	Bully/H_conv	囚犯8	I don't see anyone else here! You're the one who didn't do what he was told to do. So I guess you're the one whose gonna starting hurting.	这儿我可没看见别人！没照吩咐办事的人是你。那么看来，要开始疼的人也是你。
+H_conv_04	Bully/H_conv	政治犯1	Oh, please, no!	哦，求求你，不要！
+H_conv_05	Bully/H_conv	囚犯8	Shut up! I'm gonna enjoy this.	闭嘴！我会玩得很开心的。
+I_conv_01	Bully/I_conv	囚犯1	Why! Didn't! You! Do! What! I! Said!	你！为！什么！不！照！我！说的！做！
+I_conv_02	Bully/I_conv	政治犯1	I got you some food. It was all I could find.	我给你弄了点吃的来。我能找到的就这些了。
+I_conv_03	Bully/I_conv	囚犯1	Call that food! I wouldn't feed that to my dog.	这也叫吃的！拿来喂我的狗我都不要。
+I_conv_04	Bully/I_conv	政治犯1	I'm sorry.	对不起。
+I_conv_05	Bully/I_conv	囚犯1	You will be. When I've finished with you, you're gonna look like dog food. Then, I may just feed you to my dog.	有你后悔的。等我收拾完你，你看着就跟狗粮一样了。到时候，没准我就拿你去喂我的狗。
+K_conv_01	Bully/K_conv	囚犯3	What's wrong with you? It's like you don't want to join up with the Joker.	你怎么回事？你好像不想加入小丑这边啊。
+K_conv_02	Bully/K_conv	政治犯1	I just want to be left alone.	我只想一个人待着。
+K_conv_03	Bully/K_conv	囚犯3	Sorry, but that's not gonna happen. You either do what I say and go get me the scalp of one of Penguin's or Two-Face's guys, or I kick the living crap outta you right here.	对不住，那可不行。你要么照我说的，去把企鹅人或者双面人手下的头皮弄一张来，要么我就在这儿把你揍个半死。
+K_conv_04	Bully/K_conv	政治犯1	But... I'm not a fighter, I'm an accountant, for God's sake. I can't do it. They'll kill me!	可是……我不会打架，天哪，我是个会计。我做不到。他们会杀了我的！
+K_conv_05	Bully/K_conv	囚犯3	Nah. You can do it. I mean, you don't have any choice. But let me do you a favor. I'm gonna hurt you. Just enough so that you remember to do what I said. Oh, and try not to burst into tears again. It just makes me wanna hurt you more.	才不会。你做得到。我是说，你也没得选。不过让我帮帮你。我要打你一顿。刚好够让你记住，要照我说的做。哦，还有，尽量别再哭了。你一哭，我就更想打你。
+L_conv_01	Bully/L_conv	囚犯8	Where is it!	东西呢！
+L_conv_02	Bully/L_conv	政治犯1	I couldn't find any! Please! I'll go back and look some more.	我没找到！求求你！我再回去找找看。
+L_conv_03	Bully/L_conv	囚犯8	Yeah, you will. Didn't I tell you that I would be very disappointed if you came back here without any pills? I need my medication. Without it, I just get angry. My doctor told me that that was why I took out my frustrations on worms like you!	对，你会去的。我不是告诉过你吗，你要是没带药片回来，我会很失望的？我得吃药。没药吃，我就只会发火。我的医生说了，就是因为这个，我才拿你这种可怜虫撒气！
+L_conv_04	Bully/L_conv	政治犯1	Please, you don't need to hurt me again. I'll go back to the church and see what I can find!	求求你，你不用再打我了。我这就回教堂去，看能找到什么！
+L_conv_05	Bully/L_conv	囚犯8	"Sure you will. I just need to give you a little motivation. Oh, and when you get there, remember to say ""hi"" to Cash. Tell him I haven't forgotten the beating that hook-handed bastard gave me at the asylum."	你当然会去。我只是得给你加点动力。哦，等你到了那儿，记得替我跟凯什问声“好”。告诉他，在疯人院，那个手上装钩子的混蛋把我揍了一顿，我可没忘。
+M_conv_01	Bully/M_conv	囚犯1	I don't think you understand the arrangement we have, fish. You're supposed to be the one who does what I want. Last thing I need is some ugly son of a bitch coming back here and telling me you got beaten up by someone else.	我看你是没弄明白咱们的关系，新来的。我说什么，你就该做什么。我可不想有哪个丑八怪跑来告诉我，你被别人揍了。
+M_conv_02	Bully/M_conv	囚犯1	I've got a reputation to hold in here. I can't just let them all think that I have some whiny little bitch working for me, can I?	我在这里头也是有名声的。我总不能让他们都以为，给我干活的是个哭哭啼啼的小贱人，对吧？
+M_conv_03	Bully/M_conv	政治犯1	I'm sorry. I won't let it happen again.	对不起。不会再有下次了。
+M_conv_04	Bully/M_conv	囚犯1	I know. You know why I know?	我知道。你知道我怎么知道的吗？
+M_conv_05	Bully/M_conv	政治犯1	No.	不知道。
+M_conv_06	Bully/M_conv	囚犯1	It's because I am about to hurt you so bad, that if any of those other chumps come up to you, you'll stab them in the face rather than come back and face me again.	因为我马上就要狠狠揍你一顿，以后要是再有哪个傻瓜找上你，你宁可一刀捅在他脸上，也不敢再回来见我。
+N_conv_01	Bully/N_conv	囚犯2	Where are my smokes!?	我的烟呢？！
+N_conv_02	Bully/N_conv	政治犯1	I told you. They took 'em off me. I tried but there were too many of them. They had knives. What was I supposed to do?	我跟你说过了。他们从我这儿抢走了。我拦了，可他们人太多了。他们有刀。我能怎么办？
+N_conv_03	Bully/N_conv	囚犯2	Oh, I'm sorry. Were you scared?	哦，真抱歉。你吓着了？
+N_conv_04	Bully/N_conv	政治犯1	Yes. They were horrible. I thought they were going to kill me!	是啊。他们太可怕了。我还以为他们要杀了我！
+N_conv_05	Bully/N_conv	囚犯2	I don't blame them. Look at you . You pathetic, snivelling worm. Man, I guess I'm gonna have to teach you a lesson now, aren't I? Do you think I like this, huh?...Oh, who am kidding, I love it! Now, hold onto you're teeth. This'll hurt a little.	我不怪他们。瞧瞧你。你这个可怜巴巴、哭哭啼啼的窝囊废。哎呀，看来我得给你点教训了，对不对？你以为我喜欢这样吗？……哦，我骗谁呢，我喜欢死了！好，护好你的牙。会有点疼哦。
+O_conv_01	Bully/O_conv	囚犯3	You know what I hate? Little pieces of crap like you! Look at you! All scared, and crying. It's embarrassing.	你知道我讨厌什么吗？就是你这种小杂碎！瞧瞧你！吓成这样，还哭。真丢人。
+O_conv_02	Bully/O_conv	政治犯1	Please. It's not my fault.	求求你。不怪我。
+O_conv_03	Bully/O_conv	囚犯3	I don't see no one else.	我可没看见别人。
+O_conv_04	Bully/O_conv	政治犯1	But I'm not supposed to be here. I'm just a consultant. I fix alarms for God's sake.	可我不该在这儿的。我只是个顾问。天哪，我是修警报器的。
+O_conv_05	Bully/O_conv	囚犯3	And now you're in the country's biggest prison. Ironic, ain't it. Listen. I'll go easy for now. Just break a rib or a finger. Nothing major. But if you let me down again, I'll take an eye, or maybe your tongue so I don't gotta listen to your excuses.	结果现在，你进了全国最大的监狱。真够讽刺的，是吧。听着。这回我手下留情。就断根肋骨，或者手指头。没什么大不了的。不过你要是再让我失望，我就要你一只眼睛，或者你的舌头，省得听你找借口。

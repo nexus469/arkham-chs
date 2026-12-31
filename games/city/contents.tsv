@@ -1,0 +1,82 @@
+file	part	category	title	lines
+main-game/story/00-processing-center.tsv	本体	主线剧情	序章 收押中心	189
+main-game/story/01-courthouse-catwoman.tsv	本体	主线剧情	法院：营救猫女	125
+main-game/story/02-courthouse-sniper.tsv	本体	主线剧情	法院：追查狙击手	44
+main-game/story/03-church.tsv	本体	主线剧情	教堂	216
+main-game/story/04-steel-mill.tsv	本体	主线剧情	钢铁厂：寻找小丑	281
+main-game/story/05-gcpd-building.tsv	本体	主线剧情	GCPD大楼：寻找急冻人	97
+main-game/story/06-museum.tsv	本体	主线剧情	博物馆	355
+main-game/story/07-grundy-and-penguin.tsv	本体	主线剧情	格兰迪与企鹅人	61
+main-game/story/08-tracking-the-assassin.tsv	本体	主线剧情	追踪刺客	40
+main-game/story/09-wonder-city.tsv	本体	主线剧情	奇迹之城与拉斯	253
+main-game/story/10-mister-freeze.tsv	本体	主线剧情	夏普市长、对战急冻人	196
+main-game/story/11-return-to-steel-mill.tsv	本体	主线剧情	营救维琪、重返钢铁厂	227
+main-game/story/12-protocol-ten.tsv	本体	主线剧情	十号协议与奇迹塔	143
+main-game/story/13-monarch-theatre.tsv	本体	主线剧情	君主剧院	77
+main-game/story/14-after-the-ending.tsv	本体	主线剧情	通关之后	96
+main-game/side-missions/riddler.tsv	本体	支线	谜语人	293
+main-game/side-missions/riddler-informants.tsv	本体	支线	审问谜语人的线人	74
+main-game/side-missions/azrael.tsv	本体	支线	死亡天使	13
+main-game/side-missions/bane.tsv	本体	支线	贝恩	96
+main-game/side-missions/deadshot.tsv	本体	支线	死亡射手	154
+main-game/side-missions/hush.tsv	本体	支线	缄默	77
+main-game/side-missions/mad-hatter.tsv	本体	支线	疯帽匠	39
+main-game/side-missions/nora-fries.tsv	本体	支线	诺拉·弗莱斯	59
+main-game/side-missions/zsasz.tsv	本体	支线	萨斯	126
+main-game/side-missions/calendar-man.tsv	本体	支线	日历人	116
+main-game/side-missions/political-prisoners.tsv	本体	支线	政治犯	81
+main-game/side-missions/tyger-cameras.tsv	本体	支线	TYGER摄像头	17
+main-game/side-missions/killer-croc.tsv	本体	支线	杀手鳄（彩蛋）	4
+main-game/ambient/batman-and-radio.tsv	本体	环境对话	蝙蝠侠自语与通用通讯	186
+main-game/ambient/broadcasts.tsv	本体	环境对话	小丑、哈莉、斯特兰奇的广播	60
+main-game/ambient/radio-scanner.tsv	本体	环境对话	电台监听	27
+main-game/ambient/streets-1.tsv	本体	环境对话	街头闲谈：前往法院前后	330
+main-game/ambient/streets-2.tsv	本体	环境对话	街头闲谈：教堂与钢铁厂前后	368
+main-game/ambient/streets-3.tsv	本体	环境对话	街头闲谈：寻找急冻人与博物馆前后	575
+main-game/ambient/streets-4.tsv	本体	环境对话	街头闲谈：奇迹之城前后	242
+main-game/ambient/streets-5.tsv	本体	环境对话	街头闲谈：对战急冻人前后	108
+main-game/ambient/streets-6.tsv	本体	环境对话	街头闲谈：重返钢铁厂前后	57
+main-game/ambient/streets-7.tsv	本体	环境对话	街头闲谈：十号协议期间	44
+main-game/ambient/streets-8.tsv	本体	环境对话	街头闲谈：君主剧院前后	8
+main-game/ambient/streets-any.tsv	本体	环境对话	街头闲谈：不限时期	603
+main-game/combat/brawl.tsv	本体	战斗语音	格斗语音	71
+main-game/combat/predator-inmates-1.tsv	本体	战斗语音	潜行：囚犯（甲）	537
+main-game/combat/predator-inmates-2.tsv	本体	战斗语音	潜行：囚犯（乙）	557
+main-game/combat/predator-tyger.tsv	本体	战斗语音	潜行：TYGER守卫	266
+main-game/combat/predator-bosses.tsv	本体	战斗语音	潜行时的头目广播	297
+main-game/combat/helicopters.tsv	本体	战斗语音	TYGER直升机	74
+main-game/combat/challenge-mode.tsv	本体	战斗语音	挑战模式与模拟训练	125
+main-game/combat/death-screens.tsv	本体	战斗语音	死亡画面嘲讽	60
+main-game/archives/characters.tsv	本体	资料	人物档案	456
+main-game/archives/interview-tapes.tsv	本体	资料	访谈录音和电话留言	475
+main-game/archives/arkham-city-stories.tsv	本体	资料	阿卡姆之城故事	127
+main-game/archives/riddles.tsv	本体	资料	谜题	71
+main-game/archives/concept-art.tsv	本体	资料	概念图	88
+main-game/archives/names.tsv	本体	资料	人名和称呼	174
+main-game/gameplay/objectives.tsv	本体	玩法文字	目标和简介	140
+main-game/gameplay/side-objectives.tsv	本体	玩法文字	支线目标和简介	144
+main-game/gameplay/map.tsv	本体	玩法文字	地图和地名	347
+main-game/gameplay/hints.tsv	本体	玩法文字	操作提示和教学	369
+main-game/gameplay/loading-tips.tsv	本体	玩法文字	读盘和失败提示	163
+main-game/gameplay/gadgets.tsv	本体	玩法文字	装备	220
+main-game/gameplay/upgrades.tsv	本体	玩法文字	升级和招式	566
+main-game/gameplay/detective-mode.tsv	本体	玩法文字	侦探模式扫描	360
+main-game/gameplay/riddler-challenges.tsv	本体	玩法文字	谜语人挑战	299
+main-game/gameplay/challenges.tsv	本体	玩法文字	挑战模式	619
+main-game/gameplay/skins.tsv	本体	玩法文字	皮肤	22
+main-game/gameplay/devices.tsv	本体	玩法文字	抬头显示和各种仪器画面	409
+main-game/menus/menus.tsv	本体	菜单	菜单和弹窗	572
+main-game/menus/controls.tsv	本体	菜单	按键和操作	214
+main-game/menus/launcher.tsv	本体	菜单	电脑版启动器和安装程序	172
+main-game/menus/online-account.tsv	本体	菜单	WB账号和联网	97
+main-game/menus/saves-and-errors.tsv	本体	菜单	存档和报错	53
+dlc/catwoman-pack/story/story.tsv	DLC 猫女篇	主线剧情	剧情	278
+dlc/catwoman-pack/gameplay/objectives.tsv	DLC 猫女篇	玩法文字	目标和简介	17
+dlc/harley-quinns-revenge/story/story.tsv	DLC 哈莉·奎茵的复仇	主线剧情	剧情	484
+dlc/harley-quinns-revenge/archives/names.tsv	DLC 哈莉·奎茵的复仇	资料	人名和称呼	13
+dlc/harley-quinns-revenge/gameplay/objectives.tsv	DLC 哈莉·奎茵的复仇	玩法文字	目标和简介	16
+dlc/harley-quinns-revenge/gameplay/map.tsv	DLC 哈莉·奎茵的复仇	玩法文字	地图和地名	27
+dlc/harley-quinns-revenge/gameplay/hints.tsv	DLC 哈莉·奎茵的复仇	玩法文字	操作提示和教学	6
+dlc/harley-quinns-revenge/gameplay/loading-tips.tsv	DLC 哈莉·奎茵的复仇	玩法文字	读盘和失败提示	3
+dlc/harley-quinns-revenge/gameplay/devices.tsv	DLC 哈莉·奎茵的复仇	玩法文字	抬头显示和各种仪器画面	28
+dlc/harley-quinns-revenge/menus/menus.tsv	DLC 哈莉·奎茵的复仇	菜单	菜单和弹窗	2

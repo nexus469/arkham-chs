@@ -1,0 +1,197 @@
+# 潜行时罪犯喊话页的排法（逐组读过台词定的）。黑面具手下和普通罪犯用同一套编号：C 镇定、N 紧张、T 吓坏了、G 随时
+# key 后面是从台词编号里取场合的规则；五个声音同一场合的合在一起。其他写法见《阿卡姆骑士》民兵那份
+key ^PRED_(?:DLC_DS_)?[A-Z]+\d+(?:_FULL)?_(.+?)(?:_\d{3})?$
+= 连续喊话 | 多人对答，每一步各有数种说法，游戏随机选取一句，组合为一次对话。应答关系依内容配对。
+== 疑似发现异动
+有人惊叫: Confident_C001 Confident_C002 Nervous_N016
+他人询问情况: Confident_C004 Nervous_N042
+== 相互询问情况
+询问: Nervous_N097
+未发现目标，不耐烦: Nervous_N098
+未发现目标: Nervous_N091
+无异常: Nervous_N088
+回应: Nervous_N089 Nervous_N090
+== 失去目标，遭训斥
+失去目标者: Generic_G008
+他人责骂: Generic_G010
+== 两人险些相撞
+受惊者: Nervous_N140
+另一个: Nervous_N141
+== 商议分头或集体行动
+集体行动: Nervous_N010 Nervous_N087
+分头行动: Nervous_N086
+== 听见怪声，前往搜索
+镇定时：前往查看: Confident_C005
+镇定时：已发现: Confident_C006
+紧张时：前往查看: Nervous_N039
+紧张时：未发现: Nervous_N040 Nervous_N043
+紧张时：发现不明物体: Nervous_N044
+紧张时：认出为蝙蝠侠所为: Nervous_N041
+恐慌时：听见异响: Terrified_T037
+恐慌时：已发现: Terrified_T039
+恐慌时：认出为蝙蝠侠所为: Terrified_T038
+== 广播故障，前往修理
+镇定时：故障: Confident_TAN_DOWN
+镇定时：前往修理: Confident_TAN_FIX
+镇定时：已修复: Confident_TAN_FIXED
+紧张时: Nervous_TAN_*
+恐慌时：故障: Terrified_TAN_DOWN
+恐慌时：前往修理: Terrified_TAN_FIX
+恐慌时：已修复: Terrified_TAN_FIXED
+== 被粘胶困住
+紧张时：被粘住者: Nervous_GG_STUK
+紧张时：施救者: Nervous_GG_FREE
+恐慌时：被粘住者: Terrified_GG_STUK
+恐慌时：施救者: Terrified_GG_FREE
+== 有人从平台边缘被拽下
+被拽者: Generic_StartledTakedownLedge
+他人: Generic_StartledTakedownReply
+== 向同伙求救
+求救: Terrified_T177
+他人拒绝协助: Terrified_T035
+他人感到厌烦: Terrified_T055
+== 护甲兵轻视同伴
+护甲兵: Terrified_T052
+他人反驳: Terrified_T053
+= 听取头目广播之后 | 头目广播训斥之后，手下的回应。每句独立。
+== 头目：企鹅人
+镇定时: CockyPAResponse_Penguin_Bat
+紧张时: NervousPAResponse_Penguin_Bat
+恐慌时: TerrifiedPAResponse_Penguin_Bat
+== 头目：疯帽匠
+镇定时: CockyPAResponse_MadHatter_Bat
+紧张时: NervousPAResponse_MadHatter_Bat
+恐慌时: TerrifiedPAResponse_MadHatter_Bat
+== 头目：萤火虫
+镇定时: CockyPAResponse_Firefly_Bat
+紧张时: NervousPAResponse_Firefly_Bat
+恐慌时: TerrifiedPAResponse_Firefly_Bat
+== 广播通报有人倒下，查证属实
+紧张时: Nervous_N075
+= 镇定时 | 初始阶段，尚未重视蝙蝠侠。每句独立，游戏在对应场合随机播放一句。
+== 空闲时的自言自语
+日常: Confident_C003
+丧钟登场: Confident_C003DS
+== 目标消失，清点剩余人数
+剩余三人以上: Confident_C025
+剩余两人，状态镇定: Confident_C021
+剩余两人，心存疑虑: Confident_C022
+仅剩自己: Confident_C020
+= 紧张时 | 已知蝙蝠侠在场，或已有人倒下。每句独立，游戏在对应场合随机播放一句。
+== 自言自语
+担心: Nervous_N001 Nervous_N004 Nervous_N006
+猜测目标是否离开: Nervous_N002
+向暗处喊话: Nervous_N007
+形势恶化: Nervous_N065
+== 发现蝙蝠侠
+首次发现: Nervous_N045
+再次发现: Nervous_N051 Nervous_N055 Nervous_N049
+发现目标: Nervous_N056 Nervous_N058
+目标位于上方: Nervous_N018 Nervous_N023
+目标位于地板格栅下方: Nervous_N130
+已追上: Nervous_N011
+交战开始: Nervous_N017
+包抄: Nervous_N100
+== 失去目标
+目标消失: Nervous_N020 Nervous_N084
+其使用抓钩离开: Nervous_N082
+其跳下: Nervous_N080
+下令散开搜索: Nervous_N013
+== 疑似有动静
+质问来者: Nervous_N064
+确认无异常: Nervous_N063
+== 发现丧钟
+发现丧钟: Nervous_N045DS
+交战开始: Nervous_N017DS
+== 寻找岗位
+守卫该区域: Nervous_N009 Nervous_N062
+守卫门口: Nervous_N068
+门边无异常: Nervous_N076
+守卫桥梁: Nervous_N185
+桥上无异常: Nervous_N184
+== 有人倒下
+听见惨叫: Nervous_N025
+发现有人倒下，喊人: Nervous_N032 Nervous_N033 Nervous_N067
+唤醒倒地者: Nervous_N026
+有人被倒吊: Nervous_N029 Nervous_N034
+检查伤势: Nervous_N037 Nervous_N122
+自言自语: Nervous_N027 Nervous_N028
+嘲笑: Nervous_N121 Nervous_N127 Nervous_N128
+训斥他人: Nervous_N031 Nervous_N123
+放弃救助，散开搜索: Nervous_N035 Nervous_N036
+== 推断倒下原因
+坠落者: Nervous_N124
+被墙体爆炸波及: Nervous_N125 Nervous_N126
+触电: Nervous_N134
+== 被倒吊者
+自行喊话: Nervous_N030
+企图将其击落: Nervous_N190
+== 摧毁高处平台
+准备摧毁: Nervous_N103
+摧毁一处: Nervous_N104
+第一个: Nervous_NERV_shoot_vantage_1
+第二个: Nervous_NERV_shoot_vantage_2
+第三个: Nervous_NERV_shoot_vantage_3
+第四个: Nervous_NERV_shoot_vantage_4
+第五个: Nervous_NERV_shoot_vantage_5
+第六个: Nervous_NERV_shoot_vantage_6
+第七个: Nervous_NERV_shoot_vantage_7
+最后一个: Nervous_NERV_shoot_vantage_final
+== 被物体击中
+受击: Nervous_N038
+== 手榴弹与更换弹匣
+投掷手榴弹: Nervous_N102
+向通风口投掷: Nervous_N120
+更换弹匣: Nervous_N022
+干扰器重新打开: Nervous_JAM_FIXED
+== 墙体破损
+墙面出现破洞: Nervous_N070
+墙体在近处炸开: Nervous_N078
+= 恐慌时 | 仅剩数人。每句独立，游戏在对应场合随机播放一句。
+== 自言自语与求饶
+担心: Terrified_T001
+求饶: Terrified_T002 Terrified_T003
+不明所以: Terrified_T007
+仅剩一名护甲兵: Terrified_T054
+== 发现蝙蝠侠
+发现了: Terrified_T029
+受惊: Terrified_T013 Terrified_T014
+追击: Terrified_T008 Terrified_T009
+向其开枪: Terrified_T015 Terrified_T019
+惊呼其会飞: Terrified_T022
+失去目标: Terrified_T020
+其使用抓钩离开: Terrified_T032
+其跳下: Terrified_T030
+== 再有人倒下
+再有一个: Terrified_T026
+感叹其下手之重: Terrified_T057
+责怪同伴未协助: Terrified_T034
+剩余成员: Terrified_T036
+== 被物体击中
+受击: Terrified_T027
+反复发生: Terrified_T028
+墙体爆炸: Terrified_T040
+== 手榴弹与更换弹匣
+投掷手榴弹: Terrified_T041
+向通风口投掷: Terrified_T051
+更换弹匣: Terrified_T021
+干扰器重新打开: Terrified_JAM_FIXED
+== 挟持人质
+以人质要挟: Terrified_TAKE_HOST
+= 不限时机 | 不区分情绪状态。每句独立，游戏在对应场合随机播放一句。
+== 受击与被擒
+被抓住: Generic_G001 Generic_G002 Generic_G003 Generic_Startled
+被扼喉: Generic_StartledTakedownChoke
+被倒吊者要求放下: Generic_G004 Generic_G005
+== 烟雾
+发现烟雾: Generic_Smoke_activate Generic_Smoke_activate_male
+安抚同伴: Generic_Smoke_react
+借烟雾逃离: Generic_Smoke_escape
+== 灭火器爆炸
+第一次: Generic_Extinguisher_first
+第二次: Generic_Extinguisher_second
+== 枪械卡壳与投掷手榴弹后
+枪械卡壳: Generic_Weapon_jam
+手榴弹爆炸后: Generic_Grenade_flush_male
+== 获胜
+蝙蝠侠死亡: Generic_G006

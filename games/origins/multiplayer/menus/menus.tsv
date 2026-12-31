@@ -1,0 +1,814 @@
+id	scene	speaker	en	zh
+online/GFxUI/FrontEnd/CorruptSave	GFxUI/FrontEnd		CORRUPT SAVE!	存档损坏！
+online/GFxUI/FrontEnd/Menu_Start	GFxUI/FrontEnd		PRESS START	按下开始键
+online/GFxUI/FrontEnd/SaveGame1	GFxUI/FrontEnd		SAVED GAME 1	存档 1
+online/GFxUI/FrontEnd/SaveGame2	GFxUI/FrontEnd		SAVED GAME 2	存档 2
+online/GFxUI/FrontEnd/SaveGame3	GFxUI/FrontEnd		SAVED GAME 3	存档 3
+online/GFxUI/FrontEnd/SaveGame4	GFxUI/FrontEnd		SAVED GAME 4	存档 4
+online/GFxUI/FrontEnd/SaveGameSelect	GFxUI/FrontEnd		SAVED GAME SELECT	选择存档
+online/GFxUI/FrontEnd/StartNewGame	GFxUI/FrontEnd		EMPTY	空
+online/GFxUI/Global/__Away	GFxUI/Global		(Away)	（反方向）
+online/GFxUI/Global/__Hold	GFxUI/Global		(Hold)	（按住）
+online/GFxUI/Global/__Release	GFxUI/Global		(Release)	（松开）
+online/GFxUI/Global/__SameTime	GFxUI/Global		(At The Same Time)	（同时）
+online/GFxUI/Global/__Tap	GFxUI/Global		(Tap)	（按一下）
+online/GFxUI/Global/__TapAndHold	GFxUI/Global		(Double Tap Then Hold)	（按两下后按住）
+online/GFxUI/Global/__TimesTwo	GFxUI/Global		(x2)	(x2)
+online/GFxUI/Global/Loading	GFxUI/Global		Loading...	载入中……
+online/GFxUI/LiveLan/FindingServers	GFxUI/LiveLan		Searching for games...	正在搜索游戏……
+online/GFxUI/LiveLan/GameStart	GFxUI/LiveLan		Start	开始
+online/GFxUI/LiveLan/NoServers	GFxUI/LiveLan		No joinable games detected.	没有找到可加入的游戏。
+online/GFxUI/Loading/Institute	GFxUI/Loading		INSTITUTE FOR THE CRIMINALLY INSANE	精神失常罪犯收容所
+online/GFxUI/Loading/ObjectivesTitle	GFxUI/Loading		CURRENT OBJECTIVES:	当前目标：
+online/GFxUI/Months/1	GFxUI/Months		January	一月
+online/GFxUI/Months/10	GFxUI/Months		October	十月
+online/GFxUI/Months/11	GFxUI/Months		November	十一月
+online/GFxUI/Months/12	GFxUI/Months		December	十二月
+online/GFxUI/Months/2	GFxUI/Months		February	二月
+online/GFxUI/Months/3	GFxUI/Months		March	三月
+online/GFxUI/Months/4	GFxUI/Months		April	四月
+online/GFxUI/Months/5	GFxUI/Months		May	五月
+online/GFxUI/Months/6	GFxUI/Months		June	六月
+online/GFxUI/Months/7	GFxUI/Months		July	七月
+online/GFxUI/Months/8	GFxUI/Months		August	八月
+online/GFxUI/Months/9	GFxUI/Months		September	九月
+online/GFxUI/Options/AcceptAndContinue	GFxUI/Options		Accept and Continue	接受并继续
+online/GFxUI/Options/Continue	GFxUI/Options		Continue	继续
+online/GFxUI/Options/ForgotPassword	GFxUI/Options		Forgot password	忘记密码
+online/GFxUI/Options/NewWBID	GFxUI/Options		This is a new WBID	这是新的WBID
+online/GFxUI/Options/ReadEULA	GFxUI/Options		Read EULA	阅读最终用户许可协议
+online/GFxUI/Options/ReadPrivacyPolicy	GFxUI/Options		Read Privacy Policy	阅读隐私政策
+online/GFxUI/Options/ReadTermsService	GFxUI/Options		Read Terms of Service	阅读服务条款
+online/GFxUI/Options/ReEnter	GFxUI/Options		Re-enter email and password	重新输入邮箱和密码
+online/GFxUI/PopUpMsg/CorruptSaveMessage	GFxUI/PopUpMsg		The save game is corrupt. Please delete it.	存档已损坏。请将其删除。
+online/GFxUI/PopUpMsg/CorruptSaveMessage2	GFxUI/PopUpMsg		The save game is corrupt.	存档已损坏。
+online/GFxUI/PopUpMsg/CorruptSaveMessage2Overwrite	GFxUI/PopUpMsg		Would you like to overwrite the corrupt save?	要覆盖损坏的存档吗？
+online/GFxUI/PopUpMsg/DeleteSaveGameMessage	GFxUI/PopUpMsg		Are you sure that you wish to delete that save game?	确定要删除该存档吗？
+online/GFxUI/PopUpMsg/ExitFrontendYN	GFxUI/PopUpMsg		All unsaved progress will be lost. Are you sure you want to quit the current game?	所有未保存的进度都将丢失。确定要退出当前游戏吗？
+online/GFxUI/PopUpMsg/InsufficientFreespaceMessage	GFxUI/PopUpMsg		Insufficient freespace.	可用空间不足。
+online/GFxUI/PopUpMsg/InviteForOtherPlayer	GFxUI/PopUpMsg		Accepting this invite will return you to the title screen. All unsaved progress will be lost. Are you sure you want to continue?	接受此邀请会返回标题画面。所有未保存的进度都将丢失。确定要继续吗？
+online/GFxUI/PopUpMsg/NewGamePlus	GFxUI/PopUpMsg		NEW GAME PLUS UNLOCKED!	新游戏+已解锁！
+online/GFxUI/PopUpMsg/NewGamePlus_AltOutfit	GFxUI/PopUpMsg		ALTERNATIVE BATMAN OUTFITS	蝙蝠侠替换服装
+online/GFxUI/PopUpMsg/NewGamePlus_AltOutfit_Info	GFxUI/PopUpMsg		Any downloaded alternative Batman outfits can now be worn in the Main Story mode and New Game Plus. Choose your alternative outfit after continuing your game from the Main Menu.	已下载的蝙蝠侠替换服装，现在可以在主线故事模式和新游戏+中穿戴。从主菜单继续游戏后，即可选择替换服装。
+online/GFxUI/PopUpMsg/NewGamePlusInfo	GFxUI/PopUpMsg		Take on the story mode again but this time armed with every gadget and upgrade you have already collected. However, you're going to need them, as this is the ultimate challenge, with tough new enemy configurations, and faster, better armed enemies right from the start.\n\nIMPORTANT: New Game Plus is a separate mode accessed from the Main Menu and does NOT affect the progress of your original game. XP, upgrades, and gadgets are shared between both modes.	带着已收集的所有装备和升级，再次挑战故事模式。你会用得上它们的，因为这是终极挑战：全新的强悍敌人配置，而且敌人从一开始就更快，武器也更精良。\n\n重要提示：新游戏+是从主菜单进入的独立模式，“不会”影响原有游戏的进度。两种模式共享经验值、升级和装备。
+online/GFxUI/PopUpMsg/NewGamePlusInfo2	GFxUI/PopUpMsg		Take on the story mode again but this time armed with every gadget and upgrade you have already collected. However, you're going to need them, as this is the ultimate challenge, with no counter icons, tough new enemy configurations, and faster, better armed enemies right from the start.\n\nIMPORTANT: New Game Plus is a separate mode accessed from the Main Menu and does NOT affect the progress of your original game. XP, upgrades, gadgets and Riddler trophies are shared between both modes.	带着已收集的所有装备和升级，再次挑战故事模式。你会用得上它们的，因为这是终极挑战：没有反击图标，有全新的强悍敌人配置，而且敌人从一开始就更快，武器也更精良。\n\n重要提示：新游戏+是从主菜单进入的独立模式，“不会”影响原有游戏的进度。两种模式共享经验值、升级、装备和谜语人奖杯。
+online/GFxUI/PopUpMsg/NoServers	GFxUI/PopUpMsg		No joinable games detected.	没有找到可加入的游戏。
+online/GFxUI/PopUpMsg/RestartCampaignYN	GFxUI/PopUpMsg		Any medals gained in this challenge will be lost. Are you sure you want to restart from the beginning of this challenge?	在本次挑战中获得的奖牌都将丢失。确定要从头重新开始本次挑战吗？
+online/GFxUI/PopUpMsg/RestartYN	GFxUI/PopUpMsg		All unsaved progress will be lost. Are you sure you want to restart from the last checkpoint?	所有未保存的进度都将丢失。确定要从上一个检查点重新开始吗？
+online/GFxUI/PopUpMsg/SelectDifficulty	GFxUI/PopUpMsg		Please choose a difficulty level.	请选择难度。
+online/GFxUI/Progress/CurrentStatus	GFxUI/Progress		Current Status:	当前状态：
+online/GFxUI/Progress/LastLocation	GFxUI/Progress		Last Known Location:	最后已知位置：
+online/GFxUI/Progress/ViewBio	GFxUI/Progress		View Bio	查看人物档案
+online/GFxUI/Prompt/ACCEPT	GFxUI/Prompt		Accept	接受
+online/GFxUI/Prompt/Actions	GFxUI/Prompt		Actions	动作
+online/GFxUI/Prompt/Adjust	GFxUI/Prompt		Adjust	调整
+online/GFxUI/Prompt/Apply	GFxUI/Prompt		Apply	应用
+online/GFxUI/Prompt/Back	GFxUI/Prompt		Back	返回
+online/GFxUI/Prompt/Buy	GFxUI/Prompt		Buy	购买
+online/GFxUI/Prompt/BuyCurrencyPC	GFxUI/Prompt		Steam Store	Steam商店
+online/GFxUI/Prompt/BuyCurrencyPS3	GFxUI/Prompt		PlayStation®Store	PlayStation®Store
+online/GFxUI/Prompt/BuyCurrencyXbox	GFxUI/Prompt		Xbox LIVE Marketplace	Xbox LIVE市场
+online/GFxUI/Prompt/Cancel	GFxUI/Prompt		Back	返回
+online/GFxUI/Prompt/ChangeColour	GFxUI/Prompt		Change Color	更改颜色
+online/GFxUI/Prompt/Close	GFxUI/Prompt		Close	关闭
+online/GFxUI/Prompt/Consumables	GFxUI/Prompt		Consumables	消耗品
+online/GFxUI/Prompt/Continue	GFxUI/Prompt		Continue	继续
+online/GFxUI/Prompt/Cycle	GFxUI/Prompt		Cycle	切换
+online/GFxUI/Prompt/CycleWeapon	GFxUI/Prompt		Cycle Weapon	切换武器
+online/GFxUI/Prompt/Delete	GFxUI/Prompt		Delete	删除
+online/GFxUI/Prompt/ExitSession	GFxUI/Prompt		Exit Session	结束本次游戏
+online/GFxUI/Prompt/Filter	GFxUI/Prompt		Change Filter	更换筛选
+online/GFxUI/Prompt/GamerTag	GFxUI/Prompt		Gamer card	玩家卡
+online/GFxUI/Prompt/Leaderboard	GFxUI/Prompt		Leaderboard	排行榜
+online/GFxUI/Prompt/Loadout	GFxUI/Prompt		Loadout	配装
+online/GFxUI/Prompt/Map	GFxUI/Prompt		Map	地图
+online/GFxUI/Prompt/MapChange	GFxUI/Prompt		Change Map	更换地图
+online/GFxUI/Prompt/MapDetails	GFxUI/Prompt		Campaign Details	战役详情
+online/GFxUI/Prompt/Move	GFxUI/Prompt		Move	移动
+online/GFxUI/Prompt/Movement	GFxUI/Prompt		Movement	移动
+online/GFxUI/Prompt/MutePlayer	GFxUI/Prompt		Mute Player	将玩家静音
+online/GFxUI/Prompt/NextScreen	GFxUI/Prompt		Next Screen	下一屏
+online/GFxUI/Prompt/OptIn	GFxUI/Prompt		Opt In	加入
+online/GFxUI/Prompt/OptOut	GFxUI/Prompt		Opt Out	退出
+online/GFxUI/Prompt/Play	GFxUI/Prompt		Play	播放
+online/GFxUI/Prompt/PlayerMenu	GFxUI/Prompt		Player Menu	玩家菜单
+online/GFxUI/Prompt/PrevScreen	GFxUI/Prompt		Previous Screen	上一屏
+online/GFxUI/Prompt/ReadyUp	GFxUI/Prompt		Ready up	准备就绪
+online/GFxUI/Prompt/Reset	GFxUI/Prompt		Defaults	默认设置
+online/GFxUI/Prompt/Scroll	GFxUI/Prompt		Scroll	滚动
+online/GFxUI/Prompt/Select	GFxUI/Prompt		Select	选择
+online/GFxUI/Prompt/SelectSkin	GFxUI/Prompt		Select Skin	选择皮肤
+online/GFxUI/Prompt/Show	GFxUI/Prompt		Show	显示
+online/GFxUI/Prompt/Skip	GFxUI/Prompt		Skip	跳过
+online/GFxUI/Prompt/StartGame	GFxUI/Prompt		Start Game	开始游戏
+online/GFxUI/Prompt/TUT_VO_01_BUTT_01_CMDSTR_0	GFxUI/Prompt		Toggle Detective Vision	开关侦探模式
+online/GFxUI/Prompt/TUT_VO_02_BUTT_01_CMDSTR_0	GFxUI/Prompt		HOLD to sprint	按住冲刺
+online/GFxUI/Prompt/TUT_VO_02_BUTT_02_CMDSTR_0	GFxUI/Prompt		HOLD to crouch	按住蹲下
+online/GFxUI/Prompt/TUT_VO_02_BUTT_03_CMDSTR_1	GFxUI/Prompt		Enter and exit grates	进入和离开格栅
+online/GFxUI/Prompt/TUT_VO_03_BUTT_01_CMDSTR_0	GFxUI/Prompt		Quick throw Batarang	快速投掷蝙蝠镖
+online/GFxUI/Prompt/TUT_VO_03_BUTT_02_CMDSTR_0	GFxUI/Prompt		then	然后
+online/GFxUI/Prompt/TUT_VO_03_BUTT_02_CMDSTR_1	GFxUI/Prompt		Aim and throw Batarang	瞄准并投掷蝙蝠镖
+online/GFxUI/Prompt/TUT_VO_04_BUTT_01_CMDSTR_0	GFxUI/Prompt		Takedown unaware enemy	击倒毫无察觉的敌人
+online/GFxUI/Prompt/TUT_VO_05_BUTT_01_CMDSTR_1	GFxUI/Prompt		Takedown prone enemies	击倒倒地的敌人
+online/GFxUI/Prompt/TUT_VO_06_BUTT_01_CMDSTR_0	GFxUI/Prompt		Melee strike	近战打击
+online/GFxUI/Prompt/TUT_VO_07_BUTT_01_CMDSTR_0	GFxUI/Prompt		Toggle Enhanced Vision	开关增强视野
+online/GFxUI/Prompt/TUT_VO_08_BUTT_01_CMDSTR_0	GFxUI/Prompt		sprint	冲刺
+online/GFxUI/Prompt/TUT_VO_08_BUTT_02_CMDSTR_0	GFxUI/Prompt		sprint	冲刺
+online/GFxUI/Prompt/TUT_VO_09_BUTT_01_CMDSTR_0	GFxUI/Prompt		sprint	冲刺
+online/GFxUI/Prompt/TUT_VO_09_BUTT_02_CMDSTR_0	GFxUI/Prompt		x2 evade roll	x2 闪避翻滚
+online/GFxUI/Prompt/TUT_VO_09_BUTT_03_CMDSTR_1	GFxUI/Prompt		quick turn	快速转身
+online/GFxUI/Prompt/TUT_VO_10_BUTT_01_CMDSTR_0	GFxUI/Prompt		Cannot Takedown	无法击倒
+online/GFxUI/Prompt/TUT_VO_11_BUTT_01_CMDSTR_0	GFxUI/Prompt		Switch weapon	切换武器
+online/GFxUI/Prompt/TUT_VO_11_BUTT_02_CMDSTR_0	GFxUI/Prompt		HOLD to resupply	按住补充弹药
+online/GFxUI/Prompt/TUT_VO_12_BUTT_01_CMDSTR_0	GFxUI/Prompt		Enter and exit cover	进入和离开掩体
+online/GFxUI/Prompt/TUT_VO_12_BUTT_01b_CMDSTR_0	GFxUI/Prompt		UP +	向上 +
+online/GFxUI/Prompt/TUT_VO_12_BUTT_01b_CMDSTR_1	GFxUI/Prompt		Vault over cover	翻越掩体
+online/GFxUI/Prompt/TUT_VO_13_BUTT_01_CMDSTR_0	GFxUI/Prompt		Throw grenade	投掷手榴弹
+online/GFxUI/Prompt/TUT_VO_14_BUTT_01_CMDSTR_0	GFxUI/Prompt		Melee strike	近战打击
+online/GFxUI/Prompt/TUT_VO_15_BUTT_01_CMDSTR_0	GFxUI/Prompt		HOLD to glide	按住滑翔
+online/GFxUI/Prompt/TUT_VO_15_BUTT_02_CMDSTR_0	GFxUI/Prompt		steer during glide	滑翔时操控方向
+online/GFxUI/Prompt/TUT_VO_16_BUTT_01_CMDSTR_0	GFxUI/Prompt		Glide Kick	滑翔踢
+online/GFxUI/Prompt/TUT_VO_16_BUTT_02_CMDSTR_0	GFxUI/Prompt		HOLD to speed up Glide Kick	按住加快滑翔踢
+online/GFxUI/Prompt/TUT_VO_17_BUTT_01_CMDSTR_0	GFxUI/Prompt		HOLD to remain hanging	按住保持悬挂
+online/GFxUI/Prompt/TUT_VO_17_BUTT_02_CMDSTR_0	GFxUI/Prompt		Takedown	击倒
+online/GFxUI/Prompt/TUT_VO_18_BUTT_01_CMDSTR_1	GFxUI/Prompt		Quickfire Scrambler	速射扰频器
+online/GFxUI/Prompt/TUT_VO_19_BUTT_01_CMDSTR_0	GFxUI/Prompt		x2 select Smoke Pellet.	x2 选择烟雾弹。
+online/GFxUI/Prompt/TUT_VO_19_BUTT_02_CMDSTR_0	GFxUI/Prompt		HOLD +	按住 +
+online/GFxUI/Prompt/TUT_VO_19_BUTT_02_CMDSTR_1	GFxUI/Prompt		aim and throw Smoke Pellet	瞄准并投掷烟雾弹
+online/GFxUI/Prompt/TUT_VO_20_BUTT_01_CMDSTR_0	GFxUI/Prompt		while sprinting to slide	冲刺时滑铲
+online/GFxUI/Prompt/TUT_VO_20_BUTT_02_CMDSTR_1	GFxUI/Prompt		Ground Takedown	地面击倒
+online/GFxUI/Prompt/TUT_VO_20_BUTT_03_CMDSTR_0	GFxUI/Prompt		while sprinting for leaping attack	冲刺时跳跃攻击
+online/GFxUI/Prompt/TUT_VO_20_BUTT_04_CMDSTR_1	GFxUI/Prompt		Ground Takedown	地面击倒
+online/GFxUI/Prompt/TUT_VO_21_BUTT_01_CMDSTR_0	GFxUI/Prompt		stun attack	击晕攻击
+online/GFxUI/Prompt/TUT_VO_21_BUTT_02_CMDSTR_0	GFxUI/Prompt		use grapnel gun	使用抓钩枪
+online/GFxUI/Prompt/TUT_VO_21_BUTT_03_CMDSTR_0	GFxUI/Prompt		stun attack	击晕攻击
+online/GFxUI/Prompt/TUT_VO_21_BUTT_04_CMDSTR_0	GFxUI/Prompt		Takedown	击倒
+online/GFxUI/Prompt/TUT_VO_22_BUTT_01_CMDSTR_1	GFxUI/Prompt		reverse Batarang / Shuriken	回旋蝙蝠镖 / 手里剑
+online/GFxUI/Prompt/TUT_VO_23_BUTT_01_CMDSTR_0	GFxUI/Prompt		select Explosive Gel	选择爆炸凝胶
+online/GFxUI/Prompt/TUT_VO_23_BUTT_02_CMDSTR_0	GFxUI/Prompt		HOLD +	按住 +
+online/GFxUI/Prompt/TUT_VO_23_BUTT_02_CMDSTR_1	GFxUI/Prompt		apply Explosive Gel	喷涂爆炸凝胶
+online/GFxUI/Prompt/TUT_VO_23_BUTT_03_CMDSTR_1	GFxUI/Prompt		detonate Explosive Gel	引爆爆炸凝胶
+online/GFxUI/Prompt/TUT_VO_23_BUTT_04_CMDSTR_1	GFxUI/Prompt		Quickfire Explosive Gel	速射爆炸凝胶
+online/GFxUI/Prompt/TUT_VO_24_BUTT_01_CMDSTR_0	GFxUI/Prompt		Select Explosive Batarang	选择爆炸蝙蝠镖
+online/GFxUI/Prompt/TUT_VO_24_BUTT_02_CMDSTR_0	GFxUI/Prompt		HOLD +	按住 +
+online/GFxUI/Prompt/TUT_VO_24_BUTT_02_CMDSTR_1	GFxUI/Prompt		aim and throw Explosive Batarang	瞄准并投掷爆炸蝙蝠镖
+online/GFxUI/Prompt/TUT_VO_25_BUTT_01_CMDSTR_0	GFxUI/Prompt		x2 select Cluster Batarang	x2 选择集束蝙蝠镖
+online/GFxUI/Prompt/TUT_VO_25_BUTT_02_CMDSTR_0	GFxUI/Prompt		HOLD +	按住 +
+online/GFxUI/Prompt/TUT_VO_25_BUTT_02_CMDSTR_1	GFxUI/Prompt		HOLD aim and lock onto target	按住瞄准并锁定目标
+online/GFxUI/Prompt/TUT_VO_25_BUTT_03_CMDSTR_0	GFxUI/Prompt		RELEASE once locked on to throw Cluster Batarang	锁定后松开，投掷集束蝙蝠镖
+online/GFxUI/Prompt/TUT_VO_26_BUTT_01_CMDSTR_0	GFxUI/Prompt		select Zip Kick	选择飞索踢
+online/GFxUI/Prompt/TUT_VO_26_BUTT_02_CMDSTR_0	GFxUI/Prompt		HOLD +	按住 +
+online/GFxUI/Prompt/TUT_VO_26_BUTT_02_CMDSTR_1	GFxUI/Prompt		aim and launch Zip Kick	瞄准并发射飞索踢
+online/GFxUI/Prompt/TUT_VO_26_BUTT_03_CMDSTR_1	GFxUI/Prompt		Quickfire Zip Kick	速射飞索踢
+online/GFxUI/Prompt/TUT_VO_27_BUTT_01_CMDSTR_0	GFxUI/Prompt		select Bullet Shield	选择防弹盾
+online/GFxUI/Prompt/TUT_VO_27_BUTT_02_CMDSTR_0	GFxUI/Prompt		HOLD raise Bullet Shield	按住举起防弹盾
+online/GFxUI/Prompt/TUT_VO_27_BUTT_03_CMDSTR_0	GFxUI/Prompt		while Bullet Shield is raised to Shield Bash	举起防弹盾时施展盾牌猛击
+online/GFxUI/Prompt/TUT_VO_28_BUTT_01_CMDSTR_0	GFxUI/Prompt		or	或
+online/GFxUI/Prompt/TUT_VO_28_BUTT_01_CMDSTR_1	GFxUI/Prompt		to trigger Dual Wield	启用双持
+online/GFxUI/Prompt/TUT_VO_28_BUTT_02_CMDSTR_0	GFxUI/Prompt		to cancel Dual Wield	取消双持
+online/GFxUI/Prompt/TUT_VO_29_BUTT_01_CMDSTR_0	GFxUI/Prompt		or	或
+online/GFxUI/Prompt/TUT_VO_29_BUTT_01_CMDSTR_1	GFxUI/Prompt		to place Surprise! You're Dead!	安放“惊喜！你死了！”
+online/GFxUI/Prompt/TUT_VO_30_BUTT_01_CMDSTR_0	GFxUI/Prompt		or	或
+online/GFxUI/Prompt/TUT_VO_30_BUTT_01_CMDSTR_1	GFxUI/Prompt		launch RC Airship Bomb	发射遥控飞艇炸弹
+online/GFxUI/Prompt/TUT_VO_30_BUTT_02_CMDSTR_0	GFxUI/Prompt		or	或
+online/GFxUI/Prompt/TUT_VO_30_BUTT_02_CMDSTR_1	GFxUI/Prompt		steer	操控方向
+online/GFxUI/Prompt/TUT_VO_30_BUTT_03_CMDSTR_0	GFxUI/Prompt		speed boost	加速
+online/GFxUI/Prompt/TUT_VO_30_BUTT_04_CMDSTR_0	GFxUI/Prompt		slow down	减速
+online/GFxUI/Prompt/TUT_VO_30_BUTT_05_CMDSTR_0	GFxUI/Prompt		detonate	引爆
+online/GFxUI/Prompt/TUT_VO_31_BUTT_01_CMDSTR_0	GFxUI/Prompt		or	或
+online/GFxUI/Prompt/TUT_VO_31_BUTT_01_CMDSTR_1	GFxUI/Prompt		select Tactical Dart	选择战术飞镖
+online/GFxUI/Prompt/TUT_VO_31_BUTT_02_CMDSTR_0	GFxUI/Prompt		fire Tactical Dart	发射战术飞镖
+online/GFxUI/Prompt/TUT_VO_32_BUTT_01_CMDSTR_0	GFxUI/Prompt		or	或
+online/GFxUI/Prompt/TUT_VO_32_BUTT_01_CMDSTR_1	GFxUI/Prompt		to use Ultrasonic Pulse	使用超声波脉冲
+online/GFxUI/Prompt/TUT_VO_33_BUTT_01_CMDSTR_0	GFxUI/Prompt		or	或
+online/GFxUI/Prompt/TUT_VO_33_BUTT_01_CMDSTR_1	GFxUI/Prompt		launch UAV	发射无人机
+online/GFxUI/Prompt/TUT_VO_33_BUTT_02_CMDSTR_0	GFxUI/Prompt		turn and tilt	转向和倾斜
+online/GFxUI/Prompt/TUT_VO_33_BUTT_03_CMDSTR_0	GFxUI/Prompt		move and strafe	移动和平移
+online/GFxUI/Prompt/TUT_VO_33_BUTT_04_CMDSTR_0	GFxUI/Prompt		ascend	上升
+online/GFxUI/Prompt/TUT_VO_33_BUTT_05_CMDSTR_0	GFxUI/Prompt		descend	下降
+online/GFxUI/Prompt/TUT_VO_33_BUTT_06_CMDSTR_0	GFxUI/Prompt		HOLD fire	按住开火
+online/GFxUI/Prompt/TUT_VO_34_BUTT_01_CMDSTR_0	GFxUI/Prompt		Melee strike	近战打击
+online/GFxUI/Prompt/TUT_VO_34_BUTT_02_CMDSTR_0	GFxUI/Prompt		Execution	处决
+online/GFxUI/Prompt/TUT_VO_34_BUTT_03_CMDSTR_0	GFxUI/Prompt		Throw held victim	扔出抓住的敌人
+online/GFxUI/Prompt/TUT_VO_35_BUTT_01_CMDSTR_0	GFxUI/Prompt		HOLD +	按住 +
+online/GFxUI/Prompt/TUT_VO_35_BUTT_01_CMDSTR_1	GFxUI/Prompt		aim and fire Rocket Launcher	瞄准并发射火箭发射器
+online/GFxUI/Prompt/TUT_VO_36_BUTT_01_CMDSTR_0	GFxUI/Prompt		switch weapon	切换武器
+online/GFxUI/Prompt/TUT_VO_39_BUTT_01_CMDSTR_0	GFxUI/Prompt		Place Scrambler	安放扰频器
+online/GFxUI/Prompt/UnmutePlayer	GFxUI/Prompt		Unmute Player	取消玩家静音
+online/GFxUI/Prompt/ViewPlayerInfo	GFxUI/Prompt		View Player Info	查看玩家信息
+online/GFxUI/SpectatorCam/Mode_Auto	GFxUI/SpectatorCam		/A/ Auto Cam	/A/ 自动镜头
+online/GFxUI/SpectatorCam/Mode_Focus	GFxUI/SpectatorCam		/F/ Focus Cam	/F/ 聚焦镜头
+online/GFxUI/SpectatorCam/Mode_Manual	GFxUI/SpectatorCam		/M/ Manual Cam	/M/ 手动镜头
+online/GFxUI/Titles/Confirm	GFxUI/Titles		Confirm	确认
+online/GFxUI/Titles/WBID	GFxUI/Titles		WBID	WBID
+online/GFxUI/ToolTip/AmbientOcclusionDX11Enhanced	GFxUI/ToolTip		Generate high-contrast flicker-free ambient occlusion effects. (Single player only)	生成高对比度、无闪烁的环境光遮蔽效果（仅限单人游戏）。
+online/GFxUI/ToolTip/AmbientOcclusionNormal	GFxUI/ToolTip		Add realism to lighting.	让光照更加逼真。
+online/GFxUI/ToolTip/AmbientOcclusionOff	GFxUI/ToolTip		Deactivate to improve performance.	关闭可提高性能。
+online/GFxUI/ToolTip/AntiAliasingFXAAHigh	GFxUI/ToolTip		Improve image quality with usually less impact on performance than MSAA.	提高图像质量，对性能的影响通常比MSAA小。
+online/GFxUI/ToolTip/AntiAliasingFXAALow	GFxUI/ToolTip		Improve image quality with usually less impact on performance than MSAA.	提高图像质量，对性能的影响通常比MSAA小。
+online/GFxUI/ToolTip/AntiAliasingMSAA2	GFxUI/ToolTip		Improve image quality.	提高图像质量。
+online/GFxUI/ToolTip/AntiAliasingMSAA4	GFxUI/ToolTip		Improve image quality.	提高图像质量。
+online/GFxUI/ToolTip/AntiAliasingMSAA8	GFxUI/ToolTip		Improve image quality.	提高图像质量。
+online/GFxUI/ToolTip/AntiAliasingOff	GFxUI/ToolTip		Deactivate to improve performance.	关闭可提高性能。
+online/GFxUI/ToolTip/AntiAliasingTXAAHigh	GFxUI/ToolTip		Combine 4xMSAA with a high-efficiency high-quality temporal filter to produce smooth edges on objects and characters. (Single player only)	将4xMSAA与高效、高质量的时域滤波器结合，让物体和角色的边缘平滑（仅限单人游戏）。
+online/GFxUI/ToolTip/AntiAliasingTXAALow	GFxUI/ToolTip		Combine 2xMSAA with a high-efficiency high-quality temporal filter to produce smooth edges on objects and characters. (Single player only)	将2xMSAA与高效、高质量的时域滤波器结合，让物体和角色的边缘平滑（仅限单人游戏）。
+online/GFxUI/ToolTip/DepthOfFieldDX11Enhanced	GFxUI/ToolTip		Generate high-impact depth-of-field and Bokeh effects. (Single player only)	生成强烈的景深和散景效果（仅限单人游戏）。
+online/GFxUI/ToolTip/DepthOfFieldNormal	GFxUI/ToolTip		Use basic depth of field.	使用基本景深。
+online/GFxUI/ToolTip/DepthOfFieldOff	GFxUI/ToolTip		Deactivate to improve performance.	关闭可提高性能。
+online/GFxUI/ToolTip/DistortionOff	GFxUI/ToolTip		Deactivate to improve performance.	关闭可提高性能。
+online/GFxUI/ToolTip/DistortionOn	GFxUI/ToolTip		Activate distortion to improve visual quality.	启用扭曲效果，提高画质。
+online/GFxUI/ToolTip/DynamicShadowsDX11Enhanced	GFxUI/ToolTip		Generate high-quality realistic soft character shadows with dynamically variable edge softness. (Single player only)	生成高质量、逼真的角色柔和阴影，边缘柔和度动态变化（仅限单人游戏）。
+online/GFxUI/ToolTip/DynamicShadowsNormal	GFxUI/ToolTip		Generate character shadows.	生成角色阴影。
+online/GFxUI/ToolTip/DynamicShadowsOff	GFxUI/ToolTip		Deactivate to improve performance.	关闭可提高性能。
+online/GFxUI/ToolTip/FullscreenNo	GFxUI/ToolTip		Revert to window-mode.	恢复窗口模式。
+online/GFxUI/ToolTip/FullscreenYes	GFxUI/ToolTip		View the game fullscreen.	全屏显示游戏。
+online/GFxUI/ToolTip/GeometryDetailDX11Enhanced	GFxUI/ToolTip		Add fine detail to Batman’s cape and enhance the appearance of features in fallen snow, such as footprints and drifts. (Single player only)	为蝙蝠侠的披风增添精细的细节，并改善积雪表面的效果，例如脚印和雪堆（仅限单人游戏）。
+online/GFxUI/ToolTip/GeometryDetailNormal	GFxUI/ToolTip		Use normal geometry detail.	使用普通几何细节。
+online/GFxUI/ToolTip/HardwarePhysxHigh	GFxUI/ToolTip		Use PhysX™ technology to enable interactive paper debris, banners, steam, smoke, and snow. (Single player only)	使用PhysX™技术，启用可互动的纸屑、横幅、蒸汽、烟雾和雪（仅限单人游戏）。
+online/GFxUI/ToolTip/HardwarePhysxNormal	GFxUI/ToolTip		Use PhysX™ technology to enable interactive paper debris and banners. (Single player only)	使用PhysX™技术，启用可互动的纸屑和横幅（仅限单人游戏）。
+online/GFxUI/ToolTip/HardwarePhysxOff	GFxUI/ToolTip		Deactivate to improve performance.	关闭可提高性能。
+online/GFxUI/ToolTip/LensFlaresOff	GFxUI/ToolTip		Deactivate to improve performance.	关闭可提高性能。
+online/GFxUI/ToolTip/LensFlaresOn	GFxUI/ToolTip		Activate lens flare to improve visual quality.	启用镜头光晕，提高画质。
+online/GFxUI/ToolTip/LightShaftsOff	GFxUI/ToolTip		Deactivate to improve performance.	关闭可提高性能。
+online/GFxUI/ToolTip/LightShaftsOn	GFxUI/ToolTip		Activate light shaft to improve visual quality.	启用光束，提高画质。
+online/GFxUI/ToolTip/MotionBlurOff	GFxUI/ToolTip		Deactivate to improve performance.	关闭可提高性能。
+online/GFxUI/ToolTip/MotionBlurOn	GFxUI/ToolTip		Activate motion blur to improve visual quality while moving and turning.	启用动态模糊，提高移动和转身时的画质。
+online/GFxUI/ToolTip/ReflectionsOff	GFxUI/ToolTip		Deactivate to improve performance.	关闭可提高性能。
+online/GFxUI/ToolTip/ReflectionsOn	GFxUI/ToolTip		Activate reflection to improve visual quality.	启用反射，提高画质。
+online/GFxUI/ToolTip/Resolution	GFxUI/ToolTip		Increase or decrease the resolution for higher visual quality or greater performance.	提高或降低分辨率，以获得更高的画质或更好的性能。
+online/GFxUI/ToolTip/VSyncOff	GFxUI/ToolTip		Deactivate to improve performance.	关闭可提高性能。
+online/GFxUI/ToolTip/VSyncOn	GFxUI/ToolTip		Reduce screen tearing.	减少画面撕裂。
+online/GFxUI/UI/BuyCurrency	GFxUI/UI		Buy Arkham Credits	购买阿卡姆点数
+online/GFxUI/UI/Cancel	GFxUI/UI		Cancel	取消
+online/GFxUI/UI/Choose	GFxUI/UI		Choose Device	选择设备
+online/GFxUI/UI/Close	GFxUI/UI		Close	关闭
+online/GFxUI/UI/ConfirmDelete	GFxUI/UI		Are you sure you wish to delete this Save Game?	确定要删除此存档吗？
+online/GFxUI/UI/Continue	GFxUI/UI		Continue	继续
+online/GFxUI/UI/ContinueWithPurchase	GFxUI/UI		Continue with purchase	继续购买
+online/GFxUI/UI/ControlConfig	GFxUI/UI		Controller Configuration	手柄配置
+online/GFxUI/UI/ControlConfigPC	GFxUI/UI		Controller Configuration	手柄配置
+online/GFxUI/UI/ControlConfigPS3	GFxUI/UI		Controller Configuration	手柄配置
+online/GFxUI/UI/ControlConfigXbox	GFxUI/UI		Controller Configuration	手柄配置
+online/GFxUI/UI/Controls	GFxUI/UI		View Controls	查看操作
+online/GFxUI/UI/CreditBundle	GFxUI/UI		CREDIT BUNDLES	点数礼包
+online/GFxUI/UI/CreditBundleMsg	GFxUI/UI		Select a credit bundle to purchase.	选择要购买的点数礼包。
+online/GFxUI/UI/Credits	GFxUI/UI		Credits	制作人员
+online/GFxUI/UI/Custom	GFxUI/UI		Custom	自定义
+online/GFxUI/UI/DemoChallenge	GFxUI/UI		DEMO CHALLENGE	试玩挑战
+online/GFxUI/UI/Difficulty	GFxUI/UI		Difficulty	难度
+online/GFxUI/UI/Disable	GFxUI/UI		Disable	停用
+online/GFxUI/UI/Either	GFxUI/UI		Either	任一
+online/GFxUI/UI/Enable	GFxUI/UI		Enable	启用
+online/GFxUI/UI/FirstPartyExit	GFxUI/UI		EXIT GAME	退出游戏
+online/GFxUI/UI/FirstPartyExitMsg	GFxUI/UI		Are you sure you wish to exit Batman™: Arkham Origins Multiplayer and purchase Arkham Credits from PlayStation®Store?	确定要退出《蝙蝠侠™：阿卡姆起源》多人游戏，到PlayStation®Store购买阿卡姆点数吗？
+online/GFxUI/UI/FreeCrate	GFxUI/UI		FREE CRATE	免费板条箱
+online/GFxUI/UI/FreeCrateMsg	GFxUI/UI		You have a free crate waiting. Do you want to open it now?	你有一个免费板条箱。要现在打开吗？
+online/GFxUI/UI/Gamepad	GFxUI/UI		XBOX 360	XBOX 360
+online/GFxUI/UI/Gamepad2	GFxUI/UI		CONTROLLER FOR WINDOWS	Windows版手柄
+online/GFxUI/UI/GuestAccount	GFxUI/UI		You cannot use a guest account to play Batman™: Arkham Origins Multiplayer. Please sign in with an online enabled profile.	不能用访客账号玩《蝙蝠侠™：阿卡姆起源》多人游戏。请用可在线的档案登录。
+online/GFxUI/UI/HideStats	GFxUI/UI		Hide Statistics	隐藏统计数据
+online/GFxUI/UI/Hint	GFxUI/UI		HINT	提示
+online/GFxUI/UI/Horizontal	GFxUI/UI		Horizontal	水平
+online/GFxUI/UI/InfiColor	GFxUI/UI		INFICOLOR	INFICOLOR
+online/GFxUI/UI/Information	GFxUI/UI		Information	信息
+online/GFxUI/UI/InsufficientFunds	GFxUI/UI		INSUFFICIENT FUNDS	余额不足
+online/GFxUI/UI/InsufficientFundsMsg	GFxUI/UI		You have insufficient funds to purchase this crate.	你的余额不足，无法购买此板条箱。
+online/GFxUI/UI/Intro	GFxUI/UI		Intro	开场
+online/GFxUI/UI/KeepOptionChanges	GFxUI/UI		Do you want to keep the changed Options?	要保留更改后的选项吗？
+online/GFxUI/UI/Keyboard	GFxUI/UI		Keyboard	键盘
+online/GFxUI/UI/KeyboardAlt	GFxUI/UI		Keyboard Alt.	键盘（备选）
+online/GFxUI/UI/Later	GFxUI/UI		Open Later	以后打开
+online/GFxUI/UI/MainMenu	GFxUI/UI		MAIN MENU	主菜单
+online/GFxUI/UI/Metres	GFxUI/UI		m	米
+online/GFxUI/UI/Mode0	GFxUI/UI		Type-A	A型
+online/GFxUI/UI/Mode1	GFxUI/UI		Type-B	B型
+online/GFxUI/UI/Mode2	GFxUI/UI		Type-C	C型
+online/GFxUI/UI/MultiplayerPermissions	GFxUI/UI		Your profile does not have sufficient privileges to access this area of the title.	你的档案权限不足，无法进入本游戏的此区域。
+online/GFxUI/UI/MustSignin	GFxUI/UI		You must be signed into an account in order to play this game.	必须登录账号才能玩本游戏。
+online/GFxUI/UI/New	GFxUI/UI		NEW	新
+online/GFxUI/UI/NextLoc	GFxUI/UI		Next Location	下一个地点
+online/GFxUI/UI/No	GFxUI/UI		No	否
+online/GFxUI/UI/NoDesc	GFxUI/UI		No description available for the selected product.	所选产品没有说明。
+online/GFxUI/UI/NoMultiPlayerPS3_UnderAge	GFxUI/UI		Online service is disabled on your Sony Entertainment Network account due to parent control restrictions.	由于家长控制限制，你的Sony Entertainment Network账号已停用在线服务。
+online/GFxUI/UI/NoTutorial	GFxUI/UI		No, thanks	不用了，谢谢
+online/GFxUI/UI/Off	GFxUI/UI		Off	关
+online/GFxUI/UI/Ok	GFxUI/UI		OK	确定
+online/GFxUI/UI/On	GFxUI/UI		On	开
+online/GFxUI/UI/Paused	GFxUI/UI		PAUSE MENU	暂停菜单
+online/GFxUI/UI/PlaySinglePlayer	GFxUI/UI		Play Single Player	玩单人游戏
+online/GFxUI/UI/PressStart	GFxUI/UI		Press START Button	按下START按钮
+online/GFxUI/UI/PressStartPC	GFxUI/UI		Press ENTER	按下ENTER
+online/GFxUI/UI/PressStartPS3	GFxUI/UI		Press START button	按下START按钮
+online/GFxUI/UI/PressStartXbox	GFxUI/UI		Press START Button	按下START按钮
+online/GFxUI/UI/PromptContinuePlay	GFxUI/UI		Continue Offline	离线继续
+online/GFxUI/UI/Purchase	GFxUI/UI		PURCHASE	购买
+online/GFxUI/UI/PurchaseActionMsg	GFxUI/UI		Purchasing...	正在购买……
+online/GFxUI/UI/PurchaseMsg	GFxUI/UI		Are you sure you wish to purchase this crate?	确定要购买此板条箱吗？
+online/GFxUI/UI/Quit	GFxUI/UI		QUIT	退出
+online/GFxUI/UI/QuitGame	GFxUI/UI		Quit Game	退出游戏
+online/GFxUI/UI/Redeem	GFxUI/UI		Open Now	立即打开
+online/GFxUI/UI/SaveGameAccountLevel	GFxUI/UI		Overall Level:	总等级：
+online/GFxUI/UI/SaveGameArkhamOnlineRating	GFxUI/UI		Arkham Online Rating:	阿卡姆在线评级：
+online/GFxUI/UI/SaveGameBaneLevel	GFxUI/UI		Bane Gang Level:	贝恩帮等级：
+online/GFxUI/UI/SaveGameJokerLevel	GFxUI/UI		Joker Gang Level:	小丑帮等级：
+online/GFxUI/UI/SaveGamePC	GFxUI/UI		SAVED GAME	存档
+online/GFxUI/UI/SaveGamePS3	GFxUI/UI		SAVED GAME	存档
+online/GFxUI/UI/SaveGameTotalTimePlayed	GFxUI/UI		Total Time Played:	总游戏时间：
+online/GFxUI/UI/SaveGameXbox	GFxUI/UI		SAVED GAME	存档
+online/GFxUI/UI/SavePending	GFxUI/UI		Please wait a moment while game data is saved.	正在保存游戏数据，请稍候。
+online/GFxUI/UI/Saving	GFxUI/UI		Saving...	正在保存……
+online/GFxUI/UI/SavingInfoTitle	GFxUI/UI		AUTOSAVE	自动保存
+online/GFxUI/UI/Score	GFxUI/UI		Score:	得分：
+online/GFxUI/UI/Secrets	GFxUI/UI		Secrets:	秘密：
+online/GFxUI/UI/ShowStats	GFxUI/UI		Show Statistics	显示统计数据
+online/GFxUI/UI/ShowTutorial	GFxUI/UI		Show me the tutorial	给我看教程
+online/GFxUI/UI/SignedIn	GFxUI/UI		Signed in as:	登录身份：
+online/GFxUI/UI/SignIn	GFxUI/UI		Sign In	登录
+online/GFxUI/UI/SignInAgain	GFxUI/UI		Sign In Again	重新登录
+online/GFxUI/UI/SixAxis	GFxUI/UI		Motion sensor function	动作感应功能
+online/GFxUI/UI/StartGame	GFxUI/UI		Start Game	开始游戏
+online/GFxUI/UI/Vertical	GFxUI/UI		Vertical	垂直
+online/GFxUI/UI/WaitingForPlayers	GFxUI/UI		Waiting for players.	正在等待玩家。
+online/GFxUI/UI/WaveComplete	GFxUI/UI		Wave Complete	本波完成
+online/GFxUI/UI/Yes	GFxUI/UI		Yes	是
+online/PC/IGS/Alert	PC/IGS		Alert	提醒
+online/PC/IGS/Control	PC/IGS		CONTROL	操作
+online/PC/IGS/email	PC/IGS		email	邮箱
+online/PC/IGS/KeyAlreadyMapped	PC/IGS		Key Already Mapped	按键已被使用
+online/PC/IGS/KeyboardConfig	PC/IGS		KEYBOARD CONFIG	键盘设置
+online/PC/IGS/KeyboardControls	PC/IGS		Edit Keyboard Bindings	编辑键盘按键设置
+online/PC/IGS/KeyOption1	PC/IGS		KEY OPTION 1	按键选项1
+online/PC/IGS/KeyOption2	PC/IGS		KEY OPTION 2	按键选项2
+online/PC/IGS/password	PC/IGS		password	密码
+online/PC/Prompt/DLCStore	PC/Prompt		Steam Store	Steam商店
+online/PC/Prompt/SteamStore	PC/Prompt		Steam Store	Steam商店
+online/PC/UI/BmLauncherInfo	PC/UI		To change controls and display settings, right click the game icon in the Games Explorer in Windows 7/Vista and select Launcher, or select Launcher from the Start menu in Windows XP.	要更改操作和显示设置，请在Windows 7/Vista的“游戏资源管理器”中右键单击游戏图标，选择“启动器”；或在Windows XP的开始菜单中选择“启动器”。
+online/PC/UI/ChallengeNeedsLoggedIn	PC/UI		You need to be connected to Steam to access the leaderboards. Scores will not be recorded on the leaderboards. Do you wish to proceed offline?	需要连接到Steam，才能查看排行榜。得分不会记录到排行榜。要离线继续吗？
+online/PC/UI/ChangeRequiresRestart	PC/UI		Changes to PhysX™ level will not take effect until restarting the game.	PhysX™等级的更改，要重新启动游戏后才会生效。
+online/PC/UI/CorruptSave	PC/UI		The save is corrupt. Please delete it.	存档已损坏。请将其删除。
+online/PC/UI/DLCNeedsLoggedIn	PC/UI		You need to be signed into Steam to access Downloadable Content.	需要登录Steam，才能使用可下载内容。
+online/PC/UI/Exit	PC/UI		Are you sure you wish to exit to desktop? Any unsaved progress will be lost.	确定要退出到桌面吗？所有未保存的进度都将丢失。
+online/PC/UI/ExitToDesktopMsg	PC/UI		Are you sure you wish to exit to desktop?	确定要退出到桌面吗？
+online/PC/UI/Gamertag	PC/UI		User Name	用户名
+online/PC/UI/GoOnlineForStore	PC/UI		You must be signed into Steam to access the Steam Store.	需要登录Steam才能访问Steam商店。
+online/PC/UI/KeyMapped	PC/UI		That key is already in use, map anyways?	该按键已被使用，仍要设定吗？
+online/PC/UI/LeaderboardFetch	PC/UI		Retrieving Leaderboard Results.	正在获取排行榜结果。
+online/PC/UI/LeaderboardFetchError	PC/UI		Failed to retrieve Leaderboard Results.	获取排行榜结果失败。
+online/PC/UI/LeaderboardNotOnline	PC/UI		You need to be connected to Steam to access the leaderboards.	你需要连接到Steam，才能查看排行榜。
+online/PC/UI/Marketplace	PC/UI		Steam store	Steam商店
+online/PC/UI/MultiplayerPermissions	PC/UI		Your profile does not have sufficient privileges to access this area of the title.	你的档案权限不足，无法进入本游戏的此区域。
+online/PC/UI/MustSignin	PC/UI		You must be signed into an account in order to play this game.	必须登录账号才能玩本游戏。
+online/PC/UI/NeedFreespace	PC/UI		Insufficient free space to create a new save game.	可用空间不足，无法创建新的游戏存档。
+online/PC/UI/NoDLCPresent	PC/UI		New downloadable content available. Connect to the Steam store to download.	有新的可下载内容。请连接Steam商店下载。
+online/PC/UI/NoDLCPresentSoon	PC/UI		Connect to the Steam store to download additional content.	请连接Steam商店，下载更多内容。
+online/PC/UI/NoSavingWithoutSteamClient	PC/UI		The Steam client must be running for save functionality to be available… The Game will not save your progress to disc unless you restart the Game with the Steam client running.	必须运行Steam客户端，才能使用保存功能……除非在Steam客户端运行时重新启动游戏，否则游戏不会将进度保存到磁盘。
+online/PC/UI/NoSteamStore	PC/UI		Unable to open the Steam Store. Please ensure that the Steam client is active and that the Steam Overlay is enabled.	无法打开Steam商店。请确认Steam客户端正在运行，并且已启用Steam界面。
+online/PC/UI/OnlineDisabled	PC/UI		Online service is disabled due to parental control restrictions.	由于家长控制限制，在线服务已停用。
+online/PC/UI/PressStart	PC/UI		Click to Start	点击开始
+online/PC/UI/ResolutionChange	PC/UI		Do you want to keep these display settings?	要保留这些显示设置吗？
+online/PC/UI/SaveChanges	PC/UI		Do you want to save your changes?	要保存更改吗？
+online/PC/UI/SavingDesc	PC/UI		This game supports Autosave and this icon will appear whenever game data is being saved.\n\nPlease do not turn off your computer while this icon is visible.	本游戏支持自动保存，保存游戏数据时会出现此图标。\n\n此图标显示时，请不要关闭电脑。
+online/PC/UI/ScanningDLC	PC/UI		Searching for Downloadable Content.	正在搜索可下载内容。
+online/PC/UI/ScanningDLCTitle	PC/UI		Please Wait…	请稍候……
+online/PC/UI/SteamInitFailure	PC/UI		Unable to connect to an active Steam client. Please ensure that Steam is running.	无法连接到正在运行的Steam客户端。请确认Steam正在运行。
+online/PC/UI/SteamNotLoggedIn	PC/UI		You are not currently logged in to a Steam account.	你目前没有登录Steam账号。
+online/PC/UI/SteamOffline	PC/UI		Unable to connect to Steam. Please ensure Steam is running in Online mode.	无法连接到Steam。请确认Steam正以在线模式运行。
+online/PC/UI/WBIDMustBeSignedIn	PC/UI		You need to be signed into Steam to access the WBID login.	需要登录Steam，才能登录WBID。
+online/PS3/Prompt/DLCStore	PS3/Prompt		PlayStation®Store	PlayStation®Store
+online/PS3/UI/CatwomanInfo	PS3/UI		Catwoman is a unique character with her own story, moves, and weapons. Unlock Catwoman by redeeming the 1st purchaser code included in the game case, or by visiting the PlayStation®Store.	猫女是一名独特的角色，有自己的剧情、招式和武器。使用游戏盒内附的首批购买者代码兑换，或前往PlayStation®Store，即可解锁猫女。
+online/PS3/UI/ChallengeNeedsLoggedIn	PS3/UI		You need to be signed into the PlayStation®Network to access the Leaderboards. Do you wish to sign in?	需要登录PlayStation®Network才能查看排行榜。要登录吗？
+online/PS3/UI/ChatDisabled	PS3/UI		Chat is disabled on your Sony Entertainment Network account due to chat restrictions.	由于聊天限制，你的Sony Entertainment Network账号已停用聊天功能。
+online/PS3/UI/CorruptSave	PS3/UI		The save is corrupt. Please delete it.	存档已损坏。请将其删除。
+online/PS3/UI/DLCNeedsLoggedIn	PS3/UI		You need to be signed into the PlayStation®Network to access the Additional Content Leaderboards. Do you wish to sign in?	需要登录PlayStation®Network才能查看追加内容排行榜。要登录吗？
+online/PS3/UI/Gamertag	PS3/UI		Name	名称
+online/PS3/UI/GoOnlineForStore	PS3/UI		Are you sure you want to connect to PlayStation®Store?	确定要连接PlayStation®Store吗？
+online/PS3/UI/LeaderboardFetch	PS3/UI		Retrieving Leaderboard Results.	正在获取排行榜结果。
+online/PS3/UI/LeaderboardFetchError	PS3/UI		Failed to retrieve Leaderboard Results.	获取排行榜结果失败。
+online/PS3/UI/LeaderboardNotOnline	PS3/UI		You need to be signed in to PlayStation®Network to access the Leaderboards.	需要登录PlayStation®Network才能查看排行榜。
+online/PS3/UI/MultiplayerPermissions	PS3/UI		Your Sony Entertainment Network account does not have sufficient privileges to access this area of the title.	你的Sony Entertainment Network账号权限不足，无法进入本游戏的此区域。
+online/PS3/UI/MustSignin	PS3/UI		You must be signed into a Sony Entertainment Network account in order to play this game.	必须登录Sony Entertainment Network账号，才能游玩本游戏。
+online/PS3/UI/NeedFreespace	PS3/UI		Insufficient free space to create a new save game.	可用空间不足，无法创建新的游戏存档。
+online/PS3/UI/NoController	PS3/UI		Please reconnect the controller.	请重新连接手柄。
+online/PS3/UI/NoDLCPresent	PS3/UI		Connect to PlayStation®Store to download additional content.	连接PlayStation®Store，下载追加内容。
+online/PS3/UI/NoDLCPresentSoon	PS3/UI		Connect to PlayStation®Store to download additional content.	连接PlayStation®Store，下载追加内容。
+online/PS3/UI/OnlineDisabled	PS3/UI		Online service is disabled on your PlayStation®Network account due to parental control restrictions.	由于家长控制限制，你的PlayStation®Network账号已停用在线服务。
+online/PS3/UI/PromptContinuePlay	PS3/UI		Continue Offline	离线继续
+online/PS3/UI/PromptExit	PS3/UI		Exit Challenge	退出挑战
+online/PS3/UI/PromptSignIn	PS3/UI		Sign In	登录
+online/PS3/UI/PromptSignInRetry	PS3/UI		Retry Sign In	重新尝试登录
+online/PS3/UI/PSNid	PS3/UI		Online ID	在线ID
+online/PS3/UI/SavingDesc	PS3/UI		This game supports Autosave and this icon will appear whenever game data is being saved.\n\nPlease do not turn off your PlayStation®3 system while this icon is visible.	本游戏支持自动保存，保存游戏数据时会出现此图标。\n\n此图标显示时，请不要关闭PlayStation®3主机。
+online/PS3/UI/ScanningDLC	PS3/UI		Searching for downloadable content.	正在搜索可下载内容。
+online/PS3/UI/ScanningDLCTitle	PS3/UI		Please Wait...	请稍候……
+online/PS3/UI/Warning3D	PS3/UI		Some people may experience discomfort (such as eye strain, eye fatigue or nausea) while watching 3D video images or playing anaglyphic 3D games. If you experience such discomfort, you should immediately discontinue use of your television until the discomfort subsides.\n\nPlease take regular breaks while watching 3D video, or playing anaglyphic 3D games. The length and frequency of necessary breaks may vary from person to person. Please take breaks that are long enough to allow any feelings of discomfort to subside. If symptoms persist, consult your doctor.\n\nThe vision of young children (especially those under six years old) is still under development. Please consult your doctor (such as a pediatrician or eye doctor) before allowing young children to watch 3D video images or play anaglyphic 3D games. Adults should supervise young children to ensure they follow the recommendations listed above.	有些人在观看3D视频影像或游玩立体3D游戏时，可能会感到不适（例如眼睛酸胀、眼睛疲劳或恶心）。如果你感到此类不适，应立即停止使用电视，直到不适消退。\n\n观看3D视频或游玩立体3D游戏时，请定时休息。所需的休息时长和频率可能因人而异。请充分休息，直到不适感消退。如果症状持续，请咨询医生。\n\n幼儿（尤其是六岁以下的儿童）的视力仍在发育。让幼儿观看3D视频影像或游玩立体3D游戏之前，请先咨询医生（例如儿科医生或眼科医生）。成人应监督幼儿，确保他们遵循上述建议。
+online/PS3/UI/WBIDMustBeSignedIn	PS3/UI		You need to be signed into the PlayStation®Network to access the WBID login. Do you wish to sign in?	需要登录PlayStation®Network才能使用WBID登录。要登录吗？
+online/SDGFxUI/Consumables/AbilityCooldownDec_Description	SDGFxUI/Consumables		Abilities cool down faster as an Elite.	身为精英时，能力冷却得更快。
+online/SDGFxUI/Consumables/DashRecoveryBoost_Description	SDGFxUI/Consumables		Dash recovery rate is increased as an Elite.	身为精英时，冲刺恢复得更快。
+online/SDGFxUI/Consumables/EvadeDamageReduc_Description	SDGFxUI/Consumables		During evade roll incoming damage is reduced as an Elite.	身为精英时，闪避翻滚过程中受到的伤害降低。
+online/SDGFxUI/Consumables/GrenadeDamageInc_Description	SDGFxUI/Consumables		Grenade damage is increased as an Elite.	身为精英时，手榴弹伤害提高。
+online/SDGFxUI/Consumables/GrenadeDamageProtection_Description	SDGFxUI/Consumables		Take less damage from grenades as an Elite.	身为精英时，受到的手榴弹伤害降低。
+online/SDGFxUI/Consumables/HeadshotDamageProtection_Description	SDGFxUI/Consumables		Take less damage from headshots as an Elite.	身为精英时，受到的爆头伤害降低。
+online/SDGFxUI/Consumables/HealthRegenWaitReduc_Description	SDGFxUI/Consumables		Health regeneration delay is reduced as an Elite.	身为精英时，生命值恢复前的等待时间缩短。
+online/SDGFxUI/Consumables/MeleeStrengthInc_Description	SDGFxUI/Consumables		Melee strength increased as an Elite.	身为精英时，近战力量提高。
+online/SDGFxUI/Consumables/RespawnWaitReduc_Description	SDGFxUI/Consumables		Respawn wait is reduced if it is above the minimum respawn time as an Elite.	身为精英时，重生等待时间如果高于最短重生时间，就会缩短。
+online/SDGFxUI/Consumables/VisionSpooferMod_Description	SDGFxUI/Consumables		Decreases visibility in the enemy's Enhanced Vision as an Elite.	身为精英时，在敌人的增强视野中更不显眼。
+online/SDGFxUI/CustomisationMenuPrompt/ChangeFaction	SDGFxUI/CustomisationMenuPrompt		Change Faction	更换阵营
+online/SDGFxUI/Customistation/New	SDGFxUI/Customistation		New	新
+online/SDGFxUI/DeathScreen/Abilities	SDGFxUI/DeathScreen		Abilities	能力
+online/SDGFxUI/DeathScreen/Account	SDGFxUI/DeathScreen		Overall	总计
+online/SDGFxUI/DeathScreen/Consumables	SDGFxUI/DeathScreen		Consumable	消耗品
+online/SDGFxUI/DeathScreen/Equipment	SDGFxUI/DeathScreen		/ EQUIPMENT	/ 装备
+online/SDGFxUI/DeathScreen/Health	SDGFxUI/DeathScreen		Health	生命值
+online/SDGFxUI/DeathScreen/KilledBy	SDGFxUI/DeathScreen		KILLED BY	杀死你的人
+online/SDGFxUI/DeathScreen/KnockedOutBy	SDGFxUI/DeathScreen		KNOCKED OUT BY	击昏你的人
+online/SDGFxUI/DeathScreen/NoActiveConsumable	SDGFxUI/DeathScreen		None active	没有启用中的
+online/SDGFxUI/DeathScreen/NotEnoughTickets	SDGFxUI/DeathScreen		[NOT ENOUGH REINFORCEMENTS]	[援军不足]
+online/SDGFxUI/DeathScreen/ReinforcementLost	SDGFxUI/DeathScreen		REINFORCEMENT LOST	损失一名援军
+online/SDGFxUI/DeathScreen/Respawn	SDGFxUI/DeathScreen		//// RESPAWN	//// 重生
+online/SDGFxUI/DeathScreen/RespawnTimer	SDGFxUI/DeathScreen		RESPAWN	重生
+online/SDGFxUI/DeathScreen/Seconds	SDGFxUI/DeathScreen		seconds	秒
+online/SDGFxUI/DeathScreen/SecondsCaps	SDGFxUI/DeathScreen		SECONDS	秒
+online/SDGFxUI/DeathScreen/ShotBy	SDGFxUI/DeathScreen		//// SHOT BY	//// 开枪打中你的人
+online/SDGFxUI/DeathScreen/SpectatingText	SDGFxUI/DeathScreen		Spectating:	正在观战：
+online/SDGFxUI/DeathScreen/Suicide	SDGFxUI/DeathScreen		SUICIDE	自杀
+online/SDGFxUI/DeathScreen/TakenDownBy	SDGFxUI/DeathScreen		//// TAKEN DOWN BY	//// 击倒你的人
+online/SDGFxUI/DeathScreen/Weapon	SDGFxUI/DeathScreen		/ WEAPON	/ 武器
+online/SDGFxUI/DeathScreen/WillNotRespawn	SDGFxUI/DeathScreen		WILL NOT RESPAWN	不会重生
+online/SDGFxUI/DeathScreen/YouAreDead	SDGFxUI/DeathScreen		YOU ARE DEAD	你死了
+online/SDGFxUI/DeathScreen/YouAreKnockedOut	SDGFxUI/DeathScreen		YOU ARE KNOCKED OUT	你被击昏了
+online/SDGFxUI/DeathScreen/YouHaveBeenElminated	SDGFxUI/DeathScreen		YOU HAVE BEEN ELIMINATED	你已被淘汰
+online/SDGFxUI/DeathScreen/YouWillReturn	SDGFxUI/DeathScreen		YOU WILL RETURN TO COMBAT	你将重返战斗
+online/SDGFxUI/EndGameOutro/BaneWin	SDGFxUI/EndGameOutro		BANE'S GANG WINS	贝恩帮获胜
+online/SDGFxUI/EndGameOutro/BatmanWin	SDGFxUI/EndGameOutro		BATMAN WINS	蝙蝠侠获胜
+online/SDGFxUI/EndGameOutro/HeroesWin	SDGFxUI/EndGameOutro		BATMAN & ROBIN WIN	蝙蝠侠和罗宾获胜
+online/SDGFxUI/EndGameOutro/JokerWin	SDGFxUI/EndGameOutro		JOKER'S GANG WINS	小丑帮获胜
+online/SDGFxUI/EndGameReview/AccountLevel	SDGFxUI/EndGameReview		Overall Level	总等级
+online/SDGFxUI/EndGameReview/AccountLevelHeader	SDGFxUI/EndGameReview		Overall	总计
+online/SDGFxUI/EndGameReview/AffordableCrate_UnlockHeader	SDGFxUI/EndGameReview		NEW CRATE AVAILABLE	有新的板条箱可用
+online/SDGFxUI/EndGameReview/Awards	SDGFxUI/EndGameReview		AWARDS	奖项
+online/SDGFxUI/EndGameReview/BaneGang	SDGFxUI/EndGameReview		BANE GANG	贝恩帮
+online/SDGFxUI/EndGameReview/BatmanSkin_UnlockHeader	SDGFxUI/EndGameReview		BATMAN SKIN UNLOCKED	蝙蝠侠皮肤已解锁
+online/SDGFxUI/EndGameReview/CreditsHeader	SDGFxUI/EndGameReview		CREDITS	制作人员
+online/SDGFxUI/EndGameReview/Customisation_UnlockHeader	SDGFxUI/EndGameReview		GEAR UNLOCKED	服饰已解锁
+online/SDGFxUI/EndGameReview/GangLevel	SDGFxUI/EndGameReview		Gang Level	帮派等级
+online/SDGFxUI/EndGameReview/Heroes	SDGFxUI/EndGameReview		HEROES	英雄
+online/SDGFxUI/EndGameReview/HeroGadget_UnlockHeader	SDGFxUI/EndGameReview		GADGET UPGRADED	装备已升级
+online/SDGFxUI/EndGameReview/JokerGang	SDGFxUI/EndGameReview		JOKER GANG	小丑帮
+online/SDGFxUI/EndGameReview/Levels	SDGFxUI/EndGameReview		LEVELS	等级
+online/SDGFxUI/EndGameReview/LoadoutSlot_UnlockHeader	SDGFxUI/EndGameReview		LOADOUT UPGRADED	配装已升级
+online/SDGFxUI/EndGameReview/MatchCreditsTitle	SDGFxUI/EndGameReview		Credits Earned	已获得点数
+online/SDGFxUI/EndGameReview/MatchXPTitle	SDGFxUI/EndGameReview		XP Earned	已获得经验值
+online/SDGFxUI/EndGameReview/PageTitle	SDGFxUI/EndGameReview		PROGRESS	进度
+online/SDGFxUI/EndGameReview/RobinSkin_UnlockHeader	SDGFxUI/EndGameReview		ROBIN SKIN UNLOCKED	罗宾皮肤已解锁
+online/SDGFxUI/EndGameReview/ThugAbility_UnlockHeader	SDGFxUI/EndGameReview		ABILITY UPGRADED	能力已升级
+online/SDGFxUI/EndGameReview/ThugItem_UnlockHeader	SDGFxUI/EndGameReview		ABILITY UNLOCKED	能力已解锁
+online/SDGFxUI/EndGameReview/TotalCreditsTitle	SDGFxUI/EndGameReview		TOTAL:	总计：
+online/SDGFxUI/EndGameReview/UnaffordableCrate_UnlockHeader	SDGFxUI/EndGameReview		NEXT CRATE	下一个板条箱
+online/SDGFxUI/EndGameReview/Weapon_UnlockHeader	SDGFxUI/EndGameReview		WEAPON UNLOCKED	武器已解锁
+online/SDGFxUI/EndGameReview/WeaponHeader	SDGFxUI/EndGameReview		WEAPON	武器
+online/SDGFxUI/EndGameReview/WeaponKillsTitle	SDGFxUI/EndGameReview		Weapon Points Earned	已获得武器点数
+online/SDGFxUI/EndGameReview/WeaponLevelHeader	SDGFxUI/EndGameReview		Lv.	等级
+online/SDGFxUI/EndGameReview/Weapons	SDGFxUI/EndGameReview		WEAPON	武器
+online/SDGFxUI/EndGameReview/WeaponSkin_UnlockHeader	SDGFxUI/EndGameReview		WEAPON SKIN UNLOCKED	武器皮肤已解锁
+online/SDGFxUI/EndGameReview/WeaponUpgrade_UnlockHeader	SDGFxUI/EndGameReview		WEAPON UPGRADED	武器已升级
+online/SDGFxUI/EndGameReview/XPHeader	SDGFxUI/EndGameReview		LEVELS	等级
+online/SDGFxUI/ExperienceEventText/NEA_All_FirstMatchPlayed	SDGFxUI/ExperienceEventText		FIRST MATCH BONUS	首场比赛奖励
+online/SDGFxUI/ExperienceEventText/NEA_Gangland_Lost	SDGFxUI/ExperienceEventText		MATCH COMPLETED	比赛完成
+online/SDGFxUI/ExperienceEventText/NEA_Gangland_Won	SDGFxUI/ExperienceEventText		MATCH WIN	比赛获胜
+online/SDGFxUI/ExperienceEventText/NEA_Gangleader_BaneGroundPunch	SDGFxUI/ExperienceEventText		GROUND SLAM KILL	重击地面击杀
+online/SDGFxUI/ExperienceEventText/NEA_Gangleader_BaneHeroExecution	SDGFxUI/ExperienceEventText		BACKBREAKER	折断脊背
+online/SDGFxUI/ExperienceEventText/NEA_Gangleader_BaneRocketLauncher	SDGFxUI/ExperienceEventText		ROCKET LAUNCHER KILL	火箭发射器击杀
+online/SDGFxUI/ExperienceEventText/NEA_Gangleader_BaneThugExecutionFloor	SDGFxUI/ExperienceEventText		FLOOR SMASH	地板砸击
+online/SDGFxUI/ExperienceEventText/NEA_Gangleader_BaneThugExecutionThrow	SDGFxUI/ExperienceEventText		THROW KILL	投掷击杀
+online/SDGFxUI/ExperienceEventText/NEA_Gangleader_BaneThugExecutionWall	SDGFxUI/ExperienceEventText		WALL SMASH	墙壁砸击
+online/SDGFxUI/ExperienceEventText/NEA_Gangleader_JokerHeroExecution	SDGFxUI/ExperienceEventText		JOY BUZZER HERO KILL	整人电击器击杀英雄
+online/SDGFxUI/ExperienceEventText/NEA_Gangleader_JokerPrimaryKill	SDGFxUI/ExperienceEventText		ACE OF SPADES KILL	黑桃A击杀
+online/SDGFxUI/ExperienceEventText/NEA_Gangleader_JokerSecondaryKill	SDGFxUI/ExperienceEventText		KING OF HEARTS KILL	红心K击杀
+online/SDGFxUI/ExperienceEventText/NEA_Gangleader_JokerThugExecution	SDGFxUI/ExperienceEventText		JOY BUZZER KILL	整人电击器击杀
+online/SDGFxUI/ExperienceEventText/NEA_Hero_Assist	SDGFxUI/ExperienceEventText		ASSIST	助攻
+online/SDGFxUI/ExperienceEventText/NEA_Hero_CompleteControl	SDGFxUI/ExperienceEventText		CONTROL POINT NEUTRALIZED	控制点恢复中立
+online/SDGFxUI/ExperienceEventText/NEA_Hero_CornerTakedown	SDGFxUI/ExperienceEventText		CORNER TAKEDOWN	转角击倒
+online/SDGFxUI/ExperienceEventText/NEA_Hero_DoubleLedgeTakedown	SDGFxUI/ExperienceEventText		DOUBLE LEDGE TAKEDOWN	双重边缘击倒
+online/SDGFxUI/ExperienceEventText/NEA_Hero_DoubleTakedown	SDGFxUI/ExperienceEventText		DOUBLE TAKEDOWN	双重击倒
+online/SDGFxUI/ExperienceEventText/NEA_Hero_FloorTakedown	SDGFxUI/ExperienceEventText		FLOOR TAKEDOWN	地板击倒
+online/SDGFxUI/ExperienceEventText/NEA_Hero_GlassTakedown	SDGFxUI/ExperienceEventText		GLASS TAKEDOWN	破窗击倒
+online/SDGFxUI/ExperienceEventText/NEA_Hero_HangingTakedown	SDGFxUI/ExperienceEventText		HANGING TAKEDOWN	悬挂击倒
+online/SDGFxUI/ExperienceEventText/NEA_Hero_Knockout	SDGFxUI/ExperienceEventText		KNOCKOUT	击昏
+online/SDGFxUI/ExperienceEventText/NEA_Hero_KnockoutSmashTakedown	SDGFxUI/ExperienceEventText		KNOCKOUT SMASH TAKEDOWN	重拳击昏击倒
+online/SDGFxUI/ExperienceEventText/NEA_Hero_LedgeTakedown	SDGFxUI/ExperienceEventText		LEDGE TAKEDOWN	边缘击倒
+online/SDGFxUI/ExperienceEventText/NEA_Hero_RailingTakedown	SDGFxUI/ExperienceEventText		RAILING TAKEDOWN	栏杆击倒
+online/SDGFxUI/ExperienceEventText/NEA_Hero_ReverseChokeTakedown	SDGFxUI/ExperienceEventText		REVERSE CHOKE TAKEDOWN	反向锁喉击倒
+online/SDGFxUI/ExperienceEventText/NEA_Hero_ScrambledThugVision	SDGFxUI/ExperienceEventText		ENHANCED VISION SCRAMBLED	增强视野被扰乱
+online/SDGFxUI/ExperienceEventText/NEA_Hero_SneakyTakedown	SDGFxUI/ExperienceEventText		SILENT TAKEDOWN	无声击倒
+online/SDGFxUI/ExperienceEventText/NEA_Hero_StatusQuo	SDGFxUI/ExperienceEventText		STATUS QUO	维持现状
+online/SDGFxUI/ExperienceEventText/NEA_Hero_SupervillainAssist	SDGFxUI/ExperienceEventText		GANGLEADER ASSIST	帮派头目助攻
+online/SDGFxUI/ExperienceEventText/NEA_Hero_TechnicalAssist	SDGFxUI/ExperienceEventText		TECHNICAL ASSIST	技术助攻
+online/SDGFxUI/ExperienceEventText/NEA_Hero_TechnicalKnockout	SDGFxUI/ExperienceEventText		TECHNICAL KNOCKOUT	技术性击昏
+online/SDGFxUI/ExperienceEventText/NEA_Hero_TunnelTakedown	SDGFxUI/ExperienceEventText		TUNNEL TAKEDOWN	隧道击倒
+online/SDGFxUI/ExperienceEventText/NEA_Hero_VentTakedown	SDGFxUI/ExperienceEventText		VENT TAKEDOWN	通风管击倒
+online/SDGFxUI/ExperienceEventText/NEA_Hero_WallTakedown	SDGFxUI/ExperienceEventText		WALL TAKEDOWN	墙壁击倒
+online/SDGFxUI/ExperienceEventText/NEA_HunterHunted_FinaleKill	SDGFxUI/ExperienceEventText		CRITICAL KILL	致命一击
+online/SDGFxUI/ExperienceEventText/NEA_HunterHunted_Lost	SDGFxUI/ExperienceEventText		MATCH COMPLETED	比赛完成
+online/SDGFxUI/ExperienceEventText/NEA_HunterHunted_Survived	SDGFxUI/ExperienceEventText		SURVIVAL BONUS	存活奖励
+online/SDGFxUI/ExperienceEventText/NEA_HunterHunted_Won	SDGFxUI/ExperienceEventText		MATCH WIN	比赛获胜
+online/SDGFxUI/ExperienceEventText/NEA_Thug_AssistKillHero	SDGFxUI/ExperienceEventText		HERO ASSIST	英雄助攻
+online/SDGFxUI/ExperienceEventText/NEA_Thug_AssistKillThug	SDGFxUI/ExperienceEventText		ASSIST	助攻
+online/SDGFxUI/ExperienceEventText/NEA_Thug_CaptainProtectionBonus	SDGFxUI/ExperienceEventText		CAPTAIN PROTECTION BONUS	保护队长奖励
+online/SDGFxUI/ExperienceEventText/NEA_Thug_CaptainSurvivalBonus	SDGFxUI/ExperienceEventText		CAPTAIN SURVIVAL BONUS	队长存活奖励
+online/SDGFxUI/ExperienceEventText/NEA_Thug_CapturePointTick	SDGFxUI/ExperienceEventText		CAPTURING CONTROL POINT	正在占领控制点
+online/SDGFxUI/ExperienceEventText/NEA_Thug_Comeback	SDGFxUI/ExperienceEventText		COMEBACK	逆转
+online/SDGFxUI/ExperienceEventText/NEA_Thug_ControlPointCaptured	SDGFxUI/ExperienceEventText		CONTROL POINT CAPTURED	控制点已占领
+online/SDGFxUI/ExperienceEventText/NEA_Thug_ControlPointNeutralized	SDGFxUI/ExperienceEventText		CONTROL POINT NEUTRALIZED	控制点恢复中立
+online/SDGFxUI/ExperienceEventText/NEA_Thug_DestroyScrambler	SDGFxUI/ExperienceEventText		DESTROYED SCRAMBLER	已摧毁扰频器
+online/SDGFxUI/ExperienceEventText/NEA_Thug_FinaleExitReached	SDGFxUI/ExperienceEventText		EXIT REACHED	到达出口
+online/SDGFxUI/ExperienceEventText/NEA_Thug_FinaleExitReachedBonusXP	SDGFxUI/ExperienceEventText		LAST MAN STANDING	最后一人
+online/SDGFxUI/ExperienceEventText/NEA_Thug_FinaleThugKilled	SDGFxUI/ExperienceEventText		FINALE KILL	终局击杀
+online/SDGFxUI/ExperienceEventText/NEA_Thug_FirstBlood	SDGFxUI/ExperienceEventText		FIRST BLOOD	首杀
+online/SDGFxUI/ExperienceEventText/NEA_Thug_GangleaderKill	SDGFxUI/ExperienceEventText		ENEMY GANGLEADER KILL	击杀敌方帮派头目
+online/SDGFxUI/ExperienceEventText/NEA_Thug_GrenadeKillHero	SDGFxUI/ExperienceEventText		GRENADE HERO KILL	手榴弹击杀英雄
+online/SDGFxUI/ExperienceEventText/NEA_Thug_GrenadeKillThug	SDGFxUI/ExperienceEventText		GRENADE KILL	手榴弹击杀
+online/SDGFxUI/ExperienceEventText/NEA_Thug_KillStreakKill	SDGFxUI/ExperienceEventText		KILL STREAK BONUS	连杀奖励
+online/SDGFxUI/ExperienceEventText/NEA_Thug_MeleeKillHero	SDGFxUI/ExperienceEventText		MELEE HERO KILL	近战击杀英雄
+online/SDGFxUI/ExperienceEventText/NEA_Thug_MeleeKillThug	SDGFxUI/ExperienceEventText		MELEE KILL	近战击杀
+online/SDGFxUI/ExperienceEventText/NEA_Thug_MidGlideHeroKill	SDGFxUI/ExperienceEventText		MID GLIDE KILL	滑翔途中击杀
+online/SDGFxUI/ExperienceEventText/NEA_Thug_MidTakedownKillHero	SDGFxUI/ExperienceEventText		MID-TAKEDOWN HERO KILL	击倒途中击杀英雄
+online/SDGFxUI/ExperienceEventText/NEA_Thug_NormalKillHero	SDGFxUI/ExperienceEventText		HERO KILL	击杀英雄
+online/SDGFxUI/ExperienceEventText/NEA_Thug_NormalKillThug	SDGFxUI/ExperienceEventText		KILL	击杀
+online/SDGFxUI/ExperienceEventText/NEA_Thug_SpecialKillHero	SDGFxUI/ExperienceEventText		SPECIAL HERO KILL	特殊击杀英雄
+online/SDGFxUI/ExperienceEventText/NEA_Thug_SpecialKillThug	SDGFxUI/ExperienceEventText		SPECIAL KILL	特殊击杀
+online/SDGFxUI/ExperienceEventText/NEA_Thug_SupervillainAssist	SDGFxUI/ExperienceEventText		GANGLEADER ASSIST	帮派头目助攻
+online/SDGFxUI/ExperienceEventText/NEA_Thug_TacDartGangleaderTag	SDGFxUI/ExperienceEventText		SUPERVILLAIN TAG	标记超级反派
+online/SDGFxUI/ExperienceEventText/NEA_Thug_TacDartHeroTag	SDGFxUI/ExperienceEventText		HERO TAG	标记英雄
+online/SDGFxUI/ExperienceEventText/NEA_Thug_TacDartThugTag	SDGFxUI/ExperienceEventText		ENEMY ELITE TAG	标记敌方精英
+online/SDGFxUI/GameplayAwards/Awards_AssaultRifleKills	SDGFxUI/GameplayAwards		Assault Rifle Kills	突击步枪击杀
+online/SDGFxUI/GameplayAwards/Awards_Assists	SDGFxUI/GameplayAwards		Assists	助攻
+online/SDGFxUI/GameplayAwards/Awards_BatmanDeaths	SDGFxUI/GameplayAwards		The Bat Is Broken	折断那只蝙蝠
+online/SDGFxUI/GameplayAwards/Awards_GrenadeKills	SDGFxUI/GameplayAwards		Grenade Kills	手榴弹击杀
+online/SDGFxUI/GameplayAwards/Awards_Headshots	SDGFxUI/GameplayAwards		Headshots	爆头
+online/SDGFxUI/GameplayAwards/Awards_HeroKillsAsThug	SDGFxUI/GameplayAwards		Hero Kills	击杀英雄
+online/SDGFxUI/GameplayAwards/Awards_HeroLevelOne	SDGFxUI/GameplayAwards		Vigilante	义警
+online/SDGFxUI/GameplayAwards/Awards_HeroLevelThree	SDGFxUI/GameplayAwards		Dark Knight	黑暗骑士
+online/SDGFxUI/GameplayAwards/Awards_HeroLevelTwo	SDGFxUI/GameplayAwards		Gotham's Finest	哥谭最好的警察
+online/SDGFxUI/GameplayAwards/Awards_MeleeKills	SDGFxUI/GameplayAwards		Melee Kills	近战击杀
+online/SDGFxUI/GameplayAwards/Awards_RobinDeaths	SDGFxUI/GameplayAwards		Death In The Family	家庭之死
+online/SDGFxUI/GameplayAwards/Awards_ShotgunKills	SDGFxUI/GameplayAwards		Shotgun Kills	霰弹枪击杀
+online/SDGFxUI/GameplayAwards/Awards_SMGKills	SDGFxUI/GameplayAwards		SMG Kills	冲锋枪击杀
+online/SDGFxUI/GameplayAwards/Awards_SniperKills	SDGFxUI/GameplayAwards		Sniper Rifle Kills	狙击步枪击杀
+online/SDGFxUI/GameplayAwards/Awards_Takedowns	SDGFxUI/GameplayAwards		Master Predator	大师级猎手
+online/SDGFxUI/GameplayAwards/Awards_ThugDeaths	SDGFxUI/GameplayAwards		Deaths	死亡次数
+online/SDGFxUI/GameplayAwards/Awards_ThugLevelOne	SDGFxUI/GameplayAwards		Street-Tough	街头硬汉
+online/SDGFxUI/GameplayAwards/Awards_ThugLevelThree	SDGFxUI/GameplayAwards		Villainous	十足反派
+online/SDGFxUI/GameplayAwards/Awards_ThugLevelTwo	SDGFxUI/GameplayAwards		Henchman	手下
+online/SDGFxUI/HeroLottery/BatmanOptsOut	SDGFxUI/HeroLottery		BATMAN OPTS OUT	蝙蝠侠退出选拔
+online/SDGFxUI/HeroLottery/BatmanStaysOn	SDGFxUI/HeroLottery		BATMAN STAYS ON	蝙蝠侠继续留任
+online/SDGFxUI/HeroLottery/EmptySlot	SDGFxUI/HeroLottery		EMPTY SLOT	空栏位
+online/SDGFxUI/HeroLottery/Header	SDGFxUI/HeroLottery		HERO SELECTION	英雄选拔
+online/SDGFxUI/HeroLottery/HeroesStayOn	SDGFxUI/HeroLottery		BATMAN & ROBIN STAY ON	蝙蝠侠和罗宾继续留任
+online/SDGFxUI/HeroLottery/LocalBatman	SDGFxUI/HeroLottery		YOU ARE BATMAN	你是蝙蝠侠
+online/SDGFxUI/HeroLottery/LocalRobin	SDGFxUI/HeroLottery		YOU ARE ROBIN	你是罗宾
+online/SDGFxUI/HeroLottery/OptedIn	SDGFxUI/HeroLottery		OPTED IN	已加入
+online/SDGFxUI/HeroLottery/OptedOut	SDGFxUI/HeroLottery		OPTED OUT	已退出
+online/SDGFxUI/HeroLottery/OptOut	SDGFxUI/HeroLottery		OPT-OUT	退出
+online/SDGFxUI/HeroLottery/OptOutPhaseText	SDGFxUI/HeroLottery		OPT-OUT/IN PHASE	退出 / 加入阶段
+online/SDGFxUI/HeroLottery/Time	SDGFxUI/HeroLottery		TIME	时间
+online/SDGFxUI/ListBoxMenuTitle/Consumables	SDGFxUI/ListBoxMenuTitle		CONSUMABLES	消耗品
+online/SDGFxUI/ListBoxMenuTitle/Control	SDGFxUI/ListBoxMenuTitle		CONTROLLER	手柄
+online/SDGFxUI/ListBoxMenuTitle/ControlPC	SDGFxUI/ListBoxMenuTitle		CONTROLLER	手柄
+online/SDGFxUI/ListBoxMenuTitle/ControlPS3	SDGFxUI/ListBoxMenuTitle		CONTROLLER	手柄
+online/SDGFxUI/ListBoxMenuTitle/ControlXbox	SDGFxUI/ListBoxMenuTitle		CONTROLLER	手柄
+online/SDGFxUI/ListBoxMenuTitle/CreateGame	SDGFxUI/ListBoxMenuTitle		CREATE PRIVATE GAME	创建私人游戏
+online/SDGFxUI/ListBoxMenuTitle/Loadout	SDGFxUI/ListBoxMenuTitle		LOADOUT	配装
+online/SDGFxUI/ListBoxMenuTitle/Lobby	SDGFxUI/ListBoxMenuTitle		LOBBY	大厅
+online/SDGFxUI/ListBoxMenuTitle/MainMenu	SDGFxUI/ListBoxMenuTitle		MULTIPLAYER MENU	多人游戏菜单
+online/SDGFxUI/ListBoxMenuTitle/MapVote	SDGFxUI/ListBoxMenuTitle		MAP VOTE	地图投票
+online/SDGFxUI/ListBoxMenuTitle/Migrated	SDGFxUI/ListBoxMenuTitle		Lobby migrated	大厅已迁移
+online/SDGFxUI/ListBoxMenuTitle/Migrating	SDGFxUI/ListBoxMenuTitle		Connection lost	连接中断
+online/SDGFxUI/ListBoxMenuTitle/OptionsAudio	SDGFxUI/ListBoxMenuTitle		AUDIO OPTIONS	音频选项
+online/SDGFxUI/ListBoxMenuTitle/OptionsGame	SDGFxUI/ListBoxMenuTitle		GAME OPTIONS	游戏选项
+online/SDGFxUI/ListBoxMenuTitle/OptionsHero	SDGFxUI/ListBoxMenuTitle		HERO OPTIONS	英雄选项
+online/SDGFxUI/ListBoxMenuTitle/OptionsRootMenu	SDGFxUI/ListBoxMenuTitle		OPTIONS MENU	选项菜单
+online/SDGFxUI/ListBoxMenuTitle/OptionsThug	SDGFxUI/ListBoxMenuTitle		ELITE OPTIONS	精英选项
+online/SDGFxUI/ListBoxMenuTitle/OptionsVideo	SDGFxUI/ListBoxMenuTitle		GRAPHICS OPTIONS	画面选项
+online/SDGFxUI/ListBoxMenuTitle/PauseMenu	SDGFxUI/ListBoxMenuTitle		PAUSE MENU	暂停菜单
+online/SDGFxUI/ListBoxMenuTitle/QuickMatch	SDGFxUI/ListBoxMenuTitle		QUICK MATCH	快速比赛
+online/SDGFxUI/ListBoxMenuTitle/Scoreboard	SDGFxUI/ListBoxMenuTitle		PLAYERS	玩家
+online/SDGFxUI/ListBoxMenuTitle/Store	SDGFxUI/ListBoxMenuTitle		STORE	商店
+online/SDGFxUI/ListBoxMenuTitle/StoreMarket	SDGFxUI/ListBoxMenuTitle		PENGUIN'S BLACK MARKET	企鹅人的黑市
+online/SDGFxUI/ListBoxMenuTitle/StorePurchase	SDGFxUI/ListBoxMenuTitle		CRATE CONTENTS	板条箱内容
+online/SDGFxUI/ListBoxMenuTitle/Videos	SDGFxUI/ListBoxMenuTitle		VIDEOS	视频
+online/SDGFxUI/Loadout/AccountLevel	SDGFxUI/Loadout		OVERALL LEVEL	总等级
+online/SDGFxUI/Loadout/ArkhamRating	SDGFxUI/Loadout		ARKHAM ONLINE RATING	阿卡姆在线评级
+online/SDGFxUI/Loadout/BaneLevel	SDGFxUI/Loadout		BANE GANG LEVEL	贝恩帮等级
+online/SDGFxUI/Loadout/Consumable	SDGFxUI/Loadout		CONSUMABLE	消耗品
+online/SDGFxUI/Loadout/Details	SDGFxUI/Loadout		DETAILS	详情
+online/SDGFxUI/Loadout/Equipped	SDGFxUI/Loadout		EQUIPPED	已装备
+online/SDGFxUI/Loadout/GCPDProfile	SDGFxUI/Loadout		GCPD PROFILE	GCPD档案
+online/SDGFxUI/Loadout/JokerLevel	SDGFxUI/Loadout		JOKER GANG LEVEL	小丑帮等级
+online/SDGFxUI/Loadout/Locked	SDGFxUI/Loadout		LOCKED	未解锁
+online/SDGFxUI/Loadout/Lvl	SDGFxUI/Loadout		Lvl.	等级
+online/SDGFxUI/Loadout/New	SDGFxUI/Loadout		NEW	新
+online/SDGFxUI/Loadout/Number	SDGFxUI/Loadout		AMOUNT	数量
+online/SDGFxUI/Loadout/PrestigeMsg	SDGFxUI/Loadout		Choosing to Prestige will reset your Overall, Joker Gang, and Bane Gang levels to 1. If you choose to do so, you will receive a bonus to your Arkham Online Rating. You will keep all your gear unlocks and consumables, but weapons, abilities and gadget upgrades will need to be unlocked again.\n\nAre you sure you would like to Prestige?	选择声望晋升，会把你的总等级、小丑帮等级和贝恩帮等级重置为1。这样做，你的阿卡姆在线评级会获得奖励。你会保留所有已解锁的服饰和消耗品，但武器、能力和装备升级需要重新解锁。\n\n确定要进行声望晋升吗？
+online/SDGFxUI/Loadout/PrestigeTitle	SDGFxUI/Loadout		PRESTIGE	声望晋升
+online/SDGFxUI/Loadout/Slot1	SDGFxUI/Loadout		[ SLOT 1 ]	[ 栏位1 ]
+online/SDGFxUI/Loadout/Slot2	SDGFxUI/Loadout		[ SLOT 2 ]	[ 栏位2 ]
+online/SDGFxUI/Loadout/Status	SDGFxUI/Loadout		STATUS	状态
+online/SDGFxUI/Loadout/Subject	SDGFxUI/Loadout		SUBJECT	对象
+online/SDGFxUI/Loadout/Unavailable	SDGFxUI/Loadout		UNAVAILABLE	不可用
+online/SDGFxUI/Loadout/Unlocks	SDGFxUI/Loadout		UNLOCKS	解锁内容
+online/SDGFxUI/LoadoutBreadcrumb/Ability1	SDGFxUI/LoadoutBreadcrumb		ABILITY 1	能力1
+online/SDGFxUI/LoadoutBreadcrumb/Ability2	SDGFxUI/LoadoutBreadcrumb		ABILITY 2	能力2
+online/SDGFxUI/LoadoutBreadcrumb/Appearance	SDGFxUI/LoadoutBreadcrumb		APPEARANCE	外观
+online/SDGFxUI/LoadoutBreadcrumb/BaneLoadout	SDGFxUI/LoadoutBreadcrumb		BANE GANG	贝恩帮
+online/SDGFxUI/LoadoutBreadcrumb/BaneProfile	SDGFxUI/LoadoutBreadcrumb		BANE ELITE	贝恩精英
+online/SDGFxUI/LoadoutBreadcrumb/BatmanLoadout	SDGFxUI/LoadoutBreadcrumb		BATMAN	蝙蝠侠
+online/SDGFxUI/LoadoutBreadcrumb/Colour	SDGFxUI/LoadoutBreadcrumb		COLOR	颜色
+online/SDGFxUI/LoadoutBreadcrumb/ConsumableInventory	SDGFxUI/LoadoutBreadcrumb		CONSUMABLES	消耗品
+online/SDGFxUI/LoadoutBreadcrumb/HeroSkinBatman	SDGFxUI/LoadoutBreadcrumb		BATMAN SKIN	蝙蝠侠皮肤
+online/SDGFxUI/LoadoutBreadcrumb/HeroSkinRobin	SDGFxUI/LoadoutBreadcrumb		ROBIN SKIN	罗宾皮肤
+online/SDGFxUI/LoadoutBreadcrumb/JokerLoadout	SDGFxUI/LoadoutBreadcrumb		JOKER GANG	小丑帮
+online/SDGFxUI/LoadoutBreadcrumb/JokerProfile	SDGFxUI/LoadoutBreadcrumb		JOKER ELITE	小丑精英
+online/SDGFxUI/LoadoutBreadcrumb/Prestige	SDGFxUI/LoadoutBreadcrumb		PRESTIGE	声望晋升
+online/SDGFxUI/LoadoutBreadcrumb/RobinLoadout	SDGFxUI/LoadoutBreadcrumb		ROBIN	罗宾
+online/SDGFxUI/LoadoutBreadcrumb/Weapons	SDGFxUI/LoadoutBreadcrumb		WEAPON	武器
+online/SDGFxUI/LoadoutBreadcrumb/WeaponSkin	SDGFxUI/LoadoutBreadcrumb		WEAPON SKIN	武器皮肤
+online/SDGFxUI/MainMenu/FirstBootTutorialMsg	SDGFxUI/MainMenu		Since this is your first time playing Invisible Predator Online we recommend viewing the tutorial videos.	这是你第一次玩隐形猎手在线，我们建议你先看教程视频。
+online/SDGFxUI/MainMenu/FirstBootTutorialSkipMsg	SDGFxUI/MainMenu		Tutorial videos are available to review in the VIDEOS section of the Main Menu.	教程视频可以在主菜单的“视频”部分观看。
+online/SDGFxUI/MainMenu/FirstBootTutorialTitle	SDGFxUI/MainMenu		VIEW TUTORIAL	查看教程
+online/SDGFxUI/MainMenu/GameTitle	SDGFxUI/MainMenu		BATMAN™: ARKHAM ORIGINS ONLINE	蝙蝠侠™：阿卡姆起源 在线版
+online/SDGFxUI/MainMenu/RtnSinglePlayerMsg	SDGFxUI/MainMenu		Are you sure you wish to exit multiplayer and return to single player?	确定要退出多人游戏，返回单人游戏吗？
+online/SDGFxUI/MainMenu/RtnSinglePlayerTitle	SDGFxUI/MainMenu		RETURN TO SINGLE PLAYER	返回单人游戏
+online/SDGFxUI/Obituaries/Disconnection	SDGFxUI/Obituaries		has disconnected.	已断开连接。
+online/SDGFxUI/ObjectiveMarkers/Captured	SDGFxUI/ObjectiveMarkers		CAPTURED	已占领
+online/SDGFxUI/ObjectiveMarkers/Capturing	SDGFxUI/ObjectiveMarkers		CAPTURING	正在占领
+online/SDGFxUI/ObjectiveMarkers/Contested	SDGFxUI/ObjectiveMarkers		CONTESTED	争夺中
+online/SDGFxUI/ObjectiveMarkers/Scrambled	SDGFxUI/ObjectiveMarkers		SCRAMBLED	已被扰乱
+online/SDGFxUI/ObjectiveMarkers/TicketLost	SDGFxUI/ObjectiveMarkers		ENEMY REINFORCEMENT LOST	敌方损失一名援军
+online/SDGFxUI/OptionsStepper/A	SDGFxUI/OptionsStepper		A	A
+online/SDGFxUI/OptionsStepper/Angel	SDGFxUI/OptionsStepper		Scheme D	方案D
+online/SDGFxUI/OptionsStepper/Average	SDGFxUI/OptionsStepper		Average	平均
+online/SDGFxUI/OptionsStepper/B	SDGFxUI/OptionsStepper		B	B
+online/SDGFxUI/OptionsStepper/Bane	SDGFxUI/OptionsStepper		Bane	贝恩
+online/SDGFxUI/OptionsStepper/BlackGate	SDGFxUI/OptionsStepper		Blackgate	黑门监狱
+online/SDGFxUI/OptionsStepper/Butterscotch	SDGFxUI/OptionsStepper		Scheme B	方案B
+online/SDGFxUI/OptionsStepper/CallArk	SDGFxUI/OptionsStepper		Scheme C	方案C
+online/SDGFxUI/OptionsStepper/Chap	SDGFxUI/OptionsStepper		Scheme A	方案A
+online/SDGFxUI/OptionsStepper/ChemPlant	SDGFxUI/OptionsStepper		Chemical Plant	化工厂
+online/SDGFxUI/OptionsStepper/Craft	SDGFxUI/OptionsStepper		Scheme H	方案H
+online/SDGFxUI/OptionsStepper/DX11Enhanced	SDGFxUI/OptionsStepper		DX11 Enhanced	DX11增强
+online/SDGFxUI/OptionsStepper/DX11TessellationEnhanced	SDGFxUI/OptionsStepper		DX11 Tessellation Enhanced	DX11细分增强
+online/SDGFxUI/OptionsStepper/EGM_BeTheBatman	SDGFxUI/OptionsStepper		Be the Batman	成为蝙蝠侠
+online/SDGFxUI/OptionsStepper/EGM_BeTheVillain	SDGFxUI/OptionsStepper		Be the Villain	成为反派
+online/SDGFxUI/OptionsStepper/EGM_Gangland	SDGFxUI/OptionsStepper		Inv Pred Online	隐形猎手在线
+online/SDGFxUI/OptionsStepper/EGM_HunterHunted	SDGFxUI/OptionsStepper		Hunter, Hunted	猎人与猎物
+online/SDGFxUI/OptionsStepper/Funhouse	SDGFxUI/OptionsStepper		Funhouse	欢乐屋
+online/SDGFxUI/OptionsStepper/FXAAHigh	SDGFxUI/OptionsStepper		FXAA High	FXAA（高）
+online/SDGFxUI/OptionsStepper/FXAALow	SDGFxUI/OptionsStepper		FXAA Low	FXAA（低）
+online/SDGFxUI/OptionsStepper/High	SDGFxUI/OptionsStepper		High	高
+online/SDGFxUI/OptionsStepper/Joker	SDGFxUI/OptionsStepper		Joker	小丑
+online/SDGFxUI/OptionsStepper/Low	SDGFxUI/OptionsStepper		Low	低
+online/SDGFxUI/OptionsStepper/Machine	SDGFxUI/OptionsStepper		Scheme E	方案E
+online/SDGFxUI/OptionsStepper/Meadow	SDGFxUI/OptionsStepper		Scheme J	方案J
+online/SDGFxUI/OptionsStepper/Medium	SDGFxUI/OptionsStepper		Medium	中
+online/SDGFxUI/OptionsStepper/MSAA2	SDGFxUI/OptionsStepper		MSAA 2X	MSAA 2X
+online/SDGFxUI/OptionsStepper/MSAA4	SDGFxUI/OptionsStepper		MSAA 4X	MSAA 4X
+online/SDGFxUI/OptionsStepper/MSAA8	SDGFxUI/OptionsStepper		MSAA 8X	MSAA 8X
+online/SDGFxUI/OptionsStepper/No	SDGFxUI/OptionsStepper		No	否
+online/SDGFxUI/OptionsStepper/None	SDGFxUI/OptionsStepper		None	无
+online/SDGFxUI/OptionsStepper/NoPreference	SDGFxUI/OptionsStepper		No Preference	无偏好
+online/SDGFxUI/OptionsStepper/Normal	SDGFxUI/OptionsStepper		Normal	普通
+online/SDGFxUI/OptionsStepper/Off	SDGFxUI/OptionsStepper		Off	关
+online/SDGFxUI/OptionsStepper/On	SDGFxUI/OptionsStepper		On	开
+online/SDGFxUI/OptionsStepper/Private	SDGFxUI/OptionsStepper		Private	私人
+online/SDGFxUI/OptionsStepper/Public	SDGFxUI/OptionsStepper		Public	公开
+online/SDGFxUI/OptionsStepper/RobotFactory	SDGFxUI/OptionsStepper		Robot Factory	机器人工厂
+online/SDGFxUI/OptionsStepper/RoofTops	SDGFxUI/OptionsStepper		Rooftops	屋顶
+online/SDGFxUI/OptionsStepper/Safe	SDGFxUI/OptionsStepper		Scheme F	方案F
+online/SDGFxUI/OptionsStepper/Spirit	SDGFxUI/OptionsStepper		Scheme L	方案L
+online/SDGFxUI/OptionsStepper/Stick	SDGFxUI/OptionsStepper		Scheme I	方案I
+online/SDGFxUI/OptionsStepper/SwitchUp	SDGFxUI/OptionsStepper		Scheme K	方案K
+online/SDGFxUI/OptionsStepper/TXAAHigh	SDGFxUI/OptionsStepper		GeForce TXAA High	GeForce TXAA（高）
+online/SDGFxUI/OptionsStepper/TXAALow	SDGFxUI/OptionsStepper		GeForce TXAA Low	GeForce TXAA（低）
+online/SDGFxUI/OptionsStepper/VeryHigh	SDGFxUI/OptionsStepper		Very High	非常高
+online/SDGFxUI/OptionsStepper/Vision	SDGFxUI/OptionsStepper		Scheme G	方案G
+online/SDGFxUI/OptionsStepper/Yes	SDGFxUI/OptionsStepper		Yes	是
+online/SDGFxUI/PlayerIFFText/TaggedPlayerIFF	SDGFxUI/PlayerIFFText		ENEMY	敌人
+online/SDGFxUI/PlayerLevel/AccountInsignia00Name	SDGFxUI/PlayerLevel		OVERALL LEVEL 0	总等级 0
+online/SDGFxUI/PlayerLevel/AccountInsignia01Name	SDGFxUI/PlayerLevel		OVERALL LEVEL 1	总等级 1
+online/SDGFxUI/PlayerLevel/AccountInsignia02Name	SDGFxUI/PlayerLevel		OVERALL LEVEL 2	总等级 2
+online/SDGFxUI/PlayerLevel/AccountInsignia03Name	SDGFxUI/PlayerLevel		OVERALL LEVEL 3	总等级 3
+online/SDGFxUI/PlayerLevel/AccountInsignia04Name	SDGFxUI/PlayerLevel		OVERALL LEVEL 4	总等级 4
+online/SDGFxUI/PlayerLevel/AccountInsignia05Name	SDGFxUI/PlayerLevel		OVERALL LEVEL 5	总等级 5
+online/SDGFxUI/PlayerLevel/AccountInsignia06Name	SDGFxUI/PlayerLevel		OVERALL LEVEL 6	总等级 6
+online/SDGFxUI/PlayerLevel/AccountInsignia07Name	SDGFxUI/PlayerLevel		OVERALL LEVEL 7	总等级 7
+online/SDGFxUI/PlayerLevel/AccountInsignia08Name	SDGFxUI/PlayerLevel		OVERALL LEVEL 8	总等级 8
+online/SDGFxUI/PlayerLevel/AccountInsignia09Name	SDGFxUI/PlayerLevel		OVERALL LEVEL 9	总等级 9
+online/SDGFxUI/PlayerLevel/AccountInsignia10Name	SDGFxUI/PlayerLevel		OVERALL LEVEL 10	总等级 10
+online/SDGFxUI/PlayerLevel/AccountInsignia11Name	SDGFxUI/PlayerLevel		OVERALL LEVEL 11	总等级 11
+online/SDGFxUI/PlayerLevel/AccountInsignia12Name	SDGFxUI/PlayerLevel		OVERALL LEVEL 12	总等级 12
+online/SDGFxUI/PlayerLevel/AccountInsignia13Name	SDGFxUI/PlayerLevel		OVERALL LEVEL 13	总等级 13
+online/SDGFxUI/PlayerLevel/AccountInsignia14Name	SDGFxUI/PlayerLevel		OVERALL LEVEL 14	总等级 14
+online/SDGFxUI/PlayerLevel/AccountInsignia15Name	SDGFxUI/PlayerLevel		OVERALL LEVEL 15	总等级 15
+online/SDGFxUI/PlayerLevel/AccountInsignia16Name	SDGFxUI/PlayerLevel		OVERALL LEVEL 16	总等级 16
+online/SDGFxUI/PlayerLevel/AccountInsignia17Name	SDGFxUI/PlayerLevel		OVERALL LEVEL 17	总等级 17
+online/SDGFxUI/PlayerLevel/AccountInsignia18Name	SDGFxUI/PlayerLevel		OVERALL LEVEL 18	总等级 18
+online/SDGFxUI/PlayerLevel/AccountInsignia19Name	SDGFxUI/PlayerLevel		OVERALL LEVEL 19	总等级 19
+online/SDGFxUI/PlayerLevel/AccountInsignia20Name	SDGFxUI/PlayerLevel		OVERALL LEVEL 20	总等级 20
+online/SDGFxUI/PlayerLevel/AccountInsignia21Name	SDGFxUI/PlayerLevel		OVERALL LEVEL 21	总等级 21
+online/SDGFxUI/PlayerLevel/AccountInsignia22Name	SDGFxUI/PlayerLevel		OVERALL LEVEL 22	总等级 22
+online/SDGFxUI/PlayerLevel/AccountInsignia23Name	SDGFxUI/PlayerLevel		OVERALL LEVEL 23	总等级 23
+online/SDGFxUI/PlayerLevel/AccountInsignia24Name	SDGFxUI/PlayerLevel		OVERALL LEVEL 24	总等级 24
+online/SDGFxUI/PlayerLevel/AccountInsignia25Name	SDGFxUI/PlayerLevel		OVERALL LEVEL 25	总等级 25
+online/SDGFxUI/PlayerLevel/AccountTitle	SDGFxUI/PlayerLevel		OVERALL	总计
+online/SDGFxUI/PlayerLevel/BaneFactionTitle	SDGFxUI/PlayerLevel		BANE	贝恩
+online/SDGFxUI/PlayerLevel/BaneInsignia00Name	SDGFxUI/PlayerLevel		BANE FACTION LEVEL 0	贝恩阵营等级 0
+online/SDGFxUI/PlayerLevel/BaneInsignia01Name	SDGFxUI/PlayerLevel		BANE FACTION LEVEL 1	贝恩阵营等级 1
+online/SDGFxUI/PlayerLevel/BaneInsignia02Name	SDGFxUI/PlayerLevel		BANE FACTION LEVEL 2	贝恩阵营等级 2
+online/SDGFxUI/PlayerLevel/BaneInsignia03Name	SDGFxUI/PlayerLevel		BANE FACTION LEVEL 3	贝恩阵营等级 3
+online/SDGFxUI/PlayerLevel/BaneInsignia04Name	SDGFxUI/PlayerLevel		BANE FACTION LEVEL 4	贝恩阵营等级 4
+online/SDGFxUI/PlayerLevel/BaneInsignia05Name	SDGFxUI/PlayerLevel		BANE FACTION LEVEL 5	贝恩阵营等级 5
+online/SDGFxUI/PlayerLevel/BaneInsignia06Name	SDGFxUI/PlayerLevel		BANE FACTION LEVEL 6	贝恩阵营等级 6
+online/SDGFxUI/PlayerLevel/BaneInsignia07Name	SDGFxUI/PlayerLevel		BANE FACTION LEVEL 7	贝恩阵营等级 7
+online/SDGFxUI/PlayerLevel/BaneInsignia08Name	SDGFxUI/PlayerLevel		BANE FACTION LEVEL 8	贝恩阵营等级 8
+online/SDGFxUI/PlayerLevel/BaneInsignia09Name	SDGFxUI/PlayerLevel		BANE FACTION LEVEL 9	贝恩阵营等级 9
+online/SDGFxUI/PlayerLevel/BaneInsignia10Name	SDGFxUI/PlayerLevel		BANE FACTION LEVEL 10	贝恩阵营等级 10
+online/SDGFxUI/PlayerLevel/BaneInsignia11Name	SDGFxUI/PlayerLevel		BANE FACTION LEVEL 11	贝恩阵营等级 11
+online/SDGFxUI/PlayerLevel/BaneInsignia12Name	SDGFxUI/PlayerLevel		BANE FACTION LEVEL 12	贝恩阵营等级 12
+online/SDGFxUI/PlayerLevel/BaneInsignia13Name	SDGFxUI/PlayerLevel		BANE FACTION LEVEL 13	贝恩阵营等级 13
+online/SDGFxUI/PlayerLevel/BaneInsignia14Name	SDGFxUI/PlayerLevel		BANE FACTION LEVEL 14	贝恩阵营等级 14
+online/SDGFxUI/PlayerLevel/BaneInsignia15Name	SDGFxUI/PlayerLevel		BANE FACTION LEVEL 15	贝恩阵营等级 15
+online/SDGFxUI/PlayerLevel/BaneInsignia16Name	SDGFxUI/PlayerLevel		BANE FACTION LEVEL 16	贝恩阵营等级 16
+online/SDGFxUI/PlayerLevel/BaneInsignia17Name	SDGFxUI/PlayerLevel		BANE FACTION LEVEL 17	贝恩阵营等级 17
+online/SDGFxUI/PlayerLevel/BaneInsignia18Name	SDGFxUI/PlayerLevel		BANE FACTION LEVEL 18	贝恩阵营等级 18
+online/SDGFxUI/PlayerLevel/BaneInsignia19Name	SDGFxUI/PlayerLevel		BANE FACTION LEVEL 19	贝恩阵营等级 19
+online/SDGFxUI/PlayerLevel/BaneInsignia20Name	SDGFxUI/PlayerLevel		BANE FACTION LEVEL 20	贝恩阵营等级 20
+online/SDGFxUI/PlayerLevel/BaneInsignia21Name	SDGFxUI/PlayerLevel		BANE FACTION LEVEL 21	贝恩阵营等级 21
+online/SDGFxUI/PlayerLevel/BaneInsignia22Name	SDGFxUI/PlayerLevel		BANE FACTION LEVEL 22	贝恩阵营等级 22
+online/SDGFxUI/PlayerLevel/BaneInsignia23Name	SDGFxUI/PlayerLevel		BANE FACTION LEVEL 23	贝恩阵营等级 23
+online/SDGFxUI/PlayerLevel/BaneInsignia24Name	SDGFxUI/PlayerLevel		BANE FACTION LEVEL 24	贝恩阵营等级 24
+online/SDGFxUI/PlayerLevel/JokerFactionTitle	SDGFxUI/PlayerLevel		JOKER	小丑
+online/SDGFxUI/PlayerLevel/JokerInsignia00Name	SDGFxUI/PlayerLevel		JOKER FACTION LEVEL 0	小丑阵营等级 0
+online/SDGFxUI/PlayerLevel/JokerInsignia01Name	SDGFxUI/PlayerLevel		JOKER FACTION LEVEL 1	小丑阵营等级 1
+online/SDGFxUI/PlayerLevel/JokerInsignia02Name	SDGFxUI/PlayerLevel		JOKER FACTION LEVEL 2	小丑阵营等级 2
+online/SDGFxUI/PlayerLevel/JokerInsignia03Name	SDGFxUI/PlayerLevel		JOKER FACTION LEVEL 3	小丑阵营等级 3
+online/SDGFxUI/PlayerLevel/JokerInsignia04Name	SDGFxUI/PlayerLevel		JOKER FACTION LEVEL 4	小丑阵营等级 4
+online/SDGFxUI/PlayerLevel/JokerInsignia05Name	SDGFxUI/PlayerLevel		JOKER FACTION LEVEL 5	小丑阵营等级 5
+online/SDGFxUI/PlayerLevel/JokerInsignia06Name	SDGFxUI/PlayerLevel		JOKER FACTION LEVEL 6	小丑阵营等级 6
+online/SDGFxUI/PlayerLevel/JokerInsignia07Name	SDGFxUI/PlayerLevel		JOKER FACTION LEVEL 7	小丑阵营等级 7
+online/SDGFxUI/PlayerLevel/JokerInsignia08Name	SDGFxUI/PlayerLevel		JOKER FACTION LEVEL 8	小丑阵营等级 8
+online/SDGFxUI/PlayerLevel/JokerInsignia09Name	SDGFxUI/PlayerLevel		JOKER FACTION LEVEL 9	小丑阵营等级 9
+online/SDGFxUI/PlayerLevel/JokerInsignia10Name	SDGFxUI/PlayerLevel		JOKER FACTION LEVEL 10	小丑阵营等级 10
+online/SDGFxUI/PlayerLevel/JokerInsignia11Name	SDGFxUI/PlayerLevel		JOKER FACTION LEVEL 11	小丑阵营等级 11
+online/SDGFxUI/PlayerLevel/JokerInsignia12Name	SDGFxUI/PlayerLevel		JOKER FACTION LEVEL 12	小丑阵营等级 12
+online/SDGFxUI/PlayerLevel/JokerInsignia13Name	SDGFxUI/PlayerLevel		JOKER FACTION LEVEL 13	小丑阵营等级 13
+online/SDGFxUI/PlayerLevel/JokerInsignia14Name	SDGFxUI/PlayerLevel		JOKER FACTION LEVEL 14	小丑阵营等级 14
+online/SDGFxUI/PlayerLevel/JokerInsignia15Name	SDGFxUI/PlayerLevel		JOKER FACTION LEVEL 15	小丑阵营等级 15
+online/SDGFxUI/PlayerLevel/JokerInsignia16Name	SDGFxUI/PlayerLevel		JOKER FACTION LEVEL 16	小丑阵营等级 16
+online/SDGFxUI/PlayerLevel/JokerInsignia17Name	SDGFxUI/PlayerLevel		JOKER FACTION LEVEL 17	小丑阵营等级 17
+online/SDGFxUI/PlayerLevel/JokerInsignia18Name	SDGFxUI/PlayerLevel		JOKER FACTION LEVEL 18	小丑阵营等级 18
+online/SDGFxUI/PlayerLevel/JokerInsignia19Name	SDGFxUI/PlayerLevel		JOKER FACTION LEVEL 19	小丑阵营等级 19
+online/SDGFxUI/PlayerLevel/JokerInsignia20Name	SDGFxUI/PlayerLevel		JOKER FACTION LEVEL 20	小丑阵营等级 20
+online/SDGFxUI/PlayerLevel/JokerInsignia21Name	SDGFxUI/PlayerLevel		JOKER FACTION LEVEL 21	小丑阵营等级 21
+online/SDGFxUI/PlayerLevel/JokerInsignia22Name	SDGFxUI/PlayerLevel		JOKER FACTION LEVEL 22	小丑阵营等级 22
+online/SDGFxUI/PlayerLevel/JokerInsignia23Name	SDGFxUI/PlayerLevel		JOKER FACTION LEVEL 23	小丑阵营等级 23
+online/SDGFxUI/PlayerLevel/JokerInsignia24Name	SDGFxUI/PlayerLevel		JOKER FACTION LEVEL 24	小丑阵营等级 24
+online/SDGFxUI/Scoreboard/Bane	SDGFxUI/Scoreboard		BANE GANG	贝恩帮
+online/SDGFxUI/Scoreboard/Heroes	SDGFxUI/Scoreboard		HEROES	英雄
+online/SDGFxUI/Scoreboard/Joker	SDGFxUI/Scoreboard		JOKER GANG	小丑帮
+online/SDGFxUI/Spectate/CycleCamera	SDGFxUI/Spectate		Cycle Camera	切换镜头
+online/SDGFxUI/Spectate/CyclePlayer	SDGFxUI/Spectate		Cycle Player	切换玩家
+online/SDGFxUI/Store/Cost	SDGFxUI/Store		COST	价格
+online/SDGFxUI/Store/GothamBucks	SDGFxUI/Store		ARKHAM CREDITS	阿卡姆点数
+online/SDGFxUI/Store/Item	SDGFxUI/Store		ITEM	物品
+online/SDGFxUI/Store/NoStoreItem	SDGFxUI/Store		No store item selected.	未选择商店物品。
+online/SDGFxUI/Store/NoStoreItemTitle	SDGFxUI/Store		NO ITEM	没有物品
+online/SDGFxUI/SuperVillainNotification/BecomeBane	SDGFxUI/SuperVillainNotification		YOU WILL BECOME BANE	你将成为贝恩
+online/SDGFxUI/SuperVillainNotification/BecomeJoker-1	SDGFxUI/SuperVillainNotification		YOU WILL BECOME JOKER	你将成为小丑
+online/Xbox/Prompt/DLCStore	Xbox/Prompt		Xbox LIVE Marketplace	Xbox LIVE市场
+online/Xbox/UI/CatwomanInfo	Xbox/UI		Catwoman is a unique character with her own story, moves, and weapons. Unlock Catwoman by redeeming the 1st purchaser code included in the game case, or by visiting Xbox LIVE Marketplace.	猫女是一名独特的角色，有自己的剧情、招式和武器。使用游戏盒内附的首批购买者代码兑换，或前往Xbox LIVE市场，即可解锁猫女。
+online/Xbox/UI/ChallengeNeedsLoggedIn	Xbox/UI		You need to be signed into a Xbox LIVE Gamer Profile and connected to Xbox LIVE to access the leaderboards. Scores will not be recorded on the leaderboards. Do you wish to proceed offline?	需要登录Xbox LIVE玩家档案并连接Xbox LIVE，才能查看排行榜。分数不会记录在排行榜上。要离线继续吗？
+online/Xbox/UI/CorruptDLCFound	Xbox/UI		Corrupt downloadable content detected. It will not be available for use. Please delete it using the Xbox Dashboard.	检测到已损坏的可下载内容，无法使用。请在Xbox主界面将其删除。
+online/Xbox/UI/CorruptSave	Xbox/UI		The save is corrupt. Please delete it.	存档已损坏。请将其删除。
+online/Xbox/UI/DeviceHDD	Xbox/UI		Hard Drive	硬盘
+online/Xbox/UI/DeviceSelector	Xbox/UI		Select Storage Device	选择存储设备
+online/Xbox/UI/DLCAvailable	Xbox/UI		Downloadable Content Available.	有可用的可下载内容。
+online/Xbox/UI/DLCHasChanged_MainMenu	Xbox/UI		A sign-in or Downloadable Content change has taken place. Returning to the Main Menu.	登录状态或可下载内容已更改。正在返回主菜单。
+online/Xbox/UI/DLCNeedsLoggedIn	Xbox/UI		You need to be signed into a Gamer Profile to access Downloadable Content.	需要登录玩家档案，才能使用可下载内容。
+online/Xbox/UI/DLCNeedsSavingEnabled	Xbox/UI		You need to be signed into a Gamer Profile, and have selected a Storage Device, to access Downloadable Content.	需要登录玩家档案并选择存储设备，才能使用可下载内容。
+online/Xbox/UI/Gamertag	Xbox/UI		Gamertag	玩家代号
+online/Xbox/UI/GoOnlineForStore	Xbox/UI		You need to be signed into Xbox LIVE to access the Xbox LIVE Marketplace.	需要登录Xbox LIVE，才能访问Xbox LIVE市场。
+online/Xbox/UI/LeaderboardFetch	Xbox/UI		Retrieving Leaderboard Results.	正在获取排行榜结果。
+online/Xbox/UI/LeaderboardFetchError	Xbox/UI		Failed to retrieve Leaderboard Results.	获取排行榜结果失败。
+online/Xbox/UI/LeaderboardNotOnline	Xbox/UI		You need to be signed into Xbox LIVE to access the leaderboards.	需要登录Xbox LIVE才能查看排行榜。
+online/Xbox/UI/Marketplace	Xbox/UI		Xbox LIVE Marketplace	Xbox LIVE市场
+online/Xbox/UI/MultiplayerPermissions	Xbox/UI		Your Xbox LIVE account does not have sufficient privileges to access this area of the title.	你的Xbox LIVE账号权限不足，无法进入本游戏的此区域。
+online/Xbox/UI/MustSignin	Xbox/UI		You must be signed in to an Xbox LIVE enabled profile and connected to Xbox LIVE to access this functionality.	必须登录可使用Xbox LIVE的档案并连接Xbox LIVE，才能使用此功能。
+online/Xbox/UI/NeedFreespace	Xbox/UI		Insufficient free space to create a new save game. Open the Device selector?	可用空间不足，无法创建新的游戏存档。要打开存储设备选择器吗？
+online/Xbox/UI/NoController	Xbox/UI		Please reconnect the controller.	请重新连接手柄。
+online/Xbox/UI/NoDLCPresent	Xbox/UI		New downloadable content available. Connect to Xbox LIVE Marketplace to download.	有新的可下载内容。请连接Xbox LIVE市场下载。
+online/Xbox/UI/NoDLCPresentSoon	Xbox/UI		Connect to Xbox LIVE Marketplace to download additional content.	请连接Xbox LIVE市场，下载更多内容。
+online/Xbox/UI/OnlineDisabled	Xbox/UI		Online service is disabled due to parental control restrictions.	由于家长控制限制，在线服务已停用。
+online/Xbox/UI/SavingDesc	Xbox/UI		This game supports Autosave and this icon will appear whenever game data is being saved.\n\nPlease do not turn off your console while this icon is visible.	本游戏支持自动保存，保存游戏数据时会出现此图标。\n\n此图标显示时，请不要关闭主机。
+online/Xbox/UI/ScanningDLC	Xbox/UI		Searching for Downloadable Content.\nPlease do not remove any storage device.	正在搜索可下载内容。\n请不要移除任何存储设备。
+online/Xbox/UI/ScanningDLCTitle	Xbox/UI		Please Wait...	请稍候……
+online/Xbox/UI/WBIDMustBeSignedIn	Xbox/UI		You need to be signed into a Xbox LIVE Profile and connected to Xbox LIVE to access the WBID login.	需要登录Xbox LIVE档案并连接Xbox LIVE，才能使用WBID登录。

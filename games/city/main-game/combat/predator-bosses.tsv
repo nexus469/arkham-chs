@@ -1,0 +1,298 @@
+id	scene	speaker	en	zh
+PRED_RIDDLER.Automated/AUTOMATED_AnnounceCentre	PRED_RIDDLER/Automated	谜语人	What looks like a bat and stands in the center of the room?	什么东西长得像蝙蝠，站在房间正中央？
+PRED_RIDDLER.Automated/AUTOMATED_AnnounceHangTakedown	PRED_RIDDLER/Automated	谜语人	What happened when the puppet had its strings cut?	木偶的线被剪断了，会怎么样？
+Automated_AnnounceTakedown_Bat	PRED_RIDDLER/Automated	谜语人	Did you enjoy that, Batman? Savor it. The next thing you taste will be defeat.	你刚才很痛快吧，蝙蝠侠？好好回味。你接下来尝到的，就是失败了。
+Automated_AnnounceTakedown_Bat02	PRED_RIDDLER/Automated	谜语人	Oh, Dark Knight, please don't feel any sense of pride in that move. It has merely proven to me that these fools deserve any pain you inflict upon them.	哦，黑暗骑士，请不要为那一招感到得意。那只向我证明，你让这些傻瓜受的苦，全都是他们活该。
+Automated_AnnounceTakedown_Cat_01	PRED_RIDDLER/Automated	谜语人	Oh, very good, Catwoman.	哦，非常好，猫女。
+Automated_AnnounceTakedown_Cat_02	PRED_RIDDLER/Automated	谜语人	How do you feel, Catwoman? Proud? Victorious? Well you shouldn't. This room will defeat you.	你感觉如何，猫女？骄傲？觉得自己赢了？那可不应该。这个房间会打败你。
+Automated_AnnounceTakedown_Cat_03	PRED_RIDDLER/Automated	谜语人	So the cat caught the little mouse. How predictable.	猫抓到了小老鼠。真没新意。
+Automated_AnnounceTakedown_GEN_01	PRED_RIDDLER/Automated	谜语人	There are plenty more fools where that one came from.	这种傻瓜，还有的是。
+Automated_AnnounceTakedown_GEN_02	PRED_RIDDLER/Automated	谜语人	Really? No one will miss him. All you've done is tell me you're here.	真的？没人会想念他。你唯一做到的，就是告诉我你来了。
+Automated_AnnounceTakedown_GEN_03	PRED_RIDDLER/Automated	谜语人	Please don't think that that was some sort of victory over me. It wasn't.	请别以为，那算是什么战胜我的壮举。不是的。
+Automated_AnnounceTakedown_NW_01	PRED_RIDDLER/Automated	谜语人	Oh, very good. It appears you have learned a little of what makes Batman so easy to predict.	哦，非常好。看来，蝙蝠侠那些一猜就中的招数，你也学到了一点。
+Automated_AnnounceTakedown_NW_02	PRED_RIDDLER/Automated	谜语人	Do you really think that you are enough to defeat me, Nightwing? Taking out that idiot does not make you better than me.	你真以为凭你就能打败我，夜翼？放倒那个白痴，并不代表你比我强。
+Automated_AnnounceTakedown_NW_03	PRED_RIDDLER/Automated	谜语人	Did Batman teach you how to do that?	这是蝙蝠侠教你的吗？
+Automated_AnnounceTakedown_Robin_01	PRED_RIDDLER/Automated	谜语人	Did Batman teach you that move, little Robin?	那一招是蝙蝠侠教你的吗，小罗宾？
+Automated_AnnounceTakedown_Robin_02	PRED_RIDDLER/Automated	谜语人	That one was so unimportant to me, Robin, that I barely feel the necessity to comment on his failure.	那一个对我来说太无关紧要了，罗宾，他的失败，我几乎都懒得评论。
+Automated_AnnounceTakedown_Robin_03	PRED_RIDDLER/Automated	谜语人	How does it feel to know that you are following in the footsteps of the mighty Batman, all the way to defeat?	你知道自己正追随着伟大蝙蝠侠的脚步，一路走向失败，是什么感觉？
+Automated_AnnounceTakedown_Robin_04	PRED_RIDDLER/Automated	谜语人	Even a child is able to defeat you, you bumbling, pathetic idiots.	连个小孩都能打败你们，你们这帮笨手笨脚的可悲白痴。
+PRED_RIDDLER.Automated/AUTOMATED_AnnounceWalkways	PRED_RIDDLER/Automated	谜语人	What lies unconscious at the top of the walkway?	什么东西不省人事，躺在走道顶上？
+PRED_RIDDLER.Automated/AUTOMATED_Cocky	PRED_RIDDLER/Automated	谜语人	You are all insects compared with I, the Riddler. Don't let that upset you, though. You are the best I could find.	跟我谜语人比起来，你们都是虫子。不过，别为这个难过。你们已经是我能找到的最好的了。
+PRED_RIDDLER.Automated/AUTOMATED_Cocky-3	PRED_RIDDLER/Automated	谜语人	This room contains the cream of what is available in this God-forsaken cesspit of a prison. You ignorant buffoons should consider yourself nearly as intelligent as a retarded monkey.	这座老天都不管的臭粪坑监狱里，能找到的精英，全在这个房间里了。你们这帮无知的蠢货，智力差不多赶得上一只弱智的猴子，该知足了。
+Automated_Cocky_01	PRED_RIDDLER/Automated	谜语人	Let's see how you microscopically brained automatons perform. I am not expecting great things.	来看看你们这些脑子小得要用显微镜看的机器人，表现如何。我可没抱多大期望。
+Automated_Cocky_02	PRED_RIDDLER/Automated	谜语人	So you are the best? How unfortunate for me to have to rely on you to get this done. Thankfully, you still have me to guide you. Without my help I fear you would already have lost.	原来你们就是最好的？我真不幸，这事竟得指望你们。谢天谢地，你们还有我来指点。没有我帮忙，恐怕你们早就输了。
+PRED_RIDDLER.Automated/Automated_Cocky_Bat	PRED_RIDDLER/Automated	谜语人	This room will destroy you, Batman. I, Edward Nigma, have constructed a cerebral puzzle of such ingenuity that I fear you will die here. Still, don't cry. No one will miss you.	这个房间会毁掉你，蝙蝠侠。我，爱德华·尼格玛，设计了一道精妙绝伦的益智谜题，恐怕你会死在这里。不过，别哭。没人会想念你。
+PRED_RIDDLER.Automated/Automated_Cocky_Bat-2	PRED_RIDDLER/Automated	谜语人	I doubt you'll survive for long, Batman. A simple mistake will be all it takes.	我怀疑你活不了多久，蝙蝠侠。只要犯一个简单的错误就行。
+Automated_Cocky_Cat_01	PRED_RIDDLER/Automated	谜语人	How many ways are there to skin a cat? It won't be long until I can provide that answer.	给猫剥皮，有多少种方法？用不了多久，我就能给出答案了。
+Automated_Cocky_Cat_02	PRED_RIDDLER/Automated	谜语人	Please don't think that you have enough lives left to survive this room. You don't.	请别以为，你剩下的命够你活着走出这个房间。不够。
+Automated_Cocky_NW_01	PRED_RIDDLER/Automated	谜语人	The performing monkeys currently searching for you, Nightwing, will find you and they will kill you.	正在找你的那些耍把戏的猴子，夜翼，会找到你，还会杀了你。
+Automated_Cocky_NW_02	PRED_RIDDLER/Automated	谜语人	I hope we can get this over with quickly, Nightwing. Your presence here has already bored me.	我希望咱们能快点了事，夜翼。你一来，我就已经觉得无聊了。
+Automated_Cocky_Robin_01	PRED_RIDDLER/Automated	谜语人	There is no way that you have the mental power to outwit this room, boy. I'll be sure to tell the Dark Knight that his little helper died here tonight.	小子，凭你的脑子，绝不可能智胜这个房间。我一定会告诉黑暗骑士，他的小帮手今晚死在了这里。
+Automated_Cocky_Robin_02	PRED_RIDDLER/Automated	谜语人	Does your protector know you are here all alone, little Robin?	你的监护人知不知道，你一个人跑到这儿来了，小罗宾？
+Automated_CockyPA_Chat_Riddler_Bat	PRED_RIDDLER/Automated	谜语人	This is a test to determine the smartest cretin in the room. Whoever outsmarts the Batman will move to the top of the class.	这是一场测验，看看这屋里最聪明的白痴是谁。谁能智胜蝙蝠侠，谁就是全班第一。
+Automated_CockyPA_Chat_Riddler_Cat	PRED_RIDDLER/Automated	谜语人	We appear to have a feline problem in the room. Let's not let her claw the furniture.	看来屋里有只猫惹麻烦了。可别让她把家具抓坏了。
+Automated_CockyPA_Chat_Riddler_NW	PRED_RIDDLER/Automated	谜语人	It seems that Batman has sent a replacement to the party. That is both rude and against the rules. Find this Nightwing and teach him not to mess with me.	看来蝙蝠侠派了个替身来参加派对。这既没礼貌，又不合规矩。找到这个夜翼，教教他别来惹我。
+Automated_CockyPA_Chat_Riddler_Robin	PRED_RIDDLER/Automated	谜语人	Listen carefully, cretins. I realize this is hard to believe, but there seems to be a foolish young man dressed up like a bird in there with you. Crush him.	听仔细了，白痴们。我知道这很难相信，不过，好像有个打扮得像只鸟的傻小子，跟你们待在里面。把他碾碎。
+PRED_RIDDLER.Automated/Automated_Comms_back_again_01	PRED_RIDDLER/Automated	谜语人	Are you even listening to me? Do not allow the radios to be interrupted.	你们到底有没有在听我说话？不许让无线电中断。
+PRED_RIDDLER.Automated/Automated_Comms_back_again_02	PRED_RIDDLER/Automated	谜语人	If this keeps happening I will bring you back here and insert a radio in your primitive craniums and then look for a place to store the batteries.	再这样下去，我就把你们带回来，往你们原始的脑壳里塞一台无线电，再找个地方放电池。
+PRED_RIDDLER.Automated/Automated_Comms_back_again_03	PRED_RIDDLER/Automated	谜语人	Keep the radios on! Understand? Of course you don't.	无线电别关！懂吗？你们当然不懂。
+Automated_COMMS_back_again_04	PRED_RIDDLER/Automated	谜语人	This is like working with performing seals. Keep the radios on!	简直像在跟马戏团的海豹共事。无线电别关！
+PRED_RIDDLER.Automated/Automated_Comms_back_first_02	PRED_RIDDLER/Automated	谜语人	Why are you cretinous fools allowing your radios to be turned off?	你们这些白痴蠢货，怎么会让人把无线电关掉？
+PRED_RIDDLER.Automated/Automated_COMMS_back_first_03	PRED_RIDDLER/Automated	谜语人	If you allow your radios to be shut down, I will have your head examined. I will start with the inside.	你们谁要是让人把无线电关掉，我就叫人检查检查他的脑袋。从里面开始检查。
+Automated_COMMS_back_first_04	PRED_RIDDLER/Automated	谜语人	Riddle me this? Which idiotic fools have allowed someone to shut down their radio communications and as a result are forced to rely on their barely evolved rodent-like brains for survival?	猜个谜吧？是哪些白痴蠢货，让人关掉了他们的无线电通讯，结果只能靠自己那颗没怎么进化、跟耗子一样的脑子活命？
+Automated_COMMS_back_first_05	PRED_RIDDLER/Automated	谜语人	Riddle me this? Which moron forgot to read the memo on keeping your radios turned on?	猜个谜吧？是哪个蠢材忘了看通知，不知道无线电要一直开着？
+Automated_COMMS_back_first_06	PRED_RIDDLER/Automated	谜语人	Without radios, you are deaf and even dumber than normal. You are not clever enough to survive without my input. Remember this.	没有无线电，你们就是聋子，而且比平时还蠢。没有我指点，你们的脑子不够活命。记住了。
+PRED_RIDDLER.Automated/AUTOMATED_LastMan	PRED_RIDDLER/Automated	谜语人	Only one of you left. You are even more stupid than I estimated.	只剩你一个了。你比我估计的还蠢。
+PRED_RIDDLER.Automated/AUTOMATED_LastMan-2	PRED_RIDDLER/Automated	谜语人	You cretinous fool. Do you really think you can win, all on your own?	你这个白痴蠢货。你真以为就凭你一个人，能赢？
+Automated_LastMan_01	PRED_RIDDLER/Automated	谜语人	Just one of you? One?!	就剩你一个了？一个？！
+PRED_RIDDLER.Automated/AUTOMATED_Nervous-3	PRED_RIDDLER/Automated	谜语人	Oh, boo hoo. Are you scared?	哦，呜呜呜。你害怕了？
+PRED_RIDDLER.Automated/Automated_Nervous-4	PRED_RIDDLER/Automated	谜语人	You fools are performing at a level significantly below what I had expected.	你们这帮傻瓜的表现，远远低于我的预期。
+PRED_RIDDLER.Automated/Automated_Nervous_01	PRED_RIDDLER/Automated	谜语人	This is really not good enough, cretins.	这真的不够好，白痴们。
+PRED_RIDDLER.Automated/Automated_Nervous_02	PRED_RIDDLER/Automated	谜语人	Even I expected more than this. Not much more, granted, but still, more intellectual prowess than you are currently showing.	连我的期望都比这高。好吧，也高不了多少，可至少，也该比你们现在表现出来的智力强一点。
+PRED_RIDDLER.Automated/Automated_Nervous_03	PRED_RIDDLER/Automated	谜语人	Are you feeling the pressure?	你感觉到“压力”了吗？
+Automated_Nervous_04	PRED_RIDDLER/Automated	谜语人	Oh, this is very exciting. Who will win? Well, obviously that will be me, so who will lose first? You or the rats running that maze like their lives depend on it?	哦，真是太刺激了。谁会赢呢？那还用说，当然是我，那么，谁会先输？是你，还是那些为了活命在迷宫里乱窜的老鼠？
+PRED_RIDDLER.Automated/Automated_Nervous_Bat	PRED_RIDDLER/Automated	谜语人	I can throw these fools your way all night, Batman. You will still not defeat me.	这种傻瓜，我可以整晚往你那儿派，蝙蝠侠。你还是打不败我。
+Automated_Nervous_Bat-2	PRED_RIDDLER/Automated	谜语人	Do not let him scare you. He uses a simple collection of theatrical tricks and pantomime effects to strike terror into your tiny, lizard brains.	别让他把你们吓住了。他不过是用几样简单的戏剧花招和滑稽戏效果，把恐惧打进你们那颗小小的蜥蜴脑子里。
+Automated_Nervous_Cat_01	PRED_RIDDLER/Automated	谜语人	Listen. She is nothing but a cheap cat burglar who trades on good looks and luck. You are supposed to be the best the criminal underworld has to offer. This should be easy, even for you!	听着。她不过是个靠脸蛋和运气混饭吃的廉价飞贼。你们可是黑道上最好的货色。这应该很容易，哪怕是对你们来说！
+Automated_Nervous_Cat_02	PRED_RIDDLER/Automated	谜语人	You're making these idiots look even more pathetic than normal, Catwoman. Either put them out of their misery or let them kill you. I don't mind which.	你让这帮白痴看起来比平时还可悲，猫女。要么给他们个痛快，要么就让他们杀了你。哪样我都无所谓。
+Automated_Nervous_Cat_03	PRED_RIDDLER/Automated	谜语人	Are you all seriously telling me that you can't even catch her? What's wrong with you?	你们是认真告诉我，你们连她都抓不到？你们有什么毛病？
+PRED_RIDDLER.Automated/Automated_Nervous_Male	PRED_RIDDLER/Automated	谜语人	I do not pay you to get nervous. I pay you to distract a man who, though no challenge to me, is far beyond what you cretins can understand and is very likely to break a large number of bones in your bodies.	我花钱雇你们，不是让你们来紧张的。我花钱雇你们来牵制一个人，他虽然不是我的对手，却远不是你们这帮白痴能理解的，而且，他很可能会打断你们身上好多根骨头。
+Automated_NumDownFive_Bat	PRED_RIDDLER/Automated	谜语人	So, the Bat has taken down five of you? I will enjoy studying this result in order to find out exactly how you failed me.	看来，那只蝙蝠已经放倒你们五个了？我很乐意研究一下这个结果，看看你们到底是怎么让我失望的。
+PRED_RIDDLER.Automated/AUTOMATED_NumDownFour	PRED_RIDDLER/Automated	谜语人	Four down. Disappointing.	倒下四个了。真令人失望。
+PRED_RIDDLER.Automated/Automated_NumDownOne_Bat	PRED_RIDDLER/Automated	谜语人	That's one down to you, Batman. Enjoy the feeling. I expect it will be the last.	倒下一个，算你的，蝙蝠侠。好好享受这种感觉吧。我想这是最后一次了。
+Automated_NumDownOne_Male	PRED_RIDDLER/Automated	谜语人	First man down. Interesting. If I was a betting man, which of course I am not, I would wager that he is picking you off one by one in order to gain a tactical advantage, using both fear and the unpredictable nature of his attacks.	第一个倒下了。有意思。我要是爱打赌的话，当然我并不爱，我敢赌，他是在一个一个地解决你们，既利用恐惧，又利用他攻击的不可预测，来取得战术优势。
+Automated_NumDownThree_Male	PRED_RIDDLER/Automated	谜语人	I'm running out of time, patience, and, by the apparent collection of broken, unconscious losers he is leaving in his wake, people to stop him.	我快没有时间，没有耐心，而且，从他身后留下的那一堆骨断筋折、不省人事的废物来看，也快没有人能去拦他了。
+Automated_NumDownThree_Male-2	PRED_RIDDLER/Automated	谜语人	Three down. Those odds appear to almost guarantee you will all be defeated by this preposterous buffoon. Prove me wrong.	倒下三个了。照这个概率，你们几乎注定全都会输给这个荒唐的蠢货。证明我错了吧。
+PRED_RIDDLER.Automated/AUTOMATED_NumDownTwo	PRED_RIDDLER/Automated	谜语人	So that's two of you down. I must confess, even my overly pessimistic prediction expected you to last a little longer than this.	看来你们倒下两个了。我得承认，连我那过分悲观的预测，都以为你们能多撑一会儿。
+PRED_RIDDLER.Automated/Automated_NumDownTwo-2	PRED_RIDDLER/Automated	谜语人	Two down. All of you to go.	倒下两个了。你们剩下的一个也跑不掉。
+PRED_RIDDLER.Automated/AUTOMATED_NumLeftFive	PRED_RIDDLER/Automated	谜语人	There are five of you in there. Five, barely functioning, cerebrally challenged monkeys, staggering around in the dark.	你们有五个人在里面。五只勉强能动、脑子有缺陷的猴子，在黑暗里跌跌撞撞。
+PRED_RIDDLER.Automated/AUTOMATED_NumLeftFour	PRED_RIDDLER/Automated	谜语人	So, it's just you four left now. Do you plan to disappoint me, or is there even the slightest chance that you can drag yourself above the admittedly low standards of your peers and actually stop him?	看来，现在只剩你们四个了。你们是打算让我失望，还是说，有那么一丁点的可能，你们能爬出同伙那低得可怜的水准，真的拦住他？
+PRED_RIDDLER.Automated/AUTOMATED_NumLeftOne	PRED_RIDDLER/Automated	谜语人	What number rhymes with fun but ends with you lying on the ground, ribs broken, desperately clawing at pockets of air?	哪个数字跟“嬉戏”押韵，结局却是你躺在地上，肋骨断裂，拼命想抓住一口气？
+PRED_RIDDLER.Automated/AUTOMATED_NumLeftThree	PRED_RIDDLER/Automated	谜语人	So, there are three of you left now. Disappointing but completely predictable.	看来，现在剩你们三个了。令人失望，但完全在意料之中。
+Automated_NumLeftTwo_Bat	PRED_RIDDLER/Automated	谜语人	Oh, come on, Batman. Leaving these two to walk around is actually cruel. If you don't put them out of their misery, I will.	哦，得了吧，蝙蝠侠。让这两个人继续走来走去，其实很残忍。你要是不给他们个痛快，我来。
+PRED_RIDDLER.Automated/Automated_Terrified	PRED_RIDDLER/Automated	谜语人	You are all experiencing fear. An emotion experienced in anticipation of some specific pain or danger. This is perfectly understandable.	你们都正在体验恐惧。一种预感到特定的疼痛或危险时，产生的情绪。这完全可以理解。
+PRED_RIDDLER.Automated/Automated_Terrified-2	PRED_RIDDLER/Automated	谜语人	The sensation you are experiencing is easily over-come using advanced mental calming techniques. Unfortunately, you are all far too stupid to perform them.	你们正在体验的感觉，只要用高级的心理镇静技巧，就能轻松克服。可惜，你们都蠢得学不会。
+PRED_RIDDLER.Automated/Automated_Terrified_01	PRED_RIDDLER/Automated	谜语人	I think it's becoming clear to us all that you will die down there. I can't begin to explain how disappointed I am in you.	我想，我们大家都越来越清楚，你会死在下面。你有多令我失望，我简直说不出来。
+PRED_RIDDLER.Automated/Automated_Terrified_02	PRED_RIDDLER/Automated	谜语人	This is not what I expected. Even from you.	我可没料到会这么糟。哪怕是你们。
+PRED_HQ.Automated/AUTOMATED_AnnounceCentre	PRED_HQ/Automated	哈莉·奎茵	He's in the middle of the room , Goofballs. I know that and I'm not even there!	他就在屋子正中间，傻瓜们。我都不在那儿，连我都知道！
+PRED_HQ.Automated/AUTOMATED_AnnounceHangTakedown	PRED_HQ/Automated	哈莉·奎茵	If I wanted a puppet, I'd ask Mister J to get me one.	我要是想要木偶，就让J先生给我弄一个了。
+PRED_HQ.Automated/AUTOMATED_AnnounceTakedown-2	PRED_HQ/Automated	哈莉·奎茵	One of you idiots has gone missing! Which one is it? Goofballs, speak up!	你们这帮蠢货少了一个！是哪个？傻瓜们，说话！
+PRED_HQ.Automated/AUTOMATED_AnnounceTakedown-3	PRED_HQ/Automated	哈莉·奎茵	Are you all still there? I could've sworn I heard one of your heads cracking against the hard floor.	你们都还在吗？我敢发誓，刚才听见你们哪个的脑袋磕在硬地板上了。
+PRED_HQ.Automated/AUTOMATED_AnnounceWalkways	PRED_HQ/Automated	哈莉·奎茵	Someone check the walkways!	谁去查查走道！
+PRED_HQ.Automated/AUTOMATED_AnnounceWestWalkways	PRED_HQ/Automated	哈莉·奎茵	If one of you doesn't check the west walkway soon, I am going to come down there and start crackin' walnuts.	要是再没人去查西边的走道，我就下来，把你们的脑袋当核桃敲。
+PRED_HQ.Automated/AUTOMATED_Cocky-3	PRED_HQ/Automated	哈莉·奎茵	Mister J tells me you are the best guys he has. Come to think of it, he's sick and a little delusional. I hope for your sake he's right.	J先生跟我说，你们是他手下最好的。仔细一想，他病了，还有点神志不清。为你们着想，但愿他没说错。
+PRED_HQ.Automated/Automated_Cocky_Bat	PRED_HQ/Automated	哈莉·奎茵	You boys will be the ones to stop Batman once and for all. Obviously, you'll be needing my help to do it.	弟兄们，彻底拦住蝙蝠侠的，就是你们了。当然，你们需要我帮忙才行。
+PRED_HQ.Automated/Automated_Cocky_Bat-2	PRED_HQ/Automated	哈莉·奎茵	Let's make this quick, boys. Stop Bat-Brain, now!	速战速决吧，弟兄们。拦住蝙蝠脑袋，快！
+Automated_Cocky_Bat-3	PRED_HQ/Automated	哈莉·奎茵	Stop Bat-Brain, boys.	拦住蝙蝠脑袋，弟兄们。
+PRED_HQ.Automated/Automated_Comms_back_again_01	PRED_HQ/Automated	哈莉·奎茵	What the hell are you idiots playing at? Keep your radios turned on! UNDERSTAND!	你们这帮蠢货到底在搞什么？无线电别关！听懂没有！
+PRED_HQ.Automated/Automated_Comms_back_again_02	PRED_HQ/Automated	哈莉·奎茵	If you idiots keep turning off your radios, I'll have to come down there and hurt you!	你们这帮蠢货要是再关无线电，我就只好下来揍你们了！
+PRED_HQ.Automated/Automated_Comms_back_again_03	PRED_HQ/Automated	哈莉·奎茵	This is getting ridiculous! I thought I told you bozos to keep your radios turned ON!	越来越离谱了！我不是告诉过你们这帮傻瓜，无线电别关吗！
+PRED_HQ.Automated/Automated_Comms_back_first_01	PRED_HQ/Automated	哈莉·奎茵	Hellooooo! Is anyone there? What the hell is going on down there?	喂——！有人在吗？下面到底怎么回事？
+PRED_HQ.Automated/Automated_Comms_back_first_02	PRED_HQ/Automated	哈莉·奎茵	What's going on in there!? I don't remember telling anyone to turn off their radios!	里面怎么回事？！我可不记得叫谁把无线电关掉！
+PRED_HQ.Automated/AUTOMATED_LastMan	PRED_HQ/Automated	哈莉·奎茵	Oh no. It's just you left. If I cared enough to remember your name I might be bothered.	哎呀。就剩你了。我要是在乎到记得住你叫什么，没准会担心一下。
+PRED_HQ.Automated/AUTOMATED_LastMan-2	PRED_HQ/Automated	哈莉·奎茵	Just one of you? Oooooh, you must be really scared.	就剩你一个了？哦——，你肯定怕死了吧。
+PRED_HQ.Automated/AUTOMATED_Nervous-3	PRED_HQ/Automated	哈莉·奎茵	You don't wanna let little ol' me down, do you, boys?	你们不会想让小女子我失望吧，弟兄们？
+PRED_HQ.Automated/Automated_Nervous-6	PRED_HQ/Automated	哈莉·奎茵	Oh, for the love of Mister J... Mister J.	哦，看在J先生的分上……J先生啊。
+PRED_HQ.Automated/Automated_Nervous_Bat	PRED_HQ/Automated	哈莉·奎茵	You look scared, boys. I don't blame ya. He's really spooky.	你们看着好像怕了，弟兄们。我不怪你们。他真的很瘆人。
+PRED_HQ.Automated/Automated_Nervous_Male	PRED_HQ/Automated	哈莉·奎茵	If you don't stop him, I'll tell Mister J and he'll cut off your legs and make you tap dance.	你们要是不拦住他，我就告诉J先生，他会砍掉你们的腿，再叫你们跳踢踏舞。
+PRED_HQ.Automated/Automated_Nervous_Male-2	PRED_HQ/Automated	哈莉·奎茵	He's making you look stupid. I should be the one making you look stupid. Hmmm? How about I make you all wear nice little dresses?	他把你们弄得像傻瓜。能把你们弄得像傻瓜的，应该是我。嗯？不如让你们都穿上漂亮的小裙子？
+PRED_HQ.Automated/Automated_Nervous_Male-3	PRED_HQ/Automated	哈莉·奎茵	He's making you look stoooopid!	他把你们弄得像傻——瓜！
+PRED_HQ.Automated/AUTOMATED_NumDownFive	PRED_HQ/Automated	哈莉·奎茵	He's taken down five of you. Pathetic.	他放倒你们五个了。真可悲。
+PRED_HQ.Automated/AUTOMATED_NumDownFour	PRED_HQ/Automated	哈莉·奎茵	Four down. This is not a good news for the home team.	倒下四个了。对主队来说，这可不是好消息。
+PRED_HQ.Automated/Automated_NumDownOne-4	PRED_HQ/Automated	哈莉·奎茵	One down. The rest of you idiots to go.	倒下一个。你们剩下的蠢货也跑不掉。
+PRED_HQ.Automated/Automated_NumDownOne_Bat	PRED_HQ/Automated	哈莉·奎茵	Boom. Batman takes out goon number one. Let's give him that one for free and blow the rodent's face off next time.	砰。蝙蝠侠干掉一号打手。这一个就算白送他的，下次把那只耗子的脸轰掉。
+PRED_HQ.Automated/Automated_NumDownThree-2	PRED_HQ/Automated	哈莉·奎茵	Three down!	倒下三个了！
+PRED_HQ.Automated/AUTOMATED_NumDownTwo	PRED_HQ/Automated	哈莉·奎茵	Now you've lost a second man. Careless, dumbasses!	你们又少了一个。真不小心，蠢货们！
+PRED_HQ.Automated/AUTOMATED_NumLeftFive	PRED_HQ/Automated	哈莉·奎茵	There's five of you left in there. Should be plenty to stop one man.	里头还剩你们五个。拦住一个人，应该绰绰有余了。
+PRED_HQ.Automated/AUTOMATED_NumLeftFour	PRED_HQ/Automated	哈莉·奎茵	So let's get this straight. Four of you should be enough to stop a man dressed up as a bat, right?	咱们理一理。你们有四个人，拦住一个打扮成蝙蝠的家伙，应该够了，对吧？
+PRED_HQ.Automated/AUTOMATED_NumLeftOne	PRED_HQ/Automated	哈莉·奎茵	Mr. J will be very disappointed it's just you left.	只剩你一个了，J先生会很失望的。
+PRED_HQ.Automated/AUTOMATED_NumLeftThree	PRED_HQ/Automated	哈莉·奎茵	Are three idiots enough to take out a bat? I don't think so.	三个白痴够不够收拾一只蝙蝠？我看不够。
+PRED_HQ.Automated/Automated_Terrified	PRED_HQ/Automated	哈莉·奎茵	Stop acting like broken children.	别跟一群吓坏了的小孩似的。
+PRED_HQ.Automated/Automated_Terrified-2	PRED_HQ/Automated	哈莉·奎茵	Pull yourselves together or I'll get Mister Hammer to tear you apart.	都给我振作点，不然我叫锤子先生把你们撕碎。
+PRED_HQ.Automated/Automated_Terrified-3	PRED_HQ/Automated	哈莉·奎茵	C'mon, suck it up, ya little girls!	快点，咬咬牙，你们这帮小姑娘！
+PRED_HQ.Automated/Automated_Terrified-4	PRED_HQ/Automated	哈莉·奎茵	I'm running out of idiot henchmen. Stop him!	我的白痴手下快用完了。拦住他！
+CH2_End_02	PRED_HQ/CH2_End	哈莉·奎茵	How do you think poor Mister J is going to get better if you idiots fail to stop the rodent?	你们这帮蠢货要是拦不住那只耗子，可怜的J先生还怎么好起来啊？
+Automated_AnnounceCentre_Bat	PRED_J/Automated	小丑	The Bat is standing in the middle of the damn room. I mean, really, do you guys want me to get up out of my sick bed and come down there to show you how to do it?	那只蝙蝠就站在该死的屋子正中间。说真的，你们是不是想让我从病床上爬起来，下来教教你们怎么干？
+PRED_J.Automated/AUTOMATED_AnnounceHangTakedown	PRED_J/Automated	小丑	Have you idiots got nothing better to do than hang out down there? Maybe I should come down and kick your butts? Hell, maybe I'll cut your throats while I'm there.	你们这帮蠢货就没有更好的事做，非要在下面闲逛？要不我下来踢踢你们的屁股？嗨，没准我顺手把你们的喉咙也割了。
+AUTOMATED_AnnounceTakedown	PRED_J/Automated	小丑	Boom! One man down. It's looking like a re-run of last time.	砰！倒下一个。看着像是上回的重播啊。
+PRED_J.Automated/AUTOMATED_AnnounceTakedown-2	PRED_J/Automated	小丑	Someone's missing in there. Is it you?	里头少了个人。是你吗？
+PRED_J.Automated/AUTOMATED_AnnounceTakedown-3	PRED_J/Automated	小丑	Oooh. I think I just heard someone's skull cracking against that nice hard floor. Mind the bloody puddle.	哦——。我好像刚听见，谁的脑壳在那片又漂亮又硬的地板上裂开了。小心那摊血。
+Automated_AnnounceTakedown_01	PRED_J/Automated	小丑	Is that the sound of one of your faces hitting something hard? I hope so.	那是你们哪个的脸，撞上了什么硬东西的声音吗？但愿是。
+Automated_AnnounceWalkways_Bat	PRED_J/Automated	小丑	Will one of you maniacs please go and check the walkways? And if the Bat gets you, at least have the courtesy to warn us. Scream or something.	你们这帮疯子，能不能去个人查查走道？你们要是被那只蝙蝠抓住了，至少懂点礼貌，提醒我们一声。惨叫一声什么的。
+PRED_J.Automated/AUTOMATED_AnnounceWestWalkways	PRED_J/Automated	小丑	I feel a chill coming from the west. No, no, hang on, it's just one of you idiots out cold on the floor.	我感觉到西边有一股凉意。不对，不对，等等，是你们哪个白痴，凉在地板上了。
+PRED_J.Automated/AUTOMATED_Cocky-2	PRED_J/Automated	小丑	Let's make this quick, boys. I've got an important operation that I'm just dying to have done.	速战速决吧，弟兄们。我有个重要的手术，等得要死了。
+PRED_J.Automated/AUTOMATED_Cocky-3	PRED_J/Automated	小丑	You guys are like family to me. And you know how much pain I went through killing my family.	你们就像我的家人。而你们也知道，杀掉我家人的时候，我有多痛苦。
+PRED_J.Automated/Automated_Cocky_Bat	PRED_J/Automated	小丑	I think we all feel confident about stopping Batman this time, right?	我想，这回要拦住蝙蝠侠，咱们都很有信心，对吧？
+PRED_J.Automated/Automated_Cocky_Bat-2	PRED_J/Automated	小丑	Hey, Bats. Can you hear me? If you can, let my boys know where you are. Help them get this over with quick.	嘿，蝙蝠仔。你听得见吗？听得见的话，就告诉我的弟兄们你在哪儿。帮他们早点了事。
+Automated_Cocky_Ch5_train_01	PRED_J/Automated	小丑	That miserable double-crossing Bat has betrayed me, boys. If you see him, kill him and bring the cure back to me!	那只可恶的两面三刀的蝙蝠背叛了我，弟兄们。看见他就宰了他，把解药给我带回来！
+Automated_Cocky_Ch5_train_02	PRED_J/Automated	小丑	I'm fading fast here. Find my precious cure and kill whoever's holding it.	我快不行了。找到我的宝贝解药，谁拿着，就杀了谁。
+Automated_Cocky_Ch5_train_03	PRED_J/Automated	小丑	When you see the Bat, kill him and get my cure. I mean it. Break every bone in his body if you have to, but don't break my cure.	看见那只蝙蝠就杀了他，拿到我的解药。我说真的。必要的话，把他全身的骨头都打断，可别把我的解药打破了。
+PRED_J.Automated/Automated_Comms_back_again_01	PRED_J/Automated	小丑	You let it happen again, you incompetent fools! Hold on while I pull out this tube and come down there and strangle you with it!	你们又让他得手了，你们这帮没用的傻瓜！等着，我把这根管子拔出来，下来用它勒死你们！
+PRED_J.Automated/Automated_Comms_back_again_02	PRED_J/Automated	小丑	What is it? Bored of listening to me? If it happens again, I'll come down there to make sure you never hear my voice again!	怎么？听我说话听腻了？再有下次，我就下来，保证你们再也听不见我的声音！
+PRED_J.Automated/Automated_Comms_back_first_01	PRED_J/Automated	小丑	...And so to sum up, that's what I'll do to you if you ever turn off your communications again. Understood?	……总而言之，你们要是敢再关通讯，我就会这么对付你们。听懂没有？
+PRED_J.Automated/Automated_Comms_back_first_02	PRED_J/Automated	小丑	Oh, so you are there! Good. Don't let it happen again.	哦，原来你们在啊！很好。别再有下次了。
+PRED_J.Automated/Automated_COMMS_back_first_03	PRED_J/Automated	小丑	Where have you knuckle-heads been? Don't you know I'm dying here?!	你们这帮木头脑袋上哪儿去了？你们不知道我都快死了吗？！
+PRED_J.Automated/AUTOMATED_LastMan	PRED_J/Automated	小丑	Only one of you left. What a shame.	就剩你一个了。真遗憾。
+PRED_J.Automated/AUTOMATED_LastMan-2	PRED_J/Automated	小丑	Just one of you? You must be kind of scared right now. Boo!	就剩你一个了？你现在肯定有点怕吧。哇！
+PRED_J.Automated/AUTOMATED_Nervous-2	PRED_J/Automated	小丑	Do you want me to get Abramovici down there for a motivational speech? I hear he's got a way of hammering the point home.	要不要我叫阿布拉莫维奇下来，给你们做个励志演讲？听说他说起话来，字字都像锤子砸钉子。
+PRED_J.Automated/AUTOMATED_Nervous-3	PRED_J/Automated	小丑	Don't let me down, boys. If you do, I may have to drop you, too.	别让我倒下，弟兄们。不然，我没准也得让你们倒下。
+PRED_J.Automated/Automated_Nervous_Bat	PRED_J/Automated	小丑	Are you guys OK? It's just Batman. He's probably not ever really killed anyone. Still, you never know when he plans on starting, do you?	你们没事吧？不过是蝙蝠侠嘛。他大概从来没真的杀过人。不过，谁知道他打算什么时候开始杀呢，对吧？
+Automated_Nervous_CH7_steelext_01	PRED_J/Automated	小丑	Listen to me. I'm got a little project going on in here. Don't let Batman spoil it!	听着。我这边正忙着一个小项目。别让蝙蝠侠搅黄了！
+Automated_Nervous_CH7_steelext_02	PRED_J/Automated	小丑	Don't worry about him, boys. He's just annoyed that Harley outsmarted him. I know, it is hard to believe, but hey ho.	别担心他，弟兄们。他只是不高兴，让哈莉给耍了。我知道，很难相信，不过，没办法。
+Automated_Nervous_CH7_steelext_03	PRED_J/Automated	小丑	I need some time here. Do not let anyone into the Steel Mill. Not the Bat, not the Cat, not even a rat. Oh, but let Harley in when she gets there.	我这边需要点时间。别让任何人进钢铁厂。蝙蝠不行，猫不行，耗子也不行。哦，不过哈莉来了要放她进来。
+Automated_Nervous_CH7_steelext_04	PRED_J/Automated	小丑	There's no way that he can get past all of you. Some of you, yes, most of you, well, I guess most of you will suffer some sort of minor bruising but I am sure that at least one of you will survive long enough to put a bullet in the Bat's brain.	他不可能从你们所有人这儿过去。你们有些人，也许会，你们大多数人，嗯，我看你们大多数人，多少会青一块紫一块的，不过我敢说，你们至少有一个能活得够久，往那只蝙蝠脑袋里送颗子弹。
+Automated_Nervous_GCPD_03	PRED_J/Automated	小丑	I'm just dying to see which one of you losers Batman takes out first. Let me see, eenie, meenie, miney, mo	你们这帮废物，蝙蝠侠会先放倒哪一个，我真是好奇得要死。让我看看，点兵点将，点到谁……
+PRED_J.Automated/Automated_Nervous_Male	PRED_J/Automated	小丑	He's making you idiots look like fools. That's my job!	他把你们这帮白痴弄得像傻瓜。那是我的活！
+Automated_Nervous_Nervous_train_01	PRED_J/Automated	小丑	Find him. My life depends on it, so now so does yours.	找到他。我的命就靠这个了，所以现在，你们的命也是。
+Automated_Nervous_Nervous_train_02	PRED_J/Automated	小丑	Did I ever tell you about the day I found out I was sick? No? I remember it clearly. It was that night when I first met Harley.	我有没有跟你们讲过，我发现自己病了的那天？没有？我记得很清楚。就是我第一次遇见哈莉的那个晚上。
+Automated_Nervous_Nervous_train_03	PRED_J/Automated	小丑	Bats! If you can hear me, and let's be honest here, you can, I want you to know, that, whatever you do to these guys, I'm still going to win.	蝙蝠仔！要是你听得见，老实说，你听得见，我要让你知道，不管你怎么对付这帮家伙，赢的还是我。
+Automated_Nervous_train_04	PRED_J/Automated	小丑	Do you really think you can just sneak through here with my delicious cure, Bats? I mean, I'm sure you can, but I know you too well, now don't I? After all, we both know you won't be able to resist crackin' a few skulls on the way through.	你真以为，你能带着我那美味的解药，从这儿溜过去，蝙蝠仔？我是说，你肯定溜得过去，可是我太了解你了，不是吗？毕竟咱们都知道，你一路过来，绝对忍不住要敲碎几个脑壳。
+PRED_J.Automated/AUTOMATED_NumDownFive	PRED_J/Automated	小丑	Five of you. Five? What is wrong with you idiots?	你们五个。五个？你们这帮白痴有什么毛病？
+PRED_J.Automated/AUTOMATED_NumDownFour	PRED_J/Automated	小丑	Four down. How many of you are left? I lose track of henchmen so easily. Maybe I should keep a list?	倒下四个了。还剩你们几个来着？手下的数目，我总是记不清。要不列个单子？
+PRED_J.Automated/AUTOMATED_NumDownOne	PRED_J/Automated	小丑	Boom. And the quarterback is toast. Oh, sorry, I wasn't paying attention. Did someone just get taken out down there?	砰。四分卫完蛋了。哦，不好意思，我没注意听。刚才下面是不是有人被放倒了？
+PRED_J.Automated/Automated_NumDownThree-2	PRED_J/Automated	小丑	Three down! Not happy, boys.	倒下三个了！我不高兴了，弟兄们。
+PRED_J.Automated/AUTOMATED_NumDownTwo	PRED_J/Automated	小丑	That's two down. Do you realize how much it costs training you guys? It really isn't that much.	倒下两个了。你们知道训练你们要花多少钱吗？其实也没多少。
+PRED_J.Automated/Automated_NumDownTwo-2	PRED_J/Automated	小丑	Two down. All of you to go.	倒下两个了。你们剩下的一个也跑不掉。
+PRED_J.Automated/AUTOMATED_NumLeftFive	PRED_J/Automated	小丑	Five against one. Good odds in a game of tennis. Bad odds for you idiots.	五个对一个。打网球的话，胜算不错。对你们这帮白痴来说，胜算可不怎么样。
+Automated_NumLeftFour_Bat	PRED_J/Automated	小丑	Is four of you enough to stop Batman? Are you confident? I'm not.	你们四个够拦住蝙蝠侠吗？有信心吗？我可没有。
+PRED_J.Automated/AUTOMATED_NumLeftThree	PRED_J/Automated	小丑	Three of you left? It's not good, is it?	剩你们三个了？不妙，对吧？
+PRED_J.Automated/AUTOMATED_NumLeftTwo	PRED_J/Automated	小丑	Two? Two? You'd fit right into old melty face's gang.	两个？两个？你们去那个老烂脸的帮里正合适。
+PRED_J.Automated/Automated_Terrified	PRED_J/Automated	小丑	Do you need a motivational speech about now? OK. I think you are all going to die down there. This will be the last voice you hear before you cross over to the other side. And I am very, very, very disappointed in you.	这时候，是不是该给你们来段励志演讲？好吧。我看你们全都会死在下面。这会是你们去另一个世界之前，听到的最后一个声音。而我对你们，非常，非常，非常失望。
+PRED_J.Automated/Automated_Terrified-2	PRED_J/Automated	小丑	You're going to pieces like a puppy in a blender. Pull yourselves together!	你们都碎成一地了，跟搅拌机里的小狗似的。给我振作点！
+PRED_J.Automated/Automated_Terrified-3	PRED_J/Automated	小丑	You boys have got the same helpless terrified look in your eyes as my doctor did when he told me I was sick. I said, you think that's sick? Take a look at this!	弟兄们，你们眼里那副无助又害怕的神情，跟我医生告诉我我有病的时候一模一样。我说，你觉得这叫有病？你看看这个！
+PRED_J.Automated/Automated_Terrified-4	PRED_J/Automated	小丑	At this rate, I'll be all out of idiot henchmen before the end of the night.	照这个速度，今晚还没过完，我的白痴手下就用光了。
+PRED_J.Automated/Automated_Terrified-5	PRED_J/Automated	小丑	I am very disappointed in you boys. Really, you're all dead to me now.	我对你们非常失望，弟兄们。说真的，在我眼里，你们全都是死人了。
+Automated_Nervous_GCPD_01	PRED_J/Automated_Nervous_GCPD	小丑	I really hope you won't let me down here, boys. But if you do, I won't be cross. I'll be dead and Harley will be really, really upset. And seriously, you don't want to see that.	我真心希望，你们不会让我失望，弟兄们。不过就算让我失望了，我也不会生气。因为我已经死了，而哈莉会非常、非常难过。说真的，你们不会想看到那场面的。
+Automated_Nervous_GCPD_02	PRED_J/Automated_Nervous_GCPD	小丑	Batman had better not get into the GCPD before Harley.	蝙蝠侠最好别赶在哈莉前面进了GCPD。
+CH4_Ending_01	PRED_J/CH4_Ending	小丑	Well, that's just great. Here I am on my deathbed and you miserable fools can't even stop some fool dressed up like a bat. I needed those guns. Now how am I going to... oops. Sorry, Bats, I nearly gave it away there, didn't I?	哎，真是好极了。我都躺在床上等死了，你们这帮可怜的傻瓜，居然连个打扮成蝙蝠的傻瓜都拦不住。我需要那些枪啊。这下我还怎么……哎哟。不好意思，蝙蝠仔，我差点说漏嘴了，对吧？
+CH4_Ending_02	PRED_J/CH4_Ending	小丑	Hello? Henchmen? Can you hear me? Where are my guns? They are very important if my plan to... Oh, are you still down there, Bats? Pity.	喂？手下们？你们听得见吗？我的枪呢？那些枪非常重要，要是我的计划想……哦，你还在下面啊，蝙蝠仔？真可惜。
+CH4_Ending_03	PRED_J/CH4_Ending	小丑	I can't believe you let him stop you! What is it? Not enough secret weapons from old Hugo?	我真不敢相信，你们居然让他拦住了！怎么回事？老雨果给的秘密武器不够多？
+CH5_GCPD_END_01	PRED_J/CH5_GCPD_END	小丑	Why do you keep doing this to me? It's like you idiots spend every single day thinking up ways to leave me bitterly disappointed. Harley, when you get to the GCPD, kill a couple of 'em for me, will you, dear.	你们为什么老是这么对我？你们这帮白痴，好像每天都在琢磨，怎么才能让我失望透顶。哈莉，等你到了GCPD，替我宰掉他们几个，好吗，亲爱的。
+CH5_GCPD_END_02	PRED_J/CH5_GCPD_END	哈莉·奎茵	No problem, sweetie.	没问题，亲爱的。
+CH5_GCPD_END_04	PRED_J/CH5_GCPD_END	小丑	If any of you are still conscious, get back to base now.	你们谁要是还醒着，马上回基地。
+CH6_ending_01	PRED_J/CH6_ending	小丑	Well, that was terribly disappointing, wasn't it? Still, look on the bright side. I'm feeling much better. How about you?	唉，真是太令人失望了，对吧？不过，往好处想。我感觉好多了。你呢？
+CH6_ending_02	PRED_J/CH6_ending	小丑	Hey, Batman. You took out those idiots like a man who hasn't only got hours left to live. Well done. I'll be seeing you soon. I can't wait.	嘿，蝙蝠侠。你放倒那帮白痴的样子，可不像个只剩几小时好活的人。干得好。咱们很快就会见面。我都等不及了。
+CH6_ending_03	PRED_J/CH6_ending	小丑	Well, what do you know? You did it. You took 'em all out. I should be sad, I suppose, but the truth is, I'm happy. Happier than I've been in years. How about you?	哟，你猜怎么着？你做到了。你把他们全放倒了。我想我该难过，可说实话，我很高兴。好多年没这么高兴过了。你呢？
+CH6_Steel_ext_end_01	PRED_J/CH6_Steel_ext_end	小丑	Do I have to do everything myself around here? All I asked was that you stopped the stupid Batman. I managed to get a syringe of my blood in his neck for God's sake, and I'm half-dead. What's your excuse?	这儿什么事都得我自己来吗？我只不过叫你们拦住那个蠢蝙蝠侠。天哪，我都半死不活了，还往他脖子里扎了一针我的血。你们有什么借口？
+AUTOMATED_AnnounceBottom	PRED_MAYOR/Automated	雨果·斯特兰奇	Are you blind? Look down on the ground.	你们瞎了吗？往下看，看地面。
+AUTOMATED_AnnounceCentre_Male	PRED_MAYOR/Automated	雨果·斯特兰奇	He's making fools of you all. Converge on the center of the room.	他在耍你们所有人。向房间中央靠拢。
+AUTOMATED_AnnounceControlRoom-2	PRED_MAYOR/Automated	雨果·斯特兰奇	Quick. Move to the control room. Now!	快。去控制室。马上！
+AUTOMATED_AnnounceControlRoom_Bat	PRED_MAYOR/Automated	雨果·斯特兰奇	Batman has taken out a guard in the control room.	蝙蝠侠在控制室放倒了一名守卫。
+AUTOMATED_AnnounceHangTakedown_Male	PRED_MAYOR/Automated	雨果·斯特兰奇	He's tying you up like puppets.	他把你们像木偶一样捆起来了。
+AUTOMATED_AnnounceLift	PRED_MAYOR/Automated	雨果·斯特兰奇	Move to the elevator.	去电梯那儿。
+PRED_MAYOR.Automated/AUTOMATED_AnnounceTakedown-3	PRED_MAYOR/Automated	雨果·斯特兰奇	Check your numbers.	清点人数。
+AUTOMATED_AnnounceTakedown_Male	PRED_MAYOR/Automated	雨果·斯特兰奇	He's taken one of you imbeciles out.	你们这帮蠢材，被他放倒了一个。
+PRED_MAYOR.Automated/AUTOMATED_AnnounceWalkways	PRED_MAYOR/Automated	雨果·斯特兰奇	Check the walkways.	检查走道。
+PRED_MAYOR.Automated/AUTOMATED_AnnounceWestWalkways	PRED_MAYOR/Automated	雨果·斯特兰奇	Move to the west walkway.	去西边的走道。
+PRED_MAYOR.Automated/Automated_Cocky_Bat	PRED_MAYOR/Automated	雨果·斯特兰奇	Your job is to take down Batman and protect this tower.	你们的任务是放倒蝙蝠侠，保护这座塔。
+AUTOMATED_Cocky_Male	PRED_MAYOR/Automated	雨果·斯特兰奇	He's all ours. We own Gotham.	他是我们的了。哥谭是我们的。
+PRED_MAYOR.Automated/Automated_Comms_back_again_01	PRED_MAYOR/Automated	雨果·斯特兰奇	If you continue to disobey my instructions and turn off your radios there will be serious consequences.	你们要是继续违抗我的指示，关掉无线电，后果会很严重。
+PRED_MAYOR.Automated/Automated_Comms_back_again_02	PRED_MAYOR/Automated	雨果·斯特兰奇	Do not turn off your radios. I must be in contact with you at all times.	不许关掉无线电。我必须随时能联系到你们。
+PRED_MAYOR.Automated/AUTOMATED_LastMan	PRED_MAYOR/Automated	雨果·斯特兰奇	It's just you left. Stay alert.	只剩你一个了。保持警惕。
+PRED_MAYOR.Automated/AUTOMATED_LastMan-2	PRED_MAYOR/Automated	雨果·斯特兰奇	Just one of you? Very disappointing.	只剩你一个了？真令人失望。
+PRED_MAYOR.Automated/Automated_Nervous_Bat	PRED_MAYOR/Automated	雨果·斯特兰奇	I want that interfering Bat dead.	我要那只碍事的蝙蝠死。
+PRED_MAYOR.Automated/Automated_Nervous_Male	PRED_MAYOR/Automated	雨果·斯特兰奇	He is making fools of you. Stop him.	他在耍你们。拦住他。
+PRED_MAYOR.Automated/Automated_Nervous_Male-2	PRED_MAYOR/Automated	雨果·斯特兰奇	This is no time for nerves. Stay focused and kill him.	现在不是紧张的时候。集中精神，杀了他。
+PRED_MAYOR.Automated/Automated_Nervous_Male-3	PRED_MAYOR/Automated	雨果·斯特兰奇	Don't let me down. You are better than he is. Remember that.	别让我失望。你们比他强。记住这一点。
+AUTOMATED_Nervous_Male-4	PRED_MAYOR/Automated	雨果·斯特兰奇	He's making you look like children.	他把你们弄得像一群小孩。
+AUTOMATED_NumDownFive_Male	PRED_MAYOR/Automated	雨果·斯特兰奇	He's taken out five of you. Pathetic.	他放倒你们五个了。真可悲。
+PRED_MAYOR.Automated/AUTOMATED_NumDownFour	PRED_MAYOR/Automated	雨果·斯特兰奇	Four down. This is not a good result.	倒下四个了。这个结果可不好。
+PRED_MAYOR.Automated/Automated_NumDownOne-4	PRED_MAYOR/Automated	雨果·斯特兰奇	You're one man down. Work harder.	你们少了一个人。再加把劲。
+PRED_MAYOR.Automated/Automated_NumDownThree-2	PRED_MAYOR/Automated	雨果·斯特兰奇	Three down. This is clearly not acceptable.	倒下三个了。这显然不可接受。
+AUTOMATED_NumDownTwo_Male	PRED_MAYOR/Automated	雨果·斯特兰奇	He has taken out two of you. Find him.	他放倒你们两个了。找到他。
+AUTOMATED_NumLeftFive_Male	PRED_MAYOR/Automated	雨果·斯特兰奇	There are five of you left in there. That should be plenty to stop one man.	里面还剩你们五个。拦住一个人，应该绰绰有余了。
+PRED_MAYOR.Automated/AUTOMATED_NumLeftFour	PRED_MAYOR/Automated	雨果·斯特兰奇	Looks like it's four against one. I advise keeping it that way!	看来是四个对一个。我建议你们别再少人了！
+AUTOMATED_NumLeftOne_Bat	PRED_MAYOR/Automated	雨果·斯特兰奇	Well, well. It looks like it's just you and the Batman. I am very disappointed.	哎呀，哎呀。看来只剩你和蝙蝠侠了。我非常失望。
+PRED_MAYOR.Automated/AUTOMATED_NumLeftThree	PRED_MAYOR/Automated	雨果·斯特兰奇	Three against one.	三个对一个。
+PRED_MAYOR.Automated/AUTOMATED_NumLeftTwo	PRED_MAYOR/Automated	雨果·斯特兰奇	Ridiculous. It's just two of you now. Coordinate. Work together! Do something.	荒唐。现在只剩你们两个了。配合。一起行动！做点什么。
+PRED_MAYOR.Automated_Comms_back_first/Automated_Comms_back_first_01	PRED_MAYOR/Automated_Comms_back_first	雨果·斯特兰奇	What are you doing? Turning off your radios in not permitted; ever.	你们在干什么？关掉无线电是不允许的，任何时候都不允许。
+AUTOMATED_NumDownOne_PRED_MAYOR_AUTOMATED_NumDownOne	PRED_MAYOR/AUTOMATED_NumDownOne	雨果·斯特兰奇	We are one man down. Let's keep it that way.	我们少了一个人。别再少了。
+AUTOMATED_NumDownThree_PRED_MAYOR_AUTOMATED_NumDownThree	PRED_MAYOR/AUTOMATED_NumDownThree	雨果·斯特兰奇	Three down. Your numbers are dwindling.	倒下三个了。你们的人越来越少了。
+CH7_ending_01	PRED_MAYOR/CH7_ending	雨果·斯特兰奇	This is unacceptable. I taught you better than this. Oh, Batman, this is not over.	这不可接受。我教你们的可不是这样。哦，蝙蝠侠，这事还没完。
+CH7_ending_02	PRED_MAYOR/CH7_ending	雨果·斯特兰奇	Months of training and still you fail to beat the Batman. This is unacceptable.	训练了几个月，你们还是打不过蝙蝠侠。这不可接受。
+PRED_PENG.Automated/AUTOMATED_AnnounceCentre	PRED_PENG/Automated	企鹅人	He's standing in the middle of you, you stupid, blind, idiots.	他就站在你们中间，你们这帮又蠢又瞎的白痴。
+PRED_PENG.Automated/AUTOMATED_AnnounceTakedown-2	PRED_PENG/Automated	企鹅人	I've lost one of you idiots. Let's end it there.	你们这帮白痴少了一个。到此为止，别再少了。
+PRED_PENG.Automated/AUTOMATED_AnnounceWalkways	PRED_PENG/Automated	企鹅人	Check the walkways. Now!	去查走道。马上！
+PRED_PENG.Automated/AUTOMATED_AnnounceWestWalkways	PRED_PENG/Automated	企鹅人	Move to the West Walkway. Now!	去西边的走道。马上！
+PRED_PENG.Automated/AUTOMATED_Cocky	PRED_PENG/Automated	企鹅人	You 'orrible lot look like just the people to stop Batman. Don't disappoint me.	看你们这副凶神恶煞的样子，正是拦住蝙蝠侠的料。别让我失望。
+PRED_PENG.Automated/AUTOMATED_Cocky-2	PRED_PENG/Automated	企鹅人	I want him stopped quick, bundled up and stuck on display. You understand?	我要你们赶紧拦住他，捆起来，摆进展柜。你们听懂没有？
+PRED_PENG.Automated/AUTOMATED_Cocky-3	PRED_PENG/Automated	企鹅人	Don't disappoint me again. Stop -- Batman -- now!	别再让我失望了。拦住——蝙蝠侠——马上！
+AUTOMATED_Cocky-4	PRED_PENG/Automated	企鹅人	I'm looking forward to sticking that ugly, pointy-eared freak on display. Make it happen.	我等着把那个尖耳朵的丑怪胎摆出来展览呢。给我办到。
+Automated_Cocky_train_01	PRED_PENG/Automated	企鹅人	Don't you dare let 'im get to my disruptor!	你们敢让他碰到我的干扰器试试！
+Automated_Cocky_train_02	PRED_PENG/Automated	企鹅人	I'm paying you to protect that thing. Don't let me down.	我花钱是让你们保护那玩意儿的。别让我失望。
+Automated_Cocky_train_03	PRED_PENG/Automated	企鹅人	That disruptor is the only thing keeping you alive. If it stops working, it's not Batman you need to be worrying about!	就是那台干扰器，你们才活得到现在。它要是停了，你们该担心的就不是蝙蝠侠了！
+Automated_Cocky_train_04	PRED_PENG/Automated	企鹅人	If that disruptor stops working, Batman will be free to stroll right into my lovely museum, and if you let that happen, I'll make sure you all get to see what I'm keeping under the Iceberg Lounge.	那台干扰器要是停了，蝙蝠侠就能大摇大摆走进我这座漂亮的博物馆，你们要是让这种事发生，我保证让你们都去见识见识，我在冰山俱乐部下面养了什么。
+PRED_PENG.Automated/Automated_Comms_back_again_01	PRED_PENG/Automated	企鹅人	Do you lot want me to come down and shove a radio up your arse? No? Then keep 'em working!	你们是不是想让我下来，把无线电塞进你们屁眼里？不想？那就给我开着！
+PRED_PENG.Automated/Automated_Comms_back_again_02	PRED_PENG/Automated	企鹅人	What's going on down there? Did you all just decide to turn off your damn radios at the same time? Do you really want me to come down there and teach you a lesson?	下面怎么回事？你们是全都约好了，同时把该死的无线电关掉？你们真想让我下来，给你们一点教训？
+PRED_PENG.Automated/Automated_Comms_back_first_01	PRED_PENG/Automated	企鹅人	What the bloody 'ell is 'appening down there? Where 'ave you all been?!	下面他妈的到底怎么回事？你们都上哪儿去了？！
+PRED_PENG.Automated/Automated_Comms_back_first_02	PRED_PENG/Automated	企鹅人	What are you lot playing at? You're supposed to be using the radios, not turning 'em off!	你们在搞什么？无线电是给你们用的，不是拿来关的！
+PRED_PENG.Automated/AUTOMATED_LastMan	PRED_PENG/Automated	企鹅人	It's just you, son.	就剩你了，小子。
+PRED_PENG.Automated/AUTOMATED_LastMan-2	PRED_PENG/Automated	企鹅人	All alone, son. You'd better not piss me off by dying. I'd hate to have to wake you up to kill you again.	就你一个人了，小子。你最好别死了来惹我生气。我可不想还得把你弄醒，再杀你一遍。
+AUTOMATED_Nervous	PRED_PENG/Automated	企鹅人	C'mon. Pull yourselves together. I'm paying you for results, give me them.	快点。都给我振作点。我花钱雇你们是要看结果的，拿结果来。
+PRED_PENG.Automated/AUTOMATED_Nervous-2	PRED_PENG/Automated	企鹅人	I've got a lovely one-armed mercenary up here just waiting to come down and teach you lot what it means to fail me. Shall I let out of his cage?	我这上头有个可爱的独臂雇佣兵，就等着下来教教你们，让我失望是什么下场。要不要我把他从笼子里放出来？
+PRED_PENG.Automated/AUTOMATED_Nervous-3	PRED_PENG/Automated	企鹅人	Do not fail me. I will not forgive you. Understand?	不许让我失望。我不会饶了你们的。懂吗？
+PRED_PENG.Automated/Automated_Nervous-4	PRED_PENG/Automated	企鹅人	Is it too much to ask that you just do your job and stop him? Tell me it's not.	就叫你们干好自己的活，拦住他，这要求很过分吗？告诉我不过分。
+Automated_Nervous-5	PRED_PENG/Automated	企鹅人	This is not making me happy. He's making you lot look like fools.	我可不高兴。他把你们弄得像一帮傻瓜。
+PRED_PENG.Automated/Automated_Nervous-6	PRED_PENG/Automated	企鹅人	Stop 'im. He's making you look like a bunch of girls.	拦住他。他把你们弄得像一帮小姑娘。
+PRED_PENG.Automated/Automated_Nervous_01	PRED_PENG/Automated	企鹅人	You're supposed to be good at this! He's making you look like idiots!	你们不是应该很能打吗！他把你们弄得像白痴！
+PRED_PENG.Automated/Automated_Nervous_02	PRED_PENG/Automated	企鹅人	Do I need to remind you that I will personally choke the life out of everyone who let's me down?	还要我提醒你们吗，谁让我失望，我就亲手掐死谁？
+PRED_PENG.Automated/Automated_Nervous_03	PRED_PENG/Automated	企鹅人	Are you mucking me about? Find him!	你们在耍我吗？找到他！
+PRED_PENG.Automated/AUTOMATED_NumDownFive	PRED_PENG/Automated	企鹅人	Five down. It's not looking good, boys.	倒下五个了。情况不妙啊，弟兄们。
+PRED_PENG.Automated/AUTOMATED_NumDownFour	PRED_PENG/Automated	企鹅人	Four down. Four? Is someone havin' a laugh?	倒下四个了。四个？开什么玩笑？
+PRED_PENG.Automated/AUTOMATED_NumDownOne	PRED_PENG/Automated	企鹅人	I'm one man down. That's not good is it? Still, I'm sure the rest of you will do your best not to disappoint me.	我少了一个人。这可不好，对吧？不过，我相信你们剩下的人，会尽力不让我失望。
+AUTOMATED_NumDownThree	PRED_PENG/Automated	企鹅人	I want him found. He's taken out three of you.	我要你们找到他。他放倒你们三个了。
+PRED_PENG.Automated/Automated_NumDownThree-2	PRED_PENG/Automated	企鹅人	3 down! If he doesn't get you, you might want to think about running, because when I get my hands on you, I'll stop you even walking.	倒下三个了！就算他没抓住你们，你们也该考虑逃跑了，因为等我抓住你们，叫你们连路都走不了。
+PRED_PENG.Automated/AUTOMATED_NumDownTwo	PRED_PENG/Automated	企鹅人	This is not what I expected from you lot. Now I'm two mercs down and I still don't have a Batman on display.	我没想到你们这么没用。现在我少了两个雇佣兵，展柜里还是没有蝙蝠侠。
+PRED_PENG.Automated/Automated_NumDownTwo-2	PRED_PENG/Automated	企鹅人	Two down.	倒下两个了。
+PRED_PENG.Automated/AUTOMATED_NumLeftFive	PRED_PENG/Automated	企鹅人	There's five of you down there. Stop him!	下面有你们五个人。拦住他！
+PRED_PENG.Automated/AUTOMATED_NumLeftFour	PRED_PENG/Automated	企鹅人	Four left. Work--harder!	剩四个了。加把——劲！
+PRED_PENG.Automated/AUTOMATED_NumLeftThree	PRED_PENG/Automated	企鹅人	Three of you left? What is this? A freakin' dancing competition. Kill--him--now!	剩你们三个了？这是什么？跳舞比赛吗？快——宰了——他！
+PRED_PENG.Automated/Automated_Terrified	PRED_PENG/Automated	企鹅人	Listen to me now. If you don't stop him, I'm going to have someone drive round what is left of your poor, miserable families and hurt them. Then, I'll make them call you up and beg for their lives. Then-- I'll kill them.	给我听着。你们要是拦不住他，我就派人开车，挨个去找你们那些可怜家人，还剩几个算几个，好好伺候他们。然后，我会叫他们给你们打电话，求你们救命。然后——我就宰了他们。
+PRED_PENG.Automated/Automated_Terrified-2	PRED_PENG/Automated	企鹅人	This is all wrong. Pull it together or I'll get someone to pull you apart.	全都不对。给我振作点，不然我就叫人把你们拆了。
+PRED_PENG.Automated/Automated_Terrified-3	PRED_PENG/Automated	企鹅人	Are you scared? Good. Fear makes you better. Fear makes you win. If you don't win, I'll make you more scared than you can possibly imagine.	你们怕了吗？很好。害怕会让你们更厉害。害怕会让你们赢。你们要是赢不了，我就让你们怕到想都想不出来。
+PRED_PENG.Automated/Automated_Terrified-4	PRED_PENG/Automated	企鹅人	None of you are on my Christmas list this year!	今年的圣诞礼物，你们一个都别想要了！
+PRED_PENG.Automated/Automated_Terrified-5	PRED_PENG/Automated	企鹅人	I'm running out of patience. You're running out of people. Let's see what runs out first!	我的耐心快没了。你们的人也快没了。看看哪个先没！
+PRED_PENG.Automated/Automated_Terrified_01	PRED_PENG/Automated	企鹅人	You are all letting me down. I think I'm going to have you all killed.	你们全都让我失望。我看，我得叫人把你们全宰了。
+PRED_PENG.Automated/Automated_Terrified_02	PRED_PENG/Automated	企鹅人	Find him! Kill him! Do it!	找到他！宰了他！快去！
+Automated_Terrified_03	PRED_PENG/Automated	企鹅人	You're all that's left between me being happy and me being very, very, very sad. And if you make me cry, I'll make you cry.	现在我是高高兴兴，还是非常、非常、非常难过，就看你了。你要是让我哭，我就让你哭。
+CH3_museum_ending_01	PRED_PENG/CH3_museum_ending	企鹅人	What's happening in there? Have you lot stopped Batman yet? What about Freeze's suit? Answer me!	里头怎么回事？你们拦住蝙蝠侠没有？急冻人的战甲呢？回答我！
+Batman_in_room_location_unknown_01	PRED_STRANGE/Batman_in_room_location_unknown	雨果·斯特兰奇	This is it. He is here. Take him out. Or I will make you all suffer.	就是现在。他来了。放倒他。否则，我会让你们全都不好过。
+Batman_in_room_location_unknown_02	PRED_STRANGE/Batman_in_room_location_unknown	雨果·斯特兰奇	Batman is here. Do not underestimate him.	蝙蝠侠来了。不要低估他。
+Batman_in_room_location_unknown_03	PRED_STRANGE/Batman_in_room_location_unknown	雨果·斯特兰奇	He is in that room with you. Somewhere.	他就在那个房间里，跟你们在一起。在某个地方。
+Batman_in_room_location_unknown_04	PRED_STRANGE/Batman_in_room_location_unknown	雨果·斯特兰奇	The Batman must not be allowed to leave. Understand?	绝不能让蝙蝠侠离开。明白吗？
+Batman_in_room_location_unknown_05	PRED_STRANGE/Batman_in_room_location_unknown	雨果·斯特兰奇	He's in the room. Batman is in there with you.	他在房间里。蝙蝠侠就在里面，跟你们在一起。
+Batman_in_room_location_unknown_06	PRED_STRANGE/Batman_in_room_location_unknown	雨果·斯特兰奇	We are not alone, guards. The Batman has entered the room.	这里不止我们，守卫们。蝙蝠侠进了这个房间。
+Batman_in_room_location_unknown_07	PRED_STRANGE/Batman_in_room_location_unknown	雨果·斯特兰奇	Do not fail me. Batman is in there with you. Stop him!	不许让我失望。蝙蝠侠就在里面，跟你们在一起。拦住他！
+Bm_tries_door_Tyger_active_01	PRED_STRANGE/Bm_tries_door_Tyger_active	雨果·斯特兰奇	He's here! Help me!	他来了！救我！
+Bm_tries_door_Tyger_active_02	PRED_STRANGE/Bm_tries_door_Tyger_active	雨果·斯特兰奇	Where are you? Batman's here! He's trying to get in!	你们在哪儿？蝙蝠侠来了！他想闯进来！
+Bm_tries_door_Tyger_active_03	PRED_STRANGE/Bm_tries_door_Tyger_active	雨果·斯特兰奇	Help! I need help here! It's Batman!	救命！我这儿需要支援！是蝙蝠侠！
+PRED_STRANGE.IDLES/IDLES_01	PRED_STRANGE/IDLES	雨果·斯特兰奇	I know you are here, Batman. It's too late.	我知道你在这儿，蝙蝠侠。太迟了。
+IDLES_02	PRED_STRANGE/IDLES	雨果·斯特兰奇	Protocol Ten has rewritten this cesspit of a city's future. And soon, I will ruin you too.	十号协议已经改写了这座粪坑之城的未来。很快，我也会毁了你。
+PRED_STRANGE.IDLES/IDLES_03	PRED_STRANGE/IDLES	雨果·斯特兰奇	You are nothing to me, Batman. You hide behind that mask but I shall rip it from your broken face and show the world what truly lies beneath it.	你在我眼里什么都不是，蝙蝠侠。你躲在那张面具后面，可我会把它从你打烂的脸上扯下来，让全世界看看，底下到底是什么。
+PRED_STRANGE.IDLES/IDLES_04	PRED_STRANGE/IDLES	雨果·斯特兰奇	I am the future of Gotham. I am its new leader.	我就是哥谭的未来。我是它的新领袖。
+IDLES_05	PRED_STRANGE/IDLES	雨果·斯特兰奇	I have studied you. I have learned every last technique at your disposal and now I, Hugo Strange, have beaten you.	我研究过你。你会的每一样本事，我都学会了，如今我，雨果·斯特兰奇，打败了你。
+Men_taken_out_BM_unknown_01	PRED_STRANGE/Men_taken_out_BM_unknown	雨果·斯特兰奇	He is making fools of you all!	他在耍你们所有人！
+Men_taken_out_BM_unknown_02	PRED_STRANGE/Men_taken_out_BM_unknown	雨果·斯特兰奇	Work together. Do not allow him to defeat you.	一起行动。不许让他打败你们。
+Men_taken_out_BM_unknown_03	PRED_STRANGE/Men_taken_out_BM_unknown	雨果·斯特兰奇	This is not acceptable. Find him. Find him now!	这不可接受。找到他。马上找到他！
+Men_taken_out_BM_unknown_04	PRED_STRANGE/Men_taken_out_BM_unknown	雨果·斯特兰奇	You are all supposed to be better than this. He is but one man. Stop him!	你们不该只有这点能耐。他不过是一个人。拦住他！
+Men_taken_out_BM_unknown_05	PRED_STRANGE/Men_taken_out_BM_unknown	雨果·斯特兰奇	Remember your training! Stop him!	别忘了你们受的训练！拦住他！
+Men_taken_out_BM_unknown_06	PRED_STRANGE/Men_taken_out_BM_unknown	雨果·斯特兰奇	He will ruin everything. Find and stop the Batman.	他会毁掉一切。找到蝙蝠侠，拦住他。
+Men_taken_out_BM_unknown_07	PRED_STRANGE/Men_taken_out_BM_unknown	雨果·斯特兰奇	I want him stopped now! The Batman must not leave this room alive.	我要你们马上拦住他！绝不能让蝙蝠侠活着离开这个房间。
+See_Batman_01	PRED_STRANGE/See_Batman	雨果·斯特兰奇	Batman's over there!	蝙蝠侠在那边！
+See_Batman_02	PRED_STRANGE/See_Batman	雨果·斯特兰奇	He's there! Batman's there!	他在那儿！蝙蝠侠在那儿！
+See_Batman_03	PRED_STRANGE/See_Batman	雨果·斯特兰奇	Are you blind? Batman's over there!	你们瞎了吗？蝙蝠侠在那边！
+See_Batman_05	PRED_STRANGE/See_Batman	雨果·斯特兰奇	Batman's in the room!	蝙蝠侠在房间里！
+Strange_end_Taunts_all_taken_down_05	PRED_STRANGE/Strange_end	雨果·斯特兰奇	You have not won. You cannot win. I, Hugo Strange, am your successor. I have saved Gotham.	你没有赢。你赢不了。我，雨果·斯特兰奇，是你的继承人。我拯救了哥谭。
+Strange_to_Tyger_01	PRED_STRANGE/Strange_to_Tyger	雨果·斯特兰奇	This is a glorious day. Protocol Ten is in effect, and soon the Batman will be dead.	这是光荣的一天。十号协议已经生效，蝙蝠侠很快就会死。
+Strange_to_Tyger_02	PRED_STRANGE/Strange_to_Tyger	雨果·斯特兰奇	Do not underestimate the Batman. He will try to get in here. He will try to defeat you. Do not let him.	不要低估蝙蝠侠。他会想办法进来。他会想办法打败你们。不许让他得逞。
+Strange_to_Tyger_03	PRED_STRANGE/Strange_to_Tyger	雨果·斯特兰奇	This is the dawn of a new age for Gotham City.	哥谭市的新时代，就此开始。
+Strange_to_Tyger_04	PRED_STRANGE/Strange_to_Tyger	雨果·斯特兰奇	Protocol Ten will wipe the scum from this city.	十号协议会把这座城市的渣滓清除干净。
+Strange_to_Tyger_05	PRED_STRANGE/Strange_to_Tyger	雨果·斯特兰奇	You should be proud. A new day has arrived. A new Gotham will be born.	你们应该感到自豪。新的一天到来了。一座新的哥谭即将诞生。
+Strange_to_Tyger_06	PRED_STRANGE/Strange_to_Tyger	雨果·斯特兰奇	The Batman is a worthy foe. He is dangerous, but not unbeatable.	蝙蝠侠是个可敬的对手。他很危险，但不是不可战胜。
+Strange_to_Tyger_07	PRED_STRANGE/Strange_to_Tyger	雨果·斯特兰奇	Do not let your guard down. You have all read my reports. Use that data to defeat him.	不要放松警惕。你们都看过我的报告。用那些数据打败他。
+Strange_to_Tyger_08	PRED_STRANGE/Strange_to_Tyger	雨果·斯特兰奇	This is our finest moment. A chance to destroy everything that plagues this city.	这是我们最辉煌的时刻。祸害这座城市的一切，如今有机会一举摧毁。
+Taunts_all_taken_down_01	PRED_STRANGE/Taunts_all_taken_down	雨果·斯特兰奇	Can you hear me, Mr. Wayne? Of course you can. Understand this: You cannot defeat me. I am untouchable.	你听得见吗，韦恩先生？你当然听得见。你要明白：你打不败我。没人动得了我。
+Taunts_all_taken_down_02	PRED_STRANGE/Taunts_all_taken_down	雨果·斯特兰奇	I know you are there. You cannot escape here.	我知道你在那儿。你逃不出这里的。
+Taunts_all_taken_down_03	PRED_STRANGE/Taunts_all_taken_down	雨果·斯特兰奇	The broken bodies you have left in this room are of no concern to me.	你留在这个房间里的那些残破躯体，我毫不在乎。
+Taunts_all_taken_down_04	PRED_STRANGE/Taunts_all_taken_down	雨果·斯特兰奇	I am better than you, Mr. Wayne.	我比你强，韦恩先生。
+Taunts_all_taken_down_06	PRED_STRANGE/Taunts_all_taken_down	雨果·斯特兰奇	Perhaps you wish to die here, Mr. Wayne. That can be arranged.	也许你想死在这里，韦恩先生。这可以安排。

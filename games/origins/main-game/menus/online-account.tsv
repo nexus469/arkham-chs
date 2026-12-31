@@ -1,0 +1,41 @@
+id	scene	speaker	en	zh
+GFxUI/WBID/Busy	GFxUI/WBID		Busy…	请稍候……
+GFxUI/WBID/EntitlementAward	GFxUI/WBID		Sign up for WBID with a verified email address to unlock the exclusive Batman One Million costume for use in-game!	用经过验证的邮箱地址注册WBID，即可解锁专属的“百万蝙蝠侠”服装，在游戏中使用！
+GFxUI/WBID/ContinueOrSkip	GFxUI/WBID		You already have a WBID. Please accept the legal text to continue.\n\nWarner Bros. (WB) ID provides instant and personalized access to WB websites and applications so you can spend more time using them and less time trying to access them. Register for a free account to receive instant access to Infinite Crisis, and bonus content for Gotham City Impostors, Injustice: Gods Among Us and more.\n\nTo learn more about WBID, visit http://wbid.warnerbros.com/.	你已经有WBID了。请接受法律条款后继续。\n\nWarner Bros.（WB）ID让你即时、个性化地访问WB的网站和应用，把更多时间用在使用上，少花时间登录。注册免费账号，即可立即使用《Infinite Crisis》，并获得《Gotham City Impostors》和《不义联盟：人间之神》等游戏的额外内容。\n\n要进一步了解WBID，请访问 http://wbid.warnerbros.com/
+GFxUI/WBID/CreateOrSkip	GFxUI/WBID		Warner Bros. (WB) ID provides instant and personalized access to WB websites and applications so you can spend more time using them and less time trying to access them. Register for a free account to receive instant access to Infinite Crisis, and bonus content for Gotham City Impostors, Injustice: Gods Among Us and more.\n\nTo learn more about WBID, visit http://wbid.warnerbros.com/.	Warner Bros.（WB）ID让你即时、个性化地访问WB的网站和应用，把更多时间用在使用上，少花时间登录。注册免费账号，即可立即使用《Infinite Crisis》，并获得《Gotham City Impostors》和《不义联盟：人间之神》等游戏的额外内容。\n\n要进一步了解WBID，请访问 http://wbid.warnerbros.com/
+GFxUI/WBID/CreateButton	GFxUI/WBID		Create	创建
+GFxUI/WBID/LoginButton	GFxUI/WBID		Sign in with existing	用现有账号登录
+GFxUI/WBID/RemindButton	GFxUI/WBID		Remind me next time	下次提醒我
+GFxUI/WBID/SkipButton	GFxUI/WBID		Don't remind me again	不再提醒我
+GFxUI/WBID/ConfirmSkip	GFxUI/WBID		If you sign up for WBID you'll get access to all the Batman™: Arkham Origins community features such as;\n-Special online competitions and challenges!\n-Earn community reputation\n-Earn special rewards!\nVisit http://community.batmanarkhamorigins.com for more information.	注册WBID，即可使用《蝙蝠侠™：阿卡姆起源》的所有社区功能，例如：\n-特别的在线比赛和挑战！\n-赢得社区声望\n-赢得特别奖励！\n更多信息，请访问 http://community.batmanarkhamorigins.com
+GFxUI/WBID/CreateNew	GFxUI/WBID		Your WBID could not be verified. Please check your email and/or password and try again.	无法验证你的WBID。请检查你的邮箱和密码，然后重试。
+GFxUI/WBID/Instructions	GFxUI/WBID		Please enter your email address & password to continue.	请输入你的邮箱地址和密码后继续。
+GFxUI/WBID/DashEnterEmail	GFxUI/WBID		Enter Email	输入邮箱
+GFxUI/WBID/DashEnterEmailWBID	GFxUI/WBID		Enter Email for your WBID	输入你的WBID邮箱
+GFxUI/WBID/DashEnterPassword	GFxUI/WBID		Enter Password	输入密码
+GFxUI/WBID/DashEnterPasswordWBID	GFxUI/WBID		Enter Password for your WBID	输入你的WBID密码
+GFxUI/WBID/DashConfirmPassword	GFxUI/WBID		Confirm Password	确认密码
+GFxUI/WBID/NewEmail	GFxUI/WBID		Your email address is already a registered WBID. Please enter your existing WBID and password, or reset your password if you have forgotten it.	你的邮箱地址已注册过WBID。请输入已有的WBID和密码；如果忘记了密码，请重置。
+GFxUI/WBID/ForgotPass	GFxUI/WBID		If your email %s is a registered WBID, an email will be sent to it containing your new password.	如果你的邮箱 %s 已注册WBID，我们会向它发送一封含有新密码的邮件。
+GFxUI/WBID/AccountCreated	GFxUI/WBID		Congratulations, your WBID was successfully created!\n\nA message has been sent to your WBID email address. Click on the link within to unlock your exclusive Batman One Million costume.	恭喜，你的WBID已创建成功！\n\n我们已向你的WBID邮箱地址发送了一封邮件。点击其中的链接，即可解锁专属的“百万蝙蝠侠”服装。
+GFxUI/WBID/AccountLinkedEmailNotVerified	GFxUI/WBID		Congratulations, you have linked your WBID to Batman™: Arkham Origins!\n\nA message has been sent to your WBID email address. Click on the link within to unlock your exclusive Batman One Million costume.	恭喜，你已将WBID关联到《蝙蝠侠™：阿卡姆起源》！\n\n我们已向你的WBID邮箱地址发送了一封邮件。点击其中的链接，即可解锁专属的“百万蝙蝠侠”服装。
+GFxUI/WBID/AccountLinkedEmailVerified	GFxUI/WBID		Congratulations, your WBID email has been verified!\n\nThe Batman One Million costume has now been unlocked for use in Challenge Maps, New Game+ and Online.	恭喜，你的WBID邮箱已验证！\n\n“百万蝙蝠侠”服装现已解锁，可以在挑战地图、新游戏+和在线模式中使用。
+GFxUI/WBID/InvalidEmail	GFxUI/WBID		The email address you have entered is not a valid email address. Please re-enter.	你输入的不是有效的邮箱地址。请重新输入。
+GFxUI/WBID/InvalidPassword	GFxUI/WBID		Password must be 6-32 characters including letters and numbers.	密码必须为6-32个字符，并包含字母和数字。
+GFxUI/WBID/PasswordNoMatch	GFxUI/WBID		Your passwords don't match. Please re-enter.	两次输入的密码不一致。请重新输入。
+GFxUI/WBID/InvalidCountry	GFxUI/WBID		You cannot create or log in with your WBID due to regional restrictions. If you believe this is an error, please contact support at http://support.wbgames.com.	由于地区限制，你无法创建WBID或用它登录。如果你认为这是错误，请联系客服：http://support.wbgames.com
+GFxUI/WBID/InvaldeAge	GFxUI/WBID		We are sorry, but you don't qualify for a Warner Bros. ID account at this time. If you believe this is an error, please contact support at http://support.wbgames.com.	很抱歉，你目前不符合注册Warner Bros. ID账号的条件。如果你认为这是错误，请联系客服：http://support.wbgames.com
+GFxUI/WBID/WBIDDeactivated	GFxUI/WBID		You cannot log in with your WBID since it has been deactivated. If you believe this is an error, please contact support at http://support.wbgames.com.	你的WBID已停用，无法登录。如果你认为这是错误，请联系客服：http://support.wbgames.com
+GFxUI/WBID/UnexpectedError	GFxUI/WBID		The WBID service is not available. Please try again later.	WBID服务不可用。请稍后再试。
+GFxUI/WBID/XboxSignInRequired	GFxUI/WBID		A gamer profile signed-in to Xbox LIVE is required to access WBID-enabled features.	需要登录Xbox LIVE的玩家档案，才能使用WBID的相关功能。
+GFxUI/WBID/PS3SignInRequired	GFxUI/WBID		You must be signed in to a Sony Entertainment Network account to access WBID-enabled features.	必须登录Sony Entertainment Network账号，才能使用WBID的相关功能。
+GFxUI/WBID/AlreadySignedUp	GFxUI/WBID		You have signed in with a WBID account already. Please visit http://support.wbgames.com if you have questions or are experiencing issues.	你已经登录过一个WBID账号。如有疑问或遇到问题，请访问 http://support.wbgames.com
+GFxUI/MOTD/MessageWBIDSignUp	GFxUI/MOTD		Secrets, adventures, and in-game content await online! Get even more by creating your own WBID!	秘密、冒险和游戏内内容，都在线上等着你！创建你自己的WBID，获得更多内容！
+GFxUI/MOTD/MessageWBIDVerifyEmail	GFxUI/MOTD		Almost there! Complete your WBID sign up by verifying your email address.	就差一步了！验证你的邮箱地址，完成WBID注册。
+GFxUI/MOTD/Message1	GFxUI/MOTD		Welcome to Batman™: Arkham Origins. For more on the game, please visit www.batmanarkhamorigins.com	欢迎来到《蝙蝠侠™：阿卡姆起源》。想了解更多游戏内容，请访问 www.batmanarkhamorigins.com
+GFxUI/MOTD/Message2	GFxUI/MOTD		"Want to know more about Batman™: Arkham Origins? ""Like"" us at www.facebook.com/BatmanArkham"	想进一步了解《蝙蝠侠™：阿卡姆起源》？在 www.facebook.com/BatmanArkham 给我们点“赞”
+GFxUI/MOTD/Message3	GFxUI/MOTD		Enjoy the visual style of the game? Check out our instagram @batmanarkham	喜欢本作的视觉风格吗？来看看我们的Instagram：@batmanarkham
+GFxUI/MOTD/Message4	GFxUI/MOTD		Need help with a boss or 100% completion? Get the official Arkham Origins Guide from Brady Games!	打不过头目，或想达成100%完成度？快入手Brady Games推出的《阿卡姆起源》官方攻略！
+GFxUI/MOTD/Message5	GFxUI/MOTD		Share experiences & learn more about the game on our official forums www.batmanarkhamorigins.com	到我们的官方论坛 www.batmanarkhamorigins.com 分享体验，进一步了解本作
+GFxUI/MOTD/Message6	GFxUI/MOTD		Want to see some epic trailers, gameplay & character videos? Visit www.youtube.com/batmanarkham	想看精彩的预告片、实机演示和角色视频？请访问 www.youtube.com/batmanarkham
+GFxUI/MOTD/Message7	GFxUI/MOTD		Looking for up-to-the-minute info on Batman™: Arkham Origins? Follow us on twitter @BatmanArkham	想掌握《蝙蝠侠™：阿卡姆起源》的最新消息？在Twitter上关注我们：@BatmanArkham

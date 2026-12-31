@@ -1,0 +1,184 @@
+id	scene	speaker	en	zh
+D3_GEN_LeavingSolitary_FalconeEarpiece_FALCN_010	离开禁闭区/D3_GEN_LeavingSolitary_FalconeEarpiece	卡迈恩·法尔科内	Y'readin' me, kid?	你听得见我吗，孩子？
+D3_GEN_LeavingSolitary_FalconeEarpiece_MATCH_020	离开禁闭区/D3_GEN_LeavingSolitary_FalconeEarpiece	马龙	Yeah, I hear ya. What's the job?	嗯，我听得见。什么活？
+D3_GEN_LeavingSolitary_FalconeEarpiece_FALCN_030	离开禁闭区/D3_GEN_LeavingSolitary_FalconeEarpiece	卡迈恩·法尔科内	I want you to kill Yamashiro.	我要你杀了山城。
+D3_GEN_LeavingSolitary_FalconeEarpiece_MATCH_040	离开禁闭区/D3_GEN_LeavingSolitary_FalconeEarpiece	马龙	Kill him? Seems a little harsh, don't it?	杀了他？是不是有点狠了？
+D3_GEN_LeavingSolitary_FalconeEarpiece_FALCN_050	离开禁闭区/D3_GEN_LeavingSolitary_FalconeEarpiece	卡迈恩·法尔科内	He ratted you out to Bolton your first day here. If it was me, I'd a killed him for that alone. But, different strokes.	你来的第一天，他就向博尔顿出卖了你。换作是我，光凭这个就会宰了他。不过，人各有志。
+D3_GEN_LeavingSolitary_FalconeEarpiece_FALCN_060	离开禁闭区/D3_GEN_LeavingSolitary_FalconeEarpiece	卡迈恩·法尔科内	Nah, kid. Yamashiro's the Rat King.	不是为这个，孩子。山城就是鼠王。
+D3_GEN_LeavingSolitary_FalconeEarpiece_MATCH_070	离开禁闭区/D3_GEN_LeavingSolitary_FalconeEarpiece	马龙	I thought you said... I heard Flannegan was the Rat King.	我还以为你说……我听说弗兰尼根是鼠王。
+D3_GEN_LeavingSolitary_FalconeEarpiece_FALCN_080	离开禁闭区/D3_GEN_LeavingSolitary_FalconeEarpiece	卡迈恩·法尔科内	Bolton threw Flannegan in Solitary four days ago. Hasn't changed a damned thing.	博尔顿四天前就把弗兰尼根丢进禁闭区了。结果屁也没变。
+D3_GEN_LeavingSolitary_FalconeEarpiece_FALCN_090	离开禁闭区/D3_GEN_LeavingSolitary_FalconeEarpiece	卡迈恩·法尔科内	Naw, Yamashiro was jockeyin' to take me out. And get this, he's gone dark.	不是，是山城一直在找机会干掉我。而且你听好，他没影了。
+D3_GEN_LeavingSolitary_FalconeEarpiece_MATCH_100	离开禁闭区/D3_GEN_LeavingSolitary_FalconeEarpiece	马龙	So how'm I supposed to find him then?	那我怎么找他？
+D3_GEN_LeavingSolitary_FalconeEarpiece_FALCN_110	离开禁闭区/D3_GEN_LeavingSolitary_FalconeEarpiece	卡迈恩·法尔科内	Cause you got me, kid. Bolton thought he owned the place. That was just on paper. I can get you anywhere.	因为你有我啊，孩子。博尔顿以为这地方是他的。那只是名义上的。我能让你进任何地方。
+D3_GEN_LeavingSolitary_FalconeEarpiece_MATCH_120	离开禁闭区/D3_GEN_LeavingSolitary_FalconeEarpiece	马龙	Anywhere like Arkham Ward? Heard a rumor some missing prisoners wound up there.	比如阿卡姆病区？我听说有些失踪的囚犯最后去了那里。
+D3_GEN_LeavingSolitary_FalconeEarpiece_FALCN_130	离开禁闭区/D3_GEN_LeavingSolitary_FalconeEarpiece	卡迈恩·法尔科内	I love a self-starter. Go talk to Joe in the Commissary. For every favor someone owes him, he owes me ten.	我就喜欢主动的人。去小卖部找乔谈谈。别人每欠他一个人情，他就欠我十个。
+D3_GEN_LeavingSolitary_GetToJoeNudges_MATCH_010	离开禁闭区/D3_GEN_LeavingSolitary_GetToJoeNudges	马龙	Falcone says Joe can get me into Arkham Ward.	法尔科内说乔能带我进阿卡姆病区。
+D3_GEN_LeavingSolitary_GetToJoeNudges_MATCH_020	离开禁闭区/D3_GEN_LeavingSolitary_GetToJoeNudges	马龙	Joe's in the Commissary. He'll get me into Arkham Ward.	乔在小卖部。他能带我进阿卡姆病区。
+D3_GEN_LeavingSolitary_GetToJoeNudges_FALCN_030	离开禁闭区/D3_GEN_LeavingSolitary_GetToJoeNudges	卡迈恩·法尔科内	Smart work lookin' busy for an alibi. But hurry it up. Joe's waitin' at the Commissary.	装忙来制造不在场证明，挺聪明。不过快点。乔在小卖部等着呢。
+D3_GEN_CommonRoomTVD3_VICKI_010	离开禁闭区/D3_GEN_CommonRoomTVD3	维琪·维尔	This is Vicki Vale, live from Moldoff Avenue. More violence from the Rats struck Gotham last night, but thankfully it was not a repeat of July 4th.	我是维琪·维尔，在莫尔多夫大道为你现场报道。昨晚，鼠帮的暴力再次侵袭哥谭，但幸好没有重演七月四日的惨剧。
+D3_GEN_CommonRoomTVD3_VICKI_020	离开禁闭区/D3_GEN_CommonRoomTVD3	维琪·维尔	This time the GCPD was prepared and able to apprehend the offenders before any innocent bystanders were hurt. I spoke to an officer on the scene.	这一次，GCPD做好了准备，在无辜路人受伤之前逮捕了行凶者。我采访了现场的一名警官。
+D3_GEN_CommonRoomTVD3_GCPD1_030	离开禁闭区/D3_GEN_CommonRoomTVD3	GCPD警官	We got ‘em handled. I must’ve sent three truckloads of Rats to Blackgate just this morning.	我们搞定他们了。光是今天早上，我就往黑门监狱送了三卡车的老鼠。
+D3_GEN_CommonRoomTVD3_GCPD1_040	离开禁闭区/D3_GEN_CommonRoomTVD3	GCPD警官	These terrorists fold like umbrellas. It’s like they want to go to prison or something.	这些恐怖分子一碰就垮，跟收伞似的。他们简直就像巴不得去坐牢。
+D3_GEN_CommonRoomTVD3_GORDN_050	离开禁闭区/D3_GEN_CommonRoomTVD3	詹姆斯·戈登	Uh, excuse me. What the officer meant to say was: no comment.	呃，抱歉。这位警官的意思是：无可奉告。
+D3_GEN_CommonRoomTVD3_VICKI_060	离开禁闭区/D3_GEN_CommonRoomTVD3	维琪·维尔	The sudden influx of Rats to Blackgate has led to concerns about overcrowding. Chief of Security Bolton addressed them a short time ago.	大批老鼠突然涌入黑门监狱，引发了对人满为患的担忧。不久前，安保主管博尔顿作出了回应。
+D3_GEN_CommonRoomTVD3_BOLTN_070	离开禁闭区/D3_GEN_CommonRoomTVD3	莱尔·博尔顿	Absolutely nothing to worry about. I’ve got this place locked up tight, as always.	完全不用担心。这里一直都在我的严密掌控之中。
+D3_GEN_CommonRoomTVD3_BOLTN_080	离开禁闭区/D3_GEN_CommonRoomTVD3	莱尔·博尔顿	We've had to double up these Rats in a few cells, but we haven’t had any problems.	我们在几间牢房里只能让这些老鼠两人一间，但没有出过任何问题。
+D3_GEN_CommonRoomTVD3_BOLTN_090	离开禁闭区/D3_GEN_CommonRoomTVD3	莱尔·博尔顿	I've started an athletics program to help inmates blow off steam in a healthy and productive way. It’s been a big hit so far.	我还开办了一个体育项目，帮助囚犯以健康而有益的方式发泄精力。到目前为止，大受欢迎。
+D3_GEN_CommonRoomTVD3_VICKI_100	离开禁闭区/D3_GEN_CommonRoomTVD3	维琪·维尔	And that seems to be a recurring theme: things are tense, but authorities insist they’re in control.	这似乎成了反复出现的主题：局势紧张，当局却坚称一切尽在掌握。
+D3_GEN_CommonRoomTVD3_VICKI_110	离开禁闭区/D3_GEN_CommonRoomTVD3	维琪·维尔	With just three days until the Rat King’s Day of Wrath, is the recent chaos just a blip, or could this be Gotham’s horrifying new normal?	离鼠王的愤怒之日只剩三天，近来的混乱只是一时的波动，还是会成为哥谭可怕的新常态？
+D3_GEN_CommonRoomTVD3_VICKI_120	离开禁闭区/D3_GEN_CommonRoomTVD3	维琪·维尔	We’ll be right back after this message from the Iceberg Lounge. Need to de-stress in these difficult times? The Iceberg Lounge is always open!	听一段冰山俱乐部的广告，我们马上回来。艰难时期需要减压吗？冰山俱乐部永远为你敞开大门！
+D3_GEN_WeskerAndWoodyEavesdrop_HereToHelp_WESKR_020	离开禁闭区/D3_GEN_WeskerAndWoodyEavesdrop_HereToHelp	阿诺德·韦斯克	Woody? Wake up, Woody. They're here to help us.	伍迪？醒醒，伍迪。他们是来帮我们的。
+D3_GEN_CartRideIntro_CHILL_003	推车前往洗衣房/D3_GEN_CartRideIntro	乔	Hey, kid.	嘿，孩子。
+D3_GEN_CartRideIntro_MATCH_005	推车前往洗衣房/D3_GEN_CartRideIntro	马龙	So is this my ride?	这就是我的座驾？
+D3_GEN_CartRideIntro_CHILL_007	推车前往洗衣房/D3_GEN_CartRideIntro	乔	Nothing but the best.	最高级的。
+D3_GEN_CartRideIntro_CHILL_010	推车前往洗衣房/D3_GEN_CartRideIntro	乔	First the chapel, now this...	先是礼拜堂，现在又是这个……
+D3_GEN_CartRideIntro_CHILL_012	推车前往洗衣房/D3_GEN_CartRideIntro	乔	You're quite the sight-seer.	你还真爱观光。
+D3_GEN_CartRideIntro_MATCH_020	推车前往洗衣房/D3_GEN_CartRideIntro	马龙	Eh, what can I say? I got a great tour guide.	呃，怎么说呢？我有个好导游。
+D3_GEN_CartRideIntro_CHILL_040	推车前往洗衣房/D3_GEN_CartRideIntro	乔	Yeah, right.	得了吧。
+D3_GEN_CartRideIntro_CHILL_050	推车前往洗衣房/D3_GEN_CartRideIntro	乔	You ready?	你准备好了？
+D3_GEN_CartRideIntro_MATCH_080	推车前往洗衣房/D3_GEN_CartRideIntro	马龙	Sure. Why not?	行。有什么不行的？
+D3_GEN_CartRideIntro_MATCH_090	推车前往洗衣房/D3_GEN_CartRideIntro	马龙	Just give me a sec to stretch.	让我先伸伸腿。
+D3_GEN_CartRideIntro_MATCH_093	推车前往洗衣房/D3_GEN_CartRideIntro	马龙	This thing don't exactly look comfortable.	这东西看着可不怎么舒服。
+D3_GEN_CartRideIntro_CHILL_094	推车前往洗衣房/D3_GEN_CartRideIntro	乔	Let me know when you change your mind.	你要是改主意了就跟我说一声。
+D3_GEN_CartRideIntro_CHILL_110	推车前往洗衣房/D3_GEN_CartRideIntro	乔	You ready to head to Arkham Ward?	你准备好去阿卡姆病区了？
+D3_GEN_CartRideIntro_CHILL_120	推车前往洗衣房/D3_GEN_CartRideIntro	乔	Then let's go.	那就走吧。
+D3_GEN_CartRideIntro_CHILL_130	推车前往洗衣房/D3_GEN_CartRideIntro	乔	Hop in.	跳进来。
+D3_GEN_CartRidePart1_CHILL_010	推车前往洗衣房/D3_GEN_CartRidePart1	乔	Gotta admit, I'm curious. What's this all about?	得承认，我有点好奇。这到底是为了什么？
+D3_GEN_CartRidePart1_MATCH_020	推车前往洗衣房/D3_GEN_CartRidePart1	马龙	Missing prisoners. I need to know who's comin' and goin' in Arkham Ward.	失踪的囚犯。我得知道是谁在阿卡姆病区进进出出。
+D3_GEN_CartRidePart1_CHILL_030	推车前往洗衣房/D3_GEN_CartRidePart1	乔	People going missing... Sounds about right.	有人失踪……倒也不奇怪。
+D3_GEN_CartRidePart1_MATCH_040	推车前往洗衣房/D3_GEN_CartRidePart1	马龙	Know something about it?	你知道些什么？
+D3_GEN_CartRidePart1_CHILL_050	推车前往洗衣房/D3_GEN_CartRidePart1	乔	Nah. I learned a long time ago that sticking your neck out for somebody is a good way to get decapitated.	没有。我很久以前就明白了，替别人强出头，脑袋很容易搬家。
+D3_GEN_CartRidePart1_MATCH_060	推车前往洗衣房/D3_GEN_CartRidePart1	马龙	Then why help me?	那你为什么帮我？
+D3_GEN_CartRidePart1_CHILL_070	推车前往洗衣房/D3_GEN_CartRidePart1	乔	Heh. Because saying “no” to Carmine Falcone is an even better way to lose your head.	嘿。因为对卡迈恩·法尔科内说“不”，脑袋搬得更快。
+D3_GEN_CartRidePart1_MATCH_080	推车前往洗衣房/D3_GEN_CartRidePart1	马龙	Mind your own business, Joe. The less you know, the better.	少管闲事，乔。你知道得越少越好。
+D3_GEN_CartRidePart1_CHILL_090	推车前往洗衣房/D3_GEN_CartRidePart1	乔	You got a real anti-social streak, Malone. Wonder what Dr. Quinzel’s gonna have to say about that next time.	你还真是有点反社会，马龙。不知道下次奎泽尔医生会怎么说。
+D3_GEN_CartRidePart1_MATCH_100	推车前往洗衣房/D3_GEN_CartRidePart1	马龙	Keep quiet or there won't be a next time.	别出声，不然就没有下次了。
+D3_GEN_CartRideGuardCheckpoint_CHILL_010	推车前往洗衣房/D3_GEN_CartRideGuardCheckpoint	乔	Hey Tony, buzz me through? This laundry’s extra ripe.	嘿，托尼，开门让我过去？这批衣服特别冲。
+D3_GEN_CartRideGuardCheckpoint_DOMIN_020	推车前往洗衣房/D3_GEN_CartRideGuardCheckpoint	狱警多米尼克	Hey yourself, Joe. Been a while. You bring me the usual?	嘿，乔。好久不见了。老样子，你给我带来了？
+D3_GEN_CartRideGuardCheckpoint_CHILL_030	推车前往洗衣房/D3_GEN_CartRideGuardCheckpoint	乔	Oh yeah. Got it right here.	哦，带了。就在这。
+D3_GEN_CartRideGuardCheckpoint_DOMIN_040	推车前往洗衣房/D3_GEN_CartRideGuardCheckpoint	狱警多米尼克	Usual spot, yeah? I can grab it.	老地方，对吧？我自己拿。
+D3_GEN_CartRideCheckpoint_CashNudge_MATCH_010	推车前往洗衣房/D3_GEN_CartRideCheckpoint_CashNudge	马龙	Joe needs the cash.	乔要那笔钱。
+D3_GEN_CartRideCheckpoint_CashNudge_MATCH_020	推车前往洗衣房/D3_GEN_CartRideCheckpoint_CashNudge	马龙	Better give Joe the cash.	最好把钱给乔。
+D3_GEN_CartRideCheckpoint_CHILL_050	推车前往洗衣房/D3_GEN_CartRideCheckpoint	乔	Nah, you don't wanna do that. One of the new guys didn’t get the memo about the meat loaf. Got sheets in here that look like a massacre.	别，你可别碰。有个新来的没听说肉糕有问题。里面有几条床单，看着像屠杀现场。
+D3_GEN_CartRideCheckpoint_DOMIN_060	推车前往洗衣房/D3_GEN_CartRideCheckpoint	狱警多米尼克	Blech. Heh, you’d better pray I don’t gotta launder my money.	呕。嘿，你最好祈祷我的钱用不着“洗”。
+D3_GEN_CartRideCheckpoint_CHILL_070	推车前往洗衣房/D3_GEN_CartRideCheckpoint	乔	Cash at the bottom of the cart. Give it here.	钱在推车底下。递给我。
+D3_GEN_CartRideCheckpoint_DOMIN_080	推车前往洗衣房/D3_GEN_CartRideCheckpoint	狱警多米尼克	I'll, uh, count it later. Let it air out a little. OK, Joe, you're all clear.	我，呃，晚点再数。先晾一晾。好了，乔，你过去吧。
+D3_GEN_CartRidePart2_FALCN_010	推车前往洗衣房/D3_GEN_CartRidePart2	卡迈恩·法尔科内	Malone. You reading me?	马龙。你听得见我吗？
+D3_GEN_CartRidePart2_MATCH_020	推车前往洗衣房/D3_GEN_CartRidePart2	马龙	Yeah, boss.	听得见，老板。
+D3_GEN_CartRidePart2_FALCN_030	推车前往洗衣房/D3_GEN_CartRidePart2	卡迈恩·法尔科内	Joe's gonna drop you off and give you a little time to do your thing.	乔会把你放下，给你一点时间办事。
+D3_GEN_CartRidePart2_FALCN_040	推车前往洗衣房/D3_GEN_CartRidePart2	卡迈恩·法尔科内	After that…I'll send a couple of boys to take care of him. Your hands gotta stay clean for what comes next. We understand each other?	之后……我会派几个小子去处理掉他。为了接下来的事，你的手得保持干净。咱们说清楚了？
+D3_GEN_CartRidePart2_MATCH_050	推车前往洗衣房/D3_GEN_CartRidePart2	马龙	Got it, boss.	清楚了，老板。
+D3_GEN_CartRidePart2_FALCN_060	推车前往洗衣房/D3_GEN_CartRidePart2	卡迈恩·法尔科内	You do this, and you're on your way to being made.	办成这件事，你就快成正式的自己人了。
+D3_GEN_CartRidePart2_FALCN_070	推车前往洗衣房/D3_GEN_CartRidePart2	卡迈恩·法尔科内	Not a lot of guys left worth a damn in this city, but you…? You might be the right hand I could trust.	这座城市里，还有点用的人已经不多了，可你……？说不定你就是我能信任的左右手。
+D3_GEN_CartRidePart3_CHILL_010	推车前往洗衣房/D3_GEN_CartRidePart3	乔	All right. Get outta there.	好了。出来吧。
+D3_GEN_CartRideLaundry_LockedDoors_MATCH_010	推车前往洗衣房/D3_GEN_CartRideLaundry_LockedDoors	马龙	Locked.	锁住了。
+D3_GEN_CartRideLaundry_LockedDoors_CHILL_020	推车前往洗衣房/D3_GEN_CartRideLaundry_LockedDoors	乔	Guard'll see you the second you stick your neck out there.	你一探头，守卫就会看见你。
+D3_GEN_CartRideLaundry_LockedDoors_CHILL_030	推车前往洗衣房/D3_GEN_CartRideLaundry_LockedDoors	乔	Use the chute.	走滑道。
+D3_GEN_CartRideLaundry_Nudges_MATCH_010	推车前往洗衣房/D3_GEN_CartRideLaundry_Nudges	马龙	The chute'll get me to Garden Control.	滑道能带我到花园控制室。
+D3_GEN_CartRideLaundry_Nudges_MATCH_020	推车前往洗衣房/D3_GEN_CartRideLaundry_Nudges	马龙	I need to take the chute to Garden Control in order to get my bearings in Arkham Ward.	我得走滑道去花园控制室，才能弄清阿卡姆病区的方位。
+D3_GEN_CartRideLaundry_LockedDoors2_CHILL_010	推车前往洗衣房/D3_GEN_CartRideLaundry_LockedDoors2	乔	Knock that off. If they catch you, they catch me.	别弄了。他们抓到你，就等于抓到我。
+D3_GEN_CartRideLaundry_LockedDoors2_CHILL_020	推车前往洗衣房/D3_GEN_CartRideLaundry_LockedDoors2	乔	Take the chute to Garden Control.	走滑道去花园控制室。
+D3_GEN_CartRideLaundry_LockedDoors3_MATCH_010	推车前往洗衣房/D3_GEN_CartRideLaundry_LockedDoors3	马龙	This won't take me to Garden Control.	我从这里去不了花园控制室。
+D3_GEN_CartRideLaundryRoom_MIKUS_010	推车前往洗衣房/D3_GEN_CartRideLaundryRoom	狱警米库谢夫斯基	Never ends, huh, Joe?	活永远干不完，是吧，乔？
+D3_GEN_CartRideLaundryRoom_CHILL_020	推车前往洗衣房/D3_GEN_CartRideLaundryRoom	乔	Somebody's gotta do the work around here, Johnny. Might as well be me.	这里总得有人干活，约翰尼。不如就我来吧。
+D3_GEN_CartRideLaundryRoom_CHILL_030	推车前往洗衣房/D3_GEN_CartRideLaundryRoom	乔	All right.	好了。
+D3_GEN_CartRideLaundryRoom_CHILL_033	推车前往洗衣房/D3_GEN_CartRideLaundryRoom	乔	We're good for now.	咱们暂时没事了。
+D3_GEN_CartRideLaundryRoom_CHILL_035	推车前往洗衣房/D3_GEN_CartRideLaundryRoom	乔	Get out of there.	出来吧。
+D3_GEN_CartRideLaundryRoom_MATCH_040	推车前往洗衣房/D3_GEN_CartRideLaundryRoom	马龙	Yeah, thanks for the ride, Joe.	嗯，谢谢你载我，乔。
+D3_GEN_CartRideLaundryRoom_MATCH_045	推车前往洗衣房/D3_GEN_CartRideLaundryRoom	马龙	Five stars.	五星好评。
+D3_GEN_CartRideLaundryRoom_CHILL_050	推车前往洗衣房/D3_GEN_CartRideLaundryRoom	乔	Save it, softie.	省省吧，肉麻死了。
+D3_GEN_CartRideLaundryRoom_CHILL_051	推车前往洗衣房/D3_GEN_CartRideLaundryRoom	乔	That chute will get you to Garden Control. Great views of Arkham Ward.	那条滑道能带你到花园控制室。阿卡姆病区一览无余。
+D3_GEN_CartRideLaundryRoom_MATCH_051	推车前往洗衣房/D3_GEN_CartRideLaundryRoom	马龙	So...where's Garden Control?	那……花园控制室在哪？
+D3_GEN_CartRideLaundryRoom_CHILL_060	推车前往洗衣房/D3_GEN_CartRideLaundryRoom	乔	Get back here before they escort me back to my cell...	赶在他们押我回牢房之前回来……
+D3_GEN_CartRideLaundryRoom_CHILL_065	推车前往洗衣房/D3_GEN_CartRideLaundryRoom	乔	Or you're on your own.	不然你就自求多福吧。
+D3_GEN_CartRideLaundryRoom_CHILL_080	推车前往洗衣房/D3_GEN_CartRideLaundryRoom	乔	Clock's ticking, Malone!	时间不等人，马龙！
+D3_GDN_GardenControlRoom_CutComms_MATCH_010	花园：窃听克莱恩与奎泽尔/D3_GDN_GardenControlRoom_CutComms	马龙	Gordon's in here.	戈登在这里。
+D3_GDN_GardenControlRoom_CutComms_FALCN_020	花园：窃听克莱恩与奎泽尔/D3_GDN_GardenControlRoom_CutComms	卡迈恩·法尔科内	Ho ho! Is that right?	嚯嚯！是吗？
+D3_GDN_GardenControlRoom_CutComms_MATCH_030	花园：窃听克莱恩与奎泽尔/D3_GDN_GardenControlRoom_CutComms	马龙	Yeah, boss. I'm gonna need to cut our comms so I can hear what they're sayin'.	是啊，老板。我得关掉通话，才能听清他们说什么。
+D3_GDN_GardenControlRoom_CutComms_FALCN_040	花园：窃听克莱恩与奎泽尔/D3_GDN_GardenControlRoom_CutComms	卡迈恩·法尔科内	Cut the mic—?	把麦关了？
+D3_GDN_GardenControlRoom_CutComms_MATCH_050	花园：窃听克莱恩与奎泽尔/D3_GDN_GardenControlRoom_CutComms	马龙	Back in a flash.	马上回来。
+D3_GEN_GardenControlRoom_Nudges_MATCH_010	花园：窃听克莱恩与奎泽尔/D3_GEN_GardenControlRoom_Nudges	马龙	Locked. Good thing. I don't wanna get caught.	锁住了。也好。我可不想被抓。
+D3_GEN_GardenControlRoom_Nudges_MATCH_020	花园：窃听克莱恩与奎泽尔/D3_GEN_GardenControlRoom_Nudges	马龙	There's guards everywhere. I better stay on task.	到处都是守卫。我最好专心办正事。
+D3_GEN_GardenControlRoom_Nudges_MATCH_030	花园：窃听克莱恩与奎泽尔/D3_GEN_GardenControlRoom_Nudges	马龙	No good. Besides, this goes back into the prison.	不行。再说，这边是回监狱里去的。
+D3_GEN_GardenControlRoom_Nudges_MATCH_040	花园：窃听克莱恩与奎泽尔/D3_GEN_GardenControlRoom_Nudges	马龙	I gotta get to Garden Control.	我得去花园控制室。
+D3_GDN_GordonInTheGarden_Station1_GORDN_030	花园：窃听克莱恩与奎泽尔/D3_GDN_GordonInTheGarden_Station1	詹姆斯·戈登	...I heard some things about missing prisoners.	……我听说了一些失踪囚犯的事。
+D3_GDN_GordonInTheGarden_Station1_CRANE_060	花园：窃听克莱恩与奎泽尔/D3_GDN_GordonInTheGarden_Station1	克莱恩医生	I do occasionally remove individuals from the General Population...	我确实会偶尔从普通囚区带走一些人……
+D3_GDN_GordonInTheGarden_Station1_CRANE_070	花园：窃听克莱恩与奎泽尔/D3_GDN_GordonInTheGarden_Station1	克莱恩医生	Those that require extra care.	那些需要特别护理的。
+D3_GDN_GordonInTheGarden_Station1_CRANE_080	花园：窃听克莱恩与奎泽尔/D3_GDN_GordonInTheGarden_Station1	克莱恩医生	They are returned when they are deemed clinically stable.	等临床判定他们稳定了，就会送回去。
+D3_GDN_GordonInTheGarden_Station2_GORDN_100	花园：窃听克莱恩与奎泽尔/D3_GDN_GordonInTheGarden_Station2	詹姆斯·戈登	Yeah, but this missing inmate, ah...Yamashiro.	嗯，不过这个失踪的囚犯，呃……山城。
+D3_GDN_GordonInTheGarden_Station2_GORDN_120	花园：窃听克莱恩与奎泽尔/D3_GDN_GordonInTheGarden_Station2	詹姆斯·戈登	You ever treat him?	你治疗过他吗？
+D3_GDN_GordonInTheGarden_Station2_CRANE_130	花园：窃听克莱恩与奎泽尔/D3_GDN_GordonInTheGarden_Station2	克莱恩医生	I've not heard the name.	我没听过这个名字。
+D3_GDN_GordonInTheGarden_Station2_GORDN_140	花园：窃听克莱恩与奎泽尔/D3_GDN_GordonInTheGarden_Station2	詹姆斯·戈登	"What about ""Rat King?"""	那“鼠王”呢？
+D3_GDN_GordonInTheGarden_Station2_GORDN_150	花园：窃听克莱恩与奎泽尔/D3_GDN_GordonInTheGarden_Station2	詹姆斯·戈登	You know him?	你认识他吗？
+D3_GDN_GordonInTheGarden_Station2_CRANE_160	花园：窃听克莱恩与奎泽尔/D3_GDN_GordonInTheGarden_Station2	克莱恩医生	Sorry, Commissioner. I don't do politics.	抱歉，局长。我不过问政治。
+D3_GDN_GordonInTheGarden_Station2_CRANE_170	花园：窃听克莱恩与奎泽尔/D3_GDN_GordonInTheGarden_Station2	克莱恩医生	Now, I really must get back to my office.	好了，我真的得回办公室了。
+D3_GDN_GordonInTheGarden_Station2_GORDN_180	花园：窃听克莱恩与奎泽尔/D3_GDN_GordonInTheGarden_Station2	詹姆斯·戈登	Yeah. Of course.	嗯。当然。
+D3_GDN_GordonInTheGarden_Station2_GORDN_190	花园：窃听克莱恩与奎泽尔/D3_GDN_GordonInTheGarden_Station2	詹姆斯·戈登	Thank you for your time.	耽误你时间了，谢谢。
+D3_GDN_Eavesdropping_QuinzelArrives_QUNZL_010	花园：窃听克莱恩与奎泽尔/D3_GDN_Eavesdropping_QuinzelArrives	奎泽尔医生	Crane!	克莱恩！
+D3_GDN_Eavesdropping_QuinzelArrives_CRANE_020	花园：窃听克莱恩与奎泽尔/D3_GDN_Eavesdropping_QuinzelArrives	克莱恩医生	Dr. Quinzel.	奎泽尔医生。
+D3_GDN_Eavesdropping_QuinzelArrives_CRANE_030	花园：窃听克莱恩与奎泽尔/D3_GDN_Eavesdropping_QuinzelArrives	克莱恩医生	If this is about Arnold—	如果是阿诺德的事——
+D3_GDN_Eavesdropping_QuinzelArrives_QUNZL_040	花园：窃听克莱恩与奎泽尔/D3_GDN_Eavesdropping_QuinzelArrives	奎泽尔医生	Oh, this is about Jonathan Crane...	哦，是你乔纳森·克莱恩的事……
+D3_GDN_Eavesdropping_QuinzelArrives_QUNZL_050	花园：窃听克莱恩与奎泽尔/D3_GDN_Eavesdropping_QuinzelArrives	奎泽尔医生	...and the unethical, very likely illegal treatment you're subjecting our patients to!	……还有你对我们的病人施行的那种不道德的，很可能还不合法的治疗！
+D3_GDN_Eavesdropping_Gazebo_QUNZL_050	花园：窃听克莱恩与奎泽尔/D3_GDN_Eavesdropping_Gazebo	奎泽尔医生	Abuse, abduction...	虐待，绑架……
+D3_GDN_Eavesdropping_Gazebo_QUNZL_060	花园：窃听克莱恩与奎泽尔/D3_GDN_Eavesdropping_Gazebo	奎泽尔医生	...inspiring grandiose delusions.	……助长夸大妄想。
+D3_GDN_Eavesdropping_Gazebo_QUNZL_070	花园：窃听克莱恩与奎泽尔/D3_GDN_Eavesdropping_Gazebo	奎泽尔医生	You're worse than the Rat King!	你比鼠王还坏！
+D3_GDN_Eavesdropping_Gazebo_CRANE_080	花园：窃听克莱恩与奎泽尔/D3_GDN_Eavesdropping_Gazebo	克莱恩医生	You know, it's that kind of outburst...	你知道吗，就是这样的情绪失控……
+D3_GDN_Eavesdropping_Gazebo_CRANE_090	花园：窃听克莱恩与奎泽尔/D3_GDN_Eavesdropping_Gazebo	克莱恩医生	...that will result in your role at this institution being greatly reduced.	……会让你在这家机构的职权大幅缩水。
+D3_GDN_Eavesdropping_Gazebo_QUNZL_100	花园：窃听克莱恩与奎泽尔/D3_GDN_Eavesdropping_Gazebo	奎泽尔医生	You've got another thing coming if you think you can restrict my access to my patients, Crane!	你要是以为能限制我接触我的病人，克莱恩，那你就大错特错了！
+D3_GDN_Eavesdropping_Gazebo_CRANE_120	花园：窃听克莱恩与奎泽尔/D3_GDN_Eavesdropping_Gazebo	克莱恩医生	Why, doctor.	哎呀，医生。
+D3_GDN_Eavesdropping_Gazebo_CRANE_130	花园：窃听克莱恩与奎泽尔/D3_GDN_Eavesdropping_Gazebo	克莱恩医生	You've just given me a lovely idea.	你倒是给了我一个绝妙的主意。
+D3_GDN_Eavesdropping_Gazebo_CRANE_150	花园：窃听克莱恩与奎泽尔/D3_GDN_Eavesdropping_Gazebo	克莱恩医生	You're fired.	你被解雇了。
+D3_GDN_Eavesdropping_Gazebo_QUNZL_160	花园：窃听克莱恩与奎泽尔/D3_GDN_Eavesdropping_Gazebo	奎泽尔医生	What?	什么？
+D3_GDN_Eavesdropping_Gazebo_QUNZL_170	花园：窃听克莱恩与奎泽尔/D3_GDN_Eavesdropping_Gazebo	奎泽尔医生	You're not even my boss.	你又不是我上司。
+D3_GDN_Eavesdropping_Gazebo_CRANE_180	花园：窃听克莱恩与奎泽尔/D3_GDN_Eavesdropping_Gazebo	克莱恩医生	Warden Joseph isn't here to protect you anymore...	约瑟夫典狱长已经不在这里保护你了……
+D3_GDN_Eavesdropping_Gazebo_CRANE_190	花园：窃听克莱恩与奎泽尔/D3_GDN_Eavesdropping_Gazebo	克莱恩医生	...you airheaded ornament!	……你这没脑子的花瓶！
+D3_GDN_Eavesdropping_Gazebo_CRANE_200	花园：窃听克莱恩与奎泽尔/D3_GDN_Eavesdropping_Gazebo	克莱恩医生	Go cry to Bolton.	去找博尔顿哭诉吧。
+D3_GDN_Eavesdropping_Gazebo_CRANE_210	花园：窃听克莱恩与奎泽尔/D3_GDN_Eavesdropping_Gazebo	克莱恩医生	Oh, wait.	哦，等等。
+D3_GDN_Eavesdropping_Gazebo_CRANE_220	花园：窃听克莱恩与奎泽尔/D3_GDN_Eavesdropping_Gazebo	克莱恩医生	Your patient put him in the hospital.	你的病人把他打进医院了。
+D3_GDN_Eavesdropping_Gazebo_QUNZL_230	花园：窃听克莱恩与奎泽尔/D3_GDN_Eavesdropping_Gazebo	奎泽尔医生	But, but I—	可是，可是我——
+D3_GDN_Eavesdropping_Gazebo_CRANE_240	花园：窃听克莱恩与奎泽尔/D3_GDN_Eavesdropping_Gazebo	克莱恩医生	Good day, Dr. Quinzel.	慢走不送，奎泽尔医生。
+D3_GDN_Eavesdropping_Softlock_BATMN_010	花园：窃听克莱恩与奎泽尔/D3_GDN_Eavesdropping_Softlock	蝙蝠侠	I can't leave yet.	我还不能走。
+D3_GDN_Eavesdropping_Outro_MATCH_005	花园：窃听克莱恩与奎泽尔/D3_GDN_Eavesdropping_Outro	马龙	Crane's suspicious. He'll be gone tonight. I'll check his office then.	克莱恩很可疑。他今晚不在。到时候我去查他的办公室。
+D3_GDN_Eavesdropping_Outro_MATCH_010	花园：窃听克莱恩与奎泽尔/D3_GDN_Eavesdropping_Outro	马龙	I need to get back to Joe before the guards come and get him.	我得赶在守卫来带走乔之前回去。
+D3_GEN_CartRideLaundryReturn_ResumeComms_MATCH_010	推车返回/D3_GEN_CartRideLaundryReturn_ResumeComms	马龙	I better check in.	我最好报告一下。
+D3_GEN_CartRideLaundryReturn_ResumeComms_MATCH_020	推车返回/D3_GEN_CartRideLaundryReturn_ResumeComms	马龙	Hey, boss. Yamashiro's definitely missing, and if Crane knows anything, he ain't tellin' Gordon.	嘿，老板。山城肯定是失踪了，而且就算克莱恩知道什么，他也没告诉戈登。
+D3_GEN_CartRideLaundryReturn_ResumeComms_FALCN_030	推车返回/D3_GEN_CartRideLaundryReturn_ResumeComms	卡迈恩·法尔科内	Well, I do respect a guy who doesn't talk to the cops.	不过，不跟警察多嘴的人，我倒是尊重。
+D3_GEN_CartRideLaundryReturn_ResumeComms_FALCN_040	推车返回/D3_GEN_CartRideLaundryReturn_ResumeComms	卡迈恩·法尔科内	But I don't trust Crane. And with Bolton down, he's got TYGER by the short and curlies.	但我信不过克莱恩。博尔顿倒下之后，TYGER就被他捏在手心里了。
+D3_GEN_CartRideLaundryReturn_ResumeComms_FALCN_050	推车返回/D3_GEN_CartRideLaundryReturn_ResumeComms	卡迈恩·法尔科内	Pull back for now, we gotta strategize.	先撤回来，咱们得好好谋划。
+D3_GEN_CartRideLaundryReturn_ResumeComms_MATCH_060	推车返回/D3_GEN_CartRideLaundryReturn_ResumeComms	马龙	You got it. Headin' back to Joe.	明白。我这就回去找乔。
+D3_GEN_CartRideLaundryReturn_CHILL_010	推车返回/D3_GEN_CartRideLaundryReturn	乔	Cutting it pretty close, Malone!	你可真会卡时间，马龙！
+D3_GEN_CartRideLaundryReturn_MIKUS_020	推车返回/D3_GEN_CartRideLaundryReturn	狱警米库谢夫斯基	What the hell, Joe? Get caught in the dryer or something?	搞什么，乔？被烘干机卷进去了还是怎么着？
+D3_GEN_CartRideLaundryReturn_CHILL_030	推车返回/D3_GEN_CartRideLaundryReturn	乔	Sorry, boss!	对不起，头儿！
+D3_GEN_CartRideLaundryReturn_CHILL_035	推车返回/D3_GEN_CartRideLaundryReturn	乔	Uh, too many bloodstains, not enough bleach!	呃，血迹太多，漂白剂不够！
+D3_GEN_CartRideLaundryReturn_MIKUS_040	推车返回/D3_GEN_CartRideLaundryReturn	狱警米库谢夫斯基	C'mon, Joe. Time's up. You can fold 'em back at the commissary.	快点，乔。时间到了。你回小卖部再叠吧。
+D3_GEN_CartRideLaundryReturn_CHILL_050	推车返回/D3_GEN_CartRideLaundryReturn	乔	Yeah, yeah… Just being thorough.	知道了，知道了……我就是想洗得干净点。
+D3_GEN_CartRideLaundryReturn_CHILL_060	推车返回/D3_GEN_CartRideLaundryReturn	乔	Get in the cart before he gets suspicious!	趁他还没起疑，快进推车！
+D3_GEN_CartRideCheckpointReturn_CHILL_010	推车返回/D3_GEN_CartRideCheckpointReturn	乔	Buzz me through again, Tony?	再开门让我过去，托尼？
+D3_GEN_CartRideCheckpointReturn_DOMIN_020	推车返回/D3_GEN_CartRideCheckpointReturn	狱警多米尼克	High maintenance, Joe-Joe. Keep this up, I’m raisin’ my rates. And double bag ‘em next time. Christ! I'm sick of my wallet smelling like chum.	你可真难伺候，小乔乔。再这样下去，我可要涨价了。下次给我套两层袋子。老天！我受够了钱包里一股鱼饵味。
+D3_GEN_CartRideCheckpointReturn_CHILL_030	推车返回/D3_GEN_CartRideCheckpointReturn	乔	Sure thing, boss.	没问题，头儿。
+D3_GEN_CartRideOutro_CHILL_010	推车返回/D3_GEN_CartRideOutro	乔	OK. Ride's over. Meet me at the counter.	好了。到站了。到柜台那边找我。
+D3_GEN_CartRideOutro_CHILL_015	推车返回/D3_GEN_CartRideOutro	乔	Are we square?	咱们两清了吧？
+D3_GEN_CartRideOutro_MATCH_020	推车返回/D3_GEN_CartRideOutro	马龙	I can't speak for Mr. Falcone, but you and me?	法尔科内先生那边我说了不算，可你跟我？
+D3_GEN_CartRideOutro_MATCH_025	推车返回/D3_GEN_CartRideOutro	马龙	Nothing but right angles, Joe.	清得不能再清了，乔。
+D3_GEN_CartRideOutro_CHILL_030	推车返回/D3_GEN_CartRideOutro	乔	Good, because I'm out of the tour guide biz.	那就好，因为我不干导游这行了。
+D3_GEN_CartRideOutro_CHILL_040	推车返回/D3_GEN_CartRideOutro	乔	Oh, and hey?	哦，对了。
+D3_GEN_CartRideOutro_CHILL_050	推车返回/D3_GEN_CartRideOutro	乔	Earpiece.	耳机。
+D3_GEN_CartRideOutro_CHILL_060	推车返回/D3_GEN_CartRideOutro	乔	Any day now.	别磨蹭了。
+D3_GEN_CartRideOutro_CHILL_070	推车返回/D3_GEN_CartRideOutro	乔	You do your own sight-seeing from now on. OK?	以后你自己去观光。行吗？
+D3_GEN_CartRideOutro_MATCH_080	推车返回/D3_GEN_CartRideOutro	马龙	Fair enough.	有道理。
+D3_GEN_CartRideOutro_MATCH_090	推车返回/D3_GEN_CartRideOutro	马龙	But I'll see you around, right?	不过咱们还会再见的，对吧？
+D3_GEN_CartRideOutro_CHILL_100	推车返回/D3_GEN_CartRideOutro	乔	Sure, kid.	当然，孩子。
+D3_GEN_CartRideOutro_CHILL_110	推车返回/D3_GEN_CartRideOutro	乔	Stay out of trouble.	别惹麻烦。
+N3_ANY_VicSageRadioBroadcast_GordonInterview_VSAGE_010	维克·塞奇的电台/N3_ANY_VicSageRadioBroadcast_GordonInterview	维克·塞奇	Welcome to “Ask the Question.” I’m Vic Sage. Today we bring you a special interview with Commissioner James Gordon.	欢迎收听“提出疑问”。我是维克·塞奇。今天，我们为你带来詹姆斯·戈登局长的特别访谈。
+N3_ANY_VicSageRadioBroadcast_GordonInterview_VSAGE_020	维克·塞奇的电台/N3_ANY_VicSageRadioBroadcast_GordonInterview	维克·塞奇	Not an interview he agreed to, but one he’s obligated to give, considering our taxes pay his salary. Here it is, complete and uncut:	他没有同意接受访谈，但他有义务接受，毕竟他的工资是我们纳税人付的。以下就是未经删减的完整内容：
+N3_ANY_VicSageRadioBroadcast_GordonInterview_VSAGE_030	维克·塞奇的电台/N3_ANY_VicSageRadioBroadcast_GordonInterview	维克·塞奇	Commissioner Gordon!	戈登局长！
+N3_ANY_VicSageRadioBroadcast_GordonInterview_GORDN_040	维克·塞奇的电台/N3_ANY_VicSageRadioBroadcast_GordonInterview	詹姆斯·戈登	Oh, for the love of—get away from me, Sage.	哦，看在老天的分上——离我远点，塞奇。
+N3_ANY_VicSageRadioBroadcast_GordonInterview_VSAGE_050	维克·塞奇的电台/N3_ANY_VicSageRadioBroadcast_GordonInterview	维克·塞奇	You owe the people some answers! Half of Gotham is terrified, and the other half is in prison. Is that your idea of protecting and serving?	你欠人民一个答案！半个哥谭在担惊受怕，另外半个在坐牢。这就是你说的保护与服务吗？
+N3_ANY_VicSageRadioBroadcast_GordonInterview_GORDN_060	维克·塞奇的电台/N3_ANY_VicSageRadioBroadcast_GordonInterview	詹姆斯·戈登	No comment, Victor.	无可奉告，维克托。
+N3_ANY_VicSageRadioBroadcast_GordonInterview_VSAGE_070	维克·塞奇的电台/N3_ANY_VicSageRadioBroadcast_GordonInterview	维克·塞奇	That’s not a denial.	这可不是否认。
+N3_ANY_VicSageRadioBroadcast_GordonInterview_GORDN_080	维克·塞奇的电台/N3_ANY_VicSageRadioBroadcast_GordonInterview	詹姆斯·戈登	You think this is how I—	你以为我就是这么——
+N3_ANY_VicSageRadioBroadcast_GordonInterview_GORDN_090	维克·塞奇的电台/N3_ANY_VicSageRadioBroadcast_GordonInterview	詹姆斯·戈登	You used to be a solid reporter. But I get it.	你以前是个扎实的记者。不过我明白。
+N3_ANY_VicSageRadioBroadcast_GordonInterview_GORDN_100	维克·塞奇的电台/N3_ANY_VicSageRadioBroadcast_GordonInterview	詹姆斯·戈登	Believing that elaborate conspiracies are behind all the chaos beats facing the truth. That this is just the world we live in.	相信这一切混乱背后都有精心策划的阴谋，总好过面对真相。真相就是，我们生活的世界就是这样。
+N3_ANY_VicSageRadioBroadcast_GordonInterview_GORDN_110	维克·塞奇的电台/N3_ANY_VicSageRadioBroadcast_GordonInterview	詹姆斯·戈登	Get help, Vic. Maybe find a healthier line of work. God knows I should.	去看看医生吧，维克。也许换份更健康的工作。老天知道，我也该换了。
+N3_ANY_VicSageRadioBroadcast_GordonInterview_VSAGE_120	维克·塞奇的电台/N3_ANY_VicSageRadioBroadcast_GordonInterview	维克·塞奇	And with that, he drove off. It’s sad. Gordon’s a decent man, but the job is eating him alive. Probably tearing his family apart.	说完，他就开车走了。真可悲。戈登是个正派人，但这份工作正把他活活吞掉。大概也让他的家庭四分五裂。
+N3_ANY_VicSageRadioBroadcast_GordonInterview_VSAGE_130	维克·塞奇的电台/N3_ANY_VicSageRadioBroadcast_GordonInterview	维克·塞奇	He clings to a system and power dynamic that’s rotten to the core, because he is also a part of it. He’s too afraid to start over. To ask the right questions.	他死死抱住一个烂到根子里的体制和权力结构，因为他自己也是其中一部分。他太害怕从头再来。太害怕提出对的疑问。

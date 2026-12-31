@@ -1,0 +1,54 @@
+id	scene	speaker	en	zh
+FRONTEND/TRC/Checkpoint	FRONTEND/TRC		Checkpoint	检查点
+FRONTEND/TRC/Saving	FRONTEND/TRC		Saving content. Please don't turn off your console.	正在保存内容。请不要关闭主机。
+FRONTEND/TRC/SavingMsg	FRONTEND/TRC		Saving	正在保存
+PC/Device/SelectOnA	PC/Device		Continue	继续
+PC/Device/SelectOnB	PC/Device		Choose	选择
+PC/Error/1	PC/Error		A sign-in change occurred. You are now being returned to the title screen.	登录状态已更改。现在将返回标题画面。
+PC/Error/10	PC/Error		You have been disconnected due to a duplicate login. You are now being returned to the title screen.	由于重复登录，连接已断开。现在将返回标题画面。
+PC/Error/11	PC/Error		Invalid LIVE user.	LIVE用户无效。
+PC/Error/15	PC/Error		New downloadable content is ready for use. You are now being returned to the title screen.	新的可下载内容已可使用。现在将返回标题画面。
+PC/Error/2	PC/Error		A sign-in change occurred. You are now being returned to the title screen.	登录状态已更改。现在将返回标题画面。
+PC/Error/3	PC/Error		A sign-in change occurred. You are now being returned to the title screen.	登录状态已更改。现在将返回标题画面。
+PC/Error/5	PC/Error		Connection to LIVE has been dropped.	与LIVE的连接已断开。
+PC/Error/6	PC/Error		No network connection!	没有网络连接！
+PC/Error/7	PC/Error		LIVE service is temporarily unavailable.	LIVE服务暂时不可用。
+PC/Error/8	PC/Error		An update is required before connection to LIVE is possible.	需要更新后才能连接LIVE。
+PC/Error/9	PC/Error		LIVE Servers are too busy to handle the request.	LIVE服务器太忙，无法处理请求。
+PC/Error/CorruptDLC	PC/Error		Damaged downloadable content detected.Please download it again, or delete it.	检测到已损坏的可下载内容。请重新下载或将其删除。
+PC/Error/LiveProblem	PC/Error		LIVE Issue	LIVE问题
+PC/Error/NoLoginNoSave	PC/Error		You have not signed into a Gamer Profile. Are you sure you wish to continue? If you do, you will not be able to save the game, or access any Games for Windows - LIVE game content.	你尚未登录玩家档案。确定要继续吗？如果继续，将无法保存游戏，也无法访问任何Games for Windows - LIVE游戏内容。
+PC/General/SaveGameDetail	PC/General		Save %d\nCompleted: %d%% - %s\nChallenges: %s\nRiddler: %s\nUpgrades: %s\nBios: %s	存档 %d\n已完成：%d%% - %s\n挑战：%s\n谜语人：%s\n升级：%s\n档案：%s
+Xbox/Device/NoDevice	Xbox/Device		Are you sure you wish to Continue without selecting a Storage Device? Gameplay will not be saved unless one is selected.	确定不选择存储设备就继续吗？不选择存储设备，就不会保存游戏进度。
+Xbox/Device/NoOnB	Xbox/Device		No	否
+Xbox/Device/OverwriteMessage	Xbox/Device		Are you sure you wish to overwrite the save present on this device?	确定要覆盖此设备上现有的存档吗？
+Xbox/Device/RemovedMessage	Xbox/Device		The selected storage device has been removed. Autosaving is now disabled. You must select a storage device to re-enable autosaving.	所选的存储设备已被移除。自动保存现已停用。必须选择存储设备，才能重新启用自动保存。
+Xbox/Device/RemovedTitle	Xbox/Device		Storage Device Removed	存储设备已移除
+Xbox/Device/SelectMessage	Xbox/Device		Are you sure you wish to Continue without selecting a Storage Device? Gameplay will not be saved until one is selected.	确定不选择存储设备就继续吗？选择存储设备之前，不会保存游戏进度。
+Xbox/Device/SelectOnA	Xbox/Device		Continue	继续
+Xbox/Device/SelectOnB	Xbox/Device		Choose	选择
+Xbox/Device/SelectTitle	Xbox/Device		Storage Device	存储设备
+Xbox/Device/YesOnA	Xbox/Device		Yes	是
+Xbox/Error/1	Xbox/Error		A sign-in change occurred. You are now being returned to the title screen.	登录状态已更改。现在将返回标题画面。
+Xbox/Error/10	Xbox/Error		You have been disconnected due to a duplicate login. You are now being returned to the title screen.	由于重复登录，连接已断开。现在将返回标题画面。
+Xbox/Error/11	Xbox/Error		Invalid Xbox LIVE user.	Xbox LIVE用户无效。
+Xbox/Error/14	Xbox/Error		The storage device containing required downloadable content was removed. You are now being returned to the title screen.	包含所需可下载内容的存储设备已被移除。现在将返回标题画面。
+Xbox/Error/15	Xbox/Error		New downloadable content is ready for use. You are now being returned to the title screen.	新的可下载内容已可使用。现在将返回标题画面。
+Xbox/Error/2	Xbox/Error		A sign-in change occurred. You are now being returned to the title screen.	登录状态已更改。现在将返回标题画面。
+Xbox/Error/3	Xbox/Error		A sign-in change occurred. You are now being returned to the title screen.	登录状态已更改。现在将返回标题画面。
+Xbox/Error/5	Xbox/Error		Connection to Xbox LIVE has been dropped.	与Xbox LIVE的连接已断开。
+Xbox/Error/6	Xbox/Error		No network connection!	没有网络连接！
+Xbox/Error/7	Xbox/Error		Xbox LIVE service is temporarily unavailable.	Xbox LIVE服务暂时不可用。
+Xbox/Error/8	Xbox/Error		An update is required before connection to Xbox LIVE is possible.	需要更新后才能连接Xbox LIVE。
+Xbox/Error/9	Xbox/Error		Xbox LIVE Servers are too busy to handle the request.	Xbox LIVE服务器太忙，无法处理请求。
+Xbox/Error/BadDLC_Button	Xbox/Error		Return to Xbox Dashboard	返回Xbox主界面
+Xbox/Error/BadDLC_ButtonRestart	Xbox/Error		Restart Batman: Arkham City	重新启动《蝙蝠侠：阿卡姆之城》
+Xbox/Error/BadDLC_Desc	Xbox/Error		\nDamaged downloadable content detected.\n\nIf it is corrupt please download it again, or delete it using the Xbox Dashboard.\n\nBatman: Arkham City will now return to the Xbox Dashboard.	\n检测到已损坏的可下载内容。\n\n如果内容已损坏，请重新下载，或在Xbox主界面将其删除。\n\n《蝙蝠侠：阿卡姆之城》现在将返回Xbox主界面。
+Xbox/Error/BadDLC_DescRestart	Xbox/Error		\nMissing downloadable content detected.\n\nIf the content was on a Xbox 360 Memory Unit, please do not remove it during game play.\n\nBatman: Arkham City will now return to the title screen.	\n检测到可下载内容缺失。\n\n如果内容存放在Xbox 360存储卡上，请不要在游戏过程中将其移除。\n\n《蝙蝠侠：阿卡姆之城》现在将返回标题画面。
+Xbox/Error/BadDLC_Title	Xbox/Error		DOWNLOADABLE CONTENT ISSUE	可下载内容问题
+Xbox/Error/CorruptDLC	Xbox/Error		Damaged or unavailable downloadable content detected.\n\nPlease download it again, or delete it from the Xbox Dashboard.	检测到已损坏或不可用的可下载内容。\n\n请重新下载，或在Xbox主界面将其删除。
+Xbox/Error/LiveProblem	Xbox/Error		Xbox LIVE Issue	Xbox LIVE问题
+Xbox/Error/NoLoginNoSave	Xbox/Error		You have not signed into a Gamer Profile. Are you sure you wish to continue? If you do, you will not be able to save the game, or access any Xbox LIVE Marketplace content.	你尚未登录玩家档案。确定要继续吗？如果继续，将无法保存游戏，也无法访问任何Xbox LIVE市场内容。
+Xbox/Error/SelectorDisabled	Xbox/Error		The Storage Device Selector is unavailable because you have chosen to play without being able to save your progress.	你选择了不保存进度进行游戏，因此无法使用存储设备选择器。
+Xbox/Error/StorageDeviceRemoved	Xbox/Error		The selected storage device has been removed. Please select a different one to continue.	所选的存储设备已被移除。请选择其他存储设备后继续。
+Xbox/General/SaveGameDetail	Xbox/General		Completed: %d%% (%s)	已完成：%d%%（%s）

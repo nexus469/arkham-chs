@@ -1,0 +1,85 @@
+id	scene	speaker	en	zh
+Overworld_A1_CH3_Oracle_Objectives_01	Overworld_A1/Oracle_Objectives	蝙蝠侠	Oracle, go through the city's computers! Pull up all you can find on Dr. Young. I'll go through anything you find once I get to the cave.	神谕，查遍全市的电脑！把杨医生的资料全调出来。等我到了蝙蝠洞，再看你找到的东西。
+Overworld_A1_CH3_Oracle_Objectives_02	Overworld_A1/Oracle_Objectives	神谕	A Batcave? On Arkham Island?	蝙蝠洞？在阿卡姆岛上？
+Overworld_A1_CH3_Oracle_Objectives_03	Overworld_A1/Oracle_Objectives	蝙蝠侠	I built it years ago. It's best to plan ahead for situations like this.	我好几年前就建好了。应付这种情况，最好早做打算。
+Overworld_A1_CH3_Oracle_Objectives_04	Overworld_A1/Oracle_Objectives	神谕	How'd you manage to keep this a secret?	你是怎么瞒住这件事的？
+Overworld_A1_CH3_Oracle_Objectives_05	Overworld_A1/Oracle_Objectives	蝙蝠侠	It's me, remember?	别忘了我是谁。
+Overworld_A1_CH3_Oracle_Objectives_06	Overworld_A1/Oracle_Objectives	神谕	So, do you think Dr. Young's been experimenting with Venom, the same chemical that turns Bane into that animal?	这么说，你觉得杨医生一直在拿毒液做实验，就是把贝恩变成那种野兽的药？
+Overworld_A1_CH3_Oracle_Objectives_07	Overworld_A1/Oracle_Objectives	蝙蝠侠	Yes. I'm worried. Bane seemed even more powerful than usual. Joker wants the Venom, and that can only be trouble.	对。我很担心。贝恩好像比平时还要强壮。小丑想要毒液，准没好事。
+Overworld_A1_CH3_Oracle_Objectives_08	Overworld_A1/Oracle_Objectives	蝙蝠侠	I'm heading to Dead Man's Point in Arkham North. I'll contact you once I'm in the Batcave.	我要去阿卡姆岛北的死人崖。到了蝙蝠洞，再联系你。
+Overworld_A1_CH3_Oracle_DMP_01	Overworld_A1/Oracle_DMP	神谕	What's the deal with Dead Man's Point? It's been a favorite suicide location on Arkham Island for over 100 years.	死人崖是怎么回事？一百多年来，它一直是阿卡姆岛上最受欢迎的自杀地点。
+Overworld_A1_CH3_Oracle_DMP_02	Overworld_A1/Oracle_DMP	蝙蝠侠	Yeah, I know. I once saved an unfortunate inmate from leaping off into the rocks below.	嗯，我知道。有一次，一个可怜的囚犯要往下面的礁石上跳，是我救了他。
+Overworld_A1_CH3_Oracle_DMP_03	Overworld_A1/Oracle_DMP	蝙蝠侠	I found a cave entrance and over the years have moved a number of supplies here.	我发现了一个洞口，这些年来，陆续搬了些物资到这儿。
+Overworld_A1_CH3_Oracle_DMP_04	Overworld_A1/Oracle_DMP	蝙蝠侠	It's a regular home away from home.	算是我的第二个家。
+Cave_B1_CH3_BM_SCAN_01	Cave_B1/BM_SCAN	蝙蝠电脑	Identity confirmed.	身份已确认。
+Cave_B1_CH3_BM_SCAN_02	Cave_B1/BM_SCAN	蝙蝠电脑	Disabling countermeasures.	正在解除反制措施。
+Cave_B1_CH3_BM_SCAN_03	Cave_B1/BM_SCAN	蝙蝠电脑	Security deactivated.	安保系统已关闭。
+Cave_B1_CH3_BM_ON_01	Cave_B1/BM_ON	蝙蝠侠	On!	启动！
+Cave_B1_CH3_BM_ORACLE_CONV_01	Cave_B1/BM_ORACLE_CONV	神谕	Dr. Young was heading up a project. It was big, lots of external funding. Here are the last notes she filed. I can't make sense of it; what does it mean?	杨医生主管一个项目。规模很大，有很多外部资金。这是她归档的最后几份笔记。我看不明白，这是什么意思？
+Cave_B1_CH3_BM_ORACLE_CONV_02	Cave_B1/BM_ORACLE_CONV	蝙蝠侠	Looks like she was experimenting on the Arkham patients. This new chemical only barely resembles the original Venom compound.	看来她在拿阿卡姆的病人做实验。这种新药跟原来的毒液，几乎没什么相像的地方了。
+Cave_B1_CH3_BM_ORACLE_CONV_03	Cave_B1/BM_ORACLE_CONV	蝙蝠侠	There are a number of changes that appear to amplify the strength of the drug. Multiple references to a Titan formula. Even a small amount could trigger a Venom-like transformation in the host, eliminating the need for the storage tank Bane requires.	有不少改动，似乎能增强药效。好几处提到一种泰坦配方。只要一点点，就能让宿主发生毒液那样的变化，连贝恩要用的储药罐都省了。
+Cave_B1_CH3_BM_ORACLE_CONV_04	Cave_B1/BM_ORACLE_CONV	蝙蝠侠	Hang on. These notes aren't complete. The formula is missing! That must be the secret Dr. Young is hiding. If Joker gets his hands on this, he will create an army of a thousand Banes.	等等。这些笔记不完整。配方不见了！那一定就是杨医生要隐瞒的秘密。要是落到小丑手里，他就能造出一千个贝恩组成的军队。
+Cave_B1_CH3_BM_ORACLE_CONV_05	Cave_B1/BM_ORACLE_CONV	神谕	My God! Is Joker crazy enough to do that? What am I saying? You've got to stop him!	我的天！小丑真有疯到那个地步？瞧我说的什么话？你一定要阻止他！
+Cave_B1_CH3_BM_ORACLE_CONV_06	Cave_B1/BM_ORACLE_CONV	蝙蝠侠	I'm going after her. She was heading to the Mansion with Cash. I'm going up top via the catacombs.	我去找她。她刚才跟凯什往老宅去了。我从地下墓穴上去。
+Cave_C1_CH3_HM_Thug_Elevator_01	Cave_C1/HM_Thug_Elevator	手下	Sorry, boss. Took a little longer to find him than you figured it would.	对不起，老大。找他比你预计的多花了一点时间。
+Cave_C1_CH3_HM_Thug_Elevator_02	Cave_C1/HM_Thug_Elevator	小丑	Oh! I'm sorry. I'll try and be more precise next time I'm planning an island takeover.	哦！对不起。下次我策划占领小岛的时候，尽量算得准一点。
+Cave_C1_CH3_HM_Thug_Elevator_03	Cave_C1/HM_Thug_Elevator	手下	Hey, I didn't mean...	嘿，我不是这个意思……
+Cave_C1_CH3_HM_Thug_Elevator_04	Cave_C1/HM_Thug_Elevator	小丑	Criticism I can take. I mean, I'm not perfect!	批评我受得了。我是说，我又不是完美的！
+Cave_C1_CH3_HM_Thug_Elevator_05	Cave_C1/HM_Thug_Elevator	小丑	Well. Come to think of it, I'm pretty close to perfect, aren't I? Where was I? Oh yes.	不对。仔细想想，我还挺接近完美的，是吧？我说到哪儿了？哦，对了。
+Cave_C1_CH3_HM_Thug_Elevator_06	Cave_C1/HM_Thug_Elevator	小丑	Criticism from a worm like you, a worm who is only crawling around free because I arranged to open his cell, is something I will not tolerate.	可批评我的是你这种虫子，要不是我安排人打开你的牢房，你还能在外头爬来爬去？这种批评，我绝不容忍。
+Cave_C1_CH3_HM_Thug_Elevator_07	Cave_C1/HM_Thug_Elevator	手下	I'm sorry, boss. I didn't mean it like that. Please.	对不起，老大。我不是那个意思。求求你。
+Cave_C1_CH3_HM_Thug_Elevator_08	Cave_C1/HM_Thug_Elevator	小丑	Well, seeing how you're apologetic, I'll just have someone drive round to your house and break your wife's legs.	好吧，看在你道歉的份上，我就只派个人开车到你家，把你老婆的腿打断。
+Cave_C1_CH3_HM_Thug_Elevator_09	Cave_C1/HM_Thug_Elevator	手下	But, Joker!	可是，小丑！
+Cave_C1_CH3_HM_Thug_Elevator_10	Cave_C1/HM_Thug_Elevator	小丑	You got a problem with my generous nature?	我这么大方，你有意见？
+Cave_C1_CH3_HM_Thug_Elevator_11	Cave_C1/HM_Thug_Elevator	手下	Errr. No, um, I guess not. Errr, thanks...	呃。没，嗯，没有吧。呃，谢谢……
+Cave_C1_CH3_HM_Thug_Elevator_12	Cave_C1/HM_Thug_Elevator	小丑	Don't mention it. Let's just consider the matter closed. Did I ever tell you the one about the guy who came home to find his wife a paraplegic?	别客气。这件事就到此为止吧。我给你讲过那个笑话没有？有个家伙回到家，发现他老婆瘫痪了。
+Cave_C1_CH3_J_PostHM_TD_01	Cave_C1/J_PostHM_TD	小丑	Hello. Are you listening to me? I'll teach you to hang up on me, you sniveling little worm!	喂。你在听我说话吗？敢挂我的电话，看我怎么教训你，你这条哭哭啼啼的小虫子！
+Cave_C1_CH3_J_PostHM_TD_01-2	Cave_C1/J_PostHM_TD	小丑	You there? Calling all cars. Calling all cars. Wonder who got you. Croc or the Bat? Croc old boy! You there? No? Pity!	你在吗？呼叫所有车辆。呼叫所有车辆。不知道是谁收拾了你。是杀手鳄还是那只蝙蝠？老鳄啊！你在吗？不在？可惜！
+Cave_C1_CH3_J_PostHM_TD_01-3	Cave_C1/J_PostHM_TD	小丑	Is there something wrong with this thing? Can you hear me? Do you need to come up here and get your ears cleaned out? Got a new way. It's a killer!	这玩意儿是不是坏了？你听得见我说话吗？要不要上来，我给你掏掏耳朵？我有个新办法。要命地好使！
+Cave_C1_CH3_HM_Croc_Fear_Conv_01	Cave_C1/HM_Croc_Fear_Conv	手下1	Why are we the ones trying to open it? This ain't even the main door. If we even get it open, we don't know what it will do.	凭什么是我们来开这扇门？这还不是大门呢。就算真打开了，谁知道它会干出什么来。
+Cave_C1_CH3_HM_Croc_Fear_Conv_02	Cave_C1/HM_Croc_Fear_Conv	手下2	I ain't going near it, you even touch the door and it'll get you.	我才不靠近它，你只要碰一下那扇门，就会被它抓住。
+Cave_C1_CH3_HM_Croc_Fear_Conv_03	Cave_C1/HM_Croc_Fear_Conv	手下3	Yeah, you remember Mickey, right?	可不是，你还记得米奇吧？
+Cave_C1_CH3_HM_Croc_Fear_Conv_04	Cave_C1/HM_Croc_Fear_Conv	手下1	He was an idiot. Deserved to be eaten.	他是个白痴。活该被吃掉。
+Cave_C1_CH3_HM_Croc_Fear_Conv_05	Cave_C1/HM_Croc_Fear_Conv	手下3	I say we just tell Joker we couldn't find him. We'll be safer. No one will know.	要我说，咱们就告诉小丑，找不到它。这样咱们更安全。没人会知道。
+Cave_C1_CH3_HM_Croc_Fear_Conv_06	Cave_C1/HM_Croc_Fear_Conv	手下2	Yeah, yeah. That'll work. No one will know. It'll be sweet.	对，对。这办法行。没人会知道。太好了。
+Cave_C1_CH3_HM_Croc_Fear_Conv_07	Cave_C1/HM_Croc_Fear_Conv	手下1	Yeah, let's just wait it out and hope that door holds!	对，咱们就在这儿等着，但愿那扇门顶得住！
+Cave_C1_CH3_HM_Croc_Fear_Conv_08	Cave_C1/HM_Croc_Fear_Conv	手下3	OK, but... Joker never finds out, right? He's worse than Croc.	好，可是……绝不能让小丑知道，行吧？他比杀手鳄还可怕。
+Cave_A1_CH3_Oracle_Young_Reminders_01	Cave_A1/Oracle_Young_Reminders	神谕	I've been digging deeper into Dr. Young. According to her bank records, there have been multiple payments, starting last April until 2 months ago. Then nothing.	我又深挖了一下杨医生的底细。银行记录显示，从去年四月开始，她收到过好几笔款子，一直到两个月前。然后就没了。
+Cave_A1_CH3_Oracle_Young_Reminders_02	Cave_A1/Oracle_Young_Reminders	神谕	The payments came from a company owned by a Mister Jack White.	付款的是一家公司，老板是一位杰克·怀特先生。
+Cave_A1_CH3_Oracle_Young_Reminders_03	Cave_A1/Oracle_Young_Reminders	蝙蝠侠	One of Joker's oldest aliases. So. Joker pays Dr. Young to create his army and then all of a sudden he stops. Doesn't make any sense.	小丑最早用过的化名之一。这么说，小丑付钱给杨医生，让她造一支军队，然后他又突然停了。这说不通。
+Cave_A1_CH3_Oracle_Young_Reminders_2_01	Cave_A1/Oracle_Young_Reminders_2	神谕	Hey! This is weird. The payments to Dr. Young's account didn't stop exactly, they were declined. Dr. Young put a block on her account.	嘿！真奇怪。付给杨医生账户的款子，其实不是停了，是被拒收了。杨医生把账户冻结了。
+Cave_A1_CH3_Oracle_Young_Reminders_2_02	Cave_A1/Oracle_Young_Reminders_2	蝙蝠侠	Sounds like she had a change of heart. She tried to block the payments. Joker doesn't like it when his partners try to back out.	看来她改了主意。她想拦住这些款子。小丑可不喜欢合伙人打退堂鼓。
+Cave_A1_CH3_Oracle_Young_Reminders_2_03	Cave_A1/Oracle_Young_Reminders_2	神谕	So he decided to get himself back to Arkham, find his formula and create the army himself!	所以他就决定让自己回到阿卡姆，找到他的配方，亲手造出那支军队！
+Cave_A1_CH3_Oracle_Young_Reminders_2_04	Cave_A1/Oracle_Young_Reminders_2	蝙蝠侠	Exactly!	没错！
+Cave_A1_CH3_Oracle_Young_Reminders_3_01	Cave_A1/Oracle_Young_Reminders_3	神谕	I've hacked into her email accounts. Two mails stand out.	我黑进了她的电子邮箱。有两封邮件很显眼。
+Cave_A1_CH3_Oracle_Young_Reminders_3_02	Cave_A1/Oracle_Young_Reminders_3	神谕	The first is a resignation letter dated last week. Sounds like she was trying to get away.	第一封是辞职信，上星期写的。看来她想逃走。
+Cave_A1_CH3_Oracle_Young_Reminders_3_03	Cave_A1/Oracle_Young_Reminders_3	蝙蝠侠	And the second?	第二封呢？
+Cave_A1_CH3_Oracle_Young_Reminders_3_04	Cave_A1/Oracle_Young_Reminders_3	神谕	A message from Joker, well, Jack White. It's a long thread. She's begging to stop the experiment. Says it's too dangerous. He's not listening. Let's see, random threats to her family, a couple of bad jokes... a picture of a dead baby and a threat!	小丑发来的，也就是杰克·怀特。来来回回好多封。她求他停止实验。说太危险了。他不听。我看看，随口威胁她的家人，几个冷笑话……一张死婴的照片，还有一句恐吓！
+Cave_A1_CH3_Oracle_Young_Reminders_3_05	Cave_A1/Oracle_Young_Reminders_3	蝙蝠侠	Go on.	接着说。
+Cave_A1_CH3_Oracle_Young_Reminders_3_06	Cave_A1/Oracle_Young_Reminders_3	神谕	He says, I'm coming for you! I want what I paid for! And then another joke about wheelchairs, lovely... And a drawing of some kind of donkey.	他说，我来找你了！我付了钱，就要拿到东西！接着又是一个轮椅的笑话，真有品……还画了一头驴似的东西。
+Cave_A1_CH3_Oracle_Young_Reminders_3_07	Cave_A1/Oracle_Young_Reminders_3	蝙蝠侠	No mystery why she's so scared. I'm coming up to the surface. I'll find her.	难怪她这么害怕。我马上回地面。我会找到她的。
+Overworld_A2_CH3_Thugs_To_Admin_01	Overworld_A2/Thugs_To_Admin	小丑	Ding dong, Joker again. Don't worry about the Bat. I've put a few surprises along the way if he decides to turn up and spoil the fun.	叮咚，又是我，小丑。别担心那只蝙蝠。他要是敢来扫兴，我在路上给他准备了几个惊喜。
+Overworld_A2_CH3_Thugs_To_Admin_03	Overworld_A2/Thugs_To_Admin	小丑	Oh, and if you hear a shot in the dark, don't worry. There's very little chance of you getting hurt. It's the Bat I'm after!	哦，你们要是听见黑暗中传来一声枪响，别担心。你们受伤的机会微乎其微。我要打的是那只蝙蝠！
+Overworld_A2_CH3_Thugs_To_Admin_04	Overworld_A2/Thugs_To_Admin	小丑	Still, you might wanna check your health insurance. Who am I kidding? You don't have any!	不过，你们最好还是看看自己的医保。我开什么玩笑？你们哪来的医保！
+Overworld_A3_Ch3_mansion_01	Overworld_A3/mansion	蝙蝠侠	I can see gunfire inside the mansion. Joker's thugs must be inside.	我看见老宅里有枪火。小丑的混混一定在里面。
+Overworld_A3_Ch3_mansion_02	Overworld_A3/mansion	神谕	You'd better hurry. If Joker gets his hands on Dr. Young, all of Gotham will suffer.	你最好快点。要是杨医生落到小丑手里，整个哥谭都要遭殃。
+Cave_B4_CH3_HM_Chat_02	Cave_B4/HM_Chat	手下	Good, I've been wanting some time with the Bat since he sent me here. Dangled me off a damn building in lower Gotham.	正好，自从那只蝙蝠把我送进来，我就一直想跟他单独聊聊。在下哥谭，他把我从一栋楼上吊了下去。
+Cave_C1_CH3_HM_Croc_Fear_loop_01	Cave_C1/HM_Croc_Fear_loop	手下	You chicken? Then open it already.	你怕了？不怕就赶紧开。
+Cave_C1_CH3_HM_Croc_Fear_loop_01-2	Cave_C1/HM_Croc_Fear_loop	手下	You need help there? I can call the boss for help.	你要帮忙吗？我可以叫老大来帮我们。
+Cave_C1_CH3_HM_Croc_Fear_loop_01-3	Cave_C1/HM_Croc_Fear_loop	手下	How long is this gonna take?	还要弄多久？
+Cave_C1_CH3_HM_Croc_Fear_loop_02	Cave_C1/HM_Croc_Fear_loop	手下	Shut up!	闭嘴！
+Cave_C1_CH3_HM_Croc_Fear_loop_02-2	Cave_C1/HM_Croc_Fear_loop	手下	I'm trying. Do it yourself if you're so bothered.	我在弄呢。看不顺眼你自己来。
+Cave_C1_CH3_HM_Croc_Fear_loop_02-3	Cave_C1/HM_Croc_Fear_loop	手下	I'm not listening!	我不听！
+Cave_C1_CH3__Croc_Tease_01	Cave_C1/Croc_Tease	杀手鳄	I will find you. Rip your flesh like paper.	我会找到你。把你的肉像纸一样撕开。
+Overworld_A3_CH3_Joker_Admin_Orders_01	Overworld_A3/Joker_Admin_Orders	小丑	I seem to be losing men like there's a plague in town. I guess the Bat is back.	我的人一个接一个地没了，好像城里闹瘟疫似的。看来那只蝙蝠回来了。
+Overworld_A3_CH3_Joker_Admin_Orders_02	Overworld_A3/Joker_Admin_Orders	小丑	I've got a couple of men in the guard towers covering your movements, but be careful. They're both loose cannons with itchy trigger fingers and, well, you know, accidents do happen.	我在警卫塔上安排了两个人掩护你们，不过当心点。他们俩都是愣头青，扣扳机的手指痒得很，嗯，你们懂的，意外总是难免的。
+Overworld_A3_CH3_Joker_Admin_Orders_03	Overworld_A3/Joker_Admin_Orders	小丑	Any available psychos, killers, maimers and murderers that are not yet in the Old Mansion, hurry up, you fools, before I feed you to the Bat himself!	还没到老宅的疯子、杀手、打断人腿的、杀人犯，有空的都给我快点，你们这群蠢货，不然我亲自拿你们去喂那只蝙蝠！
+Overworld_A3_CH3_Joker_Admin_Orders_03-2	Overworld_A3/Joker_Admin_Orders	小丑	Joker here. Now that I'm in charge, I'd like to hear all your feedback on the place. I'm especially proud of the decor and I hope it helps you all become more productive in our task of taking over.	我是小丑。现在这儿归我管了，我想听听大家对这地方的意见。我对装潢特别得意，希望它能让大家在咱们的接管大业里更有干劲。
+Overworld_A3_CH3_Joker_Admin_Orders_03-3	Overworld_A3/Joker_Admin_Orders	小丑	Hello again, boys, it's me. Please remember to take good care of all our hostages. They're no good to us dead. However, a bruise here or a cut there won't go amiss.	又见面了，弟兄们，是我。请记得好好照顾我们所有的人质。死了就没用了。不过，这儿青一块、那儿划一道，倒也无妨。
+Overworld_A3_CH3_Joker_Admin_Orders_03-4	Overworld_A3/Joker_Admin_Orders	小丑	Ding dong. Warden Joker would like to announce that as of today, all Arkham guards have been fired due to budget cuts.	叮咚。小丑院长宣布，由于预算削减，从今天起，所有阿卡姆警卫一律解雇。
+Overworld_A3_CH3_Joker_Admin_Orders_03-5	Overworld_A3/Joker_Admin_Orders	小丑	Please remember to keep an eye open for any flying rodents during your duties. I hear the Asylum suffers from infestations from time to time.	执勤的时候，请留意有没有会飞的老鼠。我听说疯人院时不时就闹这个。
+Cave_B1_CH3_Trying_To_Exit_01	Cave_B1/Trying_To_Exit	蝙蝠侠	I can't get back up to the surface this way, I need to find another way out through the sewers.	这条路回不了地面，我得另找一条路，从下水道出去。
+Cave_A1_CH3_GRAPPLE_FAIL_01	Cave_A1/GRAPPLE_FAIL	蝙蝠侠	This area's falling apart. It's not safe to use the grapple. I need to climb up... the old fashioned way!	这地方快塌了。用抓钩不安全。我得爬上去……用老办法！
+Cave_A1_CH3_GRAPPLE_FAIL_02	Cave_A1/GRAPPLE_FAIL	蝙蝠侠	The bricks keep crumbling to dust. The grapple won't work. Looks like I am going to have to climb!	砖头一碰就碎成粉。抓钩用不了。看来我只能靠爬了！
+Overworld_A2_CH3_Sniper_Tut_01	Overworld_A2/Sniper_Tut	蝙蝠侠	Snipers! Looks like the Blackgate thugs have access to the armory!	狙击手！看来黑门监狱那帮混混进了军械库！
+Overworld_A3_CH3_Vent_Hint_01	Overworld_A3/Vent_Hint	蝙蝠侠	Got to be another way in. There always is. Just need to look around!	一定还有别的入口。总会有的。四处看看就行！

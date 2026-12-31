@@ -1,0 +1,294 @@
+id	scene	speaker	en	zh
+Found_first_01	RIDDLER_Secrets/Found_first	谜语人	Hello, Dark Knight. Did you find that easy? You were supposed to. That was merely a taste of what is to come. You will regret trying to outsmart me. You will solve my riddles and you will collect my trophies. You may not want to, but you must. . It's a matter of life and death.	你好，黑暗骑士。你觉得简单吗？本来就该简单。那不过是让你尝尝，接下来会有什么。你会后悔妄图胜过我。你会解开我的谜语，你会收集我的奖杯。你也许不愿意，但你必须做。这是生死攸关的事。
+Map_explain_rule_00	RIDDLER_Enigma/Map_explain_rule	谜语人	Well done. See, you can do it. Solve enough of my carefully constructed conundrums, and I'll tell you where the rest of my hostages are. The first is in the courtroom. I suggest you hurry. He may have been sentenced already.	干得漂亮。你看，你能做到嘛。只要解开足够多我精心设计的难题，我就告诉你其他人质在哪儿。第一个在法庭里。我建议你快点。他可能已经被判刑了。
+Solved_1_Solved_01	RIDDLER_Enigma/Solved_1	谜语人	Well done, Dark Knight, you did it. Like a child learning to walk for the first time, I feel I should reward this miracle and give you the location of the poor, soon to be dead doctor, who is desperately crying out for help.	干得漂亮，黑暗骑士，你做到了。就像看小孩第一次学会走路，我觉得该奖励一下这个奇迹，把那位可怜的、马上就要死掉的医生的位置给你，他正绝望地哭喊求救呢。
+Solved_2_Solved_02	RIDDLER_Enigma/Solved_2	谜语人	Amazing. You actually solved my riddle. I suppose a reward is due. I'm running a little game of chance that you may be interested in playing, here's your invitation.	不可思议。你真的解开了我的谜语。看来该给你奖赏了。我在办一场小小的赌运气的游戏，你也许会有兴趣，这是你的邀请函。
+Solved_3_Solved_03	RIDDLER_Enigma/Solved_3	谜语人	Three solved? It seems I underestimated your abilities, but before you start to feel superior, you should try and rescue my next hostage. Bring a towel.	解开三道了？看来我低估了你的本事，不过，先别急着沾沾自喜，你该去试试救我的下一个人质。带条毛巾来。
+Solved_4_Solved_04	RIDDLER_Enigma/Solved_4	谜语人	What! No. This is not happening. Did you cheat? Of course you did, it's the only way. Well it ends now. Here's the next location, you won't be able to cheat your way past this problem.	什么！不。不可能有这种事。你作弊了？当然作弊了，只有这个可能。好，到此为止。这是下一个地点，这道难题，你休想靠作弊混过去。
+Solved_5_Solved_05	RIDDLER_Enigma/Solved_5	谜语人	How did you do that? Who helped you? Tell me? Actually, it doesn't matter. Come and save the final guard. I'll be as shocked if you don't come and save her as she'll be if you do.	你怎么做到的？谁帮了你？告诉我？算了，无所谓。来救最后一个护卫吧。你要是不来救她，我会“震”惊；你要是来了，被“震”到的就是她。
+R1_intro_01	RIDDLER/R1_intro	谜语人	So you decided to finally show up, did you?	你总算肯露面了，是吧？
+R1_intro_02	RIDDLER/R1_intro	蝙蝠侠	Let them go, Riddler. They're innocent.	放了他们，谜语人。他们是无辜的。
+R1_intro_03	RIDDLER/R1_intro	谜语人	Don't be stupid, Dark Knight. They wouldn't find themselves in the predicament they are currently in if they had tried to think just a few steps ahead now, would they?	别犯傻了，黑暗骑士。他们要是肯多想几步，也就不会落到现在这步田地了，对吧？
+R1_intro_04	RIDDLER/R1_intro	谜语人	Now if you solve the room ahead and four other equally challenging ones, you save them. If you don't, then they die, and we'll see if society crumbles at their passing.	现在，你只要解开前面这个房间，再加上另外四个同样有挑战性的，就能救他们。你解不开，他们就死，到时候咱们看看，社会会不会因为他们的死而崩溃。
+R1_intro_05	RIDDLER/R1_intro	蝙蝠侠	You're insane.	你疯了。
+R1_intro_06	RIDDLER/R1_intro	谜语人	No, that would imply either mental illness or derangement. I suffer from neither. Oh, and yes, I can see you, Batman, and I look forward to watching you fail.	不对，那意味着我有精神病或者精神错乱。这两样我都没有。哦，对了，没错，我看得见你，蝙蝠侠，我很期待看着你失败。
+R1_BM_enter_room_01	RIDDLER/R1_BM_enter_room	谜语人	Well done, Dark Knight. You figured out how to open a door.	干得漂亮，黑暗骑士。你终于弄明白怎么开门了。
+R1_Hit_switch1_Poz_rec_temp_09	RIDDLER/R1_Hit_switch1	谜语人	Oh, very good, Batman. I see you have begun to understand this room. Bathe in the glory of your primitive conquest. It will be your last.	哦，非常好，蝙蝠侠。看来你开始懂得这个房间了。好好沐浴在你原始胜利的荣光里吧。这会是你的最后一次。
+R1_Hit_switch2_Poz_rec_temp_03	RIDDLER/R1_Hit_switch2	谜语人	I hope you don't think that all of my puzzles will be that simple?	你该不会以为，我的谜题都这么简单吧？
+R1_Guard_Rescue_01	RIDDLER/R1_Guard_Rescue	亚当·滨崎	6-2-5, 9-2-5!	6-2-5，9-2-5！
+R1_Guard_Rescue_03	RIDDLER/R1_Guard_Rescue	亚当·滨崎	6-2-5, 9-2-5!. That's what he told me to tell you. I don't know what it means, but he said he'd kill the others if I didn't tell you exactly what he said.	6-2-5，9-2-5！他叫我告诉你的就是这个。我不知道是什么意思，可他说，我要是不一字不差地告诉你，他就杀了其他人。
+R1_Guard_Rescue_05	RIDDLER/R1_Guard_Rescue	亚当·滨崎	Why doesn't he just tell you what he wants?	他为什么不直接告诉你他想要什么？
+R1_Guard_Rescue_06	RIDDLER/R1_Guard_Rescue	蝙蝠侠	Because he's insane.	因为他是个疯子。
+R1_Guard_Rescue_06-2	RIDDLER/R1_Guard_Rescue	亚当·滨崎	You don't say.	可不是嘛。
+R1_post_complete_taunt_01	RIDDLER/R1_post_complete_taunt	谜语人	Don't feel too pleased with yourself, Dark Knight. That room was one of the easy ones.	别太得意了，黑暗骑士。那个房间是比较简单的。
+R2_intro_01	RIDDLER/R2_intro	谜语人	Roll up, roll up. It's time for my latest game.	来来来，走过路过别错过。我的最新游戏要开场了。
+R2_intro_02	RIDDLER/R2_intro	谜语人	All you need to do is keep your eyes on the prize.	你只要盯紧奖品就行。
+R2_hit_correct_switch_01	RIDDLER/R2_hit_correct_switch	谜语人	What?! No! How did you do that?	什么？！不！你怎么做到的？
+R2_post_complete_taunt_01	RIDDLER/R2_post_complete_taunt	谜语人	There's no way you could have solved that one, Batman. Even I couldn't. You must have cheated! Consider this a warning. From here on in, it gets harder.	你不可能解开那一题的，蝙蝠侠。连我都解不开。你肯定作弊了！就当这是个警告吧。从现在起，会越来越难。
+R2_Saved_conv_01	RIDDLER/R2_Saved_conv	蝙蝠侠	You're safe now, Officer North.	你现在安全了，诺斯警官。
+R2_Saved_conv_02	RIDDLER/R2_Saved_conv	威廉·诺斯	Thank you. I thought I was going to die back there.	谢谢你。刚才我还以为我要死在那儿了。
+R2_Saved_conv_03	RIDDLER/R2_Saved_conv	蝙蝠侠	Riddler gave you a code, right?	谜语人给了你一组密码，对吧？
+R2_Saved_conv_04	RIDDLER/R2_Saved_conv	威廉·诺斯	Yeah. It's 8-6-0. 1-2-0. He said something about it helping you.	对。是8-6-0，1-2-0。他说这能帮到你什么的。
+R2_Saved_conv_05	RIDDLER/R2_Saved_conv	蝙蝠侠	It will. Stay here.	会的。待在这儿。
+R3_new_Intro_01	RIDDLER/R3_new_Intro	谜语人	I've done it. This is one puzzle you cannot solve. I've studied your techniques, reviewed your childish gadgets and there is nothing in your arsenal that can help you defeat this room.	我成功了。这一题，你不可能解开。我研究过你的招数，审视过你那些幼稚的装备，你的武器库里，没有一样东西能帮你攻克这个房间。
+R3_new_Intro_02	RIDDLER/R3_new_Intro	谜语人	The hostage will die and I will be victorious.	人质会死，而我将获得胜利。
+R3_new_use_ice_01	RIDDLER/R3_new_use_ice	谜语人	What! How did you? Where did you? This is cheating. Do you hear me? Cheating!	什么！你怎么？你从哪儿？这是作弊。你听见没有？作弊！
+R3_new_Outro_01	RIDDLER/R3_new_Outro	谜语人	No! You couldn't possibly have done that! How did you... Who helped you? You cheated! I know you cheated! Oh, this isn't over, Dark Knight. Oh, no. Now things get far more difficult. People will die and you will be to blame.	不！你不可能做得到！你怎么……谁帮了你？你作弊！我知道你作弊！哦，这事没完，黑暗骑士。哦，没完。接下来会难得多。会有人死，而这要怪你。
+R3_new_Hostage_rescue_01	RIDDLER/R3_new_Hostage_rescue	蝙蝠侠	You're OK now. He gave you a number.	你没事了。他给了你一个数字。
+R3_new_Hostage_rescue_02	RIDDLER/R3_new_Hostage_rescue	医生3	He did, oh no, what was it?	他给了，哦不，是什么来着？
+R3_new_Hostage_rescue_03	RIDDLER/R3_new_Hostage_rescue	蝙蝠侠	It's important. You need to remember them.	很重要。你得想起来。
+R3_new_Hostage_rescue_04	RIDDLER/R3_new_Hostage_rescue	医生3	... oh, yes, it was 6-0-6 by 1-2-0.	……哦，对了，是6-0-6，1-2-0。
+R3_new_Hostage_rescue_05	RIDDLER/R3_new_Hostage_rescue	蝙蝠侠	You need to rest here and then make your way back to the church if you feel up to it. I need to go after Riddler.	你得在这儿歇一歇，等觉得行了，再自己回教堂去。我得去抓谜语人。
+R4_intro_01	RIDDLER/R4_intro	谜语人	What kept you? Did you get lost? Were you scared? Did I finally get to you? Have you accepted that I am the winner here?	什么事把你耽搁了？你迷路了？你害怕了？我终于让你受不了了？你有没有承认，赢家是我？
+R4_intro_02	RIDDLER/R4_intro	谜语人	Have I ground you down, have I made my point? No?	我有没有把你磨垮，有没有说明白我的观点？没有？
+R4_intro_03	RIDDLER/R4_intro	谜语人	Well this next room will. That, I guarantee.	那好，下一个房间会的。这一点，我保证。
+R4_new_outro_01	RIDDLER/R4_new_outro	谜语人	How did you do it? Did you cheat? Of course you did. How could I expect anything  more from someone like you?	你是怎么做到的？你作弊了？当然作弊了。像你这种人，我还能指望什么？
+R4_Hostage_rescue_01	RIDDLER/R4_Hostage_rescue	蝙蝠侠	You're safe now.	你现在安全了。
+R4_Hostage_rescue_02	RIDDLER/R4_Hostage_rescue	医生2	How the hell did you do that?	你到底是怎么做到的？
+R4_Hostage_rescue_03	RIDDLER/R4_Hostage_rescue	蝙蝠侠	Tell me the numbers.	把数字告诉我。
+R4_Hostage_rescue_04	RIDDLER/R4_Hostage_rescue	医生2	1-1-5, 7-8-0.	1-1-5，7-8-0。
+R4_Hostage_rescue_05	RIDDLER/R4_Hostage_rescue	蝙蝠侠	You'll be safe here for now. If you get the chance, head back to the church.	你在这儿暂时安全。有机会的话，就回教堂去。
+R5_new_Intro_01	RIDDLER/R5_new_Intro	谜语人	What's good for me and potentially fatal for you, Dark Knight?	什么东西对我有好处，对你却可能致命，黑暗骑士？
+R5_new_Intro_02	RIDDLER/R5_new_Intro	谜语人	Don't bother taxing your tiny mind, for the answer is obviously my final puzzle.	别费你那颗小脑袋了，答案显然是我的最终谜题。
+R5_new_Intro_03	RIDDLER/R5_new_Intro	谜语人	Will you save the ignorant guard? I'll be shocked if you do.	你救得了那个无知的护卫吗？你要是救得了，我会“震”惊的。
+R5_new_Hostage_intro_01	RIDDLER/R5_new_Hostage_intro	谜语人	As you can see, Dark Knight, that ignorant guard is CURRENTLY experiencing the SHOCKING sensation of her own mortality. Can you help her without experiencing yours?	你也看见了，黑暗骑士，那个无知的护卫，此刻正“触电”般地感受到自己离死有多近。你能不能救出她，又不让自己也离死这么近？
+R5_new_Shooting_Range_Intro_01	RIDDLER/R5_new_Shooting_Range_Intro	谜语人	So, you wrapped your brain around that last puzzle and squeezed out a predictable solution. How will you attempt to solve this next riddle?	看来你开动脑筋想通了上一题，挤出了一个毫无新意的答案。下一道谜题，你又打算怎么解呢？
+R5_new_Cannon_Smash_Wall_01	RIDDLER/R5_new_Cannon_Smash_Wall	谜语人	A brute force approach to a simple conundrum, Dark Knight. How predictable.	用蛮力来解一道简单的难题，黑暗骑士。真没新意。
+R5_platform_descend_01	RIDDLER/R5_platform_descend	谜语人	You weren't supposed to do that! That room was impossible. How did you? Oh, this isn't over, Dark Knight! You may have defeated me tonight, but I'll be back.	你不该做得到的！那个房间是不可能破解的。你怎么会？哦，这事没完，黑暗骑士！今晚你也许打败了我，但我会回来的。
+R5_outro_01	RIDDLER/R5_outro	谜语人	Right. Listen to me carefully, I still have more of those guards so... I'll just need a couple of days and I will make a puzzle so taxing that you will never solve it! I will. You'll see!	好。听仔细了，我手里还有别的护卫，所以……我只需要几天时间，就能做出一道难到你永远解不开的谜题！我会的。你等着瞧！
+R5_new_hostage_rescue_conv_01	RIDDLER/R5_new_hostage_rescue_conv	安妮·毕晓普	Where is he?	他在哪儿？
+R5_new_hostage_rescue_conv_02	RIDDLER/R5_new_hostage_rescue_conv	蝙蝠侠	I'll deal with Riddler, just tell me the code.	谜语人我来对付，把密码告诉我就行。
+R5_new_hostage_rescue_conv_03	RIDDLER/R5_new_hostage_rescue_conv	安妮·毕晓普	Code?	密码？
+R5_new_hostage_rescue_conv_04	RIDDLER/R5_new_hostage_rescue_conv	蝙蝠侠	He gave everyone else a code. Why didn't he give you one?	他给其他每个人都留了密码。他为什么没有给你？
+R5_new_hostage_rescue_conv_05	RIDDLER/R5_new_hostage_rescue_conv	安妮·毕晓普	He sounded like he thought you'd die in here. I guess he was wrong. Is there anything I can do?	听他的口气，好像认定你会死在这里头。看来他想错了。有什么我能做的吗？
+R5_new_hostage_rescue_conv_06	RIDDLER/R5_new_hostage_rescue_conv	蝙蝠侠	No. Get back to the church when you can.	没有。等你能走了，就回教堂去。
+R5_new_finished_bm_contact_Oracle_01	RIDDLER/R5_new_finished_bm_contact_Oracle	蝙蝠侠	Oracle, we've got a problem. I solved the last Riddler room, but there wasn't a radio frequency.	神谕，我们有麻烦了。我解开了谜语人的最后一个房间，可是没有无线电频率。
+R5_new_finished_bm_contact_Oracle_02	RIDDLER/R5_new_finished_bm_contact_Oracle	神谕	What's he up to?	他在打什么主意？
+R5_new_finished_bm_contact_Oracle_03	RIDDLER/R5_new_finished_bm_contact_Oracle	蝙蝠侠	I don't think he thought I'd defeat his last room.	我想他没料到我能攻克他的最后一个房间。
+R5_new_finished_bm_contact_Oracle_04	RIDDLER/R5_new_finished_bm_contact_Oracle	神谕	That's good, right?	这是好事，对吧？
+R5_new_finished_bm_contact_Oracle_05	RIDDLER/R5_new_finished_bm_contact_Oracle	蝙蝠侠	He's still got hostages from the church. If they're still alive, I need to find them. Search every record about the buildings he's used so far. There may be a connection there.	他手里还有教堂的人质。只要他们还活着，我就得找到他们。查一查他用过的那些建筑，所有记录都查。也许能找到什么联系。
+R5_new_finished_oracle_give_location_01	RIDDLER/R5_new_finished_oracle_give_location	神谕	I think I've found something that links all the Riddler rooms. It looks like they were all owned by a Mr. Fine. He seems to have acted as a sort of property broker.	我想，我找到谜语人所有房间的联系了。看来它们的主人都是一位费恩先生。他好像是个地产中间人。
+R5_new_finished_oracle_give_location_02	RIDDLER/R5_new_finished_oracle_give_location	蝙蝠侠	When was this?	什么时候的事？
+R5_new_finished_oracle_give_location_03	RIDDLER/R5_new_finished_oracle_give_location	神谕	Before Arkham City was built. It's a long shot, I know, but he sold one other property three months before Arkham opened. There's no record of who to, but I'm sending you the location now.	在阿卡姆之城建起来以前。我知道希望不大，不过在阿卡姆启用前三个月，他还卖掉了另一处房产。没有买主的记录，不过我这就把位置发给你。
+R5_new_finished_oracle_give_location_04	RIDDLER/R5_new_finished_oracle_give_location	蝙蝠侠	Thanks, Oracle. I'll check it out.	谢了，神谕。我去看看。
+R6_Intro_01	RIDDLER/R6_Intro	谜语人	That's right, worms, keep walking. You remember how to walk, don't you?	没错，可怜虫们，接着走。你们还记得怎么走路吧？
+R6_Intro_02	RIDDLER/R6_Intro	亚伦·凯什	Riddler! When I get out of here, I'm gonna hurt you for this! You hear me?!	谜语人！等我出去，我要为这个好好收拾你！你听见没有？！
+R6_Intro_03	RIDDLER/R6_Intro	谜语人	Come now, Mr. Cash. In order to hurt me, you would have to break free from the predicament you currently find yourself in and attack me in such a way that does not cause me to press this remote detonator, distributing your primitive DNA all over the walls.	得了吧，凯什先生。想收拾我，你得先挣脱现在的困境，再对我发起攻击，还不能让我按下这个遥控引爆器，把你们原始的DNA糊得满墙都是。
+R6_Intro_04	RIDDLER/R6_Intro	亚伦·凯什	I'll do it!	我做得到！
+R6_Intro_05	RIDDLER/R6_Intro	谜语人	You'll try. I'll give you that, but I doubt you will succeed without blowing yourself up. Oh, and I'm sure I mentioned the remote detonator I have here. One press, Cash, and you ignorant buffoons will be all over the walls.	你会去试。这点我承认，不过，我怀疑你还没成功，就先把自己炸飞了。哦，我肯定提过我手里的这个遥控引爆器吧。按一下，凯什，你们这帮无知的蠢货就会糊得满墙都是。
+R6_Intro_09	RIDDLER/R6_Intro	亚伦·凯什	I can walk all night, Riddler.	我能走上一整晚，谜语人。
+R6_Intro_10	RIDDLER/R6_Intro	谜语人	Good. Let's see if you still feel the same tomorrow.	很好。看看到了明天，你还是不是这么想。
+RIDDLER_CAPTURE_01	SEQUENCE/RIDDLER_CAPTURE	谜语人	This cannot be happening!	不可能有这种事！
+RIDDLER_CAPTURE_02	SEQUENCE/RIDDLER_CAPTURE	谜语人	Do you really expect me to fall for this, Dark Knight? I know you won't kill me.	你真以为我会上这种当，黑暗骑士？我知道你不会杀我。
+RIDDLER_CAPTURE_03	SEQUENCE/RIDDLER_CAPTURE	蝙蝠侠	True. But you can't say the same about the others, can you?	没错。不过其他人可就难说了，对吧？
+RIDDLER_CAPTURE_04	SEQUENCE/RIDDLER_CAPTURE	亚伦·凯什	Get your ass movin', Riddler!	挪挪你的屁股，谜语人！
+RIDDLER_CAPTURE_05	SEQUENCE/RIDDLER_CAPTURE	谜语人	You can't tell me what to do!	你凭什么对我指手画脚！
+RIDDLER_CAPTURE_06	SEQUENCE/RIDDLER_CAPTURE	亚伦·凯什	Do I need to press the button?	要不要我按下这个按钮？
+RIDDLER_CAPTURE_07	SEQUENCE/RIDDLER_CAPTURE	谜语人	What? No. Oh, you'll pay for this, Batman!	什么？不要。哦，你会为此付出代价的，蝙蝠侠！
+RIDDLER_CAPTURE_08	SEQUENCE/RIDDLER_CAPTURE	亚伦·凯什	You sure this thing won't work?	你确定这玩意儿不会炸？
+RIDDLER_CAPTURE_09	SEQUENCE/RIDDLER_CAPTURE	蝙蝠侠	No, but there's no point in letting him know that, is there?	确定，不过没必要告诉他，对吧？
+RIDDLER_Enigma.Hostage_Riddles/Hostage_Riddles_01	RIDDLER_Enigma/Hostage_Riddles	谜语人	Riddle me this: If you know me, you'll want to share me but if you share me, I'll be gone. What am I?	猜个谜吧：你知道了我，就会想把我分享出去，可你一分享，我就不在了。我是什么？
+RIDDLER_Enigma.Hostage_Riddles/Hostage_Riddles_02	RIDDLER_Enigma/Hostage_Riddles	谜语人	Riddle me this: The more there is, the less you see. What could I be?	猜个谜吧：我越多，你能看见的就越少。我会是什么呢？
+RIDDLER_Enigma.Hostage_Riddles/Hostage_Riddles_03	RIDDLER_Enigma/Hostage_Riddles	谜语人	Riddle me this: I have a head, a tail, but never any legs? Do you know what I am?	猜个谜吧：我有正面，也有反面，却从来没有脚。你知道我是什么吗？
+RIDDLER_Enigma.Hostage_Riddles/Hostage_Riddles_04	RIDDLER_Enigma/Hostage_Riddles	谜语人	Riddle me this: I'll be right under your feet, in the midday sun; you cannot lose me, no matter how you run. What am I?	猜个谜吧：正午的太阳下，我就在你脚底；不管你怎么跑，都甩不掉我。我是什么？
+RIDDLER_Enigma.Hostage_Riddles/Hostage_Riddles_05	RIDDLER_Enigma/Hostage_Riddles	谜语人	Riddle me this: Hit me hard and I will crack but you'll never stop me staring back. What am I?	猜个谜吧：你用力打我，我就会裂开，可我永远会盯着你看。我是什么？
+Hostage_taunt_01	RIDDLER_Enigma/Hostage_taunt	谜语人	You are no match for me, Dark Knight. My challenges will prove that and unfortunately for you, the lives of those miserable guards and medics depend on it. Complete enough and you will earn the right to be outsmarted by my next masterpiece.	你不是我的对手，黑暗骑士。我的挑战会证明这一点，而你不走运的是，那些可怜的护卫和急救员，他们的命全靠这个。完成足够多的挑战，你就有资格败给我的下一件杰作。
+Hostage_taunt_02	RIDDLER_Enigma/Hostage_taunt	谜语人	Let me make this clear, Dark Knight. Clear enough so that even you will understand. The only way to find those precious hostages is to solve my riddles.	我把话说清楚，黑暗骑士。清楚到连你也听得懂。要找到那些宝贝人质，唯一的办法就是解开我的谜语。
+Hostage_taunt_03	RIDDLER_Enigma/Hostage_taunt	谜语人	Riddle, riddles, riddles. Completing them are the only way that you will be able to save those pathetic hostages. Shall I tell them you have already failed?	谜语，谜语，谜语。只有完成它们，你才能救出那些可悲的人质。要不要我告诉他们，你已经失败了？
+Hostage_taunt_04	RIDDLER_Enigma/Hostage_taunt	谜语人	I know they hurt your brain, Dark Knight, but you really must solve my riddles to save to the hostages. Can you do it? Personally, I doubt it.	我知道它们让你头疼，黑暗骑士，可要救人质，你真的必须解开我的谜语。你做得到吗？我个人表示怀疑。
+Hostage_taunt_05	RIDDLER_Enigma/Hostage_taunt	谜语人	There is currently a guard begging for her life and hoping against hope that you will save her. Obviously you won't. I thought I'd successfully lowered her optimistic expectations, but for some misguided reason, she still has faith. Well let's see where that gets her. Complete the challenges and try to wrap your head around my final riddle. I look forward to seeing the realization in her eyes that you can't.	此刻，有个护卫正在求饶，还抱着一线希望，盼你会去救她。显然你不会。我还以为，我已经成功压低了她乐观的期望，可不知哪根筋搭错了，她还是有信心。好，看看这信心能给她带来什么。完成挑战，然后努力想通我的最后一道谜语吧。我很期待，看到她眼里终于明白你做不到的那一刻。
+Fail_first_playonce_01	RIDDLER_Enigma/Fail_first_playonce	谜语人	Wrong, I'm afraid, Dark Knight. I suppose it was your first attempt. I shouldn't really be surprised, should I. Continue to prove your stupidity at your own pace, for now.	恐怕答错了，黑暗骑士。毕竟是你第一次尝试。我真的不该感到惊讶，对吧。暂时可以按你自己的步调，继续证明你有多蠢。
+Fail_second_playonce_01	RIDDLER_Enigma/Fail_second_playonce	谜语人	Fail! Not so easy now, is it? I think it's time to introduce a little penalty to help you comprehend your ignorance. What shall it be? Oh, yes.	失败！现在没那么容易了吧？我看，该加一点小小的惩罚，帮你认清自己的无知。用什么好呢？哦，有了。
+Fail_second_playonce_02	RIDDLER_Enigma/Fail_second_playonce	谜语人	I've frozen you out, Dark Knight. Frustrating, isn't it? Take some time to wrap your feeble mind around where you went wrong and try again.	我把你冻结在外面了，黑暗骑士。很窝火吧？花点时间，用你那孱弱的脑子想想错在哪儿，然后再试一次。
+Fail_first_04	RIDDLER_Enigma/Fail_first	谜语人	Wrong again.	又错了。
+Fail_first_05	RIDDLER_Enigma/Fail_first	谜语人	Oh, come on, Dark Knight. This is easy.	哦，得了吧，黑暗骑士。这一题很简单。
+Fail_first_06	RIDDLER_Enigma/Fail_first	谜语人	Wrong, wrong, wrong.	错，错，错。
+Fail_first_07	RIDDLER_Enigma/Fail_first	谜语人	Again? What is it? Need some help?	又错了？怎么了？需要帮忙吗？
+Fail_first_08	RIDDLER_Enigma/Fail_first	谜语人	I can't believe you are still unable to complete the simplest of puzzles.	我真不敢相信，最简单的谜题你都还解不开。
+Fail_first_09	RIDDLER_Enigma/Fail_first	谜语人	I had a lobotomized monkey attempt to solve that one. He passed. And is now solving crimes in Gotham City.	我让一只做过脑叶切除的猴子试过这一题。它答对了。现在正在哥谭市破案呢。
+Fail_first_10	RIDDLER_Enigma/Fail_first	谜语人	Seriously: this was the easy one. How are you going to save them if you can't even figure out the most trivial of conundrums?	说真的：这是最简单的一题了。连最微不足道的难题你都想不通，还怎么去救他们？
+Fail_1_Fail_01	RIDDLER_Enigma/Fail_1	谜语人	Wrong again!	又错了！
+Fail_02	RIDDLER_Enigma/Fail	谜语人	Oh, please. I could have answered that one when I was six years old.	哦，拜托。我六岁的时候就答得出这一题。
+Fail_11	RIDDLER_Enigma/Fail	谜语人	I believe I credited you with more intelligence than I should have. Let's give your brain a rest. It needs it.	看来我高估了你的智力。让你的脑子歇一歇吧。它需要休息。
+Fail_12	RIDDLER_Enigma/Fail	谜语人	So the World's Greatest Detective can't solve the world's simplest riddle? I shouldn't be surprised.	世界最伟大的侦探，解不开世界上最简单的谜语？我不该感到惊讶。
+Fail_13	RIDDLER_Enigma/Fail	谜语人	Locked out again, Batman. Oh, sorry. Yes, you failed. Again.	又被锁在外面了，蝙蝠侠。哦，不好意思。没错，你失败了。又一次。
+Fail_14	RIDDLER_Enigma/Fail	谜语人	This is embarrassing, isn't it? How many times are you going to try and solve that one. Let me give you some time to think about it.	真难堪，对吧？这一题你到底打算试多少次？我给你点时间好好想想。
+Fail_03	RIDDLER_Enigma/Fail	谜语人	Again? Do you need help? Take a little time to find some.	又错了？你需要帮忙吗？花点时间去找人帮忙吧。
+Fail_04	RIDDLER_Enigma/Fail	谜语人	Well I guess we both know what you'll be thinking about for the next thirty seconds.	看来咱俩都知道，接下来的三十秒你会在想什么了。
+Fail_05	RIDDLER_Enigma/Fail	谜语人	What do you call a grown man who's been locked out of the Enigma Machine because he can't even solve a simple riddle?	一个成年人，连简单的谜语都解不开，被谜语机锁在了外面，该叫他什么？
+Fail_06	RIDDLER_Enigma/Fail	谜语人	Give up? No, really. Give up. You cannot solve this. That is becoming increasingly obvious.	放弃吗？不，说真的。放弃吧。你解不开的。这一点越来越明显了。
+Fail_07	RIDDLER_Enigma/Fail	谜语人	Thirty seconds, Dark Knight. Thirty long, boring seconds to think about how feeble your so-called detective mind is.	三十秒，黑暗骑士。漫长又无聊的三十秒，好好想想你那所谓的侦探头脑有多孱弱吧。
+Fail_08	RIDDLER_Enigma/Fail	谜语人	Wrong again. This is getting boring.	又错了。越来越无聊了。
+Fail_09	RIDDLER_Enigma/Fail	谜语人	Seriously? Do you need me to tell you what to do? Well I will, in thirty seconds.	真的吗？要不要我告诉你该怎么做？那好，我会的，三十秒以后。
+Fail_10	RIDDLER_Enigma/Fail	谜语人	Did you really get that one wrong? That one?	你真的连那一题都答错了？那一题？
+RIDDLER_Enigma.Got_enough_trophies/Got_enough_trophies_01	RIDDLER_Enigma/Got_enough_trophies	谜语人	So you actually completed enough of my challenges. Was it hard? I hope so, because it is time for a reward. And what's more rewarding than a riddle?	看来你真的完成了我足够多的挑战。难吗？但愿如此，因为到了领奖的时候。还有什么奖赏，比一道谜语更好呢？
+RIDDLER_Enigma.Got_enough_trophies/Got_enough_trophies_02	RIDDLER_Enigma/Got_enough_trophies	谜语人	Well done, Dark Knight. Well done. You have completed enough of my challenges so now all you have to do is solve my riddle and save the day. Can you do it?	干得漂亮，黑暗骑士。干得漂亮。你完成了我足够多的挑战，现在你只要解开我的谜语，就能力挽狂澜。你做得到吗？
+RIDDLER_Enigma.Got_enough_trophies/Got_enough_trophies_03	RIDDLER_Enigma/Got_enough_trophies	谜语人	You actually managed to complete enough challenges, Dark Knight. If you think that you can hear me clapping then you are obviously suffering from some sort of delusion for I am doing no such thing. Solve my riddle and find the hostage.	你居然真的完成了足够多的挑战，黑暗骑士。如果你觉得听见我在鼓掌，那你显然是出现了某种幻觉，因为我根本没有。解开我的谜语，找到人质。
+RIDDLER_Enigma.Got_enough_trophies/Got_enough_trophies_04	RIDDLER_Enigma/Got_enough_trophies	谜语人	At last. I suppose I should fulfill my side of the agreement. A riddle for a bat. Can you solve it?	总算等到了。看来我该履行我这边的约定了。给蝙蝠的一道谜语。你解得开吗？
+Got_enough_trophies_05	RIDDLER_Enigma/Got_enough_trophies	谜语人	Here's your final riddle, Dark Knight. I must admit that I didn't expect you would actually live long enough to hear it, but no matter. Solving this riddle will unlock a challenge so devious that it will just be a matter of time before I watch you and that guard burn. Are you ready?	这是你的最后一道谜语，黑暗骑士。我得承认，没想到你真能活着听到它，不过没关系。解开这道谜语，就会解锁一项无比阴险的挑战，用不了多久，我就能看着你和那个护卫化为灰烬。你准备好了吗？
+RIDDLER_Enigma.Not_enough/Not_enough_01	RIDDLER_Enigma/Not_enough	谜语人	Too soon, Dark Knight. The missing ingredient to finding hostages is secrets and you don't have enough.	太早了，黑暗骑士。想找到人质，还缺一样东西，那就是秘密，而你手里的还不够。
+RIDDLER_Enigma.Not_enough/Not_enough_02	RIDDLER_Enigma/Not_enough	谜语人	Is someone trying to locate a hostage before they've found enough of my secrets? I hope not.	是不是有人还没找到我足够多的秘密，就想去找人质了？但愿不是。
+RIDDLER_Enigma.Not_enough/Not_enough_03	RIDDLER_Enigma/Not_enough	谜语人	I would claim to be surprised at this attempt to retrieve the location before collecting enough secrets but I am not. It was entirely predictable.	秘密还没收集够，就想取得位置，我很想说这让我惊讶，可并没有。完全在意料之中。
+Control_box_too_soon_01	RIDDLER_Enigma/Control_box_too_soon	谜语人	You're getting ahead of yourself, Batman. Those contraptions are of little use to you... for now.	你太心急了，蝙蝠侠。那些玩意儿对你没什么用……暂时。
+Control_box_too_soon_02	RIDDLER_Enigma/Control_box_too_soon	谜语人	Oh, Dark Knight, you are being impatient. I will reveal the purpose of those when I am good and ready.	哦，黑暗骑士，你真没耐心。等我准备好了，自然会揭晓它们的用途。
+Control_box_too_soon_03	RIDDLER_Enigma/Control_box_too_soon	谜语人	Are you really so stupid that you cannot even understand a simple instruction, Batman? Don't answer that. The childlike gibberish you are bound to spout will just be embarrassing. Let me explain one last time. Ignore those control boxes for now. They are not activated yet, as in, they do not work. They will, but only when I am ready. Was that clear enough? Good.	你真的蠢到连简单的指示都听不懂吗，蝙蝠侠？别回答。你一定会冒出来的那些幼稚的胡言乱语，只会让人难堪。我最后再解释一次。暂时别管那些控制盒。它们还没启动，也就是说，它们不能用。以后会能用的，不过得等我准备好。说得够清楚了吗？很好。
+Control_box_goto_church_01	RIDDLER_Enigma/Control_box_goto_church	谜语人	I'm waiting for you at the church, Dark Knight, waiting to prove that I am better than you. Come and see me if you dare.	我在教堂等你，黑暗骑士，等着证明我比你强。你有胆子就来见我。
+Control_box_goto_church_02	RIDDLER_Enigma/Control_box_goto_church	谜语人	Oh, come on. It won't work. A child can see that. You need to come to the church.	哦，得了吧。没用的。连小孩子都看得出来。你得到教堂来。
+Control_box_goto_church_03	RIDDLER_Enigma/Control_box_goto_church	谜语人	Listen to me carefully. I'll speak slowly enough that even you stand a reasonable chance of following this not terribly complicated conversation. If. You. Want. To. Know. More. You. Need. To. Go. To. The. Church.	听仔细了。我会慢慢说，这样一来，连你也有机会听懂这番并不怎么复杂的话。如果。你。想。知道。更多。你。就得。去。教堂。
+No_go_first_room_remind_01	RIDDLER_Enigma/No_go_first_room_remind	谜语人	Have you given up on the pretense that you actually have the skills to save those poor guards? Good.	你是不是已经不再装模作样，不再假装自己真有本事救那些可怜的护卫了？很好。
+No_go_first_room_remind_02	RIDDLER_Enigma/No_go_first_room_remind	谜语人	I gave you the clues, I helped you with the answers and still you have failed to go and actually save the guard. What is it? Are you scared to fail?	我给了你线索，还帮你找到了答案，你却还是没有真的去救那个护卫。怎么了？你怕失败吗？
+No_go_first_room_remind_03	RIDDLER_Enigma/No_go_first_room_remind	谜语人	Tick tock, Dark Knight. Whereas I haven't done anything that will in anyway hurt the guards from the church, I cannot guarantee that their own stupidity will not cause them considerable pain and loss of limb.	滴答，滴答，黑暗骑士。虽说我没有做任何会伤害教堂那些护卫的事，可我不敢保证，他们自己的愚蠢，不会让他们吃尽苦头，缺胳膊少腿。
+No_go_first_room_remind_04	RIDDLER_Enigma/No_go_first_room_remind	谜语人	Have you forgotten about the guard from the church? Really? I shouldn't be surprised I suppose. I am constantly amazed that you can summon the intellectual power to put one foot in front of the other.	教堂的那个护卫，你是不是忘了？真的？我想我不该感到惊讶。你竟然还有足够的智力，把一只脚放到另一只脚前面，这一直让我惊叹不已。
+Cat_trophy_01	RIDDLER_Enigma/Cat_trophy	谜语人	What do you call a bat that thinks he can take something for a cat?	一只蝙蝠，以为自己能替猫拿走东西，该叫它什么？
+Cat_trophy_02	RIDDLER_Enigma/Cat_trophy	谜语人	No, no, no, Dark Knight. Those aren't for you.	不，不，不，黑暗骑士。那些不是给你的。
+Cat_trophy_03	RIDDLER_Enigma/Cat_trophy	谜语人	Haven't I given you enough problems to deal with? Leave that alone. It's not for you.	我给你的难题还不够多吗？别碰那个。不是给你的。
+R1_Hostage_intro_01	RIDDLER/R1_Hostage_intro	亚当·滨崎	Hey! Batman! You've got to help me!	嘿！蝙蝠侠！你得救救我！
+R1_Guard_Scream_scream	RIDDLER/R1_Guard_Scream	亚当·滨崎	Help me!	救救我！
+R1_Guard_Scream_scream-2	RIDDLER/R1_Guard_Scream	亚当·滨崎	Please! Help!	求求你！救命！
+R1_Guard_Scream_scream-3	RIDDLER/R1_Guard_Scream	亚当·滨崎	Over here!	这边！
+R1_Guard_Scream_scream-4	RIDDLER/R1_Guard_Scream	亚当·滨崎	Get me off of this thing!	把我从这东西上放下来！
+R1_IDLES_IDLES_01-2	RIDDLER/R1_IDLES	谜语人	There's no shame in cheating, if you admit you cannot solve my challenges.	作弊并不丢人，只要你承认自己解不开我的挑战。
+R1_IDLES_IDLES_01-8	RIDDLER/R1_IDLES	谜语人	Does your head hurt, Batman? Understandable. You are no match for me.	你头疼吗，蝙蝠侠？可以理解。你不是我的对手。
+R1_IDLES_IDLES_01-18	RIDDLER/R1_IDLES	谜语人	It's the E-Nigma show!	欢迎收看“谜”格玛秀！
+R1_switch_taunts_01	RIDDLER/R1_switch_taunts	谜语人	Is that really you, Batman? Has someone SWITCHED places with you?	真的是你吗，蝙蝠侠？是不是有人跟你互“换”了位置？
+R1_switch_taunts_02	RIDDLER/R1_switch_taunts	谜语人	You really need to SWITCH up a gear if you want to save that pointless medic.	你真得“换”个高档位了，要是还想救那个没用的急救员。
+R1_switch_taunts_03	RIDDLER/R1_switch_taunts	谜语人	Answer a QUESTION for me. Shall I get someone to SWITCH places with you?	回答我一个“问题”。要不要我找人跟你“换”一下？
+R1_Shocking_BM_01	RIDDLER/R1_Shocking_BM	谜语人	A shocking display of incompetence from the Dark Knight Detective.	黑暗骑士侦探的无能，真是令人触“电”。
+R1_Shocking_BM_02	RIDDLER/R1_Shocking_BM	谜语人	I'm shocked, Batman. How about you?	我都被“电”到了，蝙蝠侠。你呢？
+R1_Fail_door_Fail_open_door_01	RIDDLER/R1_Fail_door	谜语人	Are you so stupid that you cannot even open a simple door? What chance have you got with what else I have planned.	你竟然蠢到连一扇简单的门都打不开？那我准备的其他东西，你还有什么希望？
+R1_Fail_door_Fail_open_door_01-2	RIDDLER/R1_Fail_door	谜语人	Come now, Dark Knight. How can a mere door thwart your attempts to rescue that pathetic individual. Do I need to provide you with a key? How about a cheat code?	得了吧，黑暗骑士。区区一扇门，怎么就挡住了你去救那个可怜虫？要不要我给你配把钥匙？还是给你一段作弊码？
+R1_guard_question_on_platform_01	RIDDLER/R1_guard_question_on_platform	亚当·滨崎	Thank God it's you. How are we going to get down from here?	谢天谢地是你。咱们怎么从这上面下去？
+R1_Guard_rescue_idles_01	RIDDLER/R1_Guard_rescue_idles	亚当·滨崎	Do you know if the others are all right?	你知道其他人有没有事吗？
+R1_Guard_rescue_idles_02	RIDDLER/R1_Guard_rescue_idles	亚当·滨崎	What does he think he'll achieve here?	他以为这样能得到什么？
+R1_Guard_rescue_idles_03	RIDDLER/R1_Guard_rescue_idles	亚当·滨崎	You saved my life, Batman. I owe you.	你救了我的命，蝙蝠侠。我欠你的。
+R2_Hostage_scream_at_BM_01	RIDDLER/R2_Hostage_scream_at_BM	威廉·诺斯	Batman! Over here! Get me out of this thing!	蝙蝠侠！在这儿！把我从这东西里弄出去！
+R2_Hostage_scream_at_BM_02	RIDDLER/R2_Hostage_scream_at_BM	威廉·诺斯	He's crazy, Batman! You've got to save me!	他疯了，蝙蝠侠！你得救救我！
+R2_Hostage_screams_01	RIDDLER/R2_Hostage_screams	威廉·诺斯	Get me outta this thing!	把我从这东西里弄出去！
+R2_Hostage_screams_02	RIDDLER/R2_Hostage_screams	威廉·诺斯	Help me!	救救我！
+R2_Hostage_screams_03	RIDDLER/R2_Hostage_screams	威廉·诺斯	Help!	救命！
+R2_Pick_R2_wait_too_long_03	RIDDLER/R2_Pick	谜语人	Take your pick, Batman.	挑一个吧，蝙蝠侠。
+R2_Spin_idles_01	RIDDLER/R2_Spin_idles	谜语人	Exciting, isn't it?!	很刺激，对吧？！
+R2_Spin_idles_02	RIDDLER/R2_Spin_idles	谜语人	Keep your eyes open, Dark Knight!	睁大眼睛，黑暗骑士！
+R2_wait_too_long_01	RIDDLER/R2_wait_too_long	谜语人	What's wrong? Too difficult?	怎么了？太难了？
+R2_wait_too_long_02	RIDDLER/R2_wait_too_long	谜语人	Oh, come on, Dark Knight. Take your pick. It's not like anyone's life is depending on it.	哦，得了吧，黑暗骑士。挑一个。又没有谁的性命指望你。
+R2_wait_too_long_04	RIDDLER/R2_wait_too_long	谜语人	Is my machine to fast for you, Batman?	我的机器对你来说太快了吗，蝙蝠侠？
+R2_wrong_1_riddler_01	RIDDLER/R2_wrong_1_riddler	谜语人	And the winner is: Me!	赢家就是：我！
+R2_wrong_1_riddler_02	RIDDLER/R2_wrong_1_riddler	谜语人	Shall we see if you were right?	来看看你猜对了没有？
+R2_wrong_2_hostage_01	RIDDLER/R2_wrong_2_hostage	威廉·诺斯	No! Please! HELP!	不！求求你！救命！
+R2_wrong_2_hostage_02	RIDDLER/R2_wrong_2_hostage	威廉·诺斯	No! No! NO!	不！不！不！
+R2_Post_hostage_save_idles_01	RIDDLER/R2_Post_hostage_save_idles	威廉·诺斯	Remember the code. It's 8-6-0, 1-2-0.	记住密码。是8-6-0，1-2-0。
+R2_Post_hostage_save_idles_02	RIDDLER/R2_Post_hostage_save_idles	威廉·诺斯	I remember Nigma back at the asylum. He always thought he was better than everyone else. I take it you're gonna kick his ass.	我记得尼格玛在疯人院的时候。他总觉得自己比谁都强。我想你会去踢烂他的屁股吧。
+R2_Post_hostage_save_idles_03	RIDDLER/R2_Post_hostage_save_idles	威廉·诺斯	Thanks for the help back there.	谢谢你刚才帮忙。
+R3_new_doc_idles_01	RIDDLER/R3_new_doc_idles	医生3	Please! Help me!	求求你！救救我！
+R3_new_doc_idles_02	RIDDLER/R3_new_doc_idles	医生3	Can you get me out here! Please!	你能把我从这儿弄出去吗！求求你！
+R3_new_doc_idles_03	RIDDLER/R3_new_doc_idles	医生3	Get me out of here!	把我从这儿弄出去！
+R3_new_pressure_01	RIDDLER/R3_new_pressure	谜语人	What's wrong, Dark Knight? Too much pressure?	怎么了，黑暗骑士？“压力”太大？
+R3_new_pressure_02	RIDDLER/R3_new_pressure	谜语人	Are you feeling the pressure?	你感觉到“压力”了吗？
+R3_new_pressure_03	RIDDLER/R3_new_pressure	谜语人	Is it all getting to you? Is the pressure too great? Then give up, and admit I have beaten you.	你是不是受不了了？“压力”是不是太大了？那就放弃，承认我打败了你。
+R3_new_hostage_rescue_idles_01	RIDDLER/R3_new_hostage_rescue_idles	医生3	I'll wait here till I get my breath back and try and get back to the church.	我在这儿缓口气，然后想办法回教堂。
+R3_new_hostage_rescue_idles_02	RIDDLER/R3_new_hostage_rescue_idles	医生3	Did Riddler get everyone at the church?	谜语人把教堂里的人全抓走了吗？
+R3_new_hostage_rescue_idles_03	RIDDLER/R3_new_hostage_rescue_idles	医生3	I can't believe what that man's done.	我真不敢相信那个人干出这种事。
+R4_Hostage_screams_01	RIDDLER/R4_Hostage_screams	医生2	Help me!	救救我！
+R4_Hostage_screams_02	RIDDLER/R4_Hostage_screams	医生2	Please! Someone!	求求你！来人啊！
+R4_Hostage_screams_03	RIDDLER/R4_Hostage_screams	医生2	Help!	救命！
+R4_Scared_idle_01	RIDDLER/R4_Scared_idle	谜语人	What's wrong? Scared? Confused? About to die under a rotating mass of steel and sparks? Or is it all three?	怎么了？害怕了？糊涂了？就要死在一大团转动的钢铁和火花底下了？还是三样都有？
+R4_Scared_idle_02	RIDDLER/R4_Scared_idle	谜语人	What is it? Unsure what to do next? May I suggest lying down on the floor and allowing the roller to do its thing?	怎么了？不知道接下来该干什么？我建议你躺到地上，让滚筒来干它的活。
+R4_IDLES_Poz_rec_temp_04	RIDDLER/R4_IDLES	谜语人	I cannot begin to fathom the level at which your primitive brain functions. Allow me to give you some help. Give up and die. Now.	你那颗原始的大脑，运转水平之低，我简直无法想象。让我来帮帮你吧。放弃，然后去死。马上。
+R4_IDLES_Poz_rec_temp_07	RIDDLER/R4_IDLES	谜语人	As you look upon my work, your primitive brain must be struggling to comprehend how I have managed all this. It was easy.	看着我的杰作，你那颗原始的大脑，一定在费力地琢磨，我是怎么办到的。很简单。
+R4_grab_hostage_01	RIDDLER/R4_grab_hostage	医生2	What are you doing?!	你在干什么？！
+R4_Hostage_safe_idles_01	RIDDLER/R4_Hostage_safe_idles	医生2	Thanks for saving me.	谢谢你救了我。
+R4_Hostage_safe_idles_02	RIDDLER/R4_Hostage_safe_idles	医生2	Riddler kept me locked up somewhere before he brought me here. I could hear the others, but I don't know where it was.	谜语人把我带到这儿之前，把我关在另外一个地方。我听得见其他人的声音，可我不知道那是哪儿。
+R4_Hostage_safe_idles_03	RIDDLER/R4_Hostage_safe_idles	医生2	I hope you find Riddler and hurt him for what he did to us.	我希望你找到谜语人，为他对我们做的事好好揍他一顿。
+R5_new_hostage_screams_02	RIDDLER/R5_new_hostage_screams	安妮·毕晓普	Please!	求求你！
+R5_new_hostage_screams_04	RIDDLER/R5_new_hostage_screams	安妮·毕晓普	Help me!	救救我！
+R5_new_hostage_idles_pre_rescue_01	RIDDLER/R5_new_hostage_idles_pre_rescue	安妮·毕晓普	Get me out of here.	把我从这儿弄出去。
+R5_new_hostage_idles_pre_rescue_02	RIDDLER/R5_new_hostage_idles_pre_rescue	安妮·毕晓普	Help me! Please!	救救我！求求你！
+R5_new_IDLES_01	RIDDLER/R5_new_IDLES	谜语人	This challenge was designed by me to defeat you. I do believe it is working.	这项挑战是我专为打败你设计的。我相信它很有效。
+R5_new_IDLES_02	RIDDLER/R5_new_IDLES	谜语人	How many Bats does it take to solve my challenge? Obviously more than one.	解开我的挑战，需要几只蝙蝠？显然不止一只。
+R5_new_IDLES_03	RIDDLER/R5_new_IDLES	谜语人	I am shocked at your inability to progress, Dark Knight. A rat could beat this room with only a piece of cheese as motivation.	你就是过不了关，真让我“震”惊，黑暗骑士。哪怕是只老鼠，只要给块奶酪当动力，都能闯过这个房间。
+R5_new_IDLES_04	RIDDLER/R5_new_IDLES	谜语人	Riddle me this. How can you possibly expect to save that poor, poor guard when it is quite clear that you cannot even out-think the simplest of challenges?	猜个谜吧。连最简单的挑战，你都明显想不通，又怎么可能指望救出那个可怜的、可怜的护卫？
+R5_new_IDLES_05	RIDDLER/R5_new_IDLES	谜语人	How long should I wait before telling you the answer?	我要等多久，才把答案告诉你？
+R5_new_Wait_For_BM_Solve_Muncher_01	RIDDLER/R5_new_Wait_For_BM_Solve_Muncher	谜语人	Can you rise to the occasion and solve this problem? Or will you be left crushingly disappointed?	你能“升”到这个高度，解决这个难题吗？还是你会被失望“压”垮？
+R5_new_Cannon_Torment_01	RIDDLER/R5_new_Cannon_Torment	谜语人	Is all this too taxing for your primitive mind?	对你那颗原始的脑袋来说，这一切是不是太费劲了？
+R5_new_Cannon_Torment_02	RIDDLER/R5_new_Cannon_Torment	谜语人	Do you need to call a friend? Why bother, I am sure you don't have any.	你要不要打电话求助朋友？何必呢，我敢说你一个朋友都没有。
+R5_new_Cannon_Torment_03	RIDDLER/R5_new_Cannon_Torment	谜语人	Do you need help, Dark Knight?	你需要帮忙吗，黑暗骑士？
+R5_new_BM_shocked_01	RIDDLER/R5_new_BM_shocked	谜语人	Even I'm not shocked that you failed that one.	你那一题没过，连我都不觉得“震”惊。
+R5_new_BM_shocked_02	RIDDLER/R5_new_BM_shocked	谜语人	What do you call a bat with a hundred thousand volts of electricity running through him?	一只蝙蝠身上通了十万伏的电，该叫它什么？
+R5_new_wait_too_long_01	RIDDLER/R5_new_wait_too_long	谜语人	What's keeping you? Fear or stupidity?	什么事把你绊住了？是害怕，还是愚蠢？
+R5_new_wait_too_long_03	RIDDLER/R5_new_wait_too_long	谜语人	Oh, this is working out better than even I could have predicted. You are lost, confused and beaten by the Riddler.	哦，效果比我预料的还要好。你迷了路，昏了头，输给了谜语人。
+R5_new_wait_too_long_04	RIDDLER/R5_new_wait_too_long	谜语人	"Oh, come now. Surely ""the great Batman"" can progress without cheating and looking for answers online."	哦，得了吧。“伟大的蝙蝠侠”总该能不作弊、不上网找答案就过关吧。
+R5_new_hostage_idles_post_rescue_01	RIDDLER/R5_new_hostage_idles_post_rescue	安妮·毕晓普	I'm sorry, I don't know anything else about what he's planning. I wish I did.	对不起，他有什么计划，别的我都不知道了。我也希望我知道。
+R5_new_hostage_idles_post_rescue_02	RIDDLER/R5_new_hostage_idles_post_rescue	安妮·毕晓普	Riddler didn't think you'd survive this room. He kept telling me over and over again how you'd die in here. Seems the smug son of a bitch was wrong.	谜语人没想到你能从这个房间活着出来。他一遍又一遍地跟我说，你会怎么死在这里头。看来那个自以为是的混蛋想错了。
+R5_new_hostage_idles_post_rescue_03	RIDDLER/R5_new_hostage_idles_post_rescue	安妮·毕晓普	I'll rest up here then head back to the church.	我在这儿歇一歇，然后回教堂去。
+R6_Cash_pulled_01	RIDDLER/R6_Cash_pulled	亚伦·凯什	I'll find you. Riddler!	我会找到你的。谜语人！
+R6_Cash_pulled_06	RIDDLER/R6_Cash_pulled	亚伦·凯什	I'm going to get out of here, Riddler and I'm gonna kick your ass!	等我出去，谜语人，我要踢烂你的屁股！
+R6_Cash_pulled_07	RIDDLER/R6_Cash_pulled	亚伦·凯什	I can do this all night!	我能这样走上一整晚！
+R6_Cash_pulled_08	RIDDLER/R6_Cash_pulled	亚伦·凯什	Don't worry about us, Riddler. We'll keep walking. You won't beat us!	别替我们操心，谜语人。我们会一直走。你打不垮我们的！
+R6_Cash_pulled_to_others_01	RIDDLER/R6_Cash_pulled_to_others	亚伦·凯什	Don't let him win, people!	别让他得逞，各位！
+R6_Cash_pulled_to_others_02	RIDDLER/R6_Cash_pulled_to_others	亚伦·凯什	Keep going! We can do this!	接着走！我们能行的！
+R6_Cash_pulled_to_others_03	RIDDLER/R6_Cash_pulled_to_others	亚伦·凯什	Batman will find us. You all just need to keep moving!	蝙蝠侠会找到我们的。你们只要一直走就行！
+R6_Cash_pulled_to_others_04	RIDDLER/R6_Cash_pulled_to_others	亚伦·凯什	Riddler wants us to fail. Don't give him the satisfaction!	谜语人就想看我们垮掉。别让他称心如意！
+R6_FD3_on_chain_01	RIDDLER/R6_FD3_on_chain	医生3	Please stop this!	求求你，别这样了！
+R6_FD3_on_chain_02	RIDDLER/R6_FD3_on_chain	医生3	I can't do this anymore!	我不行了！
+R6_FD3_on_chain_03	RIDDLER/R6_FD3_on_chain	医生3	I can't walk anymore!	我走不动了！
+R6_FD4_on_chain_01	RIDDLER/R6_FD4_on_chain	医生4	Please stop this!	求求你，别这样了！
+R6_FD4_on_chain_02	RIDDLER/R6_FD4_on_chain	医生4	I can't go on anymore!	我撑不下去了！
+R6_FD4_on_chain_03	RIDDLER/R6_FD4_on_chain	医生4	Stop! Please!	住手！求求你！
+R6_MD3_on_chain_R6_MD3_on_chain_01	RIDDLER/R6_MD3_on_chain	医生3	Make it stop!	让它停下来！
+R6_MD3_on_chain_R6_MD3_on_chain_02	RIDDLER/R6_MD3_on_chain	医生3	Please! for the love of God, stop this!	求求你！看在上帝的分上，别这样了！
+R6_MD3_on_chain_R6_MD3_on_chain_03	RIDDLER/R6_MD3_on_chain	医生3	What you want from us! Let us go!	你到底想要我们怎么样！放我们走！
+R6_Riddler_mumbles_01	RIDDLER/R6_Riddler_mumbles	谜语人	Think you outsmarted me, did you? Well you didn't. I'll build another puzzle, Batman, and you will die in it. Oh, this is not over.	你以为你比我聪明，是吧？才不是。我会再造一道谜题，蝙蝠侠，你会死在里面。哦，这事没完。
+R6_Riddler_mumbles_02	RIDDLER/R6_Riddler_mumbles	谜语人	Cogs? No, he'll work that out. I could steal that shark from Penguin. There's no way he could get past a shark, could he? No, it's got to be better than that. Too many variables. What if he has some kind of shark contingency? He'll get past it. Lasers? Yes. Lasers. Or dogs? Dogs with lasers?	齿轮？不行，他想得出来。我可以从企鹅人那儿偷来那条鲨鱼。鲨鱼他总过不去吧？不行，得比那个更好。变数太多。万一他备了什么对付鲨鱼的预案呢？他会过去的。激光？对。激光。还是狗？装激光的狗？
+R6_Riddler_mumbles_03	RIDDLER/R6_Riddler_mumbles	谜语人	How do I make it impossible for him to beat? There's no way that he can outsmart me. He's an idiot. A deluded fool in a fancy dress outfit. He only beat the other puzzles by luck. Or he cheated. Or both.	我怎么才能让他绝对破解不了呢？他不可能比我聪明。他是个白痴。一个穿着化装舞会戏服、执迷不悟的傻瓜。他破解其他谜题，全是靠运气。要么就是他作弊。要么两样都有。
+R6_Riddler_mumbles_04	RIDDLER/R6_Riddler_mumbles	谜语人	"Let's see... how to beat the Bat? I just need to think of a better, tougher plan. The others weren't good enough. He solved them too quickly. I need something that will take up his time? Let's see, let's see... How about I place these poor deluded fools underwater, see how long they can hold their breaths while Batman tries to solve a mathematical conundrum? I could fill the tank with ""red"" herring? Would he understand? Of course he wouldn't."	让我想想……怎么打败那只蝙蝠？我只要想出一个更好、更难的计划。以前的都不够好。他解得太快了。我需要一样能拖住他时间的东西？让我想想，让我想想……我不如把这些执迷不悟的可怜傻瓜放到水底下，看看蝙蝠侠解数学难题的时候，他们能憋多久的气？我可以往水箱里放满“红鲱鱼”来误导他？他听得懂吗？当然听不懂。
+R6_Riddler_mumbles_06	RIDDLER/R6_Riddler_mumbles	谜语人	All I need is one perfect puzzle. Just one and he will be doomed.	我只需要一道完美的谜题。只要一道，他就完了。
+R6_Riddler_mumbles_05	RIDDLER/R6_Riddler_mumbles	谜语人	No. That's not good enough. Think harder, Edward. You can do this.	不行。还不够好。再使劲想想，爱德华。你能做到的。
+R6_buttonloops_R6_Riddler_button_07	RIDDLER/R6_buttonloops	谜语人	You couldn't have done this!	你不可能做得到！
+R6_buttonloops_R6_Riddler_button_08	RIDDLER/R6_buttonloops	谜语人	I planned it all!	这全都是我计划好的！
+R6_buttonloops_R6_Riddler_button_09	RIDDLER/R6_buttonloops	谜语人	You can't have beaten me!	你不可能赢了我！
+R6_buttonloops_R6_Riddler_button_10	RIDDLER/R6_buttonloops	谜语人	You can't!	不可能！
+R6_buttonloops_R6_Riddler_button_11	RIDDLER/R6_buttonloops	谜语人	There's no way!	绝对不可能！
+R6_Riddler_button_02	RIDDLER/R6_Riddler_button	谜语人	I'll blow their brains all over the walls.	我要把他们的脑浆炸得满墙都是。
+R6_Riddler_button_05	RIDDLER/R6_Riddler_button	谜语人	What!?	什么？！
+R6_Riddler_blocking_01	RIDDLER/R6_Riddler_blocking	谜语人	Get out of my way!	别挡道！
+R6_Riddler_blocking_02	RIDDLER/R6_Riddler_blocking	谜语人	What are you doing?!	你在干什么？！
+R6_Riddler_blocking_03	RIDDLER/R6_Riddler_blocking	谜语人	You'll pay for this!	你会为此付出代价的！
+R6_Riddler_blocking_04	RIDDLER/R6_Riddler_blocking	谜语人	What are you doing? You're in my way!	你在干什么？你挡着我的路了！
+R6_Riddler_idles_chain_R6_Cash_pulled_02	RIDDLER/R6_Riddler_idles_chain	谜语人	I'll get out of this thing and I'll humiliate you too!	我会挣脱这玩意儿的，到时候也要羞辱羞辱你！
+R6_Riddler_idles_chain_R6_Cash_pulled_03	RIDDLER/R6_Riddler_idles_chain	谜语人	These insects don't deserve to be saved! And they won't be. I'll find a way to have my revenge!	这些虫子不配得救！他们也不会得救。我会找到办法报仇的！
+R6_Riddler_idles_chain_R6_Cash_pulled_04	RIDDLER/R6_Riddler_idles_chain	谜语人	Don't think for one moment you have won!	别以为你赢了，一刻都别想！
+R6_Riddler_idles_chain_R6_Cash_pulled_05	RIDDLER/R6_Riddler_idles_chain	谜语人	Gotham will kneel before the Riddler and beg me for mercy!	哥谭会跪在谜语人面前，求我开恩！
+R6_Riddler_idles_chain_02	RIDDLER/R6_Riddler_idles_chain	谜语人	This isn't over. I'll find a way to get out of this! I swear!	这事没完。我会想办法挣脱的！我发誓！
+R6_Riddler_idles_chain_04	RIDDLER/R6_Riddler_idles_chain	谜语人	You haven't won here, Dark Knight!	你没有赢，黑暗骑士！
+R6_Riddler_idles_chain_05	RIDDLER/R6_Riddler_idles_chain	谜语人	Gotham will pay! I swear. I will make you all kneel before me! And it will be your fault, Batman!	哥谭会付出代价！我发誓。我要让你们全都跪在我面前！而这都怪你，蝙蝠侠！
+R6_Cash_post_idles_01	RIDDLER/R6_Cash_post_idles	亚伦·凯什	Don't worry, Batman. I'll teach that creep a lesson.	别担心，蝙蝠侠。我会给那个变态一点教训。
+R6_Cash_post_idles_02	RIDDLER/R6_Cash_post_idles	亚伦·凯什	I'll keep him walking all night. And when he realizes he's been fooled, I'll drag his ass back to a cell.	我要让他走上一整晚。等他发现自己被耍了，我再把他拖回牢房去。
+R6_Cash_post_idles_03	RIDDLER/R6_Cash_post_idles	亚伦·凯什	Leave him with me, Batman. It's payback time.	把他交给我吧，蝙蝠侠。该算账了。
+R6_FD3_post_idles_02	RIDDLER/R6_FD3_post_idles	医生3	I couldn't have walked for much longer.	要是再走下去，我肯定撑不住。
+R6_FD3_post_idles_01	RIDDLER/R6_FD3_post_idles	医生3	Thank you. I hope Cash makes that evil son of a bitch walk for ever.	谢谢你。希望凯什让那个恶毒的混蛋走一辈子。
+R6_FD4_post_idles_01	RIDDLER/R6_FD4_post_idles	医生4	Why did he do this to us?	他为什么要这样对我们？
+R6_FD4_post_idles_02	RIDDLER/R6_FD4_post_idles	医生4	Thank you.	谢谢你。
+R6_MD3_post_idles_01	RIDDLER/R6_MD3_post_idles	医生3	You got here just in time.	你来得正是时候。
+R6_MD3_post_idles_02	RIDDLER/R6_MD3_post_idles	医生3	I couldn't have kept going for much longer.	要是再走下去，我肯定撑不住。
+R_Cheat_Cheat	RIDDLER/R_Cheat	谜语人	That's cheating! Though, I am hardly surprised. I knew this was too difficult for you to complete.	这是作弊！不过我一点也不惊讶。我就知道这对你来说太难了。
+R_Cheat_Cheat-2	RIDDLER/R_Cheat	谜语人	I see you have resorted to cheating in order to complete my conundrum. I suppose I shouldn't be disappointed in you. It was inevitable that you would solve it this way.	看来，为了解开我的难题，你竟然用上了作弊。我想，我不该对你失望。你会用这种办法来解，是必然的。
+R_Cheat_Cheat-3	RIDDLER/R_Cheat	谜语人	Cheaters never prosper, Dark Knight. Remember that when I defeat you.	作弊的人没有好下场，黑暗骑士。等我打败你的时候，记住这句话。
+R_Cheat_R_outsmarted_Fake_praise-2	RIDDLER/R_Cheat	谜语人	Did you think I hadn't thought of that, Batman? Of course I had. I know every move you plan to make before your primitive synapses have even considered it.	你以为我没想到这一招吗，蝙蝠侠？我当然想到了。你打算走的每一步，早在你那些原始的神经突触动这个念头之前，我就全知道了。
+R_Cheat_R_outsmarted_Fake_praise-3	RIDDLER/R_Cheat	谜语人	So, you thought you could circumvent my puzzle, did you?	看来，你以为你能绕过我的谜题，是吧？
+R_Cheat_Cheat_-2	RIDDLER/R_Cheat_Cheat	谜语人	I see you have resorted to cheating in order to complete my conundrum. I suppose I shouldn't be disappointed in you. It was inevitable that you would solve it this way.	看来，为了解开我的难题，你竟然用上了作弊。我想，我不该对你失望。你会用这种办法来解，是必然的。
+R_Count_down_01	RIDDLER/R_Count_down	谜语人	What number comes after 3, when the Knight falls?	骑士倒下的时候，3后面是哪个数字？
+R_Count_down_02	RIDDLER/R_Count_down	谜语人	The answer is 2...	答案是2……
+R_Count_down_03	RIDDLER/R_Count_down	谜语人	1...	1……
+R_Count_down_04	RIDDLER/R_Count_down	谜语人	And the Dark Knight Detective fails to complete my challenge.	黑暗骑士侦探没能完成我的挑战。
+R_Count_down2_01	RIDDLER/R_Count_down2	谜语人	Three...	三……
+R_Count_down2_02	RIDDLER/R_Count_down2	谜语人	Two...	二……
+R_Count_down2_03	RIDDLER/R_Count_down2	谜语人	One...	一……
+R_Count_down2_04	RIDDLER/R_Count_down2	谜语人	And the Dark Knight Detective fails to complete my challenge.	黑暗骑士侦探没能完成我的挑战。
+R_Switch_OFF	RIDDLER/R_Switch	谜语人	It's off, but for how long, Dark Knight?	它是关上了，可是能关多久呢，黑暗骑士？
+R_Switch_OFF-2	RIDDLER/R_Switch	谜语人	You've turned it off, but for how long?	你是把它关上了，可是能关多久呢？
+R_Tick_01	RIDDLER/R_Tick	谜语人	What starts with a tick and ends with a shock?	什么东西以“滴答”开始，以“触电”结束？
+Keith_01	RIDDLER/Keith	谜语人	That's cheating! Though, I am hardly surprised. I knew this was too difficult for you to complete.	这是作弊！不过我一点也不惊讶。我就知道这对你来说太难了。
+Keith_02	RIDDLER/Keith	谜语人	What happened, Dark Knight? Did you actually out think my puzzle?	怎么回事，黑暗骑士？你居然真的想通了我的谜题？
+Poz_rec_temp_05	RIDDLER/Poz_rec_temp	谜语人	This is not going to be easy, Dark Knight.	这可不会容易，黑暗骑士。
+R3_new_BM_sit_tight_01	RIDDLER/R3_new_BM_sit_tight	蝙蝠侠	I need to find a way to save you. I'll be back.	我得想办法救你。我会回来的。
+R6_BM_thoughts_about_vest_R6_BM_thoughts_about_vest_01	RIDDLER/R6_BM_thoughts_about_vest	蝙蝠侠	Riddler's attached explosives to his hostages. If they stop moving, they'll die. I can't get in their way.	谜语人在人质身上绑了炸药。他们一停下来就会死。我不能挡他们的路。

@@ -1,0 +1,588 @@
+id	scene	speaker	en	zh
+Scenes_Ch02_Gordon_Bridge_04	scenes_ch02_gordon_bridge	蝙蝠侠	Any word from inside?	里面有消息吗？
+Scenes_Ch02_Gordon_Bridge_05	scenes_ch02_gordon_bridge	戈登	Nothing.	没有。
+Scenes_Ch02_Gordon_Bridge_06	scenes_ch02_gordon_bridge	戈登	We think there’s still a skeleton crew left in there but they’re not responding and the facility’s locked down.	我们估计里面还有几个留守的工人，但他们没有回应，整个厂区也封锁了。
+Scenes_Ch02_Gordon_Bridge_07	scenes_ch02_gordon_bridge	蝙蝠侠	If they’re still alive, I’ll find them. They should be able to tell us what Scarecrow’s up to.	如果他们还活着，我会找到他们。他们应该能告诉我们稻草人在搞什么。
+Scenes_Ch02_Gordon_Bridge_08	scenes_ch02_gordon_bridge	戈登	What the hell?	什么鬼东西？
+Scenes_Ch02_Gordon_Bridge_08a	scenes_ch02_gordon_bridge	阿卡姆骑士	Time to die, old man.	受死吧，老家伙。
+Scenes_Ch02_Gordon_Bridge_08b	scenes_ch02_gordon_bridge	稻草人	In death he has nothing left to fear. Keep him away from ACE Chemicals. Your vengeance will come.	让他死了，他反倒什么都不用怕了。别让他靠近ACE化工厂。你的复仇会来的。
+Scenes_Ch02_Gordon_Bridge_08c	scenes_ch02_gordon_bridge	阿卡姆骑士	This ends tonight.	今晚就做个了断。
+Scenes_Ch02_Gordon_Bridge_09b	scenes_ch02_gordon_bridge	戈登	Friend of yours?	你的朋友？
+Scenes_Ch02_Gordon_Bridge_10	scenes_ch02_gordon_bridge	蝙蝠侠	Stay here and I’ll go find out.	待在这儿，我去弄清楚。
+Scenes_Ch02_Gordon_Bridge_08_1	scenes_ch02_gordon_bridge_08	戈登	Come on, let’s go! Come on, move, move, move! Take cover!	快，走！快，动起来，快，快！找掩护！
+Locations_Ace_Ext_Ch2_Post_Tanks_No_Save_Conv_00	locations_ace_ext_ch2_post_tanks_no_save_conv	蝙蝠侠	Don’t worry, Jim. I’ll find those missing workers.	别担心，吉姆。我会找到那些失踪的工人。
+Locations_Ace_Ext_Ch2_Post_Tanks_No_Save_Conv_01	locations_ace_ext_ch2_post_tanks_no_save_conv	戈登	Who was that maniac in the chopper?	直升机里那个疯子是谁？
+Locations_Ace_Ext_Ch2_Post_Tanks_No_Save_Conv_02	locations_ace_ext_ch2_post_tanks_no_save_conv	蝙蝠侠	No idea. But he’s part of whatever Scarecrow’s planning.	不知道。但不管稻草人在计划什么，他都有份。
+Locations_Ace_Ext_Ch2_Post_Tanks_No_Save_Conv_03	locations_ace_ext_ch2_post_tanks_no_save_conv	戈登	That’s what I like about this place. You think you’ve hit rock bottom and then in walks another psychopath to make things interesting again.	这地方我就喜欢这一点。你以为已经糟到底了，结果又冒出个疯子来，让事情重新有趣起来。
+Locations_Ace_Ext_Ch2_Post_Tanks_No_Save_Conv_04	locations_ace_ext_ch2_post_tanks_no_save_conv	蝙蝠侠	Crane won’t get away with this.	克莱恩逃不掉的。
+Locations_Ace_Ext_Ch2_Post_Tanks_No_Save_Conv_05	locations_ace_ext_ch2_post_tanks_no_save_conv	戈登	Hope you’re right. We’re running out of time.	希望你说得对。我们的时间不多了。
+Main_Ch02_S02_Ace_A1_Watch_Evac_01	main_ch02_s02_ace_a1_watch_evac	蝙蝠侠	Oracle, whoever this guy is, he’s assembled an army. I need a name.	神谕，不管这家伙是谁，他组建了一支军队。我需要一个名字。
+Main_Ch02_S02_Ace_A1_Watch_Evac_04	main_ch02_s02_ace_a1_watch_evac	神谕	Alright, we’ve got something here from a black ops team operating in Venezuela… They discovered a hidden training facility housing soldiers bearing the same insignia.	好，我们这里有点东西，来自一支在委内瑞拉活动的黑色行动小队……他们发现了一处秘密训练设施，里面的士兵都佩戴着同样的徽章。
+Scenes_Gauntlet_Oracle_Ch02_S02_Watch_Evac_B_01b	scenes_gauntlet_oracle_ch02_s02_watch_evac_b	神谕	There’s nothing but speculation on their commander, though. The only thing sources agree on is his name: The Arkham Knight.	不过，关于他们的指挥官，只有猜测。各方消息唯一一致的，就是他的名字：阿卡姆骑士。
+Scenes_Gauntlet_Oracle_Ch02_S02_Watch_Evac_B_02	scenes_gauntlet_oracle_ch02_s02_watch_evac_b	蝙蝠侠	The Arkham Knight? Hack into their comms. I need to know what they’re planning.	阿卡姆骑士？黑进他们的通讯。我要知道他们在计划什么。
+Scenes_Gauntlet_Oracle_Ch02_S02_Watch_Evac_B_03	scenes_gauntlet_oracle_ch02_s02_watch_evac_b	神谕	Anything else?	还有别的吗？
+Scenes_Gauntlet_Oracle_Ch02_S02_Watch_Evac_B_04	scenes_gauntlet_oracle_ch02_s02_watch_evac_b	蝙蝠侠	There’s a crew of ACE Chemicals workers left on site. They’ll be able to help us track down Scarecrow and locate his bomb. I need to find them.	厂里还留着一组ACE化工厂的工人。他们能帮我们追查稻草人，找到他的炸弹。我得找到他们。
+Scenes_Gauntlet_Oracle_Ch02_S02_Watch_Evac_B_05	scenes_gauntlet_oracle_ch02_s02_watch_evac_b	神谕	Each worker will be carrying a unique ID chip.	每个工人身上都有一块独一无二的ID芯片。
+Scenes_Gauntlet_Oracle_Ch02_S02_Watch_Evac_B_06	scenes_gauntlet_oracle_ch02_s02_watch_evac_b	蝙蝠侠	If I can access their personnel records I’ll be able to track them.	只要能调出他们的人事档案，我就能追踪到他们。
+Scenes_Gauntlet_Oracle_Ch02_S02_Watch_Evac_B_07	scenes_gauntlet_oracle_ch02_s02_watch_evac_b	神谕	There’s a security terminal in a booth near your location. Try there.	你附近的岗亭里有一台安保终端。去那儿试试。
+Main_Ch02_S02_Ace_A1_Pred_Militia_Chat_01	main_ch02_s02_ace_a1_pred_militia_chat	民兵	So it’s started.	这么说，开始了。
+Main_Ch02_S02_Ace_A1_Pred_Militia_Chat_02	main_ch02_s02_ace_a1_pred_militia_chat	民兵	Sure looks like it.	看样子是。
+Main_Ch02_S02_Ace_A1_Pred_Militia_Chat_03	main_ch02_s02_ace_a1_pred_militia_chat	民兵	This is the part I love. Taking people by surprise. Choppers coming over the horizon, blowing the crap outta the target.	我最喜欢这种时候了。杀他们个措手不及。直升机从天边压过来，把目标炸个稀巴烂。
+Main_Ch02_S02_Ace_A1_Pred_Militia_Chat_04	main_ch02_s02_ace_a1_pred_militia_chat	民兵	How come you’re not on one of the choppers then?	那你怎么没坐上直升机？
+Main_Ch02_S02_Ace_A1_Pred_Militia_Chat_05	main_ch02_s02_ace_a1_pred_militia_chat	民兵	I ate something bad the other night. It’s those damn rations. I still don’t feel too hot.	我前两天晚上吃坏了东西。都怪那该死的口粮。到现在还不太舒服。
+Main_Ch02_S02_Ace_A1_Pred_Militia_Chat_06	main_ch02_s02_ace_a1_pred_militia_chat	民兵	That sucks.	真倒霉。
+Main_Ch02_S02_Ace_A1_Pred_Militia_Chat_07	main_ch02_s02_ace_a1_pred_militia_chat	民兵	Yeah, biggest operation ever and I’m stuck in the rain, outside a damn chemical plant, trying not to throw up.	是啊，有史以来最大的行动，我却困在这儿淋雨，守着个破化工厂，拼命忍着不吐出来。
+Main_Ch02_S02_Ace_A1_Pred_Militia_Chat_08	main_ch02_s02_ace_a1_pred_militia_chat	民兵	Operations said Batman could be heading this way. Maybe we can have some fun and be the ones who kill him.	指挥部说，蝙蝠侠可能正往这边来。说不定咱们能找点乐子，亲手干掉他。
+Main_Ch02_S03_Got_Codes_Need_Claw_01	main_ch02_s03_got_codes_need_claw	蝙蝠侠	Oracle, I’ve got the ID codes. If I reach a high vantage point, I can use the Batscanner to locate the workers.	神谕，我拿到ID代码了。我只要到一个够高的制高点，就能用蝙蝠扫描仪定位工人。
+Main_Ch02_S03_Got_Codes_Need_Claw_02	main_ch02_s03_got_codes_need_claw	神谕	OK, I’ve marked the tallest structure in the area on your map. Try not to fall.	好，我在你的地图上标出了这一带最高的建筑。尽量别摔下来。
+Scenes_Gauntlet_Oracle_Ch02_S03_Workers_Located_01	scenes_gauntlet_oracle_ch02_s03_workers_located	蝙蝠侠	It worked. There are five ID markers showing up within the facility.	成功了。厂区内显示有五个ID标记。
+Scenes_Gauntlet_Oracle_Ch02_S03_Workers_Located_Oracle_01	scenes_gauntlet_oracle_ch02_s03_workers_located_oracle	神谕	Let’s hope they’re still alive.	希望他们还活着。
+Main_Ch02_S02_Ace_A1_Militia_In_Hut_01	main_ch02_s02_ace_a1_militia_in_hut	民兵	Are you seeing the spike on the internal router?	你看到内部路由器上的那个峰值了吗？
+Main_Ch02_S02_Ace_A1_Militia_In_Hut_02	main_ch02_s02_ace_a1_militia_in_hut	民兵	Don’t worry. It’s nothing. Just a glitch.	别担心。没事。小故障而已。
+Main_Ch02_S02_Ace_A1_Militia_In_Hut_03	main_ch02_s02_ace_a1_militia_in_hut	民兵	OK. So, it’s finally started. Phase one is go.	好。那么，总算开始了。第一阶段启动。
+Main_Ch02_S02_Ace_A1_Militia_In_Hut_04	main_ch02_s02_ace_a1_militia_in_hut	民兵	Yeah. Thank God.	是啊。谢天谢地。
+Main_Ch02_S02_Ace_A1_Militia_In_Hut_05	main_ch02_s02_ace_a1_militia_in_hut	民兵	I feel sorry for those poor guys stuck underground for weeks.	我真同情那帮可怜的家伙，在地底下一困就是好几个礼拜。
+Main_Ch02_S02_Ace_A1_Militia_In_Hut_06	main_ch02_s02_ace_a1_militia_in_hut	民兵	Yeah, guess we’re the lucky ones, huh?	是啊，看来咱们算走运的，是吧？
+Main_Ch02_S02_Ace_A1_Militia_In_Hut_07	main_ch02_s02_ace_a1_militia_in_hut	民兵	Stop talking. There’s another pressure spike. Tell someone to vent it.	别聊了。又有一个压力峰值。叫人排掉。
+Main_Ch02_S02_Ace_A1_Militia_In_Hut_08	main_ch02_s02_ace_a1_militia_in_hut	民兵	Group five, I’m seeing a spike in your location. Open the vents and flush the cooling system.	第五组，我看到你们那边出现峰值。打开通风口，冲洗冷却系统。
+Main_Ch02_S02_Ace_A1_Militia_In_Hut_09	main_ch02_s02_ace_a1_militia_in_hut	民兵	Good. Now, just work and stay quiet. I don’t intend to get blown up because you two aren’t paying attention.	很好。现在专心干活，别出声。我可不想因为你们俩不上心被炸上天。
+Main_Ch02_S02_Ace_A1_Militia_In_Hut_10	main_ch02_s02_ace_a1_militia_in_hut	民兵	Yes, sir.	是，长官。
+Scenes_Gauntlet_Oracle_Ch02_S02_Broadcast_Intercept_04	scenes_gauntlet_oracle_ch02_s02_broadcast_intercept	蝙蝠侠	Oracle, they’ve killed one of the workers.	神谕，他们杀了一个工人。
+Scenes_Gauntlet_Oracle_Ch02_S02_Broadcast_Intercept_05	scenes_gauntlet_oracle_ch02_s02_broadcast_intercept	神谕	Damn it, we’ve got to stop them. Listen, I’ve managed to hack into the militia comms network. You’ll be able to listen in on any channel-wide broadcasts from now on.	该死，我们必须阻止他们。听着，我黑进了民兵的通讯网络。从现在起，凡是全频道广播，你都能听到。
+Scenes_Gauntlet_Oracle_Ch02_S02_Broadcast_Intercept_06	scenes_gauntlet_oracle_ch02_s02_broadcast_intercept	蝙蝠侠	Thanks Oracle. I’ve found a way to get the Batmobile into the compound. They’ll pay for this. All of them.	谢谢，神谕。我找到办法把蝙蝠车弄进厂区了。他们会为此付出代价。所有人。
+Main_Ch02_S02_Ace_A1_Rh_Gates_Open_01	main_ch02_s02_ace_a1_rh_gates_open	阿卡姆骑士	Main gate’s open. Get ready. You’ve got a billion-dollar tank headed straight for you.	正门开了。做好准备。一辆价值十亿美元的坦克正朝你们开过去。
+Main_Ch02_S02_Ace_A1_Rh_Gates_Open_02	main_ch02_s02_ace_a1_rh_gates_open	民兵	We’ve deployed a Diamondback to the main courtyard, sir. We’ll crush him.	长官，我们已经在主庭院部署了一辆菱斑蛇。我们会碾碎他。
+Main_Ch02_S02_Ace_A1_Rh_Gates_Open_03	main_ch02_s02_ace_a1_rh_gates_open	神谕	Gotta love their optimism. Your 60mm cannon will penetrate these heavily armored units but it’ll take a few direct hits to destroy them.	他们可真乐观。你的60毫米火炮能打穿这些重装甲单位，但得直接命中几发才能摧毁。
+Main_Ch02_S14_Ace_A1_Rh_Deployment_00	main_ch02_s14_ace_a1_rh_deployment	民兵	Sir, he punched through the armor, just like you said.	长官，他打穿了装甲，跟您说的一样。
+Main_Ch02_S14_Ace_A1_Rh_Deployment_00a	main_ch02_s14_ace_a1_rh_deployment	阿卡姆骑士	He’s searching for hostages. Keep non-essential radio chatter to a minimum. He’ll be listening.	他在找人质。无线电里少说废话。他会监听的。
+Main_Ch02_S14_Ace_A1_Rh_Deployment_00b	main_ch02_s14_ace_a1_rh_deployment	阿卡姆骑士	You are listening, aren’t you Batman? Then listen to this.	你就在听，对不对，蝙蝠侠？那就听听这个。
+Main_Ch02_S14_Ace_A1_Rh_Deployment_01	main_ch02_s14_ace_a1_rh_deployment	阿卡姆骑士	To all embedded units in Gotham. Operation Savior has begun. Each one of you has a role. Each of you KNOWS your role. So move out into this damn city and lock it down. I want our hands wrapped tight around Gotham’s throat within the hour.	哥谭的所有潜伏单位请注意。救世主行动已经开始。你们每个人都有自己的任务。你们每个人都清楚自己的任务。去吧，给我封锁这座该死的城市。一小时之内，我要我们的手死死掐住哥谭的喉咙。
+Main_Ch02_S07_Ace_B1_Rh_Sc_Radio_Idle_01	main_ch02_s07_ace_b1_rh_sc_radio_idle	神谕	I’ve managed to intercept some radio traffic between Scarecrow and this Arkham Knight. Relaying it to you now…	我截获了稻草人和这个阿卡姆骑士之间的一些无线电通话。这就转给你……
+Main_Ch02_S07_Ace_B1_Rh_Sc_Radio_Idle_02	main_ch02_s07_ace_b1_rh_sc_radio_idle	阿卡姆骑士	I had him in my sights! I could have ended it right there!	他就在我的枪口底下！我当场就能了结他！
+Main_Ch02_S07_Ace_B1_Rh_Sc_Radio_Idle_03	main_ch02_s07_ace_b1_rh_sc_radio_idle	稻草人	We have not broken him yet. It will come.	我们还没有击垮他。会有那一天的。
+Main_Ch02_S07_Ace_B1_Rh_Sc_Radio_Idle_04	main_ch02_s07_ace_b1_rh_sc_radio_idle	阿卡姆骑士	No, I’ve waited long enough. Batman dies. Tonight.	不，我等得够久了。蝙蝠侠得死。今晚就死。
+Main_Ch02_S07_Ace_B1_Rh_Sc_Radio_Idle_05	main_ch02_s07_ace_b1_rh_sc_radio_idle	稻草人	Why do you hate him so much?	你为什么这么恨他？
+Main_Ch02_S07_Ace_B1_Rh_Sc_Radio_Idle_06	main_ch02_s07_ace_b1_rh_sc_radio_idle	阿卡姆骑士	You could never understand.	你永远不会明白。
+Main_Ch02_S07_Ace_B1_Rh_Sc_Radio_Idle_07	main_ch02_s07_ace_b1_rh_sc_radio_idle	稻草人	Your revenge is at hand. This is his last night.	你的复仇近在眼前。这是他的最后一夜。
+Main_Ch02_S07_Ace_B1_Rh_Sc_Radio_Idle_08	main_ch02_s07_ace_b1_rh_sc_radio_idle	阿卡姆骑士	I’ll make sure of it.	我会让它成真。
+Main_Ch02_S07_Ace_B1_Rh_Sc_Radio_Idle_13	main_ch02_s07_ace_b1_rh_sc_radio_idle	神谕	Any idea who The Arkham Knight is? Sounds like the two of you might have some history.	知道阿卡姆骑士是谁吗？听起来，你们俩好像有些过节。
+Main_Ch02_S07_Ace_B1_Rh_Sc_Radio_Idle_15	main_ch02_s07_ace_b1_rh_sc_radio_idle	蝙蝠侠	I’ve made a lot of enemies.	我树敌很多。
+Main_Ch02_S07_Ace_B1_Militia_Outside_Conv_01	main_ch02_s07_ace_b1_militia_outside_conv	民兵	Is it true they moved a consignment of chemicals offsite?	听说他们把一批化学品运到厂外去了，是真的吗？
+Main_Ch02_S07_Ace_B1_Militia_Outside_Conv_02	main_ch02_s07_ace_b1_militia_outside_conv	民兵	Yeah, I saw ’em loading up the choppers.	是啊，我看见他们往直升机上装。
+Main_Ch02_S07_Ace_B1_Militia_Outside_Conv_03	main_ch02_s07_ace_b1_militia_outside_conv	民兵	I thought were launching the attack from here.	我还以为咱们就从这儿发动攻击。
+Main_Ch02_S07_Ace_B1_Militia_Outside_Conv_04	main_ch02_s07_ace_b1_militia_outside_conv	民兵	We are.	是从这儿。
+Main_Ch02_S07_Ace_B1_Militia_Outside_Conv_05	main_ch02_s07_ace_b1_militia_outside_conv	民兵	Then what are those chemicals for?	那要那些化学品干什么？
+Main_Ch02_S07_Ace_B1_Militia_Outside_Conv_06	main_ch02_s07_ace_b1_militia_outside_conv	民兵	Phase three.	第三阶段。
+Main_Ch02_S07_Ace_B1_Militia_Outside_Conv_07	main_ch02_s07_ace_b1_militia_outside_conv	民兵	Phase three, of course… Remind me what that is again?	第三阶段，当然……再提醒我一下，那是什么来着？
+Main_Ch02_S07_Ace_B1_Militia_Outside_Conv_08	main_ch02_s07_ace_b1_militia_outside_conv	民兵	Seriously? Didn’t you go to the briefing?	真的假的？你没去听简报？
+Main_Ch02_S07_Ace_B1_Militia_Outside_Conv_09	main_ch02_s07_ace_b1_militia_outside_conv	民兵	Yeah, I was there but I kind of tuned out.	去了，不过我有点走神。
+Main_Ch02_S07_Ace_B1_Militia_Outside_Conv_10	main_ch02_s07_ace_b1_militia_outside_conv	民兵	Well they were kind of hazy on the details. All I know is that this is just phase one. Once we have control of Gotham, Scarecrow’s got something bigger planned.	好吧，细节他们也说得含含糊糊的。我只知道这才是第一阶段。等我们控制了哥谭，稻草人还有更大的计划。
+Main_Ch02_S07_Ace_B1_Militia_Conv_Pre_Wall_01	main_ch02_s07_ace_b1_militia_conv_pre_wall	民兵	You want to off this guy?	你想干掉这家伙吗？
+Main_Ch02_S07_Ace_B1_Militia_Conv_Pre_Wall_02	main_ch02_s07_ace_b1_militia_conv_pre_wall	民兵	Yeah, but we can’t. Orders say keep him alive.	想啊，可是咱们不行。上头说要留他活口。
+Main_Ch02_S07_Ace_B1_Militia_Conv_Pre_Wall_03	main_ch02_s07_ace_b1_militia_conv_pre_wall	民兵	Why?	为什么？
+Main_Ch02_S07_Ace_B1_Militia_Conv_Pre_Wall_04	main_ch02_s07_ace_b1_militia_conv_pre_wall	民兵	Who knows. Collateral maybe?	谁知道呢。也许是当筹码？
+Main_Ch02_S07_Ace_B1_Militia_Conv_Pre_Wall_05	main_ch02_s07_ace_b1_militia_conv_pre_wall	民兵	What, this guy?	什么，就他？
+Main_Ch02_S07_Ace_B1_Militia_Conv_Pre_Wall_06	main_ch02_s07_ace_b1_militia_conv_pre_wall	民兵	Yeah. Good point. Maybe he just wants to pull the trigger on this a-hole himself.	也对。说不定头儿想亲手毙了这混蛋。
+Main_Ch02_S07_Ace_B1_Militia_Conv_Pre_Wall_07	main_ch02_s07_ace_b1_militia_conv_pre_wall	民兵	Typical.	像他干得出来的事。
+Main_Ch02_S07_Ace_B1_Militia_Conv_Pre_Wall_08	main_ch02_s07_ace_b1_militia_conv_pre_wall	民兵	Doesn’t mean we can’t have some fun. We just need to, you know, not kill him.	那也不代表咱们不能找点乐子。咱们只要，你懂的，别把他弄死就行。
+Main_Ch02_S07_Ace_B1_At1_Help_01	main_ch02_s07_ace_b1_at1_help	马克·张	Over here!	我在这儿！
+Main_Ch02_S07_Ace_B1_At1_Help_02	main_ch02_s07_ace_b1_at1_help	马克·张	Get me out of here!	放我出去！
+Main_Ch02_S07_Ace_B1_Militia_Wall_React_01	main_ch02_s07_ace_b1_militia_wall_react	民兵	What the hell?	搞什么鬼？
+Main_Ch02_S07_Ace_B1_Militia_Wall_React_02	main_ch02_s07_ace_b1_militia_wall_react	民兵	The wall’s coming down!	墙要倒了！
+Main_Ch02_S07_Ace_B1_Militia_Wall_React_03	main_ch02_s07_ace_b1_militia_wall_react	民兵	Lock and load! It could be him!	子弹上膛！可能是他！
+Main_Ch02_S07_Ace_B1_Ch2_Militia_Wall_Surprise_01	main_ch02_s07_ace_b1_ch2_militia_wall_surprise	民兵	What the hell?	搞什么鬼？
+Main_Ch02_S07_Ace_B1_Ch2_Militia_Wall_Surprise_02	main_ch02_s07_ace_b1_ch2_militia_wall_surprise	民兵	It’s him! He’s here!	是他！他在这儿！
+Main_Ch02_S07_Ace_B1_Bm_Approach_01	main_ch02_s07_ace_b1_bm_approach	马克·张	Thank God you’re here.	谢天谢地，你来了。
+Main_Ch02_S07_Ace_B1_Militia_Abseil_01	main_ch02_s07_ace_b1_militia_abseil	民兵	We’re in, go go go!	我们进来了，上，上，上！
+Main_Ch02_S07_Ace_B1_Militia_Abseil_02	main_ch02_s07_ace_b1_militia_abseil	民兵	Spread out!	散开！
+Main_Ch02_S07_Ace_B1_Militia_Abseil_03	main_ch02_s07_ace_b1_militia_abseil	民兵	Breach!	突破！
+Main_Ch02_S07_Ace_B1_Redhood_Intro_01	main_ch02_s07_ace_b1_redhood_intro	蝙蝠侠	Tell your men to put down their guns and give up now.	叫你的人放下枪，马上投降。
+Main_Ch02_S07_Ace_B1_Redhood_Intro_02	main_ch02_s07_ace_b1_redhood_intro	阿卡姆骑士	Keep your guns trained on him. If he even looks like he’s planning to leave that room, open fire. Oh, and avoid the Bat Symbol. That’s a… a little trick. That’s where his armor’s the strongest. Aim for the weak spots at the shoulders first, then coordinate fire at the points where the plates meet.	枪口都对准他。只要他露出一点要离开房间的样子，就开火。哦，别打蝙蝠标志。那是个……小把戏。那儿的护甲最厚。先瞄准肩膀的薄弱处，再集中火力打装甲板的接缝。
+Main_Ch02_S07_Ace_B1_Redhood_Intro_03	main_ch02_s07_ace_b1_redhood_intro	马克·张	Please…	求求你……
+Main_Ch02_S07_Ace_B1_Redhood_Intro_04	main_ch02_s07_ace_b1_redhood_intro	阿卡姆骑士	Did you say something?	你说什么了吗？
+Main_Ch02_S07_Ace_B1_Redhood_Intro_05	main_ch02_s07_ace_b1_redhood_intro	蝙蝠侠	Leave him out of this.	别把他扯进来。
+Main_Ch02_S07_Ace_B1_Redhood_Intro_06	main_ch02_s07_ace_b1_redhood_intro	阿卡姆骑士	Always defending the weak and the helpless. That’s what I like about you. Predictable. That’s why we are going to win. We know your move before you do. We know how you think.	总是护着弱小无助的人。我就喜欢你这一点。太好猜了。所以我们才会赢。你还没出招，我们就知道了。我们清楚你是怎么想的。
+Main_Ch02_S07_Ace_B1_Redhood_Intro_07	main_ch02_s07_ace_b1_redhood_intro	蝙蝠侠	Do you know what I’m thinking right now?	你知道我现在在想什么吗？
+Main_Ch02_S07_Ace_B1_Redhood_Intro_08	main_ch02_s07_ace_b1_redhood_intro	阿卡姆骑士	Of course. You’re thinking, “Who the hell is this guy?”	当然。你在想：“这家伙到底是谁？”
+Main_Ch02_S07_Ace_B1_Redhood_Intro_09	main_ch02_s07_ace_b1_redhood_intro	蝙蝠侠	No, I’m just trying to decide which one of you I’m going to take out first.	不是，我只是在想，先放倒你们哪一个。
+Main_Ch02_S07_Ace_B1_Redhood_Intro_10	main_ch02_s07_ace_b1_redhood_intro	阿卡姆骑士	Just so we are both on the same page here, I fully… fully intend to kill you. But first we’re going to make you suffer.	咱们先把话说清楚，我百分之百……百分之百打算杀了你。但在那之前，我们要先让你受够了罪。
+Main_Ch02_S07_Ace_B1_Redhood_Intro_11	main_ch02_s07_ace_b1_redhood_intro	阿卡姆骑士	We have the target.	我们控制住目标了。
+Main_Ch02_S07_Ace_B1_Redhood_Cont_01	main_ch02_s07_ace_b1_redhood_cont	阿卡姆骑士	Just say the word and I’ll end this now. Gotham will be ours.	只要你一句话，我现在就了结他。哥谭就是我们的了。
+Main_Ch02_S07_Ace_B1_Redhood_Cont_02	main_ch02_s07_ace_b1_redhood_cont	阿卡姆骑士	You don’t understand. There are no second chances with this guy.	你不明白。对付这家伙，没有第二次机会。
+Main_Ch02_S07_Ace_B1_Redhood_Cont_03	main_ch02_s07_ace_b1_redhood_cont	阿卡姆骑士	You’ll regret this.	你会后悔的。
+Main_Ch02_S07_Ace_B1_Militia_Rh_React_Bmob_01	main_ch02_s07_ace_b1_militia_rh_react_bmob	民兵	What the hell?!	搞什么鬼？！
+Main_Ch02_S07_Ace_B1_Militia_Rh_React_Bmob_02	main_ch02_s07_ace_b1_militia_rh_react_bmob	民兵	How the-!?	怎么会——？！
+Main_Ch02_S07_Ace_B1_Militia_Rh_React_Bmob_03	main_ch02_s07_ace_b1_militia_rh_react_bmob	民兵	Target the car!	瞄准那辆车！
+Main_Ch02_S07_Ace_B1_Militia_Rh_React_Bmob_04	main_ch02_s07_ace_b1_militia_rh_react_bmob	民兵	Concentrate your fire!	集中火力！
+Main_Ch02_S07_Ace_B1_Militia_Rh_React_Bmob_05	main_ch02_s07_ace_b1_militia_rh_react_bmob	民兵	Suppress him!	压制他！
+Main_Ch02_S07_Ace_B1_Militia_Rh_React_Bmob_06	main_ch02_s07_ace_b1_militia_rh_react_bmob	民兵	Who’s in there?!	里头是谁？！
+Main_Ch02_S07_Ace_B1_Seq_Rescue_First_Acetech_01	main_ch02_s07_ace_b1_seq_rescue_first_acetech	蝙蝠侠	You’re safe now.	你安全了。
+Main_Ch02_S07_Ace_B1_Seq_Rescue_First_Acetech_02	main_ch02_s07_ace_b1_seq_rescue_first_acetech	马克·张	You don’t know the half of it, Batman. Scarecrow… he… was…	你不知道事情有多严重，蝙蝠侠。稻草人……他……他……
+Main_Ch02_S07_Ace_B1_Seq_Rescue_First_Acetech_03	main_ch02_s07_ace_b1_seq_rescue_first_acetech	蝙蝠侠	Stay calm and tell me what you know.	冷静，把你知道的告诉我。
+Main_Ch02_S07_Ace_B1_Seq_Rescue_First_Acetech_04	main_ch02_s07_ace_b1_seq_rescue_first_acetech	马克·张	They’ve been running the plant for hours. They brought in trucks, weapons, soldiers, shipments of hazardous materials. They knew exactly what they were doing.	他们开着这座工厂运转了好几个小时。他们带来了卡车、武器、士兵，还有一批批危险品。他们很清楚自己在干什么。
+Main_Ch02_S07_Ace_B1_Seq_Rescue_First_Acetech_05	main_ch02_s07_ace_b1_seq_rescue_first_acetech	蝙蝠侠	He’s producing his toxin on a massive scale.	他在大规模生产毒素。
+Main_Ch02_S07_Ace_B1_Seq_Rescue_First_Acetech_06	main_ch02_s07_ace_b1_seq_rescue_first_acetech	马克·张	It’s bad. Real bad. We’re talking about a gas cloud that could cover the entire Eastern seaboard.	很糟。非常糟。那可是一团能覆盖整个东海岸的毒气云。
+Main_Ch02_S07_Ace_B1_Seq_Rescue_First_Acetech_07	main_ch02_s07_ace_b1_seq_rescue_first_acetech	蝙蝠侠	Where do I find Scarecrow?	稻草人在哪儿？
+Main_Ch02_S07_Ace_B1_Seq_Rescue_First_Acetech_08	main_ch02_s07_ace_b1_seq_rescue_first_acetech	马克·张	I… I got no idea. All I know is he’s moving ahead with his plan and he’s got a whole freakin’ army backing him up. We’re screwed, Batman.	我……我不知道。我只知道他在推进自己的计划，背后还有一整支该死的军队撑腰。我们完了，蝙蝠侠。
+Main_Ch02_S07_Ace_B1_Seq_Rescue_First_Acetech_09	main_ch02_s07_ace_b1_seq_rescue_first_acetech	蝙蝠侠	I’ll stop him, but first I’m getting you out of here. Wait by the Batmobile.	我会阻止他，但首先我要把你弄出去。到蝙蝠车旁边等着。
+Scenes_Gauntlet_Gordon_Ch02_Found_Worker_01	scenes_gauntlet_gordon_ch02_found_worker	戈登	Have you found Scarecrow?	你找到稻草人了吗？
+Scenes_Gauntlet_Gordon_Ch02_Found_Worker_02	scenes_gauntlet_gordon_ch02_found_worker	蝙蝠侠	Not yet. It’s worse than I thought.	还没有。比我想的更糟。
+Scenes_Gauntlet_Gordon_Ch02_Found_Worker_03	scenes_gauntlet_gordon_ch02_found_worker	戈登	How much worse can it be?	还能糟到哪儿去？
+Scenes_Gauntlet_Gordon_Ch02_Found_Worker_04	scenes_gauntlet_gordon_ch02_found_worker	蝙蝠侠	He’s building a bomb big enough to cover the entire East coast in fear toxin. Take your men and get out of here. Head to GCPD and lock it down. Keep everyone inside.	他在造一颗炸弹，大到足以让恐惧毒素覆盖整个东海岸。带上你的人离开这儿。回GCPD去，全面封锁。让所有人待在里面。
+Scenes_Gauntlet_Gordon_Ch02_Found_Worker_05	scenes_gauntlet_gordon_ch02_found_worker	戈登	I’ll get my men off the streets but I’m going nowhere. You bring anyone you find to me.	我会让我的人离开街道，但我哪儿也不去。你找到什么人，就带到我这儿来。
+Scenes_Gauntlet_Gordon_Ch02_Found_Worker_06	scenes_gauntlet_gordon_ch02_found_worker	蝙蝠侠	Jim. It’s too dangerous.	吉姆，太危险了。
+Scenes_Gauntlet_Gordon_Ch02_Found_Worker_07	scenes_gauntlet_gordon_ch02_found_worker	戈登	You’ll stop him. I know you will.	你会阻止他的。我知道你会。
+Main_Ch02_Ace_Ext_Cops_React_Car_01	main_ch02_ace_ext_cops_react_car	警官	What the hell?!	搞什么鬼？！
+Main_Ch02_Ace_Ext_Cops_React_Car_02	main_ch02_ace_ext_cops_react_car	警官	Commissioner? How’s he doing this?	局长？他是怎么做到的？
+Main_Ch02_Ace_Ext_Cops_React_Car_03	main_ch02_ace_ext_cops_react_car	戈登	It’s Batman, boys. I’ve learned not to ask.	那是蝙蝠侠，弟兄们。我已经学会不问了。
+Main_Ch02_Ace_Ext_Ch2_Bm_G_Return_Ace1st_01	main_ch02_ace_ext_ch2_bm_g_return_ace1st	戈登	Great work. I knew you wouldn’t let us down.	干得好。我就知道你不会让我们失望。
+Main_Ch02_Ace_Ext_Ch2_Bm_G_Return_Ace1st_02	main_ch02_ace_ext_ch2_bm_g_return_ace1st	蝙蝠侠	We’re not done yet, Jim. I’m going back for the others.	我们还没完呢，吉姆。我要回去救其他人。
+Main_Ch02_Ace_Ext_Ch2_Talk_To_Ace_Wkr_1_01	main_ch02_ace_ext_ch2_talk_to_ace_wkr_1	马克·张	Thank God you showed up when you did. With the evacuation, I didn’t think anyone was coming for us.	谢天谢地，你来得正是时候。都疏散了，我还以为不会有人来救我们。
+Main_Ch02_S14_Ace_A1_Orac_Bm_Toxin_01	main_ch02_s14_ace_a1_orac_bm_toxin	神谕	I’ve just run a simulation based on the mixing chamber capacity. He’s not bluffing, Bruce. I guess now we know why he evacuated the city.	我刚按混合室的容量做了一次模拟。他不是在虚张声势，布鲁斯。现在我们知道他为什么要让全城疏散了。
+Main_Ch02_S14_Ace_A1_Orac_Bm_Toxin_02	main_ch02_s14_ace_a1_orac_bm_toxin	蝙蝠侠	He needed control of the plant. Only ACE Chemicals has the facilities to build a bomb of this size.	他需要控制工厂。只有ACE化工厂的设备能造出这么大的炸弹。
+Main_Ch02_S14_Ace_A1_Orac_Bm_Toxin_03	main_ch02_s14_ace_a1_orac_bm_toxin	神谕	The fallout will be huge.	后果会非常严重。
+Main_Ch02_S14_Ace_A1_Orac_Bm_Toxin_04	main_ch02_s14_ace_a1_orac_bm_toxin	蝙蝠侠	We played right into his hands. He didn’t care if everyone ran.	我们正中他的下怀。他根本不在乎大家逃不逃。
+Main_Ch02_S14_Ace_A1_Orac_Bm_Toxin_05	main_ch02_s14_ace_a1_orac_bm_toxin	神谕	He knew that no one would be able to escape the blast radius.	他知道谁也逃不出爆炸范围。
+Main_Ch02_S14_Ace_A1_A2_Drones_Engaged_01	main_ch02_s14_ace_a1_a2_drones_engaged	民兵	Rattler force has engaged in the loading bay! Two Diamondbacks in support.	响尾蛇部队已在装卸区交火！两辆菱斑蛇正在支援。
+Main_Ch02_S14_Ace_A1_A2_Drones_Engaged_02	main_ch02_s14_ace_a1_a2_drones_engaged	阿卡姆骑士	I’m watching.	我看着呢。
+Main_Ch02_S14_Ace_A1_A2_Drones_Destroyed_01	main_ch02_s14_ace_a1_a2_drones_destroyed	民兵	Sir, the tanks can barely touch alpha target’s vehicle. Offensive capability way beyond expectation.	长官，坦克几乎碰不到首要目标的车。它的攻击力远超预期。
+Main_Ch02_S14_Ace_A1_A2_Drones_Destroyed_02	main_ch02_s14_ace_a1_a2_drones_destroyed	阿卡姆骑士	He’s been busy.	他还真没闲着。
+Scenes_Gauntlet_Oracle_Ch02_S12_Robin_Help_01	scenes_gauntlet_oracle_ch02_s12_robin_help	神谕	Batman. Look, I’ve been talking with Robin, I really think you should consider letting him help you. You’re up against an entire army!	蝙蝠侠。听着，我跟罗宾谈过了，我真觉得你该考虑让他帮你。你面对的可是一整支军队！
+Scenes_Gauntlet_Oracle_Ch02_S12_Robin_Help_02	scenes_gauntlet_oracle_ch02_s12_robin_help	罗宾	She’s right. We’re a team. This city needs both of us.	她说得对。我们是一个团队。这座城市需要我们两个。
+Scenes_Gauntlet_Oracle_Ch02_S12_Robin_Help_03	scenes_gauntlet_oracle_ch02_s12_robin_help	蝙蝠侠	I can handle it, Robin. I’ve told you what you have to do. Now do it.	我应付得来，罗宾。你该做什么，我已经告诉你了。去做吧。
+Scenes_Gauntlet_Oracle_Ch02_S12_Robin_Help_04	scenes_gauntlet_oracle_ch02_s12_robin_help	罗宾	This can wait.	这个可以等等。
+Scenes_Gauntlet_Oracle_Ch02_S12_Robin_Help_05	scenes_gauntlet_oracle_ch02_s12_robin_help	蝙蝠侠	No, it can’t. You know what’s at stake. I need you to stay focused. Or things will get worse. Much worse.	不行，这事不能等。你知道这关系到什么。我需要你专心。不然情况会更糟。糟得多。
+Main_Ch02_S12_Ace_A2_Orac_Robin_Help_01	main_ch02_s12_ace_a2_orac_robin_help	神谕	You shouldn’t be so hard on Tim. He only wants to help.	你不该对蒂姆这么严厉。他只是想帮忙。
+Main_Ch02_S12_Ace_A2_Orac_Robin_Help_02	main_ch02_s12_ace_a2_orac_robin_help	蝙蝠侠	Don’t let your feelings for him cloud your judgment.	别让你对他的感情影响判断。
+Main_Ch02_S12_Ace_A2_Orac_Robin_Help_2_01	main_ch02_s12_ace_a2_orac_robin_help_2	神谕	You think I want him out there in harm’s way? I’d rather he stay out of it. But he could help you.	你以为我想让他去冒险？我宁愿他别插手。可是他能帮上你。
+Main_Ch02_S12_Ace_A2_Orac_Robin_Help_2_02	main_ch02_s12_ace_a2_orac_robin_help_2	蝙蝠侠	If Robin can’t save those people, the fallout will be every bit as dangerous as Scarecrow’s bomb.	要是罗宾救不了那些人，后果会和稻草人的炸弹一样危险。
+Main_Ch02_S12_Ace_A2_Rh_Deployment_2_01	main_ch02_s12_ace_a2_rh_deployment_2	阿卡姆骑士	Ground forces: Founders’ Island is under our control. Watchtowers and checkpoints are fully operational. I want attack units on Miagani now. Get me a drone patrolling every damn back alley!	地面部队：创始人岛已在我们的控制之下。瞭望塔和检查站全面运作。现在我要攻击部队开进米亚加尼。每条该死的小巷都要给我派一架无人机巡逻！
+Main_Ch02_Misc_Dead_Worker_3_01	main_ch02_misc_dead_worker_3	蝙蝠侠	That’s three dead now. These animals are going to pay.	已经死了三个。这帮畜生会付出代价的。
+Main_Ch02_Misc_Dead_Worker_3_02	main_ch02_misc_dead_worker_3	神谕	We’ll stop them. We always do, right?	我们会阻止他们。我们一向都能，对吧？
+Main_Ch02_S12_Ace_B2_Militia_Discuss_Rh_Funding_01	main_ch02_s12_ace_b2_militia_discuss_rh_funding	民兵	So here’s what I don’t get, this Knight guy shows up out of nowhere and assembles an army this size? I mean, he must be richer than Bruce Wayne. How come I never heard of him?	我就不明白了，这个骑士不知从哪儿冒出来，就拉起了这么大一支军队？他肯定比布鲁斯·韦恩还有钱。我怎么从来没听说过他？
+Main_Ch02_S12_Ace_B2_Militia_Discuss_Rh_Funding_02	main_ch02_s12_ace_b2_militia_discuss_rh_funding	民兵	It’s not his money. Every super-villain around is chipping in for this one. It’s all part of Scarecrow’s plan.	那不是他的钱。这一次，各路超级反派都凑了份子。全是稻草人计划的一部分。
+Main_Ch02_S12_Ace_B2_Militia_Discuss_Rh_Funding_03	main_ch02_s12_ace_b2_militia_discuss_rh_funding	民兵	Yeah, the Knight took ’em for every penny they had.	是啊，骑士把他们的家底都掏空了。
+Main_Ch02_S12_Ace_B2_Militia_Discuss_Rh_Funding_04	main_ch02_s12_ace_b2_militia_discuss_rh_funding	民兵	How’d he convince them?	他怎么说服他们的？
+Main_Ch02_S12_Ace_B2_Militia_Discuss_Rh_Funding_05	main_ch02_s12_ace_b2_militia_discuss_rh_funding	民兵	Beats me, but he was convincing enough to get a three billion dollar army.	我不知道，反正他说服力够强，弄来了一支三十亿美元的军队。
+Main_Ch02_S12_Ace_B2_Militia_Discuss_Rh_Funding_06	main_ch02_s12_ace_b2_militia_discuss_rh_funding	民兵	Three billion to take Gotham? Talk about overkill.	花三十亿拿下哥谭？也太小题大做了吧。
+Main_Ch02_S12_Ace_B2_Militia_Discuss_Rh_Funding_07	main_ch02_s12_ace_b2_militia_discuss_rh_funding	民兵	This isn’t about Gotham. It’s about Batman.	这不是为了哥谭。是为了蝙蝠侠。
+Main_Ch02_S12_Ace_B2_Seq_Militia_Shoots_Acetech_03	main_ch02_s12_ace_b2_seq_militia_shoots_acetech	民兵	Bring him down here so we can all keep an eye on him.	把他带下来，咱们一起看着他。
+Main_Ch02_S12_Ace_B2_Seq_Militia_Shoots_Acetech_04	main_ch02_s12_ace_b2_seq_militia_shoots_acetech	民兵	Hey you! On your feet!	嘿，你！站起来！
+Main_Ch02_S12_Ace_B2_Seq_Militia_Shoots_Acetech_05	main_ch02_s12_ace_b2_seq_militia_shoots_acetech	民兵	This way. Move!	往这边。走！
+Main_Ch02_S12_Ace_B2_Seq_Militia_Shoots_Acetech_06	main_ch02_s12_ace_b2_seq_militia_shoots_acetech	亚当·布鲁尔	No! Please!	不！求求你！
+Main_Ch02_S12_Ace_B2_Seq_Militia_Shoots_Acetech_07	main_ch02_s12_ace_b2_seq_militia_shoots_acetech	民兵	I said move!	我说了，走！
+Main_Ch02_S12_Ace_B2_Seq_Militia_Shoots_Acetech_09	main_ch02_s12_ace_b2_seq_militia_shoots_acetech	民兵	Get up!	起来！
+Main_Ch02_S12_Ace_B2_Seq_Militia_Shoots_Acetech_10	main_ch02_s12_ace_b2_seq_militia_shoots_acetech	亚当·布鲁尔	Take your hands off me!	别碰我！
+Main_Ch02_S12_Ace_B2_Seq_Militia_Shoots_Acetech_11	main_ch02_s12_ace_b2_seq_militia_shoots_acetech	民兵	Or what?	不然怎样？
+Main_Ch02_S12_Ace_B2_Seq_Militia_Shoots_Acetech_13	main_ch02_s12_ace_b2_seq_militia_shoots_acetech	民兵	You need me to teach you some manners?	要我教教你什么叫规矩吗？
+Main_Ch02_S12_Ace_B2_Seq_Militia_Shoots_Acetech_14	main_ch02_s12_ace_b2_seq_militia_shoots_acetech	亚当·布鲁尔	Please…	求求你……
+Main_Ch02_S12_Ace_B2_Seq_Militia_Shoots_Acetech_15	main_ch02_s12_ace_b2_seq_militia_shoots_acetech	民兵	You brought this on yourself. Now, take it like a man.	这是你自找的。现在，像个男人一样受着吧。
+Main_Ch02_S12_Ace_B2_Acetech_Call_Over_01	main_ch02_s12_ace_b2_acetech_call_over	亚当·布鲁尔	Batman, get me out of here, please.	蝙蝠侠，求你带我离开这儿。
+Main_Ch02_S12_Ace_B2_Acetech_Call_Over_02	main_ch02_s12_ace_b2_acetech_call_over	亚当·布鲁尔	Over here!	我在这儿！
+Main_Ch02_S12_Ace_B2_Acetech_Call_Over_03	main_ch02_s12_ace_b2_acetech_call_over	亚当·布鲁尔	Batman, that was impressive and all, but I could really use some help here.	蝙蝠侠，刚才那下是挺厉害，可我这儿真的需要帮忙。
+Main_Ch02_S12_Ace_B2_Seq_Rescue_Second_01	main_ch02_s12_ace_b2_seq_rescue_second	蝙蝠侠	It’s ok. You’re safe.	没事了。你安全了。
+Main_Ch02_S12_Ace_B2_Seq_Rescue_Second_02	main_ch02_s12_ace_b2_seq_rescue_second	亚当·布鲁尔	You’re too late. We’re both already dead. You know about the bomb he’s building, right?	你来晚了。我们俩都已经是死人了。你知道他在造炸弹吧？
+Main_Ch02_S12_Ace_B2_Seq_Rescue_Second_03	main_ch02_s12_ace_b2_seq_rescue_second	蝙蝠侠	Where is he?	他在哪儿？
+Main_Ch02_S12_Ace_B2_Seq_Rescue_Second_04	main_ch02_s12_ace_b2_seq_rescue_second	亚当·布鲁尔	I heard ’em saying he was in the central mixing chamber. You know what that means…	我听他们说，他在中央混合室。你知道那意味着什么……
+Main_Ch02_S12_Ace_B2_Seq_Rescue_Second_05	main_ch02_s12_ace_b2_seq_rescue_second	蝙蝠侠	He’s getting ready to release his toxin.	他准备释放毒素了。
+Main_Ch02_S12_Ace_B2_Seq_Rescue_Second_06	main_ch02_s12_ace_b2_seq_rescue_second	亚当·布鲁尔	I’ve seen what that stuff does to people… if that gas gets out there it’s gonna be chaos.	我见过那玩意儿对人的作用……那毒气要是泄漏出去，会天下大乱的。
+Main_Ch02_S12_Ace_B2_Seq_Rescue_Second_07	main_ch02_s12_ace_b2_seq_rescue_second	蝙蝠侠	I won’t let that happen. I’m getting you out of here. Get to the elevator.	我不会让那种事发生。我带你出去。去电梯那儿。
+Main_Ch02_S12_Ace_B2_Worker_Elevator_Hint_01	main_ch02_s12_ace_b2_worker_elevator_hint	亚当·布鲁尔	How the hell did you get down here if the elevator wasn’t working?	电梯又不能用，你到底是怎么下来的？
+Main_Ch02_S12_Ace_B2_Worker_Elevator_Hint_02	main_ch02_s12_ace_b2_worker_elevator_hint	亚当·布鲁尔	Oh God, we’re stuck down here… this elevator is the only way out and it’s busted.	天啊，我们困在底下了……这部电梯是唯一的出口，可它坏了。
+Main_Ch02_S12_Ace_A2_At2_Car_Pulls_Elev_01	main_ch02_s12_ace_a2_at2_car_pulls_elev	亚当·布鲁尔	It’s moving?! How are you doing that? Who cares? I’m just happy to be getting outta here.	它动了？！你怎么做到的？管他呢。能离开这儿我就高兴了。
+Scenes_Gauntlet_Gordon_Ch02_Found_Worker_2_01	scenes_gauntlet_gordon_ch02_found_worker_2	蝙蝠侠	Jim, I’ve rescued the second worker. I’m coming to you.	吉姆，我救出了第二个工人。我正往你那边去。
+Scenes_Gauntlet_Gordon_Ch02_Found_Worker_2_02	scenes_gauntlet_gordon_ch02_found_worker_2	戈登	What about Scarecrow?	稻草人呢？
+Scenes_Gauntlet_Gordon_Ch02_Found_Worker_2_03	scenes_gauntlet_gordon_ch02_found_worker_2	蝙蝠侠	He’s in the central mixing chamber. As soon as the technicians are safe, I’m going after him.	他在中央混合室。等技术员安全了，我就去追他。
+Scenes_Gauntlet_Gordon_Ch02_Found_Worker_2_04	scenes_gauntlet_gordon_ch02_found_worker_2	戈登	Is it as bad as it sounds?	真有听起来那么糟吗？
+Scenes_Gauntlet_Gordon_Ch02_Found_Worker_2_05	scenes_gauntlet_gordon_ch02_found_worker_2	蝙蝠侠	Worse, Jim, but I’ll stop him. You have my word.	更糟，吉姆，但我会阻止他。我向你保证。
+Boss_Redhood_Ch2_Chopper_Intro_01	boss_redhood_ch2_chopper_intro	蝙蝠侠	Alfred?	阿尔弗雷德？
+Boss_Redhood_Ch2_Chopper_Intro_02	boss_redhood_ch2_chopper_intro	阿尔弗雷德	I saw, sir. Initial scans indicate that the craft is unmanned and being controlled remotely.	我看见了，先生。初步扫描显示，机上无人驾驶，是远程操控的。
+Boss_Redhood_Ch2_Chopper_Intro_03	boss_redhood_ch2_chopper_intro	蝙蝠侠	Weapon’s lock deactivated.	武器锁定已解除。
+Boss_Redhood_Ch2_Chopper_Intro_04	boss_redhood_ch2_chopper_intro	阿卡姆骑士	Come on then, hero! Let’s see if you can keep up with me.	来啊，英雄！看看你跟不跟得上我。
+Boss_Redhood_Ch2_Chopper_Damage_Bm_D1_01	boss_redhood_ch2_chopper_damage_bm_d1	阿卡姆骑士	Did you feel that one? That’s just the first of many.	这一下你感觉到了吗？这才刚开始呢。
+Boss_Redhood_Ch2_Chopper_Bm_Damage_2_01	boss_redhood_ch2_chopper_bm_damage_2	阿卡姆骑士	So, you’ve still not lost your touch? Good. That is going to make this so much more interesting.	这么说，你手艺还没生疏？很好。这样就有意思多了。
+Boss_Redhood_Ch2_Chopper_Damage_Bm_D2_01	boss_redhood_ch2_chopper_damage_bm_d2	阿卡姆骑士	Come on! Give me a real fight!	来啊！好好跟我打一场！
+Boss_Redhood_Ch2_Chopper_Bm_Damage_3_01	boss_redhood_ch2_chopper_bm_damage_3	阿卡姆骑士	Nice shooting. I wish I could be in there. But then, you know, you’d just hold back.	打得好。真希望我就在里头。可你也知道，那样你就会手下留情。
+Boss_Redhood_Ch2_Chopper_Damage_Bm_D3_01	boss_redhood_ch2_chopper_damage_bm_d3	阿卡姆骑士	What’s wrong? Reactions slowing down? Maybe you should just give up.	怎么了？反应变慢了？要不你干脆认输吧。
+Boss_Redhood_Ch2_Chopper_Outro_01	boss_redhood_ch2_chopper_outro	阿卡姆骑士	You haven’t won. Tonight you pay. For everything.	你还没赢。今晚你要付出代价。为你做过的一切。
+Main_Ch02_S13_Ace_A2_Militia_Post_Copt_Conv_01	main_ch02_s13_ace_a2_militia_post_copt_conv	民兵	Oh God, he destroyed the tanks!	天啊，他把坦克都毁了！
+Main_Ch02_S13_Ace_A2_Militia_Post_Copt_Conv_02	main_ch02_s13_ace_a2_militia_post_copt_conv	民兵	Hey, don’t worry. We’ve got more.	嘿，别担心。咱们还有的是。
+Main_Ch02_S13_Ace_A2_Militia_Post_Copt_Conv_03	main_ch02_s13_ace_a2_militia_post_copt_conv	民兵	Yeah, but not here. Not right this second. What if he comes up here!	是啊，可不在这儿。不在眼前。他要是上来了怎么办！
+Main_Ch02_S13_Ace_A2_Militia_Post_Copt_Conv_04	main_ch02_s13_ace_a2_militia_post_copt_conv	民兵	I’m not scared. Let him come. He thinks he’s the big man. He’s not. He’s on the extinction list.	我才不怕。让他来。他以为自己了不起，其实什么都不是。他已经上灭绝名单了。
+Main_Ch02_S13_Ace_A2_Militia_Post_Copt_Conv_05	main_ch02_s13_ace_a2_militia_post_copt_conv	民兵	So what do we do?	那我们怎么办？
+Main_Ch02_S13_Ace_A2_Militia_Post_Copt_Conv_06	main_ch02_s13_ace_a2_militia_post_copt_conv	民兵	We wait.	咱们等。
+Main_Ch02_S13_Ace_A2_Militia_Post_Copt_Conv_07	main_ch02_s13_ace_a2_militia_post_copt_conv	民兵	For what?	等什么？
+Main_Ch02_S13_Ace_A2_Militia_Post_Copt_Conv_08	main_ch02_s13_ace_a2_militia_post_copt_conv	民兵	Orders.	命令。
+Main_Ch02_S13_Ace_A2_Militia_Post_Copt_Conv_09	main_ch02_s13_ace_a2_militia_post_copt_conv	民兵	We’re too exposed here. He’s gonna pick us off one by one just like the others.	我们在这儿太暴露了。他会一个接一个地干掉我们，就跟其他人一样。
+Locations_Ace_Ext_Ch2_Bm_G_Return_Ace2nd_Conv01	locations_ace_ext_ch2_bm_g_return_ace2nd_conv01	蝙蝠侠	These two were lucky. Scarecrow’s forces have murdered the other workers.	这两个人算幸运的。稻草人的手下杀害了其他工人。
+Main_Ch02_Ace_Ext_Ch2_Bm_G_Return_Ace2nd_Conv_02	main_ch02_ace_ext_ch2_bm_g_return_ace2nd_conv	戈登	Bastards.	这帮混蛋。
+Main_Ch02_Ace_Ext_Ch2_Bm_G_Return_Ace2nd_Conv_04	main_ch02_ace_ext_ch2_bm_g_return_ace2nd_conv	蝙蝠侠	Take them back to GCPD but be careful Jim. There’s militia all over Gotham.	带他们回GCPD，但要小心，吉姆。哥谭到处都是民兵。
+Main_Ch02_Ace_Ext_Ch2_Bm_G_Return_Ace2nd_Conv_05	main_ch02_ace_ext_ch2_bm_g_return_ace2nd_conv	戈登	What are you going to do?	你要做什么？
+Main_Ch02_Ace_Ext_Ch2_Bm_G_Return_Ace2nd_Conv_06	main_ch02_ace_ext_ch2_bm_g_return_ace2nd_conv	蝙蝠侠	I’m going to show Crane what happens when he messes with my city.	我要让克莱恩看看，招惹我的城市是什么下场。
+Main_Ch02_Ace_Ext_Ch2_Talk_To_Ace_Wkr_2_01	main_ch02_ace_ext_ch2_talk_to_ace_wkr_2	亚当·布鲁尔	Batman, you’ve gotta stop Scarecrow. If that bomb goes off the fallout will be huge.	蝙蝠侠，你一定要阻止稻草人。那颗炸弹要是爆炸，后果会非常严重。
+Main_Ch02_S14_Ace_A1_Rh_Scarecrow_Asset_01	main_ch02_s14_ace_a1_rh_scarecrow_asset	稻草人	Is the strike team ready?	突击队准备好了吗？
+Main_Ch02_S14_Ace_A1_Rh_Scarecrow_Asset_02	main_ch02_s14_ace_a1_rh_scarecrow_asset	阿卡姆骑士	I’m with them now.	我就在他们旁边。
+Main_Ch02_S14_Ace_A1_Rh_Scarecrow_Asset_03	main_ch02_s14_ace_a1_rh_scarecrow_asset	稻草人	The asset is a crucial element of my plan. Do not disappoint me.	那件“资产”是我计划中至关重要的一环。别让我失望。
+Main_Ch02_S14_Ace_A1_Rh_Scarecrow_Asset_04	main_ch02_s14_ace_a1_rh_scarecrow_asset	阿卡姆骑士	I never disappoint.	我从不让人失望。
+Main_Ch02_S14_Ace_A1_Orac_Bm_Asset_01	main_ch02_s14_ace_a1_orac_bm_asset	神谕	What do you think they’re planning?	你觉得他们在计划什么？
+Main_Ch02_S14_Ace_A1_Orac_Bm_Asset_02	main_ch02_s14_ace_a1_orac_bm_asset	蝙蝠侠	First we need to focus on stopping Scarecrow. Then I’ll deal with the Knight.	我们先集中精力阻止稻草人。然后我再去对付骑士。
+Main_Ch02_Misc_Alf_Bm_Militia_City_2_01	main_ch02_misc_alf_bm_militia_city_2	阿尔弗雷德	Master Bruce, there are militia tanks all over the city. Gotham is overrun.	布鲁斯少爷，全城到处都是民兵的坦克。哥谭已经沦陷了。
+Main_Ch02_Misc_Alf_Bm_Militia_City_2_02	main_ch02_misc_alf_bm_militia_city_2	蝙蝠侠	If I don’t stop Scarecrow’s bomb there’ll be no city to save.	我要是不阻止稻草人的炸弹，就没有城市可救了。
+Main_Ch02_S02_Ace_A1_Bm_Or_Route_Req_01	main_ch02_s02_ace_a1_bm_or_route_req	蝙蝠侠	Oracle, Scarecrow is preparing the bomb in the central mixing chamber. I need a way in and I need it now.	神谕，稻草人正在中央混合室准备炸弹。我需要一条进去的路，现在就要。
+Main_Ch02_S02_Ace_A1_Bm_Or_Route_Req_02	main_ch02_s02_ace_a1_bm_or_route_req	神谕	I’m working on it but I’m gonna need a couple of minutes.	我正在找，但还得要几分钟。
+Main_Ch02_S02_Ace_A1_Bm_Or_Route_Req_03	main_ch02_s02_ace_a1_bm_or_route_req	蝙蝠侠	Find it, Barbara.	找到它，芭芭拉。
+Main_Ch02_S02_Ace_A1_Bm_Or_Route_Req_04	main_ch02_s02_ace_a1_bm_or_route_req	神谕	Patience is a virtue. You’ve heard that, right? Guess not.	耐心是美德。你听过这句话吧？看来没有。
+Scenes_Gauntlet_Oracle_Ch02_S02_Route_Discovered_01	scenes_gauntlet_oracle_ch02_s02_route_discovered	蝙蝠侠	Oracle, I need that route to Scarecrow. We’re running out of time.	神谕，我要那条通往稻草人的路。我们的时间不多了。
+Scenes_Gauntlet_Oracle_Ch02_S02_Route_Discovered_02	scenes_gauntlet_oracle_ch02_s02_route_discovered	神谕	You’re not gonna like this. There’s only one entrance and it’s been sealed from the inside.	你不会喜欢的。入口只有一个，而且已经从里面封死了。
+Scenes_Gauntlet_Oracle_Ch02_S02_Route_Discovered_03	scenes_gauntlet_oracle_ch02_s02_route_discovered	蝙蝠侠	What about the service tunnel?	检修通道呢？
+Scenes_Gauntlet_Oracle_Ch02_S02_Route_Discovered_04	scenes_gauntlet_oracle_ch02_s02_route_discovered	神谕	It runs behind the main wall of the facility. I’ve sent you the location. What are you going to do?	它就在厂房的主墙后面。我把位置发给你了。你打算怎么办？
+Scenes_Gauntlet_Oracle_Ch02_S02_Route_Discovered_05	scenes_gauntlet_oracle_ch02_s02_route_discovered	蝙蝠侠	Improvise…	随机应变……
+Main_Ch02_S14_Ace_A1_Rh_Deployment_3_01	main_ch02_s14_ace_a1_rh_deployment_3	阿卡姆骑士	Aerial Unit C: I want the payload primed and ready to drop. Their army won’t be getting anywhere near this city.	空中C组：我要弹药装填完毕，随时准备投放。他们的军队休想靠近这座城市。
+Main_Ch02_S15_Ace_A3_Or_Drone_Weakness_01	main_ch02_s15_ace_a3_or_drone_weakness	神谕	Batman, I think I’ve found a weakness in the those drone tanks. I’ll investigate and report back soon.	蝙蝠侠，我好像找到那些无人坦克的弱点了。我先查查，很快告诉你。
+Main_Ch02_S15_Ace_A3_Pred_Thug_Intro_01	main_ch02_s15_ace_a3_pred_thug_intro	民兵	You hear that? I think he took out our tanks!	你听见没有？我觉得他把咱们的坦克干掉了！
+Main_Ch02_S15_Ace_A3_Pred_Thug_Intro_02	main_ch02_s15_ace_a3_pred_thug_intro	民兵	Are you sure? Maybe our tanks took out his tank.	你确定？说不定是咱们的坦克干掉了他的坦克。
+Main_Ch02_S15_Ace_A3_Pred_Thug_Intro_04	main_ch02_s15_ace_a3_pred_thug_intro	民兵	What tank? Profile says it’s a car.	什么坦克？档案上写的是车。
+Main_Ch02_S15_Ace_A3_Pred_Thug_Intro_05	main_ch02_s15_ace_a3_pred_thug_intro	民兵	Then why are they saying tank?	那他们干吗说是坦克？
+Main_Ch02_S15_Ace_A3_Pred_Thug_Intro_06	main_ch02_s15_ace_a3_pred_thug_intro	民兵	I dunno. I hear it’s a big car.	我不知道。我听说是辆大车。
+Main_Ch02_S15_Ace_A3_Pred_Thug_Intro_07	main_ch02_s15_ace_a3_pred_thug_intro	民兵	So what now?!	那现在怎么办？！
+Main_Ch02_S15_Ace_A3_Pred_Thug_Intro_08	main_ch02_s15_ace_a3_pred_thug_intro	民兵	Just follow protocols. Don’t let him scare you.	按规程来就行。别让他吓住你。
+Main_Ch02_S15_Ace_A3_Pred_Thug_Intro_09	main_ch02_s15_ace_a3_pred_thug_intro	民兵	But he’s driving a tank!	可他开的是坦克！
+Main_Ch02_S15_Ace_A3_Pred_Thug_Intro_10	main_ch02_s15_ace_a3_pred_thug_intro	民兵	A car!	是车！
+Main_Ch02_S15_Ace_A3_Pred_Thug_Intro_11	main_ch02_s15_ace_a3_pred_thug_intro	民兵	That looks like a tank!	那明明就是坦克！
+Main_Ch02_S15_Ace_A3_Pred_Thug_Intro_12	main_ch02_s15_ace_a3_pred_thug_intro	民兵	We are the finest army ever assembled, whereas he, he is just one man. Let him come at us in his ’tank’. We have hundreds of tanks.	我们是有史以来最精锐的军队，而他，他只有一个人。让他开着他的“坦克”来打我们吧。我们有好几百辆坦克。
+Main_Ch02_S15_Ace_A3_Pred_Thug_Intro_13	main_ch02_s15_ace_a3_pred_thug_intro	民兵	He is one man, we are thousands. He is good. We are better.	他是一个人，我们有好几千。他很强。我们更强。
+Main_Ch02_S15_Ace_A3_Pred_Thug_Intro_14	main_ch02_s15_ace_a3_pred_thug_intro	民兵	Huh. You really did go to the briefings.	哟。你还真去听简报了。
+Scenes_Gauntlet_Gordon_Ch02_Ace_A3_Back_At_Gcpd_01	scenes_gauntlet_gordon_ch02_ace_a3_back_at_gcpd	戈登	Batman, we made it back to the precinct. God knows how. There are tanks everywhere. The bastards must’ve been planning this for weeks.	蝙蝠侠，我们回到警局了。天知道是怎么回来的。到处都是坦克。那帮混蛋肯定计划了好几个星期。
+Scenes_Gauntlet_Gordon_Ch02_Ace_A3_Back_At_Gcpd_02	scenes_gauntlet_gordon_ch02_ace_a3_back_at_gcpd	蝙蝠侠	Dig in and do what you can, Jim. I’ll deal with them as soon as I’ve stopped the explosion.	守住阵地，尽力而为，吉姆。等我阻止了爆炸，就去对付他们。
+Scenes_Gauntlet_Gordon_Ch02_Ace_A3_Back_At_Gcpd_03	scenes_gauntlet_gordon_ch02_ace_a3_back_at_gcpd	戈登	We’re all counting on you Batman. We’ll get through this. I know we will.	我们全指望你了，蝙蝠侠。我们会挺过去的。我知道会的。
+Main_Ch02_Misc_Warnings_01	main_ch02_misc_warnings	阿卡姆骑士	Listen up! Scarecrow tells me the reaction is nearly complete. Final evacuation of this facility will begin in T-minus 30 minutes.	听好了！稻草人告诉我，反应即将完成。30分钟后，开始最后一次撤离。
+Main_Ch02_Misc_Warnings_02	main_ch02_misc_warnings	阿卡姆骑士	All remaining units. Final evacuation in T-minus 20 minutes.	所有剩余单位。距最后一次撤离还有20分钟。
+Main_Ch02_Misc_Warnings_04	main_ch02_misc_warnings	阿卡姆骑士	This is it. All units evacuate the ACE Chemicals facility. I say again, this is the final evacuation order. Anyone left behind will die painfully and afraid. So move it!	时候到了。所有单位撤离ACE化工厂。我再说一遍，这是最后的撤离命令。留下的人会在痛苦和恐惧中死去。所以都给我动起来！
+Main_Ch02_S16_Ace_A3_Briefing_01	main_ch02_s16_ace_a3_briefing	民兵首领	Listen up! I just got the word that phase one is complete.	听好了！我刚接到消息，第一阶段已经完成。
+Main_Ch02_S16_Ace_A3_Briefing_03	main_ch02_s16_ace_a3_briefing	民兵首领	Right now, our client is preparing to engulf this city in a cloud of fear gas. Do not forget your training. Gas masks? Useless. Respirators? Useless. Only two things can keep you safe, men: getting underground or as high as you can above it.	此时此刻，我们的客户正准备用恐惧毒气吞没这座城市。别忘了你们的训练。防毒面具？没用。呼吸器？没用。能保命的只有两个办法，伙计们：要么钻到地下，要么爬得越高越好。
+Main_Ch02_S16_Ace_A3_Briefing_04	main_ch02_s16_ace_a3_briefing	民兵首领	Exposure to toxin causes severe psychosis and, in extreme cases, self-harm. You’ve all got your assigned rendezvous point. So be there, or God help you.	接触毒素会引发严重的精神错乱，极端情况下会自残。你们每个人都有指定的集合点。按时到位，否则就只能求上帝保佑了。
+Main_Ch02_S16_Ace_A3_Briefing_05	main_ch02_s16_ace_a3_briefing	民兵首领	And when you’re there? Sit tight! We’ve got drones on the streets. Watchtowers scanning the skies. All we need to do is babysit this city, and let Arkham Knight and Scarecrow work out a few personal issues with the Bat. Come dawn, every man here gets to enjoy their very generous retirement plan. Got it?	到了以后呢？原地待着！街上有我们的无人机，瞭望塔在扫描天空。我们要做的就是看好这座城市，让阿卡姆骑士和稻草人去跟那只蝙蝠解决一点私人恩怨。等到天亮，在场的每个人都能享受一笔非常丰厚的退休金。明白吗？
+Main_Ch02_S16_Ace_A3_Briefing_06	main_ch02_s16_ace_a3_briefing	民兵	Sir! We heard that a consignment of the fear chemical was moved off-site.	长官！我们听说有一批恐惧毒素被运到厂外去了。
+Main_Ch02_S16_Ace_A3_Briefing_07	main_ch02_s16_ace_a3_briefing	民兵首领	That is correct. Those resources have been assigned to phase 3 of the operation. Any more questions?!	没错。那批物资已经划给行动的第三阶段。还有问题吗？！
+Main_Ch02_S16_Ace_A3_Briefing_08	main_ch02_s16_ace_a3_briefing	民兵首领	No? Good! Now I’m gonna run through this again so we’re all clear.	没有？很好！我再过一遍，确保大家都清楚。
+Main_Ch02_S16_Ace_A3_Rh_Deployment_4_02	main_ch02_s16_ace_a3_rh_deployment_4	阿卡姆骑士	All remaining units, rendezvous at the staging ground on the west island. Now!	所有剩余单位，到西岛的集结地会合。马上！
+Main_Ch02_S16_Ace_A3_Rh_Deployment_4_01	main_ch02_s16_ace_a3_rh_deployment_4	阿卡姆骑士	You’ve done good work tonight, people. Gotham is ours.	你们今晚干得漂亮，各位。哥谭是我们的了。
+Main_Ch02_S18_Ace_A4_Blastradius_Bm_Enters_01	main_ch02_s18_ace_a4_blastradius_bm_enters	稻草人	Gentleman, tonight is the night that Gotham changes forever. The night it becomes a wasteland of nightmares, a forsaken symbol of Batman’s failure, a monument to fear.	先生们，今晚，哥谭将永远改变。今晚，它将化为一片噩梦的荒原，一个被遗弃的、象征蝙蝠侠失败的标志，一座恐惧的纪念碑。
+Main_Ch02_S18_Ace_A4_Blastradius_Bm_Enters_02	main_ch02_s18_ace_a4_blastradius_bm_enters	稻草人	But more than that: we’re about to turn Gotham into the epicenter of a blast that will transform the entire Eastern coast of America into MY domain.	但还不止于此：我们即将让哥谭成为爆炸的中心，把整个美国东海岸变成我的领地。
+Main_Ch02_S18_Ace_A4_Blastradius_Level_1_01	main_ch02_s18_ace_a4_blastradius_level_1	ACE电脑	Emergency. Blast radius is at 23 miles and rising.	紧急情况。爆炸半径23英里，仍在扩大。
+Main_Ch02_S18_Ace_A4_Blastradius_Level_1_02	main_ch02_s18_ace_a4_blastradius_level_1	稻草人	Need I remind you that we are on a tight schedule here? Gotham is going to pay for what its ’savior’ did to me.	还需要我提醒你们时间紧迫吗？哥谭将为它的“救世主”对我所做的一切付出代价。
+Main_Ch02_S18_Ace_A4_Blastradius_Level_2_01	main_ch02_s18_ace_a4_blastradius_level_2	ACE电脑	Emergency. Blast radius is at 31 miles and rising.	紧急情况。爆炸半径31英里，仍在扩大。
+Main_Ch02_S18_Ace_A4_Blastradius_Level_2_02	main_ch02_s18_ace_a4_blastradius_level_2	稻草人	You each have been given a task. Complete that task and pray that you will not experience my fear toxin first hand. |The people of Gotham can run all they like, but they will not avoid their fate.	你们每个人都领到了任务。完成它，然后祈祷自己不会亲身体验我的恐惧毒素吧。|哥谭人尽管逃，但他们逃不过自己的命运。
+Main_Ch02_S18_Ace_A4_Blastradius_Level_3_01	main_ch02_s18_ace_a4_blastradius_level_3	ACE电脑	Emergency. Blast radius is at 46 miles and rising.	紧急情况。爆炸半径46英里，仍在扩大。
+Main_Ch02_S18_Ace_A4_Blastradius_Level_3_02	main_ch02_s18_ace_a4_blastradius_level_3	稻草人	Each element you carry is vital to my plan. My toxin’s design has been perfected over years of clinical trials. |The speed at which it enters the bloodstream is matched only by the ferocity with which it takes hold.	你们搬运的每一种成分，对我的计划都至关重要。我的毒素经过多年临床试验，配方已臻完美。|它进入血液有多快，发作起来就有多猛烈。
+Main_Ch02_S18_Ace_A4_Blastradius_Level_3_03	main_ch02_s18_ace_a4_blastradius_level_3	稻草人	Once released into the atmosphere, the gas cloud will cover the entire Eastern seaboard. From there it has the potential to reach the farthest corners of the continent. |An entire nation gripped by fear. By my estimates, the fallout will last for a century or more.	一旦释放到大气中，毒气云将覆盖整个东海岸。从那里，它可能蔓延到这片大陆最遥远的角落。|整个国家都将被恐惧攫住。据我估计，余毒会持续一个世纪，甚至更久。
+Main_Ch02_S18_Ace_A4_Blastradius_Level_4_01	main_ch02_s18_ace_a4_blastradius_level_4	ACE电脑	Emergency. Blast radius is at 86 miles and rising.	紧急情况。爆炸半径86英里，仍在扩大。
+Main_Ch02_S18_Ace_A4_Blastradius_Level_4_02	main_ch02_s18_ace_a4_blastradius_level_4	稻草人	"Right now, there are lingering questions in each of you. The presence of the toxin is twisting the knife of doubt. You can’t stop thinking, “Have I been exposed?"". |Perhaps you believe those suits will protect you… they won’t. Nobody can protect you from the terror I am about to unleash. Nobody but me."	此刻，你们每个人心里都有疑问挥之不去。毒素近在咫尺，怀疑就像刀子在搅动。你们忍不住一直想：“我是不是已经中毒了？”|也许你们相信那些防护服能保护自己……不能。没有人能保护你们免受我即将释放的恐惧。除了我。
+Main_Ch02_S18_Ace_A4_Blastradius_Level_5_01	main_ch02_s18_ace_a4_blastradius_level_5	ACE电脑	Emergency. Blast radius is at 152 miles and rising.	紧急情况。爆炸半径152英里，仍在扩大。
+Main_Ch02_S18_Ace_A4_Blastradius_Level_5_02	main_ch02_s18_ace_a4_blastradius_level_5	稻草人	When we reach critical mass, my device will detonate covering the entire state in a blanket of fear. If its gods have not yet forsaken it, they will. They too will scream, and claw, and kill each other to survive what they shall see. |My toxin will defeat the strongest of minds. It will tear down defenses and twist their realities until the only thing they know to be true, is me. Their king. A king of fear.	等达到临界质量，我的装置就会引爆，用恐惧笼罩整个州。如果诸神还没有抛弃它，很快也会的。他们看见那一切，也会为了活命而尖叫、抓挠、自相残杀。|我的毒素能击败最坚强的心智。它会摧毁防线，扭曲现实，直到他们唯一知道的真实，就是我。他们的王。恐惧之王。
+Main_Ch02_S18_Ace_A4_Blastradius_Level_6_01	main_ch02_s18_ace_a4_blastradius_level_6	ACE电脑	Emergency. Blast radius is at 253 miles and rising.	紧急情况。爆炸半径253英里，仍在扩大。
+Main_Ch02_S18_Ace_A4_Sc_Room_Clear_01	main_ch02_s18_ace_a4_sc_room_clear	稻草人	It appears that the flow of chemicals has stopped, which can only mean that you are here, Batman. I’ve been looking forward to seeing you again.	化学品似乎停止流动了，那只可能是因为你来了，蝙蝠侠。我一直盼着与你重逢。
+Main_Ch02_S18_Ace_A4_Sc_Come_In_Bm_01	main_ch02_s18_ace_a4_sc_come_in_bm	稻草人	I know you are out there. The door is open.	我知道你在外面。门没锁。
+Scenes_Ch02_Mixing_Chamber_02	scenes_ch02_mixing_chamber	稻草人	Do you really think you’ve won?	你真以为你赢了吗？
+Scenes_Ch02_Mixing_Chamber_04	scenes_ch02_mixing_chamber	稻草人	Fear makes you predictable.	恐惧让你变得容易预测。
+Scenes_Ch02_Mixing_Chamber_04b	scenes_ch02_mixing_chamber	稻草人	I am in complete control.	一切都在我的掌控之中。
+Scenes_Ch02_Mixing_Chamber_04c	scenes_ch02_mixing_chamber	蝙蝠侠	How do I shut it down!?	我怎么把它关掉？！
+Scenes_Ch02_Mixing_Chamber_05	scenes_ch02_mixing_chamber	稻草人	Let me go, or she dies.	放我走，不然她就得死。
+Scenes_Ch02_Mixing_Chamber_06	scenes_ch02_mixing_chamber	蝙蝠侠	What are you talking about?	你在说什么？
+Scenes_Ch02_Mixing_Chamber_07	scenes_ch02_mixing_chamber	稻草人	Barbara Gordon.	芭芭拉·戈登。
+Scenes_Ch02_Mixing_Chamber_08	scenes_ch02_mixing_chamber	神谕	Have you found him?	你找到他了吗？
+Scenes_Ch02_Mixing_Chamber_09	scenes_ch02_mixing_chamber	蝙蝠侠	Get out of there! Now!	离开那儿！马上！
+Scenes_Ch02_Mixing_Chamber_10	scenes_ch02_mixing_chamber	神谕	Relax. No one knows I’m here.	别紧张。没人知道我在这儿。
+Scenes_Ch02_Mixing_Chamber_11	scenes_ch02_mixing_chamber	稻草人	Nothing hurts like losing one of the family, knowing that there is no one to blame but yourself.	什么都比不上失去家人的痛，何况你知道，除了自己，没有别人可怪。
+Main_Ch02_S20_Ace_A4_Bm_Alf_Post_Sc_01	main_ch02_s20_ace_a4_bm_alf_post_sc	蝙蝠侠	Alfred?	阿尔弗雷德？
+Main_Ch02_S20_Ace_A4_Bm_Alf_Post_Sc_02	main_ch02_s20_ace_a4_bm_alf_post_sc	阿尔弗雷德	I heard what that maniac said to you, sir. I’ve been trying to contact Miss Gordon, unfortunately with no success.	那个疯子对您说的话，我都听到了，先生。我一直在联系戈登小姐，可惜没有成功。
+Main_Ch02_S20_Ace_A4_Bm_Alf_Post_Sc_03	main_ch02_s20_ace_a4_bm_alf_post_sc	蝙蝠侠	Keep trying.	继续联系。
+Main_Ch02_S20_Ace_A4_Post_Sc_Bm_Alf_Part2_01	main_ch02_s20_ace_a4_post_sc_bm_alf_part2	ACE电脑	Preparing Neutralizing agent.	正在准备中和剂。
+Main_Ch02_S20_Ace_A4_Post_Sc_Bm_Alf_Part2_02	main_ch02_s20_ace_a4_post_sc_bm_alf_part2	阿尔弗雷德	What are you doing?! It’s too late. You can’t stop it!	您在做什么？！太迟了。您阻止不了它的！
+Main_Ch02_S20_Ace_A4_Post_Sc_Bm_Alf_Part2_03	main_ch02_s20_ace_a4_post_sc_bm_alf_part2	蝙蝠侠	I know. I’m not trying to stop it. But I can reduce the blast radius.	我知道。我不是要阻止它。但我能缩小爆炸半径。
+Main_Ch02_S20_Ace_A4_Post_Sc_Bm_Alf_Part2_04	main_ch02_s20_ace_a4_post_sc_bm_alf_part2	阿尔弗雷德	And what will happen to you?	那您会怎么样？
+Main_Ch02_S20_Ace_A4_Post_Sc_Bm_Alf_Part2_05	main_ch02_s20_ace_a4_post_sc_bm_alf_part2	蝙蝠侠	That doesn’t matter. Find her, Alfred.	那不重要。找到她，阿尔弗雷德。
+Main_Ch02_S20_Ace_A4_Post_Sc_Bm_Alf_Part2_06	main_ch02_s20_ace_a4_post_sc_bm_alf_part2	ACE电脑	Neutralizing agent deployed.	中和剂已注入。
+Main_Ch02_S20_Ace_A4_Post_Sc_Bm_Alf_Part3_01	main_ch02_s20_ace_a4_post_sc_bm_alf_part3	蝙蝠侠	These canisters are highly volatile. I’m going to have to move slowly… be very careful.	这些罐子非常不稳定。我得慢慢移动……千万小心。
+Main_Ch02_S20_Ace_A4_Post_Sc_Bm_Alf_Part3_02	main_ch02_s20_ace_a4_post_sc_bm_alf_part3	阿尔弗雷德	Sir, I urge you to reconsider, evacuate now! If you’re caught in that blast you will die!	先生，我恳求您再考虑考虑，马上撤离！要是困在爆炸里，您会没命的！
+Main_Ch02_S20_Ace_A4_Post_Sc_Bm_Alf_Part3_03	main_ch02_s20_ace_a4_post_sc_bm_alf_part3	蝙蝠侠	There’s no other way, Alfred.	没有别的办法了，阿尔弗雷德。
+Main_Ch02_S20_Ace_A4_Post_Sc_Bm_Alf_Part3_04	main_ch02_s20_ace_a4_post_sc_bm_alf_part3	阿尔弗雷德	There’s always a way, sir. Please…	总会有办法的，先生。求您了……
+Main_Ch02_S20_Ace_A4_Post_Sc_Bm_Alf_Part4_01	main_ch02_s20_ace_a4_post_sc_bm_alf_part4	ACE电脑	Neutralizing agent deployed. Blast radius reduced by 25 percent.	中和剂已注入。爆炸半径减少25%。
+Main_Ch02_S20_Ace_A4_Post_Sc_Bm_Alf_Part4_02	main_ch02_s20_ace_a4_post_sc_bm_alf_part4	蝙蝠侠	Where is she, Alfred?	她在哪儿，阿尔弗雷德？
+Main_Ch02_S20_Ace_A4_Post_Sc_Bm_Alf_Part4_03	main_ch02_s20_ace_a4_post_sc_bm_alf_part4	阿尔弗雷德	I have no idea.	我不知道。
+Main_Ch02_S20_Ace_A4_Post_Sc_Bm_Alf_Part4_04	main_ch02_s20_ace_a4_post_sc_bm_alf_part4	蝙蝠侠	It’s my fault they took her.	他们抓走她，都是我的错。
+Main_Ch02_S20_Ace_A4_Post_Sc_Bm_Alf_Part4_05	main_ch02_s20_ace_a4_post_sc_bm_alf_part4	阿尔弗雷德	She was aware of the risks, Master Bruce. She’ll be as angry as you are that she’s allowed this to happen.	她清楚其中的风险，布鲁斯少爷。出了这种事，她也会跟您一样生自己的气。
+Main_Ch02_S20_Ace_A4_Post_Sc_Bm_Alf_Part4_B_01	main_ch02_s20_ace_a4_post_sc_bm_alf_part4_b	阿尔弗雷德	Sir, listen to me. Don’t you see? This is what he wants. Without you, Gotham will be at his mercy. You cannot let him win!	先生，听我说。您还不明白吗？这正是他想要的。没有您，哥谭就任他摆布了。您不能让他赢！
+Main_Ch02_S20_Ace_A4_Post_Sc_Bm_Alf_Part5_01	main_ch02_s20_ace_a4_post_sc_bm_alf_part5	ACE电脑	Neutralizing agent deployed. Blast radius reduced by 50 percent.	中和剂已注入。爆炸半径减少50%。
+Main_Ch02_S20_Ace_A4_Post_Sc_Bm_Alf_Part5_02	main_ch02_s20_ace_a4_post_sc_bm_alf_part5	阿尔弗雷德	I’m monitoring that facility. You’re out of time. I’m begging you. Leave now.	我正在监测那座工厂。您没有时间了。我求求您。马上离开。
+Main_Ch02_S20_Ace_A4_Post_Sc_Bm_Alf_Part5_03	main_ch02_s20_ace_a4_post_sc_bm_alf_part5	蝙蝠侠	It’s what you taught me. Do the right thing. That’s all that matters.	这是你教我的。做正确的事。别的都不重要。
+Main_Ch02_S20_Ace_A4_Post_Sc_Bm_Alf_Part5_06	main_ch02_s20_ace_a4_post_sc_bm_alf_part5	阿尔弗雷德	Master Bruce, I implore you! You must get out of there. If this is about Miss Gordon, you cannot blame yourself for what’s happened. Save yourself before it’s too late…	布鲁斯少爷，我恳求您！您必须离开那儿。如果是因为戈登小姐，已经发生的事，您不能怪自己。趁还来得及，救救您自己吧……
+Main_Ch02_S20_Ace_A4_Post_Sc_Bm_Alf_Part5_07	main_ch02_s20_ace_a4_post_sc_bm_alf_part5	蝙蝠侠	Goodbye, Alfred.	永别了，阿尔弗雷德。
+Main_Ch02_S20_Ace_A4_Post_Sc_Bm_Alf_Part6_01	main_ch02_s20_ace_a4_post_sc_bm_alf_part6	ACE电脑	Neutralizing agent deployed. Blast radius increased by ONE THOUSAND percent.	中和剂已注入。爆炸半径增加，百分之，一千。
+Main_Ch02_S20_Ace_A4_Post_Sc_Bm_Alf_Part7_01	main_ch02_s20_ace_a4_post_sc_bm_alf_part7	小丑	Miss me?	想我了吗？
+Main_Ch02_S22_Roof_Voicerec_01	main_ch02_s22_roof_voicerec	戈登	Great. How the hell am I supposed to get in?	好极了。那我到底该怎么进去？
+Main_Ch02_S22_Roof_Voicerec_02	main_ch02_s22_roof_voicerec	蝙蝠电脑	VOICE PATTERN ANALYZED. IDENTIFICATION CONFIRMED.	声纹分析完毕。身份已确认。
+Main_Ch02_S22_Roof_Voicerec_03	main_ch02_s22_roof_voicerec	蝙蝠电脑	WELCOME, COMMISSIONER GORDON.	欢迎您，戈登局长。
+Main_Ch02_S22_Roof_Voicerec_04	main_ch02_s22_roof_voicerec	戈登	Unbelievable.	真是难以置信。
+Main_Ch02_S18_Film_B1_Gordon_Thought_01	main_ch02_s18_film_b1_gordon_thought	戈登	What the hell is this place…?	这是什么鬼地方……？
+Main_Ch02_S18_Film_B1_Bell_Intro_01	main_ch02_s18_film_b1_bell_intro	蝙蝠侠	Christina Bell, an executive at Queen Industries. She was exposed to Joker’s blood during a transfusion following a miscarriage.	克里斯蒂娜·贝尔，奎恩工业的高管。她流产后接受输血，接触到了小丑的血液。
+Main_Ch02_S18_Film_B1_Bell_01	main_ch02_s18_film_b1_bell	蝙蝠侠	Three weeks after the transfusion, Christina returned to work and entered the boardroom for a monthly meeting of shareholders, only to find her seat had been taken.	输血三周后，克里斯蒂娜回到公司上班，走进董事会会议室参加每月的股东会议，却发现自己的位子被人占了。
+Main_Ch02_S18_Film_B1_Bell_02	main_ch02_s18_film_b1_bell	蝙蝠侠	All eleven men in the room were found with their throats slit and smiles carved into their faces. When confronted with her crimes, Christina merely laughed.	会议室里的十一个人全部被割喉，脸上刻着笑容。面对自己的罪行，克里斯蒂娜只是大笑。
+Main_Ch02_S18_Film_B1_Bell_03	main_ch02_s18_film_b1_bell	蝙蝠侠	She appears to have taken on the more extreme aspects of Joker’s personality and since her incarceration she has displayed signs of Stockholm syndrome.	她似乎继承了小丑性格中比较极端的部分，被关押以来，还表现出斯德哥尔摩综合征的迹象。
+Main_Ch02_S18_Film_B1_Bell_Talk_To_G_01	main_ch02_s18_film_b1_bell_talk_to_g	克里斯蒂娜·贝尔	Miss me already, Bats? Oh, it’s you. Commissioner Boredom. What have you done with my soul mate? If you try to come between us I’ll carve you a smile so wide your head falls off.	这么快就想我了，蝙蝠仔？哦，是你啊。无聊局长。你把我的灵魂伴侣怎么样了？你要是敢插到我们中间，我就给你刻一个大大的笑容，大到你的脑袋掉下来。
+Main_Ch02_S18_Film_B1_Boxer_Intro_01	main_ch02_s18_film_b1_boxer_intro	蝙蝠侠	Albert King, AKA the Gotham Goliath; retired prize fighter and the second new victim of Joker’s blood.	阿尔伯特·金，绰号“哥谭歌利亚”，退役职业拳击手，小丑血液的第二名新受害者。
+Main_Ch02_S18_Film_B1_Boxer_01	main_ch02_s18_film_b1_boxer	蝙蝠侠	Gotham General failed to accurately record a series of transfusions.	哥谭综合医院有一系列输血记录不准确。
+Main_Ch02_S18_Film_B1_Boxer_02	main_ch02_s18_film_b1_boxer	蝙蝠侠	During a routine procedure, King was infected with blood from the Arkham City batch.	在一次常规治疗中，金感染了来自阿卡姆之城那一批的血液。
+Main_Ch02_S18_Film_B1_Boxer_03	main_ch02_s18_film_b1_boxer	蝙蝠侠	After returning home, 3 members of his immediate family were hospitalized when King forced each of them into an arm wrestling contest; the losers of which had their arms ripped from their bodies.	回家以后，他的三名直系亲属被送进医院。金强迫他们一个个跟他掰手腕，输的人，胳膊被从身上活活扯了下来。
+Main_Ch02_S18_Film_B1_Boxer_04	main_ch02_s18_film_b1_boxer	蝙蝠侠	By the time I’d caught up with him, King had smeared blood across his face in order to create a hideous Joker smile.	等我追上他的时候，金已经用血在脸上抹出了一个骇人的小丑笑脸。
+Main_Ch02_S18_Film_B1_Boxer_Talk_To_G_01	main_ch02_s18_film_b1_boxer_talk_to_g	阿尔伯特·金	What do you want, pig? Comin’ in here, eyeballin’ me. You think you can police me?! Nobody polices the Goliath!	你想干吗，条子？跑到这儿来盯着我看。你以为你管得了我？！谁也管不了歌利亚！
+Main_Ch02_S18_Film_B1_Charisma_Intro_01	main_ch02_s18_film_b1_charisma_intro	蝙蝠侠	Jonathan Browne, AKA Johnny Charisma; the self-proclaimed messiah of entertainment.	乔纳森·布朗，艺名约翰尼·卡里斯玛，自封为娱乐界的救世主。
+Main_Ch02_S22_Patient_Notes_Charisma_01	main_ch02_s22_patient_notes_charisma	蝙蝠侠	Infection first diagnosed 4 weeks ago after coming off stage and beating a groupie into a coma. As far as the rest of the world is concerned he is attending rehab in an exclusive clinic.	四周前首次确诊感染，当时他下台后把一名女歌迷打到昏迷。在外界看来，他正在一家高级诊所戒毒。
+Main_Ch02_S22_Patient_Notes_Charisma_02	main_ch02_s22_patient_notes_charisma	蝙蝠侠	It would appear that the infection has amplified a not inconsiderable ego into something far greater.	感染似乎把他本来就不小的自负，放大到了远超从前的地步。
+Main_Ch02_S22_Patient_Notes_Charisma_03	main_ch02_s22_patient_notes_charisma	蝙蝠侠	Current projections indicate that the infection will be at maximum levels within 48 hours.	按目前的推算，感染程度将在48小时内达到顶峰。
+Main_Ch02_S18_Film_B1_Charisma_Talk_To_G_02	main_ch02_s18_film_b1_charisma_talk_to_g	约翰尼·卡里斯玛	Oh, oh, oh, don’t tell me. Don’t tell me! You are the police commissioner! Your face was on that billboard they replaced with mine! What are you waiting for, old timer? Johnny C doesn’t do requests.	哦，哦，哦，别告诉我。别告诉我！你是警察局长！那块广告牌上原来是你的脸，后来他们换成了我的！你还等什么，老头子？约翰尼·C可不接受点歌。
+Main_Ch02_S18_Film_B1_Henry_Intro_01	main_ch02_s18_film_b1_henry_intro	蝙蝠侠	Henry Adams. Current headmaster of the McCallum Academy, one of Gotham’s most prestigious schools.	亨利·亚当斯。麦卡伦学院现任校长，那是哥谭最负盛名的学校之一。
+Main_Ch02_S18_Film_B1_Henry_01	main_ch02_s18_film_b1_henry	蝙蝠侠	Henry Adams is an anomaly. He has been infected the longest having received a blood transfusion following a successful hip replacement operation.	亨利·亚当斯是个异数。他做了髋关节置换手术，手术很成功，术后接受了输血，是感染时间最长的一个。
+Main_Ch02_S18_Film_B1_Henry_02	main_ch02_s18_film_b1_henry	蝙蝠侠	After returning to work, staff reported that he had changed for the better, having become both calmer and more friendly.	回去上班以后，同事们说他变得比以前好了，更平和，也更友善。
+Main_Ch02_S18_Film_B1_Henry_03	main_ch02_s18_film_b1_henry	蝙蝠侠	When I approached Henry after learning of his transfusion, he refused to be taken into care and had to be forcibly detained. I believe that if there is a cure to this affliction, it will be found in Henry.	得知他输过血以后，我找到了亨利，他拒绝接受看护，只能强行扣留。如果这种病有药可治，我相信答案就在亨利身上。
+Main_Ch02_S18_Film_B1_Henry_Talk_To_G_01	main_ch02_s18_film_b1_henry_talk_to_g	亨利·亚当斯	Commissioner! Thank God. You have to get me out of here. They’ve locked me up, running tests like I’m some kind of guinea pig. There’s nothing wrong with me!	局长！谢天谢地。你一定要把我弄出去。他们把我关起来，不停地做测试，好像我是只小白鼠。我根本没病！
+Main_Ch02_S18_Film_B1_Flashback_Intro_00	main_ch02_s18_film_b1_flashback_intro	戈登	Batman?	蝙蝠侠？
+Main_Ch02_S18_Film_B1_Flashback_Intro_01	main_ch02_s18_film_b1_flashback_intro	蝙蝠侠	I’m glad you came, Jim. You need to see this.	你来了就好，吉姆。你得看看这个。
+Scenes_Ch02_Gordon_Flashback_01	scenes_ch02_gordon_flashback	戈登	What is this place? Who are these people?	这是什么地方？这些人是谁？
+Scenes_Ch02_Gordon_Flashback_02	scenes_ch02_gordon_flashback	蝙蝠侠	Before it killed him, Joker sent his infected blood out to all the hospitals in the state.	小丑死于自己的血之前，把感染的血液送到了全州的医院。
+Scenes_Ch02_Gordon_Flashback_03	scenes_ch02_gordon_flashback	戈登	I know. We tracked it all down.	我知道。我们全都追回来了。
+Scenes_Ch02_Gordon_Flashback_04	scenes_ch02_gordon_flashback	蝙蝠侠	We missed some.	我们漏了一些。
+Scenes_Ch02_Gordon_Flashback_05	scenes_ch02_gordon_flashback	戈登	How?	怎么会？
+Scenes_Ch02_Gordon_Flashback_06	scenes_ch02_gordon_flashback	蝙蝠侠	Hospital errors. Transfusions that went unrecorded. Five people were affected; untreated, the blood’s gestated too long. It’s altering them. They’re becoming-	医院的失误。有几次输血没有记录。五个人受了影响；没有治疗，血液潜伏得太久了。它在改变他们。他们正在变成……
+Scenes_Ch02_Gordon_Flashback_07	scenes_ch02_gordon_flashback	戈登	Joker… my God.	小丑……我的天。
+Scenes_Ch02_Gordon_Flashback_08	scenes_ch02_gordon_flashback	蝙蝠侠	It’s a form of Creutzfeldt-Jakob disease, but mutated beyond anything on medical record.	这是克雅氏病的一种，但变异程度超出了任何医学记录。
+Scenes_Ch02_Gordon_Flashback_09	scenes_ch02_gordon_flashback	戈登	What about that one? He doesn’t look like the others.	那个呢？他看着跟别人不一样。
+Scenes_Ch02_Gordon_Flashback_10	scenes_ch02_gordon_flashback	蝙蝠侠	Henry Adams. He’s been infected the longest but he’s symptomless, immune to Joker’s blood. I’ve got Robin running tests to find out why. One thing’s for certain:	亨利·亚当斯。他感染的时间最长，却没有症状，对小丑的血免疫。我让罗宾做测试，查明原因。有一点可以肯定：
+Scenes_Ch02_Gordon_Flashback_10b	scenes_ch02_gordon_flashback	蝙蝠侠	Henry’s the key to all this.	亨利是这一切的关键。
+Scenes_Ch02_Gordon_Flashback_11	scenes_ch02_gordon_flashback	亨利·亚当斯	I’ve co-operated. I’ve done everything you asked. You said it would only take a few days!	我很配合了。你们要我做的，我都做了。你说只要几天就好的！
+Scenes_Ch02_Gordon_Flashback_12	scenes_ch02_gordon_flashback	戈登	You can’t hold him here against his will.	你不能违背他的意愿，把他关在这儿。
+Scenes_Ch02_Gordon_Flashback_13	scenes_ch02_gordon_flashback	蝙蝠侠	We’re close, Jim. We can’t let him go until we save the others.	我们就快成功了，吉姆。救出其他人之前，我们不能放他走。
+Scenes_Ch02_Gordon_Flashback_14	scenes_ch02_gordon_flashback	戈登	Wait, you said five. I only count four. There’s one missing.	等等，你说有五个。我只看到四个。还少一个。
+Scenes_Ch02_Gordon_Flashback_15	scenes_ch02_gordon_flashback	蝙蝠侠	He’ll be here soon.	他很快就会来的。
+Main_Ch02_S20_Ace_A4_Post_Sc_Outro_01	main_ch02_s20_ace_a4_post_sc_outro	小丑	Bruuuuuuuuuuuce. Bruuuuuuuuce. Can you hear me, Bruce?	布鲁鲁鲁鲁鲁斯。布鲁鲁鲁斯。你能听见我吗，布鲁斯？
+Main_Ch02_S20_Ace_A4_Post_Sc_Outro_02	main_ch02_s20_ace_a4_post_sc_outro	小丑	Oh, don’t act all surprised, Bats. You knew this was going to happen sooner or later. Me, stuck deep inside you.	哦，别装得那么惊讶嘛，蝙蝠仔。你早知道会有这么一天的。我，困在你的身体深处。
+Main_Ch02_S20_Ace_A4_Post_Sc_Outro_03	main_ch02_s20_ace_a4_post_sc_outro	小丑	Together we are going to give this city what it deserves. A new Batman. A better Batman. A darker, more- Well, we can come back to this later.	咱们俩一起，把这座城市应得的给它。一个新的蝙蝠侠。一个更好的蝙蝠侠。一个更黑暗、更……好吧，这个以后再聊。
+Main_Ch02_S20_Ace_A4_Post_Sc_Outro_05	main_ch02_s20_ace_a4_post_sc_outro	小丑	First, we need to agree on some priorities. Sure, you’ve saved the city by reducing the blast, but ACE Chemicals is still about to explode. You need to start looking out for yourself.	首先，咱们得商量商量轻重缓急。没错，你缩小了爆炸，救了这座城市，可ACE化工厂还是马上要炸。你该开始为自己着想了。
+Main_Ch02_S20_Ace_A4_Post_Sc_Outro_06	main_ch02_s20_ace_a4_post_sc_outro	小丑	After all, you’re brooding for two now.	毕竟，你现在可是一个人愁眉苦脸，顶两个人的份。
+Main_Ch02_S20_Ace_A4_Jk_Bm_Interacts_01	main_ch02_s20_ace_a4_jk_bm_interacts	小丑	Yes, I’m really here, and no, you can’t kill me again. I’m playing for keeps this time.	对，我真的在这儿，还有，不行，你不能再杀我一次。这回我可是来真的。
+Main_Ch02_S20_Ace_A4_Jk_Bm_Winches_Wall_01	main_ch02_s20_ace_a4_jk_bm_winches_wall	小丑	Oh Bats, I’ve missed you. All the subtlety and nuance of a napalm enema.	哦，蝙蝠仔，我真想你。你办起事来，就跟拿凝固汽油灌肠一样细腻含蓄。
+Main_Ch02_S12_Ace_B2_Seq_Rescue_First_Acetech_01	main_ch02_s12_ace_b2_seq_rescue_first_acetech	蝙蝠侠	You’re safe now.	你安全了。
+Main_Ch02_S12_Ace_B2_Seq_Rescue_First_Acetech_02	main_ch02_s12_ace_b2_seq_rescue_first_acetech	亚当·布鲁尔	You don’t know the half of it, Batman.	你不知道事情有多严重，蝙蝠侠。
+Main_Ch02_S12_Ace_B2_Seq_Rescue_First_Acetech_03	main_ch02_s12_ace_b2_seq_rescue_first_acetech	蝙蝠侠	Stay calm and tell me what you know.	冷静，把你知道的告诉我。
+Main_Ch02_S12_Ace_B2_Seq_Rescue_First_Acetech_04	main_ch02_s12_ace_b2_seq_rescue_first_acetech	亚当·布鲁尔	They’ve been running the plant for hours. They brought in trucks, weapons, soldiers, shipments of hazardous materials. They knew exactly what they were doing.	他们开着这座工厂运转了好几个小时。他们带来了卡车、武器、士兵，还有一批批危险品。他们很清楚自己在干什么。
+Main_Ch02_S12_Ace_B2_Seq_Rescue_First_Acetech_05	main_ch02_s12_ace_b2_seq_rescue_first_acetech	蝙蝠侠	He’s producing his toxin on a massive scale.	他在大规模生产毒素。
+Main_Ch02_S12_Ace_B2_Seq_Rescue_First_Acetech_06	main_ch02_s12_ace_b2_seq_rescue_first_acetech	亚当·布鲁尔	It’s bad. Real bad. We’re talking about a gas cloud that could cover the entire Eastern seaboard.	很糟。非常糟。那可是一团能覆盖整个东海岸的毒气云。
+Main_Ch02_S12_Ace_B2_Seq_Rescue_First_Acetech_07	main_ch02_s12_ace_b2_seq_rescue_first_acetech	蝙蝠侠	Where do I find Scarecrow?	稻草人在哪儿？
+Main_Ch02_S12_Ace_B2_Seq_Rescue_First_Acetech_08	main_ch02_s12_ace_b2_seq_rescue_first_acetech	亚当·布鲁尔	I… I got no idea. All I know is he’s moving ahead with his plan and he’s got a whole freakin’ army backing him up. We’re screwed, Batman.	我……我不知道。我只知道他在推进自己的计划，背后还有一整支该死的军队撑腰。我们完了，蝙蝠侠。
+Main_Ch02_S12_Ace_B2_Seq_Rescue_First_Acetech_09	main_ch02_s12_ace_b2_seq_rescue_first_acetech	蝙蝠侠	I’ll stop him, but first I’m getting you out of here. Get to the elevator.	我会阻止他，但首先我要把你弄出去。去电梯那儿。
+Main_Ch02_S07_Ace_B1_Seq_Rescue_Second_01	main_ch02_s07_ace_b1_seq_rescue_second	蝙蝠侠	It’s ok. You’re safe.	没事了。你安全了。
+Main_Ch02_S07_Ace_B1_Seq_Rescue_Second_02	main_ch02_s07_ace_b1_seq_rescue_second	马克·张	You’re too late. We’re both already dead. You know about the bomb he’s building, right?	你来晚了。我们俩都已经是死人了。你知道他在造炸弹吧？
+Main_Ch02_S07_Ace_B1_Seq_Rescue_Second_03	main_ch02_s07_ace_b1_seq_rescue_second	蝙蝠侠	Where is he?	他在哪儿？
+Main_Ch02_S07_Ace_B1_Seq_Rescue_Second_04	main_ch02_s07_ace_b1_seq_rescue_second	马克·张	I heard ’em saying he’s in the central mixing chamber. You know what that means…	我听他们说，他在中央混合室。你知道那意味着什么……
+Main_Ch02_S07_Ace_B1_Seq_Rescue_Second_05	main_ch02_s07_ace_b1_seq_rescue_second	蝙蝠侠	He’s getting ready to release the toxin.	他准备释放毒素了。
+Main_Ch02_S07_Ace_B1_Seq_Rescue_Second_06	main_ch02_s07_ace_b1_seq_rescue_second	马克·张	I’ve seen what that stuff does to people… if that gas gets out there it will be chaos.	我见过那玩意儿对人的作用……那毒气要是泄漏出去，会天下大乱的。
+Main_Ch02_S07_Ace_B1_Seq_Rescue_Second_07	main_ch02_s07_ace_b1_seq_rescue_second	蝙蝠侠	I won’t let that happen. Wait by the Batmobile. I’ll get you out of here.	我不会让那种事发生。到蝙蝠车旁边等着。我带你出去。
+Main_Ch02_Misc_Dead_Worker_Last_01	main_ch02_misc_dead_worker_last	蝙蝠侠	That was the last one. Three more innocents dead at the hands of these maniacs.	这是最后一个了。又有三个无辜的人死在这帮疯子手里。
+Main_Ch02_Misc_Dead_Worker_Last_02	main_ch02_misc_dead_worker_last	神谕	This wasn’t your fault. You’re doing everything you can.	这不是你的错。你已经尽力了。
+Main_Ch02_Misc_Dead_Worker_Last_03	main_ch02_misc_dead_worker_last	蝙蝠侠	Scarecrow will pay for each life he took, and then he’ll pay for what he’s done to Gotham.	稻草人夺走的每一条命，他都要偿还，然后他还要为对哥谭做的事付出代价。
+Main_Ch02_Ace_Ext_Cops_Oneshots_03	main_ch02_ace_ext_cops_oneshots	警官	I never seen anything like this in Gotham.	我在哥谭从没见过这种场面。
+Main_Ch02_Ace_Ext_Cops_Oneshots_04	main_ch02_ace_ext_cops_oneshots	警官	Who was that guy in the helicopter? I didn’t get a good look, but for half a second there I thought it was you.	直升机里那家伙是谁？我没看清楚，可有那么一瞬间，我还以为是你。
+Main_Ch02_Ace_Ext_Cops_Oneshots_05	main_ch02_ace_ext_cops_oneshots	警官	Who’d have thought we’d be facing tanks.	谁能想到我们得面对坦克呢。
+Main_Ch02_Ace_Ext_Cops_Oneshots_06	main_ch02_ace_ext_cops_oneshots	警官	You’re gonna stop this son of a bitch, right Batman?	你会阻止这个混蛋的，对吧，蝙蝠侠？
+Main_Ch02_Ace_Ext_Ch2_G_Pinned_Down_Long_03	main_ch02_ace_ext_ch2_g_pinned_down_long	戈登	How does that new maniac fit into Scarecrow’s plan?	那个新来的疯子，在稻草人的计划里是干什么的？
+Locations_Ace_Ext_Ch2_G_Pinned_Down_Long_01	locations_ace_ext_ch2_g_pinned_down_long	戈登	We’re here if you need us.	你需要我们的话，我们就在这儿。
+Locations_Ace_Ext_Ch2_G_Pinned_Down_Long_02	locations_ace_ext_ch2_g_pinned_down_long	戈登	Be careful in there. If we lose you, it’s over.	进去要小心。我们要是失去你，就全完了。
+Locations_Ace_Ext_Ch2_G_Remind_Ace_01	locations_ace_ext_ch2_g_remind_ace	戈登	You find anyone alive over there?	你那边还有活着的人吗？
+Locations_Ace_Ext_Ch2_G_Remind_Ace_02	locations_ace_ext_ch2_g_remind_ace	戈登	What’s it like over there?	那边情况怎么样？
+Locations_Ace_Ext_Ch2_G_Post_Ace_Rescue_Idles_03	locations_ace_ext_ch2_g_post_ace_rescue_idles	戈登	I still don’t want to believe he bought off my men. Let me know if you find them, Batman.	我还是不愿相信他收买了我的人。你找到他们就告诉我，蝙蝠侠。
+Locations_Ace_Ext_Ch2_G_Post_Ace_Rescue_Idles_02	locations_ace_ext_ch2_g_post_ace_rescue_idles	戈登	You upgraded the suit? Let’s hope it’ll give you the edge.	你升级战衣了？希望它能让你占上风。
+Locations_Ace_Ext_Ch2_G_Post_Ace_Rescue_Idles_01	locations_ace_ext_ch2_g_post_ace_rescue_idles	戈登	You’ve got to stop him.	你必须阻止他。
+Main_Ch02_S02_Ace_A1_Pred_Militia_Oneshots_01	main_ch02_s02_ace_a1_pred_militia_oneshots	民兵	I’m almost hoping the Bat shows up so we finally see some action. Beats waiting around in the rain.	我都有点盼着那只蝙蝠来了，好歹能打上一场。总比在雨里干等强。
+Main_Ch02_S02_Ace_A1_Pred_Militia_Oneshots_02	main_ch02_s02_ace_a1_pred_militia_oneshots	民兵	You know anything about chemistry? I know the masks won’t keep us safe but there’s gottta be a way, right?	你懂化学吗？我知道防毒面具保不了我们的命，但总该有办法吧？
+Main_Ch02_S02_Ace_A1_Pred_Militia_Oneshots_03	main_ch02_s02_ace_a1_pred_militia_oneshots	民兵	When phase two starts, that’s when it gets interesting. Gotham’s never gonna recover from this.	等第二阶段开始，那才有意思呢。哥谭这回永远翻不了身了。
+Main_Ch02_S02_Ace_A1_Pred_Militia_Oneshots_04	main_ch02_s02_ace_a1_pred_militia_oneshots	民兵	Whoever cooked up this plan is a genius. I still can’t believe they took the bait and evacuated the city.	想出这个计划的人真是天才。我到现在还不敢相信，他们居然上了钩，把全城都疏散了。
+Main_Ch02_S02_Ace_A1_Pred_Militia_Oneshots_05	main_ch02_s02_ace_a1_pred_militia_oneshots	民兵	Ever get the feeling we’ve been stationed just a little too close to the blast site. I mean, those guys underground have got it made. Us? It’s gonna take more than a gas mask to keep us safe.	你有没有觉得，咱们的岗离爆炸点也太近了点？地底下那帮人倒是舒服了。咱们呢？光靠防毒面具可保不住咱们的命。
+Main_Ch02_S02_Ace_A1_Pred_Militia_Oneshots_06	main_ch02_s02_ace_a1_pred_militia_oneshots	民兵	Hurry up with phase two already. I signed up to kill people, not stand around guarding some chemical plant.	第二阶段倒是快点啊。我当兵是来杀人的，不是站在这儿守什么化工厂的。
+Main_Ch02_S02_Ace_A1_Militia_In_Hut_Oneshots_01	main_ch02_s02_ace_a1_militia_in_hut_oneshots	民兵	We’re close. I can feel it. Won’t be long until the whole world knows what we’re about.	快了。我感觉得到。用不了多久，全世界都会知道我们是干什么的。
+Main_Ch02_S02_Ace_A1_Militia_In_Hut_Oneshots_02	main_ch02_s02_ace_a1_militia_in_hut_oneshots	民兵	Keep an eye on the pressure gauge. I don’t want any slip ups.	盯好压力表。我不想出任何差错。
+Main_Ch02_S02_Ace_A1_Militia_In_Hut_Oneshots_03	main_ch02_s02_ace_a1_militia_in_hut_oneshots	民兵	Y’know if they weren’t so trigger happy with the technicians we wouldn’t need to do this stuff.	要不是他们动不动就朝技术员开枪，这些活也用不着咱们来干。
+Main_Ch02_S02_Ace_A1_Militia_In_Hut_Oneshots_04	main_ch02_s02_ace_a1_militia_in_hut_oneshots	民兵	Pressure’s normalized in sector ten.	十号区压力恢复正常。
+Main_Ch02_S02_Ace_A1_Militia_In_Hut_Oneshots_05	main_ch02_s02_ace_a1_militia_in_hut_oneshots	民兵	They hired me to kill people not work in a damn chemical plant.	他们雇我是来杀人的，不是来这破化工厂上班的。
+Main_Ch02_S02_Ace_A1_Militia_In_Hut_Oneshots_06	main_ch02_s02_ace_a1_militia_in_hut_oneshots	民兵	Got another pressure spike in sector twelve.	十二号区又出现一个压力峰值。
+Main_Ch02_S07_Ace_B1_Militia_Outside_Oneshots_01	main_ch02_s07_ace_b1_militia_outside_oneshots	民兵	They’re gonna give the evac order before the bomb goes off, right? I don’t want to be stuck out here when it happens.	炸弹爆炸以前，他们会下撤离命令的，对吧？我可不想到时候困在外头。
+Main_Ch02_S07_Ace_B1_Militia_Outside_Oneshots_02	main_ch02_s07_ace_b1_militia_outside_oneshots	民兵	It’s weird seeing Gotham so empty. I still can’t believe the plan worked. They gave us the keys to the city.	看着哥谭空成这样，真怪。我到现在还不敢相信计划成功了。他们把城市的钥匙都交给我们了。
+Main_Ch02_S07_Ace_B1_Militia_Outside_Oneshots_03	main_ch02_s07_ace_b1_militia_outside_oneshots	民兵	Y’know, my old man was a chemical worker. Well, he used to install chemical toilets. Same kind of thing, I guess.	知道吗，我老爸以前是化工工人。其实他是装化学马桶的。差不多一回事吧。
+Main_Ch02_S07_Ace_B1_Militia_Pre_Wall_Oneshots_01	main_ch02_s07_ace_b1_militia_pre_wall_oneshots	民兵	This guy’s served his purpose. What’s the point in keeping him alive? It’s a waste of resources if you ask me.	这家伙已经没用了。还留着他干什么？要我说，纯属浪费资源。
+Main_Ch02_S07_Ace_B1_Militia_Pre_Wall_Oneshots_02	main_ch02_s07_ace_b1_militia_pre_wall_oneshots	民兵	I wish I’d signed up for airborne. I should’ve known I’d end up on guard duty.	我真后悔没报名空降兵。我早该知道会沦落到来站岗。
+Main_Ch02_S07_Ace_B1_Militia_Pre_Wall_Oneshots_04	main_ch02_s07_ace_b1_militia_pre_wall_oneshots	民兵	I don’t care if they don’t work, I feel better wearing a gas mask anyway.	就算没用，戴着防毒面具我心里也踏实点。
+Main_Ch02_S07_Ace_B1_Militia_Pre_Wall_Oneshots_05	main_ch02_s07_ace_b1_militia_pre_wall_oneshots	民兵	I still don’t get why we need an army this size. I thought this was all about Batman.	我还是不明白，干吗需要这么大一支军队。我还以为就是为了对付蝙蝠侠呢。
+Main_Ch02_S07_Ace_B1_Ch2_Militia_Taunt_Car_01	main_ch02_s07_ace_b1_ch2_militia_taunt_car	民兵	Get out of the car!	给我下车！
+Main_Ch02_S07_Ace_B1_Ch2_Militia_Taunt_Car_02	main_ch02_s07_ace_b1_ch2_militia_taunt_car	民兵	What’s up? Lost the manual?! Stuck in there?	怎么了？说明书丢了？！卡在里头了？
+Main_Ch02_S07_Ace_B1_Ch2_Militia_Taunt_Car_03	main_ch02_s07_ace_b1_ch2_militia_taunt_car	民兵	Target Batman is in the Pump Station.	目标蝙蝠侠在泵站里。
+Main_Ch02_S07_Ace_B1_Ch2_Militia_Taunt_Car_04	main_ch02_s07_ace_b1_ch2_militia_taunt_car	民兵	He’s locked up in that car of his. You want to send someone down with a can opener?	他把自己锁在那辆车里了。你要不要派个人带把开罐器下去？
+Main_Ch02_S07_Ace_B1_Militia_Wall_Alerted_Os_01	main_ch02_s07_ace_b1_militia_wall_alerted_os	民兵	What’s happening? Where is he?!	怎么回事？他在哪儿？！
+Main_Ch02_S07_Ace_B1_Militia_Wall_Alerted_Os_02	main_ch02_s07_ace_b1_militia_wall_alerted_os	民兵	He’s here for the hostage! Stand your ground.	他是来救人质的！守住阵地。
+Main_Ch02_S07_Ace_B1_Militia_Wall_Alerted_Os_03	main_ch02_s07_ace_b1_militia_wall_alerted_os	民兵	He ain’t getting past us!	他休想从我们这儿过去！
+Main_Ch02_S07_Ace_B1_Militia_Wall_Alerted_Os_04	main_ch02_s07_ace_b1_militia_wall_alerted_os	民兵	We’re ready for you, Batman!	我们等着你呢，蝙蝠侠！
+Main_Ch02_S07_Ace_B1_Militia_Os_Wont_Leave_05	main_ch02_s07_ace_b1_militia_os_wont_leave	民兵	Stand firm.	守稳了。
+Main_Ch02_S07_Ace_B1_Militia_Os_Wont_Leave_06	main_ch02_s07_ace_b1_militia_os_wont_leave	民兵	You want the hostage? You’re gonna have to get through us!	你想要人质？你得先过我们这关！
+Main_Ch02_S07_Ace_B1_Militia_Os_Wont_Leave_07	main_ch02_s07_ace_b1_militia_os_wont_leave	民兵	Stay with the hostage.	看好人质。
+Main_Ch02_S07_Ace_B1_Militia_Os_Wont_Leave_08	main_ch02_s07_ace_b1_militia_os_wont_leave	民兵	Hold position! Don’t let him draw you out.	守住位置！别让他把你们引出去。
+Main_Ch02_S07_Ace_B1_Militia_Rh_Intro_Oneshots_01	main_ch02_s07_ace_b1_militia_rh_intro_oneshots	民兵	Don’t move, Batman.	别动，蝙蝠侠。
+Main_Ch02_S07_Ace_B1_Militia_Rh_Intro_Oneshots_02	main_ch02_s07_ace_b1_militia_rh_intro_oneshots	民兵	Don’t come any closer!	不许再靠近！
+Main_Ch02_S07_Ace_B1_Militia_Rh_Intro_Oneshots_03	main_ch02_s07_ace_b1_militia_rh_intro_oneshots	民兵	We’ve got you covered. Give it up.	我们的枪口都对着你呢。放弃吧。
+Main_Ch02_S07_Ace_B1_Militia_Rh_Intro_Oneshots_04	main_ch02_s07_ace_b1_militia_rh_intro_oneshots	民兵	Keep your guns on him. If he tries anything, shoot to kill.	枪口对准他。他敢耍花样，就开枪击毙。
+Main_Ch02_S07_Ace_B1_Militia_Rh_Intro_Oneshots_05	main_ch02_s07_ace_b1_militia_rh_intro_oneshots	民兵	What the hell’s he doing?	他到底在干什么？
+Main_Ch02_S07_Ace_B1_Militia_Rh_Intro_Oneshots_06	main_ch02_s07_ace_b1_militia_rh_intro_oneshots	民兵	Just say the word and I’ll kill this freak.	只要您一句话，我就毙了这个怪胎。
+Main_Ch02_S07_Ace_B1_Militia_Phone_Call_One_Shots_01	main_ch02_s07_ace_b1_militia_phone_call_one_shots	民兵	Keep your eyes on target, boys!	盯紧目标，弟兄们！
+Main_Ch02_S07_Ace_B1_Militia_Phone_Call_One_Shots_02	main_ch02_s07_ace_b1_militia_phone_call_one_shots	民兵	What’s happening?	怎么回事？
+Main_Ch02_S07_Ace_B1_Militia_Phone_Call_One_Shots_03	main_ch02_s07_ace_b1_militia_phone_call_one_shots	民兵	We gonna shoot?	咱们要开枪吗？
+Main_Ch02_S07_Ace_B1_Militia_Phone_Call_One_Shots_04	main_ch02_s07_ace_b1_militia_phone_call_one_shots	民兵	We’ve got him!	我们逮住他了！
+Main_Ch02_S07_Ace_B1_Militia_Phone_Call_One_Shots_05	main_ch02_s07_ace_b1_militia_phone_call_one_shots	民兵	He’s going nowhere. Keep him covered.	他跑不了了。拿枪指着他。
+Main_Ch02_S07_Ace_B1_Militia_Phone_Call_One_Shots_06	main_ch02_s07_ace_b1_militia_phone_call_one_shots	民兵	If he tries anything, we drop him.	他敢耍花样，咱们就放倒他。
+Main_Ch02_S07_Ace_B1_Militia_Phone_Call_One_Shots_07	main_ch02_s07_ace_b1_militia_phone_call_one_shots	民兵	What the hell are we waiting for?	我们到底在等什么？
+Main_Ch02_S07_Ace_B1_Militia_Phone_Call_One_Shots_08	main_ch02_s07_ace_b1_militia_phone_call_one_shots	民兵	It’s over, Batman. Just give up.	结束了，蝙蝠侠。放弃吧。
+Main_Ch02_S07_Ace_B1_At1_One_Shots_Post_Fight_01	main_ch02_s07_ace_b1_at1_one_shots_post_fight	马克·张	Hey, you’re gonna let me out, right?	嘿，你会放我出去的，对吧？
+Main_Ch02_S07_Ace_B1_At1_One_Shots_Post_Fight_02	main_ch02_s07_ace_b1_at1_one_shots_post_fight	马克·张	Can I get some help here?	来帮我个忙好吗？
+Main_Ch02_S07_Ace_B1_At1_One_Shots_Post_Fight_03	main_ch02_s07_ace_b1_at1_one_shots_post_fight	马克·张	Untie me, please.	求你给我松绑。
+Main_Ch02_S07_Ace_B1_At1_One_Shots_Post_Fight_04	main_ch02_s07_ace_b1_at1_one_shots_post_fight	马克·张	Hey Batman, help me out!	嘿，蝙蝠侠，救救我！
+Main_Ch02_S07_Ace_B1_Worker_Post_Rescue_01	main_ch02_s07_ace_b1_worker_post_rescue	马克·张	That was incredible. I thought they were gonna kill us both.	太厉害了。我还以为他们会把我们俩都杀了。
+Main_Ch02_S07_Ace_B1_Worker_Post_Rescue_02	main_ch02_s07_ace_b1_worker_post_rescue	马克·张	Who was that guy? He kinda looks like you.	那人是谁？他跟你有点像。
+Main_Ch02_S07_Ace_B1_Worker_Post_Rescue_03	main_ch02_s07_ace_b1_worker_post_rescue	马克·张	Wow, you drive a tank?! That thing’s incredible.	哇，你开坦克？！那东西太棒了。
+Main_Ch02_S07_Ace_B1_Worker_Post_Rescue_04	main_ch02_s07_ace_b1_worker_post_rescue	马克·张	The one giving the orders. He talked like he knew you.	下命令的那个人。听他说话的口气，像是认识你。
+Main_Ch02_S07_Ace_B1_Worker_Post_Rescue_05	main_ch02_s07_ace_b1_worker_post_rescue	马克·张	So, er, you’re gonna let me go now, right?	那，呃，你现在会放我走了吧？
+Main_Ch02_S12_Ace_B2_Militia_One_Shot_Lines_01	main_ch02_s12_ace_b2_militia_one_shot_lines	民兵	Hey, be careful. These are hazardous chemicals.	嘿，小心点。这些化学品很危险。
+Main_Ch02_S12_Ace_B2_Militia_One_Shot_Lines_02	main_ch02_s12_ace_b2_militia_one_shot_lines	民兵	Make sure we get everything. Phase two depends on it.	咱们一样都别落下。第二阶段就靠它了。
+Main_Ch02_S12_Ace_B2_Militia_One_Shot_Lines_03	main_ch02_s12_ace_b2_militia_one_shot_lines	民兵	Quit slacking off, we’re on the clock here.	别偷懒，咱们在赶时间。
+Main_Ch02_S12_Ace_B2_Temp_Militia_Oneshotlines2_01	main_ch02_s12_ace_b2_temp_militia_oneshotlines2	民兵	You think you’re scared now? Just wait until the bomb goes off.	你觉得现在就够害怕了？等炸弹爆炸你再看看。
+Main_Ch02_S12_Ace_B2_Temp_Militia_Oneshotlines2_02	main_ch02_s12_ace_b2_temp_militia_oneshotlines2	民兵	You should count yourself lucky we didn’t kill you yet.	我们还没杀你，算你走运。
+Main_Ch02_S12_Ace_B2_Temp_Militia_Oneshotlines2_03	main_ch02_s12_ace_b2_temp_militia_oneshotlines2	民兵	Won’t be long now. Soon as I get the order I’ll put you out of your misery.	快了。命令一到，我就给你个痛快。
+Main_Ch02_S12_Ace_B2_Temp_Militia_Oneshotlines3_01	main_ch02_s12_ace_b2_temp_militia_oneshotlines3	民兵	I hope phase two is worth it. My back’s killing me.	但愿第二阶段值得这么折腾。我的背疼死了。
+Main_Ch02_S12_Ace_B2_Truck_Driver_Escape	main_ch02_s12_ace_b2_truck_driver_escape	民兵	To hell with this. I’m getting out of here!	去他的。我要离开这儿！
+Main_Ch02_S13_Ace_A2_Militia_Oneshots_01	main_ch02_s13_ace_a2_militia_oneshots	民兵	Man, I just hope I survive long enough to see phase two.	唉，我只求能活到第二阶段。
+Main_Ch02_S13_Ace_A2_Militia_Oneshots_02	main_ch02_s13_ace_a2_militia_oneshots	民兵	I’m not afraid of the Bat, tank or no tank.	我才不怕那只蝙蝠，管他有没有坦克。
+Main_Ch02_S13_Ace_A2_Militia_Oneshots_03	main_ch02_s13_ace_a2_militia_oneshots	民兵	I’m telling you, he’s coming for us.	我跟你说，他要来收拾我们了。
+Main_Ch02_S13_Ace_A2_Militia_Oneshots_04	main_ch02_s13_ace_a2_militia_oneshots	民兵	Nobody said anything about Batman having a tank. I thought we covered every angle, isn’t that what they said in the briefing?	谁也没说过蝙蝠侠有坦克啊。我还以为什么情况都考虑到了呢，简报上不是这么说的吗？
+Main_Ch02_S13_Ace_A2_Militia_Oneshots_05	main_ch02_s13_ace_a2_militia_oneshots	民兵	Anyone see him? Where is he?	有人看见他吗？他在哪儿？
+Main_Ch02_S13_Ace_A2_Militia_Oneshots_06	main_ch02_s13_ace_a2_militia_oneshots	民兵	He’ll be coming. Just keep your eyes open.	他会来的。睁大眼睛盯着就是了。
+Main_Ch02_Ace_Ext_Ch2_Ace_Wkr_Oneshots_02	main_ch02_ace_ext_ch2_ace_wkr_oneshots	马克·张	Thank you. They would’ve killed me eventually, I’m sure of it.	谢谢你。他们迟早会杀了我的，我敢肯定。
+Main_Ch02_Ace_Ext_Ch2_Ace_Wkr_Oneshots_01	main_ch02_ace_ext_ch2_ace_wkr_oneshots	马克·张	I hope my family got out okay. They must be worried sick.	希望我的家人平安出城了。他们肯定担心死了。
+Main_Ch02_Ace_Ext_Ch2_Ace_Wkr_2_Oneshots_02	main_ch02_ace_ext_ch2_ace_wkr_2_oneshots	亚当·布鲁尔	They killed one of my buddies in cold blood. Make ’em pay, Batman.	他们冷血地杀了我一个兄弟。让他们付出代价，蝙蝠侠。
+Main_Ch02_Ace_Ext_Ch2_Ace_Wkr_2_Oneshots_01	main_ch02_ace_ext_ch2_ace_wkr_2_oneshots	亚当·布鲁尔	They must’ve been planning this for months. Where the hell did this army come from? What do they want?	他们肯定计划了好几个月。这支军队到底是从哪儿来的？他们想要什么？
+Main_Ch02_Ace_Ext_Ch2_Ace_Wkr_Oneshots_Both_Safe_01	main_ch02_ace_ext_ch2_ace_wkr_oneshots_both_safe	马克·张	Can’t believe they killed the others. Make sure they pay for this, Batman.	真不敢相信他们把其他人都杀了。一定要让他们付出代价，蝙蝠侠。
+Main_Ch02_Ace_Ext_Ch2_Ace_Wkr_Oneshots_Both_Safe_02	main_ch02_ace_ext_ch2_ace_wkr_oneshots_both_safe	马克·张	You’re gonna stop the bomb, right?	你会阻止那颗炸弹的，对吧？
+Main_Ch02_Ace_Ext_Ch2_Ace_Wkr_Oneshots_Both_Safe_03	main_ch02_ace_ext_ch2_ace_wkr_oneshots_both_safe	亚当·布鲁尔	It was just a matter of time until something like this happened.	出这种事，只是早晚的问题。
+Main_Ch02_Ace_Ext_Ch2_Ace_Wkr_Oneshots_Both_Safe_04	main_ch02_ace_ext_ch2_ace_wkr_oneshots_both_safe	亚当·布鲁尔	If that bomb goes off we’re done for, all of us.	那颗炸弹要是爆炸，我们就都完了，所有人。
+Main_Ch02_S15_Ace_A3_Militia_One_Shots_01	main_ch02_s15_ace_a3_militia_one_shots	民兵	He’s persistent. I’ll give him that. If he had any sense he’d see we had an army and just give up.	他倒是够执着的，这点我承认。他要是有点脑子，看到我们有一支军队，就该放弃了。
+Main_Ch02_S15_Ace_A3_Militia_One_Shots_02	main_ch02_s15_ace_a3_militia_one_shots	民兵	If we manage to kill this bastard, I’m taking his car.	要是能干掉这个混蛋，他的车归我。
+Main_Ch02_S15_Ace_A3_Militia_One_Shots_03	main_ch02_s15_ace_a3_militia_one_shots	民兵	Phase two can’t start soon enough. I want to get out there and see some action.	第二阶段快点来吧。我想出去好好打一仗。
+Main_Ch02_S15_Ace_A3_Militia_One_Shots_04	main_ch02_s15_ace_a3_militia_one_shots	民兵	I’ve been waiting years for a shot at that freak. I hope he’s heading this way ’cause I’m ready for him.	我等了好多年，就想给那怪胎一枪。希望他正往这边来，我可准备好了。
+Main_Ch02_S15_Ace_A3_Militia_One_Shots_B_01	main_ch02_s15_ace_a3_militia_one_shots_b	民兵	Is it just me or does that sentry gun make you nervous? I mean, how does it know who to shoot?	就我一个人吗，还是你也觉得那门哨戒炮让人发毛？我是说，它怎么知道该打谁？
+Main_Ch02_S15_Ace_A3_Militia_One_Shots_B_02	main_ch02_s15_ace_a3_militia_one_shots_b	民兵	I hope we get the order soon. I don’t want to be in sight of this place when the bomb goes off.	但愿命令快点下来。炸弹爆炸的时候，我可不想离这儿太近。
+Main_Ch02_S15_Ace_A3_Militia_One_Shots_B_03	main_ch02_s15_ace_a3_militia_one_shots_b	民兵	I heard one of the technicians say these masks wouldn’t be enough to stop all that gas.	我听一个技术员说，那么多毒气，这些防毒面具根本挡不住。
+Main_Ch02_S15_Ace_A3_Militia_One_Shots_B_04	main_ch02_s15_ace_a3_militia_one_shots_b	民兵	This is the easiest gig I ever had. An entire army just to take down some freak in a Bat-costume.	这是我接过最轻松的活。动用一整支军队，就为了收拾一个穿蝙蝠戏服的怪胎。
+Main_Ch02_S15_Ace_A3_Militia_One_Shots_B_05	main_ch02_s15_ace_a3_militia_one_shots_b	民兵	I’m sick of hearing all these stories about the Batman. He’s just a man, and when I’m through with him he’ll be just a corpse.	蝙蝠侠的那些故事我都听腻了。他就是个人，等我收拾完他，他就是具尸体。
+Main_Ch02_S15_Ace_A3_Militia_One_Shots_B_06	main_ch02_s15_ace_a3_militia_one_shots_b	民兵	When he’s dead, I’m gonna take that damn cowl as a souvenir.	等他死了，我要把那顶该死的头罩拿来当纪念品。
+Main_Ch02_S16_Ace_A3_Briefing_Loop_01	main_ch02_s16_ace_a3_briefing_loop	民兵首领	Right now, our client is preparing to engulf this city in a cloud of fear gas. Do not forget your training. Gas masks? Useless. Respirators? Useless. Only two things can keep you safe, men: getting underground or as high as you can above it.	此时此刻，我们的客户正准备用恐惧毒气吞没这座城市。别忘了你们的训练。防毒面具？没用。呼吸器？没用。能保命的只有两个办法，伙计们：要么钻到地下，要么爬得越高越好。
+Main_Ch02_S16_Ace_A3_Briefing_Loop_02	main_ch02_s16_ace_a3_briefing_loop	民兵首领	Exposure to toxin causes severe psychosis and, in extreme cases, self-harm. You’ve all got your assigned rendezvous point. So be there, or God help you.	接触毒素会引发严重的精神错乱，极端情况下会自残。你们每个人都有指定的集合点。按时到位，否则就只能求上帝保佑了。
+Main_Ch02_S16_Ace_A3_Briefing_Loop_03	main_ch02_s16_ace_a3_briefing_loop	民兵首领	And when you’re there? Sit tight! We’ve got drones on the streets. Watchtowers scanning the skies. All we need to do is babysit this city, and let Arkham Knight and Scarecrow work out a few personal issues with the Bat. Come dawn, every man here gets to enjoy their very generous retirement plan. Got it?	到了以后呢？原地待着！街上有我们的无人机，瞭望塔在扫描天空。我们要做的就是看好这座城市，让阿卡姆骑士和稻草人去跟那只蝙蝠解决一点私人恩怨。等到天亮，在场的每个人都能享受一笔非常丰厚的退休金。明白吗？
+Main_Ch02_S16_Ace_A3_Briefing_Loop_04	main_ch02_s16_ace_a3_briefing_loop	民兵首领	Any questions? No? Good.	有问题吗？没有？很好。
+Main_Ch02_S16_Ace_A3_Briefing_Loop_05	main_ch02_s16_ace_a3_briefing_loop	民兵首领	I’m gonna run through this again so we’re all crystal clear.	我再过一遍，确保大家都清清楚楚。
+Main_Ch02_S18_Ace_A4_Blastradius_Taunts_First_3_Levels_01	main_ch02_s18_ace_a4_blastradius_taunts_first_3_levels	稻草人	There is a chance the Batman will try and stop us here. Do not fear him. He is an empty threat dressed in Halloween garb.	蝙蝠侠或许会来这里阻止我们。不要怕他。他不过是个穿着万圣节戏服的空架子。
+Main_Ch02_S18_Ace_A4_Blastradius_Taunts_First_3_Levels_02	main_ch02_s18_ace_a4_blastradius_taunts_first_3_levels	稻草人	When this factory detonates it will be at the heart of a raging storm, a rapidly expanding cloud of toxin that will engulf all in its path.	等这座工厂爆炸，它将成为风暴的中心，迅速扩散的毒素云会吞噬沿途的一切。
+Main_Ch02_S18_Ace_A4_Blastradius_Taunts_First_3_Levels_03	main_ch02_s18_ace_a4_blastradius_taunts_first_3_levels	稻草人	Do not slacken in your labors, or cease in your work. You will be well rewarded when your task is complete.	不要懈怠，不要停下手里的活。任务完成以后，你们会得到丰厚的报酬。
+Main_Ch02_S18_Ace_A4_Blastradius_Taunts_First_3_Levels_04	main_ch02_s18_ace_a4_blastradius_taunts_first_3_levels	稻草人	My fear toxin is a psychoactive compound developed and improved through years of careful study. No other synthetic or organic molecule can replicate its effects upon the brain.	我的恐惧毒素是一种精神活性化合物，经过多年潜心研究才开发改良而成。没有任何合成或有机分子，能复制它对大脑的作用。
+Main_Ch02_S18_Ace_A4_Blastradius_Taunts_First_3_Levels_05	main_ch02_s18_ace_a4_blastradius_taunts_first_3_levels	稻草人	Faster men, faster. I do not wish to inform the Knight that I was displeased with your efforts. Nor, I suspect, do you want me to.	快一点，伙计们，快一点。我不想告诉骑士，我对你们的努力很不满意。我猜，你们也不希望我去说。
+Main_Ch02_S18_Ace_A4_Blastradius_Taunts_First_3_Levels_06	main_ch02_s18_ace_a4_blastradius_taunts_first_3_levels	稻草人	Fear is honest. Fear is naked. Coax terror out of a man and you will see him for who he really is.	恐惧是诚实的。恐惧是赤裸的。把一个人心底的恐惧引出来，你就能看清他究竟是谁。
+Main_Ch02_S18_Ace_A4_Blastradius_Taunts_First_3_Levels_07	main_ch02_s18_ace_a4_blastradius_taunts_first_3_levels	稻草人	When your work is complete you will have triggered an unstoppable reaction, the results of which will be felt for decades.	等你们完成工作，就会触发一场无法停止的反应，它的影响将持续数十年。
+Main_Ch02_S18_Ace_A4_Blastradius_Taunts_Between_Levels_08	main_ch02_s18_ace_a4_blastradius_taunts_between_levels	稻草人	Are you frightened? Do you fear the ruin you are about to unleash? It’s too late for doubt.	你们害怕了吗？你们害怕自己即将释放的毁灭吗？现在怀疑已经太迟了。
+Main_Ch02_S18_Ace_A4_Blastradius_Taunts_Between_Levels_09	main_ch02_s18_ace_a4_blastradius_taunts_between_levels	稻草人	The Batman thinks he knows fear. I will show him what it truly means to inspire dread.	蝙蝠侠以为他懂得恐惧。我会让他看看，什么才叫真正的让人胆寒。
+Main_Ch02_S18_Ace_A4_Blastradius_Taunts_Between_Levels_10	main_ch02_s18_ace_a4_blastradius_taunts_between_levels	稻草人	When we are done Gotham will be a dead city, a city of fear. Its skyscrapers will be headstones, its homes will be tombs.	等我们大功告成，哥谭将是一座死城，一座恐惧之都。摩天大楼就是它的墓碑，家家户户都是坟墓。
+Main_Ch02_S18_Ace_A4_Sc_Come_In_Bm_Alts_01	main_ch02_s18_ace_a4_sc_come_in_bm_alts	稻草人	You are even more afraid than I anticipated. You know where to find me, Batman. I’ll be waiting.	你比我预想的还要害怕。你知道去哪儿找我，蝙蝠侠。我等着你。
+Main_Ch02_S18_Ace_A4_Sc_Come_In_Bm_Alts_02	main_ch02_s18_ace_a4_sc_come_in_bm_alts	稻草人	Come to me, Batman. What are you afraid of?	来找我吧，蝙蝠侠。你在怕什么？
+Main_Ch02_S18_Ace_A4_Sc_Come_In_Bm_Alts_03	main_ch02_s18_ace_a4_sc_come_in_bm_alts	稻草人	I’ve longed for this, Dark Knight.	我渴望这一刻很久了，黑暗骑士。
+Main_Ch02_S18_Ace_A4_Sc_Come_In_Bm_Alts_04	main_ch02_s18_ace_a4_sc_come_in_bm_alts	稻草人	I thought you brave enough to confront me.	我还以为你有胆量来面对我。
+Main_Ch02_S20_Ace_A4_Computer_Warnings_01	main_ch02_s20_ace_a4_computer_warnings	ACE电脑	Warning: Explosion imminent.	警告：即将爆炸。
+Main_Ch02_S20_Ace_A4_Computer_Warnings_02	main_ch02_s20_ace_a4_computer_warnings	ACE电脑	Emergency. All personnel must evacuate immediately.	紧急情况。全体人员立即撤离。
+Main_Ch02_S20_Ace_A4_Computer_Warnings_03	main_ch02_s20_ace_a4_computer_warnings	ACE电脑	Warning: Plant integrity critical. Explosion imminent.	警告：工厂结构严重受损。即将爆炸。
+Main_Ch02_S20_Ace_A4_Jk_Car_Hints_01	main_ch02_s20_ace_a4_jk_car_hints	小丑	Now if only we had something powerful enough to rip out a wall… No, I’m not talking about you, you big lump!	现在咱们要是有什么东西，劲儿够大，能扯倒一堵墙就好了……不，我说的不是你，你这个大块头！
+Main_Ch02_S20_Ace_A4_Jk_Car_Hints_02	main_ch02_s20_ace_a4_jk_car_hints	小丑	Come on, old boy, if we’re going to get out of this place we’re going to need some serious horsepower.	来吧，老伙计，想从这儿出去，咱们可得来点像样的马力。
+Locations_Ace_B1_Ch2_Joker_Idles_08	locations_ace_b1_ch2_joker_idles	小丑	Use - the - car, Bats.	用、车、啊，蝙蝠仔。
+Main_Ch02_S20_Ace_A4_Jk_Escape_Hints_02	main_ch02_s20_ace_a4_jk_escape_hints	小丑	As lovely as this is, Bats, perhaps we could continue this little soiree somewhere that’s not about to explode.	这儿虽然挺温馨的，蝙蝠仔，不过咱们能不能换个不会马上爆炸的地方，继续这场小聚会？
+Main_Ch02_S20_Ace_A4_Jk_Escape_Hints_03	main_ch02_s20_ace_a4_jk_escape_hints	小丑	Come on, where’s that old sense of self-preservation? Don’t tell me you’ve given up already. The fun’s just starting!	拜托，你从前那股求生欲呢？别告诉我你这就放弃了。好戏才刚开始呢！
+Main_Ch02_S20_Ace_A4_Jk_Escape_Hints_04	main_ch02_s20_ace_a4_jk_escape_hints	小丑	If you die, we both die. Where’s the fun in that?	你死了，咱俩都得死。那还有什么意思？
+Main_Ch02_S20_Ace_A4_Jk_Escape_Hints_05	main_ch02_s20_ace_a4_jk_escape_hints	小丑	What’s wrong, Bats? Killing me once wasn’t enough?	怎么了，蝙蝠仔？杀我一次还不够？
+Main_Ch02_Ace_Ext_S00_Bm_Speak_To_G_01	main_ch02_ace_ext_s00_bm_speak_to_g	蝙蝠侠	I need to speak to Gordon before I try to enter that facility.	进入厂区之前，我得先跟戈登谈谈。
+Main_Ch02_Ace_Ext_S00_Bm_Speak_To_G_02	main_ch02_ace_ext_s00_bm_speak_to_g	蝙蝠侠	I should speak to Gordon. He may have some new information.	我该跟戈登谈谈。他可能有新消息。
+Main_Ch02_S01_Ace_Ext_Bm_Cant_Use_Bmob_01	main_ch02_s01_ace_ext_bm_cant_use_bmob	蝙蝠侠	First I need to investigate the compound.	我得先调查厂区。
+Main_Ch02_S01_Ace_Ext_Bm_Cant_Use_Bmob_02	main_ch02_s01_ace_ext_bm_cant_use_bmob	蝙蝠侠	I should investigate the facility first. Then I can come back for the car.	我该先调查厂区，再回来开车。
+Main_Ch02_S01_Ace_Ext_Cant_Remote_Control_Bmob_01	main_ch02_s01_ace_ext_cant_remote_control_bmob	蝙蝠侠	I need to open the factory entrance before I can get the Batmobile in.	我得先打开工厂入口，蝙蝠车才能进去。
+Main_Ch02_S01_Ace_Ext_Cant_Remote_Control_Bmob_03	main_ch02_s01_ace_ext_cant_remote_control_bmob	蝙蝠侠	I’ll get the factory entrance open first. Then I’ll bring in the car.	我先把工厂入口打开，再把车开进来。
+Main_Ch02_S01_Ace_Ext_Find_Workers_01	main_ch02_s01_ace_ext_find_workers	蝙蝠侠	If I leave ACE Chemicals, Scarecrow will unleash his toxin across the whole of Gotham.	我要是离开ACE化工厂，稻草人就会让毒素席卷整个哥谭。
+Main_Ch02_S01_Ace_Ext_Find_Workers_02	main_ch02_s01_ace_ext_find_workers	蝙蝠侠	I need to stop Scarecrow.	我必须阻止稻草人。
+Main_Ch02_S01_Ace_Ext_Find_Workers_Split_01	main_ch02_s01_ace_ext_find_workers_split	蝙蝠侠	If I leave ACE Chemicals, Scarecrow will unleash his toxin across the whole of Gotham.	我要是离开ACE化工厂，稻草人就会让毒素席卷整个哥谭。
+Main_Ch02_S01_Ace_Ext_Stop_Explosion_01	main_ch02_s01_ace_ext_stop_explosion	蝙蝠侠	I can’t leave until I’ve stopped the explosion.	阻止爆炸之前，我不能离开。
+Main_Ch02_S01_Ace_Ext_Stop_Explosion_02	main_ch02_s01_ace_ext_stop_explosion	蝙蝠侠	If I leave now, Scarecrow will have won. I need to stop the explosion.	我现在离开，稻草人就赢了。我得阻止爆炸。
+Main_Ch02_S02_Ace_A1_Bm_Clear_Area_01	main_ch02_s02_ace_a1_bm_clear_area	蝙蝠侠	I should clear the area first.	我该先清理这片区域。
+Main_Ch02_S02_Ace_A1_Bm_Crane_Tank_Thought_01	main_ch02_s02_ace_a1_bm_crane_tank_thought	蝙蝠侠	If I use the crane now it will alert the tanks.	我现在使用起重机，会惊动那些坦克。
+Main_Ch02_S02_Ace_A1_Bm_Gate_01	main_ch02_s02_ace_a1_bm_gate	蝙蝠侠	I should open the main gate to bring in the Batmobile.	我该打开正门，把蝙蝠车开进来。
+Main_Ch02_S02_Ace_A1_Bm_Start_Id_Chip_Hack_01	main_ch02_s02_ace_a1_bm_start_id_chip_hack	蝙蝠侠	Let’s see if Oracle was right.	看看神谕说得对不对。
+Main_Ch02_S02_Ace_A1_Bm_Start_Id_Chip_Hack_02	main_ch02_s02_ace_a1_bm_start_id_chip_hack	蝙蝠侠	Data connection active… data decrypting… someone needs to upgrade their security protocols.	数据连接已激活……正在解密……有人该升级一下安全协议了。
+Main_Ch02_S02_Ace_A1_Bm_Takeout_Guards_01	main_ch02_s02_ace_a1_bm_takeout_guards	蝙蝠侠	There are five soldiers; each one armed and dangerous. Before I can access that terminal, I’ll need to take them down.	五个士兵，个个荷枪实弹。要使用那台终端，我得先放倒他们。
+Main_Ch02_S02_Ace_A1_Bm_Use_Terminal_01	main_ch02_s02_ace_a1_bm_use_terminal	蝙蝠侠	It’s safe to access the terminal.	现在可以安全使用终端了。
+Main_Ch02_S02_Ace_A1_Gates_Open_01	main_ch02_s02_ace_a1_gates_open	蝙蝠侠	Gate’s open. Time to bring in the car.	门开了。该把车开进来了。
+Scenes_Gauntlet_Oracle_Ch02_S03_Workers_Located_Four_01	scenes_gauntlet_oracle_ch02_s03_workers_located_four	蝙蝠侠	It worked. There are four more ID markers inside the facility.	成功了。厂区内还有四个ID标记。
+Scenes_Gauntlet_Oracle_Ch02_S03_Workers_Located_Three_01	scenes_gauntlet_oracle_ch02_s03_workers_located_three	蝙蝠侠	It worked. There are three more ID markers inside the facility.	成功了。厂区内还有三个ID标记。
+Scenes_Gauntlet_Oracle_Ch02_S03_Workers_Located_Two_01	scenes_gauntlet_oracle_ch02_s03_workers_located_two	蝙蝠侠	It worked. There are two more ID markers inside the facility.	成功了。厂区内还有两个ID标记。
+Scenes_Gauntlet_Oracle_Ch02_S03_Workers_Located_One_01	scenes_gauntlet_oracle_ch02_s03_workers_located_one	蝙蝠侠	It worked. I’ve got the location of the last ID marker.	成功了。我找到最后一个ID标记的位置了。
+Main_Ch02_S05_Ace_A1_Use_Batscanner_01	main_ch02_s05_ace_a1_use_batscanner	蝙蝠侠	This is perfect. I can release the Batscanner and search for the workers.	位置正好。我可以放出蝙蝠扫描仪，搜索工人了。
+Main_Ch02_S07_Ace_B1_Bm_Cant_Leave_01	main_ch02_s07_ace_b1_bm_cant_leave	蝙蝠侠	If I leave the room they’ll kill the worker.	我要是离开这个房间，他们会杀了那个工人。
+Main_Ch02_S07_Ace_B1_Bm_Cant_Leave_02	main_ch02_s07_ace_b1_bm_cant_leave	蝙蝠侠	I can’t leave the worker alone or he’ll be killed.	我不能丢下那个工人，否则他会没命的。
+Main_Ch02_S07_Ace_B1_Bm_Pull_Wall_Hint_01	main_ch02_s07_ace_b1_bm_pull_wall_hint	蝙蝠侠	The only way to rescue the worker is to pull down that wall. I need to get the Batmobile into the compound.	要救那个工人，只能拉倒那面墙。我得把蝙蝠车弄进厂区。
+Main_Ch02_S07_Ace_B1_Bm_Thought_Bmob_Acc_01	main_ch02_s07_ace_b1_bm_thought_bmob_acc	蝙蝠侠	The Batmobile can’t auto-navigate to this area. I’ll need to bring it in manually.	蝙蝠车无法自动导航到这片区域。我得亲自把它开过来。
+Main_Ch02_S07_Ace_B1_Bm_Thought_Passenger_01	main_ch02_s07_ace_b1_bm_thought_passenger	蝙蝠侠	Hold tight. I’ll get you back to Commissioner Gordon.	抓稳。我带你回戈登局长那儿。
+Main_Ch02_S12_Ace_A2_Bm_Drop_Elev_Top_01	main_ch02_s12_ace_a2_bm_drop_elev_top	蝙蝠侠	It’s a bad idea to drop the elevator while I’m standing on it.	我还站在电梯顶上，让它掉下去可不是个好主意。
+Main_Ch02_S12_Ace_A2_Bm_Drop_Elevator_Thought_01	main_ch02_s12_ace_a2_bm_drop_elevator_thought	蝙蝠侠	It’s a bad idea to drop the elevator while I’m still inside it.	我还在电梯里面，让它掉下去可不是个好主意。
+Main_Ch02_S12_Ace_A2_Bm_Elev_01	main_ch02_s12_ace_a2_bm_elev	蝙蝠侠	If I’m going to reach the worker I’ll need a way to get inside this elevator.	要接近那个工人，我得想办法进到电梯里面。
+Main_Ch02_S12_Ace_A2_Bm_Elevator_Top_Thought_01	main_ch02_s12_ace_a2_bm_elevator_top_thought	蝙蝠侠	This is as high as the elevator will go.	电梯最高只能升到这里。
+Main_Ch02_S12_Ace_A2_Bm_Steam_Hint_01	main_ch02_s12_ace_a2_bm_steam_hint	蝙蝠侠	The Batmobile will be able to destroy that pipe. I need to get the car to this side of the compound.	蝙蝠车能毁掉那根管道。我得把车开到厂区这一侧。
+Main_Ch02_S12_Ace_A2_Bm_Steam_Hint_B_01	main_ch02_s12_ace_a2_bm_steam_hint_b	蝙蝠侠	The Batmobile will be able to destroy that pipe.	蝙蝠车能毁掉那根管道。
+Main_Ch02_Misc_Dead_Worker_2_01	main_ch02_misc_dead_worker_2	蝙蝠侠	That’s two dead workers now. I should have stopped this.	已经死了两个工人。我本该阻止的。
+Main_Ch02_S12_Ace_A2_Bm_Thought_Bmob_Acc_01	main_ch02_s12_ace_a2_bm_thought_bmob_acc	蝙蝠侠	I need to establish access for the Batmobile to reach this area.	我得给蝙蝠车开出一条通到这里的路。
+Main_Ch02_S12_Ace_A2_Find_Steam_Shutoff_01	main_ch02_s12_ace_a2_find_steam_shutoff	蝙蝠侠	I need to find a way to shut off that gas. It’s toxic.	我得想办法关掉那些气体。有毒。
+Main_Ch02_S12_Ace_A2_Find_Steam_Shutoff_02	main_ch02_s12_ace_a2_find_steam_shutoff	蝙蝠侠	That gas is toxic. I need to shut it down.	那些气体有毒。我得把它关掉。
+Main_Ch02_S12_Ace_A2_Get_Car_On_Elevator_02	main_ch02_s12_ace_a2_get_car_on_elevator	蝙蝠侠	I need to find a way to raise this elevator.	我得想办法让这部电梯升上去。
+Main_Ch02_S12_Ace_A2_Get_Car_On_Elevator_03	main_ch02_s12_ace_a2_get_car_on_elevator	蝙蝠侠	There’s no way to raise this elevator from in here. I need to find a way to move it from outside.	从里面没办法让电梯升上去。我得想办法从外面移动它。
+Main_Ch02_S12_Ace_B2_Batman_Morale_Lock_01	main_ch02_s12_ace_b2_batman_morale_lock	蝙蝠侠	I can’t leave without the technician.	我不能丢下技术员离开。
+Main_Ch02_S12_Ace_B2_Batman_Morale_Lock_02	main_ch02_s12_ace_b2_batman_morale_lock	蝙蝠侠	I need to speak to the technician. He can help me find Scarecrow.	我得跟技术员谈谈。他能帮我找到稻草人。
+Main_Ch02_S12_Ace_B2_Batman_Morale_Lock_03	main_ch02_s12_ace_b2_batman_morale_lock	蝙蝠侠	I should join the technician in the elevator before doing that.	在那之前，我该先到电梯里跟技术员会合。
+Main_Ch02_S12_Ace_B2_Bm_Elevator_Thought_01	main_ch02_s12_ace_b2_bm_elevator_thought	蝙蝠侠	If I’m going to reach the worker I need a way to move this elevator.	要接近那个工人，我得想办法移动这部电梯。
+Main_Ch02_S12_Ace_B2_Bm_Thought_Elev_Lower_01	main_ch02_s12_ace_b2_bm_thought_elev_lower	蝙蝠侠	I need to fully lower the elevator before the doors will open.	我得把电梯完全降下来，门才会打开。
+Main_Ch02_S13_Ace_A2_Exit_Batmobile_03	main_ch02_s13_ace_a2_exit_batmobile	蝙蝠侠	If I leave the car now, the technician will be a sitting duck.	现在下车，技术员就成活靶子了。
+Main_Ch02_S13_Ace_A2_Exit_Batmobile_01	main_ch02_s13_ace_a2_exit_batmobile	蝙蝠侠	Leaving the Batmobile would be suicide.	离开蝙蝠车等于自杀。
+Main_Ch02_S13_Ace_A2_Exit_Batmobile_02	main_ch02_s13_ace_a2_exit_batmobile	蝙蝠侠	There’s no way I’ll defeat the Attack Helicopter without the Batmobile.	没有蝙蝠车，我没法打败那架武装直升机。
+Main_Ch02_S14_Ace_A1_Bm_Weak_Wall_Fail_01	main_ch02_s14_ace_a1_bm_weak_wall_fail	蝙蝠侠	The chaingun’s not powerful enough. I need to hit it with something… heavier.	火神机枪的威力不够。我得用更……重的东西砸它。
+Main_Ch02_S14_Ace_A1_Need_Batmobile_Thought_01	main_ch02_s14_ace_a1_need_batmobile_thought	蝙蝠侠	I need the Batmobile to get back in there and find Scarecrow.	我得开着蝙蝠车回到里面，找到稻草人。
+Main_Ch02_S15_Ace_A3_Bm_Wall_Shot_01	main_ch02_s15_ace_a3_bm_wall_shot	蝙蝠侠	The soldiers are covered by that sentry gun. I’ll have to take them out quickly to avoid detection.	那些士兵有哨戒炮掩护。我得快速放倒他们，才不会被发现。
+Main_Ch02_S16_Ace_A3_Bm_Thought_Tanks_01	main_ch02_s16_ace_a3_bm_thought_tanks	蝙蝠侠	I’ll never get past those tanks without the car.	没有车，我过不了那些坦克。
+Main_Ch02_S18_Ace_A4_Bm_Find_Cops_01	main_ch02_s18_ace_a4_bm_find_cops	蝙蝠侠	Dead cops. Fear gassed. The men Jim had on guard.	警察的尸体。中了恐惧毒气。是吉姆派来守卫的人。
+Main_Ch02_S18_Ace_A4_Bm_Objective_01	main_ch02_s18_ace_a4_bm_objective	蝙蝠侠	I need to stop the chemicals being loaded into the mixing chamber. Once I clear the room I can focus on stopping the explosion.	我得阻止化学品装入混合室。清空这个房间以后，我就能集中精力阻止爆炸了。
+Main_Ch02_S18_Ace_A4_Bm_Stop_Thugs_First_01	main_ch02_s18_ace_a4_bm_stop_thugs_first	蝙蝠侠	I need to stop Scarecrow’s crew first. Then I can go after him.	我得先拦下稻草人的手下，然后再去追他。
+Main_Ch02_S20_Ace_A4_Bm_Thought_Careful_01	main_ch02_s20_ace_a4_bm_thought_careful	蝙蝠侠	I need to be more careful.	我得更小心一点。
+Main_Ch02_S20_Ace_A4_Bm_Thought_Careful_02	main_ch02_s20_ace_a4_bm_thought_careful	蝙蝠侠	Slow and steady.	稳住，慢慢来。
+Main_Ch02_S20_Ace_A4_Bm_Thought_Careful_04	main_ch02_s20_ace_a4_bm_thought_careful	蝙蝠侠	Not too fast…	别太快……
+Main_Ch02_S20_Ace_A4_Bm_Thought_No_Leave_01	main_ch02_s20_ace_a4_bm_thought_no_leave	蝙蝠侠	I need to stop the explosion.	我得阻止爆炸。
+Main_Ch02_S23_Ace_A3_Bm_Time_To_Go_02	main_ch02_s23_ace_a3_bm_time_to_go	蝙蝠侠	I need to get out of here. Quickly.	我得离开这儿。要快。
+Main_Ch02_S23_Ace_A3_Bm_Time_To_Go_03	main_ch02_s23_ace_a3_bm_time_to_go	蝙蝠侠	I need to get out of ACE Chemicals. Now.	我得离开ACE化工厂。马上。
+Main_Ch02_S23_Ace_A3_Bm_Time_To_Go_01	main_ch02_s23_ace_a3_bm_time_to_go	蝙蝠侠	The factory’s tearing itself apart. I need to leave.	工厂正在崩塌。我得离开。
+Main_Ch02_Ace_Ext_Bm_Batclaw_Winch_01	main_ch02_ace_ext_bm_batclaw_winch	蝙蝠侠	The Batclaw won’t work but I can use the winch on the Batmobile.	蝙蝠爪不管用，但我可以用蝙蝠车上的绞盘。
+Main_Ch02_Misc_Batmobile_Route_Failed_01	main_ch02_misc_batmobile_route_failed	蝙蝠侠	I need to get the car into this area before I can use it.	我得先把车开进这片区域，才能用它。
+Main_Ch02_Misc_Batmobile_Route_Failed_02	main_ch02_misc_batmobile_route_failed	蝙蝠侠	I need to get the car into the compound before I can call it.	我得先把车开进厂区，才能召唤它。
+Main_Ch02_Misc_Escape_Batmobile_Thought_02	main_ch02_misc_escape_batmobile_thought	蝙蝠侠	I won’t survive if I leave the Batmobile.	离开蝙蝠车，我活不下来。
+Main_Ch02_Misc_Escape_Batmobile_Thought_03	main_ch02_misc_escape_batmobile_thought	蝙蝠侠	I need to get out of ACE Chemicals. Now.	我得离开ACE化工厂。马上。
+Main_Ch02_Misc_Escape_Batmobile_Thought_01	main_ch02_misc_escape_batmobile_thought	蝙蝠侠	It’s too dangerous to leave the car.	下车太危险了。

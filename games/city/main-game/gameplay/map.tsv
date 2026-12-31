@@ -1,0 +1,348 @@
+id	scene	speaker	en	zh
+FRONTEND/LevelDesc/AceBuilding	FRONTEND/LevelDesc		Ace Chemicals Building	ACE化工厂大楼
+FRONTEND/LevelDesc/BaneSS_B1	FRONTEND/LevelDesc		Krank Co. Toys	克兰克玩具公司
+FRONTEND/LevelDesc/Batman	FRONTEND/LevelDesc		Physical Challenges	体能挑战
+FRONTEND/LevelDesc/CW	FRONTEND/LevelDesc		TYGER Confiscated Goods Vault	TYGER没收物资金库
+FRONTEND/LevelDesc/CW_A1	FRONTEND/LevelDesc		Sewer	下水道
+FRONTEND/LevelDesc/CW_A1_Corridor	FRONTEND/LevelDesc		Collapsed Corridor	坍塌的走廊
+FRONTEND/LevelDesc/CW_A1_Gotham	FRONTEND/LevelDesc		Gotham City	哥谭市
+FRONTEND/LevelDesc/CW_A1_Sewer	FRONTEND/LevelDesc		Sewer	下水道
+FRONTEND/LevelDesc/CW_A1_Storage	FRONTEND/LevelDesc		Confiscated Goods Vault	没收物资金库
+FRONTEND/LevelDesc/CW_C1	FRONTEND/LevelDesc		Harvey Dent's Campaign Office	哈维·丹特竞选办公室
+FRONTEND/LevelDesc/Church	FRONTEND/LevelDesc		Church / Medical Center	教堂 / 医疗中心
+FRONTEND/LevelDesc/Church_B1	FRONTEND/LevelDesc		Medical Center	医疗中心
+FRONTEND/LevelDesc/Court	FRONTEND/LevelDesc		Solomon Wayne Courthouse	所罗门·韦恩法院
+FRONTEND/LevelDesc/Court_B1	FRONTEND/LevelDesc		Solomon Wayne Courthouse	所罗门·韦恩法院
+FRONTEND/LevelDesc/GCPD	FRONTEND/LevelDesc		Gotham City Police Dept.	哥谭市警察局
+FRONTEND/LevelDesc/GCPD_A1	FRONTEND/LevelDesc		Gotham City Police Dept.	哥谭市警察局
+FRONTEND/LevelDesc/GCPD_A1_Secret1	FRONTEND/LevelDesc		Ventilation System	通风系统
+FRONTEND/LevelDesc/GCPD_Global	FRONTEND/LevelDesc		GCPD Building	GCPD大楼
+FRONTEND/LevelDesc/Hush_C1	FRONTEND/LevelDesc		Makeshift Surgery	简易手术室
+FRONTEND/LevelDesc/IvyLair_B1	FRONTEND/LevelDesc		Poison Ivy's Lair	毒藤女的巢穴
+FRONTEND/LevelDesc/MadHatter_02	FRONTEND/LevelDesc		Rabbit Hole	兔子洞
+FRONTEND/LevelDesc/MadHatter_03	FRONTEND/LevelDesc		Wonderland	仙境
+FRONTEND/LevelDesc/Museum	FRONTEND/LevelDesc		Museum	博物馆
+FRONTEND/LevelDesc/Museum_A1	FRONTEND/LevelDesc		Armory	军械库
+FRONTEND/LevelDesc/Museum_B1Pit	FRONTEND/LevelDesc		Gladiator Pit	角斗场
+FRONTEND/LevelDesc/Museum_B2	FRONTEND/LevelDesc		Torture Chamber	刑讯室
+FRONTEND/LevelDesc/Museum_B2_Secret1	FRONTEND/LevelDesc		Alcove	凹室
+FRONTEND/LevelDesc/Museum_C1	FRONTEND/LevelDesc		Trophy Room	陈列室
+FRONTEND/LevelDesc/Museum_C1_Secret1	FRONTEND/LevelDesc		Trophy Room	陈列室
+FRONTEND/LevelDesc/Museum_C1_Secret2	FRONTEND/LevelDesc		Trophy Room	陈列室
+FRONTEND/LevelDesc/Museum_C2	FRONTEND/LevelDesc		War Room	作战室
+FRONTEND/LevelDesc/Museum_S1	FRONTEND/LevelDesc		Iceberg Lounge	冰山俱乐部
+FRONTEND/LevelDesc/Museum_S2	FRONTEND/LevelDesc		Iceberg Chamber	冰山厅
+FRONTEND/LevelDesc/Nora_B1	FRONTEND/LevelDesc		Storage Warehouse 5B	5B号仓库
+FRONTEND/LevelDesc/OWA	FRONTEND/LevelDesc		Park Row	公园街
+FRONTEND/LevelDesc/OWB	FRONTEND/LevelDesc		Amusement Mile	游乐区
+FRONTEND/LevelDesc/OWC	FRONTEND/LevelDesc		Industrial District	工业区
+FRONTEND/LevelDesc/OWD	FRONTEND/LevelDesc		Subway	地铁
+FRONTEND/LevelDesc/OWE	FRONTEND/LevelDesc		The Bowery	包厘街
+FRONTEND/LevelDesc/OW_A1	FRONTEND/LevelDesc		Park Row	公园街
+FRONTEND/LevelDesc/OW_A2	FRONTEND/LevelDesc		Park Row	公园街
+FRONTEND/LevelDesc/OW_A3	FRONTEND/LevelDesc		Park Row	公园街
+FRONTEND/LevelDesc/OW_A4	FRONTEND/LevelDesc		Park Row	公园街
+FRONTEND/LevelDesc/OW_A5	FRONTEND/LevelDesc		Park Row	公园街
+FRONTEND/LevelDesc/OW_A6	FRONTEND/LevelDesc		Park Row	公园街
+FRONTEND/LevelDesc/OW_A7	FRONTEND/LevelDesc		Park Row	公园街
+FRONTEND/LevelDesc/OW_A8	FRONTEND/LevelDesc		Park Row	公园街
+FRONTEND/LevelDesc/OW_A9	FRONTEND/LevelDesc		Park Row	公园街
+FRONTEND/LevelDesc/OW_B0	FRONTEND/LevelDesc		Amusement Mile	游乐区
+FRONTEND/LevelDesc/OW_B1	FRONTEND/LevelDesc		Amusement Mile	游乐区
+FRONTEND/LevelDesc/OW_B2	FRONTEND/LevelDesc		Amusement Mile	游乐区
+FRONTEND/LevelDesc/OW_B3	FRONTEND/LevelDesc		Amusement Mile	游乐区
+FRONTEND/LevelDesc/OW_B4	FRONTEND/LevelDesc		Amusement Mile	游乐区
+FRONTEND/LevelDesc/OW_B5	FRONTEND/LevelDesc		Amusement Mile	游乐区
+FRONTEND/LevelDesc/OW_B6	FRONTEND/LevelDesc		Amusement Mile	游乐区
+FRONTEND/LevelDesc/OW_B7	FRONTEND/LevelDesc		Amusement Mile	游乐区
+FRONTEND/LevelDesc/OW_C1	FRONTEND/LevelDesc		Industrial District	工业区
+FRONTEND/LevelDesc/OW_C2	FRONTEND/LevelDesc		Industrial District	工业区
+FRONTEND/LevelDesc/OW_C3	FRONTEND/LevelDesc		Industrial District	工业区
+FRONTEND/LevelDesc/OW_C4	FRONTEND/LevelDesc		Industrial District	工业区
+FRONTEND/LevelDesc/OW_C5	FRONTEND/LevelDesc		Industrial District	工业区
+FRONTEND/LevelDesc/OW_C6	FRONTEND/LevelDesc		Industrial District	工业区
+FRONTEND/LevelDesc/OW_C7	FRONTEND/LevelDesc		Industrial District	工业区
+FRONTEND/LevelDesc/OW_D0	FRONTEND/LevelDesc		Subway Station	地铁站
+FRONTEND/LevelDesc/OW_D1	FRONTEND/LevelDesc		Subway Station	地铁站
+FRONTEND/LevelDesc/OW_D2	FRONTEND/LevelDesc		Subway Tunnels	地铁隧道
+FRONTEND/LevelDesc/OW_D3	FRONTEND/LevelDesc		Subway Terminal	地铁总站
+FRONTEND/LevelDesc/OW_D3_Override	FRONTEND/LevelDesc		Subway Terminal	地铁总站
+FRONTEND/LevelDesc/OW_D4	FRONTEND/LevelDesc		Subway Maintenance Access	地铁检修入口
+FRONTEND/LevelDesc/OW_D5	FRONTEND/LevelDesc		Subway Maintenance Access	地铁检修入口
+FRONTEND/LevelDesc/OW_E1	FRONTEND/LevelDesc		The Bowery	包厘街
+FRONTEND/LevelDesc/OW_E2	FRONTEND/LevelDesc		The Bowery	包厘街
+FRONTEND/LevelDesc/OW_E3	FRONTEND/LevelDesc		The Bowery	包厘街
+FRONTEND/LevelDesc/OW_E4	FRONTEND/LevelDesc		The Bowery	包厘街
+FRONTEND/LevelDesc/OW_E5	FRONTEND/LevelDesc		The Bowery	包厘街
+FRONTEND/LevelDesc/OW_E6	FRONTEND/LevelDesc		The Bowery	包厘街
+FRONTEND/LevelDesc/OW_E7	FRONTEND/LevelDesc		Arkham City Processing Center	阿卡姆之城收押中心
+FRONTEND/LevelDesc/OW_E7_Secret	FRONTEND/LevelDesc		Arkham City Processing Center	阿卡姆之城收押中心
+FRONTEND/LevelDesc/OW_E8	FRONTEND/LevelDesc		Arkham City Processing Center	阿卡姆之城收押中心
+FRONTEND/LevelDesc/ProcessingCenter	FRONTEND/LevelDesc		Arkham City Processing Center	阿卡姆之城收押中心
+FRONTEND/LevelDesc/Riddler_01	FRONTEND/LevelDesc		Riddler Room	谜语人房间
+FRONTEND/LevelDesc/Riddler_03	FRONTEND/LevelDesc		Riddler Room	谜语人房间
+FRONTEND/LevelDesc/Riddler_04	FRONTEND/LevelDesc		Riddler Room	谜语人房间
+FRONTEND/LevelDesc/Riddler_05	FRONTEND/LevelDesc		Riddler Room	谜语人房间
+FRONTEND/LevelDesc/Riddler_07	FRONTEND/LevelDesc		Riddler Room	谜语人房间
+FRONTEND/LevelDesc/Riddler_08	FRONTEND/LevelDesc		Riddler's Lair	谜语人的巢穴
+FRONTEND/LevelDesc/Steel	FRONTEND/LevelDesc		Steel Mill	钢铁厂
+FRONTEND/LevelDesc/Steel_A1	FRONTEND/LevelDesc		Smelting Chamber	熔炼室
+FRONTEND/LevelDesc/Steel_B1	FRONTEND/LevelDesc		Loading Bay	装卸区
+FRONTEND/LevelDesc/Steel_B1_Office	FRONTEND/LevelDesc		Manager's Office	经理办公室
+FRONTEND/LevelDesc/Steel_B1_Secret1	FRONTEND/LevelDesc		Ventilation System	通风系统
+FRONTEND/LevelDesc/Steel_B1_main	FRONTEND/LevelDesc		Loading Bay	装卸区
+FRONTEND/LevelDesc/Steel_B2	FRONTEND/LevelDesc		Boiler Room	锅炉房
+FRONTEND/LevelDesc/Steel_B3	FRONTEND/LevelDesc		Joker's Fun House	小丑的欢乐屋
+FRONTEND/LevelDesc/Steel_C1	FRONTEND/LevelDesc		Waste Exchange	废料转运处
+FRONTEND/LevelDesc/Steel_C2	FRONTEND/LevelDesc		Assembly Line	装配线
+FRONTEND/LevelDesc/Steel_C3	FRONTEND/LevelDesc		Freight Elevator	货运电梯
+FRONTEND/LevelDesc/Steel_C4	FRONTEND/LevelDesc		Cooling Tunnel - B	冷却隧道 - B
+FRONTEND/LevelDesc/Steel_C4_Secret1	FRONTEND/LevelDesc		Alcove	凹室
+FRONTEND/LevelDesc/Steel_C4_Secret2	FRONTEND/LevelDesc		Ventilation System	通风系统
+FRONTEND/LevelDesc/Steel_C5	FRONTEND/LevelDesc		Cooling Tunnel - D	冷却隧道 - D
+FRONTEND/LevelDesc/Tower	FRONTEND/LevelDesc		Wonder Tower	奇迹塔
+FRONTEND/LevelDesc/TygerBuilding	FRONTEND/LevelDesc		Confiscated Goods Vault	没收物资金库
+FRONTEND/LevelDesc/Under	FRONTEND/LevelDesc		Wonder City	奇迹之城
+FRONTEND/LevelDesc/Under_A3	FRONTEND/LevelDesc		Wonder Tower Foundations	奇迹塔地基
+FRONTEND/LevelDesc/Under_B4	FRONTEND/LevelDesc		Wonder Tower	奇迹塔
+FRONTEND/LevelDesc/Under_B4_bis	FRONTEND/LevelDesc		Tower	塔楼
+FRONTEND/LevelDesc/Under_B5	FRONTEND/LevelDesc		Collapsed Streets	坍塌的街道
+FRONTEND/LevelDesc/Under_B6	FRONTEND/LevelDesc		Security Control Center	安保控制中心
+FRONTEND/LevelDesc/Under_B6_bis	FRONTEND/LevelDesc		Observation Deck	观景台
+FRONTEND/LevelDesc/Under_C1	FRONTEND/LevelDesc		Collapsed Streets	坍塌的街道
+FRONTEND/LevelDesc/Under_C1_Secret1	FRONTEND/LevelDesc		Collapsed Streets	坍塌的街道
+FRONTEND/LevelDesc/Under_C2	FRONTEND/LevelDesc		Wonder Avenue	奇迹大道
+FRONTEND/LevelDesc/Under_C2_Corridor	FRONTEND/LevelDesc		Secret Corridor	秘密走廊
+FRONTEND/LevelDesc/Under_C2_main	FRONTEND/LevelDesc		Wonder Avenue	奇迹大道
+FRONTEND/LevelDesc/Under_C2_part2	FRONTEND/LevelDesc		Wonder Avenue	奇迹大道
+FRONTEND/LevelDesc/Under_C2_part3	FRONTEND/LevelDesc		Wonder Avenue	奇迹大道
+FRONTEND/LevelDesc/Under_C3	FRONTEND/LevelDesc		Wonder Drive	奇迹路
+FRONTEND/LevelDesc/Under_S1	FRONTEND/LevelDesc		Chamber of the Demon	恶魔密室
+FRONTEND/LevelDesc/Under_S1_Secret	FRONTEND/LevelDesc		Chamber of the Demon	恶魔密室
+FRONTEND/LevelDesc/Under_S1_Stairs	FRONTEND/LevelDesc		Secret Stairs	秘密楼梯
+FRONTEND/LevelDesc/Underworld	FRONTEND/LevelDesc		Wonder City	奇迹之城
+GFxUI/Map/AddSSWaypoint	GFxUI/Map		Set As Current Objective	设为当前目标
+GFxUI/Map/AddWaypoint	GFxUI/Map		Set Custom Waypoint	设置自定义路径点
+GFxUI/Map/BaneSS	GFxUI/Map		Arkham City - Amusement Mile	阿卡姆之城 - 游乐区
+GFxUI/Map/BasementLevel	GFxUI/Map		BASEMENT LEVEL	地下层
+GFxUI/Map/Bios	GFxUI/Map		Bio	人物档案
+GFxUI/Map/CW	GFxUI/Map		Arkham City - The Bowery	阿卡姆之城 - 包厘街
+GFxUI/Map/CaseFileIcon	GFxUI/Map		Details	详情
+GFxUI/Map/CaseFiles	GFxUI/Map		SIDE MISSIONS	支线任务
+GFxUI/Map/CatwomanLootBar	GFxUI/Map		CATWOMAN'S LOOT	猫女的战利品
+GFxUI/Map/Center	GFxUI/Map		Center	居中
+GFxUI/Map/ChangeFilter	GFxUI/Map		Side Mission Progress	支线任务进度
+GFxUI/Map/Church	GFxUI/Map		Church	教堂
+GFxUI/Map/ClearWaypoint	GFxUI/Map		Remove Waypoint	移除路径点
+GFxUI/Map/Close	GFxUI/Map		Close	关闭
+GFxUI/Map/CloseDB	GFxUI/Map		Arkham City	阿卡姆之城
+GFxUI/Map/Closed	GFxUI/Map		CLOSED	已关闭
+GFxUI/Map/CoordEast	GFxUI/Map		E	东
+GFxUI/Map/CoordNorth	GFxUI/Map		N	北
+GFxUI/Map/CoordSouth	GFxUI/Map		S	南
+GFxUI/Map/CoordWest	GFxUI/Map		W	西
+GFxUI/Map/Court	GFxUI/Map		Two-Face's courthouse	双面人的法院
+GFxUI/Map/Courthouse	GFxUI/Map		Two-Face's courthouse	双面人的法院
+GFxUI/Map/CriminalDatabase	GFxUI/Map		Side Missions	支线任务
+GFxUI/Map/Deceased	GFxUI/Map		Deceased	已死亡
+GFxUI/Map/DentsOffice	GFxUI/Map		Campaign Office	竞选办公室
+GFxUI/Map/East	GFxUI/Map		East	东
+GFxUI/Map/Enter	GFxUI/Map		Enter Location	进入地点
+GFxUI/Map/ExitToOverworld	GFxUI/Map		EXIT	出口
+GFxUI/Map/GCPD	GFxUI/Map		G.C.P.D Precinct building	GCPD分局大楼
+GFxUI/Map/Garden	GFxUI/Map		Botanical Gardens	植物园
+GFxUI/Map/GoalReachedUserDesc	GFxUI/Map		Custom waypoint	自定义路径点
+GFxUI/Map/GoalReachedUserIconTitle	GFxUI/Map		REACHED OBJECTIVE MARKER FOR:	已到达目标标记：
+GFxUI/Map/GoalReachedUserTitle	GFxUI/Map		REACHED OBJECTIVE MARKER FOR:	已到达目标标记：
+GFxUI/Map/GoalSetUserDesc	GFxUI/Map		Custom waypoint	自定义路径点
+GFxUI/Map/GoalSetUserIconTitle	GFxUI/Map		OBJECTIVE MARKER CHANGED TO:	目标标记已更改为：
+GFxUI/Map/GoalSetUserTitle	GFxUI/Map		OBJECTIVE MARKER CHANGED TO:	目标标记已更改为：
+GFxUI/Map/GothamCity	GFxUI/Map		GOTHAM CITY	哥谭市
+GFxUI/Map/GroundLevel	GFxUI/Map		GROUND LEVEL	地面层
+GFxUI/Map/HideRiddler	GFxUI/Map		Hide ?	隐藏 ?
+GFxUI/Map/Hush	GFxUI/Map		Arkham City - Park Row	阿卡姆之城 - 公园街
+GFxUI/Map/IvyLair	GFxUI/Map		Arkham City - Amusement Mile	阿卡姆之城 - 游乐区
+GFxUI/Map/MadHatter	GFxUI/Map		Arkham City - Park Row	阿卡姆之城 - 公园街
+GFxUI/Map/MapObj_InSubMap	GFxUI/Map		There is something to do at this location!	这个地点有事可做！
+GFxUI/Map/MapUnavailable	GFxUI/Map		MAP NOT AVAILABLE	地图不可用
+GFxUI/Map/MissingOfficers	GFxUI/Map		Missing GCPD Officers	失踪的GCPD警官
+GFxUI/Map/Museum	GFxUI/Map		Museum	博物馆
+GFxUI/Map/Nora	GFxUI/Map		Arkham City - Industrial District	阿卡姆之城 - 工业区
+GFxUI/Map/North	GFxUI/Map		North	北
+GFxUI/Map/NotAvailable	GFxUI/Map		MAP NOT AVAILABLE	地图不可用
+GFxUI/Map/OW	GFxUI/Map		Arkham City Streets	阿卡姆之城街道
+GFxUI/Map/OW_A	GFxUI/Map		Arkham City - Park Row	阿卡姆之城 - 公园街
+GFxUI/Map/OW_B	GFxUI/Map		Arkham City - Amusement Mile	阿卡姆之城 - 游乐区
+GFxUI/Map/OW_C	GFxUI/Map		Arkham City - Industrial District	阿卡姆之城 - 工业区
+GFxUI/Map/OW_D	GFxUI/Map		Arkham City - Metro Subway	阿卡姆之城 - 地铁
+GFxUI/Map/OW_E	GFxUI/Map		Arkham City - The Bowery	阿卡姆之城 - 包厘街
+GFxUI/Map/Objectives	GFxUI/Map		OBJECTIVES	目标
+GFxUI/Map/ObjectivesTitle	GFxUI/Map		MAIN OBJECTIVES:	主要目标：
+GFxUI/Map/Pan	GFxUI/Map		Pan	平移
+GFxUI/Map/Progress	GFxUI/Map		Progress	进度
+GFxUI/Map/RemoveWaypoint	GFxUI/Map		Return To Main Objective	返回主要目标
+GFxUI/Map/Rescued	GFxUI/Map		RESCUED	已救出
+GFxUI/Map/RestrictedArea	GFxUI/Map		RESTRICTED AREA	禁区
+GFxUI/Map/Riddler	GFxUI/Map		Riddler Room	谜语人房间
+GFxUI/Map/RiddlerList	GFxUI/Map		HOSTAGES:	人质：
+GFxUI/Map/SetFilter	GFxUI/Map		View Side Mission Info	查看支线任务信息
+GFxUI/Map/ShowAll	GFxUI/Map		Show all	全部显示
+GFxUI/Map/ShowBatman	GFxUI/Map		Show Batman	显示蝙蝠侠
+GFxUI/Map/ShowRiddler	GFxUI/Map		Show ?	显示 ?
+GFxUI/Map/Steel	GFxUI/Map		Sionis Steel Mill	西昂尼斯钢铁厂
+GFxUI/Map/SteelWorks	GFxUI/Map		Sionis Steel Mill	西昂尼斯钢铁厂
+GFxUI/Map/Theatre	GFxUI/Map		Theatre	剧院
+GFxUI/Map/Title	GFxUI/Map		Map & Objectives	地图与目标
+GFxUI/Map/Under	GFxUI/Map		Wonder City	奇迹之城
+GFxUI/Map/View	GFxUI/Map		View	查看
+GFxUI/Map/West	GFxUI/Map		West	西
+GFxUI/Map/WorldMap	GFxUI/Map		Arkham City	阿卡姆之城
+GFxUI/Map/Zoom	GFxUI/Map		Zoom	缩放
+GFxUI/Map/ZoomIn	GFxUI/Map		Zoom in	放大
+GFxUI/Map/ZoomOut	GFxUI/Map		Zoom out	缩小
+GFxUI/Map/Zsasz	GFxUI/Map		Arkham City - Industrial District	阿卡姆之城 - 工业区
+GFxUI/MapIcon/ARChallenge1	GFxUI/MapIcon		AR Training (1 of 4)	AR训练（1/4）
+GFxUI/MapIcon/ARChallenge2	GFxUI/MapIcon		AR Training (2 of 4)	AR训练（2/4）
+GFxUI/MapIcon/ARChallenge3	GFxUI/MapIcon		AR Training (3 of 4)	AR训练（3/4）
+GFxUI/MapIcon/ARChallenge4	GFxUI/MapIcon		AR Training (4 of 4)	AR训练（4/4）
+GFxUI/MapIcon/ARChallenge5	GFxUI/MapIcon		Advanced AR Training 1	高级AR训练1
+GFxUI/MapIcon/ARChallenge6	GFxUI/MapIcon		Advanced AR Training 2	高级AR训练2
+GFxUI/MapIcon/ARChallenge7	GFxUI/MapIcon		Advanced AR Training 3	高级AR训练3
+GFxUI/MapIcon/ARChallenge8	GFxUI/MapIcon		Advanced AR Training 4	高级AR训练4
+GFxUI/MapIcon/ARChallengeGrapnel	GFxUI/MapIcon		Grapnel Boost Upgrade	抓钩加速升级
+GFxUI/MapIcon/ArkhamBullyE3DemoRyder	GFxUI/MapIcon		Assault In Progress	有人正在行凶
+GFxUI/MapIcon/ArkhamBullyOWA7a	GFxUI/MapIcon		Assault In Progress	有人正在行凶
+GFxUI/MapIcon/ArkhamBullyOWA7b	GFxUI/MapIcon		Assault In Progress	有人正在行凶
+GFxUI/MapIcon/ArkhamBullyOWA7c	GFxUI/MapIcon		Assault In Progress	有人正在行凶
+GFxUI/MapIcon/ArkhamBullyOWA8	GFxUI/MapIcon		Assault In Progress	有人正在行凶
+GFxUI/MapIcon/ArkhamBullyOWE1a	GFxUI/MapIcon		Assault In Progress	有人正在行凶
+GFxUI/MapIcon/ArkhamBullyOWE1b	GFxUI/MapIcon		Assault In Progress	有人正在行凶
+GFxUI/MapIcon/ArkhamBullyOWE4	GFxUI/MapIcon		Assault In Progress	有人正在行凶
+GFxUI/MapIcon/ArkhamBullyOWE5	GFxUI/MapIcon		Assault In Progress	有人正在行凶
+GFxUI/MapIcon/ArkhamBullyOWR2_Ryder	GFxUI/MapIcon		Assault In Progress	有人正在行凶
+GFxUI/MapIcon/ArkhamBullyOWR2_RyderSub	GFxUI/MapIcon		Assault In Progress	有人正在行凶
+GFxUI/MapIcon/ArkhamBullyOWR4_RyderSub	GFxUI/MapIcon		Assault in Progress	有人正在行凶
+GFxUI/MapIcon/ArkhamBullyOWRC1a	GFxUI/MapIcon		Assault In Progress	有人正在行凶
+GFxUI/MapIcon/ArkhamBullyOWRC1b	GFxUI/MapIcon		Assault In Progress	有人正在行凶
+GFxUI/MapIcon/ArkhamBullyOWRC2a	GFxUI/MapIcon		Assault In Progress	有人正在行凶
+GFxUI/MapIcon/ArkhamBullyOWRC2b	GFxUI/MapIcon		Assault In Progress	有人正在行凶
+GFxUI/MapIcon/ArkhamBullyOWRC3	GFxUI/MapIcon		Assault In Progress	有人正在行凶
+GFxUI/MapIcon/ArkhamBullyOWRE1	GFxUI/MapIcon		Assault In Progress	有人正在行凶
+GFxUI/MapIcon/ArkhamBullyR3	GFxUI/MapIcon		Assault In Progress	有人正在行凶
+GFxUI/MapIcon/AssassinBandages	GFxUI/MapIcon		Scan Assassin's Bandages	扫描刺客的绷带
+GFxUI/MapIcon/Breakable	GFxUI/MapIcon		Breakable Object	可破坏物
+GFxUI/MapIcon/CCTV	GFxUI/MapIcon		TYGER Security Camera	TYGER安保摄像头
+GFxUI/MapIcon/CH1_Find_Courthouse	GFxUI/MapIcon		Enter The Courthouse	进入法院
+GFxUI/MapIcon/CH2_Steel_Exterior	GFxUI/MapIcon		Access Steel Mill	进入钢铁厂
+GFxUI/MapIcon/CH6SteelB2POI	GFxUI/MapIcon		Mister Freeze Stolen Equipment	急冻人失窃的装备
+GFxUI/MapIcon/CH7_Access_Tower	GFxUI/MapIcon		Access Wonder Tower	进入奇迹塔
+GFxUI/MapIcon/CWPickup	GFxUI/MapIcon		Catwoman Trophy	猫女奖杯
+GFxUI/MapIcon/CW_CW3_Main_Break_In_Storage	GFxUI/MapIcon		Break Into Vault	闯入金库
+GFxUI/MapIcon/Catwoman_SwitchPoint	GFxUI/MapIcon		Character Switch Point	角色切换点
+GFxUI/MapIcon/Ch4_OW_Museum_Exit_Ninja_Blood	GFxUI/MapIcon		Track Assassin's Blood	追踪刺客的血迹
+GFxUI/MapIcon/Ch5IcebergLoungePOI	GFxUI/MapIcon		Undercover Cops With Gadget Upgrade	持有装备升级的卧底警察
+GFxUI/MapIcon/Church_CH2_Bullet	GFxUI/MapIcon		Locate Shooter	找到枪手
+GFxUI/MapIcon/CopBlood	GFxUI/MapIcon		Forensic Trail: Cop's Blood	取证踪迹：警察的血
+GFxUI/MapIcon/Court_CH2_Bullet	GFxUI/MapIcon		Scan Crime Scene	扫描犯罪现场
+GFxUI/MapIcon/GCPD_CH5_Return	GFxUI/MapIcon		Deliver Blood To Freeze	把血送去给急冻人
+GFxUI/MapIcon/InSubLoc	GFxUI/MapIcon		(inside building)	（建筑内）
+GFxUI/MapIcon/Museum_CH3_Rescue_Freeze	GFxUI/MapIcon		Rescue Mister Freeze	救出急冻人
+GFxUI/MapIcon/Museum_CH4_NinjaBlood	GFxUI/MapIcon		Scan Assassin's Blood	扫描刺客的血迹
+GFxUI/MapIcon/Museum_CW9_Main_TwoFace	GFxUI/MapIcon		Retrieve Loot From Two-Face	从双面人手中夺回战利品
+GFxUI/MapIcon/Museum_Cop	GFxUI/MapIcon		GCPD Officer	GCPD警官
+GFxUI/MapIcon/Museum_Cop1	GFxUI/MapIcon		GCPD Officer	GCPD警官
+GFxUI/MapIcon/Museum_Cop2	GFxUI/MapIcon		GCPD Officer	GCPD警官
+GFxUI/MapIcon/Museum_Cop3	GFxUI/MapIcon		GCPD Officer	GCPD警官
+GFxUI/MapIcon/Museum_Cop4	GFxUI/MapIcon		GCPD Officer	GCPD警官
+GFxUI/MapIcon/Museum_Cop5	GFxUI/MapIcon		GCPD Officer	GCPD警官
+GFxUI/MapIcon/Museum_Cop6	GFxUI/MapIcon		GCPD Officer	GCPD警官
+GFxUI/MapIcon/Museum_Cop7	GFxUI/MapIcon		GCPD Officer	GCPD警官
+GFxUI/MapIcon/Museum_Cop8	GFxUI/MapIcon		GCPD Officer	GCPD警官
+GFxUI/MapIcon/Museum_Cop9	GFxUI/MapIcon		GCPD Officer	GCPD警官
+GFxUI/MapIcon/NinjaBlood_OWTrailStart	GFxUI/MapIcon		Forensic Trail: Assassin's Blood	取证踪迹：刺客的血
+GFxUI/MapIcon/OW_CW2_Sub_Gadgets	GFxUI/MapIcon		Retrieve Equipment	取回装备
+GFxUI/MapIcon/OW_CW2_Sub_Lair	GFxUI/MapIcon		Break Into Ivy's Lair	闯入毒藤女的巢穴
+GFxUI/MapIcon/OW_CW3_Main_Batman	GFxUI/MapIcon		Rescue Batman	救出蝙蝠侠
+GFxUI/MapIcon/OW_CW9_Main_Valuables	GFxUI/MapIcon		Retrieve Loot	取回战利品
+GFxUI/MapIcon/OW_Player_MadHatter_01	GFxUI/MapIcon		Mad Hatter's Hideout	疯帽匠的藏身处
+GFxUI/MapIcon/Pickup	GFxUI/MapIcon		Riddler Trophy	谜语人奖杯
+GFxUI/MapIcon/Player	GFxUI/MapIcon		Current Location	当前位置
+GFxUI/MapIcon/Rescue_Sharp	GFxUI/MapIcon		Rescue Quincy Sharp	救出昆西·夏普
+GFxUI/MapIcon/Rescue_VV	GFxUI/MapIcon		Rescue Vicki Vale	救出维琪·维尔
+GFxUI/MapIcon/Riddle	GFxUI/MapIcon		Riddle	谜语
+GFxUI/MapIcon/RiddlerItem	GFxUI/MapIcon		Riddler Trophy	谜语人奖杯
+GFxUI/MapIcon/SSBanePOI	GFxUI/MapIcon		Distress Flare	求救信号弹
+GFxUI/MapIcon/SSDeadshotPOI	GFxUI/MapIcon		S.O.S. Broadcast Source	求救广播来源
+GFxUI/MapIcon/SSHushPOI	GFxUI/MapIcon		Crime Scene: Unidentified Murder Victim	犯罪现场：身份不明的命案受害者
+GFxUI/MapIcon/SSHushPOI2	GFxUI/MapIcon		Identity Theft Victim #2	“身份盗窃案”2号受害者
+GFxUI/MapIcon/SSHushPOI3	GFxUI/MapIcon		Identity Theft Victim #3	“身份盗窃案”3号受害者
+GFxUI/MapIcon/SSMadHatterPOI	GFxUI/MapIcon		Cure Drop Off Point	解药投放点
+GFxUI/MapIcon/SSRiddlerPOI	GFxUI/MapIcon		Medical Team Missing	医疗队失踪
+GFxUI/MapIcon/SS_Azrael_Glyph1	GFxUI/MapIcon		Mysterious Symbol	神秘符号
+GFxUI/MapIcon/SS_Azrael_Glyph2	GFxUI/MapIcon		Mysterious Symbol	神秘符号
+GFxUI/MapIcon/SS_Azrael_Glyph3	GFxUI/MapIcon		Mysterious Symbol	神秘符号
+GFxUI/MapIcon/SS_Azrael_Glyph4	GFxUI/MapIcon		Mysterious Symbol	神秘符号
+GFxUI/MapIcon/SS_Azrael_Location	GFxUI/MapIcon		Location Revealed By Symbols	符号揭示的地点
+GFxUI/MapIcon/SS_Bane_Crate_MuseumC2	GFxUI/MapIcon		Titan Container in Museum	博物馆里的泰坦容器
+GFxUI/MapIcon/SS_Bane_Crate_OWC	GFxUI/MapIcon		Titan Container	泰坦容器
+GFxUI/MapIcon/SS_Bane_Crate_OWD	GFxUI/MapIcon		Titan Container	泰坦容器
+GFxUI/MapIcon/SS_Bane_Crate_OWE	GFxUI/MapIcon		Titan Container	泰坦容器
+GFxUI/MapIcon/SS_Bane_Crate_SteelB1	GFxUI/MapIcon		Titan Container in Steel Mill	钢铁厂里的泰坦容器
+GFxUI/MapIcon/SS_Bane_Crate_UnderA3	GFxUI/MapIcon		Titan Container	泰坦容器
+GFxUI/MapIcon/SS_Bane_Location	GFxUI/MapIcon		Bane's Hideout	贝恩的藏身处
+GFxUI/MapIcon/SS_DeadShot_Crime1	GFxUI/MapIcon		Crime Scene: Sniper Victim	犯罪现场：狙击受害者
+GFxUI/MapIcon/SS_DeadShot_Crime2	GFxUI/MapIcon		Crime Scene: Sniper Position	犯罪现场：狙击手的位置
+GFxUI/MapIcon/SS_DeadShot_Crime3	GFxUI/MapIcon		Crime Scene: Deadshot Victim #2	犯罪现场：死亡射手2号受害者
+GFxUI/MapIcon/SS_DeadShot_Crime4	GFxUI/MapIcon		Crime Scene: Deadshot Firing Position	犯罪现场：死亡射手的射击位置
+GFxUI/MapIcon/SS_DeadShot_Crime5	GFxUI/MapIcon		Crime Scene: Deadshot Victim #3	犯罪现场：死亡射手3号受害者
+GFxUI/MapIcon/SS_DeadShot_Crime6	GFxUI/MapIcon		Bullet Ricochet Point	跳弹点
+GFxUI/MapIcon/SS_DeadShot_Crime7	GFxUI/MapIcon		Crime Scene: Deadshot Firing Position	犯罪现场：死亡射手的射击位置
+GFxUI/MapIcon/SS_DeadShot_Location	GFxUI/MapIcon		Deadshot's Showdown	与死亡射手决战
+GFxUI/MapIcon/SS_DeadShot_Locked	GFxUI/MapIcon		Deadshot Locked Up	死亡射手已被关押
+GFxUI/MapIcon/SS_DeadShot_PossibleA	GFxUI/MapIcon		Possible Deadshot Evidence	可能与死亡射手有关的证据
+GFxUI/MapIcon/SS_DeadShot_PossibleB	GFxUI/MapIcon		Possible Deadshot Evidence	可能与死亡射手有关的证据
+GFxUI/MapIcon/SS_DeadShot_PossibleC	GFxUI/MapIcon		Possible Deadshot Evidence	可能与死亡射手有关的证据
+GFxUI/MapIcon/SS_DeadShot_Real	GFxUI/MapIcon		Deadshot's PDA	死亡射手的PDA
+GFxUI/MapIcon/SS_DeadShot_RyderLocation	GFxUI/MapIcon		Jack Ryder Assassination Location	杰克·莱德暗杀地点
+GFxUI/MapIcon/SS_DeadShot_Tracjectory1	GFxUI/MapIcon		Sniper Rifle Bullet Trajectory	狙击步枪弹道
+GFxUI/MapIcon/SS_DeadShot_Tracjectory2	GFxUI/MapIcon		Sniper Rifle Bullet Trajectory	狙击步枪弹道
+GFxUI/MapIcon/SS_DeadShot_Tracjectory3	GFxUI/MapIcon		Sniper Rifle Bullet Trajectory	狙击步枪弹道
+GFxUI/MapIcon/SS_DeadShot_Tracjectory4	GFxUI/MapIcon		Sniper Rifle Bullet Trajectory	狙击步枪弹道
+GFxUI/MapIcon/SS_DeadShot_Victim2Zone	GFxUI/MapIcon		Deadshot Victim #2 Approx. Location	死亡射手2号受害者大致位置
+GFxUI/MapIcon/SS_DeadShot_Victim3Zone	GFxUI/MapIcon		Deadshot Victim #3 Approx. Location	死亡射手3号受害者大致位置
+GFxUI/MapIcon/SS_Hush_End1	GFxUI/MapIcon		Forensic Trail: Murder Victim's Blood	取证踪迹：命案受害者的血
+GFxUI/MapIcon/SS_Hush_End2	GFxUI/MapIcon		Forensic Trail: Bleach	取证踪迹：漂白剂
+GFxUI/MapIcon/SS_Hush_Objective	GFxUI/MapIcon		Identity Thief's Hideout	身份窃贼的藏身处
+GFxUI/MapIcon/SS_Hush_Start1	GFxUI/MapIcon		Forensic Trail: Murder Victim's Blood	取证踪迹：命案受害者的血
+GFxUI/MapIcon/SS_Hush_Start2	GFxUI/MapIcon		Forensic Trail: Bleach	取证踪迹：漂白剂
+GFxUI/MapIcon/SS_Hush_Victim1	GFxUI/MapIcon		Crime Scene: Murder Victim	犯罪现场：命案受害者
+GFxUI/MapIcon/SS_Hush_Victim2	GFxUI/MapIcon		Crime Scene: Identity Theft Victim #2	犯罪现场：“身份盗窃案”2号受害者
+GFxUI/MapIcon/SS_Hush_Victim3	GFxUI/MapIcon		Crime Scene: Identity Theft Victim #3	犯罪现场：“身份盗窃案”3号受害者
+GFxUI/MapIcon/SS_Hush_Witness1	GFxUI/MapIcon		Potential Identity Theft Witness	“身份盗窃案”的可能目击者
+GFxUI/MapIcon/SS_Hush_Witness3	GFxUI/MapIcon		Potential Identity Theft Witness	“身份盗窃案”的可能目击者
+GFxUI/MapIcon/SS_Mad_Hatter_Location	GFxUI/MapIcon		Mad Hatter's Hideout	疯帽匠的藏身处
+GFxUI/MapIcon/SS_Nora_FreezeLocation	GFxUI/MapIcon		Mister Freeze's Lab	急冻人的实验室
+GFxUI/MapIcon/SS_Nora_NoraLocation	GFxUI/MapIcon		Nora Fries Location	诺拉·弗莱斯所在地点
+GFxUI/MapIcon/SS_Nora_NoraZone	GFxUI/MapIcon		Nora Fries Approx. Location	诺拉·弗莱斯大致位置
+GFxUI/MapIcon/SS_Riddler_Hostage0	GFxUI/MapIcon		Riddler Hostage	谜语人的人质
+GFxUI/MapIcon/SS_Riddler_Location	GFxUI/MapIcon		Riddler's Hideout	谜语人的藏身处
+GFxUI/MapIcon/SS_Riddler_Room1	GFxUI/MapIcon		Riddler Hostage	谜语人的人质
+GFxUI/MapIcon/SS_Riddler_Room2	GFxUI/MapIcon		Riddler Hostage	谜语人的人质
+GFxUI/MapIcon/SS_Riddler_Room3	GFxUI/MapIcon		Riddler Hostage	谜语人的人质
+GFxUI/MapIcon/SS_Riddler_Room4	GFxUI/MapIcon		Riddler Hostage	谜语人的人质
+GFxUI/MapIcon/SS_Riddler_Room5	GFxUI/MapIcon		Riddler Hostage	谜语人的人质
+GFxUI/MapIcon/SS_Riddler_Room6	GFxUI/MapIcon		Riddler's Hideout	谜语人的藏身处
+GFxUI/MapIcon/SS_Zsasz_Location	GFxUI/MapIcon		Zsasz's Hideout	萨斯的藏身处
+GFxUI/MapIcon/SS_Zsasz_RingingPhone	GFxUI/MapIcon		Ringing Phone	响铃的电话
+GFxUI/MapIcon/Steel_CH2_Sub_7_Office	GFxUI/MapIcon		Break Into Office	闯入办公室
+GFxUI/MapIcon/Steel_CH6_Office	GFxUI/MapIcon		Locate Joker	找到小丑
+GFxUI/MapIcon/Steel_Ch2_Sub_6_Doc	GFxUI/MapIcon		Doctor	医生
+GFxUI/MapIcon/ThugAss	GFxUI/MapIcon		Assault In Progress	有人正在行凶
+GFxUI/MapIcon/Under_CH7_Main_Stop_Airstrikes	GFxUI/MapIcon		Breach Observation Deck	攻入观景台
+GFxUI/MapIcon/UserMarker	GFxUI/MapIcon		Custom Waypoint	自定义路径点
+GFxUI/MapIcon/Victim1Blood	GFxUI/MapIcon		Forensic Trail: Murder Victim's Blood	取证踪迹：命案受害者的血
+GFxUI/MapIcon/assassinBlood	GFxUI/MapIcon		Forensic Trail: Assassin's Blood	取证踪迹：刺客的血
+GFxUI/MapOverlays/Deadshot_CrossReferencing	GFxUI/MapOverlays		Cross referencing lead rich areas and substations.	正在交叉比对含铅量高的区域和变电站。
+GFxUI/MapOverlays/Deadshot_CrossReferencingEnd	GFxUI/MapOverlays		Cross referencing terminated. 3 potential targets identified.	交叉比对结束。已找到3个可能的目标。
+GFxUI/MapOverlays/Deadshot_HighlightingLead	GFxUI/MapOverlays		Highlighting lead rich areas.	正在标示含铅量高的区域。
+GFxUI/MapOverlays/Deadshot_HighlightingSubstations	GFxUI/MapOverlays		Pinpointing substations in Arkham City.	正在确定阿卡姆之城内变电站的位置。

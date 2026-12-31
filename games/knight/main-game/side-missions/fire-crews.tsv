@@ -1,0 +1,567 @@
+id	scene	speaker	en	zh
+Main_Miss_Wheel_Firecrews_A_01	main_miss_wheel_firecrews_a	蝙蝠侠	The missing fire crew’s not safe on these streets. I’ll start by checking Dixon Dock West. That was their last reported location.	失踪的消防队在这些街上不安全。我先去迪克森码头西区查看。那是他们最后报告的位置。
+Side_Firecrew_Part_1_Bm_Thought_01	side_firecrew_part_1_bm_thought	蝙蝠侠	The fire truck has clearly been attacked. I’m detecting a residue of napalm pointing to the use of an incendiary device. Most likely a flamethrower.	消防车显然遭到过袭击。我检测到凝固汽油的残留，说明用过纵火装置。多半是火焰喷射器。
+Side_Firecrew_Part_1_Bm_Thought_02	side_firecrew_part_1_bm_thought	蝙蝠侠	I need to find the crew as quickly as possible, their lives are in danger.	我得尽快找到消防队，他们性命危在旦夕。
+Main_Miss_Wheel_Firecrews_B_Intel_01	main_miss_wheel_firecrews_b_intel	阿尔弗雷德	A GCPD helicopter has just reported a hostage situation near ACE chemicals. It’s one of the station 17 firefighters, sir.	一架GCPD直升机刚刚报告，ACE化工厂附近有人质事件。是17号消防站的一名消防员，先生。
+Main_Miss_Wheel_Firecrews_B_01	main_miss_wheel_firecrews_b	蝙蝠侠	I’m going to the waterfront near ACE Chemicals, one of the missing fire crew is being held hostage by rioters.	我去ACE化工厂附近的滨水区，有一名失踪的消防队员在那里被暴徒扣为人质。
+Main_Miss_Wheel_Firecrews_C_Intel_01	main_miss_wheel_firecrews_c_intel	阿尔弗雷德	Sir, a GCPD squad car has reported possible gunfire near the docks, east of the Movie Studios. It’s believed to be one of the missing fire crew. Proceed with caution. The captors look to be armed.	先生，一辆GCPD巡逻车报告说，制片厂东边的码头附近可能有枪声。据信是失踪的消防队员之一。请小心行事。劫持者看来有武器。
+Main_Miss_Wheel_Firecrews_C_01	main_miss_wheel_firecrews_c	蝙蝠侠	One of the missing fire crew is being held at the docks, east of the Movie Studios. I won’t leave him.	有一名失踪的消防队员被扣在制片厂东边的码头。我不会丢下他。
+Main_Miss_Wheel_Firecrews_C_02	main_miss_wheel_firecrews_c	阿尔弗雷德	Proceed with caution, sir. There have been reports of gunfire. The captors may well be armed.	请小心行事，先生。有人报告说听到枪声。劫持者很可能有武器。
+Main_Miss_Wheel_Firecrews_D_Intel_01	main_miss_wheel_firecrews_d_intel	阿尔弗雷德	Sir, I’ve been reviewing the Wayne Tower CCTV footage and it appears one of the station 17 hostages is being held in that area. Be careful how you approach, the assailants are armed.	先生，我查看了韦恩大厦的监控录像，17号消防站的人质中，似乎有一人就被扣在那一带。接近时请小心，袭击者有武器。
+Main_Miss_Wheel_Firecrews_D_01	main_miss_wheel_firecrews_d	蝙蝠侠	The rioters are holding a firefighter hostage near Wayne Tower. I’m going after him.	暴徒在韦恩大厦附近扣押了一名消防员当人质。我去救他。
+Main_Miss_Wheel_Firecrews_D_02	main_miss_wheel_firecrews_d	阿尔弗雷德	Be careful how you approach, sir. Scans are revealing the enemy to be armed.	接近时请小心，先生。扫描显示敌人有武器。
+Main_Miss_Wheel_Firecrews_E_Intel_01	main_miss_wheel_firecrews_e_intel	阿尔弗雷德	Sir, a GCPD helicopter has reported one of the missing fire crew being held hostage in the Grand Avenue area. I’m afraid we don’t have an exact location. Good luck.	先生，一架GCPD直升机报告说，有一名失踪的消防队员在格兰德大道一带被扣为人质。恐怕我们没有确切位置。祝您好运。
+Main_Miss_Wheel_Firecrews_E_01	main_miss_wheel_firecrews_e	蝙蝠侠	There’s a firefighter being held hostage in Grand Avenue. His captors must pay.	有一名消防员在格兰德大道被扣为人质。劫持他的人必须付出代价。
+Main_Miss_Wheel_Firecrews_F_Intel_01	main_miss_wheel_firecrews_f_intel	阿尔弗雷德	Sir, Wayne Plaza CCTV has identified the rioters dragging one of the missing firefighters through that area. It’s as good a place as any to start your search.	先生，韦恩广场的监控拍到，暴徒正拖着一名失踪的消防员穿过那一带。您不妨就从那儿开始找。
+Main_Miss_Wheel_Firecrews_F_01	main_miss_wheel_firecrews_f	蝙蝠侠	The rioters are holding a firefighter at Wayne Plaza. Time to get him back.	暴徒在韦恩广场扣押了一名消防员。该把他救回来了。
+Main_Miss_Wheel_Firecrews_G_Intel_01	main_miss_wheel_firecrews_g_intel	阿尔弗雷德	A GCPD helicopter reported a hostage situation in Port Adams, sir. One of the station 17 firefighters. The captors are entrenched with firearms, rather a lot of them.	一架GCPD直升机报告，亚当斯港有人质事件，先生。是17号消防站的一名消防员。劫持者带着枪械固守在那里，数量还不少。
+Main_Miss_Wheel_Firecrews_G_01	main_miss_wheel_firecrews_g	蝙蝠侠	I’m heading to Port Adams. The fire crew’s captors are holed up in the main tower. They’ll be well prepared.	我去亚当斯港。扣押消防队的人躲在主塔里。他们会做足准备。
+Main_Miss_Wheel_Firecrews_G_02	main_miss_wheel_firecrews_g	阿尔弗雷德	Indeed, sir. It seems in this instance preparation has taken the form of a considerable amount of firearms.	确实如此，先生。看来这一次，所谓的准备就是数量可观的枪械。
+Main_Miss_Wheel_Firecrews_H_Intel_01	main_miss_wheel_firecrews_h_intel	阿尔弗雷德	A GCPD officer has reported a hostage situation on Mercy Bridge, identifying one of the missing fire crew. He tried to approach but was fired upon by multiple suspects. Take care, sir.	一名GCPD警官报告，慈悲桥上有人质事件，并认出是失踪的消防队员之一。他想靠近，却遭到多名嫌犯开火。请当心，先生。
+Main_Miss_Wheel_Firecrews_H_01	main_miss_wheel_firecrews_h	蝙蝠侠	The rioters have got one of the fire crew hostage on Mercy Bridge. I’ll get him back.	暴徒在慈悲桥上扣押了一名消防队员当人质。我去把他救回来。
+Main_Miss_Wheel_Firecrews_H_02	main_miss_wheel_firecrews_h	阿尔弗雷德	Be careful sir, there’s been reports of gunfire.	请小心，先生，有人报告说听到枪声。
+Main_Miss_Wheel_Firecrews_I_Intel_01	main_miss_wheel_firecrews_i_intel	阿尔弗雷德	A GCPD squad car has reported seeing a firefighter being dragged through Chinatown. Good luck finding him, sir.	一辆GCPD巡逻车报告说，看见一名消防员被拖着穿过唐人街。祝您能找到他，先生。
+Main_Miss_Wheel_Firecrews_I_01	main_miss_wheel_firecrews_i	蝙蝠侠	There’s a firefighter being held hostage in Chinatown. I won’t give up until I get him back.	有一名消防员在唐人街被扣为人质。不把他救回来，我不会罢休。
+Main_Miss_Wheel_Firecrews_J_Intel_01	main_miss_wheel_firecrews_j_intel	阿尔弗雷德	Sir, we have reports of a hostage situation somewhere in Drescher. I’m confident it’s one of the missing fire crew.	先生，我们接到报告，德雷舍尔某处有人质事件。我相信是失踪的消防队员之一。
+Main_Miss_Wheel_Firecrews_J_01	main_miss_wheel_firecrews_j	蝙蝠侠	I’m going to find the missing firefighter in Drescher. If I don’t, they’ll kill him.	我去德雷舍尔找那名失踪的消防员。我不去，他们就会杀了他。
+Main_Miss_Wheel_Firecrews_K_Intel_01	main_miss_wheel_firecrews_k_intel	阿尔弗雷德	GCPD were lucky enough to spot a firefighter being held hostage at the Founders’ Island Lighthouse. Plan your attack Master Bruce. The captors look to be armed.	GCPD运气不错，发现有一名消防员在创始人岛灯塔被扣为人质。请计划好再进攻，布鲁斯少爷。劫持者看来有武器。
+Main_Miss_Wheel_Firecrews_K_01	main_miss_wheel_firecrews_k	蝙蝠侠	The rioters have a hostage at the Founders’ Island Lighthouse. I’m going to save him.	暴徒在创始人岛灯塔扣押了一名人质。我去救他。
+Main_Miss_Wheel_Firecrews_K_02	main_miss_wheel_firecrews_k	阿尔弗雷德	Scans reveal the captors are armed, sir. Your approach will require a measure of forethought.	扫描显示劫持者有武器，先生。您接近时需要多加谋划。
+Main_Miss_Wheel_Firecrews_L_Intel_01	main_miss_wheel_firecrews_l_intel	阿尔弗雷德	Looks like one of the station 17 firefighters is being held hostage near Grand Avenue Station. Scans have revealed multiple sentry gun placements. Consider your approach carefully, sir.	看来17号消防站的一名消防员在格兰德大道站附近被扣为人质。扫描显示有多处哨戒炮。请仔细考虑如何接近，先生。
+Main_Miss_Wheel_Firecrews_L_01	main_miss_wheel_firecrews_l	蝙蝠侠	One of the missing fire crew is being held near Grand Avenue Station. I’m going to get him back.	有一名失踪的消防队员被扣在格兰德大道站附近。我去把他救回来。
+Main_Miss_Wheel_Firecrews_L_02	main_miss_wheel_firecrews_l	阿尔弗雷德	Plan your attack, sir. Multiple sentry gun placements have been detected.	请计划好再进攻，先生。检测到多处哨戒炮。
+Main_Miss_Wheel_Firecrews_M_Intel_01	main_miss_wheel_firecrews_m_intel	阿尔弗雷德	A GCPD patrol car has reported a number of gang members assaulting a hostage in the vicinity of Falcone shipping yard. It could very well be another of the missing station 17 firefighters.	一辆GCPD巡逻车报告，法尔科内货运场附近有一群帮派分子在殴打人质。很可能又是17号消防站失踪的一名消防员。
+Main_Miss_Wheel_Firecrews_M_01	main_miss_wheel_firecrews_m	蝙蝠侠	The rioters have a fireman hostage at Falcone shipping yard. They must be stopped.	暴徒在法尔科内货运场扣押了一名消防员当人质。必须阻止他们。
+Main_Miss_Wheel_Firecrews_N_Intel_01	main_miss_wheel_firecrews_n_intel	阿尔弗雷德	Sir, I’ve been reviewing the municipal CCTV systems, and I’ve identified a group of rioters with what looked like a firefighter in the area near the Clock Tower. I imagine if you’re quick you’ll catch them.	先生，我查看了市政监控系统，在钟楼附近发现一群暴徒，带着一个看起来像消防员的人。我想，您动作快的话，还能追上他们。
+Main_Miss_Wheel_Firecrews_N_01	main_miss_wheel_firecrews_n	蝙蝠侠	There’s a firefighter held hostage near the Clock Tower. His captors will pay.	有一名消防员在钟楼附近被扣为人质。劫持他的人会付出代价。
+Main_Miss_Wheel_Firecrews_O_Intel_01	main_miss_wheel_firecrews_o_intel	阿尔弗雷德	Sir, a GCPD helicopter has reported seeing one of the missing fire crew being moved through the streets in Ryker Heights.	先生，一架GCPD直升机报告说，看见一名失踪的消防队员正被押着穿过赖克高地的街道。
+Main_Miss_Wheel_Firecrews_O_01	main_miss_wheel_firecrews_o	蝙蝠侠	I’m heading to Ryker Heights. There’s a missing firefighter whose life is in danger.	我去赖克高地。有一名失踪的消防员性命危在旦夕。
+Side_Firecrew_Part_1_Beating_01	side_firecrew_part_1_beating	混混	You think he’s had enough?	你说他挨够了没有？
+Side_Firecrew_Part_1_Beating_02	side_firecrew_part_1_beating	混混	Not by a long shot. He can take more. Ain’t that right, Mr. Fireman?	差得远呢。他还挨得起。对不对，消防员先生？
+Side_Firecrew_Part_1_Beating_03	side_firecrew_part_1_beating	消防员	Please… no more.	求求你们……别再打了。
+Side_Firecrew_Part_1_Beating_04	side_firecrew_part_1_beating	混混	You know, I gotta lotta respect for firemen. Rushing into burning buildings, rescuing kittens from trees. Yeah, you guys are straight up heroes.	你知道吗，我可是很敬重消防员的。冲进着火的大楼，从树上救小猫。没错，你们是正儿八经的英雄。
+Side_Firecrew_Part_1_Beating_05	side_firecrew_part_1_beating	混混	Say it!	说出来！
+Side_Firecrew_Part_1_Beating_06	side_firecrew_part_1_beating	消防员	Say what?	说什么？
+Side_Firecrew_Part_1_Beating_07	side_firecrew_part_1_beating	混混	Say, “I’m a hero.”	说：“我是英雄。”
+Side_Firecrew_Part_1_Beating_08	side_firecrew_part_1_beating	消防员	I’m… a hero.	我是……英雄。
+Side_Firecrew_Part_1_Beating_09	side_firecrew_part_1_beating	混混	You don’t sound like a hero. Louder!	你听着可不像英雄。大声点！
+side_firecrew_part_1_beating_10	side_firecrew_part_1_beating	消防员	I’m a hero.	我是英雄。
+side_firecrew_part_1_beating_11	side_firecrew_part_1_beating	混混	Come on! Convince us!	来啊！说服我们！
+side_firecrew_part_1_beating_12	side_firecrew_part_1_beating	消防员	I’m a hero!	我是英雄！
+side_firecrew_part_1_beating_13	side_firecrew_part_1_beating	混混	That’s more like it. Now I’m convinced. Roach, show Mr. Fireman what we do to heroes!	这才像话。现在我信了。蟑螂，让消防员先生看看，我们是怎么对付英雄的！
+side_firecrew_part_1_beating_14	side_firecrew_part_1_beating	消防员	No! No!	不！不！
+Side_Firecrew_Part_1_Rescue_Fl_01	side_firecrew_part_1_rescue_fl	消防员	Batman… God, it’s really you!	蝙蝠侠……天哪，真的是你！
+Side_Firecrew_Part_1_Rescue_02	side_firecrew_part_1_rescue	蝙蝠侠	What happened here?	这里发生了什么？
+Side_Firecrew_Part_1_Rescue_03	side_firecrew_part_1_rescue	消防员	Our truck was attacked… Rioters dragged us out one by one. We were separated, taken away. Please, they’re going to kill us.	我们的车遭到了袭击……暴徒把我们一个一个拖出来。我们被分开带走了。求求你，他们会杀了我们的。
+Side_Firecrew_Part_1_Rescue_04	side_firecrew_part_1_rescue	蝙蝠侠	I’ll save your crew. Wait here, I’ll get a GCPD officer to pick you up.	我会救你的队友。在这里等着，我让GCPD的警官来接你。
+Side_Firecrew_Part_2_Beating_01	side_firecrew_part_2_beating	消防员	Why are you doing this?	你们为什么要这么做？
+Side_Firecrew_Part_2_Beating_02	side_firecrew_part_2_beating	混混	You don’t ask the questions here, punk!	这儿轮不到你提问，臭小子！
+Side_Firecrew_Part_2_Beating_03	side_firecrew_part_2_beating	混混	Yeah, how about we staple your lips together! You like that? Just what I thought.	对，要不咱们把你的嘴唇钉在一起！你喜欢吗？我就知道。
+Side_Firecrew_Part_2_Beating_04	side_firecrew_part_2_beating	混混	I want you silent. Except when we’re beating your ass, then I wanna hear you cry, makes it more enjoyable.	我要你闭嘴。不过揍你的时候例外，那时候我要听你哭，那样才更有意思。
+Side_Firecrew_Part_2_Beating_05	side_firecrew_part_2_beating	混混	It’s like music to my ears!	在我听来，那就是音乐！
+Side_Firecrew_Part_2_Beating_06	side_firecrew_part_2_beating	混混	Like the finest symphony! I never get sick of hearing some poor punk squealing!	简直是最美妙的交响曲！听哪个可怜虫嗷嗷叫，我永远听不腻！
+Side_Firecrew_Part_2_Beating_07	side_firecrew_part_2_beating	消防员	You’re animals.	你们是畜生。
+Side_Firecrew_Part_2_Beating_08	side_firecrew_part_2_beating	混混	There you go again. Breaking the silence.	你又来了。打破沉默。
+Side_Firecrew_Part_2_Beating_09	side_firecrew_part_2_beating	混混	I don’t think we’re getting through to him. I think we need to try harder.	我看他还没明白。咱们得更卖力点。
+side_firecrew_part_2_beating_10	side_firecrew_part_2_beating	混混	Don’t worry. We won’t give up on you, we got all the patience in the world. You’ll see.	别担心。我们不会放弃你的，我们有的是耐心。你等着瞧。
+Side_Firecrew_Part_2_Rescue_Fl_01	side_firecrew_part_2_rescue_fl	消防员	Thank you… I thought I was dead for sure. Those animals…	谢谢你……我还以为自己死定了。那帮畜生……
+Side_Firecrew_Part_2_Rescue_02	side_firecrew_part_2_rescue	蝙蝠侠	Think. What do you remember about the attack?	好好想想。关于那场袭击，你还记得什么？
+Side_Firecrew_Part_2_Rescue_03	side_firecrew_part_2_rescue	消防员	The Chief had us heading back into the city, searching for civilians, he said we weren’t leaving anyone behind, and then from nowhere this… fireball or something slammed into us. |I must have blacked out. Next thing I know, one of these psychos is stubbing a cigarette out on me. Have you found the others? What about the Chief?	队长让我们掉头回城里搜救平民，说我们一个人都不能落下，然后不知从哪儿，一团……火球还是什么的，砸到了我们身上。|我肯定是昏过去了。再醒过来，就有个疯子在拿烟头往我身上摁。其他人你找到了吗？队长呢？
+Side_Firecrew_Part_2_Rescue_04	side_firecrew_part_2_rescue	蝙蝠侠	I’m still looking. Wait here. I’ll arrange for you to be taken to safety.	我还在找。在这里等着。我会安排人带你去安全的地方。
+Side_Firecrew_Part_3_Beating_01	side_firecrew_part_3_beating	消防员	Help! Somebody, over here! Help me!	救命！来人啊，在这边！救救我！
+Side_Firecrew_Part_3_Beating_02	side_firecrew_part_3_beating	混混	You’re crazy, you know that? No one’s out there to save you. Everyone’s gone!	你疯了吧，知道吗？外头没人会来救你。人都走光了！
+Side_Firecrew_Part_3_Beating_03	side_firecrew_part_3_beating	混混	Gotham’s deserted. This city’s ours!	哥谭空了。这座城市归我们了！
+Side_Firecrew_Part_3_Beating_04	side_firecrew_part_3_beating	消防员	Screw you!	去你的！
+Side_Firecrew_Part_3_Beating_05	side_firecrew_part_3_beating	混混	Hey, we gotta tough guy!	嘿，来了个硬汉！
+Side_Firecrew_Part_3_Beating_06	side_firecrew_part_3_beating	消防员	You’re a bunch of cowards. Takes all of you to beat up on one man!	你们就是一群懦夫。你们这么多人，来打一个人！
+Side_Firecrew_Part_3_Beating_07	side_firecrew_part_3_beating	混混	Believe me, if there was more of you to go around, we’d take one each. But for now we just make do with the scraps!	相信我，要是你们人够多，我们就一人分一个。可现在，我们只能凑合着分你这点残渣！
+Side_Firecrew_Part_3_Beating_08	side_firecrew_part_3_beating	混混	That sounds like an invitation.	听着像是邀请啊。
+Side_Firecrew_Part_3_Beating_09	side_firecrew_part_3_beating	混混	Be my guest!	请便！
+side_firecrew_part_3_beating_10	side_firecrew_part_3_beating	混混	The sooner you accept the situation, the easier it’ll be.	你越早认清现实，就越好受。
+side_firecrew_part_3_beating_11	side_firecrew_part_3_beating	消防员	I… I’m not… I’m not accepting anything.	我……我不……我什么都不会认的。
+side_firecrew_part_3_beating_12	side_firecrew_part_3_beating	混混	Then dying’s gonna be a long painful process my friend. And we ain’t even started yet.	那你死得可就又慢又疼了，朋友。而我们还没开始呢。
+Side_Firecrew_Part_3_Bm_Wait_Here_01	side_firecrew_part_3_bm_wait_here	蝙蝠侠	Don’t worry. I’ll come back for you when they’re all down.	别担心。等他们都倒下了，我就回来找你。
+Side_Firecrew_Part_3_Rescue_Fl_01	side_firecrew_part_3_rescue_fl	消防员	What the hell happened? I don’t remember anything.	到底发生了什么？我什么都不记得。
+Side_Firecrew_Part_3_Rescue_02	side_firecrew_part_3_rescue	蝙蝠侠	Your truck was attacked. You and the rest of your crew were taken hostage by rioters.	你们的车遭到了袭击。你和其他队员都被暴徒扣为人质。
+Side_Firecrew_Part_3_Rescue_06	side_firecrew_part_3_rescue	消防员	It’s over, Batman. Not even you can save Gotham this time.	结束了，蝙蝠侠。这次，连你也救不了哥谭。
+Side_Firecrew_Part_3_Rescue_07	side_firecrew_part_3_rescue	蝙蝠侠	I won’t give up. I’ll find your crew. Wait here, an officer will come and take you to GCPD.	我不会放弃的。我会找到你的队友。在这里等着，会有警官来，把你带到GCPD。
+Side_Firecrew_Part_4_Beating_01	side_firecrew_part_4_beating	混混	Hey, go easy. Don’t get too carried away.	嘿，悠着点。别太来劲了。
+Side_Firecrew_Part_4_Beating_03	side_firecrew_part_4_beating	混混	I want this to last.	我想让它久一点。
+Side_Firecrew_Part_4_Beating_04	side_firecrew_part_4_beating	消防员	You’re all sick in the head!	你们脑子全都有病！
+Side_Firecrew_Part_4_Beating_05	side_firecrew_part_4_beating	混混	Sick but happy!	有病，但是快乐！
+Side_Firecrew_Part_4_Beating_06	side_firecrew_part_4_beating	消防员	You son of a bitch!	你这个混蛋！
+Side_Firecrew_Part_4_Beating_07	side_firecrew_part_4_beating	混混	You on the other hand, not so happy.	至于你，可就没那么快乐了。
+Side_Firecrew_Part_4_Beating_08	side_firecrew_part_4_beating	混混	You’re right, we need to be gentle. Can’t get too carried away.	你说得对，咱们得温柔点。不能太来劲。
+Side_Firecrew_Part_4_Beating_09	side_firecrew_part_4_beating	混混	We want you around for as long as possible, my friend.	我们想让你陪我们尽量久一点，朋友。
+side_firecrew_part_4_beating_10	side_firecrew_part_4_beating	消防员	Burn in hell!	下地狱去吧！
+side_firecrew_part_4_beating_11	side_firecrew_part_4_beating	混混	I don’t think he appreciates the effort we’re making here. Show him what gentle feels like.	我看他不领会咱们费的心思。让他看看什么叫温柔。
+Side_Firecrew_Part_4_Rescue_Fl_01	side_firecrew_part_4_rescue_fl	消防员	Thanks Batman. Where are the others? Tell me they’re ok!	谢谢你，蝙蝠侠。其他人在哪儿？告诉我他们没事！
+Side_Firecrew_Part_4_Rescue_01	side_firecrew_part_4_rescue	蝙蝠侠	Don’t worry, I’m getting them back.	别担心，我会把他们救回来。
+Side_Firecrew_Part_4_Rescue_02	side_firecrew_part_4_rescue	消防员	I shouldn’t even be here. I was laid off two weeks ago. Bunch of people were. Government cut backs. Apparently, Gotham doesn’t need firefighters anymore. Until this happens, then they want us here, saving lives. At least someone in this place is looking out for us. Thanks.	我本来根本不该在这儿。两周前我被裁了。好多人都是。政府削减开支。看来哥谭不再需要消防员了。直到出了这种事，他们才又想起让我们来救命。至少这地方还有人在照看着我们。谢谢你。
+Side_Firecrew_Part_4_Rescue_03	side_firecrew_part_4_rescue	蝙蝠侠	Stay here. An officer will come and take you back to GCPD.	待在这里。会有警官来，把你带回GCPD。
+Side_Firecrew_Part_5_Beating_01	side_firecrew_part_5_beating	混混	Tonight’s a great night to be bad!	今晚真是干坏事的好日子！
+Side_Firecrew_Part_5_Beating_02	side_firecrew_part_5_beating	混混	This is the true Gotham, all those other people couldn’t face it, it’s why they left. This is how things oughta be.	这才是真正的哥谭，其他人都不敢面对，所以才走了。事情本来就该是这样。
+Side_Firecrew_Part_5_Beating_03	side_firecrew_part_5_beating	混混	You hear that? This is our city now. We get to do whatever we want. That includes beating you.	你听见没有？现在这座城市归我们了。我们想干什么就干什么。包括揍你。
+Side_Firecrew_Part_5_Beating_04	side_firecrew_part_5_beating	消防员	Stop… please… what do you want?	住手……求求你们……你们想要什么？
+Side_Firecrew_Part_5_Beating_05	side_firecrew_part_5_beating	混混	Hey, he’s smart. He’s trying to figure it out.	嘿，他挺聪明。他在琢磨呢。
+Side_Firecrew_Part_5_Beating_06	side_firecrew_part_5_beating	混混	What do you think we want?	你觉得我们想要什么？
+Side_Firecrew_Part_5_Beating_07	side_firecrew_part_5_beating	消防员	I… I don’t know.	我……我不知道。
+Side_Firecrew_Part_5_Beating_08	side_firecrew_part_5_beating	混混	Wrong answer. Try again!	答错了。再试一次！
+Side_Firecrew_Part_5_Beating_09	side_firecrew_part_5_beating	消防员	Money?	钱？
+side_firecrew_part_5_beating_10	side_firecrew_part_5_beating	混混	Hey, money sounds good. Maybe he’s right.	嘿，钱听着不错。没准他说对了。
+side_firecrew_part_5_beating_11	side_firecrew_part_5_beating	混混	Nah, give him another guess.	不对，再给他猜一次。
+side_firecrew_part_5_beating_12	side_firecrew_part_5_beating	消防员	I don’t know…	我不知道……
+side_firecrew_part_5_beating_13	side_firecrew_part_5_beating	混混	You wanna know what we want? You really wanna know? We want chaos! We want destruction! Most of all, we want you to suffer.	你想知道我们要什么？你真想知道？我们要混乱！我们要毁灭！最重要的是，我们要你受苦。
+Side_Firecrew_Part_5_Rescue_Fl_01	side_firecrew_part_5_rescue_fl	消防员	Tell me, I need to know, have you found anyone else?	告诉我，我得知道，你还找到别人了吗？
+Side_Firecrew_Part_5_Rescue_02	side_firecrew_part_5_rescue	蝙蝠侠	Some of your crew are back at GCPD. They’re safe.	你的一些队友已经回到GCPD了。他们很安全。
+Side_Firecrew_Part_5_Rescue_03	side_firecrew_part_5_rescue	消防员	You don’t know how good it is to hear that. Even before tonight these past weeks have been hell. Layoffs, fires springing up everywhere.	你不知道，听到这话有多好。就算没有今晚，这几个星期也跟地狱一样。裁员，到处都起火。
+Side_Firecrew_Part_5_Rescue_03a	side_firecrew_part_5_rescue	蝙蝠侠	Everywhere?	到处？
+Side_Firecrew_Part_5_Rescue_03b	side_firecrew_part_5_rescue	消防员	Yeah, we had more in one week than we see in two months. The Chief stepped up though, we all saw him fighting for jobs, trying to keep us together. These guys, Batman… they’re all I’ve got.	是啊，一个星期里的火，比我们平时两个月见到的还多。不过队长挺身而出了，我们都看着他为大家争饭碗，想让我们不散伙。这些人，蝙蝠侠……我就只有他们了。
+Side_Firecrew_Part_5_Rescue_04	side_firecrew_part_5_rescue	蝙蝠侠	I’m going to find them, I promise. Wait here, an officer is coming for you.	我会找到他们，我保证。在这里等着，会有警官来接你。
+Side_Firecrew_Part_6_Beating_01	side_firecrew_part_6_beating	消防员	Where are the others? What have you done with them?	其他人在哪儿？你们把他们怎么了？
+Side_Firecrew_Part_6_Beating_02	side_firecrew_part_6_beating	混混	Your concern is admirable but if I were you I’d do a bit more worrying about yourself.	你这份关心令人钦佩，不过换了我，我会多操心操心自己。
+Side_Firecrew_Part_6_Beating_03	side_firecrew_part_6_beating	混混	I dunno if you’ve figured it out yet, but this don’t end well for you.	我不知道你想明白没有，这事对你来说，可没有好下场。
+Side_Firecrew_Part_6_Beating_04	side_firecrew_part_6_beating	消防员	What do you mean?	你什么意思？
+Side_Firecrew_Part_6_Beating_05	side_firecrew_part_6_beating	混混	Hey, I think you might’ve hit him too hard on the head. What I mean is your stinking pathetic ass is about to come to a stinking pathetic end.	嘿，我看你是把他脑袋揍得太狠了。我的意思是，你这可悲的臭家伙，就要迎来一个可悲的臭结局了。
+Side_Firecrew_Part_6_Beating_06	side_firecrew_part_6_beating	消防员	You… you’re… gonna kill me?	你……你们要……杀了我？
+Side_Firecrew_Part_6_Beating_07	side_firecrew_part_6_beating	混混	Give the man a prize! Yeah, we’re gonna kill you. What, you think we got you out here for ya conversation?	给他颁个奖！没错，我们要杀了你。怎么，你以为我们把你弄到这儿来，是为了听你聊天？
+Side_Firecrew_Part_6_Beating_08	side_firecrew_part_6_beating	混混	Tonight’s the night you die! And it ain’t gonna be quick. It’s gonna be nice and slow. Piece by piece.	今晚就是你的死期！而且不会很快。我们会慢慢来，慢得很。一块一块来。
+Side_Firecrew_Part_6_Rescue_Fl_01	side_firecrew_part_6_rescue_fl	消防员	My God, I’ve never seen anyone do what you just did.	我的天，我从没见过谁能做到你刚才那样。
+Side_Firecrew_Part_6_Rescue_02	side_firecrew_part_6_rescue	蝙蝠侠	It’s okay Lieutenant. You’re safe.	没事了，副队长。你安全了。
+Side_Firecrew_Part_6_Rescue_03	side_firecrew_part_6_rescue	消防员	I tried Batman. I tried to help, but I wasn’t strong enough.	我试过了，蝙蝠侠。我想帮忙，可我不够强。
+Side_Firecrew_Part_6_Rescue_04	side_firecrew_part_6_rescue	蝙蝠侠	It’s not your fault.	这不是你的错。
+Side_Firecrew_Part_6_Rescue_05	side_firecrew_part_6_rescue	消防员	“Wherever flames may rage give me strength to save a life.” Those ain’t just words, we’re supposed to live ’em. Find the others, please.	“无论何处烈焰肆虐，请赐我力量，拯救生命。”这不只是句话，我们该照着去做的。找到其他人，求你了。
+Side_Firecrew_Part_6_Rescue_06	side_firecrew_part_6_rescue	蝙蝠侠	Wait here. An Officer will take you to safety.	在这里等着。会有警官带你去安全的地方。
+Side_Firecrew_Part_7_Bm_Wait_Here_01	side_firecrew_part_7_bm_wait_here	蝙蝠侠	Stay calm. I’ll untie you when it’s safe.	冷静点。等安全了，我就给你松绑。
+Side_Firecrew_Part_7_Rescue_Fl_01	side_firecrew_part_7_rescue_fl	消防员	I don’t know what to say, I didn’t think anyone was coming. I’ve had a bad feeling about this city for weeks, ever since the fires started.	我不知道该说什么，我没想到会有人来。从起火那时候起，好几个星期了，我对这座城市一直有种不好的预感。
+Side_Firecrew_Part_7_Rescue_01	side_firecrew_part_7_rescue	消防员	You wait… the Chief’s gonna make you all pay for this!	你等着……队长会让你们全都付出代价的！
+Side_Firecrew_Part_7_Rescue_02	side_firecrew_part_7_rescue	混混	You kidding me?! The only way he’s doing anything is if he comes here with an army, and that ain’t happening. So you’re screwed!	开什么玩笑？！他除非带着一支军队来，不然什么也干不成，可那是不可能的。所以你完蛋了！
+Side_Firecrew_Part_7_Rescue_03	side_firecrew_part_7_rescue	混混	Maybe the chief’s already dead.	说不定队长已经死了。
+Side_Firecrew_Part_7_Rescue_04	side_firecrew_part_7_rescue	消防员	I don’t believe you.	我不信你的话。
+Side_Firecrew_Part_7_Rescue_05	side_firecrew_part_7_rescue	混混	I don’t care what you believe! Hey, slap this jerk, teach him some manners!	我才不管你信什么！嘿，扇这混蛋几个嘴巴，教教他规矩！
+Side_Firecrew_Part_7_Rescue_06	side_firecrew_part_7_rescue	混混	Get it through ya thick skull, you ain’t seeing the sunrise, your life ends here, tonight.	你这榆木脑袋给我听清楚，你看不到日出了，你的命今晚就到此为止。
+Side_Firecrew_Part_7_Rescue_07	side_firecrew_part_7_rescue	混混	No one’s coming to save you, you understand that? No one’s coming cause they’re all dead.	没人会来救你，明白吗？没人会来，因为他们全死了。
+Side_Firecrew_Part_7_Rescue_08	side_firecrew_part_7_rescue	混混	That’s right. Just you left.	没错。就剩你一个了。
+Side_Firecrew_Part_7_Rescue_09	side_firecrew_part_7_rescue	混混	Lotta expectation riding on you. Lotta bored minds to occupy.	大家可都指望着你呢。好多人闲得发慌，就等着拿你解闷。
+Side_Firecrew_Part_7_Rescue_10	side_firecrew_part_7_rescue	混混	We’re gonna have fun with you, I can tell!	我看得出来，咱们跟你会玩得很开心！
+Side_Firecrew_Part_7_Rescue_12	side_firecrew_part_7_rescue	蝙蝠侠	I need more evidence to be certain, but I think your crew was tackling the work of one serial arsonist.	我需要更多证据才能确定，不过我想，你们队一直在对付同一个连环纵火犯。
+Side_Firecrew_Part_7_Rescue_13	side_firecrew_part_7_rescue	消防员	Great! Guess it wouldn’t be Gotham without a crazy pyro running loose, huh? Y’know the Chief always said we’d get through it. But I don’t know anymore. Not after this.	太棒了！没个疯狂的纵火狂到处乱跑，那就不叫哥谭了，是吧？你知道，队长总说我们能挺过去。可我现在说不准了。出了这种事之后，说不准了。
+Side_Firecrew_Part_7_Rescue_14	side_firecrew_part_7_rescue	蝙蝠侠	Everything’s going to be okay. You’ll be safe with the rest of your men back at GCPD.	一切都会没事的。回到GCPD，你跟其他队员在一起就安全了。
+Side_Firecrew_Part_8_Beating_01	side_firecrew_part_8_beating	混混	You had enough yet, punk?	你挨够了没有，臭小子？！
+Side_Firecrew_Part_8_Beating_02	side_firecrew_part_8_beating	混混	Speak up we can’t hear you!	大声点，我们听不见！
+Side_Firecrew_Part_8_Beating_03	side_firecrew_part_8_beating	消防员	You… you won’t win…	你们……你们赢不了……
+Side_Firecrew_Part_8_Beating_04	side_firecrew_part_8_beating	混混	You make it sound like you’re still in the fight.	听你这话，好像你还在打似的。
+Side_Firecrew_Part_8_Beating_05	side_firecrew_part_8_beating	混混	This is game over, pal. You’re finished. This whole city’s gone under.	游戏结束了，伙计。你完蛋了。整座城市都完蛋了。
+Side_Firecrew_Part_8_Beating_06	side_firecrew_part_8_beating	混混	There’s not a damn thing you or anyone can do about it.	你他妈一点办法都没有，谁都没有。
+Side_Firecrew_Part_8_Beating_07	side_firecrew_part_8_beating	混混	Look around, everyone’s gone.	看看四周，人都走光了。
+Side_Firecrew_Part_8_Beating_08	side_firecrew_part_8_beating	混混	Yeah, they bailed.	是啊，他们都跑了。
+Side_Firecrew_Part_8_Beating_09	side_firecrew_part_8_beating	混混	These streets are ours! Not even the cops wanna mess with us.	这些街道归我们了！连警察都不想招惹我们。
+side_firecrew_part_8_beating_10	side_firecrew_part_8_beating	混混	Not if they know what’s good for ’em.	他们要是识相，就不敢。
+side_firecrew_part_8_beating_11	side_firecrew_part_8_beating	混混	I think we hurt his feelings. He looks upset.	我看咱们伤了他的心。他好像很难过。
+side_firecrew_part_8_beating_12	side_firecrew_part_8_beating	混混	I know what we can do to make things better!	我知道怎么让他好受点！
+side_firecrew_part_8_beating_13	side_firecrew_part_8_beating	混混	Yeah, me too!	是啊，我也知道！
+Side_Firecrew_Part_8_Rescue_Fl_01	side_firecrew_part_8_rescue_fl	消防员	This city’s finally gone to hell! I’m sick of it… all of it!	这座城市终于完蛋了！我受够了……全都受够了！
+Side_Firecrew_Part_8_Rescue_02	side_firecrew_part_8_rescue	蝙蝠侠	I need you to stay calm. This won’t help anyone.	我需要你冷静下来。这样对谁都没有帮助。
+Side_Firecrew_Part_8_Rescue_03	side_firecrew_part_8_rescue	消防员	I’m sorry. It’s just all that’s happened, it hasn’t been easy. Feels like we’re cursed or something.	对不起。只是发生了这么多事，真不好受。感觉我们像是被诅咒了还是什么的。
+Side_Firecrew_Part_8_Rescue_04	side_firecrew_part_8_rescue	蝙蝠侠	I know about the sudden upsurge in fires. Was a cause ever established?	我知道火灾突然激增。查出原因了吗？
+Side_Firecrew_Part_8_Rescue_05b	side_firecrew_part_8_rescue	消防员	Nothing concrete. We were chasing our tails on that one. Hey, the way our luck’s been, I wouldn’t be surprised if it was the Devil himself.	没有确凿的结论。那案子我们一直在原地打转。嘿，照我们这运气，就算是魔鬼本人干的，我也不会意外。
+Side_Firecrew_Part_8_Rescue_06	side_firecrew_part_8_rescue	蝙蝠侠	Wait here, an officer is on his way to pick you up.	在这里等着，会有警官来接你。
+Side_Firecrew_Part_9_Beating_01	side_firecrew_part_9_beating	混混	What’s that? I heard him saying somethin’?	什么？我好像听见他在说什么？
+Side_Firecrew_Part_9_Beating_02	side_firecrew_part_9_beating	混混	Yeah, I think he was praying!	是啊，我想他在祷告！
+Side_Firecrew_Part_9_Beating_03	side_firecrew_part_9_beating	混混	You think God’s gonna save you punk?	你以为上帝会来救你，臭小子？
+Side_Firecrew_Part_9_Beating_04	side_firecrew_part_9_beating	消防员	Please. Just let me go.	求求你们，放我走吧。
+Side_Firecrew_Part_9_Beating_05	side_firecrew_part_9_beating	混混	What was you asking Him for?	你在求他什么？
+Side_Firecrew_Part_9_Beating_06	side_firecrew_part_9_beating	消防员	Nothing.	没什么。
+Side_Firecrew_Part_9_Beating_07	side_firecrew_part_9_beating	混混	Don’t lie, you must’ve asked for something, what was it?	别撒谎，你肯定求了点什么，是什么？
+Side_Firecrew_Part_9_Beating_08	side_firecrew_part_9_beating	混混	Tell me or I’ll smash ya kneecaps off!	告诉我，不然我把你的膝盖骨砸烂！
+Side_Firecrew_Part_9_Beating_09	side_firecrew_part_9_beating	消防员	I… I don’t want to die.	我……我不想死。
+side_firecrew_part_9_beating_10	side_firecrew_part_9_beating	混混	We all gotta die, punk. Just some people sooner than others!	人人都得死，臭小子。只是有些人比别人早一点！
+side_firecrew_part_9_beating_11	side_firecrew_part_9_beating	混混	Yeah, and some people with less body parts as well!	是啊，还有些人死的时候零件也少一些！
+Side_Firecrew_Part_9_Rescue_Fl_01	side_firecrew_part_9_rescue_fl	消防员	I prayed for the first time in my life tonight. I should’ve known, if anyone was going to help me, it would be you.	今晚，我这辈子头一回祷告。我早该知道，要是有谁会来帮我，那一定是你。
+Side_Firecrew_Part_9_Rescue_02	side_firecrew_part_9_rescue	蝙蝠侠	I need answers. We don’t have much time.	我需要答案。我们时间不多。
+Side_Firecrew_Part_9_Rescue_03	side_firecrew_part_9_rescue	消防员	Whatever you want to know.	你想知道什么都行。
+Side_Firecrew_Part_9_Rescue_04	side_firecrew_part_9_rescue	蝙蝠侠	The unexplained fires in the last few weeks. Was there a common accelerant found at any of the crime scenes?	过去几周那些原因不明的火灾。犯罪现场有没有发现过同一种助燃剂？
+Side_Firecrew_Part_9_Rescue_04a	side_firecrew_part_9_rescue	消防员	Sure. Petroleum based napalm.	当然。石油基的凝固汽油。
+Side_Firecrew_Part_9_Rescue_04b	side_firecrew_part_9_rescue	蝙蝠侠	Thickened with polyisobutylene.	用聚异丁烯增稠。
+Side_Firecrew_Part_9_Rescue_04c	side_firecrew_part_9_rescue	消防员	Poly what?	聚什么？
+Side_Firecrew_Part_9_Rescue_04d	side_firecrew_part_9_rescue	蝙蝠侠	Firefly. That’s who you were tracking.	萤火虫。你们在追查的人，就是他。
+Side_Firecrew_Part_9_Rescue_04e	side_firecrew_part_9_rescue	消防员	That freak! He hasn’t hit Gotham for what? Ten years? I tell ya, someone needs to reopen the Asylum.	那个怪胎！他多久没在哥谭动手了？十年？我跟你说，得有人把疯人院重新开起来。
+Side_Firecrew_Part_9_Rescue_05	side_firecrew_part_9_rescue	蝙蝠侠	He’s back. Don’t go anywhere, someone will come and take you back to GCPD.	他回来了。待着别动，会有人来带你回GCPD。
+Side_Firecrew_Part_10_Beating_01	side_firecrew_part_10_beating	混混	Y’know I don’t think I’ve ever killed a firefighter before.	知道吗，我觉得我从来没杀过消防员。
+Side_Firecrew_Part_10_Beating_02	side_firecrew_part_10_beating	混混	Really? That surprises me.	真的？那可真让我意外。
+Side_Firecrew_Part_10_Beating_03	side_firecrew_part_10_beating	混混	Yeah, I’ve whacked cops, paramedics, coastguards, traffic wardens, pest control. Never firefighters.	是啊，我干掉过警察、急救员、海岸警卫队、抄牌员、除虫的。就是没有消防员。
+Side_Firecrew_Part_10_Beating_04	side_firecrew_part_10_beating	混混	Tonight’s a special night for you man.	今晚对你可是个特别的日子啊，老兄。
+Side_Firecrew_Part_10_Beating_05	side_firecrew_part_10_beating	消防员	You guys are crazy!	你们都疯了！
+Side_Firecrew_Part_10_Beating_06	side_firecrew_part_10_beating	混混	He can’t help it, when he starts collecting he has to get the whole set.	他控制不住，一旦开始收集，就非得凑齐一整套不可。
+Side_Firecrew_Part_10_Beating_07	side_firecrew_part_10_beating	混混	Yeah, I remember collecting baseball cards when I was a kid.	是啊，我记得小时候我还集过棒球卡。
+Side_Firecrew_Part_10_Beating_08	side_firecrew_part_10_beating	混混	Me too! Stumpy Jackson, the one card I never got.	我也是！矮墩子·杰克逊，就那一张我一直没弄到。
+Side_Firecrew_Part_10_Beating_09	side_firecrew_part_10_beating	混混	Look on the bright side. You get to make up for it now.	往好处想。现在你可以补上了。
+side_firecrew_part_10_beating_10	side_firecrew_part_10_beating	混混	I sure do!	那当然！
+Side_Firecrew_Part_10_Rescue_Fl_01	side_firecrew_part_10_rescue_fl	消防员	I don’t know how to thank you, Batman. Have you found any of the crew?	我不知道该怎么谢你，蝙蝠侠。你找到我们队的其他人了吗？
+Side_Firecrew_Part_10_Rescue_02	side_firecrew_part_10_rescue	蝙蝠侠	Some. But there’s more of you out there still in danger.	有几个。不过你们还有人在外头，处境危险。
+Side_Firecrew_Part_10_Rescue_03	side_firecrew_part_10_rescue	消防员	I think you got ’em scared.	我看你把他们吓着了。
+Side_Firecrew_Part_10_Rescue_04	side_firecrew_part_10_rescue	蝙蝠侠	Good. Wait here an officer will take you back to GCPD.	很好。在这里等着，会有警官带你回GCPD。
+Side_Firecrew_Part_10_Rescue_05	side_firecrew_part_10_rescue	消防员	My step-brother’s stationed there. Sergeant McAllister, sure as hell didn’t think I’d see him again. Is he ok?	我继兄就在那儿工作。麦卡利斯特警长，我真没想到还能再见到他。他没事吧？
+Side_Firecrew_Part_10_Rescue_06	side_firecrew_part_10_rescue	蝙蝠侠	He’s fine. You’ll see him soon.	他没事。你很快就能见到他。
+Side_Firecrew_Part_10_Rescue_07	side_firecrew_part_10_rescue	消防员	Thanks, Batman. I mean it.	谢谢你，蝙蝠侠。我是真心的。
+Side_Firecrew_Part_11_Beating_01	side_firecrew_part_11_beating	消防员	Look, if you let me go, I won’t say anything, I swear.	听着，你们要是放我走，我什么都不会说的，我发誓。
+Side_Firecrew_Part_11_Beating_02	side_firecrew_part_11_beating	混混	Really? You swear?	真的？你发誓？
+Side_Firecrew_Part_11_Beating_03	side_firecrew_part_11_beating	消防员	Yes.	是的。
+Side_Firecrew_Part_11_Beating_04	side_firecrew_part_11_beating	混混	Cross your heart and hope to die?	你敢对天发誓，说谎就去死？
+Side_Firecrew_Part_11_Beating_05	side_firecrew_part_11_beating	消防员	Please!	求求你们！
+Side_Firecrew_Part_11_Beating_06	side_firecrew_part_11_beating	混混	Whaddya say, think he means it?	你说呢，他是认真的吗？
+Side_Firecrew_Part_11_Beating_07	side_firecrew_part_11_beating	混混	I dunno. He’s pretty desperate, he might be lying.	我不知道。他挺绝望的，说不定在撒谎。
+Side_Firecrew_Part_11_Beating_08	side_firecrew_part_11_beating	消防员	I’m not!	我没有！
+Side_Firecrew_Part_11_Beating_09	side_firecrew_part_11_beating	混混	You see, we ain’t known you that long and we don’t know if we can trust you. So we need something.	你看，我们跟你认识没多久，不知道能不能信你。所以，我们得要点东西。
+side_firecrew_part_11_beating_10	side_firecrew_part_11_beating	混混	A guarantee.	一个保证。
+side_firecrew_part_11_beating_11	side_firecrew_part_11_beating	混混	Like a down payment.	就像定金。
+side_firecrew_part_11_beating_12	side_firecrew_part_11_beating	消防员	I don’t have any money.	我没有钱。
+side_firecrew_part_11_beating_13	side_firecrew_part_11_beating	混混	We weren’t thinking money. We were thinking… body parts.	我们想的不是钱。我们想的是……身上的零件。
+side_firecrew_part_11_beating_14	side_firecrew_part_11_beating	消防员	What?	什么？
+side_firecrew_part_11_beating_15	side_firecrew_part_11_beating	混混	Fingers!	手指！
+side_firecrew_part_11_beating_16	side_firecrew_part_11_beating	混混	Toes!	脚趾！
+side_firecrew_part_11_beating_17	side_firecrew_part_11_beating	混混	How many?	要几根？
+side_firecrew_part_11_beating_18	side_firecrew_part_11_beating	混混	All of ’em!	全都要！
+Side_Firecrew_Part_11_Bm_Wait_Here_01	side_firecrew_part_11_bm_wait_here	蝙蝠侠	Wait here. When I’ve taken them out, I’ll be back for you.	在这里等着。等我放倒他们，就回来找你。
+Side_Firecrew_Part_11_Rescue_Fl_01	side_firecrew_part_11_rescue_fl	消防员	You know, I’m grateful for a job, but I never signed up for this. First the fires, now the whole city under attack!	你知道吗，我很感激有份工作，可我没想过要碰上这些。先是大火，现在整座城市都遭到攻击！
+Side_Firecrew_Part_11_Rescue_02	side_firecrew_part_11_rescue	蝙蝠侠	I’m positive the arsonist you were tracking was Firefly.	我可以肯定，你们在追查的纵火犯就是萤火虫。
+Side_Firecrew_Part_11_Rescue_03	side_firecrew_part_11_rescue	消防员	Firefly?! That explains a lot. Those fires were something else. Some of the worst I’ve seen.	萤火虫？！这就说得通了。那几场火非同一般。有几场是我见过最惨的。
+Side_Firecrew_Part_11_Rescue_04	side_firecrew_part_11_rescue	蝙蝠侠	Was there anything linking them? Location? Type of building?	它们有什么共同点吗？地点？建筑类型？
+Side_Firecrew_Part_11_Rescue_05	side_firecrew_part_11_rescue	消防员	Yeah, they were all abandoned tenements, or redevelopment projects. Does that mean something?	有，都是废弃的出租楼，或者重建项目。这能说明什么吗？
+Side_Firecrew_Part_11_Rescue_06	side_firecrew_part_11_rescue	蝙蝠侠	I can’t say for certain yet. Don’t worry, you’ll be taken back to GCPD. Wait here.	我现在还不能确定。别担心，会有人送你回GCPD。在这里等着。
+Side_Firecrew_Part_12_Beating_01	side_firecrew_part_12_beating	混混	You know, if you wanna get anything off ya chest, now’s a good time.	知道吗，你要是心里憋着什么话，现在正是说出来的好时候。
+Side_Firecrew_Part_12_Beating_02	side_firecrew_part_12_beating	消防员	W-w-what are you talking about?	你……你……你在说什么？
+Side_Firecrew_Part_12_Beating_03	side_firecrew_part_12_beating	混混	You know, it helps to unburden yourself. Before you die!	你知道吗，把心里话倒出来，会好受点。在你死之前！
+Side_Firecrew_Part_12_Beating_04	side_firecrew_part_12_beating	消防员	You’re… gonna kill me?	你们……要杀了我？
+Side_Firecrew_Part_12_Beating_05	side_firecrew_part_12_beating	混混	Er, yeah. We kinda had that in mind.	呃，对。我们是有这个打算。
+Side_Firecrew_Part_12_Beating_06	side_firecrew_part_12_beating	消防员	But I thought I was a hostage, you’re waiting for a ransom!	可我以为我是人质，你们在等赎金！
+Side_Firecrew_Part_12_Beating_07	side_firecrew_part_12_beating	混混	Who said anything about a ransom?	谁说过要赎金了？
+Side_Firecrew_Part_12_Beating_08	side_firecrew_part_12_beating	混混	We don’t want money. We can go and take anything in this City we want.	我们不要钱。这座城里，想要什么我们直接去拿就行。
+Side_Firecrew_Part_12_Beating_09	side_firecrew_part_12_beating	混混	Nah, this is entertainment my friend. Good old fashioned fun!	才不是，这是娱乐，朋友。老派的乐子！
+side_firecrew_part_12_beating_10	side_firecrew_part_12_beating	消防员	You’re crazy!	你疯了！
+side_firecrew_part_12_beating_11	side_firecrew_part_12_beating	混混	Aw that’s funny, you know my Probation Officer said the same thing right before I set him on fire!	哦，真好笑，你知道吗，我的缓刑官也这么说过，就在我把他点着之前！
+Side_Firecrew_Part_12_Rescue_Fl_01	side_firecrew_part_12_rescue_fl	消防员	Batman… God, it’s really you!	蝙蝠侠……天哪，真的是你！
+Side_Firecrew_Part_12_Rescue_02	side_firecrew_part_12_rescue	蝙蝠侠	I need you to stay calm and concentrate. Firefly was the arsonist your crew has spent the last few weeks tracking.	我需要你冷静下来，集中精神。过去几周你们队在追查的纵火犯，就是萤火虫。
+Side_Firecrew_Part_12_Rescue_03	side_firecrew_part_12_rescue	消防员	Firefly?! You sure?	萤火虫？！你确定？
+Side_Firecrew_Part_12_Rescue_04	side_firecrew_part_12_rescue	蝙蝠侠	I haven’t seen police records, but I suspect there was never a sign of forced entry.	我没看过警方的记录，不过我猜，从来没有过强行闯入的痕迹。
+Side_Firecrew_Part_12_Rescue_05	side_firecrew_part_12_rescue	消防员	State of the art alarm systems, automated response, it was always neutralized. Whoever it was they were one step ahead of us the whole time. Even had the Chief spooked. Have you found him?	最先进的警报系统，自动响应，每回都被弄失效了。不管是谁，他始终比我们快一步。连队长都被吓着了。你找到他了吗？
+Side_Firecrew_Part_12_Rescue_06	side_firecrew_part_12_rescue	蝙蝠侠	Don’t worry I’ll find the Chief. A GCPD Officer is en route to pick you up.	别担心，我会找到队长。GCPD的警官正赶来接你。
+Side_Firecrew_Part_13_Beating_05	side_firecrew_part_13_beating	混混	When they said there was a job going to have fun with you guys. Man, they had to turn people away.	他们说有份活儿，是拿你们找乐子。天哪，来的人多得都得往外赶。
+Side_Firecrew_Part_13_Beating_06	side_firecrew_part_13_beating	混混	There was a line ’round the block, guys lining up to get a piece.	队伍都排到街角那头去了，一帮人排着队来分一杯羹。
+Side_Firecrew_Part_13_Beating_07	side_firecrew_part_13_beating	混混	See, you represent everything about this city I hate. Law, order. Justice. They’ve never done nothing for me, but lock me up!	瞧，你代表着我最恨这座城市的一切。法律，秩序。正义。它们从来没为我做过什么，就知道把我关起来！
+Side_Firecrew_Part_13_Beating_08	side_firecrew_part_13_beating	混混	We got a lotta anger to vent, a lotta frustration. One way or another, you’re gonna help us work it off!	我们憋了一肚子火，一肚子窝囊气。不管用哪种法子，你都得帮我们发泄出来！
+Side_Firecrew_Part_13_Rescue_Fl_01	side_firecrew_part_13_rescue_fl	消防员	Hey, don’t stop on my account Batman. These bastards don’t deserve the air they breathe.	嘿，别因为我就停手，蝙蝠侠。这帮混蛋不配喘这口气。
+Side_Firecrew_Part_13_Rescue_04	side_firecrew_part_13_rescue	蝙蝠侠	You’re safe now.	你现在安全了。
+Side_Firecrew_Part_13_Rescue_05	side_firecrew_part_13_rescue	消防员	How many have you found? God, I almost don’t wanna know.	你找到了几个？天哪，我都有点不想知道了。
+Side_Firecrew_Part_13_Rescue_05a	side_firecrew_part_13_rescue	蝙蝠侠	Most of your crew are alive back at GCPD. Just three are missing.	你的大多数队友都活着，已经回到GCPD。只有三个失踪。
+Side_Firecrew_Part_13_Rescue_05b	side_firecrew_part_13_rescue	消防员	Not for long with you looking.	有你在找，用不了多久了。
+Side_Firecrew_Part_13_Rescue_06	side_firecrew_part_13_rescue	蝙蝠侠	Wait here. A GCPD officer is en route to pick you up.	在这里等着。GCPD的警官正赶来接你。
+Side_Firecrew_Part_14_Beating_01	side_firecrew_part_14_beating	混混	Okay I’m getting bored I say we do him now.	好了，我有点腻了，我说现在就把他干掉。
+Side_Firecrew_Part_14_Beating_02	side_firecrew_part_14_beating	混混	How?	怎么干？
+Side_Firecrew_Part_14_Beating_03	side_firecrew_part_14_beating	混混	I don’t know how. All I know is it’s gotta be now.	我不知道怎么干。我只知道，得现在就干。
+Side_Firecrew_Part_14_Beating_04	side_firecrew_part_14_beating	混混	Now?	现在？
+Side_Firecrew_Part_14_Beating_05	side_firecrew_part_14_beating	混混	Yeah, now! What are you deaf?	对，现在！你聋了？
+Side_Firecrew_Part_14_Beating_06	side_firecrew_part_14_beating	混混	Okay, what are you thinking?	好吧，你有什么想法？
+Side_Firecrew_Part_14_Beating_07	side_firecrew_part_14_beating	混混	I’m thinking quick.	我想快一点。
+Side_Firecrew_Part_14_Beating_08	side_firecrew_part_14_beating	混混	How quick?	多快？
+Side_Firecrew_Part_14_Beating_09	side_firecrew_part_14_beating	混混	I thought there was only one quick.	我还以为快就只有一种。
+side_firecrew_part_14_beating_10	side_firecrew_part_14_beating	混混	I’d say there’s varying degrees of quickness.	我觉得，快也分不同程度。
+side_firecrew_part_14_beating_11	side_firecrew_part_14_beating	混混	The more you speak the more I think I’m gonna whack you instead!	你每多说一句，我就越想先把你干掉！
+Side_Firecrew_Part_14_Rescue_Fl_01	side_firecrew_part_14_rescue_fl	消防员	Thank God!… I’ve been listening to them talk about how they were gonna kill me for the last twenty minutes.	谢天谢地！……过去二十分钟，我一直在听他们商量怎么杀我。
+Side_Firecrew_Part_14_Rescue_01a	side_firecrew_part_14_rescue	蝙蝠侠	There’s only one of your crew left to find.	你的队友里，只剩一个还没找到了。
+Side_Firecrew_Part_14_Rescue_01b	side_firecrew_part_14_rescue	消防员	Thank God. What about the Chief?	谢天谢地。那队长呢？
+Side_Firecrew_Part_14_Rescue_01c	side_firecrew_part_14_rescue	蝙蝠侠	Still missing.	还没找到。
+Side_Firecrew_Part_14_Rescue_01d	side_firecrew_part_14_rescue	消防员	Damn it. You think he’s ok, right?	该死。你觉得他没事，对吧？
+Side_Firecrew_Part_14_Rescue_01e	side_firecrew_part_14_rescue	蝙蝠侠	I’ll find him, don’t worry.	我会找到他的，别担心。
+Side_Firecrew_Part_14_Rescue_01f	side_firecrew_part_14_rescue	消防员	They wanted to take our jobs, Batman. He fought, gave us hope. He even found time for the victims of fires. Only last week I saw him with a guy, awful burn scars over his hands and face. The kind of person other people cross the street to avoid and there was the chief helping him. That’s what he’s like. Selfless.	他们想夺走我们的工作，蝙蝠侠。他去争，给了我们希望。他甚至抽时间去看火灾的受害者。就在上周，我还看见他跟一个人在一起，手上脸上都是可怕的烧伤疤痕。那种别人见了会绕到马路对面去的人，而队长在帮他。他就是那样的人。无私。
+Side_Firecrew_Part_14_Rescue_02	side_firecrew_part_14_rescue	蝙蝠侠	Wait here. An Officer is going to take you back to GCPD.	在这里等着。会有警官带你回GCPD。
+Side_Firecrew_Part_15_Beating_01	side_firecrew_part_15_beating	混混	That was real brave, the old man saving you like that.	那老头子那样救你，还真够勇敢的。
+Side_Firecrew_Part_15_Beating_02	side_firecrew_part_15_beating	混混	Yeah, yeah, yeah. It almost brought a tear to my eye.	是啊，是啊，是啊。我差点就掉眼泪了。
+Side_Firecrew_Part_15_Beating_03	side_firecrew_part_15_beating	混混	Shame it was for nothing.	可惜，白费了。
+Side_Firecrew_Part_15_Beating_04	side_firecrew_part_15_beating	消防员	Please, you don’t have to do this.	求求你们，你们没必要这么做。
+Side_Firecrew_Part_15_Beating_05	side_firecrew_part_15_beating	混混	Oh, but we do.	哦，可我们有必要啊。
+Side_Firecrew_Part_15_Beating_06	side_firecrew_part_15_beating	混混	It’s not like we can even give you a reason. People like reasons, but we can’t give you one.	我们连个理由都给不出来。人都喜欢要个理由，可我们给不了你。
+Side_Firecrew_Part_15_Beating_07	side_firecrew_part_15_beating	混混	I’ve whacked a lotta people and most of ’em, no, all of ’em wanted a reason.	我干掉过很多人，他们大多数，不对，是所有人，都要个理由。
+Side_Firecrew_Part_15_Beating_08	side_firecrew_part_15_beating	混混	Sometimes there just ain’t one. Like now. There’s no reason. You’re gonna die, and that’s all there is to it!	有时候，就是没有理由。就像现在。没有理由。你就要死了，就这么回事！
+Side_Firecrew_Part_15_Rescue_Fl_01	side_firecrew_part_15_rescue_fl	消防员	I didn’t expect to see anyone, least of all you.	我没想到会见到谁，更没想到是你。
+Side_Firecrew_Part_15_Rescue_02	side_firecrew_part_15_rescue	蝙蝠侠	You were the last person to see the Chief. What happened?	你是最后见到队长的人。发生了什么？
+Side_Firecrew_Part_15_Rescue_03	side_firecrew_part_15_rescue	消防员	I was trapped when the truck crashed, I could feel the flames around my feet, my boots melting. Next thing the window above me smashes and there was the chief, pulling me out. The truck was going to blow, but he didn’t give up. I saw them dragging him towards the CityVision building. Please, you have to help him.	消防车撞毁的时候，我被困在里头，我感觉到火苗舔着我的脚，靴子都在化。接着，头顶的车窗碎了，是队长，他把我拉了出来。车就要爆炸了，可他没有放弃。我看见他们拖着他往城市视讯大楼去了。求求你，你得去救他。
+Side_Firecrew_Part_15_Rescue_04	side_firecrew_part_15_rescue	蝙蝠侠	I will. Don’t go anywhere. An Officer is coming for you.	我会的。待着别动。会有警官来接你。
+Main_Miss_Wheel_Firecrews_P_01	main_miss_wheel_firecrews_p	蝙蝠侠	Only the crew’s fire chief left to save. He’s at the City Vision building. They’ll kill him unless I stop them.	只剩消防队长还没救出来了。他在城市视讯大楼。我不去阻止，他们就会杀了他。
+Main_Miss_Wheel_Firecrews_P_02	main_miss_wheel_firecrews_p	阿尔弗雷德	Be extra vigilant, sir. I’m picking up a substantial enemy presence. They’re not giving him up without a fight.	请格外警惕，先生。我检测到大量敌人。他们不会轻易放人的。
+Side_Firecrew_Part_16_Beating_01	side_firecrew_part_16_beating	混混	What’s the matter Chief, you look upset?	怎么了，队长，你好像不高兴？
+Side_Firecrew_Part_16_Beating_02	side_firecrew_part_16_beating	混混	Yeah, you should be happy, we’ve given you the night off.	是啊，你该高兴才对，我们放了你一晚上的假。
+Side_Firecrew_Part_16_Beating_03	side_firecrew_part_16_beating	消防队长	Don’t talk to me!	别跟我说话！
+Side_Firecrew_Part_16_Beating_04	side_firecrew_part_16_beating	混混	Oh, touchy!	哦，脾气还不小！
+Side_Firecrew_Part_16_Beating_05	side_firecrew_part_16_beating	混混	Maybe he had other plans?	说不定他另有安排？
+Side_Firecrew_Part_16_Beating_06	side_firecrew_part_16_beating	混混	We’re interfering with his busy schedule.	我们打扰了他繁忙的日程。
+Side_Firecrew_Part_16_Beating_07	side_firecrew_part_16_beating	消防队长	Why don’t you two idiots quit yammering and do what you’ve got to do!	你们两个白痴别叽叽歪歪了，该干什么就干吧！
+Side_Firecrew_Part_16_Beating_08	side_firecrew_part_16_beating	混混	Hey, that don’t sound like no fighting spirit!	嘿，这听着可没有什么斗志啊！
+Side_Firecrew_Part_16_Beating_09	side_firecrew_part_16_beating	混混	Yeah, that sounds like you’re giving up, throwing in the towel. We don’t like that.	是啊，听着像是你要放弃，要投降了。我们不喜欢这样。
+Side_Firecrew_Part_16_Beating_10	side_firecrew_part_16_beating	混混	Nah, we like it with a bit of fight left in ’em.	没错，我们喜欢身上还带点斗志的。
+Side_Firecrew_Part_16_Beating_11	side_firecrew_part_16_beating	混混	How about it Chief, you got some fight left in you?	怎么样，队长，你身上还有点斗志吗？
+Side_Firecrew_Part_16_Beating_12	side_firecrew_part_16_beating	消防队长	No.	没有。
+Side_Firecrew_Part_16_Beating_13	side_firecrew_part_16_beating	混混	What’s that?	什么？
+Side_Firecrew_Part_16_Beating_14	side_firecrew_part_16_beating	消防队长	No!	没有！
+Side_Firecrew_Part_16_Beating_15	side_firecrew_part_16_beating	混混	Maybe he misses his crew.	说不定他想队员了。
+Side_Firecrew_Part_16_Beating_16	side_firecrew_part_16_beating	混混	Don’t worry, you’ll be seeing ’em real soon.	别担心，你很快就能见到他们了。
+Side_Firecrew_Part_16_Beating_17	side_firecrew_part_16_beating	混混	Yeah, in hell!	是啊，在地狱里！
+Side_Firecrew_Part_16_Bm_Wait_Here_01	side_firecrew_part_16_bm_wait_here	蝙蝠侠	It’s ok. I’ll come back for you when I’ve taken them out.	没事。等我放倒他们，就回来找你。
+Side_Firecrew_Part_16_Rescue_Fl_01	side_firecrew_part_16_rescue_fl	消防队长	My men… are they okay?	我的人……他们还好吗？
+Side_Firecrew_Part_16_Rescue_02	side_firecrew_part_16_rescue	蝙蝠侠	Your men think a lot of you, Captain. They trust you.	你的队员很看重你，队长。他们信任你。
+Side_Firecrew_Part_16_Rescue_03	side_firecrew_part_16_rescue	消防队长	You know, don’t you?	你都知道了，对吧？
+Side_Firecrew_Part_16_Rescue_04	side_firecrew_part_16_rescue	蝙蝠侠	I know you would do anything for your men, even if that meant aiding and abetting a known arsonist. It was you who gave Firefly the access codes and addresses of abandoned buildings.	我知道，为了你的队员，你什么都愿意做，哪怕意味着协助一个有案底的纵火犯。是你把废弃建筑的门禁密码和地址，交给了萤火虫。
+Side_Firecrew_Part_16_Rescue_05	side_firecrew_part_16_rescue	消防队长	I always made sure they were empty. No one was hurt.	我每次都确认过，里头是空的。没有人受伤。
+Side_Firecrew_Part_16_Rescue_06	side_firecrew_part_16_rescue	蝙蝠侠	You put your men in danger.	你让你的队员陷入了危险。
+Side_Firecrew_Part_16_Rescue_07	side_firecrew_part_16_rescue	消防队长	The city was shutting us down… I couldn’t let them do it, I couldn’t.	市政府要把我们关掉……我不能让他们得逞，我不能。
+Side_Firecrew_Part_16_Rescue_08	side_firecrew_part_16_rescue	蝙蝠侠	And while there was an arsonist at large in Gotham, your men would keep their jobs.	只要哥谭还有纵火犯在逃，你的队员就能保住工作。
+Side_Firecrew_Part_16_Rescue_09	side_firecrew_part_16_rescue	消防队长	They’ve got families, they gave their lives to this city. I made a promise to them. I couldn’t break it, you understand that, right?	他们都有家，他们把一辈子都献给了这座城市。我向他们保证过。我不能食言，你懂的，对吧？
+Side_Firecrew_Part_16_Rescue_10	side_firecrew_part_16_rescue	蝙蝠侠	The police will want to question you at GCPD.	回到GCPD，警方会要找你问话。
+Main_Miss_Wheel_Firecrews_All_Done_01	main_miss_wheel_firecrews_all_done	阿尔弗雷德	You saved the station 17 fire crew from those mindless thugs, sir. Bravo.	您从那些没脑子的混混手里救出了17号消防站的消防队，先生。了不起。
+Main_Miss_Wheel_Firecrews_1radius_01	main_miss_wheel_firecrews_1radius	阿尔弗雷德	A GCPD helicopter has just reported a hostage situation near ACE chemicals. It’s one of the station 17 firefighters, sir.	一架GCPD直升机刚刚报告，ACE化工厂附近有人质事件。是17号消防站的一名消防员，先生。
+Main_Miss_Wheel_Firecrews_Firecrew_2_01	main_miss_wheel_firecrews_firecrew_2	蝙蝠侠	One of the missing firecrew is being held at the docks, east of the Movie Studios. I won’t leave him.	有一名失踪的消防队员被扣在制片厂东边的码头。我不会丢下他。
+Main_Miss_Wheel_Firecrews_Firecrew_2_02	main_miss_wheel_firecrews_firecrew_2	阿尔弗雷德	Proceed with caution, sir. There have been reports of gunfire. The captors may well be armed.	请小心行事，先生。有人报告说听到枪声。劫持者很可能有武器。
+Main_Miss_Wheel_Firecrews_Firecrew_2radius_01	main_miss_wheel_firecrews_firecrew_2radius	阿尔弗雷德	Sir, a GCPD squad car has reported possible gunfire near the docks, east of the Movie Studios. It’s believed to be one of the missing fire crew. Proceed with caution. The captors look to be armed.	先生，一辆GCPD巡逻车报告说，制片厂东边的码头附近可能有枪声。据信是失踪的消防队员之一。请小心行事。劫持者看来有武器。
+Main_Miss_Wheel_Firecrews_Firecrew_3_01	main_miss_wheel_firecrews_firecrew_3	蝙蝠侠	The rioters are holding a firefighter hostage near Wayne Tower. I’m going after him.	暴徒在韦恩大厦附近扣押了一名消防员当人质。我去救他。
+Main_Miss_Wheel_Firecrews_Firecrew_3_02	main_miss_wheel_firecrews_firecrew_3	阿尔弗雷德	Be careful how you approach, sir. Scans are revealing the enemy to be armed.	接近时请小心，先生。扫描显示敌人有武器。
+Main_Miss_Wheel_Firecrews_Firecrew_3radius_01	main_miss_wheel_firecrews_firecrew_3radius	阿尔弗雷德	Sir, I’ve been reviewing the Wayne Tower CCTV footage and it appears one of the station 17 hostages is being held in that area. Be careful how you approach, the assailants are armed.	先生，我查看了韦恩大厦的监控录像，17号消防站的人质中，似乎有一人就被扣在那一带。接近时请小心，袭击者有武器。
+Main_Miss_Wheel_Firecrews_Firecrew_4radius_01	main_miss_wheel_firecrews_firecrew_4radius	阿尔弗雷德	Sir, a GCPD helicopter has reported one of the missing fire crew being held hostage in the Grand Avenue area. I’m afraid we don’t have an exact location. Good luck.	先生，一架GCPD直升机报告说，有一名失踪的消防队员在格兰德大道一带被扣为人质。恐怕我们没有确切位置。祝您好运。
+Main_Miss_Wheel_Firecrews_Firecrew_5radius_01	main_miss_wheel_firecrews_firecrew_5radius	阿尔弗雷德	Sir, Wayne Plaza CCTV has identified the rioters dragging one of the missing firefighters through that area. It’s as good a place as any to start your search.	先生，韦恩广场的监控拍到，暴徒正拖着一名失踪的消防员穿过那一带。您不妨就从那儿开始找。
+Main_Miss_Wheel_Firecrews_Firecrew_6_01	main_miss_wheel_firecrews_firecrew_6	蝙蝠侠	I’m heading to Port Adams. The fire crew’s captors are holed up in the main tower. They’ll be well prepared.	我去亚当斯港。扣押消防队的人躲在主塔里。他们会做足准备。
+Main_Miss_Wheel_Firecrews_Firecrew_6_02	main_miss_wheel_firecrews_firecrew_6	阿尔弗雷德	Indeed, sir. It seems in this instance preparation has taken the form of a considerable amount of firearms.	确实如此，先生。看来这一次，所谓的准备就是数量可观的枪械。
+Main_Miss_Wheel_Firecrews_Firecrew_6radius_01	main_miss_wheel_firecrews_firecrew_6radius	阿尔弗雷德	A GCPD helicopter reported a hostage situation in Port Adams, sir. One of the station 17 firefighters. The captors are entrenched with firearms, rather a lot of them.	一架GCPD直升机报告，亚当斯港有人质事件，先生。是17号消防站的一名消防员。劫持者带着枪械固守在那里，数量还不少。
+Main_Miss_Wheel_Firecrews_Firecrew_7_01	main_miss_wheel_firecrews_firecrew_7	蝙蝠侠	The rioters have got one of the fire crew hostage on Mercy Bridge. I’ll get him back.	暴徒在慈悲桥上扣押了一名消防队员当人质。我去把他救回来。
+Main_Miss_Wheel_Firecrews_Firecrew_7_02	main_miss_wheel_firecrews_firecrew_7	阿尔弗雷德	Be careful sir, there’s been reports of gunfire.	请小心，先生，有人报告说听到枪声。
+Main_Miss_Wheel_Firecrews_Firecrew_7radius_01	main_miss_wheel_firecrews_firecrew_7radius	阿尔弗雷德	A GCPD officer has reported a hostage situation on Mercy Bridge, identifying one of the missing fire crew. He tried to approach but was fired upon by multiple suspects. Take care, sir.	一名GCPD警官报告，慈悲桥上有人质事件，并认出是失踪的消防队员之一。他想靠近，却遭到多名嫌犯开火。请当心，先生。
+Main_Miss_Wheel_Firecrews_Firecrew_8radius_01	main_miss_wheel_firecrews_firecrew_8radius	阿尔弗雷德	A GCPD squad car has reported seeing a firefighter being dragged through Chinatown. Good luck finding him, sir.	一辆GCPD巡逻车报告说，看见一名消防员被拖着穿过唐人街。祝您能找到他，先生。
+Main_Miss_Wheel_Firecrews_Firecrew_9radius_01	main_miss_wheel_firecrews_firecrew_9radius	阿尔弗雷德	Sir, we have reports of a hostage situation somewhere in Drescher. I’m confident it’s one of the missing fire crew.	先生，我们接到报告，德雷舍尔某处有人质事件。我相信是失踪的消防队员之一。
+Main_Miss_Wheel_Firecrews_Firecrew_10_01	main_miss_wheel_firecrews_firecrew_10	蝙蝠侠	The rioters have a hostage at the Founders Island Lighthouse. I’m going to save him.	暴徒在创始人岛灯塔扣押了一名人质。我去救他。
+Main_Miss_Wheel_Firecrews_Firecrew_10_02	main_miss_wheel_firecrews_firecrew_10	阿尔弗雷德	Scans reveal the captors are armed, sir. Your approach will require a measure of forethought.	扫描显示劫持者有武器，先生。您接近时需要多加谋划。
+Main_Miss_Wheel_Firecrews_Firecrew_11_01	main_miss_wheel_firecrews_firecrew_11	蝙蝠侠	One of the missing fire crew is being held near Grand Avenue Station. I’m going to get him back.	有一名失踪的消防队员被扣在格兰德大道站附近。我去把他救回来。
+Main_Miss_Wheel_Firecrews_Firecrew_11_02	main_miss_wheel_firecrews_firecrew_11	阿尔弗雷德	Plan your attack, sir. Multiple sentry gun placements have been detected.	请计划好再进攻，先生。检测到多处哨戒炮。
+Main_Miss_Wheel_Firecrews_Firecrew_11radius_01	main_miss_wheel_firecrews_firecrew_11radius	阿尔弗雷德	Looks like one of the station 17 firefighters is being held hostage near Grand Avenue Station. Scans have revealed multiple sentry gun placements. Consider your approach carefully, sir.	看来17号消防站的一名消防员在格兰德大道站附近被扣为人质。扫描显示有多处哨戒炮。请仔细考虑如何接近，先生。
+Main_Miss_Wheel_Firecrews_Firecrew_12radius_01	main_miss_wheel_firecrews_firecrew_12radius	阿尔弗雷德	A GCPD patrol car has reported a number of gang members assaulting a hostage in the vicinity of Falcone shipping yard. It could very well be another of the missing station 17 firefighters.	一辆GCPD巡逻车报告，法尔科内货运场附近有一群帮派分子在殴打人质。很可能又是17号消防站失踪的一名消防员。
+Main_Miss_Wheel_Firecrews_Firecrew_13radius_01	main_miss_wheel_firecrews_firecrew_13radius	阿尔弗雷德	Sir, I’ve been reviewing the municipal CCTV systems, and I’ve identified a group of rioters with what looked like a firefighter in the area near the Clock Tower. I imagine if you’re quick you’ll catch them.	先生，我查看了市政监控系统，在钟楼附近发现一群暴徒，带着一个看起来像消防员的人。我想，您动作快的话，还能追上他们。
+Main_Miss_Wheel_Firecrews_Firecrew_14radius_01	main_miss_wheel_firecrews_firecrew_14radius	阿尔弗雷德	Sir, a GCPD helicopter has reported seeing one of the missing fire crew being moved through the streets in Ryker Heights.	先生，一架GCPD直升机报告说，看见一名失踪的消防队员正被押着穿过赖克高地的街道。
+Main_Miss_Wheel_Firecrews_R_01	main_miss_wheel_firecrews_r	阿尔弗雷德	You saved the station 17 fire crew from those mindless thugs, sir. Bravo.	您从那些没脑子的混混手里救出了17号消防站的消防队，先生。了不起。
+Main_Miss_Wheel_Firecrews_Suspend_01	main_miss_wheel_firecrews_suspend	蝙蝠侠	I can’t do that now. I need to focus on stopping Scarecrow.	现在不行。我得集中精力阻止稻草人。
+Main_Miss_Wheel_Firecrews_Suspend_02	main_miss_wheel_firecrews_suspend	蝙蝠侠	Alfred, do you have any leads?	阿尔弗雷德，你有什么线索吗？
+Main_Miss_Wheel_Firecrews_Suspend_03	main_miss_wheel_firecrews_suspend	阿尔弗雷德	I don’t, sir. In the meantime, there are numerous open cases yet to be investigated.	没有，先生。不过眼下还有许多未结的案件等着您去调查。
+Side_Firecrew_Cityx_03_Beating_01	side_firecrew_cityx_03_beating	混混	Well, you had enough yet, punk?	怎么样，你挨够了没有，臭小子？
+Side_Firecrew_Cityx_03_Beating_02	side_firecrew_cityx_03_beating	混混	Speak up we can’t hear you!	大声点，我们听不见！
+Side_Firecrew_Cityx_03_Beating_03	side_firecrew_cityx_03_beating	消防员	You… you won’t win…	你们……你们赢不了……
+Side_Firecrew_Cityx_03_Beating_04	side_firecrew_cityx_03_beating	混混	Still think the Bat’s coming to save the day, huh?	还以为那只蝙蝠会来拯救世界，是吧？
+Side_Firecrew_Cityx_03_Beating_05	side_firecrew_cityx_03_beating	混混	I’d like to see him try. With all these guns, we’ll fill him full of lead!	我倒想看看他敢不敢来。我们这么多枪，准把他打成筛子！
+Side_Firecrew_Cityx_03_Beating_06	side_firecrew_cityx_03_beating	消防员	Guns… don’t stop him.	枪……阻止不了他。
+Side_Firecrew_Cityx_03_Beating_07	side_firecrew_cityx_03_beating	混混	This many will, we got every angle covered. He ain’t getting anywhere near this place. Or you!	这么多就能，每个角度都让我们封死了。他休想靠近这儿。也休想靠近你！
+Side_Firecrew_Cityx_03_Beating_08	side_firecrew_cityx_03_beating	混混	This is game over, pal. You’re finished. The whole city’s gone under.	游戏结束了，伙计。你完蛋了。整座城市都完蛋了。
+Side_Firecrew_Cityx_03_Beating_09	side_firecrew_cityx_03_beating	混混	There’s not a damn thing you or anyone can do about it.	你他妈一点办法都没有，谁都没有。
+Side_Firecrew_Cityx_03_Beating_10	side_firecrew_cityx_03_beating	混混	Look around, everyone’s gone.	看看四周，人都走光了。
+Side_Firecrew_Cityx_03_Beating_11	side_firecrew_cityx_03_beating	混混	Yeah, they bailed.	是啊，他们都跑了。
+Side_Firecrew_Cityx_03_Beating_12	side_firecrew_cityx_03_beating	混混	These streets are ours! Not even the cops wanna mess with us.	这些街道归我们了！连警察都不想招惹我们。
+Side_Firecrew_Cityx_03_Beating_13	side_firecrew_cityx_03_beating	混混	Not if they know what’s good for ’em.	他们要是识相，就不敢。
+Side_Firecrew_Cityx_03_Beating_14	side_firecrew_cityx_03_beating	混混	I think we hurt his feelings. He looks upset.	我看咱们伤了他的心。他好像很难过。
+Side_Firecrew_Cityx_03_Beating_15	side_firecrew_cityx_03_beating	混混	I know what we can do to make things better!	我知道怎么让他好受点！
+Side_Firecrew_Cityx_03_Beating_16	side_firecrew_cityx_03_beating	混混	Yeah, me too!	是啊，我也知道！
+Side_Firecrew_Ciytx_03_Startle_01	side_firecrew_ciytx_03_startle	混混	We’re under attack!	有人攻击我们！
+Side_Firecrew_Ciytx_03_Startle_02	side_firecrew_ciytx_03_startle	混混	It’s Batman!	是蝙蝠侠！
+Side_Firecrew_Ciytx_03_Startle_03	side_firecrew_ciytx_03_startle	混混	Over there! The freaking car!	在那边！那辆见鬼的车！
+Side_Firecrew_Ciytx_03_Startle_04	side_firecrew_ciytx_03_startle	混混	I thought we were supposed to fill him full of lead!	不是说好咱们要把他打成筛子吗？！
+Side_Firecrew_Ciytx_03_Startle_05	side_firecrew_ciytx_03_startle	混混	Oh man, this is gonna hurt!	天哪，这下要疼了！
+Side_Firecrew_Part_15_Rescue_Alt_01	side_firecrew_part_15_rescue_alt	蝙蝠侠	You were the last person to see the Chief. What happened?	你是最后见到队长的人。发生了什么？
+Side_Firecrew_Part_15_Rescue_Alt_02	side_firecrew_part_15_rescue_alt	消防员	I was trapped when the truck crashed, I could feel the flames around my feet, my boots melting. Next thing the window above me smashes and there was the chief, pulling me out. The truck was going to blow, but he didn’t give up. He stayed with me as long as he could. But they took him. I don’t know where.	消防车撞毁的时候，我被困在里头，我感觉到火苗舔着我的脚，靴子都在化。接着，头顶的车窗碎了，是队长，他把我拉了出来。车就要爆炸了，可他没有放弃。他尽可能陪着我。可他们把他带走了。我不知道带去了哪里。
+Side_Firecrew_Part_15_Rescue_Alt_03	side_firecrew_part_15_rescue_alt	蝙蝠侠	I will. Don’t go anywhere. An Officer is coming for you.	我会找到他的。待着别动。会有警官来接你。
+Side_Firecrew_Part_1_Dont_Leave_02	side_firecrew_part_1_dont_leave	消防员	Where are you going?! I need your help!	你去哪儿？！我需要你帮忙！
+Side_Firecrew_Part_1_Dont_Leave_01	side_firecrew_part_1_dont_leave	消防员	Batman! Don’t leave me!	蝙蝠侠！别丢下我！
+Side_Firecrew_Part_1_Fireman_Help_02	side_firecrew_part_1_fireman_help	消防员	Help me!	救救我！
+Side_Firecrew_Part_1_Fireman_Help_01	side_firecrew_part_1_fireman_help	消防员	Over here… please!	在这边……求求你！
+Side_Firecrew_Part_1_Fireman_Os_02	side_firecrew_part_1_fireman_os	消防员	I hope that cop doesn’t take too long getting here.	但愿那个警察别让我等太久。
+Side_Firecrew_Part_1_Fireman_Os_01	side_firecrew_part_1_fireman_os	消防员	I’m worried about the others, Batman. I’m praying you get to ’em in time.	我担心其他人，蝙蝠侠。我祈祷你能及时赶到他们那儿。
+Side_Firecrew_Part_1_Thug_Os_02	side_firecrew_part_1_thug_os	混混	We’re gonna show you pain like you can’t imagine!	我们要让你尝尝做梦都想不到的疼！
+Side_Firecrew_Part_1_Thug_Os_01	side_firecrew_part_1_thug_os	混混	You should never have come back here, punk!	你真不该回来，臭小子！
+Side_Firecrew_Part_1_Thug_Os_05	side_firecrew_part_1_thug_os	混混	Gotham belongs to us now!	现在哥谭归我们了！
+Side_Firecrew_Part_1_Thug_Os_04	side_firecrew_part_1_thug_os	混混	You’re dying alone in here!	你会孤零零死在这儿！
+Side_Firecrew_Part_1_Thug_Os_03	side_firecrew_part_1_thug_os	混混	Nobody’s coming for you!	没人会来救你！
+Side_Firecrew_Part_2_Dont_Leave_01	side_firecrew_part_2_dont_leave	消防员	Batman, you can’t leave me here!	蝙蝠侠，你不能把我丢在这儿！
+Side_Firecrew_Part_2_Dont_Leave_02	side_firecrew_part_2_dont_leave	消防员	If you don’t help me I’m dead!	你不救我，我就死定了！
+Side_Firecrew_Part_2_Fireman_Help_01	side_firecrew_part_2_fireman_help	消防员	Batman, over here!	蝙蝠侠，在这边！
+Side_Firecrew_Part_2_Fireman_Help_02	side_firecrew_part_2_fireman_help	消防员	Help me, please!	求求你，救救我！
+Side_Firecrew_Part_2_Fireman_Os_01	side_firecrew_part_2_fireman_os	消防员	Whatever attacked us, it was airborne. And fast.	袭击我们的不管是什么东西，它会飞。而且很快。
+Side_Firecrew_Part_2_Fireman_Os_02	side_firecrew_part_2_fireman_os	消防员	The fire was shooting straight at us. It sounds crazy, but it’s like it was alive.	火直冲着我们射过来。听着很疯，可它就像是活的。
+Side_Firecrew_Part_2_Thug_Os_02	side_firecrew_part_2_thug_os	混混	No one’s saving you, punk!	没人来救你，臭小子！
+Side_Firecrew_Part_2_Thug_Os_03	side_firecrew_part_2_thug_os	混混	We’re gonna burn Gotham to the ground!	我们要把哥谭烧成平地！
+Side_Firecrew_Part_2_Thug_Os_04	side_firecrew_part_2_thug_os	混混	I’ve never killed me a fireman before!	我还从来没杀过消防员呢！
+Side_Firecrew_Part_2_Thug_Os_05	side_firecrew_part_2_thug_os	混混	This is what you get for trying to be a hero!	这就是你想当英雄的下场！
+Side_Firecrew_Part_3_Dont_Leave_01	side_firecrew_part_3_dont_leave	消防员	If you leave I’m gonna die out here!	你要是走了，我就要死在外头了！
+Side_Firecrew_Part_3_Dont_Leave_02	side_firecrew_part_3_dont_leave	消防员	Don’t go, Batman… please!	别走，蝙蝠侠……求求你！
+Side_Firecrew_Part_3_Fireman_Help_01	side_firecrew_part_3_fireman_help	消防员	Over here, please!	在这边，求求你！
+Side_Firecrew_Part_3_Fireman_Help_02	side_firecrew_part_3_fireman_help	消防员	I need your help, Batman!	我需要你帮忙，蝙蝠侠！
+Side_Firecrew_Part_3_Fireman_Os_01	side_firecrew_part_3_fireman_os	消防员	I never thought anyone could take over the entire city like this.	我从来没想过，有谁能像这样占领整座城市。
+Side_Firecrew_Part_3_Fireman_Os_02	side_firecrew_part_3_fireman_os	消防员	I pray you get to the others in time. Only so much we can take.	但愿你能及时找到其他人。我们能扛住的，也就那么多。
+Side_Firecrew_Part_3_Thug_Os_03	side_firecrew_part_3_thug_os	混混	No one’s coming to save you flame-head!	没人会来救你，救火佬！
+Side_Firecrew_Part_3_Thug_Os_02	side_firecrew_part_3_thug_os	混混	Your crew are gonna be famous. The first to be wiped out in a single night!	你们这队人要出名了。头一支在一夜之间全军覆没的消防队！
+Side_Firecrew_Part_3_Thug_Os_05	side_firecrew_part_3_thug_os	混混	The city belongs to Scarecrow now, punk!	现在这座城市归稻草人了，臭小子！
+Side_Firecrew_Part_3_Thug_Os_04	side_firecrew_part_3_thug_os	混混	I’m gonna enjoy breaking you!	把你弄垮，我会很享受的！
+Side_Firecrew_Part_3_Thug_Os_01	side_firecrew_part_3_thug_os	混混	I wonder how many of your friends are dead already?	不知道你那些朋友，已经死了几个了？
+Side_Firecrew_Part_4_Dont_Leave_02	side_firecrew_part_4_dont_leave	消防员	You can’t leave me, Batman!	你不能丢下我，蝙蝠侠！
+Side_Firecrew_Part_4_Dont_Leave_01	side_firecrew_part_4_dont_leave	消防员	Hey, where are you going I’m right here?!	嘿，你去哪儿，我就在这儿啊？！
+Side_Firecrew_Part_4_Fireman_Help_02	side_firecrew_part_4_fireman_help	消防员	Batman, please!	蝙蝠侠，求求你！
+Side_Firecrew_Part_4_Fireman_Help_01	side_firecrew_part_4_fireman_help	消防员	I need help here!	我这儿需要帮忙！
+Side_Firecrew_Part_4_Fireman_Os_02	side_firecrew_part_4_fireman_os	消防员	You heard anything about the Chief, where he might be?	你听说队长的消息了吗，他可能在哪儿？
+Side_Firecrew_Part_4_Fireman_Os_01	side_firecrew_part_4_fireman_os	消防员	How are we supposed to fight these guys? We can’t stand up to this, it’s impossible!	我们怎么跟这帮家伙斗？我们扛不住的，根本不可能！
+Side_Firecrew_Part_4_Thug_Os_05	side_firecrew_part_4_thug_os	混混	Coming back here was a big mistake!	你回来可是犯了大错！
+Side_Firecrew_Part_4_Thug_Os_01	side_firecrew_part_4_thug_os	混混	We’re keeping you alive and in pain for as long as possible!	我们会让你活着受罪，越久越好！
+Side_Firecrew_Part_4_Thug_Os_02	side_firecrew_part_4_thug_os	混混	Gonna be real upsetting when you die, we’ll have nothing to do!	你要是死了，我们会很难过的，到时候就没事可干了！
+Side_Firecrew_Part_4_Thug_Os_03	side_firecrew_part_4_thug_os	混混	No way you’re getting outta this!	你休想从这儿逃出去！
+Side_Firecrew_Part_4_Thug_Os_04	side_firecrew_part_4_thug_os	混混	I hope you’re alive long enough to see this city burnt to the ground!	但愿你活得够久，能看着这座城市被烧成平地！
+Side_Firecrew_Part_5_Dont_Leave_02	side_firecrew_part_5_dont_leave	消防员	Help me! I won’t last two seconds on my own!	救救我！我一个人，两秒钟都撑不过去！
+Side_Firecrew_Part_5_Dont_Leave_01	side_firecrew_part_5_dont_leave	消防员	Don’t go, I’m begging you!	别走，我求你了！
+Side_Firecrew_Part_5_Fireman_Help_02	side_firecrew_part_5_fireman_help	消防员	I need your help, please!	求求你，我需要你帮忙！
+Side_Firecrew_Part_5_Fireman_Help_01	side_firecrew_part_5_fireman_help	消防员	Don’t leave me here, Batman.	别把我丢在这儿，蝙蝠侠。
+Side_Firecrew_Part_5_Fireman_Os_02	side_firecrew_part_5_fireman_os	消防员	Don’t give up, Batman. If it’s as bad as I think it is, you’re all we’ve got.	别放弃，蝙蝠侠。要是真有我想的那么糟，我们就只剩你了。
+Side_Firecrew_Part_5_Fireman_Os_01	side_firecrew_part_5_fireman_os	消防员	I’m glad you’ve saved the others, the thought of being the only one… I couldn’t take that.	很高兴你救出了其他人，一想到只剩我一个……我可受不了。
+Side_Firecrew_Part_5_Thug_Os_04	side_firecrew_part_5_thug_os	混混	How does it feel to know you’re all alone?!	你知道自己孤零零一个人，是什么感觉？！
+Side_Firecrew_Part_5_Thug_Os_03	side_firecrew_part_5_thug_os	混混	Watch where ya bleedin’, you’re making a mess!	看着点，血别乱流，你弄得到处都是！
+Side_Firecrew_Part_5_Thug_Os_02	side_firecrew_part_5_thug_os	混混	Don’t pass out yet, the fun’s just getting started!	先别晕过去，好玩的才刚刚开始！
+Side_Firecrew_Part_5_Thug_Os_01	side_firecrew_part_5_thug_os	混混	You had enough yet, punk?!	你挨够了没有，臭小子？！
+Side_Firecrew_Part_5_Thug_Os_05	side_firecrew_part_5_thug_os	混混	Everything up till now, it’s just been a warm up, now the real fun starts!	到现在为止，不过是热热身，真正好玩的这才开始！
+Side_Firecrew_Part_6_Dont_Leave_01	side_firecrew_part_6_dont_leave	消防员	Don’t leave me here, c’mon!	别把我丢在这儿，拜托！
+Side_Firecrew_Part_6_Dont_Leave_02	side_firecrew_part_6_dont_leave	消防员	I’m dead if you don’t help me out here!	你要是不救我，我就死定了！
+Side_Firecrew_Part_6_Fireman_Help_01	side_firecrew_part_6_fireman_help	消防员	Help me, Batman!	救救我，蝙蝠侠！
+Side_Firecrew_Part_6_Fireman_Help_02	side_firecrew_part_6_fireman_help	消防员	Hurry, there could be more on the way!	快点，可能还有更多人要来！
+Side_Firecrew_Part_6_Fireman_Os_01	side_firecrew_part_6_fireman_os	消防员	I can’t stop thinking about what the others might be going through. If they’re even still alive. They have to be.	我一直忍不住去想，其他人在遭什么罪。要是他们还活着的话。他们一定还活着。
+Side_Firecrew_Part_6_Fireman_Os_02	side_firecrew_part_6_fireman_os	消防员	If you don’t help us, no one will.	你不救我们，就没人会救了。
+Side_Firecrew_Part_6_Thug_Os_03	side_firecrew_part_6_thug_os	混混	If it helps, look at this like a retirement party!	要是能让你好受点，就把这当成退休派对吧！
+Side_Firecrew_Part_6_Thug_Os_01	side_firecrew_part_6_thug_os	混混	You’re gonna beg me to kill you before long!	用不了多久，你就会求我杀了你！
+Side_Firecrew_Part_6_Thug_Os_04	side_firecrew_part_6_thug_os	混混	Don’t worry, I’ll let you know when it’s gonna happen, I wanna see the look in you eyes!	别担心，动手的时候我会告诉你，我想看看你眼睛里的神情！
+Side_Firecrew_Part_6_Thug_Os_05	side_firecrew_part_6_thug_os	混混	You won’t be fighting no more fires in the stinking city!	你再也不用在这座臭城里灭火了！
+Side_Firecrew_Part_6_Thug_Os_02	side_firecrew_part_6_thug_os	混混	I’ve killed plenty guys in my time, always fun seeing how they die!	我这辈子杀过不少人，看他们怎么死，总是很有趣！
+Side_Firecrew_Part_7_Dont_Leave_01	side_firecrew_part_7_dont_leave	消防员	You can’t leave me here… Batman, please!	你不能把我丢在这儿……蝙蝠侠，求求你！
+Side_Firecrew_Part_7_Dont_Leave_02	side_firecrew_part_7_dont_leave	消防员	Don’t go! If more come they’ll kill me!	别走！要是又来一拨人，他们会杀了我的！
+Side_Firecrew_Part_7_Fireman_Help_01	side_firecrew_part_7_fireman_help	消防员	Hey, Batman, over here!	嘿，蝙蝠侠，在这边！
+Side_Firecrew_Part_7_Fireman_Help_02	side_firecrew_part_7_fireman_help	消防员	Help me, please!	求求你，救救我！
+Side_Firecrew_Part_7_Fireman_Os_01	side_firecrew_part_7_fireman_os	消防员	I used to kid myself the good people in the city outweighed the bad. Not anymore.	我从前总骗自己，说这城里好人比坏人多。再也不信了。
+Side_Firecrew_Part_7_Fireman_Os_02	side_firecrew_part_7_fireman_os	消防员	If I manage to get out of Gotham alive, I’m never coming back. Ever.	要是我能活着离开哥谭，就再也不回来了。永远不。
+Side_Firecrew_Part_7_Thug_Os_01	side_firecrew_part_7_thug_os	混混	That’s funny you think the Chief is gonna suddenly appear and take us out! Like he’s some kinda superhero!	真好笑，你居然以为队长会突然冒出来，把我们干掉！好像他是什么超级英雄似的！
+Side_Firecrew_Part_7_Thug_Os_03	side_firecrew_part_7_thug_os	混混	Try and relax, we’re professionals, we know what we’re doing!	放松点，我们是专业的，知道自己在干什么！
+Side_Firecrew_Part_7_Thug_Os_02	side_firecrew_part_7_thug_os	混混	Ain’t no rescue party coming for you, pal!	没有什么救援队会来救你，伙计！
+Side_Firecrew_Part_7_Thug_Os_04	side_firecrew_part_7_thug_os	混混	I’m having fun just imagining what I can do to you!	光是想想能对你干些什么，我就乐坏了！
+Side_Firecrew_Part_8_Dont_Leave_02	side_firecrew_part_8_dont_leave	消防员	If you leave me here I’m dead!	你把我丢在这儿，我就死定了！
+Side_Firecrew_Part_8_Dont_Leave_01	side_firecrew_part_8_dont_leave	消防员	Don’t go, I need your help!	别走，我需要你帮忙！
+Side_Firecrew_Part_8_Fireman_Help_02	side_firecrew_part_8_fireman_help	消防员	Help me!	救救我！
+Side_Firecrew_Part_8_Fireman_Help_01	side_firecrew_part_8_fireman_help	消防员	Hey, Batman, you’ve to get me out of here!	嘿，蝙蝠侠，你得把我弄出去！
+Side_Firecrew_Part_8_Fireman_Os_02	side_firecrew_part_8_fireman_os	消防员	Permission to give these guys a whack if any of ’em start coming ’round.	这帮家伙要是有谁醒过来，请准许我再给他一下。
+Side_Firecrew_Part_8_Fireman_Os_01	side_firecrew_part_8_fireman_os	消防员	Thanks for saving me, I was close to giving up back there.	谢谢你救了我，刚才我差点就放弃了。
+Side_Firecrew_Part_8_Thug_Os_02	side_firecrew_part_8_thug_os	混混	We’re liberating this place, Gotham finally gets to be its true self!	我们在解放这地方，哥谭总算能露出真面目了！
+Side_Firecrew_Part_8_Thug_Os_03	side_firecrew_part_8_thug_os	混混	Gonna be a lot of dead bodies in the street after tonight, and you’ll be one of ’em!	今晚过后，街上会有好多尸体，你就是其中一具！
+Side_Firecrew_Part_8_Thug_Os_04	side_firecrew_part_8_thug_os	混混	No one gives a damn about you, you’re on your own here!	没人在乎你，你在这儿是孤零零一个人！
+Side_Firecrew_Part_8_Thug_Os_01	side_firecrew_part_8_thug_os	混混	Hey stay awake, it’s no fun if you tap out!	嘿，醒着，你要是昏过去就没意思了！
+Side_Firecrew_Part_9_Dont_Leave_02	side_firecrew_part_9_dont_leave	消防员	Batman, I’m begging you… don’t go!	蝙蝠侠，我求你了……别走！
+Side_Firecrew_Part_9_Dont_Leave_01	side_firecrew_part_9_dont_leave	消防员	Where are you going?! I need help here!	你去哪儿？！我需要帮助！
+Side_Firecrew_Part_9_Fireman_Help_02	side_firecrew_part_9_fireman_help	消防员	I’m here!	我在这儿！
+Side_Firecrew_Part_9_Fireman_Help_01	side_firecrew_part_9_fireman_help	消防员	Help me, Batman!	救救我，蝙蝠侠！
+Side_Firecrew_Part_9_Fireman_Os_02	side_firecrew_part_9_fireman_os	消防员	I’m looking forward to seeing the guys. Although it’s only gonna remind me who’s still missing.	我很期待见到大家。虽说那也只会提醒我，还有谁没回来。
+Side_Firecrew_Part_9_Fireman_Os_01	side_firecrew_part_9_fireman_os	消防员	I remember my old man telling me about the attack on Pioneer’s bridge back in the day.	我记得我老爸跟我讲过，当年先锋桥上的那次袭击。
+Side_Firecrew_Part_9_Thug_Os_02	side_firecrew_part_9_thug_os	混混	That’s funny, my old lady used to pray I wouldn’t end up in jail, guess He never listened, huh?!	真有意思，我老妈以前老祷告，求我别进监狱。看来他老人家从来没听，是吧？！
+Side_Firecrew_Part_9_Thug_Os_01	side_firecrew_part_9_thug_os	混混	Close your eyes all you want, we’re still gonna be here when you open ’em!	你爱闭眼就闭眼，等你睁开，我们还是会在这儿！
+Side_Firecrew_Part_9_Thug_Os_04	side_firecrew_part_9_thug_os	混混	Your kind don’t belong in this city anymore, this is our town now!	你们这种人，不再属于这座城市了，现在这是我们的地盘！
+Side_Firecrew_Part_9_Thug_Os_03	side_firecrew_part_9_thug_os	混混	Man, you gotta cheer up, be thankful we ain’t killed you yet!	老兄，你得高兴点，我们还没杀你呢，知足吧！
+Side_Firecrew_Part_10_Dont_Leave_02	side_firecrew_part_10_dont_leave	消防员	If you don’t help me I’m a dead man!	你不救我，我就死定了！
+Side_Firecrew_Part_10_Dont_Leave_01	side_firecrew_part_10_dont_leave	消防员	Batman! Don’t leave me here!	蝙蝠侠！别把我丢在这儿！
+Side_Firecrew_Part_10_Fireman_Help_02	side_firecrew_part_10_fireman_help	消防员	Please, don’t leave me!	求求你，别丢下我！
+Side_Firecrew_Part_10_Fireman_Help_01	side_firecrew_part_10_fireman_help	消防员	I need help here!	我这儿需要帮忙！
+Side_Firecrew_Part_10_Fireman_Os_02	side_firecrew_part_10_fireman_os	消防员	I started this crew the same day Frankie started GCPD. Y’know, all these years, I’ve never seen him at work. That’s crazy.	我进这支消防队，跟弗兰基进GCPD是同一天。你知道吗，这么多年，我从来没见过他上班的样子。真够离谱的。
+Side_Firecrew_Part_10_Fireman_Os_01	side_firecrew_part_10_fireman_os	消防员	We’d be screwed without you, Batman. My brother says you’re what keeps this city from going under.	没有你，我们就完蛋了，蝙蝠侠。我哥说，是你撑着这座城市，没让它沉下去。
+Side_Firecrew_Part_10_Thug_Os_02	side_firecrew_part_10_thug_os	混混	Y’know I might mail bits of your body to GCPD, could be like a jigsaw!	知道吗，我说不定会把你身上零零碎碎的部件寄给GCPD，像拼图一样！
+Side_Firecrew_Part_10_Thug_Os_01	side_firecrew_part_10_thug_os	混混	Just think, all your buddies, going through the same hell as you!	想想看，你那些哥们儿，全都在跟你一样受罪！
+Side_Firecrew_Part_10_Thug_Os_04	side_firecrew_part_10_thug_os	混混	Ain’t long before you go to the big fire hydrant in the sky!	用不了多久，你就要去天上那个大消防栓了！
+Side_Firecrew_Part_10_Thug_Os_03	side_firecrew_part_10_thug_os	混混	Look at me when I’m hitting you ya sonuvabitch!	我揍你的时候看着我，你这个婊子养的！
+Side_Firecrew_Part_11_Dont_Leave_02	side_firecrew_part_11_dont_leave	消防员	Where are you going?! I need help here damn it!	你去哪儿？！该死，我需要帮助！
+Side_Firecrew_Part_11_Dont_Leave_01	side_firecrew_part_11_dont_leave	消防员	Batman, you can’t leave me!	蝙蝠侠，你不能丢下我！
+Side_Firecrew_Part_11_Fireman_Help_02	side_firecrew_part_11_fireman_help	消防员	Thank God you’re here! Don’t go!	谢天谢地，你来了！别走！
+Side_Firecrew_Part_11_Fireman_Help_01	side_firecrew_part_11_fireman_help	消防员	Help me, Batman, please!	求求你，救救我，蝙蝠侠！
+Side_Firecrew_Part_11_Fireman_Os_02	side_firecrew_part_11_fireman_os	消防员	What the hell’s happening to the city? Seems like all we’re missing is a plague of locusts!	这座城市到底怎么了？好像就只差一场蝗灾了！
+Side_Firecrew_Part_11_Fireman_Os_01	side_firecrew_part_11_fireman_os	消防员	So that means it was Firefly who attacked the truck. I guess we’re not his favorite kind of people, huh?	这么说，袭击消防车的就是萤火虫。看来，我们不是他喜欢的那种人，是吧？
+Side_Firecrew_Part_11_Thug_Os_02	side_firecrew_part_11_thug_os	混混	I’m still trying to figure out which part of you to work on first!	我还在琢磨，先从你身上哪儿下手！
+Side_Firecrew_Part_11_Thug_Os_03	side_firecrew_part_11_thug_os	混混	No one’s gonna know who the hell you are when we’re finished! Better make sure we leave a name tag!	等我们收拾完，谁也认不出你是谁！最好给你留个名牌！
+Side_Firecrew_Part_11_Thug_Os_04	side_firecrew_part_11_thug_os	混混	Bunch of fools thinking you could come here and save this place!	你们这帮傻瓜，还以为自己能跑来拯救这地方！
+Side_Firecrew_Part_11_Thug_Os_01	side_firecrew_part_11_thug_os	混混	That’s really funny you thought you could buy us off like that!	真好笑，你居然以为能那样收买我们！
+Side_Firecrew_Part_12_Dont_Leave_01	side_firecrew_part_12_dont_leave	消防员	Don’t leave me here, c’mon!	别把我丢在这儿，拜托！
+Side_Firecrew_Part_12_Dont_Leave_02	side_firecrew_part_12_dont_leave	消防员	I’m dead if you don’t help me out here, Batman!	你要是不救我，我就死定了，蝙蝠侠！
+Side_Firecrew_Part_12_Fireman_Help_01	side_firecrew_part_12_fireman_help	消防员	Over here… please!	在这边……求求你！
+Side_Firecrew_Part_12_Fireman_Help_02	side_firecrew_part_12_fireman_help	消防员	Help me, Batman!	救救我，蝙蝠侠！
+Side_Firecrew_Part_12_Fireman_Os_01	side_firecrew_part_12_fireman_os	消防员	Chief’s going to be okay, right? I’ve seen that guy walk out of burning buildings without a scratch. He’s bulletproof!	队长会没事的，对吧？我见过他从着火的楼里走出来，毫发无伤。他是金刚不坏的！
+Side_Firecrew_Part_12_Fireman_Os_02	side_firecrew_part_12_fireman_os	消防员	To look into their eyes and see that… that chaos, you can’t reason with it.	看进他们的眼睛，看到那种……那种混乱，你没法跟它讲道理。
+Side_Firecrew_Part_12_Thug_Os_03	side_firecrew_part_12_thug_os	混混	I think we should find out your tolerance for pain!	我看，该测测你有多能忍疼！
+Side_Firecrew_Part_12_Thug_Os_02	side_firecrew_part_12_thug_os	混混	Gotham’s finished after tonight, we’re gonna wipe it off the map and start again!	过了今晚，哥谭就完了，我们要把它从地图上抹掉，从头再来！
+Side_Firecrew_Part_12_Thug_Os_04	side_firecrew_part_12_thug_os	混混	I was born to kill people like you!	我生来就是要杀你这种人的！
+Side_Firecrew_Part_12_Thug_Os_01	side_firecrew_part_12_thug_os	混混	Standing up to us is gonna cost you, punk!	你跟我们作对，是要付出代价的，臭小子！
+Side_Firecrew_Part_13_Dont_Leave_01	side_firecrew_part_13_dont_leave	消防员	If you leave I’m gonna die out here!	你要是走了，我就要死在外头了！
+Side_Firecrew_Part_13_Dont_Leave_02	side_firecrew_part_13_dont_leave	消防员	Don’t go, Batman… please!	别走，蝙蝠侠……求求你！
+Side_Firecrew_Part_13_Fireman_Help_01	side_firecrew_part_13_fireman_help	消防员	Batman, over here!	蝙蝠侠，在这边！
+Side_Firecrew_Part_13_Fireman_Help_02	side_firecrew_part_13_fireman_help	消防员	Help me, please!	求求你，救救我！
+Side_Firecrew_Part_13_Fireman_Os_01	side_firecrew_part_13_fireman_os	消防员	Please, go help the others. I just hope you get there in time.	求求你，去救其他人。但愿你能及时赶到。
+Side_Firecrew_Part_13_Fireman_Os_02	side_firecrew_part_13_fireman_os	消防员	If any of these freaks start coming round I’ll put ’em back to sleep!	这帮怪胎要是有谁醒过来，我就让他接着睡！
+Side_Firecrew_Part_13_Thug_Os_02	side_firecrew_part_13_thug_os	混混	I’m glad you’re still alive, I want this fun to last!	很高兴你还活着，我想让这份乐子久一点！
+Side_Firecrew_Part_13_Thug_Os_03	side_firecrew_part_13_thug_os	混混	Right, which arm you want us to break first?	好，你想让我们先打断哪条胳膊？
+Side_Firecrew_Part_13_Thug_Os_01	side_firecrew_part_13_thug_os	混混	Man, can’t remember when I had this much fun!	天哪，我都不记得上次玩得这么开心是什么时候了！
+Side_Firecrew_Part_13_Thug_Os_04	side_firecrew_part_13_thug_os	混混	Don’t even think about running for it, I’ll break ya ankles!	想都别想跑，我会打断你的脚踝！
+Side_Firecrew_Part_14_Dont_Leave_02	side_firecrew_part_14_dont_leave	消防员	Batman, I’m begging you… don’t leave me here!	蝙蝠侠，我求你了……别把我丢在这儿！
+Side_Firecrew_Part_14_Dont_Leave_01	side_firecrew_part_14_dont_leave	消防员	Where are you going?! I need help!	你去哪儿？！我需要帮助！
+Side_Firecrew_Part_14_Fireman_Help_02	side_firecrew_part_14_fireman_help	消防员	Please, you got to help me!	求求你，你得救救我！
+Side_Firecrew_Part_14_Fireman_Help_01	side_firecrew_part_14_fireman_help	消防员	Batman, over here!	蝙蝠侠，在这边！
+Side_Firecrew_Part_14_Fireman_Os_02	side_firecrew_part_14_fireman_os	消防员	The look in his eye. He would’ve swapped places with all of us, in heart beat.	他那眼神。只要能换，他会毫不犹豫地替我们所有人受罪。
+Side_Firecrew_Part_14_Fireman_Os_01	side_firecrew_part_14_fireman_os	消防员	When the rioters came the Chief was out there before any of us, fighting, screaming at them. But he couldn’t keep them off.	暴徒来的时候，队长第一个冲了出去，跟他们打，冲他们吼。可他挡不住他们。
+Side_Firecrew_Part_14_Thug_Os_04	side_firecrew_part_14_thug_os	混混	No good looking up to the heavens, He ain’t saving you! He ain’t saving nothing!	看天也没用，他不会来救你！他什么都不救！
+Side_Firecrew_Part_14_Thug_Os_03	side_firecrew_part_14_thug_os	混混	I think he’s crying. Don’t be upset kid, your life weren’t worth a damn anyway!	我看他在哭。别难过，小子，反正你的命也一文不值！
+Side_Firecrew_Part_14_Thug_Os_02	side_firecrew_part_14_thug_os	混混	After we kill you I think I might go and do some shopping, haven’t you heard, everything’s free!	杀了你之后，我也许去逛逛商店，你没听说吗，全都免费！
+Side_Firecrew_Part_14_Thug_Os_01	side_firecrew_part_14_thug_os	混混	We’re gonna have fun wasting you, punk!	收拾你，我们会玩得很开心的，臭小子！
+Side_Firecrew_Part_14_Thug_Os_05	side_firecrew_part_14_thug_os	混混	You ever seen what happens when you puncture an eyeball? Nah, didn’t think so.	你见过眼珠子被扎破是什么样吗？没有，我猜也没有。
+Side_Firecrew_Part_15_Dont_Leave_02	side_firecrew_part_15_dont_leave	消防员	Don’t leave me here, not like this!	别把我丢在这儿，别这样！
+Side_Firecrew_Part_15_Dont_Leave_01	side_firecrew_part_15_dont_leave	消防员	Where are you going I’m right here!	你去哪儿，我就在这儿啊！
+Side_Firecrew_Part_15_Fireman_Help_02	side_firecrew_part_15_fireman_help	消防员	I’m here!	我在这儿！
+Side_Firecrew_Part_15_Fireman_Help_01	side_firecrew_part_15_fireman_help	消防员	Help me, Batman!	救救我，蝙蝠侠！
+Side_Firecrew_Part_15_Fireman_Os_02	side_firecrew_part_15_fireman_os	消防员	You can’t let anything happen to him, Batman. Please. He’s the best of us all.	你不能让他出事，蝙蝠侠。求你了。他是我们当中最好的一个。
+Side_Firecrew_Part_15_Fireman_Os_01	side_firecrew_part_15_fireman_os	消防员	The Chief could see I was scared. He spat at them, got them mad as hell, just so they’d leave me alone. They beat him so bad.	队长看得出来我很害怕。他朝他们吐唾沫，把他们惹得火冒三丈，就为了让他们别来找我。他们把他打得可惨了。
+Side_Firecrew_Part_15_Thug_Os_05	side_firecrew_part_15_thug_os	混混	I thought fireman were supposed to be tough! Suck it up kid, take it like a man!	我还以为消防员都很硬气呢！忍着点，小子，像个男人一样扛着！
+Side_Firecrew_Part_15_Thug_Os_01	side_firecrew_part_15_thug_os	混混	It’s a shame the old man ain’t here, I would’ve liked for him to see you die!	可惜那老头子不在，我还挺想让他看着你死的！
+Side_Firecrew_Part_15_Thug_Os_02	side_firecrew_part_15_thug_os	混混	Hey, check it out, he’s shaking! Ah, what’s a matter, are the bad men scaring you?!	嘿，快看，他在发抖！哎呀，怎么了，坏人把你吓着了？！
+Side_Firecrew_Part_15_Thug_Os_03	side_firecrew_part_15_thug_os	混混	Don’t worry kid, when you’re dead you won’t feel a thing! Unfortunately, to get there it’s gonna hurt like hell!	别担心，小子，等你死了，就什么都感觉不到了！不幸的是，到那一步之前，会疼得要命！
+Side_Firecrew_Part_15_Thug_Os_04	side_firecrew_part_15_thug_os	混混	It’s a pity everyday can’t be this much fun!	可惜，不是每天都这么好玩！
+Side_Firecrew_Part_16_Fireman_Os_01	side_firecrew_part_16_fireman_os	消防队长	This… isn’t how it was supposed to be, none of it. I only wanted to do the right thing.	不该……不该是这样的，全都不该。我只想做正确的事。
+Side_Firecrew_Part_16_Fireman_Os_02	side_firecrew_part_16_fireman_os	消防队长	Make sure no one tells the men. I want it to come from me.	别让人告诉大伙儿。我想亲口告诉他们。
+Side_Firecrew_Part_16_Thug_Os_04	side_firecrew_part_16_thug_os	混混	Hey, maybe we should just put you out of your misery and slit your damn throat!	嘿，也许我们该干脆给你个痛快，割开你那该死的喉咙！
+Side_Firecrew_Part_16_Thug_Os_01	side_firecrew_part_16_thug_os	混混	It’s no fun when they’re depressed. I like ’em to be hysterical!	他们一沮丧就没意思了。我喜欢他们歇斯底里！
+Side_Firecrew_Part_16_Thug_Os_03	side_firecrew_part_16_thug_os	混混	You know, how about we burn you alive instead?	知道吗，要不我们改成把你活活烧死？
+Side_Firecrew_Part_16_Thug_Os_02	side_firecrew_part_16_thug_os	混混	How does it feel to know this is your fault, you led your men here, you got them all killed!	知道这是你的错，是什么感觉？是你把队员带到这儿来的，是你害死了他们全部！
+Side_Firecrew_Part_16_Thug_Os_05	side_firecrew_part_16_thug_os	混混	Don’t eyeball me old man, I’ll cut ’em out ya freaking head!	别瞪我，老头子，不然我把你那对眼珠子从你该死的脑袋里挖出来！
+Main_Miss_Wheel_Firecrews_Firecrew_0_01	main_miss_wheel_firecrews_firecrew_0	蝙蝠侠	One of the missing firecrew is being held at the docks. I won’t leave him.	有一名失踪的消防队员被扣在码头。我不会丢下他。
+Main_Miss_Wheel_Firecrews_Firecrew_1_01	main_miss_wheel_firecrews_firecrew_1	蝙蝠侠	I’m going to the waterfront near ACE Chemicals, one of the missing fire crew is being held hostage by rioters.	我去ACE化工厂附近的滨水区，有一名失踪的消防队员在那里被暴徒扣为人质。
+Main_Miss_Wheel_Firecrews_Firecrew_4_01	main_miss_wheel_firecrews_firecrew_4	蝙蝠侠	There’s a firefighter being held hostage in Grand Avenue. His captors must pay.	有一名消防员在格兰德大道被扣为人质。劫持他的人必须付出代价。
+Main_Miss_Wheel_Firecrews_Firecrew_5_01	main_miss_wheel_firecrews_firecrew_5	蝙蝠侠	The rioters are holding a firefighter at Wayne Plaza. Time to get him back.	暴徒在韦恩广场扣押了一名消防员。该把他救回来了。
+Main_Miss_Wheel_Firecrews_Firecrew_8_01	main_miss_wheel_firecrews_firecrew_8	蝙蝠侠	There’s a firefighter being held hostage in Chinatown. I won’t give up until I get him back.	有一名消防员在唐人街被扣为人质。不把他救回来，我不会罢休。
+Main_Miss_Wheel_Firecrews_Firecrew_9_01	main_miss_wheel_firecrews_firecrew_9	蝙蝠侠	I’m going to find the missing firefighter in Drescher. If I don’t, they’ll kill him.	我去德雷舍尔找那名失踪的消防员。我不去，他们就会杀了他。
+Main_Miss_Wheel_Firecrews_Firecrew_12_01	main_miss_wheel_firecrews_firecrew_12	蝙蝠侠	The rioters have a fireman hostage at Falcone shipping yard. They must be stopped.	暴徒在法尔科内货运场扣押了一名消防员当人质。必须阻止他们。
+Main_Miss_Wheel_Firecrews_Firecrew_13_01	main_miss_wheel_firecrews_firecrew_13	蝙蝠侠	There’s a firefighter held hostage near the Clock Tower. His captors will pay.	有一名消防员在钟楼附近被扣为人质。劫持他的人会付出代价。
+Main_Miss_Wheel_Firecrews_Firecrew_14_01	main_miss_wheel_firecrews_firecrew_14	蝙蝠侠	I’m heading to Ryker Heights. There’s a missing firefighter whose life is in danger.	我去赖克高地。有一名失踪的消防员性命危在旦夕。
+Main_Miss_Wheel_Firecrews_Q_01	main_miss_wheel_firecrews_q	蝙蝠侠	I need to take the fire chief to the GCPD lockup.	我得把消防队长送到GCPD拘留所。
+Main_Miss_Wheel_Firecrews_Search_03	main_miss_wheel_firecrews_search	蝙蝠侠	The rioters have taken the fire crew hostage. They’ll regret it when I track them down.	暴徒把消防队扣为人质。等我找到他们，他们会后悔的。
+main_miss_wheel_firecrews_search_12	main_miss_wheel_firecrews_search	蝙蝠侠	The rioters have the station 17 fire crew held hostage throughout the city. They’re dead unless I help them.	暴徒把17号消防站的消防队员扣在全城各处当人质。我不去救，他们就死定了。
+main_miss_wheel_firecrews_search_11	main_miss_wheel_firecrews_search	蝙蝠侠	The rioters think they can hold the fire crew hostage. I’ll make them sorry.	暴徒以为能拿消防队当人质。我会让他们后悔的。
+main_miss_wheel_firecrews_search_10	main_miss_wheel_firecrews_search	蝙蝠侠	I’m going to keep looking for the missing fire crew. They’re in danger.	我要继续寻找失踪的消防队。他们有危险。
+main_miss_wheel_firecrews_search_14	main_miss_wheel_firecrews_search	蝙蝠侠	The rioters will have taken the hostages and gone to ground. I’ll hunt them down.	暴徒会带着人质躲起来。我会把他们找出来。
+Main_Miss_Wheel_Firecrews_Search_01	main_miss_wheel_firecrews_search	蝙蝠侠	I’m going to search for the missing fire crew. Their lives are in danger.	我去寻找失踪的消防队。他们性命危在旦夕。
+Main_Miss_Wheel_Firecrews_Search_02	main_miss_wheel_firecrews_search	蝙蝠侠	The fire crew is being held hostage around the city. I won’t abandon them.	消防队被扣在城里各处当人质。我不会抛弃他们。
+main_miss_wheel_firecrews_search_13	main_miss_wheel_firecrews_search	蝙蝠侠	I can’t leave the fire crew at the mercy of these rioters. They’re out there, somewhere.	我不能让消防队任由这些暴徒摆布。他们就在外面，不知什么地方。
+Main_Miss_Wheel_Firecrews_Search_04	main_miss_wheel_firecrews_search	蝙蝠侠	I’m going to search for the missing fire crew. Their captors must face justice.	我去寻找失踪的消防队。劫持他们的人必须受到正义的审判。
+Main_Miss_Wheel_Firecrews_Search_05	main_miss_wheel_firecrews_search	蝙蝠侠	The rioters have taken the firefighters hostage and gone to ground across the city. I’ll hunt them down and make them pay, all of them.	暴徒把消防员扣为人质，躲到了全城各处。我会找到他们，让他们付出代价，一个都不放过。
+Main_Miss_Wheel_Firecrews_Search_06	main_miss_wheel_firecrews_search	蝙蝠侠	The fire crew are being held hostage. Their lives are in danger. No time to lose.	消防队被扣为人质。他们性命危在旦夕。没时间可浪费了。
+Main_Miss_Wheel_Firecrews_Search_07	main_miss_wheel_firecrews_search	蝙蝠侠	The fire crew are out there and in danger. I’m going to get them back.	消防队在外头，处境危险。我去把他们救回来。
+Main_Miss_Wheel_Firecrews_Search_08	main_miss_wheel_firecrews_search	蝙蝠侠	The fire crew’s in danger. I’m going to find them before it’s too late.	消防队有危险。我要赶在来不及之前找到他们。
+Main_Miss_Wheel_Firecrews_Search_09	main_miss_wheel_firecrews_search	蝙蝠侠	I won’t leave the missing fire crew to die. I will find them.	我不会丢下失踪的消防队，任他们去死。我会找到他们。
+Main_Miss_Wheel_Firecrews_Tut_01	main_miss_wheel_firecrews_tut	蝙蝠侠	The fire crew could be in danger, I should investigate their last known location.	消防队可能有危险，我该去调查他们最后的已知位置。
+Main_Miss_Wheel_Firecrews_V_01	main_miss_wheel_firecrews_v	蝙蝠侠	One of the missing fire crew is being held at the docks. I won’t leave him.	有一名失踪的消防队员被扣在码头。我不会丢下他。
+Side_Firecrew_Thoughts_01	side_firecrew_thoughts	蝙蝠侠	I need to secure the area before I can free the fireman.	我得先清理这片区域，才能给消防员松绑。
+Side_Firecrew_Thoughts_02	side_firecrew_thoughts	蝙蝠侠	I need to take out the thugs before I try and free the fireman.	我得先放倒那些混混，才能去给消防员松绑。
+Side_Firecrew_Thoughts_03	side_firecrew_thoughts	蝙蝠侠	I can’t attempt to free the fireman until I secure the area.	没清理好这片区域之前，我没法去给消防员松绑。
+Side_Firecrew_Thoughts_04	side_firecrew_thoughts	蝙蝠侠	It’s too dangerous to try and free the fireman until I take out his captors.	我没放倒劫持他的人之前就去给消防员松绑，太危险了。

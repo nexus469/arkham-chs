@@ -1,0 +1,361 @@
+id	scene	speaker	en	zh
+FORENSICS/CrimeScene/AssassinBandages	FORENSICS/CrimeScene		Blood Covered Bandages	沾满血的绷带
+FORENSICS/CrimeScene/AssassinTrophy	FORENSICS/CrimeScene		Assassin's Blood	刺客的血
+FORENSICS/CrimeScene/BulletHole	FORENSICS/CrimeScene		Ballistic Trajectory	弹道轨迹
+FORENSICS/CrimeScene/Hobo1Sniperpoint	FORENSICS/CrimeScene		Gunshot Origin	开枪位置
+FORENSICS/CrimeScene/Hobo2Sniperpoint	FORENSICS/CrimeScene		Gunshot Origin	开枪位置
+FORENSICS/CrimeScene/Hobo3RicochetPoint	FORENSICS/CrimeScene		Ballistic Ricochet	跳弹
+FORENSICS/CrimeScene/Hobo3Sniperpoint	FORENSICS/CrimeScene		Gunshot Origin	开枪位置
+FORENSICS/CrimeScene/SniperRifle	FORENSICS/CrimeScene		Sniper Rifle Radio Transmitter	狙击步枪无线电发射器
+FORENSICS/CrimeScene/Victim1	FORENSICS/CrimeScene		Murder Victim	命案受害者
+FORENSICS/CrimeScene/Victim2	FORENSICS/CrimeScene		Identity Theft Victim 2	“身份盗窃案”2号受害者
+FORENSICS/CrimeScene/Victim3	FORENSICS/CrimeScene		Identity Theft Victim 3	“身份盗窃案”3号受害者
+FORENSICS/CrimeScene/fake1fakestash	FORENSICS/CrimeScene		Possible Deadshot Location	死亡射手可能的位置
+FORENSICS/CrimeScene/fake2fakestash	FORENSICS/CrimeScene		Possible Deadshot Location	死亡射手可能的位置
+FORENSICS/CrimeScene/hobo1deadbody	FORENSICS/CrimeScene		Ballistic Trajectory	弹道轨迹
+FORENSICS/CrimeScene/hobo1snipertrail	FORENSICS/CrimeScene		Gunshot Origin	开枪位置
+FORENSICS/CrimeScene/hobo2deadbody	FORENSICS/CrimeScene		Ballistic Trajectory	弹道轨迹
+FORENSICS/CrimeScene/hobo2snipertrail	FORENSICS/CrimeScene		Gunshot Origin	开枪位置
+FORENSICS/CrimeScene/hobo3deadbody	FORENSICS/CrimeScene		Ballistic Trajectory	弹道轨迹
+FORENSICS/CrimeScene/hobo3snipertrail	FORENSICS/CrimeScene		Gunshot Origin	开枪位置
+FORENSICS/CrimeScene/realstash	FORENSICS/CrimeScene		Possible Deadshot location	死亡射手可能的位置
+FORENSICS/DroneScanning/AreaAlreadyScanned	FORENSICS/DroneScanning		This area has already been scanned	此区域已经扫描过
+FORENSICS/DroneScanning/DroneScanningTitle	FORENSICS/DroneScanning		Flight path scan	飞行路线扫描
+FORENSICS/DroneScanning/NeedToGetHigher	FORENSICS/DroneScanning		Scan occluded - higher elevation required	扫描受阻 - 需要更高的位置
+FORENSICS/Trails/AssassinBandages	FORENSICS/Trails		Assassin's Bloody Bandages	刺客的血染绷带
+FORENSICS/Trails/AssassinBlood	FORENSICS/Trails		Forensic Trail: Assassin's Blood	取证踪迹：刺客的血
+FORENSICS/Trails/BuggedNinja	FORENSICS/Trails		Tracker Signature	追踪器信号
+FORENSICS/Trails/Bullethole	FORENSICS/Trails		Projectile Trajectory Tracking	弹丸轨迹追踪
+FORENSICS/Trails/JammedDetectiveMode	FORENSICS/Trails		Signal Jammed	信号受到干扰
+FORENSICS/Trails/JammerTowers	FORENSICS/Trails		Tracing Jamming Source	正在追踪干扰源
+FORENSICS/Trails/MrFreeze	FORENSICS/Trails		Mister Freeze	急冻人
+FORENSICS/Trails/SniperSignal	FORENSICS/Trails		Radio Transmission Source	无线电信号来源
+FORENSICS/Trails/Victim1Blood	FORENSICS/Trails		Forensic Trail: Murder Victim's Blood	取证踪迹：命案受害者的血
+FORENSICS/Trails/Victim3GFootPrint	FORENSICS/Trails		Forensic Trail: Bleach	取证踪迹：漂白剂
+FRONTEND/Detective/AccessHatch	FRONTEND/Detective		Provides access to the church tower	通往教堂塔楼。
+FRONTEND/Detective/AccessHatch_Title	FRONTEND/Detective		SERVICE HATCH	检修舱口
+FRONTEND/Detective/AmmoCrate	FRONTEND/Detective		Weapons containers. Security disarmed.	武器箱。安保装置已解除。
+FRONTEND/Detective/AmmoCrate_title	FRONTEND/Detective		SECURE AMMUNITION CONTAINER	加固弹药箱
+FRONTEND/Detective/BatVault	FRONTEND/Detective		Secure delivery system for Batman's gadgets	运送蝙蝠侠装备的安全系统
+FRONTEND/Detective/BatVault_Title	FRONTEND/Detective		BAT-VAULT	蝙蝠储藏库
+FRONTEND/Detective/BatclawValve	FRONTEND/Detective		Rusted shut, can be pulled opened with Batclaw.	已经锈死，可用蝙蝠爪拉开。
+FRONTEND/Detective/BatclawValveTitle	FRONTEND/Detective		VALVE COVER	阀门盖
+FRONTEND/Detective/BelltowerHatch	FRONTEND/Detective		Wooden service entrance to the church bell tower.	通往教堂钟楼的木制检修入口。
+FRONTEND/Detective/BelltowerHatchTitle	FRONTEND/Detective		BELL TOWER HATCH	钟楼舱口
+FRONTEND/Detective/BleachBottle	FRONTEND/Detective		A bottle containing bleach.	一瓶漂白剂。
+FRONTEND/Detective/BleachBottle_Title	FRONTEND/Detective		CONTAINER	容器
+FRONTEND/Detective/BreakableGlass	FRONTEND/Detective		Non-reinforced glass can be broken with enough force.	未经加固的玻璃，用足够的力量就能打碎。
+FRONTEND/Detective/BreakableGlassTitle	FRONTEND/Detective		FRAGILE GLASS	易碎玻璃
+FRONTEND/Detective/Camera	FRONTEND/Detective		Monitors and records prisoner activity in Arkham City.	监视并记录囚犯在阿卡姆之城的活动。
+FRONTEND/Detective/CameraBox	FRONTEND/Detective		Monitors and transmits the feed from all security cameras in this sector.	监视并传输本区域所有安保摄像头的画面。
+FRONTEND/Detective/CameraBox_Title	FRONTEND/Detective		TYGER CCTV RELAY HUB	TYGER闭路电视中继枢纽
+FRONTEND/Detective/CameraTitle	FRONTEND/Detective		TYGER SECURITY CAMERA	TYGER安保摄像头
+FRONTEND/Detective/Chopper	FRONTEND/Detective		The skids of this vehicle provide a suitable point to survey the city.	这架飞行器的起落橇很适合用来俯瞰城市。
+FRONTEND/Detective/ChopperGCPD	FRONTEND/Detective		The skids of this vehicle provide a suitable point to survey the city.	这架飞行器的起落橇很适合用来俯瞰城市。
+FRONTEND/Detective/ChopperPrimary	FRONTEND/Detective		The Master Control Program can be accessed via this vehicle's maintenance panel.	可通过这架直升机的检修面板访问主控程序。
+FRONTEND/Detective/ChopperPrimaryTitle	FRONTEND/Detective		MASTER HELICOPTER	主直升机
+FRONTEND/Detective/ChopperSecondary	FRONTEND/Detective		This helicopter does not possess the Master Control Program.	这架直升机没有主控程序。
+FRONTEND/Detective/ChopperSecondaryTitle	FRONTEND/Detective		SCANNED HELICOPTER	已扫描的直升机
+FRONTEND/Detective/ChopperTitle	FRONTEND/Detective		TYGER HELICOPTER	TYGER直升机
+FRONTEND/Detective/ChopperTitleGCPD	FRONTEND/Detective		GCPD HELICOPTER	GCPD直升机
+FRONTEND/Detective/ChopperUnscanned	FRONTEND/Detective		This helicopter has not been scanned.	这架直升机尚未扫描。
+FRONTEND/Detective/ChopperUnscannedTitle	FRONTEND/Detective		UNSCANNED HELICOPTER	未扫描的直升机
+FRONTEND/Detective/CircuitBreaker	FRONTEND/Detective		Toggles electricity to the fences.	开关围栏的电源。
+FRONTEND/Detective/CircuitBreakerTitle	FRONTEND/Detective		CIRCUIT BREAKER	断路器
+FRONTEND/Detective/Crane	FRONTEND/Detective		Attached to rails. Magnetic	连接在轨道上。有磁性。
+FRONTEND/Detective/CranePowerReroute	FRONTEND/Detective		Control syncronization cables routed into an electrical relay junction.	控制同步电缆，连接到电力继电器接线盒。
+FRONTEND/Detective/CranePowerRerouteTitle	FRONTEND/Detective		CONTROL SYNCRONIZATION CABLES	控制同步电缆
+FRONTEND/Detective/CraneSwitchOff	FRONTEND/Detective		Moves crane along rails - Switch currently deactivated	使起重机沿轨道移动 - 开关目前已停用
+FRONTEND/Detective/CraneSwitchOn	FRONTEND/Detective		Moves crane along rails	使起重机沿轨道移动
+FRONTEND/Detective/CraneSwitchTitle	FRONTEND/Detective		CRANE CONTROLS	起重机控制器
+FRONTEND/Detective/CraneSwitchTitleOff	FRONTEND/Detective		CRANE CONTROLS - DEACTIVATED	起重机控制器 - 已停用
+FRONTEND/Detective/Crane_Title	FRONTEND/Detective		IRON CRANE	铁制起重机
+FRONTEND/Detective/DLC_meatrack	FRONTEND/Detective		A mechanical device used to transport meat around the abattoir. Can be grappled to and used as a mobile vantage point.	屠宰场里用来运送肉的机械装置。可用抓钩抓住，当作移动的制高点。
+FRONTEND/Detective/DLC_meatrackTitle	FRONTEND/Detective		MECHANICAL MEAT RACK	机械挂肉架
+FRONTEND/Detective/Dead	FRONTEND/Detective		Status: Deceased	状态：已死亡
+FRONTEND/Detective/DeadshotPDA	FRONTEND/Detective		PDA	PDA
+FRONTEND/Detective/DeadshotPDATitle	FRONTEND/Detective		An electronic device containing important information.	存有重要信息的电子设备。
+FRONTEND/Detective/DisruptBox	FRONTEND/Detective		Developed by WayneTech, these security panels are used throughout Gotham to protect the municipal buildings.	韦恩科技开发的安保面板，整个哥谭都用它来保护市政建筑。
+FRONTEND/Detective/DisruptBoxTitle	FRONTEND/Detective		MUNICIPAL SECURITY CONSOLE	市政安保控制台
+FRONTEND/Detective/DoorBlocked	FRONTEND/Detective		Blocked	受阻
+FRONTEND/Detective/DoorLocked	FRONTEND/Detective		Locked	已锁定
+FRONTEND/Detective/DoorTitle	FRONTEND/Detective		DOOR	门
+FRONTEND/Detective/DoorUnlocked	FRONTEND/Detective		Unlocked	未锁定
+FRONTEND/Detective/Fire_Extinguisher	FRONTEND/Detective		Contains pressurized gas used to extinguish fire.	装有用于灭火的加压气体。
+FRONTEND/Detective/Fire_Extinguisher_Title	FRONTEND/Detective		FIRE EXTINGUISHER	灭火器
+FRONTEND/Detective/FlipGrate	FRONTEND/Detective		A metallic service hatch that allows access to maintenance locations.	金属检修舱口，可进入维护区域。
+FRONTEND/Detective/FlipGrateTitle	FRONTEND/Detective		SERVICE HATCH	检修舱口
+FRONTEND/Detective/FloorGrate	FRONTEND/Detective		Access points for maintenance tunnels.	检修通道的入口。
+FRONTEND/Detective/FloorGrateTitle	FRONTEND/Detective		FLOOR GRATE	地板格栅
+FRONTEND/Detective/FloorPanel	FRONTEND/Detective		High voltage surface designed to incapacitate.	高压电表面，用于使人失去行动能力。
+FRONTEND/Detective/FloorPanelTitle	FRONTEND/Detective		ELECTRIFIED SECURITY FLOOR	通电安保地板
+FRONTEND/Detective/FreezeCluster	FRONTEND/Detective		Creates a large blast radius capable of freezing multiple enemies to the ground at once.	制造大范围爆炸，能一次把多名敌人冻在地上。
+FRONTEND/Detective/FreezeClusterTitle	FRONTEND/Detective		FREEZE WEAPON TECHNOLOGY	冰冻武器技术
+FRONTEND/Detective/FreezeSeeker	FRONTEND/Detective		Self-propelled drone armed with medium-yield shaped charge. Nitrogen-cooled HgCdTe IIR sensor.	自行推进的无人机，携带中等当量的聚能装药。配有氮冷碲镉汞红外成像传感器。
+FRONTEND/Detective/FreezeSeekerTitle	FRONTEND/Detective		HEAT-SEEKING DRONE	热追踪无人机
+FRONTEND/Detective/FriendlyState	FRONTEND/Detective		Identity: Unknown	身份：未知
+FRONTEND/Detective/FrozenElectricSwitch	FRONTEND/Detective		Power cables provide electricity to electrical devices. Disabled by extreme cold.	为电气设备供电的电缆。因极寒而失效。
+FRONTEND/Detective/FrozenElectricSwitchTitle	FRONTEND/Detective		FROZEN CONTROL SWITCH	冻住的控制开关
+FRONTEND/Detective/FrozenFloorGrate	FRONTEND/Detective		Access points for maintenance tunnels. Blocked by solid ice.	检修通道的入口。被厚冰堵住。
+FRONTEND/Detective/FrozenFloorGrateTitle	FRONTEND/Detective		FROZEN GRATE	冻住的格栅
+FRONTEND/Detective/FrozenMagnetSurface	FRONTEND/Detective		AC motor surrounded by electromagnetic field. Disabled by extreme cold.	被电磁场环绕的交流电机。因极寒而失效。
+FRONTEND/Detective/FrozenMagnetSurfaceTitle	FRONTEND/Detective		FROZEN ELECTROMAGNET	冻住的电磁铁
+FRONTEND/Detective/FrozenTrophy	FRONTEND/Detective		Hidden around the Quarantine Zone by Edward Nigma AKA The Riddler. Encased in ice, cannot be collected from range.	由爱德华·尼格玛（又名谜语人）藏在隔离区各处。封在冰里，无法远距离取得。
+FRONTEND/Detective/FrozenTrophyTitle	FRONTEND/Detective		FROZEN RIDDLER TROPHY	冻住的谜语人奖杯
+FRONTEND/Detective/Fuse_box	FRONTEND/Detective		Contains fuses that will blow and shut down power to all connecting circuits if electrically overloaded.	装有保险丝，电流过载时会熔断，切断所有相连电路的电源。
+FRONTEND/Detective/Fuse_box_title	FRONTEND/Detective		FUSE BOX	保险丝盒
+FRONTEND/Detective/Gas_Canister	FRONTEND/Detective		Pressurized steel container holding liquefied propane gas.	装有液化丙烷的加压钢瓶。
+FRONTEND/Detective/Gas_CanisterTitle	FRONTEND/Detective		PROPANE CYLINDER	丙烷气瓶
+FRONTEND/Detective/GateSwitch	FRONTEND/Detective		Opens associated security gates.	打开对应的安保闸门。
+FRONTEND/Detective/GateSwtich_Title	FRONTEND/Detective		SECURITY GATE OVERRIDE	安保闸门控制
+FRONTEND/Detective/GooWall	FRONTEND/Detective		Structurally weak walls & floors will collapse with a controlled explosion.	结构脆弱的墙壁和地板，受到可控爆炸就会坍塌。
+FRONTEND/Detective/GooWallHarpOnlyBefore	FRONTEND/Detective		Out of reach.	够不到。
+FRONTEND/Detective/GooWallPostGel	FRONTEND/Detective		Structurally weak walls & floors will collapse with a controlled explosion.	结构脆弱的墙壁和地板，受到可控爆炸就会坍塌。
+FRONTEND/Detective/GooWallPostHarp	FRONTEND/Detective		Structurally weak walls will collapse through a controlled explosion or when pulled with enough force.	结构脆弱的墙壁，受到可控爆炸或被足够的力量拉扯就会坍塌。
+FRONTEND/Detective/GooWallPostHarpOnlyAfter	FRONTEND/Detective		Structurally weak walls will collapse when pulled with enough force.	结构脆弱的墙壁，被足够的力量拉扯就会坍塌。
+FRONTEND/Detective/GooWallThugsBoth	FRONTEND/Detective		Falling debris from structural weaknesses could hurt bystanders.	结构脆弱处掉落的碎块可能伤到旁边的人。
+FRONTEND/Detective/GooWallThugsGoo	FRONTEND/Detective		Falling debris from structural weaknesses could hurt bystanders.	结构脆弱处掉落的碎块可能伤到旁边的人。
+FRONTEND/Detective/GooWallThugsHarpoon	FRONTEND/Detective		Falling debris from structural weaknesses could hurt bystanders.	结构脆弱处掉落的碎块可能伤到旁边的人。
+FRONTEND/Detective/GooWallTitle	FRONTEND/Detective		STRUCTURAL WEAKNESS	结构脆弱处
+FRONTEND/Detective/GroundLevelGrate	FRONTEND/Detective		A metal cover to prevent access to machinery.	防止有人接触机械的金属盖板。
+FRONTEND/Detective/GroundLevelGrateTitle	FRONTEND/Detective		SECURE VENTILATION COVER	加固通风口盖板
+FRONTEND/Detective/GrundyPad	FRONTEND/Detective		Susceptible to a controlled explosion	容易被可控爆炸破坏
+FRONTEND/Detective/GrundyPadTitle	FRONTEND/Detective		GENERATOR NODE	发电机节点
+FRONTEND/Detective/GunLocker	FRONTEND/Detective		Locker containing Quarantine Zone Security firearm supplies to be used only in a breakout attempt.	存放隔离区安保枪械的柜子，仅供发生越狱时使用。
+FRONTEND/Detective/GunLockerTitle	FRONTEND/Detective		GUN LOCKER	枪柜
+FRONTEND/Detective/HQSecurityControl	FRONTEND/Detective		Requires keycard to operate.	需要门禁卡才能操作。
+FRONTEND/Detective/HQSecurityControlTitle	FRONTEND/Detective		SECURITY CONSOLE	安保控制台
+FRONTEND/Detective/HSDisruptBox	FRONTEND/Detective		Heavily encrypted security panel. Only accessible with the TYGER Master Control Program.	高度加密的安保面板。只有TYGER主控程序才能访问。
+FRONTEND/Detective/HSDisruptBoxTitle	FRONTEND/Detective		TYGER SECURITY CONSOLE	TYGER安保控制台
+FRONTEND/Detective/HS_elevator	FRONTEND/Detective		Security Console for the Wonder Tower elevator. Protected by High Security protocols.	奇迹塔电梯的安保控制台。受高级安保协议保护。
+FRONTEND/Detective/HS_elevator_title	FRONTEND/Detective		HIGH SECURITY ELEVATOR CONTROL	高级安保电梯控制器
+FRONTEND/Detective/HarleySwitch	FRONTEND/Detective		Security Consoles reprogrammed by Harley Quinn. Requires 3 codes to access.	被哈莉·奎茵重新编程的安保控制台。需要3组密码才能访问。
+FRONTEND/Detective/HarleySwitch_Title	FRONTEND/Detective		MODIFIED SECURITY CONSOLE	改装过的安保控制台
+FRONTEND/Detective/HarpoonGrate	FRONTEND/Detective		Wall mounted and held in place with security bolts.	装在墙上，用安全螺栓固定。
+FRONTEND/Detective/HarpoonGrateBatclaw	FRONTEND/Detective		Wall mounted and held in place with security bolts.	装在墙上，用安全螺栓固定。
+FRONTEND/Detective/HarpoonGrateSpeech	FRONTEND/Detective		Wall mounted and held in place with security bolts.	装在墙上，用安全螺栓固定。
+FRONTEND/Detective/HarpoonGrateTitle	FRONTEND/Detective		VENTILATION COVER	通风口盖板
+FRONTEND/Detective/HarpoonWall	FRONTEND/Detective		Out of reach.	够不到。
+FRONTEND/Detective/HarpoonWallTitle	FRONTEND/Detective		STRUCTURAL WEAKNESS	结构脆弱处
+FRONTEND/Detective/Harpoon_Anchor	FRONTEND/Detective		Secure metal ring that the Batclaw can be attached to.	牢固的金属环，可用蝙蝠爪钩住。
+FRONTEND/Detective/Harpoon_Anchor_Title	FRONTEND/Detective		ANCHOR POINT	锚点
+FRONTEND/Detective/IceRaft	FRONTEND/Detective		Temporary raft created using Freeze technology.	用冰冻技术制成的临时冰筏。
+FRONTEND/Detective/IceRaft_Title	FRONTEND/Detective		ICE RAFT	冰筏
+FRONTEND/Detective/IceRescue	FRONTEND/Detective		Hi density ice crystalline structure should be breakable with enough force.	高密度的冰晶结构，用足够的力量应该能打碎。
+FRONTEND/Detective/IceRescueTitle	FRONTEND/Detective		FREEZE GUN ICE	急冻枪造成的冰
+FRONTEND/Detective/Ice_Surface_Solid	FRONTEND/Detective		Frozen water surface created using technology stolen from Mister Freeze.	用从急冻人那里偷来的技术制成的冻结水面。
+FRONTEND/Detective/Ice_Surface_Title	FRONTEND/Detective		FROZEN ICE SURFACE	冻结的冰面
+FRONTEND/Detective/Ice_Surface_weak	FRONTEND/Detective		Frozen water surface created using technology stolen from Mister Freeze. Damaged and unsafe.	用从急冻人那里偷来的技术制成的冻结水面。已受损，不安全。
+FRONTEND/Detective/Iceberg	FRONTEND/Detective		Huge frozen blocks of ice created using technology stolen from Mister Freeze	用从急冻人那里偷来的技术制成的巨大冰块
+FRONTEND/Detective/Iceberg_title	FRONTEND/Detective		ICEBERG	冰山
+FRONTEND/Detective/Induction_coil	FRONTEND/Detective		An electrical transformer that can reverse magnetic polarity using high voltage pulses.	利用高压脉冲反转磁极的变压器。
+FRONTEND/Detective/Induction_coil_title	FRONTEND/Detective		MAGNETIC INDUCTION COIL	磁感应线圈
+FRONTEND/Detective/Jammer	FRONTEND/Detective		A jamming device that blocks all radio wave communications by flooding the airwaves with noise	干扰装置，向无线电频段灌入噪声，阻断一切无线电通讯
+FRONTEND/Detective/JammerTitle	FRONTEND/Detective		COMMUNICATIONS DISRUPTOR	通讯干扰器
+FRONTEND/Detective/Jammer_broken	FRONTEND/Detective		A jamming device that blocks all radio wave communications by flooding the airwaves with noise. Currently offline.	干扰装置，向无线电频段灌入噪声，阻断一切无线电通讯。目前已离线。
+FRONTEND/Detective/Jammer_broken_title	FRONTEND/Detective		COMMUNICATIONS DISRUPTOR - BROKEN	通讯干扰器 - 已损坏
+FRONTEND/Detective/JokerToxinCylinder	FRONTEND/Detective		A cylinder of the deadly chemical created by the Joker. Attacks the nervous system, causing a slow, painful death.	一罐小丑制造的致命化学品。会攻击神经系统，使人缓慢而痛苦地死去。
+FRONTEND/Detective/JokerToxinCylinderTitle	FRONTEND/Detective		JOKER TOXIN CYLINDER	小丑毒素罐
+FRONTEND/Detective/LiveCables	FRONTEND/Detective		Power cables provide electricity for devices throughout the Quarantine Zone.	为整个隔离区的设备供电的电缆。
+FRONTEND/Detective/LiveCablesTitle	FRONTEND/Detective		LIVE POWER CABLE	带电电缆
+FRONTEND/Detective/MagCrate	FRONTEND/Detective		Container of metallic objects.	装金属物品的容器。
+FRONTEND/Detective/MagCrateTitle	FRONTEND/Detective		SIONIS STEEL PALLET	西昂尼斯钢材托盘
+FRONTEND/Detective/MagCratea	FRONTEND/Detective		Container of metallic objects.	装金属物品的容器。
+FRONTEND/Detective/MagCrateaTitle	FRONTEND/Detective		SIONIS STEEL PALLET	西昂尼斯钢材托盘
+FRONTEND/Detective/MagnetSurface	FRONTEND/Detective		AC motor surrounded by electromagnetic field. Can be powered up using the Remote Electrical Charge.	被电磁场环绕的交流电机。可用遥控电荷枪通电。
+FRONTEND/Detective/MagnetSurfaceBroken	FRONTEND/Detective		Severely damaged Industrial Electromagnet.	严重损坏的工业电磁铁。
+FRONTEND/Detective/MagnetSurfaceNoMFA	FRONTEND/Detective		AC motor surrounded by electromagnetic field.	被电磁场环绕的交流电机。
+FRONTEND/Detective/MagnetSurfaceNoMFATitle	FRONTEND/Detective		INDUSTRIAL ELECTROMAGNET	工业电磁铁
+FRONTEND/Detective/MagnetSurfaceTitle	FRONTEND/Detective		INDUSTRIAL ELECTROMAGNET	工业电磁铁
+FRONTEND/Detective/MagnetSurfaceTitleBroken	FRONTEND/Detective		BROKEN INDUSTRIAL ELECTROMAGNET	损坏的工业电磁铁
+FRONTEND/Detective/MagnetSurfacepoweroff	FRONTEND/Detective		AC motor surrounded by electromagnetic field. Currently powered down.	被电磁场环绕的交流电机。目前已断电。
+FRONTEND/Detective/MagnetSurfacepoweroffTitle	FRONTEND/Detective		INDUSTRIAL ELECTROMAGNET - POWERED DOWN	工业电磁铁 - 已断电
+FRONTEND/Detective/Managers_Door	FRONTEND/Detective		A solid, reinforced security door. Structural weaknesses detected. Can only be opened by separating the door from its frame.	坚固的加固安全门。检测到结构脆弱处。只有把门与门框分离才能打开。
+FRONTEND/Detective/Managers_door_title	FRONTEND/Detective		REINFORCED DOOR	加固门
+FRONTEND/Detective/Manhole	FRONTEND/Detective		Provides access between sewer tunnels and ground level	连接下水道与地面的通道
+FRONTEND/Detective/ManholeLadder	FRONTEND/Detective		Provides access between sewer tunnels and ground level	连接下水道与地面的通道
+FRONTEND/Detective/ManholeLadder_Title	FRONTEND/Detective		LADDER	梯子
+FRONTEND/Detective/Manhole_Title	FRONTEND/Detective		MANHOLE COVER	井盖
+FRONTEND/Detective/Motor	FRONTEND/Detective		Inactive electrical motor. Can be powered up using the Remote Electrical Charge.	未启动的电机。可用遥控电荷枪通电。
+FRONTEND/Detective/MotorTitle	FRONTEND/Detective		INDUSTRIAL MOTOR	工业电机
+FRONTEND/Detective/Motornorec	FRONTEND/Detective		Inactive electrical motor	未启动的电机
+FRONTEND/Detective/Motornorectitle	FRONTEND/Detective		INACTIVE ELECTRICAL MOTOR	未启动的电机
+FRONTEND/Detective/PTurret	FRONTEND/Detective		Protects access to TYGER restricted areas. Repurposed by Penguin to protect his valuables.	保护TYGER限制区域的入口。被企鹅人挪用来保护他的贵重物品。
+FRONTEND/Detective/PlayTape	FRONTEND/Detective		Tape recorders are used to keep records of prisoner evaluation sessions.	录音机，用于保存囚犯评估谈话的记录。
+FRONTEND/Detective/PlayTapeTitle	FRONTEND/Detective		TAPE RECORDER	录音机
+FRONTEND/Detective/PoisonGas	FRONTEND/Detective		Gas created in the smelting process. Highly toxic and burning hot.	冶炼过程中产生的气体。有剧毒，温度极高。
+FRONTEND/Detective/PoisonGasTitle	FRONTEND/Detective		HIGH-TEMPERATURE WASTE GAS	高温废气
+FRONTEND/Detective/Power	FRONTEND/Detective		A switch that controls power supply to the attached machinery	控制相连机械供电的开关
+FRONTEND/Detective/Power_cable	FRONTEND/Detective		Power cables provide electricity to electrical devices.	为电气设备供电的电缆。
+FRONTEND/Detective/Power_title	FRONTEND/Detective		MASTER CONTROL SWITCH	总控开关
+FRONTEND/Detective/PressurePad	FRONTEND/Detective		Operates nearby Riddler objects when triggered. The mechanism is activated by pressure.	触发时会启动附近的谜语人机关。该机关由压力触发。
+FRONTEND/Detective/PressurePadTitle	FRONTEND/Detective		RIDDLER PRESSURE PAD	谜语人压力板
+FRONTEND/Detective/ProcessedComplete	FRONTEND/Detective		Fully Processed	已完全加工
+FRONTEND/Detective/ProcessedPartial	FRONTEND/Detective		Processed	已加工
+FRONTEND/Detective/ProcessedZero	FRONTEND/Detective		Not Processed	未加工
+FRONTEND/Detective/RIddlerControlBox	FRONTEND/Detective		Modified WayneTech console, re-purposed and reprogrammed by The Riddler to control machinery and puzzles.	改装过的韦恩科技控制台，被谜语人改了用途、重新编程，用来控制机关和谜题。
+FRONTEND/Detective/RIddlerControlBoxTitle	FRONTEND/Detective		RIDDLER SECURITY CONSOLE	谜语人安保控制台
+FRONTEND/Detective/Raft	FRONTEND/Detective		A floating maintenance raft originally used by museum workers for cleaning purposes. The Batclaw can attach to metal anchor points.	浮动维护筏，原本供博物馆工作人员清洁时使用。蝙蝠爪可以钩住金属锚点。
+FRONTEND/Detective/RaftRope	FRONTEND/Detective		Maintenance raft with functional anchor points. Suspended by weak cables, susceptible to a Batarang hit.	带有可用锚点的维护筏。由不结实的缆绳吊着，可用蝙蝠镖切断。
+FRONTEND/Detective/RaftTitle	FRONTEND/Detective		RAFT	筏子
+FRONTEND/Detective/Riddler	FRONTEND/Detective		Hidden around the Quarantine Zone by Edward Nigma AKA The Riddler.	由爱德华·尼格玛（又名谜语人）藏在隔离区各处。
+FRONTEND/Detective/RiddlerBombHat	FRONTEND/Detective		Helmet created by the Riddler to detonate and kill the wearer should the location beam be disrupted or the proximity sensor triggered.	谜语人制造的头盔。一旦定位光束被打断，或感应器被触发，就会爆炸，杀死佩戴者。
+FRONTEND/Detective/RiddlerBombHat_Title	FRONTEND/Detective		RIDDLER HELMET	谜语人头盔
+FRONTEND/Detective/RiddlerCW	FRONTEND/Detective		Hidden in Arkham City by The Riddler. Booby trapped to provide an electric shock if any except Catwoman attempts to handle	由谜语人藏在阿卡姆之城。装有机关，除猫女外，任何人想碰都会触电。
+FRONTEND/Detective/RiddlerElevator	FRONTEND/Detective		A simple switch activated elevator.	一部简单的开关式电梯。
+FRONTEND/Detective/RiddlerElevatorTitle	FRONTEND/Detective		ELEVATOR	电梯
+FRONTEND/Detective/RiddlerSwitch	FRONTEND/Detective		A simple pressure based switch created by the Riddler to control his puzzles and machinery.	谜语人制造的简单压力开关，用来控制他的谜题和机关。
+FRONTEND/Detective/RiddlerSwitchTitle	FRONTEND/Detective		RIDDLER SWITCH	谜语人开关
+FRONTEND/Detective/RiddlerTitle	FRONTEND/Detective		RIDDLER TROPHY	谜语人奖杯
+FRONTEND/Detective/RiddlerTransActive	FRONTEND/Detective		An active transmitter for a remote detonation device.	远程引爆装置的发射器，已启动。
+FRONTEND/Detective/RiddlerTransInactive	FRONTEND/Detective		An inactive transmitter for a remote detonation device	远程引爆装置的发射器，未启动
+FRONTEND/Detective/RiddlerTransTitle	FRONTEND/Detective		RIDDLER TRANSMITTER	谜语人发射器
+FRONTEND/Detective/Rope	FRONTEND/Detective		Length of natural fibers, braided together. Susceptible to a Batarang hit.	一段用天然纤维编成的绳子。可用蝙蝠镖切断。
+FRONTEND/Detective/Rope2Cut	FRONTEND/Detective		Super-strong cable developed by Lucius Fox at WayneTech. Can only be cut using a Batarang.	卢修斯·福克斯在韦恩科技开发的超强缆绳。只能用蝙蝠镖切断。
+FRONTEND/Detective/Rope2NoCut	FRONTEND/Detective		Super-strong cable developed by Lucius Fox at WayneTech. Cannot be cut without harming the suspended enemy.	卢修斯·福克斯在韦恩科技开发的超强缆绳。切断它必然会伤到吊着的敌人。
+FRONTEND/Detective/Rope2NoCutTitle	FRONTEND/Detective		HIGH TENSILE CABLE	高强度缆绳
+FRONTEND/Detective/RopeTitle	FRONTEND/Detective		ROPE	绳子
+FRONTEND/Detective/SecretWaynePanel	FRONTEND/Detective		A secret panel designed by Batman to provide access to other areas of Wayne Manor.	蝙蝠侠设计的秘密面板，通往韦恩庄园的其他区域。
+FRONTEND/Detective/SecretWaynePanel_Title	FRONTEND/Detective		SECRET PANEL	秘密面板
+FRONTEND/Detective/SecretsMap	FRONTEND/Detective		A hand drawn map that appears to show the location of all the Riddler's challenges.	一张手绘地图，似乎标出了谜语人所有挑战的位置。
+FRONTEND/Detective/SecretsMapTitle	FRONTEND/Detective		RIDDLER SECRETS MAP	谜语人秘密地图
+FRONTEND/Detective/SecurityGate	FRONTEND/Detective		Electrical security gates stop prisoners from escaping the Quarantine Zone.	通电的安保闸门，防止囚犯逃出隔离区。
+FRONTEND/Detective/SecurityGateDisabled	FRONTEND/Detective		SECURITY GATE - DEACTIVATED	安保闸门 - 已停用
+FRONTEND/Detective/SecurityGateTitle	FRONTEND/Detective		SECURITY GATE	安保闸门
+FRONTEND/Detective/Shutter	FRONTEND/Detective		Reinforced security shutter stops inmates escaping into the Gotham underworld.	加固的安保卷帘门，防止囚犯逃入哥谭地下。
+FRONTEND/Detective/Shutter_title	FRONTEND/Detective		SECURITY SHUTTER	安保卷帘门
+FRONTEND/Detective/Smashed_Mangers_Door	FRONTEND/Detective		Remove crane to allow access.	移开起重机即可进入。
+FRONTEND/Detective/Smashed_Mangers_Title	FRONTEND/Detective		DESTROYED DOOR	损毁的门
+FRONTEND/Detective/SoftWood	FRONTEND/Detective		Weak wooden panelling can be broken with enough force.	脆弱的木墙板，用足够的力量就能打破。
+FRONTEND/Detective/SoftWoodTitle	FRONTEND/Detective		SOFT WOOD PANELLING	脆弱木墙板
+FRONTEND/Detective/SubstationHatch	FRONTEND/Detective		A metal panel protecting the inner workings of the electrical substation.	保护变电站内部设备的金属面板。
+FRONTEND/Detective/SubstationHatchTITLE	FRONTEND/Detective		SUBSTATION MAINTENANCE HATCH	变电站检修舱口
+FRONTEND/Detective/SurgicalBlade	FRONTEND/Detective		A surgical blade used to cut skin with precision.	用于精确切开皮肤的手术刀片。
+FRONTEND/Detective/SurgicalBlade_Title	FRONTEND/Detective		SCALPEL	手术刀
+FRONTEND/Detective/SurgicalSaw	FRONTEND/Detective		A surgical saw used to cut through bone.	用于锯断骨头的手术锯。
+FRONTEND/Detective/SurgicalSaw_Title	FRONTEND/Detective		SURGICAL SAW	手术锯
+FRONTEND/Detective/TYGERfloorSwitch	FRONTEND/Detective		Disables electrical floor grid power supply.	切断通电地板网格的电源。
+FRONTEND/Detective/TYGERfloorSwitchTitle	FRONTEND/Detective		SECURITY SWITCH	安保开关
+FRONTEND/Detective/Tape	FRONTEND/Detective		Tape recording of prisoner interview sessions. May provide a useful psychological insight.	囚犯访谈的录音带。或许能提供有用的心理线索。
+FRONTEND/Detective/TapeTitle	FRONTEND/Detective		INTERVIEW TAPE	访谈录音带
+FRONTEND/Detective/TitanCrate	FRONTEND/Detective		Secure container used to ship samples of the TITAN formula. Susceptible to a controlled explosion.	用来运送泰坦药剂样本的加固容器。容易被可控爆炸破坏。
+FRONTEND/Detective/TitanCrateTitle	FRONTEND/Detective		TITAN CONTAINER	泰坦容器
+FRONTEND/Detective/TripWire	FRONTEND/Detective		Explosive charges connected to motion sensors. Any nearby movement will cause them to explode.	与动作感应器相连的炸药。附近一有动静就会爆炸。
+FRONTEND/Detective/TripWireRiddler	FRONTEND/Detective		Explosive charges connected to motion sensors. Any nearby movement will cause them to explode. There is a reloading mechanism that replaces detonated mines.	与动作感应器相连的炸药。附近一有动静就会爆炸。带有重新装填机构，会补上已引爆的地雷。
+FRONTEND/Detective/TripWireRiddlerDestroyed	FRONTEND/Detective		Explosive charges connected to motion sensors. Deactivated.	与动作感应器相连的炸药。已停用。
+FRONTEND/Detective/TripWireRiddlerTitle	FRONTEND/Detective		RIDDLER PROXIMITY MINE	谜语人感应地雷
+FRONTEND/Detective/TripWireTitle	FRONTEND/Detective		PROXIMITY MINE	感应地雷
+FRONTEND/Detective/Turret	FRONTEND/Detective		Protects access to TYGER restricted areas.	保护TYGER限制区域的入口。
+FRONTEND/Detective/TurretTitle	FRONTEND/Detective		TYGER SENTRY TURRET	TYGER哨戒炮
+FRONTEND/Detective/Valve	FRONTEND/Detective		Clears the cooling system of built up steam reserves. Can be activated with the Batarang	排出冷却系统中积聚的蒸汽。可用蝙蝠镖触发
+FRONTEND/Detective/ValveTitle	FRONTEND/Detective		PRESSURE RELEASE VALVE	泄压阀
+FRONTEND/Detective/ValveTitleOff	FRONTEND/Detective		PRESSURE RELEASE VALVE - INACTIVE	泄压阀 - 未启用
+FRONTEND/Detective/VantagePoint	FRONTEND/Detective		A covert position from which to survey a location.	用来观察某处的隐蔽位置。
+FRONTEND/Detective/VantagePointBomb	FRONTEND/Detective		Booby-trapped vantage point. Rigged with a short-fuse proximity explosive.	设有诡雷的制高点。装有短引信感应炸药。
+FRONTEND/Detective/VantagePointDestroy	FRONTEND/Detective		Damaged and unusable.	已损坏，无法使用。
+FRONTEND/Detective/VantagePointDestroyTitle	FRONTEND/Detective		DESTROYED VANTAGE POINT	损毁的制高点
+FRONTEND/Detective/VantagePointTitle	FRONTEND/Detective		VANTAGE POINT	制高点
+FRONTEND/Detective/Water_Valve	FRONTEND/Detective		Distributes water coolant to control the ambient room temperature.	输送冷却水，控制室内温度。
+FRONTEND/Detective/Water_Valve_title	FRONTEND/Detective		WATER VALVE CONTROL	水阀控制器
+FRONTEND/Detective/Weak_Fan_Cover	FRONTEND/Detective		This cover could be smashed open if hit with enough force.	用足够的力量撞击，就能砸开这块盖板。
+FRONTEND/Detective/Weak_Fan_Cover_Title	FRONTEND/Detective		VENTILATION SHAFT COVERING	通风井盖板
+GFxUI/Detective/Agitated	GFxUI/Detective		Condition: Agitated	状态：激动
+GFxUI/Detective/Armoured	GFxUI/Detective		Armored	有护甲
+GFxUI/Detective/Chromato	GFxUI/Detective		Chromato	色谱
+GFxUI/Detective/Crazy	GFxUI/Detective		Condition: Crazed	状态：疯狂
+GFxUI/Detective/Critical	GFxUI/Detective		Condition: Terrified	状态：惊恐
+GFxUI/Detective/Fine	GFxUI/Detective		Condition: Calm	状态：平静
+GFxUI/Detective/Frozen	GFxUI/Detective		Cryogenic Suspension	低温休眠
+GFxUI/Detective/GrundySpecial	GFxUI/Detective		Condition: Unknown	状态：未知
+GFxUI/Detective/HostileTakenDown	GFxUI/Detective		Hostile taken down	敌人已被击倒
+GFxUI/Detective/HostilesArmed	GFxUI/Detective		Armed	持械
+GFxUI/Detective/HostilesDetected	GFxUI/Detective		Hostiles Detected	检测到敌人
+GFxUI/Detective/HostilesUnArmed	GFxUI/Detective		Unarmed	徒手
+GFxUI/Detective/Injured	GFxUI/Detective		Condition: Injured	状态：受伤
+GFxUI/Detective/LifeSignsMinimal	GFxUI/Detective		Life Signs Minimal	生命迹象微弱
+GFxUI/Detective/New	GFxUI/Detective		NEW	新
+GFxUI/Detective/Overheated	GFxUI/Detective		Condition: Hyperthermic	状态：体温过高
+GFxUI/Detective/RobotActive	GFxUI/Detective		Circuits Active	电路运作中
+GFxUI/Detective/RobotDormant	GFxUI/Detective		Minimal Activity	活动微弱
+GFxUI/Detective/RobotOffline	GFxUI/Detective		Circuits Offline	电路离线
+GFxUI/Detective/Scanning_Enabled	GFxUI/Detective		Scanning is Enabled	扫描已启用
+GFxUI/Detective/SmokeLevel	GFxUI/Detective		Smoke Density	烟雾浓度
+GFxUI/Detective/SubZero	GFxUI/Detective		Sub-zero Physiology	零下体温生理特征
+GFxUI/Detective/Unconcious	GFxUI/Detective		Condition: Unconscious	状态：昏迷
+GFxUI/Detective/Undead	GFxUI/Detective		Condition: Undead	状态：不死之身
+GFxUI/Detective/Unknown	GFxUI/Detective		Condition: Unknown	状态：未知
+GFxUI/Detective/Weapon_Assault	GFxUI/Detective		Assault Rifle	突击步枪
+GFxUI/Detective/Weapon_Shock	GFxUI/Detective		Shock Baton	电击棒
+GFxUI/Detective/Weapon_Shotgun	GFxUI/Detective		Shotgun	霰弹枪
+GFxUI/Detective/Weapon_knife	GFxUI/Detective		Combat Knife	战斗刀
+GFxUI/Detective/Weapon_pipe	GFxUI/Detective		Metal Pipe	金属管
+GFxUI/Detective/Weapon_unarmed	GFxUI/Detective		Unarmed	徒手
+GFxUI/Detective/Wounded	GFxUI/Detective		Condition: Nervous	状态：紧张
+GFxUI/Detective/bpm	GFxUI/Detective		bpm	次/分
+GFxUI/HelicopterScan/ConnectingToHelicopter	GFxUI/HelicopterScan		Establishing Connection...	正在建立连接……
+GFxUI/HelicopterScan/ControlHelicopterAlreadyScanned	GFxUI/HelicopterScan		Master Control Program	主控程序
+GFxUI/HelicopterScan/ControlHelicopterScanned	GFxUI/HelicopterScan		Master Control Program Located	已找到主控程序
+GFxUI/HelicopterScan/HelicopterOutOfRange	GFxUI/HelicopterScan		Out of Range	超出范围
+GFxUI/HelicopterScan/OtherHelicopterAlreadyScanned	GFxUI/HelicopterScan		Master Control Program Not Present	没有主控程序
+GFxUI/HelicopterScan/OtherHelicopterScanned	GFxUI/HelicopterScan		Master Control Program Not Present	没有主控程序
+GFxUI/HelicopterScan/ReceivingData	GFxUI/HelicopterScan		Analyzing Control System	正在分析控制系统
+GFxUI/RobotScan/AlreadyScanned	GFxUI/RobotScan		Already Scanned	已扫描过
+GFxUI/RobotScan/ConnectingToFirstRobot	GFxUI/RobotScan		Analyzing Physical Encoding	正在分析物理编码
+GFxUI/RobotScan/ConnectingToOtherRobot	GFxUI/RobotScan		Connecting...	正在连接……
+GFxUI/RobotScan/ConnectionAborted	GFxUI/RobotScan		Connection Aborted	连接已中止
+GFxUI/RobotScan/ConnectionLost	GFxUI/RobotScan		Connection Interrupted	连接中断
+GFxUI/RobotScan/FinishedComplete	GFxUI/RobotScan		Data Complete	数据完整
+GFxUI/RobotScan/FinishedPartial	GFxUI/RobotScan		Connection Closed - Incomplete Data	连接已关闭 - 数据不完整
+GFxUI/RobotScan/ReceivingData	GFxUI/RobotScan		Receiving Data...	正在接收数据……
+GFxUI/Scanner/Aborted	GFxUI/Scanner		Aborted	已中止
+GFxUI/Scanner/AtomBullet	GFxUI/Scanner		Bullet Impact Point	弹着点
+GFxUI/Scanner/AtomRadio	GFxUI/Scanner		Radio control signal	无线电控制信号
+GFxUI/Scanner/Completed	GFxUI/Scanner		Completed	已完成
+GFxUI/Scanner/Detected	GFxUI/Scanner		Detected	已检测到
+GFxUI/Scanner/Evidence	GFxUI/Scanner		Evidence	证据
+GFxUI/Scanner/EvidenceDetail_Ammonia	GFxUI/Scanner		Ammonia	氨
+GFxUI/Scanner/EvidenceDetail_Bleach	GFxUI/Scanner		sodium hypochlorite (Bleach)	次氯酸钠（漂白剂）
+GFxUI/Scanner/EvidenceDetail_BloodNinja	GFxUI/Scanner		Blood constitution	血液成分
+GFxUI/Scanner/EvidenceDetail_BulletImpact_Deadshot	GFxUI/Scanner		10.36x77mm sniper	10.36x77毫米狙击弹
+GFxUI/Scanner/EvidenceDetail_BulletImpact_Sniper	GFxUI/Scanner		12.7mm sniper	12.7毫米狙击弹
+GFxUI/Scanner/EvidenceDetail_Deadshot	GFxUI/Scanner		Deadshot	死亡射手
+GFxUI/Scanner/EvidenceDetail_FingerPrintBruceWayne	GFxUI/Scanner		Bruce Wayne	布鲁斯·韦恩
+GFxUI/Scanner/EvidenceDetail_FingerPrintUnknown	GFxUI/Scanner		Unknown fingerprint	未知指纹
+GFxUI/Scanner/EvidenceDetail_FootPrintHush	GFxUI/Scanner		Foot Print 7'23''	脚印 7'23''
+GFxUI/Scanner/EvidenceDetail_HeartRemoved	GFxUI/Scanner		Removed heart	被摘除的心脏
+GFxUI/Scanner/EvidenceDetail_HushSurgery	GFxUI/Scanner		High precision surgery	高精度手术
+GFxUI/Scanner/EvidenceDetail_Lead	GFxUI/Scanner		Lead particles	铅颗粒
+GFxUI/Scanner/EvidenceDetail_PlasticCoating	GFxUI/Scanner		Electric substation cable	变电站电缆
+GFxUI/Scanner/EvidenceDetail_RadioTransmitter	GFxUI/Scanner		Frequency: 535.815	频率：535.815
+GFxUI/Scanner/EvidenceDetail_Rust	GFxUI/Scanner		Iron (III) oxide	氧化铁
+GFxUI/Scanner/EvidenceDetail_ShellCasing	GFxUI/Scanner		Deadshot signed ammo	死亡射手署名弹药
+GFxUI/Scanner/EvidenceDetail_Substation	GFxUI/Scanner		Power Grid Substation	电网变电站
+GFxUI/Scanner/EvidenceDetail_VictimBlood	GFxUI/Scanner		Victim's blood	受害者的血
+GFxUI/Scanner/EvidenceType_BloodSample	GFxUI/Scanner		Blood sample	血液样本
+GFxUI/Scanner/EvidenceType_BulletImpact	GFxUI/Scanner		Bullet impact	弹着点
+GFxUI/Scanner/EvidenceType_ChemicalSample	GFxUI/Scanner		Chemical sample	化学样本
+GFxUI/Scanner/EvidenceType_DeadBody	GFxUI/Scanner		Cadaver	尸体
+GFxUI/Scanner/EvidenceType_FingerPrint	GFxUI/Scanner		Finger print	指纹
+GFxUI/Scanner/EvidenceType_FootPrint	GFxUI/Scanner		Foot Print	脚印
+GFxUI/Scanner/EvidenceType_Incision	GFxUI/Scanner		Incision	切口
+GFxUI/Scanner/EvidenceType_PlasticCoating	GFxUI/Scanner		Cable plastic coating	电缆塑料外皮
+GFxUI/Scanner/EvidenceType_PowerGrid	GFxUI/Scanner		Power Grid Element	电网组件
+GFxUI/Scanner/EvidenceType_RadioTransmitter	GFxUI/Scanner		Radio Transmitter	无线电发射器
+GFxUI/Scanner/EvidenceType_ShellCasing	GFxUI/Scanner		Shell Casing	弹壳
+GFxUI/Scanner/Generic_Identified	GFxUI/Scanner		Evidence identified	证据已识别
+GFxUI/Scanner/Generic_Match	GFxUI/Scanner		Match found	找到匹配
+GFxUI/Scanner/Generic_Processing	GFxUI/Scanner		Processing evidence	正在处理证据
+GFxUI/Scanner/Generic_Searching	GFxUI/Scanner		Searching database	正在搜索数据库
+GFxUI/Scanner/Generic_Unidentified	GFxUI/Scanner		NO MATCH	无匹配
+GFxUI/Scanner/Mode_Blood	GFxUI/Scanner		DNA Trace ID	DNA痕迹识别
+GFxUI/Scanner/Mode_Cold	GFxUI/Scanner		Temperature Tracking	温度追踪
+GFxUI/Scanner/Mode_Distortion	GFxUI/Scanner		Detective Mode Jammed	侦探模式受到干扰
+GFxUI/Scanner/Mode_EmField	GFxUI/Scanner		Electromagnetic Field	电磁场
+GFxUI/Scanner/Mode_FingerPrint	GFxUI/Scanner		Fingerprint tracking	指纹追踪
+GFxUI/Scanner/Mode_FootPrint	GFxUI/Scanner		Footprint tracking	脚印追踪
+GFxUI/Scanner/Mode_Investigate	GFxUI/Scanner		Detective Mode	侦探模式
+GFxUI/Scanner/Mode_Scanner	GFxUI/Scanner		Evidence Scanner	证据扫描仪
+GFxUI/Scanner/Mode_Vapour	GFxUI/Scanner		Vapor tracking	蒸气追踪
+GFxUI/Scanner/NPCCount	GFxUI/Scanner		%d Hostiles Detected.\n > %d Armed.\n > %d Unarmed.	检测到%d名敌人。\n > %d名持械。\n > %d名徒手。
+GFxUI/Scanner/Scanning	GFxUI/Scanner		Scanning	正在扫描
+GFxUI/Scanner/Unknown	GFxUI/Scanner		UNKNOWN	未知

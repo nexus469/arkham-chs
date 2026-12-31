@@ -1,0 +1,98 @@
+id	scene	speaker	en	zh
+GFxUI/MostWanted/MWC_Enigma	GFxUI/MostWanted		ENIGMA	英格玛
+GFxUI/MostWanted/MWC_Anarky	GFxUI/MostWanted		ANARKY	安纳奇
+GFxUI/MostWanted/MWC_Penguin	GFxUI/MostWanted		THE PENGUIN	企鹅人
+GFxUI/MostWanted/MWC_Deadshot	GFxUI/MostWanted		DEADSHOT	死亡射手
+GFxUI/MostWanted/MWC_MadHatter	GFxUI/MostWanted		THE MAD HATTER	疯帽匠
+GFxUI/MostWanted/MWC_Bird	GFxUI/MostWanted		BIRD	伯德
+GFxUI/MostWanted/MWC_BlackgatePrisoners	GFxUI/MostWanted		ESCAPED BLACKGATE PRISONERS	越狱的黑门监狱囚犯
+GFxUI/MostWanted/MWC_Shiva	GFxUI/MostWanted		SHIVA	西瓦
+GFxUI/MostWanted/MWC_BlackMask	GFxUI/MostWanted		BLACK MASK	黑面具
+GFxUI/MostWanted/MWC_EnigmaDesc	GFxUI/MostWanted		Stop Enigma from releasing his Extortion Data and blackmailing Gotham's leaders.	阻止英格玛公开他的勒索资料，敲诈哥谭的领导者。
+GFxUI/MostWanted/MWC_AnarkyDesc	GFxUI/MostWanted		Disable Anarky's bombs and confront him before he can generate further civic unrest.	解除安纳奇的炸弹，在他煽动更多民众骚乱之前，与他对决。
+GFxUI/MostWanted/MWC_PenguinDesc	GFxUI/MostWanted		Disable the weapons in Penguin's arms caches before they make it into the wrong hands.	让企鹅人军火箱里的武器失效，以免落入坏人之手。
+GFxUI/MostWanted/MWC_DeadshotDesc	GFxUI/MostWanted		Deadshot is placing others at risk in his reckless pursuit of the bounty placed on your head. Find him and take him out.	死亡射手为了悬赏你脑袋的那笔钱，不顾一切地追杀你，危及他人。找到他，解决他。
+GFxUI/MostWanted/MWC_MadHatterDesc	GFxUI/MostWanted		"The Mad Hatter has kidnapped ""Alice"". Find him before he hurts her."	疯帽匠绑架了“爱丽丝”。在他伤害她之前找到他。
+GFxUI/MostWanted/MWC_BirdDesc	GFxUI/MostWanted		A substance called Venom is being distributed on the streets of Gotham. Destroy it before it falls into the wrong hands.	有人在哥谭街头散布一种叫“毒液”的物质。在它落入坏人之手之前，将其销毁。
+GFxUI/MostWanted/MWC_BlackgatePrisonersDesc	GFxUI/MostWanted		Joker's attack on Blackgate allowed some prisoners to escape into Gotham. Find and apprehend them.	小丑袭击黑门监狱，让一些囚犯逃进了哥谭。找到并抓捕他们。
+GFxUI/MostWanted/MWC_ShivaDesc	GFxUI/MostWanted		Shiva has engaged you in a twisted test of skill. Find and apprehend her.	西瓦让你卷入了一场扭曲的身手考验。找到并抓捕她。
+GFxUI/MostWanted/MWC_BlackMaskDesc	GFxUI/MostWanted		Black Mask is wasting no time trying to re-establish himself. Destroy his Drug Stashes and track him down.	黑面具一刻也不耽搁，正设法东山再起。摧毁他的藏毒点，追查他的下落。
+GFxUI/MostWanted/CriminalLocked	GFxUI/MostWanted		Criminal Locked	罪犯未解锁
+GFxUI/MostWanted/CriminalLockedDesc	GFxUI/MostWanted		This Most Wanted file is locked	此最高通缉档案未解锁
+GFxUI/MostWanted/OverallProgress	GFxUI/MostWanted		Overall Progress	总进度
+GFxUI/MostWanted/CriminalDescription	GFxUI/MostWanted		Percentage Complete	完成百分比
+GFxUI/MostWanted/Objective	GFxUI/MostWanted		Objective	目标
+GFxUI/MostWanted/CriminalActivity	GFxUI/MostWanted		Objectives	目标
+GFxUI/MostWanted/EnigmaMainMenuTitle1	GFxUI/MostWanted		Districts	城区
+GFxUI/MostWanted/EnigmaHQ	GFxUI/MostWanted		Enigma's HQ	英格玛的总部
+GFxUI/MostWanted/EnigmaSubMenuNetworkRelays	GFxUI/MostWanted		Network Relays	网络中继器
+GFxUI/MostWanted/Progress	GFxUI/MostWanted		PROGRESS	进度
+GFxUI/MostWanted/EnigmaProgress	GFxUI/MostWanted		ENIGMA MW PROGRESS	英格玛通缉进度
+GFxUI/MostWanted/EnigmaDescription	GFxUI/MostWanted		COMPLETE	完成
+GFxUI/MostWanted/SpyNetwork	GFxUI/MostWanted		NETWORK RELAYS	网络中继器
+GFxUI/MostWanted/DataSets	GFxUI/MostWanted		Enigma Datapacks	英格玛数据包
+GFxUI/MostWanted/Enigma	GFxUI/MostWanted		ENIGMA	英格玛
+GFxUI/MostWanted/DataSet	GFxUI/MostWanted		EXTORTION FILE	勒索档案
+GFxUI/MostWanted/CompletedDataSet1	GFxUI/MostWanted		Loeb	洛布
+GFxUI/MostWanted/CompletedDataSet2	GFxUI/MostWanted		Loeb	洛布
+GFxUI/MostWanted/CompletedDataSet3	GFxUI/MostWanted		Penguin	企鹅人
+GFxUI/MostWanted/CompletedDataSet4	GFxUI/MostWanted		Shiva	西瓦
+GFxUI/MostWanted/CompletedDataSet5	GFxUI/MostWanted		Falcone	法尔科内
+GFxUI/MostWanted/CompletedDataSet6	GFxUI/MostWanted		Joseph	约瑟夫
+GFxUI/MostWanted/CompletedDataSet7	GFxUI/MostWanted		Branden	布兰登
+GFxUI/MostWanted/CompletedDataSet8	GFxUI/MostWanted		Anarky	安纳奇
+GFxUI/MostWanted/CompletedDataSet9	GFxUI/MostWanted		Branden	布兰登
+GFxUI/MostWanted/CompletedDataSet10	GFxUI/MostWanted		Penguin	企鹅人
+GFxUI/MostWanted/CompletedDataSet11	GFxUI/MostWanted		Falcone	法尔科内
+GFxUI/MostWanted/CompletedDataSet12	GFxUI/MostWanted		Gordon	戈登
+GFxUI/MostWanted/CompletedDataSet13	GFxUI/MostWanted		Loeb	洛布
+GFxUI/MostWanted/CompletedDataSet14	GFxUI/MostWanted		Falcone	法尔科内
+GFxUI/MostWanted/CompletedDataSet15	GFxUI/MostWanted		Anarky	安纳奇
+GFxUI/MostWanted/CompletedDataSet16	GFxUI/MostWanted		Shiva	西瓦
+GFxUI/MostWanted/CompletedDataSet17	GFxUI/MostWanted		Joseph	约瑟夫
+GFxUI/MostWanted/CompletedDataSet18	GFxUI/MostWanted		Penguin	企鹅人
+GFxUI/MostWanted/CompletedDataSet19	GFxUI/MostWanted		Joker	小丑
+GFxUI/MostWanted/CompletedDataSet20	GFxUI/MostWanted		Joker	小丑
+GFxUI/MostWanted/EnigmaSubMenu0	GFxUI/MostWanted		NETWORK RELAYS	网络中继器
+GFxUI/MostWanted/EnigmaSubMenu1	GFxUI/MostWanted		Enigma Datapacks	英格玛数据包
+GFxUI/MostWanted/Locked	GFxUI/MostWanted		NETWORK TOWER LOCKED	网络塔未解锁
+GFxUI/MostWanted/Tower	GFxUI/MostWanted		NETWORK TOWERS	网络塔
+GFxUI/MostWanted/NetworkProgress	GFxUI/MostWanted		Network Relay progress	网络中继器进度
+GFxUI/MostWanted/BigDescNodes	GFxUI/MostWanted		Network disabled	网络已停用
+GFxUI/MostWanted/SmallDescNodes	GFxUI/MostWanted		Network Relay destroyed	网络中继器已摧毁
+GFxUI/MostWanted/BlackmailProgress	GFxUI/MostWanted		Enigma Datapacks progress	英格玛数据包进度
+GFxUI/MostWanted/BigDescBlackmail	GFxUI/MostWanted		Enigma Datapacks recovered	英格玛数据包已取得
+GFxUI/MostWanted/DistrictDescription0	GFxUI/MostWanted		Destroy all Network Relays to access Enigma's server. Find all Enigma Datapacks to unlock Enigma's secret room.	摧毁所有网络中继器，进入英格玛的服务器。找到所有英格玛数据包，解锁英格玛的密室。
+GFxUI/MostWanted/DistrictDescription1	GFxUI/MostWanted		Network Relays and Enigma Datapacks in the Coventry district	考文垂区的网络中继器和英格玛数据包
+GFxUI/MostWanted/DistrictDescription2	GFxUI/MostWanted		Network Relays and Enigma Datapacks in the Bowery district	包厘街区的网络中继器和英格玛数据包
+GFxUI/MostWanted/DistrictDescription3	GFxUI/MostWanted		Network Relays and Enigma Datapacks in the Park Row district	公园街区的网络中继器和英格玛数据包
+GFxUI/MostWanted/DistrictDescription4	GFxUI/MostWanted		Network Relays and Enigma Datapacks in the Industrial District	工业区的网络中继器和英格玛数据包
+GFxUI/MostWanted/DistrictDescription5	GFxUI/MostWanted		Network Relays and Enigma Datapacks in the Burnley district	伯恩利区的网络中继器和英格玛数据包
+GFxUI/MostWanted/DistrictDescription6	GFxUI/MostWanted		Network Relays and Enigma Datapacks in Diamond District	钻石区的网络中继器和英格玛数据包
+GFxUI/MostWanted/DistrictDescription7	GFxUI/MostWanted		Network Relays and Enigma Datapacks in the Amusement Mile district	游乐区的网络中继器和英格玛数据包
+GFxUI/MostWanted/DistrictDescription8	GFxUI/MostWanted		Enigma Datapacks in the Pioneers Bridge district	先锋桥区的英格玛数据包
+GFxUI/MostWanted/DistrictDescription9	GFxUI/MostWanted		Network Relays and Enigma Datapacks around the Pioneers Bridge	先锋桥周围的网络中继器和英格玛数据包
+GFxUI/MostWanted/EnigmaRemaining	GFxUI/MostWanted		Enigma Progress	英格玛进度
+GFxUI/MostWanted/TotalRelays	GFxUI/MostWanted		Networks destroyed	已摧毁的网络
+GFxUI/MostWanted/TotalDatasets	GFxUI/MostWanted		Extortion Files	勒索档案
+GFxUI/MostWanted/DistrictProgress	GFxUI/MostWanted		District Progress	城区进度
+GFxUI/MostWanted/Coventry	GFxUI/MostWanted		Coventry	考文垂
+GFxUI/MostWanted/Bowery	GFxUI/MostWanted		Bowery	包厘街
+GFxUI/MostWanted/ParkRow	GFxUI/MostWanted		Park Row	公园街
+GFxUI/MostWanted/Industrial	GFxUI/MostWanted		Industrial	工业区
+GFxUI/MostWanted/Burnley	GFxUI/MostWanted		Burnley	伯恩利
+GFxUI/MostWanted/Diamond	GFxUI/MostWanted		Diamond	钻石区
+GFxUI/MostWanted/AmusementMile	GFxUI/MostWanted		Amusement Mile	游乐区
+GFxUI/MostWanted/Bridge	GFxUI/MostWanted		Pioneers Bridge	先锋桥
+GFxUI/MostWanted/SidemissionBlackgate	GFxUI/MostWanted		Blackgate Prisoner	黑门监狱囚犯
+GFxUI/MostWanted/SideMissionAnarky	GFxUI/MostWanted		ANARKY	安纳奇
+GFxUI/MostWanted/SideMissionPenguin	GFxUI/MostWanted		PENGUIN	企鹅人
+GFxUI/MostWanted/SideMissionDeadshot	GFxUI/MostWanted		DEADSHOT	死亡射手
+GFxUI/MostWanted/SideMissionMadHatter	GFxUI/MostWanted		MAD HATTER	疯帽匠
+GFxUI/MostWanted/SideMissionBird	GFxUI/MostWanted		BIRD	伯德
+GFxUI/MostWanted/SideMissionCyrusPinkey	GFxUI/MostWanted		CYRUS PINKNEY	赛勒斯·平克尼
+GFxUI/MostWanted/SideMissionShiva	GFxUI/MostWanted		SHIVA	西瓦
+GFxUI/MostWanted/SideMissionShivaIcon	GFxUI/MostWanted		SHIVA	西瓦
+GFxUI/MostWanted/SideMissionShivaTrajectory	GFxUI/MostWanted		SHIVA	西瓦
+GFxUI/MostWanted/SideMissionBlackMask	GFxUI/MostWanted		BLACK MASK	黑面具
+GFxUI/MostWanted/SideMissionBlackGatePrisoner	GFxUI/MostWanted		PRISONERS	囚犯

@@ -1,0 +1,188 @@
+id	scene	speaker	en	zh
+ui_investigations_subcategory_furnituredisrupted	调查		FURNITURE DISRUPTED:	家具移位：
+ui_investigations_subcategory_equipmentdamage	调查		EQUIPMENT DAMAGE:	设备损坏：
+ui_investigations_snipernest_metal	调查		Liquid	液体
+ui_investigations_snipernest_material	调查		Material	材质
+ui_investigations_progressbar_traceinitiated	调查		TRACE INITIATED	追踪已启动
+ui_investigations_progressbar_reconstructing	调查		RECONSTRUCTING CRIME SCENE . . .	正在还原犯罪现场……
+ui_investigations_progressbar_initiatingchemicaltrace	调查		INITIATING CHEMICAL TRACE . . .	正在启动化学追踪……
+ui_investigations_Paper	调查		Paper	纸张
+ui_investigations_Otis_Journal	调查		Journal	日志
+ui_investigations_Otis_Cell_Droppings	调查		Rat Droppings	老鼠屎
+ui_investigations_Otis_Calendar	调查		Calendar	日历
+ui_investigations_Otis_Book_SermonOTM	调查		Sermon on the Mount	登山宝训
+ui_investigations_Otis_Book_CrimeAP	调查		Crime and Punishment	罪与罚
+ui_investigations_Organic	调查		Organic	有机物
+ui_investigations_Nitrocellulose_Description	调查		Nitrocellulose	硝化纤维素
+ui_investigations_Fingerprint_ID2	调查		Unknown, possible roommate	未知，可能是室友
+ui_investigations_Fingerprint_ID1	调查		"Boone ""Shrike"" Carver"	布恩·“伯劳鸟”·卡佛
+ui_investigations_FingerPrint_Description	调查		Fingerprints	指纹
+ui_investigations_Fingerprint_Analysis	调查		Two sets of fingerprints	两组指纹
+ui_investigations_Film_Material	调查		Nitrocellulose, camphor	硝化纤维素，樟脑
+ui_investigations_Film_FramesPerMeter	调查		13.72 @ 24 FPS	13.72 @ 24 FPS
+ui_investigations_Film_Format	调查		35mm	35mm
+ui_investigations_Film_Description	调查		Nitrate film stock	硝酸片基胶片
+ui_investigations_fieldlabel-snipernest-bullet-notes	调查		NOTES:	备注：
+ui_investigations_fieldlabel-snipernest-bullet-analysis	调查		ANALYSIS:	分析：
+ui_investigations_fieldlabel_Weapon	调查		WEAPON:	凶器：
+ui_investigations_fieldlabel_VictimID	调查		VICTIM ID:	受害者身份：
+ui_investigations_fieldlabel_Type	调查		TYPE:	类型：
+ui_investigations_fieldlabel_Timestamp	调查		TIMESTAMP:	时间：
+ui_investigations_fieldlabel_Source	调查		SOURCE:	来源：
+ui_investigations_fieldlabel_snipersnest_cbutts_desc	调查		DESCRIPTION:	描述：
+ui_investigations_fieldlabel_snipernest_guncleanerspill_desc	调查		DESCRIPTION:	描述：
+ui_investigations_fieldlabel_snipernest_cbutts_notes	调查		NOTES:	备注：
+ui_investigations_fieldlabel_snipernest_cbutts_analysis	调查		ANALYSIS:	分析：
+ui_investigations_fieldlabel_Quantity	调查		QUANTITY:	数量：
+ui_investigations_fieldlabel_Occupation	调查		OCCUPATION:	职业：
+ui_investigations_fieldlabel_notes	调查		NOTES:	备注：
+ui_investigations_fieldlabel_Material	调查		MATERIAL:	材质：
+ui_investigations_fieldlabel_Ingredients	调查		INGREDIENTS:	成分：
+ui_investigations_fieldlabel_ID2	调查		ID #2:	身份 #2：
+ui_investigations_fieldlabel_ID1	调查		ID #1:	身份 #1：
+ui_investigations_fieldlabel_FPM	调查		FRAMES PER METER:	每米帧数：
+ui_investigations_fieldlabel_Format	调查		FORMAT:	规格：
+ui_investigations_fieldlabel_FingerprintID	调查		FINGERPRINT ID:	指纹身份：
+ui_investigations_fieldlabel_desc	调查		DESCRIPTION:	描述：
+ui_investigations_fieldlabel_Assailant	调查		ASSAILANT:	袭击者：
+ui_investigations_fieldlabel_anomalies	调查		ANOMALIES:	异常：
+ui_investigations_fieldlabel_analysis	调查		ANALYSIS:	分析：
+ui_investigations_fieldlabel_age	调查		AGE:	时间：
+ui_investigations_fieldcontent_snipersnest_guncleanerspill_desc	调查		Spilled gun cleaner	洒出的枪械清洁剂
+ui_investigations_fieldcontent_snipersnest_guncleanerspill_des	调查		DESCRIPTION:	描述：
+ui_investigations_fieldcontent_snipersnest_guncleanerspill_brokencontainer	调查		Broken container	破损的容器
+ui_investigations_fieldcontent_snipersnest_guncleanerspill_anom	调查		Manufacturer: unknown	制造商：未知
+ui_investigations_fieldcontent_snipersnest_burntpaper_Timestamp	调查		60-120 minutes old	60-120分钟前
+ui_investigations_fieldcontent_snipernest_notes	调查		DNA evidence found (saliva). Highly addictive, dangerous.	发现DNA证据（唾液）。极易成瘾，危险。
+ui_investigations_fieldcontent_snipernest_guncleanerspill_Heptane_acetone_methanol	调查		Heptane, acetone, methanol	庚烷，丙酮，甲醇
+ui_investigations_fieldcontent_snipernest_guncleanerspill_aerosol	调查		Aerosol	气雾剂
+ui_investigations_fieldcontent_snipernest_cbutts	调查		Burnt Paper	烧过的纸
+ui_investigations_fieldcontent_boiler_nitrocellulose_quantity	调查		183.3 mL	183.3 mL
+ui_investigations_fieldcontent_boiler_nitrocellulose_notes	调查		Flammable, toxic	易燃，有毒
+ui_investigations_fieldcontent_boiler_nitrocellulose_ingredients	调查		Nitric acid, sulfuric acid	硝酸，硫酸
+ui_investigations_fieldcontent_boiler_Fingerprint_occupation	调查		Rat gang member	鼠帮成员
+ui_investigations_fieldcontent_apartment_analysis	调查		Butane propellant	丁烷推进剂
+ui_investigations_fieldcontent_apartment_age	调查		7-14 days old	7-14天前
+ui_investigations_fieldcontent_3_snipernest_analysis	调查		Menthol	薄荷醇
+ui_investigations_evidence	调查		EVIDENCE	证据
+ui_investigations_cranesoffice_brokenmachinery_notes	调查		This device is used for infusions	该设备用于输液
+ui_investigations_cranesoffice_brokenmachinery_description	调查		Medical equipment	医疗设备
+ui_investigations_cranesoffice_brokenmachinery_anomalies	调查		Dented	有凹痕
+ui_investigations_cranesoffice_brokenmachinery_analysis	调查		Infusion machine	输液机
+ui_investigations_Crane_ReagentBottle_Notes	调查		Traces of acrolein	微量丙烯醛
+ui_investigations_Crane_ReagentBottle_Desc	调查		Reagent bottle	试剂瓶
+ui_investigations_Crane_ReagentBottle_OtherNotes	调查		Further analysis required	需进一步分析
+ui_investigations_Crane_ReagentBottle_Capacity	调查		100mL	100mL
+ui_investigations_Crane_Desk_Notes	调查		450 joules = Average pro player's swing	450焦耳 = 职业球员平均挥棒力量
+ui_investigations_Crane_Desk_Desc	调查		Damaged desk	损坏的办公桌
+ui_investigations_Crane_Desk_ImpactForce	调查		612 joules	612焦耳
+ui_investigations_Crane_Desk_Material	调查		Mahogany, laminate	桃花心木，层压板
+ui_investigations_Crane_BulletImpact_Notes	调查		Missed intended target	未击中预定目标
+ui_investigations_Crane_BulletImpact_Desc	调查		.38 caliber bullet	点三八口径子弹
+ui_investigations_Crane_BulletImpact_Anom	调查		High angle trajectory	弹道仰角过高
+ui_investigations_Crane_BulletImpact_Anal	调查		476 joules	476焦耳
+ui_investigations_Crane_Bat_Notes	调查		Blunt force impact	钝力撞击
+ui_investigations_Crane_Bat_Desc	调查		Broken baseball bat	断裂的球棒
+ui_investigations_Crane_Bat_Anom	调查		Traces of gunpowder	微量火药
+ui_investigations_Crane_Bat_Anal	调查		Maple	枫木
+ui_investigations_Crane_ArnoldPrints_Notes	调查		Evidence of medical procedure	医疗操作的痕迹
+ui_investigations_Crane_ArnoldPrints_Desc	调查		Arnold Wesker	阿诺德·韦斯克
+ui_investigations_Crane_ArnoldPrints_Anom	调查		None	无
+ui_investigations_Crane_ArnoldPrints_Ano	调查		Crane's prints nearby	附近有克莱恩的脚印
+ui_investigations_Crane_Acrolein_Notes	调查		Toxic, burns eyes and skin	有毒，灼伤眼睛和皮肤
+ui_investigations_Crane_Acrolein_Desc	调查		Acrolein	丙烯醛
+ui_investigations_Crane_Acrolein_Uses	调查		Military, industrial	军用，工业
+ui_investigations_Crane_Acrolein_Properties	调查		Corrosive, acrid	腐蚀性，刺鼻
+ui_investigations_complete	调查		Investigation Complete	调查完成
+ui_investigations_Chapel_Wax_Notes	调查		Unable to ID third set of prints	第三组脚印身份不明
+ui_investigations_Chapel_Wax_Desc	调查		Candelabra wax	烛台蜡油
+ui_investigations_Chapel_Wax_Analysis	调查		3 sets of footprints found	发现3组脚印
+ui_investigations_Chapel_Manifesto_Notes	调查		Forensic inconsistencies	法证结果不一致
+ui_investigations_Chapel_Manifesto_Desc	调查		Rat King manifesto	鼠王宣言
+ui_investigations_Chapel_Manifesto_Analysis	调查		Used as blunt force weapon	被用作钝器
+ui_investigations_Chapel_Kneeler_Weapon	调查		Metal pipe	金属管
+ui_investigations_Chapel_Kneeler_Desc	调查		Damaged kneeler	损坏的跪凳
+ui_investigations_Chapel_Kneeler_Anaylsis	调查		Nail marks, signs of dragging	指甲抓痕，拖拽痕迹
+ui_investigations_Chapel_BurlapSack_Notes	调查		Tied around Falcone's head	套在法尔科内头上并扎紧
+ui_investigations_Chapel_BurlapSack_Desc	调查		Burlap sack : Victim ID: Carmine Falcone	麻袋：受害者身份：卡迈恩·法尔科内
+ui_investigations_Chapel_BurlapSack_Analysis	调查		Hair follicles, blood : Origin: unknown	毛囊，血液：来源：未知
+ui_investigations_Chapel_BulletProof_Notes	调查		Torn during struggle with victim	与受害者搏斗时撕破
+ui_investigations_Chapel_BulletProof_Desc	调查		Bulletproof vest	防弹背心
+ui_investigations_Chapel_BulletProof_Analysis	调查		Kevlar, Nylon	凯夫拉，尼龙
+ui_investigations_Chapel_BrokenPew_VictimID	调查		Carmine Falcone	卡迈恩·法尔科内
+ui_investigations_Chapel_BrokenPew_Notes	调查		No evidence of Otis Flannegan found	未发现奥蒂斯·弗兰尼根的痕迹
+ui_investigations_Chapel_BrokenPew_Assailant	调查		Unknown	未知
+ui_investigations_Chapel_BrokenPew_Analysis	调查		Impact damage	撞击损伤
+ui_investigations_category_material	调查		MATERIAL SAMPLE	材质样本
+ui_investigations_category_genetic	调查		GENETIC SAMPLE	基因样本
+ui_investigations_category_chemical	调查		CHEMICAL SAMPLE	化学样本
+ui_investigations_category_ballistic	调查		BALLISTIC SAMPLE	弹道样本
+ui_investigations_casefile_evidencecollected_format	调查		{0}/{1} EVIDENCE COLLECTED	已收集证据 {0}/{1}
+ui_investigations_Book	调查		Book	书
+ui_investigations_Apartmtent_GCPD_Analysis	调查		Black & White photo	黑白照片
+ui_investigations_Apartment_Machine_Notes	调查		[Date] timestamp	[日期]时间戳
+ui_investigations_Apartment_Machine_Description	调查		Answering Machine	答录机
+ui_investigations_Apartment_Machine_Analysis	调查		Audio recording - Microcassette	录音——微型磁带
+ui_investigations_Apartment_Graffiti_Notes	调查		Propellant matches Shrike's lighter	推进剂与伯劳鸟的打火机吻合
+ui_investigations_Apartment_Graffiti_Description	调查		Wall graffiti	墙上的涂鸦
+ui_investigations_Apartment_Graffiti_Anomolies	调查		None	无
+ui_investigations_Apartment_GCPDPhoto_format	调查		35mm B&W	35mm黑白
+ui_investigations_Apartment_GCPDPhoto_anomalies	调查		Number etched in alkaline agent	数字用碱性剂蚀刻
+ui_investigations_Apartment_GCPD_Notes	调查		Number - 4	数字——4
+ui_investigations_Apartment_GCPD_Description	调查		GCPD photo	GCPD照片
+ui_investigations_Apartment_CourthousePhoto_Notes	调查		Number - 11	数字——11
+ui_investigations_Apartment_CourthousePhoto_format	调查		35mm B&W	35mm黑白
+ui_investigations_Apartment_CourthousePhoto_Description	调查		Wayne Courthouse photo	韦恩法院照片
+ui_investigations_Apartment_CourthousePhoto_Anomolie	调查		Number etched in alkaline agent	数字用碱性剂蚀刻
+ui_investigations_Apartment_CourthousePhoto_Analysis	调查		Black & White photo	黑白照片
+ui_investigations_Apartment_BlackgatePhoto_Notes	调查		Number - 8	数字——8
+ui_investigations_Apartment_BlackgatePhoto_format	调查		35mm B&W	35mm黑白
+ui_investigations_Apartment_BlackgatePhoto_Description	调查		Blackgate Prison photo	黑门监狱照片
+ui_investigations_Apartment_BlackgatePhoto_Anomalie	调查		Number etched in alkaline agent	数字用碱性剂蚀刻
+ui_investigations_Apartment_BlackgatePhoto_Analysis	调查		Black & White photo	黑白照片
+Subcategory_Residue	调查		Residue	残留物
+Subcategory_Electronic	调查		Electronic	电子设备
+Subcategory_DNA	调查		DNA	DNA
+Subcategory_Debris	调查		Debris	碎屑
+ui_investigations_Chapel_Kneeler_FingerprintID	调查		Carmine Falcone	卡迈恩·法尔科内
+Investigations/ui_fieldcontent_snipersnest_burntpaper_FingerprintID	调查		Inconclusive	无法确定
+Investigations/ui_fieldcontent_snipersnest_burntpaper_Description	调查		Burnt paper	烧过的纸
+Investigations/ui_fieldcontent_snipersnest_burntpaper_Analysis	调查		Lit by butane lighter	用丁烷打火机点燃
+ui_investigations_Chapel_Manifesto_VictimID	调查		Unknown	未知
+ui_investigations_fieldlabel_FootprintIDs	调查		FOOTPRINT IDS:	脚印身份：
+ui_investigations_fieldlabel_OtherNotes	调查		OTHER NOTES:	其他备注：
+ui_investigations_Chapel_Wax_FootprintIDs	调查		Carmine Falcone, Otis Flannegan	卡迈恩·法尔科内，奥蒂斯·弗兰尼根
+ui_investigations_Chapel_Wax_OtherNotes	调查		Flannegan's prints made later	弗兰尼根的脚印是后来留下的
+ui_investigations_Chapel_BulletProof_OtherNotes	调查		Owner not yet identified	所有者尚未确认
+ui_investigations_fieldlabel_ImpactForce	调查		IMPACT FORCE:	冲击力：
+ui_investigations_fieldlabel_PatientID	调查		PATIENT ID:	病人身份：
+ui_investigations_fieldlabel_OtherEvidence	调查		OTHER EVIDENCE:	其他证据：
+ui_investigations_fieldlabel_Uses	调查		USES:	用途：
+ui_investigations_cranesoffice_otherevidence	调查		Hair, fibers	毛发，纤维
+ui_investigations_fieldlabel_Capacity	调查		CAPACITY:	容量：
+ui_investigations_fieldlabel_Properties	调查		PROPERTIES:	特性：
+ui_investigations_casefile_report	调查		CASEFILE REPORT	案件报告
+NitrocelluloseMixture	调查		Nitrocellulose mixture	硝化纤维素混合物
+NitrocelluloseFilm	调查		Nitrocellulose film	硝化纤维素胶片
+DamagedManifesto	调查		Damaged manifesto	损坏的宣言
+CandleWax	调查		Candle wax	蜡烛油
+ui_investigation_Rooftop	调查		Beacon hotel	灯塔酒店
+ui_investigation_Apartment	调查		Shrike's apartment	伯劳鸟的公寓
+ui_investigation_BoilerRoom	调查		Boiler room	锅炉房
+ui_investigation_OtisCell	调查		Otis Flannegan's cell	奥蒂斯·弗兰尼根的牢房
+ui_investigation_Chapel	调查		Chapel	礼拜堂
+ui_investigation_CraneOffice	调查		Dr. Crane's office	克莱恩医生的办公室
+BrokenPew	调查		Broken pew	断裂的长椅
+BurlapSack	调查		Burlap sack	麻袋
+RatKingGraffiti	调查		Rat King graffiti	鼠王涂鸦
+OtisShoeprints	调查		Otis shoeprints	奥蒂斯的鞋印
+StickyNote	调查		Sticky note	便利贴
+StackOfBooks	调查		Stack of books	一摞书
+MoviePoster	调查		Movie poster	电影海报
+GunCleaner	调查		Gun cleaner	枪械清洁剂
+BlackgatePhoto	调查		Blackgate photo	黑门监狱照片
+CourthousePhoto	调查		Courthouse photo	法院照片
+BulletImpact	调查		Bullet impact	弹着点
+SplinteredWoodBat	调查		Splintered wood bat	碎裂的木球棒
+DamagedDesk	调查		Damaged desk	损坏的办公桌
+ArnoldWeskerPrints	调查		Arnold Wesker prints	阿诺德·韦斯克的指纹

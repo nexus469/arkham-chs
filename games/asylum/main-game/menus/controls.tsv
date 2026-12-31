@@ -1,0 +1,223 @@
+id	scene	speaker	en	zh
+GFxUI/Controller/AimBatarang	GFxUI/Controller		Aim Gadget\n/ Tap to Quick Throw Batarang	瞄准装备\n/ 按一下快速投掷蝙蝠镖
+GFxUI/Controller/AimBatarangJ	GFxUI/Controller		Aim Gadget / Quick Fire Gun	瞄准装备 / 快速射击
+GFxUI/Controller/CapeStun	GFxUI/Controller		Cape Stun	披风击晕
+GFxUI/Controller/CapeStunJ	GFxUI/Controller		Stun	击晕
+GFxUI/Controller/CentreCam	GFxUI/Controller		Center Camera	镜头居中
+GFxUI/Controller/Counter	GFxUI/Controller		Counter	反击
+GFxUI/Controller/Crouch	GFxUI/Controller		Crouch / Use Gadget\n/ Double Tap to Quick Fire Batclaw	蹲下 / 使用装备\n/ 按两下快速发射蝙蝠爪
+GFxUI/Controller/CrouchJ	GFxUI/Controller		Crouch / Use Gadget	蹲下 / 使用装备
+GFxUI/Controller/CrouchPS3	GFxUI/Controller		Crouch / Double Tap to Quick Fire Batclaw	蹲下 / 按两下快速发射蝙蝠爪
+GFxUI/Controller/CrouchPS3J	GFxUI/Controller		Crouch	蹲下
+GFxUI/Controller/DetectiveMode	GFxUI/Controller		Detective Mode / Hold to Scan	侦探模式 / 按住扫描
+GFxUI/Controller/GadgetSelect	GFxUI/Controller		Select Gadget	选择装备
+GFxUI/Controller/Grapple	GFxUI/Controller		Grapple	抓钩
+GFxUI/Controller/GrapplePS3	GFxUI/Controller		Grapple / Use Gadget	抓钩 / 使用装备
+GFxUI/Controller/LookAround	GFxUI/Controller		Look around	观察周围
+GFxUI/Controller/Map	GFxUI/Controller		WayneTech	韦恩科技
+GFxUI/Controller/MapJ	GFxUI/Controller		Predator Challenges	猎手挑战
+GFxUI/Controller/Move	GFxUI/Controller		Move	移动
+GFxUI/Controller/Pause	GFxUI/Controller		Pause	暂停
+GFxUI/Controller/Run	GFxUI/Controller		Run / Double Tap to Dodge	奔跑 / 按两下闪避
+GFxUI/Controller/Strike	GFxUI/Controller		Strike	打击
+GFxUI/Controller/ThrowBatarang	GFxUI/Controller		Throw Batarang	投掷蝙蝠镖
+GFxUI/Controller/UseGadget	GFxUI/Controller		Use Gadget	使用装备
+GFxUI/Controller/ZoomCam	GFxUI/Controller		Zoom	缩放
+PC/Keys/Decimal	PC/Keys		.	.
+PC/Keys/Delete	PC/Keys		Delete	Delete
+PC/Keys/Divide	PC/Keys		/	/
+PC/Keys/Down	PC/Keys		Down	向下
+PC/Keys/E	PC/Keys		E	E
+PC/Keys/End	PC/Keys		End	End
+PC/Keys/Enter	PC/Keys		Enter	Enter
+PC/Keys/Equals	PC/Keys		=	=
+PC/Keys/Escape	PC/Keys		Escape	Esc
+PC/Keys/F	PC/Keys		F	F
+PC/Keys/F1	PC/Keys		F1	F1
+PC/Keys/F10	PC/Keys		F10	F10
+PC/Keys/F11	PC/Keys		F11	F11
+PC/Keys/F12	PC/Keys		F12	F12
+PC/Keys/F2	PC/Keys		F2	F2
+PC/Keys/F3	PC/Keys		F3	F3
+PC/Keys/F4	PC/Keys		F4	F4
+PC/Keys/F5	PC/Keys		F5	F5
+PC/Keys/F6	PC/Keys		F6	F6
+PC/Keys/F7	PC/Keys		F7	F7
+PC/Keys/F8	PC/Keys		F8	F8
+PC/Keys/F9	PC/Keys		F9	F9
+PC/Keys/G	PC/Keys		G	G
+PC/Keys/H	PC/Keys		H	H
+PC/Keys/I	PC/Keys		I	I
+PC/Keys/Insert	PC/Keys		Insert	Insert
+PC/Keys/J	PC/Keys		J	J
+PC/Keys/K	PC/Keys		K	K
+PC/Keys/L	PC/Keys		L	L
+PC/Keys/Left	PC/Keys		Left	向左
+PC/Keys/LeftAlt	PC/Keys		Left Alt	左Alt
+PC/Keys/LeftBracket	PC/Keys		[	[
+PC/Keys/LeftControl	PC/Keys		Left Control	左Ctrl
+PC/Keys/LeftMouseButton	PC/Keys		Left Mouse Button	鼠标左键
+PC/Keys/LeftShift	PC/Keys		Left Shift	左Shift
+PC/Keys/M	PC/Keys		M	M
+PC/Keys/MiddleMouseButton	PC/Keys		Middle Mouse Button	鼠标中键
+PC/Keys/Mouse	PC/Keys		Mouse	鼠标
+PC/Keys/Mouse_LR	PC/Keys		Mouse Left/Right	鼠标左右移动
+PC/Keys/MouseScrollDown	PC/Keys		Mouse Scroll Down	鼠标滚轮下
+PC/Keys/MouseScrollUp	PC/Keys		Mouse Scroll Up	鼠标滚轮上
+PC/Keys/Multiply	PC/Keys		*	*
+PC/Keys/N	PC/Keys		N	N
+PC/Keys/NumPadEight	PC/Keys		Numeric keypad 8	小键盘 8
+PC/Keys/NumPadFive	PC/Keys		Numeric keypad 5	小键盘 5
+PC/Keys/NumPadFour	PC/Keys		Numeric keypad 4	小键盘 4
+PC/Keys/NumPadNine	PC/Keys		Numeric keypad 9	小键盘 9
+PC/Keys/NumPadOne	PC/Keys		Numeric keypad 1	小键盘 1
+PC/Keys/NumPadSeven	PC/Keys		Numeric keypad 7	小键盘 7
+PC/Keys/A	PC/Keys		A	A
+PC/Keys/Add	PC/Keys		+	+
+PC/Keys/Alt	PC/Keys		Alt	Alt
+PC/Keys/B	PC/Keys		B	B
+PC/Keys/Backslash	PC/Keys		\	\
+PC/Keys/Backspace	PC/Keys		Backspace	Backspace
+PC/Keys/C	PC/Keys		C	C
+PC/Keys/CapsLock	PC/Keys		Caps Lock	Caps Lock
+PC/Keys/Comma	PC/Keys		,	,
+PC/Keys/Ctrl	PC/Keys		Ctrl	Ctrl
+PC/Keys/D	PC/Keys		D	D
+PC/Keys/NumPadSix	PC/Keys		Numeric keypad 6	小键盘 6
+PC/Keys/NumPadThree	PC/Keys		Numeric keypad 3	小键盘 3
+PC/Keys/NumPadTwo	PC/Keys		Numeric keypad 2	小键盘 2
+PC/Keys/NumPadZero	PC/Keys		Numeric keypad 0	小键盘 0
+PC/Keys/O	PC/Keys		O	O
+PC/Keys/P	PC/Keys		P	P
+PC/Keys/PageDown	PC/Keys		Page Down	Page Down
+PC/Keys/PageUp	PC/Keys		Page Up	Page Up
+PC/Keys/Period	PC/Keys		.	.
+PC/Keys/Q	PC/Keys		Q	Q
+PC/Keys/Quote	PC/Keys		""""	""""
+PC/Keys/R	PC/Keys		R	R
+PC/Keys/Right	PC/Keys		Right	向右
+PC/Keys/RightAlt	PC/Keys		Right Alt	右Alt
+PC/Keys/RightBracket	PC/Keys		]	]
+PC/Keys/RightControl	PC/Keys		Right Control	右Ctrl
+PC/Keys/RightMouseButton	PC/Keys		Right Mouse Button	鼠标右键
+PC/Keys/RightShift	PC/Keys		Right Shift	右Shift
+PC/Keys/S	PC/Keys		S	S
+PC/Keys/ScrollLock	PC/Keys		Scroll Lock	Scroll Lock
+PC/Keys/Semicolon	PC/Keys		;	;
+PC/Keys/Shift	PC/Keys		Shift	Shift
+PC/Keys/Slash	PC/Keys		/	/
+PC/Keys/SpaceBar	PC/Keys		Space Bar	空格
+PC/Keys/Subtract	PC/Keys		-	-
+PC/Keys/T	PC/Keys		T	T
+PC/Keys/Tab	PC/Keys		Tab	Tab
+PC/Keys/ThumbMouseButton	PC/Keys		Thumb Mouse Button 1	鼠标侧键1
+PC/Keys/ThumbMouseButton2	PC/Keys		Thumb Mouse Button 2	鼠标侧键2
+PC/Keys/Tilde	PC/Keys		~	~
+PC/Keys/U	PC/Keys		U	U
+PC/Keys/Unbound	PC/Keys		Unassigned	未指定
+PC/Keys/Underscore	PC/Keys		_	_
+PC/Keys/Up	PC/Keys		Up	向上
+PC/Keys/V	PC/Keys		V	V
+PC/Keys/W	PC/Keys		W	W
+PC/Keys/X	PC/Keys		X	X
+PC/Keys/Y	PC/Keys		Y	Y
+PC/Keys/Z	PC/Keys		Z	Z
+PC/KeysShort/A	PC/KeysShort		A	A
+PC/KeysShort/Add	PC/KeysShort		+	+
+PC/KeysShort/Alt	PC/KeysShort		Alt	Alt
+PC/KeysShort/B	PC/KeysShort		B	B
+PC/KeysShort/Backslash	PC/KeysShort		\	\
+PC/KeysShort/Backspace	PC/KeysShort		Backspace	Backspace
+PC/KeysShort/C	PC/KeysShort		C	C
+PC/KeysShort/CapsLock	PC/KeysShort		CapsLock	CapsLock
+PC/KeysShort/Comma	PC/KeysShort		,	,
+PC/KeysShort/Ctrl	PC/KeysShort		Ctrl	Ctrl
+PC/KeysShort/D	PC/KeysShort		D	D
+PC/KeysShort/Decimal	PC/KeysShort		.	.
+PC/KeysShort/Delete	PC/KeysShort		Del	Del
+PC/KeysShort/Divide	PC/KeysShort		/	/
+PC/KeysShort/Down	PC/KeysShort		_Down	_Down
+PC/KeysShort/E	PC/KeysShort		E	E
+PC/KeysShort/End	PC/KeysShort		End	End
+PC/KeysShort/Enter	PC/KeysShort		Enter	Enter
+PC/KeysShort/Equals	PC/KeysShort		=	=
+PC/KeysShort/Escape	PC/KeysShort		Esc	Esc
+PC/KeysShort/F	PC/KeysShort		F	F
+PC/KeysShort/F1	PC/KeysShort		F1	F1
+PC/KeysShort/F10	PC/KeysShort		F10	F10
+PC/KeysShort/F11	PC/KeysShort		F11	F11
+PC/KeysShort/F12	PC/KeysShort		F12	F12
+PC/KeysShort/F2	PC/KeysShort		F2	F2
+PC/KeysShort/F3	PC/KeysShort		F3	F3
+PC/KeysShort/F4	PC/KeysShort		F4	F4
+PC/KeysShort/F5	PC/KeysShort		F5	F5
+PC/KeysShort/F6	PC/KeysShort		F6	F6
+PC/KeysShort/F7	PC/KeysShort		F7	F7
+PC/KeysShort/F8	PC/KeysShort		F8	F8
+PC/KeysShort/F9	PC/KeysShort		F9	F9
+PC/KeysShort/G	PC/KeysShort		G	G
+PC/KeysShort/H	PC/KeysShort		H	H
+PC/KeysShort/I	PC/KeysShort		I	I
+PC/KeysShort/Insert	PC/KeysShort		Insert	Insert
+PC/KeysShort/J	PC/KeysShort		J	J
+PC/KeysShort/K	PC/KeysShort		K	K
+PC/KeysShort/L	PC/KeysShort		L	L
+PC/KeysShort/Left	PC/KeysShort		_Left	_Left
+PC/KeysShort/LeftAlt	PC/KeysShort		LAlt	左Alt
+PC/KeysShort/LeftBracket	PC/KeysShort		[	[
+PC/KeysShort/LeftControl	PC/KeysShort		LCtrl	左Ctrl
+PC/KeysShort/LeftMouseButton	PC/KeysShort		_LMB	_LMB
+PC/KeysShort/LeftShift	PC/KeysShort		LShift	左Shift
+PC/KeysShort/M	PC/KeysShort		M	M
+PC/KeysShort/MiddleMouseButton	PC/KeysShort		_MMB	_MMB
+PC/KeysShort/Mouse	PC/KeysShort		_Mouse	_Mouse
+PC/KeysShort/Mouse_LR	PC/KeysShort		_Mouse_LR	_Mouse_LR
+PC/KeysShort/MouseScrollDown	PC/KeysShort		_Mouse_Wheel	_Mouse_Wheel
+PC/KeysShort/MouseScrollUp	PC/KeysShort		_Mouse_Wheel	_Mouse_Wheel
+PC/KeysShort/Multiply	PC/KeysShort		*	*
+PC/KeysShort/N	PC/KeysShort		N	N
+PC/KeysShort/NumPadEight	PC/KeysShort		Num8	小键盘8
+PC/KeysShort/NumPadFive	PC/KeysShort		Num5	小键盘5
+PC/KeysShort/NumPadFour	PC/KeysShort		Num4	小键盘4
+PC/KeysShort/NumPadNine	PC/KeysShort		Num9	小键盘9
+PC/KeysShort/NumPadOne	PC/KeysShort		Num1	小键盘1
+PC/KeysShort/NumPadSeven	PC/KeysShort		Num7	小键盘7
+PC/KeysShort/NumPadSix	PC/KeysShort		Num6	小键盘6
+PC/KeysShort/NumPadThree	PC/KeysShort		Num3	小键盘3
+PC/KeysShort/NumPadTwo	PC/KeysShort		Num2	小键盘2
+PC/KeysShort/NumPadZero	PC/KeysShort		Num0	小键盘0
+PC/KeysShort/O	PC/KeysShort		O	O
+PC/KeysShort/P	PC/KeysShort		P	P
+PC/KeysShort/PageDown	PC/KeysShort		PgDn	PgDn
+PC/KeysShort/PageUp	PC/KeysShort		PgUp	PgUp
+PC/KeysShort/Period	PC/KeysShort		.	.
+PC/KeysShort/Q	PC/KeysShort		Q	Q
+PC/KeysShort/Quote	PC/KeysShort		""""	""""
+PC/KeysShort/R	PC/KeysShort		R	R
+PC/KeysShort/Right	PC/KeysShort		_Right	_Right
+PC/KeysShort/RightAlt	PC/KeysShort		RAlt	右Alt
+PC/KeysShort/RightBracket	PC/KeysShort		]	]
+PC/KeysShort/RightControl	PC/KeysShort		RCtrl	右Ctrl
+PC/KeysShort/RightMouseButton	PC/KeysShort		_RMB	_RMB
+PC/KeysShort/RightShift	PC/KeysShort		RShift	右Shift
+PC/KeysShort/S	PC/KeysShort		S	S
+PC/KeysShort/ScrollLock	PC/KeysShort		ScrollLock	ScrollLock
+PC/KeysShort/Semicolon	PC/KeysShort		;	;
+PC/KeysShort/Shift	PC/KeysShort		Shift	Shift
+PC/KeysShort/Slash	PC/KeysShort		/	/
+PC/KeysShort/SpaceBar	PC/KeysShort		Space	空格
+PC/KeysShort/Subtract	PC/KeysShort		-	-
+PC/KeysShort/T	PC/KeysShort		T	T
+PC/KeysShort/Tab	PC/KeysShort		Tab	Tab
+PC/KeysShort/ThumbMouseButton	PC/KeysShort		_Thumb1	_Thumb1
+PC/KeysShort/ThumbMouseButton2	PC/KeysShort		_Thumb2	_Thumb2
+PC/KeysShort/Tilde	PC/KeysShort		~	~
+PC/KeysShort/U	PC/KeysShort		U	U
+PC/KeysShort/Unbound	PC/KeysShort		Unassigned	未指定
+PC/KeysShort/Underscore	PC/KeysShort		_	_
+PC/KeysShort/Up	PC/KeysShort		_Up	_Up
+PC/KeysShort/V	PC/KeysShort		V	V
+PC/KeysShort/W	PC/KeysShort		W	W
+PC/KeysShort/X	PC/KeysShort		X	X
+PC/KeysShort/Y	PC/KeysShort		Y	Y
+PC/KeysShort/Z	PC/KeysShort		Z	Z

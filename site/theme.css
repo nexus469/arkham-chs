@@ -1,0 +1,54 @@
+
+/* ==== 主题：仿《阿卡姆骑士》韦恩科技界面。图标和两侧蜂窝取自游戏界面，其余线条是 CSS 画的；删掉 theme.css 就回到黑金色 ==== */
+@font-face{font-family:Din;src:local("Bahnschrift"),local("DIN Condensed"),local("Roboto Condensed");font-weight:300 700;unicode-range:U+20-7E,U+A0-B6,U+B8-24F,U+2122}  /* 只管英文数字，中文和“·”仍用思源黑体 */
+:root{--bg:#07131a;--back:#03080b;--soft:#0d2129;--ink:#e9f3f4;--mute:#8fa8ae;--line:#1c3a44;--acc:#4be6bd;--accbg:#0c332f;--glow:#9fe9f2;--hot:#ff8d2e;
+--din:"Din","DIN Condensed","Roboto Condensed","Noto Sans SC","Source Han Sans SC","Microsoft YaHei",sans-serif;}
+body,header.top{background:var(--back)}
+body.bg:before{background:radial-gradient(60% 50% at 40% 45%,rgba(20,92,104,.42),transparent),linear-gradient(rgba(2,14,19,.66),rgba(2,9,13,.9)),var(--pic) top/cover no-repeat;filter:none}
+body:after{content:"";position:fixed;z-index:-1;inset:0;pointer-events:none;opacity:.95;background:url(images/ui/edge-l.png) left 0 top 55%/auto 80vh no-repeat,url(images/ui/edge-r.png) right 0 top 55%/auto 80vh no-repeat}
+.wrap,body.bg .wrap{background:linear-gradient(90deg,transparent,rgba(5,17,23,.82) 5%,rgba(5,17,23,.82) 95%,transparent)}
+/* 顶栏 */
+/* 屏幕上下边：线外全黑，线内一片光晕，像游戏里那块弧面屏 */
+:root{--cv:clamp(18px,3.2vw,46px)}
+header.top{border:0;background:#010304}
+header.top:after,html:after{content:"";left:0;right:0;height:var(--cv);pointer-events:none;filter:drop-shadow(0 0 5px rgba(170,240,250,.95)) drop-shadow(0 0 16px rgba(70,190,215,.8))}
+header.top:after{position:absolute;clip-path:inset(0 0 -80px);top:calc(100% - 1px);background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 10' preserveAspectRatio='none'%3E%3Cdefs%3E%3ClinearGradient id='g'%3E%3Cstop offset='0' stop-color='%232f6b78'/%3E%3Cstop offset='.28' stop-color='%239fe6ef'/%3E%3Cstop offset='.5' stop-color='%23f2feff'/%3E%3Cstop offset='.72' stop-color='%239fe6ef'/%3E%3Cstop offset='1' stop-color='%232f6b78'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M0 0Q50 17 100 0z' fill='%23010304'/%3E%3Cpath d='M0 0Q50 17 100 0' fill='none' stroke='url(%23g)' stroke-width='3' vector-effect='non-scaling-stroke'/%3E%3C/svg%3E") 0 0/100% 100% no-repeat}
+html:after{position:fixed;clip-path:inset(-80px 0 0);z-index:4;bottom:0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 10' preserveAspectRatio='none'%3E%3Cdefs%3E%3ClinearGradient id='g'%3E%3Cstop offset='0' stop-color='%232f6b78'/%3E%3Cstop offset='.28' stop-color='%239fe6ef'/%3E%3Cstop offset='.5' stop-color='%23f2feff'/%3E%3Cstop offset='.72' stop-color='%239fe6ef'/%3E%3Cstop offset='1' stop-color='%232f6b78'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M0 10Q50 -7 100 10z' fill='%23010304'/%3E%3Cpath d='M0 10Q50 -7 100 10' fill='none' stroke='url(%23g)' stroke-width='3' vector-effect='non-scaling-stroke'/%3E%3C/svg%3E") 0 0/100% 100% no-repeat}
+header.top:before{content:"";position:absolute;z-index:-1;left:0;right:0;top:100%;height:calc(var(--cv)*4);pointer-events:none;background:radial-gradient(48% 100% at 50% 0,rgba(64,170,196,.5),rgba(30,100,120,.18) 55%,transparent)}
+html:before{content:"";position:fixed;z-index:-1;left:0;right:0;bottom:0;height:calc(var(--cv)*4);pointer-events:none;background:radial-gradient(48% 100% at 50% 100%,rgba(64,170,196,.45),rgba(30,100,120,.16) 55%,transparent)}
+html{scroll-padding-top:calc(4rem + var(--cv))}
+.wrap{padding-top:calc(var(--cv) + 1.1rem);padding-bottom:calc(var(--cv) + 5rem)}
+.nav .all,.toc .all{top:calc(3.9rem + var(--cv));max-height:calc(100vh - 5rem - var(--cv)*2)}
+.top b{font-family:var(--din);letter-spacing:.02em}
+.top nav{gap:.7rem}.top nav a{display:inline-flex;align-items:center;gap:.45rem;padding:.2rem .75rem .2rem .55rem;color:var(--mute);font-weight:600;border:1px solid #35545d;outline:1px dotted #35545d;outline-offset:2px;background:#08171e}
+.top nav a:before{content:"";width:1.35em;height:1.15em;background:currentColor;-webkit-mask:var(--i) center/contain no-repeat;mask:var(--i) center/contain no-repeat}
+.top nav a:nth-child(1){--i:url(images/ui/bat.png)}
+.top nav a:nth-child(2){--i:url(images/ui/person.png)}
+.top nav a:nth-child(3){--i:url(images/ui/glossary.png)}
+.top nav a:hover{color:var(--ink);border-color:var(--glow);text-decoration:none}
+.top nav a.on{color:#fff;border:1px solid var(--glow);outline-color:var(--glow);background:linear-gradient(#0b2a33,#2b6d7a);box-shadow:0 0 14px rgba(110,220,235,.45)}
+.top input,.find,.filt select,select{border-radius:0;border-color:#35545d;background:#06141a}.top input:focus,.find:focus{outline:1px solid var(--glow);outline-offset:2px;box-shadow:0 0 12px rgba(110,220,235,.35)}
+/* 标题：左边一道括号，底下一条往右淡出的亮线 */
+h1,h2,h3,.gal b,.games b,.nav,.sw button,.crumb,.ln .who{font-family:var(--din)}
+.en{font-family:"Din","Segoe UI",Helvetica,Arial,sans-serif}
+main h1{letter-spacing:.02em;text-shadow:0 0 18px rgba(120,220,235,.35)}
+main h2{position:relative;border:0;padding:.3rem 0 .45rem 1.1rem;color:#fff;background:linear-gradient(90deg,var(--glow),rgba(75,170,190,.45) 30%,transparent 85%) left bottom/100% 1px no-repeat,repeating-linear-gradient(90deg,rgba(143,220,230,.5) 0 2px,transparent 2px 5px) left calc(100% - 4px)/min(16rem,45%) 1px no-repeat}
+main h2:after{content:"";position:absolute;left:0;top:.15rem;bottom:0;width:6px;border:solid #d5f2f5;border-width:1px 0 0 1px;background:linear-gradient(#d5f2f5,#d5f2f5) 0 100%/4px 45% no-repeat}
+.sec>summary>h2{padding-left:2.1rem}.sec>summary>h2:before{left:1rem;border-color:var(--glow)}.sec>summary>h3:before{border-color:var(--acc)}
+.tm h2:after{display:none}.tm h2{background:none;padding:0}
+main h3{color:#cfeaed}
+/* 左栏右栏 */
+.sw,.nav .sw{background:#06141a;box-shadow:0 -1rem 0 #06141a}.sw button,.sw button:first-child,.sw button:last-child{border-radius:0;background:#08171e;border-color:#35545d;color:var(--mute)}.sw button[aria-pressed=true]{color:#fff;background:linear-gradient(#0b2a33,#2b6d7a);border-color:var(--glow);position:relative;z-index:1;box-shadow:0 0 10px rgba(110,220,235,.35)}
+.nav li>a,.nav li>span,.nav details details>summary{border-radius:0}.nav li>a:hover,.nav details details>summary:hover{background:linear-gradient(90deg,rgba(60,140,155,.35),transparent);text-decoration:none}
+.nav li>.on{color:#fff;background:linear-gradient(90deg,rgba(75,170,188,.75),rgba(40,110,125,.35) 60%,transparent);box-shadow:inset 3px 0 0 #d5f2f5}
+.toc a.on{color:#fff;border-left-color:var(--hot)}.nav a.hit,.nav summary b{color:var(--hot)}.nav a.hit:before{background:var(--hot)}
+/* 方框、图片、卡片 */
+.box,.hero,.games>*,.cover img,.packs img,.key,.nav .all,.toc .all{border-radius:0!important}
+.box{background:rgba(12,36,44,.6);border:1px solid var(--line);border-left:2px solid #8fdce6}
+.hero,.cover img,.packs img,.games a.pic{border:1px solid #3a6470;outline:1px dotted #3a6470;outline-offset:3px}
+.games a.pic:hover,.games a:hover{border-color:var(--glow);outline-color:var(--glow);box-shadow:0 0 18px rgba(110,220,235,.4)}
+.key{border-color:#3a6470;color:#bfe3e8}.ln .who{color:#7cc6d1}.ln .who a{color:#7fd8e4}
+mark{background:var(--hot);color:#120a02}
+.idx i{color:#7cc6d1;font-family:var(--din)}
+@media(max-width:52rem){body:after{display:none}.nav .all,.toc .all{max-height:none}.nav .all{max-height:60vh}.top nav a{padding:.15rem .5rem}.wrap,body.bg .wrap{background:rgba(5,17,23,.86)}}
+.cover.por img{outline:0}

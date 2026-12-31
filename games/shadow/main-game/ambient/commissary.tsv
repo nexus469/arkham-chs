@@ -1,0 +1,200 @@
+id	scene	speaker	en	zh
+D1_GEN_JoeRunsCommisary_FirstOpening_CHILL_010	乔看店/D1_GEN_JoeRunsCommisary_FirstOpening	乔	Now that you got some cash, might as well spend it.	既然你手里有现金了，不如花掉。
+D1_GEN_JoeRunsCommisary_Opening_CHILL_010	乔看店/D1_GEN_JoeRunsCommisary_Opening	乔	What'cha buyin'?	买点什么？
+D1_GEN_JoeRunsCommisary_Opening_CHILL_020	乔看店/D1_GEN_JoeRunsCommisary_Opening	乔	Need something for your cell?	你牢房里缺什么吗？
+D1_GEN_JoeRunsCommisary_Opening_CHILL_030	乔看店/D1_GEN_JoeRunsCommisary_Opening	乔	All right, whaddaya need?	好吧，你要什么？
+D1_GEN_JoeRunsCommisary_Opening_CHILL_040	乔看店/D1_GEN_JoeRunsCommisary_Opening	乔	Cash only. No exceptions.	只收现金。概不例外。
+D1_GEN_JoeRunsCommisary_NoStock_CHILL_010	乔看店/D1_GEN_JoeRunsCommisary_NoStock	乔	You cleaned me out, Malone. There's nothing left to buy. Enjoy.	你把我这里买空了，马龙。没东西可买了。慢慢享用吧。
+D1_GEN_JoeRunsCommisary_NoStock_CHILL_020	乔看店/D1_GEN_JoeRunsCommisary_NoStock	乔	All sold out. I'l try to get some new stuff soon.	全卖光了。我尽快想办法进点新货。
+D1_GEN_JoeRunsCommisary_CloseSale_CHILL_010	乔看店/D1_GEN_JoeRunsCommisary_CloseSale	乔	Best of luck out there, Malone.	祝你在外面好运，马龙。
+D1_GEN_JoeRunsCommisary_CloseSale_CHILL_020	乔看店/D1_GEN_JoeRunsCommisary_CloseSale	乔	Appreciate it.	多谢。
+D1_GEN_JoeRunsCommisary_CloseSale_CHILL_030	乔看店/D1_GEN_JoeRunsCommisary_CloseSale	乔	See you around.	回头见。
+D1_GEN_JoeRunsCommisary_CloseSale_CHILL_040	乔看店/D1_GEN_JoeRunsCommisary_CloseSale	乔	Stay safe out there.	在外面注意安全。
+D1_GEN_JoeRunsCommisary_CloseSale_CHILL_050	乔看店/D1_GEN_JoeRunsCommisary_CloseSale	乔	Have a good one.	祝你愉快。
+D1_GEN_JoeRunsCommisary_CloseNoSale_CHILL_010	乔看店/D1_GEN_JoeRunsCommisary_CloseNoSale	乔	Well nevermind then.	那就算了吧。
+D1_GEN_JoeRunsCommisary_CloseNoSale_CHILL_020	乔看店/D1_GEN_JoeRunsCommisary_CloseNoSale	乔	Sheesh.	真是的。
+D1_GEN_JoeRunsCommisary_CloseNoSale_CHILL_030	乔看店/D1_GEN_JoeRunsCommisary_CloseNoSale	乔	Nothing today? Ain't my problem.	今天什么都不买？随你的便。
+D1_GEN_JoeRunsCommisary_DeSelect_CHILL_010	乔看店/D1_GEN_JoeRunsCommisary_DeSelect	乔	Change your mind?	你改主意了？
+D1_GEN_JoeRunsCommisary_DeSelect_CHILL_020	乔看店/D1_GEN_JoeRunsCommisary_DeSelect	乔	All right, I'll put it back.	好吧，我放回去。
+D1_GEN_JoeRunsCommisary_DeSelect_CHILL_030	乔看店/D1_GEN_JoeRunsCommisary_DeSelect	乔	Not your thing, huh?	不合你口味，是吧？
+D1_GEN_JoeRunsCommisary_DeSelect_CHILL_040	乔看店/D1_GEN_JoeRunsCommisary_DeSelect	乔	Suit yourself.	随你。
+D1_GEN_JoeRunsCommisary_DeSelect_CHILL_050	乔看店/D1_GEN_JoeRunsCommisary_DeSelect	乔	What else?	还要别的吗？
+D1_GEN_JoeRunsCommisary_ReSelect_CHILL_010	乔看店/D1_GEN_JoeRunsCommisary_ReSelect	乔	Change your mind?	你改主意了？
+D1_GEN_JoeRunsCommisary_ReSelect_CHILL_020	乔看店/D1_GEN_JoeRunsCommisary_ReSelect	乔	So you do want this one?	这么说你还是想要这个？
+D1_GEN_JoeRunsCommisary_ReSelect_CHILL_030	乔看店/D1_GEN_JoeRunsCommisary_ReSelect	乔	Do you want it or not?	你到底要不要？
+D1_GEN_JoeRunsCommisary_BuyYes_CHILL_010	乔看店/D1_GEN_JoeRunsCommisary_BuyYes	乔	Pleasure doing business.	合作愉快。
+D1_GEN_JoeRunsCommisary_BuyYes_CHILL_020	乔看店/D1_GEN_JoeRunsCommisary_BuyYes	乔	Remember, all sales final.	记住，一经售出，概不退换。
+D1_GEN_JoeRunsCommisary_BuyYes_CHILL_030	乔看店/D1_GEN_JoeRunsCommisary_BuyYes	乔	OK, you're good to go.	好了，成交。
+D1_GEN_JoeRunsCommisary_BuyYes_CHILL_040	乔看店/D1_GEN_JoeRunsCommisary_BuyYes	乔	Thanks, Malone.	谢了，马龙。
+D1_GEN_JoeRunsCommisary_BuyYes_CHILL_050	乔看店/D1_GEN_JoeRunsCommisary_BuyYes	乔	No refunds. Even if you get shanked for it.	不退款。就算你因为它挨了刀子也不退。
+D1_GEN_JoeRunsCommisary_BuyYes_CHILL_060	乔看店/D1_GEN_JoeRunsCommisary_BuyYes	乔	It should arrive in your cell soon.	很快就会送到你的牢房。
+D1_GEN_JoeRunsCommisary_Idle_CHILL_010	乔看店/D1_GEN_JoeRunsCommisary_Idle	乔	Sure, take your time.	行，慢慢看。
+D1_GEN_JoeRunsCommisary_Idle_CHILL_020	乔看店/D1_GEN_JoeRunsCommisary_Idle	乔	You still looking?	你还在看？
+D1_GEN_JoeRunsCommisary_Idle_CHILL_030	乔看店/D1_GEN_JoeRunsCommisary_Idle	乔	Ain't a library, Malone.	这里可不是图书馆，马龙。
+D1_GEN_JoeRunsCommisary_Idle_CHILL_040	乔看店/D1_GEN_JoeRunsCommisary_Idle	乔	Just window shopping today?	今天只看不买？
+D1_GEN_JoeRunsCommisary_Idle_CHILL_050	乔看店/D1_GEN_JoeRunsCommisary_Idle	乔	I guess I actually do have all day.	我猜我还真有一整天的工夫。
+D1_GEN_JoeRunsCommisary_Idle_CHILL_060	乔看店/D1_GEN_JoeRunsCommisary_Idle	乔	You here to buy, or just conversation?	你是来买东西，还是来聊天的？
+D1_GEN_JoeRunsCommisary_Idle_CHILL_070	乔看店/D1_GEN_JoeRunsCommisary_Idle	乔	You want something or what?	你到底要不要东西？
+D1_GEN_JoeRunsCommisary_Idle_CHILL_080	乔看店/D1_GEN_JoeRunsCommisary_Idle	乔	I'm not that great at small talk, Malone.	我不太会闲聊，马龙。
+D1_GEN_JoeRunsCommisary_CantAfford_CHILL_010	乔看店/D1_GEN_JoeRunsCommisary_CantAfford	乔	You can't afford that, and this ain't no credit union.	那个你买不起，这里也不是信用社。
+D1_GEN_JoeRunsCommisary_CantAfford_CHILL_020	乔看店/D1_GEN_JoeRunsCommisary_CantAfford	乔	Come back when you've got the cash.	等你有现金了再来。
+D1_GEN_JoeRunsCommisary_CantAfford_CHILL_030	乔看店/D1_GEN_JoeRunsCommisary_CantAfford	乔	Sorry, pal. Can't put anything on layaway.	抱歉，朋友。这里不收定金留货。
+D1_GEN_JoeRunsCommisary_PosterFlyGraysons_CHILL_010	乔看店/D1_GEN_JoeRunsCommisary_PosterFlyGraysons	乔	I guess that's sort of a...collector's item.	我猜这算是……收藏品吧。
+D1_GEN_JoeRunsCommisary_PosterFlyGraysons_CHILL_020	乔看店/D1_GEN_JoeRunsCommisary_PosterFlyGraysons	乔	"Kinda grim, but...I appreciate the irony of using it to ""liven the place up."""	有点阴森，不过……拿它来“活跃气氛”，这讽刺我挺欣赏。
+D1_GEN_JoeRunsCommisary_PosterRitaFarr_CHILL_010	乔看店/D1_GEN_JoeRunsCommisary_PosterRitaFarr	乔	You got good taste, but it's not for sale.	你眼光不错，可这个不卖。
+D1_GEN_JoeRunsCommisary_PosterRitaFarr_CHILL_020	乔看店/D1_GEN_JoeRunsCommisary_PosterRitaFarr	乔	Rita here helps me stay focused on...redemption.	这位丽塔能帮我专心……赎罪。
+D1_GEN_JoeRunsCommisary_PosterMyAlibi_CHILL_010	乔看店/D1_GEN_JoeRunsCommisary_PosterMyAlibi	乔	Normally, these old flyers ain't worth a thing.	一般来说，这种旧传单不值钱。
+D1_GEN_JoeRunsCommisary_PosterMyAlibi_CHILL_020	乔看店/D1_GEN_JoeRunsCommisary_PosterMyAlibi	乔	But Paige Monroe... She could sell life insurance to a dead man, if you get my drift.	可佩奇·门罗……她能把人寿保险卖给死人，你懂我意思吧。
+D1_GEN_JoeRunsCommisary_PosterPaperTarget_CHILL_010	乔看店/D1_GEN_JoeRunsCommisary_PosterPaperTarget	乔	Around here, guys mostly use each other for target practice.	在这里，大家多半拿彼此当靶子练。
+D1_GEN_JoeRunsCommisary_PosterPaperTarget_CHILL_020	乔看店/D1_GEN_JoeRunsCommisary_PosterPaperTarget	乔	One of these is less of a hassle...and for some, less fun.	用这个就省事多了……对有些人来说，也没那么有意思了。
+D1_GEN_JoeRunsCommisary_PosterGreyGhost_CHILL_010	乔看店/D1_GEN_JoeRunsCommisary_PosterGreyGhost	乔	For kids, mostly. But not exactly spooky.	主要是给小孩看的。不过也不怎么吓人。
+D1_GEN_JoeRunsCommisary_PosterGreyGhost_CHILL_020	乔看店/D1_GEN_JoeRunsCommisary_PosterGreyGhost	乔	Speakin' of which, whatever happened to Simon Trent?	说到这个，西蒙·特伦特后来怎么样了？
+D1_GEN_JoeRunsCommisary_PosterRatKingPropaganda_CHILL_010	乔看店/D1_GEN_JoeRunsCommisary_PosterRatKingPropaganda	乔	Gettin' mixed up with this stuff? Bad idea.	跟这种东西扯上关系？馊主意。
+D1_GEN_JoeRunsCommisary_PosterRatKingPropaganda_CHILL_020	乔看店/D1_GEN_JoeRunsCommisary_PosterRatKingPropaganda	乔	Buncha weirdos, you ask me.	要我说，就是一群怪人。
+D1_GEN_JoeRunsCommisary_PosterChickenPainting_CHILL_010	乔看店/D1_GEN_JoeRunsCommisary_PosterChickenPainting	乔	A Blackgate classic, this one.	这可是黑门监狱的经典之作。
+D1_GEN_JoeRunsCommisary_PosterChickenPainting_CHILL_020	乔看店/D1_GEN_JoeRunsCommisary_PosterChickenPainting	乔	Used to see these things plastered all over the place.	以前到处都贴着这个。
+D1_GEN_JoeRunsCommisary_PosterPainting_CHILL_010	乔看店/D1_GEN_JoeRunsCommisary_PosterPainting	乔	Whaddaya think? Too high-brow?	你觉得怎么样？太高雅了？
+D1_GEN_JoeRunsCommisary_PosterPainting_CHILL_020	乔看店/D1_GEN_JoeRunsCommisary_PosterPainting	乔	I know I don't look it, but I love me some good art.	我知道我看着不像，可我真喜欢好的艺术品。
+D1_GEN_JoeRunsCommisary_PosterCircusFlyer_CHILL_010	乔看店/D1_GEN_JoeRunsCommisary_PosterCircusFlyer	乔	The Albino Strongman!	白化大力士！
+D1_GEN_JoeRunsCommisary_PosterCircusFlyer_CHILL_020	乔看店/D1_GEN_JoeRunsCommisary_PosterCircusFlyer	乔	I heard his show's different every day of the week.	我听说他的表演，一星期七天天天不一样。
+D1_GEN_JoeRunsCommisary_GenericSelections_CHILL_010	乔看店/D1_GEN_JoeRunsCommisary_GenericSelections	乔	Looking for something to make your cell more homey?	你想找点东西，让牢房更像个家？
+D1_GEN_JoeRunsCommisary_GenericSelections_CHILL_020	乔看店/D1_GEN_JoeRunsCommisary_GenericSelections	乔	All the comforts of home. More or less.	跟家里一样舒服。差不多吧。
+D1_GEN_JoeRunsCommisary_GenericSelections_CHILL_030	乔看店/D1_GEN_JoeRunsCommisary_GenericSelections	乔	Bare walls close in a little faster, don't they.	墙光秃秃的，就觉得它会更快朝你压过来，对不对。
+D1_GEN_JoeRunsCommisary_GenericSelections_CHILL_040	乔看店/D1_GEN_JoeRunsCommisary_GenericSelections	乔	No accounting for taste.	人各有所好。
+D1_GEN_JoeRunsCommisary_GenericSelections_CHILL_050	乔看店/D1_GEN_JoeRunsCommisary_GenericSelections	乔	You're gonna be here a while. Make the place your own.	你还要在这里待上一阵。把那地方弄成自己的吧。
+D1_GEN_JoeRunsCommisary_GenericSelections_CHILL_060	乔看店/D1_GEN_JoeRunsCommisary_GenericSelections	乔	Keep an eye on that. Some of these guys have sticky fingers.	看好它。这里有些家伙手脚不干净。
+D1_GEN_JoeRunsCommisary_GenericSelections_CHILL_070	乔看店/D1_GEN_JoeRunsCommisary_GenericSelections	乔	Beats a bare wall, I guess.	总比光秃秃的墙强吧。
+D1_GEN_JoeRunsCommisary_GenericSelections_CHILL_080	乔看店/D1_GEN_JoeRunsCommisary_GenericSelections	乔	Nice choice.	选得好。
+D1_GEN_JoeRunsCommisary_GenericSelections_CHILL_090	乔看店/D1_GEN_JoeRunsCommisary_GenericSelections	乔	You lucky dog. That's my last one, Malone.	你这走运的家伙。那是我最后一件了，马龙。
+D1_GEN_JoeRunsCommisary_GenericSelections_CHILL_100	乔看店/D1_GEN_JoeRunsCommisary_GenericSelections	乔	Better if you don't ask how I came across that.	我是怎么弄到的，你最好别问。
+D1_GEN_JoeRunsCommisary_GenericSelections_CHILL_110	乔看店/D1_GEN_JoeRunsCommisary_GenericSelections	乔	If the guards confiscate that, don't come cryin' to me.	要是被守卫没收了，别来找我哭。
+D1_GEN_JoeRunsCommisary_GenericSelections_CHILL_120	乔看店/D1_GEN_JoeRunsCommisary_GenericSelections	乔	You'll be the talk of the block. Mark my words.	全区都会谈论你的。记住我的话。
+D1_GEN_JoeRunsCommisary_HangableRosary_CHILL_010	乔看店/D1_GEN_JoeRunsCommisary_HangableRosary	乔	"Funny how most guys ""find God"" their first week in here."	真有意思，大多数人进来第一个星期就“找到了上帝”。
+D1_GEN_JoeRunsCommisary_HangableRosary_CHILL_020	乔看店/D1_GEN_JoeRunsCommisary_HangableRosary	乔	Gotta start early to get in good with the parole board.	想讨好假释委员会，就得趁早。
+D1_GEN_JoeRunsCommisary_HangableDogTags_CHILL_010	乔看店/D1_GEN_JoeRunsCommisary_HangableDogTags	乔	I've sold just about everything over the years, but, uh...	这些年我差不多什么都卖过，可是，呃……
+D1_GEN_JoeRunsCommisary_HangableDogTags_CHILL_020	乔看店/D1_GEN_JoeRunsCommisary_HangableDogTags	乔	Can't say I feel great about this.	卖这个，我心里不太舒服。
+D1_GEN_JoeRunsCommisary_HangableDogTags_CHILL_030	乔看店/D1_GEN_JoeRunsCommisary_HangableDogTags	乔	Oh well. Better you than these other weirdos.	算了。给你总好过给那些怪人。
+D1_GEN_JoeRunsCommisary_HangableGCPDBadge_CHILL_010	乔看店/D1_GEN_JoeRunsCommisary_HangableGCPDBadge	乔	You sure about that?	你确定要那个？
+D1_GEN_JoeRunsCommisary_HangableGCPDBadge_CHILL_020	乔看店/D1_GEN_JoeRunsCommisary_HangableGCPDBadge	乔	Don't go flashing it around.	别拿出来到处显摆。
+D1_GEN_JoeRunsCommisary_HangableGCPDBadge_CHILL_030	乔看店/D1_GEN_JoeRunsCommisary_HangableGCPDBadge	乔	It'll make you way more enemies than friends.	它给你招来的敌人，会比朋友多得多。
+D1_GEN_JoeRunsCommisary_DesktoySnowglobe_CHILL_010	乔看店/D1_GEN_JoeRunsCommisary_DesktoySnowglobe	乔	Figure one of the inmates got this as a Christmas gift...along with divorce papers.	我猜是哪个囚犯收到的圣诞礼物……跟离婚协议书一起来的。
+D1_GEN_JoeRunsCommisary_DesktoySnowglobe_CHILL_020	乔看店/D1_GEN_JoeRunsCommisary_DesktoySnowglobe	乔	Hard plastic. Won't shatter, so don't get any ideas.	硬塑料的。摔不碎，所以别动歪脑筋。
+D1_GEN_JoeRunsCommisary_DesktoyEnigma_CHILL_010	乔看店/D1_GEN_JoeRunsCommisary_DesktoyEnigma	乔	No idea what this thing is, but I found a couple of 'em.	不知道这是什么玩意，不过我找到了好几个。
+D1_GEN_JoeRunsCommisary_DesktoyEnigma_CHILL_020	乔看店/D1_GEN_JoeRunsCommisary_DesktoyEnigma	乔	You gonna take these little mysteries off my hands, or what?	你要不要把这些小谜团从我手里拿走？
+D1_GEN_JoeRunsCommisary_DesktoyBlackMask_CHILL_010	乔看店/D1_GEN_JoeRunsCommisary_DesktoyBlackMask	乔	Sionis actually thought he'd be callin' the shots in here.	西昂尼斯还真以为，这里会由他说了算。
+D1_GEN_JoeRunsCommisary_DesktoyBlackMask_CHILL_020	乔看店/D1_GEN_JoeRunsCommisary_DesktoyBlackMask	乔	Good start woulda been keeping his own gang in check.	他该先管好自己的帮派。
+D1_GEN_JoeRunsCommisary_DesktoyPenguin_CHILL_010	乔看店/D1_GEN_JoeRunsCommisary_DesktoyPenguin	乔	Dent got Cobblepot out early... Technicality, I think.	丹特把科波特提前弄出去了……大概是钻了程序的空子。
+D1_GEN_JoeRunsCommisary_DesktoyPenguin_CHILL_020	乔看店/D1_GEN_JoeRunsCommisary_DesktoyPenguin	乔	Figure he left in a hurry. Not that I'm complainin'...	我猜他走得很急。我可没抱怨……
+D1_GEN_JoeRunsCommisary_DesktoyJoker_CHILL_010	乔看店/D1_GEN_JoeRunsCommisary_DesktoyJoker	乔	Been finding these things everywhere. Weird.	到处都能捡到这种东西。真怪。
+D1_GEN_JoeRunsCommisary_DesktoyJoker_CHILL_020	乔看店/D1_GEN_JoeRunsCommisary_DesktoyJoker	乔	If they're supposed to be funny, I ain't laughin'.	它们要是想逗人笑，我可笑不出来。
+D1_GEN_JoeRunsCommisary_DesktoyRatMask_CHILL_010	乔看店/D1_GEN_JoeRunsCommisary_DesktoyRatMask	乔	If you join these guys, good luck to ya.	你要是加入他们，那就祝你好运了。
+D1_GEN_JoeRunsCommisary_GreyGhostComic_CHILL_010	乔看店/D1_GEN_JoeRunsCommisary_GreyGhostComic	乔	You read this crap?	你看这种破玩意？
+D1_GEN_JoeRunsCommisary_GreyGhostComic_CHILL_020	乔看店/D1_GEN_JoeRunsCommisary_GreyGhostComic	乔	To be fair, I wasn't sure you could actually read.	说句公道话，我原本不确定你到底识不识字。
+D1_GEN_JoeRunsCommisary_GreyGhostComic_CHILL_030	乔看店/D1_GEN_JoeRunsCommisary_GreyGhostComic	乔	It'll be waiting for ya in your...luxury suite.	它会在你的……豪华套房里等你。
+D1_GEN_JoeRunsCommisary_Talisman_CHILL_010	乔看店/D1_GEN_JoeRunsCommisary_Talisman	乔	More Rat stuff? None of my business.	又是老鼠的东西？不关我的事。
+D1_GEN_MaloneCell_DecorUp_MATCH_010	马龙摆放牢房摆件/D1_GEN_MaloneCell_DecorUp	马龙	Hmm...	嗯……
+D1_GEN_MaloneCell_DecorUp_MATCH_020	马龙摆放牢房摆件/D1_GEN_MaloneCell_DecorUp	马龙	Looks good.	挺好看。
+D1_GEN_MaloneCell_DecorUp_MATCH_030	马龙摆放牢房摆件/D1_GEN_MaloneCell_DecorUp	马龙	There we go.	这就对了。
+D1_GEN_MaloneCell_DecorUp_MATCH_040	马龙摆放牢房摆件/D1_GEN_MaloneCell_DecorUp	马龙	Here?	放这里？
+D1_GEN_MaloneCell_DecorUp_MATCH_050	马龙摆放牢房摆件/D1_GEN_MaloneCell_DecorUp	马龙	That'll work.	就这样吧。
+D1_GEN_MaloneCell_DecorDown_MATCH_010	马龙摆放牢房摆件/D1_GEN_MaloneCell_DecorDown	马龙	Nah.	不行。
+D1_GEN_MaloneCell_DecorDown_MATCH_020	马龙摆放牢房摆件/D1_GEN_MaloneCell_DecorDown	马龙	I'll try something else.	我试试别的。
+D1_GEN_MaloneCell_DecorDown_MATCH_030	马龙摆放牢房摆件/D1_GEN_MaloneCell_DecorDown	马龙	Maybe not.	还是算了。
+D1_GEN_MaloneCell_DecorDown_MATCH_040	马龙摆放牢房摆件/D1_GEN_MaloneCell_DecorDown	马龙	Not quite.	还差点意思。
+D1_GEN_MaloneCell_DecorDown_MATCH_050	马龙摆放牢房摆件/D1_GEN_MaloneCell_DecorDown	马龙	What else...	还有什么……
+D1_GEN_BenTurnerRunsCommisary_FirstOpening_TURNR_010	本·特纳看店/D1_GEN_BenTurnerRunsCommisary_FirstOpening	本·特纳	All right. Commissary's open for business.	好了。小卖部开门营业了。
+D1_GEN_BenTurnerRunsCommisary_Opening_TURNR_010	本·特纳看店/D1_GEN_BenTurnerRunsCommisary_Opening	本·特纳	Money burning a hole in your pocket?	钱在你口袋里发烫了？
+D1_GEN_BenTurnerRunsCommisary_Opening_TURNR_020	本·特纳看店/D1_GEN_BenTurnerRunsCommisary_Opening	本·特纳	I'm working the store today.	今天我看店。
+D1_GEN_BenTurnerRunsCommisary_Opening_TURNR_030	本·特纳看店/D1_GEN_BenTurnerRunsCommisary_Opening	本·特纳	Commissary's open if you need something.	你需要什么的话，小卖部开着呢。
+D1_GEN_BenTurnerRunsCommisary_Opening_TURNR_040	本·特纳看店/D1_GEN_BenTurnerRunsCommisary_Opening	本·特纳	What can I get you, Malone?	你要点什么，马龙？
+D1_GEN_BenTurnerRunsCommisary_NoStock_TURNR_010	本·特纳看店/D1_GEN_BenTurnerRunsCommisary_NoStock	本·特纳	Sorry, Matches, we're outta inventory.	抱歉，火柴，我们没货了。
+D1_GEN_BenTurnerRunsCommisary_NoStock_TURNR_020	本·特纳看店/D1_GEN_BenTurnerRunsCommisary_NoStock	本·特纳	Nothing left. Joe oughtta be happy about that.	什么都不剩了。乔应该会很高兴。
+D1_GEN_BenTurnerRunsCommisary_Close_TURNR_010	本·特纳看店/D1_GEN_BenTurnerRunsCommisary_Close	本·特纳	Take it easy, Matches.	慢走，火柴。
+D1_GEN_BenTurnerRunsCommisary_CloseSale_TURNR_020	本·特纳看店/D1_GEN_BenTurnerRunsCommisary_CloseSale	本·特纳	I'll be here if you need anything else.	你还需要什么的话，我就在这里。
+D1_GEN_BenTurnerRunsCommisary_CloseSale_TURNR_030	本·特纳看店/D1_GEN_BenTurnerRunsCommisary_CloseSale	本·特纳	Watch your back out there.	你在外面小心背后。
+D1_GEN_BenTurnerRunsCommisary_CloseSale_TURNR_040	本·特纳看店/D1_GEN_BenTurnerRunsCommisary_CloseSale	本·特纳	Thanks, Matches.	谢了，火柴。
+D1_GEN_BenTurnerRunsCommisary_CloseSale_TURNR_050	本·特纳看店/D1_GEN_BenTurnerRunsCommisary_CloseSale	本·特纳	Catch ya later.	回头见。
+D1_GEN_BenTurnerRunsCommisary_CloseNoSale_TURNR_010	本·特纳看店/D1_GEN_BenTurnerRunsCommisary_CloseNoSale	本·特纳	Nothing today? No problem.	今天什么都不买？没关系。
+D1_GEN_BenTurnerRunsCommisary_CloseNoSale_TURNR_020	本·特纳看店/D1_GEN_BenTurnerRunsCommisary_CloseNoSale	本·特纳	Just browsing, huh?	只是看看，是吧？
+D1_GEN_BenTurnerRunsCommisary_CloseNoSale_TURNR_030	本·特纳看店/D1_GEN_BenTurnerRunsCommisary_CloseNoSale	本·特纳	Nice thing about prison, you can take your time.	坐牢就这点好，你可以慢慢来。
+D1_GEN_BenTurnerRunsCommisary_DeSelect_TURNR_010	本·特纳看店/D1_GEN_BenTurnerRunsCommisary_DeSelect	本·特纳	OK.	好。
+D1_GEN_BenTurnerRunsCommisary_DeSelect_TURNR_020	本·特纳看店/D1_GEN_BenTurnerRunsCommisary_DeSelect	本·特纳	Not feeling it?	没感觉？
+D1_GEN_BenTurnerRunsCommisary_DeSelect_TURNR_030	本·特纳看店/D1_GEN_BenTurnerRunsCommisary_DeSelect	本·特纳	Take your time.	慢慢来。
+D1_GEN_BenTurnerRunsCommisary_DeSelect_TURNR_040	本·特纳看店/D1_GEN_BenTurnerRunsCommisary_DeSelect	本·特纳	Something else?	看看别的？
+D1_GEN_BenTurnerRunsCommisary_DeSelect_TURNR_050	本·特纳看店/D1_GEN_BenTurnerRunsCommisary_DeSelect	本·特纳	All right.	好吧。
+D1_GEN_BenTurnerRunsCommisary_ReSelect_TURNR_010	本·特纳看店/D1_GEN_BenTurnerRunsCommisary_ReSelect	本·特纳	You change your mind?	你改主意了？
+D1_GEN_BenTurnerRunsCommisary_ReSelect_TURNR_020	本·特纳看店/D1_GEN_BenTurnerRunsCommisary_ReSelect	本·特纳	This one again?	又是这个？
+D1_GEN_BenTurnerRunsCommisary_ReSelect_TURNR_030	本·特纳看店/D1_GEN_BenTurnerRunsCommisary_ReSelect	本·特纳	Decide you wanted it after all, huh?	你最后还是想要，是吧？
+D1_GEN_BenTurnerRunsCommisary_BuyYes_TURNR_010	本·特纳看店/D1_GEN_BenTurnerRunsCommisary_BuyYes	本·特纳	All set, Matches.	办妥了，火柴。
+D1_GEN_BenTurnerRunsCommisary_BuyYes_TURNR_020	本·特纳看店/D1_GEN_BenTurnerRunsCommisary_BuyYes	本·特纳	Done.	好了。
+D1_GEN_BenTurnerRunsCommisary_BuyYes_TURNR_030	本·特纳看店/D1_GEN_BenTurnerRunsCommisary_BuyYes	本·特纳	Settled up.	结清了。
+D1_GEN_BenTurnerRunsCommisary_BuyYes_TURNR_040	本·特纳看店/D1_GEN_BenTurnerRunsCommisary_BuyYes	本·特纳	That all?	就这些？
+D1_GEN_BenTurnerRunsCommisary_BuyYes_TURNR_050	本·特纳看店/D1_GEN_BenTurnerRunsCommisary_BuyYes	本·特纳	Careful with that. Joe is not into refunds.	小心拿着。乔可不爱给人退款。
+D1_GEN_BenTurnerRunsCommisary_BuyYes_TURNR_060	本·特纳看店/D1_GEN_BenTurnerRunsCommisary_BuyYes	本·特纳	I'll have somebody run it over to your cell.	我会叫人送到你牢房去。
+D1_GEN_BenTurnerRunsCommisary_IDLE_TURNR_010	本·特纳看店/D1_GEN_BenTurnerRunsCommisary_IDLE	本·特纳	No rush.	不着急。
+D1_GEN_BenTurnerRunsCommisary_IDLE_TURNR_020	本·特纳看店/D1_GEN_BenTurnerRunsCommisary_IDLE	本·特纳	You need anything?	你需要什么吗？
+D1_GEN_BenTurnerRunsCommisary_IDLE_TURNR_030	本·特纳看店/D1_GEN_BenTurnerRunsCommisary_IDLE	本·特纳	Let me know if you want something.	你想要什么就告诉我。
+D1_GEN_BenTurnerRunsCommisary_IDLE_TURNR_040	本·特纳看店/D1_GEN_BenTurnerRunsCommisary_IDLE	本·特纳	You don't have somewhere to be?	你没别的地方要去吗？
+D1_GEN_BenTurnerRunsCommisary_IDLE_TURNR_050	本·特纳看店/D1_GEN_BenTurnerRunsCommisary_IDLE	本·特纳	You DID want to buy something, right?	你“是”想买东西的吧？
+D1_GEN_BenTurnerRunsCommisary_IDLE_TURNR_060	本·特纳看店/D1_GEN_BenTurnerRunsCommisary_IDLE	本·特纳	Where the hell is everybody?	人都跑哪去了？
+D1_GEN_BenTurnerRunsCommisary_IDLE_TURNR_070	本·特纳看店/D1_GEN_BenTurnerRunsCommisary_IDLE	本·特纳	Joe's gonna owe me one after this.	这回乔可欠我一个人情。
+D1_GEN_BenTurnerRunsCommisary_IDLE_TURNR_080	本·特纳看店/D1_GEN_BenTurnerRunsCommisary_IDLE	本·特纳	If you see Joe, tell him I'm closing up after lunch.	你要是看见乔，告诉他我吃过午饭就关门。
+D1_GEN_BenTurnerRunsCommisary_CantAfford_TURNR_010	本·特纳看店/D1_GEN_BenTurnerRunsCommisary_CantAfford	本·特纳	This ain't a charity. Come back when you can afford it.	这里可不是慈善机构。等你买得起了再来。
+D1_GEN_BenTurnerRunsCommisary_CantAfford_TURNR_020	本·特纳看店/D1_GEN_BenTurnerRunsCommisary_CantAfford	本·特纳	You know the drill: no cash, no stash.	规矩你懂：没有钱，就没有货。
+D1_GEN_BenTurnerRunsCommisary_CantAfford_TURNR_030	本·特纳看店/D1_GEN_BenTurnerRunsCommisary_CantAfford	本·特纳	I feel for you, really. But I don't make the rules.	我真同情你。可规矩不是我定的。
+D1_GEN_BenTurnerRunsCommisary_PosterFlyGraysons_TURNR_010	本·特纳看店/D1_GEN_BenTurnerRunsCommisary_PosterFlyGraysons	本·特纳	You like the circus?	你喜欢马戏团？
+D1_GEN_BenTurnerRunsCommisary_PosterFlyGraysons_TURNR_020	本·特纳看店/D1_GEN_BenTurnerRunsCommisary_PosterFlyGraysons	本·特纳	I got sent off to juvie, for tryin' to set the animals free.	我想把动物都放走，结果被送进了少管所。
+D1_GEN_BenTurnerRunsCommisary_PosterFlyGraysons_TURNR_030	本·特纳看店/D1_GEN_BenTurnerRunsCommisary_PosterFlyGraysons	本·特纳	Just couldn't stand seeing 'em in cages.	我就是看不得它们关在笼子里。
+D1_GEN_BenTurnerRunsCommisary_PosterRitaFarr_TURNR_010	本·特纳看店/D1_GEN_BenTurnerRunsCommisary_PosterRitaFarr	本·特纳	Joe says he'll kick my ass if I let that one go.	乔说，我要是把那张卖了，他就揍我一顿。
+D1_GEN_BenTurnerRunsCommisary_PosterRitaFarr_TURNR_020	本·特纳看店/D1_GEN_BenTurnerRunsCommisary_PosterRitaFarr	本·特纳	He'd do it, too. Or try, anyway.	他真干得出来。至少会试试。
+D1_GEN_BenTurnerRunsCommisary_PosterMyAlibi_TURNR_010	本·特纳看店/D1_GEN_BenTurnerRunsCommisary_PosterMyAlibi	本·特纳	Paige Monroe?	佩奇·门罗？
+D1_GEN_BenTurnerRunsCommisary_PosterMyAlibi_TURNR_020	本·特纳看店/D1_GEN_BenTurnerRunsCommisary_PosterMyAlibi	本·特纳	I had a calendar of hers when I was a kid.	我小时候有一本她的挂历。
+D1_GEN_BenTurnerRunsCommisary_PosterMyAlibi_TURNR_030	本·特纳看店/D1_GEN_BenTurnerRunsCommisary_PosterMyAlibi	本·特纳	Simpler times, am I right?	那时候日子单纯多了，对吧？
+D1_GEN_BenTurnerRunsCommisary_PosterPaperTarget_TURNR_010	本·特纳看店/D1_GEN_BenTurnerRunsCommisary_PosterPaperTarget	本·特纳	Looks like Deadshot's handywork.	看着像死亡射手的手艺。
+D1_GEN_BenTurnerRunsCommisary_PosterPaperTarget_TURNR_020	本·特纳看店/D1_GEN_BenTurnerRunsCommisary_PosterPaperTarget	本·特纳	He's the one guy who doesn't need target practice.	他是唯一一个用不着练靶的人。
+D1_GEN_BenTurnerRunsCommisary_PosterGreyGhost_TURNR_010	本·特纳看店/D1_GEN_BenTurnerRunsCommisary_PosterGreyGhost	本·特纳	You got a good eye, my man.	你眼光真好，哥们。
+D1_GEN_BenTurnerRunsCommisary_PosterGreyGhost_TURNR_020	本·特纳看店/D1_GEN_BenTurnerRunsCommisary_PosterGreyGhost	本·特纳	This one's a classic.	这可是经典。
+D1_GEN_BenTurnerRunsCommisary_PosterRatKingPropaganda_TURNR_010	本·特纳看店/D1_GEN_BenTurnerRunsCommisary_PosterRatKingPropaganda	本·特纳	Don't you see enough of that stuff already?	这种东西你看得还不够多吗？
+D1_GEN_BenTurnerRunsCommisary_PosterRatKingPropaganda_TURNR_020	本·特纳看店/D1_GEN_BenTurnerRunsCommisary_PosterRatKingPropaganda	本·特纳	Well, it's your cell. For now, anyway.	好吧，那是你的牢房。至少现在是。
+D1_GEN_BenTurnerRunsCommisary_PosterChickenPainting_TURNR_010	本·特纳看店/D1_GEN_BenTurnerRunsCommisary_PosterChickenPainting	本·特纳	I figure it's some kinda art therapy project.	我猜是什么艺术治疗的作品吧。
+D1_GEN_BenTurnerRunsCommisary_PosterChickenPainting_TURNR_020	本·特纳看店/D1_GEN_BenTurnerRunsCommisary_PosterChickenPainting	本·特纳	Definitely not my kind of chick pic.	绝对不是我爱看的那种“小妞图”。
+D1_GEN_BenTurnerRunsCommisary_PosterPainting_TURNR_010	本·特纳看店/D1_GEN_BenTurnerRunsCommisary_PosterPainting	本·特纳	I don't know much about art and stuff, but this...?	艺术什么的我不太懂，可这个……？
+D1_GEN_BenTurnerRunsCommisary_PosterPainting_TURNR_020	本·特纳看店/D1_GEN_BenTurnerRunsCommisary_PosterPainting	本·特纳	It just speaks to me, y'know?	它就是能打动我，你懂吧？
+D1_GEN_BenTurnerRunsCommisary_PosterCircusFlyer_TURNR_010	本·特纳看店/D1_GEN_BenTurnerRunsCommisary_PosterCircusFlyer	本·特纳	Heh, yeah, this guy's been around forever.	嘿，是啊，这家伙演了一辈子了。
+D1_GEN_BenTurnerRunsCommisary_PosterCircusFlyer_TURNR_020	本·特纳看店/D1_GEN_BenTurnerRunsCommisary_PosterCircusFlyer	本·特纳	Predates 'PC,' if you catch my drift.	那时候还没有“政治正确”这回事，你懂我意思吧。
+D1_GEN_BenTurnerRunsCommisary_GenericSelections_TURNR_010	本·特纳看店/D1_GEN_BenTurnerRunsCommisary_GenericSelections	本·特纳	Didn't figure you for a big decorations guy.	没看出来你还挺爱装饰。
+D1_GEN_BenTurnerRunsCommisary_GenericSelections_TURNR_020	本·特纳看店/D1_GEN_BenTurnerRunsCommisary_GenericSelections	本·特纳	That'll go real good with concrete.	跟水泥墙很搭。
+D1_GEN_BenTurnerRunsCommisary_GenericSelections_TURNR_030	本·特纳看店/D1_GEN_BenTurnerRunsCommisary_GenericSelections	本·特纳	I like to keep my cell tidy, but you do you.	我喜欢把牢房收拾得整整齐齐，不过你随意。
+D1_GEN_BenTurnerRunsCommisary_GenericSelections_TURNR_040	本·特纳看店/D1_GEN_BenTurnerRunsCommisary_GenericSelections	本·特纳	You'll be the only guy on the block with one of these. Guaranteed.	全区只有你一个人有这个。我保证。
+D1_GEN_BenTurnerRunsCommisary_GenericSelections_TURNR_050	本·特纳看店/D1_GEN_BenTurnerRunsCommisary_GenericSelections	本·特纳	Well I guess you could use it for target practice?	嗯，我猜你可以拿它当靶子练？
+D1_GEN_BenTurnerRunsCommisary_GenericSelections_TURNR_060	本·特纳看店/D1_GEN_BenTurnerRunsCommisary_GenericSelections	本·特纳	Where the hell does Joe dig up all this shit?	乔到底从哪里挖出来这些破烂的？
+D1_GEN_BenTurnerRunsCommisary_GenericSelections_TURNR_070	本·特纳看店/D1_GEN_BenTurnerRunsCommisary_GenericSelections	本·特纳	Put that up, and I can see it from my cell.	你挂上去，我从我的牢房就能看见。
+D1_GEN_BenTurnerRunsCommisary_GenericSelections_TURNR_080	本·特纳看店/D1_GEN_BenTurnerRunsCommisary_GenericSelections	本·特纳	I hear interior design's a real promising career. On the outside, I mean.	我听说室内设计是个很有前途的行当。我是说，在外面。
+D1_GEN_BenTurnerRunsCommisary_GenericSelections_TURNR_090	本·特纳看店/D1_GEN_BenTurnerRunsCommisary_GenericSelections	本·特纳	Anything to cover the walls, right?	只要能遮住墙，什么都行，对吧？
+D1_GEN_BenTurnerRunsCommisary_GenericSelections_TURNR_100	本·特纳看店/D1_GEN_BenTurnerRunsCommisary_GenericSelections	本·特纳	They didn't let us have stuff like this in Belle Reve.	在美梦监狱，可不许我们有这种东西。
+D1_GEN_BenTurnerRunsCommisary_GenericSelections_TURNR_110	本·特纳看店/D1_GEN_BenTurnerRunsCommisary_GenericSelections	本·特纳	Thought about snagging this one for myself.	我还想过自己留下这个。
+D1_GEN_BenTurnerRunsCommisary_GenericSelections_TURNR_120	本·特纳看店/D1_GEN_BenTurnerRunsCommisary_GenericSelections	本·特纳	Keep it up, and you're gonna run out of space.	再这样下去，你可就没地方放了。
+D1_GEN_BenTurnerRunsCommisary_HangableRosary_TURNR_010	本·特纳看店/D1_GEN_BenTurnerRunsCommisary_HangableRosary	本·特纳	Patron saint of lost causes, huh?	绝望者的主保圣人，是吧？
+D1_GEN_BenTurnerRunsCommisary_HangableRosary_TURNR_020	本·特纳看店/D1_GEN_BenTurnerRunsCommisary_HangableRosary	本·特纳	Sure you don't want something a little more cheerful?	你确定不想要个喜庆点的？
+D1_GEN_BenTurnerRunsCommisary_HangableRosary_TURNR_030	本·特纳看店/D1_GEN_BenTurnerRunsCommisary_HangableRosary	本·特纳	I heard St. Christopher was some kinda werewolf.	我听说圣克里斯托弗是什么狼人。
+D1_GEN_BenTurnerRunsCommisary_HangableDogTags_TURNR_010	本·特纳看店/D1_GEN_BenTurnerRunsCommisary_HangableDogTags	本·特纳	You ever serve, Matches?	你当过兵吗，火柴？
+D1_GEN_BenTurnerRunsCommisary_HangableDogTags_TURNR_020	本·特纳看店/D1_GEN_BenTurnerRunsCommisary_HangableDogTags	本·特纳	You've had combat training for sure.	你肯定受过格斗训练。
+D1_GEN_BenTurnerRunsCommisary_HangableDogTags_TURNR_030	本·特纳看店/D1_GEN_BenTurnerRunsCommisary_HangableDogTags	本·特纳	Not Special Forces, definitely not Delta... I'll figure it out.	不是特种部队，绝对不是三角洲……我会弄明白的。
+D1_GEN_BenTurnerRunsCommisary_HangableGCPDBadge_TURNR_010	本·特纳看店/D1_GEN_BenTurnerRunsCommisary_HangableGCPDBadge	本·特纳	Hoo-wee. How'd Joe get his mitts on one of these?	哎哟喂。乔是怎么弄到这个的？
+D1_GEN_BenTurnerRunsCommisary_HangableGCPDBadge_TURNR_020	本·特纳看店/D1_GEN_BenTurnerRunsCommisary_HangableGCPDBadge	本·特纳	I'd keep that to myself, if I was you.	换作我是你，就不会声张。
+D1_GEN_BenTurnerRunsCommisary_HangableGCPDBadge_TURNR_030	本·特纳看店/D1_GEN_BenTurnerRunsCommisary_HangableGCPDBadge	本·特纳	Lot of these guards are ex-cops.	这里很多守卫以前是警察。
+D1_GEN_BenTurnerRunsCommisary_DesktoySnowglobe_TURNR_010	本·特纳看店/D1_GEN_BenTurnerRunsCommisary_DesktoySnowglobe	本·特纳	Only a nutjob would figure this place for a tourist attraction.	只有疯子才会把这地方当旅游景点。
+D1_GEN_BenTurnerRunsCommisary_DesktoySnowglobe_TURNR_020	本·特纳看店/D1_GEN_BenTurnerRunsCommisary_DesktoySnowglobe	本·特纳	Although, a little touch-up and it could make for a pretty sweet shopping mall.	不过，稍微翻修一下，倒能变成一座挺不错的购物中心。
+D1_GEN_BenTurnerRunsCommisary_DesktoyEnigma_TURNR_010	本·特纳看店/D1_GEN_BenTurnerRunsCommisary_DesktoyEnigma	本·特纳	That green light's gonna get annoying real quick after dark.	天一黑，那绿光很快就会招人烦。
+D1_GEN_BenTurnerRunsCommisary_DesktoyEnigma_TURNR_020	本·特纳看店/D1_GEN_BenTurnerRunsCommisary_DesktoyEnigma	本·特纳	Kind of bugging me already to be honest.	说实话，我现在已经有点烦了。
+D1_GEN_BenTurnerRunsCommisary_DesktoyBlackMask_TURNR_010	本·特纳看店/D1_GEN_BenTurnerRunsCommisary_DesktoyBlackMask	本·特纳	One of Black Mask's...black masks.	黑面具的一张……黑面具。
+D1_GEN_BenTurnerRunsCommisary_DesktoyBlackMask_TURNR_020	本·特纳看店/D1_GEN_BenTurnerRunsCommisary_DesktoyBlackMask	本·特纳	Gotta love Gotham. Subtlety ain't really a thing in this town.	哥谭就是可爱。这地方从来不懂什么叫含蓄。
+D1_GEN_BenTurnerRunsCommisary_DesktoyPenguin_TURNR_010	本·特纳看店/D1_GEN_BenTurnerRunsCommisary_DesktoyPenguin	本·特纳	I hear ol' birdbrain's getting into the nightclub business.	我听说那个老鸟脑袋要做夜总会生意了。
+D1_GEN_BenTurnerRunsCommisary_DesktoyPenguin_TURNR_020	本·特纳看店/D1_GEN_BenTurnerRunsCommisary_DesktoyPenguin	本·特纳	Mark my words, he'll be home to roost soon enough.	记住我的话，他很快就会回窝的。
+D1_GEN_BenTurnerRunsCommisary_DesktoyJoker_TURNR_010	本·特纳看店/D1_GEN_BenTurnerRunsCommisary_DesktoyJoker	本·特纳	New set of chompers? Seriously?	新假牙？说真的？
+D1_GEN_BenTurnerRunsCommisary_DesktoyJoker_TURNR_020	本·特纳看店/D1_GEN_BenTurnerRunsCommisary_DesktoyJoker	本·特纳	C'mon, I didn't hit you hard enough to need these!	得了吧，我打你可没重到要用这个！
+D1_GEN_BenTurnerRunsCommisary_DesktoyRatMask_TURNR_010	本·特纳看店/D1_GEN_BenTurnerRunsCommisary_DesktoyRatMask	本·特纳	Creepy, huh? Doesn't strike me as your style.	瘆人吧？我看不太像你的风格。
+D1_GEN_BenTurnerRunsCommisary_GreyGhostComic_TURNR_010	本·特纳看店/D1_GEN_BenTurnerRunsCommisary_GreyGhostComic	本·特纳	They still make these?	他们现在还出这东西？
+D1_GEN_BenTurnerRunsCommisary_GreyGhostComic_TURNR_020	本·特纳看店/D1_GEN_BenTurnerRunsCommisary_GreyGhostComic	本·特纳	I totally remember this from when I was a kid.	我记得清清楚楚，我小时候就看过。
+D1_GEN_BenTurnerRunsCommisary_GreyGhostComic_TURNR_030	本·特纳看店/D1_GEN_BenTurnerRunsCommisary_GreyGhostComic	本·特纳	My favorite was the one with the Mad Bomber.	我最喜欢的是有疯狂炸弹客的那本。
+D1_GEN_BenTurnerRunsCommisary_Talisman_TURNR_010	本·特纳看店/D1_GEN_BenTurnerRunsCommisary_Talisman	本·特纳	Doesn't strike me as your usual style.	我看不太像你平时的风格。

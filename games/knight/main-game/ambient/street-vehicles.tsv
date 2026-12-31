@@ -1,0 +1,335 @@
+id	scene	speaker	en	zh
+Cars_Militia_Checkpoint_Arriving_A_01	cars_militia_checkpoint_arriving_a	民兵	Everybody out! Let’s go. Let’s go.	所有人下车！走，走。
+Cars_Militia_Checkpoint_Arriving_B_01	cars_militia_checkpoint_arriving_b	民兵	Everybody out and in position. Let’s go.	所有人下车就位。走。
+Cars_Militia_Checkpoint_Arriving_C_01	cars_militia_checkpoint_arriving_c	民兵	Take your positions. Move out.	各就各位。行动。
+Cars_Militia_Checkpoint_Arriving_D_01	cars_militia_checkpoint_arriving_d	民兵	Alright we’re here. Everybody out and take your positions.	好了，到了。所有人下车，各就各位。
+Cars_Militia_React_Batman_Drop_Off_Attack_A_01	cars_militia_react_batman_drop_off_attack_a	民兵	Batman sighted! Get after him!	发现蝙蝠侠！追上去！
+Cars_Militia_React_Batman_Drop_Off_Attack_A_02	cars_militia_react_batman_drop_off_attack_a	民兵	Lethal force is authorized.	允许使用致命武力。
+Cars_Militia_React_Batman_Drop_Off_Attack_A_03	cars_militia_react_batman_drop_off_attack_a	民兵	Let’s break him!	咱们打垮他！
+Cars_Militia_React_Batman_Drop_Off_Attack_B_01	cars_militia_react_batman_drop_off_attack_b	民兵	Target sighted! Take him down!	发现目标！干掉他！
+Cars_Militia_React_Batman_Drop_Off_Attack_B_02	cars_militia_react_batman_drop_off_attack_b	民兵	He ain’t getting away this time!	这回他跑不掉了！
+Cars_Militia_React_Batman_Drop_Off_Attack_B_03	cars_militia_react_batman_drop_off_attack_b	民兵	It’s over, Batman!	结束了，蝙蝠侠！
+Cars_Militia_React_Batman_Drop_Off_Attack_C_01	cars_militia_react_batman_drop_off_attack_c	民兵	Batman sighted! Engage the target!	发现蝙蝠侠！攻击目标！
+Cars_Militia_React_Batman_Drop_Off_Attack_C_02	cars_militia_react_batman_drop_off_attack_c	民兵	Rush him! Go! Go!	冲上去！快！快！
+Cars_Militia_React_Batman_Drop_Off_Attack_D_01	cars_militia_react_batman_drop_off_attack_d	民兵	It’s Batman! Kill him!	是蝙蝠侠！杀了他！
+Cars_Militia_React_Batman_Drop_Off_Attack_D_02	cars_militia_react_batman_drop_off_attack_d	民兵	Shoot to kill!	格杀勿论！
+Cars_Militia_React_Batman_Roof_Takedown_A_01	cars_militia_react_batman_roof_takedown_a	民兵	What the hell is that?	那是什么鬼东西？
+Cars_Militia_React_Batman_Roof_Takedown_A_02	cars_militia_react_batman_roof_takedown_a	民兵	He’s on the roof! Shoot him!	他在车顶上！开枪打他！
+Cars_Militia_React_Batman_Roof_Takedown_B_01	cars_militia_react_batman_roof_takedown_b	民兵	Oh crap! What hit us?	糟了！什么东西撞了我们？
+Cars_Militia_React_Batman_Roof_Takedown_B_02	cars_militia_react_batman_roof_takedown_b	民兵	It’s Batman!	是蝙蝠侠！
+Cars_Militia_React_Batman_Roof_Takedown_C_01	cars_militia_react_batman_roof_takedown_c	民兵	He’s on the damn roof!	他在该死的车顶上！
+Cars_Militia_React_Batman_Roof_Takedown_C_02	cars_militia_react_batman_roof_takedown_c	民兵	Open fire!	开火！
+Cars_Militia_React_Batman_Roof_Takedown_D_01	cars_militia_react_batman_roof_takedown_d	民兵	He’s on the car!	他在车上！
+Cars_Militia_React_Batman_Roof_Takedown_D_02	cars_militia_react_batman_roof_takedown_d	民兵	Get rid of him!	把他弄下去！
+Cars_Militia_React_Batman_Run_Over_01	cars_militia_react_batman_run_over	民兵	There he is! Run him down!	他在那儿！撞死他！
+Cars_Militia_React_Batman_Run_Over_02	cars_militia_react_batman_run_over	民兵	It’s him! Run him down!	是他！撞死他！
+Cars_Militia_React_Batman_Run_Over_03	cars_militia_react_batman_run_over	民兵	Target sighted! Run him down!	发现目标！撞死他！
+Cars_Militia_React_Batman_Run_Over_04	cars_militia_react_batman_run_over	民兵	It’s Batman! Floor it!	是蝙蝠侠！油门踩到底！
+Cars_Militia_React_Batman_Run_Over_05	cars_militia_react_batman_run_over	民兵	It’s the Bat! Run him down!	是那只蝙蝠！撞死他！
+Cars_Militia_React_Batman_Run_Over_06	cars_militia_react_batman_run_over	民兵	It’s Batman! Put your foot down!	是蝙蝠侠！踩油门！
+Cars_Militia_React_Batman_Run_Over_07	cars_militia_react_batman_run_over	民兵	He’s on the road! Run him down!	他在路上！撞死他！
+Cars_Militia_React_Batman_Running_Scared_01	cars_militia_react_batman_running_scared	民兵	Get us out of here! Do not engage!	带我们离开这儿！不要交战！
+Cars_Militia_React_Batman_Running_Scared_02	cars_militia_react_batman_running_scared	民兵	He took ’em all out. We don’t have a chance.	他把他们全干掉了。我们没机会。
+Cars_Militia_React_Batman_Running_Scared_03	cars_militia_react_batman_running_scared	民兵	This isn’t good! Get us out of here! Drive!	情况不妙！带我们离开这儿！快开！
+Cars_Militia_React_Batman_Running_Scared_04	cars_militia_react_batman_running_scared	民兵	We don’t stand a chance. Get us out of here!	我们毫无胜算。带我们离开这儿！
+Cars_Militia_React_Batman_Running_Scared_05	cars_militia_react_batman_running_scared	民兵	He took ’em all out! Head back to HQ. Go! Go!	他把他们全干掉了！回总部。快！快！
+Cars_Militia_React_Batmobile_Being_Chased_A_01	cars_militia_react_batmobile_being_chased_a	民兵	Heads up, he’s tailing us!	注意，他在跟踪我们！
+Cars_Militia_React_Batmobile_Being_Chased_B_01	cars_militia_react_batmobile_being_chased_b	民兵	He’s tailing us! Get us back to HQ!	他在跟踪我们！回总部！
+Cars_Militia_React_Batmobile_Being_Chased_B_02	cars_militia_react_batmobile_being_chased_b	民兵	Call for back-up!	呼叫支援！
+Cars_Militia_React_Batmobile_Being_Chased_C_01	cars_militia_react_batmobile_being_chased_c	民兵	He’s coming for us! Drive! Drive!	他冲我们来了！快开！快开！
+Cars_Militia_React_Batmobile_Being_Chased_D_01	cars_militia_react_batmobile_being_chased_d	民兵	It’s the Bat! He’s on our tail!	是那只蝙蝠！他咬住我们了！
+Cars_Militia_React_Batmobile_Being_Chased_D_02	cars_militia_react_batmobile_being_chased_d	民兵	Punch it, get us back to HQ!	加速，回总部！
+Cars_Militia_React_Batmobile_Being_Chased_E_01	cars_militia_react_batmobile_being_chased_e	民兵	Someone’s tailing us!	有人在跟踪我们！
+Cars_Militia_React_Batmobile_Being_Chased_E_02	cars_militia_react_batmobile_being_chased_e	民兵	It’s him! Floor it!	是他！油门踩到底！
+Cars_Militia_React_Batmobile_Car_Destroyed_Battle_01	cars_militia_react_batmobile_car_destroyed_battle	民兵	Oh God, bail out!	天哪，跳车！
+Cars_Militia_React_Batmobile_Car_Destroyed_Battle_02	cars_militia_react_batmobile_car_destroyed_battle	民兵	Get out of the car! Go!	下车！快！
+Cars_Militia_React_Batmobile_Car_Destroyed_Battle_03	cars_militia_react_batmobile_car_destroyed_battle	民兵	Out of the car! Move!	快下车！动起来！
+Cars_Militia_React_Batmobile_Car_Destroyed_Pursuit_01	cars_militia_react_batmobile_car_destroyed_pursuit	民兵	Vehicle down. Move out! Go! Go!	车辆被毁。撤离！快！快！
+Cars_Militia_React_Batmobile_Car_Destroyed_Pursuit_02	cars_militia_react_batmobile_car_destroyed_pursuit	民兵	We’re out of action. Bail out!	咱们的车动不了了。跳车！
+Cars_Militia_React_Batmobile_Car_Destroyed_Pursuit_03	cars_militia_react_batmobile_car_destroyed_pursuit	民兵	Bail out! Let’s go!	跳车！走！
+Cars_Militia_React_Batmobile_Car_Destroyed_Run_Away_01	cars_militia_react_batmobile_car_destroyed_run_away	民兵	Run! Fall back!	快跑！后撤！
+Cars_Militia_React_Batmobile_Car_Destroyed_Run_Away_02	cars_militia_react_batmobile_car_destroyed_run_away	民兵	Run! Go! Go!	快跑！快！快！
+Cars_Militia_React_Batmobile_Car_Destroyed_Run_Away_03	cars_militia_react_batmobile_car_destroyed_run_away	民兵	Run!	快跑！
+Cars_Militia_React_Batmobile_Rammed_By_Bm_01	cars_militia_react_batmobile_rammed_by_bm	民兵	Ahh!	啊！
+Cars_Militia_React_Batmobile_Rammed_By_Bm_02	cars_militia_react_batmobile_rammed_by_bm	民兵	No!	不！
+Cars_Militia_React_Batmobile_Rammed_By_Bm_03	cars_militia_react_batmobile_rammed_by_bm	民兵	Damn it!	该死！
+Cars_Militia_React_Batmobile_Rammed_By_Bm_04	cars_militia_react_batmobile_rammed_by_bm	民兵	Get away from me!	离我远点！
+Cars_Militia_React_Batmobile_See_Bm_Drive_Away_A_01	cars_militia_react_batmobile_see_bm_drive_away_a	民兵	It’s Batman!	是蝙蝠侠！
+Cars_Militia_React_Batmobile_See_Bm_Drive_Away_A_02	cars_militia_react_batmobile_see_bm_drive_away_a	民兵	Turn around! Do not engage!	掉头！不要交战！
+Cars_Militia_React_Batmobile_See_Bm_Drive_Away_B_01	cars_militia_react_batmobile_see_bm_drive_away_b	民兵	Target sighted!	发现目标！
+Cars_Militia_React_Batmobile_See_Bm_Drive_Away_B_02	cars_militia_react_batmobile_see_bm_drive_away_b	民兵	Do not engage! Get us back to HQ. Go! Go!	不要交战！回总部。快！快！
+Cars_Militia_React_Batmobile_See_Bm_Drive_Away_C_01	cars_militia_react_batmobile_see_bm_drive_away_c	民兵	It’s him! Get us out of here!	是他！带我们离开这儿！
+Cars_Militia_React_Batmobile_See_Bm_Drive_Away_C_02	cars_militia_react_batmobile_see_bm_drive_away_c	民兵	Drive! Drive!	快开！快开！
+Cars_Militia_React_Batmobile_See_Bm_Drive_Away_D_01	cars_militia_react_batmobile_see_bm_drive_away_d	民兵	It’s him! Target sighted!	是他！发现目标！
+Cars_Militia_React_Batmobile_See_Bm_Drive_Away_D_02	cars_militia_react_batmobile_see_bm_drive_away_d	民兵	No way we can take down his car! Get back to base. Go!	我们打不过他那辆车！回基地。快！
+Cars_Militia_React_Batmobile_See_Bm_Drive_Away_E_01	cars_militia_react_batmobile_see_bm_drive_away_e	民兵	What the hell is that?	那是什么鬼东西？
+Cars_Militia_React_Batmobile_See_Bm_Drive_Away_E_02	cars_militia_react_batmobile_see_bm_drive_away_e	民兵	It’s him! Do not engage! Repeat: do not engage!	是他！不要交战！重复：不要交战！
+Cars_Militia_Road_Blocked_01	cars_militia_road_blocked	民兵	Road’s blocked! Turn around!	路堵死了！掉头！
+Cars_Militia_Road_Blocked_02	cars_militia_road_blocked	民兵	No way through! Back up.	过不去！倒车。
+Cars_Militia_Road_Blocked_03	cars_militia_road_blocked	民兵	Ah hell, no way through. Turn around.	见鬼，过不去。掉头。
+Cars_Militia_Road_Blocked_04	cars_militia_road_blocked	民兵	Back her up. The road’s blocked.	倒车。路堵死了。
+Cars_Militia_Road_Blocked_05	cars_militia_road_blocked	民兵	Back up. We’ll go around.	倒车。我们绕过去。
+Cars_Thugs_Cops_Batman_Stops_Chase_01	cars_thugs_cops_batman_stops_chase	警官	Batman just saved my ass! I’m heading back to base.	蝙蝠侠刚救了我一命！我这就回基地。
+Cars_Thugs_Cops_Batman_Stops_Chase_02	cars_thugs_cops_batman_stops_chase	警官	I got away! If you can hear me Batman, thanks!	我脱身了！蝙蝠侠，你要是听得见，谢了！
+Cars_Thugs_Cops_Batman_Stops_Chase_03	cars_thugs_cops_batman_stops_chase	警官	That was close. Batman’s got these guys!	好险。这些家伙交给蝙蝠侠了！
+Cars_Thugs_Cops_Batman_Stops_Chase_04	cars_thugs_cops_batman_stops_chase	警官	Ha, they’ll be sorry now!	哈，这下他们要后悔了！
+Cars_Thugs_Cops_Batman_Stops_Chase_05	cars_thugs_cops_batman_stops_chase	警官	Batman showed up! I’m getting outta here while the car’s still in one piece.	蝙蝠侠来了！趁车还没散架，我得赶紧离开这儿。
+Cars_Thugs_Cops_Batman_Stops_Pursuit_01	cars_thugs_cops_batman_stops_pursuit	警官	I’m backing off. Batman’s got this.	我撤了。这儿有蝙蝠侠。
+Cars_Thugs_Cops_Batman_Stops_Pursuit_02	cars_thugs_cops_batman_stops_pursuit	警官	Batman’s all over this. I’m heading back.	蝙蝠侠全包了。我回去了。
+Cars_Thugs_Cops_Batman_Stops_Pursuit_03	cars_thugs_cops_batman_stops_pursuit	警官	I’m letting Batman handle this, heading back to base.	这儿交给蝙蝠侠处理，我回基地。
+Cars_Thugs_Cops_Batman_Stops_Pursuit_04	cars_thugs_cops_batman_stops_pursuit	警官	These guys ain’t outrunning Batman!	这些家伙跑不过蝙蝠侠的！
+Cars_Thugs_Cops_Chasing_Cop_Car_01	cars_thugs_cops_chasing_cop_car	混混	C’mon, let’s run this pig off the freaking road!	来啊，把这条子给我挤下公路！
+Cars_Thugs_Cops_Chasing_Cop_Car_02	cars_thugs_cops_chasing_cop_car	混混	You can’t outrun us, pigs!	你们甩不掉我们的，条子！
+Cars_Thugs_Cops_Chasing_Cop_Car_03	cars_thugs_cops_chasing_cop_car	混混	Keep on him! Put your foot down!	咬住他！踩油门！
+Cars_Thugs_Cops_Chasing_Cop_Car_04	cars_thugs_cops_chasing_cop_car	混混	He’s getting away! Keep after him!	他要跑了！追上去！
+Cars_Thugs_Cops_Chasing_Cop_Car_05	cars_thugs_cops_chasing_cop_car	混混	Here piggy, piggy, piggy!	来呀，小猪，小猪，小猪！
+Cars_Thugs_Cops_Chasing_Cop_Car_06	cars_thugs_cops_chasing_cop_car	混混	Come on! Floor it! We can catch him!	快点！油门踩到底！咱们追得上他！
+Cars_Thugs_Cops_Chasing_Cop_Car_07	cars_thugs_cops_chasing_cop_car	混混	Where’s your backup now, huh?!	现在你的支援在哪儿呢，啊？！
+Cars_Thugs_Cops_Chasing_Cop_Car_08	cars_thugs_cops_chasing_cop_car	混混	The streets belong to us, pig!	街上是咱们的地盘，条子！
+Cars_Thugs_Cops_Chasing_Cop_Car_09	cars_thugs_cops_chasing_cop_car	混混	C’mon, floor it. Let’s run this pig off the road.	快点，油门踩到底。把这条子挤下公路。
+Cars_Thugs_Cops_Chasing_Cop_Car_10	cars_thugs_cops_chasing_cop_car	混混	Where you going, officer? You not gonna read me my rights?!	你去哪儿啊，警官？你不给我念念我的权利吗？！
+Cars_Thugs_Cops_Cops_Being_Chased_01	cars_thugs_cops_cops_being_chased	警官	Damn it, I can’t lose ’em!	该死，我甩不掉他们！
+Cars_Thugs_Cops_Cops_Being_Chased_02	cars_thugs_cops_cops_being_chased	警官	Damn psychos! They’re gonna kill me!	该死的疯子！他们要杀了我！
+Cars_Thugs_Cops_Cops_Being_Chased_03	cars_thugs_cops_cops_being_chased	警官	All units, please respond. I have hostiles in pursuit.	所有单位，请回话。有敌人在追我。
+Cars_Thugs_Cops_Cops_Being_Chased_04	cars_thugs_cops_cops_being_chased	警官	They’re gaining on me!	他们快追上我了！
+Cars_Thugs_Cops_Cops_Being_Chased_05	cars_thugs_cops_cops_being_chased	警官	They’re not giving up!	他们不肯罢休！
+Cars_Thugs_Cops_Cops_Being_Chased_06	cars_thugs_cops_cops_being_chased	警官	I need help here, anyone!	我需要帮忙，谁都行！
+Cars_Thugs_Cops_Cops_Being_Chased_07	cars_thugs_cops_cops_being_chased	警官	Where the hell’s back-up?!	支援到底在哪儿？！
+Cars_Thugs_Cops_Cops_Being_Chased_08	cars_thugs_cops_cops_being_chased	警官	Someone get these guys off me!	谁来帮我甩掉这些家伙！
+Cars_Thugs_Cops_Cops_In_Pursuit_01	cars_thugs_cops_cops_in_pursuit	警官	Still in pursuit, these guys ain’t giving up.	还在追，这些家伙不肯停。
+Cars_Thugs_Cops_Cops_In_Pursuit_02	cars_thugs_cops_cops_in_pursuit	警官	I’m not letting these animals get away!	我绝不会让这群畜生跑掉！
+Cars_Thugs_Cops_Cops_In_Pursuit_03	cars_thugs_cops_cops_in_pursuit	警官	All units, in pursuit of suspect vehicle. Need back-up.	所有单位，正在追捕嫌疑车辆。需要支援。
+Cars_Thugs_Cops_Cops_In_Pursuit_04	cars_thugs_cops_cops_in_pursuit	警官	They’re driving like maniacs!	他们开起车来像疯子！
+Cars_Thugs_Cops_Cops_In_Pursuit_05	cars_thugs_cops_cops_in_pursuit	警官	I can’t get near ’em!	我靠不近他们！
+Cars_Thugs_Cops_Cops_In_Pursuit_06	cars_thugs_cops_cops_in_pursuit	警官	These people need to be stopped!	必须拦住这些人！
+Cars_Thugs_Cops_Hit_By_Bat_01	cars_thugs_cops_hit_by_bat	警官	Hey, easy Batman!	嘿，轻点，蝙蝠侠！
+Cars_Thugs_Cops_Hit_By_Bat_02	cars_thugs_cops_hit_by_bat	警官	Whoa! Easy there buddy!	哇！轻点儿，伙计！
+Cars_Thugs_Cops_Hit_By_Bat_03	cars_thugs_cops_hit_by_bat	警官	Man, that thing’s heavy!	天哪，那东西可真重！
+Cars_Thugs_Cops_Hit_By_Bat_04	cars_thugs_cops_hit_by_bat	警官	These cars ain’t built for this!	这车可不是干这个用的！
+Cars_Thugs_Cops_Hit_By_Bat_05	cars_thugs_cops_hit_by_bat	警官	Geez!	天哪！
+Cars_Thugs_Cops_Hit_By_Bat_06	cars_thugs_cops_hit_by_bat	警官	What the hell?!	搞什么鬼？！
+Cars_Thugs_Cops_Swerve_Hit_01	cars_thugs_cops_swerve_hit	警官	Guys, I think I just ran Batman over.	各位，我好像刚把蝙蝠侠撞了。
+Cars_Thugs_Cops_Swerve_Hit_02	cars_thugs_cops_swerve_hit	警官	Please don’t let that be who I think it is.	千万别是我想的那个人。
+Cars_Thugs_Cops_Swerve_Hit_03	cars_thugs_cops_swerve_hit	警官	That didn’t sound like a speed bump.	听着可不像减速带。
+Cars_Thugs_Cops_Swerve_Miss_01	cars_thugs_cops_swerve_miss	警官	Guys, I almost hit Batman.	各位，我差点撞上蝙蝠侠。
+Cars_Thugs_Cops_Swerve_Miss_02	cars_thugs_cops_swerve_miss	警官	That was close.	好险。
+Cars_Thugs_Cops_Swerve_Miss_03	cars_thugs_cops_swerve_miss	警官	Was that Batman?	刚才那是蝙蝠侠吗？
+Cars_Thugs_Cops_Swerve_Miss_04	cars_thugs_cops_swerve_miss	警官	All units, Batman’s on foot, keep a look out.	所有单位，蝙蝠侠正在步行，留意一下。
+Cars_Thugs_React_Batman_Drop_Off_Attack_A_01	cars_thugs_react_batman_drop_off_attack_a	混混	There he is! Get him!	他在那儿！抓住他！
+Cars_Thugs_React_Batman_Drop_Off_Attack_A_02	cars_thugs_react_batman_drop_off_attack_a	混混	Gonna have some fun with you, Batman!	要跟你好好玩玩了，蝙蝠侠！
+Cars_Thugs_React_Batman_Drop_Off_Attack_A_03	cars_thugs_react_batman_drop_off_attack_a	混混	Smash his face in!	砸烂他的脸！
+Cars_Thugs_React_Batman_Drop_Off_Attack_B_01	cars_thugs_react_batman_drop_off_attack_b	混混	There he is! Get after him!	他在那儿！追上去！
+Cars_Thugs_React_Batman_Drop_Off_Attack_B_02	cars_thugs_react_batman_drop_off_attack_b	混混	Say goodnight, Batman!	说晚安吧，蝙蝠侠！
+Cars_Thugs_React_Batman_Drop_Off_Attack_B_03	cars_thugs_react_batman_drop_off_attack_b	混混	We’re gonna mess you up!	咱们要把你揍得稀巴烂！
+Cars_Thugs_React_Batman_Drop_Off_Attack_C_01	cars_thugs_react_batman_drop_off_attack_c	混混	It’s the Bat! Get after him!	是那只蝙蝠！追上去！
+Cars_Thugs_React_Batman_Drop_Off_Attack_C_02	cars_thugs_react_batman_drop_off_attack_c	混混	You’re goin’ down, Batman!	你完蛋了，蝙蝠侠！
+Cars_Thugs_React_Batman_Drop_Off_Attack_D_01	cars_thugs_react_batman_drop_off_attack_d	混混	It’s Batman! Get after him! Go!	是蝙蝠侠！追上去！快！
+Cars_Thugs_React_Batman_Drop_Off_Attack_D_02	cars_thugs_react_batman_drop_off_attack_d	混混	I’ve been waiting for a shot at you, Batman.	我早就等着收拾你的机会了，蝙蝠侠。
+Cars_Thugs_React_Batman_Roof_Takedown_A_01	cars_thugs_react_batman_roof_takedown_a	混混	What the hell? He’s on the roof!	搞什么鬼？他在车顶上！
+Cars_Thugs_React_Batman_Roof_Takedown_A_02	cars_thugs_react_batman_roof_takedown_a	混混	Shake him off!	把他甩下去！
+Cars_Thugs_React_Batman_Roof_Takedown_B_01	cars_thugs_react_batman_roof_takedown_b	混混	It’s the Bat! He’s on the freaking roof!	是那只蝙蝠！他在他妈的车顶上！
+Cars_Thugs_React_Batman_Roof_Takedown_B_02	cars_thugs_react_batman_roof_takedown_b	混混	Get rid of him!	把他弄下去！
+Cars_Thugs_React_Batman_Roof_Takedown_C_01	cars_thugs_react_batman_roof_takedown_c	混混	What the hell is that?	那是什么鬼东西？
+Cars_Thugs_React_Batman_Roof_Takedown_C_02	cars_thugs_react_batman_roof_takedown_c	混混	It’s Batman! He’s on the roof!	是蝙蝠侠！他在车顶上！
+Cars_Thugs_React_Batman_Roof_Takedown_C_03	cars_thugs_react_batman_roof_takedown_c	混混	No!	不！
+Cars_Thugs_React_Batman_Roof_Takedown_D_01	cars_thugs_react_batman_roof_takedown_d	混混	He’s on the damn roof!	他在该死的车顶上！
+Cars_Thugs_React_Batman_Roof_Takedown_D_02	cars_thugs_react_batman_roof_takedown_d	混混	Hit the brakes!	踩刹车！
+Cars_Thugs_React_Batman_Roof_Takedown_E_01	cars_thugs_react_batman_roof_takedown_e	混混	The Bat just landed on us!	那只蝙蝠落到咱们车上了！
+Cars_Thugs_React_Batman_Roof_Takedown_E_02	cars_thugs_react_batman_roof_takedown_e	混混	Step on it!	加速！
+Cars_Thugs_React_Batman_Run_Over_01	cars_thugs_react_batman_run_over	混混	There he is! Run him down!	他在那儿！撞死他！
+Cars_Thugs_React_Batman_Run_Over_02	cars_thugs_react_batman_run_over	混混	Floor it! Run him down!	油门踩到底！撞死他！
+Cars_Thugs_React_Batman_Run_Over_03	cars_thugs_react_batman_run_over	混混	There he is! Hit him!	他在那儿！撞他！
+Cars_Thugs_React_Batman_Run_Over_04	cars_thugs_react_batman_run_over	混混	Run that freak down!	撞死那个怪胎！
+Cars_Thugs_React_Batman_Run_Over_05	cars_thugs_react_batman_run_over	混混	It’s the Bat! Run him down!	是那只蝙蝠！撞死他！
+Cars_Thugs_React_Batman_Run_Over_06	cars_thugs_react_batman_run_over	混混	It’s Batman! Put your foot down! Smash him!	是蝙蝠侠！踩油门！撞烂他！
+Cars_Thugs_React_Batman_Run_Over_07	cars_thugs_react_batman_run_over	混混	You’re gonna be roadkill, Batman!	你要变成路上的死耗子了，蝙蝠侠！
+Cars_Thugs_React_Batman_Running_Scared_01	cars_thugs_react_batman_running_scared	混混	Jeez, he took ’em all out. Get out of here! Drive!	天哪，他把他们全干掉了。离开这儿！快开！
+Cars_Thugs_React_Batman_Running_Scared_02	cars_thugs_react_batman_running_scared	混混	Forget it, he kicked their asses! Drive! Drive!	算了吧，他把他们全揍趴了！快开！快开！
+Cars_Thugs_React_Batman_Running_Scared_03	cars_thugs_react_batman_running_scared	混混	This is bad! Get us out of here! Drive!	糟了！带咱们离开这儿！快开！
+Cars_Thugs_React_Batman_Running_Scared_04	cars_thugs_react_batman_running_scared	混混	This doesn’t look good. Let’s get out of here!	看着不妙。咱们离开这儿！
+Cars_Thugs_React_Batman_Running_Scared_05	cars_thugs_react_batman_running_scared	混混	He took ’em all out! Drive!	他把他们全干掉了！快开！
+Cars_Thugs_React_Batmobile_Being_Chased_A_01	cars_thugs_react_batmobile_being_chased_a	混混	Oh God, what’s he doing? What’s he doing?	天哪，他在干什么？他在干什么？
+Cars_Thugs_React_Batmobile_Being_Chased_A_02	cars_thugs_react_batmobile_being_chased_a	混混	He’s tailing us! Keep driving!	他在跟踪咱们！接着开！
+Cars_Thugs_React_Batmobile_Being_Chased_B_01	cars_thugs_react_batmobile_being_chased_b	混混	Oh crap, he’s coming after us!	糟了，他追咱们来了！
+Cars_Thugs_React_Batmobile_Being_Chased_B_02	cars_thugs_react_batmobile_being_chased_b	混混	Floor it!	油门踩到底！
+Cars_Thugs_React_Batmobile_Being_Chased_C_01	cars_thugs_react_batmobile_being_chased_c	混混	What the… it’s the Bat! He’s tailing us!	搞什么……是那只蝙蝠！他在跟踪咱们！
+Cars_Thugs_React_Batmobile_Being_Chased_C_02	cars_thugs_react_batmobile_being_chased_c	混混	Put your foot down! Go!	踩油门！快！
+Cars_Thugs_React_Batmobile_Being_Chased_D_01	cars_thugs_react_batmobile_being_chased_d	混混	He’s on our tail! Outrun that thing!	他咬住咱们了！甩开那东西！
+Cars_Thugs_React_Batmobile_Being_Chased_D_02	cars_thugs_react_batmobile_being_chased_d	混混	Come on, lose him!	快点，甩掉他！
+Cars_Thugs_React_Batmobile_Being_Chased_E_01	cars_thugs_react_batmobile_being_chased_e	混混	Jeez, he’s coming after us!	天哪，他追咱们来了！
+Cars_Thugs_React_Batmobile_Being_Chased_E_02	cars_thugs_react_batmobile_being_chased_e	混混	Floor it! Get us out of here!	油门踩到底！带咱们离开这儿！
+Cars_Thugs_React_Batmobile_Car_Destroyed_Battle_01	cars_thugs_react_batmobile_car_destroyed_battle	混混	Get out! Get the hell out!	下车！快他妈下车！
+Cars_Thugs_React_Batmobile_Car_Destroyed_Battle_02	cars_thugs_react_batmobile_car_destroyed_battle	混混	Oh God! He’s crushing the car!	天哪！他要把车压扁了！
+Cars_Thugs_React_Batmobile_Car_Destroyed_Battle_03	cars_thugs_react_batmobile_car_destroyed_battle	混混	Get out of the car! Move!	快下车！动起来！
+Cars_Thugs_React_Batmobile_Car_Destroyed_Pursuit_01	cars_thugs_react_batmobile_car_destroyed_pursuit	混混	Damn it! Get out! Go!	该死！下车！快！
+Cars_Thugs_React_Batmobile_Car_Destroyed_Pursuit_02	cars_thugs_react_batmobile_car_destroyed_pursuit	混混	Bail out. Go! Go!	跳车。快！快！
+Cars_Thugs_React_Batmobile_Car_Destroyed_Pursuit_03	cars_thugs_react_batmobile_car_destroyed_pursuit	混混	Get out of here!	离开这儿！
+Cars_Thugs_React_Batmobile_Car_Destroyed_Run_Away_01	cars_thugs_react_batmobile_car_destroyed_run_away	混混	Run! Get away from him!	快跑！离他远点！
+Cars_Thugs_React_Batmobile_Car_Destroyed_Run_Away_02	cars_thugs_react_batmobile_car_destroyed_run_away	混混	Run! Go! Go!	快跑！快！快！
+Cars_Thugs_React_Batmobile_Car_Destroyed_Run_Away_03	cars_thugs_react_batmobile_car_destroyed_run_away	混混	Run!	快跑！
+Cars_Thugs_React_Batmobile_Rammed_By_Bm_01	cars_thugs_react_batmobile_rammed_by_bm	混混	Ahh!	啊！
+Cars_Thugs_React_Batmobile_Rammed_By_Bm_02	cars_thugs_react_batmobile_rammed_by_bm	混混	No!	不！
+Cars_Thugs_React_Batmobile_Rammed_By_Bm_03	cars_thugs_react_batmobile_rammed_by_bm	混混	Damn it!	该死！
+Cars_Thugs_React_Batmobile_Rammed_By_Bm_04	cars_thugs_react_batmobile_rammed_by_bm	混混	Get away from me!	离我远点！
+Cars_Thugs_React_Batmobile_See_Bm_Drive_Away_A_01	cars_thugs_react_batmobile_see_bm_drive_away_a	混混	The hell is that thing?	那是什么鬼玩意儿？
+Cars_Thugs_React_Batmobile_See_Bm_Drive_Away_A_02	cars_thugs_react_batmobile_see_bm_drive_away_a	混混	It’s the Bat! Turn around! Go! Go!	是那只蝙蝠！掉头！快！快！
+Cars_Thugs_React_Batmobile_See_Bm_Drive_Away_B_01	cars_thugs_react_batmobile_see_bm_drive_away_b	混混	Oh crap!	糟了！
+Cars_Thugs_React_Batmobile_See_Bm_Drive_Away_B_02	cars_thugs_react_batmobile_see_bm_drive_away_b	混混	It’s Batman. Get us out of here!	是蝙蝠侠。带咱们离开这儿！
+Cars_Thugs_React_Batmobile_See_Bm_Drive_Away_C_01	cars_thugs_react_batmobile_see_bm_drive_away_c	混混	Back up, it’s the Bat!	倒车，是那只蝙蝠！
+Cars_Thugs_React_Batmobile_See_Bm_Drive_Away_C_02	cars_thugs_react_batmobile_see_bm_drive_away_c	混混	Drive! Drive!	快开！快开！
+Cars_Thugs_React_Batmobile_See_Bm_Drive_Away_D_01	cars_thugs_react_batmobile_see_bm_drive_away_d	混混	It’s Batman! He’s got a friggin tank!	是蝙蝠侠！他有辆他妈的坦克！
+Cars_Thugs_React_Batmobile_See_Bm_Drive_Away_D_02	cars_thugs_react_batmobile_see_bm_drive_away_d	混混	Oh God. Get us out of here!	天哪。带咱们离开这儿！
+Cars_Thugs_React_Batmobile_See_Bm_Drive_Away_E_01	cars_thugs_react_batmobile_see_bm_drive_away_e	混混	That what I think it is?	那是我想的那个东西吗？
+Cars_Thugs_React_Batmobile_See_Bm_Drive_Away_E_02	cars_thugs_react_batmobile_see_bm_drive_away_e	混混	It’s Batman. Step on it!	是蝙蝠侠。加速！
+Cars_Thugs_React_Batmobile_See_Bm_Drive_Away_F_01	cars_thugs_react_batmobile_see_bm_drive_away_f	混混	That thing’ll flatten us, move!	那东西会把咱们压扁的，快走！
+Cars_Thugs_React_Batmobile_See_Bm_Drive_Away_F_02	cars_thugs_react_batmobile_see_bm_drive_away_f	混混	I’m going!	我在开呢！
+Cars_Thugs_React_Batmobile_See_Bm_Drive_Away_G_01	cars_thugs_react_batmobile_see_bm_drive_away_g	混混	You seen what that thing does to cars?!	你见过那东西怎么收拾汽车吗？！
+Cars_Thugs_React_Batmobile_See_Bm_Drive_Away_G_02	cars_thugs_react_batmobile_see_bm_drive_away_g	混混	I ain’t staying to find out!	我可不想留下来见识！
+Cars_Thugs_React_Batmobile_See_Bm_Drive_Away_H_01	cars_thugs_react_batmobile_see_bm_drive_away_h	混混	Oh man, it’s him!	天哪，是他！
+Cars_Thugs_React_Batmobile_See_Bm_Drive_Away_H_02	cars_thugs_react_batmobile_see_bm_drive_away_h	混混	Don’t worry he ain’t catching us!	别担心，他追不上咱们！
+Cars_Thugs_React_Batmobile_See_Bm_Drive_Away_I_01	cars_thugs_react_batmobile_see_bm_drive_away_i	混混	Back up, he’s gonna get us!	倒车，他要抓住咱们了！
+Cars_Thugs_React_Batmobile_See_Bm_Drive_Away_I_02	cars_thugs_react_batmobile_see_bm_drive_away_i	混混	No chance!	没门！
+Cars_Thugs_React_Batmobile_See_Bm_Drive_Away_J_01	cars_thugs_react_batmobile_see_bm_drive_away_j	混混	Nice driving, idiot, he’s right there!	开得真好，白痴，他就在那儿！
+Cars_Thugs_React_Batmobile_See_Bm_Drive_Away_J_02	cars_thugs_react_batmobile_see_bm_drive_away_j	混混	You wanna take the wheel?!	要不你来开？！
+Cars_Thugs_React_Batmobile_See_Bm_Drive_Away_J_03	cars_thugs_react_batmobile_see_bm_drive_away_j	混混	Just go!	快走就是了！
+Cars_Thugs_Riots_Arriving_A_01	cars_thugs_riots_arriving_a	混混	Everybody out! Let’s smash this place up!	所有人下车！把这地方砸个稀巴烂！
+Cars_Thugs_Riots_Arriving_B_01	cars_thugs_riots_arriving_b	混混	Alright, we’re here. Let’s get this party started.	好了，到了。派对开始吧。
+Cars_Thugs_Riots_Arriving_C_01	cars_thugs_riots_arriving_c	混混	OK, it’s on! Out of the car, let’s go!	好，开打了！下车，走！
+Cars_Thugs_Riots_Arriving_D_01	cars_thugs_riots_arriving_d	混混	Looks like we’re just in time.	看来咱们来得正是时候。
+Cars_Thugs_Road_Blocked_01	cars_thugs_road_blocked	混混	Road’s blocked! Turn around!	路堵死了！掉头！
+Cars_Thugs_Road_Blocked_02	cars_thugs_road_blocked	混混	Back up. There’s no way through.	倒车。过不去。
+Cars_Thugs_Road_Blocked_03	cars_thugs_road_blocked	混混	No way through. Turn around.	过不去。掉头。
+Cars_Thugs_Road_Blocked_04	cars_thugs_road_blocked	混混	Back her up. The road’s blocked.	倒车。路堵死了。
+Cars_Thugs_Road_Blocked_05	cars_thugs_road_blocked	混混	No way we’re getting through there. Back up.	那儿咱们绝对过不去。倒车。
+Cars_Thugs_Roaming_Conversations_Ch01_G_01	cars_thugs_roaming_conversations_ch01_g	混混	Keep a look out for the Bat!	留神那只蝙蝠！
+Cars_Thugs_Roaming_Conversations_Ch01_G_02	cars_thugs_roaming_conversations_ch01_g	混混	Gee, thanks!	哎哟，多谢提醒！
+Cars_Thugs_Roaming_Conversations_Ch01_G_03	cars_thugs_roaming_conversations_ch01_g	混混	Just saying.	说说而已嘛。
+Cars_Thugs_Roaming_Conversations_Ch01_I_01	cars_thugs_roaming_conversations_ch01_i	混混	I saw the Bat-car round here somewhere.	我在这附近看见蝙蝠车了。
+Cars_Thugs_Roaming_Conversations_Ch01_I_02	cars_thugs_roaming_conversations_ch01_i	混混	Damn freak and his toys!	该死的怪胎，还有他那些玩具！
+Cars_Thugs_Roaming_Conversations_Ch03_B_01	cars_thugs_roaming_conversations_ch03_b	混混	I hear Penguins movin’ stuff through the city.	我听说企鹅人在城里运货。
+Cars_Thugs_Roaming_Conversations_Ch03_B_02	cars_thugs_roaming_conversations_ch03_b	混混	What kinda stuff?	什么货？
+Cars_Thugs_Roaming_Conversations_Ch03_B_03	cars_thugs_roaming_conversations_ch03_b	混混	Guns. Keep an eye out.	枪。留意着点。
+Cars_Thugs_Roaming_Conversations_Ch03_E_01	cars_thugs_roaming_conversations_ch03_e	混混	I’m telling you, it was left!	我告诉你，刚才该往左！
+Cars_Thugs_Roaming_Conversations_Ch03_E_02	cars_thugs_roaming_conversations_ch03_e	混混	Nah it was right. I’m sure it was right.	不对，是往右。我敢肯定是往右。
+Cars_Thugs_Roaming_Conversations_Ch03_E_03	cars_thugs_roaming_conversations_ch03_e	混混	Well why aren’t we there, then? Dumbass?	那咱们怎么还没到？蠢货？
+Cars_Thugs_Roaming_Conversations_Ch03_F_01	cars_thugs_roaming_conversations_ch03_f	混混	There’s friggin’ tanks everywhere!	到处都是他妈的坦克！
+Cars_Thugs_Roaming_Conversations_Ch03_F_02	cars_thugs_roaming_conversations_ch03_f	混混	Tell me about it.	可不是嘛。
+Cars_Thugs_Roaming_Conversations_Ch03_H_01	cars_thugs_roaming_conversations_ch03_h	混混	We should head over to the movie studios, I wanna beat on some flame-heads!	咱们该去电影制片厂那边，我想揍几个救火佬！
+Cars_Thugs_Roaming_Conversations_Ch03_H_02	cars_thugs_roaming_conversations_ch03_h	混混	Nah, that’s no fun. I wanna challenge.	算了，那没意思。我想要点挑战。
+Cars_Thugs_Roaming_Conversations_Ch03_I_01	cars_thugs_roaming_conversations_ch03_i	混混	The Bat-car ain’t just a car, man.	蝙蝠车可不只是辆车，老兄。
+Cars_Thugs_Roaming_Conversations_Ch03_I_02	cars_thugs_roaming_conversations_ch03_i	混混	How come?	怎么说？
+Cars_Thugs_Roaming_Conversations_Ch03_I_03	cars_thugs_roaming_conversations_ch03_i	混混	It’s got guns… big ones!	它有炮……大家伙！
+Cars_Thugs_Roaming_Conversations_Ch03_J_01	cars_thugs_roaming_conversations_ch03_j	混混	Where’s Penguin got his stash?	企鹅人把货藏在哪儿了？
+Cars_Thugs_Roaming_Conversations_Ch03_J_02	cars_thugs_roaming_conversations_ch03_j	混混	I ain’t sure.	我不确定。
+Cars_Thugs_Roaming_Conversations_Ch03_J_03	cars_thugs_roaming_conversations_ch03_j	混混	We need us some guns!	咱们得弄几把枪！
+Cars_Thugs_Roaming_Conversations_Ch05_D_01	cars_thugs_roaming_conversations_ch05_d	混混	Man, there’s more tanks than ever.	天哪，坦克比之前还多。
+Cars_Thugs_Roaming_Conversations_Ch05_D_02	cars_thugs_roaming_conversations_ch05_d	混混	Just stay out of their way, ok?	别挡它们的道就是了，行吗？
+Cars_Thugs_Roaming_Conversations_Ch05_G_01	cars_thugs_roaming_conversations_ch05_g	混混	I hear Ivy got let outta the slammer!	我听说毒藤女从牢里放出来了！
+Cars_Thugs_Roaming_Conversations_Ch05_G_02	cars_thugs_roaming_conversations_ch05_g	混混	Great! Another freak to deal with!	好极了！又多一个怪胎要对付！
+Cars_Thugs_Roaming_Conversations_Ch05_H_01	cars_thugs_roaming_conversations_ch05_h	混混	Where is it?	在哪儿啊？
+Cars_Thugs_Roaming_Conversations_Ch05_H_02	cars_thugs_roaming_conversations_ch05_h	混混	I know it’s up around here somewhere.	我知道就在这附近什么地方。
+Cars_Thugs_Roaming_Conversations_Ch05_H_03	cars_thugs_roaming_conversations_ch05_h	混混	This is the last time I follow your directions!	我再也不听你指路了！
+Cars_Thugs_Roaming_Conversations_Ch05_I_01	cars_thugs_roaming_conversations_ch05_i	混混	Two-Face ain’t gonna like it if we’re late.	咱们要是迟到，双面人可不会高兴。
+Cars_Thugs_Roaming_Conversations_Ch05_I_02	cars_thugs_roaming_conversations_ch05_i	混混	I can’t remember which bank it is.	我记不起来是哪家银行了。
+Cars_Thugs_Roaming_Conversations_Ch05_I_03	cars_thugs_roaming_conversations_ch05_i	混混	You idiot!	你这白痴！
+Cars_Thugs_Roaming_Conversations_Ch05_J_01	cars_thugs_roaming_conversations_ch05_j	混混	I wonder what’s up with the Bat?	不知道那只蝙蝠怎么了？
+Cars_Thugs_Roaming_Conversations_Ch05_J_02	cars_thugs_roaming_conversations_ch05_j	混混	Yeah, not his lucky night, is it?!	是啊，今晚他可不走运，对吧？！
+Cars_Thugs_Roaming_Conversations_Ch05_J_03	cars_thugs_roaming_conversations_ch05_j	混混	My heart bleeds.	我可真心疼他。
+Cars_Thugs_Roaming_Conversations_Ch07_B_01	cars_thugs_roaming_conversations_ch07_b	混混	Let’s go see Ivy’s plants!	咱们去看毒藤女的植物！
+Cars_Thugs_Roaming_Conversations_Ch07_B_02	cars_thugs_roaming_conversations_ch07_b	混混	Nah, I wanna see the blown up chemical factory!	不要，我想看炸掉的化工厂！
+Cars_Thugs_Roaming_Conversations_Ch07_B_03	cars_thugs_roaming_conversations_ch07_b	混混	Screw you, it’s my turn to choose!	去你的，这回轮到我选了！
+Cars_Thugs_Roaming_Conversations_Ch07_H_01	cars_thugs_roaming_conversations_ch07_h	混混	Let’s try and find one!	咱们去找一个看看！
+Cars_Thugs_Roaming_Conversations_Ch07_H_02	cars_thugs_roaming_conversations_ch07_h	混混	You’re sick in the head.	你脑子有病。
+Cars_Thugs_Roaming_Conversations_Ch07_H_03	cars_thugs_roaming_conversations_ch07_h	混混	I ain’t never seen a sacrifice before.	我还从没见过献祭呢。
+Cars_Thugs_Roaming_Conversations_Ch09_C_01	cars_thugs_roaming_conversations_ch09_c	混混	GCPD got attacked? Let’s go see.	GCPD被袭击了？咱们去看看。
+Cars_Thugs_Roaming_Conversations_Ch09_C_02	cars_thugs_roaming_conversations_ch09_c	混混	Nah, militia went for the pigs but Batman saved their bacon.	算了，民兵去宰那群猪，可蝙蝠侠保住了他们的猪命。
+Cars_Thugs_Roaming_Conversations_Ch09_E_01	cars_thugs_roaming_conversations_ch09_e	混混	You know, I’ve had a fun night.	你知道吗，今晚我过得挺开心。
+Cars_Thugs_Roaming_Conversations_Ch09_E_02	cars_thugs_roaming_conversations_ch09_e	混混	Me too, buddy. Let’s go on a road trip some time.	我也是，伙计。改天咱们开车去兜一圈远的。
+Cars_Thugs_Roaming_Conversations_Ch09_F_01	cars_thugs_roaming_conversations_ch09_f	混混	Where the hell has Scarecrow gone?	稻草人到底跑哪儿去了？
+Cars_Thugs_Roaming_Conversations_Ch09_F_02	cars_thugs_roaming_conversations_ch09_f	混混	Who knows! I say we have some fun while we can!	谁知道！要我说，趁还能玩，咱们好好玩！
+Cars_Thugs_Roaming_Conversations_Ch09_F_03	cars_thugs_roaming_conversations_ch09_f	混混	I like your thinking.	我喜欢你的想法。
+Cars_Thugs_Roaming_Conversations_Ch09_I_01	cars_thugs_roaming_conversations_ch09_i	混混	Let’s go kill some cops!	咱们去杀几个警察！
+Cars_Thugs_Roaming_Conversations_Ch09_I_02	cars_thugs_roaming_conversations_ch09_i	混混	That’s the smartest thing you’ve said all night!	这是你今晚说过的最聪明的话！
+Cars_Thugs_Roaming_Conversations_Ch09_I_03	cars_thugs_roaming_conversations_ch09_i	混混	Thanks!	谢了！
+Cars_Thugs_Roaming_One_Shots_Ch03_Riotthug_1_01	cars_thugs_roaming_one_shots_ch03_riotthug_1	混混	Riddler’s got Catwoman. Good. That little thief clawed off half my face in Arkham City.	谜语人抓了猫女。好。在阿卡姆之城，那小贼抓掉了我半张脸。
+Cars_Thugs_Roaming_One_Shots_Ch03_Riotthug_1_02	cars_thugs_roaming_one_shots_ch03_riotthug_1	混混	Arkham Knight? Yeah, that’s just what Gotham needs. Another guy in a mask.	阿卡姆骑士？是啊，哥谭就缺这个。又一个戴面具的家伙。
+Cars_Thugs_Roaming_One_Shots_Ch03_Riotthug_1_03	cars_thugs_roaming_one_shots_ch03_riotthug_1	混混	Scarecrow took Commissioner Gordon’s kid? That’s pretty cold, you ask me.	稻草人抓了戈登局长的孩子？要我说，真够冷血的。
+Cars_Thugs_Roaming_One_Shots_Ch03_Riotthug_1_05	cars_thugs_roaming_one_shots_ch03_riotthug_1	混混	Let’s go see the blown up factory! Come on.	咱们去看那座炸掉的工厂！走啊。
+Cars_Thugs_Roaming_One_Shots_Ch03_Riotthug_1_06	cars_thugs_roaming_one_shots_ch03_riotthug_1	混混	So Batman saved the day at ACE Chem? Good for him. More looting for us!	这么说，蝙蝠侠在ACE化工厂力挽狂澜？真有他的。咱们又有更多东西可抢了！
+Cars_Thugs_Roaming_One_Shots_Ch03_Riotthug_1_08	cars_thugs_roaming_one_shots_ch03_riotthug_1	混混	Y’hear about Ivy? She’s barely back in Gotham before Batman locks her up.	听说毒藤女的事了吗？她刚回哥谭，就被蝙蝠侠关起来了。
+Cars_Thugs_Roaming_One_Shots_Ch03_Riotthug_1_09	cars_thugs_roaming_one_shots_ch03_riotthug_1	混混	So what, we under occupation now? It’s not right!	怎么着，咱们现在是被占领了？这不对！
+Cars_Thugs_Roaming_One_Shots_Ch03_Riotthug_1_10	cars_thugs_roaming_one_shots_ch03_riotthug_1	混混	I think I saw a bomb in the road. Think we should’ve got out when we had the chance.	我好像看见路上有颗炸弹。你说，咱们是不是早该趁有机会的时候出城？
+Cars_Thugs_Roaming_One_Shots_Ch03_Riotthug_2_01	cars_thugs_roaming_one_shots_ch03_riotthug_2	混混	I think Riddler’s gonna kill Batman AND Catwoman tonight. Maybe he really is a genius!?	我看谜语人今晚要把蝙蝠侠“和”猫女都杀了。没准他真是个天才？！
+Cars_Thugs_Roaming_One_Shots_Ch03_Riotthug_2_02	cars_thugs_roaming_one_shots_ch03_riotthug_2	混混	Nah, Penguin’s parents were Gotham royalty. He got the accent at school. IF it’s for real, anyway.	不是，企鹅人的爸妈是哥谭的名门望族。他那口音是在学校学的。前提是那口音“不是”装的。
+Cars_Thugs_Roaming_One_Shots_Ch03_Riotthug_2_03	cars_thugs_roaming_one_shots_ch03_riotthug_2	混混	Have you seen Batman’s new suit? It’s weird, a lot more batlike than before.	你看见蝙蝠侠的新战衣了吗？真怪，比以前像蝙蝠多了。
+Cars_Thugs_Roaming_One_Shots_Ch03_Riotthug_2_04	cars_thugs_roaming_one_shots_ch03_riotthug_2	混混	I liked Batman’s old car, you know, it had a kinda retro, classic car thing going on. Didn’t turn into a freaking tank, either.	我喜欢蝙蝠侠以前那辆车，你懂的，有点复古，老爷车的味道。也不会变成他妈的坦克。
+Cars_Thugs_Roaming_One_Shots_Ch03_Riotthug_2_05	cars_thugs_roaming_one_shots_ch03_riotthug_2	混混	That freaking bat-tank fires non-lethal rounds. It’s like getting punched by an angry gorilla.	那辆他妈的蝙蝠坦克，打的是非致命弹。就像挨了发怒的大猩猩一拳。
+Cars_Thugs_Roaming_One_Shots_Ch03_Riotthug_2_06	cars_thugs_roaming_one_shots_ch03_riotthug_2	混混	Nightwing’s in town? I left Blüdhaven to get away from that punk!	夜翼在城里？我离开布鲁德海文，就是为了躲那臭小子！
+Cars_Thugs_Roaming_One_Shots_Ch03_Riotthug_2_09	cars_thugs_roaming_one_shots_ch03_riotthug_2	混混	Look would you just shut up about it? You’d scream too if you thought you saw the Bat.	喂，你别再提那事了行不行？你要是以为看见了那只蝙蝠，也会尖叫的。
+Cars_Thugs_Roaming_One_Shots_Ch03_Riotthug_2_10	cars_thugs_roaming_one_shots_ch03_riotthug_2	混混	Man, this whole city’s a mess. We need Joker back, he’d get everybody in line.	唉，这整座城都乱套了。咱们需要小丑回来，他能让大家都守规矩。
+Cars_Thugs_Roaming_One_Shots_Ch03_Riotthug_3_01	cars_thugs_roaming_one_shots_ch03_riotthug_3	混混	What’s Riddler want Catwoman for anyway? I thought he was all about the Bat?	谜语人抓猫女到底要干什么？我还以为他满脑子都是那只蝙蝠呢？
+Cars_Thugs_Roaming_One_Shots_Ch03_Riotthug_3_02	cars_thugs_roaming_one_shots_ch03_riotthug_3	混混	Look at this: bombs on the streets, guns on the buildings. Where’d these militia boys come from?	你看看：街上有炸弹，楼上有枪炮。这帮民兵是从哪儿冒出来的？
+Cars_Thugs_Roaming_One_Shots_Ch03_Riotthug_3_03	cars_thugs_roaming_one_shots_ch03_riotthug_3	混混	Gordon’s daughter got grabbed? I hate that pig as much as the next guy but that ain’t right.	戈登的女儿被抓了？我跟别人一样恨那个条子，可这么干不对。
+Cars_Thugs_Roaming_One_Shots_Ch03_Riotthug_3_04	cars_thugs_roaming_one_shots_ch03_riotthug_3	混混	Best Halloween ever! Let’s go to the department store and loot some costumes.	有史以来最棒的万圣节！咱们去百货商店抢几套服装吧。
+Cars_Thugs_Roaming_One_Shots_Ch03_Riotthug_3_05	cars_thugs_roaming_one_shots_ch03_riotthug_3	混混	Some freak’s chaining up dead bodies. Sounds pretty nasty. Let’s go see!	有个怪胎在用链子锁尸体。听着真恶心。咱们去看看！
+Cars_Thugs_Roaming_One_Shots_Ch03_Riotthug_3_06	cars_thugs_roaming_one_shots_ch03_riotthug_3	混混	Arkham Knight? Huh, I was in Arkham City and I’ve never heard of him.	阿卡姆骑士？哼，我在阿卡姆之城待过，可从来没听说过他。
+Cars_Thugs_Roaming_One_Shots_Ch03_Riotthug_4_01	cars_thugs_roaming_one_shots_ch03_riotthug_4	混混	Burning Bat symbols?! What is that, like some kinda SOS or something?	燃烧的蝙蝠标记？！那算什么，求救信号之类的？
+Cars_Thugs_Roaming_One_Shots_Ch03_Riotthug_4_03	cars_thugs_roaming_one_shots_ch03_riotthug_4	混混	You said your were getting the smokes, that’s whole reason we raided that damn place!	你说你去拿烟的，咱们抢那破地方就是为了这个！
+Cars_Thugs_Roaming_One_Shots_Ch03_Riotthug_4_05	cars_thugs_roaming_one_shots_ch03_riotthug_4	混混	Be careful, the Bat’s got a cannon on his car, he’s kicking ass!	当心，那只蝙蝠的车上有大炮，见谁揍谁！
+Cars_Thugs_Roaming_One_Shots_Ch03_Riotthug_4_06	cars_thugs_roaming_one_shots_ch03_riotthug_4	混混	Batman’s actually holding his own against this army, I thought he’d be dead meat for sure.	蝙蝠侠居然顶住了这支军队，我还以为他死定了呢。
+Cars_Thugs_Roaming_One_Shots_Ch03_Riotthug_4_07	cars_thugs_roaming_one_shots_ch03_riotthug_4	混混	You know I think I could’ve been in the army.	你知道吗，我觉得我本来可以当兵的。
+Cars_Thugs_Roaming_One_Shots_Ch03_Riotthug_4_08	cars_thugs_roaming_one_shots_ch03_riotthug_4	混混	Militia don’t scare me, this is our city, we get to terrorize it, no one else!	民兵吓不倒我，这是咱们的城市，要祸害也得咱们来祸害，别人都不行！
+Cars_Thugs_Roaming_One_Shots_Ch03_Riotthug_4_09	cars_thugs_roaming_one_shots_ch03_riotthug_4	混混	I saw the Bat drive straight through a wall like it weren’t even there!	我看见那只蝙蝠开车直接穿墙过去了，就跟墙不存在似的！
+Cars_Thugs_Roaming_One_Shots_Ch03_Riotthug_4_10	cars_thugs_roaming_one_shots_ch03_riotthug_4	混混	I heard Riddler’s got something real special planned.	我听说谜语人准备了特别的节目。
+Cars_Thugs_Roaming_One_Shots_Ch03_Riotthug_5_01	cars_thugs_roaming_one_shots_ch03_riotthug_5	混混	They’re moving her around, no one knows where she is.	他们老在给她换地方，没人知道她在哪儿。
+Cars_Thugs_Roaming_One_Shots_Ch03_Riotthug_5_02	cars_thugs_roaming_one_shots_ch03_riotthug_5	混混	You know the only thing that’s missing is if that freak from Metropolis flew in here.	你知道吗，现在就差大都会那个怪胎飞过来了。
+Cars_Thugs_Roaming_One_Shots_Ch03_Riotthug_5_04	cars_thugs_roaming_one_shots_ch03_riotthug_5	混混	Who chooses to dress like a Bat unless you got a few screws loose.	除非脑子里少几颗螺丝，不然谁会打扮成蝙蝠？
+Cars_Thugs_Roaming_One_Shots_Ch03_Riotthug_5_05	cars_thugs_roaming_one_shots_ch03_riotthug_5	混混	I saw him take out those dudes guarding the station. Man, he’s kicking serious ass in that new suit.	我看见他把守车站的那帮家伙全放倒了。天哪，他穿着那身新战衣，揍人可真猛。
+Cars_Thugs_Roaming_One_Shots_Ch03_Riotthug_5_08	cars_thugs_roaming_one_shots_ch03_riotthug_5	混混	I got a score to settle with that punk, gonna send him back to Blüdhaven in a body bag!	我跟那臭小子有笔账要算，我要把他装进裹尸袋，送回布鲁德海文！
+Cars_Thugs_Roaming_One_Shots_Ch03_Riotthug_6_01	cars_thugs_roaming_one_shots_ch03_riotthug_6	混混	Didn’t think we’d be sharing the streets with freakin’ tanks!	没想到咱们会跟他妈的坦克一起上街！
+Cars_Thugs_Roaming_One_Shots_Ch03_Riotthug_6_02	cars_thugs_roaming_one_shots_ch03_riotthug_6	混混	That explosion was something else!	那爆炸可真不得了！
+Cars_Thugs_Roaming_One_Shots_Ch03_Riotthug_6_03	cars_thugs_roaming_one_shots_ch03_riotthug_6	混混	You seen it? The Bat’s got all kinds of bling on that car, man!	你见过吗？那只蝙蝠的车上什么花哨玩意儿都有，老兄！
+Cars_Thugs_Roaming_One_Shots_Ch03_Riotthug_6_04	cars_thugs_roaming_one_shots_ch03_riotthug_6	混混	He’s selling weapons, we should get some!	他在卖武器，咱们该去弄点！
+Cars_Thugs_Roaming_One_Shots_Ch03_Riotthug_6_05	cars_thugs_roaming_one_shots_ch03_riotthug_6	混混	Punk should’ve stayed in Blüdhaven! He’s gonna get what’s coming.	那臭小子就该待在布鲁德海文！他要遭报应了。
+Cars_Thugs_Roaming_One_Shots_Ch03_Riotthug_6_06	cars_thugs_roaming_one_shots_ch03_riotthug_6	混混	Riddler’s been working on this stuff for months!	谜语人弄这些东西，都弄了好几个月了！
+Cars_Thugs_Roaming_One_Shots_Ch03_Riotthug_6_08	cars_thugs_roaming_one_shots_ch03_riotthug_6	混混	Those tanks will run us over, I’ve seen it happen!	那些坦克会从咱们身上压过去，我亲眼见过！
+Cars_Thugs_Roaming_One_Shots_Riotthug_1_01	cars_thugs_roaming_one_shots_riotthug_1	混混	Let’s hit a liquor store next!	下一家咱们去抢酒铺！
+Cars_Thugs_Roaming_One_Shots_Riotthug_1_02	cars_thugs_roaming_one_shots_riotthug_1	混混	I ain’t ever had so much fun!	我从来没这么开心过！
+Cars_Thugs_Roaming_One_Shots_Riotthug_1_05	cars_thugs_roaming_one_shots_riotthug_1	混混	You think we should have evacuated? Nah.	你觉得咱们当初该疏散？才不。
+Cars_Thugs_Roaming_One_Shots_Riotthug_1_07	cars_thugs_roaming_one_shots_riotthug_1	混混	Like Scarecrow’s got enough gas to hit the entire city!	说得好像稻草人的毒气够放倒全城似的！
+Cars_Thugs_Roaming_One_Shots_Riotthug_1_08	cars_thugs_roaming_one_shots_riotthug_1	混混	Can’t believe everyone’s run scared. Gotham really went soft without Joker.	真不敢相信，大家全吓跑了。没了小丑，哥谭真是变软蛋了。
+Cars_Thugs_Roaming_One_Shots_Riotthug_1_09	cars_thugs_roaming_one_shots_riotthug_1	混混	Two-Face, Penguin, Riddler. Screw ’em all. I’m working solo from now on.	双面人、企鹅人、谜语人。全都见鬼去吧。从现在起，我单干。
+Cars_Thugs_Roaming_One_Shots_Riotthug_1_11	cars_thugs_roaming_one_shots_riotthug_1	混混	Nah I ain’t afraid of Scarecrow. If he was really scary he wouldn’t need fear gas, right?	不，我才不怕稻草人。他要是真吓人，就用不着恐惧毒气了，对吧？
+Cars_Thugs_Roaming_One_Shots_Riotthug_1_12	cars_thugs_roaming_one_shots_riotthug_1	混混	Man, the Bat could crush us in that car tank thing.	天哪，那只蝙蝠开着那辆汽车坦克，能把咱们压扁。
+Cars_Thugs_Roaming_One_Shots_Riotthug_2_01	cars_thugs_roaming_one_shots_riotthug_2	混混	I wish Joker’s Funland was still open. No lines for the ferris wheel!	我真希望小丑的游乐园还开着。坐摩天轮都不用排队！
+Cars_Thugs_Roaming_One_Shots_Riotthug_2_08	cars_thugs_roaming_one_shots_riotthug_2	混混	Think Harv’s looking for guys? I hear he’s got a big score planned for later.	你说哈维在找人手吗？我听说他待会儿有一大票要干。
+Cars_Thugs_Roaming_One_Shots_Riotthug_2_09	cars_thugs_roaming_one_shots_riotthug_2	混混	Poison Ivy’s in town? Really? I still owe her for brainwashing me in the Asylum.	毒藤女在城里？真的？在疯人院她给我洗过脑，这笔账我还没跟她算呢。
+Cars_Thugs_Roaming_One_Shots_Riotthug_2_10	cars_thugs_roaming_one_shots_riotthug_2	混混	This is like Arkham City. We’ve got the whole damn place to ourselves.	这就像阿卡姆之城。这整个地方都是咱们自己的。
+Cars_Thugs_Roaming_One_Shots_Riotthug_3_01	cars_thugs_roaming_one_shots_riotthug_3	混混	Y’see the Bat’s car? I’d like to go for a joyride in that thing.	看见那只蝙蝠的车了吗？我真想把那东西偷来兜兜风。
+Cars_Thugs_Roaming_One_Shots_Riotthug_3_02	cars_thugs_roaming_one_shots_riotthug_3	混混	Bats’ got a tank, Scarecrow’s got lotsa tanks. Where’s my tank? It ain’t fair, I’m telling you.	蝙蝠仔有坦克，稻草人有好多坦克。我的坦克呢？我告诉你，这不公平。
+Cars_Thugs_Roaming_One_Shots_Riotthug_3_04	cars_thugs_roaming_one_shots_riotthug_3	混混	OK, OK, we’ll join a COUPLE of riots but I can’t be out all night. It’s my turn to watch the kids tomorrow.	好，好，咱们去参加“几场”暴乱，可我不能整晚都在外头。明天轮到我看孩子。
+Cars_Thugs_Roaming_One_Shots_Riotthug_3_05	cars_thugs_roaming_one_shots_riotthug_3	混混	Weird, all the radio stations are playing that “emergency broadcast” song.	真怪，所有电台都在放那首“紧急广播”的歌。
+Cars_Thugs_Roaming_One_Shots_Riotthug_3_06	cars_thugs_roaming_one_shots_riotthug_3	混混	I saw a bunch of Penguin and Harvey’s boys working together. Sign of the apocalypse, I’m telling you.	我看见一群企鹅人跟哈维的手下在一块儿干活。我告诉你，这是世界末日的征兆。
+Cars_Thugs_Roaming_One_Shots_Riotthug_3_08	cars_thugs_roaming_one_shots_riotthug_3	混混	Evacuate? And miss all this? I’ll take my chances with Scarecrow.	疏散？错过这一切？我宁可赌一把，看稻草人能把我怎么样。
+Cars_Thugs_Roaming_One_Shots_Riotthug_3_09	cars_thugs_roaming_one_shots_riotthug_3	混混	Scarecrow ain’t going through with it. He’s all talk!	稻草人不会真动手的。他光会吹牛！
+Cars_Thugs_Roaming_One_Shots_Riotthug_4_01	cars_thugs_roaming_one_shots_riotthug_4	混混	Think I saw Batman earlier. Guy’s looking a little hairier these days.	我早先好像看见蝙蝠侠了。那家伙最近看着毛茸茸的。
+Cars_Thugs_Roaming_One_Shots_Riotthug_4_03	cars_thugs_roaming_one_shots_riotthug_4	混混	No way is Batman working with Scarecrow. No way. Where’d you hear that?	蝙蝠侠绝不可能跟稻草人合作。绝不可能。你从哪儿听来的？
+Cars_Thugs_Roaming_One_Shots_Riotthug_4_05	cars_thugs_roaming_one_shots_riotthug_4	混混	Scarecrow thinks he can just roll a bunch of tanks into Gotham? Jackass.	稻草人以为他能随随便便就把一堆坦克开进哥谭？蠢驴。
+Cars_Thugs_Roaming_One_Shots_Riotthug_4_06	cars_thugs_roaming_one_shots_riotthug_4	混混	I’ve seen a coupla prison riots in my time. But this is way better!	监狱暴动我见过几回。可这次好玩多了！
+Cars_Thugs_Roaming_One_Shots_Riotthug_4_07	cars_thugs_roaming_one_shots_riotthug_4	混混	Harley’s in town? Kinda thought she’d just curl up and die without Joker.	哈莉在城里？我还以为没了小丑，她就会缩成一团死掉呢。
+Cars_Thugs_Roaming_One_Shots_Riotthug_4_09	cars_thugs_roaming_one_shots_riotthug_4	混混	Dead bodies, tanks, mass evacuations. I love Gotham at night.	尸体、坦克、大疏散。我爱哥谭的夜晚。
+Cars_Thugs_Roaming_One_Shots_Riotthug_5_02	cars_thugs_roaming_one_shots_riotthug_5	混混	I tell ya, I’m hearing strange noises. Somethings flying around out there.	我跟你说，我听见了怪声。外头有什么东西在飞来飞去。
+Cars_Thugs_Roaming_One_Shots_Riotthug_5_03	cars_thugs_roaming_one_shots_riotthug_5	混混	Scarecrow’s got an army? You’re full of it!	稻草人有支军队？你就胡扯吧！
+Cars_Thugs_Roaming_One_Shots_Riotthug_5_04	cars_thugs_roaming_one_shots_riotthug_5	混混	I thought Arkham City was fun, but this, this is another level!	我还以为阿卡姆之城就够好玩的了，可这次，这次完全是另一个档次！
+Cars_Thugs_Roaming_One_Shots_Riotthug_5_05	cars_thugs_roaming_one_shots_riotthug_5	混混	I’m telling ya, Batman’s here in the city.	我跟你说，蝙蝠侠就在这城里。
+Cars_Thugs_Roaming_One_Shots_Riotthug_5_08	cars_thugs_roaming_one_shots_riotthug_5	混混	If we don’t find something soon I’m punching you in the face.	再不快点找到点什么，我就往你脸上来一拳。
+Cars_Thugs_Roaming_One_Shots_Riotthug_6_07	cars_thugs_roaming_one_shots_riotthug_6	混混	Ain’t it great having these streets all to ourselves!	这些街道全归咱们，多棒啊！
+Cars_Thugs_Roaming_One_Shots_Riotthug_6_08	cars_thugs_roaming_one_shots_riotthug_6	混混	I heard gasmasks ain’t gonna help, toxin’s too powerful.	我听说防毒面具不顶用，毒素太强了。
+Cars_Thugs_Roaming_One_Shots_Riotthug_6_09	cars_thugs_roaming_one_shots_riotthug_6	混混	We should find Penguin, I heard he’s recruiting.	咱们该去找企鹅人，我听说他在招人。
+Cars_Thugs_Roaming_One_Shots_Riotthug_6_10	cars_thugs_roaming_one_shots_riotthug_6	混混	Two-Face wants payback for the courthouse, Bat’s gonna get it!	双面人要报法院那笔仇，那只蝙蝠要倒霉了！
+Cars_Thugs_Roaming_Shooting_01	cars_thugs_roaming_shooting	混混	Light ’em up!	给我狠狠打！
+Cars_Thugs_Roaming_Shooting_02	cars_thugs_roaming_shooting	混混	Yeah!	好耶！
+Cars_Thugs_Roaming_Shooting_03	cars_thugs_roaming_shooting	混混	This city’s ours now!	这座城市现在归咱们了！
+Cars_Thugs_Roaming_Shooting_04	cars_thugs_roaming_shooting	混混	The hell you shooting at? Dumb ass!	你他妈往哪儿打呢？蠢货！
+Cars_Thugs_Roaming_Shooting_05	cars_thugs_roaming_shooting	混混	Stop wasting ammo!	别浪费子弹！
+Cars_Thugs_Roaming_Shooting_06	cars_thugs_roaming_shooting	混混	Gotham belongs to us!	哥谭是咱们的！

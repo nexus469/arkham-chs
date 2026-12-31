@@ -1,0 +1,28 @@
+id	scene	speaker	en	zh
+FIRST_copter_spot_BM_01	RADIO_SCAN/FIRST_copter_spot_BM	TYGER直升机	This is Air TYGER 3. We have visual on Batman. Awaiting orders. Over.	这里是TYGER空中3号。已目视发现蝙蝠侠。等候指示。完毕。
+FIRST_copter_spot_BM_02	RADIO_SCAN/FIRST_copter_spot_BM	雨果·斯特兰奇	He's harmless. Continue to monitor his progress but do not engage. We have special plans for Batman.	他构不成威胁。继续监视他的行踪，但不要交火。我们对蝙蝠侠有特别的安排。
+FIRST_copter_spot_BM_03	RADIO_SCAN/FIRST_copter_spot_BM	TYGER直升机	Affirmative. Returning to patrol formation. Out.	收到。返回巡逻编队。通话结束。
+Secret1_01	RADIO_SCAN/Secret1	神谕	Can anyone hear me?	有人听得见吗？
+Secret1_02	RADIO_SCAN/Secret1	神谕	My name is Barbara Gordon. We are under attack. Joker's forces are too strong.	我叫芭芭拉·戈登。我们正在遭到攻击。小丑的人马太强了。
+Secret1_03	RADIO_SCAN/Secret1	神谕	My father is dead. Hell, everyone's dead. We're going to lose.	我父亲死了。天哪，所有人都死了。我们要输了。
+Secret1_04	RADIO_SCAN/Secret1	神谕	Wayne Manor has been compromised.	韦恩庄园已经失守。
+Secret1_05	RADIO_SCAN/Secret1	神谕	Joker's won. I can't believe I am saying this. He's won. There's nothing we can do. Bruce is dead. He's gone. They're all gone. If you can hear this... Send help. Please...	小丑赢了。真不敢相信，我竟会说出这种话。他赢了。我们什么也做不了。布鲁斯死了。他不在了。他们全都不在了。如果你能听见……派人来救我们。求求你……
+Secret1FULL_RADIO_SCAN_Secret1FULL	RADIO_SCAN/Secret1FULL	神谕	Can anyone hear me? My name is Barbara Gordon. We are under attack. Joker's forces are too strong. My father is dead. Hell, everyone's dead. We're going to lose. Wayne Manor has been compromised. Joker's won. I can't believe I am saying this. He's won. There's nothing we can do. Bruce is dead. He's gone. They're all gone. If you can hear this... Send help. Please...	有人听得见吗？我叫芭芭拉·戈登。我们正在遭到攻击。小丑的人马太强了。我父亲死了。天哪，所有人都死了。我们要输了。韦恩庄园已经失守。小丑赢了。真不敢相信，我竟会说出这种话。他赢了。我们什么也做不了。布鲁斯死了。他不在了。他们全都不在了。如果你能听见……派人来救我们。求求你……
+CH1_VV_01	RADIO_SCAN	维琪·维尔	Good evening, Gotham. This is Vicki Vale. Earlier tonight we brought you dramatic video of Bruce Wayne being arrested and dragged into Arkham City.	晚上好，哥谭。我是维琪·维尔。今晚早些时候，我们为您播出了布鲁斯·韦恩遭到逮捕、被拖进阿卡姆之城的惊人画面。
+CH1_VV_02	RADIO_SCAN	维琪·维尔	So far, the Mayor's office has refused to justify this heavy-handed approach to what was a peaceful protest.	到目前为止，市长办公室一直拒绝解释，为什么要用这么强硬的手段对付一场和平抗议。
+CH1_VV_03	RADIO_SCAN	维琪·维尔	What will happen to Mr. Wayne behind these walls? Known as an international playboy, he will now have to contend with convicted thieves, murderers, and cannibals. Will he have the skills to survive?	在这围墙后面，等着韦恩先生的会是什么？这位闻名国际的花花公子，如今要面对的是已被定罪的窃贼、杀人犯，还有食人魔。他有没有活下去的本事？
+CH1_VV_05	RADIO_SCAN	维琪·维尔	This is Vicki Vale, reporting for Gotham Live. More later in the program.	我是维琪·维尔，《哥谭直播》为您报道。节目稍后还有更多内容。
+CH2_VV_Church_01	RADIO_SCAN	维琪·维尔	That's correct, Gotham. You are looking at dramatic images, happening live in Arkham City.	没错，哥谭。您现在看到的，是阿卡姆之城现场直播的惊人画面。
+CH2_VV_Church_02	RADIO_SCAN	维琪·维尔	The entire bell tower appears to have exploded. How and why this happened is unknown at this point.	整座钟楼似乎都炸毁了。怎么炸的、为什么会炸，目前还不清楚。
+CH2_VV_Church_03	RADIO_SCAN	维琪·维尔	What we do know is that Batman appears to also be within the main walls of Arkham City.	我们能确定的是，蝙蝠侠似乎也在阿卡姆之城的主围墙之内。
+CH2_VV_Church_04	RADIO_SCAN	维琪·维尔	Why is he there? At this point we can only speculate. Is Batman unhappy about Professor Strange and his plans for Arkham City? Is he doing something about it? Only time will tell.	他为什么在那里？目前我们只能猜测。蝙蝠侠是不是对斯特兰奇教授，还有他对阿卡姆之城的计划不满？他是不是正在为此采取行动？只有时间才能给出答案。
+CH6_VV_COURT_01	RADIO_SCAN	维琪·维尔	That's correct, Don. The inmates are running wild and there are reports that the turf war on the ground has escalated.	没错，唐。囚犯们正四处作乱，还有报告说，地面上的地盘争夺战已经升级。
+CH6_VV_COURT_02	RADIO_SCAN	维琪·维尔	As regular viewers will no doubt remember, when I spoke to the mayor earlier tonight, he said that all measures were being taken to restrict the flow of illegal weaponry into Arkham City.	老观众想必还记得，今晚早些时候我采访市长时，他说，正在采取一切措施，限制非法武器流入阿卡姆之城。
+CH6_VV_COURT_03	RADIO_SCAN	维琪·维尔	The mayor was very clear in his response. He said that all weapons are illegal within the quarantine zone. He promised every measure possible was being taken to control these anarchic outbursts.	市长的答复非常明确。他说，隔离区内的一切武器都是非法的。他保证，正在采取一切可能的措施，控制这些无法无天的骚乱。
+CH6_VV_COURT_04	RADIO_SCAN	维琪·维尔	So, Gotham, let me ask you. Does this look like an anarchic outburst? In my opinion, and I stress it is just my opinion, the entire site is in chaos.	那么，哥谭，我来问问您。这看起来像是一场无法无天的骚乱吗？依我看，整个地方已经乱成一团，当然我要强调，这只是我个人的看法。
+GCPD_CH0_Wayne_captured_01	RADIO_SCAN	警用电台	All units. We have confirmation that Bruce Wayne has been arrested by TYGER guards and taken into Arkham City.	所有单位注意。已确认，布鲁斯·韦恩被TYGER守卫逮捕，带进了阿卡姆之城。
+GCPD_CH0_Wayne_captured_02	RADIO_SCAN	詹姆斯·戈登	This is Gordon. To try and stop this situation turning into a damned legal nightmare, I want all GCPD officers to stop taking prisoners to Arkham City. Take 'em to the GCPD, take 'em to the zoo for all I care, just don't let that maniac Strange get his hands on them.	我是戈登。为了不让这件事变成一场该死的法律噩梦，我要求所有GCPD警员停止把囚犯送往阿卡姆之城。送去GCPD也好，送去动物园也好，我都不管，就是别让他们落到斯特兰奇那个疯子手里。
+GCPD_CH0_Wayne_captured_03	RADIO_SCAN	詹姆斯·戈登	Wayne's lawyers are going to have a field day with this and I don't want my budgets being cut to pay for some rich guy's next vacation. Understand!	韦恩的律师们这回可要大做文章了。我可不想让人削我的预算，去给哪个阔佬的下一次度假买单。明白吗！
+GCPD_Cop	RADIO_SCAN	警员	Dispatch, Wesker has taken a hostage and is proceeding to shoot at other officers.	调度中心，韦斯克劫持了一名人质，正在朝其他警员开枪。
+GCPD_DISPATCH	RADIO_SCAN	警用电台	All Units, we have a 10-34 in progress at Robinson Park.	所有单位注意，罗宾逊公园正在发生10-34。
+Riddler_intro_01	RADIO_SCAN	人质	Batman. If you can hear me. Please listen to this riddle! The only way to stop the dark is to step towards the light.	蝙蝠侠。如果你能听见我说话，求你听听这道谜语！要阻止黑暗，唯一的办法就是走向光明。

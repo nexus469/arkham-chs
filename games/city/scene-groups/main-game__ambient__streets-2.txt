@@ -1,0 +1,56 @@
+# 街头闲聊的排法。“随口说的”是几个囚犯各说一遍同一件事，按话题合在一起；步骤名前加 @ 的是对话
+= 教堂与钢铁厂前后 | 猫女获救，教堂被炸，蝙蝠侠前往钢铁厂寻找小丑。
+== 蝙蝠侠与阿尔弗雷德
+@推断枪击来自钟楼: STREETS_A1/CH2_BM_ChurchSniper
+@抵达教堂: STREETS_A1/CH2_BM_ALF_Church
+@谜语人留下的频率: STREETS_A1/CH2_BM_Alf_Riddler_catchup
+@寻找钢铁厂入口: STREETS_A3/CH2_BM_ALF_findroute
+== 双面人的手下，法院出事之后
+@围堵法院门外: STREETS_A1_SZ9/CH2_outside_door
+围堵法院门外：单句: STREETS_A1_SZ9/CH2_outside_door_idles
+@谈及法院内的情况: STREETS_A1_SZ5/CH2_S_thug_talkCWTF STREETS_A1_SZ6/CH2_S_thug_talkCWTF
+@发现怪植物: STREETS_A1_SZ1/CH2_p_2F_plant_conv
+发现怪植物，单句: STREETS_A1_SZ1/CH2_p_2F_plant_idles
+== 小丑的手下
+@驻守教堂外: STREETS_A1/CH2_Thug_church
+@企图抓捕布鲁斯·韦恩: STREETS_A1_SZ2/CH2_Thug_conv
+企图抓捕布鲁斯·韦恩：单句: STREETS_A1_SZ2/CH2_thug_idles
+@钢铁厂门口: STREETS_A3/CH2_Steel_Mill_Exterior_Thug_Convo
+@谈及哈莉归来: ZONES/STREET_C_ROAD3_CH2_JThugs_talk_about_HQ
+@询问当日规则: ZONES/STREET_C_ROAD8_CH2_Jthug_talk_policies
+哈莉的广播: ZONES/STREET_C_ROAD5_CH2_HQ_PA_INTRO ZONES/STREET_C_ROAD5_CH2_HQ_PA_talks_to_thugs
+听完广播之后: ZONES/STREET_C_ROAD5_CH2_Thug_post_HQ_idles_Thug?
+@争抢空投食物: STREETS_A2/CH2_Food_drop_thugs_intro_conv
+争抢空投食物：单句: STREETS_A2/CH2_Food_drop_idles
+锤子先生：格斗时: CHAR_JL1/CH2_*
+== 企鹅人的手下
+@驻守GCPD外: ZONES/STREET_B_ROAD3_CH2_Peng_thug_outside_GCPD
+@旁观小丑手下争抢食物: ZONES/STREET_B_ROOF6_CH2_Peng_thugs_look_food_drop
+@旁观其遭蝙蝠侠击败: ZONES/STREET_B_ROOF6_CH2_Peng_thugs_post_thug_beatup_by_BM
+== 未投靠帮派者
+@教堂爆炸的原因: STREETS_A1_SZ7/CH2_S_OC_Churchboom ZONES/STREET_A_ROAD5_CH2_OC_grp1_Church_explosion ZONES/STREET_B_ROAD2_CH2_OC_church_explosion
+@猜测蝙蝠侠进入法院的目的: STREETS_A1_SZ10/CH2_S_OC_BM
+@商议是否投靠: ZONES/STREET_B_ROAD3_CH2_OC_Behind_Car
+= 随口之言 | 由数名囚犯分别录制，每句独立。
+== 不限说话人
+食物短缺: CHAR_GENTHUG0?/ALL_Bucket_*_CH2_GEN_01
+降雪不止: CHAR_GENTHUG0?/ALL_Bucket_*_CH2_GEN_01_2
+抱怨斯特兰奇在塔内取暖: CHAR_GENTHUG0?/ALL_Bucket_*_CH2_GEN_01_3
+咒骂阿卡姆之城: CHAR_GENTHUG0?/ALL_Bucket_*_CH2_GEN_01_4
+形势愈发危险: CHAR_GENTHUG0?/ALL_Bucket_*_CH2_GEN_01_5
+奇迹塔: CHAR_GENTHUG0?/ALL_Bucket_*_CH2_GEN_01_6
+小丑患病: CHAR_GENTHUG0?/ALL_Bucket_*_CH2_GEN_01_7
+小丑数周未露面: CHAR_GENTHUG0?/ALL_Bucket_*_CH2_GEN_01_8
+质疑市长的决定: CHAR_GENTHUG0?/ALL_Bucket_*_CH2_GEN_01_9
+怀念夏普院长: CHAR_GENTHUG0?/ALL_Bucket_*_CH2_GEN_01_10
+认为黑门监狱更好: CHAR_GENTHUG0?/ALL_Bucket_*_CH2_GEN_01_11
+== 小丑的手下
+小丑采取行动: CHAR_GENTHUG0?/JOKER_Bucket_*_CH2_J_01
+小丑装病的说法: CHAR_GENTHUG0?/JOKER_Bucket_*_CH2_J_01_2
+“最后一笑”开始: CHAR_GENTHUG0?/JOKER_Bucket_*_CH2_J_01_3
+拥戴小丑为首领: CHAR_GENTHUG0?/JOKER_Bucket_*_CH2_J_01_4
+== 双面人的手下
+双面人被猫女击败: CHAR_GENTHUG0?/TWOFACE_Bucket_*_CH2_TF_01
+相信双面人会归来: CHAR_GENTHUG0?/TWOFACE_Bucket_*_CH2_TF_01_2
+扬言对付猫女: CHAR_GENTHUG0?/TWOFACE_Bucket_*_CH2_TF_01_3
+双面人等待时机: CHAR_GENTHUG0?/TWOFACE_Bucket_*_CH2_TF_01_4

@@ -1,0 +1,650 @@
+id	scene	speaker	en	zh
+Drone_Barrage_First_01	drone_barrage_first	民兵	Multiple drones offline! What the hell was that?!	多架无人机掉线！刚才那到底是什么？！
+Drone_Barrage_First_02	drone_barrage_first	阿卡姆骑士	The enemy’s acquired simultaneous strike capabilities. Think faster.	敌人有了同时打击多个目标的能力。脑子动快点。
+Drone_Barrage_Serg_01	drone_barrage_serg	民兵	Multiple units offline!	多个单位掉线！
+Drone_Barrage_Serg_02	drone_barrage_serg	民兵	Multiple strike, drones offline!	多重打击，无人机掉线！
+Drone_Barrage_Serg_03	drone_barrage_serg	民兵	Strikes on multiple friendlies!	多个友军单位遭到打击！
+Drone_Barrage_Serg_04	drone_barrage_serg	民兵	Confirmed, multiple hits, over!	确认，多处命中，完毕！
+Drone_Barrage_Serg_05	drone_barrage_serg	民兵	He’s hitting us hard!	他打得我们好狠！
+Drone_Bat_Hit_Serg_01	drone_bat_hit_serg	民兵	Alpha target hit!! Going for the kill!	命中首要目标！！准备击杀！！
+Drone_Bat_Hit_Serg_02	drone_bat_hit_serg	民兵	Target hit!	命中目标！
+Drone_Bat_Hit_Serg_03	drone_bat_hit_serg	民兵	Target strike!	打中目标！
+Drone_Bat_Hit_Serg_04	drone_bat_hit_serg	民兵	Direct hit! Yeah!	直接命中！好耶！
+Drone_Bat_Hit_Serg_05	drone_bat_hit_serg	民兵	I got him!	我打中他了！
+Drone_Bat_Hit_Serg_06	drone_bat_hit_serg	民兵	That’s a hit!	命中！
+Drone_Bat_Hit_Serg_07	drone_bat_hit_serg	民兵	Confirmed strike on target!	确认击中目标！
+Drone_Bat_Hit_Serg_08	drone_bat_hit_serg	民兵	Confirmed hit!	确认命中！
+Drone_Bat_Hit_Serg_09	drone_bat_hit_serg	民兵	Got him!	打中他了！
+Drone_City_Landmarks_Bridge_Landmark_01_Destroyed_01	drone_city_landmarks_bridge_landmark_01_destroyed	民兵	Mercy Bridge unit down!	慈悲桥分队被击毁！
+Drone_City_Landmarks_Bridge_Landmark_01_Destroyed_02	drone_city_landmarks_bridge_landmark_01_destroyed	民兵	Drones on Mercy Bridge destroyed!	慈悲桥的无人机被摧毁！
+Drone_City_Landmarks_Bridge_Landmark_01_Destroyed_03	drone_city_landmarks_bridge_landmark_01_destroyed	民兵	Drones offline, Mercy Bridge! Damn it!	无人机掉线，在慈悲桥！该死！
+Drone_City_Landmarks_Bridge_Landmark_01_Engage_Multi_08	drone_city_landmarks_bridge_landmark_01_engage_multi	民兵	Batmobile spotted on Mercy Bridge! Engaging!	在慈悲桥发现蝙蝠车！正在交战！
+Drone_City_Landmarks_Bridge_Landmark_01_Engage_Multi_09	drone_city_landmarks_bridge_landmark_01_engage_multi	民兵	I’ve got him, he’s on Mercy Bridge!	我找到他了，他在慈悲桥！
+Drone_City_Landmarks_Bridge_Landmark_02_Destroyed_01	drone_city_landmarks_bridge_landmark_02_destroyed	民兵	Drones on Perdition Bridge offline!	沉沦桥的无人机掉线！
+Drone_City_Landmarks_Bridge_Landmark_02_Destroyed_02	drone_city_landmarks_bridge_landmark_02_destroyed	民兵	Unit on Perdition Bridge destroyed!	沉沦桥的分队被摧毁！
+Drone_City_Landmarks_Bridge_Landmark_02_Destroyed_03	drone_city_landmarks_bridge_landmark_02_destroyed	民兵	Perdition Bridge drones down!	沉沦桥的无人机被击毁！
+Drone_City_Landmarks_Bridge_Landmark_02_Engage_Multi_01	drone_city_landmarks_bridge_landmark_02_engage_multi	民兵	Alpha Target’s on Perdition Bridge!	首要目标在沉沦桥！
+Drone_City_Landmarks_Bridge_Landmark_02_Engage_Multi_02	drone_city_landmarks_bridge_landmark_02_engage_multi	民兵	Enemy spotted, Perdition Bridge!	发现敌人，在沉沦桥！
+Drone_City_Landmarks_Bridge_Landmark_03_Destroyed_01	drone_city_landmarks_bridge_landmark_03_destroyed	民兵	Drones offline, Penitence Bridge!	无人机掉线，在忏悔桥！
+Drone_City_Landmarks_Bridge_Landmark_03_Destroyed_02	drone_city_landmarks_bridge_landmark_03_destroyed	民兵	Drones on Penitence Bridge destroyed!	忏悔桥的无人机被摧毁！
+Drone_City_Landmarks_Bridge_Landmark_03_Destroyed_03	drone_city_landmarks_bridge_landmark_03_destroyed	民兵	Unit on Penitence Bridge down!	忏悔桥的分队被击毁！
+Drone_City_Landmarks_Bridge_Landmark_03_Engage_Multi_01	drone_city_landmarks_bridge_landmark_03_engage_multi	民兵	Batmobile spotted, Penitence Bridge!	发现蝙蝠车，在忏悔桥！
+Drone_City_Landmarks_Bridge_Landmark_03_Engage_Multi_02	drone_city_landmarks_bridge_landmark_03_engage_multi	民兵	Enemy’s on Penitence Bridge!	敌人在忏悔桥！
+Drone_City_Landmarks_Bridge_Landmark_04_Destroyed_01	drone_city_landmarks_bridge_landmark_04_destroyed	民兵	Salvation Bridge drones offline!	救赎桥的无人机掉线！
+Drone_City_Landmarks_Bridge_Landmark_04_Destroyed_02	drone_city_landmarks_bridge_landmark_04_destroyed	民兵	Drones on Salvation Bridge destroyed!	救赎桥的无人机被摧毁！
+Drone_City_Landmarks_Bridge_Landmark_04_Engage_Multi_01	drone_city_landmarks_bridge_landmark_04_engage_multi	民兵	Batmobile spotted, Salvation Bridge!	发现蝙蝠车，在救赎桥！
+Drone_City_Landmarks_Bridge_Landmark_04_Engage_Multi_02	drone_city_landmarks_bridge_landmark_04_engage_multi	民兵	He’s here! Target’s on Salvation Bridge!	他在这儿！目标在救赎桥！
+Drone_City_Landmarks_City_X_Landmark_01_Destroyed_01	drone_city_landmarks_city_x_landmark_01_destroyed	民兵	Chinatown unit destroyed!	唐人街分队被摧毁！
+Drone_City_Landmarks_City_X_Landmark_01_Destroyed_02	drone_city_landmarks_city_x_landmark_01_destroyed	民兵	He just took out the drone unit in Chinatown!	他刚刚干掉了唐人街的无人机分队！
+Drone_City_Landmarks_City_X_Landmark_01_Destroyed_03	drone_city_landmarks_city_x_landmark_01_destroyed	民兵	Drones offline, Chinatown!	无人机掉线，在唐人街！
+Drone_City_Landmarks_City_X_Landmark_01_Engage_Multi_01	drone_city_landmarks_city_x_landmark_01_engage_multi	民兵	Alpha Target spotted, Chinatown!	发现首要目标，在唐人街！
+Drone_City_Landmarks_City_X_Landmark_01_Engage_Multi_02	drone_city_landmarks_city_x_landmark_01_engage_multi	民兵	Batman spotted, Chinatown!	发现蝙蝠侠，在唐人街！
+Drone_City_Landmarks_City_X_Landmark_02_Destroyed_01	drone_city_landmarks_city_x_landmark_02_destroyed	民兵	Cauldron unit destroyed!	坩埚区分队被摧毁！
+Drone_City_Landmarks_City_X_Landmark_02_Destroyed_02	drone_city_landmarks_city_x_landmark_02_destroyed	民兵	We lost the drone unit in the Cauldron!	我们失去了坩埚区的无人机分队！
+Drone_City_Landmarks_City_X_Landmark_02_Destroyed_03	drone_city_landmarks_city_x_landmark_02_destroyed	民兵	Cauldron unit offline!	坩埚区分队掉线！
+Drone_City_Landmarks_City_X_Landmark_02_Engage_Multi_01	drone_city_landmarks_city_x_landmark_02_engage_multi	民兵	Batman spotted in the Cauldron!	在坩埚区发现蝙蝠侠！
+Drone_City_Landmarks_City_X_Landmark_02_Engage_Multi_02	drone_city_landmarks_city_x_landmark_02_engage_multi	民兵	I got him, he’s in the Cauldron!	我找到他了，他在坩埚区！
+Drone_City_Landmarks_City_X_Landmark_03_Destroyed_02	drone_city_landmarks_city_x_landmark_03_destroyed	民兵	We lost the drone unit around the Movie Studios!	我们失去了制片厂一带的无人机分队！
+Drone_City_Landmarks_City_X_Landmark_03_Engage_Multi_01	drone_city_landmarks_city_x_landmark_03_engage_multi	民兵	Target spotted, northern sector of Bleake Island. Got you now Batman!	发现目标，在布里克岛北区。这下逮到你了，蝙蝠侠！
+Drone_City_Landmarks_City_X_Landmark_03_Engage_Multi_02	drone_city_landmarks_city_x_landmark_03_engage_multi	民兵	Target spotted, Movie Studios!	发现目标，在制片厂！
+Drone_City_Landmarks_City_X_Landmark_04_Destroyed_01	drone_city_landmarks_city_x_landmark_04_destroyed	民兵	Clock Tower unit destroyed!	钟楼分队被摧毁！
+Drone_City_Landmarks_City_X_Landmark_04_Destroyed_02	drone_city_landmarks_city_x_landmark_04_destroyed	民兵	Batman took out the Clock Tower unit!	蝙蝠侠干掉了钟楼的分队！
+Drone_City_Landmarks_City_X_Landmark_04_Destroyed_03	drone_city_landmarks_city_x_landmark_04_destroyed	民兵	Clock Tower drones offline!	钟楼的无人机掉线！
+Drone_City_Landmarks_City_X_Landmark_04_Engage_Multi_01	drone_city_landmarks_city_x_landmark_04_engage_multi	民兵	Target found, Clock Tower!	找到目标，在钟楼！
+Drone_City_Landmarks_City_X_Landmark_04_Engage_Multi_02	drone_city_landmarks_city_x_landmark_04_engage_multi	民兵	Batman spotted at the Clock Tower!	在钟楼发现蝙蝠侠！
+Drone_City_Landmarks_City_X_Landmark_05_Destroyed_01	drone_city_landmarks_city_x_landmark_05_destroyed	民兵	We lost the unit at the shipping yard!	我们失去了货运场的分队！
+Drone_City_Landmarks_City_X_Landmark_05_Destroyed_02	drone_city_landmarks_city_x_landmark_05_destroyed	民兵	Drone unit destroyed at Falcone Shipping yard!	法尔科内货运场的无人机分队被摧毁！
+Drone_City_Landmarks_City_X_Landmark_05_Destroyed_03	drone_city_landmarks_city_x_landmark_05_destroyed	民兵	Drones offline at the shipping yard!	货运场的无人机掉线！
+Drone_City_Landmarks_City_X_Landmark_05_Engage_Multi_01	drone_city_landmarks_city_x_landmark_05_engage_multi	民兵	Target spotted, Falcone Shipping Yard!	发现目标，在法尔科内货运场！
+Drone_City_Landmarks_City_X_Landmark_05_Engage_Multi_02	drone_city_landmarks_city_x_landmark_05_engage_multi	民兵	Batmobile spotted! He’s by the shipping yard!	发现蝙蝠车！他在货运场旁边！
+Drone_City_Landmarks_City_X_Landmark_06_Destroyed_01	drone_city_landmarks_city_x_landmark_06_destroyed	民兵	We lost the unit at the canal!	我们失去了运河的分队！
+Drone_City_Landmarks_City_X_Landmark_06_Destroyed_02	drone_city_landmarks_city_x_landmark_06_destroyed	民兵	Drone unit destroyed at the canal!	运河的无人机分队被摧毁！
+Drone_City_Landmarks_City_X_Landmark_06_Destroyed_03	drone_city_landmarks_city_x_landmark_06_destroyed	民兵	Canal drones offline!	运河的无人机掉线！
+Drone_City_Landmarks_City_X_Landmark_06_Engage_Multi_01	drone_city_landmarks_city_x_landmark_06_engage_multi	民兵	Target spotted in the canal!	在运河里发现目标！
+Drone_City_Landmarks_City_X_Landmark_06_Engage_Multi_02	drone_city_landmarks_city_x_landmark_06_engage_multi	民兵	I got Batman, he’s in the canal!	我找到蝙蝠侠了，他在运河里！
+Drone_City_Landmarks_City_Y_Landmark_01_Destroyed_01	drone_city_landmarks_city_y_landmark_01_destroyed	民兵	Drone unit in Kingston is down!	金士顿的无人机分队被击毁！
+Drone_City_Landmarks_City_Y_Landmark_01_Destroyed_02	drone_city_landmarks_city_y_landmark_01_destroyed	民兵	Kingston unit offline!	金士顿分队掉线！
+Drone_City_Landmarks_City_Y_Landmark_01_Destroyed_03	drone_city_landmarks_city_y_landmark_01_destroyed	民兵	Alpha Target wiped out the drone unit in Kingston!	首要目标全歼了金士顿的无人机分队！
+Drone_City_Landmarks_City_Y_Landmark_01_Engage_Multi_01	drone_city_landmarks_city_y_landmark_01_engage_multi	民兵	Batmobile spotted, Kingston!	发现蝙蝠车，在金士顿！
+Drone_City_Landmarks_City_Y_Landmark_01_Engage_Multi_02	drone_city_landmarks_city_y_landmark_01_engage_multi	民兵	Alpha Target spotted, northern sector Miagani Island!	发现首要目标，在米亚加尼岛北区！
+Drone_City_Landmarks_City_Y_Landmark_02_Destroyed_01	drone_city_landmarks_city_y_landmark_02_destroyed	民兵	Bristol unit destroyed!	布里斯托尔分队被摧毁！
+Drone_City_Landmarks_City_Y_Landmark_02_Destroyed_02	drone_city_landmarks_city_y_landmark_02_destroyed	民兵	Batman took out the Bristol unit!	蝙蝠侠干掉了布里斯托尔的分队！
+Drone_City_Landmarks_City_Y_Landmark_02_Destroyed_03	drone_city_landmarks_city_y_landmark_02_destroyed	民兵	Drones in Bristol offline!	布里斯托尔的无人机掉线！
+Drone_City_Landmarks_City_Y_Landmark_02_Engage_Multi_01	drone_city_landmarks_city_y_landmark_02_engage_multi	民兵	Batman found, he’s in Bristol!	找到蝙蝠侠，他在布里斯托尔！
+Drone_City_Landmarks_City_Y_Landmark_02_Engage_Multi_02	drone_city_landmarks_city_y_landmark_02_engage_multi	民兵	Enemy spotted, eastern sector of Miagani Island!	发现敌人，在米亚加尼岛东区！
+Drone_City_Landmarks_City_Y_Landmark_03_Destroyed_01	drone_city_landmarks_city_y_landmark_03_destroyed	民兵	Grand Avenue unit destroyed!	格兰德大道分队被摧毁！
+Drone_City_Landmarks_City_Y_Landmark_03_Destroyed_02	drone_city_landmarks_city_y_landmark_03_destroyed	民兵	He just took out the drone unit in Grand Avenue!	他刚刚干掉了格兰德大道的无人机分队！
+Drone_City_Landmarks_City_Y_Landmark_03_Destroyed_03	drone_city_landmarks_city_y_landmark_03_destroyed	民兵	Drones offline, Grand Avenue!	无人机掉线，在格兰德大道！
+Drone_City_Landmarks_City_Y_Landmark_03_Engage_Multi_01	drone_city_landmarks_city_y_landmark_03_engage_multi	民兵	Batmobile spotted, Grand Avenue!	发现蝙蝠车，在格兰德大道！
+Drone_City_Landmarks_City_Y_Landmark_03_Engage_Multi_02	drone_city_landmarks_city_y_landmark_03_engage_multi	民兵	I got him! Target’s at Grand Avenue!	我找到他了！目标在格兰德大道！
+Drone_City_Landmarks_City_Y_Landmark_05_Destroyed_01	drone_city_landmarks_city_y_landmark_05_destroyed	民兵	We lost the unit at Pinkney Orphanage!	我们失去了平克尼孤儿院的分队！
+Drone_City_Landmarks_City_Y_Landmark_05_Destroyed_02	drone_city_landmarks_city_y_landmark_05_destroyed	民兵	Drone unit destroyed at Pinkney Orphanage!	平克尼孤儿院的无人机分队被摧毁！
+Drone_City_Landmarks_City_Y_Landmark_05_Destroyed_03	drone_city_landmarks_city_y_landmark_05_destroyed	民兵	Drones offline at the Orphanage!	孤儿院的无人机掉线！
+Drone_City_Landmarks_City_Y_Landmark_05_Engage_Multi_01	drone_city_landmarks_city_y_landmark_05_engage_multi	民兵	Alpha Target spotted by the Orphanage!	在孤儿院旁边发现首要目标！
+Drone_City_Landmarks_City_Y_Landmark_05_Engage_Multi_02	drone_city_landmarks_city_y_landmark_05_engage_multi	民兵	Batman spotted, Pinkney Orphanage!	发现蝙蝠侠，在平克尼孤儿院！
+Drone_City_Landmarks_City_Y_Landmark_06_Destroyed_01	drone_city_landmarks_city_y_landmark_06_destroyed	民兵	Wayne Tower unit destroyed!	韦恩大厦分队被摧毁！
+Drone_City_Landmarks_City_Y_Landmark_06_Destroyed_02	drone_city_landmarks_city_y_landmark_06_destroyed	民兵	He just took out the drone unit at Wayne Tower!	他刚刚干掉了韦恩大厦的无人机分队！
+Drone_City_Landmarks_City_Y_Landmark_06_Destroyed_03	drone_city_landmarks_city_y_landmark_06_destroyed	民兵	Drones offline, Wayne Tower!	无人机掉线，在韦恩大厦！
+Drone_City_Landmarks_City_Y_Landmark_06_Engage_Multi_01	drone_city_landmarks_city_y_landmark_06_engage_multi	民兵	Enemy spotted by Wayne Tower!	在韦恩大厦旁边发现敌人！
+Drone_City_Landmarks_City_Y_Landmark_06_Engage_Multi_02	drone_city_landmarks_city_y_landmark_06_engage_multi	民兵	Alpha Target spotted, Wayne Tower!	发现首要目标，在韦恩大厦！
+Drone_City_Landmarks_City_Y_Landmark_07_Destroyed_01	drone_city_landmarks_city_y_landmark_07_destroyed	民兵	We lost the unit at the ferry terminal!	我们失去了渡轮码头的分队！
+Drone_City_Landmarks_City_Y_Landmark_07_Destroyed_02	drone_city_landmarks_city_y_landmark_07_destroyed	民兵	Drone unit destroyed at Ranelagh Ferry Terminal!	拉内拉赫渡轮码头的无人机分队被摧毁！
+Drone_City_Landmarks_City_Y_Landmark_07_Destroyed_03	drone_city_landmarks_city_y_landmark_07_destroyed	民兵	Drones offline at the ferry terminal!	渡轮码头的无人机掉线！
+Drone_City_Landmarks_City_Y_Landmark_07_Engage_Multi_01	drone_city_landmarks_city_y_landmark_07_engage_multi	民兵	Target found, Ranelagh Ferry Terminal!	找到目标，在拉内拉赫渡轮码头！
+Drone_City_Landmarks_City_Y_Landmark_07_Engage_Multi_02	drone_city_landmarks_city_y_landmark_07_engage_multi	民兵	Batman spotted at the ferry terminal!	在渡轮码头发现蝙蝠侠！
+Drone_City_Landmarks_City_Y_Landmark_08_Destroyed_01	drone_city_landmarks_city_y_landmark_08_destroyed	民兵	We lost the unit at Elliot Memorial!	我们失去了埃利奥特纪念医院的分队！
+Drone_City_Landmarks_City_Y_Landmark_08_Destroyed_02	drone_city_landmarks_city_y_landmark_08_destroyed	民兵	Drone unit destroyed at the hospital!	医院的无人机分队被摧毁！
+Drone_City_Landmarks_City_Y_Landmark_08_Destroyed_03	drone_city_landmarks_city_y_landmark_08_destroyed	民兵	Drones offline at the Elliot Hospital!	埃利奥特医院的无人机掉线！
+Drone_City_Landmarks_City_Y_Landmark_08_Engage_Multi_01	drone_city_landmarks_city_y_landmark_08_engage_multi	民兵	Batman spotted by the Memorial Hospital!	在纪念医院旁边发现蝙蝠侠！
+Drone_City_Landmarks_City_Y_Landmark_08_Engage_Multi_02	drone_city_landmarks_city_y_landmark_08_engage_multi	民兵	I got him! Elliot Memorial Hospital!	我找到他了！在埃利奥特纪念医院！
+Drone_City_Landmarks_City_Y_Landmark_09_Destroyed_04	drone_city_landmarks_city_y_landmark_09_destroyed	民兵	We lost the unit at the Botanical Gardens!	我们失去了植物园的分队！
+Drone_City_Landmarks_City_Y_Landmark_09_Destroyed_05	drone_city_landmarks_city_y_landmark_09_destroyed	民兵	Drone unit destroyed at the Gardens!	植物园的无人机分队被摧毁！
+Drone_City_Landmarks_City_Y_Landmark_09_Destroyed_06	drone_city_landmarks_city_y_landmark_09_destroyed	民兵	Drones offline at the Botanical Gardens!	植物园的无人机掉线！
+Drone_City_Landmarks_City_Y_Landmark_09_Engage_Multi_01	drone_city_landmarks_city_y_landmark_09_engage_multi	民兵	Enemy spotted at the Botanical Gardens!	在植物园发现敌人！
+Drone_City_Landmarks_City_Y_Landmark_09_Engage_Multi_02	drone_city_landmarks_city_y_landmark_09_engage_multi	民兵	I’ve got him! Botanical Gardens!	我找到他了！在植物园！
+Drone_City_Landmarks_City_Z_Landmark_01_Destroyed_01	drone_city_landmarks_city_z_landmark_01_destroyed	民兵	Drone unit in Ryker Heights is down!	赖克高地的无人机分队被击毁！
+Drone_City_Landmarks_City_Z_Landmark_01_Destroyed_02	drone_city_landmarks_city_z_landmark_01_destroyed	民兵	Ryker Heights unit offline!	赖克高地分队掉线！
+Drone_City_Landmarks_City_Z_Landmark_01_Destroyed_03	drone_city_landmarks_city_z_landmark_01_destroyed	民兵	Alpha Target wiped out the drone unit in Ryker Heights!	首要目标全歼了赖克高地的无人机分队！
+Drone_City_Landmarks_City_Z_Landmark_01_Engage_Multi_01	drone_city_landmarks_city_z_landmark_01_engage_multi	民兵	Enemy’s been found, Ryker Heights!	找到敌人了，在赖克高地！
+Drone_City_Landmarks_City_Z_Landmark_01_Engage_Multi_02	drone_city_landmarks_city_z_landmark_01_engage_multi	民兵	Batmobile spotted in Ryker Heights!	在赖克高地发现蝙蝠车！
+Drone_City_Landmarks_City_Z_Landmark_02_Destroyed_01	drone_city_landmarks_city_z_landmark_02_destroyed	民兵	Drone unit in Drescher is down!	德雷舍尔的无人机分队被击毁！
+Drone_City_Landmarks_City_Z_Landmark_02_Destroyed_02	drone_city_landmarks_city_z_landmark_02_destroyed	民兵	Drescher unit destroyed!	德雷舍尔分队被摧毁！
+Drone_City_Landmarks_City_Z_Landmark_02_Destroyed_03	drone_city_landmarks_city_z_landmark_02_destroyed	民兵	He wiped out the drone unit in Drescher!	他全歼了德雷舍尔的无人机分队！
+Drone_City_Landmarks_City_Z_Landmark_02_Engage_Multi_01	drone_city_landmarks_city_z_landmark_02_engage_multi	民兵	Batman’s in Drescher, I’ve got him!	蝙蝠侠在德雷舍尔，我找到他了！
+Drone_City_Landmarks_City_Z_Landmark_02_Engage_Multi_02	drone_city_landmarks_city_z_landmark_02_engage_multi	民兵	Alpha Target spotted in Drescher!	在德雷舍尔发现首要目标！
+Drone_City_Landmarks_City_Z_Landmark_03_Destroyed_01	drone_city_landmarks_city_z_landmark_03_destroyed	民兵	Drone unit in Otisburg is down!	奥蒂斯堡的无人机分队被击毁！
+Drone_City_Landmarks_City_Z_Landmark_03_Destroyed_02	drone_city_landmarks_city_z_landmark_03_destroyed	民兵	Otisburg unit destroyed!	奥蒂斯堡分队被摧毁！
+Drone_City_Landmarks_City_Z_Landmark_03_Destroyed_03	drone_city_landmarks_city_z_landmark_03_destroyed	民兵	Batman wiped out the drone unit in Otisburg!	蝙蝠侠全歼了奥蒂斯堡的无人机分队！
+Drone_City_Landmarks_City_Z_Landmark_03_Engage_Multi_01	drone_city_landmarks_city_z_landmark_03_engage_multi	民兵	Batman spotted in Otisburg!	在奥蒂斯堡发现蝙蝠侠！
+Drone_City_Landmarks_City_Z_Landmark_03_Engage_Multi_02	drone_city_landmarks_city_z_landmark_03_engage_multi	民兵	Enemy spotted! Otisburg!	发现敌人！在奥蒂斯堡！
+Drone_City_Landmarks_City_Z_Landmark_04_Destroyed_01	drone_city_landmarks_city_z_landmark_04_destroyed	民兵	We lost the unit at Port Adams!	我们失去了亚当斯港的分队！
+Drone_City_Landmarks_City_Z_Landmark_04_Destroyed_02	drone_city_landmarks_city_z_landmark_04_destroyed	民兵	Drone unit destroyed at Port Adams!	亚当斯港的无人机分队被摧毁！
+Drone_City_Landmarks_City_Z_Landmark_04_Destroyed_03	drone_city_landmarks_city_z_landmark_04_destroyed	民兵	Drones offline at the container yard!	集装箱堆场的无人机掉线！
+Drone_City_Landmarks_City_Z_Landmark_04_Engage_Multi_01	drone_city_landmarks_city_z_landmark_04_engage_multi	民兵	I’ve got him, he’s by Port Adams!	我找到他了，他在亚当斯港旁边！
+Drone_City_Landmarks_City_Z_Landmark_04_Engage_Multi_02	drone_city_landmarks_city_z_landmark_04_engage_multi	民兵	Batmobile spotted! Container Yard!	发现蝙蝠车！在集装箱堆场！
+Drone_City_Landmarks_City_Z_Landmark_05_Destroyed_01	drone_city_landmarks_city_z_landmark_05_destroyed	民兵	Divinity Church unit destroyed!	圣灵教堂分队被摧毁！
+Drone_City_Landmarks_City_Z_Landmark_05_Destroyed_02	drone_city_landmarks_city_z_landmark_05_destroyed	民兵	Batman took out the Divinity Church unit!	蝙蝠侠干掉了圣灵教堂的分队！
+Drone_City_Landmarks_City_Z_Landmark_05_Destroyed_03	drone_city_landmarks_city_z_landmark_05_destroyed	民兵	Divinity Church drones offline!	圣灵教堂的无人机掉线！
+Drone_City_Landmarks_City_Z_Landmark_05_Engage_Multi_01	drone_city_landmarks_city_z_landmark_05_engage_multi	民兵	Alpha Target spotted at Divinity churchyard!	在圣灵教堂墓园发现首要目标！
+Drone_City_Landmarks_City_Z_Landmark_05_Engage_Multi_02	drone_city_landmarks_city_z_landmark_05_engage_multi	民兵	He’s at churchyard on Founders’ Island!	他在创始人岛的教堂墓园！
+Drone_City_Landmarks_City_Z_Landmark_06_Destroyed_04	drone_city_landmarks_city_z_landmark_06_destroyed	民兵	Wayne Plaza unit destroyed!	韦恩广场分队被摧毁！
+Drone_City_Landmarks_City_Z_Landmark_06_Destroyed_05	drone_city_landmarks_city_z_landmark_06_destroyed	民兵	Batman took out the unit at Wayne Plaza!	蝙蝠侠干掉了韦恩广场的分队！
+Drone_City_Landmarks_City_Z_Landmark_06_Destroyed_06	drone_city_landmarks_city_z_landmark_06_destroyed	民兵	Unit destroyed at Wayne Plaza!	韦恩广场的分队被摧毁！
+Drone_City_Landmarks_City_Z_Landmark_06_Engage_Multi_01	drone_city_landmarks_city_z_landmark_06_engage_multi	民兵	Batmobile spotted, Wayne Plaza!	发现蝙蝠车，在韦恩广场！
+Drone_City_Landmarks_City_Z_Landmark_06_Engage_Multi_02	drone_city_landmarks_city_z_landmark_06_engage_multi	民兵	Enemy spotted at Wayne Plaza!	在韦恩广场发现敌人！
+Drone_Commander_Coolant_1_Hit_01	drone_commander_coolant_1_hit	阿卡姆骑士	That won’t stop me!	这可拦不住我！
+Drone_Commander_Coolant_1_Ak_Sc_01	drone_commander_coolant_1_ak_sc	稻草人	He’s trying to overheat the cloudburst. Leave now.	他想让云爆过热。马上离开。
+Drone_Commander_Coolant_1_Ak_Sc_02	drone_commander_coolant_1_ak_sc	阿卡姆骑士	He cannot win.	他赢不了。
+Drone_Commander_Coolant_1_Ak_Sc_03	drone_commander_coolant_1_ak_sc	稻草人	You will have your chance to kill him.	你会有机会杀他的。
+Drone_Commander_Coolant_1_Ak_Sc_04	drone_commander_coolant_1_ak_sc	阿卡姆骑士	I’m not waiting anymore.	我不等了。
+Drone_Commander_Coolant_1_Chase_01	drone_commander_coolant_1_chase	阿卡姆骑士	I’m hunting you now!	现在轮到我来猎杀你了！
+Drone_Commander_Coolant_1_Chase_03	drone_commander_coolant_1_chase	阿卡姆骑士	No escape!	你逃不掉！
+Drone_Commander_Coolant_1_Chase_02	drone_commander_coolant_1_chase	阿卡姆骑士	I’ll kill you!	我要杀了你！
+Drone_Commander_Coolant_1_Chase_04	drone_commander_coolant_1_chase	阿卡姆骑士	You’ve never faced anything like this!	你从没碰上过这样的对手！
+Drone_Commander_Coolant_1_Search_02	drone_commander_coolant_1_search	阿卡姆骑士	I don’t need permission to kill you.	要杀你，我用不着谁批准。
+Drone_Commander_Coolant_1_Search_01	drone_commander_coolant_1_search	阿卡姆骑士	You know how this has to end, Dark Knight.	你知道这事只能怎么收场，黑暗骑士。
+Drone_Commander_Coolant_1_Search_04	drone_commander_coolant_1_search	阿卡姆骑士	Even in that car you’re still a coward.	就算坐在那辆车里，你还是个懦夫。
+Drone_Commander_Coolant_1_Search_03	drone_commander_coolant_1_search	阿卡姆骑士	If you want the Cloudburst, come take it.	你想要云爆，就过来拿。
+Drone_Commander_Coolant_2_Hit_01	drone_commander_coolant_2_hit	阿卡姆骑士	Let me show you what real damage looks like!	我让你看看什么才叫破坏力！
+Drone_Commander_Coolant_2_Ak_Sc_01	drone_commander_coolant_2_ak_sc	稻草人	The cloudburst is not bait, Knight. It is mine.	云爆不是诱饵，骑士。它是我的。
+Drone_Commander_Coolant_2_Ak_Sc_02	drone_commander_coolant_2_ak_sc	阿卡姆骑士	And Batman is mine.	而蝙蝠侠是我的。
+Drone_Commander_Coolant_2_Chase_02	drone_commander_coolant_2_chase	阿卡姆骑士	Coward!	懦夫！
+Drone_Commander_Coolant_2_Chase_03	drone_commander_coolant_2_chase	阿卡姆骑士	You can’t run!	你跑不掉！
+Drone_Commander_Coolant_2_Chase_01	drone_commander_coolant_2_chase	阿卡姆骑士	I’m going to end you!	我要了结你！
+Drone_Commander_Coolant_2_Search_01	drone_commander_coolant_2_search	阿卡姆骑士	Me and you head to head, I’ve longed for this!	你跟我正面对决，我盼这一天很久了！
+Drone_Commander_Coolant_2_Search_02	drone_commander_coolant_2_search	阿卡姆骑士	That car’s not strong enough, neither are you!	那辆车不够强，你也一样！
+Drone_Commander_Coolant_2_Search_03	drone_commander_coolant_2_search	阿卡姆骑士	You swore to protect Gotham, you’ve failed.	你发誓要保护哥谭，你失败了。
+Drone_Commander_Coolant_2_Search_04	drone_commander_coolant_2_search	阿卡姆骑士	You’re gonna die alone, Batman, like you deserve.	你会孤零零地死去，蝙蝠侠，这是你应得的。
+Drone_Commander_Coolant_2_Search_05	drone_commander_coolant_2_search	阿卡姆骑士	I know these streets.	这些街道我很熟。
+Drone_Commander_Coolant_3_Ak_Sc_01	drone_commander_coolant_3_ak_sc	稻草人	The Cloudburst won’t withstand another strike. Retreat.	云爆再也经不起一次打击了。撤退。
+Drone_Commander_Coolant_3_Ak_Sc_02	drone_commander_coolant_3_ak_sc	阿卡姆骑士	No. This is to the end.	不。这一战，不死不休。
+Drone_Commander_Coolant_3_Chase_02	drone_commander_coolant_3_chase	阿卡姆骑士	I won’t stop, ever!	我不会停手，永远不会！
+Drone_Commander_Coolant_3_Chase_01	drone_commander_coolant_3_chase	阿卡姆骑士	Stay and face me!	别跑，来面对我！
+Drone_Commander_Coolant_3_Chase_04	drone_commander_coolant_3_chase	阿卡姆骑士	You can’t match this power!	这种力量，你比不了！
+Drone_Commander_Coolant_3_Chase_03	drone_commander_coolant_3_chase	阿卡姆骑士	Gotcha in my sights!	我锁定你了！
+Drone_Commander_Coolant_3_Search_01	drone_commander_coolant_3_search	阿卡姆骑士	Before I kill you, you’ll know the truth.	杀你之前，我会让你知道真相。
+Drone_Commander_Coolant_3_Search_03	drone_commander_coolant_3_search	阿卡姆骑士	Show yourself!	出来！
+Drone_Commander_Coolant_3_Search_02	drone_commander_coolant_3_search	阿卡姆骑士	You don’t deserve friends, you don’t deserve anyone!	你不配有朋友，你谁都不配有！
+Drone_Commander_Coolant_3_Search_05	drone_commander_coolant_3_search	阿卡姆骑士	I will find you!	我会找到你的！
+Drone_Commander_Coolant_3_Search_04	drone_commander_coolant_3_search	阿卡姆骑士	I answer to no one, Batman!	我不听命于任何人，蝙蝠侠！
+Drone_Commander_Coolant_4_Hit_01	drone_commander_coolant_4_hit	阿卡姆骑士	This tank was built to destroy you!	这辆坦克就是为了毁灭你而造的！
+Drone_Commander_Coolant_4_Missile_02	drone_commander_coolant_4_missile	阿卡姆骑士	You thought you could win?!	你还以为自己能赢？！
+Drone_Commander_Coolant_4_Missile_03	drone_commander_coolant_4_missile	阿卡姆骑士	This is where you die!	这儿就是你的葬身之地！
+Drone_Commander_Coolant_4_Missile_04	drone_commander_coolant_4_missile	阿卡姆骑士	I can still beat you!	我还是能打败你！
+Drone_Commander_Coolant_4_Missile_01	drone_commander_coolant_4_missile	阿卡姆骑士	You can’t stop me!	你拦不住我！
+Drone_Commander_Coolant_4_Search_03	drone_commander_coolant_4_search	阿卡姆骑士	This ends now!	到此为止了！
+Drone_Commander_Coolant_4_Search_01	drone_commander_coolant_4_search	阿卡姆骑士	You can’t hide from me!	你躲不开我！
+Drone_Commander_Coolant_4_Search_04	drone_commander_coolant_4_search	阿卡姆骑士	Fight me, Batman!	跟我打，蝙蝠侠！
+Drone_Commander_Coolant_4_Search_05	drone_commander_coolant_4_search	阿卡姆骑士	There’s nowhere left for you to go!	你已经无处可去了！
+Drone_Commander_Coolant_4_Search_02	drone_commander_coolant_4_search	阿卡姆骑士	Face me!	出来面对我！
+Drone_Commander_Ds_Emp_01	drone_commander_ds_emp	丧钟	I see what you’re doing Batman. It won’t work.	我看得出你在打什么主意，蝙蝠侠。没用的。
+Drone_Commander_Ds_Hack_01	drone_commander_ds_hack	丧钟	I’m the only one controlling this tank.	控制这辆坦克的，只有我一个人。
+Drone_Commander_Ds_Heard_Sound_01	drone_commander_ds_heard_sound	丧钟	You’ll have to be quieter than that.	你得再安静点才行。
+Drone_Commander_Ds_Heard_Sound_02	drone_commander_ds_heard_sound	丧钟	Stealth, Batman. You remember what that is, don’t you?	潜行，蝙蝠侠。你还记得那是什么吧？
+Drone_Commander_Ds_Heard_Sound_03	drone_commander_ds_heard_sound	丧钟	That car’s not as quiet as you’d like.	那辆车可没你希望的那么安静。
+Drone_Commander_Ds_Heard_Sound_04	drone_commander_ds_heard_sound	丧钟	Mistakes give you away, Batman.	失误会暴露你，蝙蝠侠。
+Drone_Commander_Ds_Heard_Sound_05	drone_commander_ds_heard_sound	丧钟	The silent warrior slips up.	沉默的战士失手了。
+Drone_Commander_Ds_Hit_Bat_Serg_01	drone_commander_ds_hit_bat_serg	民兵	Target hit!	命中目标！
+Drone_Commander_Ds_Hit_Bat_Serg_02	drone_commander_ds_hit_bat_serg	民兵	Confirmed hit!	确认命中！
+Drone_Commander_Ds_Hit_Bat_Serg_03	drone_commander_ds_hit_bat_serg	民兵	Got him!	打中他了！
+Drone_Commander_Ds_Hit_Batmobile_01	drone_commander_ds_hit_batmobile	丧钟	You’re weak Batman, so is the car.	你很弱，蝙蝠侠，那辆车也一样。
+Drone_Commander_Ds_Hit_Batmobile_02	drone_commander_ds_hit_batmobile	丧钟	I’m too strong for you.	我太强了，你不是对手。
+Drone_Commander_Ds_Hit_Batmobile_03	drone_commander_ds_hit_batmobile	丧钟	That car’s gonna be your casket.	那辆车会成为你的棺材。
+Drone_Commander_Ds_Hit_Batmobile_04	drone_commander_ds_hit_batmobile	丧钟	That’s death knocking Batman.	那是死神在敲门，蝙蝠侠。
+Drone_Commander_Ds_Hit_Batmobile_05	drone_commander_ds_hit_batmobile	丧钟	You can’t go the distance with me.	你跟我打，撑不到最后的。
+Drone_Commander_Ds_Inv_Failed_01	drone_commander_ds_inv_failed	民兵	I’ll find you, Batman!	我会找到你的，蝙蝠侠！
+Drone_Commander_Ds_Inv_Failed_02	drone_commander_ds_inv_failed	民兵	My drones will weed you out!	我的无人机会把你揪出来！
+Drone_Commander_Ds_Inv_Failed_03	drone_commander_ds_inv_failed	民兵	You can’t hide forever!	你躲不了一辈子！
+Drone_Commander_Ds_Inv_Failed_04	drone_commander_ds_inv_failed	民兵	He’s gone!	他不见了！
+Drone_Commander_Ds_Investigate_Failed_01	drone_commander_ds_investigate_failed	丧钟	Just a matter of time before I find you, Dark Knight.	我找到你只是时间问题，黑暗骑士。
+Drone_Commander_Ds_Investigate_Failed_02	drone_commander_ds_investigate_failed	丧钟	You can’t hide forever.	你躲不了一辈子。
+Drone_Commander_Ds_Investigate_Failed_03	drone_commander_ds_investigate_failed	丧钟	The next mistake will be your last, Batman.	下一次失误就是你的最后一次，蝙蝠侠。
+Drone_Commander_Ds_Investigate_Failed_04	drone_commander_ds_investigate_failed	丧钟	You’re pushing your luck Batman, there’s only so much you’ve got left.	你在赌运气，蝙蝠侠，剩下的可不多了。
+Drone_Commander_Ds_Patrol_01	drone_commander_ds_patrol	丧钟	I’m not going anywhere, I’ve got all night to kill you.	我哪儿都不去，有一整夜的时间来杀你。
+Drone_Commander_Ds_Patrol_02	drone_commander_ds_patrol	丧钟	Killing’s my business Batman. You wish you could compete.	杀人是我的本行，蝙蝠侠。你想比也比不了。
+Drone_Commander_Ds_Serg_None_01	drone_commander_ds_serg_none	民兵	Cobra tank down. Holding formation.	眼镜蛇坦克被击毁。保持队形。
+Drone_Commander_Ds_Serg_None_02	drone_commander_ds_serg_none	民兵	Cobra drone offline. You’re not drawing me out Batman!	眼镜蛇无人机掉线。你别想把我引出去，蝙蝠侠！
+Drone_Commander_Ds_Serg_None_03	drone_commander_ds_serg_none	民兵	We’ve lost a Cobra. Maintaining search pattern.	我们失去了一辆眼镜蛇。保持搜索队形。
+Drone_Commander_Ds_Serg_One_04	drone_commander_ds_serg_one	民兵	Drone offline, sending a Cobra to support.	无人机掉线，派一辆眼镜蛇去支援。
+Drone_Commander_Ds_Serg_One_05	drone_commander_ds_serg_one	民兵	Cobra offline. I’ve got support nearby, I’m sending it in.	眼镜蛇掉线。附近有支援，我这就派过去。
+Drone_Commander_Ds_Serg_One_06	drone_commander_ds_serg_one	民兵	We’ve lost one. Programming Cobra to respond.	我们失去了一辆。正在给眼镜蛇编程，让它去应对。
+Drone_Commander_Ds_Serg_Two_01	drone_commander_ds_serg_two	民兵	Taken a hit. Diverting two Cobras now!	遭到攻击。马上调两辆眼镜蛇过去！
+Drone_Commander_Ds_Serg_Two_02	drone_commander_ds_serg_two	民兵	Cobra offline, I’ve got two in support.	眼镜蛇掉线，我派了两辆支援。
+Drone_Commander_Ds_Serg_Two_03	drone_commander_ds_serg_two	民兵	Drone offline. Two Cobras inbound.	无人机掉线。两辆眼镜蛇正在赶来。
+Drone_Commander_Ds_Spotted_01	drone_commander_ds_spotted	丧钟	I’m here Batman, let’s play.	我在这儿，蝙蝠侠，来玩玩吧。
+Drone_Commander_Ds_Spotted_02	drone_commander_ds_spotted	丧钟	No, escape, Bat!	你逃不掉，蝙蝠！
+Drone_Commander_Ds_Spotted_03	drone_commander_ds_spotted	丧钟	There you are!	原来你在这儿！
+Drone_Commander_Ds_Spotted_04	drone_commander_ds_spotted	丧钟	Gotcha Dark Knight!	逮到你了，黑暗骑士！
+Drone_Commander_Ds_Spotted_05	drone_commander_ds_spotted	丧钟	I’ve got you!	我逮到你了！
+Drone_Commander_Ds_Spotted_06	drone_commander_ds_spotted	丧钟	You’re dead!	你死定了！
+Drone_Commander_Ds_Spotted_07	drone_commander_ds_spotted	丧钟	You can’t hide from me!	你躲不开我！
+Drone_Commander_Ds_Stage_1_Chase_01	drone_commander_ds_stage_1_chase	丧钟	I’ve got you now!	这下我逮到你了！
+Drone_Commander_Ds_Stage_1_Chase_02	drone_commander_ds_stage_1_chase	丧钟	You’re not getting away!	你别想跑！
+Drone_Commander_Ds_Stage_1_Chase_03	drone_commander_ds_stage_1_chase	丧钟	You die here!	你就死在这儿吧！
+Drone_Commander_Ds_Stage_1_Chase_04	drone_commander_ds_stage_1_chase	丧钟	Let’s end this!	做个了断吧！
+Drone_Commander_Ds_Stage_1_Chase_05	drone_commander_ds_stage_1_chase	丧钟	I’m right behind you Batman!	我就在你身后，蝙蝠侠！
+Drone_Commander_Ds_Stage_1_Search_01	drone_commander_ds_stage_1_search	丧钟	No one escapes me.	没人能从我手里逃掉。
+Drone_Commander_Ds_Stage_1_Search_02	drone_commander_ds_stage_1_search	丧钟	It ends here, Batman.	到此为止了，蝙蝠侠。
+Drone_Commander_Ds_Stage_1_Search_03	drone_commander_ds_stage_1_search	丧钟	This time, Batman, only I walk away.	这一次，蝙蝠侠，只有我能活着离开。
+Drone_Commander_Ds_Stage_1_Search_04	drone_commander_ds_stage_1_search	丧钟	I’ll find you!	我会找到你的！
+Drone_Commander_Ds_Stage_1_Search_05	drone_commander_ds_stage_1_search	丧钟	Come out and face me.	出来面对我。
+Drone_Commander_Ds_Stage_2_Chase_01	drone_commander_ds_stage_2_chase	丧钟	There’s no getting away!	你跑不掉的！
+Drone_Commander_Ds_Stage_2_Chase_02	drone_commander_ds_stage_2_chase	丧钟	You’re mine, Bat!	你归我了，蝙蝠！
+Drone_Commander_Ds_Stage_2_Chase_03	drone_commander_ds_stage_2_chase	丧钟	It ends here!	到此为止了！
+Drone_Commander_Ds_Stage_2_Chase_04	drone_commander_ds_stage_2_chase	丧钟	You won’t escape!	你逃不掉的！
+Drone_Commander_Ds_Stage_2_Chase_05	drone_commander_ds_stage_2_chase	丧钟	You’re in my sights!	你在我的准星里了！
+Drone_Commander_Ds_Stage_2_Search_01	drone_commander_ds_stage_2_search	丧钟	I’m stalking you now.	我在追踪你了。
+Drone_Commander_Ds_Stage_2_Search_02	drone_commander_ds_stage_2_search	丧钟	Find a good place to hide, I’m coming.	找个好地方躲起来吧，我来了。
+Drone_Commander_Ds_Stage_2_Search_03	drone_commander_ds_stage_2_search	丧钟	I’ve hunted better men than you. Killed them too.	比你强的人我都猎杀过。他们也都被我杀掉了。
+Drone_Commander_Ds_Stage_2_Search_04	drone_commander_ds_stage_2_search	丧钟	No one escapes me!	没人能从我手里逃掉！
+Drone_Commander_Ds_Stage_2_Search_05	drone_commander_ds_stage_2_search	丧钟	What’s the matter Batman, afraid?	怎么了，蝙蝠侠，害怕了？
+Drone_Commander_Ds_Stage_3_Chase_01	drone_commander_ds_stage_3_chase	丧钟	You’re dead!	你死定了！
+Drone_Commander_Ds_Stage_3_Chase_02	drone_commander_ds_stage_3_chase	丧钟	You’re mine!	你归我了！
+Drone_Commander_Ds_Stage_3_Chase_03	drone_commander_ds_stage_3_chase	丧钟	No escape, Batman!	无路可逃，蝙蝠侠！
+Drone_Commander_Ds_Stage_3_Chase_04	drone_commander_ds_stage_3_chase	丧钟	Get ready, Bat!	准备好吧，蝙蝠！
+Drone_Commander_Ds_Stage_3_Chase_05	drone_commander_ds_stage_3_chase	丧钟	I’m coming for you!	我来找你了！
+Drone_Commander_Ds_Stage_3_Search_01	drone_commander_ds_stage_3_search	丧钟	Where are you?!	你在哪儿？！
+Drone_Commander_Ds_Stage_3_Search_02	drone_commander_ds_stage_3_search	丧钟	Quit hiding!	别躲了！
+Drone_Commander_Ds_Stage_3_Search_03	drone_commander_ds_stage_3_search	丧钟	Face me!	出来面对我！
+Drone_Commander_Ds_Stage_3_Search_04	drone_commander_ds_stage_3_search	丧钟	Come out!	出来！
+Drone_Commander_Ds_Stage_3_Search_05	drone_commander_ds_stage_3_search	丧钟	I will find you!	我会找到你的！
+Drone_Commander_Ds_Stage_4_Missiles_01	drone_commander_ds_stage_4_missiles	丧钟	It’s over!	都结束了！
+Drone_Commander_Ds_Stage_4_Missiles_02	drone_commander_ds_stage_4_missiles	丧钟	Goodbye, Batman.	再见，蝙蝠侠。
+Drone_Commander_Ds_Stage_4_Missiles_03	drone_commander_ds_stage_4_missiles	丧钟	I’ll blow that car apart!	我要把那辆车炸成碎片！
+Drone_Commander_Ds_Stage_4_Missiles_04	drone_commander_ds_stage_4_missiles	丧钟	You’re a dead man!	你死定了！
+Drone_Commander_Ds_Stage_4_Missiles_05	drone_commander_ds_stage_4_missiles	丧钟	You’re done!	你完了！
+Drone_Commander_Ds_Stage_4_Search_01	drone_commander_ds_stage_4_search	丧钟	Fight me, you coward!	跟我打，你这个懦夫！
+Drone_Commander_Ds_Stage_4_Search_02	drone_commander_ds_stage_4_search	丧钟	Come out!	出来！
+Drone_Commander_Ds_Stage_4_Search_03	drone_commander_ds_stage_4_search	丧钟	Where are you?!	你在哪儿？！
+Drone_Commander_Ds_Stage_4_Search_04	drone_commander_ds_stage_4_search	丧钟	I’ll find you!	我会找到你的！
+Drone_Commander_Ds_Stage_4_Search_05	drone_commander_ds_stage_4_search	丧钟	Face me, Bat!	出来面对我，蝙蝠！
+Drone_Commander_Ds_Target_Lost_01	drone_commander_ds_target_lost	丧钟	Never had you down as a coward, Batman.	从没想过你是个懦夫，蝙蝠侠。
+Drone_Commander_Ds_Target_Lost_02	drone_commander_ds_target_lost	丧钟	To run is unbecoming of a soldier.	逃跑可不像个军人。
+Drone_Commander_Ds_Target_Lost_03	drone_commander_ds_target_lost	丧钟	Fight Batman, you owe me.	来打啊，蝙蝠侠，你欠我的。
+Drone_Commander_Ds_Target_Lost_04	drone_commander_ds_target_lost	丧钟	Only so many places you can hide. I know them all.	你能躲的地方就那么几个。我全都知道。
+Drone_Commander_Ds_Target_Lost_05	drone_commander_ds_target_lost	丧钟	I thought you were a soldier.	我还以为你是个军人。
+Drone_Commander_Ds_Target_Lost_06	drone_commander_ds_target_lost	丧钟	Flee the fight, die with dishonor.	临阵脱逃，死得可耻。
+Drone_Commander_Ds_Target_Lost_Serg_01	drone_commander_ds_target_lost_serg	民兵	Target’s lost!	目标丢失！
+Drone_Commander_Ds_Target_Lost_Serg_02	drone_commander_ds_target_lost_serg	民兵	Batman’s gone, I’ve lost him.	蝙蝠侠不见了，我跟丢他了。
+Drone_Commander_Ds_Target_Lost_Serg_03	drone_commander_ds_target_lost_serg	民兵	Target disappeared.	目标消失了。
+Drone_Commander_Emp_A_01	drone_commander_emp_a	阿卡姆骑士	EMP strike! Get systems back online.	电磁脉冲攻击！让系统恢复上线。
+Drone_Commander_Emp_A_02	drone_commander_emp_a	民兵	Yes sir!	是，长官！
+Drone_Commander_Emp_Ak_01	drone_commander_emp_ak	阿卡姆骑士	Not this time, Dark Knight.	这次可不行，黑暗骑士。
+Drone_Commander_Emp_B_01	drone_commander_emp_b	阿卡姆骑士	Systems disabled. Reboot sergeant!	系统失灵。重启，中士！
+Drone_Commander_Emp_B_02	drone_commander_emp_b	民兵	Affirmative!	收到！
+Drone_Commander_Emp_Serg_01	drone_commander_emp_serg	民兵	EMP strike! Rebooting systems!	电磁脉冲攻击！正在重启系统！
+Drone_Commander_Emp_Serg_02	drone_commander_emp_serg	民兵	Systems disabled. Getting them back online!	系统失灵。正在恢复上线！
+Drone_Commander_Engage_Serg_01	drone_commander_engage_serg	民兵	Target spotted, Chinatown!	发现目标，在唐人街！
+Drone_Commander_Engage_Serg_02	drone_commander_engage_serg	民兵	I got him, he’s in China Town!	我找到他了，他在唐人街！
+Drone_Commander_Engage_Serg_03	drone_commander_engage_serg	民兵	He’s in the canal!	他在运河里！
+Drone_Commander_Engage_Serg_04	drone_commander_engage_serg	民兵	Target spotted, Falcone Shipping Yard!	发现目标，在法尔科内货运场！
+Drone_Commander_Engage_Serg_05	drone_commander_engage_serg	民兵	Target found, Clock Tower!	找到目标，在钟楼！
+Drone_Commander_Engage_Serg_06	drone_commander_engage_serg	民兵	He’s by the Clock Tower!	他在钟楼旁边！
+Drone_Commander_Engage_Serg_07	drone_commander_engage_serg	民兵	He’s in the Cauldron!	他在坩埚区！
+Drone_Commander_Engage_Serg_08	drone_commander_engage_serg	民兵	Batman spotted, Cauldron!	发现蝙蝠侠，在坩埚区！
+Drone_Commander_Hack_Ak_01	drone_commander_hack_ak	阿卡姆骑士	That won’t work on me Batman!	这招对我没用，蝙蝠侠！
+Drone_Commander_Hack_Dual_A_01	drone_commander_hack_dual_a	阿卡姆骑士	Batman’s overriding a Cobra. Initiate counter measures.	蝙蝠侠正在夺取一辆眼镜蛇的控制权。启动反制措施。
+Drone_Commander_Hack_Dual_A_02	drone_commander_hack_dual_a	民兵	Yes sir!	是，长官！
+Drone_Commander_Hack_Dual_B_01	drone_commander_hack_dual_b	阿卡姆骑士	System breach, sergeant!	系统被入侵，中士！
+Drone_Commander_Hack_Dual_B_02	drone_commander_hack_dual_b	民兵	I’m on it, sir! Support units inbound!	我来处理，长官！支援单位正在赶来！
+Drone_Commander_Hack_Dual_C_01	drone_commander_hack_dual_c	阿卡姆骑士	He’s overriding drone controls.	他正在夺取无人机的控制权。
+Drone_Commander_Hack_Dual_C_02	drone_commander_hack_dual_c	民兵	Sending units to intercept!	正在派单位去拦截！
+Drone_Commander_Heard_Sound_Ak_01	drone_commander_heard_sound_ak	阿卡姆骑士	My drones can hear you, Dark Knight.	我的无人机听得见你，黑暗骑士。
+Drone_Commander_Heard_Sound_Ak_02	drone_commander_heard_sound_ak	阿卡姆骑士	I can hear everything Batman.	我什么都听得见，蝙蝠侠。
+Drone_Commander_Heard_Sound_Dual_A_01	drone_commander_heard_sound_dual_a	民兵	Sensors are spiking.	传感器读数激增。
+Drone_Commander_Heard_Sound_Dual_A_02	drone_commander_heard_sound_dual_a	阿卡姆骑士	He doesn’t get away.	别让他跑了。
+Drone_Commander_Heard_Sound_Dual_B_01	drone_commander_heard_sound_dual_b	民兵	Sensors activated. Triangulating location.	传感器已启动。正在三角定位。
+Drone_Commander_Heard_Sound_Dual_B_02	drone_commander_heard_sound_dual_b	阿卡姆骑士	Get him, sergeant.	抓住他，中士。
+Drone_Commander_Heard_Sound_Dual_C_01	drone_commander_heard_sound_dual_c	阿卡姆骑士	Disturbance detected. After him.	探测到异动。去追他。
+Drone_Commander_Heard_Sound_Dual_C_02	drone_commander_heard_sound_dual_c	民兵	Yes sir!	是，长官！
+Drone_Commander_Hit_Batmobile_Ak_01	drone_commander_hit_batmobile_ak	阿卡姆骑士	Your armor’s weak!	你的装甲太弱了！
+Drone_Commander_Hit_Batmobile_Ak_02	drone_commander_hit_batmobile_ak	阿卡姆骑士	We’re too strong for you.	我们太强了，你不是对手。
+Drone_Commander_Hit_Batmobile_Ak_03	drone_commander_hit_batmobile_ak	阿卡姆骑士	You’re dying, Batman.	你快死了，蝙蝠侠。
+Drone_Commander_Hit_Batmobile_Serg_01	drone_commander_hit_batmobile_serg	民兵	Target hit!	命中目标！
+Drone_Commander_Hit_Batmobile_Serg_02	drone_commander_hit_batmobile_serg	民兵	Confirmed hit!	确认命中！
+Drone_Commander_Hit_Batmobile_Serg_03	drone_commander_hit_batmobile_serg	民兵	Got him!	打中他了！
+Drone_Commander_Hit_Batmobile_Serg_04	drone_commander_hit_batmobile_serg	民兵	Feel that Batman?!	尝到滋味了吧，蝙蝠侠？！
+Drone_Commander_Hit_Batmobile_Serg_05	drone_commander_hit_batmobile_serg	民兵	You won’t last this fight!	这一仗你撑不下来！
+Drone_Commander_Hit_Batmobile_Serg_06	drone_commander_hit_batmobile_serg	民兵	You can’t win!	你赢不了！
+Drone_Commander_Investigate_Failed_Dual_A_01	drone_commander_investigate_failed_dual_a	民兵	Target unacquired.	未捕获目标。
+Drone_Commander_Investigate_Failed_Dual_A_02	drone_commander_investigate_failed_dual_a	阿卡姆骑士	I will find you Batman!	我会找到你的，蝙蝠侠！
+Drone_Commander_Investigate_Failed_Dual_B_01	drone_commander_investigate_failed_dual_b	民兵	Couldn’t find him, sir. He’s gone.	没找到他，长官。他不见了。
+Drone_Commander_Investigate_Failed_Dual_B_02	drone_commander_investigate_failed_dual_b	阿卡姆骑士	You can’t hide, Dark Knight!	你躲不了，黑暗骑士！
+Drone_Commander_Patrol_Dual_A_01	drone_commander_patrol_dual_a	民兵	Sector clear, sir.	区域安全，长官。
+Drone_Commander_Patrol_Dual_A_02	drone_commander_patrol_dual_a	阿卡姆骑士	Keep looking.	继续找。
+Drone_Commander_Patrol_Dual_B_01	drone_commander_patrol_dual_b	民兵	All clear. Continuing area patrol.	一切安全。继续区域巡逻。
+Drone_Commander_Patrol_Dual_B_02	drone_commander_patrol_dual_b	阿卡姆骑士	Hear that Batman, this isn’t over.	听见了吗，蝙蝠侠，这还没完。
+Drone_Commander_Spotted_01	drone_commander_spotted	阿卡姆骑士	I see you!	我看见你了！
+Drone_Commander_Spotted_02	drone_commander_spotted	阿卡姆骑士	I’m coming for you!	我来找你了！
+Drone_Commander_Spotted_03	drone_commander_spotted	阿卡姆骑士	I found you!	我找到你了！
+Drone_Commander_Spotted_04	drone_commander_spotted	阿卡姆骑士	There you are!	原来你在这儿！
+Drone_Commander_Target_Lost_Ak_01	drone_commander_target_lost_ak	阿卡姆骑士	Stay and fight!	别跑，来打！
+Drone_Commander_Target_Lost_Ak_02	drone_commander_target_lost_ak	阿卡姆骑士	Stop running Batman!	别再跑了，蝙蝠侠！
+Drone_Commander_Target_Lost_Ak_03	drone_commander_target_lost_ak	阿卡姆骑士	Fight me!	跟我打！
+Drone_Commander_Target_Lost_Investigate_Dual_A_01	drone_commander_target_lost_investigate_dual_a	阿卡姆骑士	We know his location, find him.	我们知道他的位置，找到他。
+Drone_Commander_Target_Lost_Investigate_Dual_A_02	drone_commander_target_lost_investigate_dual_a	民兵	Yes sir.	是，长官。
+Drone_Commander_Target_Lost_Investigate_Dual_B_01	drone_commander_target_lost_investigate_dual_b	阿卡姆骑士	Search the area, he’s there.	搜索这一带，他就在那儿。
+Drone_Commander_Target_Lost_Investigate_Dual_B_02	drone_commander_target_lost_investigate_dual_b	民兵	He won’t get away, sir.	他跑不掉的，长官。
+Drone_Commander_Target_Lost_Serg_01	drone_commander_target_lost_serg	民兵	Target’s lost!	目标丢失！
+Drone_Commander_Target_Lost_Serg_02	drone_commander_target_lost_serg	民兵	Batman’s gone, I’ve lost him.	蝙蝠侠不见了，我跟丢他了。
+Drone_Commander_Target_Lost_Serg_03	drone_commander_target_lost_serg	民兵	Target disappeared.	目标消失了。
+Drone_Destroyed_All_Botanical_01	drone_destroyed_all_botanical	民兵	The attack drones are destroyed. We can’t take Ivy with Batman protecting her.	攻击无人机都被摧毁了。有蝙蝠侠护着，我们拿不下毒藤女。
+Drone_Destroyed_All_Botanical_02	drone_destroyed_all_botanical	阿卡姆骑士	I’ve deployed Cobra tanks. Kill him or run him off the island.	我已经部署了眼镜蛇坦克。要么杀了他，要么把他赶出这座岛。
+Drone_Destroyed_All_Botanical_03	drone_destroyed_all_botanical	民兵	I have a lock on his position now, sir. He’s surrounded.	我锁定他的位置了，长官。他被包围了。
+Drone_Destroyed_All_Bridge_01	drone_destroyed_all_bridge	民兵	Arkham Knight, come in? Defenses breached, he’s moving onto Miagani Island.	阿卡姆骑士，听到请回答？防线被突破，他正在进入米亚加尼岛。
+Drone_Destroyed_All_Bridge_03	drone_destroyed_all_bridge	阿卡姆骑士	Not now sergeant. Establish roadblocks, lock the island down.	现在没空，中士。设立路障，封锁全岛。
+Drone_Destroyed_All_Gcpd_01	drone_destroyed_all_gcpd	民兵	There’s nothing left, sir. Nothing.	什么都不剩了，长官。什么都没了。
+Drone_Destroyed_All_Gcpd_02	drone_destroyed_all_gcpd	稻草人	You played your part. Now Batman will play his.	你的戏份演完了。现在该蝙蝠侠演他的了。
+Drone_Destroyed_All_Gen_Serg_01	drone_destroyed_all_gen_serg	民兵	Drones offline!	无人机全部掉线！
+Drone_Destroyed_All_Gen_Serg_02	drone_destroyed_all_gen_serg	民兵	Damn you, Batman!	该死的，蝙蝠侠！
+Drone_Destroyed_All_Gen_Serg_03	drone_destroyed_all_gen_serg	民兵	I’ll crush you next time, Dark Knight!	下次我一定碾碎你，黑暗骑士！
+Drone_Destroyed_All_Gen_Serg_04	drone_destroyed_all_gen_serg	民兵	You won’t beat me next time!	下次你可赢不了我！
+Drone_Destroyed_All_Gen_Serg_05	drone_destroyed_all_gen_serg	民兵	This ain’t over!	这还没完！
+Drone_Destroyed_All_Gen_Serg_06	drone_destroyed_all_gen_serg	民兵	I’ll find you, and when I do you’re dead!	我会找到你的，等我找到你，你就死定了！
+Drone_Destroyed_All_Gen_Serg_07	drone_destroyed_all_gen_serg	民兵	There’s more where that came from!	这种东西我多得是！
+Drone_Destroyed_All_Gen_Serg_08	drone_destroyed_all_gen_serg	民兵	You’re gonna lose eventually. It’s inevitable!	你早晚会输的。躲不掉的！
+Drone_Destroyed_All_Gen_Serg_09	drone_destroyed_all_gen_serg	民兵	You’re time’s gonna come, Batman! Just wait.	你的死期会来的，蝙蝠侠！等着吧。
+Drone_Destroyed_All_Gen_Serg_10	drone_destroyed_all_gen_serg	民兵	I can take the loss, you can’t!	这点损失我承受得起，你可不行！
+Drone_Destroyed_All_Graveyard_01	drone_destroyed_all_graveyard	民兵	He wiped them out sir. We’re gonna need more tanks.	他把它们全歼了，长官。我们需要更多坦克。
+Drone_Destroyed_All_Graveyard_02	drone_destroyed_all_graveyard	阿卡姆骑士	No. Now he needs to face me.	不用。现在，他得面对我了。
+Drone_Destroyed_All_Tunnel_01	drone_destroyed_all_tunnel	民兵	Status update. Entrance armor disabled.	状态更新。入口的装甲部队已失去战斗力。
+Drone_Destroyed_All_Yard_Inner_01	drone_destroyed_all_yard_inner	阿卡姆骑士	Scarecrow, you read me? He took out the container yard drones. He’s wasting his time. There’s nothing there.	稻草人，你听得到吗？他干掉了集装箱堆场的无人机。他在白费工夫。那里什么都没有。
+Drone_Destroyed_All_Yard_Inner_02	drone_destroyed_all_yard_inner	稻草人	Nothing we know of.	据我们所知，什么都没有。
+Drone_Destroyed_Dual_A_01	drone_destroyed_dual_a	民兵	Lost contact with a drone, sir.	跟一架无人机失去了联系，长官。
+Drone_Destroyed_Dual_A_02	drone_destroyed_dual_a	阿卡姆骑士	Send backup now!	马上派后援！
+Drone_Destroyed_Dual_B_01	drone_destroyed_dual_b	民兵	Drone feed offline.	无人机信号中断。
+Drone_Destroyed_Dual_B_02	drone_destroyed_dual_b	阿卡姆骑士	Hit back!	还击！
+Drone_Destroyed_Dual_C_01	drone_destroyed_dual_c	民兵	We lost one, sir.	我们损失了一架，长官。
+Drone_Destroyed_Dual_C_02	drone_destroyed_dual_c	阿卡姆骑士	He’s making you look like a fool!	他把你耍得像个傻瓜！
+Drone_Destroyed_Dual_D_01	drone_destroyed_dual_d	民兵	He got a drone!	他打掉了一架无人机！
+Drone_Destroyed_Dual_D_02	drone_destroyed_dual_d	阿卡姆骑士	No!	不！
+Drone_Destroyed_Dual_E_01	drone_destroyed_dual_e	民兵	Batman took out a drone.	蝙蝠侠干掉了一架无人机。
+Drone_Destroyed_Dual_E_02	drone_destroyed_dual_e	阿卡姆骑士	Make him pay.	让他付出代价。
+Drone_Destroyed_Serg_20	drone_destroyed_serg	民兵	Drone offline!	无人机掉线！
+Drone_Destroyed_Serg_21	drone_destroyed_serg	民兵	I’ve lost a drone!	我损失了一架无人机！
+Drone_Destroyed_Serg_22	drone_destroyed_serg	民兵	Batman’s taken out a drone!	蝙蝠侠干掉了一架无人机！
+Drone_Destroyed_Serg_23	drone_destroyed_serg	民兵	Drone down!	无人机被击毁！
+Drone_Destroyed_Serg_24	drone_destroyed_serg	民兵	Drone’s been hit!	无人机被击中！
+Drone_Destroyed_Serg_25	drone_destroyed_serg	民兵	Alpha target’s hit a drone!	首要目标击中了一架无人机！
+Drone_Destroyed_Serg_26	drone_destroyed_serg	民兵	Cobra down!	眼镜蛇被击毁！
+Drone_Destroyed_Serg_27	drone_destroyed_serg	民兵	Cobra offline!	眼镜蛇掉线！
+Drone_Destroyed_Serg_28	drone_destroyed_serg	民兵	I’ve lost a Cobra!	我损失了一辆眼镜蛇！
+Drone_Destroyed_Serg_29	drone_destroyed_serg	民兵	Batman’s taken out a Cobra!	蝙蝠侠干掉了一辆眼镜蛇！
+Drone_Destroyed_Serg_30	drone_destroyed_serg	民兵	Cobra got hit!	眼镜蛇被击中！
+Drone_Destroyed_Serg_31	drone_destroyed_serg	民兵	Rattler down!	响尾蛇被击毁！
+Drone_Destroyed_Serg_32	drone_destroyed_serg	民兵	Rattler offline!	响尾蛇掉线！
+Drone_Destroyed_Serg_33	drone_destroyed_serg	民兵	Lost a Rattler!	损失一辆响尾蛇！
+Drone_Destroyed_Serg_34	drone_destroyed_serg	民兵	Batman’s taken out a Rattler!	蝙蝠侠干掉了一辆响尾蛇！
+Drone_Destroyed_Serg_35	drone_destroyed_serg	民兵	Rattler’s been hit!	响尾蛇被击中！
+Drone_Destroyed_Serg_36	drone_destroyed_serg	民兵	Direct hit on a Rattler!	响尾蛇被直接命中！
+Drone_Destroyed_Serg_37	drone_destroyed_serg	民兵	Diamondback offline!	菱斑蛇掉线！
+Drone_Destroyed_Serg_38	drone_destroyed_serg	民兵	Diamondback down!	菱斑蛇被击毁！
+Drone_Destroyed_Serg_39	drone_destroyed_serg	民兵	Lost a Diamond!	损失一辆菱斑蛇！
+Drone_Destroyed_Serg_40	drone_destroyed_serg	民兵	Batman just took out a Diamondback!	蝙蝠侠刚干掉了一辆菱斑蛇！
+Drone_Destroyed_Serg_41	drone_destroyed_serg	民兵	Twin Rattler down!	双管响尾蛇被击毁！
+Drone_Destroyed_Serg_42	drone_destroyed_serg	民兵	Twin Rattler offline!	双管响尾蛇掉线！
+Drone_Destroyed_Serg_43	drone_destroyed_serg	民兵	He just wasted a Twin Rattler!	他刚干掉了一辆双管响尾蛇！
+Drone_Destroyed_Serg_44	drone_destroyed_serg	民兵	Twin Rattler hit!	双管响尾蛇被击中！
+Drone_Destroyed_Serg_45	drone_destroyed_serg	民兵	Mamba offline!	曼巴掉线！
+Drone_Destroyed_Serg_46	drone_destroyed_serg	民兵	Mamba down!	曼巴被击毁！
+Drone_Destroyed_Serg_47	drone_destroyed_serg	民兵	Lost a Mamba drone!	损失一辆曼巴无人机！
+Drone_Destroyed_Serg_48	drone_destroyed_serg	民兵	Mamba’s been hit!	曼巴被击中！
+Drone_Destroyed_Serg_49	drone_destroyed_serg	民兵	Boa offline!	巨蚺掉线！
+Drone_Destroyed_Serg_50	drone_destroyed_serg	民兵	Boa down!	巨蚺被击毁！
+Drone_Destroyed_Serg_51	drone_destroyed_serg	民兵	Dragon offline!	飞龙掉线！
+Drone_Destroyed_Serg_52	drone_destroyed_serg	民兵	Dragon’s been taken out!	飞龙被干掉了！
+Drone_Destroyed_Serg_53	drone_destroyed_serg	民兵	Dragon down!	飞龙被击毁！
+Drone_Destroyed_Serg_54	drone_destroyed_serg	民兵	Serpent offline!	巨蛇掉线！
+Drone_Destroyed_Serg_55	drone_destroyed_serg	民兵	Serpent down!	巨蛇被击毁！
+Drone_Destroyed_Serg_56	drone_destroyed_serg	民兵	Batman just hit a Serpent drone!	蝙蝠侠刚击中了一架巨蛇无人机！
+Drone_Emp_Dual_A_01	drone_emp_dual_a	民兵	Target’s disabled a drone!	目标让一架无人机瘫痪了！
+Drone_Emp_Dual_A_02	drone_emp_dual_a	丧钟	Get it back online. Destroy him!	让它恢复上线。消灭他！
+Drone_Emp_Dual_B_01	drone_emp_dual_b	民兵	EMP strike! Drone disabled!	电磁脉冲攻击！无人机瘫痪！
+Drone_Emp_Dual_B_02	drone_emp_dual_b	丧钟	Reboot now! Hit back!	马上重启！还击！
+Drone_Emp_Dual_C_01	drone_emp_dual_c	丧钟	Batman’s fried your targeting systems.	蝙蝠侠烧掉了你的瞄准系统。
+Drone_Emp_Dual_C_02	drone_emp_dual_c	民兵	Rebooting now! I’ll get him!	正在重启！我会干掉他的！
+Drone_Emp_First_01	drone_emp_first	民兵	Sir, I’ve got a system shutdown on multiple drones!	长官，我这边多架无人机系统关闭！
+Drone_Emp_First_02	drone_emp_first	阿卡姆骑士	He’s using an EMP sergeant. Reboot systems now!	他用的是电磁脉冲，中士。马上重启系统！
+Drone_Emp_Serg_01	drone_emp_serg	民兵	EMP surge detected. Rebooting drone systems!	检测到电磁脉冲。正在重启无人机系统！
+Drone_Emp_Serg_02	drone_emp_serg	民兵	EMP strike! Getting systems back online!	电磁脉冲攻击！正在让系统恢复上线！
+Drone_Emp_Serg_03	drone_emp_serg	民兵	Systems offline. EMP detected!	系统掉线。检测到电磁脉冲！
+Drone_Emp_Serg_04	drone_emp_serg	民兵	EMP strike. System reboot initiated.	电磁脉冲攻击。已启动系统重启。
+Drone_Emp_Serg_05	drone_emp_serg	民兵	EMP!	电磁脉冲！
+Drone_Emp_Serg_06	drone_emp_serg	民兵	EMP attack, I’m bringing them back online.	电磁脉冲攻击，我正在让它们恢复上线。
+Drone_Emp_Serg_07	drone_emp_serg	民兵	EMP! Systems disabled!	电磁脉冲！系统失灵！
+Drone_Engage_Multi_Ak_01	drone_engage_multi_ak	阿卡姆骑士	You won’t get away this time!	这次你跑不掉的！
+Drone_Engage_Multi_Ak_02	drone_engage_multi_ak	阿卡姆骑士	I’m done fighting fair!	我不跟你公平打了！
+Drone_Engage_Multi_Ak_03	drone_engage_multi_ak	阿卡姆骑士	You’re outnumbered, Batman!	你寡不敌众，蝙蝠侠！
+Drone_Engage_Multi_Ak_04	drone_engage_multi_ak	阿卡姆骑士	You’re surrounded! Give up!	你被包围了！投降吧！
+Drone_Engage_Multi_Ak_05	drone_engage_multi_ak	阿卡姆骑士	You can’t hide in my city!	在我的城市里，你躲不了！
+Drone_Engage_Multi_Ak_06	drone_engage_multi_ak	阿卡姆骑士	I own these streets Dark Knight!	这些街道是我的，黑暗骑士！
+Drone_Engage_Multi_Ak_07	drone_engage_multi_ak	阿卡姆骑士	Let’s put that car to the test!	让我们试试那辆车有多大能耐！
+Drone_Engage_Multi_Dual_A_01	drone_engage_multi_dual_a	民兵	Batman’s here!	蝙蝠侠来了！
+Drone_Engage_Multi_Dual_A_02	drone_engage_multi_dual_a	阿卡姆骑士	Engage multiple units! Crush him!	多个单位一起上！碾碎他！
+Drone_Engage_Multi_Dual_B_01	drone_engage_multi_dual_b	民兵	Multiple units engaging!	多个单位正在交战！
+Drone_Engage_Multi_Dual_B_02	drone_engage_multi_dual_b	阿卡姆骑士	He doesn’t get away!	别让他跑了！
+Drone_Engage_Multi_Dual_C_01	drone_engage_multi_dual_c	民兵	Batman’s here!	蝙蝠侠来了！
+Drone_Engage_Multi_Dual_C_02	drone_engage_multi_dual_c	阿卡姆骑士	Surround him! Destroy him!	包围他！消灭他！
+Drone_Engage_Multi_Dual_E_01	drone_engage_multi_dual_e	民兵	He’s here!	他来了！
+Drone_Engage_Multi_Dual_E_02	drone_engage_multi_dual_e	阿卡姆骑士	Engage!	开战！
+Drone_Engage_Multi_Dual_F_01	drone_engage_multi_dual_f	阿卡姆骑士	You’ve got him!	他是你的了！
+Drone_Engage_Multi_Dual_F_02	drone_engage_multi_dual_f	民兵	Sir, I’m engaging!	长官，我正在交战！
+Drone_Engage_Multi_Dual_G_01	drone_engage_multi_dual_g	民兵	Drones engaging!	无人机正在交战！
+Drone_Engage_Multi_Dual_G_02	drone_engage_multi_dual_g	阿卡姆骑士	Make it count!	好好打！
+Drone_Engage_Multi_Dual_H_01	drone_engage_multi_dual_h	民兵	Target sighted!	发现目标！
+Drone_Engage_Multi_Dual_H_02	drone_engage_multi_dual_h	阿卡姆骑士	Destroy him!	消灭他！
+Drone_Engage_Multi_Dual_I_01	drone_engage_multi_dual_i	民兵	Batman sighted!	发现蝙蝠侠！
+Drone_Engage_Multi_Dual_I_02	drone_engage_multi_dual_i	阿卡姆骑士	Crush him!	碾碎他！
+Drone_Engage_Multi_Serg_01	drone_engage_multi_serg	民兵	I’m attacking from all sides, Batman!	我从四面八方进攻，蝙蝠侠！
+Drone_Engage_Multi_Serg_02	drone_engage_multi_serg	民兵	Fight your way out of this!	看你怎么杀出去！
+Drone_Engage_Multi_Serg_03	drone_engage_multi_serg	民兵	We own the streets, Batman, not you!	街道是我们的，蝙蝠侠，不是你的！
+Drone_Engage_Multi_Serg_04	drone_engage_multi_serg	民兵	There’s too many this time, Batman!	这次我们人多势众，蝙蝠侠！
+Drone_Engage_Multi_Serg_05	drone_engage_multi_serg	民兵	I’m destroying that car, then you!	我先毁了那辆车，再收拾你！
+Drone_Engage_Multi_Serg_06	drone_engage_multi_serg	民兵	You’re not getting away Batman!	你跑不掉的，蝙蝠侠！
+Drone_Engage_Multi_Serg_07	drone_engage_multi_serg	民兵	Gonna wreck that car!	我要砸烂那辆车！
+Drone_Engage_Single_Ak_01	drone_engage_single_ak	阿卡姆骑士	There you are!	原来你在这儿！
+Drone_Engage_Single_Ak_02	drone_engage_single_ak	阿卡姆骑士	Want a fight?!	想打架吗？！
+Drone_Engage_Single_Ak_03	drone_engage_single_ak	阿卡姆骑士	One on one, Batman!	一对一，蝙蝠侠！
+Drone_Engage_Single_Ak_04	drone_engage_single_ak	阿卡姆骑士	I’m everywhere!	我无处不在！
+Drone_Engage_Single_Ak_05	drone_engage_single_ak	阿卡姆骑士	I see you, Batman!	我看见你了，蝙蝠侠！
+Drone_Engage_Single_Ak_06	drone_engage_single_ak	阿卡姆骑士	Nowhere to hide!	没地方躲了！
+Drone_Engage_Single_Ak_07	drone_engage_single_ak	阿卡姆骑士	This is my city!	这是我的城市！
+Drone_Engage_Single_Ak_08	drone_engage_single_ak	阿卡姆骑士	It’s over Dark Knight!	结束了，黑暗骑士！
+Drone_Engage_Single_Serg_01	drone_engage_single_serg	民兵	Engaging target!	与目标交火！
+Drone_Engage_Single_Serg_02	drone_engage_single_serg	民兵	You’re gonna pay!	你会付出代价的！
+Drone_Engage_Single_Serg_03	drone_engage_single_serg	民兵	I’m taking you down!	我要干掉你！
+Drone_Engage_Single_Serg_04	drone_engage_single_serg	民兵	You’re ours, Batman!	你归我们了，蝙蝠侠！
+Drone_Engage_Single_Serg_05	drone_engage_single_serg	民兵	You’re finished!	你完蛋了！
+Drone_Engage_Single_Serg_06	drone_engage_single_serg	民兵	Enemy spotted!	发现敌人！
+Drone_Engage_Single_Serg_07	drone_engage_single_serg	民兵	I’ve got him!	我找到他了！
+Drone_Engage_Single_Serg_08	drone_engage_single_serg	民兵	Found him!	找到他了！
+Drone_Engage_Single_Serg_09	drone_engage_single_serg	民兵	He’s here!	他来了！
+Drone_Engage_Single_Serg_10	drone_engage_single_serg	民兵	It’s Batman!	是蝙蝠侠！
+Drone_Flank_Serg_01	drone_flank_serg	民兵	Drone flank initiated!	无人机开始侧翼包抄！
+Drone_Flank_Serg_02	drone_flank_serg	民兵	Drone moving to flanking position!	无人机正在前往包抄位置！
+Drone_Flank_Serg_03	drone_flank_serg	民兵	I’m flanking him!	我在包抄他！
+Drone_Flank_Serg_04	drone_flank_serg	民兵	Alpha Target flanked!	已包抄首要目标！
+Drone_Flank_Serg_05	drone_flank_serg	民兵	Enemy flanked!	已包抄敌人！
+Drone_Hack_Dual_A_01	drone_hack_dual_a	民兵	Drone hack detected!	检测到无人机被黑！
+Drone_Hack_Dual_A_02	drone_hack_dual_a	丧钟	Sending units to intercept!	正在派单位去拦截！
+Drone_Hack_Dual_B_01	drone_hack_dual_b	民兵	He’s trying to override a drone!	他想夺取一架无人机！
+Drone_Hack_Dual_B_02	drone_hack_dual_b	丧钟	I’m sending support!	我派支援过去！
+Drone_Hack_Dual_C_01	drone_hack_dual_c	丧钟	You just lost control of a drone, sergeant!	你刚刚丢了一架无人机的控制权，中士！
+Drone_Hack_Dual_C_02	drone_hack_dual_c	民兵	Damn it! Assigning support!	该死！正在调派支援！
+Drone_Hack_First_01	drone_hack_first	民兵	Sir, I’ve lost control of a drone. He’s overriding my control protocols!	长官，我失去了一架无人机的控制权。他覆写了我的控制协议！
+Drone_Hack_First_02	drone_hack_first	阿卡姆骑士	Send units to intercept! Take him out!	派单位去拦截！干掉他！
+Drone_Hack_Serg_01	drone_hack_serg	民兵	Drone hack detected! Damn it!	检测到无人机被黑！该死！
+Drone_Hack_Serg_02	drone_hack_serg	民兵	He’s controlling a drone!	他控制了一架无人机！
+Drone_Hack_Serg_03	drone_hack_serg	民兵	Rattler hacked!	响尾蛇被黑！
+Drone_Hack_Serg_04	drone_hack_serg	民兵	Diamondback hacked!	菱斑蛇被黑！
+Drone_Hack_Serg_05	drone_hack_serg	民兵	Mamba drone hacked!	曼巴无人机被黑！
+Drone_Hack_Serg_06	drone_hack_serg	民兵	I’ve lost one, it’s hacked!	我丢了一架，被黑了！
+Drone_Hack_Serg_07	drone_hack_serg	民兵	System breach, Alpha Target’s controlling a drone!	系统被入侵，首要目标控制了一架无人机！
+Drone_Hack_Serg_08	drone_hack_serg	民兵	Batman’s overriding control protocols!	蝙蝠侠正在覆写控制协议！
+Drone_Heard_Sound_Ak_01	drone_heard_sound_ak	阿卡姆骑士	You need to be quieter around here, Dark Knight.	在这儿，你得再安静点，黑暗骑士。
+Drone_Heard_Sound_Ak_02	drone_heard_sound_ak	阿卡姆骑士	Nothing gets past my drones, nothing.	什么都逃不过我的无人机，什么都逃不过。
+Drone_Heard_Sound_Ak_03	drone_heard_sound_ak	阿卡姆骑士	Mistakes are going to cost you, Batman.	失误会让你付出代价，蝙蝠侠。
+Drone_Heard_Sound_Ak_04	drone_heard_sound_ak	阿卡姆骑士	I can hear every move you make.	你的一举一动，我都听得见。
+Drone_Heard_Sound_Dual_A_01	drone_heard_sound_dual_a	民兵	Disturbance recorded.	记录到异动。
+Drone_Heard_Sound_Dual_A_02	drone_heard_sound_dual_a	阿卡姆骑士	Get drones over there, now.	马上派无人机过去。
+Drone_Heard_Sound_Dual_B_01	drone_heard_sound_dual_b	阿卡姆骑士	I’m seeing sensors activated, Commander.	我看到传感器启动了，指挥官。
+Drone_Heard_Sound_Dual_B_02	drone_heard_sound_dual_b	民兵	I’ve got drones inbound, sir.	我派的无人机正在赶过去，长官。
+Drone_Heard_Sound_Dual_C_01	drone_heard_sound_dual_c	民兵	Sensors are spiking.	传感器读数激增。
+Drone_Heard_Sound_Dual_C_02	drone_heard_sound_dual_c	阿卡姆骑士	I want numbers on that location now.	马上往那个位置多派兵力。
+Drone_Heard_Sound_Dual_D_01	drone_heard_sound_dual_d	民兵	Sensors activated. I’ve got a location.	传感器已启动。我得到位置了。
+Drone_Heard_Sound_Dual_D_02	drone_heard_sound_dual_d	阿卡姆骑士	Move fast, sergeant.	动作快，中士。
+Drone_Heard_Sound_Serg_01	drone_heard_sound_serg	民兵	Giving away your position, not too smart.	你暴露自己的位置，可不太聪明。
+Drone_Heard_Sound_Serg_02	drone_heard_sound_serg	民兵	If we can hear you, we can find you.	只要听得见你，我们就找得到你。
+Drone_Heard_Sound_Serg_03	drone_heard_sound_serg	民兵	Losing your touch, Batman.	你退步了，蝙蝠侠。
+Drone_Heard_Sound_Serg_04	drone_heard_sound_serg	民兵	Slip up and you pay the price.	出了岔子，就得付出代价。
+Drone_Heavy_Countdown_01	drone_heavy_countdown	民兵	Four Cobras remaining!	还剩四辆眼镜蛇！
+Drone_Heavy_Countdown_02	drone_heavy_countdown	民兵	Four still in operation!	还有四辆在运作！
+Drone_Heavy_Countdown_03	drone_heavy_countdown	民兵	Sir, we’ve got three Cobras left in the field.	长官，我们场上还剩三辆眼镜蛇。
+Drone_Heavy_Countdown_04	drone_heavy_countdown	民兵	Three Cobras operational!	三辆眼镜蛇在运作！
+Drone_Heavy_Countdown_05	drone_heavy_countdown	民兵	Two Cobras operational!	两辆眼镜蛇在运作！
+Drone_Heavy_Countdown_06	drone_heavy_countdown	民兵	Just two remaining.	只剩两辆了。
+Drone_Heavy_Countdown_07	drone_heavy_countdown	民兵	I’ve got a single unit operational.	我只有一个单位在运作了。
+Drone_Heavy_Countdown_08	drone_heavy_countdown	民兵	One unit still under my command.	还有一个单位听我指挥。
+Drone_Heavy_Response_Serg_None_04	drone_heavy_response_serg_none	民兵	Cobra tank down. Holding formation.	眼镜蛇坦克被击毁。保持队形。
+Drone_Heavy_Response_Serg_None_05	drone_heavy_response_serg_none	民兵	Cobra drone offline. You’re not drawing me out Batman!	眼镜蛇无人机掉线。你别想把我引出去，蝙蝠侠！
+Drone_Heavy_Response_Serg_None_06	drone_heavy_response_serg_none	民兵	We’ve lost a Cobra. Maintaining search pattern.	我们失去了一辆眼镜蛇。保持搜索队形。
+Drone_Heavy_Response_Serg_One_01	drone_heavy_response_serg_one	民兵	Drone offline, sending a Cobra to support.	无人机掉线，派一辆眼镜蛇去支援。
+Drone_Heavy_Response_Serg_One_02	drone_heavy_response_serg_one	民兵	Cobra offline. I’ve got support nearby, I’m sending it in.	眼镜蛇掉线。附近有支援，我这就派过去。
+Drone_Heavy_Response_Serg_One_03	drone_heavy_response_serg_one	民兵	We’ve lost one. Programming Cobra to respond.	我们失去了一辆。正在给眼镜蛇编程，让它去应对。
+Drone_Heavy_Response_Serg_Two_01	drone_heavy_response_serg_two	民兵	Taken a hit. Diverting two Cobras now!	遭到攻击。马上调两辆眼镜蛇过去！
+Drone_Heavy_Response_Serg_Two_02	drone_heavy_response_serg_two	民兵	Cobra offline, I’ve got two in support.	眼镜蛇掉线，我派了两辆支援。
+Drone_Heavy_Response_Serg_Two_03	drone_heavy_response_serg_two	民兵	Drone offline. Two Cobras inbound.	无人机掉线。两辆眼镜蛇正在赶来。
+Drone_Hit_Not_Dead_Serg_01	drone_hit_not_dead_serg	民兵	Drone’s been hit! It’s still in the fight!	无人机被击中！还能战斗！
+Drone_Hit_Not_Dead_Serg_02	drone_hit_not_dead_serg	民兵	Target hit a drone, armor still intact!	目标击中了一架无人机，装甲完好！
+Drone_Hit_Not_Dead_Serg_03	drone_hit_not_dead_serg	民兵	Direct hit on Rattler, armor still holding.	响尾蛇被直接命中，装甲还撑得住。
+Drone_Hit_Not_Dead_Serg_04	drone_hit_not_dead_serg	民兵	Rattler’s hit, it’s still operational.	响尾蛇被击中，仍在运作。
+Drone_Hit_Not_Dead_Serg_05	drone_hit_not_dead_serg	民兵	Damn it! Rattler’s taken damage.	该死！响尾蛇受损。
+Drone_Hit_Not_Dead_Serg_06	drone_hit_not_dead_serg	民兵	Diamondback’s hit! It won’t take another strike!	菱斑蛇被击中！再挨一下就完了！
+Drone_Hit_Not_Dead_Serg_07	drone_hit_not_dead_serg	民兵	Alpha Target just hit a Diamondback, armor breached!	首要目标刚击中了菱斑蛇，装甲被击穿！
+Drone_Hit_Not_Dead_Serg_08	drone_hit_not_dead_serg	民兵	Armor breach on Mamba drone!	曼巴无人机装甲被击穿！
+Drone_Hit_Not_Dead_Serg_09	drone_hit_not_dead_serg	民兵	Mamba drone taken damage!	曼巴无人机受损！
+Drone_Hit_Not_Dead_Serg_10	drone_hit_not_dead_serg	民兵	Taking fire!	遭到攻击！
+Drone_Hit_Not_Dead_Serg_11	drone_hit_not_dead_serg	民兵	Drone holding position, under fire.	无人机坚守阵地，正遭到攻击。
+Drone_Hit_Not_Dead_Serg_12	drone_hit_not_dead_serg	民兵	Armor holding!	装甲撑住了！
+Drone_Investigate_Failed_Dual_A_01	drone_investigate_failed_dual_a	阿卡姆骑士	Talk to me, Commander.	跟我说说情况，指挥官。
+Drone_Investigate_Failed_Dual_A_02	drone_investigate_failed_dual_a	民兵	Area scan complete. We’ve got nothing.	区域扫描完成。什么都没找到。
+Drone_Investigate_Failed_Dual_A_03	drone_investigate_failed_dual_a	阿卡姆骑士	Quicker next time.	下次快一点。
+Drone_Investigate_Failed_Dual_B_01	drone_investigate_failed_dual_b	民兵	There’s nothing here. He’s gone.	这儿什么都没有。他不见了。
+Drone_Investigate_Failed_Dual_B_02	drone_investigate_failed_dual_b	阿卡姆骑士	Return to patrol pattern. He’ll slip up eventually.	恢复巡逻路线。他早晚会出错。
+Drone_Investigate_Failed_Dual_C_01	drone_investigate_failed_dual_c	民兵	We lost him, sir. Nothing here.	我们跟丢他了，长官。这儿什么都没有。
+Drone_Investigate_Failed_Dual_C_02	drone_investigate_failed_dual_c	阿卡姆骑士	Our time will come. We’ll drag his corpse through these streets.	我们的机会会来的。我们要拖着他的尸体，走过这些街道。
+Drone_Investigate_Failed_Dual_D_01	drone_investigate_failed_dual_d	民兵	Drone was unable to acquire the target.	无人机未能捕获目标。
+Drone_Investigate_Failed_Dual_D_02	drone_investigate_failed_dual_d	阿卡姆骑士	Resume normal patrol, Commander.	恢复正常巡逻，指挥官。
+Drone_Investigate_Failed_Dual_D_03	drone_investigate_failed_dual_d	民兵	Sir.	是，长官。
+Drone_Investigate_Failed_Serg_01	drone_investigate_failed_serg	民兵	I’ll find you, Batman!	我会找到你的，蝙蝠侠！
+Drone_Investigate_Failed_Serg_02	drone_investigate_failed_serg	民兵	My drones will weed you out!	我的无人机会把你揪出来！
+Drone_Investigate_Failed_Serg_03	drone_investigate_failed_serg	民兵	You can’t hide forever!	你躲不了一辈子！
+Drone_Investigate_Failed_Serg_04	drone_investigate_failed_serg	民兵	He’s gone!	他不见了！
+Drone_Patrol_Ak_01	drone_patrol_ak	阿卡姆骑士	I have eyes everywhere, Dark Knight, searching for you.	到处都有我的眼线，黑暗骑士，都在找你。
+Drone_Patrol_Ak_02	drone_patrol_ak	阿卡姆骑士	Come out and face me, Batman, if you dare.	出来面对我，蝙蝠侠，要是你敢的话。
+Drone_Patrol_Ak_03	drone_patrol_ak	阿卡姆骑士	Stop playing hard to get, come and fight.	别躲躲藏藏了，出来打。
+Drone_Patrol_Dual_A_01	drone_patrol_dual_a	民兵	All clear in this sector.	这个区域安全。
+Drone_Patrol_Dual_A_02	drone_patrol_dual_a	阿卡姆骑士	Keep looking, sergeant.	继续找，中士。
+Drone_Patrol_Dual_B_01	drone_patrol_dual_b	民兵	No sign of the enemy.	没有敌人的踪迹。
+Drone_Patrol_Dual_B_02	drone_patrol_dual_b	阿卡姆骑士	That means nothing. He’s there, trust me.	那说明不了什么。他就在那儿，相信我。
+Drone_Patrol_Dual_C_01	drone_patrol_dual_c	民兵	All clear. Continuing area patrol.	一切安全。继续区域巡逻。
+Drone_Patrol_Dual_C_02	drone_patrol_dual_c	阿卡姆骑士	Hear that Batman, this isn’t over.	听见了吗，蝙蝠侠，这还没完。
+Drone_Patrol_Dual_D_01	drone_patrol_dual_d	民兵	Nothing here. Continuing drone patrol.	这儿什么都没有。无人机继续巡逻。
+Drone_Patrol_Dual_D_02	drone_patrol_dual_d	阿卡姆骑士	Leave nothing unchecked, Commander, no mistakes.	一处都别漏掉，指挥官，不许出错。
+Drone_Patrol_Serg_01	drone_patrol_serg	民兵	As soon as I detect that car you’re finished.	只要我探测到那辆车，你就完了。
+Drone_Patrol_Serg_02	drone_patrol_serg	民兵	Be thankful my drones havent found you, Batman.	你该庆幸，我的无人机还没找到你，蝙蝠侠。
+Drone_Patrol_Serg_03	drone_patrol_serg	民兵	I’m stalking you, Batman.	我在追踪你，蝙蝠侠。
+Drone_Status_Report_Beacon_1_Conv_2_01	drone_status_report_beacon_1_conv_2	阿卡姆骑士	These machines are relentless. Unlike you, they don’t give up.	这些机器不知疲倦。跟你不一样，它们不会放弃。
+Drone_Status_Report_Beacon_1_Conv_2_02	drone_status_report_beacon_1_conv_2	阿卡姆骑士	They don’t hesitate. They don’t hold back. And they are NOT afraid of you, Batman.	它们不会犹豫。不会手软。而且，它们不怕你，蝙蝠侠。
+Drone_Status_Report_Botanical2_Conv_2_01	drone_status_report_botanical2_conv_2	阿卡姆骑士	Batman, you’ve run out of time.	蝙蝠侠，你没时间了。
+Drone_Status_Report_Botanical2_Conv_3_01	drone_status_report_botanical2_conv_3	民兵	I can’t stop him.	我拦不住他。
+Drone_Status_Report_Botanical2_Conv_3_02	drone_status_report_botanical2_conv_3	阿卡姆骑士	You don’t need to.	你不用拦。
+Drone_Status_Report_Botanical_Conv_1_01	drone_status_report_botanical_conv_1	阿卡姆骑士	Don’t tell me this is it? You must have something more than a plant. How desperate you’ve become.	别告诉我就这点本事？除了一株植物，你总该还有别的吧。你都走投无路到这个地步了。
+Drone_Status_Report_Botanical_Conv_2_01	drone_status_report_botanical_conv_2	民兵	The plant’s still fighting sir, we’re taking damage!	那植物还在反抗，长官，我们正在受损！
+Drone_Status_Report_Botanical_Conv_2_02	drone_status_report_botanical_conv_2	阿卡姆骑士	Batman’s got the muscle, sergeant. But he always needs a little help.	蝙蝠侠有的是力气，中士。不过他总需要有人帮一把。
+Drone_Status_Report_Botanical_Conv_3_01	drone_status_report_botanical_conv_3	民兵	I’m not losing here, not again!	我不会在这儿输掉，不会再输一次！
+Drone_Status_Report_Botanical_Conv_3_02	drone_status_report_botanical_conv_3	阿卡姆骑士	That’s right. You’re not.	没错。你不会的。
+Drone_Status_Report_Botanical_Conv_4_01	drone_status_report_botanical_conv_4	民兵	It’s going to hell, sir! Sir? Do you read me?	情况一团糟，长官！长官？你听得到吗？
+Drone_Status_Report_Botanical_Conv_4_02	drone_status_report_botanical_conv_4	阿卡姆骑士	Yes, I read you. This is in hand.	我听得到。一切尽在掌握。
+Drone_Status_Report_Clocktower_Conv_1_01	drone_status_report_clocktower_conv_1	阿卡姆骑士	You’re losing drones, sergeant.	你在损失无人机，中士。
+Drone_Status_Report_Clocktower_Conv_1_02	drone_status_report_clocktower_conv_1	民兵	The movement on that thing, it’s difficult to get a lock!	那东西动得太快，很难锁定！
+Drone_Status_Report_Clocktower_Conv_2_04	drone_status_report_clocktower_conv_2	阿卡姆骑士	I only see five drones online!	我只看见五架无人机在线！
+Drone_Status_Report_Clocktower_Conv_2_05	drone_status_report_clocktower_conv_2	民兵	He’s using high caliber rounds, titanium tipped? Maybe tungsten carbide. Whatever it is it’s ripping us to shreds!	他用的是大口径弹药，钛弹头？也许是碳化钨。不管是什么，都快把我们打成碎片了！
+Drone_Status_Report_Clocktower_Conv_2_06	drone_status_report_clocktower_conv_2	阿卡姆骑士	Stop him!	拦住他！
+Drone_Status_Report_Gcpd_Conv_1_01	drone_status_report_gcpd_conv_1	民兵	We’ve got a systems breach, someone’s inside.	我们的系统被入侵了，有人在里头。
+Drone_Status_Report_Gcpd_Conv_1_02	drone_status_report_gcpd_conv_1	稻草人	Remove them.	把他们清出去。
+Drone_Status_Report_Gcpd_Conv_1_03	drone_status_report_gcpd_conv_1	民兵	I can’t! As soon as I trace the source it switches.	我办不到！我一追踪到来源，它就换了。
+Drone_Status_Report_Gcpd_Conv_1_04	drone_status_report_gcpd_conv_1	稻草人	Barbara Gordon.	芭芭拉·戈登。
+Drone_Status_Report_Gcpd_Conv_2_01	drone_status_report_gcpd_conv_2	稻草人	The ones that fight at your side still believe in you. I will show them how misplaced that belief is.	跟你并肩作战的人，还在相信你。我会让他们明白，他们信错了人。
+Drone_Status_Report_Gcpd_Conv_3_01	drone_status_report_gcpd_conv_3	稻草人	Your forces are in disarray, sergeant.	你的部队乱成一团了，中士。
+Drone_Status_Report_Gcpd_Conv_3_02	drone_status_report_gcpd_conv_3	民兵	We’re not equipped to deal with this, sir. I’ve got exploding tanks, EMP strikes…	我们没有应付这种事的装备，长官。坦克接连爆炸，还有电磁脉冲攻击……
+Drone_Status_Report_Gcpd_Conv_3_03	drone_status_report_gcpd_conv_3	稻草人	Adapt, it’s what men like you are paid for.	那就去适应，花钱雇你们这种人，就是为了这个。
+Drone_Status_Report_Gcpd_Conv_4_01	drone_status_report_gcpd_conv_4	稻草人	You cannot stop it, Batman. Their world is crumbling.	你阻止不了的，蝙蝠侠。他们的世界正在崩塌。
+Drone_Status_Report_Gcpd_Conv_5_01	drone_status_report_gcpd_conv_5	民兵	Sir, we need to stop the hack at its source otherwise this is over.	长官，我们得从源头阻止入侵，不然就完了。
+Drone_Status_Report_Gcpd_Conv_5_02	drone_status_report_gcpd_conv_5	稻草人	Nothing’s changed, sergeant. Reduce that edifice to dust and this battle is ours.	什么都没有改变，中士。把那座建筑夷为尘土，这一仗就是我们的了。
+Drone_Status_Report_Gcpd_Conv_6_01	drone_status_report_gcpd_conv_6	稻草人	You cannot sustain their hope any longer, Batman. They will die afraid and forsaken. Reflect on your failure as you salvage their corpses from the rubble.	你再也维系不了他们的希望了，蝙蝠侠。他们会在恐惧和孤弃中死去。等你从瓦砾里扒出他们的尸体时，好好想想你的失败吧。
+Drone_Status_Report_Gcpd_Conv_7_01	drone_status_report_gcpd_conv_7	民兵	Status critical. Awaiting orders.	情况危急。等候命令。
+Drone_Status_Report_Gcpd_Conv_7_02	drone_status_report_gcpd_conv_7	稻草人	It’s time. Send them in.	时候到了。派他们进去。
+Drone_Status_Report_Gcpd_Conv_7_03	drone_status_report_gcpd_conv_7	民兵	Yes, sir.	是，长官。
+Drone_Status_Report_Graveyard_Conv_1_01	drone_status_report_graveyard_conv_1	民兵	Confirmed contact with multiple organic defenses. Ivy’s still helping him.	确认遭遇多处有机防御。毒藤女还在帮他。
+Drone_Status_Report_Graveyard_Conv_1_02	drone_status_report_graveyard_conv_1	阿卡姆骑士	Send in more drones. Ivy backed the wrong man.	再派无人机进去。毒藤女帮错了人。
+Drone_Status_Report_Graveyard_Conv_2_01	drone_status_report_graveyard_conv_2	阿卡姆骑士	You cannot let her harden the bark, we’ll never get it down!	你们不能让她把树皮变硬，不然我们永远弄不倒它！
+Drone_Status_Report_Graveyard_Conv_2_02	drone_status_report_graveyard_conv_2	民兵	It’s like she knows exactly where to strike!	她好像清楚地知道该攻击哪里！
+Drone_Status_Report_Graveyard_Conv_3_01	drone_status_report_graveyard_conv_3	阿卡姆骑士	Scarecrow, Divinity assault’s taking heavy losses.	稻草人，进攻圣灵教堂的部队损失惨重。
+Drone_Status_Report_Graveyard_Conv_3_02	drone_status_report_graveyard_conv_3	稻草人	Don’t fret. This tree won’t make any difference. Ivy isn’t strong enough to purify Gotham. No one is.	别担心。这棵树改变不了什么。毒藤女没有强大到能净化哥谭。没有人能。
+Drone_Status_Report_Heavy_Can_Conv_1_06	drone_status_report_heavy_can_conv_1	阿卡姆骑士	Hit him hard, sergeant. I want that car wrecked!	狠狠打他，中士。我要那辆车变成废铁！
+Drone_Status_Report_Heavy_Can_Conv_2_10	drone_status_report_heavy_can_conv_2	阿卡姆骑士	You’re starting to see it, aren’t you? How for once you can’t keep up?	你开始明白了，对吧？这一次，你终于跟不上了？
+Drone_Status_Report_Launcher1_Conv_1_01	drone_status_report_launcher1_conv_1	民兵	There’s a whole world of hurt coming your way Batman!	有你好受的，蝙蝠侠！
+Drone_Status_Report_Launcher1_Conv_2_01	drone_status_report_launcher1_conv_2	阿卡姆骑士	What’s Delta’s status, sergeant?	突击队D组情况如何，中士？
+Drone_Status_Report_Launcher1_Conv_2_02	drone_status_report_launcher1_conv_2	民兵	Inbound sir. About 2 clicks south of target location.	正在赶来，长官。在目标位置以南大约两公里。
+Drone_Status_Report_Launcher1_Conv_3_01	drone_status_report_launcher1_conv_3	民兵	We know where you are Batman. You’re not getting out of that control room alive!	我们知道你在哪儿，蝙蝠侠。你别想活着离开那间控制室！
+Drone_Status_Report_Launcher1_Conv_4_01	drone_status_report_launcher1_conv_4	民兵	Sir, I don’t think five tanks was enough!	长官，我看五辆坦克不够！
+Drone_Status_Report_Yard_Inner_Conv_1_01	drone_status_report_yard_inner_conv_1	民兵	He’s broken through the outer defenses.	他突破了外围防线。
+Drone_Status_Report_Yard_Inner_Conv_2_01	drone_status_report_yard_inner_conv_2	阿卡姆骑士	I get to be the one who killed this city. Me! Your time will come.	我会成为毁灭这座城市的人。是我！你的死期会来的。
+Drone_Status_Report_Yard_Outer_Conv_2_01	drone_status_report_yard_outer_conv_2	阿卡姆骑士	I’m glad you got the wheels back. I want a proper fight when we meet.	我很高兴你把车弄回来了。等我们见面，我要好好打一场。
+Drone_Status_Report_Yard_Outer_Conv_3_03	drone_status_report_yard_outer_conv_3	民兵	You just don’t know when you’re beat, do you? You still think you can win? Win what? This is over.	你就是不知道自己已经输了，是吧？你还以为自己能赢？赢什么？这都结束了。
+Drone_Target_Destroyed_Serg_0	drone_target_destroyed_serg	民兵	Target destroyed.	目标已消灭。
+Drone_Target_Destroyed_Serg_01	drone_target_destroyed_serg	民兵	Enemy down!	敌人倒下了！
+Drone_Target_Destroyed_Serg_02	drone_target_destroyed_serg	民兵	I got him!	我打中他了！
+Drone_Target_Lost_Ak_01	drone_target_lost_ak	阿卡姆骑士	Go on run you coward!	跑啊，你这个懦夫！
+Drone_Target_Lost_Ak_02	drone_target_lost_ak	阿卡姆骑士	Too scared to stay and fight?!	吓得不敢留下来打了吗？！
+Drone_Target_Lost_Ak_03	drone_target_lost_ak	阿卡姆骑士	Run on back to your little cave hero!	跑回你的小洞窟去吧，大英雄！
+Drone_Target_Lost_Ak_04	drone_target_lost_ak	阿卡姆骑士	Keep on running, Dark Knight!	继续跑吧，黑暗骑士！
+Drone_Target_Lost_Ak_05	drone_target_lost_ak	阿卡姆骑士	I’m hunting you, Batman!	我在猎杀你，蝙蝠侠！
+Drone_Target_Lost_Ak_06	drone_target_lost_ak	阿卡姆骑士	I’ll always find you!	我总会找到你的！
+Drone_Target_Lost_Ak_07	drone_target_lost_ak	阿卡姆骑士	I’ve got eyes all over this city!	这座城市里到处都有我的眼线！
+Drone_Target_Lost_Dual_A_01	drone_target_lost_dual_a	民兵	Target’s lost.	目标丢失。
+Drone_Target_Lost_Dual_A_02	drone_target_lost_dual_a	阿卡姆骑士	Find him, sergeant.	找到他，中士。
+Drone_Target_Lost_Dual_B_01	drone_target_lost_dual_b	民兵	Batman’s gone, I’ve lost him.	蝙蝠侠不见了，我跟丢他了。
+Drone_Target_Lost_Dual_B_02	drone_target_lost_dual_b	阿卡姆骑士	Hunt him down, now!	马上把他揪出来！
+Drone_Target_Lost_Dual_C_01	drone_target_lost_dual_c	民兵	Target disappeared.	目标消失了。
+Drone_Target_Lost_Dual_C_02	drone_target_lost_dual_c	阿卡姆骑士	He’s there, find him.	他就在那儿，找到他。
+Drone_Target_Lost_Dual_D_01	drone_target_lost_dual_d	民兵	Drones have lost contact.	无人机跟丢目标了。
+Drone_Target_Lost_Dual_D_02	drone_target_lost_dual_d	阿卡姆骑士	Then reacquire it!	那就重新捕获！
+Drone_Target_Lost_Dual_E_01	drone_target_lost_dual_e	阿卡姆骑士	Where’s he gone?!	他去哪儿了？！
+Drone_Target_Lost_Dual_E_02	drone_target_lost_dual_e	民兵	Commencing area search.	开始搜索区域。
+Drone_Target_Lost_Dual_F_01	drone_target_lost_dual_f	民兵	I’ve lost him!	我跟丢他了！
+Drone_Target_Lost_Dual_F_02	drone_target_lost_dual_f	阿卡姆骑士	You’ve got the numbers, flush him out!	你们人多，把他逼出来！
+Drone_Target_Lost_Dual_G_01	drone_target_lost_dual_g	民兵	I can’t see him.	我看不见他。
+Drone_Target_Lost_Dual_G_02	drone_target_lost_dual_g	阿卡姆骑士	He’s there sergeant!	他就在那儿，中士！
+Drone_Target_Lost_Dual_H_01	drone_target_lost_dual_h	民兵	Where the hell did he go?!	他到底跑哪儿去了？！
+Drone_Target_Lost_Dual_H_02	drone_target_lost_dual_h	阿卡姆骑士	He was right there, get him!	刚才他就在那儿，抓住他！
+Drone_Target_Lost_Serg_01	drone_target_lost_serg	民兵	Think you can evade me?	以为你躲得过我？
+Drone_Target_Lost_Serg_02	drone_target_lost_serg	民兵	There’s nowhere left for you to run!	你已经无处可逃了！
+Drone_Target_Lost_Serg_03	drone_target_lost_serg	民兵	I’m coming for you!	我来找你了！
+Drone_Target_Lost_Serg_04	drone_target_lost_serg	民兵	Heh. The Knight said you were gutless!	呵。骑士说过你没种！
+Drone_Threesixty_Scan_Announce_Dual_A_01	drone_threesixty_scan_announce_dual_a	民兵	Still no sign of him, sir.	还是没有他的踪迹，长官。
+Drone_Threesixty_Scan_Announce_Dual_A_02	drone_threesixty_scan_announce_dual_a	阿卡姆骑士	Initiate scan.	启动扫描。
+Drone_Threesixty_Scan_Announce_Dual_B_01	drone_threesixty_scan_announce_dual_b	民兵	I can’t find him.	我找不到他。
+Drone_Threesixty_Scan_Announce_Dual_B_02	drone_threesixty_scan_announce_dual_b	阿卡姆骑士	Orbital scan sergeant, he’s out there.	环绕扫描，中士，他就在外头。
+Drone_Threesixty_Scan_Announce_Dual_C_01	drone_threesixty_scan_announce_dual_c	民兵	Initiating orbital scan.	启动环绕扫描。
+Drone_Threesixty_Scan_Announce_Dual_C_02	drone_threesixty_scan_announce_dual_c	阿卡姆骑士	See that Batman, you can’t hide.	看见了吗，蝙蝠侠，你躲不掉的。
+Drone_Threesixty_Scan_Announce_Dual_D_01	drone_threesixty_scan_announce_dual_d	阿卡姆骑士	360 scan sergeant, now.	360度扫描，中士，马上。
+Drone_Threesixty_Scan_Announce_Dual_D_02	drone_threesixty_scan_announce_dual_d	民兵	Yes, sir.	是，长官。
+Drone_Threesixty_Scan_Announce_Dual_E_01	drone_threesixty_scan_announce_dual_e	阿卡姆骑士	Initiate orbital scan.	启动环绕扫描。
+Drone_Threesixty_Scan_Announce_Dual_E_02	drone_threesixty_scan_announce_dual_e	民兵	Right away sir.	马上办，长官。
+Drone_Threesixty_Scan_Announce_Dual_F_01	drone_threesixty_scan_announce_dual_f	阿卡姆骑士	Scan the area.	扫描这一带。
+Drone_Threesixty_Scan_Announce_Dual_F_02	drone_threesixty_scan_announce_dual_f	民兵	Yes, sir.	是，长官。
+Drone_Threesixty_Scan_Announce_Serg_01	drone_threesixty_scan_announce_serg	民兵	You better pray that car’s invisible. Initiating scan.	你最好祈祷那辆车会隐形。启动扫描。
+Drone_Threesixty_Scan_Announce_Serg_02	drone_threesixty_scan_announce_serg	民兵	Does that thing come with stealth, Batman? Commencing scan.	那玩意儿带隐形功能吗，蝙蝠侠？开始扫描。
+Drone_Threesixty_Scan_Announce_Serg_03	drone_threesixty_scan_announce_serg	民兵	Initiating 360 scan. When I find you, you’re dead.	启动360度扫描。等我找到你，你就死定了。

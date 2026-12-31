@@ -1,0 +1,121 @@
+# 挑战模式里头目广播的排法。后缀 DS 是玩家用丧钟闯关，其余是用蝙蝠侠
+= 贝恩 | 面向出身佩尼亚杜罗监狱的雇佣兵。每句独立。
+== 蝙蝠侠闯关
+开场: Tannoy_CM_Bane/TanIntro
+催促手下: Tannoy_CM_Bane/Taunt Tannoy_CM_Bane/TauntBM
+长时间无动静: Tannoy_CM_Bane/CalmBM
+第一人倒下: Tannoy_CM_Bane/OneManDown Tannoy_CM_Bane/OneManDownBM
+再有一人倒下: Tannoy_CM_Bane/TakeDownBM Tannoy_CM_Bane/takedown
+第三人倒下: Tannoy_CM_Bane/ThreeManDown Tannoy_CM_Bane/ThreeManDownBM
+剩余三人: Tannoy_CM_Bane/ThreeManLeft Tannoy_CM_Bane/ThreeManLeftBM
+剩余两人: Tannoy_CM_Bane/TwoManLeft Tannoy_CM_Bane/TwoManLeftBM
+剩余最后一人: Tannoy_CM_Bane/LastManLeft Tannoy_CM_Bane/LastManLeftBM
+广播断了，修好之后: Tannoy_CM_Bane/CommRest
+广播再次中断并修复: Tannoy_CM_Bane/CommRestAgain
+== 丧钟闯关
+开场: Tannoy_CM_Bane/TanIntroDS
+催促手下: Tannoy_CM_Bane/TauntDS
+长时间无动静: Tannoy_CM_Bane/CalmDS
+第一人倒下: Tannoy_CM_Bane/OneManDownDS
+再有一人倒下: Tannoy_CM_Bane/TakeDownDS
+第三人倒下: Tannoy_CM_Bane/ThreeManDownDS
+剩余三人: Tannoy_CM_Bane/ThreeManLeftDS
+剩余两人: Tannoy_CM_Bane/TwoManLeftDS
+剩余最后一人: Tannoy_CM_Bane/LastManLeftDS
+广播断了，修好之后: Tannoy_CM_Bane/CommRestDS
+= 黑面具 | 在银行与钢铁厂面向手下。每句独立。
+== 蝙蝠侠闯关
+开场: Tannoy_CM_Blkmsk/TanIntroBank Tannoy_CM_Blkmsk/TanIntroSteelMill
+催促手下: Tannoy_CM_Blkmsk/Taunt Tannoy_CM_Blkmsk/TauntBM
+长时间无动静: Tannoy_CM_Blkmsk/CalmBM
+第一人倒下: Tannoy_CM_Blkmsk/OneManDown Tannoy_CM_Blkmsk/OneManDownBM
+再有一人倒下: Tannoy_CM_Blkmsk/TakeDownBM Tannoy_CM_Blkmsk/takedown
+第三人倒下: Tannoy_CM_Blkmsk/ThreeManDown Tannoy_CM_Blkmsk/ThreeManDownBM
+剩余三人: Tannoy_CM_Blkmsk/ThreeManLeft Tannoy_CM_Blkmsk/ThreeManLeftBM
+剩余两人: Tannoy_CM_Blkmsk/TwoManLeft Tannoy_CM_Blkmsk/TwoManLeftBM
+剩余最后一人: Tannoy_CM_Blkmsk/LastManLeft Tannoy_CM_Blkmsk/LastManLeftBM
+广播断了，修好之后: Tannoy_CM_Blkmsk/CommRest
+广播再次中断并修复: Tannoy_CM_Blkmsk/CommRestAgain
+== 丧钟闯关
+开场: Tannoy_CM_Blkmsk/TanIntroDS
+催促手下: Tannoy_CM_Blkmsk/TauntDS
+长时间无动静: Tannoy_CM_Blkmsk/CalmDS
+第一人倒下: Tannoy_CM_Blkmsk/OneManDownDS
+再有一人倒下: Tannoy_CM_Blkmsk/TakeDownDS
+第三人倒下: Tannoy_CM_Blkmsk/ThreeManDownDS
+剩余三人: Tannoy_CM_Blkmsk/ThreeManLeftDS
+剩余两人: Tannoy_CM_Blkmsk/TwoManLeftDS
+剩余最后一人: Tannoy_CM_Blkmsk/LastManLeftDS
+广播断了，修好之后: Tannoy_CM_Blkmsk/CommRestDS
+= 企鹅人 | 在船上面向手下。每句独立。
+== 蝙蝠侠闯关
+开场: Tannoy_CM_Pengin/TanIntro
+催促手下: Tannoy_CM_Pengin/Taunt Tannoy_CM_Pengin/TauntBM
+长时间无动静: Tannoy_CM_Pengin/CalmBM
+第一人倒下: Tannoy_CM_Pengin/OneManDown Tannoy_CM_Pengin/OneManDownBM
+再有一人倒下: Tannoy_CM_Pengin/TakeDownBM Tannoy_CM_Pengin/takedown
+第三人倒下: Tannoy_CM_Pengin/ThreeManDown Tannoy_CM_Pengin/ThreeManDownBM
+剩余三人: Tannoy_CM_Pengin/ThreeManLeft Tannoy_CM_Pengin/ThreeManLeftBM
+剩余两人: Tannoy_CM_Pengin/TwoManLeft Tannoy_CM_Pengin/TwoManLeftBM
+剩余最后一人: Tannoy_CM_Pengin/LastManLeft Tannoy_CM_Pengin/LastManLeftBM
+广播断了，修好之后: Tannoy_CM_Pengin/CommRest
+广播再次中断并修复: Tannoy_CM_Pengin/CommRestAgain
+== 丧钟闯关
+开场: Tannoy_CM_Pengin/TanIntroDS
+催促手下: Tannoy_CM_Pengin/TauntDS
+长时间无动静: Tannoy_CM_Pengin/CalmDS
+第一人倒下: Tannoy_CM_Pengin/OneManDownDS
+再有一人倒下: Tannoy_CM_Pengin/TakeDownDS
+第三人倒下: Tannoy_CM_Pengin/ThreeManDownDS
+剩余三人: Tannoy_CM_Pengin/ThreeManLeftDS
+剩余两人: Tannoy_CM_Pengin/TwoManLeftDS
+剩余最后一人: Tannoy_CM_Pengin/LastManLeftDS
+广播断了，修好之后: Tannoy_CM_Pengin/CommRestDS
+= 疯帽匠 | 以押韵形式围绕《爱丽丝》展开。每句独立。
+== 蝙蝠侠闯关
+开场: Tannoy_CM_Madhat/TanIntro
+催促手下: Tannoy_CM_Madhat/Taunt Tannoy_CM_Madhat/TauntBM
+长时间无动静: Tannoy_CM_Madhat/CalmBM
+第一人倒下: Tannoy_CM_Madhat/OneManDown Tannoy_CM_Madhat/OneManDownBM
+再有一人倒下: Tannoy_CM_Madhat/TakeDownBM Tannoy_CM_Madhat/takedown
+第三人倒下: Tannoy_CM_Madhat/ThreeManDown Tannoy_CM_Madhat/ThreeManDownBM
+剩余三人: Tannoy_CM_Madhat/ThreeManLeft Tannoy_CM_Madhat/ThreeManLeftBM
+剩余两人: Tannoy_CM_Madhat/TwoManLeft Tannoy_CM_Madhat/TwoManLeftBM
+剩余最后一人: Tannoy_CM_Madhat/LastManLeft Tannoy_CM_Madhat/LastManLeftBM
+广播断了，修好之后: Tannoy_CM_Madhat/CommRest
+广播再次中断并修复: Tannoy_CM_Madhat/CommRestAgain
+== 丧钟闯关
+开场: Tannoy_CM_Madhat/TanIntroDS
+催促手下: Tannoy_CM_Madhat/TauntDS
+长时间无动静: Tannoy_CM_Madhat/CalmDS
+第一人倒下: Tannoy_CM_Madhat/OneManDownDS
+再有一人倒下: Tannoy_CM_Madhat/TakeDownDS
+第三人倒下: Tannoy_CM_Madhat/ThreeManDownDS
+剩余三人: Tannoy_CM_Madhat/ThreeManLeftDS
+剩余两人: Tannoy_CM_Madhat/TwoManLeftDS
+剩余最后一人: Tannoy_CM_Madhat/LastManLeftDS
+广播断了，修好之后: Tannoy_CM_Madhat/CommRestDS
+= 霍华德·布兰登 | 面向特警，仅在操控丧钟时出现。每句独立。
+== 丧钟闯关
+开场: Tannoy_CM_Branden/TanIntroDS
+催促手下: Tannoy_CM_Branden/TauntDS
+长时间无动静: Tannoy_CM_Branden/CalmDS
+第一人倒下: Tannoy_CM_Branden/OneManDownDS
+再有一人倒下: Tannoy_CM_Branden/TakeDownDS
+第三人倒下: Tannoy_CM_Branden/ThreeManDownDS
+剩余三人: Tannoy_CM_Branden/ThreeManLeftDS
+剩余两人: Tannoy_CM_Branden/TwoManLeftDS
+剩余最后一人: Tannoy_CM_Branden/LastManLeftDS
+广播断了，修好之后: Tannoy_CM_Branden/CommRestDS
+= 小丑 | 仅在操控丧钟时出现。每句独立。
+== 丧钟闯关
+开场: Tannoy_CM_Joker/TanIntroDS
+催促手下: Tannoy_CM_Joker/TauntDS
+长时间无动静: Tannoy_CM_Joker/CalmDS
+第一人倒下: Tannoy_CM_Joker/OneManDownDS
+再有一人倒下: Tannoy_CM_Joker/TakeDownDS
+第三人倒下: Tannoy_CM_Joker/ThreeManDownDS
+剩余三人: Tannoy_CM_Joker/ThreeManLeftDS
+剩余两人: Tannoy_CM_Joker/TwoManLeftDS
+剩余最后一人: Tannoy_CM_Joker/LastManLeftDS
+广播断了，修好之后: Tannoy_CM_Joker/CommRestDS

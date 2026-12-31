@@ -1,0 +1,815 @@
+id	scene	speaker	en	zh
+PRED_DLC_DS_SWAT5_Confident_C003DS_003	PRED_DLC_DS_SWAT5/Confident	特警5	Deathstroke better hurry up.  I still gotta get a gift for my old lady.	丧钟最好快点。我还得给我老婆买礼物呢。
+PRED_DLC_DS_SWAT5_Nervous_N045DS_002	PRED_DLC_DS_SWAT5/Nervous	特警5	He's here!	他在这里！
+PRED_DLC_DS_SWAT5_Nervous_N045DS_003	PRED_DLC_DS_SWAT5/Nervous	特警5	Crap!	糟糕！
+PRED_DLC_DS_SWAT6_Confident_C003DS_003	PRED_DLC_DS_SWAT6/Confident	特警6	What is the deal with these guys in the costumes, uh? This Slade guy, I'll take him out in one shot.	这帮穿戏服的家伙是怎么回事，啊？斯莱德这家伙，我一枪就能放倒他。
+PRED_DLC_DS_SWAT6_Confident_C003DS_004	PRED_DLC_DS_SWAT6/Confident	特警6	I can't believe it.  Working Christmas Eve.	真不敢相信。平安夜还得上班。
+PRED_DLC_DS_SWAT6_Confident_C003DS_005	PRED_DLC_DS_SWAT6/Confident	特警6	What a crap detail.	什么破差事。
+PRED_DLC_DS_SWAT6_Confident_C003DS_006	PRED_DLC_DS_SWAT6/Confident	特警6	This guy stinks.	这家伙真差劲。
+PRED_DLC_DS_SWAT6_Confident_C003DS_007	PRED_DLC_DS_SWAT6/Confident	特警6	I'm gonna personally take him down.	我要亲手放倒他。
+PRED_DLC_DS_SWAT6_Confident_C003DS_008	PRED_DLC_DS_SWAT6/Confident	特警6	I hate this.	我讨厌这个。
+PRED_DLC_DS_SWAT6_Confident_C003DS_009	PRED_DLC_DS_SWAT6/Confident	特警6	This guy's gonna pay.	这家伙会付出代价的。
+PRED_DLC_DS_SWAT6_Confident_C003DS_010	PRED_DLC_DS_SWAT6/Confident	特警6	I get my hands on him, he's gonna be Deadstroke.	等我逮到他，这丧钟就得给他自己敲了。
+PRED_DLC_DS_SWAT6_Confident_C003DS_011	PRED_DLC_DS_SWAT6/Confident	特警6	Great detail.	真是好差事。
+PRED_DLC_DS_SWAT6_Confident_C003DS_012	PRED_DLC_DS_SWAT6/Confident	特警6	Wait until I get my hands on this guy.  He's gonna be dead.	等着瞧，等我逮到这家伙。他就死定了。
+PRED_DLC_DS_SWAT6_Confident_C003DS_013	PRED_DLC_DS_SWAT6/Confident	特警6	Take out this clown.	放倒这个跳梁小丑。
+PRED_DLC_DS_SWAT6_Nervous_N045DS_002	PRED_DLC_DS_SWAT6/Nervous	特警6	It's Slade!	是斯莱德！
+PRED_DLC_DS_SWAT6_Nervous_N045DS_003	PRED_DLC_DS_SWAT6/Nervous	特警6	Wilson, Crap!	威尔逊，糟糕！
+PRED_SWAT5_Confident_C001_001	PRED_SWAT5/Confident	特警	Hey. . .	嘿……
+PRED_SWAT5_Confident_C002_001	PRED_SWAT5/Confident	特警5	Activity!	有动静！
+PRED_SWAT5_Confident_C003_001	PRED_SWAT5/Confident	特警5	There aren't dirty cops and straight cops. There's only smart cops and dumb cops.	没有什么黑警、正直警察。只有聪明警察和笨警察。
+PRED_SWAT5_Confident_C004_001	PRED_SWAT5/Confident	特警5	Whatta you got?	你有什么发现？
+PRED_SWAT5_Confident_C020_001	PRED_SWAT5/Confident	特警5	Looks like I'm gonna make it after all.	看来，我到底还是能活下来。
+PRED_SWAT5_Confident_C021_001	PRED_SWAT5/Confident	特警5	Can't believe he's just gone. We gotta stay sharp.	真不敢相信，他就这么走了。我们得机灵点。
+PRED_SWAT5_Confident_C022_001	PRED_SWAT5/Confident	特警5	As long as we stay in contact, he can't touch us!	只要我们保持联络，他就动不了我们！
+PRED_SWAT5_Confident_C025_001	PRED_SWAT5/Confident	特警5	Dammit. If he's gone, Branden's gonna blame us.	该死。他要是走了，布兰登会怪我们的。
+PRED_SWAT5_Confident_C001_002	PRED_SWAT5/Confident	特警	Huh?	啊？
+PRED_SWAT5_Confident_C002_002	PRED_SWAT5/Confident	特警5	Movement!	有东西在动！
+PRED_SWAT5_Confident_C003_002	PRED_SWAT5/Confident	特警5	Soon as I get out of here, gonna visit my bookie. Schmuck owes me 10 large.	等我离开这里，就去找我的庄家。那蠢货欠我一万块。
+PRED_SWAT5_Confident_C004_002	PRED_SWAT5/Confident	特警5	Report in.	报告情况。
+PRED_SWAT5_Confident_C020_002	PRED_SWAT5/Confident	特警5	Guess I got lucky.	看来我运气好。
+PRED_SWAT5_Confident_C021_002	PRED_SWAT5/Confident	特警5	K, keep quiet. If he's still here, we gotta flush'em out.	好，都别出声。他要是还在这里，我们就得把他逼出来。
+PRED_SWAT5_Confident_C022_002	PRED_SWAT5/Confident	特警5	Think it's just you and me now!	我看现在只剩你和我了！
+PRED_SWAT5_Confident_C025_002	PRED_SWAT5/Confident	特警5	Alright. If he's really gone, we gotta be sure. Start a new sweep.	好了。他要是真走了，我们得弄清楚。重新搜查一遍。
+PRED_SWAT5_Confident_C003_003	PRED_SWAT5/Confident	特警5	Fifty million. Someone's got a bug up their ass to put up that kinda money.	五千万。有人气得不轻，才会出这么多钱。
+PRED_SWAT5_Confident_C003DS_003	PRED_SWAT5/Confident	特警5	Deathstroke better hurry up.  I still gotta get a gift for my old lady.	丧钟最好快点。我还得给我老婆买礼物呢。
+PRED_SWAT5_Confident_C020_003	PRED_SWAT5/Confident	特警5	If the suspect's still here, he's hidin' real good.	嫌犯要是还在这里，那他藏得可真好。
+PRED_SWAT5_Confident_C021_003	PRED_SWAT5/Confident	特警5	There's two of us left. We take him down and we get a bigger share.	我们还剩两个人。把他放倒，我们就能多分点钱。
+PRED_SWAT5_Confident_C022_003	PRED_SWAT5/Confident	特警5	I'm good! You good? Because I'm good.	我没事！你没事吧？我可没事。
+PRED_SWAT5_Confident_C025_003	PRED_SWAT5/Confident	特警5	Keep up the search. I don't want to lose anyone else to sloppy police work.	继续搜。我不想再因为马虎，损失任何人了。
+PRED_SWAT5_Confident_C003_004	PRED_SWAT5/Confident	特警5	I gotta be the one to take down the Bat. That beach house ain't payin' for itself.	必须由我来放倒那只蝙蝠。那栋海边别墅可不会自己付钱。
+PRED_SWAT5_Confident_C003_005	PRED_SWAT5/Confident	特警5	This bounty better be real or I am takin' that money out'a Branden's ass .	这笔赏金最好是真的，不然我就从布兰登身上把钱榨出来。
+PRED_SWAT5_Confident_C003_006	PRED_SWAT5/Confident	特警5	Fifty mill to kill the Bat? Heh. I done a lot worse for a LOT less.	五千万，杀那只蝙蝠？嘿。比这脏得多的活，钱“少”得多，我都干过。
+PRED_SWAT5_Confident_C003_007	PRED_SWAT5/Confident	特警5	If half the crap I heard about this Bat freak is true, we're in for one helluva fight.	关于这个蝙蝠怪胎的那些屁话，要是有一半是真的，我们可有一场恶战了。
+PRED_SWAT5_Generic_G002_001	PRED_SWAT5/Generic	特警5	YeeeAH!	呀——啊！
+PRED_SWAT5_Generic_G004_001	PRED_SWAT5/Generic	特警5	Hey. You get me down. . .and uh. . . Leave this out of your report.	嘿。你把我放下来……还有，呃……别写进报告里。
+PRED_SWAT5_Generic_G005_001	PRED_SWAT5/Generic	特警5	Don't leave me here you bastards!	别把我丢在这里，你们这帮混蛋！
+PRED_SWAT5_Generic_G006_001	PRED_SWAT5/Generic	特警5	What's got two thumbs and just made fifty mill? THIS GUY!	是谁有两根大拇指，还刚刚赚了五千万？“就是我”！
+PRED_SWAT5_Generic_G008_001	PRED_SWAT5/Generic	特警5	Subject broke contact!	目标脱离了！
+PRED_SWAT5_Generic_G010_001	PRED_SWAT5/Generic	特警5	That's going in my report.	我会写进报告里的。
+PRED_SWAT5_Generic_Weapon_jam_001	PRED_SWAT5/Generic	特警5	Not NOW!	别在“这时候”！
+PRED_SWAT5_Generic_G002_002	PRED_SWAT5/Generic	特警5	WhoOA!	哇——啊！
+PRED_SWAT5_Generic_G004_002	PRED_SWAT5/Generic	特警5	You just gonna stand and gawk or are you gonna do something useful?	你就打算站在那里傻看，还是打算做点有用的事？
+PRED_SWAT5_Generic_G005_002	PRED_SWAT5/Generic	特警5	I got a situation over here!	我这边出状况了！
+PRED_SWAT5_Generic_G006_002	PRED_SWAT5/Generic	特警5	Now we rip off that mask!	现在我们把那面具扯下来！
+PRED_SWAT5_Generic_G008_002	PRED_SWAT5/Generic	特警5	Subject evaded. Lost'em.	目标逃脱了。跟丢他了。
+PRED_SWAT5_Generic_G010_002	PRED_SWAT5/Generic	特警5	What are you, a damn probie?	你是什么，他妈的新手吗？
+PRED_SWAT5_Generic_Weapon_jam_002	PRED_SWAT5/Generic	特警5	It's not firing!	打不响！
+PRED_SWAT5_Generic_Weapon_jam_003	PRED_SWAT5/Generic	特警5	JAM!	卡壳了！
+PRED_SWAT5_Nervous_N001_001	PRED_SWAT5/Nervous	特警5	Who is hitting us!?	谁在袭击我们！？
+PRED_SWAT5_Nervous_N002_001	PRED_SWAT5/Nervous	特警5	He's holed up good somewhere. Watch your corners .	他藏得很好。都盯紧角落。
+PRED_SWAT5_Nervous_N004_001	PRED_SWAT5/Nervous	特警5	What's he waitin' for?	他在等什么？
+PRED_SWAT5_Nervous_N006_001	PRED_SWAT5/Nervous	特警5	Heh. Guy thinks he can wait us out? Not gonna happen.	嘿。这家伙以为他能跟我们耗着？没门。
+PRED_SWAT5_Nervous_N007_001	PRED_SWAT5/Nervous	特警5	C'mon out! Let's do this the easy way.	出来！我们省点事吧。
+PRED_SWAT5_Nervous_N010_001	PRED_SWAT5/Nervous	特警5	Hold up a minute. Let's stick together on this.	等一下。我们待在一起行动。
+PRED_SWAT5_Nervous_N011_001	PRED_SWAT5/Nervous	特警5	Target spotted!	发现目标！
+PRED_SWAT5_Nervous_N013_001	PRED_SWAT5/Nervous	特警5	Someone pick up his trail!	来个人追踪他！
+PRED_SWAT5_Nervous_N016_001	PRED_SWAT5/Nervous	特警5	Wait a sec...	等一下……
+PRED_SWAT5_Nervous_N017_001	PRED_SWAT5/Nervous	特警5	Got'em!	逮到他了！
+PRED_SWAT5_Nervous_N018_001	PRED_SWAT5/Nervous	特警5	Up top! Up top!	在顶上！在顶上！
+PRED_SWAT5_Nervous_N020_001	PRED_SWAT5/Nervous	特警5	Need assistance. Subject shook me loose.	我需要支援。目标把我甩掉了。
+PRED_SWAT5_Nervous_N022_001	PRED_SWAT5/Nervous	特警5	Get my back! Reloading!	掩护我！换弹匣！
+PRED_SWAT5_Nervous_N023_001	PRED_SWAT5/Nervous	特警5	Hey, he's above us!	嘿，他在我们头顶上！
+PRED_SWAT5_Nervous_N025_001	PRED_SWAT5/Nervous	特警5	Someone make sure he's okay!	来个人，去看看他有没有事！
+PRED_SWAT5_Nervous_N032_001	PRED_SWAT5/Nervous	特警5	Officer down! Assistance requested!	有警员倒下！请求支援！
+PRED_SWAT5_Nervous_N033_001	PRED_SWAT5/Nervous	特警5	Found another cop down! Someone cover me!	又发现一个倒下的警察！来个人掩护我！
+PRED_SWAT5_Nervous_N034_001	PRED_SWAT5/Nervous	特警5	He's mocking us. The sunova bitch is MOCKING us.	他在嘲笑我们。这个狗娘养的在“嘲笑”我们。
+PRED_SWAT5_Nervous_N038_001	PRED_SWAT5/Nervous	特警5	I got tagged!	我中招了！
+PRED_SWAT5_Nervous_N042_001	PRED_SWAT5/Nervous	特警5	On it!	我来办！
+PRED_SWAT5_Nervous_N045_001	PRED_SWAT5/Nervous	特警5	Trouble rollin' in on me!	有麻烦冲我来了！
+PRED_SWAT5_Nervous_N049_001	PRED_SWAT5/Nervous	特警5	Contact! Contact!	发现敌人！发现敌人！
+PRED_SWAT5_Nervous_N051_001	PRED_SWAT5/Nervous	特警5	There he is!	他在那里！
+PRED_SWAT5_Nervous_N055_001	PRED_SWAT5/Nervous	特警5	Tango's still up!	目标还没倒下！
+PRED_SWAT5_Nervous_N056_001	PRED_SWAT5/Nervous	特警5	Ha! Found'em!	哈！找到他了！
+PRED_SWAT5_Nervous_N058_001	PRED_SWAT5/Nervous	特警5	It's Batman! We have him!	是蝙蝠侠！我们逮到他了！
+PRED_SWAT5_Nervous_N063_001	PRED_SWAT5/Nervous	特警5	Waste a'time.	浪费时间。
+PRED_SWAT5_Nervous_N064_001	PRED_SWAT5/Nervous	特警5	I got. . .something.	我有……有发现。
+PRED_SWAT5_Nervous_N067_001	PRED_SWAT5/Nervous	特警5	Got a guy injured. Need assistance!	有人受伤了。需要支援！
+PRED_SWAT5_Nervous_N080_001	PRED_SWAT5/Nervous	特警5	Tango's on his way down below!	目标往下面去了！
+PRED_SWAT5_Nervous_N082_001	PRED_SWAT5/Nervous	特警5	Subject mobile! He's up top!	目标在移动！他在顶上！
+PRED_SWAT5_Nervous_N084_001	PRED_SWAT5/Nervous	特警5	He's too fast. I lost'em!	他太快了。我跟丢他了！
+PRED_SWAT5_Nervous_N086_001	PRED_SWAT5/Nervous	特警5	Look. Let's split up, all right?	听着。我们分头行动吧，行吗？
+PRED_SWAT5_Nervous_N087_001	PRED_SWAT5/Nervous	特警5	Hold this position.	守住这个位置。
+PRED_SWAT5_Nervous_N088_001	PRED_SWAT5/Nervous	特警	All clear.	安全。
+PRED_SWAT5_Nervous_N089_001	PRED_SWAT5/Nervous	特警5	10-4 on that!	收到！
+PRED_SWAT5_Nervous_N090_001	PRED_SWAT5/Nervous	特警5	Good to hear it.	那就好。
+PRED_SWAT5_Nervous_N091_001	PRED_SWAT5/Nervous	特警5	No sign of Batman.	没有蝙蝠侠的踪影。
+PRED_SWAT5_Nervous_N097_001	PRED_SWAT5/Nervous	特警5	Come on. Let's hear some chatter!	快点。都说句话！
+PRED_SWAT5_Nervous_N098_001	PRED_SWAT5/Nervous	特警5	No activity!	没有动静！
+PRED_SWAT5_Nervous_N100_001	PRED_SWAT5/Nervous	特警5	Take his flank!	攻他侧翼！
+PRED_SWAT5_Nervous_N102_001	PRED_SWAT5/Nervous	特警5	Fragging his position!	朝他的位置扔破片手榴弹！
+PRED_SWAT5_Nervous_N124_001	PRED_SWAT5/Nervous	特警5	That's a long fall.	摔得可够高的。
+PRED_SWAT5_Nervous_N130_001	PRED_SWAT5/Nervous	特警5	He's right under our feet! Search the grates!	他就在我们脚底下！搜查格栅！
+PRED_SWAT5_Nervous_N134_001	PRED_SWAT5/Nervous	特警5	How'd this happen? Jeez.	这是怎么发生的？天哪。
+PRED_SWAT5_Nervous_N001_002	PRED_SWAT5/Nervous	特警5	Tighten it up! We're getting hit and I want a target!	都收紧队形！我们遭到袭击，我要知道目标在哪！
+PRED_SWAT5_Nervous_N002_002	PRED_SWAT5/Nervous	特警5	Stay tight. Maintain your search pattern. We'll find him.	别走散。照路线继续搜。我们会找到他的。
+PRED_SWAT5_Nervous_N004_002	PRED_SWAT5/Nervous	特警5	I thought this op was gonna be in'n out.	我还以为这次行动速战速决就完了。
+PRED_SWAT5_Nervous_N006_002	PRED_SWAT5/Nervous	特警5	Longer this takes, the worse it's gonna be. For us.	拖得越久，就越糟糕。对我们来说。
+PRED_SWAT5_Nervous_N007_002	PRED_SWAT5/Nervous	特警5	Are we gonna do this all night? You got nowhere to run, so c'mon out.	我们要这样耗一整晚吗？你没地方可跑了，出来吧。
+PRED_SWAT5_Nervous_N010_002	PRED_SWAT5/Nervous	特警5	You gonna do this yourself? Just wait a second.	你要自己一个人上？等一下。
+PRED_SWAT5_Nervous_N011_002	PRED_SWAT5/Nervous	特警5	There's our tango!	那就是我们的目标！
+PRED_SWAT5_Nervous_N013_002	PRED_SWAT5/Nervous	特警5	Who's got contact!?	谁看见他了！？
+PRED_SWAT5_Nervous_N016_002	PRED_SWAT5/Nervous	特警5	Possible contact!	可能有敌人！
+PRED_SWAT5_Nervous_N017_002	PRED_SWAT5/Nervous	特警5	Firing!	开火！
+PRED_SWAT5_Nervous_N018_002	PRED_SWAT5/Nervous	特警5	Get'em! Get'em!	抓住他！抓住他！
+PRED_SWAT5_Nervous_N020_002	PRED_SWAT5/Nervous	特警5	Where'd he go?	他去哪了？
+PRED_SWAT5_Nervous_N022_002	PRED_SWAT5/Nervous	特警5	Gun's dry! Watch my back!	枪没子弹了！掩护我！
+PRED_SWAT5_Nervous_N023_002	PRED_SWAT5/Nervous	特警5	He's up high!	他在高处！
+PRED_SWAT5_Nervous_N025_002	PRED_SWAT5/Nervous	特警5	Who's that? Get over there!	那是谁？快过去！
+PRED_SWAT5_Nervous_N032_002	PRED_SWAT5/Nervous	特警5	Another man down! Someone get over here!	又有人倒下了！来个人过来！
+PRED_SWAT5_Nervous_N033_002	PRED_SWAT5/Nervous	特警5	Another guy down! Need back up!	又有人倒下了！我需要支援！
+PRED_SWAT5_Nervous_N034_002	PRED_SWAT5/Nervous	特警5	Thinks he can string us up like this and get away with it? Gonna hurt this freak before I kill'em.	他以为能把我们这样吊起来，还没事？在杀了这个怪胎之前，我要让他吃够苦头。
+PRED_SWAT5_Nervous_N038_002	PRED_SWAT5/Nervous	特警5	Dammit! I got hit!	该死！我被打中了！
+PRED_SWAT5_Nervous_N042_002	PRED_SWAT5/Nervous	特警5	On my way!	我来了！
+PRED_SWAT5_Nervous_N045_002	PRED_SWAT5/Nervous	特警5	Here's our target!	我们的目标在这里！
+PRED_SWAT5_Nervous_N045DS_002	PRED_SWAT5/Nervous	特警5	<STARTLED VOCALIZATION>  He's here!	（惊叫）他在这里！
+PRED_SWAT5_Nervous_N049_002	PRED_SWAT5/Nervous	特警5	There! There!	那里！那里！
+PRED_SWAT5_Nervous_N051_002	PRED_SWAT5/Nervous	特警5	Hey! I got'em!	嘿！我逮到他了！
+PRED_SWAT5_Nervous_N056_002	PRED_SWAT5/Nervous	特警5	There you are!	原来你在这里！
+PRED_SWAT5_Nervous_N058_002	PRED_SWAT5/Nervous	特警5	Now we got'em!	现在我们逮到他了！
+PRED_SWAT5_Nervous_N063_002	PRED_SWAT5/Nervous	特警5	Negative contact. It was nothing.	没有敌人。什么都没有。
+PRED_SWAT5_Nervous_N064_002	PRED_SWAT5/Nervous	特警5	Someone's playing with us.	有人在耍我们。
+PRED_SWAT5_Nervous_N067_002	PRED_SWAT5/Nervous	特警5	We got a cop down!  I need cover NOW!	我们有个警察倒下了！我“马上”需要掩护！
+PRED_SWAT5_Nervous_N080_002	PRED_SWAT5/Nervous	特警5	He just jumped down! Watch it!	他刚刚跳下去了！小心！
+PRED_SWAT5_Nervous_N082_002	PRED_SWAT5/Nervous	特警5	How'd he do that!? Just disappeared up there!	他怎么做到的！？就这么在上面消失了！
+PRED_SWAT5_Nervous_N084_002	PRED_SWAT5/Nervous	特警5	Heads up! I lost contact!	小心！我看不见他了！
+PRED_SWAT5_Nervous_N086_002	PRED_SWAT5/Nervous	特警5	New search pattern. Let's go.	换条搜索路线。走。
+PRED_SWAT5_Nervous_N087_002	PRED_SWAT5/Nervous	特警5	Stay put a minute. This is a good choke point.	先待着别动。这里是个很好的卡口。
+PRED_SWAT5_Nervous_N088_002	PRED_SWAT5/Nervous	特警5	Seems quiet!	看着没动静！
+PRED_SWAT5_Nervous_N090_002	PRED_SWAT5/Nervous	特警5	All right.	好了。
+PRED_SWAT5_Nervous_N091_002	PRED_SWAT5/Nervous	特警5	No Bat! No nothing!	没有蝙蝠！什么都没有！
+PRED_SWAT5_Nervous_N097_002	PRED_SWAT5/Nervous	特警5	Someone talk to me!	来个人说说情况！
+PRED_SWAT5_Nervous_N098_002	PRED_SWAT5/Nervous	特警5	Quiet!	没动静！
+PRED_SWAT5_Nervous_N100_002	PRED_SWAT5/Nervous	特警5	Contain him!	困住他！
+PRED_SWAT5_Nervous_N102_002	PRED_SWAT5/Nervous	特警5	Clear!	都让开！
+PRED_SWAT5_Nervous_N124_002	PRED_SWAT5/Nervous	特警5	Guy's gonna need a back brace.	这家伙得戴护腰了。
+PRED_SWAT5_Nervous_N130_002	PRED_SWAT5/Nervous	特警5	He's under us! In the damn grates!	他在我们下面！在那该死的格栅里！
+PRED_SWAT5_Nervous_N134_002	PRED_SWAT5/Nervous	特警5	Are there exposed wires here?	这里有裸露的电线吗？
+PRED_SWAT5_Nervous_N001_003	PRED_SWAT5/Nervous	特警5	No one does this to SWAT. Now find this sunova bitch.	没人能这么对特警队。现在去找到这个狗娘养的。
+PRED_SWAT5_Nervous_N011_003	PRED_SWAT5/Nervous	特警5	Contact! On me!	发现敌人！到我这里来！
+PRED_SWAT5_Nervous_N018_003	PRED_SWAT5/Nervous	特警5	Right up there!	就在上面那里！
+PRED_SWAT5_Nervous_N025_003	PRED_SWAT5/Nervous	特警5	That's one of ours!	那是我们的人！
+PRED_SWAT5_Nervous_N038_003	PRED_SWAT5/Nervous	特警5	Got shot with somethin'! I'm alright.	我被什么东西打中了！我没事。
+PRED_SWAT5_Nervous_N045_003	PRED_SWAT5/Nervous	特警5	Primary target spotted!	发现首要目标！
+PRED_SWAT5_Nervous_N045DS_003	PRED_SWAT5/Nervous	特警5	<STARTLED VOCALIZATION>  Crap!	（惊叫）糟糕！
+PRED_SWAT5_Nervous_N049_003	PRED_SWAT5/Nervous	特警5	Target on me!	目标冲我来了！
+PRED_SWAT5_Nervous_N051_003	PRED_SWAT5/Nervous	特警5	I got eyes on the Bat! Get to me!	我看见那只蝙蝠了！到我这里来！
+PRED_SWAT5_Nervous_N058_003	PRED_SWAT5/Nervous	特警5	Get over here!	快过来！
+PRED_SWAT5_Nervous_N084_003	PRED_SWAT5/Nervous	特警5	He's gone. Dammit!	他不见了。该死！
+PRED_SWAT5_Nervous_N086_003	PRED_SWAT5/Nervous	特警5	Let's put some distance between us.	我们拉开点距离。
+PRED_SWAT5_Nervous_N087_003	PRED_SWAT5/Nervous	特警5	Hold up. Let's scope this spot and wait.	等等。我们盯着这地方，等着。
+PRED_SWAT5_Nervous_N090_003	PRED_SWAT5/Nervous	特警5	Yeah, okay.	行，好。
+PRED_SWAT5_Nervous_N091_003	PRED_SWAT5/Nervous	特警	No contact.	没看见他。
+PRED_SWAT5_Nervous_N098_003	PRED_SWAT5/Nervous	特警5	Nothing to report.	没什么可报告的。
+PRED_SWAT5_Nervous_N001_004	PRED_SWAT5/Nervous	特警5	Whoever's doin' this is gonna find themselves in a world a'hurt when I catch'em.	不管是谁干的，等我抓到他，有他好受的。
+PRED_SWAT5_Nervous_N045_004	PRED_SWAT5/Nervous	特警5	It's show time!	好戏开场了！
+PRED_SWAT5_Nervous_N098_004	PRED_SWAT5/Nervous	特警5	I'm good.	我没事。
+PRED_SWAT5_Nervous_N045_005	PRED_SWAT5/Nervous	特警5	The BAT! On me! Right now!	“那只蝙蝠”！到我这里来！马上！
+PRED_SWAT5_Nervous_N045_006	PRED_SWAT5/Nervous	特警5	I got the Bat! And he's mine!	我逮到那只蝙蝠了！他是我的！
+PRED_SWAT5_FULL_CockyPAResponse_Branden_Bat_001	PRED_SWAT5_FULL/CockyPAResponse	特警5	Will do.	照办。
+PRED_SWAT5_FULL_CockyPAResponse_Branden_Bat_002	PRED_SWAT5_FULL/CockyPAResponse	特警5	Got it.	明白。
+PRED_SWAT5_FULL_CockyPAResponse_Branden_Bat_003	PRED_SWAT5_FULL/CockyPAResponse	特警5	Yes, Sir!	是，长官！
+PRED_SWAT5_FULL_CockyPAResponse_Branden_Bat_004	PRED_SWAT5_FULL/CockyPAResponse	特警5	Copy.	收到。
+PRED_SWAT5_FULL_CockyPAResponse_Branden_Bat_005	PRED_SWAT5_FULL/CockyPAResponse	特警5	Affirmative.	是。
+PRED_SWAT5_FULL_Confident_C005_001	PRED_SWAT5_FULL/Confident	特警5	Anyone else hear that?	还有人听见那个吗？
+PRED_SWAT5_FULL_Confident_C006_001	PRED_SWAT5_FULL/Confident	特警5	I'm calling this in. Looks weird.	我要把这个报上去。看着很怪。
+PRED_SWAT5_FULL_Confident_TAN_DOWN_001	PRED_SWAT5_FULL/Confident	特警5	What's up with the PA?	广播怎么了？
+PRED_SWAT5_FULL_Confident_TAN_FIX_001	PRED_SWAT5_FULL/Confident	特警5	I'm on it.	我来办。
+PRED_SWAT5_FULL_Confident_TAN_FIXED_001	PRED_SWAT5_FULL/Confident	特警5	Got it working.	我让它又响了。
+PRED_SWAT5_FULL_Confident_C005_002	PRED_SWAT5_FULL/Confident	特警5	I hear something.	我听见什么声音。
+PRED_SWAT5_FULL_Confident_C006_002	PRED_SWAT5_FULL/Confident	特警5	I've never seen one of these before.	我从来没见过这种东西。
+PRED_SWAT5_FULL_Confident_TAN_DOWN_002	PRED_SWAT5_FULL/Confident	特警5	Hey, where'd Branden go?	嘿，布兰登去哪了？
+PRED_SWAT5_FULL_Confident_TAN_FIX_002	PRED_SWAT5_FULL/Confident	特警5	I'll get to it .	我这就去办。
+PRED_SWAT5_FULL_Confident_TAN_FIXED_002	PRED_SWAT5_FULL/Confident	特警5	Should be getting a feed now.	现在应该有信号了。
+PRED_SWAT5_FULL_Generic_Extinguisher_first_001	PRED_SWAT5_FULL/Generic	特警5	My bad! Nerves got the best of me!	我的错！我太紧张了！
+PRED_SWAT5_FULL_Generic_Extinguisher_second_001	PRED_SWAT5_FULL/Generic	特警5	No one fools me twice...	没人能骗我两次……
+PRED_SWAT5_FULL_Generic_Grenade_flush_male_001	PRED_SWAT5_FULL/Generic	特警5	Two frags!	两颗破片手榴弹！
+PRED_SWAT5_FULL_Generic_Smoke_activate_001	PRED_SWAT5_FULL/Generic	特警5	It's smoke!	是烟！
+PRED_SWAT5_FULL_Generic_Smoke_activate_male_001	PRED_SWAT5_FULL/Generic	特警5	Smoke! Need back up!	烟！我需要支援！
+PRED_SWAT5_FULL_Generic_Smoke_escape_001	PRED_SWAT5_FULL/Generic	特警5	He dropped smoke!	他放烟了！
+PRED_SWAT5_FULL_Generic_Smoke_react_001	PRED_SWAT5_FULL/Generic	特警5	He's usin' smoke!	他在用烟！
+PRED_SWAT5_FULL_Generic_Startled_001	PRED_SWAT5_FULL/Generic	特警5	[Gasp]	（倒抽一口气）
+PRED_SWAT5_FULL_Generic_StartledTakedownChoke_001	PRED_SWAT5_FULL/Generic	特警5	[choking]	（喘不过气）
+PRED_SWAT5_FULL_Generic_StartledTakedownLedge_001	PRED_SWAT5_FULL/Generic	特警5	He's got me!	他抓住我了！
+PRED_SWAT5_FULL_Generic_StartledTakedownReply_001	PRED_SWAT5_FULL/Generic	特警5	Took him out like it was nothing!	他放倒我们的人，就跟玩一样！
+PRED_SWAT5_FULL_Generic_Extinguisher_first_002	PRED_SWAT5_FULL/Generic	特警5	The fire extinguisher blew. So I shot it. What do you want?	灭火器炸了。所以我朝它开了枪。你想怎么样？
+PRED_SWAT5_FULL_Generic_Extinguisher_second_002	PRED_SWAT5_FULL/Generic	特警5	Something very weird's going on here.	这里有什么非常不对劲。
+PRED_SWAT5_FULL_Generic_Grenade_flush_male_002	PRED_SWAT5_FULL/Generic	特警5	Doublin' up!	来双份的！
+PRED_SWAT5_FULL_Generic_Smoke_activate_002	PRED_SWAT5_FULL/Generic	特警5	Got a faceful of smoke!	我被喷了一脸烟！
+PRED_SWAT5_FULL_Generic_Smoke_escape_002	PRED_SWAT5_FULL/Generic	特警5	That smoke's his cover!	那烟是他的掩护！
+PRED_SWAT5_FULL_Generic_Smoke_react_002	PRED_SWAT5_FULL/Generic	特警5	Ignore the smoke!	别管那烟！
+PRED_SWAT5_FULL_Generic_StartledTakedownLedge_002	PRED_SWAT5_FULL/Generic	特警5	No no! Don't! Don't!	不，不！别！别！
+PRED_SWAT5_FULL_Generic_StartledTakedownReply_002	PRED_SWAT5_FULL/Generic	特警5	How's he do that?	他是怎么做到的？
+PRED_SWAT5_FULL_Generic_Extinguisher_first_003	PRED_SWAT5_FULL/Generic	特警5	It's nothing! Just a defective fire extinguisher.	没什么！只是个有毛病的灭火器。
+PRED_SWAT5_FULL_Generic_Grenade_flush_male_003	PRED_SWAT5_FULL/Generic	特警5	These'll take care a'him.	这些能收拾他。
+PRED_SWAT5_FULL_Generic_Smoke_activate_003	PRED_SWAT5_FULL/Generic	特警5	Ah, dammit! I'm blind!	啊，该死！我看不见了！
+PRED_SWAT5_FULL_Generic_Smoke_react_003	PRED_SWAT5_FULL/Generic	特警5	Smoke's a decoy!	烟是幌子！
+PRED_SWAT5_FULL_Nervous_GG_FREE_001	PRED_SWAT5_FULL/Nervous	特警5	I'm there!	我来了！
+PRED_SWAT5_FULL_Nervous_GG_STUK_001	PRED_SWAT5_FULL/Nervous	特警5	Wha!?	什么！？
+PRED_SWAT5_FULL_Nervous_JAM_FIXED_001	PRED_SWAT5_FULL/Nervous	特警5	Repaired the Jammer!	干扰器修好了！
+PRED_SWAT5_FULL_Nervous_N009_001	PRED_SWAT5_FULL/Nervous	特警5	Moving into position.	正在就位。
+PRED_SWAT5_FULL_Nervous_N026_001	PRED_SWAT5_FULL/Nervous	特警5	Hey. Hey! Are you okay?	嘿。嘿！你没事吧？
+PRED_SWAT5_FULL_Nervous_N027_001	PRED_SWAT5_FULL/Nervous	特警5	Not much I can do for'em. I ain't a medic.	我帮不了他什么。我又不是急救员。
+PRED_SWAT5_FULL_Nervous_N028_001	PRED_SWAT5_FULL/Nervous	特警5	This guy's playin' for keeps.	这家伙是动真格的。
+PRED_SWAT5_FULL_Nervous_N029_001	PRED_SWAT5_FULL/Nervous	特警5	Hey! Officer. . .uh. . . Down.	嘿！有警员……呃……倒下。
+PRED_SWAT5_FULL_Nervous_N030_001	PRED_SWAT5_FULL/Nervous	特警5	Get the guy. . .get. . .	抓住那家伙……抓……
+PRED_SWAT5_FULL_Nervous_N031_001	PRED_SWAT5_FULL/Nervous	特警5	Hey! Keep your eyes open. Got a man down over here.	嘿！都睁大眼睛。这边有人倒下了。
+PRED_SWAT5_FULL_Nervous_N035_001	PRED_SWAT5_FULL/Nervous	特警5	Dammit. Maintain your separation! Sweep this damn room!	该死。都保持距离！搜查这该死的房间！
+PRED_SWAT5_FULL_Nervous_N036_001	PRED_SWAT5_FULL/Nervous	特警5	We gonna let this sunova bitch string us up like animals? Track him down!	我们就让这个狗娘养的，把我们像牲口一样吊起来？去把他找出来！
+PRED_SWAT5_FULL_Nervous_N037_001	PRED_SWAT5_FULL/Nervous	特警5	Ain't seen anyone do this to SWAT before.	之前没见过谁能这么对特警队。
+PRED_SWAT5_FULL_Nervous_N039_001	PRED_SWAT5_FULL/Nervous	特警5	Think I got something.	我看我有发现了。
+PRED_SWAT5_FULL_Nervous_N040_001	PRED_SWAT5_FULL/Nervous	特警5	Where's it coming from?	那是从哪来的？
+PRED_SWAT5_FULL_Nervous_N041_001	PRED_SWAT5_FULL/Nervous	特警5	Here! It's some kind of Bat tech.	这里！是某种蝙蝠装备。
+PRED_SWAT5_FULL_Nervous_N043_001	PRED_SWAT5_FULL/Nervous	特警5	What are we doing to find that noise?	我们有谁在找那个声音吗？
+PRED_SWAT5_FULL_Nervous_N044_001	PRED_SWAT5_FULL/Nervous	特警5	What is this thing? Any ideas?	这东西是什么？有谁知道吗？
+PRED_SWAT5_FULL_Nervous_N062_001	PRED_SWAT5_FULL/Nervous	特警5	Assuming guard position.	进入站岗位置。
+PRED_SWAT5_FULL_Nervous_N065_001	PRED_SWAT5_FULL/Nervous	特警5	We better suck it up.	我们最好撑住。
+PRED_SWAT5_FULL_Nervous_N068_001	PRED_SWAT5_FULL/Nervous	特警5	I'm gonna keep watch over this door!	我来盯着这扇门！
+PRED_SWAT5_FULL_Nervous_N070_001	PRED_SWAT5_FULL/Nervous	特警5	When did this wall come down?	这堵墙是什么时候塌的？
+PRED_SWAT5_FULL_Nervous_N075_001	PRED_SWAT5_FULL/Nervous	特警5	Man down located!	找到倒下的人了！
+PRED_SWAT5_FULL_Nervous_N076_001	PRED_SWAT5_FULL/Nervous	特警5	Thought I had something, but it's clear!	我还以为有发现，不过这里安全！
+PRED_SWAT5_FULL_Nervous_N078_001	PRED_SWAT5_FULL/Nervous	特警5	I'm clear! Just barely.	我没事！差一点。
+PRED_SWAT5_FULL_Nervous_N103_001	PRED_SWAT5_FULL/Nervous	特警5	Think he's using those ledges! Let's gun'em down!	我看他在利用那些平台！我们把它们打下来！
+PRED_SWAT5_FULL_Nervous_N104_001	PRED_SWAT5_FULL/Nervous	特警5	Now where's he gonna go?	现在他要去哪？
+PRED_SWAT5_FULL_Nervous_N120_001	PRED_SWAT5_FULL/Nervous	特警5	Grenade in the vent!	往通风口里扔手榴弹！
+PRED_SWAT5_FULL_Nervous_N121_001	PRED_SWAT5_FULL/Nervous	特警5	Drive'em to me when you see'em. He's too much for any of you.	看见他，就把他赶到我这里来。你们谁都对付不了他。
+PRED_SWAT5_FULL_Nervous_N122_001	PRED_SWAT5_FULL/Nervous	特警5	That was a hell of a beatdown...	那一顿揍得可真够狠的……
+PRED_SWAT5_FULL_Nervous_N123_001	PRED_SWAT5_FULL/Nervous	特警5	We're not giving up! Spread out!	我们不放弃！散开！
+PRED_SWAT5_FULL_Nervous_N125_001	PRED_SWAT5_FULL/Nervous	特警5	Stay clear of the walls! He's comin' through them!	都离墙远点！他会穿墙过来！
+PRED_SWAT5_FULL_Nervous_N126_001	PRED_SWAT5_FULL/Nervous	特警5	Careful! Some of these walls are rigged to blow!	小心！有些墙里装了炸药！
+PRED_SWAT5_FULL_Nervous_N127_001	PRED_SWAT5_FULL/Nervous	特警5	He should have seen that coming.	他早该料到的。
+PRED_SWAT5_FULL_Nervous_N128_001	PRED_SWAT5_FULL/Nervous	特警5	We're no match for this guy!	我们不是这家伙的对手！
+PRED_SWAT5_FULL_Nervous_N140_001	PRED_SWAT5_FULL/Nervous	特警5	Wha!? Geez! This ain't your sector!	什么！？天哪！这里不是你的区域！
+PRED_SWAT5_FULL_Nervous_N141_001	PRED_SWAT5_FULL/Nervous	特警5	Thought I saw something.	我还以为看见什么了。
+PRED_SWAT5_FULL_Nervous_N184_001	PRED_SWAT5_FULL/Nervous	特警5	Looks clear from here.	从这里看，挺安全。
+PRED_SWAT5_FULL_Nervous_N185_001	PRED_SWAT5_FULL/Nervous	特警5	Taking position up there!	我去上面就位！
+PRED_SWAT5_FULL_Nervous_N190_001	PRED_SWAT5_FULL/Nervous	特警5	You're comin' down the hard way.	你得用难受点的办法下来了。
+PRED_SWAT5_FULL_Nervous_NERV_shoot_vantage_1_001	PRED_SWAT5_FULL/Nervous	特警5	This'll flush him out!	这下能把他逼出来！
+PRED_SWAT5_FULL_Nervous_NERV_shoot_vantage_2_001	PRED_SWAT5_FULL/Nervous	特警5	You're running out of places to hide!	你能躲的地方越来越少了！
+PRED_SWAT5_FULL_Nervous_NERV_shoot_vantage_3_001	PRED_SWAT5_FULL/Nervous	特警5	You're gonna regret messing with us!	你会后悔惹上我们的！
+PRED_SWAT5_FULL_Nervous_NERV_shoot_vantage_4_001	PRED_SWAT5_FULL/Nervous	特警5	We're gonna flush you out!	我们要把你逼出来！
+PRED_SWAT5_FULL_Nervous_NERV_shoot_vantage_5_001	PRED_SWAT5_FULL/Nervous	特警5	No more attacks from above!	别想再从上面袭击了！
+PRED_SWAT5_FULL_Nervous_NERV_shoot_vantage_6_001	PRED_SWAT5_FULL/Nervous	特警5	Just a few more to go!	只剩几个了！
+PRED_SWAT5_FULL_Nervous_NERV_shoot_vantage_7_001	PRED_SWAT5_FULL/Nervous	特警5	No more balcony seats for you!	你别想再坐楼上的包厢了！
+PRED_SWAT5_FULL_Nervous_NERV_shoot_vantage_final_001	PRED_SWAT5_FULL/Nervous	特警5	Bounty's comin' home to papa!	赏金要回到爸爸怀里了！
+PRED_SWAT5_FULL_Nervous_TAN_DOWN_001	PRED_SWAT5_FULL/Nervous	特警5	Who broke our PA?	谁弄坏了我们的广播？
+PRED_SWAT5_FULL_Nervous_TAN_FIX_001	PRED_SWAT5_FULL/Nervous	特警5	Cover me! I'll fix it.	掩护我！我来修。
+PRED_SWAT5_FULL_Nervous_TAN_FIXED_001	PRED_SWAT5_FULL/Nervous	特警5	Success! Speakers are up!	成功！喇叭能响了！
+PRED_SWAT5_FULL_Nervous_GG_FREE_002	PRED_SWAT5_FULL/Nervous	特警5	Hang tough!	撑住！
+PRED_SWAT5_FULL_Nervous_GG_STUK_002	PRED_SWAT5_FULL/Nervous	特警5	Whoa!	哇！
+PRED_SWAT5_FULL_Nervous_JAM_FIXED_002	PRED_SWAT5_FULL/Nervous	特警5	Jammer's operational.	干扰器运行正常。
+PRED_SWAT5_FULL_Nervous_N009_002	PRED_SWAT5_FULL/Nervous	特警5	Taking guard.	我来站岗。
+PRED_SWAT5_FULL_Nervous_N026_002	PRED_SWAT5_FULL/Nervous	特警5	You're still breathing, right?	你还在喘气，对吧？
+PRED_SWAT5_FULL_Nervous_N027_002	PRED_SWAT5_FULL/Nervous	特警5	Not supposed to move a guy hurt this bad. Hang tight, pal.	伤得这么重，不该挪动。撑住，伙计。
+PRED_SWAT5_FULL_Nervous_N028_002	PRED_SWAT5_FULL/Nervous	特警5	Don't worry, man. That'll heal. I think.	别担心，伙计。会好的。大概吧。
+PRED_SWAT5_FULL_Nervous_N029_002	PRED_SWAT5_FULL/Nervous	特警5	How'd he do that?	他怎么做到的？
+PRED_SWAT5_FULL_Nervous_N030_002	PRED_SWAT5_FULL/Nervous	特警5	I'm. . .losing it. . .	我……撑不住了……
+PRED_SWAT5_FULL_Nervous_N031_002	PRED_SWAT5_FULL/Nervous	特警5	Officer down! Anyone have a target?	有警员倒下！有谁看见目标吗？
+PRED_SWAT5_FULL_Nervous_N035_002	PRED_SWAT5_FULL/Nervous	特警5	Cover the room. I want a target. I want it NOW!	守住房间。我要知道目标在哪。我“马上”就要知道！
+PRED_SWAT5_FULL_Nervous_N036_002	PRED_SWAT5_FULL/Nervous	特警5	Alright. That's how he wants it? Let's show'em who he's dealin' with!	好吧。他想这么玩？那我们就让他看看，他惹的是谁！
+PRED_SWAT5_FULL_Nervous_N037_002	PRED_SWAT5_FULL/Nervous	特警5	We're playing too loose. Better tighten it up or we're in for a rough night.	我们太松懈了。最好收紧点，不然我们今晚可不好过。
+PRED_SWAT5_FULL_Nervous_N039_002	PRED_SWAT5_FULL/Nervous	特警5	Something. Something over here.	有东西。这边有东西。
+PRED_SWAT5_FULL_Nervous_N040_002	PRED_SWAT5_FULL/Nervous	特警5	Am I the only one that hears that?	只有我听见那个吗？
+PRED_SWAT5_FULL_Nervous_N041_002	PRED_SWAT5_FULL/Nervous	特警5	This has gotta be the Bat's!	这肯定是那只蝙蝠的！
+PRED_SWAT5_FULL_Nervous_N043_002	PRED_SWAT5_FULL/Nervous	特警5	Where's that sound coming from?	那声音是从哪来的？
+PRED_SWAT5_FULL_Nervous_N044_002	PRED_SWAT5_FULL/Nervous	特警5	Found something! Origin unknown!	发现东西！来源不明！
+PRED_SWAT5_FULL_Nervous_N062_002	PRED_SWAT5_FULL/Nervous	特警5	Manning guard post.	我守着岗位。
+PRED_SWAT5_FULL_Nervous_N065_002	PRED_SWAT5_FULL/Nervous	特警5	We gotta stay sharp.	我们得机灵点。
+PRED_SWAT5_FULL_Nervous_N068_002	PRED_SWAT5_FULL/Nervous	特警5	This door is covered!	这扇门有人守着！
+PRED_SWAT5_FULL_Nervous_N070_002	PRED_SWAT5_FULL/Nervous	特警5	What brought this wall down?	这堵墙怎么塌的？
+PRED_SWAT5_FULL_Nervous_N075_002	PRED_SWAT5_FULL/Nervous	特警5	Found'em! He needs a medic!	找到他了！他需要急救员！
+PRED_SWAT5_FULL_Nervous_N076_002	PRED_SWAT5_FULL/Nervous	特警5	Nothing going on here!	这里没有动静！
+PRED_SWAT5_FULL_Nervous_N078_002	PRED_SWAT5_FULL/Nervous	特警5	Whoa! Whoa.	哇！哇。
+PRED_SWAT5_FULL_Nervous_N103_002	PRED_SWAT5_FULL/Nervous	特警5	Bring those ledges down! Open fire!	把那些平台打下来！开火！
+PRED_SWAT5_FULL_Nervous_N104_002	PRED_SWAT5_FULL/Nervous	特警5	One down! This is gonna work!	打掉一个！这会管用的！
+PRED_SWAT5_FULL_Nervous_N120_002	PRED_SWAT5_FULL/Nervous	特警5	Vent's gonna blow!	通风口要炸了！
+PRED_SWAT5_FULL_Nervous_N121_002	PRED_SWAT5_FULL/Nervous	特警5	You all thought taking him down was gonna be easy? That's why you need me.	你们都以为，放倒他很容易？所以你们才需要我。
+PRED_SWAT5_FULL_Nervous_N122_002	PRED_SWAT5_FULL/Nervous	特警5	Hope this armor's thick enough.	希望这身护甲够厚。
+PRED_SWAT5_FULL_Nervous_N123_002	PRED_SWAT5_FULL/Nervous	特警5	We can still take him! Fan out!	我们还是能放倒他！散开！
+PRED_SWAT5_FULL_Nervous_N125_002	PRED_SWAT5_FULL/Nervous	特警5	Wait a second. Did he come through the wall?	等一下。他是穿墙过来的吗？
+PRED_SWAT5_FULL_Nervous_N126_002	PRED_SWAT5_FULL/Nervous	特警5	Stay in the open! The walls aren't safe!	都待在空地上！墙边不安全！
+PRED_SWAT5_FULL_Nervous_N128_002	PRED_SWAT5_FULL/Nervous	特警5	Hmph. I should take a picture a'this for the locker room.	哼。我该拍张照片，贴到更衣室里去。
+PRED_SWAT5_FULL_Nervous_N140_002	PRED_SWAT5_FULL/Nervous	特警5	Gah! I almost popped you, man!	啊！我差点给你一枪，伙计！
+PRED_SWAT5_FULL_Nervous_N141_002	PRED_SWAT5_FULL/Nervous	特警5	This is MY sector!	这是“我的”区域！
+PRED_SWAT5_FULL_Nervous_N185_002	PRED_SWAT5_FULL/Nervous	特警5	Will cover the room from up top.	我从顶上守住房间。
+PRED_SWAT5_FULL_Nervous_N190_002	PRED_SWAT5_FULL/Nervous	特警5	You'll uh. . .thank me later.	你以后会，呃……感谢我的。
+PRED_SWAT5_FULL_Nervous_NERV_shoot_vantage_1_002	PRED_SWAT5_FULL/Nervous	特警5	Clear out his hiding spots!	把他的藏身处都清掉！
+PRED_SWAT5_FULL_Nervous_NERV_shoot_vantage_2_002	PRED_SWAT5_FULL/Nervous	特警5	Shoot the ledges!	打那些平台！
+PRED_SWAT5_FULL_Nervous_NERV_shoot_vantage_4_002	PRED_SWAT5_FULL/Nervous	特警5	Fire on the ledges and we'll take this perp down.	朝那些平台开火，我们就能放倒这个罪犯。
+PRED_SWAT5_FULL_Nervous_NERV_shoot_vantage_5_002	PRED_SWAT5_FULL/Nervous	特警5	Bring'em ALL down!	把它们“全都”打下来！
+PRED_SWAT5_FULL_Nervous_NERV_shoot_vantage_6_002	PRED_SWAT5_FULL/Nervous	特警5	You got nowhere to go!	你没地方可去了！
+PRED_SWAT5_FULL_Nervous_NERV_shoot_vantage_7_002	PRED_SWAT5_FULL/Nervous	特警5	You're gonna crawl your way out of here!	你得爬着离开这里！
+PRED_SWAT5_FULL_Nervous_NERV_shoot_vantage_final_002	PRED_SWAT5_FULL/Nervous	特警5	Only one left!	只剩一个了！
+PRED_SWAT5_FULL_Nervous_TAN_DOWN_002	PRED_SWAT5_FULL/Nervous	特警5	Someone switched the lieutenant off!	有人把队长关掉了！
+PRED_SWAT5_FULL_Nervous_TAN_FIX_002	PRED_SWAT5_FULL/Nervous	特警5	I'll fix the damn PA.	我来修那该死的广播。
+PRED_SWAT5_FULL_Nervous_TAN_FIXED_002	PRED_SWAT5_FULL/Nervous	特警5	I'm done. Should be on now.	我弄好了。现在应该响了。
+PRED_SWAT5_FULL_Nervous_GG_STUK_003	PRED_SWAT5_FULL/Nervous	特警5	Help!	救命！
+PRED_SWAT5_FULL_Nervous_N037_003	PRED_SWAT5_FULL/Nervous	特警5	You're not gonna let that happen to me, right?	你不会让我也变成那样的，对吧？
+PRED_SWAT5_FULL_Nervous_N041_003	PRED_SWAT5_FULL/Nervous	特警5	I got it here. Doesn't look dangerous, but it's definitely his.	我找到了，在这里。看着不危险，不过肯定是他的。
+PRED_SWAT5_FULL_Nervous_N065_003	PRED_SWAT5_FULL/Nervous	特警5	This could be going better.	情况不太妙。
+PRED_SWAT5_FULL_Nervous_N075_003	PRED_SWAT5_FULL/Nervous	特警5	Branden was right. We've got an officer down!	布兰登说得对。我们有个警员倒下了！
+PRED_SWAT5_FULL_Nervous_N103_003	PRED_SWAT5_FULL/Nervous	特警5	He's moving around up there! Shoot the ledges down! Contain him!	他在上面跑来跑去！把平台打下来！困住他！
+PRED_SWAT5_FULL_Nervous_N122_003	PRED_SWAT5_FULL/Nervous	特警5	I can't wait to kill this freak.	我等不及要杀了这个怪胎。
+PRED_SWAT5_FULL_Nervous_N128_003	PRED_SWAT5_FULL/Nervous	特警5	You've been behind a desk too long.	你坐办公室坐得太久了。
+PRED_SWAT5_FULL_Nervous_N140_003	PRED_SWAT5_FULL/Nervous	特警5	Whoa! What the hell are you doing!?	哇！你到底在干什么！？
+PRED_SWAT5_FULL_Nervous_N141_003	PRED_SWAT5_FULL/Nervous	特警5	My bad! My bad!	我的错！我的错！
+PRED_SWAT5_FULL_Nervous_N190_003	PRED_SWAT5_FULL/Nervous	特警5	Yeah. Uh. . .sorry, man.	是啊。呃……对不起，伙计。
+PRED_SWAT5_FULL_Nervous_NERV_shoot_vantage_final_003	PRED_SWAT5_FULL/Nervous	特警5	One more and he's ours!	再打掉一个，他就是我们的了！
+PRED_SWAT5_FULL_Nervous_N128_004	PRED_SWAT5_FULL/Nervous	特警5	The weak get broken.	弱者就会被打垮。
+PRED_SWAT5_FULL_NervousPAResponse_Branden_Bat_001	PRED_SWAT5_FULL/NervousPAResponse	特警5	You heard Branden!	你们都听见布兰登说的了！
+PRED_SWAT5_FULL_NervousPAResponse_Branden_Bat_002	PRED_SWAT5_FULL/NervousPAResponse	特警5	Let's do this!	上吧！
+PRED_SWAT5_FULL_NervousPAResponse_Branden_Bat_003	PRED_SWAT5_FULL/NervousPAResponse	特警5	We GOT it, dammit!	我们“知道”了，该死的！
+PRED_SWAT5_FULL_NervousPAResponse_Branden_Bat_004	PRED_SWAT5_FULL/NervousPAResponse	特警5	Understood!	明白！
+PRED_SWAT5_FULL_NervousPAResponse_Branden_Bat_005	PRED_SWAT5_FULL/NervousPAResponse	特警5	Taking action!	开始行动！
+PRED_SWAT5_FULL_Terrified_GG_FREE_001	PRED_SWAT5_FULL/Terrified	特警5	Help on the way!	救援马上就到！
+PRED_SWAT5_FULL_Terrified_GG_STUK_001	PRED_SWAT5_FULL/Terrified	特警5	Need help!	我需要帮忙！
+PRED_SWAT5_FULL_Terrified_JAM_FIXED_001	PRED_SWAT5_FULL/Terrified	特警5	Okay, Jammer should help.	好了，干扰器应该能帮上忙。
+PRED_SWAT5_FULL_Terrified_T001_001	PRED_SWAT5_FULL/Terrified	特警5	Think maybe this bounty ain't worth it after all.	我看，这笔赏金也许到底还是不值得。
+PRED_SWAT5_FULL_Terrified_T002_001	PRED_SWAT5_FULL/Terrified	特警5	We know you're there! C'mon out!	我们知道你在那里！出来！
+PRED_SWAT5_FULL_Terrified_T003_001	PRED_SWAT5_FULL/Terrified	特警5	You want out'a here? I'll take any reasonable offer!	你想离开这里？只要价钱合理，什么都好谈！
+PRED_SWAT5_FULL_Terrified_T007_001	PRED_SWAT5_FULL/Terrified	特警5	I got no targets! Nothing!	我没看见目标！什么都没有！
+PRED_SWAT5_FULL_Terrified_T008_001	PRED_SWAT5_FULL/Terrified	特警5	Here here here!	这里，这里，这里！
+PRED_SWAT5_FULL_Terrified_T009_001	PRED_SWAT5_FULL/Terrified	特警5	Yeah! YEAH!	好！“好”！
+PRED_SWAT5_FULL_Terrified_T013_001	PRED_SWAT5_FULL/Terrified	特警5	Whoa!	哇！
+PRED_SWAT5_FULL_Terrified_T014_001	PRED_SWAT5_FULL/Terrified	特警5	Eat it!	吃我一枪！
+PRED_SWAT5_FULL_Terrified_T015_001	PRED_SWAT5_FULL/Terrified	特警5	It's not WORKING!	“没用”啊！
+PRED_SWAT5_FULL_Terrified_T019_001	PRED_SWAT5_FULL/Terrified	特警5	Suppressing fire!	火力压制！
+PRED_SWAT5_FULL_Terrified_T020_001	PRED_SWAT5_FULL/Terrified	特警5	He ain't DEAD!?	他还没“死”！？
+PRED_SWAT5_FULL_Terrified_T021_001	PRED_SWAT5_FULL/Terrified	特警5	C'mon, c'mon!	快点，快点！
+PRED_SWAT5_FULL_Terrified_T022_001	PRED_SWAT5_FULL/Terrified	特警5	Who is this guy?	这家伙是谁？
+PRED_SWAT5_FULL_Terrified_T026_001	PRED_SWAT5_FULL/Terrified	特警5	We got vets droppin' like probies.	我们的老手像新手一样，一个接一个倒下。
+PRED_SWAT5_FULL_Terrified_T027_001	PRED_SWAT5_FULL/Terrified	特警5	I'm under attack!	我遭到袭击！
+PRED_SWAT5_FULL_Terrified_T028_001	PRED_SWAT5_FULL/Terrified	特警5	Oh, you wanna play!?	哦，你想玩是吧！？
+PRED_SWAT5_FULL_Terrified_T029_001	PRED_SWAT5_FULL/Terrified	特警5	Oh, crap!	哦，糟糕！
+PRED_SWAT5_FULL_Terrified_T030_001	PRED_SWAT5_FULL/Terrified	特警5	He's on his way down!	他往下去了！
+PRED_SWAT5_FULL_Terrified_T032_001	PRED_SWAT5_FULL/Terrified	特警5	He's up and gone!	他一下就没了！
+PRED_SWAT5_FULL_Terrified_T034_001	PRED_SWAT5_FULL/Terrified	特警5	We've got to cover each other!	我们得互相掩护！
+PRED_SWAT5_FULL_Terrified_T035_001	PRED_SWAT5_FULL/Terrified	特警5	I can't help you!	我帮不了你！
+PRED_SWAT5_FULL_Terrified_T036_001	PRED_SWAT5_FULL/Terrified	特警5	What's the plan now? Hello?	现在有什么计划？喂？
+PRED_SWAT5_FULL_Terrified_T037_001	PRED_SWAT5_FULL/Terrified	特警5	What's that?	那是什么？
+PRED_SWAT5_FULL_Terrified_T038_001	PRED_SWAT5_FULL/Terrified	特警5	Hey. . .Crap! He just lured me out into the open!	嘿……糟糕！他把我引到空地上来了！
+PRED_SWAT5_FULL_Terrified_T039_001	PRED_SWAT5_FULL/Terrified	特警5	Got something here, but damned if I know what it is!	这里有东西，可我他妈哪知道这是什么！
+PRED_SWAT5_FULL_Terrified_T040_001	PRED_SWAT5_FULL/Terrified	特警5	Is this him!? Is he doin' this!?	是他吗！？是他干的吗！？
+PRED_SWAT5_FULL_Terrified_T041_001	PRED_SWAT5_FULL/Terrified	特警5	Frag out!	扔破片手榴弹！
+PRED_SWAT5_FULL_Terrified_T051_001	PRED_SWAT5_FULL/Terrified	特警5	Clearing the vent! Grenade out!	清理通风口！投手榴弹！
+PRED_SWAT5_FULL_Terrified_T052_001	PRED_SWAT5_FULL/Terrified	特警5	You probies want that 50 million or not? Suck it up!	你们这帮新手，到底想不想要那五千万？都给我撑住！
+PRED_SWAT5_FULL_Terrified_T053_001	PRED_SWAT5_FULL/Terrified	特警5	If we make it out'a this, you'n me are havin' words.	我们要是能活着出去，我可有话要跟你说。
+PRED_SWAT5_FULL_Terrified_T054_001	PRED_SWAT5_FULL/Terrified	特警5	Gonna have to do this alone.	只能我一个人干了。
+PRED_SWAT5_FULL_Terrified_T055_001	PRED_SWAT5_FULL/Terrified	特警5	Can't help you! You're on your own!	帮不了你！你自己想办法吧！
+PRED_SWAT5_FULL_Terrified_T057_001	PRED_SWAT5_FULL/Terrified	特警5	Whoever he is, he's had training.	不管他是谁，他受过训练。
+PRED_SWAT5_FULL_Terrified_T177_001	PRED_SWAT5_FULL/Terrified	特警5	I got'em! Get over here!	我逮到他了！快过来！
+PRED_SWAT5_FULL_Terrified_TAN_DOWN_001	PRED_SWAT5_FULL/Terrified	特警5	We lost the PA!	我们的广播断了！
+PRED_SWAT5_FULL_Terrified_TAN_FIX_001	PRED_SWAT5_FULL/Terrified	特警5	Heading for the PA. Watch my back!	我去广播那边。掩护我！
+PRED_SWAT5_FULL_Terrified_TAN_FIXED_001	PRED_SWAT5_FULL/Terrified	特警5	Speakers are working!	喇叭能响了！
+PRED_SWAT5_FULL_Terrified_GG_FREE_002	PRED_SWAT5_FULL/Terrified	特警5	I gotcha!	有我呢！
+PRED_SWAT5_FULL_Terrified_GG_STUK_002	PRED_SWAT5_FULL/Terrified	特警5	Get me out'a this!	把我弄出去！
+PRED_SWAT5_FULL_Terrified_JAM_FIXED_002	PRED_SWAT5_FULL/Terrified	特警5	At least I fixed the Jammer.	至少我把干扰器修好了。
+PRED_SWAT5_FULL_Terrified_T001_002	PRED_SWAT5_FULL/Terrified	特警5	I thought fifty mill was too much for one freak. But now. . .	我本来觉得，五千万买一个怪胎的命，太多了。可现在……
+PRED_SWAT5_FULL_Terrified_T002_002	PRED_SWAT5_FULL/Terrified	特警5	Why don't you just turn yourself in?	你怎么不干脆来自首？
+PRED_SWAT5_FULL_Terrified_T003_002	PRED_SWAT5_FULL/Terrified	特警5	C'mon. Let's make a deal. We can work this out.	来吧。我们做个交易。我们可以商量的。
+PRED_SWAT5_FULL_Terrified_T007_002	PRED_SWAT5_FULL/Terrified	特警5	Who's got a target!? Anyone!?	谁看见目标了！？有人吗！？
+PRED_SWAT5_FULL_Terrified_T008_002	PRED_SWAT5_FULL/Terrified	特警5	Got'em! Got'em!	逮到他了！逮到他了！
+PRED_SWAT5_FULL_Terrified_T014_002	PRED_SWAT5_FULL/Terrified	特警5	Oh yeah!	太好了！
+PRED_SWAT5_FULL_Terrified_T015_002	PRED_SWAT5_FULL/Terrified	特警5	Die! DIE!	去死！“去死”！
+PRED_SWAT5_FULL_Terrified_T019_002	PRED_SWAT5_FULL/Terrified	特警5	Light'em up!	狠狠地打！
+PRED_SWAT5_FULL_Terrified_T020_002	PRED_SWAT5_FULL/Terrified	特警5	I just had him!	我刚刚明明逮到他了！
+PRED_SWAT5_FULL_Terrified_T022_002	PRED_SWAT5_FULL/Terrified	特警5	That's not possible!	那不可能！
+PRED_SWAT5_FULL_Terrified_T026_002	PRED_SWAT5_FULL/Terrified	特警5	I just want, I just wanna go home.	我只想，我只想回家。
+PRED_SWAT5_FULL_Terrified_T027_002	PRED_SWAT5_FULL/Terrified	特警5	Help!	救命！
+PRED_SWAT5_FULL_Terrified_T028_002	PRED_SWAT5_FULL/Terrified	特警5	Try that again!	你再试一次！
+PRED_SWAT5_FULL_Terrified_T029_002	PRED_SWAT5_FULL/Terrified	特警5	You!	你！
+PRED_SWAT5_FULL_Terrified_T030_002	PRED_SWAT5_FULL/Terrified	特警5	Over the railing! Can't follow him!	翻过栏杆了！跟不上他！
+PRED_SWAT5_FULL_Terrified_T032_002	PRED_SWAT5_FULL/Terrified	特警5	He just lifted off!	他就这么飞起来了！
+PRED_SWAT5_FULL_Terrified_T034_002	PRED_SWAT5_FULL/Terrified	特警5	You're all going down, one at a time.	你们全都会倒下的，一个接一个。
+PRED_SWAT5_FULL_Terrified_T035_002	PRED_SWAT5_FULL/Terrified	特警5	Nothing I can do!	我什么也做不了！
+PRED_SWAT5_FULL_Terrified_T036_002	PRED_SWAT5_FULL/Terrified	特警5	Officer down! Someone call this in! Anyone out there?	有警员倒下！来个人报上去！外面有人吗？
+PRED_SWAT5_FULL_Terrified_T038_002	PRED_SWAT5_FULL/Terrified	特警5	It's a piece of Bat gear!	是一件蝙蝠装备！
+PRED_SWAT5_FULL_Terrified_T041_002	PRED_SWAT5_FULL/Terrified	特警5	Tossing a grenade!	扔手榴弹！
+PRED_SWAT5_FULL_Terrified_T052_002	PRED_SWAT5_FULL/Terrified	特警5	I thought you guys had guts. You're acting like a bunch a'damn probies.	我还以为你们有种呢。你们就像一帮该死的新手。
+PRED_SWAT5_FULL_Terrified_T054_002	PRED_SWAT5_FULL/Terrified	特警5	I've handled mobsters, thugs, goons. I can handle one freak.	黑帮、混混、打手，我都对付过。区区一个怪胎，我应付得了。
+PRED_SWAT5_FULL_Terrified_T055_002	PRED_SWAT5_FULL/Terrified	特警5	You're gonna have to handle it yourself!	你得自己应付了！
+PRED_SWAT5_FULL_Terrified_T057_002	PRED_SWAT5_FULL/Terrified	特警5	How are we supposed to kill this freak?	我们该怎么杀了这个怪胎？
+PRED_SWAT5_FULL_Terrified_T177_002	PRED_SWAT5_FULL/Terrified	特警5	Tango acquired! Back me up NOW!	锁定目标！“马上”支援我！
+PRED_SWAT5_FULL_Terrified_TAN_DOWN_002	PRED_SWAT5_FULL/Terrified	特警5	Communications are DOWN!	通讯“断了”！
+PRED_SWAT5_FULL_Terrified_TAN_FIX_002	PRED_SWAT5_FULL/Terrified	特警5	I'll try to fix it, but I need backup!	我试着修好它，不过我需要支援！
+PRED_SWAT5_FULL_Terrified_TAN_FIXED_002	PRED_SWAT5_FULL/Terrified	特警5	PA's back in business!	广播又能用了！
+PRED_SWAT5_FULL_Terrified_GG_STUK_003	PRED_SWAT5_FULL/Terrified	特警5	Help me!	救救我！
+PRED_SWAT5_FULL_Terrified_T003_003	PRED_SWAT5_FULL/Terrified	特警5	This is just business, you understand? Let's negotiate!	这只是生意，你明白吗？我们谈谈！
+PRED_SWAT5_FULL_Terrified_T009_003	PRED_SWAT5_FULL/Terrified	特警5	Why won't you DIE!?	你怎么就不“死”啊！？
+PRED_SWAT5_FULL_Terrified_T020_003	PRED_SWAT5_FULL/Terrified	特警5	I know I hit him!	我知道我打中他了！
+PRED_SWAT5_FULL_Terrified_T026_003	PRED_SWAT5_FULL/Terrified	特警5	Didn't think HE'D go down so easy.	我没想到“他”也这么容易就倒下。
+PRED_SWAT5_FULL_Terrified_T029_003	PRED_SWAT5_FULL/Terrified	特警5	Gotcha!	逮到你了！
+PRED_SWAT5_FULL_Terrified_T038_003	PRED_SWAT5_FULL/Terrified	特警5	The Bat's been here all right! Got evidence!	那只蝙蝠确实来过这里！有证据了！
+PRED_SWAT5_FULL_Terrified_T052_003	PRED_SWAT5_FULL/Terrified	特警5	Alright. Everyone stay behind me. I'll take this freak myself.	好了。所有人都待在我后面。我自己来放倒这个怪胎。
+PRED_SWAT5_FULL_Terrified_T054_003	PRED_SWAT5_FULL/Terrified	特警5	Gonna find this freak and rip his damn head off!	我要找到这个怪胎，把他那该死的脑袋拧下来！
+PRED_SWAT5_FULL_Terrified_T055_003	PRED_SWAT5_FULL/Terrified	特警5	Cover your own ass, I can't get to you.	你自己顾好自己，我过不去。
+PRED_SWAT5_FULL_Terrified_T057_003	PRED_SWAT5_FULL/Terrified	特警5	And I thought we were brutal.	我还以为我们就够狠的了。
+PRED_SWAT5_FULL_Terrified_GG_STUK_004	PRED_SWAT5_FULL/Terrified	特警5	I'm caught!	我被困住了！
+PRED_SWAT5_FULL_TerrifiedPAResponse_Branden_Bat_001	PRED_SWAT5_FULL/TerrifiedPAResponse	特警5	What's Branden think we're doing here?	布兰登以为我们在这里干什么？
+PRED_SWAT5_FULL_TerrifiedPAResponse_Branden_Bat_002	PRED_SWAT5_FULL/TerrifiedPAResponse	特警5	Where's our support!	我们的支援在哪！
+PRED_SWAT5_FULL_TerrifiedPAResponse_Branden_Bat_003	PRED_SWAT5_FULL/TerrifiedPAResponse	特警5	Branden, send more units!	布兰登，派增援来！
+PRED_SWAT5_FULL_TerrifiedPAResponse_Branden_Bat_004	PRED_SWAT5_FULL/TerrifiedPAResponse	特警5	We're dyin' out here!	我们在这里要死光了！
+PRED_SWAT5_FULL_TerrifiedPAResponse_Branden_Bat_005	PRED_SWAT5_FULL/TerrifiedPAResponse	特警5	Yeah. Right!	是啊。可不是嘛！
+PRED_SWAT6_Confident_C002_001	PRED_SWAT6/Confident	特警6	Hello?	喂？
+PRED_SWAT6_Confident_C003_001	PRED_SWAT6/Confident	特警6	SWAT survive by the three b's. Bribes, beatings, and bribes.	特警队靠三样东西活命。贿赂、揍人，还是贿赂。
+PRED_SWAT6_Confident_C004_001	PRED_SWAT6/Confident	特警6	Report!	报告情况！
+PRED_SWAT6_Confident_C020_001	PRED_SWAT6/Confident	特警6	Mission is still a go.	任务继续。
+PRED_SWAT6_Confident_C021_001	PRED_SWAT6/Confident	特警6	The two of us are more than a match for him!	我们两个人，对付他绰绰有余！
+PRED_SWAT6_Confident_C022_001	PRED_SWAT6/Confident	特警6	We owe to the guys who went down to take this guy out!	放倒这家伙，是我们欠那些倒下的人的！
+PRED_SWAT6_Confident_C025_001	PRED_SWAT6/Confident	特警6	I think the target is still in the area. Stay alert!	我看目标还在这片区域。保持警觉！
+PRED_SWAT6_Confident_C002_002	PRED_SWAT6/Confident	特警6	Who's that?	那是谁？
+PRED_SWAT6_Confident_C003_002	PRED_SWAT6/Confident	特警6	If Gordon doesn't lay off this by the book bull, he's gonna end up at the bottom of the harbor. And it ain't gonna be Cobblepot that put'em there.	戈登要是再不收起他那套照章办事的屁话，就会躺在港口的海底。而且把他扔下去的，还不会是科波特。
+PRED_SWAT6_Confident_C004_002	PRED_SWAT6/Confident	特警6	Give me a sit rep!	向我报告情况！
+PRED_SWAT6_Confident_C020_002	PRED_SWAT6/Confident	特警6	Just gotta remember my training.	只要记住我受过的训练就行。
+PRED_SWAT6_Confident_C021_002	PRED_SWAT6/Confident	特警6	You hit him high and I'll hit him low!	你打他上面，我打他下面！
+PRED_SWAT6_Confident_C022_002	PRED_SWAT6/Confident	特警6	Stay calm. Remember your training.	保持冷静。记住你受过的训练。
+PRED_SWAT6_Confident_C025_002	PRED_SWAT6/Confident	特警6	We still have the tactical advantage.	战术优势还在我们这边。
+PRED_SWAT6_Confident_C003_003	PRED_SWAT6/Confident	特警6	Loeb knew how to deal with these scumbags, a balance of force and finesse. This Gordon dimwit thinks he can just arrest'em? Guy's not gonna last a week.	洛布知道该怎么对付这些人渣，软硬兼施。戈登这个蠢货，以为把他们抓起来就行了？这家伙撑不过一个礼拜。
+PRED_SWAT6_Confident_C003DS_003	PRED_SWAT6/Confident	特警6	What is the deal with these guys in the costumes, uh? This Slade guy, I'll take him out in one shot.	这帮穿戏服的家伙是怎么回事，啊？斯莱德这家伙，我一枪就能放倒他。
+PRED_SWAT6_Confident_C020_003	PRED_SWAT6/Confident	特警6	I am an army of one!	我一个人就是一支军队！
+PRED_SWAT6_Confident_C021_003	PRED_SWAT6/Confident	特警6	We're the only ones left. We can do this.	只剩我们了。我们能行。
+PRED_SWAT6_Confident_C022_003	PRED_SWAT6/Confident	特警6	We're gonna make it. Stay sharp!	我们会没事的。机灵点！
+PRED_SWAT6_Confident_C025_003	PRED_SWAT6/Confident	特警6	There's only one of him. The math is still on our side.	他只有一个人。人数上还是我们占优。
+PRED_SWAT6_Confident_C003_004	PRED_SWAT6/Confident	特警6	I hope I get to shoot somebody. I haven't shot anybody in like two weeks.	我希望我能开枪打个人。我都快两个礼拜没打过人了。
+PRED_SWAT6_Confident_C003DS_004	PRED_SWAT6/Confident	特警6	I can't believe it.  Working Christmas Eve.	真不敢相信。平安夜还得上班。
+PRED_SWAT6_Confident_C003_005	PRED_SWAT6/Confident	特警6	What's with this BS patrol? I left trampin' around through gutters and back alleys when I signed onto SWAT.	这种破巡逻是怎么回事？我进了特警队，就不用再在水沟和后巷里到处钻了。
+PRED_SWAT6_Confident_C003DS_005	PRED_SWAT6/Confident	特警6	What a crap detail.	什么破差事。
+PRED_SWAT6_Confident_C003_006	PRED_SWAT6/Confident	特警6	Man do I love being SWAT.	天哪，我真爱当特警。
+PRED_SWAT6_Confident_C003DS_006	PRED_SWAT6/Confident	特警6	This guy stinks.	这家伙真差劲。
+PRED_SWAT6_Confident_C003_007	PRED_SWAT6/Confident	特警6	This is gonna be a walk in the park.	这事就跟在公园里散步一样轻松。
+PRED_SWAT6_Confident_C003DS_007	PRED_SWAT6/Confident	特警6	I'm gonna personally take him down.	我要亲手放倒他。
+PRED_SWAT6_Confident_C003DS_008	PRED_SWAT6/Confident	特警6	I hate this.	我讨厌这个。
+PRED_SWAT6_Confident_C003DS_009	PRED_SWAT6/Confident	特警6	This guy's gonna pay.	这家伙会付出代价的。
+PRED_SWAT6_Confident_C003DS_010	PRED_SWAT6/Confident	特警6	I get my hands on him, he's gonna be Deadstroke.	等我逮到他，这丧钟就得给他自己敲了。
+PRED_SWAT6_Confident_C003DS_011	PRED_SWAT6/Confident	特警6	Great detail.	真是好差事。
+PRED_SWAT6_Confident_C003DS_012	PRED_SWAT6/Confident	特警6	Wait until I get my hands on this guy.  He's gonna be dead.	等着瞧，等我逮到这家伙。他就死定了。
+PRED_SWAT6_Confident_C003DS_013	PRED_SWAT6/Confident	特警6	Take out this clown.	放倒这个跳梁小丑。
+PRED_SWAT6_Generic_G002_001	PRED_SWAT6/Generic	特警6	Wuh!? WHOA!	啊！？“哇”！
+PRED_SWAT6_Generic_G004_001	PRED_SWAT6/Generic	特警6	I need assistance!	我需要支援！
+PRED_SWAT6_Generic_G005_001	PRED_SWAT6/Generic	特警6	Can anyone help me?	有谁能帮帮我吗？
+PRED_SWAT6_Generic_G006_001	PRED_SWAT6/Generic	特警6	Righteous kill!	他死有余辜！
+PRED_SWAT6_Generic_G008_001	PRED_SWAT6/Generic	特警6	He's gone!	他不见了！
+PRED_SWAT6_Generic_G010_001	PRED_SWAT6/Generic	特警6	What the hell were you doin'!?	你他妈在干什么！？
+PRED_SWAT6_Generic_Weapon_jam_001	PRED_SWAT6/Generic	特警6	I just cleaned this!	我刚擦过这枪！
+PRED_SWAT6_Generic_G002_002	PRED_SWAT6/Generic	特警6	Help!	救命！
+PRED_SWAT6_Generic_G004_002	PRED_SWAT6/Generic	特警6	Cut me down!	把我放下来！
+PRED_SWAT6_Generic_G005_002	PRED_SWAT6/Generic	特警6	Somebody get over here and help me!	来个人过来帮帮我！
+PRED_SWAT6_Generic_G006_002	PRED_SWAT6/Generic	特警6	That's a clean kill!	干净利落！
+PRED_SWAT6_Generic_G008_002	PRED_SWAT6/Generic	特警6	I have lost sight of the target!	我看不见目标了！
+PRED_SWAT6_Generic_G010_002	PRED_SWAT6/Generic	特警6	You'd best have a better explanation than that.	你最好有个比这更像样的解释。
+PRED_SWAT6_Generic_Weapon_jam_002	PRED_SWAT6/Generic	特警6	I loaded this myself!	这是我亲手装的弹！
+PRED_SWAT6_Generic_Weapon_jam_003	PRED_SWAT6/Generic	特警6	Unreliable piece a'crap!	靠不住的破烂！
+PRED_SWAT6_Nervous_N001_001	PRED_SWAT6/Nervous	特警6	Gotta stay sharp.	得机灵点。
+PRED_SWAT6_Nervous_N002_001	PRED_SWAT6/Nervous	特警6	Any contact?	有谁看见他吗？
+PRED_SWAT6_Nervous_N004_001	PRED_SWAT6/Nervous	特警6	Target's gone to ground.	目标躲起来了。
+PRED_SWAT6_Nervous_N006_001	PRED_SWAT6/Nervous	特警6	I'm gonna enjoy smokin' this freak next time he shows his face.	下次这怪胎再露面，我要痛痛快快地毙了他。
+PRED_SWAT6_Nervous_N007_001	PRED_SWAT6/Nervous	特警6	You're just making it worse for yourself!	你只会让自己更难受！
+PRED_SWAT6_Nervous_N010_001	PRED_SWAT6/Nervous	特警6	I'll cover you, let's go!	我掩护你，走！
+PRED_SWAT6_Nervous_N011_001	PRED_SWAT6/Nervous	特警6	I have a visual on the target!	我看见目标了！
+PRED_SWAT6_Nervous_N013_001	PRED_SWAT6/Nervous	特警6	I lost him. Secure the area!	我跟丢他了。封锁这片区域！
+PRED_SWAT6_Nervous_N016_001	PRED_SWAT6/Nervous	特警6	I'm under attack!	我遭到袭击！
+PRED_SWAT6_Nervous_N017_001	PRED_SWAT6/Nervous	特警6	Weapons free!	自由开火！
+PRED_SWAT6_Nervous_N018_001	PRED_SWAT6/Nervous	特警6	He's up there! Shoot him down!	他在上面！把他打下来！
+PRED_SWAT6_Nervous_N020_001	PRED_SWAT6/Nervous	特警6	I've lost visual contact!	我看不见他了！
+PRED_SWAT6_Nervous_N022_001	PRED_SWAT6/Nervous	特警6	Reloading! Cover me.	换弹匣！掩护我。
+PRED_SWAT6_Nervous_N023_001	PRED_SWAT6/Nervous	特警6	He's right up there!	他就在上面那里！
+PRED_SWAT6_Nervous_N025_001	PRED_SWAT6/Nervous	特警6	He needs support! Move!	他需要支援！快！
+PRED_SWAT6_Nervous_N032_001	PRED_SWAT6/Nervous	特警6	Man down here. How many is that now?	这里有人倒下。现在多少个了？
+PRED_SWAT6_Nervous_N033_001	PRED_SWAT6/Nervous	特警6	Take a good look at this washout. Don't let it happen to you!	好好看看这个废物。别让自己也变成这样！
+PRED_SWAT6_Nervous_N034_001	PRED_SWAT6/Nervous	特警6	Someone help me figure out a way to get him down!	来个人，帮我想想怎么把他弄下来！
+PRED_SWAT6_Nervous_N038_001	PRED_SWAT6/Nervous	特警6	Got hit by something!	我被什么东西打中了！
+PRED_SWAT6_Nervous_N042_001	PRED_SWAT6/Nervous	特警6	What's going on? Talk to me!	怎么回事？说说情况！
+PRED_SWAT6_Nervous_N045_001	PRED_SWAT6/Nervous	特警6	Engaging the target!	正在跟目标交火！
+PRED_SWAT6_Nervous_N049_001	PRED_SWAT6/Nervous	特警6	Target re-acquired!	重新锁定目标！
+PRED_SWAT6_Nervous_N051_001	PRED_SWAT6/Nervous	特警6	Found him! Close in!	找到他了！围上去！
+PRED_SWAT6_Nervous_N055_001	PRED_SWAT6/Nervous	特警6	Here he is!	他在这里！
+PRED_SWAT6_Nervous_N056_001	PRED_SWAT6/Nervous	特警6	I've got the assailant!	我逮到袭击者了！
+PRED_SWAT6_Nervous_N058_001	PRED_SWAT6/Nervous	特警6	The Bat's near my location!	那只蝙蝠就在我附近！
+PRED_SWAT6_Nervous_N063_001	PRED_SWAT6/Nervous	特警6	Bleh. He's long gone by now.	呸。他早就走远了。
+PRED_SWAT6_Nervous_N064_001	PRED_SWAT6/Nervous	特警6	I know you're out there!	我知道你在外面！
+PRED_SWAT6_Nervous_N067_001	PRED_SWAT6/Nervous	特警6	Man down! I need assistance!	有人倒下！我需要支援！
+PRED_SWAT6_Nervous_N080_001	PRED_SWAT6/Nervous	特警6	Heads up below!	下面的，小心！
+PRED_SWAT6_Nervous_N082_001	PRED_SWAT6/Nervous	特警6	How'd he do that!?	他怎么做到的！？
+PRED_SWAT6_Nervous_N084_001	PRED_SWAT6/Nervous	特警6	I've lost sight of the target!	我看不见目标了！
+PRED_SWAT6_Nervous_N086_001	PRED_SWAT6/Nervous	特警6	Take a look over that side of the room. I'm heading this way.	你去看看房间那边。我往这边走。
+PRED_SWAT6_Nervous_N087_001	PRED_SWAT6/Nervous	特警6	Let's sit on this spot for a bit.	我们在这地方守一会儿吧。
+PRED_SWAT6_Nervous_N088_001	PRED_SWAT6/Nervous	特警6	We're good.	我们这边没事。
+PRED_SWAT6_Nervous_N089_001	PRED_SWAT6/Nervous	特警6	Roger.	收到。
+PRED_SWAT6_Nervous_N090_001	PRED_SWAT6/Nervous	特警6	Keep it that way.	继续保持。
+PRED_SWAT6_Nervous_N091_001	PRED_SWAT6/Nervous	特警6	No visual on the Bat.	没看见那只蝙蝠。
+PRED_SWAT6_Nervous_N097_001	PRED_SWAT6/Nervous	特警6	Sound off!	都报个数！
+PRED_SWAT6_Nervous_N100_001	PRED_SWAT6/Nervous	特警6	Cutting off his escape!	切断他的退路！
+PRED_SWAT6_Nervous_N102_001	PRED_SWAT6/Nervous	特警6	Gonna flush him out!	我来把他逼出来！
+PRED_SWAT6_Nervous_N124_001	PRED_SWAT6/Nervous	特警6	He just got dumped here!	他刚刚被扔到这里来了！
+PRED_SWAT6_Nervous_N130_001	PRED_SWAT6/Nervous	特警6	Check the grates!	检查格栅！
+PRED_SWAT6_Nervous_N134_001	PRED_SWAT6/Nervous	特警6	Was this an accident or. . .?	这是意外，还是……？
+PRED_SWAT6_Nervous_N001_002	PRED_SWAT6/Nervous	特警6	Who walks into GCPD and tries messing with cops!?	谁会走进GCPD，来惹警察！？
+PRED_SWAT6_Nervous_N002_002	PRED_SWAT6/Nervous	特警6	Any sign of the target?	有目标的踪影吗？
+PRED_SWAT6_Nervous_N004_002	PRED_SWAT6/Nervous	特警6	Where the hell's he hidin'?	他到底躲在哪？
+PRED_SWAT6_Nervous_N006_002	PRED_SWAT6/Nervous	特警6	How's he always gettin' the jump on us?	他怎么总能抢在我们前头？
+PRED_SWAT6_Nervous_N007_002	PRED_SWAT6/Nervous	特警6	The longer the chase, the sweeter the kill!	追得越久，杀起来越痛快！
+PRED_SWAT6_Nervous_N010_002	PRED_SWAT6/Nervous	特警6	Wait for me, we'll patrol together.	等等我，我们一起巡逻。
+PRED_SWAT6_Nervous_N011_002	PRED_SWAT6/Nervous	特警6	Hostile spotted! Moving to engage!	发现敌人！上去交火！
+PRED_SWAT6_Nervous_N013_002	PRED_SWAT6/Nervous	特警6	He can't be far. Do a full sweep!	他没跑远。彻底搜查一遍！
+PRED_SWAT6_Nervous_N016_002	PRED_SWAT6/Nervous	特警6	What was that?	那是什么？
+PRED_SWAT6_Nervous_N017_002	PRED_SWAT6/Nervous	特警6	I'm taking the shot!	我开枪了！
+PRED_SWAT6_Nervous_N018_002	PRED_SWAT6/Nervous	特警6	Aim your weapons up!	都往上瞄准！
+PRED_SWAT6_Nervous_N020_002	PRED_SWAT6/Nervous	特警6	He's escaped!	他逃掉了！
+PRED_SWAT6_Nervous_N022_002	PRED_SWAT6/Nervous	特警6	I'm putting in a fresh clip.	我在换新弹匣。
+PRED_SWAT6_Nervous_N023_002	PRED_SWAT6/Nervous	特警6	Shoot'em! There!	打他！那里！
+PRED_SWAT6_Nervous_N025_002	PRED_SWAT6/Nervous	特警6	Let's check it out!	我们去看看！
+PRED_SWAT6_Nervous_N032_002	PRED_SWAT6/Nervous	特警6	I found another victim. Come check it out!	我又发现一个受害者。过来看看！
+PRED_SWAT6_Nervous_N033_002	PRED_SWAT6/Nervous	特警6	Anyone who lets this happen to them is out of a job when they wake up!	谁要是让自己变成这样，醒过来就没工作了！
+PRED_SWAT6_Nervous_N034_002	PRED_SWAT6/Nervous	特警6	He's putting us on display!	他把我们挂出来示众！
+PRED_SWAT6_Nervous_N038_002	PRED_SWAT6/Nervous	特警6	He's firing projectiles!	他在发射什么东西！
+PRED_SWAT6_Nervous_N042_002	PRED_SWAT6/Nervous	特警6	Backup's on its way!	支援马上就到！
+PRED_SWAT6_Nervous_N045_002	PRED_SWAT6/Nervous	特警6	Visual contact!	看见他了！
+PRED_SWAT6_Nervous_N045DS_002	PRED_SWAT6/Nervous	特警6	<STARTLED VOCALIZATION>  It's Slade!	（惊叫）是斯莱德！
+PRED_SWAT6_Nervous_N049_002	PRED_SWAT6/Nervous	特警6	I've regained visual contact!	我又看见他了！
+PRED_SWAT6_Nervous_N051_002	PRED_SWAT6/Nervous	特警6	Hostile spotted! Let's finish it!	发现敌人！我们来了结他！
+PRED_SWAT6_Nervous_N056_002	PRED_SWAT6/Nervous	特警6	Perpetrator is here!	罪犯在这里！
+PRED_SWAT6_Nervous_N058_002	PRED_SWAT6/Nervous	特警6	I have visual on the Batman!	我看见蝙蝠侠了！
+PRED_SWAT6_Nervous_N063_002	PRED_SWAT6/Nervous	特警6	I can't confirm contact. Resuming patrol.	我没法确认有敌人。继续巡逻。
+PRED_SWAT6_Nervous_N064_002	PRED_SWAT6/Nervous	特警6	Throw somethin' now, smart-ass!	你倒是再扔啊，自作聪明的家伙！
+PRED_SWAT6_Nervous_N067_002	PRED_SWAT6/Nervous	特警6	This man needs immediate medical attention!	这个人马上需要救治！
+PRED_SWAT6_Nervous_N080_002	PRED_SWAT6/Nervous	特警6	Target's gone below!	目标到下面去了！
+PRED_SWAT6_Nervous_N082_002	PRED_SWAT6/Nervous	特警6	He's up in the rafters!	他在房梁上！
+PRED_SWAT6_Nervous_N084_002	PRED_SWAT6/Nervous	特警6	Target lost! Target lost!	跟丢目标！跟丢目标！
+PRED_SWAT6_Nervous_N086_002	PRED_SWAT6/Nervous	特警6	Let's do separate sweeps. Sound good?	我们分开搜查。行吗？
+PRED_SWAT6_Nervous_N087_002	PRED_SWAT6/Nervous	特警6	We can stake the place out from here.	我们从这里可以盯住这个地方。
+PRED_SWAT6_Nervous_N090_002	PRED_SWAT6/Nervous	特警6	Acknowledged.	收到。
+PRED_SWAT6_Nervous_N091_002	PRED_SWAT6/Nervous	特警6	No Bat sightings.	没有发现蝙蝠。
+PRED_SWAT6_Nervous_N097_002	PRED_SWAT6/Nervous	特警6	Give me a status report!	向我报告情况！
+PRED_SWAT6_Nervous_N098_002	PRED_SWAT6/Nervous	特警6	No action!	没有动静！
+PRED_SWAT6_Nervous_N100_002	PRED_SWAT6/Nervous	特警6	Hittin' his flank!	攻他侧翼！
+PRED_SWAT6_Nervous_N102_002	PRED_SWAT6/Nervous	特警6	Grenade live!	手榴弹拉环了！
+PRED_SWAT6_Nervous_N124_002	PRED_SWAT6/Nervous	特警6	He fell?	他摔下来的？
+PRED_SWAT6_Nervous_N130_002	PRED_SWAT6/Nervous	特警6	Target's moving through the floor!	目标在地板下面移动！
+PRED_SWAT6_Nervous_N134_002	PRED_SWAT6/Nervous	特警6	This guy got zapped by something!	这家伙被什么东西电了！
+PRED_SWAT6_Nervous_N001_003	PRED_SWAT6/Nervous	特警6	Who the hell is this guy!?	这家伙到底是谁！？
+PRED_SWAT6_Nervous_N011_003	PRED_SWAT6/Nervous	特警6	Everyone on me! The target is here.	所有人到我这里来！目标在这里。
+PRED_SWAT6_Nervous_N018_003	PRED_SWAT6/Nervous	特警6	Target is above us! Aim high!	目标在我们头顶上！往高处瞄准！
+PRED_SWAT6_Nervous_N025_003	PRED_SWAT6/Nervous	特警6	Find the screamer and we find the target!	找到叫的那个人，我们就能找到目标！
+PRED_SWAT6_Nervous_N038_003	PRED_SWAT6/Nervous	特警6	I'm taking fire!	有人朝我开火！
+PRED_SWAT6_Nervous_N045_003	PRED_SWAT6/Nervous	特警6	Bat sighting confirmed!	确认发现蝙蝠！
+PRED_SWAT6_Nervous_N045DS_003	PRED_SWAT6/Nervous	特警6	<STARTLED VOCALIZATION>  Wilson, Crap!	（惊叫）威尔逊，糟糕！
+PRED_SWAT6_Nervous_N049_003	PRED_SWAT6/Nervous	特警6	Got him! Move to my position!	逮到他了！到我的位置来！
+PRED_SWAT6_Nervous_N051_003	PRED_SWAT6/Nervous	特警6	I've got eyes on the target again!	我又看见目标了！
+PRED_SWAT6_Nervous_N058_003	PRED_SWAT6/Nervous	特警6	Batman's in my sights!	蝙蝠侠在我准星里！
+PRED_SWAT6_Nervous_N084_003	PRED_SWAT6/Nervous	特警6	He got away from me!	他从我手里跑了！
+PRED_SWAT6_Nervous_N086_003	PRED_SWAT6/Nervous	特警6	We gotta find this bastard. You try over there. I'll head this way.	我们得找到这个混蛋。你去那边试试。我往这边走。
+PRED_SWAT6_Nervous_N087_003	PRED_SWAT6/Nervous	特警6	Wait. Let him come to us.	等等。让他自己找上门来。
+PRED_SWAT6_Nervous_N090_003	PRED_SWAT6/Nervous	特警6	Copy that.	收到。
+PRED_SWAT6_Nervous_N091_003	PRED_SWAT6/Nervous	特警6	Nobody here except us.	这里除了我们，没有别人。
+PRED_SWAT6_Nervous_N098_003	PRED_SWAT6/Nervous	特警6	Still searching!	还在搜！
+PRED_SWAT6_Nervous_N001_004	PRED_SWAT6/Nervous	特警6	Gotta stay composed. Gotta keep it together!	得保持镇定。得沉住气！
+PRED_SWAT6_Nervous_N045_004	PRED_SWAT6/Nervous	特警6	There's our target!	那就是我们的目标！
+PRED_SWAT6_Nervous_N098_004	PRED_SWAT6/Nervous	特警6	It's quiet.	没有动静。
+PRED_SWAT6_Nervous_N045_005	PRED_SWAT6/Nervous	特警6	The Bat's in here!	那只蝙蝠在这里面！
+PRED_SWAT6_Nervous_N045_006	PRED_SWAT6/Nervous	特警6	Batman spotted!	发现蝙蝠侠！
+PRED_SWAT6_FULL_CockyPAResponse_Branden_Bat_001	PRED_SWAT6_FULL/CockyPAResponse	特警6	I really want a shot at this freak.	我真想有机会跟这个怪胎干一场。
+PRED_SWAT6_FULL_CockyPAResponse_Branden_Bat_002	PRED_SWAT6_FULL/CockyPAResponse	特警6	Branden's actin' like he's already head of the department.	布兰登那样子，好像他已经当上局长了。
+PRED_SWAT6_FULL_CockyPAResponse_Branden_Bat_003	PRED_SWAT6_FULL/CockyPAResponse	特警6	We're as prepared as we're gonna get.	我们能准备的都准备好了。
+PRED_SWAT6_FULL_CockyPAResponse_Branden_Bat_004	PRED_SWAT6_FULL/CockyPAResponse	特警6	Orders received.	命令收到。
+PRED_SWAT6_FULL_CockyPAResponse_Branden_Bat_005	PRED_SWAT6_FULL/CockyPAResponse	特警6	I hope I get to shoot somethin'.	我希望我能开枪打点什么。
+PRED_SWAT6_FULL_Confident_C005_001	PRED_SWAT6_FULL/Confident	特警6	I'm investigating that noise!	我去调查那个声音！
+PRED_SWAT6_FULL_Confident_C006_001	PRED_SWAT6_FULL/Confident	特警6	Found a piece of his tech!	找到他的一件装备！
+PRED_SWAT6_FULL_Confident_TAN_DOWN_001	PRED_SWAT6_FULL/Confident	特警6	Did Branden get cut off?	布兰登断线了吗？
+PRED_SWAT6_FULL_Confident_TAN_FIX_001	PRED_SWAT6_FULL/Confident	特警6	I'll check out the PA.	我去看看广播。
+PRED_SWAT6_FULL_Confident_TAN_FIXED_001	PRED_SWAT6_FULL/Confident	特警6	PA repaired!	广播修好了！
+PRED_SWAT6_FULL_Confident_C005_002	PRED_SWAT6_FULL/Confident	特警6	Attempting to locate the sound's origin.	正在寻找声音的来源。
+PRED_SWAT6_FULL_Confident_C006_002	PRED_SWAT6_FULL/Confident	特警6	It's part of his arsenal, but what is it?	这是他的装备，可这是什么？
+PRED_SWAT6_FULL_Confident_TAN_DOWN_002	PRED_SWAT6_FULL/Confident	特警6	What happened to our radio?	我们的无线电怎么了？
+PRED_SWAT6_FULL_Confident_TAN_FIX_002	PRED_SWAT6_FULL/Confident	特警6	I can repair it.	我能修好。
+PRED_SWAT6_FULL_Confident_TAN_FIXED_002	PRED_SWAT6_FULL/Confident	特警6	Branden's back online!	布兰登又接通了！
+PRED_SWAT6_FULL_Generic_Extinguisher_first_001	PRED_SWAT6_FULL/Generic	特警6	Sorry! Sorry. Little on edge here.	抱歉！抱歉。我有点紧张。
+PRED_SWAT6_FULL_Generic_Extinguisher_second_001	PRED_SWAT6_FULL/Generic	特警6	HE'S doing this. It's a distraction!	是“他”干的。这是调虎离山！
+PRED_SWAT6_FULL_Generic_Grenade_flush_male_001	PRED_SWAT6_FULL/Generic	特警6	Double whammy!	双管齐下！
+PRED_SWAT6_FULL_Generic_Smoke_activate_001	PRED_SWAT6_FULL/Generic	特警6	Target's carrying smoke bombs!	目标带着烟雾弹！
+PRED_SWAT6_FULL_Generic_Smoke_activate_male_001	PRED_SWAT6_FULL/Generic	特警6	Keep clear of the smoke!	都离烟远点！
+PRED_SWAT6_FULL_Generic_Smoke_escape_001	PRED_SWAT6_FULL/Generic	特警6	He's covering his tracks!	他在掩盖自己的行踪！
+PRED_SWAT6_FULL_Generic_Smoke_react_001	PRED_SWAT6_FULL/Generic	特警6	He's tossin' smoke!	他在扔烟雾弹！
+PRED_SWAT6_FULL_Generic_Startled_001	PRED_SWAT6_FULL/Generic	特警6	<surprised gasp>	（惊讶地倒抽一口气）
+PRED_SWAT6_FULL_Generic_StartledTakedownChoke_001	PRED_SWAT6_FULL/Generic	特警6	<choking>	（喘不过气）
+PRED_SWAT6_FULL_Generic_StartledTakedownLedge_001	PRED_SWAT6_FULL/Generic	特警6	I surrender!	我投降！
+PRED_SWAT6_FULL_Generic_StartledTakedownReply_001	PRED_SWAT6_FULL/Generic	特警6	He came out of nowhere!	他突然就冒出来了！
+PRED_SWAT6_FULL_Generic_Extinguisher_first_002	PRED_SWAT6_FULL/Generic	特警6	Sorry, uh. . . Weapon  malfunction.	抱歉，呃……枪械故障。
+PRED_SWAT6_FULL_Generic_Extinguisher_second_002	PRED_SWAT6_FULL/Generic	特警6	It's a diversionary tactic! Ignore it!	这是声东击西！别理它！
+PRED_SWAT6_FULL_Generic_Grenade_flush_male_002	PRED_SWAT6_FULL/Generic	特警6	Poppin' both my frags!	我把两颗破片手榴弹都扔了！
+PRED_SWAT6_FULL_Generic_Smoke_activate_002	PRED_SWAT6_FULL/Generic	特警6	Visibility compromised!	视线受阻！
+PRED_SWAT6_FULL_Generic_Smoke_escape_002	PRED_SWAT6_FULL/Generic	特警6	He's in the smoke!	他在烟里面！
+PRED_SWAT6_FULL_Generic_Smoke_react_002	PRED_SWAT6_FULL/Generic	特警6	Watch the smoke!	小心烟！
+PRED_SWAT6_FULL_Generic_StartledTakedownLedge_002	PRED_SWAT6_FULL/Generic	特警6	I give! I give!	我认输！我认输！
+PRED_SWAT6_FULL_Generic_StartledTakedownReply_002	PRED_SWAT6_FULL/Generic	特警6	Unbelievable!	难以置信！
+PRED_SWAT6_FULL_Generic_Extinguisher_first_003	PRED_SWAT6_FULL/Generic	特警6	False alarm! Just a fire extinguisher.	虚惊一场！只是个灭火器。
+PRED_SWAT6_FULL_Generic_Grenade_flush_male_003	PRED_SWAT6_FULL/Generic	特警6	That's a pair in the hole!	两颗一起扔进去了！
+PRED_SWAT6_FULL_Generic_Smoke_activate_003	PRED_SWAT6_FULL/Generic	特警6	I can't see a thing!	我什么也看不见！
+PRED_SWAT6_FULL_Generic_Smoke_react_003	PRED_SWAT6_FULL/Generic	特警6	Smoke's harmless.	烟没有害处。
+PRED_SWAT6_FULL_Nervous_GG_FREE_001	PRED_SWAT6_FULL/Nervous	特警6	Hang on!	坚持住！
+PRED_SWAT6_FULL_Nervous_GG_STUK_001	PRED_SWAT6_FULL/Nervous	特警6	It's glue!	是胶！
+PRED_SWAT6_FULL_Nervous_JAM_FIXED_001	PRED_SWAT6_FULL/Nervous	特警6	Jammer is back up!	干扰器又能用了！
+PRED_SWAT6_FULL_Nervous_N009_001	PRED_SWAT6_FULL/Nervous	特警6	Gotta a find a spot with good eyelines.	得找个视线好的地方。
+PRED_SWAT6_FULL_Nervous_N026_001	PRED_SWAT6_FULL/Nervous	特警6	On your feet, man, come on!	站起来，伙计，快点！
+PRED_SWAT6_FULL_Nervous_N027_001	PRED_SWAT6_FULL/Nervous	特警6	Poor sonuva bitch didn't stand a chance!	这可怜的狗娘养的，一点机会都没有！
+PRED_SWAT6_FULL_Nervous_N028_001	PRED_SWAT6_FULL/Nervous	特警6	You were cocky and you got caught!	你太自大，结果被逮到了！
+PRED_SWAT6_FULL_Nervous_N029_001	PRED_SWAT6_FULL/Nervous	特警6	How did he get you up there!?	他是怎么把你弄上去的！？
+PRED_SWAT6_FULL_Nervous_N030_001	PRED_SWAT6_FULL/Nervous	特警6	Don't leave me up here. . .	别把我丢在上面……
+PRED_SWAT6_FULL_Nervous_N031_001	PRED_SWAT6_FULL/Nervous	特警6	This could be any one of us! Lock it up!	这可能是我们任何一个人！都绷紧点！
+PRED_SWAT6_FULL_Nervous_N035_001	PRED_SWAT6_FULL/Nervous	特警6	C'mon! Let's find this sonuva bitch and kick his ass!	快点！我们去找到这个狗娘养的，狠狠收拾他！
+PRED_SWAT6_FULL_Nervous_N036_001	PRED_SWAT6_FULL/Nervous	特警6	Stop gawking at this loser and keep looking!	别盯着这个废物看了，继续找！
+PRED_SWAT6_FULL_Nervous_N037_001	PRED_SWAT6_FULL/Nervous	特警6	This wasn't covered in the mission briefing.	任务简报里可没提过这个。
+PRED_SWAT6_FULL_Nervous_N039_001	PRED_SWAT6_FULL/Nervous	特警6	I'm gonna go locate that sound.	我去找找那个声音。
+PRED_SWAT6_FULL_Nervous_N040_001	PRED_SWAT6_FULL/Nervous	特警6	That noise is distracting!	那声音让我分心！
+PRED_SWAT6_FULL_Nervous_N041_001	PRED_SWAT6_FULL/Nervous	特警6	I found one of the Bat's devices!	我找到那只蝙蝠的一个装置！
+PRED_SWAT6_FULL_Nervous_N043_001	PRED_SWAT6_FULL/Nervous	特警6	This is getting frustrating!	真让人心烦！
+PRED_SWAT6_FULL_Nervous_N044_001	PRED_SWAT6_FULL/Nervous	特警6	Found it!	找到了！
+PRED_SWAT6_FULL_Nervous_N062_001	PRED_SWAT6_FULL/Nervous	特警6	I'm gonna keep watch over here!	我来盯着这边！
+PRED_SWAT6_FULL_Nervous_N065_001	PRED_SWAT6_FULL/Nervous	特警6	We're bleedin' men here.	我们在这里损失惨重。
+PRED_SWAT6_FULL_Nervous_N068_001	PRED_SWAT6_FULL/Nervous	特警6	I'll watch this door!	我来盯着这扇门！
+PRED_SWAT6_FULL_Nervous_N070_001	PRED_SWAT6_FULL/Nervous	特警6	Look at the blast pattern! What did he use?	看这爆炸的痕迹！他用的是什么？
+PRED_SWAT6_FULL_Nervous_N075_001	PRED_SWAT6_FULL/Nervous	特警6	Branden's intel was good. This guy got mauled.	布兰登的情报没错。这家伙被打惨了。
+PRED_SWAT6_FULL_Nervous_N076_001	PRED_SWAT6_FULL/Nervous	特警6	Door secure.	门这边安全。
+PRED_SWAT6_FULL_Nervous_N078_001	PRED_SWAT6_FULL/Nervous	特警6	I'm good! I'm good!	我没事！我没事！
+PRED_SWAT6_FULL_Nervous_N103_001	PRED_SWAT6_FULL/Nervous	特警6	He's got footholds up there! Take down those ledges!	他在上面有落脚的地方！把那些平台打掉！
+PRED_SWAT6_FULL_Nervous_N104_001	PRED_SWAT6_FULL/Nervous	特警6	Ledge destroyed!	平台毁掉了！
+PRED_SWAT6_FULL_Nervous_N120_001	PRED_SWAT6_FULL/Nervous	特警6	I'm blowin' the vent!	我要炸掉通风口！
+PRED_SWAT6_FULL_Nervous_N121_001	PRED_SWAT6_FULL/Nervous	特警6	Let him deal with me since none of you seem able to do your jobs.	让他来对付我吧，反正你们好像没一个能干好自己的活。
+PRED_SWAT6_FULL_Nervous_N122_001	PRED_SWAT6_FULL/Nervous	特警6	This freak's gonna pay for this.	这怪胎会为这个付出代价的。
+PRED_SWAT6_FULL_Nervous_N123_001	PRED_SWAT6_FULL/Nervous	特警6	This is NOT happening to this unit. Now spread out and find this bastard.	我们这支小队“绝不”会这样。现在散开，找到这个混蛋。
+PRED_SWAT6_FULL_Nervous_N125_001	PRED_SWAT6_FULL/Nervous	特警6	Brutal!	真狠！
+PRED_SWAT6_FULL_Nervous_N126_001	PRED_SWAT6_FULL/Nervous	特警6	Stand clear of the walls!	都离墙远点！
+PRED_SWAT6_FULL_Nervous_N127_001	PRED_SWAT6_FULL/Nervous	特警6	Rookie mistake!	新手才犯的错！
+PRED_SWAT6_FULL_Nervous_N128_001	PRED_SWAT6_FULL/Nervous	特警6	Useless probie!	没用的新手！
+PRED_SWAT6_FULL_Nervous_N140_001	PRED_SWAT6_FULL/Nervous	特警6	Wha-!? You tryin' to get shot!?	啊！？你想挨枪子吗！？
+PRED_SWAT6_FULL_Nervous_N141_001	PRED_SWAT6_FULL/Nervous	特警6	That's on me.	是我不好。
+PRED_SWAT6_FULL_Nervous_N184_001	PRED_SWAT6_FULL/Nervous	特警6	All clear up here.	上面安全。
+PRED_SWAT6_FULL_Nervous_N185_001	PRED_SWAT6_FULL/Nervous	特警6	Moving to that walkway.	我去那条走道。
+PRED_SWAT6_FULL_Nervous_N190_001	PRED_SWAT6_FULL/Nervous	特警6	Brace yourself.	做好准备。
+PRED_SWAT6_FULL_Nervous_NERV_shoot_vantage_1_001	PRED_SWAT6_FULL/Nervous	特警6	I got a plan!	我有个计划！
+PRED_SWAT6_FULL_Nervous_NERV_shoot_vantage_2_001	PRED_SWAT6_FULL/Nervous	特警6	Gonna force him down!	我要逼他下来！
+PRED_SWAT6_FULL_Nervous_NERV_shoot_vantage_3_001	PRED_SWAT6_FULL/Nervous	特警6	He won't be able to hide for much longer!	他躲不了多久了！
+PRED_SWAT6_FULL_Nervous_NERV_shoot_vantage_4_001	PRED_SWAT6_FULL/Nervous	特警6	We have to eliminate his vantage points!	我们得清除他的制高点！
+PRED_SWAT6_FULL_Nervous_NERV_shoot_vantage_5_001	PRED_SWAT6_FULL/Nervous	特警6	These all need to come down if this gonna work.	这招要管用，这些就得全打下来。
+PRED_SWAT6_FULL_Nervous_NERV_shoot_vantage_6_001	PRED_SWAT6_FULL/Nervous	特警6	We have to adapt to the target's movements!	我们得适应目标的行动方式！
+PRED_SWAT6_FULL_Nervous_NERV_shoot_vantage_7_001	PRED_SWAT6_FULL/Nervous	特警6	Almost done.	快打完了。
+PRED_SWAT6_FULL_Nervous_NERV_shoot_vantage_final_001	PRED_SWAT6_FULL/Nervous	特警6	Mission accomplished!	任务完成！
+PRED_SWAT6_FULL_Nervous_TAN_DOWN_001	PRED_SWAT6_FULL/Nervous	特警6	PA's on the fritz!	广播出毛病了！
+PRED_SWAT6_FULL_Nervous_TAN_FIX_001	PRED_SWAT6_FULL/Nervous	特警6	We're in the dark without Branden, I'll fix the speaker.	没有布兰登，我们两眼一抹黑，我来修喇叭。
+PRED_SWAT6_FULL_Nervous_TAN_FIXED_001	PRED_SWAT6_FULL/Nervous	特警6	Speaker's repaired, sir!	喇叭修好了，长官！
+PRED_SWAT6_FULL_Nervous_GG_FREE_002	PRED_SWAT6_FULL/Nervous	特警6	Don't panic!	别慌！
+PRED_SWAT6_FULL_Nervous_GG_STUK_002	PRED_SWAT6_FULL/Nervous	特警6	Some kind of adhesive!	是某种粘合剂！
+PRED_SWAT6_FULL_Nervous_JAM_FIXED_002	PRED_SWAT6_FULL/Nervous	特警6	Jammer's running good as new!	干扰器跟新的一样好使！
+PRED_SWAT6_FULL_Nervous_N009_002	PRED_SWAT6_FULL/Nervous	特警6	Need a better view.	我需要更好的视野。
+PRED_SWAT6_FULL_Nervous_N026_002	PRED_SWAT6_FULL/Nervous	特警6	C'mon, partner! Snap out of it!	快点，搭档！醒醒！
+PRED_SWAT6_FULL_Nervous_N027_002	PRED_SWAT6_FULL/Nervous	特警6	If I go down like this punk I'll never live it down.	我要是像这个废物一样倒下，这辈子都抬不起头。
+PRED_SWAT6_FULL_Nervous_N028_002	PRED_SWAT6_FULL/Nervous	特警6	I'm not going to make your mistakes!	我不会犯你犯的错！
+PRED_SWAT6_FULL_Nervous_N029_002	PRED_SWAT6_FULL/Nervous	特警6	This freak thinks he can embarrass us like this!?	这怪胎以为他能这么羞辱我们！？
+PRED_SWAT6_FULL_Nervous_N030_002	PRED_SWAT6_FULL/Nervous	特警6	Can't stay conscious. . .	我撑不住了……要昏过去了……
+PRED_SWAT6_FULL_Nervous_N031_002	PRED_SWAT6_FULL/Nervous	特警6	Don't let this happen to you!	别让自己变成这样！
+PRED_SWAT6_FULL_Nervous_N035_002	PRED_SWAT6_FULL/Nervous	特警6	He was just here! I want you guys to toss the whole place and find him!	他刚刚还在这里！我要你们把整个地方翻个遍，找到他！
+PRED_SWAT6_FULL_Nervous_N036_002	PRED_SWAT6_FULL/Nervous	特警6	Leave him up there. We'll come back for him later.	把他留在上面。我们待会儿再回来找他。
+PRED_SWAT6_FULL_Nervous_N037_002	PRED_SWAT6_FULL/Nervous	特警6	Guy's gonna be out on disability for months.	这家伙得休好几个月的伤残假。
+PRED_SWAT6_FULL_Nervous_N039_002	PRED_SWAT6_FULL/Nervous	特警6	I think the noise is coming from over here.	我看那声音是从这边来的。
+PRED_SWAT6_FULL_Nervous_N040_002	PRED_SWAT6_FULL/Nervous	特警6	Where the hell's that noise coming from?	那声音到底是从哪来的？
+PRED_SWAT6_FULL_Nervous_N041_002	PRED_SWAT6_FULL/Nervous	特警6	Batman's got some weird tech.	蝙蝠侠的装备真古怪。
+PRED_SWAT6_FULL_Nervous_N043_002	PRED_SWAT6_FULL/Nervous	特警6	Why can't I find the source of that noise?	我怎么就找不到那声音的来源？
+PRED_SWAT6_FULL_Nervous_N044_002	PRED_SWAT6_FULL/Nervous	特警6	Here it is!	在这里！
+PRED_SWAT6_FULL_Nervous_N062_002	PRED_SWAT6_FULL/Nervous	特警6	I'll be watching you from here!	我会从这里看着你！
+PRED_SWAT6_FULL_Nervous_N065_002	PRED_SWAT6_FULL/Nervous	特警6	Are we huntin' him, or is he huntin' us?	是我们在猎他，还是他在猎我们？
+PRED_SWAT6_FULL_Nervous_N068_002	PRED_SWAT6_FULL/Nervous	特警6	Entry secured!	入口守住了！
+PRED_SWAT6_FULL_Nervous_N070_002	PRED_SWAT6_FULL/Nervous	特警6	He's bringin' the walls down!	他在把墙弄塌！
+PRED_SWAT6_FULL_Nervous_N075_002	PRED_SWAT6_FULL/Nervous	特警6	I found our man down, Lieutenant!	我找到倒下的人了，队长！
+PRED_SWAT6_FULL_Nervous_N076_002	PRED_SWAT6_FULL/Nervous	特警6	Clear! I, I think.	安全！我……我看是。
+PRED_SWAT6_FULL_Nervous_N078_002	PRED_SWAT6_FULL/Nervous	特警6	Close call!	好险！
+PRED_SWAT6_FULL_Nervous_N103_002	PRED_SWAT6_FULL/Nervous	特警6	Shoot down those ledges!	把那些平台打下来！
+PRED_SWAT6_FULL_Nervous_N104_002	PRED_SWAT6_FULL/Nervous	特警6	Ledge down!	打掉一个平台！
+PRED_SWAT6_FULL_Nervous_N120_002	PRED_SWAT6_FULL/Nervous	特警6	I'm tossin' one in the vent!	我往通风口里扔一颗！
+PRED_SWAT6_FULL_Nervous_N121_002	PRED_SWAT6_FULL/Nervous	特警6	Maybe you ladies should sit this one out.	也许你们这帮娘们，这次还是在旁边看着吧。
+PRED_SWAT6_FULL_Nervous_N122_002	PRED_SWAT6_FULL/Nervous	特警6	This bastard knows what he's doin'.	这混蛋有两下子。
+PRED_SWAT6_FULL_Nervous_N123_002	PRED_SWAT6_FULL/Nervous	特警6	We are NOT goin' down like a unit of chump probies. Let's get this done!	我们“绝不”会像一队蠢新手一样倒下。我们把这事办了！
+PRED_SWAT6_FULL_Nervous_N125_002	PRED_SWAT6_FULL/Nervous	特警6	The target is playing for keeps!	目标是动真格的！
+PRED_SWAT6_FULL_Nervous_N126_002	PRED_SWAT6_FULL/Nervous	特警6	Target is attacking through the walls!	目标在穿墙袭击！
+PRED_SWAT6_FULL_Nervous_N128_002	PRED_SWAT6_FULL/Nervous	特警6	Time to retire, dumbass.	该退休了，蠢货。
+PRED_SWAT6_FULL_Nervous_N140_002	PRED_SWAT6_FULL/Nervous	特警6	Whoa! Keep to your own sector!	哇！待在你自己的区域！
+PRED_SWAT6_FULL_Nervous_N141_002	PRED_SWAT6_FULL/Nervous	特警6	Sorry.	对不起。
+PRED_SWAT6_FULL_Nervous_N185_002	PRED_SWAT6_FULL/Nervous	特警6	Taking position on the walkway.	在走道上就位。
+PRED_SWAT6_FULL_Nervous_N190_002	PRED_SWAT6_FULL/Nervous	特警6	It's the easiest way down.	要下来，这是最省事的办法。
+PRED_SWAT6_FULL_Nervous_NERV_shoot_vantage_1_002	PRED_SWAT6_FULL/Nervous	特警6	New objective: destroy the ledges!	新目标：毁掉那些平台！
+PRED_SWAT6_FULL_Nervous_NERV_shoot_vantage_2_002	PRED_SWAT6_FULL/Nervous	特警6	Try to predict where he's going to be!	试着猜猜他会去哪！
+PRED_SWAT6_FULL_Nervous_NERV_shoot_vantage_4_002	PRED_SWAT6_FULL/Nervous	特警6	He can't be allowed to have the high ground!	不能让他占着高处！
+PRED_SWAT6_FULL_Nervous_NERV_shoot_vantage_5_002	PRED_SWAT6_FULL/Nervous	特警6	Gotta pour it on!	得狠狠地打！
+PRED_SWAT6_FULL_Nervous_NERV_shoot_vantage_6_002	PRED_SWAT6_FULL/Nervous	特警6	We're going to level the playing field!	我们要跟他站到同一个平面上打！
+PRED_SWAT6_FULL_Nervous_NERV_shoot_vantage_7_002	PRED_SWAT6_FULL/Nervous	特警6	Target's gonna be mad when he comes down!	等目标下来，他可要火大了！
+PRED_SWAT6_FULL_Nervous_NERV_shoot_vantage_final_002	PRED_SWAT6_FULL/Nervous	特警6	He's down with us now!	他现在跟我们一起在下面了！
+PRED_SWAT6_FULL_Nervous_TAN_DOWN_002	PRED_SWAT6_FULL/Nervous	特警6	Lost contact with the lieutenant!	跟队长断了联络！
+PRED_SWAT6_FULL_Nervous_TAN_FIX_002	PRED_SWAT6_FULL/Nervous	特警6	I'll have the Lieutenant back on in a sec!	我马上就让队长的声音回来！
+PRED_SWAT6_FULL_Nervous_TAN_FIXED_002	PRED_SWAT6_FULL/Nervous	特警6	All clear, Lieutenant!	没问题了，队长！
+PRED_SWAT6_FULL_Nervous_GG_STUK_003	PRED_SWAT6_FULL/Nervous	特警6	Need assistance!	我需要支援！
+PRED_SWAT6_FULL_Nervous_N037_003	PRED_SWAT6_FULL/Nervous	特警6	The schmuck's gonna have to eat his turkey through a wired jaw!	这倒霉蛋，得带着钢丝固定的下巴吃他的火鸡了！
+PRED_SWAT6_FULL_Nervous_N041_003	PRED_SWAT6_FULL/Nervous	特警6	It belongs to him, but what does it do?	这是他的，可它是干什么用的？
+PRED_SWAT6_FULL_Nervous_N065_003	PRED_SWAT6_FULL/Nervous	特警6	How's he pickin' us apart like this?	他怎么能这样一个个干掉我们？
+PRED_SWAT6_FULL_Nervous_N075_003	PRED_SWAT6_FULL/Nervous	特警6	Branden was right. Poor bastard!	布兰登说得对。可怜的家伙！
+PRED_SWAT6_FULL_Nervous_N103_003	PRED_SWAT6_FULL/Nervous	特警6	Take away his tactical advantage!	把他的战术优势拿掉！
+PRED_SWAT6_FULL_Nervous_N122_003	PRED_SWAT6_FULL/Nervous	特警6	If I'm gonna make it through this, I'm gonna need eyes in the back of my head.	我要是想活下来，后脑勺上也得长眼睛。
+PRED_SWAT6_FULL_Nervous_N128_003	PRED_SWAT6_FULL/Nervous	特警6	When you wake up, better clean out your locker.	等你醒过来，最好把你的柜子清空。
+PRED_SWAT6_FULL_Nervous_N140_003	PRED_SWAT6_FULL/Nervous	特警6	Jeez! How are we supposed to find this freak when we're trippin' over each other!?	天哪！我们自己人老绊到自己人，还怎么找这个怪胎！？
+PRED_SWAT6_FULL_Nervous_N141_003	PRED_SWAT6_FULL/Nervous	特警6	Gimmie a break, would ya?	你就饶了我吧，行不行？
+PRED_SWAT6_FULL_Nervous_N190_003	PRED_SWAT6_FULL/Nervous	特警6	You'd do the same in my shoes.	换了你是我，也会这么干。
+PRED_SWAT6_FULL_Nervous_NERV_shoot_vantage_final_003	PRED_SWAT6_FULL/Nervous	特警6	Took away his advantage. HA!	把他的优势拿掉了。哈！
+PRED_SWAT6_FULL_Nervous_N128_004	PRED_SWAT6_FULL/Nervous	特警6	Knew you weren't cut out for this racket.	我早知道你不是干这行的料。
+PRED_SWAT6_FULL_NervousPAResponse_Branden_Bat_001	PRED_SWAT6_FULL/NervousPAResponse	特警6	Did Branden get promoted to General when we weren't looking?	布兰登是不是趁我们没注意，升成将军了？
+PRED_SWAT6_FULL_NervousPAResponse_Branden_Bat_002	PRED_SWAT6_FULL/NervousPAResponse	特警6	What a ball buster.	真会折腾人。
+PRED_SWAT6_FULL_NervousPAResponse_Branden_Bat_003	PRED_SWAT6_FULL/NervousPAResponse	特警6	I can't wait to execute this freak and be done with it.	我等不及要处决这个怪胎，好收工了。
+PRED_SWAT6_FULL_NervousPAResponse_Branden_Bat_004	PRED_SWAT6_FULL/NervousPAResponse	特警6	I want this kill so bad!	我太想亲手杀了他了！
+PRED_SWAT6_FULL_NervousPAResponse_Branden_Bat_005	PRED_SWAT6_FULL/NervousPAResponse	特警6	We'll get it done, Lieutenant!	我们会办到的，队长！
+PRED_SWAT6_FULL_Terrified_GG_FREE_001	PRED_SWAT6_FULL/Terrified	特警6	On my way!	我来了！
+PRED_SWAT6_FULL_Terrified_GG_STUK_001	PRED_SWAT6_FULL/Terrified	特警6	Get me out! Now!	把我弄出去！马上！
+PRED_SWAT6_FULL_Terrified_JAM_FIXED_001	PRED_SWAT6_FULL/Terrified	特警6	Jammer on!	干扰器开了！
+PRED_SWAT6_FULL_Terrified_T001_001	PRED_SWAT6_FULL/Terrified	特警6	He's just waiting for me to screw up!	他就等着我出错呢！
+PRED_SWAT6_FULL_Terrified_T002_001	PRED_SWAT6_FULL/Terrified	特警6	Gimmie one shot and I'll take your ass down!	给我一次开枪的机会，我就放倒你！
+PRED_SWAT6_FULL_Terrified_T003_001	PRED_SWAT6_FULL/Terrified	特警6	Where the hell are you!?	你他妈在哪！？
+PRED_SWAT6_FULL_Terrified_T007_001	PRED_SWAT6_FULL/Terrified	特警6	What the hell is goin' on here!?	这里到底怎么回事！？
+PRED_SWAT6_FULL_Terrified_T008_001	PRED_SWAT6_FULL/Terrified	特警6	Target on the move!	目标在移动！
+PRED_SWAT6_FULL_Terrified_T009_001	PRED_SWAT6_FULL/Terrified	特警6	He's mine!	他是我的！
+PRED_SWAT6_FULL_Terrified_T013_001	PRED_SWAT6_FULL/Terrified	特警6	Yah!?	呀！？
+PRED_SWAT6_FULL_Terrified_T014_001	PRED_SWAT6_FULL/Terrified	特警6	You're dead!	你死定了！
+PRED_SWAT6_FULL_Terrified_T015_001	PRED_SWAT6_FULL/Terrified	特警6	Die!	去死吧！
+PRED_SWAT6_FULL_Terrified_T019_001	PRED_SWAT6_FULL/Terrified	特警6	He's up there!	他在上面！
+PRED_SWAT6_FULL_Terrified_T020_001	PRED_SWAT6_FULL/Terrified	特警6	How's he not dead!?	他怎么没死！？
+PRED_SWAT6_FULL_Terrified_T021_001	PRED_SWAT6_FULL/Terrified	特警6	Reloading!	换弹匣！
+PRED_SWAT6_FULL_Terrified_T022_001	PRED_SWAT6_FULL/Terrified	特警6	That's impossible! Impossible!	不可能！不可能！
+PRED_SWAT6_FULL_Terrified_T026_001	PRED_SWAT6_FULL/Terrified	特警6	He's pickin' us apart!	他在把我们一个个干掉！
+PRED_SWAT6_FULL_Terrified_T027_001	PRED_SWAT6_FULL/Terrified	特警6	What hit me!?	什么打中我了！？
+PRED_SWAT6_FULL_Terrified_T028_001	PRED_SWAT6_FULL/Terrified	特警6	That hurt!	好疼！
+PRED_SWAT6_FULL_Terrified_T029_001	PRED_SWAT6_FULL/Terrified	特警6	Aiming for center mass!	瞄准躯干！
+PRED_SWAT6_FULL_Terrified_T030_001	PRED_SWAT6_FULL/Terrified	特警6	He jumped the rail!	他翻过栏杆跳下去了！
+PRED_SWAT6_FULL_Terrified_T032_001	PRED_SWAT6_FULL/Terrified	特警6	Target is in the air!	目标在空中！
+PRED_SWAT6_FULL_Terrified_T034_001	PRED_SWAT6_FULL/Terrified	特警6	I thought we had each other's backs!	我还以为我们会互相照应！
+PRED_SWAT6_FULL_Terrified_T035_001	PRED_SWAT6_FULL/Terrified	特警6	You're on your own!	你自己想办法吧！
+PRED_SWAT6_FULL_Terrified_T036_001	PRED_SWAT6_FULL/Terrified	特警6	Dispatch? Dispatch, come in! I need help, dammit!	调度中心？调度中心，请回答！我需要帮忙，该死的！
+PRED_SWAT6_FULL_Terrified_T037_001	PRED_SWAT6_FULL/Terrified	特警6	Can anyone identify that sound?	有谁听得出那是什么声音吗？
+PRED_SWAT6_FULL_Terrified_T038_001	PRED_SWAT6_FULL/Terrified	特警6	It's coming from one of the Bat's gadgets!	是那只蝙蝠的一个装备发出来的！
+PRED_SWAT6_FULL_Terrified_T039_001	PRED_SWAT6_FULL/Terrified	特警6	The sound is coming from an unknown device!	声音是一个不明装置发出来的！
+PRED_SWAT6_FULL_Terrified_T040_001	PRED_SWAT6_FULL/Terrified	特警6	He's got some kind of bomb! Stay alert!	他有什么炸弹！保持警觉！
+PRED_SWAT6_FULL_Terrified_T041_001	PRED_SWAT6_FULL/Terrified	特警6	Grenade!	手榴弹！
+PRED_SWAT6_FULL_Terrified_T051_001	PRED_SWAT6_FULL/Terrified	特警6	Clear the vent!	离开通风口！
+PRED_SWAT6_FULL_Terrified_T052_001	PRED_SWAT6_FULL/Terrified	特警6	At this point I'm just using you all as bait!	都这时候了，我就只能拿你们全都当诱饵了！
+PRED_SWAT6_FULL_Terrified_T053_001	PRED_SWAT6_FULL/Terrified	特警6	I always knew you were a cocky sonuva bitch.	我早就知道，你是个自大的狗娘养的。
+PRED_SWAT6_FULL_Terrified_T054_001	PRED_SWAT6_FULL/Terrified	特警6	Now, the gloves come off.	现在，我不客气了。
+PRED_SWAT6_FULL_Terrified_T055_001	PRED_SWAT6_FULL/Terrified	特警6	Let's just kill this freak and be done with it!	我们干脆杀了这个怪胎，完事收工！
+PRED_SWAT6_FULL_Terrified_T057_001	PRED_SWAT6_FULL/Terrified	特警6	We're gonna need more men.	我们需要更多人手。
+PRED_SWAT6_FULL_Terrified_T177_001	PRED_SWAT6_FULL/Terrified	特警6	I'm on'em! Need some help!	我盯住他了！我需要帮忙！
+PRED_SWAT6_FULL_Terrified_TAN_DOWN_001	PRED_SWAT6_FULL/Terrified	特警6	The speaker shut down!	喇叭没声了！
+PRED_SWAT6_FULL_Terrified_TAN_FIX_001	PRED_SWAT6_FULL/Terrified	特警6	We need to reestablish contact with Branden!	我们得跟布兰登恢复联络！
+PRED_SWAT6_FULL_Terrified_TAN_FIXED_001	PRED_SWAT6_FULL/Terrified	特警6	Okay. We're live again.	好了。我们又接通了。
+PRED_SWAT6_FULL_Terrified_GG_FREE_002	PRED_SWAT6_FULL/Terrified	特警6	Deep breaths! Don't panic!	深呼吸！别慌！
+PRED_SWAT6_FULL_Terrified_GG_STUK_002	PRED_SWAT6_FULL/Terrified	特警6	Help me get free!	帮我脱身！
+PRED_SWAT6_FULL_Terrified_JAM_FIXED_002	PRED_SWAT6_FULL/Terrified	特警6	I'm rebooting the jammer!	我在重新启动干扰器！
+PRED_SWAT6_FULL_Terrified_T001_002	PRED_SWAT6_FULL/Terrified	特警6	C'mon. You're better than this freak!	快点。你比这个怪胎强！
+PRED_SWAT6_FULL_Terrified_T002_002	PRED_SWAT6_FULL/Terrified	特警6	You wanna party!? C'mon out!	你想玩玩！？出来！
+PRED_SWAT6_FULL_Terrified_T003_002	PRED_SWAT6_FULL/Terrified	特警6	Show yourself now and maybe I'll let you go!	现在出来，说不定我会放你走！
+PRED_SWAT6_FULL_Terrified_T007_002	PRED_SWAT6_FULL/Terrified	特警6	This is some kind of sick joke!	这是什么恶心的玩笑！
+PRED_SWAT6_FULL_Terrified_T008_002	PRED_SWAT6_FULL/Terrified	特警6	He's trying to evade!	他想逃脱！
+PRED_SWAT6_FULL_Terrified_T009_002	PRED_SWAT6_FULL/Terrified	特警6	Shoot'em til he's dead!	打他，打到他死为止！
+PRED_SWAT6_FULL_Terrified_T014_002	PRED_SWAT6_FULL/Terrified	特警6	I'll kill you!	我要杀了你！
+PRED_SWAT6_FULL_Terrified_T015_002	PRED_SWAT6_FULL/Terrified	特警6	Why don't you die!?	你怎么就不死啊！？
+PRED_SWAT6_FULL_Terrified_T019_002	PRED_SWAT6_FULL/Terrified	特警6	I think he's there!	我看他就在那里！
+PRED_SWAT6_FULL_Terrified_T020_002	PRED_SWAT6_FULL/Terrified	特警6	I need a bigger gun.	我需要把更大的枪。
+PRED_SWAT6_FULL_Terrified_T022_002	PRED_SWAT6_FULL/Terrified	特警6	Whoa.	哇。
+PRED_SWAT6_FULL_Terrified_T026_002	PRED_SWAT6_FULL/Terrified	特警6	We lost another one over here!	我们这边又少了一个！
+PRED_SWAT6_FULL_Terrified_T027_002	PRED_SWAT6_FULL/Terrified	特警6	What the hell was that thing!?	那他妈是什么东西！？
+PRED_SWAT6_FULL_Terrified_T028_002	PRED_SWAT6_FULL/Terrified	特警6	Stop it!	住手！
+PRED_SWAT6_FULL_Terrified_T029_002	PRED_SWAT6_FULL/Terrified	特警6	I got'em!	我逮到他了！
+PRED_SWAT6_FULL_Terrified_T030_002	PRED_SWAT6_FULL/Terrified	特警6	He's over the edge!	他翻过边缘了！
+PRED_SWAT6_FULL_Terrified_T032_002	PRED_SWAT6_FULL/Terrified	特警6	Hostile is using some kind of zip line!	敌人在用什么滑索！
+PRED_SWAT6_FULL_Terrified_T034_002	PRED_SWAT6_FULL/Terrified	特警6	I'm gonna remember this when one a'you calls for help.	你们谁要是喊救命，我可会记住今天这事的。
+PRED_SWAT6_FULL_Terrified_T035_002	PRED_SWAT6_FULL/Terrified	特警6	I'm sorry, man. I'm sorry!	对不起，伙计。对不起！
+PRED_SWAT6_FULL_Terrified_T036_002	PRED_SWAT6_FULL/Terrified	特警6	Dammit. Anyone left out there?	该死。外面还有人剩下吗？
+PRED_SWAT6_FULL_Terrified_T038_002	PRED_SWAT6_FULL/Terrified	特警6	It's a piece of his tech, alright!	确实是他的装备！
+PRED_SWAT6_FULL_Terrified_T041_002	PRED_SWAT6_FULL/Terrified	特警6	Stand clear!	都让开！
+PRED_SWAT6_FULL_Terrified_T052_002	PRED_SWAT6_FULL/Terrified	特警6	As usual, I'm carrying the team!	跟平常一样，全队都靠我一个人撑着！
+PRED_SWAT6_FULL_Terrified_T054_002	PRED_SWAT6_FULL/Terrified	特警6	No witnesses means no rules!	没有目击者，也就没有规矩！
+PRED_SWAT6_FULL_Terrified_T055_002	PRED_SWAT6_FULL/Terrified	特警6	Do I look like a medic to you?	我看着像急救员吗？
+PRED_SWAT6_FULL_Terrified_T057_002	PRED_SWAT6_FULL/Terrified	特警6	What the hell is this freak?	这怪胎到底是什么东西？
+PRED_SWAT6_FULL_Terrified_T177_002	PRED_SWAT6_FULL/Terrified	特警6	Cover me!	掩护我！
+PRED_SWAT6_FULL_Terrified_TAN_DOWN_002	PRED_SWAT6_FULL/Terrified	特警6	Great! Now the PA is dead!	好极了！现在广播也坏了！
+PRED_SWAT6_FULL_Terrified_TAN_FIX_002	PRED_SWAT6_FULL/Terrified	特警6	I think I can fix it.	我看我能修好。
+PRED_SWAT6_FULL_Terrified_TAN_FIXED_002	PRED_SWAT6_FULL/Terrified	特警6	We're up and running again!	我们又接通了！
+PRED_SWAT6_FULL_Terrified_GG_STUK_003	PRED_SWAT6_FULL/Terrified	特警6	I'm stuck!	我被粘住了！
+PRED_SWAT6_FULL_Terrified_T003_003	PRED_SWAT6_FULL/Terrified	特警6	Show yourself, Batman, and I promise you'll get your day in court.	出来，蝙蝠侠，我保证让你上法庭受审。
+PRED_SWAT6_FULL_Terrified_T009_003	PRED_SWAT6_FULL/Terrified	特警6	I got you now!	这下逮到你了！
+PRED_SWAT6_FULL_Terrified_T015_003	PRED_SWAT6_FULL/Terrified	特警6	NO!	不！
+PRED_SWAT6_FULL_Terrified_T020_003	PRED_SWAT6_FULL/Terrified	特警6	I shot him! I know I did!	我打中他了！我知道我打中了！
+PRED_SWAT6_FULL_Terrified_T026_003	PRED_SWAT6_FULL/Terrified	特警6	Aw, no! Man down! Another man down!	糟了！有人倒下！又有人倒下了！
+PRED_SWAT6_FULL_Terrified_T029_003	PRED_SWAT6_FULL/Terrified	特警6	Weapons hot!	准备开火！
+PRED_SWAT6_FULL_Terrified_T038_003	PRED_SWAT6_FULL/Terrified	特警6	I knew it was the Bat!	我就知道是那只蝙蝠！
+PRED_SWAT6_FULL_Terrified_T052_003	PRED_SWAT6_FULL/Terrified	特警6	My armor can take anything he can dish out!	他有什么招，我的护甲都扛得住！
+PRED_SWAT6_FULL_Terrified_T054_003	PRED_SWAT6_FULL/Terrified	特警6	I just gotta trust my gear and my training!	我只要相信我的装备和训练就行！
+PRED_SWAT6_FULL_Terrified_T055_003	PRED_SWAT6_FULL/Terrified	特警6	Leave'em! Focus on killing this bastard!	别管他！专心杀了这个混蛋！
+PRED_SWAT6_FULL_Terrified_T057_003	PRED_SWAT6_FULL/Terrified	特警6	Sonuva bitch. What the hell are we up against?	狗娘养的。我们面对的到底是什么？
+PRED_SWAT6_FULL_Terrified_GG_STUK_004	PRED_SWAT6_FULL/Terrified	特警6	Need a hand over here!	来这边帮帮我！
+PRED_SWAT6_FULL_TerrifiedPAResponse_Branden_Bat_001	PRED_SWAT6_FULL/TerrifiedPAResponse	特警6	I'm not a miracle worker!	我又不会变戏法！
+PRED_SWAT6_FULL_TerrifiedPAResponse_Branden_Bat_002	PRED_SWAT6_FULL/TerrifiedPAResponse	特警6	We need help down here!	我们这里需要帮忙！
+PRED_SWAT6_FULL_TerrifiedPAResponse_Branden_Bat_003	PRED_SWAT6_FULL/TerrifiedPAResponse	特警6	Send backup, dammit!	派人支援，该死的！
+PRED_SWAT6_FULL_TerrifiedPAResponse_Branden_Bat_004	PRED_SWAT6_FULL/TerrifiedPAResponse	特警6	Maybe you should lead by example! SIR.	也许您该以身作则！“长官”。
+PRED_SWAT6_FULL_TerrifiedPAResponse_Branden_Bat_005	PRED_SWAT6_FULL/TerrifiedPAResponse	特警6	What's he expect me to do!?	他指望我怎么样！？

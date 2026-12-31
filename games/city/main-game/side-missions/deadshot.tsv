@@ -1,0 +1,155 @@
+id	scene	speaker	en	zh
+BM_OR_recogniseshot_01	SIDE_DEADSHOT/BM_OR_recogniseshot	蝙蝠侠	Oracle, I just heard the sound of Deadshot's gun firing.	神谕，我刚听到死亡射手开枪的声音。
+BM_OR_recogniseshot_02	SIDE_DEADSHOT/BM_OR_recogniseshot	神谕	Looking at the waveform you submitted, it looks like the defining characteristic of the gun is actually the impact sound. It seems far more powerful than your average sniper rifle.	从你提交的波形来看，那把枪最有辨识度的，其实是子弹击中的声音。威力似乎比普通的狙击步枪大得多。
+BM_OR_recogniseshot_03	SIDE_DEADSHOT/BM_OR_recogniseshot	蝙蝠侠	Deadshot's not your average assassin.	死亡射手可不是普通的刺客。
+BM_OR_recogniseshot_04	SIDE_DEADSHOT/BM_OR_recogniseshot	神谕	Good point. I'm running the impulse response through the Batcomputer. I can use this to locate the approximate impact location.	有道理。我正用蝙蝠电脑分析脉冲响应。这样就能找出弹着点的大概位置。
+VIC1_Conv_01	SIDE_DEADSHOT/VIC1_Conv	蝙蝠侠	What are you doing up here?	你跑到这上面来干什么？
+VIC1_Conv_02	SIDE_DEADSHOT/VIC1_Conv	政治犯3	There's someone after me. He's trying to kill me.	有人在追我。他想杀我。
+VIC1_Conv_03	SIDE_DEADSHOT/VIC1_Conv	蝙蝠侠	Who?	谁？
+VIC1_Conv_04	SIDE_DEADSHOT/VIC1_Conv	政治犯3	I think he works for Strange. That bastard. Has me working on his damn tower for six months and no sooner is it all operational, he has me thrown in here.	我想他是给斯特兰奇干活的。那个混蛋。叫我在他那座破塔上干了六个月，刚一投入使用，他就把我扔进来了。
+VIC1_Conv_05	SIDE_DEADSHOT/VIC1_Conv	蝙蝠侠	What were you working on?	你干的是什么活？
+VIC1_Conv_06	SIDE_DEADSHOT/VIC1_Conv	政治犯3	There are a number of signal relay points around the top of the tower. The specifications were	塔顶周围有好几个信号中继点。技术规格是——
+BM_Crimescene_01	SIDE_DEADSHOT/BM_Crimescene	蝙蝠侠	I need to set up a crime scene here. It is the only way to find out who killed this man.	我得在这里做现场勘查。要查出是谁杀了这个人，只有这个办法。
+BM_Crimescene_02	SIDE_DEADSHOT/BM_Crimescene	蝙蝠侠	I should scan this area for evidence.	我该扫描这片区域，寻找证据。
+BM_Crimescene_03	SIDE_DEADSHOT/BM_Crimescene	蝙蝠侠	This area is a crime scene. I should scan for evidence.	这片区域是犯罪现场。我该扫描一下，寻找证据。
+BM_Crimescene_06	SIDE_DEADSHOT/BM_Crimescene	蝙蝠侠	The shot was taken from somewhere around here. I should scan the area.	那一枪是从这附近射出的。我该扫描这片区域。
+BM_Crimescene_07	SIDE_DEADSHOT/BM_Crimescene	蝙蝠侠	The shooter fired from this area. I need to scan for evidence.	枪手是在这片区域开的枪。我得扫描一下，寻找证据。
+BM_Crimescene_16	SIDE_DEADSHOT/BM_Crimescene	蝙蝠侠	Looks like I've found another Deadshot victim. I should scan this area for evidence.	看来我又找到了死亡射手的一名受害者。我该扫描这片区域，寻找证据。
+BM_Crimescene_17	SIDE_DEADSHOT/BM_Crimescene	蝙蝠侠	A third victim? It looks like he was hiding behind this car when he was killed. How did Deadshot do it?	第三名受害者？看样子，他是躲在这辆车后面时被杀的。死亡射手是怎么做到的？
+BM_Bullet_impacts_01	SIDE_DEADSHOT/BM_Bullet_impacts	蝙蝠侠	The bullet hit here.	子弹打在了这里。
+BM_Bullet_impacts_02	SIDE_DEADSHOT/BM_Bullet_impacts	蝙蝠侠	The bullet impacted here.	子弹击中了这里。
+BM_Bullet_impacts_03	SIDE_DEADSHOT/BM_Bullet_impacts	蝙蝠侠	The bullet hit this wall. I should scan this area.	子弹打中了这面墙。我该扫描这片区域。
+VIC1_BM_find_case_01	SIDE_DEADSHOT/VIC1_BM_find_case	蝙蝠侠	There's the shell casing.	弹壳在这儿。
+VIC1_BM_OR_CONV_01	SIDE_DEADSHOT/VIC1_BM_OR_CONV	蝙蝠侠	Alfred. Take a look at the image that's just uploaded to the Batcomputer.	阿尔弗雷德。看看刚上传到蝙蝠电脑的那张图。
+VIC1_BM_OR_CONV_02	SIDE_DEADSHOT/VIC1_BM_OR_CONV	阿尔弗雷德	Is that what I think it is, Master Bruce?	这是我想的那个吗，布鲁斯少爷？
+VIC1_BM_OR_CONV_03	SIDE_DEADSHOT/VIC1_BM_OR_CONV	蝙蝠侠	It is. Deadshot is in Arkham City.	是的。死亡射手在阿卡姆之城。
+VIC1_BM_OR_CONV_04	SIDE_DEADSHOT/VIC1_BM_OR_CONV	阿尔弗雷德	What's he doing there? Is he a prisoner?	他在那里干什么？他是囚犯吗？
+VIC1_BM_OR_CONV_05	SIDE_DEADSHOT/VIC1_BM_OR_CONV	蝙蝠侠	It seems unlikely, but I'm not ruling anything out.	看来不像，不过我不排除任何可能。
+VIC1_BM_OR_CONV_06	SIDE_DEADSHOT/VIC1_BM_OR_CONV	阿尔弗雷德	So it's the world's greatest detective versus the world's deadliest assassin. Who's going to win?	这么说，是世界最伟大的侦探，对世界最致命的刺客。谁会赢呢？
+VIC1_BM_OR_CONV_07	SIDE_DEADSHOT/VIC1_BM_OR_CONV	蝙蝠侠	Not him. Send me the full database entry for Deadshot. I've uploaded everything I know about the victim. I'll be in touch.	反正不是他。把数据库里死亡射手的完整资料发给我。受害者的情况，我知道的都上传了。回头联系。
+BM_OR_recogniseshot2_01	SIDE_DEADSHOT/BM_OR_recogniseshot2	蝙蝠侠	There's that sound again. Oracle, Deadshot must be close.	又是那个声音。神谕，死亡射手一定就在附近。
+BM_OR_recogniseshot2_02	SIDE_DEADSHOT/BM_OR_recogniseshot2	神谕	Then find him! Before he gets away again.	那就去找他！别让他又跑了。
+Outcast_at_vic2_01	SIDE_DEADSHOT/Outcast_at_vic2	囚犯3	What happened?	出什么事了？
+Outcast_at_vic2_02	SIDE_DEADSHOT/Outcast_at_vic2	囚犯6	I don't know. We just found him here. Someone put a bullet through his heart.	我不知道。我们刚发现他在这儿。有人一枪打穿了他的心脏。
+Outcast_at_vic2_03	SIDE_DEADSHOT/Outcast_at_vic2	囚犯9	Who? I don't see anyone.	谁干的？我没看见有人啊。
+Outcast_at_vic2_04	SIDE_DEADSHOT/Outcast_at_vic2	囚犯12	He ain't been dead long. You can tell.	他刚死不久。看得出来。
+Outcast_at_vic2_05	SIDE_DEADSHOT/Outcast_at_vic2	囚犯6	He was still twitching when we got here.	我们到的时候，他还在抽搐呢。
+Outcast_at_vic2_06	SIDE_DEADSHOT/Outcast_at_vic2	囚犯3	What?	什么？
+Outcast_at_vic2_07	SIDE_DEADSHOT/Outcast_at_vic2	囚犯6	You know. When someone dies, the body keeps twitching. Like when you cut the head off of a chicken.	你懂的。人死的时候，身体还会抽搐。就像砍了头的鸡一样。
+Outcast_at_vic2_08	SIDE_DEADSHOT/Outcast_at_vic2	囚犯3	So why are we still standing here?	那咱们还站在这儿干什么？
+Outcast_at_vic2_09	SIDE_DEADSHOT/Outcast_at_vic2	囚犯12	Yeah. Shouldn't we go and hide or something? Whoever did this may kill us next.	是啊。咱们不该去躲起来吗？谁干的这事，下一个没准就杀咱们。
+Outcast_at_vic2_10	SIDE_DEADSHOT/Outcast_at_vic2	囚犯6	Why? What have we done wrong?	为什么？咱们干什么坏事了？
+Outcast_at_vic2_11	SIDE_DEADSHOT/Outcast_at_vic2	囚犯9	Look around you. We're in Arkham City. We don't need to do anything wrong to get offed.	你看看周围。咱们在阿卡姆之城。用不着干什么坏事，照样会被干掉。
+VIC2_Watertower_BM_Watertower_01	SIDE_DEADSHOT/VIC2_Watertower	蝙蝠侠	The bullet traveled through the water tower. He's obviously using customized, high-powered weapons and ammunition.	子弹穿过了水塔。他用的显然是特制的大威力枪支和弹药。
+VIC2_BM_OR_CONV1_01	SIDE_DEADSHOT/VIC2_BM_OR_CONV1	蝙蝠侠	Deadshot's struck again.	死亡射手又出手了。
+VIC2_BM_OR_CONV1_02	SIDE_DEADSHOT/VIC2_BM_OR_CONV1	神谕	He's killed someone else? Listen, I know you don't want to hear this, but the people in there are all bad guys, right?	他又杀人了？听着，我知道你不爱听，不过那里头的人都是坏人，对吧？
+VIC2_BM_OR_CONV1_03	SIDE_DEADSHOT/VIC2_BM_OR_CONV1	蝙蝠侠	Some of the prisoners in here are not your typical bad guys, Barbara. There are a number of political prisoners. People who crossed Strange, others who are tied into the mayor somehow. There's a pattern here. I just need to figure out what it is.	这里的有些囚犯，不是一般的坏人，芭芭拉。有不少是政治犯。有的得罪过斯特兰奇，有的跟市长有某种牵连。这里头有规律。我只需要弄清楚是什么。
+VIC2_BM_OR_CONV1_04	SIDE_DEADSHOT/VIC2_BM_OR_CONV1	神谕	I'll run a trace on the latest victim, see how they're connected. What about you?	我来查一查最新这名受害者，看看他们有什么联系。你呢？
+VIC2_BM_OR_CONV1_05	SIDE_DEADSHOT/VIC2_BM_OR_CONV1	蝙蝠侠	I'm going to check out the location he fired from.	我去看看他开枪的位置。
+VIC2_BM_Find_Tripod_01	SIDE_DEADSHOT/VIC2_BM_Find_Tripod	蝙蝠侠	Deadshot left behind a tripod. Maybe it holds a clue about where to find him.	死亡射手留下了一个三脚架。也许能找到他下落的线索。
+VIC2_BM_OR_CONV2_01	SIDE_DEADSHOT/VIC2_BM_OR_CONV2	蝙蝠侠	Deadshot made a mistake.	死亡射手犯了个错误。
+VIC2_BM_OR_CONV2_02	SIDE_DEADSHOT/VIC2_BM_OR_CONV2	神谕	He did? That is definitely not part of his M.O.	是吗？这可绝对不是他的作风。
+VIC2_BM_OR_CONV2_03	SIDE_DEADSHOT/VIC2_BM_OR_CONV2	蝙蝠侠	He doesn't know he made it. He used a tripod to steady his shot. The tripod has trace elements of a rust-like, metallic compound. Wherever he stored his weapon must be made of that compound.	他不知道自己犯了错。他用三脚架稳住枪。三脚架上有微量的金属化合物，像是铁锈。他存放武器的地方，一定是用那种化合物造的。
+VIC2_BM_OR_CONV2_04	SIDE_DEADSHOT/VIC2_BM_OR_CONV2	神谕	So what are you waiting for? Analyze the particles and isolate the area they came from.	那你还等什么？分析微粒，找出它们来自哪里。
+VIC2_BM_OR_CONV2_05	SIDE_DEADSHOT/VIC2_BM_OR_CONV2	蝙蝠侠	This isn't my first day on the job, Barbara. The particles contain a small amount of a specific lead compound that was used in paints for a short period 20 years ago. I've isolated the possible locations, but there are too many to check. Deadshot's getting sloppy. If he makes another mistake like this, he's mine.	我又不是第一天干这行，芭芭拉。微粒里含有少量特定的铅化合物，20年前曾短期用在油漆里。我找出了可能的地点，但太多了，没法一一去查。死亡射手越来越马虎了。他要是再犯一次这种错误，就落到我手里了。
+Thugs_lookatbody3_01	SIDE_DEADSHOT/Thugs_lookatbody3	囚犯2	Who's this sucker?	这倒霉蛋是谁？
+Thugs_lookatbody3_02	SIDE_DEADSHOT/Thugs_lookatbody3	囚犯9	Don't know, man. He was here when I got here.	不知道啊，伙计。我来的时候他就在这儿了。
+Thugs_lookatbody3_03	SIDE_DEADSHOT/Thugs_lookatbody3	囚犯8	Someone knew who he was.	有人早就知道他是谁。
+Thugs_lookatbody3_04	SIDE_DEADSHOT/Thugs_lookatbody3	囚犯3	How do you know? There are dead people all over this hell hole.	你怎么知道？这鬼地方到处是死人。
+Thugs_lookatbody3_05	SIDE_DEADSHOT/Thugs_lookatbody3	囚犯8	This was an execution. One bullet to the head. Perfect shot.	这是处决。一枪爆头。完美的一枪。
+Thugs_lookatbody3_06	SIDE_DEADSHOT/Thugs_lookatbody3	囚犯2	Really?	真的？
+Thugs_lookatbody3_07	SIDE_DEADSHOT/Thugs_lookatbody3	囚犯9	What's so special about this guy?	这家伙有什么特别的？
+Thugs_lookatbody3_08	SIDE_DEADSHOT/Thugs_lookatbody3	囚犯8	The only thing I know is that whoever killed him will be long gone. People who do hits like this don't hang around to get caught. We should stay here. It's the safest place.	我只知道，杀他的人早就跑远了。能干出这种活的人，不会傻待着等人来抓。咱们该待在这儿。这儿最安全。
+VIC3_BM_comments_snow_BM_comments_snow_01	SIDE_DEADSHOT/VIC3_BM_comments_snow	蝙蝠侠	To make the shot, Deadshot would have been lying down.	要打出这一枪，死亡射手应该是趴着的。
+VIC3_BM_comments_snow_BM_comments_snow_02	SIDE_DEADSHOT/VIC3_BM_comments_snow	蝙蝠侠	His body heat melted the snow there.	他的体温把那里的雪融化了。
+VIC3_Ricochet_BM_Ricochet_01	SIDE_DEADSHOT/VIC3_Ricochet	蝙蝠侠	That's how he did it. Deadshot ricocheted his shot off this shutter.	原来他是这么做到的。死亡射手让子弹从这扇卷帘门上弹了过去。
+VIC3_BM_OR_CONV1_01	SIDE_DEADSHOT/VIC3_BM_OR_CONV1	神谕	I think I've found a link that connects Deadshot's victims.	我想，我找到死亡射手的受害者之间的联系了。
+VIC3_BM_OR_CONV1_02	SIDE_DEADSHOT/VIC3_BM_OR_CONV1	蝙蝠侠	Good. He's killed again. We need to stop him.	很好。他又杀人了。我们得阻止他。
+VIC3_BM_OR_CONV1_03	SIDE_DEADSHOT/VIC3_BM_OR_CONV1	神谕	The first two both worked for Strange. The first victim was a specialist in wireless broadcast technology. He worked on the Tower communications system.	头两个人都给斯特兰奇干过活。第一名受害者是无线广播技术专家。他参与过奇迹塔通讯系统的工作。
+VIC3_BM_OR_CONV1_04	SIDE_DEADSHOT/VIC3_BM_OR_CONV1	蝙蝠侠	And the other one?	另一个呢？
+VIC3_BM_OR_CONV1_05	SIDE_DEADSHOT/VIC3_BM_OR_CONV1	神谕	I can't find any information about what he worked on, which is suspicious enough if you ask me, but he was previously contracted on military projects, specializing in advanced weapon delivery systems.	我查不到他负责什么工作，要我说，这本身就够可疑的了。不过他以前承包过军方项目，专攻先进的武器投射系统。
+VIC3_BM_OR_CONV1_06	SIDE_DEADSHOT/VIC3_BM_OR_CONV1	蝙蝠侠	Deadshot's clearing up Strange's mess. I'll track this shot to see if he left anything I can use to find him. Good work, Barb.	死亡射手是在替斯特兰奇擦屁股。我来追踪这一枪，看他有没有留下什么能用来找到他的东西。干得好，芭芭。
+VIC3_BM_OR_CONV2_01	SIDE_DEADSHOT/VIC3_BM_OR_CONV2	蝙蝠侠	We've got him, Oracle. I've isolated a number of very distinctive plastic-based particles and identified items that use this material in their construction.	我们抓到他的把柄了，神谕。我分离出了几种非常独特的塑料微粒，还查出了哪些东西是用这种材料造的。
+VIC3_BM_OR_CONV2_02	SIDE_DEADSHOT/VIC3_BM_OR_CONV2	神谕	So I see. Looking at the possible choices, I assume you've decided on the power substations, right?	我看到了。从可能的选项来看，我猜你认定是变电站了，对吧？
+VIC3_BM_OR_CONV2_03	SIDE_DEADSHOT/VIC3_BM_OR_CONV2	蝙蝠侠	Exactly. Cross-referencing this against locations that would definitely contain the metallic particles from the second crime scene gives us...	没错。再拿它和必然含有第二个犯罪现场那种金属微粒的地点交叉比对，就得到……
+VIC3_BM_OR_CONV2_04	SIDE_DEADSHOT/VIC3_BM_OR_CONV2	神谕	Three locations! You've done it. You're actually gonna catch the son of a bitch.	三个地点！你做到了。你真的要抓到那个混蛋了。
+VIC3_BM_OR_CONV2_05	SIDE_DEADSHOT/VIC3_BM_OR_CONV2	蝙蝠侠	I've marked the map. I'll let you know what happens.	我已经标在地图上了。有结果我告诉你。
+BM_FindStash_01	SIDE_DEADSHOT/BM_FindStash	蝙蝠侠	Deadshot was here. He was using this substation to store his equipment and... a PDA.	死亡射手来过这里。他用这座变电站存放装备，还有……一台PDA。
+BM_FindStash_02	SIDE_DEADSHOT/BM_FindStash	蝙蝠侠	It's heavily encrypted. I'll need to bypass the security if I'm going to find out any more about Deadshot and what he's doing here.	加密很严。要想进一步弄清死亡射手的底细，和他来这里的目的，我得先绕过安全措施。
+BM_deadhot_schedule_01	SIDE_DEADSHOT/BM_deadhot_schedule	蝙蝠侠	This PDA was definitely given to Deadshot by Hugo Strange.	这台PDA肯定是雨果·斯特兰奇给死亡射手的。
+BM_deadhot_schedule_02	SIDE_DEADSHOT/BM_deadhot_schedule	蝙蝠侠	It looks like he was smuggled into Arkham in order to take out a specific list of threats to Strange's position.	看样子，他是被偷偷送进阿卡姆的，为的是除掉名单上那些威胁斯特兰奇地位的人。
+BM_deadhot_schedule_03	SIDE_DEADSHOT/BM_deadhot_schedule	蝙蝠侠	Let's see...	我看看……
+BM_deadhot_schedule_04	SIDE_DEADSHOT/BM_deadhot_schedule	蝙蝠侠	Deadshot only has three targets left: Jack Ryder, Bruce Wayne, and Batman.	死亡射手只剩三个目标了：杰克·莱德、布鲁斯·韦恩和蝙蝠侠。
+BM_deadhot_schedule_05	SIDE_DEADSHOT/BM_deadhot_schedule	蝙蝠侠	Damn. He's working to a schedule. Ryder's his next hit. He's marked his current location.	该死。他是按时间表行事的。下一个就是莱德。他标出了莱德现在的位置。
+BM_deadhot_schedule_06	SIDE_DEADSHOT/BM_deadhot_schedule	蝙蝠侠	He's going to kill him in five minutes if I don't get to him in time.	我要是不能及时赶到，他五分钟后就会杀了莱德。
+BM_deadhot_schedule_07	SIDE_DEADSHOT/BM_deadhot_schedule	蝙蝠侠	He's going to kill him in four minutes if I don't get to him in time.	我要是不能及时赶到，他四分钟后就会杀了莱德。
+BM_deadhot_schedule_08	SIDE_DEADSHOT/BM_deadhot_schedule	蝙蝠侠	He's going to kill him in three minutes if I don't get to him in time.	我要是不能及时赶到，他三分钟后就会杀了莱德。
+BM_deadhot_schedule_09	SIDE_DEADSHOT/BM_deadhot_schedule	蝙蝠侠	He's going to kill him in two minutes if I don't get to him in time.	我要是不能及时赶到，他两分钟后就会杀了莱德。
+Save_Ryder_02	SIDE_DEADSHOT/Save_Ryder	杰克·莱德	What the hell are you doing?	你到底要干什么？
+Save_Ryder_03	SIDE_DEADSHOT/Save_Ryder	蝙蝠侠	Stay where you are if you want to keep breathing!	还想喘气，就待在原地别动！
+Save_Ryder_08	SIDE_DEADSHOT/Save_Ryder	杰克·莱德	What's going on?	怎么回事？
+END_seq_01	SIDE_DEADSHOT/END_seq	死亡射手	This isn't over, Batman! I swear!	这事没完，蝙蝠侠！我发誓！
+END_seq_02	SIDE_DEADSHOT/END_seq	神谕	Did you find Deadshot?	你找到死亡射手没有？
+END_seq_03	SIDE_DEADSHOT/END_seq	蝙蝠侠	He's not a problem anymore. I'll let Gordon know where he is and come back for him later.	他不再是问题了。我会告诉戈登他在哪儿，晚点再回来处理他。
+RYDER_post_saved_01	SIDE_DEADSHOT/RYDER_post_saved	杰克·莱德	What the hell is happening? Who was that guy?	到底怎么回事？那家伙是谁？
+RYDER_post_saved_02	SIDE_DEADSHOT/RYDER_post_saved	蝙蝠侠	Hugo Strange hired someone to kill you.	雨果·斯特兰奇雇了人来杀你。
+RYDER_post_saved_03	SIDE_DEADSHOT/RYDER_post_saved	杰克·莱德	Really? Wasn't throwing me in this hell hole good enough for him?	真的？把我扔进这个鬼地方，他还嫌不够？
+RYDER_post_saved_04	SIDE_DEADSHOT/RYDER_post_saved	蝙蝠侠	Deadshot had a list of everyone that had information that could incriminate Strange. You made the list. You're lucky to be alive. Now do yourself a favor and hide.	死亡射手有份名单，上面都是掌握斯特兰奇罪证的人。你也上了名单。你能活着算走运。现在帮自己个忙，躲起来。
+VIC1_shout_to_Batman_01	SIDE_DEADSHOT/VIC1_shout_to_Batman	政治犯3	Batman! Please! Help me!	蝙蝠侠！求求你！救救我！
+VIC1_shout_to_Batman_02	SIDE_DEADSHOT/VIC1_shout_to_Batman	政治犯3	Please, Batman! Help me!	求求你，蝙蝠侠！救救我！
+VIC1_shout_to_Batman_03	SIDE_DEADSHOT/VIC1_shout_to_Batman	政治犯3	Over here, Batman!	在这儿，蝙蝠侠！
+Thugs_lookatbody3_idles_thug4_01	SIDE_DEADSHOT/Thugs_lookatbody3_idles	囚犯4	I haven't seen a hit this clean since the boss hired Deadshot to kill Johnny Boulden.	自从老大雇死亡射手干掉约翰尼·博尔登，我还没见过这么干净利落的活。
+Thugs_lookatbody3_idles_thug4_02	SIDE_DEADSHOT/Thugs_lookatbody3_idles	囚犯4	I wonder what this guy did to have someone want him dead.	我不知道这家伙干了什么，让人非要他死不可。
+Thugs_lookatbody3_idles_thug4_03	SIDE_DEADSHOT/Thugs_lookatbody3_idles	囚犯4	I'm telling you. This was a professional assassination.	我告诉你们。这是职业刺客干的。
+Thugs_lookatbody3_idles_thug9_01	SIDE_DEADSHOT/Thugs_lookatbody3_idles	囚犯9	You really think there's a hit man operating in Arkham City?	你真觉得阿卡姆之城里有杀手在活动？
+Thugs_lookatbody3_idles_thug9_02	SIDE_DEADSHOT/Thugs_lookatbody3_idles	囚犯9	Whoever it was who killed this guy is long gone.	不管是谁杀了这家伙，早就跑远了。
+Thugs_lookatbody3_idles_thug9_03	SIDE_DEADSHOT/Thugs_lookatbody3_idles	囚犯9	I don't like it, man. How do we know we're not next.	我不喜欢这样，伙计。怎么知道下一个不是咱们？
+Extra_cocky_01	CHAR_DEADSHOT/Extra_cocky	死亡射手	I have you now!	我逮到你了！
+Extra_cocky_02	CHAR_DEADSHOT/Extra_cocky	死亡射手	I thought you would be difficult.	我还以为你会很难对付。
+Extra_cocky_03	CHAR_DEADSHOT/Extra_cocky	死亡射手	Ha! Time to die, Batman!	哈！受死吧，蝙蝠侠！
+In_cover_01	CHAR_DEADSHOT/In_cover	死亡射手	Think you can get to me? Many have tried. None have managed it!	你以为你碰得到我？试过的人多了。没有一个办到！
+In_cover_02	CHAR_DEADSHOT/In_cover	死亡射手	You'll never get me! No one is better than me, not even the great Batman.	你永远抓不到我！没人比我更强，哪怕是伟大的蝙蝠侠。
+In_cover_03	CHAR_DEADSHOT/In_cover	死亡射手	You want to try your luck? Go on then. Stop hiding like a baby and fight me.	你想碰碰运气？那就来啊。别像个小娃娃一样躲着，来跟我打。
+In_cover_04	CHAR_DEADSHOT/In_cover	死亡射手	Why are you hiding? Is it because you are dead already?	你干吗躲着？是不是因为你已经死了？
+In_cover_05	CHAR_DEADSHOT/In_cover	死亡射手	I can play this game all night, Batman. After I kill you, I'll kill Jack Ryder and Bruce Wayne, and then I can just collect my check!	这个游戏我能玩一整晚，蝙蝠侠。等我杀了你，就去杀杰克·莱德和布鲁斯·韦恩，然后就可以去领钱了！
+In_cover_06	CHAR_DEADSHOT/In_cover	死亡射手	Stop hiding!	别躲了！
+In_cover_07	CHAR_DEADSHOT/In_cover	死亡射手	Come out, little bat.	出来吧，小蝙蝠。
+BM_under_01	CHAR_DEADSHOT/BM_under	死亡射手	Where have you gone, Batman? Are you too scared to face me?	你去哪儿了，蝙蝠侠？不敢面对我吗？
+BM_under_02	CHAR_DEADSHOT/BM_under	死亡射手	You should be. I am going to find you and put a bullet right between your eyes. I will not miss.	你该怕。我会找到你，往你两眼中间送一颗子弹。我绝不会打偏。
+BM_under_03	CHAR_DEADSHOT/BM_under	死亡射手	You've moved right up my list. Ryder is nothing compared to killing the great Batman.	你在我的名单上排到前面去了。跟杀掉伟大的蝙蝠侠比，莱德算不了什么。
+Shooting_idles_01	CHAR_DEADSHOT/Shooting_idles	死亡射手	You cannot beat Deadshot!	你打不赢死亡射手的！
+Shooting_idles_02	CHAR_DEADSHOT/Shooting_idles	死亡射手	I never miss a shot.	我从来弹无虚发。
+Shooting_idles_03	CHAR_DEADSHOT/Shooting_idles	死亡射手	You're going to die.	你死定了。
+Shooting_idles_04	CHAR_DEADSHOT/Shooting_idles	死亡射手	Stop this now and let me kill you.	别挣扎了，让我杀了你吧。
+Shooting_idles_05	CHAR_DEADSHOT/Shooting_idles	死亡射手	I'll put a bullet through your head and another through your heart.	我要往你脑袋里送一颗子弹，再往你心脏里送一颗。
+Shooting_idles_06	CHAR_DEADSHOT/Shooting_idles	死亡射手	It's just business, Batman. Nothing personal.	这只是生意，蝙蝠侠。不是私人恩怨。
+Shooting_idles_07	CHAR_DEADSHOT/Shooting_idles	死亡射手	Hurry up and die, Batman. I've got a reporter to kill.	赶紧死吧，蝙蝠侠。我还有个记者要杀。
+Shooting_idles_08	CHAR_DEADSHOT/Shooting_idles	死亡射手	You're just making this worse.	你这样只会更惨。
+Deadshot_angry_shout_01	SIDE_DEADSHOT/Deadshot_angry_shout	死亡射手	You made me miss my target, Batman!	你害我打偏了，蝙蝠侠！
+Deadshot_angry_shout_02	SIDE_DEADSHOT/Deadshot_angry_shout	死亡射手	I never miss!	我从不打偏！
+Deadshot_angry_shout_retreat_01	SIDE_DEADSHOT/Deadshot_angry_shout_retreat	死亡射手	You've just made number one on my list.	你刚刚成了我名单上的头一号。
+Deadshot_angry_shout_retreat_02	SIDE_DEADSHOT/Deadshot_angry_shout_retreat	死亡射手	Get up here and fight me like a man! Or are you too scared?!	上来，像个男人一样跟我打！还是你不敢？！
+DS_TO_BM_Post_capture_01	SIDE_DEADSHOT/DS_TO_BM_Post_capture	死亡射手	I never fail! I'll hunt you down and kill you! I swear!	我从不失手！我会追杀你，宰了你！我发誓！
+DS_TO_BM_Post_capture_02	SIDE_DEADSHOT/DS_TO_BM_Post_capture	死亡射手	This doesn't end here! I'll kill you, Batman, then Ryder, and then Wayne!	这事没完！我会杀了你，蝙蝠侠，然后是莱德，然后是韦恩！
+RYDER_idles_01	SIDE_DEADSHOT/RYDER_idles	杰克·莱德	I can't believe Strange sent someone to kill me.	我真不敢相信，斯特兰奇居然派人来杀我。
+RYDER_idles_02	SIDE_DEADSHOT/RYDER_idles	杰克·莱德	That's it. I'm getting out of here and then I'm telling everyone what Strange did in here.	够了。我要从这儿出去，然后告诉所有人，斯特兰奇在这里头干了什么。
+RYDER_idles_03	SIDE_DEADSHOT/RYDER_idles	杰克·莱德	Thanks, Batman. You got time to say a few words? No? Figures.	谢了，蝙蝠侠。你有空说几句吗？没有？我就知道。
+BM_Substations_01	SIDE_DEADSHOT/BM_Substations	蝙蝠侠	This area contains one of the electrical substations that are linked to Deadshot. I should investigate further.	这片区域有一座跟死亡射手有关的变电站。我该进一步调查。
+BM_Substations_02	SIDE_DEADSHOT/BM_Substations	蝙蝠侠	There's an electrical substation in this area. It could be the one Deadshot used.	这片区域有一座变电站。死亡射手用的可能就是它。
+BM_Substations_03	SIDE_DEADSHOT/BM_Substations	蝙蝠侠	There's an electrical substation nearby. I should search for it and see if it is the one Deadshot used.	附近有一座变电站。我该去找找，看是不是死亡射手用的那座。
+BM_See_sub_01	SIDE_DEADSHOT/BM_See_sub	蝙蝠侠	There's the substation.	变电站就在那儿。
+BM_See_sub_02	SIDE_DEADSHOT/BM_See_sub	蝙蝠侠	This could be the substation I'm looking for.	这可能就是我要找的变电站。
+BM_See_sub_03	SIDE_DEADSHOT/BM_See_sub	蝙蝠侠	This substation could be the one Deadshot used.	死亡射手用的可能就是这座变电站。
+BM_No_prints_01	SIDE_DEADSHOT/BM_No_prints	蝙蝠侠	This wasn't the substation Deadshot's been using.	死亡射手用的不是这座变电站。
+BM_No_prints_02	SIDE_DEADSHOT/BM_No_prints	蝙蝠侠	This one's empty. Deadshot was never here.	这座是空的。死亡射手没来过。
+BM_No_prints_04	SIDE_DEADSHOT/BM_No_prints	蝙蝠侠	Nothing. Deadshot was never here.	什么都没有。死亡射手没来过。
+BM_Search_area_for_evidence_BM_finds_stash_01	SIDE_DEADSHOT/BM_Search_area_for_evidence	蝙蝠侠	This area matches the forensic profile. I should search for evidence that Deadshot's been here.	这片区域和取证特征吻合。我该找找死亡射手来过的证据。
+BM_Search_area_for_evidence_BM_finds_stash_02	SIDE_DEADSHOT/BM_Search_area_for_evidence	蝙蝠侠	This area matches the forensic profile Deadshot left at the crime scenes. I should search it.	这片区域，和死亡射手在犯罪现场留下的取证特征吻合。我该搜一搜。
+BM_Search_area_for_evidence_BM_finds_stash_03	SIDE_DEADSHOT/BM_Search_area_for_evidence	蝙蝠侠	I need to search this area for signs that Deadshot's been here.	我得搜查这片区域，看看死亡射手有没有来过。
+BM_Running_out_of_time_01	SIDE_DEADSHOT/BM_Running_out_of_time	蝙蝠侠	I'm running out of time.	我的时间不多了。
+BM_Running_out_of_time_02	SIDE_DEADSHOT/BM_Running_out_of_time	蝙蝠侠	I've only got four minutes to save Jack Ryder.	要救杰克·莱德，我只剩四分钟了。
+BM_Running_out_of_time_03	SIDE_DEADSHOT/BM_Running_out_of_time	蝙蝠侠	I've only got three minutes to save Jack Ryder.	要救杰克·莱德，我只剩三分钟了。
+BM_Running_out_of_time_04	SIDE_DEADSHOT/BM_Running_out_of_time	蝙蝠侠	If I don't find Jack Ryder in two minutes, Deadshot will kill him.	我两分钟内找不到杰克·莱德，死亡射手就会杀了他。
+BM_Running_out_of_time_05	SIDE_DEADSHOT/BM_Running_out_of_time	蝙蝠侠	Jack Ryder's going to be killed in less than a minute.	不到一分钟，杰克·莱德就要被杀了。
+BM_Leaves_area_03	SIDE_DEADSHOT/BM_Leaves_area	蝙蝠侠	If I don't go back, Jack Ryder will die.	我要是不回去，杰克·莱德就会没命。
+BM_Leaves_area_04	SIDE_DEADSHOT/BM_Leaves_area	蝙蝠侠	Deadshot will kill Jack Ryder if I don't go back.	我要是不回去，死亡射手就会杀了杰克·莱德。

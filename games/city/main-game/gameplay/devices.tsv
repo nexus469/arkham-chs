@@ -1,0 +1,410 @@
+id	scene	speaker	en	zh
+FRONTEND/Sequencer_Cameo/01	FRONTEND/Sequencer_Cameo		CITYOFTERROR	恐怖之城
+FRONTEND/Sequencer_Cameo/02	FRONTEND/Sequencer_Cameo		JOKERSASYLUM	小丑疯人院
+FRONTEND/Sequencer_Cameo/03	FRONTEND/Sequencer_Cameo		RAVAGEEFFIGY	毁坏雕像
+FRONTEND/Sequencer_Cameo/04	FRONTEND/Sequencer_Cameo		ARKHAMGHOSTS	阿卡姆幽灵
+FRONTEND/Sequencer_Cameo/05	FRONTEND/Sequencer_Cameo		BATMANHORROR	蝙蝠侠惊魂
+FRONTEND/Sequencer_Cameo/06	FRONTEND/Sequencer_Cameo		GOTHAMDAMAGE	哥谭受损
+FRONTEND/Sequencer_Cameo/07	FRONTEND/Sequencer_Cameo		DEATHSDISMAY	死神之哀
+FRONTEND/Sequencer_Cameo/08	FRONTEND/Sequencer_Cameo		DARKERFREAKS	更黑怪胎
+FRONTEND/Sequencer_Cameo/09	FRONTEND/Sequencer_Cameo		EVILERSPIRIT	更恶之灵
+FRONTEND/Sequencer_Cameo/10	FRONTEND/Sequencer_Cameo		SOLEMNVISION	肃穆幻象
+FRONTEND/Sequencer_Cameo/11	FRONTEND/Sequencer_Cameo		SYMBOLWRAITH	符号怨灵
+FRONTEND/Sequencer_Cameo/12	FRONTEND/Sequencer_Cameo		PRISONPANICS	监狱恐慌
+FRONTEND/Sequencer_DeadshotFake/01	FRONTEND/Sequencer_DeadshotFake		HEADYING	爆命
+FRONTEND/Sequencer_DeadshotFake/02	FRONTEND/Sequencer_DeadshotFake		ENTESHOT	中头
+FRONTEND/Sequencer_DeadshotReal/01	FRONTEND/Sequencer_DeadshotReal		HEADSHOT	爆头
+FRONTEND/Sequencer_MuseumReal/01	FRONTEND/Sequencer_MuseumReal		DINOSAUR	恐龙
+FRONTEND/Sequencer_MuseumReal/02	FRONTEND/Sequencer_MuseumReal		JURASSIC	侏罗纪
+FRONTEND/Sequencer_MuseumReal/03	FRONTEND/Sequencer_MuseumReal		PRIMEVAL	原始
+FRONTEND/Sequencer_MuseumReal/04	FRONTEND/Sequencer_MuseumReal		REPTILIA	爬行类
+FRONTEND/Sequencer_MuseumReal/05	FRONTEND/Sequencer_MuseumReal		SKELETON	骨架
+FRONTEND/Sequencer_MuseumReal/06	FRONTEND/Sequencer_MuseumReal		TRIASSIC	三叠纪
+FRONTEND/Sequencer_MuseumReal/Freeze	FRONTEND/Sequencer_MuseumReal		MICROWAvE	微波
+FRONTEND/Sequencer_MuseumReal/FrontDoor	FRONTEND/Sequencer_MuseumReal		FOSSIL	化石
+FRONTEND/Sequencer_OWReal/01	FRONTEND/Sequencer_OWReal		CARRIAGE	车厢
+FRONTEND/Sequencer_OWReal/02	FRONTEND/Sequencer_OWReal		COMPARTMENT	隔间
+FRONTEND/Sequencer_OWReal/03	FRONTEND/Sequencer_OWReal		LOCOMOTIVE	机车
+FRONTEND/Sequencer_PuzzleFake/RR4_1	FRONTEND/Sequencer_PuzzleFake		CEREBLATE	脑祝
+FRONTEND/Sequencer_PuzzleFake/RR5_1	FRONTEND/Sequencer_PuzzleFake		EFFORTGENCE	努智
+FRONTEND/Sequencer_PuzzleFake/RR5_2	FRONTEND/Sequencer_PuzzleFake		LOGICATICAL	逻析
+FRONTEND/Sequencer_PuzzleReal/01	FRONTEND/Sequencer_PuzzleReal		CONTEMPLATE	深思
+FRONTEND/Sequencer_PuzzleReal/02	FRONTEND/Sequencer_PuzzleReal		DELIBERATE	慎思
+FRONTEND/Sequencer_PuzzleReal/03	FRONTEND/Sequencer_PuzzleReal		INTELLIGENCE	智力
+FRONTEND/Sequencer_PuzzleReal/04	FRONTEND/Sequencer_PuzzleReal		PERCEPTIVENESS	敏锐
+FRONTEND/Sequencer_PuzzleReal/05	FRONTEND/Sequencer_PuzzleReal		INSIGHTFULNESS	洞见
+FRONTEND/Sequencer_PuzzleReal/06	FRONTEND/Sequencer_PuzzleReal		COMPREHENSION	理解
+FRONTEND/Sequencer_PuzzleReal/07	FRONTEND/Sequencer_PuzzleReal		EFFORTLESSNESS	轻松
+FRONTEND/Sequencer_PuzzleReal/08	FRONTEND/Sequencer_PuzzleReal		INGENUOUSNESS	率直
+FRONTEND/Sequencer_PuzzleReal/09	FRONTEND/Sequencer_PuzzleReal		INTELLECTUAL	才智
+FRONTEND/Sequencer_PuzzleReal/10	FRONTEND/Sequencer_PuzzleReal		CEREBRAL	理智
+FRONTEND/Sequencer_PuzzleReal/11	FRONTEND/Sequencer_PuzzleReal		DEADEND	死路
+FRONTEND/Sequencer_PuzzleReal/12	FRONTEND/Sequencer_PuzzleReal		LOGICAL	逻辑
+FRONTEND/Sequencer_PuzzleReal/13	FRONTEND/Sequencer_PuzzleReal		ANALYTICAL	分析
+FRONTEND/Sequencer_PuzzleReal/14	FRONTEND/Sequencer_PuzzleReal		BRAINPOWER	脑力
+FRONTEND/Sequencer_PuzzleTyReal/01	FRONTEND/Sequencer_PuzzleTyReal		ADMITTANCE	准入
+FRONTEND/Sequencer_PuzzleTyReal/02	FRONTEND/Sequencer_PuzzleTyReal		SURVEILLANCE	监视
+FRONTEND/Sequencer_PuzzleTyReal/03	FRONTEND/Sequencer_PuzzleTyReal		RECONNAISSANCE	侦察
+FRONTEND/Sequencer_PuzzleTyReal/04	FRONTEND/Sequencer_PuzzleTyReal		ACKNOWLEDGEMENT	确认
+FRONTEND/Sequencer_PuzzleTyReal/05	FRONTEND/Sequencer_PuzzleTyReal		OBSERVATION	观察
+FRONTEND/Sequencer_PuzzleTyReal/06	FRONTEND/Sequencer_PuzzleTyReal		NAKAMURA	中村
+FRONTEND/Sequencer_PuzzleTyReal/07	FRONTEND/Sequencer_PuzzleTyReal		INTERROGATION	审问
+FRONTEND/Sequencer_PuzzleTyReal/08	FRONTEND/Sequencer_PuzzleTyReal		SCRUTINIZE	细查
+FRONTEND/Sequencer_PuzzleTyReal/09	FRONTEND/Sequencer_PuzzleTyReal		PROMOTE	晋升
+FRONTEND/Sequencer_PuzzleTyReal/10	FRONTEND/Sequencer_PuzzleTyReal		CHRONICLE	编年史
+FRONTEND/Sequencer_PuzzleTyReal/11	FRONTEND/Sequencer_PuzzleTyReal		ARMAMENT	军备
+FRONTEND/Sequencer_PuzzleTyReal/12	FRONTEND/Sequencer_PuzzleTyReal		AUTHORITATIVE	权威
+FRONTEND/Sequencer_SecretMunReal/01	FRONTEND/Sequencer_SecretMunReal		PARKING	停车
+FRONTEND/Sequencer_SecretMunReal/02	FRONTEND/Sequencer_SecretMunReal		CUSTODY	拘押
+FRONTEND/Sequencer_SecretMunReal/03	FRONTEND/Sequencer_SecretMunReal		TICKETS	罚单
+FRONTEND/Sequencer_SecretMunReal/04	FRONTEND/Sequencer_SecretMunReal		REFUSE	垃圾
+FRONTEND/Sequencer_SecretMunReal/05	FRONTEND/Sequencer_SecretMunReal		METROPOLIS	大都会
+FRONTEND/Sequencer_SecretMunReal/06	FRONTEND/Sequencer_SecretMunReal		TOUGHEN	强化
+FRONTEND/Sequencer_SecretMunReal/07	FRONTEND/Sequencer_SecretMunReal		ORNITHOLOGY	鸟类学
+FRONTEND/Sequencer_SecretMunReal/08	FRONTEND/Sequencer_SecretMunReal		ARTIFACT	文物
+FRONTEND/Sequencer_SideReal/GCPD	FRONTEND/Sequencer_SideReal		DISSECT	解剖
+FRONTEND/Sequencer_SideReal/Hush	FRONTEND/Sequencer_SideReal		MOCKINGBIRD	反舌鸟
+FRONTEND/Sequencer_SideReal/Nora	FRONTEND/Sequencer_SideReal		FROZENBAIT	冰冻诱饵
+FRONTEND/Sequencer_SideReal/Riddle1	FRONTEND/Sequencer_SideReal		CONUNDRUM	难题
+FRONTEND/Sequencer_SideReal/Riddle2	FRONTEND/Sequencer_SideReal		BAMBOOZLING	蒙骗
+FRONTEND/Sequencer_SideReal/Riddle3	FRONTEND/Sequencer_SideReal		INCONCEIVABLE	不可思议
+FRONTEND/Sequencer_SteelReal/01	FRONTEND/Sequencer_SteelReal		ROMANSIONIS	罗曼西昂尼斯
+FRONTEND/Sequencer_SteelReal/C3	FRONTEND/Sequencer_SteelReal		FURNACE	熔炉
+FRONTEND/Sequencer_UnderFake/A3_2_1	FRONTEND/Sequencer_UnderFake		OBSESRMIND	痴谋
+FRONTEND/Sequencer_UnderFake/A3_2_2	FRONTEND/Sequencer_UnderFake		OBSESENIUS	痴才
+FRONTEND/Sequencer_UnderFake/A3_2_3	FRONTEND/Sequencer_UnderFake		OBSESASSIC	痴罗
+FRONTEND/Sequencer_UnderFake/B4_1_1	FRONTEND/Sequencer_UnderFake		SAFEGUHIATrY	防神
+FRONTEND/Sequencer_UnderFake/B4_1_2	FRONTEND/Sequencer_UnderFake		SAFEGUSSIOrS	防迷
+FRONTEND/Sequencer_UnderFake/B4_2_1	FRONTEND/Sequencer_UnderFake		MaSTEENANCE	主护
+FRONTEND/Sequencer_UnderFake/B4_2_2	FRONTEND/Sequencer_UnderFake		PeRFEENANCE	完护
+FRONTEND/Sequencer_UnderFake/B4_2_3	FRONTEND/Sequencer_UnderFake		SeCREENANCE	密护
+FRONTEND/Sequencer_UnderFake/B6_1	FRONTEND/Sequencer_UnderFake		DEVdLENIUS	发才
+FRONTEND/Sequencer_UnderFake/B6_2	FRONTEND/Sequencer_UnderFake		PROdUENIUS	产才
+FRONTEND/Sequencer_UnderFake/B6_3	FRONTEND/Sequencer_UnderFake		BALdGCTION	平产
+FRONTEND/Sequencer_UnderFake/B6_4	FRONTEND/Sequencer_UnderFake		BALdGMENTS	平展
+FRONTEND/Sequencer_UnderFake/E8_1	FRONTEND/Sequencer_UnderFake		MEDICCTION	药美
+FRONTEND/Sequencer_UnderFake/E8_2	FRONTEND/Sequencer_UnderFake		JAMMECTION	堵美
+FRONTEND/Sequencer_UnderReal/A3_1	FRONTEND/Sequencer_UnderReal		MEDICATION	药物
+FRONTEND/Sequencer_UnderReal/A3_2	FRONTEND/Sequencer_UnderReal		OBSESSIONS	痴迷
+FRONTEND/Sequencer_UnderReal/B4_1	FRONTEND/Sequencer_UnderReal		SAFEGUARDInG	防护
+FRONTEND/Sequencer_UnderReal/B4_2	FRONTEND/Sequencer_UnderReal		MaINTENANCE	维护
+FRONTEND/Sequencer_UnderReal/B6	FRONTEND/Sequencer_UnderReal		GOTHAMSAVIOR	哥谭救星
+FRONTEND/Sequencer_UnderReal/C1	FRONTEND/Sequencer_UnderReal		FORTIFICATION	防御工事
+FRONTEND/Sequencer_UnderReal/E4	FRONTEND/Sequencer_UnderReal		MASTERMIND	主谋
+FRONTEND/Sequencer_UnderReal/E8	FRONTEND/Sequencer_UnderReal		PERFECTION	完美
+GFxUI/Azrael/GlyphRescanned	GFxUI/Azrael		Symbol Already Scanned	该符号已扫描
+GFxUI/Azrael/GlyphScanned	GFxUI/Azrael		Symbol Scanned	符号已扫描
+GFxUI/Azrael/LeftStickControl	GFxUI/Azrael		Move symbol	移动符号
+GFxUI/Azrael/RightStickControl	GFxUI/Azrael		Rotate/zoom symbol	旋转/缩放符号
+GFxUI/Boss/CombatAnalysis	GFxUI/Boss		Batcomputer Analysis: Mr. Freeze	蝙蝠电脑分析：急冻人
+GFxUI/Boss/FreezeAdapting	GFxUI/Boss		Neutralizing environmental threat	正在消除环境威胁
+GFxUI/Boss/FreezeDanger	GFxUI/Boss		Visual contact with target: Batman	看见目标：蝙蝠侠
+GFxUI/Boss/FreezeDeployingSeekers	GFxUI/Boss		Deploying Seeker drones	正在部署追踪无人机
+GFxUI/Boss/FreezeDownloadingCodes	GFxUI/Boss		Accessing Batcomputer	正在访问蝙蝠电脑
+GFxUI/Boss/FreezeFollowingSeekerInfo	GFxUI/Boss		Tracking Seeker data	正在跟踪无人机传回的数据
+GFxUI/Boss/FreezeRecovering	GFxUI/Boss		Reinitializing systems	正在重新初始化系统
+GFxUI/Boss/FreezeSeekersAcquiringTarget	GFxUI/Boss		Seekers acquiring target	追踪无人机正在锁定目标
+GFxUI/Boss/FreezeStunned	GFxUI/Boss		Suit functionality compromized	战甲功能受损
+GFxUI/Boss/FreezeTelemetry	GFxUI/Boss		Intercepted: Suit Telemetry	已截获：战甲遥测数据
+GFxUI/Boss/FreezeTrackingHeatSigs	GFxUI/Boss		Tracking heat signatures	正在追踪热信号
+GFxUI/Boss/FreezeUnseen	GFxUI/Boss		No visual contact with target: Batman	看不见目标：蝙蝠侠
+GFxUI/Boss/FreezeVulnerable	GFxUI/Boss		Defenses offline\nVulnerable to attack	防御离线\n易受攻击
+GFxUI/Boss/FreezeWeaponJammed	GFxUI/Boss		Weapon malfunction	武器故障
+GFxUI/Boss/GrundyFinishHim	GFxUI/Boss		Finish Grundy	终结格兰迪
+GFxUI/Boss/GrundyGelNodes	GFxUI/Boss		Use Quickfire Explosive Gel to destroy the generator nodes	用速射爆炸凝胶摧毁发电机节点
+GFxUI/Boss/IntroTitle	GFxUI/Boss		Mr. FREEZE	急冻人
+GFxUI/Boss/IntroTitle1	GFxUI/Boss		COMBAT ANALYSIS	战斗分析
+GFxUI/Boss/IntroTitle2	GFxUI/Boss		PROCESSING POSSIBLE ATTACKS...	正在处理可行的攻击方式……
+GFxUI/Boss/JammingBegins	GFxUI/Boss		Adaptive Detective Mode Jamming	自适应侦探模式干扰
+GFxUI/Boss/JammingBlocked	GFxUI/Boss		Jamming Signal Blocked	干扰信号已阻断
+GFxUI/Boss/JammingLockedOn	GFxUI/Boss		Detective Mode Jamming Successful	侦探模式干扰成功
+GFxUI/Boss/LockOnImminent	GFxUI/Boss		Alert: Jamming Imminent	警报：即将受到干扰
+GFxUI/Boss/Recovering	GFxUI/Boss		Charging defensive pulse	防御脉冲充能中
+GFxUI/Boss/Takedown_DropDownAndSkylight_Desc	GFxUI/Boss		Freeze's suit restricts his field of view leaving him vulnerable to attacks from directly above.	急冻人的战甲限制了他的视野，正上方的攻击他难以防范。
+GFxUI/Boss/Takedown_DropDownAndSkylight_Title	GFxUI/Boss		Drop Attack	坠落攻击
+GFxUI/Boss/Takedown_ElectricFloor_Desc	GFxUI/Boss		While Freeze's suit provides protection against most forms of liquid, if that liquid is electrified this will temporarily leave him stunned.	急冻人的战甲能抵御大多数液体，但液体若带电，会使他暂时眩晕。
+GFxUI/Boss/Takedown_ElectricFloor_Title	GFxUI/Boss		Electrification	通电
+GFxUI/Boss/Takedown_GlideKick_Desc	GFxUI/Boss		Freeze's slow movement speed make him powerless to protect against a surprise glide kick attack from behind.	急冻人行动缓慢，对来自背后的滑翔踢突袭毫无招架之力。
+GFxUI/Boss/Takedown_GlideKick_Title	GFxUI/Boss		Glide Kick	滑翔踢
+GFxUI/Boss/Takedown_Grate_Desc	GFxUI/Boss		The tracking devices used by Freeze do not scan below ground level. An attack from directly underneath Freeze would be impossible for him to block.	急冻人的追踪装置扫描不到地面以下。他无法挡住从正下方发起的攻击。
+GFxUI/Boss/Takedown_Grate_Title	GFxUI/Boss		Floor Grate	地板格栅
+GFxUI/Boss/Takedown_Jammer_Desc	GFxUI/Boss		Freeze's weapons use a constantly changing encryption key. However, it is believed he has a personal override which would instantly disrupt their usage. Warning: Once used, his weapons can be remodulated so the jammer would become ineffective.	急冻人的武器使用不断变化的加密密钥。不过，据信他有一个专用覆写装置，能立即使武器失灵。警告：使用一次后，他就能重新调制武器，干扰器从此失效。
+GFxUI/Boss/Takedown_Jammer_Title	GFxUI/Boss		Jammer Gadget	干扰装置
+GFxUI/Boss/Takedown_Ledge_Desc	GFxUI/Boss		Freeze's restricted field of view leaves him vulnerable to surprise ledge grab attacks.	急冻人视野受限，难以防范来自边缘的突然抓取。
+GFxUI/Boss/Takedown_Ledge_Title	GFxUI/Boss		Ledge Grab	边缘抓取
+GFxUI/Boss/Takedown_LineLaunch_Desc	GFxUI/Boss		The Line Launcher gadget allows for rapid attacks from behind or the side to immobilize him. Warning: Once used, Freeze will identify and track the Line Launcher's distinctive firing sound therefore rendering repeat attacks impossible.	绳索发射器可以从背后或侧面迅速攻击，使他动弹不得。警告：使用一次后，急冻人会识别并追踪绳索发射器独特的发射声，因此无法重复使用。
+GFxUI/Boss/Takedown_LineLaunch_Title	GFxUI/Boss		Line Launcher	绳索发射器
+GFxUI/Boss/Takedown_Magnet_Desc	GFxUI/Boss		Industrial Electromagnets can be powered up using a Remote Electrical Charge, warping and overwhelming any metallic objects within their magnetic field.	工业电磁铁可以用遥控电荷枪通电，磁场内的任何金属物体都会扭曲、失灵。
+GFxUI/Boss/Takedown_Magnet_Title	GFxUI/Boss		Industrial Electromagnet	工业电磁铁
+GFxUI/Boss/Takedown_ReverseLedge_Desc	GFxUI/Boss		If lured beneath a raised platform, Freeze is vulnerable to a surprise attack from above.	如果把急冻人引到高台下方，他难以防范来自上方的突袭。
+GFxUI/Boss/Takedown_ReverseLedge_Title	GFxUI/Boss		Reverse Ledge Grab	反向边缘抓取
+GFxUI/Boss/Takedown_Silent_Desc	GFxUI/Boss		Freeze's slow movement and single minded determination to track down his target make him susceptible to a close ranged, surprise takedown from behind.	急冻人行动缓慢，又一心只想追到目标，难以防范来自背后的近身突袭击倒。
+GFxUI/Boss/Takedown_Silent_Title	GFxUI/Boss		Silent Takedown	无声击倒
+GFxUI/Boss/Takedown_WeakWall_Desc	GFxUI/Boss		While providing substantial protection, Freeze's suit cannot withstand multiple high velocity impacts simultaneously. Luring Freeze into an exploding structural weakness will immediately immobilize him.	急冻人的战甲防护力很强，但承受不住多次高速冲击同时袭来。把急冻人引到会爆炸的结构脆弱处，就能立即使他动弹不得。
+GFxUI/Boss/Takedown_WeakWall_Title	GFxUI/Boss		Structural Weakness	结构脆弱处
+GFxUI/Boss/Takedown_Window_Desc	GFxUI/Boss		Analysis of Freeze's scanning systems reveals he is unable to track low targets crouched behind windows or walls. These provide an ideal way to get close enough to Freeze for a surprise attack without being seen.	对急冻人扫描系统的分析显示，他追踪不到蹲在窗户或墙后的低矮目标。利用这些地方，可以在不被看见的情况下靠近急冻人，发动突袭。
+GFxUI/Boss/Takedown_Window_Title	GFxUI/Boss		Windows	窗户
+GFxUI/Boss/Warning	GFxUI/Boss		Warning:	警告：
+GFxUI/CinematicOverlay/EnygmaScanComplete2	GFxUI/CinematicOverlay		COMPLETE	完成
+GFxUI/CinematicOverlay/EnygmaScanTitle	GFxUI/CinematicOverlay		SCANNING DEVICE	正在扫描装置
+GFxUI/CutScenes/AwaitingData	GFxUI/CutScenes		Awaiting data confirmation. Please make sure all peripherals are online. Software will try again in 5 seconds.	正在等待数据确认。请确认所有外接设备都已联机。软件将在5秒后重试。
+GFxUI/CutScenes/CWPDA_Init	GFxUI/CutScenes		Initializing	正在初始化
+GFxUI/CutScenes/MrFreezeArmor	GFxUI/CutScenes		Mr Freeze Armor	急冻人战甲
+GFxUI/CutScenes/ProcessingCure	GFxUI/CutScenes		Processing cure data.	正在处理解药数据。
+GFxUI/CutScenes/TargetComponentFound	GFxUI/CutScenes		Target Component Found	已找到目标成分
+GFxUI/Download/Boost	GFxUI/Download		Requesting Grapnel Boost drop off	正在请求空投抓钩加速装置
+GFxUI/Download/Codes	GFxUI/Download		Downloading Gotham Municipal Codes	正在下载哥谭市政密码
+GFxUI/Download/Cops	GFxUI/Download		Downloading GCPD personnel database	正在下载GCPD人员数据库
+GFxUI/Download/Freeze	GFxUI/Download		Scanning for coldest point in Arkham City	正在扫描阿卡姆之城的最冷点
+GFxUI/Download/Ice	GFxUI/Download		Activating Ice Density Scanner	正在启动冰密度扫描仪
+GFxUI/Download/Jammers	GFxUI/Download		Scanning jammer signal direction	正在扫描干扰信号方向
+GFxUI/Download/LineLauncher	GFxUI/Download		Requesting Line Launcher drop off	正在请求空投绳索发射器
+GFxUI/Download/MCP	GFxUI/Download		Downloading Master Control Program	正在下载主控程序
+GFxUI/Download/Phones	GFxUI/Download		Scanning for ringing phones	正在扫描响铃的电话
+GFxUI/Download/Prints	GFxUI/Download		Uploading fingerprints to Batcomputer	正在将指纹上传至蝙蝠电脑
+GFxUI/Download/Rinformants	GFxUI/Download		Downloading known Riddler associates	正在下载已知的谜语人同伙
+GFxUI/Download/Tracker	GFxUI/Download		Activating homing tracker	正在启动追踪器
+GFxUI/EvidenceLabel/SS_Bane_Location	GFxUI/EvidenceLabel		Bane's Lair	贝恩的巢穴
+GFxUI/EvidenceLabel/SS_DeadShot_PossibleA	GFxUI/EvidenceLabel		12A	12A
+GFxUI/EvidenceLabel/SS_DeadShot_PossibleB	GFxUI/EvidenceLabel		12B	12B
+GFxUI/EvidenceLabel/SS_DeadShot_PossibleC	GFxUI/EvidenceLabel		12C	12C
+GFxUI/HUD/ComboEarly	GFxUI/HUD		Early	太早
+GFxUI/HUD/ComboLate	GFxUI/HUD		Late	太晚
+GFxUI/HUD/ComboPerfect	GFxUI/HUD		Perfect	完美
+GFxUI/HUD/Critical	GFxUI/HUD		Critical Strike	精准打击
+GFxUI/HUD/DatabaseMatch	GFxUI/HUD		Database Match	数据库匹配
+GFxUI/HUD/East	GFxUI/HUD		E	东
+GFxUI/HUD/HealthBatman	GFxUI/HUD		BATMAN	蝙蝠侠
+GFxUI/HUD/HealthBruceWayne	GFxUI/HUD		BRUCE WAYNE	布鲁斯·韦恩
+GFxUI/HUD/HealthCatwoman	GFxUI/HUD		CATWOMAN	猫女
+GFxUI/HUD/HealthClayface	GFxUI/HUD		CLAYFACE	泥面人
+GFxUI/HUD/HealthFreeze	GFxUI/HUD		MISTER FREEZE	急冻人
+GFxUI/HUD/HealthGrundy	GFxUI/HUD		SOLOMON GRUNDY	所罗门·格兰迪
+GFxUI/HUD/HealthNightwing	GFxUI/HUD		NIGHTWING	夜翼
+GFxUI/HUD/HealthRasalgul	GFxUI/HUD		RĀ'S AL GHŪL	拉斯·阿勒古尔
+GFxUI/HUD/HealthRobin	GFxUI/HUD		ROBIN	罗宾
+GFxUI/HUD/HealthTwoface	GFxUI/HUD		TWOFACE	双面人
+GFxUI/HUD/InformantFoundOne	GFxUI/HUD		Informant Identified	已识别线人
+GFxUI/HUD/InformantNotFound	GFxUI/HUD		Scan Aborted	扫描中止
+GFxUI/HUD/InformantScanning	GFxUI/HUD		Facial Recognition Scan	面部识别扫描
+GFxUI/HUD/Level	GFxUI/HUD		Level	等级
+GFxUI/HUD/LevelUp	GFxUI/HUD		UPGRADE	升级
+GFxUI/HUD/Loot	GFxUI/HUD		LOOT	战利品
+GFxUI/HUD/MaxGaugeBonus	GFxUI/HUD		MAX GAUGE BONUS	满格奖励
+GFxUI/HUD/MissileLaunchDetected	GFxUI/HUD		Missile Launch Detected	检测到导弹发射
+GFxUI/HUD/North	GFxUI/HUD		N	北
+GFxUI/HUD/PickupScanNew	GFxUI/HUD		Riddler trophy added to Map	谜语人奖杯已添加到地图
+GFxUI/HUD/PickupScanOld	GFxUI/HUD		Riddler trophy already tagged	谜语人奖杯已标记过
+GFxUI/HUD/PickupScanning	GFxUI/HUD		Tagging Riddler trophy	正在标记谜语人奖杯
+GFxUI/HUD/ProxContacts	GFxUI/HUD		Hostiles:	敌人：
+GFxUI/HUD/Proximity	GFxUI/HUD		Explosive Gel\nProximity Detection	爆炸凝胶\n感应探测
+GFxUI/HUD/Pull	GFxUI/HUD		Pull	拉
+GFxUI/HUD/Push	GFxUI/HUD		Push	推
+GFxUI/HUD/RiddlerInformant	GFxUI/HUD		Riddler's Informant	谜语人的线人
+GFxUI/HUD/Seconds	GFxUI/HUD		s	秒
+GFxUI/HUD/South	GFxUI/HUD		S	南
+GFxUI/HUD/West	GFxUI/HUD		W	西
+GFxUI/HUD/XP	GFxUI/HUD		XP	经验值
+GFxUI/HUD/XP_Combo_Bonus	GFxUI/HUD		MAX COMBO BONUS	最高连击奖励
+GFxUI/HUD/XP_GadgetVariation_Bonus	GFxUI/HUD		GADGET VARIATION BONUS	装备多样性奖励
+GFxUI/HUD/XP_Intimidation_Bonus	GFxUI/HUD		INTIMIDATION BONUS	威慑奖励
+GFxUI/HUD/XP_Takedown_Variation	GFxUI/HUD		TAKEDOWN VARIATION BONUS	击倒多样性奖励
+GFxUI/HUD/XP_Variation_Bonus	GFxUI/HUD		VARIATION BONUS	多样性奖励
+GFxUI/PasswordCracker/CommsConnect	GFxUI/PasswordCracker		CONNECTING...	正在连接……
+GFxUI/PasswordCracker/CommsDisrupted	GFxUI/PasswordCracker		Communication with Batcomputer jammed	与蝙蝠电脑的通讯受到干扰
+GFxUI/PasswordCracker/CommsInit	GFxUI/PasswordCracker		INITIALIZING...	正在初始化……
+GFxUI/PasswordCracker/CompromiseSourceData	GFxUI/PasswordCracker		Compromise Source Data?	破坏源数据？
+GFxUI/PasswordCracker/DONT_GothamMunicipalNetwork	GFxUI/PasswordCracker		Gotham Municipal Network	哥谭市政网络
+GFxUI/PasswordCracker/DONT_MobileElectronicDevice	GFxUI/PasswordCracker		Mobile Electronic Device	移动电子设备
+GFxUI/PasswordCracker/DONT_RiddlerMatrix	GFxUI/PasswordCracker		Riddler Matrix	谜语人矩阵
+GFxUI/PasswordCracker/DONT_TygerMcpMainframe	GFxUI/PasswordCracker		TYGER MCP Mainframe	TYGER主控程序主机
+GFxUI/PasswordCracker/DOTT_AccessBridge	GFxUI/PasswordCracker		Access Bridge	通行桥
+GFxUI/PasswordCracker/DOTT_AccessDoor	GFxUI/PasswordCracker		Access Door	通行门
+GFxUI/PasswordCracker/DOTT_ControlBox	GFxUI/PasswordCracker		Security Console	安保控制台
+GFxUI/PasswordCracker/DOTT_DeadshotPda	GFxUI/PasswordCracker		Deadshot PDA	死亡射手的PDA
+GFxUI/PasswordCracker/DOTT_DisplayCabinet	GFxUI/PasswordCracker		Display Cabinet	展示柜
+GFxUI/PasswordCracker/DOTT_ElectrifiedFenceActivate	GFxUI/PasswordCracker		Electrified Fence Activation	启动电网
+GFxUI/PasswordCracker/DOTT_ElectrifiedFenceDeactivate	GFxUI/PasswordCracker		Electrified Fence Control	电网控制器
+GFxUI/PasswordCracker/DOTT_ElevatorControlCall	GFxUI/PasswordCracker		Elevator Control	电梯控制器
+GFxUI/PasswordCracker/DOTT_ElevatorControlLower	GFxUI/PasswordCracker		Elevator Control - Lower	电梯控制器 - 下降
+GFxUI/PasswordCracker/DOTT_ElevatorControlRaise	GFxUI/PasswordCracker		Elevator Control - Raise	电梯控制器 - 上升
+GFxUI/PasswordCracker/DOTT_MaintenanceAccess	GFxUI/PasswordCracker		Maintenance Access	检修入口
+GFxUI/PasswordCracker/DOTT_RiddlerBarrier	GFxUI/PasswordCracker		Electrified Barrier	通电屏障
+GFxUI/PasswordCracker/DOTT_RiddlerElectricFloor	GFxUI/PasswordCracker		Electrified Floor	通电地板
+GFxUI/PasswordCracker/DOTT_SecurityDoor	GFxUI/PasswordCracker		Security Door	安全门
+GFxUI/PasswordCracker/DOTT_TowerMaintenanceHatch	GFxUI/PasswordCracker		Tower Maintenance Hatch	塔楼检修舱口
+GFxUI/PasswordCracker/DOTT_TunnelAccess	GFxUI/PasswordCracker		Tunnel Access	隧道入口
+GFxUI/PasswordCracker/DownloadComplete	GFxUI/PasswordCracker		Download Completed	下载完成
+GFxUI/PasswordCracker/Exchanged	GFxUI/PasswordCracker		Exchanged	已交换
+GFxUI/PasswordCracker/ExchangingKey	GFxUI/PasswordCracker		Exchanging key...	正在交换密钥……
+GFxUI/PasswordCracker/Instructions	GFxUI/PasswordCracker		Rotate analogue sticks slowly to find the point at which the letters stop tumbling to crack the code.	慢慢旋转摇杆，找到文字停止翻滚的位置，即可破解密码。
+GFxUI/PasswordCracker/InstructionsKeyboard	GFxUI/PasswordCracker		Rotate slowly to find the point at which the letters stop tumbling to crack the code.	慢慢旋转，找到文字停止翻滚的位置，即可破解密码。
+GFxUI/PasswordCracker/InstructionsXbox	GFxUI/PasswordCracker		Rotate left and right sticks slowly to find the point at which the letters stop tumbling to crack the code.	慢慢旋转左右摇杆，找到文字停止翻滚的位置，即可破解密码。
+GFxUI/PasswordCracker/OverloadControl	GFxUI/PasswordCracker		Overload control mechanism?	使控制装置过载？
+GFxUI/PasswordCracker/PasswordAccepted	GFxUI/PasswordCracker		Password Accepted	密码正确
+GFxUI/PasswordCracker/PasswordRejected	GFxUI/PasswordCracker		Password Rejected	密码错误
+GFxUI/PasswordCracker/RandomCharacters	GFxUI/PasswordCracker		BEIDOTUQPWLMSJXKYN	雷火风水山泽天地日月星辰金木土石云电
+GFxUI/PasswordCracker/RiddlerElectrifiedFloor	GFxUI/PasswordCracker		Electrified Floor Panels	通电地板
+GFxUI/PasswordCracker/SecurityLevel	GFxUI/PasswordCracker		Security Level	安保等级
+GFxUI/PasswordCracker/SyncComplete	GFxUI/PasswordCracker		Synchronising Complete	同步完成
+GFxUI/PasswordCracker/TargetKilled	GFxUI/PasswordCracker		Target Eliminated	目标已消灭
+GFxUI/PasswordCracker/TargetNew	GFxUI/PasswordCracker		New Target	新目标
+GFxUI/PasswordCracker/TargetNext	GFxUI/PasswordCracker		NEXT TARGET	下一个目标
+GFxUI/PasswordCracker/TitleHacking	GFxUI/PasswordCracker		Hacking:	正在入侵：
+GFxUI/PasswordCracker/TitleTarget	GFxUI/PasswordCracker		Target:	目标：
+GFxUI/PasswordCracker/Victim1Name	GFxUI/PasswordCracker		Laurence Graham	劳伦斯·格雷厄姆
+GFxUI/PasswordCracker/Victim1Time	GFxUI/PasswordCracker		Assassination time: 1:00 am	暗杀时间：凌晨1:00
+GFxUI/PasswordCracker/Victim2Name	GFxUI/PasswordCracker		Sarli Jayakody	萨利·贾亚科迪
+GFxUI/PasswordCracker/Victim2Time	GFxUI/PasswordCracker		Assassination time: 1:30 am	暗杀时间：凌晨1:30
+GFxUI/PasswordCracker/Victim3Name	GFxUI/PasswordCracker		Andrew Brian	安德鲁·布赖恩
+GFxUI/PasswordCracker/Victim3Time	GFxUI/PasswordCracker		Assassination time: 2:00 am	暗杀时间：凌晨2:00
+GFxUI/PasswordCracker/Victim4Name	GFxUI/PasswordCracker		Jack Ryder	杰克·莱德
+GFxUI/PasswordCracker/Victim4Time	GFxUI/PasswordCracker		Assassination time: est. 2:30 am	暗杀时间：预计凌晨2:30
+GFxUI/PasswordCracker/Victim5Name	GFxUI/PasswordCracker		Bruce Wayne	布鲁斯·韦恩
+GFxUI/PasswordCracker/Victim5Time	GFxUI/PasswordCracker		Assassination time: est. 3:00 am	暗杀时间：预计凌晨3:00
+GFxUI/PasswordCracker/Victim6Name	GFxUI/PasswordCracker		The Batman	蝙蝠侠
+GFxUI/PasswordCracker/Victim6Time	GFxUI/PasswordCracker		Assassination time: est. 3:30 am	暗杀时间：预计凌晨3:30
+GFxUI/RadioScanner/Aborted	GFxUI/RadioScanner		Cancelled	已取消
+GFxUI/RadioScanner/AlreadyDecrypted	GFxUI/RadioScanner		Signal already resolved	信号已解析
+GFxUI/RadioScanner/CarrierFound	GFxUI/RadioScanner		Carrier Wave Found	已找到载波
+GFxUI/RadioScanner/DecryptedSignal	GFxUI/RadioScanner		Decrypted signal	已解密的信号
+GFxUI/RadioScanner/Decrypting	GFxUI/RadioScanner		Encrypted - Decrypting...	已加密 - 正在解密……
+GFxUI/RadioScanner/EncStrengthHigh	GFxUI/RadioScanner		2048 bit (high)	2048位（高）
+GFxUI/RadioScanner/EncStrengthLow	GFxUI/RadioScanner		512 bit (low)	512位（低）
+GFxUI/RadioScanner/EncStrengthMedium	GFxUI/RadioScanner		1024 bit (medium)	1024位（中）
+GFxUI/RadioScanner/EncStrengthMilitary	GFxUI/RadioScanner		4096 bit (military grade)	4096位（军用级）
+GFxUI/RadioScanner/EncTypeMorse	GFxUI/RadioScanner		Morse code	摩尔斯电码
+GFxUI/RadioScanner/EncTypeNone	GFxUI/RadioScanner		None	无
+GFxUI/RadioScanner/EncTypePGP	GFxUI/RadioScanner		PGP	PGP
+GFxUI/RadioScanner/EncTypeRSA	GFxUI/RadioScanner		RSA	RSA
+GFxUI/RadioScanner/EncryptedDataAccess	GFxUI/RadioScanner		Accessing Broadcast Keys	正在访问广播密钥
+GFxUI/RadioScanner/EncryptedDataCard	GFxUI/RadioScanner		Encrypted Data Chip	加密数据芯片
+GFxUI/RadioScanner/Incomplete	GFxUI/RadioScanner		Incomplete	未完成
+GFxUI/RadioScanner/InterceptActive	GFxUI/RadioScanner		Active Intercept Engaged	已启用主动截取
+GFxUI/RadioScanner/InterceptActiveDescription	GFxUI/RadioScanner		Key broadcasts on this frequency will be automatically intercepted.	将自动截取此频率上的重要广播。
+GFxUI/RadioScanner/NoCarrier	GFxUI/RadioScanner		No Carrier Wave	无载波
+GFxUI/RadioScanner/NoSignal	GFxUI/RadioScanner		NO SIGNAL	无信号
+GFxUI/RadioScanner/NoStation	GFxUI/RadioScanner		No signal detected	未检测到信号
+GFxUI/RadioScanner/None	GFxUI/RadioScanner		None	无
+GFxUI/RadioScanner/Radio1	GFxUI/RadioScanner		Station Feed 1	电台信号源1
+GFxUI/RadioScanner/Radio2	GFxUI/RadioScanner		Station Feed 2	电台信号源2
+GFxUI/RadioScanner/Radio3	GFxUI/RadioScanner		Station Feed 3	电台信号源3
+GFxUI/RadioScanner/ResolvedSignal	GFxUI/RadioScanner		Resolved signal	已解析的信号
+GFxUI/RadioScanner/Scanning	GFxUI/RadioScanner		Scanning frequency...	正在扫描频率……
+GFxUI/RadioScanner/SignalDetected	GFxUI/RadioScanner		NEW SIGNAL DETECTED	检测到新信号
+GFxUI/RadioScanner/SignalStrength	GFxUI/RadioScanner		Signal Strength	信号强度
+GFxUI/RadioScanner/StationName_Coordinates	GFxUI/RadioScanner		UNIDENTIFIED BROADCAST	来源不明的广播
+GFxUI/RadioScanner/StationName_Countdown	GFxUI/RadioScanner		UNIDENTIFIED COUNTDOWN	来源不明的倒计时
+GFxUI/RadioScanner/StationName_ForeignSOS	GFxUI/RadioScanner		UNIDENTIFIED BROADCAST	来源不明的广播
+GFxUI/RadioScanner/StationName_GothamFM	GFxUI/RadioScanner		GOTHAM FM	哥谭调频
+GFxUI/RadioScanner/StationName_HugoStrange	GFxUI/RadioScanner		UNIDENTIFIED BROADCAST	来源不明的广播
+GFxUI/RadioScanner/StationName_IncomingComms	GFxUI/RadioScanner		Incoming Comms	收到通讯
+GFxUI/RadioScanner/StationName_JokerPhone	GFxUI/RadioScanner		INCOMING CALL	来电
+GFxUI/RadioScanner/StationName_JokerSniperFrequency	GFxUI/RadioScanner		JOKER BROADCAST	小丑广播
+GFxUI/RadioScanner/StationName_MorseCode	GFxUI/RadioScanner		UNIDENTIFIED BROADCAST	来源不明的广播
+GFxUI/RadioScanner/StationName_Police	GFxUI/RadioScanner		GCPD DISPATCH	GCPD调度中心
+GFxUI/RadioScanner/StationName_Puffin-Zero	GFxUI/RadioScanner		PUFFIN ZERO	海雀零号
+GFxUI/RadioScanner/StationName_Riddler_Station_00	GFxUI/RadioScanner		RIDDLER BROADCAST	谜语人广播
+GFxUI/RadioScanner/StationName_Riddler_Station_01	GFxUI/RadioScanner		RIDDLER BROADCAST	谜语人广播
+GFxUI/RadioScanner/StationName_Riddler_Station_02	GFxUI/RadioScanner		RIDDLER BROADCAST	谜语人广播
+GFxUI/RadioScanner/StationName_Riddler_Station_03	GFxUI/RadioScanner		RIDDLER BROADCAST	谜语人广播
+GFxUI/RadioScanner/StationName_Riddler_Station_04	GFxUI/RadioScanner		RIDDLER BROADCAST	谜语人广播
+GFxUI/RadioScanner/StationName_Scarecrow01	GFxUI/RadioScanner		UNKNOWN SOURCE	未知来源
+GFxUI/RadioScanner/StationName_Scarecrow02	GFxUI/RadioScanner		UNKNOWN SOURCE	未知来源
+GFxUI/RadioScanner/StationName_Scarecrow03	GFxUI/RadioScanner		UNKNOWN SOURCE	未知来源
+GFxUI/RadioScanner/StationName_TygerEncryptedFrequency	GFxUI/RadioScanner		TYGER COMMUNICATIONS	TYGER通讯
+GFxUI/RadioScanner/StationName_VerticalSliceRiddler	GFxUI/RadioScanner		RIDDLER BROADCAST	谜语人广播
+GFxUI/RadioScanner/TitleEncStrength	GFxUI/RadioScanner		Encryption Strength:	加密强度：
+GFxUI/RadioScanner/TitleEncType	GFxUI/RadioScanner		Encryption Type:	加密类型：
+GFxUI/RadioScanner/TitleTransType	GFxUI/RadioScanner		Transmitter:	发射源：
+GFxUI/RadioScanner/TransTypeFM	GFxUI/RadioScanner		FM radio	调频广播
+GFxUI/RadioScanner/TransTypeLowOrbit	GFxUI/RadioScanner		Low Earth orbit	近地轨道
+GFxUI/RadioScanner/TransTypeMicrowave	GFxUI/RadioScanner		Microwave	微波
+GFxUI/RadioScanner/TransTypeSatellite	GFxUI/RadioScanner		Satellite	卫星
+GFxUI/RadioScanner/TransTypeShortwave	GFxUI/RadioScanner		Shortwave	短波
+GFxUI/RadioScanner/TransTypeTerrestrial	GFxUI/RadioScanner		Terrestrial	地面
+GFxUI/RadioScanner/Unknown	GFxUI/RadioScanner		Unknown	未知
+GFxUI/RadioScanner/VoiceRecognition	GFxUI/RadioScanner		Voice Recognition:	声音识别：
+GFxUI/Tracking/AirwavesSaturated1	GFxUI/Tracking		AIRWAVES	电波
+GFxUI/Tracking/AirwavesSaturated2	GFxUI/Tracking		SATURATED	已饱和
+GFxUI/Tracking/BroadcastIntercept	GFxUI/Tracking		Broadcast Intercepted	已截获广播
+GFxUI/Tracking/CannotLocalise	GFxUI/Tracking		CANNOT LOCALISE	无法定位
+GFxUI/Tracking/ClimateAnalyser	GFxUI/Tracking		Climate Analyzer	气候分析仪
+GFxUI/Tracking/LocalSurveillance	GFxUI/Tracking		Local Surveillance	本地监听
+GFxUI/Tracking/LostBugSignal	GFxUI/Tracking		CONNECTION INTERRUPTED	连接中断
+GFxUI/Tracking/Max	GFxUI/Tracking		MAX	最大
+GFxUI/Tracking/Min	GFxUI/Tracking		MIN	最小
+GFxUI/Tracking/NoSignal	GFxUI/Tracking		NO SIGNAL	无信号
+GFxUI/Tracking/Range	GFxUI/Tracking		Range:	范围：
+GFxUI/Tracking/SurveillanceAlert	GFxUI/Tracking		Surveillance Alert	监视警报
+GFxUI/Tracking/TrackingJammerTowers	GFxUI/Tracking		Disruptor Signal Tracker	干扰器信号追踪器
+GFxUI/Tracking/TrackingJokerRadio	GFxUI/Tracking		Joker Radio Signal Strength	小丑无线电信号强度
+GFxUI/Tracking/ZsaszPhone	GFxUI/Tracking		Ringing Phone Detected	检测到响铃的电话
+GFxUI/UI_MiscMovies/BroadcastJammerOff	GFxUI/UI_MiscMovies		Radio Broadcasts Resume	无线电广播已恢复
+GFxUI/UI_MiscMovies/BroadcastJammerOn	GFxUI/UI_MiscMovies		Jamming Radio Broadcasts	正在干扰无线电广播
+GFxUI/UI_MiscMovies/HQFilterbody	GFxUI/UI_MiscMovies		Exclude matches not containing chlorophyll	排除不含叶绿素的匹配结果
+GFxUI/UI_MiscMovies/HQFiltermain	GFxUI/UI_MiscMovies		Modifying fingerprint filter	正在调整指纹筛选条件
+GFxUI/UI_MiscMovies/IceDensityMeter	GFxUI/UI_MiscMovies		Ice Density Meter	冰密度仪
+GFxUI/UI_MiscMovies/JammerSignalError	GFxUI/UI_MiscMovies		Lost Connection	连接丢失
+GFxUI/UI_MiscMovies/JammerSignalError2	GFxUI/UI_MiscMovies		No data available	无可用数据
+GFxUI/UI_MiscMovies/JammerSignalStrength	GFxUI/UI_MiscMovies		Jammer Signal Strength	干扰信号强度
+GFxUI/UI_MiscMovies/YoungFilterbody	GFxUI/UI_MiscMovies		Exclude matches older than 60 minutes based on degradation	根据降解程度，排除超过60分钟的匹配结果
+GFxUI/UI_MiscMovies/YoungFiltermain	GFxUI/UI_MiscMovies		Modifying fingerprint filter	正在调整指纹筛选条件
+GFxUI/Zsasz/CasefileFeed	GFxUI/Zsasz		Casefile Feed	案件档案传输
+GFxUI/Zsasz/CellularRelayScan	GFxUI/Zsasz		Scanning for cellular relays...	正在扫描蜂窝中继站……
+GFxUI/Zsasz/CompletedMessage	GFxUI/Zsasz		Signal Triangulation Complete \n Signal Location Identified	信号三角定位完成 \n 已确定信号位置
+GFxUI/Zsasz/ConnectToTelecoms	GFxUI/Zsasz		Accessing Arkham City telecommunications grid...	正在访问阿卡姆之城电信网络……
+GFxUI/Zsasz/ConnectingToBatcomputer	GFxUI/Zsasz		Connecting to Batcomputer...	正在连接蝙蝠电脑……
+GFxUI/Zsasz/FeedLastLocationInfo	GFxUI/Zsasz		Arkham City inmate\nIndefinite Incarceration\nNo parole hearings permitted\nNo appeals permitted	阿卡姆之城囚犯\n无限期监禁\n不得申请假释听证\n不得上诉
+GFxUI/Zsasz/FeedLastLocationTitle	GFxUI/Zsasz		Legal status	法律状态
+GFxUI/Zsasz/FeedModusOperandiInfo	GFxUI/Zsasz		- Sociopath with no regard for\n human life.\n- No pattern of killing, making\n him difficult to track.\n- Compulsive need to kill others.	- 反社会者，完全漠视\n 人命。\n- 杀人没有规律，\n 因此难以追踪。\n- 有杀人的强迫性冲动。
+GFxUI/Zsasz/FeedModusOperandiTitle	GFxUI/Zsasz		Modus Operandi	作案手法
+GFxUI/Zsasz/FeedPhone0Info	GFxUI/Zsasz		Location: 892,1083\nTime since last activity: 2.2 hours.\nLast call duration: 1.7 minutes.	位置：892,1083\n距上次活动：2.2小时。\n上次通话时长：1.7分钟。
+GFxUI/Zsasz/FeedPhone10Info	GFxUI/Zsasz		Location: \nTime since last activity: 3.4 hours.\nLast call duration: 1.35 minutes.	位置：\n距上次活动：3.4小时。\n上次通话时长：1.35分钟。
+GFxUI/Zsasz/FeedPhone11Info	GFxUI/Zsasz		Location: 1111,279\nTime since last activity: 3.9 hours.\nLast call duration: 3.99 minutes.	位置：1111,279\n距上次活动：3.9小时。\n上次通话时长：3.99分钟。
+GFxUI/Zsasz/FeedPhone12Info	GFxUI/Zsasz		Location: 572,856\nTime since last activity: 2 hours.\nLast call duration: 7 minutes.	位置：572,856\n距上次活动：2小时。\n上次通话时长：7分钟。
+GFxUI/Zsasz/FeedPhone13Info	GFxUI/Zsasz		Location: 1286,237\nTime since last activity: 6 hours.\nLast call duration: 2.82 minutes.	位置：1286,237\n距上次活动：6小时。\n上次通话时长：2.82分钟。
+GFxUI/Zsasz/FeedPhone14Info	GFxUI/Zsasz		Location: 755,954\nTime since last activity: 1.6 hours.\nLast call duration: 1.63 minutes.	位置：755,954\n距上次活动：1.6小时。\n上次通话时长：1.63分钟。
+GFxUI/Zsasz/FeedPhone15Info	GFxUI/Zsasz		Location: 281,282\nTime since last activity: 2.4 hours.\nLast call duration: 4.4 minutes.	位置：281,282\n距上次活动：2.4小时。\n上次通话时长：4.4分钟。
+GFxUI/Zsasz/FeedPhone1Info	GFxUI/Zsasz		Location: 1499,377\nTime since last activity: 2.7 hours.\nLast call duration: 1.9 minutes.	位置：1499,377\n距上次活动：2.7小时。\n上次通话时长：1.9分钟。
+GFxUI/Zsasz/FeedPhone2Info	GFxUI/Zsasz		Location: 411,488\nTime since last activity: 5.02 hours.\nLast call duration: 2.09 minutes.	位置：411,488\n距上次活动：5.02小时。\n上次通话时长：2.09分钟。
+GFxUI/Zsasz/FeedPhone3Info	GFxUI/Zsasz		Location: 499,058\nTime since last activity: 5.85 hours.\nLast call duration: 4.5 minutes.	位置：499,058\n距上次活动：5.85小时。\n上次通话时长：4.5分钟。
+GFxUI/Zsasz/FeedPhone4Info	GFxUI/Zsasz		Location: 455,736\nTime since last activity: 1.3 hours.\nLast call duration: 2.4 minutes.	位置：455,736\n距上次活动：1.3小时。\n上次通话时长：2.4分钟。
+GFxUI/Zsasz/FeedPhone5Info	GFxUI/Zsasz		Location: 1010,828\nTime since last activity: 3 hours.\nLast call duration: 1.54 minutes.	位置：1010,828\n距上次活动：3小时。\n上次通话时长：1.54分钟。
+GFxUI/Zsasz/FeedPhone6Info	GFxUI/Zsasz		Location: 111,309\nTime since last activity: 9 hours.\nLast call duration: 1.99 minutes.	位置：111,309\n距上次活动：9小时。\n上次通话时长：1.99分钟。
+GFxUI/Zsasz/FeedPhone7Info	GFxUI/Zsasz		Location: 1221,987\nTime since last activity: 5.5 hours.\nLast call duration: 6.3 minutes.	位置：1221,987\n距上次活动：5.5小时。\n上次通话时长：6.3分钟。
+GFxUI/Zsasz/FeedPhone8Info	GFxUI/Zsasz		Location: 1221,986\nTime since last activity: 4.76 hours.\nLast call duration: 2 minutes.	位置：1221,986\n距上次活动：4.76小时。\n上次通话时长：2分钟。
+GFxUI/Zsasz/FeedPhone9Info	GFxUI/Zsasz		Location: 1371,291\nTime since last activity: 1.83 hours.\nLast call duration: 0.33 minutes.	位置：1371,291\n距上次活动：1.83小时。\n上次通话时长：0.33分钟。
+GFxUI/Zsasz/FeedRelayInfo	GFxUI/Zsasz		Standard cellular relay stations.\nProperty of Gotham Telecommunications.\nSignal provenance falsified.	标准蜂窝中继站。\n哥谭电信公司所有。\n信号来源系伪造。
+GFxUI/Zsasz/FeedRelayTitle	GFxUI/Zsasz		Cellular relays	蜂窝中继站
+GFxUI/Zsasz/FeedVictim1Info	GFxUI/Zsasz		Attempted Murder: Dr. S Cassidy\nZsasz broke free from Arkham Asylum and followed his psychiatrist back to her apartment to torture and kill her. I was able to save the doctor and return Zsasz to the asylum.	谋杀未遂：S·卡西迪医生\n萨斯逃出阿卡姆疯人院，尾随他的精神科医生回到公寓，要折磨并杀死她。我救下了医生，把萨斯送回了疯人院。
+GFxUI/Zsasz/FeedVictim1Title	GFxUI/Zsasz		Recent Activity 4-20	近期活动 4-20
+GFxUI/Zsasz/FeedVictim2Info	GFxUI/Zsasz		1st Degree Murder: Mr. A Rowse\nThe victim was found in an alleyway to the west of Gotham. Forensic evidence shows that he was held from behind and repeatedly stabbed using a serrated blade.	一级谋杀：A·罗斯先生\n受害者在哥谭西边的一条小巷里被发现。取证结果显示，有人从背后抓住他，用锯齿刀反复捅刺。
+GFxUI/Zsasz/FeedVictim2Title	GFxUI/Zsasz		Recent Activity 2-12	近期活动 2-12
+GFxUI/Zsasz/FeedVictim3Info	GFxUI/Zsasz		1st Degree Murder: Mr. J Carpenter\nZsasz forced this aspiring artist to create paintings detailing the most depraved acts of violence he could imagine before slicing his throat and leaving him to die.	一级谋杀：J·卡彭特先生\n萨斯强迫这位有抱负的画家，把他能想象到的最堕落的暴力行为画成画，然后割开他的喉咙，任他死去。
+GFxUI/Zsasz/FeedVictim3Title	GFxUI/Zsasz		Recent Activity 1-27	近期活动 1-27
+GFxUI/Zsasz/FeedVictorInfo	GFxUI/Zsasz		"Age: 37\nWeight: 150 lb\nHeight: 5' 8""\nHair: None (formerly blonde)\nBirth place: Gotham City\nRisk: EXTREME"	年龄：37\n体重：150磅\n身高：5英尺8英寸\n发色：无（以前是金色）\n出生地：哥谭市\n危险等级：极高
+GFxUI/Zsasz/FeedVictorTitle	GFxUI/Zsasz		Victor Zsasz	维克多·萨斯
+GFxUI/Zsasz/FilterByProfile	GFxUI/Zsasz		Filtering recent criminal activity...	正在筛选近期犯罪活动……
+GFxUI/Zsasz/HangUp	GFxUI/Zsasz		Hang up	挂断
+GFxUI/Zsasz/InPosition	GFxUI/Zsasz		Initializing infrastructure scan...	正在初始化基础设施扫描……
+GFxUI/Zsasz/InitCasefileFeed	GFxUI/Zsasz		Initiating casefile feed...	正在启动案件档案传输……
+GFxUI/Zsasz/InitManualTriangulation	GFxUI/Zsasz		Initiating manual signal triangulation...	正在启动手动信号三角定位……
+GFxUI/Zsasz/InitSignalTriangulation	GFxUI/Zsasz		Initiating automatic signal triangulation...	正在启动自动信号三角定位……
+GFxUI/Zsasz/Instructions	GFxUI/Zsasz		Use the WayneTech satellite to triangulate Zsasz' position.	用韦恩科技卫星对萨斯的位置进行三角定位。
+GFxUI/Zsasz/Interpolating	GFxUI/Zsasz		Automatic interpolation...	自动插值……
+GFxUI/Zsasz/LeftStickControl	GFxUI/Zsasz		Track signal	追踪信号
+GFxUI/Zsasz/LostSignal	GFxUI/Zsasz		SIGNAL LOST	信号丢失
+GFxUI/Zsasz/MissingPersonsReports	GFxUI/Zsasz		Accessing Casefile history...	正在访问案件档案记录……
+GFxUI/Zsasz/PrepareTriangulation	GFxUI/Zsasz		Initializing triangulation grid...	正在初始化三角定位网格……
+GFxUI/Zsasz/ProgressBar	GFxUI/Zsasz		Triangulation Progress	三角定位进度
+GFxUI/Zsasz/ReadyToTrace	GFxUI/Zsasz		Triangulation grid initialized.	三角定位网格已初始化。
+GFxUI/Zsasz/ReconnectToBegin	GFxUI/Zsasz		Re-establish connection to begin triangulation.	重新建立连接，即可开始三角定位。
+GFxUI/Zsasz/Rerouting	GFxUI/Zsasz		Rerouting satellite...	正在调整卫星路径……
+GFxUI/Zsasz/RingingPhoneIdentified	GFxUI/Zsasz		Ringing phone identified.	已识别响铃的电话。
+GFxUI/Zsasz/ScanComplete	GFxUI/Zsasz		Scan complete.	扫描完成。
+GFxUI/Zsasz/TelephoneScan	GFxUI/Zsasz		Scanning for public telephones...	正在扫描公用电话……
+GFxUI/Zsasz/TracingCall	GFxUI/Zsasz		TRACING CALL	正在追踪通话
+SEQUENCE/CH3_MUSEUM_A1_BM_FREEZESUIT/06	SEQUENCE/CH3_MUSEUM_A1_BM_FREEZESUIT		COOLANT SUBSYSTEM	冷却子系统
+SEQUENCE/CH3_MUSEUM_A1_BM_FREEZESUIT/07	SEQUENCE/CH3_MUSEUM_A1_BM_FREEZESUIT		SERVO CONTROL UNIT	伺服控制单元
+SEQUENCE/CH3_MUSEUM_A1_BM_FREEZESUIT/08	SEQUENCE/CH3_MUSEUM_A1_BM_FREEZESUIT		MAIN PROCESSING UNIT	主处理单元

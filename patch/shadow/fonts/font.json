@@ -1,0 +1,59 @@
+{
+ "asset": {
+  "m_AtlasPopulationMode": 0,
+  "m_AtlasTextureIndex": 0,
+  "m_IsMultiAtlasTexturesEnabled": 0,
+  "m_AtlasWidth": 4096,
+  "m_AtlasHeight": 4096,
+  "m_AtlasPadding": 9,
+  "m_AtlasRenderMode": 4165
+ },
+ "face": {
+  "MPLUS1-SemiBold SDF": {
+   "m_FaceIndex": 0,
+   "m_FamilyName": "M PLUS 1",
+   "m_StyleName": "SemiBold",
+   "m_PointSize": 30,
+   "m_Scale": 1.0,
+   "m_UnitsPerEM": 1000,
+   "m_LineHeight": 45.0,
+   "m_AscentLine": 26.400001525878906,
+   "m_CapLine": 23.0,
+   "m_MeanLine": 17.0,
+   "m_Baseline": 0.0,
+   "m_DescentLine": -3.6000001430511475,
+   "m_SuperscriptOffset": 26.400001525878906,
+   "m_SuperscriptSize": 0.5,
+   "m_SubscriptOffset": -3.6000001430511475,
+   "m_SubscriptSize": 0.5,
+   "m_UnderlineOffset": -4.5,
+   "m_UnderlineThickness": 1.5,
+   "m_StrikethroughOffset": 6.800000190734863,
+   "m_StrikethroughThickness": 1.5,
+   "m_TabWidth": 7.0
+  },
+  "NotoSansKR-Bold SDF": {
+   "m_FaceIndex": 0,
+   "m_FamilyName": "Noto Sans KR",
+   "m_StyleName": "Bold",
+   "m_PointSize": 30,
+   "m_Scale": 1.0,
+   "m_UnitsPerEM": 1000,
+   "m_LineHeight": 45.0,
+   "m_AscentLine": 26.400001525878906,
+   "m_CapLine": 23.0,
+   "m_MeanLine": 17.0,
+   "m_Baseline": 0.0,
+   "m_DescentLine": -3.6000001430511475,
+   "m_SuperscriptOffset": 26.400001525878906,
+   "m_SuperscriptSize": 0.5,
+   "m_SubscriptOffset": -3.6000001430511475,
+   "m_SubscriptSize": 0.5,
+   "m_UnderlineOffset": -4.5,
+   "m_UnderlineThickness": 1.5,
+   "m_StrikethroughOffset": 6.800000190734863,
+   "m_StrikethroughThickness": 1.5,
+   "m_TabWidth": 7.0
+  }
+ }
+}

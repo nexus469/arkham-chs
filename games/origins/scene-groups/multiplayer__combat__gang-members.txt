@@ -1,0 +1,33 @@
+# 联机帮派成员喊话页的排法
+cut SpeechDatabase_
+= 发现和碰上 | 每句独立，同一事件由多个声音分别录制数种说法。
+== 发现目标
+发现敌人、头目或英雄: spot_*
+发现蝙蝠侠、罗宾: see_thug*
+疑似有动静: suspicious_*
+== 发现东西
+发现装备: seeitem_*
+可疑的东西: suspiciousitem_*
+拆除与识破: neutralizeitem_*
+= 攻击与受击 | 每句独立。
+== 亲自出手
+取得首杀: bb1stkill_*
+击杀通报: killed_*
+处决: execute_*
+误伤同伴后道歉: sorry_*
+投掷手榴弹: grenade_*
+补充弹药: ammo_*
+被蝙蝠镖击中: batarang_*
+哼声: grunt_*
+== 占领控制点
+正在占领: capturing_*
+已占领: captured_*
+= 发现别人倒下 | 每句独立。
+== 头目与英雄
+头目亲自出手: boss_*
+己方头目倒下: herokill_*
+头目击杀英雄: kill_*
+敌方击杀头目或英雄: theykill_*
+== 击杀通报
+己方成员被英雄击杀: friendkilled_*
+目击击杀: witness_*

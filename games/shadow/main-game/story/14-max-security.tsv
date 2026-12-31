@@ -1,0 +1,374 @@
+id	scene	speaker	en	zh
+D1_GEN_HeadToBed_LaserCutterNudge_MATCH_010	溜出牢房/D1_GEN_HeadToBed_LaserCutterNudge	马龙	Not now.	现在不行。
+D1_GEN_HeadToBed_LaserCutterNudge_MATCH_020	溜出牢房/D1_GEN_HeadToBed_LaserCutterNudge	马龙	I'll wait until nightfall.	我等天黑再说。
+D1_GEN_HeadToBed_LaserCutterNudge_MATCH_030	溜出牢房/D1_GEN_HeadToBed_LaserCutterNudge	马龙	This can wait until lights out. I'll grab some shuteye for now.	这事可以等到熄灯之后。我先睡一会。
+D1_GEN_HeadToBed_MATCH_010	溜出牢房/D1_GEN_HeadToBed	马龙	I can head to the Batcave after lights out. I'll lay down until then.	熄灯之后，我就能去蝙蝠洞。我先躺一会吧。
+D1_GEN_HeadToBed_Nudge_MATCH_010	溜出牢房/D1_GEN_HeadToBed_Nudge	马龙	I'll head to the Batcave after nightfall. I'll rest until then.	天黑之后我再去蝙蝠洞。在那之前我先休息。
+D1_GEN_HeadToBed_Nudge_MATCH_020	溜出牢房/D1_GEN_HeadToBed_Nudge	马龙	Better get rest while I can. It'll be nightfall soon, then the real work begins.	我能休息就休息吧。天很快就黑了，到时候真正的活才开始。
+D1_GEN_HeadToBed_Nudge_MATCH_030	溜出牢房/D1_GEN_HeadToBed_Nudge	马龙	I'll get some shut eye. I can go to the Batcave after dark.	我睡一会。天黑之后我就能去蝙蝠洞了。
+D1_GEN_HeadBackToCell_DoorsClose_TRACE_010	溜出牢房/D1_GEN_HeadBackToCell_DoorsClose	TYGER守卫	Close and lock all cell doors on Block B!	关闭并锁上B区所有牢门！
+D1_YRD_StairGuardDialog_PEARS_030	溜出牢房/D1_YRD_StairGuardDialog	狱警皮尔逊	Made it back in one piece, huh?	完完整整地回来了啊？
+D1_YRD_StairGuardDialog_PEARS_040	溜出牢房/D1_YRD_StairGuardDialog	狱警皮尔逊	Back to your cell. This ain't no garden party.	回你的牢房去。这可不是什么游园会。
+N1_GEN_EscapeTheCell_Intro_MATCH_010	溜出牢房/N1_GEN_EscapeTheCell_Intro	马龙	Everyone's asleep.	大家都睡了。
+N1_GEN_EscapeTheCell_Intro_MATCH_020	溜出牢房/N1_GEN_EscapeTheCell_Intro	马龙	Time to see what Alfred left me.	该看看阿尔弗雷德给我留了什么。
+N1_GEN_MatchesEscapeTools_MATCH_010	溜出牢房/N1_GEN_MatchesEscapeTools	马龙	"""Dear Mr. Malone."""	“亲爱的马龙先生。”
+N1_GEN_MatchesEscapeTools_MATCH_020	溜出牢房/N1_GEN_MatchesEscapeTools	马龙	This'll get me through the window.	靠这个我就能从窗户出去。
+N1_GEN_MatchesEscapeTools_MATCH_040	溜出牢房/N1_GEN_MatchesEscapeTools	马龙	Now for some fresh air.	该去透透气了。
+N1_GEN_MatchesEscapeTools_MATCH_050	溜出牢房/N1_GEN_MatchesEscapeTools	马龙	Hm. I'll need to cut through the bars.	嗯。我得把栏杆切开。
+N1_GEN_EscapeTheCell_LaserCutterNudge_MATCH_010	溜出牢房/N1_GEN_EscapeTheCell_LaserCutterNudge	马龙	"Time to open that ""care package."""	该打开那个“爱心包裹”了。
+N1_GEN_EscapeTheCell_LaserCutterNudge_MATCH_020	溜出牢房/N1_GEN_EscapeTheCell_LaserCutterNudge	马龙	Gotta get out through the window.	得从窗户出去。
+N1_GEN_EscapeTheCell_LaserCutterNudge_MATCH_030	溜出牢房/N1_GEN_EscapeTheCell_LaserCutterNudge	马龙	I'll use the Laser Cutter to cut through the bars.	我用激光切割器把栏杆切开。
+N1_GEN_EscapeTheCell_LaserCutterOnDoor_MATCH_010	溜出牢房/N1_GEN_EscapeTheCell_LaserCutterOnDoor	马龙	I got no business out there.	外面没我的事。
+N1_GEN_EscapeTheCell_LaserCutterOnRandom_MATCH_010	溜出牢房/N1_GEN_EscapeTheCell_LaserCutterOnRandom	马龙	Ain't gonna burn this place down.	我可没打算把这里烧了。
+N1_GEN_EscapeTheCell_LaserCutterOnRandom_MATCH_020	溜出牢房/N1_GEN_EscapeTheCell_LaserCutterOnRandom	马龙	Time to break through the window bars.	该切断窗户的栏杆了。
+N1_GEN_EscapeTheCell_LaserCutterGuidanceA_MATCH_010	溜出牢房/N1_GEN_EscapeTheCell_LaserCutterGuidanceA	马龙	Removing all the bars will blow my cover. Gotta be discrete.	把栏杆全拆了，我的伪装就露馅了。得小心点。
+N1_GEN_EscapeTheCell_LaserCutterGuidanceB_MATCH_010	溜出牢房/N1_GEN_EscapeTheCell_LaserCutterGuidanceB	马龙	If I cut at the bottom, the bars will open on their hinge at the top.	我只切断底部，栏杆就能绕着顶上的铰链打开。
+N1_GEN_EscapeTheCell_LaserCutterGuidanceC_MATCH_010	溜出牢房/N1_GEN_EscapeTheCell_LaserCutterGuidanceC	马龙	The bars look weak at their weld points on the bottom.	栏杆底部的焊点看起来不结实。
+N1_GEN_EscapeTheCell_LaserCutterGuidanceD_MATCH_010	溜出牢房/N1_GEN_EscapeTheCell_LaserCutterGuidanceD	马龙	I'll use the Laser Cutter on the bars' weak points at the bottom.	我用激光切割器切栏杆底部的薄弱点。
+N1_GEN_EscapeTheCell_LaserCutterProgress_MATCH_010	溜出牢房/N1_GEN_EscapeTheCell_LaserCutterProgress	马龙	That's one.	一根了。
+N1_GEN_EscapeTheCell_LaserCutterProgress_MATCH_020	溜出牢房/N1_GEN_EscapeTheCell_LaserCutterProgress	马龙	Two gets the job done.	两根就够了。
+N1_GEN_EscapeTheCell_LaserCutterProgress_MATCH_030	溜出牢房/N1_GEN_EscapeTheCell_LaserCutterProgress	马龙	Dead.	没电了。
+N1_GEN_EscapeTheCell_Noisy_DONGN_010	溜出牢房/N1_GEN_EscapeTheCell_Noisy	唐尼根	Quiet, or my fist'll be your wake-up call in the mornin'.	小声点，不然明早叫醒你的就是我的拳头。
+N1_GEN_EscapeTheCell_WindowGuide_MATCH_010	溜出牢房/N1_GEN_EscapeTheCell_WindowGuide	马龙	The bars should open at the top hinge.	栏杆应该能从顶上的铰链打开。
+N1_GEN_EscapeTheCell_WindowGuide_MATCH_020	溜出牢房/N1_GEN_EscapeTheCell_WindowGuide	马龙	I'll lift from the bottom to open the bars.	我从底下往上抬，把栏杆打开。
+N1_GEN_EscapeTheCell_FreshAir_MATCH_020	溜出牢房/N1_GEN_EscapeTheCell_FreshAir	马龙	Windy.	风真大。
+N1_GEN_CellBlockEavesdropping_WeskerAndDonnegan_WESKR_010	溜出牢房/N1_GEN_CellBlockEavesdropping_WeskerAndDonnegan	阿诺德·韦斯克	Donnegan. Where did Woody come from?	唐尼根。伍迪是从哪来的？
+N1_GEN_CellBlockEavesdropping_WeskerAndDonnegan_DONGN_020	溜出牢房/N1_GEN_CellBlockEavesdropping_WeskerAndDonnegan	唐尼根	Long time ago, there was an old tree near Death Row for hangin' folks.	很久以前，死囚区附近有棵老树，专门用来吊死人。
+N1_GEN_CellBlockEavesdropping_WeskerAndDonnegan_DONGN_030	溜出牢房/N1_GEN_CellBlockEavesdropping_WeskerAndDonnegan	唐尼根	One day it got struck by lightning. I managed to save some of the wood from the incinerator and put together Woody here.	有一天它被雷劈了。我从焚化炉里抢下一些木头，做成了这个伍迪。
+N1_GEN_CellBlockEavesdropping_WeskerAndDonnegan_WESKR_040	溜出牢房/N1_GEN_CellBlockEavesdropping_WeskerAndDonnegan	阿诺德·韦斯克	I don't remember where I came from. I remember pieces. An albatross...?	我不记得自己是从哪来的。我只记得一些片段。一只信天翁……？
+N1_GEN_CellBlockEavesdropping_WeskerAndDonnegan_DONGN_050	溜出牢房/N1_GEN_CellBlockEavesdropping_WeskerAndDonnegan	唐尼根	Riiight. I'm gonna get some shut eye.	行——吧。我要睡一会了。
+N1_GEN_CellBlockEavesdropping_WeskerAndDonnegan_WOODY_060	溜出牢房/N1_GEN_CellBlockEavesdropping_WeskerAndDonnegan	伍迪（韦斯克的木偶）	Let him talk.	让他说。
+N1_GEN_CellBlockEavesdropping_WeskerAndDonnegan_WESKR_070	溜出牢房/N1_GEN_CellBlockEavesdropping_WeskerAndDonnegan	阿诺德·韦斯克	Huh?	嗯？
+N1_GEN_CellBlockEavesdropping_WeskerAndDonnegan_DONGN_080	溜出牢房/N1_GEN_CellBlockEavesdropping_WeskerAndDonnegan	唐尼根	I uh...I could swear this thing's possessed sometimes. Let's hit the sack huh?	我，呃……有时候我真觉得这东西中邪了。咱们睡吧，好不好？
+N1_GEN_CellBlockEavesdropping_Richard_RCHRD_010	溜出牢房/N1_GEN_CellBlockEavesdropping_Richard	理查德	Sure wish I'd seen that fight in The Cage.	我真想看看铁笼里那场架。
+N1_GEN_CellBlockEavesdropping_TelemanAndJames_TELEM_010	溜出牢房/N1_GEN_CellBlockEavesdropping_TelemanAndJames	泰勒曼	Never seen someone take a punch from Turner and keep standing.	从没见过有人挨了特纳一拳还站得住。
+N1_GEN_CellBlockEavesdropping_TelemanAndJames_JAMES_020	溜出牢房/N1_GEN_CellBlockEavesdropping_TelemanAndJames	詹姆斯	Only seen two. This new guy and the Bat when he rolled through last time.	我只见过两个。这个新来的，还有上次闯进来的那只蝙蝠。
+N1_BAT_GetToTheBatcave_Waterslide_MATCH_010	黑门监狱下的蝙蝠洞/N1_BAT_GetToTheBatcave_Waterslide	马龙	Looks like a safe landing down there.	看来下面可以安全落地。
+N1_BAT_GetToTheBatcave_Waterslide_MATCH_020	黑门监狱下的蝙蝠洞/N1_BAT_GetToTheBatcave_Waterslide	马龙	But a one-way trip.	不过，下去就回不来了。
+N1_BAT_GetToTheBatcave_Waterslide_MATCH_040	黑门监狱下的蝙蝠洞/N1_BAT_GetToTheBatcave_Waterslide	马龙	"Gotta get outta these clothes. ""Matches"" don't work when they're wet."	得把这身衣服换掉。“火柴”湿了可就不管用了。
+N1_BAT_GetToTheBatcave_Elevator_MATCH_010	黑门监狱下的蝙蝠洞/N1_BAT_GetToTheBatcave_Elevator	马龙	Some kinda gibbet.	像是个绞刑笼。
+N1_BAT_GetToTheBatcave_Elevator_MATCH_020	黑门监狱下的蝙蝠洞/N1_BAT_GetToTheBatcave_Elevator	马龙	Hm.	嗯。
+N1_BAT_GetToTheBatcave_Elevator_MATCH_030	黑门监狱下的蝙蝠洞/N1_BAT_GetToTheBatcave_Elevator	马龙	Even if you break out, this place tries to jail ya.	就算你逃出去，这地方也想把你关起来。
+N1_BAT_GetToTheBatcave_Elevator_MATCH_040	黑门监狱下的蝙蝠洞/N1_BAT_GetToTheBatcave_Elevator	马龙	Back where I started.	我又回到原点了。
+N1_BAT_GetToTheBatcave_Elevator_MATCH_050	黑门监狱下的蝙蝠洞/N1_BAT_GetToTheBatcave_Elevator	马龙	Better go back down.	还是回下面去吧。
+N1_BAT_AlfredGreeting_ALFRD_010	黑门监狱下的蝙蝠洞/N1_BAT_AlfredGreeting	阿尔弗雷德	Welcome to your cave away from cave, Sir.	欢迎来到您的洞外之洞，先生。
+N1_BAT_AlfredGreeting_ALFRD_020	黑门监狱下的蝙蝠洞/N1_BAT_AlfredGreeting	阿尔弗雷德	My apologies for the limited layout, but I find the spartan approach suits the locale.	布置有限，还请见谅，不过我觉得，斯巴达式的风格很适合这个地方。
+N1_BAT_AlfredGreeting_ALFRD_030	黑门监狱下的蝙蝠洞/N1_BAT_AlfredGreeting	阿尔弗雷德	And I've done my best to provide some of the comforts of home.	我也尽力让这里有几分家的舒适。
+N1_BAT_AlfredGreeting_ALFRD_040	黑门监狱下的蝙蝠洞/N1_BAT_AlfredGreeting	阿尔弗雷德	Three, in fact. There's the Digital Forensics Station, where you found the Decoder, the Chemical Analysis Station, and a Training Station.	事实上，有三样。数字取证台，您就是在那里找到解码器的，化学分析台，还有一座训练台。
+N1_BAT_AlfredGreeting_BATMN_040	黑门监狱下的蝙蝠洞/N1_BAT_AlfredGreeting	蝙蝠侠	Thanks, Alfred. I'll take a look.	谢谢，阿尔弗雷德。我去看看。
+N1_BAT_AlfredGreeting_ALFRD_050	黑门监狱下的蝙蝠洞/N1_BAT_AlfredGreeting	阿尔弗雷德	Approach any station to learn more.	走近任何一座工作台，即可了解更多。
+N1_BAT_BatmanNudge_BATMN_010	黑门监狱下的蝙蝠洞/N1_BAT_BatmanNudge	蝙蝠侠	I should check what Alfred's set up here.	我该看看阿尔弗雷德在这里布置了什么。
+N1_BAT_BatmanNudge_BATMN_020	黑门监狱下的蝙蝠洞/N1_BAT_BatmanNudge	蝙蝠侠	I should check the Batcomputer before leaving.	离开之前，我该看看蝙蝠电脑。
+N1_BAT_BatmanNudge_BATMN_030	黑门监狱下的蝙蝠洞/N1_BAT_BatmanNudge	蝙蝠侠	The indicator light. An important message from Alfred.	指示灯亮着。阿尔弗雷德有重要讯息。
+N1_BAT_AlfredDFS_ALFRD_010	黑门监狱下的蝙蝠洞/N1_BAT_AlfredDFS	阿尔弗雷德	This fully equipped Digital Forensics Station comes complete with a card reader...	这座设备齐全的数字取证台配有读卡器……
+N1_BAT_AlfredDFS_ALFRD_020	黑门监狱下的蝙蝠洞/N1_BAT_AlfredDFS	阿尔弗雷德	...and a dock for your Decoder, but you should probably hold on to that.	……还有解码器的底座，不过解码器您最好还是随身带着。
+N1_BAT_AlfredCAS_ALFRD_010	黑门监狱下的蝙蝠洞/N1_BAT_AlfredCAS	阿尔弗雷德	Welcome to the Chemical Analysis Station, with centrifuge...	欢迎使用化学分析台，配有离心机……
+N1_BAT_AlfredCAS_ALFRD_020	黑门监狱下的蝙蝠洞/N1_BAT_AlfredCAS	阿尔弗雷德	...and analyzer.	……和分析仪。
+N1_BAT_AlfredTraining_ALFRD_010	黑门监狱下的蝙蝠洞/N1_BAT_AlfredTraining	阿尔弗雷德	This is a modest training station I've set up for you.	这是我为您搭建的一座简易训练台。
+N1_BAT_AlfredTraining_ALFRD_020	黑门监狱下的蝙蝠洞/N1_BAT_AlfredTraining	阿尔弗雷德	It may not have all the bells and whistles you're accustomed to, but it is a sight better than the punching bags in the prison yard.	它也许没有您用惯的那些花哨功能，但总比监狱放风场的沙袋强得多。
+N1_BAT_ReturnToGothamSim_BATMN_010	黑门监狱下的蝙蝠洞/N1_BAT_ReturnToGothamSim	蝙蝠侠	If I focus my mind, I can recall the Fourth of July riots. I'll search for any clues I missed.	只要集中精神，我就能回忆起七月四日的暴乱。我会寻找遗漏的线索。
+N1_BAT_RatKingPABroadcast_Prison_RATKG_010	黑门监狱下的蝙蝠洞/N1_BAT_RatKingPABroadcast_Prison	鼠王	Gotham is a prison. A stockade for the body and the mind.	哥谭是一座监狱。囚禁身体，也囚禁心灵的牢笼。
+N1_BAT_RatKingPABroadcast_Prison_RATKG_020	黑门监狱下的蝙蝠洞/N1_BAT_RatKingPABroadcast_Prison	鼠王	Our jailers are bankers, lawyers, and bosses. CEOs and mobsters alike.	我们的狱卒是银行家，是律师，是老板。是首席执行官，也是黑帮分子。
+N1_BAT_RatKingPABroadcast_Prison_RATKG_030	黑门监狱下的蝙蝠洞/N1_BAT_RatKingPABroadcast_Prison	鼠王	Rats are born behind bars. We see the world in shadows cast by guard towers.	老鼠生来就在铁栏后面。我们透过警卫塔投下的阴影看世界。
+N1_BAT_RatKingPABroadcast_Prison_RATKG_040	黑门监狱下的蝙蝠洞/N1_BAT_RatKingPABroadcast_Prison	鼠王	Oh, but soon we will face the full light of day. And our jailers will face the firing squad.	哦，但很快，我们就会迎来灿烂的阳光。而我们的狱卒，将会迎来行刑队。
+N1_BAT_Decoder_PickupNudgeA_BATMN_010	黑门监狱下的蝙蝠洞/N1_BAT_Decoder_PickupNudgeA	蝙蝠侠	I can activate the Batcomputer with the Decoder on my desk.	我可以用桌上的解码器启动蝙蝠电脑。
+N1_BAT_Decoder_PickupNudgeB_BATMN_010	黑门监狱下的蝙蝠洞/N1_BAT_Decoder_PickupNudgeB	蝙蝠侠	The Decoder at my desk: I can use it to unlock the Batcomputer.	桌上的解码器：我可以用它解锁蝙蝠电脑。
+N1_BAT_Decoder_PickupNudgeC_BATMN_010	黑门监狱下的蝙蝠洞/N1_BAT_Decoder_PickupNudgeC	蝙蝠侠	I can bring the Batcomputer online using the Decoder at my desk.	用我桌上的解码器，我就能让蝙蝠电脑上线。
+N1_BAT_Decoder_Prompt_BATMN_010	黑门监狱下的蝙蝠洞/N1_BAT_Decoder_Prompt	蝙蝠侠	The Decoder will activate the Batcomputer.	解码器能启动蝙蝠电脑。
+N1_BAT_Decoder_Test_BATMN_010	黑门监狱下的蝙蝠洞/N1_BAT_Decoder_Test	蝙蝠侠	The Decoder can locate signals nearby. The Batcomputer's pinging a test signal.	解码器可以定位附近的信号。蝙蝠电脑正在发出测试信号。
+N1_BAT_Decoder_UseNudgeA_BATMN_010	黑门监狱下的蝙蝠洞/N1_BAT_Decoder_UseNudgeA	蝙蝠侠	The Decoder will activate the Batcomputer.	解码器能启动蝙蝠电脑。
+N1_BAT_Decoder_UseNudgeB_BATMN_010	黑门监狱下的蝙蝠洞/N1_BAT_Decoder_UseNudgeB	蝙蝠侠	I need to contact Alfred. I'll bring the Batcomputer online with the Decoder.	我得联系阿尔弗雷德。我用解码器让蝙蝠电脑上线。
+N1_BAT_Decoder_UseNudgeC_BATMN_010	黑门监狱下的蝙蝠洞/N1_BAT_Decoder_UseNudgeC	蝙蝠侠	I'll use the Decoder to get through the Batcomputer's security.	我用解码器通过蝙蝠电脑的安全系统。
+N1_BAT_Decoder_There_BATMN_010	黑门监狱下的蝙蝠洞/N1_BAT_Decoder_There	蝙蝠侠	There.	好了。
+N1_BAT_VickiVoiceMail_VICKI_010	黑门监狱下的蝙蝠洞/N1_BAT_VickiVoiceMail	维琪·维尔	Bruce, it's Vicki. Voicemail, huh?	布鲁斯，我是维琪。语音信箱啊？
+N1_BAT_VickiVoiceMail_VICKI_020	黑门监狱下的蝙蝠洞/N1_BAT_VickiVoiceMail	维琪·维尔	Look, this isn't about you standing me up...again. This Day of Wrath stuff has me scared.	听着，这不是因为你放我鸽子……又一次。这个愤怒之日，真的让我很害怕。
+N1_BAT_VickiVoiceMail_VICKI_030	黑门监狱下的蝙蝠洞/N1_BAT_VickiVoiceMail	维琪·维尔	You're probably long gone from Gotham by now but some of us can't afford to leave.	你大概早就离开哥谭了，但我们有些人可走不起。
+N1_BAT_VickiVoiceMail_VICKI_040	黑门监狱下的蝙蝠洞/N1_BAT_VickiVoiceMail	维琪·维尔	My dad's at Gotham General, and I don't know what to do with him.	我爸爸在哥谭综合医院，我不知道该怎么安置他。
+N1_BAT_VickiVoiceMail_VICKI_050	黑门监狱下的蝙蝠洞/N1_BAT_VickiVoiceMail	维琪·维尔	Are you using the country house? I'd love to move him there if I could. Until we know what's gonna happen.	你在用那栋乡间别墅吗？可以的话，我想把他搬到那里去。等我们弄清楚会发生什么再说。
+N1_BAT_QuincySharpVoicemail_CAARE_010	黑门监狱下的蝙蝠洞/N1_BAT_QuincySharpVoicemail	昆西·夏普	Mister Wayne, I’m calling to ask that you kindly reconsider backing my campaign to reopen Arkham Asylum.	韦恩先生，我打来是想请您重新考虑，支持我重开阿卡姆疯人院的运动。
+N1_BAT_QuincySharpVoicemail_CAARE_020	黑门监狱下的蝙蝠洞/N1_BAT_QuincySharpVoicemail	昆西·夏普	I know you’ve been…skeptical about supporting an institution for the criminally insane, but please consider the events of the past year.	我知道，对于支持一所收治精神失常罪犯的机构，您一直……心存疑虑，但请想想过去一年发生的事。
+N1_BAT_QuincySharpVoicemail_CAARE_030	黑门监狱下的蝙蝠洞/N1_BAT_QuincySharpVoicemail	昆西·夏普	I hesitate to say this, but…	我本不想提这件事，可是……
+N1_BAT_QuincySharpVoicemail_CAARE_040	黑门监狱下的蝙蝠洞/N1_BAT_QuincySharpVoicemail	昆西·夏普	Given the deaths of your parents, you—more than most—surely can understand that we do need Blackgate.	考虑到您父母的遇害，您一定比大多数人更能理解，我们确实需要黑门监狱。
+N1_BAT_QuincySharpVoicemail_CAARE_050	黑门监狱下的蝙蝠洞/N1_BAT_QuincySharpVoicemail	昆西·夏普	But Gotham also needs a place to treat those with any mental illness that has played a significant role in their criminal actions or that affects their ability to have a fair trial.	但哥谭也需要一个地方，来治疗那些患有精神疾病的人，他们的疾病在犯罪行为中起了重要作用，或使他们无法接受公正审判。
+N1_BAT_QuincySharpVoicemail_CAARE_060	黑门监狱下的蝙蝠洞/N1_BAT_QuincySharpVoicemail	昆西·夏普	With the Wayne Foundation’s backing, a new Arkham could change Gotham for the better. Please give it your utmost consideration.	有了韦恩基金会的支持，新的阿卡姆可以让哥谭变得更好。请您务必慎重考虑。
+N1_BAT_AlfredFarewell_ALFRD_010	黑门监狱下的蝙蝠洞/N1_BAT_AlfredFarewell	阿尔弗雷德	I hope this little bit of home in prison is to your liking...and that you won't have use of it for long.	我希望狱中这一小片家园能合您的心意……也希望您用不了它多久。
+N1_BAT_AlfredFarewell_BATMN_020	黑门监狱下的蝙蝠洞/N1_BAT_AlfredFarewell	蝙蝠侠	I'm here until I find the Rat King.	找到鼠王之前，我会一直留在这里。
+N1_BAT_AlfredFarewell_ALFRD_030	黑门监狱下的蝙蝠洞/N1_BAT_AlfredFarewell	阿尔弗雷德	Any progress on that front?	这方面有进展吗？
+N1_BAT_AlfredFarewell_BATMN_040	黑门监狱下的蝙蝠洞/N1_BAT_AlfredFarewell	蝙蝠侠	Falcone. He claims he was attacked by the Rat King. I'm going to get the truth.	法尔科内。他说自己遭到了鼠王的袭击。我要查出真相。
+N1_BAT_AlfredFarewell_ALFRD_050	黑门监狱下的蝙蝠洞/N1_BAT_AlfredFarewell	阿尔弗雷德	A social call, Sir? Might I suggest you bring a gift. Flowers, perhaps.	去做客吗，先生？那我建议您带份礼物。或许，带束花。
+N1_BAT_AlfredFarewell_BATMN_060	黑门监狱下的蝙蝠洞/N1_BAT_AlfredFarewell	蝙蝠侠	He's in Maximum Security.	他在最高戒备区。
+N1_BAT_AlfredFarewell_ALFRD_070	黑门监狱下的蝙蝠洞/N1_BAT_AlfredFarewell	阿尔弗雷德	Very good, sir.	好的，先生。
+N1_BAT_AlfredNudge_ALFRD_010	黑门监狱下的蝙蝠洞/N1_BAT_AlfredNudge	阿尔弗雷德	There are tunnels leading to the surface behind you, sir. The rightmost leads to the Yard.	您身后有几条通往地面的隧道，先生。最右边那条通往放风场。
+N1_BAT_AlfredNudge_ALFRD_020	黑门监狱下的蝙蝠洞/N1_BAT_AlfredNudge	阿尔弗雷德	The rightmost path leads to the Yard, sir. From there you should be able to access Maximum Security.	最右边的路通往放风场，先生。从那里您应该可以进入最高戒备区。
+N1_BAT_AlfredNudge_ALFRD_030	黑门监狱下的蝙蝠洞/N1_BAT_AlfredNudge	阿尔弗雷德	That's...not the way to the Yard, sir. Nor Maximum Security, where I believe you said you were heading.	那……不是去放风场的路，先生。也不是去最高戒备区的，我记得您说过要去那里。
+N1_BAT_GoToYard_StairsNudge_BATMN_010	前往放风场/N1_BAT_GoToYard_StairsNudge	蝙蝠侠	I need to find a way back to the Yard.	我得找到回放风场的路。
+N1_BAT_GoToYard_StairsNudge_ALFRD_010	前往放风场/N1_BAT_GoToYard_StairsNudge	阿尔弗雷德	Past those broken pillars, a staircase leads to the Yard.	越过那些断裂的柱子，就有一道楼梯通往放风场。
+N1_BAT_GoToYard_StairsNudge_BATMN_020	前往放风场/N1_BAT_GoToYard_StairsNudge	蝙蝠侠	If I glide around, I should find a way through.	我滑翔着四处找找，应该就能找到出路。
+N1_BAT_GoToYard_StairsNudge_ALFRD_020	前往放风场/N1_BAT_GoToYard_StairsNudge	阿尔弗雷德	Cross the collapsed bridges, and you'll find a staircase that leads out.	越过倒塌的桥，您就能看到通往外面的楼梯。
+N1_BAT_GoToYard_StairsNudge_BATMN_030	前往放风场/N1_BAT_GoToYard_StairsNudge	蝙蝠侠	These bridges fell a long time ago. I'll cross the distance with cape glide and my Grapnel Gun.	这些桥很久以前就塌了。我用披风滑翔和抓钩枪越过去。
+N1_BAT_GoToYard_DawdleNudge_ALFRD_010	前往放风场/N1_BAT_GoToYard_DawdleNudge	阿尔弗雷德	Your way forward is up, sir.	您的路在上面，先生。
+N1_BAT_GoToYard_DawdleNudge_ALFRD_020	前往放风场/N1_BAT_GoToYard_DawdleNudge	阿尔弗雷德	To return to the Yard, make your way to the stairs.	您要回放风场，请往楼梯走。
+N1_BAT_GoToYard_DawdleNudge_ALFRD_030	前往放风场/N1_BAT_GoToYard_DawdleNudge	阿尔弗雷德	You can access Maximum Security through the Yard. Follow the staircase up.	您可以从放风场进入最高戒备区。请沿楼梯往上走。
+N1_BAT_GoToYard_FalconeLead_ALFRD_010	前往放风场/N1_BAT_GoToYard_FalconeLead	阿尔弗雷德	Are you certain Falcone is our best lead?	您确定法尔科内是我们最好的线索吗？
+N1_BAT_GoToYard_FalconeLead_BATMN_020	前往放风场/N1_BAT_GoToYard_FalconeLead	蝙蝠侠	He's the only inmate in Blackgate with any real power.	他是黑门监狱里唯一真正有势力的囚犯。
+N1_BAT_GoToYard_FalconeLead_BATMN_030	前往放风场/N1_BAT_GoToYard_FalconeLead	蝙蝠侠	He drove Gotham's corruption for decades.	几十年来，哥谭的腐败都由他推动。
+N1_BAT_GoToYard_FalconeLead_BATMN_040	前往放风场/N1_BAT_GoToYard_FalconeLead	蝙蝠侠	Now Rats are filling the prison, and Bolton dances to his tune.	现在老鼠挤满了监狱，博尔顿却被他牵着鼻子走。
+N1_BAT_GoToYard_FalconeLead_BATMN_050	前往放风场/N1_BAT_GoToYard_FalconeLead	蝙蝠侠	I need to know more. I'll make him talk.	我得知道更多。我会让他开口。
+N1_BAT_GoToYard_RomanRatKing_ALFRD_010	前往放风场/N1_BAT_GoToYard_RomanRatKing	阿尔弗雷德	Could the Roman be the Rat King?	罗马人会不会就是鼠王？
+N1_BAT_GoToYard_RomanRatKing_BATMN_020	前往放风场/N1_BAT_GoToYard_RomanRatKing	蝙蝠侠	Falcone did build his empire on the backs of the desperate.	法尔科内的帝国，确实是踩着走投无路的人建起来的。
+N1_BAT_GoToYard_RomanRatKing_ALFRD_030	前往放风场/N1_BAT_GoToYard_RomanRatKing	阿尔弗雷德	Fair, and he recruits opportunists...not true believers.	有道理，不过他招的是投机分子……不是忠实信徒。
+N1_BAT_GoToYard_Objective_BATMN_010	前往放风场/N1_BAT_GoToYard_Objective	蝙蝠侠	Falcone's in Maximum Security.	法尔科内在最高戒备区。
+N1_BAT_GoToYard_Objective_ALFRD_020	前往放风场/N1_BAT_GoToYard_Objective	阿尔弗雷德	I've marked its entrance on your map.	我已经在您的地图上标出了入口。
+N1_YRD_GuardTalk_Top_RONIS_010	前往放风场/N1_YRD_GuardTalk_Top	狱警罗尼	Gotta hand it to Falcone, man's still got pull.	不服法尔科内不行，那家伙还是有门路。
+N1_YRD_GuardTalk_Top_MRTNZ_020	前往放风场/N1_YRD_GuardTalk_Top	狱警马丁内斯	The Roman? Nah. He's a sinking ship.	罗马人？算了吧。他是艘要沉的船。
+N1_YRD_GuardTalk_Top_RONIS_030	前往放风场/N1_YRD_GuardTalk_Top	狱警罗尼	A well-armed sinking ship.	一艘全副武装的要沉的船。
+N1_YRD_GuardTalk_Top_MRTNZ_040	前往放风场/N1_YRD_GuardTalk_Top	狱警马丁内斯	He's just being held where Bolton can keep a hairy eyeball on him.	博尔顿只是把他关在能死死盯住的地方罢了。
+N1_YRD_GuardTalk_Top_RONIS_050	前往放风场/N1_YRD_GuardTalk_Top	狱警罗尼	Nah, Falcone's still got a few tricks up his sleeve. I'd bet good money on it.	才不是，法尔科内手里还藏着几招。我敢下重注。
+N1_YRD_GuardTalk_Trailing1_RONIS_010	前往放风场/N1_YRD_GuardTalk_Trailing1	狱警罗尼	I tell you, I miss being a cop. Getting kickbacks from Falcone...	跟你说，我真怀念当警察的日子。从法尔科内那里拿回扣……
+N1_YRD_GuardTalk_Trailing1_MRTNZ_020	前往放风场/N1_YRD_GuardTalk_Trailing1	狱警马丁内斯	You could join his security detail.	你可以加入他的护卫队。
+N1_YRD_GuardTalk_Trailing1_RONIS_030	前往放风场/N1_YRD_GuardTalk_Trailing1	狱警罗尼	Not a chance. Bolton's assigned all the fresh recruits to him.	没戏。博尔顿把新来的全派给他了。
+N1_YRD_GuardTalk_Trailing1_MRTNZ_040	前往放风场/N1_YRD_GuardTalk_Trailing1	狱警马丁内斯	Making sure Falcone won't get his hooks into them I guess.	大概是怕法尔科内把他们收买了吧。
+N1_YRD_GuardTalk_Trailing1_RONIS_050	前往放风场/N1_YRD_GuardTalk_Trailing1	狱警罗尼	Yep. So where's that leave us?	是啊。那咱们呢？
+N1_YRD_GuardTalk_Trailing1_MRTNZ_060	前往放风场/N1_YRD_GuardTalk_Trailing1	狱警马丁内斯	Yard duty.	看守放风场。
+N1_YRD_GuardTalk_Trailining2_RONIS_010	前往放风场/N1_YRD_GuardTalk_Trailining2	狱警罗尼	You think the Rat King can get to Falcone again?	你觉得鼠王还能再对法尔科内下手吗？
+N1_YRD_GuardTalk_Trailining2_MRTNZ_020	前往放风场/N1_YRD_GuardTalk_Trailining2	狱警马丁内斯	I mean, the Roman's days are definitely numbered.	反正罗马人的日子肯定不多了。
+N1_YRD_GuardTalk_Trailining2_RONIS_030	前往放风场/N1_YRD_GuardTalk_Trailining2	狱警罗尼	Why do ya think he attacked him in the first place?	你说鼠王当初为什么要袭击他？
+N1_YRD_GuardTalk_Trailining2_MRTNZ_040	前往放风场/N1_YRD_GuardTalk_Trailining2	狱警马丁内斯	Kick the hive? Shake the ant farm? Stir the latrine to see what floats up?	捅马蜂窝？摇蚂蚁箱？搅搅茅坑，看能浮上来什么？
+N1_YRD_GuardTalk_Trailining2_RONIS_050	前往放风场/N1_YRD_GuardTalk_Trailining2	狱警罗尼	So you who got your money on?	那你押谁赢？
+N1_YRD_GuardTalk_Trailining2_MRTNZ_060	前往放风场/N1_YRD_GuardTalk_Trailining2	狱警马丁内斯	Whoever signs my paycheck.	谁给我发工资，我就押谁。
+N1_YRD_Guards_TakeEmOut_BATMN_010	前往放风场/N1_YRD_Guards_TakeEmOut	蝙蝠侠	I don't want those guns at my back.	我可不想背后有那些枪。
+N1_YRD_Guards_TakeEmOut_BATMN_020	前往放风场/N1_YRD_Guards_TakeEmOut	蝙蝠侠	Better take out the guards before I proceed.	我继续前进之前，最好先解决守卫。
+N1_YRD_Guards_Caught_RONIS_010	前往放风场/N1_YRD_Guards_Caught	狱警罗尼	Patrol reporting! Batman's here!	巡逻队报告！蝙蝠侠在这！
+N1_YRD_Guards_Caught_RONIS_020	前往放风场/N1_YRD_Guards_Caught	狱警罗尼	He took out the radio relay.	他毁了无线电中继器。
+N1_YRD_Guards_Return_RONIS_010	前往放风场/N1_YRD_Guards_Return	狱警罗尼	There you are!	原来你在这！
+N1_YRD_Roaming_WrongDoor_BATMN_010	前往放风场/N1_YRD_Roaming_WrongDoor	蝙蝠侠	Locked. No guards.	锁住了。没有守卫。
+N1_YRD_Roaming_WrongDoor_ALFRD_020	前往放风场/N1_YRD_Roaming_WrongDoor	阿尔弗雷德	Called away to protect Falcone.	都被调去保护法尔科内了。
+N1_YRD_Roaming_WrongDoor_ALFRD_030	前往放风场/N1_YRD_Roaming_WrongDoor	阿尔弗雷德	This place is on lockdown with a skeleton crew.	这里已经封锁，只留了最低限度的人手。
+N1_YRD_Roaming_WrongDoor_BATMN_040	前往放风场/N1_YRD_Roaming_WrongDoor	蝙蝠侠	I'll find Falcone in Maximum Security.	我去最高戒备区找法尔科内。
+N1_YRD_Roaming_DeathRow_BATMN_010	前往放风场/N1_YRD_Roaming_DeathRow	蝙蝠侠	Death Row.	死囚区。
+N1_YRD_Roaming_DeathRow_ALFRD_020	前往放风场/N1_YRD_Roaming_DeathRow	阿尔弗雷德	Where Gordon's ill-esteemed predecessor met his end.	戈登那位名声不佳的前任，就是在这里送命的。
+N1_YRD_Roaming_DeathRow_BATMN_030	前往放风场/N1_YRD_Roaming_DeathRow	蝙蝠侠	Falcone isn't here.	法尔科内不在这里。
+N1_YRD_Roaming_GenPop_ALFRD_010	前往放风场/N1_YRD_Roaming_GenPop	阿尔弗雷德	This leads back to your...to Mr. Malone's cell.	这里通往您的……通往马龙先生的牢房。
+N1_YRD_Roaming_GenPop_BATMN_020	前往放风场/N1_YRD_Roaming_GenPop	蝙蝠侠	Nothing to investigate here.	这里没什么可调查的。
+N1_YRD_Roaming_Admin_BATMN_010	前往放风场/N1_YRD_Roaming_Admin	蝙蝠侠	This is where I tracked Falcone before.	之前我就是跟踪法尔科内到这里的。
+N1_YRD_Roaming_Admin_BATMN_020	前往放风场/N1_YRD_Roaming_Admin	蝙蝠侠	But he's in Maximum Security now.	但他现在在最高戒备区。
+N1_YRD_Roaming_ArkhamWard_BATMN_010	前往放风场/N1_YRD_Roaming_ArkhamWard	蝙蝠侠	Arkham Ward.	阿卡姆病区。
+N1_YRD_Roaming_ArkhamWard_BATMN_020	前往放风场/N1_YRD_Roaming_ArkhamWard	蝙蝠侠	Falcone's not here.	法尔科内不在这里。
+N1_YRD_Roaming_NoHackingBatman1_BATMN_010	前往放风场/N1_YRD_Roaming_NoHackingBatman1	蝙蝠侠	I can't hack this.	我破解不了。
+N1_YRD_Roaming_NoHackingBatman1_ALFRD_020	前往放风场/N1_YRD_Roaming_NoHackingBatman1	阿尔弗雷德	Your Decoder lacks the proper decryption keys.	您的解码器缺少对应的解密密钥。
+N1_YRD_Roaming_NoHackingBatman1_ALFRD_030	前往放风场/N1_YRD_Roaming_NoHackingBatman1	阿尔弗雷德	Blackgate's network shows an access terminal near Maximum Security.	黑门监狱的网络显示，最高戒备区附近有一台门禁终端。
+N1_YRD_Roaming_NoHackingBatman1_BATMN_040	前往放风场/N1_YRD_Roaming_NoHackingBatman1	蝙蝠侠	That'll get me to Falcone.	那样我就能找到法尔科内。
+N1_YRD_Roaming_NoHackingBatman2_BATMN_010	前往放风场/N1_YRD_Roaming_NoHackingBatman2	蝙蝠侠	I can't hack this.	我破解不了。
+N1_YRD_Roaming_NoHackingBatman2_ALFRD_020	前往放风场/N1_YRD_Roaming_NoHackingBatman2	阿尔弗雷德	Your Decoder lacks the proper decryption codes.	您的解码器缺少对应的解密代码。
+N1_YRD_Roaming_NoHackingBatman2_BATMN_030	前往放风场/N1_YRD_Roaming_NoHackingBatman2	蝙蝠侠	Doesn't matter. Falcone isn't here.	没关系。法尔科内不在这里。
+N1_YRD_Roaming_NoHackNudge_BATMN_010	前往放风场/N1_YRD_Roaming_NoHackNudge	蝙蝠侠	I don't have TYGER's codes.	我没有TYGER的代码。
+N1_YRD_Roaming_NoHackNudge_BATMN_020	前往放风场/N1_YRD_Roaming_NoHackNudge	蝙蝠侠	No good.	不行。
+N1_YRD_Roaming_NoHackNudge_BATMN_030	前往放风场/N1_YRD_Roaming_NoHackNudge	蝙蝠侠	This terminal's locked tight.	这台终端锁得很死。
+N1_YRD_Roaming_NoHackNudge_BATMN_040	前往放风场/N1_YRD_Roaming_NoHackNudge	蝙蝠侠	No matter. Falcone's in Maximum Security.	无所谓。法尔科内在最高戒备区。
+N1_YRD_Roaming_RandoNudge_BATMN_010	前往放风场/N1_YRD_Roaming_RandoNudge	蝙蝠侠	This isn't Maximum Security.	这里不是最高戒备区。
+N1_YRD_Roaming_RandoNudge_ALFRD_010	前往放风场/N1_YRD_Roaming_RandoNudge	阿尔弗雷德	To find Maximum Security, please refer to your map.	要找最高戒备区，请查看您的地图。
+N1_YRD_Roaming_RandoNudge_BATMN_020	前往放风场/N1_YRD_Roaming_RandoNudge	蝙蝠侠	Falcone isn't here.	法尔科内不在这里。
+N1_YRD_Roaming_RandoNudge_BATMN_030	前往放风场/N1_YRD_Roaming_RandoNudge	蝙蝠侠	Falcone's in Maximum Security.	法尔科内在最高戒备区。
+N1_YRD_Roaming_RandoNudge_BATMN_040	前往放风场/N1_YRD_Roaming_RandoNudge	蝙蝠侠	I need to enter Maximum Security.	我得进入最高戒备区。
+N1_YRD_Roaming_BoltonPA1_BOLTN_010	前往放风场/N1_YRD_Roaming_BoltonPA1	莱尔·博尔顿	Attention in the compound. Normal patrols are suspended.	全体注意。正常巡逻暂停。
+N1_YRD_Roaming_BoltonPA1_BOLTN_020	前往放风场/N1_YRD_Roaming_BoltonPA1	莱尔·博尔顿	Anyone not on skeleton crew, get to Maximum Security.	除留守人员外，所有人前往最高戒备区。
+N1_YRD_BoltonPA_BoltonPA2_BOLTN_010	前往放风场/N1_YRD_BoltonPA_BoltonPA2	莱尔·博尔顿	Eyes open for any strays outside their cells.	留意有没有人在牢房外面游荡。
+N1_YRD_BoltonPA_BoltonPA2_BOLTN_020	前往放风场/N1_YRD_BoltonPA_BoltonPA2	莱尔·博尔顿	When you're done roughing 'em up, bring 'em to me. I'd like a word.	你们教训完之后，把他们带到我这来。我想聊两句。
+N1_YRD_BoltonPA_BoltonPA3_BOLTN_010	前往放风场/N1_YRD_BoltonPA_BoltonPA3	莱尔·博尔顿	If you hear conflicting orders, verify with me first.	你们要是听到互相矛盾的命令，先跟我核实。
+N1_YRD_BoltonPA_BoltonPA3_BOLTN_020	前往放风场/N1_YRD_BoltonPA_BoltonPA3	莱尔·博尔顿	Remember who wields the stun baton.	记住电击棒握在谁手里。
+N1_YRD_BoltonPA_BoltonPA4_BOLTN_010	前往放风场/N1_YRD_BoltonPA_BoltonPA4	莱尔·博尔顿	We've changed the locks in Max Security. If you're sealed in your area, it's by design.	我们已经换过最高戒备区的锁。要是你被封在自己的区域里，那是有意安排的。
+N1_YRD_BoltonPA_BoltonPA4_BOLTN_020	前往放风场/N1_YRD_BoltonPA_BoltonPA4	莱尔·博尔顿	Stay on patrol until someone relieves you.	继续巡逻，直到有人来换你们的班。
+N1_YRD_DestinationMaxSec_BATMN_010	前往放风场/N1_YRD_DestinationMaxSec	蝙蝠侠	Falcone is in Maximum Security.	法尔科内在最高戒备区。
+N1_YRD_DestinationMaxSec_ALFRD_020	前往放风场/N1_YRD_DestinationMaxSec	阿尔弗雷德	Sir, I've taken the liberty of marking the entrance on your map.	先生，我擅自在您的地图上标出了入口。
+N1_YARD_EnterMaxSec_BATMN_010	前往放风场/N1_YARD_EnterMaxSec	蝙蝠侠	The door to Maximum Security should be open now.	通往最高戒备区的门现在应该开了。
+N1_YRD_MaxSecDoorLocked_BATMN_010	前往放风场/N1_YRD_MaxSecDoorLocked	蝙蝠侠	Locked. I need to find a security interface to unlock this door.	锁住了。我得找到安保接口来打开这扇门。
+N1_YRD_MaxSecDoorLocked_BATMN_020	前往放风场/N1_YRD_MaxSecDoorLocked	蝙蝠侠	I'll use the Decoder to unlock the Maximum Security door.	我用解码器打开最高戒备区的门。
+N1_MAX_GATE_Locked_BATMN_010	进入最高戒备区/N1_MAX_GATE_Locked	蝙蝠侠	Locked. I'll find a way around.	锁住了。我找条路绕过去。
+N1_MAX_GATE_SolvePuzzleUndetected_DOMIN_010	进入最高戒备区/N1_MAX_GATE_SolvePuzzleUndetected	狱警多米尼克	Thought I heard something. Probably nothing.	我好像听见了什么。大概没事。
+N1_MAX_GATE_Discovered_DOMIN_010	进入最高戒备区/N1_MAX_GATE_Discovered	狱警多米尼克	Batman?!	蝙蝠侠？！
+N1_MAX_GATE_MATYG_010	进入最高戒备区/N1_MAX_GATE	狱警马	You hear that?	你听见了吗？
+N1_MAX_GATE_DOMIN_020	进入最高戒备区/N1_MAX_GATE	狱警多米尼克	Think it's the Rat King?	会不会是鼠王？
+N1_MAX_GATE_MATYG_030	进入最高戒备区/N1_MAX_GATE	狱警马	I don't care who it is. They walk through that door, they're dead.	我不管是谁。他们敢走进那扇门，就死定了。
+N1_MAX_GATE_MATYG_040	进入最高戒备区/N1_MAX_GATE	狱警马	This extra security has me jumping at shadows.	加了这么多戒备，弄得我一惊一乍的。
+N1_MAX_GATE_CUNNG_040	进入最高戒备区/N1_MAX_GATE	狱警坎宁安	Can't believe we're on this detail anyway.	真不敢相信咱们会被派来干这个。
+N1_MAX_GATE_MATYG_050	进入最高戒备区/N1_MAX_GATE	狱警马	What? Watching Falcone? We're prison guards. We guard.	什么？看着法尔科内？咱们是狱警。看守就是咱们的活。
+N1_MAX_GATE_CUNNG_050	进入最高戒备区/N1_MAX_GATE	狱警坎宁安	Nah, it's just the hardware and manpower we're throwing at this.	不是，我是说，咱们投进去的装备和人手也太多了。
+N1_MAX_GATE_MATYG_060	进入最高戒备区/N1_MAX_GATE	狱警马	Yeah, but it's Falcone. You don't wanna be on his shitlist.	是啊，可那是法尔科内。你可不想上他的黑名单。
+N1_MAX_AntechamberPuzzle_BATMN_010	进入最高戒备区/N1_MAX_AntechamberPuzzle	蝙蝠侠	I need to find a way to activate that button.	我得想办法触发那个按钮。
+N1_MAX_AntechamberPuzzle_BATMN_020	进入最高戒备区/N1_MAX_AntechamberPuzzle	蝙蝠侠	With the right angle, I could hit the button with a Batarang.	角度合适的话，我可以用蝙蝠镖击中按钮。
+N1_MAX_DetVisScanNudge_BATMN_010	进入最高戒备区/N1_MAX_DetVisScanNudge	蝙蝠侠	Door's locked tight. I'll scan it in Detective Vision.	门锁得很死。我用侦探模式扫描一下。
+N1_MAX_DetVisScanNudge_BATMN_020	进入最高戒备区/N1_MAX_DetVisScanNudge	蝙蝠侠	The Warehouse door's secure. I'll find its weakness with Detective Vision.	仓库的门很牢固。我用侦探模式找出它的弱点。
+N1_MAX_DetVisScanNudge_BATMN_030	进入最高戒备区/N1_MAX_DetVisScanNudge	蝙蝠侠	I'll scan the Warehouse door in Detective Vision before I leave.	离开之前，我用侦探模式扫描一下仓库的门。
+N1_MAX_BatmanExploresMaxSec_BoltonPA_BOLTN_010	进入最高戒备区/N1_MAX_BatmanExploresMaxSec_BoltonPA	莱尔·博尔顿	Stay sharp, Max Security. We have a situation.	提高警惕，最高戒备区。我们这里出状况了。
+N1_MAX_BatmanExploresMaxSec_BoltonPA_BATMN_020	进入最高戒备区/N1_MAX_BatmanExploresMaxSec_BoltonPA	蝙蝠侠	Falcone's holed up in here somewhere.	法尔科内就躲在这里某个地方。
+N1_MAX_BatmanExploresMaxSec_LamasInHolding_LAMAS_010	进入最高戒备区/N1_MAX_BatmanExploresMaxSec_LamasInHolding	狱警拉马斯	Bolton's orders. We gotta install these limpet locks on every door.	博尔顿的命令。咱们得给每扇门都装上这种吸附锁。
+N1_MAX_BatmanExploresMaxSec_LamasInHolding_LAMAS_020	进入最高戒备区/N1_MAX_BatmanExploresMaxSec_LamasInHolding	狱警拉马斯	Nothing's gettin' through these.	什么也别想过这一关。
+N1_MAX_BatmanExploresMaxSec_LimpetLockA_BATMN_010	进入最高戒备区/N1_MAX_BatmanExploresMaxSec_LimpetLockA	蝙蝠侠	Limpet locks.	吸附锁。
+N1_MAX_BatmanExploresMaxSec_LimpetLockA_ALFRD_020	进入最高戒备区/N1_MAX_BatmanExploresMaxSec_LimpetLockA	阿尔弗雷德	They've barred the door.	他们把门闩死了。
+N1_MAX_BatmanExploresMaxSec_LimpetLockA_BATMN_030	进入最高戒备区/N1_MAX_BatmanExploresMaxSec_LimpetLockA	蝙蝠侠	This is the way to Falcone. I'll find another entry.	这是去找法尔科内的路。我另找一个入口。
+N1_MAX_BatmanExploresMaxSec_LimpetLockB_BATMN_010	进入最高戒备区/N1_MAX_BatmanExploresMaxSec_LimpetLockB	蝙蝠侠	These are the Limpet locks the guards were talking about.	这就是守卫说的那种吸附锁。
+N1_MAX_BatmanExploresMaxSec_LimpetLockB_BATMN_010#2	进入最高戒备区/N1_MAX_BatmanExploresMaxSec_LimpetLockB	蝙蝠侠	I'll have to find a different way to get to Falcone.	我得另找一条路去找法尔科内。
+N1_MAX_BatmanExploresMaxSec_LimpetLockB_ALFRD_020	进入最高戒备区/N1_MAX_BatmanExploresMaxSec_LimpetLockB	阿尔弗雷德	They've literally barred the door.	他们真的把门给闩死了。
+N1_MAX_BatmanExploresMaxSec_LimpetLockB_BATMN_030	进入最高戒备区/N1_MAX_BatmanExploresMaxSec_LimpetLockB	蝙蝠侠	This is the way to Falcone. I'll find another entry.	这是去找法尔科内的路。我另找一个入口。
+N1_MAX_HoldingGuardTalk_Top_LAMAS_010	拘留区/N1_MAX_HoldingGuardTalk_Top	狱警拉马斯	This whole lock detail is bullshit. I'd rather be crackin' skulls.	装锁这差事真他妈无聊。我宁愿去揍人。
+N1_MAX_HoldingGuardTalk_Top_SIJHN_020	拘留区/N1_MAX_HoldingGuardTalk_Top	狱警西	Where're all the prisoners anyway?	话说囚犯都去哪了？
+N1_MAX_HoldingGuardTalk_Top_LAMAS_030	拘留区/N1_MAX_HoldingGuardTalk_Top	狱警拉马斯	Bolton's orders: move out all the Rats. This is what's left.	博尔顿的命令：把老鼠全移走。剩下的就这些。
+N1_MAX_HoldingGuardTalk_Top_SIJHN_040	拘留区/N1_MAX_HoldingGuardTalk_Top	狱警西	More like Falcone's orders.	我看是法尔科内的命令吧。
+N1_MAX_HoldingGuardTalk_Top_LAMAS_050	拘留区/N1_MAX_HoldingGuardTalk_Top	狱警拉马斯	If Falcone wants 'max security' he should install a moat. It's a whole lotta nothing between you and everything else.	法尔科内要是想要“最高戒备”，就该挖条护城河。他跟外面那些东西之间，根本什么都没有。
+N1_MAX_HoldingGuardTalk_Top_SIJHN_060	拘留区/N1_MAX_HoldingGuardTalk_Top	狱警西	Just hope 'Croc don't show up.	但愿杀手鳄别来。
+N1_MAX_HoldingGuardTalk_Trailing1_LAMAS_010	拘留区/N1_MAX_HoldingGuardTalk_Trailing1	狱警拉马斯	Remember, ballots are still being accepted for TYGER's Prisoner of the Month!	记住，TYGER“本月最佳囚犯”的选票还在收！
+N1_MAX_HoldingGuardTalk_Trailing1_SIJHN_020	拘留区/N1_MAX_HoldingGuardTalk_Trailing1	狱警西	That's not a thing.	哪有这种东西。
+N1_MAX_HoldingGuardTalk_Trailing1_LAMAS_030	拘留区/N1_MAX_HoldingGuardTalk_Trailing1	狱警拉马斯	Yeah but it gives 'em hope. Which makes taking it away even sweeter.	是啊，但这能给他们希望。这样再把希望夺走的时候，就更痛快了。
+N1_MAX_HoldingGuardTalk_Trailing1_SIJHN_040	拘留区/N1_MAX_HoldingGuardTalk_Trailing1	狱警西	You're a butthole even by my standards.	就算照我的标准，你也够混蛋的。
+N1_MAX_HoldingGuardTalk_Trailing2_SIJHN_010	拘留区/N1_MAX_HoldingGuardTalk_Trailing2	狱警西	It's come to our attention that some of you are joining gangs. Wearing colors, masks.	我们注意到，你们当中有人在加入帮派。穿帮派颜色，戴面具。
+N1_MAX_HoldingGuardTalk_Trailing2_SIJHN_020	拘留区/N1_MAX_HoldingGuardTalk_Trailing2	狱警西	Smart. Safety in numbers.	聪明。人多才安全。
+N1_MAX_HoldingGuardTalk_Trailing2_SIJHN_030	拘留区/N1_MAX_HoldingGuardTalk_Trailing2	狱警西	Check this out.	看看这个。
+N1_MAX_HoldingGuardTalk_Trailing2_SIJHN_040	拘留区/N1_MAX_HoldingGuardTalk_Trailing2	狱警西	It will also assist TYGER in making sure every one of your friends suffer when you step out of line.	这也方便TYGER确保，只要你越线，你的每一个朋友都会跟着遭殃。
+N1_MAX_PrisonerHolding_StunBatons_BATMN_010	拘留区/N1_MAX_PrisonerHolding_StunBatons	蝙蝠侠	These guards have stun batons.	这些守卫有电击棒。
+N1_MAX_PrisonerHolding_StunBatons_ALFRD_020	拘留区/N1_MAX_PrisonerHolding_StunBatons	阿尔弗雷德	A shocking development indeed, sir.	这消息真叫人“触电”，先生。
+N1_MAX_Holding_BoltonPA_BOLTN_010	拘留区/N1_MAX_Holding_BoltonPA	莱尔·博尔顿	Two patrols have gone silent.	两支巡逻队失去了联系。
+N1_MAX_Holding_BoltonPA_BOLTN_020	拘留区/N1_MAX_Holding_BoltonPA	莱尔·博尔顿	Something's up. Stay sharp.	有情况。提高警惕。
+N1_MAX_Holding_MiniBrutal_BATMN_010	拘留区/N1_MAX_Holding_MiniBrutal	蝙蝠侠	Where's Falcone?	法尔科内在哪？
+N1_MAX_Holding_MiniBrutal_SIJHN_020	拘留区/N1_MAX_Holding_MiniBrutal	狱警西	Gotta go through Booking. But you'll never reach him!	得穿过登记处。可你永远到不了他那里！
+N1_MAX_Holding_MiniBrutal_BATMN_030	拘留区/N1_MAX_Holding_MiniBrutal	蝙蝠侠	Get used to disappointment.	那你就准备失望吧。
+N1_MAX_HoldingPrisoners_Muttering_RCHRD_010	拘留区/N1_MAX_HoldingPrisoners_Muttering	理查德	Rats...rats everywhere. Can't sleep.	老鼠……到处都是老鼠。睡不着。
+N1_MAX_HoldingPrisoners_Muttering_KRISH_020	拘留区/N1_MAX_HoldingPrisoners_Muttering	克里希南	TYGERs... *snore*...TYGERs all over...	TYGER……（打鼾）……TYGER到处都是……
+N1_MAX_HoldingPrisoners_Muttering_JAMES_030	拘留区/N1_MAX_HoldingPrisoners_Muttering	詹姆斯	Birds...don't eat spiders...	鸟……不吃蜘蛛……
+N1_MAX_HoldingPrisoners_Muttering_VERNO_040	拘留区/N1_MAX_HoldingPrisoners_Muttering	弗农	This is how they get you...	他们就是这样抓住你的……
+N1_MAX_HoldingPrisoners_Muttering_JOHAN_050	拘留区/N1_MAX_HoldingPrisoners_Muttering	约翰	Bugs, bugs, bugs, bugs...	虫子，虫子，虫子，虫子……
+N1_MAX_HoldingPrisoners_AfterCombat_RCHRD_010	拘留区/N1_MAX_HoldingPrisoners_AfterCombat	理查德	Hey man, don't look at me! I didn't see nothing!	嘿，哥们，别看我！我什么都没看见！
+N1_MAX_HoldingPrisoners_AfterCombat_KRISH_020	拘留区/N1_MAX_HoldingPrisoners_AfterCombat	克里希南	Whaddya want with me? I'm already in jail!	你找我干嘛？我已经在坐牢了！
+N1_MAX_HoldingPrisoners_AfterCombat_JAMES_030	拘留区/N1_MAX_HoldingPrisoners_AfterCombat	詹姆斯	Just keep doing Batman stuff out there. I'll stay in here. Cool?	你就在外面接着忙你的蝙蝠侠大业。我待在里面。行吧？
+N1_MAX_BeatUpTyger_FALCN_010	拘留区/N1_MAX_BeatUpTyger	卡迈恩·法尔科内	Well if it isn't the Bat!	这不是那只蝙蝠吗？！
+N1_MAX_BeatUpTyger_FALCN_020	拘留区/N1_MAX_BeatUpTyger	卡迈恩·法尔科内	You TYGER guys promised protection. Well, here’s your chance to do some flippin' protecting!	你们TYGER的人答应过保护我。好了，现在他妈的该你们上了！
+N1_MAX_BeatUpTyger_FALCN_030	拘留区/N1_MAX_BeatUpTyger	卡迈恩·法尔科内	Yeah, show that freak who’s in charge here!	对，让那个怪胎看看，这里谁说了算！
+N1_MAX_BeatUpTyger_FALCN_040	拘留区/N1_MAX_BeatUpTyger	卡迈恩·法尔科内	Put him in his place!	让他认清自己的位置！
+N1_MAX_BeatUpTyger_FALCN_050	拘留区/N1_MAX_BeatUpTyger	卡迈恩·法尔科内	Just hit the Bat for me, would ya? I owe him a couple.	替我揍那只蝙蝠一顿，行吗？我还欠他几下。
+N1_MAX_BeatUpTyger_FALCN_060	拘留区/N1_MAX_BeatUpTyger	卡迈恩·法尔科内	C’mon, I thought Bolton sent his best. That was the deal!	拜托，我以为博尔顿派来的是最强的人手。说好了的！
+N1_MAX_BeatUpTyger_FALCN_070	拘留区/N1_MAX_BeatUpTyger	卡迈恩·法尔科内	Oof!	哎哟！
+N1_MAX_BeatUpTyger_FALCN_080	拘留区/N1_MAX_BeatUpTyger	卡迈恩·法尔科内	I gotta have a word with the Captain about this, 'cause this is just sad.	这事我得找队长谈谈，因为这也太惨了。
+N1_MAX_GetToFalcone_BATMN_010	法尔科内锁门/N1_MAX_GetToFalcone	蝙蝠侠	Time to find Falcone and get some answers.	该去找法尔科内问个明白了。
+N1_MAX_PersonalVisit_FALCN_015	法尔科内锁门/N1_MAX_PersonalVisit	卡迈恩·法尔科内	You pay personal visits to everyone you put behind bars?	你送进牢里的每个人，你都会亲自来探望吗？
+N1_MAX_PersonalVisit_FALCN_020	法尔科内锁门/N1_MAX_PersonalVisit	卡迈恩·法尔科内	What's the matter, Bat?	怎么了，蝙蝠？
+N1_MAX_PersonalVisit_FALCN_023	法尔科内锁门/N1_MAX_PersonalVisit	卡迈恩·法尔科内	Gotham getting too peaceful for you?	哥谭太平得让你闲不住了？
+N1_MAX_PersonalVisit_FALCN_027	法尔科内锁门/N1_MAX_PersonalVisit	卡迈恩·法尔科内	You got to come in here?	你非得跑到这里来？
+N1_MAX_PersonalVisit_BATMN_030	法尔科内锁门/N1_MAX_PersonalVisit	蝙蝠侠	You know who the Rat King is.	你知道鼠王是谁。
+N1_MAX_PersonalVisit_BATMN_035	法尔科内锁门/N1_MAX_PersonalVisit	蝙蝠侠	Give me a name!	把名字告诉我！
+N1_MAX_PersonalVisit_FALCN_040	法尔科内锁门/N1_MAX_PersonalVisit	卡迈恩·法尔科内	Who wants to know?	是谁想知道？
+N1_MAX_PersonalVisit_FALCN_042	法尔科内锁门/N1_MAX_PersonalVisit	卡迈恩·法尔科内	Your sidekick, Gordon, or that goody-two-shoes DA?	你的跟班戈登，还是那个假正经检察官？
+N1_MAX_PersonalVisit_BATMN_050	法尔科内锁门/N1_MAX_PersonalVisit	蝙蝠侠	Answer the question.	回答问题。
+N1_MAX_PersonalVisit_FALCN_060	法尔科内锁门/N1_MAX_PersonalVisit	卡迈恩·法尔科内	Even if there wasn't a ballistic, acrylic-reinforced door between us...	就算咱们中间没隔着这扇丙烯酸加固的防弹门……
+N1_MAX_PersonalVisit_FALCN_062	法尔科内锁门/N1_MAX_PersonalVisit	卡迈恩·法尔科内	I ain't telling you squat.	我也什么都不会告诉你。
+N1_MAX_PersonalVisit_FALCN_065	法尔科内锁门/N1_MAX_PersonalVisit	卡迈恩·法尔科内	That is...	除非……
+N1_MAX_PersonalVisit_FALCN_067	法尔科内锁门/N1_MAX_PersonalVisit	卡迈恩·法尔科内	Unless, you’d like to make a deal?	除非，你想做笔交易？
+N1_MAX_PersonalVisit_BATMN_070	法尔科内锁门/N1_MAX_PersonalVisit	蝙蝠侠	What kind of deal?	什么交易？
+N1_MAX_PersonalVisit_FALCN_080	法尔科内锁门/N1_MAX_PersonalVisit	卡迈恩·法尔科内	Say I tell you what you want to know about this...	这么说吧，我告诉你你想知道的，关于这个……
+N1_MAX_PersonalVisit_FALCN_082	法尔科内锁门/N1_MAX_PersonalVisit	卡迈恩·法尔科内	"""King of the Rats."""	“老鼠之王”。
+N1_MAX_PersonalVisit_FALCN_084	法尔科内锁门/N1_MAX_PersonalVisit	卡迈恩·法尔科内	And you bring me Dent’s head on a platter.	你就把丹特的脑袋盛在盘子里给我端来。
+N1_MAX_PersonalVisit_FALCN_090	法尔科内锁门/N1_MAX_PersonalVisit	卡迈恩·法尔科内	The Batman still thinks he calls the shots in here.	蝙蝠侠还以为这里他说了算。
+N1_MAX_PersonalVisit_FALCN_092	法尔科内锁门/N1_MAX_PersonalVisit	卡迈恩·法尔科内	Let’s leave him to, ah...	咱们走，让他在这，呃……
+N1_MAX_PersonalVisit_FALCN_095	法尔科内锁门/N1_MAX_PersonalVisit	卡迈恩·法尔科内	Reflect...	好好反省……
+N1_MAX_PersonalVisit_FALCN_097	法尔科内锁门/N1_MAX_PersonalVisit	卡迈恩·法尔科内	On the error of his ways.	自己错在哪里。
+N1_MAX_PersonalVisit_FALCN_100	法尔科内锁门/N1_MAX_PersonalVisit	卡迈恩·法尔科内	Nice chattin', freak.	聊得很愉快，怪胎。
+N1_MAX_PersonalVisit_FALCN_110	法尔科内锁门/N1_MAX_PersonalVisit	卡迈恩·法尔科内	Next time you want an audience with the boss...	下次你想求见老板……
+N1_MAX_PersonalVisit_FALCN_120	法尔科内锁门/N1_MAX_PersonalVisit	卡迈恩·法尔科内	Show a little more respect.	放尊重点。
+N1_MAX_SealingTheDoor_Main_FALCN_020	法尔科内锁门/N1_MAX_SealingTheDoor_Main	卡迈恩·法尔科内	You're going to come back and let me out in the morning, right?	早上你们会回来放我出去的，对吧？
+N1_MAX_SealingTheDoor_Main_FALCN_050	法尔科内锁门/N1_MAX_SealingTheDoor_Main	卡迈恩·法尔科内	This big door...	这么大一扇门……
+N1_MAX_SealingTheDoor_Main_FALCN_060	法尔科内锁门/N1_MAX_SealingTheDoor_Main	卡迈恩·法尔科内	A guy could start to feel..	会让人开始觉得……
+N1_MAX_SealingTheDoor_Main_FALCN_070	法尔科内锁门/N1_MAX_SealingTheDoor_Main	卡迈恩·法尔科内	Incarcerated.	自己被关押了。
+N1_MAX_SealingTheDoor_Main_FALCN_080	法尔科内锁门/N1_MAX_SealingTheDoor_Main	卡迈恩·法尔科内	Know what I mean?	你懂我的意思吧？
+N1_MAX_SealingTheDoor_Trailing1_LBLNC_010	法尔科内锁门/N1_MAX_SealingTheDoor_Trailing1	里奇·勒布朗	Swagger all ya want, the boss's gotta be respected!	随你们怎么耍威风，对老板就得放尊重！
+N1_MAX_SealingTheDoor_Trailing1_LBLNC_020	法尔科内锁门/N1_MAX_SealingTheDoor_Trailing1	里奇·勒布朗	Gotta let 'em know who signs the checks, yeah?	得让他们知道是谁在发工资，对吧？
+N1_MAX_SealingTheDoor_Trailing2_LBLNC_010	法尔科内锁门/N1_MAX_SealingTheDoor_Trailing2	里奇·勒布朗	Look alive, schmucks. The boss's already outlasted one warden at Blackgate.	都精神点，蠢货们。老板已经熬走了黑门监狱的一任典狱长。
+N1_MAX_SealingTheDoor_Trailing2_LBLNC_020	法尔科内锁门/N1_MAX_SealingTheDoor_Trailing2	里奇·勒布朗	And he'll be in Blackgate long after Bolton's gone, too.	等博尔顿也滚蛋了，他照样还会在黑门待很久。
+N1_MAX_SealingTheDoor_Trailing2_FALCN_030	法尔科内锁门/N1_MAX_SealingTheDoor_Trailing2	卡迈恩·法尔科内	Ricky?	里奇？
+N1_MAX_SealingTheDoor_Trailing2_LBLNC_040	法尔科内锁门/N1_MAX_SealingTheDoor_Trailing2	里奇·勒布朗	Yeah, boss?	怎么了，老板？
+N1_MAX_SealingTheDoor_Trailing2_FALCN_050	法尔科内锁门/N1_MAX_SealingTheDoor_Trailing2	卡迈恩·法尔科内	Shaddap.	闭嘴。
+N1_MAX_SealingTheDoor_FALCN_010	法尔科内锁门/N1_MAX_SealingTheDoor	卡迈恩·法尔科内	Uh...	呃……
+N1_MAX_SealingTheDoor_DEAMR_020	法尔科内锁门/N1_MAX_SealingTheDoor	狱警迪默	You asked Captain Bolton for protection.	是你要博尔顿队长保护你的。
+N1_MAX_SealingTheDoor_FALCN_030	法尔科内锁门/N1_MAX_SealingTheDoor	卡迈恩·法尔科内	*laugh* It's just that, uh...	（笑）只是，呃……
+N1_MAX_SealingTheDoor_KOHRT_160	法尔科内锁门/N1_MAX_SealingTheDoor	狱警科尔	Hey. You hear Batman killed some Rat at the Courthouse? Wild.	嘿。你听说了吗，蝙蝠侠在法院杀了只老鼠？真疯狂。
+N1_MAX_SealingTheDoor_MITCH_170	法尔科内锁门/N1_MAX_SealingTheDoor	狱警米切尔	Guess the gloves are off. ‘Bout time.	看来他不再手软了。早该这样。
+N1_MAX_SealingTheDoor_KOHRT_180	法尔科内锁门/N1_MAX_SealingTheDoor	狱警科尔	He keeps on like that, we’ll be out of a job.	他再这么搞下去，咱们就要失业了。
+N1_MAX_SealingTheDoor_DOMIN_200	法尔科内锁门/N1_MAX_SealingTheDoor	狱警多米尼克	Then you better hope they stay stuck or we both get demoted.	那你最好祈祷它们一直粘着，不然咱俩都得降职。
+N1_MAX_SealingTheDoor_DOMIN_220	法尔科内锁门/N1_MAX_SealingTheDoor	狱警多米尼克	About six feet.	大概地下六英尺吧。
+N1_MAX_LimpetLocks_BATMN_010	法尔科内锁门/N1_MAX_LimpetLocks	蝙蝠侠	Hmm. More limpet locks. Tungsten alloy.	嗯。又是吸附锁。钨合金。
+N1_MAX_LimpetLocks_BATMN_020	法尔科内锁门/N1_MAX_LimpetLocks	蝙蝠侠	Alfred, I’m going to need shapeable charges to get into Falcone’s lair.	阿尔弗雷德，要进入法尔科内的老巢，我需要可塑炸药。
+N1_MAX_LimpetLocks_ALFRD_030	法尔科内锁门/N1_MAX_LimpetLocks	阿尔弗雷德	Like the door barriers installed by Bolton's men.	就像博尔顿的人装在门上的那些障碍。
+N1_MAX_LimpetLocks_BATMN_040	法尔科内锁门/N1_MAX_LimpetLocks	蝙蝠侠	A focused explosion should drop them.	集中爆破应该就能让它们脱落。
+N1_MAX_LimpetLocks_ALFRD_070	法尔科内锁门/N1_MAX_LimpetLocks	阿尔弗雷德	Head to the Watchtower over Maximum Security via Tower Access.	请从塔楼入口前往最高戒备区上方的瞭望塔。
+N1_MAX_LimpetLocks_ALFRD_075	法尔科内锁门/N1_MAX_LimpetLocks	阿尔弗雷德	The Batwing is en route.	蝙蝠战机已经出发。
+N1_MAX_LimpetLocks_ALFRD_080	法尔科内锁门/N1_MAX_LimpetLocks	阿尔弗雷德	I'll mark it on your map.	我会在您的地图上标出来。
+N1_MAX_FalconeAwaits_FALCN_010	法尔科内锁门/N1_MAX_FalconeAwaits	卡迈恩·法尔科内	So. What brings the Batman out to our little island retreat?	那么。是什么风把蝙蝠侠吹到我们这座小小的度假岛来了？
+N1_MAX_FalconeAwaits_FALCN_020	法尔科内锁门/N1_MAX_FalconeAwaits	卡迈恩·法尔科内	You here about the Rat problem, maybe?	难道你是为了鼠患来的？
+N1_MAX_FalconeAwaits_FALCN_030	法尔科内锁门/N1_MAX_FalconeAwaits	卡迈恩·法尔科内	Or maybe you’re with him? Ha!	还是说，你跟他是一伙的？哈！
+N1_MAX_FalconeAwaits_FALCN_040	法尔科内锁门/N1_MAX_FalconeAwaits	卡迈恩·法尔科内	Rats and Bats, working together to build a new Gotham?	老鼠和蝙蝠，携手建设新哥谭？
+N1_MAX_FalconeAwaits_FALCN_050	法尔科内锁门/N1_MAX_FalconeAwaits	卡迈恩·法尔科内	Ha!	哈！
+N1_MAX_WatchTowerBarrier_BATMN_010	法尔科内锁门/N1_MAX_WatchTowerBarrier	蝙蝠侠	The Watchtower's this way.	瞭望塔在这边。
+N1_MAX_WatchTowerBarrier_BATMN_020	法尔科内锁门/N1_MAX_WatchTowerBarrier	蝙蝠侠	I need to drop this barrier. The switch must be nearby.	我得解除这道屏障。开关一定在附近。
+N1_MAX_RKRadioMaxSec_RATKG_010	鼠王的广播、电台与回声/N1_MAX_RKRadioMaxSec	鼠王	All Gotham's a prison, and all the Rats merely prisoners.	整个哥谭是一座监狱，所有老鼠不过是囚犯。
+N1_MAX_RKRadioMaxSec_RATKG_020	鼠王的广播、电台与回声/N1_MAX_RKRadioMaxSec	鼠王	No exits exist save the gutter where we're bound. But we Rats were already out of bounds.	除了我们注定落入的阴沟，再没有别的出口。可我们老鼠早就越了界。
+N1_MAX_RKRadioMaxSec_RATKG_030	鼠王的广播、电台与回声/N1_MAX_RKRadioMaxSec	鼠王	"We dug deep to dodge a pestilence called ""progress"" spreading through the city streets."	我们深挖洞穴，躲避一种叫“进步”的瘟疫，它正沿着城市的街道蔓延。
+N1_MAX_RKRadioMaxSec_RATKG_040	鼠王的广播、电台与回声/N1_MAX_RKRadioMaxSec	鼠王	With a Bat for a god, and a Pig for a knight, the good citizen of Gotham looks the other way.	有蝙蝠做他们的神，有猪做他们的骑士，哥谭的好市民便转过头去，视而不见。
+N1_MAX_RKRadioMaxSec_RATKG_050	鼠王的广播、电台与回声/N1_MAX_RKRadioMaxSec	鼠王	While their hate, blacker than any gate, stomps us down into the ink-black, rat-happy sewer.	而他们的仇恨，比任何门都要黑，把我们踩进那漆黑如墨，老鼠成群的下水道。
+N1_MAX_RKRadioMaxSec_RATKG_060	鼠王的广播、电台与回声/N1_MAX_RKRadioMaxSec	鼠王	"""Help us, we are you!"" the Rats cry."	“救救我们，我们就是你们！”老鼠们哭喊着。
+N1_MAX_RKRadioMaxSec_RATKG_070	鼠王的广播、电台与回声/N1_MAX_RKRadioMaxSec	鼠王	"""Halt,"" squeals the pig, with his little piggies 'round the handle of a forty-five."	“站住，”猪尖叫道，它的小猪蹄握着一把点四五手枪的枪柄。
+N1_MAX_RKRadioMaxSec_RATKG_080	鼠王的广播、电台与回声/N1_MAX_RKRadioMaxSec	鼠王	So from prison to prison we go, and where it stops, only I know.	于是我们从一座监狱走向另一座监狱，在哪里停下，只有我知道。
+N1_DecoderRadio_JackRyderRadio_RYDER_010	鼠王的广播、电台与回声/N1_DecoderRadio_JackRyderRadio	杰克·莱德	You're listening to Jack Ryder After Hours, I'm Jack Ryder. Broadcasting tonight from...an undisclosed location.	你正在收听“杰克·莱德下班后”，我是杰克·莱德。今晚的播出地点……恕不透露。
+N1_DecoderRadio_JackRyderRadio_RYDER_020	鼠王的广播、电台与回声/N1_DecoderRadio_JackRyderRadio	杰克·莱德	Apologies to any of our listeners out there who were as traumatized as I was by what happened during last night's broadcast. Let's face it: this is extremely dangerous to our democracy. And facing that truth is what this program's all about.	昨晚节目里发生的事，如果有听众朋友和我一样受到了惊吓，我在此致歉。面对现实吧：这对我们的民主极其危险。而面对这个真相，正是本节目的宗旨。
+N1_DecoderRadio_JackRyderRadio_RYDER_030	鼠王的广播、电台与回声/N1_DecoderRadio_JackRyderRadio	杰克·莱德	"See, I never used to think there was a difference between the ""public interest"" and just ""what interests the public."" I changed my mind when some punk threw a flaming brick through my studio window."	你看，我以前从不觉得“公众利益”和“公众感兴趣的东西”有什么区别。直到有个混混往我录音室的窗户里扔了块着火的砖头，我才改变了看法。
+N1_DecoderRadio_JackRyderRadio_RYDER_040	鼠王的广播、电台与回声/N1_DecoderRadio_JackRyderRadio	杰克·莱德	"So, real talk. Who is this Rat King? Some people say he's a ""folk hero,"" a ""Robin Hood for our modern age."""	所以，咱们说点实在的。这个鼠王是谁？有人说他是“民间英雄”，是“现代罗宾汉”。
+N1_DecoderRadio_JackRyderRadio_RYDER_050	鼠王的广播、电台与回声/N1_DecoderRadio_JackRyderRadio	杰克·莱德	But, and let me be clear about this: the Rat King is no hero.	但是，这一点我要讲清楚：鼠王不是英雄。
+N1_DecoderRadio_JackRyderRadio_RYDER_060	鼠王的广播、电台与回声/N1_DecoderRadio_JackRyderRadio	杰克·莱德	"A hero defines himself by what he stands for, what he loves. The Rat King defines himself by what he hates. We've all heard it, right? ""The cops, the courts, the clink""?"	英雄用自己捍卫的东西，热爱的东西来定义自己。鼠王却用自己憎恨的东西来定义自己。我们都听过，对吧？“警察，法庭，大牢”？
+N1_DecoderRadio_JackRyderRadio_RYDER_070	鼠王的广播、电台与回声/N1_DecoderRadio_JackRyderRadio	杰克·莱德	And that's what I hate. These people who go around casting shade without ever shining a light. There's no moral clarity there, folks. There's only Rats in masks, creeping through the shadows.	而这正是我憎恨的。这些人到处散布阴影，却从来不肯照亮什么。朋友们，那里面没有是非分明的道德。只有戴面具的老鼠，在暗处爬来爬去。
+N1_DecoderRadio_JackRyderRadio_RYDER_080	鼠王的广播、电台与回声/N1_DecoderRadio_JackRyderRadio	杰克·莱德	And to them I say: watch out. You're not the only ones creeping.	我要对他们说：小心点。在暗处爬的，可不止你们。
+N1_DecoderRadio_JackRyderRadio_RYDER_090	鼠王的广播、电台与回声/N1_DecoderRadio_JackRyderRadio	杰克·莱德	Ryder out.	莱德，下线。
+N1_DecoderRadio_GCRFinancialRadio_TOUCH_010	鼠王的广播、电台与回声/N1_DecoderRadio_GCRFinancialRadio	罗布·塔奇斯通	From GCR, I’m Rob Touchstone with today’s financial headlines.	这里是GCR，我是罗布·塔奇斯通，为你播报今天的财经要闻。
+N1_DecoderRadio_GCRFinancialRadio_TOUCH_020	鼠王的广播、电台与回声/N1_DecoderRadio_GCRFinancialRadio	罗布·塔奇斯通	A night of rioting by the rat cult sent shockwaves through the stock market, as many investors abandoned their long-term investment philosophies by selling their shares of Gotham-based companies.	老鼠教团一夜暴乱，震动股市，许多投资者放弃了长期投资理念，抛售总部设在哥谭的公司股票。
+N1_DecoderRadio_GCRFinancialRadio_TOUCH_030	鼠王的广播、电台与回声/N1_DecoderRadio_GCRFinancialRadio	罗布·塔奇斯通	Concerns about the impact of violent social unrest on productivity were captured by one investor, who said that he could not risk his life savings on a business when, quote, “some maniac in a mouse costume can just burn it down.”	暴力骚乱会如何影响生产力，一位投资者道出了众人的担忧，他说，他不能拿毕生积蓄去赌一家企业，原话是，“随便哪个穿老鼠戏服的疯子就能把它烧光”。
+N1_DecoderRadio_GCRFinancialRadio_TOUCH_040	鼠王的广播、电台与回声/N1_DecoderRadio_GCRFinancialRadio	罗布·塔奇斯通	Shares of Wayne Enterprises have taken the biggest hit, tumbling to a three-year low. It didn’t help that notoriously flaky CEO Bruce Wayne was absent from crucial meetings this week.	韦恩企业的股价受创最重，跌至三年来最低点。首席执行官布鲁斯·韦恩向来以不靠谱闻名，本周又缺席了多场关键会议，更是雪上加霜。
+N1_DecoderRadio_GCRFinancialRadio_TOUCH_050	鼠王的广播、电台与回声/N1_DecoderRadio_GCRFinancialRadio	罗布·塔奇斯通	Meanwhile, GothCorp continues to struggle in the wake of former CEO Ferris Boyle’s manslaughter conviction in the death of Nora Fries.	与此同时，前首席执行官费里斯·博伊尔因诺拉·弗莱斯之死被判过失杀人罪后，哥谭集团仍在苦苦挣扎。
+N1_DecoderRadio_GCRFinancialRadio_TOUCH_060	鼠王的广播、电台与回声/N1_DecoderRadio_GCRFinancialRadio	罗布·塔奇斯通	Rumors of a potential buyout from Stagg Enterprises might be good for the company, but shareholders should expect a significantly reduced return on their investment.	有传言称斯塔格企业可能出手收购，这对公司或许是好事，但股东应做好准备，投资回报会大幅缩水。
+N1_MAX_CellBlock_BaneEchoA_BAANE_010	鼠王的广播、电台与回声/N1_MAX_CellBlock_BaneEchoA	贝恩	May you find the peace in death that you did not find in life.	愿你在死亡中找到你活着时没有找到的安宁。
+N1_MAX_CellBlock_BaneEchoA_BATMN_020	鼠王的广播、电台与回声/N1_MAX_CellBlock_BaneEchoA	蝙蝠侠	I'm not looking for peace.	我要的不是安宁。
+N1_MAX_CellBlock_BaneEchoA_BATMN_030	鼠王的广播、电台与回声/N1_MAX_CellBlock_BaneEchoA	蝙蝠侠	I trained to fight crooks and killers, not monsters like Bane and the Joker.	我受的训练是对付盗匪和杀手，不是贝恩和小丑那样的怪物。
+N1_MAX_CellBlock_BaneEchoA_ALFRD_040	鼠王的广播、电台与回声/N1_MAX_CellBlock_BaneEchoA	阿尔弗雷德	Still you rose to the challenge and defeated them.	可您还是迎难而上，击败了他们。
+N1_MAX_CellBlock_BaneEchoA_BATMN_050	鼠王的广播、电台与回声/N1_MAX_CellBlock_BaneEchoA	蝙蝠侠	For now.	暂时而已。
+N1_MAX_CellBlock_BaneEchoB_BAANE_010	鼠王的广播、电台与回声/N1_MAX_CellBlock_BaneEchoB	贝恩	You will fight me with all your resolve, or you will die. Someone is going to die. The question of which one of us it is... is in your hands.	你会拼尽全力跟我打，不然你就会死。总得有人死。至于是我们当中的哪一个……就看你了。
+N1_MAX_CellBlock_BaneEchoB_BATMN_020	鼠王的广播、电台与回声/N1_MAX_CellBlock_BaneEchoB	蝙蝠侠	I should've been there to protect you from Bane.	我本该在那里保护你，不让贝恩伤害你。
+N1_MAX_CellBlock_BaneEchoB_ALFRD_030	鼠王的广播、电台与回声/N1_MAX_CellBlock_BaneEchoB	阿尔弗雷德	And if you had been, Firefly would have murdered dozens on the Pioneer's Bridge.	如果您在那里，萤火虫就会在先锋桥上杀害几十个人。
+N1_MAX_CellBlock_BaneEchoB_BATMN_040	鼠王的广播、电台与回声/N1_MAX_CellBlock_BaneEchoB	蝙蝠侠	I left you in harm’s way. Never again.	我让你陷入了险境。绝不会有下次。
+N1_MAX_CellBlock_BaneEchoC_BAANE_010	鼠王的广播、电台与回声/N1_MAX_CellBlock_BaneEchoC	贝恩	I am in your house, Bruce. Come home. Say your goodbyes. I have left enough life in him for some final words, if you hurry.	我在你家里，布鲁斯。回家吧。跟他道别。我给他留了一口气，够他说几句遗言，如果你赶快的话。
+N1_MAX_CellBlock_BaneEchoC_BATMN_020	鼠王的广播、电台与回声/N1_MAX_CellBlock_BaneEchoC	蝙蝠侠	I need to be more careful protecting my identity. If Bane found out, others could, too.	我得更小心地保护身份。贝恩能查出来，别人也能。
+N1_MAX_CellBlock_BaneEchoC_ALFRD_030	鼠王的广播、电台与回声/N1_MAX_CellBlock_BaneEchoC	阿尔弗雷德	If I may, sir, you could always try spending more time as Bruce Wayne. Cultivate an image that would discourage that sort of investigation.	恕我多嘴，先生，您总可以试着多花点时间当布鲁斯·韦恩。塑造一个让人懒得往那方面查的形象。
+N1_MAX_CellBlock_BaneEchoC_BATMN_040	鼠王的广播、电台与回声/N1_MAX_CellBlock_BaneEchoC	蝙蝠侠	Right now, stopping the Rat King is my only priority.	眼下，阻止鼠王是我唯一的要务。
+N1_MAX_CellBlock_MartinJosephEchoA_WARDN_010	鼠王的广播、电台与回声/N1_MAX_CellBlock_MartinJosephEchoA	马丁·约瑟夫	I'd heard the rumors, but...you...you're not supposed to be real!	我听过那些传言，但是……你……你不该真的存在啊！
+N1_MAX_CellBlock_MartinJosephEchoA_BATMN_020	鼠王的广播、电台与回声/N1_MAX_CellBlock_MartinJosephEchoA	蝙蝠侠	Where is Black Mask?	黑面具在哪？
+N1_MAX_CellBlock_MartinJosephEchoA_WARDN_030	鼠王的广播、电台与回声/N1_MAX_CellBlock_MartinJosephEchoA	马丁·约瑟夫	What was I supposed to do? He threatened my family! All I did was clear my men out of one wing...	我能怎么办？他威胁我的家人！我只不过是把一个区里的人撤走了……
+N1_MAX_CellBlock_MartinJosephEchoA_BATMN_040	鼠王的广播、电台与回声/N1_MAX_CellBlock_MartinJosephEchoA	蝙蝠侠	You're the warden of this prison. You're supposed to stand up to criminals, not let them push you around.	你是这座监狱的典狱长。你应该对抗罪犯，而不是任他们摆布。
+N1_MAX_CellBlock_MartinJosephEchoA_BATMN_050	鼠王的广播、电台与回声/N1_MAX_CellBlock_MartinJosephEchoA	蝙蝠侠	Martin Joseph wasn't cut out to run Blackgate.	马丁·约瑟夫不是管理黑门监狱的料。
+N1_MAX_CellBlock_MartinJosephEchoA_ALFRD_060	鼠王的广播、电台与回声/N1_MAX_CellBlock_MartinJosephEchoA	阿尔弗雷德	His tenure as warden was marred by endless scandal, but I doubt the new management is any better.	他当典狱长期间丑闻不断，但我怀疑新的管理层也好不到哪去。
+N1_MAX_CellBlock_DeathstrokeEcho_BATMN_010	鼠王的广播、电台与回声/N1_MAX_CellBlock_DeathstrokeEcho	蝙蝠侠	You should've known trying to kill me was a waste of your time.	你早该知道，想杀我就是浪费你的时间。
+N1_MAX_CellBlock_DeathstrokeEcho_DEATH_020	鼠王的广播、电台与回声/N1_MAX_CellBlock_DeathstrokeEcho	丧钟	You won't have to worry about that anymore. Not unless someone else puts up 50 million bucks.	这你以后就不用担心了。除非又有人出五千万美元。
+N1_MAX_CellBlock_DeathstrokeEcho_BATMN_030	鼠王的广播、电台与回声/N1_MAX_CellBlock_DeathstrokeEcho	蝙蝠侠	I wasn't worried.	我本来就没担心。
+N1_MAX_CellBlock_DeathstrokeEcho_ALFRD_040	鼠王的广播、电台与回声/N1_MAX_CellBlock_DeathstrokeEcho	阿尔弗雷德	I suppose we shouldn't be surprised he escaped.	他逃走了，我想我们不该感到意外。
+N1_MAX_CellBlock_DeathstrokeEcho_BATMN_050	鼠王的广播、电台与回声/N1_MAX_CellBlock_DeathstrokeEcho	蝙蝠侠	He didn’t. They released him on federal orders. Slade’s got friends in high places...and when this is over, I’m going to find out who they are.	他没逃。他们奉联邦的命令放了他。斯莱德上面有人……等这件事结束，我会查出他们是谁。
+N1_MAX_CellBlock_FireflyEcho_FRFLY_010	鼠王的广播、电台与回声/N1_MAX_CellBlock_FireflyEcho	萤火虫	How do you want to die? The quick, incinerating flash of an explosion? Or a nice, slow burn?	你想怎么死？是痛快的，瞬间把人烧成灰的爆炸？还是舒舒服服地慢慢烧？
+N1_MAX_CellBlock_FireflyEcho_BATMN_020	鼠王的广播、电台与回声/N1_MAX_CellBlock_FireflyEcho	蝙蝠侠	You can give up now or I can make you surrender. Your choice.	你可以现在就放弃，不然我就逼你投降。你自己选。
+N1_MAX_CellBlock_FireflyEcho_FRFLY_030	鼠王的广播、电台与回声/N1_MAX_CellBlock_FireflyEcho	萤火虫	Don't hate me, Batman. I just want to melt your face.	别恨我，蝙蝠侠。我只是想把你的脸烧化。
+N1_MAX_CellBlock_FireflyEcho_BATMN_040	鼠王的广播、电台与回声/N1_MAX_CellBlock_FireflyEcho	蝙蝠侠	Firefly was one of Harvey's first convictions as DA. Now serving nine consecutive life sentences.	萤火虫是哈维当上检察官后最早定罪的人之一。现在正连续服九个无期徒刑。
+N1_MAX_CellBlock_FireflyEcho_ALFRD_050	鼠王的广播、电台与回声/N1_MAX_CellBlock_FireflyEcho	阿尔弗雷德	Certainly well deserved. His destruction of Pioneer's Bridge was a terrorist act—which would have ended in mass casualties had you not intervened.	那绝对是罪有应得。他摧毁先锋桥是恐怖行为——要不是您出手，就会造成重大伤亡。
+N1_YRD_Echo_BronzeTigerAndPenguin_PENGU_010	鼠王的广播、电台与回声/N1_YRD_Echo_BronzeTigerAndPenguin	企鹅人	Welcome to my arena! Simple rules, gentlemen: The one that doesn't die keeps fighting.	欢迎来到我的竞技场！规则很简单，先生们：没死的人继续打。
+N1_YRD_Echo_BronzeTigerAndPenguin_TURNR_020	鼠王的广播、电台与回声/N1_YRD_Echo_BronzeTigerAndPenguin	本·特纳	I'm sorry, Batman, but I'm sure you'd do the same in my position.	对不起，蝙蝠侠，但我相信换作是你，也会这么做。
+N1_YRD_Echo_BronzeTigerAndPenguin_BATMN_030	鼠王的广播、电台与回声/N1_YRD_Echo_BronzeTigerAndPenguin	蝙蝠侠	I wouldn't be in your position, Turner.	我不会落到你这步田地，特纳。
+N1_YRD_Echo_BronzeTigerAndPenguin_BATMN_040	鼠王的广播、电台与回声/N1_YRD_Echo_BronzeTigerAndPenguin	蝙蝠侠	Turner hurt a lot of inmates before I stopped him.	在我阻止他之前，特纳伤了很多囚犯。
+N1_YRD_Echo_BronzeTigerAndPenguin_ALFRD_050	鼠王的广播、电台与回声/N1_YRD_Echo_BronzeTigerAndPenguin	阿尔弗雷德	Perhaps he was making the best of a bad situation.	或许他只是在糟糕的处境里尽力而为。
+N1_YRD_Echo_BronzeTigerAndPenguin_ALFRD_060	鼠王的广播、电台与回声/N1_YRD_Echo_BronzeTigerAndPenguin	阿尔弗雷德	The Penguin forced him to fight, but few other inmates would have the skill or inclination to defeat their opponents without permanent injury.	企鹅人逼他上场打斗，但别的囚犯里，很少有人有这个本事，或愿意在击败对手时不留下终身伤残。
+N1_YRD_Echo_BronzeTigerAndPenguin_BATMN_070	鼠王的广播、电台与回声/N1_YRD_Echo_BronzeTigerAndPenguin	蝙蝠侠	Turner was trained by the League of Assassins. They don't teach their students how to pull punches.	特纳受过刺客联盟的训练。他们可不教学生手下留情。
+N1_YRD_Yard_CatwomanEcho_SLINA_010	鼠王的广播、电台与回声/N1_YRD_Yard_CatwomanEcho	瑟琳娜·凯尔	When things went boom, I was just gonna grab my suit and find a way out.	爆炸的时候，我本来只想拿上战衣，找条路出去。
+N1_YRD_Yard_CatwomanEcho_SLINA_020	鼠王的广播、电台与回声/N1_YRD_Yard_CatwomanEcho	瑟琳娜·凯尔	I'm just a thief, not a psychopathic murderer like everyone else in here.	我只是个小偷，不像这里其他人，全是杀人的疯子。
+N1_YRD_Yard_CatwomanEcho_BATMN_025	鼠王的广播、电台与回声/N1_YRD_Yard_CatwomanEcho	蝙蝠侠	Catwoman was right. She was not like the other inmates.	猫女说得对。她和别的囚犯不一样。
+N1_YRD_Yard_CatwomanEcho_ALFRD_030	鼠王的广播、电台与回声/N1_YRD_Yard_CatwomanEcho	阿尔弗雷德	Especially now that TYGER’s transferred all female prisoners to their facility in Blüdhaven.	何况TYGER现在已经把所有女囚转移到了他们在布鲁德海文的监狱。
+N1_YRD_Yard_CatwomanEcho_BATMN_040	鼠王的广播、电台与回声/N1_YRD_Yard_CatwomanEcho	蝙蝠侠	Blüdhaven couldn’t hold her either.	布鲁德海文也没能关住她。
+N1_YRD_Yard_CatwomanEcho_ALFRD_050	鼠王的广播、电台与回声/N1_YRD_Yard_CatwomanEcho	阿尔弗雷德	Do I detect a touch of admiration in your voice, sir? Or perhaps romance?	先生，我是不是听出您的声音里有一丝欣赏？或者说，爱意？
+N1_YRD_Yard_CatwomanEcho_BATMN_060	鼠王的广播、电台与回声/N1_YRD_Yard_CatwomanEcho	蝙蝠侠	She's just good at what she does, Alfred.	她只是很擅长做她的事，阿尔弗雷德。

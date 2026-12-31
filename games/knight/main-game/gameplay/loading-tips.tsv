@@ -1,0 +1,184 @@
+id	scene	speaker	en	zh
+FRONTEND/DeathTips/Ch3_Leave_Gordon	FRONTEND/DeathTips		Take out the militia vehicles before they capture Commissioner Gordon.	在民兵车辆抓住戈登局长之前将其摧毁。
+FRONTEND/DeathTips/Stagg_Lock_MiniGun	FRONTEND/DeathTips		The Remote Hacking Device can be used to lock enemies inside the research lab and separate them from the others.	可以用远程黑客装置把敌人锁在研究实验室里，与其他人隔开。
+FRONTEND/DeathTips/Ch5_Ivy_Plant1_Run_Away	FRONTEND/DeathTips		Stop the militia soldiers from killing Ivy’s plant before it matures.	在毒藤女的植物长成之前，阻止民兵杀死它。
+FRONTEND/DeathTips/IvyTunnel	FRONTEND/DeathTips		Use the Remote Hacking Device to temporarily blind enemy drones and remain undetected.	使用远程黑客装置暂时致盲敌方无人机，避免被发现。
+FRONTEND/DeathTips/Ch7_Attack_On_Botanical_Gardens_Run_Away	FRONTEND/DeathTips		Protect Ivy from the militia’s assault on the Botanical Gardens.	保护毒藤女，抵御民兵对植物园的进攻。
+FRONTEND/DeathTips/Ch7_Cloudburst_Coolant_Lines	FRONTEND/DeathTips		After rupturing each coolant line, fall back as quickly as possible before the Cloudburst Tank can lock on and destroy the Batmobile.	每打破一根冷却管，就要尽快后撤，别让云爆坦克锁定并摧毁蝙蝠车。
+FRONTEND/DeathTips/Ch7_Cloudburst_Final_Sowdown	FRONTEND/DeathTips		Concentrate firepower on the Cloudburst device to destroy the Arkham Knight’s tank.	集中火力攻击云爆装置，摧毁阿卡姆骑士的坦克。
+FRONTEND/DeathTips/Ch7_Cloudburst_With_Support	FRONTEND/DeathTips		The Cloudburst Tank is too well armored for a head-on attack. Take out the Cobra drones first while the Batwing scans for weaknesses.	云爆坦克装甲太厚，不能正面强攻。先摧毁眼镜蛇无人机，让蝙蝠战机扫描它的弱点。
+FRONTEND/DeathTips/Ch7_FilmB4	FRONTEND/DeathTips		Avoid detection while defusing the explosives placed by Johnny Charisma around the room.	拆除约翰尼·卡里斯玛布置在房间里的炸弹时，不要被发现。
+FRONTEND/DeathTips/Ch7_Ivy_Plant_CityY_Run_Away	FRONTEND/DeathTips		Protect Ivy’s plant from the attacking militia forces.	保护毒藤女的植物，抵御来袭的民兵部队。
+FRONTEND/DeathTips/Ch8_Excavator_Maze_Only	FRONTEND/DeathTips		Search the tunnels for a way to take out the Arkham Knight’s excavator.	在隧道里寻找摧毁阿卡姆骑士挖掘机的办法。
+FRONTEND/DeathTips/Ch9_GCPD_Assault_Run_Away	FRONTEND/DeathTips		Stop the militia assault on GCPD before they break into the Prisoner Detention area.	在民兵闯进GCPD囚犯羁押处之前，阻止他们的进攻。
+FRONTEND/DeathTips/Ch9_GCPD_Car_Park_Hiding	FRONTEND/DeathTips		Engage the militia drones to draw their fire before GCPD is razed to the ground.	与民兵的无人机交战，吸引它们的火力，别让GCPD被夷为平地。
+FRONTEND/DeathTips/Riddler1	FRONTEND/DeathTips		Search the room for ways to control the electrified floor panels.	在房间里寻找控制通电地板的办法。
+FRONTEND/DeathTips/Riddler2	FRONTEND/DeathTips		Riddler does not play by the rules. Check to make sure he is not cheating.	谜语人不按规矩来。查一查他有没有作弊。
+FRONTEND/DeathTips/Riddler3	FRONTEND/DeathTips		Riddler has created this death trap to be impossible to solve. You will need to collect all your gadgets and upgrades to outsmart him.	谜语人把这个死亡陷阱设计得无法破解。你得集齐所有装备和升级，才能智胜他。
+FRONTEND/DeathTips/Banks_RIG_TrapsHint	FRONTEND/DeathTips		The Remote Hacking Device can be used to activate traps in the room to help take down Two-Face’s crew.	可用远程黑客装置启动房间里的陷阱，帮忙放倒双面人的手下。
+FRONTEND/DeathTips/PenguinChase1	FRONTEND/DeathTips		Grapple and glide above the Gotham rooftops, keeping track of Penguin’s weapons truck on the streets below.	用抓钩和滑翔在哥谭屋顶上空移动，盯紧下方街道上企鹅人的武器货车。
+FRONTEND/DeathTips/PenguinChase2	FRONTEND/DeathTips		Leave the Penguin truck unharmed and track it back to a weapons cache.	不要破坏企鹅人的货车，跟踪它找到武器库。
+FRONTEND/DeathTips/Dollotron_Death	FRONTEND/DeathTips		Use a Ground Takedown, Beat Down or Environment Takedown to keep the Dollotrons down.	用地面击倒、猛击或环境击倒，才能让玩偶人爬不起来。
+FRONTEND/DeathTips/Hush_CounterTooLate	FRONTEND/DeathTips		You reacted too late. Be ready to counter as soon as he removes the gun from Lucius.	你反应太慢了。他一把枪从卢修斯身上移开，就要立刻反击。
+FRONTEND/DeathTips/Hush_CounterTooSoon	FRONTEND/DeathTips		You reacted too early and Lucius was killed. Be ready to counter as soon as he removes the gun from Lucius.	你反应太早，卢修斯被杀了。他一把枪从卢修斯身上移开，就要立刻反击。
+FRONTEND/DeathTips/Deacon	FRONTEND/DeathTips		Rescue Jack Ryder before Deacon Blackfire sacrifices him.	在黑火执事献祭杰克·莱德之前，把他救出来。
+FRONTEND/DeathTips/APC_Interogation_Leave_Area	FRONTEND/DeathTips		Capture and interrogate the driver before he escapes.	在司机逃跑之前抓住并审问他。
+FRONTEND/DeathTips/DeathTips_MilitiaBombs_011	FRONTEND/DeathTips		The virus upload destabilized the explosive device. You moved too far away and the connection was lost, causing it to detonate.	上传病毒让爆炸装置变得不稳定。你离得太远，连接中断，导致它爆炸。
+FRONTEND/DeathTips/MilitiaBombs	FRONTEND/DeathTips		The militia will detonate their entire network of explosives if you leave the area while hacking one of their devices.	入侵民兵装置时要是离开该区域，民兵就会引爆整个爆炸物网络。
+FRONTEND/DeathTips/Mini_Predator_Drones	FRONTEND/DeathTips		Take out the Boa Drone controller to disable the drone scanning the area. Steal the control codes using the Remote Hacking Device to turn the drone against the militia soldiers.	放倒巨蚺无人机操控员，可使正在扫描该区域的无人机失效。用远程黑客装置窃取控制代码，可让无人机倒戈攻击民兵士兵。
+FRONTEND/DeathTips/Armour_Ballistic	FRONTEND/DeathTips		Purchase the Ballistic Armor upgrade for the Batsuit to absorb more damage from firearms.	购买蝙蝠战衣的防弹护甲升级，可以承受更多枪械伤害。
+FRONTEND/DeathTips/Armour_Batmobile	FRONTEND/DeathTips		Purchase the Batmobile Armor upgrade to be able to take more damage in combat.	购买蝙蝠车的装甲升级，可以在战斗中承受更多伤害。
+FRONTEND/DeathTips/Armour_Combat	FRONTEND/DeathTips		Purchase the Melee Armor upgrade for the Batsuit to be able to absorb more damage in combat.	购买蝙蝠战衣的近战护甲升级，可以在格斗中承受更多伤害。
+FRONTEND/DeathTips/Armoured_Thugs1	FRONTEND/DeathTips		Brutes are invulnerable to most attacks. Use the Beat Down move to unleash a flurry of blows to take them out.	壮汉不怕大多数攻击。用猛击打出一连串拳头，将其解决。
+FRONTEND/DeathTips/Armoured_thugs2	FRONTEND/DeathTips		Minigunners cannot be taken down silently. Use melee attacks or gadget traps to take them out.	转管机枪手无法无声击倒。用近战攻击或装备陷阱解决他们。
+FRONTEND/DeathTips/Armoured_Thugs_EnvironmentTakedown	FRONTEND/DeathTips		Brutes can be incapacitated by luring them near to an Environment Takedown location to finish them off in one move.	把壮汉引到环境击倒的位置附近，一招就能让其失去行动能力。
+FRONTEND/DeathTips/Batmobile_Missile_Tank	FRONTEND/DeathTips		Use the Batmobile’s Vulcan Gun to shoot down incoming missiles.	用蝙蝠车的火神机枪击落来袭导弹。
+FRONTEND/DeathTips/Batmobile_Predator_Heavy_Tank	FRONTEND/DeathTips		Use the radar to sneak up behind Cobra drones and lock on to the weak point with the 60mm cannon before firing.	利用雷达悄悄绕到眼镜蛇无人机背后，用60毫米火炮锁定弱点，再开火。
+FRONTEND/DeathTips/Brute_Shield	FRONTEND/DeathTips		Brutes using shields can be opened up for a Beat Down by first performing an Aerial Attack to break open their defenses.	对付持盾的壮汉，先用空中攻击打破其防御，就能施展猛击。
+FRONTEND/DeathTips/Brute_Stun_Fists	FRONTEND/DeathTips		Use the Remote Electrical Charge to temporarily disable Brutes with charged up suits, opening them up for a Beat Down.	用遥控电荷枪使战衣带电的壮汉暂时失效，就能施展猛击。
+FRONTEND/DeathTips/Camouflaged_Soldier	FRONTEND/DeathTips		Soldiers wearing optical camouflage armor are not highlighted in Detective Mode. However any sound they make is picked up and can be used to identify their approximate position.	穿着光学伪装装甲的士兵，在侦探模式中不会标示出来。但他们发出的任何声音都会被捕捉到，可以借此判断大致位置。
+FRONTEND/DeathTips/Choppers1	FRONTEND/DeathTips		Keep track of the militia drones’ searchlights and navigate around these to avoid being spotted.	留意民兵无人机的探照灯，绕开它们，以免被发现。
+FRONTEND/DeathTips/Combat_Charged_Up	FRONTEND/DeathTips		Use the Batclaw to discharge the electricity in a militia soldier who has had their suit charged by a medic. Follow this up with a strike for the double damage Batclaw Slam.	民兵士兵的战衣被医疗兵充电后，用蝙蝠爪可以放掉其中的电。再接上打击，就能施展双倍伤害的蝙蝠爪重摔。
+FRONTEND/DeathTips/Combat_Medics	FRONTEND/DeathTips		Prioritize the medics to prevent them from reviving any knocked out soldiers.	优先解决医疗兵，防止他们救起被击昏的士兵。
+FRONTEND/DeathTips/CW_Wrong_Key	FRONTEND/DeathTips		Analyze the Riddler grid to identify the correct key for Catwoman’s collar.	分析谜语人网格，找出猫女项圈的正确钥匙。
+FRONTEND/DeathTips/Deadshot1	FRONTEND/DeathTips		Alternate between diving and gliding to cover large distances quickly.	交替俯冲和滑翔，可以迅速飞越很远的距离。
+FRONTEND/DeathTips/Demon_trial_gliding	FRONTEND/DeathTips		Alternate between diving and gliding to cover large distances quickly.	交替俯冲和滑翔，可以迅速飞越很远的距离。
+FRONTEND/DeathTips/Detective_Mode_Detector	FRONTEND/DeathTips		Some soldiers are armed with a device which can track Batman’s location if they detect prolonged use of Detective Mode. Use this mode sparingly until the target is taken down.	有些士兵带有一种装置，如果侦测到你长时间使用侦探模式，就能追踪蝙蝠侠的位置。解决该目标之前，要少用侦探模式。
+FRONTEND/DeathTips/DragonHint	FRONTEND/DeathTips		The Remote Hacking Device can be used to temporarily blind militia drones so Batman can pass undetected.	可以用远程黑客装置使民兵无人机暂时失明，让蝙蝠侠不被察觉地通过。
+FRONTEND/DeathTips/Fallen1	FRONTEND/DeathTips		Use the Counter move to deflect incoming attacks.	用反击挡开来袭的攻击。
+FRONTEND/DeathTips/GargoyleExplode	FRONTEND/DeathTips		Enemies will deploy mines on Vantage Points if they detect you are attacking from above.	如果敌人察觉你从上方攻击，就会在制高点上布置地雷。
+FRONTEND/DeathTips/General1	FRONTEND/DeathTips		Use Vantage Points and Detective Mode to survey the area and plan your attack.	利用制高点和侦探模式观察区域，规划你的进攻。
+FRONTEND/DeathTips/General2	FRONTEND/DeathTips		The Arkham Knight’s militia adapt their behavior to make them less vulnerable to takedowns you’ve used. Adapt yours to stay one step ahead.	阿卡姆骑士的民兵会调整行动，让你用过的击倒招式不再那么有效。你也要随之改变，始终领先一步。
+FRONTEND/DeathTips/General3	FRONTEND/DeathTips		Get in close behind enemies for Silent Takedowns to avoid attracting other enemies.	从背后贴近敌人，施展无声击倒，以免引来其他敌人。
+FRONTEND/DeathTips/General4	FRONTEND/DeathTips		If detected, grapple up and swing quickly between Vantage Points to escape.	如果被发现，就用抓钩上去，在制高点之间快速摆荡脱身。
+FRONTEND/DeathTips/General5	FRONTEND/DeathTips		Isolate groups of up to 3 enemies to take out with the Fear Takedown.	孤立最多3人的敌群，用恐惧击倒将其解决。
+FRONTEND/DeathTips/General6	FRONTEND/DeathTips		Beware the Batman: If an enemy is surprised by Batman appearing close to his position, the shock of seeing you will give you a brief window opportunity to take him down before he can respond.	当心蝙蝠侠：如果蝙蝠侠突然出现在敌人近处，对方会大吃一惊，这份惊吓会给你短暂的机会，在他反应过来之前将其击倒。
+FRONTEND/DeathTips/General_combat1	FRONTEND/DeathTips		Use Quickfire Batarangs while in a combo to knock down up to three enemies at once for crowd control.	连击中速射蝙蝠镖，可以一次打倒最多三名敌人，控制敌群。
+FRONTEND/DeathTips/General_combat1CW	FRONTEND/DeathTips		Use Quickfire Bolas while in a combo to knock down up to three enemies at once for crowd control.	连击中速射流星索，可以一次打倒最多三名敌人，控制敌群。
+FRONTEND/DeathTips/General_combat1HQ	FRONTEND/DeathTips		Use Quickfire Snare Traps while in a combo to knock down up to three enemies at once for crowd control.	连击中速射套索陷阱，可以一次打倒最多三名敌人，控制敌群。
+FRONTEND/DeathTips/General_combat1NW	FRONTEND/DeathTips		Use Quickfire Escrima Sticks while in a combo to knock down up to three enemies at once for crowd control.	连击中速射短棍，可以一次打倒最多三名敌人，控制敌群。
+FRONTEND/DeathTips/General_combat1RB	FRONTEND/DeathTips		Use Quickfire Shuriken while in a combo to knock down up to three enemies at once for crowd control.	连击中速射手里剑，可以一次打倒最多三名敌人，控制敌群。
+FRONTEND/DeathTips/General_combat1RH	FRONTEND/DeathTips		Use Quickfire Handguns while in a combo to knock down up to three enemies at once for crowd control.	连击中速射手枪，可以一次打倒最多三名敌人，控制敌群。
+FRONTEND/DeathTips/General_combat2	FRONTEND/DeathTips		If surrounded, use Evade to escape and give yourself more space and time.	如果被包围，就用闪避脱身，为自己争取更多空间和时间。
+FRONTEND/DeathTips/Gun_Locker1	FRONTEND/DeathTips		Listen for alarm sounds on Weapons Crates and prioritize enemies trying to access them.	留意武器箱的警报声，优先对付试图打开它们的敌人。
+FRONTEND/DeathTips/Gun_thug	FRONTEND/DeathTips		Use Detective Mode to identify armed enemies and prioritize before engaging in combat.	开战前，用侦探模式找出持枪的敌人，安排好先后次序。
+FRONTEND/DeathTips/Heartbeat_monitors	FRONTEND/DeathTips		Armed enemies will perform regular radio check-ins to confirm the status of their allies. If an enemy fails to check-in, this will alert them to your presence. Keep on the move to avoid detection.	持枪的敌人会定时用无线电报到，确认同伴的状况。如果有人没有报到，他们就会察觉你的存在。不断移动，避免被发现。
+FRONTEND/DeathTips/HideoutA3_Gas	FRONTEND/DeathTips		Escape from the closed wing via a hatch in the shutter before the gas is released.	毒气放出来之前，从卷帘门上的小门逃出封闭的侧翼。
+FRONTEND/DeathTips/HideoutB1	FRONTEND/DeathTips		The Disruptor can be used to sabotage enemy weaponry and equipment before initiating combat.	开战之前，可以用干扰器破坏敌人的武器和装备。
+FRONTEND/DeathTips/Jammer_thugs1	FRONTEND/DeathTips		Neutralize the enemy with the Signal Jammer backpack to unscramble Detective Mode and reveal the location of the remaining threats in the area.	解决背着信号干扰背包的敌人，就能恢复侦探模式，看清区域内其余威胁的位置。
+FRONTEND/DeathTips/Knife	FRONTEND/DeathTips		Enemies with knives or bottles attack with multiple swipes. Hold Counter and away from the enemy to avoid these combo attacks.	手持刀具或瓶子的敌人会连续挥砍。按住反击键，同时远离敌人，就能躲开这些连续攻击。
+FRONTEND/DeathTips/Mine_Layers	FRONTEND/DeathTips		Enemies equipped with mines will deploy these to restrict movement in areas where Batman is detected.	带有地雷的敌人会在发现蝙蝠侠的区域布雷，限制其行动。
+FRONTEND/DeathTips/Minigun_Thugs_EnvironmentTakedown	FRONTEND/DeathTips		Minigunners can be instantly incapacitated if lured near to an Environment Takedown.	把转管机枪手引到环境击倒的位置附近，就能瞬间让其失去行动能力。
+FRONTEND/DeathTips/MovieRooftop_VoiceSynth	FRONTEND/DeathTips		The Voice Synthesizer can be used to send Harley’s men into traps you have set up. Targets can be selected through walls in Detective Mode.	可以用语音合成器让哈莉的手下走进你布下的陷阱。在侦探模式中，可以隔墙选择目标。
+FRONTEND/DeathTips/Ninja1	FRONTEND/DeathTips		Combat Experts can attack with multiple swipes of their sword in a short space of time. Hold Counter and away from the enemy to avoid these combo attacks.	格斗专家会在短时间内用剑连续挥砍。按住反击键，同时远离敌人，就能躲开这些连续攻击。
+FRONTEND/DeathTips/PDLCBomb2	FRONTEND/DeathTips		Defuse the bomb before the time expires.	在时间耗尽前拆除炸弹。
+FRONTEND/DeathTips/Predator_Medics	FRONTEND/DeathTips		Prioritize the medics to prevent them from reviving any knocked out soldiers.	优先解决医疗兵，防止他们救起被击昏的士兵。
+FRONTEND/DeathTips/Projectiles1	FRONTEND/DeathTips		If an enemy throws an object, use Counter to catch it and then press quickly in the direction you want to throw it.	如果敌人投掷物体，用反击接住，再迅速推向你想扔的方向。
+FRONTEND/DeathTips/Projectiles2	FRONTEND/DeathTips		Pick up objects from the floor and use them to hit enemies at range before your opponents have a chance to grab them.	捡起地上的物体，用来攻击远处的敌人，别让对手抢先拿到。
+FRONTEND/DeathTips/Pursuit_Mode_Chase1	FRONTEND/DeathTips		Use the Side Swipe to dodge incoming rockets and to take down militia vehicles.	用侧面撞击躲避来袭火箭弹，并击毁民兵车辆。
+FRONTEND/DeathTips/Pursuit_Mode_Chase2	FRONTEND/DeathTips		Drift to recharge the Batmobile’s afterburner faster.	漂移可以更快地为蝙蝠车的加力推进器充能。
+FRONTEND/DeathTips/RedHood_DroneHint	FRONTEND/DeathTips		The Remote Hacking Device can be used to temporarily blind Jason Todd’s Boa Sentry Drone.	可以用远程黑客装置使杰森·托德的巨蚺哨戒无人机暂时失明。
+FRONTEND/DeathTips/Return_To_Batmobile	FRONTEND/DeathTips		Return to the Batmobile or call it to your location to prevent it from being destroyed when under attack.	蝙蝠车遭到攻击时，返回车内，或把它呼叫到你的位置，防止其被摧毁。
+FRONTEND/DeathTips/Riot_Fail1	FRONTEND/DeathTips		Electrify the Remote Controlled Batarang and target the rioter to disarm Riddler’s bomb.	让遥控蝙蝠镖带电，再瞄准那名暴徒，拆除谜语人的炸弹。
+FRONTEND/DeathTips/RiotBombs	FRONTEND/DeathTips		Knocking Riddler’s victim unconscious will detonate the bomb. Use an electric shock to defuse it.	把谜语人的受害者打昏会引爆炸弹。用电击将其解除。
+FRONTEND/DeathTips/Sentry_Gun	FRONTEND/DeathTips		Take out sentry guns to free up movement around an area. Move in close without being detected to disable this equipment.	解决哨戒炮，就能在区域内自由行动。在不被发现的情况下靠近，使其停用。
+FRONTEND/DeathTips/Sentry_Gun_Deployed	FRONTEND/DeathTips		Sentry guns will be deployed in areas where Batman’s presence is detected. Vary attack locations to keep the enemy guessing.	敌人会在发现蝙蝠侠的区域部署哨戒炮。变换攻击位置，让敌人摸不透你。
+FRONTEND/DeathTips/Shield_Thug	FRONTEND/DeathTips		Enemies using shields will block most attacks. Use the Aerial Attack move to pound down on them from above where their shield will not protect them.	持盾的敌人会挡下大多数攻击。用空中攻击从上方重击，那里盾牌护不住他们。
+FRONTEND/DeathTips/Simultaneous_Attacks	FRONTEND/DeathTips		If multiple enemies attack at the same time, tap the Counter button multiple times to defend yourself.	如果多名敌人同时攻击，就连按多次反击键来防御。
+FRONTEND/DeathTips/Sniper_First	FRONTEND/DeathTips		Neutralize enemy Snipers before engaging enemies within their line of sight.	进入敌方狙击手的视线之前，先将其解决。
+FRONTEND/DeathTips/Sniper_thugs	FRONTEND/DeathTips		Enemy Snipers are equipped with long range night vision, allowing them to see you across large distances. Keep track of the distinctive laser targeting beam and stay out of their view.	敌方狙击手配有远距离夜视仪，老远就能看见你。留意那道显眼的激光瞄准线，别进入他们的视野。
+FRONTEND/DeathTips/Stun_Stick	FRONTEND/DeathTips		Enemies with Stun Sticks will inflict damage if attacked directly and cannot be countered. Use Evade to jump over them and then strike from behind where they are defenseless.	直接攻击手持电击棒的敌人会受到伤害，而且无法反击他们。用闪避从头顶跃过，再从毫无防备的背后打击。
+FRONTEND/DeathTips/Stun_Stick_With_REC	FRONTEND/DeathTips		Use the Remote Electrical Charge as a fast and effective way to attack enemies armed with Stun Sticks.	遥控电荷枪能快速有效地对付手持电击棒的敌人。
+FRONTEND/DeathTips/Tank_Battle1	FRONTEND/DeathTips		Destroy enemies without taking damage to rapidly charge up Secondary Weapon energy.	在不受伤害的情况下摧毁敌人，可以迅速为副武器充能。
+FRONTEND/DeathTips/Tank_Battle2	FRONTEND/DeathTips		Use the Batmobile’s Dodge Thrusters to avoid incoming drone fire.	用蝙蝠车的闪避推进器躲避无人机的来袭炮火。
+FRONTEND/DeathTips/Tank_Battle3	FRONTEND/DeathTips		Batmobile Secondary Weapons are much more effective at higher levels. Save up your weapon energy to unleash devastating attacks.	蝙蝠车的副武器等级越高，效果越强。攒下武器能量，释放毁灭性的攻击。
+FRONTEND/DeathTips/Tank_Battle4	FRONTEND/DeathTips		Aim for the Drone turrets to inflict increased damage with the 60mm Cannon.	用60毫米火炮瞄准无人机的炮塔，可以造成更大伤害。
+FRONTEND/DeathTips/Tank_Battle5	FRONTEND/DeathTips		Drones can be taken out instantly with a precise Vulcan Gun shot to their sensor array light.	用火神机枪精准击中无人机传感器阵列的灯，可以瞬间将其摧毁。
+FRONTEND/DeathTips/Tank_Battle6	FRONTEND/DeathTips		The Vulcan Gun becomes less accurate if fired continuously. Fire in controlled bursts to take down targets effectively.	火神机枪连续射击时，精准度会下降。用短点射才能有效摧毁目标。
+FRONTEND/DeathTips/Tank_Battle_Static_Turret	FRONTEND/DeathTips		Target the missile side pods of the static turret drone to destroy these first and minimize the effectiveness of this enemy.	对付固定炮塔无人机，先瞄准并摧毁侧面的导弹舱，将其威胁降到最低。
+FRONTEND/DeathTips/Throw_Counters	FRONTEND/DeathTips		The Throw Counter is an effective method of crowd control and also does double damage to any target. Wait until the last moment before an attack lands then press Counter and towards the attacking enemy.	投掷反击是控制敌群的有效手段，还会对任何目标造成双倍伤害。等到攻击即将命中的最后一刻，按反击键，同时推向攻击者的方向。
+FRONTEND/DeathTips/TrapsHint2	FRONTEND/DeathTips		Use the bank’s electric floor trap to take out multiple thugs at once.	利用银行的通电地板陷阱，一次解决多名混混。
+FRONTEND/DeathTips/Weapon_Steal	FRONTEND/DeathTips		Steal enemy melee weapons to smash through the defense of any enemy for a limited number of attacks.	夺取敌人的近战武器，可以在有限的次数内击破任何敌人的防御。
+FRONTEND/DeathTips/Zsasz2	FRONTEND/DeathTips		Alternate between diving and gliding to cover large distances quickly.	交替俯冲和滑翔，可以迅速飞越很远的距离。
+FRONTEND/LoadBmSTip/1	FRONTEND/LoadBmSTip		Use the Quickfire Batarang to unleash up to 3 Batarangs when in combat without losing your combo.	战斗中使用速射蝙蝠镖，可以掷出最多3枚蝙蝠镖，而且不会中断连击。
+FRONTEND/LoadBmSTip/10	FRONTEND/LoadBmSTip		Maximize your combo in combat by seamlessly moving from one target to another without missing a strike.	从一个目标流畅地转向下一个目标，不要打空，就能打出最高连击。
+FRONTEND/LoadBmSTip/11	FRONTEND/LoadBmSTip		Earn XP bonuses in combat by chaining together large combos or by using a variety of different moves in one combo.	在战斗中打出高连击，或在一次连击中使用多种不同的招式，都能获得经验值奖励。
+FRONTEND/LoadBmSTip/12	FRONTEND/LoadBmSTip		Isolate armed enemies and take them out silently to avoid attracting attention.	孤立持枪敌人，将其无声解决，以免引起注意。
+FRONTEND/LoadBmSTip/13	FRONTEND/LoadBmSTip		Use the Evade move to reduce damage when under fire.	遭到射击时，用闪避减少伤害。
+FRONTEND/LoadBmSTip/14	FRONTEND/LoadBmSTip		Earn XP to regain health and upgrade to the latest WayneTech technology.	获得经验值，可以恢复生命值，并升级到最新的韦恩科技。
+FRONTEND/LoadBmSTip/15	FRONTEND/LoadBmSTip		Be sure to explore every corner of Gotham City as there are stories to uncover in even the most unexpected places.	别忘了探索哥谭市的每个角落，最意想不到的地方也藏着故事。
+FRONTEND/LoadBmSTip/16	FRONTEND/LoadBmSTip		Use the Map screen to place your own Custom Waypoint to navigate anywhere in Gotham City.	在地图画面中设置自定义路径点，就能导航到哥谭市的任何地方。
+FRONTEND/LoadBmSTip/17	FRONTEND/LoadBmSTip		Collect Riddler Trophies to earn additional XP and upgrade your equipment even faster.	收集谜语人奖杯，可以获得额外经验值，更快升级装备。
+FRONTEND/LoadBmSTip/18	FRONTEND/LoadBmSTip		Use Detective Mode to pinpoint the location of any assaults being committed that you hear on the surveillance scanner.	如果从监听电台里听到有人正在行凶，就用侦探模式确定位置。
+FRONTEND/LoadBmSTip/2	FRONTEND/LoadBmSTip		Use the Map & Objectives screen to view your main objective at any time.	随时可以在地图与目标画面中查看主要目标。
+FRONTEND/LoadBmSTip/3	FRONTEND/LoadBmSTip		If stuck, use Detective Mode to search the environment for clues on how to progress.	如果卡住了，就用侦探模式搜索环境，寻找前进的线索。
+FRONTEND/LoadBmSTip/4	FRONTEND/LoadBmSTip		Unlock combat and predator challenges by solving secrets on the Riddler grid.	破解谜语人网格上的秘密，解锁格斗和猎手挑战。
+FRONTEND/LoadBmSTip/5	FRONTEND/LoadBmSTip		Take on A.R. Challenges to improve your combat and predator skills.	参加AR挑战，提升格斗和猎手技巧。
+FRONTEND/LoadBmSTip/6	FRONTEND/LoadBmSTip		Use the Quickfire feature to instantly unleash gadgets. This is especially useful in combat situations where time is at a premium.	用速射功能立即使用装备。在分秒必争的战斗中特别有用。
+FRONTEND/LoadBmSTip/7	FRONTEND/LoadBmSTip		The Batclaw Slam does twice the damage of a normal strike, making it a very effective way to initiate combat.	蝙蝠爪重摔的伤害是普通打击的两倍，用来开战非常有效。
+FRONTEND/LoadBmSTip/8	FRONTEND/LoadBmSTip		Use the WayneTech screen to learn about Batman’s arsenal of moves and to activate dynamic tutorials for more complex actions.	在韦恩科技画面中了解蝙蝠侠的各种招式，并可为较复杂的动作开启动态教程。
+FRONTEND/LoadBmSTip/9	FRONTEND/LoadBmSTip		When gliding, alternate between Dive Bomb and a steady climb to cover large distances very quickly.	滑翔时，交替俯冲和平稳爬升，可以迅速飞越很远的距离。
+FRONTEND/LoadCombatTip/1	FRONTEND/LoadCombatTip		Build up large combos to get bigger score multipliers.	打出高连击，可以获得更高的分数倍数。
+FRONTEND/LoadCombatTip/2	FRONTEND/LoadCombatTip		Use the Quickfire gadget controls to incorporate your gadgets seamlessly into combat.	用速射操作把装备流畅地融入战斗。
+FRONTEND/LoadCombatTip/3	FRONTEND/LoadCombatTip		Maximize your combo in combat by seamlessly moving from one target to another without making a mistake.	从一个目标流畅地转向下一个目标，不要失误，就能打出最高连击。
+FRONTEND/LoadCombatTip/4	FRONTEND/LoadCombatTip		Variation Bonus: The more moves you can combine into a single combo, the greater the variation bonus.	多样性奖励：一次连击中结合的招式越多，多样性奖励越高。
+FRONTEND/LoadCombatTip/5	FRONTEND/LoadCombatTip		Gadget Variation Bonus: Earn a bonus for using different types of gadgets during the round.	装备多样性奖励：一回合中使用不同类型的装备，可以获得奖励。
+FRONTEND/LoadCombatTip/6	FRONTEND/LoadCombatTip		Flawless FreeFlow Bonus: Defeat an entire round in one single flowing combo.	完美自由流奖励：用一次流畅的连击击败整个回合的敌人。
+FRONTEND/LoadCombatTip/7	FRONTEND/LoadCombatTip		Perfect Round Bonus: Complete a round without taking a single hit.	完美回合奖励：毫发无伤地完成一个回合。
+FRONTEND/LoadCombatTip/8	FRONTEND/LoadCombatTip		Perfect Fight Bonus: Complete all rounds without taking a single hit.	完美战斗奖励：毫发无伤地完成所有回合。
+FRONTEND/LoadPredBMTip/1	FRONTEND/LoadPredBMTip		Isolate armed enemies and take them out silently to avoid attracting attention.	孤立持枪敌人，将其无声解决，以免引起注意。
+FRONTEND/LoadPredBMTip/10	FRONTEND/LoadPredBMTip		Get in close behind enemies for Silent Takedowns to avoid attracting other enemies.	从背后贴近敌人，施展无声击倒，以免引来其他敌人。
+FRONTEND/LoadPredBMTip/11	FRONTEND/LoadPredBMTip		The heartbeat monitors worn by most armed thugs will alert other inmates to your location after a Silent Takedown. Keep on the move to avoid detection.	大多数持枪混混佩戴的心率监测器，会在无声击倒后让其他囚犯察觉你的位置。不断移动，避免被发现。
+FRONTEND/LoadPredBMTip/2	FRONTEND/LoadPredBMTip		Use the Evade move to reduce damage when under fire.	遭到射击时，用闪避减少伤害。
+FRONTEND/LoadPredBMTip/3	FRONTEND/LoadPredBMTip		If discovered by armed enemies, grapple up and move quickly between Vantage Points to lose them.	如果被持枪敌人发现，就用抓钩上去，在制高点之间快速移动，甩掉他们。
+FRONTEND/LoadPredBMTip/4	FRONTEND/LoadPredBMTip		If discovered unexpectedly by a single armed enemy, use the Quickfire Batarang to knock him down and escape.	如果意外被单独一名持枪敌人发现，就用速射蝙蝠镖将其打倒，然后脱身。
+FRONTEND/LoadPredBMTip/5	FRONTEND/LoadPredBMTip		An extended boost of the Remote Control Batarang can be used to send enemies flying clean off walkways.	让遥控蝙蝠镖长时间加速，可以把敌人整个撞下走道。
+FRONTEND/LoadPredBMTip/6	FRONTEND/LoadPredBMTip		The Batclaw can be used to pull enemies from walkways and send them falling to the ground.	可以用蝙蝠爪把敌人从走道上拉下来，摔到地面。
+FRONTEND/LoadPredBMTip/7	FRONTEND/LoadPredBMTip		Once deployed, the Explosive Gel features a proximity detector. This lets you know when a patrolling enemy have moved into the blast radius.	爆炸凝胶布置后带有感应探测功能，会提示你巡逻的敌人何时进入爆炸范围。
+FRONTEND/LoadPredBMTip/8	FRONTEND/LoadPredBMTip		The Smoke Pellet can be used as an offensive weapon as well. Throw this into the middle of a tightly packed group of enemies to temporarily stun them.	烟雾弹也可以用来进攻。把它扔进密集的敌群中，可以将其暂时震晕。
+FRONTEND/LoadPredBMTip/9	FRONTEND/LoadPredBMTip		Use gargoyles and Detective Mode to survey the area and plan your attack.	利用石像鬼和侦探模式观察区域，规划你的进攻。
+FRONTEND/LoadPredCWTip/1	FRONTEND/LoadPredCWTip		Catwoman’s Bolas can be used to knock down unaware enemies, or thrown into the environment to create a distraction.	猫女的流星索可以打倒毫无察觉的敌人，也可以扔到环境中引开敌人注意。
+FRONTEND/LoadPredCWTip/2	FRONTEND/LoadPredCWTip		Throw Catwoman’s Caltrops onto the ground to lay a trap for patrolling enemies.	把猫女的地刺扔在地上，给巡逻的敌人布下陷阱。
+FRONTEND/LoadPredCWTip/3	FRONTEND/LoadPredCWTip		While hanging from the ceiling, Catwoman can drop down on top of enemies walking below her, and take them out silently.	悬挂在天花板上时，猫女可以落到下方经过的敌人身上，将其无声解决。
+FRONTEND/LoadPredCWTip/4	FRONTEND/LoadPredCWTip		When hanging underneath a walkway, with an enemy directly above, you can use Catwoman’s whip to hook onto the enemy and pull him over the side to knock him out.	悬挂在走道下方、敌人就在正上方时，可以用猫女的长鞭钩住敌人，把他从边上拉下来摔昏。
+FRONTEND/LoadPredCWTip/5	FRONTEND/LoadPredCWTip		Use Catwoman’s whip to target the firearm of an enemy to instantly disarm them.	用猫女的长鞭瞄准敌人的枪械，瞬间将其缴械。
+FRONTEND/LoadPredCWTip/6	FRONTEND/LoadPredCWTip		Catwoman’s nimble frame allows her to run right up behind enemies without being heard.	猫女身手轻盈，可以跑到敌人身后而不被听见。
+FRONTEND/LoadPredNWTip/1	FRONTEND/LoadPredNWTip		Nightwing’s Wrist Dart can either stun an enemy or knock them out. Go for a head shot to instantly take them down.	夜翼的腕镖可以击晕敌人，也可以将其击昏。瞄准头部可以瞬间击倒。
+FRONTEND/LoadPredNWTip/2	FRONTEND/LoadPredNWTip		When aiming the Wrist Dart, you can zoom in for a more accurate shot.	瞄准腕镖时可以放大视野，射得更准。
+FRONTEND/LoadPredNWTip/3	FRONTEND/LoadPredNWTip		Throw the Escrima Stick around corners to hit enemies who are otherwise out of reach.	把短棍扔过转角，击中原本够不到的敌人。
+FRONTEND/LoadPredNWTip/4	FRONTEND/LoadPredNWTip		The Escrima Sticks can ricochet off of several unaware enemies at once if they are standing near each other.	如果几名毫无察觉的敌人站得很近，短棍可以在他们之间弹射，一次击中多人。
+FRONTEND/LoadPredNWTip/5	FRONTEND/LoadPredNWTip		Launch the Electrical Blast from a high point to increase its effect. The higher you are, the stronger the effect when you land.	从高处施展电流冲击，效果更强。位置越高，落地时威力越大。
+FRONTEND/LoadPredRoTips/1	FRONTEND/LoadPredRoTips		The Zip Kick will alert nearby enemies - be careful where you use it!	飞索踢会惊动附近的敌人，使用时要看准地方！
+FRONTEND/LoadPredRoTips/2	FRONTEND/LoadPredRoTips		The Bullet Shield can deflect a limited amount of bullets before it needs to recharge.	防弹盾只能弹开有限数量的子弹，之后需要充能。
+FRONTEND/LoadPredRoTips/3	FRONTEND/LoadPredRoTips		The Bullet Shield will block bullets from the front, but not the sides or back.	防弹盾可以挡住正面的子弹，但挡不住侧面和背后的。
+FRONTEND/LoadPredRoTips/4	FRONTEND/LoadPredRoTips		Robin can sneak up and plant a Snap Flash onto an unsuspecting enemy’s back.	罗宾可以悄悄靠近，把闪光贴片贴在毫无防备的敌人背上。
+FRONTEND/LoadPredRoTips/5	FRONTEND/LoadPredRoTips		Robin can plant a Snap Flash on a stunned enemy on the ground.	罗宾可以把闪光贴片贴在倒地眩晕的敌人身上。
+FRONTEND/LoadPredRoTips/6	FRONTEND/LoadPredRoTips		The Snap Flash can knock down the enemy it’s planted on as well as any others nearby.	闪光贴片可以打倒被贴上的敌人，以及附近的其他敌人。
+FRONTEND/Tips/01	FRONTEND/Tips		Earn XP to regain health and upgrade to the latest WayneTech technology.	获得经验值，可以恢复生命值，并升级到最新的韦恩科技。
+FRONTEND/Tips/02	FRONTEND/Tips		Use the Quickfire Batarang throw to unleash an instant Batarang when under pressure.	情况吃紧时，用速射蝙蝠镖立即出手。
+FRONTEND/Tips/03	FRONTEND/Tips		Maximize your combo in combat by seamlessly moving from one target to another without missing a strike.	从一个目标流畅地转向下一个目标，不要打空，就能打出最高连击。
+FRONTEND/Tips/04	FRONTEND/Tips		Earn XP bonuses in combat by chaining together large combos or by using a variety of different moves in one combo.	在战斗中打出高连击，或在一次连击中使用多种不同的招式，都能获得经验值奖励。
+FRONTEND/Tips/05	FRONTEND/Tips		Isolate armed enemies and take them out silently to avoid attracting attention.	孤立持枪敌人，将其无声解决，以免引起注意。
+FRONTEND/Tips/06	FRONTEND/Tips		If detected by armed enemies, grapple up and swing quickly between Vantage Points to escape.	如果被持枪敌人发现，就用抓钩上去，在制高点之间快速摆荡脱身。
+FRONTEND/Tips/07	FRONTEND/Tips		Use the Evade move to reduce damage when under fire.	遭到射击时，用闪避减少伤害。
+FRONTEND/Tips/08	FRONTEND/Tips		Use the Map & Objectives screen to view your main objective at any time.	随时可以在地图与目标画面中查看主要目标。
+FRONTEND/Tips/09	FRONTEND/Tips		If stuck, use Detective Mode to search the environment for clues on how to progress.	如果卡住了，就用侦探模式搜索环境，寻找前进的线索。
+FRONTEND/Tips/10	FRONTEND/Tips		Forensic trails show up on the map, allowing you to pick them up again at any time.	取证踪迹会显示在地图上，随时可以继续追踪。
+FRONTEND/Tips/11	FRONTEND/Tips		Unlock combat and predator challenges by solving secrets on the Riddler grid.	破解谜语人网格上的秘密，解锁格斗和猎手挑战。
+FRONTEND/Tips/12	FRONTEND/Tips		Try the Challenge Mode to improve your combat and predator skills.	试试挑战模式，提升你的格斗和猎手技巧。
+FRONTEND/Tips/13	FRONTEND/Tips		Most gadgets feature an Action Camera. Have you discovered how to activate this?	大多数装备都有动作镜头。你发现怎么启动它了吗？
+FRONTEND/Tips/BC01	FRONTEND/Tips		Build up large combos to get bigger score multipliers.	打出高连击，可以获得更高的分数倍数。
+FRONTEND/Tips/BC02	FRONTEND/Tips		Maximize your combo in combat by seamlessly moving from one target to another without missing a strike.	从一个目标流畅地转向下一个目标，不要打空，就能打出最高连击。
+FRONTEND/Tips/BC03	FRONTEND/Tips		Variation Bonus: The more moves you can combine into a single combo, the greater the variation bonus.	多样性奖励：一次连击中结合的招式越多，多样性奖励越高。
+FRONTEND/Tips/BC04	FRONTEND/Tips		Flawless FreeFlow Bonus: Defeat an entire round in one single flowing combo.	完美自由流奖励：用一次流畅的连击击败整个回合的敌人。
+FRONTEND/Tips/BC05	FRONTEND/Tips		Perfect Round Bonus: Complete a round without taking a single hit.	完美回合奖励：毫发无伤地完成一个回合。
+FRONTEND/Tips/BC06	FRONTEND/Tips		Perfect Fight Bonus: Complete all rounds without taking a single hit.	完美战斗奖励：毫发无伤地完成所有回合。
+FRONTEND/Tips/BP01	FRONTEND/Tips		Complete all the Predator Medal Challenges to move up the leaderboard.	完成所有猎手奖牌挑战，提升排行榜名次。
+FRONTEND/Tips/BP02	FRONTEND/Tips		Isolate armed inmates and take them out silently to avoid attracting attention.	孤立持枪的囚犯，将其无声解决，以免引起注意。
+FRONTEND/Tips/BP03	FRONTEND/Tips		If detected by armed thugs, grapple up and swing quickly between Vantage Points to escape.	如果被持枪混混发现，就用抓钩上去，在制高点之间快速摆荡脱身。
+FRONTEND/Tips/BP04	FRONTEND/Tips		Use the Evade move to reduce damage when under fire.	遭到射击时，用闪避减少伤害。
+FRONTEND/Tips/JP03	FRONTEND/Tips		If detected by armed guards… run!	如果被持枪守卫发现……就跑！
+FRONTEND/Tips/JP04	FRONTEND/Tips		Use the Evade move to reduce damage when under fire.	遭到射击时，用闪避减少伤害。
+FRONTEND/Tips/SC01	FRONTEND/Tips		How long can you survive the skeleton onslaught without taking a single hit?	在骷髅的猛攻下，你能毫发无伤地坚持多久？
+FRONTEND/Fail_Screen/Failed	FRONTEND/Fail_Screen		Objective Failed	目标失败
+FRONTEND/Fail_Screen/Hostage_fail	FRONTEND/Fail_Screen		The hostage taker saw you and killed the hostage.	劫持者看见了你，杀死了人质。

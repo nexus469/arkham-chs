@@ -1,0 +1,48 @@
+id	scene	speaker	en	zh
+online/GFxUI/Objectives/NewObjective	GFxUI/Objectives		NEW OBJECTIVE	新目标
+online/GFxUI/Objectives/NewPrimaryObjective	GFxUI/Objectives		NEW PRIMARY OBJECTIVE	新的主要目标
+online/GFxUI/Objectives/ObjectiveComplete	GFxUI/Objectives		OBJECTIVE COMPLETE	目标完成
+online/GFxUI/Objectives/PrimaryObjectiveComplete	GFxUI/Objectives		PRIMARY OBJECTIVE COMPLETE	主要目标完成
+online/GFxUI/Synopsis/Caption1000	GFxUI/Synopsis		"""Loading..."""	载入中……
+online/GFxUI/Synopsis/Caption1001	GFxUI/Synopsis		"""Loading..."""	载入中……
+online/GFxUI/Synopsis/Caption1002	GFxUI/Synopsis		"""Loading..."""	载入中……
+online/SDGFxUI/ObjectiveText/Bane_Ticket_Desc	SDGFxUI/ObjectiveText		Eliminate Joker's Gang!	消灭小丑帮！
+online/SDGFxUI/ObjectiveText/BaneDied	SDGFxUI/ObjectiveText		Bane has been taken out!	贝恩已被解决！
+online/SDGFxUI/ObjectiveText/BaneSupervillainEntry	SDGFxUI/ObjectiveText		Bane's Gang got to the door. Bane has entered!	贝恩帮赶到了门前。贝恩登场了！
+online/SDGFxUI/ObjectiveText/Be_The_Batman_Desc	SDGFxUI/ObjectiveText		Free-For-All Deathmatch! Kill Batman to become the Bat.	自由混战！杀死蝙蝠侠，成为那只蝙蝠。
+online/SDGFxUI/ObjectiveText/Be_The_Batman_Title	SDGFxUI/ObjectiveText		BE THE BATMAN	成为蝙蝠侠
+online/SDGFxUI/ObjectiveText/Be_The_Villain_Bane_Desc	SDGFxUI/ObjectiveText		Kill The Joker to become Bane!	杀死小丑，成为贝恩！
+online/SDGFxUI/ObjectiveText/Be_The_Villain_Joker_Desc	SDGFxUI/ObjectiveText		Kill Bane to become The Joker!	杀死贝恩，成为小丑！
+online/SDGFxUI/ObjectiveText/Be_The_Villain_Title	SDGFxUI/ObjectiveText		BE THE VILLAIN	成为反派
+online/SDGFxUI/ObjectiveText/FinaleFiveSecondsHeroes	SDGFxUI/ObjectiveText		The Elites have 5 seconds left to escape.	精英还有5秒时间逃脱。
+online/SDGFxUI/ObjectiveText/FinaleFiveSecondsThugs	SDGFxUI/ObjectiveText		5 seconds left.	还剩5秒。
+online/SDGFxUI/ObjectiveText/FinaleTenSecondsHeroes	SDGFxUI/ObjectiveText		The Elites have 10 seconds left to escape.	精英还有10秒时间逃脱。
+online/SDGFxUI/ObjectiveText/FinaleTenSecondsThugs	SDGFxUI/ObjectiveText		10 seconds left.	还剩10秒。
+online/SDGFxUI/ObjectiveText/FinaleThirtySecondsHeroes	SDGFxUI/ObjectiveText		The Elites have 30 seconds left to escape.	精英还有30秒时间逃脱。
+online/SDGFxUI/ObjectiveText/FinaleThirtySecondsThugs	SDGFxUI/ObjectiveText		30 seconds left.	还剩30秒。
+online/SDGFxUI/ObjectiveText/GanglandLastManStanding	SDGFxUI/ObjectiveText		You are the last Gang member alive, if you die, it's over.	你是帮派里最后活着的成员，你要是死了，就完了。
+online/SDGFxUI/ObjectiveText/GanglandTitle	SDGFxUI/ObjectiveText		Inv Pred Online	隐形猎手在线
+online/SDGFxUI/ObjectiveText/Hero_Intimidation_Desc_1	SDGFxUI/ObjectiveText		Keep varying your Takedowns to fill the Intimidation meter.	不断变换击倒招式，填满威慑槽。
+online/SDGFxUI/ObjectiveText/Hero_Intimidation_Desc_2	SDGFxUI/ObjectiveText		If a Hero is taken out then Intimidation drops drastically. Exercise extreme caution!	如果有英雄被解决，威慑值会大幅下降。务必万分小心！
+online/SDGFxUI/ObjectiveText/Hero_Intimidation_Title	SDGFxUI/ObjectiveText		INTIMIDATION METER	威慑槽
+online/SDGFxUI/ObjectiveText/HeroKillMessage	SDGFxUI/ObjectiveText		took down a hero. Reinforcements have arrived.	放倒了一名英雄。援军已到达。
+online/SDGFxUI/ObjectiveText/HunterHunted_FinalCPWarningMessage1	SDGFxUI/ObjectiveText		Final Control Point Capture: 25%	最后控制点占领进度：25%
+online/SDGFxUI/ObjectiveText/HunterHunted_FinalCPWarningMessage2	SDGFxUI/ObjectiveText		Final Control Point Capture: 50%	最后控制点占领进度：50%
+online/SDGFxUI/ObjectiveText/HunterHunted_FinalCPWarningMessage3	SDGFxUI/ObjectiveText		Final Control Point Capture: 75%	最后控制点占领进度：75%
+online/SDGFxUI/ObjectiveText/HunterHunted_WinnerBane	SDGFxUI/ObjectiveText		Bane Gang is the last team standing!	贝恩帮是最后存活的队伍！
+online/SDGFxUI/ObjectiveText/HunterHunted_WinnerHero	SDGFxUI/ObjectiveText		Batman is the last man standing!	蝙蝠侠是最后存活的人！
+online/SDGFxUI/ObjectiveText/HunterHunted_WinnerJoker	SDGFxUI/ObjectiveText		Joker Gang is the last team standing!	小丑帮是最后存活的队伍！
+online/SDGFxUI/ObjectiveText/HunterHuntedFinaleWarning	SDGFxUI/ObjectiveText		15 seconds until Elite victory.	15秒后精英获胜。
+online/SDGFxUI/ObjectiveText/Joker_Ticket_Desc	SDGFxUI/ObjectiveText		Eliminate Bane's Gang!	消灭贝恩帮！
+online/SDGFxUI/ObjectiveText/JokerDied	SDGFxUI/ObjectiveText		The Joker has been taken out!	小丑已被解决！
+online/SDGFxUI/ObjectiveText/JokerSupervillainEntry	SDGFxUI/ObjectiveText		Joker's Gang got to the door. The Joker has entered!	小丑帮赶到了门前。小丑登场了！
+online/SDGFxUI/ObjectiveText/LMS_Bane_Intro_Desc	SDGFxUI/ObjectiveText		Kill Joker's Gang and Batman, or capture 2 of 3 control points.	杀死小丑帮和蝙蝠侠，或占领3个控制点中的2个。
+online/SDGFxUI/ObjectiveText/LMS_Hero_Intro_Desc	SDGFxUI/ObjectiveText		Take down the Elites before they capture 2 of 3 control points.	在精英占领3个控制点中的2个之前，放倒他们。
+online/SDGFxUI/ObjectiveText/LMS_Intro_Title	SDGFxUI/ObjectiveText		HUNTER, HUNTED	猎人与猎物
+online/SDGFxUI/ObjectiveText/LMS_Joker_Intro_Desc	SDGFxUI/ObjectiveText		Kill Bane's Gang and Batman, or capture 2 of 3 control points.	杀死贝恩帮和蝙蝠侠，或占领3个控制点中的2个。
+online/SDGFxUI/ObjectiveText/MajorityMessage	SDGFxUI/ObjectiveText		has gained a control point majority of	占有多数控制点，比分
+online/SDGFxUI/ObjectiveText/NoTicketsRemaining	SDGFxUI/ObjectiveText		has no reinforcements remaining!	没有援军了！
+online/SDGFxUI/ObjectiveText/PlayerExitedFinale	SDGFxUI/ObjectiveText		Congratulations, you got away!	恭喜，你脱身了！
+online/SDGFxUI/ObjectiveText/SupervillainSpawnActiveHeroes	SDGFxUI/ObjectiveText		A Super-Villain is demanding entry!	有个超级反派要求进门！
+online/SDGFxUI/ObjectiveText/SupervillainSpawnActiveThugs	SDGFxUI/ObjectiveText		Your Super-Villain Boss demands entry!	你的超级反派老大要求进门！
+online/SDGFxUI/ObjectiveText/Thug_Ticket_Title	SDGFxUI/ObjectiveText		TO WIN	获胜

@@ -1,0 +1,72 @@
+id	scene	speaker	en	zh
+ITS_SetA_BAT_02	COMBAT_BARKS_1/ITS_SetA	囚犯1	Batman! He's here!	蝙蝠侠！他来了！
+ITS_SetA_BAT_05	COMBAT_BARKS_1/ITS_SetA	囚犯1	Look out! It's Batman!	小心！是蝙蝠侠！
+ITS_SetA_BAT_08	COMBAT_BARKS_1/ITS_SetA	囚犯1	Lookout! It's the Bat!	小心！是那只蝙蝠！
+ITS_SetA_BAT_11	COMBAT_BARKS_1/ITS_SetA	囚犯1	Lookout! Batman's here!	小心！蝙蝠侠来了！
+ITS_SetA_CAT_01	COMBAT_BARKS_1/ITS_SetA	囚犯1	It's Catwoman!	是猫女！
+ITS_SetA_CAT_04	COMBAT_BARKS_1/ITS_SetA	囚犯1	Who let Catwoman in here?	谁把猫女放进来的？
+ITS_SetA_CAT_07	COMBAT_BARKS_1/ITS_SetA	囚犯1	It's the Cat!	是那只猫！
+ITS_SetA_CAT_10	COMBAT_BARKS_1/ITS_SetA	囚犯1	What the hell is she doing here?	她怎么会在这儿？
+ITS_SetB_BAT_03	COMBAT_BARKS_1/ITS_SetB	囚犯1	It's the freakin' Bat!	是那只该死的蝙蝠！
+ITS_SetB_BAT_06	COMBAT_BARKS_1/ITS_SetB	囚犯1	The Bat's here!	那只蝙蝠来了！
+ITS_SetB_BAT_09	COMBAT_BARKS_1/ITS_SetB	囚犯1	Batman! It's Batman!	蝙蝠侠！是蝙蝠侠！
+ITS_SetB_CAT_02	COMBAT_BARKS_1/ITS_SetB	囚犯1	Catwoman! She's here!	猫女！她来了！
+ITS_SetB_CAT_05	COMBAT_BARKS_1/ITS_SetB	囚犯1	What's Catwoman doing here?!	猫女怎么会在这儿？！
+ITS_SetB_CAT_08	COMBAT_BARKS_1/ITS_SetB	囚犯1	Catwoman!	猫女！
+ITS_SetB_CAT_11	COMBAT_BARKS_1/ITS_SetB	囚犯1	What's she doing here?	她来这儿干吗？
+ITS_SetC_BAT_04	COMBAT_BARKS_1/ITS_SetC	囚犯1	It's Batman!	是蝙蝠侠！
+ITS_SetC_BAT_07	COMBAT_BARKS_1/ITS_SetC	囚犯1	What's the Bat doing here!?	那只蝙蝠怎么会在这儿？！
+ITS_SetC_BAT_10	COMBAT_BARKS_1/ITS_SetC	囚犯1	It's the Bat!	是那只蝙蝠！
+ITS_SetC_CAT_03	COMBAT_BARKS_1/ITS_SetC	囚犯1	It's Catwoman!	是猫女！
+ITS_SetC_CAT_06	COMBAT_BARKS_1/ITS_SetC	囚犯1	Lookout! It's the Cat!	小心！是那只猫！
+ITS_SetC_CAT_09	COMBAT_BARKS_1/ITS_SetC	囚犯1	Catwoman's here!	猫女来了！
+ITS_SetA_BAT_04	COMBAT_BARKS_2/ITS_SetA	囚犯8	It's Batman!	是蝙蝠侠！
+ITS_SetA_BAT_07	COMBAT_BARKS_2/ITS_SetA	囚犯8	What's the Bat doing here!?	那只蝙蝠怎么会在这儿？！
+ITS_SetA_BAT_10	COMBAT_BARKS_2/ITS_SetA	囚犯8	It's the Bat!	是那只蝙蝠！
+ITS_SetA_CAT_03	COMBAT_BARKS_2/ITS_SetA	囚犯8	It's Catwoman!	是猫女！
+ITS_SetA_CAT_06	COMBAT_BARKS_2/ITS_SetA	囚犯8	Lookout! It's the Cat!	小心！是那只猫！
+ITS_SetA_CAT_09	COMBAT_BARKS_2/ITS_SetA	囚犯8	Catwoman's here!	猫女来了！
+ITS_SetB_BAT_02	COMBAT_BARKS_2/ITS_SetB	囚犯8	Batman! He's here!	蝙蝠侠！他来了！
+ITS_SetB_BAT_05	COMBAT_BARKS_2/ITS_SetB	囚犯8	Look out! It's Batman!	小心！是蝙蝠侠！
+ITS_SetB_BAT_08	COMBAT_BARKS_2/ITS_SetB	囚犯8	Lookout! It's the Bat!	小心！是那只蝙蝠！
+ITS_SetB_BAT_11	COMBAT_BARKS_2/ITS_SetB	囚犯8	Lookout! Batman's here!	小心！蝙蝠侠来了！
+ITS_SetB_CAT_01	COMBAT_BARKS_2/ITS_SetB	囚犯8	It's Catwoman!	是猫女！
+ITS_SetB_CAT_04	COMBAT_BARKS_2/ITS_SetB	囚犯8	Who let Catwoman in here?	谁把猫女放进来的？
+ITS_SetB_CAT_07	COMBAT_BARKS_2/ITS_SetB	囚犯8	It's the Cat!	是那只猫！
+ITS_SetB_CAT_10	COMBAT_BARKS_2/ITS_SetB	囚犯8	What the hell is she doing here?	她怎么会在这儿？
+ITS_SetC_BAT_03	COMBAT_BARKS_2/ITS_SetC	囚犯8	It's the freakin' Bat!	是那只该死的蝙蝠！
+ITS_SetC_BAT_06	COMBAT_BARKS_2/ITS_SetC	囚犯8	The Bat's here!	那只蝙蝠来了！
+ITS_SetC_BAT_09	COMBAT_BARKS_2/ITS_SetC	囚犯8	Batman! It's Batman!	蝙蝠侠！是蝙蝠侠！
+ITS_SetC_CAT_02	COMBAT_BARKS_2/ITS_SetC	囚犯8	Catwoman! She's here!	猫女！她来了！
+ITS_SetC_CAT_05	COMBAT_BARKS_2/ITS_SetC	囚犯8	What's Catwoman doing here?	猫女怎么会在这儿？
+ITS_SetC_CAT_08	COMBAT_BARKS_2/ITS_SetC	囚犯8	Catwoman!	猫女！
+ITS_SetC_CAT_11	COMBAT_BARKS_2/ITS_SetC	囚犯8	What's she doing here?	她来这儿干吗？
+ITS_SetA_BAT_03	COMBAT_BARKS_3/ITS_SetA	囚犯3	It's the freakin' Bat!	是那只该死的蝙蝠！
+ITS_SetA_BAT_06	COMBAT_BARKS_3/ITS_SetA	囚犯3	The Bat's here!	那只蝙蝠来了！
+ITS_SetA_BAT_09	COMBAT_BARKS_3/ITS_SetA	囚犯3	Batman! It's Batman!	蝙蝠侠！是蝙蝠侠！
+ITS_SetA_CAT_02	COMBAT_BARKS_3/ITS_SetA	囚犯3	Catwoman! She's here!	猫女！她来了！
+ITS_SetA_CAT_05	COMBAT_BARKS_3/ITS_SetA	囚犯3	What's Catwoman doing here?	猫女怎么会在这儿？
+ITS_SetA_CAT_08	COMBAT_BARKS_3/ITS_SetA	囚犯3	Catwoman!	猫女！
+ITS_SetA_CAT_11	COMBAT_BARKS_3/ITS_SetA	囚犯3	What's she doing here?	她来这儿干吗？
+ITS_SetB_BAT_04	COMBAT_BARKS_3/ITS_SetB	囚犯3	It's Batman!	是蝙蝠侠！
+ITS_SetB_BAT_07	COMBAT_BARKS_3/ITS_SetB	囚犯3	What's the Bat doing here?	那只蝙蝠怎么会在这儿？
+ITS_SetB_BAT_10	COMBAT_BARKS_3/ITS_SetB	囚犯3	It's the Bat!	是那只蝙蝠！
+ITS_SetB_CAT_03	COMBAT_BARKS_3/ITS_SetB	囚犯3	It's Catwoman!	是猫女！
+ITS_SetB_CAT_06	COMBAT_BARKS_3/ITS_SetB	囚犯3	Lookout! It's the Cat!	小心！是那只猫！
+ITS_SetB_CAT_09	COMBAT_BARKS_3/ITS_SetB	囚犯3	Catwoman's here!	猫女来了！
+ITS_SetC_BAT_02	COMBAT_BARKS_3/ITS_SetC	囚犯3	Batman! He's here!	蝙蝠侠！他来了！
+ITS_SetC_BAT_05	COMBAT_BARKS_3/ITS_SetC	囚犯3	Look out! It's Batman!	小心！是蝙蝠侠！
+ITS_SetC_BAT_08	COMBAT_BARKS_3/ITS_SetC	囚犯3	Lookout! It's the Bat!	小心！是那只蝙蝠！
+ITS_SetC_BAT_11	COMBAT_BARKS_3/ITS_SetC	囚犯3	Lookout! Batman's here!	小心！蝙蝠侠来了！
+ITS_SetC_CAT_01	COMBAT_BARKS_3/ITS_SetC	囚犯3	It's Catwoman!	是猫女！
+ITS_SetC_CAT_04	COMBAT_BARKS_3/ITS_SetC	囚犯3	Who let Catwoman in here?	谁把猫女放进来的？
+ITS_SetC_CAT_07	COMBAT_BARKS_3/ITS_SetC	囚犯3	It's the Cat!	是那只猫！
+ITS_SetC_CAT_10	COMBAT_BARKS_3/ITS_SetC	囚犯3	What the hell is she doing here?	她怎么会在这儿？
+Hit_batman_01	COMBAT_BARKS_BANE/Hit_batman	贝恩	Stay out of my way, Batman!	别挡我的道，蝙蝠侠！
+Hit_batman_02	COMBAT_BARKS_BANE/Hit_batman	贝恩	That was meant for these fools.	那一下是冲这些傻瓜去的。
+Hit_batman_03	COMBAT_BARKS_BANE/Hit_batman	贝恩	Sorry, Batman.	抱歉，蝙蝠侠。
+Hit_tyger_01	COMBAT_BARKS_BANE/Hit_tyger	贝恩	I will snap you fools in two!	我要把你们这帮傻瓜掰成两半！
+Hit_tyger_02	COMBAT_BARKS_BANE/Hit_tyger	贝恩	You cannot beat Bane!	你们打不赢贝恩的！
+Hit_tyger_03	COMBAT_BARKS_BANE/Hit_tyger	贝恩	I'll send you back to your master in pieces!	我要把你们拆成碎块，送回给你们的主子！
+Hit_tyger_05	COMBAT_BARKS_BANE/Hit_tyger	贝恩	You dare to enter my home!	你们竟敢闯进我的家！
+Hit_tyger_06	COMBAT_BARKS_BANE/Hit_tyger	贝恩	The TITAN is mine!	泰坦是我的！

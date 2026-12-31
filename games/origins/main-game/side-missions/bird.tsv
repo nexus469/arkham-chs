@@ -1,0 +1,38 @@
+id	scene	speaker	en	zh
+MW_BIRD_0010_PSO_001	MW_BIRD/0010_PSO	GCPD调度员	All available units - we've received reports of shots fired inside the Coventry District. Witnesses describe two armed groups fighting over what appear to be chemical weapons. Requesting any available officers locate and secure the scene.	所有可用单位，我们接到报告，考文垂区发生枪击。目击者说，两伙武装人员正在争夺看起来像是化学武器的东西。请所有可用警员查明地点，控制现场。
+MW_BIRD_0040_ITG_001	MW_BIRD/0040_ITG	蝙蝠侠	What's in the canister?	罐子里装的是什么？
+MW_BIRD_0040_ITG_002	MW_BIRD/0040_ITG	贝恩的雇佣兵2	A gift for El Jefe. One of many.	给老大的礼物。很多礼物中的一份。
+MW_BIRD_0040_ITG_003	MW_BIRD/0040_ITG	蝙蝠侠	Where are the others?	其他的在哪？
+MW_BIRD_0040_ITG_004	MW_BIRD/0040_ITG	贝恩的雇佣兵2	I will say no more.	我不会再说了。
+MW_BIRD_0040_ITG_005	MW_BIRD/0040_ITG	贝恩的雇佣兵3	Brother! We are at the port. But the duende, Cobblepot, has sent his men to oppose us. You must come!	兄弟！我们到港口了。可是那个小妖怪，科波特，派了他的手下来跟我们作对。你一定要来！
+MW_BIRD_0040_ITG_006	MW_BIRD/0040_ITG	蝙蝠侠	I have what I need.	我要的东西已经拿到了。
+MW_BIRD_0050_ITG_001	MW_BIRD/0050_ITG	蝙蝠侠	Where's the canister?	罐子在哪？
+MW_BIRD_0050_ITG_002	MW_BIRD/0050_ITG	贝恩的雇佣兵2	Flown away. You'll never find it.	飞走了。你永远也找不到的。
+MW_BIRD_0060_RAD_001	MW_BIRD/0060_RAD	阿尔弗雷德	Sir? Your suit is picking is up trace elements of a compound used in the manufacturing of Venom. It appears the canisters contain ingredients necessary for its creation.	先生？您的战衣检测到一种化合物的微量成分，那是制造毒液用的。看来这些罐子里装的，是制造它所需要的原料。
+MW_BIRD_0060_RAD_002	MW_BIRD/0060_RAD	蝙蝠侠	I need to find out where they've taken  them.	我得查出他们把罐子运到哪去了。
+MW_BIRD_0060_RAD_003	MW_BIRD/0060_RAD	阿尔弗雷德	May I suggest scanning the area? They could have left something behind that points to their destination.	我能不能建议您扫描一下这片区域？他们可能留下了什么，能指出他们的目的地。
+MW_BIRD_0090_CIN_001	MW_BIRD/0090_CIN	伯德	Leave now and we will spare you.	现在离开，我们就放过你。
+MW_BIRD_0090_CIN_002	MW_BIRD/0090_CIN	“我的不在场证明”老板	Fine! You want the club? It's yours! But when the boss finds out about this -	行！你想要这家夜总会？归你了！不过等老大知道了这件事——
+MW_BIRD_0090_CIN_003	MW_BIRD/0090_CIN	伯德	… he will stay away if he values his life.	……他要是还想活命，就会躲得远远的。
+MW_BIRD_0090_CIN_004	MW_BIRD/0090_CIN	伯德	Ah. The Bat. You have come as Bane said you would. Fly down from your perch, then, so I can kill you.	啊。那只蝙蝠。你果然来了，贝恩说过你会来的。那就从你的高处飞下来吧，好让我杀了你。
+MW_BIRD_0090_CIN_005	MW_BIRD/0090_CIN	蝙蝠侠	I thought you'd never ask.	我就等你这句话。
+MW_BIRD_0100_SCO_001	MW_BIRD/0100_SCO	蝙蝠侠	Who are you?	你是谁？
+MW_BIRD_0100_SCO_002	MW_BIRD/0100_SCO	伯德	They call me Bird.	他们叫我伯德。
+MW_BIRD_0100_SCO_003	MW_BIRD/0100_SCO	蝙蝠侠	Bane's lieutenant. Putting you away should set him back.	贝恩的副手。把你关起来，应该能打乱他的计划。
+MW_BIRD_0100_SCO_004	MW_BIRD/0100_SCO	伯德	Bane already has all he needs. He will find you. He will break you.	贝恩需要的东西，已经全有了。他会找到你。他会折断你。
+MW_BIRD_0110_RAD_001	MW_BIRD/0110_RAD	蝙蝠侠	Alfred - put in a call to GCPD. They'll want to bring these men in for questioning.	阿尔弗雷德，给GCPD打个电话。他们会想把这些人带回去审问的。
+BossBarks_Bird_BIRD_BirdStabBMWhenHeld_001	BossBarks_Bird/Bird	伯德	Now. You. Die.	现在。你。死定了。
+BossBarks_Bird_BIRD_BMTakeDownThug_001	BossBarks_Bird/Bird	伯德	An empty victory.	空洞的胜利。
+BossBarks_Bird_BIRD_VenomGrabBM_001	BossBarks_Bird/Bird	伯德	Restrain him!	按住他！
+BossBarks_Bird_BIRD_BirdStabBMWhenHeld_002	BossBarks_Bird/Bird	伯德	For Bane!	为了贝恩！
+BossBarks_Bird_BIRD_BMTakeDownThug_002	BossBarks_Bird/Bird	伯德	His defeat means nothing.	他的失败毫无意义。
+BossBarks_Bird_BIRD_VenomGrabBM_002	BossBarks_Bird/Bird	伯德	Slow him down	拖慢他！
+BossBarks_Bird_BIRD_BirdStabBMWhenHeld_003	BossBarks_Bird/Bird	伯德	Suffer!	受苦吧！
+BossBarks_Bird_BIRD_BMTakeDownThug_003	BossBarks_Bird/Bird	伯德	See how they sacrifice?	你看，他们是怎么牺牲自己的？
+BossBarks_Bird_BIRD_VenomGrabBM_003	BossBarks_Bird/Bird	伯德	Take him!	上，抓住他！
+BossBarks_Bird_BIRD_BMTakeDownThug_004	BossBarks_Bird/Bird	伯德	Such loyalty!	多么忠诚！
+BossBarks_Bird_BIRD_VenomGrabBM_004	BossBarks_Bird/Bird	伯德	Hold him!	抱住他！
+MW_BIRD_0020_PST_001	MW_BIRD/0020_PST	蝙蝠侠	Chemical weapons? I should investigate.	化学武器？我应该去调查。
+MW_BIRD_0030_PST_001	MW_BIRD/0030_PST	蝙蝠侠	I need to break up that fight and secure the chemicals.	我得制止那场打斗，把化学品控制住。
+MW_BIRD_0045_PST_001	MW_BIRD/0045_PST	蝙蝠侠	This looks like the spot. Now to find that canister.	看来就是这里。现在去找那个罐子。
+MW_BIRD_0070_PST_001	MW_BIRD/0070_PST	蝙蝠侠	Looks like they're heading to My Alibi.	看来他们正往“我的不在场证明”夜总会去。

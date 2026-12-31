@@ -1,0 +1,258 @@
+id	scene	speaker	en	zh
+online/FRONTEND/HelpText/Activate	FRONTEND/HelpText		Use	使用
+online/FRONTEND/HelpText/BatclawSlam	FRONTEND/HelpText		Batclaw Slam	蝙蝠爪重摔
+online/FRONTEND/HelpText/Bio	FRONTEND/HelpText		Character Bio	人物档案
+online/FRONTEND/HelpText/ButtonPromptAerialAttackOffThug	FRONTEND/HelpText		Aerial Attack	空中攻击
+online/FRONTEND/HelpText/ButtonPromptAerialAttackOffWall	FRONTEND/HelpText		(Towards Wall) Aerial Attack Off Wall	（朝向墙壁）蹬墙空中攻击
+online/FRONTEND/HelpText/ButtonPromptBeatDown	FRONTEND/HelpText		Beat Down	猛击
+online/FRONTEND/HelpText/ButtonPromptCamera	FRONTEND/HelpText		Look Up	向上看
+online/FRONTEND/HelpText/ButtonPromptCatwalkToCeiling	FRONTEND/HelpText		Climb To Ceiling	爬上天花板
+online/FRONTEND/HelpText/ButtonPromptCeilingToCatwalk	FRONTEND/HelpText		Climb Up	爬上去
+online/FRONTEND/HelpText/ButtonPromptCeilingToDangle	FRONTEND/HelpText		Climb To Ledge	爬到边缘
+online/FRONTEND/HelpText/ButtonPromptClimb	FRONTEND/HelpText		Climb	攀爬
+online/FRONTEND/HelpText/ButtonPromptClimbDown	FRONTEND/HelpText		Climb Down	爬下去
+online/FRONTEND/HelpText/ButtonPromptCombatTkd	FRONTEND/HelpText		Combat Takedown	战斗击倒
+online/FRONTEND/HelpText/ButtonPromptCornerGrab	FRONTEND/HelpText		Corner Takedown	转角击倒
+online/FRONTEND/HelpText/ButtonPromptCornerLook	FRONTEND/HelpText		Snap to Cover	贴靠掩体
+online/FRONTEND/HelpText/ButtonPromptCover	FRONTEND/HelpText		Cover	掩体
+online/FRONTEND/HelpText/ButtonPromptCrouch	FRONTEND/HelpText		Crouch	蹲下
+online/FRONTEND/HelpText/ButtonPromptDangleToCeiling	FRONTEND/HelpText		Climb To Ceiling	爬上天花板
+online/FRONTEND/HelpText/ButtonPromptDisableJammer	FRONTEND/HelpText		Disable Communications Disruptor	停用通讯干扰器
+online/FRONTEND/HelpText/ButtonPromptDisarm	FRONTEND/HelpText		Disarm	缴械
+online/FRONTEND/HelpText/ButtonPromptDoubleGrab	FRONTEND/HelpText		Silent Double Takedown	无声双重击倒
+online/FRONTEND/HelpText/ButtonPromptDropAttack	FRONTEND/HelpText		Drop Attack	坠落攻击
+online/FRONTEND/HelpText/ButtonPromptDropFromCeiling	FRONTEND/HelpText		Drop Down	落下
+online/FRONTEND/HelpText/ButtonPromptFlipToCeiling	FRONTEND/HelpText		Flip To Ceiling	翻上天花板
+online/FRONTEND/HelpText/ButtonPromptFloorGrab	FRONTEND/HelpText		Ground Takedown	地面击倒
+online/FRONTEND/HelpText/ButtonPromptFloorSmash	FRONTEND/HelpText		Smash	砸碎
+online/FRONTEND/HelpText/ButtonPromptGameCamera	FRONTEND/HelpText		Look	观察
+online/FRONTEND/HelpText/ButtonPromptGlide	FRONTEND/HelpText		Glide	滑翔
+online/FRONTEND/HelpText/ButtonPromptGlideKick	FRONTEND/HelpText		Glide Kick	滑翔踢
+online/FRONTEND/HelpText/ButtonPromptGrab	FRONTEND/HelpText		Silent Takedown	无声击倒
+online/FRONTEND/HelpText/ButtonPromptGrab2	FRONTEND/HelpText		Silent Takedown (when directly above target)	无声击倒（在目标正上方时）
+online/FRONTEND/HelpText/ButtonPromptGrab3	FRONTEND/HelpText		Silent Takedown (when directly behind target)	无声击倒（在目标正后方时）
+online/FRONTEND/HelpText/ButtonPromptGrapple	FRONTEND/HelpText		Grapple	抓钩
+online/FRONTEND/HelpText/ButtonPromptGrappleVantage	FRONTEND/HelpText		Grapple To Vantage Point	用抓钩上制高点
+online/FRONTEND/HelpText/ButtonPromptGrateFromCeiling	FRONTEND/HelpText		Open Grate	打开格栅
+online/FRONTEND/HelpText/ButtonPromptGrateToCeiling	FRONTEND/HelpText		Open Grate	打开格栅
+online/FRONTEND/HelpText/ButtonPromptHangDoubleGrab	FRONTEND/HelpText		Inverted Double Takedown	倒挂双重击倒
+online/FRONTEND/HelpText/ButtonPromptHangGrab	FRONTEND/HelpText		Inverted Takedown	倒挂击倒
+online/FRONTEND/HelpText/ButtonPromptHeroKill	FRONTEND/HelpText		Execute	处决
+online/FRONTEND/HelpText/ButtonPromptJump	FRONTEND/HelpText		Run & Jump	奔跑和跳跃
+online/FRONTEND/HelpText/ButtonPromptKick	FRONTEND/HelpText		Kick	踢
+online/FRONTEND/HelpText/ButtonPromptLand	FRONTEND/HelpText		Land	降落
+online/FRONTEND/HelpText/ButtonPromptLedgeDoubleGrab	FRONTEND/HelpText		Double Ledge Takedown	双重边缘击倒
+online/FRONTEND/HelpText/ButtonPromptLedgeGrab	FRONTEND/HelpText		Ledge Takedown	边缘击倒
+online/FRONTEND/HelpText/ButtonPromptLift	FRONTEND/HelpText		Lift	抬起
+online/FRONTEND/HelpText/ButtonPromptNoisyDblTkd	FRONTEND/HelpText		Double Takedown	双重击倒
+online/FRONTEND/HelpText/ButtonPromptNoisyDblTkd2	FRONTEND/HelpText		Double Takedown (when directly behind targets)	双重击倒（在目标正后方时）
+online/FRONTEND/HelpText/ButtonPromptNoisyTkd	FRONTEND/HelpText		Takedown	击倒
+online/FRONTEND/HelpText/ButtonPromptNoisyTkd2	FRONTEND/HelpText		Takedown (when by wood panelling)	击倒（靠近木墙板时）
+online/FRONTEND/HelpText/ButtonPromptPounceDown	FRONTEND/HelpText		Pounce	猛扑
+online/FRONTEND/HelpText/ButtonPromptPounceOnThug	FRONTEND/HelpText		Pounce Attack	猛扑攻击
+online/FRONTEND/HelpText/ButtonPromptPounceToCeiling	FRONTEND/HelpText		Pounce To Ceiling	猛扑上天花板
+online/FRONTEND/HelpText/ButtonPromptReleaseGrapple	FRONTEND/HelpText		Release Grapple	松开抓钩
+online/FRONTEND/HelpText/ButtonPromptRun	FRONTEND/HelpText		Run	奔跑
+online/FRONTEND/HelpText/ButtonPromptSearch	FRONTEND/HelpText		Search	搜索
+online/FRONTEND/HelpText/ButtonPromptSlide	FRONTEND/HelpText		Crouch while running.	奔跑时蹲下。
+online/FRONTEND/HelpText/ButtonPromptStruggle	FRONTEND/HelpText		Struggle	挣脱
+online/FRONTEND/HelpText/ButtonPromptStunStick	FRONTEND/HelpText		Evade and Strike Backwards	闪避后从背后打击
+online/FRONTEND/HelpText/ButtonPromptSwing	FRONTEND/HelpText		Swing Between Vantage Points	在制高点之间摆荡
+online/FRONTEND/HelpText/ButtonPromptSwingDown	FRONTEND/HelpText		Swing Down	荡下去
+online/FRONTEND/HelpText/ButtonPromptSwingKick	FRONTEND/HelpText		Swing Kick	摆荡踢
+online/FRONTEND/HelpText/ButtonPromptThrowTakedown	FRONTEND/HelpText		Throw	投掷
+online/FRONTEND/HelpText/ButtonPromptThugIsAware	FRONTEND/HelpText		Cannot Takedown	无法击倒
+online/FRONTEND/HelpText/ButtonPromptVentFirstPerson	FRONTEND/HelpText		First Person	第一人称
+online/FRONTEND/HelpText/ButtonPromptWallClimb	FRONTEND/HelpText		Climb Up	爬上去
+online/FRONTEND/HelpText/ButtonPromptWallSmash	FRONTEND/HelpText		Wall Smash	墙壁砸击
+online/FRONTEND/HelpText/Cancel	FRONTEND/HelpText		Cancel	取消
+online/FRONTEND/HelpText/CeilingSpottedTutorial	FRONTEND/HelpText		Enemies will check the ceiling if they find a nearby unconscious body.	敌人如果发现附近有昏迷的人，就会查看天花板。
+online/FRONTEND/HelpText/CheckGordon	FRONTEND/HelpText		Examine	检查
+online/FRONTEND/HelpText/ClimbOutOfWater	FRONTEND/HelpText		Climb Up	爬上去
+online/FRONTEND/HelpText/CombatKO	FRONTEND/HelpText		Freeflow Takedown	自由流击倒
+online/FRONTEND/HelpText/ContentNotInstalled	FRONTEND/HelpText		CONTENT NOT INSTALLED	内容未安装
+online/FRONTEND/HelpText/CornerCover	FRONTEND/HelpText		Use Corner Cover to assess the threat ahead	利用转角掩体评估前方的威胁
+online/FRONTEND/HelpText/CornerCoverNear	FRONTEND/HelpText		Corner Cover (near corner)	转角掩体（靠近转角时）
+online/FRONTEND/HelpText/Counter	FRONTEND/HelpText		Counter	反击
+online/FRONTEND/HelpText/CriticalStrike	FRONTEND/HelpText		Critical Strike	精准打击
+online/FRONTEND/HelpText/CriticalStrikeTooSoon	FRONTEND/HelpText		Too Soon...	太早了……
+online/FRONTEND/HelpText/Crouch	FRONTEND/HelpText		Use crouch to move silently and quickly.	蹲下可以安静而快速地移动。
+online/FRONTEND/HelpText/CrouchTutorial	FRONTEND/HelpText		Use crouch to move silently and quickly	蹲下可以安静而快速地移动
+online/FRONTEND/HelpText/DiveWindow	FRONTEND/HelpText		Dive Through Window	俯冲破窗
+online/FRONTEND/HelpText/DoorBlocked	FRONTEND/HelpText		Door Blocked	门被堵住
+online/FRONTEND/HelpText/DoorLocked	FRONTEND/HelpText		Door Locked	门已锁定
+online/FRONTEND/HelpText/DoorOpening	FRONTEND/HelpText		Door Opening...	正在开门……
+online/FRONTEND/HelpText/DoorUse	FRONTEND/HelpText		Open Door	开门
+online/FRONTEND/HelpText/Drink	FRONTEND/HelpText		Drink	喝下
+online/FRONTEND/HelpText/Evade	FRONTEND/HelpText		Evade	闪避
+online/FRONTEND/HelpText/ExitCover	FRONTEND/HelpText		Exit	离开
+online/FRONTEND/HelpText/ExplodedCeilingTakedown	FRONTEND/HelpText		Exploding Ceiling Takedown	爆破天花板击倒
+online/FRONTEND/HelpText/ExplodedWallTakedown	FRONTEND/HelpText		Exploding Wall Takedown	爆破墙壁击倒
+online/FRONTEND/HelpText/FindCornerCover	FRONTEND/HelpText		Find Corner Cover	寻找转角掩体
+online/FRONTEND/HelpText/ForensicsMode	FRONTEND/HelpText		Evidence Scanner	证据扫描仪
+online/FRONTEND/HelpText/ForensicsScan	FRONTEND/HelpText		Scan In Evidence	扫描录入证据
+online/FRONTEND/HelpText/ForensicsXRay	FRONTEND/HelpText		Detective Vision	侦探模式
+online/FRONTEND/HelpText/ForensicsZoom	FRONTEND/HelpText		Evidence Scanner	证据扫描仪
+online/FRONTEND/HelpText/GlassTakedown	FRONTEND/HelpText		Glass Takedown	破窗击倒
+online/FRONTEND/HelpText/Glide	FRONTEND/HelpText		Glide	滑翔
+online/FRONTEND/HelpText/GlideDive	FRONTEND/HelpText		Dive	俯冲
+online/FRONTEND/HelpText/GlideOffWall	FRONTEND/HelpText		Glide Off Wall	蹬墙滑翔
+online/FRONTEND/HelpText/GrappleEscape	FRONTEND/HelpText		Escape	脱身
+online/FRONTEND/HelpText/GrateOpenFaster	FRONTEND/HelpText		Open Faster	快速打开
+online/FRONTEND/HelpText/GrateOpenQuietly	FRONTEND/HelpText		Open	打开
+online/FRONTEND/HelpText/GratePullDown	FRONTEND/HelpText		Pull Down	拉下
+online/FRONTEND/HelpText/GroupAttack	FRONTEND/HelpText		Special Combo Whiplash	特殊技：鞭笞
+online/FRONTEND/HelpText/GroupGroundKO	FRONTEND/HelpText		Special Combo Multi Ground Takedown	特殊技：群体地面击倒
+online/FRONTEND/HelpText/GroupStun	FRONTEND/HelpText		Special Combo Bat Swarm	特殊技：蝠群
+online/FRONTEND/HelpText/Hang	FRONTEND/HelpText		Hang	悬挂
+online/FRONTEND/HelpText/Hang2Shimmy	FRONTEND/HelpText		Hang From Edge	悬挂在边缘
+online/FRONTEND/HelpText/InvestigationMode	FRONTEND/HelpText		Detective Vision	侦探模式
+online/FRONTEND/HelpText/Jump	FRONTEND/HelpText		Jump	跳跃
+online/FRONTEND/HelpText/Jump_Railing	FRONTEND/HelpText		Jump To Railing	跳到栏杆上
+online/FRONTEND/HelpText/JumpToShimmy	FRONTEND/HelpText		Jump the gap towards the ledge to catch hold of it.	朝对面的边缘跳过缺口，抓住边缘。
+online/FRONTEND/HelpText/LadderClimb	FRONTEND/HelpText		Climb	攀爬
+online/FRONTEND/HelpText/LedgeHangDown	FRONTEND/HelpText		Drop Down	落下
+online/FRONTEND/HelpText/LedgeHangShimmy	FRONTEND/HelpText		Shimmy	横移
+online/FRONTEND/HelpText/LedgeHangUp	FRONTEND/HelpText		Climb Up	爬上去
+online/FRONTEND/HelpText/LineLauncherKO	FRONTEND/HelpText		Line Launcher Takedown	绳索发射器击倒
+online/FRONTEND/HelpText/Loading	FRONTEND/HelpText		Loading...	载入中……
+online/FRONTEND/HelpText/Locked	FRONTEND/HelpText		Locked	未解锁
+online/FRONTEND/HelpText/LoseHelicopter	FRONTEND/HelpText		Lose attacking helicopter to continue	甩掉攻击你的直升机后才能继续
+online/FRONTEND/HelpText/Map	FRONTEND/HelpText		Map / Objectives	地图与目标
+online/FRONTEND/HelpText/MineExplosionTakedown	FRONTEND/HelpText		Controlled Explosion	可控爆炸
+online/FRONTEND/HelpText/NormalTakedown	FRONTEND/HelpText		Takedown	击倒
+online/FRONTEND/HelpText/Open	FRONTEND/HelpText		Open	打开
+online/FRONTEND/HelpText/OverLedgeTakedown	FRONTEND/HelpText		Falling Down Knockout	落下击昏
+online/FRONTEND/HelpText/Paused	FRONTEND/HelpText		Paused	已暂停
+online/FRONTEND/HelpText/Perch	FRONTEND/HelpText		Walk into Railing to Perch	走向栏杆，即可停在上面
+online/FRONTEND/HelpText/PounceToCeiling	FRONTEND/HelpText		Pounce Up (when under meshed ceiling)	向上猛扑（在网状天花板下方时）
+online/FRONTEND/HelpText/Pull	FRONTEND/HelpText		Pull	拉
+online/FRONTEND/HelpText/PullFromCatwalkTakedown	FRONTEND/HelpText		Pull From Catwalk Takedown	从走道拉下击倒
+online/FRONTEND/HelpText/Quick_Batarang	FRONTEND/HelpText		Quickfire Batarang	速射蝙蝠镖
+online/FRONTEND/HelpText/QuickGadget	FRONTEND/HelpText		Quickfire Current Gadget	速射当前装备
+online/FRONTEND/HelpText/QuickTakedownPrompt	FRONTEND/HelpText		Knockout Smash	重拳击昏
+online/FRONTEND/HelpText/QuickWhip	FRONTEND/HelpText		Whip	长鞭
+online/FRONTEND/HelpText/RailingLookCamera	FRONTEND/HelpText		Look Down	向下看
+online/FRONTEND/HelpText/RailingWalk	FRONTEND/HelpText		Walk On Railing	在栏杆上行走
+online/FRONTEND/HelpText/RECDesc	FRONTEND/HelpText		Use the Remote Electrical Charge to provide power to motorized devices in the environment.	用遥控电荷枪为环境中的电动装置供电。
+online/FRONTEND/HelpText/Redirect	FRONTEND/HelpText		Redirect	变向
+online/FRONTEND/HelpText/RedThug	FRONTEND/HelpText		Elites carrying firearms are displayed in orange	持枪的精英以橙色显示
+online/FRONTEND/HelpText/ResonatorDecrypt	FRONTEND/HelpText		Decrypt Carrier	解密载波
+online/FRONTEND/HelpText/ResonatorTune	FRONTEND/HelpText		Tune	调谐
+online/FRONTEND/HelpText/RLineLauncherTakedown	FRONTEND/HelpText		Line Launcher Takedown	绳索发射器击倒
+online/FRONTEND/HelpText/SaveBatman	FRONTEND/HelpText		Help Batman	帮助蝙蝠侠
+online/FRONTEND/HelpText/Scan	FRONTEND/HelpText		Environment Analysis	环境分析
+online/FRONTEND/HelpText/ScramblerCounter	FRONTEND/HelpText		Scramble Enhanced Vision	扰乱增强视野
+online/FRONTEND/HelpText/ShieldAerialAttack	FRONTEND/HelpText		Use the Aerial Attack to take out thugs using shields	用空中攻击解决持盾的混混
+online/FRONTEND/HelpText/ShockwaveAttack	FRONTEND/HelpText		Detonate Shock Wave	引发冲击波
+online/FRONTEND/HelpText/SixaxisSteer	FRONTEND/HelpText		Steer by tilting the wireless controller	倾斜无线手柄来操控方向
+online/FRONTEND/HelpText/Skip	FRONTEND/HelpText		Skip	跳过
+online/FRONTEND/HelpText/Slide	FRONTEND/HelpText		Slide (while running)	滑铲（奔跑时）
+online/FRONTEND/HelpText/Smoke	FRONTEND/HelpText		Use a Smoke Pellet to escape when discovered by armed enemies	被持枪敌人发现时，用烟雾弹脱身
+online/FRONTEND/HelpText/SmokeBombCounter	FRONTEND/HelpText		Drop Smoke Pellet	丢下烟雾弹
+online/FRONTEND/HelpText/SonicBatarangTakedown	FRONTEND/HelpText		Explosive Batarang Takedown	爆炸蝙蝠镖击倒
+online/FRONTEND/HelpText/SPEscapeTutorial	FRONTEND/HelpText		Use the Grapnel Gun to escape to a vantage point!	用抓钩枪逃到制高点上！
+online/FRONTEND/HelpText/SPSwingTutorial	FRONTEND/HelpText		Move quickly between vantage points to lose attackers.	在制高点之间快速移动，甩掉攻击者。
+online/FRONTEND/HelpText/StatEnemiesDefeated	FRONTEND/HelpText		Enemies Defeated	击败敌人
+online/FRONTEND/HelpText/StatJokerDefeated	FRONTEND/HelpText		Joker Defeated?	击败小丑？
+online/FRONTEND/HelpText/StatMaxLevelBank	FRONTEND/HelpText		Max Level Banked	已存入的最高等级
+online/FRONTEND/HelpText/StatMaxLevelReached	FRONTEND/HelpText		Max Level Reached	最高到达等级
+online/FRONTEND/HelpText/StatThugsDefeated	FRONTEND/HelpText		Elites Defeated	击败精英
+online/FRONTEND/HelpText/Strike	FRONTEND/HelpText		Strike	打击
+online/FRONTEND/HelpText/SuperStun	FRONTEND/HelpText		Ultra Stun	强力击晕
+online/FRONTEND/HelpText/SuperStunDesc	FRONTEND/HelpText		Use the Ultra Stun to start a Beat Down on a Titan infected thug	对感染泰坦的混混使用强力击晕，即可开始猛击
+online/FRONTEND/HelpText/Takedown	FRONTEND/HelpText		Takedown	击倒
+online/FRONTEND/HelpText/TakedownProjectileTakedown	FRONTEND/HelpText		Projectile Takedown	投射物击倒
+online/FRONTEND/HelpText/TakedownVariety	FRONTEND/HelpText		When facing a group of armed thugs, use a range of Takedowns for an XP Variation Bonus. Use noisy takedowns for an XP Intimidation Bonus.	面对一群持枪混混时，使用多种不同的击倒，可以获得经验值多样性奖励。使用声音大的击倒，可以获得经验值威慑奖励。
+online/FRONTEND/HelpText/Threats	FRONTEND/HelpText		Use Detective Vision to identify potential threats	用侦探模式找出潜在威胁
+online/FRONTEND/HelpText/TrackWires	FRONTEND/HelpText		Use Detective Vision to track the wires back to the Security Gate Control	用侦探模式沿着电线追踪到安保闸门控制器
+online/FRONTEND/HelpText/Triple_Baterang_Help	FRONTEND/HelpText		Use the Quickfire Batarang to throw 3 Batarangs in quick succession.	用速射蝙蝠镖快速连续掷出3枚蝙蝠镖。
+online/FRONTEND/HelpText/Use	FRONTEND/HelpText		Use	使用
+online/FRONTEND/HelpText/UseComputer	FRONTEND/HelpText		Use Computer	使用电脑
+online/FRONTEND/HelpText/UseGadgets	FRONTEND/HelpText		Use gadgets during combat to take out enemies more effectively	战斗中使用装备，可以更有效地解决敌人
+online/FRONTEND/HelpText/Vault	FRONTEND/HelpText		Run And Climb	奔跑并攀爬
+online/FRONTEND/HelpText/Wire_TD	FRONTEND/HelpText		Take down enemies from wire vantage points.	从缆绳制高点击倒敌人。
+online/FRONTEND/HelpText/WireWalk	FRONTEND/HelpText		Walk On Wire	在缆绳上行走
+online/FRONTEND/HelpText/Zoom	FRONTEND/HelpText		Click To Zoom	点击放大
+online/IndoctrinationVideos/BaneJoinGang/SubtitleOne	IndoctrinationVideos/BaneJoinGang		You have chosen wisely. I'm creating an elite force. Highly trained. Ruthlessly efficient. The best of the best. Together, we will end Joker and break the Bat. I can tell you have it in you to excel. Perform to your potential, and you will reap the rewards. I've made new equipment available to you.	你做了明智的选择。我正在组建一支精英部队。训练有素。高效无情。精英中的精英。我们一起，会了结小丑，折断那只蝙蝠。我看得出来，你有出类拔萃的本事。发挥你的潜力，你就会得到回报。我已经给你准备了新装备。
+online/IndoctrinationVideos/BaneJoinGang/SubtitleOne_a	IndoctrinationVideos/BaneJoinGang		You have chosen wisely. I'm creating an elite force. Highly trained. Ruthlessly efficient. The best of the best.	你做了明智的选择。我正在组建一支精英部队。训练有素。高效无情。精英中的精英。
+online/IndoctrinationVideos/BaneJoinGang/SubtitleOne_b	IndoctrinationVideos/BaneJoinGang		Together, we will end Joker and break the Bat. I can tell you have it in you to excel.	我们一起，会了结小丑，折断那只蝙蝠。我看得出来，你有出类拔萃的本事。
+online/IndoctrinationVideos/BaneJoinGang/SubtitleOne_c	IndoctrinationVideos/BaneJoinGang		Perform to your potential, and you will reap the rewards. I've made new equipment available to you.	发挥你的潜力，你就会得到回报。我已经给你准备了新装备。
+online/IndoctrinationVideos/BaneMidwayProgression/SubtitleOne	IndoctrinationVideos/BaneMidwayProgression		Your bravery and skill have been noted. Stay focused. Our rise is unstoppable. Soon we'll have defeated the Clown and the Bat. Already, all of Gotham fears you. Feels good, doesn't it? I've arranged for you to receive something. Use it well.	你的勇气和本领，我都记住了。保持专注。我们的崛起势不可挡。很快，我们就会打败那个小丑和那只蝙蝠。哥谭所有人都已经怕你了。感觉不错，是吧？我安排了一样东西给你。好好利用。
+online/IndoctrinationVideos/BaneMidwayProgression/SubtitleOne_a	IndoctrinationVideos/BaneMidwayProgression		Your bravery and skill have been noted. Stay focused. Our rise is unstoppable.	你的勇气和本领，我都记住了。保持专注。我们的崛起势不可挡。
+online/IndoctrinationVideos/BaneMidwayProgression/SubtitleOne_b	IndoctrinationVideos/BaneMidwayProgression		Soon we'll have defeated the Clown and the Bat. Already, all of Gotham fears you.	很快，我们就会打败那个小丑和那只蝙蝠。哥谭所有人都已经怕你了。
+online/IndoctrinationVideos/BaneMidwayProgression/SubtitleOne_c	IndoctrinationVideos/BaneMidwayProgression		Feels good, doesn't it? I've arranged for you to receive something. Use it well.	感觉不错，是吧？我安排了一样东西给你。好好利用。
+online/IndoctrinationVideos/JokerJoinGang/SubtitleOne	IndoctrinationVideos/JokerJoinGang		SO glad you're part of my little criminal crème de la crème. Love your work. My previous employees, dear boys, they try their best, but they're just Thugs, street punks. Not the brightest or the best. But you, why you're a cut above. You're my élite. With you, I can take down Bane AND the Bat. Do what you do best, and you'll go far. I've arranged for you to receive a little something. On the house.	“真”高兴你加入了我这个小小的犯罪精英圈。我喜欢你的活。我以前的那些手下，亲爱的小子们，他们尽力了，可他们不过是混混，街头小流氓。不是最聪明的，也不是最好的。可你，哎呀，你高人一等。你是我的精英。有了你，我就能放倒贝恩，“还有”那只蝙蝠。做你最拿手的事，你会很有前途的。我安排了一点小东西给你。算我请客。
+online/IndoctrinationVideos/JokerJoinGang/SubtitleOne_a	IndoctrinationVideos/JokerJoinGang		SO glad you're part of my little criminal crème de la crème. Love your work.	“真”高兴你加入了我这个小小的犯罪精英圈。我喜欢你的活。
+online/IndoctrinationVideos/JokerJoinGang/SubtitleOne_b	IndoctrinationVideos/JokerJoinGang		My previous employees, dear boys, they try their best, but they're just Thugs, street punks. Not the brightest or the best.	我以前的那些手下，亲爱的小子们，他们尽力了，可他们不过是混混，街头小流氓。不是最聪明的，也不是最好的。
+online/IndoctrinationVideos/JokerJoinGang/SubtitleOne_c	IndoctrinationVideos/JokerJoinGang		But you, why you're a cut above. You're my élite. With you, I can take down Bane AND the Bat.	可你，哎呀，你高人一等。你是我的精英。有了你，我就能放倒贝恩，“还有”那只蝙蝠。
+online/IndoctrinationVideos/JokerJoinGang/SubtitleOne_d	IndoctrinationVideos/JokerJoinGang		Do what you do best, and you'll go far. I've arranged for you to receive a little something. On the house.	做你最拿手的事，你会很有前途的。我安排了一点小东西给你。算我请客。
+online/IndoctrinationVideos/JokerMidwayProgression/SubtitleOne	IndoctrinationVideos/JokerMidwayProgression		My, my…AREN'T we doing well? Keep this up, kid, and you’ll be in line for…OK, mainly more killing. But isn’t it FUN? (*laughs*) But seriously, keep it up, son. Greatness awaits! I'm sending you a mere token of my esteem.	哎呀呀……我们干得可“真”不错，是不是？接着这样干，孩子，你就能得到……好吧，主要还是接着杀人。可是，“多好玩”啊，是不是？（*大笑*）不过说真的，继续努力，小子。伟大的前程在等着你！我给你送去一点小小的心意，表示我的敬意。
+online/IndoctrinationVideos/JokerMidwayProgression/SubtitleOne_a	IndoctrinationVideos/JokerMidwayProgression		My, my…AREN'T we doing well? Keep this up, kid, and you’ll be in line for…OK, mainly more killing.   But isn’t it FUN? (*laughs*)	哎呀呀……我们干得可“真”不错，是不是？接着这样干，孩子，你就能得到……好吧，主要还是接着杀人。可是，“多好玩”啊，是不是？（*大笑*）
+online/IndoctrinationVideos/JokerMidwayProgression/SubtitleOne_b	IndoctrinationVideos/JokerMidwayProgression		But seriously, keep it up, son. Greatness awaits! I'm sending you a mere token of my esteem.	不过说真的，继续努力，小子。伟大的前程在等着你！我给你送去一点小小的心意，表示我的敬意。
+online/TutorialVideos/BANE_GANG_ADVANCED/TUT_VO_31_VO_01	TutorialVideos/BANE_GANG_ADVANCED		Fire a Tactical Dart into the ground. The first enemy to come near will trigger it and will be painted as a target for you and your allies.	向地面发射战术飞镖。第一个靠近的敌人会触发它，并被标记为你和队友的目标。
+online/TutorialVideos/BANE_GANG_ADVANCED/TUT_VO_32_VO_01	TutorialVideos/BANE_GANG_ADVANCED		Trigger your Ultrasonic Pulse to create a shockwave that passes through cover, damaging and stunning enemies caught within it.	触发超声波脉冲，产生能穿过掩体的冲击波，伤害并击晕范围内的敌人。
+online/TutorialVideos/BANE_GANG_ADVANCED/TUT_VO_33_VO_01	TutorialVideos/BANE_GANG_ADVANCED		Launch and control your UAV from behind cover to fire down at your enemies.	在掩体后发射并操控无人机，从空中向敌人开火。
+online/TutorialVideos/BATMAN-SPECIFIC_GADGETS/TUT_VO_24_VO_01	TutorialVideos/BATMAN-SPECIFIC_GADGETS		Select and throw the Explosive Batarang at the ground...	选择爆炸蝙蝠镖，投向地面……
+online/TutorialVideos/BATMAN-SPECIFIC_GADGETS/TUT_VO_24_VO_02	TutorialVideos/BATMAN-SPECIFIC_GADGETS		...it will automatically prime and detonate, taking out surrounding enemies.	……它会自动启动并爆炸，解决周围的敌人。
+online/TutorialVideos/BATMAN-SPECIFIC_GADGETS/TUT_VO_25_VO_01	TutorialVideos/BATMAN-SPECIFIC_GADGETS		Select your Cluster Batarang and keep your enemy in your sights to achieve a target-lock,...	选择集束蝙蝠镖，让敌人保持在视线内，即可锁定目标……
+online/TutorialVideos/BATMAN-SPECIFIC_GADGETS/TUT_VO_25_VO_02	TutorialVideos/BATMAN-SPECIFIC_GADGETS		...when it hits it will ricochet between multiple targets. Unlike the regular Batarang this will damage enemies.	……命中后，它会在多个目标之间弹射。跟普通蝙蝠镖不同，它会对敌人造成伤害。
+online/TutorialVideos/GANG_ELITE_BASICS/TUT_VO_07_VO_01	TutorialVideos/GANG_ELITE_BASICS		Use Enhanced Vision to track your enemies. To allow quicker re-use, manually turn off Enhanced Vision rather than letting it run down.	用增强视野追踪敌人。手动关闭增强视野，不要等它耗尽，这样可以更快再次使用。
+online/TutorialVideos/GANG_ELITE_BASICS/TUT_VO_08_VO_01	TutorialVideos/GANG_ELITE_BASICS		Move fast, be agile: sprint and roll.	快速移动，保持灵活：冲刺和翻滚。
+online/TutorialVideos/GANG_ELITE_BASICS/TUT_VO_09_VO_01	TutorialVideos/GANG_ELITE_BASICS		Move fast, be agile: sprint and roll...	快速移动，保持灵活：冲刺和翻滚……
+online/TutorialVideos/GANG_ELITE_BASICS/TUT_VO_09_VO_02	TutorialVideos/GANG_ELITE_BASICS		...or turn on a dime.	……或急速转身。
+online/TutorialVideos/GANG_ELITE_BASICS/TUT_VO_10_VO_01	TutorialVideos/GANG_ELITE_BASICS		Keep grates, ledges, edges and corners covered to prevent Heroes from taking you down.	盯住格栅、平台、边缘和转角，防止英雄把你击倒。
+online/TutorialVideos/GANG_ELITE_BASICS/TUT_VO_11_VO_01	TutorialVideos/GANG_ELITE_BASICS		If you run out of ammo, switch weapons...	如果没有弹药了，就更换武器……
+online/TutorialVideos/GANG_ELITE_BASICS/TUT_VO_11_VO_02	TutorialVideos/GANG_ELITE_BASICS		...or use Ammo Crates to restock.	……或用弹药箱补充。
+online/TutorialVideos/GANG_ELITE_BASICS/TUT_VO_11_VO_03	TutorialVideos/GANG_ELITE_BASICS		...Specially indicated Ammo Crates give bonus grenades to the first Gang member to restock there.	……有特殊标记的弹药箱，会给第一个去补充的帮派成员额外的手榴弹。
+online/TutorialVideos/GANG_ELITE_BASICS/TUT_VO_12_VO_01	TutorialVideos/GANG_ELITE_BASICS		Take cover for protection and to steady your aim.	躲进掩体，既能保护自己，也能稳住瞄准。
+online/TutorialVideos/GANG_ELITE_BASICS/TUT_VO_13_VO_01	TutorialVideos/GANG_ELITE_BASICS		You have a deadly Frag Grenade. Don't forget to use it.	你有一颗致命的破片手榴弹。别忘了用。
+online/TutorialVideos/GANG_ELITE_BASICS/TUT_VO_14_VO_01	TutorialVideos/GANG_ELITE_BASICS		Melee enemies who get too close.	敌人靠得太近时，使用近战。
+online/TutorialVideos/Gangland_Mode_ADVANCED/TUT_VO_39_VO_01	TutorialVideos/Gangland_Mode_ADVANCED		Heroes can’t capture Control Points, but can use Scramblers to neutralize them to slow down the winning Gang’s progress	英雄不能占领控制点，但可以用扰频器让控制点恢复中立，拖慢领先帮派的进度
+online/TutorialVideos/Gangland_Mode_ADVANCED/TUT_VO_40_VO_01	TutorialVideos/Gangland_Mode_ADVANCED		Partway through the round Bane and Joker become available to play, but only for the first Gang member to reach their entry point and bring them in.	回合进行到一半时，就可以扮演贝恩和小丑，但只有率先赶到入口、放他们进来的帮派成员才行。
+online/TutorialVideos/Gangland_Mode_ADVANCED/TUT_VO_41_VO_01	TutorialVideos/Gangland_Mode_ADVANCED		If a Gang has zero reinforcements but still has surviving members then they can make a comeback by killing a Hero...	如果一个帮派没有援军，但仍有成员存活，只要杀死一名英雄，就能逆转……
+online/TutorialVideos/Gangland_Mode_ADVANCED/TUT_VO_41_VO_02	TutorialVideos/Gangland_Mode_ADVANCED		...This will cause any dead members of that Gang to come back into the match and will cause a huge drop in the Heroes’ Intimidation.	……这会让该帮派所有死去的成员重返比赛，英雄的威慑值也会大幅下降。
+online/TutorialVideos/Gangland_Mode_Basics/TUT_VO_37_VO_01	TutorialVideos/Gangland_Mode_Basics		Heroes win by filling their Intimidation bar...	英雄填满威慑槽即可获胜……
+online/TutorialVideos/Gangland_Mode_Basics/TUT_VO_37_VO_02	TutorialVideos/Gangland_Mode_Basics		...varying their Takedowns...	……变换击倒招式……
+online/TutorialVideos/Gangland_Mode_Basics/TUT_VO_37_VO_03	TutorialVideos/Gangland_Mode_Basics		...and targeting Gang Captains to fill the Intimidation bar faster.	……并瞄准帮派队长，威慑槽填得更快。
+online/TutorialVideos/Gangland_Mode_Basics/TUT_VO_37_VO_04	TutorialVideos/Gangland_Mode_Basics		...If a Hero is taken out then Intimidation drops.	……如果有英雄被解决，威慑值会下降。
+online/TutorialVideos/Gangland_Mode_Basics/TUT_VO_38_VO_01	TutorialVideos/Gangland_Mode_Basics		Gangs win by wiping out the rival Gang...	帮派消灭敌对帮派即可获胜……
+online/TutorialVideos/Gangland_Mode_Basics/TUT_VO_38_VO_02	TutorialVideos/Gangland_Mode_Basics		...first reducing enemy reinforcements to zero through kills...	……先靠击杀把敌方援军减少到零……
+online/TutorialVideos/Gangland_Mode_Basics/TUT_VO_38_VO_03	TutorialVideos/Gangland_Mode_Basics		...or holding the majority of Control Points...	……或守住多数控制点……
+online/TutorialVideos/Gangland_Mode_Basics/TUT_VO_38_VO_04	TutorialVideos/Gangland_Mode_Basics		...then finishing off the survivors.	……再收拾掉幸存者。
+online/TutorialVideos/HERO_ADVANCED/TUT_VO_15_VO_01	TutorialVideos/HERO_ADVANCED		Continue holding the Run button after jumping off a high point to go into a controllable Glide.	从高处跳下后，继续按住“奔跑”按钮，即可进入可操控的滑翔。
+online/TutorialVideos/HERO_ADVANCED/TUT_VO_16_VO_01	TutorialVideos/HERO_ADVANCED		While high above specially marked enemies you can press the melee button to perform a Glide Kick.	在有特殊标记的敌人上方高处时，按近战按钮即可施展滑翔踢。
+online/TutorialVideos/HERO_ADVANCED/TUT_VO_17_VO_01	TutorialVideos/HERO_ADVANCED		Continue holding the Grapple button to hang from edges instead of vaulting over them...	继续按住“抓钩”按钮，就会悬挂在边缘，而不是翻越过去……
+online/TutorialVideos/HERO_ADVANCED/TUT_VO_17_VO_02	TutorialVideos/HERO_ADVANCED		...This helps you stay out of sight and get in position for Takedowns.	……这样有助于隐藏行踪，占据施展击倒的位置。
+online/TutorialVideos/HERO_ADVANCED/TUT_VO_18_VO_01	TutorialVideos/HERO_ADVANCED		Your Scrambler can also be used to disrupt Gang members’ special vision mode.	扰频器还可以扰乱帮派成员的特殊视野模式。
+online/TutorialVideos/HERO_ADVANCED/TUT_VO_19_VO_01	TutorialVideos/HERO_ADVANCED		Select and throw a Smoke Pellet to stun and blind groups of enemies.	选择并投掷烟雾弹，击晕成群的敌人，并使他们失明。
+online/TutorialVideos/HERO_ADVANCED/TUT_VO_20_VO_01	TutorialVideos/HERO_ADVANCED		While running you have access to additional attacks including a Slide and Flying Kicks.	奔跑时可以使用更多攻击，包括滑铲和飞踢。
+online/TutorialVideos/HERO_ADVANCED/TUT_VO_21_VO_01	TutorialVideos/HERO_ADVANCED		Use your Cape or Staff to stun multiple enemies, allowing you to escape or perform Frontal Takedowns.	用披风或长棍击晕多名敌人，趁机脱身，或施展正面击倒。
+online/TutorialVideos/HERO_ADVANCED/TUT_VO_22_VO_01	TutorialVideos/HERO_ADVANCED		Reverse your Batarang or Shuriken throw direction to make enemies think you attacked from the other side.	反转蝙蝠镖或手里剑的投掷方向，让敌人以为你从另一边进攻。
+online/TutorialVideos/HERO_ADVANCED/TUT_VO_23_VO_01	TutorialVideos/HERO_ADVANCED		Select the Explosive Gel and apply it to the floor or walls...	选择爆炸凝胶，涂在地板或墙上……
+online/TutorialVideos/HERO_ADVANCED/TUT_VO_23_VO_02	TutorialVideos/HERO_ADVANCED		...Detonate the Explosive Gel as an enemy walks over it to take them out.	……敌人走过时，引爆爆炸凝胶，解决他们。
+online/TutorialVideos/HERO_BASICS/TUT_VO_01_VO_01	TutorialVideos/HERO_BASICS		Find your enemies with Detective Vision.	用侦探模式找出敌人。
+online/TutorialVideos/HERO_BASICS/TUT_VO_02_VO_01	TutorialVideos/HERO_BASICS		Approach quickly and carefully.	迅速而小心地接近。
+online/TutorialVideos/HERO_BASICS/TUT_VO_03_VO_01	TutorialVideos/HERO_BASICS		Batarangs will help you distract enemies..	蝙蝠镖可以帮你引开敌人的注意……
+online/TutorialVideos/HERO_BASICS/TUT_VO_03_VO_02	TutorialVideos/HERO_BASICS		...but won’t knock them out.	……但不能击昏他们。
+online/TutorialVideos/HERO_BASICS/TUT_VO_04_VO_01	TutorialVideos/HERO_BASICS		Get above...	绕到毫无察觉的帮派成员上方……
+online/TutorialVideos/HERO_BASICS/TUT_VO_04_VO_02	TutorialVideos/HERO_BASICS		...behind...	……背后……
+online/TutorialVideos/HERO_BASICS/TUT_VO_04_VO_03	TutorialVideos/HERO_BASICS		...or below an unaware Gang member,...	……或下方……
+online/TutorialVideos/HERO_BASICS/TUT_VO_04_VO_04	TutorialVideos/HERO_BASICS		...then take them down.	……再把他们击倒。
+online/TutorialVideos/HERO_BASICS/TUT_VO_05_VO_01	TutorialVideos/HERO_BASICS		Use Ground Takedowns to finish off prone enemies.	用地面击倒收拾倒地的敌人。
+online/TutorialVideos/HERO_BASICS/TUT_VO_06_VO_01	TutorialVideos/HERO_BASICS		Melee is a last resort.	近战是最后的手段。
+online/TutorialVideos/Hunter_Hunted_ADVANCED/TUT_VO_44_VO_01	TutorialVideos/Hunter_Hunted_ADVANCED		Batman can’t capture Control Points but attaching the Scrambler to a neutral Control Point makes it the next to become active.	蝙蝠侠不能占领控制点，但把扰频器装到中立的控制点上，就能让它成为下一个激活的控制点。
+online/TutorialVideos/Hunter_Hunted_Basics/TUT_VO_42_VO_01	TutorialVideos/Hunter_Hunted_Basics		Everyone gets just one chance in Hunter, Hunted. Take out all your enemies to win...	在“猎人与猎物”中，每个人都只有一次机会。解决所有敌人即可获胜……
+online/TutorialVideos/Hunter_Hunted_Basics/TUT_VO_42_VO_02	TutorialVideos/Hunter_Hunted_Basics		...Gangs can also win by capturing two Control Points as they gradually become available, so Batman needs to work fast.	……控制点会逐个开放，帮派占领两个也能获胜，所以蝙蝠侠必须抓紧时间。
+online/TutorialVideos/Hunter_Hunted_Basics/TUT_VO_43_VO_01	TutorialVideos/Hunter_Hunted_Basics		Once a Control Point is taken it is locked down and can never be neutralized or re-taken	控制点一旦被占领就会锁死，再也不能恢复中立或重新夺取
+online/TutorialVideos/JOKER_GANG_ADVANCED/TUT_VO_28_VO_01	TutorialVideos/JOKER_GANG_ADVANCED		Select Dual Wield for a sudden boost in firepower	选择双持，火力瞬间大增
+online/TutorialVideos/JOKER_GANG_ADVANCED/TUT_VO_29_VO_01	TutorialVideos/JOKER_GANG_ADVANCED		Surprise, You’re Dead! lays a deadly trap which explodes when enemies are nearby.	“惊喜！你死了！”会布下致命陷阱，敌人靠近就会爆炸。
+online/TutorialVideos/JOKER_GANG_ADVANCED/TUT_VO_30_VO_01	TutorialVideos/JOKER_GANG_ADVANCED		Use the RC Airship Bomb to directly control and fly an explosive blimp into your enemies.	用遥控飞艇炸弹，直接操控会爆炸的飞艇撞向敌人。
+online/TutorialVideos/PROGRESSION/TUT_VO_45_VO_01	TutorialVideos/PROGRESSION		As you continue to play you’ll earn experience points, leveling up to unlock new abilities and customization options. You’ll also earn currency to spend on items in Penguin’s Black Market.	继续游戏可以获得经验值，升级后解锁新能力和自定义选项。你还会获得货币，用来在企鹅人的黑市购买物品。
+online/TutorialVideos/ROBIN-SPECIFIC_GADGETS/TUT_VO_26_VO_01	TutorialVideos/ROBIN-SPECIFIC_GADGETS		Use the Zip Kick at medium range to quickly close with, and knockdown, enemies...	在中距离使用飞索踢，迅速接近并踢倒敌人……
+online/TutorialVideos/ROBIN-SPECIFIC_GADGETS/TUT_VO_26_VO_02	TutorialVideos/ROBIN-SPECIFIC_GADGETS		...While aiming, the crosshair turns green if your target is in range.	……瞄准时，如果目标在射程内，准星会变成绿色。
+online/TutorialVideos/ROBIN-SPECIFIC_GADGETS/TUT_VO_27_VO_01	TutorialVideos/ROBIN-SPECIFIC_GADGETS		Use the Bullet Shield to enable a direct approach and access the Shield Bash move.	用防弹盾正面接近，并可施展盾牌猛击。
+online/TutorialVideos/SUPER-VILLAINS/TUT_VO_34_VO_01	TutorialVideos/SUPER-VILLAINS		Bane is ruthless in melee combat, able to manhandle enemies with ease.	贝恩在近战中冷酷无情，能轻松摆布敌人。
+online/TutorialVideos/SUPER-VILLAINS/TUT_VO_35_VO_01	TutorialVideos/SUPER-VILLAINS		Bane is equipped with a devastating Rocket Launcher.	贝恩配有毁灭性的火箭发射器。
+online/TutorialVideos/SUPER-VILLAINS/TUT_VO_36_VO_01	TutorialVideos/SUPER-VILLAINS		Joker is equipped with two custom hand-cannons. His Ace of Spades does huge damage and can pass through multiple enemies and even ricochet around corners...	小丑配有两把特制手炮。他的“黑桃A”伤害极大，能穿透多名敌人，甚至能弹射到拐角后面……
+online/TutorialVideos/SUPER-VILLAINS/TUT_VO_36_VO_02	TutorialVideos/SUPER-VILLAINS		...His King of Hearts fires volleys of explosive rounds, great for taking out groups of enemies.	……他的“红心K”能连射爆炸弹，非常适合解决成群的敌人。

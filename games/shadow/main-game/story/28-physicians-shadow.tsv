@@ -1,0 +1,290 @@
+id	scene	speaker	en	zh
+D3_GEN_HeadBackToCell_Nudges_MATCH_010	溜出牢房/D3_GEN_HeadBackToCell_Nudges	马龙	Done all I can do as Malone today. I'll check out Crane's office after lights out.	今天作为马龙，我能做的都做了。熄灯之后我去查克莱恩的办公室。
+D3_GEN_HeadBackToCell_Nudges_MATCH_020	溜出牢房/D3_GEN_HeadBackToCell_Nudges	马龙	Crane's my top suspect. After lights out, I'll hit the Batcave and then his office.	克莱恩是我的头号嫌疑人。熄灯之后，我先去蝙蝠洞，再去他的办公室。
+D3_GEN_HeadBackToCell_Nudges_MATCH_030	溜出牢房/D3_GEN_HeadBackToCell_Nudges	马龙	I'll investigate Crane tonight. I'll wrap up, then rest until lights out.	我今晚去调查克莱恩。我先收个尾，然后休息到熄灯。
+D3_GEN_HeadBackToCell_Bedtime_MATCH_010	溜出牢房/D3_GEN_HeadBackToCell_Bedtime	马龙	Never thought I'd be glad to see this hellhole.	没想到有一天，我会高兴看见这个鬼地方。
+D3_GEN_HeadBackToCell_Bedtime_MATCH_020	溜出牢房/D3_GEN_HeadBackToCell_Bedtime	马龙	Time for shut-eye.	该睡觉了。
+D3_GEN_HeadBackToCell_DoorsClose_TRACE_010	溜出牢房/D3_GEN_HeadBackToCell_DoorsClose	TYGER守卫	Close and lock all cell doors on Blocks A and B!	关闭并锁上A区和B区所有牢门！
+D3_GEN_HeadBackToCell_Poster_MATCH_010	溜出牢房/D3_GEN_HeadBackToCell_Poster	马龙	Someone left me a gift.	有人给我留了份礼物。
+D3_GEN_HeadBackToCell_Poster_MATCH_020	溜出牢房/D3_GEN_HeadBackToCell_Poster	马龙	"""Welcome back from Solitary."" Heh. Good to be outta that sardine can."	“欢迎从禁闭区归来。”嘿。离开那个沙丁鱼罐头真好。
+D3_GEN_HeadBackToCell_Poster_MATCH_030	溜出牢房/D3_GEN_HeadBackToCell_Poster	马龙	I should hang up this poster.	我该把这张海报挂起来。
+D3_GEN_HeadBackToCell_Poster_MATCH_040	溜出牢房/D3_GEN_HeadBackToCell_Poster	马龙	Looks good.	挺好看。
+D3_GEN_HeadBackToCell_Poster_MATCH_050	溜出牢房/D3_GEN_HeadBackToCell_Poster	马龙	Thanks, Joe.	谢了，乔。
+N3_GEN_AwakeInCell_NightBegins_MATCH_010	溜出牢房/N3_GEN_AwakeInCell_NightBegins	马龙	First the Batcave, then Arkham Ward to investigate Crane.	先去蝙蝠洞，再去阿卡姆病区调查克莱恩。
+N3_GEN_AwakeInCell_NightBegins_MATCH_020	溜出牢房/N3_GEN_AwakeInCell_NightBegins	马龙	Don't need Falcone's help now. The night is mine.	现在用不着法尔科内帮忙了。今晚是我的。
+N3_GEN_AwakeInCell_Nudges_MATCH_010	溜出牢房/N3_GEN_AwakeInCell_Nudges	马龙	Better suit up.	最好换上战衣。
+N3_GEN_AwakeInCell_Nudges_MATCH_020	溜出牢房/N3_GEN_AwakeInCell_Nudges	马龙	No one fixed the window. Easy escape to the Batcave.	没人修窗户。去蝙蝠洞轻而易举。
+N3_GEN_AwakeInCell_Nudges_MATCH_030	溜出牢房/N3_GEN_AwakeInCell_Nudges	马龙	I'll check out Crane after I suit up.	换上战衣之后，我去查查克莱恩。
+N3_GEN_CellBlockEavesdropping_JamesAndRichard_JAMES_010	溜出牢房/N3_GEN_CellBlockEavesdropping_JamesAndRichard	詹姆斯	Guards feel less on edge since Matches took out Bolton.	自从火柴放倒博尔顿，守卫们好像没那么紧绷了。
+N3_GEN_CellBlockEavesdropping_JamesAndRichard_RCHRD_020	溜出牢房/N3_GEN_CellBlockEavesdropping_JamesAndRichard	理查德	Yeah, they only beat me once today, and honestly? Their hearts didn't seem into it.	是啊，今天他们只揍了我一次，而且说实话？他们揍得都没什么干劲。
+N3_GEN_CellBlockEavesdropping_Telemann_TELEM_010	溜出牢房/N3_GEN_CellBlockEavesdropping_Telemann	泰勒曼	Can you believe it took Falcone three days to get Malone outta Solitary?	你敢信吗，法尔科内花了三天才把马龙从禁闭区弄出来？
+N3_GEN_CellBlockEavesdropping_Telemann_TELEM_020	溜出牢房/N3_GEN_CellBlockEavesdropping_Telemann	泰勒曼	Props to the guy for payin' back, but damn. Took his time.	他肯还人情，值得佩服，可是该死。他也太慢了吧。
+N3_BAT_GetToTheBatcave_Waterslide_MATCH_010	溜出牢房/N3_BAT_GetToTheBatcave_Waterslide	马龙	This friggin' thing again.	又是这鬼东西。
+N3_BAT_GetToTheBatcave_Waterslide_MATCH_030	溜出牢房/N3_BAT_GetToTheBatcave_Waterslide	马龙	Egh. Better'n the bedsores from Solitary.	呃。总比在禁闭区长褥疮强。
+N3_BAT_NightThreeBegins_BatComputerIntro_ALFRD_010	蝙蝠洞/N3_BAT_NightThreeBegins_BatComputerIntro	阿尔弗雷德	Master Bruce! It is good to see you. I was beginning to worry—	布鲁斯少爷！见到您真好。我都开始担心——
+N3_BAT_NightThreeBegins_BatComputerIntro_BATMN_020	蝙蝠洞/N3_BAT_NightThreeBegins_BatComputerIntro	蝙蝠侠	Just worry, Alfred?	只是担心，阿尔弗雷德？
+N3_BAT_NightThreeBegins_BatComputerIntro_ALFRD_030	蝙蝠洞/N3_BAT_NightThreeBegins_BatComputerIntro	阿尔弗雷德	I might have had the Batwing on standby and a plan to trigger a prison evacuation...	我可能还让蝙蝠战机待命，并准备了一套触发监狱疏散的计划……
+N3_BAT_NightThreeBegins_BatComputerIntro_ALFRD_040	蝙蝠洞/N3_BAT_NightThreeBegins_BatComputerIntro	阿尔弗雷德	What happened? The Day of Wrath is—	出什么事了？愤怒之日就在——
+N3_BAT_NightThreeBegins_BatComputerIntro_BATMN_050	蝙蝠洞/N3_BAT_NightThreeBegins_BatComputerIntro	蝙蝠侠	Tomorrow, I know. Malone was in Solitary.	明天，我知道。马龙被关在禁闭区。
+N3_BAT_NightThreeBegins_BatComputerIntro_ALFRD_060	蝙蝠洞/N3_BAT_NightThreeBegins_BatComputerIntro	阿尔弗雷德	Did you find the Rat King there?	您在那里找到鼠王了吗？
+N3_BAT_NightThreeBegins_BatComputerIntro_BATMN_070	蝙蝠洞/N3_BAT_NightThreeBegins_BatComputerIntro	蝙蝠侠	No, but I have a lead. I need more intel on the two doctors: Quinzel and Crane.	没有，但我有条线索。我需要更多那两位医生的情报：奎泽尔和克莱恩。
+N3_BAT_NightThreeBegins_BatComputerIntro_ALFRD_080	蝙蝠洞/N3_BAT_NightThreeBegins_BatComputerIntro	阿尔弗雷德	Sounds like a job for Oracle.	听起来是神谕的活。
+N3_BAT_NightThreeBegins_BatComputerIntro_BATMN_090	蝙蝠洞/N3_BAT_NightThreeBegins_BatComputerIntro	蝙蝠侠	OK. Patch her in.	好。接通她。
+N3_BAT_NightThreeBegins_BatComputerIntro_BARBA_100	蝙蝠洞/N3_BAT_NightThreeBegins_BatComputerIntro	芭芭拉·戈登	Welcome back, Batman. So, Harleen Quinzel and Jonathan Crane? That it? 'Cause I already took the liberty of preparing dossiers on every major figure in the prison.	欢迎回来，蝙蝠侠。所以，哈琳·奎泽尔和乔纳森·克莱恩？就这两个？因为我已经自作主张，把监狱里每个重要人物的档案都准备好了。
+N3_BAT_NightThreeBegins_BatComputerIntro_BATMN_110	蝙蝠洞/N3_BAT_NightThreeBegins_BatComputerIntro	蝙蝠侠	Just the doctors.	只要两位医生的。
+N3_BAT_NightThreeBegins_BatComputerIntro_BARBA_120	蝙蝠洞/N3_BAT_NightThreeBegins_BatComputerIntro	芭芭拉·戈登	Are you sure, because I've been digging up some fascinating stuff about this guy who runs the—	你确定吗，因为我一直在挖一些特别有意思的东西，是关于管理那个——
+N3_BAT_NightThreeBegins_BatComputerIntro_BATMN_130	蝙蝠洞/N3_BAT_NightThreeBegins_BatComputerIntro	蝙蝠侠	Thank you, Oracle.	谢谢你，神谕。
+N3_BAT_NightThreeBegins_CraneSlideOne_BARBA_010	蝙蝠洞/N3_BAT_NightThreeBegins_CraneSlideOne	芭芭拉·戈登	Dr. Crane's early years in pre-med were unremarkable, but as a post-doc he really came into his own. Turns out people notice when you fire a live round in a crowded classroom to illustrate a point about fear.	克莱恩医生早年读医学预科时平平无奇，但做博士后的时候真正崭露头角。原来，为了说明恐惧，在坐满人的教室里开一枪实弹，大家就会注意到你。
+N3_BAT_NightThreeBegins_CraneSlideOne_BARBA_020	蝙蝠洞/N3_BAT_NightThreeBegins_CraneSlideOne	芭芭拉·戈登	He would've been fired if he hadn't been so brilliant at securing what every university needs: funding.	要不是他特别擅长弄来每所大学都需要的东西，也就是经费，他早就被开除了。
+N3_BAT_NightThreeBegins_CraneSlideOne_BARBA_030	蝙蝠洞/N3_BAT_NightThreeBegins_CraneSlideOne	芭芭拉·戈登	In the end, he was the subject of a bidding war between institutes resulting in a handsome offer...	最后，好几家研究机构竞相抬价争抢他，开出了一份优厚的聘约……
+N3_BAT_NightThreeBegins_CraneSlideTwo_BARBA_010	蝙蝠洞/N3_BAT_NightThreeBegins_CraneSlideTwo	芭芭拉·戈登	An offer he turned down to take Hugo Strange's position as Director of Rehabilitiation at Blackgate.	他却拒绝了，转而接替雨果·斯特兰奇，出任黑门监狱的康复主任。
+N3_BAT_NightThreeBegins_CraneSlideTwo_BARBA_020	蝙蝠洞/N3_BAT_NightThreeBegins_CraneSlideTwo	芭芭拉·戈登	"It was, he said in his acceptance letter, the ""perfect place to shine a light on humanity's darkest depths."""	他在接受聘任的信里说，这里是“照亮人性最黑暗深处的完美场所”。
+N3_BAT_NightThreeBegins_CraneSlideTwo_BARBA_030	蝙蝠洞/N3_BAT_NightThreeBegins_CraneSlideTwo	芭芭拉·戈登	Or maybe he just enjoyed the heady combo of endless test subjects and little oversight.	也许他只是喜欢这种令人陶醉的组合：源源不断的受试者，外加几乎没人监督。
+N3_BAT_NightThreeBegins_CraneSlideTwo_BARBA_040	蝙蝠洞/N3_BAT_NightThreeBegins_CraneSlideTwo	芭芭拉·戈登	"His published research at Blackgate focuses on the Jungian concept of the ""shadow""—the subconscious id held in check by the ego."	他在黑门监狱发表的研究，专注于荣格的“暗影”概念——被自我压制的潜意识本我。
+N3_BAT_NightThreeBegins_CraneSlideTwo_BARBA_050	蝙蝠洞/N3_BAT_NightThreeBegins_CraneSlideTwo	芭芭拉·戈登	"By doing ""shadow work,"" you can integrate the id and the ego, and become a more fully-realized individual. That's the theory, at least."	通过做“暗影功课”，你可以整合本我与自我，成为更完整的人。至少理论上是这样。
+N3_BAT_NightThreeBegins_CraneSlideTwo_BARBA_060	蝙蝠洞/N3_BAT_NightThreeBegins_CraneSlideTwo	芭芭拉·戈登	If you ask me, though, Dr. Crane's less about shadow work and more about making people jump at their own shadows.	不过要我说，克莱恩医生在意的不是什么暗影功课，而是怎么让人被自己的影子吓一跳。
+N3_BAT_NightThreeBegins_HarleySlideOne_BARBA_010	蝙蝠洞/N3_BAT_NightThreeBegins_HarleySlideOne	芭芭拉·戈登	Unlike her academic, research-focused colleague, Dr. Quinzel comes from an actual therapeutic background after getting her doctorate from the University of Gotham.	和她那位专注研究的学院派同事不同，奎泽尔医生从哥谭大学拿到博士学位后，有实打实的治疗经验。
+N3_BAT_NightThreeBegins_HarleySlideOne_BARBA_020	蝙蝠洞/N3_BAT_NightThreeBegins_HarleySlideOne	芭芭拉·戈登	She's also on the record as saying she believes there's a good person inside everyone—which is a pretty impressive position to take, considering the caliber of her current patients at Blackgate.	她还公开说过，她相信每个人心里都有个好人——考虑到她目前在黑门监狱的病人都是什么水平，持这种立场真是令人佩服。
+N3_BAT_NightThreeBegins_HarleySlideTwo_BARBA_010	蝙蝠洞/N3_BAT_NightThreeBegins_HarleySlideTwo	芭芭拉·戈登	Her tenure at Blackgate hasn't been without scandal – she was implicated in a quid pro quo exchange of favors with previous warden Martin Joseph...	她在黑门监狱任职期间，也并非没有丑闻——她曾牵涉和前任典狱长马丁·约瑟夫之间的利益交换……
+N3_BAT_NightThreeBegins_HarleySlideTwo_BARBA_020	蝙蝠洞/N3_BAT_NightThreeBegins_HarleySlideTwo	芭芭拉·戈登	And her kinder, gentler approach to therapy makes her an odd fit for an institution run by jackboots like TYGER.	在TYGER这种横行霸道的人管理的机构里，她那更温和，更友善的治疗方式，显得格格不入。
+N3_BAT_NightThreeBegins_HarleySlideTwo_BARBA_030	蝙蝠洞/N3_BAT_NightThreeBegins_HarleySlideTwo	芭芭拉·戈登	She does seem determined to make at least one prisoner in the place break good before she gets kicked out, and you know, she might just have a chance.	她倒是好像下定决心，被赶走之前，至少要让这里的一个囚犯变好，而且你知道吗，她说不定真有机会。
+N3_BAT_NightThreeBegins_NudgeFifteenSecond_BATMN_010	蝙蝠洞/N3_BAT_NightThreeBegins_NudgeFifteenSecond	蝙蝠侠	Oracle can help me with some information about the two doctors.	神谕能帮我查到那两位医生的信息。
+N3_BAT_NightThreeBegins_NudgeThirtySecond_BATMN_010	蝙蝠洞/N3_BAT_NightThreeBegins_NudgeThirtySecond	蝙蝠侠	Alfred can enlist Oracle's help in finding out more about Dr. Quinzel and Dr. Crane.	阿尔弗雷德可以请神谕帮忙，进一步了解奎泽尔医生和克莱恩医生。
+N3_BAT_NightThreeBegins_ComputerSoftlock_BATMN_010	蝙蝠洞/N3_BAT_NightThreeBegins_ComputerSoftlock	蝙蝠侠	Time to check in with Alfred.	该和阿尔弗雷德联系了。
+N3_BAT_NightThreeBegins_BatComputerEnds_ALFRD_010	蝙蝠洞/N3_BAT_NightThreeBegins_BatComputerEnds	阿尔弗雷德	I've outlined the location of each doctor's office, sir. As you can see, they've divided Arkham Ward into two hemispheres of influence: Dr. Crane on the left and Dr. Quinzel on the right.	我已经标出了两位医生办公室的位置，先生。如您所见，他们把阿卡姆病区分成了两个势力半球：左边是克莱恩医生，右边是奎泽尔医生。
+N3_BAT_NightThreeBegins_BatComputerEnds_ALFRD_020	蝙蝠洞/N3_BAT_NightThreeBegins_BatComputerEnds	阿尔弗雷德	You'll access Arkham Ward via the Gardens. There's a short cut off the main access to the Batcave.	您要从花园进入阿卡姆病区。蝙蝠洞的主要通道旁有条近路。
+N3_BAT_RatKingPABroadcast_Thief_RATKG_010	蝙蝠洞/N3_BAT_RatKingPABroadcast_Thief	鼠王	Gotham is a thief. A stealer of souls.	哥谭是个窃贼。偷窃灵魂的窃贼。
+N3_BAT_RatKingPABroadcast_Thief_RATKG_020	蝙蝠洞/N3_BAT_RatKingPABroadcast_Thief	鼠王	Now much has been made of the abduction of prisoners in Blackgate.	如今，人们为黑门监狱囚犯遭人绑架的事议论纷纷。
+N3_BAT_RatKingPABroadcast_Thief_RATKG_030	蝙蝠洞/N3_BAT_RatKingPABroadcast_Thief	鼠王	But where was their outrage when, for centuries, the corrupt would steal from the labor of the lowest?	可几个世纪以来，腐败者窃取最底层人民的劳动时，他们的愤怒又在哪里？
+N3_BAT_RatKingPABroadcast_Thief_RATKG_040	蝙蝠洞/N3_BAT_RatKingPABroadcast_Thief	鼠王	Or worse, steal our children and place them in the lecherous hold of the rich? They still do this. They steal our children, our future, and place them into the salacious grip of the corrupt.	更糟的是，他们偷走我们的孩子，把孩子交到富人淫邪的手里。他们至今仍在这么做。他们偷走我们的孩子，我们的未来，交到腐败者下流的魔掌中。
+N3_BAT_RatKingPABroadcast_Thief_RATKG_050	蝙蝠洞/N3_BAT_RatKingPABroadcast_Thief	鼠王	It is up to you, my Rats, to save them. Rise up, take back your children, and reclaim your souls!	要由你们，我的老鼠们，去拯救他们。站起来，夺回你们的孩子，取回你们的灵魂！
+N3_BAT_CatwomanVoiceMail_SLINA_010	蝙蝠洞/N3_BAT_CatwomanVoiceMail	瑟琳娜·凯尔	Hey it's Selina. Gotham’s a mess, as usual. If it’s not bats, it’s rats. Which is why I’m jetting to Rome for a few days.	嘿，我是瑟琳娜。哥谭还是老样子，一团糟。不是闹蝙蝠，就是闹老鼠。所以我要飞去罗马待几天。
+N3_BAT_CatwomanVoiceMail_SLINA_020	蝙蝠洞/N3_BAT_CatwomanVoiceMail	瑟琳娜·凯尔	Rome’s a mess too but, y'know, in a more charming way. Plus I may have some family there…	罗马也是一团糟，不过，你知道，糟得比较迷人。而且我在那里可能还有家人……
+N3_BAT_CatwomanVoiceMail_SLINA_030	蝙蝠洞/N3_BAT_CatwomanVoiceMail	瑟琳娜·凯尔	Or at least, I have some questions for Louisa Falcone, even if I won’t like the answers.	至少，我有些问题要问路易莎·法尔科内，哪怕我不会喜欢答案。
+N3_BAT_CatwomanVoiceMail_SLINA_040	蝙蝠洞/N3_BAT_CatwomanVoiceMail	瑟琳娜·凯尔	Besides, the St. Gertrude Emerald is on display at the Vatican, and I've always wanted to...see it for myself.	再说，圣格特鲁德祖母绿正在梵蒂冈展出，我一直想……亲眼看看。
+N3_BAT_CatwomanVoiceMail_SLINA_050	蝙蝠洞/N3_BAT_CatwomanVoiceMail	瑟琳娜·凯尔	Hey! Fly out and meet me, and maybe we can cash that raincheck?	嘿！飞过来见我吧，说不定我们可以把上次欠的那顿补上？
+N3_BAT_CatwomanVoiceMail_SLINA_060	蝙蝠洞/N3_BAT_CatwomanVoiceMail	瑟琳娜·凯尔	Ta-ta for now, Bruce.	先拜拜啦，布鲁斯。
+N3_BAT_BatcaveToYard_DirectionsToYard_ALFRD_010	蝙蝠洞/N3_BAT_BatcaveToYard_DirectionsToYard	阿尔弗雷德	You can access the Arkham Ward Gardens from the culvert to the right of the Batcomputer, Master Bruce.	您可以从蝙蝠电脑右侧的涵洞进入阿卡姆病区花园，布鲁斯少爷。
+N3_BAT_BatcaveToYard_DirectionsToYard_ALFRD_020	蝙蝠洞/N3_BAT_BatcaveToYard_DirectionsToYard	阿尔弗雷德	It is inaccessible from the Yard.	从放风场进不去。
+N3_BAT_BatcaveToYard_DirectionsToYard_BATMN_030	蝙蝠洞/N3_BAT_BatcaveToYard_DirectionsToYard	蝙蝠侠	I'll head that way when I'm ready.	准备好了我就往那边走。
+N3_BAT_BatcaveToYard_DirectionsToYard_ALFRD_040	蝙蝠洞/N3_BAT_BatcaveToYard_DirectionsToYard	阿尔弗雷德	I defer to your discretion.	一切由您定夺。
+N3_BAT_BatcaveToYard_GoToYardNudges_ALFRD_010	蝙蝠洞/N3_BAT_BatcaveToYard_GoToYardNudges	阿尔弗雷德	The path to the Gardens will open from the generator by the Batcomputer.	用蝙蝠电脑旁的发电机，就能打开通往花园的路。
+N3_BAT_BatcaveToYard_GoToYardNudges_ALFRD_020	蝙蝠洞/N3_BAT_BatcaveToYard_GoToYardNudges	阿尔弗雷德	The path through the Yard is locked. Enter through the culvert, which you'll find to the right of your Batcomputer.	穿过放风场的路锁住了。请从涵洞进入，就在您的蝙蝠电脑右侧。
+N3_YRD_BatcaveToYard_BrandenPA_BRNDN_010	放风场/N3_YRD_BatcaveToYard_BrandenPA	霍华德·布兰登	All right, ladies, listen up.	好了，姑娘们，都听着。
+N3_YRD_BatcaveToYard_BrandenPA_BRNDN_020	放风场/N3_YRD_BatcaveToYard_BrandenPA	霍华德·布兰登	Ass-kickings from the Batman are down 100 percent since I been in charge the last three days.	自从我接管这三天以来，被蝙蝠侠痛揍的事件下降了百分之百。
+N3_YRD_BatcaveToYard_BrandenPA_BRNDN_030	放风场/N3_YRD_BatcaveToYard_BrandenPA	霍华德·布兰登	You're welcome.	不用谢。
+N3_YRD_BatcaveToYard_BrandenTrailingPA_BRNDN_010	放风场/N3_YRD_BatcaveToYard_BrandenTrailingPA	霍华德·布兰登	Update on Captain Bolton. He's recovering well since a prisoner cheap-shotted him outside his office.	通报一下博尔顿队长的情况。他在办公室外面被一个囚犯偷袭之后，恢复得不错。
+N3_YRD_BatcaveToYard_BrandenTrailingPA_BRNDN_020	放风场/N3_YRD_BatcaveToYard_BrandenTrailingPA	霍华德·布兰登	The guards who dragged the offender away have been disciplined for failing to prevent the attack.	当时把肇事者拖走的守卫，因为没能阻止袭击，已经受到处分。
+N3_YRD_BatcaveToYard_BrandenTrailingPA_BRNDN_030	放风场/N3_YRD_BatcaveToYard_BrandenTrailingPA	霍华德·布兰登	Remember, when in doubt, club an inmate. Better safe'n sorry.	记住，拿不准的时候，就给囚犯一棍子。宁可错打，不可放过。
+N3_YRD_BatcaveToYard_EavesdroppingGuards_DOMIN_010	放风场/N3_YRD_BatcaveToYard_EavesdroppingGuards	狱警多米尼克	I can't stand that asshole.	我真受不了那个混蛋。
+N3_YRD_BatcaveToYard_EavesdroppingGuards_SIJHN_020	放风场/N3_YRD_BatcaveToYard_EavesdroppingGuards	狱警西	Like he cares.	说得好像他在乎似的。
+N3_YRD_BatcaveToYard_EavesdroppingGuards_DOMIN_030	放风场/N3_YRD_BatcaveToYard_EavesdroppingGuards	狱警多米尼克	I know he doesn't. That's what makes him an asshole.	我知道他不在乎。所以他才是混蛋。
+N3_YRD_BatcaveToYard_EavesdroppingGuardsTrailing_SIJHN_010	放风场/N3_YRD_BatcaveToYard_EavesdroppingGuardsTrailing	狱警西	Can't say I miss the Batman beatings. Maybe Branden did crack down on the freak.	说实话，我可不怀念被蝙蝠侠揍的日子。说不定布兰登真治住了那个怪胎。
+N3_YRD_BatcaveToYard_EavesdroppingGuardsTrailing_DOMIN_020	放风场/N3_YRD_BatcaveToYard_EavesdroppingGuardsTrailing	狱警多米尼克	*laugh* Branden didn't do a damn thing except take credit.	（笑）布兰登屁事没干，就会抢功劳。
+N3_YRD_BatcaveToYard_EavesdroppingGuardsTrailing_DOMIN_030	放风场/N3_YRD_BatcaveToYard_EavesdroppingGuardsTrailing	狱警多米尼克	If we're lucky, when Batman shows back up, the first ass he kicks will be Branden's.	咱们运气好的话，等蝙蝠侠再露面，第一个挨揍的就是布兰登。
+N3_YRD_BatcaveToYard_GateToArkhamWard_BATMN_010	放风场/N3_YRD_BatcaveToYard_GateToArkhamWard	蝙蝠侠	Locked from the other side. Could be limpet locks.	从另一侧锁住了。可能装了吸附锁。
+N3_YRD_BatcaveToYard_GateToArkhamWard_BATMN_020	放风场/N3_YRD_BatcaveToYard_GateToArkhamWard	蝙蝠侠	More limpet locks.	又是吸附锁。
+N3_YRD_BatcaveToYard_GateToArkhamWard_ALFRD_030	放风场/N3_YRD_BatcaveToYard_GateToArkhamWard	阿尔弗雷德	The only access point is through the culvert in the Batcave.	唯一的入口是蝙蝠洞里的涵洞。
+N3_YRD_BatcaveToYard_CulvertNudges_BATMN_010	放风场/N3_YRD_BatcaveToYard_CulvertNudges	蝙蝠侠	When I'm done here, I'll find out what Crane is up to. I can get to Arkham Ward through the Batcave.	这里办完之后，我就去查克莱恩在搞什么。我可以从蝙蝠洞去阿卡姆病区。
+N3_YRD_BatcaveToYard_CulvertNudges_BATMN_020	放风场/N3_YRD_BatcaveToYard_CulvertNudges	蝙蝠侠	I can't access Arkham Ward through the Yard. I'll go through the Batcave.	我从放风场进不了阿卡姆病区。我从蝙蝠洞过去。
+N3_YRD_BatcaveToYard_CulvertNudges_ALFRD_030	放风场/N3_YRD_BatcaveToYard_CulvertNudges	阿尔弗雷德	The way to Arkham Ward through the Batcave has been repaired, sir. I've marked the location on your map.	从蝙蝠洞通往阿卡姆病区的路已经修好，先生。我已经在您的地图上标出了位置。
+N3_MAX_OptionalEncounters_BookingPredator_RONIS_010	重返最高戒备区、死囚区（可选）/N3_MAX_OptionalEncounters_BookingPredator	狱警罗尼	You think Branden's hair's real?	你觉得布兰登的头发是真的吗？
+N3_MAX_OptionalEncounters_BookingPredator_KASMN_020	重返最高戒备区、死囚区（可选）/N3_MAX_OptionalEncounters_BookingPredator	狱警考斯曼	I can honestly say I never thought about Branden's hair until this conversation.	说实话，这次聊天之前，我从没想过布兰登的头发。
+N3_MAX_OptionalEncounters_BookingPredator_RONIS_030	重返最高戒备区、死囚区（可选）/N3_MAX_OptionalEncounters_BookingPredator	狱警罗尼	Well now that you are... whaddaya think?	那既然你现在开始想了……你怎么看？
+N3_MAX_OptionalEncounters_BookingPredator_KASMN_040	重返最高戒备区、死囚区（可选）/N3_MAX_OptionalEncounters_BookingPredator	狱警考斯曼	No. No I do not.	不像。绝对不是真的。
+N3_MAX_OptionalEncounters_PowerPlant_STNGE_010	重返最高戒备区、死囚区（可选）/N3_MAX_OptionalEncounters_PowerPlant	狱警斯坦奇	Stealin' from the prison's a pain in my ass. Got a garage full of shit I can't sell 'cause it's got Blackgate written on it.	从监狱偷东西真叫我头疼。我有一车库的破烂卖不掉，因为上面全印着“黑门”。
+N3_MAX_OptionalEncounters_PowerPlant_MIKUS_020	重返最高戒备区、死囚区（可选）/N3_MAX_OptionalEncounters_PowerPlant	狱警米库谢夫斯基	I can getcha in touch with a fence. Fair warning, he'll lowball ya.	我可以给你介绍个销赃的。先说好，他会狠狠压你的价。
+N3_MAX_OptionalEncounters_PowerPlant_STNGE_030	重返最高戒备区、死囚区（可选）/N3_MAX_OptionalEncounters_PowerPlant	狱警斯坦奇	Long as I get it outta my place before the wife finds it, he can lowball all he wants.	只要能赶在我老婆发现之前弄出我家，他爱压多低就压多低。
+N3_MAX_OptionalEncounters_CliffsideOpenCombat_SIJHN_010	重返最高戒备区、死囚区（可选）/N3_MAX_OptionalEncounters_CliffsideOpenCombat	狱警西	You listen to that CD I lent you?	我借你的那张CD你听了吗？
+N3_MAX_OptionalEncounters_CliffsideOpenCombat_KASMN_020	重返最高戒备区、死囚区（可选）/N3_MAX_OptionalEncounters_CliffsideOpenCombat	狱警考斯曼	For a hot second. It sucked. Too many notes.	听了一小会。难听死了。音符太多。
+N3_MAX_OptionalEncounters_CliffsideOpenCombat_SIJHN_030	重返最高戒备区、死囚区（可选）/N3_MAX_OptionalEncounters_CliffsideOpenCombat	狱警西	The hell are you talking about?	你在胡说什么？
+N3_MAX_OptionalEncounters_CliffsideOpenCombat_KASMN_040	重返最高戒备区、死囚区（可选）/N3_MAX_OptionalEncounters_CliffsideOpenCombat	狱警考斯曼	Too many notes, not enough interesting.	音符太多，有意思的太少。
+N3_MAX_OptionalEncounters_CliffsideOpenCombat_SIJHN_050	重返最高戒备区、死囚区（可选）/N3_MAX_OptionalEncounters_CliffsideOpenCombat	狱警西	It's contrapuntal fugue. Two versions of the same theme talking to each other. It's complex, it's got a lot to say.	那是对位赋格。同一个主题的两个版本在互相对话。它很复杂，有很多话要说。
+N3_MAX_OptionalEncounters_CliffsideOpenCombat_KASMN_060	重返最高戒备区、死囚区（可选）/N3_MAX_OptionalEncounters_CliffsideOpenCombat	狱警考斯曼	You know what's complex? Listenin' to my kids tell me which one of 'em started it, and I don't care what they gotta say either!	你知道什么才复杂吗？听我那几个孩子争是谁先动的手，他们说什么我也一样不想听！
+N3_MAX_OptionalEncounters_CliffsideOpenCombat_SIJHN_070	重返最高戒备区、死囚区（可选）/N3_MAX_OptionalEncounters_CliffsideOpenCombat	狱警西	Philistine.	没文化。
+N3_MAX_OptionalEncounters_CliffsideOpenCombat_KASMN_080	重返最高戒备区、死囚区（可选）/N3_MAX_OptionalEncounters_CliffsideOpenCombat	狱警考斯曼	Snob.	装清高。
+N3_MAX_OptionalEncounters_CliffsideOpenCombat_SIJHN_090	重返最高戒备区、死囚区（可选）/N3_MAX_OptionalEncounters_CliffsideOpenCombat	狱警西	Batman sucks.	蝙蝠侠烂透了。
+N3_MAX_OptionalEncounters_CliffsideOpenCombat_KASMN_100	重返最高戒备区、死囚区（可选）/N3_MAX_OptionalEncounters_CliffsideOpenCombat	狱警考斯曼	On that, we can agree.	这一点，咱们倒是意见一致。
+N3_MAX_OptionalEncounters_EquipmentBarracksOpenCombat_WARIG_010	重返最高戒备区、死囚区（可选）/N3_MAX_OptionalEncounters_EquipmentBarracksOpenCombat	狱警韦林	You really turned in a TYGER guard for stealing to Branden? The guy who organizes stealing?	你真把一个偷东西的TYGER守卫举报给布兰登了？那个组织偷东西的布兰登？
+N3_MAX_OptionalEncounters_EquipmentBarracksOpenCombat_HOBBS_020	重返最高戒备区、死囚区（可选）/N3_MAX_OptionalEncounters_EquipmentBarracksOpenCombat	狱警霍布斯	Look man, I started last week. No one told me, OK?	哥们，我上星期才来的。没人告诉过我，行吗？
+N3_MAX_OptionalEncounters_EquipmentBarracksOpenCombat_WARIG_030	重返最高戒备区、死囚区（可选）/N3_MAX_OptionalEncounters_EquipmentBarracksOpenCombat	狱警韦林	And how did you imagine that turning out?	那你想象中会是什么结果？
+N3_MAX_OptionalEncounters_EquipmentBarracksOpenCombat_HOBBS_040	重返最高戒备区、死囚区（可选）/N3_MAX_OptionalEncounters_EquipmentBarracksOpenCombat	狱警霍布斯	"Uh, well... First there's a handshake. Promotion. Someone says ""here's a bag of money,"" then I'm on the radio, and then Batman says hey sorry about the head trauma, and I'm not sure where it goes after that."	呃，嗯……先握个手。升个职。有人说“这是一袋钱”，然后我上了广播，然后蝙蝠侠说嘿，抱歉让你脑震荡了，再往后我就不确定了。
+N3_MAX_OptionalEncounters_EquipmentBarracksOpenCombat_HOBBS_050	重返最高戒备区、死囚区（可选）/N3_MAX_OptionalEncounters_EquipmentBarracksOpenCombat	狱警霍布斯	Guitar solo?	来段吉他独奏？
+N3_MAX_OptionalEncounters_EquipmentBarracksOpenCombat_WARIG_060	重返最高戒备区、死囚区（可选）/N3_MAX_OptionalEncounters_EquipmentBarracksOpenCombat	狱警韦林	That...is painfully relatable.	这……真叫人感同身受。
+N3_ROW_OptionalEncounters_AccessCorrPredator_HUYNH_010	重返最高戒备区、死囚区（可选）/N3_ROW_OptionalEncounters_AccessCorrPredator	狱警黄	This place's seen a lotta death. Feels haunted.	这地方死过很多人。感觉闹鬼。
+N3_ROW_OptionalEncounters_AccessCorrPredator_RONIS_020	重返最高戒备区、死囚区（可选）/N3_ROW_OptionalEncounters_AccessCorrPredator	狱警罗尼	Oh I took care of that. Last week, this ghost comes up and says he's here to show me the error of my ways, and I can make things right by waiving the fifty dollars Gary owes me.	哦，那事我已经解决了。上星期有个鬼来找我，说要让我看清自己的过错，只要免了加里欠我的五十块，就能弥补一切。
+N3_ROW_OptionalEncounters_AccessCorrPredator_RONIS_030	重返最高戒备区、死囚区（可选）/N3_ROW_OptionalEncounters_AccessCorrPredator	狱警罗尼	So I shot 'im. No more ghost. Speakin' of that fifty, you seen Gary?	我就开枪打了他。鬼没了。说到那五十块，你看见加里了吗？
+N3_ROW_OptionalEncounters_AccessCorrPredator_HUYNH_040	重返最高戒备区、死囚区（可选）/N3_ROW_OptionalEncounters_AccessCorrPredator	狱警黄	Yeah, the infirmary. Somebody shot him.	看见了，在医务室。有人开枪打了他。
+N3_ROW_OptionalEncounters_HallwayOpenCombat_DOMIN_010	重返最高戒备区、死囚区（可选）/N3_ROW_OptionalEncounters_HallwayOpenCombat	狱警多米尼克	I'm no fan of Crane, but he's better'n Quinzel.	我不喜欢克莱恩，不过他比奎泽尔强。
+N3_ROW_OptionalEncounters_HallwayOpenCombat_MRTNZ_020	重返最高戒备区、死囚区（可选）/N3_ROW_OptionalEncounters_HallwayOpenCombat	狱警马丁内斯	He turns a blind eye when we gotta get rough. Quinzel just gets in our way.	咱们得动粗的时候，他会睁一只眼闭一只眼。奎泽尔只会碍咱们的事。
+N3_ROW_OptionalEncounters_HallwayOpenCombat_DOMIN_030	重返最高戒备区、死囚区（可选）/N3_ROW_OptionalEncounters_HallwayOpenCombat	狱警多米尼克	"Warden Joseph hired her. And he had two riots. That's what ""feelin's"" get ya."	她是约瑟夫典狱长雇的。他任内闹了两次暴动。这就是讲“感情”的下场。
+N3_ROW_OptionalEncounters_ChapelAccess_PEARS_010	重返最高戒备区、死囚区（可选）/N3_ROW_OptionalEncounters_ChapelAccess	狱警皮尔逊	I hate these statues.	我讨厌这些雕像。
+N3_ROW_OptionalEncounters_ChapelAccess_MITCH_020	重返最高戒备区、死囚区（可选）/N3_ROW_OptionalEncounters_ChapelAccess	狱警米切尔	Aww, I think they're kinda cute.	哎，我觉得它们挺可爱的。
+N3_ROW_OptionalEncounters_ChapelAccess_PEARS_030	重返最高戒备区、死囚区（可选）/N3_ROW_OptionalEncounters_ChapelAccess	狱警皮尔逊	Cute?	可爱？
+N3_ROW_OptionalEncounters_ChapelAccess_MITCH_040	重返最高戒备区、死囚区（可选）/N3_ROW_OptionalEncounters_ChapelAccess	狱警米切尔	It's like one of them Rorschach tests the docs give. You see what you wanna see. And these remind me of my first dog.	就像医生给人做的那种墨迹测试。你想看见什么，就看见什么。它们让我想起我养的第一条狗。
+N3_ROW_OptionalEncounters_ChapelAccess_PEARS_050	重返最高戒备区、死囚区（可选）/N3_ROW_OptionalEncounters_ChapelAccess	狱警皮尔逊	That's one hideous dog.	那条狗可真够丑的。
+N3_ROW_OptionalEncounters_ChapelAccess_MITCH_060	重返最高戒备区、死囚区（可选）/N3_ROW_OptionalEncounters_ChapelAccess	狱警米切尔	Hey man, a dog's heart is pure. Even if its mouth's a whirling dervish of knives.	嘿，哥们，狗的心是纯洁的。就算它的嘴是一团乱舞的刀子。
+N3_ROW_OptionalEncounters_HelipadOpenCombat_RONIS_010	重返最高戒备区、死囚区（可选）/N3_ROW_OptionalEncounters_HelipadOpenCombat	狱警罗尼	You ready for yearly physicals?	你准备好年度体检了吗？
+N3_ROW_OptionalEncounters_HelipadOpenCombat_HOBBS_020	重返最高戒备区、死囚区（可选）/N3_ROW_OptionalEncounters_HelipadOpenCombat	狱警霍布斯	Hardly. Belt's gone out a few notches since Christmas. You?	哪能啊。圣诞节以后，腰带都放宽好几格了。你呢？
+N3_ROW_OptionalEncounters_HelipadOpenCombat_RONIS_030	重返最高戒备区、死囚区（可选）/N3_ROW_OptionalEncounters_HelipadOpenCombat	狱警罗尼	Got it under control. I'm drinkin' fluids and losin' water weight. Speakin' of which, I cannot wait to be relieved.	尽在掌握。我多喝水，把水分减掉。说到这个，我真等不及有人来换班让我“放水”了。
+N3_BAT_BatcaveToGarden_ShockTerminal_ALFRD_010	花园/N3_BAT_BatcaveToGarden_ShockTerminal	阿尔弗雷德	Drones have upgraded the wiring on that charge terminal.	无人机已经升级了那座充电装置的线路。
+N3_BAT_BatcaveToGarden_ShockTerminal_ALFRD_020	花园/N3_BAT_BatcaveToGarden_ShockTerminal	阿尔弗雷德	It will now carry the voltage generated by your gauntlets.	现在它能承受您臂铠产生的电压了。
+N3_BAT_BatcaveToGarden_ShockTerminalFirstTry_ALFRD_010	花园/N3_BAT_BatcaveToGarden_ShockTerminalFirstTry	阿尔弗雷德	This charge terminal is quite old.	这座充电装置相当老旧。
+N3_BAT_BatcaveToGarden_ShockTerminalFirstTry_BATMN_020	花园/N3_BAT_BatcaveToGarden_ShockTerminalFirstTry	蝙蝠侠	Looks like early 1900s.	看样子是二十世纪初的。
+N3_BAT_BatcaveToGarden_DrawbridgeDynamite_BATMN_010	花园/N3_BAT_BatcaveToGarden_DrawbridgeDynamite	蝙蝠侠	It's connected to dynamite at the head of that drawbridge.	它连着吊桥那头的炸药。
+N3_BAT_BatcaveToGarden_DrawbridgeDynamite_BATMN_020	花园/N3_BAT_BatcaveToGarden_DrawbridgeDynamite	蝙蝠侠	Whoever placed it there wanted to bring the roof down.	放炸药的人是想把顶棚炸塌。
+N3_BAT_BatcaveToGarden_DrawbridgeDynamite_ALFRD_030	花园/N3_BAT_BatcaveToGarden_DrawbridgeDynamite	阿尔弗雷德	It has, I imagine, lost its punch.	我想，它的威力已经不如从前了。
+N3_BAT_BatcaveToGarden_DrawbridgeDynamite_BATMN_040	花园/N3_BAT_BatcaveToGarden_DrawbridgeDynamite	蝙蝠侠	Still strong enough to clear my path.	还足够替我开路。
+N3_GDN_BatcaveToGarden_Architecture_ALFRD_010	花园/N3_GDN_BatcaveToGarden_Architecture	阿尔弗雷德	Amazing. The architecture shows how many times Blackgate's been rebuilt.	真了不起。从建筑就能看出黑门监狱重建过多少次。
+N3_GDN_BatcaveToGarden_Architecture_ALFRD_020	花园/N3_GDN_BatcaveToGarden_Architecture	阿尔弗雷德	Gothic, Edwardian industrial, World War II, and modern.	哥特式，爱德华时代的工业风格，二战时期，还有现代。
+N3_GDN_BatcaveToGarden_Architecture_BATMN_030	花园/N3_GDN_BatcaveToGarden_Architecture	蝙蝠侠	As long as it leads to Crane's lab.	只要能通往克莱恩的实验室就行。
+N3_GDN_BatcaveToGarden_Architecture_BATMN_040	花园/N3_GDN_BatcaveToGarden_Architecture	蝙蝠侠	I have to know what he's doing to his patients.	我必须知道他对病人做了什么。
+N3_GDN_BatcaveToGarden_Architecture_BATMN_050	花园/N3_GDN_BatcaveToGarden_Architecture	蝙蝠侠	For all I know, when I was knocked out in Solitary, I was one of them.	说不定，我在禁闭区昏过去的时候，也是他的病人之一。
+N3_GDN_BatcaveToGarden_CranePAintro_CRANE_010	花园/N3_GDN_BatcaveToGarden_CranePAintro	克莱恩医生	TYGER personnel—interim Commander Branden—this is Dr. Jonathan Crane. Please continue your patrols.	TYGER全体人员——代理指挥官布兰登——我是乔纳森·克莱恩医生。请继续巡逻。
+N3_GDN_BatcaveToGarden_CranePAintro_CRANE_020	花园/N3_GDN_BatcaveToGarden_CranePAintro	克莱恩医生	But do not mistake my patients for any of your all-too-regular escapees.	但请不要把我的病人，误认成你们那些三天两头就出现的越狱犯。
+N3_GDN_BatcaveToGarden_CranePAintro_CRANE_030	花园/N3_GDN_BatcaveToGarden_CranePAintro	克莱恩医生	I do not wish to be disturbed while I'm—	我不希望有人打扰，尤其是我正在——
+N3_GDN_BatcaveToGarden_CranePAintro_QUNZL_040	花园/N3_GDN_BatcaveToGarden_CranePAintro	奎泽尔医生	Crane! Y'might hide in plain sight to other people, but not to me.	克莱恩！你也许能在别人眼皮底下藏得好好的，可别想骗过我。
+N3_GDN_BatcaveToGarden_CranePAintro_QUNZL_050	花园/N3_GDN_BatcaveToGarden_CranePAintro	奎泽尔医生	I know who you are and if you think I'm gonna let you TORTURE my patients!	我知道你是谁，你要是以为我会让你“折磨”我的病人！
+N3_GDN_BatcaveToGarden_CranePAintro_CRANE_060	花园/N3_GDN_BatcaveToGarden_CranePAintro	克莱恩医生	Dr Quinzel! This is wildly inappropri—no! Don’t touch those! Christ on conduct disorder, can you please leave—	奎泽尔医生！这太不成体——不！别碰那些！我的老天，这简直是品行障碍，请你出——
+N3_GDN_BatcaveToGarden_CranePAintro_BATMN_070	花园/N3_GDN_BatcaveToGarden_CranePAintro	蝙蝠侠	Crane's working late. I'll get answers from him directly.	克莱恩在加班。我直接找他问个明白。
+N3_GDN_BatcaveToGarden_CranePAintro_ALFRD_080	花园/N3_GDN_BatcaveToGarden_CranePAintro	阿尔弗雷德	Hopefully he'll still be in one piece.	但愿到时候他还是完整的。
+N3_GDN_BatcaveToGarden_CranePAintro_BATMN_090	花园/N3_GDN_BatcaveToGarden_CranePAintro	蝙蝠侠	If these snipers are any indication, TYGER has him well protected.	看这些狙击手就知道，TYGER把他保护得很好。
+N3_AW_StatuePuzzle_SolutionHint_BATMN_010	花园/N3_AW_StatuePuzzle_SolutionHint	蝙蝠侠	The descriptions of the paintings hold the clues to solving this.	画作的介绍里藏着解开谜题的线索。
+N3_AW_StatuePuzzle_SolutionHint_BATMN_020	花园/N3_AW_StatuePuzzle_SolutionHint	蝙蝠侠	I should play the audio in the order of each person;s age in these paintings, oldest to youngest.	我应该按画中人物的年龄顺序播放音频，从最年长到最年轻。
+N3_AW_StatuePuzzle_SolutionHint_BATMN_030	花园/N3_AW_StatuePuzzle_SolutionHint	蝙蝠侠	I need to activate the paintings in the right order. Oldest to youngest.	我得按正确的顺序启动画作。从最年长到最年轻。
+N3_AW_StatuePuzzle_SolutionHint_BATMN_040	花园/N3_AW_StatuePuzzle_SolutionHint	蝙蝠侠	I need to play the audio from oldest to youngest.	我得从最年长到最年轻，依次播放音频。
+N3_AW_StatuePuzzle_MourninWoman_CRANE_010	花园/N3_AW_StatuePuzzle_MourninWoman	克莱恩医生	The mourning woman. Watching a tragic timeline unfold. The failures of Arkham Asylum. The innumerable losses of its founder Amadeus Arkham. Yet she stands resolute. Grieving, but unmoved.	哀悼的女子。她注视着一段悲剧徐徐展开。阿卡姆疯人院的失败。创始人阿玛迪斯·阿卡姆无数的失去。而她依然屹立不屈。悲痛，却不为所动。
+N3_AW_StatuePuzzle_LizArkham_CRANE_010	花园/N3_AW_StatuePuzzle_LizArkham	克莱恩医生	The proud matriarch. Born in 1858, Amadeus Arkham’s mother Elizabeth encouraged her son to pursue a life in medicine before her own mental health got the better of her. Her tragedy inspired Amadeus to create Arkham Asylum.	骄傲的女家长。生于1858年，阿玛迪斯·阿卡姆的母亲伊丽莎白鼓励儿子终身从医，后来却败给了自己的精神疾病。她的悲剧促使阿玛迪斯创建了阿卡姆疯人院。
+N3_AW_StatuePuzzle_SolomonWayne_CRANE_010	花园/N3_AW_StatuePuzzle_SolomonWayne	克莱恩医生	The benefactor. Born in 1867, the honorable Judge Solomon Wayne, in his august years, and moved by the young Amadeus's plaintive tale of maternal loss, offered to fund and help found the ill-fated Arkham Asylum.	赞助人。生于1867年，德高望重的所罗门·韦恩法官，在晚年被年轻的阿玛迪斯丧母的哀伤故事打动，主动出资，协助创办了命运多舛的阿卡姆疯人院。
+N3_AW_StatuePuzzle_CyrusPinkney_CRANE_010	花园/N3_AW_StatuePuzzle_CyrusPinkney	克莱恩医生	The collaborator. Born in 1882, visionary architect Cyrus Pinkney, impressed by Amadeus Arkham's medical genius and passion for psychiatric care, drafted the blueprints for the doomed Arkham Asylum.	合作者。生于1882年，富有远见的建筑师赛勒斯·平克尼，折服于阿玛迪斯·阿卡姆的医学天赋和对精神医疗的热情，绘制了注定失败的阿卡姆疯人院的蓝图。
+N3_AW_StatuePuzzle_ConstanceArkham_CRANE_010	花园/N3_AW_StatuePuzzle_ConstanceArkham	克莱恩医生	The beloved wife. Born in 1890, Constance Arkham, Amadeus’s partner in all matters of the heart, designed many of Arkham Asylum's patient care facilites, before her life was cut short by a senseless and brutal murder.	挚爱的妻子。生于1890年，康斯坦丝·阿卡姆是阿玛迪斯心灵的伴侣，设计了阿卡姆疯人院的许多病人护理设施，后来她的生命断送于一场毫无意义的残忍谋杀。
+N3_AW_StatuePuzzle_HarrietArkham_CRANE_010	花园/N3_AW_StatuePuzzle_HarrietArkham	克莱恩医生	The dear daughter. Born in 1913, Harriett, Amadeus and Constance Arkham’s only child—possessed of the same great intellect, insight, and scientific curiousity as her parents—was slain by the same disturbed man who took her mother.	亲爱的女儿。生于1913年，哈丽雅特是阿玛迪斯和康斯坦丝·阿卡姆唯一的孩子——她拥有和父母一样的过人才智，洞察力和科学好奇心——却被夺走她母亲的同一个疯子杀害。
+N3_AW_StatuePuzzle_UseTheButton_BATMN_010	花园/N3_AW_StatuePuzzle_UseTheButton	蝙蝠侠	I should press the button for the statue.	我应该按下雕像的按钮。
+N3_AW_StatuePuzzle_UseTheButton_BATMN_020	花园/N3_AW_StatuePuzzle_UseTheButton	蝙蝠侠	The button activates the statue.	按钮能启动雕像。
+N3_AW_StatuePuzzle_UseTheButton_BATMN_030	花园/N3_AW_StatuePuzzle_UseTheButton	蝙蝠侠	I can activate a statue with its button.	我用按钮就能启动雕像。
+N3_AW_StatuePuzzle_UseTheButton_BATMN_040	花园/N3_AW_StatuePuzzle_UseTheButton	蝙蝠侠	Each painting has a button to activate it.	每幅画都有一个启动按钮。
+N3_AW_StatuePuzzle_SolvedNudge_BATMN_010	花园/N3_AW_StatuePuzzle_SolvedNudge	蝙蝠侠	The statue moved.	雕像移动了。
+N3_AW_StatuePuzzle_SolvedNudge_BATMN_020	花园/N3_AW_StatuePuzzle_SolvedNudge	蝙蝠侠	There's something behind the statue.	雕像后面有东西。
+N3_AW_StatuePuzzle_SolvedNudge_BATMN_030	花园/N3_AW_StatuePuzzle_SolvedNudge	蝙蝠侠	I should see what the statue revealed behind it.	我该看看雕像后面露出了什么。
+N3_AW_StatuePuzzle_SolvedNudge_BATMN_040	花园/N3_AW_StatuePuzzle_SolvedNudge	蝙蝠侠	I should search the statue now.	我现在该搜查雕像。
+N3_GDN_GardenPredator_EavesdroppingPartA_DEAMR_010	花园/N3_GDN_GardenPredator_EavesdroppingPartA	狱警迪默	If Crane dies, I ain't losing any sleep over it.	克莱恩就算死了，我也照睡不误。
+N3_GDN_GardenPredator_EavesdroppingPartA_MRTNZ_020	花园/N3_GDN_GardenPredator_EavesdroppingPartA	狱警马丁内斯	Crane will be fine. We got a team headed his way now.	克莱恩不会有事的。咱们已经派了一队人去他那边。
+N3_GDN_GardenPredator_EavesdroppingPartA_DEAMR_030	花园/N3_GDN_GardenPredator_EavesdroppingPartA	狱警迪默	Hope Quinzel hits him with a folding chair.	真希望奎泽尔抄起折叠椅砸他。
+N3_GDN_GardenPredator_EavesdroppingPartB_DEAMR_010	花园/N3_GDN_GardenPredator_EavesdroppingPartB	狱警迪默	This bumps my opinion of Dr. Quinzel up a notch.	就凭这个，我对奎泽尔医生的评价高了一级。
+N3_GDN_GardenPredator_EavesdroppingPartB_DEAMR_020	花园/N3_GDN_GardenPredator_EavesdroppingPartB	狱警迪默	"All that touchy-feely ""talk it out"" and ""heal your trauma""..."	她老是那套掏心掏肺的“说出来吧”，“治愈你的创伤”……
+N3_GDN_GardenPredator_EavesdroppingPartB_DEAMR_030	花园/N3_GDN_GardenPredator_EavesdroppingPartB	狱警迪默	If beatin' on nerds is behavioral therapy, I'm in.	要是揍书呆子也算行为疗法，那我参加。
+N3_GDN_GardenPredator_EavesdroppingPartC_DEAMR_010	花园/N3_GDN_GardenPredator_EavesdroppingPartC	狱警迪默	I get the feelin' Crane doesn't wanna be in charge of TYGER.	我感觉克莱恩并不想管TYGER。
+N3_GDN_GardenPredator_EavesdroppingPartC_DEAMR_020	花园/N3_GDN_GardenPredator_EavesdroppingPartC	狱警迪默	Unlike Bolton, he's not power-hungry.	他跟博尔顿不一样，没那么渴望权力。
+N3_GDN_GardenPredator_EavesdroppingPartC_MRTNZ_030	花园/N3_GDN_GardenPredator_EavesdroppingPartC	狱警马丁内斯	I heard him lecture once. You know, he's actually got some good ideas.	我听过他一次讲座。你知道吗，他其实有些主意还不错。
+N3_GDN_GardenPredator_EavesdroppingPartC_DEAMR_040	花园/N3_GDN_GardenPredator_EavesdroppingPartC	狱警迪默	"I've seen his ""good ideas."" Inmates don't walk outta his office the same way they walked in."	我见识过他的“好主意”。囚犯走出他办公室的时候，跟进去的时候可不是一个样。
+N3_GDN_GardenPredator_GuardsDefeated_CRANE_010	花园/N3_GDN_GardenPredator_GuardsDefeated	克莱恩医生	Remove her!	把她弄出去！
+N3_GDN_GardenPredator_GuardsDefeated_CRANE_020	花园/N3_GDN_GardenPredator_GuardsDefeated	克莱恩医生	Would someone explain why all of the heart monitors in Gardens are blinking?	谁能解释一下，为什么花园里所有的心率监测器都在闪？
+N3_GDN_GardenPredator_GuardsDefeated_CRANE_030	花园/N3_GDN_GardenPredator_GuardsDefeated	克莱恩医生	You! Show me the closed-circuit footage!	你！把监控录像调给我看！
+N3_GDN_GardenPredator_GuardsDefeated_CRANE_040	花园/N3_GDN_GardenPredator_GuardsDefeated	克莱恩医生	This better not mean what I think it means.	最好别是我想的那样。
+N3_GDN_GardenPredator_YardPassage_BATMN_010	花园/N3_GDN_GardenPredator_YardPassage	蝙蝠侠	Locked. I don't have the tools to get through here.	锁住了。我没有能打开这里的工具。
+N3_GDN_GardenPredator_ArkhamWardNudges_BATMN_010	花园/N3_GDN_GardenPredator_ArkhamWardNudges	蝙蝠侠	Quinzel and Crane are inside.	奎泽尔和克莱恩在里面。
+N3_GDN_GardenPredator_ArkhamWardNudges_BATMN_020	花园/N3_GDN_GardenPredator_ArkhamWardNudges	蝙蝠侠	I doubt Quinzel would kill Crane, but she might accidentally destroy evidence. I need to get inside.	我不认为奎泽尔会杀了克莱恩，但她可能会不小心毁掉证据。我得进去。
+N3_GDN_GardenPredator_ArkhamWardNudges_BATMN_030	花园/N3_GDN_GardenPredator_ArkhamWardNudges	蝙蝠侠	The front door will get me inside.	我从正门就能进去。
+N3_GDN_GardenPredator_ArkhamWardNudges_ALFRD_040	花园/N3_GDN_GardenPredator_ArkhamWardNudges	阿尔弗雷德	Doctor Crane's office is inside Arkham Ward. I've marked the building's entrance on your map.	克莱恩医生的办公室在阿卡姆病区里面。我已经在您的地图上标出了这栋楼的入口。
+N3_AW_EnterArkhamWard_EnterTheFrontdoor_ALFRD_010	阿卡姆病区/N3_AW_EnterArkhamWard_EnterTheFrontdoor	阿尔弗雷德	Was this wing of Arkham Ward here the last time you came through?	您上次来的时候，阿卡姆病区的这一侧就在吗？
+N3_AW_EnterArkhamWard_EnterTheFrontdoor_BATMN_020	阿卡姆病区/N3_AW_EnterArkhamWard_EnterTheFrontdoor	蝙蝠侠	Under renovation, and unoccupied. It had no strategic value to Penguin, Joker, or Black Mask.	在翻修，没有人用。对企鹅人，小丑和黑面具都没有战略价值。
+N3_AW_EnterArkhamWard_EnterTheFrontdoor_ALFRD_030	阿卡姆病区/N3_AW_EnterArkhamWard_EnterTheFrontdoor	阿尔弗雷德	Very likely the reason it lacks gaping holes in its masonry.	墙上没有被轰出大洞，原因很可能就在这里。
+N3_AW_EnterArkhamWard_EnterTheFrontdoor_ALFRD_040	阿卡姆病区/N3_AW_EnterArkhamWard_EnterTheFrontdoor	阿尔弗雷德	And thankfully so. It's an Art Deco treasure, vintage Gotham.	谢天谢地。这可是装饰艺术风格的瑰宝，老哥谭的精华。
+N3_AW_EnterArkhamWard_EnterTheFrontdoor_BATMN_050	阿卡姆病区/N3_AW_EnterArkhamWard_EnterTheFrontdoor	蝙蝠侠	Hopefully it stays that way after Crane and Quinzel's brawl.	希望克莱恩和奎泽尔打完架之后，它还能保持原样。
+N3_AW_EnterArkhamWard_ShutteredGate_ALFRD_010	阿卡姆病区/N3_AW_EnterArkhamWard_ShutteredGate	阿尔弗雷德	Fortunately, this gate opens from this side.	幸好，这扇闸门可以从这一侧打开。
+N3_AW_EnterArkhamWard_ShutteredGate_ALFRD_020	阿卡姆病区/N3_AW_EnterArkhamWard_ShutteredGate	阿尔弗雷德	Arkham Ward is for the criminally insane. In the event of an incident, they use a Hail Mary security system that keeps anyone from leaving — inmates and staff alike.	阿卡姆病区收治的是精神失常的罪犯。一旦出事，他们就会启用孤注一掷的安保系统，谁都出不去——囚犯和员工都一样。
+N3_AW_EnterArkhamWard_ShutteredGate_BATMN_030	阿卡姆病区/N3_AW_EnterArkhamWard_ShutteredGate	蝙蝠侠	I'll look for the unlock mechanism with Detective Vision.	我用侦探模式找找解锁装置。
+N3_AW_EnterArkhamWard_UnlockNudgeA_ALFRD_010	阿卡姆病区/N3_AW_EnterArkhamWard_UnlockNudgeA	阿尔弗雷德	Plans show a button on the far wall behind a wrought iron railing.	图纸显示，对面墙上的铁艺栏杆后面有个按钮。
+N3_AW_EnterArkhamWard_UnlockNudgeA_BATMN_020	阿卡姆病区/N3_AW_EnterArkhamWard_UnlockNudgeA	蝙蝠侠	I can hit that with my Batarang.	我可以用蝙蝠镖击中它。
+N3_AW_EnterArkhamWard_UnlockNudgeB_BATMN_010	阿卡姆病区/N3_AW_EnterArkhamWard_UnlockNudgeB	蝙蝠侠	I can hit that button with my Batarang.	我可以用蝙蝠镖击中那个按钮。
+N3_AW_EnterArkhamWard_UnlockNudgeC_BATMN_010	阿卡姆病区/N3_AW_EnterArkhamWard_UnlockNudgeC	蝙蝠侠	My Batarang can reach that button.	我的蝙蝠镖够得到那个按钮。
+N3_AW_EnterArkhamWard_GateOpens_BATMN_010	阿卡姆病区/N3_AW_EnterArkhamWard_GateOpens	蝙蝠侠	The gate's down.	闸门开了。
+N3_AW_EnterArkhamWard_ChargeTerminalNudges_BATMN_010	阿卡姆病区/N3_AW_EnterArkhamWard_ChargeTerminalNudges	蝙蝠侠	I can access the Charge Terminal that opens that gate.	我可以使用打开那扇闸门的充电装置。
+N3_AW_EnterArkhamWard_ChargeTerminalNudges_BATMN_020	阿卡姆病区/N3_AW_EnterArkhamWard_ChargeTerminalNudges	蝙蝠侠	The Charge Terminal will open the gate to Arkham Ward.	充电装置能打开通往阿卡姆病区的闸门。
+N3_AW_EnterArkhamWard_ChargeTerminalNudges_BATMN_030	阿卡姆病区/N3_AW_EnterArkhamWard_ChargeTerminalNudges	蝙蝠侠	The Shock Gloves will activate the Charge Terminal to get me into Arkham Ward.	用电击手套启动充电装置，我就能进入阿卡姆病区。
+N3_AW_EnterArkhamWard_LeverPull_BATMN_010	阿卡姆病区/N3_AW_EnterArkhamWard_LeverPull	蝙蝠侠	Design flaw...? Or, someone knew what they were doing.	设计缺陷……？还是有人故意为之。
+N3_AW_TheGlassHouse_CranePAintro_CRANE_010	阿卡姆病区/N3_AW_TheGlassHouse_CranePAintro	克莱恩医生	Dr. Quinzel is restrained…finally. The Batman, however, is on the move.	奎泽尔医生已经被制住了……总算。不过，蝙蝠侠正在行动。
+N3_AW_TheGlassHouse_CranePAintro_CRANE_020	阿卡姆病区/N3_AW_TheGlassHouse_CranePAintro	克莱恩医生	TYGER, I must insist you now do what you failed to do under Captain Bolton.	TYGER，博尔顿队长在的时候你们没做到的事，我要求你们现在做到。
+N3_AW_TheGlassHouse_EavesdroppingPartA_MRTNZ_010	阿卡姆病区/N3_AW_TheGlassHouse_EavesdroppingPartA	狱警马丁内斯	Batman's back, and so are those pain-in-the-ass locks. It was nice while it lasted.	蝙蝠侠回来了，那些烦死人的锁也回来了。好日子到头了。
+N3_AW_TheGlassHouse_EavesdroppingPartA_RONIS_020	阿卡姆病区/N3_AW_TheGlassHouse_EavesdroppingPartA	狱警罗尼	"So much for Branden's ""I scared the Batman off"" act."	布兰登那套“我把蝙蝠侠吓跑了”，也演到头了。
+N3_AW_TheGlassHouse_EavesdroppingPartA_MRTNZ_030	阿卡姆病区/N3_AW_TheGlassHouse_EavesdroppingPartA	狱警马丁内斯	I never bought it in the first place.	我从一开始就没信过。
+N3_AW_TheGlassHouse_EavesdroppingPartB_RONIS_010	阿卡姆病区/N3_AW_TheGlassHouse_EavesdroppingPartB	狱警罗尼	Really wish those guys who went to secure Quinzel would hurry back.	真希望去看管奎泽尔的那几个快点回来。
+N3_AW_TheGlassHouse_EavesdroppingPartB_RONIS_020	阿卡姆病区/N3_AW_TheGlassHouse_EavesdroppingPartB	狱警罗尼	I want backup for the Bat.	要对付那只蝙蝠，我得有人支援。
+N3_AW_TheGlassHouse_EavesdroppingPartB_MRTNZ_030	阿卡姆病区/N3_AW_TheGlassHouse_EavesdroppingPartB	狱警马丁内斯	They'll probably call backup for her. You saw what she did to Crane's office. And between those two, she's the good cop!	他们大概还得为她叫支援呢。你也看见她把克莱恩的办公室弄成什么样了。这俩人里，她还是唱红脸的那个！
+N3_AW_TheGlassHouse_EavesdroppingPartC_MRTNZ_010	阿卡姆病区/N3_AW_TheGlassHouse_EavesdroppingPartC	狱警马丁内斯	That inmate Crane's keeping back there weirds me out.	克莱恩关在后面的那个囚犯，弄得我浑身不自在。
+N3_AW_TheGlassHouse_EavesdroppingPartC_RONIS_020	阿卡姆病区/N3_AW_TheGlassHouse_EavesdroppingPartC	狱警罗尼	He's a twig.	他瘦得像根树枝。
+N3_AW_TheGlassHouse_EavesdroppingPartC_MRTNZ_030	阿卡姆病区/N3_AW_TheGlassHouse_EavesdroppingPartC	狱警马丁内斯	A twig can still poke your eye out.	树枝也能戳瞎你的眼睛。
+N3_AW_TheGlassHouse_GuardsDefeated_BATMN_010	阿卡姆病区/N3_AW_TheGlassHouse_GuardsDefeated	蝙蝠侠	Alfred, where's Crane's office?	阿尔弗雷德，克莱恩的办公室在哪？
+N3_AW_TheGlassHouse_GuardsDefeated_ALFRD_020	阿卡姆病区/N3_AW_TheGlassHouse_GuardsDefeated	阿尔弗雷德	Doctors Crane and Quinzel have separate offices that branch from Patient Intake.	克莱恩医生和奎泽尔医生各有办公室，都从病人接收处分出去。
+N3_AW_TheGlassHouse_GuardsDefeated_ALFRD_030	阿卡姆病区/N3_AW_TheGlassHouse_GuardsDefeated	阿尔弗雷德	From where you entered, it's on the balcony to your right.	从您进来的地方看，就在您右手边的阳台上。
+N3_AW_TheGlassHouse_Nudges_BATMN_010	阿卡姆病区/N3_AW_TheGlassHouse_Nudges	蝙蝠侠	I can get to Crane's office through Patient Intake.	穿过病人接收处，我就能到克莱恩的办公室。
+N3_AW_TheGlassHouse_Nudges_BATMN_020	阿卡姆病区/N3_AW_TheGlassHouse_Nudges	蝙蝠侠	Patient Intake will lead me to Crane's office.	病人接收处能带我到克莱恩的办公室。
+N3_AW_TheGlassHouse_Nudges_ALFRD_030	阿卡姆病区/N3_AW_TheGlassHouse_Nudges	阿尔弗雷德	Doctor Crane treats his patients in an office just beyond Patient Intake. I've marked the exit from the Conservatory on your map.	克莱恩医生在病人接收处后面的办公室里治疗病人。我已经在您的地图上标出了温室的出口。
+N3_AW_TowardsPatientIntake_AlfredIntro_ALFRD_010	阿卡姆病区/N3_AW_TowardsPatientIntake_AlfredIntro	阿尔弗雷德	Quinzel's office is on the right, Crane's on the left.	奎泽尔的办公室在右边，克莱恩的在左边。
+N3_AW_TowardsPatientIntake_AlfredIntro_ALFRD_020	阿卡姆病区/N3_AW_TowardsPatientIntake_AlfredIntro	阿尔弗雷德	Two hemispheres of Arkham Ward, which make Patient Intake the corpus callosum.	阿卡姆病区的两个半球，那病人接收处就是胼胝体了。
+N3_AW_TowardsPatientIntake_AlfredIntro_ALFRD_030	阿卡姆病区/N3_AW_TowardsPatientIntake_AlfredIntro	阿尔弗雷德	Fitting. Neither Crane nor Quinzel could keep this place running without the other.	真贴切。缺了对方，克莱恩和奎泽尔谁都没法让这里运转下去。
+N3_AW_TowardsPatientIntake_AlfredIntro_BATMN_040	阿卡姆病区/N3_AW_TowardsPatientIntake_AlfredIntro	蝙蝠侠	They certainly seem intent on trying.	他们看起来倒是很想试试。
+N3_AW_TowardsPatientIntake_AlfredIntro_BATMN_050	阿卡姆病区/N3_AW_TowardsPatientIntake_AlfredIntro	蝙蝠侠	I need to get to Crane before he succeeds.	我得赶在克莱恩得逞之前找到他。
+N3_AW_TowardsPatientIntake_CraneNudges_BATMN_010	阿卡姆病区/N3_AW_TowardsPatientIntake_CraneNudges	蝙蝠侠	Whatever Crane's up to will help me find the Rat King.	不管克莱恩在搞什么，都能帮我找到鼠王。
+N3_AW_TowardsPatientIntake_CraneNudges_BATMN_020	阿卡姆病区/N3_AW_TowardsPatientIntake_CraneNudges	蝙蝠侠	I can get to Crane's quarters through Patient Intake.	穿过病人接收处，我就能到克莱恩的房间。
+N3_AW_TowardsPatientIntake_CraneNudges_ALFRD_030	阿卡姆病区/N3_AW_TowardsPatientIntake_CraneNudges	阿尔弗雷德	You'll find Doctor Crane's office at the end of a hallway that branches from Patient Intake. I've marked its location on your map.	从病人接收处分出去一条走廊，您会在走廊尽头找到克莱恩医生的办公室。我已经在您的地图上标出了位置。
+N3_AW_TowardsPatientIntake_CranesDoor_BATMN_010	阿卡姆病区/N3_AW_TowardsPatientIntake_CranesDoor	蝙蝠侠	I'll use my Decoder on the door.	我用解码器开这扇门。
+N3_AW_TowardsPatientIntake_CranesDoorStillLocked_ALFRD_010	阿卡姆病区/N3_AW_TowardsPatientIntake_CranesDoorStillLocked	阿尔弗雷德	Looks like a Level 2 security lock, sir.	看来是二级安全锁，先生。
+N3_AW_TowardsPatientIntake_CranesDoorStillLocked_BATMN_020	阿卡姆病区/N3_AW_TowardsPatientIntake_CranesDoorStillLocked	蝙蝠侠	Can you get access?	你能弄到权限吗？
+N3_AW_TowardsPatientIntake_CranesDoorStillLocked_ALFRD_030	阿卡姆病区/N3_AW_TowardsPatientIntake_CranesDoorStillLocked	阿尔弗雷德	I'm afraid not, sir. Not in a timely fashion, at least.	恐怕不行，先生。至少短时间内不行。
+N3_AW_TowardsPatientIntake_CranesDoorStillLocked_BATMN_040	阿卡姆病区/N3_AW_TowardsPatientIntake_CranesDoorStillLocked	蝙蝠侠	Dr. Quinzel got in before. She can get me inside.	奎泽尔医生之前进去过。她能带我进去。
+N3_AW_TowardsPatientIntake_CranesDoorStillLocked_ALFRD_050	阿卡姆病区/N3_AW_TowardsPatientIntake_CranesDoorStillLocked	阿尔弗雷德	Do you trust her?	您信任她吗？
+N3_AW_TowardsPatientIntake_CranesDoorStillLocked_BATMN_060	阿卡姆病区/N3_AW_TowardsPatientIntake_CranesDoorStillLocked	蝙蝠侠	I've seen how she treats prisoners...and Malone. She may not be perfect, but she cares.	我见过她怎么对待囚犯……还有马龙。她也许不完美，但她是真的关心别人。
+N3_AW_TowardsPatientIntake_CranesDoorStillLocked_ALFRD_070	阿卡姆病区/N3_AW_TowardsPatientIntake_CranesDoorStillLocked	阿尔弗雷德	Well, I approve of this plan, Master Bruce. I've always said you should seek help from a therapist.	我赞成这个计划，布鲁斯少爷。我一直说，您该向心理治疗师求助。
+N3_AW_TowardsPatientIntake_HarleyNudges_BATMN_010	阿卡姆病区/N3_AW_TowardsPatientIntake_HarleyNudges	蝙蝠侠	Quinzel can get me into Crane's office. She should still be in her quarters.	奎泽尔能带我进克莱恩的办公室。她应该还在自己的房间里。
+N3_AW_TowardsPatientIntake_HarleyNudges_BATMN_020	阿卡姆病区/N3_AW_TowardsPatientIntake_HarleyNudges	蝙蝠侠	Crane's door requires a Level 2 access card. I'll get it from Dr. Quinzel.	克莱恩的门需要二级门禁卡。我去找奎泽尔医生拿。
+N3_AW_TowardsPatientIntake_HarleyNudges_ALFRD_030	阿卡姆病区/N3_AW_TowardsPatientIntake_HarleyNudges	阿尔弗雷德	You'll find Doctor Quinzel's quarters through the door opposite Crane's in Patient Intake. I've marked her office on your map.	从病人接收处，穿过克莱恩那扇门对面的门，您就能找到奎泽尔医生的房间。我已经在您的地图上标出了她的办公室。
+N3_AW_TowardsPatientIntake_Sideroom_ALFRD_010	阿卡姆病区/N3_AW_TowardsPatientIntake_Sideroom	阿尔弗雷德	Despite her junior status, Doctor Quinzel commanded a much larger space than Crane.	奎泽尔医生资历较浅，用的地方却比克莱恩大得多。
+N3_AW_TowardsPatientIntake_Sideroom_BATMN_020	阿卡姆病区/N3_AW_TowardsPatientIntake_Sideroom	蝙蝠侠	Quinzel wants her patients to process what they're going through. For that, they need time alone.	奎泽尔希望病人能慢慢消化自己经历的事。为此，他们需要独处的时间。
+N3_AW_TowardsPatientIntake_Sideroom_BATMN_030	阿卡姆病区/N3_AW_TowardsPatientIntake_Sideroom	蝙蝠侠	And something better than Solitary.	还需要比禁闭区更好的地方。
+N3_AW_TowardsPatientIntake_ChikkenPaint_BATMN_010	阿卡姆病区/N3_AW_TowardsPatientIntake_ChikkenPaint	蝙蝠侠	Alfred, we should hang this in the study. It speaks to me.	阿尔弗雷德，我们该把这幅画挂在书房里。它打动了我。
+N3_AW_TowardsPatientIntake_ChikkenPaint_ALFRD_020	阿卡姆病区/N3_AW_TowardsPatientIntake_ChikkenPaint	阿尔弗雷德	Very well, sir. I'll prepare the Picasso for storage.	好的，先生。我这就准备把毕加索收进库房。
+N3_AW_TowardsQuinzel_LockedDoors_BATMN_010	阿卡姆病区/N3_AW_TowardsQuinzel_LockedDoors	蝙蝠侠	She's locked in. I need a way around.	她被锁在里面了。我得绕过去。
+N3_AW_TowardsQuinzel_DetectiveVision_BATMN_010	阿卡姆病区/N3_AW_TowardsQuinzel_DetectiveVision	蝙蝠侠	A vent, too high to grab. Alfred, prepare to airdrop the Batclaw. What's the highest point in Arkham Ward?	有个通风口，太高了，抓不到。阿尔弗雷德，准备空投蝙蝠爪。阿卡姆病区的最高点在哪？
+N3_AW_TowardsQuinzel_AlfredMap_ALFRD_010	阿卡姆病区/N3_AW_TowardsQuinzel_AlfredMap	阿尔弗雷德	There's a Lookout Tower, sir. I've marked it on your map. Return to the Conservatory, and proceed to the door directly across the room.	有座瞭望塔，先生。我已经在您的地图上标出来了。请返回温室，走房间正对面的那扇门。
+N3_AW_TowardsQuinzel_Nudges_BATMN_010	阿卡姆病区/N3_AW_TowardsQuinzel_Nudges	蝙蝠侠	I need the Batclaw. I'll head to the Lookout Tower on the other side of the Conservatory.	我需要蝙蝠爪。我去温室另一侧的瞭望塔。
+N3_AW_TowardsQuinzel_Nudges_BATMN_020	阿卡姆病区/N3_AW_TowardsQuinzel_Nudges	蝙蝠侠	I can cross the Conservatory to access the Lookout Tower.	穿过温室，我就能进入瞭望塔。
+N3_AW_TowardsQuinzel_Nudges_ALFRD_030	阿卡姆病区/N3_AW_TowardsQuinzel_Nudges	阿尔弗雷德	The base of the Lookout Tower is across the Conservatory, sir. I've marked it on your map.	瞭望塔的底部在温室另一侧，先生。我已经在您的地图上标出来了。
+N3_AW_HarleenHouseArrest_Start_QUNZL_010	奎泽尔被困办公室/N3_AW_HarleenHouseArrest_Start	奎泽尔医生	Get your dirty jackboots out of my office!	把你们的脏军靴从我办公室里挪出去！
+N3_AW_HarleenHouseArrest_Start_BOLES_020	奎泽尔被困办公室/N3_AW_HarleenHouseArrest_Start	弗兰克·波尔斯	This is no longer your office, Dr. Quinzel.	这里已经不是你的办公室了，奎泽尔医生。
+N3_AW_HarleenHouseArrest_Start_QUNZL_030	奎泽尔被困办公室/N3_AW_HarleenHouseArrest_Start	奎泽尔医生	Oh really?	哦，是吗？
+N3_AW_HarleenHouseArrest_Start_QUNZL_040	奎泽尔被困办公室/N3_AW_HarleenHouseArrest_Start	奎泽尔医生	I don't take orders from pigs!	我可不听猪的命令！
+N3_AW_HarleenHouseArrest_Start_BOLES_050	奎泽尔被困办公室/N3_AW_HarleenHouseArrest_Start	弗兰克·波尔斯	You were told to clean out your desk and vacate the premises.	我们叫你收拾好办公桌，离开这里。
+N3_AW_HarleenHouseArrest_Start_BOLES_060	奎泽尔被困办公室/N3_AW_HarleenHouseArrest_Start	弗兰克·波尔斯	Instead, you attacked Dr. Crane and ransacked his office.	你却袭击了克莱恩医生，还把他的办公室翻了个底朝天。
+N3_AW_HarleenHouseArrest_Start_QUNZL_070	奎泽尔被困办公室/N3_AW_HarleenHouseArrest_Start	奎泽尔医生	So you're ransacking mine?	所以你们就来翻我的？
+N3_AW_HarleenHouseArrest_Start_QUNZL_080	奎泽尔被困办公室/N3_AW_HarleenHouseArrest_Start	奎泽尔医生	Dumbshits. Dr. Crane is the Rat King!	一群蠢蛋。克莱恩医生就是鼠王！
+N3_AW_HarleenHouseArrest_Start_QUNZL_090	奎泽尔被困办公室/N3_AW_HarleenHouseArrest_Start	奎泽尔医生	He's who all of Gotham's been looking for!	全哥谭找的人就是他！
+N3_AW_HarleenHouseArrest_Start_BOLES_100	奎泽尔被困办公室/N3_AW_HarleenHouseArrest_Start	弗兰克·波尔斯	Restrain her. And find that access card.	把她绑起来。把那张门禁卡找出来。
+N3_AW_HarleenHouseArrest_Restrain_QUNZL_010	奎泽尔被困办公室/N3_AW_HarleenHouseArrest_Restrain	奎泽尔医生	Rude! Hey!	真没礼貌！嘿！
+N3_AW_HarleenHouseArrest_Restrain_QUNZL_030	奎泽尔被困办公室/N3_AW_HarleenHouseArrest_Restrain	奎泽尔医生	Hey! You're hurting me!	嘿！你弄疼我了！
+N3_AW_HarleenHouseArrest_Restrain_QUNZL_050	奎泽尔被困办公室/N3_AW_HarleenHouseArrest_Restrain	奎泽尔医生	Ever heard of conflict de-escalation?	听说过缓和冲突吗？
+N3_AW_HarleenHouseArrest_Restrain_BOLES_060	奎泽尔被困办公室/N3_AW_HarleenHouseArrest_Restrain	弗兰克·波尔斯	This is for your own good, Doc. Where's the access card?	这是为了你好，医生。门禁卡在哪？
+N3_AW_HarleenHouseArrest_Restrain_QUNZL_070	奎泽尔被困办公室/N3_AW_HarleenHouseArrest_Restrain	奎泽尔医生	"""Where's the access card."" Listen to yourself. Controlling behavior much?"	“门禁卡在哪。”听听你自己说的话。你是不是控制欲有点强？
+N3_AW_RKRadioArkhamWard_RATKG_010	鼠王的广播与电台/N3_AW_RKRadioArkhamWard	鼠王	If Gotham is sane, then madness is a gift, a gift that must not be squandered.	如果哥谭是清醒的，那疯狂就是一份礼物，一份不容挥霍的礼物。
+N3_AW_RKRadioArkhamWard_RATKG_020	鼠王的广播与电台/N3_AW_RKRadioArkhamWard	鼠王	Take that spark, and protect it, nurture it, watch it grow into a flame.	接过那点火星，守护它，滋养它，看着它长成火焰。
+N3_AW_RKRadioArkhamWard_RATKG_030	鼠王的广播与电台/N3_AW_RKRadioArkhamWard	鼠王	Before that thief, Gotham, steals your soul, feed it fire.	趁哥谭那个窃贼还没偷走你的灵魂，用火喂养它。
+N3_AW_RKRadioArkhamWard_RATKG_040	鼠王的广播与电台/N3_AW_RKRadioArkhamWard	鼠王	A conflagration as large as this failed laboratory, fueled by its own folly!	让大火烧得和这座失败的实验室一样大，用它自己的愚行做燃料！
+N3_AW_RKRadioArkhamWard_RATKG_050	鼠王的广播与电台/N3_AW_RKRadioArkhamWard	鼠王	And when the flames lick at the prison walls, that blackest gate will fly from its hinges, and we shall scamper forth un-singed.	当火焰舔舐监狱的高墙，那扇最黑的门将从铰链上飞落，我们会蹦跳着冲出去，毫发无伤。
+N3_AW_RKRadioArkhamWard_RATKG_060	鼠王的广播与电台/N3_AW_RKRadioArkhamWard	鼠王	Those who drape themselves in fur, and hang their hopes on leather wings, we will chop them down and count the rings.	那些身披皮草，把希望挂在皮翼上的人，我们会把他们砍倒，数一数年轮。
+N3_AW_RKRadioArkhamWard_RATKG_070	鼠王的广播与电台/N3_AW_RKRadioArkhamWard	鼠王	Chop, chop. Ring, ring. Who is it?	咔嚓，咔嚓。叮铃，叮铃。是谁来了？
+N3_AW_RKRadioArkhamWard_RATKG_080	鼠王的广播与电台/N3_AW_RKRadioArkhamWard	鼠王	We are legion, for we are many.	我们名叫群，因为我们多的缘故。
+N3_DecoderRadio_JackRyderRadio_RYDER_010	鼠王的广播与电台/N3_DecoderRadio_JackRyderRadio	杰克·莱德	"""Who is the Rat King""?"	“鼠王是谁？”
+N3_DecoderRadio_JackRyderRadio_RYDER_020	鼠王的广播与电台/N3_DecoderRadio_JackRyderRadio	杰克·莱德	You're listening to Jack Ryder After Hours, I'm your host Jack Ryder. And tonight we're asking the big questions. Well, one big question: Who the hell is the Rat King?	你正在收听“杰克·莱德下班后”，我是主持人杰克·莱德。今晚，我们要问几个大问题。好吧，一个大问题：鼠王到底是谁？
+N3_DecoderRadio_JackRyderRadio_RYDER_030	鼠王的广播与电台/N3_DecoderRadio_JackRyderRadio	杰克·莱德	"The prophecy states that he will ""arrive as an inmate,"" that's from one Otis Flannegan—some kind of spokesperson for the Rat King. But what if he's already here? What if he's someone we already know?"	预言说，他会“以囚犯的身份到来”，这话出自一个叫奥蒂斯·弗兰尼根的人——算是鼠王的发言人吧。可如果他已经在这里了呢？如果他是我们早就认识的人呢？
+N3_DecoderRadio_JackRyderRadio_RYDER_040	鼠王的广播与电台/N3_DecoderRadio_JackRyderRadio	杰克·莱德	"The Rat King talks about burning everything down. Well, I know another person who can't stop lighting things on fire. Mr. Garfield Lynns, a.k.a. ""Firefly."" If that is you, Firefly, man, get a new hobby."	鼠王老说要把一切都烧光。巧了，我还认识一个忍不住到处放火的人。加菲尔德·林斯先生，也就是“萤火虫”。如果真是你，萤火虫，哥们，换个爱好吧。
+N3_DecoderRadio_JackRyderRadio_RYDER_050	鼠王的广播与电台/N3_DecoderRadio_JackRyderRadio	杰克·莱德	There's another disturbing possibility we're overlooking here, folks, and I don't like upsetting anyone, but I am on the record with a solemn promise to bring you the truth, so in that light, we should consider the ancient legend of the rat king. The roi de rats, the Rattenköning.	朋友们，还有一种令人不安的可能，被我们忽略了，我不喜欢让人难受，但我郑重承诺过要为你们带来真相，既然如此，我们就该想想那个古老的鼠王传说。Roi de rats，Rattenkoenig。
+N3_DecoderRadio_JackRyderRadio_RYDER_060	鼠王的广播与电台/N3_DecoderRadio_JackRyderRadio	杰克·莱德	Not a king on a throne, but actual rats, found dead with their tails fused together. Not one individual, but many, all heading in different directions. Going nowhere.	不是坐在王座上的国王，而是真正的老鼠，被发现时已经死了，尾巴缠连在一起。不是一个个体，而是很多，全都朝着不同的方向。哪里也去不了。
+N3_DecoderRadio_JackRyderRadio_RYDER_070	鼠王的广播与电台/N3_DecoderRadio_JackRyderRadio	杰克·莱德	What if the Rat King is telling the truth when he says he's all of us?	如果鼠王说他就是我们所有人，而那是真话呢？
+N3_DecoderRadio_JackRyderRadio_RYDER_080	鼠王的广播与电台/N3_DecoderRadio_JackRyderRadio	杰克·莱德	...But not me, folks. Nope. I remain Jack Ryder, your humble servant, serving you the straight dope from an undisclosed location.	……但不包括我，朋友们。绝不。我依然是杰克·莱德，你谦卑的仆人，在不便透露的地点为你送上真材实料。
+N3_DecoderRadio_JackRyderRadio_RYDER_090	鼠王的广播与电台/N3_DecoderRadio_JackRyderRadio	杰克·莱德	Ryder out.	莱德，下线。
+N3_DecoderRadio_GCRFinancialRadio_TOUCH_010	鼠王的广播与电台/N3_DecoderRadio_GCRFinancialRadio	罗布·塔奇斯通	From GCR, I’m Rob Touchstone with today’s financial headlines.	这里是GCR，我是罗布·塔奇斯通，为你播报今天的财经要闻。
+N3_DecoderRadio_GCRFinancialRadio_TOUCH_020	鼠王的广播与电台/N3_DecoderRadio_GCRFinancialRadio	罗布·塔奇斯通	As Gotham braces for more violence by the rat cult, we may have a silver lining for anyone thinking about moving to our fair city.	正当哥谭严防老鼠教团再次施暴，对考虑搬到我们这座美丽城市的人来说，也许还有一线曙光。
+N3_DecoderRadio_GCRFinancialRadio_TOUCH_030	鼠王的广播与电台/N3_DecoderRadio_GCRFinancialRadio	罗布·塔奇斯通	Property prices in Old Gotham have fallen to an unprecedented low after real estate magnate Edward Lawton has backed out of the Bowery revitalization project.	地产大亨爱德华·劳顿退出包厘街重建项目之后，老哥谭的房价跌到了前所未有的低点。
+N3_DecoderRadio_GCRFinancialRadio_TOUCH_040	鼠王的广播与电台/N3_DecoderRadio_GCRFinancialRadio	罗布·塔奇斯通	The move came as a shock, with Lawton refusing to give any reason for his sudden willingness to sell off properties at a loss, claiming only that it was, quote, “family business.”	此举令人震惊，劳顿突然愿意亏本出售房产，却拒绝给出任何理由，只说那是，原话，“家事”。
+N3_DecoderRadio_GCRFinancialRadio_TOUCH_050	鼠王的广播与电台/N3_DecoderRadio_GCRFinancialRadio	罗布·塔奇斯通	Controversial investor Warren White has hailed the development as an incredible opportunity, asserting that, quote, “property values in Old Gotham are guaranteed to go up.”	备受争议的投资人沃伦·怀特盛赞这一变化是难得的机会，断言，原话是，“老哥谭的房价保证会涨”。
+N3_DecoderRadio_GCRFinancialRadio_TOUCH_060	鼠王的广播与电台/N3_DecoderRadio_GCRFinancialRadio	罗布·塔奇斯通	If history is any guide, investors may want to take the Great White’s claims with an ocean’s worth of salt.	如果历史有任何参考价值，对“大白鲨”的话，投资者或许该打上一整片海洋那么大的折扣。

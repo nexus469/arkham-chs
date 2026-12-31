@@ -1,0 +1,462 @@
+id	scene	speaker	en	zh
+Cutscene/CH1_101/01	过场 101_Batmobile_Intro	警用电台	All units, proceed to Gotham City Hall.	所有单位，前往哥谭市政厅。
+Cutscene/CH1_101/02	过场 101_Batmobile_Intro	警用电台	The Joker has been apprehended. Batman is now en route to Arkham Island.	小丑已经落网。蝙蝠侠正押送他前往阿卡姆岛。
+Cutscene/CH1_101/03	过场 101_Batmobile_Intro	小丑	Stand back, fool! I've got a bomb...	退后，蠢货！我有炸弹……
+Cutscene/CH1_101/04	过场 101_Batmobile_Intro	小丑	Oh, right. Heh, heh...	哦，对了。嘿，嘿……
+Cutscene/CH1_102/01	过场 102_Warden_intro	小丑	Hey, Sharpie! Love what you've done with the place!	嘿，老夏普！你把这地方收拾得真不赖！
+Cutscene/CH1_102/02	过场 102_Warden_intro	昆西·夏普	That's WARDEN Sharp to you.	叫我夏普院长。
+Cutscene/CH1_102/03	过场 102_Warden_intro	昆西·夏普	Boles.	波尔斯。
+Cutscene/CH1_102/04	过场 102_Warden_intro	小丑	Yo, Frank-ay. How's the wife and kids? Ya miss me?	哟，弗兰基。老婆孩子都好吗？你想我了没？
+Cutscene/CH1_102/05	过场 102_Warden_intro	弗兰克·波尔斯	Shut it, clown! A lot of people here really want to talk to you.	闭嘴，小丑！这儿有好多人等着跟你好好聊聊呢。
+Cutscene/CH1_102/07	过场 102_Warden_intro	小丑	Really, I don't mind walking!	说真的，我自己走也行！
+Cutscene/CH1_102/08	过场 102_Warden_intro	小丑	Not so tight, boys. You'll crease the suit.	别勒这么紧，伙计们。你们会把西装弄皱的。
+Cutscene/CH1_102/09	过场 102_Warden_intro	昆西·夏普	Get that filthy degenerate out of here.	把这个肮脏的败类带走。
+Cutscene/CH1_102/10	过场 102_Warden_intro	蝙蝠侠	Warden, something's not right. I'm going with him!	院长，情况不对劲。我跟他一起进去！
+Max_A1_CH1_BM_G2_01	Max_A1/BM_G2	威廉·诺斯	Yes sir, he's, err, waiting for you down at Patient Handover. He got here just before you did.	到了，先生，他，呃，在下面的病人交接处等您。他比您早到一步。
+Max_A1_CH1_BM_G2_02	Max_A1/BM_G2	蝙蝠侠	Is Commissioner Gordon here yet?	戈登局长到了吗？
+Max_A1_CH1_WS_and_G2_chat_intro_01	Max_A1/WS_and_G2_chat_intro	昆西·夏普	I want him securely locked away this time. Another escape and I will lose support for my mayoral campaign.	这次给我把他锁牢了。再跑一次，就没人支持我竞选市长了。
+Max_A1_CH1_WS_and_G2_chat_intro_02	Max_A1/WS_and_G2_chat_intro	威廉·诺斯	Don't worry, Warden. I have every available guard stationed here today, sir.	放心吧，院长。今天能调来的警卫，我全安排在这儿了。
+Max_A1_CH1_WS_and_G2_chat_intro_03	Max_A1/WS_and_G2_chat_intro	昆西·夏普	I hope it's enough, Officer North. For your sake.	但愿够用，诺斯警官。为你自己着想。
+Max_A1_CH1_WS_and_G2_chat_intro_04	Max_A1/WS_and_G2_chat_intro	昆西·夏普	Joker is our most challenging patient. Curing him will cement my reputation. Inform Dr. Young her patient is here.	小丑是我们最棘手的病人。治好他，就能巩固我的名声。通知杨医生，她的病人到了。
+Max_A1_CH1_G1_G3_G8_Tunnel_intro_03	Max_A1/G1_G3_G8_Tunnel_intro	亚伦·凯什	Tunnel's full! Start the scan!	通道里的人齐了！开始扫描！
+Max_A1_CH1_G1_G3_G8_Tunnel_intro_04	Max_A1/G1_G3_G8_Tunnel_intro	警卫	Scan initializing.	正在启动扫描。
+Max_A1_CH1_G1_G3_G8_Tunnel_intro_05	Max_A1/G1_G3_G8_Tunnel_intro	亚伦·凯什	Open the gate! Get him out of there!	开门！把他弄出来！
+Max_A1_CH1_G1_G3_G8_Tunnel_intro_06	Max_A1/G1_G3_G8_Tunnel_intro	亚伦·凯什	I want weapons on him at all times. Do not let him out of your sight.	枪口一刻也不许离开他。别让他离开你们的视线。
+Max_A1_CH1_G1_G3_G8_Tunnel_intro_07	Max_A1/G1_G3_G8_Tunnel_intro	小丑	There'll be time enough for you later, Cash. Speaking of time, tick, tock, tick, tock. Is that a crocodile I hear?	以后有的是时间陪你，凯什。说到时间，滴答，滴答。我听见的是不是鳄鱼啊？
+Max_A1_CH1_G1_G3_G8_Tunnel_Mid_01	Max_A1/G1_G3_G8_Tunnel_Mid	警卫1	Got a red light.	红灯亮了。
+Max_A1_CH1_G1_G3_G8_Tunnel_Mid_02	Max_A1/G1_G3_G8_Tunnel_Mid	警卫1	Multiple prohibited items.	有多件违禁物品。
+Max_A1_CH1_G1_G3_G8_Tunnel_Mid_03	Max_A1/G1_G3_G8_Tunnel_Mid	亚伦·凯什	I want Joker searched again.	再搜一遍小丑。
+Max_A1_CH1_G1_G3_G8_Tunnel_Mid_04	Max_A1/G1_G3_G8_Tunnel_Mid	警卫1	Errr. It's not the patient. It's, errr...	呃。不是病人身上的。是，呃……
+Max_A1_CH1_G1_G3_G8_Tunnel_Mid_05	Max_A1/G1_G3_G8_Tunnel_Mid	小丑	Whatcha sneak in with you, Bats? C'mon. Tell me, tell me! Batarangs? Batclaws? Bat snacks?	你偷偷带了什么进来，蝙蝠仔？快嘛。告诉我，告诉我！蝙蝠镖？蝙蝠爪？蝙蝠零食？
+Max_A1_CH1_G1_G3_G8_Tunnel_Mid_06	Max_A1/G1_G3_G8_Tunnel_Mid	警卫1	Scan is green on Joker.	小丑的扫描是绿灯。
+Max_C1_CH1_Medical_exam_01	Max_C1/Medical_exam	伊恩·肯尼迪	Just got to check your prisoner, Officer Boles!	我来检查一下你的囚犯，波尔斯警官！
+Max_C1_CH1_Medical_exam_02	Max_C1/Medical_exam	弗兰克·波尔斯	Whatever, just be quick!	随便，快点就行！
+Max_C1_CH1_Medical_exam_03	Max_C1/Medical_exam	伊恩·肯尼迪	Only following procedure! Patient seems to be in satisfactory condition. Looks like he suffered minor lacerations, probably in the last 2 hours. There seems to be...	按规程办事而已！病人状况看起来还可以。有几处轻微的撕裂伤，大概是最近两小时内弄的。好像还有……
+Max_C1_CH1_Medical_exam_04	Max_C1/Medical_exam	小丑	Boo!	哇！
+Max_C1_CH1_Medical_exam_05	Max_C1/Medical_exam	小丑	Need to take my temperature? I'd be happy to drop my pants.	要给我量体温吗？我很乐意脱裤子。
+Max_C1_CH1_Medical_exam_06	Max_C1/Medical_exam	伊恩·肯尼迪	He's all yours. Get him out of here.	他归你了。带他走吧。
+Max_C1_CH1_Medical_exam_07	Max_C1/Medical_exam	警卫2	He's good. Get the door open.	他没问题。开门。
+Max_B1_CH1_Croc_01	Max_B1/Croc	路易·格林	You heard the lady. We've got another psycho on the way.	你们都听见广播了。又有一个疯子要过来。
+Max_B1_CH1_Croc_03	Max_B1/Croc	警卫	What's it doing?	它在干什么？
+Max_B1_CH1_Croc_05	Max_B1/Croc	杀手鳄	I've got your scent, Batman. I will hunt you down.	我记住你的气味了，蝙蝠侠。我会猎杀你的。
+Max_B1_CH1_Croc_07	Max_B1/Croc	杀手鳄	A toy collar won't stop me from killing you, Batman. I'll rip you apart. Eat your bones.	一个玩具项圈，拦不住我杀你，蝙蝠侠。我要把你撕碎。吃你的骨头。
+Max_B1_CH1_Croc_08	Max_B1/Croc		Get that thing out of here. Now!	把那东西弄走。快！
+Max_B1_CH1_Croc_09	Max_B1/Croc	小丑	That reminds me. I really need to get me some new shoes.	这倒提醒我了。我真得去买双新鞋。
+Max_B1_CH1_Croc_10	Max_B1/Croc	小丑	Can you smell the excitement in the air? No? Must have been one of the guards, then. Croc old boy, is that you?	你们闻到空气里那股兴奋劲儿了吗？没有？那准是哪个警卫放的。老鳄啊，是你吗？
+Max_B1_CH1_Croc_11	Max_B1/Croc	疯人院广播	Alert in Intensive Treatment.	强化治疗区警报。
+Max_B1_CH1_Croc_12	Max_B1/Croc	疯人院广播	Category 9 patient in transit. Pacification system active. Shoot to kill permissions granted.	九类病人正在转移。压制系统已启动。已授权格杀勿论。
+Max_B1_CH1_Croc_13	Max_B1/Croc	路易·格林	Power up the collar. Get that animal under control!	给项圈通电。把那头畜生制住！
+Max_B1_CH1_Croc_14	Max_B1/Croc		Not so tough now! 100,000 volts does that to an animal.	这下不逞能了吧！十万伏下去，畜生也得老实。
+Max_B1_CH1_BM_J_ELEV_Top_01	Max_B1/BM_J_ELEV_Top	小丑	Great night for a party!	今晚真适合开派对！
+Max_B1_CH1_BM_J_ELEV_Top_02	Max_B1/BM_J_ELEV_Top	蝙蝠侠	Not where you're going!	你去的地方可没有派对！
+Max_B1_CH1_BM_J_ELEV_Top_03	Max_B1/BM_J_ELEV_Top	小丑	The night is young, Bats. I still have a trick or two up my sleeve. I mean, don't you think it's a little bit funny how a fire at Blackgate caused hundreds of my crew to be moved here?	夜还长着呢，蝙蝠仔。我还留了一两手。你不觉得有点好笑吗，黑门监狱一场火，我几百个手下就全搬到这儿来了？
+Max_B1_CH1_BM_J_ELEV_Top_04	Max_B1/BM_J_ELEV_Top	弗兰克·波尔斯	I thought I told you to stay quiet!	我不是叫你闭嘴了吗！
+Max_B1_CH1_BM_J_ELEV_Top_05	Max_B1/BM_J_ELEV_Top	小丑	Oh, Frankie! You really should learn to keep that fat mouth of yours shut. It'll get you into trouble!	哦，弗兰基！你真该学会管住你那张大嘴。早晚会给你惹祸的！
+Max_B1_CH1_BM_J_ELEV_Top_07	Max_B1/BM_J_ELEV_Top	蝙蝠侠	Tell me something. You've never let me catch you this easily. What are you really after?	回答我。你从没这么容易让我抓到过。你到底想要什么？
+Max_B1_CH1_BM_J_ELEV_Top_08	Max_B1/BM_J_ELEV_Top	小丑	Oh, nothing much. Hundreds dying in pain and fear. All their meaningless lives brought to a horrifying conclusion.	哦，没什么。几百个人在痛苦和恐惧中死去。他们毫无意义的人生，迎来一个可怕的结局。
+Max_B1_CH1_BM_J_ELEV_Top_09	Max_B1/BM_J_ELEV_Top	小丑	All thanks to you and a book of matches. Was that the answer you wanted?	这可全靠你，还有一盒火柴。你想听的是这个答案吗？
+Max_B1_CH1_BM_J_ELEV_W_02	Max_B1/BM_J_ELEV_W	昆西·夏普	All patients should avoid contact with prisoners from Blackgate Prison Facility. Their presence in our institution is...	所有病人不得接触从黑门监狱转来的囚犯。他们在本院……
+Max_B1_CH1_BM_J_ELEV_W_03	Max_B1/BM_J_ELEV_W	昆西·夏普	...their presence in our institution is temporary. Once again, I emphasize, all Blackgate prisoners should be considered dangerous and must not be approached.	……他们在本院只是暂时停留。我再次强调，所有黑门监狱的囚犯都是危险人物，不得靠近。
+Max_B1_CH1_BM_J_ELEV_12	Max_B1/BM_J_ELEV	警卫	What's he doing?	他在干什么？
+Max_B1_CH1_BM_J_ELEV_13	Max_B1/BM_J_ELEV	警卫	Stay where you are!	待在原地别动！
+Max_B1_CH1_BM_J_ELEV_14	Max_B1/BM_J_ELEV	弗兰克·波尔斯	Get a flashlight! Get a light on him!	拿手电筒来！照着他！
+Max_B1_CH1_BM_J_ELEV_16	Max_B1/BM_J_ELEV	小丑	What? Don't you trust me?	怎么？你信不过我？
+Max_B1_CH1_Sec_alerts_02	Max_B1/Sec_alerts	疯人院广播	Intensive Treatment lower floors are now at level Red Alpha.	强化治疗区下层现已进入红色A级警戒。
+Max_B1_CH1_Elev_arrive_low_intro_01	Max_B1/Elev_arrive_low_intro	警卫	Our guest has arrived.	我们的客人到了。
+Max_B1_CH1_Elev_Arrive_Low_Chat_01	Max_B1/Elev_Arrive_Low_Chat	警卫	So you're back. You killed three of my crew when you busted outta here.	你又回来了。你上次越狱，杀了我三个弟兄。
+Max_B1_CH1_Elev_Arrive_Low_Chat_02	Max_B1/Elev_Arrive_Low_Chat	小丑	Only three? I'll be sure to try harder next time. What say we aim for a hundred?	才三个？下次我一定再加把劲。咱们定个一百怎么样？
+Cutscene/CH1_106/01	过场 106_Joker_escapes	蝙蝠侠	Long night, Jim?	这一夜不好过吧，吉姆？
+Cutscene/CH1_106/02	过场 106_Joker_escapes	詹姆斯·戈登	Joker invades City Hall and holds the Mayor hostage, leaving it to me to juggle SWAT teams, the media and you. Yeah, it's been a helluva night.	小丑闯进市政厅，劫持了市长，特警队、媒体，还有你，全得我一个人应付。是啊，今晚真够呛。
+Cutscene/CH1_106/03	过场 106_Joker_escapes	蝙蝠侠	Hopefully the last one we'll ever have with him.	但愿这是他折腾咱们的最后一夜。
+Cutscene/CH1_106/24	过场 106_Joker_escapes	哈莉·奎茵	Yeah, right.	想得美。
+Cutscene/CH1_106/04	过场 106_Joker_escapes	警卫	Hold it there! Sorry, Batman, Arkham staff only!	站住！抱歉，蝙蝠侠，只有阿卡姆的员工才能进！
+Cutscene/CH1_106/05	过场 106_Joker_escapes	詹姆斯·戈登	I assure you, if anyone's qualified, it's...	我向你保证，要说谁有资格，那就是……
+Cutscene/CH1_106/06	过场 106_Joker_escapes	警卫	Listen, I appreciate the assistance, but he'll unsettle the more violent inmates.	听着，我感谢你帮忙，可他会刺激到那些更暴力的囚犯。
+Cutscene/CH1_106/07	过场 106_Joker_escapes	小丑	I think he's talking about you, Bats.	我看他说的是你，蝙蝠仔。
+Cutscene/CH1_106/09	过场 106_Joker_escapes	小丑	Don't be a stranger. You're always welcome here.	有空常来坐坐。这儿永远欢迎你。
+Cutscene/CH1_106/10	过场 106_Joker_escapes	小丑	Gotta say it's good to be back.	不得不说，回来真好。
+Cutscene/CH1_106/11	过场 106_Joker_escapes	詹姆斯·戈登	You okay?	你没事吧？
+Cutscene/CH1_106/12	过场 106_Joker_escapes	蝙蝠侠	He surrendered almost without a fight. I don't like it.	他几乎没反抗就投降了。我觉得不对劲。
+Cutscene/CH1_106/13	过场 106_Joker_escapes	詹姆斯·戈登	At least he's back where he belongs.	至少他回到该待的地方了。
+Cutscene/CH1_106/14	过场 106_Joker_escapes	警卫	Get up!	起来！
+Cutscene/CH1_106/15	过场 106_Joker_escapes	警卫	Now!	快点！
+Cutscene/CH1_106/16	过场 106_Joker_escapes	蝙蝠侠	Joker's loose! Alert the Warden!	小丑跑了！通知院长！
+Cutscene/CH1_106/18	过场 106_Joker_escapes	小丑	Hurry! We're losing him, Doc!	快！他快不行了，医生！
+Cutscene/CH1_106/19	过场 106_Joker_escapes	小丑	The choke's on you.	这回被耍的是你。
+Cutscene/CH1_106/25	过场 106_Joker_escapes	小丑	Honey, I'm home.	亲爱的，我回来啦。
+Cutscene/CH1_106/26	过场 106_Joker_escapes	哈莉·奎茵	Come on in.	快进来。
+Cutscene/CH1_106/21	过场 106_Joker_escapes	小丑	Welcome to the madhouse, Batman! I set a trap, and you sprang it gloriously!	欢迎来到疯人院，蝙蝠侠！我设好陷阱，你就漂漂亮亮地踩进来了！
+Max_B3_CH1_J_Intro_01	Max_B3/J_Intro	小丑	Ladies and maniacs. I apologize for this interruption to your regular entertainment.	女士们，疯子们。抱歉打断各位平时的娱乐节目。
+Max_B3_CH1_J_Intro_02	Max_B3/J_Intro	小丑	Up until a few seconds ago, I was going to kill everyone in the room and then watch cartoons, but then... well... you know how I do love a captive audience.	就在几秒钟以前，我还打算把这屋里的人杀光，再去看动画片，可是……怎么说呢……你们也知道，我最喜欢跑不掉的观众了。
+Max_B3_CH1_joker_started_01	Max_B3/joker_started	小丑	Now let's get this party started!	好啦，派对开始！
+Max_B3_CH1_Fight_2nd_Wave_01	Max_B3/Fight_2nd_Wave	小丑	I'm just warming you up, Bats.	我只是让你热热身，蝙蝠仔。
+Max_B3_CH1_Fight_2nd_Wave_02	Max_B3/Fight_2nd_Wave	小丑	Fresh from Blackgate Correctional Facility, with a combined sentence of 752 years. Ding, ding, ding ding ding! It's round 2!	刚从黑门监狱出炉，刑期加起来足足752年。叮，叮，叮叮叮！第二回合开始！
+Max_B3_CH1_Fight_2nd_Wave_03	Max_B3/Fight_2nd_Wave	小丑	Sorry, Bats, gotta run. I've got places to go, people to slay.	不好意思，蝙蝠仔，我得走了。我还有好多地方要去，好多人要杀。
+Max_B3_CH1_JG_POSTFIGHT_01	Max_B3/JG_POSTFIGHT	詹姆斯·戈登	The system's jammed! We're stuck in here. Joker's in full control of the security gates.	系统卡死了！我们被困在这儿了。安保闸门全在小丑手里。
+Max_B3_CH1_JG_POSTFIGHT_02	Max_B3/JG_POSTFIGHT	蝙蝠侠	I'll find a way out! Gordon, try and contact the Warden. Let him know what's happened. I'll be back.	我会找到出路的！戈登，想办法联系院长。告诉他出了什么事。我会回来的。
+Max_B3_CH1_JG_POSTFIGHT_03	Max_B3/JG_POSTFIGHT	小丑	Don't make promises you can't keep, Bats.	你做不到的事可别乱许诺，蝙蝠仔。
+Max_B3_CH1_JG_POSTFIGHT_04	Max_B3/JG_POSTFIGHT	小丑	I'm in control of the Asylum. You're not going anywhere I don't want you to. Understand?	疯人院现在归我管。我不让你去的地方，你哪儿也去不了。明白吗？
+Max_B3_CH1_JG_POSTFIGHT_05	Max_B3/JG_POSTFIGHT	蝙蝠侠	If you think I'll let you run...	你以为我会让你跑……
+Max_B3_CH1_JG_POSTFIGHT_06	Max_B3/JG_POSTFIGHT	小丑	Blah, blah, blah. Always with the hero speak. I'm getting bored of watching you. Why don't you just come find me...	吧啦，吧啦，吧啦。又是大英雄那一套。老这么看着你，我都腻了。你干吗不直接来找我呢……
+Max_B3_CH1_JG_POSTFIGHT_08	Max_B3/JG_POSTFIGHT	詹姆斯·戈登	You know it's a trap.	你知道这是个陷阱。
+Max_B3_CH1_JG_POSTFIGHT_09	Max_B3/JG_POSTFIGHT	蝙蝠侠	Of course it is.	当然是。
+Max_C6_CH1_BM_Guards_01	Max_C6/BM_Guards	蝙蝠侠	Joker's been busy. These poor guards never stood a chance!	小丑没闲着。这些可怜的警卫根本没有机会还手！
+Max_C6_CH1_BM_Guards_01-2	Max_C6/BM_Guards	蝙蝠侠	Everywhere that madman goes, death is sure to follow!	那个疯子走到哪儿，就把死亡带到哪儿！
+Max_C6_Ch1_Sec_01	Max_C6/Sec	疯人院广播	Warning. Security breach in level B3.	警告。B3层安保遭到突破。
+Max_C6_Ch1_Sec_02	Max_C6/Sec	疯人院广播	Warning. Security breach in level B2.	警告。B2层安保遭到突破。
+Max_C6_Ch1_Sec_03	Max_C6/Sec	疯人院广播	Warning. Security breach in level B8.	警告。B8层安保遭到突破。
+Max_C6_Ch1_Sec_04	Max_C6/Sec	疯人院广播	Warning. Security breach in level B1.	警告。B1层安保遭到突破。
+Max_C6_Ch1_Sec_05	Max_C6/Sec	疯人院广播	Warning. Security breach in level B6.	警告。B6层安保遭到突破。
+Max_C6_Ch1_Sec_06	Max_C6/Sec	疯人院广播	Warning. Security breach in level B4.	警告。B4层安保遭到突破。
+Max_C6_CH1_EB_Pre_Radio_01	Max_C6/EB_Pre_Radio	艾迪·伯洛	What happened?	出什么事了？
+Max_C6_CH1_EB_Pre_Radio_02	Max_C6/EB_Pre_Radio	蝙蝠侠	Joker happened. You're lucky to be alive.	小丑干的。你能活着算走运。
+Max_C6_CH1_EB_Pre_Radio_03	Max_C6/EB_Pre_Radio	艾迪·伯洛	He must have gone this way! Door's jammed. I'll try and get it open.	他肯定是往这边去了！门卡住了。我来想办法打开。
+Max_C6_CH1_EB_Pre_Radio_04	Max_C6/EB_Pre_Radio	扎克·富兰克林	We need help in Pacification. I repeat. We need backup in Pacification. Can anyone hear this?	压制室需要支援。重复一遍。压制室需要增援。有人听到吗？
+Max_C6_CH1_EB_Pre_Radio_05	Max_C6/EB_Pre_Radio	艾迪·伯洛	Can you hear me? I'm with Batman. Hello?	听得见吗？我跟蝙蝠侠在一起。喂？
+Max_C6_CH1_EB_Pre_Radio_06	Max_C6/EB_Pre_Radio	蝙蝠侠	Where are they?	他们在哪儿？
+Max_C6_CH1_EB_Pre_Radio_07	Max_C6/EB_Pre_Radio	艾迪·伯洛	Back down there. Do you need help?	就在下面，往回走。你要我帮忙吗？
+Max_C6_CH1_EB_Pre_Radio_08	Max_C6/EB_Pre_Radio	蝙蝠侠	No, I work better alone.	不用，我一个人更方便。
+Max_C6_CH1_EB_Pre_Radio_09	Max_C6/EB_Pre_Radio	警卫3	Zsasz is free. Oh God. He's got Mike.	萨斯跑出来了。天哪。迈克在他手里。
+Max_C6_CH1_EB_Pre_Radio_11	Max_C6/EB_Pre_Radio	艾迪·伯洛	Franklin. Can you hear me? If you can, help's on the way.	富兰克林。听得见吗？要是听得见，援兵马上就到。
+Max_C6_Ch1_Harley_TV_01	Max_C6/Harley_TV	哈莉·奎茵	Oh no you don't, Mr. B-man, we're in control now!	哎呀，想都别想，蝙蝠佬先生，现在这儿归我们管！
+Max_C6_Ch1_BM_ORACLE_intro_01	Max_C6/BM_ORACLE_intro	蝙蝠侠	Oracle, can you hear me?	神谕，听得见吗？
+Max_C6_Ch1_BM_ORACLE_intro_02	Max_C6/BM_ORACLE_intro	神谕	Loud and clear. What's up?	听得一清二楚。怎么了？
+Max_C6_Ch1_BM_ORACLE_intro_03	Max_C6/BM_ORACLE_intro	蝙蝠侠	Joker's escaped custody. He's running free in Arkham.	小丑逃脱了。他正在阿卡姆里到处跑。
+Max_C6_Ch1_BM_ORACLE_intro_04	Max_C6/BM_ORACLE_intro	神谕	Do you need anything? Is my dad still there?	你需要我做什么？我爸爸还在那儿吗？
+Max_C6_Ch1_BM_ORACLE_intro_05	Max_C6/BM_ORACLE_intro	蝙蝠侠	Commissioner Gordon is safe. Joker's not far ahead. I'll stay in contact.	戈登局长很安全。小丑就在前面不远。我会保持联络。
+Max_B4_CH1_Presave_Intro_ZF_01	Max_B4/Presave_Intro_ZF	扎克·富兰克林	Thank God! It's Zsasz. He's got Mike. He's strapped in the chair. Zsasz has totally lost it!	谢天谢地！是萨斯。他抓了迈克。把他绑在椅子上了。萨斯彻底疯了！
+Max_B4_CH1_Presave_Intro_ZF_02	Max_B4/Presave_Intro_ZF	蝙蝠侠	Wait here.	在这儿等着。
+Max_B4_CH1_Presave_Intro_ZF_03	Max_B4/Presave_Intro_ZF	扎克·富兰克林	You can't! He'll kill Mike if he sees anyone trying to get close.	你不能去！他一看见有人靠近，就会杀了迈克！
+Max_B4_CH1_Presave_Intro_ZF_04	Max_B4/Presave_Intro_ZF	蝙蝠侠	He won't see me!	他看不见我！
+Max_B4_CH1_Zsasz_threat_to_BM_02	Max_B4/Zsasz_threat_to_BM	维克多·萨斯	I see anything that looks even a little bit like a bat and this guard dies. Do you hear me?	让我看见一点像蝙蝠的东西，这个警卫就得死。你们听见没有？
+Max_B4_CH1_Presave_D2_computer_01	Max_B4/Presave_D2_computer	格蕾琴·惠斯勒	This is disgraceful. How did a patient like Victor get free?	真不像话。像维克多这样的病人，怎么会跑出来？
+Max_B4_CH1_Presave_D2_computer_02	Max_B4/Presave_D2_computer	蝙蝠侠	We'll worry about that later, Doctor.	这个我们以后再说，医生。
+Max_B4_CH1_Presave_D2_computer_03	Max_B4/Presave_D2_computer	格蕾琴·惠斯勒	He wants to kill the guard, you know. He needs to kill the guard.	你知道，他想杀那个警卫。他非杀那个警卫不可。
+Max_B4_CH1_BM_to_Guards_DistractZsasz_01	Max_B4/BM_to_Guards_DistractZsasz	警卫1	Zsasz has got my buddy. He's gonna fry him! Do something. Please!	萨斯抓了我兄弟。他要把他活活电死！想想办法。求你了！
+Max_B4_CH1_BM_to_Guards_DistractZsasz_02	Max_B4/BM_to_Guards_DistractZsasz	蝙蝠侠	Keep him occupied, I need to get behind him.	你们拖住他，我得绕到他背后去。
+Max_B4_CH1_ZSASZ_Down_01	Max_B4/ZSASZ_Down	蝙蝠侠	Someone put this animal back in his cell.	来人，把这畜生关回牢房去。
+Max_B4_CH1_BM_D2_Post_zsasz_chat_01	Max_B4/BM_D2_Post_zsasz_chat	格蕾琴·惠斯勒	Zsasz will be rehabilitated eventually. These things just take time.	萨斯总有一天会康复的。这种事就是需要时间。
+Max_B4_CH1_BM_D2_Post_zsasz_chat_02	Max_B4/BM_D2_Post_zsasz_chat	蝙蝠侠	This patient will be hard to cure.	这个病人很难治好。
+Max_B4_CH1_BM_D2_Post_zsasz_chat_03	Max_B4/BM_D2_Post_zsasz_chat	格蕾琴·惠斯勒	What do you base that opinion on?	你这么说有什么根据？
+Max_B4_CH1_BM_D2_Post_zsasz_chat_04	Max_B4/BM_D2_Post_zsasz_chat	蝙蝠侠	On the fact that he has hundreds of self-inflicted scars on his body. One for each of his victims. Ever thought what will happen when he runs out of flesh to scar?	就凭他身上有几百道自己划的疤。每杀一个人就划一道。你想过没有，等他身上没地方划了，会怎么样？
+Max_B4_CH1_BM_D2_Post_zsasz_chat_05	Max_B4/BM_D2_Post_zsasz_chat	格蕾琴·惠斯勒	I am convinced he'll respond to treatment before that happens.	我相信，不等到那一天，治疗就会见效。
+Max_B4_CH1_BM_D2_Post_zsasz_chat_06	Max_B4/BM_D2_Post_zsasz_chat	蝙蝠侠	Just don't get so absorbed in his treatment that you wind up as his final cut!	别太专心给他治病，免得自己成了他的最后一刀！
+Cutscene/CH1_110/01	过场 110_Harley_intro	哈莉·奎茵	Can ya hear me? Is this thing on?	听得见吗？这玩意儿开着没有？
+Cutscene/CH1_110/02	过场 110_Harley_intro	哈莉·奎茵	Oh. Hiya, B-man! Harley Quinn here.	哦。嗨，蝙蝠佬！我是哈莉·奎茵。
+Cutscene/CH1_110/03	过场 110_Harley_intro	哈莉·奎茵	How do you like my new uniform? Pretty hot, huh? Oh, I got something to show you.	你觉得我这身新制服怎么样？挺辣的吧？哦，我有样东西给你看。
+Cutscene/CH1_110/04	过场 110_Harley_intro	哈莉·奎茵	One second, B-man.	等一下啊，蝙蝠佬。
+Cutscene/CH1_110/11	过场 110_Harley_intro	小丑	Ta da!	当当！
+Cutscene/CH1_110/05	过场 110_Harley_intro	哈莉·奎茵	I'm now subbing for the old man.	现在呢，由我来替这老头子的班。
+Cutscene/CH1_110/06	过场 110_Harley_intro	哈莉·奎茵	Old Sharpie's never been happier!	老夏普从来没这么开心过！
+Cutscene/CH1_110/07	过场 110_Harley_intro	哈莉·奎茵	In case ya ain't figured it out, today's the Joker's big homecoming, and you're the guest of honor.	你要是还没看明白，那我告诉你，今天是小丑荣归故里的大日子，你就是我们的贵宾。
+Cutscene/CH1_110/08	过场 110_Harley_intro	蝙蝠侠	You have one chance to surrender, Quinn.	给你一次投降的机会，奎茵。
+Cutscene/CH1_110/09	过场 110_Harley_intro	哈莉·奎茵	Tempting, Bats, but no dice. Now the inmates are running the asylum.	挺诱人的，蝙蝠仔，可惜没门。现在啊，疯人院归疯子管啦。
+Cutscene/CH1_110/10	过场 110_Harley_intro	哈莉·奎茵	Well, technically they're Joker's goons shipped in from Blackgate, but you get the idea. Bye bye for now!	呃，严格来说，他们是从黑门监狱运来的小丑的打手，反正你懂的。先拜拜啦！
+Max_B4_CH1_Oracle_to_BM2_01	Max_B4/Oracle_to_BM2	神谕	Batman, you picking this up?	蝙蝠侠，你收到了吗？
+Max_B4_CH1_Oracle_to_BM2_02	Max_B4/Oracle_to_BM2	蝙蝠侠	Oracle, I'm here.	神谕，我在。
+Max_B4_CH1_Oracle_to_BM2_03	Max_B4/Oracle_to_BM2	神谕	Arkham Asylum just vanished off the network!	阿卡姆疯人院刚刚从网络上消失了！
+Max_B4_CH1_Oracle_to_BM2_04	Max_B4/Oracle_to_BM2	蝙蝠侠	He's in control of the security system. He's probably isolated it from the grid.	安保系统在他手里。大概是他把这里跟外网断开了。
+Max_B4_CH1_Oracle_to_BM2_05	Max_B4/Oracle_to_BM2	神谕	That's not all he's done. All police feeds are reporting he's placed bombs all over Gotham. Says he'll detonate them if anyone sets foot on Arkham Island.	他干的还不止这个。所有警用频道都在说，他在哥谭各处放了炸弹。谁敢踏上阿卡姆岛，他就引爆。
+Max_B4_CH1_Oracle_to_BM2_06	Max_B4/Oracle_to_BM2	神谕	It's being suppressed at the moment, but the story will break any time now.	消息眼下还压着，不过随时都会传出去。
+Max_B4_CH1_Oracle_to_BM2_07	Max_B4/Oracle_to_BM2	蝙蝠侠	He's lying. It's just a diversion to keep people away.	他在撒谎。这只是障眼法，不让别人过来。
+Max_B4_CH1_Oracle_to_BM2_08	Max_B4/Oracle_to_BM2	神谕	How do you know?	你怎么知道？
+Max_B4_CH1_Oracle_to_BM2_09	Max_B4/Oracle_to_BM2	蝙蝠侠	I know him.	我了解他。
+Max_B4_CH1_PostSave_MG3_Lockdown_01	Max_B4/PostSave_MG3_Lockdown	警卫	The room's locked down. I can't open the gate. We're trapped in here!	这间屋子锁死了。闸门我打不开。我们被困在这儿了！
+Max_B4_CH1_PostSave_MG2_Lockdown_01	Max_B4/PostSave_MG2_Lockdown	警卫	Try the radio. Control should be able to shut down the gate!	试试无线电。指挥中心应该能把那道闸门解除！
+Max_B4_CH1_PostSave_MG3_01	Max_B4/PostSave_MG3	警卫	This is Guard 38, I repeat, Guard 38. Control, come in.	这里是38号警卫，重复，38号警卫。指挥中心，请回答。
+Max_B4_CH1_PostSave_MG3_01-2	Max_B4/PostSave_MG3	警卫	What's wrong with this thing?	这玩意儿怎么回事？
+Max_B4_CH1_PostSave_MG3_01-3	Max_B4/PostSave_MG3	警卫	Hello. Can anyone hear me?	喂。有人听得见吗？
+Max_B4_CH1_PostSave_MG3_01-4	Max_B4/PostSave_MG3	警卫	This is Guard 38 to Control. Come in! Anyone picking this up?	这里是38号警卫，呼叫指挥中心。请回答！有人收到吗？
+Max_B4_CH1_BM_Post_Harley_01	Max_B4/BM_Post_Harley	蝙蝠侠	Harley thinks she has me trapped in this chamber. She never was very bright.	哈莉以为把我困在这个房间里了。她向来不太聪明。
+Max_B4_CH1_BM_Post_Harley_02	Max_B4/BM_Post_Harley	蝙蝠侠	There's a way out. There's always a way out.	有路出去。总会有路的。
+Max_B4_CH1_PostSave_ZF_Vent_01	Max_B4/PostSave_ZF_Vent	扎克·富兰克林	Hey! Batman found a way out. He just ripped the vent off the wall!	嘿！蝙蝠侠找到出口了。他刚把通风口的盖子从墙上扯下来了！
+Max_B4_CH1_PostSave_ZF_Vent_01-2	Max_B4/PostSave_ZF_Vent	扎克·富兰克林	He's got out. Batman's found a way out!	他出去了。蝙蝠侠找到出口了！
+Max_B4_CH1_vent_Audio_01	Max_B4/vent_Audio	神谕	Batman, I'm patching you into the guard radio feed.	蝙蝠侠，我把警卫的无线电频道接给你。
+Max_B4_CH1_vent_Audio_04	Max_B4/vent_Audio	警卫	Who's that behind them? Oh my God... It's Joker. He's free. How'd he break out!?	他们后面那个是谁？天哪……是小丑。他跑出来了。他怎么逃出来的！？
+Max_B4_CH1_vent_Audio_05	Max_B4/vent_Audio	艾迪·伯洛	Steve, more Blackgate prisoners. By the boiler!	史蒂夫，又有黑门监狱的囚犯。在锅炉旁边！
+Max_B4_CH1_vent_Audio_11	Max_B4/vent_Audio	神谕	Sorry, feed's down. Comms are up and down like crazy. It's not good. I'll keep trying.	抱歉，信号断了。通讯时好时坏，乱得很。情况不妙。我会继续试。
+Max_B5_CH1_VOA_Pre_Gas_01	Max_B5/VOA_Pre_Gas	疯人院广播	Warning: Decontamination Room. Toxins detected.	警告：净化室。检测到毒素。
+Max_B5_CH1_VOA_Pre_Gas_03	Max_B5/VOA_Pre_Gas	疯人院广播	Warning: Decontamination Room. Area sealed.	警告：净化室。该区域已封闭。
+Max_B5_CH1_Escort_Guard_MG3_02	Max_B5/Escort_Guard_MG3	艾迪·伯洛	What is that stuff?	那是什么东西？
+Max_B5_CH1_Escort_Guard_MG3_04	Max_B5/Escort_Guard_MG3	警卫	It's sealed. No way in or out. Dammit. They're trapped in there.	封死了。进不去也出不来。该死。他们困在里面了。
+Max_B5_CH1_Escort_Guard_MG3_06	Max_B5/Escort_Guard_MG3	艾迪·伯洛	Are you going to get in there and help them, Batman?	你要进去救他们吗，蝙蝠侠？
+Max_B5_CH1_BM_Looks_at_smilex_01	Max_B5/BM_Looks_at_smilex	蝙蝠侠	This isn't a simple escape attempt. Joker's been planning this.	这不是单纯的越狱。小丑早有预谋。
+Max_B5_CH1_BM_Looks_at_smilex_04	Max_B5/BM_Looks_at_smilex	蝙蝠侠	Joker Toxin! Listen! The room is full of poison gas. Anyone caught in there is dead!	小丑毒素！听着！房间里全是毒气。谁困在里面，谁就没命！
+Max_B5_CH1_Hang_Conv_MG1_MG2_01	Max_B5/Hang_Conv_MG1_MG2	警卫	Steve, hold on, don't let go!	史蒂夫，坚持住，别松手！
+Max_B5_CH1_Hang_Conv_MG1_MG2_02	Max_B5/Hang_Conv_MG1_MG2	警卫	I can't. I'm gonna fall.	我不行了。我要掉下去了。
+Max_B5_CH1_Hang_Conv_MG1_MG2_03	Max_B5/Hang_Conv_MG1_MG2	警卫	Batman's here! Just hold on a little longer, Steve!	蝙蝠侠来了！再坚持一会儿，史蒂夫！
+Max_B5_CH1_ExtFan_Instruct_MG2_01	Max_B5/ExtFan_Instruct_MG2	警卫	Batman! The extraction system! Steve was trying to get to the control panel at the end of the room!	蝙蝠侠！有抽风系统！史蒂夫刚才想去房间那头的控制面板！
+Max_B5_CH1_Rescue_thug_1_01	Max_B5/Rescue_thug_1	手下	I can't believe he left me here! That son of a...	他居然把我扔在这儿！那个狗娘……
+Max_B5_CH1_Rescue_thug_1_03	Max_B5/Rescue_thug_1	手下	Oh great, all I need, Batman...	哦，好极了，蝙蝠侠，就差你了……
+Max_B5_CH1_VOA_Post_Gas_01	Max_B5/VOA_Post_Gas	疯人院广播	Attention. Air purity is now at normal levels.	请注意。空气纯净度现已恢复正常。
+Max_B5_CH1_VOA_Post_Gas_02	Max_B5/VOA_Post_Gas	疯人院广播	Attention. Decontamination Room access is now permitted.	请注意。净化室现可进入。
+Max_B5_CH1_Guards_Cry_MG1_MG2_01	Max_B5/Guards_Cry_MG1_MG2	警卫	Go Batman! You rock! Joker doesn't stand a chance!	加油，蝙蝠侠！你太棒了！小丑不是你的对手！
+Max_C5_CH1_J_02	Max_C5/J	小丑	What are you waiting for? I'm so close you can almost taste me.	你还等什么呢？我离你这么近，你都快尝到我的味道了。
+Cutscene/CH1_115/01	过场 115_Joker_on_cell	小丑	What took you so long?	你怎么这么久才来？
+Cutscene/CH1_115/02	过场 115_Joker_on_cell	蝙蝠侠	There's no escape, Joker. I will find you.	你逃不掉的，小丑。我会找到你。
+Cutscene/CH1_115/03	过场 115_Joker_on_cell	小丑	I'm counting on it. Just not yet!	我就指望你来呢。不过现在还不行！
+Cutscene/CH1_115/04	过场 115_Joker_on_cell	小丑	Oooh. He's a big one.	哦。这家伙块头真大。
+Cutscene/CH1_116/01	过场 116_Joker_on_cell_finale	小丑	Well, that was unexpected, wasn't it? Oh well, note to self, need stronger test subjects.	哎呀，真是没想到，对吧？好吧，记下来：得找更结实的实验品。
+Cutscene/CH1_116/02	过场 116_Joker_on_cell_finale	小丑	Seeing as how I'm feeling generous, I'll give you this one for free.	看在我今天大方的份上，这次免费送你。
+Cutscene/CH1_116/03	过场 116_Joker_on_cell_finale	小丑	Knock me off, I dare you! End this, pull the plug, stop me once and for all.	把我打下去啊，我赌你不敢！做个了断，拔掉插头，一劳永逸地解决我。
+Cutscene/CH1_116/05	过场 116_Joker_on_cell_finale	小丑	You're getting too predictable, Bats! Well, I'd love to stay and chat, but I have a party to organize. I've got guests flying in from all over Arkham. You'll see.	你越来越好猜了，蝙蝠仔！好了，我也想留下来聊聊，可我还得张罗派对呢。我的客人们正从阿卡姆各处飞过来。你等着瞧吧。
+Max_B6_CH2_mg2_bm_HERE_01	Max_B6/mg2_bm_HERE	警卫	Quick! Get in here before more of them come!	快！趁他们还没来更多人，快进来！
+Max_B6_CH2_mg2_bm_HERE_01-2	Max_B6/mg2_bm_HERE	警卫	Batman. I'm over here!	蝙蝠侠。我在这儿！
+Max_B6_CH2_Guard_1_Bat_Conv_01	Max_B6/Guard_1_Bat_Conv	警卫2	They came out of nowhere! I dragged Jerry in here, powered up the gate. Must have passed out.	他们不知从哪儿冒出来的！我把杰里拖进这里，启动了闸门。后来准是昏过去了。
+Max_B6_CH2_Guard_1_Bat_Conv_02	Max_B6/Guard_1_Bat_Conv	蝙蝠侠	Joker went through that door. What's on the other side?	小丑从那扇门走了。门那边是什么地方？
+Max_B6_CH2_Guard_1_Bat_Conv_03	Max_B6/Guard_1_Bat_Conv	警卫2	We call it Extreme Isolation! Only way in is via the transport system.	我们管它叫特级隔离区！只能坐运输系统进去。
+Max_B6_CH2_Guard_1_Bat_Conv_04	Max_B6/Guard_1_Bat_Conv	蝙蝠侠	Open it!	打开它！
+Max_B6_CH2_Guard_1_Bat_Conv_05	Max_B6/Guard_1_Bat_Conv	警卫2	Not a problem. I'll just need to call another cell.	没问题。我再叫一间牢房过来就行。
+Max_B6_CH2_Guard_1_Console_Not_Work_01	Max_B6/Guard_1_Console_Not_Work	警卫	OK.	好。
+Max_B6_CH2_Guard_1_Console_Not_Work_02	Max_B6/Guard_1_Console_Not_Work	警卫	Something's wrong here. The main security loop is locked.	这里不对劲。主安保回路锁住了。
+Cutscene/CH2_201/01	过场 201_Gordon_kidnapped	小丑	Having a little trouble up there?	上面那位，遇到点麻烦？
+Cutscene/CH2_201/02	过场 201_Gordon_kidnapped	蝙蝠侠	Joker!	小丑！
+Cutscene/CH2_201/03	过场 201_Gordon_kidnapped	小丑	You were expecting maybe Two-Face?	不然你以为是谁，双面人？
+Cutscene/CH2_201/04	过场 201_Gordon_kidnapped	蝙蝠侠	There's no escape, Joker!	你逃不掉的，小丑！
+Cutscene/CH2_201/05	过场 201_Gordon_kidnapped	小丑	Silly Bat! I don't want to escape. I'm having way too much fun. I even have you here to keep a smile on my face.	傻蝙蝠！我才不想逃呢。我玩得正开心。连你都来了，专门逗我笑。
+Cutscene/CH2_201/06	过场 201_Gordon_kidnapped	蝙蝠侠	Not for long!	你笑不了多久！
+Cutscene/CH2_201/07	过场 201_Gordon_kidnapped	小丑	Really? We'll see. Ta ta.	是吗？走着瞧。拜拜。
+Cutscene/CH2_201/08	过场 201_Gordon_kidnapped	小丑	Oh. I forgot to say.	哦。我忘了告诉你。
+Cutscene/CH2_201/09	过场 201_Gordon_kidnapped	小丑	Just in case you were planning on following me, I've arranged a little insurance. Gordon is on his way to Harley as we speak.	怕你打算跟着我，我留了一手。这会儿，戈登正在去见哈莉的路上。
+Cutscene/CH2_201/10	过场 201_Gordon_kidnapped	蝙蝠侠	Officer Boles.	波尔斯警官。
+Cutscene/CH2_201/11	过场 201_Gordon_kidnapped	小丑	If I see you trying to follow me, he dies. Harley is looking forward to it. Maybe I'll film it and post it on the internet.	要是让我看见你跟过来，他就死定了。哈莉可盼着呢。说不定我还会拍下来，发到网上。
+Max_B6_CH2_Guard_gates_down_01	Max_B6/Guard_gates_down	警卫	The transport system is down. Best I can do is open the door you came in. Sorry.	运输系统瘫痪了。我最多只能打开你进来的那扇门。抱歉。
+Max_B6_CH2_Bat_Track_G1_01	Max_B6/Bat_Track_G1	蝙蝠侠	I should go back to the Holding Cells. Boles wasn't too smart. He'll have left a trail.	我该回拘留室去。波尔斯没那么聪明。他一定留下了踪迹。
+Max_C5_CH2_O_intro_01	Max_C5/O_intro	神谕	Batman! What's happening?	蝙蝠侠！出什么事了？
+Max_C5_CH2_O_intro_02	Max_C5/O_intro	蝙蝠侠	Joker's escaped. He's sealed himself off. He's got your father!	小丑逃脱了。他把自己跟外面隔开了。你父亲在他手里！
+Max_C5_CH2_O_intro_03	Max_C5/O_intro	神谕	Dad!	爸爸！
+Max_C5_CH2_O_intro_04	Max_C5/O_intro	蝙蝠侠	Don't worry. I'm getting him back!	别担心。我会把他救回来！
+Max_C5_CH2_O_intro_05	Max_C5/O_intro	神谕	OK. I know... but...	好。我知道……可是……
+Max_C5_CH2_O_intro_06	Max_C5/O_intro	蝙蝠侠	Oracle, I'm getting him back! Joker will not win. I won't let him.	神谕，我会把他救回来！小丑赢不了。我不会让他赢。
+Max_C5_CH2_O_intro_07	Max_C5/O_intro	蝙蝠侠	I'm starting where he was taken. A guard named Frank Boles attacked him. If I find Frank, I'll find your father!	我从他被带走的地方查起。袭击他的是个叫弗兰克·波尔斯的警卫。找到弗兰克，就能找到你父亲！
+Max_C5_CH2_O_intro_08	Max_C5/O_intro	神谕	Bruce, hurry! Please.	布鲁斯，快一点！求你了。
+Max_C5_Ch2_J_brag1_01	Max_C5/J_brag1	小丑	I bet you're wondering how I did it. Was it a clue the great detective missed?	你一定在想，我是怎么做到的。难道是大侦探漏掉了什么线索？
+Max_C5_Ch2_J_brag1_03	Max_C5/J_brag1	小丑	Oh, me and Frankie go way back. I got him out of a spot of... bother a few years ago.	哦，我跟弗兰基可是老交情了。几年前他……惹了点麻烦，是我帮他摆平的。
+Max_C5_Ch2_J_brag1_04	Max_C5/J_brag1	小丑	So, when I need security codes or an old man to be clubbed to the ground, I know just the man to ask.	所以，我需要安全密码，或者需要把一个老头敲晕在地的时候，就知道该找谁帮忙。
+Max_B3_CH2_BM_GO_to_Crimescene_01	Max_B3/BM_GO_to_Crimescene	蝙蝠侠	Oracle, I'm at the Holding Cells. I'm setting up a crime scene!	神谕，我到拘留室了。我要做现场勘查！
+Max_B3_CH2_BM_GO_to_Crimescene_02	Max_B3/BM_GO_to_Crimescene	神谕	So what's the plan? Isolate something in that room unique to Boles?	那你打算怎么做？从那间屋里找出只属于波尔斯的东西？
+Max_B3_CH2_BM_GO_to_Crimescene_03	Max_B3/BM_GO_to_Crimescene	蝙蝠侠	Exactly!	没错！
+Max_B3_CH2_BM_in_crime_scene_01	Max_B3/BM_in_crime_scene	蝙蝠侠	Boles dropped his flask. Sloppy! Let's see what the forensic scanner picks up.	波尔斯把酒壶掉在这儿了。真马虎！看看取证扫描仪能查出什么。
+Max_B3_CH2_BM_Foren_Result_01	Max_B3/BM_Foren_Result	蝙蝠侠	I can follow traces of alcohol from Frank's bourbon in the atmosphere.	我可以追踪空气里残留的酒精，那是弗兰克喝的波本酒。
+Max_B3_CH2_BM_O_Foren_Result_01	Max_B3/BM_O_Foren_Result	蝙蝠侠	Oracle. I've got a trail.	神谕。我找到踪迹了。
+Max_B3_CH2_BM_O_Foren_Result_02	Max_B3/BM_O_Foren_Result	神谕	That's great. You follow it. I'm grabbing every reference to Arkham I can find. May be useful later.	太好了。你跟着它走。我正在把能找到的阿卡姆资料全抓下来。以后说不定用得上。
+Max_C5_Ch2_phone1_01	Max_C5/phone1		Hello! What's happening there? I'm trying to contact Steve! Is he there?	喂！那边出什么事了？我想找史蒂夫！他在吗？
+Max_C5_Ch2_phone1_02	Max_C5/phone1	小丑	Hold one second. I'll see if I can find him.	请稍等。我看看能不能找到他。
+Max_C5_Ch2_phone1_03	Max_C5/phone1		Oh, thank you.	哦，谢谢。
+Max_C5_Ch2_phone1_04	Max_C5/phone1	小丑	I'm sorry. I've looked everywhere, but I can only find his head!	不好意思。我到处都找过了，可只找到了他的脑袋！
+Max_C5_Ch2_phone1_05	Max_C5/phone1	小丑	I'll get back to you when I find the rest of him.	等我找到他剩下的，再给您回话。
+Max_B1_CH2_HS_Lift_01	Max_B1/HS_Lift	亨利·史密斯	What's wrong with this thing?	这玩意儿怎么回事？
+Max_B1_CH2_HS_Lift_01-2	Max_B1/HS_Lift	亨利·史密斯	Come on, what's taking so long?	快点啊，怎么这么久？
+Max_B1_CH2_HS_Lift_01-3	Max_B1/HS_Lift	亨利·史密斯	Where's the darn elevator?	该死的电梯呢？
+Cutscene/CH2_204/01	过场 204_Harley_dropslift	亨利·史密斯	Stupid, unreliable...	又蠢又不中用的……
+Cutscene/CH2_204/07	过场 204_Harley_dropslift	亨利·史密斯	How did Joker get free?	小丑怎么跑出来的？
+Cutscene/CH2_204/03	过场 204_Harley_dropslift	蝙蝠侠	Be quiet.	安静。
+Cutscene/CH2_204/08	过场 204_Harley_dropslift	亨利·史密斯	What's going on?	出什么事了？
+Cutscene/CH2_204/04	过场 204_Harley_dropslift	哈莉·奎茵	Uh, uh, uh, uh, B-man! Mr. J doesn't want you following us just yet!	哎，哎，哎，哎，蝙蝠佬！J先生现在还不想让你跟着我们过来！
+Cutscene/CH2_204/06	过场 204_Harley_dropslift	蝙蝠侠	Get down!	趴下！
+Max_B1_CH2_Post_Lift_emotes_01	Max_B1/Post_Lift_emotes	亨利·史密斯	Oww, what the hell happened!?	哎哟，到底出什么事了！？
+Max_B1_Ch2_Post_elev_H_01	Max_B1/Post_elev_H	哈莉·奎茵	How did ya like that, B-man? No way you're following us now. You're trapped down there 'til me and Mr. J are ready for ya.	滋味怎么样啊，蝙蝠佬？这下你休想跟上我们了。你就困在下面吧，等我和J先生准备好招待你。
+Max_B1_CH2_BM_Up_01	Max_B1/BM_Up	蝙蝠侠	Gordon was taken up to the surface in the elevator. If I want to follow them, I'll need to do this the old fashioned way!	戈登被带上电梯，去了地面。想跟上他们，我只能用老办法了！
+Max_B1_CH2_Post_Lift_Crash_01	Max_B1/Post_Lift_Crash	亨利·史密斯	I take it this is Joker's doing.	看来这是小丑干的好事。
+Max_B1_CH2_Post_Lift_Crash_02	Max_B1/Post_Lift_Crash	蝙蝠侠	Who else?	还能有谁？
+Max_B1_CH2_Post_Lift_Crash_03	Max_B1/Post_Lift_Crash	亨利·史密斯	I told 'em. He's a monster. They should fry him!	我早跟他们说了。他是个怪物。就该把他电死！
+Max_B1_CH2_Post_Lift_Crash_04	Max_B1/Post_Lift_Crash	蝙蝠侠	Calm down! I'll stop him.	冷静点！我会阻止他。
+Max_B1_CH2_Elev_climb_01	Max_B1/Elev_climb	小丑	Hey, Bats. I know you can hear me. I've got a little something for you to listen to.	嘿，蝙蝠仔。我知道你听得见。我有点小东西想让你听听。
+Max_B1_CH2_Elev_climb_02	Max_B1/Elev_climb	小丑	Harley and Frank are nearly out of the building with the old man. How are they going to get past all those guards? Let's have a listen, shall we?	哈莉和弗兰克带着那老头，马上就要出楼了。他们要怎么过那么多警卫呢？咱们来听听，好不好？
+Max_B1_CH2_Elev_climb_03	Max_B1/Elev_climb	警卫1	Hey! Frank. Where you been?	嘿！弗兰克。你跑哪儿去了？
+Max_B1_CH2_Elev_climb_04	Max_B1/Elev_climb	弗兰克·波尔斯	Joker's got more men on the way. They're coming around the front of the asylum. Gotta stop them getting in! Quick! Get over there!	小丑又有一批人要来了。他们正绕到疯人院前门。绝不能让他们进来！快！到那边去！
+Max_B1_CH2_Elev_climb_05	Max_B1/Elev_climb	警卫1	Dammit! C'mon. Everyone! Cover the main entrance!	该死！快走。所有人！守住正门！
+Max_B1_CH2_Elev_climb_06	Max_B1/Elev_climb	警卫2	How many are there, Boles? Wait, hang on, how the hell do you know what...	他们有多少人，波尔斯？等等，慢着，你他妈怎么会知道……
+Max_B1_CH2_Elev_climb_07	Max_B1/Elev_climb	警卫2	Boles! Frank, what are you doing!? No! Put it down!	波尔斯！弗兰克，你干什么！？别！把枪放下！
+Max_B1_CH2_Elev_climb_08	Max_B1/Elev_climb	警卫1	Frank! What the hell?	弗兰克！搞什么鬼？
+Max_B1_CH2_Elev_climb_09	Max_B1/Elev_climb	弗兰克·波尔斯	Quinn. It's clear! Get your ass in here.	奎茵。没事了！赶紧滚进来。
+Max_B1_CH2_Elev_climb_10	Max_B1/Elev_climb	哈莉·奎茵	You're some piece of work, Frankie. A girl could fall for someone like you!	你可真有一套，弗兰基。女孩子很容易迷上你这种人的！
+Max_B1_CH2_Elev_climb_11	Max_B1/Elev_climb	小丑	Stop flirting with the hired help, Harley.	别跟雇来的帮手调情了，哈莉。
+Max_B1_CH2_Elev_climb_12	Max_B1/Elev_climb	哈莉·奎茵	Don't worry, sweetie. You know I only have eyes for you.	别担心，亲爱的。你知道我眼里只有你。
+Max_B1_CH2_Elev_climb_13	Max_B1/Elev_climb	小丑	Did you hear that, Bats? Sounds like Frankie is working out just fine! Another valuable employee for the organization.	你听见了吗，蝙蝠仔？看来弗兰基干得挺不错！咱们组织又多了一位宝贵的员工。
+Max_B1_CH2_HM_Guards_01	Max_B1/HM_Guards	手下4	These guards didn't put up much of a fight.	这些警卫没怎么反抗嘛。
+Max_B1_CH2_HM_Guards_02	Max_B1/HM_Guards	手下5	Joker was right! This is easy!	小丑说得没错！太容易了！
+Max_B1_CH2_HM_Guards_03	Max_B1/HM_Guards	手下4	Bring it on!	放马过来！
+Max_B1_CH2_HM_Guards_04	Max_B1/HM_Guards	手下5	They don't stand a chance.	他们根本不是对手。
+Max_B1_CH2_HM_Guards2_01	Max_B1/HM_Guards2	手下6	This guard always gave him a hard time.	这个警卫以前老是找他麻烦。
+Max_B1_CH2_HM_Guards2_02	Max_B1/HM_Guards2	手下3	Not anymore...	以后不会了……
+Max_B1_CH2_HM_Guards2_03	Max_B1/HM_Guards2	手下6	Yeah, serves him right.	可不是，他活该。
+Max_B1_CH2_HM_Guards2_04	Max_B1/HM_Guards2	手下3	You really gonna do what you said?	你说的那事，你真要干？
+Max_B1_CH2_HM_Guards2_05	Max_B1/HM_Guards2	手下6	Yup. Get out of here, find his family and waste 'em all.	那当然。从这儿出去，找到他家人，全给做了。
+Max_B1_CH2_HM_Guards2_06	Max_B1/HM_Guards2	手下3	That's cold, man. I like it!	够狠的，伙计。我喜欢！
+Max_B1_CH2_Oracle_Refocus_01	Max_B1/Oracle_Refocus	神谕	Batman. How's it going? Any sign of Dad?	蝙蝠侠。怎么样了？有爸爸的消息吗？
+Max_B1_CH2_Oracle_Refocus_02	Max_B1/Oracle_Refocus	蝙蝠侠	Not yet, but I'm getting close. Harley Quinn tried to slow me down. Dropped an elevator on me.	还没有，不过快了。哈莉·奎茵想拖住我。朝我砸了一部电梯下来。
+Max_B1_CH2_Oracle_Refocus_03	Max_B1/Oracle_Refocus	神谕	Did it work?	有用吗？
+Max_B1_CH2_Oracle_Refocus_04	Max_B1/Oracle_Refocus	蝙蝠侠	Of course not. I'll get back to you when I reach the end of the trail.	当然没用。等我追到踪迹的尽头，再联系你。
+Max_C1_CH2_Thug_Kill_guard_01	Max_C1/Thug_Kill_guard	警卫	Please, I've got a kid! You don't have to...	求求你，我还有孩子！你不是非得……
+Max_C1_CH2_Thug_Kill_guard_02	Max_C1/Thug_Kill_guard	手下	You're right. I don't have to.	你说得对。我不是非得。
+Max_C1_CH2_Thug_Kill_guard_04	Max_C1/Thug_Kill_guard	手下	I just want to! OK, boss says no one gets past. Anything moves, shoot it!	我就是想！好了，老大说谁也不许过去。有东西动，就开枪！
+Max_C1_CH2_Thug_Kill_guard_05	Max_C1/Thug_Kill_guard	手下	You got it! Anyone coming this way is dead!	交给我！谁从这边来，谁就死！
+Max_C1_Ch2_Another_way_01	Max_C1/Another_way	蝙蝠侠	Oracle, Joker's men have taken control of the Cell Block Transfer corridor.	神谕，小丑的手下占了牢房区中转那条走廊。
+Max_C1_Ch2_Another_way_02	Max_C1/Another_way	神谕	That's not good. I patched into a guard radio. It sounds like Joker's crew have got their hands on weapons.	不太妙。我接进了警卫的无线电。听起来，小丑那帮人弄到武器了。
+Max_C1_Ch2_Another_way_03	Max_C1/Another_way	蝙蝠侠	I know. I'll calibrate the cowl's vision mode to isolate armed henchmen.	我知道。我来校准头罩的视觉模式，把有武器的手下标出来。
+Max_C1_Ch2_Another_way2_04	Max_C1/Another_way2	蝙蝠侠	The direct approach is suicide. I need to be smart. Find a different way past them.	硬闯等于送死。我得动动脑子。另找一条路绕过他们。
+Max_C1_CH2_Thug_Conv_Unaware_01	Max_C1/Thug_Conv_Unaware	手下2	So, is the Bat really coming this way?	那只蝙蝠真的会从这边来吗？
+Max_C1_CH2_Thug_Conv_Unaware_02	Max_C1/Thug_Conv_Unaware	手下5	Who cares? He sticks his pointy head into the room and we blow it off!	管他呢？他那颗尖脑袋一伸进来，我们就把它轰掉！
+Max_C1_CH2_Thug_Conv_Unaware_03	Max_C1/Thug_Conv_Unaware	手下2	Yeah! He's a dead man walking.	没错！他死定了。
+Max_C1_CH2_Joker_TV_Thug_01	Max_C1/Joker_TV_Thug	手下6	No problem, boss. The boys are just finishing off. The Arkham chumps never stood a chance.	没问题，老大。弟兄们马上就完事。阿卡姆这帮傻瓜根本不是对手。
+Max_C1_CH2_Joker_TV_Thug_02	Max_C1/Joker_TV_Thug	小丑	Good. Our friendly neighborhood rodent is on his way. You need to set a trap. He must not leave this building.	很好。咱们的飞鼠好邻居正往这边来。你们得设个陷阱。绝不能让他离开这栋楼。
+Max_C1_CH2_Joker_TV_Thug_03	Max_C1/Joker_TV_Thug	小丑	Do you understand me?	你听明白了吗？
+Max_C1_CH2_Joker_TV_Thug_04	Max_C1/Joker_TV_Thug	手下6	...Yes, boss. The Bat is as good as dead!	……明白，老大。那只蝙蝠死定了！
+Max_C1_CH2_Joker_TV_Thug_05	Max_C1/Joker_TV_Thug	小丑	I hope you keep your promises, boy. I'd hate to have to go and punish your family just to teach you a lesson. I can promise you they won't be laughing.	但愿你说话算话，小子。我可不想为了给你上一课，还得去惩罚你的家人。我向你保证，他们一定笑不出来。
+Max_C1_CH2_Joker_TV_Thug_06	Max_C1/Joker_TV_Thug	手下6	But, Joker...	可是，小丑……
+Max_C1_CH2_Joker_TV_Thug_07	Max_C1/Joker_TV_Thug	小丑	Just do it! And have fun. I know I will.	去干就是了！玩得开心点。我肯定会很开心的。
+Max_C1_CH2_J_to_Thug_02	Max_C1/J_to_Thug	小丑	Oh, look who it is! Are your pointy ears burning?	哦，看看是谁来了！你那对尖耳朵发烫了没有？
+Max_C1_CH2_J_to_Thug_04	Max_C1/J_to_Thug	小丑	I suppose I'd better warn my boys you're on the way... Hey, maybe I won't... It'll be a nice surprise!	我想我最好提醒弟兄们，你正在路上……嘿，还是算了……给他们一个惊喜！
+Max_A1_CH2_J_Intro_Second_Wave_01	Max_A1/J_Intro_Second_Wave	小丑	Did you really think it was going to be that easy, Bats? I've sent a few more of my boys your way. Let's see how you deal with these odds!	你真以为会这么容易吗，蝙蝠仔？我又派了几个弟兄过去找你。看看人多了你怎么对付！
+Max_A1_CH2_Thug_Hunt_Batman_01	Max_A1/Thug_Hunt_Batman	手下4	The boss says he's in here somewhere, spread out!	老大说他就在这里头什么地方，散开！
+Max_A1_CH2_Find_Frank_01	Max_A1/Find_Frank	蝙蝠侠	Joker must have figured out how I was tracking Gordon. Officer Boles' trail stops here.	小丑准是猜到我是怎么追踪戈登的了。波尔斯警官的踪迹到这儿就断了。
+Max_A1_CH2_Guard_post_open_01	Max_A1/Guard_post_open	威廉·诺斯	Batman! Over here! I saw you clear the room.	蝙蝠侠！在这儿！我看见你把这屋子清干净了。
+Max_A1_CH2_Guard_post_open_01-2	Max_A1/Guard_post_open	威廉·诺斯	Hey, Batman!	嘿，蝙蝠侠！
+Max_A1_CH2_Guard_post_open_01-3	Max_A1/Guard_post_open	威廉·诺斯	Over here!	在这儿！
+Max_A1_CH2_Guard_post_open_01-4	Max_A1/Guard_post_open	警卫	I'm over here, Batman!	我在这儿，蝙蝠侠！
+Max_A1_CH2_Guard_open_C8_01	Max_A1/Guard_open_C8	威廉·诺斯	It was a massacre. Boles came walking in telling everyone to cover the front entrance. Said something about Joker's army coming through the main gate!	简直是屠杀。波尔斯走进来，叫所有人去守正门。说什么小丑的大军要从大门冲进来了！
+Max_A1_CH2_Guard_open_C8_02	Max_A1/Guard_open_C8	威廉·诺斯	Two of my guys moved to the exit and Frank shot 'em dead. They never stood a chance.	我两个弟兄往出口走，弗兰克就开枪把他们打死了。他们根本来不及反应。
+Max_A1_CH2_Guard_open_C8_03	Max_A1/Guard_open_C8	蝙蝠侠	Was Boles alone?	只有波尔斯一个人吗？
+Max_A1_CH2_Guard_open_C8_04	Max_A1/Guard_open_C8	威廉·诺斯	Thought he was, then I saw Harley Quinn. She was surrounded by Blackgate prisoners. They were just killing everyone in the room!	我还以为是，后来就看见了哈莉·奎茵。她身边围着一群黑门监狱的囚犯。他们见人就杀，把屋里的人全杀了！
+Max_A1_CH2_Guard_open_C8_05	Max_A1/Guard_open_C8	威廉·诺斯	I had no choice! I got in here. Locked the door. I could see it on the security feed. They had someone with them, it looked like the Commissioner.	我没有别的选择！我躲进这里。锁上门。从监控里都看得见。他们还带着一个人，看着像局长。
+Max_A1_CH2_Guard_open_C8_06	Max_A1/Guard_open_C8	蝙蝠侠	Boles is dead! They carried on without him. Must have outlived his usefulness.	波尔斯死了！他们甩下他，自己走了。准是他没有利用价值了。
+Max_A1_CH2_Guard_open_C8_07	Max_A1/Guard_open_C8	威廉·诺斯	Good! He was scum.	死得好！他就是个人渣。
+Max_A1_CH2_Guard_post_buddy_01	Max_A1/Guard_post_buddy	威廉·诺斯	I'm sorry, buddy.	对不起，兄弟。
+Max_A1_CH2_Guard_post_buddy_01-2	Max_A1/Guard_post_buddy	威廉·诺斯	I'll look after Maria. I promise.	我会照顾玛丽亚的。我保证。
+Max_C8_CH2_interupt_01	Max_C8/interupt	新闻主播	Thanks, Jack. More as it happens.	谢谢，杰克。有新情况随时为您报道。
+Max_C8_CH2_interupt_02	Max_C8/interupt	新闻主播	We apologize for this interruption to our regular broadcast. Jack Ryder is live from the Gotham bay area with some breaking news.	很抱歉打断正常节目。杰克·莱德正在哥谭湾畔，为您现场报道突发新闻。
+Max_C8_CH2_Radio_Interupt_01	Max_C8/Radio_Interupt	杰克·莱德	This is Jack Ryder with breaking news in the Gotham Bay.	我是杰克·莱德，在哥谭湾为您带来突发新闻。
+Max_C8_CH2_Radio_Interupt_02	Max_C8/Radio_Interupt	杰克·莱德	We're getting reports of an armed siege on Arkham Island. Two minutes ago, Joker broadcast to all news channels this chilling message.	我们收到消息，阿卡姆岛遭武装分子占领。两分钟前，小丑向所有新闻频道播出了这段令人不寒而栗的讲话。
+Max_C8_CH2_Radio_Interupt_03	Max_C8/Radio_Interupt	小丑	Greetings, Gotham. This is the voice of your new master. Oh, hang on... I've skipped a bit!	你好，哥谭。我是你们的新主人。哦，等等……我跳过了一段！
+Max_C8_CH2_Radio_Interupt_04	Max_C8/Radio_Interupt	小丑	Joker here! I'm in control of Arkham Island and you can all consider it out of bounds. If I see any lawmen, vigilantes or do-gooders in tights coming this way, I'll start detonating random bombs around the city.	我是小丑！阿卡姆岛归我管了，你们谁也不许上来。要是让我看见有执法人员、义警，或者穿紧身衣的烂好人往这边来，我就开始随便引爆城里的炸弹。
+Max_C8_CH2_Radio_Interupt_05	Max_C8/Radio_Interupt	小丑	What'll it be? A kindergarten? A hospital? A billionaire's mansion? Choices, choices, choices.	炸哪儿好呢？幼儿园？医院？亿万富翁的豪宅？选择，选择，真难选。
+Max_C8_CH2_Radio_Interupt_06	Max_C8/Radio_Interupt	杰克·莱德	All access to the island has been restricted, airspace is closed off and early reports suggest that Batman himself is trapped on the island.	所有通往该岛的通道均已受限，空域已经关闭，初步消息显示，蝙蝠侠本人也被困在岛上。
+Max_C8_CH2_Radio_Interupt_07	Max_C8/Radio_Interupt	杰克·莱德	We'll be right here, reporting live on any developments. Back to the studio.	我们会守在这里，随时为您现场报道最新进展。先把画面交还给演播室。
+Max_C5_CH1_W_prop3_01	Max_C5/W_prop3	昆西·夏普	All patients should take their medication at the prescribed times each and everyday.	所有病人每天均须按规定时间服药。
+Max_C5_CH1_W_prop3_02	Max_C5/W_prop3	昆西·夏普	Prescribed doses must be taken at 6 am, 10 am, 2 pm and 6pm. Remember a double dose is prescribed and must be taken at 10pm each evening.	规定剂量须在上午6点、上午10点、下午2点和下午6点服用。请记住，每晚10点须服用双倍剂量。
+Max_C5_CH1_W_prop3_03	Max_C5/W_prop3	昆西·夏普	All medication is for your own well being and has been designed for you. Do not attempt to ingest medication belonging to any other patient.	所有药物都是为了你们的健康，专为每个人配制的。不要服用其他病人的药物。
+Max_C5_CH1_W_prop3_04	Max_C5/W_prop3	昆西·夏普	Remember, a sedated patient is a happy patient.	请记住，服了镇静剂的病人，才是快乐的病人。
+Max_C5_CH2_VOA_Elev_lock_01	Max_C5/VOA_Elev_lock	疯人院广播	Warning: Intensive Treatment lower floors are in emergency lockdown. All available security staff report to section command.	警告：强化治疗区下层已进入紧急封锁。所有在岗安保人员，请向分区指挥部报到。
+Max_C5_CH2_VOA_Elev_lock_02	Max_C5/VOA_Elev_lock	疯人院广播	Warning: Intensive Treatment lower floors are at level Red Alpha. All transport links are temporarily disabled.	警告：强化治疗区下层现为红色A级警戒。所有运输通道暂时停用。
+Max_C5_CH2_VOA_Elev_unlock_01	Max_C5/VOA_Elev_unlock	疯人院广播	Transport to upper floors is now permitted to staff with correct security clearance.	具备相应安全权限的员工，现可前往上层。
+Max_C5_CH2_VOA_Elev_unlock_02	Max_C5/VOA_Elev_unlock	疯人院广播	Security level is now at Orange Alpha.	安全级别现为橙色A级。
+Max_C5_CH2_VOA_Elev_unlock_03	Max_C5/VOA_Elev_unlock	疯人院广播	Alpha.	A级。
+Max_C5_CH2_VOA_Elev_unlock_04	Max_C5/VOA_Elev_unlock	小丑	Pha ha ha ha ha.	级哈哈哈哈哈。
+Cutscene/CH1_102/06	过场 CH1_102 没有画面引用	昆西·夏普	That will be all, Boles.	没你的事了，波尔斯。
+Cutscene/CH1_106/08	过场 CH1_106 没有画面引用	哈莉·奎茵	HE HE HE.	嘻嘻嘻。
+Cutscene/CH1_106/22	过场 CH1_106 没有画面引用	小丑	Now let's get this party started!	好啦，派对开始！
+Cutscene/CH2_204/02	过场 CH2_204 没有画面引用	亨利·史密斯	How did Joker get free? What's going on?	小丑怎么跑出来的？出什么事了？
+Max_C1_CH1_J_Quips_04	Max_C1/J_Quips	小丑	"It's my favorite show. ""I'm Warden Idiot"", ""You'll never escape""."	这是我最爱看的节目。“我是白痴院长”，“你休想逃出去”。
+Max_C1_CH1_J_Quips_08	Max_C1/J_Quips	小丑	Look at all this new security. How's a guy supposed to break outta here?	瞧瞧这些新安保。叫人怎么越狱啊？
+Max_C1_CH1_J_Quips_10	Max_C1/J_Quips	小丑	Sharpie loves his cameras. Hey, Sharpie! You getting my good side? But heck, they're all good, aren't they?	老夏普可喜欢他的摄像头了。嘿，老夏普！你拍到我好看的一面了吗？管他呢，我哪一面都好看，对吧？
+Max_C1_CH1_J_Quips_11	Max_C1/J_Quips	小丑	It's always nice to return to my sweet little ha-ha-hacienda.	回到我这可爱的哈哈哈小别墅，感觉总是这么好。
+Max_C1_CH1_J_Quips_13	Max_C1/J_Quips	小丑	Y'know what? I preferred the good ol' cavity search. Much more personal.	你知道吗？我还是更喜欢从前那种体腔检查。贴心多了。
+Max_C1_CH1_J_Quips_20	Max_C1/J_Quips	小丑	I'm telling you, the state of the wiring in these federal facilities is shocking. My boys over there could have been hurt in that unfortunate fire.	我跟你说，这些联邦设施的线路，老化得真是触目惊心。那场不幸的火灾，差点伤着我那边的弟兄。
+Max_C1_Ch1_IK_idle_01	Max_C1/IK_idle	伊恩·肯尼迪	He scared the crap out of me!	他吓得我屁滚尿流！
+Max_C1_Ch1_IK_idle_01-2	Max_C1/IK_idle	伊恩·肯尼迪	Look, I'm sorry about that, it's just, I saw what he did to that guard when he broke out of here last time.	唉，刚才真对不起，只是，上次他从这儿逃出去的时候，我亲眼看见他是怎么对付那个警卫的。
+Max_C1_Ch1_IK_idle_01-3	Max_C1/IK_idle	伊恩·肯尼迪	I shouldn't let him get to me, but he's got a way of crawling in your head and staying there.	我不该被他影响，可他就是有本事钻进你脑子里，赖着不走。
+Max_A1_CH1_Gen_Guards_04	Max_A1/Gen_Guards	路易·格林	Get ready!	准备！
+Max_A1_CH1_Gen_Guards_05	Max_A1/Gen_Guards	路易·格林	Keep your weapons trained on it at all times.	枪口一直对准它。
+Max_A1_CH1_Gen_Guards_06	Max_A1/Gen_Guards	警卫	That thing looks pissed.	那东西好像火大得很。
+Max_A1_CH1_MG2_sees_BM_02	Max_A1/MG2_sees_BM	警卫	He looks angry!	他看着很生气！
+Max_B1_CH1_Elev_descends_01	Max_B1/Elev_descends	路易·格林	Hold tight!	抓稳了！
+Max_B1_CH1_G4_move_up_01	Max_B1/G4_move_up	路易·格林	OK, move up!	好了，往前走！
+Max_B3_Ch1_Thug_Joker_01	Max_B3/Thug_Joker		Joker!	小丑！
+Max_C6_Ch1_Guard_Gets_Up_01	Max_C6/Guard_Gets_Up	艾迪·伯洛	Hey, Batman, over here!	嘿，蝙蝠侠，在这儿！
+Max_B4_CH1_GM2_Speech_01	Max_B4/GM2_Speech	警卫	Put the trigger down, Zsasz!	把开关放下，萨斯！
+Max_B4_CH1_GM2_Speech_01-2	Max_B4/GM2_Speech	警卫	Think about what you're doing, Zsasz!	想想你在干什么，萨斯！
+Max_B4_CH1_GM2_Speech_01-3	Max_B4/GM2_Speech	警卫	Let him go, you'll only end up in more trouble if you continue!	放了他，再闹下去，你只会更麻烦！
+Max_B4_CH1_GM2_Speech_01-4	Max_B4/GM2_Speech	警卫	You're not gonna escape, release him!	你跑不掉的，放了他！
+Max_B4_CH1_MG4_postsave_01	Max_B4/MG4_postsave	警卫	It hurts so bad.	好疼啊。
+Max_B4_CH1_MG4_postsave_02	Max_B4/MG4_postsave	警卫	Don't touch me. It hurts all over.	别碰我。浑身都疼。
+Max_B4_CH1_MG4_presave_01	Max_B4/MG4_presave	警卫	Please. Don't do it again.	求求你。别再来了。
+Max_B4_CH1_MG4_presave_01-2	Max_B4/MG4_presave	警卫	Don't do it. I can help you. Please...	别这样。我可以帮你的。求求你……
+Max_B4_CH1_Presave_MG1_01	Max_B4/Presave_MG1	警卫	Zsasz is a complete maniac. He bit me once. I still have the marks on my arm.	萨斯完全是个疯子。他咬过我一次。我胳膊上现在还有牙印。
+Max_B4_CH1_Presave_MG1_01-2	Max_B4/Presave_MG1	警卫	I hate this guy! I've always said that we should just exterminate the lot!	我恨死这家伙了！我一直都说，就该把他们全杀光！
+Max_B4_CH1_Presave_MG1_toZzazz_01	Max_B4/Presave_MG1_toZzazz	警卫	Don't do it, Zsasz! Don't do it!	别这么干，萨斯！别这么干！
+Max_B4_CH1_Presave_MG1_toZzazz_01-2	Max_B4/Presave_MG1_toZzazz	警卫	Zsasz, no! Don't... He can't take much more!	萨斯，别！不要……他撑不了多久了！
+Max_B4_CH1_Presave_MG3_01	Max_B4/Presave_MG3	警卫	Dammit! If we go down there, he will execute my buddy.	该死！我们要是下去，他就会要了我兄弟的命。
+Max_B4_CH1_Presave_MG3_toZzazz_01	Max_B4/Presave_MG3_toZzazz	警卫	Stop! He's done nothing to you. Let him go!	住手！他没招惹过你。放了他！
+Max_B4_CH1_ZSASZ_electro_G5_01	Max_B4/ZSASZ_electro_G5	维克多·萨斯	Have another!	再来一下！
+Max_B4_CH1_ZSASZ_electro_G5_03	Max_B4/ZSASZ_electro_G5	维克多·萨斯	Look at the pig fry!	看这头猪烤得滋滋响！
+Max_B4_CH1_ZSASZ_Threats_01	Max_B4/ZSASZ_Threats	维克多·萨斯	How many times do you need to be told? Keep away or this little piggy fries.	要我跟你们说多少遍？离远点，不然这只小猪就要熟了。
+Max_B4_CH1_ZSASZ_Threats_02	Max_B4/ZSASZ_Threats	维克多·萨斯	I see anyone comin' close and he dies!	让我看见有人靠近，这警卫就死定了！
+Max_B4_CH1_Presave_Intro_MG_2_01	Max_B4/Presave_Intro_MG_2	警卫	Please. You've gotta save him.	求求你。你一定要救救他。
+Max_B4_CH1_Presave_ZF_01	Max_B4/Presave_ZF	扎克·富兰克林	Make Zsasz pay.	让萨斯付出代价。
+Max_B4_CH1_Presave_ZF_01-2	Max_B4/Presave_ZF	扎克·富兰克林	Give Zsasz the pain he deserves.	让萨斯也尝尝痛苦，他活该。
+Max_B4_CH1_Presave_ZF_01-3	Max_B4/Presave_ZF	扎克·富兰克林	Don't go easy on him, Batman!	别对他手软，蝙蝠侠！
+Max_B4_CH1_Postsave_D2_toHostage_01	Max_B4/Postsave_D2_toHostage	医生	You were rescued by Batman. It was quite impressive.	是蝙蝠侠救了你。真叫人大开眼界。
+Max_B4_CH1_Postsave_D2_toHostage_02	Max_B4/Postsave_D2_toHostage	医生	Can you hear me? You're going to be fine.	你听得见吗？你会没事的。
+Max_B4_CH1_Postsave_D2_toHostage_03	Max_B4/Postsave_D2_toHostage	医生	What do you remember? You were caught by Zsasz, but everything's under control now.	你还记得什么？你被萨斯抓住了，不过现在一切都控制住了。
+Max_B4_CH1_PostSave_MG1_01	Max_B4/PostSave_MG1	警卫	Was that Harley Quinn? She's as crazy as Joker.	刚才那是哈莉·奎茵吗？她跟小丑一样疯。
+Max_B4_CH1_PostSave_MG1_01-2	Max_B4/PostSave_MG1	警卫	There's no way out. We're stuck in here.	没有出口。我们困在这儿了。
+Max_B4_CH1_PostSave_MG2_01	Max_B4/PostSave_MG2	警卫	I've got him covered.	我盯着他呢。
+Max_B4_CH1_PostSave_MG2_01-2	Max_B4/PostSave_MG2	警卫	He's not going anywhere.	他哪儿也去不了。
+Max_B4_CH1_PostSave_MG2_01-3	Max_B4/PostSave_MG2	警卫	Who let this freak out in the first place?	到底是谁把这个怪胎放出来的？
+Max_B4_CH1_PostSave_ZF_01	Max_B4/PostSave_ZF	扎克·富兰克林	Another friend dead. Another mark for Zsasz. He should be put down. Permanently.	又死了一个朋友。萨斯身上又要多一道记号。就该把他解决掉。一了百了。
+Max_B4_CH1_PostSave_ZF_01-2	Max_B4/PostSave_ZF	扎克·富兰克林	He's like half the animals in this place. Locking them up is too good for them.	他跟这地方一半的畜生一个样。光关起来，太便宜他们了。
+Max_B4_CH1_PostSave_ZF_01-3	Max_B4/PostSave_ZF	扎克·富兰克林	Things always go wrong. Someone always gets hurt.	总是会出事。总是有人受伤。
+Max_B5_Ch1_EB_idles_01	Max_B5/EB_idles	艾迪·伯洛	Oh my God, they're all dying in there.	天哪，里面的人都快死了。
+Max_B5_Ch1_EB_idles_01-2	Max_B5/EB_idles	艾迪·伯洛	Oh God, oh God. Why are they making that noise?	天哪，天哪。他们怎么发出那种声音？
+Max_B5_Ch1_EB_idles_01-4	Max_B5/EB_idles	艾迪·伯洛	I think I can still see people alive in the room.	我好像还看得见屋里有人活着。
+Max_B5_Ch1_EB_idles_01-5	Max_B5/EB_idles	艾迪·伯洛	I can see people. They're still moving.	我看得见人。他们还在动。
+Max_B5_CH1_Rescue_MG1_01	Max_B5/Rescue_MG1	警卫	Help me.	救救我。
+Max_B5_CH1_Rescue_MG1_01-2	Max_B5/Rescue_MG1	警卫	Over here. Please!	在这儿。求求你！
+Max_B5_CH1_Rescue_MG1_01-3	Max_B5/Rescue_MG1	警卫	Please help me!	求求你，救救我！
+Max_B5_CH1_BM_rescue_Guards_01	Max_B5/BM_rescue_Guards	蝙蝠侠	You're going to be fine. Stay here.	你会没事的。待在这儿。
+Max_B5_CH1_BM_rescue_Guards_03	Max_B5/BM_rescue_Guards	蝙蝠侠	I'm going after the animal who did this.	我去抓干出这种事的畜生。
+Max_B5_CH1_Dying_guard_2_MG1_01	Max_B5/Dying_guard_2_MG1	警卫	Help us! The gas... HA HA... Help!	救救我们！毒气……哈哈……救命！
+Max_B5_CH1_Dying_guard_3_MG4_01	Max_B5/Dying_guard_3_MG4	警卫	Help us! The doors won't open! Help!	救救我们！门打不开！救命！
+Max_B5_CH1_Dying_guard_3_MG4_02	Max_B5/Dying_guard_3_MG4	警卫	Hah... Ha... ergh... Ha... Cough...	哈……哈……呃……哈……咳咳……
+Max_B5_CH1_Dying_guard_4_MG3_02	Max_B5/Dying_guard_4_MG3	警卫	Cough... Ha... Ha... Ergh...	咳咳……哈……哈……呃……
+Max_B5_CH1_Idle_ConvA_MG2_01	Max_B5/Idle_ConvA_MG2	警卫	Please, you've got to help Steve. He can't hold on much longer.	求求你，一定要救救史蒂夫。他撑不了多久了。
+Max_B5_CH1_Idle_ConvA_MG2_01-2	Max_B5/Idle_ConvA_MG2	警卫	Steve was trying to reach the vent controls and clear the room when the explosion happened.	爆炸的时候，史蒂夫正要去开通风控制器，把屋里的气排掉。
+Max_B5_CH1_Idle_ConvB_MG2_01	Max_B5/Idle_ConvB_MG2	警卫	Can you reach the fan control, Batman? It'll clear the room.	你能够到风扇控制器吗，蝙蝠侠？开了就能把屋里的气排掉。
+Max_B5_CH1_Idle_ConvB_MG2_01-2	Max_B5/Idle_ConvB_MG2	警卫	The extraction system should clear out the gas, Batman. It's over on the other side of the room.	抽风系统应该能把毒气排掉，蝙蝠侠。就在房间另一头。
+Max_B5_Ch1_post_gas_EB_idle_01	Max_B5/post_gas_EB_idle	艾迪·伯洛	I saw what you did in there, Batman. You did good.	你在里面做的事，我都看见了，蝙蝠侠。你干得好。
+Max_B5_Ch1_post_gas_EB_idle_01-2	Max_B5/post_gas_EB_idle	艾迪·伯洛	Thank you, Batman.	谢谢你，蝙蝠侠。
+Max_B5_Ch1_post_gas_EB_idle_01-3	Max_B5/post_gas_EB_idle	艾迪·伯洛	Are you going after Joker now? When you find him, hit him for me.	你现在要去追小丑吗？你找到他的时候，替我揍他一拳。
+Max_B6_CH2_Guard_1_Idles_01	Max_B6/Guard_1_Idles	警卫	Was that Frank Boles clubbing the Commissioner? I knew he was no good!	刚才把局长打晕的是弗兰克·波尔斯吗？我就知道他不是好东西！
+Max_B6_CH2_Guard_1_Idles_01-2	Max_B6/Guard_1_Idles	警卫	Joker's got connections on the inside. It's like every other person's been bought off!	小丑在里头有内应。好像每两个人里，就有一个被他收买了！
+Max_B6_CH2_Guard_1_Idles_01-3	Max_B6/Guard_1_Idles	警卫	This is no good. I can't get back control of the system.	这可不妙。系统的控制权我夺不回来。
+Max_B6_CH2_Guard_1_Recover_01	Max_B6/Guard_1_Recover	警卫	Ahh... My head!	啊……我的头！
+Max_C5_CH2_HM_Guard_01	Max_C5/HM_Guard	手下	Look at him. Not the big man anymore!	看看他。再也神气不起来了吧！
+Max_C5_CH2_HM_Guard_01-2	Max_C5/HM_Guard	手下	Did ya see me? He never saw it coming!	你看见我那一下没有？他压根没料到！
+Max_C5_CH2_HM_Guard_01-3	Max_C5/HM_Guard	手下	I hope that hurt, pig.	但愿很疼，臭警卫。
+Max_C5_CH2_HM_Guard_01-4	Max_C5/HM_Guard	手下	Not so big and clever anymore, are you?	你不那么神气、不那么聪明了吧？
+Max_C5_CH2_HM_Guard_02	Max_C5/HM_Guard	手下	Man. He never stood a chance!	天哪。他根本来不及还手！
+Max_C5_CH2_HM_Guard_02-2	Max_C5/HM_Guard	手下	His mother would've felt that! Did ya see how many teeth came out?	这一下，连他老妈都觉得疼！你看见打掉几颗牙没有？
+Max_C5_CH2_HM_Guard_02-3	Max_C5/HM_Guard	手下	Wake him up! Do it again! Oh, I forgot. He's dead!	把他弄醒！再来一次！哦，我忘了。他死了！
+Max_C5_CH2_HM_Guard_02-4	Max_C5/HM_Guard	手下	Man, that's funny. The look on his face. Thought he was gonna wet himself!	天哪，太好笑了。他脸上那副表情。我还以为他要尿裤子呢！
+Max_B1_CH2_HM_Batman_01	Max_B1/HM_Batman	手下	It's Batman!	是蝙蝠侠！
+Max_B1_CH2_HM_Guards_rand_01	Max_B1/HM_Guards_rand	手下	This is easy.	太容易了。
+Max_B1_CH2_HM_Guards_rand_01-2	Max_B1/HM_Guards_rand	手下	We're in control. Nothing's gonna stop us.	现在归我们管。谁也拦不住我们。
+Max_B1_CH2_HM_Guards_rand_01-3	Max_B1/HM_Guards_rand	手下	It went like clockwork. Joker sure knows how to throw a party.	一切都分毫不差。小丑可真会开派对。
+Max_B1_CH2_HM_Guards_rand_02	Max_B1/HM_Guards_rand	手下	I hate these guards. Think they're so clever. Well. Not so clever now, are you?	我讨厌这些警卫。自以为有多聪明。怎么样。你现在不聪明了吧？
+Max_B1_CH2_HM_Guards_rand_02-2	Max_B1/HM_Guards_rand	手下	Joker's the real deal. Planned this for months. Even tricked the Bat into bringin' him home.	小丑才是真有本事。策划了好几个月。连那只蝙蝠都给他骗了，亲自送他回家。
+Max_C1_CH2_Thug_Conv_aware_01	Max_C1/Thug_Conv_aware	手下2	Where'd he go?	他去哪儿了？
+Max_C1_CH2_Thug_Conv_aware_02	Max_C1/Thug_Conv_aware	手下5	I don't know. I don't know. He's down there somewhere! Keep it covered!	我不知道。我不知道。他就在下面什么地方！盯紧了！
+Max_C1_CH2_Thug_Conv_aware_03	Max_C1/Thug_Conv_aware	手下2	OK, Batman! You'd better turn around. You're not coming this way. Ya hear me?	听着，蝙蝠侠！你最好掉头。这边你过不去。听见没有？
+Max_C1_CH2_Thug_Conv_aware_04	Max_C1/Thug_Conv_aware	手下5	What're you doing? You trying to get him angry?	你干什么呢？想惹他发火吗？
+Max_C1_CH2_Thug_Conv_aware_05	Max_C1/Thug_Conv_aware	手下2	Screw him. I'm not scared!	去他的。我才不怕！
+Max_A1_CH2_Thug_intro_01	Max_A1/Thug_intro	手下	This side's clear! We're good!	这边清干净了！没问题！
+Max_A1_CH2_Thug_intro_02	Max_A1/Thug_intro	手下	Like taking candy from a baby!	就跟抢小孩的糖一样容易！
+Max_A1_CH2_backup_01	Max_A1/backup	手下	Joker wants him found! Spread out!	小丑要找到他！散开！
+Max_A1_CH2_backup_02	Max_A1/backup	手下	He could be anywhere!	他可能在任何地方！
+Max_A1_CH2_backup_03	Max_A1/backup	手下	Then keep your eyes open. Now move!	那就把眼睛睁大。快走！
+Max_A1_CH1_Tunnel_prompt_01	Max_A1/Tunnel_prompt	警卫	You need to be in the tunnel, um, sir...	您得站到通道里去，呃，先生……
+Max_A1_CH1_Tunnel_prompt_02	Max_A1/Tunnel_prompt	警卫	Batman, they can't process the Joker until you're all in the tunnel.	蝙蝠侠，你们全都进了通道，他们才能给小丑办手续。
+Max_B4_CH1_BM_BATARANG_01	Max_B4/BM_BATARANG	蝙蝠侠	Zsasz is down, but not for long. Got to get close and take him out.	萨斯倒下了，不过很快会起来。得靠近他，把他解决掉。
+Max_B4_CH1_BM_vantage_tut_01	Max_B4/BM_vantage_tut	蝙蝠侠	I've got to get close enough to Zsasz to strike.	我得靠近萨斯，才能动手。
+Max_B4_CH1_BM_vantage_tut_02	Max_B4/BM_vantage_tut	蝙蝠侠	He'll see me coming on the ground, so I'll stay up high.	在地上走，他会看见我，所以我得待在高处。
+Max_B4_CH1_Gargoyle_Comment_01	Max_B4/Gargoyle_Comment	蝙蝠侠	These old gargoyles should be able to support my weight if I grapple up to them.	这些石像鬼虽然旧，我用抓钩上去，应该撑得住我的重量。
+Max_B4_CH1_BM_Grate_Hint_01	Max_B4/BM_Grate_Hint	蝙蝠侠	I should scan the room! Look for an exit.	我该扫描一下这个房间！找找出口。
+Max_B5_Ch1_Extractor_01	Max_B5/Extractor	蝙蝠侠	Hmm. There's the extractor control point. A well-aimed Batarang should power it up.	嗯。抽风机的控制点在那儿。用蝙蝠镖瞄准了打，应该能让它启动。
+Max_B3_CH2_BM_Forens_strong_01	Max_B3/BM_Forens_strong	蝙蝠侠	The particle trail is stronger here. I'm heading in the right direction!	这里的微粒更浓。我走对方向了！
+Max_B3_CH2_BM_Forens_weak_01	Max_B3/BM_Forens_weak	蝙蝠侠	The trail is getting weaker. I'm heading in the wrong direction!	踪迹越来越淡。我走错方向了！
+Max_B3_CH2_BM_Forens_weak_02	Max_B3/BM_Forens_weak	蝙蝠侠	I should switch to my Forensic Scanner and reveal the trail!	我该切换到取证扫描仪，让踪迹显现出来！
+Max_B3_CH2_BM_Forens_weak_03	Max_B3/BM_Forens_weak	蝙蝠侠	I should switch to my Forensic Scanner and locate the trail!	我该切换到取证扫描仪，找到踪迹！
+Max_B3_CH2_Return_To_Crime_Scene_01	Max_B3/Return_To_Crime_Scene	蝙蝠侠	Frank knocked out Gordon in this room. If I don't find a way to track him, Gordon could die.	弗兰克就是在这间屋里打晕戈登的。我再找不到追踪他的办法，戈登会没命的。
+Max_B3_CH2_Return_To_Crime_Scene_01-2	Max_B3/Return_To_Crime_Scene	蝙蝠侠	I'm in the right place. Just need to isolate something I can link to the guard that clubbed Gordon.	地方没错。我只要找出一样东西，能连到打晕戈登的那个警卫。
+Max_A1_CH2_Find_Frank_early_01	Max_A1/Find_Frank_early	蝙蝠侠	I'll have to come back and search this area once I have cleared the room.	等我清空这间屋子，得回来搜一搜这里。

@@ -1,0 +1,61 @@
+id	scene	speaker	en	zh
+ui_cellcustomize_equip_button	商品		Place Item	摆放物品
+ui_cellcustomize_remove_button	商品		Remove Item	移除物品
+ui_cellcustomize_start_prompt	商品		Decorate your cell	装饰牢房
+ui_cellcustomize_stop_prompt	商品		Stop decorating	停止装饰
+ui_shop_bounties_header	商品		Joe's Bounties	乔的悬赏
+ui_shop_cashadded_header	商品		Cash added	获得现金
+ui_shop_cashbalance	商品		Balance: ${0}	余额：${0}
+ui_shop_cashbalance_header	商品		Cash balance	现金余额
+ui_shop_cashspent_header	商品		Cash spent	花费现金
+ui_shop_commissary_header	商品		Commissary Shop	小卖部
+ui_shopitem_desk_blackmask_desc	商品		The signature mask of Roman Sionis, AKA Black Mask.	罗曼·西昂尼斯，也就是黑面具的标志性面具。
+ui_shopitem_desk_blackmask_name	商品		Black Mask	黑面具
+ui_shopitem_desk_enigma_desc	商品		One of the datapacks hidden by Enigma last year. The data on this one is corrupt.	英格玛去年藏起来的数据包之一。这个里面的数据已损坏。
+ui_shopitem_desk_enigma_name	商品		Enigma Datapack	英格玛数据包
+ui_shopitem_desk_greyghostcomic_desc	商品		A collector's item! Complete in this issue: The Cloaked Crusader Returns!	收藏佳品！本期完整收录：“披风斗士归来！”
+ui_shopitem_desk_greyghostcomic_name	商品		Grey Ghost Comic	灰色幽灵漫画
+ui_shopitem_desk_jokerteeth_desc	商品		A set of toy teeth filed to razor-sharp points.	一副玩具假牙，被锉得像剃刀一样尖。
+ui_shopitem_desk_jokerteeth_name	商品		Joker Teeth	小丑假牙
+ui_shopitem_desk_penguin_desc	商品		One of the stuffed penguins scattered around Blackgate during the last riot.	上次暴动时散落在黑门监狱各处的企鹅玩偶之一。
+ui_shopitem_desk_penguin_name	商品		Penguin Cage	企鹅人鸟笼
+ui_shopitem_desk_ratmask_desc	商品		A mask worn by the Rats, not as a disguise but as a symbol of solidarity.	老鼠们戴的面具，不是为了伪装，而是团结的象征。
+ui_shopitem_desk_ratmask_name	商品		Rat Mask	老鼠面具
+ui_shopitem_desk_snowglobe_desc	商品		A souvenir made to capitalize on Blackgate's status as a historic landmark.	借黑门监狱历史地标的名气赚钱的纪念品。
+ui_shopitem_desk_snowglobe_name	商品		Blackgate Snowglobe	黑门监狱雪花球
+ui_shopitem_hangable_dogtags_desc	商品		"Military ID tags bearing the name ""Slade Wilson."" Left in Blackgate last year."	刻有“斯莱德·威尔逊”名字的军人身份牌。去年遗落在黑门监狱。
+ui_shopitem_hangable_dogtags_name	商品		Dog Tags	军牌
+ui_shopitem_hangable_gcpdbadge_desc	商品		A GCPD badge formerly belonging to Officer John DeMarco.	一枚GCPD警徽，原属约翰·德马科警官。
+ui_shopitem_hangable_gcpdbadge_name	商品		GCPD Badge	GCPD警徽
+ui_shopitem_hangable_rattalisman_desc	商品		An object of worship for the Rat King's most devoted followers.	鼠王最虔诚的信徒崇拜的物件。
+ui_shopitem_hangable_rattalisman_name	商品		Rat Talisman	老鼠护符
+ui_shopitem_hangable_rosary_desc	商品		Rosary beads with with an icon of St. Jude.	带有圣犹达圣像的念珠。
+ui_shopitem_hangable_rosary_name	商品		Rosary	念珠
+ui_shopitem_poster_myalibi_name	商品		"""My Alibi"" Poster"	“我的不在场证明”海报
+ui_shopitem_poster_chickenpainting_desc	商品		"A painting of unknown origin, considered by prisoners to be ""a Blackgate classic""."	一幅来历不明的画，囚犯们认为它是“黑门监狱的经典之作”。
+ui_shopitem_poster_chickenpainting_name	商品		Chicken Painting	小鸡画
+ui_shopitem_poster_circusflyer_desc	商品		"An old circus flyer featuring ""The Albino Strongman!"""	一张旧马戏团传单，主打“白化大力士！”
+ui_shopitem_poster_circusflyer_name	商品		Circus Flyer	马戏团传单
+ui_shopitem_poster_flyinggraysons_desc	商品		A poster for Haly's Circus showcasing the late Flying Graysons.	哈利马戏团的海报，画着已故的“飞翔的格雷森”。
+ui_shopitem_poster_flyinggraysons_name	商品		"""Flying Graysons"" Poster"	“飞翔的格雷森”海报
+ui_shopitem_poster_greyghost_desc	商品		The big-screen version of Bruce Wayne's childhood hero, the Gray Ghost.	布鲁斯·韦恩儿时的英雄灰色幽灵，大银幕版。
+ui_shopitem_poster_greyghost_name	商品		Grey Ghost Poster	灰色幽灵海报
+ui_shopitem_poster_homemadepapertarget_desc	商品		"A homemade target with bullet holes spelling ""FL""."	自制的靶子，弹孔拼成“FL”两个字母。
+ui_shopitem_poster_homemadepapertarget_name	商品		Homemade Paper Target	自制纸靶
+ui_shopitem_poster_myalibi_desc	商品		An advertisement for My Alibi's Independence Day party, featuring supermodel Paige Monroe.	“我的不在场证明”夜总会的独立日派对广告，请来超模佩奇·门罗。
+ui_shopitem_poster_oilpainting_desc	商品		Fine art... or at least as fine as you're likely to get in Blackgate.	高雅艺术……至少在黑门监狱，也就只能高雅到这个程度了。
+ui_shopitem_poster_oilpainting_name	商品		Oil Painting	油画
+ui_shopitem_poster_ratkingpropaganda_desc	商品		Propaganda made to spread the word of the Rat King among his followers.	在信徒中传播鼠王言论的宣传品。
+ui_shopitem_poster_ratkingpropaganda_name	商品		Rat King Propaganda	鼠王宣传品
+ui_cellcustomize_deskslot_name_generic	商品		Desk Items	桌面物品
+ui_cellcustomize_wallslot_name_generic	商品		Wall Items	墙面物品
+ui_shop_price	商品		Price: ${0}	价格：${0}
+ui_shop_purchase_button	商品		Purchase ${0}	购买 ${0}
+ui_cellcustomize_placeitem_prompt	商品		Decorate	装饰
+ui_shopitem_poster_ritafarr_name	商品		Rita Farr Poster	丽塔·法尔海报
+ui_shopitem_poster_ritafarr_desc	商品		A pinup of Hollywood beauty Rita \nFarr. Sorry, not for sale.	好莱坞美人丽塔·法尔的\n画报。抱歉，非卖品。
+ui_cellcustomize_hangableslot_name_generic	商品		Hangable Items	悬挂物品
+ui_cellcustomize_no_items	商品		You don't have any items for this slot.\nPurchase more items at the Commissary!	没有可放在这个位置的物品。\n去小卖部买更多物品吧！
+ui_cellcustomize_wallslot_name_paintings	商品		Paintings	画作
+ui_cellcustomize_wallslot_name_posters	商品		Posters	海报
+ui_shop_tutorial_intro	商品		The  <color=#DB8300>Commissary Shop</color> is now open. \nVisit Joe here each day to purchase\ndecorative items for your cell.	<color=#DB8300>小卖部</color>现已营业。\n每天都可以来找乔，\n为牢房购买装饰品。

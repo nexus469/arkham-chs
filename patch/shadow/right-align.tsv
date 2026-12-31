@@ -1,0 +1,4 @@
+# 哪些文字是右对齐的，断行走 ../../蝙蝠侠系列/right_align.py；格式看那个文件开头。这里「文件」= 表名，「节」空着。框宽、字号从游戏的文本框读出（×100、×10，字数 = 框宽 ÷ 字号）
+# 扫描说明：侦探模式的信息框 Prefab_Info Readout Widget 三个版本里最窄的（4.1 宽、3.5 字号）；训练说明：训练菜单、暂停菜单右边的说明（68.68、50）
+开	扫描说明	GazeInfo		hud_detectivevision_scaninfo_.*	400	35	5
+开	训练说明	Menus		ui_menus_artraining_.*_desc	680	50	6

@@ -1,0 +1,196 @@
+id	scene	speaker	en	zh
+ui_waynetechskill_predator_wallgratetakedown_name	技能		Wall Grate Takedown	墙面格栅击倒
+ui_waynetechskill_predator_wallgratetakedown_desc	技能		Smash through a vent cover to knock a target unconscious. Warning: this move is not silent.	撞穿通风口盖，把目标击昏。警告：此招并非无声。
+ui_waynetechskill_predator_vantagepoint_name	技能		Vantage Point	制高点
+ui_waynetechskill_predator_vantagepoint_desc	技能		Survey and study enemy movement from Vantage Points to avoid detection. If discovered, quickly swing between vantage points to hide.	在制高点观察和研究敌人的动向，避免被发现。一旦暴露，就在制高点之间迅速摆荡躲藏。
+ui_waynetechskill_predator_silenttakedown_name	技能		Silent Takedown	无声击倒
+ui_waynetechskill_predator_silenttakedown_desc	技能		Sneak up on unaware enemies to take them down silently.	潜行靠近毫无察觉的敌人，无声地将其击倒。
+ui_waynetechskill_predator_silentstalker_name	技能		Silent Stalker	无声追猎者
+ui_waynetechskill_predator_silentstalker_desc	技能		A stealth technique that makes you harder to spot while crouched.	一种潜行技巧，使你在蹲下时更难被发现。
+ui_waynetechskill_predator_returntoshadow_name	技能		Return to Shadow	重归暗影
+ui_waynetechskill_predator_returntoshadow_desc	技能		A stealth technique that causes enemies to lose track of you more quickly in the shadows.	一种潜行技巧，使敌人在暗处更快失去你的踪迹。
+ui_waynetechskill_predator_quicksilenttakedown_name	技能		Quick Silent Takedown	快速无声击倒
+ui_waynetechskill_predator_quicksilenttakedown_desc	技能		Increases Silent Takedown speed, allowing a quick return to stealth afterwards.	加快无声击倒的速度，让你随后迅速恢复潜行。
+ui_waynetechskill_predator_invertedtakedown_name	技能		Inverted Takedown	倒挂击倒
+ui_waynetechskill_predator_invertedtakedown_desc	技能		Drop down and grab an enemy directly below a vantage point to leave them suspended from your perch. Warning: this move is not silent.	从制高点落下，抓住正下方的敌人，把他吊在制高点下。警告：此招并非无声。
+ui_waynetechskill_predator_floorgratetakedown_name	技能		Floor Grate Takedown	地板格栅击倒
+ui_waynetechskill_predator_floorgratetakedown_desc	技能		Leap out from a floor grate to incapacitate a nearby enemy.	从地板格栅中跃出，使附近的敌人失去行动能力。
+ui_waynetechskill_predator_droptakedown_name	技能		Drop Down Takedown	落下击倒
+ui_waynetechskill_predator_droptakedown_desc	技能		Drop onto an unsuspecting enemy to perform a Silent Takedown.	落到毫无防备的敌人身上，施展无声击倒。
+ui_waynetechskill_predator_crouch_name	技能		Crouch	蹲下
+ui_waynetechskill_predator_crouch_desc	技能		Moving while crouched is quick and silent, making it easier for a stealthy approach.	蹲着移动既迅速又安静，更便于悄悄接近。
+ui_waynetechskill_predator_cornertakedown_name	技能		Corner Cover Takedown	转角击倒
+ui_waynetechskill_predator_cornertakedown_desc	技能		While crouched at a corner, you can silently incapacitate any unaware enemy when they get close enough.	蹲在墙角时，只要毫无察觉的敌人靠得够近，就能无声地将其制服。
+ui_waynetechskill_gadgets_twinbatarang_name	技能		Twin Batarang	双重蝙蝠镖
+ui_waynetechskill_gadgets_twinbatarang_desc	技能		Aim at two targets and unleash the Twin Batarang to knock them both down at once.	瞄准两个目标，投出双重蝙蝠镖，同时打翻两人。
+ui_waynetechskill_gadgets_triplebatarang_name	技能		Triple Batarang	三重蝙蝠镖
+ui_waynetechskill_gadgets_triplebatarang_desc	技能		Aim at three targets and unleash the Triple Batarang to knock them all down at once.	瞄准三个目标，投出三重蝙蝠镖，同时打翻三人。
+ui_waynetechskill_gadgets_sonicshockbatarang_name	技能		Sonic Shock Batarang	音波电击蝙蝠镖
+ui_waynetechskill_gadgets_sonicshockbatarang_desc	技能		Charge a Sonic Batarang with Shock Gloves to stun enemies in proximity.	用电击手套为音波蝙蝠镖充电，击晕附近的敌人。
+ui_waynetechskill_gadgets_sonicbatarang_name	技能		Sonic Batarang	音波蝙蝠镖
+ui_waynetechskill_gadgets_sonicbatarang_desc	技能		The Sonic Batarang emits a high-pitched sound, luring a nearby enemy to investigate.	音波蝙蝠镖会发出尖锐的声音，引诱附近的一名敌人前来查看。
+ui_waynetechskill_gadgets_smokeduration_name	技能		Smoke Duration	烟雾持续时间
+ui_waynetechskill_gadgets_smokeduration_desc	技能		Increases smokescreen duration.	延长烟幕的持续时间。
+ui_waynetechskill_gadgets_smokebomb_name	技能		Smoke Bomb	烟雾弹
+ui_waynetechskill_gadgets_smokebomb_desc	技能		Deploys a smokescreen for safely escaping while under fire.	释放烟幕，让你在遭到枪击时安全脱身。
+ui_waynetechskill_gadgets_remotebatarang_name	技能		Remote Batarang	遥控蝙蝠镖
+ui_waynetechskill_gadgets_quickfiregel_name	技能		Quickfire Gel	速射凝胶
+ui_waynetechskill_gadgets_quickfiregel_desc	技能		Allows Explosive Gel to be used effectively in combat.	使爆炸凝胶能在战斗中有效使用。
+ui_waynetechskill_gadgets_grapnelgun_name	技能		Grapnel Gun	抓钩枪
+ui_waynetechskill_gadgets_grapnelgun_desc	技能		Fires a Grapnel to rapidly ascend to rooftops and Vantage Points.	射出抓钩，迅速升上屋顶和制高点。
+ui_waynetechskill_gadgets_explosivegelpower_name	技能		Explosive Gel Power	爆炸凝胶威力
+ui_waynetechskill_gadgets_explosivegelpower_desc	技能		Increases Explosive Gel power, granting a larger explosion radius and increased enemy stun time.	增强爆炸凝胶的威力，扩大爆炸范围，延长敌人的眩晕时间。
+ui_waynetechskill_gadgets_explosivegel_name	技能		Explosive Gel	爆炸凝胶
+ui_waynetechskill_gadgets_explosivegel_desc	技能		A sticky explosive capable of destroying structural weaknesses and temporarily incapacitating enemies.	一种黏性炸药，能摧毁结构脆弱处，并使敌人暂时失去行动能力。
+ui_waynetechskill_gadgets_disruptorjammer_name	技能		Sabotage Jammer	破坏干扰背包
+ui_waynetechskill_gadgets_disruptorjammer_desc	技能		Disable an enemy's Jammer to regain the use of Detective Vision.	使敌人的干扰背包失灵，恢复侦探模式。
+ui_waynetechskill_gadgets_disruptorammo_name	技能		Disruptor Ammo	干扰器弹药
+ui_waynetechskill_gadgets_disruptorammo_desc	技能		Gives the Disruptor an additional charge.	使干扰器可以多用一次。
+ui_waynetechskill_gadgets_disruptor_name	技能		Disruptor	干扰器
+ui_waynetechskill_gadgets_disruptor_desc	技能		A Decoder upgrade used for disrupting enemy Assault Rifles, Shotguns and Sniper Rifles in Predator encounters.	解码器的升级，在猎手遭遇战中用来干扰敌人的突击步枪，霰弹枪和狙击步枪。
+ui_waynetechskill_gadgets_decoder_name	技能		Decoder	解码器
+ui_waynetechskill_gadgets_decoder_desc	技能		A device for hacking security consoles and gaining access to locked areas.	用来破解安保控制台，进入上锁区域的装置。
+ui_waynetechskill_gadgets_batclawslam_name	技能		Batclaw Slam	蝙蝠爪重摔
+ui_waynetechskill_gadgets_batclawslam_desc	技能		Fire at an enemy during combat, then immediately Strike to slam them into the ground.	战斗中向敌人发射，随即出拳打击，把他砸到地上。
+ui_waynetechskill_gadgets_batclawdisarm_name	技能		Batclaw Disarm	蝙蝠爪缴械
+ui_waynetechskill_gadgets_batclawdisarm_desc	技能		Surprise an armed attacker and snatch their weapon from a distance.	出其不意，从远处夺走持枪敌人的武器。
+ui_waynetechskill_gadgets_batclaw_name	技能		Batclaw	蝙蝠爪
+ui_waynetechskill_gadgets_batclaw_desc	技能		Upgrades the Grapnel Gun's claw for grabbing out-of-reach objects.	升级抓钩枪的爪钩，可抓取够不到的物品。
+ui_waynetechskill_gadgets_batarang_name	技能		Batarang	蝙蝠镖
+ui_waynetechskill_gadgets_batarang_desc	技能		Your signature weapon. Use it to stun enemies or hit distant objects.	你的标志性武器。用来击晕敌人，或击中远处的物品。
+ui_waynetechskill_combat_strikeandcombo_name	技能		Strike & Combo	打击与连击
+ui_waynetechskill_combat_strikeandcombo_desc	技能		Strike toward a distant enemy to leap into combat. Follow the indicators to chain attacks, increasing your combo score.	朝远处的敌人出拳，即可跃入战斗。按照指示标记连续攻击，提高连击数。
+ui_waynetechskill_combat_specialcombotakedown_name	技能		Special Combo Takedown	特殊技：击倒
+ui_waynetechskill_combat_specialcombotakedown_desc	技能		Immediately incapacitate an enemy with a single combo regardless of their health or weapon.	无论敌人还剩多少体力，拿着什么武器，一招即可使其失去行动能力。
+ui_waynetechskill_combat_specialcombobatswarm_name	技能		Special Combo Bat Swarm	特殊技：蝠群
+ui_waynetechskill_combat_specialcombobatswarm_desc	技能		Attack and disorient all nearby enemies with a swarm of bats.	放出蝠群攻击附近所有敌人，使他们晕头转向。
+ui_waynetechskill_combat_specialcombobatclaw_name	技能		Special Combo Batclaw	特殊技：蝙蝠爪
+ui_waynetechskill_combat_specialcombobatclaw_desc	技能		Smash an enemy into the ground with the Batclaw, knocking them out and stunning others nearby.	用蝙蝠爪把敌人砸到地上，将其击昏，并震晕附近的其他人。
+ui_waynetechskill_combat_specialcombobatarang_name	技能		Special Combo Batarang	特殊技：蝙蝠镖
+ui_waynetechskill_combat_specialcombobatarang_desc	技能		An explosive Batarang detonates on impact, knocking down enemies in the blast zone.	爆炸蝙蝠镖命中即炸，震倒爆炸范围内的敌人。
+ui_waynetechskill_combat_slidekick_name	技能		Slide Kick	滑铲踢
+ui_waynetechskill_combat_slidekick_desc	技能		Slide directly into an enemy to knock him off his feet.	直接滑向敌人，把他踢翻。
+ui_waynetechskill_combat_shockgloves_name	技能		Shock Gloves	电击手套
+ui_waynetechskill_combat_shockgloves_desc	技能		Kinetically charged combat gloves that increase strike distance and knockdown time. Activated with a x12 combo score. Special Combos deactivate them.	以动能充电的格斗手套，可增加打击距离和敌人的倒地时间。连击达到x12时启动，使用特殊技后关闭。
+ui_waynetechskill_combat_shockglovecounter_name	技能		Shock Gloves Counter	电击手套反击
+ui_waynetechskill_combat_shockglovecounter_desc	技能		Counter stun baton and shield bash attacks with this Shock Glove technique.	用这招电击手套技巧反击电击棒和盾牌猛击。
+ui_waynetechskill_combat_shockglovecapacity_name	技能		Shock Gloves Capacity	电击手套容量
+ui_waynetechskill_combat_shockglovecapacity_desc	技能		Increased Shock Glove battery capacity keeps them charged longer between strikes, making it easier to maintain your combo score.	提高电击手套的电池容量，使电量在两次打击之间维持更久，更容易保持连击。
+ui_waynetechskill_combat_redirect_name	技能		Redirect	变向
+ui_waynetechskill_combat_redirect_desc	技能		Flip over an enemy to launch your next attack. Effective against foes that cannot be attacked head on.	翻越敌人，发动下一次攻击。对无法正面攻击的敌人很有效。
+ui_waynetechskill_combat_pocketsand_name	技能		Pocket Sand	口袋沙
+ui_waynetechskill_combat_pocketsand_desc	技能		As Matches, throw sand into an enemy's face to stun them.	扮成“火柴”时，把沙子撒到敌人脸上，使其眩晕。
+ui_waynetechskill_combat_groundtakedown_name	技能		Ground Takedown	地面击倒
+ui_waynetechskill_combat_groundtakedown_desc	技能		Knock out a downed enemy. Effective in both combat and predator situations.	击昏倒地的敌人。在格斗和猎手情境中都有效。
+ui_waynetechskill_combat_evade_name	技能		Evade	闪避
+ui_waynetechskill_combat_evade_desc	技能		Reposition quickly during combat to avoid enemy attacks.	战斗中迅速改变位置，躲开敌人的攻击。
+ui_waynetechskill_combat_criticalstrikes_name	技能		Critical Strikes	精准打击
+ui_waynetechskill_combat_criticalstrikes_desc	技能		Particularly powerful Strikes increase the combo score by x2, activating Special Combos quickly.	力道特别强的打击会使连击数增加x2，更快启动特殊技。
+ui_waynetechskill_combat_counterstunbatons_name	技能		Counter Stun Batons	反击电击棒
+ui_waynetechskill_combat_countershields_name	技能		Counter Shields	反击盾牌
+ui_waynetechskill_combat_counter_name	技能		Counter	反击
+ui_waynetechskill_combat_counter_desc	技能		Catch an enemy's attack to knock them off guard. Mastery of this move is crucial to fighting effectively.	接住敌人的攻击，使其措手不及。掌握这一招是有效战斗的关键。
+ui_waynetechskill_combat_capestun_name	技能		Cape Stun	披风击晕
+ui_waynetechskill_combat_capestun_desc	技能		Stun enemies using the weighted tips of your cape.	用披风末端的配重击晕敌人。
+ui_waynetechskill_combat_bladetakedown_name	技能		Blade Dodge Takedown	刀刃闪避击倒
+ui_waynetechskill_combat_bladetakedown_desc	技能		Strike an unarmored enemy immediately after a Blade Dodge to incapacitate them.	刀刃闪避后立即打击没有护甲的敌人，使其失去行动能力。
+ui_waynetechskill_combat_bladedodge_name	技能		Blade Dodge	刀刃闪避
+ui_waynetechskill_combat_bladedodge_desc	技能		Avoid blade attacks by moving your head in the indicated direction.	按指示方向移动头部，躲开刀刃攻击。
+ui_waynetechskill_combat_beatdown_name	技能		Beat Down	猛击
+ui_waynetechskill_combat_beatdown_desc	技能		Focus a flurry of rapid blows on an enemy without knocking them down. Especially effective against armored opponents.	对一名敌人连续快速出拳而不将其打倒。对付有护甲的对手尤其有效。
+ui_waynetechskill_combat_aerialattack_name	技能		Aerial Attack	空中攻击
+ui_waynetechskill_combat_aerialattack_desc	技能		After a Redirect on a stunned enemy, attack from above to come crashing down on them.	对眩晕的敌人变向后，从上方攻击，重重砸在他们身上。
+ui_waynetechskill_category_predator	技能		Predator	猎手
+ui_waynetechskill_category_gadgets	技能		Gadgets	装备
+ui_waynetechskill_category_combat	技能		Combat	格斗
+ui_waynetechskill_category_batsuit	技能		Batsuit	蝙蝠战衣
+ui_waynetechskill_batsuit_scanandanalysis_name	技能		Scan & Analysis	扫描与分析
+ui_waynetechskill_batsuit_scanandanalysis_desc	技能		A Detective Vision feature that reveals more information about scanned objects and evidence.	侦探模式的一项功能，可显示被扫描物品和证据的更多信息。
+ui_waynetechskill_batsuit_meleearmor4_name	技能		Melee Armor 4	近战护甲4
+ui_waynetechskill_batsuit_meleearmor4_desc	技能		Increases the Batsuit's melee protection with level 4 armor.	以4级护甲提高蝙蝠战衣的近战防护。
+ui_waynetechskill_batsuit_meleearmor3_name	技能		Melee Armor 3	近战护甲3
+ui_waynetechskill_batsuit_meleearmor3_desc	技能		Increases the Batsuit's melee protection with level 3 armor.	以3级护甲提高蝙蝠战衣的近战防护。
+ui_waynetechskill_batsuit_meleearmor2_name	技能		Melee Armor 2	近战护甲2
+ui_waynetechskill_batsuit_meleearmor2_desc	技能		Increases the Batsuit's melee protection with level 2 armor.	以2级护甲提高蝙蝠战衣的近战防护。
+ui_waynetechskill_batsuit_meleearmor1_name	技能		Melee Armor 1	近战护甲1
+ui_waynetechskill_batsuit_meleearmor1_desc	技能		Provides basic protection from melee attacks.	提供对近战攻击的基本防护。
+ui_waynetechskill_batsuit_glidekick_name	技能		Glide Kick	滑翔踢
+ui_waynetechskill_batsuit_glidekick_desc	技能		When gliding or perching, most enemies in range can be targeted with a Glide Kick to knock them down.	滑翔或身处制高点时，可对范围内的大多数敌人施展滑翔踢，把他们踢倒。
+ui_waynetechskill_batsuit_glide_name	技能		Glide	滑翔
+ui_waynetechskill_batsuit_glide_desc	技能		Your cape becomes rigid, enabling you to Glide.	披风变硬展开，让你能够滑翔。
+ui_waynetechskill_batsuit_detectivevision_name	技能		Detective Vision	侦探模式
+ui_waynetechskill_batsuit_detectivevision_desc	技能		Identifies and analyzes potential threats—even through solid walls—and highlights nearby items of interest.	识别并分析潜在威胁——即使隔着实心墙壁——并标示附近的重要物品。
+ui_waynetechskill_batsuit_ballisticarmor4_name	技能		Ballistic Armor 4	防弹护甲4
+ui_waynetechskill_batsuit_ballisticarmor4_desc	技能		Increases the Batsuit's firearm protection with level 4 armor.	以4级护甲提高蝙蝠战衣的枪械防护。
+ui_waynetechskill_batsuit_ballisticarmor3_name	技能		Ballistic Armor 3	防弹护甲3
+ui_waynetechskill_batsuit_ballisticarmor3_desc	技能		Increases the Batsuit's firearm protection with level 3 armor.	以3级护甲提高蝙蝠战衣的枪械防护。
+ui_waynetechskill_batsuit_ballisticarmor2_name	技能		Ballistic Armor 2	防弹护甲2
+ui_waynetechskill_batsuit_ballisticarmor2_desc	技能		Increases the Batsuit's firearm protection with level 2 armor.	以2级护甲提高蝙蝠战衣的枪械防护。
+ui_waynetechskill_batsuit_ballisticarmor1_name	技能		Ballistic Armor 1	防弹护甲1
+ui_waynetechskill_batsuit_ballisticarmor1_desc	技能		Provides basic protection from firearms.	提供对枪械的基本防护。
+ui_waynetech_tutorialpopup_header	技能		WAYNETECH SCREEN	韦恩科技画面
+ui_waynetech_tutorialpopup_body	技能		Spend Upgrade Points on the WayneTech screen to unlock new abilities.	在韦恩科技画面中使用升级点，解锁新能力。
+ui_waynetech_earned_upgrade_singular	技能		Upgrade Point Earned	获得升级点
+ui_waynetech_earned_upgrade_plural	技能		Upgrade Points Earned	获得升级点
+ui_waynetechskill_combat_criticalstrikes_tut	技能		To perform, throw harder punches during combos.	施展方法：连击过程中更用力地出拳。
+ui_waynetechskill_combat_strikeandcombo_tut	技能		"To perform, hold <sprite name=""R_Grip""> and <sprite name=""R_Trigger""> and throw a punch."	"施展方法：按住<sprite name=""R_Grip"">和<sprite name=""R_Trigger"">并出拳。"
+ui_waynetechskill_combat_capestun_tut	技能		"To perform, hold <sprite name=""R_Trigger""> and swipe your hand forward."	"施展方法：按住<sprite name=""R_Trigger"">并向前挥手。"
+ui_waynetechskill_combat_beatdown_tut	技能		To perform, first attack with a Cape Stun and then Strike.	施展方法：先用披风击晕，再出拳打击。
+ui_waynetechskill_combat_groundtakedown_tut	技能		To perform, Strike and Combo a downed enemy.	施展方法：对倒地的敌人进行打击和连击。
+ui_waynetechskill_combat_strikeandcombo_tut_swapped	技能		"To perform, hold <sprite name=""L_Grip""> and <sprite name=""L_Trigger""> and throw a punch."	"施展方法：按住<sprite name=""L_Grip"">和<sprite name=""L_Trigger"">并出拳。"
+ui_waynetechskill_combat_capestun_tut_swapped	技能		"To perform, hold <sprite name=""L_Trigger""> and swipe your hand forward."	"施展方法：按住<sprite name=""L_Trigger"">并向前挥手。"
+ui_waynetechskill_combat_specialcombotakedown_tut	技能		"To perform, reach a combo count of 8 and press <sprite name=""B""> to prime. Then throw a Strike."	"施展方法：连击数达到8后，按<sprite name=""B"">准备。然后出拳打击。"
+ui_waynetechskill_combat_specialcombotakedown_tut_swapped	技能		"To perform, reach a combo count of 8 and press <sprite name=""Y""> to prime. Then throw a Strike."	"施展方法：连击数达到8后，按<sprite name=""Y"">准备。然后出拳打击。"
+ui_waynetechskill_combat_specialcombobatarang_tut	技能		"To perform, reach a combo count of 8 and press <sprite name=""B""> to prime. Then throw a Batarang."	"施展方法：连击数达到8后，按<sprite name=""B"">准备。然后投出蝙蝠镖。"
+ui_waynetechskill_combat_specialcombobatarang_tut_swapped	技能		"To perform, reach a combo count of 8 and press <sprite name=""Y""> to prime. Then throw a Batarang."	"施展方法：连击数达到8后，按<sprite name=""Y"">准备。然后投出蝙蝠镖。"
+ui_waynetechskill_combat_specialcombobatswarm_tut	技能		"To perform, reach a combo count of 8 and press <sprite name=""B""> to prime. Then look down and punch toward the ground."	"施展方法：连击数达到8后，按<sprite name=""B"">准备。然后低头，朝地面出拳。"
+ui_waynetechskill_combat_specialcombobatswarm_tut_swapped	技能		"To perform, reach a combo count of 8 and press <sprite name=""Y""> to prime. Then punch down toward the ground."	"施展方法：连击数达到8后，按<sprite name=""Y"">准备。然后朝地面向下出拳。"
+ui_waynetechskill_combat_specialcombobatclaw_tut	技能		"To perform, reach a combo count of 8 and press <sprite name=""B""> to prime. Then fire the Grapnel Gun at the enemy."	"施展方法：连击数达到8后，按<sprite name=""B"">准备。然后向敌人发射抓钩枪。"
+ui_waynetechskill_combat_specialcombobatclaw_tut_swapped	技能		"To perform, reach a combo count of 8 and press <sprite name=""Y""> to prime. Then fire the Grapnel Gun at the enemy."	"施展方法：连击数达到8后，按<sprite name=""Y"">准备。然后向敌人发射抓钩枪。"
+ui_waynetechskill_combat_evade_tut	技能		"To evade click <sprite name=""L_Stick""> while moving sideways or backwards."	"闪避方法：向侧面或后方移动时按下<sprite name=""L_Stick"">。"
+ui_waynetechskill_combat_evade_tut_swapped	技能		"To evade click <sprite name=""R_Stick_Press""> while moving sideways or backwards."	"闪避方法：向侧面或后方移动时按下<sprite name=""R_Stick_Press"">。"
+ui_waynetechskill_combat_slidekick_tut	技能		"To perform, click <sprite name=""L_Stick""> to Sprint then click <sprite name=""R_Stick""> to Slide."	"施展方法：按下<sprite name=""L_Stick"">冲刺，再按下<sprite name=""R_Stick"">滑铲。"
+ui_waynetechskill_combat_slidekick_tut_swapped	技能		"To perform, click <sprite name=""R_Stick""> to Sprint then click <sprite name=""L_Stick""> to Slide."	"施展方法：按下<sprite name=""R_Stick"">冲刺，再按下<sprite name=""L_Stick"">滑铲。"
+ui_waynetechskill_combat_redirect_tut	技能		"To perform, tilt <sprite name=""R_Stick_Up""> while next to an enemy."	"施展方法：在敌人身旁推动<sprite name=""R_Stick_Up"">。"
+ui_waynetechskill_combat_redirect_tut_swapped	技能		"To perform, tilt <sprite name=""L_Stick_Up""> while next to an enemy."	"施展方法：在敌人身旁推动<sprite name=""L_Stick_Up"">。"
+ui_waynetechskill_combat_aerialattack_tut	技能		To perform, first attack with a Cape Stun and then Redirect.	施展方法：先用披风击晕，再变向。
+ui_waynetechskill_combat_counter_tut	技能		To perform, reach out toward an incoming attack.	施展方法：朝袭来的攻击伸手。
+ui_waynetechskill_combat_bladedodge_tut	技能		To perform, move your head in the indicated directions.	施展方法：按指示方向移动头部。
+ui_waynetechskill_combat_bladetakedown_tut	技能		To perform, Strike the enemy immediately after a successful Blade Dodge.	施展方法：刀刃闪避成功后，立即打击敌人。
+ui_waynetechskill_predator_silenttakedown_tut	技能		To perform, release the Grip & Trigger buttons, reach out with both hands, and pull the enemy toward you.	施展方法：松开握把键和扳机键，伸出双手，把敌人拉向自己。
+ui_waynetechskill_predator_invertedtakedown_tut	技能		"To perform, tilt <sprite name=""R_Stick_Up""> to hang from a vantage point. Then reach out with both hands and pull the enemy toward you."	"施展方法：推动<sprite name=""R_Stick_Up"">，从制高点倒挂。然后伸出双手，把敌人拉向自己。"
+ui_waynetechskill_predator_invertedtakedown_tut_swapped	技能		"To perform, tilt <sprite name=""L_Stick_Up""> to hang from a vantage point. Then reach out with both hands and pull the enemy toward you."	"施展方法：推动<sprite name=""L_Stick_Up"">，从制高点倒挂。然后伸出双手，把敌人拉向自己。"
+ui_waynetechskill_predator_droptakedown_tut	技能		To perform, reach out with both hands toward an enemy below you.	施展方法：朝下方的敌人伸出双手。
+ui_waynetechskill_predator_wallgratetakedown_tut	技能		To perform, reach out with both hands toward an enemy on the other side of the grate.	施展方法：朝格栅另一侧的敌人伸出双手。
+ui_waynetechskill_predator_floorgratetakedown_tut	技能		To perform, reach out with both hands toward an enemy above you.	施展方法：朝上方的敌人伸出双手。
+ui_waynetechskill_predator_crouch_tut	技能		"To crouch click <sprite name=""R_Stick_Press"">."	"蹲下方法：按下<sprite name=""R_Stick_Press"">。"
+ui_waynetechskill_predator_crouch_tut_swapped	技能		"To crouch click <sprite name=""L_Stick"">."	"蹲下方法：按下<sprite name=""L_Stick"">。"
+ui_waynetechskill_predator_cornertakedown_tut	技能		To perform, place your hand up against the corner while crouched, then lean out and reach toward the enemy with your other hand.	施展方法：蹲着把一只手贴在墙角上，然后探出身子，用另一只手伸向敌人。
+ui_waynetechskill_batsuit_detectivevision_tut	技能		"To activate, raise your hand to your temple and tap <sprite name=""R_Trigger"">."	"启动方法：把手抬到太阳穴旁，轻按<sprite name=""R_Trigger"">。"
+ui_waynetechskill_batsuit_detectivevision_tut_swapped	技能		"To activate, raise your hand to your temple and tap <sprite name=""L_Trigger"">."	"启动方法：把手抬到太阳穴旁，轻按<sprite name=""L_Trigger"">。"
+ui_waynetechskill_batsuit_scanandanalysis_tut	技能		"To use, activate Detective Vision look at the evidence and hold <sprite name=""B""> to scan."	"使用方法：启动侦探模式，看着证据并按住<sprite name=""B"">扫描。"
+ui_waynetechskill_batsuit_scanandanalysis_tut_swapped	技能		"To use, activate Detective Vision look at the evidence and hold <sprite name=""Y""> to scan."	"使用方法：启动侦探模式，看着证据并按住<sprite name=""Y"">扫描。"
+ui_waynetechskill_batsuit_glide_tut	技能		"To perform, grab your cape at both sides with <sprite name=""L_Trigger""> and <sprite name=""R_Trigger""> then lift your arms straight upward."	"施展方法：用<sprite name=""L_Trigger"">和<sprite name=""R_Trigger"">抓住身体两侧的披风，然后双臂向正上方抬起。"
+ui_waynetechskill_batsuit_glidekick_tut	技能		"To perform, press <sprite name=""B""> when the Glide Kick prompt appears."	"施展方法：出现滑翔踢提示时，按<sprite name=""B"">。"
+ui_waynetechskill_batsuit_glidekick_tut_swapped	技能		"To perform, press <sprite name=""Y""> when the Glide Kick prompt appears."	"施展方法：出现滑翔踢提示时，按<sprite name=""Y"">。"
+ui_waynetechskill_gadgets_batarang_tut	技能		"To use, grab the Batarang from your chest with <sprite name=""R_Grip""> and throw it."	"使用方法：用<sprite name=""R_Grip"">从胸前抓取蝙蝠镖并投出。"
+ui_waynetechskill_gadgets_batarang_tut_swapped	技能		"To use, grab the Batarang from your chest with <sprite name=""L_Grip""> and throw it."	"使用方法：用<sprite name=""L_Grip"">从胸前抓取蝙蝠镖并投出。"
+ui_waynetechskill_gadgets_twinbatarang_tut	技能		"Draw a Batarang and tap <sprite name=""A""> to switch to Twin Batarang."	"拔出蝙蝠镖，轻按<sprite name=""A"">切换到双重蝙蝠镖。"
+ui_waynetechskill_gadgets_twinbatarang_tut_swapped	技能		"Draw a Batarang and tap <sprite name=""X""> to switch to Twin Batarang."	"拔出蝙蝠镖，轻按<sprite name=""X"">切换到双重蝙蝠镖。"
+ui_waynetechskill_gadgets_triplebatarang_tut	技能		"Draw a Batarang and tap <sprite name=""A""> to switch to Triple Batarang."	"拔出蝙蝠镖，轻按<sprite name=""A"">切换到三重蝙蝠镖。"
+ui_waynetechskill_gadgets_triplebatarang_tut_swapped	技能		"Draw a Batarang and tap <sprite name=""X""> to switch to Triple Batarang."	"拔出蝙蝠镖，轻按<sprite name=""X"">切换到三重蝙蝠镖。"
+ui_waynetechskill_gadgets_sonicbatarang_tut	技能		"Draw a Batarang and tap <sprite name=""A""> to switch to Sonic Batarang."	"拔出蝙蝠镖，轻按<sprite name=""A"">切换到音波蝙蝠镖。"
+ui_waynetechskill_gadgets_sonicbatarang_tut_swapped	技能		"Draw a Batarang and tap <sprite name=""X""> to switch to Sonic Batarang."	"拔出蝙蝠镖，轻按<sprite name=""X"">切换到音波蝙蝠镖。"
+ui_waynetechskill_gadgets_smokebomb_tut	技能		"To use, grab the Smoke Bomb from your left underarm holster with <sprite name=""R_Grip""> and throw it."	"使用方法：用<sprite name=""R_Grip"">从左前臂下方的枪套抓取烟雾弹并投出。"
+ui_waynetechskill_gadgets_smokebomb_tut_swapped	技能		"To use, grab the Smoke Bomb from your right underarm holster with <sprite name=""L_Grip""> and throw it."	"使用方法：用<sprite name=""L_Grip"">从右前臂下方的枪套抓取烟雾弹并投出。"
+ui_waynetechskill_gadgets_grapnelgun_tut	技能		"To use, press <sprite name=""A""> while a Grapnel reticle is on screen."	"使用方法：画面上出现抓钩准星时，按<sprite name=""A"">。"
+ui_waynetechskill_gadgets_grapnelgun_tut_swapped	技能		"To use, press <sprite name=""X""> while a Grapnel reticle is on screen."	"使用方法：画面上出现抓钩准星时，按<sprite name=""X"">。"
+ui_waynetechskill_gadgets_batclawslam_tut	技能		To perform, fire the Grapnel Gun at an enemy and yank backward.	施展方法：向敌人发射抓钩枪，然后向后猛拉。
+ui_waynetechskill_gadgets_batclawdisarm_tut	技能		To perform, fire the Grapnel Gun at an enemy's firearm and yank backward.	施展方法：向敌人的枪械发射抓钩枪，然后向后猛拉。
+ui_waynetechskill_gadgets_explosivegel_tut	技能		"To use, draw the gadget from your right belt holster aim and fire with <sprite name=""R_Trigger""> then click <sprite name=""A""> to detonate."	"使用方法：从腰带右侧枪套拔出装备，瞄准并用<sprite name=""R_Trigger"">发射，再按<sprite name=""A"">引爆。"
+ui_waynetechskill_gadgets_explosivegel_tut_swapped	技能		"To use, draw the gadget from your left belt holster aim and fire with <sprite name=""L_Trigger""> then click <sprite name=""X""> to detonate."	"使用方法：从腰带左侧枪套拔出装备，瞄准并用<sprite name=""L_Trigger"">发射，再按<sprite name=""X"">引爆。"
+ui_waynetechskill_gadgets_decoder_tut	技能		To use, draw the gadget from your left belt holster aim it at an electronic lock and complete the hacking sequence.	使用方法：从腰带左侧枪套拔出装备，对准电子锁，完成破解流程。
+ui_waynetechskill_gadgets_decoder_tut_swapped	技能		To use, draw the gadget from your right belt holster aim it at an electronic lock and complete the hacking sequence.	使用方法：从腰带右侧枪套拔出装备，对准电子锁，完成破解流程。
+ui_waynetechskill_gadgets_disruptor_tut	技能		To use, aim the Decoder at an enemy's firearm and complete the hacking sequence.	使用方法：用解码器对准敌人的枪械，完成破解流程。
+ui_waynetechskill_gadgets_disruptorjammer_tut	技能		To use, aim the Decoder at an enemy's Jammer and complete the hacking sequence.	使用方法：用解码器对准敌人的干扰背包，完成破解流程。
+ui_waynetechskill_category_batsuitversion	技能		Batsuit V3.72	蝙蝠战衣V3.72

@@ -1,0 +1,294 @@
+id	scene	speaker	en	zh
+FRONTEND/DeathTips/Anarky1	FRONTEND/DeathTips		Anarky throws Molotov Cocktails into the fight from the balcony! Stay on the move to avoid being hit.	安纳奇会从阳台上朝战场扔燃烧瓶！不断移动，避免被击中。
+FRONTEND/DeathTips/Anarky2	FRONTEND/DeathTips		Anarky wields a Stun Baton in combat which cannot be countered and will inflict damage if attacked directly. Use evade to jump over him and then attack from behind.	安纳奇战斗时手持电击棒，他的攻击无法反击，直接攻击他会受到伤害。用闪避从他头上跃过，再从背后攻击。
+FRONTEND/DeathTips/AnarkyBombTimer	FRONTEND/DeathTips		Disable the explosive device at the Anarky bomb location before the timer runs out.	在倒计时结束前，解除安纳奇炸弹地点的爆炸装置。
+FRONTEND/DeathTips/ArmoredEnforcer1	FRONTEND/DeathTips		The Armored Enforcer blocks all normal strikes until his armor is removed.	卸下护甲之前，重甲壮汉能挡住所有普通打击。
+FRONTEND/DeathTips/ArmoredEnforcer2	FRONTEND/DeathTips		Use the Ultra Stun Beatdown to remove the Armored Enforcer's armor. To perform an Ultra Stun, use Cape Stun three times in a row.	用强力击晕猛击卸下重甲壮汉的护甲。连续使用三次披风击晕，即可施展强力击晕。
+FRONTEND/DeathTips/Armoured_Thugs1	FRONTEND/DeathTips		Armored Thugs are invulnerable to most attacks. Cape Stun, then use the Beatdown move to unleash a flurry of blows to take them out.	有护甲的混混不怕大多数攻击。先披风击晕，再用猛击打出一连串重拳，解决他们。
+FRONTEND/DeathTips/Armoured_thugs2	FRONTEND/DeathTips		Armored Thugs cannot be taken down silently. Use combat attacks, gadget traps or other takedowns to defeat them.	有护甲的混混无法无声击倒。用格斗攻击、装备陷阱或其他击倒招式打败他们。
+FRONTEND/DeathTips/AutomatedTurret	FRONTEND/DeathTips		Automated Turrets can be disabled with the Disruptor.	自动炮台可以用干扰器使其失效。
+FRONTEND/DeathTips/Bane1_1	FRONTEND/DeathTips		When Bane is in his venom state his attacks cannot be countered and he immune to normal strikes. Use the ultra stun beatdown to damage his venom pack and return him to his normal state.	贝恩处于毒液状态时，他的攻击无法反击，他也不怕普通打击。用强力击晕猛击破坏他的毒液背包，让他恢复正常状态。
+FRONTEND/DeathTips/Bane1_2	FRONTEND/DeathTips		Shock Glove strikes will harm Bane even when he is in his venom state.	即使贝恩处于毒液状态，电击手套的打击也能伤到他。
+FRONTEND/DeathTips/Bane2_1	FRONTEND/DeathTips		Use evasive moves to avoid Bane during his venom rage mode.	贝恩处于毒液狂暴模式时，用闪避动作躲开他。
+FRONTEND/DeathTips/Bane2_2	FRONTEND/DeathTips		Only Shock Glove strikes or an Ultra Stun Beatdown will damage Bane's venom pack.	只有电击手套的打击或强力击晕猛击，才能破坏贝恩的毒液背包。
+FRONTEND/DeathTips/Bane3_1	FRONTEND/DeathTips		Under the effects of TN-1 Bane is immune to all normal attacks. Use takedowns to wear him out.	在TN-1的作用下，贝恩不怕任何普通攻击。用击倒消耗他。
+FRONTEND/DeathTips/Bane3_2	FRONTEND/DeathTips		Use the Smoke Pellet or Glue Grenade to slow Bane down, buying time to break pursuit and hide.	用烟雾弹或粘胶弹拖慢贝恩，争取时间甩掉他并躲起来。
+FRONTEND/DeathTips/Bomb_Timer_Tip	FRONTEND/DeathTips		The bomb has exploded. Hack faster to beat the timer.	炸弹爆炸了。破解得再快一点，赶在倒计时之前。
+FRONTEND/DeathTips/Copperhead1	FRONTEND/DeathTips		Use Explosive Gel or the Concussion Detonator to distinguish the real Copperhead from the illusory duplicates.	用爆炸凝胶或震荡雷管，分辨出真正的铜头蛇和幻影分身。
+FRONTEND/DeathTips/Copperhead2	FRONTEND/DeathTips		Use evade to avoid Copperhead's dash attack. Watch for the flash that precedes it.	用闪避躲开铜头蛇的冲刺攻击。留意她冲刺之前的闪光。
+FRONTEND/DeathTips/CryptoBomb1	FRONTEND/DeathTips		Complete all three passcodes before the timer runs out to disarm the bomb.	在倒计时结束前完成全部三个密码，拆除炸弹。
+FRONTEND/DeathTips/Deadshot1	FRONTEND/DeathTips		Avoid Deadshot's laser sight. He can bounce his shots off multiple surfaces to strike his target.	避开死亡射手的激光瞄准器。他能让子弹在多个表面弹射，击中目标。
+FRONTEND/DeathTips/Deadshot2	FRONTEND/DeathTips		Deadshot is an armored enemy and therefore immune to Silent Takedowns. Any takedown performed will make noise. Escape after each one.	死亡射手有护甲，所以无法无声击倒。对他施展任何击倒都会发出声响。每次击倒后都要脱身。
+FRONTEND/DeathTips/Deathstroke1	FRONTEND/DeathTips		Countering too soon against Deathstroke's counterattacks will fail your counter. Watch carefully for your opening.	面对丧钟的反击，反击得太早就会失败。仔细观察，等待破绽。
+FRONTEND/DeathTips/Deathstroke2	FRONTEND/DeathTips		Use the Batclaw Quickfire to interrupt Deathstroke when he shoots.	丧钟射击时，用速射蝙蝠爪打断他。
+FRONTEND/DeathTips/ElectricSurfaces	FRONTEND/DeathTips		Contact with electrified surfaces will cause damage. Evade quickly to avoid prolonged contact.	接触通电的表面会受到伤害。迅速闪避，避免长时间接触。
+FRONTEND/DeathTips/Enforcer1	FRONTEND/DeathTips		The Enforcer's attacks cannot be countered. When the red warning prompts appear over the Enforcer's head use evade to avoid his attacks.	壮汉的攻击无法反击。壮汉头上出现红色警告提示时，用闪避躲开他的攻击。
+FRONTEND/DeathTips/Fallen	FRONTEND/DeathTips		When falling, use the Grapple to recover to a ledge.	坠落时，用抓钩枪勾住边缘自救。
+FRONTEND/DeathTips/FireDamage	FRONTEND/DeathTips		Contact with fire will cause damage. Evade to avoid prolonged exposure.	接触火焰会受到伤害。用闪避避免长时间接触。
+FRONTEND/DeathTips/Firefly1	FRONTEND/DeathTips		Use Batarang Quickfire to attack Firefly when he is not moving.	萤火虫停住不动时，用速射蝙蝠镖攻击他。
+FRONTEND/DeathTips/Firefly2	FRONTEND/DeathTips		Use Glue Grenade Quickfire to immobilize Firefly in mid-air for a short time.	用速射粘胶弹，让萤火虫短时间定在半空中。
+FRONTEND/DeathTips/GargoyleExplode	FRONTEND/DeathTips		Avoid using the booby-trapped gargoyles unless absolutely necessary for a quick escape.	除非急需脱身，否则别用装有诡雷的石像鬼。
+FRONTEND/DeathTips/General1	FRONTEND/DeathTips		Use Vantage Points and Detective Vision to survey the area and plan your attack.	利用制高点和侦探模式观察周围，计划你的进攻。
+FRONTEND/DeathTips/General2	FRONTEND/DeathTips		Isolate vulnerable enemies and silently pick them off one by one.	孤立容易下手的敌人，把他们一个个无声解决。
+FRONTEND/DeathTips/General4	FRONTEND/DeathTips		If detected, grapple up and swing quickly between vantage points to escape.	如果被发现，就用抓钩上去，在制高点之间快速摆荡脱身。
+FRONTEND/DeathTips/General_combat1	FRONTEND/DeathTips		Use Counter to deal with incoming attacks.	用反击应付袭来的攻击。
+FRONTEND/DeathTips/General_combat2	FRONTEND/DeathTips		If surrounded, use Evade to escape.	如果被包围，就用闪避脱身。
+FRONTEND/DeathTips/Gun_locker	FRONTEND/DeathTips		Listen for weapon storage alarms and prioritize enemies trying to access them.	留意武器柜的警报声，优先解决想去开柜的敌人。
+FRONTEND/DeathTips/Gun_thug	FRONTEND/DeathTips		Use Detective Vision to identify armed enemies and prioritize before engaging in combat.	开战之前，先用侦探模式找出持枪敌人，优先对付。
+FRONTEND/DeathTips/Heartbeat_monitors	FRONTEND/DeathTips		The heartbeat monitors worn by most armed thugs will alert other enemies to your location after a Silent Takedown. Keep on the move to avoid detection.	大多数持枪混混佩戴的心率监测器，会在无声击倒后让其他敌人察觉你的位置。不断移动，避免被发现。
+FRONTEND/DeathTips/Hostage_executed	FRONTEND/DeathTips		You were seen by the hostage taker and the hostage was killed. Take down the hostage taker from behind to avoid being spotted.	你被劫持者看见，人质被杀了。从背后击倒劫持者，避免被发现。
+FRONTEND/DeathTips/Jammer_thugs	FRONTEND/DeathTips		Neutralize the thug with the Signal Jammer backpack first to unscramble Detective Vision and reveal the location of the remaining thugs in the room.	先解决背着信号干扰背包的混混，恢复侦探模式，看出房间里其余混混的位置。
+FRONTEND/DeathTips/JokerPuzzle1	FRONTEND/DeathTips		Watch the sequence of lights carefully and hit the switches with your Batarang in the same order.	仔细观察灯亮的顺序，再用蝙蝠镖按同样的顺序击中开关。
+FRONTEND/DeathTips/JokerPuzzleTimed	FRONTEND/DeathTips		Hit each switch with a Batarang when they are lit by the spotlight.	开关被聚光灯照亮时，用蝙蝠镖逐个击中。
+FRONTEND/DeathTips/KillerCroc1	FRONTEND/DeathTips		Killer Croc's attacks cannot be countered. When you see the red warning prompts over Killer Croc's head use evade to avoid taking damage.	杀手鳄的攻击无法反击。看到杀手鳄头上出现红色警告提示时，用闪避避免受伤。
+FRONTEND/DeathTips/KillerCroc2	FRONTEND/DeathTips		Use the Cape Stun Beatdown to overcome Killer Croc's armored hide. You can then attack with a beatdown to damage him.	用披风击晕猛击对付杀手鳄铠甲般的皮肤。然后就能用猛击伤到他。
+FRONTEND/DeathTips/Knife	FRONTEND/DeathTips		Enemies with knives or bottles can attack with multiple swipes in a short space of time. Use the Blade Dodge to avoid these attacks.	拿刀或酒瓶的敌人能在短时间内连续挥砍。用刀刃闪避躲开这些攻击。
+FRONTEND/DeathTips/MartialArtist1	FRONTEND/DeathTips		Tap the Counter button twice to defend against the Martial Artist Dual Attack. Watch for the distinct windmill motion they make with their arms to start their Dual Attack.	按两下反击键，挡住武术家的双重攻击。他们开始双重攻击时，手臂会像风车一样转动，留意这个明显的动作。
+FRONTEND/DeathTips/MartialArtist2	FRONTEND/DeathTips		Be prepared to counter the Martial Artist's counterattacks.	做好准备，反击武术家的反击。
+FRONTEND/DeathTips/Mine_layer_thugs	FRONTEND/DeathTips		Mines are synced up to the enemy armbands which make them harmless to them but deadly to you. Plan your route to avoid these or upgrade your gadgets to utilize them for your own strategies.	地雷跟敌人的臂带同步，对他们无害，对你却是致命的。规划路线避开它们，或者升级装备，把它们用在自己的战术里。
+FRONTEND/DeathTips/Ninja	FRONTEND/DeathTips		Ninjas can attack with multiple swipes of their sword in a short space of time. Use the Blade Dodge to avoid these attacks.	忍者能在短时间内用刀连续挥砍多次。用刀刃闪避躲开这些攻击。
+FRONTEND/DeathTips/Projectiles	FRONTEND/DeathTips		Use Counter to catch incoming projectiles and direct them back at enemies.	用反击接住飞来的投掷物，再扔回去打敌人。
+FRONTEND/DeathTips/Shield_Thug	FRONTEND/DeathTips		Thugs using shields can stop most attacks. Use the Aerial Attack move to bypass their defenses.	拿盾牌的混混能挡住大多数攻击。用空中攻击绕过他们的防御。
+FRONTEND/DeathTips/ShotgunThug1	FRONTEND/DeathTips		Shotguns do a lot of damage when close up! Use a gadget to stun them at range, or sneak in close for a Silent Takedown.	霰弹枪近距离伤害很大！用装备在远处击晕他们，或者悄悄靠近，施展无声击倒。
+FRONTEND/DeathTips/Shiva1	FRONTEND/DeathTips		Shiva's fighting style will change through the fight. Be prepared to adapt your fighting style as well.	西瓦的战斗风格会在战斗中不断变化。你也要准备好调整自己的战斗风格。
+FRONTEND/DeathTips/Simultaneous_Attacks	FRONTEND/DeathTips		If multiple enemies attack at the same time, tap the Counter button multiple times to defend against them.	如果多名敌人同时攻击，就多按几下反击键来抵挡。
+FRONTEND/DeathTips/Sniper_thugs	FRONTEND/DeathTips		Sniper thugs are equipped with long range night vision allowing them to see you across large distances. Keep track of the distinctive laser targeting beam and stay out of their view.	狙击手混混配有远程夜视装备，很远就能看见你。留意醒目的激光瞄准线，别进入他们的视野。
+FRONTEND/DeathTips/Sniper_thugs_in_overworld	FRONTEND/DeathTips		Sniper thugs are equipped with long range night vision allowing them to see across large distances. Keep track of their distinctive laser targeting beams and stay out of their sight.	狙击手混混配有远程夜视装备，能看得很远。留意他们醒目的激光瞄准线，别进入他们的视野。
+FRONTEND/DeathTips/SteamJet_NoGlue	FRONTEND/DeathTips		Contact with venting steam will cause damage. Try to time your movements or reroute the steam to pass safely.	接触喷出的蒸汽会受到伤害。看准时机行动，或者改变蒸汽的走向，才能安全通过。
+FRONTEND/DeathTips/SteamJet_WithGlue	FRONTEND/DeathTips		Stop steam vents with the Glue Grenade to prevent them from blocking your passage.	用粘胶弹堵住蒸汽喷口，别让蒸汽挡住你的去路。
+FRONTEND/DeathTips/Stun_Stick	FRONTEND/DeathTips		Enemies with Stun Batons will inflict damage if attacked directly and cannot be countered. Use evade to jump over them and then attack from behind.	直接攻击拿电击棒的敌人会受到伤害，他们的攻击也无法反击。用闪避从他们头上跃过，再从背后攻击。
+FRONTEND/DeathTips/Thermal_vision_thugs	FRONTEND/DeathTips		Thugs equipped with thermal vision goggles can locate you when on Vantage Points but need to get close to scan them. Be sure to track their movement carefully.	配有热成像护目镜的混混能发现制高点上的你，但必须靠近才能扫描。仔细留意他们的动向。
+FRONTEND/DeathTips/VenomUser1	FRONTEND/DeathTips		The Venom User is a powerful enemy using a simple version of Bane's venom pack. Their powerful grab attack cannot be countered. Evade over them to avoid being grabbed.	毒液打手是强大的敌人，使用简易版的贝恩毒液背包。他们强力的擒抱攻击无法反击。用闪避从他们头上跃过，避免被抓住。
+FRONTEND/DeathTips/VenomUser2	FRONTEND/DeathTips		The Venom User is tough and able to shake off normal strikes. Use your Cape Stun and Beatdown to destroy their venom supply.	毒液打手很耐打，不怕普通打击。用披风击晕和猛击，毁掉他们的毒液供给。
+FRONTEND/DeathTips/Freeze1_4#2	FRONTEND/DeathTips		Enemies will close on in your position when you're frozen. Break out quickly to avoid getting damage.	你被冻住时，敌人会向你逼近。尽快挣脱，避免受到伤害。
+FRONTEND/DeathTips/Freeze2_5#2	FRONTEND/DeathTips		Enemies will close on in your position when you're frozen. Break out quickly to avoid getting damage.	你被冻住时，敌人会向你逼近。尽快挣脱，避免受到伤害。
+FRONTEND/Fail_Screen/Failed	FRONTEND/Fail_Screen		Objective Failed	目标失败
+FRONTEND/Fail_Screen/Hostage_fail	FRONTEND/Fail_Screen		The hostage taker saw you and killed the hostage.	劫持者看见了你，杀死了人质。
+FRONTEND/LoadBmSTip/1	FRONTEND/LoadBmSTip		Use the Quickfire Batarang to unleash up to 3 Batarangs when in combat without losing your combo.	战斗中使用速射蝙蝠镖，可以掷出最多3枚蝙蝠镖，而且不会中断连击。
+FRONTEND/LoadBmSTip/2	FRONTEND/LoadBmSTip		Use the Map System screen to view your main objective at any time.	随时可以在地图系统画面查看主要目标。
+FRONTEND/LoadBmSTip/3	FRONTEND/LoadBmSTip		When stuck, use Detective Vision to search the environment for clues on how to progress.	卡住的时候，用侦探模式在周围寻找前进的线索。
+FRONTEND/LoadBmSTip/4	FRONTEND/LoadBmSTip		Unlock Combat and Predator challenges by progressing through the main story.	推进主线剧情，解锁格斗和猎手挑战。
+FRONTEND/LoadBmSTip/5	FRONTEND/LoadBmSTip		Access the Batcave's Challenge Modes to improve your Combat and Predator skills. Time spent there also gains XP.	使用蝙蝠洞里的挑战模式，提升你的格斗和猎手技巧。在那里花的时间也能获得经验值。
+FRONTEND/LoadBmSTip/6	FRONTEND/LoadBmSTip		Use the Quickfire feature to instantly unleash gadgets. This is especially useful in combat situations where time is at a premium.	用速射功能立即使用装备。在分秒必争的战斗中特别有用。
+FRONTEND/LoadBmSTip/7	FRONTEND/LoadBmSTip		The Batclaw Slam does twice the damage of a normal strike making it a very effective way to initiate combat.	蝙蝠爪重摔的伤害是普通打击的两倍，用来开战非常有效。
+FRONTEND/LoadBmSTip/8	FRONTEND/LoadBmSTip		Use the WayneTech screen to learn about Batman's arsenal of moves and to activate dynamic tutorials for more complex actions.	在韦恩科技画面中了解蝙蝠侠的各种招式，并可为较复杂的动作开启动态教程。
+FRONTEND/LoadBmSTip/9	FRONTEND/LoadBmSTip		When gliding, alternate between Dive Bomb and a steady climb to cover great distances very quickly.	滑翔时，交替使用俯冲和平稳爬升，可以很快飞过很远的距离。
+FRONTEND/LoadBmSTip/10	FRONTEND/LoadBmSTip		Maximize your combo in combat by seamlessly moving from one target to another without missing a strike.	从一个目标流畅地转向下一个目标，不要打空，就能打出最高连击。
+FRONTEND/LoadBmSTip/11	FRONTEND/LoadBmSTip		Improve your combat grade and earn XP bonuses in combat by chaining together large combos or by using a variety of different moves in one combo.	在战斗中打出高连击，或在一次连击中使用多种不同的招式，都能提高格斗评级，并获得经验值奖励。
+FRONTEND/LoadBmSTip/12	FRONTEND/LoadBmSTip		Isolate armed enemies and take them out silently to avoid attracting attention.	孤立持枪敌人，将其无声解决，以免引起注意。
+FRONTEND/LoadBmSTip/13	FRONTEND/LoadBmSTip		Use the Evade move to reduce damage when under fire.	遭到射击时，用闪避减少伤害。
+FRONTEND/LoadBmSTip/14	FRONTEND/LoadBmSTip		Earn XP to regain health and upgrade to the latest WayneTech technology.	获得经验值，可以恢复生命值，并升级到最新的韦恩科技。
+FRONTEND/LoadBmSTip/15	FRONTEND/LoadBmSTip		Be sure to explore every corner of Gotham City as there are stories to uncover in even the most unexpected places.	别忘了探索哥谭市的每个角落，最意想不到的地方也藏着故事。
+FRONTEND/LoadBmSTip/16	FRONTEND/LoadBmSTip		Create Custom Waypoints on the Map System screen to help navigate Gotham City.	在地图系统画面设置自定义路径点，方便在哥谭市里找路。
+FRONTEND/LoadBmSTip/17	FRONTEND/LoadBmSTip		Collect Enigma Datapacks and destroy Enigma Relays to earn additional XP and upgrade your equipment even faster.	收集英格玛数据包，摧毁英格玛中继器，可以获得额外经验值，更快升级装备。
+FRONTEND/LoadBmSTip/18	FRONTEND/LoadBmSTip		Use the Most Wanted screen to track down various at-large criminals in Gotham City. Earn XP and special upgrades by apprehending them.	用最高通缉画面追踪哥谭市的各个在逃罪犯。抓捕他们，可以获得经验值和特殊升级。
+FRONTEND/LoadBmSTip/19	FRONTEND/LoadBmSTip		Talk to Alfred in the Batcave to hear his wisdom and earn XP.	在蝙蝠洞与阿尔弗雷德交谈，听听他的智慧之言，并获得经验值。
+FRONTEND/LoadBmSTip/20	FRONTEND/LoadBmSTip		Unlock Enigma Towers to gain access to more fast travel Batwing destinations around Gotham City.	解锁英格玛通讯塔，蝙蝠战机就能快速移动到哥谭市更多地点。
+FRONTEND/LoadBmSTip/21	FRONTEND/LoadBmSTip		Stop Crimes in Progress to earn XP rewards.	阻止正在发生的罪案，获得经验值奖励。
+FRONTEND/LoadBmSTip/22	FRONTEND/LoadBmSTip		Anarky has tagged corporate landmarks around the city with his symbol. Scan these tags to learn more about his cause.	安纳奇在城里各处的企业地标上喷了自己的标志。扫描这些涂鸦，进一步了解他的事业。
+FRONTEND/LoadBmSTip/23	FRONTEND/LoadBmSTip		Use the Dark Knight System screen to view your current challenges. Complete these challenges to earn XP and become the Dark Knight!	在黑暗骑士系统画面查看当前的挑战。完成这些挑战，获得经验值，成为黑暗骑士！
+FRONTEND/LoadBmSTip/24	FRONTEND/LoadBmSTip		Use the Casefile Report screen to track the casefiles you can solve around the city.	在案件报告画面，追踪城里可以侦破的案件。
+FRONTEND/LoadBmSTip/25	FRONTEND/LoadBmSTip		Shock Glove strikes cannot be blocked. This makes them very effective against enemies with armor, shields and batons.	电击手套的打击无法格挡。对付有护甲、盾牌和警棍的敌人非常有效。
+FRONTEND/LoadBmSTip/26	FRONTEND/LoadBmSTip		Use the Remote Claw to pull objects into enemies to gain an advantage before you engage them in combat.	开战之前，先用遥控爪把物体拉到敌人身上，抢占优势。
+FRONTEND/LoadBmSTip/27	FRONTEND/LoadBmSTip		Use the Disruptor to disable firearms and other devices. It's especially useful when engaging snipers.	用干扰器让枪械和其他装置失效。对付狙击手时特别有用。
+FRONTEND/LoadBmSTip/28	FRONTEND/LoadBmSTip		Use the Concussion Detonator to confuse enemies causing them to attack blindly for a few seconds.	用震荡雷管让敌人晕头转向，在几秒钟内胡乱攻击。
+FRONTEND/LoadCh1Tip/1	FRONTEND/LoadCh1Tip		Use the Quickfire Batarang to unleash up to 3 Batarangs when in combat without losing your combo.	战斗中使用速射蝙蝠镖，可以掷出最多3枚蝙蝠镖，而且不会中断连击。
+FRONTEND/LoadCh1Tip/2	FRONTEND/LoadCh1Tip		Use the Map System screen to view your main objective at any time.	随时可以在地图系统画面查看主要目标。
+FRONTEND/LoadCh1Tip/3	FRONTEND/LoadCh1Tip		When stuck, use Detective Vision to search the environment for clues on how to progress.	卡住的时候，用侦探模式在周围寻找前进的线索。
+FRONTEND/LoadCh1Tip/4	FRONTEND/LoadCh1Tip		Unlock Combat and Predator challenges by progressing through the main story.	推进主线剧情，解锁格斗和猎手挑战。
+FRONTEND/LoadCh1Tip/5	FRONTEND/LoadCh1Tip		Use the Quickfire feature to instantly unleash gadgets. This is especially useful in combat situations where time is at a premium.	用速射功能立即使用装备。在分秒必争的战斗中特别有用。
+FRONTEND/LoadCh1Tip/6	FRONTEND/LoadCh1Tip		The Batclaw Slam does twice the damage of a normal strike making it a very effective way to initiate combat.	蝙蝠爪重摔的伤害是普通打击的两倍，用来开战非常有效。
+FRONTEND/LoadCh1Tip/7	FRONTEND/LoadCh1Tip		Use the WayneTech screen to learn about Batman's arsenal of moves and to activate dynamic tutorials for more complex actions.	在韦恩科技画面中了解蝙蝠侠的各种招式，并可为较复杂的动作开启动态教程。
+FRONTEND/LoadCh1Tip/8	FRONTEND/LoadCh1Tip		Maximize your combo in combat by seamlessly moving from one target to another without missing a strike.	从一个目标流畅地转向下一个目标，不要打空，就能打出最高连击。
+FRONTEND/LoadCh1Tip/9	FRONTEND/LoadCh1Tip		Improve your combat grade and earn XP bonuses in combat by chaining together large combos or by using a variety of different moves in one combo.	在战斗中打出高连击，或在一次连击中使用多种不同的招式，都能提高格斗评级，并获得经验值奖励。
+FRONTEND/LoadCh1Tip/10	FRONTEND/LoadCh1Tip		Use the Evade move to reduce damage when under fire.	遭到射击时，用闪避减少伤害。
+FRONTEND/LoadCh2Tip/1	FRONTEND/LoadCh2Tip		Use the Quickfire Batarang to unleash up to 3 Batarangs when in combat without losing your combo.	战斗中使用速射蝙蝠镖，可以掷出最多3枚蝙蝠镖，而且不会中断连击。
+FRONTEND/LoadCh2Tip/2	FRONTEND/LoadCh2Tip		Use the Map System screen to view your main objective at any time.	随时可以在地图系统画面查看主要目标。
+FRONTEND/LoadCh2Tip/3	FRONTEND/LoadCh2Tip		When stuck, use Detective Vision to search the environment for clues on how to progress.	卡住的时候，用侦探模式在周围寻找前进的线索。
+FRONTEND/LoadCh2Tip/4	FRONTEND/LoadCh2Tip		Unlock Combat and Predator challenges by progressing through the main story.	推进主线剧情，解锁格斗和猎手挑战。
+FRONTEND/LoadCh2Tip/5	FRONTEND/LoadCh2Tip		Access the Batcave's Challenge Modes to improve your Combat and Predator skills. Time spent there also gains XP.	使用蝙蝠洞里的挑战模式，提升你的格斗和猎手技巧。在那里花的时间也能获得经验值。
+FRONTEND/LoadCh2Tip/6	FRONTEND/LoadCh2Tip		Use the Quickfire feature to instantly unleash gadgets. This is especially useful in combat situations where time is at a premium.	用速射功能立即使用装备。在分秒必争的战斗中特别有用。
+FRONTEND/LoadCh2Tip/7	FRONTEND/LoadCh2Tip		The Batclaw Slam does twice the damage of a normal strike making it a very effective way to initiate combat.	蝙蝠爪重摔的伤害是普通打击的两倍，用来开战非常有效。
+FRONTEND/LoadCh2Tip/8	FRONTEND/LoadCh2Tip		Use the WayneTech screen to learn about Batman's arsenal of moves and to activate dynamic tutorials for more complex actions.	在韦恩科技画面中了解蝙蝠侠的各种招式，并可为较复杂的动作开启动态教程。
+FRONTEND/LoadCh2Tip/9	FRONTEND/LoadCh2Tip		When gliding, alternate between Dive Bomb and a steady climb to cover great distances very quickly.	滑翔时，交替使用俯冲和平稳爬升，可以很快飞过很远的距离。
+FRONTEND/LoadCh2Tip/10	FRONTEND/LoadCh2Tip		Maximize your combo in combat by seamlessly moving from one target to another without missing a strike.	从一个目标流畅地转向下一个目标，不要打空，就能打出最高连击。
+FRONTEND/LoadCh2Tip/11	FRONTEND/LoadCh2Tip		Improve your combat grade and earn XP bonuses in combat by chaining together large combos or by using a variety of different moves in one combo.	在战斗中打出高连击，或在一次连击中使用多种不同的招式，都能提高格斗评级，并获得经验值奖励。
+FRONTEND/LoadCh2Tip/12	FRONTEND/LoadCh2Tip		Isolate armed enemies and take them out silently to avoid attracting attention.	孤立持枪敌人，将其无声解决，以免引起注意。
+FRONTEND/LoadCh2Tip/13	FRONTEND/LoadCh2Tip		Use the Evade move to reduce damage when under fire.	遭到射击时，用闪避减少伤害。
+FRONTEND/LoadCh2Tip/14	FRONTEND/LoadCh2Tip		Earn XP to regain health and upgrade to the latest WayneTech technology.	获得经验值，可以恢复生命值，并升级到最新的韦恩科技。
+FRONTEND/LoadCh2Tip/15	FRONTEND/LoadCh2Tip		Be sure to explore every corner of Gotham City as there are stories to uncover in even the most unexpected places.	别忘了探索哥谭市的每个角落，最意想不到的地方也藏着故事。
+FRONTEND/LoadCh2Tip/16	FRONTEND/LoadCh2Tip		Create Custom Waypoints on the Map System screen to help navigate Gotham City.	在地图系统画面设置自定义路径点，方便在哥谭市里找路。
+FRONTEND/LoadCh2Tip/17	FRONTEND/LoadCh2Tip		Collect Enigma Datapacks and destroy Enigma Relays to earn additional XP and upgrade your equipment even faster.	收集英格玛数据包，摧毁英格玛中继器，可以获得额外经验值，更快升级装备。
+FRONTEND/LoadCh2Tip/18	FRONTEND/LoadCh2Tip		Use the Most Wanted screen to track down various at-large criminals in Gotham City. Earn XP and special upgrades by apprehending them.	用最高通缉画面追踪哥谭市的各个在逃罪犯。抓捕他们，可以获得经验值和特殊升级。
+FRONTEND/LoadCh2Tip/19	FRONTEND/LoadCh2Tip		Talk to Alfred in the Batcave to hear his wisdom and earn XP.	在蝙蝠洞与阿尔弗雷德交谈，听听他的智慧之言，并获得经验值。
+FRONTEND/LoadCh2Tip/20	FRONTEND/LoadCh2Tip		Unlock Enigma Towers to gain access to more fast travel Batwing destinations around Gotham City.	解锁英格玛通讯塔，蝙蝠战机就能快速移动到哥谭市更多地点。
+FRONTEND/LoadCh2Tip/21	FRONTEND/LoadCh2Tip		Stop Crimes in Progress to earn XP rewards.	阻止正在发生的罪案，获得经验值奖励。
+FRONTEND/LoadCh2Tip/22	FRONTEND/LoadCh2Tip		Use the Dark Knight System screen to view your current challenges. Complete these challenges to earn XP and become the Dark Knight!	在黑暗骑士系统画面查看当前的挑战。完成这些挑战，获得经验值，成为黑暗骑士！
+FRONTEND/LoadCh3Tip/1	FRONTEND/LoadCh3Tip		Use the Quickfire Batarang to unleash up to 3 Batarangs when in combat without losing your combo.	战斗中使用速射蝙蝠镖，可以掷出最多3枚蝙蝠镖，而且不会中断连击。
+FRONTEND/LoadCh3Tip/2	FRONTEND/LoadCh3Tip		Use the Map System screen to view your main objective at any time.	随时可以在地图系统画面查看主要目标。
+FRONTEND/LoadCh3Tip/3	FRONTEND/LoadCh3Tip		When stuck, use Detective Vision to search the environment for clues on how to progress.	卡住的时候，用侦探模式在周围寻找前进的线索。
+FRONTEND/LoadCh3Tip/4	FRONTEND/LoadCh3Tip		Unlock Combat and Predator Challenges by progressing through the main story. Play Challenges in the Batcave for additional XP.	推进主线剧情，解锁格斗和猎手挑战。在蝙蝠洞进行挑战，可以获得额外经验值。
+FRONTEND/LoadCh3Tip/5	FRONTEND/LoadCh3Tip		Access the Batcave's Challenge Modes to improve your Combat and Predator skills. Time spent there also gains XP.	使用蝙蝠洞里的挑战模式，提升你的格斗和猎手技巧。在那里花的时间也能获得经验值。
+FRONTEND/LoadCh3Tip/6	FRONTEND/LoadCh3Tip		Use the Quickfire feature to instantly unleash gadgets. This is especially useful in combat situations where time is at a premium.	用速射功能立即使用装备。在分秒必争的战斗中特别有用。
+FRONTEND/LoadCh3Tip/7	FRONTEND/LoadCh3Tip		The Batclaw Slam does twice the damage of a normal strike making it a very effective way to initiate combat.	蝙蝠爪重摔的伤害是普通打击的两倍，用来开战非常有效。
+FRONTEND/LoadCh3Tip/8	FRONTEND/LoadCh3Tip		Use the WayneTech screen to learn about Batman's arsenal of moves and to activate dynamic tutorials for more complex actions.	在韦恩科技画面中了解蝙蝠侠的各种招式，并可为较复杂的动作开启动态教程。
+FRONTEND/LoadCh3Tip/9	FRONTEND/LoadCh3Tip		When gliding, alternate between Dive Bomb and a steady climb to cover great distances very quickly.	滑翔时，交替使用俯冲和平稳爬升，可以很快飞过很远的距离。
+FRONTEND/LoadCh3Tip/10	FRONTEND/LoadCh3Tip		Maximize your combo in combat by seamlessly moving from one target to another without missing a strike.	从一个目标流畅地转向下一个目标，不要打空，就能打出最高连击。
+FRONTEND/LoadCh3Tip/11	FRONTEND/LoadCh3Tip		Improve your combat grade and earn XP bonuses in combat by chaining together large combos or by using a variety of different moves in one combo.	在战斗中打出高连击，或在一次连击中使用多种不同的招式，都能提高格斗评级，并获得经验值奖励。
+FRONTEND/LoadCh3Tip/12	FRONTEND/LoadCh3Tip		Isolate armed enemies and take them out silently to avoid attracting attention.	孤立持枪敌人，将其无声解决，以免引起注意。
+FRONTEND/LoadCh3Tip/13	FRONTEND/LoadCh3Tip		Use the Evade move to reduce damage when under fire.	遭到射击时，用闪避减少伤害。
+FRONTEND/LoadCh3Tip/14	FRONTEND/LoadCh3Tip		Earn XP to regain health and upgrade to the latest WayneTech technology.	获得经验值，可以恢复生命值，并升级到最新的韦恩科技。
+FRONTEND/LoadCh3Tip/15	FRONTEND/LoadCh3Tip		Be sure to explore every corner of Gotham City as there are stories to uncover in even the most unexpected places.	别忘了探索哥谭市的每个角落，最意想不到的地方也藏着故事。
+FRONTEND/LoadCh3Tip/16	FRONTEND/LoadCh3Tip		Create Custom Waypoints on the Map System screen to help navigate Gotham City.	在地图系统画面设置自定义路径点，方便在哥谭市里找路。
+FRONTEND/LoadCh3Tip/17	FRONTEND/LoadCh3Tip		Collect Enigma Datapacks and destroy Enigma Relays to earn additional XP and upgrade your equipment even faster.	收集英格玛数据包，摧毁英格玛中继器，可以获得额外经验值，更快升级装备。
+FRONTEND/LoadCh3Tip/18	FRONTEND/LoadCh3Tip		Use the Most Wanted screen to track down various at-large criminals in Gotham City. Earn XP and special upgrades by apprehending them.	用最高通缉画面追踪哥谭市的各个在逃罪犯。抓捕他们，可以获得经验值和特殊升级。
+FRONTEND/LoadCh3Tip/19	FRONTEND/LoadCh3Tip		Talk to Alfred in the Batcave to hear his wisdom and earn XP.	在蝙蝠洞与阿尔弗雷德交谈，听听他的智慧之言，并获得经验值。
+FRONTEND/LoadCh3Tip/20	FRONTEND/LoadCh3Tip		Unlock Enigma Towers to gain access to more fast travel Batwing destinations around Gotham City.	解锁英格玛通讯塔，蝙蝠战机就能快速移动到哥谭市更多地点。
+FRONTEND/LoadCh3Tip/21	FRONTEND/LoadCh3Tip		Stop Crimes in Progress to earn significant XP rewards.	阻止正在发生的罪案，获得大量经验值奖励。
+FRONTEND/LoadCh3Tip/22	FRONTEND/LoadCh3Tip		Anarky has tagged corporate landmarks around the city with his symbol. Scan these tags to learn more about his cause.	安纳奇在城里各处的企业地标上喷了自己的标志。扫描这些涂鸦，进一步了解他的事业。
+FRONTEND/LoadCh3Tip/23	FRONTEND/LoadCh3Tip		Use the Dark Knight System screen to view your current challenges. Complete these challenges to earn XP and become the Dark Knight!	在黑暗骑士系统画面查看当前的挑战。完成这些挑战，获得经验值，成为黑暗骑士！
+FRONTEND/LoadCh3Tip/24	FRONTEND/LoadCh3Tip		Use the Casefile Report screen to track the casefiles you can solve around the city.	在案件报告画面，追踪城里可以侦破的案件。
+FRONTEND/LoadCh3Tip/25	FRONTEND/LoadCh3Tip		Use the Remote Claw to pull objects into enemies to gain an advantage before you engage them in combat.	开战之前，先用遥控爪把物体拉到敌人身上，抢占优势。
+FRONTEND/LoadCh4Tip/1	FRONTEND/LoadCh4Tip		Use the Quickfire Batarang to unleash up to 3 Batarangs when in combat without losing your combo.	战斗中使用速射蝙蝠镖，可以掷出最多3枚蝙蝠镖，而且不会中断连击。
+FRONTEND/LoadCh4Tip/2	FRONTEND/LoadCh4Tip		Use the Map System screen to view your main objective at any time.	随时可以在地图系统画面查看主要目标。
+FRONTEND/LoadCh4Tip/3	FRONTEND/LoadCh4Tip		When stuck, use Detective Vision to search the environment for clues on how to progress.	卡住的时候，用侦探模式在周围寻找前进的线索。
+FRONTEND/LoadCh4Tip/4	FRONTEND/LoadCh4Tip		Unlock Combat and Predator challenges by progressing through the main story. Play Challenges in the Batcave for additional XP.	推进主线剧情，解锁格斗和猎手挑战。在蝙蝠洞进行挑战，可以获得额外经验值。
+FRONTEND/LoadCh4Tip/5	FRONTEND/LoadCh4Tip		Access the Batcave's Challenge Modes to improve your Combat and Predator skills. Time spent there also gains XP.	使用蝙蝠洞里的挑战模式，提升你的格斗和猎手技巧。在那里花的时间也能获得经验值。
+FRONTEND/LoadCh4Tip/6	FRONTEND/LoadCh4Tip		Use the Quickfire feature to instantly unleash gadgets. This is especially useful in combat situations where time is at a premium.	用速射功能立即使用装备。在分秒必争的战斗中特别有用。
+FRONTEND/LoadCh4Tip/7	FRONTEND/LoadCh4Tip		The Batclaw Slam does twice the damage of a normal strike making it a very effective way to initiate combat.	蝙蝠爪重摔的伤害是普通打击的两倍，用来开战非常有效。
+FRONTEND/LoadCh4Tip/8	FRONTEND/LoadCh4Tip		Use the WayneTech screen to learn about Batman's arsenal of moves and to activate dynamic tutorials for more complex actions.	在韦恩科技画面中了解蝙蝠侠的各种招式，并可为较复杂的动作开启动态教程。
+FRONTEND/LoadCh4Tip/9	FRONTEND/LoadCh4Tip		When gliding, alternate between Dive Bomb and a steady climb to cover great distances very quickly.	滑翔时，交替使用俯冲和平稳爬升，可以很快飞过很远的距离。
+FRONTEND/LoadCh4Tip/10	FRONTEND/LoadCh4Tip		Maximize your combo in combat by seamlessly moving from one target to another without missing a strike.	从一个目标流畅地转向下一个目标，不要打空，就能打出最高连击。
+FRONTEND/LoadCh4Tip/11	FRONTEND/LoadCh4Tip		Improve your combat grade and earn XP bonuses in combat by chaining together large combos or by using a variety of different moves in one combo.	在战斗中打出高连击，或在一次连击中使用多种不同的招式，都能提高格斗评级，并获得经验值奖励。
+FRONTEND/LoadCh4Tip/12	FRONTEND/LoadCh4Tip		Isolate armed enemies and take them out silently to avoid attracting attention.	孤立持枪敌人，将其无声解决，以免引起注意。
+FRONTEND/LoadCh4Tip/13	FRONTEND/LoadCh4Tip		Use the Evade move to reduce damage when under fire.	遭到射击时，用闪避减少伤害。
+FRONTEND/LoadCh4Tip/14	FRONTEND/LoadCh4Tip		Earn XP to regain health and upgrade to the latest WayneTech technology.	获得经验值，可以恢复生命值，并升级到最新的韦恩科技。
+FRONTEND/LoadCh4Tip/15	FRONTEND/LoadCh4Tip		Be sure to explore every corner of Gotham City as there are stories to uncover in even the most unexpected places.	别忘了探索哥谭市的每个角落，最意想不到的地方也藏着故事。
+FRONTEND/LoadCh4Tip/16	FRONTEND/LoadCh4Tip		Create Custom Waypoints on the Map System screen to help navigate Gotham City.	在地图系统画面设置自定义路径点，方便在哥谭市里找路。
+FRONTEND/LoadCh4Tip/17	FRONTEND/LoadCh4Tip		Collect Enigma Datapacks and destroy Enigma Relays to earn additional XP and gain upgrades even faster.	收集英格玛数据包，摧毁英格玛中继器，可以获得额外经验值，更快取得升级。
+FRONTEND/LoadCh4Tip/18	FRONTEND/LoadCh4Tip		Use the Most Wanted screen to track down dangerous at-large criminals in Gotham City. Earn XP and special upgrades by apprehending them all.	用最高通缉画面追踪哥谭市危险的在逃罪犯。把他们全部抓获，可以获得经验值和特殊升级。
+FRONTEND/LoadCh4Tip/19	FRONTEND/LoadCh4Tip		Talk to Alfred in the Batcave to hear his wisdom and earn XP.	在蝙蝠洞与阿尔弗雷德交谈，听听他的智慧之言，并获得经验值。
+FRONTEND/LoadCh4Tip/20	FRONTEND/LoadCh4Tip		Unlock Enigma Towers to gain access to more fast travel Batwing destinations around Gotham City.	解锁英格玛通讯塔，蝙蝠战机就能快速移动到哥谭市更多地点。
+FRONTEND/LoadCh4Tip/21	FRONTEND/LoadCh4Tip		Stop Crimes in Progress to earn XP rewards.	阻止正在发生的罪案，获得经验值奖励。
+FRONTEND/LoadCh4Tip/22	FRONTEND/LoadCh4Tip		Anarky has tagged corporate landmarks around the city with his symbol. Scan these tags to learn more about his cause.	安纳奇在城里各处的企业地标上喷了自己的标志。扫描这些涂鸦，进一步了解他的事业。
+FRONTEND/LoadCh4Tip/23	FRONTEND/LoadCh4Tip		Use the Dark Knight System screen to view your current challenges. Complete these challenges to earn XP and become the Dark Knight!	在黑暗骑士系统画面查看当前的挑战。完成这些挑战，获得经验值，成为黑暗骑士！
+FRONTEND/LoadCh4Tip/24	FRONTEND/LoadCh4Tip		Use the Casefile Report screen to track the casefiles you can solve around the city.	在案件报告画面，追踪城里可以侦破的案件。
+FRONTEND/LoadCh4Tip/25	FRONTEND/LoadCh4Tip		Use the Remote Claw to pull objects into enemies to gain an advantage before you engage them in combat.	开战之前，先用遥控爪把物体拉到敌人身上，抢占优势。
+FRONTEND/LoadCh4Tip/26	FRONTEND/LoadCh4Tip		Use the Disruptor to disable firearms and other devices. It's especially useful when engaging snipers.	用干扰器让枪械和其他装置失效。对付狙击手时特别有用。
+FRONTEND/LoadCh4Tip/27	FRONTEND/LoadCh4Tip		Use the Concussion Detonator to confuse enemies causing them to attack blindly for a few seconds.	用震荡雷管让敌人晕头转向，在几秒钟内胡乱攻击。
+FRONTEND/LoadCh7Tip/1	FRONTEND/LoadCh7Tip		Use the Quickfire Batarang to unleash up to 3 Batarangs when in combat without losing your combo.	战斗中使用速射蝙蝠镖，可以掷出最多3枚蝙蝠镖，而且不会中断连击。
+FRONTEND/LoadCh7Tip/2	FRONTEND/LoadCh7Tip		Use the Map System screen to view your main objective at any time.	随时可以在地图系统画面查看主要目标。
+FRONTEND/LoadCh7Tip/3	FRONTEND/LoadCh7Tip		When stuck, use Detective Vision to search the environment for clues on how to progress.	卡住的时候，用侦探模式在周围寻找前进的线索。
+FRONTEND/LoadCh7Tip/4	FRONTEND/LoadCh7Tip		Unlock Combat and Predator challenges by progressing through the main story.	推进主线剧情，解锁格斗和猎手挑战。
+FRONTEND/LoadCh7Tip/5	FRONTEND/LoadCh7Tip		Access the Batcave's Challenge Modes to improve your Combat and Predator skills. Time spent there also gains XP.	使用蝙蝠洞里的挑战模式，提升你的格斗和猎手技巧。在那里花的时间也能获得经验值。
+FRONTEND/LoadCh7Tip/6	FRONTEND/LoadCh7Tip		Use the Quickfire feature to instantly unleash gadgets. This is especially useful in combat situations where time is at a premium.	用速射功能立即使用装备。在分秒必争的战斗中特别有用。
+FRONTEND/LoadCh7Tip/7	FRONTEND/LoadCh7Tip		The Batclaw Slam does twice the damage of a normal strike making it a very effective way to initiate combat.	蝙蝠爪重摔的伤害是普通打击的两倍，用来开战非常有效。
+FRONTEND/LoadCh7Tip/8	FRONTEND/LoadCh7Tip		Use the WayneTech screen to learn about Batman's arsenal of moves and to activate dynamic tutorials for more complex actions.	在韦恩科技画面中了解蝙蝠侠的各种招式，并可为较复杂的动作开启动态教程。
+FRONTEND/LoadCh7Tip/9	FRONTEND/LoadCh7Tip		When gliding, alternate between Dive Bomb and a steady climb to cover great distances very quickly.	滑翔时，交替使用俯冲和平稳爬升，可以很快飞过很远的距离。
+FRONTEND/LoadCh7Tip/10	FRONTEND/LoadCh7Tip		Maximize your combo in combat by seamlessly moving from one target to another without missing a strike.	从一个目标流畅地转向下一个目标，不要打空，就能打出最高连击。
+FRONTEND/LoadCh7Tip/11	FRONTEND/LoadCh7Tip		Improve your combat grade and earn XP bonuses in combat by chaining together large combos or by using a variety of different moves in one combo.	在战斗中打出高连击，或在一次连击中使用多种不同的招式，都能提高格斗评级，并获得经验值奖励。
+FRONTEND/LoadCh7Tip/12	FRONTEND/LoadCh7Tip		Isolate armed enemies and take them out silently to avoid attracting attention.	孤立持枪敌人，将其无声解决，以免引起注意。
+FRONTEND/LoadCh7Tip/13	FRONTEND/LoadCh7Tip		Use the Evade move to reduce damage when under fire.	遭到射击时，用闪避减少伤害。
+FRONTEND/LoadCh7Tip/14	FRONTEND/LoadCh7Tip		Earn XP to regain health and upgrade to the latest WayneTech technology.	获得经验值，可以恢复生命值，并升级到最新的韦恩科技。
+FRONTEND/LoadCh7Tip/15	FRONTEND/LoadCh7Tip		Be sure to explore every corner of Gotham City as there are stories to uncover in even the most unexpected places.	别忘了探索哥谭市的每个角落，最意想不到的地方也藏着故事。
+FRONTEND/LoadCh7Tip/16	FRONTEND/LoadCh7Tip		Create Custom Waypoints on the Map System screen to help navigate Gotham City.	在地图系统画面设置自定义路径点，方便在哥谭市里找路。
+FRONTEND/LoadCh7Tip/17	FRONTEND/LoadCh7Tip		Collect Enigma Datapacks and destroy Enigma Relays to earn additional XP and upgrade your equipment even faster.	收集英格玛数据包，摧毁英格玛中继器，可以获得额外经验值，更快升级装备。
+FRONTEND/LoadCh7Tip/18	FRONTEND/LoadCh7Tip		Use the Most Wanted screen to track down various at-large criminals in Gotham City. Earn XP and special upgrades by apprehending them.	用最高通缉画面追踪哥谭市的各个在逃罪犯。抓捕他们，可以获得经验值和特殊升级。
+FRONTEND/LoadCh7Tip/19	FRONTEND/LoadCh7Tip		Talk to Alfred in the Batcave to hear his wisdom and earn XP.	在蝙蝠洞与阿尔弗雷德交谈，听听他的智慧之言，并获得经验值。
+FRONTEND/LoadCh7Tip/20	FRONTEND/LoadCh7Tip		Unlock Enigma Towers to gain access to more fast travel Batwing destinations around Gotham City.	解锁英格玛通讯塔，蝙蝠战机就能快速移动到哥谭市更多地点。
+FRONTEND/LoadCh7Tip/21	FRONTEND/LoadCh7Tip		Stop Crimes in Progress to earn XP rewards.	阻止正在发生的罪案，获得经验值奖励。
+FRONTEND/LoadCh7Tip/22	FRONTEND/LoadCh7Tip		Anarky has tagged corporate landmarks around the city with his symbol. Scan these tags to learn more about his cause.	安纳奇在城里各处的企业地标上喷了自己的标志。扫描这些涂鸦，进一步了解他的事业。
+FRONTEND/LoadCh7Tip/23	FRONTEND/LoadCh7Tip		Use the Dark Knight System screen to view your current challenges. Complete these challenges to earn XP and become the Dark Knight!	在黑暗骑士系统画面查看当前的挑战。完成这些挑战，获得经验值，成为黑暗骑士！
+FRONTEND/LoadCh7Tip/24	FRONTEND/LoadCh7Tip		Use the Casefile Report screen to track the casefiles you can solve around the city.	在案件报告画面，追踪城里可以侦破的案件。
+FRONTEND/LoadCh7Tip/25	FRONTEND/LoadCh7Tip		Shock Glove strikes cannot be blocked. This makes them very effective against enemies with armor, shields and batons.	电击手套的打击无法格挡。对付有护甲、盾牌和警棍的敌人非常有效。
+FRONTEND/LoadCh7Tip/26	FRONTEND/LoadCh7Tip		Use the Remote Claw to pull objects into enemies to gain an advantage before you engage them in combat.	开战之前，先用遥控爪把物体拉到敌人身上，抢占优势。
+FRONTEND/LoadCh7Tip/27	FRONTEND/LoadCh7Tip		Use the Disruptor to disable firearms and other devices. It's especially useful when engaging snipers.	用干扰器让枪械和其他装置失效。对付狙击手时特别有用。
+FRONTEND/LoadCh7Tip/28	FRONTEND/LoadCh7Tip		Use the Concussion Detonator to confuse enemies causing them to attack blindly for a few seconds.	用震荡雷管让敌人晕头转向，在几秒钟内胡乱攻击。
+FRONTEND/LoadCombatTip/1	FRONTEND/LoadCombatTip		Build up large combos to get bigger score multipliers.	打出高连击，可以获得更高的分数倍数。
+FRONTEND/LoadCombatTip/2	FRONTEND/LoadCombatTip		Use the Quickfire gadget controls to incorporate your gadgets seamlessly into combat.	用速射操作把装备流畅地融入战斗。
+FRONTEND/LoadCombatTip/3	FRONTEND/LoadCombatTip		Maximize your combo in combat by seamlessly moving from one target to another without making a mistake.	从一个目标流畅地转向下一个目标，不要失误，就能打出最高连击。
+FRONTEND/LoadCombatTip/4	FRONTEND/LoadCombatTip		Variation Bonus: The more moves you can combine into a single combo, the greater the variation bonus.	多样性奖励：一次连击中结合的招式越多，多样性奖励越高。
+FRONTEND/LoadCombatTip/5	FRONTEND/LoadCombatTip		Gadget Variation Bonus: Earn a bonus for using different types of gadgets during the round.	装备多样性奖励：一回合中使用不同类型的装备，可以获得奖励。
+FRONTEND/LoadCombatTip/6	FRONTEND/LoadCombatTip		Flawless Free Flow Bonus: Defeat an entire round in one single flowing combo.	完美自由流奖励：用一次流畅的连击击败整个回合的敌人。
+FRONTEND/LoadCombatTip/7	FRONTEND/LoadCombatTip		Perfect Round Bonus: Complete a round without taking a single hit.	完美回合奖励：毫发无伤地完成一个回合。
+FRONTEND/LoadCombatTip/8	FRONTEND/LoadCombatTip		Perfect Fight Bonus: Complete all rounds without taking a single hit.	完美战斗奖励：毫发无伤地完成所有回合。
+FRONTEND/LoadCombatTip/9	FRONTEND/LoadCombatTip		Gadget quick use is a vital skill for Gadget Variation Bonus. Practice the various quick uses.	要获得装备多样性奖励，速射装备是必备技巧。多练习各种速射操作。
+FRONTEND/LoadCombatTip/10	FRONTEND/LoadCombatTip		Quickfiring gadgets is a VERY powerful technique. Practice their use in the Batcave Training Area.	速射装备是“非常”强大的技巧。在蝙蝠洞的训练区多加练习。
+FRONTEND/LoadCombatTipDK/1	FRONTEND/LoadCombatTipDK		Countering is a useful tactic against incoming attacks.	反击是应付来袭攻击的有效战术。
+FRONTEND/LoadCombatTipDK/2	FRONTEND/LoadCombatTipDK		Use Evade to escape when surrounded by enemies.	被敌人包围时，用闪避脱身。
+FRONTEND/LoadCombatTipDK/3	FRONTEND/LoadCombatTipDK		When multiple enemies attack at once, tap Counter multiple times to defend yourself.	多名敌人同时攻击时，就连按多次反击来防御。
+FRONTEND/LoadCombatTipDK/4	FRONTEND/LoadCombatTipDK		Use the Cape Stun and Beatdown against armored enemies to take them down.	对有护甲的敌人使用披风击晕和猛击，将其击倒。
+FRONTEND/LoadCombatTipDK/5	FRONTEND/LoadCombatTipDK		Use Instant Takedowns to dispose of enemies quickly.	用瞬间击倒迅速解决敌人。
+FRONTEND/LoadCombatTipDK/6	FRONTEND/LoadCombatTipDK		Use the Staff Slam to stun a group of enemies as they surround you.	被一群敌人包围时，用长棍重砸将其震晕。
+FRONTEND/LoadCombatTipDK/7	FRONTEND/LoadCombatTipDK		Use Disarm and Destroy to neutralize enemies with weapons.	用缴械并摧毁对付持械敌人。
+FRONTEND/LoadCombatTipDK/8	FRONTEND/LoadCombatTipDK		Pull enemies closer with the Grapnel Claw.	用抓钩爪把敌人拉近。
+FRONTEND/LoadCombatTipDK/9	FRONTEND/LoadCombatTipDK		Knock down more than one enemy by firing the Ballistic Staff.	用射弹长棍射击，打倒不止一名敌人。
+FRONTEND/LoadCombatTipDK/10	FRONTEND/LoadCombatTipDK		Confuse enemies for a short time by sticking a Neural Gas Pellet on them.	把神经毒气弹粘在敌人身上，让他们短时间晕头转向。
+FRONTEND/LoadCombatTipDK/11	FRONTEND/LoadCombatTipDK		Quickfiring gadgets is a VERY powerful technique.	速射装备是“非常”强大的技巧。
+FRONTEND/LoadCombatTipDK/12	FRONTEND/LoadCombatTipDK		Gadget quick use is a vital skill for Gadget Variation Bonus. Practice the various quick uses.	要获得装备多样性奖励，速射装备是必备技巧。多练习各种速射操作。
+FRONTEND/LoadCombatTipDK/13	FRONTEND/LoadCombatTipDK		Perfect Round Bonus: Complete a round without taking a single hit.	完美回合奖励：毫发无伤地完成一个回合。
+FRONTEND/LoadCombatTipDK/14	FRONTEND/LoadCombatTipDK		Flawless Free Flow Bonus: Defeat an entire round in one single flowing combo.	完美自由流奖励：用一次流畅的连击击败整个回合的敌人。
+FRONTEND/LoadCombatTipDK/15	FRONTEND/LoadCombatTipDK		Gadget Variation Bonus: Earn a bonus for using different types of gadgets during the round.	装备多样性奖励：一回合中使用不同类型的装备，可以获得奖励。
+FRONTEND/LoadCombatTipDK/16	FRONTEND/LoadCombatTipDK		Variation Bonus: The more moves you can combine into a single combo, the greater the variation bonus.	多样性奖励：一次连击中结合的招式越多，多样性奖励越高。
+FRONTEND/LoadCombatTipDK/17	FRONTEND/LoadCombatTipDK		Maximize your combo in combat by seamlessly moving from enemy to enemy without making a mistake.	从一名敌人流畅地转向另一名敌人，不要失误，就能打出最高连击。
+FRONTEND/LoadCombatTipDK/18	FRONTEND/LoadCombatTipDK		Use the Quickfire gadget controls to incorporate your gadgets seamlessly into combat.	用速射操作把装备流畅地融入战斗。
+FRONTEND/LoadCombatTipDK/19	FRONTEND/LoadCombatTipDK		Build up large combos to earn bigger score multipliers.	打出高连击，可以获得更高的分数倍数。
+FRONTEND/LoadCombatTipDK/20	FRONTEND/LoadCombatTipDK		Disarming an enemy while in Focus Mode will take him down.	在专注模式中缴下敌人的武器，会将其击倒。
+FRONTEND/LoadCombatTipDK/21	FRONTEND/LoadCombatTipDK		While in Focus Mode you can perform two Instant Takedowns.	在专注模式中可以施展两次瞬间击倒。
+FRONTEND/LoadCombatTipDK/22	FRONTEND/LoadCombatTipDK		While in Focus Mode the Staff Slam is stronger.	在专注模式中，长棍重砸的威力更强。
+FRONTEND/LoadPredBMTip/1	FRONTEND/LoadPredBMTip		Isolate armed enemies and take them out silently to avoid attracting attention.	孤立持枪敌人，将其无声解决，以免引起注意。
+FRONTEND/LoadPredBMTip/10	FRONTEND/LoadPredBMTip		Get in close behind enemies for Silent Takedowns to avoid attracting other enemies.	从背后贴近敌人，施展无声击倒，以免引来其他敌人。
+FRONTEND/LoadPredBMTip/11	FRONTEND/LoadPredBMTip		The heartbeat monitors worn by most armed enemies will alert other enemies to your location after a Silent Takedown. Keep on the move to avoid detection.	大多数持枪敌人佩戴的心率监测器，会在无声击倒后让其他敌人察觉你的位置。不断移动，避免被发现。
+FRONTEND/LoadPredBMTip/2	FRONTEND/LoadPredBMTip		Use the Evade move to reduce damage when under fire.	遭到射击时，用闪避减少伤害。
+FRONTEND/LoadPredBMTip/3	FRONTEND/LoadPredBMTip		If discovered by armed enemies, grapple up and move quickly between vantage points to lose them.	如果被持枪敌人发现，就用抓钩上去，在制高点之间快速移动，甩掉他们。
+FRONTEND/LoadPredBMTip/4	FRONTEND/LoadPredBMTip		If discovered unexpectedly by a single armed enemy, use the Quickfire Batarang to knock him down and escape.	如果意外被单独一名持枪敌人发现，就用速射蝙蝠镖将其打倒，然后脱身。
+FRONTEND/LoadPredBMTip/5	FRONTEND/LoadPredBMTip		An extended boost of the Remote Control Batarang can be used to send enemies flying off walkways.	让遥控蝙蝠镖长时间加速，可以把敌人撞下走道。
+FRONTEND/LoadPredBMTip/6	FRONTEND/LoadPredBMTip		The Batclaw can be used to pull enemies from walkways and send them falling to the ground.	可以用蝙蝠爪把敌人从走道上拉下来，摔到地面。
+FRONTEND/LoadPredBMTip/7	FRONTEND/LoadPredBMTip		Once deployed, the Explosive Gel features a proximity detector. This lets you know when a patrolling enemy has moved into the blast radius.	爆炸凝胶布置后带有感应探测功能，会提示你巡逻的敌人何时进入爆炸范围。
+FRONTEND/LoadPredBMTip/8	FRONTEND/LoadPredBMTip		The Smoke Pellet can be used as an offensive weapon as well. Throw this into the middle of a tightly packed group of enemies to temporarily stun them.	烟雾弹也可以用来进攻。把它扔进密集的敌群中，可以将其暂时震晕。
+FRONTEND/LoadPredBMTip/9	FRONTEND/LoadPredBMTip		Use Vantage Points and Detective Vision to survey the area and plan your attack.	利用制高点和侦探模式观察周围，计划你的进攻。
+FRONTEND/LoadPredDKTip/1	FRONTEND/LoadPredDKTip		Use Vantage Points and Tactical Vision to survey the area to plan your attack.	利用制高点和战术视野观察区域，规划你的进攻。
+FRONTEND/LoadPredDKTip/2	FRONTEND/LoadPredDKTip		Isolate vulnerable enemies and pick them off silently one by one without being seen.	孤立容易下手的敌人，不被看见，把他们一个个无声解决。
+FRONTEND/LoadPredDKTip/3	FRONTEND/LoadPredDKTip		Escape detection by moving from vantage point to vantage point.	在制高点之间移动，避免被发现。
+FRONTEND/LoadPredDKTip/4	FRONTEND/LoadPredDKTip		Tactical Vision can help you identify and prioritizes enemies and threats.	战术视野能帮你辨认敌人和威胁，决定先对付谁。
+FRONTEND/LoadPredDKTip/5	FRONTEND/LoadPredDKTip		Moving from vantage point to vantage point will help you avoid detection.	在制高点之间移动，有助于避免被发现。
+FRONTEND/LoadPredDKTip/6	FRONTEND/LoadPredDKTip		Blade Dodge is a vital tactic against enemies with knives.	刀刃闪避是对付持刀敌人的关键战术。
+FRONTEND/LoadPredDKTip/7	FRONTEND/LoadPredDKTip		Proximity Bombs can be used to lure and knock down enemies.	感应炸弹可以用来引诱并炸倒敌人。
+FRONTEND/LoadPredDKTip/8	FRONTEND/LoadPredDKTip		Confuse enemies for a short time by sticking a Neural Gas Pellet on them.	把神经毒气弹粘在敌人身上，让他们短时间晕头转向。
+FRONTEND/LoadPredDKTip/9	FRONTEND/LoadPredDKTip		Deathstroke's enhanced physiology includes the ability to regenerate during moments of rest.	丧钟经过强化的身体，能在休息时恢复生命值。
+FRONTEND/LoadPredDKTip/10	FRONTEND/LoadPredDKTip		Lure armed opponents into your traps with a well-placed Ballistic Bo Staff shot. Enemies will investigate unusual noises.	用射弹长棍准确地打一发，把持枪对手引进你的陷阱。敌人会去查看异常的声响。
+FRONTEND/LoadPredDKTip/11	FRONTEND/LoadPredDKTip		Isolate armed enemies and take them out silently to avoid attracting attention.	孤立持枪敌人，将其无声解决，以免引起注意。
+FRONTEND/LoadPredDKTip/12	FRONTEND/LoadPredDKTip		Get in close behind enemies for Silent Takedowns to avoid attracting other enemies.	从背后贴近敌人，施展无声击倒，以免引来其他敌人。
+FRONTEND/LoadPredDKTip/13	FRONTEND/LoadPredDKTip		The heartbeat monitors worn by most armed enemies will alert other enemies to your location after a Silent Takedown. Keep on the move to avoid detection.	大多数持枪敌人佩戴的心率监测器，会在无声击倒后让其他敌人察觉你的位置。不断移动，避免被发现。
+FRONTEND/LoadPredDKTip/14	FRONTEND/LoadPredDKTip		Use the Evade move to reduce damage when under fire.	遭到射击时，用闪避减少伤害。
+FRONTEND/LoadDLCKnightFallBlackGateTip/1	FRONTEND/LoadDLCKnightFallBlackGateTip		There's a riot at Blackgate prison, and Bane's gang is preparing to lay siege on Gotham. Prevent these crazed criminals from escaping and contain the riot.	黑门监狱发生暴动，贝恩的帮派正准备围攻哥谭。阻止这些疯狂的罪犯逃脱，控制住暴动。
+FRONTEND/LoadDLCKnightFallAlibiTip/1	FRONTEND/LoadDLCKnightFallAlibiTip		Bane's gang from Santa Prisca has crippled the GCPD and is now mobilizing to seize Gotham. Stop them before things get out of control.	贝恩那帮来自圣普里斯卡的手下已让GCPD陷入瘫痪，正在集结，准备夺取哥谭。在事态失控之前阻止他们。
+FRONTEND/LoadDLCKnightFallWarehouseTip/1	FRONTEND/LoadDLCKnightFallWarehouseTip		There are rumors that Bane has found a way to produce a steady supply of venom for his forces. Rumors suggest he has already experimented on a few of his men with great success. They cannot be allowed to continue.	有传言说，贝恩找到了为手下稳定供应毒液的办法。据说他已经在几名手下身上做过实验，非常成功。绝不能让他们继续下去。
+FRONTEND/LoadDLCKnightFallBridgeTip/1	FRONTEND/LoadDLCKnightFallBridgeTip		Bane's men have taken control of Gotham Bridge to prevent peacekeepers from interfering with their takeover. Liberate the bridge from Bane's gang to give Gotham a fighting chance.	贝恩的手下控制了哥谭大桥，不让维和人员妨碍他们夺权。从贝恩的帮派手中解放大桥，给哥谭一线生机。
+FRONTEND/LoadDLCKnightFallVenomLabTip/1	FRONTEND/LoadDLCKnightFallVenomLabTip		A quick scan of an overturned van transporting venom reveals that Bane is using an old abandoned factory to mass produce the strength enhancing agent. Bane intends to create a force strong enough to rule Gotham. But that stops here.	快速扫描一辆翻倒的毒液运输车后发现，贝恩正利用一座废弃的旧工厂，大量生产这种增强力量的药剂。贝恩想打造一支强大到足以统治哥谭的部队。但到此为止了。
+FRONTEND/Tips/01	FRONTEND/Tips		Earn XP to regain health and upgrade to the latest WayneTech technology.	获得经验值，可以恢复生命值，并升级到最新的韦恩科技。
+FRONTEND/Tips/02	FRONTEND/Tips		Use the Quickfire Batarang throw to unleash an instant Batarang when under pressure.	情况吃紧时，用速射蝙蝠镖立即出手。
+FRONTEND/Tips/03	FRONTEND/Tips		Maximize your combo in combat by seamlessly moving from one target to another without missing a strike.	从一个目标流畅地转向下一个目标，不要打空，就能打出最高连击。
+FRONTEND/Tips/04	FRONTEND/Tips		Earn XP bonuses in combat by chaining together large combos or by using a variety of different moves in one combo.	在战斗中打出高连击，或在一次连击中使用多种不同的招式，都能获得经验值奖励。
+FRONTEND/Tips/05	FRONTEND/Tips		Isolate armed enemies and take them out silently to avoid attracting attention.	孤立持枪敌人，将其无声解决，以免引起注意。
+FRONTEND/Tips/06	FRONTEND/Tips		If detected by armed thugs, grapple up and swing quickly between vantage points to escape.	如果被持枪混混发现，就用抓钩上去，在制高点之间快速摆荡脱身。
+FRONTEND/Tips/07	FRONTEND/Tips		Use the Evade move to reduce damage when under fire.	遭到射击时，用闪避减少伤害。
+FRONTEND/Tips/08	FRONTEND/Tips		Use the Map & Objectives screen to view your main objective at any time.	随时可以在地图与目标画面中查看主要目标。
+FRONTEND/Tips/09	FRONTEND/Tips		When stuck, use Detective Vision to search the environment for clues on how to progress.	卡住的时候，用侦探模式在周围寻找前进的线索。
+FRONTEND/Tips/10	FRONTEND/Tips		Forensic trails show up on the map, allowing you to pick them up again at any time.	取证踪迹会显示在地图上，随时可以继续追踪。
+FRONTEND/Tips/11	FRONTEND/Tips		Unlock Combat and Predator challenges by solving secrets on the Enigma grid.	破解英格玛网格上的秘密，解锁格斗和猎手挑战。
+FRONTEND/Tips/12	FRONTEND/Tips		Try the Challenge Mode to improve your Combat and Predator skills.	试试挑战模式，提升你的格斗和猎手技巧。
+FRONTEND/Tips/13	FRONTEND/Tips		Most gadgets feature an Action Camera. Have you discovered how to activate this?	大多数装备都有动作镜头。你发现怎么启动它了吗？
+FRONTEND/Tips/BC01	FRONTEND/Tips		Build up large combos to get bigger score multipliers.	打出高连击，可以获得更高的分数倍数。
+FRONTEND/Tips/BC02	FRONTEND/Tips		Maximize your combo in combat by seamlessly moving from one target to another without missing a strike.	从一个目标流畅地转向下一个目标，不要打空，就能打出最高连击。
+FRONTEND/Tips/BC03	FRONTEND/Tips		Variation Bonus: The more moves you can combine into a single combo, the greater the variation bonus.	多样性奖励：一次连击中结合的招式越多，多样性奖励越高。
+FRONTEND/Tips/BC04	FRONTEND/Tips		Flawless Free Flow Bonus: Defeat an entire round in one single flowing combo.	完美自由流奖励：用一次流畅的连击击败整个回合的敌人。
+FRONTEND/Tips/BC05	FRONTEND/Tips		Perfect Round Bonus: Complete a round without taking a single hit.	完美回合奖励：毫发无伤地完成一个回合。
+FRONTEND/Tips/BC06	FRONTEND/Tips		Perfect Fight Bonus: Complete all rounds without taking a single hit.	完美战斗奖励：毫发无伤地完成所有回合。
+FRONTEND/Tips/BP01	FRONTEND/Tips		Complete all the Predator Medal Challenges to move up the leaderboard.	完成所有猎手奖牌挑战，提升排行榜名次。
+FRONTEND/Tips/BP02	FRONTEND/Tips		Isolate armed enemies and take them out silently to avoid attracting attention.	孤立持枪敌人，将其无声解决，以免引起注意。
+FRONTEND/Tips/BP03	FRONTEND/Tips		If detected by armed thugs, grapple up and swing quickly between Vantage Points to escape.	如果被持枪混混发现，就用抓钩上去，在制高点之间快速摆荡脱身。
+FRONTEND/Tips/BP04	FRONTEND/Tips		Use the Evade move to reduce damage when under fire.	遭到射击时，用闪避减少伤害。
+FRONTEND/Tips/JP03	FRONTEND/Tips		If detected by armed guards, evade! Escape to safety using the grapple gun.	如果被持枪警卫发现，就闪避！用抓钩枪逃到安全的地方。
+FRONTEND/Tips/JP04	FRONTEND/Tips		Use the Evade move to reduce damage when under fire.	遭到射击时，用闪避减少伤害。
+FRONTEND/Tips/SC01	FRONTEND/Tips		How long can you survive the onslaught without taking a single hit?	在这场猛攻下，你能毫发无伤地坚持多久？

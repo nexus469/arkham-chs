@@ -1,0 +1,145 @@
+id	scene	speaker	en	zh
+Progress/ARTraining/CaseFileName	Progress/ARTraining		A.R. TRAINING	AR训练
+Progress/ARTraining/P0	Progress/ARTraining		Complete 4 challenges to unlock Grapnel Boost upgrade	完成4项挑战，解锁抓钩加速升级
+Progress/ARTraining/P10	Progress/ARTraining		Complete 3 challenges to unlock Grapnel Boost upgrade	完成3项挑战，解锁抓钩加速升级
+Progress/ARTraining/P100	Progress/ARTraining		AR navigational training completed	AR导航训练已完成
+Progress/ARTraining/P20	Progress/ARTraining		Complete 2 challenges to unlock Grapnel Boost upgrade	完成2项挑战，解锁抓钩加速升级
+Progress/ARTraining/P30	Progress/ARTraining		Complete 1 challenge to unlock Grapnel Boost upgrade	完成1项挑战，解锁抓钩加速升级
+Progress/ARTraining/P40	Progress/ARTraining		Collect the prototype Grapnel Boost upgrade	领取抓钩加速原型
+Progress/ARTraining/P60	Progress/ARTraining		Complete advanced challenges	完成高级挑战
+Progress/ARTraining/P70	Progress/ARTraining		Complete advanced challenges	完成高级挑战
+Progress/ARTraining/P80	Progress/ARTraining		Complete advanced challenges	完成高级挑战
+Progress/ARTraining/P90	Progress/ARTraining		Complete advanced challenges	完成高级挑战
+Progress/ARTraining/S0	Progress/ARTraining		AR navigational training	AR导航训练
+Progress/ARTraining/S100	Progress/ARTraining		AR navigational training completed	AR导航训练已完成
+Progress/Azrael/CaseFileName	Progress/Azrael		WATCHER IN THE WINGS	幕后的注视者
+Progress/Azrael/P0	Progress/Azrael		Stay vigilant for sightings of the mystery figure and scan the clues he leaves behind	留意神秘身影的踪迹，扫描他留下的线索
+Progress/Azrael/P1	Progress/Azrael		Solve the puzzle hidden in the symbols	解开符号中隐藏的谜题
+Progress/Azrael/P2	Progress/Azrael		Investigate the location revealed by the symbols	调查符号所揭示的地点
+Progress/Azrael/S0	Progress/Azrael		Who is the mysterious figure watching me?	那个注视着我的神秘身影是谁？
+Progress/Azrael/S1	Progress/Azrael		Azrael identified - Flagged for further investigation at Batcave	已确认为死亡天使 - 已标记，留待回蝙蝠洞进一步调查
+Progress/Bane/BaneLocation	Progress/Bane		Bane's Lair	贝恩的巢穴
+Progress/Bane/CaseFileName	Progress/Bane		FRAGILE ALLIANCE	脆弱同盟
+Progress/Bane/P1	Progress/Bane		6 TITAN containers remaining	还剩6个泰坦容器
+Progress/Bane/P100	Progress/Bane		Bane neutralized - Case file closed	贝恩已制服 - 结案
+Progress/Bane/P15	Progress/Bane		TITAN container destroyed	泰坦容器已摧毁
+Progress/Bane/P2	Progress/Bane		5 TITAN containers remaining	还剩5个泰坦容器
+Progress/Bane/P20	Progress/Bane		All TITAN containers destroyed	所有泰坦容器均已摧毁
+Progress/Bane/P3	Progress/Bane		4 TITAN containers remaining	还剩4个泰坦容器
+Progress/Bane/P30	Progress/Bane		Return to Bane in the Krank Co. Toy Factory	回克兰克玩具公司的工厂找贝恩
+Progress/Bane/P4	Progress/Bane		3 TITAN containers remaining	还剩3个泰坦容器
+Progress/Bane/P5	Progress/Bane		2 TITAN containers remaining	还剩2个泰坦容器
+Progress/Bane/P6	Progress/Bane		1 TITAN container remaining	还剩1个泰坦容器
+Progress/Bane/S0	Progress/Bane		Work with Bane to destroy all the TITAN containers in Arkham City	与贝恩合作，摧毁阿卡姆之城的所有泰坦容器
+Progress/Bane/S10	Progress/Bane		Bane neutralized - Case file closed	贝恩已制服 - 结案
+Progress/Bullies/CaseFileName	Progress/Bullies		ACTS OF VIOLENCE	暴力行径
+Progress/Bullies/S0	Progress/Bullies		Stop the random acts of violence against the political prisoners inside Arkham City	阻止阿卡姆之城内针对政治犯的随机暴力行径
+Progress/Bullies/S10	Progress/Bullies		Political prisoner rescued	政治犯已获救
+Progress/Bullies/S100	Progress/Bullies		Political prisoners rescued - Case file closed	政治犯均已获救 - 结案
+Progress/DeadShot/CaseFileName	Progress/DeadShot		SHOT IN THE DARK	暗处冷枪
+Progress/DeadShot/NewVictim	Progress/DeadShot		New Deadshot victim located	发现死亡射手的新受害者
+Progress/DeadShot/P10	Progress/DeadShot		Track the sniper bullet trajectory to locate the origin of the shot	追踪狙击子弹的弹道，找到开枪位置
+Progress/DeadShot/P15	Progress/DeadShot		Scan the sniper shot origin crime scene for evidence	扫描狙击开枪位置的犯罪现场，寻找证据
+Progress/DeadShot/P20	Progress/DeadShot		Find further leads to continue the investigation	寻找更多线索，继续调查
+Progress/DeadShot/P23	Progress/DeadShot		Locate Deadshot assassination victim #2 - position triangulated to this sector	找到死亡射手的2号暗杀受害者 - 位置已锁定在这一区
+Progress/DeadShot/P25	Progress/DeadShot		Scan the assassination crime scene for evidence	扫描暗杀犯罪现场，寻找证据
+Progress/DeadShot/P30	Progress/DeadShot		Track the sniper bullet trajectory to locate the origin of the shot	追踪狙击子弹的弹道，找到开枪位置
+Progress/DeadShot/P35	Progress/DeadShot		Scan the sniper shot origin crime scene for evidence	扫描狙击开枪位置的犯罪现场，寻找证据
+Progress/DeadShot/P40	Progress/DeadShot		Potential areas highlighted. Need more evidence.	已标出可能区域。需要更多证据。
+Progress/DeadShot/P45	Progress/DeadShot		Find further leads to continue the investigation	寻找更多线索，继续调查
+Progress/DeadShot/P47	Progress/DeadShot		Locate Deadshot assassination victim #3 - position triangulated to this sector	找到死亡射手的3号暗杀受害者 - 位置已锁定在这一区
+Progress/DeadShot/P5	Progress/DeadShot		Scan the assassination crime scene for evidence	扫描暗杀犯罪现场，寻找证据
+Progress/DeadShot/P50	Progress/DeadShot		Scan the assassination crime scene for evidence	扫描暗杀犯罪现场，寻找证据
+Progress/DeadShot/P55	Progress/DeadShot		Track the sniper bullet trajectory to locate the origin of the shot	追踪狙击子弹的弹道，找到开枪位置
+Progress/DeadShot/P70	Progress/DeadShot		Scan the sniper shot origin crime scene for evidence	扫描狙击开枪位置的犯罪现场，寻找证据
+Progress/DeadShot/P75	Progress/DeadShot		Search the three possible locations for clues to Deadshot's whereabouts	搜查三处可能地点，寻找死亡射手下落的线索
+Progress/DeadShot/P80	Progress/DeadShot		Retrieve information from Deadshot's PDA	从死亡射手的PDA中取得信息
+Progress/DeadShot/P85	Progress/DeadShot		Save Jack Ryder from being assassinated by Deadshot	救出杰克·莱德，别让死亡射手暗杀他
+Progress/DeadShot/P90	Progress/DeadShot		Defeat Deadshot	击败死亡射手
+Progress/DeadShot/P95	Progress/DeadShot		Deadshot neutralized - Case file closed	死亡射手已制服 - 结案
+Progress/DeadShot/S10	Progress/DeadShot		Find and stop Deadshot	找到并阻止死亡射手
+Progress/DeadShot/S20	Progress/DeadShot		Deadshot neutralized - Case file closed	死亡射手已制服 - 结案
+Progress/DeadShot/S5	Progress/DeadShot		Find and stop the mystery assassin	找到并阻止神秘刺客
+Progress/FreezeCluster/CaseFileName	Progress/FreezeCluster		HOT AND COLD	忽冷忽热
+Progress/FreezeCluster/S0	Progress/FreezeCluster		Locate the Freeze technology stolen by Joker in the Steel Mill	找到被小丑偷走、藏在钢铁厂里的冰冻技术
+Progress/FreezeCluster/S100	Progress/FreezeCluster		Freeze Cluster upgrade collected - Case file closed	已取得冰冻集束弹升级 - 结案
+Progress/Hush/CaseFileName	Progress/Hush		IDENTITY THEFT	身份盗窃案
+Progress/Hush/NewVictim	Progress/Hush		New murder victim located	发现新的命案受害者
+Progress/Hush/P10	Progress/Hush		Follow the blood trail to try and uncover further information	追踪血迹，设法查出更多信息
+Progress/Hush/P20	Progress/Hush		Find further leads to continue the investigation	寻找更多线索，继续调查
+Progress/Hush/P25	Progress/Hush		Scan the crime scene for evidence	扫描犯罪现场，寻找证据
+Progress/Hush/P27	Progress/Hush		Find further leads to continue the investigation	寻找更多线索，继续调查
+Progress/Hush/P30	Progress/Hush		Scan the crime scene for evidence	扫描犯罪现场，寻找证据
+Progress/Hush/P35	Progress/Hush		Follow the bleach trail to try and uncover further information	追踪漂白剂的痕迹，设法查出更多信息
+Progress/Hush/P45	Progress/Hush		Investigate the killer's hideout	调查凶手的藏身处
+Progress/Hush/P5	Progress/Hush		Scan the crime scene for evidence	扫描犯罪现场，寻找证据
+Progress/Hush/P50	Progress/Hush		Search the hideout for evidence	搜查藏身处，寻找证据
+Progress/Hush/P55	Progress/Hush		Hush identity revealed - Flagged for further investigation at Batcave	缄默身份已查明 - 已标记，留待回蝙蝠洞进一步调查
+Progress/Hush/S0	Progress/Hush		Investigate suspicious circumstances of murdered inmate	调查囚犯遇害的可疑情况
+Progress/Hush/S10	Progress/Hush		Hush identity revealed - Flagged for further investigation at Batcave	缄默身份已查明 - 已标记，留待回蝙蝠洞进一步调查
+Progress/Hush/S5	Progress/Hush		Find out who is behind the Identity Theft murders	查出“身份盗窃”命案的幕后黑手
+Progress/IceBergCops/CaseFileName	Progress/IceBergCops		REMOTE HIDEAWAY	偏僻藏身处
+Progress/IceBergCops/S0	Progress/IceBergCops		Rendezvous with the undercover cops in the Iceberg Lounge to collect upgrade	到冰山俱乐部与卧底警察会合，领取升级
+Progress/IceBergCops/S100	Progress/IceBergCops		Remote Mine Detonator collected - Case file closed	已取得遥控地雷引爆器 - 结案
+Progress/Mad_Hatter/CaseFileName	Progress/Mad_Hatter		THE TEA PARTY	疯狂茶会
+Progress/Mad_Hatter/P0	Progress/Mad_Hatter		Fight to regain your sanity	奋战，夺回你的神智
+Progress/Mad_Hatter/P10	Progress/Mad_Hatter		Mad Hatter neutralized - Case file closed	疯帽匠已制服 - 结案
+Progress/Mad_Hatter/S0	Progress/Mad_Hatter		Is this a potential cure for Joker's poisoned blood?	这会是能治好小丑毒血的解药吗？
+Progress/Mad_Hatter/S15	Progress/Mad_Hatter		Mad Hatter neutralized - Case file closed	疯帽匠已制服 - 结案
+Progress/Nora/CaseFileName	Progress/Nora		HEART OF ICE	冰冷之心
+Progress/Nora/Complete	Progress/Nora		Nora rescued - Case file closed	诺拉已获救 - 结案
+Progress/Nora/FreezeLoc	Progress/Nora		Mister Freeze's location	急冻人的位置
+Progress/Nora/NoraLoc	Progress/Nora		Nora's location	诺拉的位置
+Progress/Nora/P0	Progress/Nora		Track down where Joker is holding Freeze's wife and rescue her	查出小丑把急冻人的妻子关在哪里，救出她
+Progress/Nora/P20	Progress/Nora		Return to Mister Freeze in GCPD to let him know the location of his wife	返回GCPD，告诉急冻人他妻子的位置
+Progress/Nora/S0	Progress/Nora		Reunite Freeze with his wife, Nora Fries, who has been kidnapped by Joker	帮急冻人与被小丑绑架的妻子诺拉·弗莱斯团聚
+Progress/Nora/S30	Progress/Nora		Nora rescued - Case file closed	诺拉已获救 - 结案
+Progress/Nora/SS_Nora_NoraZone	Progress/Nora		Approximate area where Nora is being held	关押诺拉的大致区域
+Progress/Riddler/CaseFileName	Progress/Riddler		ENIGMA CONUNDRUM	谜中之谜
+Progress/Riddler/P0	Progress/Riddler		Rescue the hostage from the Courthouse	从法院救出人质
+Progress/Riddler/P100	Progress/Riddler		Riddler neutralized - Case file closed	谜语人已制服 - 结案
+Progress/Riddler/P15	Progress/Riddler		Find more Riddler secrets to reveal the location of the next Riddler room	找到更多谜语人的秘密，揭示下一个谜语人房间的位置
+Progress/Riddler/P20	Progress/Riddler		Use the Enigma Machine to unlock the location of the next Riddler room	用谜语机解锁下一个谜语人房间的位置
+Progress/Riddler/P22	Progress/Riddler		Rescue the hostage from the second Riddler room	从第二个谜语人房间救出人质
+Progress/Riddler/P30	Progress/Riddler		Find more Riddler secrets to reveal the location of the next Riddler room	找到更多谜语人的秘密，揭示下一个谜语人房间的位置
+Progress/Riddler/P35	Progress/Riddler		Use the Enigma Machine to unlock the location of the next Riddler room	用谜语机解锁下一个谜语人房间的位置
+Progress/Riddler/P37	Progress/Riddler		Rescue the hostage from the third Riddler room	从第三个谜语人房间救出人质
+Progress/Riddler/P45	Progress/Riddler		Find more Riddler secrets to reveal the location of the next Riddler room	找到更多谜语人的秘密，揭示下一个谜语人房间的位置
+Progress/Riddler/P5	Progress/Riddler		Rescue the hostage from the Riddler room	从谜语人房间救出人质
+Progress/Riddler/P50	Progress/Riddler		Use the Enigma Machine to unlock the location of the next Riddler room	用谜语机解锁下一个谜语人房间的位置
+Progress/Riddler/P52	Progress/Riddler		Rescue the hostage from the fourth Riddler room	从第四个谜语人房间救出人质
+Progress/Riddler/P60	Progress/Riddler		Find more Riddler secrets to reveal the location of the final Riddler room	找到更多谜语人的秘密，揭示最后一个谜语人房间的位置
+Progress/Riddler/P65	Progress/Riddler		Use the Enigma Machine to unlock the location of the final Riddler room	用谜语机解锁最后一个谜语人房间的位置
+Progress/Riddler/P67	Progress/Riddler		Rescue the hostage from the final Riddler room	从最后一个谜语人房间救出人质
+Progress/Riddler/P75	Progress/Riddler		Find more Riddler secrets to unlock the location of Riddler's hideout and confront the Riddler.	找到更多谜语人的秘密，解锁谜语人藏身处的位置，与谜语人正面对决。
+Progress/Riddler/P90	Progress/Riddler		Find Riddler's hideout and take down the Riddler	找到谜语人的藏身处，击倒谜语人
+Progress/Riddler/S0	Progress/Riddler		Save the hostages from Riddler	从谜语人手中救出人质
+Progress/Riddler/S1	Progress/Riddler		Riddler neutralized - Case file closed	谜语人已制服 - 结案
+Progress/SideMission/ARChallenge1	Progress/SideMission		Complete AR training challenges	完成AR训练挑战
+Progress/SideMission/ARChallenge10	Progress/SideMission		Complete AR training challenges	完成AR训练挑战
+Progress/SideMission/ARChallenge2	Progress/SideMission		Complete AR training challenges	完成AR训练挑战
+Progress/SideMission/ARChallenge3	Progress/SideMission		Complete AR training challenges	完成AR训练挑战
+Progress/SideMission/ARChallenge4	Progress/SideMission		Complete AR training challenges	完成AR训练挑战
+Progress/SideMission/ARChallenge5	Progress/SideMission		Complete AR training challenges	完成AR训练挑战
+Progress/SideMission/ARChallenge6	Progress/SideMission		Complete AR training challenges	完成AR训练挑战
+Progress/SideMission/ARChallenge7	Progress/SideMission		Complete AR training challenges	完成AR训练挑战
+Progress/SideMission/ARChallenge8	Progress/SideMission		Complete AR training challenges	完成AR训练挑战
+Progress/SideMission/ARChallenge9	Progress/SideMission		Complete AR training challenges	完成AR训练挑战
+Progress/SideMission/ARChallengeGrapnel	Progress/SideMission		Collect the Grapnel Boost upgrade	领取抓钩加速升级
+Progress/SideMission/CH6SteelB2POI	Progress/SideMission		Locate the Freeze technology stolen by Joker in the Steel Mill	找到被小丑偷走、藏在钢铁厂里的冰冻技术
+Progress/SideMission/Ch5IcebergLoungePOI	Progress/SideMission		Rendezvous with undercover cops in Iceberg Lounge to collect upgrade	到冰山俱乐部与卧底警察会合，领取升级
+Progress/SideMission/NotSure	Progress/SideMission		Collect Grapnel Boost upgrade dropped off by Batwing	领取蝙蝠战机空投的抓钩加速升级
+Progress/SideMission/SSBanePOI	Progress/SideMission		Investigate reason for distress flare	调查求救信号弹的原因
+Progress/SideMission/SSDeadshotPOI	Progress/SideMission		Investigate SOS broadcast source	调查求救广播的来源
+Progress/SideMission/SSHushPOI	Progress/SideMission		Investigate suspicious circumstances of murdered inmate	调查囚犯遇害的可疑情况
+Progress/SideMission/SSHushPOI2	Progress/SideMission		Investigate Identity Theft victim #2 crime scene	调查“身份盗窃案”2号受害者的犯罪现场
+Progress/SideMission/SSHushPOI3	Progress/SideMission		Investigate Identity Theft victim #3 crime scene	调查“身份盗窃案”3号受害者的犯罪现场
+Progress/SideMission/SSMadHatterPOI	Progress/SideMission		Collect cure deployed by Alfred	领取阿尔弗雷德投放的解药
+Progress/SideMission/SSRiddlerPOI	Progress/SideMission		Investigate reason for lost contact with medical team	调查与医疗队失去联系的原因
+Progress/SideMission/Title	Progress/SideMission		SIDE MISSION:	支线任务：
+Progress/SideMission/Unknown	Progress/SideMission		Unknown	未知
+Progress/Zsasz/CaseFileName	Progress/Zsasz		COLD CALL KILLER	来电杀手
+Progress/Zsasz/P0	Progress/Zsasz		Answer Zsasz's phone calls to triangulate his position	接听萨斯的电话，对他的位置进行三角定位
+Progress/Zsasz/P101	Progress/Zsasz		Location identified - Take down Zsasz and save the hostages	已确定位置 - 击倒萨斯，救出人质
+Progress/Zsasz/S0	Progress/Zsasz		Stop Zsasz from capturing and murdering random targets in Arkham City	阻止萨斯在阿卡姆之城随机抓人杀害
+Progress/Zsasz/S1	Progress/Zsasz		Zsasz neutralized - Case file closed	萨斯已制服 - 结案

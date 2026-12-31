@@ -1,0 +1,33 @@
+id	scene	speaker	en	zh
+PRED_DEADSH_Confident_BMBreaksLOS_001	PRED_DEADSH/Confident	死亡射手	That's right! Run away!	没错！跑吧！
+PRED_DEADSH_Confident_BMVanished_001	PRED_DEADSH/Confident	死亡射手	Clever, clever'	聪明，聪明
+PRED_DEADSH_Confident_BMVanishedResponse_001	PRED_DEADSH/Confident	死亡射手	He's still here. Find him.	他还在这里。找到他。
+PRED_DEADSH_Confident_FindManDown_001	PRED_DEADSH/Confident	死亡射手	Somebody take out this trash, and get a guy in here who knows what he's doing.	来个人把这垃圾清出去，再叫个懂行的来。
+PRED_DEADSH_Confident_HearSonicBatarang_001	PRED_DEADSH/Confident	死亡射手	Someone kill that racket.	来个人，让那噪音停下。
+PRED_DEADSH_Confident_HitByObject_001	PRED_DEADSH/Confident	死亡射手	Really, that's the way you're going to play it?	真的，你就打算这么玩？
+PRED_DEADSH_Confident_OrderFindBM_001	PRED_DEADSH/Confident	死亡射手	He's disappeared! Find him!	他消失了！找到他！
+PRED_DEADSH_Confident_ShootBM_001	PRED_DEADSH/Confident	死亡射手	It's over, Batman! You hear me! Over!	结束了，蝙蝠侠！你听见没有！结束了！
+PRED_DEADSH_Confident_SpotBatman_001	PRED_DEADSH/Confident	死亡射手	So he decides to show afterall.	看来，他到底还是决定露面了。
+PRED_DEADSH_Confident_StartledByObject_001	PRED_DEADSH/Confident	死亡射手	What was that?	那是什么？
+PRED_DEADSH_Confident_StartledYell_001	PRED_DEADSH/Confident	死亡射手	No!	不！
+PRED_DEADSH_Confident_ThugHitByObjectResponse_001	PRED_DEADSH/Confident	死亡射手	Did you find him?!	你们找到他了吗？！
+PRED_DEADSH_Confident_BMBreaksLOS_002	PRED_DEADSH/Confident	死亡射手	Ha, gotcha on the run.	哈，把你吓跑了吧。
+PRED_DEADSH_Confident_BMVanished_002	PRED_DEADSH/Confident	死亡射手	Huh... Bat's got moves.	哈……那只蝙蝠还真有两下子。
+PRED_DEADSH_Confident_BMVanishedResponse_002	PRED_DEADSH/Confident	死亡射手	Stop making excuses and start looking for him!	别找借口了，快去找他！
+PRED_DEADSH_Confident_FindManDown_002	PRED_DEADSH/Confident	死亡射手	This guy's done. Who's taking his place?	这家伙完了。谁来接他的位置？
+PRED_DEADSH_Confident_HearSonicBatarang_002	PRED_DEADSH/Confident	死亡射手	Hey. One of you idiots - shut that thing off.	嘿。你们哪个白痴，去把那东西关掉。
+PRED_DEADSH_Confident_HitByObject_002	PRED_DEADSH/Confident	死亡射手	This ain't helping your cause.	这对你可没好处。
+PRED_DEADSH_Confident_OrderFindBM_002	PRED_DEADSH/Confident	死亡射手	No more excuses!	不许再找借口！
+PRED_DEADSH_Confident_SpotBatman_002	PRED_DEADSH/Confident	死亡射手	Ha! There's the sunova bitch.	哈！那个狗娘养的在那里。
+PRED_DEADSH_Confident_StartledByObject_002	PRED_DEADSH/Confident	死亡射手	Huh?	啊？
+PRED_DEADSH_Confident_StartledYell_002	PRED_DEADSH/Confident	死亡射手	<short shout>	（短促的喊声）
+PRED_DEADSH_Confident_ThugHitByObjectResponse_002	PRED_DEADSH/Confident	死亡射手	Is he there?	他在那里吗？
+PRED_DEADSH_Confident_HearSonicBatarang_003	PRED_DEADSH/Confident	死亡射手	Find the source of that noise and kill it.	找到那声音的来源，把它弄掉。
+PRED_DEADSH_FULL_Confident_Extinguisher_first_001	PRED_DEADSH_FULL/Confident	死亡射手	Ah I see... Pretty sneaky.	啊，我懂了……真够狡猾的。
+PRED_DEADSH_FULL_Confident_Extinguisher_second_001	PRED_DEADSH_FULL/Confident	死亡射手	You think I'm falling for that again	你以为我还会再上那种当
+PRED_DEADSH_FULL_Confident_Smoke_escape_001	PRED_DEADSH_FULL/Confident	死亡射手	Smoke huh? Smart.	用烟，是吧？聪明。
+PRED_DEADSH_FULL_Confident_WallExplodes_001	PRED_DEADSH_FULL/Confident	死亡射手	Well played!	干得漂亮！
+PRED_DEADSH_FULL_Confident_Extinguisher_first_002	PRED_DEADSH_FULL/Confident	死亡射手	Damnit, it's just a diversion.	该死，只是声东击西。
+PRED_DEADSH_FULL_Confident_Extinguisher_second_002	PRED_DEADSH_FULL/Confident	死亡射手	Come on, haven't you got any new tricks?	得了吧，你就没有什么新花招吗？
+PRED_DEADSH_FULL_Confident_Smoke_escape_002	PRED_DEADSH_FULL/Confident	死亡射手	Sunova bitch! Where did you go?	狗娘养的！你去哪了？
+PRED_DEADSH_FULL_Confident_WallExplodes_002	PRED_DEADSH_FULL/Confident	死亡射手	Nice try.	想得美。

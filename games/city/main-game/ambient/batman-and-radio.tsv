@@ -1,0 +1,187 @@
+id	scene	speaker	en	zh
+Batarang_01	CHAR_BATMAN/Batarang	蝙蝠侠	Throwing another Batarang will give away my position.	再扔蝙蝠镖会暴露我的位置。
+Cant_leave_mayor_01	CHAR_BATMAN/Cant_leave_mayor	蝙蝠侠	I can't leave the Mayor to die. I need to go back.	我不能丢下市长等死。我得回去。
+Cant_leave_ryder_01	CHAR_BATMAN/Cant_leave_ryder	蝙蝠侠	I can't leave Ryder alone. They'll kill him.	我不能丢下莱德一个人。他们会杀了他的。
+Cant_leave_ryder_02	CHAR_BATMAN/Cant_leave_ryder	蝙蝠侠	Jack Ryder will be torn apart if I leave him there.	我要是把杰克·莱德丢在那儿，他会被撕成碎片的。
+Cant_leave_taser_01	CHAR_BATMAN/Cant_leave_taser	蝙蝠侠	I can't leave those people to die. I should save them before moving on.	我不能丢下那些人等死。得先救了他们再走。
+Cant_leave_Vale_01	CHAR_BATMAN/Cant_leave_Vale	蝙蝠侠	I need to save Vicki Vale. She'll die if I leave her.	我得去救维琪·维尔。我要是丢下她，她就没命了。
+Cops_Find_cops	CHAR_BATMAN/Cops	蝙蝠侠	I should find all the missing cops before going after Penguin.	我该先找到所有失踪的警察，再去对付企鹅人。
+Cops_Find_cops-2	CHAR_BATMAN/Cops	蝙蝠侠	I should find all the missing GCPD officers.	我该找到所有失踪的GCPD警官。
+Cops_Find_cops-3	CHAR_BATMAN/Cops	蝙蝠侠	There are still GCPD officer in trouble. I should find them first.	还有GCPD警官身处险境。我该先找到他们。
+Cops_ice_Find_cops	CHAR_BATMAN/Cops_ice	蝙蝠侠	I can't leave without freeing the other undercover cops.	其他卧底警察还没救出来，我不能走。
+Cops_ice_Find_cops_2	CHAR_BATMAN/Cops_ice	蝙蝠侠	The undercover cops need my help. If I leave them in the ice they'll freeze to death.	卧底警察需要我帮忙。我要是把他们留在冰里，他们会冻死的。
+Crane_06	CHAR_BATMAN/Crane	蝙蝠侠	I need to get into Joker's office first.	我得先进小丑的办公室。
+Deadshot_Can_wait_01	CHAR_BATMAN/Deadshot_Can_wait	蝙蝠侠	I need to stop the bombing. Deadshot will have to wait.	我得阻止轰炸。死亡射手只能先等等。
+Destroy_last_crate_01	CHAR_BATMAN/Destroy_last_crate	蝙蝠侠	I should destroy the last TITAN container before I leave here.	走之前，我该把最后一个泰坦容器毁掉。
+Dont_leave_burlow_01	CHAR_BATMAN/Dont_leave_burlow	蝙蝠侠	I need to rescue that guard.	我得救那个护卫。
+Dont_leave_burlow_02	CHAR_BATMAN/Dont_leave_burlow	蝙蝠侠	The guard needs my help.	那个护卫需要我帮忙。
+Dont_leave_GCPD_01	CHAR_BATMAN/Dont_leave_GCPD	蝙蝠侠	I need that radio.	我需要那台无线电。
+Dont_leave_GCPD_02	CHAR_BATMAN/Dont_leave_GCPD	蝙蝠侠	I can't leave without that radio.	没拿到那台无线电，我不能走。
+Dont_use_gadget_ninja_01	CHAR_BATMAN/Dont_use_gadget_ninja	蝙蝠侠	If I do that, she'll get away.	我那样做的话，她就跑了。
+Dont_use_gadget_ninja_02	CHAR_BATMAN/Dont_use_gadget_ninja	蝙蝠侠	I've got no time to use that. She'll escape.	我没时间用那个。她会逃掉的。
+Dont_use_gadget_ninja_03	CHAR_BATMAN/Dont_use_gadget_ninja	蝙蝠侠	I can't do that right now.	我现在不能这么做。
+End_blood_trail_02	CHAR_BATMAN/End_blood_trail	蝙蝠侠	The blood trail has run out. The only way I'm going to find that assassin is to locate more evidence.	血迹断了。要找到那名刺客，我只能再找更多证据。
+Explosive_hostage_1	CHAR_BATMAN/Explosive_hostage	蝙蝠侠	If I detonate the gel, the hostages will be hurt.	如果我引爆凝胶，人质会受伤的。
+Explosive_hostage_1-2	CHAR_BATMAN/Explosive_hostage	蝙蝠侠	I can't detonate the explosive gel near the hostages.	我不能在人质附近引爆爆炸凝胶。
+Fail_mag_fail	CHAR_BATMAN/Fail_mag	蝙蝠侠	I'm too close to fire. I'll be crushed.	离得太近了，不能开枪。我会被压扁的。
+Fail_mag_fail-2	CHAR_BATMAN/Fail_mag	蝙蝠侠	If I fire the Remote Electrical Charge from here, I'll be crushed.	要是从这儿发射遥控电荷枪，我会被压扁的。
+Fail_Ninja_Fail	CHAR_BATMAN/Fail_Ninja	蝙蝠侠	I've lost her.	我把她跟丢了。
+Fail_Ninja_Fail-2	CHAR_BATMAN/Fail_Ninja	蝙蝠侠	She got away!	她跑了！
+Find_Jammers_first_01	CHAR_BATMAN/Find_Jammers_first	蝙蝠侠	Penguin's jammers are stopping my progress. I need to take them out first.	企鹅人的干扰器挡住了我。我得先解决它们。
+Find_Jammers_first_02	CHAR_BATMAN/Find_Jammers_first	蝙蝠侠	I need to destroy the jammers first.	我得先毁掉那些干扰器。
+Find_new_route_through_chimney_01	CHAR_BATMAN/Find_new_route_through_chimney	蝙蝠侠	It looks like I can't use any of the low routes to enter the Steel Mill. I'm going to have to look higher up.	看来我从低处进不了钢铁厂。得往高处找找。
+Find_new_route_through_chimney_02	CHAR_BATMAN/Find_new_route_through_chimney	蝙蝠侠	If I'm going to find a way into the Steel Mill, I should look upwards. There are no safe routes in on the ground.	要找进钢铁厂的路，我就该往上看。地面上没有安全的入口。
+Find_secret_door_01	CHAR_BATMAN/Find_secret_door	蝙蝠侠	The tracker is telling me that the assassin is on the other side of the wall. There must be a route through. Maybe it's a hidden one.	追踪器显示，刺客就在墙的另一边。一定有路能过去。也许是条暗道。
+First_jamming_tower_01	CHAR_BATMAN/First_jamming_tower	蝙蝠侠	The jamming tower has 3 terminals attached. I'll need to destroy all three to shut it down.	这座干扰塔连着3个终端。我得把三个全毁掉，才能关掉它。
+Freeze_jammer_fail_01	CHAR_BATMAN/Freeze_jammer_fail	蝙蝠侠	Freeze's override won't work from this range.	离这么远，急冻人的覆写芯片不起作用。
+Freeze_jammer_fail_02	CHAR_BATMAN/Freeze_jammer_fail	蝙蝠侠	I'm too far away. The override won't work this far away.	我离得太远了。这个距离，覆写芯片不起作用。
+Freeze_jammer_not_used_01	CHAR_BATMAN/Freeze_jammer_not_used	蝙蝠侠	I need to use the override to get past Penguin.	要过企鹅人这一关，我得用覆写芯片。
+Frontend_taunt_Batman	CHAR_BATMAN/Frontend_taunt	蝙蝠侠	You want some?	你们也想尝尝？
+Frontend_taunt_Batman-2	CHAR_BATMAN/Frontend_taunt	蝙蝠侠	Bring it on.	放马过来。
+Frontend_taunt_Batman-3	CHAR_BATMAN/Frontend_taunt	蝙蝠侠	You're going down.	你们要完蛋了。
+Frontend_taunt_Batman-4	CHAR_BATMAN/Frontend_taunt	蝙蝠侠	This is not going to be pretty.	场面不会好看的。
+Frontend_taunt_Batman-5	CHAR_BATMAN/Frontend_taunt	蝙蝠侠	Don't make me hurt you.	别逼我动手。
+Gadget_Hostage_01	CHAR_BATMAN/Gadget_Hostage	蝙蝠侠	If I do that, the hostage-taker will kill the hostage.	我那样做的话，劫持者会杀了人质。
+GCPD_Safe_01	CHAR_BATMAN/GCPD_Safe	蝙蝠侠	I need to take out Freeze to open the safe.	要打开保险箱，我得先解决急冻人。
+Get_penguin_radio_01	CHAR_BATMAN/Get_penguin_radio	蝙蝠侠	Penguin's communicating with his crew using that radio. I should grab it.	企鹅人就是用那台无线电跟手下联络的。我该去拿来。
+Get_penguin_radio_02	CHAR_BATMAN/Get_penguin_radio	蝙蝠侠	I should grab that radio. I can use it to listen into Penguin's communications.	我该去拿那台无线电。我用它就能监听企鹅人的通讯。
+Go_to_Subway_01	CHAR_BATMAN/Go_to_Subway	蝙蝠侠	I need to turn back and head towards the subway terminal.	我得掉头，往地铁总站走。
+Grapnel_Boost_01	CHAR_BATMAN/Grapnel_Boost	蝙蝠侠	I need to grapple further for the boost to kick in.	我得把抓钩射得更远，加速才会启动。
+Hints_FuseBox_Hint	CHAR_BATMAN/Hints	蝙蝠侠	That fuse box is providing power to the gates. If I overload it somehow, the fuses should blow and the locks will be disabled.	那个保险丝盒在给闸门供电。我只要想办法让它过载，保险丝就会烧断，门锁也就失效了。
+Hints_FuseBox_Hint_2	CHAR_BATMAN/Hints	蝙蝠侠	A Batarang will hold enough charge to overload the fuse box.	蝙蝠镖上带的电荷，足够让保险丝盒过载。
+Hold_tight_01	CHAR_BATMAN/Hold_tight	蝙蝠侠	Hold tight.	坚持住。
+Hold_tight_02	CHAR_BATMAN/Hold_tight	蝙蝠侠	Hang on.	撑住。
+Hostages_Hostage_Taken_-2	CHAR_BATMAN/Hostages_Hostage_Taken	蝙蝠侠	One of Penguin's crew has taken that cop hostage. The only way to save him is to make sure his captor doesn't see me.	企鹅人的一个手下劫持了那个警察。要救他，只能不让那家伙发现我。
+Hostages_Hostage_Taken_CHAR_BATMAN_Hostages_Hostage_Taken	CHAR_BATMAN/Hostages_Hostage_Taken	蝙蝠侠	One of Joker's men is using that doctor as a hostage. I need to save her without her captor seeing me.	小丑的一个手下劫持了那个医生。我得救她，不能让那家伙发现我。
+Hostages_quiet_Quiet	CHAR_BATMAN/Hostages_quiet	蝙蝠侠	You're safe. Stay quiet.	你安全了。别出声。
+Hostages_quiet_Quiet-2	CHAR_BATMAN/Hostages_quiet	蝙蝠侠	You'll be OK. Wait here and don't make a noise.	你会没事的。在这儿等着，别弄出动静。
+Inestigate_Crime_Scene_01	CHAR_BATMAN/Inestigate_Crime_Scene	蝙蝠侠	I should investigate this crime scene before moving on.	我该先调查这个犯罪现场，再继续前进。
+Inestigate_Crime_Scene_02	CHAR_BATMAN/Inestigate_Crime_Scene	蝙蝠侠	I need to investigate this crime scene.	我得调查一下这个犯罪现场。
+Inestigate_Crime_Scene_03	CHAR_BATMAN/Inestigate_Crime_Scene	蝙蝠侠	I'm in a crime scene. I should investigate before moving on.	这里是犯罪现场。我该先调查，再继续前进。
+Inestigate_Crime_Scene_04	CHAR_BATMAN/Inestigate_Crime_Scene	蝙蝠侠	I should scan this crime scene.	我该扫描一下这个犯罪现场。
+Jammed_frequencies_01	CHAR_BATMAN/Jammed_frequencies	蝙蝠侠	Penguin's blocking all radio frequencies in Arkham City except the one he's using to communicate with his men.	企鹅人屏蔽了阿卡姆之城的所有无线电频率，只留下他跟手下联络用的那一个。
+Jammer_fail_deadshot_CHAR_BATMAN_Jammer_Fail_Deadshot	CHAR_BATMAN/Jammer_fail_deadshot	蝙蝠侠	Deadshot's weapons are custom made. The Jammer won't disable them.	死亡射手的武器是特制的。干扰器对它们没用。
+Jammers_destroyed_01	CHAR_BATMAN/Jammers_destroyed	蝙蝠侠	One jammer down. I should look for more.	毁掉一台干扰器了。我该再找找别的。
+Jammers_destroyed_02	CHAR_BATMAN/Jammers_destroyed	蝙蝠侠	The signal's blocked again. Sounds like Penguin's final jammer was activated somewhere underneath Arkham City.	信号又被屏蔽了。听起来，企鹅人的最后一台干扰器，是在阿卡姆之城地下某处启动的。
+Jammers_destroyed_03	CHAR_BATMAN/Jammers_destroyed	蝙蝠侠	The entrance to the old subway station. The jammers must be hidden in the tunnels underneath Arkham City.	这是旧地铁站的入口。干扰器一定藏在阿卡姆之城地下的隧道里。
+Jammers_destroyed_07	CHAR_BATMAN/Jammers_destroyed	蝙蝠侠	There are still more jammers active in Arkham City.	阿卡姆之城里还有干扰器在运转。
+Jammers_destroyed_all_goto_museum	CHAR_BATMAN/Jammers_destroyed	蝙蝠侠	That was the last jammer. I should be able to get into the museum now.	那是最后一台干扰器。我现在应该能进博物馆了。
+lookout_for_hush_victims_01	CHAR_BATMAN/lookout_for_hush_victims	蝙蝠侠	"There may be more victims of the ""Identity Thief"" in Arkham City. I should look out for them."	阿卡姆之城里，也许还有“身份窃贼”的其他受害者。我该留意一下他们。
+Municipal_req_03	CHAR_BATMAN/Municipal_req	蝙蝠侠	This security panel won't unlock without the city municipal codes.	没有市政密码，这块安保面板打不开。
+Municipal_req_04	CHAR_BATMAN/Municipal_req	蝙蝠侠	I can't hack this panel without access to the city municipal codes.	拿不到市政密码，我就没法黑进这块面板。
+MUS_no_Trail_01	CHAR_BATMAN/MUS_no_Trail	蝙蝠侠	I won't be able to follow the assassin without a trail.	没有踪迹，我就跟不上那名刺客。
+MUS_no_Trail_02	CHAR_BATMAN/MUS_no_Trail	蝙蝠侠	I need to isolate a forensic trail. It will lead me straight to the assassin.	我得分离出一条取证踪迹。它会直接带我找到刺客。
+Nav_Door_Locked_DOOR	CHAR_BATMAN/Nav_Door_Locked	蝙蝠侠	This is locked.	锁住了。
+Nav_Door_Locked_DOOR-2	CHAR_BATMAN/Nav_Door_Locked	蝙蝠侠	I can't get through here.	我从这儿过不去。
+Nav_Door_Locked_DOOR-3	CHAR_BATMAN/Nav_Door_Locked	蝙蝠侠	I need to find a different route.	我得另找条路。
+Nav_Door_Locked_DOOR-4	CHAR_BATMAN/Nav_Door_Locked	蝙蝠侠	No way through.	此路不通。
+No_entry_chimney_1	CHAR_BATMAN/No_entry_chimney	蝙蝠侠	The furnace is generating too much heat. I need to find another way in.	熔炉散发的热量太大。我得另找个入口。
+No_entry_chimney_2	CHAR_BATMAN/No_entry_chimney	蝙蝠侠	Oracle, find me a route into the Steel Mill.	神谕，帮我找条进钢铁厂的路。
+No_entry_chimney_3	CHAR_BATMAN/No_entry_chimney	神谕	Let's see. I'm assuming you want the most dangerous route possible.	我看看。我猜，你想要最危险的那条吧。
+No_entry_chimney_4	CHAR_BATMAN/No_entry_chimney	蝙蝠侠	Why change things now?	向来如此，何必要改？
+No_entry_chimney_5	CHAR_BATMAN/No_entry_chimney	神谕	Well you're in luck. The only other way in is via the heat exchanges to the south of the building.	那你运气不错。剩下的唯一入口，是大楼南边的热交换器。
+No_entry_chimney_6	CHAR_BATMAN/No_entry_chimney	神谕	I'll mark it on your map.	我给你标在地图上。
+Platform_grenade_01	CHAR_BATMAN/Platform_grenade	蝙蝠侠	I can't use another grenade. It will make the ice I'm on too unstable.	我不能再用冰冻弹了。我脚下的冰会撑不住的。
+Raft_Gadget_Hostage_02	CHAR_BATMAN/raft	蝙蝠侠	The hostage will be hurt if I try and do that.	我要是那么做，人质会受伤的。
+Riddle_01	CHAR_BATMAN/Riddle	蝙蝠侠	I need to solve the riddle before I can leave.	我得先解开谜语，才能离开。
+Rubble_01	CHAR_BATMAN/rubble	蝙蝠侠	The furnace became too unstable and caused the tunnel to collapse.	熔炉太不稳定，把隧道震塌了。
+Safe_later_01	CHAR_BATMAN/Safe_later	蝙蝠侠	There's no time to do that now. It will take too long to break the ice.	现在没时间干那个。破冰要花太久。
+Safe_later_02	CHAR_BATMAN/Safe_later	蝙蝠侠	I can't do this now. The safe is frozen.	现在不行。保险箱冻住了。
+Save_doctor_in_steel_01	CHAR_BATMAN/Save_doctor_in_steel	蝙蝠侠	I left Doctor Baker in here and told her to hide. I should take down Joker's men in case they find her.	我把贝克医生留在这儿，叫她躲起来。我该把小丑的手下放倒，免得他们找到她。
+Save_generic_Save_her	CHAR_BATMAN/Save_generic	蝙蝠侠	I need to save her.	我得去救她。
+Save_generic_Save_her-2	CHAR_BATMAN/Save_generic	蝙蝠侠	She needs saving.	得有人去救她。
+Save_generic_Save_him	CHAR_BATMAN/Save_generic	蝙蝠侠	I need to save him.	我得去救他。
+Save_generic_Save_him-2	CHAR_BATMAN/Save_generic	蝙蝠侠	He needs saving.	得有人去救他。
+Save_generic_Save_people	CHAR_BATMAN/Save_generic	蝙蝠侠	I need to save these people.	我得去救这些人。
+Save_generic_Save_people-2	CHAR_BATMAN/Save_generic	蝙蝠侠	The people need saving.	得有人去救这些人。
+Save_Talia_02	CHAR_BATMAN/Save_Talia	蝙蝠侠	Talia needs my help. I need to find her now.	塔利亚需要我帮忙。我现在就得找到她。
+Save_Talia_03	CHAR_BATMAN/Save_Talia	蝙蝠侠	Talia is in danger. I need to find her first.	塔利亚有危险。我得先找到她。
+Save_Talia_Gliding_01	CHAR_BATMAN/Save_Talia_Gliding	蝙蝠侠	Talia needs my help. I need to find her now.	塔利亚需要我帮忙。我现在就得找到她。
+Save_vv_1	CHAR_BATMAN/Save_vv	蝙蝠侠	Vicki Vale is still reporting from the crash site. I need to get her to safety.	维琪·维尔还在坠机地点报道。我得把她带到安全的地方。
+Secure_Area_01	CHAR_BATMAN/Secure_Area	蝙蝠侠	I need to secure this area first.	我得先控制住这片区域。
+Secure_Area_02	CHAR_BATMAN/Secure_Area	蝙蝠侠	This area needs securing before I move on.	我得先控制住这片区域，再继续前进。
+Steam_01	CHAR_BATMAN/steam	蝙蝠侠	The steam is blocking the exit. If I follow the pipe back, I may find a way to shut it down.	蒸汽堵住了出口。我顺着管道往回找，也许能找到办法关掉它。
+Steam_02	CHAR_BATMAN/steam	蝙蝠侠	That switch should shutdown the steam.	那个开关应该能关掉蒸汽。
+TAUNT_Fight_Taunts_TAUNT	CHAR_BATMAN/Taunt	蝙蝠侠	Isn't this a school night?	你们明天不用上学吗？
+TAUNT_Fight_Taunts_TAUNT-8	CHAR_BATMAN/Taunt	蝙蝠侠	Let's make this quick!	速战速决吧！
+TAUNT_Fight_Taunts_TAUNT-10	CHAR_BATMAN/Taunt	蝙蝠侠	Just you guys? Pity.	就你们几个？真可惜。
+TAUNT_Fight_Taunts_TAUNT-11	CHAR_BATMAN/Taunt	蝙蝠侠	Are you looking for me?	你们在找我吗？
+TAUNT_Fight_Taunts_TAUNT-2	CHAR_BATMAN/Taunt	蝙蝠侠	You want some? Fine with me.	你们也想尝尝？我没意见。
+TAUNT_Fight_Taunts_TAUNT-3	CHAR_BATMAN/Taunt	蝙蝠侠	You're mine! All of you.	你们一个都跑不了！
+TAUNT_Fight_Taunts_TAUNT-4	CHAR_BATMAN/Taunt	蝙蝠侠	You're all going down.	你们都要完蛋了。
+TAUNT_Fight_Taunts_TAUNT-5	CHAR_BATMAN/Taunt	蝙蝠侠	One word of advice. Run!	给你们一句忠告。快跑！
+TAUNT_Fight_Taunts_TAUNT-6	CHAR_BATMAN/Taunt	蝙蝠侠	You fools are going down.	你们这帮傻瓜要完蛋了。
+TAUNT_Fight_Taunts_TAUNT-7	CHAR_BATMAN/Taunt	蝙蝠侠	I don't have time for this. Let's make it quick!	我没工夫跟你们耗。速战速决吧！
+Thawing_ice_01	CHAR_BATMAN/Thawing_ice	蝙蝠侠	It looks like the ice is beginning to thaw.	冰好像开始化了。
+TYGER_Req_01	CHAR_BATMAN/TYGER_Req	蝙蝠侠	This panel is protected using TYGER encryption protocols. I can't decrypt it without access to the Master Control Program Strange uses.	这块面板有TYGER加密协议保护。拿不到斯特兰奇用的主控程序，我就没法解密。
+UnderC2_Sword_01	CHAR_BATMAN/UnderC2_Sword	蝙蝠侠	It looks like a sword fits here.	看样子，这里能插进一把剑。
+Water_too_hot_01	CHAR_BATMAN/Water_too_hot	蝙蝠侠	This water is at boiling point. The suit won't protect me. I need to find an alternative route.	这水是滚烫的。战衣保护不了我。我得另找条路。
+Water_too_hot_02	CHAR_BATMAN/Water_too_hot	蝙蝠侠	This water is too dangerous to cross. I should try to find a different way into the Steel Mill.	从这水里过去太危险了。我该另找条进钢铁厂的路。
+Zsasz_no_door_01	CHAR_BATMAN/Zsasz_no_door	蝙蝠侠	I need to get to that phone first. If I don't, Zsasz will kill his hostage.	我得先赶到那部电话那儿。不然，萨斯会杀了人质。
+Zsasz_no_door_02	CHAR_BATMAN/Zsasz_no_door	蝙蝠侠	Zsasz will kill the hostage if I don't find his phone. I need to do that first.	我要是找不到萨斯打来的电话，他会杀了人质。我得先办这件事。
+Cold_Done	FORENSICS/COLD	蝙蝠侠	The old GCPD building? Freeze must be using one of the old forensic labs. I've got to get in there.	旧GCPD大楼？急冻人一定是在用那里的旧取证实验室。我得进去。
+Cold_Correct_-2	FORENSICS/Cold_Correct	蝙蝠侠	Freeze's lab must be this way.	急冻人的实验室一定在这边。
+Cold_Correct_FORENSICS_Cold_Correct	FORENSICS/Cold_Correct	蝙蝠侠	I'm definitely heading towards the coldest point.	没错，我正朝最冷的地方走。
+ace_jump_ZP1_BM_Ace_Jump	ZP1_BM/ace_jump	蝙蝠侠	I can just about make that jump to the Ace Chemicals building. I'll be able to climb up from there.	到ACE化工厂大楼，我勉强能跳过去。从那儿就能往上爬了。
+BM_ALF_CURE_INTRO_SIDE_MADHATTER_BM_ALF_CURE_INTRO_01	MAP/BM_ALF_CURE_INTRO	阿尔弗雷德	Good news, Master Bruce: I believe we have identified the cure. Mr. Fox has manufactured enough to heal you and is working on a larger batch for the people of Gotham.	好消息，布鲁斯少爷：我想我们已经确认了解药的配方。福克斯先生制作了足够治好您的量，正在为哥谭市民赶制更大的一批。
+BM_ALF_CURE_INTRO_SIDE_MADHATTER_BM_ALF_CURE_INTRO_03	MAP/BM_ALF_CURE_INTRO	阿尔弗雷德	The Batwing has been dispatched and it should be within your vicinity shortly. I'm sure I don't need to remind you to not waste any time in taking it.	蝙蝠战机已经派出，很快就会到您附近。我想不必提醒您，请尽快服用，不要耽搁。
+BM_OR_recogniseshot2_map_SIDE_DEADSHOT_BM_OR_recogniseshot2_map_01	MAP/BM_OR_recogniseshot2_map	神谕	The Batcomputer has detected another round fired from Deadshot's weapon.	蝙蝠电脑又检测到死亡射手的武器开了一枪。
+BM_OR_recogniseshot2_map_SIDE_DEADSHOT_BM_OR_recogniseshot2_map_02	MAP/BM_OR_recogniseshot2_map	神谕	I've analyzed the impact sound and the bullet struck in this approximate location.	我分析了撞击声，子弹大概打在这个位置。
+BM_OR_recogniseshot2_map_SIDE_DEADSHOT_BM_OR_recogniseshot2_map_03	MAP/BM_OR_recogniseshot2_map	神谕	His next victim will be here somewhere.	下一个受害者就在这附近。
+BM_OR_recogniseshot2_map_SIDE_DEADSHOT_BM_OR_recogniseshot2_map_04	MAP/BM_OR_recogniseshot2_map	神谕	Deadshot must be stopped.	必须阻止死亡射手。
+BM_OR_recogniseshot_map_SIDE_DEADSHOT_BM_OR_recogniseshot_map_01	MAP/BM_OR_recogniseshot_map	神谕	Batman, I've detected the distinctive sound of Deadshot's sniper rifle firing again inside Arkham City.	蝙蝠侠，我检测到死亡射手的狙击步枪又在阿卡姆之城里开火了，那声音很特别。
+BM_OR_recogniseshot_map_SIDE_DEADSHOT_BM_OR_recogniseshot_map_02	MAP/BM_OR_recogniseshot_map	神谕	I've triangulated the bullet impact sound to this location.	我用三角定位，把子弹的撞击声定在了这个位置。
+BM_OR_recogniseshot_map_SIDE_DEADSHOT_BM_OR_recogniseshot_map_03	MAP/BM_OR_recogniseshot_map	神谕	If Deadshot has killed again the victim will be in this vicinity.	如果死亡射手又杀了人，受害者就在这附近。
+CH2_TYGER_copter_spots_flare_RADIO_SCAN_CH2_TYGER_copter_spots_flare_01	MAP/CH2_TYGER_copter_spots_flare	TYGER守卫4	AIR TYGER 5 to command. We have visual on a distress flare on a rooftop in the East Arkham district. How should we proceed?	TYGER空中5号呼叫指挥部。我们看到东阿卡姆区的楼顶上有一枚求救信号弹。我们该怎么处理？
+CH2_TYGER_copter_spots_flare_RADIO_SCAN_CH2_TYGER_copter_spots_flare_02	MAP/CH2_TYGER_copter_spots_flare	雨果·斯特兰奇	Ignore it. Most likely Mr. Wayne is attempting to contact his people. It won't do him any good. He will die in Arkham City.	别管它。十有八九是韦恩先生想联系他的人。对他没有用的。他会死在阿卡姆之城。
+CH3_Lost_contact_church_RADIO_SCAN_CH3_Lost_contact_church_02	MAP/CH3_Lost_contact_church	TYGER守卫2	TYGER command, this is AT 5. I have visual on the church.	TYGER指挥部，这里是AT5。我看到教堂了。
+CH3_Lost_contact_church_RADIO_SCAN_CH3_Lost_contact_church_03	MAP/CH3_Lost_contact_church	雨果·斯特兰奇	Are there signs of life?	有生命迹象吗？
+CH3_Lost_contact_church_RADIO_SCAN_CH3_Lost_contact_church_04	MAP/CH3_Lost_contact_church	TYGER守卫2	Thermal scans reveal no movement. It's empty.	热成像扫描没有发现动静。里面是空的。
+CH3_Lost_contact_church_RADIO_SCAN_CH3_Lost_contact_church_05	MAP/CH3_Lost_contact_church	雨果·斯特兰奇	Good. Leave Cash and his pathetic team to die. They were never a part of our mission.	很好。让凯什和他那支可怜的队伍等死吧。他们从来就不是我们任务的一部分。
+CH3_Tyger_Discovered_Hush_Victim_1_STREETS_A5_CH3_Tyger_Discovered_Hush_Victim_1_01	MAP/CH3_Tyger_Discovered_Hush_Victim_1	TYGER守卫1	TYGER Command, this is Air TYGER 7. We are approaching the designated location.	TYGER指挥部，这里是TYGER空中7号。我们正在接近指定地点。
+CH3_Tyger_Discovered_Hush_Victim_1_STREETS_A5_CH3_Tyger_Discovered_Hush_Victim_1_02	MAP/CH3_Tyger_Discovered_Hush_Victim_1	TYGER守卫1	The alleyway is empty. Thermal scans show no activity... hold on... there's a body, it appears to be naked. Heat traces... not been dead long. Jeez, it looks like someone's cut off his face!	小巷是空的。热成像扫描没有活动……等等……有一具尸体，好像没穿衣服。还有余热……死了没多久。天哪，看着像是有人把他的脸割掉了！
+CH3_Tyger_Discovered_Hush_Victim_1_STREETS_A5_CH3_Tyger_Discovered_Hush_Victim_1_03	MAP/CH3_Tyger_Discovered_Hush_Victim_1	雨果·斯特兰奇	Most unusual. Continue with your patrol, Captain. None of the inmates match this M.O. I presume it to be merely a territorial dispute. A message perhaps.	很不寻常。继续巡逻，队长。没有哪个囚犯的作案手法与此相符。我想只是地盘之争。也许是在传递什么信息。
+CH3_Tyger_Discovered_Hush_Victim_1_STREETS_A5_CH3_Tyger_Discovered_Hush_Victim_1_04	MAP/CH3_Tyger_Discovered_Hush_Victim_1	TYGER守卫1	Affirmative.	收到。
+CH5_gadget_in_museum_RADIO_SCAN_CH5_gadget_in_museum_01	MAP/CH5_gadget_in_museum	琼斯警官	Hey, Batman. Can you hear me? It's Officer Jones, back at the museum. Hope you can hear me.	嘿，蝙蝠侠。你听得见吗？我是琼斯警官，在博物馆这边。但愿你听得见。
+CH5_gadget_in_museum_RADIO_SCAN_CH5_gadget_in_museum_02	MAP/CH5_gadget_in_museum	琼斯警官	I'm using one of the radios Penguin's crew were using.	我用的是企鹅人手下的无线电。
+CH5_gadget_in_museum_RADIO_SCAN_CH5_gadget_in_museum_03	MAP/CH5_gadget_in_museum	琼斯警官	We found something in Penguin's stash that the boys think you might be interested in. We're holed up in the Iceberg Lounge. Swing by and we'll show you.	我们在企鹅人藏的东西里发现了一样，弟兄们觉得你可能会感兴趣。我们躲在冰山俱乐部里。你过来一趟，我们拿给你看。
+Challenge_Map_AUGMENTED_Challenge_Map_01	MAP/Challenge_Map	蝙蝠电脑	Augmented Reality Training online	增强现实训练已上线。
+Challenge_Reward_Map_AUGMENTED_Challenge_Reward_Map_01	MAP/Challenge_Reward_Map	蝙蝠电脑	Grapnel Boost upgrade deployed and ready for collection	抓钩加速升级已投放，可以领取。
+Deadshot_find_matching_1_CHAR_BATMAN_Deadshot_find_matching_01	MAP/Deadshot_find_matching_1	蝙蝠侠	The only way I'm going to find Deadshot is to check out each of the locations that match his forensic profile.	我要找到死亡射手，唯一的办法，就是把符合他取证特征的地点一个个查过去。
+Final_map_SIDE_AZRAEL_Final_map_01	MAP/Final_map	蝙蝠侠	The four symbols create a master sigil that looks like it fits over the map of Arkham City.	四个符号拼成了一个完整的印记，看来正好能盖在阿卡姆之城的地图上。
+Find_marker_SIDE_AZRAEL_Find_marker_01	MAP/Find_marker	蝙蝠侠	The symbols have marked a point on the map of Arkham City.	这些符号在阿卡姆之城的地图上标出了一个点。
+Freeze_Nora_Map_SIDE_NORA_Freeze_Nora_Map_01	MAP/Freeze_Nora_Map	急冻人	I managed to track Nora down to somewhere in this area. Please find her for me Batman.	我追踪到，诺拉就在这一带的某个地方。请替我找到她，蝙蝠侠。
+Tyger_Finds_Hush_Victim2_SIDE_HUSH_Tyger_Finds_Hush_Victim2_01	MAP/Tyger_Finds_Hush_Victim2	神谕	"I'm hearing that someone's found another body in an alleyway over near the courthouse. It sounds like it matches the M.O. of the ""Identity Thief. "" I suggest you go check it out."	我听到消息，法院附近的一条小巷里又发现了一具尸体。听起来跟“身份窃贼”的作案手法一样。我建议你去看看。
+Tyger_Finds_Hush_Victim3_SIDE_HUSH_Tyger_Finds_Hush_Victim3_01	MAP/Tyger_Finds_Hush_Victim3	神谕	"It sounds like the ""Identity Thief"" has struck again. I'm hearing that another body's been found in an alley in Park Row; near the main entrance to Arkham City. What is it with serial killers and alleyways anyway?"	听起来，“身份窃贼”又作案了。我听到消息，公园街的一条小巷里又发现了一具尸体；就在阿卡姆之城正门附近。连环杀手怎么都这么喜欢小巷啊？
+VIC1_shout_to_anyone_SIDE_DEADSHOT_VIC1_shout_to_anyone_01	MAP/VIC1_shout_to_anyone	政治犯3	Please! I'm on the roof of the old Gotham FM building. Someone's after me! I don't know who. He's gonna find me. I need help!	求求你们！我在老哥谭调频大楼的楼顶上。有人在追我！我不知道是谁。他会找到我的。我需要帮助！
+VIC1_shout_to_anyone_SIDE_DEADSHOT_VIC1_shout_to_anyone_02	MAP/VIC1_shout_to_anyone	政治犯3	If anyone can hear this, I'm on the roof of the old Gotham FM building. I think it's on the North bank of the Gotham River. Someone's hunting me. I need help!	要是有人听得见，我在老哥谭调频大楼的楼顶上。我想是在哥谭河的北岸。有人在追杀我。我需要帮助！
+VIC1_shout_to_anyone_SIDE_DEADSHOT_VIC1_shout_to_anyone_03	MAP/VIC1_shout_to_anyone	政治犯3	Can anyone help me?! Please! I'm trapped on the roof of the Gotham FM building, up to the north. I don't know... I don't know how much longer I can stay hidden. Someone's trying to kill me.	有没有人能帮帮我？！求求你们！我困在哥谭调频大楼的楼顶上了，在北边。我不知道……我不知道还能躲多久。有人想杀我。
+Spot_amored_Spot_armored_01	New_help/Spot_amored	蝙蝠侠	He's wearing body armor. I'll need to unleash a series of quick, focused attacks to penetrate his defenses.	他穿着防弹衣。我得打出一连串快速、集中的攻击，才能突破他的防御。
+Spot_jammer_01	New_help/Spot_jammer	蝙蝠侠	Someone in this room is using a signal jammer. I need to neutralize him so that I can scan the room for targets.	这个房间里有人在用信号干扰器。我得解决他，才能扫描房间里的目标。
+Spot_minelayer_02	New_help/Spot_minelayer	蝙蝠侠	That thug's armed with proximity mines.	那个混混带着感应地雷。
+Spot_shield_01	New_help/Spot_shield	蝙蝠侠	They've started using shields. They'll block head on attacks but that shield can't protect them from above.	他们开始用盾牌了。正面攻击会被他们挡住，可那面盾牌挡不住从上面来的攻击。
+Spot_sniper_01	New_help/Spot_sniper	蝙蝠侠	There's a sniper. He's covering the entire room. If he sees me I'm dead.	有个狙击手。他盯着整个房间。要是被他看见，我就死定了。
+Spot_taser_01	New_help/Spot_taser	蝙蝠侠	Those TYGER guards have stun sticks. I need to attack from behind to avoid being hit.	那些TYGER守卫有电击棒。我得从背后攻击，免得被打中。
+CH_ZERO/CH0_ENCRYPTION_CARD2_01	CH_ZERO	TYGER直升机	All units, this is AIR TYGER 4. We have confirmation that Prisoner 4011 is in the courthouse. I repeat, Catwoman is in the Courthouse.	所有单位注意，这里是TYGER空中4号。已确认，4011号囚犯在法院。重复，猫女在法院。
+CH_ZERO/CH0_ENCRYPTION_CARD2_02	CH_ZERO	雨果·斯特兰奇	Is she in danger?	她有危险吗？
+CH_ZERO/CH0_ENCRYPTION_CARD2_03	CH_ZERO	TYGER直升机	Affirmative. Target is being held by Dent. We believe he intends to kill her. How should we proceed?	有。目标在丹特手上。我们认为他打算杀了她。我们怎么处置？
+CH_ZERO/CH0_ENCRYPTION_CARD2_04	CH_ZERO	雨果·斯特兰奇	Stand down. Let Two-Face have his fun.	按兵不动。让双面人玩个痛快。
+CH_ZERO/CH0_ENCRYPTION_CARD2_05	CH_ZERO	TYGER直升机	Understood.	明白。
+GCPD/CH3_Penguin_Radio_01	GCPD	企鹅人混混	We can't find it. It's not here!	我们找不到。不在这儿！
+GCPD/CH3_Penguin_Radio_02	GCPD	企鹅人	Let's get this straight. Are you telling me that you are all so incompetent that you need me to come down there and help you search a room?	咱们把话说清楚。你是在告诉我，你们全都没用到这种地步，要我亲自下去帮你们搜一个房间？
+GCPD/CH3_Penguin_Radio_03	GCPD	企鹅人混混	Errr, no. I mean...	呃，不是。我是说……
+GCPD/CH3_Penguin_Radio_04	GCPD	企鹅人	Well, it sounds like that's what you're saying.	可我听着，你就是这个意思。
+GCPD/CH3_Penguin_Radio_05	GCPD	企鹅人混混	Please, Mr. Cobblepot. I didn't mean it. We'll find it.	求您了，科波特先生。我不是那个意思。我们会找到的。
+GCPD/CH3_Penguin_Radio_08	GCPD	企鹅人	Good. Oh yeah, one last thing. I hear Batman's coming your way. Good luck.	很好。哦对了，最后一件事。我听说蝙蝠侠正往你们那儿去。祝你们好运。
+RIDDLER_Enigma/Got_enough_trophies_01	RIDDLER_Enigma	谜语人	So you actually completed enough of my challenges. Was it hard? I hope so, because it is time for a reward. And what's more rewarding than a riddle?	看来你真的完成了我足够多的挑战。难吗？但愿如此，因为到了领奖的时候。还有什么奖赏，比一道谜语更好呢？
+RIDDLER_Enigma/Got_enough_trophies_02	RIDDLER_Enigma	谜语人	Well done, Dark Knight. Well done. You have completed enough of my challenges so now all you have to do is solve my riddle and save the day. Can you do it?	干得漂亮，黑暗骑士。干得漂亮。你完成了我足够多的挑战，现在你只要解开我的谜语，就能力挽狂澜。你做得到吗？
+RIDDLER_Enigma/Got_enough_trophies_03	RIDDLER_Enigma	谜语人	You actually managed to complete enough challenges, Dark Knight. If you think that you can hear me clapping then you are obviously suffering from some sort of delusion for I am doing no such thing. Solve my riddle and find the hostage.	你居然真的完成了足够多的挑战，黑暗骑士。如果你觉得听见我在鼓掌，那你显然是出现了某种幻觉，因为我根本没有。解开我的谜语，找到人质。
+RIDDLER_Enigma/Got_enough_trophies_04	RIDDLER_Enigma	谜语人	At last. I suppose I should fulfill my side of the agreement. A riddle for a bat. Can you solve it?	总算等到了。看来我该履行我这边的约定了。给蝙蝠的一道谜语。你解得开吗？
+RIDDLER_Enigma/Hostage_Riddles_01	RIDDLER_Enigma	谜语人	Riddle me this: If you know me, you'll want to share me but if you share me, I'll be gone. What am I?	猜个谜吧：你知道了我，就会想把我分享出去，可你一分享，我就不在了。我是什么？
+RIDDLER_Enigma/Hostage_Riddles_02	RIDDLER_Enigma	谜语人	Riddle me this: The more there is, the less you see. What could I be?	猜个谜吧：我越多，你能看见的就越少。我会是什么呢？
+RIDDLER_Enigma/Hostage_Riddles_03	RIDDLER_Enigma	谜语人	Riddle me this: I have a head, a tail, but never any legs? Do you know what I am?	猜个谜吧：我有正面，也有反面，却从来没有脚。你知道我是什么吗？
+RIDDLER_Enigma/Hostage_Riddles_04	RIDDLER_Enigma	谜语人	Riddle me this: I'll be right under your feet, in the midday sun; you cannot lose me, no matter how you run. What am I?	猜个谜吧：正午的太阳下，我就在你脚底；不管你怎么跑，都甩不掉我。我是什么？
+RIDDLER_Enigma/Hostage_Riddles_05	RIDDLER_Enigma	谜语人	Riddle me this: Hit me hard and I will crack but you'll never stop me staring back. What am I?	猜个谜吧：你用力打我，我就会裂开，可我永远会盯着你看。我是什么？
+RIDDLER_Enigma/Not_enough_01	RIDDLER_Enigma	谜语人	Too soon, Dark Knight. The missing ingredient to finding hostages is secrets and you don't have enough.	太早了，黑暗骑士。想找到人质，还缺一样东西，那就是秘密，而你手里的还不够。
+RIDDLER_Enigma/Not_enough_02	RIDDLER_Enigma	谜语人	Is someone trying to locate a hostage before they've found enough of my secrets? I hope not.	是不是有人还没找到我足够多的秘密，就想去找人质了？但愿不是。
+RIDDLER_Enigma/Not_enough_03	RIDDLER_Enigma	谜语人	I would claim to be surprised at this attempt to retrieve the location before collecting enough secrets but I am not. It was entirely predictable.	秘密还没收集够，就想取得位置，我很想说这让我惊讶，可并没有。完全在意料之中。

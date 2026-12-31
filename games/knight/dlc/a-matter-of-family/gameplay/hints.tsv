@@ -1,0 +1,12 @@
+id	scene	speaker	en	zh
+WBGMDLC_Batgirl/HelpText/CallPartner	WBGMDLC_Batgirl/HelpText		Call Teammate	呼叫队友
+WBGMDLC_Batgirl/HelpText/DropExplosive	WBGMDLC_Batgirl/HelpText		Drop Crate	放下板条箱
+WBGMDLC_Batgirl/HelpText/PullBreak	WBGMDLC_Batgirl/HelpText		Pull the brake	拉下制动器
+WBGMDLC_Batgirl/Tutorial/AttractHackingTuto	WBGMDLC_Batgirl/Tutorial		Some objects can be hacked to attract henchmen, setting them up for a Takedown.	有些物体可以入侵，用来吸引手下，为击倒创造机会。
+WBGMDLC_Batgirl/Tutorial/AttractHackingTuto_GetInPosition	WBGMDLC_Batgirl/Tutorial		Grapple to the ledge and wait for an opportunity to perform a Takedown.	用抓钩抓住平台边缘，等待施展击倒的机会。
+WBGMDLC_Batgirl/Tutorial/BlindHackingTuto	WBGMDLC_Batgirl/Tutorial		Some objects can be hacked to blind henchmen, leaving them open to Silent Takedowns.	有些物体可以入侵，用来使手下暂时看不见，让他们容易遭到无声击倒。
+WBGMDLC_Batgirl/Tutorial/ControlHackingTuto	WBGMDLC_Batgirl/Tutorial		Hacking can also let you take control of objects to reach otherwise inaccessible locations.	入侵还可以让你控制物体，到达原本去不了的地方。
+WBGMDLC_Batgirl/Tutorial/DoorHackTuto	WBGMDLC_Batgirl/Tutorial		Use your Remote Hacking Device to open the door.	用远程黑客装置打开这扇门。
+WBGMDLC_Batgirl/Tutorial/HackingDetectiveVision	WBGMDLC_Batgirl/Tutorial		Activate Detective Mode.	启动侦探模式。
+WBGMDLC_Batgirl/Tutorial/ScareHackingTuto	WBGMDLC_Batgirl/Tutorial		Some objects can be hacked to scare henchmen, leaving them open to quick Takedowns.	有些物体可以入侵，用来惊吓手下，让他们容易被快速击倒。
+WBGMDLC_Batgirl/Tutorial/TakedownHackingTuto	WBGMDLC_Batgirl/Tutorial		Some objects can be hacked to takedown henchmen from a safe distance.	有些物体可以入侵，用来从安全距离击倒手下。

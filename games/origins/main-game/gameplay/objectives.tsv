@@ -1,0 +1,212 @@
+id	scene	speaker	en	zh
+DLCStory1/Story/Description	DLCStory1/Story		On the final leg of his journey to master some of the deadliest martial arts, young Bruce Wayne trekked through the mountainous region of North Korea searching for the fabled monastery where Togakure-ryu had been taught since the Oho period. After a long and exhaustive search he found the secret monastery. There Master Kirigi accepted Bruce as his servant with the promise that he would prepare him for the initiatory test of honor.	年轻的布鲁斯·韦恩立志精通几种最致命的武术。在旅程的最后一段，他跋涉穿越朝鲜的山区，寻找传说中的寺院，户隐流自应保年间起，就在那里传授。经过漫长而艰苦的搜寻，他找到了这座隐秘的寺院。基里吉大师在那里收布鲁斯为仆人，并答应让他做好准备，接受荣誉的入门考验。
+FRONTEND/Objectives/ARTrainingCompleted	FRONTEND/Objectives		DARK KNIGHT CHALLENGE: AR Glide Drill	黑暗骑士挑战：AR滑翔训练
+FRONTEND/Objectives/ARTrainingCompleted1	FRONTEND/Objectives		Complete 3 more AR Glide Drills	再完成3项AR滑翔训练
+FRONTEND/Objectives/ARTrainingCompleted2	FRONTEND/Objectives		Complete 2 more AR Glide Drills	再完成2项AR滑翔训练
+FRONTEND/Objectives/ARTrainingCompleted3	FRONTEND/Objectives		Complete 1 more AR Glide Drill	再完成1项AR滑翔训练
+FRONTEND/Objectives/ARTrainingCompleted4	FRONTEND/Objectives		DARK KNIGHT CHALLENGE: AR GLIDE DRILL COMPLETE	黑暗骑士挑战：AR滑翔训练完成
+FRONTEND/Objectives/ARTrainingNewExercise	FRONTEND/Objectives		New AR Glide Drill downloaded from Batcomputer	已从蝙蝠电脑下载新的AR滑翔训练
+FRONTEND/Objectives/ARTrainingOnline	FRONTEND/Objectives		BATCOMPUTER UPDATE	蝙蝠电脑更新
+FRONTEND/Objectives/ARTrainingOnlineDesc	FRONTEND/Objectives		AR Glide Drills Online	AR滑翔训练已上线
+FRONTEND/Objectives/OW_DYN_CH2_Title	FRONTEND/Objectives		MOST WANTED	最高通缉
+FRONTEND/Objectives/OW_DYN_CH2_Sub	FRONTEND/Objectives		Track Gotham's Most Wanted	追踪哥谭的最高通缉犯
+FRONTEND/Objectives/NewIncidentDetected	FRONTEND/Objectives		INTEL UPDATE	情报更新
+FRONTEND/Objectives/NewIncidentDetectedDesc	FRONTEND/Objectives		New Most Wanted criminal identified	已识别新的最高通缉犯
+FRONTEND/Objectives/CH1_BATCAVE_FindBlackMask	FRONTEND/Objectives		Locate Black Mask	找到黑面具
+FRONTEND/Objectives/CH1_BG_Sub_FollowDestruction	FRONTEND/Objectives		Track down Commissioner Loeb	追查洛布局长的下落
+FRONTEND/Objectives/CH1_BG_Sub_GoToExecution	FRONTEND/Objectives		Gain access to the Execution Chamber	进入行刑室
+FRONTEND/Objectives/CH1_BG_Sub_CatchUpBlackMask01	FRONTEND/Objectives		Pursue Black Mask	追捕黑面具
+FRONTEND/Objectives/CH1_BG_Sub_DefeatCroc	FRONTEND/Objectives		Defeat Killer Croc	击败杀手鳄
+FRONTEND/Objectives/CH1_BatCave_Main_AnalyzeMemoryStick	FRONTEND/Objectives		Use the Batcomputer to analyze the memory card	用蝙蝠电脑分析存储卡
+FRONTEND/Objectives/CH2_BATCAVE_Main_AnalyzeMemoryStick	FRONTEND/Objectives		Use the Batcomputer to analyze the memory card	用蝙蝠电脑分析存储卡
+FRONTEND/Objectives/CH2_BATCAVE_TrackPenguin	FRONTEND/Objectives		Track down the Penguin	追查企鹅人的下落
+FRONTEND/Objectives/CH2_BATCAVE_Main_SearchArmsDeal	FRONTEND/Objectives		Interrogate Penguin's arms dealer	审问企鹅人的军火贩子
+FRONTEND/Objectives/E3_JezebelPlaza	FRONTEND/Objectives		Interrogate Penguin's arms dealer	审问企鹅人的军火贩子
+FRONTEND/Objectives/CH2_TOWER_Main_ExitTower	FRONTEND/Objectives		Deactivate the jamming signal	停用干扰信号
+FRONTEND/Objectives/Ch2_TowerLocation	FRONTEND/Objectives		Deactivate the jamming signal	停用干扰信号
+FRONTEND/Objectives/CH2_OW_Jammers	FRONTEND/Objectives		Collect first SIM card to triangulate Penguin's position	取得第一张SIM卡，三角定位企鹅人的位置
+FRONTEND/Objectives/OW_SimCards	FRONTEND/Objectives		Collect first SIM card to triangulate Penguin's position	取得第一张SIM卡，三角定位企鹅人的位置
+FRONTEND/Objectives/CH2_OW_Jammers_2	FRONTEND/Objectives		Collect second SIM card to triangulate Penguin's position	取得第二张SIM卡，三角定位企鹅人的位置
+FRONTEND/Objectives/OW_SimCards2	FRONTEND/Objectives		Collect second SIM card to triangulate Penguin's position	取得第二张SIM卡，三角定位企鹅人的位置
+FRONTEND/Objectives/CH2_OW_Finaloffer	FRONTEND/Objectives		Gain access to the Final Offer	登上“最后出价号”
+FRONTEND/Objectives/OW_CH2_FindPenguin	FRONTEND/Objectives		Gain access to the Final Offer	登上“最后出价号”
+FRONTEND/Objectives/CH2_FO_Sub_DefeatElectrocutioner	FRONTEND/Objectives		Defeat Electrocutioner	击败电刑人
+FRONTEND/Objectives/CH2_FO_sub_office	FRONTEND/Objectives		Gain access to Penguin's Office	进入企鹅人的办公室
+FRONTEND/Objectives/CH2_FO_sub_DefeatDeathstroke	FRONTEND/Objectives		Defeat Deathstroke	击败丧钟
+FRONTEND/Objectives/CH3_FO_Main_GoToLaceyTowers	FRONTEND/Objectives		Solve the crime scene inside Lacey Towers	侦破莱西大厦内的犯罪现场
+FRONTEND/Objectives/CH3_LaceyTowers	FRONTEND/Objectives		Solve the crime scene inside Lacey Towers	侦破莱西大厦内的犯罪现场
+FRONTEND/Objectives/CH3_FO_Main_GoToLaceyTowers_2	FRONTEND/Objectives		Solve the crime scene inside Lacey Towers	侦破莱西大厦内的犯罪现场
+FRONTEND/Objectives/CH3_LaceyTowersEntrance	FRONTEND/Objectives		Solve the crime scene inside Lacey Towers	侦破莱西大厦内的犯罪现场
+FRONTEND/Objectives/CH3_LT_GoBackToTheBatcave	FRONTEND/Objectives		Acquire the Concussion Detonator at the Workbench	在工作台取得震荡雷管
+FRONTEND/Objectives/CH3_IAMBATCAVE	FRONTEND/Objectives		Acquire the Concussion Detonator at the Batcave	在蝙蝠洞取得震荡雷管
+FRONTEND/Objectives/CH3_BATCAVE_Main_GetConcussion	FRONTEND/Objectives		Acquire the Concussion Detonator	取得震荡雷管
+FRONTEND/Objectives/CH3_BATCAVE_Main_GainAccessToDatabase	FRONTEND/Objectives		Access the GCPD Servers	进入GCPD服务器
+FRONTEND/Objectives/CH3_GCPDEntrance	FRONTEND/Objectives		Access the GCPD Servers	进入GCPD服务器
+FRONTEND/Objectives/CH3_OW_GainAccessGCPD	FRONTEND/Objectives		Gain access to the GCPD via the rooftop	从屋顶进入GCPD
+FRONTEND/Objectives/CH3_GCPDEntrance_2	FRONTEND/Objectives		Gain access to the GCPD via the rooftop	从屋顶进入GCPD
+FRONTEND/Objectives/CH3_GCPD_Sub_GetToTheEvidenceRoom	FRONTEND/Objectives		Acquire the Disruptor at the evidence locker	在证物室取得干扰器
+FRONTEND/Objectives/CH3_GCPD_Sub_AccessServerRoom	FRONTEND/Objectives		Access the GCPD Servers	进入GCPD服务器
+FRONTEND/Objectives/CH3_SEW_Main_LocateTelecom	FRONTEND/Objectives		Uplink the National Criminal Database to the Batcomputer	将全国罪犯数据库接入蝙蝠电脑
+FRONTEND/Objectives/CH3_GCPD_Sub_ExitGCPD	FRONTEND/Objectives		Escape the GCPD	逃离GCPD
+FRONTEND/Objectives/CH3_OW_GoToSewers	FRONTEND/Objectives		Access the sewers beneath GCPD	进入GCPD地下的下水道
+FRONTEND/Objectives/CH3_SewerEntrance	FRONTEND/Objectives		Access the sewers beneath GCPD	进入GCPD地下的下水道
+FRONTEND/Objectives/CH3_SEW_UploadDatabase	FRONTEND/Objectives		Uplink the National Criminal Database to the Batcomputer	将全国罪犯数据库接入蝙蝠电脑
+FRONTEND/Objectives/CH4_SEW_Main_HeadToGothamBank	FRONTEND/Objectives		Access the Gotham Merchants Bank	进入哥谭商业银行
+FRONTEND/Objectives/Ch4_GothamBank	FRONTEND/Objectives		Access the Gotham Merchants Bank	进入哥谭商业银行
+FRONTEND/Objectives/CH4_GMB_Main_FindJoker	FRONTEND/Objectives		Apprehend the Joker	抓捕小丑
+FRONTEND/Objectives/CH4_GMB_Main_Steel	FRONTEND/Objectives		Investigate the Steel Mill	调查钢铁厂
+FRONTEND/Objectives/Ch4_SteelMill	FRONTEND/Objectives		Investigate the Steel Mill	调查钢铁厂
+FRONTEND/Objectives/CH4_SM_Sub_FindEvidencePoison	FRONTEND/Objectives		Scan a sample of Copperhead's poison	扫描铜头蛇的毒液样本
+FRONTEND/Objectives/CH4_SM_Sub_ExitSteelMill	FRONTEND/Objectives		Reach the antidote drop point	抵达解药空投点
+FRONTEND/Objectives/CH4_SM_Main_DefeatCopperhead	FRONTEND/Objectives		Defeat Copperhead	击败铜头蛇
+FRONTEND/Objectives/CH6_SM_Main_MeetElectrocutioner	FRONTEND/Objectives		Acquire Electrocutioner's electromagnetic signature	取得电刑人的电磁信号
+FRONTEND/Objectives/Ch6_Highestpoint	FRONTEND/Objectives		Acquire Electrocutioner's electromagnetic signature	取得电刑人的电磁信号
+FRONTEND/Objectives/CH6_OW_Sub_FollowElectroSignal	FRONTEND/Objectives		Track the electromagnetic signature	追踪电磁信号
+FRONTEND/Objectives/CH6_OW_Sub_EnterRoyal	FRONTEND/Objectives		Gain access to the Gotham City Royal Hotel	进入哥谭皇家酒店
+FRONTEND/Objectives/Ch6_RegentHotel	FRONTEND/Objectives		Gain access to the Gotham City Royal Hotel	进入哥谭皇家酒店
+FRONTEND/Objectives/CH6_RH_Sub_AccessSecurityRoom	FRONTEND/Objectives		Gain access to the security room	进入安保室
+FRONTEND/Objectives/CH6_RH_Sub_AccessPenthouse	FRONTEND/Objectives		Gain access to the Penthouse	进入顶层公寓
+FRONTEND/Objectives/CH7_BATCAVE_Main_GetGlueGrnd	FRONTEND/Objectives		Acquire the Glue Grenade at the Workbench	在工作台取得粘胶弹
+FRONTEND/Objectives/CH7_IAMBATCAVE	FRONTEND/Objectives		Acquire the Glue Grenade at the Batcave	在蝙蝠洞取得粘胶弹
+FRONTEND/Objectives/CH7_Batcave_Main_LocateBane	FRONTEND/Objectives		Locate the tracker placed on Bane	找到放在贝恩身上的追踪器
+FRONTEND/Objectives/CH7_Batcave_Main_LocateBane2	FRONTEND/Objectives		Locate the tracker placed on Bane	找到放在贝恩身上的追踪器
+FRONTEND/Objectives/CH7_GCPD_Main_GoToMorgue	FRONTEND/Objectives		Scan the corpse in the GCPD Morgue	扫描GCPD停尸房里的尸体
+FRONTEND/Objectives/CH7_GC_Main_GetToGCPD	FRONTEND/Objectives		Scan the corpse in the GCPD Morgue	扫描GCPD停尸房里的尸体
+FRONTEND/Objectives/CH7_GCPD	FRONTEND/Objectives		Scan the corpse in the GCPD Morgue	扫描GCPD停尸房里的尸体
+FRONTEND/Objectives/CH7_BHQ_Main_ReturnBatCave	FRONTEND/Objectives		Return to the Batcave	返回蝙蝠洞
+FRONTEND/Objectives/CH7_GB_Main_GetToBridge	FRONTEND/Objectives		Apprehend Firefly at Pioneers Bridge	在先锋桥抓捕萤火虫
+FRONTEND/Objectives/Bridge	FRONTEND/Objectives		Apprehend Firefly at Pioneers Bridge	在先锋桥抓捕萤火虫
+FRONTEND/Objectives/CH7_GB_Main_SecureTheBridge	FRONTEND/Objectives		Warn Gordon about the bombs	警告戈登有炸弹
+FRONTEND/Objectives/Bridge2	FRONTEND/Objectives		Warn Gordon about the bombs	警告戈登有炸弹
+FRONTEND/Objectives/CH7_GB_Sub_CentralPillarBomb	FRONTEND/Objectives		Locate Firefly's bombs	找到萤火虫的炸弹
+FRONTEND/Objectives/CH7_GB_Sub_CentralPillarBombDisarm	FRONTEND/Objectives		Disarm the bomb in the Boiler Room	拆除锅炉房里的炸弹
+FRONTEND/Objectives/CH7_GB_Sub_MotherBombFind	FRONTEND/Objectives		Disarm the bomb in the Train Station	拆除火车站里的炸弹
+FRONTEND/Objectives/CH7_GB_Sub_OldGothamBomb	FRONTEND/Objectives		Disarm the bomb at the South Pillar	拆除南桥塔的炸弹
+FRONTEND/Objectives/CH7_GB_Sub_NewGothamBomb	FRONTEND/Objectives		Disarm the bomb at the North Pillar	拆除北桥塔的炸弹
+FRONTEND/Objectives/CH7_GB_Sub_DefeatFirefly	FRONTEND/Objectives		Defeat Firefly	击败萤火虫
+FRONTEND/Objectives/CH8_BATCAVE_MAIN_FindAlfred	FRONTEND/Objectives		Locate Alfred	找到阿尔弗雷德
+FRONTEND/Objectives/CH8_BATCAVE_Main_SaveAlfred	FRONTEND/Objectives		Rescue Alfred	营救阿尔弗雷德
+FRONTEND/Objectives/CH8_BG_Main_InfiltrateBlackGate	FRONTEND/Objectives		Stop the Joker	阻止小丑
+FRONTEND/Objectives/CH8_BG_Main_InfiltrateBlackGate2	FRONTEND/Objectives		Stop the Joker	阻止小丑
+FRONTEND/Objectives/CH8_BG_Sub_GoThroughSewers	FRONTEND/Objectives		Gain access to Blackgate Prison via the sewers	从下水道进入黑门监狱
+FRONTEND/Objectives/CH8_BG_Sub_DefeatBane	FRONTEND/Objectives		Defeat Bane	击败贝恩
+FRONTEND/Objectives/CH1_Tower_Main_ExitTower	FRONTEND/Objectives		Exit the GCR Tower	离开GCR塔
+FRONTEND/Objectives/CH8_BATCAVE_Main_FixComputer	FRONTEND/Objectives		Repair Batcomputer	修理蝙蝠电脑
+FRONTEND/Objectives/MapObj_ChE1_EnigmaHQ_NGC3	FRONTEND/Objectives		Investigate Enigma's HQ	调查英格玛的总部
+FRONTEND/Objectives/ChE1_EnigmaHQ_NGC3	FRONTEND/Objectives		Investigate Enigma's HQ	调查英格玛的总部
+FRONTEND/Objectives/MapObj_ChY1_Scan9	FRONTEND/Objectives		Investigate Cyrus Pinkney's crypt	调查赛勒斯·平克尼的墓穴
+FRONTEND/Objectives/ChY1_Scan9	FRONTEND/Objectives		Investigate Cyrus Pinkney's crypt	调查赛勒斯·平克尼的墓穴
+FRONTEND/Objectives/NG_CHM1_Scene	FRONTEND/Objectives		Investigate Crime Scene	调查犯罪现场
+FRONTEND/Objectives/NG_CHM1_Target	FRONTEND/Objectives		Apprehend Suspect	抓捕嫌犯
+FRONTEND/Objectives/OG_CHO1_Scene	FRONTEND/Objectives		Investigate Crime Scene	调查犯罪现场
+FRONTEND/Objectives/NG_CHO1_Target	FRONTEND/Objectives		Apprehend Suspect	抓捕嫌犯
+FRONTEND/Objectives/OG_CHU1_Scene	FRONTEND/Objectives		Investigate Crime Scene	调查犯罪现场
+FRONTEND/Objectives/OG_CHU1_Target	FRONTEND/Objectives		Apprehend Suspect	抓捕嫌犯
+FRONTEND/Objectives/OG_CHC1_Target	FRONTEND/Objectives		Apprehend Suspect	抓捕嫌犯
+FRONTEND/Objectives/OG_CHC1_Scene	FRONTEND/Objectives		Investigate Crime Scene	调查犯罪现场
+FRONTEND/Objectives/NG_CHQ1_Scene	FRONTEND/Objectives		Investigate Crime Scene	调查犯罪现场
+FRONTEND/Objectives/NG_CHQ1_Target	FRONTEND/Objectives		Apprehend Suspect	抓捕嫌犯
+FRONTEND/Objectives/OG_CHN1_Scene	FRONTEND/Objectives		Investigate Crime Scene	调查犯罪现场
+FRONTEND/Objectives/NG_CHN1_Target	FRONTEND/Objectives		Apprehend Suspect	抓捕嫌犯
+FRONTEND/Objectives/CHD1_SOSLoactionDeadshot_OGE1	FRONTEND/Objectives		Go to S.O.S. broadcast location	前往求救信号的广播地点
+FRONTEND/Objectives/CHD1_CrashLocationDeadshot_OGE1	FRONTEND/Objectives		Look for crash survivors	寻找坠机幸存者
+FRONTEND/Objectives/ChD1_BackToRoof_OGE1	FRONTEND/Objectives		Replay the crime scene from the roof	从屋顶重播犯罪现场
+FRONTEND/Objectives/MapObj_ChA1_AnarkyCourthouse	FRONTEND/Objectives		Confront Anarky at the Courthouse	在法院与安纳奇对决
+FRONTEND/Objectives/MapObj_CHA1_AnarkyThug01_Desc	FRONTEND/Objectives		Speak with Anarky's Supporter	与安纳奇的支持者交谈
+FRONTEND/Objectives/MapObj_CHA1_AnarkyThug02_Desc	FRONTEND/Objectives		Speak with Anarky's Supporter	与安纳奇的支持者交谈
+FRONTEND/Objectives/MapObj_CHA1_AnarkyThug03_Desc	FRONTEND/Objectives		Speak with Anarky's Supporter	与安纳奇的支持者交谈
+FRONTEND/Objectives/MapObj_CHA1_AnarkyBomb01_Desc	FRONTEND/Objectives		Locate and defuse Anarky's first bomb	找到并拆除安纳奇的第一枚炸弹
+FRONTEND/Objectives/MapObj_CHA1_AnarkyBomb02_Desc	FRONTEND/Objectives		Locate and defuse Anarky's second bomb	找到并拆除安纳奇的第二枚炸弹
+FRONTEND/Objectives/MapObj_CHA1_AnarkyBomb03_Desc	FRONTEND/Objectives		Locate and defuse Anarky's third bomb	找到并拆除安纳奇的第三枚炸弹
+FRONTEND/Objectives/CH4_OW_Sub_GoToMyAlibi#2	FRONTEND/Objectives		Retrieve the cryodrill from My Alibi	从“我的不在场证明”取回低温钻机
+FRONTEND/Objectives/CH5_GC_Sub_StartVentilation#2	FRONTEND/Objectives		Hack the ventilation system to stop the security lockdown.	入侵通风系统，解除安全封锁。
+FRONTEND/Objectives/Mapobj_LastTakedownLocation#2	FRONTEND/Objectives		Takedown Mr. Freeze	击倒急冻人
+GFxUI/Objectives/NewObjective	GFxUI/Objectives		NEW OBJECTIVE	新目标
+GFxUI/Objectives/NewPrimaryObjective	GFxUI/Objectives		NEW PRIMARY OBJECTIVE	新的主要目标
+GFxUI/Objectives/ObjectiveComplete	GFxUI/Objectives		OBJECTIVE COMPLETE	目标完成
+GFxUI/Objectives/PrimaryObjectiveComplete	GFxUI/Objectives		PRIMARY OBJECTIVE COMPLETE	主要目标完成
+GFxUI/Objectives/PleaseSelectAnObjective	GFxUI/Objectives		No objective currently selected	目前没有选择目标
+GFxUI/Synopsis/Caption00	GFxUI/Synopsis		"""""No man is an island, Bruce."""""	“没有人是一座孤岛，布鲁斯。”
+GFxUI/Synopsis/Caption01	GFxUI/Synopsis		"""""There is no such thing as a bat-man!"""""	“根本没有什么蝙蝠侠！”
+GFxUI/Synopsis/Caption02	GFxUI/Synopsis		"""""You… You're not supposed to be real!"""""	“你……你不该真的存在啊！”
+GFxUI/Synopsis/Caption03	GFxUI/Synopsis		"""""They say crime doesn't pay, but someone oughta check the good police commissioner's pockets - cause they are LINED with MY money."""""	“都说犯罪没有好处，可真该有人去翻翻那位好局长的口袋，因为里面‘塞满’了‘我的’钱。”
+GFxUI/Synopsis/Caption04	GFxUI/Synopsis		"""""You can't do this! I'm the police commissioner, damnit!"""""	“你不能这么做！我可是警察局长，该死的！”
+GFxUI/Synopsis/Caption05	GFxUI/Synopsis		"""""You want teeth. I want answers!"""""	“你要牙齿。我要答案！”
+GFxUI/Synopsis/Caption06	GFxUI/Synopsis		"""""Whoever wins is gonna be famous and rich."""""	“谁赢了，谁就能出名，还能发财。”
+GFxUI/Synopsis/Caption07	GFxUI/Synopsis		"""""No such thing as a bat-man, huh?"""""	“根本没有什么蝙蝠侠，是吧？”
+GFxUI/Synopsis/Caption08	GFxUI/Synopsis		"""""They're all hired killers - the best in the business. Black Mask isn't messing around."""""	“他们全是职业杀手，这一行里最顶尖的。黑面具可不是闹着玩的。”
+GFxUI/Synopsis/Caption09	GFxUI/Synopsis		"""""According to the drone's GPS, its next waypoint was a rendezvous with Penguin's men at Jezebel Plaza."""""	“根据无人机的GPS，它的下一个路径点，是在耶洗别广场跟企鹅人的手下会合。”
+GFxUI/Synopsis/Caption10	GFxUI/Synopsis		"""""Penguin. Not a dime changes hands in this city he can't tell you about. If anyone knows where Black Mask and his assassins are, it's him."""""	“企鹅人。这座城市里，哪怕只有一毛钱易手，他都说得出来。要是有谁知道黑面具和他的刺客在哪，那就是他。”
+GFxUI/Synopsis/Caption11	GFxUI/Synopsis		"""""Welcome, welcome to this year's Boiler Deck Fights!"""""	“欢迎，欢迎来到今年的锅炉甲板格斗！”
+GFxUI/Synopsis/Caption12	GFxUI/Synopsis		"""""Now there's a naughty geezer. Proper naughty."""""	“瞧瞧，来了个淘气的家伙。真够淘气的。”
+GFxUI/Synopsis/Caption13	GFxUI/Synopsis		"""""I'mma kill you. Then, I'mma jumpstart your heart and kill you again!"""""	“我要杀了你。然后我要给你的心脏接上电，把你救活，再杀你一次！”
+GFxUI/Synopsis/Caption14	GFxUI/Synopsis		"""""Penguin's assistant must be nearby. I'll make her tell me where I can find Cobblepot's Office."""""	“企鹅人的助手一定就在附近。我会让她告诉我，科波特的办公室在哪。”
+GFxUI/Synopsis/Caption15	GFxUI/Synopsis		"""""I see your lips flappin', Berty, but they ain't makin the sound I want to hear."""""	“我看见你的嘴皮子在动，伯蒂，可它们说的不是我想听的。”
+GFxUI/Synopsis/Caption16	GFxUI/Synopsis		"""""Wait - Wait… Lacey Towers. There was a murder"""""	“等等，等等……莱西大厦。那里出了命案”
+GFxUI/Synopsis/Caption17	GFxUI/Synopsis		"""""It appears the game is over before it even begins."""""	“看来，游戏还没开始，就已经结束了。”
+GFxUI/Synopsis/Caption18	GFxUI/Synopsis		"""""What are you!?"""""	“你是什么东西！？”
+GFxUI/Synopsis/Caption19	GFxUI/Synopsis		"""""There's no way I can get to Penguin now. My only option is to head for Lacey Towers and investigate the murder he mentioned."""""	“我现在没办法抓到企鹅人。我唯一的选择，就是去莱西大厦，调查他提到的命案。”
+GFxUI/Synopsis/Caption20	GFxUI/Synopsis		"""""Who is 'the Joker'? Was he the killer here? Or is he one of the assassins?"""""	“‘小丑’是谁？这里的凶手就是他吗？还是说，他是那些刺客中的一个？”
+GFxUI/Synopsis/Caption21	GFxUI/Synopsis		"""""I need to match the DNA samples against the records in the National Criminal Database to identify who was in the room."""""	“我得把DNA样本跟全国罪犯数据库里的记录比对，才能查出当时谁在这个房间里。”
+GFxUI/Synopsis/Caption22	GFxUI/Synopsis		"""""There's eight assassins in town tonight. From the info we've been gathering, they are among the most dangerous criminals on record - period."""""	“今晚城里有八个刺客。根据我们收集的情报，他们都属于有记录以来最危险的罪犯，绝对是。”
+GFxUI/Synopsis/Caption23	GFxUI/Synopsis		"""""He is the worst kind of criminal. The kind who thinks their actions are justified - who acts completely outside the system."""""	“他是最坏的那种罪犯。那种人觉得自己做什么都有道理，完全不受体制约束。”
+GFxUI/Synopsis/Caption24	GFxUI/Synopsis		"""""Cool pwnbox."""""	“这破解盒真酷。”
+GFxUI/Synopsis/Caption25	GFxUI/Synopsis		"""""My side? My side works within the law. My side doesn't leave suspects with broken bones, and missing teeth."""""	“我这边？我这边是依法办事的。我这边不会把嫌犯打得骨头断、牙齿掉。”
+GFxUI/Synopsis/Caption26	GFxUI/Synopsis		"""""The killer didn't hesitate to shoot the decoy, but he wanted Roman alive - to access the cash stored at the Gotham Merchants Bank."""""	“凶手毫不犹豫地开枪打死了替身，但他要活捉罗曼，这样才能拿到存放在哥谭商业银行里的钱。”
+GFxUI/Synopsis/Caption27	GFxUI/Synopsis		"""""What kind of monster forces a man to kill the ones he loves…?"""""	“什么样的怪物，会逼一个人亲手杀死他爱的人……？”
+GFxUI/Synopsis/Caption28	GFxUI/Synopsis		"""""It's midnight, sir. Just wanted to wish you a Merry Christmas."""""	“现在是午夜了，先生。我只想祝您圣诞快乐。”
+GFxUI/Synopsis/Caption29	GFxUI/Synopsis		"""""You sunova bitch! You think you can steal from me and get away with it? You're a dead man! Dead!"""""	“你这个狗娘养的！你以为你偷了我的东西，还能没事吗？你死定了！死定了！”
+GFxUI/Synopsis/Caption30	GFxUI/Synopsis		"""""It's been you this whole time."""""	“从头到尾都是你。”
+GFxUI/Synopsis/Caption31	GFxUI/Synopsis		"""""The Joker has taken over Black Mask's operations, and slaughtered the men who wouldn't turn. He's the one who hired the assassins."""""	“小丑接管了黑面具的生意，把不肯投靠他的人全杀了。雇那些刺客的就是他。”
+GFxUI/Synopsis/Caption32	GFxUI/Synopsis		"""""You think that'll make me talk - after what he's put me through? The torture… Turned my men on me. Stole from me. Murdered my woman. He's my kill."""""	“他都把我折腾成这样了，你觉得那能让我开口？酷刑……让我的手下背叛我。偷我的东西。杀了我的女人。他得由我来杀。”
+GFxUI/Synopsis/Caption33	GFxUI/Synopsis		"""""Heh… That's it. Use your strength. With every effort you hasten your end."""""	“嘿……就是这样。用你的力气吧。你每用一次力，都在加快自己的死亡。”
+GFxUI/Synopsis/Caption34	GFxUI/Synopsis		"""""You let me die. How many more must perish before you realize - you're no savior. You're a curse upon this city. A plague on all of Gotham!"""""	“你让我死了。还要死多少人，你才会明白？你不是救星。你是这座城市的诅咒。是整个哥谭的瘟疫！”
+GFxUI/Synopsis/Caption35	GFxUI/Synopsis		"""""You are not gonna like what comes next."""""	“接下来的事，你可不会喜欢的。”
+GFxUI/Synopsis/Caption36	GFxUI/Synopsis		"""""He's called the meeting. All the assassins will be there."""""	“会就是他召集的。所有的刺客都会去。”
+GFxUI/Synopsis/Caption37	GFxUI/Synopsis		"""""Electrocutioner's gloves emit a powerful electromagnetic signal - which I can follow with my scanner. He'll lead me right to the Joker."""""	“电刑人的手套会发出很强的电磁信号，我可以用扫描仪跟踪它。他会直接带我找到小丑。”
+GFxUI/Synopsis/Caption38	GFxUI/Synopsis		"""""This fruitcake is fantastic!"""""	“这个水果蛋糕真是太棒了！”
+GFxUI/Synopsis/Caption39	GFxUI/Synopsis		"""""He's coming for you now. And when he gets here, I'm going to kill him."""""	“他现在来找你了。等他到了这里，我就杀了他。”
+GFxUI/Synopsis/Caption40	GFxUI/Synopsis		"""""So, let's see! That's two hotel employees rescued for you, and… oh my. I'm still WAAAAY ahead in the employees killed column."""""	“好了，我们来看看！你救了两个酒店员工，而……哎呀。在杀死员工这一栏，我还是‘遥遥’领先。”
+GFxUI/Synopsis/Caption41	GFxUI/Synopsis		"""""They really outdid themselves with this penthouse suite. The bathroom has three kinds of soap! I mean, who has time for all that cleaning!? I usually just hop into a vat of acid and call it a day."""""	“他们这间顶层套房，真是超水平发挥。浴室里有三种肥皂！我是说，谁有那么多时间洗洗涮涮啊！？我一般直接跳进一大缸酸液里，就算洗完了。”
+GFxUI/Synopsis/Caption42	GFxUI/Synopsis		"""""Like what I've done with the place? I know, I know, it's a bit much. What can I say? I can be a tad… compulsive… """""	“喜欢我给这地方做的布置吗？我知道，我知道，有点夸张。我能说什么呢？我这个人会有那么一点……强迫症……”
+GFxUI/Synopsis/Caption43	GFxUI/Synopsis		"""""This is Vicki Vale reporting live from the Gotham Royal Hotel where there's just been a massive explosion!"""""	“我是维琪·维尔，正在哥谭皇家酒店为您现场报道，这里刚刚发生了大爆炸！”
+GFxUI/Synopsis/Caption44	GFxUI/Synopsis		"""""I'm fine, Alfred. I've dealt with psychopaths before - but this…"""""	“我没事，阿尔弗雷德。我以前也对付过精神变态，可是这个……”
+GFxUI/Synopsis/Caption45	GFxUI/Synopsis		"""""Nice of you to drop in!"""""	“你能顺道过来，真是太好了！”
+GFxUI/Synopsis/Caption46	GFxUI/Synopsis		"""""You just ran out of time."""""	“你的时间用完了。”
+GFxUI/Synopsis/Caption47	GFxUI/Synopsis		"""""Now… Why? Why? Why would you do that?"""""	“现在……为什么？为什么？你为什么要那么做？”
+GFxUI/Synopsis/Caption48	GFxUI/Synopsis		"""""You know officer, I was wondering the same thing myself."""""	“你知道吗，警官，我自己也正在想这个问题呢。”
+GFxUI/Synopsis/Caption49	GFxUI/Synopsis		"""""Bane is still out there. I've got to locate the signal from the tracker I placed on him."""""	“贝恩还在外头。我在他身上放了追踪器，我得找到它的信号。”
+GFxUI/Synopsis/Caption50	GFxUI/Synopsis		"""""You are in over your head and I don't want this to be your end."""""	“您已经应付不来了，我不希望您就这样送命。”
+GFxUI/Synopsis/Caption51	GFxUI/Synopsis		"""""While you are here every night, I am out there - the ONLY THING between the innocent and the predatory."""""	“你每天晚上都在这里，而我在外面，我是挡在无辜者和掠食者之间的‘唯一一道防线’。”
+GFxUI/Synopsis/Caption52	GFxUI/Synopsis		"""""Whatever this compound is, it reduces mental capacity in several ways - including severe damage to the brain's memory center."""""	“不管这种化合物是什么，它会在好几个方面损害心智，包括严重损伤大脑的记忆中枢。”
+GFxUI/Synopsis/Caption53	GFxUI/Synopsis		"""""Alfred. Bane knows my true identity. You're not safe at Wayne Manor."""""	“阿尔弗雷德。贝恩知道我的真实身份了。你在韦恩庄园不安全。”
+GFxUI/Synopsis/Caption54	GFxUI/Synopsis		"""""Firefly has hostages on the Pioneers Bridge. I need to deal with him before coming back."""""	“萤火虫在先锋桥上劫持了人质。我得先对付他，再回来。”
+GFxUI/Synopsis/Caption55	GFxUI/Synopsis		"""""I can't abandon those hostages. They're in jeopardy because of me. Because of the bounty Joker placed on my head."""""	“我不能扔下那些人质。他们是因为我才有危险的。因为小丑悬赏了我的脑袋。”
+GFxUI/Synopsis/Caption56	GFxUI/Synopsis		"""""You're the reason those people are in danger. He's doing this for the bounty on your head."""""	“那些人有危险，就是因为你。他做这些，就是为了悬赏你脑袋的那笔钱。”
+GFxUI/Synopsis/Caption57	GFxUI/Synopsis		"""""Captain Gordon I told you - the ONLY person I want setting foot on this bridge is the Bat Man."""""	“戈登警长，我告诉过你了，我‘只’准那只蝙蝠踏上这座桥。”
+GFxUI/Synopsis/Caption58	GFxUI/Synopsis		"""""Sir. I also thought I'd let you know - hostages you released have escaped. They're telling tales of the hero who saved their lives."""""	“先生。我还想告诉您一声，您放走的那些人质已经逃出去了。他们正到处说，有个英雄救了他们的命。”
+GFxUI/Synopsis/Caption59	GFxUI/Synopsis		"""""How do you want to die? The quick, incinerating flash of an EXPLOSION? Or a nice SLOW BURN?"""""	“你想怎么死？是痛快的、瞬间把人烧成灰的‘爆炸’？还是舒舒服服的‘慢慢烧’？”
+GFxUI/Synopsis/Caption60	GFxUI/Synopsis		"""""Empty threats do not suit you. I have left enough life in him for some final words… if you hurry."""""	“空洞的威胁不适合你。我给他留了一口气，够他说几句遗言……如果你赶快的话。”
+GFxUI/Synopsis/Caption61	GFxUI/Synopsis		"""""Don't add me to the weight you carry."""""	“别把我也加到您背负的重担里去。”
+GFxUI/Synopsis/Caption62	GFxUI/Synopsis		"""""Now is not the time for doubt."""""	“现在不是怀疑自己的时候。”
+GFxUI/Synopsis/Caption63	GFxUI/Synopsis		"""""I could use your help."""""	“我需要你帮忙。”
+GFxUI/Synopsis/Caption64	GFxUI/Synopsis		"""""Look. I know why you're here. He's in the panopticon. And he's waiting for you."""""	“听着。我知道你为什么来这里。他在圆形监狱。他在等你。”
+GFxUI/Synopsis/Caption65	GFxUI/Synopsis		"""""Where, oh where, has my little Bat gone? Where, oh where, can he be? His cowl, his scowl, his temper so foul, I hope that he's coming for me!"""""	“哪里，哦，哪里，去了我的小蝙蝠？哪里，哦，哪里，他会在哪里？他的头罩，他的臭脸，他那么坏的脾气，我希望他正冲着我而来！”
+GFxUI/Synopsis/Caption66	GFxUI/Synopsis		"""""You will fight me with all your resolve. Or you will die."""""	“你会拼尽全力跟我打。不然你就会死。”
+GFxUI/Synopsis/Caption67	GFxUI/Synopsis		"""""Jim, Jim, Jim, Jim. Have a seat, Jimbo. We'll fry together - like two little potato latkes."""""	“吉姆，吉姆，吉姆，吉姆。坐吧，小吉姆。咱们一起来煎，就像两块小土豆饼。”
+GFxUI/Synopsis/Caption68	GFxUI/Synopsis		"""""Bane's in cardiopulmonary arrest. I have only minutes to resuscitate him before it's too late."""""	“贝恩心肺骤停。我只有几分钟时间抢救他，再晚就来不及了。”
+GFxUI/Synopsis/Caption69	GFxUI/Synopsis		"""""You leave me no choice, Mr. Wayne."""""	“你让我别无选择，韦恩先生。”
+GFxUI/Synopsis/Caption70	GFxUI/Synopsis		"""""Fresh off a kill and back for more, eh?"""""	“刚杀完人，还没过瘾，又来了，是吧？”
+GFxUI/Synopsis/Caption71	GFxUI/Synopsis		"""""That's why you do it, isn't it? You like the way it feels. It's what you need."""""	“所以你才这么做，对不对？你喜欢这种感觉。这就是你需要的。”
+GFxUI/Synopsis/Caption72	GFxUI/Synopsis		"""""You know, my daughter thinks you're a hero."""""	“你知道吗，我女儿觉得你是个英雄。”
+GFxUI/Synopsis/Caption100	GFxUI/Synopsis		"""""Well, well. If it isn't the King Thug himself."""""	“哎呀呀。这不是头号打手本人吗。”
+GFxUI/Synopsis/Caption101	GFxUI/Synopsis		"""""I've taken control of towers all over the city. As long as they're active, your Batwing's useless."""""	“全城的塔，都已经归我控制了。只要它们还开着，你的蝙蝠战机就没用。”
+GFxUI/Synopsis/Caption102	GFxUI/Synopsis		"""""Oppressed citizens of Gotham, your cries for help have been heard! I am Anarky - voice of the people - here to save you from the plague of corruption that now infests this once proud city!"""""	“哥谭受压迫的市民们，你们呼救的声音，有人听见了！我是安纳奇，人民的声音，我来把你们从腐败的瘟疫中拯救出来，如今它正侵蚀着这座曾经骄傲的城市！”
+GFxUI/Synopsis/Caption103	GFxUI/Synopsis		"""""I need a favor."""""	“我想请你帮个忙。”
+GFxUI/Synopsis/Caption104	GFxUI/Synopsis		"""""Witnesses describe two armed groups fighting over what appear to be chemical weapons. """""	“目击者说，两伙武装人员正在争夺看起来像是化学武器的东西。”
+GFxUI/Synopsis/Caption105	GFxUI/Synopsis		"""""We've got some Blackgate escapees stirring up trouble in the city. And after tonight's events I'm a little short staffed."""""	“我们有几个黑门监狱的逃犯，在城里惹事。经过今晚这些事，我现在人手有点不够。”
+GFxUI/Synopsis/Caption106	GFxUI/Synopsis		"""""January the thirteenth, eighteen hundred fifty-five. The moment of my death approaches and there is naught I might to do to stop it."""""	“一八五五年一月十三日。我的死期将至，我却无计可施。”
+GFxUI/Synopsis/Caption107	GFxUI/Synopsis		"""""I'm receiving reports about a disturbance nearby. I'm sending the coordinates to your map. You may wish to investigate."""""	“我收到报告，附近有骚乱。我正把坐标发到您的地图上。您也许想去调查一下。”
+GFxUI/Synopsis/Caption108	GFxUI/Synopsis		"""""I'm uploading a chemical sample. I need you to run a scan of the city. Look for high concentrations of the compound. Find the source and I can shut it down."""""	“我正在上传一份化学样本。你帮我扫描全城。找这种化合物浓度高的地方。找到源头，我就能端掉它。”
+GFxUI/Synopsis/Caption109	GFxUI/Synopsis		"""""You are very cordially, cordially, cordially! You are very cordially - invited to a party!"""""	“诚挚，诚挚，诚挚！诚挚邀请您，来参加一场派对！”
+GFxUI/Synopsis/Caption110	GFxUI/Synopsis		"""""Somewhere in New Gotham, an innocent man is about to die. And we both know you won't allow that."""""	“在新哥谭的某个地方，一个无辜的人马上就要死了。我们都知道，你不会允许这种事发生。”

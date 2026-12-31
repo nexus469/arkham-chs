@@ -1,0 +1,49 @@
+# 街头闲聊的排法。“随口说的”是几个囚犯各说一遍同一件事，按话题合在一起；步骤名前加 @ 的是对话
+= 奇迹之城前后 | 企鹅人落败，另外两派争夺地盘；蝙蝠侠寻找拉斯·阿勒古尔。
+== 蝙蝠侠、阿尔弗雷德与神谕
+@帮派火并加剧: STREETS_A5/CH4_BM_ALF_UPDATE
+@申请绳索发射器: STREETS_A5/CH4_BM_Line_Launch_req
+@准备为忍者安装追踪器: STREETS_A5/CH4_Need_tracker
+@进入地下: STREETS_A4/CH4_BM_Trail_underground
+小丑手下追杀企鹅人手下: STREETS_A4/CH4_D4_post_thought
+== 企鹅人的手下
+@头目音讯全无: STREETS_A5/CH4_PThugs_at_monorail TEMP_THUG/PENGUIN_THUGS_CH4_CONV?
+@藏身地下: STREETS_A4/CH4_D1_Pthugs
+@被关在地铁外: TEMP_THUG/PENGUIN_THUGS_CH4_SUBWAY_BANGING_CONV
+被关在地铁外：砸门: TEMP_THUG/PENGUIN_THUGS_CH4_SUBWAY_BANGING
+== 小丑的手下
+@河边: ZONES/STREET_C_ROAD1_CH4_Jthug_waterfront
+@桥上：谈及急冻人: ZONES/STREET_C_ROAD8_CH4_Joker_bridge
+@发现忍者潜入洞中: ZONES/STREET_C_ROAD10_CH4_Look_at_ninja_hole
+@下水道搜索: STREETS_A4/CH4_D3_prefight_chat
+下水道桥上: STREETS_A4/CH4_D4_bridge_idles
+== 双面人的手下
+@训诫新人: ZONES/STREET_A_ROAD4_CH4_CH4_2Fthugs_to_new_guys
+在企鹅人路障外喊话: ZONES/STREET_E_ROAD5_CH4_2FThug_roadblock_idles_?
+== 未投靠帮派者
+@听闻企鹅人落败: ZONES/STREET_A_ROAD5_CH4_Outcast_worried_about_Batman
+@在教堂屋顶观望胜负: ZONES/STREET_B_ROAD3_CH4_OUTCAST_on_church_roof
+= 随口之言 | 由数名囚犯分别录制，每句独立。
+== 不限说话人
+食物短缺: CHAR_GENTHUG0?/ALL_Bucket_*_CH4_GEN_01
+疑似看见忍者: CHAR_GENTHUG0?/ALL_Bucket_*_CH4_GEN_01_2
+谈论电视节目: CHAR_GENTHUG0?/ALL_Bucket_*_CH4_GEN_01_3
+企鹅人其人: CHAR_GENTHUG0?/ALL_Bucket_*_CH4_GEN_01_4
+建筑濒临崩塌: CHAR_GENTHUG0?/ALL_Bucket_*_CH4_GEN_01_5
+商议离开的方法: CHAR_GENTHUG0?/ALL_Bucket_*_CH4_GEN_01_6
+小丑死后企鹅人接替: CHAR_GENTHUG0?/ALL_Bucket_*_CH4_GEN_01_7
+断定蝙蝠侠另有目的: CHAR_GENTHUG0?/ALL_Bucket_*_CH4_GEN_01_8
+抓捕韦恩领赏: CHAR_GENTHUG0?/ALL_Bucket_*_CH4_GEN_01_9
+蝙蝠侠进入博物馆: CHAR_GENTHUG0?/ALL_Bucket_*_CH4_GEN_01_10
+等我出去之后: CHAR_GENTHUG0?/ALL_Bucket_*_CH4_GEN_01_11
+== 小丑的手下
+扬言对付企鹅人: CHAR_GENTHUG0?/JOKER_Bucket_*_CH4_J_01
+企鹅人四处布设炸弹: CHAR_GENTHUG0?/JOKER_Bucket_*_CH4_J_01_2
+相信小丑自有计划: CHAR_GENTHUG0?/JOKER_Bucket_*_CH4_J_01_3
+担心哈莉得知: CHAR_GENTHUG0?/JOKER_Bucket_*_CH4_J_01_4
+拒绝为企鹅人效力: CHAR_GENTHUG0?/JOKER_Bucket_*_CH4_GEN_01_4
+== 双面人的手下
+反对企鹅人扩张地盘: CHAR_GENTHUG0?/TWOFACE_Bucket_*_CH4_TF_01
+双面人与企鹅人的积怨: CHAR_GENTHUG0?/TWOFACE_Bucket_*_CH4_TF_01_2
+预感大事将至: CHAR_GENTHUG0?/TWOFACE_Bucket_*_CH4_TF_01_3
+主张攻入博物馆: CHAR_GENTHUG0?/TWOFACE_Bucket_*_CH4_TF_01_4

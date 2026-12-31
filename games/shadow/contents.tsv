@@ -1,0 +1,68 @@
+file	part	category	title	lines
+main-game/story/01-burning-symbol.tsv	本体	主线剧情	序章 燃烧的象征	85
+main-game/story/02-missing-officers.tsv	本体	主线剧情	序章 营救失踪警官	247
+main-game/story/03-to-the-surface.tsv	本体	主线剧情	序章 回到地面	30
+main-game/story/04-bowery-looters.tsv	本体	主线剧情	序章 包厘街的劫掠者	187
+main-game/story/05-bat-signal.tsv	本体	主线剧情	序章 在蝙蝠信号灯处会合	113
+main-game/story/06-beacon-hotel-sniper.tsv	本体	主线剧情	序章 灯塔酒店的狙击手	189
+main-game/story/07-shrike-apartment.tsv	本体	主线剧情	序章 搜查伯劳鸟的公寓	86
+main-game/story/08-trail-of-shrike.tsv	本体	主线剧情	序章 追踪伯劳鸟	265
+main-game/story/09-race-to-courthouse.tsv	本体	主线剧情	序章 莱丝莉和哈维有危险	29
+main-game/story/10-stop-shrike.tsv	本体	主线剧情	序章 与伯劳鸟对决	186
+main-game/story/11-welcome-to-blackgate.tsv	本体	主线剧情	第一天 欢迎来到黑门监狱	76
+main-game/story/12-investigate-falcone.tsv	本体	主线剧情	第一天 接近法尔科内	362
+main-game/story/13-day-1-inmates.tsv	本体	主线剧情	第一天 与囚犯、狱警交谈	497
+main-game/story/14-max-security.tsv	本体	主线剧情	第一夜 最高戒备区	373
+main-game/story/15-watchtower-drop.tsv	本体	主线剧情	第一夜 瞭望塔投递	89
+main-game/story/16-resume-the-hunt.tsv	本体	主线剧情	第一夜 寻找法尔科内	73
+main-game/story/17-lair-of-the-roman.tsv	本体	主线剧情	第一夜 罗马人的巢穴	274
+main-game/story/18-ratcatcher-of-blackgate.tsv	本体	主线剧情	第二天 黑门监狱的捕鼠人	390
+main-game/story/19-day-2-inmates.tsv	本体	主线剧情	第二天 与囚犯、狱警交谈	435
+main-game/story/20-find-the-ratcatcher.tsv	本体	主线剧情	第二夜 抓捕捕鼠人	141
+main-game/story/21-charging-up.tsv	本体	主线剧情	第二夜 蓄电待发	172
+main-game/story/22-faith-on-death-row.tsv	本体	主线剧情	第二夜 死囚区寻信仰	193
+main-game/story/23-punishment-from-the-top.tsv	本体	主线剧情	第二夜 惩罚从上头开始	175
+main-game/story/24-stay-of-execution.tsv	本体	主线剧情	第三天 暂缓处决	198
+main-game/story/25-serving-time.tsv	本体	主线剧情	第三天 服刑：禁闭区	303
+main-game/story/26-laundry-job.tsv	本体	主线剧情	第三天 洗衣房差事	183
+main-game/story/27-day-3-inmates.tsv	本体	主线剧情	第三天 与囚犯、狱警交谈	443
+main-game/story/28-physicians-shadow.tsv	本体	主线剧情	第三夜 医生的暗影	289
+main-game/story/29-extended-reach.tsv	本体	主线剧情	第三夜 伸长手臂	74
+main-game/story/30-crisis-of-mind.tsv	本体	主线剧情	第三夜 精神危机	90
+main-game/story/31-missing-inmates.tsv	本体	主线剧情	第三夜 失踪的囚犯	236
+main-game/story/32-i-am-vengeance.tsv	本体	主线剧情	第三夜 我即复仇	198
+main-game/story/33-returning-prisoner.tsv	本体	主线剧情	第四天 归来的囚犯	364
+main-game/story/34-day-4-inmates.tsv	本体	主线剧情	第四天 与囚犯、狱警交谈	318
+main-game/story/35-find-the-rat-king.tsv	本体	主线剧情	第四夜 寻找鼠王	326
+main-game/story/36-day-of-wrath.tsv	本体	主线剧情	第四夜 愤怒之日	450
+main-game/story/37-face-of-justice.tsv	本体	主线剧情	第四夜 正义的面孔	55
+main-game/story/38-epilogue.tsv	本体	主线剧情	尾声	112
+main-game/story/39-childhood-dreams.tsv	本体	主线剧情	梦境 布鲁斯与哈维的童年	198
+main-game/ambient/game-over.tsv	本体	环境对话	失败画面的台词	184
+main-game/ambient/prompts.tsv	本体	环境对话	提示与观察	446
+main-game/ambient/commissary.tsv	本体	环境对话	小卖部交易	199
+main-game/ambient/museum.tsv	本体	环境对话	黑门监狱展览解说	15
+main-game/ambient/payphones.tsv	本体	环境对话	付费电话	201
+main-game/ambient/radio-and-films.tsv	本体	环境对话	片头电台与过场字幕	125
+main-game/archives/characters.tsv	本体	资料	人物档案	78
+main-game/archives/character-quotes.tsv	本体	资料	人物语录	121
+main-game/archives/patient-tapes.tsv	本体	资料	病人录音带	288
+main-game/archives/echoes.tsv	本体	资料	回声：前作的回忆	39
+main-game/archives/pinkney-log.tsv	本体	资料	赛勒斯·平克尼的日志	71
+main-game/archives/collectibles.tsv	本体	资料	收集品	160
+main-game/archives/investigations.tsv	本体	资料	现场调查	187
+main-game/archives/names.tsv	本体	资料	人名和来电名	426
+main-game/gameplay/objectives.tsv	本体	玩法文字	任务目标	318
+main-game/gameplay/dialogue-choices.tsv	本体	玩法文字	对话选项	168
+main-game/gameplay/achievements.tsv	本体	玩法文字	成就	108
+main-game/gameplay/skills.tsv	本体	玩法文字	韦恩科技技能	195
+main-game/gameplay/tutorials.tsv	本体	玩法文字	教学	67
+main-game/gameplay/tips.tsv	本体	玩法文字	失败提示	69
+main-game/gameplay/detective-mode.tsv	本体	玩法文字	侦探模式扫描	66
+main-game/gameplay/scorecard.tsv	本体	玩法文字	成绩单	62
+main-game/gameplay/shop.tsv	本体	玩法文字	小卖部的商品	60
+main-game/gameplay/map.tsv	本体	玩法文字	地图	94
+main-game/gameplay/decoder-words.tsv	本体	玩法文字	解码器的密码词	140
+main-game/gameplay/batcomputer.tsv	本体	玩法文字	蝙蝠电脑和场景文字	91
+main-game/gameplay/prompts-ui.tsv	本体	玩法文字	按键和界面提示	170
+main-game/menus/menus.tsv	本体	菜单	菜单和设置	531

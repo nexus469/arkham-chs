@@ -1,0 +1,63 @@
+id	scene	speaker	en	zh
+ui_scorecard_Combat_Bonus_GadgetVariation	成绩单		Gadget Variation	装备多样性
+ui_scorecard_Combat_Bonus_MaxCombo	成绩单		Max Combo	最高连击
+ui_scorecard_Combat_Bonus_NoHIt	成绩单		No Hit	毫发无伤
+ui_scorecard_Combat_Bonus_PerfectFreeFlow	成绩单		Perfect Freeflow	完美自由流
+ui_scorecard_Combat_Bonus_Title	成绩单		BONUSES	奖励
+ui_scorecard_Combat_Bonus_Variation	成绩单		Variation	多样性
+ui_scorecard_EnemyType_Boss	成绩单		Bosses	头目
+ui_scorecard_EnemyType_Drone	成绩单		Drones	无人机
+ui_scorecard_EnemyType_Fanatic	成绩单		Fanatics	狂热信徒
+ui_scorecard_EnemyType_Goon_ArmoredEnforcer	成绩单		Armored Enforcers	重甲壮汉
+ui_scorecard_EnemyType_Goon_BombVest	成绩单		Bomb Suits	防爆服
+ui_scorecard_EnemyType_Goon_Enforcer	成绩单		Enforcers	壮汉
+ui_scorecard_EnemyType_Goon_Shadow	成绩单		Shadows	暗影
+ui_scorecard_EnemyType_Goon_Sniper	成绩单		Snipers	狙击手
+ui_scorecard_EnemyType_Guard	成绩单		Guards	守卫
+ui_scorecard_EnemyType_Quaruped	成绩单		Quadrupeds	四足机器
+ui_scorecard_EnemyType_Title	成绩单		ENEMY TYPES	敌人类型
+ui_scorecard_EnemyType_Tutorial_Counter	成绩单		Tutorial	教学
+ui_scorecard_EnemyType_Tutorial_OffScreenCounter	成绩单		Tutorial	教学
+ui_scorecard_Combat_Scorecard_Title	成绩单		COMBAT SUMMARY	格斗总结
+ui_scorecard_Combat_Total_Title	成绩单		TOTAL	总计
+ui_scorecard_Combat_WeaponType_AssaultRifle	成绩单		Assault Rifles	突击步枪
+ui_scorecard_Combat_WeaponType_Blunt	成绩单		Bats/Batons	球棒/警棍
+ui_scorecard_Combat_WeaponType_Knife	成绩单		Blades	刀刃
+ui_scorecard_Combat_WeaponType_Shield	成绩单		Shields	盾牌
+ui_scorecard_Combat_WeaponType_Shotgun	成绩单		Shotguns	霰弹枪
+ui_scorecard_Combat_WeaponType_SMG	成绩单		SMGs	冲锋枪
+ui_scorecard_Combat_WeaponType_Sniper	成绩单		Snipers	狙击枪
+ui_scorecard_Combat_WeaponType_StunBaton	成绩单		Stun Batons	电击棒
+ui_scorecard_Combat_WeaponType_Throwable	成绩单		Throwables	投掷物
+ui_scorecard_Combat_WeaponType_Title	成绩单		WEAPON TYPES	武器类型
+ui_scorecard_Combat_WeaponType_Unarmed	成绩单		Unarmed	徒手
+ui_scorecard_Predator_Bonus_NeverSeen	成绩单		Never Seen	从未被发现
+ui_scorecard_Predator_Bonus_NeverShot	成绩单		Never Shot	从未中弹
+ui_scorecard_Predator_Bonus_TakedownVariation	成绩单		Takedown Variation	击倒多样性
+ui_scorecard_Predator_EquipmentType_BombSuit	成绩单		Bomb Suits	防爆服
+ui_scorecard_Predator_EquipmentType_Jammer	成绩单		Jammer	干扰背包
+ui_scorecard_Predator_EquipmentType_SentryGun	成绩单		Sentry Guns	哨戒炮
+ui_scorecard_Predator_EquipmentType_ThermalVisor	成绩单		Thermal Goggles	热成像护目镜
+ui_scorecard_Predator_EquipmentType_Title	成绩单		ENEMY EQUIPMENT	敌人装备
+ui_scorecard_Predator_Scorecard_Title	成绩单		PREDATOR SUMMARY	猎手总结
+ui_scorecard_EnemyType_Rat	成绩单		Rats	老鼠
+ui_scorecard_EnemyType_Prisoner	成绩单		Prisoners	囚犯
+ui_scorecard_EnemyType_Guards	成绩单		Guards	守卫
+ui_scorecard_EnemyType_GCPD	成绩单		GCPD	GCPD
+ui_scorecard_ChallengeSummery_RoundTitle	成绩单		Round {currentRound}	第{currentRound}回合
+ui_scorecard_ChallengeSummery_BaseScore	成绩单		Base Score	基础分数
+ui_scorecard_Combat_Bonus_CombatVariation	成绩单		Combat Variation	招式多样性
+ui_scorecard_FinalScore_Best	成绩单		New Personal Best!	刷新个人最佳！
+ui_scorecard_ChallengeUI_Start	成绩单		Hold - Start	按住 - 开始
+ui_scorecard_ChallengeUI_Exit	成绩单		Hold - Exit	按住 - 退出
+ui_scorecard_ChallengeUI_Retry	成绩单		Hold - Retry	按住 - 重试
+ui_scorecard_ChallengeUI_Continue	成绩单		Hold - Continue	按住 - 继续
+ui_scorecard_ChallengeUI_FinalTime	成绩单		Time Taken	用时
+ui_scorecard_ChallengeUI_TotalScore	成绩单		Total Score	总分
+ui_scorecard_ChallengeUI_SummaryTitle	成绩单		Challenge Summary	挑战总结
+ui_scorecard_Combat_WeaponType_Armor	成绩单		Armor	护甲
+ui_scorecard_EnemyType_Henchmen	成绩单		Henchmen	手下
+ui_scorecard_EnemyType_Henchmen_Armored	成绩单		Armored Henchmen	重甲手下
+ui_scorecard_EnemyType_Boss_Grundry.SimInit	成绩单		Simulation Initializing…	模拟程序初始化中……
+ui_scorecard_EnemyType_Boss_Grundry.SimReady	成绩单		\\\ Simulation Ready ///	\\\ 模拟程序就绪 ///
+ui_scorecard_EnemyType_Boss_Grundry.PerfectKnight	成绩单		Perfect Knight	完美骑士

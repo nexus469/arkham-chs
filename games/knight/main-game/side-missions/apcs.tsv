@@ -1,0 +1,138 @@
+id	scene	speaker	en	zh
+Main_Miss_Wheel_Apc_A_Intel_03	main_miss_wheel_apc_a_intel	阿尔弗雷德	The city wide scan has picked up one of the militia APCs, I’m relaying its location to you now, sir.	全城扫描发现了一辆民兵装甲运兵车，我现在就把位置发给您，先生。
+Side_Apc_Destroyed_Apc_01	side_apc_destroyed_apc	蝙蝠侠	Cash, I’ve taken out one of the militia’s APCs. I need the driver picked up and taken back to GCPD.	凯什，我干掉了民兵的一辆装甲运兵车。我需要派人把司机带回GCPD。
+Side_Apc_Destroyed_Apc_02	side_apc_destroyed_apc	凯什	I’ll get someone on it, Batman.	我这就派人去，蝙蝠侠。
+Main_Miss_Wheel_Apc_B_Intel_03	main_miss_wheel_apc_b_intel	阿尔弗雷德	I’m sending you the location of a militia APC, sir. They think they own these roads. They’re wrong.	我把一辆民兵装甲运兵车的位置发给您，先生。他们以为这些道路归他们。他们错了。
+Side_Apc_A_01	side_apc_a	蝙蝠侠	That’s another one of the militia’s lieutenants out of the picture.	民兵又少了一个副官。
+Main_Miss_Wheel_Apc_C_Intel_03	main_miss_wheel_apc_c_intel	阿尔弗雷德	We have the location of an APC, sir. The militia lieutenants are ramping up protection. It won’t be easy.	我们知道一辆装甲运兵车的位置了，先生。民兵副官正在加强护卫。不会容易。
+Side_Apc_B_01	side_apc_b	蝙蝠侠	The militia’s down another lieutenant.	民兵又少了一个副官。
+Main_Miss_Wheel_Apc_D_Intel_03	main_miss_wheel_apc_d_intel	阿尔弗雷德	An APC just got picked up via the scanner, sir. The militia is increasing protection for its lieutenants, be careful.	扫描仪刚发现一辆装甲运兵车，先生。民兵正在加强对副官的护卫，请小心。
+Side_Apc_C_01	side_apc_c	蝙蝠侠	The militia just lost one more lieutenant.	民兵刚刚又丢了一个副官。
+Main_Miss_Wheel_Apc_E_Intel_03	main_miss_wheel_apc_e_intel	阿尔弗雷德	The scan has triangulated an APC. Troop numbers indicate you’ve taken out half the senior brass already. Time to tip the balance in your favor.	扫描已锁定一辆装甲运兵车的位置。从兵力看，您已经干掉了一半的高级军官。该让天平向您这边倾斜了。
+Side_Apc_G_01	side_apc_g	蝙蝠侠	The miltiia just lost another lieutenant from their ranks.	民兵队伍里刚刚又少了一个副官。
+Side_Apc_G_02	side_apc_g	阿尔弗雷德	Excellent, sir. I estimate less than half their number remain.	太好了，先生。照我估计，剩下的不到一半了。
+Main_Miss_Wheel_Apc_F_Intel_02	main_miss_wheel_apc_f_intel	阿尔弗雷德	I have an APC’s location, sir. Less than half remain. Time to finish them off.	我知道一辆装甲运兵车的位置了，先生。剩下不到一半。该把他们收拾干净了。
+Side_Apc_D_01	side_apc_d	蝙蝠侠	The militia’s forces just took another hit.	民兵部队又挨了一击。
+Main_Miss_Wheel_Apc_G_Intel_02	main_miss_wheel_apc_g_intel	阿尔弗雷德	We have an APC’s location, sir. Just three more of the militia’s top men to put behind bars.	我们知道一辆装甲运兵车的位置了，先生。民兵的头面人物，只剩三个要送进牢里了。
+Side_Apc_E_01	side_apc_e	蝙蝠侠	Another lieutenant gone. There can’t be many left.	又一个副官没了。应该没剩几个了。
+Main_Miss_Wheel_Apc_H_Intel_03	main_miss_wheel_apc_h_intel	阿尔弗雷德	Sir, I’m sending you the location of an APC. The militia’s lieutenants are running scared. Don’t let up now.	先生，我把一辆装甲运兵车的位置发给您。民兵副官们正吓得抱头鼠窜。现在可别松劲。
+Side_Apc_F_01	side_apc_f	蝙蝠侠	The militia’s lieutenants are all but wiped out.	民兵副官差不多被一网打尽了。
+Main_Miss_Wheel_Apc_I_Intel_02	main_miss_wheel_apc_i_intel	阿尔弗雷德	Only one militia APC left, sir. Sending you the location now.	民兵的装甲运兵车只剩一辆了，先生。现在就把位置发给您。
+Side_Apc_Alf_Bm_01	side_apc_alf_bm	蝙蝠侠	Alfred, the last APC, it’s gone.	阿尔弗雷德，最后一辆装甲运兵车，解决了。
+Side_Apc_Alf_Bm_02	side_apc_alf_bm	阿尔弗雷德	I’m picking up scattered comms, it’s just as we thought, the militia are in disarray. Well done, sir, sterling effort.	我截到一些零散的通讯，正如我们所料，民兵一片混乱。干得好，先生，太出色了。
+Main_Miss_Wheel_Apc_All_Done_01	main_miss_wheel_apc_all_done	阿尔弗雷德	Sir, you’ve wiped out the militia’s troop transports and the senior commanders ensconced in them. I expect militia morale is plummeting as we speak.	先生，您已经端掉了民兵的运兵车，以及躲在里头的高级指挥官。照我看，民兵的士气正在直线下降。
+Main_Miss_Wheel_Apc_Noapctimelimitkilled_01	main_miss_wheel_apc_noapctimelimitkilled	阿尔弗雷德	Scans are running a blank on the militia’s APCs, sir. They’ll be on high alert after losing one of their number.	扫描没找到民兵的装甲运兵车，先生。丢了一辆之后，他们一定会高度警惕。
+Main_Miss_Wheel_Apc_Noapctimelimitkilled_02	main_miss_wheel_apc_noapctimelimitkilled	蝙蝠侠	They can’t hide forever.	他们不可能永远躲下去。
+Main_Miss_Wheel_Apc_Noapctimelimitlost_01	main_miss_wheel_apc_noapctimelimitlost	阿尔弗雷德	Sir, the APCs will be off the streets. The militia knows you’re looking.	先生，装甲运兵车恐怕已经撤离街道了。民兵知道您在找。
+Main_Miss_Wheel_Apc_Noapctimelimitlost_02	main_miss_wheel_apc_noapctimelimitlost	蝙蝠侠	They’ll be back.	他们会回来的。
+Main_Miss_Wheel_Apc_Noapcnospacedrones_01	main_miss_wheel_apc_noapcnospacedrones	阿尔弗雷德	Sir, with the militia drones patrolling, the APCs won’t risk getting caught in the crossfire.	先生，民兵无人机在巡逻，装甲运兵车不会冒险卷进交火。
+Main_Miss_Wheel_Apc_Noapcnospacedrones_02	main_miss_wheel_apc_noapcnospacedrones	蝙蝠侠	I’ll need to destroy the drones to flush out the APCs.	我得摧毁那些无人机，把装甲运兵车逼出来。
+Main_Miss_Wheel_Apc_Spawn_1_03	main_miss_wheel_apc_spawn_1	阿尔弗雷德	The city wide scan has picked up one of the militia APCs, I’m relaying its location to you now, sir.	全城扫描发现了一辆民兵装甲运兵车，我现在就把位置发给您，先生。
+Main_Miss_Wheel_Apc_Spawn_2_03	main_miss_wheel_apc_spawn_2	阿尔弗雷德	I’m sending you the location of a militia APC, sir. They think they own these roads. They’re wrong.	我把一辆民兵装甲运兵车的位置发给您，先生。他们以为这些道路归他们。他们错了。
+Main_Miss_Wheel_Apc_Spawn_3_03	main_miss_wheel_apc_spawn_3	阿尔弗雷德	We have the location of an APC, sir. The militia lieutenants are ramping up protection. It won’t be easy.	我们知道一辆装甲运兵车的位置了，先生。民兵副官正在加强护卫。不会容易。
+Main_Miss_Wheel_Apc_Spawn_4_03	main_miss_wheel_apc_spawn_4	阿尔弗雷德	An APC just got picked up via the scanner, sir. The militia is increasing protection for its lieutenants, be careful.	扫描仪刚发现一辆装甲运兵车，先生。民兵正在加强对副官的护卫，请小心。
+Main_Miss_Wheel_Apc_Spawn_5_03	main_miss_wheel_apc_spawn_5	阿尔弗雷德	The scan has triangulated an APC. Troop numbers indicate you’ve taken out half the senior brass already. Time to tip the balance in your favor.	扫描已锁定一辆装甲运兵车的位置。从兵力看，您已经干掉了一半的高级军官。该让天平向您这边倾斜了。
+Main_Miss_Wheel_Apc_Spawn_6_02	main_miss_wheel_apc_spawn_6	阿尔弗雷德	I have an APC’s location, sir. Less than half remain. Time to finish them off.	我知道一辆装甲运兵车的位置了，先生。剩下不到一半。该把他们收拾干净了。
+Main_Miss_Wheel_Apc_Spawn_7_02	main_miss_wheel_apc_spawn_7	阿尔弗雷德	We have an APC’s location, sir. Just three more of the militia’s top men to put behind bars.	我们知道一辆装甲运兵车的位置了，先生。民兵的头面人物，只剩三个要送进牢里了。
+Main_Miss_Wheel_Apc_Spawn_8_03	main_miss_wheel_apc_spawn_8	阿尔弗雷德	Sir, I’m sending you the location of an APC. The militia’s lieutenants are running scared. Don’t let up now.	先生，我把一辆装甲运兵车的位置发给您。民兵副官们正吓得抱头鼠窜。现在可别松劲。
+Main_Miss_Wheel_Apc_Spawn_9_02	main_miss_wheel_apc_spawn_9	阿尔弗雷德	Only one militia APC left, sir. Sending you the location now.	民兵的装甲运兵车只剩一辆了，先生。现在就把位置发给您。
+Main_Miss_Wheel_Apc_M_01	main_miss_wheel_apc_m	阿尔弗雷德	Sir, you’ve wiped out the militia’s troop transports and the senior commanders ensconced in them. I expect militia morale is plummeting as we speak.	先生，您已经端掉了民兵的运兵车，以及躲在里头的高级指挥官。照我看，民兵的士气正在直线下降。
+Chases_Mw_Apc_Chase_Apc_Hit_01	chases_mw_apc_chase_apc_hit	民兵	No way you’re stopping me!	你休想拦住我！
+Chases_Mw_Apc_Chase_Apc_Hit_02	chases_mw_apc_chase_apc_hit	民兵	Screw you, Batman!	去你的，蝙蝠侠！
+Chases_Mw_Apc_Chase_Apc_Hit_03	chases_mw_apc_chase_apc_hit	民兵	No!	不！
+Chases_Mw_Apc_Chase_Apc_Hit_05	chases_mw_apc_chase_apc_hit	民兵	Damn freak!	该死的怪胎！
+Chases_Mw_Apc_Chase_Apc_Hit_07	chases_mw_apc_chase_apc_hit	民兵	You take me down I’m taking you with me!	你要是干掉我，我就拉你陪葬！
+Chases_Mw_Apc_Chase_Apc_Hit_08	chases_mw_apc_chase_apc_hit	民兵	I’m taking fire!	有人朝我开火！
+Chases_Mw_Apc_Chase_Apc_Hit_09	chases_mw_apc_chase_apc_hit	民兵	I’m taking enemy fire!	敌人正朝我开火！
+Chases_Mw_Apc_Chase_Apc_Hit_10	chases_mw_apc_chase_apc_hit	民兵	I just took a hit!	我被击中了！
+Chases_Mw_Apc_Chase_Apc_Hit_11	chases_mw_apc_chase_apc_hit	民兵	Enemy engaging!	正在交火！
+Chases_Mw_Apc_Chase_Apc_Hit_Escorts_01	chases_mw_apc_chase_apc_hit_escorts	民兵	Get him off of me!	把他从我后头弄走！
+Chases_Mw_Apc_Chase_Apc_Hit_Escorts_02	chases_mw_apc_chase_apc_hit_escorts	民兵	Damn it, take him out!	该死，干掉他！
+Chases_Mw_Apc_Chase_Apc_Hit_Escorts_03	chases_mw_apc_chase_apc_hit_escorts	民兵	Help me! Come on!	帮帮我！快来啊！
+Chases_Mw_Apc_Chase_Apc_Hit_Escorts_04	chases_mw_apc_chase_apc_hit_escorts	民兵	He’s on my tail, get rid of him!	他咬在我后头，把他解决掉！
+Chases_Mw_Apc_Chase_Apc_Hit_Escorts_05	chases_mw_apc_chase_apc_hit_escorts	民兵	Ram him off the road!	把他撞出路去！
+Chases_Mw_Apc_Chase_Apc_Hit_Escorts_06	chases_mw_apc_chase_apc_hit_escorts	民兵	Smash him!	撞烂他！
+Chases_Mw_Apc_Chase_Apc_Hit_Escorts_07	chases_mw_apc_chase_apc_hit_escorts	民兵	Stop him! Whatever it takes!	拦住他！不惜一切代价！
+Chases_Mw_Apc_Chase_Apc_Hit_Escorts_08	chases_mw_apc_chase_apc_hit_escorts	民兵	Ram the son of a bitch!	撞那个混蛋！
+Chases_Mw_Apc_Chase_Apc_Hit_Escorts_11	chases_mw_apc_chase_apc_hit_escorts	民兵	I’m taking damage!	我受损了！
+Chases_Mw_Apc_Chase_Call_Escorts_01	chases_mw_apc_chase_call_escorts	民兵	Calling all support teams. I’m in the Cauldron, Batman’s in pursuit! Send back up, now!	呼叫所有支援小队。我在坩埚区，蝙蝠侠在追我！派增援来，快！
+Chases_Mw_Apc_Chase_Call_Escorts_02	chases_mw_apc_chase_call_escorts	民兵	I’m near the Clock Tower, Batman’s in pursuit! I need reinforcements immediately!	我在钟楼附近，蝙蝠侠在追我！我需要增援，马上！
+Chases_Mw_Apc_Chase_Call_Escorts_03	chases_mw_apc_chase_call_escorts	民兵	Enemy in pursuit! I’m near the movie studios, send me some help, now!	有敌人在追！我在制片厂附近，派点人来帮忙，快！
+Chases_Mw_Apc_Chase_Call_Escorts_05	chases_mw_apc_chase_call_escorts	民兵	Calling all support teams. Batman in pursuit! Send back-up to Chinatown district asap!	呼叫所有支援小队。蝙蝠侠在追我！尽快派增援到唐人街区！
+Chases_Mw_Apc_Chase_Call_Escorts_06	chases_mw_apc_chase_call_escorts	民兵	Enemy in pursuit! I’m near Wayne International Plaza, send back up, now!	有敌人在追！我在韦恩国际广场附近，派增援来，快！
+Chases_Mw_Apc_Chase_Call_Escorts_07	chases_mw_apc_chase_call_escorts	民兵	I’m near Port Adams, Batman’s in pursuit. I need support teams here, now!	我在亚当斯港附近，蝙蝠侠在追我。我需要支援小队，快！
+Chases_Mw_Apc_Chase_Call_Escorts_08	chases_mw_apc_chase_call_escorts	民兵	Enemy in pursuit near Ryker Heights. It’s Batman! All support teams on my position immediately!	赖克高地附近，有敌人在追我。是蝙蝠侠！所有支援小队，马上到我的位置来！
+Chases_Mw_Apc_Chase_Call_Escorts_09	chases_mw_apc_chase_call_escorts	民兵	Calling all support teams. I’m near the Orphanage, Batman’s in pursuit! Send back-up, now!	呼叫所有支援小队。我在孤儿院附近，蝙蝠侠在追我！派增援来，快！
+Chases_Mw_Apc_Chase_Call_Escorts_10	chases_mw_apc_chase_call_escorts	民兵	Batman’s in pursuit, I say again, Batman’s in pursuit! I’m near Grand Avenue Station, send help asap!	蝙蝠侠在追我，重复，蝙蝠侠在追我！我在格兰德大道站附近，尽快派人来帮忙！
+Chases_Mw_Apc_Chase_Call_Escorts_11	chases_mw_apc_chase_call_escorts	民兵	Enemy vehicle in pursuit! I’m near Wayne Tower, send reinforcements immediately!	敌方车辆在追我！我在韦恩大厦附近，马上派增援来！
+Chases_Mw_Apc_Chase_Call_Escorts_12	chases_mw_apc_chase_call_escorts	民兵	Batman’s following me, I need support. Send everything to the Ferry Terminal!	蝙蝠侠在跟着我，我需要支援。全都派到渡轮码头来！
+Chases_Mw_Apc_Chase_Call_Escorts_Gen_01	chases_mw_apc_chase_call_escorts_gen	民兵	Batman’s in pursuit, I need help! Send support teams on my position!	蝙蝠侠在追我，我需要帮忙！派支援小队到我的位置来！
+Chases_Mw_Apc_Chase_Call_Escorts_Gen_02	chases_mw_apc_chase_call_escorts_gen	民兵	I’ve got Batman on my tail, I need back up here now!	蝙蝠侠咬在我后头，我需要增援，快！
+Chases_Mw_Apc_Chase_Call_Escorts_Gen_03	chases_mw_apc_chase_call_escorts_gen	民兵	Calling all support teams, enemy vehicle in pursuit, send reinforcements asap!	呼叫所有支援小队，敌方车辆在追我，尽快派增援来！
+Chases_Mw_Apc_Chase_Chase_Barks_01	chases_mw_apc_chase_chase_barks	民兵	Give it up, this is over!	认输吧，结束了！
+Chases_Mw_Apc_Chase_Chase_Barks_02	chases_mw_apc_chase_chase_barks	民兵	You’re never catching me, Batman!	你永远追不上我，蝙蝠侠！
+Chases_Mw_Apc_Chase_Chase_Barks_03	chases_mw_apc_chase_chase_barks	民兵	I’m too good for you, back off!	你不是我的对手，滚开！
+Chases_Mw_Apc_Chase_Chase_Barks_04	chases_mw_apc_chase_chase_barks	民兵	Keep following me and this won’t end well for you!	再跟着我，你不会有好下场！
+Chases_Mw_Apc_Chase_Chase_Barks_05	chases_mw_apc_chase_chase_barks	民兵	Where the hell is my support!	我的支援他妈在哪儿？！
+Chases_Mw_Apc_Chase_Chase_Barks_06	chases_mw_apc_chase_chase_barks	民兵	Do your job and take him out!	干好你们的活，把他干掉！
+Chases_Mw_Apc_Chase_Chase_Barks_07	chases_mw_apc_chase_chase_barks	民兵	He’s got a clear path to attack!	他要攻击了，前面没人挡着！
+Chases_Mw_Apc_Chase_Chase_Barks_08	chases_mw_apc_chase_chase_barks	民兵	Protect me!	保护我！
+Chases_Mw_Apc_Chase_Chase_Barks_09	chases_mw_apc_chase_chase_barks	民兵	Get ahead of him, now!	超到他前面去，快！
+Chases_Mw_Apc_Chase_Chase_Barks_10	chases_mw_apc_chase_chase_barks	民兵	Take him out, now!	把他干掉，快！
+Chases_Mw_Apc_Chase_Escort_Count_01	chases_mw_apc_chase_escort_count	民兵	We lost an escort, cover me!	我们丢了一辆护卫，掩护我！
+Chases_Mw_Apc_Chase_Escort_Count_02	chases_mw_apc_chase_escort_count	民兵	Support down, watch yourselves!	支援没了，都小心点！
+Chases_Mw_Apc_Chase_Escort_Count_03	chases_mw_apc_chase_escort_count	民兵	Another support unit gone!	又一支支援小队没了！
+Chases_Mw_Apc_Chase_Escort_Count_04	chases_mw_apc_chase_escort_count	民兵	We’re down another unit!	我们又少了一支小队！
+Chases_Mw_Apc_Chase_Escort_Count_11	chases_mw_apc_chase_escort_count	民兵	Only three of you left, make it count!	你们只剩三个了，好好打！
+Chases_Mw_Apc_Chase_Escort_Count_12	chases_mw_apc_chase_escort_count	民兵	Three support units still in play!	还有三支支援小队在！
+Chases_Mw_Apc_Chase_Escort_Count_13	chases_mw_apc_chase_escort_count	民兵	He took out another one. Just two of you left!	他又干掉了一个。你们只剩两个了！
+Chases_Mw_Apc_Chase_Escort_Count_14	chases_mw_apc_chase_escort_count	民兵	He’s tearing you apart! Stop him!	他把你们打得七零八落！拦住他！
+Chases_Mw_Apc_Chase_Escort_Count_15	chases_mw_apc_chase_escort_count	民兵	Come in support, you’re on your own, you gotta take him out!	支援小队注意，只剩你们了，一定要把他干掉！
+Chases_Mw_Apc_Chase_Escort_Count_16	chases_mw_apc_chase_escort_count	民兵	One support unit left. Stop him, whatever it takes!	只剩一支支援小队了。拦住他，不惜一切代价！
+Chases_Mw_Apc_Chase_Escort_Die_01	chases_mw_apc_chase_escort_die	民兵	Support down!	支援没了！
+Chases_Mw_Apc_Chase_Escort_Die_02	chases_mw_apc_chase_escort_die	民兵	Support unit down!	支援小队没了！
+Chases_Mw_Apc_Chase_Escort_Die_03	chases_mw_apc_chase_escort_die	民兵	Batman’s taking out the support, stop him!	蝙蝠侠在干掉支援，拦住他！
+Chases_Mw_Apc_Chase_Escort_Die_04	chases_mw_apc_chase_escort_die	民兵	We lost one!	我们损失了一个！
+Chases_Mw_Apc_Chase_Escort_Die_05	chases_mw_apc_chase_escort_die	民兵	We’re down, cover me!	我们又少了一个，掩护我！
+Chases_Mw_Apc_Chase_Escort_Die_06	chases_mw_apc_chase_escort_die	民兵	I’m losing support!	我的支援快没了！
+Chases_Mw_Apc_Chase_Escort_Die_07	chases_mw_apc_chase_escort_die	民兵	Man down!	有人倒下了！
+Chases_Mw_Apc_Chase_Escort_Die_08	chases_mw_apc_chase_escort_die	民兵	Damn it! Stop him!	该死！拦住他！
+Chases_Mw_Apc_Chase_Escort_Flee_01	chases_mw_apc_chase_escort_flee	民兵	Support team disband, lead vehicle is down!	支援小队解散，领头车辆已被击毁！
+Chases_Mw_Apc_Chase_Escort_Flee_02	chases_mw_apc_chase_escort_flee	民兵	Do not engage the enemy! I say again, do not engage. Fall back now!	不要跟敌人交火！重复，不要交火。马上后撤！
+Chases_Mw_Apc_Chase_Escort_Flee_03	chases_mw_apc_chase_escort_flee	民兵	Lead vehicle is down, all units fall back!	领头车辆已被击毁，所有单位后撤！
+Chases_Mw_Apc_Chase_Escort_Flee_04	chases_mw_apc_chase_escort_flee	民兵	Mission abort! The APC has been destroyed!	任务中止！装甲运兵车已被摧毁！
+Chases_Mw_Apc_Chase_Escort_Flee_05	chases_mw_apc_chase_escort_flee	民兵	The APC is down! Orders are to fall back. Do not engage the enemy!	装甲运兵车被击毁！命令是后撤。不要跟敌人交火！
+Chases_Mw_Apc_Chase_Escort_Flee_06	chases_mw_apc_chase_escort_flee	民兵	We’ve lost the APC! All units retreat! There’s nothing more we can do!	我们丢了装甲运兵车！所有单位撤退！我们做不了什么了！
+Chases_Mw_Apc_Chase_Escort_Flee_07	chases_mw_apc_chase_escort_flee	民兵	It’s too late. Lead vehicle is gone, fall back to defensive positions asap!	太晚了。领头车辆没了，尽快退回防御位置！
+Chases_Mw_Apc_Chase_Escort_Respond_01	chases_mw_apc_chase_escort_respond	民兵	We’re on our way, hold on!	我们正在路上，撑住！
+Chases_Mw_Apc_Chase_Escort_Respond_02	chases_mw_apc_chase_escort_respond	民兵	Reinforcements incoming!	增援来了！
+Chases_Mw_Apc_Chase_Escort_Respond_03	chases_mw_apc_chase_escort_respond	民兵	Hold on, backup is en route.	撑住，增援正在路上。
+Chases_Mw_Apc_Chase_Escort_Respond_04	chases_mw_apc_chase_escort_respond	民兵	Support incoming, hang on!	支援来了，坚持住！
+Chases_Mw_Apc_Chase_Escort_Respond_05	chases_mw_apc_chase_escort_respond	民兵	We’re closing in on your position, we’ll take him out!	我们正在接近你的位置，我们会把他干掉！
+Chases_Mw_Apc_Chase_Escort_Respond_06	chases_mw_apc_chase_escort_respond	民兵	Reinforcements en route!	增援正在路上！
+Chases_Mw_Apc_Chase_Escort_Respond_07	chases_mw_apc_chase_escort_respond	民兵	Support is on its way, hang in there!	支援正在路上，坚持住！
+Chases_Mw_Apc_Chase_Lose_Bmbl_01	chases_mw_apc_chase_lose_bmbl	民兵	All support units down. I’m gonna try and lose him!	所有支援小队都没了。我来试着甩掉他！
+Chases_Mw_Apc_Chase_Lose_Bmbl_02	chases_mw_apc_chase_lose_bmbl	民兵	Target still in pursuit. Not for long.	目标还在追。不会太久了。
+Chases_Mw_Apc_Chase_Lose_Bmbl_03	chases_mw_apc_chase_lose_bmbl	民兵	Damn it! I’m gonna lose him on the back streets!	该死！我要在小巷里把他甩掉！
+Chases_Mw_Apc_Chase_Lose_Bmbl_04	chases_mw_apc_chase_lose_bmbl	民兵	He’s still on me. I gotta lose him!	他还咬着我。我得甩掉他！
+Chases_Mw_Apc_Chase_Lose_Bmbl_05	chases_mw_apc_chase_lose_bmbl	民兵	Batman’s still in pursuit! He won’t catch me!	蝙蝠侠还在追！他抓不到我！
+Chases_Mw_Apc_Chase_No_Escort_01	chases_mw_apc_chase_no_escort	民兵	All support vehicles are down!	所有支援车辆都没了！
+Chases_Mw_Apc_Chase_No_Escort_02	chases_mw_apc_chase_no_escort	民兵	He’s taken everyone out, it’s just me!	他把所有人都干掉了，就剩我一个！
+Chases_Mw_Apc_Chase_No_Escort_03	chases_mw_apc_chase_no_escort	民兵	All support units have been taken out!	所有支援小队都被干掉了！
+Chases_Mw_Apc_Chase_No_Escort_04	chases_mw_apc_chase_no_escort	民兵	Batman’s neutralized my support, I’m on my own!	蝙蝠侠消灭了我的支援，只剩我一个人！
+Chases_Mw_Apc_Chase_No_Escort_05	chases_mw_apc_chase_no_escort	民兵	Damn it! The Bat’s taken out my support!	该死！那只蝙蝠干掉了我的支援！
+Chases_Mw_Apc_Chase_No_Escort_06	chases_mw_apc_chase_no_escort	民兵	They couldn’t stop him. I’m driving solo!	他们没拦住他。我一个人开了！
+Chases_Mw_Apc_Chase_Startled_01	chases_mw_apc_chase_startled	民兵	Enemy vehicle sighted!	发现敌方车辆！
+Chases_Mw_Apc_Chase_Startled_02	chases_mw_apc_chase_startled	民兵	It’s Batman!	是蝙蝠侠！
+Chases_Mw_Apc_Chase_Startled_03	chases_mw_apc_chase_startled	民兵	Enemy spotted!	发现敌人！
+Chases_Mw_Apc_Chase_Startled_04	chases_mw_apc_chase_startled	民兵	I have Batman in sight!	我看见蝙蝠侠了！
+Chases_Mw_Apc_Chase_Startled_05	chases_mw_apc_chase_startled	民兵	It’s the Bat! He’s headed right for me!	是那只蝙蝠！他直冲我来了！
+Chases_Mw_Apc_Chase_Startled_06	chases_mw_apc_chase_startled	民兵	Enemy target in my vicinity!	我附近有敌方目标！
+Chases_Mw_Apc_Chase_Startled_07	chases_mw_apc_chase_startled	民兵	He’s here! I’ve got eyes on Batman!	他来了！我看见蝙蝠侠了！
+Main_Miss_Wheel_Apc_Reselect_01	main_miss_wheel_apc_reselect	蝙蝠侠	The APC is on the move. I need to find it and tag it.	那辆装甲运兵车在移动。我得找到它，给它做上标记。
+Main_Miss_Wheel_Bp_Apc_Noapcnospacedrone	main_miss_wheel_bp_apc_noapcnospacedrone	蝙蝠侠	I’ll need to destroy the drones.	我得摧毁那些无人机。
+Main_Miss_Wheel_Bp_Ch03_Apc_01	main_miss_wheel_bp_ch03_apc	蝙蝠侠	I need to focus on stopping the APC to save Oracle.	我得集中精力截住那辆装甲运兵车，救出神谕。
+Chases_Mw_Apc_Chase_Apc_Lost_01	chases_mw_apc_chase_apc_lost	蝙蝠侠	The APC has escaped.	装甲运兵车逃掉了。
+Chases_Mw_Apc_Chase_Apc_Lost_02	chases_mw_apc_chase_apc_lost	蝙蝠侠	I lost the APC.	我跟丢装甲运兵车了。
+Chases_Mw_Apc_Chase_Apc_Lost_03	chases_mw_apc_chase_apc_lost	蝙蝠侠	The APC got away.	装甲运兵车跑了。
+Chases_Mw_Apc_Chase_Selct_Reselct_01	chases_mw_apc_chase_selct_reselct	蝙蝠侠	The APC is on the move. I need to find it and tag it.	那辆装甲运兵车在移动。我得找到它，给它做上标记。

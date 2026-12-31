@@ -1,0 +1,72 @@
+id	scene	speaker	en	zh
+FRONTEND/Objectives/CH1_WM_Main_StopMrFreeze	FRONTEND/Objectives		Deal with Penguin's men	对付企鹅人的手下
+FRONTEND/Objectives/CH1_WM_Sub_GetSuitBatCave	FRONTEND/Objectives		Retrieve the Batsuit in the Batcave	在蝙蝠洞取回蝙蝠战衣
+FRONTEND/Objectives/CH2_WM_Sub_FindBoyle	FRONTEND/Objectives		Locate Ferris Boyle	找到费里斯·博伊尔
+FRONTEND/Objectives/CH3_OW_Sub_InvestigateDeal	FRONTEND/Objectives		Get Freeze's location from Penguin's Dealer	从企鹅人的军火贩子那里问出急冻人的位置
+FRONTEND/Objectives/CH3_OW_Sub_FindEvidence	FRONTEND/Objectives		Scan for evidence of Penguin's Dealer	扫描，寻找企鹅人军火贩子的证据
+FRONTEND/Objectives/CH3_OW_Sub_FollowTrail	FRONTEND/Objectives		Follow the chemical trail	追踪化学痕迹
+FRONTEND/Objectives/CH3_OW_Sub_InterogateThug	FRONTEND/Objectives		Interrogate Penguin's Dealer	审问企鹅人的军火贩子
+FRONTEND/Objectives/CH3_OW_Sub_EnterGothCorp	FRONTEND/Objectives		Enter GothCorp	进入哥谭集团
+FRONTEND/Objectives/CH3_OW_Main_LocateMrFreeze	FRONTEND/Objectives		Locate Mr. Freeze	找到急冻人
+FRONTEND/Objectives/Ch4_OW_Main_InterrogateLooseLips	FRONTEND/Objectives		Find the man Penguin had break up the cryodrill at My Alibi	在“我的不在场证明”找到替企鹅人拆掉低温钻机的人
+FRONTEND/Objectives/CH4_OW_Main_Get3Components	FRONTEND/Objectives		Rebuild the cryodrill	重组低温钻机
+FRONTEND/Objectives/CH4_OW_Sub_GettheComponents	FRONTEND/Objectives		Retrieve the three cryodrill components	取回三个低温钻机零件
+FRONTEND/Objectives/CH4_OW_Sub_Get3Components	FRONTEND/Objectives		Retrieve the three cryodrill components	取回三个低温钻机零件
+FRONTEND/Objectives/CH4_OW_Sub_GetComponent02	FRONTEND/Objectives		Retrieve the cryodrill component	取回低温钻机零件
+FRONTEND/Objectives/CH4_OW_Sub_GetComponent03	FRONTEND/Objectives		Retrieve the cryodrill component	取回低温钻机零件
+FRONTEND/Objectives/CH4_OW_Sub_GoBackToGothCorp	FRONTEND/Objectives		Retrieve the cryocoolant from Victor's Lab inside GothCorp	从哥谭集团内的维克托实验室取回低温冷却剂
+FRONTEND/Objectives/CH4_OW_Sub_Get2Components	FRONTEND/Objectives		Retrieve the first cryodrill component	取回第一个低温钻机零件
+FRONTEND/Objectives/CH4_OW_Sub_Get1Components	FRONTEND/Objectives		Retrieve the final cryodrill component	取回最后一个低温钻机零件
+FRONTEND/Objectives/CH3_GC_Sub_LowerLevel	FRONTEND/Objectives		Access GothCorp secured level	进入哥谭集团的安全楼层
+FRONTEND/Objectives/CH3_GC_Sub_LowerLevel01	FRONTEND/Objectives		Access GothCorp secured level	进入哥谭集团的安全楼层
+FRONTEND/Objectives/CH3_GC_Main_DestroyTheIceWall	FRONTEND/Objectives		Use the cryodrill on the ice barrier in the Propellant Lab	对推进剂实验室的冰障使用低温钻机
+FRONTEND/Objectives/CH5_GC_Main_ApprehendFreeze	FRONTEND/Objectives		Apprehend Mr. Freeze	抓捕急冻人
+FRONTEND/Objectives/CH3_GC_Sub_InvestigateGreenHouse	FRONTEND/Objectives		Retrieve the codes from the security guard in the Organics Lab	从有机实验室的保安那里取得密码
+FRONTEND/Objectives/CH4_OW_Sub_GoToMyAlibi	FRONTEND/Objectives		Find the man Penguin had break up the cryodrill at My Alibi	在“我的不在场证明”找到替企鹅人拆掉低温钻机的人
+FRONTEND/Objectives/CH5_GC_Sub_SolveCrime	FRONTEND/Objectives		Solve the crime to determine what created Mr. Freeze	破案，查明急冻人是怎么来的
+FRONTEND/Objectives/Ch1_WM_Sub_GetSuitBatCave_UpgradeUnlocked	FRONTEND/Objectives		All gadgets and upgrades now available for use.	所有装备和升级现已可用。
+FRONTEND/Objectives/CH4_OW_Sub_GoGetEESSuit	FRONTEND/Objectives		Retrieve the Extreme Environment Suit from the drop container	从空投箱取出极端环境战衣
+FRONTEND/Objectives/CH5_GC_Sub_Disable_CryoGenerator	FRONTEND/Objectives		Disable the 3 cryogenic reactors	关闭3座低温反应堆
+FRONTEND/Objectives/CH5_GC_Sub_Disable_CryoGenerator1Done	FRONTEND/Objectives		Disable the last 2 cryogenic reactors	关闭剩下的2座低温反应堆
+FRONTEND/Objectives/CH5_GC_Sub_Disable_CryoGenerator2Done	FRONTEND/Objectives		Disable the last cryogenic reactor	关闭最后一座低温反应堆
+FRONTEND/Objectives/CH5_GC_Sub_TakedownFreeze	FRONTEND/Objectives		Take down Mr. Freeze	击倒急冻人
+FRONTEND/Objectives/CH5_GC_Sub_SaveFreeze	FRONTEND/Objectives		Save Mr. Freeze	救急冻人
+FRONTEND/Objectives/CryoTrail	FRONTEND/Objectives		Forensic Trail: Cryofluid	取证踪迹：低温液
+FRONTEND/Objectives/CH5_GC_Sub_2SwitchToGo	FRONTEND/Objectives		Deactivate the two switches to stop the security lockdown.	停用两个开关，解除安全封锁。
+FRONTEND/Objectives/CH5_GC_Sub_2SwitchToGo01	FRONTEND/Objectives		Deactivate the two switches to stop the security lockdown.	停用两个开关，解除安全封锁。
+FRONTEND/Objectives/CH5_GC_Sub_2SwitchToGo02	FRONTEND/Objectives		Deactivate the two switches to stop the security lockdown.	停用两个开关，解除安全封锁。
+FRONTEND/Objectives/CH5_GC_Sub_1SwitchToGo	FRONTEND/Objectives		Deactivate the last switch to stop the security lockdown.	停用最后一个开关，解除安全封锁。
+FRONTEND/Objectives/CH5_GC_Sub_1SwitchToGo01	FRONTEND/Objectives		Deactivate the last switch to stop the security lockdown.	停用最后一个开关，解除安全封锁。
+FRONTEND/Objectives/CH5_GC_Sub_1SwitchToGo02	FRONTEND/Objectives		Deactivate the last switch to stop the security lockdown.	停用最后一个开关，解除安全封锁。
+FRONTEND/Objectives/CH5_GC_Sub_StartVentilation	FRONTEND/Objectives		Hack the ventilation system to stop the security lockdown.	入侵通风系统，解除安全封锁。
+FRONTEND/Objectives/OW_AnarkyRiot_Title	FRONTEND/Objectives		Activist Riots	活动分子骚乱
+FRONTEND/Objectives/OW_AnarkyRiot_1	FRONTEND/Objectives		1/4 Activist Riots stopped	已阻止1/4场活动分子骚乱
+FRONTEND/Objectives/OW_AnarkyRiot_2	FRONTEND/Objectives		2/4 Activist Riots stopped	已阻止2/4场活动分子骚乱
+FRONTEND/Objectives/OW_AnarkyRiot_3	FRONTEND/Objectives		3/4 Activist Riots stopped	已阻止3/4场活动分子骚乱
+FRONTEND/Objectives/OW_AnarkyRiot_4	FRONTEND/Objectives		4/4 Activist Riots stopped	已阻止4/4场活动分子骚乱
+FRONTEND/Objectives/OW_FronzenPeople_Title	FRONTEND/Objectives		Victims in Ice	冰中受害者
+FRONTEND/Objectives/OW_FronzenPeople_1	FRONTEND/Objectives		1/20 Frozen Victims rescued	已营救1/20名冰封受害者
+FRONTEND/Objectives/OW_FronzenPeople_2	FRONTEND/Objectives		2/20 Frozen Victims rescued	已营救2/20名冰封受害者
+FRONTEND/Objectives/OW_FronzenPeople_3	FRONTEND/Objectives		3/20 Frozen Victims rescued	已营救3/20名冰封受害者
+FRONTEND/Objectives/OW_FronzenPeople_4	FRONTEND/Objectives		4/20 Frozen Victims rescued	已营救4/20名冰封受害者
+FRONTEND/Objectives/OW_FronzenPeople_5	FRONTEND/Objectives		5/20 Frozen Victims rescued	已营救5/20名冰封受害者
+FRONTEND/Objectives/OW_FronzenPeople_6	FRONTEND/Objectives		6/20 Frozen Victims rescued	已营救6/20名冰封受害者
+FRONTEND/Objectives/OW_FronzenPeople_7	FRONTEND/Objectives		7/20 Frozen Victims rescued	已营救7/20名冰封受害者
+FRONTEND/Objectives/OW_FronzenPeople_8	FRONTEND/Objectives		8/20 Frozen Victims rescued	已营救8/20名冰封受害者
+FRONTEND/Objectives/OW_FronzenPeople_9	FRONTEND/Objectives		9/20 Frozen Victims rescued	已营救9/20名冰封受害者
+FRONTEND/Objectives/OW_FronzenPeople_10	FRONTEND/Objectives		10/20 Frozen Victims rescued	已营救10/20名冰封受害者
+FRONTEND/Objectives/OW_FronzenPeople_11	FRONTEND/Objectives		11/20 Frozen Victims rescued	已营救11/20名冰封受害者
+FRONTEND/Objectives/OW_FronzenPeople_12	FRONTEND/Objectives		12/20 Frozen Victims rescued	已营救12/20名冰封受害者
+FRONTEND/Objectives/OW_FronzenPeople_13	FRONTEND/Objectives		13/20 Frozen Victims rescued	已营救13/20名冰封受害者
+FRONTEND/Objectives/OW_FronzenPeople_14	FRONTEND/Objectives		14/20 Frozen Victims rescued	已营救14/20名冰封受害者
+FRONTEND/Objectives/OW_FronzenPeople_15	FRONTEND/Objectives		15/20 Frozen Victims rescued	已营救15/20名冰封受害者
+FRONTEND/Objectives/OW_FronzenPeople_16	FRONTEND/Objectives		16/20 Frozen Victims rescued	已营救16/20名冰封受害者
+FRONTEND/Objectives/OW_FronzenPeople_17	FRONTEND/Objectives		17/20 Frozen Victims rescued	已营救17/20名冰封受害者
+FRONTEND/Objectives/OW_FronzenPeople_18	FRONTEND/Objectives		18/20 Frozen Victims rescued	已营救18/20名冰封受害者
+FRONTEND/Objectives/OW_FronzenPeople_19	FRONTEND/Objectives		19/20 Frozen Victims rescued	已营救19/20名冰封受害者
+FRONTEND/Objectives/OW_FronzenPeople_20	FRONTEND/Objectives		20/20 Frozen Victims rescued	已营救20/20名冰封受害者
+FRONTEND/Objectives/Mapobj_CryoGenerator_1	FRONTEND/Objectives		Cryogenerator 1	低温发生器1
+FRONTEND/Objectives/Mapobj_CryoGenerator_2	FRONTEND/Objectives		Cryogenerator 2	低温发生器2
+FRONTEND/Objectives/Mapobj_CryoGenerator_3	FRONTEND/Objectives		Cryogenerator 3	低温发生器3
+FRONTEND/Objectives/Mapobj_LastTakedownLocation	FRONTEND/Objectives		Take down Mr. Freeze	击倒急冻人
+STORYDLC1/Desc/1	STORYDLC1/Desc		Play COLD, COLD HEART	开始《冰冷的心》

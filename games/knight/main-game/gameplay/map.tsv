@@ -1,0 +1,642 @@
+id	scene	speaker	en	zh
+GFxUI/MapIcon/Ch3_Main_1_Sub_5_OM	GFxUI/MapIcon		Tire Track	轮胎痕迹
+GFxUI/MapIcon/Riddler_Pickup	GFxUI/MapIcon		RIDDLER TROPHY	谜语人奖杯
+GFxUI/MapIcon/RiddlerBomb	GFxUI/MapIcon		RIDDLER BOMB RIOTER	谜语人炸弹暴徒
+GFxUI/MapIcon/RiddlerBreakable	GFxUI/MapIcon		BREAKABLE OBJECT	可破坏物
+GFxUI/MapIcon/RiddlerCameo	GFxUI/MapIcon		RIDDLE	谜语
+GFxUI/MapIcon/RiddlerPickup	GFxUI/MapIcon		RIDDLER TROPHY	谜语人奖杯
+GFxUI/MapIcon/RiddlerRace	GFxUI/MapIcon		Riddler Race Trophy	谜语人竞速奖杯
+GFxUI/MapIcon/RiddlerRace_X17	GFxUI/MapIcon		Reach Before Time Limit Expires	在限时内抵达
+GFxUI/MapIcon/RiddlerRace_Y14	GFxUI/MapIcon		Reach Before Time Limit Expires	在限时内抵达
+GFxUI/MapIcon/RiddlerRace_Y15	GFxUI/MapIcon		Reach Before Time Limit Expires	在限时内抵达
+GFxUI/MapIcon/RiddlerRace_Y16	GFxUI/MapIcon		Reach Before Time Limit Expires	在限时内抵达
+GFxUI/MapIcon/RiddlerRace_Z19	GFxUI/MapIcon		Reach Before Time Limit Expires	在限时内抵达
+GFxUI/MapIcon/RiddlerRace_Z20	GFxUI/MapIcon		Reach Before Time Limit Expires	在限时内抵达
+GFxUI/MapIcon/SS_Riddler_Cave2	GFxUI/MapIcon		Riddler’s last known location	谜语人最后的已知位置
+GFxUI/MapIcon/SS_Riddler_Cave2_Demo	GFxUI/MapIcon		Riddler’s last known location	谜语人最后的已知位置
+GFxUI/MapIcon/SS_Riddler_Cave2b	GFxUI/MapIcon		Take on The Riddler’s Challenges	接受谜语人的挑战
+GFxUI/MapIcon/SS_Riddler_Cave_01	GFxUI/MapIcon		Riddler Trial Location	谜语人试炼地点
+GFxUI/MapIcon/SS_Riddler_Cave_02	GFxUI/MapIcon		Riddler Trial Location	谜语人试炼地点
+GFxUI/MapIcon/SS_Riddler_Cave_03	GFxUI/MapIcon		Riddler Trial Location	谜语人试炼地点
+GFxUI/MapIcon/SS_Riddler_Cave_04	GFxUI/MapIcon		Riddler Trial Location	谜语人试炼地点
+GFxUI/MapIcon/SS_Riddler_Cave_05	GFxUI/MapIcon		Riddler Trial Location	谜语人试炼地点
+GFxUI/MapIcon/SS_Riddler_Cave_06	GFxUI/MapIcon		Riddler Trial Location	谜语人试炼地点
+GFxUI/MapIcon/SS_Riddler_Cave_07	GFxUI/MapIcon		Riddler Trial Location	谜语人试炼地点
+GFxUI/MapIcon/SS_Riddler_Lockup	GFxUI/MapIcon		Take Riddler to GCPD	把谜语人送到GCPD
+GFxUI/MapIcon/SS_Riddler_Mech_Fight	GFxUI/MapIcon		Confront Riddler	与谜语人对决
+GFxUI/MapIcon/SS_Riddler_Room_01	GFxUI/MapIcon		Location of Riddler’s Trial and Catwoman	谜语人试炼与猫女的位置
+GFxUI/MapIcon/SS_Riddler_Room_04	GFxUI/MapIcon		Location of Riddler’s Trial and Catwoman	谜语人试炼与猫女的位置
+GFxUI/MapIcon/SS_Riddler_Room_09	GFxUI/MapIcon		Location of Riddler’s Trial and Catwoman	谜语人试炼与猫女的位置
+GFxUI/MapIcon/SS_Riddler_Room_15	GFxUI/MapIcon		Location of Riddler’s Final Trial and Catwoman	谜语人最终试炼与猫女的位置
+GFxUI/MapIcon/SS_Bank01	GFxUI/MapIcon		Chinatown Bank Entrance	唐人街银行入口
+GFxUI/MapIcon/SS_Bank02	GFxUI/MapIcon		Drescher Bank Entrance	德雷舍尔银行入口
+GFxUI/MapIcon/SS_Bank03	GFxUI/MapIcon		Kingston Bank Entrance	金士顿银行入口
+GFxUI/MapIcon/SS_Bank_Lockup	GFxUI/MapIcon		Two-Face Lockup Drop Off	双面人押送地点
+GFxUI/MapIcon/SS_Penguin_Cache2	GFxUI/MapIcon		Penguin Weapons Cache	企鹅人武器库
+GFxUI/MapIcon/SS_Penguin_Cache2a	GFxUI/MapIcon		Infiltration Point	潜入点
+GFxUI/MapIcon/SS_Penguin_Cache3	GFxUI/MapIcon		Penguin Weapons Cache	企鹅人武器库
+GFxUI/MapIcon/SS_Penguin_Cache4	GFxUI/MapIcon		Penguin Weapons Cache	企鹅人武器库
+GFxUI/MapIcon/SS_Penguin_Cache41	GFxUI/MapIcon		Penguin Weapons Cache	企鹅人武器库
+GFxUI/MapIcon/SS_Penguin_Cache42	GFxUI/MapIcon		Penguin Weapons Cache	企鹅人武器库
+GFxUI/MapIcon/SS_Penguin_Cache5	GFxUI/MapIcon		Penguin Weapons Cache	企鹅人武器库
+GFxUI/MapIcon/SS_Penguin_Cache51	GFxUI/MapIcon		Penguin Weapons Cache	企鹅人武器库
+GFxUI/MapIcon/SS_Penguin_Lockup	GFxUI/MapIcon		Penguin Lockup Drop Off	企鹅人押送地点
+GFxUI/MapIcon/SS_Penguin_Van_X1	GFxUI/MapIcon		Penguin Weapons Truck	企鹅人武器货车
+GFxUI/MapIcon/SS_Penguin_Van_X2	GFxUI/MapIcon		Penguin Weapons Truck	企鹅人武器货车
+GFxUI/MapIcon/SS_Penguin_Van_X3	GFxUI/MapIcon		Penguin Weapons Truck	企鹅人武器货车
+GFxUI/MapIcon/SS_Penguin_Van_Y1	GFxUI/MapIcon		Penguin Weapons Truck	企鹅人武器货车
+GFxUI/MapIcon/SS_Penguin_Van_Y2	GFxUI/MapIcon		Penguin Weapons Truck	企鹅人武器货车
+GFxUI/MapIcon/SS_Penguin_Van_Y3	GFxUI/MapIcon		Penguin Weapons Truck	企鹅人武器货车
+GFxUI/MapIcon/SS_Penguin_Van_Z1	GFxUI/MapIcon		Penguin Weapons Truck	企鹅人武器货车
+GFxUI/MapIcon/SS_Penguin_Van_Z2	GFxUI/MapIcon		Penguin Weapons Truck	企鹅人武器货车
+GFxUI/MapIcon/SS_Penguin_Van_Z3	GFxUI/MapIcon		Penguin Weapons Truck	企鹅人武器货车
+GFxUI/MapIcon/SS_Pyg_CrimeScene1	GFxUI/MapIcon		Unidentified Mutilated Body	身份不明的被残害尸体
+GFxUI/MapIcon/SS_Pyg_CrimeScene1Radius	GFxUI/MapIcon		Approximate Crime Scene Location	犯罪现场的大致位置
+GFxUI/MapIcon/SS_Pyg_CrimeScene2	GFxUI/MapIcon		Unidentified Mutilated Body	身份不明的被残害尸体
+GFxUI/MapIcon/SS_Pyg_CrimeScene2Radius	GFxUI/MapIcon		Approximate Crime Scene Location	犯罪现场的大致位置
+GFxUI/MapIcon/SS_Pyg_CrimeScene3	GFxUI/MapIcon		Unidentified Mutilated Body	身份不明的被残害尸体
+GFxUI/MapIcon/SS_Pyg_CrimeScene3Radius	GFxUI/MapIcon		Approximate Crime Scene Location	犯罪现场的大致位置
+GFxUI/MapIcon/SS_Pyg_CrimeScene4	GFxUI/MapIcon		Unidentified Mutilated Body	身份不明的被残害尸体
+GFxUI/MapIcon/SS_Pyg_CrimeScene4Radius	GFxUI/MapIcon		Approximate Crime Scene Location	犯罪现场的大致位置
+GFxUI/MapIcon/SS_Pyg_CrimeScene5	GFxUI/MapIcon		Unidentified Mutilated Body	身份不明的被残害尸体
+GFxUI/MapIcon/SS_Pyg_CrimeScene5Radius	GFxUI/MapIcon		Approximate Crime Scene Location	犯罪现场的大致位置
+GFxUI/MapIcon/SS_Pyg_CrimeScene6	GFxUI/MapIcon		Unidentified Mutilated Body	身份不明的被残害尸体
+GFxUI/MapIcon/SS_Pyg_CrimeScene6Radius	GFxUI/MapIcon		Approximate Crime Scene Location	犯罪现场的大致位置
+GFxUI/MapIcon/SS_Pyg_Lockup	GFxUI/MapIcon		Professor Pyg Lockup Drop Off	猪面教授押送地点
+GFxUI/MapIcon/SS_Pyg_Surgery	GFxUI/MapIcon		PRETTY DOLLS PARLOR	漂亮娃娃美容院
+GFxUI/MapIcon/SS_Pyg_Surgery_Info	GFxUI/MapIcon		Lazlo Valentin’s Hideout	拉兹洛·瓦伦丁的藏身处
+GFxUI/MapIcon/SS_Firefly01	GFxUI/MapIcon		Suspicious Fire at Cauldron Firehouse	坩埚区消防站可疑火灾
+GFxUI/MapIcon/SS_Firefly02	GFxUI/MapIcon		Suspicious Fire at Bristol Firehouse	布里斯托尔消防站可疑火灾
+GFxUI/MapIcon/SS_Firefly03	GFxUI/MapIcon		Suspicious Fire at Otisburg Firehouse	奥蒂斯堡消防站可疑火灾
+GFxUI/MapIcon/SS_ManBat_CityXMarker	GFxUI/MapIcon		Winged Creature Sighting	目击有翼生物
+GFxUI/MapIcon/SS_ManBat_CityXSat	GFxUI/MapIcon		WayneTech Satellite Terminal	韦恩科技卫星终端
+GFxUI/MapIcon/SS_ManBat_CityYMarker	GFxUI/MapIcon		Winged Creature Sighting	目击有翼生物
+GFxUI/MapIcon/SS_ManBat_CityYSat	GFxUI/MapIcon		WayneTech Satellite Terminal	韦恩科技卫星终端
+GFxUI/MapIcon/SS_ManBat_CityZMarker	GFxUI/MapIcon		Winged Creature Sighting	目击有翼生物
+GFxUI/MapIcon/SS_ManBat_CityZSat	GFxUI/MapIcon		WayneTech Satellite Terminal	韦恩科技卫星终端
+GFxUI/MapIcon/SS_ManBat_Lab_Exact	GFxUI/MapIcon		Property Leased by Dr. Kirk Langstrom	柯克·朗斯托姆博士租赁的房产
+GFxUI/MapIcon/SS_ManBat_Lockup_Exact	GFxUI/MapIcon		Man-Bat Lockup Drop Off	人蝠押送地点
+GFxUI/MapIcon/SS_Hush_CameraX05	GFxUI/MapIcon		Traffic Camera	交通摄像头
+GFxUI/MapIcon/SS_Hush_CameraX15	GFxUI/MapIcon		Traffic Camera	交通摄像头
+GFxUI/MapIcon/SS_Hush_CameraY09	GFxUI/MapIcon		Traffic Camera	交通摄像头
+GFxUI/MapIcon/SS_Hush_CameraY12	GFxUI/MapIcon		Traffic Camera	交通摄像头
+GFxUI/MapIcon/SS_Hush_CameraZ07	GFxUI/MapIcon		Traffic Camera	交通摄像头
+GFxUI/MapIcon/SS_Hush_CameraZ18	GFxUI/MapIcon		Traffic Camera	交通摄像头
+GFxUI/MapIcon/SS_Hush_WayneTower	GFxUI/MapIcon		Investigate Wayne Tower	调查韦恩大厦
+GFxUI/MapIcon/SS_Hush_WayneTowerLift	GFxUI/MapIcon		Investigate Wayne Tower	调查韦恩大厦
+GFxUI/MapIcon/SS_Azrael_Clocktower	GFxUI/MapIcon		Analyze Data on Azrael	分析死亡天使的数据
+GFxUI/MapIcon/SS_Azrael_Fight1	GFxUI/MapIcon		Trials of Azrael	死亡天使的试炼
+GFxUI/MapIcon/SS_Azrael_Fight1Radius	GFxUI/MapIcon		Suspicious Character on Rooftop	屋顶上的可疑人物
+GFxUI/MapIcon/SS_Azrael_Fight2	GFxUI/MapIcon		Trials of Azrael	死亡天使的试炼
+GFxUI/MapIcon/SS_Azrael_Fight2Radius	GFxUI/MapIcon		Approximate Azrael Location	死亡天使的大致位置
+GFxUI/MapIcon/SS_Azrael_Fight3	GFxUI/MapIcon		Trials of Azrael	死亡天使的试炼
+GFxUI/MapIcon/SS_Azrael_Fight3Radius	GFxUI/MapIcon		Approximate Azrael Location	死亡天使的大致位置
+GFxUI/MapIcon/SS_Azrael_Fight4	GFxUI/MapIcon		Trials of Azrael	死亡天使的试炼
+GFxUI/MapIcon/SS_Azrael_Fight4Radius	GFxUI/MapIcon		Approximate Azrael Location	死亡天使的大致位置
+GFxUI/MapIcon/SS_Azrael_Lockup	GFxUI/MapIcon		Azrael Lockup Drop Off	死亡天使押送地点
+GFxUI/MapIcon/SS_Deacon06	GFxUI/MapIcon		Jack Ryder’s Last Known Location	杰克·莱德最后的已知位置
+GFxUI/MapIcon/SS_FireCrew_0_Available	GFxUI/MapIcon		Missing Firefighter Location	失踪消防员的位置
+GFxUI/MapIcon/SS_FireCrew_0_AvailableRadius	GFxUI/MapIcon		Missing Firefighter’s Approximate Location	失踪消防员的大致位置
+GFxUI/MapIcon/SS_FireCrew_10_Available	GFxUI/MapIcon		Missing Firefighter Location	失踪消防员的位置
+GFxUI/MapIcon/SS_FireCrew_10_AvailableRadiusRadius	GFxUI/MapIcon		Missing Firefighter’s Approximate Location	失踪消防员的大致位置
+GFxUI/MapIcon/SS_FireCrew_11_Available	GFxUI/MapIcon		Missing Firefighter Location	失踪消防员的位置
+GFxUI/MapIcon/SS_FireCrew_11_AvailableRadius	GFxUI/MapIcon		Missing Firefighter’s Approximate Location	失踪消防员的大致位置
+GFxUI/MapIcon/SS_FireCrew_12_Available	GFxUI/MapIcon		Missing Firefighter Location	失踪消防员的位置
+GFxUI/MapIcon/SS_FireCrew_12_AvailableRadius	GFxUI/MapIcon		Missing Firefighter’s Approximate Location	失踪消防员的大致位置
+GFxUI/MapIcon/SS_FireCrew_13_Available	GFxUI/MapIcon		Missing Firefighter Location	失踪消防员的位置
+GFxUI/MapIcon/SS_FireCrew_13_AvailableRadius	GFxUI/MapIcon		Missing Firefighter’s Approximate Location	失踪消防员的大致位置
+GFxUI/MapIcon/SS_FireCrew_14_Available	GFxUI/MapIcon		Missing Firefighter Location	失踪消防员的位置
+GFxUI/MapIcon/SS_FireCrew_14_AvailableRadius	GFxUI/MapIcon		Missing Firefighter’s Approximate Location	失踪消防员的大致位置
+GFxUI/MapIcon/SS_FireCrew_15_Available	GFxUI/MapIcon		Missing Fire Chief Location	失踪消防队长的位置
+GFxUI/MapIcon/SS_FireCrew_15_AvailableRadius	GFxUI/MapIcon		Missing Fire Chief’s Approximate Location	失踪消防队长的大致位置
+GFxUI/MapIcon/SS_FireCrew_1_Available	GFxUI/MapIcon		Missing Firefighter Location	失踪消防员的位置
+GFxUI/MapIcon/SS_FireCrew_1_AvailableRadius	GFxUI/MapIcon		Missing Firefighter’s Approximate Location	失踪消防员的大致位置
+GFxUI/MapIcon/SS_FireCrew_2_Available	GFxUI/MapIcon		Missing Firefighter Location	失踪消防员的位置
+GFxUI/MapIcon/SS_FireCrew_2_AvailableRadius	GFxUI/MapIcon		Missing Firefighter’s Approximate Location	失踪消防员的大致位置
+GFxUI/MapIcon/SS_FireCrew_3_Available	GFxUI/MapIcon		Missing Firefighter Location	失踪消防员的位置
+GFxUI/MapIcon/SS_FireCrew_3_AvailableRadius	GFxUI/MapIcon		Missing Firefighter’s Approximate Location	失踪消防员的大致位置
+GFxUI/MapIcon/SS_FireCrew_4_Available	GFxUI/MapIcon		Missing Firefighter Location	失踪消防员的位置
+GFxUI/MapIcon/SS_FireCrew_4_AvailableRadius	GFxUI/MapIcon		Missing Firefighter’s Approximate Location	失踪消防员的大致位置
+GFxUI/MapIcon/SS_FireCrew_5_Available	GFxUI/MapIcon		Missing Firefighter Location	失踪消防员的位置
+GFxUI/MapIcon/SS_FireCrew_5_AvailableRadius	GFxUI/MapIcon		Missing Firefighter’s Approximate Location	失踪消防员的大致位置
+GFxUI/MapIcon/SS_FireCrew_6_Available	GFxUI/MapIcon		Missing Firefighter Location	失踪消防员的位置
+GFxUI/MapIcon/SS_FireCrew_6_AvailableRadius	GFxUI/MapIcon		Missing Firefighter’s Approximate Location	失踪消防员的大致位置
+GFxUI/MapIcon/SS_FireCrew_7_Available	GFxUI/MapIcon		Missing Firefighter Location	失踪消防员的位置
+GFxUI/MapIcon/SS_FireCrew_7_AvailableRadius	GFxUI/MapIcon		Missing Firefighter’s Approximate Location	失踪消防员的大致位置
+GFxUI/MapIcon/SS_FireCrew_8_Available	GFxUI/MapIcon		Missing Firefighter Location	失踪消防员的位置
+GFxUI/MapIcon/SS_FireCrew_8_AvailableRadius	GFxUI/MapIcon		Missing Firefighter’s Approximate Location	失踪消防员的大致位置
+GFxUI/MapIcon/SS_FireCrew_9_Available	GFxUI/MapIcon		Missing Firefighter Location	失踪消防员的位置
+GFxUI/MapIcon/SS_FireCrew_9_AvailableRadius	GFxUI/MapIcon		Missing Firefighter’s Approximate Location	失踪消防员的大致位置
+GFxUI/MapIcon/SS_Firecrews_Lockup	GFxUI/MapIcon		Fire Chief Lockup Drop Off	消防队长押送地点
+GFxUI/MapIcon/SS_Firecrews_MissionUnlocked	GFxUI/MapIcon		Last Known Location of Fire Crew	消防队最后的已知位置
+GFxUI/MapIcon/SS_WatchTower_A	GFxUI/MapIcon		Militia Watchtower	民兵瞭望塔
+GFxUI/MapIcon/SS_WatchTower_B	GFxUI/MapIcon		Militia Watchtower	民兵瞭望塔
+GFxUI/MapIcon/SS_WatchTower_C	GFxUI/MapIcon		Militia Watchtower	民兵瞭望塔
+GFxUI/MapIcon/SS_WatchTower_D	GFxUI/MapIcon		Militia Watchtower	民兵瞭望塔
+GFxUI/MapIcon/SS_WatchTower_E	GFxUI/MapIcon		Militia Watchtower	民兵瞭望塔
+GFxUI/MapIcon/SS_WatchTower_F	GFxUI/MapIcon		Militia Watchtower	民兵瞭望塔
+GFxUI/MapIcon/SS_WatchTower_G	GFxUI/MapIcon		Militia Watchtower	民兵瞭望塔
+GFxUI/MapIcon/SS_WatchTower_H	GFxUI/MapIcon		Militia Watchtower	民兵瞭望塔
+GFxUI/MapIcon/SS_WatchTower_I	GFxUI/MapIcon		Militia Watchtower	民兵瞭望塔
+GFxUI/MapIcon/SS_WatchTower_J	GFxUI/MapIcon		Militia Watchtower	民兵瞭望塔
+GFxUI/MapIcon/SS_WatchTower_K	GFxUI/MapIcon		Militia Watchtower	民兵瞭望塔
+GFxUI/MapIcon/SS_WatchTower_L	GFxUI/MapIcon		Militia Watchtower	民兵瞭望塔
+GFxUI/MapIcon/SS_WatchTower_M	GFxUI/MapIcon		Militia Watchtower	民兵瞭望塔
+GFxUI/MapIcon/SS_WatchTower_N	GFxUI/MapIcon		Militia Watchtower	民兵瞭望塔
+GFxUI/MapIcon/SS_WatchTower_O	GFxUI/MapIcon		Militia Watchtower	民兵瞭望塔
+GFxUI/MapIcon/SS_WatchTower_P	GFxUI/MapIcon		Militia Watchtower	民兵瞭望塔
+GFxUI/MapIcon/SS_WatchTower_Q	GFxUI/MapIcon		Militia Watchtower	民兵瞭望塔
+GFxUI/MapIcon/SS_WatchTower_R	GFxUI/MapIcon		Militia Watchtower	民兵瞭望塔
+GFxUI/MapIcon/SS_WatchTower_S	GFxUI/MapIcon		Militia Watchtower	民兵瞭望塔
+GFxUI/MapIcon/SS_WatchTower_T	GFxUI/MapIcon		Militia Watchtower	民兵瞭望塔
+GFxUI/MapIcon/SS_WatchTower_U	GFxUI/MapIcon		Militia Watchtower	民兵瞭望塔
+GFxUI/MapIcon/SS_WatchTower_V	GFxUI/MapIcon		Militia Watchtower	民兵瞭望塔
+GFxUI/MapIcon/SS_Checkpoint_A	GFxUI/MapIcon		Militia Compound	民兵营地
+GFxUI/MapIcon/SS_Checkpoint_B	GFxUI/MapIcon		Militia Compound	民兵营地
+GFxUI/MapIcon/SS_Checkpoint_C	GFxUI/MapIcon		Militia Compound	民兵营地
+GFxUI/MapIcon/SS_Checkpoint_D	GFxUI/MapIcon		Militia Compound	民兵营地
+GFxUI/MapIcon/SS_Checkpoint_E	GFxUI/MapIcon		Militia Compound	民兵营地
+GFxUI/MapIcon/SS_Checkpoint_F	GFxUI/MapIcon		Militia Compound	民兵营地
+GFxUI/MapIcon/SS_Checkpoint_G	GFxUI/MapIcon		Militia Compound	民兵营地
+GFxUI/MapIcon/SS_Checkpoint_H	GFxUI/MapIcon		Militia Compound	民兵营地
+GFxUI/MapIcon/SS_Checkpoint_I	GFxUI/MapIcon		Militia Compound	民兵营地
+GFxUI/MapIcon/SS_Checkpoint_J	GFxUI/MapIcon		Militia Compound	民兵营地
+GFxUI/MapIcon/SS_Checkpoint_K	GFxUI/MapIcon		Militia Compound	民兵营地
+GFxUI/MapIcon/SS_Checkpoint_L	GFxUI/MapIcon		Militia Compound	民兵营地
+GFxUI/MapIcon/SS_Checkpoint_M	GFxUI/MapIcon		Militia Compound	民兵营地
+GFxUI/MapIcon/SS_Checkpoint_N	GFxUI/MapIcon		Militia Compound	民兵营地
+GFxUI/MapIcon/SS_Checkpoint_O	GFxUI/MapIcon		Militia Compound	民兵营地
+GFxUI/MapIcon/SS_Checkpoint_P	GFxUI/MapIcon		Militia Compound	民兵营地
+GFxUI/MapIcon/SS_Checkpoint_Q	GFxUI/MapIcon		Militia Compound	民兵营地
+GFxUI/MapIcon/SS_Checkpoint_R	GFxUI/MapIcon		Militia Compound	民兵营地
+GFxUI/MapIcon/SS_Checkpoint_S	GFxUI/MapIcon		Militia Compound	民兵营地
+GFxUI/MapIcon/SS_Checkpoint_T	GFxUI/MapIcon		Militia Compound	民兵营地
+GFxUI/MapIcon/SS_Checkpoint_U	GFxUI/MapIcon		Militia Compound	民兵营地
+GFxUI/MapIcon/SS_Drones_Beacon_A	GFxUI/MapIcon		Militia Explosive Device	民兵爆炸装置
+GFxUI/MapIcon/SS_Drones_Beacon_C	GFxUI/MapIcon		Militia Explosive Device	民兵爆炸装置
+GFxUI/MapIcon/SS_Drones_Beacon_D	GFxUI/MapIcon		Militia Explosive Device	民兵爆炸装置
+GFxUI/MapIcon/SS_Drones_Beacon_E	GFxUI/MapIcon		Militia Explosive Device	民兵爆炸装置
+GFxUI/MapIcon/SS_Drones_Beacon_F	GFxUI/MapIcon		Militia Explosive Device	民兵爆炸装置
+GFxUI/MapIcon/SS_Drones_Beacon_G	GFxUI/MapIcon		Militia Explosive Device	民兵爆炸装置
+GFxUI/MapIcon/SS_Drones_Beacon_H	GFxUI/MapIcon		Militia Explosive Device	民兵爆炸装置
+GFxUI/MapIcon/SS_Drones_Beacon_I	GFxUI/MapIcon		Militia Explosive Device	民兵爆炸装置
+GFxUI/MapIcon/SS_Drones_Beacon_J	GFxUI/MapIcon		Militia Explosive Device	民兵爆炸装置
+GFxUI/MapIcon/SS_Drones_Beacon_K	GFxUI/MapIcon		Militia Explosive Device	民兵爆炸装置
+GFxUI/MapIcon/SS_Drones_Beacon_L	GFxUI/MapIcon		Militia Explosive Device	民兵爆炸装置
+GFxUI/MapIcon/SS_Drones_Beacon_M	GFxUI/MapIcon		Militia Explosive Device	民兵爆炸装置
+GFxUI/MapIcon/SS_Drones_Beacon_N	GFxUI/MapIcon		Militia Explosive Device	民兵爆炸装置
+GFxUI/MapIcon/SS_Drones_Beacon_O	GFxUI/MapIcon		Militia Explosive Device	民兵爆炸装置
+GFxUI/MapIcon/SS_Drones_Beacon_P	GFxUI/MapIcon		Militia Explosive Device	民兵爆炸装置
+GFxUI/MapIcon/SS_Drones_Beacon_Q	GFxUI/MapIcon		Confront Deathstroke	与丧钟对决
+GFxUI/MapIcon/SS_Drones_Beacon_Q_Battle	GFxUI/MapIcon		Defeat Deathstroke	击败丧钟
+GFxUI/MapIcon/SS_Drones_Lockup	GFxUI/MapIcon		Deathstroke Lockup Drop Off	丧钟押送地点
+GFxUI/MapIcon/AR_102	GFxUI/MapIcon		Throw Counter	投掷反击
+GFxUI/MapIcon/AR_103	GFxUI/MapIcon		Combo Master	连击大师
+GFxUI/MapIcon/AR_104	GFxUI/MapIcon		Tower Defense	高塔防御
+GFxUI/MapIcon/AR_109	GFxUI/MapIcon		Azrael’s Atonement	死亡天使的赎罪
+GFxUI/MapIcon/AR_124	GFxUI/MapIcon		DLC Test Combat	DLC测试 战斗
+GFxUI/MapIcon/AR_201	GFxUI/MapIcon		Fear Multi-Takedown	恐惧多重击倒
+GFxUI/MapIcon/AR_202	GFxUI/MapIcon		Smash and Grab	打砸抢
+GFxUI/MapIcon/AR_203	GFxUI/MapIcon		Terminal Velocity	终端速度
+GFxUI/MapIcon/AR_204	GFxUI/MapIcon		Predator Fundamentals	猎手基础
+GFxUI/MapIcon/AR_205	GFxUI/MapIcon		Revive and Shine	起死回生
+GFxUI/MapIcon/AR_224	GFxUI/MapIcon		DLC Test Predator	DLC测试 猎手
+GFxUI/MapIcon/AR_301	GFxUI/MapIcon		Million Dollar Mayhem	百万美元大破坏
+GFxUI/MapIcon/AR_302	GFxUI/MapIcon		Grapnel Boost MKII	抓钩加速 Mk II
+GFxUI/MapIcon/AR_303	GFxUI/MapIcon		Summon, Eject and Glide	召唤、弹射与滑翔
+GFxUI/MapIcon/AR_304	GFxUI/MapIcon		Seek and Destroy	搜寻并摧毁
+GFxUI/MapIcon/AR_402	GFxUI/MapIcon		Midnight Fury TT	午夜狂飙计时赛
+GFxUI/MapIcon/AR_404	GFxUI/MapIcon		Freestyle Checkpoint Race	自由检查点竞速
+GFxUI/MapIcon/AR_406	GFxUI/MapIcon		Knight Time Strike	骑士夜袭
+GFxUI/MapIcon/AR_407	GFxUI/MapIcon		City Heat TT	城市热浪计时赛
+GFxUI/MapIcon/AR_423	GFxUI/MapIcon		Crushonator	碾压机
+GFxUI/MapIcon/AR_424	GFxUI/MapIcon		DLC Test Batmobile Race	DLC测试 蝙蝠车竞速
+GFxUI/MapIcon/AR_425	GFxUI/MapIcon		Condamned	坝局已定
+GFxUI/MapIcon/AR_426	GFxUI/MapIcon		Mental Blocked	心理障碍
+GFxUI/MapIcon/AR_501	GFxUI/MapIcon		Untouchable	毫发无伤
+GFxUI/MapIcon/AR_502	GFxUI/MapIcon		Road Rage	公路暴怒
+GFxUI/MapIcon/AR_503	GFxUI/MapIcon		Weapon Energy Diagnostics	武器能量诊断
+GFxUI/MapIcon/AR_504	GFxUI/MapIcon		Big Game Hunter	猛兽猎人
+GFxUI/MapIcon/AR_505	GFxUI/MapIcon		David and Goliath	大卫与歌利亚
+GFxUI/MapIcon/AR_506	GFxUI/MapIcon		One Man Army	一人成军
+GFxUI/MapIcon/AR_507	GFxUI/MapIcon		Under the Pale Moonlight	苍白月光下
+GFxUI/MapIcon/AR_510	GFxUI/MapIcon		Natural Selection	物竞天择
+GFxUI/MapIcon/AR_513	GFxUI/MapIcon		Slumdog Billionaire	贫民窟的亿万富翁
+GFxUI/MapIcon/AR_524	GFxUI/MapIcon		DLC Test Batmobile Combat	DLC测试 蝙蝠车战斗
+GFxUI/MapIcon/AR_601	GFxUI/MapIcon		Gotham Knights	哥谭骑士
+GFxUI/MapIcon/AR_602	GFxUI/MapIcon		Drone Zone	无人机地带
+GFxUI/MapIcon/AR_624	GFxUI/MapIcon		DLC Test Batman Navigation	DLC测试 蝙蝠侠 移动
+GFxUI/MapIcon/AR_901	GFxUI/MapIcon		Scarecrow Nightmare 1	稻草人噩梦 1
+GFxUI/MapIcon/AR_902	GFxUI/MapIcon		Scarecrow Nightmare 2	稻草人噩梦 2
+GFxUI/MapIcon/AR_903	GFxUI/MapIcon		Scarecrow Nightmare 3	稻草人噩梦 3
+GFxUI/MapIcon/ARChallenge	GFxUI/MapIcon		A.R. CHALLENGE	AR挑战
+GFxUI/MapIcon/AceWorker0	GFxUI/MapIcon		Martin Drescher	马丁·德雷舍尔
+GFxUI/MapIcon/AceWorker1	GFxUI/MapIcon		Adam Brewer	亚当·布鲁尔
+GFxUI/MapIcon/AceWorker2	GFxUI/MapIcon		Gerald Wicker	杰拉德·威克
+GFxUI/MapIcon/AceWorker3	GFxUI/MapIcon		Mark Cheung	马克·张
+GFxUI/MapIcon/AceWorker4	GFxUI/MapIcon		Steven Reilly	史蒂文·赖利
+GFxUI/MapIcon/Batmobile	GFxUI/MapIcon		BATMOBILE	蝙蝠车
+GFxUI/MapIcon/BatSymbol	GFxUI/MapIcon		CUSTOM OBJECTIVE	自定义目标
+GFxUI/MapIcon/BreadCrumb	GFxUI/MapIcon		FORENSIC TRAIL	取证踪迹
+GFxUI/MapIcon/Factory_Worker	GFxUI/MapIcon		ACE CHEMICALS PERSONNEL	ACE化工厂员工
+GFxUI/MapIcon/InsideBuilding	GFxUI/MapIcon		(Inside building)	（建筑内）
+GFxUI/MapIcon/MostWanted	GFxUI/MapIcon		MOST WANTED MISSION	最高通缉任务
+GFxUI/MapIcon/NigmaRace	GFxUI/MapIcon		RACE DESTINATION	比赛终点
+GFxUI/MapIcon/Objective	GFxUI/MapIcon		OBJECTIVE	目标
+GFxUI/MapIcon/Person	GFxUI/MapIcon		Missing Person	失踪人口
+GFxUI/MapIcon/PlayerLocation	GFxUI/MapIcon		CURRENT LOCATION	当前位置
+GFxUI/MapIcon/UserMarker	GFxUI/MapIcon		WAYPOINT	路径点
+GFxUI/MapIcon/WayneTowerLift	GFxUI/MapIcon		Investigate Wayne Tower	调查韦恩大厦
+FRONTEND/LevelDesc/Ace_A1	FRONTEND/LevelDesc		ACE CHEMICALS	ACE化工厂
+FRONTEND/LevelDesc/Ace_A2	FRONTEND/LevelDesc		ACE CHEMICALS	ACE化工厂
+FRONTEND/LevelDesc/Ace_B1	FRONTEND/LevelDesc		ACE CHEMICALS	ACE化工厂
+FRONTEND/LevelDesc/Ace_B2	FRONTEND/LevelDesc		ACE CHEMICALS	ACE化工厂
+FRONTEND/LevelDesc/Bank_Large	FRONTEND/LevelDesc		BANK OF GOTHAM - KINGSTON	哥谭银行 - 金士顿分行
+FRONTEND/LevelDesc/Bank_Med	FRONTEND/LevelDesc		BANK OF GOTHAM - DRESCHER	哥谭银行 - 德雷舍尔分行
+FRONTEND/LevelDesc/Bank_Small	FRONTEND/LevelDesc		BANK OF GOTHAM - CHINATOWN	哥谭银行 - 唐人街分行
+FRONTEND/LevelDesc/CityX	FRONTEND/LevelDesc		MIAGANI ISLAND	米亚加尼岛
+FRONTEND/LevelDesc/CityX_01	FRONTEND/LevelDesc		MIAGANI ISLAND	米亚加尼岛
+FRONTEND/LevelDesc/CityX_02	FRONTEND/LevelDesc		MIAGANI ISLAND	米亚加尼岛
+FRONTEND/LevelDesc/CityX_03	FRONTEND/LevelDesc		MIAGANI ISLAND	米亚加尼岛
+FRONTEND/LevelDesc/CityX_04	FRONTEND/LevelDesc		MIAGANI ISLAND	米亚加尼岛
+FRONTEND/LevelDesc/CityX_05	FRONTEND/LevelDesc		MIAGANI ISLAND	米亚加尼岛
+FRONTEND/LevelDesc/CityX_06	FRONTEND/LevelDesc		MIAGANI ISLAND	米亚加尼岛
+FRONTEND/LevelDesc/CityX_07	FRONTEND/LevelDesc		MIAGANI ISLAND	米亚加尼岛
+FRONTEND/LevelDesc/CityX_08	FRONTEND/LevelDesc		MIAGANI ISLAND	米亚加尼岛
+FRONTEND/LevelDesc/CityX_09	FRONTEND/LevelDesc		MIAGANI ISLAND	米亚加尼岛
+FRONTEND/LevelDesc/CityX_10	FRONTEND/LevelDesc		MIAGANI ISLAND	米亚加尼岛
+FRONTEND/LevelDesc/CityX_11	FRONTEND/LevelDesc		MIAGANI ISLAND	米亚加尼岛
+FRONTEND/LevelDesc/CityX_12	FRONTEND/LevelDesc		MIAGANI ISLAND	米亚加尼岛
+FRONTEND/LevelDesc/CityX_13	FRONTEND/LevelDesc		MIAGANI ISLAND	米亚加尼岛
+FRONTEND/LevelDesc/CityX_14	FRONTEND/LevelDesc		MIAGANI ISLAND	米亚加尼岛
+FRONTEND/LevelDesc/CityX_15	FRONTEND/LevelDesc		MIAGANI ISLAND	米亚加尼岛
+FRONTEND/LevelDesc/CityX_16	FRONTEND/LevelDesc		MIAGANI ISLAND	米亚加尼岛
+FRONTEND/LevelDesc/CityX_17	FRONTEND/LevelDesc		MIAGANI ISLAND	米亚加尼岛
+FRONTEND/LevelDesc/CityX_18	FRONTEND/LevelDesc		MIAGANI ISLAND	米亚加尼岛
+FRONTEND/LevelDesc/CityX_19	FRONTEND/LevelDesc		MIAGANI ISLAND	米亚加尼岛
+FRONTEND/LevelDesc/CityX_20	FRONTEND/LevelDesc		MIAGANI ISLAND	米亚加尼岛
+FRONTEND/LevelDesc/CityX_28	FRONTEND/LevelDesc		MIAGANI ISLAND	米亚加尼岛
+FRONTEND/LevelDesc/CityX_98	FRONTEND/LevelDesc		MIAGANI ISLAND	米亚加尼岛
+FRONTEND/LevelDesc/CityX_CityBridgeMainland	FRONTEND/LevelDesc		MAINLAND BRIDGE	大陆桥
+FRONTEND/LevelDesc/CityX_CityBridgeXYMid	FRONTEND/LevelDesc		PENITENCE BRIDGE	忏悔桥
+FRONTEND/LevelDesc/CityX_CityBridgeXYTBot	FRONTEND/LevelDesc		SALVATION BRIDGE	救赎桥
+FRONTEND/LevelDesc/CityX_CityBridgeZX	FRONTEND/LevelDesc		MERCY BRIDGE	慈悲桥
+FRONTEND/LevelDesc/CityX_M	FRONTEND/LevelDesc		GRAND AVENUE	格兰德大道
+FRONTEND/LevelDesc/CityX_NE	FRONTEND/LevelDesc		KINGSTON	金士顿
+FRONTEND/LevelDesc/CityX_T10	FRONTEND/LevelDesc		MIAGANI ISLAND	米亚加尼岛
+FRONTEND/LevelDesc/CityX_T11	FRONTEND/LevelDesc		MIAGANI ISLAND	米亚加尼岛
+FRONTEND/LevelDesc/CityX_T16	FRONTEND/LevelDesc		MIAGANI ISLAND	米亚加尼岛
+FRONTEND/LevelDesc/CityX_U16	FRONTEND/LevelDesc		MIAGANI ISLAND	米亚加尼岛
+FRONTEND/LevelDesc/CityX_W	FRONTEND/LevelDesc		BRISTOL	布里斯托尔
+FRONTEND/LevelDesc/CityX_WT	FRONTEND/LevelDesc		WAYNE TOWER	韦恩大厦
+FRONTEND/LevelDesc/CityY	FRONTEND/LevelDesc		FOUNDERS’ ISLAND	创始人岛
+FRONTEND/LevelDesc/CityY_01	FRONTEND/LevelDesc		FOUNDERS’ ISLAND	创始人岛
+FRONTEND/LevelDesc/CityY_02	FRONTEND/LevelDesc		FOUNDERS’ ISLAND	创始人岛
+FRONTEND/LevelDesc/CityY_03	FRONTEND/LevelDesc		FOUNDERS’ ISLAND	创始人岛
+FRONTEND/LevelDesc/CityY_04	FRONTEND/LevelDesc		FOUNDERS’ ISLAND	创始人岛
+FRONTEND/LevelDesc/CityY_05	FRONTEND/LevelDesc		FOUNDERS’ ISLAND	创始人岛
+FRONTEND/LevelDesc/CityY_06	FRONTEND/LevelDesc		FOUNDERS’ ISLAND	创始人岛
+FRONTEND/LevelDesc/CityY_07	FRONTEND/LevelDesc		FOUNDERS’ ISLAND	创始人岛
+FRONTEND/LevelDesc/CityY_08	FRONTEND/LevelDesc		FOUNDERS’ ISLAND	创始人岛
+FRONTEND/LevelDesc/CityY_09	FRONTEND/LevelDesc		FOUNDERS’ ISLAND	创始人岛
+FRONTEND/LevelDesc/CityY_10	FRONTEND/LevelDesc		FOUNDERS’ ISLAND	创始人岛
+FRONTEND/LevelDesc/CityY_11	FRONTEND/LevelDesc		FOUNDERS’ ISLAND	创始人岛
+FRONTEND/LevelDesc/CityY_12	FRONTEND/LevelDesc		FOUNDERS’ ISLAND	创始人岛
+FRONTEND/LevelDesc/CityY_13	FRONTEND/LevelDesc		FOUNDERS’ ISLAND	创始人岛
+FRONTEND/LevelDesc/CityY_14	FRONTEND/LevelDesc		FOUNDERS’ ISLAND	创始人岛
+FRONTEND/LevelDesc/CityY_15	FRONTEND/LevelDesc		FOUNDERS’ ISLAND	创始人岛
+FRONTEND/LevelDesc/CityY_16	FRONTEND/LevelDesc		FOUNDERS’ ISLAND	创始人岛
+FRONTEND/LevelDesc/CityY_17	FRONTEND/LevelDesc		FOUNDERS’ ISLAND	创始人岛
+FRONTEND/LevelDesc/CityY_18	FRONTEND/LevelDesc		FOUNDERS’ ISLAND	创始人岛
+FRONTEND/LevelDesc/CityY_19	FRONTEND/LevelDesc		FOUNDERS’ ISLAND	创始人岛
+FRONTEND/LevelDesc/CityY_20	FRONTEND/LevelDesc		FOUNDERS’ ISLAND	创始人岛
+FRONTEND/LevelDesc/CityY_Bottom	FRONTEND/LevelDesc		DRESCHER	德雷舍尔
+FRONTEND/LevelDesc/CityY_CityBridgeXYTop	FRONTEND/LevelDesc		PERDITION BRIDGE	沉沦桥
+FRONTEND/LevelDesc/CityY_PA	FRONTEND/LevelDesc		PORT ADAMS	亚当斯港
+FRONTEND/LevelDesc/CityY_S	FRONTEND/LevelDesc		OTISBURG	奥蒂斯堡
+FRONTEND/LevelDesc/CityY_Top	FRONTEND/LevelDesc		RYKER HEIGHTS	赖克高地
+FRONTEND/LevelDesc/CityY_U04	FRONTEND/LevelDesc		FOUNDERS’ ISLAND	创始人岛
+FRONTEND/LevelDesc/CityY_U09	FRONTEND/LevelDesc		FOUNDERS’ ISLAND	创始人岛
+FRONTEND/LevelDesc/CityZ	FRONTEND/LevelDesc		BLEAKE ISLAND	布里克岛
+FRONTEND/LevelDesc/CityZ_00	FRONTEND/LevelDesc		BLEAKE ISLAND	布里克岛
+FRONTEND/LevelDesc/CityZ_01	FRONTEND/LevelDesc		BLEAKE ISLAND	布里克岛
+FRONTEND/LevelDesc/CityZ_02	FRONTEND/LevelDesc		BLEAKE ISLAND	布里克岛
+FRONTEND/LevelDesc/CityZ_03	FRONTEND/LevelDesc		BLEAKE ISLAND	布里克岛
+FRONTEND/LevelDesc/CityZ_04	FRONTEND/LevelDesc		BLEAKE ISLAND	布里克岛
+FRONTEND/LevelDesc/CityZ_05	FRONTEND/LevelDesc		BLEAKE ISLAND	布里克岛
+FRONTEND/LevelDesc/CityZ_06	FRONTEND/LevelDesc		BLEAKE ISLAND	布里克岛
+FRONTEND/LevelDesc/CityZ_07	FRONTEND/LevelDesc		BLEAKE ISLAND	布里克岛
+FRONTEND/LevelDesc/CityZ_08	FRONTEND/LevelDesc		BLEAKE ISLAND	布里克岛
+FRONTEND/LevelDesc/CityZ_09	FRONTEND/LevelDesc		BLEAKE ISLAND	布里克岛
+FRONTEND/LevelDesc/CityZ_10	FRONTEND/LevelDesc		BLEAKE ISLAND	布里克岛
+FRONTEND/LevelDesc/CityZ_11	FRONTEND/LevelDesc		BLEAKE ISLAND	布里克岛
+FRONTEND/LevelDesc/CityZ_12	FRONTEND/LevelDesc		BLEAKE ISLAND	布里克岛
+FRONTEND/LevelDesc/CityZ_13	FRONTEND/LevelDesc		BLEAKE ISLAND	布里克岛
+FRONTEND/LevelDesc/CityZ_14	FRONTEND/LevelDesc		BLEAKE ISLAND	布里克岛
+FRONTEND/LevelDesc/CityZ_15	FRONTEND/LevelDesc		BLEAKE ISLAND	布里克岛
+FRONTEND/LevelDesc/CityZ_16	FRONTEND/LevelDesc		BLEAKE ISLAND	布里克岛
+FRONTEND/LevelDesc/CityZ_17	FRONTEND/LevelDesc		BLEAKE ISLAND	布里克岛
+FRONTEND/LevelDesc/CityZ_18	FRONTEND/LevelDesc		BLEAKE ISLAND	布里克岛
+FRONTEND/LevelDesc/CityZ_19	FRONTEND/LevelDesc		BLEAKE ISLAND	布里克岛
+FRONTEND/LevelDesc/CityZ_20	FRONTEND/LevelDesc		BLEAKE ISLAND	布里克岛
+FRONTEND/LevelDesc/CityZ_Building_Bank	FRONTEND/LevelDesc		BANK OF GOTHAM - CHINATOWN	哥谭银行 - 唐人街分行
+FRONTEND/LevelDesc/CityZ_Building_Clock_Tower	FRONTEND/LevelDesc		CLOCK TOWER	钟楼
+FRONTEND/LevelDesc/CityZ_Building_GBC_Broadcast_Mast	FRONTEND/LevelDesc		PANESSA STUDIOS BROADCAST MAST	潘尼萨制片厂广播塔
+FRONTEND/LevelDesc/CityZ_Building_GCPD	FRONTEND/LevelDesc		GCPD	GCPD
+FRONTEND/LevelDesc/CityZ_Building_Movie_Studios	FRONTEND/LevelDesc		PANESSA STUDIOS	潘尼萨制片厂
+FRONTEND/LevelDesc/CityZ_Building_Shipping_Broadcast_Mast	FRONTEND/LevelDesc		FALCONE SHIPPING ANTENNA	法尔科内货运场天线
+FRONTEND/LevelDesc/CityZ_CityBridgeMainland	FRONTEND/LevelDesc		MERCHANT BRIDGE	商人桥
+FRONTEND/LevelDesc/CityZ_L10	FRONTEND/LevelDesc		PANESSA STUDIOS	潘尼萨制片厂
+FRONTEND/LevelDesc/CityZ_NE	FRONTEND/LevelDesc		PANESSA STUDIOS	潘尼萨制片厂
+FRONTEND/LevelDesc/CityZ_S01	FRONTEND/LevelDesc		BLEAKE ISLAND	布里克岛
+FRONTEND/LevelDesc/CityZ_S02	FRONTEND/LevelDesc		BLEAKE ISLAND	布里克岛
+FRONTEND/LevelDesc/CityZ_S03	FRONTEND/LevelDesc		BLEAKE ISLAND	布里克岛
+FRONTEND/LevelDesc/CityZ_S04	FRONTEND/LevelDesc		BLEAKE ISLAND	布里克岛
+FRONTEND/LevelDesc/CityZ_SE	FRONTEND/LevelDesc		THE CAULDRON	坩埚区
+FRONTEND/LevelDesc/CityZ_T01	FRONTEND/LevelDesc		BLEAKE ISLAND	布里克岛
+FRONTEND/LevelDesc/CityZ_T17	FRONTEND/LevelDesc		BLEAKE ISLAND	布里克岛
+FRONTEND/LevelDesc/CityZ_U12	FRONTEND/LevelDesc		CLOCK TOWER	钟楼
+FRONTEND/LevelDesc/CityZ_W	FRONTEND/LevelDesc		CHINATOWN	唐人街
+FRONTEND/LevelDesc/Clocktower	FRONTEND/LevelDesc		CLOCK TOWER	钟楼
+FRONTEND/LevelDesc/Clocktower_C1	FRONTEND/LevelDesc		CLOCK TOWER	钟楼
+FRONTEND/LevelDesc/Elliot_Memorial	FRONTEND/LevelDesc		ELLIOT MEMORIAL HOSPITAL	埃利奥特纪念医院
+FRONTEND/LevelDesc/Film	FRONTEND/LevelDesc		PANESSA STUDIOS	潘尼萨制片厂
+FRONTEND/LevelDesc/Film_A1	FRONTEND/LevelDesc		STAGE B	B摄影棚
+FRONTEND/LevelDesc/Film_A2	FRONTEND/LevelDesc		BACKSTAGE	后台
+FRONTEND/LevelDesc/Film_B1	FRONTEND/LevelDesc		QUARANTINE CELLS	隔离牢房
+FRONTEND/LevelDesc/Film_B3	FRONTEND/LevelDesc		STAGE A	A摄影棚
+FRONTEND/LevelDesc/Film_B4	FRONTEND/LevelDesc		STAGE C	C摄影棚
+FRONTEND/LevelDesc/GCPD_Precinct	FRONTEND/LevelDesc		GCPD PRECINCT	GCPD分局
+FRONTEND/LevelDesc/GSCatwomanDLC_01	FRONTEND/LevelDesc		WINSLOW’S TOY SHOP	温斯洛玩具店
+FRONTEND/LevelDesc/GSCatwomanDLC_02	FRONTEND/LevelDesc		RIDDLER’S ROBOT FACTORY	谜语人的机器人工厂
+FRONTEND/LevelDesc/GSGCPD_01	FRONTEND/LevelDesc		GCPD PRECINCT	GCPD分局
+FRONTEND/LevelDesc/GSGCPD_02	FRONTEND/LevelDesc		BLÜDHAVEN WAREHOUSE	布鲁德海文仓库
+FRONTEND/LevelDesc/GSTwoFace_01	FRONTEND/LevelDesc		HELL’S GATE HEAD OFFICE	地狱门总公司
+FRONTEND/LevelDesc/GSTwoFace_02	FRONTEND/LevelDesc		HELL’S GATE WASTE DISPOSAL	地狱门垃圾清运公司
+FRONTEND/LevelDesc/Hideout	FRONTEND/LevelDesc		ARKHAM KNIGHT HQ	阿卡姆骑士总部
+FRONTEND/LevelDesc/Hideout_A2	FRONTEND/LevelDesc		VENTILATION SHAFT	通风井
+FRONTEND/LevelDesc/Hideout_A2_0	FRONTEND/LevelDesc		CONSTRUCTION ACCESS	施工入口
+FRONTEND/LevelDesc/Hideout_A2_1	FRONTEND/LevelDesc		MAINTENANCE SECTOR	维护区
+FRONTEND/LevelDesc/Hideout_A2_2	FRONTEND/LevelDesc		VENTILATION SHAFT	通风井
+FRONTEND/LevelDesc/Hideout_A2_3	FRONTEND/LevelDesc		VENTILATION SHAFT	通风井
+FRONTEND/LevelDesc/Hideout_A2_4	FRONTEND/LevelDesc		GENERATOR STORAGE	发电机储藏室
+FRONTEND/LevelDesc/Hideout_A3	FRONTEND/LevelDesc		ARKHAM KNIGHT HQ	阿卡姆骑士总部
+FRONTEND/LevelDesc/Hideout_B1	FRONTEND/LevelDesc		BRIEFING ROOM	简报室
+FRONTEND/LevelDesc/Hideout_B2	FRONTEND/LevelDesc		EXCAVATOR TUNNELS	挖掘机隧道
+FRONTEND/LevelDesc/Ivy	FRONTEND/LevelDesc		DIVINITY CHURCH SUBWAY LINE	圣灵教堂地铁线
+FRONTEND/LevelDesc/Ivy_T01	FRONTEND/LevelDesc		DIVINITY CHURCH SUBWAY LINE	圣灵教堂地铁线
+FRONTEND/LevelDesc/Ivy_T02	FRONTEND/LevelDesc		DIVINITY CHURCH SUBWAY LINE	圣灵教堂地铁线
+FRONTEND/LevelDesc/Ivy_T03	FRONTEND/LevelDesc		DIVINITY CHURCH SUBWAY LINE	圣灵教堂地铁线
+FRONTEND/LevelDesc/Lazarus_Pit	FRONTEND/LevelDesc		LAZARUS PIT	拉撒路之池
+FRONTEND/LevelDesc/LazarusPit_A1	FRONTEND/LevelDesc		LAZARUS CHAMBER	拉撒路密室
+FRONTEND/LevelDesc/LazarusPit_C1	FRONTEND/LevelDesc		LAZARUS CHAMBER	拉撒路密室
+FRONTEND/LevelDesc/Lockup	FRONTEND/LevelDesc		GCPD LOCKUP	GCPD拘留所
+FRONTEND/LevelDesc/Lockup_B1	FRONTEND/LevelDesc		GCPD LOCKUP MAXIMUM SECURITY	GCPD拘留所 最高戒备区
+FRONTEND/LevelDesc/Lockup_B1_Archive	FRONTEND/LevelDesc		EVIDENCE ARCHIVE	证物档案室
+FRONTEND/LevelDesc/Lockup_B1_Communications	FRONTEND/LevelDesc		COMMUNICATIONS ROOM	通讯室
+FRONTEND/LevelDesc/Lockup_B1_Evidence	FRONTEND/LevelDesc		EVIDENCE ROOM	证物室
+FRONTEND/LevelDesc/Lockup_B2	FRONTEND/LevelDesc		MAXIMUM SECURITY WEST WING	最高戒备区西翼
+FRONTEND/LevelDesc/Lockup_C1	FRONTEND/LevelDesc		GCPD LOCKUP	GCPD拘留所
+FRONTEND/LevelDesc/Lockup_C1_Interrogation	FRONTEND/LevelDesc		INTERVIEW ROOM	审讯室
+FRONTEND/LevelDesc/ManBat	FRONTEND/LevelDesc		KIRK LANGSTROM’S LABORATORY	柯克·朗斯托姆的实验室
+FRONTEND/LevelDesc/ManBat_B1	FRONTEND/LevelDesc		KIRK LANGSTROM’S LABORATORY	柯克·朗斯托姆的实验室
+FRONTEND/LevelDesc/ManBat_B1_B	FRONTEND/LevelDesc		KIRK LANGSTROM’S LABORATORY	柯克·朗斯托姆的实验室
+FRONTEND/LevelDesc/ManBat_B1_Lab	FRONTEND/LevelDesc		BASEMENT LAB	地下实验室
+FRONTEND/LevelDesc/NRiddler	FRONTEND/LevelDesc		RIDDLER’S TRIALS	谜语人的试炼
+FRONTEND/LevelDesc/Orphan	FRONTEND/LevelDesc		PINKNEY ORPHANAGE	平克尼孤儿院
+FRONTEND/LevelDesc/Orphan_01	FRONTEND/LevelDesc		NUMERACY 101	算术入门
+FRONTEND/LevelDesc/orphan_04	FRONTEND/LevelDesc		INTRO TO PHYSICS	物理入门
+FRONTEND/LevelDesc/Orphan_09	FRONTEND/LevelDesc		ADVANCED DEATHTRAPS	高级死亡陷阱
+FRONTEND/LevelDesc/orphan_15	FRONTEND/LevelDesc		FINAL EXAM	期末考试
+FRONTEND/LevelDesc/Orphan_A1	FRONTEND/LevelDesc		PINKNEY ORPHANAGE	平克尼孤儿院
+FRONTEND/LevelDesc/PenguinCache_C1	FRONTEND/LevelDesc		PENGUIN WEAPONS CACHE	企鹅人武器库
+FRONTEND/LevelDesc/PenguinCache_C2	FRONTEND/LevelDesc		PENGUIN WEAPONS CACHE	企鹅人武器库
+FRONTEND/LevelDesc/PenguinCache_C3	FRONTEND/LevelDesc		PENGUIN WEAPONS CACHE	企鹅人武器库
+FRONTEND/LevelDesc/PenguinCache_C4	FRONTEND/LevelDesc		PENGUIN WEAPONS CACHE	企鹅人武器库
+FRONTEND/LevelDesc/PenguinCache_C5	FRONTEND/LevelDesc		PENGUIN WEAPONS CACHE	企鹅人武器库
+FRONTEND/LevelDesc/Pyg	FRONTEND/LevelDesc		PRETTY DOLLS PARLOR	漂亮娃娃美容院
+FRONTEND/LevelDesc/Pyg_B1	FRONTEND/LevelDesc		OPERATING THEATER	手术室
+FRONTEND/LevelDesc/Pyg_C1	FRONTEND/LevelDesc		PRETTY DOLLS PARLOR	漂亮娃娃美容院
+FRONTEND/LevelDesc/Stagg	FRONTEND/LevelDesc		STAGG ENTERPRISES AIRSHIPS	斯塔格企业飞艇
+FRONTEND/LevelDesc/STAGG_A1	FRONTEND/LevelDesc		RESEARCH LABORATORY	研究实验室
+FRONTEND/LevelDesc/STAGG_A2	FRONTEND/LevelDesc		BIOLOGICAL ENGINEERING	生物工程
+FRONTEND/LevelDesc/STAGG_B1	FRONTEND/LevelDesc		CARGO HOLD	货舱
+FRONTEND/LevelDesc/STAGG_B2	FRONTEND/LevelDesc		SUBJECT TESTING	受试者测试区
+FRONTEND/LevelDesc/STAGG_B3	FRONTEND/LevelDesc		CLOUDBURST CHAMBER	云爆室
+FRONTEND/LevelDesc/STAGG_C1	FRONTEND/LevelDesc		FOYER	门厅
+FRONTEND/LevelDesc/UnderAce_A3	FRONTEND/LevelDesc		ACE CHEMICALS	ACE化工厂
+FRONTEND/LevelDesc/UnderAce_A4	FRONTEND/LevelDesc		ACE CHEMICALS	ACE化工厂
+FRONTEND/LevelDesc/UnderAce_B3	FRONTEND/LevelDesc		ACE CHEMICALS	ACE化工厂
+FRONTEND/LevelDesc/VPFreeze_01	FRONTEND/LevelDesc		RESEARCH VESSEL	科考船
+FRONTEND/LevelDesc/VPKillerCroc_B1	FRONTEND/LevelDesc		PRISONER HOLDING	囚犯关押区
+FRONTEND/LevelDesc/VPKillerCroc_B2	FRONTEND/LevelDesc		RESEARCH LAB	研究实验室
+FRONTEND/LevelDesc/VPKillerCroc_C1	FRONTEND/LevelDesc		IRON HEIGHTS AIRSHIP	铁之峰飞艇
+FRONTEND/LevelDesc/VPRasAlGhul_B1	FRONTEND/LevelDesc		ELLIOT MEMORIAL HOSPITAL	埃利奥特纪念医院
+FRONTEND/LevelDesc/VPRasAlGhul_C1	FRONTEND/LevelDesc		ELLIOT MEMORIAL HOSPITAL	埃利奥特纪念医院
+FRONTEND/LevelDesc/WayneTower	FRONTEND/LevelDesc		WAYNE TOWER	韦恩大厦
+FRONTEND/LevelDesc/WayneTower_B1	FRONTEND/LevelDesc		WAYNE TOWER	韦恩大厦
+GFxUI/Map/Ace	GFxUI/Map		ACE CHEMICALS	ACE化工厂
+GFxUI/Map/AddSSWaypoint	GFxUI/Map		Set As Current Objective	设为当前目标
+GFxUI/Map/AddWaypoint	GFxUI/Map		Set Custom Waypoint	设置自定义路径点
+GFxUI/Map/Bank	GFxUI/Map		BANK OF GOTHAM	哥谭银行
+GFxUI/Map/BasementLevel	GFxUI/Map		BASEMENT LEVEL	地下层
+GFxUI/Map/Bios	GFxUI/Map		Bio	人物档案
+GFxUI/Map/CaseFileIcon	GFxUI/Map		Details	详情
+GFxUI/Map/CaseFiles	GFxUI/Map		MOST WANTED CASE FILES	最高通缉案件档案
+GFxUI/Map/CatwomanLootBar	GFxUI/Map		CATWOMAN’S LOOT	猫女的战利品
+GFxUI/Map/Center	GFxUI/Map		Center	居中
+GFxUI/Map/ChangeFilter	GFxUI/Map		Cycle Filter	切换筛选
+GFxUI/Map/Church	GFxUI/Map		Church	教堂
+GFxUI/Map/CityX	GFxUI/Map		MIAGANI ISLAND	米亚加尼岛
+GFxUI/Map/CityY	GFxUI/Map		FOUNDERS’ ISLAND	创始人岛
+GFxUI/Map/CityZ	GFxUI/Map		BLEAKE ISLAND	布里克岛
+GFxUI/Map/ClearWaypoint	GFxUI/Map		Remove Waypoint	移除路径点
+GFxUI/Map/Clocktower	GFxUI/Map		CLOCK TOWER	钟楼
+GFxUI/Map/Close	GFxUI/Map		Close	关闭
+GFxUI/Map/Closed	GFxUI/Map		CLOSED	已关闭
+GFxUI/Map/CloseSubmap	GFxUI/Map		City map	城市地图
+GFxUI/Map/CoordEast	GFxUI/Map		E	东
+GFxUI/Map/CoordNorth	GFxUI/Map		N	北
+GFxUI/Map/CoordSouth	GFxUI/Map		S	南
+GFxUI/Map/CoordWest	GFxUI/Map		W	西
+GFxUI/Map/CriminalDatabase	GFxUI/Map		MOST WANTED	最高通缉
+GFxUI/Map/Deceased	GFxUI/Map		DECEASED	已死亡
+GFxUI/Map/East	GFxUI/Map		East	东
+GFxUI/Map/Enter	GFxUI/Map		Enter Location	进入地点
+GFxUI/Map/ExitToOverworld	GFxUI/Map		EXIT	出口
+GFxUI/Map/Film	GFxUI/Map		PANESSA STUDIOS	潘尼萨制片厂
+GFxUI/Map/Film_Exit	GFxUI/Map		EXIT	出口
+GFxUI/Map/FilmStudio	GFxUI/Map		PANESSA STUDIOS	潘尼萨制片厂
+GFxUI/Map/Floor0	GFxUI/Map		Ground	地面
+GFxUI/Map/Floor1F	GFxUI/Map		1ST FLOOR	1层
+GFxUI/Map/Floor1S	GFxUI/Map		1ST SUB	地下1层
+GFxUI/Map/Floor2F	GFxUI/Map		2ND FLOOR	2层
+GFxUI/Map/Floor2S	GFxUI/Map		2ND SUB	地下2层
+GFxUI/Map/Garden	GFxUI/Map		BOTANICAL GARDENS	植物园
+GFxUI/Map/GCPD	GFxUI/Map		G.C.P.D PRECINCT BUILDING	GCPD分局大楼
+GFxUI/Map/GCPD_Lockup	GFxUI/Map		G.C.P.D PRECINCT BUILDING	GCPD分局大楼
+GFxUI/Map/GoalReachedUserDesc	GFxUI/Map		Custom waypoint	自定义路径点
+GFxUI/Map/GoalReachedUserIconTitle	GFxUI/Map		REACHED OBJECTIVE MARKER FOR:	已到达目标标记：
+GFxUI/Map/GoalReachedUserTitle	GFxUI/Map		REACHED OBJECTIVE MARKER FOR:	已到达目标标记：
+GFxUI/Map/GoalSetUserDesc	GFxUI/Map		Custom waypoint	自定义路径点
+GFxUI/Map/GoalSetUserIconTitle	GFxUI/Map		OBJECTIVE MARKER CHANGED TO:	目标标记已更改为：
+GFxUI/Map/GoalSetUserNoLocationObjective	GFxUI/Map		OBJECTIVE CHANGED TO:	目标已更改为：
+GFxUI/Map/GoalSetUserTitle	GFxUI/Map		OBJECTIVE MARKER CHANGED TO:	目标标记已更改为：
+GFxUI/Map/GothamCity	GFxUI/Map		GOTHAM CITY	哥谭市
+GFxUI/Map/GroundLevel	GFxUI/Map		GROUND LEVEL	地面层
+GFxUI/Map/Hideout	GFxUI/Map		ARKHAM KNIGHT HQ	阿卡姆骑士总部
+GFxUI/Map/Hideout_Exit	GFxUI/Map		EXIT	出口
+GFxUI/Map/Hideout_Level01	GFxUI/Map		LEVEL 01	01层
+GFxUI/Map/Hideout_Level02	GFxUI/Map		LEVEL 02	02层
+GFxUI/Map/Hideout_Level03	GFxUI/Map		LEVEL 03	03层
+GFxUI/Map/Hideout_Level04	GFxUI/Map		LEVEL 04	04层
+GFxUI/Map/Hideout_Level05	GFxUI/Map		LEVEL 05	05层
+GFxUI/Map/HideoutFloors_Level01	GFxUI/Map		LEVEL 01	01层
+GFxUI/Map/HideoutFloors_Level02	GFxUI/Map		LEVEL 02	02层
+GFxUI/Map/HideoutFloors_Level03	GFxUI/Map		LEVEL 03	03层
+GFxUI/Map/HideoutFloors_Level04	GFxUI/Map		LEVEL 04	04层
+GFxUI/Map/HideoutFloors_Level05	GFxUI/Map		LEVEL 05	05层
+GFxUI/Map/IconFilter1	GFxUI/Map		Filter: Objectives	筛选：目标
+GFxUI/Map/IconFilter2	GFxUI/Map		Filter: Riddles	筛选：谜语
+GFxUI/Map/IconFilter3	GFxUI/Map		Filter: A.R. Challenges	筛选：AR挑战
+GFxUI/Map/IconFilter4	GFxUI/Map		Filter: Militia	筛选：民兵
+GFxUI/Map/IconLabel_ACE	GFxUI/Map		ACE CHEMICALS	ACE化工厂
+GFxUI/Map/IconLabel_BuildingMarker	GFxUI/Map		Internal Location	室内地点
+GFxUI/Map/IconLabel_Ch2_Ace_Main_1_Sub_1_UseTerminal_OM	GFxUI/Map		ACCESS TERMINAL	访问终端
+GFxUI/Map/IconLabel_UserMarker	GFxUI/Map		CUSTOM WAYPOINT	自定义路径点
+GFxUI/Map/Ivy	GFxUI/Map		Subway (under construction)	地铁（施工中）
+GFxUI/Map/IvyTunnels	GFxUI/Map		SUBWAY (UNDER CONSTRUCTION)	地铁（施工中）
+GFxUI/Map/IvyTunnels_Exit	GFxUI/Map		EXIT	出口
+GFxUI/Map/JokerBoss	GFxUI/Map		ARKHAM ASYLUM	阿卡姆疯人院
+GFxUI/Map/Key_AddWaypoint	GFxUI/Map		{kUseGadget} - Set Custom Waypoint	{kUseGadget} - 设置自定义路径点
+GFxUI/Map/Key_ClearWaypoint	GFxUI/Map		{kUseGadget} - Remove Waypoint	{kUseGadget} - 移除路径点
+GFxUI/Map/Key_MapView	GFxUI/Map		{kUI_A} - View Map	{kUI_A} - 查看地图
+GFxUI/Map/Key_MapViewCaseFile	GFxUI/Map		{kUI_A} - View Case File	{kUI_A} - 查看案件档案
+GFxUI/Map/LazarusPit	GFxUI/Map		LAZARUS PIT	拉撒路之池
+GFxUI/Map/Leaderboard	GFxUI/Map		LEADERBOARD	排行榜
+GFxUI/Map/Lockup	GFxUI/Map		GCPD LOCKUP	GCPD拘留所
+GFxUI/Map/Lockup_Exit	GFxUI/Map		EXIT	出口
+GFxUI/Map/LowUrgencySelect	GFxUI/Map		Select Your Next Mission	选择下一个任务
+GFxUI/Map/ManBat	GFxUI/Map		KIRK LANGSTROM’S LABORATORY	柯克·朗斯托姆的实验室
+GFxUI/Map/MapObj_InSubMap	GFxUI/Map		There is something to do at this location!	这个地点有事可做！
+GFxUI/Map/MapUnavailable	GFxUI/Map		MAP NOT AVAILABLE	地图不可用
+GFxUI/Map/MinimalMode	GFxUI/Map		Toggle UI	切换界面显示
+GFxUI/Map/MissingAceWorkers	GFxUI/Map		ACE CHEMICALS PERSONNEL	ACE化工厂员工
+GFxUI/Map/North	GFxUI/Map		North	北
+GFxUI/Map/NotAvailable	GFxUI/Map		MAP NOT AVAILABLE	地图不可用
+GFxUI/Map/NRiddler	GFxUI/Map		RIDDLER’S TRIALS	谜语人的试炼
+GFxUI/Map/Objectives	GFxUI/Map		OBJECTIVES	目标
+GFxUI/Map/ObjectivesTitle	GFxUI/Map		MAIN OBJECTIVES:	主要目标：
+GFxUI/Map/Orphan	GFxUI/Map		PINKNEY ORPHANAGE	平克尼孤儿院
+GFxUI/Map/Pad_AddWaypoint	GFxUI/Map		{pUI_Y} - Set Custom Waypoint	{pUI_Y} - 设置自定义路径点
+GFxUI/Map/Pad_ClearWaypoint	GFxUI/Map		{pUI_Y} - Remove Waypoint	{pUI_Y} - 移除路径点
+GFxUI/Map/Pad_MapView	GFxUI/Map		{pUI_A} - View Map	{pUI_A} - 查看地图
+GFxUI/Map/Pad_MapViewCaseFile	GFxUI/Map		{pUI_A} - View Case File	{pUI_A} - 查看案件档案
+GFxUI/Map/Pan	GFxUI/Map		Pan	平移
+GFxUI/Map/PenguinCache	GFxUI/Map		PENGUIN WEAPONS CACHE	企鹅人武器库
+GFxUI/Map/Progress	GFxUI/Map		Progress	进度
+GFxUI/Map/Pyg	GFxUI/Map		PRETTY DOLLS PARLOR	漂亮娃娃美容院
+GFxUI/Map/RemoveWaypoint	GFxUI/Map		Return To Main Objective	返回主要目标
+GFxUI/Map/Rescued	GFxUI/Map		RESCUED	已救出
+GFxUI/Map/RestrictedArea	GFxUI/Map		RESTRICTED AREA	禁区
+GFxUI/Map/Riddler	GFxUI/Map		RIDDLER ROOM	谜语人房间
+GFxUI/Map/RiddlerList	GFxUI/Map		HOSTAGES:	人质：
+GFxUI/Map/Sacrifice	GFxUI/Map		WAREHOUSE	仓库
+GFxUI/Map/SetFilter	GFxUI/Map		View Most Wanted Info	查看最高通缉资料
+GFxUI/Map/ShowAll	GFxUI/Map		Show all	全部显示
+GFxUI/Map/ShowBatman	GFxUI/Map		Show Batman	显示蝙蝠侠
+GFxUI/Map/ShowRiddler	GFxUI/Map		Show ?	显示 ?
+GFxUI/Map/StageA	GFxUI/Map		STAGE A	A摄影棚
+GFxUI/Map/StageB	GFxUI/Map		STAGE B	B摄影棚
+GFxUI/Map/StageC	GFxUI/Map		STAGE C	C摄影棚
+GFxUI/Map/Stagg	GFxUI/Map		STAGG AIRSHIPS	斯塔格飞艇
+GFxUI/Map/Stagg_Airships	GFxUI/Map		STAGG AIRSHIPS	斯塔格飞艇
+GFxUI/Map/Stagg_Exit	GFxUI/Map		EXIT	出口
+GFxUI/Map/StaggA	GFxUI/Map		STAGG AIRSHIP BETA	斯塔格飞艇 Beta
+GFxUI/Map/StaggB	GFxUI/Map		STAGG AIRSHIP ALPHA	斯塔格飞艇 Alpha
+GFxUI/Map/Title	GFxUI/Map		Map & Objectives	地图与目标
+GFxUI/Map/Under	GFxUI/Map		Wonder City	奇迹之城
+GFxUI/Map/UnderAce	GFxUI/Map		ACE CHEMICALS	ACE化工厂
+GFxUI/Map/View	GFxUI/Map		View	查看
+GFxUI/Map/VPRasAlGhul	GFxUI/Map		ELLIOT MEMORIAL HOSPITAL	埃利奥特纪念医院
+GFxUI/Map/WayneTower	GFxUI/Map		WAYNE TOWER	韦恩大厦
+GFxUI/Map/West	GFxUI/Map		West	西
+GFxUI/Map/Zoom	GFxUI/Map		Zoom	缩放
+GFxUI/Map/ZoomIn	GFxUI/Map		Zoom In	放大
+GFxUI/Map/ZoomOut	GFxUI/Map		Zoom Out	缩小
+GFxUI/MapLoc/Ace	GFxUI/MapLoc		ACE CHEMICALS	ACE化工厂
+GFxUI/MapLoc/Ace_Info	GFxUI/MapLoc		Manufacturer of Hazardous Chemicals and Soder Cola	危险化学品与索德可乐制造商
+GFxUI/MapLoc/Bank_Large	GFxUI/MapLoc		BANK OF GOTHAM	哥谭银行
+GFxUI/MapLoc/Bank_Large_Info	GFxUI/MapLoc		Kingston Branch	金士顿分行
+GFxUI/MapLoc/Bank_Med	GFxUI/MapLoc		BANK OF GOTHAM	哥谭银行
+GFxUI/MapLoc/Bank_Med_Info	GFxUI/MapLoc		Drescher Branch	德雷舍尔分行
+GFxUI/MapLoc/Bank_Small	GFxUI/MapLoc		BANK OF GOTHAM	哥谭银行
+GFxUI/MapLoc/Bank_Small_Info	GFxUI/MapLoc		Chinatown Branch	唐人街分行
+GFxUI/MapLoc/City	GFxUI/MapLoc		GOTHAM CITY	哥谭市
+GFxUI/MapLoc/CityX	GFxUI/MapLoc		MIAGANI ISLAND	米亚加尼岛
+GFxUI/MapLoc/CityY	GFxUI/MapLoc		FOUNDERS’ ISLAND	创始人岛
+GFxUI/MapLoc/CityZ	GFxUI/MapLoc		BLEAKE ISLAND	布里克岛
+GFxUI/MapLoc/Clocktower	GFxUI/MapLoc		CLOCK TOWER	钟楼
+GFxUI/MapLoc/Clocktower_Info	GFxUI/MapLoc		Oracle’s Apartment	神谕的公寓
+GFxUI/MapLoc/DLCOilrig	GFxUI/MapLoc		OIL RIG	石油钻井平台
+GFxUI/MapLoc/Film	GFxUI/MapLoc		PANESSA STUDIOS	潘尼萨制片厂
+GFxUI/MapLoc/Film_A1	GFxUI/MapLoc		STAGE B	B摄影棚
+GFxUI/MapLoc/Film_A2	GFxUI/MapLoc		BACKSTAGE	后台
+GFxUI/MapLoc/Film_B1	GFxUI/MapLoc		QUARANTINE CELLS	隔离牢房
+GFxUI/MapLoc/Film_B3	GFxUI/MapLoc		STAGE C	C摄影棚
+GFxUI/MapLoc/Film_B4	GFxUI/MapLoc		STAGE A	A摄影棚
+GFxUI/MapLoc/Film_Info	GFxUI/MapLoc		Joker Infected Quarantine Zone	小丑感染者隔离区
+GFxUI/MapLoc/Hideout	GFxUI/MapLoc		ARKHAM KNIGHT HQ (NORTH)	阿卡姆骑士总部（北）
+GFxUI/MapLoc/Hideout_Info	GFxUI/MapLoc		Formerly Killinger’s Department Store	原基林格百货商场
+GFxUI/MapLoc/HideoutRooftop	GFxUI/MapLoc		ARKHAM KNIGHT HQ (SOUTH)	阿卡姆骑士总部（南）
+GFxUI/MapLoc/HideoutRooftop_Info	GFxUI/MapLoc		Formerly Killinger’s Department Store	原基林格百货商场
+GFxUI/MapLoc/Ivy	GFxUI/MapLoc		SUBWAY (UNDER CONSTRUCTION)	地铁（施工中）
+GFxUI/MapLoc/Ivy_Info	GFxUI/MapLoc		Underground Tunnel Network	地下隧道网
+GFxUI/MapLoc/IvyTunnels	GFxUI/MapLoc		SUBWAY (UNDER CONSTRUCTION)	地铁（施工中）
+GFxUI/MapLoc/LazarusPit	GFxUI/MapLoc		LAZARUS PIT	拉撒路之池
+GFxUI/MapLoc/LazarusPit_Info	GFxUI/MapLoc		Original Lazarus Source	最初的拉撒路之源
+GFxUI/MapLoc/Lockup	GFxUI/MapLoc		GCPD LOCKUP	GCPD拘留所
+GFxUI/MapLoc/Lockup_Info	GFxUI/MapLoc		Prisoner Holding Cells	囚犯拘留室
+GFxUI/MapLoc/ManBat	GFxUI/MapLoc		KIRK LANGSTROM’S LABORATORY	柯克·朗斯托姆的实验室
+GFxUI/MapLoc/ManBat_Info	GFxUI/MapLoc		Property Leased by Dr. Kirk Langstrom	柯克·朗斯托姆博士租赁的房产
+GFxUI/MapLoc/NRiddler	GFxUI/MapLoc		RIDDLER’S HIDEOUT	谜语人的藏身处
+GFxUI/MapLoc/Orphan	GFxUI/MapLoc		PINKNEY ORPHANAGE	平克尼孤儿院
+GFxUI/MapLoc/Orphan_C2	GFxUI/MapLoc		GOTHAM AQUEDUCTS	哥谭水渠
+GFxUI/MapLoc/Orphan_C2_Info	GFxUI/MapLoc		Riddler Challenge	谜语人挑战
+GFxUI/MapLoc/Orphan_C3	GFxUI/MapLoc		SEWAGE DUMP	污水排放场
+GFxUI/MapLoc/Orphan_C3_Info	GFxUI/MapLoc		Riddler Challenge	谜语人挑战
+GFxUI/MapLoc/Orphan_C4	GFxUI/MapLoc		WATER TREATMENT	水处理厂
+GFxUI/MapLoc/Orphan_C4_Info	GFxUI/MapLoc		Riddler Challenge	谜语人挑战
+GFxUI/MapLoc/Orphan_C6	GFxUI/MapLoc		DISUSED SEWER	废弃下水道
+GFxUI/MapLoc/Orphan_C6_Info	GFxUI/MapLoc		Riddler Challenge	谜语人挑战
+GFxUI/MapLoc/Orphan_C7	GFxUI/MapLoc		HYDROELECTRIC DAMN	水电站大坝
+GFxUI/MapLoc/Orphan_C7_Info	GFxUI/MapLoc		Riddler Challenge	谜语人挑战
+GFxUI/MapLoc/Orphan_C8	GFxUI/MapLoc		GOTHAM RESERVOIR	哥谭水库
+GFxUI/MapLoc/Orphan_C8_Info	GFxUI/MapLoc		Riddler Challenge	谜语人挑战
+GFxUI/MapLoc/Orphan_Info	GFxUI/MapLoc		Riddler’s Hideout	谜语人的藏身处
+GFxUI/MapLoc/PenguinCache_C1	GFxUI/MapLoc		HAROLD’S REPAIRS	哈罗德维修厂
+GFxUI/MapLoc/PenguinCache_C1_Info	GFxUI/MapLoc		Penguin Weapons Cache	企鹅人武器库
+GFxUI/MapLoc/PenguinCache_C2	GFxUI/MapLoc		SIONIS INDUSTRIES	西昂尼斯工业
+GFxUI/MapLoc/PenguinCache_C2_Info	GFxUI/MapLoc		Penguin Weapon Cache	企鹅人武器库
+GFxUI/MapLoc/PenguinCache_C3	GFxUI/MapLoc		THE GRINNING FISHMONGER	咧嘴笑鱼铺
+GFxUI/MapLoc/PenguinCache_C3_Info	GFxUI/MapLoc		Penguin Weapon Cache	企鹅人武器库
+GFxUI/MapLoc/PenguinCache_C4	GFxUI/MapLoc		GOTHAM WATER FILTRATION	哥谭滤水厂
+GFxUI/MapLoc/PenguinCache_C4_Info	GFxUI/MapLoc		Penguin Weapons Cache	企鹅人武器库
+GFxUI/MapLoc/PenguinCache_C5	GFxUI/MapLoc		AMERTEK	美科
+GFxUI/MapLoc/PenguinCache_C5_Info	GFxUI/MapLoc		Penguin Weapons Cache	企鹅人武器库
+GFxUI/MapLoc/Pyg	GFxUI/MapLoc		PRETTY DOLLS PARLOR	漂亮娃娃美容院
+GFxUI/MapLoc/Pyg_Info	GFxUI/MapLoc		Lazlo Valentin’s Hideout	拉兹洛·瓦伦丁的藏身处
+GFxUI/MapLoc/Sacrifice	GFxUI/MapLoc		STORAGE DEPOT	储存仓库
+GFxUI/MapLoc/Sacrifice_Info	GFxUI/MapLoc		Storage Depot for Haly’s Costumes	哈利马戏团服装储存仓库
+GFxUI/MapLoc/SS_Pyg_Surgery	GFxUI/MapLoc		PRETTY DOLLS PARLOR	漂亮娃娃美容院
+GFxUI/MapLoc/SS_Pyg_Surgery_Info	GFxUI/MapLoc		Lazlo Valentin’s Hideout	拉兹洛·瓦伦丁的藏身处
+GFxUI/MapLoc/Stagg	GFxUI/MapLoc		STAGG AIRSHIP ALPHA	斯塔格飞艇 Alpha
+GFxUI/MapLoc/Stagg_Info	GFxUI/MapLoc		Mobile HQ and Research Facility	移动总部与研究设施
+GFxUI/MapLoc/StaggAirship2	GFxUI/MapLoc		STAGG AIRSHIP BETA	斯塔格飞艇 Beta
+GFxUI/MapLoc/StaggAirship2_Info	GFxUI/MapLoc		Mobile HQ and Research Facility	移动总部与研究设施
+GFxUI/MapLoc/UnderAce	GFxUI/MapLoc		ACE CHEMICALS	ACE化工厂
+GFxUI/MapLoc/UnderAce_Info	GFxUI/MapLoc		Manufacturer of Hazardous Chemicals and Soder Cola	危险化学品与索德可乐制造商
+GFxUI/MapLoc/VPRasAlGhul	GFxUI/MapLoc		ELLIOT MEMORIAL HOSPITAL	埃利奥特纪念医院
+GFxUI/MapLoc/VPRasAlGhul_Info	GFxUI/MapLoc		League of Assassin’s HQ	刺客联盟总部
+GFxUI/MapLoc/WayneTower	GFxUI/MapLoc		WAYNE TOWER	韦恩大厦
+GFxUI/MapLoc/WayneTower_Info	GFxUI/MapLoc		Head Office of Wayne Enterprises	韦恩企业总公司

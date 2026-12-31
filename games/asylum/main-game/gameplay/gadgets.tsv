@@ -1,0 +1,83 @@
+id	scene	speaker	en	zh
+Frontend/GadgetExplanation/BatClaw	Frontend/GadgetExplanation		The Batclaw is an attachment for Batman's Grapnel Gun. It can wrench security grates off the wall and be used to drag certain kinds of crates.	蝙蝠爪是蝙蝠侠抓钩枪的附件，能把安全格栅从墙上扯下来，也能拖动某些箱子。
+Frontend/GadgetExplanation/ControllableBatarang	Frontend/GadgetExplanation		This Batarang can be controlled in flight and used to hit multiple enemies.	这种蝙蝠镖可以在飞行途中操控，用来击中多个敌人。
+Frontend/GadgetExplanation/ExplosiveGel	Frontend/GadgetExplanation		The Explosive Gel can blow through weak walls that you may have discovered with the Detective Mode.	爆炸凝胶可以炸开你用侦探模式发现的脆弱墙壁。
+Frontend/GadgetExplanation/MultiBatarang	Frontend/GadgetExplanation		Throw multiple Batarangs at multiple enemies at once.	一次向多个敌人投掷多枚蝙蝠镖。
+Frontend/GadgetExplanation/SelectiveDetonate	Frontend/GadgetExplanation		Use the zoom mode to select an individual Explosive Gel charge to detonate.	用缩放模式选择单独一处爆炸凝胶引爆。
+Frontend/GadgetExplanation/SelectiveDetonateZoom	Frontend/GadgetExplanation		Zoom	缩放
+Frontend/GadgetExplanation/SonicBatarang	Frontend/GadgetExplanation		The Sonic Batarang will disrupt nearby suicide collars and attract nearby enemies.	音波蝙蝠镖可以干扰附近的自杀警报项圈，并吸引附近的敌人。
+Frontend/GadgetExplanation/SonicBatarangDisabled	Frontend/GadgetExplanation		Sonic Batarangs cannot be used again in a location once a Sonic Shock Batarang has been detonated.	音波电击蝙蝠镖一旦在某处引爆，就不能在该处再次使用音波蝙蝠镖。
+Frontend/GadgetHelp/EnterGrate	Frontend/GadgetHelp		Enter Grate	进入格栅
+Frontend/GadgetHelp/ExitGrate	Frontend/GadgetHelp		Exit Grate	离开格栅
+Frontend/GadgetHelp/Rbatarang	Frontend/GadgetHelp		Batarang	蝙蝠镖
+Frontend/GadgetHelp/RBatarangAim	Frontend/GadgetHelp		Aim Batarang	瞄准蝙蝠镖
+Frontend/GadgetHelp/RbatarangC	Frontend/GadgetHelp		Remote Control Batarang	遥控蝙蝠镖
+Frontend/GadgetHelp/RBatarangCAim	Frontend/GadgetHelp		Aim Batarang	瞄准蝙蝠镖
+Frontend/GadgetHelp/RBatarangCSelect	Frontend/GadgetHelp		Select Remote Control Batarang	选择遥控蝙蝠镖
+Frontend/GadgetHelp/RBatarangCUse	Frontend/GadgetHelp		Throw Batarang	投掷蝙蝠镖
+Frontend/GadgetHelp/RBatarangNoTarget	Frontend/GadgetHelp		Find Batarang Target	寻找蝙蝠镖目标
+Frontend/GadgetHelp/Rbatarangs	Frontend/GadgetHelp		Batarangs	蝙蝠镖
+Frontend/GadgetHelp/RBatarangsAim	Frontend/GadgetHelp		Aim Batarangs	瞄准蝙蝠镖
+Frontend/GadgetHelp/RBatarangSelect	Frontend/GadgetHelp		Select Batarang	选择蝙蝠镖
+Frontend/GadgetHelp/RbatarangSonic	Frontend/GadgetHelp		Sonic Batarang	音波蝙蝠镖
+Frontend/GadgetHelp/RBatarangSonicAim	Frontend/GadgetHelp		Aim Sonic Batarang	瞄准音波蝙蝠镖
+Frontend/GadgetHelp/RBatarangSonicSelect	Frontend/GadgetHelp		Select Sonic Batarang	选择音波蝙蝠镖
+Frontend/GadgetHelp/RBatarangSonicUse	Frontend/GadgetHelp		Throw Sonic Batarang	投掷音波蝙蝠镖
+Frontend/GadgetHelp/RBatarangsSelect	Frontend/GadgetHelp		Select Batarangs	选择蝙蝠镖
+Frontend/GadgetHelp/RBatarangsUse	Frontend/GadgetHelp		Throw Batarangs	投掷蝙蝠镖
+Frontend/GadgetHelp/RBatarangUse	Frontend/GadgetHelp		Throw Batarang	投掷蝙蝠镖
+Frontend/GadgetHelp/RBatDistract	Frontend/GadgetHelp		Sonic Batarang	音波蝙蝠镖
+Frontend/GadgetHelp/RChatterTeethGadget	Frontend/GadgetHelp		Chattering Teeth	咔嗒假牙
+Frontend/GadgetHelp/RChatterTeethGadgetUse	Frontend/GadgetHelp		Throw Chattering Teeth	投掷咔嗒假牙
+Frontend/GadgetHelp/RGooSpray	Frontend/GadgetHelp		Explosive Gel	爆炸凝胶
+Frontend/GadgetHelp/RGooSprayAim	Frontend/GadgetHelp		Prepare Explosive Gel	准备爆炸凝胶
+Frontend/GadgetHelp/RGooSprayDetonate	Frontend/GadgetHelp		Detonate	引爆
+Frontend/GadgetHelp/RGooSpraySelect	Frontend/GadgetHelp		Select Explosive Gel	选择爆炸凝胶
+Frontend/GadgetHelp/RGooSprayUse	Frontend/GadgetHelp		Spray Explosive Gel	喷涂爆炸凝胶
+Frontend/GadgetHelp/RHarpoonGun	Frontend/GadgetHelp		Batclaw	蝙蝠爪
+Frontend/GadgetHelp/RHarpoonGunAim	Frontend/GadgetHelp		Aim Batclaw	瞄准蝙蝠爪
+Frontend/GadgetHelp/RHarpoonGunLv2	Frontend/GadgetHelp		Super Batclaw	强力蝙蝠爪
+Frontend/GadgetHelp/RHarpoonGunSelect	Frontend/GadgetHelp		Select Batclaw	选择蝙蝠爪
+Frontend/GadgetHelp/RHarpoonGunUse	Frontend/GadgetHelp		Fire Batclaw	发射蝙蝠爪
+Frontend/GadgetHelp/Rinvestigate	Frontend/GadgetHelp		Detective Mode	侦探模式
+Frontend/GadgetHelp/RJokerGlasses	Frontend/GadgetHelp		Joker Glasses	小丑眼镜
+Frontend/GadgetHelp/RJokerGlassesUse	Frontend/GadgetHelp		Use Joker glasses	使用小丑眼镜
+Frontend/GadgetHelp/RJokerGun	Frontend/GadgetHelp		Gun	手枪
+Frontend/GadgetHelp/RJokerGunUse	Frontend/GadgetHelp		Fire Gun	手枪射击
+Frontend/GadgetHelp/RLineLauncher	Frontend/GadgetHelp		Line Launcher	绳索发射器
+Frontend/GadgetHelp/RLineLauncherAim	Frontend/GadgetHelp		Aim Line Launcher	瞄准绳索发射器
+Frontend/GadgetHelp/RLineLauncherSelect	Frontend/GadgetHelp		Select Line Launcher	选择绳索发射器
+Frontend/GadgetHelp/RLineLauncherUse	Frontend/GadgetHelp		Fire Line Launcher	发射绳索发射器
+Frontend/GadgetHelp/RResonatorTuner	Frontend/GadgetHelp		Cryptographic Sequencer	密码序列器
+Frontend/GadgetHelp/RResonatorTunerAim	Frontend/GadgetHelp		Prepare Cryptographic Sequencer	准备密码序列器
+Frontend/GadgetHelp/RResonatorTunerNoTarget	Frontend/GadgetHelp		Locate Cryptographic Sequencer Target	寻找密码序列器目标
+Frontend/GadgetHelp/RResonatorTunerSelect	Frontend/GadgetHelp		Select Cryptographic Sequencer	选择密码序列器
+Frontend/GadgetHelp/RResonatorTunerUse	Frontend/GadgetHelp		Use Cryptographic Sequencer	使用密码序列器
+GFxUI/Gadgets/Batarang_Title_1	GFxUI/Gadgets		Batarang	蝙蝠镖
+GFxUI/Gadgets/BatClaw_Desc_1	GFxUI/Gadgets		This Grapnel attachment can be used to grab and pull objects from a distance.	这个抓钩枪附件，可以从远处抓住并拉动物体。
+GFxUI/Gadgets/BatClaw_Stats_1	GFxUI/Gadgets		The Batclaw can also attach to enemies.	蝙蝠爪也能钩住敌人。
+GFxUI/Gadgets/BatClaw_Title_1	GFxUI/Gadgets		Batclaw	蝙蝠爪
+GFxUI/Gadgets/ContinuePrompt	GFxUI/Gadgets		Continue	继续
+GFxUI/Gadgets/ControlBatarang_Desc_1	GFxUI/Gadgets		Batarang that can be steered in flight	飞行途中可以操控方向的蝙蝠镖
+GFxUI/Gadgets/ControlBatarang_Title_1	GFxUI/Gadgets		Remote Control Batarang	遥控蝙蝠镖
+GFxUI/Gadgets/ExplosiveGel_Desc_1	GFxUI/Gadgets		Can be used to destroy structural weaknesses around Arkham.	可以用来摧毁阿卡姆各处的结构脆弱处。
+GFxUI/Gadgets/ExplosiveGel_Stats_1	GFxUI/Gadgets		Warning: Explosions may harm bystanders.	警告：爆炸可能伤及旁人。
+GFxUI/Gadgets/ExplosiveGel_Title_1	GFxUI/Gadgets		Explosive Gel	爆炸凝胶
+GFxUI/Gadgets/JokerGun_Title_1	GFxUI/Gadgets		Gun	手枪
+GFxUI/Gadgets/JokerSpecs_Title_1	GFxUI/Gadgets		Specs	眼镜
+GFxUI/Gadgets/JokerTeeth_Title_1	GFxUI/Gadgets		Teeth	假牙
+GFxUI/Gadgets/LineLauncher_Desc_1	GFxUI/Gadgets		Allows rapid movement between two horizontal points.	可在两个水平点之间快速移动。
+GFxUI/Gadgets/LineLauncher_Stats_1	GFxUI/Gadgets		Range: 100m\nRate of travel: 13.3m/sec\nLine Strength: 600kg	射程：100米\n移动速度：13.3米/秒\n绳索强度：600千克
+GFxUI/Gadgets/LineLauncher_Title_1	GFxUI/Gadgets		Line Launcher	绳索发射器
+GFxUI/Gadgets/MultiBatarang_Desc_1	GFxUI/Gadgets		Throw several Batarangs at once.	一次投掷多枚蝙蝠镖。
+GFxUI/Gadgets/MultiBatarang_Title_1	GFxUI/Gadgets		Multi-Batarang	多重蝙蝠镖
+GFxUI/Gadgets/Resonator_Desc_1	GFxUI/Gadgets		Uses ultrasound frequencies to bypass security systems.	用超声波频率绕过安保系统。
+GFxUI/Gadgets/Resonator_Stats_1	GFxUI/Gadgets		Security protocols are broken using a 512-bit decryption key.	用512位解密密钥破解安保协议。
+GFxUI/Gadgets/Resonator_Title_1	GFxUI/Gadgets		Cryptographic Sequencer	密码序列器
+GFxUI/Gadgets/SonicBatarang_Desc_1	GFxUI/Gadgets		Create a sound to attract enemies	发出声响，吸引敌人
+GFxUI/Gadgets/SonicBatarang_Stats_1	GFxUI/Gadgets		Upgrade to detonate	升级后可引爆
+GFxUI/Gadgets/SonicBatarang_Title_1	GFxUI/Gadgets		Sonic Batarang	音波蝙蝠镖
+GFxUI/Gadgets/Statistics	GFxUI/Gadgets		STATISTICS:	统计数据：
+GFxUI/Gadgets/UltraBatClaw_Desc_1	GFxUI/Gadgets		Upgraded Batclaw attachment. Fires up to three hooks at one time.	蝙蝠爪的升级附件。一次最多可发射三个钩爪。
+GFxUI/Gadgets/UltraBatClaw_Stats_1	GFxUI/Gadgets		Additional leverage allows structural weaknesses to be pulled down remotely.	拉力更大，可以从远处拉倒结构脆弱处。
+GFxUI/Gadgets/UltraBatClaw_Title_1	GFxUI/Gadgets		Ultra Batclaw	强力蝙蝠爪

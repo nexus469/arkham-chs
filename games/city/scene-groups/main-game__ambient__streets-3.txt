@@ -1,0 +1,66 @@
+# 街头闲聊的排法。“随口说的”是几个囚犯各说一遍同一件事，按话题合在一起；步骤名前加 @ 的是对话
+= 寻找急冻人与前往博物馆前后 | 小丑使蝙蝠侠中毒，双方均在寻找急冻人；企鹅人炸毁桥梁并架设干扰器。
+== 蝙蝠侠与阿尔弗雷德
+@中毒醒来之后: STREETS_A3/CH3_BM_Wake_Intro
+== 小丑的手下
+@逼问急冻人的下落: STREETS_A1_SZ2/CH3_P_A_J_Thug_int_Out STREETS_A1_SZ3/CH3_P_A_Jthug_int_Outcast STREETS_A_SZ_GEN/CH3_Jthug_int_OC? ZONES/STREET_A_ROAD5_CH3_Jthugs_int_OC
+逼问急冻人的下落：单句: STREETS_A1_SZ2/CH3_P_A_J_Thug_int_Out_loop STREETS_A1_SZ3/CH3_P_A_Jthug_int_Outcast_loop
+@逼问双面人的手下: ZONES/STREET_A_ROAD4_CH3_J_thugs_int_TF
+@逼问企鹅人的手下: ZONES/STREET_B_ROAD3_CH3_J_thugs_int_P_thugs
+@抱怨寒冷，萌生退意: STREETS_A1_SZ8/CH3_P_A_Jthug_cold
+@准备推进至法院: ZONES/STREET_B_ROAD2_CH3_J_thug_push_into_2F
+@桥梁爆炸，死里逃生: ZONES/STREET_B_ROAD2_CH3_J_thugs_luckytobealive
+@寻仇企鹅人: ZONES/STREET_B_ROAD4_CH3_J_thug_road_explosion
+@担忧哈莉掌权: ZONES/STREET_C_ROAD3_CH3_J_thug_talk_Harley
+@准备突围: ZONES/STREET_C_ROAD2_CH3
+@钢铁厂的摩天轮: STREETS_C1_SZ5/CH3_P_Jthug_wheel*
+== 双面人的手下
+@质疑立场: STREETS_A1_SZ8/CH3_S_2F_talk_harv_conv
+@在屋顶监视小丑的手下: ZONES/STREET_A_ROOF?_CH3_*
+== 企鹅人的手下
+@桥梁被炸，企鹅人自得: STREETS_A2/CH3_Penguin_gloat
+@门无法打开: STREETS_A2/CH3_Thug_outside
+@守卫干扰器: STREETS_A1/CH3_PT_guard_jammer STREETS_A1/CH3_PT_guard_jammer2 STREETS_A4/CH3_thugs_guard_jammer
+守卫干扰器：单句: STREETS_A1/CH3_PT_guard_jammer*_loops STREETS_A4/CH3_thugs_jammer_response
+@地铁内: STREETS_A4/Ch3_OWD1_subwaythugs ZONES/STREET_E_ROAD9_CH3_Subway_Pthugs
+@所罗门·格兰迪的海报: STREETS_A4/CH3_Pthugs_grundy_poster
+@受困于小丑的地盘: ZONES/STREET_B_ROOF4_CH3_P_thugs_trapped ZONES/STREET_B_ROOF4_CH3_Pthugs_watch_JThug_int
+@谈及布鲁斯·韦恩: ZONES/STREET_E_ROAD4_CH3_balcony_Pthugs
+@招募新人: ZONES/STREET_E_ROAD6_CH3_Pthug_to_outcasts
+@博物馆外: ZONES/STREET_E_ROAD7_CH3_*
+镰刀：格斗时: CHAR_JL2/CH3_*
+== 未投靠帮派者
+@桥梁被毁，受困: STREETS_A1_SZ7/CH3_P_B_OC_BridgeGone STREETS_A1_SZ10/CH3_P_B_OC_stuck STREETS_B1_SZ6/CH3_P_B_OC_Bridge_Gone ZONES/STREET_B_ROOF3_CH3_OC_talk_exploding_road2
+@商议投靠对象: STREETS_A1_SZ15/CH3_P_A_OC_arrive
+@企鹅人在加强安保: STREETS_A1_SZ15/CH3_P_B_OC_Peng
+@等待空投食物: STREETS_B1_SZ5/CH3_P_A_OC_Wait_for_food
+@观察小丑手下的去向: STREETS_B1_SZ6/CH3_P_A_OC_Watch_J_move
+@谜语人的线人: STREETS_A1_SZ11/CH3_Riddler_inform_arrive
+@毒藤女的手下: ZONES/STREET_B_ROOF1_CH3_IVY_seen_CW
+== 藏匿的政治犯
+@相互闲谈: ZONES/STREET_A_ROAD3_CH3_HB7_and_HB8_chat
+@蝙蝠侠询问: ZONES/STREET_A_ROAD3_CH3_BM_taak_to_HB8 ZONES/STREET_B_ROOF7_CH3_BM_talkto_hobo
+单句: ZONES/STREET_A_ROAD3_CH3_*
+= 随口之言 | 由数名囚犯分别录制，每句独立。
+== 不限说话人
+食物短缺: CHAR_GENTHUG0?/ALL_Bucket_*_CH3_GEN_01
+猜测蝙蝠侠的来意: CHAR_GENTHUG0?/ALL_Bucket_*_CH3_GEN_01_2
+寻仇斯特兰奇: CHAR_GENTHUG0?/ALL_Bucket_*_CH3_GEN_01_3
+阿卡姆之城其地: CHAR_GENTHUG0?/ALL_Bucket_*_CH3_GEN_01_4
+此地濒临崩塌: CHAR_GENTHUG0?/ALL_Bucket_*_CH3_GEN_01_5
+降雪不止，怀疑急冻人所为: CHAR_GENTHUG0?/ALL_Bucket_*_CH3_GEN_01_6
+小丑病危: CHAR_GENTHUG0?/ALL_Bucket_*_CH3_GEN_01_7
+小丑死后的继任者: CHAR_GENTHUG0?/ALL_Bucket_*_CH3_GEN_01_8
+夏普市长的当选: CHAR_GENTHUG0?/ALL_Bucket_*_CH3_GEN_01_9
+无人见过韦恩: CHAR_GENTHUG0?/ALL_Bucket_*_CH3_GEN_01_10
+疑惑蝙蝠侠为何在此: CHAR_GENTHUG0?/ALL_Bucket_*_CH3_GEN_01_11
+== 小丑的手下
+须找到急冻人: CHAR_GENTHUG0?/JOKER_Bucket_*_CH3_J_01
+头目性命系于其身: CHAR_GENTHUG0?/JOKER_Bucket_*_CH3_J_01_2
+急冻人欺骗头目: CHAR_GENTHUG0?/JOKER_Bucket_*_CH3_J_01_3
+哈莉的计划: CHAR_GENTHUG0?/JOKER_Bucket_*_CH3_J_01_4
+== 双面人的手下
+须为头目坚守: CHAR_GENTHUG0?/TWOFACE_Bucket_*_CH3_TF_01
+无人管理: CHAR_GENTHUG0?/TWOFACE_Bucket_*_CH3_TF_01_2
+寻仇猫女: CHAR_GENTHUG0?/TWOFACE_Bucket_*_CH3_TF_01_3
+小丑手下寻找急冻人的目的: CHAR_GENTHUG0?/TWOFACE_Bucket_*_CH3_TF_01_4

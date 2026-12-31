@@ -1,0 +1,763 @@
+id	scene	speaker	en	zh
+GFxUI/Controller/AimBatarang	GFxUI/Controller		Aim Gadget\n/ {LabelTap} to Quickfire Throw Batarang	瞄准装备\n/ {LabelTap}速射蝙蝠镖
+GFxUI/Controller/AimBatarangCW	GFxUI/Controller		Aim Gadget\n/ {LabelTap} to Quickfire Whip	瞄准装备\n/ {LabelTap}速射长鞭
+GFxUI/Controller/AimBatarangNW	GFxUI/Controller		Aim Gadget\n/ {LabelTap} to Quickfire Wing-Ding	瞄准装备\n/ {LabelTap}速射夜翼镖
+GFxUI/Controller/AimBatarangRB	GFxUI/Controller		Aim Gadget\n/ {LabelTap} to Quickfire Shuriken	瞄准装备\n/ {LabelTap}速射手里剑
+GFxUI/Controller/CapeStun	GFxUI/Controller		Cape Stun	披风击晕
+GFxUI/Controller/CapeStunCW	GFxUI/Controller		Whip Stun	长鞭击晕
+GFxUI/Controller/CapeStunNW	GFxUI/Controller		Stun	击晕
+GFxUI/Controller/CapeStunRB	GFxUI/Controller		Staff Stun	长棍击晕
+GFxUI/Controller/CentreCam	GFxUI/Controller		Center Camera	镜头居中
+GFxUI/Controller/Counter	GFxUI/Controller		Counter	反击
+GFxUI/Controller/Crouch	GFxUI/Controller		Crouch / Use Gadget	蹲下 / 使用装备
+GFxUI/Controller/CrouchCW	GFxUI/Controller		Crouch / Use Gadget	蹲下 / 使用装备
+GFxUI/Controller/CrouchPS3	GFxUI/Controller		Crouch	蹲下
+GFxUI/Controller/CrouchPS3CW	GFxUI/Controller		Crouch	蹲下
+GFxUI/Controller/CrouchPS3J	GFxUI/Controller		Crouch	蹲下
+GFxUI/Controller/DetectiveMode	GFxUI/Controller		Detective Mode / {LabelHold} to Scan	侦探模式 / {LabelHold}扫描
+GFxUI/Controller/DetectiveModeCW	GFxUI/Controller		Thief Vision	盗贼视觉
+GFxUI/Controller/GadgetSelect	GFxUI/Controller		Select Gadget	选择装备
+GFxUI/Controller/Grapple	GFxUI/Controller		Grapple	抓钩
+GFxUI/Controller/GrappleCW	GFxUI/Controller		Claw Climb	利爪攀爬
+GFxUI/Controller/GrapplePS3	GFxUI/Controller		Grapple / Use Gadget	抓钩 / 使用装备
+GFxUI/Controller/GrapplePS3CW	GFxUI/Controller		Claw Climb / Use Gadget	利爪攀爬 / 使用装备
+GFxUI/Controller/LookAround	GFxUI/Controller		Look around	观察周围
+GFxUI/Controller/Map	GFxUI/Controller		WayneTech	韦恩科技
+GFxUI/Controller/MapJ	GFxUI/Controller		Predator Challenges	猎手挑战
+GFxUI/Controller/Move	GFxUI/Controller		Move	移动
+GFxUI/Controller/Pause	GFxUI/Controller		Pause	暂停
+GFxUI/Controller/QuickBatclaw	GFxUI/Controller		Quickfire Batclaw	速射蝙蝠爪
+GFxUI/Controller/QuickBatclawRB	GFxUI/Controller		Quickfire Zip Kick	速射飞索踢
+GFxUI/Controller/QuickExplosiveGel	GFxUI/Controller		Quickfire Explosive Gel	速射爆炸凝胶
+GFxUI/Controller/QuickExplosiveGelCW	GFxUI/Controller		Quickfire Bolas	速射流星索
+GFxUI/Controller/QuickExplosiveGelNW	GFxUI/Controller		Quickfire Electrical Blast	速射电流冲击
+GFxUI/Controller/QuickFreezeBlast	GFxUI/Controller		Quickfire Freeze Blast	速射冰冻弹
+GFxUI/Controller/QuickFreezeBlastNW	GFxUI/Controller		Quickfire Dart	速射腕镖
+GFxUI/Controller/QuickFreezeBlastRB	GFxUI/Controller		Quickfire Bullet Shield Charge	速射防弹盾冲锋
+GFxUI/Controller/QuickREC	GFxUI/Controller		Quickfire REC	速射遥控电荷枪
+GFxUI/Controller/QuickRECCW	GFxUI/Controller		Quickfire Caltrops	速射地刺
+GFxUI/Controller/QuickRECNW	GFxUI/Controller		Quickfire Stick Ricochet	速射短棍弹射
+GFxUI/Controller/QuickRECRB	GFxUI/Controller		Quickfire Snap Flash	速射闪光贴片
+GFxUI/Controller/QuickWhip	GFxUI/Controller		Quickfire Whip	速射长鞭
+GFxUI/Controller/Run	GFxUI/Controller		Run / Double {LabelTap} to Evade	奔跑 / {LabelTap}两次闪避
+GFxUI/Controller/Strike	GFxUI/Controller		Strike	打击
+GFxUI/Controller/ThrowBatarang	GFxUI/Controller		Throw Batarang	投掷蝙蝠镖
+GFxUI/Controller/UseGadget	GFxUI/Controller		Use Gadget	使用装备
+GFxUI/Controller/ZoomCam	GFxUI/Controller		Zoom	缩放
+GFxUI/Controller_Batmobile/Boost	GFxUI/Controller_Batmobile		Turbo Boost	涡轮加速
+GFxUI/Controller_Batmobile/Drive	GFxUI/Controller_Batmobile		Drive forwards	前进
+GFxUI/Controller_Batmobile/GetOut	GFxUI/Controller_Batmobile		Get out	下车
+GFxUI/Controller_Batmobile/JumpOut	GFxUI/Controller_Batmobile		Jump out	跳出车外
+GFxUI/Controller_Batmobile/Reverse	GFxUI/Controller_Batmobile		Reverse	倒车
+GFxUI/Controller_Batmobile/Steer	GFxUI/Controller_Batmobile		Steer	转向
+GFxUI/Controller_Batmobile/StrafeLeft	GFxUI/Controller_Batmobile		Strafe left	向左平移
+GFxUI/Controller_Batmobile/StrafeRight	GFxUI/Controller_Batmobile		Strafe right / 60mm Cannon	向右平移 / 60毫米火炮
+GFxUI/Controller_Batmobile/TankMode	GFxUI/Controller_Batmobile		Tank mode	坦克模式
+GFxUI/KeyboardControls/Accelerate	GFxUI/KeyboardControls		Accelerate	加速
+GFxUI/KeyboardControls/Afterburner	GFxUI/KeyboardControls		Afterburner {LabelHold}	加力推进器 {LabelHold}
+GFxUI/KeyboardControls/AimGadget	GFxUI/KeyboardControls		Aim Gadget {LabelHold} / Counter {LabelTap}	瞄准装备 {LabelHold} / 反击 {LabelTap}
+GFxUI/KeyboardControls/Back	GFxUI/KeyboardControls		Back	后退
+GFxUI/KeyboardControls/BatgirlBatarang	GFxUI/KeyboardControls		Select Batarang	选择蝙蝠镖
+GFxUI/KeyboardControls/BatgirlBatclaw	GFxUI/KeyboardControls		Select Batclaw	选择蝙蝠爪
+GFxUI/KeyboardControls/BatgirlDualPlay	GFxUI/KeyboardControls		Dual Takedown / Switch Character	双人击倒 / 切换角色
+GFxUI/KeyboardControls/BatgirlExplosiveGel	GFxUI/KeyboardControls		Select Explosive Gel	选择爆炸凝胶
+GFxUI/KeyboardControls/BatStun	GFxUI/KeyboardControls		Bat Stun	球棒击晕
+GFxUI/KeyboardControls/BattleMode	GFxUI/KeyboardControls		Battle Mode {LabelHold}	战斗模式 {LabelHold}
+GFxUI/KeyboardControls/CapeStun	GFxUI/KeyboardControls		Cape Stun	披风击晕
+GFxUI/KeyboardControls/ChallengeDial	GFxUI/KeyboardControls		AR Challenges	AR挑战
+GFxUI/KeyboardControls/Crouch	GFxUI/KeyboardControls		Crouch {LabelHold}	蹲下 {LabelHold}
+GFxUI/KeyboardControls/CycleView	GFxUI/KeyboardControls		Cycle View	切换视角
+GFxUI/KeyboardControls/DetectiveMode	GFxUI/KeyboardControls		Detective Mode {LabelTap} / Scan {LabelHold}	侦探模式 {LabelTap} / 扫描 {LabelHold}
+GFxUI/KeyboardControls/DroneHacker	GFxUI/KeyboardControls		Drone Hacker	无人机入侵器
+GFxUI/KeyboardControls/EjectToGlide	GFxUI/KeyboardControls		Eject Into Glide {LabelTap} {LabelTap}	弹射并滑翔 {LabelTap} {LabelTap}
+GFxUI/KeyboardControls/EjectToGlideThrusters	GFxUI/KeyboardControls		Dodge Thrusters Move + {LabelTap}	闪避推进器 移动 + {LabelTap}
+GFxUI/KeyboardControls/EMPBlast	GFxUI/KeyboardControls		EMP Blast / Activate Riddler Blockade	电磁脉冲 / 启动谜语人路障
+GFxUI/KeyboardControls/EnterCallBatmobile	GFxUI/KeyboardControls		Enter Batmobile / Call Batmobile	进入蝙蝠车 / 呼叫蝙蝠车
+GFxUI/KeyboardControls/ExitBatmobile	GFxUI/KeyboardControls		Exit Batmobile	离开蝙蝠车
+GFxUI/KeyboardControls/ForensicScanner	GFxUI/KeyboardControls		Forensics Scanner	取证扫描仪
+GFxUI/KeyboardControls/Forward	GFxUI/KeyboardControls		Forward	前进
+GFxUI/KeyboardControls/GadgetSelect	GFxUI/KeyboardControls		Gadget Select	选择装备
+GFxUI/KeyboardControls/Grapple	GFxUI/KeyboardControls		Grapple	抓钩
+GFxUI/KeyboardControls/HarleyJackInTheBox	GFxUI/KeyboardControls		Select Jack-in-the-box	选择玩偶盒
+GFxUI/KeyboardControls/HarleyLaughingGas	GFxUI/KeyboardControls		Select Laughing Gas	选择笑气
+GFxUI/KeyboardControls/HarleyRun	GFxUI/KeyboardControls		Run {LabelHold} / Evade {LabelTap} {LabelTap}	奔跑 {LabelHold} / 闪避 {LabelTap} {LabelTap}
+GFxUI/KeyboardControls/HarleySnareTrap	GFxUI/KeyboardControls		Select Snare Trap	选择套索陷阱
+GFxUI/KeyboardControls/HeavyCannonFire	GFxUI/KeyboardControls		60mm Cannon	60毫米火炮
+GFxUI/KeyboardControls/KickStun	GFxUI/KeyboardControls		Kick Stun	踢晕
+GFxUI/KeyboardControls/Leap	GFxUI/KeyboardControls		Leap	跳跃
+GFxUI/KeyboardControls/Left	GFxUI/KeyboardControls		Left	向左
+GFxUI/KeyboardControls/MissileBarrage	GFxUI/KeyboardControls		Missile Barrage	导弹齐射
+GFxUI/KeyboardControls/MostWantedDial	GFxUI/KeyboardControls		Mission Select	任务选择
+GFxUI/KeyboardControls/NextGadget	GFxUI/KeyboardControls		Next Gadget	下一件装备
+GFxUI/KeyboardControls/Powerslide	GFxUI/KeyboardControls		Powerslide	动力滑移
+GFxUI/KeyboardControls/PreviousGadget	GFxUI/KeyboardControls		Previous Gadget	上一件装备
+GFxUI/KeyboardControls/PsychosisMode	GFxUI/KeyboardControls		Psychosis Mode	精神病模式
+GFxUI/KeyboardControls/QuickfireBatarang	GFxUI/KeyboardControls		Quickfire Batarang	速射蝙蝠镖
+GFxUI/KeyboardControls/QuickfireBatclaw	GFxUI/KeyboardControls		Quickfire Batclaw	速射蝙蝠爪
+GFxUI/KeyboardControls/QuickfireExplosiveGel	GFxUI/KeyboardControls		Quickfire Explosive Gel	速射爆炸凝胶
+GFxUI/KeyboardControls/QuickfireFlashBang	GFxUI/KeyboardControls		Quickfire Flash Bang	速射闪光弹
+GFxUI/KeyboardControls/QuickfireFreezeBlast	GFxUI/KeyboardControls		Quickfire Freeze Blast	速射冰冻弹
+GFxUI/KeyboardControls/QuickfireHandguns	GFxUI/KeyboardControls		Quickfire Handguns	速射手枪
+GFxUI/KeyboardControls/QuickfireJackInTheBox	GFxUI/KeyboardControls		Quickfire Jack-in-the-box	速射玩偶盒
+GFxUI/KeyboardControls/QuickfireRemoteElectricCharge	GFxUI/KeyboardControls		Quickfire Remote Electrical Charge	速射遥控电荷枪
+GFxUI/KeyboardControls/QuickfireSnareTrap	GFxUI/KeyboardControls		Quickfire Snare Trap	速射套索陷阱
+GFxUI/KeyboardControls/QuickfireZipKick	GFxUI/KeyboardControls		Quickfire Zip Kick	速射飞索踢
+GFxUI/KeyboardControls/QuickPhotoMode	GFxUI/KeyboardControls		Quick Photo Mode	快速拍照模式
+GFxUI/KeyboardControls/RedHoodDualHandGuns	GFxUI/KeyboardControls		Select Dual Handguns	选择双枪
+GFxUI/KeyboardControls/RedHoodFlashGrenade	GFxUI/KeyboardControls		Select Flash Bang Grenade	选择闪光弹
+GFxUI/KeyboardControls/RedHoodRun	GFxUI/KeyboardControls		Run {LabelHold} / Evade {LabelTap} {LabelTap}	奔跑 {LabelHold} / 闪避 {LabelTap} {LabelTap}
+GFxUI/KeyboardControls/RedHoodZipkick	GFxUI/KeyboardControls		Select Zip Kick	选择飞索踢
+GFxUI/KeyboardControls/ReleaseWinch	GFxUI/KeyboardControls		Release Winch	松开绞盘
+GFxUI/KeyboardControls/ReverseBreak	GFxUI/KeyboardControls		Reverse / Brake	倒车 / 刹车
+GFxUI/KeyboardControls/ReverseCamera	GFxUI/KeyboardControls		Look Behind	向后看
+GFxUI/KeyboardControls/Right	GFxUI/KeyboardControls		Right	向右
+GFxUI/KeyboardControls/RotaryCannon	GFxUI/KeyboardControls		Vulcan Gun / Power Winch	火神机枪 / 动力绞盘
+GFxUI/KeyboardControls/Run	GFxUI/KeyboardControls		Run {LabelHold} / Glide {LabelHold} / Evade {LabelTap} {LabelTap}	奔跑 {LabelHold} / 滑翔 {LabelHold} / 闪避 {LabelTap} {LabelTap}
+GFxUI/KeyboardControls/SelectGadget1	GFxUI/KeyboardControls		Select Batarang	选择蝙蝠镖
+GFxUI/KeyboardControls/SelectGadget10	GFxUI/KeyboardControls		Select Explosive Gel	选择爆炸凝胶
+GFxUI/KeyboardControls/SelectGadget11	GFxUI/KeyboardControls		Select Line Launcher	选择绳索发射器
+GFxUI/KeyboardControls/SelectGadget12	GFxUI/KeyboardControls		Select Freeze Blast	选择冰冻弹
+GFxUI/KeyboardControls/SelectGadget2	GFxUI/KeyboardControls		Select Remote Controlled Batarang	选择遥控蝙蝠镖
+GFxUI/KeyboardControls/SelectGadget3	GFxUI/KeyboardControls		Select Disruptor	选择干扰器
+GFxUI/KeyboardControls/SelectGadget4	GFxUI/KeyboardControls		Select Batclaw	选择蝙蝠爪
+GFxUI/KeyboardControls/SelectGadget5	GFxUI/KeyboardControls		Select Smoke Pellet	选择烟雾弹
+GFxUI/KeyboardControls/SelectGadget6	GFxUI/KeyboardControls		Select Remote Hacking Device	选择远程黑客装置
+GFxUI/KeyboardControls/SelectGadget7	GFxUI/KeyboardControls		Select Batmobile Remote	选择蝙蝠车遥控器
+GFxUI/KeyboardControls/SelectGadget8	GFxUI/KeyboardControls		Select Voice Synthesizer	选择语音合成器
+GFxUI/KeyboardControls/SelectGadget9	GFxUI/KeyboardControls		Select Remote Electrical Charge	选择遥控电荷枪
+GFxUI/KeyboardControls/Sonar	GFxUI/KeyboardControls		Sonar	声呐
+GFxUI/KeyboardControls/SpecialComboTakedown1	GFxUI/KeyboardControls		Special Combo Takedown 1	特殊技：击倒 1
+GFxUI/KeyboardControls/SpecialComboTakedown2	GFxUI/KeyboardControls		Special Combo Takedown 2	特殊技：击倒 2
+GFxUI/KeyboardControls/SpecialComboTakedown3	GFxUI/KeyboardControls		Special Combo Takedown 3	特殊技：击倒 3
+GFxUI/KeyboardControls/SpecialComboTakedown4	GFxUI/KeyboardControls		Special Combo Takedown 4	特殊技：击倒 4
+GFxUI/KeyboardControls/StrafeLeft	GFxUI/KeyboardControls		Strafe Left	向左平移
+GFxUI/KeyboardControls/StrafeRight	GFxUI/KeyboardControls		Strafe Right	向右平移
+GFxUI/KeyboardControls/Summary	GFxUI/KeyboardControls		Summary / Objective	概要 / 目标
+GFxUI/KeyboardControls/TacticalMode	GFxUI/KeyboardControls		Tactical Mode	战术模式
+GFxUI/KeyboardControls/Title	GFxUI/KeyboardControls		Keyboard	键盘
+GFxUI/KeyboardControls/ToggleCrouch	GFxUI/KeyboardControls		Toggle Crouch	切换蹲姿
+GFxUI/KeyboardControls/UseGadget	GFxUI/KeyboardControls		Use Gadget / Strike	使用装备 / 打击
+GFxUI/KeyboardControls/WayneTech	GFxUI/KeyboardControls		WayneTech	韦恩科技
+GFxUI/KeyboardControls/Zoom	GFxUI/KeyboardControls		Zoom	缩放
+GFxUI/Keypad/Alt	GFxUI/Keypad		Alt	Alt
+GFxUI/Keypad/AltGr	GFxUI/Keypad		Alt Gr	Alt Gr
+GFxUI/Keypad/Asterisk	GFxUI/Keypad		Asterisk	Asterisk
+GFxUI/Keypad/Backspace	GFxUI/Keypad		Backspace	Backspace
+GFxUI/Keypad/CapsLock	GFxUI/Keypad		Caps Lock	Caps Lock
+GFxUI/Keypad/Command	GFxUI/Keypad		Command	Command
+GFxUI/Keypad/Ctrl	GFxUI/Keypad		Ctrl	Ctrl
+GFxUI/Keypad/Delete	GFxUI/Keypad		Delete	Delete
+GFxUI/Keypad/Dot	GFxUI/Keypad		Dot	Dot
+GFxUI/Keypad/Down	GFxUI/Keypad		Down	↓
+GFxUI/Keypad/End	GFxUI/Keypad		End	End
+GFxUI/Keypad/Enter	GFxUI/Keypad		Enter	Enter
+GFxUI/Keypad/Esc	GFxUI/Keypad		Esc	Esc
+GFxUI/Keypad/F1	GFxUI/Keypad		F1	F1
+GFxUI/Keypad/F10	GFxUI/Keypad		F10	F10
+GFxUI/Keypad/F11	GFxUI/Keypad		F11	F11
+GFxUI/Keypad/F12	GFxUI/Keypad		F12	F12
+GFxUI/Keypad/F2	GFxUI/Keypad		F2	F2
+GFxUI/Keypad/F3	GFxUI/Keypad		F3	F3
+GFxUI/Keypad/F4	GFxUI/Keypad		F4	F4
+GFxUI/Keypad/F5	GFxUI/Keypad		F5	F5
+GFxUI/Keypad/F6	GFxUI/Keypad		F6	F6
+GFxUI/Keypad/F7	GFxUI/Keypad		F7	F7
+GFxUI/Keypad/F8	GFxUI/Keypad		F8	F8
+GFxUI/Keypad/F9	GFxUI/Keypad		F9	F9
+GFxUI/Keypad/Home	GFxUI/Keypad		Home	Home
+GFxUI/Keypad/Insert	GFxUI/Keypad		Insert	Insert
+GFxUI/Keypad/Left	GFxUI/Keypad		Left	←
+GFxUI/Keypad/Minus	GFxUI/Keypad		Minus	Minus
+GFxUI/Keypad/NumLock	GFxUI/Keypad		Number Lock	Number Lock
+GFxUI/Keypad/Option	GFxUI/Keypad		Option	Option
+GFxUI/Keypad/PageDown	GFxUI/Keypad		Page Down	Page Down
+GFxUI/Keypad/PageUp	GFxUI/Keypad		Page Up	Page Up
+GFxUI/Keypad/PauseBreak	GFxUI/Keypad		Pause / Break	Pause / Break
+GFxUI/Keypad/Plus	GFxUI/Keypad		Plus	Plus
+GFxUI/Keypad/PrintScrn	GFxUI/Keypad		Print Screen	Print Screen
+GFxUI/Keypad/Right	GFxUI/Keypad		Right	→
+GFxUI/Keypad/ScrollLock	GFxUI/Keypad		Scroll Lock	Scroll Lock
+GFxUI/Keypad/Shift	GFxUI/Keypad		Shift	Shift
+GFxUI/Keypad/Slash	GFxUI/Keypad		Slash	Slash
+GFxUI/Keypad/Tab	GFxUI/Keypad		Tab	Tab
+GFxUI/Keypad/Up	GFxUI/Keypad		Up	↑
+GFxUI/Keypad/Windows	GFxUI/Keypad		Windows	Windows
+GFxUI/ToolTip/AntiAliasingOff	GFxUI/ToolTip		Disable Anti-Aliasing.	禁用抗锯齿。
+GFxUI/ToolTip/AntiAliasingOn	GFxUI/ToolTip		Enable a custom SMAA effect. Increase quality of edges on objects and characters with a high quality full screen anti-aliasing effect. Requires sufficient graphics processing power.	启用定制的SMAA效果。通过高质量的全屏抗锯齿，提升物体和角色边缘的画质。需要足够的图形处理能力。
+GFxUI/ToolTip/AudioDynRange	GFxUI/ToolTip		Adjusts audio dynamic range.	调整音频的动态范围。
+GFxUI/ToolTip/BattleModeToggle	GFxUI/ToolTip		Switches control scheme to activate Battle Mode.	切换启动战斗模式的操控方案。
+GFxUI/ToolTip/Brightness	GFxUI/ToolTip		The darkened Batman logo on the picture above should only just be visible.	上图中变暗的蝙蝠侠标志应调到刚刚能看见的程度。
+GFxUI/ToolTip/CameraAssist	GFxUI/ToolTip		Camera will track movement direction automatically when walking or crouching.	行走或蹲下移动时，镜头会自动跟随移动方向。
+GFxUI/ToolTip/ChromaticAberrationOff	GFxUI/ToolTip		Disable the Chromatic Aberration filter. This setting has no effect on performance.	禁用色差滤镜。此设置不影响性能。
+GFxUI/ToolTip/ChromaticAberrationOn	GFxUI/ToolTip		Enable the Chromatic Aberration filter to simulate the effect of a camera lens. This setting has no effect on performance.	启用色差滤镜，模拟相机镜头的效果。此设置不影响性能。
+GFxUI/ToolTip/CombatEasyMode	GFxUI/ToolTip		Choosing Easy Combat, will reward you with fewer Skill Points.	选择简单战斗，获得的技能点数会减少。
+GFxUI/ToolTip/DifficultyEasy	GFxUI/ToolTip		Easy difficulty is best suited for novice crime-fighters, as Batman deals more damage to foes and takes less in return. This option can be changed at any time from the Game Options menu.	简单难度最适合刚开始打击犯罪的新手，蝙蝠侠对敌人造成的伤害更高，自己受到的伤害更低。此选项可随时在游戏选项菜单中更改。
+GFxUI/ToolTip/DifficultyHard	GFxUI/ToolTip		Hard difficulty is recommended for expert players ready to prove themselves as the true Dark Knight. This option can be changed at any time from the Game Options menu.	困难难度推荐给准备证明自己是真正黑暗骑士的高手。此选项可随时在游戏选项菜单中更改。
+GFxUI/ToolTip/DifficultyKnightmare	GFxUI/ToolTip		Knightmare provides the ultimate challenge for only the most seasoned players.	噩梦难度是终极挑战，只适合最身经百战的玩家。
+GFxUI/ToolTip/DifficultyNormal	GFxUI/ToolTip		Normal difficulty is recommended for Caped Crusaders who enjoy a challenge. This option can be changed at any time from the Game Options menu.	普通难度推荐给喜欢挑战的披风斗士。此选项可随时在游戏选项菜单中更改。
+GFxUI/ToolTip/DisplayModeBordered	GFxUI/ToolTip		View the game in window-mode with window borders.  Playing in window-mode may decrease performance.	以带边框的窗口模式显示游戏。窗口模式可能会降低性能。
+GFxUI/ToolTip/DisplayModeFullScreen	GFxUI/ToolTip		View the game in fullscreen. Playing in fullscreen will maximize performance.	全屏显示游戏。全屏模式可获得最佳性能。
+GFxUI/ToolTip/DisplayModeWindowed	GFxUI/ToolTip		View the game in window-mode, without window borders, and maximized to fill the screen.  Playing in window-mode may decrease performance.	以无边框的窗口模式显示游戏，并最大化填满屏幕。窗口模式可能会降低性能。
+GFxUI/ToolTip/EyeInversion3D	GFxUI/ToolTip		This setting requires 3DTV mode to be enabled.	此设置需要先启用3D电视模式。
+GFxUI/ToolTip/FilmGrainOff	GFxUI/ToolTip		Disable the Film Grain filter. This setting has no effect on performance.	禁用胶片颗粒滤镜。此设置不影响性能。
+GFxUI/ToolTip/FilmGrainOn	GFxUI/ToolTip		Enable the Film Grain filter to simulate a movie-like appearance. This setting has no effect on performance.	启用胶片颗粒滤镜，模拟电影般的画面。此设置不影响性能。
+GFxUI/ToolTip/Hints	GFxUI/ToolTip		Hints will be given upon death or if stuck on a tough challenge. This option can be turned on or off at any time from the Game Options menu.	死亡后，或在困难的挑战中卡关时，会给出提示。此选项可随时在游戏选项菜单中开启或关闭。
+GFxUI/ToolTip/Hints2	GFxUI/ToolTip		Hints will be given upon death or if stuck on a tough challenge.	死亡后，或在困难的挑战中卡关时，会给出提示。
+GFxUI/ToolTip/InteractiveDebrisDisabled	GFxUI/ToolTip		Interactive Paper Debris effects require an NVIDIA® GeForce® GTX 600 series or better GPU.	互动纸屑效果需要NVIDIA® GeForce® GTX 600系列或更好的GPU。
+GFxUI/ToolTip/InteractiveDebrisOff	GFxUI/ToolTip		Disable Interactive Paper Debris.	禁用互动纸屑。
+GFxUI/ToolTip/InteractiveDebrisOn	GFxUI/ToolTip		Enable Interactive Paper Debris effects using NVIDIA® Turbulence technology. Requires sufficient graphics processing power and video memory.	使用NVIDIA® Turbulence技术启用互动纸屑效果。需要足够的图形处理能力和显存。
+GFxUI/ToolTip/InteractiveSmokeDisabled	GFxUI/ToolTip		Interactive Paper Debris effects require an NVIDIA® GeForce® GTX 600 series or better GPU.	互动烟雾效果需要NVIDIA® GeForce® GTX 600系列或更好的GPU。
+GFxUI/ToolTip/InteractiveSmokeOff	GFxUI/ToolTip		Disable Interactive Smoke and Fog.	禁用互动烟雾。
+GFxUI/ToolTip/InteractiveSmokeOn	GFxUI/ToolTip		Enable Interactive Smoke and Fog effects using NVIDIA® Turbulence technology. Requires significant graphics processing power and video memory.	使用NVIDIA® Turbulence技术启用互动烟雾效果。需要很强的图形处理能力和大量显存。
+GFxUI/ToolTip/LevelOfDetailHigh	GFxUI/ToolTip		Render highly detailed characters, environments, and lighting at a long range. Requires sufficient graphics processing power and CPU speed.	远距离内的角色、环境和光照均以高细节渲染。需要足够的图形处理能力和CPU速度。
+GFxUI/ToolTip/LevelOfDetailLow	GFxUI/ToolTip		Render highly detailed characters, environments, and lighting at a short range.	近距离内的角色、环境和光照以高细节渲染。
+GFxUI/ToolTip/LevelOfDetailNormal	GFxUI/ToolTip		Render highly detailed characters, environments, and lighting at a normal range. Requires sufficient graphics processing power and CPU speed.	中等距离内的角色、环境和光照以高细节渲染。需要足够的图形处理能力和CPU速度。
+GFxUI/ToolTip/LightShaftsOff	GFxUI/ToolTip		Disable Enhanced Light Shafts.	禁用增强光束。
+GFxUI/ToolTip/LightShaftsOn	GFxUI/ToolTip		Enable atmospheric effects on spotlights using NVIDIA® GameWorks™ technology. Requires sufficient graphics processing power and video memory.	使用NVIDIA® GameWorks™技术为聚光灯启用大气效果。需要足够的图形处理能力和显存。
+GFxUI/ToolTip/MaxFPS	GFxUI/ToolTip		Cap the maximum framerate as set in the BmSystemSettings.ini file. Enabling V-Sync may override this cap if your hardware cannot achieve the desired FPS. WARNING: You may experience some gameplay issues at framerates above 90 FPS.	按照BmSystemSettings.ini文件中的设置限制最高帧率。如果硬件达不到所需的帧率，启用垂直同步可能会使此上限失效。警告：帧率超过90 FPS时，游戏过程中可能会出现一些问题。
+GFxUI/ToolTip/MaxFPS30	GFxUI/ToolTip		Cap the maximum framerate to 30 frames per second. Enabling V-Sync may override this cap if your hardware cannot achieve 30 FPS.	将最高帧率限制为每秒30帧。如果硬件达不到30 FPS，启用垂直同步可能会使此上限失效。
+GFxUI/ToolTip/MaxFPS60	GFxUI/ToolTip		Cap the maximum framerate to 60 frames per second. Enabling V-Sync may override this cap if your hardware cannot achieve 60 FPS.	将最高帧率限制为每秒60帧。如果硬件达不到60 FPS，启用垂直同步可能会使此上限失效。
+GFxUI/ToolTip/MaxFPS90	GFxUI/ToolTip		Cap the maximum framerate to 90 frames per second. Enabling V-Sync may override this cap if your hardware cannot achieve 90 FPS.	将最高帧率限制为每秒90帧。如果硬件达不到90 FPS，启用垂直同步可能会使此上限失效。
+GFxUI/ToolTip/MotionBlurOff	GFxUI/ToolTip		Disable Motion Blur.	禁用动态模糊。
+GFxUI/ToolTip/MotionBlurOn	GFxUI/ToolTip		Enable a motion blur effect, which blurs quick camera movements and rapidly moving objects. Requires sufficient graphics processing power.	启用动态模糊效果，使快速的镜头移动和高速运动的物体变得模糊。需要足够的图形处理能力。
+GFxUI/ToolTip/PredatorAwareness	GFxUI/ToolTip		Batman’s acute auditory awareness will identify armed thugs if they get the drop on him and raise their guns to fire. This will give a few brief moments to respond before taking damage.	武装混混趁蝙蝠侠不备举枪准备射击时，蝙蝠侠敏锐的听觉会察觉到他们，让你在受到伤害之前有片刻时间作出反应。
+GFxUI/ToolTip/RainFXOff	GFxUI/ToolTip		Disable Enhanced Rain.	禁用增强雨水。
+GFxUI/ToolTip/RainFXOn	GFxUI/ToolTip		Enable dynamic rain effects using NVIDIA® GameWorks™ technology. Requires sufficient graphics processing power.	使用NVIDIA® GameWorks™技术启用动态雨水效果。需要足够的图形处理能力。
+GFxUI/ToolTip/Resolution	GFxUI/ToolTip		Increase the resolution for higher visual quality or decrease for greater performance. Higher resolutions require sufficient graphics processing power and video memory.	提高分辨率可获得更好的画质，降低分辨率可获得更好的性能。较高的分辨率需要足够的图形处理能力和显存。
+GFxUI/ToolTip/SaveSelectBackupSave	GFxUI/ToolTip		BACKUP SAVE 1\nEach save game has a backup save which can be used to access your penultimate save point. Important note: If you choose to continue your save from this backup save, then your most recent progress will be lost.	备份存档1\n每个游戏存档都有一个备份存档，可用来回到倒数第二个存档点。重要提示：如果选择从这个备份存档继续，最近的进度将会丢失。
+GFxUI/ToolTip/SaveSelectBackupSave2	GFxUI/ToolTip		BACKUP SAVE 2\nEach save game has a second backup save which can be used to access an earlier save point. Important note: If you choose to continue your save from this backup save, then your most recent progress will be lost.	备份存档2\n每个游戏存档都有第二个备份存档，可用来回到更早的存档点。重要提示：如果选择从这个备份存档继续，最近的进度将会丢失。
+GFxUI/ToolTip/ShadowQualityHigh	GFxUI/ToolTip		Render with high quality shadows. Requires sufficient graphics processing power and video memory.	以高质量渲染阴影。需要足够的图形处理能力和显存。
+GFxUI/ToolTip/ShadowQualityLow	GFxUI/ToolTip		Render with low quality shadows.	以低质量渲染阴影。
+GFxUI/ToolTip/ShadowQualityNormal	GFxUI/ToolTip		Render with normal quality shadows. Requires sufficient graphics processing power and video memory.	以普通质量渲染阴影。需要足够的图形处理能力和显存。
+GFxUI/ToolTip/SixAxis	GFxUI/ToolTip		Control gliding and Remote Control Batarangs with the DUALSHOCK®4’s motion controls.	使用DUALSHOCK®4的体感功能控制滑翔和遥控蝙蝠镖。
+GFxUI/ToolTip/Southpaw	GFxUI/ToolTip		Swap the functionality of the left and right analogue sticks.	交换左右摇杆的功能。
+GFxUI/ToolTip/TextureFiltering16xAnisotropic	GFxUI/ToolTip		Use 16x Anisotropic Texture Filtering. Requires sufficient graphics processing power.	使用16X各向异性纹理过滤。需要足够的图形处理能力。
+GFxUI/ToolTip/TextureFiltering2xAnisotropic	GFxUI/ToolTip		Use 2x Anisotropic Texture Filtering. Requires sufficient graphics processing power.	使用2X各向异性纹理过滤。需要足够的图形处理能力。
+GFxUI/ToolTip/TextureFiltering4xAnisotropic	GFxUI/ToolTip		Use 4x Anisotropic Texture Filtering. Requires sufficient graphics processing power.	使用4X各向异性纹理过滤。需要足够的图形处理能力。
+GFxUI/ToolTip/TextureFiltering8xAnisotropic	GFxUI/ToolTip		Use 8x Anisotropic Texture Filtering. Requires sufficient graphics processing power.	使用8X各向异性纹理过滤。需要足够的图形处理能力。
+GFxUI/ToolTip/TextureFilteringTrilinear	GFxUI/ToolTip		Use Trilinear Texture Filtering. Trilinear is recommended for best performance.	使用三线性纹理过滤。想获得最佳性能，推荐使用三线性。
+GFxUI/ToolTip/TextureResolutionHigh	GFxUI/ToolTip		Render with normal resolution textures and uncap the top mips on higher screen resolutions.  Requires a 4GB graphics card or greater.	使用普通分辨率的纹理渲染，并在较高的屏幕分辨率下解除最高级mip贴图的限制。需要4GB或更大显存的显卡。
+GFxUI/ToolTip/TextureResolutionLow	GFxUI/ToolTip		Render with low resolution textures. Requires a 2GB graphics card or greater.	使用低分辨率的纹理渲染。需要2GB或更大显存的显卡。
+GFxUI/ToolTip/TextureResolutionNormal	GFxUI/ToolTip		Render with normal resolution textures. Requires a 3GB graphics card or greater.	使用普通分辨率的纹理渲染。需要3GB或更大显存的显卡。
+GFxUI/ToolTip/TutorialText	GFxUI/ToolTip		Provides tutorial messages for new players.	为新玩家提供教学信息。
+GFxUI/ToolTip/VolumeDialogue	GFxUI/ToolTip		Adjust the dialogue volume.	调整对白音量。
+GFxUI/ToolTip/VolumeMusic	GFxUI/ToolTip		Adjust the music volume.	调整音乐音量。
+GFxUI/ToolTip/VolumeSFX	GFxUI/ToolTip		Adjust the sound effects volume.	调整音效音量。
+GFxUI/ToolTip/VRamGreen	GFxUI/ToolTip		VRAM usage is acceptable.	显存使用量在可接受范围内。
+GFxUI/ToolTip/VRamRed	GFxUI/ToolTip		WARNING! VRAM usage is overcommitted. You will experience stuttering and framerate drops.	警告！显存使用量已超出上限。游戏将出现卡顿和掉帧。
+GFxUI/ToolTip/VRamYellow	GFxUI/ToolTip		VRAM usage high. You may experience stuttering and framerate drops due to overcommitment of VRAM.	显存使用量较高。显存超出上限时，可能会出现卡顿和掉帧。
+GFxUI/ToolTip/VSyncAdaptive	GFxUI/ToolTip		Wait until the monitor is ready to refresh to avoid screen tearing. If the title is not able to maintain the desired framerate, display immediately when ready.	等待显示器准备好刷新，避免画面撕裂。如果游戏无法维持所需的帧率，则在画面就绪后立即显示。
+GFxUI/ToolTip/VSyncOff	GFxUI/ToolTip		Do not wait until the monitor is ready before rendering the next frame. This setting will maximize framerate.	不等显示器准备好就渲染下一帧。此设置可获得最高帧率。
+GFxUI/ToolTip/VSyncOn	GFxUI/ToolTip		Wait until the monitor is ready to refresh to avoid screen tearing. This setting will cap the framerate to your monitor refresh rate.	等待显示器准备好刷新，避免画面撕裂。此设置会将帧率限制为显示器的刷新率。
+PC/ControllerTags_Sony/LabelHold	PC/ControllerTags_Sony		<FONT COLOR='#E87B00'>(Hold)</FONT>	<FONT COLOR='#E87B00'>(按住)</FONT>
+PC/ControllerTags_Sony/LabelRelease	PC/ControllerTags_Sony		<FONT COLOR='#E87B00'>(Release)</FONT>	<FONT COLOR='#E87B00'>(松开)</FONT>
+PC/ControllerTags_Sony/LabelTap	PC/ControllerTags_Sony		<FONT COLOR='#E87B00'>(Tap)</FONT>	<FONT COLOR='#E87B00'>(点按)</FONT>
+PC/ControllerTags_Xbox/LabelHold	PC/ControllerTags_Xbox		<FONT COLOR='#E87B00'>(Hold)</FONT>	<FONT COLOR='#E87B00'>(按住)</FONT>
+PC/ControllerTags_Xbox/LabelRelease	PC/ControllerTags_Xbox		<FONT COLOR='#E87B00'>(Release)</FONT>	<FONT COLOR='#E87B00'>(松开)</FONT>
+PC/ControllerTags_Xbox/LabelTap	PC/ControllerTags_Xbox		<FONT COLOR='#E87B00'>(Tap)</FONT>	<FONT COLOR='#E87B00'>(点按)</FONT>
+PC/ControllerTags_Xbox/PAD_QuickREC	PC/ControllerTags_Xbox		={PAD_LT}+{PAD_B}	{PAD_LT}+{PAD_B}
+PC/Controls/AzraelA	PC/Controls		{PAD_A} Run {LabelHold}	{PAD_A} 奔跑 {LabelHold}
+PC/Controls/AzraelB	PC/Controls		{PAD_B} Cape Stun	{PAD_B} 披风击晕
+PC/Controls/AzraelComboA	PC/Controls		{PAD_LT} + {PAD_X} Quickfire Explosive Gel	{PAD_LT} + {PAD_X} 速射爆炸凝胶
+PC/Controls/AzraelComboB	PC/Controls		{PAD_LT} + {PAD_Y} Quickfire Batclaw	{PAD_LT} + {PAD_Y} 速射蝙蝠爪
+PC/Controls/AzraelComboC	PC/Controls		{PAD_LEFTSTICK} + {PAD_A}{PAD_A} Evade	{PAD_LEFTSTICK} + {PAD_A}{PAD_A} 闪避
+PC/Controls/AzraelDPADD	PC/Controls		Gadget Select {PAD_DPADD}	选择装备 {PAD_DPADD}
+PC/Controls/AzraelDPADU	PC/Controls		Detective Mode {PAD_DPADU}	侦探模式 {PAD_DPADU}
+PC/Controls/AzraelL	PC/Controls		Move {PAD_LEFTSTICK}	移动 {PAD_LEFTSTICK}
+PC/Controls/AzraelL2	PC/Controls		Aim Gadget {LabelHold} / Quickfire Batarang {LabelTap} {PAD_LT}	瞄准装备 {LabelHold} / 速射蝙蝠镖 {LabelTap} {PAD_LT}
+PC/Controls/AzraelMenu	PC/Controls		{PAD_START} Pause Menu	{PAD_START} 暂停菜单
+PC/Controls/AzraelOptions	PC/Controls		{PAD_START} Pause Menu	{PAD_START} 暂停菜单
+PC/Controls/AzraelR	PC/Controls		{PAD_RIGHTSTICK} Look Around	{PAD_RIGHTSTICK} 观察周围
+PC/Controls/AzraelR1	PC/Controls		{PAD_RB} Grapple	{PAD_RB} 抓钩
+PC/Controls/AzraelR2	PC/Controls		{PAD_RT} Crouch {LabelHold}	{PAD_RT} 蹲下 {LabelHold}
+PC/Controls/AzraelR3	PC/Controls		{PAD_RIGHTSTICK_CLICK} Zoom	{PAD_RIGHTSTICK_CLICK} 缩放
+PC/Controls/AzraelTouch	PC/Controls		{PAD_START} Pause Menu	{PAD_START} 暂停菜单
+PC/Controls/AzraelX	PC/Controls		{PAD_X} Strike	{PAD_X} 打击
+PC/Controls/AzraelY	PC/Controls		{PAD_Y} Counter	{PAD_Y} 反击
+PC/Controls/BatgirlA	PC/Controls		{PAD_A} Run {LabelHold}	{PAD_A} 奔跑 {LabelHold}
+PC/Controls/BatgirlB	PC/Controls		{PAD_B} Cape Stun	{PAD_B} 披风击晕
+PC/Controls/BatgirlComboA	PC/Controls		{PAD_LT} + {PAD_X} Quickfire Explosive Gel	{PAD_LT} + {PAD_X} 速射爆炸凝胶
+PC/Controls/BatgirlComboB	PC/Controls		{PAD_LT} + {PAD_Y} Quickfire Batclaw	{PAD_LT} + {PAD_Y} 速射蝙蝠爪
+PC/Controls/BatgirlComboC	PC/Controls		{PAD_LEFTSTICK} + {PAD_A}{PAD_A} Evade	{PAD_LEFTSTICK} + {PAD_A}{PAD_A} 闪避
+PC/Controls/BatgirlDPADD	PC/Controls		Gadget Select {PAD_DPADD}	选择装备 {PAD_DPADD}
+PC/Controls/BatgirlDPADU	PC/Controls		Detective Mode {PAD_DPADU}	侦探模式 {PAD_DPADU}
+PC/Controls/BatgirlL	PC/Controls		Move {PAD_LEFTSTICK}	移动 {PAD_LEFTSTICK}
+PC/Controls/BatgirlL1	PC/Controls		Dual Takedown / Switch Character {PAD_LB}	双人击倒 / 切换角色 {PAD_LB}
+PC/Controls/BatgirlL2	PC/Controls		Aim Gadget {LabelHold} / Quickfire Batarang {LabelTap} {PAD_LT}	瞄准装备 {LabelHold} / 速射蝙蝠镖 {LabelTap} {PAD_LT}
+PC/Controls/BatgirlMenu	PC/Controls		{PAD_START} Pause Menu	{PAD_START} 暂停菜单
+PC/Controls/BatgirlOptions	PC/Controls		{PAD_START} Pause Menu	{PAD_START} 暂停菜单
+PC/Controls/BatgirlR	PC/Controls		{PAD_RIGHTSTICK} Look Around	{PAD_RIGHTSTICK} 观察周围
+PC/Controls/BatgirlR1	PC/Controls		{PAD_RB} Grapple	{PAD_RB} 抓钩
+PC/Controls/BatgirlR2	PC/Controls		{PAD_RT} Crouch {LabelHold}	{PAD_RT} 蹲下 {LabelHold}
+PC/Controls/BatgirlR3	PC/Controls		{PAD_RIGHTSTICK_CLICK} Zoom	{PAD_RIGHTSTICK_CLICK} 缩放
+PC/Controls/BatgirlTouch	PC/Controls		{PAD_BACK} Show Map / Objectives	{PAD_BACK} 显示地图 / 目标
+PC/Controls/BatgirlView	PC/Controls		{PAD_BACK} Show Map / Objectives	{PAD_BACK} 显示地图 / 目标
+PC/Controls/BatgirlX	PC/Controls		{PAD_X} Strike	{PAD_X} 打击
+PC/Controls/BatgirlY	PC/Controls		{PAD_Y} Counter	{PAD_Y} 反击
+PC/Controls/BatmanA	PC/Controls		{PAD_A} Run {LabelHold}	{PAD_A} 奔跑 {LabelHold}
+PC/Controls/BatmanB	PC/Controls		{PAD_B} Cape Stun	{PAD_B} 披风击晕
+PC/Controls/BatmanComboA	PC/Controls		{PAD_LT} + {PAD_X} Quickfire Explosive Gel	{PAD_LT} + {PAD_X} 速射爆炸凝胶
+PC/Controls/BatmanComboB	PC/Controls		{PAD_LT} + {PAD_Y} Quickfire Batclaw	{PAD_LT} + {PAD_Y} 速射蝙蝠爪
+PC/Controls/BatmanComboC	PC/Controls		{PAD_LEFTSTICK} + {PAD_A}{PAD_A} Evade	{PAD_LEFTSTICK} + {PAD_A}{PAD_A} 闪避
+PC/Controls/BatmanDPADD	PC/Controls		Gadget Select {PAD_DPADD}	选择装备 {PAD_DPADD}
+PC/Controls/BatmanDPADL	PC/Controls		AR Challenges {PAD_DPADL}	AR挑战 {PAD_DPADL}
+PC/Controls/BatmanDPADR	PC/Controls		Mission Select {PAD_DPADR}	任务选择 {PAD_DPADR}
+PC/Controls/BatmanDPADU	PC/Controls		Detective Mode {LabelTap} / Scan Riddle {LabelHold} {PAD_DPADU}	侦探模式 {LabelTap} / 扫描谜语 {LabelHold} {PAD_DPADU}
+PC/Controls/BatmanL	PC/Controls		Move {PAD_LEFTSTICK}	移动 {PAD_LEFTSTICK}
+PC/Controls/BatmanL1	PC/Controls		Enter Batmobile / Call Batmobile {PAD_LB}	进入蝙蝠车 / 呼叫蝙蝠车 {PAD_LB}
+PC/Controls/BatmanL2	PC/Controls		Aim Gadget {LabelHold} / Quickfire Batarang {LabelTap} {PAD_LT}	瞄准装备 {LabelHold} / 速射蝙蝠镖 {LabelTap} {PAD_LT}
+PC/Controls/BatmanMenu	PC/Controls		{PAD_START} Pause Menu	{PAD_START} 暂停菜单
+PC/Controls/BatmanOptions	PC/Controls		{PAD_START} Pause Menu	{PAD_START} 暂停菜单
+PC/Controls/BatmanR	PC/Controls		{PAD_RIGHTSTICK} Look Around	{PAD_RIGHTSTICK} 观察周围
+PC/Controls/BatmanR1	PC/Controls		{PAD_RB} Grapple	{PAD_RB} 抓钩
+PC/Controls/BatmanR2	PC/Controls		{PAD_RT} Crouch {LabelHold}	{PAD_RT} 蹲下 {LabelHold}
+PC/Controls/BatmanR3	PC/Controls		{PAD_RIGHTSTICK_CLICK} Zoom	{PAD_RIGHTSTICK_CLICK} 缩放
+PC/Controls/BatmanTouch	PC/Controls		{PAD_BACK} WayneTech	{PAD_BACK} 韦恩科技
+PC/Controls/BatmanView	PC/Controls		WayneTech {PAD_BACK}	韦恩科技 {PAD_BACK}
+PC/Controls/BatmanX	PC/Controls		{PAD_X} Strike	{PAD_X} 打击
+PC/Controls/BatmanY	PC/Controls		{PAD_Y} Counter	{PAD_Y} 反击
+PC/Controls/BattleB	PC/Controls		{PAD_B} EMP	{PAD_B} 电磁脉冲
+PC/Controls/BattleComboC	PC/Controls		{PAD_LEFTSTICK} + {PAD_A} Dodge Thrusters	{PAD_LEFTSTICK} + {PAD_A} 闪避推进器
+PC/Controls/BattleDPADL	PC/Controls		AR Challenges {PAD_DPADL}	AR挑战 {PAD_DPADL}
+PC/Controls/BattleDPADR	PC/Controls		Mission Select {PAD_DPADR}	任务选择 {PAD_DPADR}
+PC/Controls/BattleDPADU	PC/Controls		Scan {PAD_DPADU}	扫描 {PAD_DPADU}
+PC/Controls/BattleL	PC/Controls		Move {PAD_LEFTSTICK}	移动 {PAD_LEFTSTICK}
+PC/Controls/BattleL1	PC/Controls		Exit Batmobile {PAD_LB}	离开蝙蝠车 {PAD_LB}
+PC/Controls/BattleL2	PC/Controls		Pursuit Mode {LabelRelease}{PAD_LT}	追击模式 {LabelRelease}{PAD_LT}
+PC/Controls/BattleL2_BMT	PC/Controls		Vulcan Gun {PAD_LT}	火神机枪 {PAD_LT}
+PC/Controls/BattleMenu	PC/Controls		{PAD_START} Pause Menu	{PAD_START} 暂停菜单
+PC/Controls/BattleOptions	PC/Controls		{PAD_START} Pause Menu	{PAD_START} 暂停菜单
+PC/Controls/BattleR	PC/Controls		{PAD_RIGHTSTICK} Look Around	{PAD_RIGHTSTICK} 观察周围
+PC/Controls/BattleR1	PC/Controls		{PAD_RB} Vulcan Gun	{PAD_RB} 火神机枪
+PC/Controls/BattleR1_BMT	PC/Controls		{PAD_RB} Toggle Pursuit Mode	{PAD_RB} 切换追击模式
+PC/Controls/BattleR2	PC/Controls		{PAD_RT} 60mm Cannon	{PAD_RT} 60毫米火炮
+PC/Controls/BattleR3	PC/Controls		{PAD_RIGHTSTICK_CLICK} Zoom	{PAD_RIGHTSTICK_CLICK} 缩放
+PC/Controls/BattleTouch	PC/Controls		{PAD_BACK} WayneTech	{PAD_BACK} 韦恩科技
+PC/Controls/BattleView	PC/Controls		WayneTech {PAD_BACK}	韦恩科技 {PAD_BACK}
+PC/Controls/BattleX	PC/Controls		{PAD_X} Missile Barrage	{PAD_X} 导弹齐射
+PC/Controls/BattleY	PC/Controls		{PAD_Y} Drone Virus	{PAD_Y} 无人机病毒
+PC/Controls/CatwomanA	PC/Controls		{PAD_A} Run {LabelHold}	{PAD_A} 奔跑 {LabelHold}
+PC/Controls/CatwomanB	PC/Controls		{PAD_B} Whip Stun	{PAD_B} 长鞭击晕
+PC/Controls/CatwomanComboA	PC/Controls		{PAD_LT} + {PAD_X} Quickfire Bolas	{PAD_LT} + {PAD_X} 速射流星索
+PC/Controls/CatwomanComboB	PC/Controls		{PAD_LT} + {PAD_B} Quickfire Caltrops	{PAD_LT} + {PAD_B} 速射地刺
+PC/Controls/CatwomanComboC	PC/Controls		{PAD_LEFTSTICK} + {PAD_A} {PAD_A} Evade	{PAD_LEFTSTICK} + {PAD_A} {PAD_A} 闪避
+PC/Controls/CatwomanDPADD	PC/Controls		Gadget Select {PAD_DPADD}	选择装备 {PAD_DPADD}
+PC/Controls/CatwomanDPADU	PC/Controls		Thief Vision {LabelTap}	盗贼视觉 {LabelTap}
+PC/Controls/CatwomanL	PC/Controls		Move {PAD_LEFTSTICK}	移动 {PAD_LEFTSTICK}
+PC/Controls/CatwomanL2	PC/Controls		Aim Gadget {LabelHold} / Quickfire Whip {LabelTap} {PAD_LT}	瞄准装备 {LabelHold} / 速射长鞭 {LabelTap} {PAD_LT}
+PC/Controls/CatwomanMenu	PC/Controls		{PAD_START} Pause Menu	{PAD_START} 暂停菜单
+PC/Controls/CatwomanR	PC/Controls		{PAD_RIGHTSTICK} Look Around	{PAD_RIGHTSTICK} 观察周围
+PC/Controls/CatwomanR1	PC/Controls		{PAD_RB} Pounce to Ceiling	{PAD_RB} 猛扑上天花板
+PC/Controls/CatwomanR2	PC/Controls		{PAD_RT} Crouch {LabelHold}	{PAD_RT} 蹲下 {LabelHold}
+PC/Controls/CatwomanR3	PC/Controls		{PAD_RIGHTSTICK_CLICK} Zoom	{PAD_RIGHTSTICK_CLICK} 缩放
+PC/Controls/CatwomanX	PC/Controls		{PAD_X} Strike	{PAD_X} 打击
+PC/Controls/CatwomanY	PC/Controls		{PAD_Y} Counter	{PAD_Y} 反击
+PC/Controls/ComboD	PC/Controls		{PAD_LT} + {PAD_B} {LabelHold} Quickfire Shield Bash	{PAD_LT} + {PAD_B} {LabelHold} 速射盾牌猛击
+PC/Controls/HarleyA	PC/Controls		{PAD_A} Run {LabelHold}	{PAD_A} 奔跑 {LabelHold}
+PC/Controls/HarleyB	PC/Controls		{PAD_B} Bat Stun	{PAD_B} 球棒击晕
+PC/Controls/HarleyComboA	PC/Controls		{PAD_LT} + {PAD_X} Quickfire Jack-in-the-box	{PAD_LT} + {PAD_X} 速射玩偶盒
+PC/Controls/HarleyComboC	PC/Controls		{PAD_LEFTSTICK} + {PAD_A}{PAD_A} Evade	{PAD_LEFTSTICK} + {PAD_A}{PAD_A} 闪避
+PC/Controls/HarleyDPADD	PC/Controls		Gadget Select {PAD_DPADD}	选择装备 {PAD_DPADD}
+PC/Controls/HarleyDPADU	PC/Controls		Psychosis Mode {PAD_DPADU}	精神病模式 {PAD_DPADU}
+PC/Controls/HarleyL	PC/Controls		Move {PAD_LEFTSTICK}	移动 {PAD_LEFTSTICK}
+PC/Controls/HarleyL1	PC/Controls		Activate Mayhem Mode {PAD_LB}	启动癫狂模式 {PAD_LB}
+PC/Controls/HarleyL2	PC/Controls		Aim Gadget {LabelHold} / Quickfire Snare Trap {LabelTap} {PAD_LT}	瞄准装备 {LabelHold} / 速射套索陷阱 {LabelTap} {PAD_LT}
+PC/Controls/HarleyMenu	PC/Controls		{PAD_START} Pause Menu	{PAD_START} 暂停菜单
+PC/Controls/HarleyOptions	PC/Controls		{PAD_START} Pause Menu	{PAD_START} 暂停菜单
+PC/Controls/HarleyR	PC/Controls		{PAD_RIGHTSTICK} Look Around	{PAD_RIGHTSTICK} 观察周围
+PC/Controls/HarleyR1	PC/Controls		{PAD_RB} Leap	{PAD_RB} 跳跃
+PC/Controls/HarleyR2	PC/Controls		{PAD_RT} Crouch {LabelHold}	{PAD_RT} 蹲下 {LabelHold}
+PC/Controls/HarleyR3	PC/Controls		{PAD_RIGHTSTICK_CLICK} Zoom	{PAD_RIGHTSTICK_CLICK} 缩放
+PC/Controls/HarleyX	PC/Controls		{PAD_X} Strike	{PAD_X} 打击
+PC/Controls/HarleyY	PC/Controls		{PAD_Y} Counter	{PAD_Y} 反击
+PC/Controls/Header	PC/Controls		CONTROLS	操作
+PC/Controls/NightwingA	PC/Controls		{PAD_A} Run {LabelHold}	{PAD_A} 奔跑 {LabelHold}
+PC/Controls/NightwingB	PC/Controls		{PAD_B} Stun	{PAD_B} 击晕
+PC/Controls/NightwingComboA	PC/Controls		{PAD_LT} + {PAD_X} Electrical Blast	{PAD_LT} + {PAD_X} 电流冲击
+PC/Controls/NightwingComboB	PC/Controls		{PAD_LT} + {PAD_Y} Batclaw	{PAD_LT} + {PAD_Y} 蝙蝠爪
+PC/Controls/NightwingComboC	PC/Controls		{PAD_LEFTSTICK} + {PAD_A} {PAD_A} Evade	{PAD_LEFTSTICK} + {PAD_A} {PAD_A} 闪避
+PC/Controls/NightwingDPADD	PC/Controls		Gadget Select {PAD_DPADD}	选择装备 {PAD_DPADD}
+PC/Controls/NightwingDPADU	PC/Controls		Detective Mode {LabelTap}	侦探模式 {LabelTap}
+PC/Controls/NightwingL	PC/Controls		Move {PAD_LEFTSTICK}	移动 {PAD_LEFTSTICK}
+PC/Controls/NightwingL2	PC/Controls		Aim Gadget {LabelHold} / Quickfire Escrima Stick {LabelTap} {PAD_LT}	瞄准装备 {LabelHold} / 速射短棍 {LabelTap} {PAD_LT}
+PC/Controls/NightwingOptions	PC/Controls		{PAD_START} Pause Menu	{PAD_START} 暂停菜单
+PC/Controls/NightwingR	PC/Controls		{PAD_RIGHTSTICK} Look Around	{PAD_RIGHTSTICK} 观察周围
+PC/Controls/NightwingR1	PC/Controls		{PAD_RB} Grapple	{PAD_RB} 抓钩
+PC/Controls/NightwingR2	PC/Controls		{PAD_RT} Crouch {LabelHold}	{PAD_RT} 蹲下 {LabelHold}
+PC/Controls/NightwingR3	PC/Controls		{PAD_RIGHTSTICK_CLICK} Zoom	{PAD_RIGHTSTICK_CLICK} 缩放
+PC/Controls/NightwingX	PC/Controls		{PAD_X} Strike	{PAD_X} 打击
+PC/Controls/NightwingY	PC/Controls		{PAD_Y} Counter	{PAD_Y} 反击
+PC/Controls/PageAzrael	PC/Controls		AZRAEL	死亡天使
+PC/Controls/PageBatgirl	PC/Controls		BATGIRL	蝙蝠女
+PC/Controls/PageBatman	PC/Controls		BATMAN	蝙蝠侠
+PC/Controls/PageBatmanAsAzrael	PC/Controls		BATMAN / AZRAEL	蝙蝠侠 / 死亡天使
+PC/Controls/PageBatmanAsCatwoman	PC/Controls		BATMAN / CATWOMAN	蝙蝠侠 / 猫女
+PC/Controls/PageBatmanAsNightwing	PC/Controls		BATMAN / NIGHTWING	蝙蝠侠 / 夜翼
+PC/Controls/PageBatmanAsRobin	PC/Controls		BATMAN / ROBIN	蝙蝠侠 / 罗宾
+PC/Controls/PageBattle	PC/Controls		BATMOBILE - BATTLE MODE	蝙蝠车 - 战斗模式
+PC/Controls/PageCatwoman	PC/Controls		CATWOMAN	猫女
+PC/Controls/PageHarley	PC/Controls		HARLEY QUINN	哈莉·奎茵
+PC/Controls/PageNightwing	PC/Controls		NIGHTWING	夜翼
+PC/Controls/PagePursuit	PC/Controls		BATMOBILE - PURSUIT MODE	蝙蝠车 - 追击模式
+PC/Controls/PageRedHood	PC/Controls		RED HOOD	红头罩
+PC/Controls/PageRobin	PC/Controls		ROBIN	罗宾
+PC/Controls/PS4	PC/Controls		DUALSHOCK&#174;4 wireless controller	DUALSHOCK&#174;4无线手柄
+PC/Controls/PursuitB	PC/Controls		{PAD_B} Tracker / Immobilizer	{PAD_B} 追踪器 / 瘫痪弹
+PC/Controls/PursuitComboA	PC/Controls		{PAD_LEFTSTICK} + {PAD_RT} + {PAD_X} Power Slide	{PAD_LEFTSTICK} + {PAD_RT} + {PAD_X} 动力滑移
+PC/Controls/PursuitComboB	PC/Controls		{PAD_A}{PAD_A} Eject Into Glide	{PAD_A}{PAD_A} 弹射并滑翔
+PC/Controls/PursuitComboC	PC/Controls		{PAD_LEFTSTICK}{PAD_A} Side Swipe	{PAD_LEFTSTICK}{PAD_A} 侧面撞击
+PC/Controls/PursuitDPADD_BMT	PC/Controls		Cycle View {PAD_DPADD}	切换视角 {PAD_DPADD}
+PC/Controls/PursuitDPADL	PC/Controls		AR Challenges {PAD_DPADL}	AR挑战 {PAD_DPADL}
+PC/Controls/PursuitDPADR	PC/Controls		Mission Select {PAD_DPADR}	任务选择 {PAD_DPADR}
+PC/Controls/PursuitL	PC/Controls		Steer {PAD_LEFTSTICK}	转向 {PAD_LEFTSTICK}
+PC/Controls/PursuitL1	PC/Controls		Exit Batmobile {PAD_LB}	离开蝙蝠车 {PAD_LB}
+PC/Controls/PursuitL2	PC/Controls		Battle Mode {LabelHold} {PAD_LT}	战斗模式 {LabelHold} {PAD_LT}
+PC/Controls/PursuitL2_BMT	PC/Controls		Reverse {PAD_LT}	倒车 {PAD_LT}
+PC/Controls/PursuitMenu	PC/Controls		{PAD_START} Pause Menu	{PAD_START} 暂停菜单
+PC/Controls/PursuitOptions	PC/Controls		{PAD_START} Pause Menu	{PAD_START} 暂停菜单
+PC/Controls/PursuitR	PC/Controls		{PAD_RIGHTSTICK} Look Around	{PAD_RIGHTSTICK} 观察周围
+PC/Controls/PursuitR1	PC/Controls		{PAD_RB} Cycle View	{PAD_RB} 切换视角
+PC/Controls/PursuitR1_BMT	PC/Controls		{PAD_RB} Toggle Battle Mode	{PAD_RB} 切换战斗模式
+PC/Controls/PursuitR2	PC/Controls		{PAD_RT} Accelerate	{PAD_RT} 加速
+PC/Controls/PursuitR3	PC/Controls		{PAD_RIGHTSTICK_CLICK} Look Behind	{PAD_RIGHTSTICK_CLICK} 向后看
+PC/Controls/PursuitTouch	PC/Controls		{PAD_BACK} WayneTech	{PAD_BACK} 韦恩科技
+PC/Controls/PursuitView	PC/Controls		WayneTech {PAD_BACK}	韦恩科技 {PAD_BACK}
+PC/Controls/PursuitX	PC/Controls		{PAD_X} Brake / Reverse	{PAD_X} 刹车 / 倒车
+PC/Controls/PursuitX_BMT	PC/Controls		{PAD_X} Brake	{PAD_X} 刹车
+PC/Controls/PursuitY	PC/Controls		{PAD_Y} Afterburner	{PAD_Y} 加力推进器
+PC/Controls/RedHoodA	PC/Controls		{PAD_A} Run {LabelHold}	{PAD_A} 奔跑 {LabelHold}
+PC/Controls/RedHoodB	PC/Controls		{PAD_B} Kick Stun	{PAD_B} 踢晕
+PC/Controls/RedHoodComboA	PC/Controls		{PAD_LT} + {PAD_B} Quickfire Flash Bang	{PAD_LT} + {PAD_B} 速射闪光弹
+PC/Controls/RedHoodComboB	PC/Controls		{PAD_LT} + {PAD_Y} Quickfire Zip Kick	{PAD_LT} + {PAD_Y} 速射飞索踢
+PC/Controls/RedHoodComboC	PC/Controls		{PAD_LEFTSTICK} + {PAD_A}{PAD_A} Evade	{PAD_LEFTSTICK} + {PAD_A}{PAD_A} 闪避
+PC/Controls/RedHoodDPADD	PC/Controls		Gadget Select {PAD_DPADD}	选择装备 {PAD_DPADD}
+PC/Controls/RedHoodDPADU	PC/Controls		Tactical Mode {PAD_DPADU}	战术模式 {PAD_DPADU}
+PC/Controls/RedHoodL	PC/Controls		Move {PAD_LEFTSTICK}	移动 {PAD_LEFTSTICK}
+PC/Controls/RedHoodL2	PC/Controls		Aim Gadget {LabelHold} / Quickfire Handguns {LabelTap} {PAD_LT}	瞄准装备 {LabelHold} / 速射手枪 {LabelTap} {PAD_LT}
+PC/Controls/RedHoodMenu	PC/Controls		{PAD_START} Pause Menu	{PAD_START} 暂停菜单
+PC/Controls/RedHoodOptions	PC/Controls		{PAD_START} Pause Menu	{PAD_START} 暂停菜单
+PC/Controls/RedHoodR	PC/Controls		{PAD_RIGHTSTICK} Look Around	{PAD_RIGHTSTICK} 观察周围
+PC/Controls/RedHoodR1	PC/Controls		{PAD_RB} Grapple	{PAD_RB} 抓钩
+PC/Controls/RedHoodR2	PC/Controls		{PAD_RT} Crouch {LabelHold}	{PAD_RT} 蹲下 {LabelHold}
+PC/Controls/RedHoodR3	PC/Controls		{PAD_RIGHTSTICK_CLICK} Zoom	{PAD_RIGHTSTICK_CLICK} 缩放
+PC/Controls/RedHoodX	PC/Controls		{PAD_X} Strike	{PAD_X} 打击
+PC/Controls/RedHoodY	PC/Controls		{PAD_Y} Counter	{PAD_Y} 反击
+PC/Controls/RobinA	PC/Controls		{PAD_A} Run {LabelHold}	{PAD_A} 奔跑 {LabelHold}
+PC/Controls/RobinB	PC/Controls		{PAD_B} Staff Stun	{PAD_B} 长棍击晕
+PC/Controls/RobinComboA	PC/Controls		{PAD_LT} + {PAD_X} Snap Flash	{PAD_LT} + {PAD_X} 闪光贴片
+PC/Controls/RobinComboB	PC/Controls		{PAD_LT} + {PAD_Y} Zip Kick	{PAD_LT} + {PAD_Y} 飞索踢
+PC/Controls/RobinComboC	PC/Controls		{PAD_LEFTSTICK} + {PAD_A}{PAD_A} Evade	{PAD_LEFTSTICK} + {PAD_A}{PAD_A} 闪避
+PC/Controls/RobinDPADD	PC/Controls		Gadget Select {PAD_DPADD}	选择装备 {PAD_DPADD}
+PC/Controls/RobinDPADU	PC/Controls		Detective Mode {LabelTap}	侦探模式 {LabelTap}
+PC/Controls/RobinL	PC/Controls		Move {PAD_LEFTSTICK}	移动 {PAD_LEFTSTICK}
+PC/Controls/RobinL2	PC/Controls		Aim Gadget {LabelHold} / Quickfire Shuriken {LabelTap} {PAD_LT}	瞄准装备 {LabelHold} / 速射手里剑 {LabelTap} {PAD_LT}
+PC/Controls/RobinMenu	PC/Controls		{PAD_START} Pause Menu	{PAD_START} 暂停菜单
+PC/Controls/RobinOptions	PC/Controls		{PAD_START} Pause Menu	{PAD_START} 暂停菜单
+PC/Controls/RobinR	PC/Controls		{PAD_RIGHTSTICK} Look Around	{PAD_RIGHTSTICK} 观察周围
+PC/Controls/RobinR1	PC/Controls		{PAD_RB} Grapple	{PAD_RB} 抓钩
+PC/Controls/RobinR2	PC/Controls		{PAD_RT} Crouch {LabelHold}	{PAD_RT} 蹲下 {LabelHold}
+PC/Controls/RobinR3	PC/Controls		{PAD_RIGHTSTICK_CLICK} Zoom	{PAD_RIGHTSTICK_CLICK} 缩放
+PC/Controls/RobinX	PC/Controls		{PAD_X} Strike	{PAD_X} 打击
+PC/Controls/RobinY	PC/Controls		{PAD_Y} Counter	{PAD_Y} 反击
+PC/Controls/XB1	PC/Controls		Xbox One&#174; Wireless Controller	Xbox One&#174;无线手柄
+PC/Device/A	PC/Device		Continue	继续
+PC/Device/B	PC/Device		Choose	选择
+PC/Error/1	PC/Error		A sign-in change occurred. You are now being returned to the title screen.	登录状态已更改。现在将返回标题画面。
+PC/Error/10	PC/Error		You have been disconnected due to a duplicate login. You are now being returned to the title screen.	由于重复登录，连接已断开。现在将返回标题画面。
+PC/Error/11	PC/Error		Invalid Steam user.	无效的Steam用户。
+PC/Error/15	PC/Error		New downloadable content is ready for use. You are now being returned to the title screen.	新的可下载内容已可使用。现在将返回标题画面。
+PC/Error/2	PC/Error		A sign-in change occurred. You are now being returned to the title screen.	登录状态已更改。现在将返回标题画面。
+PC/Error/3	PC/Error		A sign-in change occurred. You are now being returned to the title screen.	登录状态已更改。现在将返回标题画面。
+PC/Error/5	PC/Error		Connection to Steam has been dropped. Some areas of the game may be inaccessible.	与Steam的连接已断开。游戏的部分区域可能无法进入。
+PC/Error/6	PC/Error		No network connection!	没有网络连接！
+PC/Error/7	PC/Error		Steam service is temporarily unavailable.	Steam服务暂时不可用。
+PC/Error/8	PC/Error		An update is required before connection to Steam is possible.	需要先更新，才能连接到Steam。
+PC/Error/9	PC/Error		Steam Servers are too busy to handle the request.	Steam服务器繁忙，无法处理请求。
+PC/Error/CorruptDLC	PC/Error		Damaged downloadable content detected.Please download it again, or delete it.	检测到已损坏的可下载内容。请重新下载或将其删除。
+PC/Error/CorruptedDataWarning	PC/Error		The saved data has been restored due to partial data corruption.\nSome game progress may have been lost during restoration.	由于部分数据损坏，存档已被还原。\n还原过程中，部分游戏进度可能已丢失。
+PC/Error/CorruptHashedFile	PC/Error		File corruption detected in %s. Please verify the integrity of the game cache. The game will now exit.	检测到%s文件损坏。请验证游戏缓存的完整性。游戏即将退出。
+PC/Error/DLCHydra	PC/Error		This feature is unavailable at this time. Press {?UI_A} to access the Steam Store.	此功能目前不可用。按 {?UI_A} 访问Steam商店。
+PC/Error/DLCStore	PC/Error		Cannot connect to the Steam store at this time. Check your internet settings, or try again later.	目前无法连接到Steam商店。请检查网络设置，或稍后再试。
+PC/Error/DLCStoreLoggedOut	PC/Error		A sign-in change occurred. Cannot connect to the Steam store at this time.	登录状态已更改。目前无法连接到Steam商店。
+PC/Error/DLCStoreLostConnection	PC/Error		Cannot connect to the Steam store at this time. Check your internet settings, or try again later.	目前无法连接到Steam商店。请检查网络设置，或稍后再试。
+PC/Error/LiveProblem	PC/Error		Steam Issue	Steam问题
+PC/Error/NoLoginNoSave	PC/Error		You have not signed into a Steam Profile. Are you sure you wish to continue? If you do, you will not be able to save the game, or access any Steam game content.	你尚未登录Steam个人资料。确定要继续吗？如果继续，将无法保存游戏，也无法使用任何Steam游戏内容。
+PC/Keys/A	PC/Keys		A	A
+PC/Keys/Alt	PC/Keys		Alt	Alt
+PC/Keys/B	PC/Keys		B	B
+PC/Keys/Backspace	PC/Keys		Backspace	Backspace
+PC/Keys/C	PC/Keys		C	C
+PC/Keys/CapsLock	PC/Keys		Caps Lock	Caps Lock
+PC/Keys/Ctrl	PC/Keys		Ctrl	Ctrl
+PC/Keys/D	PC/Keys		D	D
+PC/Keys/Decimal	PC/Keys		Numeric keypad .	小键盘 .
+PC/Keys/Delete	PC/Keys		Delete	Delete
+PC/Keys/Divide	PC/Keys		Numeric keypad /	小键盘 /
+PC/Keys/Down	PC/Keys		Down	↓
+PC/Keys/E	PC/Keys		E	E
+PC/Keys/End	PC/Keys		End	End
+PC/Keys/Enter	PC/Keys		Enter	Enter
+PC/Keys/Escape	PC/Keys		Escape	Esc
+PC/Keys/F	PC/Keys		F	F
+PC/Keys/F1	PC/Keys		F1	F1
+PC/Keys/F10	PC/Keys		F10	F10
+PC/Keys/F11	PC/Keys		F11	F11
+PC/Keys/F12	PC/Keys		F12	F12
+PC/Keys/F2	PC/Keys		F2	F2
+PC/Keys/F3	PC/Keys		F3	F3
+PC/Keys/F4	PC/Keys		F4	F4
+PC/Keys/F5	PC/Keys		F5	F5
+PC/Keys/F6	PC/Keys		F6	F6
+PC/Keys/F7	PC/Keys		F7	F7
+PC/Keys/F8	PC/Keys		F8	F8
+PC/Keys/F9	PC/Keys		F9	F9
+PC/Keys/G	PC/Keys		G	G
+PC/Keys/H	PC/Keys		H	H
+PC/Keys/Home	PC/Keys		Home	Home
+PC/Keys/I	PC/Keys		I	I
+PC/Keys/Insert	PC/Keys		Insert	Insert
+PC/Keys/J	PC/Keys		J	J
+PC/Keys/K	PC/Keys		K	K
+PC/Keys/L	PC/Keys		L	L
+PC/Keys/Left	PC/Keys		Left	←
+PC/Keys/LeftAlt	PC/Keys		Left Alt	左Alt
+PC/Keys/LeftControl	PC/Keys		Left Control	左Ctrl
+PC/Keys/LeftMouseButton	PC/Keys		Left Mouse Button	鼠标左键
+PC/Keys/LeftShift	PC/Keys		Left Shift	左Shift
+PC/Keys/M	PC/Keys		M	M
+PC/Keys/MiddleMouseButton	PC/Keys		Middle Mouse Button	鼠标中键
+PC/Keys/Mouse	PC/Keys		Mouse	鼠标
+PC/Keys/Mouse_LR	PC/Keys		Mouse Left/Right	鼠标左右移动
+PC/Keys/MouseScrollDown	PC/Keys		Mouse Scroll Down	鼠标滚轮下
+PC/Keys/MouseScrollUp	PC/Keys		Mouse Scroll Up	鼠标滚轮上
+PC/Keys/N	PC/Keys		N	N
+PC/Keys/NumLock	PC/Keys		Num Lock	Num Lock
+PC/Keys/NumPadDiv	PC/Keys		Numeric keypad /	小键盘 /
+PC/Keys/NumPadEight	PC/Keys		Numeric keypad 8	小键盘 8
+PC/Keys/NumPadFive	PC/Keys		Numeric keypad 5	小键盘 5
+PC/Keys/NumPadFour	PC/Keys		Numeric keypad 4	小键盘 4
+PC/Keys/NumPadMul	PC/Keys		Numeric keypad *	小键盘 *
+PC/Keys/NumPadNine	PC/Keys		Numeric keypad 9	小键盘 9
+PC/Keys/NumPadOne	PC/Keys		Numeric keypad 1	小键盘 1
+PC/Keys/NumPadSeven	PC/Keys		Numeric keypad 7	小键盘 7
+PC/Keys/NumPadSix	PC/Keys		Numeric keypad 6	小键盘 6
+PC/Keys/NumPadThree	PC/Keys		Numeric keypad 3	小键盘 3
+PC/Keys/NumPadTwo	PC/Keys		Numeric keypad 2	小键盘 2
+PC/Keys/NumPadZero	PC/Keys		Numeric keypad 0	小键盘 0
+PC/Keys/O	PC/Keys		O	O
+PC/Keys/P	PC/Keys		P	P
+PC/Keys/PageDown	PC/Keys		Page Down	Page Down
+PC/Keys/PageUp	PC/Keys		Page Up	Page Up
+PC/Keys/Q	PC/Keys		Q	Q
+PC/Keys/Quote	PC/Keys		"“""”"	""""
+PC/Keys/R	PC/Keys		R	R
+PC/Keys/Right	PC/Keys		Right	→
+PC/Keys/RightAlt	PC/Keys		Right Alt	右Alt
+PC/Keys/RightControl	PC/Keys		Right Control	右Ctrl
+PC/Keys/RightMouseButton	PC/Keys		Right Mouse Button	鼠标右键
+PC/Keys/RightShift	PC/Keys		Right Shift	右Shift
+PC/Keys/S	PC/Keys		S	S
+PC/Keys/ScrollLock	PC/Keys		Scroll Lock	Scroll Lock
+PC/Keys/Shift	PC/Keys		Shift	Shift
+PC/Keys/SpaceBar	PC/Keys		Space Bar	空格
+PC/Keys/T	PC/Keys		T	T
+PC/Keys/Tab	PC/Keys		Tab	Tab
+PC/Keys/ThumbMouseButton	PC/Keys		Thumb Mouse Button 1	鼠标侧键1
+PC/Keys/ThumbMouseButton2	PC/Keys		Thumb Mouse Button 2	鼠标侧键2
+PC/Keys/U	PC/Keys		U	U
+PC/Keys/UNASSIGNED	PC/Keys		UNASSIGNED	未指定
+PC/Keys/Unbound	PC/Keys		Unassigned	未指定
+PC/Keys/Up	PC/Keys		Up	↑
+PC/Keys/V	PC/Keys		V	V
+PC/Keys/W	PC/Keys		W	W
+PC/Keys/X	PC/Keys		X	X
+PC/Keys/Y	PC/Keys		Y	Y
+PC/Keys/Z	PC/Keys		Z	Z
+PC/KeysShort/A	PC/KeysShort		A	A
+PC/KeysShort/Alt	PC/KeysShort		Alt	Alt
+PC/KeysShort/B	PC/KeysShort		B	B
+PC/KeysShort/Backspace	PC/KeysShort		Backspace	Backspace
+PC/KeysShort/C	PC/KeysShort		C	C
+PC/KeysShort/CapsLock	PC/KeysShort		CapsLock	CapsLock
+PC/KeysShort/Ctrl	PC/KeysShort		Ctrl	Ctrl
+PC/KeysShort/D	PC/KeysShort		D	D
+PC/KeysShort/Decimal	PC/KeysShort		Num.	小键盘.
+PC/KeysShort/Delete	PC/KeysShort		Del	Del
+PC/KeysShort/Down	PC/KeysShort		Down	↓
+PC/KeysShort/E	PC/KeysShort		E	E
+PC/KeysShort/End	PC/KeysShort		End	End
+PC/KeysShort/Enter	PC/KeysShort		Enter	Enter
+PC/KeysShort/Escape	PC/KeysShort		Esc	Esc
+PC/KeysShort/F	PC/KeysShort		F	F
+PC/KeysShort/F1	PC/KeysShort		F1	F1
+PC/KeysShort/F10	PC/KeysShort		F10	F10
+PC/KeysShort/F11	PC/KeysShort		F11	F11
+PC/KeysShort/F12	PC/KeysShort		F12	F12
+PC/KeysShort/F2	PC/KeysShort		F2	F2
+PC/KeysShort/F3	PC/KeysShort		F3	F3
+PC/KeysShort/F4	PC/KeysShort		F4	F4
+PC/KeysShort/F5	PC/KeysShort		F5	F5
+PC/KeysShort/F6	PC/KeysShort		F6	F6
+PC/KeysShort/F7	PC/KeysShort		F7	F7
+PC/KeysShort/F8	PC/KeysShort		F8	F8
+PC/KeysShort/F9	PC/KeysShort		F9	F9
+PC/KeysShort/G	PC/KeysShort		G	G
+PC/KeysShort/H	PC/KeysShort		H	H
+PC/KeysShort/Home	PC/KeysShort		Home	Home
+PC/KeysShort/I	PC/KeysShort		I	I
+PC/KeysShort/Insert	PC/KeysShort		Insert	Insert
+PC/KeysShort/J	PC/KeysShort		J	J
+PC/KeysShort/K	PC/KeysShort		K	K
+PC/KeysShort/L	PC/KeysShort		L	L
+PC/KeysShort/Left	PC/KeysShort		Left	←
+PC/KeysShort/LeftAlt	PC/KeysShort		LAlt	左Alt
+PC/KeysShort/LeftControl	PC/KeysShort		LCtrl	左Ctrl
+PC/KeysShort/LeftMouseButton	PC/KeysShort		_LMB	_LMB
+PC/KeysShort/LeftShift	PC/KeysShort		LShift	左Shift
+PC/KeysShort/M	PC/KeysShort		M	M
+PC/KeysShort/MiddleMouseButton	PC/KeysShort		_MMB	_MMB
+PC/KeysShort/Mouse	PC/KeysShort		_Mouse	_Mouse
+PC/KeysShort/Mouse_LR	PC/KeysShort		_Mouse_LR	_Mouse_LR
+PC/KeysShort/MouseScrollDown	PC/KeysShort		_Mouse_Wheel	_Mouse_Wheel
+PC/KeysShort/MouseScrollUp	PC/KeysShort		_Mouse_Wheel	_Mouse_Wheel
+PC/KeysShort/N	PC/KeysShort		N	N
+PC/KeysShort/NumLock	PC/KeysShort		Num Lock	Num Lock
+PC/KeysShort/NumPadDiv	PC/KeysShort		Num/	小键盘/
+PC/KeysShort/NumPadEight	PC/KeysShort		Num8	小键盘8
+PC/KeysShort/NumPadFive	PC/KeysShort		Num5	小键盘5
+PC/KeysShort/NumPadFour	PC/KeysShort		Num4	小键盘4
+PC/KeysShort/NumPadMul	PC/KeysShort		Num*	小键盘*
+PC/KeysShort/NumPadNine	PC/KeysShort		Num9	小键盘9
+PC/KeysShort/NumPadOne	PC/KeysShort		Num1	小键盘1
+PC/KeysShort/NumPadSeven	PC/KeysShort		Num7	小键盘7
+PC/KeysShort/NumPadSix	PC/KeysShort		Num6	小键盘6
+PC/KeysShort/NumPadThree	PC/KeysShort		Num3	小键盘3
+PC/KeysShort/NumPadTwo	PC/KeysShort		Num2	小键盘2
+PC/KeysShort/NumPadZero	PC/KeysShort		Num0	小键盘0
+PC/KeysShort/O	PC/KeysShort		O	O
+PC/KeysShort/P	PC/KeysShort		P	P
+PC/KeysShort/PageDown	PC/KeysShort		PgDn	PgDn
+PC/KeysShort/PageUp	PC/KeysShort		PgUp	PgUp
+PC/KeysShort/Q	PC/KeysShort		Q	Q
+PC/KeysShort/Quote	PC/KeysShort		"“""”"	""""
+PC/KeysShort/R	PC/KeysShort		R	R
+PC/KeysShort/Right	PC/KeysShort		Right	→
+PC/KeysShort/RightAlt	PC/KeysShort		RAlt	右Alt
+PC/KeysShort/RightControl	PC/KeysShort		RCtrl	右Ctrl
+PC/KeysShort/RightMouseButton	PC/KeysShort		_RMB	_RMB
+PC/KeysShort/RightShift	PC/KeysShort		RShift	右Shift
+PC/KeysShort/S	PC/KeysShort		S	S
+PC/KeysShort/ScrollLock	PC/KeysShort		ScrollLock	ScrollLock
+PC/KeysShort/Shift	PC/KeysShort		Shift	Shift
+PC/KeysShort/SpaceBar	PC/KeysShort		Space	空格
+PC/KeysShort/T	PC/KeysShort		T	T
+PC/KeysShort/Tab	PC/KeysShort		Tab	Tab
+PC/KeysShort/ThumbMouseButton	PC/KeysShort		Thumb Mouse Button 1	鼠标侧键1
+PC/KeysShort/ThumbMouseButton2	PC/KeysShort		Thumb Mouse Button 2	鼠标侧键2
+PC/KeysShort/U	PC/KeysShort		U	U
+PC/KeysShort/Unassigned	PC/KeysShort		Unassigned	未指定
+PC/KeysShort/Up	PC/KeysShort		Up	↑
+PC/KeysShort/V	PC/KeysShort		V	V
+PC/KeysShort/W	PC/KeysShort		W	W
+PC/KeysShort/X	PC/KeysShort		X	X
+PC/KeysShort/Y	PC/KeysShort		Y	Y
+PC/KeysShort/Z	PC/KeysShort		Z	Z
+PC/Prompt/DLCStore	PC/Prompt		LIVE Marketplace	LIVE市场
+PC/Prompt/SteamStore	PC/Prompt		Steam Store	Steam商店
+PC/Save/ContinueNoSave	PC/Save		Continue	继续
+PC/Save/ContinueWithoutSaving	PC/Save		Save failed! Do you wish to continue without saving?	保存失败！要在不保存的情况下继续吗？
+PC/Save/Outdated	PC/Save		This save data was created using a newer version of the game. Please install all relevant updates to continue using this save data.	此存档数据由更新版本的游戏创建。要继续使用此存档数据，请安装所有相关更新。
+PC/Save/RetrySave	PC/Save		Retry Saving	重试保存
+PC/Tags/Controller	PC/Tags		controller	手柄
+PC/Tags/Id	PC/Tags		Player Profile	玩家个人资料
+PC/Tags/LabelHold	PC/Tags		<FONT COLOR='#E87B00'>(Hold)</FONT>	<FONT COLOR='#E87B00'>(按住)</FONT>
+PC/Tags/LabelRelease	PC/Tags		<FONT COLOR='#E87B00'>(Release)</FONT>	<FONT COLOR='#E87B00'>(松开)</FONT>
+PC/Tags/LabelTap	PC/Tags		<FONT COLOR='#E87B00'>(Tap)</FONT>	<FONT COLOR='#E87B00'>(点按)</FONT>
+PC/Tags/Nickname	PC/Tags		STEAM USER	STEAM用户
+PC/Tags/System	PC/Tags		computer	电脑
+PC/UI/ArkhamStoryNoDataMsg	PC/UI		Additional story episodes will be available for purchase over the coming months. You can find these for purchase in the Store.	未来几个月将推出更多故事章节，可在商店中购买。
+PC/UI/BmLauncherInfo	PC/UI		To change controls and display settings, right click the game icon in the Games Explorer in Windows 7/Vista and select Launcher, or select Launcher from the Start menu in Windows XP.	要更改操作和显示设置，请在Windows 7/Vista的“游戏资源管理器”中右键单击游戏图标，选择“启动器”；或在Windows XP的开始菜单中选择“启动器”。
+PC/UI/ChallengeNeedsLoggedIn	PC/UI		You need to be signed into a Steam profile and connected to Steam to access the leaderboards. Scores will not be recorded on the leaderboards. Do you wish to proceed offline?	你需要登录Steam个人资料并连接到Steam，才能查看排行榜。成绩不会记录到排行榜上。要以离线状态继续吗？
+PC/UI/Controls1	PC/UI		NAVIGATION	移动
+PC/UI/Controls2	PC/UI		COMBAT	格斗
+PC/UI/Controls3	PC/UI		GADGET USAGE	使用装备
+PC/UI/Controls4	PC/UI		GADGET SELECTION	选择装备
+PC/UI/CorruptSave	PC/UI		The save is corrupt. Please delete it.	存档已损坏。请将其删除。
+PC/UI/DisplaynameLabel	PC/UI		STEAM USER	STEAM用户
+PC/UI/Exit	PC/UI		Are you sure you wish to exit to desktop? Any unsaved progress will be lost.	确定要退出到桌面吗？所有未保存的进度都将丢失。
+PC/UI/ExitToDesktopMsg	PC/UI		Are you sure you wish to exit to desktop?	确定要退出到桌面吗？
+PC/UI/GamePadTitle1	PC/UI		CONTROLS	操作
+PC/UI/GamePadTitle2A	PC/UI		XBOX360 CONTROLLER FOR WINDOWS	WINDOWS版XBOX360手柄
+PC/UI/GamePadTitle2B	PC/UI		SONY PLAYSTATION CONTROLLER	索尼PLAYSTATION手柄
+PC/UI/GoOnlineForStore	PC/UI		You must be signed into a Steam profile to access Steam content.	你必须登录Steam个人资料，才能访问Steam内容。
+PC/UI/GoOnlineTodoThis	PC/UI		You need to be signed into Steam to perform this action.	你需要登录Steam，才能执行此操作。
+PC/UI/InstallingMessage	PC/UI		Please wait while game data is installed.	正在安装游戏数据，请稍候。
+PC/UI/InstallingTitle	PC/UI		INSTALLING GAME DATA	正在安装游戏数据
+PC/UI/InsufficientDriverWarning	PC/UI		Warning! You appear to be running on an outdated video card driver. In order to achieve the best experience, please visit your GPU manufacturer’s website to obtain and install the latest driver. Please visit http://support.wbgames.com for more information.	警告！你的显卡驱动程序似乎已经过时。为获得最佳体验，请访问GPU制造商的网站，获取并安装最新的驱动程序。更多信息请访问 http://support.wbgames.com。
+PC/UI/InsufficientMemWarning	PC/UI		Warning! Your system appears to have %d GB of RAM. In order to achieve the best experience, Batman: Arkham Knight requires a minimum of %d  GB of RAM. Please visit http://support.wbgames.com for more information.	警告！你的系统内存似乎为%d GB。为获得最佳体验，《蝙蝠侠：阿卡姆骑士》至少需要%d GB内存。更多信息请访问 http://support.wbgames.com。
+PC/UI/Keyboard	PC/UI		Keyboard	键盘
+PC/UI/KeyboardAlt	PC/UI		Keyboard Alt.	键盘（备选）
+PC/UI/LeaderboardEmpty	PC/UI		Leaderboard is empty	排行榜为空
+PC/UI/LeaderboardFetch	PC/UI		Retrieving Leaderboard Results.	正在获取排行榜结果。
+PC/UI/LeaderboardFetchError	PC/UI		Failed to retrieve Leaderboard Results.	获取排行榜结果失败。
+PC/UI/LeaderboardNoResults	PC/UI		NO RESULTS	无结果
+PC/UI/LeaderboardNotOnline	PC/UI		You need to be connected to Steam to access the leaderboards.	你需要连接到Steam，才能查看排行榜。
+PC/UI/Marketplace	PC/UI		Steam Store	Steam商店
+PC/UI/ModifiedIniWarning	PC/UI		Warning! The system has detected one or more modified configuration files. This could lead to issues with performance, stability, or graphical corruption. Please visit http://support.wbgames.com/ for more information	警告！系统检测到一个或多个配置文件被修改过。这可能会导致性能或稳定性问题，或造成画面异常。更多信息请访问 http://support.wbgames.com/
+PC/UI/NeedFreespace	PC/UI		Insufficient free space to create a new save game.	可用空间不足，无法创建新的游戏存档。
+PC/UI/NewDLCInstalledMsg	PC/UI		New downloadable content is now installed and will become available in game the next time you return to the Main Menu.	新的可下载内容已安装，下次返回主菜单后即可在游戏中使用。
+PC/UI/NicknameLabel	PC/UI		STEAM USER	STEAM用户
+PC/UI/NoDLCPresent	PC/UI		New downloadable content available. Connect to Steam Store to download.	有新的可下载内容。请连接到Steam商店下载。
+PC/UI/NoDLCPresentSoon	PC/UI		Connect to Steam Store to download additional content.	连接到Steam商店，下载更多内容。
+PC/UI/NoSavingWithoutSteamClient	PC/UI		The Steam Client must be running for save functionality to be available… The Game will not save your progress to disc unless you restart the Game with the Steam Client running.	必须运行Steam客户端，才能使用保存功能……除非在Steam客户端运行时重新启动游戏，否则游戏不会将进度保存到磁盘。
+PC/UI/NoSteamStore	PC/UI		Unable to open the Steam Store. Please ensure that the Steam client is active and that the Steam Overlay is enabled.	无法打开Steam商店。请确认Steam客户端正在运行，并且已启用Steam界面。
+PC/UI/OnlineDisabled	PC/UI		Online service is disabled due to parental control restrictions.	由于家长控制限制，在线服务已停用。
+PC/UI/PhotoModeInfo	PC/UI		\n\n\nEnter Photo Mode to create your masterpiece.	\n\n\n进入拍照模式，创作你的杰作。
+PC/UI/PressStart	PC/UI		CLICK HERE TO START	点击此处开始
+PC/UI/SavingDesc	PC/UI		This game supports Autosave and this icon will appear whenever game data is being saved.\nPlease do not turn off your {System} while this icon is visible.	本游戏支持自动存档。保存游戏数据时会显示此图标。\n此图标显示时，请不要关闭{System}。
+PC/UI/ScanningDLC	PC/UI		Please wait a moment while Downloadable Content is made available for use…	正在准备可下载内容，请稍候……
+PC/UI/ScanningDLCTitle	PC/UI		Searching for Downloadable Content.	正在搜索可下载内容。
+PC/UI/SteamInitFailure	PC/UI		Unable to connect to an active Steam client. Please ensure that Steam is running.	无法连接到正在运行的Steam客户端。请确认Steam正在运行。
+PC/UI/SteamNotLoggedIn	PC/UI		You are not currently logged in to a Steam account.	你目前没有登录Steam账号。
+PC/UI/WBIDMustBeSignedIn	PC/UI		You need to be signed into a Steam profile and connected to the Steam service to access the WBID login.	你需要登录Steam个人资料并连接到Steam服务，才能登录WBID。
+VoiceRecog/Gadgets/BATARANG	VoiceRecog/Gadgets		Select Batarang	选择蝙蝠镖
+VoiceRecog/Gadgets/BATCLAW	VoiceRecog/Gadgets		Select Batclaw	选择蝙蝠爪
+VoiceRecog/Gadgets/EXPLOSIVEGEL	VoiceRecog/Gadgets		Select Explosive Gel	选择爆炸凝胶
+VoiceRecog/Gadgets/LINELAUNCHER	VoiceRecog/Gadgets		Select Line Launcher	选择绳索发射器
+VoiceRecog/General/BATMOBILE	VoiceRecog/General		Batmobile	蝙蝠车
+VoiceRecog/General/MOSTWANTEDUPDATE	VoiceRecog/General		Alfred give me an update	阿尔弗雷德，汇报最新情况
+VoiceRecog/General/OPENMAP	VoiceRecog/General		Open Map	打开地图
+VoiceRecog/General/PAUSEGAME	VoiceRecog/General		Pause Game	暂停游戏
+VoiceRecog/Test/TEST1	VoiceRecog/Test		Test one	测试1
+VoiceRecog/Test/TEST2	VoiceRecog/Test		Test two	测试2
+VoiceRecog/Test/TEST3	VoiceRecog/Test		Test three	测试3
+VoiceRecog/Test/TEST4	VoiceRecog/Test		Test four	测试4
+VoiceRecog/UI/BACK	VoiceRecog/UI		Back	返回
+VoiceRecog/UI/BATTLEMODETOGGLE	VoiceRecog/UI		Battle Mode Toggle	战斗模式切换
+VoiceRecog/UI/CAMERAASSIST	VoiceRecog/UI		Camera assist	镜头辅助
+VoiceRecog/UI/COMBATEASYMODE	VoiceRecog/UI		Easy Combat	简单战斗
+VoiceRecog/UI/DOWN	VoiceRecog/UI		Down	向下
+VoiceRecog/UI/GAMMA	VoiceRecog/UI		Brightness	亮度
+VoiceRecog/UI/HINTS	VoiceRecog/UI		Hints	提示
+VoiceRecog/UI/INVERTBATARANGGLIDE	VoiceRecog/UI		Invert batarang glide	反转蝙蝠镖滑翔
+VoiceRecog/UI/INVERTGLIDE	VoiceRecog/UI		Invert glide	反转滑翔
+VoiceRecog/UI/INVERTLOOK	VoiceRecog/UI		Invert look	反转视角
+VoiceRecog/UI/INVERTROTATION	VoiceRecog/UI		Invert rotation	反转旋转
+VoiceRecog/UI/LEFT	VoiceRecog/UI		Left	向左
+VoiceRecog/UI/OFF	VoiceRecog/UI		Off	关
+VoiceRecog/UI/ON	VoiceRecog/UI		On	开
+VoiceRecog/UI/OPTIONSAUDIO	VoiceRecog/UI		Audio Options	音频选项
+VoiceRecog/UI/OPTIONSCONTROLS	VoiceRecog/UI		Controls	操作
+VoiceRecog/UI/OPTIONSGAME	VoiceRecog/UI		Game Options	游戏选项
+VoiceRecog/UI/OPTIONSMOVESLIST	VoiceRecog/UI		Moves list	招式列表
+VoiceRecog/UI/OPTIONSRESUME	VoiceRecog/UI		Resume	继续
+VoiceRecog/UI/RIGHT	VoiceRecog/UI		Right	向右
+VoiceRecog/UI/SELECT	VoiceRecog/UI		Select	选择
+VoiceRecog/UI/SIXAXIS	VoiceRecog/UI		Six axis	六轴
+VoiceRecog/UI/SOUTHPAW	VoiceRecog/UI		South paw	左手模式
+VoiceRecog/UI/SUBTITLES	VoiceRecog/UI		Subtitles	字幕
+VoiceRecog/UI/UP	VoiceRecog/UI		Up	向上
+VoiceRecog/UI/VIBRATION	VoiceRecog/UI		Vibration	震动
+VoiceRecog/UI/VOLUMEDIALOGUE	VoiceRecog/UI		Dialogue volume	对白音量
+VoiceRecog/UI/VOLUMEMUSIC	VoiceRecog/UI		Music volume	音乐音量
+VoiceRecog/UI/VOLUMESFX	VoiceRecog/UI		Sfx volume	音效音量

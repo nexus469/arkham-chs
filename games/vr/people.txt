@@ -1,0 +1,20 @@
+# 阿卡姆 VR：全系列人物（../蝙蝠侠系列/人物.txt 的代号）各对到这一作的谁。代号 | 说话人 | 人物资料的节名 | 模型（没有） | 相关的章节文件。tools/publish.py 核对不漏不重
+batman | 蝙蝠侠 | Batman, Batman_2, Batman_3
+alfred | 阿尔弗雷德 | Alfred | | 02-wayne-manor, 03-batcave
+robin | 罗宾 | Robin | | 07-bird-cage
+nightwing | | Nightwing | | 04-dead-end
+jason-todd | 杰森·托德 | | | 06-shrapnel
+thomas-martha-wayne | 托马斯·韦恩, 玛莎·韦恩 | Thomas_Wayne, Martha_Wayne | | 01-origin
+joe-chill | 乔·齐尔 | Joe_Chill | | 01-origin
+vicki-vale | 维琪·维尔 | | | radio
+joker | 小丑 | Joker | | 06-shrapnel, 07-bird-cage, 08-reflections
+harley-quinn | | Harley_Quinn
+penguin | 企鹅人 | Penguin | | 05-tipping-point
+riddler | 谜语人 | | | riddler
+killer-croc | 杀手鳄 | Killer_Croc | | 07-bird-cage
+dr-mccarthy | 麦卡锡医生 | | | 06-shrapnel
+penguin-thugs | 企鹅人混混, 尚克斯 | Tommy_Benson, Frank_Ellerby | | 05-tipping-point
+gcpd-officers | 警员
+civilians | 亚历克斯·德雷舍尔
+computers | 蝙蝠电脑
+broadcasts | 主持人, 调度员, 疯人院广播, 未知声音

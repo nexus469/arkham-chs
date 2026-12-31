@@ -1,0 +1,5 @@
+# 哪些界面文字是右对齐的，断行走 ../../蝙蝠侠系列/right_align.py 的 right()；格式看那个文件开头。框宽、字号从界面文件读出
+开	故事包介绍	DLC\w+Story\.int	Story	(?i:description)	502	22	5
+开	死亡提示	.*	DeathTips	.*	275	18	12
+开	AR挑战说明	ARChallenges\.int	Details	\d+_Description	433	18	4
+开	读盘提示	.*	Load\w*Tips?	.*	325	18	6

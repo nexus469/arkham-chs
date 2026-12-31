@@ -1,0 +1,108 @@
+# 红头罩 DLC 喊话页的排法。黑面具手下有三个声音，同一场合的合在一起。没有整段对话
+cut dlc_rh_barks_
+= 红头罩与黑面具 | 每句独立，游戏在对应场合随机播放一句。
+== 红头罩的台词
+码头：击倒一人: char_rh_docks_takedown
+商场：开枪: char_rh_mall_shooting
+商场：击倒一人: char_rh_mall_takedown
+黑面具的办公室：开枪: char_rh_office_shooting
+黑面具的办公室：击倒一人: char_rh_office_takedown
+== 对战黑面具
+黑面具开枪时: bossbarks_blackmask_shooting
+红头罩嘲笑其枪法: bossbarks_rh_countershot
+= 黑面具手下：潜行时 | 每句独立，游戏在对应场合随机播放一句，相邻各句不构成对话。
+== 空闲时的自言自语
+红头罩出现前: pred_bmkth?_idle_rh_nospotted
+已经有人倒下: pred_bmkth?_nerv_idle_done_mandown
+落单者: pred_bmkth?_nerv_group_lone?
+仅剩一人: pred_bmkth?_taunt_lastman
+== 发现红头罩
+发现目标: pred_bmkth?_react_play_see_rh_first
+再次发现: pred_bmkth?_react_play_see_rh_2nd_loud
+位于地板格栅内: pred_bmkth?_react_play_see_rh_grate pred_bmkth?_react_play_seevententry
+交战开始: pred_bmkth?_attack
+悄然接近背后: pred_bmkth?_react_play_sneak_behind
+== 追击
+追赶: pred_bmkth?_react_play_startchase pred_bmkth?_react_play_startchase_lone pred_bmkth?_react_play_see_rh_chase pred_bmkth?_react_play_handoveratguardperim
+无人掌握其位置: pred_bmkth?_react_play_startchase_nosighting
+其使用抓钩离开: pred_bmkth?_react_play_seegrapple*
+追至门口停止: pred_bmkth?_react_play_stopatguardperim_door
+== 失去目标
+自制高点逃离: pred_bmkth?_react_play_playervantageescape_*
+守住该区域: pred_bmkth?_react_play_finishguardperim_*
+搜索: pred_bmkth?_taunt_search_redhood
+目标已离开: pred_bmkth?_nerv_litepredcalm
+== 烟雾
+发现烟雾: pred_bmkth?_react_play_smoke_post pred_bmkth?_react_play_smokeend_dismiss
+借烟雾逃离: pred_bmkth?_react_play_smokeend_escape
+灭火器: pred_bmkth?_react_play_smokeend_extinguisher_*
+== 听见异响
+被击中者: pred_bmkth?_react_noise_impact_thug pred_bmkth?_react_noise_impact_close
+远处同伴: pred_bmkth?_react_noise_impact_far pred_bmkth?_react_play_hear_unknown pred_bmkth?_react_play_noisy_takedown pred_bmkth?_react_play_hear_takedown_loud_conv
+旁人询问: pred_bmkth?_react_noise_impact_local_see_impact
+有人回答: pred_bmkth?_react_noise_b_local_*
+未发现目标: pred_bmkth?_react_noise_a_*
+== 反复受到干扰
+有物体落在附近: pred_bmkth?_react_noise_impact_initial pred_bmkth?_react_noise_mpact_repeat pred_bmkth?_react_noise_impact_search
+不予理会: pred_bmkth?_react_noise_impact_dismiss
+反复发生: pred_bmkth?_react_noise_repeat_*
+== 有人倒下
+发现有人倒下: pred_bmkth?_mandown_see_mandown
+检查倒地者伤势: pred_bmkth?_mandown_diagnose
+确认倒下: pred_bmkth?_mandown_rh_local_confirm_casualty
+再有一人倒下: pred_bmkth?_mandown_another_md
+放下被倒吊者: pred_bmkth?_mandown_manup
+被击倒的瞬间: pred_bmkth?_takedown
+== 苏醒之后
+判断为红头罩所为: pred_bmkth?_mandown_recover_redhood pred_bmkth?_mandown_recover_gen
+推测倒下原因: pred_bmkth?_mandown_recover_*
+== 愈发恐惧
+仅剩一人，强作镇定: pred_bmkth?_terror_laststand_loud_in pred_bmkth?_terror_laststand_loud_a pred_bmkth?_terror_laststand_loud_b pred_bmkth?_terror_laststand_loud_c
+== 互相提醒
+提醒保持队形: pred_bmkth?_nerv_remind_tactics_loud_buddy
+检查格栅、高处与脆弱墙体: pred_bmkth?_nerv_remind_tactics_loud_*
+== 商讨对策
+炸毁格栅: pred_bmkth?_nerv_adaptive_ai_grate
+检查平台边缘: pred_bmkth?_nerv_adaptive_ai_ledge
+摧毁制高点: pred_bmkth?_nerv_adaptive_ai_vantage_point
+投掷手榴弹: pred_bmkth?_react_play_grenade_*
+== 扫描
+收到信号: pred_bmkth?_react_play_surv_scan_signal_*
+锁定目标: pred_bmkth?_react_play_surv_scan_lock_loud pred_bmkth?_react_play_surv_scan_lock_returns_loud pred_bmkth?_react_play_surv_scan_lock_false_*
+扫描到目标位置: pred_bmkth?_react_play_surv_scan_ident_*
+信号中断: pred_bmkth?_react_play_surv_scan_lost_sig_loud pred_bmkth?_react_play_surv_scan_lock_return_lost
+== 装备与环境异常
+枪械卡壳: pred_bmkth?_react_play_gunjam
+修理装备: pred_bmkth?_react_env_fix_*
+地雷: pred_bmkth?_react_env_minedisabled
+炸药: pred_bmkth?_react_play_goomine_found pred_bmkth?_react_play_explosivepileexplode*
+墙体与地板被破坏: pred_bmkth?_react_env_missing_wall pred_bmkth?_react_env_missing_floor
+格栅被移除: pred_bmkth?_react_env_missing_grate*
+被困室内: pred_bmkth?_lockedin_* pred_bmkth?_react_env_locked_in_container_response
+警报突然响起: pred_bmkth?_nerv_startle_react_obj_light_alarm_1st
+== 听见虚假命令
+答应: pred_bmkth?_voicesynth_acknowledge_order
+检查后无异常: pred_bmkth?_voicesynth_all_clear
+== 获胜
+红头罩死亡: pred_bmkth?_react_play_playerdead
+= 黑面具手下：格斗时 | 每句独立，游戏在对应场合随机播放一句。
+== 发现红头罩到来
+确认是他: combat_bmkth?_its_rh
+旁人附和: combat_bmkth?_its_rh_response
+== 辱骂与威胁
+多人辱骂: combat_bmkth?_insult_group_grp_rh
+单人辱骂: combat_bmkth?_insult_lone_gen_rh
+仅剩一人: combat_bmkth?_lastman
+== 头目指挥
+包围: combat_bmkth?_leader_tactic_circle
+正面进攻: combat_bmkth?_leader_tactic_frontattack
+从背后进攻: combat_bmkth?_leader_tactic_rearattack
+命中目标: combat_bmkth?_leader_hit_rh
+遭其攻击: combat_bmkth?_leader_hit_by_rh
+== 交战时
+冲锋: combat_bmkth?_charge
+使用棍棒: combat_bmkth?_pipe_p_rh
+投掷物品: combat_bmkth?_throw_rh
+遭遇烟雾弹: combat_bmkth?_gas
+红头罩拔枪: combat_bmkth?_rh_draws_guns
+目睹同伴被红头罩射杀: combat_bmkth?_rh_shoots_thug

@@ -1,0 +1,228 @@
+id	scene	speaker	en	zh
+CH6_VV_BM_Comment_01	RADIO_SCAN/CH6_VV_BM_Comment	维琪·维尔	Hello? Gotham! I don't know if you can hear me. My news copter has been shot down. We've crashed down somewhere in Arkham City. We need help!	喂？哥谭！我不知道你们能不能听见。我的新闻直升机被击落了。我们坠落在阿卡姆之城里面。我们需要救援！
+CH6_VV_BM_Comment_02	RADIO_SCAN/CH6_VV_BM_Comment	维琪·维尔	I am now stuck on part of the old Gotham Freeway in what looks like a turf war between...	我现在被困在旧哥谭高速公路的一段上，这里好像正在抢地盘，双方是……
+CH6_VV_BM_Comment_03	RADIO_SCAN/CH6_VV_BM_Comment	维琪·维尔	What the hell was that!? Oh God! There are snipers! They're all around my position. I can see what look like inmates moving in on us. Please, if anyone can hear me, send help!	那是什么？！天哪！有狙击手！他们就在我周围。我看到好像有囚犯在向我们逼近。求求你们，如果有人能听见，请派人来救我们！
+CH6_VV_BM_Comment_04	RADIO_SCAN/CH6_VV_BM_Comment	维琪·维尔	This is Vicki Vale. I repeat this is Vicki Vale. If you can hear this, help me!	我是维琪·维尔。重复，我是维琪·维尔。如果你能听见，救救我！
+VV_Shoot_copter_01	SIDE_STORY/VV_Shoot_copter	维琪·维尔	My God, our mystery caller was correct. It looks like Batman himself is exiting the building.	天哪，我们那位神秘来电者说对了。看来是蝙蝠侠本人，正从大楼里出来。
+VV_Shoot_copter_02	SIDE_STORY/VV_Shoot_copter	小丑	Is he really? Hello, Gotham, it's me. I'm afraid Ms. Vale will soon be leaving the airwaves.	真的是他吗？你好，哥谭，是我。恐怕维尔小姐马上就要从电波里消失了。
+VV_Shoot_copter_04	SIDE_STORY/VV_Shoot_copter	小丑	We apologize for this interruption.	节目中断，敬请谅解。
+VV_Shoot_copter_05	SIDE_STORY/VV_Shoot_copter	维琪·维尔	We've been hit! We're going down! Mayday! Mayday! If anyone can hear me, we're--	我们被击中了！我们在往下掉！求救！求救！如果有人能听见，我们在——
+VV_Sniperchat2_a	SIDE_STORY/VV_Sniperchat2	囚犯3	I can't see her!	我看不见她！
+VV_Sniperchat2_b	SIDE_STORY/VV_Sniperchat2	囚犯10	Look harder. Joker wants the reporter dead.	看仔细点。小丑要那个记者死。
+VV_Sniperchat2_c	SIDE_STORY/VV_Sniperchat2	囚犯3	Yeah, OK. I'm trying. I just can't get a clear shot.	知道了，知道了。我在找。我就是没有好的射击角度。
+VV_Sniperchat2_d	SIDE_STORY/VV_Sniperchat2	囚犯10	Just keep pointing your gun over where she was. She'll stick her pretty little head out sooner or later, and when she does, blow it off.	枪口一直对准她刚才待的地方就行。她早晚会把她那颗漂亮的小脑袋伸出来，等她一伸，就给我轰掉。
+VV_Sniperchat3_1	SIDE_STORY/VV_Sniperchat3	囚犯3	This bitch is mine.	这贱人归我了。
+VV_Sniperchat3_2	SIDE_STORY/VV_Sniperchat3	囚犯8	Don't speak too soon. Joker will be pissed if you screw this up.	别说得太早。你要是搞砸了，小丑会发火的。
+VV_Sniperchat3_3	SIDE_STORY/VV_Sniperchat3	囚犯3	What are you talking about. No way am I going to miss a shot at putting a bullet through that annoying reporter's face.	你说什么呢。能往那个烦人记者的脸上送颗子弹，这种机会我怎么可能打偏。
+VV_pre_rescue_snipers_1	SIDE_STORY/VV_pre_rescue_snipers	维琪·维尔	No offense, Batman, but in case you hadn't noticed, there are people shooting at us.	我无意冒犯，蝙蝠侠，不过你可能没注意到，有人在朝我们开枪。
+VV_pre_rescue_snipers_2	SIDE_STORY/VV_pre_rescue_snipers	蝙蝠侠	Really? I hadn't noticed. Stay here. Now that I know you're safe, I can take my time with the snipers.	是吗？我还真没注意到。待在这儿。既然知道你没事，我就可以慢慢对付那些狙击手了。
+VV_saved_conv_02	SIDE_STORY/VV_saved_conv	蝙蝠侠	You should be safe here for now. Stay here and keep out of sight.	你在这儿暂时应该安全。待在这儿，别让人看见。
+VV_saved_conv_03	SIDE_STORY/VV_saved_conv	维琪·维尔	Any chance I could get an exclusive? Care to tell Gotham what's going on with your face?	能给我个独家采访吗？愿不愿意告诉哥谭，你的脸是怎么回事？
+VV_saved_conv_04	SIDE_STORY/VV_saved_conv	蝙蝠侠	No.	不行。
+VV_saved_conv_05	SIDE_STORY/VV_saved_conv	蝙蝠侠	Stay there and be quiet.	待在那儿，别说话。
+VV_saved_conv_06	SIDE_STORY/VV_saved_conv	小丑	Now, that's no way to talk to the nice reporter lady, Bats.	哎，跟这位好心的记者小姐，可不能这么说话啊，蝙蝠仔。
+VV_saved_conv_07	SIDE_STORY/VV_saved_conv	蝙蝠侠	What do you want?	你想怎么样？
+VV_saved_conv_08	SIDE_STORY/VV_saved_conv	维琪·维尔	Who are you talking to?	你在跟谁说话？
+VV_saved_conv_09	SIDE_STORY/VV_saved_conv	小丑	Now see what you've done? The poor woman's all confused. Hardly surprising, I suppose. I mean, she's just been in a terrible accident.	看你干的好事。可怜的女人都糊涂了。也难怪。毕竟，她刚遭遇了一场可怕的事故。
+VV_saved_conv_10	SIDE_STORY/VV_saved_conv	蝙蝠侠	That you caused.	是你造成的。
+VV_saved_conv_11	SIDE_STORY/VV_saved_conv	小丑	How dare you! I've never been so... oh what the hell? Yes, OK, it was me. I just needed a little time to guarantee that Harley got back to me with my delicious cure and, if you're a good boy, I may even save a little for you. It's unlikely, I know, but, I'm really your last hope now, aren't I?	你竟敢这么说！我从来没受过这种……哦，管他呢。好吧，没错，是我干的。我只是需要一点时间，保证哈莉能把我那美味的解药带回来，你要是个乖孩子，我没准还会给你留一点。我知道，不大可能，不过，我现在真是你最后的希望了，不是吗？
+VV_post_rescued_big_speech_01	SIDE_STORY/VV_post_rescued_big_speech	维琪·维尔	Well, Gotham. It appears I am safe, for now.	好了，哥谭。看来我安全了，至少暂时是。
+VV_post_rescued_big_speech_02	SIDE_STORY/VV_post_rescued_big_speech	维琪·维尔	I've just been rescued by Batman. He saved me from what felt like certain death at the hands of snipers, all working for the Joker.	蝙蝠侠刚刚救了我。那些狙击手全是小丑的手下，我本以为自己必死无疑，是他救了我。
+VV_post_rescued_big_speech_03	SIDE_STORY/VV_post_rescued_big_speech	维琪·维尔	How did the Joker's crew get their hands on sniper rifles in a maximum security prison? That, Gotham, is a question I intend to put to Professor Strange if I ever get out of here.	在最高戒备的监狱里，小丑的手下是怎么弄到狙击步枪的？哥谭，要是我还能离开这里，我打算拿这个问题去问问斯特兰奇教授。
+VV_post_rescued_big_speech_06	SIDE_STORY/VV_post_rescued_big_speech	维琪·维尔	I have to say that I have been shocked at the conditions on the ground in this so-called prison facility.	我必须说，这座所谓监狱里的实际状况，让我震惊。
+VV_post_rescued_big_speech_07	SIDE_STORY/VV_post_rescued_big_speech	维琪·维尔	So far tonight I have witnessed armed gang members running wild, murder and mutilation on the streets, and a complete lack of authority.	今晚到目前为止，我目睹了持枪的帮派分子横行无忌，街头的凶杀和残害，而管理者完全不见踪影。
+VV_post_rescued_big_speech_08	SIDE_STORY/VV_post_rescued_big_speech	维琪·维尔	We were told that Arkham City is good for Gotham. If that's true, maybe that good comes at a price we shouldn't have to pay.	我们听说，阿卡姆之城对哥谭有好处。如果真是这样，也许这好处的代价，是我们不该付出的。
+VV_post_rescued_big_speech_09	SIDE_STORY/VV_post_rescued_big_speech	维琪·维尔	This is Vicki Vale, talking to you live and hoping she'll stay that way, in Arkham City.	我是维琪·维尔，在阿卡姆之城活着为您做现场报道，也希望能一直活下去。
+CH6_SteelMill_noentry_01	CHAR_JOKER/CH6_SteelMill_noentry	小丑	Hey, Bats, it's me. While you were saving Ms. Vale, I took the liberty of beefing up security at my Steel Mill.	嘿，蝙蝠仔，是我。你去救维尔小姐的时候，我自作主张，加强了我钢铁厂的安保。
+CH6_SteelMill_noentry_02	CHAR_JOKER/CH6_SteelMill_noentry	小丑	I'm sorry to have to break it to you, but I don't think that even you will be able to get in here.	很抱歉由我来告诉你这个坏消息，不过我看，这回连你也进不来了。
+CH6_SteelMill_noentry_03	CHAR_JOKER/CH6_SteelMill_noentry	小丑	Oh, this is getting too emotional. I can barely bring myself to think of you dying out there. I keep thinking of you lying dead in the snow. It's the only thing that brings a smile to my face.	哦，我太激动了。我简直不忍心去想，你会死在外面。我老是想着你死在雪地里的样子。只有想到这个，我脸上才会有笑容。
+CH6_Thug_elevator_conversation_01	STEEL_C3/CH6_Thug_elevator_conversation	囚犯1	How the hell are we going to find Harley stuck in this elevator?	咱们困在这电梯里，上哪儿去找哈莉啊？
+CH6_Thug_elevator_conversation_02	STEEL_C3/CH6_Thug_elevator_conversation	囚犯8	I thought she went off to get something from Freeze.	我还以为她去急冻人那儿拿东西了。
+CH6_Thug_elevator_conversation_03	STEEL_C3/CH6_Thug_elevator_conversation	囚犯1	She did. Then she came back.	她是去了。后来又回来了。
+CH6_Thug_elevator_conversation_04	STEEL_C3/CH6_Thug_elevator_conversation	囚犯8	Then why are we searching for her?	那咱们干吗还要找她？
+CH6_Thug_elevator_conversation_05	STEEL_C3/CH6_Thug_elevator_conversation	囚犯1	She probably just got lost. You know what she's like. Still, at least J's looking better.	她大概是迷路了吧。你也知道她那个人。不过，至少小丑看着好多了。
+CH6_Thug_elevator_conversation_06	STEEL_C3/CH6_Thug_elevator_conversation	囚犯8	Yeah, man. For weeks he's been locked up in that little room, killing all the doctors who can't fix him, and then suddenly he's all good.	是啊，伙计。好几个星期，他都关在那小屋里，治不好他的医生全让他杀了，结果突然之间就好了。
+CH6_Thug_elevator_conversation_07	STEEL_C3/CH6_Thug_elevator_conversation	囚犯1	Jimmy said he just saw him heading out somewhere.	吉米说，刚看见他出门去什么地方了。
+CH6_Thug_elevator_conversation_08	STEEL_C3/CH6_Thug_elevator_conversation	囚犯8	Jimmy's full of crap. I just saw him over in the Funhouse.	吉米净扯淡。我刚才还在欢乐屋那边看见他呢。
+CH6_Thug_elevator_conversation_09	STEEL_C3/CH6_Thug_elevator_conversation	囚犯1	Really? Weird. Guess Jimmy needs to stop drinking that stuff he found down in the storage rooms. It must be screwin' with his head.	真的？怪了。看来吉米不能再喝他从储藏室里翻出来的那玩意儿了。准是把脑子喝坏了。
+STEEL_A1.CH6_Thug_intro/CH6_Thug_intro_01	STEEL_A1/CH6_Thug_intro	囚犯1	"And then she said, ""Not even with yours""."	然后她说：“就算用你的也不行。”
+CH6_Thug_intro_01-2	STEEL_A1/CH6_Thug_intro	囚犯1	And I did what he said. Man, you shoulda seen his face.	我就照他说的做了。天哪，你真该看看他那张脸。
+STEEL_A1.CH6_Thug_intro/CH6_Thug_intro_02	STEEL_A1/CH6_Thug_intro	囚犯2	That's funny, man.	笑死人了，伙计。
+STEEL_A1.CH6_Thug_intro/CH6_Thug_intro_03	STEEL_A1/CH6_Thug_intro	囚犯3	And then what? Did she do it?	后来呢？她答应了吗？
+STEEL_A1.CH6_Thug_intro/CH6_Thug_intro_04	STEEL_A1/CH6_Thug_intro	囚犯1	Course she did! I mean look at me, I'm gorgeous!	她当然答应了！你看看我，多帅啊！
+STEEL_A1.CH6_Thug_intro/CH6_Thug_intro_05	STEEL_A1/CH6_Thug_intro	囚犯2	So what's the deal with J? He looks better, right?	小丑到底怎么样了？他看着好多了，对吧？
+STEEL_A1.CH6_Thug_intro/CH6_Thug_intro_06	STEEL_A1/CH6_Thug_intro	囚犯3	It's a freakin' miracle. Yesterday he looked like crap, today... The real Joker's back.	真他妈是奇迹。昨天他还半死不活的，今天……真正的小丑回来了。
+STEEL_A1.CH6_Thug_intro/CH6_Thug_intro_07	STEEL_A1/CH6_Thug_intro	囚犯1	Thank God, man. I mean, who the hell wants Harley in charge? Between you and me, she's nuttier than he is.	谢天谢地，伙计。说真的，谁想让哈莉说了算啊？这话就咱俩说，她比小丑还疯。
+STEEL_A1.CH6_Thug_intro/CH6_Thug_intro_08	STEEL_A1/CH6_Thug_intro	囚犯2	Oh, Mister J, please hurt me some more.	哦，J先生，求求你，再多弄疼我一点嘛。
+STEEL_A1.CH6_Thug_intro/CH6_Thug_intro_09	STEEL_A1/CH6_Thug_intro	囚犯1	OK, my dear. Why don't you go and fight Batman while I make a daring escape...	好的，亲爱的。不如你去跟蝙蝠侠打，我来个惊险大逃亡……
+STEEL_A1.CH6_Thug_intro/CH6_Thug_intro_10	STEEL_A1/CH6_Thug_intro	囚犯3	You guys better hope she didn't hear that. Enough screwin' around. Get these mines spread out.	你们俩最好祈祷她没听见。别瞎闹了。把这些地雷布开。
+CH6_harley_gag1_01	STEEL_C2/CH6_harley_gag1	哈莉·奎茵	Well look who it is. What do you want, B-man? Come to stick the knife in some more? Well go on then, I don't care. I'm not telling you nothin'! I'm not even going to tell you about the crap Joker took from Freeze and locked up in the boiler room.	哟，瞧瞧这是谁。你想怎么样，蝙蝠佬？又来补一刀？行啊，来吧，我才不在乎。我什么都不会告诉你！小丑从急冻人那儿拿来的东西，锁在锅炉房里，这事我更不会告诉你。
+STEEL_B1.CH6_Thug_intro/CH6_Thug_intro_01	STEEL_B1/CH6_Thug_intro	囚犯3	You heard all that Protocol Ten bull that Strange has been spouting?	斯特兰奇一直在说的那套十号协议的鬼话，你们都听见了吧？
+STEEL_B1.CH6_Thug_intro/CH6_Thug_intro_02	STEEL_B1/CH6_Thug_intro	囚犯2	What the hell is his problem? Didn't he give us these guns in the first place?	他到底有什么毛病？这些枪当初不就是他给咱们的吗？
+STEEL_B1.CH6_Thug_intro/CH6_Thug_intro_03	STEEL_B1/CH6_Thug_intro	囚犯4	Yeah. I thought he wanted the Joker to win.	对啊。我还以为他想让小丑赢呢。
+STEEL_B1.CH6_Thug_intro/CH6_Thug_intro_04	STEEL_B1/CH6_Thug_intro	囚犯3	Me too, but, don't you think that's kind of crazy? Who spends billions of dollars building a prison and then gives everyone guns?	我也是，可你们不觉得这有点疯狂吗？谁会花几十亿建座监狱，然后给每个人发枪啊？
+STEEL_B1.CH6_Thug_intro/CH6_Thug_intro_05	STEEL_B1/CH6_Thug_intro	囚犯2	You got a point. Hey you weren't at the asylum, were you?	你说得有道理。嘿，你没在疯人院待过，对吧？
+STEEL_B1.CH6_Thug_intro/CH6_Thug_intro_07	STEEL_B1/CH6_Thug_intro	囚犯2	Well I was, man. Old Sharpie was weird too. Just like Strange.	我可待过，伙计。老夏普也怪得很。跟斯特兰奇一个样。
+STEEL_B1.CH6_Thug_intro/CH6_Thug_intro_08	STEEL_B1/CH6_Thug_intro	囚犯3	Yeah, I heard a bunch of patients died under his supervision.	是啊，我听说在他手底下死了一大批病人。
+STEEL_B1.CH6_Thug_intro/CH6_Thug_intro_09	STEEL_B1/CH6_Thug_intro	囚犯4	You shouldn't listen to gossip man. No way is Quincy some kind of avenging psychiatric angel. Have you seen him? He looks like an idiot.	别听那些闲话，伙计。昆西才不可能是什么专治疯子的复仇天使。你见过他没有？他看着就是个白痴。
+STEEL_B1.CH6_Thug_intro/CH6_Thug_intro_10	STEEL_B1/CH6_Thug_intro	囚犯2	Sure, he's an idiot. But he convinced an entire city to build this place, didn't he? And he hired Strange who gave us military grade weapons.	没错，他是个白痴。可他说服了整座城市来建这地方，不是吗？他还请来了斯特兰奇，给了咱们军用级的武器。
+CH6_Thug_intro_11	STEEL_B1/CH6_Thug_intro	囚犯4	So what are you saying?	那你到底想说什么？
+CH6_Thug_intro_12	STEEL_B1/CH6_Thug_intro	囚犯2	I'm saying I didn't trust Sharp, I don't trust Strange and I don't like this. Not one bit.	我想说，我以前就信不过夏普，现在也信不过斯特兰奇，我不喜欢这样。一点都不喜欢。
+TVMOVIE/CH6_SM_C4_Joker_well/01	TVMOVIE/CH6_SM_C4_Joker_well	小丑	Good evening, troops. This is General J with a quick update on what's going on down here in Arkham City.	晚上好，弟兄们。我是J将军，来给你们快速通报一下，阿卡姆之城这边的情况。
+TVMOVIE/CH6_SM_C4_Joker_well/02	TVMOVIE/CH6_SM_C4_Joker_well	小丑	As you can see, I'm looking much better. In fact... I think I'm looking better than ever.	你们也看见了，我气色好多了。其实……我觉得我从来没这么好看过。
+TVMOVIE/CH6_SM_C4_Joker_well/03	TVMOVIE/CH6_SM_C4_Joker_well	小丑	"I can hear you all now: ""How did this happen?"" ""Can I get me some of that crazy cure?"" ""I want answers, damn it! Now!"""	我都听得见你们在说什么：“怎么会变成这样？”“那种神奇的解药，能不能也给我来点？”“我要答案，该死的！现在就要！”
+TVMOVIE/CH6_SM_C4_Joker_well/04	TVMOVIE/CH6_SM_C4_Joker_well	小丑	Well, here's the thing. Answers don't give you everlasting satisfaction. Sometimes you need to brace yourself for disappointment. Think about it. Imagine your favorite TV show. You've been through it all. The ups, the downs, the crazy coincidences, and then: Bang! They tell you what it's all about.	嗯，是这么回事。答案没法让人永远满意。有时候，你得做好失望的准备。想想看。想想你最喜欢的电视剧。你一路跟着看过来。起起落落，还有那些离谱的巧合，然后：砰！他们告诉你，到底是怎么回事。
+TVMOVIE/CH6_SM_C4_Joker_well/05	TVMOVIE/CH6_SM_C4_Joker_well	小丑	Would you be happy? Does it make sense? How come it all ended in a church?	你会高兴吗？说得通吗？怎么最后全都到教堂里去了？
+TVMOVIE/CH6_SM_C4_Joker_well/06	TVMOVIE/CH6_SM_C4_Joker_well	小丑	You guys just need to know one simple thing. I'm back. Back for good.	你们只需要知道一件简单的事。我回来了。这次回来就不走了。
+TVMOVIE/CH6_SM_C4_Joker_well/07	TVMOVIE/CH6_SM_C4_Joker_well	小丑	Now arm yourselves, boys. We've got a prison break to plan. No hostages. No surrender. Oh, I know. It sounds like suicide, but listen.	现在，拿起武器，弟兄们。咱们要策划越狱了。不留人质。绝不投降。哦，我知道。听着像去送死，不过听我说。
+TVMOVIE/CH6_SM_C4_Joker_well/08	TVMOVIE/CH6_SM_C4_Joker_well	小丑	Whatever happens.	不管发生什么。
+TVMOVIE/CH6_SM_C4_Joker_well/09	TVMOVIE/CH6_SM_C4_Joker_well	小丑	I'll be right behind you.	我都会在你们身后。
+STEEL_C4.CH6_Thug_intro/CH6_Thug_intro_05	STEEL_C4/CH6_Thug_intro	囚犯5	Whatever. You know anything about Protocol Ten? Sounds scary.	随便吧。你知道十号协议是什么吗？听着挺吓人的。
+STEEL_C4.CH6_Thug_intro/CH6_Thug_intro_06	STEEL_C4/CH6_Thug_intro	囚犯4	Yeah, I was on the phone with professor Strange yesterday and he told me what it is.	知道，昨天我跟斯特兰奇教授通电话，他告诉我了。
+STEEL_C4.CH6_Thug_intro/CH6_Thug_intro_07	STEEL_C4/CH6_Thug_intro	囚犯5	Really? What is it?	真的？是什么？
+STEEL_C4.CH6_Thug_intro/CH6_Thug_intro_08	STEEL_C4/CH6_Thug_intro	囚犯4	You as stupid as you look? Why would I be calling the guy who runs this place?	你人跟长相一样蠢吗？我怎么可能给管这地方的人打电话？
+STEEL_C4.CH6_Thug_intro/CH6_Thug_intro_09	STEEL_C4/CH6_Thug_intro	囚犯5	I thought he called you?	我还以为是他打给你的呢？
+STEEL_C4.CH6_Thug_intro/CH6_Thug_intro_10	STEEL_C4/CH6_Thug_intro	囚犯4	Don't talk to me. Just stand still and try not to fall over. Understand?	别跟我说话。老实站着，别摔倒就行。懂吗？
+CH6_Thug_intro_Joker_chat_01	STEEL_C4/CH6_Thug_intro_Joker_chat	囚犯1	Did you see the Joker just now?	你刚才看见小丑没有？
+CH6_Thug_intro_Joker_chat_02	STEEL_C4/CH6_Thug_intro_Joker_chat	囚犯2	Yeah, he looked OK, didn't he?	看见了，他看着挺好的，对吧？
+CH6_Thug_intro_Joker_chat_03	STEEL_C4/CH6_Thug_intro_Joker_chat	囚犯1	Yeah. How the hell did that happen? I saw him yesterday and he looked like poisoned crap. Today? All good.	是啊。到底怎么回事？我昨天看见他，他还跟中了毒的死狗似的。今天呢？全好了。
+CH6_Thug_intro_Joker_chat_04	STEEL_C4/CH6_Thug_intro_Joker_chat	囚犯2	So did he find a cure or what?	那他是找到解药了还是怎么着？
+CH6_Thug_intro_Joker_chat_05	STEEL_C4/CH6_Thug_intro_Joker_chat	囚犯1	Don't know. Last thing I heard was the doctors couldn't save him. Quinn even had me torture some lady doctor to find a cure.	不知道。上回我听说，医生都救不了他。奎茵还叫我折磨过一个女医生，逼她找解药。
+CH6_Thug_intro_Joker_chat_06	STEEL_C4/CH6_Thug_intro_Joker_chat	囚犯2	What did she say?	她怎么说？
+CH6_Thug_intro_Joker_chat_07	STEEL_C4/CH6_Thug_intro_Joker_chat	囚犯1	Right up to the moment she died, she was still saying there was no cure. After that, not so much.	直到咽气那一刻，她还在说没有解药。那以后嘛，就不怎么说了。
+CH6_Thug_intro_Joker_chat_08	STEEL_C4/CH6_Thug_intro_Joker_chat	囚犯2	Well, who cares? He's back. The Joker's back.	唉，管它呢？他回来了。小丑回来了。
+CH6_torture_intro_01	STEEL_C5/CH6_torture_intro	囚犯1	Let me explain to you what's going on: The Joker is winning. You and your boss are losing.	让我给你说说现在是怎么回事：小丑正在赢。你和你老大正在输。
+CH6_torture_intro_02	STEEL_C5/CH6_torture_intro	囚犯1	Now, we want the Joker to keep winning so you're going to tell us everything we need to know about Two-Face's plans. You probably don't want to, I get that. So we're going to have to convince you.	我们想让小丑一直赢下去，所以，你得把双面人的计划，全都告诉我们。你大概不愿意，我懂。所以我们得劝劝你。
+CH6_torture_intro_03	STEEL_C5/CH6_torture_intro	囚犯12	Screw you!	去你的！
+CH6_torture_intro_04	STEEL_C5/CH6_torture_intro	囚犯2	This one's still got some fight in him.	这一个还挺有骨气。
+CH6_torture_intro_05	STEEL_C5/CH6_torture_intro	囚犯12	I'm sayin' nothin'.	我什么都不会说。
+CH6_torture_intro_06	STEEL_C5/CH6_torture_intro	囚犯1	Sure you will. Listen. You can still hear me, right? Yeah. Let me explain how this is going to go down. I'm going to drop you down into that pit.	你会说的。听着。你还听得见吧？好。让我给你讲讲接下来会怎么样。我要把你放到那个坑里去。
+CH6_torture_intro2_CH6_torture_intro_07	STEEL_C5/CH6_torture_intro2	囚犯1	Now, down there, it's all kinds of hot. Last guy we lowered down there, he started melting before he even touched the hot stuff. You ever smelled melting flesh?	那下面呢，可是热得要命。上回我们放下去的那个，还没碰到烫的东西，人就开始化了。你闻过人肉化掉的味道吗？
+CH6_torture_intro2_CH6_torture_intro_08	STEEL_C5/CH6_torture_intro2	囚犯1	No? No, most people haven't. Then let me paint you a picture. First, it smells like meat on a barbeque. You know, burning skin, fat and meat. Then it reaches the bones.	没有？也是，大多数人都没闻过。那我给你形容形容。一开始，闻着像烤肉。你懂的，皮啊、肥油啊、肉啊，一起烧。然后就烧到骨头了。
+CH6_torture_intro2_CH6_torture_intro_09	STEEL_C5/CH6_torture_intro2	囚犯2	That's the nasty bit.	最恶心的就是这一段。
+CH6_torture_intro2_CH6_torture_intro_10	STEEL_C5/CH6_torture_intro2	囚犯1	It sure was. Well, I guess it was all kinds of bad. 'Cause he screamed pretty much up to the point we dropped him in.	可不是嘛。不过，大概从头到尾都很惨吧。因为我们把他扔进去之前，他一直在惨叫。
+CH6_torture_intro2_CH6_torture_intro_11	STEEL_C5/CH6_torture_intro2	囚犯1	But who cares? You're going to tell us what Two-Face is up to, right?	不过谁在乎呢？你会告诉我们双面人在打什么主意，对吧？
+CH6_torture_intro2_CH6_torture_intro_12	STEEL_C5/CH6_torture_intro2	囚犯12	Go...to... hell!	去……死……吧！
+CH6_torture_intro2_CH6_torture_intro_13	STEEL_C5/CH6_torture_intro2	囚犯2	You just don't give up, do you?	你就是不死心，是吧？
+CH6_torture_intro2_CH6_torture_intro_14	STEEL_C5/CH6_torture_intro2	囚犯1	You're gonna regret this.	你会后悔的。
+CH6_torture_intro2_CH6_torture_intro_15	STEEL_C5/CH6_torture_intro2	囚犯12	No, no, NOOOOO!	不，不，不要啊啊啊！
+CH6_Doc_Sorry_02	STEEL_C5/CH6_Doc_Sorry	蝙蝠侠	It's alright. You're safe.	没事了。你安全了。
+CH6_Doc_Sorry_03	STEEL_C5/CH6_Doc_Sorry	斯泰西·贝克	You're lucky! I could have killed you with this thing.	算你走运！我差点用这东西把你打死。
+CH6_Doc_Sorry_04	STEEL_C5/CH6_Doc_Sorry	蝙蝠侠	Believe me, doctor. When someone takes a swing at me with a pipe, they don't get the chance to apologize. What's been happening?	相信我，医生。谁要是拿管子抡我，可没有道歉的机会。这里出了什么事？
+CH6_Doc_Sorry_05	STEEL_C5/CH6_Doc_Sorry	斯泰西·贝克	I did what you said. I stayed out of sight and kept an eye on what they were up to. They've been placing things on the floor in the room next door. I don't know what they are.	我照你说的做了。我没让人看见，一直盯着他们在干什么。他们一直在隔壁房间的地上放东西。我不知道是什么。
+CH6_Doc_Sorry_06	STEEL_C5/CH6_Doc_Sorry	蝙蝠侠	Sounds like Joker's trying to stop me with mines.	听着像是小丑想用地雷拦住我。
+CH6_Doc_Sorry_07	STEEL_C5/CH6_Doc_Sorry	斯泰西·贝克	Will it work?	拦得住吗？
+CH6_Doc_Sorry_08	STEEL_C5/CH6_Doc_Sorry	蝙蝠侠	Do I look worried?	我看着像担心吗？
+CH6_Doc_Sorry_09	STEEL_C5/CH6_Doc_Sorry	斯泰西·贝克	Worried? No. Sick? Very. You look terrible.	担心？不像。病了？像得很。你的脸色糟透了。
+CH6_Doc_Sorry_10	STEEL_C5/CH6_Doc_Sorry	蝙蝠侠	Don't worry about me. Get back to wherever you've been hiding. I'll deal with the mines.	不用担心我。回到你刚才躲的地方去。地雷我来处理。
+CH6_Sniper_intro_01	STEEL_C2/CH6_Sniper_intro	囚犯3	I hear you, buddy.	我听到了，兄弟。
+CH6_Sniper_intro_02	STEEL_C2/CH6_Sniper_intro	囚犯2	How's it going in there anyway?	对了，你那边怎么样？
+CH6_Sniper_intro_03	STEEL_C2/CH6_Sniper_intro	囚犯3	It's all good. I'm in position, the room's mined and if I see Batman...BOOM!	一切顺利。我已经就位，屋里布好了地雷，只要让我看见蝙蝠侠……砰！
+CH6_Sniper_intro_04	STEEL_C2/CH6_Sniper_intro	囚犯2	Hope you're right. The Joker looks like he's getting ready for a war. If Batman's out of the picture, we may actually win it.	但愿如此。看小丑的样子，像是要打仗了。要是蝙蝠侠出局，咱们没准真能赢。
+CH6_Sniper_takeout_vantage_01	STEEL_C2/CH6_Sniper_takeout_vantage	囚犯3	I've worked out how to beat the Bat. He uses the gargoyles, right? I just need to take them out too. Boom! Batman's on the ground and I'm putting a bullet through his brain.	我想出对付那只蝙蝠的办法了。他会利用那些石像鬼，对吧？我只要把它们也打掉就行。砰！蝙蝠侠掉到地上，我就往他脑袋里送颗子弹。
+CH6_Sniper_takeout_vantage_02	STEEL_C2/CH6_Sniper_takeout_vantage	囚犯2	Nice. Let me know when he's dead. I want to come down there and have a little fun with the corpse.	不错。他死了告诉我一声。我要下去拿尸体找点乐子。
+CH6_Sniper_takeout_vantage_03	STEEL_C2/CH6_Sniper_takeout_vantage	囚犯3	Get in line. I'm having the mask. You can have what's left.	排队去。面具归我。剩下的归你。
+CH6_BATMAN_CONFRONTS_JOKER_08	CINEMATIC/CH6_BATMAN_CONFRONTS_JOKER	小丑	Seconds out!	比赛开始，闲人退场！
+6_13/0	视频 6_13	蝙蝠侠	Where is it?	在哪儿？
+6_13/1	视频 6_13	小丑	Manners cost nothing, Batman. A please wouldn't go amiss.	有礼貌又不花钱，蝙蝠侠。说个“请”字，也少不了你一块肉。
+6_13/2	视频 6_13	小丑	I mean...	我是说……
+6_13/3	视频 6_13	小丑	If you wanted to be cured so badly, you only had to ask.	你要是这么想治好，开口求我就是了。
+6_13/4	视频 6_13	小丑	It looks like I need to teach you some respect.	看来我得教教你什么叫尊重。
+6_13/5	视频 6_13	蝙蝠侠	There's nothing you can teach me, Joker.	你没什么能教我的，小丑。
+6_13/6	视频 6_13	小丑	"Oh, come on. There's always something to learn. Let's start with ""Getting your ass kicked 101""."	哎，得了吧。学无止境嘛。咱们就从“挨揍入门课”开始吧。
+Ch6_fight_intro_01	STEEL_B3/Ch6_fight_intro	小丑	Just you and me, Batman.	就你和我，蝙蝠侠。
+Ch6_fight_intro_02	STEEL_B3/Ch6_fight_intro	小丑	Give me your best shot!	来吧，使出你最狠的一招！
+CH6_Joker_Lieut_01	STEEL_B3/CH6_Joker_Lieut	小丑	You remember Mr. Abramovici, right? Don't worry, Batman, he's mostly arm-less. Get it?	你还记得阿布拉莫维奇先生吧？别担心，蝙蝠侠，他现在势单“臂”薄。听懂了吗？
+CH6_Joker_Lieut_01-2	STEEL_B3/CH6_Joker_Lieut	小丑	Let's give a big hand to Mr. Abramovici. I mean, it's not like he couldn't use one.	大家给阿布拉莫维奇先生搭把手。反正他也正缺一只手。
+CH6_Joker_Titan_01	STEEL_B3/CH6_Joker_Titan	小丑	Oh, Batman. This is getting boring. Maybe a little TITAN will spice things up.	哦，蝙蝠侠。越来越没意思了。来点泰坦，没准能添点料。
+Ch6_fight_intro2_01	STEEL_B3/Ch6_fight_intro2	小丑	Please...stop. I can't take anymore. You win! You beat me.	求求你……别打了。我受不了了。你赢了！你打败我了。
+Ch6_fight_intro2_02	STEEL_B3/Ch6_fight_intro2	小丑	Hang on, did I say me? I meant me... and these guys!	等等，我说的是我吗？我是说，我……还有这帮兄弟！
+6_14/0	视频 6_14		What are you waiting for?	你还等什么？
+6_14/1	视频 6_14	小丑	Any last requests?	还有什么最后的要求吗？
+6_14/2	视频 6_14	小丑	How about a joke?	讲个笑话怎么样？
+6_14/3	视频 6_14	塔利亚·阿勒古尔	How about a trade?	做个交易怎么样？
+6_14/4	视频 6_14	塔利亚·阿勒古尔	Let him go.	放他走。
+6_14/5	视频 6_14	塔利亚·阿勒古尔	Take me in his place.	我来换他。
+6_14/6	视频 6_14	小丑	I'll handle the jokes around here.	讲笑话的事，归我管。
+6_14/7	视频 6_14	蝙蝠侠	Talia, what are you doing?	塔利亚，你在干什么？
+6_14/8	视频 6_14	塔利亚·阿勒古尔	I represent the great Rā's al Ghūl. Head of the Demon, master of the League of Assassins.	我代表伟大的拉斯·阿勒古尔。恶魔之首，刺客联盟之主。
+6_14/9	视频 6_14	小丑	Well, bully for you.	哟，真了不起。
+6_14/10	视频 6_14	塔利亚·阿勒古尔	Free Batman and we will give you the secret of immortality.	放了蝙蝠侠，我们就把永生的秘密给你。
+6_14/11	视频 6_14	蝙蝠侠	Don't do it, Talia. He'll be unstoppable.	别这样，塔利亚。那就再也没人拦得住他了。
+6_14/12	视频 6_14	小丑	What? You mean she's telling the truth.	什么？你是说，她说的是真的？
+6_14/13	视频 6_14	小丑	Immortal?	永生？
+6_14/14	视频 6_14	塔利亚·阿勒古尔	Do we have a deal?	成交吗？
+6_14/15	视频 6_14	蝙蝠侠	No!	不！
+6_14/16	视频 6_14	小丑	Oh, shut up!	哦，你闭嘴！
+6_14/17	视频 6_14	小丑	After you, my dear.	您先请，亲爱的。
+6_14/18	视频 6_14	塔利亚·阿勒古尔	We offered you this chance, Batman.	我们给过你这个机会，蝙蝠侠。
+6_14/19	视频 6_14	塔利亚·阿勒古尔	Now follow your heart.	现在，跟随你的心吧。
+CH6_P10_1_CH6_P6_1_01	CHAR_STRANGE/CH6_P10_1	雨果·斯特兰奇	Protocol Ten is now in effect. I repeat: Protocol Ten is now in effect.	十号协议现已生效。重复：十号协议现已生效。
+CH6_P10_1_CH6_P6_1_02	CHAR_STRANGE/CH6_P10_1	雨果·斯特兰奇	All security personnel should move to designated points.	所有安保人员，请前往指定地点。
+CH6_P10_2_CH6_P6_2_01	CHAR_STRANGE/CH6_P10_2	雨果·斯特兰奇	Protocol Ten is now in effect.	十号协议现已生效。
+CH6_P10_2_CH6_P6_2_02	CHAR_STRANGE/CH6_P10_2	雨果·斯特兰奇	Reminder: possession of all firearms and other offensive weaponry is illegal within the walls of Arkham City. All inmates must relinquish any illegal weapons immediately.	提醒：在阿卡姆之城围墙之内，持有任何枪支及其他攻击性武器均属违法。所有囚犯必须立即交出一切非法武器。
+CH6_Thug_Twoface_Attack_01	STEEL_C5/CH6_Thug_Twoface_Attack	囚犯12	You should have let them kill me, Batman!	你该让他们杀了我的，蝙蝠侠！
+CH6_Thug_Twoface_Attack_02	STEEL_C5/CH6_Thug_Twoface_Attack	囚犯12	Two-Face wants you dead!	双面人要你死！
+CH6_VV_SniperIdles_1	RADIO_SCAN/CH6_VV_SniperIdles	维琪·维尔	From the ground, here within Arkham City, I can confirm that the site is in chaos.	我在阿卡姆之城里面的现场，可以确认，这里已经一片混乱。
+CH6_VV_SniperIdles_3	RADIO_SCAN/CH6_VV_SniperIdles	维琪·维尔	This is Vicki Vale, reporting on events live within Arkham City.	我是维琪·维尔，正在阿卡姆之城内为您现场报道。
+CH6_VV_SniperIdles_4	RADIO_SCAN/CH6_VV_SniperIdles	维琪·维尔	If anyone can hear this broadcast, send help, please.	如果有人能听到这段广播，请派人来救我们。
+CH6_VV_SniperIdles_6	RADIO_SCAN/CH6_VV_SniperIdles	维琪·维尔	If you can hear me. This is Vicki Vale. I am running out of time. I can't move from my position, my pilot, is dead. I need help. I will continue to report for you, Gotham for as long as I am able.	如果您能听见，我是维琪·维尔。我的时间不多了。我没法离开这里，我的飞行员已经死了。我需要帮助。只要我还撑得住，就会继续为您报道，哥谭。
+CH6_VV_BM_Losing_lose	RADIO_SCAN/CH6_VV_BM_Losing	维琪·维尔	Oh no! Batman's been hit. There are snipers everywhere.	糟糕！蝙蝠侠中弹了。到处都是狙击手。
+CH6_VV_BM_Losing_lose-2	RADIO_SCAN/CH6_VV_BM_Losing	维琪·维尔	This is not good. Batman is being hit by sniper fire!	情况不妙。蝙蝠侠正遭到狙击手射击！
+CH6_VV_BM_Losing_lose-3	RADIO_SCAN/CH6_VV_BM_Losing	维琪·维尔	Batman never saw that one coming. He looks like he's going down.	蝙蝠侠完全没料到这一枪。他看上去要倒下了。
+CH6_VV_BM_Winning_NorthEast	RADIO_SCAN/CH6_VV_BM_Winning	维琪·维尔	Gunfire has ceased from Dini Towers. I can no longer see the snipers on the roof of the apartment building.	迪尼大厦那边的枪声停了。公寓楼顶上，我已经看不到狙击手了。
+CH6_VV_BM_Winning_SouthEast	RADIO_SCAN/CH6_VV_BM_Winning	维琪·维尔	It appears that the snipers covering my position from the South-East have gone. The roof of the Kirshen building has gone quiet. Either they've all left or someone has taken them out.	从东南方向盯着我的狙击手，似乎已经不见了。柯申大楼的楼顶安静下来了。要么是他们都撤了，要么是有人把他们解决了。
+VV_Saved_idles_1	SIDE_STORY/VV_Saved_idles	维琪·维尔	C'mon, Batman. There's more going on than meets the eye, right?	别这样，蝙蝠侠。事情没有表面上那么简单，对吧？
+VV_Saved_idles_2	SIDE_STORY/VV_Saved_idles	维琪·维尔	Thanks for the help back there. Are you sure you have no comment?	谢谢你刚才帮忙。你确定不想说点什么？
+VV_Saved_idles_3	SIDE_STORY/VV_Saved_idles	维琪·维尔	Do you think the Joker made the call to the network? It must have been him. He got us just where he wanted us.	你觉得是小丑给电视台打的电话吗？肯定是他。他让我们一头栽进了他的圈套。
+VV_Saved_idles_4	SIDE_STORY/VV_Saved_idles	维琪·维尔	Any truth to the rumors that the Joker has poisoned Gotham? What about this place? Do you approve of Professor Strange? C'mon, Batman. Give a girl a break.	有传言说小丑给哥谭下了毒，是真的吗？这地方又怎么样？你赞成斯特兰奇教授的做法吗？拜托，蝙蝠侠。行行好吧。
+CH6_Harleyregag_01	STEEL_C2/CH6_Harleyregag	哈莉·奎茵	What are you...	你干什么……
+CH6_Harleyregag_01-2	STEEL_C2/CH6_Harleyregag	哈莉·奎茵	Don't you dare...	你敢……
+CH6_harleyungagged_1	STEEL_C2/CH6_harleyungagged	哈莉·奎茵	Stop that!	住手！
+CH6_harleyungagged_1-2	STEEL_C2/CH6_harleyungagged	哈莉·奎茵	If you don't stop doing that, I'm gonna tell Mister J and he's gonna.... well, he's gonna be mad.	你要是再这样，我就去告诉J先生，他会……嗯，他会生气的。
+CH6_harleyungagged_1-3	STEEL_C2/CH6_harleyungagged	哈莉·奎茵	What? Did you have fun beating up a defenseless girl?	怎么？你欺负一个手无寸铁的女孩子，好玩吗？
+CH6_HQ_end_gag_01	STEEL_C2/CH6_HQ_end_gag	哈莉·奎茵	That's it. If you're going to keep doing that, then I'm not talking anymore.	够了。你要是老这样，那我不说话了。
+CH6_thug_intro_idles1_01	STEEL_C4/CH6_thug_intro_idles1	囚犯5	What the hell is Protocol Ten anyway?	十号协议到底是什么玩意儿？
+CH6_thug_intro_idles1_02	STEEL_C4/CH6_thug_intro_idles1	囚犯4	Never heard of it. What about you?	没听说过。你呢？
+CH6_thug_intro_idles1_03	STEEL_C4/CH6_thug_intro_idles1	囚犯2	I have no idea. Must be Strange's master plan.	我不知道。肯定是斯特兰奇的大计划。
+CH6_thug_intro_Joker_on_TV_idles_01	STEEL_C4/CH6_thug_intro_Joker_on_TV_idles	囚犯1	What's up with him?	他怎么了？
+CH6_thug_intro_Joker_on_TV_idles_02	STEEL_C4/CH6_thug_intro_Joker_on_TV_idles	囚犯2	He looks kinda... Normal?	他看着有点……正常？
+CH6_thug_torturer_loop_01	STEEL_C5/CH6_thug_torturer_loop	囚犯1	This can stop anytime.	你随时可以叫停。
+CH6_thug_torturer_loop_02	STEEL_C5/CH6_thug_torturer_loop	囚犯1	Man, I can smell your feet cooking. Do you want us to stop while you still have legs?	天哪，我都闻到你脚烤熟的味儿了。要不要趁你还有腿，我们先停一停？
+CH6_thug_torturer_loop_03	STEEL_C5/CH6_thug_torturer_loop	囚犯1	You know what? I always wanted to be a cook. Guess it really is easier to learn on the job.	你知道吗？我一直想当厨子。看来边干边学，还真是更容易。
+CH6_thug_torturer_loop_04	STEEL_C5/CH6_thug_torturer_loop	囚犯1	Tell us about Two-Face!	跟我们说说双面人的事！
+CH6_thug_torturer_loop_05	STEEL_C5/CH6_thug_torturer_loop	囚犯1	Joker isn't going to lose here. Tell us what you know and this can stop now.	小丑不会输的。把你知道的告诉我们，现在就能停。
+CH6_Looping_tortured_thug_01	STEEL_C5/CH6_Looping_tortured_thug	囚犯12	Please! Stop this!	求求你们！别弄了！
+CH6_Looping_tortured_thug_02	STEEL_C5/CH6_Looping_tortured_thug	囚犯12	I don't know nothing! Please!	我什么都不知道！求求你们！
+CH6_Looping_tortured_thug_03	STEEL_C5/CH6_Looping_tortured_thug	囚犯12	Please!	求求你们！
+CH6_Help_01	STEEL_C5/CH6_Help	囚犯12	Please, get me down from here!	求求你，把我从这儿放下来！
+CH6_Help_02	STEEL_C5/CH6_Help	囚犯12	Help me, please!	救救我，求你了！
+CH6_Sucker_01	STEEL_C5/CH6_Sucker	囚犯12	Sucker!	傻瓜！
+CH6_Sucker_02	STEEL_C5/CH6_Sucker	囚犯12	Idiot!	蠢货！
+CH6_thug_save_idles_01	STEEL_C5/CH6_thug_save_idles	囚犯12	Who'd've figured. Saved by the Batman.	谁想得到呢。居然是蝙蝠侠救了我。
+CH6_thug_save_idles_03	STEEL_C5/CH6_thug_save_idles	囚犯12	Joker's gonna regret screwin' with Two-Face.	小丑会后悔惹了双面人。
+CH6_Thug_revenge_01	STEEL_C5/CH6_Thug_revenge	囚犯12	Who's laughing now?	现在是谁在笑啊？
+CH6_Thug_revenge_02	STEEL_C5/CH6_Thug_revenge	囚犯12	You enjoying that, clown-boy?	好受吗，小丑崽子？
+CH6_Thug_revenge_03	STEEL_C5/CH6_Thug_revenge	囚犯12	Hope he breaks your freakin' legs, you bastards.	但愿他把你们的腿全他妈打断，你们这帮混蛋。
+CH6_Sorry_CH6_Doc_Sorry_01	STEEL_C5/CH6_Sorry	斯泰西·贝克	Oh God. It's you! I'm sorry.	天哪。是你！对不起。
+CH6_Doc_idles_01	STEEL_C5/CH6_Doc_idles	斯泰西·贝克	Please don't leave me here too long.	求求你，别把我丢在这儿太久。
+CH6_Doc_idles_02	STEEL_C5/CH6_Doc_idles	斯泰西·贝克	Are you sure you're all right? I'm a doctor, you know, and you look terrible.	你确定你没事吗？我可是医生，你的脸色糟透了。
+CH6_Doc_idles_03	STEEL_C5/CH6_Doc_idles	斯泰西·贝克	Joker's crew keep talking like they're the ones who are winning. Did he get better?	小丑的手下说话的口气，老像是他们要赢了。他的病好了吗？
+CH6_Sniper_Unaware_01	STEEL_C2/CH6_Sniper_Unaware	囚犯3	Batman's mine.	蝙蝠侠是我的。
+CH6_Sniper_Unaware_01-2	STEEL_C2/CH6_Sniper_Unaware	囚犯3	No way is Batman getting across this room alive.	蝙蝠侠别想活着穿过这间屋子。
+CH6_Sniper_Unaware_01-3	STEEL_C2/CH6_Sniper_Unaware	囚犯3	If I get Batman in my sights, he won't even know what hit him.	只要蝙蝠侠进了我的准星，他连怎么死的都不知道。
+CH6_Sniper_Taunt_01	STEEL_C2/CH6_Sniper_Taunt	囚犯3	I know you're here, Batman!	我知道你在这儿，蝙蝠侠！
+CH6_Sniper_Taunt_01-2	STEEL_C2/CH6_Sniper_Taunt	囚犯3	C'mon! Do us all a favor and step out into the room. I'll make it quick!	来嘛！帮大家个忙，走到屋子中间来。我给你个痛快！
+CH6_Sniper_Taunt_01-3	STEEL_C2/CH6_Sniper_Taunt	囚犯3	One shot, Batman. That's all I need.	一枪，蝙蝠侠。我只需要一枪。
+CH6_Sniper_Taunt_01-4	STEEL_C2/CH6_Sniper_Taunt	囚犯3	You're not getting out of here alive. I'll stick a bullet between your eyes!	你别想活着出去。我要往你两眼中间送颗子弹！
+CH6_Sniper_Taunt_01-5	STEEL_C2/CH6_Sniper_Taunt	囚犯3	Hide all you like. I just need one shot then... Boom! Your brains all over the floor.	随便你怎么躲。我只要一枪，然后……砰！你的脑浆就洒一地。
+CH6_sniper_hears_Batmanspotted	STEEL_C2/CH6_sniper_hears	囚犯3	I know it's you up there, Batman. Show yourself!	我知道你在上面，蝙蝠侠。出来！
+CH6_sniper_hears_Unknowntarget	STEEL_C2/CH6_sniper_hears	囚犯3	Hello? Who's up there? Show yourself!	喂？谁在上面？出来！
+CH6_SNiper_BM_Hit_01	STEEL_C2/CH6_SNiper_BM_Hit	囚犯3	Boom! How do you like that, Batman!	砰！滋味怎么样，蝙蝠侠！
+CH6_SNiper_BM_Hit_02	STEEL_C2/CH6_SNiper_BM_Hit	囚犯3	Not so scary now, are you?!	这下你没那么吓人了吧？！
+CH6_SNiper_BM_Hit_03	STEEL_C2/CH6_SNiper_BM_Hit	囚犯3	How many bullets do I need to put through your head?!	要往你脑袋上打几颗子弹才够？！
+CH6_SNiper_BM_Hit_04	STEEL_C2/CH6_SNiper_BM_Hit	囚犯3	Boom!	砰！
+CH6_Sniper_Mine_01	STEEL_C2/CH6_Sniper_Mine	囚犯3	That mine must be faulty.	那颗地雷肯定是坏的。
+CH6_Sniper_Mine_01-2	STEEL_C2/CH6_Sniper_Mine	囚犯3	Weird. That mine must have a fault.	怪了。那颗地雷肯定出毛病了。
+CH6_BM_Platform_01	STEEL_C4/CH6_BM_Platform	蝙蝠侠	There's no way the suit will survive contact with this water.	战衣一碰到这水，肯定扛不住。
+CH6_BM_Platform_02	STEEL_C4/CH6_BM_Platform	蝙蝠侠	The Freeze Blast may be able to freeze it long enough to walk on.	冰冻弹也许能把水面冻上一阵子，让我走过去。

@@ -1,0 +1,63 @@
+# 疯人院：全系列人物（../蝙蝠侠系列/人物.txt 的代号）各对到这一作的谁。代号 | 说话人 | 人物档案的节名 | 模型（这一作没导） | 相关的章节文件
+# tools/publish.py 导出时核对说话人和档案不漏不重
+batman | 蝙蝠侠, 小时候的布鲁斯 | Batman, Bruce_Wayne
+alfred | | Alfred
+gordon | 詹姆斯·戈登 | James_Gordon | | 02-arkham-island, 03-medical-facility
+barbara-gordon | 神谕 | Oracle
+catwoman | | Catwoman
+thomas-martha-wayne | 托马斯·韦恩, 玛莎·韦恩 | Bruce_Waynes_Parents | | 05-arkham-mansion
+aaron-cash | 亚伦·凯什 | Aaron_Cash
+jack-ryder | 杰克·莱德 | Jack_Ryder
+joker | 小丑 | Joker | | joker-puppets, joker-broadcasts, challenge-mode
+harley-quinn | 哈莉·奎茵 | Harley_Quinn | | 06-penitentiary
+scarecrow | 稻草人 | Scarecrow | | scarecrow
+riddler | 谜语人 | Riddler | | riddler
+penguin | | Penguin
+two-face | | Two_Face
+poison-ivy | 毒藤女 | Poison_Ivy | | 10-poison-ivy
+firefly | | Firefly
+hush | | Tommy_Elliott
+killer-croc | 杀手鳄 | Killer_Croc | | 08-killer-crocs-lair
+mad-hatter | | Mad_Hatter
+mr-freeze | | Mr_Freeze
+ras-al-ghul | | Ras_Al_Ghul
+black-mask | | Black_Mask
+bane | 贝恩 | Bane | | 03-medical-facility
+victor-zsasz | 维克多·萨斯 | Zsasz | | zsasz
+clayface | 泥面人 | Clayface
+ventriloquist | 疤脸 | Ventriloquist, Scarface_Puppet
+calendar-man | | Calendar_Man
+great-white-shark | | Great_White_Shark
+hugo-strange | | Hugo_Strange
+humpty-dumpty | | Humpty_Dumpty
+killer-moth | | Killer_Moth
+maxie-zeus | | Maxie_Zeus
+prometheus | | Prometheus
+ratcatcher | | Ratcatcher
+tweedledum-tweedledee | | TweedleDumAndDee
+amadeus-arkham | 阿玛迪斯·阿卡姆 | Amadeus_Arkham, Spirit_Of_Arkham, Spirit_Of_Arkham2, Spirit_Of_Arkham3 | | spirit-of-arkham
+quincy-sharp | 昆西·夏普 | Warden
+penny-young | 潘妮·杨 | Penny_Young | | 05-arkham-mansion
+frank-boles | 弗兰克·波尔斯 | Frank_Boles
+joe-chill | 乔·齐尔
+sarah-cassidy | 莎拉·卡西迪
+gretchen-whistler | 格蕾琴·惠斯勒
+stephen-kellerman | 斯蒂芬·凯勒曼
+adrian-chen | 阿德里安·陈
+jordan-fraser | 乔丹·弗雷泽
+carl-todd | 卡尔·托德
+robert-stirling | 罗伯特·斯特林
+louie-green | 路易·格林
+eddie-burlow | 艾迪·伯洛
+william-north | 威廉·诺斯
+zach-franklin | 扎克·富兰克林
+henry-smith | 亨利·史密斯
+ian-kennedy | 伊恩·肯尼迪
+bob-johnson | 鲍勃·约翰逊
+joker-henchmen | 手下, 手下1, 手下2, 手下3, 手下4, 手下5, 手下6, 泰坦手下
+arkham-guards | 警卫, 警卫1, 警卫2, 警卫3, 警卫4
+arkham-staff | 医生, 护工, 护工1, 护工2, 人质
+gcpd-officers | 警员
+reporters | 新闻主播
+broadcasts | 疯人院广播, 疯人院宣传片, 警用电台
+computers | 蝙蝠电脑

@@ -1,0 +1,36 @@
+# DLC 封面。图在 images/dlc/<编号>.jpg，编号就是 Steam 商店的 app 编号（store.steampowered.com/app/编号）；city-、origins- 开头的是竖版封面，来自 Backloggd / IGDB，237618、237620、237621 和 pack- 开头的是从那边的竖版裁出来的。要撤图：删掉那一行和图片，重新生成
+# 一、DLC 页右上角：页 = 图…（多张的排成一排） | 来源
+city/dlc/catwoman-pack = city-catwoman | 官方封面（经 Backloggd、IGDB 收录）
+city/dlc/harley-quinns-revenge = city-harley | 官方封面（经 Backloggd、IGDB 收录）
+origins/dlc/cold-cold-heart = 277830 | Steam 商店
+origins/dlc/initiation = origins-initiation | 官方封面（经 Backloggd、IGDB 收录）
+knight/dlc/a-matter-of-family = 313102 | Steam 商店
+knight/dlc/harley-quinn-story-pack = 313100 | Steam 商店
+knight/dlc/red-hood-story-pack = 313101 | Steam 商店
+knight/dlc/gcpd-lockdown = 401628 | Steam 商店
+knight/dlc/catwomans-revenge = 401630 | Steam 商店
+knight/dlc/a-flip-of-a-coin = 401633 | Steam 商店
+knight/dlc/season-of-infamy = 401635 | Steam 商店
+knight/dlc/waynetech-track-pack = 401632 | Steam 商店
+knight/dlc/crime-fighter-challenge-packs = 401622 401623 401624 401625 401626 | Steam 商店
+# 二、各作 DLC 栏“其他 DLC”页的皮肤包：[图] 作品 | 英文名 | 中文名 | 里面有什么（@后面是 skins.txt 的锚点，会变成链接）
+[401620] knight | Bat-Family Skin Pack | 蝙蝠家族皮肤包 | @catwoman-1990s @robin-one-year-later @dark-knight-origins @grey-black @1970s @nightwing-classic
+[350172] knight | Batman Classic TV Series Batmobile Pack | 经典电视剧蝙蝠车包 | @batmobile-1960s @catwoman-tv @robin-tv 两条赛道
+[401621] knight | 1989 Movie Batmobile Pack | 1989年电影蝙蝠车包 | @batmobile-1989 @movie-1989 两条赛道
+[401629] knight | 2008 Tumbler Batmobile Pack | 2008年Tumbler蝙蝠车包 | @batmobile-tumbler 两条赛道
+[401631] knight | Robin and Batmobile Skins Pack | 罗宾与蝙蝠车皮肤包 | @robin-tim-drake @batmobile-robin
+[356470] knight | 1st Appearance Batman Skin | 初次登场版蝙蝠侠皮肤 | @first-appearance
+[350171] knight | Prototype Batmobile Skin | 蝙蝠车原型皮肤 | @batmobile-prototype
+[405032] knight | Original Arkham Batmobile | 初代阿卡姆蝙蝠车 | @batmobile-arkham
+[405030] knight | 1970s Batman Themed Batmobile Skin | 1970年代蝙蝠侠主题蝙蝠车皮肤 | @batmobile-1970s
+[405031] knight | Riddler Themed Batmobile Skin | 谜语人主题蝙蝠车皮肤 | @batmobile-riddler
+[237620] origins | New Millennium Skins Pack | 新千年皮肤包 | @red-son @blackest-night @new-52-graphic @noel @first-appearance @robin-one-year-later
+[237621] origins | Infinite Earths Skin Pack | 无限地球皮肤包 | @earth-2-dark-knight @long-halloween @round-table @thrillkiller @earth-2 @robin-tim-drake
+[pack-city-skins] city | Arkham City Skins Pack | 阿卡姆之城皮肤包 | @1970s @year-one @dark-knight-returns @earth-one @beyond @sinestro-corps @animated
+# 三、同一页的挑战包和角色包：写法同上，#后面是挑战编号，“人=”后面是可操控角色的人物代号
+{pack-city-robin} city | Robin Bundle | 罗宾包 | 人=robin #53 #54 #72 @red-robin @robin-animated
+{pack-city-nightwing} city | Nightwing Bundle | 夜翼包 | 人=nightwing #55 #56 #73 @nightwing-animated
+{pack-city-maps} city | Challenge Map Pack | 挑战地图包 | #51 #52 #57
+{237618} origins | Black Mask Challenge Pack | 黑面具挑战包 | #123 #133
+{pack-origins-deathstroke} origins | Deathstroke Challenge Pack | 丧钟挑战包 | 人=deathstroke #122 #132 #78 @deathstroke-judas @deathstroke-injustice
+{pack-origins-knightfall} origins | Knightfall Pack | 骑士陨落包（PS3独占） | #124 #125 #126 #134 #135 #79 @knightfall @classic-tv

@@ -1,0 +1,62 @@
+# 街上混混闲聊页的排法（逐段看过）。大类是剧情阶段，对话按聊的事情分；步骤名前加 @ 的是对话
+cut ow_thug_
+= 全城疏散，混混占据街道 | 稻草人威胁释放毒气，军队尚未出现。
+== 闲谈
+@谈论蝙蝠侠和他的车: ch01_conv_4 ch01_conv_6 ch01_conv_9 ch01_conv_25
+@谈论新来的“冒牌蝙蝠侠”和那支军队: ch01_conv_7 ch01_conv_16 ch01_conv_17 ch01_conv_21 ch01_conv_23 ch01_conv_26 ch01_conv_28
+@谈论小丑和哈莉: ch01_conv_1 ch01_conv_8 ch01_conv_15 ch01_conv_19 ch01_conv_29 ch01_conv_30
+@谈论稻草人和毒气: ch01_conv_3 ch01_conv_11 ch01_conv_18 ch01_conv_22
+@谈论企鹅人、双面人、谜语人: ch01_conv_5 ch01_conv_12 ch01_conv_13 ch01_conv_14 ch01_conv_20 ch01_conv_27
+@闲谈: ch01_conv_2 ch01_conv_10 ch01_conv_24
+== 随口之言
+双面人混混: ch01_one_shots_tf_thug_four
+混混: ch01_one_shots_thug_*
+= ACE化工厂爆炸，军队入城
+== 闲谈
+@谈论ACE的爆炸和毒气: ch03_conv_04 ch03_conv_11 ch03_conv_19
+@谈论军队和坦克: ch03_conv_01 ch03_conv_05 ch03_conv_12 ch03_conv_13 ch03_conv_31
+@谈论夜翼和罗宾: ch03_conv_09 ch03_conv_10 ch03_conv_16
+@谈论人蝠、死亡天使与被钉起来的尸体: ch03_conv_02 ch03_conv_14 ch03_conv_17 ch03_conv_18
+@闲谈: ch03_conv_03 ch03_conv_07 ch03_conv_08 ch03_conv_15 ch03_conv_20
+== 随口之言
+双面人混混: ch03_one_shots_tf_thug_four
+混混: ch03_one_shots_thug_*
+= 稻草人夺走云爆，毒藤女的植物生长
+== 闲谈
+@谈论毒藤女和植物: ch05_conv_01 ch05_conv_06 ch05_conv_12 ch05_conv_14
+@谈论云爆: ch05_conv_11
+@谈论蝙蝠侠和他的飞机: ch05_conv_15 ch05_conv_17 ch05_conv_20 ch05_conv_22
+@谈论新坦克: ch05_conv_21 ch05_conv_23
+@谈论谜语人、猫女、双面人: ch05_conv_03 ch05_conv_13
+== 随口之言
+哈莉混混: ch05_one_shots_harley_thug_*
+双面人混混: ch05_one_shots_tf_thug_*
+混混: ch05_one_shots_thug_*
+= 毒气笼罩全城
+== 闲谈
+@谈论毒气: ch07_conv_13 ch07_conv_14 ch07_conv_15 ch07_conv_16 ch07_conv_17 ch07_conv_18
+@谈论毒藤女、军队和阿卡姆骑士: ch07_conv_03 ch07_conv_05 ch07_conv_06 ch07_conv_09
+@谈论哈莉和变成小丑的人: ch07_conv_01 ch07_conv_02
+@谈论黑火的邪教: ch07_conv_04 ch07_conv_11 ch07_conv_12
+== 随口之言
+哈莉混混: ch07_one_shots_harley_thug_*
+混混: ch07_one_shots_thug_*
+= 毒气清除，骑士战败
+== 闲谈
+@谈论阿卡姆骑士败了: ch09_conv_05 ch09_conv_10 ch09_conv_11 ch09_conv_12
+@谈论毒藤女和毒气: ch09_conv_01 ch09_conv_02 ch09_conv_04
+@谈论进攻GCPD: ch09_conv_07 ch09_conv_14 ch09_conv_16
+@谈论后续打算: ch09_conv_03 ch09_conv_13
+== 随口之言
+哈莉混混: ch09_one_shots_harley_thug_*
+混混: ch09_one_shots_thug_*
+= 身份公开之后 | 蝙蝠侠的身份已公开，稻草人在押。
+== 闲谈
+@难以置信其为布鲁斯·韦恩: ch10_conv_08 ch10_conv_09 ch10_conv_10 ch10_conv_12 ch10_conv_13 ch10_conv_19 ch10_conv_24 ch10_conv_25 ch10_conv_26 ch10_conv_28
+@今后的应对之策: ch10_conv_01 ch10_conv_02 ch10_conv_04 ch10_conv_06 ch10_conv_15 ch10_conv_21 ch10_conv_27 ch10_conv_29 ch10_conv_30
+@谈论稻草人和小丑: ch10_conv_03 ch10_conv_05 ch10_conv_11 ch10_conv_16 ch10_conv_18 ch10_conv_20
+@谈论以后的日子: ch10_conv_07 ch10_conv_17 ch10_conv_22 ch10_conv_23
+== 随口之言
+企鹅人混混: ch10_one_shots_penguin_thug_*
+双面人混混: ch10_one_shots_two_face_thug_*
+混混: ch10_one_shots_riot_thug_*

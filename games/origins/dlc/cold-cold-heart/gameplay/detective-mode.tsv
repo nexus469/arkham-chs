@@ -1,0 +1,207 @@
+id	scene	speaker	en	zh
+DLCFreeze/Detective/Cryo_CanisterTitle	DLCFreeze/Detective		CRYOGENIC FLUID CANISTER	低温液罐
+DLCFreeze/Detective/Cryo_Canister	DLCFreeze/Detective		Highly pressurized tank. Fluid contents will flash-freeze once exposed.	高压罐体。里面的液体一接触外界，就会急速冻结。
+DLCFreeze/Detective/WayneCrest_Title	DLCFreeze/Detective		WAYNE FAMILY CREST	韦恩家家徽
+DLCFreeze/Detective/WayneCrest	DLCFreeze/Detective		The Wayne Family Crest has fallen from its wall mount and is blocking the exit. Moving it aside will require some effort.	韦恩家的家徽从墙上掉了下来，挡住了出口。要把它移开，得费点力气。
+DLCFreeze/Detective/HeatGloveCivilianRescueTitle	DLCFreeze/Detective		FROZEN VICTIM	冰封受害者
+DLCFreeze/Detective/HeatGloveCivilianRescue	DLCFreeze/Detective		Encased in cryogenic ice. Requires intense, focused heat to break ice and revive the person.	被低温冰封住。需要高强度的集中加热，才能破冰，把人救醒。
+DLCFreeze/Detective/HeatGlovesReceiverTitle	DLCFreeze/Detective		CRYOGENERATOR CONTROL STATION	低温发生器控制台
+DLCFreeze/Detective/HeatGlovesReceiver	DLCFreeze/Detective		Control and regulate the flow, pressure, and temperature of cryofluids feeding the generator. Without these controls, the heat generated would raise the temperature of the room making cryogenic experiments impossible.	控制和调节供给发生器的低温液的流量、压力和温度。没有这些控制，产生的热量会让室温升高，低温实验就无法进行。
+DLCFreeze/Detective/IcedBoxSwitch_title	DLCFreeze/Detective		FROZEN SWITCH	冰封开关
+DLCFreeze/Detective/IcedBoxSwitch	DLCFreeze/Detective		Encased in cryogenic ice. Ice can be shattered using a heated projectile.	被低温冰封住。可以用加热的投掷物打碎冰。
+DLCFreeze/Detective/NonIcedBoxSwitch_title	DLCFreeze/Detective		CONTROL SWITCH	控制开关
+DLCFreeze/Detective/NonIcedBoxSwitch	DLCFreeze/Detective		Operates nearby equipment. Can be triggered by Batarang impact.	操作附近的设备。可以用蝙蝠镖撞击触发。
+DLCFreeze/Detective/IcedGargoyle_title	DLCFreeze/Detective		FROZEN GARGOYLE	冰封石像鬼
+DLCFreeze/Detective/IcedGargoyle	DLCFreeze/Detective		Encased in cryogenic ice. Ice can be shattered using a heated projectile.	被低温冰封住。可以用加热的投掷物打碎冰。
+DLCFreeze/Detective/IcedVantagePoint_title	DLCFreeze/Detective		FROZEN VANTAGE POINT	冰封制高点
+DLCFreeze/Detective/IcedVantagePoint	DLCFreeze/Detective		Encased in cryogenic ice. Ice can be shattered using a heated projectile.	被低温冰封住。可以用加热的投掷物打碎冰。
+DLCFreeze/Detective/IcedGrate	DLCFreeze/Detective		Cryogenic ice is impervious to blunt or explosive force. Can only be broken with intense heat.	低温冰不怕钝击和爆炸。只有高温才能打破。
+DLCFreeze/Detective/IcedGrateTitle	DLCFreeze/Detective		FROZEN VENT	冰封通风口
+DLCFreeze/Detective/FallingStalagtite_title	DLCFreeze/Detective		UNSTABLE STALACTITE	不稳定的冰锥
+DLCFreeze/Detective/FallingStalagtite	DLCFreeze/Detective		Made of cryogenic ice. Ice can be shattered using a heated projectile.	由低温冰构成。可以用加热的投掷物打碎冰。
+DLCFreeze/Detective/IceWallTitle	DLCFreeze/Detective		FROZEN SURFACE	冰封表面
+DLCFreeze/Detective/IceWallPostGel	DLCFreeze/Detective		Brittle ice will collapse with a controlled explosion.	易碎的冰，用可控爆炸就能炸塌。
+DLCFreeze/Detective/WeakIceWall	DLCFreeze/Detective		Cryogenic ice density makes this wall impervious to blunt or explosive force. Can only be broken with intense heat.	低温冰密度很高，这面墙不怕钝击和爆炸。只有高温才能打破。
+DLCFreeze/Detective/WeakIceWallTitle	DLCFreeze/Detective		WEAK ICE WALL	薄弱冰墙
+DLCFreeze/Detective/FrozenWallTitle	DLCFreeze/Detective		WALL OF ICE	冰墙
+DLCFreeze/Detective/FrozenWall	DLCFreeze/Detective		Cryogenic ice density makes this wall impervious to blunt or explosive force. Can only be broken with intense heat.	低温冰密度很高，这面墙不怕钝击和爆炸。只有高温才能打破。
+DLCFreeze/Detective/IcedDisruptableControlBox_title	DLCFreeze/Detective		FROZEN SECURITY PANEL	冰封安保面板
+DLCFreeze/Detective/IcedDisruptableControlBox	DLCFreeze/Detective		Encased in cryogenic ice. Ice can be shattered using a heated projectile.	被低温冰封住。可以用加热的投掷物打碎冰。
+DLCFreeze/Detective/NonIcedDisruptableControlBox_title	DLCFreeze/Detective		SECURITY PANEL	安保面板
+DLCFreeze/Detective/NonIcedDisruptableControlBox	DLCFreeze/Detective		Developed by WayneTech, these security panels are used throughout Gotham to protect municipal buildings.	由韦恩科技研发，哥谭各处都用这种安保面板来保护市政建筑。
+DLCFreeze/Detective/IcedStaticJammer_title	DLCFreeze/Detective		FROZEN JAMMER	冰封信号干扰器
+DLCFreeze/Detective/IcedStaticJammer	DLCFreeze/Detective		Encased in cryogenic ice. Ice can be shattered using a heated projectile.	被低温冰封住。可以用加热的投掷物打碎冰。
+DLCFreeze/Detective/NonIcedStaticJammer_title	DLCFreeze/Detective		JAMMER	信号干扰器
+DLCFreeze/Detective/NonIcedStaticJammer	DLCFreeze/Detective		Security device saturating local wireless bandwidth. Use of the Disruptor will restore ability for local communications.	占满附近无线带宽的安保装置。使用干扰器，就能恢复附近的通讯。
+DLCFreeze/Detective/IcedWallTitle	DLCFreeze/Detective		WALL OF ICE	冰墙
+DLCFreeze/Detective/IcedWall	DLCFreeze/Detective		Cryogenic ice density makes this wall impervious to blunt or explosive force. Can only be broken with intense heat.	低温冰密度很高，这面墙不怕钝击和爆炸。只有高温才能打破。
+DLCFreeze/Detective/GlassFloorTitle	DLCFreeze/Detective		GLASS FLOOR	玻璃地板
+DLCFreeze/Detective/GlassFloor	DLCFreeze/Detective		Structurally weak floors will collapse if enough force is applied.	结构脆弱的地板，受力够大就会塌陷。
+DLCFreeze/Detective/XrayCannonParts_Title	DLCFreeze/Detective		PROTOTYPE CRYOGENIC CANNON COMPONENTS	低温炮原型零件
+DLCFreeze/Detective/XrayCannonParts	DLCFreeze/Detective		Left over sundry parts from Freeze's prototype weapon	急冻人制造武器原型剩下的各种零件
+DLCFreeze/Detective/XrayRollWires_Title	DLCFreeze/Detective		ROLL WIRES	成卷电线
+DLCFreeze/Detective/XrayRollWires	DLCFreeze/Detective		Wires used to power Freeze's customized suit	为急冻人改装战衣供电的电线
+DLCFreeze/Detective/XrayDuctTape_Title	DLCFreeze/Detective		DUCT TAPE	强力胶带
+DLCFreeze/Detective/XrayDuctTape	DLCFreeze/Detective		Freeze pieced together his suit using whatever materials he had available	急冻人用手边能找到的一切材料，拼凑出了他的战衣
+DLCFreeze/Detective/XraySoudure_Title	DLCFreeze/Detective		SOLDER WIRE	焊锡丝
+DLCFreeze/Detective/XraySoudure	DLCFreeze/Detective		Parts of the suit were soldered together	战衣的部分零件是用焊锡焊在一起的
+DLCFreeze/Detective/XrayTorch_Title	DLCFreeze/Detective		ACETYLENE TORCH	乙炔焊枪
+DLCFreeze/Detective/XrayTorch	DLCFreeze/Detective		Parts of the suit were welded	战衣的部分零件是熔焊的
+DLCFreeze/Detective/XrayScrewDriver_Title	DLCFreeze/Detective		SCREWDRIVER	螺丝刀
+DLCFreeze/Detective/XrayScrewDriver	DLCFreeze/Detective		Tool used in construction of Freeze's suit	制造急冻人战衣用的工具
+DLCFreeze/Detective/XrayFreezeCluster_Title	DLCFreeze/Detective		CRYOCOOLANT	低温冷却剂
+DLCFreeze/Detective/XrayFreezeCluster	DLCFreeze/Detective		Supercoolant developed by Victor Fries to prevent the Cryodrill from overheating.	维克托·弗莱斯研发的超级冷却剂，防止低温钻机过热。
+DLCFreeze/Detective/XrayStringRoll_Title	DLCFreeze/Detective		ROLL OF STRING	一卷细绳
+DLCFreeze/Detective/XrayStringRoll	DLCFreeze/Detective		Likely not a component of the suit	大概不是战衣的零件
+DLCFreeze/Detective/XrayPliers_Title	DLCFreeze/Detective		PLIERS	钳子
+DLCFreeze/Detective/XrayPliers	DLCFreeze/Detective		Tool used in construction of Freeze's suit	制造急冻人战衣用的工具
+DLCFreeze/Detective/XrayDrill_Title	DLCFreeze/Detective		POWERDRILL	电钻
+DLCFreeze/Detective/XrayDrill	DLCFreeze/Detective		Tool used in construction of Freeze's suit	制造急冻人战衣用的工具
+DLCFreeze/Detective/XrayComputer_Title	DLCFreeze/Detective		COMPUTER	电脑
+DLCFreeze/Detective/XrayComputer	DLCFreeze/Detective		This computer is used to analyze cryogenic reactions in organic tissues	这台电脑用来分析有机组织的低温反应
+DLCFreeze/Detective/XrayCryoTank_Title	DLCFreeze/Detective		CRYOGENIC TANK	低温罐
+DLCFreeze/Detective/XrayCryoTank	DLCFreeze/Detective		Pressurized storage container of cryogenic chemicals	储存低温化学物质的加压容器
+DLCFreeze/Detective/XrayHandGun_Title	DLCFreeze/Detective		PISTOL	手枪
+DLCFreeze/Detective/XrayHandGun	DLCFreeze/Detective		Weapon used to bludgeon Victor Fries	用来殴打维克托·弗莱斯的武器
+DLCFreeze/Detective/FrozenGuard_Title	DLCFreeze/Detective		GOTHCORP SECURITY GUARD	哥谭集团保安
+DLCFreeze/Detective/FrozenGuard	DLCFreeze/Detective		Deceased	已死亡
+DLCFreeze/Detective/MonoPod_Title	DLCFreeze/Detective		MONOPOD	独脚架
+DLCFreeze/Detective/MonoPod	DLCFreeze/Detective		Generic mount used to prop up weapons for test firing	试射时支撑武器的通用支架
+DLCFreeze/Detective/DeadGuard_Title	DLCFreeze/Detective		GOTHCORP SECURITY GUARD	哥谭集团保安
+DLCFreeze/Detective/DeadGuard	DLCFreeze/Detective		Deceased	已死亡
+DLCFreeze/Detective/AccessHatch_GothCorp_Title	DLCFreeze/Detective		SERVICE HATCH	检修舱口
+DLCFreeze/Detective/GothCorp_AccessHatch	DLCFreeze/Detective		Hatch connecting the Fueling Prep Area to the Propellant service access.	连接燃料加注准备区和推进剂检修通道的舱口。
+DLCFreeze/Detective/Xray_Nora_Title	DLCFreeze/Detective		NORA FRIES	诺拉·弗莱斯
+DLCFreeze/Detective/Xray_Nora_Desc	DLCFreeze/Detective		Status: Stable Cryostasis	状态：低温休眠稳定
+DLCFreeze/Detective/Xray_Boyle_Title	DLCFreeze/Detective		FERRIS BOYLE	费里斯·博伊尔
+DLCFreeze/Detective/Xray_Boyle_Desc	DLCFreeze/Detective		Status: Low body core temperature	状态：核心体温过低
+DLCFreeze/Detective/WayneManorLadder	DLCFreeze/Detective		Civil War era ladder	南北战争时期的梯子
+DLCFreeze/Detective/BigIceWall_Title	DLCFreeze/Detective		CRYOGENIC ICE WALL	低温冰墙
+DLCFreeze/Detective/BigIceWall_Desc	DLCFreeze/Detective		Cryogenic ice density makes this wall impervious to blunt or explosive force. Can only be broken using a cryogenic drill.	低温冰密度很高，这面墙不怕钝击和爆炸。只有低温钻机才能打破。
+DLCFreeze/Detective/BrokenCryoTank_Title	DLCFreeze/Detective		DESTROYED CRYOTANK	损毁的低温罐
+DLCFreeze/Detective/BrokenCryoTank_Desc	DLCFreeze/Detective		A large, pressurized tank designed to store cryofluid at low temperatures. Destroyed by an internal explosion.	大型加压罐，用来在低温下储存低温液。被内部爆炸摧毁。
+DLCFreeze/Detective/DLC2DropPod_Title	DLCFreeze/Detective		DROP CONTAINER	空投箱
+DLCFreeze/Detective/DLC2DropPod	DLCFreeze/Detective		Designed to deliver gear anywhere in the field via the Batwing.	用蝙蝠战机把装备空投到任何地点。
+DLCFreeze/Detective/WayneManorHiddenDoor_Title	DLCFreeze/Detective		HIDDEN DOOR	暗门
+DLCFreeze/Detective/WayneManorHiddenDoor	DLCFreeze/Detective		Hidden door leading to the Batcave.	通往蝙蝠洞的暗门。
+DLCFreeze/Detective/WayneManorHiddenSwitch_Title	DLCFreeze/Detective		HIDDEN SWITCH	暗藏开关
+DLCFreeze/Detective/WayneManorHiddenSwitch	DLCFreeze/Detective		The switch hidden inside the statue opens a palm scanner security lock.	藏在雕像里的开关，会打开一个掌纹扫描安全锁。
+DLCFreeze/Detective/CryoDrillComponent_Title	DLCFreeze/Detective		CRYODRILL COMPONENT	低温钻机零件
+DLCFreeze/Detective/CryoDrillComponent_Desc	DLCFreeze/Detective		Component from the prototype GothCorp cryodrill.	哥谭集团低温钻机原型的零件。
+DLCFreeze/CrimeScene/CrimeScene10	DLCFreeze/CrimeScene		Case File 1231-2: A Cold, Cold Case	案件档案1231-2：冰冷的悬案
+DLCFreeze/CrimeScene/OWDLC2_CrimeScene	DLCFreeze/CrimeScene		Casefile 1231-1: Officer on Ice	案件档案1231-1：冰封警官
+DLCFreeze/Evidence/DLCGuard01	DLCFreeze/Evidence		GothCorp Security Guard	哥谭集团保安
+DLCFreeze/Evidence/DLCGuardShoe	DLCFreeze/Evidence		Security Guard's Shoe	保安的鞋
+DLCFreeze/Evidence/DLCHandPrint	DLCFreeze/Evidence		Palm Prints	掌印
+DLCFreeze/Evidence/DLCWorkBench	DLCFreeze/Evidence		Work Bench	工作台
+DLCFreeze/Evidence/DLCFrozenGuard	DLCFreeze/Evidence		GothCorp Security Guard	哥谭集团保安
+DLCFreeze/Evidence/DLCCryoTank	DLCFreeze/Evidence		Cryogenic Tank	低温罐
+DLCFreeze/Evidence/DLCCryoCannon	DLCFreeze/Evidence		Prototype Cryogenic Cannon	低温炮原型
+DLCFreeze/Evidence/DLCHandGun	DLCFreeze/Evidence		Pistol	手枪
+DLCFreeze/Evidence/DLCTireThreads	DLCFreeze/Evidence		Frozen Tire Treads	冰冻的轮印
+DLCFreeze/Evidence/DLCComputerFiles	DLCFreeze/Evidence		Computer Database	电脑数据库
+FRONTEND/Detective/Cryo_CanisterTitle	FRONTEND/Detective		CRYOGENIC FLUID CANISTER	低温液罐
+FRONTEND/Detective/Cryo_Canister	FRONTEND/Detective		Highly pressurized tank. Fluid contents will flash-freeze once exposed.	高压罐体。里面的液体一接触外界，就会急速冻结。
+FRONTEND/Detective/WayneCrest_Title	FRONTEND/Detective		WAYNE FAMILY CREST	韦恩家家徽
+FRONTEND/Detective/WayneCrest	FRONTEND/Detective		The Wayne Family Crest has fallen from its wall mount and is blocking the exit. Moving it aside will require some effort.	韦恩家的家徽从墙上掉了下来，挡住了出口。要把它移开，得费点力气。
+FRONTEND/Detective/HeatGloveCivilianRescueTitle	FRONTEND/Detective		FROZEN VICTIM	冰封受害者
+FRONTEND/Detective/HeatGloveCivilianRescue	FRONTEND/Detective		Encased in cryogenic ice. Requires intense, focused heat to break ice and revive the person.	被低温冰封住。需要高强度的集中加热，才能破冰，把人救醒。
+FRONTEND/Detective/HeatGlovesReceiverTitle	FRONTEND/Detective		CRYOGENERATOR CONTROL STATION	低温发生器控制台
+FRONTEND/Detective/HeatGlovesReceiver	FRONTEND/Detective		Control and regulate the flow, pressure, and temperature of cryofluids feeding the generator. Without these controls, the heat generated would raise the temperature of the room making cryogenic experiments impossible.	控制和调节供给发生器的低温液的流量、压力和温度。没有这些控制，产生的热量会让室温升高，低温实验就无法进行。
+FRONTEND/Detective/IcedBoxSwitch_title	FRONTEND/Detective		FROZEN SWITCH	冰封开关
+FRONTEND/Detective/IcedBoxSwitch	FRONTEND/Detective		Encased in cryogenic ice. Ice can be shattered using a heated projectile.	被低温冰封住。可以用加热的投掷物打碎冰。
+FRONTEND/Detective/NonIcedBoxSwitch_title	FRONTEND/Detective		CONTROL SWITCH	控制开关
+FRONTEND/Detective/NonIcedBoxSwitch	FRONTEND/Detective		Operates nearby equipment. Can be triggered by Batarang impact.	操作附近的设备。可以用蝙蝠镖撞击触发。
+FRONTEND/Detective/IcedGargoyle_title	FRONTEND/Detective		FROZEN GARGOYLE	冰封石像鬼
+FRONTEND/Detective/IcedGargoyle	FRONTEND/Detective		Encased in cryogenic ice. Ice can be shattered using a heated projectile.	被低温冰封住。可以用加热的投掷物打碎冰。
+FRONTEND/Detective/IcedVantagePoint_title	FRONTEND/Detective		FROZEN VANTAGE POINT	冰封制高点
+FRONTEND/Detective/IcedVantagePoint	FRONTEND/Detective		Encased in cryogenic ice. Ice can be shattered using a heated projectile.	被低温冰封住。可以用加热的投掷物打碎冰。
+FRONTEND/Detective/IcedGrate	FRONTEND/Detective		Cryogenic ice is impervious to blunt or explosive force. Can only be broken with intense heat.	低温冰不怕钝击和爆炸。只有高温才能打破。
+FRONTEND/Detective/IcedGrateTitle	FRONTEND/Detective		FROZEN VENT	冰封通风口
+FRONTEND/Detective/FallingStalagtite_title	FRONTEND/Detective		UNSTABLE STALACTITE	不稳定的冰锥
+FRONTEND/Detective/FallingStalagtite	FRONTEND/Detective		Made of cryogenic ice. Ice can be shattered using a heated projectile.	由低温冰构成。可以用加热的投掷物打碎冰。
+FRONTEND/Detective/IceWallTitle	FRONTEND/Detective		FROZEN SURFACE	冰封表面
+FRONTEND/Detective/IceWallPostGel	FRONTEND/Detective		Brittle ice will collapse with a controlled explosion.	易碎的冰，用可控爆炸就能炸塌。
+FRONTEND/Detective/WeakIceWall	FRONTEND/Detective		Cryogenic ice density makes this wall impervious to blunt or explosive force. Can only be broken with intense heat.	低温冰密度很高，这面墙不怕钝击和爆炸。只有高温才能打破。
+FRONTEND/Detective/WeakIceWallTitle	FRONTEND/Detective		WEAK ICE WALL	薄弱冰墙
+FRONTEND/Detective/FrozenWallTitle	FRONTEND/Detective		WALL OF ICE	冰墙
+FRONTEND/Detective/FrozenWall	FRONTEND/Detective		Cryogenic ice density makes this wall impervious to blunt or explosive force. Can only be broken with intense heat.	低温冰密度很高，这面墙不怕钝击和爆炸。只有高温才能打破。
+FRONTEND/Detective/IcedDisruptableControlBox_title	FRONTEND/Detective		FROZEN SECURITY PANEL	冰封安保面板
+FRONTEND/Detective/IcedDisruptableControlBox	FRONTEND/Detective		Encased in cryogenic ice. Ice can be shattered using a heated projectile.	被低温冰封住。可以用加热的投掷物打碎冰。
+FRONTEND/Detective/NonIcedDisruptableControlBox_title	FRONTEND/Detective		SECURITY PANEL	安保面板
+FRONTEND/Detective/NonIcedDisruptableControlBox	FRONTEND/Detective		Developed by WayneTech, these security panels are used throughout Gotham to protect municipal buildings.	由韦恩科技研发，哥谭各处都用这种安保面板来保护市政建筑。
+FRONTEND/Detective/IcedStaticJammer_title	FRONTEND/Detective		FROZEN JAMMER	冰封信号干扰器
+FRONTEND/Detective/IcedStaticJammer	FRONTEND/Detective		Encased in cryogenic ice. Ice can be shattered using a heated projectile.	被低温冰封住。可以用加热的投掷物打碎冰。
+FRONTEND/Detective/NonIcedStaticJammer_title	FRONTEND/Detective		JAMMER	信号干扰器
+FRONTEND/Detective/NonIcedStaticJammer	FRONTEND/Detective		Security device saturating local wireless bandwidth. Use of the Disruptor will restore ability for local communications.	占满附近无线带宽的安保装置。使用干扰器，就能恢复附近的通讯。
+FRONTEND/Detective/IcedWallTitle	FRONTEND/Detective		WALL OF ICE	冰墙
+FRONTEND/Detective/IcedWall	FRONTEND/Detective		Cryogenic ice density makes this wall impervious to blunt or explosive force. Can only be broken with intense heat.	低温冰密度很高，这面墙不怕钝击和爆炸。只有高温才能打破。
+FRONTEND/Detective/GlassFloorTitle	FRONTEND/Detective		GLASS FLOOR	玻璃地板
+FRONTEND/Detective/GlassFloor	FRONTEND/Detective		Structurally weak floors will collapse if enough force is applied.	结构脆弱的地板，受力够大就会塌陷。
+FRONTEND/Detective/XrayCannonParts_Title	FRONTEND/Detective		PROTOTYPE CRYOGENIC CANNON COMPONENTS	低温炮原型零件
+FRONTEND/Detective/XrayCannonParts	FRONTEND/Detective		Left over sundry parts from Freeze's prototype weapon	急冻人制造武器原型剩下的各种零件
+FRONTEND/Detective/XrayRollWires_Title	FRONTEND/Detective		ROLL WIRES	成卷电线
+FRONTEND/Detective/XrayRollWires	FRONTEND/Detective		Wires used to power Freeze's customized suit	为急冻人改装战衣供电的电线
+FRONTEND/Detective/XrayDuctTape_Title	FRONTEND/Detective		DUCT TAPE	强力胶带
+FRONTEND/Detective/XrayDuctTape	FRONTEND/Detective		Freeze pieced together his suit using whatever materials he had available	急冻人用手边能找到的一切材料，拼凑出了他的战衣
+FRONTEND/Detective/XraySoudure_Title	FRONTEND/Detective		SOLDER WIRE	焊锡丝
+FRONTEND/Detective/XraySoudure	FRONTEND/Detective		Parts of the suit were soldered together	战衣的部分零件是用焊锡焊在一起的
+FRONTEND/Detective/XrayTorch_Title	FRONTEND/Detective		ACETYLENE TORCH	乙炔焊枪
+FRONTEND/Detective/XrayTorch	FRONTEND/Detective		Parts of the suit were welded	战衣的部分零件是熔焊的
+FRONTEND/Detective/XrayScrewDriver_Title	FRONTEND/Detective		SCREWDRIVER	螺丝刀
+FRONTEND/Detective/XrayScrewDriver	FRONTEND/Detective		Tool used in construction of Freeze's suit	制造急冻人战衣用的工具
+FRONTEND/Detective/XrayFreezeCluster_Title	FRONTEND/Detective		CRYOCOOLANT	低温冷却剂
+FRONTEND/Detective/XrayFreezeCluster	FRONTEND/Detective		Supercoolant developed by Victor Fries to prevent the Cryodrill from overheating.	维克托·弗莱斯研发的超级冷却剂，防止低温钻机过热。
+FRONTEND/Detective/XrayStringRoll_Title	FRONTEND/Detective		ROLL OF STRING	一卷细绳
+FRONTEND/Detective/XrayStringRoll	FRONTEND/Detective		Likely not a component of the suit	大概不是战衣的零件
+FRONTEND/Detective/XrayPliers_Title	FRONTEND/Detective		PLIERS	钳子
+FRONTEND/Detective/XrayPliers	FRONTEND/Detective		Tool used in construction of Freeze's suit	制造急冻人战衣用的工具
+FRONTEND/Detective/XrayDrill_Title	FRONTEND/Detective		POWERDRILL	电钻
+FRONTEND/Detective/XrayDrill	FRONTEND/Detective		Tool used in construction of Freeze's suit	制造急冻人战衣用的工具
+FRONTEND/Detective/XrayComputer_Title	FRONTEND/Detective		COMPUTER	电脑
+FRONTEND/Detective/XrayComputer	FRONTEND/Detective		This computer is used to analyze cryogenic reactions in organic tissues	这台电脑用来分析有机组织的低温反应
+FRONTEND/Detective/XrayCryoTank_Title	FRONTEND/Detective		CRYOGENIC TANK	低温罐
+FRONTEND/Detective/XrayCryoTank	FRONTEND/Detective		Pressurized storage container of cryogenic chemicals	储存低温化学物质的加压容器
+FRONTEND/Detective/XrayHandGun_Title	FRONTEND/Detective		PISTOL	手枪
+FRONTEND/Detective/XrayHandGun	FRONTEND/Detective		Weapon used to bludgeon Victor Fries	用来殴打维克托·弗莱斯的武器
+FRONTEND/Detective/FrozenGuard_Title	FRONTEND/Detective		GOTHCORP SECURITY GUARD	哥谭集团保安
+FRONTEND/Detective/FrozenGuard	FRONTEND/Detective		Deceased	已死亡
+FRONTEND/Detective/MonoPod_Title	FRONTEND/Detective		MONOPOD	独脚架
+FRONTEND/Detective/MonoPod	FRONTEND/Detective		Generic mount used to prop up weapons for test firing	试射时支撑武器的通用支架
+FRONTEND/Detective/DeadGuard_Title	FRONTEND/Detective		GOTHCORP SECURITY GUARD	哥谭集团保安
+FRONTEND/Detective/DeadGuard	FRONTEND/Detective		Deceased	已死亡
+FRONTEND/Detective/AccessHatch_GothCorp_Title	FRONTEND/Detective		SERVICE HATCH	检修舱口
+FRONTEND/Detective/GothCorp_AccessHatch	FRONTEND/Detective		Hatch connecting the Fueling Prep Area to the Propellant service access.	连接燃料加注准备区和推进剂检修通道的舱口。
+FRONTEND/Detective/GothCorp_AccessHatchBoss	FRONTEND/Detective		Hatch connecting the Secure Testing Entry to the Cryogenic Testing Facility service access.	连接安全测试入口和低温测试设施检修通道的舱口。
+FRONTEND/Detective/AccessHatch_WayneManor_Title	FRONTEND/Detective		SERVICE HATCH	检修舱口
+FRONTEND/Detective/AccessHatch_WayneManor	FRONTEND/Detective		Hatch connecting the Wine Cellar to the Library.	连接酒窖和图书室的舱口。
+FRONTEND/Detective/Xray_Nora_Title	FRONTEND/Detective		NORA FRIES	诺拉·弗莱斯
+FRONTEND/Detective/Xray_Nora_Desc	FRONTEND/Detective		Status: Stable Cryostasis	状态：低温休眠稳定
+FRONTEND/Detective/Xray_Boyle_Title	FRONTEND/Detective		FERRIS BOYLE	费里斯·博伊尔
+FRONTEND/Detective/Xray_Boyle_Desc	FRONTEND/Detective		Status: Low body core temperature	状态：核心体温过低
+FRONTEND/Detective/WayneManorLadder	FRONTEND/Detective		Civil War era ladder	南北战争时期的梯子
+FRONTEND/Detective/BigIceWall_Title	FRONTEND/Detective		CRYOGENIC ICE WALL	低温冰墙
+FRONTEND/Detective/BigIceWall_Desc	FRONTEND/Detective		Cryogenic ice density makes this wall impervious to blunt or explosive force. Can only be broken using a cryogenic drill.	低温冰密度很高，这面墙不怕钝击和爆炸。只有低温钻机才能打破。
+FRONTEND/Detective/BrokenCryoTank_Title	FRONTEND/Detective		DESTROYED CRYOTANK	损毁的低温罐
+FRONTEND/Detective/BrokenCryoTank_Desc	FRONTEND/Detective		A large, pressurized tank designed to store cryofluid at low temperatures. Destroyed by an internal explosion.	大型加压罐，用来在低温下储存低温液。被内部爆炸摧毁。
+FRONTEND/Detective/DLC2DropPod_Title	FRONTEND/Detective		DROP CONTAINER	空投箱
+FRONTEND/Detective/DLC2DropPod	FRONTEND/Detective		Designed to deliver gear anywhere in the field via the Batwing.	用蝙蝠战机把装备空投到任何地点。
+FRONTEND/Detective/WayneManorHiddenDoor_Title	FRONTEND/Detective		HIDDEN DOOR	暗门
+FRONTEND/Detective/WayneManorHiddenDoor	FRONTEND/Detective		Hidden door leading to the Batcave.	通往蝙蝠洞的暗门。
+FRONTEND/Detective/WayneManorHiddenSwitch_Title	FRONTEND/Detective		HIDDEN SWITCH	暗藏开关
+FRONTEND/Detective/WayneManorHiddenSwitch	FRONTEND/Detective		The switch hidden inside the statue opens a palm scanner security lock.	藏在雕像里的开关，会打开一个掌纹扫描安全锁。
+FRONTEND/Detective/CryoDrillComponent_Title	FRONTEND/Detective		CRYODRILL COMPONENT	低温钻机零件
+FRONTEND/Detective/CryoDrillComponent_Desc	FRONTEND/Detective		Component from the prototype GothCorp cryodrill.	哥谭集团低温钻机原型的零件。
+FRONTEND/CrimeScene/CrimeScene10	FRONTEND/CrimeScene		Case File 1231-2: A Cold, Cold Case	案件档案1231-2：冰冷的悬案
+FRONTEND/CrimeScene/OWDLC2_CrimeScene	FRONTEND/CrimeScene		Casefile 1231-1: Officer on Ice	案件档案1231-1：冰封警官
+FRONTEND/Evidence/DLCGuard01	FRONTEND/Evidence		GothCorp Security Guard	哥谭集团保安
+FRONTEND/Evidence/DLCGuardShoe	FRONTEND/Evidence		Security Guard's Shoe	保安的鞋
+FRONTEND/Evidence/DLCHandPrint	FRONTEND/Evidence		Palm Prints	掌印
+FRONTEND/Evidence/DLCWorkBench	FRONTEND/Evidence		Work Bench	工作台
+FRONTEND/Evidence/DLCFrozenGuard	FRONTEND/Evidence		GothCorp Security Guard	哥谭集团保安
+FRONTEND/Evidence/DLCCryoTank	FRONTEND/Evidence		Cryogenic Tank	低温罐
+FRONTEND/Evidence/DLCCryoCannon	FRONTEND/Evidence		Prototype Cryogenic Cannon	低温炮原型
+FRONTEND/Evidence/DLCHandGun	FRONTEND/Evidence		Pistol	手枪
+FRONTEND/Evidence/DLCTireThreads	FRONTEND/Evidence		Frozen Tire Treads	冰冻的轮印
+FRONTEND/Evidence/DLCComputerFiles	FRONTEND/Evidence		Computer Database	电脑数据库
+GFxUI/Detective/LifeSignsMinimal	GFxUI/Detective		Life Signs: Minimal	生命迹象微弱

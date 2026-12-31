@@ -1,0 +1,199 @@
+id	scene	speaker	en	zh
+N2_BAT_BackToCell_BeforeStation_BATMN_010	返回牢房/N2_BAT_BackToCell_BeforeStation	蝙蝠侠	It shorted out.	短路了。
+N2_BAT_BackToCell_BeforeStation_ALFRD_020	返回牢房/N2_BAT_BackToCell_BeforeStation	阿尔弗雷德	This charge terminal is quite old.	这座充电装置相当老旧。
+N2_BAT_BackToCell_BeforeStation_BATMN_030	返回牢房/N2_BAT_BackToCell_BeforeStation	蝙蝠侠	Early 1900s, by the look of it. The wires weren't made to handle the voltage from my gauntlets.	看样子是二十世纪初的。这些电线承受不住我臂铠的电压。
+N2_BAT_BackToCell_BeforeStation_BATMN_040	返回牢房/N2_BAT_BackToCell_BeforeStation	蝙蝠侠	Alfred, have the drones repair the electric wiring on this terminal. I'll need it later.	阿尔弗雷德，让无人机修好这座装置的线路。我以后用得着。
+N2_BAT_BackToCell_BeforeStation_ALFRD_050	返回牢房/N2_BAT_BackToCell_BeforeStation	阿尔弗雷德	Of course, Master Bruce.	没问题，布鲁斯少爷。
+N2_BAT_BackToCell_ShockTermSoftlock_BATMN_010	返回牢房/N2_BAT_BackToCell_ShockTermSoftlock	蝙蝠侠	I'll come back to this later.	我晚点再回来处理。
+N2_BAT_BackToCell_Nudge_MATCH_010	返回牢房/N2_BAT_BackToCell_Nudge	马龙	Gotta get back to the cell.	得回牢房去。
+N2_BAT_BackToCell_Nudge_MATCH_020	返回牢房/N2_BAT_BackToCell_Nudge	马龙	Bolton'll kill Falcone in The Cage tomorrow. I better get back and rest.	明天博尔顿会在铁笼里杀掉法尔科内。我最好回去休息。
+N2_BAT_BackToCell_MatchesChatter_MATCH_010	返回牢房/N2_BAT_BackToCell_MatchesChatter	马龙	Bolton's got a lot of brass tryin' to kill Falcone.	博尔顿胆子真不小，竟然想杀法尔科内。
+N2_BAT_BackToCell_MatchesChatter_MATCH_020	返回牢房/N2_BAT_BackToCell_MatchesChatter	马龙	The Roman's lucky Batman needs his connections.	罗马人运气好，蝙蝠侠需要他的门路。
+N2_BAT_BackToCell_MatchesChatter_MATCH_030	返回牢房/N2_BAT_BackToCell_MatchesChatter	马龙	Fightin' Bolton without the suit won't be a walk in the park.	不穿战衣跟博尔顿打，可不会轻松。
+N2_BAT_BackToCell_MatchesChatter_MATCH_040	返回牢房/N2_BAT_BackToCell_MatchesChatter	马龙	But I didn't come here because it'd be easy.	但我又不是图轻松才来这里的。
+N2_BAT_BackToCell_MatchesElevator_MATCH_010	返回牢房/N2_BAT_BackToCell_MatchesElevator	马龙	For once, it's easier goin' up than comin' down.	难得一次，上去比下来容易。
+D3_GEN_WakeInCell_WakeupCall_HOBBS_010	醒来/D3_GEN_WakeInCell_WakeupCall	狱警霍布斯	Malone! Get your ass to The Cage, or you'll be in it!	马龙！快滚去铁笼，不然进笼子的就是你！
+D3_GEN_WakeInCell_WakeupCall_MATCH_020	醒来/D3_GEN_WakeInCell_WakeupCall	马龙	I gotta stop Bolton from killing Falcone.	我得阻止博尔顿杀法尔科内。
+D3_GEN_WakeInCell_Nudges_MATCH_010	醒来/D3_GEN_WakeInCell_Nudges	马龙	Everyone's at The Cage. Admin. Same place as Bolton's office.	大家都在铁笼。行政区。和博尔顿的办公室在一起。
+D3_GEN_WakeInCell_Nudges_MATCH_020	醒来/D3_GEN_WakeInCell_Nudges	马龙	If Falcone dies, so does my chance to investigate Crane.	法尔科内要是死了，我调查克莱恩的机会也就没了。
+D3_GEN_WakeInCell_Nudges_MATCH_030	醒来/D3_GEN_WakeInCell_Nudges	马龙	Bolton's about to kill Falcone in The Cage. I gotta get to Admin, right below Bolton's office.	博尔顿要在铁笼里杀法尔科内。我得去行政区，就在博尔顿办公室正下方。
+D3_GEN_InmatesReleased_DEAMR_010	醒来/D3_GEN_InmatesReleased	狱警迪默	All inmates report to Assembly!	所有囚犯到集合点报到！
+D3_GEN_InmatesReleased_WARIG_020	醒来/D3_GEN_InmatesReleased	狱警韦林	Move it!	快走！
+D3_GEN_WeskerAndWoodyEavesdrop_DonneganDead_WESKR_010	醒来/D3_GEN_WeskerAndWoodyEavesdrop_DonneganDead	阿诺德·韦斯克	What happened, Woody?	出什么事了，伍迪？
+D3_GEN_WeskerAndWoodyEavesdrop_DonneganDead_WOODY_020	醒来/D3_GEN_WeskerAndWoodyEavesdrop_DonneganDead	伍迪（韦斯克的木偶）	What happened?! You killed Donnegan. Those drugs Dr. Crane is giving you are messing with your head again.	出什么事了？！你杀了唐尼根。克莱恩医生给你的那些药又在搅乱你的脑子了。
+D3_GEN_WeskerAndWoodyEavesdrop_DonneganDead_WESKR_030	醒来/D3_GEN_WeskerAndWoodyEavesdrop_DonneganDead	阿诺德·韦斯克	Poor Donnegan. It was an accident. Like the last time.	可怜的唐尼根。那是意外。就像上次一样。
+D3_GEN_WeskerAndWoodyEavesdrop_DonneganDead_WOODY_040	醒来/D3_GEN_WeskerAndWoodyEavesdrop_DonneganDead	伍迪（韦斯克的木偶）	Riiight, an accident. Ugly SOB's looking stiffer than me. Sayonara, sonny boy. Can't say I'll miss that dragon breath.	可——不是嘛，意外。这丑八怪混蛋，看着比我还僵硬。再见了，小子。我可不会想念他那股口臭。
+D3_GEN_WeskerAndWoodyEavesdrop_DonneganDead_WOODY_060	醒来/D3_GEN_WeskerAndWoodyEavesdrop_DonneganDead	伍迪（韦斯克的木偶）	Ah, jeez, Arnie. No time for waterworks. We gotta clean this up.	啊，天哪，阿尼。没空掉眼泪了。咱们得把这收拾干净。
+D3_GEN_WeskerAndWoodyEavesdrop_DonneganDead_WOODY_070	醒来/D3_GEN_WeskerAndWoodyEavesdrop_DonneganDead	伍迪（韦斯克的木偶）	The guards aren't going to believe this was an accident unless we get moving.	咱们再不赶快动手，守卫不会相信这是意外的。
+D3_GEN_WeskerAndWoodyEavesdrop_DonneganDead_WOODY_080	醒来/D3_GEN_WeskerAndWoodyEavesdrop_DonneganDead	伍迪（韦斯克的木偶）	Now help me out here, will ya? My hands don't reach the floor.	来帮我一把，行吗？我的手够不到地。
+D3_GEN_YardEntrance_BRNDN_010	醒来/D3_GEN_YardEntrance	霍华德·布兰登	Get to The Cage, Malone.	去铁笼，马龙。
+D3_GEN_YardEntrance_BRNDN_020	醒来/D3_GEN_YardEntrance	霍华德·布兰登	Bolton's puttin' on a pain clinic.	博尔顿要开“疼痛门诊”了。
+D3_GEN_YardEntrance_BRNDN_030	醒来/D3_GEN_YardEntrance	霍华德·布兰登	Get goin', or I'll kick your ass here myself.	快走，不然我亲自在这揍你一顿。
+D3_GEN_BoltonFightIntro_Chatter_BOLTN_010	博尔顿的铁笼/D3_GEN_BoltonFightIntro_Chatter	莱尔·博尔顿	Welcome to The Cage!	欢迎来到铁笼！
+D3_GEN_BoltonFightIntro_Chatter_BOLTN_020	博尔顿的铁笼/D3_GEN_BoltonFightIntro_Chatter	莱尔·博尔顿	Now fight, you maggots!	打起来吧，你们这些蛆虫！
+D3_GEN_BoltonFightIntro_PeanutGallery_WARIG_010	博尔顿的铁笼/D3_GEN_BoltonFightIntro_PeanutGallery	狱警韦林	Whoa, Captain's about to murder Falcone!	哇，队长要杀法尔科内了！
+D3_GEN_BoltonFightIntro_PeanutGallery_DEAMR_020	博尔顿的铁笼/D3_GEN_BoltonFightIntro_PeanutGallery	狱警迪默	Hell yeah, this I gotta see!	太棒了，这我可得看看！
+D3_GEN_BoltonFightIntro_PASpeech_BOLTN_010	博尔顿的铁笼/D3_GEN_BoltonFightIntro_PASpeech	莱尔·博尔顿	All right, ORDER! ORDER!	好了，肃静！肃静！
+D3_GEN_BoltonFightIntro_PASpeech_BOLTN_030	博尔顿的铁笼/D3_GEN_BoltonFightIntro_PASpeech	莱尔·博尔顿	Blackgate...is dying.	黑门监狱……正在死去。
+D3_GEN_BoltonFightIntro_PASpeech_BOLTN_040	博尔顿的铁笼/D3_GEN_BoltonFightIntro_PASpeech	莱尔·博尔顿	Sick, with corruption.	病了，因为腐败。
+D3_GEN_BoltonFightIntro_PASpeech_BOLTN_050	博尔顿的铁笼/D3_GEN_BoltonFightIntro_PASpeech	莱尔·博尔顿	Delusion.	因为妄想。
+D3_GEN_BoltonFightIntro_PASpeech_BOLTN_060	博尔顿的铁笼/D3_GEN_BoltonFightIntro_PASpeech	莱尔·博尔顿	Entitlement.	因为自以为是。
+D3_GEN_BoltonFightIntro_PASpeech_BOLTN_070	博尔顿的铁笼/D3_GEN_BoltonFightIntro_PASpeech	莱尔·博尔顿	Worst of all, chaos.	最糟的是，因为混乱。
+D3_GEN_BoltonFightIntro_PASpeech_BOLTN_080	博尔顿的铁笼/D3_GEN_BoltonFightIntro_PASpeech	莱尔·博尔顿	To save Blackgate, there must be a blood-letting.	要拯救黑门监狱，就必须放血。
+D3_GEN_BoltonFightIntro_PASpeech_BOLTN_090	博尔顿的铁笼/D3_GEN_BoltonFightIntro_PASpeech	莱尔·博尔顿	I'm taking back control!	我要夺回控制权！
+D3_GUT_BoltonFightIntro_Arena_FALCN_020	博尔顿的铁笼/D3_GUT_BoltonFightIntro_Arena	卡迈恩·法尔科内	All right... All right!	好吧……好吧！
+D3_GUT_BoltonFightIntro_Arena_FALCN_025	博尔顿的铁笼/D3_GUT_BoltonFightIntro_Arena	卡迈恩·法尔科内	It's your prison.	这是你的监狱。
+D3_GUT_BoltonFightIntro_Arena_FALCN_040	博尔顿的铁笼/D3_GUT_BoltonFightIntro_Arena	卡迈恩·法尔科内	Now... Are we done here?	行了……咱们完事了吧？
+D3_GUT_BoltonFightIntro_Arena_BOLTN_050	博尔顿的铁笼/D3_GUT_BoltonFightIntro_Arena	莱尔·博尔顿	We’re just beginning.	我们才刚刚开始。
+D3_GUT_BoltonFightIntro_Arena_BOLTN_060	博尔顿的铁笼/D3_GUT_BoltonFightIntro_Arena	莱尔·博尔顿	Your death will bring new life to Blackgate!	你的死，将为黑门监狱带来新生！
+D3_GUT_BoltonFightIntro_Arena_FALCN_080	博尔顿的铁笼/D3_GUT_BoltonFightIntro_Arena	卡迈恩·法尔科内	Somebody help me!	谁来救救我！
+D3_GUT_BoltonFightIntro_Arena_FALCN_090	博尔顿的铁笼/D3_GUT_BoltonFightIntro_Arena	卡迈恩·法尔科内	Guards? Anyone!	守卫？谁都行！
+D3_GUT_BoltonFightIntro_Arena_BOLTN_110	博尔顿的铁笼/D3_GUT_BoltonFightIntro_Arena	莱尔·博尔顿	No one is coming to your rescue.	没有人会来救你。
+D3_GUT_BoltonFightIntro_Arena_BOLTN_120	博尔顿的铁笼/D3_GUT_BoltonFightIntro_Arena	莱尔·博尔顿	But I'll give you a fighting chance.	但我给你一个活命的机会。
+D3_GUT_BoltonFightIntro_Arena_BOLTN_130	博尔顿的铁笼/D3_GUT_BoltonFightIntro_Arena	莱尔·博尔顿	Lower the gates!	放下闸门！
+D3_GUT_BoltonFightIntro_Arena_BOLTN_140	博尔顿的铁笼/D3_GUT_BoltonFightIntro_Arena	莱尔·博尔顿	Do any of you wish to defend this scum?!	你们当中，有谁愿意保护这个人渣？！
+D3_GUT_BoltonFightIntro_ArenaInterrupt_MATCH_010	博尔顿的铁笼/D3_GUT_BoltonFightIntro_ArenaInterrupt	马龙	Enough!	够了！
+D3_GUT_BoltonFightIntro_ArenaInterrupt_BOLTN_020	博尔顿的铁笼/D3_GUT_BoltonFightIntro_ArenaInterrupt	莱尔·博尔顿	Well, Carmine.	哎呀，卡迈恩。
+D3_GUT_BoltonFightIntro_ArenaInterrupt_BOLTN_030	博尔顿的铁笼/D3_GUT_BoltonFightIntro_ArenaInterrupt	莱尔·博尔顿	Looks like someone’s still loyal to you after all.	看来还是有人忠于你。
+D3_GUT_BoltonFightIntro_Nudges_BOLTN_010	博尔顿的铁笼/D3_GUT_BoltonFightIntro_Nudges	莱尔·博尔顿	They're not cheering you on, Carmine. They're cheering your death!	他们不是在为你加油，卡迈恩。他们是在为你的死欢呼！
+D3_GUT_BoltonFightIntro_Nudges_BOLTN_020	博尔顿的铁笼/D3_GUT_BoltonFightIntro_Nudges	莱尔·博尔顿	No takers?! Animals...all of you.	没人愿意？！畜生……你们全都是。
+D3_GUT_BoltonFightIntro_Nudges_BOLTN_030	博尔顿的铁笼/D3_GUT_BoltonFightIntro_Nudges	莱尔·博尔顿	Your men are cowards, Carmine. Mobsters and guards alike.	你的人都是懦夫，卡迈恩。黑帮也好，守卫也好，都一样。
+D3_GUT_BoltonFightIntro_Nudges_MATCH_040	博尔顿的铁笼/D3_GUT_BoltonFightIntro_Nudges	马龙	I need Falcone alive. All right, Bolton. Let's go.	我需要法尔科内活着。好吧，博尔顿。来吧。
+D3_GUT_BoltonFight_SquareUp_BOLTN_010	对战博尔顿/D3_GUT_BoltonFight_SquareUp	莱尔·博尔顿	You're what the family sent?	家族就派了你来？
+D3_GUT_BoltonFight_SquareUp_BOLTN_020	对战博尔顿/D3_GUT_BoltonFight_SquareUp	莱尔·博尔顿	The Falcone blood's running thin.	法尔科内家的血，看来是越来越稀了。
+D3_GUT_BoltonFight_SquareUp_BOLTN_030	对战博尔顿/D3_GUT_BoltonFight_SquareUp	莱尔·博尔顿	But your blood will run plenty, Malone.	不过你的血会流个够，马龙。
+D3_GUT_BoltonFight_PowerUpOne_BOLTN_010	对战博尔顿/D3_GUT_BoltonFight_PowerUpOne	莱尔·博尔顿	Just another one of the Roman's lapdogs.	不过是罗马人的又一条哈巴狗。
+D3_GUT_BoltonFight_PowerUpOne_BOLTN_020	对战博尔顿/D3_GUT_BoltonFight_PowerUpOne	莱尔·博尔顿	Time to put you down for good.	该让你永远趴下了。
+D3_GUT_BoltonFight_BatteryOne_BOLTN_010	对战博尔顿/D3_GUT_BoltonFight_BatteryOne	莱尔·博尔顿	Insubordinate whelp! Big mistake.	不服管教的小崽子！大错特错。
+D3_GUT_BoltonFight_BatteryOne_BOLTN_020	对战博尔顿/D3_GUT_BoltonFight_BatteryOne	莱尔·博尔顿	Insubordinate whelp! You're making a big mistake, Malone!	不服管教的小崽子！你犯了大错，马龙！
+D3_GUT_BoltonFight_PowerUpTwo_BOLTN_010	对战博尔顿/D3_GUT_BoltonFight_PowerUpTwo	莱尔·博尔顿	Whatever Falcone paid you, it wasn't enough!	不管法尔科内付了你多少钱，都不够！
+D3_GUT_BoltonFight_BatteryTwo_BOLTN_010	对战博尔顿/D3_GUT_BoltonFight_BatteryTwo	莱尔·博尔顿	Son of a bitch! This is my prison!	狗娘养的！这是“我的”监狱！
+D3_GUT_BoltonFight_PowerUpThree_BOLTN_010	对战博尔顿/D3_GUT_BoltonFight_PowerUpThree	莱尔·博尔顿	You and Falcone get closed casket funerals. Both of you!	你和法尔科内都会死得没法开棺见人。你们两个！
+D3_GUT_BoltonFight_GameSetMatches_MATCH_010	对战博尔顿/D3_GUT_BoltonFight_GameSetMatches	马龙	HURT PEOPLE!?	伤害别人？！
+D3_GUT_BoltonFight_GameSetMatches_BOLTN_020	对战博尔顿/D3_GUT_BoltonFight_GameSetMatches	莱尔·博尔顿	Malone...	马龙……
+D3_GUT_BoltonFight_GameSetMatches_BOLTN_030	对战博尔顿/D3_GUT_BoltonFight_GameSetMatches	莱尔·博尔顿	What demon bitch gave birth to you?	你是哪个恶魔婊子生出来的？
+D3_GUT_BoltonFight_GameSetMatches_MATCH_050	对战博尔顿/D3_GUT_BoltonFight_GameSetMatches	马龙	HURT PEOPLE!?	伤害别人？！
+D3_GUT_BoltonFight_GameSetMatches_PEARS_055	对战博尔顿/D3_GUT_BoltonFight_GameSetMatches	狱警皮尔逊	This doesn't look good. Cap ain't movin'.	情况不妙。队长不动了。
+D3_GUT_BoltonFight_GameSetMatches_PEARS_057	对战博尔顿/D3_GUT_BoltonFight_GameSetMatches	狱警皮尔逊	He's gonna kill 'im!	他要把他打死了！
+D3_GUT_BoltonFight_GameSetMatches_LAMAS_060	对战博尔顿/D3_GUT_BoltonFight_GameSetMatches	狱警拉马斯	Someone get in there! Go! Go! Go!	来人进去啊！快！快！快！
+D3_GUT_BoltonFight_GameSetMatches_WARIG_065	对战博尔顿/D3_GUT_BoltonFight_GameSetMatches	狱警韦林	He's out cold!	他昏过去了！
+D3_GUT_BoltonFight_GameSetMatches_HOBBS_070	对战博尔顿/D3_GUT_BoltonFight_GameSetMatches	狱警霍布斯	Stop. He's done.	住手。他不行了。
+D3_GUT_BoltonFight_GameSetMatches_MESSN_080	对战博尔顿/D3_GUT_BoltonFight_GameSetMatches	狱警梅辛杰	His face is hamburger, stop!	他的脸都打成肉饼了，住手！
+D3_GUT_BoltonFight_GameSetMatches_TRACE_085	对战博尔顿/D3_GUT_BoltonFight_GameSetMatches	TYGER守卫	Stop! You're gonna kill Captain Bolton!	住手！你要打死博尔顿队长了！
+D3_GUT_BoltonFight_GameSetMatches_TRACE_090	对战博尔顿/D3_GUT_BoltonFight_GameSetMatches	TYGER守卫	Get him outta there!	把他弄出去！
+D3_GUT_BoltonFight_GameSetMatches_ANAMW_100	对战博尔顿/D3_GUT_BoltonFight_GameSetMatches	狱警阿南瓦塔纳	Captain. Captain!	队长。队长！
+D3_GUT_BoltonFight_GameSetMatches_TRACE_110	对战博尔顿/D3_GUT_BoltonFight_GameSetMatches	TYGER守卫	He's breathing.	他还有气。
+D3_GUT_BoltonFight_GameSetMatches_TRACE_120	对战博尔顿/D3_GUT_BoltonFight_GameSetMatches	TYGER守卫	You're done, Malone.	你完了，马龙。
+D3_GUT_BoltonFight_GameSetMatchesAlt_BOLTN_010	对战博尔顿/D3_GUT_BoltonFight_GameSetMatchesAlt	莱尔·博尔顿	What demon bitch gave birth to you?	你是哪个恶魔婊子生出来的？
+D3_GUT_BoltonFight_StunOpening1_BOLTN_010	交战中的喊话与提示/D3_GUT_BoltonFight_StunOpening1	莱尔·博尔顿	If you're the Roman's saving grace, he's cursed!	如果你就是罗马人的救星，那他真是受了诅咒！
+D3_GUT_BoltonFight_StunOpening1_BOLTN_020	交战中的喊话与提示/D3_GUT_BoltonFight_StunOpening1	莱尔·博尔顿	Get used to punishment.	习惯惩罚吧。
+D3_GUT_BoltonFight_StunOpening1_BOLTN_030	交战中的喊话与提示/D3_GUT_BoltonFight_StunOpening1	莱尔·博尔顿	No parole. No privileges. Only pain.	没有假释。没有特权。只有痛苦。
+D3_GUT_BoltonFight_StunOpening1_BOLTN_040	交战中的喊话与提示/D3_GUT_BoltonFight_StunOpening1	莱尔·博尔顿	You brought this on yourself!	这是你自找的！
+D3_GUT_BoltonFight_StunOpening1_BOLTN_050	交战中的喊话与提示/D3_GUT_BoltonFight_StunOpening1	莱尔·博尔顿	You'll bleed out in Solitary.	你会在禁闭区里流干血。
+D3_GUT_BoltonFight_StunOpening2_BOLTN_010	交战中的喊话与提示/D3_GUT_BoltonFight_StunOpening2	莱尔·博尔顿	You'll leave in a body bag, Malone.	你会躺在裹尸袋里离开，马龙。
+D3_GUT_BoltonFight_StunOpening2_BOLTN_020	交战中的喊话与提示/D3_GUT_BoltonFight_StunOpening2	莱尔·博尔顿	When I'm done, you'll beg for the chair.	等我收拾完你，你会求着坐电椅。
+D3_GUT_BoltonFight_StunOpening2_BOLTN_030	交战中的喊话与提示/D3_GUT_BoltonFight_StunOpening2	莱尔·博尔顿	I'll beat you within an inch of your misbegotten life!	我要把你揍得只剩一口气，你这杂种！
+D3_GUT_BoltonFight_StunOpening2_BOLTN_040	交战中的喊话与提示/D3_GUT_BoltonFight_StunOpening2	莱尔·博尔顿	You won't survive the day!	你活不过今天！
+D3_GUT_BoltonFight_StunOpening2_BOLTN_050	交战中的喊话与提示/D3_GUT_BoltonFight_StunOpening2	莱尔·博尔顿	No regard for authority. I'll change that!	目无权威。我会让你改！
+D3_GUT_BoltonFight_StunOpening3_BOLTN_010	交战中的喊话与提示/D3_GUT_BoltonFight_StunOpening3	莱尔·博尔顿	Watching this, Carmine?! 'Cause you're next!	看着吗，卡迈恩？！下一个就是你！
+D3_GUT_BoltonFight_StunOpening3_BOLTN_020	交战中的喊话与提示/D3_GUT_BoltonFight_StunOpening3	莱尔·博尔顿	I will cleanse Gotham of criminals like you!	我要把你这样的罪犯从哥谭清除干净！
+D3_GUT_BoltonFight_StunOpening3_BOLTN_030	交战中的喊话与提示/D3_GUT_BoltonFight_StunOpening3	莱尔·博尔顿	You're everything that's wrong with this world!	这个世界的错，全都在你这种人身上！
+D3_GUT_BoltonFight_StunOpening3_BOLTN_040	交战中的喊话与提示/D3_GUT_BoltonFight_StunOpening3	莱尔·博尔顿	Scum like you must be kept in line!	你这种人渣，就得管教！
+D3_GUT_BoltonFight_StunOpening3_BOLTN_050	交战中的喊话与提示/D3_GUT_BoltonFight_StunOpening3	莱尔·博尔顿	You should be locked up in a cage without a key!	你就该锁进没有钥匙的笼子里！
+D3_GUT_BoltonFight_StunOpening3_BOLTN_060	交战中的喊话与提示/D3_GUT_BoltonFight_StunOpening3	莱尔·博尔顿	Punishment is justice!	惩罚就是正义！
+D3_GUT_BoltonFight_ComboTalkback1_BOLTN_010	交战中的喊话与提示/D3_GUT_BoltonFight_ComboTalkback1	莱尔·博尔顿	Lucky punch. But now your luck's run out.	走运的一拳。不过你的运气到头了。
+D3_GUT_BoltonFight_ComboTalkback1_BOLTN_020	交战中的喊话与提示/D3_GUT_BoltonFight_ComboTalkback1	莱尔·博尔顿	Clever. That all you got?	挺聪明。你就这点本事？
+D3_GUT_BoltonFight_ComboTalkback1_BOLTN_030	交战中的喊话与提示/D3_GUT_BoltonFight_ComboTalkback1	莱尔·博尔顿	You actually think you're winning. Pathetic.	你还真以为自己要赢了。可悲。
+D3_GUT_BoltonFight_ComboTalkback2_BOLTN_010	交战中的喊话与提示/D3_GUT_BoltonFight_ComboTalkback2	莱尔·博尔顿	You flea! Think that bite will stop me?!	你这跳蚤！以为咬一口就能拦住我？！
+D3_GUT_BoltonFight_ComboTalkback2_BOLTN_020	交战中的喊话与提示/D3_GUT_BoltonFight_ComboTalkback2	莱尔·博尔顿	Hold still, you squirrely bastard.	别动，你这滑溜的混蛋。
+D3_GUT_BoltonFight_ComboTalkback2_BOLTN_030	交战中的喊话与提示/D3_GUT_BoltonFight_ComboTalkback2	莱尔·博尔顿	The little man gets a little hope. You're nothing!	小人物有了一点希望。你什么都不是！
+D3_GUT_BoltonFight_ComboTalkback3_BOLTN_010	交战中的喊话与提示/D3_GUT_BoltonFight_ComboTalkback3	莱尔·博尔顿	Son of a— I'll break you!	狗娘养——我要废了你！
+D3_GUT_BoltonFight_ComboTalkback3_BOLTN_020	交战中的喊话与提示/D3_GUT_BoltonFight_ComboTalkback3	莱尔·博尔顿	You dare lay your hands on me!? Die!	你竟敢对我动手？！去死！
+D3_GUT_BoltonFight_ComboTalkback3_BOLTN_030	交战中的喊话与提示/D3_GUT_BoltonFight_ComboTalkback3	莱尔·博尔顿	I was gonna let you crawl out. Not anymore.	我本来打算让你爬出去。现在没门了。
+D3_GUT_BoltonFight_ElectricShield_BOLTN_010	交战中的喊话与提示/D3_GUT_BoltonFight_ElectricShield	莱尔·博尔顿	Not gonna work!	没用的！
+D3_GUT_BoltonFight_ElectricShield_BOLTN_020	交战中的喊话与提示/D3_GUT_BoltonFight_ElectricShield	莱尔·博尔顿	Bet that stings.	很疼吧。
+D3_GUT_BoltonFight_ElectricShield_BOLTN_040	交战中的喊话与提示/D3_GUT_BoltonFight_ElectricShield	莱尔·博尔顿	Nice try, idiot.	想得美，白痴。
+D3_GUT_BoltonFight_ElectricShield_BOLTN_050	交战中的喊话与提示/D3_GUT_BoltonFight_ElectricShield	莱尔·博尔顿	Feeling numb?	麻不麻？
+D3_GUT_BoltonFight_DodgeTalkback_BOLTN_010	交战中的喊话与提示/D3_GUT_BoltonFight_DodgeTalkback	莱尔·博尔顿	Stop running!	别跑！
+D3_GUT_BoltonFight_DodgeTalkback_BOLTN_020	交战中的喊话与提示/D3_GUT_BoltonFight_DodgeTalkback	莱尔·博尔顿	Get back here!	给我回来！
+D3_GUT_BoltonFight_DodgeTalkback_BOLTN_030	交战中的喊话与提示/D3_GUT_BoltonFight_DodgeTalkback	莱尔·博尔顿	Face me!	面对我！
+D3_GUT_BoltonFight_DodgeTalkback_BOLTN_040	交战中的喊话与提示/D3_GUT_BoltonFight_DodgeTalkback	莱尔·博尔顿	Stand your ground, Malone!	站着别动，马龙！
+D3_GUT_BoltonFight_DodgeTalkback_BOLTN_050	交战中的喊话与提示/D3_GUT_BoltonFight_DodgeTalkback	莱尔·博尔顿	Fight me!	跟我打！
+D3_GUT_BoltonFight_Chokehold_BOLTN_010	交战中的喊话与提示/D3_GUT_BoltonFight_Chokehold	莱尔·博尔顿	No escape!	你逃不掉！
+D3_GUT_BoltonFight_Chokehold_BOLTN_020	交战中的喊话与提示/D3_GUT_BoltonFight_Chokehold	莱尔·博尔顿	I'll break your neck.	我要拧断你的脖子。
+D3_GUT_BoltonFight_Chokehold_BOLTN_030	交战中的喊话与提示/D3_GUT_BoltonFight_Chokehold	莱尔·博尔顿	Gotcha!	抓到你了！
+D3_GUT_BoltonFight_Chokehold_BOLTN_040	交战中的喊话与提示/D3_GUT_BoltonFight_Chokehold	莱尔·博尔顿	Stop resisting!	别反抗！
+D3_GUT_BoltonFight_Chokehold_BOLTN_050	交战中的喊话与提示/D3_GUT_BoltonFight_Chokehold	莱尔·博尔顿	I wanna hear you choke.	我要听你窒息的声音。
+D3_GUT_BoltonFight_Chokehold_BOLTN_060	交战中的喊话与提示/D3_GUT_BoltonFight_Chokehold	莱尔·博尔顿	Falcone! Behold your defender.	法尔科内！看看你的保护人。
+D3_GUT_BoltonFight_Blinded_BOLTN_010	交战中的喊话与提示/D3_GUT_BoltonFight_Blinded	莱尔·博尔顿	My eyes!	我的眼睛！
+D3_GUT_BoltonFight_Blinded_BOLTN_020	交战中的喊话与提示/D3_GUT_BoltonFight_Blinded	莱尔·博尔顿	The hell?!	什么鬼？！
+D3_GUT_BoltonFight_Blinded_BOLTN_030	交战中的喊话与提示/D3_GUT_BoltonFight_Blinded	莱尔·博尔顿	Scum!	人渣！
+D3_GUT_BoltonFight_Blinded_BOLTN_040	交战中的喊话与提示/D3_GUT_BoltonFight_Blinded	莱尔·博尔顿	Agh!	啊！
+D3_GUT_BoltonFight_Blinded_BOLTN_050	交战中的喊话与提示/D3_GUT_BoltonFight_Blinded	莱尔·博尔顿	Sand?! You child!	沙子？！你是小孩吗？！
+D3_GUT_BoltonFight_Blinded_BOLTN_060	交战中的喊话与提示/D3_GUT_BoltonFight_Blinded	莱尔·博尔顿	Dammit!	该死！
+D3_GUT_BoltonFight_Blinded_BOLTN_070	交战中的喊话与提示/D3_GUT_BoltonFight_Blinded	莱尔·博尔顿	I can't see!	我看不见了！
+D3_GUT_BoltonFight_Blinded_BOLTN_080	交战中的喊话与提示/D3_GUT_BoltonFight_Blinded	莱尔·博尔顿	Now you're pissing me off!	你惹毛我了！
+D3_GUT_BoltonFight_Blinded_BOLTN_090	交战中的喊话与提示/D3_GUT_BoltonFight_Blinded	莱尔·博尔顿	Stings... Can't see!	刺得疼……看不见了！
+D3_GUT_BoltonFight_Blinded_BOLTN_100	交战中的喊话与提示/D3_GUT_BoltonFight_Blinded	莱尔·博尔顿	Sand?! What are you, six?	沙子？！你几岁，六岁吗？
+D3_GUT_BoltonFight_Blinded_BOLTN_110	交战中的喊话与提示/D3_GUT_BoltonFight_Blinded	莱尔·博尔顿	Dammit! Can't see a thing!	该死！什么也看不见！
+D3_GUT_BoltonFight_Blinded_BOLTN_120	交战中的喊话与提示/D3_GUT_BoltonFight_Blinded	莱尔·博尔顿	You're gonna pay for that, Malone!	你会付出代价的，马龙！
+D3_GUT_BoltonFight_Blinded_BOLTN_130	交战中的喊话与提示/D3_GUT_BoltonFight_Blinded	莱尔·博尔顿	Now you're just pissing me off!	你这只会惹毛我！
+D3_GUT_BoltonFight_AgainstWall_BOLTN_010	交战中的喊话与提示/D3_GUT_BoltonFight_AgainstWall	莱尔·博尔顿	Back off!	退后！
+D3_GUT_BoltonFight_AgainstWall_BOLTN_020	交战中的喊话与提示/D3_GUT_BoltonFight_AgainstWall	莱尔·博尔顿	Move!	让开！
+D3_GUT_BoltonFight_AgainstWall_BOLTN_030	交战中的喊话与提示/D3_GUT_BoltonFight_AgainstWall	莱尔·博尔顿	I'll crush you!	我要碾碎你！
+D3_GUT_BoltonFight_AgainstWall_BOLTN_040	交战中的喊话与提示/D3_GUT_BoltonFight_AgainstWall	莱尔·博尔顿	Think I'm cornered?	以为我被逼到角落了？
+D3_GUT_BoltonFight_AgainstWall_BOLTN_050	交战中的喊话与提示/D3_GUT_BoltonFight_AgainstWall	莱尔·博尔顿	You think I'm trapped? Think again!	你以为我无路可退？再想想吧！
+D3_GUT_BoltonFight_AgainstWall_BOLTN_060	交战中的喊话与提示/D3_GUT_BoltonFight_AgainstWall	莱尔·博尔顿	You're the one with no way out!	没有退路的是你！
+D3_GUT_BoltonFight_AgainstWall_BOLTN_070	交战中的喊话与提示/D3_GUT_BoltonFight_AgainstWall	莱尔·博尔顿	I don't back down!	我绝不后退！
+D3_GUT_BoltonFight_BoltonBlocks_BOLTN_010	交战中的喊话与提示/D3_GUT_BoltonFight_BoltonBlocks	莱尔·博尔顿	I can read your tell!	你要出什么招，我一眼就看穿！
+D3_GUT_BoltonFight_BoltonBlocks_BOLTN_020	交战中的喊话与提示/D3_GUT_BoltonFight_BoltonBlocks	莱尔·博尔顿	Predictable!	太好猜了！
+D3_GUT_BoltonFight_BoltonBlocks_BOLTN_030	交战中的喊话与提示/D3_GUT_BoltonFight_BoltonBlocks	莱尔·博尔顿	You can't hit me!	你打不中我！
+D3_GUT_BoltonFight_BoltonBlocks_BOLTN_040	交战中的喊话与提示/D3_GUT_BoltonFight_BoltonBlocks	莱尔·博尔顿	Too easy! I see every punch coming!	太容易了！你的每一拳我都看得见！
+D3_GUT_BoltonFight_BoltonBlocks_BOLTN_050	交战中的喊话与提示/D3_GUT_BoltonFight_BoltonBlocks	莱尔·博尔顿	Predictable! Can't catch me off guard.	太好猜了！休想打我个措手不及。
+D3_GUT_BoltonFight_BoltonBlocks_BOLTN_060	交战中的喊话与提示/D3_GUT_BoltonFight_BoltonBlocks	莱尔·博尔顿	You can't touch me!	你碰不到我！
+D3_GUT_BoltonFight_ChainConnect1_BOLTN_010	交战中的喊话与提示/D3_GUT_BoltonFight_ChainConnect1	莱尔·博尔顿	Bet that stings!	很疼吧！
+D3_GUT_BoltonFight_ChainConnect1_BOLTN_020	交战中的喊话与提示/D3_GUT_BoltonFight_ChainConnect1	莱尔·博尔顿	Too slow!	太慢了！
+D3_GUT_BoltonFight_ChainConnect1_BOLTN_030	交战中的喊话与提示/D3_GUT_BoltonFight_ChainConnect1	莱尔·博尔顿	Right in the face.	正中面门。
+D3_GUT_BoltonFight_ChainConnect1_BOLTN_040	交战中的喊话与提示/D3_GUT_BoltonFight_ChainConnect1	莱尔·博尔顿	You really don't dodge 'em, do you?	你还真是不会躲啊？
+D3_GUT_BoltonFight_ChainConnect1_BOLTN_050	交战中的喊话与提示/D3_GUT_BoltonFight_ChainConnect1	莱尔·博尔顿	I'll crush you if you don't move!	你不动，我就碾碎你！
+D3_GUT_BoltonFight_ChainConnect1_BOLTN_060	交战中的喊话与提示/D3_GUT_BoltonFight_ChainConnect1	莱尔·博尔顿	Thanks for standing there.	多谢你站在那不动。
+D3_GUT_BoltonFight_ChainConnect2_BOLTN_010	交战中的喊话与提示/D3_GUT_BoltonFight_ChainConnect2	莱尔·博尔顿	Gotta be faster than that!	得再快一点才行！
+D3_GUT_BoltonFight_ChainConnect2_BOLTN_020	交战中的喊话与提示/D3_GUT_BoltonFight_ChainConnect2	莱尔·博尔顿	How's your head feel?	你的脑袋感觉怎么样？
+D3_GUT_BoltonFight_ChainConnect2_BOLTN_030	交战中的喊话与提示/D3_GUT_BoltonFight_ChainConnect2	莱尔·博尔顿	Slow on your feet, Malone!	你脚下真慢，马龙！
+D3_GUT_BoltonFight_ChainConnect2_BOLTN_040	交战中的喊话与提示/D3_GUT_BoltonFight_ChainConnect2	莱尔·博尔顿	You dodged right into my swing!	你正好躲到我的链子上！
+D3_GUT_BoltonFight_ChainConnect2_BOLTN_050	交战中的喊话与提示/D3_GUT_BoltonFight_ChainConnect2	莱尔·博尔顿	Walked right into it! Idiot.	自己撞上来了！白痴。
+D3_GUT_BoltonFight_ChainConnect2_BOLTN_060	交战中的喊话与提示/D3_GUT_BoltonFight_ChainConnect2	莱尔·博尔顿	You always dodge into the line of fire?	你总是往枪口上躲吗？
+D3_GUT_BoltonFight_ChainConnect2_BOLTN_070	交战中的喊话与提示/D3_GUT_BoltonFight_ChainConnect2	莱尔·博尔顿	Wrong way, Malone!	躲错边了，马龙！
+D3_GUT_BoltonFight_HoorahBolton_GREEN_010	交战中的喊话与提示/D3_GUT_BoltonFight_HoorahBolton	狱警格林	Matches is dead.	火柴死定了。
+D3_GUT_BoltonFight_HoorahBolton_BAZOS_020	交战中的喊话与提示/D3_GUT_BoltonFight_HoorahBolton	巴佐斯	Bolton's gonna wipe the floor with this guy.	博尔顿会把这家伙揍趴下。
+D3_GUT_BoltonFight_HoorahBolton_HANES_030	交战中的喊话与提示/D3_GUT_BoltonFight_HoorahBolton	黑恩斯	Malone ain't makin' it to parole.	马龙活不到假释了。
+D3_GUT_BoltonFight_HoorahBolton_LAGAS_030	交战中的喊话与提示/D3_GUT_BoltonFight_HoorahBolton	拉加斯	Now this I gotta see!	这我可得看看！
+D3_GUT_BoltonFight_HoorahBolton_NOVOK_040	交战中的喊话与提示/D3_GUT_BoltonFight_HoorahBolton	诺沃哈特尼	You belong here, Malone!	你就该待在这里，马龙！
+D3_GUT_BoltonFight_HoorahBolton_WLKER_040	交战中的喊话与提示/D3_GUT_BoltonFight_HoorahBolton	沃克	Show Bolton yer as mean as y'are ugly!	让博尔顿看看，你有多丑就有多狠！
+D3_GUT_BoltonFight_HoorahBolton_BASTN_050	交战中的喊话与提示/D3_GUT_BoltonFight_HoorahBolton	巴斯蒂安	He's gonna die with Falcone.	他会跟法尔科内一起死。
+D3_GUT_BoltonFight_HoorahBolton_SPANG_050	交战中的喊话与提示/D3_GUT_BoltonFight_HoorahBolton	斯潘格勒	Bolton ain't ready for this.	博尔顿可应付不了这个。
+D3_GUT_BoltonFight_HoorahBolton_ALEXA_050	交战中的喊话与提示/D3_GUT_BoltonFight_HoorahBolton	亚历山大	Bolton's done. DONE!	博尔顿完了。完了！
+D3_GUT_BoltonFight_HoorahMatches_KANCH_010	交战中的喊话与提示/D3_GUT_BoltonFight_HoorahMatches	坎查纳威尼	Get 'em Malone!	揍他，马龙！
+D3_GUT_BoltonFight_HintCounter_MATCH_010	交战中的喊话与提示/D3_GUT_BoltonFight_HintCounter	马龙	I need to counter.	我得反击。
+D3_GUT_BoltonFight_HintCounter_MATCH_020	交战中的喊话与提示/D3_GUT_BoltonFight_HintCounter	马龙	Gotta let 'im swing first.	得让他先出手。
+D3_GUT_BoltonFight_HintCounter_MATCH_030	交战中的喊话与提示/D3_GUT_BoltonFight_HintCounter	马龙	Bolton's big. I can counter him.	博尔顿块头大。我可以反击他。
+D3_GUT_BoltonFight_HintCounter_MATCH_040	交战中的喊话与提示/D3_GUT_BoltonFight_HintCounter	马龙	He'll block me if I punch first.	我先出拳，他就会格挡。
+D3_GUT_BoltonFight_HintCounter_MATCH_050	交战中的喊话与提示/D3_GUT_BoltonFight_HintCounter	马龙	Can't hit first. He'll counter.	不能先出手。他会反击。
+D3_GUT_BoltonFight_HintNoDodge_MATCH_010	交战中的喊话与提示/D3_GUT_BoltonFight_HintNoDodge	马龙	Runnin' won't help.	跑是没用的。
+D3_GUT_BoltonFight_HintNoDodge_MATCH_020	交战中的喊话与提示/D3_GUT_BoltonFight_HintNoDodge	马龙	This ain't a hit-and-run fight.	这种架不能打了就跑。
+D3_GUT_BoltonFight_HintNoDodge_MATCH_030	交战中的喊话与提示/D3_GUT_BoltonFight_HintNoDodge	马龙	Gotta stand my ground.	我得站稳了打。
+D3_GUT_BoltonFight_HintChainDodge1_MATCH_010	交战中的喊话与提示/D3_GUT_BoltonFight_HintChainDodge1	马龙	Can't block that chain.	那条链子挡不住。
+D3_GUT_BoltonFight_HintChainDodge1_MATCH_020	交战中的喊话与提示/D3_GUT_BoltonFight_HintChainDodge1	马龙	I can sidestep that chain.	我可以侧身躲开那条链子。
+D3_GUT_BoltonFight_HintChainDodge1_MATCH_030	交战中的喊话与提示/D3_GUT_BoltonFight_HintChainDodge1	马龙	Better dodge that chain.	最好躲开那条链子。
+D3_GUT_BoltonFight_HintChainDodge2_MATCH_010	交战中的喊话与提示/D3_GUT_BoltonFight_HintChainDodge2	马龙	I'll dodge his diagonal attacks in the right direction.	他的斜向攻击，我得往正确的方向躲。
+D3_GUT_BoltonFight_HintChainDodge2_MATCH_020	交战中的喊话与提示/D3_GUT_BoltonFight_HintChainDodge2	马龙	I can step under his swing.	我可以从他挥的链子下面钻过去。
+D3_GUT_BoltonFight_HintChainDodge2_MATCH_030	交战中的喊话与提示/D3_GUT_BoltonFight_HintChainDodge2	马龙	He'll miss if I sidestep under his attack.	我从他的攻击下面侧身躲过去，他就打不中。
+D3_GUT_BoltonFight_HintShock_MATCH_010	交战中的喊话与提示/D3_GUT_BoltonFight_HintShock	马龙	Can't hit him while he's hot.	他带电的时候不能打。
+D3_GUT_BoltonFight_HintShock_MATCH_020	交战中的喊话与提示/D3_GUT_BoltonFight_HintShock	马龙	Gotta power this guy down.	得让这家伙断电。
+D3_GUT_BoltonFight_HintShock_MATCH_030	交战中的喊话与提示/D3_GUT_BoltonFight_HintShock	马龙	Electricity's like a shield.	那些电就像盾牌。
+D3_GUT_BoltonFight_HintSand1_MATCH_010	交战中的喊话与提示/D3_GUT_BoltonFight_HintSand1	马龙	Screw this, it's sand in the eyes.	去他的，往眼睛里撒沙子。
+D3_GUT_BoltonFight_HintSand1_MATCH_020	交战中的喊话与提示/D3_GUT_BoltonFight_HintSand1	马龙	I can blind him.	我可以迷住他的眼。
+D3_GUT_BoltonFight_HintSand1_MATCH_030	交战中的喊话与提示/D3_GUT_BoltonFight_HintSand1	马龙	I can shut him up with sand.	我可以用沙子让他闭嘴。
+D3_GUT_BoltonFight_HintSand2_MATCH_010	交战中的喊话与提示/D3_GUT_BoltonFight_HintSand2	马龙	He's a big guy. One throw's not enough.	他块头太大。撒一次不够。
+D3_GUT_BoltonFight_HintSand2_MATCH_020	交战中的喊话与提示/D3_GUT_BoltonFight_HintSand2	马龙	Gotta stop him cold. Need more sand.	得让他彻底停下来。还要更多沙子。
+D3_GUT_BoltonFight_HintSand2_MATCH_030	交战中的喊话与提示/D3_GUT_BoltonFight_HintSand2	马龙	Need a lotta sand to blind him.	要迷住他的眼，得多撒些沙子。

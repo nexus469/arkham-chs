@@ -1,0 +1,73 @@
+id	scene	speaker	en	zh
+01_02_Opening	屋顶撞见猫女/01_02_Opening	蝙蝠侠	Gotham City is mine, now. Three months ago, I took down the deadliest villains it had to offer.	哥谭市现在是我的了。三个月前，我放倒了这座城市最致命的一批恶棍。
+01_02_Opening/1	屋顶撞见猫女/01_02_Opening	蝙蝠侠	But just because I'm here doesn't mean criminals will disappear.	但有我在，不代表罪犯就会消失。
+01_02_Opening/2	屋顶撞见猫女/01_02_Opening	蝙蝠侠	Now some of them see me as a personal challenge. I'm going to have to stay a step ahead.	现在，有些罪犯把我当成了自己要挑战的目标。我得始终领先一步。
+01_02_Opening/3	屋顶撞见猫女/01_02_Opening	蝙蝠侠	Take tonight, for example.	就拿今晚来说。
+01_02_Opening/4	屋顶撞见猫女/01_02_Opening	猫女	Like taking candy from a baby. The baby being a secret government organization.	就像抢小宝宝手里的糖一样容易。只不过这个小宝宝，是个政府秘密机构。
+01_02_Opening/5	屋顶撞见猫女/01_02_Opening	蝙蝠侠	I don't know who you're supposed to be...	我不知道你这是在扮谁……
+01_02_Opening/6	屋顶撞见猫女/01_02_Opening	蝙蝠侠	but in case you didn't notice, this building's business hours are over.	不过，也许你没注意到，这栋楼的营业时间已经过了。
+01_02_Opening/7	屋顶撞见猫女/01_02_Opening	猫女	Oh I noticed, and my business never sleeps. I'm nocturnal.	哦，我注意到了。可我的生意从不打烊。我是夜行动物。
+01_02_Opening/8	屋顶撞见猫女/01_02_Opening	猫女	Tell me you're not this place's over-dressed security guard.	你该不会是这儿打扮过头的保安吧？
+01_02_Opening/9	屋顶撞见猫女/01_02_Opening	蝙蝠侠	I just go where the crime is.	哪儿有犯罪，我就去哪儿。
+01_02_Opening/10	屋顶撞见猫女/01_02_Opening	猫女	You sure you want to cut this so short? You haven't even heard me purr yet.	你确定这么快就要结束？你还没听过我咕噜咕噜叫呢。
+01_02_Opening/11	屋顶撞见猫女/01_02_Opening	蝙蝠侠	You won't be purring once you're in Blackgate.	进了黑门，你就咕噜不出来了。
+01_02_Opening/12	屋顶撞见猫女/01_02_Opening	D.E.O.小队长	Target acquired.	目标锁定。
+01_02_Opening/13	屋顶撞见猫女/01_02_Opening	D.E.O.小队长	Target has the package. D.E.O. security squad Omega in response.	东西在目标手上。D.E.O.安保小队欧米伽正在处置。
+01_02_Opening/14	屋顶撞见猫女/01_02_Opening	蝙蝠侠	I'm handling this.	这事由我来处理。
+01_02_Opening/15	屋顶撞见猫女/01_02_Opening	D.E.O.小队长	You're on private property, interfering with private business.	这里是私人地产，你在妨碍私人事务。
+01_02_Opening/16	屋顶撞见猫女/01_02_Opening	蝙蝠侠	We were just leaving.	我们正要走。
+01_02_Opening/17	屋顶撞见猫女/01_02_Opening	蝙蝠侠	She's good...	她有两下子……
+01_02_Opening/18	屋顶撞见猫女/01_02_Opening	D.E.O.小队长	Munitions team, secure the package!	火力组，把东西夺回来！
+01_02_Opening/19	屋顶撞见猫女/01_02_Opening	D.E.O.小队长	The rest of you, Batman is not to leave this rooftop!	其他人听着，不许让蝙蝠侠离开这个屋顶！
+Play_THUG_DEO_VO_IG_001	追猫女、打猫女/Play_THUG_DEO_VO_IG_001	D.E.O.特工	Stay sharp and keep your eyes up. The burglar and that Bat-freak are using the rooftops.	保持警觉，眼睛往上看。那个窃贼和那个蝙蝠怪胎正在屋顶上移动。
+Play_THUG_DEO_VO_IG_002	追猫女、打猫女/Play_THUG_DEO_VO_IG_002	D.E.O.特工	"That's right, sir, dressed as a cat. Yes, like ""meow."""	没错，长官，打扮成猫的样子。对，就是“喵”的那种。
+Play_THUG_DEO_VO_IG_002/1	追猫女、打猫女/Play_THUG_DEO_VO_IG_002	D.E.O.特工	We think she's working with Batman. Like a sidekick or something.	我们认为她跟蝙蝠侠是一伙的。像是跟班什么的。
+Play_THUG_DEO_VO_IG_002/2	追猫女、打猫女/Play_THUG_DEO_VO_IG_002	D.E.O.特工	Nothing yet, sir. Understood. Out.	还没有发现，长官。明白。通话完毕。
+Play_BM_VO_IG_019	追猫女、打猫女/Play_BM_VO_IG_019	蝙蝠侠	This ends here.	到此为止。
+Play_CW_BM_VO_IG_001a	追猫女、打猫女/Play_CW_BM_VO_IG_001a	猫女	Not even sweating. Aren't you a cool customer?	连汗都没出。你还真是冷静啊。
+Play_CW_BM_VO_IG_001a/1	追猫女、打猫女/Play_CW_BM_VO_IG_001a	猫女	But you wouldn't put heat like that on a helpless girl, would you?	不过，你总不会对一个无助的姑娘下这么重的手吧？
+Play_CW_BM_VO_IG_001b	追猫女、打猫女/Play_CW_BM_VO_IG_001b	蝙蝠侠	I've got a feeling helpless is one thing you aren't.	我有种感觉，你跟“无助”可沾不上边。
+Play_CW_BM_VO_IG_001d	追猫女、打猫女/Play_CW_BM_VO_IG_001d	猫女	Handsome, strong, AND in touch with his feelings.	英俊，强壮，还懂得倾听自己的感觉。
+Play_CW_BM_VO_IG_001d/1	追猫女、打猫女/Play_CW_BM_VO_IG_001d	猫女	Every girl's dream.	每个姑娘的梦中情人。
+Play_CW_BM_VO_IG_002a	追猫女、打猫女/Play_CW_BM_VO_IG_002a	猫女	Ooh... I think I'm in love. Where've you been all my life?	哦……我想我恋爱了。我这辈子怎么到现在才遇见你？
+Play_CW_BM_VO_IG_002b	追猫女、打猫女/Play_CW_BM_VO_IG_002b	蝙蝠侠	No more games. Just give me what you stole and we can stop this now.	别再玩游戏了。把你偷的东西给我，我们现在就可以收手。
+Play_CW_BM_VO_IG_002c	追猫女、打猫女/Play_CW_BM_VO_IG_002c	猫女	There's something you need to know about me, Batman...	关于我，有件事你得知道，蝙蝠侠……
+Play_CW_BM_VO_IG_002c/1	追猫女、打猫女/Play_CW_BM_VO_IG_002c	猫女	My game's only got one rule: finders keepers.	我的游戏只有一条规则：谁拿到就归谁。
+Play_CW_BM_VO_IG_002c/2	追猫女、打猫女/Play_CW_BM_VO_IG_002c	猫女	And when I play, I play for keeps!	而且我玩起来，到手的东西绝不还！
+Play_CW_BM_VO_IG_003a	追猫女、打猫女/Play_CW_BM_VO_IG_003a	猫女	Wow, that looked exhausting. Feel free to take a break, if you need one.	哇，看着真累人。你需要的话，尽管歇会儿。
+Play_CW_BM_VO_IG_004a	追猫女、打猫女/Play_CW_BM_VO_IG_004a	猫女	You could go all night, couldn't you?	你能折腾一整晚，是不是？
+Play_CW_BM_VO_IG_004b	追猫女、打猫女/Play_CW_BM_VO_IG_004b	蝙蝠侠	That's what you'll learn about me. I never stop.	这一点你以后就知道了。我从不停下。
+Play_CW_BM_VO_IG_004c	追猫女、打猫女/Play_CW_BM_VO_IG_004c	猫女	What if I offered you half of what they're paying me to let this all go?	要是我把他们付我的钱分你一半，换你放过这件事呢？
+Play_CW_BM_VO_IG_004d	追猫女、打猫女/Play_CW_BM_VO_IG_004d	蝙蝠侠	Nice try.	想得美。
+Play_CW_BM_VO_IG_004e	追猫女、打猫女/Play_CW_BM_VO_IG_004e	猫女	Two-thirds? Come on, there's gotta be worse people in this town you could be chasing...	三分之二？拜托，这城里总有比我更坏的人可以让你去追吧……
+Play_CW_BM_VO_IG_004f	追猫女、打猫女/Play_CW_BM_VO_IG_004f	蝙蝠侠	I'll get to them. Right now, I'm keeping my eyes in front of me.	我会去对付他们的。现在，我的眼睛只盯着前面。
+Play_CW_BM_VO_IG_004g	追猫女、打猫女/Play_CW_BM_VO_IG_004g	猫女	Well, those eyes are gonna be watching my back, because this is where I get off!	那这双眼睛就要盯着我的背影了，因为我要先走一步了！
+03_Intro_Ending	抓住猫女/03_Intro_Ending	猫女	What a lousy way to end a first date. I hoped you were a gentleman.	第一次约会就这么收场，真是糟透了。我还以为你是个绅士呢。
+03_Intro_Ending/1	抓住猫女/03_Intro_Ending	蝙蝠侠	I was being gentle. Now tell me what you took.	我已经够绅士了。现在告诉我，你拿了什么。
+03_Intro_Ending/2	抓住猫女/03_Intro_Ending	猫女	Just some files, and I've already used this to send them to my employer.	只是些文件，而且我已经用这个把它们发给我的雇主了。
+03_Intro_Ending/3	抓住猫女/03_Intro_Ending	蝙蝠侠	You tell me what was in the files, and I'll see about getting you sent somewhere less dangerous than Blackgate.	你告诉我文件里有什么，我就想办法把你送去一个没黑门那么危险的地方。
+03_Intro_Ending/4	抓住猫女/03_Intro_Ending	猫女	I like a little danger. And besides, what's in those files isn't my business.	我喜欢来点危险。再说了，那些文件里有什么，不关我的事。
+03_Intro_Ending/5	抓住猫女/03_Intro_Ending	猫女	My business is stealing them.	我的事，就是把它们偷到手。
+03_Intro_Ending/6	抓住猫女/03_Intro_Ending	警察	GOTHAM CITY POLICE! KEEP YOUR HANDS WHERE I CAN SEE THEM.	哥谭市警察！手放在我看得见的地方！
+03_Intro_Ending/7	抓住猫女/03_Intro_Ending	猫女	Oh, he's good...	哦，他有两下子……
+Play_CW_BM_VO_IG_007	追猫女、打猫女/Play_CW_BM_VO_IG_007	猫女	Heads up, hot stuff!	小心了，帅哥！
+Play_CW_VO_IG_005	追猫女、打猫女/Play_CW_VO_IG_005	猫女	Buh bye!	拜拜！
+Play_CW_VO_IG_006	追猫女、打猫女/Play_CW_VO_IG_006	猫女	Hey, up here!	嘿，在上面呢！
+Play_CW_VO_IG_009	追猫女、打猫女/Play_CW_VO_IG_009	猫女	Look out below. Hahaha!	下面的小心。哈哈哈！
+Play_CW_VO_Intro_Taunt_001	追猫女、打猫女/Play_CW_VO_Intro_Taunt_001	猫女	Over here!	在这边！
+Play_CW_VO_Intro_Taunt_002	追猫女、打猫女/Play_CW_VO_Intro_Taunt_002	猫女	Keep up, slow poke.	跟上啊，慢吞吞的家伙。
+Play_CW_VO_Intro_Taunt_003	追猫女、打猫女/Play_CW_VO_Intro_Taunt_003	猫女	Misc Laughter 1	（笑声）
+Play_CW_VO_Intro_Taunt_004	追猫女、打猫女/Play_CW_VO_Intro_Taunt_004	猫女	Misc Laughter 2	（笑声）
+Play_CW_VO_Intro_Taunt_005	追猫女、打猫女/Play_CW_VO_Intro_Taunt_005	猫女	Misc Laughter 3	（笑声）
+Play_CW_VO_Intro_Taunt_006	追猫女、打猫女/Play_CW_VO_Intro_Taunt_006	猫女	Misc Laughter4	（笑声）
+Play_CW_VO_Intro_Taunt_007	追猫女、打猫女/Play_CW_VO_Intro_Taunt_007	猫女	Not bad.	不赖嘛。
+Play_CW_VO_Intro_Taunt_008	追猫女、打猫女/Play_CW_VO_Intro_Taunt_008	猫女	Let's see how you deal with these guys.	看看你怎么对付这帮家伙。
+Play_CW_VO_Intro_Taunt_009	追猫女、打猫女/Play_CW_VO_Intro_Taunt_009	猫女	That was almost good...	刚才那下，差一点就算打得不错了……
+Play_CW_VO_Intro_Taunt_010	追猫女、打猫女/Play_CW_VO_Intro_Taunt_010	猫女	Come on.	来啊。
+Play_CW_VO_Intro_Taunt_011	追猫女、打猫女/Play_CW_VO_Intro_Taunt_011	猫女	Is anyone else here bored?	这儿还有别人觉得无聊吗？
+Play_CW_VO_Intro_Taunt_012	追猫女、打猫女/Play_CW_VO_Intro_Taunt_012	猫女	OK, now you're annoying me.	好了，现在你惹我烦了。
+Play_CW_VO_Intro_Taunt_013	追猫女、打猫女/Play_CW_VO_Intro_Taunt_013	猫女	Are you even trying?	你到底有没有使劲啊？
+Play_CW_VO_Intro_Taunt_014	追猫女、打猫女/Play_CW_VO_Intro_Taunt_014	猫女	(Rough landing from a fall)	（从高处重重落地）
+Play_CW_VO_Intro_Taunt_015	追猫女、打猫女/Play_CW_VO_Intro_Taunt_015	猫女	(Falling a short distance unexpectedly)	（突然跌落一小段）
+Play_CW_VO_Intro_Taunt_016	追猫女、打猫女/Play_CW_VO_Intro_Taunt_016	猫女	All right, so how do I upload this again?	好了，这东西我该怎么上传来着？
+Play_BM_VO_IG_018	追猫女、打猫女/Play_BM_VO_IG_018	蝙蝠侠	These men are heavily armed. I'll need to make sure I'm not seen.	这些人全副武装。我得确保自己不被发现。

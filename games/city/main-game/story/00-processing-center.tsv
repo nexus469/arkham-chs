@@ -1,0 +1,190 @@
+id	scene	speaker	en	zh
+0_01/0	视频 0_01	雨果·斯特兰奇	Wake up, Mr. Wayne. We have much to discuss.	醒醒，韦恩先生。我们有很多事要谈。
+0_01/1	视频 0_01	蝙蝠侠	Strange? You won't get away with this...	斯特兰奇？你不会得逞的……
+0_01/2	视频 0_01	雨果·斯特兰奇	I already have...	我已经得逞了……
+0_01/3	视频 0_01	维琪·维尔	This is Vicki Vale reporting live from Arkham City; the controversial super-prison built right here in the heart of Gotham.	我是维琪·维尔，正在阿卡姆之城为您现场报道。这座备受争议的超级监狱，就建在哥谭的市中心。
+0_01/4	视频 0_01	维琪·维尔	In a few moments, Bruce Wayne will be live on stage to explain his sudden interest in Gotham politics. The infamous playboy millionaire has never	再过几分钟，布鲁斯·韦恩就会登台，解释他为什么突然对哥谭政坛感兴趣。这位名声在外的百万富翁花花公子，从来都不是……
+0_01/5	视频 0_01	维琪·维尔	been one to...	那种会……
+0_01/6	视频 0_01	蝙蝠侠	It's billionaire, Vicki. Millionaires are so last year.	是亿万富翁，维琪。百万富翁早就过时了。
+0_01/7	视频 0_01	雨果·斯特兰奇	I assume that you thought yourself untouchable. Well, as you can see, no one is untouchable.	你大概以为谁也动不了你吧。你也看到了，没有谁是动不了的。
+0_01/8	视频 0_01	蝙蝠侠	Thank you! Thank you, Gotham.	谢谢！谢谢你们，哥谭。
+0_01/9	视频 0_01	蝙蝠侠	Imprisoned behind these walls, gang leaders are fighting a bloody war in the middle of our once great city.	帮派头目们被关在这些高墙后面，却在我们这座昔日辉煌的城市中心打得血流成河。
+0_01/10	视频 0_01	蝙蝠侠	Every inmate from Arkham Asylum and Blackgate Prison has been relocated to this facility. How can this be safe for the people of Gotham?	阿卡姆疯人院和黑门监狱的所有囚犯，全都转移到了这里。这怎么能保证哥谭市民的安全？
+0_01/11	视频 0_01	蝙蝠侠	Shut Arkham City down. It's out of control.	关掉阿卡姆之城。它已经失控了。
+0_01/12	视频 0_01	雨果·斯特兰奇	Shut it down? By the end of tonight, I will be a hero, just like you... BATMAN!	关掉？今晚一过，我就会成为英雄，跟你一样……蝙蝠侠！
+0_01/13	视频 0_01	蝙蝠侠	Today, I'm starting the campaign to close Arkham City and make Gotham safe again.	从今天起，我将发起运动，要求关闭阿卡姆之城，让哥谭重新变得安全。
+0_01/14	视频 0_01	TYGER守卫	Remember, Wayne is the priority target.	记住，韦恩是首要目标。
+0_01/15	视频 0_01	TYGER守卫	Surround him!	包围他！
+0_01/16	视频 0_01	TYGER守卫	Hands in the air, Wayne!	举起手来，韦恩！
+0_01/17	视频 0_01	TYGER守卫	We have Wayne.	我们抓到韦恩了。
+0_01/18	视频 0_01	TYGER守卫	Target secured.	目标已控制。
+NEW_INTRO_29	CINEMATIC_SPECIAL/NEW_INTRO	雨果·斯特兰奇	If it had been up to me, you would already be dead, but he wants you alive, for now.	要是由我做主，你早就没命了。不过他要你活着，至少眼下是这样。
+NEW_INTRO_30	CINEMATIC_SPECIAL/NEW_INTRO	雨果·斯特兰奇	I feel I should thank you. Capturing Bruce Wayne is so much easier than Batman. And now that we have you, Protocol Ten is ready to begin.	我想我该谢谢你。抓布鲁斯·韦恩，可比抓蝙蝠侠容易多了。现在你落到了我们手里，十号协议可以启动了。
+NEW_INTRO_31	CINEMATIC_SPECIAL/NEW_INTRO	雨果·斯特兰奇	It will be my legacy, a monument to your failure and if you try to stop me, I guarantee everyone will know your secret.	它将是我留给后世的杰作，也是你失败的丰碑。你要是敢阻止我，我保证让所有人都知道你的秘密。
+Ch0_strange_guardstoRoom_01	CH_ZERO/Ch0_strange_guardstoRoom	雨果·斯特兰奇	Prepare Mr. Wayne for processing.	准备收押韦恩先生。
+CH0_TYGER_runs_into_room_01	CH_ZERO/CH0_TYGER_runs_into_room	TYGER守卫1	What the hell are you doing? Did you think we wouldn't hear you?	你在搞什么鬼？你以为我们听不见？
+CH0_guard_calls_for_help_01	CH_ZERO/CH0_guard_calls_for_help	TYGER守卫1	Help me!	救我！
+CH0_guard_calls_for_help_02	CH_ZERO/CH0_guard_calls_for_help	TYGER守卫1	Get in here! Help!	快进来！救命！
+CH0_TYGER_Flood_in_01	CH_ZERO/CH0_TYGER_Flood_in	TYGER守卫1	Escape in progress!	有人越狱！
+CH0_TYGER_Flood_in_07	CH_ZERO/CH0_TYGER_Flood_in	TYGER守卫1	Welcome to Arkham City, Wayne!	欢迎来到阿卡姆之城，韦恩！
+CH0_Waynes_Next_03	CH_ZERO/CH0_Waynes_Next	TYGER守卫1	You two get out the way! Wayne! Get your ass up here!	你们两个，闪开！韦恩！给我滚上来！
+CH0_thug_line_01_CH_ZERO_CH0_thug_line_01	CH_ZERO/CH0_thug_line_01	囚犯12	Bruce Wayne? You're on my list.	布鲁斯·韦恩？你在我的名单上。
+CH0_Airlock_search_Wayne_01	CH_ZERO/CH0_Airlock_search_Wayne	雨果·斯特兰奇	Lower your weapons. Mr. Wayne will not be any trouble. Will you, Mr. Wayne?	把枪放下。韦恩先生不会惹麻烦的。对吧，韦恩先生？
+CH0_Airlock_search_Wayne_02	CH_ZERO/CH0_Airlock_search_Wayne	雨果·斯特兰奇	The cuffs can stay on. We don't want to make things too easy, do we?	手铐就留着吧。我们总不能让他太轻松，对不对？
+CH0_JR_PENG_conv_01	CH_ZERO/CH0_JR_PENG_conv	囚犯6	Hey, Wayne. I hear Penguin's put a price on your head. I'm cashing you in.	嘿，韦恩。我听说企鹅人悬赏要你的脑袋。我这就拿你去领赏。
+CH0_JR_PENG_conv_02	CH_ZERO/CH0_JR_PENG_conv	囚犯7	You work for the Penguin?	你给企鹅人干活？
+CH0_JR_PENG_conv_03	CH_ZERO/CH0_JR_PENG_conv	囚犯6	I did. What's it to you?	我以前是。关你什么事？
+CH0_JR_PENG_conv_04	CH_ZERO/CH0_JR_PENG_conv	囚犯7	I hate the Penguin.	我恨企鹅人。
+CH0_JR_PENG_conv_05	CH_ZERO/CH0_JR_PENG_conv	TYGER守卫3	Break it up, ladies!	都住手，娘儿们！
+CH0_JR_PENG_conv_06	CH_ZERO/CH0_JR_PENG_conv	TYGER守卫3	I said, break it up! NOW!	我说了，住手！马上！
+CH0_Airlock1_01	CH_ZERO/CH0_Airlock1	政治犯8	I can't believe I'm going to die here.	真不敢相信，我居然要死在这儿。
+CH0_Airlock1_02	CH_ZERO/CH0_Airlock1	杰克·莱德	Bruce Wayne? Great. There I was reporting on your crummy press conference and now here we both are. I guess that'll teach you to get involved in politics, won't it?	布鲁斯·韦恩？这下好了。刚才我还在报道你那场破新闻发布会，现在咱俩倒一块儿进来了。这下你该长记性了吧，看你还掺和政治？
+CH0_Airlock1_03	CH_ZERO/CH0_Airlock1	蝙蝠侠	Listen to me carefully. When they open the door, do not panic. Stay close to me.	听好了。等他们开门，别慌。紧跟着我。
+CH0_Airlock1_04	CH_ZERO/CH0_Airlock1	杰克·莱德	Do you think I'm taking advice from some guy who's never even been in a fight?	你觉得我会听一个连架都没打过的人指挥？
+CH0_Airlock2_02	CH_ZERO/CH0_Airlock2	蝙蝠侠	Stay calm. They're trying to scare us.	冷静。他们是想吓唬我们。
+CH0_Airlock2_07	CH_ZERO/CH0_Airlock2	杰克·莱德	Sorry, man. It's every man for himself.	对不住了，兄弟。各人顾各人吧。
+CH0_close_door_02	CH_ZERO/CH0_close_door	TYGER守卫1	Close the doors. Prepare for insertion!	关门。准备放人进去！
+CH0_BW_JR_save_01	CH_ZERO/CH0_BW_JR_save	蝙蝠侠	On your feet, Ryder.	站起来，莱德。
+CH0_BW_JR_save_02	CH_ZERO/CH0_BW_JR_save	蝙蝠侠	I said, get up!	我说了，起来！
+CH0_Penguin_reveal_01	CH_ZERO/CH0_Penguin_reveal	企鹅人	Well, look who it is.	哟，瞧瞧这是谁。
+CH0_Penguin_reveal_02	CH_ZERO/CH0_Penguin_reveal	企鹅人	Welcome to hell, Brucey-boy.	欢迎来到地狱，小布鲁斯。
+CH0_Peng_scream_03	CH_ZERO/CH0_Peng_scream	企鹅人	GET HIM!	抓住他！
+CH0_Thug_Knockout_03-2	CH_ZERO/CH0_Thug_Knockout	企鹅人	Nighty-night.	晚安喽。
+CH0_Thug_Knockout_03-3	CH_ZERO/CH0_Thug_Knockout	企鹅人	Lights out, rich boy!	睡吧你，阔少爷！
+CH0_fight_intro_01	CH_ZERO/CH0_fight_intro	企鹅人	Wakey-wakey, Wayne!	起床啦，韦恩！
+CH0_fight_intro_02	CH_ZERO/CH0_fight_intro	企鹅人	Oh, what's up? Do you need me to call your butler?	哟，怎么了？要不要我帮你叫管家啊？
+CH0_fight_intro_03	CH_ZERO/CH0_fight_intro	蝙蝠侠	Cobblepot!	科波特！
+CH0_fight_intro_04	CH_ZERO/CH0_fight_intro	企鹅人	Aw, you remember me. I'm touched.	哎哟，你还记得我。真叫我感动。
+CH0_fight_intro2_01	CH_ZERO/CH0_fight_intro2	企鹅人	Your family destroyed mine, Wayne. This...well, let's just call this good, old-fashioned revenge.	你们家毁了我们家，韦恩。这个嘛……就当是一场老派的复仇吧。
+PENG_hands_PENG_fightcomments_01	CH_ZERO/PENG_hands	企鹅人	Hurt him! I think he's broken my bloody hand!	给我揍他！我这该死的手好像被他打断了！
+CH0_cuffs_off_01	CH_ZERO/CH0_cuffs_off	囚犯5	He broke free! How'd he do that?	他挣开了！他怎么弄的？
+CH0_BW_ALF_Climb1_01	CH_ZERO/CH0_BW_ALF_Climb1	蝙蝠侠	Alfred, have you got my location?	阿尔弗雷德，你能定位到我吗？
+CH0_BW_ALF_Climb1_02	CH_ZERO/CH0_BW_ALF_Climb1	阿尔弗雷德	Only just, sir. There's more interference than usual.	勉强可以，先生。干扰比平时强。
+CH0_BW_ALF_Climb1_03	CH_ZERO/CH0_BW_ALF_Climb1	蝙蝠侠	I need an immediate drop on the roof of the  Ace Chemicals building. I'm on my way there now.	马上给我往ACE化工厂大楼的楼顶空投装备。我正赶过去。
+CH0_BW_ALF_Climb1_04	CH_ZERO/CH0_BW_ALF_Climb1	阿尔弗雷德	Of course.	遵命。
+CH0_BW_ALF_Climb2_01	CH_ZERO/CH0_BW_ALF_Climb2	阿尔弗雷德	I watched your incarceration on the evening news. Was getting yourself arrested a part of your plan all along?	我在晚间新闻里看着您进了监狱。让自己被捕，也是您早就计划好的吗？
+CH0_BW_ALF_Climb2_02	CH_ZERO/CH0_BW_ALF_Climb2	蝙蝠侠	Not exactly, although I did get some one-on-one time with Hugo Strange.	不完全是，不过我倒是跟雨果·斯特兰奇单独聊了聊。
+CH0_BW_ALF_Climb2_03	CH_ZERO/CH0_BW_ALF_Climb2	阿尔弗雷德	And how was that?	聊得怎么样？
+CH0_BW_ALF_Climb2_04	CH_ZERO/CH0_BW_ALF_Climb2	蝙蝠侠	Not good. He knows that Bruce Wayne is Batman. He also told me that something called Protocol Ten will make him famous.	不妙。他知道布鲁斯·韦恩就是蝙蝠侠。他还跟我说，有个叫十号协议的东西会让他名扬天下。
+CH0_BW_ALF_Climb2_05	CH_ZERO/CH0_BW_ALF_Climb2	蝙蝠侠	I can't leave Arkham City until I find out what it is.	不查清那是什么，我不能离开阿卡姆之城。
+CH0_BW_ALF_Climb3_02	CH_ZERO/CH0_BW_ALF_Climb3	阿尔弗雷德	Did it arrive, sir?	东西到了吗，先生？
+CH0_BW_ALF_Climb3_03	CH_ZERO/CH0_BW_ALF_Climb3	蝙蝠侠	Right on time.	来得正好。
+CH0_ENCRYPTION_CARD1_04	CH_ZERO/CH0_ENCRYPTION_CARD1	蝙蝠侠	Alfred, I took an encryption key from a TYGER guard. I'm going to hack into their communications.	阿尔弗雷德，我从一个TYGER守卫身上拿到了加密密钥。我要黑进他们的通讯。
+CH_ZERO.CH0_ENCRYPTION_CARD2/CH0_ENCRYPTION_CARD2_01	CH_ZERO/CH0_ENCRYPTION_CARD2	TYGER直升机	All units, this is AIR TYGER 4. We have confirmation that Prisoner 4011 is in the courthouse. I repeat, Catwoman is in the Courthouse.	所有单位注意，这里是TYGER空中4号。已确认，4011号囚犯在法院。重复，猫女在法院。
+CH_ZERO.CH0_ENCRYPTION_CARD2/CH0_ENCRYPTION_CARD2_02	CH_ZERO/CH0_ENCRYPTION_CARD2	雨果·斯特兰奇	Is she in danger?	她有危险吗？
+CH_ZERO.CH0_ENCRYPTION_CARD2/CH0_ENCRYPTION_CARD2_03	CH_ZERO/CH0_ENCRYPTION_CARD2	TYGER直升机	Affirmative. Target is being held by Dent. We believe he intends to kill her. How should we proceed?	有。目标在丹特手上。我们认为他打算杀了她。我们怎么处置？
+CH_ZERO.CH0_ENCRYPTION_CARD2/CH0_ENCRYPTION_CARD2_04	CH_ZERO/CH0_ENCRYPTION_CARD2	雨果·斯特兰奇	Stand down. Let Two-Face have his fun.	按兵不动。让双面人玩个痛快。
+CH_ZERO.CH0_ENCRYPTION_CARD2/CH0_ENCRYPTION_CARD2_05	CH_ZERO/CH0_ENCRYPTION_CARD2	TYGER直升机	Understood.	明白。
+CH0_ENCRYPTION_CARD3_01	CH_ZERO/CH0_ENCRYPTION_CARD3	蝙蝠侠	That doesn't sound good.	听着不太妙。
+CH0_ENCRYPTION_CARD3_02	CH_ZERO/CH0_ENCRYPTION_CARD3	阿尔弗雷德	No it does not. Mister Dent's predilection for all things binary may not bode well for Miss Kyle.	确实不妙。丹特先生对什么事都要一分为二，这对凯尔小姐可不是好兆头。
+CH0_ENCRYPTION_CARD3_03	CH_ZERO/CH0_ENCRYPTION_CARD3	蝙蝠侠	If there is one person in Arkham City who knows what's really going on, it's her.	要说阿卡姆之城里有谁知道真正的内情，那就是她。
+CH0_Tyger_kicks_Wayne_01	CH_ZERO/CH0_Tyger_kicks_Wayne	TYGER守卫1	You like that?	舒服吗？
+CH0_Tyger_kicks_Wayne_02	CH_ZERO/CH0_Tyger_kicks_Wayne	TYGER守卫1	Want another?	还想再来一下？
+CH0_Tyger_kicks_Wayne_03	CH_ZERO/CH0_Tyger_kicks_Wayne	TYGER守卫1	You pissed off the wrong person, Wayne!	你惹错人了，韦恩！
+CH0_Tyger_kicks_Wayne_04	CH_ZERO/CH0_Tyger_kicks_Wayne	TYGER守卫1	How's that feel?	滋味怎么样？
+CH0_Tyger_kicks_Wayne_05	CH_ZERO/CH0_Tyger_kicks_Wayne	TYGER守卫1	Try to escape, will you?	你想逃跑，是吧？
+CH0_guards_on_floor_TYGER1_01	CH_ZERO/CH0_guards_on_floor	TYGER守卫1	Back on the ground!	趴回地上去！
+CH0_guards_on_floor_TYGER1_02	CH_ZERO/CH0_guards_on_floor	TYGER守卫1	On the ground. Now!	趴下。快！
+CH0_TYGER2_01	CH_ZERO/CH0_TYGER2	TYGER守卫2	Get back in line!	回队伍里去！
+CH0_TYGER2_01-2	CH_ZERO/CH0_TYGER2	TYGER守卫2	Stay within the line, prisoner!	不许出队，囚犯！
+CH0_TYGER2_01-3	CH_ZERO/CH0_TYGER2	TYGER守卫2	Don't attempt to escape.	别想逃跑。
+CH0_GetinLane_String_162	CH_ZERO/CH0_GetinLane	TYGER守卫3	You! Line A!	你！A队！
+CH0_GetinLane_String_165	CH_ZERO/CH0_GetinLane	TYGER守卫3	Line A. Move!	A队。走！
+CH0_GetinLane_String_163	CH_ZERO/CH0_GetinLane	TYGER守卫3	Line A.	A队。
+CH0_GetinLane_String_164	CH_ZERO/CH0_GetinLane	TYGER守卫3	Line A! Now!	A队！快！
+CH0_GetinLane_String_166	CH_ZERO/CH0_GetinLane	TYGER守卫3	Line A, prisoner!	去A队，囚犯！
+CH0_GetinLane_String_169	CH_ZERO/CH0_GetinLane	TYGER守卫3	Get your lazy ass in line A!	滚到A队去，懒骨头！
+CH0_Wayne_lineB_more_Tyger1_01	CH_ZERO/CH0_Wayne_lineB_more_Tyger1	TYGER守卫1	What are you waiting for, Wayne? Line A. Move!	你还等什么，韦恩？A队。走！
+CH0_Wayne_LineB_01	CH_ZERO/CH0_Wayne_LineB	TYGER守卫3	Wayne! You're in Line A. Move it, rich boy!	韦恩！你在A队。快走，阔少爷！
+CH0_move_it_01	CH_ZERO/CH0_move_it	TYGER守卫4	Move up, prisoner!	往前走，囚犯！
+CH0_move_down_line_01	CH_ZERO/CH0_move_down_line	TYGER守卫2	Turn back!	回去！
+CH0_move_down_line_02	CH_ZERO/CH0_move_down_line	TYGER守卫2	Head back down the line!	退回队伍里去！
+CH0_move_down_line_03	CH_ZERO/CH0_move_down_line	TYGER守卫2	Wrong way, prisoner!	走反了，囚犯！
+CH0_Line_fight_ZONES_STREET_A_ROAD8_CH1_For_Ian_01	CH_ZERO/CH0_Line_fight	囚犯3	Hit him!	揍他！
+CH0_Line_fight_ZONES_STREET_A_ROAD8_CH1_For_Ian_04	CH_ZERO/CH0_Line_fight	囚犯10	Smash him in the face!	照他脸上打！
+CH0_Line_fight_ZONES_STREET_A_ROAD8_CH1_For_Ian_09	CH_ZERO/CH0_Line_fight	囚犯3	C'mon!	上啊！
+CH0_Line_fight_ZONES_STREET_A_ROAD8_CH1_For_Ian_10	CH_ZERO/CH0_Line_fight	囚犯5	Hit him again!	再给他来一拳！
+CH0_Line_fight_ZONES_STREET_A_ROAD8_CH1_For_Ian_12	CH_ZERO/CH0_Line_fight	囚犯10	Break his face!	打烂他的脸！
+CH0_HB_down_03	CH_ZERO/CH0_HB_down	政治犯8	Help me!	救救我！
+CH0_thug1_heckle_01	CH_ZERO/CH0_thug1_heckle	囚犯1	Hey, pretty boy!	嘿，小白脸！
+CH0_thug1_heckle_01-2	CH_ZERO/CH0_thug1_heckle	囚犯1	Gonna mess up that pretty face, Wayne!	等着我揍烂你那张俊脸吧，韦恩！
+CH0_thug1_heckle_01-3	CH_ZERO/CH0_thug1_heckle	囚犯1	You're mine, Brucey boy!	你是我的了，小布鲁斯！
+CH0_thug2_heckle_01	CH_ZERO/CH0_thug2_heckle	囚犯2	Look who it is!	瞧瞧这是谁！
+CH0_thug2_heckle_01-2	CH_ZERO/CH0_thug2_heckle	囚犯2	Don't cry for your mommy, Wayne.	别哭着喊妈妈啊，韦恩。
+CH0_thug2_heckle_01-3	CH_ZERO/CH0_thug2_heckle	囚犯2	Your ass is mine, boy!	你归我了，小子！
+CH0_thug3_heckle_01	CH_ZERO/CH0_thug3_heckle	囚犯3	You're ours now, boy.	你现在是我们的了，小子。
+CH0_thug3_heckle_01-2	CH_ZERO/CH0_thug3_heckle	囚犯3	You're a long way from home, Wayne!	这儿离你家可远着呢，韦恩！
+CH0_thug3_heckle_01-3	CH_ZERO/CH0_thug3_heckle	囚犯3	New fish in the tank!	又来新人啦！
+CH0_ItsBruceWayne_01	CH_ZERO/CH0_ItsBruceWayne	囚犯1	Take a look, boys! It's Bruce Wayne!	快看啊，弟兄们！是布鲁斯·韦恩！
+CH0_ItsBruceWayne_02	CH_ZERO/CH0_ItsBruceWayne	囚犯2	What are you doing here, Wayne?	你怎么会在这儿，韦恩？
+CH0_ItsBruceWayne_04	CH_ZERO/CH0_ItsBruceWayne	囚犯4	Did you kill your butler?	你把管家给杀了？
+CH0_ItsBruceWayne_05	CH_ZERO/CH0_ItsBruceWayne	囚犯5	You're going to die in here, rich boy!	你会死在这里头的，阔少爷！
+CH0_ItsBruceWayne_06	CH_ZERO/CH0_ItsBruceWayne	囚犯1	You're mine!	你是我的了！
+CH0_JR_Thug_recog_BW_05	CH_ZERO/CH0_JR_Thug_recog_BW	囚犯11	You're gonna be my bitch, Wayne.	以后你就是我的婊子了，韦恩。
+CH0_thug_line_02	CH_ZERO/CH0_thug_line	囚犯12	Bang.	砰。
+CH0_Thugbackonground_02	CH_ZERO/CH0_Thugbackonground	囚犯2	Hey, Wayne! I'm going to see you real soon. I can't wait!	嘿，韦恩！咱们很快就会再见的。我都等不及了！
+CH0_strange_picks_victim_06	CH_ZERO/CH0_strange_picks_victim	囚犯2	Let me go!	放开我！
+CH0_strange_picks_victim_07	CH_ZERO/CH0_strange_picks_victim	囚犯2	Please! Help me!	求求你们！救救我！
+CH0_JR_beg_01	CH_ZERO/CH0_JR_beg	杰克·莱德	Where are you going?	你要去哪儿？
+CH0_JR_beg_02	CH_ZERO/CH0_JR_beg	杰克·莱德	Don't leave me!	别丢下我！
+CH0_JR_beg_03	CH_ZERO/CH0_JR_beg	杰克·莱德	Please, come back!	求你了，回来！
+CH0_JR_beg_04	CH_ZERO/CH0_JR_beg	杰克·莱德	Don't leave me, Wayne. They'll kill me!	别丢下我，韦恩。他们会杀了我的！
+CH0_BlackMask_idles_02	CH_ZERO/CH0_BlackMask_idles	黑面具	No one arrests Black Mask. No one!	没人能抓黑面具。没人！
+CH0_BlackMask_idles_05	CH_ZERO/CH0_BlackMask_idles	黑面具	Get me Strange!	把斯特兰奇给我叫来！
+CH0_BlackMask_guards_01	CH_ZERO/CH0_BlackMask_guards	TYGER守卫3	Give up, Sionis!	投降吧，西昂尼斯！
+CH0_BlackMask_guards_02	CH_ZERO/CH0_BlackMask_guards	TYGER守卫3	Put the chair down!	把椅子放下！
+CH0_Blackmask_on_ground_01	CH_ZERO/CH0_Blackmask_on_ground	黑面具	You'll die for this!	你会为此送命的！
+CH0_Blackmask_on_ground_02	CH_ZERO/CH0_Blackmask_on_ground	黑面具	Stop it!	住手！
+CH0_Blackmask_on_ground_03	CH_ZERO/CH0_Blackmask_on_ground	黑面具	I'll kill you!	我要宰了你！
+CH0_Blackmask_on_ground_04	CH_ZERO/CH0_Blackmask_on_ground	黑面具	You bast....	你这混……
+CH0_BlackMask_guards_ground_01	CH_ZERO/CH0_BlackMask_guards_ground	TYGER守卫3	You'll regret that, mask!	你会后悔的，面具佬！
+CH0_BlackMask_guards_ground_02	CH_ZERO/CH0_BlackMask_guards_ground	TYGER守卫4	No one breaks out of here!	谁也别想从这儿逃出去！
+CH0_BlackMask_guards_ground_03	CH_ZERO/CH0_BlackMask_guards_ground	TYGER守卫3	You're nothing in here!	你在这儿什么都不是！
+CH0_BlackMask_guards_ground_04	CH_ZERO/CH0_BlackMask_guards_ground	TYGER守卫4	Arkham City's not got time for your kind!	阿卡姆之城可没工夫伺候你这种人！
+CH0_BlackMask_guards_ground_05	CH_ZERO/CH0_BlackMask_guards_ground	TYGER守卫3	Stun him again!	再电他一次！
+CH0_BlackMask_guards_ground_06	CH_ZERO/CH0_BlackMask_guards_ground	TYGER守卫4	Does that hurt? Too bad!	疼吗？活该！
+CH0_BlackMask_guards_ground_07	CH_ZERO/CH0_BlackMask_guards_ground	TYGER守卫3	Don't fight it!	别挣扎了！
+CH0_thug_ryder_01	CH_ZERO/CH0_thug_ryder	囚犯6	Never liked that show of yours, Ryder!	我早就看你那节目不顺眼了，莱德！
+CH0_thug_ryder_02	CH_ZERO/CH0_thug_ryder	囚犯6	You're gonna die in here!	你会死在这儿！
+CH0_thug_ryder_03	CH_ZERO/CH0_thug_ryder	囚犯6	This is just the beginning!	这才刚开始呢！
+CH0_thug_ryder_04	CH_ZERO/CH0_thug_ryder	囚犯6	When I'm done, you'll only have a face for radio!	等我收拾完你，你那张脸就只配上电台了！
+CH0_thug_ryder_05	CH_ZERO/CH0_thug_ryder	囚犯6	How does that feel?!	滋味怎么样？！
+CH0_Jack_ryder_screaming_01	CH_ZERO/CH0_Jack_ryder_screaming	杰克·莱德	Help me!	救救我！
+CH0_Jack_ryder_screaming_02	CH_ZERO/CH0_Jack_ryder_screaming	杰克·莱德	Please, Wayne!	求你了，韦恩！
+CH0_Jack_ryder_screaming_03	CH_ZERO/CH0_Jack_ryder_screaming	杰克·莱德	Wayne! Help me!	韦恩！救我！
+CH0_Jack_ryder_screaming_04	CH_ZERO/CH0_Jack_ryder_screaming	杰克·莱德	Please!	求求你！
+CH0_Jack_ryder_screaming_05	CH_ZERO/CH0_Jack_ryder_screaming	杰克·莱德	Help!	救命！
+CH0_new_thugs_Thug2_01	CH_ZERO/CH0_new_thugs_Thug2	囚犯2	Way-ne! Way-ne! Way-ne! Way-ne!	韦——恩！韦——恩！韦——恩！韦——恩！
+CH0_new_thugs_Thug2_03	CH_ZERO/CH0_new_thugs_Thug2	囚犯2	You're my new slave, Wayne!	你是我的新奴隶了，韦恩！
+CH0_new_thugs_Thug2_05	CH_ZERO/CH0_new_thugs_Thug2	囚犯2	Wayne! You ain't gonna live long, boy!	韦恩！你活不了多久的，小子！
+CH0_new_thugs_Thug2_07	CH_ZERO/CH0_new_thugs_Thug2	囚犯2	Wayne! Can you spare me a dime?!	韦恩！你能赏我个钢镚儿吗？！
+CH0_new_thugs_Thug1_01	CH_ZERO/CH0_new_thugs_Thug1	囚犯1	Way-ne! Way-ne! Way-ne!	韦——恩！韦——恩！韦——恩！
+CH0_new_thugs_Thug1_02	CH_ZERO/CH0_new_thugs_Thug1	囚犯1	You mine, Wayne!	你是我的，韦恩！
+CH0_new_thugs_Thug1_03	CH_ZERO/CH0_new_thugs_Thug1	囚犯1	Come to mommy, Wayne!	到妈妈这儿来，韦恩！
+CH0_new_thugs_Thug1_04	CH_ZERO/CH0_new_thugs_Thug1	囚犯1	Wayne! I'm gonna take your face!	韦恩！我要剥了你的脸！
+CH0_new_thugs_Thug1_05	CH_ZERO/CH0_new_thugs_Thug1	囚犯1	Wayne! You ain't gonna last five minutes in here!	韦恩！你在这儿连五分钟都撑不过去！
+CH0_new_thugs_Thug1_06	CH_ZERO/CH0_new_thugs_Thug1	囚犯1	Hey! Where's your freakin' butler!?	嘿！你他妈的管家呢？！
+CH0_new_thugs_Thug1_07	CH_ZERO/CH0_new_thugs_Thug1	囚犯1	Wayne! Can you spare me a dime?!	韦恩！你能赏我个钢镚儿吗？！
+CH0_new_thugs_Thug1_08	CH_ZERO/CH0_new_thugs_Thug1	囚犯1	Hey! Over here! Look at me, Wayne!	嘿！这边！看着我，韦恩！
+CH0_new_thugs_Thug3_02	CH_ZERO/CH0_new_thugs_Thug3	囚犯3	Give me your money, Wayne!	把你的钱交出来，韦恩！
+CH0_new_thugs_Thug3_04	CH_ZERO/CH0_new_thugs_Thug3	囚犯3	I'm gonna peel off your skin and wear it, Wayne!	我要剥了你的皮穿在身上，韦恩！
+CH0_new_thugs_Thug3_06	CH_ZERO/CH0_new_thugs_Thug3	囚犯3	Hey, Wayne! I'll see you soon, pretty boy!	嘿，韦恩！回头见，小白脸！
+CH0_new_thugs_Thug3_08	CH_ZERO/CH0_new_thugs_Thug3	囚犯3	Look at me, Wayne! Penguin's gonna hurt you!	看着我，韦恩！企鹅人会好好收拾你的！
+CH0_Jthug_younext_01	CH_ZERO/CH0_Jthug_younext	囚犯8	You're next, Wayne!	下一个就是你，韦恩！
+CH0_Jthug_younext_02	CH_ZERO/CH0_Jthug_younext	囚犯8	I'll carve that pretty face off your skull and give it to the Joker!	我要把你那张俊脸从脑壳上割下来，献给小丑！
+PENG_fightcomments_02	CH_ZERO/PENG_fightcomments	企鹅人	Don't let him get away!	别让他跑了！
+PENG_fightcomments_03	CH_ZERO/PENG_fightcomments	企鹅人	You're gonna pay for this, Wayne!	你会付出代价的，韦恩！
+PENG_fightcomments_04	CH_ZERO/PENG_fightcomments	企鹅人	When this lot is done with you, I'll personally break every bone in both your hands!	等这帮人收拾完你，我要亲手敲断你两只手上的每一根骨头！
+PENG_GATEHELP_01	CH_ZERO/PENG_GATEHELP	企鹅人	Help! Get me out of here!	救命！放我出去！
+PENG_GATEHELP_02	CH_ZERO/PENG_GATEHELP	企鹅人	Someone! Open this freakin' gate!	来人啊！把这破门打开！
+PENG_GATEHELP_03	CH_ZERO/PENG_GATEHELP	企鹅人	Get this gate open! Now!	打开这道门！快！
+PENG_GATEHELP_04	CH_ZERO/PENG_GATEHELP	企鹅人	What's keeping you?!	你们磨蹭什么呢？！
+PENG_GATEHELP_05	CH_ZERO/PENG_GATEHELP	企鹅人	Do you know who I am?! Open this damn gate now!	你们知道我是谁吗？！马上把这该死的门打开！
+PENG_TRASHTALK2_01	CH_ZERO/PENG_TRASHTALK2	企鹅人	I knew you were too chicken to face me, Wayne!	我就知道你没胆子跟我打，韦恩！
+PENG_TRASHTALK2_02	CH_ZERO/PENG_TRASHTALK2	企鹅人	Go on! Run! Climb like a bloody monkey. It won't do you any good! I own Arkham City! You hear me? I own this town!	去啊！跑啊！像只该死的猴子一样爬吧。没用的！阿卡姆之城是我的！你听见没有？这地方是我的！
+PENG_TRASHTALK2_03	CH_ZERO/PENG_TRASHTALK2	企鹅人	You can't run! You can't hide. I'll have a thousand people out looking for you and when they find you, you're going in my collection! Understand?	你跑不了！也躲不了。我会派一千个人去找你，等他们找到你，你就会变成我的藏品！懂吗？
+CH0_CLIMB_THOUGHTS_01	CH_ZERO/CH0_CLIMB_THOUGHTS	蝙蝠侠	I need to get to higher ground and contact Alfred.	我得爬到高处，联系阿尔弗雷德。
+CH0_CLIMB_THOUGHTS_02	CH_ZERO/CH0_CLIMB_THOUGHTS	蝙蝠侠	I can't contact Alfred from down here. I'll need to get higher.	我在下面联系不上阿尔弗雷德。我得再爬高点。
+CH0_FindCatwoman_01	CH_ZERO/CH0_FindCatwoman	蝙蝠侠	I need to find Catwoman now.	我得马上找到猫女。
+Hint_switch_01	CHAR_BATMAN/Hint_switch	蝙蝠侠	I can use a Remote Controlled Batarang to trigger switches that are out of reach.	我可以用遥控蝙蝠镖触发够不到的开关。
+Hint_switch_02	CHAR_BATMAN/Hint_switch	蝙蝠侠	A Remote Controlled Batarang can hit switches that are out of reach.	遥控蝙蝠镖能击中够不到的开关。

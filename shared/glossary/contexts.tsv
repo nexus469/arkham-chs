@@ -1,0 +1,265 @@
+section	en	where	zh	example
+人和职务	thug	小丑、企鹅人、双面人等的手下；说话人名、界面	混混（双面人混混、企鹅人混混）	
+人和职务	thug	骂人，指人残暴	恶棍、暴徒，按语气	
+人和职务	goon		打手	
+人和职务	sidekick	罪犯、谜语人嘴里，挖苦罗宾	跟班、小跟班	
+人和职务	sidekick	资料、旁白，正经介绍	搭档	
+人和职务	henchman / …'s men / crew		手下	
+人和职务	rioter	趁乱闹事的人	暴徒	
+人和职务	detective	警察职务	警探	
+人和职务	detective	称呼蝙蝠侠；侦探模式；侦探能力	侦探	
+人和职务	sergeant	警察	警长	
+人和职务	sergeant	民兵、军队	中士	
+人和职务	lieutenant	民兵、反派手下	副官	
+人和职务	lieutenant	消防队	副队长	
+人和职务	lieutenant	阿卡姆起源：警察（布兰登） / 贝恩、企鹅人的手下	队长 / 副手	
+人和职务	medic	民兵里的敌人	医疗兵	
+人和职务	medic / paramedic	急救人员（阿卡姆之城教堂医疗队的也是）	急救员	
+人和职务	Dr.	艾斯利、朗斯托姆、斯特兰奇、赛多利斯	博士	
+人和职务	Dr. Crane	当精神科医生（阿卡姆之影、阿卡姆疯人院）/ 搞化学武器（阿卡姆骑士）	克莱恩医生 / 克莱恩博士	
+人和职务	Dr.	奎泽尔、埃利奥特、贝克、杨	医生	
+人和职务	suspect（名词）	警方正在追捕的	嫌犯	
+人和职务	suspect（名词）	查案、排查名单、头号 suspect	嫌疑人	
+人和职务	perp		罪犯	
+人和职务	Fire in the hole!	扔手榴弹、引爆前的警告	要爆炸了！	
+人和职务	You’re going down!	当面威胁对方（对几个人说用“你们”）	你要完蛋了！	
+人和职务	destiny	拉斯、塔利亚对蝙蝠侠说的 / 别处	宿命 / 命运，按句	
+人和职务	leader	民兵、刺客联盟	首领	
+人和职务	leader	邪教；劫匪、暴徒	头目	
+人和职务	boss	手下称呼	老大	
+人和职务	sir	阿尔弗雷德、卢修斯对布鲁斯；警卫当面叫蝙蝠侠	先生（同句用「您」）	
+人和职务	sir	民兵、警察对上级	长官	
+人和职务	man	感叹、招呼	老兄、天哪，或不译	
+人和职务	civilian	界面分类 / 说话人名	平民 / 市民	
+人和职务	warden	阿卡姆疯人院的（昆西·夏普） / 监狱的（黑门监狱、兰肯、阿卡姆之城）	院长 / 典狱长	
+人和职务	captain	TYGER、狱警、消防队 / 警察	队长 / 警长	
+人和职务	enforcer	阿卡姆起源、阿卡姆之影的大块头兵种 / 帮派、头目手下的（阿卡姆 VR：Penguin enforcer）	壮汉 / 打手	
+人和职务	J	混混嘴里单说的 J / 哈莉说的 Mister J	小丑 / J先生	
+人和职务	rookie / little fishes	警察新人 / 欺负新囚犯的话	新人 / 菜鸟（阿卡姆起源里警察互相骂的 rookie、probie 都是「新手」）	
+警察和看守	officer / police officer / GCPD officer	单个警察；称呼；界面和任务目标里要救、要对付的人	警官	救出GCPD警官；这位警官
+警察和看守	cop（任务目标、说话人名）	GCPD Cops、界面单独写 Cop	警官	从哈莉手中救出GCPD警官
+警察和看守	officer	电台通话、通报：倒下、需要支援、失踪、全体 officers	警员	Officer down = 有警员倒下
+警察和看守	cop / cops	台词口语、泛指	警察	我又不是警察
+警察和看守	undercover officer / undercover cop	任务目标 / 其余	卧底警官 / 卧底警察	
+警察和看守	all units	电台呼叫	所有单位（注意）	
+警察和看守	police / the police	泛指这群人 / 当机构说（报案、照片、报告）	警察 / 警方	警方的报告
+警察和看守	police department / Gotham City Police Department / Gotham City PD	界面、台词 / 人物介绍里写全称	GCPD / 哥谭市警察局；布鲁德海文警局	
+警察和看守	station / precinct（台词）		警局	
+警察和看守	pig(s)	骂警察 / 阿卡姆之影里跟「老鼠」对着说的	条子 / 猪	
+警察和看守	dirty / crooked / bent / corrupt cop		黑警（讲话、布道里用「腐败的警察」）	
+警察和看守	good cop / bad cop	审讯套路	唱红脸 / 唱黑脸	
+警察和看守	beat cop / rent-a-cop / ex-cop		巡警 / 保安 / 以前是警察、前警察	
+警察和看守	fellow officer		同事	
+警察和看守	communications / probation officer		通讯官 / 缓刑官	
+警察和看守	officer of the law / law enforcement officer		执法人员	
+警察和看守	senior officer	民兵	军官	
+警察和看守	prison officer / prison guard	泛指、阿卡姆骑士的铁之峰	狱警	
+警察和看守	guard	TYGER 的人（阿卡姆之城、阿卡姆之影，含黑门监狱）	守卫	
+警察和看守	guard	阿卡姆之城教堂凯什带的医疗队（被谜语人抓的人质）	护卫	职务 M.P.T. = 医疗队护卫
+警察和看守	guard	阿卡姆疯人院的	警卫	Arkham guard = 阿卡姆警卫
+警察和看守	mercenary / merc		雇佣兵	
+警察和看守	Combat Challenge	四作	格斗挑战	
+警察和看守	personal guard / on guard duty / guard the gate		贴身护卫 / 站岗 / 守住	
+警察和看守	drop your guard / catch … off guard		放松警惕 / 打个措手不及	
+警察和看守	inmate / prisoner		囚犯（fellow inmate 狱友；political prisoner 政治犯）	
+警察和看守	take no prisoners		下手毫不留情（军令：不留活口）	
+警察和看守	suspect vehicle		嫌疑车辆	
+警察和看守	captor / hostage taker		劫持者、劫持他的人（不叫「劫匪」）	
+覆写、覆盖、绕过、封锁：几个相近的动作	override	系统、协议、芯片的功能名；对设备下的强制指令	**覆写**	
+覆写、覆盖、绕过、封锁：几个相近的动作	overwrite	存档、进度	**覆盖**（两个词不混用）	
+覆写、覆盖、绕过、封锁：几个相近的动作	override	台词：抢走无人机、哨戒炮的控制权	夺取……的控制权、操控、接管	
+覆写、覆盖、绕过、封锁：几个相近的动作	override	解码器、密码序列器对着终端、门锁	破解、解开	
+覆写、覆盖、绕过、封锁：几个相近的动作	override（protocols）	说明文字：让安保协议不起作用	绕过	
+覆写、覆盖、绕过、封锁：几个相近的动作	override	病毒改敌我识别、瞄准	改写	
+覆写、覆盖、绕过、封锁：几个相近的动作	override（按钮、开关名）	吊灯、扶梯、安全门	……控制	
+覆写、覆盖、绕过、封锁：几个相近的动作	manual override	按了能动的 / 用来解锁的	手动操控 / 手动解除装置	
+覆写、覆盖、绕过、封锁：几个相近的动作	override（a cap、warning）	画面设置 / 警告	使上限失效 / 跳过警告	
+覆写、覆盖、绕过、封锁：几个相近的动作	bypass	安保、门锁 / 障碍物	绕过 / 越过	
+覆写、覆盖、绕过、封锁：几个相近的动作	overload	电、武器、发电机、动力核心	过载	
+覆写、覆盖、绕过、封锁：几个相近的动作	overload	往罐子里装太多	超载	
+覆写、覆盖、绕过、封锁：几个相近的动作	overcharge / super-charge	武器、电击手套、能量电池多充能	过度充能 / 超级充能	
+覆写、覆盖、绕过、封锁：几个相近的动作	evacuate	全城疏散市民 / 撤出一栋楼、一艘飞艇	疏散 / 撤离	
+覆写、覆盖、绕过、封锁：几个相近的动作	have …'s back	潜行、打斗时替人盯着 / 表态支持	掩护 / 撑腰	
+覆写、覆盖、绕过、封锁：几个相近的动作	transport	民兵运坦克的直升机	运输直升机，不叫“运输机”	
+覆写、覆盖、绕过、封锁：几个相近的动作	container	飞艇上 / 港口堆场	货箱 / 集装箱	
+覆写、覆盖、绕过、封锁：几个相近的动作	lock down / lockdown	整片地方、建筑	封锁（口语：封死）	
+覆写、覆盖、绕过、封锁：几个相近的动作	lock down	一扇门、电梯、卷帘门	锁死	
+覆写、覆盖、绕过、封锁：几个相近的动作	lock down	派人守着	守死、守得死死的	
+覆写、覆盖、绕过、封锁：几个相近的动作	shutter		卷帘门	
+覆写、覆盖、绕过、封锁：几个相近的动作	disable	枪、无人机、炸弹 / 界面功能 / 系统、警报、摄像头 / 蝙蝠车、坦克	失效 / 停用、禁用 / 关掉 / 瘫痪	
+覆写、覆盖、绕过、封锁：几个相近的动作	offline	无人机、单位、雷达 / 界面状态 / 发电机、门、终端	掉线 / 离线 / 没电	
+覆写、覆盖、绕过、封锁：几个相近的动作	online	界面状态 / 台词 back online	已上线 / 恢复	
+覆写、覆盖、绕过、封锁：几个相近的动作	jam(med)	信号 / 枪 / 电梯、机关	干扰 / 卡壳 / 卡住	
+覆写、覆盖、绕过、封锁：几个相近的动作	sabotage	设施、墙 / 武器箱、发电机这类	破坏 / 做手脚	
+覆写、覆盖、绕过、封锁：几个相近的动作	detonate / trigger	炸弹 / 机关、警报	引爆 / 触发	
+覆写、覆盖、绕过、封锁：几个相近的动作	decrypt / decode	加密的东西 / 电文	解密 / 破译、解开（阿卡姆之影装备 Decoder 是解码器）	
+案子和受害者	murder(s)	案子：murder victim、Identity Theft murders	命案	
+案子和受害者	murder	动作、罪名、指控	谋杀	
+案子和受害者	open case / unsolved case		未结的案件 / 悬案	
+案子和受害者	case file / case file closed	界面	案件档案 / 结案	
+案子和受害者	victim	查案 / 停尸房里指尸体 / 发现被打晕的敌人 / 献祭	受害者 / 死者 / 同伴 / 祭品、被献祭的人	
+案子和受害者	Batpod	阿卡姆骑士里送战衣的舱 / Tumbler 弹出来的那辆摩托（阿卡姆 VR）	蝙蝠舱 / 蝙蝠摩托	
+案子和受害者	citizen	市民 / 讲法律、讲演	市民 / 公民	
+案子和受害者	civilian grade	枪	民用级	
+案子和受害者	forensic profile	查死亡射手	取证特征	
+动作	hack	界面、说明	入侵	
+动作	hack	台词口语	黑进、黑入、被黑	
+动作	hack	阿卡姆起源里蝙蝠侠、阿尔弗雷德的台词；用密码序列器对着控制台	入侵；破解	
+动作	hack（骂记者）		三流记者、蹩脚货	
+动作	disarm / defuse	炸弹、地雷	拆除	
+动作	disarm	打掉敌人武器	缴械	
+动作	confront	要打一场	与……对决	
+动作	confront	只是当面对上	与……对峙	
+动作	confront	上前问话	质问	
+动作	take down	招式、按键提示	击倒	
+动作	take down	台词、说明里泛说	放倒、解决	
+动作	strike	招式	打击	
+动作	strike	伺机 strike	动手、出手	
+动作	strike team		突击队	
+动作	neutralize	人	制服、解决	
+动作	neutralize	化学品（neutralizing agent）	中和	
+动作	neutralize	车辆、设施	摧毁	
+动作	initiate	动词	启动、开始	
+动作	initiate	刺客联盟的人	新成员	
+动作	access	门 / 终端 / 数据	进入 / 使用、访问 / 调出	
+动作	collect	领新装备	领取	
+动作	collect	打完架自己从箱子、对讲机里拿（冰冻技术、SIM 卡）	取得	
+动作	booby trap	会爆炸的 / 不炸的（触电、放气）	诡雷 / 机关	
+动作	lair / hideout	反派老巢，按英文分	巢穴 / 藏身处	
+动作	origin of the shot / firing position	查弹道找到的狙击点	开枪位置 / 射击位置	
+动作	knock down / knock out / take down	挑战目标、招式说明	打倒（阿卡姆之影：打翻、震倒） / 击昏 / 击倒；三步别混	
+动作	locate(d)	审问后地图上标出来，还没拿到（数据包） / 找到东西本身	已得知……位置 / 已找到	
+动作	Penguin's (arms) dealer	替企鹅人卖、发武器的	军火贩子，不译经销商	
+动作	pick up	物品 / 昏倒的人 / 开车接人	拿起 / 扛起 / 接上	
+动作	incapacitate	说明文字	使……失去行动能力	
+动作	holding	hostage / 撑住 / 拿着	扣押 / 撑得住 / 拿着	
+动作	hunt down	当面放狠话（对方没躲）/ 对方躲着、要去搜 / 警察办案	猎杀、追杀 / 揪出来、找出来 / 追捕	
+动作	the joke's on you（疯人院变成 the choke's on you）	被耍、倒霉的是你	被耍的是你（不写「笑话是你」）	
+动作	Yeah, right.	不信、嘲笑上一句	想得美（对方在盼好事）/ 得了吧（对方在吹牛、说瞎话）；先看是谁接谁的话	
+动作	cut … free / cut … down	被绑着 / 吊着	放开、松绑 / 放下来	
+动作	get away with this	得逞、不受惩罚，不是逃跑	不会得逞	
+动作	really don't / isn't	加重 / 纠正对方的想法	真的、根本 / 其实	
+动作	Now!	催人 / 下令动手 / 抓准时机	快点、快 / 动手 / 就是现在；看上一句	
+动作	pick the wrong side		站错队	
+动作	play both sides		两头通吃	
+界面写法	take out	挑战目标：对付敌人、哨戒炮	解决（「击倒」只留给招式 takedown，两种目标条件不一样）	
+界面写法	take out	任务目标：车辆、无人机、机械、导弹	摧毁（不用「干掉」）	
+界面写法	Perform a X (on Y)	挑战目标	（对Y）施展一次X（不用「完成一次」，「一次」不省）	
+界面写法	in N seconds / in under N minutes	限时目标	在N秒内……、在N分钟内……（「在」不省）	
+界面写法	… to continue / … to access challenge	提示	……后才能继续 / ……后才能进行挑战	
+界面写法	apprehend	任务目标	抓捕（不用「逮捕」）	
+界面写法	rescue / free	按钮、任务目标：人质	营救（任务目标也可「救出」） / 解救	
+界面写法	detected	扫描仪、系统报的 / 玩家被敌人看见	检测到（不用「发现」「侦测到」） / 被发现	
+界面写法	spotted / sighted	有人看见	发现、有人目击	
+界面写法	place	按钮：玩偶盒、闪光贴片 / 爆炸凝胶	安放 / 布置	
+界面写法	inspect / examine	按钮：尸体、物品	检查	
+界面写法	view	按钮	查看	
+界面写法	pounce	猫女招式	猛扑（Pounce to Ceiling 猛扑上天花板）	
+界面写法	activate / deactivate	协议、装置的按钮	启动 / 停用（不用「关闭」）	
+界面写法	loading	界面	正在载入、载入中（不用「加载」）	
+界面写法	X Control / X Controls	设备名	X控制器（电梯控制器、电网控制器、稳定控制器）	
+界面写法	optics	哨戒炮、炮台上的	光学传感器（optics disabled 是「失效」）	
+界面写法	combat	跟 predator 成对的分类名、总结	格斗（格斗总结 / 猎手总结）	
+界面写法	story % / story percentage	进度统计 / 梗概	故事 %、故事完成度 / 剧情梗概	
+界面写法	email / email address	填写框、账号 / 信件本身	邮箱、邮箱地址 / 邮件、电子邮件	
+界面写法	insect crate	谜语人的可破坏物	昆虫货箱	
+界面写法	stun	泛说、招式 / 爆炸震的	击晕 / 震晕	
+界面写法	talk to / speak to X	按钮、任务目标	与X交谈（不用「和X谈话」）	
+界面写法	X acquired / found / discovered / unlocked	收集提示	已获得X、已找到X、已发现X、已解锁X（「已」不省）	
+东西和地方	Control	警用电台呼号	指挥中心	
+东西和地方	control(s)	设备	控制器、控制	
+东西和地方	riddle	界面、真正拿来猜的那种	谜语	
+东西和地方	riddle	谜语人说自己布下的全部关卡（含奖杯、机关）	谜题	
+东西和地方	scanner	装备	扫描仪	
+东西和地方	scanner	警用电台（GCPD Scanner）	电台监听、监听电台	
+东西和地方	radio	对讲、通讯 / 广播	无线电 / 电台	
+东西和地方	jammer	装备 / 背着它的敌人	干扰器 / 干扰兵	
+东西和地方	detector	装备 / 背着它的敌人	探测器 / 探测兵	
+东西和地方	drone controller	装备 / 操作的人	无人机控制器 / 无人机操控员	
+东西和地方	mine layer	装备 / 操作的人	布雷器 / 布雷兵	
+东西和地方	drone tank / tank drone		无人坦克	
+东西和地方	tank	泛说	坦克	
+东西和地方	generator	供电的 / 蝙蝠车武器用的	发电机 / 武器能量发生器	
+东西和地方	charge	遥控电荷枪 / 炸药	电荷 / 炸药	
+东西和地方	checkpoint	民兵的 / 竞速、存档	检查站 / 检查点	
+东西和地方	precinct	建筑名 / 台词口语	分局 / 警局、分局	
+东西和地方	cell	牢房 / 隔离 / 电池；阿卡姆疯人院吊轨上运的也是牢房（call another cell）	牢房 / 隔离牢房、隔离室 / 能量电池；不写「车厢」	
+东西和地方	vault	银行 / 蝙蝠侠的	金库 / 储藏库	
+东西和地方	cache	武器	武器库	
+东西和地方	storage	房间 / 区域 / 灵长类	储藏室 / 仓储区 / 收容室	
+东西和地方	garden(s)	Botanical Gardens 的简称	植物园	
+东西和地方	yard	Falcone Shipping / 集装箱	货运场 / 集装箱堆场	
+东西和地方	branch	银行	分行	
+东西和地方	mark / scar（萨斯身上的）	每杀一人刻一道的 mark、tally / 说 scar 的	记号 / 疤	
+东西和地方	degenerative disease（诺拉）		退行性疾病	
+东西和地方	Apex / Legendary / Master / Superior / Capable	阿卡姆起源的战斗评级（… Vigilante、… Predator）	顶尖 / 传奇 / 大师级 / 高超 / 合格	
+东西和地方	Candy	阿卡姆起源里企鹅人的助手 / 糖	坎迪 / 糖果	
+东西和地方	Initiation	阿卡姆起源 DLC 名 / 入帮、入会	启蒙 / 入会仪式	
+东西和地方	martial artist	阿卡姆起源的敌人名、说某人是干什么的 / expert、master martial artist	武术家 / 武术专家、武术大师	
+东西和地方	Bat Man（分开写）	阿卡姆起源里没跟他打过交道的人说 / 带 the	蝙蝠侠 / 那个蝙蝠侠（the Bat 仍是「那只蝙蝠」）	
+东西和地方	student（基里吉说徒弟）	阿卡姆起源《启蒙》/ 阿卡姆之影	弟子（跟“同门”配）	
+东西和地方	comrade	阿卡姆起源贝恩和手下 / 阿卡姆起源疯帽匠 / 阿尔弗雷德说帮派 / 疯人院阿布拉莫维奇（俄国人）	同伴 / 伙伴 / 同伙 / 同志	
+东西和地方	foreigner / outsider / the American	阿卡姆起源基里吉说布鲁斯	外国人 / 外人 / 那个美国人	
+东西和地方	lads	企鹅人叫手下	伙计们	
+东西和地方	speaker	敌人说墙上的广播 / 设置菜单	喇叭 / 扬声器	
+东西和地方	costume	可换的造型 / 嘲笑他穿的	服装 / 戏服	
+东西和地方	bounty / arms dealer / black market / walkie-talkie / matchbook		赏金 / 军火贩子 / 黑市 / 对讲机 / 火柴盒	
+东西和地方	compound	药的成分 / 工厂、基地	化合物 / 厂区	
+东西和地方	hideout / HQ		藏身处 / 总部	
+东西和地方	penthouse / ballroom / suite	酒店	顶层公寓 / 宴会厅 / 套房	
+东西和地方	bullpen / holding cell / evidence locker / morgue	警局	办公大厅 / 拘留室 / 证物室 / 停尸房	
+东西和地方	naughty / nice	圣诞老人的名单	淘气 / 乖	
+东西和地方	riot	监狱 / 全城打砸烧（阿卡姆骑士、阿卡姆之影） / 阿卡姆起源的活动分子	暴动 / 暴乱 / 骚乱	
+东西和地方	Enigma	阿卡姆起源里黑客的化名 / 阿卡姆之城的谜题、菜单	英格玛 / 谜题（Enigma Conundrum 谜中之谜）	
+东西和地方	Combo Takedown / Special Combo Takedown	招式	连击击倒 / 特殊技：击倒	
+东西和地方	North / South / New Gotham	阿卡姆起源的分区名 / 泛说方位	北哥谭、南哥谭、新哥谭 / 哥谭北部	
+东西和地方	predator	玩法、挑战名 / 台词里打比方	猎手 / 掠食者	
+东西和地方	Dr. Strange	名字 / 诊所打电话约看诊（阿卡姆起源）	斯特兰奇博士 / 斯特兰奇医生	
+东西和地方	bat	指蝙蝠侠 / 动物 / 棍子	那只蝙蝠 / 蝙蝠 / 球棒	
+东西和地方	rat	动物 / 《阿卡姆之影》的鼠帮	老鼠 / 鼠帮成员按阿卡姆之影术语表	
+东西和地方	equipment / gadget	蝙蝠侠随身的	装备	
+东西和地方	equipment	机器、仪器	设备	
+东西和地方	crane	机器 / 人名	起重机 / 克莱恩	
+东西和地方	sharp / brown / chase / king / marks	可能是人名（夏普、布朗、蔡斯、金、马克斯）	先看大小写和上下文	
+东西和地方	restaurant	有站台、售票处的那张潜行图 / 民兵藏身的废弃购物中心里（中餐馆、红龙餐馆）、泛说的	餐厅 / 餐馆	
+东西和地方	diner	开场出事的 Pauli's Diner	餐馆（保利餐馆）	
+东西和地方	mall / shopping mall	民兵藏身的那座：台词单说 the mall / 写全 shopping mall	商场 / 购物中心	
+东西和地方	ledge	能挂人的平台边 / 招式名 / 窗外	平台边缘 / 边缘击倒、边缘攻击 / 窗台	
+东西和地方	uplink	民兵的终端 / Remote Uplink Device / 单说接上的 uplink	上行终端 / 远程上行装置 / 上行链路	
+东西和地方	terminal	能操作的 access terminal / security terminal / 渡轮 ferry terminal	访问终端 / 安保终端 / 渡轮码头	
+东西和地方	shield	导弹发射器的 defense shield / 能量、电击的 / 人拿的 / 说某物 shielded，不怕干扰	防护盾 / 护盾 / 盾牌 / 有屏蔽	
+东西和地方	armor	人穿的 body armor / armor plating、战衣的 plates / 蝙蝠战衣整身	防弹衣 / 装甲板 / 护甲	
+东西和地方	parlor / salon	猪面教授的店名 Pretty Dolls Parlor / 泛说	漂亮娃娃美容院 / 美容院（tanning salon 是日光浴沙龙）	
+东西和地方	precinct（GCPD）	台词里 / 地图和关卡名	警局 / GCPD分局	
+东西和地方	antenna / broadcast mast / mast	天线 / 地图上的潘尼萨广播塔 / 台词单说的 mast	天线 / 广播塔 / 天线塔	
+东西和地方	panel / console / control unit / mechanism / controls	控制用的东西，各照各的英文	面板 / 控制台 / 控制装置 / 控制装置 / 控制器	
+东西和地方	MetroVision / City Vision	电视台 / 另一栋楼，不是同一家	都市视讯 / 城市视讯	
+东西和地方	code	开门、开保险箱、进系统的；谜语人让人质转告的数字（阿卡姆之城）	密码（几组密码，不说「几个代码」）	
+东西和地方	code	无人机控制码、ID 码、解码器用的码、兑换码、程序	代码	
+东西和地方	code	接头 / 做人的原则 / 编号	暗号 / 准则、原则、底线 / 识别码	
+东西和地方	grenade	炸人的 / 冒烟的 / 蝙蝠侠的 Freeze Blast（台词里也只说 grenade）	手榴弹（不用「手雷」，喊话也一样，照阿卡姆骑士） / 烟雾弹 / 冰冻弹	
+东西和地方	Titan formula	一瓶、一罐、喝下去的 / 真指方子	泰坦药剂 / 泰坦配方	
+东西和地方	formula（别的药）	能喷、能泡的那种液体 / 真指方子（阿卡姆疯人院）	药剂 / 配方	
+东西和地方	psychiatrist	台词、介绍里说某人是干什么的 / 人物档案职业栏	精神科医生 / 精神病学家	
+东西和地方	tunnel	过扫描、维护用的 / 地下、岛面那种（阿卡姆疯人院）	通道 / 隧道	
+东西和地方	interview	医生跟病人、囚犯 / 记者 / 警局的 interview room	访谈 / 采访 / 会见室	
+东西和地方	furnace	钢铁厂炼钢的 / 家里烧的	熔炉 / 炉子（boiler 才是锅炉）	
+东西和地方	loot	猫女的，界面 / 猫女自己说 / 劫匪从银行抢的	战利品 / 宝贝 / 赃款、赃物	
+东西和地方	safe（名词）		保险箱（不用「保险柜」）	
+东西和地方	shrine	小丑死后哈莉布置的 / 祭坛上的	灵堂 / 神龛	
+东西和地方	symbol / sigil / bat-symbol	图形符号 / 教团的 / 蝙蝠侠胸口的 / 屋顶上烧着的	符号 / 印记 / 蝙蝠标志 / 蝙蝠标记	
+东西和地方	forensic	扫描仪、证据 / 法医人员	取证 / 法医	
+东西和地方	seeker（急冻人放的）		追踪无人机	
+东西和地方	shipyard / shipping yard / dockyard	造船的（阿卡姆之城钢铁厂旁） / 装卸货的、法尔科内的 / 企鹅人的	船厂 / 货运场 / 船坞	
+东西和地方	facility	监狱、疯人院 / 化工厂、处理厂 / 钟楼	设施 / 厂区、工厂 / 基地	
+东西和地方	old part of the city		老城区	
+东西和地方	security camera / CCTV relay hub	台词 / 阿卡姆之城 TYGER 的物件名	监控摄像头 / 安保摄像头、闭路电视中继枢纽	
+东西和地方	surveillance scanner / local surveillance	听警用电台 / 地图上的机关	监听电台 / 本地监听	
+东西和地方	scan the footage / thermal scan		查看录像 / 热成像	
+东西和地方	safehouse		安全屋	
+东西和地方	Main Story mode / Story Mode / main game		主线故事模式 / 故事模式 / 主游戏	
+东西和地方	modifier（挑战模式）		调整项	
+东西和地方	interview tape		访谈录音带	
+东西和地方	Dixon Dock West		迪克森码头西区	
+东西和地方	wired（城、街、车）	装了炸药 / 接电线	埋上了炸药、装了炸弹 / 接线。别写「布线」	
+东西和地方	couldn't keep away	又跑来了	忍不住要回来	

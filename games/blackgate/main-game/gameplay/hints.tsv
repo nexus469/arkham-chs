@@ -1,0 +1,173 @@
+id	scene	speaker	en	zh
+INV_BATCLAW_AQUIRED	弹窗：获得装备、教学		BATCLAW ACQUIRED	已获得蝙蝠爪
+INV_BATCLAW_POPUP_DESCRIPTION	弹窗：获得装备、教学		Fires a claw-like projectile that interacts with out of reach objects and pulls them towards you.	发射爪形投射物，抓住够不到的物体并拉向自己。
+POPUP_ARMOR_AQUIRED	弹窗：获得装备、教学		ARMOR REINFORCEMENT ACQUIRED	已获得护甲强化件
+POPUP_ARMOR_DESCRIPTION	弹窗：获得装备、教学		Components used to reinforce Batsuit armor. Batman can take 50%% more damage for every 4 pieces collected.	用来强化蝙蝠战衣护甲的部件。每集齐4件，蝙蝠侠能承受的伤害就增加50%%。
+POPUP_ARMOR_HOWTO	弹窗：获得装备、教学		%SELECT% View inventory. The upgrade is automatically applied when 4 pieces of armor are collected.	%SELECT% 查看物品栏。集齐4件护甲后，自动升级。
+POPUP_ARMOR_UPGRADED	弹窗：获得装备、教学		ARMOR UPGRADED	护甲已升级
+POPUP_BATSUIT_1_Belt_AQUIRED	弹窗：获得装备、教学		BLACKEST NIGHT BELT FOUND	已找到至黑之夜腰带
+POPUP_BATSUIT_1_Belt_DESCRIPTION	弹窗：获得装备、教学		Belt for the Blackest Night Batsuit. Collect all 5 pieces to equip the suit and receive a bonus.	至黑之夜蝙蝠战衣的腰带。集齐5件，即可装备战衣并获得加成。
+POPUP_BATSUIT_1_BOOTS_AQUIRED	弹窗：获得装备、教学		BLACKEST NIGHT BOOTS FOUND	已找到至黑之夜靴子
+POPUP_BATSUIT_1_BOOTS_DESCRIPTION	弹窗：获得装备、教学		Boots for the Blackest Night Batsuit. Collect all 5 pieces to equip the suit and receive a bonus.	至黑之夜蝙蝠战衣的靴子。集齐5件，即可装备战衣并获得加成。
+POPUP_BATSUIT_1_CHEST_AQUIRED	弹窗：获得装备、教学		BLACKEST NIGHT CHEST FOUND	已找到至黑之夜胸甲
+POPUP_BATSUIT_1_CHEST_DESCRIPTION	弹窗：获得装备、教学		Chest piece for the Blackest Night Batsuit. Collect all 5 pieces to equip the suit and receive a bonus.	至黑之夜蝙蝠战衣的胸甲。集齐5件，即可装备战衣并获得加成。
+POPUP_BATSUIT_1_COWL_AQUIRED	弹窗：获得装备、教学		BLACKEST NIGHT COWL FOUND	已找到至黑之夜头罩
+POPUP_BATSUIT_1_COWL_DESCRIPTION	弹窗：获得装备、教学		Cowl for the Blackest Night Batsuit. Collect all 5 pieces to equip the suit and receive a bonus.	至黑之夜蝙蝠战衣的头罩。集齐5件，即可装备战衣并获得加成。
+POPUP_BATSUIT_1_GLOVES_AQUIRED	弹窗：获得装备、教学		BLACKEST NIGHT GLOVES FOUND	已找到至黑之夜手套
+POPUP_BATSUIT_1_GLOVES_DESCRIPTION	弹窗：获得装备、教学		Gloves for the Blackest Night Batsuit. Collect all 5 pieces to equip the suit and receive a bonus.	至黑之夜蝙蝠战衣的手套。集齐5件，即可装备战衣并获得加成。
+POPUP_BATSUIT_1960S_AQUIRED	弹窗：获得装备、教学		1960's Batman Batsuit acquired. \n\nTake 25%% less damage, health regeneration rate is 50%% faster and deal 50%% more damage.	已获得1960年代蝙蝠战衣。\n\n受到的伤害减少25%%，生命值恢复速度加快50%%，造成的伤害增加50%%。
+POPUP_BATSUIT_2_Belt_AQUIRED	弹窗：获得装备、教学		NEW 52 BELT FOUND	已找到新52腰带
+POPUP_BATSUIT_2_Belt_DESCRIPTION	弹窗：获得装备、教学		Belt for the New 52 Batsuit. Collect all 5 pieces to equip the suit and receive a bonus.	新52蝙蝠战衣的腰带。集齐5件，即可装备战衣并获得加成。
+POPUP_BATSUIT_2_BOOTS_AQUIRED	弹窗：获得装备、教学		NEW 52 BOOTS FOUND	已找到新52靴子
+POPUP_BATSUIT_2_BOOTS_DESCRIPTION	弹窗：获得装备、教学		Boots for the New 52 Batsuit. Collect all 5 pieces to equip the suit and receive a bonus.	新52蝙蝠战衣的靴子。集齐5件，即可装备战衣并获得加成。
+POPUP_BATSUIT_2_CHEST_AQUIRED	弹窗：获得装备、教学		NEW 52 CHEST FOUND	已找到新52胸甲
+POPUP_BATSUIT_2_CHEST_DESCRIPTION	弹窗：获得装备、教学		Chest piece for the New 52 Batsuit. Collect all 5 pieces to equip the suit and receive a bonus.	新52蝙蝠战衣的胸甲。集齐5件，即可装备战衣并获得加成。
+POPUP_BATSUIT_2_COWL_AQUIRED	弹窗：获得装备、教学		NEW 52 COWL FOUND	已找到新52头罩
+POPUP_BATSUIT_2_COWL_DESCRIPTION	弹窗：获得装备、教学		Cowl for the New 52 Batsuit. Collect all 5 pieces to equip the suit and receive a bonus.	新52蝙蝠战衣的头罩。集齐5件，即可装备战衣并获得加成。
+POPUP_BATSUIT_2_GLOVES_AQUIRED	弹窗：获得装备、教学		NEW 52 GLOVES FOUND	已找到新52手套
+POPUP_BATSUIT_2_GLOVES_DESCRIPTION	弹窗：获得装备、教学		Gloves for the New 52 Batsuit. Collect all 5 pieces to equip the suit and receive a bonus.	新52蝙蝠战衣的手套。集齐5件，即可装备战衣并获得加成。
+POPUP_BATSUIT_4_Belt_AQUIRED	弹窗：获得装备、教学		RED SON BELT FOUND	已找到红色之子腰带
+POPUP_BATSUIT_4_Belt_DESCRIPTION	弹窗：获得装备、教学		Belt for the Red Son Batsuit. Collect all 5 pieces to equip the suit and receive a bonus.	红色之子蝙蝠战衣的腰带。集齐5件，即可装备战衣并获得加成。
+POPUP_BATSUIT_4_BOOTS_AQUIRED	弹窗：获得装备、教学		RED SON BOOTS FOUND	已找到红色之子靴子
+POPUP_BATSUIT_4_BOOTS_DESCRIPTION	弹窗：获得装备、教学		Boots for the Red Son Batsuit. Collect all 5 pieces to equip the suit and receive a bonus.	红色之子蝙蝠战衣的靴子。集齐5件，即可装备战衣并获得加成。
+POPUP_BATSUIT_4_CHEST_AQUIRED	弹窗：获得装备、教学		RED SON CHEST FOUND	已找到红色之子胸甲
+POPUP_BATSUIT_4_CHEST_DESCRIPTION	弹窗：获得装备、教学		Chest piece for the Red Son Batsuit. Collect all 5 pieces to equip the suit and receive a bonus.	红色之子蝙蝠战衣的胸甲。集齐5件，即可装备战衣并获得加成。
+POPUP_BATSUIT_4_COWL_AQUIRED	弹窗：获得装备、教学		RED SON COWL FOUND	已找到红色之子头罩
+POPUP_BATSUIT_4_COWL_DESCRIPTION	弹窗：获得装备、教学		Cowl for the Red Son Batsuit. Collect all 5 pieces to equip the suit and receive a bonus.	红色之子蝙蝠战衣的头罩。集齐5件，即可装备战衣并获得加成。
+POPUP_BATSUIT_4_GLOVES_AQUIRED	弹窗：获得装备、教学		RED SON GLOVES FOUND	已找到红色之子手套
+POPUP_BATSUIT_4_GLOVES_DESCRIPTION	弹窗：获得装备、教学		Gloves for the Red Son Batsuit. Collect all 5 pieces to equip the suit and receive a bonus.	红色之子蝙蝠战衣的手套。集齐5件，即可装备战衣并获得加成。
+POPUP_BATSUIT_5_Belt_AQUIRED	弹窗：获得装备、教学		ONE MILLION BELT FOUND	已找到百万蝙蝠侠腰带
+POPUP_BATSUIT_5_Belt_DESCRIPTION	弹窗：获得装备、教学		Belt for the One Million Batsuit. Collect all 5 pieces to equip the suit and receive a bonus.	百万蝙蝠侠战衣的腰带。集齐5件，即可装备战衣并获得加成。
+POPUP_BATSUIT_5_BOOTS_AQUIRED	弹窗：获得装备、教学		ONE MILLION BOOTS FOUND	已找到百万蝙蝠侠靴子
+POPUP_BATSUIT_5_BOOTS_DESCRIPTION	弹窗：获得装备、教学		Boots for the One Million Batsuit. Collect all 5 pieces to equip the suit and receive a bonus.	百万蝙蝠侠战衣的靴子。集齐5件，即可装备战衣并获得加成。
+POPUP_BATSUIT_5_CHEST_AQUIRED	弹窗：获得装备、教学		ONE MILLION CHEST FOUND	已找到百万蝙蝠侠胸甲
+POPUP_BATSUIT_5_CHEST_DESCRIPTION	弹窗：获得装备、教学		Chest piece for the One Million Batsuit. Collect all 5 pieces to equip the suit and receive a bonus.	百万蝙蝠侠战衣的胸甲。集齐5件，即可装备战衣并获得加成。
+POPUP_BATSUIT_5_COWL_AQUIRED	弹窗：获得装备、教学		ONE MILLION COWL FOUND	已找到百万蝙蝠侠头罩
+POPUP_BATSUIT_5_COWL_DESCRIPTION	弹窗：获得装备、教学		Cowl for the One Million Batsuit. Collect all 5 pieces to equip the suit and receive a bonus.	百万蝙蝠侠战衣的头罩。集齐5件，即可装备战衣并获得加成。
+POPUP_BATSUIT_5_GLOVES_AQUIRED	弹窗：获得装备、教学		ONE MILLION GLOVES FOUND	已找到百万蝙蝠侠手套
+POPUP_BATSUIT_5_GLOVES_DESCRIPTION	弹窗：获得装备、教学		Gloves for the One Million Batsuit. Collect all 5 pieces to equip the suit and receive a bonus.	百万蝙蝠侠战衣的手套。集齐5件，即可装备战衣并获得加成。
+POPUP_BATSUIT_COMPLETE	弹窗：获得装备、教学		BATSUIT COMPLETE	蝙蝠战衣已集齐
+POPUP_BATSUIT_DRK_AQUIRED	弹窗：获得装备、教学		Dark Knight Returns Batsuit acquired. \n\n50%% bonus to damage dealt, and makes you impervious to damage.	已获得《黑暗骑士归来》蝙蝠战衣。\n\n造成的伤害增加50%%，并且不受任何伤害。
+POPUP_BATSUIT_EARTH2_AQUIRED	弹窗：获得装备、教学		Earth 2 Batsuit acquired. \n\n25%% bonus to damage dealt and 50%% bonus to health regeneration rate.	已获得地球2蝙蝠战衣。\n\n造成的伤害增加25%%，生命值恢复速度加快50%%。
+POPUP_BATSUIT_PIECE_HOWTO	弹窗：获得装备、教学		View inventory in the Batcomputer. Equip suit after collecting 5 pieces.	在蝙蝠电脑中查看物品栏。集齐5件后，即可装备战衣。
+POPUP_CRYPTO_BLUE_AQUIRED	弹窗：获得装备、教学		CRYPTO KEY BETA ACQUIRED	已获得贝塔密钥
+POPUP_CRYPTO_BLUE_DESCRIPTION	弹窗：获得装备、教学		The key card contains the %BETACOLOR%BETA%WHITE% encryption, allowing you to use the Crypto Sequencer on %BETACOLOR%BLUE%WHITE% security panels.	门禁卡中有%BETACOLOR%贝塔%WHITE%加密密钥，可以对%BETACOLOR%蓝色%WHITE%安保面板使用密码序列器。
+POPUP_CRYPTO_BLUE_HOWTO	弹窗：获得装备、教学		%BETACOLOR%BLUE%WHITE% security panels are now accessible when using the Crypto Sequencer.	现在用密码序列器，可以打开%BETACOLOR%蓝色%WHITE%安保面板。
+POPUP_CRYPTO_GREEN_AQUIRED	弹窗：获得装备、教学		CRYPTO KEY ALPHA ACQUIRED	已获得阿尔法密钥
+POPUP_CRYPTO_GREEN_DESCRIPTION	弹窗：获得装备、教学		The key card contains the %GREEN%ALPHA%WHITE% encryption, allowing you to use the Crypto Sequencer on %GREEN%GREEN%WHITE% security panels.	门禁卡中有%GREEN%阿尔法%WHITE%加密密钥，可以对%GREEN%绿色%WHITE%安保面板使用密码序列器。
+POPUP_CRYPTO_GREEN_HOWTO	弹窗：获得装备、教学		%GREEN%GREEN%WHITE% security panels are now accessible when using the Crypto Sequencer.	现在用密码序列器，可以打开%GREEN%绿色%WHITE%安保面板。
+POPUP_CRYPTO_RED_AQUIRED	弹窗：获得装备、教学		CRYPTO KEY GAMMA ACQUIRED	已获得伽马密钥
+POPUP_CRYPTO_RED_DESCRIPTION	弹窗：获得装备、教学		The key card contains the %RED%GAMMA%WHITE% encryption, allowing you to use the Crypto Sequencer on %RED%RED%WHITE% security panels.	门禁卡中有%RED%伽马%WHITE%加密密钥，可以对%RED%红色%WHITE%安保面板使用密码序列器。
+POPUP_CRYPTO_RED_HOWTO	弹窗：获得装备、教学		%RED%RED%WHITE% security panels are now accessible when using the Crypto Sequencer.	现在用密码序列器，可以打开%RED%红色%WHITE%安保面板。
+POPUP_GAUNTLETS_AQUIRED	弹窗：获得装备、教学		HEAVY GAUNTLET ACQUIRED	已获得重型臂铠
+POPUP_GAUNTLETS_DESCRIPTION	弹窗：获得装备、教学		Components used to reinforce Batsuit gauntlets, increasing damage dealt in melee combat.	用来强化蝙蝠战衣臂铠的部件，增加近身格斗造成的伤害。
+POPUP_GAUNTLETS_HOWTO	弹窗：获得装备、教学		%SELECT% View inventory. Increase in damage done in combat automatically applied.	%SELECT% 查看物品栏。格斗造成的伤害会自动增加。
+POPUP_GEL_GLUE_AQUIRED	弹窗：获得装备、教学		GLUE GEL ACQUIRED	已获得粘胶
+POPUP_GEL_GLUE_DESCRIPTION	弹窗：获得装备、教学		An upgrade for Explosive Gel cartridges. Adhesive material spreads upon detonation, jamming any machinery targeted.	爆炸凝胶弹的升级。引爆后，粘性材料会扩散开来，卡住瞄准的机械。
+POPUP_GEL_LAUNCHER_AQUIRED	弹窗：获得装备、教学		GEL LAUNCHER ACQUIRED	已获得凝胶发射器
+POPUP_GEL_LAUNCHER_DESCRIPTION	弹窗：获得装备、教学		A pneumatic gun that fires canisters of explosive gel. The gel is remotely detonated from afar, triggering controlled explosions. Up to 3 cartridges can be launched at any given time.	气动枪，发射一罐罐爆炸凝胶。凝胶可以从远处遥控引爆，产生可控爆炸。最多可同时发射3枚凝胶弹。
+POPUP_GEL_PROXIMITY_AQUIRED	弹窗：获得装备、教学		PROXIMITY GEL ACQUIRED	已获得感应凝胶
+POPUP_GEL_PROXIMITY_DESCRIPTION	弹窗：获得装备、教学		An upgrade for Explosive Gel cartridges. Launched cartridges explode when an enemy moves by, or when detonated remotely.	爆炸凝胶弹的升级。发射出去的凝胶弹，有敌人经过时就会爆炸，也可以遥控引爆。
+POPUP_LINELAUNCHER_AQUIRED	弹窗：获得装备、教学		LINE LAUNCHER ACQUIRED	已获得绳索发射器
+POPUP_LINELAUNCHER_DESCRIPTION	弹窗：获得装备、教学		Launches a cable between two walls, creating a zip line.	在两面墙之间发射缆绳，架成滑索。
+POPUP_RUSH_AQUIRED	弹窗：获得装备、教学		RUSH UPGRADE ACQUIRED	已获得冲劲升级
+POPUP_RUSH_DESCRIPTION	弹窗：获得装备、教学		Defeating enemies with full health will charge a rush bar. More damage is dealt per rush bar. Taking damage will empty a rush bar.	生命值全满时击败敌人，会充满一格冲劲。冲劲格数越多，造成的伤害越高。受到伤害会清空一格冲劲。
+POPUP_RUSH_HOWTO	弹窗：获得装备、教学		Defeat enemies with full health to fill rush bars and do more damage. Avoid taking damage to maintain full rush bars.	生命值全满时击败敌人，可以积攒冲劲，造成更多伤害。避免受伤，才能保住冲劲。
+POPUP_SHOCK_AQUIRED	弹窗：获得装备、教学		SHOCK BATARANG ACQUIRED	已获得电击蝙蝠镖
+POPUP_SHOCK_DESCRIPTION	弹窗：获得装备、教学		An upgrade for Batarangs. Each Batarang now carries a high capacity battery which releases electricity on impact. Use Shock Batarangs to stun enemies, short out electronics, and arc electricity between two different locations.	蝙蝠镖的升级。每枚蝙蝠镖都带有大容量电池，击中时放电。可以用电击蝙蝠镖击晕敌人、使电子设备短路，还能在两个地点之间形成电弧。
+POPUP_TIGHTROPE_AQUIRED	弹窗：获得装备、教学		TIGHTROPE ACQUIRED	已获得走钢索升级
+POPUP_TIGHTROPE_DESCRIPTION	弹窗：获得装备、教学		Reinforced cable for the Line Launcher, allowing you to climb onto the line and use it as a tightrope.	绳索发射器的加固缆绳，可以爬到缆绳上，当作钢索行走。
+UI_POPUP_BATSUIT_UNLOCKED	弹窗：获得装备、教学		BATSUIT UNLOCKED	已解锁蝙蝠战衣
+UI_POPUP_BLACKMASK_STATUS	弹窗：获得装备、教学		Masks:	面具：
+UI_POPUP_BOMBS_STATUS	弹窗：获得装备、教学		Bombs:	炸弹：
+UI_POPUP_CAGES_STATUS	弹窗：获得装备、教学		Cages:	鸟笼：
+UI_POPUP_HOSTAGES_STATUS	弹窗：获得装备、教学		Hostages:	人质：
+UI_POPUP_JOKERPAINT_ACQUIRED	弹窗：获得装备、教学		JOKER PAINT DISCOVERED	已发现小丑油漆
+UI_POPUP_JOKERPAINT_DESCRIPTION	弹窗：获得装备、教学		Joker is using a vanishing paint to leave taunts and clues throughout the prison. The paint can be seen in Detective Mode.	小丑用隐形油漆，在监狱各处留下嘲讽和线索。在侦探模式下，可以看到这种油漆。
+UI_POPUP_JOKERPAINT_HOWTO	弹窗：获得装备、教学		Activate Detective Mode to search the environment for Joker Paint.	启动侦探模式，在周围寻找小丑油漆。
+UI_POPUP_PRESENTS_STATUS	弹窗：获得装备、教学		Presents:	礼物：
+UI_POPUP_TEETH_STATUS	弹窗：获得装备、教学		Teeth:	假牙：
+UI_PROMPT_YOU_GOT_A_THING_CLOSE	弹窗：获得装备、教学		%CONFIRM% Close	%CONFIRM% 关闭
+UI_PROMPT_YOU_GOT_A_THING_MORE	弹窗：获得装备、教学		%CONFIRM% More Info	%CONFIRM% 更多信息
+UI_GADGETSELECTION_GEL_DEPLOY_LIST	按键提示		Deployed:	已发射：
+UI_HINT_BATCLAW	按键提示		Use Batclaw to pull objects off walls	用蝙蝠爪把墙上的物体拉下来
+UI_JOKER_GAS_TUTORIAL	按键提示		Prolonged exposure to Joker Gas is deadly	长时间接触小丑毒气会致命
+UI_PICKUP_BATCLAW	按键提示		Batclaw Acquired	已获得蝙蝠爪
+UI_PROMPT_ACTIVATE	按键提示		%ACTION% Activate	%ACTION% 启动
+UI_PROMPT_ATTACK	按键提示		%STRIKE% Strike	%STRIKE% 打击
+UI_PROMPT_BEATDOWN	按键提示		%CAPESTUN%, %STRIKE% Beatdown	%CAPESTUN%，%STRIKE% 猛击
+UI_PROMPT_CAPESTUN	按键提示		%CAPESTUN% Cape Stun	%CAPESTUN% 披风击晕
+UI_PROMPT_CAPTURE	按键提示		%STRIKE% Capture	%STRIKE% 抓住
+UI_PROMPT_CLIMB	按键提示		%ACTION% Climb	%ACTION% 攀爬
+UI_PROMPT_CLIMB_HOLD	按键提示		%ACTION% (Hold) - Climb	%ACTION%（按住）攀爬
+UI_PROMPT_COUNTER	按键提示		%COUNTER% Counter	%COUNTER% 反击
+UI_PROMPT_CRYPTO_HACK	按键提示		%CONFIRM% HACK	%CONFIRM% 入侵
+UI_PROMPT_DETONATE_GEL	按键提示		%GADGETAIM% + %STRIKE% Detonate Gel	%GADGETAIM% + %STRIKE% 引爆凝胶
+UI_PROMPT_DISARM	按键提示		%ACTION% Disarm	%ACTION% 拆除
+UI_PROMPT_DOOR_UNLOCKED	按键提示		%ACTION% Unlock Door	%ACTION% 开锁
+UI_PROMPT_DROP_TO_LEDGE	按键提示		%MOVEDOWN% + %DROP% Drop	%MOVEDOWN% + %DROP% 落下
+UI_PROMPT_ELEVATORCALL	按键提示		%ACTION% Call Elevator	%ACTION% 呼叫电梯
+UI_PROMPT_ENTER	按键提示		%CROUCH% Enter	%CROUCH% 进入
+UI_PROMPT_ENTER_A	按键提示		%ACTION% Enter	%ACTION% 进入
+UI_PROMPT_ENTER_AREA	按键提示		%ACTION% Enter Facility	%ACTION% 进入设施
+UI_PROMPT_ENTER_ARKHAM	按键提示		%ACTION% Enter Arkham Wing	%ACTION% 进入阿卡姆分区
+UI_PROMPT_ENTER_ELEVATOR	按键提示		%ACTION% Enter Elevator	%ACTION% 进入电梯
+UI_PROMPT_ENTER_GRATE	按键提示		%CROUCH% + %ACTION% Enter	%CROUCH% + %ACTION% 进入
+UI_PROMPT_ENTER_HOLD	按键提示		%CROUCH% + %ACTION% - Enter	%CROUCH% + %ACTION% 进入
+UI_PROMPT_EVADE	按键提示		%LEFTANALOG% + %ACTION%%ACTION% Roll	%LEFTANALOG% + %ACTION%%ACTION% 翻滚
+UI_PROMPT_EVADE_SPECIAL	按键提示		%COUNTER% Evade	%COUNTER% 闪避
+UI_PROMPT_EXIT_GRATE	按键提示		%ACTION% Exit	%ACTION% 离开
+UI_PROMPT_EXIT_HOLD	按键提示		%CROUCH% + %ACTION% - Exit	%CROUCH% + %ACTION% 离开
+UI_PROMPT_FIRE_GADGET	按键提示		%GADGETFIRE% Fire	%GADGETFIRE% 发射
+UI_PROMPT_FLIPOVER	按键提示		%LEFTANALOG%,%ACTION%,%ACTION% Flip Over	%LEFTANALOG%，%ACTION%，%ACTION% 从头顶翻过
+UI_PROMPT_GELGUN_ABOUT	按键提示		Launch Explosive Gel to destroy weakened objects	发射爆炸凝胶，摧毁脆弱的物体
+UI_PROMPT_GELGUN_AQUIRED	按键提示		Gel Launcher Acquired	已获得凝胶发射器
+UI_PROMPT_GLIDE_OFF	按键提示		%LEFTANALOG% + %ACTION% Glide Off	%LEFTANALOG% + %ACTION% 滑翔离开
+UI_PROMPT_GLIDEKICK	按键提示		%STRIKE% Glide Kick	%STRIKE% 滑翔踢
+UI_PROMPT_GRAPNEL	按键提示		%GRAPNEL% Grapnel	%GRAPNEL% 抓钩
+UI_PROMPT_GROUND_TAKEDOWN	按键提示		%CROUCH% + %COUNTER% Takedown	%CROUCH% + %COUNTER% 击倒
+UI_PROMPT_JUMP_HOLD	按键提示		%CROUCH% (Hold) - Jump	%CROUCH%（按住）跳跃
+UI_PROMPT_KICK_OPEN	按键提示		%ACTION% Kick	%ACTION% 踢开
+UI_PROMPT_LEAVE_AREA	按键提示		%ACTION% Exit Facility	%ACTION% 离开设施
+UI_PROMPT_LEDGE_DROP	按键提示		%DROP% Drop	%DROP% 落下
+UI_PROMPT_LEDGE_TAKEDOWN	按键提示		%COUNTER% Ledge Takedown	%COUNTER% 边缘击倒
+UI_PROMPT_OPEN	按键提示		%ACTION% Open	%ACTION% 打开
+UI_PROMPT_OPEN_DOOR	按键提示		%ACTION% Open	%ACTION% 打开
+UI_PROMPT_OPEN_HOLD	按键提示		%ACTION% (Hold) - Open	%ACTION%（按住）打开
+UI_PROMPT_OPEN_VAULT	按键提示		%CONFIRM% Open Vault	%CONFIRM% 打开库门
+UI_PROMPT_OVERRIDE_NEEDED	按键提示		Manual Override Needed	需要手动解除
+UI_PROMPT_POWER_OUT	按键提示		Use Detective Mode to see in dark areas	用侦探模式，可以在黑暗区域看清东西
+UI_PROMPT_PRY_ELEVATOR	按键提示		%ACTION% Pry Open	%ACTION% 撬开
+UI_PROMPT_PULL_BOOK	按键提示		%ACTION% Pull Book	%ACTION% 抽书
+UI_PROMPT_READNOTE	按键提示		%ACTION% Read Note	%ACTION% 查看字条
+UI_PROMPT_REQUIRES_ALPHA	按键提示		Requires Alpha Encryption Override	需要阿尔法加密密钥
+UI_PROMPT_REQUIRES_BETA	按键提示		Requires Beta Encryption Override	需要贝塔加密密钥
+UI_PROMPT_REQUIRES_GAMMA	按键提示		Requires Gamma Encryption Override	需要伽马加密密钥
+UI_PROMPT_RESCUE_HOSTAGE	按键提示		%ACTION% Free hostage	%ACTION% 解救人质
+UI_PROMPT_RETURN_FROM_MOVIE	按键提示		%CANCEL% Return	%CANCEL% 返回
+UI_PROMPT_RUN	按键提示		%ACTION% (Hold) - Run	%ACTION%（按住）奔跑
+UI_PROMPT_SELECT_BATCLAW	按键提示		%GADGETSELECTUP% Select Batclaw	%GADGETSELECTUP% 选择蝙蝠爪
+UI_PROMPT_SELECT_GEL_GUN	按键提示		%GADGETSELECTLEFT% Select Gel Launcher	%GADGETSELECTLEFT% 选择凝胶发射器
+UI_PROMPT_SELECT_LINE_LAUNCHER	按键提示		%GADGETSELECTRIGHT% Select Line Launcher	%GADGETSELECTRIGHT% 选择绳索发射器
+UI_PROMPT_SHIMMY	按键提示		%LEFTANALOG% Right or Left to Shimmy	%LEFTANALOG% 左右移动，贴墙横移
+UI_PROMPT_SILENT_TAKEDOWN	按键提示		%COUNTER% Silent Takedown	%COUNTER% 无声击倒
+UI_PROMPT_SKIP_MOVIE	按键提示		%CANCEL% Skip	%CANCEL% 跳过
+UI_PROMPT_SNARE	按键提示		%ACTION% Snare	%ACTION% 套住
+UI_PROMPT_SWITCHTARGET	按键提示		%COUNTER% Switch Target	%COUNTER% 切换目标
+UI_PROMPT_TAKE	按键提示		%ACTION% Take	%ACTION% 拿走
+UI_PROMPT_TAKEDOWN	按键提示		%COUNTER% Takedown	%COUNTER% 击倒
+UI_PROMPT_THROW_BATARANG	按键提示		%GADGETFIRE% Throw	%GADGETFIRE% 投掷
+UI_PROMPT_THROW_GADGET	按键提示		%GADGETFIRE% Throw	%GADGETFIRE% 投掷
+UI_PROMPT_TIGHTROPE_ABOUT	按键提示		Zip lines can now be used as Tightropes	现在可以把滑索当钢索走
+UI_PROMPT_TIGHTROPE_AQUIRED	按键提示		Tightrope Upgrade Acquired	已获得走钢索升级
+UI_PROMPT_TIGHTROPE_MULT	按键提示		Use Tightrope multiple times to reach higher areas	多次使用钢索，可以到达更高的地方
+UI_PROMPT_TIGHTROPE_USE	按键提示		%ACTION% Climb Tightrope	%ACTION% 爬上钢索
+UI_PROMPT_TIME_REMAINS	按键提示		Time remaining until detonation	距离引爆的剩余时间
+UI_PROMPT_TOGGLE_DETECTIVEMODE	按键提示		Tap %ANALYZER% to toggle Detective Mode	按一下 %ANALYZER% 开关侦探模式
+UI_PROMPT_TRY_ANALYZER	按键提示		Use the Detective Analyzer to investigate surroundings	用侦探分析仪调查周围环境
+UI_PROMPT_USE	按键提示		%ACTION% Use	%ACTION% 使用
+UI_PROMPT_USE_ANALYZER	按键提示		Hold %ANALYZER% to use the Analyzer and %RIGHTANALOG% to move the reticule.	按住 %ANALYZER% 使用分析仪，用 %RIGHTANALOG% 移动准星。
+UI_PROMPT_USE_BATCLAW	按键提示		Fire Batclaw	发射蝙蝠爪
+UI_PROMPT_USE_CRYPTO	按键提示		%CONFIRM% Use Crypto Sequencer	%CONFIRM% 使用密码序列器
+UI_PROMPT_USE_GEL_LAUNCHER	按键提示		%GADGETAIM% Fire Gel Launcher	%GADGETAIM% 发射凝胶
+UI_PROMPT_USE_LINE_LAUNCHER	按键提示		%GADGETAIM% + %GADGETFIRE% Use Line Launcher	%GADGETAIM% + %GADGETFIRE% 使用绳索发射器

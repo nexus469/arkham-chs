@@ -1,0 +1,256 @@
+id	scene	speaker	en	zh
+DA_AdminHall00a_CRAZYGUARDS	侦探模式扫描说明		The guard is in a deranged state induced by exposure to Joker Gas.	这名狱警接触了小丑毒气，陷入癫狂。
+DA_BROKEN_FAN	侦探模式扫描说明		The fan is inactive and old, held in place by a single rusty bolt. It could easily be pulled out of place.	这台风扇很旧，已经停转，只靠一颗生锈的螺栓固定着。很容易就能把它拉下来。
+DA_Dead_Engineer	侦探模式扫描说明		Engineer L. Leonard (deceased).	工程师L·伦纳德（已死亡）。
+DA_GAME_ADMIN_BACKDOOR	侦探模式扫描说明		Door to the Administration building.	通往行政楼的门。
+DA_GAME_ADMIN_ELEVATOR_DOORS	侦探模式扫描说明		The doors aren't shut all the way and can be pried open.	电梯门没有完全关上，可以撬开。
+DA_GAME_ADMIN_FRONTDOOR	侦探模式扫描说明		This reinforced steel door is the main entrance to the Administration building.	这扇加固钢门是行政楼的正门。
+DA_GAME_ADMIN_JOKER_GIFT	侦探模式扫描说明		A large gift from the Joker. Anything could be inside...	小丑送的大礼物。里面什么都可能有……
+DA_GAME_ADMIN_JOKER_GIFT_SWITCH	侦探模式扫描说明		The device is connected to the Joker gift box somehow. It is delicate and easily destroyed.	这个装置不知用什么方式连着小丑的礼物盒。它很脆弱，容易毁掉。
+DA_GAME_ADMIN_JOKER_VENTS	侦探模式扫描说明		The vent pumps Joker Gas into the room. Blocking the vent will stop the flow.	通风口在向房间里灌小丑毒气。堵住通风口，就能阻断毒气。
+DA_GAME_ADMIN_JOKER_VENTS_NO_STOP	侦探模式扫描说明		The vent pumps Joker Gas into the room.	通风口在向房间里灌小丑毒气。
+DA_GAME_ADMIN_SPOTLIGHT	侦探模式扫描说明		High powered spotlight on swivel hinges.	装在旋转支架上的强力探照灯。
+DA_GAME_Admin00a_Hatch	侦探模式扫描说明		The access hatch is opened by a remote power source.	这个检修口由远处的电源开启。
+DA_GAME_Admin00h_SLIDING_GATE	侦探模式扫描说明		The gate is opened by a remote power source.	这道闸门由远处的电源开启。
+DA_GAME_Admin02_JOKER_VENT_BROKEN	侦探模式扫描说明		The ventilation fan is severely damaged, allowing access to the ductwork.	通风扇严重损坏，可以由此进入通风管道。
+DA_GAME_AdminHall00b_BOOKSHELF	侦探模式扫描说明		The bookshelf is built on a hidden rail system, and will slide out of the way when a specific book is pulled.	书架装在隐藏的滑轨上，抽动某一本书，书架就会滑开。
+DA_GAME_AdminHall00b_DEBRIS	侦探模式扫描说明		The burned out debris blocking the ledge looks fragile.	挡住平台的杂物已经烧毁，看起来很脆弱。
+DA_GAME_AdminHall00h_FANS	侦探模式扫描说明		The fans pump Joker Gas into the area. The power source is nearby.	风扇在向这片区域灌小丑毒气。电源就在附近。
+DA_GAME_AdminHall00K_ELAVATOR	侦探模式扫描说明		Elevator doors.	电梯门。
+DA_GAME_AdminHall00K_JOKER_TARGETS	侦探模式扫描说明		The targets are set up to swivel when hit.	这些靶子被击中就会转动。
+DA_GAME_AdminHall00l_HATCH	侦探模式扫描说明		The service access cover is loosely attached and could be knocked out of place.	检修口的盖子没有固定牢，可以撞开。
+DA_GAME_AdminRoom01_DEBRIS	侦探模式扫描说明		The debris blocking the ledge looks fragile.	挡住平台的杂物看起来很脆弱。
+DA_GAME_AdminRoom03_DEADGUARD	侦探模式扫描说明		Guard A. Stanford (deceased).	狱警A·斯坦福（已死亡）。
+DA_GAME_AdminRoom03a_Debris	侦探模式扫描说明		The debris appears to be deliberately stacked.	这些杂物像是有人故意堆起来的。
+DA_GAME_AdminRoom03a_PAINTCANS	侦探模式扫描说明		The cans are empty but the paint on the side is still wet.	罐子是空的，但外壁上的油漆还没干。
+DA_GAME_AdminRoom03a_WALL	侦探模式扫描说明		The paint on the wall is still wet.	墙上的油漆还没干。
+DA_GAME_AdminRoom03b_BATTHROOM_STALL	侦探模式扫描说明		The stall door is locked with a flimsy bolt.	隔间的门用一根不结实的插销锁着。
+DA_GAME_AdminRoom03b_PLYWOOD	侦探模式扫描说明		The plywood panel is hastily nailed over a gap in the wall.	墙上有个缺口，草草钉了一块胶合板挡着。
+DA_GAME_AdminRoom03b_VENT_DOOR	侦探模式扫描说明		A mechanical gate blocking airflow through the ventilation shaft.	机械闸门，挡住了通风井里的气流。
+DA_GAME_ANALYZER_SCANNING	侦探模式扫描说明		Analyzing...	正在分析……
+DA_GAME_ARKHAMHUB_COVER	侦探模式扫描说明		The circuit box covers can be destroyed with a controlled explosion.	电路箱的盖子可以用可控爆炸炸掉。
+DA_GAME_ARKHAMHUB_FANS	侦探模式扫描说明		The massive fan spins too quickly to pass through safely.	巨型风扇转得太快，无法安全通过。
+DA_GAME_ARKHAMHUB_VAULTDOOR	侦探模式扫描说明		The hostages are locked behind the massive vault door.	人质被锁在这扇巨大的库门后面。
+DA_GAME_BatarangTarget	侦探模式扫描说明		Manual override switchbox for a security door. Appears to be extremely fragile.	安全门的手动控制开关盒。看起来极其脆弱。
+DA_GAME_BatarangTarget_DISABLED	侦探模式扫描说明		Manual override switchbox for a security door. Currently deactivated.	安全门的手动控制开关盒。目前未启用。
+DA_GAME_BATCLAW_GRATE	侦探模式扫描说明		The bolts appear to be weakened by rust. The vent cover could easily be pulled out of place.	螺栓看来已经锈蚀松动。通风口盖很容易就能拉下来。
+DA_GAME_BATCLAW_WALL	侦探模式扫描说明		The panel appears to be weakened by rust.	这块板子看来已经锈蚀，不结实了。
+DA_GAME_BIRDCAGE	侦探模式扫描说明		A mechanical bird in a cage hung by the Penguin. The bird is equipped with motion sensors, and will drop and explode when someone walks beneath it.	企鹅人挂起来的机械鸟，关在笼子里。鸟身上装有动作感应器，有人从下面走过，就会掉下来爆炸。
+DA_GAME_BLACKMASK	侦探模式扫描说明		Black Mask, armed with dual pistols.	黑面具，手持双枪。
+DA_GAME_BLACKMASK_BRAWLER	侦探模式扫描说明		Black Mask thug.	黑面具混混。
+DA_GAME_BLACKMASK_BRAWLER_ARMORED	侦探模式扫描说明		Armored Black Mask thug.	有护甲的黑面具混混。
+DA_GAME_BLACKMASK_DEFEATED	侦探模式扫描说明		Black Mask, incapacitated.	黑面具，已失去行动能力。
+DA_GAME_BLACKMASK_KNIFE	侦探模式扫描说明		Black Mask thug wielding two knives.	手持双刀的黑面具混混。
+DA_GAME_BLACKMASK_KNIFE_ARMORED	侦探模式扫描说明		Armored Black Mask thug wielding two knives.	手持双刀、有护甲的黑面具混混。
+DA_GAME_BLACKMASK_MOLECULE	侦探模式扫描说明		Traces of gunpowder from the gun Black Mask used to kill the engineer.	微量火药，来自黑面具杀害工程师的那把枪。
+DA_GAME_BLACKMASK_PIPE	侦探模式扫描说明		Black Mask thug wielding a pipe.	手持铁管的黑面具混混。
+DA_GAME_BLACKMASK_PIPE_ARMORED	侦探模式扫描说明		Armored Black Mask thug wielding a pipe.	手持铁管、有护甲的黑面具混混。
+DA_GAME_BLACKMASK_RIFLE	侦探模式扫描说明		Black Mask thug wielding an assault rifle.	手持突击步枪的黑面具混混。
+DA_GAME_BLACKMASK_RIFLE_ARMORED	侦探模式扫描说明		Armored Black Mask thug wielding an assault rifle.	手持突击步枪、有护甲的黑面具混混。
+DA_GAME_BLACKMASK_STUN	侦探模式扫描说明		Black Mask thug wielding a stun stick.	手持电击棒的黑面具混混。
+DA_GAME_BLACKMASK_STUN_ARMORED	侦探模式扫描说明		Armored Black Mask thug wielding a stun stick.	手持电击棒、有护甲的黑面具混混。
+DA_GAME_BLACKMASK_SWITCH	侦探模式扫描说明		Makeshift electrical overload switch. Can be disabled temporarily with a controlled explosion. Disabling all three switches at once will shut off power.	临时拼凑的电力过载开关。可以用可控爆炸使其暂时停用。同时停用三个开关，就能切断电源。
+DA_GAME_BRONZE_TIGER	侦探模式扫描说明		Bronze Tiger, a mixed martial arts master wielding deadly improvised claw weapons.	青铜虎，综合格斗大师，手持自制的致命利爪武器。
+DA_GAME_CellBlocks_Room01_DOOR	侦探模式扫描说明		Massive security gates in lockdown.	处于封锁状态的巨型安保闸门。
+DA_GAME_CellHall00a_HUB_DOOR	侦探模式扫描说明		Massive main gate to the Cell Blocks controlled via nearby security panel.	牢房区的巨型主闸门，由附近的安保面板控制。
+DA_GAME_CellHall00b_Crate_Pile	侦探模式扫描说明		A stack of crates too heavy to lift without leverage.	一堆箱子，太重了，没有杠杆抬不起来。
+DA_GAME_CellHall00b_GELSURFACE	侦探模式扫描说明		Structurally weak ceiling panel easily destroyed with a controlled explosion.	结构脆弱的天花板，用可控爆炸很容易炸毁。
+DA_GAME_CellHall00c_Barrels	侦探模式扫描说明		An improvised bomb. Can be detonated with the Crypto Sequencer.	自制炸弹。可以用密码序列器引爆。
+DA_GAME_CellHall00c_GATE	侦探模式扫描说明		The heavy safety gate is built to secure escaping prisoners for 'pacification' and is controlled from a location nearby.	这道沉重的安全闸门，是为了关住越狱的囚犯，好进行“安抚”。由附近的某处控制。
+DA_GAME_CellHall00c_MONITOR	侦探模式扫描说明		The sentry's AI controls are housed in this monitor.	哨戒炮的AI控制器就装在这台显示器里。
+DA_GAME_CellHall00c_SentryGun	侦探模式扫描说明		Automated sentry gun. The targeting sensors are located in nearby monitors.	自动哨戒炮。瞄准传感器装在附近的显示器里。
+DA_GAME_CellHall00d_ELEVATOR_HANGING	侦探模式扫描说明		The elevator is severely damaged and hangs from frayed cables.	电梯严重损坏，靠几根快磨断的缆绳吊着。
+DA_GAME_CellHall00d_LOCKED_DOOR	侦探模式扫描说明		Door locked electronically from the other side.	门从另一边用电子锁锁上了。
+DA_GAME_CellHall00d_Panel	侦探模式扫描说明		The panel is held in place by rusty fasteners easily broken with a thrown object.	面板靠生锈的紧固件固定，投掷物体很容易就能打断。
+DA_GAME_CellHall00f_BEAM	侦探模式扫描说明		The heavy beam is loose and could be pulled down.	这根沉重的横梁已经松动，可以拉下来。
+DA_GAME_CellHall00h_HOT_PIPE	侦探模式扫描说明		Dangerously hot steam jets from a break in the pipe.	管道破裂处喷出滚烫的危险蒸汽。
+DA_GAME_CellHall00j_BOLTS	侦探模式扫描说明		Safety bolts hold the vault sheath in place. All three must be disengaged simultaneously to manually override the vault control.	库门护套由安全锁栓固定。必须同时松开三个锁栓，才能手动解除库门的控制。
+DA_GAME_CellHall00j_CONDUITS	侦探模式扫描说明		The red manual override buttons cause the vault segments to rotate. The vault will unlock when all four segments are aligned.	红色的手动控制按钮能让库门的各段转动。四段全部对齐，库门就会解锁。
+DA_GAME_CellHall00j_VAULTCONTROL	侦探模式扫描说明		Vault control panel.	库门控制面板。
+DA_GAME_CellHall00m_BATCLAW_FENCE	侦探模式扫描说明		The fence is old and rusty, easily pulled out of place with enough leverage.	围栏又旧又锈，拉力够大，很容易就能扯下来。
+DA_GAME_CellRoom_05_ARKHAM_DOOR	侦探模式扫描说明		Door to Arkham Wing.	通往阿卡姆分区的门。
+DA_GAME_CellRoom_05_ARKHAM_DOOR_CRYPTO	侦探模式扫描说明		Door to Arkham Wing. Requires encryption code key %RED%Gamma%WHITE%, last known to be located in the Administration building.	通往阿卡姆分区的门。需要%RED%伽马%WHITE%加密密钥，已知它最后出现在行政楼。
+DA_GAME_CellRoom_05_ARKHAM_DOOR_POWER	侦探模式扫描说明		Door to Arkham Wing. The door is locked due to power outages in the Industrial area.	通往阿卡姆分区的门。由于工业区停电，门锁着。
+DA_GAME_CellRoom00f_FLOOR	侦探模式扫描说明		The floorboards here are weak and rotten, easily collapsing with enough force.	这里的地板又脆又烂，力量够大，很容易就会坍塌。
+DA_GAME_CellRoom01_BLOODY_KEYPAD	侦探模式扫描说明		Bloody fingerprints on the keypad show the key code is 1241.	密码键盘上带血的指纹显示，密码是1241。
+DA_GAME_CellRoom01_ELEVATOR_PANEL	侦探模式扫描说明		The elevator call panel is off, making it useless.	电梯呼叫面板没有通电，用不了。
+DA_GAME_CellRoom01_PANEL	侦探模式扫描说明		Control panels for security doors.	安全门的控制面板。
+DA_GAME_CellRoom02_BARRIER	侦探模式扫描说明		An improvised barrier poorly attached to the wall.	临时搭的路障，没有牢牢固定在墙上。
+DA_GAME_CellRoom03_Debris	侦探模式扫描说明		Debris hastily stacked over an exit.	草草堆在出口上的杂物。
+DA_GAME_CellRoom03_WEAKWALL	侦探模式扫描说明		An exposed hook attached to a structurally weakened wall.	露在外面的钩子，连着一面结构脆弱的墙。
+DA_GAME_CellRoom04_HATCH	侦探模式扫描说明		The service hatch only opens when steam is no longer pumped into the vent system.	蒸汽不再灌进通风系统，这个检修口才会打开。
+DA_GAME_CellRoom05_CRYPTO_NO_POWER	侦探模式扫描说明		The Crypto Panel is inactive due to lack of power. Once power is restored the panel requires the %RED%GAMMA%WHITE% key code.	密码面板没有电，未启用。恢复供电后，面板需要%RED%伽马%WHITE%密钥。
+DA_GAME_CellRoom05_POWER_OFF	侦探模式扫描说明		The switch shows no power is routed to the Arkham Wing from the Industrial area.	开关显示，工业区没有向阿卡姆分区供电。
+DA_GAME_CellRoom05_POWER_ON	侦探模式扫描说明		The switch activates power in the Arkham Wing when pressed, allowing access to the Arkham door.	按下开关，就会接通阿卡姆分区的电源，可以使用通往阿卡姆分区的门。
+DA_GAME_CHANDELIER	侦探模式扫描说明		The chandelier hangs from an easily severed wire.	枝形吊灯挂在一根很容易切断的线上。
+DA_GAME_CHG_BREAKER	侦探模式扫描说明		Exposed circuit breaker easily severed, cutting off power to nearby cables.	露在外面的断路器，很容易切断，可以断开附近电缆的电源。
+DA_GAME_CHG_COVER	侦探模式扫描说明		Protective covering for a circuit breaker held in place by weak and rusty bolts.	断路器的防护盖，靠不结实的生锈螺栓固定。
+DA_GAME_CRYPTO_BLUE	侦探模式扫描说明		The panel is locked with a %BETACOLOR%Beta%WHITE% security encryption override.	面板已用%BETACOLOR%贝塔%WHITE%安全加密锁定。
+DA_GAME_CRYPTO_DOOR	侦探模式扫描说明		The electronic door locks are controlled by a nearby crypto security panel.	电子门锁由附近的密码安保面板控制。
+DA_GAME_CRYPTO_GATE	侦探模式扫描说明		A repulsor field.	斥力场。
+DA_GAME_CRYPTO_GREEN	侦探模式扫描说明		The panel is locked with an %GREEN%Alpha%WHITE% security encryption override.	面板已用%GREEN%阿尔法%WHITE%安全加密锁定。
+DA_GAME_CRYPTO_INACTIVE	侦探模式扫描说明		Inactive crypto security panel.	未启用的密码安保面板。
+DA_GAME_CRYPTO_LOCKED_BLUE	侦探模式扫描说明		The panel is locked with a %BETACOLOR%Beta%WHITE% security encryption override.	面板已用%BETACOLOR%贝塔%WHITE%安全加密锁定。
+DA_GAME_CRYPTO_LOCKED_GREEN	侦探模式扫描说明		The panel is locked with an %GREEN%Alpha%WHITE% security encryption override.	面板已用%GREEN%阿尔法%WHITE%安全加密锁定。
+DA_GAME_CRYPTO_LOCKED_RED	侦探模式扫描说明		The panel is locked with a %RED%Gamma%WHITE% security encryption override.	面板已用%RED%伽马%WHITE%安全加密锁定。
+DA_GAME_CRYPTO_RED	侦探模式扫描说明		The panel is locked with a %RED%Gamma%WHITE% security encryption override.	面板已用%RED%伽马%WHITE%安全加密锁定。
+DA_GAME_CRYPTO_WHITE	侦探模式扫描说明		Developed by WayneTech, these security panels are used throughout Blackgate to protect the prison.	韦恩科技开发的安保面板，整个黑门都用它来保护监狱。
+DA_GAME_DEAD	侦探模式扫描说明		Deceased.	已死亡。
+DA_GAME_DEBRIS_PILE	侦探模式扫描说明		Heavy debris in a loose pile.	松散堆放的沉重杂物。
+DA_GAME_DEOTHUG_BRAWLER	侦探模式扫描说明		D.E.O. agent.	D.E.O.特工。
+DA_GAME_DEOTHUG_PIPE	侦探模式扫描说明		D.E.O. agent wielding a nightstick.	手持警棍的D.E.O.特工。
+DA_GAME_DEOTHUG_RIFLE	侦探模式扫描说明		D.E.O. agent wielding an assault rifle.	手持突击步枪的D.E.O.特工。
+DA_GAME_DETECTIVE_MODE	侦探模式扫描说明		Detective Mode	侦探模式
+DA_GAME_DOOR_CRYPTO_LOCKED	侦探模式扫描说明		The door is locked electronically. A nearby security panel controls the locks.	门用电子锁锁着。由附近的安保面板控制。
+DA_GAME_ELECTRODES	侦探模式扫描说明		High-powered electrodes supplied by nearby generators.	强力电极，由附近的发电机供电。
+DA_GAME_ELEVATOR_HATCH	侦探模式扫描说明		The access hatch is weak, easily destroyed with a controlled explosion.	这个检修口不结实，用可控爆炸很容易炸毁。
+DA_GAME_ELITE_THUG	侦探模式扫描说明		Penguin thug outfitted with a military grade Gatling gun. The ammunition feeder pack looks like it can be ripped off.	配备军用级加特林机枪的企鹅人混混。供弹背包看来可以扯下来。
+DA_GAME_EXPLOSIVEGEL_PIPE	侦探模式扫描说明		Structurally weak pipes can be removed with a controlled explosion.	结构脆弱的管道，可以用可控爆炸清除。
+DA_GAME_EXPLOSIVEGEL_SURFACE	侦探模式扫描说明		Structurally weak walls and floors will collapse with a controlled explosion.	结构脆弱的墙壁和地板，受到可控爆炸就会坍塌。
+DA_GAME_EXPLOSIVEGEL_SWITCH	侦探模式扫描说明		Destroying the panel with a controlled explosion will deactivate any connected devices.	用可控爆炸炸毁面板，与它相连的装置就会停用。
+DA_GAME_EXPOSED_NODE	侦探模式扫描说明		Electricity arcs between the exposed nodes at regular intervals.	露在外面的节点之间，每隔一段时间就会放出电弧。
+DA_GAME_EXPOSED_WIRES	侦探模式扫描说明		The wiring here is old and exposed. Electricity pulses through the panels at regular intervals	这里的线路很旧，还露在外面。每隔一段时间，电流就会通过面板。
+DA_GAME_FLOORDOOR	侦探模式扫描说明		Emergency maintenance hatch used to get under Admin generator.	紧急检修舱口，可以到行政楼发电机的下方。
+DA_GAME_FLOORGRATES	侦探模式扫描说明		Access point for maintenance tunnels.	检修通道的入口。
+DA_GAME_GEL_PUMP	侦探模式扫描说明		The pump fills vents with dangerously hot steam. The emergency override lock can be slid into place with a controlled explosion, causing the pump to stop.	这台泵在向通风口灌滚烫的危险蒸汽。用可控爆炸把紧急锁推到位，泵就会停下。
+DA_GAME_GEL_SWITCH_REUSABLE	侦探模式扫描说明		Secure circuit breaker. Can be temporarily taken offline with a controlled explosion.	加固的断路器。可以用可控爆炸使其暂时断电。
+DA_GAME_GENERATOR_ADMIN	侦探模式扫描说明		Main generator - Administration.	主发电机 - 行政楼。
+DA_GAME_GENERATOR_ADMIN_STAGE1	侦探模式扫描说明		Main generator - Administration. Unstable and could go critical at any moment.	主发电机 - 行政楼。不稳定，随时可能失控。
+DA_GAME_GENERATOR_ADMIN_STAGE2	侦探模式扫描说明		Main generator - Administration. Temporarily off. System reset when all 3 generators are temporarily off at the same time.	主发电机 - 行政楼。暂时关闭。三台发电机同时处于暂时关闭状态时，系统就会重置。
+DA_GAME_GENERATOR_ADMIN_STAGE3	侦探模式扫描说明		Main generator - Administration. Currently stable.	主发电机 - 行政楼。目前稳定。
+DA_GAME_GENERATOR_ARKHAM	侦探模式扫描说明		Main generator - Arkham Wing.	主发电机 - 阿卡姆分区。
+DA_GAME_GENERATOR_CELLBLOCKS	侦探模式扫描说明		Main generator - Cell Blocks.	主发电机 - 牢房区。
+DA_GAME_GENERATOR_CELLBLOCKS_STAGE1	侦探模式扫描说明		Main generator - Cell Blocks. Unstable and could go critical at any moment.	主发电机 - 牢房区。不稳定，随时可能失控。
+DA_GAME_GENERATOR_CELLBLOCKS_STAGE2	侦探模式扫描说明		Main generator - Cell Blocks. Temporarily off. System reset when all 3 generators are temporarily off at the same time.	主发电机 - 牢房区。暂时关闭。三台发电机同时处于暂时关闭状态时，系统就会重置。
+DA_GAME_GENERATOR_CELLBLOCKS_STAGE3	侦探模式扫描说明		Main generator - Cell Blocks. Currently stable.	主发电机 - 牢房区。目前稳定。
+DA_GAME_GENERATOR_INDUSTRIAL	侦探模式扫描说明		Main generator - Industrial.	主发电机 - 工业区。
+DA_GAME_GENERATOR_INDUSTRIAL_STAGE1	侦探模式扫描说明		Main generator - Industrial. Unstable and could go critical at any moment.	主发电机 - 工业区。不稳定，随时可能失控。
+DA_GAME_GENERATOR_INDUSTRIAL_STAGE2	侦探模式扫描说明		Main generator - Industrial. Temporarily off. System reset when all 3 generators are temporarily off at the same time.	主发电机 - 工业区。暂时关闭。三台发电机同时处于暂时关闭状态时，系统就会重置。
+DA_GAME_GENERATOR_INDUSTRIAL_STAGE3	侦探模式扫描说明		Main generator - Industrial. Currently stable.	主发电机 - 工业区。目前稳定。
+DA_GAME_GLOBAL_BLACKMASK_BOMB	侦探模式扫描说明		This electrical device will explode when fully charged. The bomb receives power from three nearby switches.	这个电力装置充满电就会爆炸。炸弹由附近的三个开关供电。
+DA_GAME_GLOBAL_UNCONSCIOUS	侦探模式扫描说明		Unconscious.	昏迷。
+DA_GAME_GOSECTION05_SCAFFOLD	侦探模式扫描说明		The poorly constructed scaffolding could be knocked out of place easily.	脚手架搭得很差，很容易撞开。
+DA_GAME_Gotham02_LADDER	侦探模式扫描说明		The mechanism holding the ladder in place is loose.	固定梯子的机关松了。
+DA_GAME_GUARD_INCAPACITATED	侦探模式扫描说明		Incapacitated.	已失去行动能力。
+DA_GAME_HEAVY_GATE	侦探模式扫描说明		This security gate is too heavy to move. A nearby security panel controls its position.	这道安保闸门太重，推不动。由附近的安保面板控制开合。
+DA_GAME_HOSTAGES	侦探模式扫描说明		Blackgate guard held hostage by the prisoners.	被囚犯劫持为人质的黑门狱警。
+DA_GAME_HUB_DOOR	侦探模式扫描说明		Gate separating Cell Blocks from the rest of the prison.	把牢房区与监狱其他区域隔开的闸门。
+DA_GAME_HUB_LIGHTHOUSE_CELLDOOR	侦探模式扫描说明		The door to the Cell Blocks armory is secured from the other side. An emergency override switch is located atop the Lighthouse.	通往牢房区军械库的门，从另一边锁上了。灯塔顶上有紧急控制开关。
+DA_GAME_HubArkham_DOOR_CELLBLOCKS	侦探模式扫描说明		Door to the Cell Blocks.	通往牢房区的门。
+DA_GAME_HubCell_DOOR_CELLBLOCKS	侦探模式扫描说明		Front door to the Cell Blocks.	牢房区的正门。
+DA_GAME_IHA_FANBLADE	侦探模式扫描说明		Jamming the fans will allow access to exposed electrical circuitry.	卡住风扇，就能接触到露在外面的电路。
+DA_Game_IHB_WaterPump	侦探模式扫描说明		Massive water pump blocks access to the service area. An emergency shut off switch is located at the piston head.	巨型水泵挡住了检修区的入口。活塞头上有紧急关闭开关。
+DA_GAME_IHJ_VENTLOCK	侦探模式扫描说明		Electronic lock for pressure release valve. Could be opened with enough kinetic force.	泄压阀的电子锁。冲击力够大，就能打开。
+DA_GAME_IND_HUB_DOOR_CONSOLE	侦探模式扫描说明		The door is controlled by an analogue mechanism, which is currently offline.	这扇门由模拟式控制装置操控，目前没电。
+DA_GAME_IND_HUB_DOOR_CONSOLE_SWITCH	侦探模式扫描说明		Activating the switch opens the door to the Industrial area.	启动开关，就能打开通往工业区的门。
+DA_GAME_IND_ROOM_03_STOMPERS	侦探模式扫描说明		The pistons are closed, blocking access to the room. Powering the device will return the pistons to an open position.	活塞处于闭合状态，挡住了房间的入口。给装置供电，活塞就会恢复打开状态。
+DA_GAME_Ind02_LADDER	侦探模式扫描说明		A ladder.	梯子。
+DA_GAME_Ind02_LEDGE_GRAB	侦探模式扫描说明		The ledge can be used to shimmy along the wall.	可以抓住这道边沿，沿着墙横向移动。
+DA_GAME_Ind02_WALLDECAL_A	侦探模式扫描说明		Industrial level A.	工业区A层。
+DA_GAME_Ind02_WALLDECAL_B	侦探模式扫描说明		Industrial level B.	工业区B层。
+DA_GAME_Ind03_SHOCK_FLOOR	侦探模式扫描说明		The floor consists of exposed electrical panels. Electricity pulses through the panels at regular intervals.	地板由露在外面的电力面板组成。每隔一段时间，电流就会通过面板。
+DA_GAME_Ind04_Lamp	侦探模式扫描说明		The light can be shattered with a thrown object.	投掷物体可以打碎这盏灯。
+DA_GAME_IndHall00C_FLOODGATE	侦探模式扫描说明		A floodgate in the closed position.	处于关闭状态的泄洪闸。
+DA_GAME_IndHall00C_FLOODGATE_STUCK	侦探模式扫描说明		A floodgate stuck in the closed position.	卡在关闭状态的泄洪闸。
+DA_GAME_IndHall00c_GRUNDY	侦探模式扫描说明		Solomon Grundy, a massive monstrosity immune to most attacks.	所罗门·格兰迪，体形巨大的怪物，不怕大多数攻击。
+DA_GAME_IndHall00c_GRUNDY_BOX	侦探模式扫描说明		The electrical box provides emergency power to flood controls via high voltage wires.	电箱通过高压电线，给泄洪控制器提供应急电力。
+DA_GAME_IndHall00C_MAGNATICLOCK	侦探模式扫描说明		Failsafe magnetic locks keep the floodgate in place.	保险磁力锁固定着泄洪闸。
+DA_GAME_IndHall00c_PIPE	侦探模式扫描说明		Structurally weak pipes will collapse with a controlled explosion.	结构脆弱的管道，受到可控爆炸就会坍塌。
+DA_GAME_IndHall00c_PUDDLE	侦探模式扫描说明		The puddle of water could be used to conduct electricity.	这滩水可以用来导电。
+DA_GAME_IndHall00C_SLUDGE	侦探模式扫描说明		There is an object on the catwalk, but it is obscured by the torrent of sludge.	狭窄的走道上有个东西，但被倾泻而下的污泥挡住了。
+DA_GAME_IndHall00c_VENTS	侦探模式扫描说明		Highly flammable sulfurous gas rises from the sewer drain.	下水道排水口冒出高度易燃的含硫气体。
+DA_GAME_IndHall00D_FAN	侦探模式扫描说明		The massive fan spins too quickly to pass through safely.	巨型风扇转得太快，无法安全通过。
+DA_GAME_IndHall00D_GASPIPE	侦探模式扫描说明		Natural gas leaking from the pipe will set off an explosion if ignited.	管道泄漏出天然气，一旦点燃就会爆炸。
+DA_GAME_IndHall00e_VENTCOVER	侦探模式扫描说明		Access hatch to vent system. Activated by an electronic motor nearby.	通风系统的检修口。由附近的电动机启动。
+DA_GAME_IndHall00f_GASTANK	侦探模式扫描说明		The fuel canister contains a highly volatile liquid.	燃料罐里装着极易燃爆的液体。
+DA_GAME_IndHall00f_HANGING_MAGNET	侦探模式扫描说明		The large magnet hangs precariously from a thin chain.	大磁铁吊在一根细链子上，摇摇欲坠。
+DA_GAME_INDROOM02_ELEVATORCALL	侦探模式扫描说明		Switch to call the freight elevator.	呼叫货运电梯的开关。
+DA_GAME_INDROOM02_NOPOWER_CALL	侦探模式扫描说明		The elevator is stuck until power is restored.	电梯卡住了，要恢复供电才能动。
+DA_GAME_IndRoom03_DOORGEARS	侦探模式扫描说明		The door's mechanisms are exposed and will hold the door open if jammed.	门的机械装置露在外面，把它卡住，门就会一直开着。
+DA_GAME_IndRoom03_GATE	侦探模式扫描说明		Security gate will open when power is restored to the area.	这片区域恢复供电后，安保闸门就会打开。
+DA_GAME_IndRoom03_PLATE	侦探模式扫描说明		Weight on the pressure plate opens the nearby door.	把重物压在压力板上，附近的门就会打开。
+DA_GAME_IndRoom05_BOARDS	侦探模式扫描说明		The panels block access to conductive panels, but are structurally weakened with age.	木板挡住了导电面板，但因为年久，结构已经脆弱。
+DA_GAME_IndRoom05_GRATE	侦探模式扫描说明		The grate is damaged and easily destroyed with a controlled explosion.	格栅已经损坏，用可控爆炸很容易炸毁。
+DA_GAME_IndRoom05_PIPE	侦探模式扫描说明		A massive torrent of waste water flows from the pipe, blocking the path.	大量废水从管道里涌出，挡住了去路。
+DA_GAME_IndRoom05_PIPEGATE	侦探模式扫描说明		The generator controls the main water shutoff valve.	这台发电机控制着主水阀。
+DA_GAME_IndRoom05_SHOCK_ARC	侦探模式扫描说明		The housing's activator switch is blocked by water runoff. A current applied to the exterior power couplers may turn the switch on.	外壳上的启动开关被流下来的水挡住了。给外部的电力耦合器通电，也许能打开开关。
+DA_GAME_IndRoom05_SLIDING_GATE	侦探模式扫描说明		The closed gate is controlled by a nearby device.	关着的闸门，由附近的装置控制。
+DA_GAME_JOKER	侦探模式扫描说明		The Joker, insanely homicidal villain wielding a stun stick.	小丑，疯狂嗜杀的反派，手持电击棒。
+DA_GAME_JOKER_CRYPTO_RED	侦探模式扫描说明		Giant gift box left by the Joker.  A soft ticking sound can be heard from the attached crypto panel.	小丑留下的巨大礼物盒。连在上面的密码面板里，传出轻轻的滴答声。
+DA_GAME_JOKER_PA	侦探模式扫描说明		Public Address system. The Joker operates the system from the warden's office.	广播系统。小丑在典狱长办公室里操控这套系统。
+DA_GAME_JOKER_PAINT	侦探模式扫描说明		The Joker paint is still wet.	小丑油漆还没干。
+DA_GAME_JOKER_TEETH	侦探模式扫描说明		Chattering teeth left behind by the Joker. The teeth will explode when approached.	小丑留下的咔嗒假牙。有人靠近，假牙就会爆炸。
+DA_GAME_JOKERTHUG_BRAWLER	侦探模式扫描说明		Joker thug.	小丑混混。
+DA_GAME_JOKERTHUG_BRAWLER_ARMORED	侦探模式扫描说明		Armored Joker thug.	有护甲的小丑混混。
+DA_GAME_JOKERTHUG_KNIFE	侦探模式扫描说明		Joker thug wielding two knives.	手持双刀的小丑混混。
+DA_GAME_JOKERTHUG_KNIFE_ARMORED	侦探模式扫描说明		Armored Joker thug wielding two knives.	手持双刀、有护甲的小丑混混。
+DA_GAME_JOKERTHUG_PIPE	侦探模式扫描说明		Joker thug wielding a pipe.	手持铁管的小丑混混。
+DA_GAME_JOKERTHUG_PIPE_ARMORED	侦探模式扫描说明		Armored Joker thug wielding a pipe.	手持铁管、有护甲的小丑混混。
+DA_GAME_JOKERTHUG_RIFLE	侦探模式扫描说明		Joker thug wielding an assault rifle.	手持突击步枪的小丑混混。
+DA_GAME_JOKERTHUG_RIFLE_ARMORED	侦探模式扫描说明		Armored Joker thug wielding an assault rifle.	手持突击步枪、有护甲的小丑混混。
+DA_GAME_JOKERTHUG_STUN	侦探模式扫描说明		Joker thug wielding a stun stick.	手持电击棒的小丑混混。
+DA_GAME_JOKERTHUG_STUN_ARMORED	侦探模式扫描说明		Armored Joker thug wielding a stun stick.	手持电击棒、有护甲的小丑混混。
+DA_GAME_LIGHTHOUSE_BARRIERS	侦探模式扫描说明		The metal barrier is damaged and weakened by rust.	金属路障已经损坏，还因为生锈变得脆弱。
+DA_GAME_LIGHTHOUSE_HATCH	侦探模式扫描说明		The access hatch is locked. It can only be opened from above.	检修口锁着。只能从上面打开。
+DA_GAME_LIGHTHOUSE_HATCH_UNLOCKED	侦探模式扫描说明		The access hatch is unlocked. It can easily be forced open with enough impact.	检修口没有上锁。冲击力够大，很容易就能撞开。
+DA_GAME_LIGHTHOUSE_WALKWAY	侦探模式扫描说明		The bolts holding the walkway in place appear to be weakened by rust.	固定走道的螺栓看来已经锈蚀松动。
+DA_GAME_LINEL_LAUNCHER_PANEL	侦探模式扫描说明		The surface is heavily reinforced, making it a suitable anchor point for the Line Launcher.	表面经过大幅加固，适合作绳索发射器的固定点。
+DA_GAME_LOCKED_DOOR	侦探模式扫描说明		Locked door.	锁着的门。
+DA_GAME_LOCKED_DOOR_OTHERSIDE	侦探模式扫描说明		Door locked electronically from the other side.	门从另一边用电子锁锁上了。
+DA_GAME_MASK	侦探模式扫描说明		Mask similar to the one worn by violent criminal Black Mask. This one is made of fragile porcelain.	跟暴力罪犯黑面具戴的面具很像。这一个是用易碎的瓷做的。
+DA_GAME_NOISEMAKER_ALARMBELL	侦探模式扫描说明		Noise from this alarm could distract enemies.	这个警铃的响声可以分散敌人的注意力。
+DA_GAME_NOISEMAKER_EXTINGUISHER	侦探模式扫描说明		Setting off the fire extinguisher could distract enemies.	弄响灭火器，可以分散敌人的注意力。
+DA_GAME_NOISEMAKER_TRASHCAN	侦探模式扫描说明		Hitting the trash can could distract enemies.	击中垃圾桶，可以分散敌人的注意力。
+DA_GAME_NOISEMAKER_VALVE	侦探模式扫描说明		Opening the valve spigot could distract enemies.	打开阀门龙头，可以分散敌人的注意力。
+DA_GAME_PENGUIN	侦探模式扫描说明		Oswald Cobblepot, a.k.a. the Penguin, armed with a looted shotgun.	奥斯瓦尔德·科波特，又名企鹅人，手持抢来的霰弹枪。
+DA_GAME_PENGUIN_DEFEATED	侦探模式扫描说明		Oswald Cobblepot, a.k.a. the Penguin, incapacitated.	奥斯瓦尔德·科波特，又名企鹅人，已失去行动能力。
+DA_GAME_PENGUIN_KNIFE_ARMORED	侦探模式扫描说明		Armored Penguin thug wielding two knives.	手持双刀、有护甲的企鹅人混混。
+DA_GAME_PENGUIN_PIPE_ARMORED	侦探模式扫描说明		Armored Penguin thug wielding a pipe.	手持铁管、有护甲的企鹅人混混。
+DA_GAME_PENGUIN_RIFLE_ARMORED	侦探模式扫描说明		Armored Penguin thug wielding an assault rifle.	手持突击步枪、有护甲的企鹅人混混。
+DA_GAME_PENGUIN_STUN_ARMORED	侦探模式扫描说明		Armored Penguin thug wielding a stun stick.	手持电击棒、有护甲的企鹅人混混。
+DA_GAME_PENGUIN_THUG_GRENADE	侦探模式扫描说明		Penguin thug armed with grenades.	带着手榴弹的企鹅人混混。
+DA_GAME_PENGUIN_UNARMED	侦探模式扫描说明		Oswald Cobblepot, a.k.a. the Penguin.	奥斯瓦尔德·科波特，又名企鹅人。
+DA_GAME_PenguinBlood_01	侦探模式扫描说明		The Penguin's blood trail ends here.	企鹅人的血迹到这里为止。
+DA_GAME_PenguinBlood_02	侦探模式扫描说明		Bloody fingerprints on the keypad show the key code is 603.	密码键盘上带血的指纹显示，密码是603。
+DA_GAME_PenguinBlood_03	侦探模式扫描说明		The Penguin's bloody handprints indicate he altered the electronics here.	企鹅人带血的手印表明，他改动过这里的电子设备。
+DA_GAME_PenguinBlood_Generic	侦探模式扫描说明		The Penguin's blood.	企鹅人的血。
+DA_GAME_PENGUINTHUG_ARMORED	侦探模式扫描说明		Armored Penguin thug.	有护甲的企鹅人混混。
+DA_GAME_PENGUINTHUG_BRAWLER	侦探模式扫描说明		Penguin thug.	企鹅人混混。
+DA_GAME_PENGUINTHUG_KNIFE	侦探模式扫描说明		Penguin thug wielding two knives.	手持双刀的企鹅人混混。
+DA_GAME_PENGUINTHUG_PIPE	侦探模式扫描说明		Penguin thug wielding a pipe.	手持铁管的企鹅人混混。
+DA_GAME_PENGUINTHUG_RIFLE	侦探模式扫描说明		Penguin thug wielding an assault rifle.	手持突击步枪的企鹅人混混。
+DA_GAME_PENGUINTHUG_STUN	侦探模式扫描说明		Penguin thug wielding a Stun Stick.	手持电击棒的企鹅人混混。
+DA_GAME_QUADCOPTER	侦探模式扫描说明		Security drone will alert thugs to the presence of an intruder and shine a spotlight on his location. Vulnerable to electricity and explosives.	安保无人机，发现入侵者就会向混混报警，并用探照灯照出他的位置。怕电和爆炸物。
+DA_GAME_QUADCOPTER_TURRET	侦探模式扫描说明		Armed security drone will alert thugs to the presence of an intruder and fire on him. Vulnerable to electricity and explosives.	武装安保无人机，发现入侵者就会向混混报警，并向他开火。怕电和爆炸物。
+DA_GAME_REMOVABLE_GRATE	侦探模式扫描说明		The bolts appear to be weakened by rust.	螺栓看来已经锈蚀松动。
+DA_GAME_SCANBAR_TEXT	侦探模式扫描说明		//SCANNING	//正在扫描
+DA_GAME_SHOCK_BATARANG_CIRCUIT	侦探模式扫描说明		Arcing electricity from nearby power sources to the surface will close a circuit, powering any attached devices.	让电弧从附近的电源传到这个表面，就能接通电路，给相连的装置供电。
+DA_GAME_SHOCK_BATARANG_HIT	侦探模式扫描说明		The device could be activated by a sudden burst of electricity.	给这个装置突然通上一股电，就能启动它。
+DA_GAME_SHOCK_POWERSOURCE	侦探模式扫描说明		The device powers exposed wires, electrifying the area.	这个装置给裸露的电线供电，让这一带都带了电。
+DA_GAME_SPIKE_STRIP	侦探模式扫描说明		Strips of spikes deployed to contain rioting prisoners.	一排排地刺，用来阻挡暴动的囚犯。
+DA_GAME_THUG_BRAWLER	侦探模式扫描说明		Blackgate thug.	黑门混混。
+DA_GAME_THUG_BRAWLER_ARMORED	侦探模式扫描说明		Armored Blackgate thug.	有护甲的黑门混混。
+DA_GAME_THUG_KNIFE	侦探模式扫描说明		Blackgate thug wielding two knives.	手持双刀的黑门混混。
+DA_GAME_THUG_KNIFE_ARMORED	侦探模式扫描说明		Armored Blackgate thug wielding two knives.	手持双刀、有护甲的黑门混混。
+DA_GAME_THUG_PIPE	侦探模式扫描说明		Blackgate thug wielding a pipe.	手持铁管的黑门混混。
+DA_GAME_THUG_PIPE_ARMORED	侦探模式扫描说明		Armored Blackgate thug wielding a pipe.	手持铁管、有护甲的黑门混混。
+DA_GAME_THUG_RIFLE	侦探模式扫描说明		Blackgate thug wielding an assault rifle.	手持突击步枪的黑门混混。
+DA_GAME_THUG_RIFLE_ARMORED	侦探模式扫描说明		Armored Blackgate thug wielding an assault rifle.	手持突击步枪、有护甲的黑门混混。
+DA_GAME_THUG_STUN	侦探模式扫描说明		Blackgate thug wielding a stun stick.	手持电击棒的黑门混混。
+DA_GAME_THUG_STUN_ARMORED	侦探模式扫描说明		Armored Blackgate thug wielding a stun stick.	手持电击棒、有护甲的黑门混混。
+DA_GAME_UNLOCKED_DOOR	侦探模式扫描说明		Unlocked door.	没有上锁的门。
+DA_GAME_VANTAGE_POINT	侦探模式扫描说明		A covert position from which to survey a location.	用来观察某处的隐蔽位置。
+DA_GAME_WAYNETECH_LARGE	侦探模式扫描说明		Large, locked WayneTech crate.	上锁的大型韦恩科技箱子。
+DA_GAME_WAYNETECH_SMALL	侦探模式扫描说明		Small, locked WayneTech crate.	上锁的小型韦恩科技箱子。
+DA_GAME_WeakConcreteFloor	侦探模式扫描说明		This section of concrete appears to be deteriorated and structurally unsound.	这块混凝土看来已经老化，结构不稳。
+DA_GOTHAM_CATWOMAN	侦探模式扫描说明		Catwoman, a mysterious and agile thief.	猫女，神秘而敏捷的窃贼。
+UI_GAME_Admin03_WARDEN	侦探模式扫描说明		Tom Joseph, warden of Blackgate prison.	马丁·约瑟夫，黑门监狱典狱长。
+UI_GAME_BLACKMASK_HEALTH_NAME	侦探模式扫描说明		Black Mask	黑面具
+UI_GAME_CATWOMAN_HEALTH_NAME	侦探模式扫描说明		Catwoman	猫女
+UI_GAME_DEADSHOT_HEALTH_NAME	侦探模式扫描说明		Deadshot	死亡射手
+UI_GAME_GRUNDY_HEALTH_NAME	侦探模式扫描说明		Solomon Grundy	所罗门·格兰迪
+UI_GAME_HubAdmin_DEADSHOT	侦探模式扫描说明		Deadshot, master assassin and marksman.	死亡射手，顶尖刺客兼神枪手。
+UI_GAME_HubInd_BARRIER	侦探模式扫描说明		This improvised barrier can be kicked out of position.	这个临时搭的路障，可以一脚踢开。
+UI_GAME_JOKER_HEALTH_NAME	侦探模式扫描说明		The Joker	小丑
+UI_GAME_PENGUIN_HEALTH_NAME	侦探模式扫描说明		The Penguin	企鹅人
+UI_GAME_TIGER_HEALTH_NAME	侦探模式扫描说明		Bronze Tiger	青铜虎

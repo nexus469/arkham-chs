@@ -1,0 +1,254 @@
+id	scene	speaker	en	zh
+CH4_MEET_ROBIN_01	SEQUENCE/CH4_MEET_ROBIN	刺客1	You only continue to live because the great Rā's al Ghūl allows it.	你还能活着，只因为伟大的拉斯·阿勒古尔准许。
+CH4_MEET_ROBIN_03	SEQUENCE/CH4_MEET_ROBIN	刺客1	Call him off.	叫他退下。
+CH4_MEET_ROBIN_04	SEQUENCE/CH4_MEET_ROBIN	罗宾	I can take her.	我打得过她。
+CH4_MEET_ROBIN_05	SEQUENCE/CH4_MEET_ROBIN	蝙蝠侠	Stand down.	退下。
+CH4_MEET_ROBIN_06	SEQUENCE/CH4_MEET_ROBIN	刺客1	Do not follow us.	别跟着我们。
+CH4_MEET_ROBIN_07	SEQUENCE/CH4_MEET_ROBIN	罗宾	What the hell was that?	刚才那算什么？
+CH4_MEET_ROBIN_08	SEQUENCE/CH4_MEET_ROBIN	蝙蝠侠	I didn't need your help.	我不需要你帮忙。
+CH4_MEET_ROBIN_09	SEQUENCE/CH4_MEET_ROBIN	罗宾	Really? That's not what it looked like from where I was standing.	是吗？从我这儿看可不像。
+CH4_MEET_ROBIN_10	SEQUENCE/CH4_MEET_ROBIN	蝙蝠侠	I had it under control. Why did Alfred send you?	我应付得了。阿尔弗雷德为什么派你来？
+CH4_MEET_ROBIN_11	SEQUENCE/CH4_MEET_ROBIN	罗宾	He was worried about you.	他担心你。
+CH4_MEET_ROBIN_12	SEQUENCE/CH4_MEET_ROBIN	蝙蝠侠	Take this, get it analyzed and start searching the hospitals and emergency rooms. Anyone with this blood in them will be dead within 24 hours.	拿着这个，去化验，然后开始排查各家医院和急诊室。谁体内有这种血，24小时内就会死。
+CH4_MEET_ROBIN_13	SEQUENCE/CH4_MEET_ROBIN	罗宾	Whose blood is it? Oh... It's yours, isn't it?	这是谁的血？哦……是你的，对不对？
+CH4_MEET_ROBIN_14	SEQUENCE/CH4_MEET_ROBIN	罗宾	I'll get it to the hospitals and come back. You need my help here.	我把它送到医院，然后就回来。你在这儿需要我帮忙。
+CH4_MEET_ROBIN_16	SEQUENCE/CH4_MEET_ROBIN	蝙蝠侠	I can handle it. You're needed in Gotham. Things could get worse. Much worse.	我应付得来。哥谭需要你。情况可能会更糟。糟得多。
+CH4_MEET_ROBIN_17	SEQUENCE/CH4_MEET_ROBIN	罗宾	You think? If Strange really knows who you are, what happens if he tells everyone? How will you...	这还用说？要是斯特兰奇真知道你是谁，万一他告诉所有人怎么办？你要怎么……
+CH4_MEET_ROBIN_18	SEQUENCE/CH4_MEET_ROBIN	蝙蝠侠	Trust me. I'll find a way.	相信我。我会想出办法的。
+CH4_MEET_ROBIN_19	SEQUENCE/CH4_MEET_ROBIN	罗宾	If you need me, you know where I am.	需要我的话，你知道上哪儿找我。
+CH4_MEET_ROBIN_20	SEQUENCE/CH4_MEET_ROBIN	蝙蝠侠	I know.	我知道。
+CH4_MEET_ROBIN_21	SEQUENCE/CH4_MEET_ROBIN	蝙蝠侠	Now go!	快去吧！
+CH4_Lost_contact_with_peng_01	RADIO_SCAN/CH4_Lost_contact_with_peng	企鹅人混混	Can anyone hear me? Over.	有人听得见吗？完毕。
+CH4_Lost_contact_with_peng_02	RADIO_SCAN/CH4_Lost_contact_with_peng	企鹅人混混	I hear you. It's chaos here. The boss has vanished.	我听得见。这儿一团糟。老大不见了。
+CH4_Lost_contact_with_peng_03	RADIO_SCAN/CH4_Lost_contact_with_peng	企鹅人混混	What? Where'd Penguin go?	什么？企鹅人去哪儿了？
+CH4_Lost_contact_with_peng_04	RADIO_SCAN/CH4_Lost_contact_with_peng	企鹅人混混	"No idea. One minute he was all ""Batman's going in my trophy case"", the next, nothing. Zip. I don't like it."	不知道。前一分钟他还在说“蝙蝠侠要进我的陈列柜了”，后一分钟，什么都没了。一点动静都没有。我觉得不对劲。
+CH4_Lost_contact_with_peng_05	RADIO_SCAN/CH4_Lost_contact_with_peng	企鹅人混混	Do you think he's dead? Did Batman kill him? Have you been back to the museum?	你说他是不是死了？蝙蝠侠把他杀了？你回博物馆看过没有？
+CH4_Lost_contact_with_peng_06	RADIO_SCAN/CH4_Lost_contact_with_peng	企鹅人混混	The museum's locked down. Those undercover bitches have taken over. I knew we should've killed 'em.	博物馆封死了。那帮卧底的混蛋把那儿占了。我就知道该把他们宰了。
+CH4_Lost_contact_with_peng_07	RADIO_SCAN/CH4_Lost_contact_with_peng	企鹅人混混	So what's the plan?	那现在怎么办？
+CH4_Lost_contact_with_peng_08	RADIO_SCAN/CH4_Lost_contact_with_peng	企鹅人混混	Lay low. See any of Joker's crew. Kill 'em.	躲起来。看见小丑的人，就把他们宰了。
+CH4_J_thug_Intro_01	UNDER_A1/CH4_J_thug_Intro	囚犯2	Well, look what we got here. What's up, doc?	哟，瞧瞧这是谁啊。你好吗，医生？
+CH4_J_thug_Intro_02	UNDER_A1/CH4_J_thug_Intro	菲奥娜·威尔逊	Please don't hurt me.	求求你，别伤害我。
+CH4_J_thug_Intro_03	UNDER_A1/CH4_J_thug_Intro	囚犯2	Oh, we ain't gonna hurt you, sweetie. Not a pretty little thing like you.	哦，我们不会伤害你的，宝贝。你这么漂亮的小可人儿，怎么舍得。
+CH4_J_thug_Intro_04	UNDER_A1/CH4_J_thug_Intro	菲奥娜·威尔逊	Please. I'm an intern. I don't know what's going on here.	求求你。我只是个实习医生。我不知道这儿是怎么回事。
+CH4_J_thug_Intro_05	UNDER_A1/CH4_J_thug_Intro	囚犯1	Can I have her?	能把她给我吗？
+CH4_J_thug_Intro_06	UNDER_A1/CH4_J_thug_Intro	囚犯2	No, you got the last one. Get the rest of the guns out and stack 'em up over there. We're on a schedule here.	不行，上一个已经归你了。把剩下的枪都拿出来，堆到那边去。咱们得赶时间。
+CH4_J_thug_Intro_07	UNDER_A1/CH4_J_thug_Intro	囚犯1	What are these things?	这些是什么玩意儿？
+CH4_J_thug_Intro_08	UNDER_A1/CH4_J_thug_Intro	囚犯2	Military grade interference generators. Best money can buy. These babies screw with all electronic equipment in their vicinity. Now, stop yapping and get moving.	军用级的干扰发生器。有钱能买到的最好的货。附近的电子设备，全都会被这些宝贝搅乱。行了，别废话，快动手。
+CH4_Doc_post_rescue_01	UNDER_A1/CH4_Doc_post_rescue	菲奥娜·威尔逊	Thank you.	谢谢你。
+CH4_Doc_post_rescue_02	UNDER_A1/CH4_Doc_post_rescue	蝙蝠侠	What are you doing in Arkham City?	你怎么会在阿卡姆之城？
+CH4_Doc_post_rescue_03	UNDER_A1/CH4_Doc_post_rescue	菲奥娜·威尔逊	I'm in Arkham City? What the hell am I doing here? I was grabbed outside the hospital I intern at. They drugged me and I woke up in a building  up there.	我在阿卡姆之城？我怎么会在这儿？我在医院实习，他们是在医院门口把我抓走的。他们给我下了药，等我醒过来，就在上面的一栋楼里了。
+CH4_Doc_post_rescue_04	UNDER_A1/CH4_Doc_post_rescue	蝙蝠侠	The person in charge here has been rounding up doctors to try to fix Joker. Looks like you were unlucky.	这里管事的人一直在到处抓医生，想治好小丑。看来是你倒霉。
+CH4_Doc_post_rescue_05	UNDER_A1/CH4_Doc_post_rescue	菲奥娜·威尔逊	He's dying, right?	他快死了，对吧？
+CH4_Doc_post_rescue_06	UNDER_A1/CH4_Doc_post_rescue	蝙蝠侠	It seems that way.	看样子是。
+CH4_Doc_post_rescue_07	UNDER_A1/CH4_Doc_post_rescue	菲奥娜·威尔逊	Is it wrong not to feel bad about that? What now?	我一点都不难过，是不是不太好？现在怎么办？
+CH4_Doc_post_rescue_08	UNDER_A1/CH4_Doc_post_rescue	蝙蝠侠	You need to stay here. Keep out of sight and you'll be fine. I'll be back.	你得待在这儿。别让人看见，就不会有事。我会回来的。
+CH4_Post_BM_OR_01	UNDER_A1/CH4_Post_BM_OR	蝙蝠侠	Oracle, it's me.	神谕，是我。
+CH4_Post_BM_OR_03	UNDER_A1/CH4_Post_BM_OR	蝙蝠侠	Joker's not stealing the weapons from Strange. Strange is giving Joker the weapons.	小丑的武器不是从斯特兰奇那儿偷的。是斯特兰奇给他的。
+CH4_Post_BM_OR_04	UNDER_A1/CH4_Post_BM_OR	神谕	Are you sure? Of course you're sure. Why would he do that?	你确定？你当然确定。他为什么要这么做？
+CH4_Post_BM_OR_05	UNDER_A1/CH4_Post_BM_OR	蝙蝠侠	Maybe he's trying to control who runs the streets. I'm going to look into it.	也许他想控制街上由谁说了算。我去查一查。
+CH4_Post_BM_OR_06	UNDER_A1/CH4_Post_BM_OR	神谕	OK, but... Shouldn't you find Rā's first?	好吧，可是……你不是该先找到拉斯吗？
+CH4_Post_BM_OR_07	UNDER_A1/CH4_Post_BM_OR	蝙蝠侠	I'm doing that now. Don't worry, Barbara.	我正在找。别担心，芭芭拉。
+CH4_BM_OR_Collapse1_1	UNDER_C1/CH4_BM_OR_Collapse1	神谕	Are you alright? Did something happen? All the readings from your suit just went red.	你没事吧？出什么事了？你战衣的读数刚才全变红了。
+CH4_BM_OR_Collapse1_2	UNDER_C1/CH4_BM_OR_Collapse1	蝙蝠侠	Just give me a minute. I'll be alright.	给我一分钟就好。我会没事的。
+CH4_BM_OR_Collapse1_3	UNDER_C1/CH4_BM_OR_Collapse1	神谕	No, you won't. Hurry. You're running out of time.	你才不会没事。快点。你的时间不多了。
+CH4_Thug_intro_01	UNDER_C1/CH4_Thug_intro	囚犯3	Man, what's in these things?	天哪，这里头装的是什么啊？
+CH4_Thug_intro_02	UNDER_C1/CH4_Thug_intro	囚犯4	Guns, explosives, thermal trackers. Everything an army needs.	枪、炸药、热追踪器。一支军队需要的，全都有。
+CH4_Thug_intro_03	UNDER_C1/CH4_Thug_intro	囚犯5	To kick Penguin's ass!	好去踢烂企鹅人的屁股！
+CH4_Thug_intro_04	UNDER_C1/CH4_Thug_intro	囚犯3	But how come we've got 'em? Ain't this place supposed to be a prison?	可这些东西怎么会在咱们手里？这地方不是监狱吗？
+CH4_Thug_intro_05	UNDER_C1/CH4_Thug_intro	囚犯4	You ask a lot of questions, boy. You sure you're on the right side?	你问题可真多，小子。你确定你没站错队？
+CH4_Thug_intro_06	UNDER_C1/CH4_Thug_intro	囚犯3	What are you saying? Joker's my man, you know that. Been in his crew for years.	你什么意思？小丑是我老大，你又不是不知道。我跟着他混好多年了。
+CH4_Thug_intro_07	UNDER_C1/CH4_Thug_intro	囚犯4	So stop asking questions. You know J don't like questions.	那就别问来问去的。你也知道，小丑不喜欢人问问题。
+CH4_Thug_intro_08	UNDER_C1/CH4_Thug_intro	囚犯3	OK, sorry. Just seems weird, that's all.	好吧，对不起。我就是觉得怪，没别的。
+CH4_BM_OR_stealguns_01	UNDER_C1/CH4_BM_OR_stealguns	蝙蝠侠	Oracle, it looks like Joker is sending his crew down to steal weapons off the TYGER guards.	神谕，看样子，小丑在派手下到这儿来，偷TYGER守卫的武器。
+CH4_BM_OR_stealguns_02	UNDER_C1/CH4_BM_OR_stealguns	神谕	That's not good. Those guys are armed with the latest military weapons. If Joker get his hands on that stuff. Well, you know.	不妙啊。那些人配的都是最新的军用武器。要是落到小丑手里……唉，你明白的。
+CH4_BM_OR_stealguns_03	UNDER_C1/CH4_BM_OR_stealguns	蝙蝠侠	He won't. I won't let him.	他不会的。我不会让他得逞。
+CH4_BM_DoorSealed_01	UNDER_C2/CH4_BM_DoorSealed	蝙蝠侠	The tracker's signal continues beyond this door, but the door looks like it's been sealed for decades.	追踪器的信号还在这扇门后面，可这扇门看起来封了几十年了。
+CH4_BM_DoorSealed_02	UNDER_C2/CH4_BM_DoorSealed	蝙蝠侠	The assassins must be using another way to get through.	那些刺客一定有别的路能过去。
+CH4_BM_DoorSealed_03	UNDER_C2/CH4_BM_DoorSealed	蝙蝠侠	These must be the famous Mechanical Guardians of Wonder City.	这些应该就是奇迹之城著名的机械守卫了。
+CH4_BM_DoorSealed_04	UNDER_C2/CH4_BM_DoorSealed	蝙蝠侠	It looks like their inner workings were very advanced; I'm detecting a kind of memory tape they used; almost a primitive video.	它们的内部构造似乎非常先进；我检测到它们用的是一种存储磁带，几乎就是原始的录像带。
+CH4_BM_DoorSealed_05	UNDER_C2/CH4_BM_DoorSealed	蝙蝠侠	Perhaps I can scan and analyze it.	也许我能扫描分析一下。
+CH4_Wonder1_01	UNDER_C2/CH4_Wonder1	播报员	This world is doomed.	这个世界在劫难逃。
+CH4_Wonder1_02	UNDER_C2/CH4_Wonder1	播报员	Cities like Gotham will grow to resemble hell breaking through the sidewalk, continuing up into the sky.	哥谭这样的城市，会越长越像地狱，冲破人行道，一路伸向天空。
+CH4_Wonder1_03	UNDER_C2/CH4_Wonder1	播报员	Structures will grow to blot out the sun, and the people who live in them will be choked by the pollution they create.	高楼会不断生长，遮天蔽日，而住在里面的人，会被自己制造的污染呛死。
+CH4_Wonder1_04	UNDER_C2/CH4_Wonder1	播报员	Eventually, when no space remains, this world will die, struggling for breath as man's mistakes nail the coffin shut.	最终，当再无立足之地，这个世界将喘息着死去，人类的过错会为它钉上棺材板。
+CH4_Wonder1_05	UNDER_C2/CH4_Wonder1	播报员	But this doesn't have to be your future, Gotham.	但是，哥谭，这不一定就是你的未来。
+CH4_Wonder2_02	UNDER_C2/CH4_Wonder2	播报员	There is a better way.	还有一条更好的路。
+CH4_Wonder2_03	UNDER_C2/CH4_Wonder2	播报员	Behind this wall is mankind's chance for survival. A glimpse at a future based on an amazing discovery. A discovery that will allow Gotham to rise like Lazarus, becoming a beacon of hope for this world.	在这面墙后，是人类存活下去的机会。一项惊人的发现，让我们得以一窥未来。这项发现，会让哥谭像拉撒路一样死而复生，成为这个世界的希望灯塔。
+CH4_Wonder2_04	UNDER_C2/CH4_Wonder2	播报员	Are you intrigued? Then step closer. Witness the future of Gotham City.	您感兴趣了吗？那就走近些。来见证哥谭市的未来吧。
+CH4_Wonder3_01	UNDER_C2/CH4_Wonder3	播报员	The heart of Gotham's future beats with Lazarus technology. The power of Lazarus is pumped into every street, every home, providing clean, safe energy.	哥谭未来的心脏，因拉撒路科技而跳动。拉撒路的力量输送到每一条街道、每一个家庭，提供清洁、安全的能源。
+CH4_Wonder3_02	UNDER_C2/CH4_Wonder3	播报员	Mechanical Guardians will serve you, watch over you and where necessary, protect you from the worst of mankind's sins. But most importantly, our beautiful world will survive.	机械守卫会为您效劳，照看您，必要时保护您，免受人间最深重的罪恶侵害。但最重要的是，我们美丽的世界会存活下去。
+CH4_Wonder3_03	UNDER_C2/CH4_Wonder3	播报员	Ladies and Gentlemen, allow us to present to you the future...	女士们先生们，请允许我们向您呈现，未来……
+CH4_Wonder3_04	UNDER_C2/CH4_Wonder3	播报员	Wonder City!	奇迹之城！
+CH4_MG_corrupt_01	UNDER_C2/CH4_MG_corrupt	蝙蝠侠	Damn it! The data is incomplete.	该死！数据不完整。
+CH4_MG_corrupt_02	UNDER_C2/CH4_MG_corrupt	蝙蝠侠	This is way ahead of the technology that should have been available back then. It looks like the data is stored in a shared memory pool. Maybe I can retrieve the information from the other guardians down here.	这远远超出了当时应有的技术水平。看样子，数据是存在一个共享的存储池里的。也许我能从这下面的其他守卫身上取回信息。
+CH4_dying_thug_01	UNDER_C2/CH4_dying_thug	囚犯4	They're... Everywhere.	他们……到处……都是。
+4_09/0	视频 4_09	刺客	You should have listened to my warning. There are no friends to save you down here.	你该听我的警告。这下面可没有朋友来救你。
+4_09/1	视频 4_09	刺客	Stop!	住手！
+4_09/2	视频 4_09	蝙蝠侠	Hello, Talia.	你好，塔利亚。
+4_09/3	视频 4_09	塔利亚·阿勒古尔	How did you find us?	你怎么找到我们的？
+4_09/4	视频 4_09	蝙蝠侠	I recognized your personal guard. It was just a matter of...	我认出了你的私人护卫。剩下的只不过是……
+4_09/5	视频 4_09	蝙蝠侠	...Following her.	……跟着她走。
+4_09/6	视频 4_09	刺客	Please, mistress... He tricked me.	求您了，主人……是他骗了我。
+4_09/7	视频 4_09	塔利亚·阿勒古尔	Leave. I will deal with you later.	退下。我晚点再处置你。
+4_09/8	视频 4_09	塔利亚·阿勒古尔	You didn't need to get yourself arrested to see me, Bruce.	你用不着为了见我把自己弄进监狱，布鲁斯。
+4_09/9	视频 4_09	塔利亚·阿勒古尔	After that night we spent in Metropolis, you could have just called.	我们在大都会共度了那一晚，你明明打个电话就行。
+4_09/10	视频 4_09	蝙蝠侠	I'm not here for you.	我不是为你来的。
+4_09/11	视频 4_09	蝙蝠侠	Where's Rā's? If he's dead again, I need you to wake him up.	拉斯在哪儿？他要是又死了，我需要你把他叫醒。
+4_09/12	视频 4_09	塔利亚·阿勒古尔	Only a true successor may stand before the great Rā's al Ghūl .	只有真正的继承人，才能站到伟大的拉斯·阿勒古尔面前。
+4_09/13	视频 4_09	塔利亚·阿勒古尔	My father always intended us to be together, to command his army.	我父亲一直想让我们在一起，统领他的大军。
+4_09/14	视频 4_09	塔利亚·阿勒古尔	Just imagine it. You...	想象一下吧。你……
+4_09/15	视频 4_09	蝙蝠侠	Me...	我……
+4_09/16	视频 4_09	塔利亚·阿勒古尔	A better world.	一个更美好的世界。
+4_09/17	视频 4_09	塔利亚·阿勒古尔	Your... face? What happened?	你的……脸？怎么回事？
+4_09/18	视频 4_09	蝙蝠侠	I'm here to take my place at your side.	我来这里，是要站到你身边，接受属于我的位置。
+4_09/19	视频 4_09	塔利亚·阿勒古尔	You wish to become an assassin? Why should I trust this change of heart?	你想当刺客？你突然改变心意，我凭什么信你？
+4_09/20	视频 4_09	蝙蝠侠	You saw my face. Does it look like I have a choice?	你看到我的脸了。我看起来还有别的选择吗？
+4_09/21	视频 4_09	塔利亚·阿勒古尔	Are you prepared to take the Demon Trials? You must show you are willing to take a life to save the world.	你准备好接受恶魔试炼了吗？你必须证明，为了拯救世界，你愿意取人性命。
+4_09/22	视频 4_09	蝙蝠侠	I'm ready.	我准备好了。
+CH4_MEET_TALIA_24	CINEMATIC/CH4_MEET_TALIA	塔利亚·阿勒古尔	Then let the trials commence.	那么，试炼开始。
+CH4_UNDER_B1_TALIA_DRINK_01	SEQUENCE/CH4_Under_B1_Talia_Drink	塔利亚·阿勒古尔	Your journey begins through this door.	你的旅程，从这扇门后开始。
+CH4_UNDER_B1_TALIA_DRINK_02	SEQUENCE/CH4_Under_B1_Talia_Drink	蝙蝠侠	Let's get started.	开始吧。
+CH4_UNDER_B1_TALIA_DRINK_03	SEQUENCE/CH4_Under_B1_Talia_Drink	塔利亚·阿勒古尔	Are you sure, Bruce?	你确定吗，布鲁斯？
+CH4_UNDER_B1_TALIA_DRINK_04	SEQUENCE/CH4_Under_B1_Talia_Drink	塔利亚·阿勒古尔	Only one man has passed this ordeal.	只有一个人通过了这场磨难。
+CH4_UNDER_B1_TALIA_DRINK_05	SEQUENCE/CH4_Under_B1_Talia_Drink	蝙蝠侠	Are you trying to talk me out of this?	你是想劝我放弃吗？
+CH4_UNDER_B1_TALIA_DRINK_06	SEQUENCE/CH4_Under_B1_Talia_Drink	塔利亚·阿勒古尔	Of course not. I just...	当然不是。我只是……
+CH4_UNDER_B1_TALIA_DRINK_07	SEQUENCE/CH4_Under_B1_Talia_Drink	塔利亚·阿勒古尔	I just want you to be certain. When the Blood of the Demon takes hold, you will be on your own.	我只是要你想清楚。恶魔之血一旦发作，你就只能靠自己了。
+CH4_UNDER_B1_TALIA_DRINK_08	SEQUENCE/CH4_Under_B1_Talia_Drink	蝙蝠侠	Like always.	一向如此。
+CH4_UNDER_B1_TALIA_DRINK_09	SEQUENCE/CH4_Under_B1_Talia_Drink	塔利亚·阿勒古尔	Then may the spirits be kind.	那么，愿神灵仁慈。
+CH4_TALIA_WALK_02	UNDER_B1/CH4_TALIA_WALK	塔利亚·阿勒古尔	Thousands of warriors have fallen in pursuit of the Demon.	成千上万的勇士，倒在了追寻恶魔的路上。
+CH4_TALIA_WALK_03	UNDER_B1/CH4_TALIA_WALK	塔利亚·阿勒古尔	Would-be successors have proven to be nothing more than children battling the enormity of creation.	那些想当继承人的，到头来不过是一群孩子，妄图对抗浩瀚的天地造化。
+CH4_TALIA_WALK_04	UNDER_B1/CH4_TALIA_WALK	蝙蝠侠	I've seen worse.	我见过更糟的。
+CH4_TALIA_WALK_05	UNDER_B1/CH4_TALIA_WALK	塔利亚·阿勒古尔	Nothing can prepare you for what comes next. Destiny will decide your fate.	接下来的事，你怎么准备都不够。你的结局，由宿命决定。
+CH4_TALIA_WALK_06	UNDER_B1/CH4_TALIA_WALK	蝙蝠侠	I won't fail.	我不会失败的。
+CH4_TALIA_WALK_07	UNDER_B1/CH4_TALIA_WALK	塔利亚·阿勒古尔	I have heard these words a hundred times. Let us hope you are correct.	这句话，我听过上百次了。但愿你是对的。
+Demon_trials_01	CHAR_RAS/Demon_Trials	拉斯·阿勒古尔	Welcome, Detective. I am the great Rā's al Ghūl. Before you lies your first Demon Trial.	欢迎，侦探。我是伟大的拉斯·阿勒古尔。在你面前的，是你的第一场恶魔试炼。
+Demon_trials_02	CHAR_RAS/Demon_Trials	拉斯·阿勒古尔	Simply drink from the chalice. It is that simple.	喝下圣杯里的东西即可。就这么简单。
+Demon_trials_03	CHAR_RAS/Demon_Trials	拉斯·阿勒古尔	Good. Feel the Blood of the Demon course through your veins, restoring your health and twisting your will.	很好。感受恶魔之血在你血管里奔流，恢复你的健康，也扭曲你的意志。
+Demon_trials_04	CHAR_RAS/Demon_Trials	拉斯·阿勒古尔	Your next task is simple. Follow me through this world and the trial is complete. Touch anything along the way and you will die.	你的下一个任务很简单。跟着我穿过这个世界，试炼便完成。途中碰到任何东西，你就会死。
+Demon_trials_05	CHAR_RAS/Demon_Trials	拉斯·阿勒古尔	These tests will prove if you are strong enough to lead my forces. To save this world from the evil that is destroying it.	这些考验会证明，你是否强大到足以领导我的大军，把这个世界从毁灭它的邪恶手中拯救出来。
+Demon_trials_06	CHAR_RAS/Demon_Trials	拉斯·阿勒古尔	Are you the one I have searched for, Detective? The one to succeed me?	你就是我一直在寻找的人吗，侦探？那个继承我的人？
+Demon_trials_07	CHAR_RAS/Demon_Trials	拉斯·阿勒古尔	The Blood of the Demon has allowed me to live for 600 years. Imagine the good that you could do with such a gift.	恶魔之血让我活了600年。想象一下，有了这样的恩赐，你能做多少好事。
+Demon_trials_08	CHAR_RAS/Demon_Trials	拉斯·阿勒古尔	I can see that your body is becoming weaker. The small quantity that I have allowed you to drink will only keep you alive for a few more precious hours. It is time for you to make the ultimate decision.	我看得出，你的身体越来越虚弱。我准你喝下的那一点点，只能让你再多活宝贵的几个小时。你该做出最终的决定了。
+Demon_trials_09	CHAR_RAS/Demon_Trials	拉斯·阿勒古尔	It is time to face me in person. Complete this final challenge and the Blood of the Demon will give you the gift of eternal life.	是时候亲自面对我了。完成这最后的考验，恶魔之血就会赐予你永恒的生命。
+Sick_Dream_01	UNDER_S1/Sick_Dream	玛莎·韦恩	Bruce, you can hear me, can't you?	布鲁斯，你听得见，对吧？
+Sick_Dream_02	UNDER_S1/Sick_Dream	玛莎·韦恩	You need to step into the light. Your father and I are waiting. We've missed you so much.	你得走进光里来。你父亲和我都在等你。我们好想你。
+Sick_Dream_03	UNDER_S1/Sick_Dream	玛莎·韦恩	You have to do it. We need you to do it, Bruce. Bruce?	你一定要做到。我们需要你这么做，布鲁斯。布鲁斯？
+Sick_Dream_06	UNDER_S1/Sick_Dream	神谕	Bruce! Bruce! Can you hear me? Your vitals... they're dropping. It's like they're in free-fall. You need to find whatever you're looking for now.	布鲁斯！布鲁斯！你听得见吗？你的生命体征……在往下掉。像自由落体一样。不管你要找什么，现在就得找到。
+Ras_Trials_Complete_02	UNDER_S1/Ras_Trials_Complete	拉斯·阿勒古尔	You have done well, Detective. Now, come and find me. Collect your reward.	你做得很好，侦探。现在，来找我吧。来领取你的奖赏。
+Sick_dream_post_01	UNDER_S1/Sick_dream_post	蝙蝠侠	How long have I got?	我还有多少时间？
+Sick_dream_post_02	UNDER_S1/Sick_dream_post	神谕	Oh, thank God. I'm not going to sugar coat it. At this rate, I'd say minutes. Seriously. Bruce, you need to tell me what you want me to do. What do I get Robin to do? You know, if you don't...	哦，谢天谢地。我就不拐弯抹角了。照这个速度，只剩几分钟。我说真的。布鲁斯，你得告诉我，你要我怎么做。我该让罗宾做什么？你知道的，万一你没能……
+Sick_dream_post_03	UNDER_S1/Sick_dream_post	蝙蝠侠	I'll make it.	我会撑过去的。
+Talia_TrialsDone_1	UNDER_S1/Talia_TrialsDone	塔利亚·阿勒古尔	You did it.	你做到了。
+Talia_TrialsDone_2	UNDER_S1/Talia_TrialsDone	蝙蝠侠	You sound surprised.	你好像很惊讶。
+Talia_TrialsDone_3	UNDER_S1/Talia_TrialsDone	塔利亚·阿勒古尔	Of course not. I always had faith.	当然没有。我一直相信你。
+Talia_TrialsDone_4	UNDER_S1/Talia_TrialsDone	蝙蝠侠	Where's Rā's? I need to see him now. I'm running out of time.	拉斯在哪儿？我现在就要见他。我的时间不多了。
+Talia_TrialsDone_5	UNDER_S1/Talia_TrialsDone	塔利亚·阿勒古尔	Your final challenge awaits you through this door. I pray the spirits will be kind.	你最后的考验，就在这扇门后。愿神灵仁慈。
+4_10_Pt1/0	视频 4_10_Pt1	蝙蝠侠	Rā's al Ghūl	拉斯·阿勒古尔
+4_10_Pt1/1	视频 4_10_Pt1	塔利亚·阿勒古尔	Father.	父亲。
+4_10_Pt1/2	视频 4_10_Pt1	拉斯·阿勒古尔	Welcome, Detective. It is time for your final challenge.	欢迎，侦探。该接受你最后的考验了。
+4_10_Pt1/3	视频 4_10_Pt1	拉斯·阿勒古尔	Kill me. Replace me as the Head of the Demon. It is your destiny.	杀了我。取代我，成为恶魔之首。这是你的宿命。
+4_10_Pt1/4	视频 4_10_Pt1	蝙蝠侠	I will never kill. Not even you.	我绝不杀人。哪怕是你。
+4_10_Pt1/5	视频 4_10_Pt1	塔利亚·阿勒古尔	What? You lied to me!	什么？你骗了我！
+4_10_Pt1/6	视频 4_10_Pt1	蝙蝠侠	I needed a sample of your father's blood. This was the only way.	我需要你父亲的血样。只有这个办法。
+4_10_Pt1/7	视频 4_10_Pt1	拉斯·阿勒古尔	Allow me to help you.	让我来帮你吧。
+4_10_Pt1/8	视频 4_10_Pt1	拉斯·阿勒古尔	Use my sword. Take it all.	用我的剑。全都拿去。
+4_10_Pt1/9	视频 4_10_Pt1	蝙蝠侠	No.	不行。
+4_10_Pt1/10	视频 4_10_Pt1	拉斯·阿勒古尔	And that is your final answer?	这就是你最后的答案？
+4_10_Pt1/11	视频 4_10_Pt1	拉斯·阿勒古尔	Now, only one of us can leave this chamber alive.	那么，你我只有一个能活着离开这间密室。
+4_10_Pt1/12	视频 4_10_Pt1	蝙蝠侠	We'll see about that.	走着瞧。
+UNDER_S1.Boss_intro/Boss_intro_02	UNDER_S1/Boss_intro	拉斯·阿勒古尔	You should have killed me when you had the chance!	有机会的时候，你就该杀了我！
+GAINT_RAS_Intro_01	UNDER_S1/GAINT_RAS_Intro	拉斯·阿勒古尔	Witness the true power of my Lazarus Pit.	见证我拉撒路之池的真正力量吧。
+Boss_conv1B_02	UNDER_S1/Boss_conv1B	塔利亚·阿勒古尔	We are fated to rule this earth. To wipe it clean of the scum of humanity. Only we can do this.	我们注定要统治这个世界。把人类的渣滓清扫干净。只有我们才能做到。
+Boss_conv1B_03	UNDER_S1/Boss_conv1B	塔利亚·阿勒古尔	My father is old. His time is over. Ours is just beginning. Take his blade. Kill him. Accept your destiny. Accept our destiny.	我父亲老了。他的时代结束了。我们的才刚刚开始。拿起他的剑。杀了他。接受你的宿命。接受我们的宿命。
+Boss_conv1B_04	UNDER_S1/Boss_conv1B	蝙蝠侠	You know I can't do that, Talia.	你知道我做不到，塔利亚。
+Boss_conv1B_05	UNDER_S1/Boss_conv1B	塔利亚·阿勒古尔	Then, beloved, you will have to die.	那么，我的挚爱，你就只能死了。
+Boss_conv2_01	UNDER_S1/Boss_conv2	塔利亚·阿勒古尔	What are you doing?	您在干什么？
+Boss_conv2_02	UNDER_S1/Boss_conv2	拉斯·阿勒古尔	Listen to me, Detective. And listen well.	听我说，侦探。听好了。
+Boss_conv2_03	UNDER_S1/Boss_conv2	拉斯·阿勒古尔	You will kill me. You will lead the League of Assassins. Because, if you do not join us, I will kill the only person you have ever loved.	你会杀了我。你会领导刺客联盟。因为，你要是不加入我们，我就杀了你这辈子唯一爱过的人。
+Boss_conv2_04	UNDER_S1/Boss_conv2	塔利亚·阿勒古尔	This wasn't part of the plan.	计划可不是这样的。
+Batman_sword_raised_01	UNDER_S1/Batman_sword_raised	拉斯·阿勒古尔	Good. Strike me down, Detective. Embrace your destiny.	很好。杀了我，侦探。迎接你的宿命。
+Batman_sword_raised_02	UNDER_S1/Batman_sword_raised	拉斯·阿勒古尔	Do it!	动手！
+4_10_Pt2/0	视频 4_10_Pt2	拉斯·阿勒古尔	De-tec-tive!	侦——探！
+4_10_Pt2/1	视频 4_10_Pt2	拉斯·阿勒古尔	You should have killed me.	你该杀了我的。
+4_10_Pt2/2	视频 4_10_Pt2	塔利亚·阿勒古尔	Yes, he should have. What kind of man sacrifices his own daughter?	没错，他是该杀了你。什么样的人会牺牲自己的女儿？
+4_10_Pt2/3	视频 4_10_Pt2	塔利亚·阿勒古尔	And you.	还有你。
+4_10_Pt2/4	视频 4_10_Pt2	塔利亚·阿勒古尔	You lied to me. I thought you loved me, Bruce. I thought you were ready to join our crusade.	你骗了我。我以为你是爱我的，布鲁斯。我以为你准备好加入我们的圣战了。
+4_10_Pt2/5	视频 4_10_Pt2	蝙蝠侠	Talia...	塔利亚……
+4_10_Pt2/6	视频 4_10_Pt2	塔利亚·阿勒古尔	Don't.	别说了。
+4_10_Pt2/7	视频 4_10_Pt2	塔利亚·阿勒古尔	You two deserve each other.	你们俩真是半斤八两。
+4_10_Pt2/8	视频 4_10_Pt2	蝙蝠侠	You're looking old, Rā's. What's really going on here?	你显老了，拉斯。到底是怎么回事？
+4_10_Pt2/9	视频 4_10_Pt2	拉斯·阿勒古尔	I've used the Lazarus Pit too many times. I have lived 600 years. My mind and body cannot take much more. Each time I enter the pit I am	拉撒路之池，我用了太多次。我已经活了600年。我的身心都撑不了多久了。每一次踏进池中，我都害怕
+4_10_Pt2/10	视频 4_10_Pt2	拉斯·阿勒古尔	frightened of what will come out.	从里面出来的会是什么。
+4_10_Pt2/11	视频 4_10_Pt2	蝙蝠侠	The Lazarus Pit has corrupted your mind. Think about it. If your pit falls into the wrong hands, you will be powerless to stop centuries of destruction.	拉撒路之池已经腐蚀了你的心智。想想吧。万一你的池子落入坏人之手，接下来几百年的浩劫，你将无力阻止。
+4_10_Pt2/12	视频 4_10_Pt2	蝙蝠侠	This is your chance for redemption, Rā's. Call off your crusade or I'll be back for you.	这是你赎罪的机会，拉斯。停止你的圣战，否则我会回来找你。
+CH4_J_thug_loop1_01	UNDER_A1/CH4_J_thug_loop1	囚犯1	Man, she looks scared.	天哪，她看着吓坏了。
+CH4_J_thug_loop1_02	UNDER_A1/CH4_J_thug_loop1	囚犯2	She's all alone down here with us. She should be scared. We're not nice people.	就她一个人，在下面跟咱们待着。她是该吓坏。咱们可不是什么好人。
+CH4_J_thug_loop1_03	UNDER_A1/CH4_J_thug_loop1	菲奥娜·威尔逊	Oh, God. Please. I can't fix him. Please let me go.	天哪。求求你们。我治不了他。求求你们放我走吧。
+CH4_J_thug_loop1_04	UNDER_A1/CH4_J_thug_loop1	囚犯2	Sorry, doc. You're ours now. Just do me a favor. Don't try to run. I'd hate to have to punish you. You've got such a pretty face.	对不住了，医生。你现在是我们的了。就帮我个忙。别想着跑。我可不想罚你。你这张脸多漂亮啊。
+CH4_J_thug_loop1_05	UNDER_A1/CH4_J_thug_loop1	囚犯1	Yeah. You don't want a bullet going through it.	是啊。你也不想它被子弹打穿吧。
+CH4_J_thug_loop1_06	UNDER_A1/CH4_J_thug_loop1	囚犯2	Me, I favor the hammer. More personal, you know. You can feel every blow. Understand the complexity of the human body as it's deconstructed into a primordial sludge.	我呢，更喜欢用锤子。更亲密，你懂的。每砸一下都有感觉。看着人体拆解成一滩原始的烂泥，你才能明白它有多复杂。
+CH4_J_thug_loop1_07	UNDER_A1/CH4_J_thug_loop1	囚犯1	That's deep, man. I had you all wrong, I was told you just liked hitting people with hammers.	太深奥了，伙计。我可真错看你了，有人跟我说，你就是喜欢拿锤子砸人。
+CH4_J_thug_loop1_08	UNDER_A1/CH4_J_thug_loop1	囚犯2	Who told you that?	谁跟你说的？
+CH4_J_thug_loop1_09	UNDER_A1/CH4_J_thug_loop1	囚犯1	No one.	没谁。
+CH4_J_thug_loop1_10	UNDER_A1/CH4_J_thug_loop1	囚犯2	Tell me? Tell me which miserable piece of worthless crap needs a talkin' to.	告诉我？告诉我，是哪个一文不值的可怜虫欠收拾？
+CH4_J_thug_loop1_11	UNDER_A1/CH4_J_thug_loop1	囚犯1	I don't know, man. I can't remember.	我不知道啊，伙计。我想不起来了。
+CH4_J_thug_loop1_12	UNDER_A1/CH4_J_thug_loop1	囚犯2	I'm just screwin' with you. You OK, doc? You don't look too good.	我逗你玩呢。你没事吧，医生？你脸色可不太好。
+CH4_DOC_Shout_hello	UNDER_A1/CH4_DOC_Shout	菲奥娜·威尔逊	Hello? Is anyone there?	喂？有人吗？
+CH4_DOC_Shout_hello-2	UNDER_A1/CH4_DOC_Shout	菲奥娜·威尔逊	Hello! Can you hear me?	喂！你听得见吗？
+CH4_DOC_Shout_hello-3	UNDER_A1/CH4_DOC_Shout	菲奥娜·威尔逊	Please! I need help here!	求求你！我需要帮助！
+Ch4_Thug_Doc_loops_Doc_01	UNDER_A1/Ch4_Thug_Doc_loops	菲奥娜·威尔逊	Please, let me go.	求求你们，放我走吧。
+Ch4_Thug_Doc_loops_Doc_02	UNDER_A1/Ch4_Thug_Doc_loops	菲奥娜·威尔逊	There's nothing I can do.	我真的无能为力。
+Ch4_Thug_Doc_loops_Doc_03	UNDER_A1/Ch4_Thug_Doc_loops	菲奥娜·威尔逊	Why are you doing this?	你们为什么要这样？
+Ch4_Thug_Doc_loops_Doc_04	UNDER_A1/Ch4_Thug_Doc_loops	菲奥娜·威尔逊	How can I fix the Joker? I don't know what's wrong with him.	我怎么治得好小丑？我都不知道他得了什么病。
+Ch4_Thug_Doc_loops_Thug_01	UNDER_A1/Ch4_Thug_Doc_loops	囚犯2	Keep it shut, lady.	把嘴闭上，小姐。
+Ch4_Thug_Doc_loops_Thug_02	UNDER_A1/Ch4_Thug_Doc_loops	囚犯2	Shut the hell up.	你他妈给我闭嘴。
+Ch4_Thug_Doc_loops_Thug_03	UNDER_A1/Ch4_Thug_Doc_loops	囚犯2	Does it look like I care what you want?	你看我像在乎你想怎么样吗？
+Ch4_Thug_Doc_loops_Thug_04	UNDER_A1/Ch4_Thug_Doc_loops	囚犯2	Listen to me, bitch. I don't care what happens to you. If you get killed down here, then that's just fine with me. Understand?	给我听着，贱人。你出什么事我都不在乎。你要是死在这下面，我也没意见。懂吗？
+CH4_BM_close_doc_in_pred_01	UNDER_A1/CH4_BM_close_doc_in_pred	菲奥娜·威尔逊	These people are crazy.	这些人都疯了。
+CH4_BM_close_doc_in_pred_02	UNDER_A1/CH4_BM_close_doc_in_pred	菲奥娜·威尔逊	What's going on? Get me out of here!	出什么事了？带我离开这儿！
+CH4_BM_close_doc_in_pred_03	UNDER_A1/CH4_BM_close_doc_in_pred	菲奥娜·威尔逊	Please, help me!	求求你，救救我！
+CH4_BM_close_doc_in_pred_BM_response_01	UNDER_A1/CH4_BM_close_doc_in_pred_BM_response	蝙蝠侠	Stay quiet and you'll stay safe.	别出声，就不会有事。
+CH4_BM_close_doc_in_pred_BM_response_02	UNDER_A1/CH4_BM_close_doc_in_pred_BM_response	蝙蝠侠	Stay still, I'll be back.	别动，我会回来的。
+CH4_BM_close_doc_in_pred_BM_response_03	UNDER_A1/CH4_BM_close_doc_in_pred_BM_response	蝙蝠侠	Go and hide. Now.	去躲起来。快。
+CH4_Doc_close_hello_01	UNDER_A1/CH4_Doc_close_hello	菲奥娜·威尔逊	Thank God it's you. Please, help me.	谢天谢地是你。求求你，救救我。
+CH4_post_rescue_Doc_idles_01	UNDER_A1/CH4_post_rescue_Doc_idles	菲奥娜·威尔逊	They grabbed me outside of Gotham General.	他们是在哥谭综合医院外面把我抓走的。
+CH4_post_rescue_Doc_idles_02	UNDER_A1/CH4_post_rescue_Doc_idles	菲奥娜·威尔逊	Just before my shift ended back at GC, we had a patient arrive with the same symptoms as the Joker. Come to think of it, you don't look too great yourself.	我在综合医院快下班的时候，来了个病人，症状跟小丑一模一样。说起来，你自己看着也不太好。
+CH4_post_rescue_Doc_idles_03	UNDER_A1/CH4_post_rescue_Doc_idles	菲奥娜·威尔逊	Do you really think I'll be safe if I keep hidden? I guess you know what you're talking about, right?	你真觉得，我一直躲着就安全了？我想你说的总不会错，对吧？
+Ch4_Thug_loop1_01	UNDER_C1/Ch4_Thug_loop1	囚犯3	"You guys know what this place is? I never heard of no ""Old Gotham"" before."	你们知道这是什么地方吗？我可从来没听说过什么“老哥谭”。
+Ch4_Thug_loop1_02	UNDER_C1/Ch4_Thug_loop1	囚犯4	I guess you never went to school, did ya?	你大概没上过学吧，啊？
+Ch4_Thug_loop1_03	UNDER_C1/Ch4_Thug_loop1	囚犯5	What happened? Too busy wetting your bed to learn something?	怎么了？你忙着尿床，没空念书？
+Ch4_Thug_loop1_04	UNDER_C1/Ch4_Thug_loop1	囚犯4	If you'd bothered learning something, you would know that what we call Gotham is actually built on top of the old city?	你要是肯念点书就知道，咱们叫哥谭的这地方，其实是盖在老城上面的。
+Ch4_Thug_loop1_05	UNDER_C1/Ch4_Thug_loop1	囚犯3	What old city?	什么老城？
+Ch4_Thug_loop1_06	UNDER_C1/Ch4_Thug_loop1	囚犯4	Old Gotham. There was some kind of fair, hundred years ago, maybe more. Something happened and bits were demolished. A new city was built on top of it.	老哥谭。一百年前吧，也许更早，这儿办过什么博览会。后来出了事，有些地方就拆了。新城就盖在上头。
+Ch4_Thug_loop1_07	UNDER_C1/Ch4_Thug_loop1	囚犯3	You learn something everyday, don't you?	真是活到老学到老，对吧？
+Ch4_Thug_loop2_01	UNDER_C1/Ch4_Thug_loop2	囚犯3	So this Old Gotham, what happened to it?	那这个老哥谭，后来怎么了？
+Ch4_Thug_loop2_02	UNDER_C1/Ch4_Thug_loop2	囚犯4	Don't you listen? I told you, there was some kind of accident and it got built over.	你有没有在听啊？我跟你说了，出了什么事故，然后就被盖在下面了。
+Ch4_Thug_loop2_03	UNDER_C1/Ch4_Thug_loop2	囚犯5	Yeah, I heard everyone died.	是啊，我听说人全死了。
+Ch4_Thug_loop2_04	UNDER_C1/Ch4_Thug_loop2	囚犯3	And that's your explanation? Some kind of accident?	这就是你的解释？出了什么事故？
+Ch4_Thug_loop2_05	UNDER_C1/Ch4_Thug_loop2	囚犯5	It's what I heard.	我听说的就是这样。
+Ch4_Thug_loop2_06	UNDER_C1/Ch4_Thug_loop2	囚犯3	Whatever.	随便吧。
+Ch4_Thug_loop3_01	UNDER_C1/Ch4_Thug_loop3	囚犯3	I can't believe I'm doing this, but, do any of you know what killed Johnny K? I heard they found him all sliced up.	我都不敢相信我会问这个，不过，你们有谁知道约翰尼·K是怎么死的？我听说他们找到他的时候，他都被切成片了。
+Ch4_Thug_loop3_02	UNDER_C1/Ch4_Thug_loop3	囚犯4	Oh that's easy.	哦，这个简单。
+Ch4_Thug_loop3_03	UNDER_C1/Ch4_Thug_loop3	囚犯3	What was it? Croc?	是什么？杀手鳄？
+Ch4_Thug_loop3_04	UNDER_C1/Ch4_Thug_loop3	囚犯4	Nah, ninjas.	不是，是忍者。
+Ch4_Thug_loop3_05	UNDER_C1/Ch4_Thug_loop3	囚犯3	What?	什么？
+Ch4_Thug_loop3_06	UNDER_C1/Ch4_Thug_loop3	囚犯4	You heard. This place got everything. Just be glad we're heading this way. Know what I mean?	你没听错。这地方什么都有。幸好咱们是往这边走。你懂我意思吧？
+No_detective_02	CHAR_RAS/No_detective	拉斯·阿勒古尔	Technology will not help you in this realm, Detective.	在这个国度，科技帮不了你，侦探。
+No_detective_03	CHAR_RAS/No_detective	拉斯·阿勒古尔	In the Demon Trials, you must rely on instinct. Forget the real world.	在恶魔试炼里，你必须依靠本能。忘掉现实世界。
+Giant_Ras_taunt1_01	UNDER_S1/Giant_Ras_taunt1	拉斯·阿勒古尔	You should have joined us!	你该加入我们的！
+Army_of_Ras_angry_01	UNDER_S1/Army_of_Ras	拉斯·阿勒古尔	You cannot defeat us!	你打不败我们！
+Army_of_Ras_angry_02	UNDER_S1/Army_of_Ras	拉斯·阿勒古尔	We are legion!	我们无穷无尽！
+Army_of_Ras_angry_03	UNDER_S1/Army_of_Ras	拉斯·阿勒古尔	You cannot beat us!	你赢不了我们！
+Army_of_Ras_angry_04	UNDER_S1/Army_of_Ras	拉斯·阿勒古尔	Our numbers are too great.	我们人多势众。
+Post_electric_sky_attack_01	UNDER_S1/Post_electric_sky_attack	拉斯·阿勒古尔	For that...you will suffer!	为此……你会受尽折磨！
+Giant_Ras_taunt2_01	UNDER_S1/Giant_Ras_taunt2	拉斯·阿勒古尔	Accept your destiny!	接受你的宿命！
+SwordStruggle1_01	UNDER_S1/SwordStruggle1	拉斯·阿勒古尔	Give in!	屈服吧！
+SwordStruggle1_02	UNDER_S1/SwordStruggle1	蝙蝠侠	Never!	休想！
+Talia_idles_01	UNDER_S1/Talia_idles	塔利亚·阿勒古尔	Please, Bruce.	求求你，布鲁斯。
+Talia_idles_02	UNDER_S1/Talia_idles	塔利亚·阿勒古尔	Don't let him kill me!	别让他杀了我！
+Talia_idles_03	UNDER_S1/Talia_idles	塔利亚·阿勒古尔	He'll do it. You know he will!	他会动手的。你知道他会的！
+Talia_idles_04	UNDER_S1/Talia_idles	塔利亚·阿勒古尔	Help me! You must kill him!	救救我！你必须杀了他！
+Ch4_BM_Weapons_01	UNDER_C1/Ch4_BM_Weapons	蝙蝠侠	Where are they getting these weapons from? I need to investigate further.	他们这些武器是从哪儿弄来的？我得进一步调查。
+CH4_BM_watches_video_01	UNDER_C2/CH4_BM_watches_video	蝙蝠侠	The assembled surveillance footage shows me where the Assassin went.	从拼合起来的监控录像里，我能看出那名刺客去了哪儿。
+CH4_BM_watches_video_02	UNDER_C2/CH4_BM_watches_video	蝙蝠侠	She must have been using a secret entrance, I need to find it.	她一定是走了秘密入口，我得找出来。
+Batarang_ZP1_BM_Remote_Batarang_Hint	UNDER_S1/Batarang	蝙蝠侠	If I program the remote Batarang to target Ra's, I can use it to take him out from behind and save Talia.	如果我设定遥控蝙蝠镖瞄准拉斯，就能从背后击倒他，救出塔利亚。

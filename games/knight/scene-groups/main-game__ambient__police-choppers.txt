@@ -1,0 +1,26 @@
+# 警用直升机通讯页的排法（逐段看过）。三架直升机：猎鹰3号、4号、5号，都是向指挥中心报告
+cut ow_choppers_
+= 发现蝙蝠侠 | 直升机在城中巡逻并报告所见。每句独立，多对应不同地点。
+== 蝙蝠侠与蝙蝠车
+发现蝙蝠侠: see_batman_copmale5
+发现蝙蝠车: see_batmobile_copmale10
+蝙蝠车高速行驶或切换战斗模式: see_batmobile_copmale5
+蝙蝠侠交战中: see_fight_copmale10
+蝙蝠侠获胜: see_fight_fin_copmale10
+= 发现敌人 | 每句独立，多对应不同地点。
+== 民兵与暴徒
+民兵无人机: see_drone_copfemale4
+民兵坦克: see_drone_copmale5
+暴徒: seeing_riot_copmale5
+无异常: see_clear_copfemale4
+= 支线情报 | 提示相关支线的地点，每句对应一处。
+== 民兵相关支线
+检查站: mw_checkpoint
+路面炸弹: mw_bombs_copmale10
+装甲运兵车: mw_apc_copmale10
+== 反派及其他支线
+失踪的消防员: mw_firecrew_copfemale4
+萤火虫：消防站起火: mw_firefly_copmale10
+双面人：抢劫银行: mw_two_face_copmale10
+猪面教授：发现尸体: mw_pyg_copfemale4
+死亡天使：燃烧的蝙蝠标记: mw_azrael_copmale10

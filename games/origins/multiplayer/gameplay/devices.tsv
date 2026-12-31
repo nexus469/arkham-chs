@@ -1,0 +1,311 @@
+id	scene	speaker	en	zh
+online/BmGame/ArenaCams/Bane_Exit	BmGame/ArenaCams		Bane Exit	贝恩出口
+online/BmGame/ArenaCams/BlackgateCellsBasement	BmGame/ArenaCams		Cell Block Basement	牢房区地下室
+online/BmGame/ArenaCams/BlackgateCellsControlRoom	BmGame/ArenaCams		Cell Block Control Room	牢房区控制室
+online/BmGame/ArenaCams/BlackgateCourtyard	BmGame/ArenaCams		Central Courtyard	中央庭院
+online/BmGame/ArenaCams/BlackgateCourtyardControlRoom	BmGame/ArenaCams		Courtyard Control Room	庭院控制室
+online/BmGame/ArenaCams/BlackgateWorkAreaBasement	BmGame/ArenaCams		Work Area Basement	工作区地下室
+online/BmGame/ArenaCams/BlackgateWorkAreaControlRoom	BmGame/ArenaCams		Work Area Control Room	工作区控制室
+online/BmGame/ArenaCams/ChemplantCamCentralLower1	BmGame/ArenaCams		Central Factory Basement	中央厂房地下室
+online/BmGame/ArenaCams/ChemplantCamCentralLower2	BmGame/ArenaCams		Central Factory Basement	中央厂房地下室
+online/BmGame/ArenaCams/ChemplantCamCentralUpper1	BmGame/ArenaCams		Central Factory Towards Loading Bay	中央厂房（朝装卸区）
+online/BmGame/ArenaCams/ChemplantCamCentralUpper2	BmGame/ArenaCams		Central Factory Towards Waste Processing	中央厂房（朝废料处理区）
+online/BmGame/ArenaCams/ChemplantCamLoadingBayLower1	BmGame/ArenaCams		Loading Bay Basement	装卸区地下室
+online/BmGame/ArenaCams/ChemplantCamLoadingBayLower2	BmGame/ArenaCams		Loading Bay Basement	装卸区地下室
+online/BmGame/ArenaCams/ChemplantCamLoadingBayUpper1	BmGame/ArenaCams		Loading Bay Platform	装卸区平台
+online/BmGame/ArenaCams/ChemplantCamLoadingBayUpper2	BmGame/ArenaCams		Loading Bay Platform	装卸区平台
+online/BmGame/ArenaCams/ChemplantCamSewerLower1	BmGame/ArenaCams		Waste Processing Basement	废料处理区地下室
+online/BmGame/ArenaCams/ChemplantCamSewerLower2	BmGame/ArenaCams		Waste Processing Basement	废料处理区地下室
+online/BmGame/ArenaCams/ChemplantCamSewerUpper1	BmGame/ArenaCams		Waste Processing Platform	废料处理区平台
+online/BmGame/ArenaCams/ChemplantCamSewerUpper2	BmGame/ArenaCams		Waste Processing Platform	废料处理区平台
+online/BmGame/ArenaCams/CP1	BmGame/ArenaCams		CP1	1号控制点
+online/BmGame/ArenaCams/CP1_Lower	BmGame/ArenaCams		CP1 Basement	1号控制点地下室
+online/BmGame/ArenaCams/CP2_From1	BmGame/ArenaCams		CP2	2号控制点
+online/BmGame/ArenaCams/CP2_From3	BmGame/ArenaCams		CP2	2号控制点
+online/BmGame/ArenaCams/CP3	BmGame/ArenaCams		CP3	3号控制点
+online/BmGame/ArenaCams/CP3_Lower	BmGame/ArenaCams		CP3 Basement	3号控制点地下室
+online/BmGame/ArenaCams/FunhouseBuilding	BmGame/ArenaCams		Joker's Funhouse Building	小丑的欢乐屋大楼
+online/BmGame/ArenaCams/FunhouseBuildingInt	BmGame/ArenaCams		Inside Joker's Funhouse	小丑的欢乐屋内部
+online/BmGame/ArenaCams/FunhouseDodgems	BmGame/ArenaCams		Dodgems	碰碰车
+online/BmGame/ArenaCams/FunhouseDropTower	BmGame/ArenaCams		Drop Tower	跳楼机
+online/BmGame/ArenaCams/FunhouseFerrisWheel	BmGame/ArenaCams		Ferris Wheel	摩天轮
+online/BmGame/ArenaCams/FunhouseTracks	BmGame/ArenaCams		Collapsed Tracks	坍塌的轨道
+online/BmGame/ArenaCams/Joker_Exit	BmGame/ArenaCams		Joker Exit	小丑出口
+online/BmGame/GDGameReplicationInfo_BeTheBatman/BatmanSpawnMessage	BmGame/GDGameReplicationInfo_BeTheBatman		You will become the next Batman!	你将成为下一个蝙蝠侠！
+online/BmGame/GDGameReplicationInfo_BeTheBatman/BatmanSpawnMessageOthers	BmGame/GDGameReplicationInfo_BeTheBatman		will become the next Batman!	将成为下一个蝙蝠侠！
+online/BmGame/GDGameReplicationInfo_BeTheBatman/BatmanSpawnMessageTitle	BmGame/GDGameReplicationInfo_BeTheBatman		BE THE BATMAN	成为蝙蝠侠
+online/BmGame/GDGameReplicationInfo_BeTheVillain/BaneSpawnMessage	BmGame/GDGameReplicationInfo_BeTheVillain		You will become Bane!	你将成为贝恩！
+online/BmGame/GDGameReplicationInfo_BeTheVillain/BaneSpawnMessageOthers	BmGame/GDGameReplicationInfo_BeTheVillain		will become Bane!	将成为贝恩！
+online/BmGame/GDGameReplicationInfo_BeTheVillain/JokerSpawnMessage	BmGame/GDGameReplicationInfo_BeTheVillain		You will become The Joker!	你将成为小丑！
+online/BmGame/GDGameReplicationInfo_BeTheVillain/JokerSpawnMessageOthers	BmGame/GDGameReplicationInfo_BeTheVillain		will become The Joker!	将成为小丑！
+online/BmGame/GDGameReplicationInfo_BeTheVillain/SupervillainSpawnMessageTitle	BmGame/GDGameReplicationInfo_BeTheVillain		BE THE VILLAIN	成为反派
+online/BmGame/GDGameReplicationInfo_ControlPoints/ControlPointActivatedThugs	BmGame/GDGameReplicationInfo_ControlPoints		Control point activated, Capture it!	控制点已激活，快去占领！
+online/BmGame/GDGameReplicationInfo_ControlPoints/ControlPointCaptureBegin	BmGame/GDGameReplicationInfo_ControlPoints		captured a control point.	占领了一个控制点。
+online/BmGame/GDGameReplicationInfo_ControlPoints/ControlPointCaptureTrailer	BmGame/GDGameReplicationInfo_ControlPoints		need 1 more control point to win.	还需1个控制点即可获胜。
+online/BmGame/GDGameReplicationInfo_ControlPoints/ControlPointTitle	BmGame/GDGameReplicationInfo_ControlPoints		CONTROL POINTS	控制点
+online/BmGame/GDGameReplicationInfo_ControlPoints/HeroPreactivateDesc	BmGame/GDGameReplicationInfo_ControlPoints		A control point is about to activate.	有个控制点即将激活。
+online/BmGame/GDGameReplicationInfo_Gangland/HeroFinaleBeginMessageHeroes	BmGame/GDGameReplicationInfo_Gangland		Elite mission failed. Gang team damage restrictions will turn off in 10 seconds, and only the last one of them alive can get out.	精英任务失败。10秒后将解除帮派队友伤害限制，他们当中只有活到最后的一人才能离开。
+online/BmGame/GDGameReplicationInfo_Gangland/HeroFinaleBeginMessageThugs	BmGame/GDGameReplicationInfo_Gangland		Mission aborted. Team damage restrictions will turn off in 10 seconds, and only the last one alive can get out.	任务中止。10秒后将解除队友伤害限制，只有活到最后的一人才能离开。
+online/BmGame/GDGameReplicationInfo_Gangland/HeroFinaleTitle	BmGame/GDGameReplicationInfo_Gangland		HERO FINALE	英雄终局
+online/BmGame/GDGameReplicationInfo_Gangland/HeroFinaleWarningMessageHeroes	BmGame/GDGameReplicationInfo_Gangland		Gang team damage restrictions will turn off in 5 seconds!	5秒后将解除帮派队友伤害限制！
+online/BmGame/GDGameReplicationInfo_Gangland/HeroFinaleWarningMessageThugs	BmGame/GDGameReplicationInfo_Gangland		Team damage restrictions will turn off in 5 seconds!	5秒后将解除队友伤害限制！
+online/BmGame/GDGameReplicationInfo_Gangland/MinorVictoryMessage	BmGame/GDGameReplicationInfo_Gangland		achieved victory!	取得胜利！
+online/BmGame/GDGameReplicationInfo_Gangland/ThugFinaleBeginMessageHeroes	BmGame/GDGameReplicationInfo_Gangland		is wiped out, stop	已全军覆没，阻止
+online/BmGame/GDGameReplicationInfo_Gangland/ThugFinaleBeginMessageHeroesTrailer	BmGame/GDGameReplicationInfo_Gangland		from escaping	逃脱
+online/BmGame/GDGameReplicationInfo_Gangland/ThugFinaleBeginMessageLosers	BmGame/GDGameReplicationInfo_Gangland		Your gang has been wiped out!	你的帮派已全军覆没！
+online/BmGame/GDGameReplicationInfo_Gangland/ThugFinaleBeginMessageWinners	BmGame/GDGameReplicationInfo_Gangland		Enemy gang wiped out, exit will be confirmed in 10 seconds!	敌方帮派已全军覆没，10秒后确认出口！
+online/BmGame/GDGameReplicationInfo_Gangland/ThugFinaleTitle	BmGame/GDGameReplicationInfo_Gangland		FINALE	终局
+online/BmGame/GDGameReplicationInfo_Gangland/ThugFinaleWarningMessageThugs	BmGame/GDGameReplicationInfo_Gangland		Exit door will open in 5 seconds!	出口的门将在5秒后打开！
+online/BmGame/GDGameReplicationInfo_Gangland/TotalVictoryMessage	BmGame/GDGameReplicationInfo_Gangland		achieved a Total victory!	取得完全胜利！
+online/BmGame/GDGameReplicationInfo_HunterHunted/FinaleHeading	BmGame/GDGameReplicationInfo_HunterHunted		HUNTER, HUNTED	猎人与猎物
+online/BmGame/GDGameReplicationInfo_HunterHunted/FinaleSurvivalHeader	BmGame/GDGameReplicationInfo_HunterHunted		Survive for	再坚持
+online/BmGame/GDGameReplicationInfo_HunterHunted/FinaleSurvivalTrailer	BmGame/GDGameReplicationInfo_HunterHunted		seconds for victory.	秒即可获胜。
+online/BmGame/GDGameReplicationInfo_HunterHunted/LastChanceWarningHeader	BmGame/GDGameReplicationInfo_HunterHunted		Last chance!	最后的机会！
+online/BmGame/GDGameReplicationInfo_HunterHunted/LastChanceWarningTrailerHeroes	BmGame/GDGameReplicationInfo_HunterHunted		seconds to take out all gang members.	秒内解决所有帮派成员。
+online/BmGame/GDGameReplicationInfo_HunterHunted/LastChanceWarningTrailerThugs	BmGame/GDGameReplicationInfo_HunterHunted		seconds to take out the enemy gang.	秒内解决敌方帮派。
+online/BmGame/GDGameReplicationInfo_HunterHunted/LastTeamStanding	BmGame/GDGameReplicationInfo_HunterHunted		is the Last Team Standing!	是最后存活的队伍！
+online/BmGame/GDTeamInfoHeroes/ObjectiveCapturePointTeamName	BmGame/GDTeamInfoHeroes		HEROES	英雄
+online/BmGame/GDTeamInfoHeroes/TeamName	BmGame/GDTeamInfoHeroes		Heroes	英雄
+online/BmGame/GDTeamInfoThugBane/ObjectiveCapturePointTeamName	BmGame/GDTeamInfoThugBane		BANE	贝恩
+online/BmGame/GDTeamInfoThugBane/SuperVillainName	BmGame/GDTeamInfoThugBane		Bane	贝恩
+online/BmGame/GDTeamInfoThugBane/TeamName	BmGame/GDTeamInfoThugBane		Bane Gang	贝恩帮
+online/BmGame/GDTeamInfoThugJoker/ObjectiveCapturePointTeamName	BmGame/GDTeamInfoThugJoker		JOKER	小丑
+online/BmGame/GDTeamInfoThugJoker/SuperVillainName	BmGame/GDTeamInfoThugJoker		The Joker	小丑
+online/BmGame/GDTeamInfoThugJoker/TeamName	BmGame/GDTeamInfoThugJoker		Joker Gang	小丑帮
+online/BmGame/GDTicketedGameMessage/HeroKillMessage	BmGame/GDTicketedGameMessage		took down a hero. Reinforcements have arrived.	放倒了一名英雄。援军已到达。
+online/BmGame/GDTicketedGameMessage/HeroKillMessageZeroTickets	BmGame/GDTicketedGameMessage		took down a hero. Welcome back.	放倒了一名英雄。欢迎回来。
+online/BmGame/GDTicketedGameMessage/MajorityMessage	BmGame/GDTicketedGameMessage		has gained a control point majority of	占有多数控制点，比分
+online/BmGame/GDTicketedGameMessage/NoTicketsRemaining	BmGame/GDTicketedGameMessage		has no tickets remaining!	没有援军了！
+online/BmGame/GDUIAmmoCrateIndicators/AmmoCrateString	BmGame/GDUIAmmoCrateIndicators		AMMO	弹药
+online/BmGame/GDUIAmmoCrateIndicators/GrenadeCrateString	BmGame/GDUIAmmoCrateIndicators		GRENADES	手榴弹
+online/BmGame/GDUIAmmoCrateIndicators/InUseString	BmGame/GDUIAmmoCrateIndicators		IN USE	使用中
+online/BmGame/GDUIControlPointObjectiveMarkers/ControlPointDisabledText	BmGame/GDUIControlPointObjectiveMarkers		INTERRUPTED	已中断
+online/BmGame/GDUIControlPointObjectiveMarkers/ControlPointNeutralText	BmGame/GDUIControlPointObjectiveMarkers		NEUTRAL	中立
+online/BmGame/GDUIControlPointObjectiveMarkers/ControlPointString	BmGame/GDUIControlPointObjectiveMarkers		CONTROL POINT	控制点
+online/BmGame/GDUIControlPointObjectiveMarkers/FinaleExitText	BmGame/GDUIControlPointObjectiveMarkers		EXIT	离开
+online/BmGame/GDUIControlPointObjectiveMarkers/NextPointString	BmGame/GDUIControlPointObjectiveMarkers		NEXT POINT	下一个点
+online/BmGame/GDUIControlPointObjectiveMarkers/SupervillainDoorTextBane	BmGame/GDUIControlPointObjectiveMarkers		BANE SPAWN DOOR	贝恩登场门
+online/BmGame/GDUIControlPointObjectiveMarkers/SupervillainDoorTextJoker	BmGame/GDUIControlPointObjectiveMarkers		JOKER SPAWN DOOR	小丑登场门
+online/BmGame/GDUIKingOfTheHillObjectiveMarker/InactiveObjectiveText	BmGame/GDUIKingOfTheHillObjectiveMarker		INACTIVE	未激活
+online/BmGame/GDUIKingOfTheHillObjectiveMarker/NextObjectiveText	BmGame/GDUIKingOfTheHillObjectiveMarker		NEXT OBJECTIVE	下一个目标
+online/BmGame/GDUIObjectiveMarkers/ContestedText	BmGame/GDUIObjectiveMarkers		CONTESTED	争夺中
+online/BmGame/GDUIObjectiveMarkers/UnattendedText	BmGame/GDUIObjectiveMarkers		UNATTENDED	无人看守
+online/BmGame/RDamageType/ObituaryMethod	BmGame/RDamageType		Knocked Out	被击昏
+online/BmGame/RDmgType_BombExplosion/ObituaryMethod	BmGame/RDmgType_BombExplosion		Grenade	手榴弹
+online/BmGame/RDmgType_ExplosiveGel/ObituaryMethod	BmGame/RDmgType_ExplosiveGel		Explosive Gel	爆炸凝胶
+online/BmGame/RDmgType_ExplosiveGelWeak/ObituaryMethod	BmGame/RDmgType_ExplosiveGelWeak		Explosive Gel	爆炸凝胶
+online/BmGame/RDmgType_PenguinRocketExplosion/ObituaryMethod	BmGame/RDmgType_PenguinRocketExplosion		Rocket	火箭弹
+online/BmGame/RDmgType_QuickStrike/ObituaryMethod	BmGame/RDmgType_QuickStrike		Melee	近战
+online/BmGame/RDmgType_Rifle/ObituaryMethod	BmGame/RDmgType_Rifle		Rifle	步枪
+online/BmGame/RDmgType_ShieldBash/ObituaryMethod	BmGame/RDmgType_ShieldBash		Shield Bash	盾牌猛击
+online/BmGame/RDmgType_Shotgun/ObituaryMethod	BmGame/RDmgType_Shotgun		Shotgun	霰弹枪
+online/BmGame/RDmgType_SideArm/ObituaryMethod	BmGame/RDmgType_SideArm		Side Arm	随身手枪
+online/BmGame/RDmgType_SilentTakedown/ObituaryMethod	BmGame/RDmgType_SilentTakedown		Silent Takedown	无声击倒
+online/BmGame/RDmgType_SMG/ObituaryMethod	BmGame/RDmgType_SMG		SMG	冲锋枪
+online/BmGame/RDmgType_Sniper/ObituaryMethod	BmGame/RDmgType_Sniper		Sniper	狙击步枪
+online/BmGame/RDmgType_SonicBatarangShock/ObituaryMethod	BmGame/RDmgType_SonicBatarangShock		Explosive Batarang	爆炸蝙蝠镖
+online/BmGame/RDmgType_Takedown/ObituaryMethod	BmGame/RDmgType_Takedown		Takedown	击倒
+online/BmGame/RDmgType_Takedown_Corner/ObituaryMethod	BmGame/RDmgType_Takedown_Corner		Corner Takedown	转角击倒
+online/BmGame/RDmgType_Takedown_Double/ObituaryMethod	BmGame/RDmgType_Takedown_Double		Double Takedown	双重击倒
+online/BmGame/RDmgType_Takedown_DoubleLedge/ObituaryMethod	BmGame/RDmgType_Takedown_DoubleLedge		Double Ledge Takedown	双重边缘击倒
+online/BmGame/RDmgType_Takedown_DoubleLedgeHang/ObituaryMethod	BmGame/RDmgType_Takedown_DoubleLedgeHang		Double Ledge Hang Takedown	双重边缘悬挂击倒
+online/BmGame/RDmgType_Takedown_Floor/ObituaryMethod	BmGame/RDmgType_Takedown_Floor		Floor Takedown	地板击倒
+online/BmGame/RDmgType_Takedown_FromCrouch/ObituaryMethod	BmGame/RDmgType_Takedown_FromCrouch		Takedown	击倒
+online/BmGame/RDmgType_Takedown_Grate/ObituaryMethod	BmGame/RDmgType_Takedown_Grate		Grate Takedown	格栅击倒
+online/BmGame/RDmgType_Takedown_Hang/ObituaryMethod	BmGame/RDmgType_Takedown_Hang		Inverted Takedown	倒挂击倒
+online/BmGame/RDmgType_Takedown_InvertedCeiling/ObituaryMethod	BmGame/RDmgType_Takedown_InvertedCeiling		Inverted Takedown	倒挂击倒
+online/BmGame/RDmgType_Takedown_Ledge/ObituaryMethod	BmGame/RDmgType_Takedown_Ledge		Ledge Takedown	边缘击倒
+online/BmGame/RDmgType_Takedown_LedgeHang/ObituaryMethod	BmGame/RDmgType_Takedown_LedgeHang		Ledge Hang Takedown	边缘悬挂击倒
+online/BmGame/RDmgType_Takedown_Railing/ObituaryMethod	BmGame/RDmgType_Takedown_Railing		Railing Takedown	栏杆击倒
+online/BmGame/RDmgType_Takedown_RailingHang/ObituaryMethod	BmGame/RDmgType_Takedown_RailingHang		Railing Hang Takedown	栏杆悬挂击倒
+online/BmGame/RDmgType_Takedown_ReverseLedge/ObituaryMethod	BmGame/RDmgType_Takedown_ReverseLedge		Reverse Choke Takedown	反向锁喉击倒
+online/BmGame/RDmgType_Takedown_Sneaky/ObituaryMethod	BmGame/RDmgType_Takedown_Sneaky		Sneaky Takedown	偷袭击倒
+online/BmGame/RDmgType_Takedown_VentAttack/ObituaryMethod	BmGame/RDmgType_Takedown_VentAttack		Vent Takedown	通风管击倒
+online/BmGame/RDmgType_Venom/ObituaryMethod	BmGame/RDmgType_Venom		Poisoned	中毒
+online/BmGame/RPlayerController/ExitedFinaleMessage	BmGame/RPlayerController		Congratulations, you escaped	恭喜，你逃脱了
+online/BmGame/RPlayerController/FinaleRespawnMessage	BmGame/RPlayerController		Cannot respawn, finale has been triggered	无法重生，终局已触发
+online/BmGame/RPlayerController/NoTicketsRespawnMessage	BmGame/RPlayerController		Cannot respawn, your team has no tickets left!	无法重生，你的队伍没有援军了！
+online/BmGame/RPlayerController/RespawningHeaderMessage	BmGame/RPlayerController		Respawning in:	重生倒计时：
+online/BmGame/RPlayerController/RespawningTrailerMessage	BmGame/RPlayerController		s	秒
+online/GFxUI/HUD/ComboEarly	GFxUI/HUD		Early	太早
+online/GFxUI/HUD/ComboLate	GFxUI/HUD		Late	太晚
+online/GFxUI/HUD/ComboPerfect	GFxUI/HUD		Perfect	完美
+online/GFxUI/HUD/Critical	GFxUI/HUD		Critical Strike	精准打击
+online/GFxUI/HUD/DatabaseMatch	GFxUI/HUD		Database Match	数据库匹配
+online/GFxUI/HUD/East	GFxUI/HUD		E	E
+online/GFxUI/HUD/HealthBatman	GFxUI/HUD		BATMAN	蝙蝠侠
+online/GFxUI/HUD/HealthRobin	GFxUI/HUD		ROBIN	罗宾
+online/GFxUI/HUD/InformantFoundOne	GFxUI/HUD		Informant Identified	已识别线人
+online/GFxUI/HUD/InformantNotFound	GFxUI/HUD		Scan Aborted	扫描中止
+online/GFxUI/HUD/InformantScanning	GFxUI/HUD		Facial Recognition Scan	面部识别扫描
+online/GFxUI/HUD/Level	GFxUI/HUD		Level	等级
+online/GFxUI/HUD/LevelUp	GFxUI/HUD		UPGRADE	升级
+online/GFxUI/HUD/Loot	GFxUI/HUD		LOOT	战利品
+online/GFxUI/HUD/MaxGaugeBonus	GFxUI/HUD		MAX GAUGE BONUS	满格奖励
+online/GFxUI/HUD/MissileLaunchDetected	GFxUI/HUD		Missile Launch Detected	检测到导弹发射
+online/GFxUI/HUD/North	GFxUI/HUD		N	N
+online/GFxUI/HUD/PickupScanNew	GFxUI/HUD		Riddler trophy added to Map	谜语人奖杯已添加到地图
+online/GFxUI/HUD/PickupScanning	GFxUI/HUD		Tagging Riddler trophy	正在标记谜语人奖杯
+online/GFxUI/HUD/PickupScanOld	GFxUI/HUD		Riddler trophy already tagged	谜语人奖杯已标记过
+online/GFxUI/HUD/ProxContacts	GFxUI/HUD		Hostiles:	敌人：
+online/GFxUI/HUD/Proximity	GFxUI/HUD		Explosive Gel\nProximity Detection	爆炸凝胶\n感应探测
+online/GFxUI/HUD/Pull	GFxUI/HUD		Pull	拉
+online/GFxUI/HUD/Push	GFxUI/HUD		Push	推
+online/GFxUI/HUD/RiddlerInformant	GFxUI/HUD		Riddler's Informant	谜语人的线人
+online/GFxUI/HUD/Seconds	GFxUI/HUD		s	秒
+online/GFxUI/HUD/South	GFxUI/HUD		S	S
+online/GFxUI/HUD/West	GFxUI/HUD		W	W
+online/GFxUI/HUD/XP	GFxUI/HUD		XP	经验值
+online/GFxUI/HUD/XP_Combo_Bonus	GFxUI/HUD		MAX COMBO BONUS	最高连击奖励
+online/GFxUI/HUD/XP_GadgetVariation_Bonus	GFxUI/HUD		GADGET VARIATION BONUS	装备多样性奖励
+online/GFxUI/HUD/XP_Intimidation_Bonus	GFxUI/HUD		INTIMIDATION BONUS	威慑奖励
+online/GFxUI/HUD/XP_Takedown_Variation	GFxUI/HUD		TAKEDOWN VARIATION BONUS	击倒多样性奖励
+online/GFxUI/HUD/XP_Variation_Bonus	GFxUI/HUD		VARIATION BONUS	多样性奖励
+online/GFxUI/PasswordCracker/CommsConnect	GFxUI/PasswordCracker		CONNECTING...	正在连接……
+online/GFxUI/PasswordCracker/CommsDisrupted	GFxUI/PasswordCracker		Communication with Batcomputer jammed	与蝙蝠电脑的通讯受到干扰
+online/GFxUI/PasswordCracker/CommsInit	GFxUI/PasswordCracker		INITIALIZING...	正在初始化……
+online/GFxUI/PasswordCracker/CompromiseSourceData	GFxUI/PasswordCracker		Compromise Source Data?	破坏源数据？
+online/GFxUI/PasswordCracker/DONT_GothamMunicipalNetwork	GFxUI/PasswordCracker		Wayne Chemicals	韦恩化工
+online/GFxUI/PasswordCracker/DONT_MobileElectronicDevice	GFxUI/PasswordCracker		Mobile Electronic Device	移动电子设备
+online/GFxUI/PasswordCracker/DONT_RiddlerMatrix	GFxUI/PasswordCracker		Riddler Matrix	谜语人矩阵
+online/GFxUI/PasswordCracker/DONT_TygerMcpMainframe	GFxUI/PasswordCracker		TYGER MCP Mainframe	TYGER主控程序主机
+online/GFxUI/PasswordCracker/DOTT_AccessBridge	GFxUI/PasswordCracker		Access Bridge	通行桥
+online/GFxUI/PasswordCracker/DOTT_AccessDoor	GFxUI/PasswordCracker		Control Pump	控制泵
+online/GFxUI/PasswordCracker/DOTT_ControlBox	GFxUI/PasswordCracker		Security Console	安保控制台
+online/GFxUI/PasswordCracker/DOTT_DeadshotPda	GFxUI/PasswordCracker		Deadshot PDA	死亡射手的PDA
+online/GFxUI/PasswordCracker/DOTT_DisplayCabinet	GFxUI/PasswordCracker		Display Cabinet	展示柜
+online/GFxUI/PasswordCracker/DOTT_ElectrifiedFenceActivate	GFxUI/PasswordCracker		Electrified Fence Activation	启动电网
+online/GFxUI/PasswordCracker/DOTT_ElectrifiedFenceDeactivate	GFxUI/PasswordCracker		Electrified Fence Control	电网控制器
+online/GFxUI/PasswordCracker/DOTT_ElevatorControlCall	GFxUI/PasswordCracker		Elevator Control	电梯控制器
+online/GFxUI/PasswordCracker/DOTT_ElevatorControlRaise	GFxUI/PasswordCracker		Elevator Control - Raise	电梯控制器 - 上升
+online/GFxUI/PasswordCracker/DOTT_MaintenanceAccess	GFxUI/PasswordCracker		Maintenance Access	检修入口
+online/GFxUI/PasswordCracker/DOTT_RiddlerBarrier	GFxUI/PasswordCracker		Electrified Barrier	通电屏障
+online/GFxUI/PasswordCracker/DOTT_RiddlerElectricFloor	GFxUI/PasswordCracker		Electrified Floor	通电地板
+online/GFxUI/PasswordCracker/DOTT_SecurityDoor	GFxUI/PasswordCracker		Security Door	安全门
+online/GFxUI/PasswordCracker/DOTT_TowerMaintenanceHatch	GFxUI/PasswordCracker		Tower Maintenance Hatch	塔楼检修舱口
+online/GFxUI/PasswordCracker/DOTT_TunnelAccess	GFxUI/PasswordCracker		Tunnel Access	隧道入口
+online/GFxUI/PasswordCracker/DownloadComplete	GFxUI/PasswordCracker		Download Completed	下载完成
+online/GFxUI/PasswordCracker/Exchanged	GFxUI/PasswordCracker		Exchanged	已交换
+online/GFxUI/PasswordCracker/ExchangingKey	GFxUI/PasswordCracker		Exchanging key...	正在交换密钥……
+online/GFxUI/PasswordCracker/Instructions	GFxUI/PasswordCracker		Rotate analogue sticks slowly to find the point at which the letters stop tumbling to crack the code.	慢慢旋转摇杆，找到文字停止翻滚的位置，即可破解密码。
+online/GFxUI/PasswordCracker/InstructionsKeyboard	GFxUI/PasswordCracker		Rotate slowly to find the point at which the letters stop tumbling to crack the code.	慢慢旋转，找到文字停止翻滚的位置，即可破解密码。
+online/GFxUI/PasswordCracker/InstructionsXbox	GFxUI/PasswordCracker		Rotate left and right sticks slowly to find the point at which the letters stop tumbling to crack the code.	慢慢旋转左右摇杆，找到文字停止翻滚的位置，即可破解密码。
+online/GFxUI/PasswordCracker/PasswordAccepted	GFxUI/PasswordCracker		Password Accepted	密码正确
+online/GFxUI/PasswordCracker/PasswordRejected	GFxUI/PasswordCracker		Password Rejected	密码错误
+online/GFxUI/PasswordCracker/RandomCharacters	GFxUI/PasswordCracker		BEIDOTUQPWLMSJXKYN	雷火风水山泽天地日月星辰金木土石云电
+online/GFxUI/PasswordCracker/RiddlerElectrifiedFloor	GFxUI/PasswordCracker		Electrified Floor Panels	通电地板
+online/GFxUI/PasswordCracker/SecurityLevel	GFxUI/PasswordCracker		Security Level	安保等级
+online/GFxUI/PasswordCracker/SyncComplete	GFxUI/PasswordCracker		Synchronising Complete	同步完成
+online/GFxUI/PasswordCracker/TargetKilled	GFxUI/PasswordCracker		Target Eliminated	目标已消灭
+online/GFxUI/PasswordCracker/TargetNew	GFxUI/PasswordCracker		New Target	新目标
+online/GFxUI/PasswordCracker/TargetNext	GFxUI/PasswordCracker		NEXT TARGET	下一个目标
+online/GFxUI/PasswordCracker/TitleHacking	GFxUI/PasswordCracker		Hacking:	正在入侵：
+online/GFxUI/PasswordCracker/TitleTarget	GFxUI/PasswordCracker		Target:	目标：
+online/GFxUI/PasswordCracker/Victim1Name	GFxUI/PasswordCracker		Laurence Graham	劳伦斯·格雷厄姆
+online/GFxUI/PasswordCracker/Victim1Time	GFxUI/PasswordCracker		Assassination time: 1:00 am	暗杀时间：凌晨1:00
+online/GFxUI/PasswordCracker/Victim2Name	GFxUI/PasswordCracker		Sarli Jayakody	萨利·贾亚科迪
+online/GFxUI/PasswordCracker/Victim2Time	GFxUI/PasswordCracker		Assassination time: 1:30 am	暗杀时间：凌晨1:30
+online/GFxUI/PasswordCracker/Victim3Name	GFxUI/PasswordCracker		Andrew Brian	安德鲁·布赖恩
+online/GFxUI/PasswordCracker/Victim3Time	GFxUI/PasswordCracker		Assassination time: 2:00 am	暗杀时间：凌晨2:00
+online/GFxUI/PasswordCracker/Victim4Name	GFxUI/PasswordCracker		Jack Ryder	杰克·莱德
+online/GFxUI/PasswordCracker/Victim4Time	GFxUI/PasswordCracker		Assassination time: est. 2:30 am	暗杀时间：预计凌晨2:30
+online/GFxUI/PasswordCracker/Victim5Name	GFxUI/PasswordCracker		Bruce Wayne	布鲁斯·韦恩
+online/GFxUI/PasswordCracker/Victim5Time	GFxUI/PasswordCracker		Assassination time: est. 3:00 am	暗杀时间：预计凌晨3:00
+online/GFxUI/PasswordCracker/Victim6Name	GFxUI/PasswordCracker		The Batman	蝙蝠侠
+online/GFxUI/PasswordCracker/Victim6Time	GFxUI/PasswordCracker		Assassination time: est. 3:30 am	暗杀时间：预计凌晨3:30
+online/GFxUI/RadioScanner/Aborted	GFxUI/RadioScanner		Cancelled	已取消
+online/GFxUI/RadioScanner/AlreadyDecrypted	GFxUI/RadioScanner		Signal already resolved	信号已解析
+online/GFxUI/RadioScanner/CarrierFound	GFxUI/RadioScanner		Carrier Wave Found	已找到载波
+online/GFxUI/RadioScanner/DecryptedSignal	GFxUI/RadioScanner		Decrypted signal	已解密的信号
+online/GFxUI/RadioScanner/Decrypting	GFxUI/RadioScanner		Encrypted - Decrypting...	已加密 - 正在解密……
+online/GFxUI/RadioScanner/EncryptedDataAccess	GFxUI/RadioScanner		Accessing Broadcast Keys	正在访问广播密钥
+online/GFxUI/RadioScanner/EncryptedDataCard	GFxUI/RadioScanner		Encrypted Data Chip	加密数据芯片
+online/GFxUI/RadioScanner/EncStrengthHigh	GFxUI/RadioScanner		2048 bit (high)	2048位（高）
+online/GFxUI/RadioScanner/EncStrengthLow	GFxUI/RadioScanner		512 bit (low)	512位（低）
+online/GFxUI/RadioScanner/EncStrengthMedium	GFxUI/RadioScanner		1024 bit (medium)	1024位（中）
+online/GFxUI/RadioScanner/EncStrengthMilitary	GFxUI/RadioScanner		4096 bit (military grade)	4096位（军用级）
+online/GFxUI/RadioScanner/EncTypeMorse	GFxUI/RadioScanner		Morse code	摩尔斯电码
+online/GFxUI/RadioScanner/EncTypeNone	GFxUI/RadioScanner		None	无
+online/GFxUI/RadioScanner/EncTypePGP	GFxUI/RadioScanner		PGP	PGP
+online/GFxUI/RadioScanner/EncTypeRSA	GFxUI/RadioScanner		RSA	RSA
+online/GFxUI/RadioScanner/Incomplete	GFxUI/RadioScanner		Incomplete	未完成
+online/GFxUI/RadioScanner/InterceptActive	GFxUI/RadioScanner		Active Intercept Engaged	已启用主动截取
+online/GFxUI/RadioScanner/InterceptActiveDescription	GFxUI/RadioScanner		Key broadcasts on this frequency will be automatically intercepted.	将自动截取此频率上的重要广播。
+online/GFxUI/RadioScanner/NoCarrier	GFxUI/RadioScanner		No Carrier Wave	无载波
+online/GFxUI/RadioScanner/None	GFxUI/RadioScanner		None	无
+online/GFxUI/RadioScanner/NoSignal	GFxUI/RadioScanner		NO SIGNAL	无信号
+online/GFxUI/RadioScanner/NoStation	GFxUI/RadioScanner		No signal detected	未检测到信号
+online/GFxUI/RadioScanner/Radio1	GFxUI/RadioScanner		Station Feed 1	电台信号源1
+online/GFxUI/RadioScanner/Radio2	GFxUI/RadioScanner		Station Feed 2	电台信号源2
+online/GFxUI/RadioScanner/Radio3	GFxUI/RadioScanner		Station Feed 3	电台信号源3
+online/GFxUI/RadioScanner/ResolvedSignal	GFxUI/RadioScanner		Resolved signal	已解析的信号
+online/GFxUI/RadioScanner/Scanning	GFxUI/RadioScanner		Scanning frequency...	正在扫描频率……
+online/GFxUI/RadioScanner/SignalDetected	GFxUI/RadioScanner		NEW SIGNAL DETECTED	检测到新信号
+online/GFxUI/RadioScanner/SignalStrength	GFxUI/RadioScanner		Signal Strength	信号强度
+online/GFxUI/RadioScanner/StationName_Coordinates	GFxUI/RadioScanner		UNIDENTIFIED BROADCAST	来源不明的广播
+online/GFxUI/RadioScanner/StationName_Countdown	GFxUI/RadioScanner		UNIDENTIFIED COUNTDOWN	来源不明的倒计时
+online/GFxUI/RadioScanner/StationName_ForeignSOS	GFxUI/RadioScanner		UNIDENTIFIED BROADCAST	来源不明的广播
+online/GFxUI/RadioScanner/StationName_GothamFM	GFxUI/RadioScanner		GOTHAM FM	哥谭调频
+online/GFxUI/RadioScanner/StationName_HugoStrange	GFxUI/RadioScanner		UNIDENTIFIED BROADCAST	来源不明的广播
+online/GFxUI/RadioScanner/StationName_IncomingComms	GFxUI/RadioScanner		Incoming Comms	收到通讯
+online/GFxUI/RadioScanner/StationName_JokerPhone	GFxUI/RadioScanner		INCOMING CALL	来电
+online/GFxUI/RadioScanner/StationName_JokerSniperFrequency	GFxUI/RadioScanner		JOKER BROADCAST	小丑广播
+online/GFxUI/RadioScanner/StationName_MorseCode	GFxUI/RadioScanner		UNIDENTIFIED BROADCAST	来源不明的广播
+online/GFxUI/RadioScanner/StationName_Police	GFxUI/RadioScanner		GCPD DISPATCH	GCPD调度中心
+online/GFxUI/RadioScanner/StationName_Puffin-Zero	GFxUI/RadioScanner		PUFFIN ZERO	海雀零号
+online/GFxUI/RadioScanner/StationName_Riddler_Station_00	GFxUI/RadioScanner		RIDDLER BROADCAST	谜语人广播
+online/GFxUI/RadioScanner/StationName_Riddler_Station_01	GFxUI/RadioScanner		RIDDLER BROADCAST	谜语人广播
+online/GFxUI/RadioScanner/StationName_Riddler_Station_02	GFxUI/RadioScanner		RIDDLER BROADCAST	谜语人广播
+online/GFxUI/RadioScanner/StationName_Riddler_Station_03	GFxUI/RadioScanner		RIDDLER BROADCAST	谜语人广播
+online/GFxUI/RadioScanner/StationName_Riddler_Station_04	GFxUI/RadioScanner		RIDDLER BROADCAST	谜语人广播
+online/GFxUI/RadioScanner/StationName_Scarecrow01	GFxUI/RadioScanner		UNKNOWN SOURCE	未知来源
+online/GFxUI/RadioScanner/StationName_Scarecrow02	GFxUI/RadioScanner		UNKNOWN SOURCE	未知来源
+online/GFxUI/RadioScanner/StationName_Scarecrow03	GFxUI/RadioScanner		UNKNOWN SOURCE	未知来源
+online/GFxUI/RadioScanner/StationName_TygerEncryptedFrequency	GFxUI/RadioScanner		TYGER COMMUNICATIONS	TYGER通讯
+online/GFxUI/RadioScanner/StationName_VerticalSliceRiddler	GFxUI/RadioScanner		RIDDLER BROADCAST	谜语人广播
+online/GFxUI/RadioScanner/TitleEncStrength	GFxUI/RadioScanner		Encryption Strength:	加密强度：
+online/GFxUI/RadioScanner/TitleEncType	GFxUI/RadioScanner		Encryption Type:	加密类型：
+online/GFxUI/RadioScanner/TitleTransType	GFxUI/RadioScanner		Transmitter:	发射源：
+online/GFxUI/RadioScanner/TransTypeFM	GFxUI/RadioScanner		FM radio	调频广播
+online/GFxUI/RadioScanner/TransTypeLowOrbit	GFxUI/RadioScanner		Low Earth orbit	近地轨道
+online/GFxUI/RadioScanner/TransTypeMicrowave	GFxUI/RadioScanner		Microwave	微波
+online/GFxUI/RadioScanner/TransTypeSatellite	GFxUI/RadioScanner		Satellite	卫星
+online/GFxUI/RadioScanner/TransTypeShortwave	GFxUI/RadioScanner		Shortwave	短波
+online/GFxUI/RadioScanner/TransTypeTerrestrial	GFxUI/RadioScanner		Terrestrial	地面
+online/GFxUI/RadioScanner/Unknown	GFxUI/RadioScanner		Unknown	未知
+online/GFxUI/RadioScanner/VoiceRecognition	GFxUI/RadioScanner		Voice Recognition:	声音识别：
+online/SDGFxUI/HUD/CallingSupervillain	SDGFxUI/HUD		CALLING SUPER-VILLAIN	正在呼叫超级反派
+online/SDGFxUI/HUD/Captain	SDGFxUI/HUD		Captain	队长
+online/SDGFxUI/HUD/ConditionDead	SDGFxUI/HUD		Condition: Dead	状态：死亡
+online/SDGFxUI/HUD/FirstUse	SDGFxUI/HUD		First Use	首次使用
+online/SDGFxUI/HUD/HeroDeath	SDGFxUI/HUD		Death: Intimidation	死因：被吓死
+online/SDGFxUI/HUD/InteractCapturePoint	SDGFxUI/HUD		CONTROL POINT	控制点
+online/SDGFxUI/HUD/LockedOn	SDGFxUI/HUD		Locked	已锁定
+online/SDGFxUI/HUD/LockEngage	SDGFxUI/HUD		WARNING:LOCK\nENGAGING	警告：即将\n锁定
+online/SDGFxUI/HUD/LockingOn	SDGFxUI/HUD		Locking	正在锁定
+online/SDGFxUI/HUD/Recharging	SDGFxUI/HUD		RECHARGING	充能中
+online/SDGFxUI/HUD/RefillingAmmunition	SDGFxUI/HUD		REFILLING AMMO	正在补充弹药
+online/SDGFxUI/HUD/SilentTakedown	SDGFxUI/HUD		Silent Takedown	无声击倒
+online/SDGFxUI/HUD/Supervillain	SDGFxUI/HUD		Supervillain Bonus	超级反派奖励
+online/SDGFxUI/HUD/ThugsWhereRespawned	SDGFxUI/HUD		Elites were respawned	精英已重生
+online/SDGFxUI/HUD/UseAmmoCrate	SDGFxUI/HUD		(Hold) - Use Ammo Crate	（按住） - 使用弹药箱
+online/SDGFxUI/HUD/UseExitDoor	SDGFxUI/HUD		(Hold) - Call Super-Villain	（按住） - 呼叫超级反派
+online/SDGFxUI/HUD/Variation	SDGFxUI/HUD		Variation	多样性
+online/SDGFxUI/HUD/WeaponReloading	SDGFxUI/HUD		[!] RELOADING	[!] 换弹匣中
+online/SDGFxUI/HUD/XP	SDGFxUI/HUD		XP	经验值
+online/SDGFxUI/HUD/XP_Assist	SDGFxUI/HUD		ASSIST	助攻
+online/SDGFxUI/HUD/XP_ControlPoint_Captured	SDGFxUI/HUD		CONTROL POINT CAPTURED	控制点已占领
+online/SDGFxUI/HUD/XP_ControlPoint_Disabled	SDGFxUI/HUD		CONTROL POINT DISABLED	控制点已停用
+online/SDGFxUI/HUD/XP_ControlPoint_FullyCaptured	SDGFxUI/HUD		CONTROL POINT FULLY CAPTURED	控制点已完全占领
+online/SDGFxUI/HUD/XP_ControlPoint_Neutralized	SDGFxUI/HUD		CONTROL POINT NEUTRALIZED	控制点恢复中立
+online/SDGFxUI/HUD/XP_Hero_Kill	SDGFxUI/HUD		HERO KILL	击杀英雄
+online/SDGFxUI/HUD/XP_Takedown	SDGFxUI/HUD		TAKEDOWN	击倒
+online/SDGFxUI/HUD/XP_Takedown_Double	SDGFxUI/HUD		DOUBLE TAKEDOWN	双重击倒
+online/SDGFxUI/HUD/XP_Takedown_Grate	SDGFxUI/HUD		GRATE TAKEDOWN	格栅击倒
+online/SDGFxUI/HUD/XP_Takedown_Hang	SDGFxUI/HUD		HANGING TAKEDOWN	悬挂击倒
+online/SDGFxUI/HUD/XP_Takedown_Ledge	SDGFxUI/HUD		LEDGE TAKEDOWN	边缘击倒
+online/SDGFxUI/HUD/XP_Takedown_Railing	SDGFxUI/HUD		RAILING TAKEDOWN	栏杆击倒
+online/SDGFxUI/HUD/XP_Takedown_Silent	SDGFxUI/HUD		SILENT TAKEDOWN	无声击倒
+online/SDGFxUI/HUD/XP_Takedown_Vent	SDGFxUI/HUD		VENT TAKEDOWN	通风管击倒
+online/SDGFxUI/HUD/XP_Thug_Kill	SDGFxUI/HUD		ELITE KILL	击杀精英
+online/SDGFxUI/HUD/You	SDGFxUI/HUD		YOU	你

@@ -1,0 +1,54 @@
+# 街上民兵闲聊页的排法（逐段看过）。大类是剧情阶段，对话按聊的事情分；步骤名前加 @ 的是对话
+cut ow_militia_
+= ACE化工厂爆炸，军队入城
+== 途中闲谈
+@谈论蝙蝠侠: ch03_conv_02 ch03_conv_05 ch03_conv_09 ch03_conv_14
+@谈论ACE的爆炸和毒气: ch03_conv_07 ch03_conv_08 ch03_conv_11
+@谈论骑士和稻草人: ch03_conv_06
+@谈论天上飞的怪物: ch03_conv_03
+@谈论当兵和雇佣兵: ch03_conv_04 ch03_conv_12 ch03_conv_13 ch03_conv_15
+@闲谈: ch03_conv_01 ch03_conv_10
+== 检查站闲谈
+@夜翼前来支援: checkpoints_conversations_ch03_conv_3
+@ACE的同伴: checkpoints_conversations_ch03_conv_4
+@空中的怪物: checkpoints_conversations_ch03_conv_5
+@谜语人和线索大师: checkpoints_conversations_ch03_conv_1
+@卢瑟竞选: checkpoints_conversations_ch03_conv_2
+== 随口之言
+检查站与瞭望塔: checkpoints_one_shots_ch03_*
+= 稻草人夺走云爆，毒藤女的植物生长
+== 途中闲谈
+@谈论云爆: ch05_conv_01 ch05_conv_02 ch05_conv_05 ch05_conv_07 ch05_conv_08
+@谈论中了毒气的蝙蝠侠: ch05_conv_06 ch05_conv_09 ch05_conv_19 ch05_conv_20
+@谈论毒藤女和植物: ch05_conv_14 ch05_conv_15 ch05_conv_16
+@谈论哥谭的罪犯和怪事: ch05_conv_03 ch05_conv_04 ch05_conv_11 ch05_conv_12 ch05_conv_13 ch05_conv_17 ch05_conv_18
+@谈论获得报酬之后: ch05_conv_10
+== 随口之言
+检查站与瞭望塔: checkpoints_one_shots_ch05_*
+= 毒气笼罩全城，骑士的坦克被毁
+== 途中闲谈
+@骑士的去向: ch07_conv_01 ch07_conv_02 ch07_conv_03 ch07_conv_04 ch07_conv_05 ch07_conv_14
+@谈论毒气: ch07_conv_06 ch07_conv_07 ch07_conv_08 ch07_conv_09 ch07_conv_10 ch07_conv_11 ch07_conv_12 ch07_conv_13
+@谈论毒藤女: ch07_conv_16 ch07_conv_17 ch07_conv_18 ch07_conv_20
+@谈论哈莉找上蝙蝠侠: ch07_conv_15
+== 随口之言
+检查站与瞭望塔: checkpoints_one_shots_ch07_*
+= 骑士战败，稻草人接管军队
+== 途中闲谈
+@谈论新指挥官: ch09
+@谈论阿卡姆骑士: ch09_conv_08 ch09_conv_10 ch09_conv_11
+@谈论稻草人和新指挥官: ch09_conv_09 ch09_conv_12 ch09_conv_13 ch09_conv_14
+@谈论进攻GCPD: ch09_conv_03 ch09_conv_04 ch09_conv_07
+@谈论回家和家里人: ch09_conv_15 ch09_conv_16 ch09_conv_19
+@谈论中了毒气的自己人: ch09_conv_17
+@闲谈: ch09_conv_05 ch09_conv_06 ch09_conv_18
+== 随口之言
+检查站与瞭望塔: checkpoints_one_shots_ch09_*
+= 身份公开之后，丧钟出任指挥官
+== 途中闲谈
+@谈论布鲁斯·韦恩: ch10_conv_2 ch10_conv_3 ch10_conv_4 ch10_conv_5 ch10_conv_6 ch10_conv_10 ch10_conv_13 ch10_conv_15 ch10_conv_18
+@谈论新指挥官: ch10_conv_1 ch10_conv_8 ch10_conv_9 ch10_conv_14
+@谈论钱和回家: ch10_conv_11 ch10_conv_12 ch10_conv_16 ch10_conv_17
+@谈论稻草人和骑士: ch10_conv_7 ch10_conv_19 ch10_conv_20 ch10_conv_21
+== 随口之言
+途中: ch10_militia_10

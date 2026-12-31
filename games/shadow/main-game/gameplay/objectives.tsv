@@ -1,0 +1,319 @@
+id	scene	speaker	en	zh
+Mission_C00_M00_DestroyTheBatsignal_Title	燃烧的象征		A Symbol in Flames	燃烧的象征
+Obj_C00_M00_01_ExitThroughTheWindow_Title	燃烧的象征		Exit the apartment through the window	从窗户离开公寓
+Mission_C00_M01_LocateGCPDOfficers_Title	营救失踪警官		Rescue the Missing Officers	营救失踪警官
+Obj_C00_M01_01_SearchTheSewers_Title	营救失踪警官		Search the sewers	搜索下水道
+Obj_C00_M01_02_FindAnotherWayAround_Title	营救失踪警官		Find a route to the hostages	找到通往人质的路
+Obj_C00_M01_03_LocateHostages_Title	营救失踪警官		Locate GCPD hostages	找到GCPD人质
+Obj_C00_M02_01_AccessChemicalStorage_Title	营救失踪警官		Access Chemical Storage	进入化学品仓库
+Obj_C00_M02_03_FreeTheHostages_Title	营救失踪警官		Free the hostages	解救人质
+Mission_C00_M02_RescueGCPDHostages_Title	营救失踪警官		Rescue the Missing Officers	营救失踪警官
+Obj_C00_M02_02_DefeatTheRats_Title	营救失踪警官		Defeat the Rats	击败老鼠
+Mission_C00_M03_GetToTheSurface_Title	回到地面		Rescue the Missing Officers	营救失踪警官
+Mission_C00_M03_GetToTheSurface_Desc	回到地面		Stop the Rats from looting the Bowery	阻止老鼠洗劫包厘街
+Obj_C00_M03_01_FindTheMissingOfficers_Title	回到地面		Find officers Pettit and Marks	找到佩蒂特和马克斯两位警官
+Obj_C00_M03_01_FindTheMissingOfficers_Desc	回到地面		Find officers Pettit and Marks	找到佩蒂特和马克斯两位警官
+Obj_C00_M03_02_StopOfficerPettit_Title	回到地面		Subdue Officer Pettit	制服佩蒂特警官
+Obj_C00_M03_02_StopOfficerPettit_Desc	回到地面		Subdue Officer Pettit	制服佩蒂特警官
+Obj_C00_M03_03_GettotheBowery_Title	回到地面		Get to the Bowery	前往包厘街
+Obj_C00_M03_03_GettotheBowery_Desc	回到地面		Get to the Bowery	前往包厘街
+Mission_C00_M04_StopTheRats_Title	包厘街的劫掠者		Looters in the Bowery	包厘街的劫掠者
+Obj_C00_M04_03_StopRatHitSquad_Title	包厘街的劫掠者		Stop the Rat hit squad	阻止老鼠暗杀小队
+Obj_C00_M04_02_SecureJezebelGuns_Title	包厘街的劫掠者		Secure Jezebel Guns	控制耶洗别枪械店
+Obj_C00_M04_01_StopTheLooters_Title	包厘街的劫掠者		Stop looters en route to Bat-Signal	在前往蝙蝠信号灯途中阻止劫掠者
+Obj_C00_M04_01_StopTheLooters_Desc	包厘街的劫掠者		Stop the Rat looters in the Bowery.	阻止包厘街的老鼠劫掠者。
+Obj_C00_M05_01_MeetGordonAtBatsignal_Title	在蝙蝠信号灯处会合		Meet Commissioner Gordon at Bat-Signal	在蝙蝠信号灯处与戈登局长会面
+Obj_C00_M05_05_DetermineBulletTrajectory_Title	在蝙蝠信号灯处会合		Determine the bullet's trajectory	确定子弹的弹道
+Obj_C00_M05_04_FollowGordonToBalcony_Title	在蝙蝠信号灯处会合		Meet Gordon on the balcony	在阳台上与戈登会面
+Mission_C00_M05_RendezvousWithGordon_Title	在蝙蝠信号灯处会合		Rendezvous at the Bat-Signal	在蝙蝠信号灯处会合
+Obj_C00_M05_02_FollowGordonIntoTaskForce_Title	在蝙蝠信号灯处会合		Follow Gordon into the Task Force Office	跟着戈登进入特别行动组办公室
+Obj_C00_M05_03_TalkToGordon_Title	在蝙蝠信号灯处会合		Talk to Gordon	与戈登交谈
+Mission_C00_M06_LocateTheSniper_Title	灯塔酒店的狙击手		Sniper at the Beacon Hotel	灯塔酒店的狙击手
+Obj_C00_M06_01_ReachTheBeaconHotel_Title	灯塔酒店的狙击手		Get to the Beacon Hotel	前往灯塔酒店
+Obj_C00_M06_02_GetToTheRoof_Title	灯塔酒店的狙击手		Use the crane to access the Beacon Hotel roof	利用起重机登上灯塔酒店屋顶
+Obj_C00_M06_03_DisableTheGenerator_Title	灯塔酒店的狙击手		Disable the fence generator	关闭围栏发电机
+Obj_C00_M06_04_InvestigateTheSnipersNest_Title	灯塔酒店的狙击手		Investigate the sniper's nest	调查狙击点
+Obj_C00_M07_02_FollowTheResidueTrail_Title	搜查伯劳鸟的公寓		Follow the residue trail	追踪残留物痕迹
+Obj_C00_M07_03_SearchTheApartment_Title	搜查伯劳鸟的公寓		Search the apartment	搜索公寓
+Obj_C00_M07_04_InvestigateTheCrawlspace_Title	搜查伯劳鸟的公寓		Investigate the crawl space	调查夹层空间
+Mission_C00_M07_PursueTheSniper_Title	搜查伯劳鸟的公寓		Sniper at the Beacon Hotel	灯塔酒店的狙击手
+Obj_C00_M08_02_EnterMonarchTheater_Title	追踪伯劳鸟		Crash the Rat rally	搅乱老鼠集会
+Obj_C00_M08_02_EnterMonarchTheater_Desc	追踪伯劳鸟		Enter the Monarch Theatre.	进入君主剧院。
+Obj_C00_M08_03_EnterThroughTheRooftop_Title	追踪伯劳鸟		Enter through the rooftop	从屋顶进入
+Obj_C00_M08_03_EnterThroughTheRooftop_Desc	追踪伯劳鸟		Find a way into the Monarch Theatre through the rooftop.	从屋顶找到进入君主剧院的路。
+Obj_C00_M08_04_SearchTheTheater_Title	追踪伯劳鸟		Search the Theater	搜索剧院
+Obj_C00_M08_04_SearchTheTheater_Desc	追踪伯劳鸟		Search the theater for the sniper's apprentice.	在剧院里搜寻狙击手的徒弟。
+Obj_C00_M08_06_Access the ProjectionRoom_Title	追踪伯劳鸟		Access the Projection Room	进入放映室
+Obj_C00_M08_05_TakeTheDirectRoute_Title	追踪伯劳鸟		Take a more direct route	走更直接的路线
+Obj_C00_M08_05_TakeTheDirectRoute_Desc	追踪伯劳鸟		Sneaking around isn't working. Time to make a scene.	偷偷摸摸行不通。该闹出点动静了。
+Mission_C00_M08_FollowTheTrail_Title	追踪伯劳鸟		On Shrike's Trail	追踪伯劳鸟
+Obj_C00_M08_01_ReachTheMonarchTheater_Title	追踪伯劳鸟		Get to the Monarch Theatre	前往君主剧院
+Obj_C00_M08_01_ReachTheMonarchTheater_Desc	追踪伯劳鸟		Make your way over the rooftops to the Monarch Theatre.	越过屋顶，前往君主剧院。
+Obj_C00_M08_07_InterrogateTheRat_Title	追踪伯劳鸟		Interrogate the Rat	审问老鼠
+Obj_C00_M08_07_InterrogateTheRat_Desc	追踪伯劳鸟		Interrogate the sniper's accomplice.	审问狙击手的同伙。
+Mission_C00_M09_ReachTheCourthouse_Title	莱丝莉和哈维有危险		Leslie and Harvey in Danger	莱丝莉和哈维有危险
+Obj_C00_M09_01_GetToTheCourthouse_Title	莱丝莉和哈维有危险		Get to the Courthouse	前往法院
+Obj_C00_M09_02_CrushTheRats_Title	莱丝莉和哈维有危险		Crush the Rats	粉碎鼠帮
+Obj_C00_M09_03_EnterTheCourthouse_Title	莱丝莉和哈维有危险		Enter the Courthouse	进入法院
+Mission_C00_M10_StopShrike_Title	与伯劳鸟对决		Showdown with Shrike	与伯劳鸟对决
+Obj_C00_M10_01_LocateHarveyAndLeslie_Title	与伯劳鸟对决		Locate Harvey and Leslie	找到哈维和莱丝莉
+Obj_C00_M10_01_LocateHarveyAndLeslie_Desc	与伯劳鸟对决		Locate Harvey Dent and Leslie Thompkins inside the Courthouse.	在法院内找到哈维·丹特和莱丝莉·汤普金斯。
+Obj_C00_M10_03_SaveDent_Title	与伯劳鸟对决		Save Harvey Dent	救下哈维·丹特
+Obj_C00_M10_03_SaveDent_Desc	与伯劳鸟对决		Save Harvey Dent from Shrike on the Courthouse balcony	在法院阳台上从伯劳鸟手中救下哈维·丹特
+Obj_C00_M10_02_DefeatShrike_Title	与伯劳鸟对决		Defeat Shrike	击败伯劳鸟
+Obj_C00_M10_04_InterrogateShrike_Title	与伯劳鸟对决		Interrogate Shrike	审问伯劳鸟
+C01_M10_InvestigateFalcone	接近法尔科内		Find Falcone in the Yard	在放风场找到法尔科内
+Obj_C01_M10_01_AskAround_Title	接近法尔科内		Ask around about Falcone	四处打听法尔科内
+Obj_C01_M10_02_TalkToJoe_Title	接近法尔科内		Talk to Joe	与乔交谈
+Obj_C01_M10_02_AccessTheYard_Title	接近法尔科内		Access the Yard	进入放风场
+Obj_C01_M10_03_FindContraband_Title	接近法尔科内		Find contraband for C.O. Branden	为狱警布兰登找到违禁品
+Obj_C01_M10_05_ConfrontCOBranden_Title	接近法尔科内		Deliver contraband to C.O. Branden	把违禁品交给狱警布兰登
+Obj_C01_M10_06_FindFalcone_Title	接近法尔科内		Find Falcone in the Yard	在放风场找到法尔科内
+Obj_C01_M10_07_EavesdropOnFalcone_Title	接近法尔科内		Eavesdrop on Falcone	偷听法尔科内谈话
+Obj_C01_M10_09_DefendYourself_Title	接近法尔科内		Defend yourself	自卫
+Obj_C01_M10_10_TalkToLeslie_Title	接近法尔科内		Talk to Dr. Thompkins	与汤普金斯医生交谈
+Obj_C01_M10_08_AcquireItem_Title	接近法尔科内		Acquire the item	取得物品
+Obj_C01_M10_11_ReturnToCellPrisonJustice_Title	接近法尔科内		Return to your cell	返回牢房
+Obj_C01_M10_11_ReturnToCellPrisonJustice_Desc	接近法尔科内		Return to Matches' cell for the night	返回“火柴”的牢房过夜
+Obj_C01_M20_01_ReturnToCell_Title	最高戒备区		Return to your cell	返回牢房
+Obj_C01_M20_02_AccessBatcave_Title	最高戒备区		Get to the Batcave	前往蝙蝠洞
+Obj_C01_M20_03_SuitUp_Title	最高戒备区		Become Batman	变身蝙蝠侠
+Obj_C01_M20_07_RescuetheInmate_Title	最高戒备区		Rescue the inmate from the TYGER guards	从TYGER守卫手中救出囚犯
+Obj_C01_M20_08_GetToFalcone_Title	最高戒备区		Get to Falcone in the Warehouse	前往仓库找到法尔科内
+Obj_C01_M20_04_AccessBatcomputer_Title	最高戒备区		Check in at Batcomputer	查看蝙蝠电脑
+Obj_C01_M20_08_ConfrontFalcone	最高戒备区		Confront Falcone	与法尔科内对质
+Obj_C01_M20_04_AccessBatcomputer_Inspect_Title	最高戒备区		Access the Batcomputer	使用蝙蝠电脑
+Obj_C01_M20_04_AccessBatcomputer_Inspect_Description	最高戒备区		Inspect all three stations	检查全部三个工作台
+Obj_C01_M30_01_ReachWatchTower_Title	瞭望塔投递		Access the Watchtower roof	登上瞭望塔屋顶
+Obj_C01_M30_04_EquipExplosiveGel_Title	瞭望塔投递		Retrieve the Explosive Gel from the Drop Pod	从空投舱取回爆炸凝胶
+Mission_C01_M30_AcquireExplosiveGel_Title	瞭望塔投递		Watchtower Delivery	瞭望塔投递
+Obj_C01_M30_03_DisableAntiAirGuns_Title	瞭望塔投递		Disable the anti-aircraft guns	关闭防空炮
+Obj_C01_M40_01_AccessBooking_Title	寻找法尔科内		Use the Explosive Gel to access Booking	用爆炸凝胶进入登记处
+Obj_C01_M40_03_SubdueTheGuards_Title	寻找法尔科内		Subdue the warehouse guards	制服仓库守卫
+Mission_C01_M40_ResumeTheHunt_Title	寻找法尔科内		Finding Falcone	寻找法尔科内
+Obj_C01_M40_01_EscapeTheTower_Title	寻找法尔科内		Find another way off the Watchtower	找到离开瞭望塔的其他办法
+Obj_C01_M50_02_DefeatFalcone_Title	罗马人的巢穴		"Defeat Carmine ""the Roman"" Falcone"	击败“罗马人”卡迈恩·法尔科内
+Mission_C01_M50_ConfrontFalcone_Title	罗马人的巢穴		The Roman's Lair	罗马人的巢穴
+Obj_C01_M50_01_AccessTheWarehouse_Title	罗马人的巢穴		Access the Warehouse	进入仓库
+Obj_C01_M50_02_ClearTheWay_Title	罗马人的巢穴		Use the Gel Launcher to clear a path	用凝胶发射器开路
+Obj_C01_M50_03_AccessTheWarehouse2_Title	罗马人的巢穴		Access the Warehouse and confront Falcone	进入仓库，与法尔科内对质
+Obj_C01_M50_04_ApproachFalcone_Title	罗马人的巢穴		Get to Falcone	前往法尔科内处
+Obj_C02_M00_01_GetProcessedIntoBlackgatePrison_Title	黑门监狱的捕鼠人		Follow the guards to your cell	跟着守卫前往牢房
+Obj_C02_M00_02_GoToBed_Title	黑门监狱的捕鼠人		Go to bed	上床睡觉
+Mission_C02_M00_WelcomeToBlackgate_Title	黑门监狱的捕鼠人		Welcome to Blackgate	欢迎来到黑门监狱
+Obj_C02_M00_01_ReturnToBatcave_Title	黑门监狱的捕鼠人		Return to the Batcave	返回蝙蝠洞
+Obj_C02_M00_04_ReturnToCell_Title	黑门监狱的捕鼠人		Return to your cell	返回牢房
+Obj_C02_M00_04_InvestigateOtisCell	黑门监狱的捕鼠人		Investigate Otis's Cell	调查奥蒂斯的牢房
+Obj_C02_M00_06_AttendGroupTherapy_Title	黑门监狱的捕鼠人		Attend group therapy	参加团体治疗
+Obj_C02_M00_07_TalkToJoe_Title	黑门监狱的捕鼠人		Talk to Joe	与乔交谈
+Obj_C02_M00_03_SwitchToMatches	黑门监狱的捕鼠人		Become Matches	扮成“火柴”
+Obj_C02_M00_10_DeliverParcelToChill_Title	黑门监狱的捕鼠人		Return to Joe	返回找乔
+Obj_C02_M00_08_ExchangeContraband	黑门监狱的捕鼠人		Exchange contraband	交换违禁品
+Mission_C02_M00_InvestigateOtis_Title	黑门监狱的捕鼠人		The Ratcatcher of Blackgate	黑门监狱的捕鼠人
+Obj_C02_M00_02_GoToBatcomputer_Title	黑门监狱的捕鼠人		Check in at Batcomputer	查看蝙蝠电脑
+Obj_C02_M00_09_RetrieveTheCash	黑门监狱的捕鼠人		Retrieve the cash	取回现金
+Mission_C02_M10_FindTheRatcatcher_Title	抓捕捕鼠人		Catching the Ratcatcher	抓捕捕鼠人
+Obj_C02_M10_02_BecomeBatman_Title	抓捕捕鼠人		Become Batman	变身蝙蝠侠
+Obj_C02_M10_04_EnterDeathRow_Title	抓捕捕鼠人		Enter Death Row	进入死囚区
+Obj_C02_M10_05_LocateTheChapel_Title	抓捕捕鼠人		Locate the Chapel	找到礼拜堂
+Obj_C02_M10_07_Reach the Chapel_Title	抓捕捕鼠人		Get to the Chapel	前往礼拜堂
+Obj_C02_M10_01_ReturnToCell_Title	抓捕捕鼠人		Return to your cell	返回牢房
+Obj_C02_M10_06_DefeatTheGuards_Title	抓捕捕鼠人		Defeat the guards in Processing	击败收押区的守卫
+Obj_C02_M10_03_CheckInAtBatcomputer_Title	抓捕捕鼠人		Check in at Batcomputer	查看蝙蝠电脑
+Mission_C02_M20_MaxSecurity_Title	蓄电待发		Maximum Security	最高戒备区
+Obj_C02_M20_05_TravelToYard_Title	蓄电待发		Travel to Yard	前往放风场
+Obj_C02_M20_06_EnterMaxSec_Title	蓄电待发		Enter Maximum Security	进入最高戒备区
+Obj_C02_M20_05_EquipShockGloves_Title	蓄电待发		Equip the Shock Gloves	装备电击手套
+Mission_C02_M20_AcquireShockGloves_Title	蓄电待发		Powering Up	蓄电待发
+Obj_C02_M20_01_AccessTheRoof_Title	蓄电待发		Get to the roof	前往屋顶
+Obj_C02_M20_04_DisableAAGun_Title	蓄电待发		Disable the anti-aircraft gun	关闭防空炮
+Obj_C02_M20_03_ClimbToTheHelipad_Title	蓄电待发		Climb the tower	爬上塔楼
+Obj_C02_M30_10_InvestigateTheCrimeScene_Title	死囚区寻信仰		Investigate the crime scene	调查犯罪现场
+Obj_C02_M30_11_InterrogateRatcatcher_Title	死囚区寻信仰		Interrogate the Ratcatcher	审问捕鼠人
+Obj_C02_M30_02_ReturnToProcessing_Title	死囚区寻信仰		Return to Processing	返回收押区
+Obj_C02_M30_05_PowerTheDecoder_Title	死囚区寻信仰		Power the door	为门供电
+Mission_C02_M30_SearchTheChapel_Title	死囚区寻信仰		Finding Religion on Death Row	死囚区寻信仰
+Obj_C02_M30_01_EscapeTheHelipad_Title	死囚区寻信仰		Escape the helipad	逃离停机坪
+Obj_C02_M30_06_AccessTheChapel_Title	死囚区寻信仰		Access the Chapel	进入礼拜堂
+Obj_C02_M30_07_NavigateRatTunnels_Title	死囚区寻信仰		Find your way through the Rat tunnels	穿过老鼠地道
+Obj_C02_M30_08_BreakUpTheRatRally_Title	死囚区寻信仰		Break up the Rat rally	驱散老鼠集会
+Obj_C02_M30_09_EnterTheChapel_Title	死囚区寻信仰		Enter the Chapel	进入礼拜堂
+Obj_C02_M40_01_InvestigateBoltonsOffice_Title	惩罚从上头开始		Get to Bolton's office	前往博尔顿的办公室
+Obj_C02_M40_04_SearchBoltonsOffice_Title	惩罚从上头开始		Search Bolton's office	搜查博尔顿的办公室
+Obj_C02_M40_06_EscapeBoltonsOffice_Title	惩罚从上头开始		Escape with the drive copy	带着存储卡副本逃离
+Mission_C02_M40_InvestigateBolton_Title	惩罚从上头开始		Punishment Starts at the Top	惩罚从上头开始
+Obj_C02_M40_07_AnalyzeTheDrive_Title	惩罚从上头开始		Analyze the drive copy at Batcomputer	在蝙蝠电脑上分析存储卡副本
+Obj_C02_M40_05_RetrieveTheDrive_Title	惩罚从上头开始		Retrieve the copied drive	取回复制好的存储卡
+Obj_C02_M50_05_DefeatBolton_Title	暂缓处决		Defeat Bolton	击败博尔顿
+Mission_C02_M50_StopFalconesExecution_Title	暂缓处决		A Stay of Execution	暂缓处决
+Obj_C02_M50_01_BecomeMatches_Title	暂缓处决		Become Matches	扮成“火柴”
+Obj_C02_M50_02_ReturnToMatchesCell_Title	暂缓处决		Return to your cell	返回牢房
+Obj_C02_M50_03_AttendFightClub_Title	暂缓处决		Get to the Cage and stop Bolton	前往铁笼阻止博尔顿
+Obj_C02_M50_04_ReachFalcone_Title	暂缓处决		Reach Falcone	赶到法尔科内身边
+Mission_C03_M00_Solitary_Title	服刑：禁闭区		Doing Time	服刑
+Obj_C03_M00_01_SitTight_Title	服刑：禁闭区		Sit tight	耐心等待
+Obj_C03_M00_02_TalkToFalcone_Title	服刑：禁闭区		Talk to Falcone	与法尔科内交谈
+Mission_C03_M10_FalconesJob_Title	洗衣房差事		Laundry Errand	洗衣房差事
+Obj_C03_M10_01_TalkToChill_Title	洗衣房差事		Talk to Joe in the Commissary	在小卖部与乔交谈
+Obj_C03_M10_02_EnterCart_Title	洗衣房差事		Get into the laundry cart	钻进洗衣推车
+Obj_C03_M10_03_EnterTheGarden_Title	洗衣房差事		Get to Garden Control	前往花园控制室
+Obj_C03_M10_04_ExamineConsole_Title	洗衣房差事		Examine the security console	检查安保控制台
+Obj_C03_M10_05_EavesdropOnCrane_Title	洗衣房差事		Monitor Dr. Crane	监视克莱恩医生
+Obj_C03_M10_06_ExitByCart_Title	洗衣房差事		Head back to Gen Pop	返回普通囚区
+Obj_C03_M10_07_ReturnToCell_Title	洗衣房差事		Return to your cell	返回牢房
+Obj_C03_M10_04_LookOutWindow_Title	洗衣房差事		Look out the window	看向窗外
+Mission_C03_M20_InvestigateMissingPatients_Title	医生的暗影		The Doctor's Shadow	医生的暗影
+Obj_C03_M20_03_AccessGardens_Title	医生的暗影		Get to the Gardens	前往花园
+Obj_C03_M20_04_EnterArkhamWard_Title	医生的暗影		Enter Arkham Ward	进入阿卡姆病区
+Obj_C03_M20_06_EnlistDrQuinzel_Title	医生的暗影		Enlist Dr. Quinzel's cooperation	争取奎泽尔医生的配合
+Obj_C03_M20_01_BecomeBatman_Title	医生的暗影		Become Batman	变身蝙蝠侠
+Obj_C03_M20_02_GoToBatcomputer_Title	医生的暗影		Check in at Batcomputer	查看蝙蝠电脑
+Obj_C03_M20_05_LocateDrCrane_Title	医生的暗影		Find Dr. Crane	找到克莱恩医生
+Mission_C03_M30_AcquireBatclaw_Title	伸长手臂		Extending Your Reach	伸长手臂
+Obj_C03_M30_01_AccessTheGuardTower_Title	伸长手臂		Get to the Lookout Tower	前往瞭望塔
+Obj_C03_M30_03_EquipBatclaw_Title	伸长手臂		Equip the Batclaw	装备蝙蝠爪
+Obj_C03_M30_02_DisableTheAAGun_Title	伸长手臂		Disable the anti-aircraft gun	关闭防空炮
+Mission_C03_M40_RescueDrQuinzel_Title	精神危机		Psychiatric Distress	精神危机
+Obj_C03_M40_03_AccessDrQuinzelOffice_Title	精神危机		Return to Dr. Quinzel's office	返回奎泽尔医生的办公室
+Obj_C03_M40_01_EscapeTheGuardTower_Title	精神危机		Escape the tower	逃离塔楼
+Obj_C03_M40_02_ClearGlassHouse_Title	精神危机		Subdue the TYGER guards in the Conservatory	制服温室的TYGER守卫
+Obj_C03_M40_04_FreeDrQuinzel_Title	精神危机		Free Dr. Quinzel from house arrest	把奎泽尔医生从软禁中解救出来
+Obj_C03_M50_01_EscortDrQuinzel_Title	失踪的囚犯		Follow Dr. Quinzel	跟上奎泽尔医生
+Obj_C03_M50_02_SubdueSnipers_Title	失踪的囚犯		Avoid the snipers' line of fire	避开狙击手的射击线
+Obj_C03_M50_03_ClearStudy_Title	失踪的囚犯		Subdue the TYGER guards in the Antechamber	制服前厅的TYGER守卫
+Obj_C03_M50_04_LetQuinzelIn_Title	失踪的囚犯		Let in Dr. Quinzel	让奎泽尔医生进来
+Obj_C03_M50_05_InvestigateCraneOffice_Title	失踪的囚犯		Investigate Dr. Crane's office	调查克莱恩医生的办公室
+Obj_C03_M50_06_AccessCranesSecretLab_Title	失踪的囚犯		Enter Dr. Crane's secret laboratory	进入克莱恩医生的秘密实验室
+Obj_C03_M50_07_ConfrontCrane_Title	失踪的囚犯		Stop Dr. Crane	阻止克莱恩医生
+Mission_C03_M50_FindDrCrane_Title	失踪的囚犯		The Missing Prisoners	失踪的囚犯
+Obj_C03_M60_01_YouCantEscape_Title	我即复仇		You are the hunter	你是猎人
+Obj_C03_M60_03_YouCantSaveAnyone_Title	我即复仇		Monsters don't deserve to live	怪物不配活着
+Obj_C03_M60_02_EveryoneYouLoveDies_Title	我即复仇		Everyone you love dies	你爱的人都会死
+Obj_C03_M60_04_YouAreWorseThanTheyAre_Title	我即复仇		Justice is a concept	正义只是个概念
+Mission_C03_M60_ConfrontYourFears_Title	我即复仇		I Am Vengeance	我即复仇
+Obj_C03_M60_05_YouAreTheVillain_Title	我即复仇		Face your shadow	直面你的暗影
+Mission_C04_M00_InterrogateOtis_Title	归来的囚犯		The Prisoner Who Returned	归来的囚犯
+Obj_C04_M00_01_ReturnToBatcave_Title	归来的囚犯		Return to the Batcave	返回蝙蝠洞
+Obj_C04_M00_04_ReturnToCell_Title	归来的囚犯		Return to your cell	返回牢房
+Obj_C04_M00_07_EnlistFalconeInYard_Title	归来的囚犯		Enlist Falcone's help in the Yard	在放风场争取法尔科内的帮助
+Obj_C04_M00_05_SpeakWithGordon_Title	归来的囚犯		Speak with Commissioner Gordon	与戈登局长交谈
+Obj_C04_M00_06_EndureInterrogation_Title	归来的囚犯		Endure Interrogation	熬过审讯
+Obj_C04_M00_03_BecomeMatches_Title	归来的囚犯		Become Matches	扮成“火柴”
+Obj_C04_M00_09_TalkToOtisInSolitary_Title	归来的囚犯		Talk to Otis Flannegan in Solitary	在禁闭区与奥蒂斯·弗兰尼根交谈
+Obj_C04_M00_09_TalkToOtisInSolitary_Desc	归来的囚犯		Matches finds Otis in Solitary to get info on the Rat King	“火柴”在禁闭区找到奥蒂斯，打听鼠王的情报
+Obj_C04_M00_02_CheckInAtBatcomputer_Title	归来的囚犯		Check in at Batcomputer	查看蝙蝠电脑
+Obj_C04_M00_08_TalkToTurnerInCommissary_Title	归来的囚犯		Get earpiece from the Commissary	从小卖部取得耳机
+Mission_C04_M10_FindTheRatKingsLair_Title	寻找鼠王		Finding the Rat King	寻找鼠王
+Obj_C04_M10_01_ReturnToCell_Title	寻找鼠王		Return to your cell	返回牢房
+Obj_C04_M10_02_GetThroughHearing_Title	寻找鼠王		Get through the hearing	熬过听证会
+Obj_C04_M10_03_StopCraneFromDruggingYou_Title	寻找鼠王		Don't let Crane drug you	别让克莱恩给你下药
+Obj_C04_M10_04_FollowTheGuards_Title	寻找鼠王		Follow the guards to your cell	跟着守卫前往牢房
+Obj_C04_M10_05_EscapeTheGasChamber_Title	寻找鼠王		Escape the gas chamber	逃出毒气室
+Obj_C04_M10_06_FightBackToBatcrypt_Title	寻找鼠王		Fight your way back to the Batcave	杀回蝙蝠洞
+Obj_C04_M10_07_BecomeBatman_Title	寻找鼠王		Become Batman	变身蝙蝠侠
+Obj_C04_M10_08_GoToBatcomputer_Title	寻找鼠王		Check in at Batcomputer	查看蝙蝠电脑
+Mission_C04_M20_StopTheDayOfWrath_Title	愤怒之日		The Day of Wrath	愤怒之日
+Obj_C04_M20_01_TearDownTheStatue_Title	愤怒之日		Tear down the statue	拉倒雕像
+Obj_C04_M20_02_FindTheArk_Title	愤怒之日		Get to the Ark	前往方舟
+Obj_C04_M20_03_GetAboard_Title	愤怒之日		Board the Ark	登上方舟
+Obj_C04_M20_04_GetAboveTheDeck_Title	愤怒之日		Get above deck	登上甲板
+Obj_C04_M20_05_AccessTheRadioRoom_Title	愤怒之日		Access the Radio Room	进入无线电室
+Obj_C04_M20_06_PursueTheRatKing_Title	愤怒之日		Pursue the Rat King	追击鼠王
+Obj_C04_M20_07_ClearTheDecks_Title	愤怒之日		Clear the decks	肃清甲板
+Obj_C04_M20_08_StopTheBombs_Title	愤怒之日		Defuse explosives on foredeck	拆除前甲板的炸药
+Mission_C04_M30_BringDentToJustice_Title	正义的面孔		The Face of Justice	正义的面孔
+Obj_C04_M30_03_SaveDent_Title	正义的面孔		Save Harvey from himself	把哈维从他自己手中救出来
+Obj_C04_M30_01_FollowDent_Title	正义的面孔		Follow Harvey into the Forecastle	跟着哈维进入船首楼
+Obj_C04_M30_02_ConfrontDent_Title	正义的面孔		Confront Harvey	与哈维对质
+Mission_ALT_C04_M80_Epilogue_Title	尾声		Epilogue	尾声
+Obj_NEW_C04_M80_06_BringDickGraysonHome	尾声		Pick up the pieces	收拾残局
+Mission_C05_M60_Epilogue_Title	尾声		Epilogue	尾声
+Objective Header	其他		New Objective	新目标
+Obj_C00_Prologue_03_UseMolotov_Title	其他		Use Molotov cocktail to destroy Bat-Signal	用燃烧瓶摧毁蝙蝠信号灯
+Obj_C00_Prologue_04_ResistArrest_Title	其他		Resist arrest	拒捕
+Obj_C00_Prologue_05_SurrenderToGordon_Title	其他		Surrender to Commissioner Gordon	向戈登局长投降
+Obj_C00_Prologue_02_ReachTheBatsignal_Title	其他		Reach the Bat-Signal	到达蝙蝠信号灯
+GameplayTrailer - Crane in his Lab	其他		Interrogate Dr. Crane	审问克莱恩医生
+Obj_CR_N2_M00_01_GoToLoadingDock_Title	其他		Go to Loading Dock	前往装卸区
+Obj_CR_N2_M00_01_GoToLoadingDock_Desc	其他		Joe's dossier suggests the Loading Dock in Max Security, as an area to investigate for Contraband	乔的档案提到，可以到最高戒备区的装卸区调查违禁品
+Obj_CR_N2_M02_01_ReachPowerPlant_Title	其他		Go to Powerplant	前往发电厂
+Obj_CR_N2_M02_01_ReachPowerPlant_Desc	其他		Go to Powerplant description	前往发电厂的说明
+Obj_CR_N2_M03_01_EnterPowerPlant_Title	其他		Find a way into Powerplant	找到进入发电厂的路
+Obj_CR_N2_M03_01_EnterPowerPlant_Desc	其他		Find a way into Powerplant description	找到进入发电厂的路的说明
+Obj_CR_N2_M03_02_DefeatGoons_Title	其他		Defeat the smugglers	击败走私者
+Obj_CR_N2_M03_02_DefeatGoons_Desc	其他		Defeat the smugglers description	击败走私者的说明
+Obj_CR_N2_M03_03_OpenTheBox_Title	其他		Open the Transformer box	打开变压器箱
+Obj_CR_N2_M03_03_OpenTheBox_Desc	其他		Open the Transformer box description	打开变压器箱的说明
+Obj_CR_N2_M04_01_ReturnToJoe_Title	其他		Return the Contraband to Joe Chill	把违禁品交还给乔·齐尔
+Obj_CR_N2_M04_01_ReturnToJoe_Desc	其他		Return the Contraband to Joe Chill description	把违禁品交还给乔·齐尔的说明
+Obj_CR_N3_M00_03_FollowTheTrail_Title	其他		Follow the trail	追踪痕迹
+Obj_CR_N3_M00_03_FollowTheTrail_Desc	其他		Follow the trail desc	追踪痕迹的说明
+Obj_CR_N3_M00_02_InvestigateCellBlock_Title	其他		Investigate Cell Block	调查牢房区
+Obj_CR_N3_M00_02_InvestigateCellBlock_Desc	其他		Investigate the cells to find where the contraband was taken	调查牢房，找出违禁品被带去了哪里
+Obj_CR_N3_M00_03_GetToChapelAccess_Title	其他		Get to Chapel Access	前往礼拜堂入口
+Obj_CR_N3_M00_03_GetToChapelAccess_Desc	其他		Continue the investigation in Chapel Access	在礼拜堂入口继续调查
+Obj_CR_N3_M01_01_DefeatChapelAccessGuards_Title	其他		Defeat the guards	击败守卫
+Obj_CR_N3_M01_01_DefeatChapelAccessGuards_Desc	其他		Defeat the prison guards in chapel access	击败礼拜堂入口的狱警
+Obj_CR_N3_M01_02_InvestigateChapelAccess_Title	其他		Investigate Chapel Access	调查礼拜堂入口
+Obj_CR_N3_M01_02_InvestigateChapelAccess_Desc	其他		Investigate the room to pick up the trail	调查房间，重新找到线索
+Obj_CR_N3_M01_03_GetToTowerCorridor_Title	其他		Get to Tower Corridor	前往塔楼走廊
+Obj_CR_N3_M01_03_GetToTowerCorridor_Desc	其他		The trail leads to Tower Corridor, go there and investigate	痕迹通往塔楼走廊，去那里调查
+Obj_CR_N3_M01_04_InvestigateTowerCorridor_Title	其他		Investigate Tower Corridor	调查塔楼走廊
+Obj_CR_N3_M01_04_InvestigateTowerCorridor_Desc	其他		Pick up the trail of the contraband	找到违禁品的线索
+Obj_CR_N3_M01_05_RemoveBlockage_Title	其他		Remove blockage	清除障碍物
+Obj_CR_N3_M01_05_RemoveBlockage_Desc	其他		The trail leads to Tower Access but the way is blocked - find a way to remove it	痕迹通往塔楼入口，但路被堵住了——想办法清除障碍
+Obj_CR_N3_M01_06_GetToTowerAccess_Title	其他		Get to Tower Access	前往塔楼入口
+Obj_CR_N3_M01_06_GetToTowerAccess_Desc	其他		Get to Tower Access to see where the trail goes from there	前往塔楼入口，看看痕迹从那里通向何处
+Obj_CR_N3_M01_07_DefeatTowerAccessGuards_Title	其他		Defeat the guards	击败守卫
+Obj_CR_N3_M01_07_DefeatTowerAccessGuards_Desc	其他		Defeat the guards in Tower Access	击败塔楼入口的守卫
+Obj_CR_N3_M01_08_GetToHelipad_Title	其他		Get to the Helipad	前往停机坪
+Obj_CR_N3_M01_08_GetToHelipad_Desc	其他		Get to the helipad where the guards said the handoff happened	前往停机坪，守卫说交接就发生在那里
+Obj_CR_N3_M01_09_AccessHelipadTower_Title	其他		Access the helipad's tower	进入停机坪的塔楼
+Obj_CR_N3_M01_09_AccessHelipadTower_Desc	其他		Get into the tower to see where the contraband crashed	进入塔楼，查看违禁品坠落的地点
+Obj_CR_N3_M02_01_LocateContraband_Title	其他		Locate contraband	找到违禁品
+Obj_CR_N3_M02_01_LocateContraband_Desc	其他		Locate the landing site of the crashed contraband package	找到违禁品包裹的坠落地点
+Obj_CR_N3_M02_02_GlideToOuterWall_Title	其他		Glide to Outer Wall	滑翔到外墙
+Obj_CR_N3_M02_02_GlideToOuterWall_Desc	其他		Glide over to where the guards are retrieving the contraband	滑翔到守卫正在回收违禁品的地方
+Obj_CR_N3_M02_03_DefeatOuterWallGuards_Title	其他		Defeat the guards	击败守卫
+Obj_CR_N3_M02_03_DefeatOuterWallGuards_Desc	其他		Defeat the guards sent to retrieve the contraband	击败被派来回收违禁品的守卫
+Obj_CR_N3_M02_04_RetrieveContraband_Title	其他		Retrieve the contraband	取回违禁品
+Obj_CR_N3_M02_04_RetrieveContraband_Desc	其他		Retrieve the crashed contraband package	取回坠落的违禁品包裹
+Obj_CR_N3_M03_01_ReturnContrabandToCommissary_Title	其他		Return contraband	归还违禁品
+Obj_CR_N3_M03_01_ReturnContrabandToCommissary_Desc	其他		Return the recovered contraband to the commissary	把找回的违禁品送回小卖部
+ChapterTitle_N0	其他		Earlier that evening...	当晚早些时候……
+Obj_PJ_D3_M00_01_SpeakToBenTurner_Desc	其他		Objective Description	目标说明
+Obj_PJ_D3_M01_01_InvestigateTheRatsTurf_Desc	其他		Objective Description	目标说明
+Obj_PJ_D3_M02_01_FindOutThePassword_Desc	其他		Objective Description	目标说明
+Obj_PJ_D3_M02_02_EnterTheTunnels_Desc	其他		Objective Description	目标说明
+Obj_PJ_D3_M03_01_StopTheRatsInTheTunnels_Desc	其他		Objective Description	目标说明
+Obj_PJ_D3_M04_01_DefeatTheAttackers_Desc	其他		Objective Description	目标说明
+Obj_PJ_D3_M04_02_ReturnToBenTurner_Desc	其他		Objective Description	目标说明
+Obj_PJ_D3_M00_01_SpeakToBenTurner_Title	其他		Speak to Ben Turner	与本·特纳交谈
+Obj_PJ_D3_M01_01_InvestigateTheRatsTurf_Title	其他		Investigate the Rats' Turf in the Yard	调查老鼠在放风场的地盘
+Obj_PJ_D3_M02_01_FindOutThePassword_Title	其他		Find Out the Password	查出密码
+Obj_PJ_D3_M02_02_EnterTheTunnels_Title	其他		Enter the tunnels	进入地道
+Obj_PJ_D3_M03_01_StopTheRatsInTheTunnels_Title	其他		Stop the Rats in the tunnels	阻止地道里的老鼠
+Obj_PJ_D3_M04_01_DefeatTheAttackers_Title	其他		Defeat the Attackers	击败袭击者
+Obj_PJ_D3_M04_02_ReturnToBenTurner_Title	其他		Return to Ben Turner	返回找本·特纳
+Obj_PJ_D2_M00_01_CheckInWithBenTurner_Title	其他		Check in with Ben Turner	去见本·特纳
+Obj_PJ_D2_M01_01_GoToTheShowers_Title	其他		Go to the Showers	前往淋浴间
+Obj_PJ_D2_M01_02_StopTheAttackInTheShowers_Title	其他		Stop the Attack in the Showers	阻止淋浴间的袭击
+Obj_PJ_D2_M02_01_ReturnToBenTurner_Title	其他		Return to Ben Turner	返回找本·特纳
+Obj_CR_N4_M01_01_GoToGarden_Title	其他		Go to Garden	前往花园
+Obj_CR_N4_M01_01_GoToGarden_Desc	其他		Joe's dossier points towards the Garden area to investigate further...	乔的档案指向花园区域，值得进一步调查……
+Obj_CR_N4_M01_02_InvestigateBox_Title	其他		Investigate the Contraband Box	调查违禁品箱
+Obj_CR_N4_M01_02_InvestigateBox_Desc	其他		Investigate the Contraband Box description	调查违禁品箱的说明
+Obj_CR_N4_M02_01_RetrieveTheContraband_Title	其他		Retrieve the Contraband	取回违禁品
+Obj_CR_N4_M02_01_RetrieveTheContraband_Desc	其他		Retrieve the Contraband description	取回违禁品的说明
+Obj_PJ_D4_M01_01_GoToFightClub_Title	其他		Stop the Fight Club	阻止搏击俱乐部
+Obj_PJ_D4_M01_02_DefeatYourOpponents_Title	其他		Defeat Your Opponents	击败对手
+Obj_PJ_D4_M02_01_ReturnToBenTurner_Title	其他		Return to Ben Turner	返回找本·特纳
+Obj_CR_N4_M03_01_SurviveTheBridge_Title	其他		Survive the bridge	在桥上存活下来
+Obj_CR_N4_M03_01_SurviveTheBridge_Desc	其他		Survive the bridge description	在桥上存活下来的说明
+Obj_CR_N4_M03_02_DisableTheGenerators_Title	其他		Disable the generators	关闭发电机
+Obj_CR_N4_M03_02_DisableTheGenerators_Desc	其他		Disable the generators description	关闭发电机的说明
+Obj_CR_N4_M03_03_ReturnTheContraband_Title	其他		Return the contraband	归还违禁品
+Obj_CR_N4_M03_03_ReturnTheContraband_Desc	其他		Return the contraband description	归还违禁品的说明
+DogfoodingBuild_Thanks	其他		Thank you for dogfooding\nBatman: Arkham Shadow!	感谢参与内部测试\n“蝙蝠侠：阿卡姆之影”！
+ChapterTitle_Epilogue	其他		2 DAYS LATER	2天后
+TheEnd_Title	其他		The End	全剧终

@@ -1,0 +1,30 @@
+id	scene	speaker	en	zh
+N0_STR_DefaceMemorial_WHTNG_010	犯罪巷/N0_STR_DefaceMemorial	怀廷	Here's your memorial. Rich assholes. No one remembers us while we're alive!	这就是给你们的纪念碑。有钱的混蛋。我们活着的时候，可没人记得我们！
+N0_STR_DefaceMemorial_ALFRD_020	犯罪巷/N0_STR_DefaceMemorial	阿尔弗雷德	Wait—	等等——
+N0_STR_C_AlleyJunction_LockedGateSoftblock_BATMN_010	犯罪巷/N0_STR_C_AlleyJunction_LockedGateSoftblock	蝙蝠侠	Locked. Need to go around.	锁住了。得绕过去。
+N0_STR_RageRun_Exert_BATMN_030	沿途交战/N0_STR_RageRun_Exert	蝙蝠侠	Waste of time.	浪费时间。
+N0_STR_RageRun_NoMercy_BATMN_020	沿途交战/N0_STR_RageRun_NoMercy	蝙蝠侠	What you've done to my friends...to my city...	你们对我的朋友……对我的城市做的事……
+N0_STR_RageRun_NoMercy_BATMN_030	沿途交战/N0_STR_RageRun_NoMercy	蝙蝠侠	You don't deserve mercy.	你们不配得到怜悯。
+N0_STR_RageRun_Wave2Start_SBAST_010	沿途交战/N0_STR_RageRun_Wave2Start	塞巴斯蒂安	He's not human.	他不是人。
+N0_STR_RageRun_Wave3Start_MONTE_010	沿途交战/N0_STR_RageRun_Wave3Start	蒙特威尔第	He's gonna kill us!	他要杀了我们！
+N0_STR_RageRun_Wave3End_BATMN_010	沿途交战/N0_STR_RageRun_Wave3End	蝙蝠侠	You'll never take this city.	你们永远别想夺走这座城市。
+N0_STR_RageRun_Wave3End_BATMN_020	沿途交战/N0_STR_RageRun_Wave3End	蝙蝠侠	You'll never take my city.	你们永远别想夺走我的城市。
+N0_STR_RageRun_Wave4Start_SCARL_010	沿途交战/N0_STR_RageRun_Wave4Start	斯卡拉蒂	You can't stop us this way!	你这样是阻止不了我们的！
+N0_STR_RageRun_Wave4End_BATMN_010	沿途交战/N0_STR_RageRun_Wave4End	蝙蝠侠	You ruin everything.	你们把一切都毁了。
+N0_STR_RageRun_Wave5Start_BULRD_010	沿途交战/N0_STR_RageRun_Wave5Start	布拉德	I have a family.	我还有家人。
+N0_STR_RageRun_Wave5Start_BATMN_020	沿途交战/N0_STR_RageRun_Wave5Start	蝙蝠侠	They can't protect you.	他们保护不了你。
+N0_STR_RageRun_Wave5End_ALFRD_010	沿途交战/N0_STR_RageRun_Wave5End	阿尔弗雷德	The riots are worsening, sir. You must not fuel them.	暴乱越来越严重了，先生。您不能火上浇油。
+N0_STR_RageRun_Wave6Start_TELEM_010	沿途交战/N0_STR_RageRun_Wave6Start	泰勒曼	I won't break the law again!	我再也不犯法了！
+N0_STR_RageRun_Wave6Start_BATMN_020	沿途交战/N0_STR_RageRun_Wave6Start	蝙蝠侠	I know.	我知道。
+N0_STR_RageRun_Wave6End_ALFRD_010	沿途交战/N0_STR_RageRun_Wave6End	阿尔弗雷德	Punishment is not justice.	惩罚不是正义。
+N0_STR_RageRun_Wave6End_BATMN_020	沿途交战/N0_STR_RageRun_Wave6End	蝙蝠侠	If they harm Leslie and Harvey, punishment is all that's left.	如果他们伤害了莱丝莉和哈维，那就只剩下惩罚了。
+N0_STR_RageRun_RatsDown_ALFRD_010	沿途交战/N0_STR_RageRun_RatsDown	阿尔弗雷德	Master Bruce. Remember who you are.	布鲁斯少爷。记住您是谁。
+N0_STR_RageRun_RatsDown_BATMN_010	沿途交战/N0_STR_RageRun_RatsDown	蝙蝠侠	The Courthouse.	法院。
+N0_STR_RageRun_RatGiveUp_TELEM_010	沿途交战/N0_STR_RageRun_RatGiveUp	泰勒曼	I give up!	我投降！
+N0_STR_RageRun_CrookedCop1_BATMN_030	沿途交战/N0_STR_RageRun_CrookedCop1	蝙蝠侠	Too late!	太迟了！
+N0_STR_RageRun_FinalBarrier_BATMN_010	沿途交战/N0_STR_RageRun_FinalBarrier	蝙蝠侠	I'm putting this riot down.	我要平息这场暴乱。
+N0_CRT_FinalPredator_NumLeft_BATMN_010	法院/N0_CRT_FinalPredator_NumLeft	蝙蝠侠	One down.	解决一个。
+N0_CRT_FinalPredator_NumLeft_BATMN_020	法院/N0_CRT_FinalPredator_NumLeft	蝙蝠侠	One left.	还剩一个。
+N0_CRT_FinalPredator_NumLeft_BATMN_030	法院/N0_CRT_FinalPredator_NumLeft	蝙蝠侠	Two down.	解决两个。
+N0_CRT_FinalPredator_NumLeft_BATMN_040	法院/N0_CRT_FinalPredator_NumLeft	蝙蝠侠	Two left.	还剩两个。
+N0_Courthouse_ShrikeFall_BATMN_020	法院/N0_Courthouse_ShrikeFall	蝙蝠侠	No, no, no no no, no.	不，不，不不不，不。

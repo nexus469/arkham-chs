@@ -1,0 +1,356 @@
+id	scene	speaker	en	zh
+CH3_PENG_1Jammer_down_01	RADIO_SCAN/CH3_PENG_1Jammer_down	企鹅人	What's going on out there? One of the jammers' signal's disappeared!	外面怎么回事？有台干扰器的信号没了！
+CH3_PENG_1Jammer_down_02	RADIO_SCAN/CH3_PENG_1Jammer_down	企鹅人混混	Sorry, Mr. Cobblepot. I don't know.	抱歉，科波特先生。我不知道。
+CH3_PENG_1Jammer_down_03	RADIO_SCAN/CH3_PENG_1Jammer_down	企鹅人	Well find out! And while you're doin' it, make sure the other jammer's safe or I'll find you and I'll stick what's left of it up your....	那就去查啊！查的时候顺便把另一台干扰器看好，不然我会找到你，把剩下的零件塞进你的……
+CH3_Peng_to_thugs_01	RADIO_SCAN/CH3_Peng_to_thugs	企鹅人	Batman's done something to the jammers up top! Where are the rest of you idiots?	蝙蝠侠对上面的干扰器动了手脚！你们剩下的那帮蠢货在哪儿？
+CH3_Peng_to_thugs_04	RADIO_SCAN/CH3_Peng_to_thugs	企鹅人混混	We've only just managed to get below ground. We're at  the...	我们刚刚到地下。我们在……
+CH3_Peng_to_thugs_05	RADIO_SCAN/CH3_Peng_to_thugs	企鹅人	Just set it up wherever you are. Do it now! Batman's probably on his way down there! Understand?	不管你们在哪儿，就地架起来。马上！蝙蝠侠很可能已经往下面去了！听懂了吗？
+CH3_Peng_to_thugs_06	RADIO_SCAN/CH3_Peng_to_thugs	企鹅人混混	Yes, sir, Mister Cobblepot.	是，科波特先生。
+CH3_peng_to_thugs_and_BM_01	RADIO_SCAN/CH3_peng_to_thugs_and_BM	企鹅人	What the hell is happening down there? Hello? Is someone going to answer me?	下面到底怎么回事？喂？有没有人回我话？
+CH3_peng_to_thugs_and_BM_02	RADIO_SCAN/CH3_peng_to_thugs_and_BM	企鹅人	I give you one simple task: stick up a couple of freaking machines. And what? You couldn't even get that right?	我就给你们一件简单的差事：架几台破机器。结果呢？你们连这都干不好？
+CH3_peng_to_thugs_and_BM_03	RADIO_SCAN/CH3_peng_to_thugs_and_BM	企鹅人	I hope Batman broke every bone in your stupid bodies. I hope you are lying there, desperately trying to breathe through fractured ribs and punctured lungs. If you're not, you'd better summon up whatever strength you've got left and run, 'cause after I'm done with the Bat, you're all next!	但愿蝙蝠侠把你们这帮蠢货的骨头全打断了。但愿你们正躺在那儿，肋骨断了，肺也扎穿了，拼命想喘上一口气。要不是的话，你们最好使出剩下的力气赶紧跑，因为等我收拾完那只蝙蝠，下一个就轮到你们！
+CH3_Museum_entry_STREETS_A5_CH4_Museum_entry_PenguinDisrupt	MUSEUM_C1/CH3_Museum_entry	企鹅人	I don't think I want you breaking into my little home, Batman.	我可不想让你闯进我的小窝，蝙蝠侠。
+CH3_THUG_Knife_Intro_01	MUSEUM_C1/CH3_THUG_Knife_Intro	囚犯2	This is Penguin's turf you freak. I'm going to cut you up into tiny pieces for breaking into here.	这儿是企鹅人的地盘，你这怪胎。敢闯进来，我就把你剁成碎块。
+CH3_THUG_BEAT_COP_01	MUSEUM_C1/CH3_THUG_BEAT_COP	琼斯警官	I'm not talking!	我不会说的！
+CH3_THUG_BEAT_COP_02	MUSEUM_C1/CH3_THUG_BEAT_COP	囚犯5	We're not askin'. Penguin knows what you are! He just wants us to teach you a lesson.	我们没问你。企鹅人知道你是干什么的！他只是要我们教训教训你。
+CH3_THUG_BEAT_COP_03	MUSEUM_C1/CH3_THUG_BEAT_COP	琼斯警官	Go to hell! I said... I'm not tellin' you nothing.	去死吧！我说了……我什么都不会告诉你们。
+CH3_THUG_BEAT_COP_04	MUSEUM_C1/CH3_THUG_BEAT_COP	囚犯5	I hoped you'd say that. What say we start cutting you open? See if you're a pig on the inside too?	我就等你这句话。要不咱们把你切开瞧瞧？看看你里头是不是也是头猪？
+CH3_THUG_BEAT_COP_05	MUSEUM_C1/CH3_THUG_BEAT_COP	囚犯6	A pig's a pig. You're all the same to me. Look into my eye, piggy. I'm going to take this knife and slowly peel the skin off of your pig face.	猪就是猪。在我眼里你们都一个样。看着我的眼睛，小猪。我要拿这把刀，把你那张猪脸上的皮慢慢剥下来。
+CH3_THUG_BEAT_COP_06	MUSEUM_C1/CH3_THUG_BEAT_COP	囚犯6	Then I'm going to cut off your fingers, one by one.	然后我再把你的手指头一根一根切掉。
+CH3_THUG_BEAT_COP_07	MUSEUM_C1/CH3_THUG_BEAT_COP	琼斯警官	I'm not scared of you! Do your worst. The Penguin will kill you too when he's done.	我不怕你！有什么招都使出来吧。等企鹅人用完你们，也会把你们宰了。
+CH3_THUG_BEAT_COP_08	MUSEUM_C1/CH3_THUG_BEAT_COP	囚犯5	Don't talk crap! Why would he do that?	少放屁！他干吗要这么做？
+CH3_THUG_BEAT_COP_09	MUSEUM_C1/CH3_THUG_BEAT_COP	琼斯警官	He's got a record as long as my arm... He's responsible for 63 missing people and... He likes hurting people too much to stop.	他的案底比我胳膊还长……有63个失踪的人都跟他有关，而且……他太喜欢折磨人了，停不下来的。
+CH3_THUG_BEAT_COP_10	MUSEUM_C1/CH3_THUG_BEAT_COP	囚犯5	What's he talking about?	他在说什么？
+CH3_THUG_BEAT_COP_11	MUSEUM_C1/CH3_THUG_BEAT_COP	囚犯6	Don't listen to him. He's desperate. He knows he's gonna die.	别听他的。他急了。他知道自己死定了。
+CH3_POST_THUG_COP_01	MUSEUM_C1/CH3_POST_THUG_COP	蝙蝠侠	You're safe... for now.	你安全了……暂时。
+CH3_POST_THUG_COP_02	MUSEUM_C1/CH3_POST_THUG_COP	琼斯警官	Thank God!	感谢老天！
+CH3_POST_THUG_COP_03	MUSEUM_C1/CH3_POST_THUG_COP	蝙蝠侠	You may want to hold off on thanking Him until after you've answered my question. Who are you?	先别急着谢老天，等你回答完我的问题再说。你是谁？
+CH3_POST_THUG_COP_04	MUSEUM_C1/CH3_POST_THUG_COP	琼斯警官	Sorry, man. I'm a cop. Gordon sent us in here. I'm from the 13th Precinct, part of the strike team. Been in here since the beginning.	对不起，伙计。我是警察。戈登派我们进来的。我是第13分局的，突击队的一员。从一开始就在这里头了。
+CH3_POST_THUG_COP_05	MUSEUM_C1/CH3_POST_THUG_COP	蝙蝠侠	If Gordon sent you, you'll know the code?	既然是戈登派你来的，那你应该知道暗号？
+CH3_POST_THUG_COP_06	MUSEUM_C1/CH3_POST_THUG_COP	琼斯警官	Yeah, yeah! He said... Oh man, what was it?	知道，知道！他说……哎呀，是什么来着？
+CH3_POST_THUG_COP_07	MUSEUM_C1/CH3_POST_THUG_COP	蝙蝠侠	The code! Now!	暗号！快说！
+CH3_POST_THUG_COP_08	MUSEUM_C1/CH3_POST_THUG_COP	琼斯警官	"It's ""Sarah""! He said to tell you the code is ""Sarah""."	是“莎拉”！他说要告诉你，暗号是“莎拉”。
+CH3_POST_THUG_COP_09	MUSEUM_C1/CH3_POST_THUG_COP	蝙蝠侠	You're safe, officer!	你安全了，警官！
+CH3_POST_THUG_COP_10	MUSEUM_C1/CH3_POST_THUG_COP	琼斯警官	It's Jones, Batman. Elvis Jones.	我姓琼斯，蝙蝠侠。埃尔维斯·琼斯。
+CH3_POST_THUG_COP_11	MUSEUM_C1/CH3_POST_THUG_COP	蝙蝠侠	Gordon always said he planned on sending your team in.	戈登一直说，他打算派你们小队进来。
+CH3_POST_THUG_COP_12	MUSEUM_C1/CH3_POST_THUG_COP	琼斯警官	He wanted to know what was going on in here. I guess we found out. There were ten of us. Hopefully, there still are.	他想知道这里头出了什么事。这下我们算是知道了。我们原来有十个人。但愿现在还是。
+CH3_POST_THUG_COP_13	MUSEUM_C1/CH3_POST_THUG_COP	蝙蝠侠	I told Gordon it was too dangerous to send you in. Stay here. If the rest of your team is alive, I'll find them.	我跟戈登说过，派你们进来太危险。待在这儿。只要你队里其他人还活着，我就会找到他们。
+3_04/0	视频 3_04		Help... me!	救……救我！
+3_04/1	视频 3_04	企鹅人	I wouldn't do that if I was you.	换作是我，就不会那么干。
+3_04/2	视频 3_04	企鹅人	Show 'im what we've got.	给他看看咱们有什么家伙。
+3_04/3	视频 3_04	企鹅人	So, Batman, you 'ere for the cops? The Ice-man?	蝙蝠侠，你是冲那些警察来的？还是冲那个冰人？
+3_04/4	视频 3_04	企鹅人	Or me?	还是冲我来的？
+3_04/5	视频 3_04	蝙蝠侠	I was only here for Fries and the hostages. But now... I'm taking you down too.	我本来只是为了弗莱斯和人质。不过现在……我连你也一起收拾。
+3_04/6	视频 3_04	企鹅人	Aren't you scary?	哎哟，你好吓人啊。
+3_04/7	视频 3_04	蝙蝠侠	You're about to find out.	你马上就知道有多吓人了。
+3_04/8	视频 3_04	企鹅人	Am I really?	是吗？
+3_04/9	视频 3_04	企鹅人	Listen, I'm what you might call, a collector.	听着，我这个人，怎么说呢，算是个收藏家。
+3_04/10	视频 3_04	企鹅人	If someone wants it, I like to think... I've got it.	只要有人想要，我敢说……我就有。
+3_04/11	视频 3_04	企鹅人	And, if I don't have it, I'll get it.	我要是没有，也会弄到手。
+3_04/12	视频 3_04	企鹅人	So here's the thing. Back there, I've got a cabinet with your name on it, just waiting to be filled.	是这么回事。那后面有个柜子，写着你的名字，就等着往里面摆东西了。
+3_04/13	视频 3_04	企鹅人	And, as luck would have it, here you are, standing just where I want you.	真是走运，你自己送上门来了，正好站在我要你站的地方。
+3_04/14	视频 3_04	企鹅人	So, what do you think? Are you going to be a good boy and give up nicely?	怎么样？你要不要做个乖孩子，乖乖投降啊？
+3_04/15	视频 3_04	蝙蝠侠	You're not giving orders here anymore, Cobblepot.	这里已经轮不到你发号施令了，科波特。
+3_04/16	视频 3_04	企鹅人	I was hoping you'd say that.	我就等你这句话。
+3_04/17	视频 3_04	企鹅人	Look around you. This horrible bunch of psychopaths are all begging to join up with me, but unfortunately for them, I only take the best. And today,	看看你周围。这帮凶神恶煞的疯子，全都求着要跟我混，可惜啊，我只收最好的。而今天，
+3_04/18	视频 3_04	企鹅人	best means whoever can kill you.	谁能宰了你，谁就最好。
+CH3_MEET_THE_PENGUIN_19	CINEMATIC/CH3_MEET_THE_PENGUIN	企鹅人	Come on out, lads. It's initiation time!	都出来吧，伙计们。该办入会仪式了！
+CH3_MUSEUM_B1_PENGUIN_VENOM_HENCH_01	SEQUENCE/CH3_MUSEUM_B1_PENGUIN_VENOM_HENCH	企鹅人	You weren't supposed to do that, Batman.	你不该这么干的，蝙蝠侠。
+CH3_MUSEUM_B1_PENGUIN_VENOM_HENCH_02	SEQUENCE/CH3_MUSEUM_B1_PENGUIN_VENOM_HENCH	企鹅人	You're forcing me to bring out the big guns.	是你逼我动真格的。
+CH3_MUSEUM_B1_PENGUIN_VENOM_HENCH_04	SEQUENCE/CH3_MUSEUM_B1_PENGUIN_VENOM_HENCH	企鹅人	He doesn't look happy to see you, Batman. Good luck!	他见到你好像不太高兴，蝙蝠侠。祝你好运！
+CH3_BM_ALF_ORA_Catchup_03	MUSEUM_B1/CH3_BM_ALF_ORA_Catchup	蝙蝠侠	I found Penguin.	我找到企鹅人了。
+CH3_BM_ALF_ORA_Catchup_04	MUSEUM_B1/CH3_BM_ALF_ORA_Catchup	阿尔弗雷德	And Mister Freeze? Have you located the cure yet?	那急冻人呢？您找到解药了吗？
+CH3_BM_ALF_ORA_Catchup_05	MUSEUM_B1/CH3_BM_ALF_ORA_Catchup	蝙蝠侠	Not yet. The situation is worse than I thought. Penguin has a supply of the TITAN formula.	还没有。情况比我想的更糟。企鹅人手里有一批泰坦药剂。
+CH3_BM_ALF_ORA_Catchup_06	MUSEUM_B1/CH3_BM_ALF_ORA_Catchup	神谕	He's got what? How'd he get TITAN off Arkham Island? What's going on here? Your suit's bio readings are spiking.	他有什么？他怎么把泰坦弄出阿卡姆岛的？到底怎么回事？你战衣上的生理读数在飙升。
+CH3_BM_ALF_ORA_Catchup_07	MUSEUM_B1/CH3_BM_ALF_ORA_Catchup	蝙蝠侠	Nice of you to join us, Oracle. Alfred, bring Barbara up to speed.	你来得正好，神谕。阿尔弗雷德，把情况给芭芭拉说一下。
+CH3_BM_ALF_ORA_Catchup_08	MUSEUM_B1/CH3_BM_ALF_ORA_Catchup	阿尔弗雷德	Of course.	遵命。
+CH3_BM_ALF_ORA_Catchup_09	MUSEUM_B1/CH3_BM_ALF_ORA_Catchup	神谕	But...	可是……
+CH3_BM_ALF_ORA_Catchup_10	MUSEUM_B1/CH3_BM_ALF_ORA_Catchup	蝙蝠侠	I'll be in touch.	回头联系。
+CH3_MUSEUM_B2_PENGUIN_ICE_01	SEQUENCE/CH3_Museum_B2_penguin_ice	企鹅人	Stay where I can see you, Batman.	待在我看得见的地方，蝙蝠侠。
+CH3_MUSEUM_B2_PENGUIN_ICE_02	SEQUENCE/CH3_Museum_B2_penguin_ice	企鹅人	You wouldn't believe the fight the old snow man put up. Still, I got what I wanted. That's all that matters.	你想不到那个老雪人反抗得有多凶。不过，我还是拿到了想要的东西。这才是最要紧的。
+CH3_MUSEUM_B2_PENGUIN_ICE_04	SEQUENCE/CH3_Museum_B2_penguin_ice	企鹅人	Hold still, boy!	站着别动，小子！
+CH3_MUSEUM_B2_PENGUIN_ICE_06	SEQUENCE/CH3_Museum_B2_penguin_ice	福雷斯特警官	No...No...No..	不……不……不……
+CH3_MUSEUM_B2_PENGUIN_ICE_07	SEQUENCE/CH3_Museum_B2_penguin_ice	企鹅人	When you're done in here, feel free to join me in the Iceberg Lounge so I can kick your arse again.	等你忙完这边，欢迎来冰山俱乐部找我，好让我再踢烂你的屁股。
+CH3_MUSEUM_B2_PENGUIN_ICE_08	SEQUENCE/CH3_Museum_B2_penguin_ice	企鹅人	Enjoy the copsicle!	好好享用这根条子冰棍吧！
+CH3_Penguin_Shark_01	MUSEUM_B2/CH3_Penguin_Shark	企鹅人	Sorry, Batman. Did I forget to mention my little friend down there?	不好意思，蝙蝠侠。我是不是忘了提下面我那位小朋友？
+CH3_Penguin_Shark_02	MUSEUM_B2/CH3_Penguin_Shark	企鹅人	Meet Tiny. Who'da thought a big fish could be so useful? Not me, that's for sure.	来见见小不点。谁能想到一条大鱼会这么有用？反正我是没想到。
+CH3_Penguin_Shark_03	MUSEUM_B2/CH3_Penguin_Shark	企鹅人	He's like a mobile garbage truck. Whatever I drop in that tank, just... vanishes. Poof. Problem gone.	他就像辆会走的垃圾车。我往水池里扔什么，什么就……不见了。噗。问题没了。
+CH3_MUSEUM_B2_CH3_HOST1_POST_RESCUE_01	SEQUENCE/CH3_MUSEUM_B2_CH3_HOST1_POST_RESCUE	蝙蝠侠	Hold on!	撑住！
+CH3_MUSEUM_B2_CH3_HOST1_POST_RESCUE_02	SEQUENCE/CH3_MUSEUM_B2_CH3_HOST1_POST_RESCUE	蝙蝠侠	You should be safe here.	你在这儿应该很安全。
+CH3_MUSEUM_B2_CH3_HOST1_POST_RESCUE_03	SEQUENCE/CH3_MUSEUM_B2_CH3_HOST1_POST_RESCUE	福雷斯特警官	Th-thank... you.	谢……谢谢……你。
+CH3_MUSEUM_B2_CH3_HOST1_POST_RESCUE_04	SEQUENCE/CH3_MUSEUM_B2_CH3_HOST1_POST_RESCUE	蝙蝠侠	Are you from the 13th Precinct? Where's the rest of your team?	你是第13分局的吗？你队里其他人呢？
+CH3_MUSEUM_B2_CH3_HOST1_POST_RESCUE_05	SEQUENCE/CH3_MUSEUM_B2_CH3_HOST1_POST_RESCUE	福雷斯特警官	There... two more guys in this room. Penguin froze 'em up, then went after me. I ran and... Well I guess you saw what happened.	这屋里……还有两个弟兄。企鹅人把他们冻上，然后就来追我。我跑了，然后……后来的事，你大概也看见了。
+CH3_MUSEUM_B2_CH3_HOST1_POST_RESCUE_06	SEQUENCE/CH3_MUSEUM_B2_CH3_HOST1_POST_RESCUE	蝙蝠侠	I'll get them. You wait here and try to warm up.	我去救他们。你在这儿等着，想办法暖和暖和。
+CH3_Host2_Resc_01	MUSEUM_B2/CH3_Host2_Resc	惠特曼警官	So...cold. Where did P...penguin get that gun?	好……冷。企……企鹅人从哪儿弄来的那把枪？
+CH3_Host2_Resc_02	MUSEUM_B2/CH3_Host2_Resc	蝙蝠侠	He stole it from Mister Freeze. I'm getting it back.	从急冻人那儿偷的。我正要拿回来。
+CH3_Host2and3_Resc_BM_01	MUSEUM_B2/CH3_Host2and3_Resc_BM	蝙蝠侠	Stay here for now.	先待在这儿。
+CH3_Host2and3_Resc_BM_02	MUSEUM_B2/CH3_Host2and3_Resc_BM	斯特里克兰警官	No... pr... problem, sir.	没……没……没问题，长官。
+CH3_Host2and3_Resc_BM_03	MUSEUM_B2/CH3_Host2and3_Resc_BM	斯特里克兰警官	There are... more of us.	我们……还有别人。
+CH3_Host2and3_Resc_BM_04	MUSEUM_B2/CH3_Host2and3_Resc_BM	蝙蝠侠	If they're still alive, I'll find them.	只要他们还活着，我就会找到他们。
+CH3_Penguin_tort_01	MUSEUM_B2/CH3_Penguin_tort	企鹅人	Hello, Batman. Can you hear me? 'Course you can.	你好，蝙蝠侠。你听得见吗？当然听得见。
+CH3_Penguin_tort_02	MUSEUM_B2/CH3_Penguin_tort	企鹅人	Thought you'd like a little entertainment to go along with the ice skating.	我想着，你一边溜冰，一边得来点娱乐节目。
+CH3_Penguin_tort_03	MUSEUM_B2/CH3_Penguin_tort	企鹅人	Tell him your name, son.	把你的名字告诉他，小子。
+CH3_Penguin_tort_04	MUSEUM_B2/CH3_Penguin_tort	丹宁警官	Yeah? Screw you!	是吗？去你的！
+CH3_Penguin_tort_05	MUSEUM_B2/CH3_Penguin_tort	企鹅人	This piggy's still got some life in 'im. Good. Let's hear him squeal.	这头小猪还挺有精神。很好。来听听他怎么嚎。
+CH3_Penguin_tort_07	MUSEUM_B2/CH3_Penguin_tort	企鹅人	What you're hearing is the sound of an undercover cop having his fingers frozen to sub-zero temperatures. Now, I wonder what would happen if I take this hammer and.....	你现在听到的，是一个卧底警察的手指头被冻到零下的声音。那么，我很好奇，要是我拿起这把锤子，然后……
+CH3_Penguin_tort_10	MUSEUM_B2/CH3_Penguin_tort	企鹅人	Well, what do you know? His whole bloody hand explodes.	哟，你猜怎么着？他整只该死的手都碎了。
+CH3_MUSEUM_C2_ICE_LIEUTENANT_01	SEQUENCE/CH3_Museum_C2_Ice_Lieutenant	阿布拉莫维奇2	I shall slice you into pieces, American.	我要把你切成碎片，美国佬。
+CH3_MUSEUM_C2_ICE_LIEUTENANT_02	SEQUENCE/CH3_Museum_C2_Ice_Lieutenant	阿布拉莫维奇2	Then, I shall cut you some more.	然后，我再切你几刀。
+3_05/0	视频 3_05	蝙蝠侠	Joker's cure. Where is it?	给小丑的解药。在哪儿？
+3_05/1	视频 3_05	急冻人	Forget the clown. I want Cobblepot. He has my suit. My weapons. I'll end him for what he's done to me.	别管那个小丑。我要科波特。他拿了我的战甲，还有我的武器。他这样对我，我要了结他。
+3_05/2	视频 3_05	蝙蝠侠	Penguin's mine. You need to stay focused on that cure or innocent people will die.	企鹅人交给我。你得专心弄解药，不然会有无辜的人送命。
+3_05/3	视频 3_05	急冻人	You don't understand. I cannot complete my work without it. I must have it. Everything depends on it. Everything.	你不明白。没有战甲，我就完不成工作。我必须拿回来。一切都指望它。一切。
+3_05/4	视频 3_05	蝙蝠侠	Penguin is protecting himself with your ice gun. How do I get past it?	企鹅人在用你的冰枪防身。我怎么才能突破？
+3_05/5	视频 3_05	急冻人	Do I look like a fool? Why would I tell you that?	你当我是傻瓜吗？我为什么要告诉你？
+3_05/6	视频 3_05	蝙蝠侠	Because if I can't get past it, I won't help you get your suit. Think about it, Victor. You don't look well. If you're gone, what will happen to Nora?	因为我要是突破不了，就没法帮你拿回战甲。好好想想，维克托。你看着不太好。你要是没了，诺拉怎么办？
+3_05/7	视频 3_05	急冻人	Leave my wife out of this, Batman. Don't let this situation fool you. We are not friends.	别把我妻子扯进来，蝙蝠侠。别因为眼下的处境就误会了。我们不是朋友。
+3_05/8	视频 3_05	急冻人	No!	不要！
+3_05/9	视频 3_05	蝙蝠侠	Today is not a good day to push me, Victor.	今天你最好别惹我，维克托。
+3_05/10	视频 3_05	急冻人	Stop!	住手！
+3_05/11	视频 3_05	急冻人	There's a security override chip I built into the suit to stop anyone using my weapons against me.	我在战甲里装了一枚安全覆写芯片，防止有人用我的武器来对付我。
+3_05/12	视频 3_05	蝙蝠侠	How did that work out for you?	那效果如何啊？
+3_05/13	视频 3_05	急冻人	Why don't you go get the security override and figure out a way to stop him yourself.	你干吗不去把安全覆写芯片拿来，自己想办法对付他？
+3_05/14	视频 3_05	蝙蝠侠	It's been a pleasure, Victor.	跟你谈话真愉快，维克托。
+3_05/15	视频 3_05	蝙蝠侠	Keep thinking about that cure. I'll get you your suit back.	接着想解药的事。我会把战甲给你拿回来的。
+CH3_Intro_01	MUSEUM_A1/CH3_Intro	囚犯6	No worries, Mr. Cobblepot. We've got it covered. Freeze's suit is in the case. I'm looking at it now.	不用担心，科波特先生。我们都安排好了。急冻人的战甲在柜子里。我正看着呢。
+CH3_Intro_02	MUSEUM_A1/CH3_Intro	企鹅人	You better, son. Batman's on the way and the last time I saw him, he didn't look very happy.	最好是这样，小子。蝙蝠侠正往那儿赶，上次我见到他，他可不大高兴。
+CH3_Intro_03	MUSEUM_A1/CH3_Intro	囚犯6	He's not getting past me and the boys, sir. The suit is safe.	他过不了我和弟兄们这一关，先生。战甲很安全。
+CH3_Intro_04	MUSEUM_A1/CH3_Intro	企鹅人	Tell the boys there's an extra hundred grand in it for whoever brings him in alive.	告诉弟兄们，谁把他活着抓来，再赏十万块。
+CH3_Intro_05	MUSEUM_A1/CH3_Intro	囚犯6	Very generous, sir. Consider it done.	您真大方，先生。包在我们身上。
+CH3_Radio_to_crew_01	MUSEUM_A1/CH3_Radio_to_crew	囚犯6	Listen up! Penguin wants the Bat brought in alive. There's fifty grand in it for the one who does it.	听好了！企鹅人要活捉那只蝙蝠。谁办成了，就赏五万块。
+CH3_Radio_to_crew_02	MUSEUM_A1/CH3_Radio_to_crew	囚犯7	You may as well pay me now. He's mine.	你不如现在就把钱给我得了。他是我的。
+CH3_Radio_to_crew_03	MUSEUM_A1/CH3_Radio_to_crew	囚犯8	Not if I spot him first. I can almost taste it.	先看见他的要是我，那可就没你的份了。我都快尝到甜头了。
+CH3_Radio_to_crew_04	MUSEUM_A1/CH3_Radio_to_crew	囚犯6	None of you will get paid if he gets past. Understand? Protect the suit and cover the doors.	要是放他过去，你们谁也拿不到钱。懂吗？看好战甲，守住门。
+CH3_thug7_to_freezesuit_01	MUSEUM_A1/CH3_thug7_to_freezesuit	囚犯7	Is this what Batman's coming for?	蝙蝠侠就是冲这个来的？
+CH3_thug7_to_freezesuit_02	MUSEUM_A1/CH3_thug7_to_freezesuit	囚犯1	Who knows. If it is, he ain't getting it.	谁知道。就算是，他也别想拿走。
+CH3_thug7_to_freezesuit_03	MUSEUM_A1/CH3_thug7_to_freezesuit	囚犯7	Maybe one of us should put the suit on.	要不咱们谁把这战甲穿上吧。
+CH3_thug7_to_freezesuit_04	MUSEUM_A1/CH3_thug7_to_freezesuit	囚犯1	What?	什么？
+CH3_thug7_to_freezesuit_05	MUSEUM_A1/CH3_thug7_to_freezesuit	囚犯7	"Yeah, think about it.""Freeze, Batman. I am a man in a refrigerator. Do you want ice with that?"""	对啊，你想想。“冻住别动，蝙蝠侠。我是冰箱里的男人。要不要加点冰啊？”
+CH3_thug7_to_freezesuit_07	MUSEUM_A1/CH3_thug7_to_freezesuit	囚犯7	It's a plan, right?	这也算个计划吧？
+CH3_thug7_to_freezesuit_08	MUSEUM_A1/CH3_thug7_to_freezesuit	囚犯1	Yeah, a stupid one. Look at it. It's massive. How do you get in it? Does it come with instructions?	算，算个蠢计划。你看看它。大得要命。怎么钻进去啊？有说明书吗？
+CH3_thug7_to_freezesuit_09	MUSEUM_A1/CH3_thug7_to_freezesuit	囚犯7	How hard can it be? We're both smart.	能有多难？咱俩都是聪明人。
+CH3_Thug_torment_hostage_01	MUSEUM_A1/CH3_Thug_torment_hostage	囚犯6	Listen to me, pig. The only reason you're still alive is so Batman has someone to come and save.	听好了，条子。你还活着，只是为了让蝙蝠侠有个人可救。
+CH3_Thug_torment_hostage_02	MUSEUM_A1/CH3_Thug_torment_hostage	囚犯8	Yeah, and when he does, I'm going to blow his pointy head off. Then I'm going to have some fun with you.	没错，等他来了，我就把他那颗尖脑袋轰掉。然后再拿你找点乐子。
+CH3_Thug_torment_hostage_03	MUSEUM_A1/CH3_Thug_torment_hostage	米勒警官	Batman's gonna wipe the floor with you punks.	蝙蝠侠会把你们这帮小混混打得满地找牙。
+CH3_Thug_torment_hostage_04	MUSEUM_A1/CH3_Thug_torment_hostage	囚犯6	Like hell he is. Cobblepot only hires the best. We're not like the other punks in this place. We are professionals.	做梦。科波特只雇最好的。我们跟这儿别的小混混不一样。我们是专业的。
+CH3_Thug_torment_hostage_05	MUSEUM_A1/CH3_Thug_torment_hostage	米勒警官	From where I'm sitting, you look exactly the same.	从我这儿看，你们都一个样。
+CH3_MUSEUM_A1_GUARD_SAVED_01	SEQUENCE/CH3_Museum_A1_Guard_Saved	米勒警官	I saw you clear the room. Awesome work, man! The name's Tom. Tom Miller.	我看见你把屋子清干净了。真厉害，伙计！我叫汤姆。汤姆·米勒。
+CH3_MUSEUM_A1_GUARD_SAVED_02	SEQUENCE/CH3_Museum_A1_Guard_Saved	蝙蝠侠	You're part of Gordon's strike team. I've seen your file.	你是戈登突击队的人。我看过你的档案。
+CH3_MUSEUM_A1_GUARD_SAVED_03	SEQUENCE/CH3_Museum_A1_Guard_Saved	米勒警官	You have? I mean, yes, sir. Cobblepot's turned this place into a fortress. Someone ratted us out. Me and the boys got grabbed, brought here, and beaten the crap out of.	你看过？我是说，是，长官。科波特把这地方变成了堡垒。有人出卖了我们。我和弟兄们被抓到这儿，狠狠挨了一顿揍。
+CH3_MUSEUM_A1_GUARD_SAVED_04	SEQUENCE/CH3_Museum_A1_Guard_Saved	蝙蝠侠	You're safe now. There are just 2 more of you unaccounted for.	你们现在安全了。你们还有2个人下落不明。
+CH3_MUSEUM_A1_GUARD_SAVED_05	SEQUENCE/CH3_Museum_A1_Guard_Saved	米勒警官	Have you tried the Iceberg Lounge? Cobblepot liked to take us in there to beat us up some more. If we're lucky, that's where they are.	你去冰山俱乐部看过吗？科波特喜欢把我们带到那儿，再揍上几顿。咱们运气好的话，他们就在那儿。
+CH3_post_rescue_01	MUSEUM_A1/CH3_post_rescue	米勒警官	OK, listen up. In case you didn't notice, Batman just saved our asses. From this point on, we own this room. No one in or out.	好了，都听着。你们可能没注意到，刚才是蝙蝠侠救了咱们的命。从现在起，这间屋子归咱们管。谁也不许进出。
+CH3_post_rescue_02	MUSEUM_A1/CH3_post_rescue	桑切斯警官	What about the little bastard that did this to us? I want payback.	那把咱们害成这样的小混蛋怎么办？我要报仇。
+CH3_post_rescue_03	MUSEUM_A1/CH3_post_rescue	米勒警官	You'll get it. We grab guns, hole up here till Batman finds the rest of the squad and then we'll get our payback on Mr. Cobblepot. Michaels! Grab a firearm and start a patrol.	会让你报的。咱们先拿枪，守在这儿，等蝙蝠侠找到队里其他人，再去找科波特先生算账。迈克尔斯！拿把枪，开始巡逻。
+CH3_post_rescue_04	MUSEUM_A1/CH3_post_rescue	迈克尔斯警官	No problem.	没问题。
+CH3_post_rescue_05	MUSEUM_A1/CH3_post_rescue	米勒警官	Sanchez, cover the main entrance. Let's make it out of here in one piece, OK?	桑切斯，守住正门。咱们要完完整整地出去，好吗？
+CH3_post_rescue_06	MUSEUM_A1/CH3_post_rescue	桑切斯警官	I see one of those sons of bitches and they are dead.	只要让我看见一个，那帮混蛋就死定了。
+CH3_post_rescue_07	MUSEUM_A1/CH3_post_rescue	米勒警官	We do this by the book, guys. It's what Gordon would want. We're better than these people.	咱们得按规矩来，伙计们。戈登也会这么要求的。咱们跟这帮人不一样。
+CH3_Cop_C4_door_conv_01	MUSEUM_A1/CH3_Cop_C4_door_conv	桑切斯警官	I want a piece of the Penguin when you catch him. Promise me.	你抓到企鹅人的时候，让我也揍他几下。答应我。
+CH3_Cop_C4_door_conv_02	MUSEUM_A1/CH3_Cop_C4_door_conv	蝙蝠侠	Concentrate on keeping him out of here. He's a dangerous man. You're emotional, you'll make mistakes. Leave him to me.	专心守好这儿，别让他进来。他很危险。你太激动，会出错的。把他交给我。
+CH3_Cop_C5_bridge_conv_01	MUSEUM_A1/CH3_Cop_C5_bridge_conv	米勒警官	We've got this room under control. Do you know who else survived? Did you find a guy called Jones?	这间屋子已经在我们手里了。你知道还有谁活着吗？你有没有找到一个叫琼斯的？
+CH3_Cop_C5_bridge_conv_02	MUSEUM_A1/CH3_Cop_C5_bridge_conv	蝙蝠侠	Yeah, he said his name was Elvis. He was being attacked by Penguin's crew. He's safe.	找到了，他说他叫埃尔维斯。企鹅人的手下当时正在打他。他没事了。
+CH3_Cop_C5_bridge_conv_03	MUSEUM_A1/CH3_Cop_C5_bridge_conv	米勒警官	Thank God. Me and him have been partners for 5 years. Man, I love that ugly son of a bitch.	谢天谢地。我跟他搭档五年了。天哪，我可太爱那个丑八怪了。
+CH3_Cop_C5_bridge_conv_04	MUSEUM_A1/CH3_Cop_C5_bridge_conv	蝙蝠侠	He's in the museum entrance hall. Once I've found everyone, you can all make your way back there.	他在博物馆的入口大厅。等我把人都找齐，你们就可以一起回那儿去。
+CH3_Cop_C6_C5_callchat_01	MUSEUM_A1/CH3_Cop_C6_C5_callchat	迈克尔斯警官	It's clear down here, boss!	下面没人，头儿！
+CH3_Cop_C6_C5_callchat_01-2	MUSEUM_A1/CH3_Cop_C6_C5_callchat	迈克尔斯警官	Clear!	安全！
+CH3_Cop_C6_C5_callchat_02	MUSEUM_A1/CH3_Cop_C6_C5_callchat	米勒警官	Good job, Michaels. Keep checking. I don't trust this place.	干得好，迈克尔斯。接着查。我信不过这地方。
+CH3_Cop_C6_C5_callchat_02-2	MUSEUM_A1/CH3_Cop_C6_C5_callchat	米勒警官	Keep it up. We may just get out of here alive.	就这么干。没准咱们真能活着出去。
+CH3_Cop_C6_Patrol_conv_01	MUSEUM_A1/CH3_Cop_C6_Patrol_conv	迈克尔斯警官	How the hell did Cobblepot get this stuff?	科波特到底是怎么弄到这些东西的？
+CH3_Cop_C6_Patrol_conv_02	MUSEUM_A1/CH3_Cop_C6_Patrol_conv	蝙蝠侠	I don't know, but I am gonna find out.	我不知道，但我会查清楚。
+CH3_Cop_C6_Patrol_conv_03	MUSEUM_A1/CH3_Cop_C6_Patrol_conv	迈克尔斯警官	Good. It's bad enough when these low-life bitches get this crap out on the streets of Gotham. In here, it's like a freakin' war is brewing.	很好。这种东西流到哥谭街头，落到那帮人渣手里，就已经够糟了。在这里头，简直像他妈要打仗。
+CH3_MUSEUM_A1_BM_FREEZESUIT_01	SEQUENCE/CH3_Museum_A1_BM_Freezesuit	米勒警官	So that's the famous Freeze suit.	原来这就是大名鼎鼎的急冻人战甲。
+CH3_MUSEUM_A1_BM_FREEZESUIT_02	SEQUENCE/CH3_Museum_A1_BM_Freezesuit	蝙蝠侠	Unfortunately.	很遗憾，是的。
+CH3_MUSEUM_A1_BM_FREEZESUIT_03	SEQUENCE/CH3_Museum_A1_BM_Freezesuit	米勒警官	What are you doing?	你在干什么？
+CH3_MUSEUM_A1_BM_FREEZESUIT_04	SEQUENCE/CH3_Museum_A1_BM_Freezesuit	蝙蝠侠	When I leave here, wait 10 minutes, then get this over to Freeze. He won't be dangerous.	等我离开，过10分钟，就把这个给急冻人送去。他不会伤人的。
+CH3_MUSEUM_A1_BM_FREEZESUIT_05	SEQUENCE/CH3_Museum_A1_BM_Freezesuit	米勒警官	No problem, Batman.	没问题，蝙蝠侠。
+CH3_PENG_first_enter_01	MUSEUM_S1/CH3_PENG_first_enter	企鹅人	Hello, Batman! I know it's you! What is it? Finally grown a pair and come to find me?	你好啊，蝙蝠侠！我知道是你！怎么？终于有种来找我了？
+CH3_PENG_first_enter_02	MUSEUM_S1/CH3_PENG_first_enter	企鹅人	Well, good luck!	那就祝你好运吧！
+CH3_BOSS_PENG_rocketKILL_01	MUSEUM_S1/CH3_BOSS_PENG_rocketKILL	企鹅人	No! What the hell have you done!?	不！你他妈干了什么？！
+A1_BodyArmor_1	MUSEUM_EXHIBIT/A1_BodyArmor	企鹅人	How good is this stuff? Stops a nine mil' at close range and keeps you warm in the cold.	这东西有多好？近距离能挡住九毫米子弹，天冷的时候还能保暖。
+A1_Freeze_suit_01	MUSEUM_EXHIBIT/A1_Freeze_suit	企鹅人	You are looking at the world's most advanced refrigerator. Stick a sickly scientist inside it and you've got yourself Mister Icebox himself.	你眼前的，是世界上最先进的冰箱。往里头塞个病恹恹的科学家，就成了冰箱先生本人。
+A1_Goggles_1	MUSEUM_EXHIBIT/A1_Goggles	企鹅人	Check out these little beauties. State of the art military hardware means no one will be able to hide in the shadows.	瞧瞧这些小宝贝。最先进的军用装备，有了它，谁也别想躲在暗处。
+A1_Grenades_1	MUSEUM_EXHIBIT/A1_Grenades	企鹅人	Use these grenades to flush out all the dirty little vermin that likes to hide in dark corners.	用这些手榴弹，把爱躲在黑角落里的脏东西，全都赶出来。
+A1_Jammers_1	MUSEUM_EXHIBIT/A1_Jammers	企鹅人	Interference generators. At the flick of a switch, turns even the most technologically prepared attacker into a caveman feeling their way in the dark.	干扰发生器。开关一拨，哪怕来的人装备再先进，也得变成在黑暗里乱摸的原始人。
+A1_MGuns_1	MUSEUM_EXHIBIT/A1_MGuns	企鹅人	Who doesn't like machine guns. These little beauties fire over 100 rounds a minute and even better, are so inaccurate, you don't even need to try. Just pulling the trigger means someone in the room will be lying in a pool of blood and tears.	谁会不喜欢机枪呢？这些小宝贝一分钟能打100多发，更妙的是，它们一点准头都没有，你压根不用瞄。只要扣下扳机，屋里就准有人倒在血泊和眼泪里。
+A1_Mines_1	MUSEUM_EXHIBIT/A1_Mines	企鹅人	Now, when you really want to surprise the sneaky little bitch that's hunting you down, use these. Nothing yells surprise like a pound or two of C4 blowing your legs off when you least expect it.	要是有个鬼鬼祟祟的小贱人在追杀你，你又真想给他个惊喜，就用这些。冷不丁地，一两磅C4把你两条腿炸飞，还有什么比这更惊喜的？
+A1_Rockets_1	MUSEUM_EXHIBIT/A1_Rockets	企鹅人	Take a little look at this lovely piece of kit. Pull the trigger and smile as three and a half pounds of explosives hurtles towards the sneaky little runt who thought he could get away from me.	来看看这件漂亮家伙。扣下扳机，然后笑着看三磅半的炸药飞向那个鬼鬼祟祟、还以为能从我手里逃掉的小矮子。
+A1_SHOTGUN_A1_Specimen_3_01	MUSEUM_EXHIBIT/A1_SHOTGUN	企鹅人	Look at all these lovely shotguns. I remember when this was all you needed to rob a Gotham bank or two.	看看这些可爱的霰弹枪。我还记得从前，只要有这个，就够抢上一两家哥谭的银行了。
+A1_SNIPER_A1_Specimen_4_01	MUSEUM_EXHIBIT/A1_SNIPER	企鹅人	These sniper rifles can blow a single hair off the head of a man at 1000 yards. Aim a little lower and there won't even be a head left.	这些狙击步枪，能在1000码外打掉人头上的一根头发。瞄低一点，那就连头都没了。
+C1_ASSASSIN_01	MUSEUM_EXHIBIT/C1_ASSASSIN	企鹅人	Now this little minx is a real puzzle. Where did she come from? How did she kill 8 of my men before we managed to hold her down and beat her into unconsciousness?	说起这个小妖精，可真是个谜。她是从哪儿来的？我们把她按住、打得不省人事之前，她是怎么干掉我8个手下的？
+C1_ASSASSIN_02	MUSEUM_EXHIBIT/C1_ASSASSIN	企鹅人	All I know, is... I like her pajamas.	我只知道……我喜欢她那身睡衣。
+C1_BATMAN_01	MUSEUM_EXHIBIT/C1_BATMAN	企鹅人	This will be the jewel in my collection.	这将是我藏品中的珍宝。
+C1_BATMAN_02	MUSEUM_EXHIBIT/C1_BATMAN	企鹅人	Coming soon, the Batman.	蝙蝠侠，敬请期待。
+C1_Bruce_Wayne_01	MUSEUM_EXHIBIT/C1_Bruce_Wayne	企鹅人	A little bird told me that Bruce Wayne is on his way to being part of my collection.	有只小鸟告诉我，布鲁斯·韦恩很快就要成为我的藏品了。
+C1_Bruce_Wayne_02	MUSEUM_EXHIBIT/C1_Bruce_Wayne	企鹅人	When I get my hands on the spoilt little rich kid, I'll make him regret what his family did to mine.	等那个娇生惯养的阔少爷落到我手里，我要让他为他家对我家干的事后悔。
+C1_Joker_C1_Specimen_4_01	MUSEUM_EXHIBIT/C1_Joker	企鹅人	The joke is definitely on these losers. Tell me, what do I need to do to stop you sending these goons into my home, Joker? Kill you?	这几个废物可真成了笑话。告诉我，小丑，我要怎么做，你才会不再派这些打手闯进我家？宰了你吗？
+C1_scar_55	MUSEUM_EXHIBIT/C1_scar	企鹅人	Press the button and watch the puppet dance.	按下按钮，看木偶跳舞。
+C1_SCARFACE_MUSEUM_EXHIBIT_C1_Scarface	MUSEUM_EXHIBIT/C1_SCARFACE	企鹅人	Look at this sad old puppet. When I get bored and cut his strings, do you think we'll hear the ventriloquist crying?	看看这个可怜的旧木偶。等我玩腻了，剪断他的线，你说我们会不会听见腹语师在哭？
+C1_SCARFACE_C1_Specimen-2	MUSEUM_EXHIBIT/C1_SCARFACE	企鹅人	Dance, puppet, dance!	跳吧，木偶，跳吧！
+C1_TWOFACE_C1_Specimen_3_01	MUSEUM_EXHIBIT/C1_TWOFACE	企鹅人	Don't send your boys in here, Harvey. Next time I'll cut 'em in two. Come to think of it, you'd probably like that, wouldn't you?	别派你的人到这儿来，哈维。下次我就把他们劈成两半。仔细一想，你大概还挺喜欢，对吧？
+C1_TYGER_MUSEUM_EXHIBIT_C1_TYGER	MUSEUM_EXHIBIT/C1_TYGER	企鹅人	Hugo Strange is watching you. Yeah, right. Pity he wasn't watching this TYGER guard when we went to work on him with blow torches and iron bars.	雨果·斯特兰奇在看着你。得了吧。我们拿喷灯和铁棍招呼这个TYGER守卫的时候，可惜他没在看。
+C1_Zsasz_C2_Specimen_Zsasz_01	MUSEUM_EXHIBIT/C1_Zsasz	企鹅人	Take a good look into the eyes of a monster. A deeply disturbed killer. A man, responsible for the murder and subsequent mutilation of over 100 men, women and children.	好好看看这双怪物的眼睛。一个严重心理扭曲的杀人狂。这个人杀害了100多名男女老幼，还残害了他们的尸体。
+C1_Zsasz_C2_Specimen_Zsasz_02	MUSEUM_EXHIBIT/C1_Zsasz	企鹅人	You're looking at Zsasz.	你眼前的，就是萨斯。
+C2_Freeze_01	MUSEUM_EXHIBIT/C2_Freeze	企鹅人	Surely no introduction is necessary.	这位想必不用介绍了。
+C2_Freeze_02	MUSEUM_EXHIBIT/C2_Freeze	企鹅人	A prize-winning cryogenic scientist pushed to the edge of sanity by a desire to help his poor, dying wife... Or an old man, captured by me and stuck on the grill?	一位得过奖的低温科学家，一心想救他可怜的、垂死的妻子，被逼到了发疯的边缘……还是说，不过是个被我抓来、架上烤架的老头？
+C2_Joker_C2_Specimen_Joker_01	MUSEUM_EXHIBIT/C2_Joker	企鹅人	The Clown Prince of Crime. This guy needs putting down like a sick puppy. He's been an inconvenience to my operations too long and to be honest, I really don't find him that funny.	犯罪界的小丑王子。这家伙就该像条病狗一样，给他个了断。他碍我的事碍得太久了，而且说实话，我真不觉得他有多好笑。
+C2_Joker_HQ_C2_Specimen_Joker_HQ_01	MUSEUM_EXHIBIT/C2_Joker_HQ	企鹅人	This one's just waiting for the clown's girlfriend to show up. She'll be good for minutes of entertainment before I cut her head off!	这个还空着，就等小丑的女朋友上门呢。在我砍掉她脑袋之前，她能给我解几分钟的闷！
+C2_Joker_Hyena_C2_Specimen_Joker_Hyena_01	MUSEUM_EXHIBIT/C2_Joker_Hyena	企鹅人	Recognize Joker's pets? Me too. That's why I had them shot and stuffed!	认得小丑的宠物吧？我也认得。所以我才叫人开枪打死它们，做成了标本！
+C2_Penguin2_C2_Specimen_4_01	MUSEUM_EXHIBIT/C2_Penguin2	企鹅人	Can you smell that? That's the smell of someone who tried to steal from me and spent 4 hours in a hot oven as punishment.	你闻到了吗？这就是有人想偷我的东西，被罚在热烤箱里待了4个小时的味道。
+C2_Penguin3_C2_Specimen	MUSEUM_EXHIBIT/C2_Penguin3	企鹅人	This is all that's left of man that's spent too long in a shark tank.	一个人在鲨鱼池里待久了，就只剩这么点儿。
+C2_Victim_01	MUSEUM_EXHIBIT/C2_Victim	企鹅人	This is what happens when you try and get clever with me. Look closer! Do you want this to happen to you?	你想跟我耍小聪明，就是这个下场。凑近点看！你也想变成这样吗？
+C2_Victim_02	MUSEUM_EXHIBIT/C2_Victim	企鹅人	What! You want another look? How 'bout I just come down there and stick you on show.	怎么！你还想再看一眼？要不我亲自下来，把你也摆上去展览展览。
+CH3_MUSEUM_INTRO_01	TV/CH3_MUSEUM_INTRO	播报员	Welcome to the Cyrus Pinkney Natural History Institute.	欢迎光临赛勒斯·平克尼自然历史博物馆。
+CH3_MUSEUM_INTRO_02	TV/CH3_MUSEUM_INTRO	播报员	All visitors must be searched as part of our ongoing commitment to keep you safe and protect the unique collection we have on display.	我们始终致力于保障您的安全，保护馆内独一无二的藏品，因此所有参观者都必须接受检查。
+CH3_MUSEUM_INTRO_03	TV/CH3_MUSEUM_INTRO	播报员	"All visitors should be sure to check out our latest attraction, ""Dangers from the Deep,"" in the Aquatic Observation Chamber."	请各位参观者务必前往水族观察厅，参观我们最新的展览“深海险境”。
+CH3_MUSEUM_INTRO_04	TV/CH3_MUSEUM_INTRO	播报员	All visitors with a valid ticket or concession card can enjoy a discount at the nearby, world-famous Iceberg Lounge.	持有效门票或优惠卡的参观者，可在附近举世闻名的冰山俱乐部享受折扣。
+A1_TREX_01	MUSEUM_EXHIBIT/A1_TREX	播报员	The Tyrannosaurus Rex was a bipedal carnivore that roamed the land that eventually became Gotham City over 65 million years ago.	霸王龙是一种双足行走的食肉动物，6500多万年前，它曾漫步在后来成为哥谭市的这片土地上。
+CH3_THUG_Random_01	MUSEUM_C1/CH3_THUG_Random	琼斯警官	You're not getting anything else outta me!	你别想再从我嘴里问出任何东西！
+CH3_THUG_Random_01-2	MUSEUM_C1/CH3_THUG_Random	琼斯警官	You're gonna have to kill me!	你只能杀了我！
+CH3_THUG_Random_02	MUSEUM_C1/CH3_THUG_Random	囚犯5	I think he likes the pain. Do it again!	我看他就喜欢疼。再来一次！
+CH3_THUG_Random_02-2	MUSEUM_C1/CH3_THUG_Random	囚犯5	You sure about that?	你确定？
+CH3_THUG_Random_03	MUSEUM_C1/CH3_THUG_Random	囚犯5	I love it when they scream!	我就爱听他们惨叫！
+CH3_THUG_Random_03-2	MUSEUM_C1/CH3_THUG_Random	囚犯5	My pleasure!	乐意效劳！
+CH3_POST_THUG_COP_Idles_1	MUSEUM_C1/CH3_POST_THUG_COP_Idles	琼斯警官	Thanks for the help back there. Hopefully you can do the same for the rest of the guys.	谢谢你刚才帮忙。希望你也能这样救出其他弟兄。
+CH3_POST_THUG_COP_Idles_1-2	MUSEUM_C1/CH3_POST_THUG_COP_Idles	琼斯警官	Cobblepot's sick, man. He's got crap in here that will turn your hair white, know what I mean?	科波特是个变态，伙计。他这里头的东西，能把你吓得一夜白头，你懂我意思吧？
+CH3_POST_THUG_COP_Idles_1-3	MUSEUM_C1/CH3_POST_THUG_COP_Idles	琼斯警官	It wasn't Gordon's fault. We all volunteered for this.	不能怪戈登。我们都是自愿来的。
+CH3_post_copcallouts_56	MUSEUM_C1/CH3_post_copcallouts	琼斯警官	Hey, Batman!	嘿，蝙蝠侠！
+CH3_post_copcallouts_57	MUSEUM_C1/CH3_post_copcallouts	琼斯警官	Over here, Batman!	在这儿，蝙蝠侠！
+CH3_museum_B1_Taunts_R1_01	MUSEUM_B1/CH3_museum_B1_Taunts_R1	企鹅人	What are you waiting for? Hurt him!	你们还等什么？揍他啊！
+CH3_museum_B1_Taunts_R1_01-2	MUSEUM_B1/CH3_museum_B1_Taunts_R1	企鹅人	I want to see his face.	我要看看他的脸。
+CH3_museum_B1_Taunts_R1_01-3	MUSEUM_B1/CH3_museum_B1_Taunts_R1	企鹅人	Stop acting like a bunch of girls.	别跟一群小姑娘似的。
+CH3_museum_B1_Taunts_R1_01-4	MUSEUM_B1/CH3_museum_B1_Taunts_R1	企鹅人	Do you need me to come down there and show you lot how it's done?	要不要我亲自下去，教教你们这帮人怎么打架？
+CH3_museum_B1_Taunts_R1_01-5	MUSEUM_B1/CH3_museum_B1_Taunts_R1	企鹅人	Do you lot want to join with me or what?	你们这帮人到底想不想跟我混？
+CH3_museum_B1_Taunts_R1_01-6	MUSEUM_B1/CH3_museum_B1_Taunts_R1	企鹅人	The only way you get in my nest, is to kill Batman. Understand?	你们要进我的窝，只有一条路，就是杀了蝙蝠侠。懂吗？
+CH3_museum_B1_Taunts_R1_01-7	MUSEUM_B1/CH3_museum_B1_Taunts_R1	企鹅人	C'mon! Put some effort in!	快啊！使点劲！
+CH3_museum_B1_Taunts_R1_01-8	MUSEUM_B1/CH3_museum_B1_Taunts_R1	企鹅人	It's like you're not trying. It's simple. Kill him, join me.	你们好像根本没使劲。很简单嘛。杀了他，跟我混。
+CH3_museum_B1_Taunts_R2_01	MUSEUM_B1/CH3_museum_B1_Taunts_R2	企鹅人	What are you waiting for? Hurt him!	你们还等什么？揍他啊！
+CH3_museum_B1_Taunts_R2_01-2	MUSEUM_B1/CH3_museum_B1_Taunts_R2	企鹅人	I don't pay you lot to dance, I pay you to fight, so fight!	我花钱雇你们不是来跳舞的，是来打架的，给我打！
+CH3_museum_B1_Taunts_R2_01-3	MUSEUM_B1/CH3_museum_B1_Taunts_R2	企鹅人	Get round him! Hit him!	围住他！揍他！
+CH3_museum_B1_Taunts_R2_01-4	MUSEUM_B1/CH3_museum_B1_Taunts_R2	企鹅人	Show. Me. His. Face!	让我。看看。他的。脸！
+CH3_museum_B1_Taunts_R2_01-5	MUSEUM_B1/CH3_museum_B1_Taunts_R2	企鹅人	Maybe I didn't make myself clear. If you don't kill him, you don't work for me, so I kill you anyway!	可能是我没说清楚。你们要是不杀了他，就不能给我干活，那我照样要杀了你们！
+CH3_museum_B1_Taunts_R2_01-6	MUSEUM_B1/CH3_museum_B1_Taunts_R2	企鹅人	Hurt him!	给我揍他！
+CH3_museum_B1_Taunts_R2_01-7	MUSEUM_B1/CH3_museum_B1_Taunts_R2	企鹅人	Cut him! Cut him! Cut him!	砍他！砍他！砍他！
+CH3_museum_B1_Taunts_R2_01-8	MUSEUM_B1/CH3_museum_B1_Taunts_R2	企鹅人	Stick a knife in him!	捅他一刀！
+CH3_museum_B1_Taunts_R2_01-9	MUSEUM_B1/CH3_museum_B1_Taunts_R2	企鹅人	Kill him! Kill 'im! Kill HIM!	杀了他！杀了他！杀了他！
+CH3_Host1_Help_01	MUSEUM_B2/CH3_Host1_Help	福雷斯特警官	Over ....here....please!	这……边……求你了！
+CH3_Host1_Help_01-2	MUSEUM_B2/CH3_Host1_Help	福雷斯特警官	Please...help....me!	求求你……救……我！
+CH3_Host1_post_rescue_loop_Loop	MUSEUM_B2/CH3_Host1_post_rescue_loop	福雷斯特警官	Th..thank you, Batman. Are...are the others s... Safe?	谢……谢谢你，蝙蝠侠。其……其他人……都安全吗？
+CH3_Host1_post_rescue_loop_Loop-2	MUSEUM_B2/CH3_Host1_post_rescue_loop	福雷斯特警官	P... p... Penguin... Is ... Dangerous. Be... Ca... Careful.	企……企……企鹅人……很……危险。小……小……小心。
+CH3_Host2_Help_01	MUSEUM_B2/CH3_Host2_Help	惠特曼警官	Over....here!	这……边！
+CH3_Host2_Help_01-2	MUSEUM_B2/CH3_Host2_Help	惠特曼警官	I....I....I'm over....here!	我……我……我在……这边！
+CH3_Host2_post_rescue_loop_CH3_Host1_post_rescue_loop_Loop_1	MUSEUM_B2/CH3_Host2_post_rescue_loop	惠特曼警官	Th..thank you, Batman.	谢……谢谢你，蝙蝠侠。
+CH3_Host2_post_rescue_loop_CH3_Host1_post_rescue_loop_Loop_2_1	MUSEUM_B2/CH3_Host2_post_rescue_loop	惠特曼警官	H.. Have you found the other guys yet?	你……你找到其他人没有？
+CH3_Host3_Help_01	MUSEUM_B2/CH3_Host3_Help	斯特里克兰警官	Please... someone... Help me!	求求你……来人啊……救救我！
+CH3_Host3_Help_01-2	MUSEUM_B2/CH3_Host3_Help	斯特里克兰警官	I... need... help... please!	我……需要……帮助……求你了！
+CH3_Host3_post_rescue_loop_CH3_Host1_post_rescue_loop_Loop_1_1	MUSEUM_B2/CH3_Host3_post_rescue_loop	斯特里克兰警官	There were more of us. Are they safe?	我们还有别人。他们安全吗？
+CH3_Host3_post_rescue_loop_CH3_Host1_post_rescue_loop_Loop_2_1_1	MUSEUM_B2/CH3_Host3_post_rescue_loop	斯特里克兰警官	Have you found the others? They were taken to one of the rooms next door.	你找到其他人了吗？他们被带到隔壁的房间去了。
+CH3_Thug_taunt_intro_Thug_taunt_intro_1	MUSEUM_B2/CH3_Thug_taunt_intro	囚犯2	What are you waiting for?	你还等什么？
+CH3_Thug_taunt_intro_Thug_taunt_intro_1-2	MUSEUM_B2/CH3_Thug_taunt_intro	囚犯2	C'mon!	来啊！
+CH3_Thug_taunt_intro_Thug_taunt_intro_1-3	MUSEUM_B2/CH3_Thug_taunt_intro	囚犯2	C'mon, Batman. We're right here!	来啊，蝙蝠侠。我们就在这儿！
+CH3_Thug_taunt_intro_Thug_taunt_intro_2	MUSEUM_B2/CH3_Thug_taunt_intro	囚犯3	Yeah, you chicken or what?	对啊，你怂了还是怎么着？
+CH3_Thug_taunt_intro_Thug_taunt_intro_2-2	MUSEUM_B2/CH3_Thug_taunt_intro	囚犯3	You scared, little bat?	你怕了吗，小蝙蝠？
+CH3_Thug_taunt_intro_Thug_taunt_intro_2-3	MUSEUM_B2/CH3_Thug_taunt_intro	囚犯3	Do you need your mommy?	你要不要找妈妈啊？
+CH3_Thug_taunt_trap_80	MUSEUM_B2/CH3_Thug_taunt_trap	囚犯2	Oh, no. What are you gonna do now?	哦，糟糕。这下你可怎么办？
+CH3_Thug_taunt_trap_81	MUSEUM_B2/CH3_Thug_taunt_trap	囚犯3	Didn't we tell you that was gonna happen? Sorry. Must have slipped our minds.	我们没告诉你会这样吗？不好意思。准是忘了。
+CH3_Thug_taunt_trap_83	MUSEUM_B2/CH3_Thug_taunt_trap	囚犯3	Maybe you should go look for a can opener? Hell, why bother, nothing's getting through the security gate. You're trapped out there.	要不你去找个开罐器？嗨，费那劲干吗，什么东西也穿不过这道安保闸门。你被困在外面了。
+CH3_Thug_taunt_trap_84	MUSEUM_B2/CH3_Thug_taunt_trap	囚犯2	You should just turn right round and get the hell out of here!	你还是转身滚回去吧！
+CH3_Thug_taunt_trap_85	MUSEUM_B2/CH3_Thug_taunt_trap	囚犯3	Yeah! You ain't gonna get past this thing. It's the best WayneTech can offer. It comes with a personal guarantee from Bruce Wayne himself. I heard he's in here too. Maybe you should just go ask him for the combination.	对！你过不了这玩意儿的。这可是韦恩科技最好的货。还有布鲁斯·韦恩本人的亲自担保呢。我听说他也在这里头。要不你去问问他密码是多少。
+CH3_Thug_taunt_gadget_CH3_Thug_taunt_trap_CH3_Thug_taunt_gadget_01	MUSEUM_B2/CH3_Thug_taunt_gadget	囚犯2	Hey, what's he doing?	嘿，他在干什么？
+CH3_Thug_taunt_gadget_CH3_Thug_taunt_trap_CH3_Thug_taunt_gadget_02	MUSEUM_B2/CH3_Thug_taunt_gadget	囚犯3	He's got some kind of computer thing.	他拿着个电脑之类的玩意儿。
+CH3_Thug_taunt_dooropen_87	MUSEUM_B2/CH3_Thug_taunt_dooropen	囚犯3	How'd he do that?	他怎么做到的？
+CH3_Thug_taunt_dooropen_88	MUSEUM_B2/CH3_Thug_taunt_dooropen	囚犯3	You said he couldn't get through!	你不是说他过不来吗！
+CH3_Thug_taunt_dooropen_89	MUSEUM_B2/CH3_Thug_taunt_dooropen	囚犯2	Shut up and hit him!	闭嘴，揍他！
+CH3_Host1_POST_rooms_Been_to_A1	MUSEUM_B2/CH3_Host1_POST_rooms	福雷斯特警官	Batman, where have you been? Did you find all my crew?	蝙蝠侠，你去哪儿了？我队里的人你都找到了吗？
+CH3_Host1_POST_rooms_Been_to_C3	MUSEUM_B2/CH3_Host1_POST_rooms	福雷斯特警官	What's in that room over there? Rumor is that Penguin plans most of his operations from there.	那边那间屋里有什么？听说企鹅人的行动，大多是在那儿策划的。
+CH3_Host1_POST_rooms_Saw_rescue	MUSEUM_B2/CH3_Host1_POST_rooms	福雷斯特警官	I saw you break the other guys out of the ice. Good job, man.	我看见你把其他人从冰里救出来了。干得好，伙计。
+CH3_Host2_POST_rooms_Been_to_A1	MUSEUM_B2/CH3_Host2_POST_rooms	惠特曼警官	I saw you over there, Batman. I take it anyone working for Cobblepot is unconscious now.	我看见你在那边了，蝙蝠侠。看来科波特的手下都躺平了吧。
+CH3_Host2_POST_rooms_Been_to_C3	MUSEUM_B2/CH3_Host2_POST_rooms	惠特曼警官	One of Cobblepot's crew said he had Mister Freeze locked up in the War Room. Why would he have a War Room?	科波特的一个手下说，他把急冻人关在了作战室。他怎么会有个作战室？
+CH3_Host2_POST_rooms_ICEBERG	MUSEUM_B2/CH3_Host2_POST_rooms	惠特曼警官	Penguin took all of us into the Iceberg Lounge to try and get information out of us. If anyone is still missing, I bet they're in there.	企鹅人把我们都弄进了冰山俱乐部，想从我们嘴里套话。要是还有人没找到，我敢说就在里面。
+CH3_Host3_POST_rooms_Been_to_A1	MUSEUM_B2/CH3_Host3_POST_rooms	斯特里克兰警官	You got us all outta the ice, Batman. We owe you big.	你把我们全从冰里救出来了，蝙蝠侠。我们欠你一个大人情。
+CH3_Host3_POST_rooms_Been_to_C3	MUSEUM_B2/CH3_Host3_POST_rooms	斯特里克兰警官	Cobblepot's going to war against the Joker. It's been bad up to now, but I think he's planning a massacre.	科波特要跟小丑开战了。之前就已经够糟了，不过我看他是在策划一场大屠杀。
+CH3_Host3_POST_rooms_ICEBERG	MUSEUM_B2/CH3_Host3_POST_rooms	斯特里克兰警官	The Penguin had his crew drag me into the Iceberg Lounge over there. He made me answer his questions. I tried not to but, he... He made sure I gave him the answers he wanted.	企鹅人叫手下把我拖进了那边的冰山俱乐部。他逼我回答他的问题。我拼命不说，可他……他总有办法，让我说出他想要的答案。
+CH3_Thug_torment_hostage_loop1_01	MUSEUM_A1/CH3_Thug_torment_hostage_loop1	囚犯6	How does it feel, pig? Knowing that you're responsible for Batman getting killed?	滋味怎么样，条子？知道是你把蝙蝠侠害死的？
+CH3_Thug_torment_hostage_loop1_02	MUSEUM_A1/CH3_Thug_torment_hostage_loop1	米勒警官	You think some night-vision goggles will give you an edge on him? Man, you're more stupid than I thought.	你以为弄几副夜视镜，就能占他的上风？天哪，你比我想的还蠢。
+CH3_Thug_torment_hostage_loop1_03	MUSEUM_A1/CH3_Thug_torment_hostage_loop1	囚犯8	We'll see pig. Wherever he hides, I can see him.	走着瞧吧，条子。他躲到哪儿我都看得见。
+CH3_Thug_torment_hostage_loop2_01	MUSEUM_A1/CH3_Thug_torment_hostage_loop2	囚犯6	When Batman comes to save you, he's going down.	等蝙蝠侠来救你，他就完蛋了。
+CH3_Thug_torment_hostage_loop2_02	MUSEUM_A1/CH3_Thug_torment_hostage_loop2	米勒警官	I doubt it.	我看未必。
+CH3_Thug_torment_hostage_loop2_03	MUSEUM_A1/CH3_Thug_torment_hostage_loop2	囚犯8	Really? You see these? Batman can hide where ever he wants. I can see him.	是吗？你看见这个没有？蝙蝠侠爱躲哪儿躲哪儿。我都看得见。
+CH3_Thug_torment_hostage_loop3_01	MUSEUM_A1/CH3_Thug_torment_hostage_loop3	囚犯6	These things are military grade. Batman dies, tonight!	这可是军用级的。蝙蝠侠今晚死定了！
+CH3_Thug_torment_hostage_loop3_02	MUSEUM_A1/CH3_Thug_torment_hostage_loop3	囚犯8	These babies make it impossible for him to hide.	有了这些宝贝，他想躲都没地方躲。
+CH3_Thug_torment_hostage_loop3_03	MUSEUM_A1/CH3_Thug_torment_hostage_loop3	米勒警官	You think that Batman can't deal with some cheap, dime-store goggles? What? They come free with some video game?	你以为几副地摊货护目镜，蝙蝠侠会对付不了？那是什么？买游戏送的？
+Ch3_CallBM_01	MUSEUM_A1/Ch3_CallBM	米勒警官	Over here!	这边！
+Ch3_CallBM_01-2	MUSEUM_A1/Ch3_CallBM	米勒警官	Hey, Batman!	嘿，蝙蝠侠！
+Ch3_CallBM_01_01	MUSEUM_A1/Ch3_CallBM	米勒警官	Hey! Where are you, Batman!	嘿！你在哪儿，蝙蝠侠！
+CH3_Cop_C4_door_idle_Idle	MUSEUM_A1/CH3_Cop_C4_door_idle	桑切斯警官	Gordon's hunch was dead on.	戈登的直觉准得很。
+CH3_Cop_C4_door_idle_Idle-2	MUSEUM_A1/CH3_Cop_C4_door_idle	桑切斯警官	I won't let the Penguin get away with this. If I see him, he's mine.	我不会放过企鹅人的。要是让我见着他，他就归我收拾。
+CH3_Cop_C5_bridge_idle_Idle	MUSEUM_A1/CH3_Cop_C5_bridge_idle	米勒警官	We're safe here, Batman. Thanks to you.	我们在这儿很安全，蝙蝠侠。多亏了你。
+CH3_Cop_C5_bridge_idle_Idle-2	MUSEUM_A1/CH3_Cop_C5_bridge_idle	米勒警官	When I get out of here, I'm going to do whatever it takes to bring Cobblepot down.	等我出去了，说什么也要把科波特扳倒。
+CH3_Cop_C6_Patrol_Googles	MUSEUM_A1/CH3_Cop_C6_Patrol	迈克尔斯警官	Who are these people? That looks like military grade thermal imaging kit.	这些都是什么人啊？那东西看着像是军用级的热成像设备。
+CH3_Cop_C6_Patrol_Grenades	MUSEUM_A1/CH3_Cop_C6_Patrol	迈克尔斯警官	How did Cobblepot get his hands on grenades?	科波特是怎么弄到手榴弹的？
+CH3_Cop_C6_Patrol_Jammers	MUSEUM_A1/CH3_Cop_C6_Patrol	迈克尔斯警官	What the hell is that? No, it can't be. He's got some kind of military grade communications jammer.	那是什么鬼东西？不，不可能。他竟然有军用级的通讯干扰器。
+CH3_Cop_C6_Patrol_M_Guns	MUSEUM_A1/CH3_Cop_C6_Patrol	迈克尔斯警官	There's enough assault rifles here to take out the entire precinct.	这儿的突击步枪，足够端掉整个分局。
+CH3_Cop_C6_Patrol_Mines	MUSEUM_A1/CH3_Cop_C6_Patrol	迈克尔斯警官	Where does Penguin get this stuff? Mines? Who has mines?	企鹅人从哪儿弄来这些东西的？地雷？谁会有地雷啊？
+CH3_Cop_C6_Patrol_Rocket	MUSEUM_A1/CH3_Cop_C6_Patrol	迈克尔斯警官	Oh, that's just great. They've got freakin' rocket launchers.	哦，这可太好了。他们还有火箭筒。
+CH3_Cop_C6_Patrol_S_guns	MUSEUM_A1/CH3_Cop_C6_Patrol	迈克尔斯警官	Gordon was right. Automatic assault shotguns. The crap we get back at the station have nothing on these things. We'd be sitting ducks out there.	戈登说对了。全自动突击霰弹枪。咱们局里那些破烂跟这一比，什么都不是。咱们出去就是活靶子。
+CH3_Cop_C6_Patrol_Sniper	MUSEUM_A1/CH3_Cop_C6_Patrol	迈克尔斯警官	Great. They've got sniper rifles too.	太好了。他们还有狙击步枪。
+CH3_Cop_C6_Patrol_Idle_Idle	MUSEUM_A1/CH3_Cop_C6_Patrol_Idle	迈克尔斯警官	This place is full of guns, bombs and, well, military grade hardware. Where'd it come from?	这地方到处是枪、炸弹，还有，怎么说呢，军用级的装备。都是从哪儿来的？
+CH3_Cop_C6_Patrol_Idle_Idle-2	MUSEUM_A1/CH3_Cop_C6_Patrol_Idle	迈克尔斯警官	Penguin told me he'd cut off my feet if I didn't tell him what he wanted to know.	企鹅人跟我说，要是不把他想知道的告诉他，他就剁掉我的脚。
+CH3_Cop_C6_Patrol_idles_Idles	MUSEUM_A1/CH3_Cop_C6_Patrol_idles	迈克尔斯警官	This place is awesome.	这地方真棒。
+CH3_Cop_C6_Patrol_idles_Idles-2	MUSEUM_A1/CH3_Cop_C6_Patrol_idles	迈克尔斯警官	Man, I wish I'd got to come here when I was a kid.	天哪，我小时候要是能来就好了。
+CH3_Cop_C6_Patrol_randoms_01	MUSEUM_A1/CH3_Cop_C6_Patrol_randoms	迈克尔斯警官	Where did that little freak get all this stuff?	那个小怪胎从哪儿弄来这么多东西？
+CH3_Cop_C6_Patrol_randoms_02	MUSEUM_A1/CH3_Cop_C6_Patrol_randoms	迈克尔斯警官	Penguin's got everything.	企鹅人什么都有。
+CH3_Cop_C6_Patrol_randoms_03	MUSEUM_A1/CH3_Cop_C6_Patrol_randoms	迈克尔斯警官	Where did all this stuff come from?	这些东西都是从哪儿来的？
+CH3_Cop_C6_Patrol_randoms_04	MUSEUM_A1/CH3_Cop_C6_Patrol_randoms	迈克尔斯警官	How did he get all these weapons?	他怎么弄到这么多武器的？
+CH3_Cop_C6_Patrol_randoms_05	MUSEUM_A1/CH3_Cop_C6_Patrol_randoms	迈克尔斯警官	Man, Penguin is armed to the teeth.	天哪，企鹅人武装到牙齿了。
+CH3_PENG_Enter_Enter	MUSEUM_S1/CH3_PENG_Enter	企鹅人	Come back for another go, 'ave you?	你又回来找打了，是吧？
+CH3_PENG_Enter_Enter-2	MUSEUM_S1/CH3_PENG_Enter	企鹅人	Don't you give up, Batman?	你就不死心吗，蝙蝠侠？
+CH3_PENG_Enter_Enter-3	MUSEUM_S1/CH3_PENG_Enter	企鹅人	You come back for another go, 'ave you, Batman. Good luck!	你又回来找打了，是吧，蝙蝠侠。祝你好运！
+CH3_PENG_Enter_Enter-4	MUSEUM_S1/CH3_PENG_Enter	企鹅人	I thought you were smarter than this. You're not getting past me if you don't show me your face.	我还以为你挺聪明呢。你要是不现身，休想从我这儿过去。
+CH3_PENG_Enter_Enter-5	MUSEUM_S1/CH3_PENG_Enter	企鹅人	You again? What's wrong with you?	又是你？你有什么毛病？
+CH3_PENG_Firing_1_Fire	MUSEUM_S1/CH3_PENG_Firing_1	企鹅人	Stay still, Batman!	别动，蝙蝠侠！
+CH3_PENG_Firing_1_Fire-10	MUSEUM_S1/CH3_PENG_Firing_1	企鹅人	Stay still, you wanker!	别动，你这混球！
+CH3_PENG_Firing_1_Fire-3	MUSEUM_S1/CH3_PENG_Firing_1	企鹅人	Hold still, Batman!	站着别动，蝙蝠侠！
+CH3_PENG_Firing_1_Fire-4	MUSEUM_S1/CH3_PENG_Firing_1	企鹅人	Watch the birdie, Batman!	看镜头，蝙蝠侠，笑一个！
+CH3_PENG_Firing_1_Fire-6	MUSEUM_S1/CH3_PENG_Firing_1	企鹅人	You're mine, Batman!	你是我的了，蝙蝠侠！
+CH3_PENG_Firing_1_Fire-7	MUSEUM_S1/CH3_PENG_Firing_1	企鹅人	You can't win, Batman!	你赢不了的，蝙蝠侠！
+CH3_PENG_Firing_1_Fire-8	MUSEUM_S1/CH3_PENG_Firing_1	企鹅人	This place is mine, Batman. Piss off outta here!	这地方是我的，蝙蝠侠。给我滚蛋！
+CH3_PENG_Firing_1_Fire-9	MUSEUM_S1/CH3_PENG_Firing_1	企鹅人	You want some? Come get it!	你想尝尝？那就来啊！
+CH3_PENG_huh_01	MUSEUM_S1/CH3_PENG_huh	企鹅人	Come on.	快啊。
+CH3_PENG_huh_01-2	MUSEUM_S1/CH3_PENG_huh	企鹅人	What the hell is wrong with you?	你到底有什么毛病？
+CH3_PENG_huh_01-3	MUSEUM_S1/CH3_PENG_huh	企鹅人	Go in, damn you.	给我进去，该死的。
+CH3_PENG_huh_01-4	MUSEUM_S1/CH3_PENG_huh	企鹅人	Stupid. Piece. Of. Crap.	没用的。破。烂。
+CH3_PENG_huh_intro_02	MUSEUM_S1/CH3_PENG_huh_intro	企鹅人	What?	什么？
+CH3_PENG_huh_intro_03	MUSEUM_S1/CH3_PENG_huh_intro	企鹅人	C'mon, fire, damn you!	快啊，开火啊，该死的！
+CH3_PENG_huh_intro_04	MUSEUM_S1/CH3_PENG_huh_intro	企鹅人	What the hell is wrong with this thing?	这玩意儿到底怎么回事？
+CH3_PENG_huh_intro_05	MUSEUM_S1/CH3_PENG_huh_intro	企鹅人	Stay back, stay back!	别过来，别过来！
+CH3_PENG_Firing_gadget_01	MUSEUM_S1/CH3_PENG_Firing_gadget	企鹅人	What is it? You think you can beat me?	怎么？你以为你打得过我？
+CH3_PENG_Firing_gadget_01-2	MUSEUM_S1/CH3_PENG_Firing_gadget	企鹅人	Come on then, son. Give me your best!	那就来吧，小子。使出你最大的本事！
+CH3_Peng_hits_BM_02	MUSEUM_S1/CH3_Peng_hits_BM	企鹅人	Too slow, Batman!	太慢啦，蝙蝠侠！
+CH3_Peng_hits_BM_04	MUSEUM_S1/CH3_Peng_hits_BM	企鹅人	You can't catch me!	你抓不到我！
+Ch3_Cop_helps_01	MUSEUM_S1/Ch3_Cop_helps	丹宁警官	Help me!	救命！
+Ch3_Cop_helps_02	MUSEUM_S1/Ch3_Cop_helps	丹宁警官	This guy's crazy!	这家伙是个疯子！
+Ch3_Cop_helps_03	MUSEUM_S1/Ch3_Cop_helps	丹宁警官	Get me off this thing!	把我从这东西上放下来！
+Ch3_Cop_helps_04	MUSEUM_S1/Ch3_Cop_helps	丹宁警官	Please! Help us!	求求你！救救我们！
+CH3_PENG_STOP_01	MUSEUM_S1/CH3_PENG_STOP	企鹅人	Tell you what, Batman. I'll give you this one for free.	这样吧，蝙蝠侠。这一下算我白送你的。
+CH3_PENG_STOP_02	MUSEUM_S1/CH3_PENG_STOP	企鹅人	Come and 'ave a go. If you're not scared, that is.	来试试啊。除非你不敢。
+CH3_Museum_no_entry_STREETS_A5_CH4_Museum_no_entry_01	MUSEUM_C1/CH3_Museum_no_entry	蝙蝠侠	Something's blocking communication back to the Batcave.	有东西切断了我跟蝙蝠洞的通讯。
+CH3_Museum_no_entry_STREETS_A5_CH4_Museum_no_entry_02	MUSEUM_C1/CH3_Museum_no_entry	蝙蝠侠	Penguin must be using military grade communication disruptors. The only way to crack this security is to destroy them.	企鹅人肯定用了军用级的通讯干扰器。要破解这套安保系统，只能先毁掉它们。
+CH3_Find_Jammers_outside_01	MUSEUM_C1/CH3_Find_Jammers_outside	蝙蝠侠	I'll never get past this security. I should head back outside and search for Penguin's jammers.	这套安保系统我是过不去的。我该回外面去，找到企鹅人的干扰器。
+CH3_BM_TalktoCop_65	MUSEUM_C1/CH3_BM_TalktoCop	蝙蝠侠	There's something strange about that prisoner. I should talk to him. Find out what's going on.	那个囚犯有点不对劲。我该跟他谈谈，弄清楚是怎么回事。
+CH3_BM_Ice_01	MUSEUM_B2/CH3_BM_Ice	蝙蝠侠	The ice looks unstable.	冰面看起来不稳。
+CH3_BM_Ice_02	MUSEUM_B2/CH3_BM_Ice	蝙蝠侠	I need to move slowly, take my time.	我得放慢速度，别着急。
+CH3_BM_Ice_nobomb_Gel	MUSEUM_B2/CH3_BM_Ice_nobomb	蝙蝠侠	Using Explosive Gel on the ice would be a very, very bad idea.	在冰上用爆炸凝胶，绝对、绝对是个馊主意。
+Spot_thermal_01	MUSEUM_A1/Spot_thermal	蝙蝠侠	They're using thermal imaging headsets. Anyone wearing them will be able to spot me hiding up in the darkness.	他们在用热成像头戴设备。戴着的人能发现我躲在高处的黑暗里。
+Ch3_dont_leave_cops_01	MUSEUM_A1/Ch3_dont_leave_cops	蝙蝠侠	The cops are safe, but I should see if they have any information on Penguin.	警察们安全了，不过我该去问问，他们知不知道企鹅人的情况。
+Ch3_dont_leave_cops_02	MUSEUM_A1/Ch3_dont_leave_cops	蝙蝠侠	I should go and check on the cops.	我该去看看那些警察。
+CH3_Find_suit_Early_01	MUSEUM_A1/CH3_Find_suit_Early	蝙蝠侠	No sign of Fries, just his suit. He can't survive without it. I need to find him before it's too late.	没有弗莱斯的踪影，只有他的战甲。没有战甲他活不下去。我得赶紧找到他，不然就来不及了。
+CH3_BM_Get_Jammer_01	MUSEUM_S1/CH3_BM_Get_Jammer	蝙蝠侠	I need to collect the Security Override from Freeze's suit to disable the Freeze Gun.	我得从急冻人的战甲上取得安全覆写芯片，让急冻枪失效。
+CH3_BM_Find_Freeze_BM_Find_Freeze	MUSEUM_S1/CH3_BM_Find_Freeze	蝙蝠侠	This is futile. The weapon is too powerful. The only person who knows the gun's weakness is Freeze.	这是白费力气。那武器太强了。知道那把枪弱点的，只有急冻人。
+CH3_BM_Find_Freeze_BM_Find_Freeze-2	MUSEUM_S1/CH3_BM_Find_Freeze	蝙蝠侠	The ice blasts are too strong. I should go find Freeze, see if he knows how to defeat his own weapon.	冰冻冲击太强。我该去找急冻人，看他知不知道怎么对付自己的武器。
+CH3_BM_Find_Freeze_BM_Find_Freeze-3	MUSEUM_S1/CH3_BM_Find_Freeze	蝙蝠侠	Penguin's position is too strong. I need to find a way to disable his gun. Maybe its maker will have the answer.	企鹅人的位置太有利了。我得想办法让他的枪失效。也许造枪的人会有答案。
+CH3_BM_Jammer_01	MUSEUM_S1/CH3_BM_Jammer	蝙蝠侠	I should active the Security Override.	我该启动安全覆写芯片了。
+CH3_BM_Jammer_02	MUSEUM_S1/CH3_BM_Jammer	蝙蝠侠	I can use the Security Override to get to Penguin.	用安全覆写芯片，我就能接近企鹅人。
+CH3_BM_Jammer_Far_01	MUSEUM_S1/CH3_BM_Jammer_Far	蝙蝠侠	I'm out of range. I need to get closer.	我超出范围了。我得再靠近点。
+CH3_BM_Jammer_Far_02	MUSEUM_S1/CH3_BM_Jammer_Far	蝙蝠侠	I need to get closer to Penguin before activating the Security Override.	我得再靠近企鹅人一点，才能启动安全覆写芯片。
+CH3_BM_Jammer_Far_03	MUSEUM_S1/CH3_BM_Jammer_Far	蝙蝠侠	Penguin is too far away. I need to get closer.	离企鹅人太远了。我得再靠近点。

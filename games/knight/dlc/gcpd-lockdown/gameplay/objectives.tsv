@@ -1,0 +1,14 @@
+id	scene	speaker	en	zh
+DLCNightwingStory/Objectives/NW_Main_0	DLCNightwingStory/Objectives		Investigate Penguin’s hideout	调查企鹅人的藏身处
+DLCNightwingStory/Objectives/NW_Main_0_Sub_0	DLCNightwingStory/Objectives		Search the van for evidence	搜查货车，寻找证据
+DLCNightwingStory/Objectives/NW_Main_1	DLCNightwingStory/Objectives		Stop Penguin’s escape attempt	阻止企鹅人越狱
+DLCNightwingStory/Objectives/NW_Main_1_Sub_1	DLCNightwingStory/Objectives		Install Remote Uplink Device to give access to Lucius	安装远程上行装置，让卢修斯接入
+DLCNightwingStory/Objectives/NW_Main_1_Sub_2	DLCNightwingStory/Objectives		Rewire the Junction Boxes to restore the power	重新接好接线盒，恢复供电
+DLCNightwingStory/Objectives/NW_Main_1_Sub_3	DLCNightwingStory/Objectives		Confront Penguin on the rooftop	到屋顶与企鹅人对决
+DLCNightwingStory/Story/Description	DLCNightwingStory/Story		Set after the events of Arkham Knight, play as Nightwing to prevent the Penguin from breaking out of GCPD.	故事发生在《阿卡姆骑士》的事件之后，扮演夜翼，阻止企鹅人逃出GCPD。
+DLCNightwingStory/Story/Title	DLCNightwingStory/Story		GCPD Lockdown	GCPD封锁
+DLCNightwingStory/Synopsis/Caption66_06	DLCNightwingStory/Synopsis		Prevent Penguin’s escape from the GCPD Lockup.	阻止企鹅人逃出GCPD拘留所。
+FRONTEND/Objectives_GS_DLC/NW_Main_1	FRONTEND/Objectives_GS_DLC		Stop the Penguin’s escape attempt	阻止企鹅人越狱
+FRONTEND/Objectives_GS_DLC/NW_Main_1_Sub_1	FRONTEND/Objectives_GS_DLC		Install Remote Uplink Device to give access to Lucius	安装远程上行装置，让卢修斯接入
+FRONTEND/Objectives_GS_DLC/NW_Main_1_Sub_2	FRONTEND/Objectives_GS_DLC		Rewire the Junction Boxes to restore the power	重新接好接线盒，恢复供电
+FRONTEND/Objectives_GS_DLC/NW_Main_1_Sub_3	FRONTEND/Objectives_GS_DLC		Confront the Penguin on the rooftop	到屋顶与企鹅人对决

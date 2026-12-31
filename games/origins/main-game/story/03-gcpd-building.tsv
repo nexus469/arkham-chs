@@ -1,0 +1,375 @@
+id	scene	speaker	en	zh
+EP3_AB1_0010m_BRA_001	EP3_AB1/0010m_BRA	警官3	Gordon, any word on when we can expect forensics?	戈登，有没有消息，我们什么时候能等到取证组？
+EP3_AB1_0010m_BRA_002	EP3_AB1/0010m_BRA	詹姆斯·戈登	Negative, all forensics units still tied up at Blackgate. It ain't every day we lose a police commissioner.	没有，所有取证小组都还在黑门监狱走不开。死了警察局长，这种事可不是天天有。
+EP3_AB1_0010m_BRA_003	EP3_AB1/0010m_BRA	警官3	Understood.	明白。
+EP3_AB1_0011_BRA_001	EP3_AB1/0011_BRA	詹姆斯·戈登	...you're sure it's Black Mask?	……你确定那是黑面具？
+EP3_AB1_0011_BRA_002	EP3_AB1/0011_BRA	警官3	Forensics'll confirm when they get here but it sure as hell looks like him - and it's his apartment.	等取证组到了会确认，不过看着绝对就是他，而且这是他的公寓。
+EP3_AB1_0011_BRA_003	EP3_AB1/0011_BRA	詹姆斯·戈登	O.K. in light of Loeb's murder tonight, I'm gonna have to quarantine the crime scene.  No one in or out, and no one breathes a word about this to anyone other than me. That clear?	好吧，鉴于洛布今晚遇害，我得把犯罪现场隔离起来。谁都不准进出，除了我，谁都不准跟任何人提起这件事，一个字都不行。清楚了吗？
+EP3_AB1_0011_BRA_004	EP3_AB1/0011_BRA	警官3	Crystal clear, sir.	一清二楚，长官。
+EP3_AB1_0012_BRA_001	EP3_AB1/0012_BRA	警官3	Rubio - what's your twenty?	鲁比奥，你在什么位置？
+EP3_AB1_0012_BRA_002	EP3_AB1/0012_BRA	鲁比奥	On the balcony for a smoke with Jimenez.	在阳台上，跟希门尼斯抽根烟。
+EP3_AB1_0040_IWC_001	EP3_AB1/0040_IWC	鲁比奥	Open and shut case. Penguin murdered Black Mask and his lady friend. I mean we found the bastard's stubby little fingerprints right by the bodies.	这案子板上钉钉。企鹅人杀了黑面具和他的女朋友。你想啊，我们就在尸体旁边，找到了那个混蛋又短又粗的指纹。
+EP3_AB1_0040_IWC_002	EP3_AB1/0040_IWC	警官1	Yeah, we got Penguin now. Like to see him squirm outta this one. Fingerprints. Two dead bodies. He's 'bout to do some time.	是啊，这下我们可逮着企鹅人了。我倒想看看，他这回怎么脱身。指纹。两具尸体。他要去蹲大牢了。
+EP3_AB1_0040_IWC_003	EP3_AB1/0040_IWC	鲁比奥	Yeah. 'cept Forensics'll take all the credit - and I'm the one who found the prints.	是啊。只不过功劳全会算到取证组头上，明明是我找到的指纹。
+EP3_AB1_0040_IWC_004	EP3_AB1/0040_IWC	警官1	That's why they call it first response. First pickin's on the loot, but none of the glory. Me? I'd take the loot over the glory any day.	所以才叫“先到现场”嘛。好东西让你先挑，荣誉可没你的份。我？比起荣誉，我什么时候都宁愿要好东西。
+EP3_AB1_0110_KM1_001	EP3_AB1/0110_KM1	蝙蝠侠	This crime took place days ago. The fire and the exposure to the elements make identifying the victims difficult. The male victim is wearing a black mask, but I can't positively identify him as Roman Sionis without a DNA analysis - something I can't do in the field.	这起案子发生在几天前。经过火烧和日晒雨淋，受害者的身份很难辨认。男性受害者戴着黑色面具，但没有DNA分析，我不能确认他就是罗曼·西昂尼斯，而这在外面做不了。
+EP3_AB1_0120_KM2_001	EP3_AB1/0120_KM2	蝙蝠侠	I can identify the female victim based on her fingerprints: Tiffany Ambrose. Roman Sionis' girlfriend - or one of them, at least.	根据指纹，我可以确认女性受害者的身份：蒂芙妮·安布罗斯。她是罗曼·西昂尼斯的女朋友，至少是其中一个。
+EP3_AB1_0120_KM2_002	EP3_AB1/0120_KM2	蝙蝠侠	She was no angel. Long list of priors. But nothing to indicate she was the target here.	她不是什么天使。前科一长串。但没有迹象表明，她是这次的目标。
+EP3_AB1_0140_KM3_001	EP3_AB1/0140_KM3	蝙蝠侠	The fire spread as a result of a Molotov cocktail thrown into the room.	有人往房间里扔了燃烧瓶，火才烧起来的。
+EP3_AB1_0140_KM3_002	EP3_AB1/0140_KM3	蝙蝠侠	It may have been intended to destroy evidence.	目的也许是毁灭证据。
+EP3_AB1_0160_KM4_001	EP3_AB1/0160_KM4	蝙蝠侠	The shallow trajectory of the bullet suggests the shooter could be someone of Penguin's height.	子弹的弹道很低，说明枪手的身高可能跟企鹅人差不多。
+EP3_AB1_0160_KM4_002	EP3_AB1/0160_KM4	蝙蝠侠	But the grooves on the floor suggest that the victim was killed by someone leaning back in a chair.	但地板上的沟痕表明，杀死受害者的人，当时靠在椅子上往后仰。
+EP3_AB1_0162_KM5_001	EP3_AB1/0162_KM5	蝙蝠侠	This bullet was fired from a revolver.	这颗子弹是用左轮手枪打出来的。
+EP3_AB1_0162_KM5_002	EP3_AB1/0162_KM5	蝙蝠侠	Ballistics analysis indicates a low angle of trajectory. The shooter could have been someone of Penguin's height.	弹道分析显示，弹道的角度很低。枪手的身高可能跟企鹅人差不多。
+EP3_AB1_0162_KM5_003	EP3_AB1/0162_KM5	蝙蝠侠	But the pattern in the gunpowder residue suggests the bullet was actually fired by someone lying on the ground.	但火药残留的分布表明，开枪的人其实躺在地上。
+EP3_AB1_0165_KM6_001	EP3_AB1/0165_KM6	蝙蝠侠	These fingerprints are a match for the Penguin. But they're on top of the soot from the fire.	这些指纹跟企鹅人的吻合。但它们印在火灾留下的烟灰上面。
+EP3_AB1_0165_KM6_002	EP3_AB1/0165_KM6	蝙蝠侠	The cops were right - Penguin was in the room. But these prints prove he was here AFTER the murders were committed. If he didn't kill Black Mask, who did…?	警察说得没错，企鹅人来过这个房间。但这些指纹证明，他是在命案发生“之后”才来的。如果黑面具不是他杀的，那会是谁……？
+EP3_AB1_0165_KM6_003	EP3_AB1/0165_KM6	蝙蝠侠	The only thing I know for certain is that Tiffany's shooter was lying on the floor.  But why?	我唯一能确定的是，打死蒂芙妮的枪手当时躺在地板上。可这是为什么？
+EP3_AB1_0166_KM6m_001	EP3_AB1/0166_KM6m	蝙蝠侠	These white streaks are shoe polish. Whoever shot Tiffany was being dragged along the floor.	这些白色痕迹是鞋油。打死蒂芙妮的人，当时正被人在地板上拖着走。
+EP3_AB1_0166_KM6m_002	EP3_AB1/0166_KM6m	蝙蝠侠	Besides the victims, there were two other people in the room:  Tiffany's shooter, and whoever was dragging the shooter. The location from which the male victim was shot may tell me more.	除了受害者，房间里还有另外两个人：打死蒂芙妮的枪手，和拖着枪手的人。男性受害者中枪的位置，也许能告诉我更多。
+EP3_AB1_0170_KM7_001	EP3_AB1/0170_KM7	蝙蝠侠	The DNA here doesn't belong to either of the victims. Whose is it?	这里的DNA不属于任何一名受害者。那是谁的？
+EP3_AB1_0170_KM7_004	EP3_AB1/0170_KM7	蝙蝠侠	The fight broke out when someone startled the shooter.	有人惊动了枪手，然后他们打了起来。
+EP3_AB1_0170_KM7_005	EP3_AB1/0170_KM7	蝙蝠侠	It's not clear who won the fight. It could have been either one of them.	不清楚是谁打赢了。他们俩谁都有可能。
+EP3_AB1_0175_KM7m_001	EP3_AB1/0175_KM7m	蝙蝠侠	Fabric analysis indicates the intruder was wearing a white suit or sport jacket.	布料分析显示，闯入者穿着白色西装或休闲西装外套。
+EP3_AB1_0175_KM7m_002	EP3_AB1/0175_KM7m	蝙蝠侠	This fabric swatch could help identify the intruder, but I still can't identify the male victim's shooter.  There's one impact area I haven't checked for clues.	这块布料样本也许能帮我查出闯入者的身份，但我还是查不出打死男性受害者的枪手是谁。还有一处弹着点，我没有查过线索。
+EP3_AB1_0176_KM8_001	EP3_AB1/0176_KM8	蝙蝠侠	This DNA is from the female victim. The level of oxidation suggests it has been here for several days.	这是女性受害者的DNA。从氧化程度看，它留在这里已经有好几天了。
+EP3_AB1_0178_KM9_001	EP3_AB1/0178_KM9	蝙蝠侠	She was sending text messages to Roman Sionis - about someone named 'The Joker.'	她当时在给罗曼·西昂尼斯发短信，说的是一个叫“小丑”的人。
+EP3_AB1_0180_KMV_001	EP3_AB1/0180_KMV	蝙蝠侠	Someone killed Black Mask - but this crime took place several days ago - and I saw Black Mask earlier tonight.	有人杀了黑面具，但这起案子发生在好几天前，而我今晚早些时候还见过黑面具。
+EP3_AB1_0180_KMV_002	EP3_AB1/0180_KMV	蝙蝠侠	The only answers I have raise more questions: Who is 'the Joker'? Was he the killer here?  Or is he one of the assassins?	我找到的答案，只带来了更多问题：“小丑”是谁？这里的凶手就是他吗？还是说，他是那些刺客中的一个？
+EP3_AB1_0180_KMV_003	EP3_AB1/0180_KMV	蝙蝠侠	I have a body, an unknown shooter, and an unknown assailant who attacked the shooter.  I need to match the DNA samples against the records in the National Criminal Database to identify who was in the room.	我手上有一具尸体，一个身份不明的枪手，还有一个袭击枪手的不明人物。我得把DNA样本跟全国罪犯数据库里的记录比对，才能查出当时谁在这个房间里。
+CF_GTReveal/0	视频 CF_GTReveal	蝙蝠侠	By now, Gotham P.D. thinks Roman Sionis is dead - the casualty of a turf war.  Murdered by The Penguin.	现在，哥谭警察局认为罗曼·西昂尼斯死了，死于一场地盘之争。是企鹅人杀了他。
+CF_GTReveal/1	视频 CF_GTReveal	蝙蝠侠	But I know better.	但我知道不是这样。
+CF_GTReveal/2	视频 CF_GTReveal	蝙蝠侠	Someone spooked Sionis' girlfriend. So he sent her to his safe house -	有人吓到了西昂尼斯的女朋友。所以他把她送去了他的安全屋……
+CF_GTReveal/3	视频 CF_GTReveal	蝙蝠侠	… which was anything but safe.	……那里可一点都不安全。
+CF_GTReveal/4	视频 CF_GTReveal	蝙蝠侠	Sionis showed up later, ready for trouble -	西昂尼斯后来也去了，做好了应付麻烦的准备……
+CF_GTReveal/5	视频 CF_GTReveal	蝙蝠侠	… And found it.	……他也确实碰上了麻烦。
+CF_GTReveal/6	视频 CF_GTReveal	蝙蝠侠	Or so it seemed.	至少看上去是这样。
+CF_GTReveal/7	视频 CF_GTReveal	蝙蝠侠	Roman's always been paranoid. It's probably why he's lasted this long.	罗曼一直都疑神疑鬼。大概就是因为这样，他才能活到今天。
+CF_GTReveal/8	视频 CF_GTReveal	蝙蝠侠	He'd sent in a decoy -	他先派了一个替身进去……
+CF_GTReveal/9	视频 CF_GTReveal	蝙蝠侠	… giving himself the element of surprise…	……这样他就能出其不意……
+CF_GTReveal/10	视频 CF_GTReveal	蝙蝠侠	…but it wasn't enough.	……但这还不够。
+CF_GTReveal/11	视频 CF_GTReveal	蝙蝠侠	There was a fight - Sionis lost.	他们打了起来，西昂尼斯输了。
+CF_GTReveal/12	视频 CF_GTReveal	蝙蝠侠	The killer didn't hesitate to shoot the decoy, but he wanted Roman alive - to access the cash stored at the Gotham Merchants Bank.	凶手毫不犹豫地开枪打死了替身，但他要活捉罗曼，这样才能拿到存放在哥谭商业银行里的钱。
+CF_GTReveal/13	视频 CF_GTReveal	蝙蝠侠	With Sionis under control all that remained was to tie up loose ends.	控制了西昂尼斯，剩下的就是善后了。
+CF_GTReveal/14	视频 CF_GTReveal	蝙蝠侠	But it wasn't the fire that killed Sionis' girlfriend	但杀死西昂尼斯女朋友的，并不是那场火。
+CF_GTReveal/15	视频 CF_GTReveal	蝙蝠侠	What kind of monster forces a man to kill the ones he loves..?	什么样的怪物，会逼一个人亲手杀死他爱的人……？
+CF_GTReveal/16	视频 CF_GTReveal	蝙蝠侠	The Joker.	小丑。
+CF_GTReveal/17	视频 CF_GTReveal	蝙蝠侠	He’s the shadow I’ve been chasing.	他就是我一直在追的那个影子。
+CF_GTReveal/18	视频 CF_GTReveal	蝙蝠侠	Now I know where I'm going - Gotham Merchant's Bank.	现在我知道要去哪里了，哥谭商业银行。
+EP3_AB1_0210_RAD_001	EP3_AB1/0210_RAD	蝙蝠侠	Alfred - I need access to the National Criminal database.	阿尔弗雷德，我需要进入全国罪犯数据库。
+EP3_AB1_0210_RAD_002	EP3_AB1/0210_RAD	阿尔弗雷德	Well, the only way to do that would be to infiltrate the Gotham City Police Department.	那样的话，唯一的办法，就是潜入哥谭市警察局。
+EP3_AB1_0210_RAD_003	EP3_AB1/0210_RAD	蝙蝠侠	Then that's where I'm going.	那我就去那里。
+EP3_AB1_0210_RAD_004	EP3_AB1/0210_RAD	阿尔弗雷德	Sir. You'd need to physically hack into their servers. If you insist on doing something that foolish you'll need a powerful nonlethal weapon. I recommend coming back here to pick up your concussion detonator.	先生。您得亲自去入侵他们的服务器。如果您执意要做这种傻事，就需要一件强力的非致命武器。我建议您回这里来，取您的震荡雷管。
+EP3_AB1_0210_RAD_005	EP3_AB1/0210_RAD	蝙蝠侠	Not a bad idea.	这主意不错。
+EP3_AB1_0250_IWC_001	EP3_AB1/0250_IWC	警官1	8-2? Come in 8-2. Dispatch, Delta 4-4. Can you raise Delta 8-2?	8-2？请回答，8-2。调度中心，这里是德尔塔4-4。你们能联系上德尔塔8-2吗？
+EP3_AB1_0250_IWC_002	EP3_AB1/0250_IWC	GCPD调度员	Stand by, 4-4. Delta 8-2, Delta 8-2, come in. Delta 8-2, come in.	稍等，4-4。德尔塔8-2，德尔塔8-2，请回答。德尔塔8-2，请回答。
+EP3_AB1_0250_IWC_003	EP3_AB1/0250_IWC	GCPD调度员	Delta 8-2, report.	德尔塔8-2，请报告。
+EP3_AB1_0250_IWC_004	EP3_AB1/0250_IWC	GCPD调度员	Delta 4-4, no response from 8-2. Please proceed inside to confirm 8-2's status.	德尔塔4-4，8-2没有回应。请进去确认8-2的情况。
+EP3_AB1_0250_IWC_005	EP3_AB1/0250_IWC	警官1	10-4, Dispatch.	收到，调度中心。
+EP3_AB1_0270_SCO_001	EP3_AB1/0270_SCO	阿尔弗雷德	Welcome home, sir!  The concussion detonator is on your workbench.  Remember - if you use that instead of your fists, you'll do less lasting damage to those police officers and civil servants.	欢迎回家，先生！震荡雷管在您的工作台上。记住，您要是用它代替拳头，就能少给那些警官和公务员留下点永久的伤害。
+EP3_AB1_0270_SCO_002	EP3_AB1/0270_SCO	蝙蝠侠	Noted.	记下了。
+EP3_AB2_0280_RAD_001	EP3_AB2/0280_RAD	阿尔弗雷德	Master Bruce guards have been doubled at police precincts since Loeb's murder. You'll need to find a way to sneak in that won't attract attention. Otherwise you'll never make it to the server room.	布鲁斯少爷，洛布遇害之后，各个警局的警卫都加了一倍。您得想办法偷偷进去，不引起注意。否则，您绝对到不了服务器机房。
+EP3_AB2_0280_RAD_002	EP3_AB2/0280_RAD	蝙蝠侠	Understood. Thanks.	明白。谢谢。
+EP3_AB2_0282_RAD_001	EP3_AB2/0282_RAD	阿尔弗雷德	Master Bruce - I'd recommend against trying to enter the GCPD without your concussion detonator. It's waiting for you here at the Batcave.	布鲁斯少爷，我不建议您不带震荡雷管就去闯GCPD。它就在蝙蝠洞这里等着您呢。
+EP3_AB2_0290_IWC_001	EP3_AB2/0290_IWC	警官2	You believe what went down at the plaza?	广场上出的那档子事，你信吗？
+EP3_AB2_0290_IWC_002	EP3_AB2/0290_IWC	警官3	Yeah. I heard. Ain't buyin' it though.	嗯。我听说了。不过我可不信。
+EP3_AB2_0290_IWC_003	EP3_AB2/0290_IWC	警官2	What do you mean? You saw the guy they brought in.	你什么意思？你都看见他们带回来的那家伙了。
+EP3_AB2_0290_IWC_004	EP3_AB2/0290_IWC	警官3	So wait... we give 'em space to do their little arms deal, but then some 'monster in a cape' drops'em from a building and a Christmas tree breaks his fall? And one of his own thugs walks off with the cash. You buy that?	等一下……咱们让出地方，给他们做那点军火交易，然后有个什么“披着披风的怪物”把他从楼上扔了下来，还正好有棵圣诞树接住了他？然后他自己的一个混混卷了钱走人。你信这套？
+EP3_AB2_0290_IWC_005	EP3_AB2/0290_IWC	警官2	When you put it that way…	你这么一说……
+EP3_AB2_0290_IWC_006	EP3_AB2/0290_IWC	警官3	And so, what? Now we don't get paid? No, sir. I'm gettin' paid, one way or another.	那怎么着？现在咱们就拿不到钱了？没门。我非拿到钱不可，用什么办法都行。
+EP3_AB2_0290_IWC_007	EP3_AB2/0290_IWC	警官2	Marks's got the guy over in interrogation right now. You want to go and rough him up a bit afterwards?	马克斯正在审讯室里审那家伙。等他审完，你想不想去修理他一顿？
+EP3_AB2_0290_IWC_008	EP3_AB2/0290_IWC	警官3	Oh, I'm planning on it.	哦，我正打算去呢。
+EP3_AB2_0290_IWC_009	EP3_AB2/0290_IWC	警官2	Like the way you think.	我就喜欢你这想法。
+EP3_AB2_0310_IWC_000	EP3_AB2/0310_IWC	警官3	Hey - you hear that?	嘿，你听见没有？
+EP3_AB2_0310_IWC_000m	EP3_AB2/0310_IWC	警官4	Yeah. Probably another water pipe bursting.  Love to go take a look, but you know, my shift's over.	听见了。大概又是哪根水管爆了。我倒想去看看，不过你也知道，我下班了。
+EP3_AB2_0310_IWC_001	EP3_AB2/0310_IWC	警官4	Loeb - Loeb understood.  The problem is, Gordon ain't a team player.	洛布，洛布就明白。问题是，戈登不合群。
+EP3_AB2_0310_IWC_002	EP3_AB2/0310_IWC	警官3	Yeah, how's he expect us to survive on a cop's salary?	是啊，他指望我们怎么靠警察的工资活下去？
+EP3_AB2_0310_IWC_003	EP3_AB2/0310_IWC	警官4	Somebody oughtt'a lay boots to 'im.  Show 'im how we do things in Gotham.	该有人去好好踹他几脚。让他知道，在哥谭，咱们是怎么办事的。
+EP3_AB2_0310_IWC_004	EP3_AB2/0310_IWC	警官3	Sign me up for that.	算我一个。
+EP3_AB2_0330_IWC_001	EP3_AB2/0330_IWC	詹姆斯·戈登	I know everyone's still in shock over what happened to commissioner Loeb, but we need to stay focused on our primary targets for tonight.  So far Waylon Jones has been processed - and we're following an anonymous tip on Deathstroke's location - but we've got a ways to go before sunrise.	我知道洛布局长的事，大家都还没缓过来，但我们得专注于今晚的主要目标。到目前为止，韦伦·琼斯已经收押，我们也正在跟进丧钟位置的匿名举报，但在天亮之前，我们还有很多事要做。
+EP3_AB2_0340_IWC_001	EP3_AB2/0340_IWC	詹姆斯·戈登	There's eight assassins in town tonight. From the info we've been gathering, they are among the most dangerous criminals on record - period.	今晚城里有八个刺客。根据我们收集的情报，他们都属于有记录以来最危险的罪犯，绝对是。
+EP3_AB2_0340_IWC_001m	EP3_AB2/0340_IWC	詹姆斯·戈登	After interrogating Waylon Jones, we've learned that they're all competing for a huge bounty which Black Mask has offered for the head of the Bat.	审问韦伦·琼斯之后，我们得知，他们都在争夺一笔巨额赏金，是黑面具出的，要那只蝙蝠的脑袋。
+EP3_AB2_0340_IWC_002	EP3_AB2/0340_IWC	警探	Where do I sign up?	我在哪报名？
+EP3_AB2_0340_IWC_006	EP3_AB2/0340_IWC	警官3	I thought he was a ghost!	我还以为他是个鬼魂呢！
+EP3_AB2_0340_IWC_008	EP3_AB2/0340_IWC	詹姆斯·戈登	Alright cut the chatter, people. Our goal is to ensure order in this city.  So our number one priority becomes bringing in the bat BEFORE these assassins get to him.	好了，都别聊了，各位。我们的目标是确保这座城市的秩序。所以我们的头号任务，就是赶在这些刺客找到那只蝙蝠“之前”，把他抓回来。
+EP3_AB2_0340_IWC_008m	EP3_AB2/0340_IWC	詹姆斯·戈登	Now. The closer it gets to morning, the more desperate the assassins will grow -  and if he's still out there - the more damage they'll cause to the city, as they try to find or attract him.	听着。越接近早晨，刺客们就会越急；如果他还在外头，他们为了找到他、引他出来，就会给这座城市造成更大的破坏。
+EP3_AB2_0340_IWC_012	EP3_AB2/0340_IWC	詹姆斯·戈登	All right, dismissed.	好了，解散。
+EP3_AB2_0345_IWC_001	EP3_AB2/0345_IWC	警官3	Yeah, well they was supposed to be guarding a crime scene, not gabbin'. No wonder the Bat got the drop on'em. Tell'em to keep their eyes open next time.	是啊，可他们本来是该看守犯罪现场的，不是去聊天的。难怪会被那只蝙蝠打个措手不及。告诉他们，下次把眼睛放亮点。
+EP3_AB2_0345_IWC_002	EP3_AB2/0345_IWC	警官3	Alright. Well, do a sweep and report back.	好吧。那，搜查一遍，再向我报告。
+EP3_AB2_0347_RAD_001	EP3_AB2/0347_RAD	阿尔弗雷德	Must you be so brutal, Sir?  These are city employees.	您非得这么粗暴吗，先生？这些可都是市政雇员。
+EP3_AB2_0347_RAD_002	EP3_AB2/0347_RAD	蝙蝠侠	They're as corrupt as they come - and they're in my way.	他们已经腐败到底了，而且他们挡了我的路。
+EP3_AB2_0347_RAD_003	EP3_AB2/0347_RAD	阿尔弗雷德	I wish you'd think twice about that approach, sir.  You never know when you might need their help.  At any rate, your objective is the GCPD Server room. I've marked it on your map.	我希望您能好好想想这种做法，先生。您永远不知道，什么时候会需要他们帮忙。不管怎么说，您的目标是GCPD服务器机房。我已经在您的地图上标出来了。
+EP3_AB2_0352_IWC_001	EP3_AB2/0352_IWC	警官1	Yeah. Kick his ass!	对。揍扁他！
+EP3_AB2_0352_IWC_002	EP3_AB2/0352_IWC	警官2	Hilarious!	笑死我了！
+EP3_AB2_0352_IWC_003	EP3_AB2/0352_IWC	警官3	Serves 'em right, filthy bums.	他们活该，脏兮兮的流浪汉。
+EP3_AB2_0352_IWC_004	EP3_AB2/0352_IWC	警官1	Man, I hate the homeless.	唉，我最恨无家可归的人了。
+EP3_AB2_0352_IWC_005	EP3_AB2/0352_IWC	警官2	Give it to 'em, Jimmy!	给他们点厉害，吉米！
+EP3_AB2_0352_IWC_006	EP3_AB2/0352_IWC	警官3	Yeah!  Right in the jaw!	好！正中下巴！
+EP3_AB2_0354_IWC_001	EP3_AB2/0354_IWC	流浪汉1	I told you's already! What I saw's what I saw.	我早就跟你说过了！我看见什么，就是什么。
+EP3_AB2_0354_IWC_002	EP3_AB2/0354_IWC	警官1	What are you on?	你嗑了什么？
+EP3_AB2_0354_IWC_003	EP3_AB2/0354_IWC	流浪汉1	I done bin clean three days! Likes I said. Thing swooped down out'a nowhere! Huge wings. And claws! It like... threw these dart-things. Paralyzed d'ose bastids!	我都戒了整整三天了！我说过了。那东西不知道从哪里俯冲下来！翅膀好大。还有爪子！它就……扔出那种飞镖一样的东西。把那帮混蛋全弄瘫了！
+EP3_AB2_0354_IWC_005	EP3_AB2/0354_IWC	警官1	Paralyzing dart-things!?' Wha- You think I'm a schmuck? Huh!? I look like a schmuck to you?	会把人弄瘫的飞镖！？什——你当我是傻子？啊！？我在你看来像个傻子吗？
+EP3_AB2_0354_IWC_006	EP3_AB2/0354_IWC	流浪汉1	Nah. I ain't sayin' that.	不是。我可没这么说。
+EP3_AB2_0354_IWC_007	EP3_AB2/0354_IWC	警官2	Oh, he's definitely on something. I got a guy in lockup who can sell whatever he's carrying…	哦，他肯定是嗑了什么。我这里拘留室有个家伙，不管他身上带着什么，都能卖出去……
+EP3_AB2_0354_IWC_008	EP3_AB2/0354_IWC	警官1	Yea, yeah - In a minute. Gotta get his story straight first.	行，行，等一下。先得把他说的事弄清楚。
+EP3_AB2_0354_IWC_009	EP3_AB2/0354_IWC	警官1	Now let's go through it again.	现在，咱们再从头来一遍。
+EP3_AB2_0359_IWC_000	EP3_AB2/0359_IWC	霍华德·布兰登	Alright - listen up.	好了，都听着。
+EP3_AB2_0359_IWC_000l	EP3_AB2/0359_IWC	霍华德·布兰登	While you jokers were playing clean-up crew at Blackgate, I was making us some money.	你们这帮活宝在黑门监狱打扫战场的时候，我在给咱们挣钱。
+EP3_AB2_0359_IWC_000m	EP3_AB2/0359_IWC	霍华德·布兰登	I worked out a deal with our pal Black Mask. If any of us can kill the Bat before the assassins get to him, we get the bounty - all fifty million dollars of it.	我跟咱们的朋友黑面具谈成了一笔交易。只要咱们有谁能赶在那些刺客之前杀了那只蝙蝠，赏金就归咱们，整整五千万美元。
+EP3_AB2_0359_IWC_001	EP3_AB2/0359_IWC	霍华德·布兰登	For those of you who ain't too good with the math, that means we all retire early.	给你们当中算术不太好的说一声，这意味着，咱们全都可以提早退休。
+EP3_AB2_0359_IWC_002	EP3_AB2/0359_IWC	特警4	Nice!	太好了！
+EP3_AB2_0359_IWC_003	EP3_AB2/0359_IWC	特警5	That's what I'm talkin' about.	这才像话嘛。
+EP3_AB2_0359_IWC_004	EP3_AB2/0359_IWC	特警1	Let's take 'im down, then!	那咱们就去干掉他！
+EP3_AB2_0359_IWC_005	EP3_AB2/0359_IWC	特警2	Yeah, what are we waitin' for?	是啊，咱们还等什么？
+EP3_AB2_0359_IWC_006	EP3_AB2/0359_IWC	霍华德·布兰登	Enough. We only get one night to get this done.  So whatever they put you on tonight - I want you to blow it off. Finding and killing the Bat is your number one priority.  That clear?	够了。要办成这件事，咱们只有一个晚上。所以今晚不管他们派你们干什么，都给我甩到一边去。找到并杀掉那只蝙蝠，就是你们的头号任务。清楚了吗？
+EP3_AB2_0359_IWC_010	EP3_AB2/0359_IWC	特警1	Yes sir!	清楚了，长官！
+EP3_AB2_0359_IWC_011	EP3_AB2/0359_IWC	特警5	All clear!	全都清楚！
+EP3_AB2_0359_IWC_012	EP3_AB2/0359_IWC	特警4	Clear as day, sir.	清楚得很，长官。
+EP3_AB2_0359_IWC_013	EP3_AB2/0359_IWC	特警2	You got it!	没问题！
+EP3_AB2_0359_IWC_014	EP3_AB2/0359_IWC	特警3	Sir, yes sir!	长官，是，长官！
+EP3_AB2_0359_IWC_015	EP3_AB2/0359_IWC	霍华德·布兰登	Questions? Shout 'em out.	有问题吗？大声问出来。
+EP3_AB2_0359g_IWC_001	EP3_AB2/0359g_IWC	特警4	How we gonna keep this from Gordon and the rest of the force?	这事咱们怎么瞒着戈登和局里其他人？
+EP3_AB2_0359g_IWC_002	EP3_AB2/0359g_IWC	霍华德·布兰登	Well for starters, you're gonna keep your damn trap shut.  Anyone else?	这个嘛，首先，你给我把那张破嘴闭上。还有谁？
+EP3_AB2_0359l_IWC_001	EP3_AB2/0359l_IWC	特警5	Sir, what about the assassins?  Will they see us as competition?	长官，那些刺客怎么办？他们会不会把咱们当成竞争对手？
+EP3_AB2_0359l_IWC_002	EP3_AB2/0359l_IWC	特警6	Yeah. I didn't sign up to be on those guys' hit list.	是啊。我当特警，可不是为了上那帮家伙的死亡名单。
+EP3_AB2_0359l_IWC_003	EP3_AB2/0359l_IWC	霍华德·布兰登	Look. Y'all put your lives at risk when you signed up for SWAT. Now you want to make the big money, you're going to have to accept bigger risk. That's how it works.  Anyone wants out can hand me their badge.	听着。你们报名当特警的时候，就把命豁出去了。现在你们想挣大钱，就得冒更大的险。事情就是这样。谁想退出，就把警徽交给我。
+EP3_AB2_0359l_IWC_004	EP3_AB2/0359l_IWC	霍华德·布兰登	Didn't think so. We good to go?	我就知道没有。咱们都准备好了吧？
+EP3_AB2_0359m_IWC_001	EP3_AB2/0359m_IWC	特警5	Wait. Branden - how do we know Black Mask will keep his end of the deal - if we do kill the Bat.	等一下。布兰登，就算我们真的杀了那只蝙蝠，我们怎么知道黑面具会说话算话？
+EP3_AB2_0359m_IWC_002	EP3_AB2/0359m_IWC	霍华德·布兰登	He's good for the cash, trust me.  And I know where he's stashing it.	他付得起这笔钱，相信我。而且我知道他把钱藏在哪。
+EP3_AB2_0359m_IWC_003	EP3_AB2/0359m_IWC	特警5	If you know where he's got the cash, why don't we go get it?	既然你知道他的钱在哪，咱们干嘛不直接去拿？
+EP3_AB2_0359m_IWC_004	EP3_AB2/0359m_IWC	霍华德·布兰登	'cause the last thing we need is a war with Black Mask and his men. Come on guys, let's do this.	因为咱们最不需要的，就是跟黑面具和他的手下开战。来吧，伙计们，咱们动手。
+EP3_AB2_0359v_IWC_001	EP3_AB2/0359v_IWC	警官4	Then we treat him like any other scumbag - if we can't find dirt, we make our own.	那咱们就拿他当别的人渣一样对付。要是找不到把柄，咱们就自己造一个。
+EP3_AB2_0359v_IWC_002	EP3_AB2/0359v_IWC	警官3	I'm listenin'.	我听着呢。
+EP3_AB2_0359v_IWC_003	EP3_AB2/0359v_IWC	警官4	What if Captain Gordon allowed all the perps in the holding cells to go free?	要是戈登警长把拘留室里的罪犯全都放跑了呢？
+EP3_AB2_0359v_IWC_004	EP3_AB2/0359v_IWC	警官5	You mean... we set'em loose?	你是说……咱们把他们放出来？
+EP3_AB2_0359v_IWC_005	EP3_AB2/0359v_IWC	警官4	Little prison riot, right here in GCPD. Makes him look like he doesn't have control, right?	就在GCPD这里，来一场小小的囚犯暴动。让他看起来根本管不住局面，对吧？
+EP3_AB2_0359v_IWC_006	EP3_AB2/0359v_IWC	警官3	I like it. How do we make it happen?	我喜欢。咱们怎么弄？
+EP3_AB2_0359v_IWC_007	EP3_AB2/0359v_IWC	警官4	Lemme think a minute.	让我想一下。
+EP3_AB2_0359v_IWC_008	EP3_AB2/0359v_IWC	警官3	Did ya figure something out?	你想出什么来没有？
+EP3_AB2_0359v_IWC_009	EP3_AB2/0359v_IWC	警官4	I'm still thinkin'. Calm down.	我还在想呢。别急。
+EP3_AB2_0380_IWC_003	EP3_AB2/0380_IWC	马克斯	So what does this 'disruptor' of yours do?	那，你这个“干扰器”是干什么用的？
+EP3_AB2_0380_IWC_004	EP3_AB2/0380_IWC	“大嘴巴”	Little bit of this... Little bit of that. Mostly though, it does a whole lotta none-of-your-damn business.	干一点这个……干一点那个。不过呢，它最大的用处，就是干些关你屁事的事。
+EP3_AB2_0380_IWC_005	EP3_AB2/0380_IWC	马克斯	You wanna play it like that? Alright. Maybe I'll have the guys over at evidence lockup take a look. They can get kinda rough, though. Hope it's not fragile.	你想这么玩是吧？行。那我也许就让证物室的伙计们来看看。不过他们下手可能有点重。但愿它不怕摔。
+EP3_AB2_0390_IWC_001	EP3_AB2/0390_IWC	“大嘴巴”	You want to play hardball, buddy?  How's about I tell my cousin at the Gazette about the payments you boys' been extortin' from Penguin and the like?	你想来硬的，哥们？你说，要是我去告诉我在《公报》的表哥，说你们这帮小子一直在敲诈企鹅人他们那些人，怎么样？
+EP3_AB2_0390_IWC_002	EP3_AB2/0390_IWC	马克斯	Scum like you's got a cousin at the Gazette? 'spect me to believe that?	你这种人渣，在《公报》还有表哥？你指望我相信这个？
+EP3_AB2_0390_IWC_003	EP3_AB2/0390_IWC	“大嘴巴”	Don't see ya callin' evidence lockup, now, do I? You cops are all the same. You ain't gettin' nothing' out'a me.	可我怎么没看见你给证物室打电话啊？你们警察全都一个样。你别想从我嘴里问出一个字。
+EP3_AB2_0390_IWC_004	EP3_AB2/0390_IWC	马克斯	Like I said, I got all night.	我说过了，我有一整晚的时间。
+EP3_AB2_0390_IWC_005	EP3_AB2/0390_IWC	“大嘴巴”	You and me both, pal.	我也一样，哥们。
+EP3_AB2_0400_IWC_001	EP3_AB2/0400_IWC	“大嘴巴”	Not you again!	怎么又是你！
+EP3_AB2_0405_ITG_000m	EP3_AB2/0405_ITG	蝙蝠侠	Talk. Or you won't be walking anywhere. Ever.	说。不然你以后哪里都走不了。永远。
+EP3_AB2_0405_ITG_001	EP3_AB2/0405_ITG	“大嘴巴”	No way! You gotta answer for droppin' me off that rooftop, buddy.	没门！你把我从屋顶上扔下去，这笔账你得还，哥们。
+EP3_AB2_0405_ITG_002	EP3_AB2/0405_ITG	蝙蝠侠	No. You have to answer to me. How does this 'disruptor' work?	不对。是你得给我个交代。这个“干扰器”是怎么用的？
+EP3_AB2_0405_ITG_003	EP3_AB2/0405_ITG	“大嘴巴”	Ask one of the pigs. They got it in evidence lock-up.	去问那些条子吧。东西在他们证物室里。
+EP3_AB2_0405_ITG_004	EP3_AB2/0405_ITG	蝙蝠侠	How bout we take a little walk up to the roof?	要不咱们俩到屋顶上散个步？
+EP3_AB2_0405_ITG_005	EP3_AB2/0405_ITG	“大嘴巴”	Okay! Okay! You win. It... It jams weapons, overrides electronic locks, alright? Now... you gonna let me go?	好吧！好吧！你赢了。它……它能让武器卡壳，能破解电子锁，行了吧？现在……你会放我走了吧？
+EP3_AB2_0405_ITG_006	EP3_AB2/0405_ITG	蝙蝠侠	How'd that work out for you last time?	上次你这么说，后来怎么样了？
+EP3_AB2_0430_IWC_001	EP3_AB2/0430_IWC	流浪汉2	Hey. We got rights!	嘿。我们有人权！
+EP3_AB2_0430_IWC_002	EP3_AB2/0430_IWC	警官2	Who told you that? Huh? Your buddy, Anarky?	谁跟你说的？啊？你的好朋友安纳奇？
+EP3_AB2_0430_IWC_003	EP3_AB2/0430_IWC	流浪汉2	He will wipe this city clean of your filth!	他会把你们这些脏东西，从这座城市里清得干干净净！
+EP3_AB2_0430_IWC_004	EP3_AB2/0430_IWC	警官2	Yeah? If he's gonna wipe things clean, he should start with you!	是吗？要是他想清理脏东西，就该先从你开始！
+EP3_AB2_0430_IWC_005	EP3_AB2/0430_IWC	警官4	Good one.	说得好。
+EP3_AB2_0440_SCO_001	EP3_AB2/0440_SCO	蝙蝠侠	Get yourself to a shelter.	你去找个收容所吧。
+EP3_AB2_0440_SCO_002	EP3_AB2/0440_SCO	流浪汉1	You kiddin'? That's where they round us up!	你开什么玩笑？他们就是在那里抓我们的！
+EP3_AB2_0440_SCO_003	EP3_AB2/0440_SCO	流浪汉1	You don't get it. Anarky gets it, but you... you don't get it, man!	你不明白。安纳奇就明白，可你……你就是不明白，老兄！
+EP3_AB2_0475_IWC_001	EP3_AB2/0475_IWC	警官1	Are you listening to me, I don't care what's going on out there, I gotta deal with this problem. If I don't give this bastard what he wants, he'll send the tape to the press. What the hell am I supposed to do?	你到底有没有在听我说话？我不管外头出了什么事，我得处理这个麻烦。要是我不把这个混蛋要的东西给他，他就会把录音寄给媒体。我他妈该怎么办？
+EP3_AB2_0475_IWC_002	EP3_AB2/0475_IWC	警官1	That's the best you got? How'm I gonna whack'em if I don't know who he is!? Guy's a mystery. Complete friggin' enigma. Yeah, Great advice. Thanks.	你就只有这点主意？我连他是谁都不知道，怎么干掉他！？这家伙来路不明。整个就是个他妈的谜。是啊，真是好建议。谢了。
+EP3_AB2_0490_IWC_002	EP3_AB2/0490_IWC	芭芭拉·戈登	He's out there catching the criminals that you let walk free!	他在外头，抓的就是你们放走的那些罪犯！
+EP3_AB2_0490_IWC_003	EP3_AB2/0490_IWC	詹姆斯·戈登	He is the worst kind of criminal. The kind who thinks their actions are justified - who acts completely outside the system -	他是最坏的那种罪犯。那种人觉得自己做什么都有道理，完全不受体制约束——
+EP3_AB2_0490_IWC_004	EP3_AB2/0490_IWC	芭芭拉·戈登	The system is broken!	这个体制已经坏掉了！
+EP3_AB2_0490_IWC_005	EP3_AB2/0490_IWC	詹姆斯·戈登	Barbara!  Wait.	芭芭拉！等等。
+EP3_AB2_0510_IWC_000m	EP3_AB2/0510_IWC	警官2	Shouldn't you be searching your quadrant?	你不是该去搜查你负责的那一片吗？
+EP3_AB2_0510_IWC_001	EP3_AB2/0510_IWC	警官1	Eh. I'll leave that for the boys in SWAT.	哎。我就把那个留给特警队的弟兄们吧。
+EP3_AB2_0510_IWC_002	EP3_AB2/0510_IWC	警官2	Why's that?	为什么？
+EP3_AB2_0510_IWC_003	EP3_AB2/0510_IWC	警官1	Ain't you heard?  Branden made a deal with Black Mask. They're tryin' to kill the Bat and collect the bounty.	你没听说吗？布兰登跟黑面具做了笔交易。他们想杀了那只蝙蝠，拿赏金。
+EP3_AB2_0510_IWC_004	EP3_AB2/0510_IWC	警官2	You've got to be kidding me. Gordon know about this?	你一定是在跟我开玩笑。戈登知道这事吗？
+EP3_AB2_0510_IWC_005	EP3_AB2/0510_IWC	警官1	Probably. But what's he gonna do? What can he do?  Hell he's lucky if Branden and those guys ever listen to him.	大概知道吧。可他要怎么办？他能怎么办？说实在的，布兰登那帮人肯听他一次，他就该偷笑了。
+EP3_AB2_0510_IWC_006	EP3_AB2/0510_IWC	警官2	This department is so screwed! Hey, how do we get in on the bounty?	这个局算是完蛋了！嘿，那赏金咱们怎么也去分一份？
+EP3_AB2_0520_RAD_001	EP3_AB2/0520_RAD	蝙蝠侠	Alfred. I can't access the evidence locker. I need an alternate route.	阿尔弗雷德。我进不了证物室。我需要另一条路线。
+EP3_AB2_0520_RAD_002	EP3_AB2/0520_RAD	阿尔弗雷德	The 'evidence locker', sir? Well, according to these schematics, it adjoins an old elevator shaft which you can access via the infirmary. You should be able to break in from there. I've added it to your map.	“证物室”吗，先生？根据这些图纸，它紧挨着一个旧电梯井，您可以从医务室进入那个电梯井。您应该可以从那里破墙进去。我已经在您的地图上加上了。
+EP3_AB2_0555_IWC_001	EP3_AB2/0555_IWC	特警4	It's gotta look like an accident - like Gordon lost control. What we need is a classic prison riot.	得让它看起来像个意外，好像是戈登控制不住局面。咱们需要的，是一场经典的囚犯暴动。
+EP3_AB2_0555_IWC_002	EP3_AB2/0555_IWC	毒液打手1	You want a riot? Let me out.	你们想要暴动？放我出来。
+EP3_AB2_0555_IWC_003	EP3_AB2/0555_IWC	特警4	Easy, tiger. There's cameras around here. We ain't letting no one out.	悠着点，大块头。这一带到处是摄像头。我们可不会放任何人出来。
+EP3_AB2_0555_IWC_004	EP3_AB2/0555_IWC	特警6	He's got a point. Let this lunatic  loose, it'll be friggin' pandemonium in here.	他说得有道理。把这个疯子放出来，这里就会他妈的天下大乱。
+EP3_AB2_0555_IWC_005	EP3_AB2/0555_IWC	毒液打手1	I said. Let me out.	我说了。放我出来。
+EP3_AB2_0555_IWC_006	EP3_AB2/0555_IWC	特警4	Like I said. We ain't lettin' no one out.	我也说了。我们不会放任何人出来。
+EP3_AB2_0555_IWC_007	EP3_AB2/0555_IWC	特警4	But ain't no harm in tellin' him about that latching mechanism on that door there.	不过，跟他说说那扇门的锁闩，倒也没什么坏处。
+EP3_AB2_0555_IWC_008	EP3_AB2/0555_IWC	特警5	That one we just had repaired?	咱们刚叫人修过的那扇？
+EP3_AB2_0555_IWC_009	EP3_AB2/0555_IWC	特警4	Well, to be honest I don't know how well it was repaired.	这个嘛，说实话，我不知道修得怎么样。
+EP3_AB2_0555_IWC_010	EP3_AB2/0555_IWC	毒液打手1	If I was you pigs, I'd get going -	我要是你们这帮条子，现在就赶紧走——
+EP3_AB2_0555_IWC_011	EP3_AB2/0555_IWC	特警4	We'll be outta your way soon enough.	我们很快就不碍你的事了。
+EP3_AB2_0560_IWC_001	EP3_AB2/0560_IWC	混混1	Hey... what are you supposed to be?	嘿……你这算是扮什么？
+EP3_AB2_0560_IWC_002	EP3_AB2/0560_IWC	混混2	What the hell's HE doin' here!?	“他”在这里干什么！？
+EP3_AB2_0560_IWC_003	EP3_AB2/0560_IWC	混混3	He's come for us!	他来抓我们了！
+EP3_AB2_0560_IWC_004	EP3_AB2/0560_IWC	混混4	Hey! You! You broke my arm, y'know that!?	嘿！你！你把我的胳膊打断了，你知不知道！？
+EP3_AB2_0560_IWC_005	EP3_AB2/0560_IWC	混混5	I hear there's a huge price on your head. Come to turn it in?	我听说你的脑袋值一大笔钱。你是来自首领赏的吗？
+EP3_AB2_0560_IWC_006	EP3_AB2/0560_IWC	混混1	Nice outfit, freak. I'm sure your parents are proud.	打扮得不错啊，怪胎。我敢肯定，你爸妈一定很为你骄傲。
+EP3_AB2_0560_IWC_007	EP3_AB2/0560_IWC	混混2	Is... is that him?	那……那是他吗？
+EP3_AB2_0560_IWC_008	EP3_AB2/0560_IWC	混混3	He's workin' with the cops now?	他现在跟警察一伙了？
+EP3_AB2_0560_IWC_009	EP3_AB2/0560_IWC	混混4	He's lucky there's bars between us or I'd put the hurt on'em.	算他走运，有栏杆隔着我们，不然我就给他点颜色看看。
+EP3_AB2_0560_IWC_010	EP3_AB2/0560_IWC	混混5	Now I heard the rumors - but I didn't think he was real.	我倒是听过那些传言，但我没想到他真的存在。
+EP3_AB2_0687_SCO_001	EP3_AB2/0687_SCO	警官3	I don't understand - you let them out just to beat them up?	我不明白，你把他们放出来，就是为了揍他们一顿？
+EP3_AB2_0687_SCO_002	EP3_AB2/0687_SCO	蝙蝠侠	I didn't start the riot. It was Branden and his SWAT officers.	暴动不是我挑起的。是布兰登和他的特警。
+EP3_AB2_0687_SCO_003	EP3_AB2/0687_SCO	警官3	Bull. A cop wouldn't do something like that.	胡扯。警察才不会做这种事。
+EP3_AB2_0687_SCO_004	EP3_AB2/0687_SCO	蝙蝠侠	You must be new here.	你肯定是新来的。
+EP3_AB2_0690_SCO_001	EP3_AB2/0690_SCO	警官3	Branden. Taking a few bucks here 'n there's no big deal, but those guys don't know when to quit.	布兰登。时不时拿几块钱，没什么大不了的，可那帮家伙就是不知道见好就收。
+EP3_AB2_0690_SCO_002	EP3_AB2/0690_SCO	蝙蝠侠	You could do the right thing - turn them in.	你可以做正确的事，检举他们。
+EP3_AB2_0690_SCO_003	EP3_AB2/0690_SCO	警官3	'And end up dead, no thank you'.	然后把命丢了？不用了，谢谢。
+EP3_AB2_0692_IWC_001	EP3_AB2/0692_IWC	急救员1	250. Charging!	250。充电！
+EP3_AB2_0692_IWC_002	EP3_AB2/0692_IWC	急救员2	Clear?	都让开了吗？
+EP3_AB2_0692_IWC_003	EP3_AB2/0692_IWC	急救员1	CLEAR!	让开！
+EP3_AB2_0692_IWC_006	EP3_AB2/0692_IWC	急救员2	I got a pulse!	我摸到脉搏了！
+EP3_AB2_0692_IWC_007	EP3_AB2/0692_IWC	急救员1	Alright. Call it in. Let's get him to Gotham General.	好。通知一声。咱们送他去哥谭综合医院。
+EP3_AB2_0692_IWC_008	EP3_AB2/0692_IWC	急救员2	Will do - soon as he stabilizes.	好的，等他一稳定下来就去。
+EP3_AB2_0694_SCO_001	EP3_AB2/0694_SCO	急救员2	Please. We don't want any trouble.	求求你。我们不想惹麻烦。
+EP3_AB2_0694_SCO_002	EP3_AB2/0694_SCO	蝙蝠侠	I'm not here to hurt you.	我不是来伤害你们的。
+EP3_AB2_0760_CIN_004m	EP3_AB2/0760_CIN	蝙蝠侠	Easy…	别紧张……
+EP3_AB2_0760_CIN_005	EP3_AB2/0760_CIN	蝙蝠侠	I need access to the National Criminal Database.	我需要进入全国罪犯数据库。
+EP3_AB2_0760_CIN_006	EP3_AB2/0760_CIN	芭芭拉·戈登	It's right here.	就在这里。
+EP3_AB2_0760_CIN_007	EP3_AB2/0760_CIN	蝙蝠侠	Hmmm… You must spend a lot of time here…	嗯……你一定常来这里……
+EP3_AB2_0760_CIN_008	EP3_AB2/0760_CIN	芭芭拉·戈登	Cool Pwnbox - you're bypassing the network's security. But you'll need to physically bridge the intranet to the external telecom wires if you want to uplink remotely.	这破解盒真酷，你在绕过网络的安保。不过你要是想远程接入，就得亲手把内网接到外面的电信线路上。
+EP3_AB2_0760_CIN_009	EP3_AB2/0760_CIN	蝙蝠侠	This kind of knowledge could get a young girl into a lot of trouble.	小姑娘知道这种东西，会惹上大麻烦的。
+EP3_AB2_0760_CIN_010	EP3_AB2/0760_CIN	芭芭拉·戈登	They run under the building.	它们从大楼底下过。
+EP3_AB2_0760_CIN_011	EP3_AB2/0760_CIN	蝙蝠侠	What does?	什么东西？
+EP3_AB2_0760_CIN_012	EP3_AB2/0760_CIN	芭芭拉·戈登	The telecom wires.  You can access them through the sewers.	电信线路。你从下水道就能碰到。
+EP3_AB2_0760_CIN_014	EP3_AB2/0760_CIN	芭芭拉·戈登	Wait... Why do you do what you do?	等等……你为什么要做你做的这些事？
+EP3_AB2_0760_CIN_015	EP3_AB2/0760_CIN	蝙蝠侠	Because I made a promise.	因为我许过一个承诺。
+EP3_AB2_0760_CIN_019	EP3_AB2/0760_CIN	蝙蝠侠	Get out of here.	你离开这里。
+EP3_AB3_0770_PSO_001	EP3_AB3/0770_PSO	警官2	HOLD YOUR FIRE!	别开枪！
+EP3_AB3_0770_PSO_002	EP3_AB3/0770_PSO	芭芭拉·戈登	You idiots. It's me! What are you thinking?	你们这帮白痴。是我！你们在想什么？
+EP3_AB3_0770_PSO_004	EP3_AB3/0770_PSO	警官2	Who were you talking to in there?	你刚才在里面跟谁说话？
+EP3_AB3_0770_PSO_005	EP3_AB3/0770_PSO	芭芭拉·戈登	Voice chat on my laptop you idiots!    What decade do you people live in? Jeez.	用我的笔记本电脑语音聊天啊，你们这帮白痴！你们活在哪个年代啊？天哪。
+EP3_AB3_0770_PSO_006	EP3_AB3/0770_PSO	警官2	You got a mouth on you, you know that?	你这张嘴可真厉害，你知道吗？
+EP3_AB3_0770_PSO_007	EP3_AB3/0770_PSO	芭芭拉·戈登	Yeah. It's attached to my brain. Whereas yours is attached to your butt.	是啊。我的嘴连着我的脑子。你的嘴，连着你的屁股。
+EP3_AB3_0770_PSO_008	EP3_AB3/0770_PSO	警官3	Your father know you talk like this?	你爸爸知道你这么说话吗？
+EP3_AB3_0770_PSO_009	EP3_AB3/0770_PSO	芭芭拉·戈登	No. But he knows about the drugs you took out of evidence last week.	不知道。不过他知道你上礼拜从证物里拿走了毒品。
+EP3_AB3_0770_PSO_010	EP3_AB3/0770_PSO	警官3	Alright, that's enough out'a you.	好了，你说够了。
+EP3_AB3_0770_PSO_011	EP3_AB3/0770_PSO	警官2	Time to leave, missy.	该走了，小姐。
+EP3_AB3_0770_PSO_012	EP3_AB3/0770_PSO	芭芭拉·戈登	Fine. I'm leaving. Now. I'm walking away. Later losers.	行。我走。现在就走。我走远了。回头见，废物们。
+EP3_AB3_0780_RAD_002	EP3_AB3/0780_RAD	蝙蝠侠	Alfred.  I'm on my way out - but before I can access the server remotely, I need to hack into the telecom wires under the GCPD .	阿尔弗雷德。我正要出去，不过要远程访问服务器，我得先入侵GCPD底下的电信线路。
+EP3_AB3_0780_RAD_003	EP3_AB3/0780_RAD	阿尔弗雷德	You should be able to access them from the sewers which run below the building. I'll peg the closest entrance on your map.	您应该可以从大楼底下的下水道接触到那些线路。我会在您的地图上标出最近的入口。
+EP3_AB3_0787_IWC_001	EP3_AB3/0787_IWC	霍华德·布兰登	Bat's on the run and headed this way. Let's secure this room. Fan out!	那只蝙蝠在逃，正往这边来。咱们把这个房间守好。散开！
+EP3_AB3_0787_IWC_002	EP3_AB3/0787_IWC	霍华德·布兰登	Remember: shoot to kill - and when Gordon asks, the Bat shot first.	记住：开枪就要打死他。要是戈登问起来，就说是那只蝙蝠先开的枪。
+EP3_AB3_0787_IWC_003	EP3_AB3/0787_IWC	特警4	Sir - they say the Bat doesn't have a gun.	长官，他们说那只蝙蝠没有枪。
+EP3_AB3_0787_IWC_004	EP3_AB3/0787_IWC	霍华德·布兰登	Of course he's got a gun! And if he ain't got one, then you know what to do. It's not like you haven't done it before.	他当然有枪！要是他没有，你就知道该怎么做了吧。这种事你又不是没做过。
+EP3_AB3_0787_IWC_005	EP3_AB3/0787_IWC	特警4	Sir. Yes sir!	长官。是，长官！
+EP3_AB3_0820_IWC_001	EP3_AB3/0820_IWC	霍华德·布兰登	There he is!	他在那里！
+EP3_AB3_0820_IWC_002	EP3_AB3/0820_IWC	霍华德·布兰登	Stop him!	拦住他！
+EP3_AB3_0840_IWC_001	EP3_AB3/0840_IWC	霍华德·布兰登	Sonuva bitch! To the roof!	狗娘养的！去屋顶！
+EP3_AB3_0840_IWC_002	EP3_AB3/0840_IWC	特警1	You heard him! Go! Go!	你们都听见他说的了！快！快！
+EP3_AB3_0870_CIN_002	EP3_AB3/0870_CIN	蝙蝠侠	I don't want to hurt you.  But you need to stay out of my way.	我不想伤害你。但你别挡我的路。
+EP3_AB3_0870_CIN_003	EP3_AB3/0870_CIN	詹姆斯·戈登	Never.	休想。
+EP3_AB3_0870_CIN_004	EP3_AB3/0870_CIN	蝙蝠侠	Listen, I'm on your side.	听着，我是站在你这边的。
+EP3_AB3_0870_CIN_005	EP3_AB3/0870_CIN	詹姆斯·戈登	My side? My side works within the law. My side doesn't leave suspects with broken bones, and missing teeth. We've earned Gotham's respect.	我这边？我这边是依法办事的。我这边不会把嫌犯打得骨头断、牙齿掉。哥谭的尊重，是我们挣来的。
+EP3_AB3_0870_CIN_006	EP3_AB3/0870_CIN	蝙蝠侠	If that were true, I wouldn't be here.	要真是那样，我就不会在这里了。
+EP3_AB3_0870_CIN_007	EP3_AB3/0870_CIN	霍华德·布兰登	Gordon! Clear the line of fire!	戈登！别挡着射击线！
+EP3_AB3_0870_CIN_008	EP3_AB3/0870_CIN	詹姆斯·戈登	Hold your fire! If he moves, take him down!	都别开枪！他要是敢动，就放倒他！
+EP3_AB3_0870_CIN_009	EP3_AB3/0870_CIN	詹姆斯·戈登	You've got nowhere to run.	你无路可逃了。
+EP3_AB3_0870_CIN_010	EP3_AB3/0870_CIN	霍华德·布兰登	Move Gordon. I'm taking him down -	让开，戈登。我要干掉他——
+EP3_AB4_0905_RAD_001	EP3_AB4/0905_RAD	阿尔弗雷德	Sir, I've highlighted a nearby manhole on your map. Those sewer tunnels lead directly under the GCPD.	先生，我已经在您的地图上标出了附近的一个检修井。那些下水道隧道直通GCPD底下。
+EP3_AB4_0905_RAD_002	EP3_AB4/0905_RAD	蝙蝠侠	Good work, Alfred.	干得好，阿尔弗雷德。
+EP3_AB4_0905_RAD_003	EP3_AB4/0905_RAD	阿尔弗雷德	And Sir, do try to keep out of the uh... muck down there. Remember who has to clean your suit.	还有，先生，请您尽量别沾上底下的，呃……脏东西。别忘了，是谁得给您洗战衣。
+EP3_AB4_0920_IWC_001	EP3_AB4/0920_IWC	特警4	I heard the Bat got away. Branden's pissed as hell.	我听说那只蝙蝠跑了。布兰登气得要命。
+EP3_AB4_0920_IWC_002	EP3_AB4/0920_IWC	特警5	He kicked Branden's ass from what I heard.	我听说，他把布兰登揍了个够呛。
+EP3_AB4_0920_IWC_003	EP3_AB4/0920_IWC	特警4	That mean he's giving up on cashing in on the bounty?	那他是不是不打算拿那笔赏金了？
+EP3_AB4_0920_IWC_004	EP3_AB4/0920_IWC	特警5	Hell no! If I know him, it'll just make him want it more.	才不会！照我对他的了解，这只会让他更想要。
+EP3_AB4_0920_IWC_005	EP3_AB4/0920_IWC	特警4	Don't get me wrong. I'm in on this thing with everyone else. But how does he plan to beat those assassins at their own game? I mean they're some of the best killers in the world.	你别误会。这事我跟大家一样有份。可他打算怎么在那些刺客的拿手好戏上赢过他们？我是说，他们可是全世界最厉害的杀手。
+EP3_AB4_0920_IWC_006	EP3_AB4/0920_IWC	特警5	You know Branden. I don't think he's planning anything. Just doing the first thing that pops into his head.	你也知道布兰登。我看他什么打算都没有。脑子里先冒出什么，他就干什么。
+EP3_AB4_0920_IWC_007	EP3_AB4/0920_IWC	特警4	Yeah well that ain't gonna work this time.	是啊，不过这次可行不通。
+EP3_AB4_0920_IWC_008	EP3_AB4/0920_IWC	特警5	It's worked for him in the past…	以前他这么干，倒是都成了……
+EP3_AB4_0920_IWC_009	EP3_AB4/0920_IWC	特警4	Yeah. I guess it has!	是啊。我想也是！
+EP3_AB4_0946_IWC_002	EP3_AB4/0946_IWC	黑面具混混2	Could be worse. At least he sent an expert martial artist to protect us down here.	本来还可能更糟呢。至少他派了个武术专家，在这底下保护咱们。
+EP3_AB4_0946_IWC_003	EP3_AB4/0946_IWC	黑面具混混1	Protect us from what? The rats?	保护咱们什么？防老鼠吗？
+EP3_AB4_0946_IWC_004	EP3_AB4/0946_IWC	黑面具混混2	No. The Bat you idiot.	不是。防那只蝙蝠，你这白痴。
+EP3_AB4_0946_IWC_005	EP3_AB4/0946_IWC	黑面具混混1	The Bat. The Bat's got better things to do tonight than hang out in the sewers.	那只蝙蝠。那只蝙蝠今晚有的是更要紧的事，才不会在下水道里闲逛呢。
+EP3_AB4_0946_IWC_006	EP3_AB4/0946_IWC	黑面具混混2	I hope you're right but just in case, I'm glad we've got ol' Kung Fu on our side.	希望你说得对，不过以防万一，有那位“功夫大师”站在咱们这边，我还是挺高兴的。
+EP3_AB4_0946_IWC_007	EP3_AB4/0946_IWC	黑面具混混1	Whatever makes you feel better. I'm just worried about how I'm gonna get this smell outta my clothes.	你觉得安心就行。我只担心，我衣服上这股味要怎么弄掉。
+EP3_AB4_0960_IWC_001	EP3_AB4/0960_IWC	黑面具混混3	I said, you gotta hit the button to open the gate!	我说，你得按那个按钮，才能开门！
+EP3_AB4_0960_IWC_002	EP3_AB4/0960_IWC	黑面具混混1	Nah, I already ate! Just tell me how to work this thing!	开饭？我不饿，我吃过了！你就告诉我，这玩意怎么弄！
+EP3_AB4_0960_IWC_003	EP3_AB4/0960_IWC	黑面具混混3	Hit the button to open the gate!	按那个按钮，快开门！
+EP3_AB4_0960_IWC_004	EP3_AB4/0960_IWC	黑面具混混1	I know I'm late! I just wanna get down there.	我知道，我会快点的！我就是想赶紧下去。
+EP3_AB4_0960_IWC_005	EP3_AB4/0960_IWC	黑面具混混3	Seriously?	你认真的？
+EP3_AB4_0964_IWC_001	EP3_AB4/0964_IWC	黑面具混混3	Oh, crap!	哦，要命！
+EP3_AB4_0964_IWC_006	EP3_AB4/0964_IWC	黑面具混混3	You there!? Come in!	你在不在！？快回答！
+EP3_AB4_0964_IWC_002	EP3_AB4/0964_IWC	黑面具混混3	Hey! Watch out! It's the Bat!	嘿！当心！是那只蝙蝠！
+EP3_AB4_0964_IWC_003	EP3_AB4/0964_IWC	黑面具混混1	Pat knows how to work this thing?	边福会弄这玩意？
+EP3_AB4_0964_IWC_004	EP3_AB4/0964_IWC	黑面具混混3	NOT PAT, STUPID! THE BAT!	不是边福，笨蛋！是“蝙蝠”！
+EP3_AB4_0964_IWC_005	EP3_AB4/0964_IWC	黑面具混混1	A RAT!? I hate rats! I told you I didn't wanna come down here!	“老鼠”！？我最恨老鼠了！我跟你说过，我不想下到这里来！
+EP3_AB4_0966_IWC_001	EP3_AB4/0966_IWC	黑面具混混2	Boss is makin' some big moves tonight.	老大今晚要干几件大事。
+EP3_AB4_0966_IWC_002	EP3_AB4/0966_IWC	黑面具混混1	Yeah, we gonna remind people why Black Mask is the name to be feared in Gotham City.	是啊，咱们要让大家想起来，为什么黑面具才是哥谭市最让人害怕的名字。
+EP3_AB4_0966_IWC_003	EP3_AB4/0966_IWC	黑面具混混2	You sound like an insurance commercial.	你说话像在做保险广告。
+EP3_AB4_0966_IWC_004	EP3_AB4/0966_IWC	黑面具混混1	What, you ain't with us? 'cause you know, you're either with us or -	怎么，你不跟咱们一伙？因为你也知道，要么你就跟咱们一伙，要么——
+EP3_AB4_0966_IWC_005	EP3_AB4/0966_IWC	黑面具混混2	Hey, I'm behind the boss a hundred percent. I just don't see how all the crap he's got us doin' tonight is gonna put money in our pockets.	嘿，我百分之百支持老大。我只是看不出来，他今晚叫咱们干的这些破事，怎么能让咱们口袋里多几个钱。
+EP3_AB4_0966_IWC_006	EP3_AB4/0966_IWC	黑面具混混1	I'm sure he's got his reasons. An' I ain't about to ask what they are.	我肯定他有他的道理。我可不打算问他是什么道理。
+EP3_AB4_0966_IWC_007	EP3_AB4/0966_IWC	黑面具混混2	Me neither.	我也不打算问。
+EP3_AB4_1000_IWC_001	EP3_AB4/1000_IWC	黑面具混混1	Alright, gimme another one.	好了，再给我一个。
+EP3_AB4_1000_IWC_002	EP3_AB4/1000_IWC	黑面具混混2	How many more we got to set?	咱们还得装几个？
+EP3_AB4_1000_IWC_003	EP3_AB4/1000_IWC	黑面具混混1	As many as Black Mask says we gotta set.	黑面具说装几个，咱们就得装几个。
+EP3_AB4_1000_IWC_004	EP3_AB4/1000_IWC	黑面具混混2	What's got into the boss? This ain't like him - bombing cop shops? Lotta these guys are on our payroll.	老大这是怎么了？这不像他，去炸警局？里头有好多家伙都是咱们收买了的。
+EP3_AB4_1000_IWC_005	EP3_AB4/1000_IWC	黑面具混混1	Ya ask me, the guy's losin' it.  Must be the stress.	你要是问我，我看他快疯了。肯定是压力太大。
+EP3_AB4_1000_IWC_006	EP3_AB4/1000_IWC	黑面具混混2	I almost feel bad for 'im. Almost.	我都快替他难过了。只是快了。
+EP3_AB4_1000_IWC_007	EP3_AB4/1000_IWC	黑面具混混1	You and me both.	我也一样。
+EP3_AB4_1010_IWC_001	EP3_AB4/1010_IWC	黑面具混混2	They're comin' up!	他们上来了！
+EP3_AB4_1010_IWC_002	EP3_AB4/1010_IWC	黑面具混混3	They're done already?	他们已经弄完了？
+EP3_AB4_1010_IWC_003	EP3_AB4/1010_IWC	黑面具混混2	Must be.	肯定是。
+EP3_AB4_1010_IWC_004	EP3_AB4/1010_IWC	黑面具混混3	Alright, let's get ready to set the timers. And wake up Tiny.	好了，咱们准备设定时器吧。把小不点叫醒。
+EP3_AB4_1020_RAD_001	EP3_AB4/1020_RAD	阿尔弗雷德	Master Bruce, you are directly beneath the GCPD. The telecom wires should be right under your nose.	布鲁斯少爷，您就在GCPD正下方。电信线路应该就在您的鼻子底下。
+EP3_AB4_1020_RAD_002	EP3_AB4/1020_RAD	阿尔弗雷德	The telecom wires you're looking for run right through the chamber you're in.	您要找的电信线路，就从您所在的这个房间里穿过。
+EP3_AB5_1040_CIN_001	EP3_AB5/1040_CIN	蝙蝠侠	Alfred. Confirm we now have access to the National Criminal Database.	阿尔弗雷德。确认一下，我们现在能访问全国罪犯数据库了。
+EP3_AB5_1040_CIN_002	EP3_AB5/1040_CIN	阿尔弗雷德	Connection confirmed. You can now perform DNA analysis.  I'm also sending over the police file for the Lacey Towers case.	连接已确认。您现在可以进行DNA分析了。我也会把莱西大厦案的警方档案发给您。
+EP3_AB5_1050_PRV_001	EP3_AB5/1050_PRV	蝙蝠侠	This photo is from the day of the murder.	这张照片是命案当天拍的。
+EP3_AB5_1050_PRV_002	EP3_AB5/1050_PRV	蝙蝠侠	It's a perfect match.	完全吻合。
+EP3_AB5_1050_PRV_003	EP3_AB5/1050_PRV	蝙蝠侠	The DNA tells more of the story…	DNA告诉了我们更多……
+EP3_AB5_1050_PRV_004	EP3_AB5/1050_PRV	蝙蝠侠	… but here's something the police overlooked: Roman Sionis owns the Gotham Merchants Bank…	……但有件事警察没注意到：罗曼·西昂尼斯是哥谭商业银行的老板……
+EP3_AB5_1050_PRV_005	EP3_AB5/1050_PRV	蝙蝠侠	. . .and he installed biometric security only he could access.	……他还装了生物识别安保，只有他能进去。
+EP3_AB5_1055_RAD_001	EP3_AB5/1055_RAD	蝙蝠侠	Alfred - I have enough information to solve the Lacey towers case.  Here's what happened:	阿尔弗雷德，我掌握的情报，已经足够破解莱西大厦案了。事情是这样的：
+EP3_AB5_1112_RAD_001	EP3_AB5/1112_RAD	蝙蝠侠	Alfred.  See if you can find any information on someone named 'the Joker'.	阿尔弗雷德。你看看能不能找到一个叫“小丑”的人的资料。
+EP3_AB5_1112_RAD_002	EP3_AB5/1112_RAD	阿尔弗雷德	Searching now, sir. Humh... There doesn't seem to be anything coming up. What do you know about him?	正在搜索，先生。嗯……似乎什么都没有。您对他了解多少？
+EP3_AB5_1112_RAD_003	EP3_AB5/1112_RAD	蝙蝠侠	Not much. But he's taken Black Mask hostage.	不多。但他劫持了黑面具当人质。
+EP3_AB5_1112_RAD_004	EP3_AB5/1112_RAD	阿尔弗雷德	Hostage? So Sionis isn't dead?	人质？这么说，西昂尼斯没有死？
+EP3_AB5_1112_RAD_005	EP3_AB5/1112_RAD	蝙蝠侠	I don't think so.  From what I can tell, he's worth more to the Joker alive. The Joker wants to use him to break into the Gotham Merchants Bank. I'm on my way there now.	我想没有。据我判断，对小丑来说，他活着更有用。小丑想利用他闯进哥谭商业银行。我现在正往那里去。
+EPE3_AB4_0240_PSO_001	EPE3_AB4/0240_PSO	特警2	This is the Police. If you fail to comply, the use of deadly force has been authorized.	我们是警察。如果你不服从，我们已获准使用致命武力。
+EPE3_AB4_0240_PSO_002	EPE3_AB4/0240_PSO	特警2	What the hell!? Dispatch, Air 1 is hit! Repeat - I'm going down! Mayday! Mayday!	搞什么！？调度中心，空中一号中弹！重复，我在往下掉！求救！求救！
+EPE3_AB4_0270_KM1_001	EPE3_AB4/0270_KM1	蝙蝠侠	The helicopter was spinning out of control.  The pilot was killed on impact - not from the gunshot I heard. But what caused him to lose control?  Maybe I can learn more back on the rooftop.	直升机当时失控打转。驾驶员是坠毁时死的，不是死于我听到的那声枪响。可他为什么会失控？也许回到屋顶上，我能查出更多。
+EPE3_AB4_0290_KM3_001	EPE3_AB4/0290_KM3	蝙蝠侠	The helicopter crashed when a high-powered round shattered the tail rotor. The ballistics analysis will lead me to the shooter's position.	一发大威力子弹打碎了尾桨，直升机才坠毁的。弹道分析会带我找到枪手的位置。
+EPE3_AB4_0310_KM4_001	EPE3_AB4/0310_KM4	蝙蝠侠	This man didn't fire at the helicopter - he was aiming at me. The ballistics trace indicates this officer was killed by a ricochet from the same round that took down the chopper. There's only one person capable of a shot like this -	这个人没有朝直升机开枪，他瞄准的是我。弹道轨迹表明，打死这名警官的是一发跳弹，跟打下直升机的是同一发子弹。能打出这种枪法的只有一个人——
+EPE3_AB4_0310_KM4_002	EPE3_AB4/0310_KM4	蝙蝠侠	Deadshot.	死亡射手。
+EPE3_AB4_0310_KM4_004	EPE3_AB4/0310_KM4	蝙蝠侠	The trajectory analysis will lead me to Deadshot's firing position - but that'll have to wait. I need to get to the Gotham Royal and find Black Mask.	轨迹分析会带我找到死亡射手的射击位置，不过这得先放一放。我得去哥谭皇家酒店，找到黑面具。
+EP3_AB5_1120_OBF_002	EP3_AB5/1120_OBF	霍华德·布兰登	You should've turned yourself in when you had the chance. Alright boys, let's get this trash out of here.	你有机会自首的时候，就该去自首。好了，弟兄们，咱们把这堆垃圾弄出去。
+EP3_AB5_1120_OBF_003	EP3_AB5/1120_OBF	霍华德·布兰登	Looks like justice has finally been served, fellas. Now to see what's under that mask…	看来正义终于得到伸张了，伙计们。现在来看看，那副面具底下是什么……
+EP3_AB5_1120_OBF_005	EP3_AB5/1120_OBF	霍华德·布兰登	Hmmm. Not much to look at from up close. Don't know why everyone was so afraid of him.	嗯。凑近了看，也没什么好看的嘛。真不知道为什么人人都那么怕他。
+EP3_AB1_0010_PST_001	EP3_AB1/0010_PST	蝙蝠侠	The cops investigating this crime should have a relay station set up. It will look like a mobile satellite dish - probably on a rooftop.	调查这起案子的警察，应该架设了中继站。看起来会像一个移动卫星天线，大概在屋顶上。
+EP3_AB1_0010c_PST_001	EP3_AB1/0010c_PST	蝙蝠侠	I shouldn't go inside until I've got access to their communications. I should look for that satellite dish.	在我接入他们的通讯之前，我不应该进去。我应该找找那个卫星天线。
+EP3_AB1_0010c_PST_002	EP3_AB1/0010c_PST	蝙蝠侠	I'll be at a disadvantage if I can't tap into the cops' communications. I should hack their mobile relay station.	如果我不能监听警察的通讯，就会处于劣势。我应该入侵他们的移动中继站。
+EP3_AB1_0010c_PST_003	EP3_AB1/0010c_PST	蝙蝠侠	It doesn't make sense to go inside until I find the satellite dish and access the cops' local communications.	在我找到卫星天线、接入警察的本地通讯之前，进去没有意义。
+EP3_AB1_0013_PST_001	EP3_AB1/0013_PST	蝙蝠侠	Those men on the balcony - that could be my way in.	阳台上的那些人，也许就是我进去的办法。
+EP3_AB1_0033_PST_001	EP3_AB1/0033_PST	蝙蝠侠	The police probably have the lobby locked down. I should look for another way inside.	警察大概已经把大厅封锁了。我应该另找一条路进去。
+EP3_AB1_0033_PST_002	EP3_AB1/0033_PST	蝙蝠侠	The front door is not the most subtle choice. I should look for an alternate entrance.	走正门可算不上低调。我应该找找别的入口。
+EP3_AB1_0090_PST_001	EP3_AB1/0090_PST	蝙蝠侠	The police believe Penguin murdered Black Mask, but why would he send me here if he was the killer? It doesn't add up.	警方认为是企鹅人杀了黑面具，但如果他是凶手，为什么要让我来这里？这说不通。
+EP3_AB1_0090_PST_002	EP3_AB1/0090_PST	蝙蝠侠	I can reconstruct the crime scene with the Evidence Scanner.	我可以用证据扫描仪重建犯罪现场。
+EP3_AB1_0172_PST_001	EP3_AB1/0172_PST	蝙蝠侠	I should review the evidence to see if I can learn anything more about either the intruder - or the shooter.	我应该再看一遍证据，看看能不能查出更多有关闯入者或枪手的线索。
+EP3_AB1_0177_PST_001	EP3_AB1/0177_PST	蝙蝠侠	If I review the evidence, I may be able to find out what she was doing when she was attacked.	如果我再看一遍证据，也许能查出她遇袭时在做什么。
+EP3_AB2_0285_PST_001	EP3_AB2/0285_PST	蝙蝠侠	Walking into the GCPD through the front door… probably not the best plan. I need to find another way inside.	从正门走进GCPD……大概不是最好的计划。我得另找一条路进去。
+EP3_AB2_0285_PST_002	EP3_AB2/0285_PST	蝙蝠侠	I should look for a more covert way to enter the building.	我应该找一个更隐蔽的办法进入大楼。
+EP3_AB2_0315_PST_001	EP3_AB2/0315_PST	蝙蝠侠	This won't be easy. But if I'm going to access the National Criminal Database and find out what happened at Lacey Towers, I need to find the server room - without being discovered.	这可不容易。但如果我要访问全国罪犯数据库，查清莱西大厦出了什么事，就得找到服务器机房，还不能被人发现。
+EP3_AB2_0358_PST_001	EP3_AB2/0358_PST	蝙蝠侠	I won't be able to access doors like this with my Cryptographic Sequencer. I'll need to find another way.	这种门，我用密码序列器打不开。我得另想办法。
+EP3_AB2_0358l_PST_001	EP3_AB2/0358l_PST	蝙蝠侠	I won't stand a chance against that many armed men. I can use Deathstroke's remote claw to pass above their heads undetected.	我打不过那么多持枪的人。我可以用丧钟的遥控爪，从他们头顶上过去，不被发现。
+EP3_AB2_0359s_PST_001	EP3_AB2/0359s_PST	蝙蝠侠	If I'm not careful that guard will alert the others.	如果我不小心，那个警卫就会惊动其他人。
+EP3_AB2_0359s_PST_002	EP3_AB2/0359s_PST	蝙蝠侠	I need to silently take down that guard in order to move on.	我得无声击倒那个警卫，才能继续前进。
+EP3_AB2_0359s_PST_003	EP3_AB2/0359s_PST	蝙蝠侠	I've got to be quiet - so those SWAT officers don't hear me.	我得安静点，不能让那些特警听见我。
+EP3_AB2_0517_PST_001	EP3_AB2/0517_PST	蝙蝠侠	They're using a security protocol I'm not familiar with - and the windows are reinforced glass.	他们用的安保协议我不熟悉，而且窗户是强化玻璃。
+EP3_AB2_0517_PST_002	EP3_AB2/0517_PST	蝙蝠侠	Hmm. The disruptor in the evidence locker might do the trick.	嗯。证物室里的那个干扰器，也许能行。
+EP3_AB2_0580_PST_001	EP3_AB2/0580_PST	阿尔弗雷德	Good - you’ve made it to the infirmary. Now look for an entrance to an old elevator shaft. That will take you to the evidence locker.	很好，您已经到医务室了。现在找找旧电梯井的入口。它会带您到证物室。
+EP3_AB2_0580_PST_002	EP3_AB2/0580_PST	蝙蝠侠	Got it.	知道了。
+EP3_AB2_0625_PST_001	EP3_AB2/0625_PST	蝙蝠侠	Now I should be able to bypass the security on the server room door.	现在我应该能绕过服务器机房门上的安保了。
+EP3_AB2_0680_PST_001	EP3_AB2/0680_PST	蝙蝠侠	The disruptor should allow me to get past this gate.	干扰器应该能让我通过这道门。
+EP3_AB2_0680_PST_002	EP3_AB2/0680_PST	蝙蝠侠	The only way to get through is to use the disruptor.	要想通过，只能用干扰器。
+EP3_AB3_0788_PST_001	EP3_AB3/0788_PST	蝙蝠侠	Penguin's man said the disruptor can be used to jam their weapons.	企鹅人的手下说过，那个干扰器可以让他们的武器卡壳。
+EP3_AB4_0907_PST_001	EP3_AB4/0907_PST	蝙蝠侠	The GCPD is on lockdown. No way I can get back inside until things calm down.	GCPD现在全面封锁。在平静下来之前，我不可能再进去。
+EP3_AB4_0907_PST_002	EP3_AB4/0907_PST	蝙蝠侠	I've hacked the database, but before I can access it remotely, I need to enter the sewers so I can tap into the telecom wires.	我已经入侵了数据库，但要远程访问它，我得先进下水道，接入电信线路。
+EP3_AB4_0948_PST_001	EP3_AB4/0948_PST	蝙蝠侠	Strange. These are Black Mask's men. Not the kind of guys I'd expect to find running around in the sewers.	奇怪。这些是黑面具的手下。我没想到会在下水道里碰上这种人。
+EP3_AB4_1005_PST_001	EP3_AB4/1005_PST	蝙蝠侠	I'm under the GCPD. Why are Black Mask's men planting explosives here? The cops have always been on his payroll.	我在GCPD底下。黑面具的手下为什么要在这里安放炸药？那些警察一直是他花钱收买的。
+EPE3_AB4_0250_PST_001	EPE3_AB4/0250_PST	蝙蝠侠	I need to look for survivors.	我得找找有没有幸存者。
+EPE3_AB4_0260_PST_001	EPE3_AB4/0260_PST	蝙蝠侠	No survivors.  Someone will pay for this.  I need to set up a crime scene to find out who.	没有幸存者。有人得为此付出代价。我得重建犯罪现场，查出是谁干的。
+EPE3_AB4_0280_PST_001	EPE3_AB4/0280_PST	蝙蝠侠	I can analyze the first point of impact from here.	我可以从这里分析第一个撞击点。
+EPE3_AB4_0280_PST_002	EPE3_AB4/0280_PST	蝙蝠侠	The helicopter's tail rotor was severed when the fuselage hit the building. I should review the crime scene and find that tail rotor.	机身撞上大楼时，直升机的尾桨被切断了。我应该回看犯罪现场，找到那个尾桨。
+EPE3_AB4_0300_PST_001	EPE3_AB4/0300_PST	蝙蝠侠	This doesn't add up. This man is a member of SWAT. So why did he fire on a police helicopter?	这说不通。这个人是特警队的。那他为什么要朝警用直升机开枪？

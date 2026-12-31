@@ -1,0 +1,1210 @@
+id	scene	speaker	en	zh
+ARChallenges/Category/0	ARChallenges/Category		TRAINING	训练
+ARChallenges/Category/1	ARChallenges/Category		COMBAT	格斗
+ARChallenges/Category/10	ARChallenges/Category		ROBIN	罗宾
+ARChallenges/Category/2	ARChallenges/Category		PREDATOR	猎手
+ARChallenges/Category/3	ARChallenges/Category		NAVIGATION	移动
+ARChallenges/Category/4	ARChallenges/Category		BATMOBILE RACE	蝙蝠车竞速
+ARChallenges/Category/5	ARChallenges/Category		BATMOBILE COMBAT	蝙蝠车战斗
+ARChallenges/Category/6	ARChallenges/Category		BATMOBILE HYBRID	蝙蝠车综合
+ARChallenges/Category/7	ARChallenges/Category		RED HOOD	红头罩
+ARChallenges/Category/8	ARChallenges/Category		SCARECROW NIGHTMARE	稻草人噩梦
+ARChallenges/Category/9	ARChallenges/Category		NIGHTWING	夜翼
+ARChallenges/Category/Description_0	ARChallenges/Category		Conquer these challenges to fulfill your role as Gotham’s apex predator.	征服这些挑战，尽到你身为哥谭顶级猎手的职责。
+ARChallenges/Category/Description_1	ARChallenges/Category		Perfect your fighting skills against Gotham’s toughest in these brutal combat encounters.	在这些残酷的格斗中迎战哥谭最难缠的对手，把战斗技巧磨练到完美。
+ARChallenges/Category/Description_10	ARChallenges/Category		Play as Batman’s most trusted sidekick, Robin, and master his unique fighting style.	扮演蝙蝠侠最信任的搭档罗宾，掌握他独特的战斗风格。
+ARChallenges/Category/Description_2	ARChallenges/Category		Hunt your prey using strategy, skill and your arsenal of gadgets to defeat these armed enemies.	运用策略、技巧和各种装备狩猎目标，击败这些持枪敌人。
+ARChallenges/Category/Description_3	ARChallenges/Category		Fly, grapple and glide through Gotham City and become a true sentinel of the sky.	在哥谭市飞翔、抓钩、滑翔，成为真正的天空守卫。
+ARChallenges/Category/Description_4	ARChallenges/Category		Tear up the streets and beat the clock in these ultimate race challenges.	在这些终极竞速挑战中驰骋街头，跑赢时钟。
+ARChallenges/Category/Description_5	ARChallenges/Category		Test your Battle Mode skills to the limit in these high-octane heavy-armor encounters.	在这些火爆的重装甲对决中，把你的战斗模式技巧发挥到极限。
+ARChallenges/Category/Description_6	ARChallenges/Category		Master every unique feature of the Batmobile to succeed in these combination challenges.	掌握蝙蝠车的每一项独特功能，才能通过这些综合挑战。
+ARChallenges/Category/Description_7	ARChallenges/Category		Play as the lethal vigilante Red Hood and learn to master his unforgiving brand of justice.	扮演致命义警红头罩，掌握他那套毫不留情的正义。
+ARChallenges/Category/Description_8	ARChallenges/Category		Battle Scarecrow and survive the nightmare! Race through the burning streets of Gotham as Scarecrow attacks you with giant needles, fireballs and falling cars to engulf you in the darkness.	与稻草人战斗，从噩梦中活下来！在哥谭燃烧的街道上疾驰，稻草人会用巨型针头、火球和坠落的汽车攻击你，要把你吞没在黑暗里。
+ARChallenges/Category/Description_9	ARChallenges/Category		Play as Nightwing and master the fighting methods that made this former Robin great.	扮演夜翼，掌握让这位前任罗宾脱颖而出的战斗技法。
+ARChallenges/Details/102_Description	ARChallenges/Details		Send enemies flying and leave them begging for mercy. Use the new Batsuit’s increased defensive capabilities to unleash 5 successful Throw Counters to complete the training.	把敌人打飞，让他们跪地求饶。利用新蝙蝠战衣更强的防御能力，成功施展5次投掷反击，完成训练。
+ARChallenges/Details/102_Goal_3	ARChallenges/Details		Complete training	完成训练
+ARChallenges/Details/102_Title	ARChallenges/Details		THROW COUNTER	投掷反击
+ARChallenges/Details/102_TitleMC	ARChallenges/Details		Throw Counter	投掷反击
+ARChallenges/Details/103_Description	ARChallenges/Details		Show your enemies no mercy by chaining together as many devastating moves as you can without breaking your flow for a second.	对敌人毫不留情，一刻不停地把尽可能多的强力招式连在一起。
+ARChallenges/Details/103_Goal_1	ARChallenges/Details		Achieve a combo of x10 or more	达成x10或以上的连击
+ARChallenges/Details/103_Goal_2	ARChallenges/Details		Achieve a combo of x25 or more	达成x25或以上的连击
+ARChallenges/Details/103_Goal_3	ARChallenges/Details		Achieve a combo of x50 or more	达成x50或以上的连击
+ARChallenges/Details/103_Lock_1	ARChallenges/Details		Run and transition directly into a dive off a rooftop	奔跑中直接从屋顶边缘跃下，转入俯冲
+ARChallenges/Details/103_Rival	ARChallenges/Details		For every x10 over x50	超过x50后，每多x10
+ARChallenges/Details/103_Title	ARChallenges/Details		COMBO MASTER	连击大师
+ARChallenges/Details/103_TitleMC	ARChallenges/Details		Combo Master	连击大师
+ARChallenges/Details/104_Description	ARChallenges/Details		Use your FreeFlow expertise to take down a gang of thugs on the roof terrace of Wayne Plaza. Combine your gadgets and combat moves to maximize your rating.	运用你的自由流战斗功夫，在韦恩广场的屋顶露台上击倒一伙混混。结合装备与格斗招式，拿到最高评价。
+ARChallenges/Details/104_Goal_1	ARChallenges/Details		Score 4,000 points	获得4000分
+ARChallenges/Details/104_Goal_2	ARChallenges/Details		Score 8,000 points	获得8000分
+ARChallenges/Details/104_Goal_3	ARChallenges/Details		Score 16,000 points	获得16000分
+ARChallenges/Details/104_Lock_1	ARChallenges/Details		Pick up an enemy from the ground and perform a Critical Beat Down (3 required)	从地上拎起一名敌人，施展精准猛击（需要3次）
+ARChallenges/Details/104_Rival	ARChallenges/Details		For every 2,000 points over 16,000	超过16000分后，每多2000分
+ARChallenges/Details/104_Title	ARChallenges/Details		TOWER DEFENSE	高塔防御
+ARChallenges/Details/104_TitleMC	ARChallenges/Details		Tower Defense	高塔防御
+ARChallenges/Details/109_Description	ARChallenges/Details		Fight as the Order’s angel of vengeance and push your combat skills to the limit. Only perfection is good enough as the challenge will end when taking even a single blow.	以教团复仇天使的身份战斗，把格斗技巧发挥到极限。只有完美才算合格：哪怕挨上一下，挑战就会结束。
+ARChallenges/Details/109_Failure	ARChallenges/Details		Do not allow Azrael to get hit.	不要让死亡天使被击中。
+ARChallenges/Details/109_Goal_1	ARChallenges/Details		Score 7,500 points	获得7500分
+ARChallenges/Details/109_Goal_2	ARChallenges/Details		Score 15,000 points	获得15000分
+ARChallenges/Details/109_Goal_3	ARChallenges/Details		Score 30,000 points	获得30000分
+ARChallenges/Details/109_Rival	ARChallenges/Details		For every 10,000 points over 30,000	超过30000分后，每多10000分
+ARChallenges/Details/109_Title	ARChallenges/Details		AZRAEL’S ATONEMENT	死亡天使的赎罪
+ARChallenges/Details/109_TitleMC	ARChallenges/Details		Azrael’s Atonement	死亡天使的赎罪
+ARChallenges/Details/124_Description	ARChallenges/Details		DLC Test Combat Description	DLC测试 战斗 说明
+ARChallenges/Details/124_Goal_1	ARChallenges/Details		DLC Test Combat Goal 1	DLC测试 战斗 目标1
+ARChallenges/Details/124_Goal_2	ARChallenges/Details		DLC Test Combat Goal 2	DLC测试 战斗 目标2
+ARChallenges/Details/124_Goal_3	ARChallenges/Details		DLC Test Combat Goal 3	DLC测试 战斗 目标3
+ARChallenges/Details/124_Title	ARChallenges/Details		DLC Test Combat	DLC测试 战斗
+ARChallenges/Details/124_TitleMC	ARChallenges/Details		DLC Test Combat	DLC测试 战斗
+ARChallenges/Details/201_Debrief	ARChallenges/Details		Master fear: Move in close without being detected and chain your takedowns to quickly subdue groups of armed enemies. There are 4 configurations to complete.	掌控恐惧：在不被发现的情况下逼近，连续施展击倒，迅速制服成群的持枪敌人。共有4种布局需要完成。
+ARChallenges/Details/201_DebriefCustom01	ARChallenges/Details		Fear Multi-Takedown failed. Try chaining all 3 thugs without being spotted.	恐惧多重击倒失败。试着在不被发现的情况下，连续击倒全部3名混混。
+ARChallenges/Details/201_Description	ARChallenges/Details		Master fear: Move in close without being detected and chain your takedowns to quickly subdue groups of armed enemies. There are 4 configurations to complete.	掌控恐惧：在不被发现的情况下逼近，连续施展击倒，迅速制服成群的持枪敌人。共有4种布局需要完成。
+ARChallenges/Details/201_Goal_3	ARChallenges/Details		Complete training	完成训练
+ARChallenges/Details/201_Title	ARChallenges/Details		FEAR MULTI-TAKEDOWN	恐惧多重击倒
+ARChallenges/Details/201_TitleMC	ARChallenges/Details		Fear Multi-Takedown	恐惧多重击倒
+ARChallenges/Details/202_Debrief	ARChallenges/Details		Smash and Grab Complete	打砸抢完成
+ARChallenges/Details/202_Description	ARChallenges/Details		Stop the bank heist in Chinatown. Bring down Two-Face’s crew before they get away with the loot. Performance is evaluated purely on time taken to defeat all of the thugs.	阻止唐人街的银行劫案。在双面人的手下带着赃款逃走之前，把他们全部击倒。评价只看击败所有混混所用的时间。
+ARChallenges/Details/202_Goal_1	ARChallenges/Details		Stop the bank heist in less than 3:00	在3分钟内阻止银行劫案
+ARChallenges/Details/202_Goal_2	ARChallenges/Details		Stop the bank heist in less than 2:00	在2分钟内阻止银行劫案
+ARChallenges/Details/202_Goal_3	ARChallenges/Details		Stop the bank heist in less than 1:15	在1分15秒内阻止银行劫案
+ARChallenges/Details/202_Rival	ARChallenges/Details		For every 3 seconds under 1:15	1分15秒以内，每快3秒
+ARChallenges/Details/202_Title	ARChallenges/Details		SMASH AND GRAB	打砸抢
+ARChallenges/Details/202_TitleMC	ARChallenges/Details		Smash and Grab	打砸抢
+ARChallenges/Details/203_Debrief	ARChallenges/Details		Terminal Velocity Complete. Replay to try and complete all Objectives in the fastest time.	终端速度完成。可以重玩，试着用最短时间完成所有目标。
+ARChallenges/Details/203_DebriefCustom01	ARChallenges/Details		Terminal Velocity failed. Use Batman’s Predator abilities to remain invisible and concentrate on taking care of the militia soldiers.	终端速度失败。运用蝙蝠侠的猎手能力保持隐蔽，专心解决民兵士兵。
+ARChallenges/Details/203_Description	ARChallenges/Details		Analyze the enemy threat, then plan your attacks to stay ahead of these well-equipped armed enemies at Grand Avenue Station. Complete all 3 mission objectives to earn 3 stars.	在格兰德大道站，分析敌人的威胁，再规划攻势，始终抢先这些装备精良的持枪敌人一步。完成全部3个任务目标，可以获得3颗星。
+ARChallenges/Details/203_Goal_1	ARChallenges/Details		Take out the militia Minigunner with an Environment Takedown	用环境击倒解决民兵转管机枪手
+ARChallenges/Details/203_Goal_1_AZRAEL	ARChallenges/Details		Remain Unseen	不被发现
+ARChallenges/Details/203_Goal_1_CATWOMAN	ARChallenges/Details		Remain Unseen	不被发现
+ARChallenges/Details/203_Goal_1_DLCBATGIRL	ARChallenges/Details		Remain Unseen	不被发现
+ARChallenges/Details/203_Goal_1_DLCHARLEYQUINN	ARChallenges/Details		Complete Within 5:00	在5分钟内完成
+ARChallenges/Details/203_Goal_1_DLCREDHOOD	ARChallenges/Details		Remain Unseen	不被发现
+ARChallenges/Details/203_Goal_1_NIGHTWING	ARChallenges/Details		Remain Unseen	不被发现
+ARChallenges/Details/203_Goal_1_ROBIN	ARChallenges/Details		Remain Unseen	不被发现
+ARChallenges/Details/203_Goal_2	ARChallenges/Details		Perform a Fear Takedown through a Weak Wooden Wall	隔着薄弱木墙施展一次恐惧击倒
+ARChallenges/Details/203_Goal_2_AZRAEL	ARChallenges/Details		Take out a sentry gun first	先解决一门哨戒炮
+ARChallenges/Details/203_Goal_2_CATWOMAN	ARChallenges/Details		Stun 3 enemies with Caltrops	用地刺击晕3名敌人
+ARChallenges/Details/203_Goal_2_DLCBATGIRL	ARChallenges/Details		Leave the Sentry Gun Active	让哨戒炮保持运作
+ARChallenges/Details/203_Goal_2_DLCHARLEYQUINN	ARChallenges/Details		Pounce attack then Ground Takedown an enemy	对一名敌人施展猛扑攻击，再将其地面击倒
+ARChallenges/Details/203_Goal_2_DLCREDHOOD	ARChallenges/Details		Shoot 2 thugs through windows	隔着窗户射击2名混混
+ARChallenges/Details/203_Goal_2_NIGHTWING	ARChallenges/Details		Perform a Takedown through glass ceiling or floor	穿过玻璃天花板或玻璃地板施展一次击倒
+ARChallenges/Details/203_Goal_2_ROBIN	ARChallenges/Details		Blind a sentry gun then take it out	先致盲一门哨戒炮，再将其解决
+ARChallenges/Details/203_Goal_3	ARChallenges/Details		Use a Remote Hacking Device Takedown point to KO a militia thug	利用远程黑客装置的击倒点，击昏一名民兵
+ARChallenges/Details/203_Goal_3_AZRAEL	ARChallenges/Details		Perform a Fear Multi Takedown From a Grate	从格栅中施展一次恐惧多重击倒
+ARChallenges/Details/203_Goal_3_CATWOMAN	ARChallenges/Details		Perform a pounce attack from a vantage point	从制高点施展一次猛扑攻击
+ARChallenges/Details/203_Goal_3_DLCBATGIRL	ARChallenges/Details		Perform a Weak Wall Takedown	施展一次薄弱墙击倒
+ARChallenges/Details/203_Goal_3_DLCHARLEYQUINN	ARChallenges/Details		Stun enemy with Jack in Box then perform a Ground Takedown	用玩偶盒震晕敌人，再施展一次地面击倒
+ARChallenges/Details/203_Goal_3_DLCREDHOOD	ARChallenges/Details		Shoot 3 Stunned Enemies	射击3名被击晕的敌人
+ARChallenges/Details/203_Goal_3_NIGHTWING	ARChallenges/Details		Fear takedown four enemies at once	用恐惧击倒一次放倒四名敌人
+ARChallenges/Details/203_Goal_3_ROBIN	ARChallenges/Details		Perform 2 Environment Takedowns	施展2次环境击倒
+ARChallenges/Details/203_Lock_1	ARChallenges/Details		Knockout a Brute enemy using an Environment Takedown	用环境击倒击昏一名壮汉
+ARChallenges/Details/203_Title	ARChallenges/Details		TERMINAL VELOCITY	终端速度
+ARChallenges/Details/203_TitleMC	ARChallenges/Details		Terminal Velocity	终端速度
+ARChallenges/Details/204_Debrief	ARChallenges/Details		Predator Fundamentals complete. Replay to try different soldier configurations and experiment with different Batman gadgets and abilities.	猎手基础完成。可以重玩，尝试不同的士兵布局，并试用蝙蝠侠的各种装备和能力。
+ARChallenges/Details/204_DebriefCustom01	ARChallenges/Details		Predator Fundamentals failed. Try to stay out of sight and use Batman’s Predator abilities to take out the thugs.	猎手基础失败。试着避开视线，运用蝙蝠侠的猎手能力解决混混。
+ARChallenges/Details/204_Description	ARChallenges/Details		Strike from the shadows and leave no man standing. Hunt three armed enemies whose positions are randomized each time the training program is run.	从暗影中出击，一个不留。狩猎三名持枪敌人，每次运行训练程序，他们的位置都会随机变化。
+ARChallenges/Details/204_Goal_3	ARChallenges/Details		Complete training	完成训练
+ARChallenges/Details/204_Title	ARChallenges/Details		PREDATOR FUNDAMENTALS	猎手基础
+ARChallenges/Details/204_TitleMC	ARChallenges/Details		Predator Fundamentals	猎手基础
+ARChallenges/Details/205_Debrief	ARChallenges/Details		Revive and Shine Complete. Replay to try and complete all Objectives in the fastest time.	起死回生完成。可以重玩，试着用最短时间完成所有目标。
+ARChallenges/Details/205_DebriefCustom01	ARChallenges/Details		Revive and Shine Failed. Use Batman’s Predator abilities to take out the thugs quickly and silently.	起死回生失败。运用蝙蝠侠的猎手能力，迅速无声地解决混混。
+ARChallenges/Details/205_Description	ARChallenges/Details		Test your stealth skills against a squad of armed militia. With a medic providing back up, the enemy won’t stay down for long. Your performance will be rated on number of objectives completed.	用一队武装民兵考验你的潜行技巧。有医疗兵在后面支援，敌人倒下后很快就能起来。评价取决于完成的目标数量。
+ARChallenges/Details/205_Goal_1	ARChallenges/Details		Perform two separate Fear Multi-Takedowns	分两次施展恐惧多重击倒
+ARChallenges/Details/205_Goal_1_AZRAEL	ARChallenges/Details		Perform a Corner Takedown	施展一次转角击倒
+ARChallenges/Details/205_Goal_1_CATWOMAN	ARChallenges/Details		Perform a Corner Takedown	施展一次转角击倒
+ARChallenges/Details/205_Goal_1_DLCBATGIRL	ARChallenges/Details		Perform a Corner Takedown	施展一次转角击倒
+ARChallenges/Details/205_Goal_1_DLCHARLEYQUINN	ARChallenges/Details		Perform a Corner Takedown	施展一次转角击倒
+ARChallenges/Details/205_Goal_1_DLCREDHOOD	ARChallenges/Details		Perform a Corner Takedown	施展一次转角击倒
+ARChallenges/Details/205_Goal_1_NIGHTWING	ARChallenges/Details		Perform a Corner Takedown	施展一次转角击倒
+ARChallenges/Details/205_Goal_1_ROBIN	ARChallenges/Details		Perform a Corner Takedown	施展一次转角击倒
+ARChallenges/Details/205_Goal_2	ARChallenges/Details		Take out the militia Medic last	最后解决民兵医疗兵
+ARChallenges/Details/205_Goal_2_AZRAEL	ARChallenges/Details		Use Explosive Gel on the Medic as he performs a revive	趁医疗兵施救时，对他使用爆炸凝胶
+ARChallenges/Details/205_Goal_2_CATWOMAN	ARChallenges/Details		Perform 2 Ledge Takedowns	施展2次边缘击倒
+ARChallenges/Details/205_Goal_2_DLCBATGIRL	ARChallenges/Details		Takedown 2 Thugs in Smoke	在烟雾中击倒2名混混
+ARChallenges/Details/205_Goal_2_DLCHARLEYQUINN	ARChallenges/Details		Take out a deployed Sentry Gun	解决一门已部署的哨戒炮
+ARChallenges/Details/205_Goal_2_DLCREDHOOD	ARChallenges/Details		Shoot an unaware Thug	射击一名毫无察觉的混混
+ARChallenges/Details/205_Goal_2_NIGHTWING	ARChallenges/Details		Take out the Medic as he performs a revive	趁医疗兵施救时将其解决
+ARChallenges/Details/205_Goal_2_ROBIN	ARChallenges/Details		Finish in less than 1 Minute	在1分钟内完成
+ARChallenges/Details/205_Goal_3	ARChallenges/Details		Take no damage during the challenge	挑战中不受任何伤害
+ARChallenges/Details/205_Goal_3_AZRAEL	ARChallenges/Details		Perform a Ledge Fear Takedown	施展一次边缘恐惧击倒
+ARChallenges/Details/205_Goal_3_CATWOMAN	ARChallenges/Details		Perform 2 Pounce Attacks	施展2次猛扑攻击
+ARChallenges/Details/205_Goal_3_DLCBATGIRL	ARChallenges/Details		Take out the Medic First	先解决医疗兵
+ARChallenges/Details/205_Goal_3_DLCHARLEYQUINN	ARChallenges/Details		Perform a Beatdown on the Medic	对医疗兵施展一次猛击
+ARChallenges/Details/205_Goal_3_DLCREDHOOD	ARChallenges/Details		No Detective Mode use	不使用侦探模式
+ARChallenges/Details/205_Goal_3_NIGHTWING	ARChallenges/Details		Perform a Ledge Takedown	施展一次边缘击倒
+ARChallenges/Details/205_Goal_3_ROBIN	ARChallenges/Details		Snap-Flash a Thug	对一名混混使用闪光贴片
+ARChallenges/Details/205_Lock_1	ARChallenges/Details		Take out 3 enemies in one move with a Fear Multi-Takedown	用恐惧多重击倒一次解决3名敌人
+ARChallenges/Details/205_Title	ARChallenges/Details		REVIVE AND SHINE	起死回生
+ARChallenges/Details/205_TitleMC	ARChallenges/Details		Revive and Shine	起死回生
+ARChallenges/Details/224_Description	ARChallenges/Details		DLC Test Predator Description	DLC测试 猎手 说明
+ARChallenges/Details/224_Goal_1	ARChallenges/Details		DLC Test Predator Goal 1	DLC测试 猎手 目标1
+ARChallenges/Details/224_Goal_2	ARChallenges/Details		DLC Test Predator Goal 2	DLC测试 猎手 目标2
+ARChallenges/Details/224_Goal_3	ARChallenges/Details		DLC Test Predator Goal 3	DLC测试 猎手 目标3
+ARChallenges/Details/224_Title	ARChallenges/Details		DLC Test Predator	DLC测试 猎手
+ARChallenges/Details/224_TitleMC	ARChallenges/Details		DLC Test Predator	DLC测试 猎手
+ARChallenges/Details/301_Description	ARChallenges/Details		Cause as much mayhem as possible within 5 minutes, and send the bill to Wayne Enterprises.	在5分钟内尽可能大肆破坏，然后把账单寄给韦恩企业。
+ARChallenges/Details/301_Goal_1	ARChallenges/Details		Cause $250,000 worth of damage	造成25万美元的损失
+ARChallenges/Details/301_Goal_2	ARChallenges/Details		Cause $500,000 worth of damage	造成50万美元的损失
+ARChallenges/Details/301_Goal_3	ARChallenges/Details		Cause $1,000,000 worth of damage	造成100万美元的损失
+ARChallenges/Details/301_Title	ARChallenges/Details		MILLION DOLLAR MAYHEM	百万美元大破坏
+ARChallenges/Details/301_TitleMC	ARChallenges/Details		Million Dollar Mayhem	百万美元大破坏
+ARChallenges/Details/302_Description	ARChallenges/Details		Become master of the skies with the Grapnel Boost Mk II. Test your aerial supremacy to the fullest as you grapple, glide and dive across the Gotham skyline.	用抓钩加速 Mk II 成为天空的主宰。在哥谭的天际线间抓钩、滑翔、俯冲，尽情考验你的制空能力。
+ARChallenges/Details/302_Goal_3	ARChallenges/Details		Complete training	完成训练
+ARChallenges/Details/302_Title	ARChallenges/Details		GRAPNEL BOOST MK II	抓钩加速 Mk II
+ARChallenges/Details/302_TitleMC	ARChallenges/Details		Grapnel Boost Mk II	抓钩加速 Mk II
+ARChallenges/Details/303_Description	ARChallenges/Details		Call in the car and shoot for the sky. Learn how to work in unison with WayneTech’s most powerful weapon.	呼叫蝙蝠车，冲上天空。学习如何与韦恩科技最强大的武器协同作战。
+ARChallenges/Details/303_Goal_3	ARChallenges/Details		Complete training	完成训练
+ARChallenges/Details/303_Title	ARChallenges/Details		SUMMON, EJECT & GLIDE	召唤、弹射与滑翔
+ARChallenges/Details/303_TitleMC	ARChallenges/Details		Summon, Eject & Glide	召唤、弹射与滑翔
+ARChallenges/Details/304_Description	ARChallenges/Details		Armored militia vehicles and APCs are on the move on the Gotham streets. It’s up to you to run them into the ground. APCs are tougher but reward you with triple points and a double time bonus.	民兵的装甲车和装甲运兵车正在哥谭街头活动。把它们打垮就靠你了。装甲运兵车更难对付，但会奖励三倍分数和双倍时间。
+ARChallenges/Details/304_Goal_1	ARChallenges/Details		Take down 4 armored cars	击毁4辆装甲车
+ARChallenges/Details/304_Goal_2	ARChallenges/Details		Take down 8 armored cars	击毁8辆装甲车
+ARChallenges/Details/304_Goal_3	ARChallenges/Details		Take down 12 armored cars	击毁12辆装甲车
+ARChallenges/Details/304_Lock_1	ARChallenges/Details		Takedown 3 vehicles without using the Batmobile	不使用蝙蝠车，对3辆车施展车辆击倒
+ARChallenges/Details/304_Rival	ARChallenges/Details		For every point over 12	超过12分后，每多1分
+ARChallenges/Details/304_Title	ARChallenges/Details		SEEK AND DESTROY	搜寻并摧毁
+ARChallenges/Details/304_TitleMC	ARChallenges/Details		Seek and Destroy	搜寻并摧毁
+ARChallenges/Details/402_Description	ARChallenges/Details		Take on the Bleake Island time trial. Choose your route wisely, looking out for time-bonuses and shortcuts along the way to get the quickest possible time.	挑战布里克岛计时赛。慎重选择路线，留意沿途的时间奖励和捷径，跑出最快的成绩。
+ARChallenges/Details/402_Goal_1	ARChallenges/Details		Complete the course in less than 2:15	在2分15秒内跑完赛道
+ARChallenges/Details/402_Goal_2	ARChallenges/Details		Complete the course in less than 2:00	在2分钟内跑完赛道
+ARChallenges/Details/402_Goal_3	ARChallenges/Details		Complete the course in less than 1:45	在1分45秒内跑完赛道
+ARChallenges/Details/402_Lock_1	ARChallenges/Details		Eject from the Batmobile directly into a glide and keep airborne for over 300m	从蝙蝠车弹射后直接转入滑翔，并在空中飞行超过300米
+ARChallenges/Details/402_Rival	ARChallenges/Details		For every second under 1:25	1分25秒以内，每快1秒
+ARChallenges/Details/402_Title	ARChallenges/Details		MIDNIGHT FURY TT	午夜狂飙计时赛
+ARChallenges/Details/402_TitleMC	ARChallenges/Details		Midnight Fury TT	午夜狂飙计时赛
+ARChallenges/Details/404_Description	ARChallenges/Details		Complete each checkpoint as fast as possible.	尽快通过每个检查点。
+ARChallenges/Details/404_Lock_1	ARChallenges/Details		Glide for 500m	滑翔500米
+ARChallenges/Details/404_Title	ARChallenges/Details		Freestyle Checkpoint Race	自由检查点竞速
+ARChallenges/Details/406_Description	ARChallenges/Details		Race through the streets to the 3 combat zones. Destroy the tanks and move on as quickly as possible. Only the fastest time stays on top.	在街道上飞驰，赶往3处战区。摧毁坦克，尽快前往下一处。只有最快的成绩才能留在榜首。
+ARChallenges/Details/406_Goal_1	ARChallenges/Details		Complete the course in less than 3:30	在3分30秒内跑完赛道
+ARChallenges/Details/406_Goal_2	ARChallenges/Details		Complete the course in less than 2:45	在2分45秒内跑完赛道
+ARChallenges/Details/406_Goal_3	ARChallenges/Details		Complete the course in less than 2:15	在2分15秒内跑完赛道
+ARChallenges/Details/406_Lock_1	ARChallenges/Details		Perform 2 Perfect shots in a row in a drone tank battle	在无人坦克战中，连续打出2次完美射击
+ARChallenges/Details/406_Rival	ARChallenges/Details		For every second under 1:50	1分50秒以内，每快1秒
+ARChallenges/Details/406_Title	ARChallenges/Details		KNIGHT TIME STRIKE	骑士夜袭
+ARChallenges/Details/406_TitleMC	ARChallenges/Details		Knight Time Strike	骑士夜袭
+ARChallenges/Details/407_Description	ARChallenges/Details		Race the clock to complete the Miagani Island track. You’ll need to know every street, shortcut and back alley if you want to be the fastest wheels in Gotham.	争分夺秒，跑完米亚加尼岛赛道。想成为哥谭最快的车手，就得熟悉每一条街道、捷径和后巷。
+ARChallenges/Details/407_Goal_1	ARChallenges/Details		Complete the course in less than 1:25	在1分25秒内跑完赛道
+ARChallenges/Details/407_Goal_2	ARChallenges/Details		Complete the course in less than 1:15	在1分15秒内跑完赛道
+ARChallenges/Details/407_Goal_3	ARChallenges/Details		Complete the course in less than 1:05	在1分5秒内跑完赛道
+ARChallenges/Details/407_Lock_1	ARChallenges/Details		Deploy 3 different gadgets during one glide attack	在一次滑翔攻击中使用3种不同的装备
+ARChallenges/Details/407_Rival	ARChallenges/Details		For every second under 1:05	1分5秒以内，每快1秒
+ARChallenges/Details/407_Title	ARChallenges/Details		CITY HEAT TT	城市热浪计时赛
+ARChallenges/Details/407_TitleMC	ARChallenges/Details		City Heat TT	城市热浪计时赛
+ARChallenges/Details/423_Description	ARChallenges/Details		Race one lap of Riddler’s infamous high pressure course. Be careful not to crush yourself along the way. Earn a time bonus by drifting effectively around corners.	在谜语人臭名昭著的高压赛道上跑一圈。路上小心别被压扁。过弯时漂亮地漂移，可以获得时间奖励。
+ARChallenges/Details/423_Goal_1	ARChallenges/Details		Complete a lap in less than 1:20	在1分20秒内跑完一圈
+ARChallenges/Details/423_Goal_2	ARChallenges/Details		Complete a lap in less than 1:10	在1分10秒内跑完一圈
+ARChallenges/Details/423_Goal_3	ARChallenges/Details		Complete a lap in less than 1:00	在1分钟内跑完一圈
+ARChallenges/Details/423_Rival	ARChallenges/Details		For every second under 1:00	1分钟以内，每快1秒
+ARChallenges/Details/423_Title	ARChallenges/Details		CRUSHONATOR	碾压机
+ARChallenges/Details/423_TitleMC	ARChallenges/Details		Crushonator	碾压机
+ARChallenges/Details/424_Description	ARChallenges/Details		DLC Test Batmobile Race Description	DLC测试 蝙蝠车竞速 说明
+ARChallenges/Details/424_Goal_1	ARChallenges/Details		DLC Test Batmobile Race Goal 1	DLC测试 蝙蝠车竞速 目标1
+ARChallenges/Details/424_Goal_2	ARChallenges/Details		DLC Test Batmobile Race Goal 2	DLC测试 蝙蝠车竞速 目标2
+ARChallenges/Details/424_Goal_3	ARChallenges/Details		DLC Test Batmobile Race Goal 3	DLC测试 蝙蝠车竞速 目标3
+ARChallenges/Details/424_Title	ARChallenges/Details		DLC Test Batmobile Race	DLC测试 蝙蝠车竞速
+ARChallenges/Details/425_Description	ARChallenges/Details		Race a single lap of Riddler’s most dangerous course, with Mr. E. Nigma himself in control of the hazards. Earn a time bonus by drifting effectively around corners.	在谜语人最危险的赛道上跑一圈，机关由尼格玛先生亲自操控。过弯时漂亮地漂移，可以获得时间奖励。
+ARChallenges/Details/425_Goal_1	ARChallenges/Details		Complete a lap in less than 1:30	在1分30秒内跑完一圈
+ARChallenges/Details/425_Goal_2	ARChallenges/Details		Complete a lap in less than 1:15	在1分15秒内跑完一圈
+ARChallenges/Details/425_Goal_3	ARChallenges/Details		Complete a lap in less than 1:00	在1分钟内跑完一圈
+ARChallenges/Details/425_Rival	ARChallenges/Details		For every second under 1:00	1分钟以内，每快1秒
+ARChallenges/Details/425_Title	ARChallenges/Details		CONDAMNED	坝局已定
+ARChallenges/Details/425_TitleMC	ARChallenges/Details		Condamned	坝局已定
+ARChallenges/Details/426_Description	ARChallenges/Details		Complete a single lap of Riddler’s fiendish course on its hardest configuration as quickly as possible. Drift the Batmobile around corners to earn a time bonus.	以最快的速度，在最高难度布局下跑完谜语人的一圈魔鬼赛道。驾驶蝙蝠车漂移过弯，可以获得时间奖励。
+ARChallenges/Details/426_Goal_1	ARChallenges/Details		Complete a lap in less than 1:00	在1分钟内跑完一圈
+ARChallenges/Details/426_Goal_2	ARChallenges/Details		Complete a lap in less than 0:48	在48秒内跑完一圈
+ARChallenges/Details/426_Goal_3	ARChallenges/Details		Complete a lap in less than 0:42	在42秒内跑完一圈
+ARChallenges/Details/426_Rival	ARChallenges/Details		For every second under 0:42	42秒以内，每快1秒
+ARChallenges/Details/426_Title	ARChallenges/Details		MENTAL BLOCKED	心理障碍
+ARChallenges/Details/426_TitleMC	ARChallenges/Details		Mental Blocked	心理障碍
+ARChallenges/Details/501_Description	ARChallenges/Details		Dodge through a hail of missile fire and survive as long as possible without taking a single hit. Attack is the best form of defense: Earn time bonuses by taking out militia drones.	在导弹的弹雨中闪避，一下都不能挨，尽可能久地活下去。进攻就是最好的防守：击毁民兵无人机可以获得时间奖励。
+ARChallenges/Details/501_Goal_1	ARChallenges/Details		Survive the onslaught for 1:00	在猛攻中存活1分钟
+ARChallenges/Details/501_Goal_2	ARChallenges/Details		Survive the onslaught for 3:00	在猛攻中存活3分钟
+ARChallenges/Details/501_Goal_3	ARChallenges/Details		Survive the onslaught for 6:00	在猛攻中存活6分钟
+ARChallenges/Details/501_Lock_1	ARChallenges/Details		Perform 3 Critical shots in one drone tank battle	在一次无人坦克战中，打出3次致命一击
+ARChallenges/Details/501_Rival	ARChallenges/Details		For every 30 seconds over 6:00	超过6分钟后，每多30秒
+ARChallenges/Details/501_Title	ARChallenges/Details		UNTOUCHABLE	毫发无伤
+ARChallenges/Details/501_TitleMC	ARChallenges/Details		Untouchable	毫发无伤
+ARChallenges/Details/502_Description	ARChallenges/Details		Race against the clock, chasing down the armored militia transport vehicles, and show them who owns the streets. Earn a time extension for each vehicle taken out.	与时间赛跑，追击民兵的装甲运输车，让他们看看街道是谁的地盘。每击毁一辆车，都可以延长时间。
+ARChallenges/Details/502_Goal_1	ARChallenges/Details		Take down 3 armored cars	击毁3辆装甲车
+ARChallenges/Details/502_Goal_2	ARChallenges/Details		Take down 6 armored cars	击毁6辆装甲车
+ARChallenges/Details/502_Goal_3	ARChallenges/Details		Take down 10 armored cars	击毁10辆装甲车
+ARChallenges/Details/502_Lock_1	ARChallenges/Details		Drift continuously in the Batmobile for 3 seconds	驾驶蝙蝠车连续漂移3秒
+ARChallenges/Details/502_Rival	ARChallenges/Details		For every point over 10	超过10分后，每多1分
+ARChallenges/Details/502_Title	ARChallenges/Details		ROAD RAGE	公路暴怒
+ARChallenges/Details/502_TitleMC	ARChallenges/Details		Road Rage	公路暴怒
+ARChallenges/Details/503_Description	ARChallenges/Details		Unleash the Batmobile’s awesome power. Destroy enemy targets while avoiding incoming fire to charge the Secondary Weapon energy and activate the Missile Barrage.	释放蝙蝠车的惊人威力。一边躲避来袭炮火，一边摧毁敌方目标，为副武器充能，再启动导弹齐射。
+ARChallenges/Details/503_Goal_3	ARChallenges/Details		Complete training	完成训练
+ARChallenges/Details/503_Title	ARChallenges/Details		WEAPON ENERGY DIAGNOSTICS	武器能量诊断
+ARChallenges/Details/503_TItleMC	ARChallenges/Details		Weapon Energy Diagnostics	武器能量诊断
+ARChallenges/Details/504_Description	ARChallenges/Details		Only the toughest can triumph. Take down six Cobra drones in the quickest time possible. Get detected and the challenge will be failed instantly. Watch out, there’s something else prowling the streets.	只有最强者才能获胜。以最快的速度摧毁6辆眼镜蛇无人机。一旦被发现，挑战立即失败。小心，街上还有别的东西在游荡。
+ARChallenges/Details/504_Goal_1	ARChallenges/Details		Destroy 6 Cobra drones in 5:00 or less	在5分钟内摧毁6辆眼镜蛇无人机
+ARChallenges/Details/504_Goal_2	ARChallenges/Details		Destroy 6 Cobra drones in 3:45 or less	在3分45秒内摧毁6辆眼镜蛇无人机
+ARChallenges/Details/504_Goal_3	ARChallenges/Details		Destroy 6 Cobra drones in 2:30 or less	在2分30秒内摧毁6辆眼镜蛇无人机
+ARChallenges/Details/504_Lock_1	ARChallenges/Details		Unleash any Batmobile Secondary Weapon powered up to level 4	释放任意一种充能到4级的蝙蝠车副武器
+ARChallenges/Details/504_Rival	ARChallenges/Details		For every 5 seconds under 2:30	2分30秒以内，每快5秒
+ARChallenges/Details/504_Title	ARChallenges/Details		BIG GAME HUNTER	猛兽猎人
+ARChallenges/Details/504_TitleMC	ARChallenges/Details		Big Game Hunter	猛兽猎人
+ARChallenges/Details/505_Description	ARChallenges/Details		Outnumbered and outgunned: destroy six Cobra drones in the fastest time possible. For each drone destroyed, two more will emerge. Any hits to the Batmobile add 10 seconds to the timer.	敌众我寡，火力悬殊：以最快的速度摧毁6辆眼镜蛇无人机。每摧毁一辆，就会再出现两辆。蝙蝠车每被击中一次，计时就会增加10秒。
+ARChallenges/Details/505_Goal_1	ARChallenges/Details		Destroy 6 Cobra drones in 5:00 or less	在5分钟内摧毁6辆眼镜蛇无人机
+ARChallenges/Details/505_Goal_2	ARChallenges/Details		Destroy 6 Cobra drones in 3:45 or less	在3分45秒内摧毁6辆眼镜蛇无人机
+ARChallenges/Details/505_Goal_3	ARChallenges/Details		Destroy 6 Cobra drones in 2:30 or less	在2分30秒内摧毁6辆眼镜蛇无人机
+ARChallenges/Details/505_Lock_1	ARChallenges/Details		Perform 3 throw counters in a single combo flow	在一次连击中施展3次投掷反击
+ARChallenges/Details/505_Rival	ARChallenges/Details		For every 5 seconds under 2:30	2分30秒以内，每快5秒
+ARChallenges/Details/505_Title	ARChallenges/Details		DAVID AND GOLIATH	大卫与歌利亚
+ARChallenges/Details/505_TitleMC	ARChallenges/Details		David and Goliath	大卫与歌利亚
+ARChallenges/Details/506_Description	ARChallenges/Details		Battle the militia’s drone tank army beneath the bright lights of Panessa Studios. Take out targets quickly without taking damage to achieve the best score.	在潘尼萨制片厂的明亮灯光下，与民兵的无人坦克大军作战。迅速摧毁目标，并且不受伤害，才能拿到最高分。
+ARChallenges/Details/506_Goal_1	ARChallenges/Details		Score 2,000 points	获得2000分
+ARChallenges/Details/506_Goal_2	ARChallenges/Details		Score 4,000 points	获得4000分
+ARChallenges/Details/506_Goal_3	ARChallenges/Details		Score 8,000 points	获得8000分
+ARChallenges/Details/506_Lock_1	ARChallenges/Details		Jump over 50m in the Batmobile	驾驶蝙蝠车飞跃超过50米
+ARChallenges/Details/506_Rival	ARChallenges/Details		For every 1,000 points over 8,000	超过8000分后，每多1000分
+ARChallenges/Details/506_Title	ARChallenges/Details		ONE MAN ARMY	一人成军
+ARChallenges/Details/506_TitleMC	ARChallenges/Details		One Man Army	一人成军
+ARChallenges/Details/507_Debrief	ARChallenges/Details		Under the Pale Moonlight Complete. Replay to try and complete all Objectives in the fastest time.	苍白月光下完成。可以重玩，试着用最短时间完成所有目标。
+ARChallenges/Details/507_Description	ARChallenges/Details		Adapt or perish. Take on the ultimate deployment of armed militia, including one team with optic deflection armor, on the sprawling Panessa Studios rooftop.	不适应，就灭亡。在潘尼萨制片厂宽阔的屋顶上，迎战武装民兵的最强阵容，其中一队还配有光学偏折装甲。
+ARChallenges/Details/507_Goal_1	ARChallenges/Details		Take out the Boa drone controller last	最后解决巨蚺无人机操控员
+ARChallenges/Details/507_Goal_1_AZRAEL	ARChallenges/Details		Perform a corner takedown on a medic	对医疗兵施展一次转角击倒
+ARChallenges/Details/507_Goal_1_CATWOMAN	ARChallenges/Details		Perform a caltrop attack and then a ground takedown on a medic	对医疗兵使用地刺攻击，再将其地面击倒
+ARChallenges/Details/507_Goal_1_DLCBATGIRL	ARChallenges/Details		Perform a ceiling grate takedown on a medic	对医疗兵施展一次天花板格栅击倒
+ARChallenges/Details/507_Goal_1_DLCHARLEYQUINN	ARChallenges/Details		Takedown the last 3 remaining enemies while in Mayhem Mode	在癫狂模式下击倒最后剩下的3名敌人
+ARChallenges/Details/507_Goal_1_DLCREDHOOD	ARChallenges/Details		Shoot a fire extinguisher then takedown an enemy in the gas cloud	射击灭火器，再击倒气雾中的一名敌人
+ARChallenges/Details/507_Goal_1_NIGHTWING	ARChallenges/Details		Perform a ricochet shot then ground takedown	先施展一次弹射投掷，再施展地面击倒
+ARChallenges/Details/507_Goal_1_ROBIN	ARChallenges/Details		Perform a frontal silent takedown	施展一次正面无声击倒
+ARChallenges/Details/507_Goal_2	ARChallenges/Details		Use the Voice Synth to KO a target at a Weak Wall primed with Explosive Gel	用语音合成器引来目标，在涂好爆炸凝胶的薄弱墙处将其击昏
+ARChallenges/Details/507_Goal_2_AZRAEL	ARChallenges/Details		Perform an Ice Smash Takedown on the drone controller	对无人机操控员施展一次碎冰击倒
+ARChallenges/Details/507_Goal_2_CATWOMAN	ARChallenges/Details		Perform a weak wall takedown	施展一次薄弱墙击倒
+ARChallenges/Details/507_Goal_2_DLCBATGIRL	ARChallenges/Details		Use the drone to take out an enemy	利用无人机解决一名敌人
+ARChallenges/Details/507_Goal_2_DLCHARLEYQUINN	ARChallenges/Details		Takedown a snared enemy	击倒一名被套索困住的敌人
+ARChallenges/Details/507_Goal_2_DLCREDHOOD	ARChallenges/Details		Shoot 2 medics in 10 seconds	在10秒内射击2名医疗兵
+ARChallenges/Details/507_Goal_2_NIGHTWING	ARChallenges/Details		Perform an electric blast attack from the highest point on an enemy on the lowest level	从最高处对最底层的敌人施展一次电流冲击
+ARChallenges/Details/507_Goal_2_ROBIN	ARChallenges/Details		Place all 3 Snap-Flashes on enemies but do not detonate them	把3枚闪光贴片全部贴在敌人身上，但不要引爆
+ARChallenges/Details/507_Goal_3	ARChallenges/Details		Perform a x4 Fear Multi-Takedown (upgrade required)	施展一次x4恐惧多重击倒（需要升级）
+ARChallenges/Details/507_Goal_3_AZRAEL	ARChallenges/Details		Take out all the optically camouflaged militia without being seen	在不被发现的情况下，解决所有光学伪装的民兵
+ARChallenges/Details/507_Goal_3_CATWOMAN	ARChallenges/Details		Take out all the optically camouflaged militia without being seen	在不被发现的情况下，解决所有光学伪装的民兵
+ARChallenges/Details/507_Goal_3_DLCBATGIRL	ARChallenges/Details		Take out all the optically camouflaged militia without being seen	在不被发现的情况下，解决所有光学伪装的民兵
+ARChallenges/Details/507_Goal_3_DLCHARLEYQUINN	ARChallenges/Details		Take out all the optically camouflaged militia without being seen	在不被发现的情况下，解决所有光学伪装的民兵
+ARChallenges/Details/507_Goal_3_DLCREDHOOD	ARChallenges/Details		Take out all the optically camouflaged militia without being seen	在不被发现的情况下，解决所有光学伪装的民兵
+ARChallenges/Details/507_Goal_3_NIGHTWING	ARChallenges/Details		Take out all the optically camouflaged militia without being seen	在不被发现的情况下，解决所有光学伪装的民兵
+ARChallenges/Details/507_Goal_3_ROBIN	ARChallenges/Details		Take out all the optically camouflaged militia without being seen	在不被发现的情况下，解决所有光学伪装的民兵
+ARChallenges/Details/507_Lock_1	ARChallenges/Details		Use the Voice Synthesizer to lure an enemy into a takedown	用语音合成器把一名敌人引来击倒
+ARChallenges/Details/507_Title	ARChallenges/Details		UNDER THE PALE MOONLIGHT	苍白月光下
+ARChallenges/Details/507_TitleMC	ARChallenges/Details		Under the Pale Moonlight	苍白月光下
+ARChallenges/Details/510_Description	ARChallenges/Details		Wage war amongst the weeds. With Mambas and Diamondbacks in the field you’ll need to be fast and on target if you want to survive. Mix up Secondary Weapon usage to earn bonus points.	在杂草丛中开战。战场上有曼巴和菱斑蛇，想活下来，就得又快又准。交替使用不同的副武器，可以获得奖励分数。
+ARChallenges/Details/510_Goal_1	ARChallenges/Details		Score 2,500 points	获得2500分
+ARChallenges/Details/510_Goal_2	ARChallenges/Details		Score 5,000 points	获得5000分
+ARChallenges/Details/510_Goal_3	ARChallenges/Details		Score 10,000 points	获得10000分
+ARChallenges/Details/510_Rival	ARChallenges/Details		For every 1,000 points over 10,000	超过10000分后，每多1000分
+ARChallenges/Details/510_Title	ARChallenges/Details		NATURAL SELECTION	物竞天择
+ARChallenges/Details/510_TitleMC	ARChallenges/Details		Natural Selection	物竞天择
+ARChallenges/Details/513_Description	ARChallenges/Details		Rumble in the ruins against a wide variety of militia drones. The stage is set in the belly of old Gotham as you repel attacks from the ground and sky in a fight for survival.	在废墟中与各式民兵无人机混战。舞台设在老哥谭的腹地，你要击退来自地面和空中的攻击，拼死求生。
+ARChallenges/Details/513_Goal_1	ARChallenges/Details		Score 8,000 points	获得8000分
+ARChallenges/Details/513_Goal_2	ARChallenges/Details		Score 16,000 points	获得16000分
+ARChallenges/Details/513_Goal_3	ARChallenges/Details		Score 24,000 points	获得24000分
+ARChallenges/Details/513_Rival	ARChallenges/Details		For every 2,000 points over 24,000	超过24000分后，每多2000分
+ARChallenges/Details/513_Title	ARChallenges/Details		SLUMDOG BILLIONAIRE	贫民窟的亿万富翁
+ARChallenges/Details/513_TitleMC	ARChallenges/Details		Slumdog Billionaire	贫民窟的亿万富翁
+ARChallenges/Details/524_Description	ARChallenges/Details		DLC Test Batmobile Combat Description	DLC测试 蝙蝠车战斗 说明
+ARChallenges/Details/524_Goal_1	ARChallenges/Details		DLC Test Batmobile Combat Goal 1	DLC测试 蝙蝠车战斗 目标1
+ARChallenges/Details/524_Goal_2	ARChallenges/Details		DLC Test Batmobile Combat Goal 2	DLC测试 蝙蝠车战斗 目标2
+ARChallenges/Details/524_Goal_3	ARChallenges/Details		DLC Test Batmobile Combat Goal 3	DLC测试 蝙蝠车战斗 目标3
+ARChallenges/Details/524_Title	ARChallenges/Details		DLC Test Batmobile Combat	DLC测试 蝙蝠车战斗
+ARChallenges/Details/524_TItleMC	ARChallenges/Details		DLC Test Batmobile Combat	DLC测试 蝙蝠车战斗
+ARChallenges/Details/601_Characters	ARChallenges/Details		BATMAN & NIGHTWING	蝙蝠侠与夜翼
+ARChallenges/Details/601_Description	ARChallenges/Details		Perfect your dual team combat skills. Reunite the original dynamic duo, Bruce Wayne and Dick Grayson, to defeat the criminals of Gotham City and obtain the highest possible score.	把双人组队的战斗技巧磨练到完美。让最初的活力双雄布鲁斯·韦恩和迪克·格雷森重聚，击败哥谭市的罪犯，争取最高分。
+ARChallenges/Details/601_Goal_1	ARChallenges/Details		Score 5,000 points	获得5000分
+ARChallenges/Details/601_Goal_2	ARChallenges/Details		Score 10,000 points	获得10000分
+ARChallenges/Details/601_Goal_3	ARChallenges/Details		Score 20,000 points	获得20000分
+ARChallenges/Details/601_Lock_1	ARChallenges/Details		Use 3 different quickfire gadgets in one fight	在一场战斗中使用3种不同的速射装备
+ARChallenges/Details/601_Rival	ARChallenges/Details		For every 5,000 points over 20,000	超过20000分后，每多5000分
+ARChallenges/Details/601_Title	ARChallenges/Details		GOTHAM KNIGHTS	哥谭骑士
+ARChallenges/Details/601_TitleMC	ARChallenges/Details		Gotham Knights	哥谭骑士
+ARChallenges/Details/602_Description	ARChallenges/Details		Keep your foot down and your finger on the trigger. Combine your driving and battle skills to race between the 3 combat zones and destroy the drones as fast as you can.	脚踩油门，指扣扳机。结合驾驶与战斗技巧，在3处战区之间飞驰，以最快的速度摧毁无人机。
+ARChallenges/Details/602_Goal_1	ARChallenges/Details		Complete the course in less than 4:30	在4分30秒内跑完赛道
+ARChallenges/Details/602_Goal_2	ARChallenges/Details		Complete the course in less than 3:45	在3分45秒内跑完赛道
+ARChallenges/Details/602_Goal_3	ARChallenges/Details		Complete the course in less than 3:00	在3分钟内跑完赛道
+ARChallenges/Details/602_Lock_1	ARChallenges/Details		Call in the Batmobile while gliding high above the Gotham streets	在哥谭街道高空滑翔时，呼叫蝙蝠车
+ARChallenges/Details/602_Rival	ARChallenges/Details		For every second under 2:40	2分40秒以内，每快1秒
+ARChallenges/Details/602_Title	ARChallenges/Details		DRONE ZONE	无人机地带
+ARChallenges/Details/602_TitleMC	ARChallenges/Details		Drone Zone	无人机地带
+ARChallenges/Details/615_Description	ARChallenges/Details		“This map blew my mind. Being OUTSIDE the Asylum, BEYOND the City, and finally seeing the Manor… I remember taking everyone out except one guy and then freezing him and then just walking around looking at everything.” - Detective1985 (Arkham Knight forum member)	“这张地图让我大开眼界。身在疯人院‘之外’，越过阿卡姆之城，终于见到了庄园……我记得我把所有人都放倒，只留一个，把他冻住，然后就到处走走，什么都看一看。” - Detective1985（《阿卡姆骑士》论坛成员）
+ARChallenges/Details/615_Goal_1	ARChallenges/Details		Take out an enemy frozen by a Freeze Blast	解决一名被冰冻弹冻住的敌人
+ARChallenges/Details/615_Goal_1_AZRAEL	ARChallenges/Details		Perform a Fear Multi-Takedown through a Weak Wall	穿过薄弱墙施展一次恐惧多重击倒
+ARChallenges/Details/615_Goal_1_CATWOMAN	ARChallenges/Details		Perform a Ceiling Takedown	施展一次天花板击倒
+ARChallenges/Details/615_Goal_1_DLCBATGIRL	ARChallenges/Details		Perform a Ledge Takedown	施展一次边缘击倒
+ARChallenges/Details/615_Goal_1_DLCHARLEYQUINN	ARChallenges/Details		Take out 2 enemies caught in Snare Traps	解决2名被套索陷阱困住的敌人
+ARChallenges/Details/615_Goal_1_DLCREDHOOD	ARChallenges/Details		Perform 3 Corner Takedowns	施展3次转角击倒
+ARChallenges/Details/615_Goal_1_NIGHTWING	ARChallenges/Details		Take out an enemy stunned by Escrima Sticks	解决一名被短棍击晕的敌人
+ARChallenges/Details/615_Goal_1_ROBIN	ARChallenges/Details		Zip Kick then Ground Takedown an enemy	对一名敌人施展飞索踢，再将其地面击倒
+ARChallenges/Details/615_Goal_2	ARChallenges/Details		Perform an Inverted Takedown on a Medic from a Vantage Point	从制高点对一名医疗兵施展一次倒挂击倒
+ARChallenges/Details/615_Goal_2_AZRAEL	ARChallenges/Details		Takedown an enemy with a sabotaged weapons crate	利用被破坏的武器箱击倒一名敌人
+ARChallenges/Details/615_Goal_2_CATWOMAN	ARChallenges/Details		Pounce Attack then Ground Takedown an enemy	对一名敌人施展猛扑攻击，再将其地面击倒
+ARChallenges/Details/615_Goal_2_DLCBATGIRL	ARChallenges/Details		Take out an enemy in Smoke	在烟雾中解决一名敌人
+ARChallenges/Details/615_Goal_2_DLCHARLEYQUINN	ARChallenges/Details		Perform 2 Beatdowns	施展2次猛击
+ARChallenges/Details/615_Goal_2_DLCREDHOOD	ARChallenges/Details		Quickfire Shoot the Detective Mode Jammer	速射射击侦探模式干扰兵
+ARChallenges/Details/615_Goal_2_NIGHTWING	ARChallenges/Details		Electrical Blast then Ground Takedown an enemy	对一名敌人施展电流冲击，再将其地面击倒
+ARChallenges/Details/615_Goal_2_ROBIN	ARChallenges/Details		Shield Bash an enemy over a Ledge	用盾牌猛击把一名敌人撞下平台边缘
+ARChallenges/Details/615_Goal_3	ARChallenges/Details		Kick 3 enemies with the same Line Launch	在一次绳索滑行中踢中3名敌人
+ARChallenges/Details/615_Goal_3_AZRAEL	ARChallenges/Details		Perform an Ice Smash Takedown on the Detective Mode Jammer	对侦探模式干扰兵施展一次碎冰击倒
+ARChallenges/Details/615_Goal_3_CATWOMAN	ARChallenges/Details		Perform 3 Floor Grate Takedowns	施展3次地板格栅击倒
+ARChallenges/Details/615_Goal_3_DLCBATGIRL	ARChallenges/Details		Take out the Medic last. Do not let them perform a single revive.	最后解决医疗兵，不能让他救起任何人。
+ARChallenges/Details/615_Goal_3_DLCHARLEYQUINN	ARChallenges/Details		Perform 2 Jack-In-The-Box Takedowns	施展2次玩偶盒击倒
+ARChallenges/Details/615_Goal_3_DLCREDHOOD	ARChallenges/Details		Leave the Mine Layer until last	把布雷兵留到最后
+ARChallenges/Details/615_Goal_3_NIGHTWING	ARChallenges/Details		Complete challenge in under 2 Minutes	在2分钟内完成挑战
+ARChallenges/Details/615_Goal_3_ROBIN	ARChallenges/Details		Shuriken then Ground Takedown 3 Enemies	对3名敌人投掷手里剑，再将其地面击倒
+ARChallenges/Details/615_Title	ARChallenges/Details		WAYNE MANOR	韦恩庄园
+ARChallenges/Details/615_TitleMC	ARChallenges/Details		Wayne Manor	韦恩庄园
+ARChallenges/Details/616_Description	ARChallenges/Details		“From the Batmobile, to the Batwing, to the interactive dinosaur, everything is great. The design of it is just perfect” - nicecoat (Arkham Knight forum member)	“从蝙蝠车、蝙蝠战机到能互动的恐龙，样样都棒。设计简直完美。” - nicecoat（《阿卡姆骑士》论坛成员）
+ARChallenges/Details/616_Goal_1	ARChallenges/Details		Startle an enemy by hitting another enemy with the REC	用遥控电荷枪击中一名敌人，吓到另一名敌人
+ARChallenges/Details/616_Goal_1_AZRAEL	ARChallenges/Details		Do not use the Grapnel Gun	不使用抓钩枪
+ARChallenges/Details/616_Goal_1_CATWOMAN	ARChallenges/Details		Stun an enemy with Caltrops and then take them out	用地刺击晕一名敌人，再将其解决
+ARChallenges/Details/616_Goal_1_DLCBATGIRL	ARChallenges/Details		Perform 3 Inverted Takedowns	施展3次倒挂击倒
+ARChallenges/Details/616_Goal_1_DLCHARLEYQUINN	ARChallenges/Details		Startle 4 enemies with Harley	让哈莉吓到4名敌人
+ARChallenges/Details/616_Goal_1_DLCREDHOOD	ARChallenges/Details		Perform 3 Pounce Attacks	施展3次猛扑攻击
+ARChallenges/Details/616_Goal_1_NIGHTWING	ARChallenges/Details		Electrical Blast an enemy then take them out	对一名敌人施展电流冲击，再将其解决
+ARChallenges/Details/616_Goal_1_ROBIN	ARChallenges/Details		Perform a Beatdown on a Camouflaged Enemy	对一名光学伪装的敌人施展一次猛击
+ARChallenges/Details/616_Goal_2	ARChallenges/Details		Take out an enemy when he realizes his Gun has been disrupted	趁一名敌人发现枪被干扰时，将其解决
+ARChallenges/Details/616_Goal_2_AZRAEL	ARChallenges/Details		Do not use Detective Mode	不使用侦探模式
+ARChallenges/Details/616_Goal_2_CATWOMAN	ARChallenges/Details		Perform a Ceiling Takedown	施展一次天花板击倒
+ARChallenges/Details/616_Goal_2_DLCBATGIRL	ARChallenges/Details		No Silent Takedowns	不使用无声击倒
+ARChallenges/Details/616_Goal_2_DLCHARLEYQUINN	ARChallenges/Details		Takedown 3 enemies in Laughing Gas	在笑气中击倒3名敌人
+ARChallenges/Details/616_Goal_2_DLCREDHOOD	ARChallenges/Details		Finish with a Silent Takedown	以一次无声击倒收尾
+ARChallenges/Details/616_Goal_2_NIGHTWING	ARChallenges/Details		Perform 2 Batclaw Slams	施展2次蝙蝠爪重摔
+ARChallenges/Details/616_Goal_2_ROBIN	ARChallenges/Details		Perform a Vent Takedown	施展一次通风管击倒
+ARChallenges/Details/616_Goal_3	ARChallenges/Details		Take out an enemy after hitting them with the Reverse Batarang (Upgrade Required)	用回旋蝙蝠镖击中一名敌人，再将其解决（需要升级）
+ARChallenges/Details/616_Goal_3_AZRAEL	ARChallenges/Details		Take no damage	不受伤害
+ARChallenges/Details/616_Goal_3_CATWOMAN	ARChallenges/Details		Punch an enemy	挥拳打中一名敌人
+ARChallenges/Details/616_Goal_3_DLCBATGIRL	ARChallenges/Details		Perform a Line Launcher Takedown	施展一次绳索发射器击倒
+ARChallenges/Details/616_Goal_3_DLCHARLEYQUINN	ARChallenges/Details		Perform 2 Ledge Takedowns	施展2次边缘击倒
+ARChallenges/Details/616_Goal_3_DLCREDHOOD	ARChallenges/Details		Hit an enemy with a Flash Bang then take them out	用闪光弹击中一名敌人，再将其解决
+ARChallenges/Details/616_Goal_3_NIGHTWING	ARChallenges/Details		Perform 3 Silent Takedowns	施展3次无声击倒
+ARChallenges/Details/616_Goal_3_ROBIN	ARChallenges/Details		Take out an enemy with a Weak Wall explosion	用薄弱墙的爆炸解决一名敌人
+ARChallenges/Details/616_Title	ARChallenges/Details		BATCAVE	蝙蝠洞
+ARChallenges/Details/616_TitleMC	ARChallenges/Details		Batcave	蝙蝠洞
+ARChallenges/Details/617_Description	ARChallenges/Details		“This map brilliantly showcased how old and ill-stricken the asylum had become… [It] simply encapsulates the feeling of being Batman in the old asylum.” - MrSnessBitt (Arkham Knight forum member)	“这张地图精彩地展现了疯人院变得多么老旧破败……（它）完美浓缩了身为蝙蝠侠、置身旧疯人院的感觉。” - MrSnessBitt（《阿卡姆骑士》论坛成员）
+ARChallenges/Details/617_Goal_1	ARChallenges/Details		Take out enemies using 3 different Weak Walls primed with Explosive Gel	利用3面涂好爆炸凝胶的薄弱墙解决敌人
+ARChallenges/Details/617_Goal_1_AZRAEL	ARChallenges/Details		Perform a Glide Kick into a Ground Takedown	先施展滑翔踢，再接地面击倒
+ARChallenges/Details/617_Goal_1_CATWOMAN	ARChallenges/Details		Perform 3 Whip Trips	施展3次长鞭绊倒
+ARChallenges/Details/617_Goal_1_DLCBATGIRL	ARChallenges/Details		Do not use the Grapnel Gun	不使用抓钩枪
+ARChallenges/Details/617_Goal_1_DLCHARLEYQUINN	ARChallenges/Details		Perform a Drop Attack into a Ground Takedown	先施展坠落攻击，再接地面击倒
+ARChallenges/Details/617_Goal_1_DLCREDHOOD	ARChallenges/Details		Flash Bang 3 Enemies	用闪光弹击中3名敌人
+ARChallenges/Details/617_Goal_1_NIGHTWING	ARChallenges/Details		Perform 3 Grate Takedowns	施展3次格栅击倒
+ARChallenges/Details/617_Goal_1_ROBIN	ARChallenges/Details		Perform a Fear Multi-Takedown from a Floor Grate	从地板格栅施展一次恐惧多重击倒
+ARChallenges/Details/617_Goal_2	ARChallenges/Details		Line Launch through a window into an enemy	用绳索发射器破窗而入，撞上一名敌人
+ARChallenges/Details/617_Goal_2_AZRAEL	ARChallenges/Details		Sabotage an enemy’s gun and make it backfire to knock them out	破坏一名敌人的枪，让它炸膛将其击昏
+ARChallenges/Details/617_Goal_2_CATWOMAN	ARChallenges/Details		Perform 2 Ledge Takedowns	施展2次边缘击倒
+ARChallenges/Details/617_Goal_2_DLCBATGIRL	ARChallenges/Details		Perform 2 Corner Takedowns	施展2次转角击倒
+ARChallenges/Details/617_Goal_2_DLCHARLEYQUINN	ARChallenges/Details		Perform a Super Stun into a Ground Takedown	先施展超级击晕，再接地面击倒
+ARChallenges/Details/617_Goal_2_DLCREDHOOD	ARChallenges/Details		Quickfire Shoot the last enemy	用速射射击解决最后一名敌人
+ARChallenges/Details/617_Goal_2_NIGHTWING	ARChallenges/Details		Take out an enemy while he is following Voice Synthesizer orders	趁一名敌人执行语音合成器的命令时，将其解决
+ARChallenges/Details/617_Goal_2_ROBIN	ARChallenges/Details		Take no damage	不受伤害
+ARChallenges/Details/617_Goal_3	ARChallenges/Details		Perform a Glide Kick into a Ground Takedown	先施展滑翔踢，再接地面击倒
+ARChallenges/Details/617_Goal_3_AZRAEL	ARChallenges/Details		Startle 2 enemies with Azrael	让死亡天使吓到2名敌人
+ARChallenges/Details/617_Goal_3_CATWOMAN	ARChallenges/Details		Hit 2 enemies with Caltrops	用地刺击中2名敌人
+ARChallenges/Details/617_Goal_3_DLCBATGIRL	ARChallenges/Details		Perform a Slide Attack on 3 enemies	对3名敌人施展滑铲攻击
+ARChallenges/Details/617_Goal_3_DLCHARLEYQUINN	ARChallenges/Details		Perform an Aerial Attack into a Ground Takedown	先施展空中攻击，再接地面击倒
+ARChallenges/Details/617_Goal_3_DLCREDHOOD	ARChallenges/Details		Remain Unseen	不被发现
+ARChallenges/Details/617_Goal_3_NIGHTWING	ARChallenges/Details		Electrical Blast 3 enemies at the same time	用电流冲击同时击中3名敌人
+ARChallenges/Details/617_Goal_3_ROBIN	ARChallenges/Details		Snap Flash the last enemy	对最后一名敌人使用闪光贴片
+ARChallenges/Details/617_Title	ARChallenges/Details		SILENT KNIGHT	静夜骑士
+ARChallenges/Details/617_TitleMC	ARChallenges/Details		Silent Knight	静夜骑士
+ARChallenges/Details/618_Description	ARChallenges/Details		“I would absolutely love to see iceberg lounge make a return, this was probably my favorite map in Arkham city.” - tylerst9 (Arkham Knight forum member)	“我超想看到冰山俱乐部回归，这大概是《阿卡姆之城》里我最喜欢的地图了。” - tylerst9（《阿卡姆骑士》论坛成员）
+ARChallenges/Details/618_Goal_1	ARChallenges/Details		Score 10,000 Points	获得10000分
+ARChallenges/Details/618_Goal_2	ARChallenges/Details		Score 30,000 Points	获得30000分
+ARChallenges/Details/618_Goal_3	ARChallenges/Details		Score 50,000 Points	获得50000分
+ARChallenges/Details/618_Rival	ARChallenges/Details		For every 50,000 points over 50,000	超过50000分后，每多50000分
+ARChallenges/Details/618_Title	ARChallenges/Details		ICEBERG LOUNGE	冰山俱乐部
+ARChallenges/Details/618_TitleMC	ARChallenges/Details		Iceberg Lounge	冰山俱乐部
+ARChallenges/Details/619_Description	ARChallenges/Details		“Crime Alley has always had a presence in the Arkham games. Being able to fight in the place where the Batman was born is something very special.” - CabooseXBL (Arkham Knight forum member)	“犯罪巷在阿卡姆系列游戏里一直都有一席之地。能在蝙蝠侠诞生的地方战斗，真的非常特别。” - CabooseXBL（《阿卡姆骑士》论坛成员）
+ARChallenges/Details/619_Goal_1	ARChallenges/Details		Score 10,000 Points	获得10000分
+ARChallenges/Details/619_Goal_2	ARChallenges/Details		Score 25,000 Points	获得25000分
+ARChallenges/Details/619_Goal_3	ARChallenges/Details		Score 35,000 Points	获得35000分
+ARChallenges/Details/619_Rival	ARChallenges/Details		For every 10,000 points over 35,000	超过35000分后，每多10000分
+ARChallenges/Details/619_Title	ARChallenges/Details		CRIME ALLEY	犯罪巷
+ARChallenges/Details/619_TitleMC	ARChallenges/Details		Crime Alley	犯罪巷
+ARChallenges/Details/620_Description	ARChallenges/Details		“The Monarch Theatre. An iconic location which we never got to revisit in Arkham City.” - ILoveMarkHamill (Arkham Knight forum member)	“君主剧院。一个标志性的地点，可惜在《阿卡姆之城》里我们一直没机会故地重游。” - ILoveMarkHamill（《阿卡姆骑士》论坛成员）
+ARChallenges/Details/620_Goal_1	ARChallenges/Details		Score 10,000 points	获得10000分
+ARChallenges/Details/620_Goal_2	ARChallenges/Details		Score 20,000 points	获得20000分
+ARChallenges/Details/620_Goal_3	ARChallenges/Details		Score 40,000 points	获得40000分
+ARChallenges/Details/620_Rival	ARChallenges/Details		For every 5,000 points over 40,000	超过40000分后，每多5000分
+ARChallenges/Details/620_Title	ARChallenges/Details		MONARCH THEATRE	君主剧院
+ARChallenges/Details/620_TitleMC	ARChallenges/Details		Monarch Theatre	君主剧院
+ARChallenges/Details/623_Description	ARChallenges/Details		As Nightwing, battle Penguin’s thugs in the Blüdhaven dockyard. Combine your gadgets and combat moves to maximize your score.	扮演夜翼，在布鲁德海文船坞与企鹅人的混混战斗。结合装备和格斗招式，争取最高分。
+ARChallenges/Details/623_Goal_1	ARChallenges/Details		Score 8,000 points	获得8000分
+ARChallenges/Details/623_Goal_2	ARChallenges/Details		Score 16,000 points	获得16000分
+ARChallenges/Details/623_Goal_3	ARChallenges/Details		Score 24,000 points	获得24000分
+ARChallenges/Details/623_Rival	ARChallenges/Details		For every 1,500 points over 24,000	超过24000分后，每多1500分
+ARChallenges/Details/623_Title	ARChallenges/Details		SHARK BAIT	鲨鱼饵
+ARChallenges/Details/623_TitleMC	ARChallenges/Details		Shark Bait	鲨鱼饵
+ARChallenges/Details/624_Description	ARChallenges/Details		As Nightwing, fend off the attack on the GCPD. Complete challenges in the fastest time possible to maximize your score.	扮演夜翼，击退对GCPD的进攻。以最快的速度完成挑战，争取最高分。
+ARChallenges/Details/624_Goal_1	ARChallenges/Details		Take out 5 thugs with ledge takedowns	用边缘击倒解决5名混混
+ARChallenges/Details/624_Goal_1_AZRAEL	ARChallenges/Details		Defeat all enemies without entering the Vents	不进入通风管，击败所有敌人
+ARChallenges/Details/624_Goal_1_BATMAN	ARChallenges/Details		Defeat all enemies without entering the Vents	不进入通风管，击败所有敌人
+ARChallenges/Details/624_Goal_1_CATWOMAN	ARChallenges/Details		Defeat all enemies without entering the Vents	不进入通风管，击败所有敌人
+ARChallenges/Details/624_Goal_1_DLCBATGIRL	ARChallenges/Details		Defeat all enemies without entering the Vents	不进入通风管，击败所有敌人
+ARChallenges/Details/624_Goal_1_DLCHARLEYQUINN	ARChallenges/Details		Defeat all enemies without entering the Vents	不进入通风管，击败所有敌人
+ARChallenges/Details/624_Goal_1_DLCREDHOOD	ARChallenges/Details		Defeat all enemies without entering the Vents	不进入通风管，击败所有敌人
+ARChallenges/Details/624_Goal_1_ROBIN	ARChallenges/Details		Defeat all enemies without entering the Vents	不进入通风管，击败所有敌人
+ARChallenges/Details/624_Goal_2	ARChallenges/Details		Defeat all enemies without breaking any glass	不打碎任何玻璃，击败所有敌人
+ARChallenges/Details/624_Goal_2_AZRAEL	ARChallenges/Details		Ice Smash Takedown the Detective Mode Jammer	对侦探模式干扰兵施展碎冰击倒
+ARChallenges/Details/624_Goal_2_BATMAN	ARChallenges/Details		Perform 4 Batclaw Disarms (upgrade required)	施展4次蝙蝠爪缴械（需要升级）
+ARChallenges/Details/624_Goal_2_CATWOMAN	ARChallenges/Details		Caltrop 2 Thugs in 3 seconds	在3秒内用地刺击中2名混混
+ARChallenges/Details/624_Goal_2_DLCBATGIRL	ARChallenges/Details		Perform 3 Line Launcher Takedowns	施展3次绳索发射器击倒
+ARChallenges/Details/624_Goal_2_DLCHARLEYQUINN	ARChallenges/Details		Take no damage	不受伤害
+ARChallenges/Details/624_Goal_2_DLCREDHOOD	ARChallenges/Details		Shoot a Medic, the Detective Mode Jammer and the Drone Controller	射击一名医疗兵、侦探模式干扰兵和无人机操控员
+ARChallenges/Details/624_Goal_2_ROBIN	ARChallenges/Details		Do not use Detective Mode	不使用侦探模式
+ARChallenges/Details/624_Goal_3	ARChallenges/Details		Take out the Detective Mode Jammer last via a grate takedown	最后用格栅击倒解决侦探模式干扰兵
+ARChallenges/Details/624_Goal_3_AZRAEL	ARChallenges/Details		Perform a super stun then ground takedown a medic	对一名医疗兵施展超级击晕，再将其地面击倒
+ARChallenges/Details/624_Goal_3_BATMAN	ARChallenges/Details		Take out 3 medics in 6 seconds	在6秒内解决3名医疗兵
+ARChallenges/Details/624_Goal_3_CATWOMAN	ARChallenges/Details		Whip trip the Drone Controller and then perform a ground takedown	用长鞭绊倒无人机操控员，再将其地面击倒
+ARChallenges/Details/624_Goal_3_DLCBATGIRL	ARChallenges/Details		Use the drone to take out the Drone Controller	利用无人机解决无人机操控员
+ARChallenges/Details/624_Goal_3_DLCHARLEYQUINN	ARChallenges/Details		Take out 2 Medics with the Jack-In-the-Box	用玩偶盒解决2名医疗兵
+ARChallenges/Details/624_Goal_3_DLCREDHOOD	ARChallenges/Details		Remain Unseen	不被发现
+ARChallenges/Details/624_Goal_3_ROBIN	ARChallenges/Details		Zip Kick and then perform a ground takedown on the Drone Controller	对无人机操控员施展飞索踢，再将其地面击倒
+ARChallenges/Details/624_Title	ARChallenges/Details		JAILBREAK	越狱
+ARChallenges/Details/624_TitleMC	ARChallenges/Details		Jailbreak	越狱
+ARChallenges/Details/625_Description	ARChallenges/Details		As Robin, take down Two-Face’s thugs deep in his hideout. Combine your gadgets and combat moves to maximize your rating.	扮演罗宾，在双面人藏身处的深处击倒他手下的混混。结合装备和格斗招式，拿到最高评价。
+ARChallenges/Details/625_Goal_1	ARChallenges/Details		Score 10,000 points	获得10000分
+ARChallenges/Details/625_Goal_2	ARChallenges/Details		Score 18,000 points	获得18000分
+ARChallenges/Details/625_Goal_3	ARChallenges/Details		Score 30,000 points	获得30000分
+ARChallenges/Details/625_Lock_1	ARChallenges/Details		Complete the ’A Flip of a Coin’ Arkham Episode to unlock this challenge.	完成阿卡姆故事“抛硬币”，解锁此挑战。
+ARChallenges/Details/625_Rival	ARChallenges/Details		For every 3,000 points over 30,000	超过30000分后，每多3000分
+ARChallenges/Details/625_Title	ARChallenges/Details		SCALES OF JUSTICE	正义天平
+ARChallenges/Details/625_TitleMC	ARChallenges/Details		Scales of Justice	正义天平
+ARChallenges/Details/626_Description	ARChallenges/Details		As Robin, take out Two-Face’s thugs in Hell’s Gate Waste Disposal facility. Complete challenges in the fastest time possible to maximize your score.	扮演罗宾，在地狱门垃圾清运公司的厂区解决双面人的混混。以最快的速度完成挑战，争取最高分。
+ARChallenges/Details/626_Goal_1	ARChallenges/Details		No Sentry Takedowns	不解决任何哨戒炮
+ARChallenges/Details/626_Goal_1_AZRAEL	ARChallenges/Details		Take No Sentry Gun Damage	不受哨戒炮伤害
+ARChallenges/Details/626_Goal_1_BATMAN	ARChallenges/Details		Take No Sentry Gun Damage	不受哨戒炮伤害
+ARChallenges/Details/626_Goal_1_CATWOMAN	ARChallenges/Details		Take No Sentry Gun Damage	不受哨戒炮伤害
+ARChallenges/Details/626_Goal_1_DLCBATGIRL	ARChallenges/Details		Take No Sentry Gun Damage	不受哨戒炮伤害
+ARChallenges/Details/626_Goal_1_DLCHARLEYQUINN	ARChallenges/Details		Take No Sentry Gun Damage	不受哨戒炮伤害
+ARChallenges/Details/626_Goal_1_DLCREDHOOD	ARChallenges/Details		Take No Sentry Gun Damage	不受哨戒炮伤害
+ARChallenges/Details/626_Goal_1_NIGHTWING	ARChallenges/Details		Take No Sentry Gun Damage	不受哨戒炮伤害
+ARChallenges/Details/626_Goal_2	ARChallenges/Details		Perform a Shield Bash on 2 Thugs	对2名混混施展盾牌猛击
+ARChallenges/Details/626_Goal_2_AZRAEL	ARChallenges/Details		Perform 2 Explosive Gel Wall takedowns	施展2次爆炸凝胶墙壁击倒
+ARChallenges/Details/626_Goal_2_BATMAN	ARChallenges/Details		No Fear Takedowns	不使用恐惧击倒
+ARChallenges/Details/626_Goal_2_CATWOMAN	ARChallenges/Details		Take out Mine Layer Thug first	先解决布雷兵
+ARChallenges/Details/626_Goal_2_DLCBATGIRL	ARChallenges/Details		Take out 4 Blinded Sentry Guns	解决4门被致盲的哨戒炮
+ARChallenges/Details/626_Goal_2_DLCHARLEYQUINN	ARChallenges/Details		Only use Takedowns	只使用击倒
+ARChallenges/Details/626_Goal_2_DLCREDHOOD	ARChallenges/Details		Shoot the Detective Mode Jammer	射击侦探模式干扰兵
+ARChallenges/Details/626_Goal_2_NIGHTWING	ARChallenges/Details		Perform a takedown through a glass ceiling	穿过玻璃天花板施展一次击倒
+ARChallenges/Details/626_Goal_3	ARChallenges/Details		Leave the Detective Mode Jammer until last	把侦探模式干扰兵留到最后
+ARChallenges/Details/626_Goal_3_AZRAEL	ARChallenges/Details		Perform 2 Ledge Takedowns	施展2次边缘击倒
+ARChallenges/Details/626_Goal_3_BATMAN	ARChallenges/Details		Lock 3 Thugs in the Control Room (RHD Required)	把3名混混锁在控制室里（需要远程黑客装置）
+ARChallenges/Details/626_Goal_3_CATWOMAN	ARChallenges/Details		Slide attack 3 Thugs	对3名混混施展滑铲攻击
+ARChallenges/Details/626_Goal_3_DLCBATGIRL	ARChallenges/Details		Use the Remote Hacking Device to Startle 2 Thugs	用远程黑客装置吓到2名混混
+ARChallenges/Details/626_Goal_3_DLCHARLEYQUINN	ARChallenges/Details		Take out all Sentry Guns	解决所有哨戒炮
+ARChallenges/Details/626_Goal_3_DLCREDHOOD	ARChallenges/Details		No Grapple Gun	不使用抓钩枪
+ARChallenges/Details/626_Goal_3_NIGHTWING	ARChallenges/Details		Perform an Electric Blast attack on the Detective Mode Jammer	对侦探模式干扰兵施展一次电流冲击
+ARChallenges/Details/626_Lock_1	ARChallenges/Details		Complete the ’A Flip of a Coin’ Arkham Episode to unlock this challenge.	完成阿卡姆故事“抛硬币”，解锁此挑战。
+ARChallenges/Details/626_Title	ARChallenges/Details		TRASH DISPOSAL	垃圾处理
+ARChallenges/Details/626_TitleMC	ARChallenges/Details		Trash Disposal	垃圾处理
+ARChallenges/Details/701_Description	ARChallenges/Details		Race to stop the bank heist in Kingston and take down Two-Face’s crew before they escape with the loot. Complete challenges in the fastest time possible to maximize your score.	火速赶去阻止金士顿的银行劫案，在双面人的手下带着赃款逃走之前击倒他们。以最快的速度完成挑战，争取最高分。
+ARChallenges/Details/701_Goal_1	ARChallenges/Details		Avoid using any Fear Takedowns	不使用任何恐惧击倒
+ARChallenges/Details/701_Goal_1_AZRAEL	ARChallenges/Details		Stop the Heist in under 2:30	在2分30秒内阻止劫案
+ARChallenges/Details/701_Goal_1_CATWOMAN	ARChallenges/Details		Stop the Heist in under 3:00	在3分钟内阻止劫案
+ARChallenges/Details/701_Goal_1_DLCBATGIRL	ARChallenges/Details		Stop the Heist in under 2:30	在2分30秒内阻止劫案
+ARChallenges/Details/701_Goal_1_DLCHARLEYQUINN	ARChallenges/Details		Stop the Heist in under 2:30	在2分30秒内阻止劫案
+ARChallenges/Details/701_Goal_1_DLCREDHOOD	ARChallenges/Details		Stop the Heist in under 2:30	在2分30秒内阻止劫案
+ARChallenges/Details/701_Goal_1_NIGHTWING	ARChallenges/Details		Stop the Heist in under 2:30	在2分30秒内阻止劫案
+ARChallenges/Details/701_Goal_1_ROBIN	ARChallenges/Details		Stop the Heist in under 2:30	在2分30秒内阻止劫案
+ARChallenges/Details/701_Goal_2	ARChallenges/Details		Take out at least 3 enemies with a single chandelier (RHD required)	用一盏吊灯解决至少3名敌人（需要远程黑客装置）
+ARChallenges/Details/701_Goal_2_AZRAEL	ARChallenges/Details		Perform a Takedown on an unarmed Thug	对一名未持武器的混混施展一次击倒
+ARChallenges/Details/701_Goal_2_CATWOMAN	ARChallenges/Details		Aerial Attack, then Ground Takedown a Thug	对一名混混施展空中攻击，再将其地面击倒
+ARChallenges/Details/701_Goal_2_DLCBATGIRL	ARChallenges/Details		Take out a Thug using the Escalators	利用自动扶梯解决一名混混
+ARChallenges/Details/701_Goal_2_DLCHARLEYQUINN	ARChallenges/Details		Pounce then perform a Ground Takedown on a thug	对一名混混施展猛扑，再将其地面击倒
+ARChallenges/Details/701_Goal_2_DLCREDHOOD	ARChallenges/Details		Zip Kick and then Quickfire Shoot a thug	对一名混混施展飞索踢，再速射射击
+ARChallenges/Details/701_Goal_2_NIGHTWING	ARChallenges/Details		No more than 10 seconds combined Detective Mode use	使用侦探模式的时间总计不超过10秒
+ARChallenges/Details/701_Goal_2_ROBIN	ARChallenges/Details		Take out a Thug using the Electric Floor	利用通电地板解决一名混混
+ARChallenges/Details/701_Goal_3	ARChallenges/Details		Avoid taking any damage	不受任何伤害
+ARChallenges/Details/701_Goal_3_AZRAEL	ARChallenges/Details		Perform an Environment Takedown	施展一次环境击倒
+ARChallenges/Details/701_Goal_3_CATWOMAN	ARChallenges/Details		Take out a Thug in the Bank Vault	在银行金库里解决一名混混
+ARChallenges/Details/701_Goal_3_DLCBATGIRL	ARChallenges/Details		Perform a Line Launcher Takedown	施展一次绳索发射器击倒
+ARChallenges/Details/701_Goal_3_DLCHARLEYQUINN	ARChallenges/Details		Perform a Beatdown	施展一次猛击
+ARChallenges/Details/701_Goal_3_DLCREDHOOD	ARChallenges/Details		Quickfire Shoot a Thug while in Corner Cover	在转角掩体后速射射击一名混混
+ARChallenges/Details/701_Goal_3_NIGHTWING	ARChallenges/Details		Electrical Blast then Ground Takedown a Thug	对一名混混施展电流冲击，再将其地面击倒
+ARChallenges/Details/701_Goal_3_ROBIN	ARChallenges/Details		Detonate a Snap-Flash on a knocked down thug	在一名被打倒的混混身上引爆闪光贴片
+ARChallenges/Details/701_Title	ARChallenges/Details		FINANCIAL CRASH	金融崩盘
+ARChallenges/Details/701_TitleMC	ARChallenges/Details		Financial Crash	金融崩盘
+ARChallenges/Details/702_Debrief	ARChallenges/Details		Use Batman’s Predator skills to clear out the CityVision construction site in the quickest time possible while completing the Challenge Goals	运用蝙蝠侠的猎手技巧，在完成挑战目标的同时，以最快的速度肃清城市视讯的工地
+ARChallenges/Details/702_Description	ARChallenges/Details		Unleash the fear and pick apart armed enemies on the CityVision construction site. Complete challenge goals in the fastest time possible to maximize your score.	释放恐惧，在城市视讯的工地逐个解决持枪敌人。以最快的速度完成挑战目标，争取最高分。
+ARChallenges/Details/702_Goal_1	ARChallenges/Details		Disarm 3 enemies using Industrial Electromagnets (REC required)	用工业电磁铁使3名敌人缴械（需要遥控电荷枪）
+ARChallenges/Details/702_Goal_1_AZRAEL	ARChallenges/Details		Leave the Detective Mode Detector until Last	把侦探模式探测兵留到最后
+ARChallenges/Details/702_Goal_1_CATWOMAN	ARChallenges/Details		Leave the Mine Layer until Last	把布雷兵留到最后
+ARChallenges/Details/702_Goal_1_DLCBATGIRL	ARChallenges/Details		Leave the Detective Mode Detector until Last	把侦探模式探测兵留到最后
+ARChallenges/Details/702_Goal_1_DLCHARLEYQUINN	ARChallenges/Details		Leave the Mine Layer until Last	把布雷兵留到最后
+ARChallenges/Details/702_Goal_1_DLCREDHOOD	ARChallenges/Details		Leave the Detective Mode Detector until Last	把侦探模式探测兵留到最后
+ARChallenges/Details/702_Goal_1_NIGHTWING	ARChallenges/Details		Leave the Detective Mode Detector until Last	把侦探模式探测兵留到最后
+ARChallenges/Details/702_Goal_1_ROBIN	ARChallenges/Details		Leave the Detective Mode Detector until Last	把侦探模式探测兵留到最后
+ARChallenges/Details/702_Goal_2	ARChallenges/Details		Take out an enemy from below using a Ceiling Grate Takedown (upgrade required)	从下方用天花板格栅击倒解决一名敌人（需要升级）
+ARChallenges/Details/702_Goal_2_AZRAEL	ARChallenges/Details		Perform an Explosive Gel Takedown through a Weak Ceiling	穿过薄弱天花板施展一次爆炸凝胶击倒
+ARChallenges/Details/702_Goal_2_CATWOMAN	ARChallenges/Details		Perform a Weak Wall Takedown	施展一次薄弱墙击倒
+ARChallenges/Details/702_Goal_2_DLCBATGIRL	ARChallenges/Details		Perform a Takedown via the Remote Hacking Device	通过远程黑客装置施展一次击倒
+ARChallenges/Details/702_Goal_2_DLCHARLEYQUINN	ARChallenges/Details		Start with a Loud Takedown	以一次有声击倒开场
+ARChallenges/Details/702_Goal_2_DLCREDHOOD	ARChallenges/Details		Zip Kick 2 Thugs	对2名混混施展飞索踢
+ARChallenges/Details/702_Goal_2_NIGHTWING	ARChallenges/Details		Fear Multi-Takedown the Medic	对医疗兵施展恐惧多重击倒
+ARChallenges/Details/702_Goal_2_ROBIN	ARChallenges/Details		Snap-Flash 3 Enemies	对3名敌人使用闪光贴片
+ARChallenges/Details/702_Goal_3	ARChallenges/Details		Prevent enemies from deploying Sentry Guns	阻止敌人部署哨戒炮
+ARChallenges/Details/702_Goal_3_AZRAEL	ARChallenges/Details		Deactivate a Deployed Sentry Gun	停用一门已部署的哨戒炮
+ARChallenges/Details/702_Goal_3_CATWOMAN	ARChallenges/Details		Perform 2 Beatdowns on enemies	对敌人施展2次猛击
+ARChallenges/Details/702_Goal_3_DLCBATGIRL	ARChallenges/Details		Kick 2 Thugs while Line Launching	在绳索滑行中踢中2名混混
+ARChallenges/Details/702_Goal_3_DLCHARLEYQUINN	ARChallenges/Details		Activate Mayhem Mode	启动癫狂模式
+ARChallenges/Details/702_Goal_3_DLCREDHOOD	ARChallenges/Details		Take out 3 enemies via Grate Takedowns	用格栅击倒解决3名敌人
+ARChallenges/Details/702_Goal_3_NIGHTWING	ARChallenges/Details		Take No Damage	不受伤害
+ARChallenges/Details/702_Goal_3_ROBIN	ARChallenges/Details		Block an enemy with the Bullet Shield then Shield Bash them	用防弹盾挡住一名敌人，再施展盾牌猛击
+ARChallenges/Details/702_Title	ARChallenges/Details		DECONSTRUCTION	拆解
+ARChallenges/Details/702_TitleMC	ARChallenges/Details		Deconstruction	拆解
+ARChallenges/Details/703_Characters	ARChallenges/Details		BATMAN & ROBIN	蝙蝠侠与罗宾
+ARChallenges/Details/703_Description	ARChallenges/Details		Push your dual team combat skills to the limit. Batman and the Boy Wonder battle side-by-side to defeat criminals atop GCPD Headquarters and obtain the highest score possible.	把双人组队的战斗技巧发挥到极限。蝙蝠侠和神奇小子在GCPD总部顶上并肩作战，击败罪犯，争取最高分。
+ARChallenges/Details/703_Goal_1	ARChallenges/Details		Score 10,000 points	获得10000分
+ARChallenges/Details/703_Goal_2	ARChallenges/Details		Score 20,000 points	获得20000分
+ARChallenges/Details/703_Goal_3	ARChallenges/Details		Score 30,000 points	获得30000分
+ARChallenges/Details/703_Rival	ARChallenges/Details		For every 5,000 points over 30,000	超过30000分后，每多5000分
+ARChallenges/Details/703_Title	ARChallenges/Details		ASSAULT ON GCPD	突袭GCPD
+ARChallenges/Details/703_TitleMC	ARChallenges/Details		Assault On GCPD	突袭GCPD
+ARChallenges/Details/704_Characters	ARChallenges/Details		BATMAN & ROBIN	蝙蝠侠与罗宾
+ARChallenges/Details/704_Debrief	ARChallenges/Details		Play as both Batman and Robin, dominating the militia at Port Adams as the unstoppable Dynamic Duo. Complete challenges in the fastest time possible to maximize your score.	扮演蝙蝠侠和罗宾，以势不可挡的活力双雄之姿，在亚当斯港压制民兵。以最快的速度完成挑战，争取最高分。
+ARChallenges/Details/704_Description	ARChallenges/Details		Play as both Batman and Robin, dominating the militia at Port Adams as the unstoppable Dynamic Duo. Complete challenges in the fastest time possible to maximize your score.	扮演蝙蝠侠和罗宾，以势不可挡的活力双雄之姿，在亚当斯港压制民兵。以最快的速度完成挑战，争取最高分。
+ARChallenges/Details/704_Goal_1	ARChallenges/Details		As Batman, trap an enemy in a sealed room. As Robin, take out the enemy from inside the room	扮演蝙蝠侠时，把一名敌人困在密闭房间里；再扮演罗宾，从房间内将其解决
+ARChallenges/Details/704_Goal_2	ARChallenges/Details		Order Batman to take out an enemy while controlling Robin	操控罗宾时，命令蝙蝠侠解决一名敌人
+ARChallenges/Details/704_Goal_3	ARChallenges/Details		Take out half of the enemies with Batman and the other half with Robin	用蝙蝠侠解决一半敌人，用罗宾解决另一半
+ARChallenges/Details/704_Title	ARChallenges/Details		UNCONTAINABLE	关不住
+ARChallenges/Details/704_TitleMC	ARChallenges/Details		Uncontainable	关不住
+ARChallenges/Details/705_Debrief	ARChallenges/Details		Brawl on the rooftops of the Bank Of Gotham in Kingston. Take down enemies using a combination of combat moves and gadgets to maximize your score.	在金士顿的哥谭银行屋顶上大打出手。结合格斗招式和装备击倒敌人，争取最高分。
+ARChallenges/Details/705_Description	ARChallenges/Details		Brawl on the rooftops of the Bank Of Gotham in Kingston. Take down enemies using a combination of combat moves and gadgets to maximize your score.	在金士顿的哥谭银行屋顶上大打出手。结合格斗招式和装备击倒敌人，争取最高分。
+ARChallenges/Details/705_Goal_1	ARChallenges/Details		Score 12,000 points	获得12000分
+ARChallenges/Details/705_Goal_2	ARChallenges/Details		Score 22,000 points	获得22000分
+ARChallenges/Details/705_Goal_3	ARChallenges/Details		Score 34,000 points	获得34000分
+ARChallenges/Details/705_Rival	ARChallenges/Details		For every 2,500 points over 34,000	超过34000分后，每多2500分
+ARChallenges/Details/705_Title	ARChallenges/Details		HIGH INTEREST	高额利息
+ARChallenges/Details/705_TitleMC	ARChallenges/Details		High Interest	高额利息
+ARChallenges/Details/706_Debrief	ARChallenges/Details		As Batman, take on sequential waves of enemies in the Clock Tower. Achieve a high score per wave for a combined total. Bonuses awarded for variation.	扮演蝙蝠侠，在钟楼迎战一波接一波的敌人。每一波都争取高分，累计总分。招式多变可以获得奖励。
+ARChallenges/Details/706_Description	ARChallenges/Details		As Batman, take on sequential waves of enemies in the Clock Tower. Achieve a high score per wave for a combined total. Bonuses awarded for variation.	扮演蝙蝠侠，在钟楼迎战一波接一波的敌人。每一波都争取高分，累计总分。招式多变可以获得奖励。
+ARChallenges/Details/706_Goal_1	ARChallenges/Details		Score 6,500 points	获得6500分
+ARChallenges/Details/706_Goal_2	ARChallenges/Details		Score 13,000 points	获得13000分
+ARChallenges/Details/706_Goal_3	ARChallenges/Details		Score 22,000 points	获得22000分
+ARChallenges/Details/706_Rival	ARChallenges/Details		For every 1,400 points over 22,000	超过22000分后，每多1400分
+ARChallenges/Details/706_Title	ARChallenges/Details		Clockwork	发条装置
+ARChallenges/Details/706_TitleMC	ARChallenges/Details		Clockwork	发条装置
+ARChallenges/Details/707_Debrief	ARChallenges/Details		As Robin, stop a robbery in progress at the Bank Of Gotham. Complete challenges in the fastest time possible to maximize your score.	扮演罗宾，阻止哥谭银行正在发生的抢劫。以最快的速度完成挑战，争取最高分。
+ARChallenges/Details/707_Description	ARChallenges/Details		As Robin, stop a robbery in progress at the Bank Of Gotham. Complete challenges in the fastest time possible to maximize your score.	扮演罗宾，阻止哥谭银行正在发生的抢劫。以最快的速度完成挑战，争取最高分。
+ARChallenges/Details/707_Goal_1	ARChallenges/Details		Takedown 3 thugs without moving	原地不动，击倒3名混混
+ARChallenges/Details/707_Goal_1_AZRAEL	ARChallenges/Details		Take out 5 thugs in 10 seconds	在10秒内解决5名混混
+ARChallenges/Details/707_Goal_1_BATMAN	ARChallenges/Details		Take out 5 thugs in 10 seconds	在10秒内解决5名混混
+ARChallenges/Details/707_Goal_1_CATWOMAN	ARChallenges/Details		Take out 3 Thugs in 10 seconds	在10秒内解决3名混混
+ARChallenges/Details/707_Goal_1_DLCBATGIRL	ARChallenges/Details		Take out 3 thugs in 10 seconds	在10秒内解决3名混混
+ARChallenges/Details/707_Goal_1_DLCHARLEYQUINN	ARChallenges/Details		Take out 3 thugs in 10 seconds	在10秒内解决3名混混
+ARChallenges/Details/707_Goal_1_DLCREDHOOD	ARChallenges/Details		Take out 3 Thugs in 10 seconds	在10秒内解决3名混混
+ARChallenges/Details/707_Goal_1_NIGHTWING	ARChallenges/Details		Take out 5 thugs in 10 seconds	在10秒内解决5名混混
+ARChallenges/Details/707_Goal_2	ARChallenges/Details		Finish with a Fear Takedown	以一次恐惧击倒收尾
+ARChallenges/Details/707_Goal_2_AZRAEL	ARChallenges/Details		Knock down 2 enemies with Explosive Gel simultaneously	用爆炸凝胶同时炸倒2名敌人
+ARChallenges/Details/707_Goal_2_BATMAN	ARChallenges/Details		Perform a takedown in the dye	在染料烟雾中施展一次击倒
+ARChallenges/Details/707_Goal_2_CATWOMAN	ARChallenges/Details		Whip Trip 2 Thugs	用长鞭绊倒2名混混
+ARChallenges/Details/707_Goal_2_DLCBATGIRL	ARChallenges/Details		Perform an Inverted Takedown	施展一次倒挂击倒
+ARChallenges/Details/707_Goal_2_DLCHARLEYQUINN	ARChallenges/Details		Perform a takedown on an enemy in Laughing Gas	对笑气中的一名敌人施展一次击倒
+ARChallenges/Details/707_Goal_2_DLCREDHOOD	ARChallenges/Details		Shoot an enemy from the Starting Point	从起始点射击一名敌人
+ARChallenges/Details/707_Goal_2_NIGHTWING	ARChallenges/Details		Do not use Detective Mode	不使用侦探模式
+ARChallenges/Details/707_Goal_3	ARChallenges/Details		Shield Bash 3 thugs	对3名混混施展盾牌猛击
+ARChallenges/Details/707_Goal_3_AZRAEL	ARChallenges/Details		Batclaw then perform an Environment Takedown on an enemy	用蝙蝠爪抓住一名敌人，再施展环境击倒
+ARChallenges/Details/707_Goal_3_BATMAN	ARChallenges/Details		Stop the bank heist in less than 1.20	在1分20秒内阻止银行劫案
+ARChallenges/Details/707_Goal_3_CATWOMAN	ARChallenges/Details		Bola an enemy on the Ground Floor	用流星索击中底层的一名敌人
+ARChallenges/Details/707_Goal_3_DLCBATGIRL	ARChallenges/Details		Take out 2 Thugs with the Electric Floor	用通电地板解决2名混混
+ARChallenges/Details/707_Goal_3_DLCHARLEYQUINN	ARChallenges/Details		Perform 2 Takedowns with the Jack-In-the-Box	用玩偶盒施展2次击倒
+ARChallenges/Details/707_Goal_3_DLCREDHOOD	ARChallenges/Details		Flash Bang 3 Thugs	用闪光弹击中3名混混
+ARChallenges/Details/707_Goal_3_NIGHTWING	ARChallenges/Details		Perform a Batclaw Slam	施展一次蝙蝠爪重摔
+ARChallenges/Details/707_Title	ARChallenges/Details		CREDIT CRUNCH	信贷紧缩
+ARChallenges/Details/707_TitleMC	ARChallenges/Details		Credit Crunch	信贷紧缩
+ARChallenges/Details/708_Description	ARChallenges/Details		Play as Nightwing and strike fear into the hearts of armed militia on the haunted house set. Complete challenges in the fastest time possible to maximize your score.	扮演夜翼，在鬼屋布景中让持枪民兵心生恐惧。以最快的速度完成挑战，争取最高分。
+ARChallenges/Details/708_Goal_1	ARChallenges/Details		Perform 2 separate fear takedowns within 60 seconds	在60秒内分两次施展恐惧击倒
+ARChallenges/Details/708_Goal_1_AZRAEL	ARChallenges/Details		Perform an environment takedown	施展一次环境击倒
+ARChallenges/Details/708_Goal_1_BATMAN	ARChallenges/Details		Perform a fear takedown on the medic	对医疗兵施展一次恐惧击倒
+ARChallenges/Details/708_Goal_1_CATWOMAN	ARChallenges/Details		Perform a whip trip and then a ground takedown on the mine layer enemy	用长鞭绊倒布雷兵，再将其地面击倒
+ARChallenges/Details/708_Goal_1_DLCBATGIRL	ARChallenges/Details		Do not use any gadgets	不使用任何装备
+ARChallenges/Details/708_Goal_1_DLCHARLEYQUINN	ARChallenges/Details		Detonate a Jack-In-the-Box to take out a snared enemy	引爆玩偶盒，解决一名被套索困住的敌人
+ARChallenges/Details/708_Goal_1_DLCREDHOOD	ARChallenges/Details		Flashbang 2 enemies with 1 grenade	用1枚闪光弹击中2名敌人
+ARChallenges/Details/708_Goal_1_ROBIN	ARChallenges/Details		Takedown the medic with a Snap-Flash	用闪光贴片击倒医疗兵
+ARChallenges/Details/708_Goal_2	ARChallenges/Details		Take out 3 or more thugs with an Electrical Blast attack from above	从上方施展电流冲击，解决3名或更多混混
+ARChallenges/Details/708_Goal_2_AZRAEL	ARChallenges/Details		REC, glide kick and then ground takedown the medic	对医疗兵先使用遥控电荷枪，再施展滑翔踢，最后地面击倒
+ARChallenges/Details/708_Goal_2_BATMAN	ARChallenges/Details		Takedown an enemy with a sabotaged weapons crate	利用被破坏的武器箱击倒一名敌人
+ARChallenges/Details/708_Goal_2_CATWOMAN	ARChallenges/Details		Disarm 3 different shotgun wielding militia	使3名持霰弹枪的民兵缴械
+ARChallenges/Details/708_Goal_2_DLCBATGIRL	ARChallenges/Details		Perform 3 takedowns in 25 seconds	在25秒内施展3次击倒
+ARChallenges/Details/708_Goal_2_DLCHARLEYQUINN	ARChallenges/Details		Perform a takedown on the medic within Laughing Gas less than 30s after he performs a revive	医疗兵施救后30秒内，在笑气中将其击倒
+ARChallenges/Details/708_Goal_2_DLCREDHOOD	ARChallenges/Details		Shoot someone while perched on a gargoyle	停在石像鬼上时射击一名敌人
+ARChallenges/Details/708_Goal_2_ROBIN	ARChallenges/Details		Do not use the floor grates	不使用地板格栅
+ARChallenges/Details/708_Goal_3	ARChallenges/Details		Perform 3 silent grate takedowns from 3 different floor grates	从3处不同的地板格栅施展3次无声格栅击倒
+ARChallenges/Details/708_Goal_3_AZRAEL	ARChallenges/Details		Perform a ledge takedown on the Detective Mode Jammer	对侦探模式干扰兵施展一次边缘击倒
+ARChallenges/Details/708_Goal_3_BATMAN	ARChallenges/Details		Perform a ledge takedown on the Detective Mode Jammer	对侦探模式干扰兵施展一次边缘击倒
+ARChallenges/Details/708_Goal_3_CATWOMAN	ARChallenges/Details		Perform 3 ledge takedowns	施展3次边缘击倒
+ARChallenges/Details/708_Goal_3_DLCBATGIRL	ARChallenges/Details		Perform a ledge takedown on the Detective Mode Jammer	对侦探模式干扰兵施展一次边缘击倒
+ARChallenges/Details/708_Goal_3_DLCHARLEYQUINN	ARChallenges/Details		Perform a beatdown on an enemy in laughing gas	对笑气中的一名敌人施展一次猛击
+ARChallenges/Details/708_Goal_3_DLCREDHOOD	ARChallenges/Details		Perform a ledge takedown on the Detective Mode Jammer	对侦探模式干扰兵施展一次边缘击倒
+ARChallenges/Details/708_Goal_3_ROBIN	ARChallenges/Details		Perform a ledge takedown on the Detective Mode Jammer	对侦探模式干扰兵施展一次边缘击倒
+ARChallenges/Details/708_Title	ARChallenges/Details		STAGE FRIGHT	怯场
+ARChallenges/Details/708_TitleMC	ARChallenges/Details		Stage Fright	怯场
+ARChallenges/Details/709_Characters	ARChallenges/Details		BATMAN & NIGHTWING	蝙蝠侠与夜翼
+ARChallenges/Details/709_Description	ARChallenges/Details		Play as both Batman and Nightwing, dominating the militia in the ACE Chemicals Mixing Chamber. Complete challenges in the fastest time possible to maximize your score.	扮演蝙蝠侠和夜翼，在ACE化工厂混合室压制民兵。以最快的速度完成挑战，争取最高分。
+ARChallenges/Details/709_Goal_1	ARChallenges/Details		Take out 5 Enemies in 5 Seconds	在5秒内解决5名敌人
+ARChallenges/Details/709_Goal_2	ARChallenges/Details		Take out all enemies without being seen	在不被发现的情况下解决所有敌人
+ARChallenges/Details/709_Goal_3	ARChallenges/Details		Do not use Detective Mode	不使用侦探模式
+ARChallenges/Details/709_Title	ARChallenges/Details		CHEMICAL REACTION	化学反应
+ARChallenges/Details/709_TitleMC	ARChallenges/Details		Chemical Reaction	化学反应
+ARChallenges/Details/710_Debrief	ARChallenges/Details		Battle against infinite waves of thugs in this punishing high-score challenge.	在这场严酷的高分挑战中，与无穷无尽的混混战斗。
+ARChallenges/Details/710_Description	ARChallenges/Details		Battle against infinite waves of thugs in this punishing high-score challenge.	在这场严酷的高分挑战中，与无穷无尽的混混战斗。
+ARChallenges/Details/710_Goal_1	ARChallenges/Details		Score 20,000 points	获得20000分
+ARChallenges/Details/710_Goal_2	ARChallenges/Details		Score 40,000 points	获得40000分
+ARChallenges/Details/710_Goal_3	ARChallenges/Details		Score 60,000 points	获得60000分
+ARChallenges/Details/710_Rival	ARChallenges/Details		For every 5,000 points over 60,000	超过60000分后，每多5000分
+ARChallenges/Details/710_Title	ARChallenges/Details		FLYING GRAYSON	飞翔的格雷森
+ARChallenges/Details/710_TitleMC	ARChallenges/Details		Flying Grayson	飞翔的格雷森
+ARChallenges/Details/711_Debrief	ARChallenges/Details		As Azrael, wage holy war against the militia patrolling the roof of Penguin’s cache.  Complete challenges in the fastest time possible to maximize your score.	扮演死亡天使，向在企鹅人武器库屋顶巡逻的民兵发动圣战。以最快的速度完成挑战，争取最高分。
+ARChallenges/Details/711_Description	ARChallenges/Details		As Azrael, wage holy war against the militia patrolling the roof of Penguin’s cache.  Complete challenges in the fastest time possible to maximize your score.	扮演死亡天使，向在企鹅人武器库屋顶巡逻的民兵发动圣战。以最快的速度完成挑战，争取最高分。
+ARChallenges/Details/711_Goal_1	ARChallenges/Details		Perform an Environment Takedown on the Drone Controller	对无人机操控员施展一次环境击倒
+ARChallenges/Details/711_Goal_1_BATMAN	ARChallenges/Details		Perform a Beatdown on the  Last Thug	对最后一名混混施展一次猛击
+ARChallenges/Details/711_Goal_1_CATWOMAN	ARChallenges/Details		Perform a Beatdown on the  Last Thug	对最后一名混混施展一次猛击
+ARChallenges/Details/711_Goal_1_DLCBATGIRL	ARChallenges/Details		Perform a Beatdown on the  Last Thug	对最后一名混混施展一次猛击
+ARChallenges/Details/711_Goal_1_DLCHARLEYQUINN	ARChallenges/Details		Perform a Beatdown on the  Last Thug	对最后一名混混施展一次猛击
+ARChallenges/Details/711_Goal_1_DLCREDHOOD	ARChallenges/Details		Perform a Beatdown on the  Last Thug	对最后一名混混施展一次猛击
+ARChallenges/Details/711_Goal_1_NIGHTWING	ARChallenges/Details		Perform a Beatdown on the  Last Thug	对最后一名混混施展一次猛击
+ARChallenges/Details/711_Goal_1_ROBIN	ARChallenges/Details		Perform a Beatdown on the  Last Thug	对最后一名混混施展一次猛击
+ARChallenges/Details/711_Goal_2	ARChallenges/Details		Perform a Takedown Through a Glass Roof	穿过玻璃屋顶施展一次击倒
+ARChallenges/Details/711_Goal_2_BATMAN	ARChallenges/Details		Take out the drone controller last	最后解决无人机操控员
+ARChallenges/Details/711_Goal_2_CATWOMAN	ARChallenges/Details		Use Caltrops on the optically camouflaged enemy	对光学伪装的敌人使用地刺
+ARChallenges/Details/711_Goal_2_DLCBATGIRL	ARChallenges/Details		Takedown the Drone Controller while the Drone is Blinded	趁无人机被致盲时，击倒无人机操控员
+ARChallenges/Details/711_Goal_2_DLCHARLEYQUINN	ARChallenges/Details		Jack-In-the-Box a Medic while he performs a revive	趁医疗兵施救时，对他使用玩偶盒
+ARChallenges/Details/711_Goal_2_DLCREDHOOD	ARChallenges/Details		Shoot a medic while he performs a revive	趁医疗兵施救时，射击他
+ARChallenges/Details/711_Goal_2_NIGHTWING	ARChallenges/Details		Use the voice synthesiser to set up and then perform a Triple Fear takedown	用语音合成器布置，再施展一次三重恐惧击倒
+ARChallenges/Details/711_Goal_2_ROBIN	ARChallenges/Details		Hack the Drone Controller	入侵无人机控制器
+ARChallenges/Details/711_Goal_3	ARChallenges/Details		No Silent Takedowns	不使用无声击倒
+ARChallenges/Details/711_Goal_3_BATMAN	ARChallenges/Details		Perform a Fear Takedown on the Medics	对医疗兵施展一次恐惧击倒
+ARChallenges/Details/711_Goal_3_CATWOMAN	ARChallenges/Details		Do not use Thief Vision	不使用盗贼视觉
+ARChallenges/Details/711_Goal_3_DLCBATGIRL	ARChallenges/Details		Perform a Takedown from above	从上方施展一次击倒
+ARChallenges/Details/711_Goal_3_DLCHARLEYQUINN	ARChallenges/Details		Enter Mayhem mode in the First 20 seconds	在开始后20秒内进入癫狂模式
+ARChallenges/Details/711_Goal_3_DLCREDHOOD	ARChallenges/Details		Gun down an optically camouflaged enemy	开枪击倒一名光学伪装的敌人
+ARChallenges/Details/711_Goal_3_NIGHTWING	ARChallenges/Details		Electrical Blast someone from the highest point in the level	从关卡最高处对一名敌人施展电流冲击
+ARChallenges/Details/711_Goal_3_ROBIN	ARChallenges/Details		Perform 2 Takedowns in the First 10 Seconds	在开始后10秒内施展2次击倒
+ARChallenges/Details/711_Title	ARChallenges/Details		DIVINE INTERVENTION	神迹降临
+ARChallenges/Details/711_TitleMC	ARChallenges/Details		Divine Intervention	神迹降临
+ARChallenges/Details/712_Description	ARChallenges/Details		Fight as Nightwing and use your FreeFlow expertise to take down a gang of thugs at the Newton Fairgrounds. Combine your gadgets and combat moves to maximize your score.	扮演夜翼战斗，运用你的自由流战斗功夫，在牛顿游乐场击倒一伙混混。结合装备和格斗招式，争取最高分。
+ARChallenges/Details/712_Goal_1	ARChallenges/Details		Score 8,000 points	获得8000分
+ARChallenges/Details/712_Goal_2	ARChallenges/Details		Score 18,000 points	获得18000分
+ARChallenges/Details/712_Goal_3	ARChallenges/Details		Score 34,000 points	获得34000分
+ARChallenges/Details/712_Rival	ARChallenges/Details		For every 7,500 points over 34,000	超过34000分后，每多7500分
+ARChallenges/Details/712_Title	ARChallenges/Details		NEWTON’S CRADLE	牛顿摆
+ARChallenges/Details/712_TitleMC	ARChallenges/Details		Newton’s Cradle	牛顿摆
+ARChallenges/Details/713_Description	ARChallenges/Details		As Catwoman, battle against infinite waves of outlaws in the Wild West set. Defeat enemies to gain more time and obtain the highest score possible.	扮演猫女，在西部片布景中与无穷无尽的亡命徒战斗。击败敌人可以获得更多时间，争取最高分。
+ARChallenges/Details/713_Goal_1	ARChallenges/Details		Score 15,000 points	获得15000分
+ARChallenges/Details/713_Goal_2	ARChallenges/Details		Score 30,000 points	获得30000分
+ARChallenges/Details/713_Goal_3	ARChallenges/Details		Score 50,000 points	获得50000分
+ARChallenges/Details/713_Rival	ARChallenges/Details		For every 5,000 points over 50,000	超过50000分后，每多5000分
+ARChallenges/Details/713_Title	ARChallenges/Details		WILD CAT	野猫
+ARChallenges/Details/713_TitleMC	ARChallenges/Details		Wild Cat	野猫
+ARChallenges/Details/714_Characters	ARChallenges/Details		NIGHTWING & ROBIN	夜翼与罗宾
+ARChallenges/Details/714_Debrief	ARChallenges/Details		As Robin and Nightwing, team up to clear out the militia from Stagg’s airship. Complete challenges in the fastest time possible to maximize your score.	扮演罗宾和夜翼，联手肃清斯塔格飞艇上的民兵。以最快的速度完成挑战，争取最高分。
+ARChallenges/Details/714_Description	ARChallenges/Details		As Robin and Nightwing, team up to clear out the militia from Stagg’s airship. Complete challenges in the fastest time possible to maximize your score.	扮演罗宾和夜翼，联手肃清斯塔格飞艇上的民兵。以最快的速度完成挑战，争取最高分。
+ARChallenges/Details/714_Goal_1	ARChallenges/Details		Alternate Takedowns between the Duo	两人轮流施展击倒
+ARChallenges/Details/714_Goal_2	ARChallenges/Details		Perform a Ledge Takedown with Nightwing	用夜翼施展一次边缘击倒
+ARChallenges/Details/714_Goal_3	ARChallenges/Details		Glide Kick an Enemy with Robin	用罗宾对一名敌人施展滑翔踢
+ARChallenges/Details/714_Title	ARChallenges/Details		HIGH FLYERS	高空飞人
+ARChallenges/Details/714_TitleMC	ARChallenges/Details		High Flyers	高空飞人
+ARChallenges/Details/715_Characters	ARChallenges/Details		NIGHTWING & BATMAN	夜翼与蝙蝠侠
+ARChallenges/Details/715_Description	ARChallenges/Details		Push your dual team combat skills to the limit. Nightwing and Batman battle side-by-side to defeat criminals on the Panessa Studios rooftop. Take down enemies to gain more time and obtain the highest score possible.	把双人组队的战斗技巧发挥到极限。夜翼和蝙蝠侠在潘尼萨制片厂屋顶上并肩作战，击败罪犯。击倒敌人可以获得更多时间，争取最高分。
+ARChallenges/Details/715_Goal_1	ARChallenges/Details		Score 30,000 points	获得30000分
+ARChallenges/Details/715_Goal_2	ARChallenges/Details		Score 50,000 points	获得50000分
+ARChallenges/Details/715_Goal_3	ARChallenges/Details		Score 75,000 points	获得75000分
+ARChallenges/Details/715_Rival	ARChallenges/Details		For every 20,000 points over 75,000	超过75000分后，每多20000分
+ARChallenges/Details/715_Title	ARChallenges/Details		GUARDIANS	守护者
+ARChallenges/Details/715_TitleMC	ARChallenges/Details		Guardians	守护者
+ARChallenges/Details/716_Description	ARChallenges/Details		As Robin, battle against waves of militia beneath Ace Chemicals. Achieve a high score per wave for a combined total, bonuses awarded for variation.	扮演罗宾，在ACE化工厂地下迎战一波接一波的民兵。每一波都争取高分，累计总分。招式多变可以获得奖励。
+ARChallenges/Details/716_Goal_1	ARChallenges/Details		Score 10,000 points	获得10000分
+ARChallenges/Details/716_Goal_2	ARChallenges/Details		Score 20,000 points	获得20000分
+ARChallenges/Details/716_Goal_3	ARChallenges/Details		Score 30,000 points	获得30000分
+ARChallenges/Details/716_Rival	ARChallenges/Details		For every 8,500 points over 30,000	超过30000分后，每多8500分
+ARChallenges/Details/716_Title	ARChallenges/Details		QUARANTINE	隔离
+ARChallenges/Details/716_TitleMC	ARChallenges/Details		Quarantine	隔离
+ARChallenges/Details/717_Description	ARChallenges/Details		Play as Catwoman and unleash your combat skills on the Riddler’s robotic army. Destroy the red robots, avoid the blue, and switch them up to defeat them all. Chain your combos to maximize your score.	扮演猫女，对谜语人的机器人军队施展你的战斗技巧。摧毁红色机器人，避开蓝色的，再切换它们的颜色，将其全部击败。把连击串起来，争取最高分。
+ARChallenges/Details/717_Goal_1	ARChallenges/Details		Score 5,000 points	获得5000分
+ARChallenges/Details/717_Goal_2	ARChallenges/Details		Score 10,000 points	获得10000分
+ARChallenges/Details/717_Goal_3	ARChallenges/Details		Score 15,000 points	获得15000分
+ARChallenges/Details/717_Rival	ARChallenges/Details		For every 3,500 points over 15,000	超过15000分后，每多3500分
+ARChallenges/Details/717_Title	ARChallenges/Details		CAT’S CONUNDRUM	猫的难题
+ARChallenges/Details/717_TitleMC	ARChallenges/Details		Cat’s Conundrum	猫的难题
+ARChallenges/Details/718_Character	ARChallenges/Details		CATWOMAN	猫女
+ARChallenges/Details/718_Debrief	ARChallenges/Details		Take on infinite waves of thugs as Catwoman, with her nimble fighting style and unique gadgets.	扮演猫女，用她灵巧的战斗风格和独特的装备，迎战无穷无尽的混混。
+ARChallenges/Details/718_Description	ARChallenges/Details		Take on infinite waves of thugs as Catwoman, with her nimble fighting style and unique gadgets.	扮演猫女，用她灵巧的战斗风格和独特的装备，迎战无穷无尽的混混。
+ARChallenges/Details/718_Goal_1	ARChallenges/Details		Score 10,000 points	获得10000分
+ARChallenges/Details/718_Goal_2	ARChallenges/Details		Score 25,000 points	获得25000分
+ARChallenges/Details/718_Goal_3	ARChallenges/Details		Score 50,000 points	获得50000分
+ARChallenges/Details/718_Rival	ARChallenges/Details		For every 40,000 points over 50,000	超过50000分后，每多40000分
+ARChallenges/Details/718_Title	ARChallenges/Details		FELINE FRENZY	群猫乱舞
+ARChallenges/Details/718_TitleMC	ARChallenges/Details		Feline Frenzy	群猫乱舞
+ARChallenges/Details/719_Debrief	ARChallenges/Details		Debrief	总结
+ARChallenges/Details/719_Description	ARChallenges/Details		Use the Boy Wonder’s Predator skills to dominate the militia in the heart of Gotham’s Financial District. Complete challenges in the fastest time possible to maximize your score.	运用神奇小子的猎手技巧，在哥谭金融区的中心压制民兵。以最快的速度完成挑战，争取最高分。
+ARChallenges/Details/719_Goal_1	ARChallenges/Details		Take out the Detective Mode Jammer last	最后解决侦探模式干扰兵
+ARChallenges/Details/719_Goal_1_AZRAEL	ARChallenges/Details		Stop the medics from performing a single revive	不能让医疗兵救起任何人
+ARChallenges/Details/719_Goal_1_BATMAN	ARChallenges/Details		Stop the medics from performing a single revive	不能让医疗兵救起任何人
+ARChallenges/Details/719_Goal_1_CATWOMAN	ARChallenges/Details		Stop the medics from performing a single revive	不能让医疗兵救起任何人
+ARChallenges/Details/719_Goal_1_DLCBATGIRL	ARChallenges/Details		Stop the medics from performing a single revive	不能让医疗兵救起任何人
+ARChallenges/Details/719_Goal_1_DLCHARLEYQUINN	ARChallenges/Details		Stop the medics from performing a single revive	不能让医疗兵救起任何人
+ARChallenges/Details/719_Goal_1_DLCREDHOOD	ARChallenges/Details		Stop the medics from performing a single revive	不能让医疗兵救起任何人
+ARChallenges/Details/719_Goal_1_NIGHTWING	ARChallenges/Details		Stop the medics from performing a single revive	不能让医疗兵救起任何人
+ARChallenges/Details/719_Goal_2	ARChallenges/Details		Take out all enemies without being seen	在不被发现的情况下解决所有敌人
+ARChallenges/Details/719_Goal_2_AZRAEL	ARChallenges/Details		Glide Kick to Ground Takedown the Detective Mode Jammer	对侦探模式干扰兵施展滑翔踢，再接地面击倒
+ARChallenges/Details/719_Goal_2_BATMAN	ARChallenges/Details		Environment Takedown the Detective Mode Jammer	对侦探模式干扰兵施展环境击倒
+ARChallenges/Details/719_Goal_2_CATWOMAN	ARChallenges/Details		Take out a Medic First	先解决一名医疗兵
+ARChallenges/Details/719_Goal_2_DLCBATGIRL	ARChallenges/Details		Batarang, then Ground Takedown the Detective Mode Jammer	用蝙蝠镖击中侦探模式干扰兵，再将其地面击倒
+ARChallenges/Details/719_Goal_2_DLCHARLEYQUINN	ARChallenges/Details		Perform a Baseball Bat BeatDown	用棒球棍施展一次猛击
+ARChallenges/Details/719_Goal_2_DLCREDHOOD	ARChallenges/Details		Perform a Takedown from Above	从上方施展一次击倒
+ARChallenges/Details/719_Goal_2_NIGHTWING	ARChallenges/Details		Silent Takedown The Detective Mode Jammer from Above	从上方对侦探模式干扰兵施展无声击倒
+ARChallenges/Details/719_Goal_3	ARChallenges/Details		Perform a Corner Takedown	施展一次转角击倒
+ARChallenges/Details/719_Goal_3_AZRAEL	ARChallenges/Details		Take out the Optically Camouflaged enemies First	先解决光学伪装的敌人
+ARChallenges/Details/719_Goal_3_BATMAN	ARChallenges/Details		Fear Multi-Takedown the Optically Camouflaged enemies	对光学伪装的敌人施展恐惧多重击倒
+ARChallenges/Details/719_Goal_3_CATWOMAN	ARChallenges/Details		Bola, then Ground Takedown an Optically Camouflaged enemy	用流星索击中一名光学伪装的敌人，再将其地面击倒
+ARChallenges/Details/719_Goal_3_DLCBATGIRL	ARChallenges/Details		Explosive Gel the Optically Camouflaged enemies	对光学伪装的敌人使用爆炸凝胶
+ARChallenges/Details/719_Goal_3_DLCHARLEYQUINN	ARChallenges/Details		Perform 5 Cartwheels in a Row	连续施展5次侧手翻
+ARChallenges/Details/719_Goal_3_DLCREDHOOD	ARChallenges/Details		Silent Takedown the Optically Camouflaged enemies	对光学伪装的敌人施展无声击倒
+ARChallenges/Details/719_Goal_3_NIGHTWING	ARChallenges/Details		Finish in Under 2.00	在2分钟内完成
+ARChallenges/Details/719_Title	ARChallenges/Details		VERTIGO	眩晕
+ARChallenges/Details/719_TitleMC	ARChallenges/Details		Vertigo	眩晕
+ARChallenges/Details/720_Debrief	ARChallenges/Details		As Nightwing, clear out the militia in the abandoned shopping mall.  Complete challenges in the fastest time possible to maximize your score.	扮演夜翼，肃清废弃购物中心里的民兵。以最快的速度完成挑战，争取最高分。
+ARChallenges/Details/720_Description	ARChallenges/Details		As Nightwing, clear out the militia in the abandoned shopping mall.  Complete challenges in the fastest time possible to maximize your score.	扮演夜翼，肃清废弃购物中心里的民兵。以最快的速度完成挑战，争取最高分。
+ARChallenges/Details/720_Goal_1	ARChallenges/Details		Destroy the Sentry Guns without being seen	在不被发现的情况下摧毁哨戒炮
+ARChallenges/Details/720_Goal_1_AZRAEL	ARChallenges/Details		Take out the Sentry Guns First	先解决哨戒炮
+ARChallenges/Details/720_Goal_1_BATMAN	ARChallenges/Details		Take out the Sentry Guns First	先解决哨戒炮
+ARChallenges/Details/720_Goal_1_CATWOMAN	ARChallenges/Details		Take out the Sentry Guns First	先解决哨戒炮
+ARChallenges/Details/720_Goal_1_DLCBATGIRL	ARChallenges/Details		Take out the Sentry Guns First	先解决哨戒炮
+ARChallenges/Details/720_Goal_1_DLCHARLEYQUINN	ARChallenges/Details		Take out the Sentry Guns First	先解决哨戒炮
+ARChallenges/Details/720_Goal_1_DLCREDHOOD	ARChallenges/Details		Take out the Sentry Guns First	先解决哨戒炮
+ARChallenges/Details/720_Goal_1_ROBIN	ARChallenges/Details		Take out the Sentry Guns First	先解决哨戒炮
+ARChallenges/Details/720_Goal_2	ARChallenges/Details		Do not use the Grapnel Gun	不使用抓钩枪
+ARChallenges/Details/720_Goal_2_AZRAEL	ARChallenges/Details		Sabotage the Detective Mode Jammer’s Gun & make it backfire	破坏侦探模式干扰兵的枪，让它炸膛
+ARChallenges/Details/720_Goal_2_BATMAN	ARChallenges/Details		Triple Fear Takedown the Jammer, Medic & Camouflaged Enemies	对干扰兵、医疗兵和光学伪装的敌人施展三重恐惧击倒
+ARChallenges/Details/720_Goal_2_CATWOMAN	ARChallenges/Details		Silent Takedown the Optically Camouflaged Enemy	对光学伪装的敌人施展无声击倒
+ARChallenges/Details/720_Goal_2_DLCBATGIRL	ARChallenges/Details		Take out the Detective Mode Jammer in Smoke	在烟雾中解决侦探模式干扰兵
+ARChallenges/Details/720_Goal_2_DLCHARLEYQUINN	ARChallenges/Details		Take out 3 enemies in Mayhem Mode	在癫狂模式下解决3名敌人
+ARChallenges/Details/720_Goal_2_DLCREDHOOD	ARChallenges/Details		Perform a Smash Down Takedown	施展一次砸穿玻璃的击倒
+ARChallenges/Details/720_Goal_2_ROBIN	ARChallenges/Details		Simultaneously Snap-Flash the Jammer, Medic & the optically camouflaged enemy	用闪光贴片同时击中干扰兵、医疗兵和光学伪装的敌人
+ARChallenges/Details/720_Goal_3	ARChallenges/Details		Save the optically camouflaged enemy until last	把光学伪装的敌人留到最后
+ARChallenges/Details/720_Goal_3_AZRAEL	ARChallenges/Details		Take out the medics last. Do not let them perform revives.	最后解决医疗兵，不能让他们救起任何人。
+ARChallenges/Details/720_Goal_3_BATMAN	ARChallenges/Details		Sabotage a Gun and cause it to Backfire without being seen	在不被发现的情况下，破坏一把枪并让它炸膛
+ARChallenges/Details/720_Goal_3_CATWOMAN	ARChallenges/Details		Perform a Corner Takedown	施展一次转角击倒
+ARChallenges/Details/720_Goal_3_DLCBATGIRL	ARChallenges/Details		Take out 2 thugs with an Overloaded Escalator	用过载的自动扶梯解决2名混混
+ARChallenges/Details/720_Goal_3_DLCHARLEYQUINN	ARChallenges/Details		Perform an Environment Takedown	施展一次环境击倒
+ARChallenges/Details/720_Goal_3_DLCREDHOOD	ARChallenges/Details		Quickfire shoot the Detective Mode Jammer	速射射击侦探模式干扰兵
+ARChallenges/Details/720_Goal_3_ROBIN	ARChallenges/Details		Take out 2 enemies with an Overloaded Generator	用过载的发电机解决2名敌人
+ARChallenges/Details/720_Title	ARChallenges/Details		FIRESALE	清仓大甩卖
+ARChallenges/Details/720_TitleMC	ARChallenges/Details		Firesale	清仓大甩卖
+ARChallenges/Details/721_Characters	ARChallenges/Details		BATMAN & ROBIN	蝙蝠侠与罗宾
+ARChallenges/Details/721_Description	ARChallenges/Details		As the dynamic duo, use your FreeFlow expertise to take down a gang of thugs inside the Sound Stage. Combine your gadgets and combat moves to maximize your score.	扮演活力双雄，运用你的自由流战斗功夫，在摄影棚内击倒一伙混混。结合装备和格斗招式，争取最高分。
+ARChallenges/Details/721_Goal_1	ARChallenges/Details		Score 10,000 points	获得10000分
+ARChallenges/Details/721_Goal_2	ARChallenges/Details		Score 20,000 points	获得20000分
+ARChallenges/Details/721_Goal_3	ARChallenges/Details		Score 50,000 points	获得50000分
+ARChallenges/Details/721_Rival	ARChallenges/Details		For every 10,000 points over 50,000	超过50000分后，每多10000分
+ARChallenges/Details/721_Title	ARChallenges/Details		DUET	二重奏
+ARChallenges/Details/721_TitleMC	ARChallenges/Details		Duet	二重奏
+ARChallenges/Details/722_Description	ARChallenges/Details		As Robin, take out the militia patrolling Stagg’s airship in this Predator encounter. Complete challenges in the fastest time possible to maximize your score.	扮演罗宾，在这场猎手对决中解决在斯塔格飞艇上巡逻的民兵。以最快的速度完成挑战，争取最高分。
+ARChallenges/Details/722_Goal_1	ARChallenges/Details		Take out the Minigunner first	先解决转管机枪手
+ARChallenges/Details/722_Goal_1_AZRAEL	ARChallenges/Details		Take out all medics without being seen	在不被发现的情况下解决所有医疗兵
+ARChallenges/Details/722_Goal_1_BATMAN	ARChallenges/Details		Take out all medics without being seen	在不被发现的情况下解决所有医疗兵
+ARChallenges/Details/722_Goal_1_CATWOMAN	ARChallenges/Details		Take out All Medics without being seen	在不被发现的情况下解决所有医疗兵
+ARChallenges/Details/722_Goal_1_DLCBATGIRL	ARChallenges/Details		Take out all medics without being seen	在不被发现的情况下解决所有医疗兵
+ARChallenges/Details/722_Goal_1_DLCHARLEYQUINN	ARChallenges/Details		Take out All Medics without being seen	在不被发现的情况下解决所有医疗兵
+ARChallenges/Details/722_Goal_1_DLCREDHOOD	ARChallenges/Details		Take out all medics without being seen	在不被发现的情况下解决所有医疗兵
+ARChallenges/Details/722_Goal_1_NIGHTWING	ARChallenges/Details		Take out all medics without being seen	在不被发现的情况下解决所有医疗兵
+ARChallenges/Details/722_Goal_2	ARChallenges/Details		Stun all of the Medics at the same time	同时击晕所有医疗兵
+ARChallenges/Details/722_Goal_2_AZRAEL	ARChallenges/Details		Perform an Ice Smash Takedown	施展一次碎冰击倒
+ARChallenges/Details/722_Goal_2_BATMAN	ARChallenges/Details		Take out the minigunner using  a Power Cell	用能量电池解决转管机枪手
+ARChallenges/Details/722_Goal_2_CATWOMAN	ARChallenges/Details		Grate takedown the optically camouflaged enemy	对光学伪装的敌人施展格栅击倒
+ARChallenges/Details/722_Goal_2_DLCBATGIRL	ARChallenges/Details		Perform a takedown in smoke	在烟雾中施展一次击倒
+ARChallenges/Details/722_Goal_2_DLCHARLEYQUINN	ARChallenges/Details		Perform a Loud Takedown on the optically camouflaged enemy	对光学伪装的敌人施展一次有声击倒
+ARChallenges/Details/722_Goal_2_DLCREDHOOD	ARChallenges/Details		Perform a Grate Takedown	施展一次格栅击倒
+ARChallenges/Details/722_Goal_2_NIGHTWING	ARChallenges/Details		Perform a pounce attack on an enemy	对一名敌人施展一次猛扑攻击
+ARChallenges/Details/722_Goal_3	ARChallenges/Details		Take out an enemy with a power cell	用能量电池解决一名敌人
+ARChallenges/Details/722_Goal_3_AZRAEL	ARChallenges/Details		Save the minigunner until last	把转管机枪手留到最后
+ARChallenges/Details/722_Goal_3_BATMAN	ARChallenges/Details		Sabotage a gun and cause it to backfire	破坏一把枪，让它炸膛
+ARChallenges/Details/722_Goal_3_CATWOMAN	ARChallenges/Details		Take No Damage	不受伤害
+ARChallenges/Details/722_Goal_3_DLCBATGIRL	ARChallenges/Details		Perform an Explosive Gel Takedown through a weak wall	穿过薄弱墙施展一次爆炸凝胶击倒
+ARChallenges/Details/722_Goal_3_DLCHARLEYQUINN	ARChallenges/Details		Perform a Jack-In-the-Box Takedown	施展一次玩偶盒击倒
+ARChallenges/Details/722_Goal_3_DLCREDHOOD	ARChallenges/Details		Flash Bang, Zip Kick then Ground Takedown an Enemy	对一名敌人先使用闪光弹，再施展飞索踢，最后地面击倒
+ARChallenges/Details/722_Goal_3_NIGHTWING	ARChallenges/Details		Electric Blast 3 enemies	用电流冲击击中3名敌人
+ARChallenges/Details/722_Title	ARChallenges/Details		SKY HIGH	直上云霄
+ARChallenges/Details/722_TitleMC	ARChallenges/Details		Sky High	直上云霄
+ARChallenges/Details/723_Description	ARChallenges/Details		Use your FreeFlow expertise to take down a gang of thugs outside GCPD Prisoner Detention. Combine your gadgets and combat moves to maximize your score.	运用你的自由流战斗功夫，在GCPD囚犯羁押处外击倒一伙混混。结合装备和格斗招式，争取最高分。
+ARChallenges/Details/723_Goal_1	ARChallenges/Details		Score 6,000 points	获得6000分
+ARChallenges/Details/723_Goal_2	ARChallenges/Details		Score 12,000 points	获得12000分
+ARChallenges/Details/723_Goal_3	ARChallenges/Details		Score 20,000 points	获得20000分
+ARChallenges/Details/723_Rival	ARChallenges/Details		For every 2,000 points over 20,000	超过20000分后，每多2000分
+ARChallenges/Details/723_Title	ARChallenges/Details		PRECINCT	警察分局
+ARChallenges/Details/723_TitleMC	ARChallenges/Details		Precinct	警察分局
+ARChallenges/Details/724_Debrief	ARChallenges/Details		Take control of the Boy Wonder in a fight to survive against an infinite number of thugs.	操控神奇小子，在与无穷无尽的混混的战斗中求生。
+ARChallenges/Details/724_Description	ARChallenges/Details		Take control of the Boy Wonder in a fight to survive against an infinite number of thugs.	操控神奇小子，在与无穷无尽的混混的战斗中求生。
+ARChallenges/Details/724_Goal_1	ARChallenges/Details		Score 15,000 points	获得15000分
+ARChallenges/Details/724_Goal_2	ARChallenges/Details		Score 30,000 points	获得30000分
+ARChallenges/Details/724_Goal_3	ARChallenges/Details		Score 50,000 points	获得50000分
+ARChallenges/Details/724_Rival	ARChallenges/Details		For every 3,000 points over 50,000	超过50000分后，每多3000分
+ARChallenges/Details/724_Title	ARChallenges/Details		TEEN TITAN	少年泰坦
+ARChallenges/Details/724_TitleMC	ARChallenges/Details		Teen Titan	少年泰坦
+ARChallenges/Details/725_Description	ARChallenges/Details		As Harley Quinn, stalk the militia and take back your city. Complete challenges in the fastest time possible to maximize your score.	扮演哈莉·奎茵，狩猎民兵，夺回你的城市。以最快的速度完成挑战，争取最高分。
+ARChallenges/Details/725_Goal_1	ARChallenges/Details		Cartwheel through a weak wall	侧手翻冲破一面薄弱墙
+ARChallenges/Details/725_Goal_1_AZRAEL	ARChallenges/Details		Complete challenge in under 2 Minutes	在2分钟内完成挑战
+ARChallenges/Details/725_Goal_1_BATMAN	ARChallenges/Details		Complete challenge in under 2 Minutes	在2分钟内完成挑战
+ARChallenges/Details/725_Goal_1_CATWOMAN	ARChallenges/Details		Complete challenge in under 2 Minutes	在2分钟内完成挑战
+ARChallenges/Details/725_Goal_1_DLCBATGIRL	ARChallenges/Details		Complete challenge in under 2 Minutes	在2分钟内完成挑战
+ARChallenges/Details/725_Goal_1_DLCHARLEYQUINN	ARChallenges/Details		Complete challenge in under 2 Minutes	在2分钟内完成挑战
+ARChallenges/Details/725_Goal_1_DLCREDHOOD	ARChallenges/Details		Complete challenge in under 2 Minutes	在2分钟内完成挑战
+ARChallenges/Details/725_Goal_1_NIGHTWING	ARChallenges/Details		Complete challenge in under 2 Minutes	在2分钟内完成挑战
+ARChallenges/Details/725_Goal_1_ROBIN	ARChallenges/Details		Complete challenge in under 2 Minutes	在2分钟内完成挑战
+ARChallenges/Details/725_Goal_2	ARChallenges/Details		Take no damage	不受伤害
+ARChallenges/Details/725_Goal_2_AZRAEL	ARChallenges/Details		Perform a Multi-Fear Takedown in Smoke	在烟雾中施展一次恐惧多重击倒
+ARChallenges/Details/725_Goal_2_BATMAN	ARChallenges/Details		Perform 2 Ledge Takedowns	施展2次边缘击倒
+ARChallenges/Details/725_Goal_2_CATWOMAN	ARChallenges/Details		Remain unseen	不被发现
+ARChallenges/Details/725_Goal_2_DLCBATGIRL	ARChallenges/Details		Perform a batclaw disarm	施展一次蝙蝠爪缴械
+ARChallenges/Details/725_Goal_2_DLCHARLEYQUINN	ARChallenges/Details		Take no damage	不受伤害
+ARChallenges/Details/725_Goal_2_DLCREDHOOD	ARChallenges/Details		Startle then Quickfire Shoot an enemy	吓到一名敌人，再速射射击
+ARChallenges/Details/725_Goal_2_NIGHTWING	ARChallenges/Details		Electric Blast Both Medics simultaneously	用电流冲击同时击中两名医疗兵
+ARChallenges/Details/725_Goal_2_ROBIN	ARChallenges/Details		Perform an Explosive Gel Takedown using a Weak Wall	利用薄弱墙施展一次爆炸凝胶击倒
+ARChallenges/Details/725_Goal_3	ARChallenges/Details		Jack-In-the-Box Takedown a Medic	对一名医疗兵施展玩偶盒击倒
+ARChallenges/Details/725_Goal_3_AZRAEL	ARChallenges/Details		Sabotage and cause the Medic Gun’s to Backfire	破坏医疗兵的枪，让它炸膛
+ARChallenges/Details/725_Goal_3_BATMAN	ARChallenges/Details		Ice Smash Takedown the Detective Mode Detector	对侦探模式探测兵施展碎冰击倒
+ARChallenges/Details/725_Goal_3_CATWOMAN	ARChallenges/Details		Perform 2 corner takedowns	施展2次转角击倒
+ARChallenges/Details/725_Goal_3_DLCBATGIRL	ARChallenges/Details		Take out all enemies with Silent Takedowns	用无声击倒解决所有敌人
+ARChallenges/Details/725_Goal_3_DLCHARLEYQUINN	ARChallenges/Details		Jack-In-the-Box Takedown a Medic	对一名医疗兵施展玩偶盒击倒
+ARChallenges/Details/725_Goal_3_DLCREDHOOD	ARChallenges/Details		Perform 3 Silent Takedowns	施展3次无声击倒
+ARChallenges/Details/725_Goal_3_NIGHTWING	ARChallenges/Details		Startle and then Silent Takedown an enemy	吓到一名敌人，再对其施展无声击倒
+ARChallenges/Details/725_Goal_3_ROBIN	ARChallenges/Details		Take out the medics last	最后解决医疗兵
+ARChallenges/Details/725_Title	ARChallenges/Details		PSYCHIATRICKS	精神把戏
+ARChallenges/Details/725_TitleMC	ARChallenges/Details		Psychiatricks	精神把戏
+ARChallenges/Details/726_Description	ARChallenges/Details		“I love the idea of an endless predator map that keeps getting more and more difficult. That’s the best idea ever.” - Zor (Arkham Knight forum member)	“我喜欢无尽猎手地图这个点子，难度会一直越来越高。这主意真是棒极了。” - Zor（《阿卡姆骑士》论坛成员）
+ARChallenges/Details/726_Goal_1	ARChallenges/Details		Take out 6 Militia	解决6名民兵
+ARChallenges/Details/726_Goal_2	ARChallenges/Details		Take out 12 Militia	解决12名民兵
+ARChallenges/Details/726_Goal_3	ARChallenges/Details		Take out 20 Militia	解决20名民兵
+ARChallenges/Details/726_Rival	ARChallenges/Details		For every enemy taken out over 20 enemies	超过20名后，每多解决1名敌人
+ARChallenges/Details/726_Title	ARChallenges/Details		ENDLESS KNIGHT	无尽骑士
+ARChallenges/Details/726_TitleMC	ARChallenges/Details		Endless Knight	无尽骑士
+ARChallenges/Details/801_Description	ARChallenges/Details		Race a single lap of the Penguin Dockyard, a classic track inspired by the 1960s TV show. Hit the clocks to collect time bonuses and use the Batmobile’s blockade toggle to avoid civilians and escape a time penalty.	在企鹅人船坞赛道上跑一圈，这条经典赛道的灵感来自1960年代的电视剧。撞上时钟可以获得时间奖励。切换蝙蝠车的路障功能，避开平民，以免罚时。
+ARChallenges/Details/801_Goal_1	ARChallenges/Details		Complete a lap in less than 1:30	在1分30秒内跑完一圈
+ARChallenges/Details/801_Goal_2	ARChallenges/Details		Complete a lap in less than 1:00	在1分钟内跑完一圈
+ARChallenges/Details/801_Goal_3	ARChallenges/Details		Complete a lap in less than 0:45	在45秒内跑完一圈
+ARChallenges/Details/801_Rival	ARChallenges/Details		For every second under 0:45	45秒以内，每快1秒
+ARChallenges/Details/801_Title	ARChallenges/Details		Penguin Dockyard - 1 Lap Race	企鹅人船坞 - 单圈赛
+ARChallenges/Details/801_TitleMC	ARChallenges/Details		Penguin Dockyard - 1 Lap Race	企鹅人船坞 - 单圈赛
+ARChallenges/Details/802_Debrief	ARChallenges/Details		Batcave Set - 1 Lap Race	蝙蝠洞布景 - 单圈赛
+ARChallenges/Details/802_Description	ARChallenges/Details		Race a single lap of the Batcave Set, a classic track inspired by the 1960s TV show. Hit the clocks to collect time bonuses and use the Batmobile’s blockade toggle to avoid civilians and escape a time penalty.	在蝙蝠洞布景赛道上跑一圈，这条经典赛道的灵感来自1960年代的电视剧。撞上时钟可以获得时间奖励。切换蝙蝠车的路障功能，避开平民，以免罚时。
+ARChallenges/Details/802_Goal_1	ARChallenges/Details		Complete a lap in less than 1:40	在1分40秒内跑完一圈
+ARChallenges/Details/802_Goal_2	ARChallenges/Details		Complete a lap in less than 1:20	在1分20秒内跑完一圈
+ARChallenges/Details/802_Goal_3	ARChallenges/Details		Complete a lap in less than 1:00	在1分钟内跑完一圈
+ARChallenges/Details/802_Rival	ARChallenges/Details		For every second under 1:00	1分钟以内，每快1秒
+ARChallenges/Details/802_Title	ARChallenges/Details		Batcave Set - 1 Lap Race	蝙蝠洞布景 - 单圈赛
+ARChallenges/Details/802_TitleMC	ARChallenges/Details		Batcave Set - 1 Lap Race	蝙蝠洞布景 - 单圈赛
+ARChallenges/Details/803_Description	ARChallenges/Details		Race three laps of the Penguin Dockyard, a classic track inspired by the 1960s TV show. Hit the clocks to collect time bonuses and use the Batmobile’s blockade toggle to avoid civilians and escape a time penalty.	在企鹅人船坞赛道上跑三圈，这条经典赛道的灵感来自1960年代的电视剧。撞上时钟可以获得时间奖励。切换蝙蝠车的路障功能，避开平民，以免罚时。
+ARChallenges/Details/803_Goal_1	ARChallenges/Details		Complete 3 laps in less than 3:15	在3分15秒内跑完三圈
+ARChallenges/Details/803_Goal_2	ARChallenges/Details		Complete 3 laps in less than 2:45	在2分45秒内跑完三圈
+ARChallenges/Details/803_Goal_3	ARChallenges/Details		Complete 3 laps in less than 2:15	在2分15秒内跑完三圈
+ARChallenges/Details/803_Rival	ARChallenges/Details		For every second under 2:15	2分15秒以内，每快1秒
+ARChallenges/Details/803_Title	ARChallenges/Details		Penguin Dockyard - 3 Lap Race	企鹅人船坞 - 三圈赛
+ARChallenges/Details/803_TitleMC	ARChallenges/Details		Penguin Dockyard - 3 Lap Race	企鹅人船坞 - 三圈赛
+ARChallenges/Details/804_Debrief	ARChallenges/Details		Batcave Set - 3 Lap Race	蝙蝠洞布景 - 三圈赛
+ARChallenges/Details/804_Description	ARChallenges/Details		Race three laps of the Batcave Set, a classic track inspired by the 1960s TV show. Hit the clocks to collect time bonuses and use the Batmobile’s blockade toggle to avoid civilians and escape a time penalty.	在蝙蝠洞布景赛道上跑三圈，这条经典赛道的灵感来自1960年代的电视剧。撞上时钟可以获得时间奖励。切换蝙蝠车的路障功能，避开平民，以免罚时。
+ARChallenges/Details/804_Goal_1	ARChallenges/Details		Complete 3 laps in less than 3:45	在3分45秒内跑完三圈
+ARChallenges/Details/804_Goal_2	ARChallenges/Details		Complete 3 laps in less than 3:15	在3分15秒内跑完三圈
+ARChallenges/Details/804_Goal_3	ARChallenges/Details		Complete 3 laps in less than 2:45	在2分45秒内跑完三圈
+ARChallenges/Details/804_Rival	ARChallenges/Details		For every second under 2:45	2分45秒以内，每快1秒
+ARChallenges/Details/804_Title	ARChallenges/Details		Batcave Set - 3 Lap Race	蝙蝠洞布景 - 三圈赛
+ARChallenges/Details/804_TitleMC	ARChallenges/Details		Batcave Set - 3 Lap Race	蝙蝠洞布景 - 三圈赛
+ARChallenges/Details/805_Debrief	ARChallenges/Details		Ashes - 1 Lap Race	灰烬 - 单圈赛
+ARChallenges/Details/805_Description	ARChallenges/Details		Race a single lap of Ashes, a thrilling track based on The Dark Knight trilogy. Slow down the timer by effectively drifting around corners.	在灰烬赛道上跑一圈，这条惊险赛道以《黑暗骑士》三部曲为蓝本。过弯时漂亮地漂移，可以减慢计时。
+ARChallenges/Details/805_Goal_1	ARChallenges/Details		Complete a lap in less than 1:20	在1分20秒内跑完一圈
+ARChallenges/Details/805_Goal_2	ARChallenges/Details		Complete a lap in less than 1:10	在1分10秒内跑完一圈
+ARChallenges/Details/805_Goal_3	ARChallenges/Details		Complete a lap in less than 1:00	在1分钟内跑完一圈
+ARChallenges/Details/805_Rival	ARChallenges/Details		For every second under 1:00	1分钟以内，每快1秒
+ARChallenges/Details/805_Title	ARChallenges/Details		ASHES - 1 LAP RACE	灰烬 - 单圈赛
+ARChallenges/Details/805_TitleMC	ARChallenges/Details		Ashes - 1 Lap Race	灰烬 - 单圈赛
+ARChallenges/Details/806_Debrief	ARChallenges/Details		Cataclysm - 1 Lap Race	大灾变 - 单圈赛
+ARChallenges/Details/806_Description	ARChallenges/Details		Race a single lap of Cataclysm, a thrilling track based on The Dark Knight trilogy. Slow down the timer by effectively drifting around corners.	在大灾变赛道上跑一圈，这条惊险赛道以《黑暗骑士》三部曲为蓝本。过弯时漂亮地漂移，可以减慢计时。
+ARChallenges/Details/806_Goal_1	ARChallenges/Details		Complete a lap in less than 1:30	在1分30秒内跑完一圈
+ARChallenges/Details/806_Goal_2	ARChallenges/Details		Complete a lap in less than 1:20	在1分20秒内跑完一圈
+ARChallenges/Details/806_Goal_3	ARChallenges/Details		Complete a lap in less than 1:10	在1分10秒内跑完一圈
+ARChallenges/Details/806_Rival	ARChallenges/Details		For every second under 1:10	1分10秒以内，每快1秒
+ARChallenges/Details/806_Title	ARChallenges/Details		CATACLYSM - 1 LAP RACE	大灾变 - 单圈赛
+ARChallenges/Details/806_TitleMC	ARChallenges/Details		Cataclysm - 1 Lap Race	大灾变 - 单圈赛
+ARChallenges/Details/807_Debrief	ARChallenges/Details		Ashes - 3 Lap Race	灰烬 - 三圈赛
+ARChallenges/Details/807_Description	ARChallenges/Details		Race three laps of Ashes, a thrilling track based on The Dark Knight trilogy. Slow down the timer by effectively drifting around corners.	在灰烬赛道上跑三圈，这条惊险赛道以《黑暗骑士》三部曲为蓝本。过弯时漂亮地漂移，可以减慢计时。
+ARChallenges/Details/807_Goal_1	ARChallenges/Details		Complete 3 laps in less than 2:50	在2分50秒内跑完三圈
+ARChallenges/Details/807_Goal_2	ARChallenges/Details		Complete 3 laps in less than 2:40	在2分40秒内跑完三圈
+ARChallenges/Details/807_Goal_3	ARChallenges/Details		Complete 3 laps in less than 2:30	在2分30秒内跑完三圈
+ARChallenges/Details/807_Rival	ARChallenges/Details		For every second under 2:30	2分30秒以内，每快1秒
+ARChallenges/Details/807_Title	ARChallenges/Details		ASHES - 3 LAP RACE	灰烬 - 三圈赛
+ARChallenges/Details/807_TitleMC	ARChallenges/Details		Ashes - 3 Lap Race	灰烬 - 三圈赛
+ARChallenges/Details/808_Debrief	ARChallenges/Details		Cataclysm - 3 Lap Race	大灾变 - 三圈赛
+ARChallenges/Details/808_Description	ARChallenges/Details		Race three laps of Cataclysm, a thrilling track based on The Dark Knight trilogy. Slow down the timer by effectively drifting around corners.	在大灾变赛道上跑三圈，这条惊险赛道以《黑暗骑士》三部曲为蓝本。过弯时漂亮地漂移，可以减慢计时。
+ARChallenges/Details/808_Goal_1	ARChallenges/Details		Complete 3 laps in less than 3:30	在3分30秒内跑完三圈
+ARChallenges/Details/808_Goal_2	ARChallenges/Details		Complete 3 laps in less than 3:20	在3分20秒内跑完三圈
+ARChallenges/Details/808_Goal_3	ARChallenges/Details		Complete 3 laps in less than 3:10	在3分10秒内跑完三圈
+ARChallenges/Details/808_Rival	ARChallenges/Details		For every second under 3:10	3分10秒以内，每快1秒
+ARChallenges/Details/808_Title	ARChallenges/Details		CATACLYSM - 3 LAP RACE	大灾变 - 三圈赛
+ARChallenges/Details/808_TitleMC	ARChallenges/Details		Cataclysm - 3 Lap Race	大灾变 - 三圈赛
+ARChallenges/Details/809_Description	ARChallenges/Details		Race a single lap through Cobblepot’s Causeway, inspired by the sequel to the 1989 Batman movie. Slow down the timer by effectively drifting around corners.	在科波特堤道赛道上跑一圈，灵感来自1989年《蝙蝠侠》电影的续集。过弯时漂亮地漂移，可以减慢计时。
+ARChallenges/Details/809_Goal_1	ARChallenges/Details		Complete a lap in less than 1:30	在1分30秒内跑完一圈
+ARChallenges/Details/809_Goal_2	ARChallenges/Details		Complete a lap in less than 1:20	在1分20秒内跑完一圈
+ARChallenges/Details/809_Goal_3	ARChallenges/Details		Complete a lap in less than 1:10	在1分10秒内跑完一圈
+ARChallenges/Details/809_Rival	ARChallenges/Details		For every second under 1:10	1分10秒以内，每快1秒
+ARChallenges/Details/809_Title	ARChallenges/Details		COBBLEPOT’S CAUSEWAY - 1 LAP RACE	科波特堤道 - 单圈赛
+ARChallenges/Details/809_TitleMC	ARChallenges/Details		COBBLEPOT’S CAUSEWAY - 1 Lap Race	科波特堤道 - 单圈赛
+ARChallenges/Details/810_Description	ARChallenges/Details		Race a single lap through Joker Parade, inspired by the 1989 Batman movie and its sequel. Slow down the timer by effectively drifting around corners.	在小丑大游行赛道上跑一圈，灵感来自1989年《蝙蝠侠》电影及其续集。过弯时漂亮地漂移，可以减慢计时。
+ARChallenges/Details/810_Goal_1	ARChallenges/Details		Complete a lap in less than 1:50	在1分50秒内跑完一圈
+ARChallenges/Details/810_Goal_2	ARChallenges/Details		Complete a lap in less than 1:40	在1分40秒内跑完一圈
+ARChallenges/Details/810_Goal_3	ARChallenges/Details		Complete a lap in less than 1:30	在1分30秒内跑完一圈
+ARChallenges/Details/810_Rival	ARChallenges/Details		For every second under 1:30	1分30秒以内，每快1秒
+ARChallenges/Details/810_Title	ARChallenges/Details		JOKER PARADE - 1 LAP RACE	小丑大游行 - 单圈赛
+ARChallenges/Details/810_TitleMC	ARChallenges/Details		Joker Parade - 1 Lap Race	小丑大游行 - 单圈赛
+ARChallenges/Details/811_Description	ARChallenges/Details		Race three laps through Cobblepot’s Causeway, inspired by the sequel to the 1989 Batman movie. Slow down the timer by effectively drifting around corners.	在科波特堤道赛道上跑三圈，灵感来自1989年《蝙蝠侠》电影的续集。过弯时漂亮地漂移，可以减慢计时。
+ARChallenges/Details/811_Goal_1	ARChallenges/Details		Complete 3 laps in less than 3:30	在3分30秒内跑完三圈
+ARChallenges/Details/811_Goal_2	ARChallenges/Details		Complete 3 laps in less than 3:20	在3分20秒内跑完三圈
+ARChallenges/Details/811_Goal_3	ARChallenges/Details		Complete 3 laps in less than 3:10	在3分10秒内跑完三圈
+ARChallenges/Details/811_Rival	ARChallenges/Details		For every second under 3:10	3分10秒以内，每快1秒
+ARChallenges/Details/811_Title	ARChallenges/Details		COBBLEPOT’S CAUSEWAY - 3 LAP RACE	科波特堤道 - 三圈赛
+ARChallenges/Details/811_TitleMC	ARChallenges/Details		Cobblepot’s Causeway - 3 Lap Race	科波特堤道 - 三圈赛
+ARChallenges/Details/812_Description	ARChallenges/Details		Race three laps through Joker Parade, inspired by the 1989 Batman movie and its sequel. Slow down the timer by effectively drifting around corners.	在小丑大游行赛道上跑三圈，灵感来自1989年《蝙蝠侠》电影及其续集。过弯时漂亮地漂移，可以减慢计时。
+ARChallenges/Details/812_Goal_1	ARChallenges/Details		Complete 3 laps in less than 4:15	在4分15秒内跑完三圈
+ARChallenges/Details/812_Goal_2	ARChallenges/Details		Complete 3 laps in less than 4:05	在4分5秒内跑完三圈
+ARChallenges/Details/812_Goal_3	ARChallenges/Details		Complete 3 laps in less than 3:55	在3分55秒内跑完三圈
+ARChallenges/Details/812_Rival	ARChallenges/Details		For every second under 3:55	3分55秒以内，每快1秒
+ARChallenges/Details/812_Title	ARChallenges/Details		JOKER PARADE - 3 LAP RACE	小丑大游行 - 三圈赛
+ARChallenges/Details/812_TitleMC	ARChallenges/Details		JOKER PARADE - 3 Lap Race	小丑大游行 - 三圈赛
+ARChallenges/Details/813_Description	ARChallenges/Details		Achieve score per wave for a combined total, bonuses awarded for variation. The round will end if a single blow is taken.	每一波累计得分，招式多变可以获得奖励。只要挨上一下，本回合就会结束。
+ARChallenges/Details/813_Failure	ARChallenges/Details		Take a single hit and you lose the round	挨上一下，本回合就输了
+ARChallenges/Details/813_Goal_1	ARChallenges/Details		Score 10,000 Points	获得10000分
+ARChallenges/Details/813_Goal_2	ARChallenges/Details		Score 30,000 Points	获得30000分
+ARChallenges/Details/813_Goal_3	ARChallenges/Details		Score 50,000 Points	获得50000分
+ARChallenges/Details/813_Rival	ARChallenges/Details		For every 8,500 points over 50,000	超过50000分后，每多8500分
+ARChallenges/Details/813_Title	ARChallenges/Details		HAND OF GOD	上帝之手
+ARChallenges/Details/813_TitleMC	ARChallenges/Details		HAND OF GOD	上帝之手
+ARChallenges/Details/814_Description	ARChallenges/Details		Achieve score per wave for a combined total, bonuses awarded for variation. The round will end if your combo is dropped.	每一波累计得分，招式多变可以获得奖励。连击一旦中断，本回合就会结束。
+ARChallenges/Details/814_Failure	ARChallenges/Details		Drop your combo and lose the round.	连击中断，本回合就输了。
+ARChallenges/Details/814_Goal_1	ARChallenges/Details		Score 10,000 Points	获得10000分
+ARChallenges/Details/814_Goal_2	ARChallenges/Details		Score 30,000 Points	获得30000分
+ARChallenges/Details/814_Goal_3	ARChallenges/Details		Score 50,000 Points	获得50000分
+ARChallenges/Details/814_Rival	ARChallenges/Details		For every 17,500 points over 50,000	超过50000分后，每多17500分
+ARChallenges/Details/814_Title	ARChallenges/Details		FLAWLESS	完美无瑕
+ARChallenges/Details/815_Description	ARChallenges/Details		As Catwoman, battle Riddler’s thugs in the robot factory. Achieve a high score per wave for a combined total, bonuses awarded for variation.	扮演猫女，在机器人工厂里与谜语人的混混战斗。每一波都争取高分，累计总分。招式多变可以获得奖励。
+ARChallenges/Details/815_Goal_1	ARChallenges/Details		Score 10,000 Points	获得10000分
+ARChallenges/Details/815_Goal_2	ARChallenges/Details		Score 20,000 Points	获得20000分
+ARChallenges/Details/815_Goal_3	ARChallenges/Details		Score 30,000 Points	获得30000分
+ARChallenges/Details/815_Lock_1	ARChallenges/Details		Complete the ’Catwoman’s Revenge’ Arkham Episode to unlock this challenge.	完成阿卡姆故事“猫女的复仇”，解锁此挑战。
+ARChallenges/Details/815_Rival	ARChallenges/Details		For every 6,000 points over 30,000	超过30000分后，每多6000分
+ARChallenges/Details/815_Title	ARChallenges/Details		DESTRUCTION LINE	毁灭流水线
+ARChallenges/Details/815_TitleMC	ARChallenges/Details		Destruction Line	毁灭流水线
+ARChallenges/Details/816_Description	ARChallenges/Details		As Catwoman, terrorize and take out the militia in the toy shop. Complete challenges in the fastest time possible to maximize your score.	扮演猫女，在玩具店里震慑并解决民兵。以最快的速度完成挑战，争取最高分。
+ARChallenges/Details/816_Goal_1	ARChallenges/Details		Stun a thug with Caltrops and take him out	用地刺击晕一名混混，再将其解决
+ARChallenges/Details/816_Goal_1_AZRAEL	ARChallenges/Details		Do not take out the sentry guns	不解决哨戒炮
+ARChallenges/Details/816_Goal_1_BATMAN	ARChallenges/Details		Stop the medics from performing a single revive	不能让医疗兵救起任何人
+ARChallenges/Details/816_Goal_1_DLCBATGIRL	ARChallenges/Details		Take No Damage	不受伤害
+ARChallenges/Details/816_Goal_1_DLCHARLEYQUINN	ARChallenges/Details		Perform 3 takedowns in a single Mayhem Mode activation	在一次癫狂模式中施展3次击倒
+ARChallenges/Details/816_Goal_1_DLCREDHOOD	ARChallenges/Details		Perform 2 Ledge takedowns	施展2次边缘击倒
+ARChallenges/Details/816_Goal_1_NIGHTWING	ARChallenges/Details		Take out the medics first	先解决医疗兵
+ARChallenges/Details/816_Goal_1_ROBIN	ARChallenges/Details		Take out the sentry guns first	先解决哨戒炮
+ARChallenges/Details/816_Goal_2	ARChallenges/Details		Remain Unseen	不被发现
+ARChallenges/Details/816_Goal_2_AZRAEL	ARChallenges/Details		Perform 3 corner takedowns	施展3次转角击倒
+ARChallenges/Details/816_Goal_2_BATMAN	ARChallenges/Details		Take out the optically camouflaged thugs with Explosive Gel	用爆炸凝胶解决光学伪装的混混
+ARChallenges/Details/816_Goal_2_DLCBATGIRL	ARChallenges/Details		Perform a flip grate takedown	施展一次翻转格栅击倒
+ARChallenges/Details/816_Goal_2_DLCHARLEYQUINN	ARChallenges/Details		Take out 3 enemies with the Jack-In-the-Box	用玩偶盒解决3名敌人
+ARChallenges/Details/816_Goal_2_DLCREDHOOD	ARChallenges/Details		Perform 5 Silent Takedowns	施展5次无声击倒
+ARChallenges/Details/816_Goal_2_NIGHTWING	ARChallenges/Details		Perform 3 Ground Takedowns on enemies stunned by Escrima Sticks	对被短棍击晕的敌人施展3次地面击倒
+ARChallenges/Details/816_Goal_2_ROBIN	ARChallenges/Details		Shield Bash and then perform a Ground Takedown on 3 enemies	对3名敌人施展盾牌猛击，再将其地面击倒
+ARChallenges/Details/816_Goal_3	ARChallenges/Details		Take out three enemies from the Ceiling	从天花板解决三名敌人
+ARChallenges/Details/816_Goal_3_AZRAEL	ARChallenges/Details		Complete within 5:00	在5分钟内完成
+ARChallenges/Details/816_Goal_3_BATMAN	ARChallenges/Details		Complete within 5:00	在5分钟内完成
+ARChallenges/Details/816_Goal_3_DLCBATGIRL	ARChallenges/Details		Complete within 5:00	在5分钟内完成
+ARChallenges/Details/816_Goal_3_DLCHARLEYQUINN	ARChallenges/Details		Complete within 5:00	在5分钟内完成
+ARChallenges/Details/816_Goal_3_DLCREDHOOD	ARChallenges/Details		Complete within 5:00	在5分钟内完成
+ARChallenges/Details/816_Goal_3_NIGHTWING	ARChallenges/Details		Complete within 5:00	在5分钟内完成
+ARChallenges/Details/816_Goal_3_ROBIN	ARChallenges/Details		Complete within 5:00	在5分钟内完成
+ARChallenges/Details/816_Lock_1	ARChallenges/Details		Complete the ’Catwoman’s Revenge’ Arkham Episode to unlock this challenge.	完成阿卡姆故事“猫女的复仇”，解锁此挑战。
+ARChallenges/Details/816_Title	ARChallenges/Details		Toy Soldiers	玩具兵
+ARChallenges/Details/816_TitleMC	ARChallenges/Details		TOY SOLDIERS	玩具兵
+ARChallenges/Details/817_Debrief	ARChallenges/Details		TEMP -WayneTech 01- 1xlap	临时 - 韦恩科技 01 - 单圈
+ARChallenges/Details/817_Description	ARChallenges/Details		TEMP -WayneTech 01- 1xlap	临时 - 韦恩科技 01 - 单圈
+ARChallenges/Details/817_Goal_1	ARChallenges/Details		TEMP -WayneTech 01- 1xlap	临时 - 韦恩科技 01 - 单圈
+ARChallenges/Details/817_Goal_2	ARChallenges/Details		TEMP -WayneTech 01- 1xlap	临时 - 韦恩科技 01 - 单圈
+ARChallenges/Details/817_Goal_3	ARChallenges/Details		TEMP -WayneTech 01- 1xlap	临时 - 韦恩科技 01 - 单圈
+ARChallenges/Details/817_Rival	ARChallenges/Details		TEMP -WayneTech 01- 1xlap	临时 - 韦恩科技 01 - 单圈
+ARChallenges/Details/817_Title	ARChallenges/Details		TEMP -WayneTech 01- 1xlap	临时 - 韦恩科技 01 - 单圈
+ARChallenges/Details/817_TitleMC	ARChallenges/Details		TEMP -WayneTech 01- 1xlap	临时 - 韦恩科技 01 - 单圈
+ARChallenges/Details/818_Debrief	ARChallenges/Details		Batmobile Proving Ground - 1 Lap Race	蝙蝠车试验场 - 单圈赛
+ARChallenges/Details/818_Description	ARChallenges/Details		Push the Batmobile to its operational limits and complete a single lap on the WayneTech test track.	把蝙蝠车的性能推到极限，在韦恩科技测试赛道上跑完一圈。
+ARChallenges/Details/818_Goal_1	ARChallenges/Details		Complete a lap in less than 1:00	在1分钟内跑完一圈
+ARChallenges/Details/818_Goal_2	ARChallenges/Details		Complete a lap in less than 0:40	在40秒内跑完一圈
+ARChallenges/Details/818_Goal_3	ARChallenges/Details		Complete a lap in less than 0:30	在30秒内跑完一圈
+ARChallenges/Details/818_Rival	ARChallenges/Details		For every second under 0:30	30秒以内，每快1秒
+ARChallenges/Details/818_Title	ARChallenges/Details		BATMOBILE PROVING GROUND - 1 LAP RACE	蝙蝠车试验场 - 单圈赛
+ARChallenges/Details/818_TitleMC	ARChallenges/Details		Batmobile Proving Ground - 1 Lap Race	蝙蝠车试验场 - 单圈赛
+ARChallenges/Details/819_Debrief	ARChallenges/Details		Batmobile Proving Ground - 3 Lap Race	蝙蝠车试验场 - 三圈赛
+ARChallenges/Details/819_Description	ARChallenges/Details		Push the Batmobile to its operational limits and complete three laps on the WayneTech test track.	把蝙蝠车的性能推到极限，在韦恩科技测试赛道上跑完三圈。
+ARChallenges/Details/819_Goal_1	ARChallenges/Details		Complete 3 laps in less than 1:30	在1分30秒内跑完三圈
+ARChallenges/Details/819_Goal_2	ARChallenges/Details		Complete 3 laps in less than 1:15	在1分15秒内跑完三圈
+ARChallenges/Details/819_Goal_3	ARChallenges/Details		Complete 3 laps in less than 1:00	在1分钟内跑完三圈
+ARChallenges/Details/819_Rival	ARChallenges/Details		For every second under 1:00	1分钟以内，每快1秒
+ARChallenges/Details/819_Title	ARChallenges/Details		BATMOBILE PROVING GROUND - 3 LAP RACE	蝙蝠车试验场 - 三圈赛
+ARChallenges/Details/819_TitleMC	ARChallenges/Details		Batmobile Proving Ground - 3 Lap Race	蝙蝠车试验场 - 三圈赛
+ARChallenges/Details/820_Debrief	ARChallenges/Details		WayneTech - Loop	韦恩科技 - 环形赛道
+ARChallenges/Details/820_Description	ARChallenges/Details		Put the Batmobile through its paces on this punishing, custom-built underwater test track. Hit the green gates and avoid the red. Complete 15 sets of obstacles in the fastest time possible.	在这条严酷的定制水下测试赛道上，全面考验蝙蝠车的性能。撞上绿门，避开红门。以最快的速度通过15组障碍。
+ARChallenges/Details/820_Goal_1	ARChallenges/Details		Complete the course in less than 2:40	在2分40秒内跑完赛道
+ARChallenges/Details/820_Goal_2	ARChallenges/Details		Complete the course in less than 2:30	在2分30秒内跑完赛道
+ARChallenges/Details/820_Goal_3	ARChallenges/Details		Complete the course in less than 2:20	在2分20秒内跑完赛道
+ARChallenges/Details/820_Rival	ARChallenges/Details		For every second under 2:20	2分20秒以内，每快1秒
+ARChallenges/Details/820_Title	ARChallenges/Details		WAYNETECH - LOOP	韦恩科技 - 环形赛道
+ARChallenges/Details/820_TitleMC	ARChallenges/Details		WayneTech - Loop	韦恩科技 - 环形赛道
+ARChallenges/Details/821_Debrief	ARChallenges/Details		Race between combat zones in Gotham City, taking out waves of drones at each location.	在哥谭市的各处战区之间飞驰，在每个地点消灭一波接一波的无人机。
+ARChallenges/Details/821_Description	ARChallenges/Details		Race between combat zones in Gotham City, taking out waves of drones at each location.	在哥谭市的各处战区之间飞驰，在每个地点消灭一波接一波的无人机。
+ARChallenges/Details/821_Goal_1	ARChallenges/Details		Complete the course in less than 2:40	在2分40秒内跑完赛道
+ARChallenges/Details/821_Goal_2	ARChallenges/Details		Complete the course in less than 2:20	在2分20秒内跑完赛道
+ARChallenges/Details/821_Goal_3	ARChallenges/Details		Complete the course in less than 1:55	在1分55秒内跑完赛道
+ARChallenges/Details/821_Rival	ARChallenges/Details		For every second under 1:55	1分55秒以内，每快1秒
+ARChallenges/Details/821_Title	ARChallenges/Details		ARMORED ASSAULT	装甲突击
+ARChallenges/Details/821_TitleMC	ARChallenges/Details		Armored Assault	装甲突击
+ARChallenges/Details/822_Description	ARChallenges/Details		Speed through Gotham’s streets and back alleys in this race against the clock from Founder’s Island to Bleake Island.	从创始人岛到布里克岛，争分夺秒，飞驰穿过哥谭的街道和后巷。
+ARChallenges/Details/822_Goal_1	ARChallenges/Details		Complete the course in less than 2:00	在2分钟内跑完赛道
+ARChallenges/Details/822_Goal_2	ARChallenges/Details		Complete the course in less than 1:30	在1分30秒内跑完赛道
+ARChallenges/Details/822_Goal_3	ARChallenges/Details		Complete the course in less than 1:15	在1分15秒内跑完赛道
+ARChallenges/Details/822_Rival	ARChallenges/Details		For every second under 1:15	1分15秒以内，每快1秒
+ARChallenges/Details/822_Title	ARChallenges/Details		CAULDRON SPEEDWAY TT	坩埚区高速赛道计时赛
+ARChallenges/Details/822_TitleMC	ARChallenges/Details		Cauldron Speedway TT	坩埚区高速赛道计时赛
+ARChallenges/Details/823_Debrief	ARChallenges/Details		Graveyard Shift	墓园夜班
+ARChallenges/Details/823_Description	ARChallenges/Details		Defend the three color-coded zones from incoming tanks for as long as possible. The challenge is over when five tanks occupy a single zone.	守卫三个不同颜色的区域，抵挡来袭的坦克，坚持得越久越好。一旦有五辆坦克占据同一个区域，挑战就会结束。
+ARChallenges/Details/823_Goal_1	ARChallenges/Details		Defend all three zones for longer than 1:00	守住全部三个区域超过1分钟
+ARChallenges/Details/823_Goal_2	ARChallenges/Details		Defend all three zones for longer than 2:00	守住全部三个区域超过2分钟
+ARChallenges/Details/823_Goal_3	ARChallenges/Details		Defend all three zones for longer than 3:00	守住全部三个区域超过3分钟
+ARChallenges/Details/823_Rival	ARChallenges/Details		For every 30 seconds extra	每多坚持30秒
+ARChallenges/Details/823_Title	ARChallenges/Details		GRAVEYARD SHIFT	墓园夜班
+ARChallenges/Details/823_TitleMC	ARChallenges/Details		Graveyard Shift	墓园夜班
+ARChallenges/Details/901_Description	ARChallenges/Details		Battle Scarecrow and survive the nightmare! Race through the burning streets of Gotham as Scarecrow attacks you with his giant needles, fireballs and summons a demon army to engulf you in the darkness.	与稻草人战斗，从噩梦中活下来！在哥谭燃烧的街道上疾驰，稻草人会用巨型针头和火球攻击你，还会召唤恶魔大军，要把你吞没在黑暗里。
+ARChallenges/Details/901_Goal_1	ARChallenges/Details		Defeat Scarecrow in 6:00 or less	在6分钟内击败稻草人
+ARChallenges/Details/901_Goal_2	ARChallenges/Details		Defeat Scarecrow in 5:00 or less	在5分钟内击败稻草人
+ARChallenges/Details/901_Goal_3	ARChallenges/Details		Defeat Scarecrow in 4:00 or less	在4分钟内击败稻草人
+ARChallenges/Details/901_Title	ARChallenges/Details		SCARECROW NIGHTMARE 1	稻草人噩梦 1
+ARChallenges/Details/901_TitleMC	ARChallenges/Details		Scarecrow Nightmare 1	稻草人噩梦 1
+ARChallenges/Details/902_Description	ARChallenges/Details		The battle continues as you race across Miagani Island! Face off once again as Scarecrow unleashes his nightmare forces and makes it rain cars down from the sky.	战斗仍在继续，在米亚加尼岛上疾驰！稻草人放出他的噩梦军团，让汽车像雨点一样从天而降，再次与他对决吧。
+ARChallenges/Details/902_Goal_1	ARChallenges/Details		Defeat Scarecrow in 6:00 or less	在6分钟内击败稻草人
+ARChallenges/Details/902_Goal_2	ARChallenges/Details		Defeat Scarecrow in 5:00 or less	在5分钟内击败稻草人
+ARChallenges/Details/902_Goal_3	ARChallenges/Details		Defeat Scarecrow in 4:00 or less	在4分钟内击败稻草人
+ARChallenges/Details/902_Lock_1	ARChallenges/Details		Complete Scarecrow Nightmare Challenge 1 and gain Batmobile access to Miagani Island	完成稻草人噩梦 1，并能驾驶蝙蝠车前往米亚加尼岛
+ARChallenges/Details/902_Title	ARChallenges/Details		SCARECROW NIGHTMARE 2	稻草人噩梦 2
+ARChallenges/Details/902_TitleMC	ARChallenges/Details		Scarecrow Nightmare 2	稻草人噩梦 2
+ARChallenges/Details/903_Description	ARChallenges/Details		Bring Scarecrow’s nightmare to an end as you engage in the final epic showdown! Hunt Scarecrow down across Founders’ Island before taking on the master of terror in the heart of Gotham for the last time.	在最后的史诗对决中，终结稻草人的噩梦！在创始人岛上追猎稻草人，再到哥谭的中心，与这位恐惧大师做最后的较量。
+ARChallenges/Details/903_Goal_1	ARChallenges/Details		Defeat Scarecrow in 7:00 or less	在7分钟内击败稻草人
+ARChallenges/Details/903_Goal_2	ARChallenges/Details		Defeat Scarecrow in 6:00 or less	在6分钟内击败稻草人
+ARChallenges/Details/903_Goal_3	ARChallenges/Details		Defeat Scarecrow in 5:00 or less	在5分钟内击败稻草人
+ARChallenges/Details/903_Lock_1	ARChallenges/Details		Complete Scarecrow Nightmare Challenge 2 and gain Batmobile access to Founders’ Island	完成稻草人噩梦 2，并能驾驶蝙蝠车前往创始人岛
+ARChallenges/Details/903_Title	ARChallenges/Details		SCARECROW NIGHTMARE 3	稻草人噩梦 3
+ARChallenges/Details/903_TitleMC	ARChallenges/Details		Scarecrow Nightmare 3	稻草人噩梦 3
+ARChallenges/General/AgeRestriction	ARChallenges/General		Age Restriction	年龄限制
+ARChallenges/General/Base	ARChallenges/General		Base Score	基础分数
+ARChallenges/General/BatmobileDetected	ARChallenges/General		Batmobile Detected	检测到蝙蝠车
+ARChallenges/General/Best	ARChallenges/General		NEW BEST SCORE!	新的最高分！
+ARChallenges/General/BootupSides	ARChallenges/General		SIMULATION BOOT UP	模拟启动
+ARChallenges/General/BootupTitle	ARChallenges/General		SIMULATION	模拟
+ARChallenges/General/Caching	ARChallenges/General		Fetching Leaderboards	正在获取排行榜
+ARChallenges/General/CompletedChallenge	ARChallenges/General		CHALLENGE COMPLETED	挑战完成
+ARChallenges/General/CompletedTutorial	ARChallenges/General		TUTORIAL COMPLETED	教程完成
+ARChallenges/General/DifficultyWarning	ARChallenges/General		WARNING: HIGH DIFFICULTY CONTENT	警告：高难度内容
+ARChallenges/General/Expired	ARChallenges/General		EXPIRED	已过期
+ARChallenges/General/ExtremeWarning	ARChallenges/General		KNIGHTMARE DIFFICULTY RULES	噩梦难度规则
+ARChallenges/General/GreatestExtra	ARChallenges/General		EXTRA GOTHAM’S GREATEST POINTS:	额外哥谭最强点数：
+ARChallenges/General/ImNumberOne	ARChallenges/General		You are the Leader!	你排名第一！
+ARChallenges/General/InfoBestCompletion	ARChallenges/General		BEST COMPLETION	最佳完成度
+ARChallenges/General/InfoBestScore	ARChallenges/General		BEST SCORE	最高分
+ARChallenges/General/InfoBestTime	ARChallenges/General		BEST TIME	最快时间
+ARChallenges/General/InfoBriefing	ARChallenges/General		BRIEFING	简报
+ARChallenges/General/InfoCompletion	ARChallenges/General		COMPLETION	完成度
+ARChallenges/General/InfoDebrief	ARChallenges/General		DEBRIEF	总结
+ARChallenges/General/InfoFriendToBeat	ARChallenges/General		FRIEND TO BEAT	待超越的好友
+ARChallenges/General/InfoPlayer	ARChallenges/General		PLAYER	玩家
+ARChallenges/General/InfoPlayerToBeat	ARChallenges/General		PLAYER TO BEAT	待超越的玩家
+ARChallenges/General/InfoRewards	ARChallenges/General		REWARDS	奖励
+ARChallenges/General/InfoRivalPoints	ARChallenges/General		RIVAL POINTS	对手得分
+ARChallenges/General/InfoScore	ARChallenges/General		SCORE	得分
+ARChallenges/General/InfoSummary	ARChallenges/General		SUMMARY	概要
+ARChallenges/General/InfoTime	ARChallenges/General		TIME	时间
+ARChallenges/General/InfoYou	ARChallenges/General		YOU	你
+ARChallenges/General/LbRank	ARChallenges/General		RANK	名次
+ARChallenges/General/LbScore	ARChallenges/General		SCORE	得分
+ARChallenges/General/LbStars	ARChallenges/General		STARS	星数
+ARChallenges/General/LeaderboardEmpty	ARChallenges/General		No data available for this leaderboard	此排行榜暂无数据
+ARChallenges/General/LeaderboardFetching	ARChallenges/General		Fetching leaderboard data	正在获取排行榜数据
+ARChallenges/General/LeaderboardFriends	ARChallenges/General		FRIENDS LEADERBOARD	好友排行榜
+ARChallenges/General/LeaderboardRanked	ARChallenges/General		WORLD LEADERBOARD	世界排行榜
+ARChallenges/General/LeaderboardTitle	ARChallenges/General		RANKINGS	排名
+ARChallenges/General/LeaderboardTop100	ARChallenges/General		TOP LEADERBOARD	顶尖排行榜
+ARChallenges/General/Locked	ARChallenges/General		LOCKED	未解锁
+ARChallenges/General/LockedInstructions	ARChallenges/General		Complete the specified goals in order to unlock this challenge.	完成指定目标，即可解锁此挑战。
+ARChallenges/General/NetworkConnecting	ARChallenges/General		Network Connecting	正在连接网络
+ARChallenges/General/NetworkError	ARChallenges/General		Network Error	网络错误
+ARChallenges/General/NetworkUnavailable	ARChallenges/General		Leaderboard Unavailable	排行榜不可用
+ARChallenges/General/NoFriends	ARChallenges/General		No Friends Ranked	没有好友上榜
+ARChallenges/General/ObjectivesFailed	ARChallenges/General		FAILED	失败
+ARChallenges/General/PatchNeeded	ARChallenges/General		Patch Needed	需要更新补丁
+ARChallenges/General/Percentage	ARChallenges/General		PERCENTAGE	百分比
+ARChallenges/General/PK_Bonus	ARChallenges/General		Perfect Knight	完美骑士
+ARChallenges/General/PlayerName	ARChallenges/General		PLAYER NAME	玩家名称
+ARChallenges/General/Requirements	ARChallenges/General		UNLOCK REQUIREMENTS	解锁条件
+ARChallenges/General/Results	ARChallenges/General		CHALLENGE RESULTS	挑战结果
+ARChallenges/General/RoundSummary1	ARChallenges/General		ROUND 1 SUMMARY	第1回合总结
+ARChallenges/General/RoundSummary2	ARChallenges/General		ROUND 2 SUMMARY	第2回合总结
+ARChallenges/General/RoundSummary3	ARChallenges/General		ROUND 3 SUMMARY	第3回合总结
+ARChallenges/General/RoundSummary4	ARChallenges/General		ROUND 4 SUMMARY	第4回合总结
+ARChallenges/General/Score	ARChallenges/General		SCORE	得分
+ARChallenges/General/StateEnding	ARChallenges/General		ENDING	正在结束
+ARChallenges/General/StateFailed	ARChallenges/General		FAILED	失败
+ARChallenges/General/StateStarting	ARChallenges/General		INITIALIZING	正在初始化
+ARChallenges/General/Status	ARChallenges/General		AR STATUS	AR状态
+ARChallenges/General/ToUnlock	ARChallenges/General		To Unlock:	解锁条件：
+ARChallenges/General/Training	ARChallenges/General		TRAINING	训练
+ARChallenges/General/TrainingCompleted	ARChallenges/General		COMPLETED	已完成
+ARChallenges/General/TrainingCompletedDesc	ARChallenges/General		You have earned +1 <FONT COLOR=''>&#x20AD;</FONT>	你获得了 +1 <FONT COLOR=''>&#x20AD;</FONT>
+ARChallenges/General/TrainingFailed	ARChallenges/General		FAILED	失败
+ARChallenges/General/TrainingGoal	ARChallenges/General		COMPLETE TRAINING	完成训练
+ARChallenges/General/TrainingIncomplete	ARChallenges/General		INCOMPLETE	未完成
+ARChallenges/General/TrainingIncompleteDesc	ARChallenges/General		Complete to earn +1 <FONT COLOR=''>&#x20AD;</FONT>	完成后可获得 +1 <FONT COLOR=''>&#x20AD;</FONT>
+ARChallenges/General/Unavailable	ARChallenges/General		UNAVAILABLE	不可用
+ARChallenges/Playable/Azrael	ARChallenges/Playable		AZRAEL	死亡天使
+ARChallenges/Playable/Batman	ARChallenges/Playable		BATMAN	蝙蝠侠
+ARChallenges/Playable/Batmobile	ARChallenges/Playable		BATMOBILE	蝙蝠车
+ARChallenges/Playable/BatmobileAsylum	ARChallenges/Playable		ORIGINAL ARKHAM BATMOBILE	初代阿卡姆蝙蝠车
+ARChallenges/Playable/BatmobileBurton	ARChallenges/Playable		1989 MOVIE BATMOBILE	1989年电影版蝙蝠车
+ARChallenges/Playable/BatmobileClassic	ARChallenges/Playable		1960s TV SERIES BATMOBILE	1960年代电视剧版蝙蝠车
+ARChallenges/Playable/BatmobileSnyder	ARChallenges/Playable		2016 BATMAN V SUPERMAN BATMOBILE	2016年《蝙蝠侠大战超人》版蝙蝠车
+ARChallenges/Playable/BatmobileTumbler	ARChallenges/Playable		2008 TUMBLER BATMOBILE	2008年Tumbler蝙蝠车
+ARChallenges/Playable/Catwoman	ARChallenges/Playable		CATWOMAN	猫女
+ARChallenges/Playable/DLCArkhamKnight	ARChallenges/Playable		ARKHAM KNIGHT	阿卡姆骑士
+ARChallenges/Playable/DLCBatgirl	ARChallenges/Playable		BATGIRL	蝙蝠女
+ARChallenges/Playable/DLCHarleyQuinn	ARChallenges/Playable		HARLEY QUINN	哈莉·奎茵
+ARChallenges/Playable/DLCRedhood	ARChallenges/Playable		RED HOOD	红头罩
+ARChallenges/Playable/Nightwing	ARChallenges/Playable		NIGHTWING	夜翼
+ARChallenges/Playable/Robin	ARChallenges/Playable		ROBIN	罗宾
+ARChallenges/UI/BestedByFriendMessage	ARChallenges/UI		%1 has beaten your current ranking.	%1 超过了你目前的排名。
+ARChallenges/UI/BestedByFriendTitle	ARChallenges/UI		AR CHALLENGE: %1	AR挑战：%1
+ARChallenges/UI/GO	ARChallenges/UI		GO	开始
+ARChallenges/UI/Unlocked	ARChallenges/UI		AR CHALLENGE UNLOCKED	AR挑战已解锁
+GFxUI/BatmobileChallenge/BodyShot	GFxUI/BatmobileChallenge		Body Shot	命中车身
+GFxUI/BatmobileChallenge/BonusSummary	GFxUI/BatmobileChallenge		Bonus Points	奖励分数
+GFxUI/BatmobileChallenge/CriticalRun	GFxUI/BatmobileChallenge		Critical Run	连续致命一击
+GFxUI/BatmobileChallenge/CriticalRunCritical	GFxUI/BatmobileChallenge		Critical Bonus	致命奖励
+GFxUI/BatmobileChallenge/CriticalRunPerfect	GFxUI/BatmobileChallenge		Perfect Bonus	完美奖励
+GFxUI/BatmobileChallenge/CriticalShot	GFxUI/BatmobileChallenge		Critical Shot	致命一击
+GFxUI/BatmobileChallenge/DroneHackerLv1	GFxUI/BatmobileChallenge		Drone Virus	无人机病毒
+GFxUI/BatmobileChallenge/DroneHackerLv2	GFxUI/BatmobileChallenge		Drone Virus x 2	无人机病毒 x 2
+GFxUI/BatmobileChallenge/DroneHackerLv3	GFxUI/BatmobileChallenge		Drone Virus x 3	无人机病毒 x 3
+GFxUI/BatmobileChallenge/DroneHackerLv4	GFxUI/BatmobileChallenge		Drone Virus x 4	无人机病毒 x 4
+GFxUI/BatmobileChallenge/EMPBlast	GFxUI/BatmobileChallenge		EMP Blast	电磁脉冲
+GFxUI/BatmobileChallenge/FriendlyKill	GFxUI/BatmobileChallenge		Friendly Fire	误伤友军
+GFxUI/BatmobileChallenge/MaxSecondaryWeaponLvl	GFxUI/BatmobileChallenge		Max Secondary Weapon Power	副武器能量全满
+GFxUI/BatmobileChallenge/MissileBarrageLv1	GFxUI/BatmobileChallenge		Missile Barrage Lv 1	导弹齐射 1级
+GFxUI/BatmobileChallenge/MissileBarrageLv2	GFxUI/BatmobileChallenge		Missile Barrage Lv 2	导弹齐射 2级
+GFxUI/BatmobileChallenge/MissileBarrageLv3	GFxUI/BatmobileChallenge		Missile Barrage Lv 3	导弹齐射 3级
+GFxUI/BatmobileChallenge/MissileBarrageLv4	GFxUI/BatmobileChallenge		Missile Barrage Lv 4	导弹齐射 4级
+GFxUI/BatmobileChallenge/MissileHit	GFxUI/BatmobileChallenge		Missile Hit	导弹命中
+GFxUI/BatmobileChallenge/NewGamePlusBonus	GFxUI/BatmobileChallenge		Knightmare Bonus	噩梦难度奖励
+GFxUI/BatmobileChallenge/NoDamageBonus	GFxUI/BatmobileChallenge		No Damage	毫发无损
+GFxUI/BatmobileChallenge/PerfectBonus	GFxUI/BatmobileChallenge		Perfect Combo	完美连击
+GFxUI/BatmobileChallenge/PerfectCritical	GFxUI/BatmobileChallenge		Perfect Critical	完美致命一击
+GFxUI/BatmobileChallenge/SecondaryWeaponVariation	GFxUI/BatmobileChallenge		Secondary Weapon Variation	副武器多样性
+GFxUI/BatmobileChallenge/TotalPoints	GFxUI/BatmobileChallenge		Total	总分
+GFxUI/BatmobileChallenge/TurretShot	GFxUI/BatmobileChallenge		Turret Shot	命中炮塔

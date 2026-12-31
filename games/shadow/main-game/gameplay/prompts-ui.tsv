@@ -1,0 +1,171 @@
+id	scene	speaker	en	zh
+Combat.Critical Text	界面文字		Critical Strike	精准打击
+ui_decoder_signal_strength	界面文字		SIGNAL STRENGTH	信号强度
+hud_inputprompt_ControllerText.Move	按键提示		Move	移动
+ui_disruptable_assault_rifle	界面文字		Assault Rifle	突击步枪
+hud_inputprompt_ControllerText.Turn	按键提示		Turn	转向
+ui_disruptable_jammer	界面文字		Jammer	干扰背包
+hud_inputprompt_ControllerText.Crouch	按键提示		Click - Crouch	按下 - 蹲下
+ui_disruptable_perch_trap	界面文字		Perch Trap	制高点陷阱
+hud_inputprompt_ControllerText.StandUpReminder	按键提示		Click - Stand	按下 - 站起
+ui_disruptable_rat_trap	界面文字		Rat Trap	老鼠陷阱
+hud_inputprompt_LabelText.Mantle	按键提示		Forward - Mantle	前推 - 攀上
+ui_disruptable_shotgun	界面文字		Shotgun	霰弹枪
+hud_inputprompt_LabelText.LedgeMantle	按键提示		Release to Climb Up	松开以攀上
+ui_disruptable_sniper_rifle	界面文字		Sniper Rifle	狙击步枪
+hud_inputprompt_ControllerText.Sprint	按键提示		Click Forward - Run	按下并前推 - 奔跑
+ui_disruptor_no_target	界面文字		Invalid Target	无效目标
+ui_evidencefound_currenttotal	界面文字		Evidence found: {0}/{1}	已找到证据：{0}/{1}
+hud_inputprompt_ControllerText.Climb	按键提示		Grab to Climb	抓住以攀爬
+ui_holster_BirdPackage	界面文字		Bird's Package	伯德的包裹
+hud_inputprompt_ControllerText.Point	按键提示		Point	指向
+ui_holster_Cash_From_Joe_DeliverParcel	界面文字		Cash from Joe	乔给的现金
+hud_inputprompt_ControllerText.GrabCape	按键提示		Grab Cape to Stun	抓住披风以击晕
+ui_holster_CashFromBird	界面文字		Bird's Money	伯德的钱
+ui_holster_Earpiece_Falcone	界面文字		Earpiece	耳机
+hud_inputprompt_LabelText.HangOnPerch	按键提示		Forward - Hang	前推 - 倒挂
+ui_jammer_text	界面文字		Jammer in range	附近有干扰背包
+hud_inputprompt_LabelText.PerchInteractionNoDrop	按键提示		Up - Return	上推 - 返回
+ui_jammer_warning	界面文字		WARNING	警告
+hud_inputprompt_LabelText.InvertPerchUnavailable	按键提示		Hanging Enemy Blocking Below	下方有吊着的敌人挡路
+ui_objective	界面文字		Objective	目标
+hud_inputprompt_LabelText.DefaultBatarangToggle.AllUnlocked	按键提示		<color=#F3CA26><size=6.5>[TAP]</size></color> Multi-Batarang <br><color=#F3CA26><size=6.5>[HOLD]</size></color> Remote Batarang	<color=#F3CA26><size=6.5>[轻按]</size></color> 多重蝙蝠镖 <br><color=#F3CA26><size=6.5>[按住]</size></color> 遥控蝙蝠镖
+ui_radio_no_signal	界面文字		No Signal	无信号
+hud_inputprompt_LabelText.DefaultBatarangToggle.MultiBatUnlocked	按键提示		<color=#F3CA26><size=6.5>[TAP]</size></color> Multi-Batarang	<color=#F3CA26><size=6.5>[轻按]</size></color> 多重蝙蝠镖
+ui_radio_signal_type_ratradio	界面文字		Transmitter: Rat Radio	发射源：老鼠收音机
+hud_inputprompt_LabelText.DefaultBatarangToggle.RemoteBatUnlocked	按键提示		<color=#F3CA26><size=6.5>[HOLD]</size></color> Remote Batarang	<color=#F3CA26><size=6.5>[按住]</size></color> 遥控蝙蝠镖
+ui_radio_signal_type_station	界面文字		Transmitter: Radio Station	发射源：广播电台
+hud_inputprompt_LabelText.MultiBatarangToggle.RemoteBatUnlocked	按键提示		<color=#F3CA26><size=6.5>[TAP]</size></color> Default Mode <br><color=#F3CA26><size=6.5>[HOLD]</size></color> Remote Batarang	<color=#F3CA26><size=6.5>[轻按]</size></color> 默认模式 <br><color=#F3CA26><size=6.5>[按住]</size></color> 遥控蝙蝠镖
+ui_radiostation_Financial	界面文字		GCR Financial Radio	GCR财经广播
+hud_inputprompt_LabelText.MultiBatarangToggle.Default	按键提示		<color=#F3CA26><size=6.5>[TAP]</size></color> Default Mode	<color=#F3CA26><size=6.5>[轻按]</size></color> 默认模式
+ui_radiostation_GCPDDispatch	界面文字		GCPD Dispatch	GCPD调度中心
+hud_inputprompt_LabelText.RemoteBatarangToggle	按键提示		<color=#F3CA26><size=6.5>[TAP]</size></color> Default Mode	<color=#F3CA26><size=6.5>[轻按]</size></color> 默认模式
+ui_radiostation_GCRNews	界面文字		GCR News	GCR新闻
+hud_inputprompt_LabelText.RemoteBatarangControl	按键提示		Batarang Speed	蝙蝠镖速度
+ui_radiostation_GothamCityRadio	界面文字		Gotham City Radio	哥谭城市广播
+hud_inputprompt_ControllerText.GrapnelGun	按键提示		Tap - Grapple	轻按 - 抓钩
+ui_radiostation_GothamFM	界面文字		Gotham FM	哥谭调频
+hud_inputprompt_LabelText.DetonateExplosiveGel	按键提示		Detonate	引爆
+ui_radiostation_JackRyder	界面文字		Jack Ryder Radio	杰克·莱德电台
+hud_inputprompt_ControllerText.DetectiveMode	按键提示		Toggle Detective Vision	开关侦探模式
+ui_radiostation_no_signal	界面文字		No Signal	无信号
+ui_radiostation_ratradio	界面文字		Rat Radio	老鼠电台
+ui_radiostation_TygerComms	界面文字		Tyger Comms	TYGER通讯
+hud_inputprompt_ControllerText.Scan	按键提示		Hold - Scan	按住 - 扫描
+ui_radiostation_unknown_signal	界面文字		Unknown Signal	未知信号
+hud_inputprompt_LabelText.PunchInput	按键提示		Make a Fist	握拳
+ui_radiostation_VicSage	界面文字		Vic Sage Radio	维克·塞奇电台
+hud_inputprompt_ControllerText.Strike	按键提示		Make a Fist	握拳
+ui_radiotransmitter_no_signal	界面文字		Transmitter: None	发射源：无
+ui_radiotransmitter_unknown	界面文字		Transmitter: Unknown	发射源：未知
+ui_reticles_badtarget	界面文字		INVALID TARGET	无效目标
+ui_reticles_noammo	界面文字		NO AMMO	弹药耗尽
+ui_reticles_outofrange	界面文字		OUT OF RANGE	超出范围
+hud_inputprompt_LabelText.Capestun	按键提示		Cape Stun	披风击晕
+ui_reticles_reloading	界面文字		RELOADING	装填中
+ui_widget_bootup_syncingtobatcomputer	界面文字		SYNCING TO BATCOMPUTER . . .	正在与蝙蝠电脑同步……
+hud_inputprompt_LabelText.ThrowSand	按键提示		Throw Sand	撒沙
+ui_widget_bootup_syncsuccessful	界面文字		\\\ SYNC SUCCESSFUL ///	\\\ 同步成功 ///
+hud_inputprompt_LabelText.SpecialCombo	按键提示		Ready Special Combo	准备特殊技
+ui_widget_bootup_waynetechenterprises	界面文字		WAYNETECH ENTERPRISES	韦恩科技企业
+ui_widgets_calltoaction_menulink	界面文字		<sprite tint=1 name=Start> View {0}	<sprite tint=1 name=Start> 查看{0}
+hud_inputprompt_ControllerText.HeightCalibration	按键提示		Hold - Calibrate Height	按住 - 校准身高
+ui_widgets_cassette	界面文字		Cassette Tape	盒式磁带
+hud_inputprompt_LabelText.RecalibrateHeight	按键提示		Hold - Recalibrate Height	按住 - 重新校准身高
+ui_widgets_explosivegel_header	界面文字		Explosive Gel	爆炸凝胶
+hud_inputprompt_ControllerText.RecalibrateHeight	按键提示		Recalibrate Height	重新校准身高
+ui_widgets_hostilereport_countarmed	界面文字		Armed	持械
+hud_inputprompt_LabelText.EnterGrate	按键提示		Forward - Enter	前推 - 进入
+ui_widgets_hostilereport_counttotal_plural	界面文字		Hostiles Detected	检测到敌人
+hud_inputprompt_LabelText.ExitGrate	按键提示		Forward - Exit	前推 - 离开
+ui_widgets_hostilereport_counttotal_single	界面文字		Hostile Detected	检测到敌人
+ui_widgets_hostilereport_countunarmed	界面文字		Unarmed	徒手
+hud_inputprompt_LabelText.VoiceRecorder	按键提示		Play Recording	播放录音
+ui_widgets_hostiles	界面文字		Hostiles	敌人
+hud_inputprompt_LabelText.RatTrophy	按键提示		Destroy the Trophy	摧毁奖杯
+ui_widgets_manifesto	界面文字		Rat Manifesto	老鼠宣言
+hud_inputprompt_LabelText.Turn180	按键提示		Reverse - 180°	转身 - 180°
+ui_widgets_match	界面文字		Left Hip - Matches	左腰 - 火柴
+ui_widgets_molotov	界面文字		Right Hip - Molotov Cocktail	右腰 - 燃烧瓶
+hud_inputprompt_LabelText.SkipDialogue	按键提示		Hold - Skip	按住 - 跳过
+ui_widgets_poison	界面文字		Rat Poison	老鼠药
+hud_inputprompt_ControllerText.A	按键提示		A	A
+ui_widgets_readouts_condition	界面文字		Condition	状态
+hud_inputprompt_LabelText.ShockGlove	按键提示		Click - Activate Shock Gloves	按下 - 启动电击手套
+ui_widgets_readouts_condition_state_calm	界面文字		Calm	冷静
+hud_inputprompt_LabelText.PerchInteraction	按键提示		Up - Return\nDown - Drop	上推 - 返回\n下推 - 落下
+ui_widgets_readouts_condition_state_nervous	界面文字		Nervous	紧张
+ui_widgets_readouts_condition_state_terrified	界面文字		Terrified	惊恐
+hud_inputprompt_LabelText.Evade	按键提示		Click - Evade	按下 - 闪避
+ui_widgets_readouts_condition_state_unconscious	界面文字		Unconscious	昏迷
+hud_inputprompt_LabelText.ExplodeGel	按键提示		Explode Gel	引爆凝胶
+ui_widgets_readouts_unarmed	界面文字		Unarmed	徒手
+hud_inputprompt_LabelText.ExplodeMinecart	按键提示		Explode Minecart	引爆推车
+ui_widgets_ShopUI_Balance	界面文字		Balance: {0:0}	余额：{0:0}
+hud_inputprompt_LabelText.AutoRotateGrapnel	按键提示		Hold - Recenter	按住 - 重新居中
+ui_widgets_ShoUI_Price	界面文字		Price: {0:0}	价格：{0:0}
+hud_inputprompt_Grab	按键提示		Grab to Interact	抓取以互动
+ui_widgets_surveillance_waveform_audio_recording	界面文字		Audio Recording	录音
+hud_inputprompt_Click Forward - Run & Jump	按键提示		Click Forward - Run & Jump	按下并前推 - 奔跑和跳跃
+ui_widgets_surveillance_waveform_comms_link	界面文字		Comms Link	通讯连线
+hud_inputprompt_InputPrompt_EnterCart	按键提示		Forward - Enter Cart	前推 - 进入推车
+ui_widgets_surveillance_waveform_local_surveillance	界面文字		Local Surveillance	本地监听
+hud_inputprompt_InputPrompt_ExitCart	按键提示		Forward - Exit Cart	前推 - 离开推车
+ui_widgets_surveillance_waveform_range	界面文字		Range	范围
+hud_inputprompt_ControllerText.GrabBatarang	按键提示		Grab Batarang	抓取蝙蝠镖
+ui_widgets_surveillance_waveform_vhs	界面文字		VHS Tape	录像带
+hud_inputprompt_ControllerText.GrabExplosiveGelGun	按键提示		Grab Explosive Gel	抓取爆炸凝胶
+ui_widgets_unlocktoast_achievement	界面文字		Achievement Unlocked	已解锁成就
+hud_inputprompt_ControllerText.GrabDecoder	按键提示		Grab Decoder	抓取解码器
+ui_widgets_unlocktoast_characterbio	界面文字		Character Bio Unlocked	人物档案已解锁
+hud_inputprompt_LabelText.QuickSmokeBomb	按键提示		Drop Smoke Bomb	丢下烟雾弹
+ui_widgets_unlocktoast_collectable	界面文字		Collectable Acquired	已获得收集品
+hud_inputprompt_GrabCapeToGlide	按键提示		Grab Cape to Glide	抓住披风以滑翔
+ui_widgets_unlocktoast_levelup	界面文字		Level Up	升级
+hud_inputprompt_LabelTextSmokeBombCooldown	按键提示		Smoke Bomb Unavailable	烟雾弹不可用
+UIWidgets.ComboFailText.TooFast	界面文字		Too Fast	太快
+hud_inputprompt_LabelText.GlideKickTutorial	按键提示		Hold - Glide Kick	按住 - 滑翔踢
+UIWidgets.ComboFailText.WrongDirection	界面文字		Wrong Direction	方向错误
+hud_inputprompt_ControllerText.ViewMap	按键提示		View Map & Objectives	查看地图和目标
+UIWidgets.ComboFailText.WrongLocation	界面文字		Wrong Location	位置错误
+hud_inputprompt_GrabSmokeBomb	按键提示		Grab Smoke Bomb	抓取烟雾弹
+ui_disruptable_smg	界面文字		SMG	冲锋枪
+hud_inputprompt_LabelText.BatarangToggle	按键提示		Press - Toggle Multi\nHold - Toggle Sonic	按下 - 切换多重\n按住 - 切换音波
+ui_disruptor_out_of_ammo	界面文字		Out of Ammo	弹药耗尽
+hud_inputprompt_ControllerText.Collectible	按键提示		Trace the Sigil	描摹印记
+ui_widgets_readouts_armed	界面文字		Armed	持械
+hud_inputprompt_LabelText.HoldToRecenter	按键提示		Hold - Recenter	按住 - 重新居中
+ui_disruptor_target_detected	界面文字		{0} Detected	检测到{0}
+hud_inputprompt_LabelText.HoldToHang	按键提示		Hold - Hang	按住 - 倒挂
+ui_gadget_sonic_batarang_recharging	界面文字		Recharging	充能中
+Tutorial.Redirect	按键提示		<color=#DB8300>Redirect</color> over an enemy\nto attack from behind.	越过敌人<color=#DB8300>变向</color>，\n从背后攻击。
+ui_toast_language_pack_downloaded	界面文字		Language Downloaded	语言包已下载
+Stealth Recovery	按键提示		Swing Between Vantage Points	在制高点之间摆荡
+ui_widgets_readouts_condition_state_deceased	界面文字		Deceased	已死亡
+hud_inputprompt_ControllerText.IntuitionMode	按键提示		Toggle Focused Concentration	开关专注状态
+hud_inputprompt_LabelText.HoldToMantle	按键提示		Hold  - Mantle	按住 - 攀上
+InputPrompt.EndTheDay	按键提示		End the day	结束白天
+InputPrompt.EndTheNight	按键提示		End the night	结束夜晚
+hud_inputprompt_LabelText.BatarangToggleSonic	按键提示		Hold - Sonic	按住 - 音波
+hud_inputprompt_LabelText.BatarangToggleMulti	按键提示		Tap - Multi	轻按 - 多重
+hud_inputprompt_LabelText.BatarangToggleBoth	按键提示		Cycle Mode	切换模式
+InputPrompts.RemoveTheKnife	按键提示		Remove the Knife	拔出刀
+InputPrompts.RemoveCowl	按键提示		Remove Cowl	摘下头罩
+InputPrompt.InspectStation	按键提示		Inspect Station	检查工作台
+hud_inputprompt_LabelText.BatarangToggleBothOnCD	按键提示		Cycle Mode	切换模式
+hud_inputprompt_LabelText.BatarangToggleBothSonicOnCD	按键提示		Cycle Mode	切换模式
+hud_inputprompt_LabelText.BatarangToggleBothMultiOnCD	按键提示		Cycle Mode	切换模式
+hud_inputprompt_LabelText.BatarangToggleSonicOnCD	按键提示		<color=#919191>Hold - Sonic</color>	<color=#919191>按住 - 音波</color>
+hud_inputprompt_LabelText.BatarangToggleMultiOnCD	按键提示		<color=#919191>Tap - Multi</color>	<color=#919191>轻按 - 多重</color>
+InputPrompts.MantleIn	按键提示		Forward - Mantle In	前推 - 攀入
+InputPrompts.MantleOut	按键提示		Forward - Mantle Out	前推 - 攀出
+InputPrompts.PunchTheWall	按键提示		Punch the Wall	打穿墙壁
+hud_inputprompt_LabelText.Scan	按键提示		Scan	扫描
+InputPrompts.ReturnToHolster	按键提示		Return to Holster	放回枪套
+InputPrompts.ReturnToPocket	按键提示		Return to Pocket	放回口袋
+InputPrompts.GlideKick	按键提示		<color=#F3CA26>Hold - Glide Kick</color>	<color=#F3CA26>按住 - 滑翔踢</color>
+InputPrompts.RemoveEarpiece	按键提示		Remove Earpiece	取下耳机
+hud_inputprompt_LabelText.PerchInteractionReverse	按键提示		Up - Drop\nDown - Return	上推 - 落下\n下推 - 返回
+hud_inputprompt_labelText.BatarangUnavailable	按键提示		Batarang Unavailable	蝙蝠镖不可用
+hud_inputprompt_labelText.InsertSDCard	按键提示		Insert SD Card into Gauntlet	将SD卡插入臂铠
+hud_inputprompt_labelText.RemoveSDCard	按键提示		Remove SD Card from Gauntlet	从臂铠取出SD卡

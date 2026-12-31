@@ -1,0 +1,58 @@
+# 街头闲聊的排法。“随口说的”是几个囚犯各说一遍同一件事，按话题合在一起；步骤名前加 @ 的是对话
+= 前往法院途中 | 双面人的手下正在招募，猫女被押入法院。
+== 双面人的手下
+@街头招募: STREETS_A1_SZ1/CH1_p_2F_Recruit? STREETS_A1_SZ8/CH1_p_2F_Recruit?
+招募喊话: STREETS_A1_SZ1/CH1_p_2F_Recruit_Loop STREETS_A1_SZ8/CH1_p_2F_Recruit_Loop
+持扩音器喊话: ZONES/STREET_A_ROAD8_CH1_Megaphone_2F_leader*
+以拳击选拔: ZONES/STREET_A_ROAD8_CH1_Boxing_*
+训诫新人: ZONES/STREET_A_ROAD5_CH1_TF_thug_*
+@驻守法院外: STREETS_A1_SZ9/CH1_P_TF_court
+驻守法院外：单句: STREETS_A1_SZ9/CH1_P_TF_idles
+@看守日历人的牢房: STREETS_A1_SZ13/CH1_TF_CalMan
+抱怨寒冷: STREETS_A1_SZ13/CH1_TF_Idles
+== 营救杰克·莱德
+@囚犯逼问: STREETS_A1_SZ2/CH1_P_JR_Thug
+囚犯：单句: STREETS_A1_SZ2/CH1_P_JR_Thug_idles
+莱德呼救: STREETS_A1_SZ2/CH1_P_JR_help
+@被蝙蝠侠救出: STREETS_A1_SZ2/CH1_JR_CONV
+莱德: STREETS_A1_SZ2/CH1_JR_IDLES
+== 藏匿的政治犯
+@欧内斯特与大卫: STREETS_A1_SZ4/CH1_S_Hobo_conv
+欧内斯特与大卫：单句: STREETS_A1_SZ4/CH1_S_Hobo_idle
+@蝙蝠侠与欧内斯特: STREETS_A1_SZ4/CH1_S_Hobo_Bm_conv1
+蝙蝠侠离开后: STREETS_A1_SZ4/CH1_Hobo_BM_idles STREETS_A1_SZ4/CH1_post_BM
+@伊恩与同伴: STREETS_A1_SZ12/CH1_S_HB4and5_Conv
+@蝙蝠侠与伊恩: STREETS_A1_SZ12/CH1_S_HB4BM_Conv
+伊恩与同伴：单句: STREETS_A1_SZ12/CH1_S_HB4 STREETS_A1_SZ12/CH1_S_HB5
+@棚户区内: ZONES/STREET_A_ROAD3_CH1_HOBO_Chat_about_shantytown
+@蝙蝠侠询问棚户区居民: ZONES/STREET_A_ROAD3_CH1_BM_talk_to_hobo?
+棚户区居民：单句: ZONES/STREET_A_ROAD3_CH1_HB?_?dles
+== 其他囚犯
+@未投靠帮派者：谈及哈莉: STREETS_A1_SZ7/CH1_S_OC_talkaboutHQ
+@企鹅人的手下：驻守GCPD外: ZONES/STREET_B_ROAD3_CH1_Peng_thug_outside_GCPD
+== 蝙蝠侠自语
+无法进入法院: STREETS_A1/CH1_BM_CourtLocked
+提议潜行通过: STREETS_A1/CH1_BM_Sneak
+= 随口之言 | 由数名囚犯分别录制，每句独立。
+== 不限说话人
+质疑此地状况: CHAR_GENTHUG0?/ALL_Bucket_*_CH1_GEN_CH1
+集中关押全城疯人: CHAR_GENTHUG0?/ALL_Bucket_*_CH1_GEN_CH1_2
+雨果·斯特兰奇其人: CHAR_GENTHUG0?/ALL_Bucket_*_CH1_GEN_CH1_3
+阿卡姆之城其地: CHAR_GENTHUG0?/ALL_Bucket_*_CH1_GEN_CH1_4
+质疑夏普市长授权斯特兰奇: CHAR_GENTHUG0?/ALL_Bucket_*_CH1_GEN_CH1_5
+布鲁斯·韦恩入狱: CHAR_GENTHUG0?/ALL_Bucket_*_CH1_GEN_CH1_6
+== 未投靠帮派者
+绝望之言: CHAR_GENTHUG0?/OUTCAST_Bucket_*_CH1_OC_01
+投靠小丑或双面人: CHAR_GENTHUG0?/OUTCAST_Bucket_*_CH1_OC_01_2
+质疑此地有无正常人: CHAR_GENTHUG0?/OUTCAST_Bucket_*_CH1_OC_01_3
+疑惑韦恩为何入狱: CHAR_GENTHUG0?/OUTCAST_Bucket_*_CH1_OC_01_4
+沦落至此的缘由: CHAR_GENTHUG0?/OUTCAST_Bucket_*_CH1_OC_01_5
+认为疯人院更好: CHAR_GENTHUG0?/OUTCAST_Bucket_*_CH1_OC_01_6
+抱怨寒冷: CHAR_GENTHUG0?/OUTCAST_Bucket_*_CH1_OC_01_7
+斯特兰奇意欲灭口: CHAR_GENTHUG0?/OUTCAST_Bucket_*_CH1_OC_01_8
+质疑此地的建造者: CHAR_GENTHUG0?/OUTCAST_Bucket_*_CH1_OC_01_9
+== 双面人的手下
+宣称全城归双面人: CHAR_GENTHUG0?/TWOFACE_Bucket_*_CH1_TF_01
+劝小丑的手下醒悟: CHAR_GENTHUG0?/TWOFACE_Bucket_*_CH1_TF_01_2
+小丑势力衰落: CHAR_GENTHUG0?/TWOFACE_Bucket_*_CH1_TF_01_3
+双面人肃清内部: CHAR_GENTHUG0?/TWOFACE_Bucket_*_CH1_TF_01_4

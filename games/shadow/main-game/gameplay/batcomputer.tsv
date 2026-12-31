@@ -1,0 +1,92 @@
+id	scene	speaker	en	zh
+inworldtext_tyger_boltoncomputer_locked	场景中的屏幕		LOCKED	已锁定
+ui_quizprompt_ACEChemicalPlant	推理问答		ACE Chemical Plant	ACE化工厂
+button_next_slide	蝙蝠电脑		NEXT	下一页
+inworldtext_tyger_boltoncomputer_transferring	场景中的屏幕		TRANSFERRING DATA...	正在传输数据……
+ui_quizprompt_GCPDHeadquarters	推理问答		GCPD Headquarters	GCPD总部
+button_end_slide	蝙蝠电脑		END	结束
+inworldtext_tyger_boltoncomputer_transfercomplete	场景中的屏幕		TRANSFER COMPLETE.	传输完成。
+ui_quizprompt_MonarchTheater	推理问答		Monarch Theatre	君主剧院
+button_repeat_slide	蝙蝠电脑		REPLAY	重播
+inworldtext_biometricscanner_idrequired	场景中的屏幕		SECURITY I.D. SCAN REQUIRED	需要扫描安保身份
+ui_quizprompt_PsychiatricPersonnel	推理问答		Psychiatric Personnel	精神科人员
+cagematch_schedule_title	蝙蝠电脑		BLACKGATE CAGEMATCH SCHEDULE	黑门监狱铁笼赛赛程
+inworldtext_biometricscanner_analyzing	场景中的屏幕		ANALYZING FOR MATCH . . .	正在比对……
+ui_quizprompt_FalconeMembers	推理问答		Falcone's Crew	法尔科内的手下
+cagematch_fighters	蝙蝠电脑		FIGHTERS	选手
+inworldtext_biometricscanner_matchconfirmed	场景中的屏幕		I.D. MATCH CONFIRMED	身份匹配成功
+ui_quizprompt_TYGERPersonnel	推理问答		TYGER Personnel	TYGER人员
+cagematch_fightername_1	蝙蝠电脑		WESKER	韦斯克
+m06_02_gettotheroof_decal_countdown	场景中的屏幕		COUNT DOWN!	倒数！
+ui_quizprompt_Library	推理问答		Library	图书室
+cagematch_fightername_2	蝙蝠电脑		TURNER	特纳
+m07_02_searchtheapartment_safe_code	场景中的屏幕		CODE: 4118	密码：4118
+ui_quizprompt_commissary	推理问答		Commissary	小卖部
+cagematch_fightername_3	蝙蝠电脑		YAMASHIRO	山城
+inworldtext_biometricscanner_placehandonscreen	场景中的屏幕		PLACE HAND ON SCREEN	请将手放在屏幕上
+ui_quizprompt_showers	推理问答		Showers	淋浴间
+cagematch_fightername_4	蝙蝠电脑		ACCARDO	阿卡多
+inworldtext_biometricscanner_accessgranted	场景中的屏幕		\\\ ACCESS GRANTED ///	\\\ 准许进入 ///
+ui_quizprompt_dr_quinzel_research	推理问答		Dr. Quinzel's Research	奎泽尔医生的研究
+cagematch_fightername_5	蝙蝠电脑		SIMS	西姆斯
+inworldtext_biometricscanner_verifyingid	场景中的屏幕		VERIFYING IDENTIFICATION . . .	正在验证身份……
+ui_quizprompt_tyger_database	推理问答		Tyger Database	TYGER数据库
+cagematch_fightername_6	蝙蝠电脑		LIL PUNCHY	小拳头
+inworldtext_decoderpanel_accessgranted	场景中的屏幕		ACCESS GRANTED	准许进入
+ui_quizprompt_project_umbra	推理问答		Project Umbra	暗影计划
+cagematch_fightername_7	蝙蝠电脑		MALONE	马龙
+inworldtext_decoderpanel_systemlocked	场景中的屏幕		SYSTEM LOCKED	系统已锁定
+ui_quizprompt_header_WhereDidShrikeGo	推理问答		Where did Shrike go?	伯劳鸟去了哪里？
+cagematch_fightername_8	蝙蝠电脑		BIRD	伯德
+inworldtext_decoderpanel_decrypting	场景中的屏幕		DECRYPTING...	正在解密……
+cagematch_fightername_9	蝙蝠电脑		LEBLANC	勒布朗
+ui_quizprompt_header_WhoAttackedFalcone	推理问答		Who Attacked Falcone?	是谁袭击了法尔科内？
+cagematch_fightername_10	蝙蝠电脑		WALKER	沃克
+ui_quizprompt_header_CraneLabInvestigation	推理问答		How can I use this information to track Dr. Crane?	我该如何利用这些信息追踪克莱恩医生？
+cagematch_date	蝙蝠电脑		DATE	日期
+ui_quizprompt_header_WhereWasOtis	推理问答		Where was Otis?	奥蒂斯当时在哪里？
+cagematch_time	蝙蝠电脑		TIME	时间
+ui_quizprompt_header_CranesOffice	推理问答		PERFORM TARGETED SEARCH	执行定向搜索
+local_news	蝙蝠电脑		LOCAL NEWS	本地新闻
+local_news_clip	蝙蝠电脑		LOCAL NEWS CLIPPING	本地新闻剪报
+pharm_brochure	蝙蝠电脑		PHARMACEUTICAL BROCHURE	药品宣传册
+incoming_call	蝙蝠电脑		INCOMING CALL: ALFRED	来电：阿尔弗雷德
+call_barbara	蝙蝠电脑		CALL BARBARA	呼叫芭芭拉
+dossier_Otis	蝙蝠电脑		DOSSIER: FLANNEGAN OTIS	档案：奥蒂斯·弗兰尼根
+use_card_reader	蝙蝠电脑		USE CARD READER	使用读卡器
+incoming_call_barbra	蝙蝠电脑		INCOMING CALL: BARBARA	来电：芭芭拉
+analyzing_data	蝙蝠电脑		ANALYZING DRIVE	正在分析存储卡
+decrypted_data	蝙蝠电脑		DRIVE DECRYPTED	存储卡已解密
+unknown_doc	蝙蝠电脑		UNKNOWN\nDOCUMENT	未知\n文档
+drive_contents	蝙蝠电脑		DRIVE CONTENTS:	存储卡内容：
+unknown_video	蝙蝠电脑		UNKNOWN\nVIDEO	未知\n视频
+unknown_audio	蝙蝠电脑		UNKNOWN\nAUDIO	未知\n音频
+select_file	蝙蝠电脑		SELECT FILE TO VIEW CONTENTS...	选择文件以查看内容……
+dossier_crane	蝙蝠电脑		DOSSIER: CRANE JONATHAN	档案：乔纳森·克莱恩
+dossier_Quinn	蝙蝠电脑		DOSSIER: QUINZEL HARLEEN	档案：哈琳·奎泽尔
+tyger_pr	蝙蝠电脑		TYGER PR	TYGER公关部
+dossier_flannegan	蝙蝠电脑		DOSSIER: FLANNEGAN, OTIS	档案：奥蒂斯·弗兰尼根
+height	蝙蝠电脑		HEIGHT:	身高：
+weight	蝙蝠电脑		WEIGHT:	体重：
+eye_color	蝙蝠电脑		EYE COLOR:	瞳色：
+brown	蝙蝠电脑		BROWN	棕色
+alias	蝙蝠电脑		ALIAS:	别名：
+criminal_activities	蝙蝠电脑		CRIMINAL ACTIVITIES:	犯罪活动：
+criminal_activity_1	蝙蝠电脑		FORMER EMPLOYEE OF GOTHAM CITY DEPT. OF SANITATION	曾受雇于哥谭市环卫局
+criminal_activity_2	蝙蝠电脑		BELIEVES RATS TO BE SENTIENT CREATURES SUPERIOR TO HUMAN BEINGS	认为老鼠是有智慧，比人类更优越的生物
+criminal_activity_3	蝙蝠电脑		USES CHEMICAL, SONIC, AND ELECTRONIC MEANS TO CONTROL AND WEAPONIZE RATS	利用化学，声波和电子手段控制老鼠，并将其作为武器
+criminal_activity_4	蝙蝠电脑		CURRENTLY INCARCERATED IN BLACKGATE PRISON ON CHARGES OF MURDER, ATTEMPTED MURDER, AGGRAVATED BATTERY, ETC.	因谋杀，谋杀未遂，严重殴击等罪名，现关押于黑门监狱
+criminal_activity_5	蝙蝠电脑		KNOWN CRIMINAL ASSOCIATES: BLACK MASK, JOKER (SEE FILE #AO20131025), GOTHAM CITY RAT CULT	已知犯罪同伙：黑面具，小丑（见档案#AO20131025），哥谭市老鼠教团
+criminal_activity_6	蝙蝠电脑		HIGHLY DELUSIONAL AND DANGEROUS, EXPERT KNOWLEDGE OF POISON, POTENTIALLY RADICALIZED	有严重妄想，极度危险，精通毒物，可能已被极端化
+warning	蝙蝠电脑		WARNING	警告
+point_of_no_return	蝙蝠电脑		ADVANCING TO THE POINT OF NO RETURN	即将进入无法回头的阶段
+ratcatcher	蝙蝠电脑		RATCATCHER	捕鼠人
+Incoming_call_oracle	蝙蝠电脑		INCOMING CALL: ORACLE	来电：神谕
+name_oracle	蝙蝠电脑		ORACLE	神谕
+name_alfred	蝙蝠电脑		ALFRED	阿尔弗雷德
+name_bolton	蝙蝠电脑		BOLTON	博尔顿
+name_barbara	蝙蝠电脑		BARBARA	芭芭拉
+call_oracle	蝙蝠电脑		CALL ORACLE	呼叫神谕
+name_harvey	蝙蝠电脑		HARVEY	哈维
+dossier_dob	蝙蝠电脑		DOB:	出生日期：
+batcomputer_postgame_warning	蝙蝠电脑		Welcome back to the world of Arkham Shadow. You can now explore the world of Blackgate Prison as Batman, or place your hand on the scanner to replay the ending.	欢迎回到“阿卡姆之影”的世界。现在你可以作为蝙蝠侠探索黑门监狱，也可以把手放在扫描仪上，重温结局。

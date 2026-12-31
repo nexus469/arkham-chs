@@ -1,0 +1,249 @@
+# 潜行时民兵喊话页的排法。= 大类 | 说明；== 场合；下面一行一步：步骤名: 场景名（* 通配，去掉 cut 的开头），步骤名可空
+# 场景名前加 < 表示那一段的编号是倒的，照倒序排（对着英文逐段核过）。每个场景都要排到，排不到会报错
+cut pred_p1_
+= 整段对话 | 多人对答，每一小段为一次对话，按顺序阅读；各段之间不连续，游戏随机播放一段。说话人均标为“民兵”，数据中无法区分。
+== ACE化工厂：守卫厂房
+蝙蝠侠出现前: nerv_group_conv_ch02_ace_a1_pre_bat_*
+发现蝙蝠侠之后: nerv_group_conv_ch02_ace_a1_seen_bat_*
+发现同伴倒下: mandown_pt7_conv_ch2_ace_a1_*
+即将全灭时: nerv_group_conv_ch02_ace_a1_bat_beaten_*
+== ACE化工厂：装运反应剂
+蝙蝠侠出现前: nerv_group_conv_ch02_ace_a4_pre_bat_*
+发现蝙蝠侠之后: nerv_group_conv_ch02_ace_a4_seen_bat_*
+即将全灭时: nerv_group_conv_ch02_ace_a4_bat_beaten_*
+== 钟楼：绑架芭芭拉
+蝙蝠侠出现前: nerv_group_conv_ch03_clocktower_pre_bat_*
+发现蝙蝠侠之后: nerv_group_conv_ch03_clocktower_seen_bat_*
+发现同伴倒下: mandown_pt7_conv_ch3_clocktower_*
+即将全灭时: nerv_group_conv_ch03_clocktower_bat_beaten_*
+== 交通枢纽：守卫桥梁
+蝙蝠侠出现前: <nerv_group_conv_ch03_transport_hub_pre_bat_conv_1 <nerv_group_conv_ch03_transport_hub_pre_bat_conv_2 nerv_group_conv_ch03_transport_hub_pre_bat_conv_3 <nerv_group_conv_ch03_transport_hub_pre_bat_conv_4 <nerv_group_conv_ch03_transport_hub_pre_bat_conv_5
+发现蝙蝠侠之后: <nerv_group_conv_ch03_transport_hub_seen_bat_conv_1 nerv_group_conv_ch03_transport_hub_seen_bat_conv_2 <nerv_group_conv_ch03_transport_hub_seen_bat_conv_3 <nerv_group_conv_ch03_transport_hub_seen_bat_conv_4 <nerv_group_conv_ch03_transport_hub_seen_bat_conv_5
+即将全灭时: <nerv_group_conv_ch03_transport_hub_bat_beaten_conv_1 <nerv_group_conv_ch03_transport_hub_bat_beaten_conv_2 nerv_group_conv_ch03_transport_hub_bat_beaten_conv_3 <nerv_group_conv_ch03_transport_hub_bat_beaten_conv_4 <nerv_group_conv_ch03_transport_hub_bat_beaten_conv_5
+== 斯塔格飞艇：搜查云爆情报
+蝙蝠侠出现前: nerv_group_conv_ch04_stagg_a1_pre_bat_conv_*
+发现蝙蝠侠之后: nerv_group_conv_ch04_stagg_a1_seen_bat_mission_*
+发现蝙蝠侠之后，无人机尚存: nerv_group_conv_ch04_stagg_a1_seen_bat_drone_on_*
+发现蝙蝠侠之后，无人机已毁: nerv_group_conv_ch04_stagg_a1_seen_bat_drone_off_*
+发现同伴倒下: mandown_pt7_conv_ch4_stagg_a1_*
+即将全灭时: nerv_group_conv_ch04_stagg_a1_bat_beaten_*
+== 斯塔格飞艇：为云爆充能
+蝙蝠侠出现前: nerv_group_conv_ch04_stagg_a2_pre_bat_conv_*
+发现蝙蝠侠之后: nerv_group_conv_ch04_stagg_a2_seen_bat_*
+即将全灭时: nerv_group_conv_ch04_stagg_a2_bat_beaten_*
+== 重返斯塔格飞艇：搜寻斯塔格
+蝙蝠侠出现前: nerv_group_conv_ch07_stagg_pre_bat_*
+发现蝙蝠侠之后: nerv_group_conv_ch07_stagg_seen_bat_*
+发现同伴倒下: mandown_pt7_conv_ch7_stagg_*
+即将全灭时: nerv_group_conv_ch07_stagg_bat_beaten_*
+== 阿卡姆骑士总部
+发现蝙蝠侠之后: nerv_group_conv_ch08_hideout_seen_bat*
+即将全灭时: nerv_group_conv_ch08_hideout_bat_beaten_*
+== 重返钟楼：骑士已离开
+发现蝙蝠侠之后: nerv_group_conv_ch09_clocktower_seen_bat_*
+即将全灭时: nerv_group_conv_ch09_clocktower_bat_beaten_*
+== 身着隐形战衣
+发现蝙蝠侠之后: nerv_group_conv_stealthsuit_seen_bat_conv_*
+即将全灭时: nerv_group_conv_stealthsuit_bat_beat_*
+== 不限地点
+两人一组搜查房间: nerv_buddy_gen_conv_checkroom*
+两人一组，萌生退意: nerv_buddy_gen_conv_giveup_*
+两人一组，陷入慌乱: nerv_buddy_gen_conv_panic_*
+迎面相撞: nerv_bump_conv*
+发现首名同伴倒下: mandown_pt7_conv_gen_first mandown_pt7_conv_gen_vic1_first_bm_* mandown_pt7_conv_gen_post_bat_vic1
+发现更多同伴倒下: mandown_pt7_conv_gen_* mandown_pre_terror_seen_conv_*
+落单者: nerv_group_lone?
+骑士点名: missingthug_one
+听见打斗声: react_play_hear_takedown_loud
+被无人机锁定: react_play_drone_redscan_thugworried_*
+= 连续喊话 | 多人对答，每一步各有数种说法，游戏随机选取一句，组合为一次对话。
+== 发现有人倒下
+发现有人异常: mandown_pt2_see_md mandown_solodiscover
+呼叫同伴: mandown_pt1_* mandown_pt3_*
+询问位置: mandown_pt4_*
+医疗兵赶来: mandown_pt6_*
+医疗兵要求让开与掩护: mandown_pt7_med_*
+医疗兵检查: mandown_pt8_* mandown_pt8a_*
+无法救治，散开: mandown_pt9_* mandown_discoverandignore
+== 查看先前倒下者
+有人提议查看: mandown_prev_seen_announce_*
+旁人同意: mandown_prev_seen_reply_*
+== 点名确认
+头目询问: nerv_group_gen1_intro nerv_group_loc_intro
+各人回答: nerv_group_gen1_fill
+头目总结: nerv_group_gen1_outro nerv_group_loc_outro
+== 点名确认（情绪不安）
+头目询问: nerv_group_uneasy_intro
+各人回答: nerv_group_uneasy_fill*
+头目总结: nerv_group_uneasy_outro
+== 仅剩两人时相互确认
+询问: nerv_group_checkin_final_two_intro
+回答: nerv_group_checkin_final_two_fill
+总结: nerv_group_checkin_final_two_outro
+== 被蝙蝠镖击中或听见异响
+被击中者: react_batarang_pt1_impact_thug react_batarang_pt1_impact_close react_batarang_pt1_impact_gen
+远处同伴: react_batarang_pt1_impact_far
+旁人询问: react_batarang_pt1_impact_local_see_impact react_batarang_pt1_impact_witness_group_q*
+有人回答: react_batarang_pt1_impact_witness_group_a* react_batarang_pt2_b_*
+追问: react_batarang_pt2_c_local_conv_a
+回答: react_batarang_pt2_c_local_conv_b
+仍不相信: react_batarang_pt2_d_local_conv_a
+承认: react_batarang_pt2_d_local_conv_b
+未发现目标: react_batarang_pt3_a_*
+此次发现: react_batarang_pt3_b_local_conv_a
+“早有预料”: react_batarang_pt3_b_local_conv_b
+== 上级下令两人一组
+收到命令: react_rh_order_received
+答应: react_rh_order_reply
+转告他人: react_rh_buddy_loud
+= 单句喊话 | 每句独立，游戏在对应场合随机播放一句，相邻各句不构成对话。
+== 发现蝙蝠侠
+首次发现: react_play_see_bm_first
+再次发现: react_play_see_bm_2nd_loud
+发现罗宾: react_play_see_robin
+位于地板格栅内: react_play_see_bm_grate react_play_see_bm_grate_react react_play_seevententry
+悄然接近背后: react_play_sneak_behind
+== 追击
+追赶: react_play_startchase react_play_startchase_lone react_play_see_bm_chase react_play_handoveratguardperim
+无人掌握其位置: react_play_startchase_nosighting react_play_see_bm_chase_nosighting
+其使用抓钩离开: react_play_seegrapple*
+其跳下: react_play_jumpeddown react_play_seedrop_flipgrate
+追出防区即停止: react_play_stopatguardperim* react_play_guardperim_uplink_handover react_play_guardperim_uplink_stopperim
+== 失去目标
+刚失去目标: react_play_lostplayer react_play_lostplayer_terrified
+失去目标后分派任务: react_play_lostplayer_orders_*
+自制高点逃离: react_play_playervantageescape*
+骑士下令查看: missingthug_thugatlocation
+守住该区域: react_play_finishguardperim* react_play_guardperim_*_finishperim
+== 烟雾
+发现烟雾: react_play_smoke_post react_play_smokeend_dismiss
+借烟雾逃离: react_play_smokeend_escape*
+灭火器: react_play_smokeend_extinguisher_*
+== 发现异动，未能看清
+听见异响: react_play_hear_unknown react_play_noisy_takedown react_play_saw_unknown
+地板下方有异动: react_play_see_unk_grate react_play_gratewatch_start
+确认无异常: react_play_see_unk_grate_dismiss react_play_gratewatch_finish
+== 反复受到蝙蝠镖干扰
+有物体落在附近: react_batarang_pt0_impact_initial react_batarang_pt0_impact_repeat react_batarang_pt0_impact_search
+不予理会: react_batarang_pt0_impact_dismiss* react_batarang_minigun_dismiss
+反复发生，愈发慌乱: react_batarang_repeat_*
+识破陷阱: react_play_vs_trap_overuse
+== 再有人倒下
+再有一人倒下: mandown_pre_terror_seen_solo_*
+多人倒地: mandown_pile_up*
+转管机枪手发现: mandown_minigunnerdiscovercas
+发现倒地者: mandown_rh_local_confirm_casualty
+放下被倒吊者: mandown_manup*
+== 苏醒之后
+判断为蝙蝠侠所为: mandown_pt10_recover_batman mandown_pt10_recover_gen
+推测倒下原因: mandown_pt10_recover_*
+== 愈发恐惧
+濒临崩溃: nerv_group_terrified
+仅剩一人: terror_laststand_loud_in terror_laststand_loud_a terror_laststand_loud_b terror_laststand_loud_c
+迁怒无人机: terror_crash_drone nerv_crash_drone
+目标已离开: nerv_litepredcalm
+== 互相提醒
+提醒保持队形: nerv_remind_tactics_loud_buddy
+检查格栅、平台与脆弱墙体: nerv_remind_tactics_loud_*
+== 商讨对策
+检查格栅: nerv_adaptive_ai_grate
+检查平台边缘: nerv_adaptive_ai_ledge*
+摧毁制高点: nerv_adaptive_ai_vantage_point
+布设地雷与哨戒炮: nerv_adaptive_ai_mine nerv_adaptive_ai_sentry_gun react_env_placemine
+投掷手榴弹: react_play_grenade_*
+== 热成像与扫描
+以热成像检查高处: react_env_thermal_start react_env_thermal_fail
+收到信号: react_play_surv_scan_signal_*
+锁定目标: react_play_surv_scan_lock_loud react_play_surv_scan_lock_returns_loud
+扫描到目标位置: react_play_surv_scan_ident_*
+信号中断与误报: react_play_surv_scan_lost_sig_loud react_play_surv_scan_lock_return_lost react_play_surv_scan_lock_false_*
+== 无人机
+发现目标: react_play_hear_droneattackplayer
+发现有人倒下: minidrone_foundmandown
+出故障: minidrone_disrupted minidrone_shockedthugs_* react_play_drone_redscan_controllerworried
+开始攻击友军: minidrone_drone_targeted
+被击毁: minidrone_exploded react_play_drone_destroyed react_play_drone_crashed*
+恢复: minidrone_disruption_finished
+== 装备与环境异常
+枪械卡壳: react_play_gunjam react_play_disruptdmd_explode react_play_unjam_minigun
+枪械修复: react_play_minigun_fixed
+干扰器啸叫: react_play_disruptjammer_*
+修理装备: react_env_fix_*
+地雷与哨戒炮: react_play_mine_* react_env_minedisabled react_env_sentry_gun_broken
+炸药: react_play_goomine_found react_env_explo_gel* react_play_explosivepileexplode*
+墙体、地板与天花板被破坏: react_env_missing_wall react_env_missing_floor react_env_missing_ceiling react_env_walldown_*
+格栅被移除: react_env_missing_grate react_env_missing_grate_gren react_env_buddy_grenade_grate_conv
+险些被砸中: react_env_nearmiss*
+水体带电: react_env_water_generator
+植物: react_env_plant_attack react_play_saw_plant_eat_thug react_env_bombivyplant_seen
+被冻住: react_play_freezegren_*
+被困室内: lockedin_* react_env_locked_in_container_response
+警报或机器突然响起: nerv_startle_react_obj_*
+== 特定地点
+ACE化工厂：装运反应剂: nerv_group_conv_ch02_ace_a4_chem_loaded
+斯塔格飞艇：搜查情报: nerv_group_conv_ch04_stagg_a1_pre_bat_idles
+斯塔格飞艇：搬运电池: nerv_group_conv_ch04_stagg_a2_pre_bat_one_shots
+站岗时的随口之言: nerv_group_conv_ch04_stagg_a2_pre_bat_one_shots_generic
+斯塔格飞艇：搜寻斯塔格: special_search_stagg
+骑士总部：撤退: nerv_group_conv_ch08_hideout_dug_in_fall_back special_hideout_fall_back
+骑士总部：停火: special_hideout_hold_fire react_play_holdfireforboss
+身份公开之后: nerv_group_conv_ch10_one_shots
+身着隐形战衣: nerv_group_conv_stealthsuit_seen_bat_one_shots
+集装箱场: pred_room_containeryard
+躲避蝙蝠车: react_play_hidefrombatmobile_*
+== 听见“骑士”下令（可能为蝙蝠侠冒充）
+答应: voicesynth_acknowledge_order voicesynth_ak_returns
+检查后无异常: voicesynth_all_clear
+前往指定地点查看: special_vs_cache_reply
+识破: pred_mil_vs
+== 获胜
+蝙蝠侠死亡: react_play_playerdead
+== 罗宾
+与蝙蝠侠协同: pred_robin_*
+= 位置报告 | 按地点录制的短句，每句独立。
+== 报告倒地者位置（高声）
+不限地点: mandown_pt5_loud_give_loc_gen
+ACE化工厂: mandown_pt5_loud_give_loc_ace_*
+植物园: mandown_pt5_loud_give_loc_botanical_gardens
+钟楼: mandown_pt5_loud_give_loc_clocktower
+瞭望塔: mandown_pt5_loud_give_loc_watchtower
+集装箱场: mandown_pt5_loud_give_loc_container_yard
+潘尼萨制片厂: mandown_pt5_loud_give_loc_film*
+斯塔格飞艇: mandown_pt5_loud_give_loc_stagg*
+骑士总部: mandown_pt5_loud_give_loc_hideout*
+其他地点: mandown_pt5_loud_give_loc_*
+== 报告倒地者位置（平常语气）
+不限地点: mandown_pt5_plain_give_loc_gen
+ACE化工厂: mandown_pt5_plain_give_loc_ace_*
+植物园: mandown_pt5_plain_give_loc_botanical*
+钟楼: mandown_pt5_plain_give_loc_clocktower
+瞭望塔: mandown_pt5_plain_give_loc_watchtower
+集装箱场: mandown_pt5_plain_give_loc_container_yard
+潘尼萨制片厂: mandown_pt5_plain_give_loc_film*
+斯塔格飞艇: mandown_pt5_plain_give_loc_stagg*
+骑士总部: mandown_pt5_plain_give_loc_hideout*
+其他地点: mandown_pt5_plain_give_loc_*
+== 点名时报告区域安全
+不限地点: nerv_group_loc_fill_gen
+ACE化工厂: nerv_group_loc_fill_ace_*
+植物园: nerv_group_loc_fill_botanical*
+钟楼: nerv_group_loc_fill_clocktower
+瞭望塔: nerv_group_loc_fill_watchtower
+集装箱场: nerv_group_loc_fill_container_yard
+潘尼萨制片厂: nerv_group_loc_fill_film_*
+斯塔格飞艇: nerv_group_loc_fill_stagg*
+骑士总部: nerv_group_loc_fill_hideout*
+其他地点: nerv_group_loc_fill_*
+== 报告蝙蝠侠位置
+ACE化工厂: react_play_loc_ace_*
+植物园: react_play_loc_botanical*
+钟楼: react_play_loc_clocktower
+瞭望塔: react_play_loc_watchtower
+集装箱场: react_play_loc_container_yard
+潘尼萨制片厂: react_play_loc_film*
+斯塔格飞艇: react_play_loc_stagg*
+骑士总部: react_play_loc_hideout*
+其他地点: react_play_loc_*
+== 无人机报告蝙蝠侠位置
+餐厅与阳台一带: react_play_drone_found_player_ext
+斯塔格飞艇: react_play_drone_found_player_stagg_a1

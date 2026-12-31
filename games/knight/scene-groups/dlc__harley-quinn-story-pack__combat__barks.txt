@@ -1,0 +1,144 @@
+# 哈莉 DLC 喊话页的排法。写法见同目录的民兵那份。布鲁德海文的警察有三个声音，同一场合的合在一起
+cut dlc_hq_barks_
+= 整段对话 | 两人对答，每一小段为一次对话，按顺序阅读；各段之间不连续，多在清除某处全部警察之后、哈莉空闲时播放。
+== 哈莉与企鹅人
+开场：企鹅人出价雇佣她（五段依次加价）: char_hq_idlepenguinharleystartup_convo_*
+开场教学: char_hq_idlezeroleftpenguinconvo_tutorial*
+车库: char_hq_idlezeroleftpenguinconvo_garage*
+大厅: char_hq_idlezeroleftpenguinconvo_lobby*
+控制室: char_hq_idlezeroleftpenguinconvo_controlroom*
+地下室: char_hq_idlezeroleftpenguinconvo_basement*
+== 哈莉与哈琳（她脑海中过去的自己）
+开场教学: char_hq_idlezeroleftpsychosisconvo_tutorial*
+车库: char_hq_idlezeroleftpsychosisconvo_garage*
+控制室: char_hq_idlezeroleftpsychosisconvo_controlroom*
+电梯: char_hq_idlezeroleftpsychosisconvo_elevator*
+地下室: char_hq_idlezeroleftpsychosisconvo_basement*
+= 哈莉的台词 | 每句独立，游戏在对应场合随机播放一句。
+== 空闲时
+全员击倒: char_hq_idlezeroleft
+剩余两人: char_hq_idletwoleft
+哈琳开口即被打断: char_hq_idlezeroleftpsychosisharleen
+命哈琳闭嘴: char_hq_idlezeroleftpsychosis
+隐藏时: char_hq_hidden
+== 格斗
+出招: char_hq_attack
+反击: char_hq_counter
+被抓住: char_hq_grabbed
+击倒一人: char_hq_takedown
+以球棒终结: char_hq_batfinisher
+狂暴开始: char_hq_mayhemintro
+狂暴中击倒: char_hq_mayhemtakedown
+狂暴结束: char_hq_mayhemoutro
+== 玩偶盒炸弹
+放在地上: char_hq_placejackbox
+放在墙上: char_hq_placejackboxwall
+目视警察走近: char_hq_copapproachjackbox
+引爆: char_hq_jackboxexplode
+= 对战夜翼 | 每句独立，游戏在对应场合随机播放一句。
+== 哈莉与夜翼
+哈莉: bossbarks_hq_gen
+哈莉以球棒终结: char_hq_batfinishernightwing
+夜翼: bossbarks_nightwing_gen
+= 警察：潜行时 | 每句独立，游戏在对应场合随机播放一句，相邻各句不构成对话。
+== 空闲时的自言自语
+哈莉出现前: pred_bpo?_idle_hq_nospotted
+已经有人倒下: pred_bpo?_nerv_idle_done_mandown
+落单者: pred_bpo?_nerv_group_lone
+仅剩一人: pred_bpo?_taunt_lastman
+== 发现哈莉
+发现目标: pred_bpo?_react_play_see_hq_loud
+再次发现: pred_bpo?_react_play_see_hq_2nd_loud
+位于地板格栅内: pred_bpo?_react_play_see_hq_grate
+交战开始: pred_bpo?_attack
+悄然接近背后: pred_bpo?_react_play_sneak_behind
+== 玩偶盒炸弹
+前往查看: pred_bpo?_jackinthebox_investigate
+起疑心: pred_bpo?_jackinthebox_worried
+开枪击毁: pred_bpo?_jackinthebox_shoot
+== 哈莉狂暴
+发现她外形变化: pred_bpo?_see_mayhem_transition
+惊慌失措: pred_bpo?_see_mayhem_panic
+== 追击
+追赶: pred_bpo?_react_play_startchase pred_bpo?_react_play_startchase_lone pred_bpo?_react_play_see_hq_chase pred_bpo?_react_play_handoveratguardperim
+无人掌握其位置: pred_bpo?_react_play_startchase_nosighting
+其使用抓钩离开: pred_bpo?_react_play_seegrapple*
+追至门口停止: pred_bpo?_react_play_stopatguardperim_door
+== 失去目标
+自制高点逃离: pred_bpo?_react_play_playervantageescape
+守住该区域: pred_bpo?_react_play_finishguardperim_*
+搜索: pred_bpo?_taunt_search_harley
+目标已离开: pred_bpo?_nerv_litepredcalm
+== 笑气
+发现笑气: pred_bpo?_react_play_smoke_post pred_bpo?_react_play_smokeend_dismiss
+借笑气逃离: pred_bpo?_react_play_smokeend_escape
+灭火器: pred_bpo?_react_play_smokeend_extinguisher_*
+== 听见异响
+被击中者: pred_bpo?_react_noise_impact_thug pred_bpo?_react_noise_impact_close
+远处同伴: pred_bpo?_react_noise_impact_far pred_bpo?_react_play_hear_unknown pred_bpo?_react_play_noisy_takedown pred_bpo?_react_play_hear_takedown_loud_conv
+旁人询问: pred_bpo?_react_noise_impact_local_see_impact
+有人回答: pred_bpo?_react_noise_b_local_*
+未发现目标: pred_bpo?_react_noise_a_*
+== 反复受到干扰
+有物体落在附近: pred_bpo?_react_noise_impact_initial pred_bpo?_react_noise_impact_repeat pred_bpo?_react_noise_impact_search
+不予理会: pred_bpo?_react_noise_impact_dismiss
+反复发生: pred_bpo?_react_noise_repeat_*
+== 有人倒下
+发现有人异常: pred_bpo?_mandown_see_mandown
+检查倒地者伤势: pred_bpo?_mandown_diagnose
+确认倒下: pred_bpo?_mandown_local_confirm_casualty
+再有一人倒下: pred_bpo?_mandown_another_md
+多人倒下: pred_bpo?_mandown_many_man_down
+放下被倒吊者: pred_bpo?_mandown_cut_rope
+被击倒的瞬间: pred_bpo?_takedown
+== 苏醒之后
+判断为哈莉所为: pred_bpo?_mandown_recover_harley pred_bpo?_mandown_recover_gen
+推测倒下原因: pred_bpo?_mandown_recover_*
+== 愈发恐惧
+仅剩一人，强作镇定: pred_bpo?_terror_laststand_loud_in pred_bpo?_terror_laststand_loud_a pred_bpo?_terror_laststand_loud_b pred_bpo?_terror_laststand_loud_c
+== 互相提醒
+提醒保持队形: pred_bpo?_nerv_remind_tactics_loud_buddy
+检查格栅、高处与脆弱墙体: pred_bpo?_nerv_remind_tactics_loud_*
+== 商讨对策
+炸毁格栅: pred_bpo?_nerv_adaptive_ai_grate
+检查平台边缘: pred_bpo?_nerv_adaptive_ai_ledge
+摧毁制高点: pred_bpo?_nerv_adaptive_ai_vantage_point_*
+投掷手榴弹: pred_bpo?_react_play_grenade_*
+== 扫描
+收到信号: pred_bpo?_react_play_surv_scan_signal_*
+锁定目标: pred_bpo?_react_play_surv_scan_lock_loud pred_bpo?_react_play_surv_scan_lock_returns_loud pred_bpo?_react_play_surv_scan_lock_false_*
+扫描到目标位置: pred_bpo?_react_play_surv_scan_ident_*
+信号中断: pred_bpo?_react_play_surv_scan_lost_sig_loud pred_bpo?_react_play_surv_scan_lock_return_lost
+== 装备与环境异常
+枪械卡壳: pred_bpo?_react_play_gunjam
+修理装备: pred_bpo?_react_env_fix_*
+地雷: pred_bpo?_react_env_minedisabled
+炸药: pred_bpo?_react_play_goomine_found pred_bpo?_react_play_explosivepileexplode*
+墙体与地板被破坏: pred_bpo?_react_env_missing_wall pred_bpo?_react_env_missing_floor
+格栅被移除: pred_bpo?_react_env_missing_grate*
+被困室内: pred_bpo?_lockedin_* pred_bpo?_react_env_locked_in_container_response
+警报突然响起: pred_bpo?_nerv_startle_react_obj_light_alarm_1st
+== 听见虚假命令
+答应: pred_bpo?_voicesynth_acknowledge_order
+检查后无异常: pred_bpo?_voicesynth_all_clear
+== 获胜
+哈莉倒下: pred_bpo?_react_play_playerdead
+= 警察：格斗时 | 每句独立，游戏在对应场合随机播放一句。
+== 发现哈莉到来
+确认是她: combat_bpo?_its_hq
+旁人附和: combat_bpo?_its_hq_response
+== 辱骂与威胁
+多人辱骂: combat_bpo?_insult_group_grp_hq
+单人辱骂: combat_bpo?_insult_lone_gen_hq
+为夜翼助威: combat_bpo?_nightwing
+== 头目指挥
+包围: combat_bpo?_leader_tactic_circle
+正面进攻: combat_bpo?_leader_tactic_frontattack
+从背后进攻: combat_bpo?_leader_tactic_rearattack
+命中目标: combat_bpo?_leader_hit_hq
+遭其攻击: combat_bpo?_leader_hit_by_hq
+== 交战时
+冲锋: combat_bpo?_charge
+抓住目标: combat_bpo?_grab
+投掷物品: combat_bpo?_throw_hq
+吸入毒气或笑气: combat_bpo?_gas combat_bpo?_laughinggas

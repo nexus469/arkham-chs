@@ -1,0 +1,483 @@
+id	scene	speaker	en	zh
+online/FRONTEND/Buttonpress/DoubleTap	FRONTEND/Buttonpress		Double Tap	按两下
+online/FRONTEND/Buttonpress/Hold	FRONTEND/Buttonpress		Hold	按住
+online/FRONTEND/Buttonpress/SingleTap	FRONTEND/Buttonpress		Tap	按一下
+online/GFxUI/Controller/AimBatarang	GFxUI/Controller		Aim Gadget\n/ Tap to Quickfire Throw Batarang	瞄准装备\n/ 按一下速射蝙蝠镖
+online/GFxUI/Controller/AimBatarangCW	GFxUI/Controller		Aim Gadget\n/ Tap to Quickfire Whip	瞄准装备\n/ 按一下速射长鞭
+online/GFxUI/Controller/AimBatarangNW	GFxUI/Controller		Aim Gadget\n/ Tap to Quickfire Wing-Ding	瞄准装备\n/ 按一下速射夜翼镖
+online/GFxUI/Controller/AimBatarangRB	GFxUI/Controller		Aim Gadget\n/ Tap to Quickfire Shuriken	瞄准装备\n/ 按一下速射手里剑
+online/GFxUI/Controller/CapeStun	GFxUI/Controller		Cape Stun	披风击晕
+online/GFxUI/Controller/CapeStunCW	GFxUI/Controller		Whip Stun	长鞭击晕
+online/GFxUI/Controller/CapeStunNW	GFxUI/Controller		Stun	击晕
+online/GFxUI/Controller/CapeStunRB	GFxUI/Controller		Staff Stun	长棍击晕
+online/GFxUI/Controller/CentreCam	GFxUI/Controller		Center Camera	镜头居中
+online/GFxUI/Controller/Counter	GFxUI/Controller		Counter	反击
+online/GFxUI/Controller/Crouch	GFxUI/Controller		Crouch / Use Gadget	蹲下 / 使用装备
+online/GFxUI/Controller/CrouchCW	GFxUI/Controller		Crouch / Use Gadget	蹲下 / 使用装备
+online/GFxUI/Controller/CrouchPS3	GFxUI/Controller		Crouch	蹲下
+online/GFxUI/Controller/CrouchPS3CW	GFxUI/Controller		Crouch	蹲下
+online/GFxUI/Controller/CrouchPS3J	GFxUI/Controller		Crouch	蹲下
+online/GFxUI/Controller/DetectiveMode	GFxUI/Controller		Detective Vision	侦探模式
+online/GFxUI/Controller/DetectiveModeCW	GFxUI/Controller		Thief Vision	盗贼视觉
+online/GFxUI/Controller/GadgetSelect	GFxUI/Controller		Select Gadget	选择装备
+online/GFxUI/Controller/Grapple	GFxUI/Controller		Grapple	抓钩
+online/GFxUI/Controller/GrappleCW	GFxUI/Controller		Claw Climb	利爪攀爬
+online/GFxUI/Controller/GrapplePS3	GFxUI/Controller		Grapple / Use Gadget	抓钩 / 使用装备
+online/GFxUI/Controller/GrapplePS3CW	GFxUI/Controller		Claw Climb / Use Gadget	利爪攀爬 / 使用装备
+online/GFxUI/Controller/LookAround	GFxUI/Controller		Look around	观察周围
+online/GFxUI/Controller/Map	GFxUI/Controller		WayneTech	韦恩科技
+online/GFxUI/Controller/MapJ	GFxUI/Controller		Predator Challenges	猎手挑战
+online/GFxUI/Controller/Move	GFxUI/Controller		Move	移动
+online/GFxUI/Controller/Pause	GFxUI/Controller		Pause	暂停
+online/GFxUI/Controller/QuickBatclaw	GFxUI/Controller		Quickfire Batclaw	速射蝙蝠爪
+online/GFxUI/Controller/QuickBatclawRB	GFxUI/Controller		Quickfire Zip Kick	速射飞索踢
+online/GFxUI/Controller/QuickExplosiveGel	GFxUI/Controller		Quickfire Explosive Gel	速射爆炸凝胶
+online/GFxUI/Controller/QuickExplosiveGelCW	GFxUI/Controller		Quickfire Bolas	速射流星索
+online/GFxUI/Controller/QuickExplosiveGelNW	GFxUI/Controller		Quickfire Electrical Blast	速射电流冲击
+online/GFxUI/Controller/QuickFreezeBlast	GFxUI/Controller		Quickfire Freeze Blast	速射冰冻弹
+online/GFxUI/Controller/QuickFreezeBlastNW	GFxUI/Controller		Quickfire Dart	速射腕镖
+online/GFxUI/Controller/QuickFreezeBlastRB	GFxUI/Controller		Quickfire Bullet Shield Charge	速射防弹盾冲锋
+online/GFxUI/Controller/QuickREC	GFxUI/Controller		Quickfire REC	速射遥控电荷枪
+online/GFxUI/Controller/QuickRECCW	GFxUI/Controller		Quickfire Caltrops	速射地刺
+online/GFxUI/Controller/QuickRECRB	GFxUI/Controller		Quickfire Snap Flash	速射闪光贴片
+online/GFxUI/Controller/QuickWhip	GFxUI/Controller		Quickfire Whip	速射长鞭
+online/GFxUI/Controller/Run	GFxUI/Controller		Run / Double Tap to Evade	奔跑 / 按两下闪避
+online/GFxUI/Controller/Scoreboard	GFxUI/Controller		Scoreboard	记分板
+online/GFxUI/Controller/Strike	GFxUI/Controller		Strike	打击
+online/GFxUI/Controller/Takedown	GFxUI/Controller		Takedown	击倒
+online/GFxUI/Controller/ThrowBatarang	GFxUI/Controller		Throw Batarang	投掷蝙蝠镖
+online/GFxUI/Controller/UseGadget	GFxUI/Controller		Use Gadget	使用装备
+online/GFxUI/Controller/ZoomCam	GFxUI/Controller		Zoom	缩放
+online/PC/Keys/A	PC/Keys		A	A
+online/PC/Keys/Alt	PC/Keys		Alt	Alt
+online/PC/Keys/B	PC/Keys		B	B
+online/PC/Keys/Backspace	PC/Keys		Backspace	Backspace
+online/PC/Keys/C	PC/Keys		C	C
+online/PC/Keys/CapsLock	PC/Keys		Caps Lock	Caps Lock
+online/PC/Keys/Ctrl	PC/Keys		Ctrl	Ctrl
+online/PC/Keys/D	PC/Keys		D	D
+online/PC/Keys/Decimal	PC/Keys		Numeric keypad .	小键盘 .
+online/PC/Keys/Delete	PC/Keys		Delete	Delete
+online/PC/Keys/Divide	PC/Keys		Numeric keypad /	小键盘 /
+online/PC/Keys/Down	PC/Keys		Down	向下
+online/PC/Keys/E	PC/Keys		E	E
+online/PC/Keys/End	PC/Keys		End	End
+online/PC/Keys/Enter	PC/Keys		Enter	Enter
+online/PC/Keys/Escape	PC/Keys		Escape	Esc
+online/PC/Keys/F	PC/Keys		F	F
+online/PC/Keys/F1	PC/Keys		F1	F1
+online/PC/Keys/F10	PC/Keys		F10	F10
+online/PC/Keys/F11	PC/Keys		F11	F11
+online/PC/Keys/F12	PC/Keys		F12	F12
+online/PC/Keys/F2	PC/Keys		F2	F2
+online/PC/Keys/F3	PC/Keys		F3	F3
+online/PC/Keys/F4	PC/Keys		F4	F4
+online/PC/Keys/F5	PC/Keys		F5	F5
+online/PC/Keys/F6	PC/Keys		F6	F6
+online/PC/Keys/F7	PC/Keys		F7	F7
+online/PC/Keys/F8	PC/Keys		F8	F8
+online/PC/Keys/F9	PC/Keys		F9	F9
+online/PC/Keys/G	PC/Keys		G	G
+online/PC/Keys/H	PC/Keys		H	H
+online/PC/Keys/Home	PC/Keys		Home	Home
+online/PC/Keys/I	PC/Keys		I	I
+online/PC/Keys/Insert	PC/Keys		Insert	Insert
+online/PC/Keys/J	PC/Keys		J	J
+online/PC/Keys/K	PC/Keys		K	K
+online/PC/Keys/L	PC/Keys		L	L
+online/PC/Keys/Left	PC/Keys		Left	向左
+online/PC/Keys/LeftAlt	PC/Keys		Left Alt	左Alt
+online/PC/Keys/LeftControl	PC/Keys		Left Control	左Ctrl
+online/PC/Keys/LeftMouseButton	PC/Keys		Left Mouse Button	鼠标左键
+online/PC/Keys/LeftShift	PC/Keys		Left Shift	左Shift
+online/PC/Keys/M	PC/Keys		M	M
+online/PC/Keys/MiddleMouseButton	PC/Keys		Middle Mouse Button	鼠标中键
+online/PC/Keys/Mouse	PC/Keys		Mouse	鼠标
+online/PC/Keys/Mouse_LR	PC/Keys		Mouse Left/Right	鼠标左右移动
+online/PC/Keys/MouseScrollDown	PC/Keys		Mouse Scroll Down	鼠标滚轮下
+online/PC/Keys/MouseScrollUp	PC/Keys		Mouse Scroll Up	鼠标滚轮上
+online/PC/Keys/N	PC/Keys		N	N
+online/PC/Keys/NumLock	PC/Keys		Num Lock	Num Lock
+online/PC/Keys/NumPadEight	PC/Keys		Numeric keypad 8	小键盘 8
+online/PC/Keys/NumPadFive	PC/Keys		Numeric keypad 5	小键盘 5
+online/PC/Keys/NumPadFour	PC/Keys		Numeric keypad 4	小键盘 4
+online/PC/Keys/NumPadNine	PC/Keys		Numeric keypad 9	小键盘 9
+online/PC/Keys/NumPadOne	PC/Keys		Numeric keypad 1	小键盘 1
+online/PC/Keys/NumPadSeven	PC/Keys		Numeric keypad 7	小键盘 7
+online/PC/Keys/NumPadSix	PC/Keys		Numeric keypad 6	小键盘 6
+online/PC/Keys/NumPadThree	PC/Keys		Numeric keypad 3	小键盘 3
+online/PC/Keys/NumPadTwo	PC/Keys		Numeric keypad 2	小键盘 2
+online/PC/Keys/NumPadZero	PC/Keys		Numeric keypad 0	小键盘 0
+online/PC/Keys/O	PC/Keys		O	O
+online/PC/Keys/P	PC/Keys		P	P
+online/PC/Keys/PageDown	PC/Keys		Page Down	Page Down
+online/PC/Keys/PageUp	PC/Keys		Page Up	Page Up
+online/PC/Keys/Q	PC/Keys		Q	Q
+online/PC/Keys/R	PC/Keys		R	R
+online/PC/Keys/Right	PC/Keys		Right	向右
+online/PC/Keys/RightAlt	PC/Keys		Right Alt	右Alt
+online/PC/Keys/RightControl	PC/Keys		Right Control	右Ctrl
+online/PC/Keys/RightMouseButton	PC/Keys		Right Mouse Button	鼠标右键
+online/PC/Keys/RightShift	PC/Keys		Right Shift	右Shift
+online/PC/Keys/S	PC/Keys		S	S
+online/PC/Keys/ScrollLock	PC/Keys		Scroll Lock	Scroll Lock
+online/PC/Keys/Shift	PC/Keys		Shift	Shift
+online/PC/Keys/SpaceBar	PC/Keys		Space Bar	空格
+online/PC/Keys/T	PC/Keys		T	T
+online/PC/Keys/Tab	PC/Keys		Tab	Tab
+online/PC/Keys/ThumbMouseButton	PC/Keys		Thumb Mouse Button 1	鼠标侧键1
+online/PC/Keys/ThumbMouseButton2	PC/Keys		Thumb Mouse Button 2	鼠标侧键2
+online/PC/Keys/U	PC/Keys		U	U
+online/PC/Keys/Unbound	PC/Keys		Unassigned	未指定
+online/PC/Keys/Up	PC/Keys		Up	向上
+online/PC/Keys/V	PC/Keys		V	V
+online/PC/Keys/W	PC/Keys		W	W
+online/PC/Keys/X	PC/Keys		X	X
+online/PC/Keys/Y	PC/Keys		Y	Y
+online/PC/Keys/Z	PC/Keys		Z	Z
+online/PC/KeysShort/A	PC/KeysShort		A	A
+online/PC/KeysShort/Alt	PC/KeysShort		Alt	Alt
+online/PC/KeysShort/B	PC/KeysShort		B	B
+online/PC/KeysShort/Backspace	PC/KeysShort		Backspace	Backspace
+online/PC/KeysShort/C	PC/KeysShort		C	C
+online/PC/KeysShort/CapsLock	PC/KeysShort		CapsLock	CapsLock
+online/PC/KeysShort/Ctrl	PC/KeysShort		Ctrl	Ctrl
+online/PC/KeysShort/D	PC/KeysShort		D	D
+online/PC/KeysShort/Decimal	PC/KeysShort		Num.	小键盘.
+online/PC/KeysShort/Delete	PC/KeysShort		Del	Del
+online/PC/KeysShort/Down	PC/KeysShort		_Down	_Down
+online/PC/KeysShort/E	PC/KeysShort		E	E
+online/PC/KeysShort/End	PC/KeysShort		End	End
+online/PC/KeysShort/Enter	PC/KeysShort		Enter	Enter
+online/PC/KeysShort/Escape	PC/KeysShort		Esc	Esc
+online/PC/KeysShort/F	PC/KeysShort		F	F
+online/PC/KeysShort/F1	PC/KeysShort		F1	F1
+online/PC/KeysShort/F10	PC/KeysShort		F10	F10
+online/PC/KeysShort/F11	PC/KeysShort		F11	F11
+online/PC/KeysShort/F12	PC/KeysShort		F12	F12
+online/PC/KeysShort/F2	PC/KeysShort		F2	F2
+online/PC/KeysShort/F3	PC/KeysShort		F3	F3
+online/PC/KeysShort/F4	PC/KeysShort		F4	F4
+online/PC/KeysShort/F5	PC/KeysShort		F5	F5
+online/PC/KeysShort/F6	PC/KeysShort		F6	F6
+online/PC/KeysShort/F7	PC/KeysShort		F7	F7
+online/PC/KeysShort/F8	PC/KeysShort		F8	F8
+online/PC/KeysShort/F9	PC/KeysShort		F9	F9
+online/PC/KeysShort/G	PC/KeysShort		G	G
+online/PC/KeysShort/H	PC/KeysShort		H	H
+online/PC/KeysShort/Home	PC/KeysShort		Home	Home
+online/PC/KeysShort/I	PC/KeysShort		I	I
+online/PC/KeysShort/Insert	PC/KeysShort		Insert	Insert
+online/PC/KeysShort/J	PC/KeysShort		J	J
+online/PC/KeysShort/K	PC/KeysShort		K	K
+online/PC/KeysShort/L	PC/KeysShort		L	L
+online/PC/KeysShort/Left	PC/KeysShort		_Left	_Left
+online/PC/KeysShort/LeftAlt	PC/KeysShort		LAlt	左Alt
+online/PC/KeysShort/LeftControl	PC/KeysShort		LCtrl	左Ctrl
+online/PC/KeysShort/LeftMouseButton	PC/KeysShort		_LMB	_LMB
+online/PC/KeysShort/LeftShift	PC/KeysShort		LShift	左Shift
+online/PC/KeysShort/M	PC/KeysShort		M	M
+online/PC/KeysShort/MiddleMouseButton	PC/KeysShort		_MMB	_MMB
+online/PC/KeysShort/Mouse	PC/KeysShort		_Mouse	_Mouse
+online/PC/KeysShort/Mouse_LR	PC/KeysShort		_Mouse_LR	_Mouse_LR
+online/PC/KeysShort/MouseScrollDown	PC/KeysShort		_Mouse_Wheel	_Mouse_Wheel
+online/PC/KeysShort/MouseScrollUp	PC/KeysShort		_Mouse_Wheel	_Mouse_Wheel
+online/PC/KeysShort/N	PC/KeysShort		N	N
+online/PC/KeysShort/NumLock	PC/KeysShort		NumLock	NumLock
+online/PC/KeysShort/NumPadEight	PC/KeysShort		Num8	小键盘8
+online/PC/KeysShort/NumPadFive	PC/KeysShort		Num5	小键盘5
+online/PC/KeysShort/NumPadFour	PC/KeysShort		Num4	小键盘4
+online/PC/KeysShort/NumPadNine	PC/KeysShort		Num9	小键盘9
+online/PC/KeysShort/NumPadOne	PC/KeysShort		Num1	小键盘1
+online/PC/KeysShort/NumPadSeven	PC/KeysShort		Num7	小键盘7
+online/PC/KeysShort/NumPadSix	PC/KeysShort		Num6	小键盘6
+online/PC/KeysShort/NumPadThree	PC/KeysShort		Num3	小键盘3
+online/PC/KeysShort/NumPadTwo	PC/KeysShort		Num2	小键盘2
+online/PC/KeysShort/NumPadZero	PC/KeysShort		Num0	小键盘0
+online/PC/KeysShort/O	PC/KeysShort		O	O
+online/PC/KeysShort/P	PC/KeysShort		P	P
+online/PC/KeysShort/PageDown	PC/KeysShort		PgDn	PgDn
+online/PC/KeysShort/PageUp	PC/KeysShort		PgUp	PgUp
+online/PC/KeysShort/Q	PC/KeysShort		Q	Q
+online/PC/KeysShort/R	PC/KeysShort		R	R
+online/PC/KeysShort/Right	PC/KeysShort		_Right	_Right
+online/PC/KeysShort/RightAlt	PC/KeysShort		RAlt	右Alt
+online/PC/KeysShort/RightControl	PC/KeysShort		RCtrl	右Ctrl
+online/PC/KeysShort/RightMouseButton	PC/KeysShort		_RMB	_RMB
+online/PC/KeysShort/RightShift	PC/KeysShort		RShift	右Shift
+online/PC/KeysShort/S	PC/KeysShort		S	S
+online/PC/KeysShort/ScrollLock	PC/KeysShort		ScrollLock	ScrollLock
+online/PC/KeysShort/Shift	PC/KeysShort		Shift	Shift
+online/PC/KeysShort/SpaceBar	PC/KeysShort		Space	空格
+online/PC/KeysShort/T	PC/KeysShort		T	T
+online/PC/KeysShort/Tab	PC/KeysShort		Tab	Tab
+online/PC/KeysShort/ThumbMouseButton	PC/KeysShort		_Thumb1	_Thumb1
+online/PC/KeysShort/ThumbMouseButton2	PC/KeysShort		_Thumb2	_Thumb2
+online/PC/KeysShort/U	PC/KeysShort		U	U
+online/PC/KeysShort/Unbound	PC/KeysShort		Unassigned	未指定
+online/PC/KeysShort/Up	PC/KeysShort		_Up	_Up
+online/PC/KeysShort/V	PC/KeysShort		V	V
+online/PC/KeysShort/W	PC/KeysShort		W	W
+online/PC/KeysShort/X	PC/KeysShort		X	X
+online/PC/KeysShort/Y	PC/KeysShort		Y	Y
+online/PC/KeysShort/Z	PC/KeysShort		Z	Z
+online/SDGFxUI/ButtonLabel/AmbientOcclusion	SDGFxUI/ButtonLabel		Ambient Occlusion	环境光遮蔽
+online/SDGFxUI/ButtonLabel/AntiAliasing	SDGFxUI/ButtonLabel		Anti-Aliasing	抗锯齿
+online/SDGFxUI/ButtonLabel/AutoAim	SDGFxUI/ButtonLabel		AIM ASSIST	辅助瞄准
+online/SDGFxUI/ButtonLabel/Back	SDGFxUI/ButtonLabel		BACK	返回
+online/SDGFxUI/ButtonLabel/Bane	SDGFxUI/ButtonLabel		BANE	贝恩
+online/SDGFxUI/ButtonLabel/BaneGadgetsVideo	SDGFxUI/ButtonLabel		BANE ELITE ABILITIES	贝恩精英能力
+online/SDGFxUI/ButtonLabel/BaneIndoc1Video	SDGFxUI/ButtonLabel		BANE ENCRYPTED COMMUNICATION	贝恩加密通讯
+online/SDGFxUI/ButtonLabel/BaneIndoc2Video	SDGFxUI/ButtonLabel		BANE ENCRYPTED COMMUNICATION 2	贝恩加密通讯2
+online/SDGFxUI/ButtonLabel/BaneLoadout	SDGFxUI/ButtonLabel		BANE GANG LOADOUTS	贝恩帮配装
+online/SDGFxUI/ButtonLabel/BaneProfileSlot0	SDGFxUI/ButtonLabel		Bane Loadout Slot 1	贝恩配装栏位1
+online/SDGFxUI/ButtonLabel/BaneProfileSlot1	SDGFxUI/ButtonLabel		Bane Loadout Slot 2	贝恩配装栏位2
+online/SDGFxUI/ButtonLabel/BaneProfileSlot2	SDGFxUI/ButtonLabel		Bane Loadout Slot 3	贝恩配装栏位3
+online/SDGFxUI/ButtonLabel/BaneProfileSlot3	SDGFxUI/ButtonLabel		Bane Loadout Slot 4	贝恩配装栏位4
+online/SDGFxUI/ButtonLabel/BaneProfileSlot4	SDGFxUI/ButtonLabel		Bane Loadout Slot 5	贝恩配装栏位5
+online/SDGFxUI/ButtonLabel/BatmanLoadout	SDGFxUI/ButtonLabel		BATMAN	蝙蝠侠
+online/SDGFxUI/ButtonLabel/BMGadgetsVideo	SDGFxUI/ButtonLabel		BATMAN GADGETS	蝙蝠侠装备
+online/SDGFxUI/ButtonLabel/BuyCurrencyPC	SDGFxUI/ButtonLabel		BUY ARKHAM CREDITS	购买阿卡姆点数
+online/SDGFxUI/ButtonLabel/CallMapVote	SDGFxUI/ButtonLabel		CALL MAP VOTE	发起地图投票
+online/SDGFxUI/ButtonLabel/CameraAssist	SDGFxUI/ButtonLabel		CAMERA ASSIST	镜头辅助
+online/SDGFxUI/ButtonLabel/ConsumableInventory	SDGFxUI/ButtonLabel		CONSUMABLE INVENTORY	消耗品库存
+online/SDGFxUI/ButtonLabel/ControllerVibration	SDGFxUI/ButtonLabel		VIBRATION	震动
+online/SDGFxUI/ButtonLabel/ControlMap	SDGFxUI/ButtonLabel		ELITE CONTROL LAYOUT	精英操作布局
+online/SDGFxUI/ButtonLabel/ControlType	SDGFxUI/ButtonLabel		CONTROL TYPE	操作类型
+online/SDGFxUI/ButtonLabel/CreateGame	SDGFxUI/ButtonLabel		CREATE PRIVATE GAME	创建私人游戏
+online/SDGFxUI/ButtonLabel/CreateGameMap	SDGFxUI/ButtonLabel		MAP	地图
+online/SDGFxUI/ButtonLabel/CreateGameMapRotation	SDGFxUI/ButtonLabel		MAP ROTATION	地图轮换
+online/SDGFxUI/ButtonLabel/CreateGameMode	SDGFxUI/ButtonLabel		MODE	模式
+online/SDGFxUI/ButtonLabel/CreateGameStart	SDGFxUI/ButtonLabel		START GAME	开始游戏
+online/SDGFxUI/ButtonLabel/CreateGameVis	SDGFxUI/ButtonLabel		GAME TYPE	游戏类型
+online/SDGFxUI/ButtonLabel/Credits	SDGFxUI/ButtonLabel		CREDITS	制作人员
+online/SDGFxUI/ButtonLabel/Customisation	SDGFxUI/ButtonLabel		CHARACTER LOADOUTS	角色配装
+online/SDGFxUI/ButtonLabel/CustomisationAppearanceArchetype	SDGFxUI/ButtonLabel		Archetype	体型原型
+online/SDGFxUI/ButtonLabel/CustomisationAppearanceFaceGear	SDGFxUI/ButtonLabel		Head Gear	头饰
+online/SDGFxUI/ButtonLabel/CustomisationAppearanceFacePaint	SDGFxUI/ButtonLabel		Face Paint	脸部彩绘
+online/SDGFxUI/ButtonLabel/CustomisationAppearanceFacialHair	SDGFxUI/ButtonLabel		Facial Hair	胡须
+online/SDGFxUI/ButtonLabel/CustomisationAppearanceHair	SDGFxUI/ButtonLabel		Hair	头发
+online/SDGFxUI/ButtonLabel/CustomisationAppearanceHead	SDGFxUI/ButtonLabel		Head	头部
+online/SDGFxUI/ButtonLabel/CustomisationAppearanceLegs	SDGFxUI/ButtonLabel		Legs	腿部
+online/SDGFxUI/ButtonLabel/CustomisationAppearanceLower	SDGFxUI/ButtonLabel		Lower	下装
+online/SDGFxUI/ButtonLabel/CustomisationAppearanceTattoo	SDGFxUI/ButtonLabel		Tattoo	纹身
+online/SDGFxUI/ButtonLabel/CustomisationAppearanceTorso	SDGFxUI/ButtonLabel		Torso	躯干
+online/SDGFxUI/ButtonLabel/CustomisationAppearanceUndershirt	SDGFxUI/ButtonLabel		Undershirt	内衬
+online/SDGFxUI/ButtonLabel/CustomisationAppearanceUpper	SDGFxUI/ButtonLabel		Upper	上装
+online/SDGFxUI/ButtonLabel/CustomisationItemsLeft	SDGFxUI/ButtonLabel		Item Slot Left	左物品栏位
+online/SDGFxUI/ButtonLabel/CustomisationItemsRight	SDGFxUI/ButtonLabel		Item Slot Right	右物品栏位
+online/SDGFxUI/ButtonLabel/CustomisationMainAppear	SDGFxUI/ButtonLabel		Appearance	外观
+online/SDGFxUI/ButtonLabel/CustomisationMainLevel	SDGFxUI/ButtonLabel		Level	等级
+online/SDGFxUI/ButtonLabel/CustomisationMainLoadout	SDGFxUI/ButtonLabel		Loadout	配装
+online/SDGFxUI/ButtonLabel/CustomisationWeaponsGrenade	SDGFxUI/ButtonLabel		Grenades	手榴弹
+online/SDGFxUI/ButtonLabel/CustomisationWeaponsGun	SDGFxUI/ButtonLabel		Weapon	武器
+online/SDGFxUI/ButtonLabel/DepthOfField	SDGFxUI/ButtonLabel		Depth of Field	景深
+online/SDGFxUI/ButtonLabel/Distortion	SDGFxUI/ButtonLabel		Distortion	扭曲效果
+online/SDGFxUI/ButtonLabel/DynamicShadows	SDGFxUI/ButtonLabel		Dynamic Shadows	动态阴影
+online/SDGFxUI/ButtonLabel/EnterCover	SDGFxUI/ButtonLabel		Enter Cover	进入掩体
+online/SDGFxUI/ButtonLabel/ExeSwap	SDGFxUI/ButtonLabel		PLAY SINGLE PLAYER	玩单人游戏
+online/SDGFxUI/ButtonLabel/Exit	SDGFxUI/ButtonLabel		EXIT	离开
+online/SDGFxUI/ButtonLabel/Fullscreen	SDGFxUI/ButtonLabel		Fullscreen	全屏
+online/SDGFxUI/ButtonLabel/Gamma	SDGFxUI/ButtonLabel		BRIGHTNESS	亮度
+online/SDGFxUI/ButtonLabel/GeometryDetail	SDGFxUI/ButtonLabel		Geometry Detail	几何细节
+online/SDGFxUI/ButtonLabel/GLModeAdvVideo	SDGFxUI/ButtonLabel		INV PRED ONLINE ADVANCED	隐形猎手在线：进阶
+online/SDGFxUI/ButtonLabel/GLModeBasicVideo	SDGFxUI/ButtonLabel		INV PRED ONLINE BASICS	隐形猎手在线：基础
+online/SDGFxUI/ButtonLabel/HardwarePhysx	SDGFxUI/ButtonLabel		Hardware Accelerated PhysX	PhysX硬件加速
+online/SDGFxUI/ButtonLabel/HeroAdvVideo	SDGFxUI/ButtonLabel		HEROES ADVANCED	英雄：进阶
+online/SDGFxUI/ButtonLabel/HeroBasicVideo	SDGFxUI/ButtonLabel		HERO BASICS	英雄：基础
+online/SDGFxUI/ButtonLabel/HeroControl	SDGFxUI/ButtonLabel		HERO CONTROL LAYOUT	英雄操作布局
+online/SDGFxUI/ButtonLabel/HeroOptOut	SDGFxUI/ButtonLabel		HERO OPT-OUT	退出英雄选拔
+online/SDGFxUI/ButtonLabel/Hints	SDGFxUI/ButtonLabel		HINTS	提示
+online/SDGFxUI/ButtonLabel/HunterHuntedVideo	SDGFxUI/ButtonLabel		HUNTER, HUNTED BASICS	猎人与猎物：基础
+online/SDGFxUI/ButtonLabel/InvertBatarang	SDGFxUI/ButtonLabel		INVERT ELITE ABILITIES	反转精英能力
+online/SDGFxUI/ButtonLabel/InvertGlide	SDGFxUI/ButtonLabel		INVERT FLIGHT CONTROLS	反转飞行操控
+online/SDGFxUI/ButtonLabel/InvertRotation	SDGFxUI/ButtonLabel		INVERT ROTATION	反转旋转
+online/SDGFxUI/ButtonLabel/INVITE	SDGFxUI/ButtonLabel		INVITE	邀请
+online/SDGFxUI/ButtonLabel/Joker	SDGFxUI/ButtonLabel		JOKER	小丑
+online/SDGFxUI/ButtonLabel/JokerGadgetsVideo	SDGFxUI/ButtonLabel		JOKER ELITE ABILITIES	小丑精英能力
+online/SDGFxUI/ButtonLabel/JokerIndoc1Video	SDGFxUI/ButtonLabel		JOKER ENCRYPTED COMMUNICATION	小丑加密通讯
+online/SDGFxUI/ButtonLabel/JokerIndoc2Video	SDGFxUI/ButtonLabel		JOKER ENCRYPTED COMMUNICATION 2	小丑加密通讯2
+online/SDGFxUI/ButtonLabel/JokerLoadout	SDGFxUI/ButtonLabel		JOKER GANG LOADOUTS	小丑帮配装
+online/SDGFxUI/ButtonLabel/JokerProfileSlot0	SDGFxUI/ButtonLabel		Joker Loadout Slot 1	小丑配装栏位1
+online/SDGFxUI/ButtonLabel/JokerProfileSlot1	SDGFxUI/ButtonLabel		Joker Loadout Slot 2	小丑配装栏位2
+online/SDGFxUI/ButtonLabel/JokerProfileSlot2	SDGFxUI/ButtonLabel		Joker Loadout Slot 3	小丑配装栏位3
+online/SDGFxUI/ButtonLabel/JokerProfileSlot3	SDGFxUI/ButtonLabel		Joker Loadout Slot 4	小丑配装栏位4
+online/SDGFxUI/ButtonLabel/JokerProfileSlot4	SDGFxUI/ButtonLabel		Joker Loadout Slot 5	小丑配装栏位5
+online/SDGFxUI/ButtonLabel/KeyboardControls	SDGFxUI/ButtonLabel		KEYBOARD CONTROLS	键盘操作
+online/SDGFxUI/ButtonLabel/LeftyFlip	SDGFxUI/ButtonLabel		LEFT HANDED CONTROLS	左撇子操作
+online/SDGFxUI/ButtonLabel/LensFlares	SDGFxUI/ButtonLabel		Lens Flares	镜头光晕
+online/SDGFxUI/ButtonLabel/LightShafts	SDGFxUI/ButtonLabel		Light Shafts	光束
+online/SDGFxUI/ButtonLabel/LobbyInvite0	SDGFxUI/ButtonLabel		WAITING...	等待中……
+online/SDGFxUI/ButtonLabel/LobbyInvite1	SDGFxUI/ButtonLabel		WAITING...	等待中……
+online/SDGFxUI/ButtonLabel/LobbyInvite2	SDGFxUI/ButtonLabel		WAITING...	等待中……
+online/SDGFxUI/ButtonLabel/LobbyInvite3	SDGFxUI/ButtonLabel		WAITING...	等待中……
+online/SDGFxUI/ButtonLabel/LobbyInvite4	SDGFxUI/ButtonLabel		WAITING...	等待中……
+online/SDGFxUI/ButtonLabel/LobbyInvite5	SDGFxUI/ButtonLabel		WAITING...	等待中……
+online/SDGFxUI/ButtonLabel/LobbyInvite6	SDGFxUI/ButtonLabel		WAITING...	等待中……
+online/SDGFxUI/ButtonLabel/LobbyInvite7	SDGFxUI/ButtonLabel		WAITING...	等待中……
+online/SDGFxUI/ButtonLabel/LobbyInvitePartyPC	SDGFxUI/ButtonLabel		INVITE PARTY	邀请队伍
+online/SDGFxUI/ButtonLabel/LobbyInvitePartyPS3	SDGFxUI/ButtonLabel		INVITE PARTY	邀请队伍
+online/SDGFxUI/ButtonLabel/LobbyInvitePartyXbox	SDGFxUI/ButtonLabel		INVITE XBOX LIVE PARTY	邀请XBOX LIVE派对
+online/SDGFxUI/ButtonLabel/LobbyInvitePlayer	SDGFxUI/ButtonLabel		INVITE FRIENDS	邀请好友
+online/SDGFxUI/ButtonLabel/LobbyStartGame	SDGFxUI/ButtonLabel		START GAME	开始游戏
+online/SDGFxUI/ButtonLabel/ManageInvites	SDGFxUI/ButtonLabel		MANAGE INVITES	管理邀请
+online/SDGFxUI/ButtonLabel/MapVoteBlackGate	SDGFxUI/ButtonLabel		Blackgate Prison	黑门监狱
+online/SDGFxUI/ButtonLabel/MapVoteChemPlant	SDGFxUI/ButtonLabel		Wayne Chemicals Plant	韦恩化工厂
+online/SDGFxUI/ButtonLabel/MapVoteFunhouse	SDGFxUI/ButtonLabel		Joker's Funhouse	小丑的欢乐屋
+online/SDGFxUI/ButtonLabel/MapVoteRobotFactory	SDGFxUI/ButtonLabel		Wonder City Robot Factory	奇迹之城机器人工厂
+online/SDGFxUI/ButtonLabel/MapVoteRooftops	SDGFxUI/ButtonLabel		Rooftops	屋顶
+online/SDGFxUI/ButtonLabel/MotionBlur	SDGFxUI/ButtonLabel		Motion Blur	动态模糊
+online/SDGFxUI/ButtonLabel/MouseSens	SDGFxUI/ButtonLabel		MOUSE SENSITIVITY	鼠标灵敏度
+online/SDGFxUI/ButtonLabel/None	SDGFxUI/ButtonLabel		None	无
+online/SDGFxUI/ButtonLabel/Options	SDGFxUI/ButtonLabel		OPTIONS	选项
+online/SDGFxUI/ButtonLabel/OptionsAudio	SDGFxUI/ButtonLabel		AUDIO OPTIONS	音频选项
+online/SDGFxUI/ButtonLabel/OptionsControls	SDGFxUI/ButtonLabel		CONTROLS	操作
+online/SDGFxUI/ButtonLabel/OptionsGame	SDGFxUI/ButtonLabel		GAME OPTIONS	游戏选项
+online/SDGFxUI/ButtonLabel/OptionsHero	SDGFxUI/ButtonLabel		HERO OPTIONS	英雄选项
+online/SDGFxUI/ButtonLabel/OptionsThug	SDGFxUI/ButtonLabel		ELITE OPTIONS	精英选项
+online/SDGFxUI/ButtonLabel/OptionsVideo	SDGFxUI/ButtonLabel		GRAPHICS OPTIONS	画面选项
+online/SDGFxUI/ButtonLabel/PauseExit	SDGFxUI/ButtonLabel		EXIT	离开
+online/SDGFxUI/ButtonLabel/PauseKill	SDGFxUI/ButtonLabel		KILL PLAYER	杀死玩家
+online/SDGFxUI/ButtonLabel/PauseResume	SDGFxUI/ButtonLabel		RESUME	继续
+online/SDGFxUI/ButtonLabel/PlayAll	SDGFxUI/ButtonLabel		PLAY ALL TUTORIALS	播放所有教程
+online/SDGFxUI/ButtonLabel/PlayerLevelBack	SDGFxUI/ButtonLabel		Back	返回
+online/SDGFxUI/ButtonLabel/PreferredFaction	SDGFxUI/ButtonLabel		FACTION PREFERENCE	阵营偏好
+online/SDGFxUI/ButtonLabel/Prestige	SDGFxUI/ButtonLabel		PRESTIGE	声望晋升
+online/SDGFxUI/ButtonLabel/PushToTalk	SDGFxUI/ButtonLabel		PUSH TO TALK	按键通话
+online/SDGFxUI/ButtonLabel/QuickMatch	SDGFxUI/ButtonLabel		QUICK MATCH	快速比赛
+online/SDGFxUI/ButtonLabel/QuickMatchStart	SDGFxUI/ButtonLabel		FIND MATCH	寻找比赛
+online/SDGFxUI/ButtonLabel/RBGadgetsVideo	SDGFxUI/ButtonLabel		ROBIN GADGETS	罗宾装备
+online/SDGFxUI/ButtonLabel/Reflections	SDGFxUI/ButtonLabel		Reflections	反射
+online/SDGFxUI/ButtonLabel/Resolution	SDGFxUI/ButtonLabel		Resolution	分辨率
+online/SDGFxUI/ButtonLabel/RobinLoadout	SDGFxUI/ButtonLabel		ROBIN	罗宾
+online/SDGFxUI/ButtonLabel/StorageDevice	SDGFxUI/ButtonLabel		STORAGE DEVICE	存储设备
+online/SDGFxUI/ButtonLabel/Store	SDGFxUI/ButtonLabel		STORE	商店
+online/SDGFxUI/ButtonLabel/Subtitles	SDGFxUI/ButtonLabel		SUBTITLES	字幕
+online/SDGFxUI/ButtonLabel/SuperVillainVideo	SDGFxUI/ButtonLabel		SUPER-VILLAINS	超级反派
+online/SDGFxUI/ButtonLabel/ThugBasicVideo	SDGFxUI/ButtonLabel		ELITE BASICS	精英：基础
+online/SDGFxUI/ButtonLabel/ThugScoring	SDGFxUI/ButtonLabel		Scoring as Elites	精英如何得分
+online/SDGFxUI/ButtonLabel/ThugXAxisSens	SDGFxUI/ButtonLabel		X AXIS SENSITIVITY	X轴灵敏度
+online/SDGFxUI/ButtonLabel/ThugYAxisSens	SDGFxUI/ButtonLabel		Y AXIS SENSITIVITY	Y轴灵敏度
+online/SDGFxUI/ButtonLabel/TriggerFlip	SDGFxUI/ButtonLabel		SWAP L1/L2 button & R1/R2 button	互换L1/L2键与R1/R2键
+online/SDGFxUI/ButtonLabel/UseSixAxisControls	SDGFxUI/ButtonLabel		ENABLE MOTION SENSOR FUNCTION	启用动作感应功能
+online/SDGFxUI/ButtonLabel/Videos	SDGFxUI/ButtonLabel		VIDEOS	视频
+online/SDGFxUI/ButtonLabel/VoiceChat	SDGFxUI/ButtonLabel		VOICE CHAT	语音聊天
+online/SDGFxUI/ButtonLabel/VolumeDialogue	SDGFxUI/ButtonLabel		DIALOG VOLUME	对白音量
+online/SDGFxUI/ButtonLabel/VolumeMusic	SDGFxUI/ButtonLabel		MUSIC VOLUME	音乐音量
+online/SDGFxUI/ButtonLabel/VolumeSFX	SDGFxUI/ButtonLabel		SFX VOLUME	音效音量
+online/SDGFxUI/ButtonLabel/VSync	SDGFxUI/ButtonLabel		V-Sync	垂直同步
+online/SDGFxUI/ButtonLabel/WBID	SDGFxUI/ButtonLabel		WBID	WBID
+online/SDGFxUI/ButtonLabel/WeaponAutoSwitch	SDGFxUI/ButtonLabel		AUTO SWITCH WEAPONS	自动切换武器
+online/SDGFxUI/ButtonLabel/XboxLIVE	SDGFxUI/ButtonLabel		Xbox LIVE Party	Xbox LIVE派对
+online/SDGFxUI/ButtonLabel/YInversion	SDGFxUI/ButtonLabel		INVERT LOOK	反转视角
+online/SDGFxUI/ButtonTooltip/AutoAim	SDGFxUI/ButtonTooltip		Enable aiming assistance.	启用辅助瞄准。
+online/SDGFxUI/ButtonTooltip/Back	SDGFxUI/ButtonTooltip		Return to the previous menu.	返回上一级菜单。
+online/SDGFxUI/ButtonTooltip/BaneGadgetsVideo	SDGFxUI/ButtonTooltip		Learn the basics of using Bane Elite abilities in Arkham Origins Multiplayer.	学习在《阿卡姆起源》多人游戏中使用贝恩精英能力的基础知识。
+online/SDGFxUI/ButtonTooltip/BaneIndoc1Video	SDGFxUI/ButtonTooltip		A personal message from Bane.	贝恩发来的私人消息。
+online/SDGFxUI/ButtonTooltip/BaneIndoc2Video	SDGFxUI/ButtonTooltip		A new message from Bane.	贝恩发来的新消息。
+online/SDGFxUI/ButtonTooltip/BaneLoadout	SDGFxUI/ButtonTooltip		Change the weapons, abilities and appearance of Bane's Elites.	更改贝恩精英的武器、能力和外观。
+online/SDGFxUI/ButtonTooltip/BatmanLoadout	SDGFxUI/ButtonTooltip		Change Batman's skin.	更改蝙蝠侠的皮肤。
+online/SDGFxUI/ButtonTooltip/BMGadgetsVideo	SDGFxUI/ButtonTooltip		Learn the basics of using Batman's various gadgets in Arkham Origins Multiplayer.	学习在《阿卡姆起源》多人游戏中使用蝙蝠侠各种装备的基础知识。
+online/SDGFxUI/ButtonTooltip/BuyCurrencyPC	SDGFxUI/ButtonTooltip		Buy additional Arkham Credits.	购买更多阿卡姆点数。
+online/SDGFxUI/ButtonTooltip/CameraAssist	SDGFxUI/ButtonTooltip		Camera will track Batman's movement direction automatically when walking or crouching.	步行或蹲下时，镜头会自动跟随蝙蝠侠的移动方向。
+online/SDGFxUI/ButtonTooltip/ConsumableInventory	SDGFxUI/ButtonTooltip		View your inventory of Consumables.\n\nConsumables can be purchased in Penguin's Black Market.	查看你的消耗品库存。\n\n消耗品可以在企鹅人的黑市购买。
+online/SDGFxUI/ButtonTooltip/ControllerVibration	SDGFxUI/ButtonTooltip		Enable controller vibration.	启用手柄震动。
+online/SDGFxUI/ButtonTooltip/ControllerVibrationPC	SDGFxUI/ButtonTooltip		Enable controller vibration.	启用手柄震动。
+online/SDGFxUI/ButtonTooltip/ControllerVibrationPS3	SDGFxUI/ButtonTooltip		Enable wireless controller vibration.	启用无线手柄震动。
+online/SDGFxUI/ButtonTooltip/ControllerVibrationXbox	SDGFxUI/ButtonTooltip		Enable controller vibration.	启用手柄震动。
+online/SDGFxUI/ButtonTooltip/ControlMap	SDGFxUI/ButtonTooltip		Select a control scheme.	选择操作方案。
+online/SDGFxUI/ButtonTooltip/CreateGame	SDGFxUI/ButtonTooltip		Create a private multiplayer game.	创建私人多人游戏。
+online/SDGFxUI/ButtonTooltip/CreateGameMap	SDGFxUI/ButtonTooltip		The starting map for the lobby.	大厅的起始地图。
+online/SDGFxUI/ButtonTooltip/CreateGameMapRotation	SDGFxUI/ButtonTooltip		Enable automatic map rotation.	启用地图自动轮换。
+online/SDGFxUI/ButtonTooltip/CreateGameMode	SDGFxUI/ButtonTooltip		The desired game mode for the match.	比赛所用的游戏模式。
+online/SDGFxUI/ButtonTooltip/CreateGameStart	SDGFxUI/ButtonTooltip		Create the private game lobby.	创建私人游戏大厅。
+online/SDGFxUI/ButtonTooltip/CreateGameVis	SDGFxUI/ButtonTooltip		Select whether the game will be open to everyone or by invite only.	选择游戏是对所有人开放，还是仅限邀请。
+online/SDGFxUI/ButtonTooltip/Credits	SDGFxUI/ButtonTooltip		Show the credits for Batman™: Arkham Origins Multiplayer.	显示《蝙蝠侠™：阿卡姆起源》多人游戏的制作人员。
+online/SDGFxUI/ButtonTooltip/Customisation	SDGFxUI/ButtonTooltip		Customize and tailor your character loadouts.	自定义你的角色配装。
+online/SDGFxUI/ButtonTooltip/EGM_BeTheBatman	SDGFxUI/ButtonTooltip		Battle other players for points and the opportunity to play as Batman (6 players).	与其他玩家对战，争夺得分和扮演蝙蝠侠的机会（6名玩家）。
+online/SDGFxUI/ButtonTooltip/EGM_Gangland	SDGFxUI/ButtonTooltip		Joker and Bane Gangs battle each other and Batman and Robin for control of Gotham (10 players).	小丑帮和贝恩帮互相对战，也与蝙蝠侠和罗宾对战，争夺哥谭的控制权（10名玩家）。
+online/SDGFxUI/ButtonTooltip/EGM_HunterHunted	SDGFxUI/ButtonTooltip		No respawns! No margin for error! Either Batman or the last gang standing wins (7 players).	没有重生！没有出错的余地！不是蝙蝠侠获胜，就是最后剩下的帮派获胜（7名玩家）。
+online/SDGFxUI/ButtonTooltip/ExeSwap	SDGFxUI/ButtonTooltip		Switch to the Single Player campaign.	切换到单人游戏战役。
+online/SDGFxUI/ButtonTooltip/Exit	SDGFxUI/ButtonTooltip		Quit game.	退出游戏。
+online/SDGFxUI/ButtonTooltip/Gamma	SDGFxUI/ButtonTooltip		Adjust brightness to suit your display.	调整亮度，以适合你的显示设备。
+online/SDGFxUI/ButtonTooltip/GLModeAdvVideo	SDGFxUI/ButtonTooltip		Learn advanced tactics for Invisible Predator Online in Arkham Origins Multiplayer.	学习《阿卡姆起源》多人游戏中隐形猎手在线的进阶战术。
+online/SDGFxUI/ButtonTooltip/GLModeBasicVideo	SDGFxUI/ButtonTooltip		Learn the basics of how to play Invisible Predator Online in Arkham Origins Multiplayer.	学习《阿卡姆起源》多人游戏中隐形猎手在线的基本玩法。
+online/SDGFxUI/ButtonTooltip/HeroAdvVideo	SDGFxUI/ButtonTooltip		Learn advanced tactics when playing as the Heroes in Arkham Origins Multiplayer.	学习在《阿卡姆起源》多人游戏中扮演英雄时的进阶战术。
+online/SDGFxUI/ButtonTooltip/HeroOptOut	SDGFxUI/ButtonTooltip		Opt-Out of the Hero selection process by default. Opting back in is still possible.	默认退出英雄选拔。之后仍可重新加入。
+online/SDGFxUI/ButtonTooltip/Hints	SDGFxUI/ButtonTooltip		Hints will be given upon death or when stuck on a tough challenge. This option can be turned on or off at any time during play from the Game Options menu.	死亡或卡在困难挑战时会给出提示。游戏过程中随时可以从游戏选项菜单开启或关闭此选项。
+online/SDGFxUI/ButtonTooltip/HunterHuntedVideo	SDGFxUI/ButtonTooltip		Learn the basics of how to play Hunter, Hunted in Arkham Origins Multiplayer	学习《阿卡姆起源》多人游戏中猎人与猎物的基本玩法
+online/SDGFxUI/ButtonTooltip/InvertBatarang	SDGFxUI/ButtonTooltip		Invert Elite ability flight controls.	反转精英能力的飞行操控。
+online/SDGFxUI/ButtonTooltip/InvertGlide	SDGFxUI/ButtonTooltip		Invert Hero glide flight controls.	反转英雄滑翔的飞行操控。
+online/SDGFxUI/ButtonTooltip/InvertRotation	SDGFxUI/ButtonTooltip		Invert camera rotation controls.	反转镜头旋转操控。
+online/SDGFxUI/ButtonTooltip/JokerGadgetsVideo	SDGFxUI/ButtonTooltip		Learn the basics of using Joker Elite abilities in Arkham Origins Multiplayer.	学习在《阿卡姆起源》多人游戏中使用小丑精英能力的基础知识。
+online/SDGFxUI/ButtonTooltip/JokerIndoc1Video	SDGFxUI/ButtonTooltip		A personal message from The Joker.	小丑发来的私人消息。
+online/SDGFxUI/ButtonTooltip/JokerIndoc2Video	SDGFxUI/ButtonTooltip		A new message from The Joker.	小丑发来的新消息。
+online/SDGFxUI/ButtonTooltip/JokerLoadout	SDGFxUI/ButtonTooltip		Change the weapons, abilities and appearance of Joker's Elites.	更改小丑精英的武器、能力和外观。
+online/SDGFxUI/ButtonTooltip/LeftyFlip	SDGFxUI/ButtonTooltip		Swap the right and left control sticks.	互换左右控制摇杆。
+online/SDGFxUI/ButtonTooltip/LeftyFlipPC	SDGFxUI/ButtonTooltip		Swap the right and left control sticks.	互换左右控制摇杆。
+online/SDGFxUI/ButtonTooltip/LeftyFlipPS3	SDGFxUI/ButtonTooltip		Swap the right stick and the left stick.	互换右摇杆和左摇杆。
+online/SDGFxUI/ButtonTooltip/LeftyFlipXbox	SDGFxUI/ButtonTooltip		Swap the right and left control sticks.	互换左右控制摇杆。
+online/SDGFxUI/ButtonTooltip/ManageInvites	SDGFxUI/ButtonTooltip		View, accept or delete invites to multiplayer games.	查看、接受或删除多人游戏邀请。
+online/SDGFxUI/ButtonTooltip/MouseSens	SDGFxUI/ButtonTooltip		Adjust the mouse sensitivity.	调整鼠标灵敏度。
+online/SDGFxUI/ButtonTooltip/Options	SDGFxUI/ButtonTooltip		Adjust game settings and view controls.	调整游戏设置并查看操作。
+online/SDGFxUI/ButtonTooltip/OptionsAudio	SDGFxUI/ButtonTooltip		Adjust volume and subtitles settings.	调整音量和字幕设置。
+online/SDGFxUI/ButtonTooltip/OptionsControls	SDGFxUI/ButtonTooltip		View controls.	查看操作。
+online/SDGFxUI/ButtonTooltip/OptionsGame	SDGFxUI/ButtonTooltip		Adjust gameplay and brightness settings.	调整游戏玩法和亮度设置。
+online/SDGFxUI/ButtonTooltip/OptionsHero	SDGFxUI/ButtonTooltip		Adjust Batman and Robin control options.	调整蝙蝠侠和罗宾的操作选项。
+online/SDGFxUI/ButtonTooltip/OptionsThug	SDGFxUI/ButtonTooltip		Adjust Elite control options.	调整精英的操作选项。
+online/SDGFxUI/ButtonTooltip/OptionsVideo	SDGFxUI/ButtonTooltip		Adjust video and graphics settings.	调整视频和画面设置。
+online/SDGFxUI/ButtonTooltip/PauseExit	SDGFxUI/ButtonTooltip		Quit gameplay and return the Multiplayer Menu.	退出当前游戏，返回多人游戏菜单。
+online/SDGFxUI/ButtonTooltip/PauseKill	SDGFxUI/ButtonTooltip		Kill yourself and respawn.	自杀并重生。
+online/SDGFxUI/ButtonTooltip/PauseResume	SDGFxUI/ButtonTooltip		Return to gameplay.	返回游戏。
+online/SDGFxUI/ButtonTooltip/PlayAll	SDGFxUI/ButtonTooltip		Play all tutorial videos.	播放所有教程视频。
+online/SDGFxUI/ButtonTooltip/PreferredFaction	SDGFxUI/ButtonTooltip		Always matchmake into your preferred gang if a space is available.	匹配比赛时，只要有空位，就总是加入你偏好的帮派。
+online/SDGFxUI/ButtonTooltip/Prestige	SDGFxUI/ButtonTooltip		Select this to Prestige and increase your Arkham Online Rating.	选择此项进行声望晋升，提高你的阿卡姆在线评级。
+online/SDGFxUI/ButtonTooltip/PushToTalk	SDGFxUI/ButtonTooltip		Enable push to talk.	启用按键通话。
+online/SDGFxUI/ButtonTooltip/QuickMatch	SDGFxUI/ButtonTooltip		Set match preferences and join an existing lobby.	设置比赛偏好，并加入已有的大厅。
+online/SDGFxUI/ButtonTooltip/QuickMatchStart	SDGFxUI/ButtonTooltip		Join an existing lobby.	加入已有的大厅。
+online/SDGFxUI/ButtonTooltip/RBGadgetsVideo	SDGFxUI/ButtonTooltip		Learn the basics of using Robin's various gadgets in Arkham Origins Multiplayer.	学习在《阿卡姆起源》多人游戏中使用罗宾各种装备的基础知识。
+online/SDGFxUI/ButtonTooltip/RobinLoadout	SDGFxUI/ButtonTooltip		Change Robin's skin.	更改罗宾的皮肤。
+online/SDGFxUI/ButtonTooltip/StorageDevice	SDGFxUI/ButtonTooltip		Change your Xbox storage device.	更改你的Xbox存储设备。
+online/SDGFxUI/ButtonTooltip/Store	SDGFxUI/ButtonTooltip		Purchase Cobblepot bundles to enhance your arsenal.	购买科波特礼包，增强你的军火库。
+online/SDGFxUI/ButtonTooltip/Subtitles	SDGFxUI/ButtonTooltip		Enable dialog subtitles.	启用对白字幕。
+online/SDGFxUI/ButtonTooltip/SuperVillainVideo	SDGFxUI/ButtonTooltip		Learn how to play as the Super-Villains in Arkham Origins Multiplayer.	学习如何在《阿卡姆起源》多人游戏中扮演超级反派。
+online/SDGFxUI/ButtonTooltip/SwapLRStick	SDGFxUI/ButtonTooltip		Swap stick functionality for left handed players.	为左撇子玩家互换摇杆功能。
+online/SDGFxUI/ButtonTooltip/SwapLRStickPC	SDGFxUI/ButtonTooltip		Swap stick functionality for left handed players.	为左撇子玩家互换摇杆功能。
+online/SDGFxUI/ButtonTooltip/SwapLRStickPS3	SDGFxUI/ButtonTooltip		Swap stick functionality for left handed players.	为左撇子玩家互换摇杆功能。
+online/SDGFxUI/ButtonTooltip/SwapLRStickXbox	SDGFxUI/ButtonTooltip		Swap stick functionality for left handed players.	为左撇子玩家互换摇杆功能。
+online/SDGFxUI/ButtonTooltip/ThugBasicVideo	SDGFxUI/ButtonTooltip		Learn the basics as playing as an Elite in Arkham Origins Multiplayer.	学习在《阿卡姆起源》多人游戏中扮演精英的基础知识。
+online/SDGFxUI/ButtonTooltip/ThugXAxisSens	SDGFxUI/ButtonTooltip		Adjust the horizontal camera look sensitivity (controller only).	调整镜头水平方向的灵敏度（仅限手柄）。
+online/SDGFxUI/ButtonTooltip/ThugYAxisSens	SDGFxUI/ButtonTooltip		Adjust the vertical camera look sensitivity (controller only).	调整镜头垂直方向的灵敏度（仅限手柄）。
+online/SDGFxUI/ButtonTooltip/TriggerFlip	SDGFxUI/ButtonTooltip		Swap L1 button with L2 button and R1 button with R2 button.	将L1键与L2键互换，R1键与R2键互换。
+online/SDGFxUI/ButtonTooltip/UseSixAxisControls	SDGFxUI/ButtonTooltip		Enable motion sensor function for flight control.	启用动作感应功能来操控飞行。
+online/SDGFxUI/ButtonTooltip/Videos	SDGFxUI/ButtonTooltip		View tutorials and unlocked videos.	查看教程和已解锁的视频。
+online/SDGFxUI/ButtonTooltip/VoiceChat	SDGFxUI/ButtonTooltip		Enable voice chat.	启用语音聊天。
+online/SDGFxUI/ButtonTooltip/VolumeDialogue	SDGFxUI/ButtonTooltip		Adjust the volume of in game dialog.	调整游戏内对白的音量。
+online/SDGFxUI/ButtonTooltip/VolumeMusic	SDGFxUI/ButtonTooltip		Adjust the volume of music.	调整音乐的音量。
+online/SDGFxUI/ButtonTooltip/VolumeSFX	SDGFxUI/ButtonTooltip		Adjust the volume of sound effects.	调整音效的音量。
+online/SDGFxUI/ButtonTooltip/WBID	SDGFxUI/ButtonTooltip		Create or sign in to your Warner Bros. ID (WBID).	创建或登录你的Warner Bros. ID（WBID）。
+online/SDGFxUI/ButtonTooltip/WeaponAutoSwitch	SDGFxUI/ButtonTooltip		Auto switch weapons when empty.	武器没有弹药时自动切换。
+online/SDGFxUI/ButtonTooltip/XboxLIVE	SDGFxUI/ButtonTooltip		Access Xbox LIVE Party functions.	使用Xbox LIVE派对功能。
+online/SDGFxUI/ButtonTooltip/YInversion	SDGFxUI/ButtonTooltip		Invert camera look controls.	反转镜头视角操控。
+online/SDGFxUI/ButtonToolTip/HeroBasicVideo	SDGFxUI/ButtonToolTip		Learn the basics when playing as the Heroes in Arkham Origins Multiplayer.	学习在《阿卡姆起源》多人游戏中扮演英雄的基础知识。
+online/SDGFxUI/ButtonToolTip/HeroControl	SDGFxUI/ButtonToolTip		View the hero control scheme.	查看英雄的操作方案。
+online/SDGFxUI/ControlSchemes/ECSKU_Aim	SDGFxUI/ControlSchemes		Aim	瞄准
+online/SDGFxUI/ControlSchemes/ECSKU_ChangeWeapon	SDGFxUI/ControlSchemes		Change Weapon	更换武器
+online/SDGFxUI/ControlSchemes/ECSKU_Cover	SDGFxUI/ControlSchemes		Use Cover	使用掩体
+online/SDGFxUI/ControlSchemes/ECSKU_EnhancedVision	SDGFxUI/ControlSchemes		Enhanced Vision	增强视野
+online/SDGFxUI/ControlSchemes/ECSKU_Evade	SDGFxUI/ControlSchemes		Evade (Double Tap)	闪避（按两下）
+online/SDGFxUI/ControlSchemes/ECSKU_Fire	SDGFxUI/ControlSchemes		Fire	开火
+online/SDGFxUI/ControlSchemes/ECSKU_Grenade	SDGFxUI/ControlSchemes		Grenade	手榴弹
+online/SDGFxUI/ControlSchemes/ECSKU_Interact	SDGFxUI/ControlSchemes		Interact	互动
+online/SDGFxUI/ControlSchemes/ECSKU_ItemLeft	SDGFxUI/ControlSchemes		Item Select (Left)	选择物品（左）
+online/SDGFxUI/ControlSchemes/ECSKU_ItemRight	SDGFxUI/ControlSchemes		Item Select (Right)	选择物品（右）
+online/SDGFxUI/ControlSchemes/ECSKU_Look	SDGFxUI/ControlSchemes		Look	观察
+online/SDGFxUI/ControlSchemes/ECSKU_Melee	SDGFxUI/ControlSchemes		Melee	近战
+online/SDGFxUI/ControlSchemes/ECSKU_Move	SDGFxUI/ControlSchemes		Move	移动
+online/SDGFxUI/ControlSchemes/ECSKU_PauseMenu	SDGFxUI/ControlSchemes		Pause Menu	暂停菜单
+online/SDGFxUI/ControlSchemes/ECSKU_RCDeviceActivate	SDGFxUI/ControlSchemes		Use Ability (RC Gadgets)	使用能力（遥控装置）
+online/SDGFxUI/ControlSchemes/ECSKU_RCDeviceBoost	SDGFxUI/ControlSchemes		Boost (RC Gadgets)	加速（遥控装置）
+online/SDGFxUI/ControlSchemes/ECSKU_RCDeviceBrake	SDGFxUI/ControlSchemes		Brake (RC Gadgets)	刹车（遥控装置）
+online/SDGFxUI/ControlSchemes/ECSKU_Reload	SDGFxUI/ControlSchemes		Reload	换弹匣
+online/SDGFxUI/ControlSchemes/ECSKU_Scoreboard	SDGFxUI/ControlSchemes		Scoreboard	记分板
+online/SDGFxUI/ControlSchemes/ECSKU_Sprint	SDGFxUI/ControlSchemes		Sprint (Hold)	冲刺（按住）

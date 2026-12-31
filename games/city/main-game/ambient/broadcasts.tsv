@@ -1,0 +1,61 @@
+id	scene	speaker	en	zh
+CHAR_HARLEY.End/End_01	CHAR_HARLEY/End	哈莉·奎茵	There, there.	好啦，好啦。
+CHAR_HARLEY.End/End_02	CHAR_HARLEY/End	哈莉·奎茵	Hush little baby, don't say a word, momma's gonna kill for you the whole damn world.	小宝贝，快别哭，妈妈为你杀光全世界。
+CHAR_HARLEY.HARLEY_HEADS/HARLEY_HEADS_01	CHAR_HARLEY/HARLEY_HEADS	哈莉·奎茵	What? I'm busy.	干吗？我忙着呢。
+CHAR_HARLEY.HARLEY_HEADS/HARLEY_HEADS_02	CHAR_HARLEY/HARLEY_HEADS	哈莉·奎茵	Listen, if anyone asks about Mister J, tell them he's fine. No, don't tell them anything. Well, tell them that you're not going to talk about it, and then shoot them in the face. OK?	听着，要是有人问起J先生，就说他好得很。不对，什么都别告诉他们。那就说你不打算谈这个，然后往他们脸上开一枪。行吗？
+CHAR_HARLEY.HARLEY_HEADS/HARLEY_HEADS_03	CHAR_HARLEY/HARLEY_HEADS	哈莉·奎茵	Keep this to yourself, but I think Batman may be here. If you see him, kill him!	别告诉别人，我觉得蝙蝠侠可能来了。要是看见他，就宰了他！
+CHAR_HARLEY.HARLEY_HEADS/HARLEY_HEADS_04	CHAR_HARLEY/HARLEY_HEADS	哈莉·奎茵	Hello? Is this thing on?	喂？这东西开着吗？
+CHAR_HARLEY.HARLEY_HEADS/HARLEY_HEADS_05	CHAR_HARLEY/HARLEY_HEADS	哈莉·奎茵	If you don't stop pressing that button, I'll... I'll tell my Joker and he will be sooooo angry.	你再不停地按那个按钮，我就……我就告诉我的小丑，他会气得不得了哦。
+Harley_not_there_01	CHAR_HARLEY/Harley_not_there	哈莉·奎茵	I'm sorry, bozo, I can't come to the phone right now. I'm probably off doing something top secret for Mister J, so I can't tell you what it is.	抱歉啦，傻瓜，我现在没法接电话。我大概正在给J先生办什么绝密的事呢，所以不能告诉你是什么。
+Harley_not_there_02	CHAR_HARLEY/Harley_not_there	哈莉·奎茵	All you need to know is that you should be doing some work and keeping the Steel Mill free of bat infestations. Understand?	你只要知道，你应该好好干活，别让钢铁厂闹蝙蝠。懂吗？
+Insult_BM_Insult_fight	CHAR_HARLEY/Insult_BM	哈莉·奎茵	Hey, Bat-Brain! Don't ya have somewhere better to be?	嘿，蝙蝠脑袋！你就没有更好的地方可去吗？
+Insult_BM_Insult_fight-8	CHAR_HARLEY/Insult_BM	哈莉·奎茵	If he gets up, I'm gonna knock you boys down. Permanently!	他要是爬起来，我就把你们几个放倒，叫你们永远起不来！
+Insult_BM_Insult_fight-9	CHAR_HARLEY/Insult_BM	哈莉·奎茵	You need a bandage, Bats?	要不要给你拿条绷带，蝙蝠仔？
+Insult_BM_Insult_fight-10	CHAR_HARLEY/Insult_BM	哈莉·奎茵	Is all that blood getting in your eyes, B-Man?	那么多血，是不是流进你眼睛里啦，蝙蝠佬？
+Insult_BM_Insult_fight-11	CHAR_HARLEY/Insult_BM	哈莉·奎茵	There's no place to hide, B-man. My boys will find you and beat the living crap outta you.	你没地方躲的，蝙蝠佬。我的弟兄们会找到你，把你揍个半死。
+Insult_BM_Insult_fight-2	CHAR_HARLEY/Insult_BM	哈莉·奎茵	I hope my boys hurt you real bad.	但愿我的弟兄们把你打得疼死。
+Insult_BM_Insult_fight-3	CHAR_HARLEY/Insult_BM	哈莉·奎茵	You deserve every smack in the face you get, Bat-Brain.	你脸上挨的每一下都活该，蝙蝠脑袋。
+Insult_BM_Insult_fight-4	CHAR_HARLEY/Insult_BM	哈莉·奎茵	Get him on the ground and kick him hard.	把他按在地上，给我狠狠地踢。
+Insult_BM_Insult_fight-5	CHAR_HARLEY/Insult_BM	哈莉·奎茵	Give him a kick from Mister J!	替J先生踢他一脚！
+Insult_BM_Insult_fight-6	CHAR_HARLEY/Insult_BM	哈莉·奎茵	I want him dead! Dead, dead, dead, dead, dead, dead. Understand?	我要他死！死，死，死，死，死，死。懂吗？
+Insult_BM_Insult_fight-7	CHAR_HARLEY/Insult_BM	哈莉·奎茵	You guys need to make sure you hit him hard this time.	这回你们可得狠狠地揍他。
+AnswerMachine_One_A_01	CHAR_JOKER/AnswerMachine_One_A	语音留言	You have one missed call. Call received three hours go.	您有一通未接来电。来电时间，三小时前。
+Approach_steel_intro_APPROACH_STEEL_PA_01	CHAR_JOKER/Approach_steel_intro	小丑	Welcome, inmates. You are now taking your first, tentative steps towards a better world. A world of fun, mischief and best of all, a world where the only person you need to answer to is yours truly.	欢迎，囚犯们。你们正迈出试探性的第一步，走向一个更美好的世界。一个充满欢乐和恶作剧的世界，而最棒的是，在这个世界里，你只需要听一个人的，那就是在下。
+APPROACH_STEEL_PA_02	CHAR_JOKER/APPROACH_STEEL_PA	小丑	I know what you guys are thinking. Is it all true? Is life at Joker Enterprises everything it's rumored to be? Sadly, it is. All of it. But look on the bright side. At least you know what you're getting yourself into and I can promise you this. You'll never leave.	我知道你们在想什么。那都是真的吗？在小丑企业里的日子，真像传说中那样吗？很遗憾，是真的。全都是真的。不过，往好处想。至少你知道自己掉进了什么火坑，而且我可以向你保证。你永远别想出去。
+APPROACH_STEEL_PA_03	CHAR_JOKER/APPROACH_STEEL_PA	小丑	Here at Joker Enterprises, I don't take the best, in fact, looking at some of these bozos, I'm not even sure I take the worst. Most of them definitely missed all the branches of the brain tree when they fell out of the sky, but you know what? I don't care.	在小丑企业，我收的不是最好的。说实话，看看这几个傻瓜，我都不敢说他们够得上最差的。他们大多数人从天上掉下来的时候，肯定一根智慧树的树枝都没碰着。不过你知道吗？我不在乎。
+APPROACH_STEEL_PA_04	CHAR_JOKER/APPROACH_STEEL_PA	小丑	If you're with me, the only things I demand, except for a murderous attitude and stunning good looks, is loyalty and obedience. If you're with me, I can promise you that I will be behind you all the way. Sometimes, that might mean I'm locked up tight in a bomb proof bunker behind you, but don't worry. I'll always make sure that you are there to protect me.	你要是跟了我，除了一颗杀人的心和一副迷死人的长相，我只要求两样，忠诚和服从。你要是跟了我，我可以保证，我永远都在你背后支持你。有时候呢，我可能是锁在你背后一个防爆的地堡里，不过别担心。我一定会让你挡在前面保护我的。
+APPROACH_STEEL_PA_05	CHAR_JOKER/APPROACH_STEEL_PA	小丑	All new recruits will be subject to a mandatory full body search; inside and out. I know some of you may feel a little uncomfortable at the idea of having a giant Russian mercenary perform a full cavity search, but don't worry, he nearly always manages to not tear anything too vital. You may even enjoy it, I know I did.	所有新人都必须接受全身搜查；里里外外都搜。我知道，一想到要让一个俄罗斯巨汉雇佣兵来搜遍全身每一个洞，你们有些人可能会不大自在，不过别担心，他差不多每次都能做到，不扯坏什么太要紧的东西。没准你还会喜欢呢，反正我挺喜欢的。
+Come_to_theatre_01	CHAR_JOKER/Come_to_theatre	小丑	Your leading lady's waiting, Batman!	你的女主角在等你呢，蝙蝠侠！
+Come_to_theatre_02	CHAR_JOKER/Come_to_theatre	小丑	Helloooo! Batman! You can hear me, right? It's just, you don't seem to be coming to the movie theatre and I'd hate for you to read the spoilers on the Internet again.	喂——！蝙蝠侠！你听得见，对吧？可你好像没往电影院来，我可不想让你又在网上看到剧透。
+Come_to_theatre_03	CHAR_JOKER/Come_to_theatre	小丑	Well, this is just rude, Batman! I've laid on all this entertainment at the movie theatre and you can even be bothered turning up.	哎，这可太没礼貌了，蝙蝠侠！我在电影院准备了这么多娱乐节目，你居然连来都懒得来。
+Come_to_theatre_04	CHAR_JOKER/Come_to_theatre	小丑	Where are you, Batman?	你在哪儿呢，蝙蝠侠？
+Come_to_theatre_05	CHAR_JOKER/Come_to_theatre	小丑	This is the big opening night, Batman. What's keeping you? Get your cute little ass to the movie theatre, NOW!	今晚可是盛大的首映之夜，蝙蝠侠。什么事把你绊住了？挪挪你可爱的小屁股，到电影院来，马上！
+Come_to_theatre_06	CHAR_JOKER/Come_to_theatre	小丑	Where are you, Batman? I've got your premiere ticket right here in my pocket. It's right here, next to the gaffer tape and the pliers.	你在哪儿呢，蝙蝠侠？你的首映票就在我口袋里。就在这儿，跟布基胶带和老虎钳放在一块儿。
+Come_to_theatre_08	CHAR_JOKER/Come_to_theatre	小丑	Why are you taking so long, Batman? Oh, hold on. I get it. You want me to off this annoying woman, right? I mean, she does go on a bit with all that I am the great blah, blah, mystical mumbo jumbo. I tell you what. I'll do it. But you owe me, OK?	你怎么这么久啊，蝙蝠侠？哦，等等。我懂了。你是想让我替你干掉这个烦人的女人，对吧？她可真能唠叨，什么我乃伟大的某某某，神神叨叨一大堆。这样吧。我来动手。不过你欠我一次，行吧？
+Leaving_to_Movie_01	CHAR_JOKER/Leaving_to_Movie	小丑	I'll see you soon! BYEEEE!	回头见！拜——拜！
+Prank_Killing_01	CHAR_JOKER/Prank_Killing	小丑	Hey, Bats. I've been thinking. It's probably quite difficult for you to fight your way through Arkham City in your current state. I don't think you need me to remind you that you're dying, right? The solution is simple, really. Stop fighting these idiots. Try a different tactic. Kill them.	嘿，蝙蝠仔。我一直在想啊。照你现在的状况，要在阿卡姆之城一路打过去，大概挺吃力的吧。应该不用我提醒你，你快死了，对吧？办法其实很简单。别再跟这帮蠢货打了。换个策略。杀了他们。
+Prank_Killing_02	CHAR_JOKER/Prank_Killing	小丑	Hi, Bats. Now don't go all silent on me. There's nothing to be embarrassed about. You just need to get over this non-killing thing. Let's face it, killing is so much easier than putting all that effort into keeping them alive, isn't it?	嗨，蝙蝠仔。别不吭声嘛。没什么不好意思的。你只是得改掉这个不杀人的毛病。说真的，杀人可比费那么大劲留他们一命容易多了，不是吗？
+Prank_Killing_03	CHAR_JOKER/Prank_Killing	小丑	Kill someone already. Kill, kill, kill, kill, kill, kill! I can see it in your eyes. The anger, the frustration, the hints of repressed sexual tension. Oh, hang on, is that just when you see me?	赶紧杀个人吧。杀，杀，杀，杀，杀，杀！我从你眼里看得出来。愤怒，沮丧，还有一丝压抑的欲火。哦，等等，你是不是只有看见我的时候才这样？
+PA_looping_Perimeter_Wall_02	CHAR_STRANGE/PA_looping	雨果·斯特兰奇	The perimeter wall of Arkham City is patrolled by TYGER operatives. Do not approach the wall. Failure to comply will be met with extreme force.	阿卡姆之城的外围墙由TYGER人员巡逻。不得靠近围墙。不服从者，将以极端武力处置。
+PA_looping_Perimeter_Wall_03	CHAR_STRANGE/PA_looping	雨果·斯特兰奇	The perimeter wall is out of bounds to all residents of Arkham City.	外围墙是禁区，阿卡姆之城的所有居民不得靠近。
+PA_looping_Perimeter_Wall_06	CHAR_STRANGE/PA_looping	雨果·斯特兰奇	Do not attempt to access the perimeter wall.	不得试图接近外围墙。
+PA_looping_Perimeter_Wall_09	CHAR_STRANGE/PA_looping	雨果·斯特兰奇	The perimeter wall separates you from the good people of Gotham City. It is there to protect them from all residents of Arkham City.	外围墙将你们与善良的哥谭市民隔开。它的作用，是保护他们免受阿卡姆之城居民的侵害。
+PA_looping_StrangeLoop_01	CHAR_STRANGE/PA_looping	雨果·斯特兰奇	Prisoners of Arkham City: You have given up your basic human rights because of your crimes against society. Gotham is a safer place without you. You are responsible for your own survival within this facility.	阿卡姆之城的囚犯们：你们对社会犯下罪行，已经放弃了基本人权。没有你们，哥谭更加安全。在本设施内，生死由你们自行负责。
+PA_looping_StrangeLoop_02	CHAR_STRANGE/PA_looping	雨果·斯特兰奇	Do not attempt to escape from this facility. TYGER operatives will pacify any attempted escape with extreme prejudice.	不得试图逃离本设施。任何越狱企图，TYGER人员都将格杀勿论。
+PA_looping_StrangeLoop_03	CHAR_STRANGE/PA_looping	雨果·斯特兰奇	The containment wall surrounding Arkham City is designated out of bounds to all prisoners. Do not approach the containment wall.	环绕阿卡姆之城的隔离墙已划为禁区，所有囚犯不得进入。不得靠近隔离墙。
+PA_looping_StrangeLoop_04	CHAR_STRANGE/PA_looping	雨果·斯特兰奇	Arkham City provides regular food drops at designated points throughout the day. Food drops will only occur at these times and in these locations. Prisoners are responsible for ensuring food is distributed fairly.	阿卡姆之城每天定时在指定地点空投食物。食物只在规定的时间和地点投放。囚犯须自行负责，确保食物公平分配。
+PA_looping_StrangeLoop_05	CHAR_STRANGE/PA_looping	雨果·斯特兰奇	All prisoners must surrender themselves for psychological profiling at regular stages. Refusal will not be tolerated.	所有囚犯必须定期接受心理侧写。拒绝者绝不姑息。
+PA_looping_StrangeLoop_06	CHAR_STRANGE/PA_looping	雨果·斯特兰奇	Arkham City is an equal opportunities penal facility. So called super-criminals will not be afforded any special treatment.	阿卡姆之城是一座人人平等的监狱。所谓的超级罪犯，不会享有任何特殊待遇。
+PA_looping_StrangeLoop_07	CHAR_STRANGE/PA_looping	雨果·斯特兰奇	All Arkham prisoners are responsible for their own care. Limited medical resources are available to all prisoners in the Arkham Medical Center.	阿卡姆的所有囚犯须自行负责自己的健康。阿卡姆医疗中心向所有囚犯提供有限的医疗资源。
+PROTOCOL_count_01	CHAR_STRANGE/PROTOCOL_count	雨果·斯特兰奇	Protocol Ten will commence in 10 hours.	十号协议将在10小时后开始。
+PROTOCOL_count_02	CHAR_STRANGE/PROTOCOL_count	雨果·斯特兰奇	Protocol Ten will commence in 9 hours.	十号协议将在9小时后开始。
+PROTOCOL_count_04	CHAR_STRANGE/PROTOCOL_count	雨果·斯特兰奇	Protocol Ten will commence in 7 hours.	十号协议将在7小时后开始。
+PROTOCOL_count_05	CHAR_STRANGE/PROTOCOL_count	雨果·斯特兰奇	Protocol Ten will commence in 6 hours.	十号协议将在6小时后开始。
+PROTOCOL_count_06	CHAR_STRANGE/PROTOCOL_count	雨果·斯特兰奇	Protocol Ten will commence in 5 hours.	十号协议将在5小时后开始。
+PROTOCOL_count_07	CHAR_STRANGE/PROTOCOL_count	雨果·斯特兰奇	Protocol Ten will commence in 4 hours.	十号协议将在4小时后开始。
+PROTOCOL_count_09	CHAR_STRANGE/PROTOCOL_count	雨果·斯特兰奇	Protocol Ten will commence in 2 hours.	十号协议将在2小时后开始。
+PROTOCOL_count_10	CHAR_STRANGE/PROTOCOL_count	雨果·斯特兰奇	Protocol Ten will commence in 1 hour.	十号协议将在1小时后开始。
+PROTOCOL_count_11	CHAR_STRANGE/PROTOCOL_count	雨果·斯特兰奇	Protocol Ten will commence in 30 minutes.	十号协议将在30分钟后开始。
+PROTOCOL_count_11b	CHAR_STRANGE/PROTOCOL_count	雨果·斯特兰奇	Protocol Ten will commence in 20 minutes.	十号协议将在20分钟后开始。
+PROTOCOL_count_12	CHAR_STRANGE/PROTOCOL_count	雨果·斯特兰奇	Protocol Ten will commence in 15 minutes.	十号协议将在15分钟后开始。
+PROTOCOL_count_13	CHAR_STRANGE/PROTOCOL_count	雨果·斯特兰奇	Protocol Ten will commence in 10 minutes.	十号协议将在10分钟后开始。

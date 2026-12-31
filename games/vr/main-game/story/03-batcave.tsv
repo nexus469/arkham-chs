@@ -1,0 +1,98 @@
+id	scene	speaker	en	zh
+DIALOGUE_KINKS_BATCAVE_SUIT_UP_01	穿上战衣/BATCAVE_SUIT_UP_01	蝙蝠电脑	Welcome. Suit-up sequence initiated.	欢迎。着装程序已启动。
+DIALOGUE_KINKS_BATCAVE_SUIT_UP_02	穿上战衣/BATCAVE_SUIT_UP_02	蝙蝠电脑	Biometric signature required.	需要生物特征验证。
+DIALOGUE_KINKS_BATCAVE_SUIT_UP_03	穿上战衣/BATCAVE_SUIT_UP_03	蝙蝠电脑	Palm scan required.	需要扫描手掌。
+DIALOGUE_KINKS_BATCAVE_SUIT_UP_04	穿上战衣/BATCAVE_SUIT_UP_04	蝙蝠电脑	Batsuit Version 7.43, ready for deployment.	蝙蝠战衣V7.43，已就绪。
+DIALOGUE_KINKS_BATCAVE_SUIT_UP_05	穿上战衣/BATCAVE_SUIT_UP_05	蝙蝠电脑	Please engage gauntlet apertures.	请将双手伸入臂铠开口。
+DIALOGUE_KINKS_BATCAVE_SUIT_UP_06	穿上战衣/BATCAVE_SUIT_UP_06	蝙蝠电脑	Cowl, ready for deployment.	头罩，已就绪。
+DIALOGUE_KINKS_BATCAVE_SUIT_UP_07	穿上战衣/BATCAVE_SUIT_UP_07	蝙蝠电脑	Please begin cowl calibration routine.	请开始头罩校准程序。
+DIALOGUE_KINKS_BATCAVE_SUIT_UP_08	穿上战衣/BATCAVE_SUIT_UP_08	蝙蝠电脑	Calibrating	正在校准。
+DIALOGUE_KINKS_BATCAVE_SUIT_UP_09	穿上战衣/BATCAVE_SUIT_UP_09	蝙蝠电脑	Calibration complete.	校准完成。
+DIALOGUE_KINKS_BATCAVE_SUIT_UP_10	穿上战衣/BATCAVE_SUIT_UP_10	蝙蝠电脑	Grapnel Gun, ready for deployment. Newest upgrades include high-tensile wire to aid in the navigation of environments and retrieval of distant objects.	抓钩枪，已就绪。最新升级包括高强度绳索，有助于在各种环境中移动，并取回远处的物体。
+DIALOGUE_KINKS_BATCAVE_SUIT_UP_11	穿上战衣/BATCAVE_SUIT_UP_11	蝙蝠电脑	Calibrating targeting.	正在校准瞄准。
+DIALOGUE_KINKS_BATCAVE_SUIT_UP_12	穿上战衣/BATCAVE_SUIT_UP_12	蝙蝠电脑	Please fire Grapnel Gun at target.	请向目标发射抓钩枪。
+DIALOGUE_KINKS_BATCAVE_SUIT_UP_13	穿上战衣/BATCAVE_SUIT_UP_13	蝙蝠电脑	Grapnel Gun targeting calibrated.	抓钩枪瞄准校准完成。
+DIALOGUE_KINKS_BATCAVE_SUIT_UP_14	穿上战衣/BATCAVE_SUIT_UP_14	蝙蝠电脑	Forensics Scanner, ready for deployment. Software update allows for crime scene visualization and multi-layer analysis.	取证扫描仪，已就绪。软件更新后，可以显示犯罪现场画面，并进行多层分析。
+DIALOGUE_KINKS_BATCAVE_SUIT_UP_15	穿上战衣/BATCAVE_SUIT_UP_15	蝙蝠电脑	Calibrating diagnostics.	正在校准诊断功能。
+DIALOGUE_KINKS_BATCAVE_SUIT_UP_17	穿上战衣/BATCAVE_SUIT_UP_17	蝙蝠电脑	Please scan target.	请扫描目标。
+DIALOGUE_KINKS_BATCAVE_SUIT_UP_18	穿上战衣/BATCAVE_SUIT_UP_18	蝙蝠电脑	Calibrating depth analyser.	正在校准深度分析仪。
+DIALOGUE_KINKS_BATCAVE_SUIT_UP_20	穿上战衣/BATCAVE_SUIT_UP_20	蝙蝠电脑	Diagnostics calibrated.	诊断功能校准完成。
+DIALOGUE_KINKS_BATCAVE_SUIT_UP_21	穿上战衣/BATCAVE_SUIT_UP_21	蝙蝠电脑	Batarangs, ready for deployment. Aerodynamically designed for rapid flight and high impact.	蝙蝠镖，已就绪。采用空气动力学设计，飞行迅速，冲击力强。
+DIALOGUE_KINKS_BATCAVE_SUIT_UP_23	穿上战衣/BATCAVE_SUIT_UP_23	蝙蝠电脑	Calibrating targeting.	正在校准瞄准。
+DIALOGUE_KINKS_BATCAVE_SUIT_UP_24	穿上战衣/BATCAVE_SUIT_UP_24	蝙蝠电脑	Please use a Batarang to hit the target.	请用蝙蝠镖击中目标。
+DIALOGUE_KINKS_BATCAVE_SUIT_UP_25	穿上战衣/BATCAVE_SUIT_UP_25	蝙蝠电脑	Batarang targeting calibrated.	蝙蝠镖瞄准校准完成。
+DIALOGUE_KINKS_BATCAVE_SUIT_UP_25b	穿上战衣/BATCAVE_SUIT_UP_25b	蝙蝠电脑	Batarangs equipped to Utility Belt. Hit another target to continue calibration	蝙蝠镖已装入万能腰带。再击中一个目标，继续校准。
+DIALOGUE_KINKS_BATCAVE_SUIT_UP_25c	穿上战衣/BATCAVE_SUIT_UP_25c	蝙蝠电脑	Batarangs equipped to Utility Belt. Hit target to continue calibration.	蝙蝠镖已装入万能腰带。击中目标，继续校准。
+DIALOGUE_KINKS_BATCAVE_SUIT_UP_25d	穿上战衣/BATCAVE_SUIT_UP_25d	蝙蝠电脑	Batarangs equipped to Utility Belt. Hit three targets to continue calibration.	蝙蝠镖已装入万能腰带。击中三个目标，继续校准。
+DIALOGUE_KINKS_BATCAVE_SUIT_UP_25e	穿上战衣/BATCAVE_SUIT_UP_25e	蝙蝠电脑	Hit three targets to continue calibration.	击中三个目标，继续校准。
+DIALOGUE_KINKS_BATCAVE_SUIT_UP_26	穿上战衣/BATCAVE_SUIT_UP_26	蝙蝠电脑	Batsuit calibration complete.	蝙蝠战衣校准完成。
+DIALOGUE_KINKS_BATCAVE_INTRO_01	罗宾和夜翼失联/BATCAVE_INTRO_01	阿尔弗雷德	Ah, sir, you’re here.	啊，先生，您来了。
+DIALOGUE_KINKS_BATCAVE_INTRO_02	罗宾和夜翼失联/BATCAVE_INTRO_02	阿尔弗雷德	I’m afraid I have rather concerning news. Robin failed to report in last night. And now I’m unable to reach Nightwing as well.	恐怕我有个很令人担心的消息。罗宾昨晚没有按时报到。现在，夜翼我也联系不上了。
+DIALOGUE_KINKS_BATCAVE_INTRO_03	罗宾和夜翼失联/BATCAVE_INTRO_03	阿尔弗雷德	It could be coincidence, sir. But it’s unlike them not to respond.	也许只是巧合，先生。但不回话，这不像他们。
+DIALOGUE_KINKS_BATCAVE_INTRO_04	罗宾和夜翼失联/BATCAVE_INTRO_04	阿尔弗雷德	Hopefully the Batcomputer can help you pinpoint their location.	但愿蝙蝠电脑能帮您确定他们的位置。
+DIALOGUE_KINKS_BATCAVE_INTRO_ALT_02	罗宾和夜翼失联/BATCAVE_INTRO_ALT_02	阿尔弗雷德	I’m afraid I have rather concerning news. Robin failed to report in last night. And now I’m unable to reach Nightwing as well.	恐怕我有个很令人担心的消息。罗宾昨晚没有按时报到。现在，夜翼我也联系不上了。
+DIALOGUE_KINKS_BATCAVE_INTRO_ALT_03	罗宾和夜翼失联/BATCAVE_INTRO_ALT_03	阿尔弗雷德	It could be coincidence, sir. But it’s unlike them not to respond.	也许只是巧合，先生。但不回话，这不像他们。
+DIALOGUE_KINKS_BATCAVE_INTRO_ALT_04	罗宾和夜翼失联/BATCAVE_INTRO_ALT_04	阿尔弗雷德	Hopefully the Batcomputer can help you pinpoint their location.	但愿蝙蝠电脑能帮您确定他们的位置。
+DIALOGUE_KINKS_BATCAVE_FIRST_VISIT_INTRO_01a	罗宾和夜翼失联/BATCAVE_FIRST_VISIT_INTRO_01a	阿尔弗雷德	Please let me know when I can brief you on the situation.	您什么时候方便听我说明情况，请告诉我一声。
+DIALOGUE_KINKS_BATCAVE_FIRST_VISIT_ALF_IDLES_03	罗宾和夜翼失联/BATCAVE_FIRST_VISIT_ALF_IDLES_03	阿尔弗雷德	Robin was investigating the Queen Industries murders. He was following a lead when I lost contact.	罗宾在调查奎恩工业的命案。他追查一条线索的时候，我跟他失去了联系。
+DIALOGUE_KINKS_BATCAVE_FIRST_VISIT_ALF_IDLES_04	罗宾和夜翼失联/BATCAVE_FIRST_VISIT_ALF_IDLES_04	阿尔弗雷德	Nightwing messaged to say he’d be in Gotham yesterday evening. Since then… nothing.	夜翼发过消息，说他昨晚会到哥谭。从那以后……就没有音讯了。
+DIALOGUE_KINKS_BATCAVE_FIRST_VISIT_ALF_IDLES_05	罗宾和夜翼失联/BATCAVE_FIRST_VISIT_ALF_IDLES_05	阿尔弗雷德	I’m sure you can locate them using the Batcomputer, sir.	我相信，您用蝙蝠电脑能找到他们的，先生。
+DIALOGUE_KINKS_BATCAVE_FIRST_VISIT_ALF_IDLES_07	罗宾和夜翼失联/BATCAVE_FIRST_VISIT_ALF_IDLES_07	阿尔弗雷德	If just one of them had failed to report in, I wouldn’t be so concerned, but both…	要是只有一个人没有报到，我不会这么担心，可两个人都……
+DIALOGUE_KINKS_BATCAVE_FIRST_VISIT_ALF_IDLES_08	罗宾和夜翼失联/BATCAVE_FIRST_VISIT_ALF_IDLES_08	阿尔弗雷德	You’ll find them, sir. I’m sure.	您会找到他们的，先生。我相信。
+DIALOGUE_KINKS_BATCAVE_FIRST_VISIT_DATABASE_INTERACT_01	用蝙蝠电脑搜寻二人/BATCAVE_FIRST_VISIT_DATABASE_INTERACT_01	蝙蝠侠	Robin and Nightwing have failed to report in. I can use the Batcomputer to locate them.	罗宾和夜翼都没有报到。我可以用蝙蝠电脑找出他们的位置。
+DIALOGUE_KINKS_BATCAVE_FIRST_VISIT_DATABASE_HINT_01	用蝙蝠电脑搜寻二人/BATCAVE_FIRST_VISIT_DATABASE_HINT_01	蝙蝠侠	If I activate Robin and Nightwing’s trackers, I might be able to find them.	要是启动罗宾和夜翼的追踪器，我也许就能找到他们。
+DIALOGUE_KINKS_BATCAVE_FIRST_VISIT_DATABASE_CHECK_LOC_01	用蝙蝠电脑搜寻二人/BATCAVE_FIRST_VISIT_DATABASE_CHECK_LOC_01	蝙蝠侠	Damn it, Nightwing’s tracker could still be online.	该死。夜翼的追踪器可能还在线。
+DIALOGUE_KINKS_BATCAVE_FIRST_VISIT_DATABASE_NIGHTWING_CHECK_LOC_01	用蝙蝠电脑搜寻二人/BATCAVE_FIRST_VISIT_DATABASE_NIGHTWING_CHECK_LOC_01	蝙蝠侠	Nightwing is in central Gotham but why isn’t he responding? I should head to his location, he could be in danger.	夜翼在哥谭市中心，可他为什么不回话？我该去他那儿，他可能有危险。
+DIALOGUE_KINKS_BATCAVE_FIRST_VISIT_DATABASE_NIGHTWING_CHECK_RB_01	用蝙蝠电脑搜寻二人/BATCAVE_FIRST_VISIT_DATABASE_NIGHTWING_CHECK_RB_01	蝙蝠侠	I should check Robin’s last known location beforeI leave.	走之前，我该查一下罗宾最后出现的位置。
+DIALOGUE_KINKS_BATCAVE_FIRST_VISIT_DATABASE_ROBIN_CHECK_LOC_B_01	用蝙蝠电脑搜寻二人/BATCAVE_FIRST_VISIT_DATABASE_ROBIN_CHECK_LOC_B_01	蝙蝠侠	Damn it. I’ve got Nightwing’s location, I should go to him.	该死。我已经知道夜翼的位置了，我该去找他。
+DIALOGUE_KINKS_BATCAVE_FIRST_VISIT_ENCYPTED_MSG_01	用蝙蝠电脑搜寻二人/BATCAVE_FIRST_VISIT_ENCYPTED_MSG_01	阿尔弗雷德	It’s still decrypting, sir.	还在解密，先生。
+DIALOGUE_KINKS_BATCAVE_FIRST_VISIT_BATPHONE_00	收听留言/BATCAVE_FIRST_VISIT_BATPHONE_00	蝙蝠电脑	You have new messages.	您有新留言。
+DIALOGUE_KINKS_BATCAVE_FIRST_VISIT_BATPHONE_00b	收听留言/BATCAVE_FIRST_VISIT_BATPHONE_00b	蝙蝠电脑	Received yesterday at 7:28 PM.	昨天晚上7:28收到。
+DIALOGUE_KINKS_BATCAVE_FIRST_VISIT_BATPHONE_01	收听留言/BATCAVE_FIRST_VISIT_BATPHONE_01	罗宾	Batman, it’s Robin. So, it wasn’t easy but I managed to get a sample of Christina Bell’s blood from the Queen Industries crime scene. I left it with the others. Let me know what it turns up.	蝙蝠侠，我是罗宾。费了不少劲，我总算在奎恩工业的犯罪现场，弄到一份克里斯蒂娜·贝尔的血样。我把它跟别的放在一起了。查出什么，告诉我一声。
+DIALOGUE_KINKS_BATCAVE_FIRST_VISIT_BATPHONE_01b	收听留言/BATCAVE_FIRST_VISIT_BATPHONE_01b	蝙蝠电脑	Next new message.	下一条新留言。
+DIALOGUE_KINKS_BATCAVE_FIRST_VISIT_BATPHONE_01c	收听留言/BATCAVE_FIRST_VISIT_BATPHONE_01c	蝙蝠电脑	Received yesterday at 11:35 PM	昨天晚上11:35收到。
+DIALOGUE_KINKS_BATCAVE_FIRST_VISIT_BATPHONE_02	收听留言/BATCAVE_FIRST_VISIT_BATPHONE_02	阿尔弗雷德	Sir? I’ve been unable to reach Nightwing and Robin. I’m assuming they’re with you but then I have no idea where you are either… Please call me when you get this.	先生？我一直联系不上夜翼和罗宾。我猜他们跟您在一起，可是，我也不知道您在哪儿……听到留言，请给我回电话。
+DIALOGUE_KINKS_BATCAVE_FIRST_VISIT_BATPHONE_03	收听留言/BATCAVE_FIRST_VISIT_BATPHONE_03	蝙蝠电脑	End of messages.	没有更多留言。
+DIALOGUE_KINKS_BATCAVE_FIRST_VISIT_BLOOD_TESTS_AK_01	化验血样/BATCAVE_FIRST_VISIT_BLOOD_TESTS_AK_01	蝙蝠电脑	Albert King sample analysis: Infected with The Joker’s contaminated blood. Current status: In custody at GCPD, charged with three counts of attempted murder.	阿尔伯特·金的样本分析：已被小丑受污染的血液感染。现状：关押在GCPD，被控三项谋杀未遂。
+DIALOGUE_KINKS_BATCAVE_FIRST_VISIT_BLOOD_TESTS_BM_01	化验血样/BATCAVE_FIRST_VISIT_BLOOD_TESTS_BM_01	蝙蝠电脑	Sample analysis: Infected with The Joker’s contaminated blood.	样本分析：已被小丑受污染的血液感染。
+DIALOGUE_KINKS_BATCAVE_FIRST_VISIT_BLOOD_TESTS_CB_01	化验血样/BATCAVE_FIRST_VISIT_BLOOD_TESTS_CB_01	蝙蝠电脑	Christina Bell sample analysis: Infected with The Joker’s contaminated blood. Current status: Wanted for the murder of eleven Queen Industries board members.	克里斯蒂娜·贝尔的样本分析：已被小丑受污染的血液感染。现状：因谋杀奎恩工业十一名董事，正被通缉。
+DIALOGUE_KINKS_BATCAVE_FIRST_VISIT_BLOOD_TESTS_FAIL_01	化验血样/BATCAVE_FIRST_VISIT_BLOOD_TESTS_FAIL_01	蝙蝠电脑	Unable to process blood sample.	无法处理血样。
+DIALOGUE_KINKS_BATCAVE_FIRST_VISIT_BLOOD_TESTS_HA_01	化验血样/BATCAVE_FIRST_VISIT_BLOOD_TESTS_HA_01	蝙蝠电脑	Henry Adams sample analysis: Infected with The Joker’s contaminated blood. Current status: Employed as headmaster at McCallum Academy. No outstanding warrants.	亨利·亚当斯的样本分析：已被小丑受污染的血液感染。现状：在麦卡伦学院担任校长。未被通缉。
+DIALOGUE_KINKS_BATCAVE_FIRST_VISIT_BLOOD_TESTS_JB_01	化验血样/BATCAVE_FIRST_VISIT_BLOOD_TESTS_JB_01	蝙蝠电脑	Jonathan Browne sample analysis: Infected with The Joker’s contaminated blood. Current status: Interned at a private clinic following a violent psychotic episode.	乔纳森·布朗的样本分析：已被小丑受污染的血液感染。现状：精神病发作，有暴力行为，之后被关进一家私人诊所。
+DIALOGUE_KINKS_BATCAVE_FIRST_VISIT_BLOOD_TESTS_01	化验血样/BATCAVE_FIRST_VISIT_BLOOD_TESTS_01	阿尔弗雷德	Ah. The results will be ready soon, sir.	啊，结果很快就出来，先生。
+DIALOGUE_KINKS_BATCAVE_FIRST_VISIT_BLOOD_TESTS_02	化验血样/BATCAVE_FIRST_VISIT_BLOOD_TESTS_02	蝙蝠电脑	Analyzing blood sample.	正在分析血样。
+DIALOGUE_KINKS_BATCAVE_FIRST_VISIT_BLOOD_TESTS_03	化验血样/BATCAVE_FIRST_VISIT_BLOOD_TESTS_03	蝙蝠电脑	Collecting blood sample.	正在采集血样。
+DIALOGUE_KINKS_BATCAVE_FIRST_VISIT_AR_GAME_ALF_01	蝙蝠镖打靶/BATCAVE_FIRST_VISIT_AR_GAME_ALF_01	阿尔弗雷德	Excellent shot, sir.	投得真准，先生。
+DIALOGUE_KINKS_BATCAVE_FIRST_VISIT_AR_GAME_ALF_02	蝙蝠镖打靶/BATCAVE_FIRST_VISIT_AR_GAME_ALF_02	阿尔弗雷德	Marvellous.	妙极了。
+DIALOGUE_KINKS_BATCAVE_FIRST_VISIT_AR_GAME_ALF_03	蝙蝠镖打靶/BATCAVE_FIRST_VISIT_AR_GAME_ALF_03	阿尔弗雷德	Perfect.	完美。
+DIALOGUE_KINKS_BATCAVE_FIRST_VISIT_AR_GAME_ALF_04	蝙蝠镖打靶/BATCAVE_FIRST_VISIT_AR_GAME_ALF_04	阿尔弗雷德	Good shot!	好准！
+DIALOGUE_KINKS_BATCAVE_FIRST_VISIT_AR_GAME_ALF_05	蝙蝠镖打靶/BATCAVE_FIRST_VISIT_AR_GAME_ALF_05	阿尔弗雷德	Bravo, Master Bruce.	漂亮，布鲁斯少爷。
+DIALOGUE_KINKS_BATCAVE_FIRST_VISIT_AR_GAME_ALF_06	蝙蝠镖打靶/BATCAVE_FIRST_VISIT_AR_GAME_ALF_06	阿尔弗雷德	Robin and Nightwing are still missing, Master Bruce…	罗宾和夜翼还下落不明呢，布鲁斯少爷……
+DIALOGUE_KINKS_BATCAVE_FIRST_VISIT_AR_GAME_ALF_B_01	蝙蝠镖打靶/BATCAVE_FIRST_VISIT_AR_GAME_ALF_B_01	阿尔弗雷德	Excellent shot, sir.	投得真准，先生。
+DIALOGUE_KINKS_BATCAVE_FIRST_VISIT_AR_GAME_ALF_B_02	蝙蝠镖打靶/BATCAVE_FIRST_VISIT_AR_GAME_ALF_B_02	阿尔弗雷德	Marvellous.	妙极了。
+DIALOGUE_KINKS_BATCAVE_FIRST_VISIT_AR_GAME_ALF_B_03	蝙蝠镖打靶/BATCAVE_FIRST_VISIT_AR_GAME_ALF_B_03	阿尔弗雷德	Perfect.	完美。
+DIALOGUE_KINKS_BATCAVE_FIRST_VISIT_AR_GAME_ALF_B_04	蝙蝠镖打靶/BATCAVE_FIRST_VISIT_AR_GAME_ALF_B_04	阿尔弗雷德	Good shot!	好准！
+DIALOGUE_KINKS_BATCAVE_FIRST_VISIT_AR_GAME_ALF_B_05	蝙蝠镖打靶/BATCAVE_FIRST_VISIT_AR_GAME_ALF_B_05	阿尔弗雷德	Bravo, Master Bruce.	漂亮，布鲁斯少爷。
+DIALOGUE_KINKS_BATCAVE_FIRST_VISIT_AR_GAME_ALF_B_06	蝙蝠镖打靶/BATCAVE_FIRST_VISIT_AR_GAME_ALF_B_06	阿尔弗雷德	Robin and Nightwing are still missing, Master Bruce…	罗宾和夜翼还下落不明呢，布鲁斯少爷……
+DIALOGUE_KINKS_BATCAVE_FIRST_VISIT_AR_GAME_BC_01	蝙蝠镖打靶/BATCAVE_FIRST_VISIT_AR_GAME_BC_01	蝙蝠电脑	Activating target range.	正在启动靶场。
+DIALOGUE_KINKS_BATCAVE_FIRST_VISIT_AR_GAME_PB_01	蝙蝠镖打靶/BATCAVE_FIRST_VISIT_AR_GAME_PB_01	阿尔弗雷德	A new personal best, Master Bruce. Congratulations.	新的个人最佳，布鲁斯少爷。恭喜您。
+DIALOGUE_KINKS_BATCAVE_FIRST_VISIT_AR_GAME_PB_02	蝙蝠镖打靶/BATCAVE_FIRST_VISIT_AR_GAME_PB_02	阿尔弗雷德	I believe that’s a new record, sir.	我想，这是新纪录，先生。
+DIALOGUE_KINKS_BATCAVE_FIRST_VISIT_AR_GAME_PB_03	蝙蝠镖打靶/BATCAVE_FIRST_VISIT_AR_GAME_PB_03	阿尔弗雷德	You’ve broken your record, sir. Well done.	您打破了自己的纪录，先生。干得好。
+DIALOGUE_KINKS_BATCAVE_FIRST_VISIT_AR_GAME_01	蝙蝠镖打靶/BATCAVE_FIRST_VISIT_AR_GAME_01	蝙蝠电脑	Augmented reality target practice initiated.	增强现实打靶练习开始。
+DIALOGUE_KINKS_BATCAVE_FIRST_VISIT_AR_GAME_02	蝙蝠镖打靶/BATCAVE_FIRST_VISIT_AR_GAME_02	蝙蝠电脑	Target destroyed.	目标已摧毁。
+DIALOGUE_KINKS_BATCAVE_FIRST_VISIT_AR_GAME_03	蝙蝠镖打靶/BATCAVE_FIRST_VISIT_AR_GAME_03	蝙蝠电脑	Target missed.	未命中目标。
+DIALOGUE_KINKS_BATCAVE_FIRST_VISIT_AR_GAME_04	蝙蝠镖打靶/BATCAVE_FIRST_VISIT_AR_GAME_04	蝙蝠电脑	Simulation ended.	模拟结束。
+DIALOGUE_KINKS_BATCAVE_FIRST_VISIT_ALF_GARAGE_01	车库：选车出发/BATCAVE_FIRST_VISIT_ALF_GARAGE_01	阿尔弗雷德	Sir, I’ve readied the Batwing and the Batmobile for deployment. If Master Grayson’s in trouble every second may count.	先生，我已经备好蝙蝠战机和蝙蝠车，随时可以出动。格雷森少爷要是有麻烦，每一秒都很要紧。
+DIALOGUE_KINKS_BATCAVE_FIRST_VISIT_ALF_GARAGE_02	车库：选车出发/BATCAVE_FIRST_VISIT_ALF_GARAGE_02	阿尔弗雷德	I’m glad we’ve located Master Grayson, sir. But why isn’t he responding?	很高兴我们找到格雷森少爷了，先生。可他为什么不回话？
+DIALOGUE_KINKS_BATCAVE_FIRST_VISIT_ALF_GARAGE_03	车库：选车出发/BATCAVE_FIRST_VISIT_ALF_GARAGE_03	阿尔弗雷德	Still no response from either of them. I’ll keep trying, sir.	他们俩还是都没有回话。我会继续试的，先生。
+DIALOGUE_KINKS_BATCAVE_FIRST_VISIT_ALF_GARAGE_04	车库：选车出发/BATCAVE_FIRST_VISIT_ALF_GARAGE_04	阿尔弗雷德	You’ll get there sooner by car, sir. And we may not have time to waste.	您开车去会更快，先生。我们也许没有时间可以浪费了。
+DIALOGUE_KINKS_BATCAVE_FIRST_VISIT_ALF_GARAGE_05	车库：选车出发/BATCAVE_FIRST_VISIT_ALF_GARAGE_05	阿尔弗雷德	Please, sir, if there’s anything else I can do…	拜托，先生，要是还有什么我能做的……
+DIALOGUE_KINKS_BATCAVE_GARAGE_BATTLE_01	车库：选车出发/BATCAVE_GARAGE_BATTLE_01	蝙蝠电脑	Battle Mode engaged.	战斗模式已启用。
+DIALOGUE_KINKS_BATCAVE_GARAGE_INFO_ON_01	车库：选车出发/BATCAVE_GARAGE_INFO_ON_01	蝙蝠电脑	Diagnostic mode engaged.	诊断模式已启用。
+DIALOGUE_KINKS_BATCAVE_GARAGE_INTRO_01	车库：选车出发/BATCAVE_GARAGE_INTRO_01	蝙蝠电脑	Welcome. Please select vehicle.	欢迎。请选择载具。
+DIALOGUE_KINKS_BATCAVE_GARAGE_NO_LOC_01	车库：选车出发/BATCAVE_GARAGE_NO_LOC_01	蝙蝠电脑	No location selected.	未选择地点。
+DIALOGUE_KINKS_BATCAVE_GARAGE_NW_01	车库：选车出发/BATCAVE_GARAGE_NW_01	蝙蝠电脑	Setting navigation coordinates: Nightwing’s current location.	正在设定导航坐标：夜翼当前位置。
+DIALOGUE_KINKS_BATCAVE_GARAGE_PURSUIT_01	车库：选车出发/BATCAVE_GARAGE_PURSUIT_01	蝙蝠电脑	Pursuit Mode engaged.	追击模式已启用。
+DIALOGUE_KINKS_BATCAVE_GARAGE_SELECT_01	车库：选车出发/BATCAVE_GARAGE_SELECT_01	蝙蝠电脑	Vehicle selected.	已选择载具。
+DIALOGUE_KINKS_BATCAVE_GARAGE_THRUSTERS_01	车库：选车出发/BATCAVE_GARAGE_THRUSTERS_01	蝙蝠电脑	Thrusters engaged.	推进器已启用。
+DIALOGUE_KINKS_BATCAVE_GARAGE_OUTRO_01	车库：选车出发/BATCAVE_GARAGE_OUTRO_01	阿尔弗雷德	Godspeed, Master Bruce. Sir, you’re nearing Master Grayson’s tracking beacon. Have you found him?	祝您一路平安，布鲁斯少爷。先生，您正在接近格雷森少爷的追踪信标。您找到他了吗？

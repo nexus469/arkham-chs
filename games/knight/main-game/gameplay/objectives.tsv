@@ -1,0 +1,302 @@
+id	scene	speaker	en	zh
+FRONTEND/Objectives/Ch0_Main_Suspicious_Chr1	FRONTEND/Objectives		Confront Smoking Customer	上前劝阻抽烟的客人
+FRONTEND/Objectives/Ch1_Main_1	FRONTEND/Objectives		Stop Scarecrow from detonating the fear toxin bomb	阻止稻草人引爆恐惧毒素炸弹
+FRONTEND/Objectives/Ch1_Main_1_Sub_0	FRONTEND/Objectives		Meet Commissioner Gordon by the Bat-Signal on the GCPD rooftop	到GCPD楼顶的蝙蝠信号灯旁与戈登局长见面
+FRONTEND/Objectives/Ch1_Main_1_Sub_1	FRONTEND/Objectives		Interrogate the driver of the military vehicle for information on Scarecrow	审问军用车辆的司机，获取稻草人的情报
+FRONTEND/Objectives/Ch1_Main_1_Sub_11	FRONTEND/Objectives		Use the antenna at the Falcone Shipping Yard to locate Scarecrow	使用法尔科内货运场的天线定位稻草人
+FRONTEND/Objectives/Ch1_Main_1_Sub_12	FRONTEND/Objectives		Destroy the incoming drone tanks	摧毁来袭的无人坦克
+FRONTEND/Objectives/Ch1_Main_1_Sub_13	FRONTEND/Objectives		Rendezvous with Gordon at the ACE Chemicals plant	到ACE化工厂与戈登会合
+FRONTEND/Objectives/Ch1_Main_1_Sub_14	FRONTEND/Objectives		Run Battle Mode weapon energy system diagnostics	运行战斗模式武器能量系统诊断
+FRONTEND/Objectives/Ch1_Main_1_Sub_1b	FRONTEND/Objectives		Interrogate the driver of the military vehicle for information on Scarecrow	审问军用车辆的司机，获取稻草人的情报
+FRONTEND/Objectives/Ch1_Main_1_Sub_2	FRONTEND/Objectives		Investigate Scarecrow’s safe house	调查稻草人的安全屋
+FRONTEND/Objectives/Ch1_Main_1_Sub_3	FRONTEND/Objectives		Take Ivy to the GCPD Lockup	带毒藤女去GCPD拘留所
+FRONTEND/Objectives/Ch1_Main_1_Sub_4_04	FRONTEND/Objectives		Destroy the squadron of drone tanks occupying Panessa Studios	摧毁占据潘尼萨制片厂的无人坦克中队
+FRONTEND/Objectives/Ch1_Main_1_Sub_4_14	FRONTEND/Objectives		Destroy the two groups of drone tanks occupying the city streets (1/2)	摧毁占据城市街道的两队无人坦克 (1/2)
+FRONTEND/Objectives/Ch1_Main_1_Sub_5	FRONTEND/Objectives		Meet Oracle at the Clock Tower to help locate Scarecrow	到钟楼与神谕见面，请她帮忙定位稻草人
+FRONTEND/Objectives/Ch1_Main_1_Sub_6	FRONTEND/Objectives		Use the Panessa Studios Antenna to pinpoint Scarecrow’s location	使用潘尼萨制片厂的天线锁定稻草人的位置
+FRONTEND/Objectives/Ch1_Main_1_Sub_7	FRONTEND/Objectives		Collect the Power Winch for the Batmobile	领取蝙蝠车的动力绞盘
+FRONTEND/Objectives/Ch1_Main_1_Sub_8	FRONTEND/Objectives		Power up the Panessa Studios Antenna with the Batmobile Power Winch	用蝙蝠车的动力绞盘为潘尼萨制片厂的天线供电
+FRONTEND/Objectives/Ch1_Main_1_Sub_9	FRONTEND/Objectives		Collect the new Batsuit	领取新的蝙蝠战衣
+FRONTEND/Objectives/Ch1_Main_1_Sub_BMob	FRONTEND/Objectives		Rescue the missing police officer	救出失踪的警官
+FRONTEND/Objectives/Ch2_Ace_Main_1_StopScarecrow	FRONTEND/Objectives		Stop Scarecrow from detonating the fear toxin bomb	阻止稻草人引爆恐惧毒素炸弹
+FRONTEND/Objectives/Ch2_Ace_Main_1_Sub_1_LocateWorkers	FRONTEND/Objectives		Rescue the missing ACE Chemicals workers to get information on Scarecrow	营救失踪的ACE化工厂工人，获取稻草人的情报
+FRONTEND/Objectives/Ch2_Ace_Main_1_Sub_1_SubSub_1_UseTerminal	FRONTEND/Objectives		Use the access terminal to retrieve the workers’ personal ID frequencies	使用访问终端，获取工人的个人ID频率
+FRONTEND/Objectives/Ch2_Ace_Main_1_Sub_1_SubSub_2_ScanAce	FRONTEND/Objectives		Scan the ACE Chemicals plant to pinpoint the location of the missing workers	扫描ACE化工厂，锁定失踪工人的位置
+FRONTEND/Objectives/Ch2_Ace_Main_1_Sub_2_RescueWorkers	FRONTEND/Objectives		Rescue the missing ACE Chemicals workers to get information on Scarecrow	营救失踪的ACE化工厂工人，获取稻草人的情报
+FRONTEND/Objectives/Ch2_Ace_Main_1_Sub_2_SubSub_1_OpenGates	FRONTEND/Objectives		Open the main ACE Chemicals gate to allow access for the Batmobile	打开ACE化工厂正门，让蝙蝠车进入
+FRONTEND/Objectives/Ch2_Ace_Main_1_Sub_3_ReturnWorkers	FRONTEND/Objectives		Escort the ACE Chemicals workers to Gordon on the bridge	护送ACE化工厂的工人到桥上与戈登会合
+FRONTEND/Objectives/Ch2_Ace_Main_1_SubSub_1_ReturnWorkerA	FRONTEND/Objectives		Escort the ACE Chemicals worker to Gordon on the bridge	护送ACE化工厂的工人到桥上与戈登会合
+FRONTEND/Objectives/Ch2_Ace_Main_2_StopScarecrow	FRONTEND/Objectives		Stop Scarecrow from blowing up ACE Chemicals	阻止稻草人炸毁ACE化工厂
+FRONTEND/Objectives/Ch2_Ace_Main_3_Escape	FRONTEND/Objectives		Escape ACE Chemicals	逃离ACE化工厂
+FRONTEND/Objectives/Ch2_CityZ_HeadtoACEChemicals	FRONTEND/Objectives		Head to ACE Chemicals	前往ACE化工厂
+FRONTEND/Objectives/Ch2_CityZ_Use_the_Batmobile_to_Triangulate_Scarecrows_Position_from_top_of_Movie_Studios	FRONTEND/Objectives		Go to Panessa Studios and use the Batmobile to scan for Scarecrow’s location	前往潘尼萨制片厂，使用蝙蝠车扫描稻草人的位置
+FRONTEND/Objectives/Ch3_Main_1	FRONTEND/Objectives		Rescue Oracle from the Arkham Knight	从阿卡姆骑士手中救出神谕
+FRONTEND/Objectives/Ch3_Main_1_Sub_1	FRONTEND/Objectives		Meet Gordon outside GCPD Prisoner Detention	到GCPD囚犯羁押处外与戈登会合
+FRONTEND/Objectives/Ch3_Main_1_Sub_10	FRONTEND/Objectives		Infiltrate the tunnel network under Miagani Island	潜入米亚加尼岛地下的隧道网络
+FRONTEND/Objectives/Ch3_Main_1_Sub_11	FRONTEND/Objectives		Take out the APC	摧毁装甲运兵车
+FRONTEND/Objectives/Ch3_Main_1_Sub_11a	FRONTEND/Objectives		Interrogate the driver of the APC	审问装甲运兵车的司机
+FRONTEND/Objectives/Ch3_Main_1_Sub_12	FRONTEND/Objectives		Head to Riddler’s orphanage to rescue Catwoman	前往谜语人的孤儿院营救猫女
+FRONTEND/Objectives/Ch3_Main_1_Sub_13	FRONTEND/Objectives		Rendezvous with the Batwing to equip a new Secondary Weapon for the Batmobile	与蝙蝠战机会合，为蝙蝠车装备新的副武器
+FRONTEND/Objectives/Ch3_Main_1_Sub_14	FRONTEND/Objectives		Interrogate Penguin to find out where the Arkham Knight has taken Oracle	审问企鹅人，查出阿卡姆骑士把神谕带到了哪里
+FRONTEND/Objectives/Ch3_Main_1_Sub_15	FRONTEND/Objectives		Follow the weapons truck to locate Penguin’s secret hideout	跟踪武器货车，找到企鹅人的秘密藏身处
+FRONTEND/Objectives/Ch3_Main_1_Sub_16	FRONTEND/Objectives		Access the weapons cache and interrogate Penguin	进入武器库，审问企鹅人
+FRONTEND/Objectives/CH3_Main_1_Sub_16a	FRONTEND/Objectives		Access the weapons cache and interrogate Penguin	进入武器库，审问企鹅人
+FRONTEND/Objectives/Ch3_Main_1_Sub_16b	FRONTEND/Objectives		Destroy Penguin’s weapon cache	摧毁企鹅人的武器库
+FRONTEND/Objectives/Ch3_Main_1_Sub_17	FRONTEND/Objectives		Head to Wayne Tower to scan the airwaves for signs of Penguin’s weapons trucks	前往韦恩大厦扫描无线电波，寻找企鹅人武器货车的踪迹
+FRONTEND/Objectives/Ch3_Main_1_Sub_18	FRONTEND/Objectives		Protect Gordon from the militia forces	保护戈登不受民兵部队伤害
+FRONTEND/Objectives/Ch3_Main_1_Sub_2	FRONTEND/Objectives		Escort Gordon to Oracle’s Clock Tower	护送戈登前往神谕的钟楼
+FRONTEND/Objectives/Ch3_Main_1_Sub_3	FRONTEND/Objectives		Take out the Arkham Knight’s militia forces occupying the Clock Tower	清除占据钟楼的阿卡姆骑士民兵部队
+FRONTEND/Objectives/Ch3_Main_1_Sub_4	FRONTEND/Objectives		Investigate the Clock Tower for clues to help locate Oracle	调查钟楼，寻找能帮助定位神谕的线索
+FRONTEND/Objectives/Ch3_Main_1_Sub_5	FRONTEND/Objectives		Track the Arkham Knight’s vehicle using the Batmobile Forensics Scanner to locate Oracle	使用蝙蝠车的取证扫描仪追踪阿卡姆骑士的车辆，定位神谕
+FRONTEND/Objectives/Ch3_Main_1_Sub_5a	FRONTEND/Objectives		Investigate the militia device	调查民兵的装置
+FRONTEND/Objectives/Ch3_Main_1_Sub_5b	FRONTEND/Objectives		Defend the virus upload	保护病毒上传
+FRONTEND/Objectives/Ch3_Main_1_Sub_5c	FRONTEND/Objectives		Defuse the bomb with a controlled explosion	以可控爆炸拆除炸弹
+FRONTEND/Objectives/Ch3_Main_1_Sub_6	FRONTEND/Objectives		Proceed on foot to the militia access point at Grand Avenue Station and regain control of Mercy Bridge	步行前往格兰德大道站的民兵接入点，夺回慈悲桥的控制权
+FRONTEND/Objectives/Ch3_Main_1_Sub_7	FRONTEND/Objectives		Rendezvous with Nightwing to get intel on Penguin’s whereabouts	与夜翼会合，获取企鹅人下落的情报
+FRONTEND/Objectives/Ch3_Main_1_Sub_8	FRONTEND/Objectives		Return to Mercy Bridge to resume tracking the Arkham Knight’s vehicle	返回慈悲桥，继续追踪阿卡姆骑士的车辆
+FRONTEND/Objectives/Ch3_Main_1_Sub_8a	FRONTEND/Objectives		Return to Mercy Bridge to resume tracking the Arkham Knight’s vehicle	返回慈悲桥，继续追踪阿卡姆骑士的车辆
+FRONTEND/Objectives/Ch3_Main_1_Sub_9	FRONTEND/Objectives		Track the Arkham Knight’s vehicle using the Batmobile Forensics Scanner to locate Oracle	使用蝙蝠车的取证扫描仪追踪阿卡姆骑士的车辆，定位神谕
+FRONTEND/Objectives/Ch3_Main_1_Sub_9b	FRONTEND/Objectives		Investigate the crash site to find out what happened to Oracle and the Arkham Knight	调查撞车现场，查明神谕和阿卡姆骑士出了什么事
+FRONTEND/Objectives/Ch3_Main_1_Sub_9c	FRONTEND/Objectives		Head to Wayne Tower and analyze the Arkham Knight’s encryption protocols	前往韦恩大厦，分析阿卡姆骑士的加密协议
+FRONTEND/Objectives/Ch3_Main_1_Sub_9c_OMObjective	FRONTEND/Objectives		Head to Wayne Tower and analyze the Arkham Knight’s encryption protocols	前往韦恩大厦，分析阿卡姆骑士的加密协议
+FRONTEND/Objectives/Ch4_Main_1	FRONTEND/Objectives		Track down Scarecrow in the Stagg Enterprises airships	在斯塔格企业的飞艇上追踪稻草人
+FRONTEND/Objectives/Ch4_Main_1_Sub_1	FRONTEND/Objectives		Identify a way to infiltrate the Stagg Enterprises airships	找到潜入斯塔格企业飞艇的办法
+FRONTEND/Objectives/Ch4_Main_1_Sub_2	FRONTEND/Objectives		Disable the watchtower guarding the airships	瘫痪守卫飞艇的瞭望塔
+FRONTEND/Objectives/Ch4_Main_1_Sub_3	FRONTEND/Objectives		Collect the Remote Hacking Device from the top of Wayne International Plaza	到韦恩国际广场顶部领取远程黑客装置
+FRONTEND/Objectives/Ch4_Main_1_Sub_4	FRONTEND/Objectives		Infiltrate the Stagg Enterprises airships	潜入斯塔格企业的飞艇
+FRONTEND/Objectives/Ch4_Main_1_Sub_5	FRONTEND/Objectives		Destroy the weapon turrets on the second airship	摧毁第二艘飞艇上的武器炮塔
+FRONTEND/Objectives/Ch4_Main_1_Sub_6	FRONTEND/Objectives		Reconstruct Simon Stagg’s right hand print to access turret control system.	重建西蒙·斯塔格的右手掌印，进入炮塔控制系统
+FRONTEND/Objectives/Ch4_Main_1_Sub_7	FRONTEND/Objectives		Pursue Scarecrow across to the second airship	追赶稻草人，前往第二艘飞艇
+FRONTEND/Objectives/Ch4_Main_2	FRONTEND/Objectives		Track down Scarecrow in the Stagg Enterprises airships	在斯塔格企业的飞艇上追踪稻草人
+FRONTEND/Objectives/Ch5_Main_0	FRONTEND/Objectives		Stop Scarecrow	阻止稻草人
+FRONTEND/Objectives/Ch5_Main_00	FRONTEND/Objectives		Rescue Oracle from Scarecrow’s safe house	从稻草人的安全屋救出神谕
+FRONTEND/Objectives/Ch5_Main_1	FRONTEND/Objectives		Work with Ivy to set up countermeasures against the Cloudburst device	与毒藤女合作，准备对抗云爆装置
+FRONTEND/Objectives/Ch5_Main_1_Sub_1	FRONTEND/Objectives		Meet with Ivy at the GCPD Lockup	到GCPD拘留所与毒藤女见面
+FRONTEND/Objectives/Ch5_Main_1_Sub_10	FRONTEND/Objectives		Head to the Wayne International Plaza parking garage to collect a new Secondary Weapon for the Batmobile	前往韦恩国际广场停车场，领取蝙蝠车的新副武器
+FRONTEND/Objectives/Ch5_Main_1_Sub_12	FRONTEND/Objectives		Equip a new Secondary Weapon for the Batmobile at Clock Tower facility	在钟楼基地为蝙蝠车装备新的副武器
+FRONTEND/Objectives/Ch5_Main_1_Sub_13	FRONTEND/Objectives		Head to the Wayne Tower parking garage and collect Ivy plant tracking device	前往韦恩大厦停车场，领取毒藤女植物追踪装置
+FRONTEND/Objectives/Ch5_Main_1_Sub_13a	FRONTEND/Objectives		Head to the Wayne Tower parking garage and collect Ivy plant tracking device	前往韦恩大厦停车场，领取毒藤女植物追踪装置
+FRONTEND/Objectives/Ch5_Main_1_Sub_1_Sub_1	FRONTEND/Objectives		Incapacitate the infected GCPD snipers	制服受感染的GCPD狙击手
+FRONTEND/Objectives/Ch5_Main_1_Sub_2	FRONTEND/Objectives		Take Ivy to the Botanical Gardens	带毒藤女前往植物园
+FRONTEND/Objectives/Ch5_Main_1_Sub_2_Sub_1	FRONTEND/Objectives		Scan the Arkham Knight’s Cobra drone to identify a weakness	扫描阿卡姆骑士的眼镜蛇无人机，找出弱点
+FRONTEND/Objectives/Ch5_Main_1_Sub_2_Sub_2	FRONTEND/Objectives		Destroy the Arkham Knight’s Cobra drone	摧毁阿卡姆骑士的眼镜蛇无人机
+FRONTEND/Objectives/Ch5_Main_1_Sub_2_Sub_3	FRONTEND/Objectives		Destroy the Arkham Knight’s Cobra drone	摧毁阿卡姆骑士的眼镜蛇无人机
+FRONTEND/Objectives/Ch5_Main_1_Sub_2_Sub_3_03	FRONTEND/Objectives		Destroy the Cobra tanks on Miagani Island	摧毁米亚加尼岛上的眼镜蛇坦克
+FRONTEND/Objectives/Ch5_Main_1_Sub_2_Sub_3_13	FRONTEND/Objectives		Destroy three Cobtra drones on Miagani Island (1/3)	摧毁米亚加尼岛上的三辆眼镜蛇无人机 (1/3)
+FRONTEND/Objectives/Ch5_Main_1_Sub_2_Sub_3_23	FRONTEND/Objectives		Destroy three Cobra drones on Miagani Island (2/3)	摧毁米亚加尼岛上的三辆眼镜蛇无人机 (2/3)
+FRONTEND/Objectives/Ch5_Main_1_Sub_3	FRONTEND/Objectives		Use the Batmobile Sonar to locate and release Ivy’s plant on Miagani Island	使用蝙蝠车声呐，找到并释放米亚加尼岛上毒藤女的植物
+FRONTEND/Objectives/Ch5_Main_1_Sub_4	FRONTEND/Objectives		Protect Ivy’s plant from the Arkham Knight’s militia while it matures	在毒藤女的植物长成期间，保护它不受阿卡姆骑士的民兵伤害
+FRONTEND/Objectives/Ch5_Main_1_Sub_5	FRONTEND/Objectives		Secure Founders’ Island to release Ivy’s second plant	控制创始人岛，释放毒藤女的第二株植物
+FRONTEND/Objectives/Ch5_Main_1_Sub_5_Sub_1	FRONTEND/Objectives		Take out the long range missile launcher	摧毁远程导弹发射器
+FRONTEND/Objectives/Ch5_Main_1_Sub_5_Sub_2_05	FRONTEND/Objectives		Take out the Arkham Knight’s Cobra drones protecting Founders’ Island	摧毁保护创始人岛的阿卡姆骑士眼镜蛇无人机
+FRONTEND/Objectives/Ch5_Main_1_Sub_5_Sub_2_15	FRONTEND/Objectives		Take out the Arkham Knight’s Cobra drones protecting Founders’ Island (1/5)	摧毁保护创始人岛的阿卡姆骑士眼镜蛇无人机 (1/5)
+FRONTEND/Objectives/Ch5_Main_1_Sub_5_Sub_2_25	FRONTEND/Objectives		Take out the Arkham Knight’s Cobra drones protecting Founders’ Island (2/5)	摧毁保护创始人岛的阿卡姆骑士眼镜蛇无人机 (2/5)
+FRONTEND/Objectives/Ch5_Main_1_Sub_5_Sub_2_35	FRONTEND/Objectives		Take out the Arkham Knight’s Cobra drones protecting Founders’ Island (3/5)	摧毁保护创始人岛的阿卡姆骑士眼镜蛇无人机 (3/5)
+FRONTEND/Objectives/Ch5_Main_1_Sub_5_Sub_2_45	FRONTEND/Objectives		Take out the Arkham Knight’s Cobra drones protecting Founders’ Island (4/5)	摧毁保护创始人岛的阿卡姆骑士眼镜蛇无人机 (4/5)
+FRONTEND/Objectives/Ch5_Main_1_Sub_5_Sub_3_04	FRONTEND/Objectives		Take out the Arkham Knight’s missile batteries and mobile missile launchers (0/4)	摧毁阿卡姆骑士的导弹阵地和移动导弹发射器 (0/4)
+FRONTEND/Objectives/Ch5_Main_1_Sub_5_Sub_3_14	FRONTEND/Objectives		Take out the Arkham Knight’s missile batteries and mobile missile launchers (1/4)	摧毁阿卡姆骑士的导弹阵地和移动导弹发射器 (1/4)
+FRONTEND/Objectives/Ch5_Main_1_Sub_5_Sub_3_24	FRONTEND/Objectives		Take out the Arkham Knight’s missile batteries and mobile missile launchers (2/4)	摧毁阿卡姆骑士的导弹阵地和移动导弹发射器 (2/4)
+FRONTEND/Objectives/Ch5_Main_1_Sub_5_Sub_3_34	FRONTEND/Objectives		Take out the Arkham Knight’s missile batteries and mobile missile launchers (3/4)	摧毁阿卡姆骑士的导弹阵地和移动导弹发射器 (3/4)
+FRONTEND/Objectives/Ch5_Main_1_Sub_6	FRONTEND/Objectives		Use the Batmobile Sonar to locate and release Ivy’s plant on Founders’ Island	使用蝙蝠车声呐，找到并释放创始人岛上毒藤女的植物
+FRONTEND/Objectives/Ch5_Main_1_Sub_7	FRONTEND/Objectives		Gain access to the subway network via the elevator at Port Adams to get deep enough underground to release Ivy’s plant	通过亚当斯港的电梯进入地铁网络，深入地下释放毒藤女的植物
+FRONTEND/Objectives/Ch5_Main_1_Sub_7_Sub_2	FRONTEND/Objectives		Secure Port Adams from occupying militia forces in order to access elevator controls	清除占据亚当斯港的民兵部队，以便使用电梯控制器
+FRONTEND/Objectives/Ch5_Main_1_Sub_8	FRONTEND/Objectives		Protect Ivy’s plant from the Arkham Knight’s militia while it matures	在毒藤女的植物长成期间，保护它不受阿卡姆骑士的民兵伤害
+FRONTEND/Objectives/Ch5_Main_1_Sub_9	FRONTEND/Objectives		Head to the Wayne Tower parking garage to collect a new Secondary Weapon for the Batmobile	前往韦恩大厦停车场，领取蝙蝠车的新副武器
+FRONTEND/Objectives/Ch5_Main_2	FRONTEND/Objectives		Take out the long range missile launcher	摧毁远程导弹发射器
+FRONTEND/Objectives/Ch5_Main_2_Sub_1	FRONTEND/Objectives		Lower the barriers protecting the missile laucher	降下保护导弹发射器的屏障
+FRONTEND/Objectives/Ch5_Main_3	FRONTEND/Objectives		Destroy the Arkham Knight’s defense grid on Founders’ Island to allow the Batwing to scan for the Cloudburst	摧毁阿卡姆骑士在创始人岛的防御网，让蝙蝠战机能够搜寻云爆
+FRONTEND/Objectives/Ch5_Main_3_Sub_1	FRONTEND/Objectives		Head to Panessa Studios to analyze the Arkham Knight’s forces	前往潘尼萨制片厂，分析阿卡姆骑士的部队
+FRONTEND/Objectives/Ch5_Main_3_Sub_2	FRONTEND/Objectives		Glide onto the relay drone and examine it to find a way to defeat the drone forces	滑翔到中继无人机上进行检查，找出击败无人机部队的办法
+FRONTEND/Objectives/Ch5_Main_3_Sub_3_02	FRONTEND/Objectives		Destroy the Arkham Knight’s radar network (0/2)	摧毁阿卡姆骑士的雷达网络 (0/2)
+FRONTEND/Objectives/Ch5_Main_3_Sub_3_12	FRONTEND/Objectives		Destroy the Arkham Knight’s radar network (1/2)	摧毁阿卡姆骑士的雷达网络 (1/2)
+FRONTEND/Objectives/Ch5_Main_3_Sub_4	FRONTEND/Objectives		Take out the long range missile launcher	摧毁远程导弹发射器
+FRONTEND/Objectives/Ch5_Main_3_Sub_4_Sub_1	FRONTEND/Objectives		Lower the barriers protecting the missile launcher	降下保护导弹发射器的屏障
+FRONTEND/Objectives/Ch5_Main_4	FRONTEND/Objectives		Return to Oracle’s Clock Tower to review the Batwing scans for the Cloudburst device	返回神谕的钟楼，查看蝙蝠战机搜寻云爆装置的扫描结果
+FRONTEND/Objectives/Ch6_Main_1	FRONTEND/Objectives		Stop Harley Quinn from taking the Joker Infected	阻止哈莉·奎茵带走小丑感染者
+FRONTEND/Objectives/Ch6_Main_1_Sub_1	FRONTEND/Objectives		Return to Panessa Studios	返回潘尼萨制片厂
+FRONTEND/Objectives/Ch6_Main_1a	FRONTEND/Objectives		Stop Harley Quinn from taking the Joker Infected	阻止哈莉·奎茵带走小丑感染者
+FRONTEND/Objectives/Ch6_Main_2	FRONTEND/Objectives		Return the escaped Joker Infected to their cells	将逃脱的小丑感染者送回牢房
+FRONTEND/Objectives/Ch6_Main_2_Sub_1	FRONTEND/Objectives		Analyze the security footage to establish a way of tracking the escapees	分析监控录像，找出追踪逃脱者的办法
+FRONTEND/Objectives/Ch6_Main_2_Sub_2a	FRONTEND/Objectives		Apprehend Albert King in sound stage A	在A摄影棚抓捕阿尔伯特·金
+FRONTEND/Objectives/Ch6_Main_2_Sub_2b	FRONTEND/Objectives		Apprehend Christina Bell in sound stage B	在B摄影棚抓捕克里斯蒂娜·贝尔
+FRONTEND/Objectives/Ch6_Main_2_Sub_2c	FRONTEND/Objectives		Apprehend Johnny Charisma in sound stage C	在C摄影棚抓捕约翰尼·卡里斯玛
+FRONTEND/Objectives/Ch6_Main_2_Sub_3	FRONTEND/Objectives		Apprehend Harley Quinn	抓捕哈莉·奎茵
+FRONTEND/Objectives/Ch6_Main_3	FRONTEND/Objectives		Surrender to Robin?	向罗宾投降？
+FRONTEND/Objectives/Ch7_Main_1	FRONTEND/Objectives		Equip a new Secondary Weapon for the Batmobile at the facility near Merchant Bridge	前往商人桥附近的设施，为蝙蝠车装备新的副武器
+FRONTEND/Objectives/Ch7_Main_3	FRONTEND/Objectives		Investigate the seismic activity on Miagani Island	调查米亚加尼岛上的地震活动
+FRONTEND/Objectives/Ch7_Main_3b	FRONTEND/Objectives		Work with Poison Ivy to defeat the militia forces attacking the Botanical Gardens	与毒藤女合作，击败进攻植物园的民兵部队
+FRONTEND/Objectives/Ch7_Main_3b_Sub_1	FRONTEND/Objectives		Pick up Poison Ivy and return her to GCPD	接上毒藤女，把她送回GCPD
+FRONTEND/Objectives/Ch7_Main_4	FRONTEND/Objectives		Destroy the Arkham Knight’s Cloudburst Tank	摧毁阿卡姆骑士的云爆坦克
+FRONTEND/Objectives/Ch7_Main_4_Sub_1	FRONTEND/Objectives		Interrogate Simon Stagg to find a way to defeat the Cloudburst Tank	审问西蒙·斯塔格，找出击败云爆坦克的办法
+FRONTEND/Objectives/Ch7_Main_4_Sub_1_Sub_1	FRONTEND/Objectives		Track down Simon Stagg using his fingerprint trail	循着指纹踪迹找到西蒙·斯塔格
+FRONTEND/Objectives/Ch7_Main_4_Sub_2	FRONTEND/Objectives		Use the Nimbus Power Cell to repair the Batmobile	用雨云能量电池修复蝙蝠车
+FRONTEND/Objectives/Ch7_Main_4_Sub_3	FRONTEND/Objectives		Use the Batmobile Sonar to locate and release Ivy’s plant on Founders’ Island	使用蝙蝠车声呐，找到并释放创始人岛上毒藤女的植物
+FRONTEND/Objectives/Ch7_Main_4_Sub_4	FRONTEND/Objectives		Gain access to the subway network via the elevator at Port Adams to get deep enough underground to release Ivy’s plant	通过亚当斯港的电梯进入地铁网络，深入地下释放毒藤女的植物
+FRONTEND/Objectives/Ch7_Main_4_Sub_5	FRONTEND/Objectives		Protect Ivy’s plant from the militia forces while it matures	在毒藤女的植物长成之前，保护它不受民兵部队攻击
+FRONTEND/Objectives/Ch7_Main_5	FRONTEND/Objectives		Investigate what has happened to Poison Ivy	调查毒藤女出了什么事
+FRONTEND/Objectives/Ch7_Main_6	FRONTEND/Objectives		Speak to GCPD communications officer to investigate possible lead	与GCPD通讯官交谈，调查可能的线索
+FRONTEND/Objectives/Ch7_Main_7	FRONTEND/Objectives		Get back in the Batmobile	回到蝙蝠车上
+FRONTEND/Objectives/Ch7_Main_8	FRONTEND/Objectives		Find and rescue GCPD Officer	找到并营救GCPD警官
+FRONTEND/Objectives/Ch8_Main_1	FRONTEND/Objectives		Track down Gordon and work with him to take down Scarecrow	找到戈登，与他合作击败稻草人
+FRONTEND/Objectives/Ch8_Main_1_Sub_1	FRONTEND/Objectives		Track down the SWAT Helicopter to locate Commissioner Gordon and SWAT team	追踪特警直升机，找到戈登局长和特警队
+FRONTEND/Objectives/Ch8_Main_1_Sub_2	FRONTEND/Objectives		Rescue Commissioner Gordon and SWAT team from the MetroVision HQ	从都市视讯总部救出戈登局长和特警队
+FRONTEND/Objectives/Ch8_Main_1_Sub_2_SubSub_1a	FRONTEND/Objectives		Destroy the Arkham Knight’s excavator	摧毁阿卡姆骑士的挖掘机
+FRONTEND/Objectives/Ch8_Main_1_Sub_2_SubSub_1b	FRONTEND/Objectives		Destroy the generators (1/3)	摧毁发电机 (1/3)
+FRONTEND/Objectives/Ch8_Main_1_Sub_2_SubSub_1c	FRONTEND/Objectives		Destroy the generators (2/3)	摧毁发电机 (2/3)
+FRONTEND/Objectives/Ch8_Main_1_Sub_3	FRONTEND/Objectives		Track the SWAT radio signal to locate Commissioner Gordon	追踪特警的无线电信号，找到戈登局长
+FRONTEND/Objectives/Ch8_Main_1_Sub_4	FRONTEND/Objectives		Collect the Remote Electrical Charge from the GCPD Evidence Room	从GCPD证物室取得遥控电荷枪
+FRONTEND/Objectives/Ch8_Main_2	FRONTEND/Objectives		Confront and apprehend Scarecrow	与稻草人对决，将其抓捕
+FRONTEND/Objectives/Ch9_Main_1	FRONTEND/Objectives		Protect Oracle	保护神谕
+FRONTEND/Objectives/Ch9_Main_1_Sub_1	FRONTEND/Objectives		Destroy the Rattler tank drones	摧毁响尾蛇无人坦克
+FRONTEND/Objectives/Ch9_Main_1_Sub_2	FRONTEND/Objectives		Take Oracle to GCPD	将神谕送到GCPD
+FRONTEND/Objectives/Ch9_Main_2	FRONTEND/Objectives		Stop Scarecrow’s militia from destroying Oracle’s servers	阻止稻草人的民兵摧毁神谕的服务器
+FRONTEND/Objectives/Ch9_Main_2b	FRONTEND/Objectives		Head to the Clock Tower to collect the final new Secondary Weapon for the Batmobile	前往钟楼，领取蝙蝠车最后一件新的副武器
+FRONTEND/Objectives/Ch9_Main_3	FRONTEND/Objectives		Meet with Oracle at GCPD to analyze the data for leads about where Scarecrow has taken Gordon	到GCPD与神谕会合，分析数据，寻找稻草人把戈登带去哪里的线索
+FRONTEND/Objectives/Ch9_Main_4	FRONTEND/Objectives		Stop the assault on GCPD	阻止对GCPD的进攻
+FRONTEND/Objectives/Ch9_Main_4_Sub_1	FRONTEND/Objectives		Investigate power generator to restore power to GCPD	调查发电机，恢复GCPD的电力
+FRONTEND/Objectives/Ch9_Main_4_Sub_2	FRONTEND/Objectives		Access GCPD parking garage to power up backup generators	进入GCPD停车场，启动备用发电机
+FRONTEND/Objectives/Ch9_Main_4_Sub_3	FRONTEND/Objectives		Stop militia from disabling the GCPD security systems	阻止民兵瘫痪GCPD的安保系统
+FRONTEND/Objectives/Ch9_Main_4_Sub_4	FRONTEND/Objectives		Retrieve Batmobile to take out Heavy Tanks	取回蝙蝠车，摧毁重型坦克
+FRONTEND/Objectives/Ch9_Main_4_Sub_5	FRONTEND/Objectives		Destroy the light tanks bombarding the GCPD from Miagani Island	摧毁从米亚加尼岛炮击GCPD的轻型坦克
+FRONTEND/Objectives/Ch9_Main_4_Sub_6	FRONTEND/Objectives		Destroy the Heavy tanks bombarding the GCPD from Bleake Island	摧毁从布里克岛炮击GCPD的重型坦克
+FRONTEND/Objectives/Ch9_Main_4_Sub_7	FRONTEND/Objectives		Destroy the Heavy tanks bombarding the GCPD from Founders Island	摧毁从创始人岛炮击GCPD的重型坦克
+FRONTEND/Objectives/Ch9_Main_5	FRONTEND/Objectives		Investigate Gordon’s appearance at Panessa Studios	调查戈登在潘尼萨制片厂出现一事
+FRONTEND/Objectives/Ch9_Main_5_Sub_1	FRONTEND/Objectives		Analyze Robin’s cell CCTV using the Batcomputer	用蝙蝠电脑分析罗宾牢房的监控录像
+FRONTEND/Objectives/Ch9_Main_6	FRONTEND/Objectives		Surrender to Scarecrow to save Robin and Gordon?	向稻草人投降，救出罗宾和戈登？
+FRONTEND/Objectives/Ch9k_Main_1	FRONTEND/Objectives		Apprehend Gotham’s Most Wanted to secure the city and activate the Knightfall protocol	抓捕哥谭的最高通缉犯，确保城市安全，启动骑士陨落协议
+FRONTEND/Objectives/Ch9k_Main_2	FRONTEND/Objectives		Rendezvous with the Batwing on the rooftop of GCPD to activate the Knightfall protocol	在GCPD楼顶与蝙蝠战机会合，启动骑士陨落协议
+FRONTEND/Objectives/Ch9k_Main_3	FRONTEND/Objectives		Rendezvous with the Batwing on the rooftop of GCPD to activate the Knightfall protocol	在GCPD楼顶与蝙蝠战机会合，启动骑士陨落协议
+FRONTEND/Objectives/Ch9k_Main_4	FRONTEND/Objectives		Apprehend the remaining villains in Gotham to secure the city and activate the full Knightfall protocol	抓捕哥谭剩余的反派，确保城市安全，启动完整的骑士陨落协议
+FRONTEND/Objectives/AR_Fear_Heading	FRONTEND/Objectives		FEAR MULTI-TAKEDOWN TRAINING	恐惧多重击倒训练
+FRONTEND/Objectives/AR_Fear_Wave1	FRONTEND/Objectives		Configuration 1 of 4	布局 1/4
+FRONTEND/Objectives/AR_Fear_Wave2	FRONTEND/Objectives		Configuration 2 of 4	布局 2/4
+FRONTEND/Objectives/AR_Fear_Wave3	FRONTEND/Objectives		Configuration 3 of 4	布局 3/4
+FRONTEND/Objectives/AR_Fear_Wave4	FRONTEND/Objectives		Configuration 4 of 4	布局 4/4
+GFxUI/Synopsis/Caption00_00	GFxUI/Synopsis		“This is how it happened. This is how the Batman died.”	“事情就是这样发生的。蝙蝠侠就是这样死的。”
+GFxUI/Synopsis/Caption00_01	GFxUI/Synopsis		“Tomorrow, this will seem like child’s play.”	“到了明天，这看上去就会像一场儿戏。”
+GFxUI/Synopsis/Caption00_02	GFxUI/Synopsis		“Nine months ago Joker was cremated. I pressed the button and burnt the evil bastard myself.”	“九个月前，小丑被火化了。我亲手按下按钮，把那个恶棍烧成了灰。”
+GFxUI/Synopsis/Caption01_01	GFxUI/Synopsis		“Tonight, Gotham’s relying on one man to save us all.”	“今晚，哥谭全指望一个人来救我们。”
+GFxUI/Synopsis/Caption01_02	GFxUI/Synopsis		“The city’s overrun. We don’t stand a chance”	“这座城市已经沦陷了。我们一点胜算都没有。”
+GFxUI/Synopsis/Caption01_03	GFxUI/Synopsis		“Scarecrow’s working out of a penthouse in Chinatown… I swear, that’s all I know…”	“稻草人在唐人街一间顶层公寓里活动……我发誓，我就知道这么多……”
+GFxUI/Synopsis/Caption01_04	GFxUI/Synopsis		“Scarecrow said he had a plan. That together we could take you out and Gotham would be ours.”	“稻草人说他有个计划。只要我们联手，就能除掉你，哥谭就是我们的了。”
+GFxUI/Synopsis/Caption01_05	GFxUI/Synopsis		“We have numerous hostile tanks deployed across the city. Gotham is under attack!”	“大批敌方坦克已部署到全城各处。哥谭正在遭受攻击！”
+GFxUI/Synopsis/Caption01_06	GFxUI/Synopsis		“Do you feel safer now that I’m all locked up?”	“现在我被锁起来了，你觉得安全些了吗？”
+GFxUI/Synopsis/Caption01_07	GFxUI/Synopsis		“I spoke to dad. He’d kill me if he knew I was still in the city.”	“我跟爸爸通过话了。他要是知道我还在城里，非杀了我不可。”
+GFxUI/Synopsis/Caption01_08	GFxUI/Synopsis		“The radio and micro wave frequencies point to Ace Chemicals. That’s where Scarecrow’s producing the toxin.”	“无线电和微波频率都指向ACE化工厂。稻草人就在那里制造毒素。”
+GFxUI/Synopsis/Caption02_01	GFxUI/Synopsis		“In death he has nothing left to fear… Your vengeance will come.”	“让他死了，他反倒什么都不用怕了……你的复仇会来的。”
+GFxUI/Synopsis/Caption02_02	GFxUI/Synopsis		“Whoever this guy is, he’s assembled an army.”	“不管这家伙是谁，他组建了一支军队。”
+GFxUI/Synopsis/Caption02_03	GFxUI/Synopsis		“The only thing sources agree on is his name: The Arkham Knight.”	“各方消息唯一一致的，就是他的名字：阿卡姆骑士。”
+GFxUI/Synopsis/Caption02_04	GFxUI/Synopsis		“It’s bad. Real bad. We’re talking about a gas cloud that could cover the entire Eastern seaboard.”	“很糟。非常糟。那可是一团能覆盖整个东海岸的毒气云。”
+GFxUI/Synopsis/Caption02_06	GFxUI/Synopsis		“Nothing hurts like losing one of the family.”	“什么都比不上失去家人的痛。”
+GFxUI/Synopsis/Caption02_07	GFxUI/Synopsis		“Miss me?”	“想我了吗？”
+GFxUI/Synopsis/Caption03_01	GFxUI/Synopsis		“Wait, you said there were five infected. I only count four.”	“等等，你说有五个感染者。我只看到四个。”
+GFxUI/Synopsis/Caption03_02	GFxUI/Synopsis		“I can’t wait to see the look on his face when you tell him!”	“你告诉他的时候，他脸上会是什么表情？我都等不及了！”
+GFxUI/Synopsis/Caption03_03	GFxUI/Synopsis		“She’s my family! MY DAUGHTER! She’s all I’ve got.”	“她是我的家人！我的女儿！我只有她了。”
+GFxUI/Synopsis/Caption03_04	GFxUI/Synopsis		“Did you think I would just forget our last meeting, Dark Knight? You HUMILIATED me.”	“你以为我会忘了咱们上次见面吗，黑暗骑士？你羞辱了我。”
+GFxUI/Synopsis/Caption03_05	GFxUI/Synopsis		“Batman? That had better be you and you had better be sorry.”	“蝙蝠侠？最好是你，你最好还带着歉意来。”
+GFxUI/Synopsis/Caption03_06	GFxUI/Synopsis		“Oracle left me this scrambler device at the scene of the crash. I need you to decrypt the data so I can pinpoint the Arkham Knight’s location.”	“神谕在撞车现场给我留下了这个扰频器。帮我解密里面的数据，我好锁定阿卡姆骑士的位置。”
+GFxUI/Synopsis/Caption03_07	GFxUI/Synopsis		“Got it. The Knight’s transmitting from a tunnel under Miagani Island.”	“找到了。骑士在米亚加尼岛地下的一条隧道里发送信号。”
+GFxUI/Synopsis/Caption03_08	GFxUI/Synopsis		“Still, if you cared about Barbara the way that little sidekick of yours does maybe she wouldn’t have got kidnapped in the first place.”	“不过，你要是能像你那个小跟班一样关心芭芭拉，说不定她一开始就不会被绑架了。”
+GFxUI/Synopsis/Caption03_09	GFxUI/Synopsis		“You’re good, Dark Knight. Even better than I remember. It’s going to make it even more satisfying when I kill you.”	“你很厉害，黑暗骑士。比我记忆中还要厉害。等我杀了你，会更痛快的。”
+GFxUI/Synopsis/Caption03_10	GFxUI/Synopsis		“You think I didn’t know you were tracking my broadcast location? Here’s a lesson, Batman: I know how you think, which means I know how to beat you.”	“你以为我不知道你在追踪我的广播位置？教你一课，蝙蝠侠：我知道你怎么想，所以我知道怎么打败你。”
+GFxUI/Synopsis/Caption03_11	GFxUI/Synopsis		“The Knight’s gone to see the little man. The Penguin.”	“骑士去见那个小矮子了。企鹅人。”
+GFxUI/Synopsis/Caption03_12	GFxUI/Synopsis		“Penguin’s using freezer trucks to smuggle weapons out of Blüdhaven. We think he’s stockpiling arms right here in Gotham, the question is where?”	“企鹅人在用冷藏车从布鲁德海文往外走私武器。我们认为他把军火囤在了哥谭，问题是，在哪儿？”
+GFxUI/Synopsis/Caption03_13	GFxUI/Synopsis		“Batman?! Don’t worry about Batman. He’s about to become extinct.”	“蝙蝠侠？！别担心蝙蝠侠。他马上就要灭绝了。”
+GFxUI/Synopsis/Caption03_14	GFxUI/Synopsis		“They were going to see some geezer called Simon Stagg. Those airships over the West river belong to ’im!”	“他们要去见一个叫西蒙·斯塔格的家伙。西边河上那些飞艇就是他的！”
+GFxUI/Synopsis/Caption04_01	GFxUI/Synopsis		“I think we both know Oracle’s probably dead, don’t we, Bats?”	“咱俩都知道，神谕八成已经死了，对吧，蝙蝠仔？”
+GFxUI/Synopsis/Caption04_02	GFxUI/Synopsis		“Nearly, Bats. I could feel you losing control there. A little more of that delicious gas and it will be all over. For you.”	“差一点，蝙蝠仔。我感觉得到，你快控制不住了。那美味的毒气再来一点，一切就都结束了。对你来说。”
+GFxUI/Synopsis/Caption04_03	GFxUI/Synopsis		“Scarecrow came to me. He needed my help with the Cloudburst.”	“稻草人来找我。他需要我帮他弄云爆。”
+GFxUI/Synopsis/Caption04_04	GFxUI/Synopsis		“As I tear your mind apart, Gotham will watch. I will cut that mask from your face and the whole world will see the fear in your eyes.”	“当我撕碎你的心智，哥谭会看着。我会割下你脸上的面具，全世界都会看到你眼中的恐惧。”
+GFxUI/Synopsis/Caption04_05	GFxUI/Synopsis		“Something’s changed. You’re different. You almost killed those men.”	“有什么地方变了。你不一样了。你差点杀了那些人。”
+GFxUI/Synopsis/Caption05_01	GFxUI/Synopsis		“How does it feel to see your city on the brink of ruin, your friends in the clutches of death?”	“看着你的城市濒临毁灭，你的朋友落入死神之手，感觉如何？”
+GFxUI/Synopsis/Caption05_02	GFxUI/Synopsis		“Barbara. Scarecrow was punishing me. He killed her.”	“芭芭拉。稻草人是在惩罚我。他杀了她。”
+GFxUI/Synopsis/Caption05_03	GFxUI/Synopsis		“I created a spore to counter the effects of Crane’s toxin. It’s easy when you know how… and can manipulate plants on a molecular level.”	“我培育了一种孢子，能抵消克莱恩毒素的作用。只要知道诀窍就很简单……还得能在分子层面操控植物。”
+GFxUI/Synopsis/Caption05_04	GFxUI/Synopsis		“We need another. She won’t be able to fight Scarecrow’s toxin on her own.”	“我们还需要一株。单靠她自己，对抗不了稻草人的毒素。”
+GFxUI/Synopsis/Caption05_05	GFxUI/Synopsis		“I’m outfitting the Batmobile with the latest in ground-penetrating sonar, Mister Wayne.”	“我正在为蝙蝠车安装最新的探地声呐，韦恩先生。”
+GFxUI/Synopsis/Caption05_06	GFxUI/Synopsis		“They’re attacking my plant. Protect her!”	“他们在攻击我的植物。保护她！”
+GFxUI/Synopsis/Caption05_07	GFxUI/Synopsis		“I have been unable to locate the Cloudburst, sir. I’m encountering rather a lot of interference.”	“我一直没能找到云爆，先生。干扰实在太多了。”
+GFxUI/Synopsis/Caption05_08	GFxUI/Synopsis		“If I can get my hands on that drone, there’s a chance we can reverse engineer the security protocols and give me a window to take out those radar towers.”	“只要能弄到那架无人机，也许就能反向破解安全协议，给我争取时间摧毁那两座雷达塔。”
+GFxUI/Synopsis/Caption05_09	GFxUI/Synopsis		“Now there’s just the trivial matter of the long range missile launcher.”	“现在，只剩远程导弹发射器这点小事了。”
+GFxUI/Synopsis/Caption05_10	GFxUI/Synopsis		“He’s bringing in the car to destroy the missile launcher. Activate the Cobra squadron.”	“他要开车进来摧毁导弹发射器。启动眼镜蛇中队。”
+GFxUI/Synopsis/Caption05_11	GFxUI/Synopsis		“Who are you?”	“你是谁？”
+GFxUI/Synopsis/Caption05_12	GFxUI/Synopsis		“The Batwing has completed an orbital sweep of Founders’ Island but there’s still no sign of the Cloudburst.”	“蝙蝠战机完成了对创始人岛的环绕扫描，但还是没有云爆的踪影。”
+GFxUI/Synopsis/Caption05_13	GFxUI/Synopsis		“Well look who’s too late to save the day. How’s it going, Bat-brain? It’s been a while.”	“哎哟，看看是谁来晚啦，救不了人喽。过得怎么样啊，蝙蝠脑袋？好久不见。”
+GFxUI/Synopsis/Caption06_01	GFxUI/Synopsis		“They’re not infected! They’re Joker! Harley’s got ’em. And they ain’t leaving this place until you’re a corpse.”	“他们没感染！他们就是小丑！哈莉把他们带走了。你不变成尸体，他们是不会离开这儿的。”
+GFxUI/Synopsis/Caption06_02	GFxUI/Synopsis		“Mister J sent me a gift from beyond the grave! A wonderful gift just for me!”	“J先生从坟墓里给我送来了一份礼物！一份只属于我的美妙礼物！”
+GFxUI/Synopsis/Caption06_03	GFxUI/Synopsis		“After he’s done with you chumps, me and Bats are gonna have this place all to ourselves! So get out there and make him show you how much he wants me!”	“等他收拾完你们这帮笨蛋，这地方就归我和蝙蝠仔独享啦！所以快出去，逼他证明给你们看，他有多想要我！”
+GFxUI/Synopsis/Caption06_04	GFxUI/Synopsis		“This is it! The fight of the century! You ready to get schooled, Bats?”	“就是现在！世纪之战！你准备好挨教训了吗，蝙蝠仔？”
+GFxUI/Synopsis/Caption06_05	GFxUI/Synopsis		“Don’t be shy! There’s room up here on stage for two.”	“别害羞！台上容得下两个人。”
+GFxUI/Synopsis/Caption06_06	GFxUI/Synopsis		“You’re the last Joker. That other cell’s for you.”	“你就是最后一个小丑。剩下那间牢房是给你的。”
+GFxUI/Synopsis/Caption06_07	GFxUI/Synopsis		“What the hell are you doing?”	“你到底在干什么？”
+GFxUI/Synopsis/Caption07_01	GFxUI/Synopsis		“I’ll wreck his little tin toys.”	“我要砸烂他那些小铁皮玩具。”
+GFxUI/Synopsis/Caption07_02	GFxUI/Synopsis		“Welcome to Gotham… City of Fear”	“欢迎来到哥谭……恐惧之都。”
+GFxUI/Synopsis/Caption07_03	GFxUI/Synopsis		“Stagg created the Cloudburst, he’ll have the means to destroy it.”	“云爆是斯塔格造的，他会有摧毁它的办法。”
+GFxUI/Synopsis/Caption07_04	GFxUI/Synopsis		“Tell me how to stop the Cloudburst, or so help me, I will hold you responsible for each and every person Scarecrow has killed.”	“告诉我怎么阻止云爆，不然我发誓，稻草人害死的每一个人，我都算在你头上。”
+GFxUI/Synopsis/Caption07_05	GFxUI/Synopsis		“Rock-a-bye Batsy, I’m getting free.”	“睡吧睡吧小蝙蝠，我要挣脱啦。”
+GFxUI/Synopsis/Caption07_06	GFxUI/Synopsis		“Ivy, I can’t track the Cloudburst in this gas. We need another plant.”	“毒藤女，毒气里我追踪不到云爆。我们还需要一株植物。”
+GFxUI/Synopsis/Caption07_07	GFxUI/Synopsis		“You need to protect her. I don’t know how much longer I can hold on.”	“你得保护她。我不知道还能撑多久。”
+GFxUI/Synopsis/Caption07_08	GFxUI/Synopsis		“You think you’re the only one who can come back stronger, hit harder than before?”	“你以为只有你能变得更强再杀回来，出手比以前更狠？”
+GFxUI/Synopsis/Caption07_10	GFxUI/Synopsis		“Nature always wins.”	“大自然永远是赢家。”
+GFxUI/Synopsis/Caption07_11	GFxUI/Synopsis		“I’ve got the ID number of the radio he’s using. And that means I can track him.”	“我拿到了他那台无线电的识别码。这样我就能追踪他了。”
+GFxUI/Synopsis/Caption08_01	GFxUI/Synopsis		“When he comes for me, you’re gonna need a lot more guys than this.”	“等他来找我的时候，你们这点人手可远远不够。”
+GFxUI/Synopsis/Caption08_02	GFxUI/Synopsis		“Batman has arrived ahead of schedule. Lock down the elevators and find him.”	“蝙蝠侠提前到了。封锁电梯，把他找出来。”
+GFxUI/Synopsis/Caption08_03	GFxUI/Synopsis		“You didn’t think I was gone, did you? No, you knew better.”	“你不会以为我完了吧？不会，你心里清楚得很。”
+GFxUI/Synopsis/Caption08_04	GFxUI/Synopsis		“Looks like you’ve run out of road”	“看来你已经无路可走了。”
+GFxUI/Synopsis/Caption08_05	GFxUI/Synopsis		“How long did you wait before replacing me? A month? A week? I trusted you… And you just left me to die!”	“你等了多久就找人顶替我？一个月？一个星期？我那么信任你……可你就把我丢在那儿等死！”
+GFxUI/Synopsis/Caption08_06	GFxUI/Synopsis		“Think very carefully about your next move, Commissioner. Her life depends on it.”	“你下一步怎么走，想清楚了，局长。她的命就看你了。”
+GFxUI/Synopsis/Caption09_02	GFxUI/Synopsis		“I thought dad killed you.”	“我还以为爸杀了你。”
+GFxUI/Synopsis/Caption09_03	GFxUI/Synopsis		“We need the Clock Tower data. It’s the only way to find my dad.”	“我们需要钟楼的数据。只有这样才能找到我爸。”
+GFxUI/Synopsis/Caption09_04	GFxUI/Synopsis		“Like a moth to a flame, the Bat comes flapping.”	“就像飞蛾扑火，蝙蝠扑腾着翅膀来了。”
+GFxUI/Synopsis/Caption09_05	GFxUI/Synopsis		“Cash, full lockdown. Now!”	“凯什，全面封锁。马上！”
+GFxUI/Synopsis/Caption09_06	GFxUI/Synopsis		“GCPD - The home of Gotham’s brave men and women… Watch as I obliterate it, and the lives of all that cower within its walls!”	“GCPD，哥谭英勇男女的家园……看着我把它夷为平地，连同蜷缩在里面的每一条性命！”
+GFxUI/Synopsis/Caption09_07	GFxUI/Synopsis		“I think Scarecrow’s at the Movie Studios. Dad’s voice was just used to gain access.”	“我想稻草人在制片厂。刚刚有人用我爸的声音通过了门禁。”
+GFxUI/Synopsis/Caption09_08	GFxUI/Synopsis		“Fascinating that your fears would drive you to lock your closest ally in a prison cell.”	“真有意思，你的恐惧竟会驱使你，把最亲密的盟友锁进牢房。”
+GFxUI/Synopsis/Caption10_01	GFxUI/Synopsis		“Prepare to take off that mask. Or your friends will die.”	“准备好摘下那张面具。否则，你的朋友就得死。”
+GFxUI/Synopsis/Caption10_02	GFxUI/Synopsis		“What will happen when I tear that mask from your face? What will we find? Your true identity, or proof that without it you are nothing?”	“当我把那张面具从你脸上扯下来，会发生什么？我们会看到什么？你的真实身份，还是证明没有了面具，你什么都不是？”
+GFxUI/Synopsis/Caption10_03	GFxUI/Synopsis		“It’s time to move on, old boy, let go, take a load off, join your parents. Uncle J can take it from here.”	“该放手了，老伙计，松开吧，歇一歇，去见你爸妈吧。剩下的交给J叔叔。”
+GFxUI/Synopsis/Caption10_04	GFxUI/Synopsis		“Wayne? Bruce Wayne? Now the world can see you for what you truly are. A legend laid bare. Powerless. Human. Afraid.”	“韦恩？布鲁斯·韦恩？现在，世人可以看清你的真面目了。一个被剥得精光的传奇。无力。凡俗。恐惧。”
+GFxUI/Synopsis/Caption10_05	GFxUI/Synopsis		“I am vengeance. I am the night. I am Batman!”	“我就是复仇。我就是黑夜。我就是蝙蝠侠！”
+GFxUI/Synopsis/Caption10_06	GFxUI/Synopsis		“What’s wrong? Scared?”	“怎么了？怕了？”
+GFxUI/Synopsis/Caption10_07	GFxUI/Synopsis		“You were there at the beginning. Now you get to see how it ends.”	“你见证了开始。现在，你会看到它如何结束。”
+GFxUI/Synopsis/Caption30_00	GFxUI/Synopsis		“Jack Ryder was following up a lead at the Lady Of Gotham. We haven’t heard from him since.”	“杰克·莱德当时在哥谭女神像追查一条线索。那以后，我们就再没有他的消息。”
+GFxUI/Synopsis/Caption31_00	GFxUI/Synopsis		“Reports are also coming in of a fire station under attack. The building is ablaze and the fire is burning out of control.”	“另有消息称，一座消防站遭到袭击。大楼陷入火海，火势已经失控。”
+GFxUI/Synopsis/Caption32_00	GFxUI/Synopsis		“Gotham’s ours for the taking. And I am going to take. I want it all.”	“哥谭就任咱们拿了。我可是要拿的。我全都要。”
+GFxUI/Synopsis/Caption32_01	GFxUI/Synopsis		“You been takin’ from me all night Batman. It’s time I did a little takin’ of my own.”	“今晚你从我这儿拿走了不少，蝙蝠侠。现在轮到我来拿一点了。”
+GFxUI/Synopsis/Caption33_00	GFxUI/Synopsis		“Collect every key and kitty goes free. Remove it too soon and the kitty goes BOOM.”	“集齐所有钥匙，小猫就能自由。太早取下来，小猫就会‘砰’的一声。”
+GFxUI/Synopsis/Caption33_01	GFxUI/Synopsis		“You want to finish this, detective? Then you must earn the privilege.”	“你想做个了断，侦探？那你得先赢得这份资格。”
+GFxUI/Synopsis/Caption34_00	GFxUI/Synopsis		“We own the skies. Batman doesn’t stand a chance.”	“天空归我们管。蝙蝠侠毫无胜算。”
+GFxUI/Synopsis/Caption35_00	GFxUI/Synopsis		“I’ve got this whole city wired to blow. Try and disarm the explosives and you’ll face even more of my drones.”	“整座城市都被我埋上了炸药。你敢去拆，就会有更多我的无人机等着你。”
+GFxUI/Synopsis/Caption35_01	GFxUI/Synopsis		“Codename’s Deathstroke. And I am on the job.”	“代号是丧钟。而且我正在执行任务。”
+GFxUI/Synopsis/Caption36_00	GFxUI/Synopsis		“Body turned up, we didn’t have long to look before the evacuation, but the forensics boys seemed freaked out. Real nasty.”	“发现了一具尸体，疏散前我们没来得及细看，但法医那帮小伙子好像都吓坏了。真的很惨。”
+GFxUI/Synopsis/Caption37_00	GFxUI/Synopsis		“I’ve been unable to contact Lucius for some time. Highly unusual behavior for Mr. Fox.”	“我已经有一阵子联系不上卢修斯了。这对福克斯先生来说很不寻常。”
+GFxUI/Synopsis/Caption38_00	GFxUI/Synopsis		“A mysterious hooded figure has been spotted on the Gotham rooftops. Reports indicate he is located next to a burning bat-symbol.”	“有人在哥谭的屋顶上看见一个神秘的兜帽人。报告显示，他就在一个燃烧的蝙蝠标记旁边。”
+GFxUI/Synopsis/Caption39_00	GFxUI/Synopsis		“The Arkham Knight has mobilized his senior lieutenants in armored personnel carriers throughout the city.”	“阿卡姆骑士已经派出手下的高级副官，乘装甲运兵车在全城活动。”
+GFxUI/Synopsis/Caption40_00	GFxUI/Synopsis		“We’ve lost contact with the fire crew from station 17. They’re not going to survive out there on their own for long.”	“我们跟17号消防站的消防队失去了联系。光靠他们自己，在外头撑不了多久。”
+GFxUI/Synopsis/Caption41_00	GFxUI/Synopsis		“We have a robbery in progress at the Bank of Gotham. Surveillance footage confirms that the perpetrators are known associates of Two-Face.”	“哥谭银行正在发生抢劫。监控录像证实，作案的是双面人的同伙。”
+GFxUI/Synopsis/Caption43_00	GFxUI/Synopsis		“Checkpoints are operational. We control the streets.”	“检查站已投入运作。街道由我们控制。”
+GFxUI/Synopsis/Caption44_00	GFxUI/Synopsis		“Members of The League of Assassins have been spotted on the rooftops of Miagani Island.”	“有人在米亚加尼岛的屋顶上看见了刺客联盟的成员。”
+GFxUI/Synopsis/Caption45_00	GFxUI/Synopsis		“I’m picking up a distress signal from a stranded cargo vessel.”	“我收到一艘被困货船发出的求救信号。”
+GFxUI/Synopsis/Caption46_00	GFxUI/Synopsis		“Mad Hatter just walked into the precinct and handed himself in. He says he’s taken hostages.”	“疯帽匠刚走进警局自首了。他说手里有人质。”
+GFxUI/Synopsis/Caption47_00	GFxUI/Synopsis		“You heard of Iron Heights? The prison airship? Well it just fell out of the sky, crashed in Gotham Bay.”	“你听说过铁之峰吗？那艘监狱飞艇？它刚从天上掉下来，坠毁在哥谭湾了。”
+GFxUI/Synopsis/Caption98_01	GFxUI/Synopsis		“Excellent work, sir! Gotham’s villainous contingent has been brought to task yet again. You should be immensely proud of your achievements. The city will be forever in your debt.”	“干得漂亮，先生！哥谭的这帮恶徒又一次受到了惩处。您该为自己的成就感到无比自豪。这座城市永远欠您的情。”
+FORENSICS/Objectives/01	FORENSICS/Objectives		Locate the vehicle’s driver	找到车辆的司机
+FORENSICS/Objectives/02	FORENSICS/Objectives		Examine the passenger seat	检查乘客座位
+FORENSICS/Objectives/03	FORENSICS/Objectives		Locate the passenger door	找到乘客侧的车门
+FORENSICS/Objectives/04	FORENSICS/Objectives		Identify where Oracle landed	确定神谕落地的位置
+FORENSICS/Objectives/05	FORENSICS/Objectives		Where did Oracle go?	神谕去哪儿了？
+FORENSICS/Objectives/06	FORENSICS/Objectives		Examine the ballistic evidence	检查弹道证据
+FORENSICS/Objectives/07	FORENSICS/Objectives		Find the clue left by Oracle while crawling away	找到神谕爬走时留下的线索
+FORENSICS/Objectives/08	FORENSICS/Objectives		Scan the crashed vehicle	扫描撞毁的车辆
+GFxUI/Objectives/ARChallengeWaypoint	GFxUI/Objectives		A.R. CHALLENGE: %s	AR挑战：%s
+GFxUI/Objectives/Complete	GFxUI/Objectives		MISSION COMPLETE	任务完成
+GFxUI/Objectives/NewObjective	GFxUI/Objectives		NEW OBJECTIVE	新目标
+GFxUI/Objectives/NewPrimaryObjective	GFxUI/Objectives		NEW PRIMARY OBJECTIVE	新的主要目标
+GFxUI/Objectives/Objective	GFxUI/Objectives		OBJECTIVE	目标
+GFxUI/Objectives/ObjectiveComplete	GFxUI/Objectives		OBJECTIVE COMPLETE	目标完成
+GFxUI/Objectives/PointsEarnedMultiple	GFxUI/Objectives		UPGRADE POINTS EARNED	获得升级点
+GFxUI/Objectives/PointsEarnedPrefix	GFxUI/Objectives		WayneTech Upgrade Points earned:	获得韦恩科技升级点：
+GFxUI/Objectives/PointsEarnedSingle	GFxUI/Objectives		UPGRADE POINT EARNED	获得升级点
+GFxUI/Objectives/PrimaryObjective	GFxUI/Objectives		PRIMARY OBJECTIVE	主要目标
+GFxUI/Objectives/PrimaryObjectiveComplete	GFxUI/Objectives		PRIMARY OBJECTIVE COMPLETE	主要目标完成
+GFxUI/Objectives/SideStoryAdvanced	GFxUI/Objectives		MOST WANTED PROGRESS	最高通缉进度
+GFxUI/NoLocationObjective/MostWantedMilitia	GFxUI/NoLocationObjective		Locate and destroy the militia checkpoints to clear the streets of patrolling militia soldiers and support vehicles	找到并摧毁民兵检查站，清除街上巡逻的民兵士兵和支援车辆

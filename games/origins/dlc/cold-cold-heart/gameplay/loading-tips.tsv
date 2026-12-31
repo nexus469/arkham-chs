@@ -1,0 +1,132 @@
+id	scene	speaker	en	zh
+DLCFreeze/DeathTips/Armoured_Thugs1	DLCFreeze/DeathTips		Armored Thugs are invulnerable to most attacks. Cape Stun, then use the Beatdown move to unleash a flurry of blows to take them out.	有护甲的混混不怕大多数攻击。先披风击晕，再用猛击打出一连串重拳，解决他们。
+DLCFreeze/DeathTips/Armoured_thugs2	DLCFreeze/DeathTips		Armored Thugs cannot be taken down silently. Use combat attacks, gadget traps or other takedowns to defeat them.	有护甲的混混无法无声击倒。用格斗攻击、装备陷阱或其他击倒招式打败他们。
+DLCFreeze/DeathTips/AutomatedTurret	DLCFreeze/DeathTips		Automated Turrets can be disabled with the Disruptor.	自动炮台可以用干扰器使其失效。
+DLCFreeze/DeathTips/Enforcer1	DLCFreeze/DeathTips		The Enforcer's attacks cannot be countered. When the red warning prompts appear over the Enforcer's head use evade to avoid his attacks.	壮汉的攻击无法反击。壮汉头上出现红色警告提示时，用闪避躲开他的攻击。
+DLCFreeze/DeathTips/Fallen	DLCFreeze/DeathTips		When falling, use the Grapple to recover to a ledge.	坠落时，用抓钩枪勾住边缘自救。
+DLCFreeze/DeathTips/FireDamage	DLCFreeze/DeathTips		Contact with fire will cause damage. Evade to avoid prolonged exposure.	接触火焰会受到伤害。用闪避避免长时间接触。
+DLCFreeze/DeathTips/GargoyleExplode	DLCFreeze/DeathTips		Avoid using the booby-trapped gargoyles unless absolutely necessary for a quick escape.	除非急需脱身，否则别用装有诡雷的石像鬼。
+DLCFreeze/DeathTips/General1	DLCFreeze/DeathTips		Use Vantage Points and Detective Vision to survey the area and plan your attack.	利用制高点和侦探模式观察周围，计划你的进攻。
+DLCFreeze/DeathTips/General2	DLCFreeze/DeathTips		Isolate vulnerable enemies and silently pick them off one by one.	孤立容易下手的敌人，把他们一个个无声解决。
+DLCFreeze/DeathTips/General4	DLCFreeze/DeathTips		If detected, grapple up and swing quickly between vantage points to escape.	如果被发现，就用抓钩上去，在制高点之间快速摆荡脱身。
+DLCFreeze/DeathTips/General_combat1	DLCFreeze/DeathTips		Use Counter to deal with incoming attacks.	用反击应付袭来的攻击。
+DLCFreeze/DeathTips/General_combat2	DLCFreeze/DeathTips		If surrounded, use Evade to escape.	如果被包围，就用闪避脱身。
+DLCFreeze/DeathTips/Gun_locker	DLCFreeze/DeathTips		Listen for weapon storage alarms and prioritize enemies trying to access them.	留意武器柜的警报声，优先解决想去开柜的敌人。
+DLCFreeze/DeathTips/Gun_thug	DLCFreeze/DeathTips		Use Detective Vision to identify armed enemies and prioritize before engaging in combat.	开战之前，先用侦探模式找出持枪敌人，优先对付。
+DLCFreeze/DeathTips/Heartbeat_monitors	DLCFreeze/DeathTips		The heartbeat monitors worn by most armed thugs will alert other enemies to your location after a Silent Takedown. Keep on the move to avoid detection.	大多数持枪混混佩戴的心率监测器，会在无声击倒后让其他敌人察觉你的位置。不断移动，避免被发现。
+DLCFreeze/DeathTips/Hostage_executed	DLCFreeze/DeathTips		You were seen by the hostage taker and the hostage was killed. Take down the hostage taker from behind to avoid being spotted.	你被劫持者看见，人质被杀了。从背后击倒劫持者，避免被发现。
+DLCFreeze/DeathTips/Jammer_thugs	DLCFreeze/DeathTips		Neutralize the thug with the Signal Jammer backpack first to unscramble Detective Vision and reveal the location of the remaining thugs in the room.	先解决背着信号干扰背包的混混，恢复侦探模式，看出房间里其余混混的位置。
+DLCFreeze/DeathTips/Knife	DLCFreeze/DeathTips		Enemies with knives or bottles can attack with multiple swipes in a short space of time. Use the Blade Dodge to avoid these attacks.	拿刀或酒瓶的敌人能在短时间内连续挥砍。用刀刃闪避躲开这些攻击。
+DLCFreeze/DeathTips/MartialArtist1	DLCFreeze/DeathTips		Tap the Counter button twice to defend against the Martial Artist Dual Attack. Watch for the distinct windmill motion they make with their arms to start their Dual Attack.	按两下反击键，挡住武术家的双重攻击。他们开始双重攻击时，手臂会像风车一样转动，留意这个明显的动作。
+DLCFreeze/DeathTips/MartialArtist2	DLCFreeze/DeathTips		Be prepared to counter the Martial Artist's counterattacks.	做好准备，反击武术家的反击。
+DLCFreeze/DeathTips/Mine_layer_thugs	DLCFreeze/DeathTips		Mines are synced up to the enemy armbands which make them harmless to them but deadly to you. Plan your route to avoid these or upgrade your gadgets to utilize them for your own strategies.	地雷跟敌人的臂带同步，对他们无害，对你却是致命的。规划路线避开它们，或者升级装备，把它们用在自己的战术里。
+DLCFreeze/DeathTips/Projectiles	DLCFreeze/DeathTips		Use Counter to catch incoming projectiles and direct them back at enemies.	用反击接住飞来的投掷物，再扔回去打敌人。
+DLCFreeze/DeathTips/Shield_Thug	DLCFreeze/DeathTips		Thugs using shields can stop most attacks. Use the Aerial Attack move to bypass their defenses.	拿盾牌的混混能挡住大多数攻击。用空中攻击绕过他们的防御。
+DLCFreeze/DeathTips/ShotgunThug1	DLCFreeze/DeathTips		Shotguns do a lot of damage when close up! Use a gadget to stun them at range, or sneak in close for a Silent Takedown.	霰弹枪近距离伤害很大！用装备在远处击晕他们，或者悄悄靠近，施展无声击倒。
+DLCFreeze/DeathTips/Simultaneous_Attacks	DLCFreeze/DeathTips		If multiple enemies attack at the same time, tap the Counter button multiple times to defend against them.	如果多名敌人同时攻击，就多按几下反击键来抵挡。
+DLCFreeze/DeathTips/Sniper_thugs	DLCFreeze/DeathTips		Sniper thugs are equipped with long range night vision allowing them to see you across large distances. Keep track of the distinctive laser targeting beam and stay out of their view.	狙击手混混配有远程夜视装备，很远就能看见你。留意醒目的激光瞄准线，别进入他们的视野。
+DLCFreeze/DeathTips/Sniper_thugs_in_overworld	DLCFreeze/DeathTips		Sniper thugs are equipped with long range night vision allowing them to see across large distances. Keep track of their distinctive laser targeting beams and stay out of their sight.	狙击手混混配有远程夜视装备，能看得很远。留意他们醒目的激光瞄准线，别进入他们的视野。
+DLCFreeze/DeathTips/SteamJet_NoGlue	DLCFreeze/DeathTips		Contact with venting steam will cause damage. Try to time your movements or reroute the steam to pass safely.	接触喷出的蒸汽会受到伤害。看准时机行动，或者改变蒸汽的走向，才能安全通过。
+DLCFreeze/DeathTips/Stun_Stick	DLCFreeze/DeathTips		Enemies with Stun Batons will inflict damage if attacked directly and cannot be countered. Use evade to jump over them and then attack from behind.	直接攻击拿电击棒的敌人会受到伤害，他们的攻击也无法反击。用闪避从他们头上跃过，再从背后攻击。
+DLCFreeze/DeathTips/Thermal_vision_thugs	DLCFreeze/DeathTips		Thugs equipped with thermal vision goggles can locate you when on Vantage Points but need to get close to scan them. Be sure to track their movement carefully.	配有热成像护目镜的混混能发现制高点上的你，但必须靠近才能扫描。仔细留意他们的动向。
+DLCFreeze/DeathTips/FreezeGunThug1	DLCFreeze/DeathTips		Being encased in ice will drain your health and leave you open to attack. Break out quickly to minimize damage.	被冰封住会消耗你的生命值，还会让你容易遭到攻击。尽快挣脱，减少伤害。
+DLCFreeze/DeathTips/FreezeGunThug2	DLCFreeze/DeathTips		The charge-up sound of a cryoweapon is a warning that it's about to fire. Keep moving and you'll be harder to hit.	低温武器充能的声音，是即将开火的警告。不断移动，就更难被打中。
+DLCFreeze/DeathTips/ColdZone	DLCFreeze/DeathTips		Cryovapors will drain your health. Stay out of areas where there is cryogenic mist until you have your XE Suit.	低温蒸汽会消耗你的生命值。拿到XE战衣之前，不要进入有低温雾气的地方。
+DLCFreeze/DeathTips/Freeze1_1	DLCFreeze/DeathTips		Use a distraction to draw enemies away from the consoles.	制造动静，把敌人从控制台引开。
+DLCFreeze/DeathTips/Freeze1_2	DLCFreeze/DeathTips		You can determine where Mr. Freeze is looking by following the beam of his blue laser sight.	顺着急冻人蓝色激光瞄准器的光束，就能知道他在看哪里。
+DLCFreeze/DeathTips/Freeze1_3	DLCFreeze/DeathTips		Destroying a console will alert the room to your position. Be prepared to grapple away quickly.	毁掉控制台，会让整个房间察觉你的位置。准备好用抓钩迅速离开。
+DLCFreeze/DeathTips/Freeze1_4	DLCFreeze/DeathTips		Enemies will close on your position when you're frozen. Break out quickly to avoid getting damage.	你被冻住时，敌人会向你逼近。尽快挣脱，避免受到伤害。
+DLCFreeze/DeathTips/Freeze2_1	DLCFreeze/DeathTips		Listen for the sound of Mr. Freeze's cryocannon charging up before it fires. When you hear it, keep moving to dodge the beam.	急冻人的低温炮开火前，会有充能的声音，注意听。听到以后，不断移动，躲开光束。
+DLCFreeze/DeathTips/Freeze2_2	DLCFreeze/DeathTips		Look for opportunities to attack Mr. Freeze in the environment - weak ice walls and stalactites are your friends.	在环境中寻找攻击急冻人的机会，薄弱冰墙和冰锥都是你的好帮手。
+DLCFreeze/DeathTips/Freeze2_3	DLCFreeze/DeathTips		After you damage Mr. Freeze, his suit will spew out cryofluid. If you're hit by the leak, you'll be frozen by it.	打伤急冻人以后，他的战衣会喷出低温液。如果被漏出来的液体喷到，你就会被冻住。
+DLCFreeze/DeathTips/Freeze2_4	DLCFreeze/DeathTips		Take out the other enemies first. This will make it easier to perform takedowns on Mr. Freeze.	先解决其他敌人。这样更容易对急冻人施展击倒。
+DLCFreeze/DeathTips/Freeze2_5	DLCFreeze/DeathTips		Enemies will close on your position when you're frozen. Break out quickly to avoid getting damage.	你被冻住时，敌人会向你逼近。尽快挣脱，避免受到伤害。
+FRONTEND/DeathTips/BruceWayneDetected	FRONTEND/DeathTips		Sneak up on armed enemies and take them out silently to avoid detection.	悄悄摸到持枪敌人背后，将其无声解决，避免被发现。
+FRONTEND/DeathTips/FreezeGunThug1	FRONTEND/DeathTips		Being encased in ice will drain your health and leave you open to attack. Break out quickly to minimize damage.	被冰封住会消耗你的生命值，还会让你容易遭到攻击。尽快挣脱，减少伤害。
+FRONTEND/DeathTips/FreezeGunThug2	FRONTEND/DeathTips		The charge-up sound of a cryoweapon is a warning that it's about to fire. Keep moving and you'll be harder to hit.	低温武器充能的声音，是即将开火的警告。不断移动，就更难被打中。
+FRONTEND/DeathTips/ColdZone	FRONTEND/DeathTips		Cryovapors will drain your health. Stay out of areas where there is cryogenic mist until you have your XE Suit.	低温蒸汽会消耗你的生命值。拿到XE战衣之前，不要进入有低温雾气的地方。
+FRONTEND/DeathTips/DLCSteamVent	FRONTEND/DeathTips		Contact with venting steam will cause damage. Try to time your movements to pass safely.	接触喷出的蒸汽会受到伤害。看准时机行动，才能安全通过。
+FRONTEND/DeathTips/Freeze1_1	FRONTEND/DeathTips		Use a distraction to draw enemies away from the consoles.	制造动静，把敌人从控制台引开。
+FRONTEND/DeathTips/Freeze1_2	FRONTEND/DeathTips		You can determine where Mr. Freeze is looking by following the beam of his blue laser sight.	顺着急冻人蓝色激光瞄准器的光束，就能知道他在看哪里。
+FRONTEND/DeathTips/Freeze1_3	FRONTEND/DeathTips		Destroying a console will alert the room to your position. Be prepared to grapple away quickly.	毁掉控制台，会让整个房间察觉你的位置。准备好用抓钩迅速离开。
+FRONTEND/DeathTips/Freeze1_4	FRONTEND/DeathTips		Enemies will close in on your position when you're frozen. Break out quickly to avoid getting damage.	你被冻住时，敌人会向你逼近。尽快挣脱，避免受到伤害。
+FRONTEND/DeathTips/Freeze2_1	FRONTEND/DeathTips		Listen for the sound of Mr. Freeze's cryocannon charging up before it fires. When you hear it, keep moving to dodge the beam.	急冻人的低温炮开火前，会有充能的声音，注意听。听到以后，不断移动，躲开光束。
+FRONTEND/DeathTips/Freeze2_2	FRONTEND/DeathTips		Look for opportunities to attack Mr. Freeze in the environment - weak ice walls and stalactites are your friends.	在环境中寻找攻击急冻人的机会，薄弱冰墙和冰锥都是你的好帮手。
+FRONTEND/DeathTips/Freeze2_3	FRONTEND/DeathTips		After you damage Mr. Freeze his suit will spew out cryofluid preventing silent takedowns.	打伤急冻人以后，他的战衣会喷出低温液，让你无法施展无声击倒。
+FRONTEND/DeathTips/Freeze2_4	FRONTEND/DeathTips		Take out the other enemies first. This will make it easier to perform takedowns on Mr. Freeze.	先解决其他敌人。这样更容易对急冻人施展击倒。
+FRONTEND/DeathTips/Freeze2_5	FRONTEND/DeathTips		Enemies will close in on your position when you're frozen. Break out quickly to avoid getting damage.	你被冻住时，敌人会向你逼近。尽快挣脱，避免受到伤害。
+FRONTEND/LoadCashDLCCh1/1	FRONTEND/LoadCashDLCCh1		Maximize your combo in combat by seamlessly moving from one target to another without missing a strike.	从一个目标流畅地转向下一个目标，不要打空，就能打出最高连击。
+FRONTEND/LoadCashDLCCh1/2	FRONTEND/LoadCashDLCCh1		Isolate armed enemies and take them out silently to avoid attracting attention.	孤立持枪敌人，将其无声解决，以免引起注意。
+FRONTEND/LoadCashDLCCh1/3	FRONTEND/LoadCashDLCCh1		Use the Evade move to reduce damage when under fire.	遭到射击时，用闪避减少伤害。
+FRONTEND/LoadCashDLCCh2/1	FRONTEND/LoadCashDLCCh2		Use the Quickfire Batarang to unleash up to 3 Batarangs when in combat without losing your combo.	战斗中使用速射蝙蝠镖，可以掷出最多3枚蝙蝠镖，而且不会中断连击。
+FRONTEND/LoadCashDLCCh2/2	FRONTEND/LoadCashDLCCh2		When stuck, use Detective Vision to search the environment for clues on how to progress.	卡住的时候，用侦探模式在周围寻找前进的线索。
+FRONTEND/LoadCashDLCCh2/3	FRONTEND/LoadCashDLCCh2		Use the Quickfire feature to instantly unleash gadgets. This is especially useful in combat situations where time is at a premium.	用速射功能立即使用装备。在分秒必争的战斗中特别有用。
+FRONTEND/LoadCashDLCCh2/4	FRONTEND/LoadCashDLCCh2		The Batclaw Slam does twice the damage of a normal strike making it a very effective way to initiate combat.	蝙蝠爪重摔的伤害是普通打击的两倍，用来开战非常有效。
+FRONTEND/LoadCashDLCCh2/5	FRONTEND/LoadCashDLCCh2		Maximize your combo in combat by seamlessly moving from one target to another without missing a strike.	从一个目标流畅地转向下一个目标，不要打空，就能打出最高连击。
+FRONTEND/LoadCashDLCCh2/6	FRONTEND/LoadCashDLCCh2		Use the Evade move to reduce damage when under fire.	遭到射击时，用闪避减少伤害。
+FRONTEND/LoadCashDLCCh2/7	FRONTEND/LoadCashDLCCh2		Build up large combos to get bigger score multipliers.	打出高连击，可以获得更高的分数倍数。
+FRONTEND/LoadCashDLCCh2/8	FRONTEND/LoadCashDLCCh2		Use the Quickfire gadget controls to incorporate your gadgets seamlessly into combat.	用速射操作把装备流畅地融入战斗。
+FRONTEND/LoadCashDLCCh2/9	FRONTEND/LoadCashDLCCh2		Quickfiring gadgets is a VERY powerful technique.	速射装备是“非常”强大的技巧。
+FRONTEND/LoadCashDLCCh2/10	FRONTEND/LoadCashDLCCh2		Use the Remote Claw to pull objects into enemies to gain an advantage before you engage them in combat.	开战之前，先用遥控爪把物体拉到敌人身上，抢占优势。
+FRONTEND/LoadCashDLCCh2/11	FRONTEND/LoadCashDLCCh2		Use the Disruptor to disable firearms and other devices. It's especially useful when engaging snipers.	用干扰器让枪械和其他装置失效。对付狙击手时特别有用。
+FRONTEND/LoadCashDLCCh2/12	FRONTEND/LoadCashDLCCh2		Use the Concussion Detonator to confuse enemies causing them to attack blindly for a few seconds.	用震荡雷管让敌人晕头转向，在几秒钟内胡乱攻击。
+FRONTEND/LoadCashDLCCh2/13	FRONTEND/LoadCashDLCCh2		Shock Glove strikes cannot be blocked. This makes them very effective against enemies with armor, shields and batons.	电击手套的打击无法格挡。对付有护甲、盾牌和警棍的敌人非常有效。
+FRONTEND/LoadCashDLCCh3/1	FRONTEND/LoadCashDLCCh3		Being encased in ice will drain your health and leave you open to attack. Break out quickly to minimize damage.	被冰封住会消耗你的生命值，还会让你容易遭到攻击。尽快挣脱，减少伤害。
+FRONTEND/LoadCashDLCCh3/2	FRONTEND/LoadCashDLCCh3		The charge-up sound of a cryoweapon is a warning that it's about to fire. Keep moving and you'll be harder to hit.	低温武器充能的声音，是即将开火的警告。不断移动，就更难被打中。
+FRONTEND/LoadCashDLCCh3/3	FRONTEND/LoadCashDLCCh3		Anyone can be frozen by the cryocannon. Try to maneuver enemies into the beam.	任何人都会被低温炮冻住。想办法把敌人引到光束里。
+FRONTEND/LoadCashDLCCh3/4	FRONTEND/LoadCashDLCCh3		When stuck, use Detective Vision to search the environment for clues on how to progress.	卡住的时候，用侦探模式在周围寻找前进的线索。
+FRONTEND/LoadCashDLCCh3/5	FRONTEND/LoadCashDLCCh3		Use the Quickfire feature to instantly unleash gadgets. This is especially useful in combat situations where time is at a premium.	用速射功能立即使用装备。在分秒必争的战斗中特别有用。
+FRONTEND/LoadCashDLCCh3/6	FRONTEND/LoadCashDLCCh3		Maximize your combo in combat by seamlessly moving from one target to another without missing a strike.	从一个目标流畅地转向下一个目标，不要打空，就能打出最高连击。
+FRONTEND/LoadCashDLCCh3/7	FRONTEND/LoadCashDLCCh3		Use the Evade move to reduce damage when under fire.	遭到射击时，用闪避减少伤害。
+FRONTEND/LoadCashDLCCh3/8	FRONTEND/LoadCashDLCCh3		Shock Glove strikes cannot be blocked. This makes them very effective against enemies with armor, shields and batons.	电击手套的打击无法格挡。对付有护甲、盾牌和警棍的敌人非常有效。
+FRONTEND/LoadCashDLCCh4/1	FRONTEND/LoadCashDLCCh4		Being encased in ice will drain your health and leave you open to attack. Break out quickly to minimize damage.	被冰封住会消耗你的生命值，还会让你容易遭到攻击。尽快挣脱，减少伤害。
+FRONTEND/LoadCashDLCCh4/2	FRONTEND/LoadCashDLCCh4		The charge-up sound of a cryoweapon is a warning that it's about to fire. Keep moving and you'll be harder to hit.	低温武器充能的声音，是即将开火的警告。不断移动，就更难被打中。
+FRONTEND/LoadCashDLCCh4/3	FRONTEND/LoadCashDLCCh4		Anyone can be frozen by the cryocannon. Try to maneuver enemies into the beam.	任何人都会被低温炮冻住。想办法把敌人引到光束里。
+FRONTEND/LoadCashDLCCh4/4	FRONTEND/LoadCashDLCCh4		Put a stop to all of Anarky's Activist Riots to unlock a new upgrade.	阻止安纳奇的所有活动分子骚乱，解锁一项新升级。
+FRONTEND/LoadCashDLCCh4/5	FRONTEND/LoadCashDLCCh4		Locate all of the new Activist tags to unlock a new upgrade.	找到所有新的活动分子涂鸦，解锁一项新升级。
+FRONTEND/LoadCashDLCCh4/6	FRONTEND/LoadCashDLCCh4		Use the Map System screen to view your main objective at any time.	随时可以在地图系统画面查看主要目标。
+FRONTEND/LoadCashDLCCh4/7	FRONTEND/LoadCashDLCCh4		When gliding, alternate between Dive Bomb and a steady climb to cover great distances very quickly.	滑翔时，交替使用俯冲和平稳爬升，可以很快飞过很远的距离。
+FRONTEND/LoadCashDLCCh4/8	FRONTEND/LoadCashDLCCh4		Maximize your combo in combat by seamlessly moving from one target to another without missing a strike.	从一个目标流畅地转向下一个目标，不要打空，就能打出最高连击。
+FRONTEND/LoadCashDLCCh4/9	FRONTEND/LoadCashDLCCh4		Use the Evade move to reduce damage when under fire.	遭到射击时，用闪避减少伤害。
+FRONTEND/LoadCashDLCCh4/10	FRONTEND/LoadCashDLCCh4		Create Custom Waypoints on the Map System screen to help navigate Gotham City.	在地图系统画面设置自定义路径点，方便在哥谭市里找路。
+FRONTEND/LoadCashDLCCh4/11	FRONTEND/LoadCashDLCCh4		Use the Remote Claw to pull objects into enemies to gain an advantage before you engage them in combat.	开战之前，先用遥控爪把物体拉到敌人身上，抢占优势。
+FRONTEND/LoadCashDLCCh4/12	FRONTEND/LoadCashDLCCh4		Use the Disruptor to disable firearms and other devices. It's especially useful when engaging snipers.	用干扰器让枪械和其他装置失效。对付狙击手时特别有用。
+FRONTEND/LoadCashDLCCh5/1	FRONTEND/LoadCashDLCCh5		Thermal Gloves strikes cannot be blocked. This makes them very effective against enemies with armor, shields and batons.	加热手套的打击无法格挡。对付有护甲、盾牌和警棍的敌人非常有效。
+FRONTEND/LoadCashDLCCh5/2	FRONTEND/LoadCashDLCCh5		Being encased in ice will drain your health and leave you open to attack. Break out quickly to minimize damage.	被冰封住会消耗你的生命值，还会让你容易遭到攻击。尽快挣脱，减少伤害。
+FRONTEND/LoadCashDLCCh5/3	FRONTEND/LoadCashDLCCh5		The charge-up sound of a cryoweapon is a warning that it's about to fire. Keep moving and you'll be harder to hit.	低温武器充能的声音，是即将开火的警告。不断移动，就更难被打中。
+FRONTEND/LoadCashDLCCh5/4	FRONTEND/LoadCashDLCCh5		Anyone can be frozen by the cryocannon. Try to maneuver enemies into the beam.	任何人都会被低温炮冻住。想办法把敌人引到光束里。
+FRONTEND/LoadCashDLCCh5/5	FRONTEND/LoadCashDLCCh5		The Extreme Environment Suit will protect you from extreme cold, allowing you to fully explore those areas.	极端环境战衣能保护你不受极寒伤害，让你可以尽情探索那些地方。
+FRONTEND/LoadCashDLCCh5/6	FRONTEND/LoadCashDLCCh5		Free all of the frozen victims to unlock a new upgrade.	放出所有冰封受害者，解锁一项新升级。
+FRONTEND/LoadCashDLCCh5/7	FRONTEND/LoadCashDLCCh5		Put a stop to all of Anarky's Activist Riots to unlock a new upgrade.	阻止安纳奇的所有活动分子骚乱，解锁一项新升级。
+FRONTEND/LoadCashDLCCh5/8	FRONTEND/LoadCashDLCCh5		Locate all of the new Activist tags to unlock a new upgrade.	找到所有新的活动分子涂鸦，解锁一项新升级。
+FRONTEND/LoadCashDLCCh5/9	FRONTEND/LoadCashDLCCh5		Watch for markers on the ground that indicate where stalactites will fall, then use your Thermocharged Batarang to drop stalactites on unsuspecting enemies.	留意地上的标记，那是冰锥会掉落的地方，再用热充能的蝙蝠镖，让冰锥砸在毫无防备的敌人头上。
+FRONTEND/LoadCashDLCCh5/10	FRONTEND/LoadCashDLCCh5		If you see ice encasing a gargoyle or other vantage point, use a Thermocharged Batarang to break up the ice so you can grapple to it.	如果看到冰封住了石像鬼或其他制高点，就用热充能的蝙蝠镖把冰打碎，这样就能用抓钩上去。
+FRONTEND/LoadCashDLCCh5/11	FRONTEND/LoadCashDLCCh5		Use the Thermal Gloves to access frozen vents and execute takedowns through walls of ice.	用加热手套打开冰封通风口，还可以隔着冰墙施展击倒。
+FRONTEND/LoadCashDLCCh5/12	FRONTEND/LoadCashDLCCh5		Use the Map System screen to view your main objective at any time.	随时可以在地图系统画面查看主要目标。
+FRONTEND/LoadCashDLCCh5/13	FRONTEND/LoadCashDLCCh5		Use the Evade move to reduce damage when under fire.	遭到射击时，用闪避减少伤害。
+FRONTEND/LoadCashDLCCh5/14	FRONTEND/LoadCashDLCCh5		Create Custom Waypoints on the Map System screen to help navigate Gotham City.	在地图系统画面设置自定义路径点，方便在哥谭市里找路。
+FRONTEND/LoadCashDLCCh6/1	FRONTEND/LoadCashDLCCh6		Thermal Gloves strikes cannot be blocked. This makes them very effective against enemies with armor, shields and batons.	加热手套的打击无法格挡。对付有护甲、盾牌和警棍的敌人非常有效。
+FRONTEND/LoadCashDLCCh6/2	FRONTEND/LoadCashDLCCh6		Being encased in ice will drain your health and leave you open to attack. Break out quickly to minimize damage.	被冰封住会消耗你的生命值，还会让你容易遭到攻击。尽快挣脱，减少伤害。
+FRONTEND/LoadCashDLCCh6/3	FRONTEND/LoadCashDLCCh6		The charge-up sound of a cryoweapon is a warning that it's about to fire. Keep moving and you'll be harder to hit.	低温武器充能的声音，是即将开火的警告。不断移动，就更难被打中。
+FRONTEND/LoadCashDLCCh6/4	FRONTEND/LoadCashDLCCh6		Anyone can be frozen by the cryocannon. Try to maneuver enemies into the beam.	任何人都会被低温炮冻住。想办法把敌人引到光束里。
+FRONTEND/LoadCashDLCCh6/5	FRONTEND/LoadCashDLCCh6		The Extreme Environment Suit will protect you from extreme cold, allowing you to fully explore those areas.	极端环境战衣能保护你不受极寒伤害，让你可以尽情探索那些地方。
+FRONTEND/LoadCashDLCCh6/6	FRONTEND/LoadCashDLCCh6		Free all of the frozen victims to unlock a new upgrade.	放出所有冰封受害者，解锁一项新升级。
+FRONTEND/LoadCashDLCCh6/7	FRONTEND/LoadCashDLCCh6		Put a stop to all of Anarky's Activist Riots to unlock a new upgrade.	阻止安纳奇的所有活动分子骚乱，解锁一项新升级。
+FRONTEND/LoadCashDLCCh6/8	FRONTEND/LoadCashDLCCh6		Locate all of the new Activist tags to unlock a new upgrade.	找到所有新的活动分子涂鸦，解锁一项新升级。
+FRONTEND/LoadCashDLCCh6/9	FRONTEND/LoadCashDLCCh6		Watch for markers on the ground that indicate where stalactites will fall, then use your Thermocharged Batarang to drop stalactites on unsuspecting enemies.	留意地上的标记，那是冰锥会掉落的地方，再用热充能的蝙蝠镖，让冰锥砸在毫无防备的敌人头上。
+FRONTEND/LoadCashDLCCh6/10	FRONTEND/LoadCashDLCCh6		If you see ice encasing a gargoyle or other vantage point, use a Thermocharged Batarang to break up the ice so you can grapple to it.	如果看到冰封住了石像鬼或其他制高点，就用热充能的蝙蝠镖把冰打碎，这样就能用抓钩上去。
+FRONTEND/LoadCashDLCCh6/11	FRONTEND/LoadCashDLCCh6		Use the Thermal Gloves to access frozen vents and execute takedowns through walls of ice.	用加热手套打开冰封通风口，还可以隔着冰墙施展击倒。
+FRONTEND/LoadCashDLCCh6/12	FRONTEND/LoadCashDLCCh6		Isolate armed enemies and take them out silently to avoid attracting attention.	孤立持枪敌人，将其无声解决，以免引起注意。
+FRONTEND/LoadCashDLCCh6/13	FRONTEND/LoadCashDLCCh6		Use the Evade move to reduce damage when under fire.	遭到射击时，用闪避减少伤害。
+FRONTEND/LoadCashDLCCh7/1	FRONTEND/LoadCashDLCCh7		Thermal Gloves strikes cannot be blocked. This makes them very effective against enemies with armor, shields and batons.	加热手套的打击无法格挡。对付有护甲、盾牌和警棍的敌人非常有效。
+FRONTEND/LoadCashDLCCh7/2	FRONTEND/LoadCashDLCCh7		Being encased in ice will drain your health and leave you open to attack. Break out quickly to minimize damage.	被冰封住会消耗你的生命值，还会让你容易遭到攻击。尽快挣脱，减少伤害。
+FRONTEND/LoadCashDLCCh7/3	FRONTEND/LoadCashDLCCh7		The charge-up sound of a cryoweapon is a warning that it's about to fire. Keep moving and you'll be harder to hit.	低温武器充能的声音，是即将开火的警告。不断移动，就更难被打中。
+FRONTEND/LoadCashDLCCh7/4	FRONTEND/LoadCashDLCCh7		Anyone can be frozen by the cryocannon. Try to maneuver enemies into the beam.	任何人都会被低温炮冻住。想办法把敌人引到光束里。
+FRONTEND/LoadCashDLCCh7/5	FRONTEND/LoadCashDLCCh7		The Extreme Environment Suit will protect you from extreme cold, allowing you to fully explore those areas.	极端环境战衣能保护你不受极寒伤害，让你可以尽情探索那些地方。
+FRONTEND/LoadCashDLCCh7/6	FRONTEND/LoadCashDLCCh7		Free all of the frozen victims to unlock a new upgrade.	放出所有冰封受害者，解锁一项新升级。
+FRONTEND/LoadCashDLCCh7/7	FRONTEND/LoadCashDLCCh7		Put a stop to all of Anarky's Activist Riots to unlock a new upgrade.	阻止安纳奇的所有活动分子骚乱，解锁一项新升级。
+FRONTEND/LoadCashDLCCh7/8	FRONTEND/LoadCashDLCCh7		Locate all of the new Activist tags to unlock a new upgrade.	找到所有新的活动分子涂鸦，解锁一项新升级。
+FRONTEND/LoadCashDLCCh7/9	FRONTEND/LoadCashDLCCh7		Watch for markers on the ground that indicate where stalactites will fall, then use your Thermocharged Batarang to drop stalactites on unsuspecting enemies.	留意地上的标记，那是冰锥会掉落的地方，再用热充能的蝙蝠镖，让冰锥砸在毫无防备的敌人头上。
+FRONTEND/LoadCashDLCCh7/10	FRONTEND/LoadCashDLCCh7		If you see ice encasing a gargoyle or other vantage point, use a Thermocharged Batarang to break up the ice so you can grapple to it.	如果看到冰封住了石像鬼或其他制高点，就用热充能的蝙蝠镖把冰打碎，这样就能用抓钩上去。
+FRONTEND/LoadCashDLCCh7/11	FRONTEND/LoadCashDLCCh7		Use the Thermal Gloves to access frozen vents and execute takedowns through walls of ice.	用加热手套打开冰封通风口，还可以隔着冰墙施展击倒。
+FRONTEND/LoadCashDLCCh7/11#2	FRONTEND/LoadCashDLCCh7		Use the Thermal Gloves to access frozen vents and execute takedowns through walls of ice.	用加热手套打开冰封通风口，还可以隔着冰墙施展击倒。

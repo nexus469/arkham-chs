@@ -1,0 +1,266 @@
+id	scene	speaker	en	zh
+N0_APT_GraysonTrail_Vent_BASIL_010	追踪格雷森/N0_APT_GraysonTrail_Vent	巴西利科	C'mon, we're already late.	快点，咱们已经迟到了。
+N0_APT_GraysonTrail_Vent_SCARL_020	追踪格雷森/N0_APT_GraysonTrail_Vent	斯卡拉蒂	Nah, Shrike and his waterboy just left.	没有，伯劳鸟和他那个小跟班才刚走。
+N0_APT_GraysonTrail_Vent_BASIL_030	追踪格雷森/N0_APT_GraysonTrail_Vent	巴西利科	Hey. Shrike says that kid's been a little brother to him since before Blackgate.	嘿。伯劳鸟说，进黑门监狱之前，他就一直把那孩子当弟弟。
+N0_APT_GraysonTrail_Vent_SCARL_040	追踪格雷森/N0_APT_GraysonTrail_Vent	斯卡拉蒂	Eh., well, gotta grow the movement somehow.	哼，好吧，总得想办法壮大队伍嘛。
+N0_APT_GraysonTrail_Vent_BASIL_050	追踪格雷森/N0_APT_GraysonTrail_Vent	巴西利科	Go easy on him. He's a kid. Looks up to Shrike.	对他好点。他还是个孩子。他很崇拜伯劳鸟。
+N0_APT_GraysonTrail_Vent_SCARL_060	追踪格雷森/N0_APT_GraysonTrail_Vent	斯卡拉蒂	Little brothers, fresh recruits. We're all family to the Rat King.	小弟弟也好，新人也好。在鼠王眼里，我们都是一家人。
+N0_MON_RoofTravel_Nudge_BATMN_010	追踪格雷森/N0_MON_RoofTravel_Nudge	蝙蝠侠	Shrike had an accomplice. They took the rooftops.	伯劳鸟有同伙。他们是从屋顶走的。
+N0_MON_RoofTravel_Nudge_BATMN_020	追踪格雷森/N0_MON_RoofTravel_Nudge	蝙蝠侠	I'll catch Shrike and his accomplice faster if I follow them across the rooftops.	从屋顶追，我能更快抓住伯劳鸟和他的同伙。
+N0_MON_RoofTravel_Nudge_BATMN_030	追踪格雷森/N0_MON_RoofTravel_Nudge	蝙蝠侠	Shrike escaped across the rooftops—tough terrain to navigate. He can't be far ahead.	伯劳鸟从屋顶逃走了——那里地形难走。他应该就在前面不远。
+N0_MON_MuralGoons_WhereIsShrike_TELEM_010	追踪格雷森/N0_MON_MuralGoons_WhereIsShrike	泰勒曼	So, ah, where's Shrike?	那个，呃，伯劳鸟呢？
+N0_MON_MuralGoons_WhereIsShrike_SBAST_020	追踪格雷森/N0_MON_MuralGoons_WhereIsShrike	塞巴斯蒂安	Took to the rooftops. He's mobile.	上屋顶了。正在转移。
+N0_MON_MuralGoons_WhereIsShrike_BATMN_030	追踪格雷森/N0_MON_MuralGoons_WhereIsShrike	蝙蝠侠	Shrike took the high road. I don't need to fight these Rats.	伯劳鸟从上面走了。我不必跟这些老鼠打。
+N0_MON_MuralGoons_WhereIsShrike_BULRD_040	追踪格雷森/N0_MON_MuralGoons_WhereIsShrike	布拉德	My paintin' arm!	我画画的胳膊！
+N0_MON_MuralGoons_Defeated_BATMN_010	追踪格雷森/N0_MON_MuralGoons_Defeated	蝙蝠侠	That's fewer reinforcements for Shrike.	伯劳鸟的援兵又少了几个。
+N0_MON_MuralGoons_Defeated_BATMN_020	追踪格雷森/N0_MON_MuralGoons_Defeated	蝙蝠侠	Now to the rooftops.	现在上屋顶。
+N0_MON_MuralGoons_FlanneganGloves_BATMN_010	追踪格雷森/N0_MON_MuralGoons_FlanneganGloves	蝙蝠侠	Otis Flannegan's gloves. Why would he leave them here?	奥蒂斯·弗兰尼根的手套。他为什么会把它们丢在这里？
+N0_MON_ClimbingTraversal_RatsBeNimble_ALFRD_010	追踪格雷森/N0_MON_ClimbingTraversal_RatsBeNimble	阿尔弗雷德	Nimble lads.	两个小伙子身手真灵活。
+N0_MON_ClimbingTraversal_RatsBeNimble_BATMN_020	追踪格雷森/N0_MON_ClimbingTraversal_RatsBeNimble	蝙蝠侠	One of them is. They climbed first then threw a rope to the other.	只有一个是。他先爬上去，再扔绳子给另一个。
+N0_MON_ClimbingTraversal_MonarchPAB_DISPA_010	追踪格雷森/N0_MON_ClimbingTraversal_MonarchPAB	调度中心	Bowery is confirmed secure. Several firearms still missing.	确认包厘街已受控制。仍有数支枪械下落不明。
+N0_MON_ClimbingTraversal_MonarchPAB_DISPA_020	追踪格雷森/N0_MON_ClimbingTraversal_MonarchPAB	调度中心	Theater break-in has gone quiet. Please advise.	闯入剧院的事没了动静。请指示。
+N0_MON_ClimbingTraversal_MonarchPABAlt_DISPA_020	追踪格雷森/N0_MON_ClimbingTraversal_MonarchPABAlt	调度中心	Follow up on reports of a theater break-in earlier tonight.	跟进今晚早些时候剧院遭闯入的报告。
+N0_MON_ClimbingTraversal_MonarchPABAlt_DISPA_030	追踪格雷森/N0_MON_ClimbingTraversal_MonarchPABAlt	调度中心	Break-in has gone quiet. Please advise.	闯入现场没了动静。请指示。
+N0_MON_ClimbingTraversal_ShrikePA_BOONE_010	追踪格雷森/N0_MON_ClimbingTraversal_ShrikePA	伯劳鸟	Light it up.	点火。
+N0_MON_ClimbingTraversal_Grate_BATMN_010	追踪格雷森/N0_MON_ClimbingTraversal_Grate	蝙蝠侠	Alfred, tell Gordon I've located more guns stolen from The Bowery.	阿尔弗雷德，告诉戈登，我又找到一批从包厘街偷来的枪。
+N0_MON_MonarchView_Reveal_ALFRD_010	君主剧院屋顶/N0_MON_MonarchView_Reveal	阿尔弗雷德	I've triangulated the source of the sewer broadcast, sir.	我已经三角定位到下水道广播的信号源了，先生。
+N0_MON_MonarchView_Reveal_BATMN_020	君主剧院屋顶/N0_MON_MonarchView_Reveal	蝙蝠侠	That took a while.	花了不少时间。
+N0_MON_MonarchView_Reveal_ALFRD_030	君主剧院屋顶/N0_MON_MonarchView_Reveal	阿尔弗雷德	The origin point is right ahead.	源头就在前面。
+N0_MON_MonarchView_Reveal_BATMN_040	君主剧院屋顶/N0_MON_MonarchView_Reveal	蝙蝠侠	The Monarch.	君主剧院。
+N0_MON_MonarchView_Reveal_ALFRD_050	君主剧院屋顶/N0_MON_MonarchView_Reveal	阿尔弗雷德	Master Bruce. Are you all right?	布鲁斯少爷。您还好吗？
+N0_MON_MonarchView_Reveal_BATMN_060	君主剧院屋顶/N0_MON_MonarchView_Reveal	蝙蝠侠	Better than those Rats will be.	比那些老鼠待会的下场好。
+N0_MON_MonarchRoofRats_WHTNG_010	君主剧院屋顶/N0_MON_MonarchRoofRats	怀廷	C'mon, smoke break's almost over.	快点，抽烟时间快结束了。
+N0_MON_MonarchRoofRats_BASIL_020	君主剧院屋顶/N0_MON_MonarchRoofRats	巴西利科	What are you, my manager?	你算什么，我的经理？
+N0_MON_MonarchRoofRats_WHTNG_030	君主剧院屋顶/N0_MON_MonarchRoofRats	怀廷	You're security. Be sharp. We've had enough failures tonight.	你是保安。机灵点。咱们今晚搞砸的事够多了。
+N0_MON_MonarchRoofRats_BASIL_040	君主剧院屋顶/N0_MON_MonarchRoofRats	巴西利科	Whatever. We got a guard, and he's got a gun.	随便吧。咱们有守卫，他手里还有枪。
+N0_MON_PredatorRoof_Welcome_BOONE_010	君主剧院屋顶/N0_MON_PredatorRoof_Welcome	伯劳鸟	Brothers, we have a follower...but not the believing kind. Stay frosty. Batman's around.	兄弟们，咱们有个追随者……可惜不是信徒那种。都警醒点。蝙蝠侠就在附近。
+N0_MON_PredatorRoof_TakeEmOut_BATMN_010	君主剧院屋顶/N0_MON_PredatorRoof_TakeEmOut	蝙蝠侠	Better take out the guards before I proceed.	我继续前进之前，最好先解决守卫。
+N0_MON_PredatorRoof_Undetected_BOONE_010	君主剧院屋顶/N0_MON_PredatorRoof_Undetected	伯劳鸟	You hide and cower and expect us to fear you, just like the rest of this city’s elites.	你躲躲藏藏，畏畏缩缩，还指望我们怕你，就跟这座城市其他的精英一样。
+N0_MON_PredatorRoof_Undetected_BOONE_020	君主剧院屋顶/N0_MON_PredatorRoof_Undetected	伯劳鸟	I know you’re here. We’ll find you. We’ll end you.	我知道你在这。我们会找到你。我们会干掉你。
+N0_MON_PredatorRoof_Undetected_BOONE_030	君主剧院屋顶/N0_MON_PredatorRoof_Undetected	伯劳鸟	And when we’re finished there won’t be a Gotham left to save.	等我们完事，就没有什么哥谭可救了。
+N0_MON_PredatorRoof_Undetected_BOONE_040	君主剧院屋顶/N0_MON_PredatorRoof_Undetected	伯劳鸟	We're prepared to die for what we believe. Can you say the same?!	我们愿意为信念而死。你敢说你也一样吗？！
+N0_MON_PredatorRoof_Undetected_BOONE_050	君主剧院屋顶/N0_MON_PredatorRoof_Undetected	伯劳鸟	That’s right, Batman...hide. If you want to take me, you’re gonna have to do it the ol’ fashioned way.	没错，蝙蝠侠……躲着吧。你想抓我，就得按老规矩来。
+N0_MON_PredatorRoof_StealthAttack_BOONE_010	君主剧院屋顶/N0_MON_PredatorRoof_StealthAttack	伯劳鸟	Don’t look around, my brethren, look UP! Batman’s taking us out!	别往周围看，我的弟兄们，往“上”看！蝙蝠侠在干掉咱们的人！
+N0_MON_PredatorRoof_StealthAttack_BOONE_020	君主剧院屋顶/N0_MON_PredatorRoof_StealthAttack	伯劳鸟	Check the shadows, Rats! Find him!	查查暗处，老鼠们！找到他！
+N0_MON_PredatorRoof_StealthAttack_BOONE_030	君主剧院屋顶/N0_MON_PredatorRoof_StealthAttack	伯劳鸟	You don’t stand a chance against all of us.	我们这么多人，你一点胜算都没有。
+N0_MON_PredatorRoof_StealthAttack_BOONE_040	君主剧院屋顶/N0_MON_PredatorRoof_StealthAttack	伯劳鸟	He took one of ours out. A Rat sacrifice means nothing if we DON’T KILL BATMAN NOW.	他干掉了我们一个人。要是我们现在不“杀了蝙蝠侠”，那只老鼠就白白牺牲了。
+N0_MON_PredatorRoof_StealthAttack_BOONE_050	君主剧院屋顶/N0_MON_PredatorRoof_StealthAttack	伯劳鸟	You don't scare us. We surrender our fears. Our names. We’re Rats.	你吓不倒我们。我们交出了恐惧。交出了我们的名字。我们是老鼠。
+N0_MON_PredatorRoof_StealthAttack_BOONE_060	君主剧院屋顶/N0_MON_PredatorRoof_StealthAttack	伯劳鸟	Stop the Bat, no matter the cost!	阻止那只蝙蝠，不惜一切代价！
+N0_MON_PredatorRoof_StealthAttack_BOONE_070	君主剧院屋顶/N0_MON_PredatorRoof_StealthAttack	伯劳鸟	Hang us from the rafters! Throw us in Blackgate! It’s what we WANT!	把我们吊在房梁上啊！把我们丢进黑门啊！那正是我们“想要的”！
+N0_MON_PredatorRoof_StealthAttack_BOONE_080	君主剧院屋顶/N0_MON_PredatorRoof_StealthAttack	伯劳鸟	Takin' out one makes no difference. You're outnumbered.	干掉一个又怎么样。你寡不敌众。
+N0_MON_PredatorRoof_Discovered_BOONE_010	君主剧院屋顶/N0_MON_PredatorRoof_Discovered	伯劳鸟	Right where we want you!	就等着你呢！
+N0_MON_PredatorRoof_Discovered_BOONE_020	君主剧院屋顶/N0_MON_PredatorRoof_Discovered	伯劳鸟	There! Get him!	在那！抓住他！
+N0_MON_PredatorRoof_Discovered_BOONE_030	君主剧院屋顶/N0_MON_PredatorRoof_Discovered	伯劳鸟	Can't hide now, Batman!	这下躲不了了，蝙蝠侠！
+N0_MON_PredatorRoof_Discovered_BOONE_040	君主剧院屋顶/N0_MON_PredatorRoof_Discovered	伯劳鸟	Break his knees!	打断他的膝盖！
+N0_MON_PredatorRoof_Discovered_BOONE_050	君主剧院屋顶/N0_MON_PredatorRoof_Discovered	伯劳鸟	You're a tool of oppression!	你就是压迫的工具！
+N0_MON_PredatorRoof_Discovered_BOONE_060	君主剧院屋顶/N0_MON_PredatorRoof_Discovered	伯劳鸟	There you are, fascist!	原来你在这，法西斯！
+N0_MON_PredatorRoof_Discovered_BOONE_070	君主剧院屋顶/N0_MON_PredatorRoof_Discovered	伯劳鸟	Die, Batman!	去死吧，蝙蝠侠！
+N0_MON_PredatorRoof_Discovered_BOONE_080	君主剧院屋顶/N0_MON_PredatorRoof_Discovered	伯劳鸟	Yer ours now!	你现在是我们的了！
+N0_MON_PredatorRoof_Pursued_BOONE_010	君主剧院屋顶/N0_MON_PredatorRoof_Pursued	伯劳鸟	Swarm him!	一起上，围住他！
+N0_MON_PredatorRoof_Pursued_BOONE_020	君主剧院屋顶/N0_MON_PredatorRoof_Pursued	伯劳鸟	Fight tooth and nail! Fight like Rats!	拼上牙齿和爪子！像老鼠一样战斗！
+N0_MON_PredatorRoof_Pursued_BOONE_030	君主剧院屋顶/N0_MON_PredatorRoof_Pursued	伯劳鸟	Beat him! Break him! Humble him before the King!	揍他！打垮他！让他在王面前低头！
+N0_MON_PredatorRoof_Pursued_BOONE_040	君主剧院屋顶/N0_MON_PredatorRoof_Pursued	伯劳鸟	You’re only the best till you’re beaten!	你最强，也只是还没被人打败！
+N0_MON_PredatorRoof_Pursued_BOONE_050	君主剧院屋顶/N0_MON_PredatorRoof_Pursued	伯劳鸟	We'll wear you down, freak! As you get weaker, we get stronger!	我们会耗死你，怪胎！你越来越弱，我们就越来越强！
+N0_MON_PredatorRoof_Pursued_BOONE_060	君主剧院屋顶/N0_MON_PredatorRoof_Pursued	伯劳鸟	Any final words?	有什么遗言吗？
+N0_MON_PredatorRoof_DeEsc_BOONE_010	君主剧院屋顶/N0_MON_PredatorRoof_DeEsc	伯劳鸟	That all you got?	你就这点本事？
+N0_MON_PredatorRoof_DeEsc_BOONE_020	君主剧院屋顶/N0_MON_PredatorRoof_DeEsc	伯劳鸟	No! Don’t lose him!	不！别让他跑了！
+N0_MON_PredatorRoof_DeEsc_BOONE_030	君主剧院屋顶/N0_MON_PredatorRoof_DeEsc	伯劳鸟	Dammit! Where’d he go?	该死！他去哪了？
+N0_MON_PredatorRoof_DeEsc_BOONE_040	君主剧院屋顶/N0_MON_PredatorRoof_DeEsc	伯劳鸟	He was there a second ago!	他刚刚还在那！
+N0_MON_PredatorRoof_DeEsc_BOONE_050	君主剧院屋顶/N0_MON_PredatorRoof_DeEsc	伯劳鸟	I don’t see him!	我看不见他！
+N0_MON_PredatorRoof_DeEsc_BOONE_060	君主剧院屋顶/N0_MON_PredatorRoof_DeEsc	伯劳鸟	Anyone see him?! Goddammit.	有人看见他吗？！妈的。
+N0_MON_PredatorRoof_DeEsc_BOONE_070	君主剧院屋顶/N0_MON_PredatorRoof_DeEsc	伯劳鸟	Can't hide forever, Batman!	你不能躲一辈子，蝙蝠侠！
+N0_MON_PredatorRoof_Outro_BOONE_010	君主剧院屋顶/N0_MON_PredatorRoof_Outro	伯劳鸟	Soon you will face the wrath of our king!	你很快就要面对我们王的愤怒！
+N0_MON_PredatorRoof_Outro_BOONE_020	君主剧院屋顶/N0_MON_PredatorRoof_Outro	伯劳鸟	A vigilante who keeps the status quo is no hero. You're a tool of oppression. A cop with a cape.	一个维护现状的义警，算不上英雄。你是压迫的工具。是披披风的警察。
+N0_MON_PredatorRoof_Outro_BOONE_030	君主剧院屋顶/N0_MON_PredatorRoof_Outro	伯劳鸟	You take orders from fascists, who ignore our screams until we're clawing at their doors.	你听命于那些法西斯，他们对我们的呼喊充耳不闻，直到我们抓挠他们的门。
+N0_MON_ClimbingTraversal_AlfredMocks_ALFRD_010	君主剧院屋顶/N0_MON_ClimbingTraversal_AlfredMocks	阿尔弗雷德	He's as longwinded as his king.	他和他的王一样啰嗦。
+N0_MON_ClimbingTraversal_TrackingResumes_BATMN_010	君主剧院屋顶/N0_MON_ClimbingTraversal_TrackingResumes	蝙蝠侠	Shrike went through that gate.	伯劳鸟穿过了那扇大门。
+N0_MON_Monarch_Premiere_SCARL_010	剧院大厅/N0_MON_Monarch_Premiere	斯卡拉蒂	Never been to a premiere before.	我还从没参加过首映礼呢。
+N0_MON_Monarch_Premiere_SBAST_020	剧院大厅/N0_MON_Monarch_Premiere	塞巴斯蒂安	"""Premiere?"" Ha. I don't see no red carpet, Bruce Wayne. You see Bruce Wayne anywhere?"	“首映礼？”哈。我可没看见红毯，也没看见布鲁斯·韦恩。你看见布鲁斯·韦恩了吗？
+N0_MON_Monarch_Premiere_SCARL_030	剧院大厅/N0_MON_Monarch_Premiere	斯卡拉蒂	Still stoked. I missed the ones earlier this year.	我还是很兴奋。今年早些时候那几场我都错过了。
+N0_MON_Monarch_Premiere_SBAST_040	剧院大厅/N0_MON_Monarch_Premiere	塞巴斯蒂安	You're in for a treat.	你有眼福了。
+N0_MON_Monarch_SoldOut_BULRD_010	剧院大厅/N0_MON_Monarch_SoldOut	布拉德	Show's sold out.	满座了。
+N0_MON_Showtime_BarredDoor_BATMN_010	剧院大厅/N0_MON_Showtime_BarredDoor	蝙蝠侠	I need to find a way around.	我得找条路绕过去。
+N0_MON_Showtime_BarredDoor_ALFRD_020	剧院大厅/N0_MON_Showtime_BarredDoor	阿尔弗雷德	I suggest up. Plenty of scaffolding to reach the roof entrance.	我建议往上走。脚手架很多，足以到达屋顶入口。
+N0_MON_Showtime_LockedGate_BATMN_010	剧院大厅/N0_MON_Showtime_LockedGate	蝙蝠侠	Locked.	锁住了。
+N0_MON_Showtime_LockedGate_BATMN_020	剧院大厅/N0_MON_Showtime_LockedGate	蝙蝠侠	There must be a switch somewhere.	一定有开关。
+N0_MON_LoneGoonPredatorA_GRAVE_010	剧院大厅/N0_MON_LoneGoonPredatorA	格雷夫斯	Best seat in the house, and I got a gun.	全场最好的座位，我还有枪。
+N0_MON_LoneGoonPredatorA_GRAVE_020	剧院大厅/N0_MON_LoneGoonPredatorA	格雷夫斯	It's a good night to be Trevor.	今晚当特雷弗真不错。
+N0_MON_LoneGoonPredatorB_GRAVE_010	剧院大厅/N0_MON_LoneGoonPredatorB	格雷夫斯	Oh no...not...Trevor...	哦不……不要……特雷弗……
+N0_MON_MonarchExplore_Hole_BATMN_010	剧院大厅/N0_MON_MonarchExplore_Hole	蝙蝠侠	Shortcut.	捷径。
+N0_MON_MonarchExplore_Hole_ALFRD_020	剧院大厅/N0_MON_MonarchExplore_Hole	阿尔弗雷德	A pity what's become of the Monarch.	君主剧院落到这步田地，真可惜。
+N0_MON_MonarchExplore_BlockedDoor_BATMN_010	剧院大厅/N0_MON_MonarchExplore_BlockedDoor	蝙蝠侠	Blocked.	堵住了。
+N0_MON_MonarchExplore_BlockedDoor_ALFRD_020	剧院大厅/N0_MON_MonarchExplore_BlockedDoor	阿尔弗雷德	You might have better luck backstage.	您去后台碰碰运气也许更好。
+N0_MON_Monarch_ArmoredHint_BATMN_010	剧院大厅/N0_MON_Monarch_ArmoredHint	蝙蝠侠	He's armored. First a cape stun. Then, the beatdown.	他穿着护甲。先用披风击晕。再猛击。
+N0_MON_Propaganda_CallResponseA_WHTNG_010	放映厅：老鼠齐呼口号/N0_MON_Propaganda_CallResponseA	怀廷	They go low.	他们往低处走。
+N0_MON_Propaganda_CallResponseA_GRAVE_020	放映厅：老鼠齐呼口号/N0_MON_Propaganda_CallResponseA	格雷夫斯	They go low.	他们往低处走。
+N0_MON_Propaganda_CallResponseA_BASIL_030	放映厅：老鼠齐呼口号/N0_MON_Propaganda_CallResponseA	巴西利科	They go low.	他们往低处走。
+N0_MON_Propaganda_CallResponseA_TELEM_040	放映厅：老鼠齐呼口号/N0_MON_Propaganda_CallResponseA	泰勒曼	They go low.	他们往低处走。
+N0_MON_Propaganda_CallResponseB_MONTE_010	放映厅：老鼠齐呼口号/N0_MON_Propaganda_CallResponseB	蒙特威尔第	We go lower.	我们走得更低。
+N0_MON_Propaganda_CallResponseB_SBAST_020	放映厅：老鼠齐呼口号/N0_MON_Propaganda_CallResponseB	塞巴斯蒂安	We go lower.	我们走得更低。
+N0_MON_Propaganda_CallResponseB_SCARL_030	放映厅：老鼠齐呼口号/N0_MON_Propaganda_CallResponseB	斯卡拉蒂	We go lower.	我们走得更低。
+N0_MON_Propaganda_CallResponseB_BULRD_040	放映厅：老鼠齐呼口号/N0_MON_Propaganda_CallResponseB	布拉德	We go lower.	我们走得更低。
+N0_MON_Propaganda_CallResponseC_WHTNG_010	放映厅：老鼠齐呼口号/N0_MON_Propaganda_CallResponseC	怀廷	Piers burn down.	码头烧成灰。
+N0_MON_Propaganda_CallResponseC_GRAVE_020	放映厅：老鼠齐呼口号/N0_MON_Propaganda_CallResponseC	格雷夫斯	Piers burn down.	码头烧成灰。
+N0_MON_Propaganda_CallResponseC_BASIL_030	放映厅：老鼠齐呼口号/N0_MON_Propaganda_CallResponseC	巴西利科	Piers burn down.	码头烧成灰。
+N0_MON_Propaganda_CallResponseC_TELEM_040	放映厅：老鼠齐呼口号/N0_MON_Propaganda_CallResponseC	泰勒曼	Piers burn down.	码头烧成灰。
+N0_MON_Propaganda_CallResponseD_MONTE_010	放映厅：老鼠齐呼口号/N0_MON_Propaganda_CallResponseD	蒙特威尔第	Engines firing.	引擎在轰鸣。
+N0_MON_Propaganda_CallResponseD_SBAST_020	放映厅：老鼠齐呼口号/N0_MON_Propaganda_CallResponseD	塞巴斯蒂安	Engines firing.	引擎在轰鸣。
+N0_MON_Propaganda_CallResponseD_SCARL_030	放映厅：老鼠齐呼口号/N0_MON_Propaganda_CallResponseD	斯卡拉蒂	Engines firing.	引擎在轰鸣。
+N0_MON_Propaganda_CallResponseD_BULRD_040	放映厅：老鼠齐呼口号/N0_MON_Propaganda_CallResponseD	布拉德	Engines firing.	引擎在轰鸣。
+N0_MON_Propaganda_CallResponseE_WHTNG_010	放映厅：老鼠齐呼口号/N0_MON_Propaganda_CallResponseE	怀廷	Rats may follow.	老鼠可以跟着走。
+N0_MON_Propaganda_CallResponseE_GRAVE_020	放映厅：老鼠齐呼口号/N0_MON_Propaganda_CallResponseE	格雷夫斯	Rats may follow.	老鼠可以跟着走。
+N0_MON_Propaganda_CallResponseE_BASIL_030	放映厅：老鼠齐呼口号/N0_MON_Propaganda_CallResponseE	巴西利科	Rats may follow.	老鼠可以跟着走。
+N0_MON_Propaganda_CallResponseE_TELEM_040	放映厅：老鼠齐呼口号/N0_MON_Propaganda_CallResponseE	泰勒曼	Rats may follow.	老鼠可以跟着走。
+N0_MON_Propaganda_CallResponseF_MONTE_010	放映厅：老鼠齐呼口号/N0_MON_Propaganda_CallResponseF	蒙特威尔第	Never led.	从不被牵着走。
+N0_MON_Propaganda_CallResponseF_MONTE_010#2	放映厅：老鼠齐呼口号/N0_MON_Propaganda_CallResponseF	蒙特威尔第	Not two by two.	不是两两成对。
+N0_MON_Propaganda_CallResponseF_SBAST_020	放映厅：老鼠齐呼口号/N0_MON_Propaganda_CallResponseF	塞巴斯蒂安	Never led.	从不被牵着走。
+N0_MON_Propaganda_CallResponseF_SBAST_020#2	放映厅：老鼠齐呼口号/N0_MON_Propaganda_CallResponseF	塞巴斯蒂安	Not two by two.	不是两两成对。
+N0_MON_Propaganda_CallResponseF_SCARL_030	放映厅：老鼠齐呼口号/N0_MON_Propaganda_CallResponseF	斯卡拉蒂	Never led.	从不被牵着走。
+N0_MON_Propaganda_CallResponseF_SCARL_030#2	放映厅：老鼠齐呼口号/N0_MON_Propaganda_CallResponseF	斯卡拉蒂	Not two by two.	不是两两成对。
+N0_MON_Propaganda_CallResponseF_BULRD_040	放映厅：老鼠齐呼口号/N0_MON_Propaganda_CallResponseF	布拉德	Never led.	从不被牵着走。
+N0_MON_Propaganda_CallResponseF_BULRD_040#2	放映厅：老鼠齐呼口号/N0_MON_Propaganda_CallResponseF	布拉德	Not two by two.	不是两两成对。
+N0_MON_Propaganda_CallResponseG_WHTNG_010	放映厅：老鼠齐呼口号/N0_MON_Propaganda_CallResponseG	怀廷	This is our ark.	这是我们的方舟。
+N0_MON_Propaganda_CallResponseG_GRAVE_020	放映厅：老鼠齐呼口号/N0_MON_Propaganda_CallResponseG	格雷夫斯	This is our ark.	这是我们的方舟。
+N0_MON_Propaganda_CallResponseG_BASIL_030	放映厅：老鼠齐呼口号/N0_MON_Propaganda_CallResponseG	巴西利科	This is our ark.	这是我们的方舟。
+N0_MON_Propaganda_CallResponseG_TELEM_040	放映厅：老鼠齐呼口号/N0_MON_Propaganda_CallResponseG	泰勒曼	This is our ark.	这是我们的方舟。
+N0_MON_Propaganda_CallResponseI_WHTNG_010	放映厅：老鼠齐呼口号/N0_MON_Propaganda_CallResponseI	怀廷	Two by two million.	是成双的两百万。
+N0_MON_Propaganda_CallResponseI_GRAVE_020	放映厅：老鼠齐呼口号/N0_MON_Propaganda_CallResponseI	格雷夫斯	Two by two million.	是成双的两百万。
+N0_MON_Propaganda_CallResponseI_BASIL_030	放映厅：老鼠齐呼口号/N0_MON_Propaganda_CallResponseI	巴西利科	Two by two million.	是成双的两百万。
+N0_MON_Propaganda_CallResponseI_TELEM_040	放映厅：老鼠齐呼口号/N0_MON_Propaganda_CallResponseI	泰勒曼	Two by two million.	是成双的两百万。
+N0_MON_Propaganda_CallResponseJ_MONTE_010	放映厅：老鼠齐呼口号/N0_MON_Propaganda_CallResponseJ	蒙特威尔第	By two million.	两百万。
+N0_MON_Propaganda_CallResponseJ_SBAST_020	放映厅：老鼠齐呼口号/N0_MON_Propaganda_CallResponseJ	塞巴斯蒂安	By two million.	两百万。
+N0_MON_Propaganda_CallResponseJ_SCARL_030	放映厅：老鼠齐呼口号/N0_MON_Propaganda_CallResponseJ	斯卡拉蒂	By two million.	两百万。
+N0_MON_Propaganda_CallResponseJ_BULRD_040	放映厅：老鼠齐呼口号/N0_MON_Propaganda_CallResponseJ	布拉德	By two million.	两百万。
+N0_MON_Propaganda_CallResponseK_WHTNG_010	放映厅：老鼠齐呼口号/N0_MON_Propaganda_CallResponseK	怀廷	By two million.	两百万。
+N0_MON_Propaganda_CallResponseK_GRAVE_020	放映厅：老鼠齐呼口号/N0_MON_Propaganda_CallResponseK	格雷夫斯	By two million.	两百万。
+N0_MON_Propaganda_CallResponseK_BASIL_030	放映厅：老鼠齐呼口号/N0_MON_Propaganda_CallResponseK	巴西利科	By two million.	两百万。
+N0_MON_Propaganda_CallResponseK_TELEM_040	放映厅：老鼠齐呼口号/N0_MON_Propaganda_CallResponseK	泰勒曼	By two million.	两百万。
+N0_MON_Propaganda_CallResponseL_MONTE_010	放映厅：老鼠齐呼口号/N0_MON_Propaganda_CallResponseL	蒙特威尔第	We're the Rat King.	我们就是鼠王。
+N0_MON_Propaganda_CallResponseL_SBAST_020	放映厅：老鼠齐呼口号/N0_MON_Propaganda_CallResponseL	塞巴斯蒂安	We're the Rat King.	我们就是鼠王。
+N0_MON_Propaganda_CallResponseL_SCARL_030	放映厅：老鼠齐呼口号/N0_MON_Propaganda_CallResponseL	斯卡拉蒂	We're the Rat King.	我们就是鼠王。
+N0_MON_Propaganda_CallResponseL_BULRD_040	放映厅：老鼠齐呼口号/N0_MON_Propaganda_CallResponseL	布拉德	We're the Rat King.	我们就是鼠王。
+N0_MON_Propaganda_CallResponseM_WHTNG_010	放映厅：老鼠齐呼口号/N0_MON_Propaganda_CallResponseM	怀廷	We're the Rat King.	我们就是鼠王。
+N0_MON_Propaganda_CallResponseM_GRAVE_020	放映厅：老鼠齐呼口号/N0_MON_Propaganda_CallResponseM	格雷夫斯	We're the Rat King.	我们就是鼠王。
+N0_MON_Propaganda_CallResponseM_BASIL_030	放映厅：老鼠齐呼口号/N0_MON_Propaganda_CallResponseM	巴西利科	We're the Rat King.	我们就是鼠王。
+N0_MON_Propaganda_CallResponseM_TELEM_040	放映厅：老鼠齐呼口号/N0_MON_Propaganda_CallResponseM	泰勒曼	We're the Rat King.	我们就是鼠王。
+N0_MON_ChantingRound_RatKingA_WHTNG_010	放映厅：老鼠齐呼口号/N0_MON_ChantingRound_RatKingA	怀廷	We're the Rat King!	我们就是鼠王！
+N0_MON_ChantingRound_RatKingA_GRAVE_010	放映厅：老鼠齐呼口号/N0_MON_ChantingRound_RatKingA	格雷夫斯	We're the Rat King!	我们就是鼠王！
+N0_MON_ChantingRound_RatKingA_BASIL_010	放映厅：老鼠齐呼口号/N0_MON_ChantingRound_RatKingA	巴西利科	We're the Rat King!	我们就是鼠王！
+N0_MON_ChantingRound_RatKingA_TELEM_010	放映厅：老鼠齐呼口号/N0_MON_ChantingRound_RatKingA	泰勒曼	We're the Rat King!	我们就是鼠王！
+N0_MON_ChantingRound_RatKingA_MONTE_010	放映厅：老鼠齐呼口号/N0_MON_ChantingRound_RatKingA	蒙特威尔第	We're the Rat King!	我们就是鼠王！
+N0_MON_ChantingRound_RatKingA_SBAST_010	放映厅：老鼠齐呼口号/N0_MON_ChantingRound_RatKingA	塞巴斯蒂安	We're the Rat King!	我们就是鼠王！
+N0_MON_ChantingRound_RatKingA_SCARL_010	放映厅：老鼠齐呼口号/N0_MON_ChantingRound_RatKingA	斯卡拉蒂	We're the Rat King!	我们就是鼠王！
+N0_MON_ChantingRound_RatKingA_BULRD_010	放映厅：老鼠齐呼口号/N0_MON_ChantingRound_RatKingA	布拉德	We're the Rat King!	我们就是鼠王！
+N0_MON_ChantingRound_RatKingB_WHTNG_010	放映厅：老鼠齐呼口号/N0_MON_ChantingRound_RatKingB	怀廷	We're the Rat King!	我们就是鼠王！
+N0_MON_ChantingRound_RatKingB_GRAVE_010	放映厅：老鼠齐呼口号/N0_MON_ChantingRound_RatKingB	格雷夫斯	We're the Rat King!	我们就是鼠王！
+N0_MON_ChantingRound_RatKingB_BASIL_010	放映厅：老鼠齐呼口号/N0_MON_ChantingRound_RatKingB	巴西利科	We're the Rat King!	我们就是鼠王！
+N0_MON_ChantingRound_RatKingB_TELEM_010	放映厅：老鼠齐呼口号/N0_MON_ChantingRound_RatKingB	泰勒曼	We're the Rat King!	我们就是鼠王！
+N0_MON_ChantingRound_RatKingB_MONTE_010	放映厅：老鼠齐呼口号/N0_MON_ChantingRound_RatKingB	蒙特威尔第	We're the Rat King!	我们就是鼠王！
+N0_MON_ChantingRound_RatKingB_SBAST_010	放映厅：老鼠齐呼口号/N0_MON_ChantingRound_RatKingB	塞巴斯蒂安	We're the Rat King!	我们就是鼠王！
+N0_MON_ChantingRound_RatKingB_SCARL_010	放映厅：老鼠齐呼口号/N0_MON_ChantingRound_RatKingB	斯卡拉蒂	We're the Rat King!	我们就是鼠王！
+N0_MON_ChantingRound_RatKingB_BULRD_010	放映厅：老鼠齐呼口号/N0_MON_ChantingRound_RatKingB	布拉德	We're the Rat King!	我们就是鼠王！
+N0_MON_ChantingRound_RatKingC_WHTNG_010	放映厅：老鼠齐呼口号/N0_MON_ChantingRound_RatKingC	怀廷	We're the Rat King!	我们就是鼠王！
+N0_MON_ChantingRound_RatKingC_GRAVE_010	放映厅：老鼠齐呼口号/N0_MON_ChantingRound_RatKingC	格雷夫斯	We're the Rat King!	我们就是鼠王！
+N0_MON_ChantingRound_RatKingC_BASIL_010	放映厅：老鼠齐呼口号/N0_MON_ChantingRound_RatKingC	巴西利科	We're the Rat King!	我们就是鼠王！
+N0_MON_ChantingRound_RatKingC_TELEM_010	放映厅：老鼠齐呼口号/N0_MON_ChantingRound_RatKingC	泰勒曼	We're the Rat King!	我们就是鼠王！
+N0_MON_ChantingRound_RatKingC_MONTE_010	放映厅：老鼠齐呼口号/N0_MON_ChantingRound_RatKingC	蒙特威尔第	We're the Rat King!	我们就是鼠王！
+N0_MON_ChantingRound_RatKingC_SBAST_010	放映厅：老鼠齐呼口号/N0_MON_ChantingRound_RatKingC	塞巴斯蒂安	We're the Rat King!	我们就是鼠王！
+N0_MON_ChantingRound_RatKingC_SCARL_010	放映厅：老鼠齐呼口号/N0_MON_ChantingRound_RatKingC	斯卡拉蒂	We're the Rat King!	我们就是鼠王！
+N0_MON_ChantingRound_RatKingC_BULRD_010	放映厅：老鼠齐呼口号/N0_MON_ChantingRound_RatKingC	布拉德	We're the Rat King!	我们就是鼠王！
+N0_MON_ChantingRound_TwoMillA_WHTNG_010	放映厅：老鼠齐呼口号/N0_MON_ChantingRound_TwoMillA	怀廷	By two million!	两百万！
+N0_MON_ChantingRound_TwoMillA_GRAVE_010	放映厅：老鼠齐呼口号/N0_MON_ChantingRound_TwoMillA	格雷夫斯	By two million!	两百万！
+N0_MON_ChantingRound_TwoMillA_BASIL_010	放映厅：老鼠齐呼口号/N0_MON_ChantingRound_TwoMillA	巴西利科	By two million!	两百万！
+N0_MON_ChantingRound_TwoMillA_TELEM_010	放映厅：老鼠齐呼口号/N0_MON_ChantingRound_TwoMillA	泰勒曼	By two million!	两百万！
+N0_MON_ChantingRound_TwoMillA_MONTE_010	放映厅：老鼠齐呼口号/N0_MON_ChantingRound_TwoMillA	蒙特威尔第	By two million!	两百万！
+N0_MON_ChantingRound_TwoMillA_SBAST_010	放映厅：老鼠齐呼口号/N0_MON_ChantingRound_TwoMillA	塞巴斯蒂安	By two million!	两百万！
+N0_MON_ChantingRound_TwoMillA_SCARL_010	放映厅：老鼠齐呼口号/N0_MON_ChantingRound_TwoMillA	斯卡拉蒂	By two million!	两百万！
+N0_MON_ChantingRound_TwoMillA_BULRD_010	放映厅：老鼠齐呼口号/N0_MON_ChantingRound_TwoMillA	布拉德	By two million!	两百万！
+N0_MON_ChantingRound_TwoMillB_WHTNG_010	放映厅：老鼠齐呼口号/N0_MON_ChantingRound_TwoMillB	怀廷	By two million!	两百万！
+N0_MON_ChantingRound_TwoMillB_GRAVE_010	放映厅：老鼠齐呼口号/N0_MON_ChantingRound_TwoMillB	格雷夫斯	By two million!	两百万！
+N0_MON_ChantingRound_TwoMillB_BASIL_010	放映厅：老鼠齐呼口号/N0_MON_ChantingRound_TwoMillB	巴西利科	By two million!	两百万！
+N0_MON_ChantingRound_TwoMillB_TELEM_010	放映厅：老鼠齐呼口号/N0_MON_ChantingRound_TwoMillB	泰勒曼	By two million!	两百万！
+N0_MON_ChantingRound_TwoMillB_MONTE_010	放映厅：老鼠齐呼口号/N0_MON_ChantingRound_TwoMillB	蒙特威尔第	By two million!	两百万！
+N0_MON_ChantingRound_TwoMillB_SBAST_010	放映厅：老鼠齐呼口号/N0_MON_ChantingRound_TwoMillB	塞巴斯蒂安	By two million!	两百万！
+N0_MON_ChantingRound_TwoMillB_SCARL_010	放映厅：老鼠齐呼口号/N0_MON_ChantingRound_TwoMillB	斯卡拉蒂	By two million!	两百万！
+N0_MON_ChantingRound_TwoMillB_BULRD_010	放映厅：老鼠齐呼口号/N0_MON_ChantingRound_TwoMillB	布拉德	By two million!	两百万！
+N0_MON_ChantingRound_TwoMillC_WHTNG_010	放映厅：老鼠齐呼口号/N0_MON_ChantingRound_TwoMillC	怀廷	By two million!	两百万！
+N0_MON_ChantingRound_TwoMillC_GRAVE_010	放映厅：老鼠齐呼口号/N0_MON_ChantingRound_TwoMillC	格雷夫斯	By two million!	两百万！
+N0_MON_ChantingRound_TwoMillC_BASIL_010	放映厅：老鼠齐呼口号/N0_MON_ChantingRound_TwoMillC	巴西利科	By two million!	两百万！
+N0_MON_ChantingRound_TwoMillC_TELEM_010	放映厅：老鼠齐呼口号/N0_MON_ChantingRound_TwoMillC	泰勒曼	By two million!	两百万！
+N0_MON_ChantingRound_TwoMillC_MONTE_010	放映厅：老鼠齐呼口号/N0_MON_ChantingRound_TwoMillC	蒙特威尔第	By two million!	两百万！
+N0_MON_ChantingRound_TwoMillC_SBAST_010	放映厅：老鼠齐呼口号/N0_MON_ChantingRound_TwoMillC	塞巴斯蒂安	By two million!	两百万！
+N0_MON_ChantingRound_TwoMillC_SCARL_010	放映厅：老鼠齐呼口号/N0_MON_ChantingRound_TwoMillC	斯卡拉蒂	By two million!	两百万！
+N0_MON_ChantingRound_TwoMillC_BULRD_010	放映厅：老鼠齐呼口号/N0_MON_ChantingRound_TwoMillC	布拉德	By two million!	两百万！
+N0_MON_Propaganda_WhereIsHeA_BATMN_010	放映厅：老鼠齐呼口号/N0_MON_Propaganda_WhereIsHeA	蝙蝠侠	Where's Shrike?	伯劳鸟在哪？
+N0_MON_Propaganda_WhereIsHeA_BASIL_020	放映厅：老鼠齐呼口号/N0_MON_Propaganda_WhereIsHeA	巴西利科	You don't scare me.	你吓不倒我。
+N0_MON_Propaganda_WhereIsHeB_BASIL_010	放映厅：老鼠齐呼口号/N0_MON_Propaganda_WhereIsHeB	巴西利科	Ah!	啊！
+N0_MON_Propaganda_WhereIsHeB_BATMN_010	放映厅：老鼠齐呼口号/N0_MON_Propaganda_WhereIsHeB	蝙蝠侠	Where's Shrike!?	伯劳鸟在哪？！
+N0_MON_Propaganda_WhereIsHeB_BASIL_030	放映厅：老鼠齐呼口号/N0_MON_Propaganda_WhereIsHeB	巴西利科	Projection room. The eye of our King sees all.	放映室。我们王的眼睛看得见一切。
+N0_MON_Propaganda_RatKingFilm_RATKG_010	放映厅：老鼠齐呼口号/N0_MON_Propaganda_RatKingFilm	鼠王	We are Rats. We have nothing. Yet we are blamed for everything.	我们是老鼠。我们一无所有。可一切都怪在我们头上。
+N0_MON_Propaganda_RatKingFilm_RATKG_020	放映厅：老鼠齐呼口号/N0_MON_Propaganda_RatKingFilm	鼠王	In the Middle Ages, there was plague. Rats did not spread it. But Rats took the fall.	中世纪爆发了瘟疫。传播瘟疫的不是老鼠。背黑锅的却是老鼠。
+N0_MON_Propaganda_RatKingFilm_RATKG_030	放映厅：老鼠齐呼口号/N0_MON_Propaganda_RatKingFilm	鼠王	And we kept falling. Are you not tired?	于是我们一路坠落。你们不累吗？
+N0_MON_Propaganda_RatKingFilm_RATKG_040	放映厅：老鼠齐呼口号/N0_MON_Propaganda_RatKingFilm	鼠王	Are you not angry...of being the scourge of history? Of drowning in the gutters of Gotham?	你们不愤怒吗……身为历史的祸害？淹死在哥谭的阴沟里？
+N0_MON_Propaganda_RatKingFilm_RATKG_050	放映厅：老鼠齐呼口号/N0_MON_Propaganda_RatKingFilm	鼠王	If we are lucky, and we never are, we escape the city. Only to get pulverized by combines in the fields of grain they grow to feed pigs.	要是走运，虽然我们从没走运过，我们能逃出城市。结果却在他们种来喂猪的麦田里，被联合收割机碾成肉泥。
+N0_MON_Propaganda_RatKingFilm_RATKG_060	放映厅：老鼠齐呼口号/N0_MON_Propaganda_RatKingFilm	鼠王	But we are never far from our oppressors.	但我们从来不曾远离压迫我们的人。
+N0_MON_Propaganda_RatKingFilm_RATKG_070	放映厅：老鼠齐呼口号/N0_MON_Propaganda_RatKingFilm	鼠王	With torn ears pressed to the walls, we hear them. When they march their jack-boots down the main streets of Gotham, in sick parades of toothless patriotism, we hear them.	我们把残破的耳朵贴在墙上，听得见他们。当他们踏着长筒军靴走过哥谭的大街，搞那种空有其表，令人作呕的爱国游行，我们听得见他们。
+N0_MON_Propaganda_RatKingFilm_RATKG_080	放映厅：老鼠齐呼口号/N0_MON_Propaganda_RatKingFilm	鼠王	Now it’s time they hear us.	现在，该让他们听见我们了。
+N0_MON_Propaganda_RatKingFilm_RATKG_090	放映厅：老鼠齐呼口号/N0_MON_Propaganda_RatKingFilm	鼠王	It is time to rise, my Rats. Out of the sewers and into the halls of power! Chew through their walls and into their living rooms. Take what is ours by equity.	该崛起了，我的老鼠们。走出下水道，走进权力的殿堂！啃穿他们的墙，啃进他们的客厅。拿回按公道该归我们的东西。
+N0_MON_Propaganda_RatKingFilm_RATKG_100	放映厅：老鼠齐呼口号/N0_MON_Propaganda_RatKingFilm	鼠王	It won’t be easy. Little piggies with their tin shields. And attorneys with their objections. And their judges who dine in country clubs and golf with the chairmen of for-profit prisons.	这不会容易。那些小猪举着铁皮盾牌。那些律师喊着反对。还有他们的法官，在乡村俱乐部吃饭，跟私营监狱的董事长打高尔夫。
+N0_MON_Propaganda_RatKingFilm_RATKG_110	放映厅：老鼠齐呼口号/N0_MON_Propaganda_RatKingFilm	鼠王	Oh, they have so much to lose. They will fight back, claw and hoof.	哦，他们能失去的可太多了。他们会反抗，用爪子，用蹄子。
+N0_MON_Propaganda_RatKingFilm_RATKG_120	放映厅：老鼠齐呼口号/N0_MON_Propaganda_RatKingFilm	鼠王	But we are greater in number and far stronger in our resolve. We are on the right side of history. The future belongs to the Rats!	但我们人数更多，决心也强得多。我们站在历史正确的一边。未来属于老鼠！
+N0_MON_Propaganda_MissingFilm_ALFRD_010	放映厅：老鼠齐呼口号/N0_MON_Propaganda_MissingFilm	阿尔弗雷德	Could this be the film missing from Shrike's hideout?	这会不会就是伯劳鸟藏身处里不见的那部影片？
+N0_MON_Propaganda_MissingFilm_BATMN_020	放映厅：老鼠齐呼口号/N0_MON_Propaganda_MissingFilm	蝙蝠侠	Rat King propaganda.	鼠王的宣传。
+N0_MON_Propaganda_MissingFilm_BATMN_025	放映厅：老鼠齐呼口号/N0_MON_Propaganda_MissingFilm	蝙蝠侠	Shrike could be anywhere.	伯劳鸟可能在任何地方。
+N0_MON_Propaganda_MissingFilm_ALFRD_030	放映厅：老鼠齐呼口号/N0_MON_Propaganda_MissingFilm	阿尔弗雷德	Plans show it is on the floor beneath you.	图纸显示，那里就在您脚下一层。
+N0_MON_Propaganda_MissingFilm_BATMN_040	放映厅：老鼠齐呼口号/N0_MON_Propaganda_MissingFilm	蝙蝠侠	I'll go around.	我绕过去。
+N0_MON_TheaterFloor_ProjLocation_ALFRD_010	放映厅：老鼠齐呼口号/N0_MON_TheaterFloor_ProjLocation	阿尔弗雷德	The projection room is on the second floor. Look for a balcony entrance.	放映室在二楼。找找楼座的入口。
+N0_MON_TheaterFloor_ProjLocation_BATMN_020	放映厅：老鼠齐呼口号/N0_MON_TheaterFloor_ProjLocation	蝙蝠侠	It's at the back of the theater.	在剧院后方。
+N0_MON_TheaterFloor_Nudge_BATMN_010	放映厅：老鼠齐呼口号/N0_MON_TheaterFloor_Nudge	蝙蝠侠	Shrike's in the projection room. Time to end this.	伯劳鸟在放映室。该做个了断了。
+N0_MON_TheaterFloor_Nudge_BATMN_020	放映厅：老鼠齐呼口号/N0_MON_TheaterFloor_Nudge	蝙蝠侠	I can get to the projection room from the balcony.	我可以从楼座前往放映室。
+N0_MON_TheaterFloor_Nudge_BATMN_030	放映厅：老鼠齐呼口号/N0_MON_TheaterFloor_Nudge	蝙蝠侠	I can catch Shrike in the projection room.	我可以在放映室抓住伯劳鸟。
+N0_MON_TheaterFloor_Nudge_BATMN_040	放映厅：老鼠齐呼口号/N0_MON_TheaterFloor_Nudge	蝙蝠侠	The Grapnel Gun'll get me to the balcony. The projection room's just beyond...and so is Shrike.	抓钩枪能把我带到楼座。放映室就在后面……伯劳鸟也是。
+N0_MON_TheaterFloor_FlashbackLock_BATMN_010	放映厅：老鼠齐呼口号/N0_MON_TheaterFloor_FlashbackLock	蝙蝠侠	The Rat King went silent after the Monarch Theatre. I have everything I need.	君主剧院之后，鼠王就沉寂了。我需要的都有了。
+N0_MON_TheaterFloor_FlashbackLock_BATMN_020	放映厅：老鼠齐呼口号/N0_MON_TheaterFloor_FlashbackLock	蝙蝠侠	The Monarch brawl was the Rat King's final message. Nothing past here to review.	君主剧院那场混战是鼠王最后的讯息。后面没什么可回顾的了。
+N0_MON_Backstage_DeadEnd_BATMN_010	后台与放映室/N0_MON_Backstage_DeadEnd	蝙蝠侠	Backstage is a dead end.	后台是死路。
+N0_MON_Backstage_DeadEnd_ALFRD_020	后台与放映室/N0_MON_Backstage_DeadEnd	阿尔弗雷德	I'll find an alternate route.	我来找别的路线。
+N0_MON_Backstage_DeadEnd_BATMN_030	后台与放映室/N0_MON_Backstage_DeadEnd	蝙蝠侠	No time. I'm taking the direct route. Just need elevation.	没时间了。我直接闯过去。就是得先上高处。
+N0_MON_Backstage_Screen_BATMN_010	后台与放映室/N0_MON_Backstage_Screen	蝙蝠侠	Thick canvas. I need more momentum.	厚帆布。我需要更大的冲力。
+N0_MON_Backstage_ClimbNudge_BATMN_010	后台与放映室/N0_MON_Backstage_ClimbNudge	蝙蝠侠	I should climb to the top of the scaffolding.	我应该爬到脚手架顶端。
+N0_MON_Backstage_ClimbNudge_BATMN_020	后台与放映室/N0_MON_Backstage_ClimbNudge	蝙蝠侠	I can build more momentum higher up.	站得越高，我的冲力越大。
+N0_MON_Backstage_ClimbNudge_BATMN_030	后台与放映室/N0_MON_Backstage_ClimbNudge	蝙蝠侠	I'll attack from an elevated spot.	我从高处进攻。
+N0_MON_Backstage_ClimbNudge_BATMN_040	后台与放映室/N0_MON_Backstage_ClimbNudge	蝙蝠侠	If I climb to the top of the scaffolding, I can attack the Rats through this screen.	爬到脚手架顶端，我就能穿过这块银幕攻击老鼠。
+N0_MON_Backstage_InPosition_ALFRD_010	后台与放映室/N0_MON_Backstage_InPosition	阿尔弗雷德	Are you doing what I think you're doing?	您要做的，是我想的那件事吗？
+N0_MON_Backstage_InPosition_BATMN_020	后台与放映室/N0_MON_Backstage_InPosition	蝙蝠侠	I'm taking the fight to them.	我主动向他们出击。
+N0_MON_Backstage_JumpNudge_BATMN_010	后台与放映室/N0_MON_Backstage_JumpNudge	蝙蝠侠	I can glide kick through the screen's weak point.	我可以用滑翔踢踢穿银幕的薄弱处。
+N0_MON_Backstage_JumpNudge_BATMN_020	后台与放映室/N0_MON_Backstage_JumpNudge	蝙蝠侠	I have the element of surprise. I'll glide kick through the screen.	我有出其不意的优势。我要用滑翔踢踢穿银幕。
+N0_MON_Backstage_JumpNudge_BATMN_030	后台与放映室/N0_MON_Backstage_JumpNudge	蝙蝠侠	The screen is weak in the middle. I can glide kick through...and into the crowd of Rats.	银幕中间最薄弱。我可以用滑翔踢穿过去……直接落进老鼠群里。
+N0_MON_ProjectionRoom_Door_BATMN_010	后台与放映室/N0_MON_ProjectionRoom_Door	蝙蝠侠	Shrike...	伯劳鸟……
+N0_MON_ProjectionRoom_Door_GRAYS_020	后台与放映室/N0_MON_ProjectionRoom_Door	迪克·格雷森	Back off, Batman!	退后，蝙蝠侠！
+N0_MON_ProjectionRoom_Door_BATMN_030	后台与放映室/N0_MON_ProjectionRoom_Door	蝙蝠侠	He's barricaded the door. I'll flank him.	他把门堵住了。我从侧面包抄他。
+N0_MON_ProjectionRoom_Nudge_BATMN_010	后台与放映室/N0_MON_ProjectionRoom_Nudge	蝙蝠侠	He's barricaded the door.	他把门堵住了。
+N0_MON_ProjectionRoom_Nudge_BATMN_020	后台与放映室/N0_MON_ProjectionRoom_Nudge	蝙蝠侠	Door's blocked. I'll blindside him from another position.	门被堵住了。我从别的位置突袭他。
+N0_MON_ProjectionRoom_Nudge_BATMN_030	后台与放映室/N0_MON_ProjectionRoom_Nudge	蝙蝠侠	I can take him by surprise. Just need a vent.	我可以打他个出其不意。只需要一个通风口。
+N0_MON_ProjectionRoom_Nudge_BATMN_040	后台与放映室/N0_MON_ProjectionRoom_Nudge	蝙蝠侠	Shrike's focused on this door. If I circle around through a vent, I can surprise him.	伯劳鸟的注意力全在这扇门上。从通风口绕过去，我就能打他个出其不意。
+N0_MON_ProjectionRoom_GraysonTaunt_GRAYS_010	后台与放映室/N0_MON_ProjectionRoom_GraysonTaunt	迪克·格雷森	Does beating up my brothers make you feel like a big man?	把我的兄弟们揍一顿，让你觉得自己很了不起吗？
+N0_MON_ProjectionRoom_GraysonTaunt_GRAYS_020	后台与放映室/N0_MON_ProjectionRoom_GraysonTaunt	迪克·格雷森	You're always too little, too late!	你做的总是太少，来得总是太迟！
+N0_MON_ProjectionRoom_GraysonTaunt_GRAYS_030	后台与放映室/N0_MON_ProjectionRoom_GraysonTaunt	迪克·格雷森	You're no hero! Just another ego looking for praise.	你不是英雄！只是又一个想听人夸的自大狂。
+N0_MON_ProjectionRoom_GraysonTaunt_GRAYS_040	后台与放映室/N0_MON_ProjectionRoom_GraysonTaunt	迪克·格雷森	You don't get it! The Rats are on the ground, in the streets. People die waiting for you.	你不明白！老鼠们就在底层，就在街头。等你来救的人都在死去。
+N0_MON_ProjectionRoom_GraysonTaunt_GRAYS_050	后台与放映室/N0_MON_ProjectionRoom_GraysonTaunt	迪克·格雷森	You're part of Gotham's failure. I wish you could see that.	哥谭的失败也有你一份。我真希望你能看清这一点。
+N0_MON_ProjectionRoom_GraysonTaunt_GRAYS_060	后台与放映室/N0_MON_ProjectionRoom_GraysonTaunt	迪克·格雷森	You still there? I think he left.	你还在吗？我看他走了。
+N0_MON_ProjectionRoom_GraysonTaunt_GRAYS_070	后台与放映室/N0_MON_ProjectionRoom_GraysonTaunt	迪克·格雷森	Figures. He's just like the rest.	果然。他跟其他人没两样。
+N0_MON_InterrogateDG_ListenCarefully_GRAYS_040	审问迪克·格雷森/N0_MON_InterrogateDG_ListenCarefully	迪克·格雷森	Hey! What’s the big idea!?	嘿！你干什么？！
+N0_MON_InterrogateDG_ListenCarefully_BATMN_050	审问迪克·格雷森/N0_MON_InterrogateDG_ListenCarefully	蝙蝠侠	I don't care what hole you crawled out of, Rat.	我不管你是从哪个洞里爬出来的，老鼠。
+N0_MON_InterrogateDG_ListenCarefully_BATMN_055	审问迪克·格雷森/N0_MON_InterrogateDG_ListenCarefully	蝙蝠侠	Listen to me carefully.	给我仔细听好。
+N0_MON_InterrogateDG_ListenCarefully_BATMN_060	审问迪克·格雷森/N0_MON_InterrogateDG_ListenCarefully	蝙蝠侠	What’s the target?	目标是什么？
+N0_MON_InterrogateDG_ListenCarefully_GRAYS_070	审问迪克·格雷森/N0_MON_InterrogateDG_ListenCarefully	迪克·格雷森	You’re too late. Shrike already left.	你来晚了。伯劳鸟已经走了。
+N0_MON_InterrogateDG_ButtingHeads_GRAYS_060	审问迪克·格雷森/N0_MON_InterrogateDG_ButtingHeads	迪克·格雷森	You can't stop this, Batman.	你阻止不了的，蝙蝠侠。
+N0_MON_InterrogateDG_ButtingHeads_GRAYS_070	审问迪克·格雷森/N0_MON_InterrogateDG_ButtingHeads	迪克·格雷森	This is bigger than any of us.	这比我们任何人都重要。
+N0_MON_InterrogateDG_Brutality_BATMN_080	审问迪克·格雷森/N0_MON_InterrogateDG_Brutality	蝙蝠侠	Where’s Shrike!?	伯劳鸟在哪？！
+N0_MON_InterrogateDG_Brutality_BATMN_085	审问迪克·格雷森/N0_MON_InterrogateDG_Brutality	蝙蝠侠	What’s the target!?	目标是什么？！
+N0_MON_InterrogateDG_Brutality_GRAYS_100	审问迪克·格雷森/N0_MON_InterrogateDG_Brutality	迪克·格雷森	They're hitting the Courthouse!	他们要袭击法院！
+N0_MON_InterrogateDG_Brutality_BATMN_110	审问迪克·格雷森/N0_MON_InterrogateDG_Brutality	蝙蝠侠	Leslie...	莱丝莉……
+N0_MON_InterrogateDG_Brutality_BATMN_120	审问迪克·格雷森/N0_MON_InterrogateDG_Brutality	蝙蝠侠	Harvey!	哈维！
+N0_MON_InterrogateDG_UnderControl_ALFRD_030	审问迪克·格雷森/N0_MON_InterrogateDG_UnderControl	阿尔弗雷德	Are you all right, sir?	您没事吧，先生？
+N0_MON_InterrogateDG_UnderControl_BATMN_040	审问迪克·格雷森/N0_MON_InterrogateDG_UnderControl	蝙蝠侠	I can handle this.	我应付得来。
+N0_MON_InterrogateDG_UnderControl_ALFRD_070	审问迪克·格雷森/N0_MON_InterrogateDG_UnderControl	阿尔弗雷德	Someone’s going to die if you don’t calm down.	您再不冷静下来，会有人送命的。
+N0_MON_InterrogateDG_UnderControl_BATMN_080	审问迪克·格雷森/N0_MON_InterrogateDG_UnderControl	蝙蝠侠	Leslie and Harvey will die if I don't get to the courthouse.	我再不赶到法院，莱丝莉和哈维就会送命。

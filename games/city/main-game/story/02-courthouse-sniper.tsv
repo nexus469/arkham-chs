@@ -1,0 +1,45 @@
+id	scene	speaker	en	zh
+CH2_BM_Bullet_01	COURT_B1/CH2_BM_Bullet	蝙蝠侠	I need to locate where the bullet entered the court and where it impacted.	我得查出子弹从哪里射进法院，又打在了哪里。
+CH2_Bullet_floor_01	COURT_B1/CH2_Bullet_floor	蝙蝠侠	The bullet hit the floor here.	子弹打在了这里的地板上。
+CH2_Bullet_floor_02	COURT_B1/CH2_Bullet_floor	蝙蝠侠	Now, where did it enter the room?	那么，它是从哪儿射进来的？
+CH2_Bullet_window_01	COURT_B1/CH2_Bullet_window	蝙蝠侠	The bullet entered through the window there.	子弹是从那扇窗户射进来的。
+CH2_Bullet_window_02	COURT_B1/CH2_Bullet_window	蝙蝠侠	Now, where did it hit?	那么，它打中了哪里？
+2_01/0	视频 2_01	蝙蝠侠	The trajectory the bullet traveled will lead me to the shooter.	顺着子弹飞来的弹道，就能找到枪手。
+CH2_Court_Thugs_01	COURT_B1/CH2_Court_Thugs	囚犯8	Where's the boss?	老大呢？
+CH2_Court_Thugs_02	COURT_B1/CH2_Court_Thugs	囚犯1	Who knows?	谁知道？
+CH2_Court_Thugs_03	COURT_B1/CH2_Court_Thugs	囚犯6	Batman came in here and kicked his ass.	蝙蝠侠跑来把他揍了一顿。
+CH2_Court_Thugs_04	COURT_B1/CH2_Court_Thugs	囚犯5	No way, man. Two-Face let him. It's a trick. The boss has got a plan.	不可能，伙计。是双面人故意让他的。这是计。老大有计划的。
+CH2_Court_Thugs_05	COURT_B1/CH2_Court_Thugs	囚犯1	Was the plan to have Batman kick him around the room and leave him hanging over the acid tank?	他的计划就是让蝙蝠侠满屋子踹他，再把他吊在酸液缸上面？
+CH2_Court_Thugs_06	COURT_B1/CH2_Court_Thugs	囚犯5	Must have been. Look, we just need to sit tight in here. When Two-Face comes back, he'll have a plan and we can take this place back for ourselves.	肯定是啊。听着，咱们只要老实待在这儿就行。等双面人回来，他会有计划，到时候咱们就能把这地方夺回来。
+CH2_Court_Thugs_07	COURT_B1/CH2_Court_Thugs	囚犯2	Yeah! Screw Joker! Screw Penguin! All hail, Two-Face!	对！去他的小丑！去他的企鹅人！双面人万岁！
+CH2_Court_Thugs_08	COURT_B1/CH2_Court_Thugs	囚犯1	Take it easy, man.	悠着点，伙计。
+CH2_Court_Thugs_09	COURT_B1/CH2_Court_Thugs	囚犯2	"Sorry. I thought it was one of those ""High Five"" moments."	不好意思。我还以为该击个掌什么的。
+CH2_Court_Thugs_10	COURT_B1/CH2_Court_Thugs	囚犯1	It's not.	没到那份儿上。
+Ch2_Batman_spotted_01	COURT_B1/Ch2_Batman_spotted	双面人	Our friend Batman has arrived. Grab him and cut him in two!	我们的朋友蝙蝠侠来了。抓住他，劈成两半！
+CH2_try_exit_door_01	COURT_B1/CH2_try_exit_door	囚犯2	He's trying to get out!	他想出去！
+CH2_try_exit_door_02	COURT_B1/CH2_try_exit_door	囚犯8	Don't let him! Hold that door shut!	别让他得逞！把门顶住！
+CH2_try_exit_door_03	COURT_B1/CH2_try_exit_door	囚犯6	I'm not an idiot. That's what I'm doing!	我又不傻。我这不正顶着吗！
+CH2_TF_Hang_conv_01	COURT_B1/CH2_TF_Hang_conv	双面人	You should have finished me, Batman. We'll get out of this and we'll be back.	你该把我们干掉的，蝙蝠侠。我们会脱身，会回来找你的。
+CH2_TF_Hang_conv_02	COURT_B1/CH2_TF_Hang_conv	蝙蝠侠	Do I look scared, Harvey?	我看着像害怕吗，哈维？
+CH2_TF_Hang_conv_03	COURT_B1/CH2_TF_Hang_conv	双面人	You should. Fate is all that stands in our way and if the coin says that your time is up...	你该怕。拦着我们的只有命运，只要硬币说你死期到了……
+CH2_TF_Hang_conv_04	COURT_B1/CH2_TF_Hang_conv	双面人	...Then you'll die.	……那你就得死。
+CH2_BM_Scanned_01	COURT_B1/CH2_BM_Scanned	蝙蝠侠	The trajectory the bullet traveled will lead me to the shooter.	顺着子弹飞来的弹道，就能找到枪手。
+CH2_Court_in_session_01	COURT_B1/CH2_Court_in_session	囚犯1	Too late, Shmuck!	来晚了，傻瓜！
+CH2_Court_in_session_01-2	COURT_B1/CH2_Court_in_session	囚犯1	Too slow, idiot!	太慢啦，蠢货！
+CH2_Court_in_session_02	COURT_B1/CH2_Court_in_session	囚犯1	The court's in session.	已经开庭了。
+CH2_Court_in_session_02-2	COURT_B1/CH2_Court_in_session	囚犯1	We've started already.	我们早就开始了。
+CH2_TF_Shoot_Shoot	COURT_B1/CH2_TF_Shoot	双面人	You're not welcome in my court, Batman!	我的法庭不欢迎你，蝙蝠侠！
+CH2_TF_Shoot_Shoot-2	COURT_B1/CH2_TF_Shoot	双面人	This is my court!	这是我的法庭！
+CH2_TF_Shoot_Shoot-3	COURT_B1/CH2_TF_Shoot	双面人	Your sentence is death, Batman!	我判你死刑，蝙蝠侠！
+CH2_TF_Shoot_Shoot-4	COURT_B1/CH2_TF_Shoot	双面人	Hold still while I pass judgment!	站好别动，听我宣判！
+CH2_TF_HITBM_Hit-2	COURT_B1/CH2_TF_HITBM	双面人	You're mine, Batman!	你是我的了，蝙蝠侠！
+CH2_TF_HITBM_Hit-3	COURT_B1/CH2_TF_HITBM	双面人	Justice is served.	正义得到了伸张。
+CH2_TF_MissBM_Miss	COURT_B1/CH2_TF_MissBM	双面人	Damnit!	该死！
+CH2_TF_MissBM_Miss-2	COURT_B1/CH2_TF_MissBM	双面人	Stay still, Batman!	别动，蝙蝠侠！
+CH2_TF_HITTHUG_Hit	COURT_B1/CH2_TF_HITTHUG	双面人	Get out of my way!	别挡道！
+CH2_TF_HITTHUG_Hit-2	COURT_B1/CH2_TF_HITTHUG	双面人	Idiot! That one would've hit him.	蠢货！那一枪本来能打中他的。
+CH2_TF_HITTHUG_Hit-3	COURT_B1/CH2_TF_HITTHUG	双面人	Stay out of my way, boys.	别挡我的道，弟兄们。
+CH2_TF_Idles_Idle	COURT_B1/CH2_TF_Idles	双面人	We'll kill you for this, Batman.	我们会为这个宰了你的，蝙蝠侠。
+CH2_TF_Idles_Idle-2	COURT_B1/CH2_TF_Idles	双面人	Cut me down, fight us like a man!	把我放下来，像个男人一样跟我们打！
+CH2_TF_Idles_Idle-3	COURT_B1/CH2_TF_Idles	双面人	If we don't get you, Joker will.	就算我们收拾不了你，小丑也会。
+CH2_BM_NotScanned_01	COURT_B1/CH2_BM_NotScanned	蝙蝠侠	I need to scan the crime scene for ballistic evidence. I can use it to show me where the bullet was fired from.	我得扫描犯罪现场，找到弹道证据，就能看出子弹是从哪里射来的。

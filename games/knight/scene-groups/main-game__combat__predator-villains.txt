@@ -1,0 +1,83 @@
+# 潜行时反派喊话页的排法（逐段看过）。rh 阿卡姆骑士、ds 丧钟、hq 哈莉、sc 稻草人
+cut pred_
+= 阿卡姆骑士 | 他通过通讯指挥民兵，也向蝙蝠侠喊话。每句独立。
+== 对蝙蝠侠
+不限地点: rh_background_generic
+钟楼: rh_background_generic_clock_ch03 rh_background_location_ch03_clocktower_first_takedown
+交通枢纽: rh_background_location_ch03_hub_rh_idles
+导弹发射架: rh_background_location_ch05_launcher_rh_idles
+== 斯塔格飞艇：首次
+向手下交代任务: rh_background_location_stagg_a1_ch4_conv_self rh_background_location_stagg_a1_ch4_random
+@第一人倒下: rh_background_location_stagg_a1_ch4_md_one
+@再有人倒下: rh_background_location_stagg_a1_ch4_conv_mid_md rh_background_location_stagg_a1_ch4_md_misc_a
+== 斯塔格飞艇：毒气笼罩全城之后
+蝙蝠侠抵达: rh_background_location_stagg_a1_ch7_conv_a
+第一人倒下: rh_background_location_stagg_a1_ch7_numdown_first
+第二人倒下: rh_background_location_stagg_a1_ch7_numdown_second
+第三人倒下: rh_background_location_stagg_a1_ch7_numdown_third rh_background_location_stagg_a1_ch7_numdown_third_alt
+第四人倒下: rh_background_location_stagg_a1_ch7_numdown_fourth
+第五人倒下: rh_background_location_stagg_a1_ch7_numdown_fifth
+== 催促手下
+无法找到蝙蝠侠: rh_background_no_sighting
+有人倒下: rh_background_numdown
+仅剩数人: rh_background_numleft
+手下陷入恐慌: rh_background_terrified
+医疗兵救起伤员: rh_first_revive
+有人未回应: rh_background_intrupt_chkin
+蝙蝠侠模仿他的声音: rh_voicesynth
+== 识破蝙蝠侠的战术并指导手下
+从背后偷袭: rh_silent_takedown_*
+从制高点袭击: rh_vantage_points_*
+从平台边缘袭击: rh_ledge_attack_* rh_reverse_ledge*
+从地板格栅袭击: rh_floor_grates_*
+从墙上的通风口袭击: rh_wallvent_*
+击穿脆弱墙体: rh_weak_walls*
+从窗户拖走敌人: rh_windows*
+== 布设地雷与哨戒炮
+布设地雷: rh_mines rh_mine_follow_up
+边防守边布雷: rh_mine_combined_*
+部署哨戒炮: rh_sentry_gun
+== 报告倒地者位置
+不限地点: rh_mandown_gen
+钟楼: rh_mandown_clocktower
+斯塔格飞艇: rh_mandown_stagg rh_mandown_stagg_a2
+其他地点（阳台、餐厅一带）: rh_mandown_ext
+= 丧钟 | 骑士离开之后，由他指挥民兵。每句独立。
+== 台词与催促手下
+对蝙蝠侠: ds_background_generic
+无法找到蝙蝠侠: ds_background_no_sighting
+有人未回应: ds_background_intrupt_chkin
+蝙蝠侠模仿骑士的声音: ds_voicesynth
+== 识破蝙蝠侠的战术并指导手下
+从背后偷袭: ds_background_silent_takedown_intro
+从制高点袭击: ds_vantage_points_*
+从平台边缘袭击: ds_background_ledge_attack_*
+从地板格栅袭击: ds_floor_grates_*
+从墙上的通风口袭击: ds_wallvent_*
+击穿脆弱墙体: ds_weakwalls_*
+布设地雷: ds_mine_follow_up ds_mine_combined_*
+= 哈莉 | 在潘尼萨制片厂屋顶催促手下。每句独立。
+== 台词与催促手下
+随口之言: hq_generic
+无法找到蝙蝠侠: hq_no_sighting
+有人倒下: hq_mandown
+第一人倒下: hq_numdown
+第二人倒下: hq_numdown_two
+第三人倒下: hq_numdown_three
+剩余三人: hq_numleft_three
+剩余两人: hq_numleft_two
+剩余一人: hq_numleft
+蝙蝠侠模仿她的声音: hq_voicesynth
+= 稻草人 | 骑士离开之后，向民兵讲述恐惧的含义。
+== 台词
+无法找到蝙蝠侠: sc_bg_no_sighting
+第一人倒下: sc_bg_numdown_one
+第二人倒下: sc_bg_numdown_two
+第三人倒下: sc_bg_numdown_three
+第五人倒下: sc_bg_numdown_five
+第七人倒下: sc_bg_numdown_seven
+第八人倒下: sc_bg_numdown_eight
+第九人倒下: sc_bg_numdown_nine
+剩余三人: sc_bg_numleft_three
+剩余两人: sc_bg_numleft_two
+剩余一人: sc_bg_numleft_one

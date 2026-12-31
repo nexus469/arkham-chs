@@ -1,0 +1,95 @@
+id	scene	speaker	en	zh
+ui_Map_Sector_MAX_A1_WatchTower	小区域		Watch Tower	瞭望塔
+ui_Map_Realm_MaxSecurity	大区域		Max Security	最高戒备区
+ui_Map_Sector_MAX_A2_Transfer	小区域		Transfer	移送区
+ui_Map_Realm_DeathRow	大区域		Death Row	死囚区
+ui_Map_Sector_MAX_A3_Warehouse	小区域		Warehouse	仓库
+ui_Map_Realm_ArkhamWard	大区域		Arkham Ward	阿卡姆病区
+ui_Map_Sector_MAX_B1_TowerAccess	小区域		Tower Access	塔楼入口
+ui_Map_Realm_LibertyShip	大区域		The Ark	方舟
+ui_Map_Sector_MAX_B2_CellBlock	小区域		Cell Block	牢房区
+ui_Map_Realm_GenPop	大区域		Gen Pop	普通囚区
+ui_Map_Sector_MAX_B3_Cliffside	小区域		Cliffside	悬崖
+ui_Map_Realm_TheYard	大区域		The Yard	放风场
+ui_Map_Sector_MAX_C1_Entryway	小区域		Entryway	入口通道
+ui_Map_Realm_TheGardens	大区域		The Gardens	花园
+ui_Map_Sector_MAX_C2_Equipment	小区域		Equipment	装备区
+ui_Map_Realm_Gotham	大区域		Gotham	哥谭
+ui_Map_Sector_MAX_C3_LaundryVent	小区域		Laundry Vent	洗衣房通风管
+ui_Map_Realm_Batcave	大区域		The Batcave	蝙蝠洞
+ui_Map_Sector_MAX_C4_HeatExchange	小区域		Heat Exchange	热交换间
+ui_Map_Realm_Gutter	大区域		Administration	行政区
+ui_Map_Sector_MAX_C5_CellBlockAccess	小区域		Cell Block Access	牢房区入口
+ui_Map_Realm_PatientRehab	大区域		Patient Rehab	病人康复区
+ui_Map_Sector_MAX_C6_WarehouseAccess	小区域		Warehouse Access	仓库入口
+ui_Map_Realm_Apartment	大区域		The Apartment	公寓
+ui_Map_Sector_MAX_C7_LoadingDock	小区域		Loading Dock	装卸区
+ui_Map_Realm_Bowery	大区域		The Bowery	包厘街
+ui_Map_Sector_ROW_A1_Processing	小区域		Processing	收押区
+ui_Map_Realm_Courthouse	大区域		The Courthouse	法院
+ui_Map_Sector_ROW_A2_FloodedBoiler	小区域		Flooded Boiler	积水锅炉房
+ui_Map_Realm_JezebelGuns	大区域		Jezebel Guns	耶洗别枪械店
+ui_Map_Sector_ROW_A3_Helipad	小区域		Helipad	停机坪
+ui_Map_Realm_Monarch	大区域		Monarch Theatre	君主剧院
+ui_Map_Sector_ROW_B1_Chapel	小区域		Chapel	礼拜堂
+ui_Map_Realm_Rooftops	大区域		The Rooftops	屋顶
+ui_Map_Sector_ROW_B2_GasChamber	小区域		Gas Chamber	毒气室
+ui_Map_Realm_Streets	大区域		The Streets	街道
+ui_Map_Sector_ROW_B3_TowerAccess	小区域		Tower Access	塔楼入口
+ui_Map_Realm_Sewer	大区域		The Sewers	下水道
+ui_Map_Sector_ROW_B4_OldBlackgateCells	小区域		Old Blackgate Cells	黑门旧牢房
+ui_Map_Realm_TFO	大区域		Task Force Office	特别行动组办公室
+ui_Map_Sector_ROW_C1_AccessCorridor	小区域		Access Corridor	连接走廊
+ui_Map_Realm_OldGotham	大区域		Old Gotham	老哥谭
+ui_Map_Sector_ROW_C2_CellBlock	小区域		Cell Block	牢房区
+ui_Map_Realm_Caves	大区域		The Caves	洞穴
+ui_Map_Sector_ROW_C3_ChapelAccess	小区域		Chapel Access	礼拜堂入口
+ui_Map_Realm_Sewer_alt	大区域		Sewers	下水道
+ui_Map_Sector_ROW_C4_TowerCorridor	小区域		Tower Corridor	塔楼走廊
+ui_Map_Sector_ROW_C5_Hallway	小区域		Hallway	走廊
+ui_Map_Sector_ROW_C6_OuterWall	小区域		Outer Wall	外墙
+ui_Map_Sector_ROW_C7_RatPipes	小区域		Rat Pipes	老鼠管道
+ui_Map_Sector_ROW_C8_GeneratorHall	小区域		Generator Hall	发电机大厅
+ui_Map_Sector_ROW_C9_GeneratorRoom	小区域		Generator Room	发电机房
+ui_Map_Sector_ROW_C10_RatSewers	小区域		Rat Sewers	老鼠下水道
+ui_Map_Sector_ROW_C11_FloodedBoilerEntrance	小区域		Flooded Boiler Entrance	积水锅炉房入口
+ui_Map_Sector_ROW_C12_GasChamberGuts	小区域		Gas Chamber Guts	毒气室内部
+ui_Map_Sector_ROW_C13_TowerCorridorGuts	小区域		Tower Corridor Guts	塔楼走廊内部
+ui_Map_Sector_MAX_Antechamber	小区域		Antechamber	前厅
+ui_Map_Sector_MAX_ControlRoom	小区域		Control Room	控制室
+ui_Map_Sector_MAX_EquipmentAccess	小区域		Equipment Access	装备区入口
+ui_Map_Sector_MAX_Holding	小区域		Holding	拘留区
+ui_Map_Sector_MAX_Intersection	小区域		Intersection	交汇处
+ui_Map_Sector_BOW_Bowery	小区域		The Bowery	包厘街
+ui_Map_Sector_APT_Apartment	小区域		Apartment	公寓
+ui_Map_Sector_BAT_Batcave	小区域		Batcave	蝙蝠洞
+ui_Map_Sector_CRT_Courthouse	小区域		Courthouse	法院
+ui_Map_Sector_GDN_Garden	小区域		Garden	花园
+ui_Map_Sector_GEN_GenPop	小区域		General Population	普通囚区
+ui_Map_Sector_GUT_Gutter	小区域		Cage	铁笼
+ui_Map_Sector_JEZ_JezebelGuns	小区域		Jezebel Guns	耶洗别枪械店
+ui_Map_Sector_MAX_MaximumSecurity	小区域		Maximum Security	最高戒备区
+ui_Map_Sector_MON_Monarch	小区域		Monarch	君主剧院
+ui_Map_Sector_RFT_Rooftops	小区域		Rooftops	屋顶
+ui_Map_Sector_STR_Streets	小区域		Streets	街道
+ui_Map_Sector_SWR_Sewer	小区域		Sewer	下水道
+ui_Map_Sector_TFO_TaskForceOffice	小区域		Task Force Office	特别行动组办公室
+ui_Map_Sector_YRD_Yard	小区域		Yard	放风场
+ui_Map_Sector_SHP_BelowDeck	小区域		Below Deck	甲板下
+ui_Map_Sector_SHP_AboveDeck	小区域		Above Deck	甲板上
+ui_Map_Sector_ROW_DeathRow	小区域		Death Row	死囚区
+ui_Map_Sector_AW_ArkhamWard	小区域		Arkham Ward	阿卡姆病区
+ui_Map_Sector_SHP_BlackGateDock	小区域		Docks	码头
+ui_Map_Sector_SWR_LowerCanal	小区域		Lower Canal	下层水道
+ui_Map_Sector_SWR_UpperCanal	小区域		Upper Canal	上层水道
+ui_Map_Sector_SWR_LowerJunction	小区域		Lower Junction	下层枢纽
+ui_Map_Sector_SWR_UpperJunction	小区域		Upper Junction	上层枢纽
+ui_Map_Sector_SWR_ChemicalStorage	小区域		Chemical Storage	化学品仓库
+ui_Map_Sector_MAX_PowerPlant	小区域		Power Plant	发电厂
+ui_Map_Sector_APT_Courtyard	小区域		Courtyard	庭院
+ui_Map_Sector_AW_CranesOffice	小区域		Crane's Office	克莱恩的办公室
+ui_Map_Sector_ROW_ExaminationRoom	小区域		Examination Room	检查室
+ui_Map_Sector_AW_Foyer	小区域		Foyer	门厅
+ui_Map_Sector_BOW_BankVault	小区域		Bank Vault	银行金库
+ui_Map_Sector_BOW_LiquorStore	小区域		Liquor Store	酒铺
+ui_Map_Sector_AW_GuardTowers	小区域		Guard Towers	警卫塔

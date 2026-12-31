@@ -1,0 +1,20 @@
+# 基里吉大师喊话页的排法。NB 是年轻的布鲁斯
+cut Tannoy_DLC1_NB_CM_KIRIGI/
+= 基里吉大师 | 布鲁斯在朝鲜拜师，与众弟子交手，基里吉在旁讲解。每句独立。
+== 潜行考验
+开场: TanIntroNB
+边查看边说: TauntNB
+无法找到布鲁斯: CalmNB
+第一人倒下: OneManDownNB
+再有一人倒下: TakeDownNB
+第三人倒下: ThreeManDownNB
+剩余三人: ThreeManLeftNB
+剩余两人: TwoManLeftNB
+剩余最后一人: LastManLeftNB
+== 考验的规则与评语
+表现好: Medal
+限时：格斗: TimeLimitFFC
+限时：潜行: TimeLimitPRED
+弟子服用虎根后更为凶猛: IncreasedAggression
+茶中下药，动作迟缓: OneHandTied
+水中下药，感官迟钝: GadgetMalfunctionPRED

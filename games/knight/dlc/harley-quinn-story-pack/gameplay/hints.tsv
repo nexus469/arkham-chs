@@ -1,0 +1,16 @@
+id	scene	speaker	en	zh
+WBGMDLC_Harley/HelpText/ActivateMayhem	WBGMDLC_Harley/HelpText		Activate Mayhem Mode	启动癫狂模式
+WBGMDLC_Harley/HelpText/ButtonPromptLoudDblTkd	WBGMDLC_Harley/HelpText		Loud Double Takedown	有声双重击倒
+WBGMDLC_Harley/HelpText/ButtonPromptLoudTkd	WBGMDLC_Harley/HelpText		Loud Takedown	有声击倒
+WBGMDLC_Harley/HelpText/CallElevator	WBGMDLC_Harley/HelpText		Activate Elevator	启动电梯
+WBGMDLC_Harley/HelpText/EscapeTutorialHarley	WBGMDLC_Harley/HelpText		Jump or climb to a Vantage Point!	跳上或爬上制高点！
+WBGMDLC_Harley/HelpText/JITBCameraCenter	WBGMDLC_Harley/HelpText		Keep the Jack-in-the-Box in full view to detonate.	让玩偶盒完整出现在视野中，才能引爆。
+WBGMDLC_Harley/HelpText/ManEatingPlantTuto	WBGMDLC_Harley/HelpText		Aggravate a man-eating plant when an officer walks nearby.	警官走到附近时，激怒食人植物。
+WBGMDLC_Harley/HelpText/MayhemMeterAppears	WBGMDLC_Harley/HelpText		Fill the Mayhem Meter fast by executing Beat Downs or Takedowns. Getting hit will also fill the meter.	施展猛击或击倒，可以快速填满癫狂计量条。挨打也会填充计量条。
+WBGMDLC_Harley/HelpText/MayhemMeterFull	WBGMDLC_Harley/HelpText		Mayhem Mode makes you faster and stronger so that every attack is an instant takedown.	癫狂模式会让你更快更强，每次攻击都能瞬间击倒敌人。
+WBGMDLC_Harley/HelpText/NighwingStick	WBGMDLC_Harley/HelpText		Leap over Nightwing and attack him from behind!	从夜翼头顶跃过，从背后攻击他！
+WBGMDLC_Harley/HelpText/NoSilentTD	WBGMDLC_Harley/HelpText		Harley’s Takedowns are loud and will alert nearby officers.	哈莉的击倒动静很大，会惊动附近的警官。
+WBGMDLC_Harley/HelpText/PlantTutorial	WBGMDLC_Harley/HelpText		Aggravate Ivy’s man-eating plant to take out a nearby police officer.	激怒毒藤女的食人植物，解决附近的警官。
+WBGMDLC_Harley/HelpText/PsychosisMode	WBGMDLC_Harley/HelpText		Activate Psychosis Mode	启动精神病模式
+WBGMDLC_Harley/HelpText/UseElevator	WBGMDLC_Harley/HelpText		Use Elevator	使用电梯
+WBGMDLC_Harley/ThugEatingPlants/GadgetTrigger	WBGMDLC_Harley/ThugEatingPlants		Aggravate Plant	激怒植物

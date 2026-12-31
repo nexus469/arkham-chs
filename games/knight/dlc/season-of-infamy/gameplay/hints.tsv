@@ -1,0 +1,14 @@
+id	scene	speaker	en	zh
+FRONTEND/HelpText/DLC_FreezeTape	FRONTEND/HelpText		Listen To Mr. Freeze Tape	收听急冻人的录音带
+FRONTEND/HelpText/GCPD_FreezePrompt	FRONTEND/HelpText		Interact With Mr. Freeze Display	与急冻人展品互动
+FRONTEND/HelpText/ButtonPromptTakedownCroc	FRONTEND/HelpText		Take down Killer Croc	击倒杀手鳄
+FRONTEND/HelpText/DLC_Croc_KeyCards	FRONTEND/HelpText		Use Key Cards	使用门禁卡
+FRONTEND/HelpText/DLC_WardenTalk	FRONTEND/HelpText		Talk To Warden Ranken	与兰肯典狱长交谈
+FRONTEND/HelpText/DLC_WardenTape	FRONTEND/HelpText		Listen To Warden Ranken Tape	收听兰肯典狱长的录音带
+FRONTEND/HelpText/GCPD_CrocPrompt	FRONTEND/HelpText		Interact With Killer Croc Display	与杀手鳄展品互动
+FRONTEND/HelpText/DLC_HatterTalk	FRONTEND/HelpText		Talk To Mad Hatter	与疯帽匠交谈
+FRONTEND/HelpText/DLC_HatterTape	FRONTEND/HelpText		Listen To Mad Hatter Tape	收听疯帽匠的录音带
+FRONTEND/HelpText/ExamineMadHatterCrate	FRONTEND/HelpText		Examine Shipping Crate	检查货运板条箱
+FRONTEND/HelpText/GCPD_MadHatterPrompt	FRONTEND/HelpText		Interact With Mad Hatter Display	与疯帽匠展品互动
+FRONTEND/HelpText/InterrogateMadHatter	FRONTEND/HelpText		Interrogate Mad Hatter	审问疯帽匠
+FRONTEND/HelpText/TalkHatter	FRONTEND/HelpText		Talk To Mad Hatter	与疯帽匠交谈

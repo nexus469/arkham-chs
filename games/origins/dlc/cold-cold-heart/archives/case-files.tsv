@@ -1,0 +1,139 @@
+id	scene	speaker	en	zh
+DLCFreeze/BillboardData/Evidence1Title	DLCFreeze/BillboardData		Testing A Cold, Cold Case	测试 冰冷的悬案
+DLCFreeze/BillboardData/Evidence1SubTitle	DLCFreeze/BillboardData		Impact Pattern	撞击形态
+DLCFreeze/BillboardData/Evidence1RowTitle1	DLCFreeze/BillboardData		Analysis:	分析：
+DLCFreeze/BillboardData/Evidence1RowData1	DLCFreeze/BillboardData		Victim killed by impact	受害者死于撞击
+DLCFreeze/BillboardData/Evidence1RowTitle2	DLCFreeze/BillboardData		Cause of Death:	死因：
+DLCFreeze/BillboardData/Evidence1RowData2	DLCFreeze/BillboardData		Broken Neck	颈骨折断
+DLCFreeze/BillboardData/Evidence1RowTitle3	DLCFreeze/BillboardData		Speed of Impact:	撞击速度：
+DLCFreeze/BillboardData/Evidence1RowData3	DLCFreeze/BillboardData		79 km/h	79公里/小时
+DLCFreeze/BillboardData/Evidence1RowTitle4	DLCFreeze/BillboardData		Victim Weight:	受害者体重：
+DLCFreeze/BillboardData/Evidence1RowData4	DLCFreeze/BillboardData		75 kg	75公斤
+DLCFreeze/BillboardData/Evidence1RowTitle5	DLCFreeze/BillboardData		Angle of Impact:	撞击角度：
+DLCFreeze/BillboardData/Evidence1RowData5	DLCFreeze/BillboardData		34 degrees	34度
+DLCFreeze/BillboardData/Evidence1RowTitle6	DLCFreeze/BillboardData		Impact Radius:	撞击半径：
+DLCFreeze/BillboardData/Evidence1RowData6	DLCFreeze/BillboardData		56cm	56厘米
+FRONTEND/BillboardData/Evidence1Title	FRONTEND/BillboardData		Testing A Cold, Cold Case	测试 冰冷的悬案
+FRONTEND/BillboardData/Evidence1SubTitle	FRONTEND/BillboardData		Impact Pattern	撞击形态
+FRONTEND/BillboardData/Evidence1RowTitle1	FRONTEND/BillboardData		Analysis:	分析：
+FRONTEND/BillboardData/Evidence1RowData1	FRONTEND/BillboardData		Victim killed by impact	受害者死于撞击
+FRONTEND/BillboardData/Evidence1RowTitle2	FRONTEND/BillboardData		Cause of Death:	死因：
+FRONTEND/BillboardData/Evidence1RowData2	FRONTEND/BillboardData		Broken Neck	颈骨折断
+FRONTEND/BillboardData/Evidence1RowTitle3	FRONTEND/BillboardData		Speed of Impact:	撞击速度：
+FRONTEND/BillboardData/Evidence1RowData3	FRONTEND/BillboardData		79 km/h	79公里/小时
+FRONTEND/BillboardData/Evidence1RowTitle4	FRONTEND/BillboardData		Victim Weight:	受害者体重：
+FRONTEND/BillboardData/Evidence1RowData4	FRONTEND/BillboardData		75 kg	75公斤
+FRONTEND/BillboardData/Evidence1RowTitle5	FRONTEND/BillboardData		Angle of Impact:	撞击角度：
+FRONTEND/BillboardData/Evidence1RowData5	FRONTEND/BillboardData		34 degrees	34度
+FRONTEND/BillboardData/Evidence1RowTitle6	FRONTEND/BillboardData		Impact Radius:	撞击半径：
+FRONTEND/BillboardData/Evidence1RowData6	FRONTEND/BillboardData		56cm	56厘米
+GFxUI/BillboardData/Evidence54Title	GFxUI/BillboardData		Chemical Evidence	化学证据
+GFxUI/BillboardData/Evidence54SubTitle	GFxUI/BillboardData		Male	男性
+GFxUI/BillboardData/Evidence54RowTitle1	GFxUI/BillboardData		Status:	状态：
+GFxUI/BillboardData/Evidence54RowData1	GFxUI/BillboardData		Cryostasis	低温休眠
+GFxUI/BillboardData/Evidence54RowTitle2	GFxUI/BillboardData		Heart Rate:	心率：
+GFxUI/BillboardData/Evidence54RowData2	GFxUI/BillboardData		Low: 17 bmp	低：17次/分
+GFxUI/BillboardData/Evidence54RowTitle3	GFxUI/BillboardData		Core Temperature:	核心体温：
+GFxUI/BillboardData/Evidence54RowData3	GFxUI/BillboardData		4.7 C	4.7摄氏度
+GFxUI/BillboardData/Evidence54RowTitle4	GFxUI/BillboardData		Victim Weight:	受害者体重：
+GFxUI/BillboardData/Evidence54RowData4	GFxUI/BillboardData		75 kg	75公斤
+GFxUI/BillboardData/Evidence55Title	GFxUI/BillboardData		Trace Evidence	微量物证
+GFxUI/BillboardData/Evidence55SubTitle	GFxUI/BillboardData		Chemical Analysis:	化学分析：
+GFxUI/BillboardData/Evidence55RowTitle1	GFxUI/BillboardData		Fluid Analysis:	液体分析：
+GFxUI/BillboardData/Evidence55RowData1	GFxUI/BillboardData		Unknown Compound	未知化合物
+GFxUI/BillboardData/Evidence55RowTitle2	GFxUI/BillboardData		Viscosity:	黏度：
+GFxUI/BillboardData/Evidence55RowData2	GFxUI/BillboardData		1.198 Pa*s	1.198帕·秒
+GFxUI/BillboardData/Evidence55RowTitle3	GFxUI/BillboardData		Thermal Properties:	热特性：
+GFxUI/BillboardData/Evidence55RowData3	GFxUI/BillboardData		Cryogenic	低温
+GFxUI/BillboardData/Evidence56Title	GFxUI/BillboardData		Chemical Evidence	化学证据
+GFxUI/BillboardData/Evidence56SubTitle	GFxUI/BillboardData		Male	男性
+GFxUI/BillboardData/Evidence56RowTitle1	GFxUI/BillboardData		Status:	状态：
+GFxUI/BillboardData/Evidence56RowData1	GFxUI/BillboardData		Cryostasis	低温休眠
+GFxUI/BillboardData/Evidence56RowTitle2	GFxUI/BillboardData		Heart Rate:	心率：
+GFxUI/BillboardData/Evidence56RowData2	GFxUI/BillboardData		18 bpm	18次/分
+GFxUI/BillboardData/Evidence56RowTitle3	GFxUI/BillboardData		Core Temperature:	核心体温：
+GFxUI/BillboardData/Evidence56RowData3	GFxUI/BillboardData		4.7 C	4.7摄氏度
+GFxUI/BillboardData/Evidence56RowTitle4	GFxUI/BillboardData		Victim Weight:	受害者体重：
+GFxUI/BillboardData/Evidence56RowData4	GFxUI/BillboardData		65 kg	65公斤
+GFxUI/BillboardData/Evidence57Title	GFxUI/BillboardData		Deceased Male	已死亡男性
+GFxUI/BillboardData/Evidence57SubTitle	GFxUI/BillboardData		Tissue Analysis:	组织分析：
+GFxUI/BillboardData/Evidence57RowTitle1	GFxUI/BillboardData		Brain:	大脑：
+GFxUI/BillboardData/Evidence57RowData1	GFxUI/BillboardData		Neuron Degeneration	神经元退化
+GFxUI/BillboardData/Evidence57RowTitle2	GFxUI/BillboardData		System Analysis:	系统分析：
+GFxUI/BillboardData/Evidence57RowData2	GFxUI/BillboardData		Vascular Hypoxia	血管缺氧
+GFxUI/BillboardData/Evidence57RowTitle3	GFxUI/BillboardData		Lung Analysis:	肺部分析：
+GFxUI/BillboardData/Evidence57RowData3	GFxUI/BillboardData		Edema and Hemorrhage	水肿和出血
+GFxUI/BillboardData/Evidence57RowTitle4	GFxUI/BillboardData		Cause of Death:	死因：
+GFxUI/BillboardData/Evidence57RowData4	GFxUI/BillboardData		Heat Stroke	中暑
+GFxUI/BillboardData/Evidence58Title	GFxUI/BillboardData		Trace Evidence	微量物证
+GFxUI/BillboardData/Evidence58SubTitle	GFxUI/BillboardData		Crystallized Residue	结晶残留物
+GFxUI/BillboardData/Evidence58RowTitle1	GFxUI/BillboardData		Chemical Analysis:	化学分析：
+GFxUI/BillboardData/Evidence58RowData1	GFxUI/BillboardData		Glycerol (17.3%)	甘油（17.3%）
+GFxUI/BillboardData/Evidence58RowTitle2	GFxUI/BillboardData		Other Ingredients:	其他成分：
+GFxUI/BillboardData/Evidence58RowData2	GFxUI/BillboardData		Unknown Compounds (72.2%)	未知化合物（72.2%）
+GFxUI/BillboardData/Evidence59Title	GFxUI/BillboardData		Trace Evidence	微量物证
+GFxUI/BillboardData/Evidence59SubTitle	GFxUI/BillboardData		Crystallized Residue	结晶残留物
+GFxUI/BillboardData/Evidence59RowTitle1	GFxUI/BillboardData		Chemical Analysis:	化学分析：
+GFxUI/BillboardData/Evidence59RowData1	GFxUI/BillboardData		Glycerol (17.3%)	甘油（17.3%）
+GFxUI/BillboardData/Evidence59RowTitle2	GFxUI/BillboardData		Other Ingredients:	其他成分：
+GFxUI/BillboardData/Evidence59RowData2	GFxUI/BillboardData		Unknown Compounds (72.2%)	未知化合物（72.2%）
+GFxUI/BillboardData/Evidence59RowTitle3	GFxUI/BillboardData		Possible Cause:	可能原因：
+GFxUI/BillboardData/Evidence59RowData3	GFxUI/BillboardData		Result of Struggle	打斗所致
+GFxUI/BillboardData/Evidence60Title	GFxUI/BillboardData		Trace Evidence	微量物证
+GFxUI/BillboardData/Evidence60SubTitle	GFxUI/BillboardData		Fingerprints Analysis	指纹分析
+GFxUI/BillboardData/Evidence60RowTitle1	GFxUI/BillboardData		Name:	姓名：
+GFxUI/BillboardData/Evidence60RowData1	GFxUI/BillboardData		Victor Fries	维克托·弗莱斯
+GFxUI/BillboardData/Evidence60RowTitle2	GFxUI/BillboardData		Occupation:	职业：
+GFxUI/BillboardData/Evidence60RowData2	GFxUI/BillboardData		Cryogenicist	低温学家
+GFxUI/BillboardData/Evidence60RowTitle3	GFxUI/BillboardData		Employer:	雇主：
+GFxUI/BillboardData/Evidence60RowData3	GFxUI/BillboardData		GothCorp	哥谭集团
+GFxUI/BillboardData/Evidence61Title	GFxUI/BillboardData		Trace Evidence	微量物证
+GFxUI/BillboardData/Evidence61SubTitle	GFxUI/BillboardData		Physical Analysis	物理分析
+GFxUI/BillboardData/Evidence61RowTitle1	GFxUI/BillboardData		Evidence 1:	证据1：
+GFxUI/BillboardData/Evidence61RowData1	GFxUI/BillboardData		Enviro-Suit components	环境战衣零件
+GFxUI/BillboardData/Evidence61RowTitle2	GFxUI/BillboardData		Evidence 2:	证据2：
+GFxUI/BillboardData/Evidence61RowData2	GFxUI/BillboardData		Cryocoolant residue	低温冷却剂残留
+GFxUI/BillboardData/Evidence61RowTitle3	GFxUI/BillboardData		Evidence 3:	证据3：
+GFxUI/BillboardData/Evidence61RowData3	GFxUI/BillboardData		Prototype weapon parts	武器原型零件
+GFxUI/BillboardData/Evidence61RowTitle4	GFxUI/BillboardData		Evidence 4:	证据4：
+GFxUI/BillboardData/Evidence61RowData4	GFxUI/BillboardData		Hydraulic fluid	液压油
+GFxUI/BillboardData/Evidence62Title	GFxUI/BillboardData		Trace Evidence	微量物证
+GFxUI/BillboardData/Evidence62SubTitle	GFxUI/BillboardData		Physical Analysis	物理分析
+GFxUI/BillboardData/Evidence62RowTitle1	GFxUI/BillboardData		Type:	类型：
+GFxUI/BillboardData/Evidence62RowData1	GFxUI/BillboardData		Wheel treads	轮印
+GFxUI/BillboardData/Evidence62RowTitle2	GFxUI/BillboardData		Origins:	来源：
+GFxUI/BillboardData/Evidence62RowData2	GFxUI/BillboardData		Wheel Chair or Gurney	轮椅或轮床
+GFxUI/BillboardData/Evidence62RowTitle3	GFxUI/BillboardData		State:	状态：
+GFxUI/BillboardData/Evidence62RowData3	GFxUI/BillboardData		Flash Frozen	急速冻结
+GFxUI/BillboardData/Evidence62RowTitle4	GFxUI/BillboardData		Chemical Analysis:	化学分析：
+GFxUI/BillboardData/Evidence62RowData4	GFxUI/BillboardData		Cryofluid	低温液
+GFxUI/BillboardData/Evidence63Title	GFxUI/BillboardData		Pressure Vessel	压力容器
+GFxUI/BillboardData/Evidence63SubTitle	GFxUI/BillboardData		Cryofluid container	低温液容器
+GFxUI/BillboardData/Evidence63RowTitle1	GFxUI/BillboardData		Material Analysis:	材料分析：
+GFxUI/BillboardData/Evidence63RowData1	GFxUI/BillboardData		Reinforced steel	强化钢
+GFxUI/BillboardData/Evidence63RowTitle2	GFxUI/BillboardData		Cause of Deformation:	变形原因：
+GFxUI/BillboardData/Evidence63RowData2	GFxUI/BillboardData		Internal rupture	内部破裂
+GFxUI/BillboardData/Evidence64Title	GFxUI/BillboardData		Male	男性
+GFxUI/BillboardData/Evidence64SubTitle	GFxUI/BillboardData		GothCorp Security Guard	哥谭集团保安
+GFxUI/BillboardData/Evidence64RowTitle1	GFxUI/BillboardData		Status:	状态：
+GFxUI/BillboardData/Evidence64RowData1	GFxUI/BillboardData		Deceased	已死亡
+GFxUI/BillboardData/Evidence64RowTitle2	GFxUI/BillboardData		Shoe Size:	鞋码：
+GFxUI/BillboardData/Evidence64RowTitle3	GFxUI/BillboardData		Victim Weight:	受害者体重：
+GFxUI/BillboardData/Evidence64RowData3	GFxUI/BillboardData		80 kg	80公斤
+GFxUI/BillboardData/Evidence64RowTitle4	GFxUI/BillboardData		Cause of Death:	死因：
+GFxUI/BillboardData/Evidence64RowData4	GFxUI/BillboardData		Hypothermia	体温过低
+GFxUI/BillboardData/Evidence65Title	GFxUI/BillboardData		Trace Evidence	微量物证
+GFxUI/BillboardData/Evidence65SubTitle	GFxUI/BillboardData		Physical Analysis	物理分析
+GFxUI/BillboardData/Evidence65RowTitle1	GFxUI/BillboardData		Blood DNA Match:	血液DNA匹配：
+GFxUI/BillboardData/Evidence65RowData1	GFxUI/BillboardData		Victor Fries (98.5%)	维克托·弗莱斯（98.5%）
+GFxUI/BillboardData/Evidence65RowTitle2	GFxUI/BillboardData		Fingerprint Analysis:	指纹分析：
+GFxUI/BillboardData/Evidence65RowData2	GFxUI/BillboardData		Ferris Boyle	费里斯·博伊尔
+GFxUI/BillboardData/Evidence66Title	GFxUI/BillboardData		Digital Data Evidence	数字数据证据
+GFxUI/BillboardData/Evidence66SubTitle	GFxUI/BillboardData		Data Analysis	数据分析
+GFxUI/BillboardData/Evidence66RowTitle1	GFxUI/BillboardData		Type:	类型：
+GFxUI/BillboardData/Evidence66RowData1	GFxUI/BillboardData		Computer Files	电脑文件
+GFxUI/BillboardData/Evidence66RowTitle2	GFxUI/BillboardData		Number:	数量：
+GFxUI/BillboardData/Evidence66RowTitle3	GFxUI/BillboardData		Research Data:	研究数据：
+GFxUI/BillboardData/Evidence66RowData3	GFxUI/BillboardData		Huntington's Chorea	亨廷顿舞蹈症
+GFxUI/BillboardData/Evidence66RowTitle4	GFxUI/BillboardData		Email Data:	电子邮件数据：
+GFxUI/BillboardData/Evidence66RowData4	GFxUI/BillboardData		Fries/Boyle Exchange	弗莱斯/博伊尔往来邮件

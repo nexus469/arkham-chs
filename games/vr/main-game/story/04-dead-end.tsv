@@ -1,0 +1,77 @@
+id	scene	speaker	en	zh
+DIALOGUE_KINKS_NIGHTWING_MURDER_01	发现夜翼的遗体/NIGHTWING_MURDER_01	阿尔弗雷德	Sir, you’re nearing Master Grayson’s tracking beacon. Have you found him?	先生，您正在接近格雷森少爷的追踪信标。您找到他了吗？
+DIALOGUE_KINKS_NIGHTWING_MURDER_BM_SEES_BODY_01	发现夜翼的遗体/NIGHTWING_MURDER_BM_SEES_BODY_01	蝙蝠侠	Dick…	迪克……
+DIALOGUE_KINKS_NIGHTWING_MURDER_BM_SEES_BODY_02	发现夜翼的遗体/NIGHTWING_MURDER_BM_SEES_BODY_02	蝙蝠侠	Beaten to death. Why wasn’t I here? Why didn’t I stop it?	你是被活活打死的。我为什么不在这里？我为什么没有阻止？
+DIALOGUE_KINKS_NIGHTWING_MURDER_BM_SEES_BODY_02_ALT_1	发现夜翼的遗体/NIGHTWING_MURDER_BM_SEES_BODY_02_ALT_1	蝙蝠侠	Beaten to death. Why wasn’t I here? Why didn’t I stop it?	你是被活活打死的。我为什么不在这里？我为什么没有阻止？
+DIALOGUE_KINKS_NIGHTWING_MURDER_BM_SEES_BODY_04	发现夜翼的遗体/NIGHTWING_MURDER_BM_SEES_BODY_04	蝙蝠侠	I need to find out who did this.	我得查出来，这是谁干的。
+DIALOGUE_KINKS_NIGHTWING_MURDER_FIRST_SCAN_00	发现夜翼的遗体/NIGHTWING_MURDER_FIRST_SCAN_00	蝙蝠电脑	Data recorder detected	检测到数据记录仪。
+DIALOGUE_KINKS_NIGHTWING_MURDER_FIRST_SCAN_01	发现夜翼的遗体/NIGHTWING_MURDER_FIRST_SCAN_01	蝙蝠侠	Analysing Nightwing with the Forensics Scanner will help me identify the killer.	用取证扫描仪分析夜翼，能帮我查明凶手的身份。
+DIALOGUE_KINKS_NIGHTWING_MURDER_SCAN_NW_02	发现夜翼的遗体/NIGHTWING_MURDER_SCAN_NW_02	蝙蝠侠	Multiple trauma. Cause of death… cervical fracture. They broke your neck… You must have been in agony when you died.	多处外伤。死因……颈椎骨折。凶手扭断了你的脖子……你死的时候，一定非常痛苦。
+DIALOGUE_KINKS_NIGHTWING_MURDER_SCAN_NW_NW_SCANNED_01	发现夜翼的遗体/NIGHTWING_MURDER_SCAN_NW_NW_SCANNED_01	蝙蝠侠	You were the best fighter I ever trained. How did they beat you?	在我训练过的人里，你最能打。凶手是怎么打赢你的？
+DIALOGUE_KINKS_NIGHTWING_MURDER_SCAN_NW_NW_SCANNED_02	发现夜翼的遗体/NIGHTWING_MURDER_SCAN_NW_NW_SCANNED_02	蝙蝠侠	If I can identify the precise moments when your three main injuries occurred it might help me establish your killer’s identity.	要是我能查明，你的三处重伤究竟是在哪一刻受的，也许就能帮我确定杀你的人是谁。
+DIALOGUE_KINKS_NIGHTWING_MURDER_SCAN_NW_NW_SCANNED_03	发现夜翼的遗体/NIGHTWING_MURDER_SCAN_NW_NW_SCANNED_03	蝙蝠侠	I can use the Forensics Scanner to analyze the reconstruction.	我可以用取证扫描仪分析重建画面。
+DIALOGUE_KINKS_NIGHTWING_MURDER_BATCOMPUTER_01	发现夜翼的遗体/NIGHTWING_MURDER_BATCOMPUTER_01	蝙蝠电脑	Downloading suit data recorder. Generating reconstruction.	正在下载战衣数据记录仪的数据。正在生成重建画面。
+DIALOGUE_KINKS_NIGHTWING_MURDER_BATCOMPUTER_02	发现夜翼的遗体/NIGHTWING_MURDER_BATCOMPUTER_02	蝙蝠电脑	No injury found.	未找到伤处。
+DIALOGUE_KINKS_NIGHTWING_MURDER_BATCOMPUTER_03	发现夜翼的遗体/NIGHTWING_MURDER_BATCOMPUTER_03	蝙蝠电脑	Ending reconstruction.	正在结束重建画面。
+DIALOGUE_KINKS_NIGHTWING_MURDER_BATCOMPUTER_04	发现夜翼的遗体/NIGHTWING_MURDER_BATCOMPUTER_04	蝙蝠电脑	No injury detected.	未检测到伤处。
+DIALOGUE_KINKS_NIGHTWING_MURDER_JAW_BREAK_01	检查三处伤势/NIGHTWING_MURDER_JAW_BREAK_01	蝙蝠侠	You dropped your guard before the first blow fractured your jaw. Why hesitate? It goes against everything I taught you.	第一下打断你的下巴之前，你放松了防备。为什么犹豫？这违背了我教你的一切。
+DIALOGUE_KINKS_NIGHTWING_MURDER_ARM_BREAK_01	检查三处伤势/NIGHTWING_MURDER_ARM_BREAK_01	蝙蝠侠	Your killer was fast. Strong. But that wasn’t why they beat you. They knew exactly how you’d fight.	杀你的人很快，很强。可他打赢你不是靠这个。他很清楚你会怎么打。
+DIALOGUE_KINKS_NIGHTWING_MURDER_RIB_BREAK_01	检查三处伤势/NIGHTWING_MURDER_RIB_BREAK_01	蝙蝠侠	The killer anticipated your move and cut off your escape. I know you, Dick. You’d never back down from a fight… Did you know you were beaten?	凶手料到了你的动作，截断了你的退路。我了解你，迪克。你从来不会临阵退缩……你是不是知道自己已经输了？
+DIALOGUE_KINKS_NIGHTWING_MURDER_INJURY_DONE_01	检查三处伤势/NIGHTWING_MURDER_INJURY_DONE_01	蝙蝠侠	I’ve scanned the broken jaw, I need to find the moment your ribs and arm were broken.	我扫描过折断的下巴了，还得找到你的肋骨和手臂折断的那一刻。
+DIALOGUE_KINKS_NIGHTWING_MURDER_INJURY_DONE_02	检查三处伤势/NIGHTWING_MURDER_INJURY_DONE_02	蝙蝠电脑	Injury previously scanned.	该伤处已扫描过。
+DIALOGUE_KINKS_NIGHTWING_MURDER_INJURY_DONE_03	检查三处伤势/NIGHTWING_MURDER_INJURY_DONE_03	蝙蝠侠	I’ve scanned the broken ribs, I need to find the moment your arm and jaw were broken.	我扫描过折断的肋骨了，还得找到你的手臂和下巴折断的那一刻。
+DIALOGUE_KINKS_NIGHTWING_MURDER_INJURY_DONE_04	检查三处伤势/NIGHTWING_MURDER_INJURY_DONE_04	蝙蝠侠	I’ve scanned the broken arm, I need to find the moment your ribs and jaw were broken.	我扫描过折断的手臂了，还得找到你的肋骨和下巴折断的那一刻。
+DIALOGUE_KINKS_NIGHTWING_MURDER_INJURY_DONE_05	检查三处伤势/NIGHTWING_MURDER_INJURY_DONE_05	蝙蝠侠	I’ve already analyzed your broken jaw. I need to find the moment your arm was broken.	我已经分析过你折断的下巴。我得找到你的手臂折断的那一刻。
+DIALOGUE_KINKS_NIGHTWING_MURDER_INJURY_DONE_06	检查三处伤势/NIGHTWING_MURDER_INJURY_DONE_06	蝙蝠侠	I’ve already analyzed your broken jaw. I need to find the moment your ribs were broken.	我已经分析过你折断的下巴。我得找到你的肋骨折断的那一刻。
+DIALOGUE_KINKS_NIGHTWING_MURDER_INJURY_DONE_07	检查三处伤势/NIGHTWING_MURDER_INJURY_DONE_07	蝙蝠侠	I’ve already analyzed your broken arm, I need to find the moment your jaw was broken.	我已经分析过你折断的手臂，我得找到你的下巴折断的那一刻。
+DIALOGUE_KINKS_NIGHTWING_MURDER_INJURY_DONE_08	检查三处伤势/NIGHTWING_MURDER_INJURY_DONE_08	蝙蝠侠	I’ve analyzed your broken arm, I need to find the moment your ribs were broken.	我分析过你折断的手臂了，我得找到你的肋骨折断的那一刻。
+DIALOGUE_KINKS_NIGHTWING_MURDER_INJURY_DONE_09	检查三处伤势/NIGHTWING_MURDER_INJURY_DONE_09	蝙蝠侠	I’ve already analyzed your broken ribs. I need to find the moment your arm was broken.	我已经分析过你折断的肋骨。我得找到你的手臂折断的那一刻。
+DIALOGUE_KINKS_NIGHTWING_MURDER_INJURY_DONE_10	检查三处伤势/NIGHTWING_MURDER_INJURY_DONE_10	蝙蝠侠	I’ve already analyzed your broken ribs. I need to find the moment your jaw was broken.	我已经分析过你折断的肋骨。我得找到你的下巴折断的那一刻。
+DIALOGUE_KINKS_NIGHTWING_MURDER_ALL_SCANNED_01	检查三处伤势/NIGHTWING_MURDER_ALL_SCANNED_01	蝙蝠侠	I’m starting to build a profile of your killer. Studying the fatal blow could provide another clue to their identity.	我开始摸清杀你的人是什么样的人了。研究那致命一击，也许能找到另一条查明身份的线索。
+DIALOGUE_KINKS_NIGHTWING_MURDER_LOCATION_HINT_ARM_01	检查伤势时的提示/NIGHTWING_MURDER_LOCATION_HINT_ARM_01	蝙蝠侠	Your arm wasn’t broken at this point. That must’ve happened later in the fight.	这时候，你的手臂还没断。一定是打到后面才断的。
+DIALOGUE_KINKS_NIGHTWING_MURDER_LOCATION_HINT_ARM_02	检查伤势时的提示/NIGHTWING_MURDER_LOCATION_HINT_ARM_02	蝙蝠侠	Your arm was already broken by this point. That injury happened earlier in the fight.	这时候，你的手臂已经断了。是在打斗早些时候受的伤。
+DIALOGUE_KINKS_NIGHTWING_MURDER_LOCATION_HINT_JAW_01	检查伤势时的提示/NIGHTWING_MURDER_LOCATION_HINT_JAW_01	蝙蝠侠	Your jaw was already broken by this point. It must have happened near the start of the fight.	这时候，你的下巴已经断了。一定是在打斗刚开始的时候断的。
+DIALOGUE_KINKS_NIGHTWING_MURDER_LOCATION_HINT_RIBS_01	检查伤势时的提示/NIGHTWING_MURDER_LOCATION_HINT_RIBS_01	蝙蝠侠	Your ribs weren’t fractured by this point. That must have happened near the end of the fight.	这时候，你的肋骨还没断。一定是在打斗快结束的时候断的。
+DIALOGUE_KINKS_NIGHTWING_MURDER_ONE_LEFT_01	检查伤势时的提示/NIGHTWING_MURDER_ONE_LEFT_01	蝙蝠侠	I should examine the other injury. There must be another clue in the way the killer fought.	我该检查另一处伤。从凶手的打法里，一定还能找到别的线索。
+DIALOGUE_KINKS_NIGHTWING_MURDER_TWO_LEFT_01	检查伤势时的提示/NIGHTWING_MURDER_TWO_LEFT_01	蝙蝠侠	How were your other two injuries sustained? There must be a clue in the reconstruction.	你另外两处伤是怎么受的？重建画面里一定有线索。
+DIALOGUE_KINKS_NIGHTWING_MURDER_REMIND_JAW_01	检查伤势时的提示/NIGHTWING_MURDER_REMIND_JAW_01	蝙蝠侠	Your jaw was broken. Studying the footage will show me how your injury was sustained.	你的下巴断了。我研究录像，就能知道你这处伤是怎么受的。
+DIALOGUE_KINKS_NIGHTWING_MURDER_REMIND_ARM_01	检查伤势时的提示/NIGHTWING_MURDER_REMIND_ARM_01	蝙蝠侠	The killer fractured your arm. If I examine the reconstruction I can determine how it happened.	凶手打断了你的手臂。我检查重建画面，就能确定是怎么断的。
+DIALOGUE_KINKS_NIGHTWING_MURDER_REMIND_RIBS_01	检查伤势时的提示/NIGHTWING_MURDER_REMIND_RIBS_01	蝙蝠侠	What fractured your ribs? Did you fall? The answer’s in the reconstruction.	你的肋骨是怎么断的？你摔倒了吗？答案就在重建画面里。
+DIALOGUE_KINKS_NIGHTWING_MURDER_REMIND_INJURIES_01	检查伤势时的提示/NIGHTWING_MURDER_REMIND_INJURIES_01	蝙蝠侠	I need to examine the footage for the specific moments where you were injured.	我得检查录像，找到你受伤的那几个时刻。
+DIALOGUE_KINKS_NIGHTWING_MURDER_REMIND_INJURIES_02	检查伤势时的提示/NIGHTWING_MURDER_REMIND_INJURIES_02	蝙蝠侠	How were your injuries sustained? I need to study the reconstruction.	你的伤是怎么受的？我得研究重建画面。
+DIALOGUE_KINKS_NIGHTWING_MURDER_REMIND_INJURIES_03	检查伤势时的提示/NIGHTWING_MURDER_REMIND_INJURIES_03	蝙蝠侠	I need to locate the point of injury in the reconstruction.	我得在重建画面里找到你受伤的那一刻。
+DIALOGUE_KINKS_NIGHTWING_MURDER_SCAN_FAIL_INJ_01	检查伤势时的提示/NIGHTWING_MURDER_SCAN_FAIL_INJ_01	蝙蝠侠	That’s not it. I need to examine the moments when your injuries occurred.	不是这里。我得检查你受伤的那几个时刻。
+DIALOGUE_KINKS_NIGHTWING_MURDER_SCAN_FAIL_INJ_02	检查伤势时的提示/NIGHTWING_MURDER_SCAN_FAIL_INJ_02	蝙蝠侠	Nothing here. I need to study the points when you were injured.	这里什么都没有。我得研究你受伤的那几个时刻。
+DIALOGUE_KINKS_NIGHTWING_MURDER_SCAN_FAIL_INJ_03	检查伤势时的提示/NIGHTWING_MURDER_SCAN_FAIL_INJ_03	蝙蝠侠	Nothing. I need to identify when your injuries were sustained.	什么都没有。我得确定你是什么时候受的伤。
+DIALOGUE_KINKS_NIGHTWING_MURDER_PLAYBACK_LIMITS_01	检查伤势时的提示/NIGHTWING_MURDER_PLAYBACK_LIMITS_01	蝙蝠电脑	Reached beginning of reconstruction	已到重建画面开头。
+DIALOGUE_KINKS_NIGHTWING_MURDER_PLAYBACK_LIMITS_02	检查伤势时的提示/NIGHTWING_MURDER_PLAYBACK_LIMITS_02	蝙蝠电脑	Reached end of reconstruction	已到重建画面结尾。
+DIALOGUE_KINKS_NIGHTWING_MURDER_KILLING_BLOW_01	致命一击/NIGHTWING_MURDER_KILLING_BLOW_01	蝙蝠侠	The fatal blow… I should finish scanning your other injuries for clues.	那致命一击……我该先把你别的伤扫描完，找出线索。
+DIALOGUE_KINKS_NIGHTWING_MURDER_REMIND_FINAL_BLOW_01	致命一击/NIGHTWING_MURDER_REMIND_FINAL_BLOW_01	蝙蝠侠	I need to examine the fatal blow.	我得检查那致命一击。
+DIALOGUE_KINKS_NIGHTWING_MURDER_REMIND_FINAL_BLOW_02	致命一击/NIGHTWING_MURDER_REMIND_FINAL_BLOW_02	蝙蝠侠	Studying the fatal blow could provide a clue to the killer’s identity.	研究那致命一击，也许能找到查明凶手身份的线索。
+DIALOGUE_KINKS_NIGHTWING_MURDER_REMIND_FINAL_BLOW_03	致命一击/NIGHTWING_MURDER_REMIND_FINAL_BLOW_03	蝙蝠侠	The fatal blow could provide a clue.	那致命一击，也许能提供线索。
+DIALOGUE_KINKS_NIGHTWING_MURDER_SCAN_FAIL_FINAL_BLOW_01	致命一击/NIGHTWING_MURDER_SCAN_FAIL_FINAL_BLOW_01	蝙蝠侠	That’s not it. I need to examine the fatal blow.	不是这里。我得检查那致命一击。
+DIALOGUE_KINKS_NIGHTWING_MURDER_SCAN_FAIL_FINAL_BLOW_02	致命一击/NIGHTWING_MURDER_SCAN_FAIL_FINAL_BLOW_02	蝙蝠侠	Nothing here. I need to identify the moment you were murdered	这里什么都没有。我得找出你遇害的那一刻。
+DIALOGUE_KINKS_NIGHTWING_MURDER_SCAN_FAIL_FINAL_BLOW_03	致命一击/NIGHTWING_MURDER_SCAN_FAIL_FINAL_BLOW_03	蝙蝠侠	That’s not how you were killed. I need to study the reconstruction to isolate the fatal blow	你不是这样被杀的。我得研究重建画面，找出那致命一击。
+DIALOGUE_KINKS_NIGHTWING_MURDER_SCAN_FATAL_01	致命一击/NIGHTWING_MURDER_SCAN_FATAL_01	蝙蝠侠	You were badly injured, no longer a threat. Your killer showed no mercy.	你伤得很重，已经没有威胁了。杀你的人毫不留情。
+DIALOGUE_KINKS_NIGHTWING_MURDER_SCAN_FATAL_02	致命一击/NIGHTWING_MURDER_SCAN_FATAL_02	蝙蝠侠	Why did the killer flee the scene? What did they see?	凶手为什么要逃离现场？他看见了什么？
+DIALOGUE_KINKS_NIGHTWING_MURDER_SCAN_FATAL_03	致命一击/NIGHTWING_MURDER_SCAN_FATAL_03	蝙蝠侠	I’ve increased the radius of the reconstruction.	我已经扩大了重建画面的范围。
+DIALOGUE_KINKS_NIGHTWING_MURDER_SCAN_FATAL_04	致命一击/NIGHTWING_MURDER_SCAN_FATAL_04	蝙蝠侠	I’m increasing the radius of the reconstruction.	我来扩大重建画面的范围。
+DIALOGUE_KINKS_NIGHTWING_MURDER_FINAL_BLOW_REMIND_01	致命一击/NIGHTWING_MURDER_FINAL_BLOW_REMIND_01	蝙蝠侠	Something distracted the killer, causing them to flee. What was it?	有什么东西分了凶手的心，凶手才会逃走。是什么呢？
+DIALOGUE_KINKS_NIGHTWING_MURDER_FINAL_BLOW_REMIND_02	致命一击/NIGHTWING_MURDER_FINAL_BLOW_REMIND_02	蝙蝠侠	The killer was distracted by something. I need to study the reconstruction.	有什么东西分了凶手的心。我得研究重建画面。
+DIALOGUE_KINKS_NIGHTWING_MURDER_REMIND_WITNESS_01	寻找目击者/NIGHTWING_MURDER_REMIND_WITNESS_01	蝙蝠侠	I should search for what distracted the killer.	我该找找，是什么分了凶手的心。
+DIALOGUE_KINKS_NIGHTWING_MURDER_SEE_WITNESS_EARLY_01	寻找目击者/NIGHTWING_MURDER_SEE_WITNESS_EARLY_01	蝙蝠侠	There was a witness… I should finish analyzing how you sustained your injuries first.	有目击者……我该先分析完你的伤是怎么受的。
+DIALOGUE_KINKS_NIGHTWING_MURDER_SEE_WITNESS_01	寻找目击者/NIGHTWING_MURDER_SEE_WITNESS_01	蝙蝠侠	A witness. But who was it?	有目击者。可会是谁呢？
+DIALOGUE_KINKS_NIGHTWING_MURDER_SEE_WITNESS_02	寻找目击者/NIGHTWING_MURDER_SEE_WITNESS_02	蝙蝠侠	I need to search the reconstruction, see if they left prints behind.	我得搜查重建画面，看看目击者有没有留下指纹。
+DIALOGUE_KINKS_NIGHTWING_MURDER_SEE_WITNESS_ALT_01	寻找目击者/NIGHTWING_MURDER_SEE_WITNESS_ALT_01	蝙蝠侠	The witness from earlier. But who was it?	刚才那个目击者。可会是谁呢？
+DIALOGUE_KINKS_NIGHTWING_MURDER_TOUCH_SURFACE_HINT_01	寻找目击者/NIGHTWING_MURDER_TOUCH_SURFACE_HINT_01	蝙蝠侠	I need to find a moment where the witness touched a surface so I can analyze their fingerprint.	我得找到目击者碰过什么表面的那一刻，才能分析指纹。
+DIALOGUE_KINKS_NIGHTWING_MURDER_NO_PRINTS_01	寻找目击者/NIGHTWING_MURDER_NO_PRINTS_01	蝙蝠侠	The witness didn’t leave any prints here.	目击者没在这里留下指纹。
+DIALOGUE_KINKS_NIGHTWING_MURDER_NO_PRINTS_02	寻找目击者/NIGHTWING_MURDER_NO_PRINTS_02	蝙蝠侠	No fingerprints from the witness here. I need to keep looking.	这里没有目击者的指纹。我得继续找。
+DIALOGUE_KINKS_NIGHTWING_MURDER_NO_PRINTS_03	寻找目击者/NIGHTWING_MURDER_NO_PRINTS_03	蝙蝠侠	I need to examine the reconstruction, the witness must have left a fingerprint.	我得检查重建画面，目击者一定留下了指纹。
+DIALOGUE_KINKS_NIGHTWING_MURDER_KILLER_PRINT_01	寻找目击者/NIGHTWING_MURDER_KILLER_PRINT_01	蝙蝠侠	No prints. The attacker was wearing gloves. I need to see if the witness left prints instead.	没有指纹。袭击者戴着手套。我得看看，目击者有没有留下指纹。
+DIALOGUE_KINKS_NIGHTWING_MURDER_KILLER_PRINT_02	寻找目击者/NIGHTWING_MURDER_KILLER_PRINT_02	蝙蝠侠	There’s no prints here, the murderer’s hands must have been covered. If the witness left prints, I might be able to pick up the trail.	这里没有指纹，凶手手上一定戴了东西。要是目击者留下了指纹，我也许就能追查下去。
+DIALOGUE_KINKS_NIGHTWING_MURDER_KILLER_PRINT_03	寻找目击者/NIGHTWING_MURDER_KILLER_PRINT_03	蝙蝠侠	The murderer didn’t leave any prints. Maybe the witness did.	凶手没有留下任何指纹。也许目击者留下了。
+DIALOGUE_KINKS_NIGHTWING_MURDER_PRINT_FOUND_01	寻找目击者/NIGHTWING_MURDER_PRINT_FOUND_01	蝙蝠侠	A full handprint. The witness was Jackie Flynn. Low level criminal and known associate of the Penguin.	一个完整的掌印。目击者是杰基·弗林。小罪犯，已知是企鹅人的同伙。
+DIALOGUE_KINKS_NIGHTWING_MURDER_PRINT_FOUND_02	寻找目击者/NIGHTWING_MURDER_PRINT_FOUND_02	蝙蝠侠	I need to pay Penguin a visit.	我得去拜访一下企鹅人。
+DIALOGUE_KINKS_NIGHTWING_MURDER_ENTER_BATWING_00	寻找目击者/NIGHTWING_MURDER_ENTER_BATWING_00	阿尔弗雷德	I’ll make the necessary arrangements, sir.	后事我来安排，先生。
+DIALOGUE_KINKS_NIGHTWING_MURDER_ENTER_BATWING_01	寻找目击者/NIGHTWING_MURDER_ENTER_BATWING_01	蝙蝠侠	If Cobblepot had anything to do with your murder, I’ll make him regret it.	要是科波特跟你遇害有任何关系，我会让他后悔。
+DIALOGUE_KINKS_NIGHTWING_MURDER_ENTER_BATWING_02	寻找目击者/NIGHTWING_MURDER_ENTER_BATWING_02	蝙蝠侠	I’m sorry, Dick. I should’ve been here.	对不起，迪克。我本该在这里的。

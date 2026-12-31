@@ -1,0 +1,75 @@
+id	scene	speaker	en	zh
+BATMAN_combat_over_01	PRED_COPTER/BATMAN_combat_over	TYGER直升机	Batman is clear. All freaks are down.	蝙蝠侠已脱身。怪胎全倒了。
+BATMAN_combat_over_02	PRED_COPTER/BATMAN_combat_over	TYGER直升机	Batman wins.	蝙蝠侠赢了。
+BATMAN_combat_over_03	PRED_COPTER/BATMAN_combat_over	TYGER直升机	Multiple inmates are down. Batman is clear.	多名囚犯倒下。蝙蝠侠已脱身。
+BATMAN_in_combat_01	PRED_COPTER/BATMAN_in_combat	TYGER直升机	We have positive ID on Batman. He is kicking all kinds of ass down there.	已确认是蝙蝠侠。他正在下面大打出手。
+BATMAN_in_combat_02	PRED_COPTER/BATMAN_in_combat	TYGER直升机	Target is raisin' hell.	目标正在大闹。
+BATMAN_in_combat_03	PRED_COPTER/BATMAN_in_combat	TYGER直升机	Target Batman is in engaged in combat. Multiple inmates.	目标蝙蝠侠正在交战。对方是多名囚犯。
+BATMAN_in_combat_04	PRED_COPTER/BATMAN_in_combat	TYGER直升机	Positive ID on Batman. He's engaging multiple inmates.	已确认是蝙蝠侠。他正与多名囚犯交战。
+BATMAN_in_combat_05	PRED_COPTER/BATMAN_in_combat	TYGER直升机	Batman spotted. Man, he's kicking the crap out of those guys.	发现蝙蝠侠。天哪，他快把那帮家伙打出屎来了。
+BATMAN_Killed_01	PRED_COPTER/BATMAN_Killed	TYGER直升机	Target is hit. I repeat, hit on Batman is confirmed.	目标中弹。重复，确认蝙蝠侠中弹。
+BATMAN_Killed_02	PRED_COPTER/BATMAN_Killed	TYGER直升机	Target is down. Batman is dead.	目标倒下。蝙蝠侠死了。
+BATMAN_Killed_03	PRED_COPTER/BATMAN_Killed	TYGER直升机	Batman is down. Target dead.	蝙蝠侠倒下。目标死亡。
+BATMAN_Killed_04	PRED_COPTER/BATMAN_Killed	TYGER直升机	Batman has been neutralized. We have positive on target's body.	蝙蝠侠已被解决。已确认目标尸体。
+BATMAN_Killed_05	PRED_COPTER/BATMAN_Killed	TYGER直升机	Batman has been hit! I repeat Batman is fragged.	蝙蝠侠中弹！重复，蝙蝠侠被干掉了。
+BATMAN_LOST_01	PRED_COPTER/BATMAN_LOST	TYGER直升机	Damn it. Target has vanished.	该死。目标消失了。
+BATMAN_LOST_02	PRED_COPTER/BATMAN_LOST	TYGER直升机	We have no eyes on the target. Batman has gone dark.	看不到目标。蝙蝠侠没了踪影。
+BATMAN_LOST_03	PRED_COPTER/BATMAN_LOST	TYGER直升机	Target is dark. I repeat we have no eyes on Batman.	目标没了踪影。重复，看不到蝙蝠侠。
+BATMAN_LOST_04	PRED_COPTER/BATMAN_LOST	TYGER直升机	We've lost contact with Batman. He's gone.	我们跟丢了蝙蝠侠。他不见了。
+BATMAN_LOST_05	PRED_COPTER/BATMAN_LOST	TYGER直升机	Target escaped. I repeat Batman has escaped area.	目标逃脱。重复，蝙蝠侠已逃离该区域。
+BATMAN_OUT_OF_SIGHT_01	PRED_COPTER/BATMAN_OUT_OF_SIGHT	TYGER直升机	We've lost sight of Batman. I repeat target is missing.	我们看不见蝙蝠侠了。重复，目标丢失。
+BATMAN_OUT_OF_SIGHT_02	PRED_COPTER/BATMAN_OUT_OF_SIGHT	TYGER直升机	We have zero visual on Batman.	完全看不到蝙蝠侠。
+BATMAN_OUT_OF_SIGHT_03	PRED_COPTER/BATMAN_OUT_OF_SIGHT	TYGER直升机	Zero visual on target. I repeat we have lost sight of Batman.	完全看不到目标。重复，我们看不见蝙蝠侠了。
+BATMAN_OUT_OF_SIGHT_04	PRED_COPTER/BATMAN_OUT_OF_SIGHT	TYGER直升机	Target Batman has disappeared, we have no visual.	目标蝙蝠侠消失了，看不到他。
+BATMAN_RE_ACQUIRE_01	PRED_COPTER/BATMAN_RE_ACQUIRE	TYGER直升机	We have him.	找到他了。
+BATMAN_RE_ACQUIRE_02	PRED_COPTER/BATMAN_RE_ACQUIRE	TYGER直升机	Visual confirmed. We have eyes on Batman.	目视确认。看到蝙蝠侠了。
+BATMAN_RE_ACQUIRE_03	PRED_COPTER/BATMAN_RE_ACQUIRE	TYGER直升机	We have eyes on the prize.	看到大奖了。
+BATMAN_RE_ACQUIRE_04	PRED_COPTER/BATMAN_RE_ACQUIRE	TYGER直升机	Target re-acquired.	重新锁定目标。
+BATMAN_RE_ACQUIRE_05	PRED_COPTER/BATMAN_RE_ACQUIRE	TYGER直升机	We have him back in sight.	又看到他了。
+BATMAN_RE_ACQUIRE_06	PRED_COPTER/BATMAN_RE_ACQUIRE	TYGER直升机	We have him again.	又找到他了。
+BATMAN_RE_ACQUIRE_07	PRED_COPTER/BATMAN_RE_ACQUIRE	TYGER直升机	We've found him. Repeat. We have eyes on Batman.	找到他了。重复。看到蝙蝠侠了。
+BATMAN_runs_combat_01	PRED_COPTER/BATMAN_runs_combat	TYGER直升机	Batman is fleeing the combat zone.	蝙蝠侠正在逃离交战区。
+BATMAN_runs_combat_03	PRED_COPTER/BATMAN_runs_combat	TYGER直升机	Target is retreating.	目标正在撤退。
+BATMAN_runs_combat_04	PRED_COPTER/BATMAN_runs_combat	TYGER直升机	Target is fleeing zone.	目标正在逃离该区域。
+BATMAN_SPOTTED_01	PRED_COPTER/BATMAN_SPOTTED	TYGER直升机	We have positive visual on Batman.	已目视确认蝙蝠侠。
+BATMAN_SPOTTED_02	PRED_COPTER/BATMAN_SPOTTED	TYGER直升机	Batman spotted.	发现蝙蝠侠。
+BATMAN_SPOTTED_03	PRED_COPTER/BATMAN_SPOTTED	TYGER直升机	Visual on target. I repeat, we have visual on Batman.	看到目标。重复，看到蝙蝠侠。
+BATMAN_SPOTTED_04	PRED_COPTER/BATMAN_SPOTTED	TYGER直升机	Batman in sight.	蝙蝠侠在视野内。
+BATMAN_SPOTTED_05	PRED_COPTER/BATMAN_SPOTTED	TYGER直升机	Target in sight.	目标在视野内。
+BATMAN_SPOTTED_06	PRED_COPTER/BATMAN_SPOTTED	TYGER直升机	Target is lit. I repeat we have positive on Batman.	目标已照亮。重复，已确认蝙蝠侠。
+BATMAN_SPOTTED_07	PRED_COPTER/BATMAN_SPOTTED	TYGER直升机	Batman sighted.	看见蝙蝠侠。
+BATMAN_SPOTTED_08	PRED_COPTER/BATMAN_SPOTTED	TYGER直升机	We have Batman in sight.	我们看到蝙蝠侠了。
+BATMAN_SPOTTED_09	PRED_COPTER/BATMAN_SPOTTED	TYGER直升机	We have Batman.	找到蝙蝠侠了。
+Fake_hits_01	PRED_COPTER/Fake_hits	TYGER直升机	Multiple targets acquired... and neutralized.	已锁定多个目标……并已解决。
+Fake_hits_10	PRED_COPTER/Fake_hits	TYGER直升机	Targets are all hit. Sector Four is lit up like a Christmas tree.	目标全部命中。4号区亮得像棵圣诞树。
+Fake_hits_02	PRED_COPTER/Fake_hits	TYGER直升机	Thermal scans of the area are showing fifteen... no... seventeen casualties.	该区域热成像显示，十五……不……十七人伤亡。
+Fake_hits_03	PRED_COPTER/Fake_hits	TYGER直升机	We have multiple casualties.	有多人伤亡。
+Fake_hits_04	PRED_COPTER/Fake_hits	TYGER直升机	Missile locked. Structure is hit.	导弹已锁定。建筑中弹。
+Fake_hits_05	PRED_COPTER/Fake_hits	TYGER直升机	Boom. Scratch 20 more inmates.	砰。又划掉20名囚犯。
+Fake_hits_06	PRED_COPTER/Fake_hits	TYGER直升机	Targets are all hit. Casualties in Sector One are topping one hundred.	目标全部命中。1号区伤亡人数突破一百。
+Fake_hits_07	PRED_COPTER/Fake_hits	TYGER直升机	All targets are lit. I repeat we have multiple successful strikes, all on target.	目标全部打中了。重复，多次打击成功，全部命中目标。
+Fake_hits_08	PRED_COPTER/Fake_hits	TYGER直升机	I'm showing multiple hits in Sector Two.	2号区显示多处命中。
+Fake_hits_09	PRED_COPTER/Fake_hits	TYGER直升机	Casualties in Sector Three are high. Returning to base.	3号区伤亡惨重。返回基地。
+MISSILE_FIRED_01	PRED_COPTER/MISSILE_FIRED	TYGER直升机	Firing.	开火。
+MISSILE_FIRED_02	PRED_COPTER/MISSILE_FIRED	TYGER直升机	Opening fire.	正在开火。
+MISSILE_FIRED_04	PRED_COPTER/MISSILE_FIRED	TYGER直升机	Commencing fire.	开始射击。
+MISSILE_FIRED_05	PRED_COPTER/MISSILE_FIRED	TYGER直升机	Firing at target.	正向目标开火。
+MISSILE_FIRED_08	PRED_COPTER/MISSILE_FIRED	TYGER直升机	We're opening fire.	我们正在开火。
+MISSILE_HIT_INMATES_01	PRED_COPTER/MISSILE_HIT_INMATES	TYGER直升机	Target is hit.	目标中弹。
+MISSILE_HIT_INMATES_02	PRED_COPTER/MISSILE_HIT_INMATES	TYGER直升机	Hit successful. Inmate targets neutralized.	命中。囚犯目标已解决。
+MISSILE_HIT_INMATES_03	PRED_COPTER/MISSILE_HIT_INMATES	TYGER直升机	Hit successful. Multiple inmate casualties.	命中。多名囚犯伤亡。
+MISSILE_HIT_INMATES_04	PRED_COPTER/MISSILE_HIT_INMATES	TYGER直升机	Multiple targets down. Body count is high.	多个目标倒下。死亡人数很多。
+MISSILE_LOCK_ON_BM_02	PRED_COPTER/MISSILE_LOCK_ON_BM	TYGER直升机	Lock confirmed. Batman targeted.	确认锁定。已瞄准蝙蝠侠。
+MISSILE_LOCK_ON_BM_03	PRED_COPTER/MISSILE_LOCK_ON_BM	TYGER直升机	We have a lock on Batman.	已锁定蝙蝠侠。
+MISSILE_LOCK_ON_BM_04	PRED_COPTER/MISSILE_LOCK_ON_BM	TYGER直升机	Locked on Batman.	蝙蝠侠已锁定。
+MISSILE_LOCK_ON_BM_05	PRED_COPTER/MISSILE_LOCK_ON_BM	TYGER直升机	Target Batman acquired and locked.	目标蝙蝠侠已捕获并锁定。
+MISSILE_LOCK_ON_BM_06	PRED_COPTER/MISSILE_LOCK_ON_BM	TYGER直升机	I've got a lock on Batman.	我锁定蝙蝠侠了。
+PROBLEM_01	PRED_COPTER/PROBLEM	TYGER直升机	Did we hit something?	我们是不是撞到什么了？
+PROBLEM_02	PRED_COPTER/PROBLEM	TYGER直升机	We appear to have an issue with the stability control.	稳定控制好像出了问题。
+PROBLEM_03	PRED_COPTER/PROBLEM	TYGER直升机	We have some kind of malfunction. Running diagnostics.	出了某种故障。正在运行诊断。
+PROBLEM_GUN_01	PRED_COPTER/PROBLEM_GUN	TYGER直升机	Weapon malfunction. Running diagnostics.	武器故障。正在运行诊断。
+PROBLEM_GUN_02	PRED_COPTER/PROBLEM_GUN	TYGER直升机	Command, we're having problems with the weapons systems. Switching to diagnostic mode.	指挥部，武器系统出了问题。正在切换到诊断模式。
+PROBLEM_GUN_03	PRED_COPTER/PROBLEM_GUN	TYGER直升机	System's reporting a weapons error. I need to run diagnostics.	系统报告武器错误。我得运行诊断。
+PROBLEM_Gun_complete_01	PRED_COPTER/PROBLEM_Gun_complete	TYGER直升机	The guns have started working. Ignore the last report, command.	机炮又能用了。忽略上一条报告，指挥部。
+PROBLEM_Gun_complete_02	PRED_COPTER/PROBLEM_Gun_complete	TYGER直升机	Diagnostics are clear. Weapon systems back on line.	诊断完毕，没有异常。武器系统恢复正常。
+PROBLEM_Gun_complete_03	PRED_COPTER/PROBLEM_Gun_complete	TYGER直升机	Weapons are back. Must have been some kind of glitch.	武器恢复了。肯定是哪里抽风了。

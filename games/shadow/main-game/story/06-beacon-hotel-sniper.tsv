@@ -1,0 +1,190 @@
+id	scene	speaker	en	zh
+N0_TFO_RatKingPSA_B_RATKG_010	屋顶追逐/N0_TFO_RatKingPSA_B	鼠王	Gotham is a house divided unequally. The cops, the courts, the clink—control us.	哥谭是一座分裂的房子，分得毫不公平。警察，法庭，大牢——控制着我们。
+N0_TFO_RatKingPSA_B_RATKG_020	屋顶追逐/N0_TFO_RatKingPSA_B	鼠王	By my orders, gut the pigs in the pigsty! Move us closer to our Day of Wrath.	听我号令，把那些猪开膛破肚，就在他们的猪圈里！让我们离我们的愤怒之日更近一步。
+N0_TFO_RatKingPSA_B_RATKG_030	屋顶追逐/N0_TFO_RatKingPSA_B	鼠王	So that in one week’s time, the shaky pillars of Gotham fall. And from the charred bones of brutish pigs and bloated cats, we build our kingdom.	这样，一周之后，哥谭那些摇摇欲坠的支柱就会倒塌。我们会用那些残暴的猪和脑满肠肥的猫烧焦的骨头，建起我们的王国。
+N0_RFT_TraversalToBeacon_ShotFromBeacon_BATMN_010	屋顶追逐/N0_RFT_TraversalToBeacon_ShotFromBeacon	蝙蝠侠	The Beacon Hotel. The shot came from there.	灯塔酒店。子弹是从那里射来的。
+N0_RFT_TraversalToBeacon_PursueNudge_BATMN_010	屋顶追逐/N0_RFT_TraversalToBeacon_PursueNudge	蝙蝠侠	The shot came from the Beacon Hotel.	子弹是从灯塔酒店射来的。
+N0_RFT_TraversalToBeacon_PursueNudge_BATMN_020	屋顶追逐/N0_RFT_TraversalToBeacon_PursueNudge	蝙蝠侠	The shooter is at the Beacon Hotel.	枪手在灯塔酒店。
+N0_RFT_TraversalToBeacon_PursueNudge_GORDN_030	屋顶追逐/N0_RFT_TraversalToBeacon_PursueNudge	詹姆斯·戈登	I'm safe. Get that bastard!	我没事。去抓那个混蛋！
+N0_RFT_TraversalToBeacon_PursueNudge_BATMN_040	屋顶追逐/N0_RFT_TraversalToBeacon_PursueNudge	蝙蝠侠	I need to get to the Beacon Hotel. I'll use the rooftops across the street.	我得去灯塔酒店。我从街对面的屋顶过去。
+N0_RFT_TraversalToBeacon_PursueNudge_GORDN_050	屋顶追逐/N0_RFT_TraversalToBeacon_PursueNudge	詹姆斯·戈登	Well?!	怎么样？！
+N0_RFT_TraversalToBeacon_PursueNudge_GORDN_060	屋顶追逐/N0_RFT_TraversalToBeacon_PursueNudge	詹姆斯·戈登	Find that sniper!	去找那个狙击手！
+N0_RFT_TraversalToBeacon_PursueNudge_GORDN_070	屋顶追逐/N0_RFT_TraversalToBeacon_PursueNudge	詹姆斯·戈登	You waiting for him to finish the job?	你在等他把活干完吗？
+N0_RFT_TraversalToBeacon_PursueNudge_GORDN_080	屋顶追逐/N0_RFT_TraversalToBeacon_PursueNudge	詹姆斯·戈登	He's getting away!	他要跑了！
+N0_RFT_TraversalToBeacon_Radio_PILOT_010	屋顶追逐/N0_RFT_TraversalToBeacon_Radio	驾驶员	Streets clearing on Miagani Island. Still rooftop activity in Old Gotham.	米亚加尼岛的街道正在恢复平静。老哥谭的屋顶上仍有动静。
+N0_RFT_TraversalToBeacon_Radio_PILOT_020	屋顶追逐/N0_RFT_TraversalToBeacon_Radio	驾驶员	Whoa!	哇！
+N0_RFT_TraversalToBeacon_GCPDChatter_DISPA_010	屋顶追逐/N0_RFT_TraversalToBeacon_GCPDChatter	调度中心	211-A in progress. All units be advised.	发生211-A案件。所有单位请注意。
+N0_RFT_TraversalToBeacon_GCPDChatter_PILOT_020	屋顶追逐/N0_RFT_TraversalToBeacon_GCPDChatter	驾驶员	All good. Rat shooters on the rooftops, though. Tell our guys on the ground to use caution.	一切正常。不过屋顶上有老鼠枪手。叫我们地面的弟兄多加小心。
+N0_RFT_TraversalToBeacon_FlyingPigs_SBAST_010	屋顶追逐/N0_RFT_TraversalToBeacon_FlyingPigs	塞巴斯蒂安	Pigs shouldn't fly.	猪就不该会飞。
+N0_RFT_TraversalToBeacon_FlyingPigs_SBAST_020	屋顶追逐/N0_RFT_TraversalToBeacon_FlyingPigs	塞巴斯蒂安	Out of ammo.	没子弹了。
+N0_RFT_TraversalToBeacon_FlyingPigs_SCARL_030	屋顶追逐/N0_RFT_TraversalToBeacon_FlyingPigs	斯卡拉蒂	What the hell, man. It was my turn next!	搞什么啊，哥们。下一个该轮到我了！
+N0_RFT_TraversalToBeacon_FlyingPigs_SBAST_040	屋顶追逐/N0_RFT_TraversalToBeacon_FlyingPigs	塞巴斯蒂安	Try to be first? Too bad the cops locked down Jezebel.	想抢第一？可惜警察把耶洗别封了。
+N0_RFT_TraversalToBeacon_FlyingPigs_SCARL_050	屋顶追逐/N0_RFT_TraversalToBeacon_FlyingPigs	斯卡拉蒂	Cops...or the Bat?	是警察……还是蝙蝠？
+N0_RFT_TraversalToBeacon_BluntObject_SCARL_010	屋顶追逐/N0_RFT_TraversalToBeacon_BluntObject	斯卡拉蒂	You're just gonna throw that gun away? Makes a pretty good blunt object.	你就这么把枪扔了？当钝器使还挺不错的。
+N0_RFT_TraversalToBeacon_BluntObject_SBAST_020	屋顶追逐/N0_RFT_TraversalToBeacon_BluntObject	塞巴斯蒂安	You're a blunt object. It's too awkward to swing from its stock.	你才是钝器。抓着枪托抡太别扭了。
+N0_RFT_TraversalToBeacon_BluntObject_SCARL_030	屋顶追逐/N0_RFT_TraversalToBeacon_BluntObject	斯卡拉蒂	Then why not its barrel?	那干嘛不抓枪管？
+N0_RFT_TraversalToBeacon_BluntObject_SBAST_040	屋顶追逐/N0_RFT_TraversalToBeacon_BluntObject	塞巴斯蒂安	*laugh* You wanna grab a gun that just got fired by its barrel, be my guest, smart guy.	（笑）刚开过火的枪，你想抓枪管就请便吧，聪明人。
+N0_RFT_TraversalToBeacon_GateNudge_BATMN_010	屋顶追逐/N0_RFT_TraversalToBeacon_GateNudge	蝙蝠侠	A switch opens this door.	有个开关能打开这扇门。
+N0_RFT_TraversalToBeacon_GateNudge_BATMN_020	屋顶追逐/N0_RFT_TraversalToBeacon_GateNudge	蝙蝠侠	I need to open this door. There's a switch nearby.	我得打开这扇门。附近有个开关。
+N0_RFT_TraversalToBeacon_GateNudge_BATMN_030	屋顶追逐/N0_RFT_TraversalToBeacon_GateNudge	蝙蝠侠	Shrike took the roof to the Beacon Hotel. He won't get away.	伯劳鸟从屋顶去了灯塔酒店。他跑不掉的。
+N0_RFT_TraversalToBeacon_GateNudge_BATMN_040	屋顶追逐/N0_RFT_TraversalToBeacon_GateNudge	蝙蝠侠	The fire escape will take me to the Beacon Hotel. I'll need to hit that switch with the Batarang.	防火梯能带我到灯塔酒店。我得用蝙蝠镖击中那个开关。
+N0_RFT_TraversalToBeacon_BarbaraCall_BARBA_020	屋顶追逐/N0_RFT_TraversalToBeacon_BarbaraCall	芭芭拉·戈登	Batman, it's Barbara Gordon!	蝙蝠侠，我是芭芭拉·戈登！
+N0_RFT_TraversalToBeacon_BarbaraCall_BARBA_030	屋顶追逐/N0_RFT_TraversalToBeacon_BarbaraCall	芭芭拉·戈登	I have intel on one of the Rat King's top lieutenants!	我有情报，是关于鼠王一名心腹干将的！
+N0_RFT_TraversalToBeacon_BarbaraCall_BATMN_040	屋顶追逐/N0_RFT_TraversalToBeacon_BarbaraCall	蝙蝠侠	Barbara, how did you—	芭芭拉，你怎么会——
+N0_RFT_TraversalToBeacon_BarbaraCall_BARBA_050	屋顶追逐/N0_RFT_TraversalToBeacon_BarbaraCall	芭芭拉·戈登	They call him Shrike! I tried to tell my dad but he—	他们叫他伯劳鸟！我想告诉我爸爸，可是他——
+N0_RFT_TraversalToBeacon_BarbaraCall_BATMN_060	屋顶追逐/N0_RFT_TraversalToBeacon_BarbaraCall	蝙蝠侠	Stay off this channel.	别用这个频道。
+N0_RFT_TraversalToBeacon_BarbaraCallResponse_BATMN_010	屋顶追逐/N0_RFT_TraversalToBeacon_BarbaraCallResponse	蝙蝠侠	"Alfred, look into this ""Shrike."""	阿尔弗雷德，查查这个“伯劳鸟”。
+N0_RFT_TraversalToBeacon_BarbaraCallResponse_ALFRD_020	屋顶追逐/N0_RFT_TraversalToBeacon_BarbaraCallResponse	阿尔弗雷德	Certainly, though the young Ms. Gordon might know more—	没问题，不过戈登小姐知道的或许更多——
+N0_RFT_TraversalToBeacon_BarbaraCallResponse_BATMN_030	屋顶追逐/N0_RFT_TraversalToBeacon_BarbaraCallResponse	蝙蝠侠	Do not encourage her.	不要鼓励她。
+N0_RFT_StopTheRatHitSquad_ThrowHimOffTheRoof_GRAVE_010	屋顶追逐/N0_RFT_StopTheRatHitSquad_ThrowHimOffTheRoof	格雷夫斯	Throw him off the roof! We'll shoot him when he falls.	把他从屋顶扔下去！等他掉下去，我们就开枪。
+N0_RFT_TraversalToBeacon_CloseToBeacon_BATMN_010	屋顶追逐/N0_RFT_TraversalToBeacon_CloseToBeacon	蝙蝠侠	The Beacon Hotel. I'm close.	灯塔酒店。我快到了。
+N0_RFT_CranePuzzle_WeakLedge_ALFRD_010	起重机，怀廷与格雷夫斯/N0_RFT_CranePuzzle_WeakLedge	阿尔弗雷德	Old Gotham.	老哥谭。
+N0_RFT_CranePuzzle_WeakLedge_ALFRD_020	起重机，怀廷与格雷夫斯/N0_RFT_CranePuzzle_WeakLedge	阿尔弗雷德	I'm unsure whether the crane's here to repair or destroy.	我不确定这台起重机是来修缮的，还是来拆毁的。
+N0_RFT_CranePuzzle_WeakLedge_BATMN_030	起重机，怀廷与格雷夫斯/N0_RFT_CranePuzzle_WeakLedge	蝙蝠侠	That ledge won't hold me. I'll find higher ground.	那处平台承受不住我。我得找个更高的地方。
+N0_RFT_CranePuzzle_DoorLocked_BATMN_010	起重机，怀廷与格雷夫斯/N0_RFT_CranePuzzle_DoorLocked	蝙蝠侠	Locked. And a keypad.	锁住了。还有密码键盘。
+N0_RFT_CranePuzzle_DoorLocked_BATMN_020	起重机，怀廷与格雷夫斯/N0_RFT_CranePuzzle_DoorLocked	蝙蝠侠	Detective Vision will reveal more.	侦探模式能看出更多线索。
+N0_RFT_CranePuzzle_KeypadNudge_BATMN_010	起重机，怀廷与格雷夫斯/N0_RFT_CranePuzzle_KeypadNudge	蝙蝠侠	Someone recently used this keypad.	最近有人用过这个密码键盘。
+N0_RFT_CranePuzzle_KeypadNudge_BATMN_020	起重机，怀廷与格雷夫斯/N0_RFT_CranePuzzle_KeypadNudge	蝙蝠侠	I need to get into the crane's cab.	我得进入起重机的驾驶室。
+N0_RFT_CranePuzzle_KeypadNudge_BATMN_030	起重机，怀廷与格雷夫斯/N0_RFT_CranePuzzle_KeypadNudge	蝙蝠侠	I'll scan for clues using Detective Vision.	我用侦探模式扫描线索。
+N0_RFT_CranePuzzle_KeypadNudge_BATMN_040	起重机，怀廷与格雷夫斯/N0_RFT_CranePuzzle_KeypadNudge	蝙蝠侠	"""Countdown."" 3, 2, 1."	“倒数”。3，2，1。
+N0_RFT_CranePuzzle_ToiletTalk_BULRD_010	起重机，怀廷与格雷夫斯/N0_RFT_CranePuzzle_ToiletTalk	布拉德	Hear that?	听见了吗？
+N0_RFT_CranePuzzle_ToiletTalk_TELEM_020	起重机，怀廷与格雷夫斯/N0_RFT_CranePuzzle_ToiletTalk	泰勒曼	Worse, I can smell it.	更糟，我还闻见了。
+N0_RFT_CranePuzzle_ToiletTalk_BULRD_030	起重机，怀廷与格雷夫斯/N0_RFT_CranePuzzle_ToiletTalk	布拉德	That's the sound of our victory.	那是我们胜利的声音。
+N0_RFT_CranePuzzle_ToiletTalk_BULRD_050	起重机，怀廷与格雷夫斯/N0_RFT_CranePuzzle_ToiletTalk	布拉德	What's the ONE thing that connects Gotham from the gutter to the penthouse suite?	从阴沟到顶层豪宅，把整个哥谭连在一起的“唯一”一样东西是什么？
+N0_RFT_CranePuzzle_ToiletTalk_TELEM_060	起重机，怀廷与格雷夫斯/N0_RFT_CranePuzzle_ToiletTalk	泰勒曼	Pretty sure you're about to tell me.	我敢肯定你马上就要告诉我了。
+N0_RFT_CranePuzzle_ToiletTalk_BULRD_070	起重机，怀廷与格雷夫斯/N0_RFT_CranePuzzle_ToiletTalk	布拉德	The sewers!	下水道！
+N0_RFT_CranePuzzle_ToiletTalk_TELEM_080	起重机，怀廷与格雷夫斯/N0_RFT_CranePuzzle_ToiletTalk	泰勒曼	Oh, come on.	哦，得了吧。
+N0_RFT_CranePuzzle_ToiletTalk_BULRD_090	起重机，怀廷与格雷夫斯/N0_RFT_CranePuzzle_ToiletTalk	布拉德	The Rat King is a mastermind. No one thinks about the sewers when the waste flows down, but when it comes up, the world stops.	鼠王真是个天才。脏东西往下流的时候，没人会想到下水道，可等它往上冒的时候，全世界都得停下来。
+N0_RFT_CranePuzzle_ToiletTalk_BULRD_100	起重机，怀廷与格雷夫斯/N0_RFT_CranePuzzle_ToiletTalk	布拉德	It's Gotham's weakness. Our guerilla strength.	那是哥谭的弱点。是我们打游击的力量。
+N0_RFT_CranePuzzle_ToiletTalk_BULRD_110	起重机，怀廷与格雷夫斯/N0_RFT_CranePuzzle_ToiletTalk	布拉德	And that strength has a name.	而这股力量有个名字。
+N0_RFT_CranePuzzle_ToiletTalk_TELEM_120	起重机，怀廷与格雷夫斯/N0_RFT_CranePuzzle_ToiletTalk	泰勒曼	No.	别。
+N0_RFT_CranePuzzle_ToiletTalk_BULRD_130	起重机，怀廷与格雷夫斯/N0_RFT_CranePuzzle_ToiletTalk	布拉德	That name is...	它的名字就是……
+N0_RFT_CranePuzzle_ToiletTalk_TELEM_140	起重机，怀廷与格雷夫斯/N0_RFT_CranePuzzle_ToiletTalk	泰勒曼	Imma punch you.	我要揍你了。
+N0_RFT_CranePuzzle_ToiletTalk_BULRD_150	起重机，怀廷与格雷夫斯/N0_RFT_CranePuzzle_ToiletTalk	布拉德	SEWER POWER!	下水道之力！
+N0_RFT_CranePuzzle_ToiletTalk_BULRD_160	起重机，怀廷与格雷夫斯/N0_RFT_CranePuzzle_ToiletTalk	布拉德	Sewer Power...	下水道之力……
+N0_RFT_CranePuzzle_PowerButton_BATMN_010	起重机，怀廷与格雷夫斯/N0_RFT_CranePuzzle_PowerButton	蝙蝠侠	There. The power button.	在那。电源按钮。
+N0_RFT_CranePuzzle_PowerButton_BATMN_020	起重机，怀廷与格雷夫斯/N0_RFT_CranePuzzle_PowerButton	蝙蝠侠	No power.	没电。
+N0_RFT_CranePuzzle_PowerButton_BATMN_030	起重机，怀廷与格雷夫斯/N0_RFT_CranePuzzle_PowerButton	蝙蝠侠	The crane will move once I turn on the power.	我打开电源，起重机就能动了。
+N0_RFT_CranePuzzle_Controls_BATMN_010	起重机，怀廷与格雷夫斯/N0_RFT_CranePuzzle_Controls	蝙蝠侠	One lever to lift, the other to pivot.	一根拉杆管升降，另一根管转向。
+N0_RFT_CranePuzzle_ControlsNudge_BATMN_010	起重机，怀廷与格雷夫斯/N0_RFT_CranePuzzle_ControlsNudge	蝙蝠侠	The crane is active.	起重机启动了。
+N0_RFT_CranePuzzle_ControlsNudge_BATMN_020	起重机，怀廷与格雷夫斯/N0_RFT_CranePuzzle_ControlsNudge	蝙蝠侠	These levers control the crane.	这些拉杆控制起重机。
+N0_RFT_CranePuzzle_ControlsNudge_BATMN_030	起重机，怀廷与格雷夫斯/N0_RFT_CranePuzzle_ControlsNudge	蝙蝠侠	I need to get to Shrike's sniper nest on the Beacon Hotel's roof.	我得去灯塔酒店屋顶，找到伯劳鸟的狙击点。
+N0_RFT_CranePuzzle_ControlsNudge_BATMN_040	起重机，怀廷与格雷夫斯/N0_RFT_CranePuzzle_ControlsNudge	蝙蝠侠	I can get to Shrike's sniper nest on the Beacon roof by using the levers to adjust the crane's height and position.	用拉杆调整起重机的高度和位置，我就能到达灯塔酒店屋顶上伯劳鸟的狙击点。
+N0_RFT_CranePuzzle_CraneNudge_BATMN_010	起重机，怀廷与格雷夫斯/N0_RFT_CranePuzzle_CraneNudge	蝙蝠侠	The ledge to the Beacon's roof is crumbling.	通往灯塔酒店屋顶的平台快塌了。
+N0_RFT_CranePuzzle_CraneNudge_BATMN_020	起重机，怀廷与格雷夫斯/N0_RFT_CranePuzzle_CraneNudge	蝙蝠侠	I need to get higher to access the roof.	我得到更高处，才能登上屋顶。
+N0_RFT_CranePuzzle_CraneNudge_BATMN_030	起重机，怀廷与格雷夫斯/N0_RFT_CranePuzzle_CraneNudge	蝙蝠侠	Shrike tried to kill Gordon from the Beacon's roof.	伯劳鸟就是从灯塔酒店屋顶上企图刺杀戈登的。
+N0_RFT_CranePuzzle_CraneNudge_BATMN_040	起重机，怀廷与格雷夫斯/N0_RFT_CranePuzzle_CraneNudge	蝙蝠侠	The crane will give me the height I need to glide to the Beacon's roof.	借助起重机的高度，我就能滑翔到灯塔酒店的屋顶。
+N0_RFT_CranePuzzle_CraneGlide_BATMN_010	起重机，怀廷与格雷夫斯/N0_RFT_CranePuzzle_CraneGlide	蝙蝠侠	Now. I can glide down from the end of the crane.	就是现在。我可以从起重机末端滑翔下去。
+N0_RFT_WhitingGravesRoof_Ambush_GRAVE_010	起重机，怀廷与格雷夫斯/N0_RFT_WhitingGravesRoof_Ambush	格雷夫斯	What's he doing? I can't see.	他在干什么？我看不见。
+N0_RFT_WhitingGravesRoof_Ambush_WHTNG_020	起重机，怀廷与格雷夫斯/N0_RFT_WhitingGravesRoof_Ambush	怀廷	Shut up.	闭嘴。
+N0_RFT_WhitingGravesRoof_Zapped_GRAVE_010	起重机，怀廷与格雷夫斯/N0_RFT_WhitingGravesRoof_Zapped	格雷夫斯	Shrike sends his regards!	伯劳鸟向你问好！
+N0_RFT_WhitingGravesRoof_Zapped_WHTNG_020	起重机，怀廷与格雷夫斯/N0_RFT_WhitingGravesRoof_Zapped	怀廷	Wish I coulda seen the look on his face when he got zapped.	我真想看看他触电时那张脸。
+N0_RFT_WhitingGravesRoof_Zapped_GRAVE_030	起重机，怀廷与格雷夫斯/N0_RFT_WhitingGravesRoof_Zapped	格雷夫斯	C'mon up! That costume'll make a nice gift for our King.	上来呀！你那身行头拿去献给我们的王，正好当礼物。
+N0_RFT_WhitingGravesRoof_CraneReturn_GRAVE_010	起重机，怀廷与格雷夫斯/N0_RFT_WhitingGravesRoof_CraneReturn	格雷夫斯	We got the boss's back.	老大背后有咱们撑着。
+N0_RFT_WhitingGravesRoof_CraneReturn_WHTNG_020	起重机，怀廷与格雷夫斯/N0_RFT_WhitingGravesRoof_CraneReturn	怀廷	Rats are all for one, one for all.	老鼠就是我为人人，人人为我。
+N0_RFT_WhitingGravesRoof_CraneReturn_GRAVE_030	起重机，怀廷与格雷夫斯/N0_RFT_WhitingGravesRoof_CraneReturn	格雷夫斯	Between the gun store and Gordon, we're 0 for 2. Shrike better hope he don't screw up again or the King'll cut off his tail.	枪店一次，戈登一次，咱们已经两战两败了。伯劳鸟最好祈祷别再搞砸，不然王会剁了他的尾巴。
+N0_RFT_WhitingGravesRoof_CranePosition_WHTNG_010	起重机，怀廷与格雷夫斯/N0_RFT_WhitingGravesRoof_CranePosition	怀廷	I don't like the sound of that.	这声音我听着不妙。
+N0_RFT_WhitingGravesRoof_CranePosition_GRAVE_020	起重机，怀廷与格雷夫斯/N0_RFT_WhitingGravesRoof_CranePosition	格雷夫斯	Get ready.	准备好。
+N0_RFT_WhitingGravesRoof_RoofTwoA_GRAVE_010	起重机，怀廷与格雷夫斯/N0_RFT_WhitingGravesRoof_RoofTwoA	格雷夫斯	Look alive, boys! The boss is 0-for-2 tonight. That ends now.	都精神点，弟兄们！老大今晚已经两战两败了。到此为止。
+N0_RFT_WhitingGravesRoof_RoofTwoA_WHTNG_020	起重机，怀廷与格雷夫斯/N0_RFT_WhitingGravesRoof_RoofTwoA	怀廷	Followin' Shrike's a dumb move, Bat.	敢跟踪伯劳鸟，你可真够蠢的，蝙蝠。
+N0_RFT_WhitingGravesRoof_RoofTwoB_GRAVE_010	起重机，怀廷与格雷夫斯/N0_RFT_WhitingGravesRoof_RoofTwoB	格雷夫斯	C'mon Bat. Join our side.	来吧，蝙蝠。加入我们这边。
+N0_RFT_WhitingGravesRoof_RoofTwoB_WHTNG_020	起重机，怀廷与格雷夫斯/N0_RFT_WhitingGravesRoof_RoofTwoB	怀廷	Cause one way or another, you ain't leavin'.	因为不管怎样，你都走不了。
+N0_RFT_CranePuzzle_ElectricFenceNudge_BATMN_010	起重机，怀廷与格雷夫斯/N0_RFT_CranePuzzle_ElectricFenceNudge	蝙蝠侠	An electrified fence.	通电围栏。
+N0_RFT_CranePuzzle_ElectricFenceNudge_BATMN_020	起重机，怀廷与格雷夫斯/N0_RFT_CranePuzzle_ElectricFenceNudge	蝙蝠侠	The electricity's controlled remotely.	电源是远程控制的。
+N0_RFT_CranePuzzle_ElectricFenceNudge_BATMN_030	起重机，怀廷与格雷夫斯/N0_RFT_CranePuzzle_ElectricFenceNudge	蝙蝠侠	I need to turn off the electricity to get past that fence.	我得切断电源，才能通过那道围栏。
+N0_RFT_CranePuzzle_ElectricFenceNudge_BATMN_040	起重机，怀廷与格雷夫斯/N0_RFT_CranePuzzle_ElectricFenceNudge	蝙蝠侠	Those Rats are guarding the breaker. I need to get up there and turn it off.	那些老鼠守着断路器。我得上去把它关掉。
+N0_RFT_CranePuzzle_AnotherLedge_BATMN_010	起重机，怀廷与格雷夫斯/N0_RFT_CranePuzzle_AnotherLedge	蝙蝠侠	Another ledge over there.	那边还有一处平台。
+N0_RFT_CranePuzzle_AnotherLedge_ALFRD_010	起重机，怀廷与格雷夫斯/N0_RFT_CranePuzzle_AnotherLedge	阿尔弗雷德	"They said Shrike was ""0 for 2."" What's number three?"	他们说伯劳鸟“两战两败”。那第三战是什么？
+N0_RFT_CranePuzzle_AnotherLedge_BATMN_020	起重机，怀廷与格雷夫斯/N0_RFT_CranePuzzle_AnotherLedge	蝙蝠侠	I'll investigate his sniper's nest.	我去调查他的狙击点。
+N0_RFT_CranePuzzle_ElectricityOffNudge_BATMN_010	起重机，怀廷与格雷夫斯/N0_RFT_CranePuzzle_ElectricityOffNudge	蝙蝠侠	The fence is still electrified.	围栏还通着电。
+N0_RFT_CranePuzzle_ElectricityOffNudge_BATMN_020	起重机，怀廷与格雷夫斯/N0_RFT_CranePuzzle_ElectricityOffNudge	蝙蝠侠	A breaker controls the power.	电源由断路器控制。
+N0_RFT_CranePuzzle_ElectricityOffNudge_BATMN_030	起重机，怀廷与格雷夫斯/N0_RFT_CranePuzzle_ElectricityOffNudge	蝙蝠侠	I need to investigate Shrike's sniper nest.	我得调查伯劳鸟的狙击点。
+N0_RFT_CranePuzzle_ElectricityOffNudge_BATMN_040	起重机，怀廷与格雷夫斯/N0_RFT_CranePuzzle_ElectricityOffNudge	蝙蝠侠	I can power down the fence with that breaker switch. Then, I'll investigate Shrike's sniper nest.	我可以用那个断路器开关切断围栏的电源。然后我就去调查伯劳鸟的狙击点。
+N0_RFT_CranePuzzle_Softlock_BATMN_010	起重机，怀廷与格雷夫斯/N0_RFT_CranePuzzle_Softlock	蝙蝠侠	Need to clear the rooftop of Rats before disabling power, otherwise it will draw too much attention	切断电源前，得先清除屋顶上的老鼠，否则会引起太多注意
+N0_RFT_CranePuzzle_Softlock_BATMN_020	起重机，怀廷与格雷夫斯/N0_RFT_CranePuzzle_Softlock	蝙蝠侠	Rooftop's clear. Now to disable the power.	屋顶清空了。现在切断电源。
+N0_RFT_CranePuzzle_SniperNestArrival_BATMN_010	狙击手的据点/N0_RFT_CranePuzzle_SniperNestArrival	蝙蝠侠	Shrike fired at Gordon from around here and then fled. If I search the area for evidence, I should be able to track his destination.	伯劳鸟就是在这附近向戈登开枪，然后逃走的。如果在这片区域搜寻证据，我应该能查出他去了哪里。
+N0_RFT_CranePuzzle_SniperNestArrival_BATMN_020	狙击手的据点/N0_RFT_CranePuzzle_SniperNestArrival	蝙蝠侠	Setting up a crime scene perimeter.	正在划定犯罪现场的范围。
+N0_RFT_CranePuzzle_SniperNestBurntPaper_BATMN_010	狙击手的据点/N0_RFT_CranePuzzle_SniperNestBurntPaper	蝙蝠侠	Shrike was burning paper with a butane lighter while he waited for his shot. Nervous habit.	伯劳鸟等待开枪时，用丁烷打火机烧纸。紧张时的习惯。
+N0_RFT_CranePuzzle_SniperNestBurntPaper_BATMN_020	狙击手的据点/N0_RFT_CranePuzzle_SniperNestBurntPaper	蝙蝠侠	And he left some fingerprints behind. They'll come in handy.	他还留下了几枚指纹。它们会派上用场的。
+N0_RFT_CranePuzzle_SniperNestBurntPaper_BATMN_030	狙击手的据点/N0_RFT_CranePuzzle_SniperNestBurntPaper	蝙蝠侠	"Alfred, I'm uploading prints. If ""Shrike"" has any priors, it should narrow our search."	阿尔弗雷德，我正在上传指纹。如果“伯劳鸟”有前科，就能缩小我们的搜索范围。
+N0_RFT_CranePuzzle_SniperNestBurntPaper_ALFRD_040	狙击手的据点/N0_RFT_CranePuzzle_SniperNestBurntPaper	阿尔弗雷德	Very good, sir.	好的，先生。
+N0_RFT_CranePuzzle_SniperNestBurntPaper_BATMN_050	狙击手的据点/N0_RFT_CranePuzzle_SniperNestBurntPaper	蝙蝠侠	There should be more evidence around.	周围应该还有更多证据。
+N0_RFT_CranePuzzle_SniperNestSpilledCleaner_BATMN_010	狙击手的据点/N0_RFT_CranePuzzle_SniperNestSpilledCleaner	蝙蝠侠	Heptane, acetone, and methanol. Gun cleaner.	庚烷，丙酮和甲醇。枪械清洁剂。
+N0_RFT_CranePuzzle_SniperNestSpilledCleaner_BATMN_020	狙击手的据点/N0_RFT_CranePuzzle_SniperNestSpilledCleaner	蝙蝠侠	Shrike would've been rushing to escape. Spatter analysis suggests he dropped an aerosol container.	伯劳鸟当时急着逃跑。飞溅痕迹表明，他掉了一罐喷雾剂。
+N0_RFT_CranePuzzle_SniperNestSpilledCleaner_BATMN_030	狙击手的据点/N0_RFT_CranePuzzle_SniperNestSpilledCleaner	蝙蝠侠	The gun cleaner combined with the butane from the paper Shrike was burning could be enough for me to perform a chemical trace, and track his location. Initiating.	枪械清洁剂加上伯劳鸟烧纸留下的丁烷，应该足够我进行化学追踪，查出他的位置。正在启动。
+N0_RFT_CranePuzzle_SniperNestChemTraceComplete_BATMN_010	狙击手的据点/N0_RFT_CranePuzzle_SniperNestChemTraceComplete	蝙蝠侠	Got him. Heading out now.	锁定他了。现在出发。
+N0_RFT_CranePuzzle_SniperNestNudge_BATMN_010	狙击手的据点/N0_RFT_CranePuzzle_SniperNestNudge	蝙蝠侠	I should search the area for evidence before I leave.	离开之前，我应该在这片区域搜寻证据。
+N0_RFT_CranePuzzle_SniperNestNudge_BATMN_020	狙击手的据点/N0_RFT_CranePuzzle_SniperNestNudge	蝙蝠侠	I don't have enough information. I should investigate the crime scene first.	我掌握的信息还不够。我应该先调查犯罪现场。
+N0_RFT_CranePuzzle_SniperNestNudge_BATMN_030	狙击手的据点/N0_RFT_CranePuzzle_SniperNestNudge	蝙蝠侠	I'll leave after I investigate the crime scene.	调查完犯罪现场我再离开。
+N0_RFT_CranePuzzle_SniperNestNudge_BATMN_040	狙击手的据点/N0_RFT_CranePuzzle_SniperNestNudge	蝙蝠侠	This crime scene is crucial to my investigation. I'll examine it before I go.	这个犯罪现场对我的调查至关重要。检查完我再走。
+N0_RFT_CranePuzzle_BulletCasing_BATMN_010	狙击手的据点/N0_RFT_CranePuzzle_BulletCasing	蝙蝠侠	7.62 millimeter. Faint trace of sulfur. The casing flew back when ejected. A straight line to Gordon.	7.62毫米口径。有微量硫黄痕迹。弹壳退出时向后飞。与戈登成一条直线。
+N0_RFT_CranePuzzle_Table_BATMN_010	狙击手的据点/N0_RFT_CranePuzzle_Table	蝙蝠侠	Turpentine...used as gun cleaner.	松节油……当枪械清洁剂用。
+N0_RFT_CranePuzzle_Findings_BATMN_010	狙击手的据点/N0_RFT_CranePuzzle_Findings	蝙蝠侠	Brand new bullets, but a substitute cleaning solvent.	子弹是全新的，清洁溶剂却是代用品。
+N0_RFT_CranePuzzle_Findings_BATMN_020	狙击手的据点/N0_RFT_CranePuzzle_Findings	蝙蝠侠	He made do with what he had. And he started fires around turpentine. Careless.	他只能有什么用什么。而且还在松节油旁边生火。太大意了。
+N0_RFT_CranePuzzle_Findings_BATMN_030	狙击手的据点/N0_RFT_CranePuzzle_Findings	蝙蝠侠	Sulfur and turpentine.	硫黄和松节油。
+N0_RFT_CranePuzzle_Findings_ALFRD_040	狙击手的据点/N0_RFT_CranePuzzle_Findings	阿尔弗雷德	So few smells stand out against the bouquet of a Gotham riot.	哥谭一闹暴乱，什么气味都有，能单独闻出来的可没几种。
+N0_RFT_CranePuzzle_Findings_BATMN_050	狙击手的据点/N0_RFT_CranePuzzle_Findings	蝙蝠侠	Setting the cowl to trace an aerosolized compound.	正在设定头罩，追踪雾化的化合物。
+N0_RFT_CranePuzzle_TrackingShrike_BATMN_010	狙击手的据点/N0_RFT_CranePuzzle_TrackingShrike	蝙蝠侠	Shrike fled into the elevator.	伯劳鸟逃进了电梯。
+N0_APT_BeaconHotel_Context_ALFRD_010	酒店内部/N0_APT_BeaconHotel_Context	阿尔弗雷德	Sir, a profile on Boone Carver, AKA Shrike.	先生，这是布恩·卡佛的资料，也就是伯劳鸟。
+N0_APT_BeaconHotel_Context_BATMN_020	酒店内部/N0_APT_BeaconHotel_Context	蝙蝠侠	What's his story.	说说他的来历。
+N0_APT_BeaconHotel_Context_ALFRD_030	酒店内部/N0_APT_BeaconHotel_Context	阿尔弗雷德	Shuffled around a number of youth crisis centers before they were all shut down due to budgetary constraints.	他辗转待过好几家青少年危机中心，直到它们因为经费不足全部关闭。
+N0_APT_BeaconHotel_Context_ALFRD_040	酒店内部/N0_APT_BeaconHotel_Context	阿尔弗雷德	Paroled from Blackgate two weeks ago, moved in with another youth home rejectee.	两周前从黑门监狱假释，和另一名被少年之家赶出来的人住在一起。
+N0_APT_BeaconHotel_Context_BATMN_050	酒店内部/N0_APT_BeaconHotel_Context	蝙蝠侠	Rats stick together.	老鼠总是抱团。
+N0_APT_BeaconHotel_Context_ALFRD_060	酒店内部/N0_APT_BeaconHotel_Context	阿尔弗雷德	"Wayward youth aside, Shrike only became ""Shrike"" after Blackgate radicalized him."	撇开迷途少年的事不谈，伯劳鸟是在黑门监狱里变得激进之后，才成了“伯劳鸟”的。
+N0_APT_BeaconHotel_Context_ALFRD_070	酒店内部/N0_APT_BeaconHotel_Context	阿尔弗雷德	Seems he's passing the Rat King's influence on to his young friend.	看来他正把鼠王的影响传给他那位年轻的朋友。
+N0_APT_BeaconHotel_FamilyEavesDrop_BWOMN_010	酒店内部/N0_APT_BeaconHotel_FamilyEavesDrop	酒店住客	You sure know how to pick a place to squat, John. First a mob showdown, now the staging ground of a riot.	你可真会挑地方蹭住，约翰。先是黑帮火并，现在又成了暴乱的大本营。
+N0_APT_BeaconHotel_FamilyEavesDrop_KASMN_020	酒店内部/N0_APT_BeaconHotel_FamilyEavesDrop	狱警考斯曼	I can't read the future, Sandra. How was I supposed to know this was gonna happen.	我又不能预知未来，桑德拉。我哪知道会出这种事。
+N0_APT_BeaconHotel_FamilyEavesDrop_BWOMN_030	酒店内部/N0_APT_BeaconHotel_FamilyEavesDrop	酒店住客	This is Gotham. That's how. *sigh* We gotta get out of this city.	这里是哥谭。就凭这个你也该知道。（叹气）咱们得离开这座城市。
+N0_APT_BeaconHotel_Crossword_WARIG_010	酒店内部/N0_APT_BeaconHotel_Crossword	狱警韦林	The Rats are ruinin' this neighborhood, hell, the whole city.	老鼠把这片街区毁了，不，是把整座城市都毁了。
+N0_APT_BeaconHotel_Crossword_WARIG_020	酒店内部/N0_APT_BeaconHotel_Crossword	狱警韦林	At least I ain't gettin' swarmed by 'em again.	至少我没再被他们围上。
+N0_APT_BeaconHotel_Crossword_WARIG_030	酒店内部/N0_APT_BeaconHotel_Crossword	狱警韦林	"Hmm. ""An eight-letter word for feast..."""	嗯。“盛宴的另一种说法，八个字母……”
+N0_APT_BeaconHotel_Crossword_WARIG_040	酒店内部/N0_APT_BeaconHotel_Crossword	狱警韦林	On second thought, never mind.	算了，当我没说。
+N0_APT_BeaconHotel_RatTalkA_SCARL_010	酒店内部/N0_APT_BeaconHotel_RatTalkA	斯卡拉蒂	Bank of Gotham was a blast. Never seen more cash than I could carry before.	哥谭银行那一票真过瘾。我从没见过多到拿不完的现金。
+N0_APT_BeaconHotel_RatTalkA_BASIL_020	酒店内部/N0_APT_BeaconHotel_RatTalkA	巴西利科	Money's a distraction from our work in His name.	钱只会让我们分心，忘了我们以他之名要做的事。
+N0_APT_BeaconHotel_RatTalkA_BASIL_030	酒店内部/N0_APT_BeaconHotel_RatTalkA	巴西利科	And the chain that imprisons you, brother.	也是囚禁你的锁链，兄弟。
+N0_APT_BeaconHotel_RatTalkA_SCARL_040	酒店内部/N0_APT_BeaconHotel_RatTalkA	斯卡拉蒂	Pretty sure Blackgate's gonna imprison me.	我敢肯定，囚禁我的会是黑门监狱。
+N0_APT_BeaconHotel_RatTalkA_BASIL_050	酒店内部/N0_APT_BeaconHotel_RatTalkA	巴西利科	And that's where you'll truly be free.	而你会在那里获得真正的自由。
+N0_APT_BeaconHotel_RatTalkB_SBAST_010	酒店内部/N0_APT_BeaconHotel_RatTalkB	塞巴斯蒂安	How'd you become a Rat?	你是怎么成为老鼠的？
+N0_APT_BeaconHotel_RatTalkB_TELEM_020	酒店内部/N0_APT_BeaconHotel_RatTalkB	泰勒曼	A year in Blackgate. Felt like I'd found my people, you know? This is class warfare, my man. You?	在黑门监狱蹲了一年。我感觉就像找到了自己人，你懂吧？这是阶级斗争，哥们。你呢？
+N0_APT_BeaconHotel_RatTalkB_SBAST_030	酒店内部/N0_APT_BeaconHotel_RatTalkB	塞巴斯蒂安	Curated newsfeed, read some books. Same vibe, really.	挑着刷刷新闻推送，读了几本书。其实感觉差不多。
+N0_APT_BeaconHotel_RatTalkC_BULRD_010	酒店内部/N0_APT_BeaconHotel_RatTalkC	布拉德	The Rat King really took my art to new levels.	鼠王真的让我的艺术更上一层楼。
+N0_APT_BeaconHotel_RatTalkC_MONTE_020	酒店内部/N0_APT_BeaconHotel_RatTalkC	蒙特威尔第	"Tagging walls with ""Batman's a fascist?"" You did that before. Exclusively."	在墙上喷“蝙蝠侠是法西斯”？你以前就这么干。而且只干这个。
+N0_APT_BeaconHotel_RatTalkC_BULRD_030	酒店内部/N0_APT_BeaconHotel_RatTalkC	布拉德	Yeah, but now I really feel it.	是啊，但现在我是真心这么觉得。
+N0_APT_BeaconHotel_AtDoor_BATMN_010	酒店内部/N0_APT_BeaconHotel_AtDoor	蝙蝠侠	The aerosolized compound leads here.	雾化的化合物通向这里。
+N0_APT_BeaconHotel_DoubleDoorLock_BATMN_010	酒店内部/N0_APT_BeaconHotel_DoubleDoorLock	蝙蝠侠	The trail doesn't lead here.	痕迹不通向这里。
+N0_APT_BeaconHotel_DoubleDoorLock_BATMN_020	酒店内部/N0_APT_BeaconHotel_DoubleDoorLock	蝙蝠侠	The chemical trace leads deeper into Beacon, not outside.	化学痕迹通往灯塔酒店深处，不是外面。
+N0_APT_BeaconHotel_DoubleDoorLock_BATMN_030	酒店内部/N0_APT_BeaconHotel_DoubleDoorLock	蝙蝠侠	My investigation is inside Beacon.	我要调查的地方在灯塔酒店里面。
+N0_APT_MeetBarbara_BabsAttacks_BATMN_040	酒店内部/N0_APT_MeetBarbara_BabsAttacks	蝙蝠侠	Barbara, what the hell are you doing?	芭芭拉，你到底在干什么？
+N0_APT_MeetBarbara_BabsAttacks_BARBA_050	酒店内部/N0_APT_MeetBarbara_BabsAttacks	芭芭拉·戈登	I thought you were Shrike!	我以为你是伯劳鸟！
+N0_APT_MeetBarbara_BabsAttacks_BARBA_055	酒店内部/N0_APT_MeetBarbara_BabsAttacks	芭芭拉·戈登	*sigh* We must've just missed him.	（叹气）我们肯定刚好错过他。
+N0_APT_MeetBarbara_BabsAttacks_BATMN_060	酒店内部/N0_APT_MeetBarbara_BabsAttacks	蝙蝠侠	No, I mean, what the hell are you doing here?	不是，我是问，你到底来这里干什么？
+N0_APT_MeetBarbara_BabsAttacks_BARBA_070	酒店内部/N0_APT_MeetBarbara_BabsAttacks	芭芭拉·戈登	Like I was trying to tell you earlier, I'm the one who called in the anonymous tip about this guy!	我之前就想告诉你，打匿名电话举报这家伙的人就是我！
+N0_APT_MeetBarbara_BabsAttacks_BATMN_080	酒店内部/N0_APT_MeetBarbara_BabsAttacks	蝙蝠侠	Go home.	回家去。
+N0_APT_MeetBarbara_BabsAttacks_BATMN_085	酒店内部/N0_APT_MeetBarbara_BabsAttacks	蝙蝠侠	Shrike is armed, and your dad would not—	伯劳鸟有枪，而且你爸爸不会——
+N0_APT_MeetBarbara_BabsAttacks_BARBA_090	酒店内部/N0_APT_MeetBarbara_BabsAttacks	芭芭拉·戈登	My dad only knows about this lead because of me.	我爸爸能知道这条线索，全是因为我。
+N0_APT_MeetBarbara_BabsAttacks_BARBA_100	酒店内部/N0_APT_MeetBarbara_BabsAttacks	芭芭拉·戈登	Something big's going down tonight.	今晚要出大事。
+N0_APT_MeetBarbara_BabsAttacks_BARBA_110	酒店内部/N0_APT_MeetBarbara_BabsAttacks	芭芭拉·戈登	Bigger than these riots, which by the way, I had to fight my way through to get here.	比这些暴乱还大的事，顺便说一句，我可是从暴乱里一路打过来的。
+N0_APT_MeetBarbara_BabsAttacks_BARBA_120	酒店内部/N0_APT_MeetBarbara_BabsAttacks	芭芭拉·戈登	Not to mention sneaking past three police barricades, scaling a fence...	更别说还溜过了三道警察路障，翻了一道围栏……
+N0_APT_MeetBarbara_BabsAttacks_BARBA_123	酒店内部/N0_APT_MeetBarbara_BabsAttacks	芭芭拉·戈登	And crossing the Perdition Bridge while it was on fire...	还跨过了着火的沉沦桥……
+N0_APT_MeetBarbara_BabsAttacks_BARBA_125	酒店内部/N0_APT_MeetBarbara_BabsAttacks	芭芭拉·戈登	All to catch the one guy who can lead us straight to the Rat King tonight!	就为了今晚抓住唯一能带我们直接找到鼠王的人！
+N0_APT_MeetBarbara_BabsAttacks_BARBA_130	酒店内部/N0_APT_MeetBarbara_BabsAttacks	芭芭拉·戈登	And you tell me to go home?	你却叫我回家？
+N0_APT_MeetBarbara_BabsAttacks_BATMN_140	酒店内部/N0_APT_MeetBarbara_BabsAttacks	蝙蝠侠	Yes.	没错。
+N0_APT_MeetBarbara_BabsAttacks_BARBA_150	酒店内部/N0_APT_MeetBarbara_BabsAttacks	芭芭拉·戈登	Unreal.	真是难以置信。
+N0_APT_MeetBarbara_BabsAttacks_BATMN_160	酒店内部/N0_APT_MeetBarbara_BabsAttacks	蝙蝠侠	I work alone, Barbara.	我单独行动，芭芭拉。
+N0_APT_MeetBarbara_BabsAttacks_BARBA_170	酒店内部/N0_APT_MeetBarbara_BabsAttacks	芭芭拉·戈登	Fine!	行啊！
+N0_APT_MeetBarbara_Blocked_BARBA_010	酒店内部/N0_APT_MeetBarbara_Blocked	芭芭拉·戈登	Um... Move.	呃……让开。
+N0_APT_MeetBarbara_Blocked_BARBA_020	酒店内部/N0_APT_MeetBarbara_Blocked	芭芭拉·戈登	Step aside please!	请让一让！
+N0_APT_MeetBarbara_Blocked_BARBA_030	酒店内部/N0_APT_MeetBarbara_Blocked	芭芭拉·戈登	You make a better wall than you do a door.	你当墙可比当门合适多了。
+N0_APT_MeetBarbara_Blocked_BARBA_040	酒店内部/N0_APT_MeetBarbara_Blocked	芭芭拉·戈登	You want me to leave, so move.	你要我走，那就让开。
+N0_APT_MeetBarbara_Blocked_BARBA_050	酒店内部/N0_APT_MeetBarbara_Blocked	芭芭拉·戈登	You're in my way.	你挡着我的路了。
+N0_APT_MeetBarbara_Blocked_BARBA_060	酒店内部/N0_APT_MeetBarbara_Blocked	芭芭拉·戈登	Uh... You're kind of in the way.	呃……你有点挡路。
+N0_APT_MeetBarbara_Blocked_BARBA_070	酒店内部/N0_APT_MeetBarbara_Blocked	芭芭拉·戈登	Um... I can't leave if you stand there.	嗯……你站在那，我走不了。
+N0_APT_MeetBarbara_Blocked_BARBA_080	酒店内部/N0_APT_MeetBarbara_Blocked	芭芭拉·戈登	You just gonna stand there?	你就打算一直站在那？
+N0_APT_MeetBarbara_Blocked_BARBA_090	酒店内部/N0_APT_MeetBarbara_Blocked	芭芭拉·戈登	OK, I'll just stand here all night with you and let Gotham perish.	好啊，那我就在这陪你站一整晚，让哥谭完蛋算了。
+N0_APT_MeetBarbara_Blocked_BARBA_100	酒店内部/N0_APT_MeetBarbara_Blocked	芭芭拉·戈登	The blood of an entire city is on your hands, Batman.	整座城市的血都沾在你手上，蝙蝠侠。
+N0_APT_MeetBarbara_BabsExits_BARBA_010	酒店内部/N0_APT_MeetBarbara_BabsExits	芭芭拉·戈登	Thanks for the tip, Barbara.	谢谢你的线报，芭芭拉。
+N0_APT_MeetBarbara_BabsExits_BARBA_015	酒店内部/N0_APT_MeetBarbara_BabsExits	芭芭拉·戈登	Couldn't have done it without you.	没有你我可办不到。
+N0_APT_MeetBarbara_BabsExits_BARBA_020	酒店内部/N0_APT_MeetBarbara_BabsExits	芭芭拉·戈登	By the way, I'm keeping this crowbar.	对了，这根撬棍归我了。
+N0_APT_MeetBarbara_BabsExits_BATMN_030	酒店内部/N0_APT_MeetBarbara_BabsExits	蝙蝠侠	Don't care.	随便你。
+N0_APT_MeetBarbara_BabsExits_BARBA_040	酒店内部/N0_APT_MeetBarbara_BabsExits	芭芭拉·戈登	Fine!	行！
+N0_APT_MeetBarbara_BabsExits_BARBA_045	酒店内部/N0_APT_MeetBarbara_BabsExits	芭芭拉·戈登	You know what, actually...	你知道吗，其实……

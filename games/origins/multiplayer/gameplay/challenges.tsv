@@ -1,0 +1,39 @@
+id	scene	speaker	en	zh
+online/GFxUI/Leaderboard/LeaderboardFetch	GFxUI/Leaderboard		Retrieving Leaderboard Results.	正在获取排行榜结果。
+online/GFxUI/Leaderboard/LeaderboardFetchError	GFxUI/Leaderboard		Failed to retrieve Leaderboard Results.	获取排行榜结果失败。
+online/GFxUI/Leaderboard/LeaderboardNotOnline	GFxUI/Leaderboard		You need to be signed into Xbox LIVE to access the leaderboards.	需要登录Xbox LIVE才能查看排行榜。
+online/SDGFxUI/Lobby/AccountLevel	SDGFxUI/Lobby		OVERALL LEVEL	总等级
+online/SDGFxUI/Lobby/BaneGang	SDGFxUI/Lobby		BANE GANG	贝恩帮
+online/SDGFxUI/Lobby/BaneLevel	SDGFxUI/Lobby		BANE LEVEL	贝恩等级
+online/SDGFxUI/Lobby/Consumable	SDGFxUI/Lobby		CONSUMABLE	消耗品
+online/SDGFxUI/Lobby/ExitLobbyMsg	SDGFxUI/Lobby		Are you sure you wish to exit the lobby and return to the Multiplayer Menu?	确定要离开大厅，返回多人游戏菜单吗？
+online/SDGFxUI/Lobby/ExitLobbyTitle	SDGFxUI/Lobby		LOBBY EXIT	离开大厅
+online/SDGFxUI/Lobby/GameMode	SDGFxUI/Lobby		GAMEMODE:	游戏模式：
+online/SDGFxUI/Lobby/GDGIBeTheBatman	SDGFxUI/Lobby		BE THE BATMAN	成为蝙蝠侠
+online/SDGFxUI/Lobby/GDGIBeTheVillain	SDGFxUI/Lobby		BE THE VILLAIN	成为反派
+online/SDGFxUI/Lobby/GDGIGangland	SDGFxUI/Lobby		Inv Pred Online	隐形猎手在线
+online/SDGFxUI/Lobby/GDGIHunterHunted	SDGFxUI/Lobby		HUNTER, HUNTED	猎人与猎物
+online/SDGFxUI/Lobby/InUse	SDGFxUI/Lobby		IN USE	使用中
+online/SDGFxUI/Lobby/Invite	SDGFxUI/Lobby		INVITE	邀请
+online/SDGFxUI/Lobby/JokerGang	SDGFxUI/Lobby		JOKER GANG	小丑帮
+online/SDGFxUI/Lobby/JokerLevel	SDGFxUI/Lobby		JOKER LEVEL	小丑等级
+online/SDGFxUI/Lobby/Levels	SDGFxUI/Lobby		LEVELS	等级
+online/SDGFxUI/Lobby/Loadout	SDGFxUI/Lobby		LOADOUT	配装
+online/SDGFxUI/Lobby/MapInfo	SDGFxUI/Lobby		MAP INFO	地图信息
+online/SDGFxUI/Lobby/MapName	SDGFxUI/Lobby		MAP NAME	地图名称
+online/SDGFxUI/Lobby/MapVote	SDGFxUI/Lobby		MAP VOTE	地图投票
+online/SDGFxUI/Lobby/MissingConsumableDesc	SDGFxUI/Lobby		MISSING CONSUMABLE DESCRIPTION	缺少消耗品说明
+online/SDGFxUI/Lobby/MissingConsumableTitle	SDGFxUI/Lobby		MISSING	缺失
+online/SDGFxUI/Lobby/Name	SDGFxUI/Lobby		NAME	名称
+online/SDGFxUI/Lobby/NamePC	SDGFxUI/Lobby		NAME	名称
+online/SDGFxUI/Lobby/NamePS3	SDGFxUI/Lobby		Online ID	在线ID
+online/SDGFxUI/Lobby/NameXbox	SDGFxUI/Lobby		Gamertag	玩家代号
+online/SDGFxUI/Lobby/NextMap	SDGFxUI/Lobby		NEXT MAP	下一张地图
+online/SDGFxUI/Lobby/NoConsumableSelcted	SDGFxUI/Lobby		No consumable selected.	未选择消耗品。
+online/SDGFxUI/Lobby/NoConsumableSelctedTitle	SDGFxUI/Lobby		NO ITEM	没有物品
+online/SDGFxUI/Lobby/PlayerLoadout	SDGFxUI/Lobby		Loadout:	配装：
+online/SDGFxUI/Lobby/ReadyUp	SDGFxUI/Lobby		Ready Up	准备就绪
+online/SDGFxUI/Lobby/StateMapVote	SDGFxUI/Lobby		MAP VOTE COUNTDOWN	地图投票倒计时
+online/SDGFxUI/Lobby/StateMatchStart	SDGFxUI/Lobby		COUNTDOWN TO START	开始倒计时
+online/SDGFxUI/Lobby/StateWaitingForPlayer	SDGFxUI/Lobby		WAITING FOR PLAYERS	正在等待玩家
+online/SDGFxUI/Lobby/WaitingForPlayer	SDGFxUI/Lobby		Waiting for player	正在等待玩家

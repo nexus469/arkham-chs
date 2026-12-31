@@ -1,0 +1,60 @@
+id	scene	speaker	en	zh
+DIALOGUE_KINKS_CALIBRATION_SITTING_ALTS_01	校准头显/CALIBRATION_SITTING_ALTS_01	蝙蝠电脑	Please position yourself naturally and ensure your headset is within the target area	请保持自然的姿势，确保头显位于目标区域内。
+DIALOGUE_KINKS_CALIBRATION_SITTING_ALTS_04	校准头显/CALIBRATION_SITTING_ALTS_04	蝙蝠电脑	To calibrate your utility belt position please sit or stand naturally and hold the motion controllers at belt level	要校准万能腰带的位置，请自然地坐着或站着，将体感控制器拿到腰带的高度。
+DIALOGUE_KINKS_CALIBRATION_SITTING_ALTS_05	校准头显/CALIBRATION_SITTING_ALTS_05	蝙蝠电脑	Please position yourself on the Batsymbol.	请移动到蝙蝠标志上。
+DIALOGUE_KINKS_CALIBRATION_SITTING_ALTS_06	校准头显/CALIBRATION_SITTING_ALTS_06	蝙蝠电脑	Warning. Please position yourself as close as possible to the Batsymbol.	警告。请尽量靠近蝙蝠标志。
+DIALOGUE_KINKS_CALIBRATION_TURNAROUND_01	校准头显/CALIBRATION_TURNAROUND_01	蝙蝠电脑	During seated play you can turn 180 degrees at any time by using the controller.	坐着游玩时，您可以随时用控制器转身180度。
+DIALOGUE_KINKS_CALIBRATION_TURNAROUND_02	校准头显/CALIBRATION_TURNAROUND_02	蝙蝠电脑	Viewing behind player position. Return to viewing forwards by using the controller.	您现在面朝后方。要转回前方，请使用控制器。
+DIALOGUE_KINKS_CALIBRATION_TURNAROUND_03	校准头显/CALIBRATION_TURNAROUND_03	蝙蝠电脑	Viewing behind player position. Return to viewing forwards by using the motion controller.	您现在面朝后方。要转回前方，请使用体感控制器。
+DIALOGUE_KINKS_CALIBRATION_TURNAROUND_04	校准头显/CALIBRATION_TURNAROUND_04	蝙蝠电脑	Viewing behind player position. Return to viewing forwards by pressing the down button.	您现在面朝后方。要转回前方，请按向下键。
+DIALOGUE_KINKS_CALIBRATION_TURNAROUND_05	校准头显/CALIBRATION_TURNAROUND_05	蝙蝠电脑	Viewing behind player position. Return to viewing forwards by pressing the down button on the controller.	您现在面朝后方。要转回前方，请按控制器上的向下键。
+DIALOGUE_KINKS_CALIBRATION_TURNAROUND_06	校准头显/CALIBRATION_TURNAROUND_06	蝙蝠电脑	Viewing behind player position. Return to viewing forwards by using the touch controller.	您现在面朝后方。要转回前方，请使用Touch控制器。
+DIALOGUE_KINKS_CALIBRATION_TURNAROUND_07	校准头显/CALIBRATION_TURNAROUND_07	蝙蝠电脑	Viewing behind player position. Return to viewing forwards by pressing the thumb stick.	您现在面朝后方。要转回前方，请按下摇杆。
+DIALOGUE_KINKS_CALIBRATION_TURNAROUND_08	校准头显/CALIBRATION_TURNAROUND_08	蝙蝠电脑	Viewing behind player position. Return to viewing forwards by pressing the lower section of the trackpad.	您现在面朝后方。要转回前方，请按触控板的下半部分。
+DIALOGUE_KINKS_CALIBRATION_01	校准头显/CALIBRATION_01	蝙蝠电脑	Welcome to Wayne-Tech virtual reality calibration	欢迎使用韦恩科技虚拟现实校准程序。
+DIALOGUE_KINKS_CALIBRATION_02	校准头显/CALIBRATION_02	蝙蝠电脑	Please stand on the Batsymbol	请站到蝙蝠标志上。
+DIALOGUE_KINKS_CALIBRATION_03	校准头显/CALIBRATION_03	蝙蝠电脑	Ensure you are in full view of the camera	请确保摄像头能完整看到您。
+DIALOGUE_KINKS_CALIBRATION_04	校准头显/CALIBRATION_04	蝙蝠电脑	Press the Move button to continue	按Move键继续。
+DIALOGUE_KINKS_CALIBRATION_05	校准头显/CALIBRATION_05	蝙蝠电脑	Warning. Please stand as close as possible to the Batsymbol	警告。请尽量靠近蝙蝠标志站立。
+DIALOGUE_KINKS_CALIBRATION_05b	校准头显/CALIBRATION_05b	蝙蝠电脑	Please stand naturally and position your headset within the target area	请自然站立，让头显位于目标区域内。
+DIALOGUE_KINKS_CALIBRATION_05c	校准头显/CALIBRATION_05c	蝙蝠电脑	Press the Move button to continue	按Move键继续。
+DIALOGUE_KINKS_CALIBRATION_05c_altA	校准头显/CALIBRATION_05c_altA	蝙蝠电脑	Press X or A to continue	按X键或A键继续。
+DIALOGUE_KINKS_CALIBRATION_05c_altB	校准头显/CALIBRATION_05c_altB	蝙蝠电脑	Press the Trackpad to continue	按触控板继续。
+DIALOGUE_KINKS_CALIBRATION_05c_altC	校准头显/CALIBRATION_05c_altC	蝙蝠电脑	Press X to continue	按X键继续。
+DIALOGUE_KINKS_CALIBRATION_05c_altD	校准头显/CALIBRATION_05c_altD	蝙蝠电脑	Press A to continue	按A键继续。
+DIALOGUE_KINKS_CALIBRATION_05d	校准头显/CALIBRATION_05d	蝙蝠电脑	Warning. Please position your headset within the target area.	警告。请将头显移入目标区域。
+DIALOGUE_KINKS_CALIBRATION_05d_alt	校准头显/CALIBRATION_05d_alt	蝙蝠电脑	Warning. Headset not inside target area	警告。头显不在目标区域内。
+DIALOGUE_KINKS_CALIBRATION_05d_alt_B	校准头显/CALIBRATION_05d_alt_B	蝙蝠电脑	Warning. Head Mounted Display not inside tracking area.	警告。头显不在追踪区域内。
+DIALOGUE_KINKS_CALIBRATION_05d_alt_C	校准头显/CALIBRATION_05d_alt_C	蝙蝠电脑	Warning. HMD not inside tracking area.	警告。头显不在追踪区域内。
+DIALOGUE_KINKS_CALIBRATION_05e	校准头显/CALIBRATION_05e	蝙蝠电脑	Please position motion controllers within the target areas	请将体感控制器放在目标区域内。
+DIALOGUE_KINKS_CALIBRATION_05f	校准头显/CALIBRATION_05f	蝙蝠电脑	Press the Move button to continue	按Move键继续。
+DIALOGUE_KINKS_CALIBRATION_05g	校准头显/CALIBRATION_05g	蝙蝠电脑	Warning. Please position motion controllers within the target areas	警告。请将体感控制器放在目标区域内。
+DIALOGUE_KINKS_CALIBRATION_06	校准头显/CALIBRATION_06	蝙蝠电脑	Calibrating	正在校准。
+DIALOGUE_KINKS_CALIBRATION_07	校准头显/CALIBRATION_07	蝙蝠电脑	To calibrate your utility belt height please stand with the controllers at your belt level	要校准万能腰带的高度，请站好，将控制器拿到腰带的高度。
+DIALOGUE_KINKS_CALIBRATION_08	校准头显/CALIBRATION_08	蝙蝠电脑	Press the Move button to continue	按Move键继续。
+DIALOGUE_KINKS_CALIBRATION_08b	校准头显/CALIBRATION_08b	蝙蝠电脑	Hints can be accessed at any time during gameplay	游戏过程中可随时查看提示。
+DIALOGUE_KINKS_CALIBRATION_08c	校准头显/CALIBRATION_08c	蝙蝠电脑	Press the Move button to continue	按Move键继续。
+DIALOGUE_KINKS_CALIBRATION_09	校准头显/CALIBRATION_09	蝙蝠电脑	Calibration complete.	校准完成。
+DIALOGUE_KINKS_CALIBRATION_10	校准头显/CALIBRATION_10	蝙蝠电脑	Remove headset and adjust camera if necessary.	如有必要，请取下头显，调整摄像头。
+DIALOGUE_KINKS_CALIBRATION_11	校准头显/CALIBRATION_11	蝙蝠电脑	To ensure the best Arkham VR experience, we recommend you play while standing. Please select your preference.	为获得最佳的《阿卡姆VR》体验，建议您站着游玩。请选择您偏好的方式。
+DIALOGUE_KINKS_CALIBRATION_12	校准头显/CALIBRATION_12	蝙蝠电脑	Press the down button to turn around	按向下键转身。
+DIALOGUE_KINKS_CALIBRATION_13	校准头显/CALIBRATION_13	蝙蝠电脑	Recalibrate at any time by holding the OPTIONS button for 2 seconds.	按住OPTIONS键2秒，可随时重新校准。
+DIALOGUE_KINKS_CALIBRATION_14	校准头显/CALIBRATION_14	蝙蝠电脑	Recalibrate at any time by holding the START button for 2 seconds.	按住START键2秒，可随时重新校准。
+DIALOGUE_KINKS_CALIBRATION_15	校准头显/CALIBRATION_15	蝙蝠电脑	To ensure the best Arkham VR experience, we recommend you play with the motion controllers. Please turn on the motion controllers now.	为获得最佳的《阿卡姆VR》体验，建议您使用体感控制器游玩。请现在打开体感控制器。
+DIALOGUE_KINKS_CALIBRATION_16	校准头显/CALIBRATION_16	蝙蝠电脑	Press X to skip.	按X键跳过。
+DIALOGUE_KINKS_CALIBRATION_17	校准头显/CALIBRATION_17	蝙蝠电脑	Remove headset and adjust PlayStation®Camera if necessary.	如有必要，请取下头显，调整PlayStation®Camera。
+DIALOGUE_KINKS_CALIBRATION_17b	校准头显/CALIBRATION_17b	蝙蝠电脑	Remove Head Mounted Display and verify the VR sensors if necessary.	如有必要，请取下头显，检查VR传感器。
+DIALOGUE_KINKS_CALIBRATION_17c	校准头显/CALIBRATION_17c	蝙蝠电脑	Remove HMD and verify the VR sensors if necessary.	如有必要，请取下头显，检查VR传感器。
+DIALOGUE_KINKS_CALIBRATION_18	校准头显/CALIBRATION_18	蝙蝠电脑	During seated play you can turn 180 degrees at any time by pressing the down button.	坐着游玩时，您可以随时按向下键转身180度。
+DIALOGUE_KINKS_CALIBRATION_19	校准头显/CALIBRATION_19	蝙蝠电脑	During seated play you can turn 180 degrees at any time by using the motion controller.	坐着游玩时，您可以随时用体感控制器转身180度。
+DIALOGUE_KINKS_CALIBRATION_20	校准头显/CALIBRATION_20	蝙蝠电脑	During seated play you can turn 180 degrees at any time by pressing the lower section of the Trackpad.	坐着游玩时，您可以随时转身180度，方法是按触控板的下半部分。
+DIALOGUE_KINKS_CALIBRATION_21	校准头显/CALIBRATION_21	蝙蝠电脑	During seated play you can turn 180 degrees at any time by pressing the Thumb Stick.	坐着游玩时，您可以随时按下摇杆转身180度。
+DIALOGUE_KINKS_CALIBRATION_22	校准头显/CALIBRATION_22	蝙蝠电脑	Recalibrate at any time by holding the Y or B button for 2 seconds.	按住Y键或B键2秒，可随时重新校准。
+DIALOGUE_KINKS_CALIBRATION_23	校准头显/CALIBRATION_23	蝙蝠电脑	Recalibrate at any time by holding the Y and B buttons for 2 seconds.	按住Y键和B键2秒，可随时重新校准。
+DIALOGUE_KINKS_CALIBRATION_24	校准头显/CALIBRATION_24	蝙蝠电脑	Recalibrate at any time by holding the MENU button for 2 seconds.	按住MENU键2秒，可随时重新校准。
+DIALOGUE_KINKS_CALIBRATION_25	校准头显/CALIBRATION_25	蝙蝠电脑	Press the A or X button to continue	按A键或X键继续。
+DIALOGUE_KINKS_CALIBRATION_26	校准头显/CALIBRATION_26	蝙蝠电脑	Press the A and X buttons to continue	同时按A键和X键继续。
+DIALOGUE_KINKS_CALIBRATION_27	校准头显/CALIBRATION_27	蝙蝠电脑	Press the Trackpad to continue.	按触控板继续。
+DIALOGUE_KINKS_CALIBRATION_28	校准头显/CALIBRATION_28	蝙蝠电脑	Press the upper section of the Trackpad.	请按触控板的上半部分。
+DIALOGUE_KINKS_CALIBRATION_29	校准头显/CALIBRATION_29	蝙蝠电脑	Press X to continue.	按X键继续。
+DIALOGUE_KINKS_CALIBRATION_30	校准头显/CALIBRATION_30	蝙蝠电脑	Recalibrate at any time by selecting calibration from the pause menu.	从暂停菜单选择“校准”，可随时重新校准。

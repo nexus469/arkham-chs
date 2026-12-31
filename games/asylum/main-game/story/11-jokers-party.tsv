@@ -1,0 +1,116 @@
+id	scene	speaker	en	zh
+Overworld_A2_CH7_PartyOn_01	Overworld_A2/PartyOn	小丑	Batman! I know it's been a long, hard night, but good news. The party is about to start!	蝙蝠侠！我知道，这一夜又长又难熬，不过有好消息。派对就要开始了！
+Overworld_A2_CH7_PartyOn_02	Overworld_A2/PartyOn	小丑	We've got something for everyone! Music, dancing, chemicals that create monsters. You don't want to miss it.	我们应有尽有，人人满意！音乐、舞蹈，还有能造出怪物的药剂。你可不想错过。
+Overworld_A2_CH7_PartyOn_03	Overworld_A2/PartyOn	小丑	So get your ass over to the Cell Block, or you'll miss your final surprise.	所以，赶紧滚到牢房区来，不然你就要错过最后的惊喜了。
+Overworld_A1_CH7_Bouncer_01	Overworld_A1/Bouncer	手下5	Guest list only!	凭名单入场！
+Overworld_A1_CH7_Bouncer_02	Overworld_A1/Bouncer	手下5	If your name's not on the list, you ain't going in.	名单上没有你的名字，就别想进去。
+Overworld_A1_CH7_Bouncer_03	Overworld_A1/Bouncer	手下5	Let's see. A, no, that's not right. B...	我看看。A，不，不对。B……
+Overworld_A1_CH7_Bouncer_04	Overworld_A1/Bouncer	手下5	B... Bane...	B……贝恩……
+Overworld_A1_CH7_Bouncer_05	Overworld_A1/Bouncer	手下5	Ah! Here it is, Batman.	啊！在这儿，蝙蝠侠。
+Overworld_A1_CH7_Bouncer_06	Overworld_A1/Bouncer	手下5	Hey! Looks like you're the guest of honor.	嘿！看来你就是贵宾啊。
+Overworld_A1_CH7_Bouncer_07	Overworld_A1/Bouncer	手下5	Give him a big welcome, guys!	大伙儿，热烈欢迎他！
+Cutscene/CH7_703/01	过场 703_JokersThrone	小丑	Why didn't you stop Batman?	你怎么没拦住蝙蝠侠？
+Cutscene/CH7_703/02	过场 703_JokersThrone	疤脸	Me? It was your plan, you goofy clown!	我？那是你的主意，你这傻小丑！
+Cutscene/CH7_703/03	过场 703_JokersThrone	小丑	Ahh, I'm sending you back to the Ventriloquist where you belong!	啊，我要把你送回腹语师那儿去，那才是你该待的地方！
+Cutscene/CH7_703/04	过场 703_JokersThrone	小丑	You had to spoil everything, didn't you? Beating up Bane, feeding Scarecrow to Croc, slapping around Harley--my hobby, by the way--and ruining all my lovely Venom plants.	你非得把什么都毁了，是吧？痛打贝恩，把稻草人喂了杀手鳄，扇哈莉耳光，顺便说一句，那可是我的爱好，还毁了我那么多可爱的毒液植物。
+Cutscene/CH7_703/05	过场 703_JokersThrone	蝙蝠侠	It's over, Joker.	结束了，小丑。
+Cutscene/CH7_703/06	过场 703_JokersThrone	小丑	Over? Why, my dear delusional Dark Knight, it hasn't even begun!	结束？哎呀，我亲爱的、满脑子妄想的黑暗骑士，这才刚刚开始呢！
+Cutscene/CH7_704/01	过场 704_JokerTransform	小丑	Nicely done, Bats. You deserve a prize!	干得漂亮，蝙蝠仔。该给你发个奖品！
+Cutscene/CH7_704/02	过场 704_JokerTransform	小丑	Your old pal, Commissioner Gordon.	你的老伙计，戈登局长。
+Cutscene/CH7_704/05	过场 704_JokerTransform	小丑	Say, he looks all run-down. Let's pep him up!	哎呀，他看着一点精神都没有。咱们给他提提神！
+Cutscene/CH7_704/06	过场 704_JokerTransform		No!	不！
+Cutscene/CH7_704/07	过场 704_JokerTransform	小丑	Batman!	蝙蝠侠！
+Cutscene/CH7_704/08	过场 704_JokerTransform		Get away...	离我远点……
+Cutscene/CH7_704/09	过场 704_JokerTransform	小丑	Ooh, here we go!	哦，来了来了！
+Cutscene/CH7_704/10	过场 704_JokerTransform	小丑	We're going to have some fun now, kiddies!	现在好玩的要开始了，孩子们！
+Cutscene/CH7_704/12	过场 704_JokerTransform	小丑	You're trying to resist the change! That's not fair.	你想抵抗变异！这可不公平。
+Cutscene/CH7_704/13	过场 704_JokerTransform	小丑	Come on! Give in!	来吧！别撑了！
+Cutscene/CH7_704/14	过场 704_JokerTransform	小丑	So, you wanna play hardball, Bats? Do ya? Your call!	哟，你要跟我来硬的吗，蝙蝠仔？是不是？随你！
+Cutscene/CH7_704/15	过场 704_JokerTransform	小丑	Tickle, tickle!	挠痒痒，挠痒痒！
+Cutscene/CH7_704/16	过场 704_JokerTransform	小丑	Stop!	住手！
+Cutscene/CH7_704/17	过场 704_JokerTransform	小丑	Ow! You're ruining my big night! Months of planning down the crapper!	哎哟！你毁了我的大好夜晚！几个月的心血全冲进马桶了！
+Cutscene/CH7_704/18	过场 704_JokerTransform	小丑	I just wanted to bring down your grim façade and for once let you see the world as I see it, giggling in a corner and bleeding. But you've denied me even that.	我只想扯下你那张阴沉的面具，让你哪怕有一次，用我的眼睛看看这个世界，缩在角落里，一边流血，一边咯咯地笑。可你连这个都不肯给我。
+Cutscene/CH7_704/19	过场 704_JokerTransform	小丑	I have nothing to live for!	我活着还有什么意思！
+Cutscene/CH7_705/01	过场 705_BreakingNews	新闻主播	Arkham Asylum remains under lockdown, its staff at the mercy of the rampaging inmates. Just ten minutes ago, we received this taped message.	阿卡姆疯人院仍处于封锁状态，院内员工的性命掌握在横冲直撞的囚犯手中。就在十分钟前，我们收到了这段录像。
+Cutscene/CH7_705/02	过场 705_BreakingNews	小丑	Greetings, Gotham, Joker here. Arkham is mine. Soon I'll unleash madness untold onto the streets of Gotham. But first, direct your eyes to the rooftops and witness the final destruction of your dear Dark Knight!	你好，哥谭，我是小丑。阿卡姆是我的了。我马上就要把说不尽的疯狂放到哥谭的街上去。不过，首先，请大家抬头看屋顶，亲眼见证你们亲爱的黑暗骑士是怎么完蛋的！
+Cutscene/CH7_705/03	过场 705_BreakingNews	杰克·莱德	We've been circling the tower since...	我们一直绕着塔楼盘旋，自从……
+Cutscene/CH7_705/04	过场 705_BreakingNews	杰克·莱德	Wait! There! Joker is making his move!	等等！那边！小丑出手了！
+Cutscene/CH7_705/05	过场 705_BreakingNews	小丑	Showtime, Batman!	好戏开场了，蝙蝠侠！
+Cutscene/CH7_705/06	过场 705_BreakingNews	小丑	Let's give the rubes something to talk about!	咱们给这些乡巴佬一点谈资吧！
+Cutscene/CH7_705/07	过场 705_BreakingNews	小丑	Two freaks in a fight to the death!	两个怪胎，决一死战！
+Cutscene/CH7_705/08	过场 705_BreakingNews	小丑	And for one night only, please welcome our special guest referee.	而且仅此一晚，请大家欢迎我们的特邀裁判。
+Cutscene/CH7_705/09	过场 705_BreakingNews	小丑	So... come on! Change! Get crazy! It's the only way to beat me!	好了……来吧！变身吧！疯起来吧！只有这样才能打败我！
+Cutscene/CH7_705/10	过场 705_BreakingNews	小丑	You know you want to!	你明明想的！
+Cutscene/CH7_705/11	过场 705_BreakingNews	蝙蝠侠	Never.	休想。
+Cutscene/CH7_705/12	过场 705_BreakingNews	小丑	You wasted the antidote on yourself?	你把解药浪费在自己身上？
+Cutscene/CH7_705/13	过场 705_BreakingNews	小丑	Now that's funny!	这才叫好笑！
+Cutscene/CH7_705/14	过场 705_BreakingNews	小丑	Hysterical! But you still spoiled my fun! And for that, I'll paint Arkham with your blood.	笑死我了！不过，你还是扫了我的兴！就冲这个，我要用你的血，把阿卡姆刷个遍。
+Cutscene/CH7_708/01	过场 707_JokerDefeat	小丑	I can take it. I can take anything you throw at me, Bats.	我受得了。你有什么招数，我都受得了，蝙蝠仔。
+Cutscene/CH7_708/02	过场 707_JokerDefeat	小丑	You can't beat me. I'm actually going to win.	你打不赢我。我真的要赢了。
+Cutscene/CH7_708/03	过场 707_JokerDefeat	小丑	Ready for the next round?	准备好下一回合了吗？
+Cutscene/CH7_708/04	过场 707_JokerDefeat	蝙蝠侠	Always.	随时奉陪。
+Cutscene/CH7_708/05	过场 707_JokerDefeat	小丑	What?	什么？
+Cutscene/CH7_708/06	过场 707_JokerDefeat	蝙蝠侠	I'll never let you win!	我绝不会让你赢！
+Cutscene/CH7_708/07	过场 707_JokerDefeat	蝙蝠侠	Never!	休想！
+Cutscene/CH7_709/01	过场 709_Ending	神谕	Dad! Thank God. I was so worried!	爸爸！谢天谢地。我担心死了！
+Cutscene/CH7_709/02	过场 709_Ending	詹姆斯·戈登	I'm fine, Barbara. The GCPD finally has control of the asylum.	我没事，芭芭拉。GCPD总算控制了疯人院。
+Cutscene/CH7_709/03	过场 709_Ending	詹姆斯·戈登	Doctors are treating the injured, but it looks like it will take some time.	医生正在救治伤员，不过看样子，还得花些时间。
+Cutscene/CH7_709/04	过场 709_Ending	詹姆斯·戈登	All super criminals are back in custody.	所有超级罪犯都重新关起来了。
+Cutscene/CH7_709/15	过场 709_Ending	詹姆斯·戈登	Quite a mess in there.	里头一片狼藉。
+Cutscene/CH7_709/05	过场 709_Ending	詹姆斯·戈登	And the Venom-enhanced inmates are returning to normal.	那些被毒液强化过的囚犯，也在慢慢恢复正常。
+Cutscene/CH7_709/06	过场 709_Ending	詹姆斯·戈登	Though for some, the process can be quite painful.	不过对有些人来说，这个过程相当痛苦。
+Cutscene/CH7_709/08	过场 709_Ending	神谕	And Dad, how are you doing?	爸爸，那你呢？
+Cutscene/CH7_709/09	过场 709_Ending	詹姆斯·戈登	I'll survive. See you tonight, Barbara.	我死不了。今晚见，芭芭拉。
+Cutscene/CH7_709/10	过场 709_Ending	詹姆斯·戈登	Shame about your car. Can I give you a ride?	你的车真可惜。要我送你一程吗？
+Cutscene/CH7_709/11	过场 709_Ending	蝙蝠侠	Thanks, Jim, but I have one on the way.	谢谢，吉姆，接我的已经在路上了。
+Cutscene/CH7_709/12	过场 709_Ending	詹姆斯·戈登	Get some rest. You deserve it.	好好休息。你应得的。
+Cutscene/CH7_709/13	过场 709_Ending	警用电台	All units, all units, the Second National Bank was just robbed by Harvey Dent, AKA Two-Face. Two officers down, the suspect is fleeing in their patrol car.	所有单位，所有单位，第二国家银行刚刚遭哈维·丹特，也就是双面人抢劫。两名警员倒下，嫌犯正驾驶他们的巡逻车逃跑。
+Cutscene/CH7_709/14	过场 709_Ending	蝙蝠侠	Stay safe, Jim!	注意安全，吉姆！
+Cells_B2_CH7_CF_JG_intro_01	Cells_B2/CF_JG_intro	泥面人	Why did the Warden take off so quick?	院长怎么走得那么急？
+Cells_B2_CH7_CF_JG_intro_02	Cells_B2/CF_JG_intro	泥面人	I thought you told him to stay put.	我还以为你叫他待着别动呢。
+Venom_J_Attack_idles_02	Venom_J/Attack_idles	小丑	Look out!	小心！
+Venom_J_Attack_idles_02-2	Venom_J/Attack_idles	小丑	Here it comes!	来喽！
+Venom_J_Attack_idles_02-3	Venom_J/Attack_idles	小丑	Mind your head, Bats!	小心脑袋，蝙蝠仔！
+Venom_J_Attack_idles_03	Venom_J/Attack_idles	小丑	Oh, did that hurt? GOOD!	哦，疼不疼啊？太好了！
+Venom_J_Attack_idles_03-2	Venom_J/Attack_idles	小丑	That looks like it hurt, Bats.	看着好疼啊，蝙蝠仔。
+Venom_J_Attack_idles_03-3	Venom_J/Attack_idles	小丑	Oww, that's gotta hurt!	哎哟，那一下准疼！
+Venom_J_Attack_idles_04	Venom_J/Attack_idles	小丑	Hey, where you going?	嘿，你去哪儿？
+Venom_J_Attack_idles_beserk1	Venom_J/Attack_idles_beserk1	小丑	You ready for this, Bats?	你准备好了吗，蝙蝠仔？
+Venom_J_Attack_idles_beserk2	Venom_J/Attack_idles_beserk2	小丑	It won't kill you to smile, Bats.	你笑一笑又不会死，蝙蝠仔。
+Venom_J_Attack_idles_beserk3	Venom_J/Attack_idles_beserk3	小丑	I'll rip you apart for all of Gotham to see!	我要把你撕碎，让全哥谭都看见！
+Venom_J_Attack_idles_beserk4	Venom_J/Attack_idles_beserk4	小丑	You'll lose. And everyone will see.	你会输的。所有人都会看见。
+Venom_J_Attack_idles_beserk5	Venom_J/Attack_idles_beserk5	小丑	Think you can beat me? Don't make me laugh!	你以为你打得过我？别逗我笑了！
+Venom_J_Events_01	Venom_J/Events	小丑	Hey! Get off!	嘿！放开！
+Venom_J_Events_01-2	Venom_J/Events	小丑	Oww, get off me!	哎哟，放开我！
+Venom_J_Events_01-3	Venom_J/Events	小丑	Oww, what are you doing?	哎哟，你干什么？
+FinalFight_COPTER_01	FinalFight/COPTER	小丑	Hey, is that Jack Ryder's chopper I see?	嘿，那不是杰克·莱德的直升机吗？
+FinalFight_COPTER_02	FinalFight/COPTER	小丑	Hello! You in the copter! Are you getting my good side? You better!	喂！直升机里的那位！你拍到我好看的一面了吗？你最好拍到！
+FinalFight_COPTER_03	FinalFight/COPTER	小丑	Jack Ryder! Can you hear me? I've got a message for all my adoring fans in Gotham.	杰克·莱德！你听得见吗？我有话要对哥谭所有爱慕我的粉丝说。
+FinalFight_COPTER_04	FinalFight/COPTER	小丑	Ooooh! More helicopters. How exciting!	哦哦！又来直升机了。真刺激！
+FinalFight_COPTER_05	FinalFight/COPTER	小丑	I love the smell of burning newscasters in the morning.	我就爱在早晨闻到新闻主播烧焦的味道。
+FinalFight_COPTER_06	FinalFight/COPTER	小丑	More news copters? For little old me? I'm flattered.	又是新闻直升机？为了区区在下？我真是受宠若惊。
+FinalFight_COPTER_07	FinalFight/COPTER	小丑	I'll give you something for the morning news, Gotham!	我来给你们一条早间新闻吧，哥谭！
+FinalFight_GOTHAM_01	FinalFight/GOTHAM	小丑	People of Gotham! Enjoy your evening. It will be your last.	哥谭的市民们！好好享受今晚吧。这是你们的最后一晚。
+FinalFight_GOTHAM_02	FinalFight/GOTHAM	小丑	When I am done here, I will march on Gotham, flanked by an army of brutal monsters. Sounds like fun, doesn't it?	等我收拾完这儿，我就带上一支凶残的怪物大军，进军哥谭。听着就好玩，对吧？
+FinalFight_GOTHAM_03	FinalFight/GOTHAM	小丑	Tonight Batman will fall. I will drag his corpse through the streets and paint the city red with his blood.	今晚，蝙蝠侠就要倒下。我要拖着他的尸体游街，用他的血把全城涂红。
+FinalFight_GOTHAM_04	FinalFight/GOTHAM	小丑	Batman has left the building. It's a shame, I know, but don't worry. You should run. I'm coming for you next.	蝙蝠侠已经退场了。我知道，真可惜，不过别担心。你们该跑了。下一个就轮到你们。
+FinalFight_INJUREDSTUCK_01	FinalFight/INJUREDSTUCK	小丑	When I get out of this, I'm going to rip your freaking head off!	等我挣脱出来，我要把你那颗破脑袋拧下来！
+FinalFight_INJUREDSTUCK_02	FinalFight/INJUREDSTUCK	小丑	You'll die for this, Bats!	你会为此送命的，蝙蝠仔！
+FinalFight_PULLFACE_01	FinalFight/PULLFACE	小丑	Get off me.	放开我。
+FinalFight_PULLFACE_02	FinalFight/PULLFACE	小丑	What are you doing?	你干什么？
+FinalFight_PULLFACE_03	FinalFight/PULLFACE	小丑	This won't stop me!	这可拦不住我！
+FinalFight_RINGOUT_01	FinalFight/RINGOUT	小丑	Excuse me, Bats.	失陪一下，蝙蝠仔。
+FinalFight_RINGOUT_02	FinalFight/RINGOUT	小丑	Time out, Bats. My people need me!	暂停一下，蝙蝠仔。我的子民需要我！
+FinalFight_RINGOUT_03	FinalFight/RINGOUT	小丑	Back in a second, Bats.	马上回来，蝙蝠仔。
+FinalFight_RINGOUT_04	FinalFight/RINGOUT	小丑	I need to speak to my people, Bats.	我得跟我的子民讲几句话，蝙蝠仔。
+FinalFight_RoundStart_01	FinalFight/RoundStart	小丑	Let's get ready to tango.	准备跳探戈吧。
+FinalFight_RoundStart_02	FinalFight/RoundStart	小丑	Gimme your best shot, Bats.	有什么本事尽管使出来，蝙蝠仔。
+FinalFight_RoundStart_03	FinalFight/RoundStart	小丑	Bring it on.	放马过来。
+FinalFight_ShockGordon_01	FinalFight/ShockGordon	小丑	So, Mr. Referee, how was that round for you? What? Speak up!	那么，裁判先生，你觉得这一回合怎么样？什么？大点声！
+FinalFight_ShockGordon_02	FinalFight/ShockGordon	小丑	I think that was my round, don't you, old man?	我看这一回合是我赢了，你说呢，老头？
+FinalFight_ShockGordon_03	FinalFight/ShockGordon	小丑	I think it's a unanimous decision, I am the greatest! Don't you agree, Commissioner?	我看是一致通过，我是最棒的！你不同意吗，局长？
+FinalFight_THUGS_01	FinalFight/THUGS	小丑	In you come, boys. I've softened him up for you.	进来吧，弟兄们。我已经替你们把他打软了。
+FinalFight_THUGS_02	FinalFight/THUGS	小丑	Give him a kicking for me, boys. I'm bored of him.	替我踢他几脚，弟兄们。我跟他玩腻了。
+FinalFight_THUGS_03	FinalFight/THUGS	小丑	Come in, boys. Knock him about a bit. I've got a city to address.	进来，弟兄们。揍他几下。我还得对全城讲话呢。
+FinalFight_THUGS_04	FinalFight/THUGS	小丑	In you come, boys. Tear him a new one for me.	进来吧，弟兄们。替我把他撕烂。
+FinalFight_THUGS_05	FinalFight/THUGS	小丑	You bore me, Bats. Take care of him, boys.	你真让我觉得无聊，蝙蝠仔。收拾他，弟兄们。

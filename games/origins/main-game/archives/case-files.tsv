@@ -1,0 +1,637 @@
+id	scene	speaker	en	zh
+FORENSICS/CrimeScenes/CaseStatus	FORENSICS/CrimeScenes		Case Status:	案件状态：
+FORENSICS/CrimeScenes/Open	FORENSICS/CrimeScenes		Investigate	调查
+FORENSICS/CrimeScenes/ApprehendSuspect	FORENSICS/CrimeScenes		Apprehend Suspect	抓捕嫌犯
+FORENSICS/CrimeScenes/Closed	FORENSICS/CrimeScenes		Closed	已结案
+FORENSICS/CrimeScenes/CaseType	FORENSICS/CrimeScenes		Case Type:	案件类型：
+FORENSICS/CrimeScenes/Victim	FORENSICS/CrimeScenes		Victim:	受害者：
+FORENSICS/CrimeScenes/MaleVictim	FORENSICS/CrimeScenes		Male Victim:	男性受害者：
+FORENSICS/CrimeScenes/FemaleVictim	FORENSICS/CrimeScenes		Female Victim:	女性受害者：
+FORENSICS/CrimeScenes/VictimID1	FORENSICS/CrimeScenes		Victim 01:	受害者01：
+FORENSICS/CrimeScenes/VictimID2	FORENSICS/CrimeScenes		Victim 02:	受害者02：
+FORENSICS/CrimeScenes/Suspect	FORENSICS/CrimeScenes		Suspect:	嫌犯：
+FORENSICS/CrimeScenes/CauseOfDeath	FORENSICS/CrimeScenes		Cause of Death:	死因：
+FORENSICS/CrimeScenes/Note	FORENSICS/CrimeScenes		Note:	备注：
+FORENSICS/CrimeScenes/Unknown	FORENSICS/CrimeScenes		Unknown	未知
+FORENSICS/CrimeScenes/None	FORENSICS/CrimeScenes		None	无
+FORENSICS/CrimeScenes/GCPDDatabaseOffLine	FORENSICS/CrimeScenes		GCPD DATABASE: OFFLINE	GCPD数据库：离线
+FORENSICS/CrimeScenes/GCPDDatabaseOnLine	FORENSICS/CrimeScenes		GCPD DATABASE: ONLINE	GCPD数据库：在线
+FORENSICS/CrimeScenes/ReportTitle	FORENSICS/CrimeScenes		REPORT SUMMARY:	报告摘要：
+FORENSICS/CrimeScenes/HeaderCrimeName	FORENSICS/CrimeScenes		Casefile	案件档案
+FORENSICS/CrimeScenes/HeaderStatus	FORENSICS/CrimeScenes		Status	状态
+FORENSICS/CrimeScenes/HeaderLocation	FORENSICS/CrimeScenes		Location	位置
+FORENSICS/CrimeScenes/CSITabHeader	FORENSICS/CrimeScenes		Casefile Report	案件报告
+FORENSICS/CrimeScenes/CS1VictimName	FORENSICS/CrimeScenes		Owen Grant - Journalist	欧文·格兰特 - 记者
+FORENSICS/CrimeScenes/CS1CauseOfDeath	FORENSICS/CrimeScenes		Gunshot through the chest	胸部中枪
+FORENSICS/CrimeScenes/CS1SuspectName	FORENSICS/CrimeScenes		Chucky Berks - Counterfeiter	查基·伯克斯 - 造假钞者
+FORENSICS/CrimeScenes/CS1Crime	FORENSICS/CrimeScenes		Murder	谋杀
+FORENSICS/CrimeScenes/CS1Note	FORENSICS/CrimeScenes		Camera has evidence to convict suspect.	相机里有能给嫌犯定罪的证据。
+FORENSICS/CrimeScenes/CS2SuspectName	FORENSICS/CrimeScenes		Andrew Carter	安德鲁·卡特
+FORENSICS/CrimeScenes/CS2CauseOfDeath	FORENSICS/CrimeScenes		Massive blunt force trauma	严重钝器伤
+FORENSICS/CrimeScenes/CS2Crime	FORENSICS/CrimeScenes		Murder	谋杀
+FORENSICS/CrimeScenes/CS2Note	FORENSICS/CrimeScenes		Suspect uses venom injector.	嫌犯使用毒液注射器。
+FORENSICS/CrimeScenes/CS3VictimName	FORENSICS/CrimeScenes		Nate Ramo - SWAT	内特·拉莫 - 特警
+FORENSICS/CrimeScenes/CS3SuspectName	FORENSICS/CrimeScenes		John DeMarco - SWAT	约翰·德马科 - 特警
+FORENSICS/CrimeScenes/CS3CauseOfDeath	FORENSICS/CrimeScenes		Physical Trauma from vehicle impact	车辆撞击造成的外伤
+FORENSICS/CrimeScenes/CS3Crime	FORENSICS/CrimeScenes		Murder	谋杀
+FORENSICS/CrimeScenes/CS3Note	FORENSICS/CrimeScenes		Impact occurred at high speed.	撞击时车速很快。
+FORENSICS/CrimeScenes/CS4VictimName	FORENSICS/CrimeScenes		Alex Cane – Arms Dealer	亚历克斯·凯恩 - 军火贩子
+FORENSICS/CrimeScenes/CS4SuspectName	FORENSICS/CrimeScenes		Qing Lu	卢青
+FORENSICS/CrimeScenes/CS4CauseOfDeath	FORENSICS/CrimeScenes		Gunshot wound to the heart	心脏中枪
+FORENSICS/CrimeScenes/CS4Crime	FORENSICS/CrimeScenes		Murder	谋杀
+FORENSICS/CrimeScenes/CS4Note	FORENSICS/CrimeScenes		Suspect is a skilled acrobat.	嫌犯身手敏捷。
+FORENSICS/CrimeScenes/CS5VictimName	FORENSICS/CrimeScenes		Bryan Murphy - Banker	布莱恩·墨菲 - 银行职员
+FORENSICS/CrimeScenes/CS5SuspectName	FORENSICS/CrimeScenes		Robert Hanes – Con Artist	罗伯特·黑恩斯 - 骗子
+FORENSICS/CrimeScenes/CS5CauseOfDeath	FORENSICS/CrimeScenes		Impact from fall	坠落撞击
+FORENSICS/CrimeScenes/CS5Crime	FORENSICS/CrimeScenes		Murder	谋杀
+FORENSICS/CrimeScenes/CS5Note	FORENSICS/CrimeScenes		Victim worked at Gotham Merchants Bank.	受害者在哥谭商业银行工作。
+FORENSICS/CrimeScenes/CS6MaleVictimName	FORENSICS/CrimeScenes		Horace Riley	霍勒斯·莱利
+FORENSICS/CrimeScenes/CS6FemaleVictimName	FORENSICS/CrimeScenes		Clarissa Rodriguez	克拉丽莎·罗德里格斯
+FORENSICS/CrimeScenes/CS6SuspectName	FORENSICS/CrimeScenes		Ian Chase	伊恩·蔡斯
+FORENSICS/CrimeScenes/CS6CauseOfDeath	FORENSICS/CrimeScenes		Shot with the same automatic pistol	被同一把自动手枪打死
+FORENSICS/CrimeScenes/CS6Crime	FORENSICS/CrimeScenes		Double Homicide	双重凶杀
+FORENSICS/CrimeScenes/CS7VictimName	FORENSICS/CrimeScenes		David Shannon - Technician	大卫·香农 - 技术员
+FORENSICS/CrimeScenes/CS7SuspectName	FORENSICS/CrimeScenes		John F. Baker - Criminal	约翰·F·贝克 - 罪犯
+FORENSICS/CrimeScenes/CS7CauseOfDeath	FORENSICS/CrimeScenes		Physical Trauma	外伤
+FORENSICS/CrimeScenes/CS7Crime	FORENSICS/CrimeScenes		Manslaughter	过失杀人
+FORENSICS/CrimeScenes/CS7Note	FORENSICS/CrimeScenes		Suspect found dead. Likely cover-up.	发现嫌犯已死亡。很可能是灭口。
+FORENSICS/CrimeScenes/CS8VictimID1	FORENSICS/CrimeScenes		GCPD SWAT - Pilot	GCPD特警 - 驾驶员
+FORENSICS/CrimeScenes/CS8VictimID2	FORENSICS/CrimeScenes		GCPD SWAT - Sniper	GCPD特警 - 狙击手
+FORENSICS/CrimeScenes/CS8CauseOfDeath	FORENSICS/CrimeScenes		Shot by .50 caliber rifle	被.50口径步枪打死
+FORENSICS/CrimeScenes/CS8SuspectID	FORENSICS/CrimeScenes		Deadshot	死亡射手
+FORENSICS/CrimeScenes/CS8Crime	FORENSICS/CrimeScenes		Murder	谋杀
+FORENSICS/CrimeScenes/CS8Note	FORENSICS/CrimeScenes		Bullet follows a ricochet trajectory.	子弹沿跳弹轨迹飞行。
+FORENSICS/CrimeScenes/CS9VictimID1	FORENSICS/CrimeScenes		Unknown Male	身份不明的男性
+FORENSICS/CrimeScenes/CS9VictimID2	FORENSICS/CrimeScenes		Tiffany Ambrose - Confidante	蒂芙妮·安布罗斯 - 密友
+FORENSICS/CrimeScenes/CS9CauseOfDeath	FORENSICS/CrimeScenes		Shot with the same revolver	被同一把左轮手枪打死
+FORENSICS/CrimeScenes/CS9SuspectID	FORENSICS/CrimeScenes		The Joker	小丑
+FORENSICS/CrimeScenes/CS9Crime	FORENSICS/CrimeScenes		Double Homicide	双重凶杀
+FORENSICS/CrimeScenes/CS9Note	FORENSICS/CrimeScenes		Suspect seems psychotic.	嫌犯似乎有精神病。
+GFxUI/Billboard/BloodSplatter	GFxUI/Billboard		DNA EVIDENCE	DNA证据
+GFxUI/Billboard/FemaleVictim	GFxUI/Billboard		FEMALE VICTIM ID	女性受害者身份
+GFxUI/Billboard/MaleVictim	GFxUI/Billboard		MALE VICTIM ID	男性受害者身份
+GFxUI/Billboard/Phone	GFxUI/Billboard		TRACKING PHONE TEXT MESSAGES	追踪手机短信
+GFxUI/Billboard/Prints	GFxUI/Billboard		FINGERPRINT ANALYSIS	指纹分析
+GFxUI/Billboard/Fabric	GFxUI/Billboard		TRACE EVIDENCE	微量物证
+GFxUI/Billboard/ShoeStreak	GFxUI/Billboard		TRACE EVIDENCE	微量物证
+GFxUI/Billboard/BurnedArea	GFxUI/Billboard		TRACE EVIDENCE	微量物证
+GFxUI/Billboard/Suspect1	GFxUI/Billboard		SUSPECT #1 ID	1号嫌犯身份
+GFxUI/Billboard/Suspect2	GFxUI/Billboard		SUSPECT #2 ID	2号嫌犯身份
+GFxUI/Billboard/Molotov	GFxUI/Billboard		MOLOTOV COCKTAIL	燃烧瓶
+GFxUI/Billboard/ROMANBloodSpatter	GFxUI/Billboard		DNA EVIDENCE	DNA证据
+GFxUI/Billboard/decoyFingerPrint	GFxUI/Billboard		FINGERPRINT ANALYSIS	指纹分析
+GFxUI/DBCrimeReportCSI/CaseFilesSolved	GFxUI/DBCrimeReportCSI		CASEFILES SOLVED	已侦破的案件
+GFxUI/DBCrimeReportCSI/CRIMEREPORT	GFxUI/DBCrimeReportCSI		CASEFILE REPORT	案件报告
+GFxUI/DBCrimeReportCSI/GCPDPROFILE	GFxUI/DBCrimeReportCSI		GCPD PROFILE	GCPD档案
+GFxUI/DBCrimeReportCSI/GCPDREPORT	GFxUI/DBCrimeReportCSI		GCPD REPORT	GCPD报告
+GFxUI/DBCrimeReportCSI/OverallProgress	GFxUI/DBCrimeReportCSI		PROGRESS	进度
+GFxUI/OngoingInvestigation/Previous	GFxUI/OngoingInvestigation		Previous	上一个
+GFxUI/OngoingInvestigation/Next	GFxUI/OngoingInvestigation		Next	下一个
+GFxUI/OngoingInvestigation/OngoingInvestigationUnlocked	GFxUI/OngoingInvestigation		STORY SYNOPSIS UNLOCKED	剧情梗概已解锁
+GFxUI/OngoingInvestigation/OverallProgress	GFxUI/OngoingInvestigation		PROGRESS	进度
+GFxUI/BillboardData/Evidence1Title	GFxUI/BillboardData		DNA Evidence	DNA证据
+GFxUI/BillboardData/Evidence1SubTitle	GFxUI/BillboardData		Impact Pattern	撞击形态
+GFxUI/BillboardData/Evidence1RowTitle1	GFxUI/BillboardData		Analysis:	分析：
+GFxUI/BillboardData/Evidence1RowData1	GFxUI/BillboardData		Victim killed by impact	受害者死于撞击
+GFxUI/BillboardData/Evidence1RowTitle2	GFxUI/BillboardData		Cause of Death:	死因：
+GFxUI/BillboardData/Evidence1RowData2	GFxUI/BillboardData		Broken Neck	颈骨折断
+GFxUI/BillboardData/Evidence1RowTitle3	GFxUI/BillboardData		Speed of Impact:	撞击速度：
+GFxUI/BillboardData/Evidence1RowData3	GFxUI/BillboardData		79 km/h	79公里/小时
+GFxUI/BillboardData/Evidence1RowTitle4	GFxUI/BillboardData		Victim Weight:	受害者体重：
+GFxUI/BillboardData/Evidence1RowData4	GFxUI/BillboardData		75 kg	75公斤
+GFxUI/BillboardData/Evidence1RowTitle5	GFxUI/BillboardData		Angle of Impact:	撞击角度：
+GFxUI/BillboardData/Evidence1RowData5	GFxUI/BillboardData		34 degrees	34度
+GFxUI/BillboardData/Evidence1RowTitle6	GFxUI/BillboardData		Impact Radius:	撞击半径：
+GFxUI/BillboardData/Evidence1RowData6	GFxUI/BillboardData		56cm	56厘米
+GFxUI/BillboardData/Evidence2Title	GFxUI/BillboardData		Trace Evidence	微量物证
+GFxUI/BillboardData/Evidence2SubTitle	GFxUI/BillboardData		Impact Pattern	撞击形态
+GFxUI/BillboardData/Evidence2RowTitle1	GFxUI/BillboardData		Analysis:	分析：
+GFxUI/BillboardData/Evidence2RowData1	GFxUI/BillboardData		Impact severed helicopter tail	撞击切断了直升机尾部
+GFxUI/BillboardData/Evidence2RowTitle2	GFxUI/BillboardData		Impact Force:	冲击力：
+GFxUI/BillboardData/Evidence2RowData2	GFxUI/BillboardData		1168 Newton	1168牛顿
+GFxUI/BillboardData/Evidence2RowTitle3	GFxUI/BillboardData		Speed of Impact:	撞击速度：
+GFxUI/BillboardData/Evidence2RowData3	GFxUI/BillboardData		42 km/h	42公里/小时
+GFxUI/BillboardData/Evidence2RowTitle4	GFxUI/BillboardData		Tensile Strength:	抗拉强度：
+GFxUI/BillboardData/Evidence2RowData4	GFxUI/BillboardData		248 MPa	248兆帕
+GFxUI/BillboardData/Evidence2RowTitle5	GFxUI/BillboardData		Angle of Impact:	撞击角度：
+GFxUI/BillboardData/Evidence2RowData5	GFxUI/BillboardData		14 degrees	14度
+GFxUI/BillboardData/Evidence2RowTitle6	GFxUI/BillboardData		Impact Radius:	撞击半径：
+GFxUI/BillboardData/Evidence2RowData6	GFxUI/BillboardData		23cm	23厘米
+GFxUI/BillboardData/Evidence3Title	GFxUI/BillboardData		Bullet Impact	弹着点
+GFxUI/BillboardData/Evidence3SubTitle	GFxUI/BillboardData		Trajectory Analysis	弹道分析
+GFxUI/BillboardData/Evidence3RowTitle1	GFxUI/BillboardData		Analysis:	分析：
+GFxUI/BillboardData/Evidence3RowData1	GFxUI/BillboardData		Bullet impact disabled tail rotor	子弹击中，使尾桨失灵
+GFxUI/BillboardData/Evidence3RowTitle2	GFxUI/BillboardData		Projectile Caliber:	弹丸口径：
+GFxUI/BillboardData/Evidence3RowData2	GFxUI/BillboardData		12.7 mm (.50)	12.7毫米（.50）
+GFxUI/BillboardData/Evidence3RowTitle3	GFxUI/BillboardData		Impact Energy:	冲击能量：
+GFxUI/BillboardData/Evidence3RowData3	GFxUI/BillboardData		2802 ft-lb	2802英尺磅
+GFxUI/BillboardData/Evidence3RowTitle4	GFxUI/BillboardData		Breach Diameter:	破口直径：
+GFxUI/BillboardData/Evidence3RowData4	GFxUI/BillboardData		56mm	56毫米
+GFxUI/BillboardData/Evidence3RowTitle5	GFxUI/BillboardData		Angle of Impact:	撞击角度：
+GFxUI/BillboardData/Evidence3RowData5	GFxUI/BillboardData		19 degrees	19度
+GFxUI/BillboardData/Evidence4Title	GFxUI/BillboardData		DNA Evidence	DNA证据
+GFxUI/BillboardData/Evidence4SubTitle	GFxUI/BillboardData		Impact Pattern	撞击形态
+GFxUI/BillboardData/Evidence4RowTitle1	GFxUI/BillboardData		Analysis:	分析：
+GFxUI/BillboardData/Evidence4RowData1	GFxUI/BillboardData		Bullet impact from behind	子弹从背后射入
+GFxUI/BillboardData/Evidence4RowTitle2	GFxUI/BillboardData		Bullet Caliber:	子弹口径：
+GFxUI/BillboardData/Evidence4RowData2	GFxUI/BillboardData		12.7 mm (.50)	12.7毫米（.50）
+GFxUI/BillboardData/Evidence4RowTitle3	GFxUI/BillboardData		Impact Energy:	冲击能量：
+GFxUI/BillboardData/Evidence4RowData3	GFxUI/BillboardData		2802 ft-lb	2802英尺磅
+GFxUI/BillboardData/Evidence4RowTitle4	GFxUI/BillboardData		Breach Diameter:	破口直径：
+GFxUI/BillboardData/Evidence4RowData4	GFxUI/BillboardData		56mm	56毫米
+GFxUI/BillboardData/Evidence4RowTitle5	GFxUI/BillboardData		Angle of Impact:	撞击角度：
+GFxUI/BillboardData/Evidence4RowData5	GFxUI/BillboardData		19 degrees	19度
+GFxUI/BillboardData/Evidence5Title	GFxUI/BillboardData		Victim ID	受害者身份
+GFxUI/BillboardData/Evidence5SubTitle	GFxUI/BillboardData		Fingerprint Analysis	指纹分析
+GFxUI/BillboardData/Evidence5RowTitle1	GFxUI/BillboardData		Name:	姓名：
+GFxUI/BillboardData/Evidence5RowData1	GFxUI/BillboardData		Tiffany Ambrose	蒂芙妮·安布罗斯
+GFxUI/BillboardData/Evidence5RowTitle2	GFxUI/BillboardData		Occupation:	职业：
+GFxUI/BillboardData/Evidence5RowData2	GFxUI/BillboardData		Unknown	未知
+GFxUI/BillboardData/Evidence5RowTitle3	GFxUI/BillboardData		Priors:	前科：
+GFxUI/BillboardData/Evidence5RowData3	GFxUI/BillboardData		Drug Trafficking	贩毒
+GFxUI/BillboardData/Evidence5RowTitle4	GFxUI/BillboardData		Known Associates:	已知同伙：
+GFxUI/BillboardData/Evidence5RowData4	GFxUI/BillboardData		Roman Sionis	罗曼·西昂尼斯
+GFxUI/BillboardData/Evidence6Title	GFxUI/BillboardData		Victim ID	受害者身份
+GFxUI/BillboardData/Evidence6SubTitle	GFxUI/BillboardData		Fingerprint Analysis	指纹分析
+GFxUI/BillboardData/Evidence6RowTitle1	GFxUI/BillboardData		Name:	姓名：
+GFxUI/BillboardData/Evidence6RowData1	GFxUI/BillboardData		Unknown	未知
+GFxUI/BillboardData/Evidence6RowTitle2	GFxUI/BillboardData		Occupation:	职业：
+GFxUI/BillboardData/Evidence6RowData2	GFxUI/BillboardData		Unknown	未知
+GFxUI/BillboardData/Evidence6RowTitle3	GFxUI/BillboardData		Priors:	前科：
+GFxUI/BillboardData/Evidence6RowData3	GFxUI/BillboardData		Unknown	未知
+GFxUI/BillboardData/Evidence6RowTitle4	GFxUI/BillboardData		Known Associates:	已知同伙：
+GFxUI/BillboardData/Evidence6RowData4	GFxUI/BillboardData		Unknown	未知
+GFxUI/BillboardData/Evidence6RowTitle5	GFxUI/BillboardData		Note:	备注：
+GFxUI/BillboardData/Evidence6RowData5	GFxUI/BillboardData		Fingerprints damaged by fire	指纹被火烧毁
+GFxUI/BillboardData/Evidence7Title	GFxUI/BillboardData		Trace Evidence	微量物证
+GFxUI/BillboardData/Evidence7SubTitle	GFxUI/BillboardData		Chemical Analysis	化学分析
+GFxUI/BillboardData/Evidence7RowTitle1	GFxUI/BillboardData		Type:	类型：
+GFxUI/BillboardData/Evidence7RowData1	GFxUI/BillboardData		Molotov Cocktail	燃烧瓶
+GFxUI/BillboardData/Evidence7RowTitle2	GFxUI/BillboardData		Main Ingredient:	主要成分：
+GFxUI/BillboardData/Evidence7RowData2	GFxUI/BillboardData		Kerosene	煤油
+GFxUI/BillboardData/Evidence7RowTitle3	GFxUI/BillboardData		Container:	容器：
+GFxUI/BillboardData/Evidence7RowData3	GFxUI/BillboardData		Glass Bottle	玻璃瓶
+GFxUI/BillboardData/Evidence7RowTitle4	GFxUI/BillboardData		Weight:	重量：
+GFxUI/BillboardData/Evidence7RowData4	GFxUI/BillboardData		3.5 lbs	3.5磅
+GFxUI/BillboardData/Evidence7RowTitle5	GFxUI/BillboardData		Temperature:	温度：
+GFxUI/BillboardData/Evidence7RowData5	GFxUI/BillboardData		245 degrees Celsius	245摄氏度
+GFxUI/BillboardData/Evidence8Title	GFxUI/BillboardData		Bullet Impact	弹着点
+GFxUI/BillboardData/Evidence8SubTitle	GFxUI/BillboardData		Trajectory Analysis	弹道分析
+GFxUI/BillboardData/Evidence8RowTitle1	GFxUI/BillboardData		Location:	位置：
+GFxUI/BillboardData/Evidence8RowData1	GFxUI/BillboardData		Chest	胸部
+GFxUI/BillboardData/Evidence8RowTitle2	GFxUI/BillboardData		Bullet Caliber:	子弹口径：
+GFxUI/BillboardData/Evidence8RowData2	GFxUI/BillboardData		45mm	45毫米
+GFxUI/BillboardData/Evidence8RowTitle3	GFxUI/BillboardData		Impact Energy:	冲击能量：
+GFxUI/BillboardData/Evidence8RowData3	GFxUI/BillboardData		342 ft-lb	342英尺磅
+GFxUI/BillboardData/Evidence8RowTitle4	GFxUI/BillboardData		Breach Diameter:	破口直径：
+GFxUI/BillboardData/Evidence8RowData4	GFxUI/BillboardData		37mm	37毫米
+GFxUI/BillboardData/Evidence8RowTitle5	GFxUI/BillboardData		Angle of Impact:	撞击角度：
+GFxUI/BillboardData/Evidence8RowData5	GFxUI/BillboardData		12 degrees	12度
+GFxUI/BillboardData/Evidence9Title	GFxUI/BillboardData		Bullet Impact	弹着点
+GFxUI/BillboardData/Evidence9SubTitle	GFxUI/BillboardData		Trajectory Analysis	弹道分析
+GFxUI/BillboardData/Evidence9RowTitle1	GFxUI/BillboardData		Location:	位置：
+GFxUI/BillboardData/Evidence9RowData1	GFxUI/BillboardData		Chest	胸部
+GFxUI/BillboardData/Evidence9RowTitle2	GFxUI/BillboardData		Bullet Caliber:	子弹口径：
+GFxUI/BillboardData/Evidence9RowData2	GFxUI/BillboardData		45mm	45毫米
+GFxUI/BillboardData/Evidence9RowTitle3	GFxUI/BillboardData		Impact Energy:	冲击能量：
+GFxUI/BillboardData/Evidence9RowData3	GFxUI/BillboardData		344 ft-lb	344英尺磅
+GFxUI/BillboardData/Evidence9RowTitle4	GFxUI/BillboardData		Breach Diameter:	破口直径：
+GFxUI/BillboardData/Evidence9RowData4	GFxUI/BillboardData		38mm	38毫米
+GFxUI/BillboardData/Evidence9RowTitle5	GFxUI/BillboardData		Angle of Impact:	撞击角度：
+GFxUI/BillboardData/Evidence9RowData5	GFxUI/BillboardData		55 degrees	55度
+GFxUI/BillboardData/Evidence10Title	GFxUI/BillboardData		Trace Evidence	微量物证
+GFxUI/BillboardData/Evidence10SubTitle	GFxUI/BillboardData		Fingerprint Analysis	指纹分析
+GFxUI/BillboardData/Evidence10RowTitle1	GFxUI/BillboardData		Name:	姓名：
+GFxUI/BillboardData/Evidence10RowData1	GFxUI/BillboardData		Oswald C. Cobblepot	奥斯瓦尔德·C·科波特
+GFxUI/BillboardData/Evidence10RowTitle2	GFxUI/BillboardData		Alias:	别名：
+GFxUI/BillboardData/Evidence10RowData2	GFxUI/BillboardData		The Penguin	企鹅人
+GFxUI/BillboardData/Evidence10RowTitle3	GFxUI/BillboardData		Height:	身高：
+GFxUI/BillboardData/Evidence10RowData3	GFxUI/BillboardData		4 ft 6 in	4英尺6英寸
+GFxUI/BillboardData/Evidence10RowTitle4	GFxUI/BillboardData		Weight:	体重：
+GFxUI/BillboardData/Evidence10RowData4	GFxUI/BillboardData		175 lbs	175磅
+GFxUI/BillboardData/Evidence10RowTitle5	GFxUI/BillboardData		Note:	备注：
+GFxUI/BillboardData/Evidence10RowData5	GFxUI/BillboardData		Well after the crime was committed	案发很久之后留下
+GFxUI/BillboardData/Evidence11Title	GFxUI/BillboardData		Trace Evidence	微量物证
+GFxUI/BillboardData/Evidence11SubTitle	GFxUI/BillboardData		Chemical Analysis	化学分析
+GFxUI/BillboardData/Evidence11RowTitle1	GFxUI/BillboardData		Substance:	物质：
+GFxUI/BillboardData/Evidence11RowData1	GFxUI/BillboardData		Shoe Polish	鞋油
+GFxUI/BillboardData/Evidence11RowTitle2	GFxUI/BillboardData		Color:	颜色：
+GFxUI/BillboardData/Evidence11RowData2	GFxUI/BillboardData		White	白色
+GFxUI/BillboardData/Evidence11RowTitle3	GFxUI/BillboardData		Ingredients:	成分：
+GFxUI/BillboardData/Evidence11RowData3	GFxUI/BillboardData		Wax, Naphtha, Dye	蜡、石脑油、染料
+GFxUI/BillboardData/Evidence11RowTitle4	GFxUI/BillboardData		Note:	备注：
+GFxUI/BillboardData/Evidence11RowData4	GFxUI/BillboardData		Expensive	价格昂贵
+GFxUI/BillboardData/Evidence12Title	GFxUI/BillboardData		DNA Evidence	DNA证据
+GFxUI/BillboardData/Evidence12SubTitle	GFxUI/BillboardData		Impact Pattern	撞击形态
+GFxUI/BillboardData/Evidence12RowTitle1	GFxUI/BillboardData		Analysis:	分析：
+GFxUI/BillboardData/Evidence12RowData1	GFxUI/BillboardData		Head Trauma	头部外伤
+GFxUI/BillboardData/Evidence12RowTitle2	GFxUI/BillboardData		Victim:	受害者：
+GFxUI/BillboardData/Evidence12RowData2	GFxUI/BillboardData		Unknown	未知
+GFxUI/BillboardData/Evidence12RowTitle3	GFxUI/BillboardData		Impact Energy:	冲击能量：
+GFxUI/BillboardData/Evidence12RowData3	GFxUI/BillboardData		112 joules	112焦耳
+GFxUI/BillboardData/Evidence12RowTitle4	GFxUI/BillboardData		Note:	备注：
+GFxUI/BillboardData/Evidence12RowData4	GFxUI/BillboardData		Multiple strikes to head	头部多次遭到击打
+GFxUI/BillboardData/Evidence12RowTitle5	GFxUI/BillboardData		Note:	备注：
+GFxUI/BillboardData/Evidence12RowData5	GFxUI/BillboardData		Victim likely severely dazed	受害者很可能严重眩晕
+GFxUI/BillboardData/Evidence13Title	GFxUI/BillboardData		Physical Evidence	物证
+GFxUI/BillboardData/Evidence13SubTitle	GFxUI/BillboardData		Fabric Analysis:	布料分析：
+GFxUI/BillboardData/Evidence13RowTitle1	GFxUI/BillboardData		Type:	类型：
+GFxUI/BillboardData/Evidence13RowData1	GFxUI/BillboardData		Angora Wool	安哥拉兔毛
+GFxUI/BillboardData/Evidence13RowTitle2	GFxUI/BillboardData		Color:	颜色：
+GFxUI/BillboardData/Evidence13RowData2	GFxUI/BillboardData		White	白色
+GFxUI/BillboardData/Evidence13RowTitle3	GFxUI/BillboardData		Thread Count	织物密度
+GFxUI/BillboardData/Evidence13RowTitle4	GFxUI/BillboardData		Source Garment:	来源衣物：
+GFxUI/BillboardData/Evidence13RowData4	GFxUI/BillboardData		Suit Jacket	西装外套
+GFxUI/BillboardData/Evidence13RowTitle5	GFxUI/BillboardData		Note:	备注：
+GFxUI/BillboardData/Evidence13RowData5	GFxUI/BillboardData		Torn while entering apartment	进入公寓时撕破
+GFxUI/BillboardData/Evidence14Title	GFxUI/BillboardData		DNA Evidence	DNA证据
+GFxUI/BillboardData/Evidence14SubTitle	GFxUI/BillboardData		Impact Pattern	撞击形态
+GFxUI/BillboardData/Evidence14RowTitle1	GFxUI/BillboardData		Analysis:	分析：
+GFxUI/BillboardData/Evidence14RowData1	GFxUI/BillboardData		Head Trauma	头部外伤
+GFxUI/BillboardData/Evidence14RowTitle2	GFxUI/BillboardData		Victim:	受害者：
+GFxUI/BillboardData/Evidence14RowData2	GFxUI/BillboardData		Tiffany Ambrose	蒂芙妮·安布罗斯
+GFxUI/BillboardData/Evidence14RowTitle3	GFxUI/BillboardData		Impact Energy:	冲击能量：
+GFxUI/BillboardData/Evidence14RowData3	GFxUI/BillboardData		250 joules	250焦耳
+GFxUI/BillboardData/Evidence14RowTitle4	GFxUI/BillboardData		Note:	备注：
+GFxUI/BillboardData/Evidence14RowData4	GFxUI/BillboardData		No sign of struggle	没有挣扎迹象
+GFxUI/BillboardData/Evidence14RowTitle5	GFxUI/BillboardData		Note:	备注：
+GFxUI/BillboardData/Evidence14RowData5	GFxUI/BillboardData		Victim likely knocked unconscious	受害者很可能被打昏
+GFxUI/BillboardData/Evidence15Title	GFxUI/BillboardData		Digital Data Evidence	数字数据证据
+GFxUI/BillboardData/Evidence15SubTitle	GFxUI/BillboardData		Text Message Analysis	短信分析
+GFxUI/BillboardData/Evidence15RowTitle1	GFxUI/BillboardData		Tiffany:	蒂芙妮：
+GFxUI/BillboardData/Evidence15RowData1	GFxUI/BillboardData		Hurry I'm Scared	快来，我好怕
+GFxUI/BillboardData/Evidence15RowTitle2	GFxUI/BillboardData		Roman:	罗曼：
+GFxUI/BillboardData/Evidence15RowData2	GFxUI/BillboardData		On my Way	我这就来
+GFxUI/BillboardData/Evidence15RowTitle3	GFxUI/BillboardData		Tiffany:	蒂芙妮：
+GFxUI/BillboardData/Evidence15RowData3	GFxUI/BillboardData		Who's the Joker?	小丑是谁？
+GFxUI/BillboardData/Evidence15RowTitle4	GFxUI/BillboardData		Roman:	罗曼：
+GFxUI/BillboardData/Evidence15RowData4	GFxUI/BillboardData		No One That Matters	无关紧要的人
+GFxUI/BillboardData/Evidence16Title	GFxUI/BillboardData		Suspect ID	嫌犯身份
+GFxUI/BillboardData/Evidence16SubTitle	GFxUI/BillboardData		Analysis	分析
+GFxUI/BillboardData/Evidence16RowTitle1	GFxUI/BillboardData		Fingerprints:	指纹：
+GFxUI/BillboardData/Evidence16RowData1	GFxUI/BillboardData		None	无
+GFxUI/BillboardData/Evidence16RowTitle2	GFxUI/BillboardData		DNA Evidence:	DNA证据：
+GFxUI/BillboardData/Evidence16RowData2	GFxUI/BillboardData		None	无
+GFxUI/BillboardData/Evidence16RowTitle3	GFxUI/BillboardData		Trace Evidence:	微量物证：
+GFxUI/BillboardData/Evidence16RowData3	GFxUI/BillboardData		None	无
+GFxUI/BillboardData/Evidence17Title	GFxUI/BillboardData		Victim ID	受害者身份
+GFxUI/BillboardData/Evidence17SubTitle	GFxUI/BillboardData		Fingerprint Analysis	指纹分析
+GFxUI/BillboardData/Evidence17RowTitle1	GFxUI/BillboardData		Name:	姓名：
+GFxUI/BillboardData/Evidence17RowData1	GFxUI/BillboardData		David Shannon	大卫·香农
+GFxUI/BillboardData/Evidence17RowTitle2	GFxUI/BillboardData		Occupation:	职业：
+GFxUI/BillboardData/Evidence17RowData2	GFxUI/BillboardData		Technician	技术员
+GFxUI/BillboardData/Evidence17RowTitle3	GFxUI/BillboardData		Employer:	雇主：
+GFxUI/BillboardData/Evidence17RowData3	GFxUI/BillboardData		Gotham Optics	哥谭光学
+GFxUI/BillboardData/Evidence17RowTitle4	GFxUI/BillboardData		Priors:	前科：
+GFxUI/BillboardData/Evidence17RowData4	GFxUI/BillboardData		None	无
+GFxUI/BillboardData/Evidence18Title	GFxUI/BillboardData		DNA Evidence	DNA证据
+GFxUI/BillboardData/Evidence18SubTitle	GFxUI/BillboardData		Impact Pattern	撞击形态
+GFxUI/BillboardData/Evidence18RowTitle1	GFxUI/BillboardData		Analysis:	分析：
+GFxUI/BillboardData/Evidence18RowData1	GFxUI/BillboardData		Killed by impact	撞击致死
+GFxUI/BillboardData/Evidence18RowTitle2	GFxUI/BillboardData		Cause of Death:	死因：
+GFxUI/BillboardData/Evidence18RowData2	GFxUI/BillboardData		Head Trauma	头部外伤
+GFxUI/BillboardData/Evidence18RowTitle3	GFxUI/BillboardData		Impact Energy:	冲击能量：
+GFxUI/BillboardData/Evidence18RowData3	GFxUI/BillboardData		1114 joules	1114焦耳
+GFxUI/BillboardData/Evidence18RowTitle4	GFxUI/BillboardData		Cause of Impact:	撞击原因：
+GFxUI/BillboardData/Evidence18RowData4	GFxUI/BillboardData		Thrown by explosion	被爆炸抛出
+GFxUI/BillboardData/Evidence18RowTitle5	GFxUI/BillboardData		Note:	备注：
+GFxUI/BillboardData/Evidence18RowData5	GFxUI/BillboardData		Explosion triggered by access panel	门禁面板触发了爆炸
+GFxUI/BillboardData/Evidence19Title	GFxUI/BillboardData		Suspect ID	嫌犯身份
+GFxUI/BillboardData/Evidence19SubTitle	GFxUI/BillboardData		Fingerprint Analysis	指纹分析
+GFxUI/BillboardData/Evidence19RowTitle1	GFxUI/BillboardData		Name:	姓名：
+GFxUI/BillboardData/Evidence19RowData1	GFxUI/BillboardData		Unknown	未知
+GFxUI/BillboardData/Evidence19RowTitle2	GFxUI/BillboardData		Status:	状态：
+GFxUI/BillboardData/Evidence19RowData2	GFxUI/BillboardData		Unknown	未知
+GFxUI/BillboardData/Evidence190Title	GFxUI/BillboardData		Suspect ID	嫌犯身份
+GFxUI/BillboardData/Evidence190SubTitle	GFxUI/BillboardData		Fingerprint Analysis	指纹分析
+GFxUI/BillboardData/Evidence190RowTitle1	GFxUI/BillboardData		Name:	姓名：
+GFxUI/BillboardData/Evidence190RowData1	GFxUI/BillboardData		John F. Baker	约翰·F·贝克
+GFxUI/BillboardData/Evidence190RowTitle2	GFxUI/BillboardData		Status:	状态：
+GFxUI/BillboardData/Evidence190RowData2	GFxUI/BillboardData		Deceased	已死亡
+GFxUI/BillboardData/Evidence190RowTitle3	GFxUI/BillboardData		Priors:	前科：
+GFxUI/BillboardData/Evidence190RowData3	GFxUI/BillboardData		Robbery, Breaking and Entering	抢劫、非法闯入
+GFxUI/BillboardData/Evidence20Title	GFxUI/BillboardData		Digital Data Evidence	数字数据证据
+GFxUI/BillboardData/Evidence20SubTitle	GFxUI/BillboardData		Analysis	分析
+GFxUI/BillboardData/Evidence20RowTitle1	GFxUI/BillboardData		Type	类型
+GFxUI/BillboardData/Evidence20RowData1	GFxUI/BillboardData		Municipal Security Codes	市政安全密码
+GFxUI/BillboardData/Evidence20RowTitle2	GFxUI/BillboardData		Note:	备注：
+GFxUI/BillboardData/Evidence20RowData2	GFxUI/BillboardData		Allows decryption of security consoles	可用来破解安保控制台
+GFxUI/BillboardData/Evidence21Title	GFxUI/BillboardData		Victim ID	受害者身份
+GFxUI/BillboardData/Evidence21SubTitle	GFxUI/BillboardData		Fingerprint Analysis	指纹分析
+GFxUI/BillboardData/Evidence21RowTitle1	GFxUI/BillboardData		Name:	姓名：
+GFxUI/BillboardData/Evidence21RowData1	GFxUI/BillboardData		Owen Grant	欧文·格兰特
+GFxUI/BillboardData/Evidence21RowTitle2	GFxUI/BillboardData		Occupation:	职业：
+GFxUI/BillboardData/Evidence21RowData2	GFxUI/BillboardData		Investigative Journalist	调查记者
+GFxUI/BillboardData/Evidence21RowTitle3	GFxUI/BillboardData		Note:	备注：
+GFxUI/BillboardData/Evidence21RowData3	GFxUI/BillboardData		Camera strap around his neck	脖子上挂着相机背带
+GFxUI/BillboardData/Evidence22Title	GFxUI/BillboardData		Trace Evidence	微量物证
+GFxUI/BillboardData/Evidence22SubTitle	GFxUI/BillboardData		Trajectory Analysis	弹道分析
+GFxUI/BillboardData/Evidence22RowTitle1	GFxUI/BillboardData		Type:	类型：
+GFxUI/BillboardData/Evidence22RowData1	GFxUI/BillboardData		Drag Marks	拖痕
+GFxUI/BillboardData/Evidence22RowTitle2	GFxUI/BillboardData		Surface:	表面：
+GFxUI/BillboardData/Evidence22RowData2	GFxUI/BillboardData		Snow	雪
+GFxUI/BillboardData/Evidence22RowTitle3	GFxUI/BillboardData		Analysis:	分析：
+GFxUI/BillboardData/Evidence22RowData3	GFxUI/BillboardData		Crawling injured away from ledge	受伤后从边缘爬开
+GFxUI/BillboardData/Evidence23Title	GFxUI/BillboardData		Bullet Impact	弹着点
+GFxUI/BillboardData/Evidence23SubTitle	GFxUI/BillboardData		Trajectory Analysis	弹道分析
+GFxUI/BillboardData/Evidence23RowTitle1	GFxUI/BillboardData		Location:	位置：
+GFxUI/BillboardData/Evidence23RowData1	GFxUI/BillboardData		Chest	胸部
+GFxUI/BillboardData/Evidence23RowTitle2	GFxUI/BillboardData		Bullet Caliber:	子弹口径：
+GFxUI/BillboardData/Evidence23RowData2	GFxUI/BillboardData		9 mm	9毫米
+GFxUI/BillboardData/Evidence23RowTitle3	GFxUI/BillboardData		Impact Energy:	冲击能量：
+GFxUI/BillboardData/Evidence23RowData3	GFxUI/BillboardData		420 ft-lb	420英尺磅
+GFxUI/BillboardData/Evidence23RowTitle4	GFxUI/BillboardData		Angle of Impact:	撞击角度：
+GFxUI/BillboardData/Evidence23RowData4	GFxUI/BillboardData		58 degrees	58度
+GFxUI/BillboardData/Evidence23RowTitle5	GFxUI/BillboardData		Note:	备注：
+GFxUI/BillboardData/Evidence23RowData5	GFxUI/BillboardData		Death not immediate	没有当场死亡
+GFxUI/BillboardData/Evidence24Title	GFxUI/BillboardData		Digital Data Evidence	数字数据证据
+GFxUI/BillboardData/Evidence24SubTitle	GFxUI/BillboardData		Data Analysis	数据分析
+GFxUI/BillboardData/Evidence24RowTitle1	GFxUI/BillboardData		Type:	类型：
+GFxUI/BillboardData/Evidence24RowData1	GFxUI/BillboardData		Image Data	图像数据
+GFxUI/BillboardData/Evidence24RowTitle2	GFxUI/BillboardData		Number:	数量：
+GFxUI/BillboardData/Evidence24RowTitle3	GFxUI/BillboardData		Resolution	分辨率
+GFxUI/BillboardData/Evidence24RowData3	GFxUI/BillboardData		3.1 megapixel	310万像素
+GFxUI/BillboardData/Evidence25Title	GFxUI/BillboardData		Physical Evidence	物证
+GFxUI/BillboardData/Evidence25SubTitle	GFxUI/BillboardData		DNA Analysis	DNA分析
+GFxUI/BillboardData/Evidence25RowTitle1	GFxUI/BillboardData		Possible ID:	可能身份：
+GFxUI/BillboardData/Evidence25RowData1	GFxUI/BillboardData		Matthew Kadai	马修·卡戴
+GFxUI/BillboardData/Evidence25RowTitle2	GFxUI/BillboardData		Cause of Death:	死因：
+GFxUI/BillboardData/Evidence25RowData2	GFxUI/BillboardData		Massive Blunt Trauma	严重钝器伤
+GFxUI/BillboardData/Evidence25RowTitle3	GFxUI/BillboardData		Priors	前科
+GFxUI/BillboardData/Evidence25RowData3	GFxUI/BillboardData		Unknown	未知
+GFxUI/BillboardData/Evidence26Title	GFxUI/BillboardData		DNA Evidence	DNA证据
+GFxUI/BillboardData/Evidence26SubTitle	GFxUI/BillboardData		Impact Pattern	撞击形态
+GFxUI/BillboardData/Evidence26RowTitle1	GFxUI/BillboardData		Analysis:	分析：
+GFxUI/BillboardData/Evidence26RowData1	GFxUI/BillboardData		Massive Blunt Trauma	严重钝器伤
+GFxUI/BillboardData/Evidence26RowTitle2	GFxUI/BillboardData		Object Weight:	物体重量：
+GFxUI/BillboardData/Evidence26RowData2	GFxUI/BillboardData		29 kg	29公斤
+GFxUI/BillboardData/Evidence26RowTitle3	GFxUI/BillboardData		Impact Energy:	冲击能量：
+GFxUI/BillboardData/Evidence26RowData3	GFxUI/BillboardData		568 joules	568焦耳
+GFxUI/BillboardData/Evidence26RowTitle4	GFxUI/BillboardData		Impact Velocity:	撞击速度：
+GFxUI/BillboardData/Evidence26RowData4	GFxUI/BillboardData		6 mps	6米/秒
+GFxUI/BillboardData/Evidence26RowTitle5	GFxUI/BillboardData		Note:	备注：
+GFxUI/BillboardData/Evidence26RowData5	GFxUI/BillboardData		Victim hit by flying object	受害者被飞来的物体击中
+GFxUI/BillboardData/Evidence27Title	GFxUI/BillboardData		Suspect ID	嫌犯身份
+GFxUI/BillboardData/Evidence27SubTitle	GFxUI/BillboardData		Fingerprint Analysis	指纹分析
+GFxUI/BillboardData/Evidence27RowTitle1	GFxUI/BillboardData		Name:	姓名：
+GFxUI/BillboardData/Evidence27RowData1	GFxUI/BillboardData		Andrew Carter	安德鲁·卡特
+GFxUI/BillboardData/Evidence27RowTitle2	GFxUI/BillboardData		Priors:	前科：
+GFxUI/BillboardData/Evidence27RowData2	GFxUI/BillboardData		Numerous	多项
+GFxUI/BillboardData/Evidence27RowTitle3	GFxUI/BillboardData		Note:	备注：
+GFxUI/BillboardData/Evidence27RowData3	GFxUI/BillboardData		Suffers Paranoid Delusions	患有偏执妄想
+GFxUI/BillboardData/Evidence28Title	GFxUI/BillboardData		Victim ID	受害者身份
+GFxUI/BillboardData/Evidence28SubTitle	GFxUI/BillboardData		Fingerprint Analysis	指纹分析
+GFxUI/BillboardData/Evidence28RowTitle1	GFxUI/BillboardData		Name:	姓名：
+GFxUI/BillboardData/Evidence28RowData1	GFxUI/BillboardData		Nate Ramo	内特·拉莫
+GFxUI/BillboardData/Evidence28RowTitle2	GFxUI/BillboardData		Occupation:	职业：
+GFxUI/BillboardData/Evidence28RowData2	GFxUI/BillboardData		GCPD Swat Officer	GCPD特警
+GFxUI/BillboardData/Evidence28RowTitle3	GFxUI/BillboardData		Note:	备注：
+GFxUI/BillboardData/Evidence28RowData3	GFxUI/BillboardData		Under Investigated by I.A.	正在接受内务部调查
+GFxUI/BillboardData/Evidence29Title	GFxUI/BillboardData		DNA Evidence	DNA证据
+GFxUI/BillboardData/Evidence29SubTitle	GFxUI/BillboardData		Impact Pattern	撞击形态
+GFxUI/BillboardData/Evidence29RowTitle1	GFxUI/BillboardData		Impact Type:	撞击类型：
+GFxUI/BillboardData/Evidence29RowData1	GFxUI/BillboardData		Falling	坠落
+GFxUI/BillboardData/Evidence29RowTitle2	GFxUI/BillboardData		Distance:	距离：
+GFxUI/BillboardData/Evidence29RowData2	GFxUI/BillboardData		16 meters	16米
+GFxUI/BillboardData/Evidence29RowTitle3	GFxUI/BillboardData		Impact Energy:	冲击能量：
+GFxUI/BillboardData/Evidence29RowData3	GFxUI/BillboardData		220 joules	220焦耳
+GFxUI/BillboardData/Evidence29RowTitle4	GFxUI/BillboardData		Angle of Impact:	撞击角度：
+GFxUI/BillboardData/Evidence29RowData4	GFxUI/BillboardData		29 degrees	29度
+GFxUI/BillboardData/Evidence30Title	GFxUI/BillboardData		DNA Evidence	DNA证据
+GFxUI/BillboardData/Evidence30SubTitle	GFxUI/BillboardData		Impact Pattern	撞击形态
+GFxUI/BillboardData/Evidence30RowTitle1	GFxUI/BillboardData		Impact Type:	撞击类型：
+GFxUI/BillboardData/Evidence30RowData1	GFxUI/BillboardData		Vehicular	车辆撞击
+GFxUI/BillboardData/Evidence30RowTitle2	GFxUI/BillboardData		Vehicle Weight:	车辆重量：
+GFxUI/BillboardData/Evidence30RowData2	GFxUI/BillboardData		2000 kg	2000公斤
+GFxUI/BillboardData/Evidence30RowTitle3	GFxUI/BillboardData		Vehicle Speed:	车辆速度：
+GFxUI/BillboardData/Evidence30RowData3	GFxUI/BillboardData		40 kph	40公里/小时
+GFxUI/BillboardData/Evidence30RowTitle4	GFxUI/BillboardData		Impact Energy:	冲击能量：
+GFxUI/BillboardData/Evidence30RowData4	GFxUI/BillboardData		121000 joules	121000焦耳
+GFxUI/BillboardData/Evidence30RowTitle5	GFxUI/BillboardData		Note:	备注：
+GFxUI/BillboardData/Evidence30RowData5	GFxUI/BillboardData		Victim died instantly	受害者当场死亡
+GFxUI/BillboardData/Evidence31Title	GFxUI/BillboardData		Trace Evidence	微量物证
+GFxUI/BillboardData/Evidence31SubTitle	GFxUI/BillboardData		Chemical Analysis	化学分析
+GFxUI/BillboardData/Evidence31RowTitle1	GFxUI/BillboardData		Substance:	物质：
+GFxUI/BillboardData/Evidence31RowData1	GFxUI/BillboardData		Car Paint	汽车油漆
+GFxUI/BillboardData/Evidence31RowTitle2	GFxUI/BillboardData		Type:	类型：
+GFxUI/BillboardData/Evidence31RowData2	GFxUI/BillboardData		Micro Ceramic	微陶瓷
+GFxUI/BillboardData/Evidence31RowTitle3	GFxUI/BillboardData		Color:	颜色：
+GFxUI/BillboardData/Evidence31RowData3	GFxUI/BillboardData		White	白色
+GFxUI/BillboardData/Evidence31RowTitle4	GFxUI/BillboardData		Suspect	嫌犯
+GFxUI/BillboardData/Evidence31RowData4	GFxUI/BillboardData		John DeMarco	约翰·德马科
+GFxUI/BillboardData/Evidence32Title	GFxUI/BillboardData		Victim ID	受害者身份
+GFxUI/BillboardData/Evidence32SubTitle	GFxUI/BillboardData		Fingerprint Analysis	指纹分析
+GFxUI/BillboardData/Evidence32RowTitle1	GFxUI/BillboardData		Name:	姓名：
+GFxUI/BillboardData/Evidence32RowData1	GFxUI/BillboardData		Alex Cane	亚历克斯·凯恩
+GFxUI/BillboardData/Evidence32RowTitle2	GFxUI/BillboardData		Occupation:	职业：
+GFxUI/BillboardData/Evidence32RowData2	GFxUI/BillboardData		Arms Dealer	军火贩子
+GFxUI/BillboardData/Evidence32RowTitle3	GFxUI/BillboardData		Known Associates:	已知同伙：
+GFxUI/BillboardData/Evidence32RowData3	GFxUI/BillboardData		Oswald C. Cobblepot	奥斯瓦尔德·C·科波特
+GFxUI/BillboardData/Evidence32RowTitle4	GFxUI/BillboardData		Priors:	前科：
+GFxUI/BillboardData/Evidence32RowData4	GFxUI/BillboardData		Assault, Carrying concealed weapon	袭击、私藏武器
+GFxUI/BillboardData/Evidence33Title	GFxUI/BillboardData		DNA Evidence	DNA证据
+GFxUI/BillboardData/Evidence33SubTitle	GFxUI/BillboardData		Impact Pattern	撞击形态
+GFxUI/BillboardData/Evidence33RowTitle1	GFxUI/BillboardData		Type:	类型：
+GFxUI/BillboardData/Evidence33RowData1	GFxUI/BillboardData		Bullet Impact	弹着点
+GFxUI/BillboardData/Evidence33RowTitle2	GFxUI/BillboardData		Bullet Caliber:	子弹口径：
+GFxUI/BillboardData/Evidence33RowData2	GFxUI/BillboardData		9 mm	9毫米
+GFxUI/BillboardData/Evidence33RowTitle3	GFxUI/BillboardData		Impact Energy:	冲击能量：
+GFxUI/BillboardData/Evidence33RowData3	GFxUI/BillboardData		106 ft-lb	106英尺磅
+GFxUI/BillboardData/Evidence33RowTitle4	GFxUI/BillboardData		Angle of Impact:	撞击角度：
+GFxUI/BillboardData/Evidence33RowData4	GFxUI/BillboardData		-2 degrees	-2度
+GFxUI/BillboardData/Evidence34Title	GFxUI/BillboardData		Trace Evidence	微量物证
+GFxUI/BillboardData/Evidence34SubTitle	GFxUI/BillboardData		Chemical Analysis	化学分析
+GFxUI/BillboardData/Evidence34RowTitle1	GFxUI/BillboardData		Type:	类型：
+GFxUI/BillboardData/Evidence34RowData1	GFxUI/BillboardData		Molotov Cocktail	燃烧瓶
+GFxUI/BillboardData/Evidence34RowTitle2	GFxUI/BillboardData		Main Ingredient:	主要成分：
+GFxUI/BillboardData/Evidence34RowData2	GFxUI/BillboardData		Kerosene	煤油
+GFxUI/BillboardData/Evidence34RowTitle3	GFxUI/BillboardData		Container:	容器：
+GFxUI/BillboardData/Evidence34RowData3	GFxUI/BillboardData		Glass Bottle	玻璃瓶
+GFxUI/BillboardData/Evidence34RowTitle4	GFxUI/BillboardData		Weight:	重量：
+GFxUI/BillboardData/Evidence34RowData4	GFxUI/BillboardData		3.5 lbs	3.5磅
+GFxUI/BillboardData/Evidence34RowTitle5	GFxUI/BillboardData		Fire Radius:	燃烧半径：
+GFxUI/BillboardData/Evidence34RowData5	GFxUI/BillboardData		4 meters	4米
+GFxUI/BillboardData/Evidence35Title	GFxUI/BillboardData		Trace Evidence	微量物证
+GFxUI/BillboardData/Evidence35SubTitle	GFxUI/BillboardData		Impact Pattern	撞击形态
+GFxUI/BillboardData/Evidence35RowTitle1	GFxUI/BillboardData		Material Residue:	残留材料：
+GFxUI/BillboardData/Evidence35RowData1	GFxUI/BillboardData		Polyurethane	聚氨酯
+GFxUI/BillboardData/Evidence35RowTitle2	GFxUI/BillboardData		Cause:	原因：
+GFxUI/BillboardData/Evidence35RowData2	GFxUI/BillboardData		Shoe Scuff	鞋底擦痕
+GFxUI/BillboardData/Evidence35RowTitle3	GFxUI/BillboardData		Analysis:	分析：
+GFxUI/BillboardData/Evidence35RowData3	GFxUI/BillboardData		Planted foot to climb wall	脚踩墙面，借力攀爬
+GFxUI/BillboardData/Evidence36Title	GFxUI/BillboardData		Suspect ID	嫌犯身份
+GFxUI/BillboardData/Evidence36SubTitle	GFxUI/BillboardData		Fingerprint Analysis	指纹分析
+GFxUI/BillboardData/Evidence36RowTitle1	GFxUI/BillboardData		Name:	姓名：
+GFxUI/BillboardData/Evidence36RowData1	GFxUI/BillboardData		Qing Lu	卢青
+GFxUI/BillboardData/Evidence36RowTitle2	GFxUI/BillboardData		Occupation:	职业：
+GFxUI/BillboardData/Evidence36RowData2	GFxUI/BillboardData		Hitman	杀手
+GFxUI/BillboardData/Evidence36RowTitle3	GFxUI/BillboardData		Known Associates:	已知同伙：
+GFxUI/BillboardData/Evidence36RowData3	GFxUI/BillboardData		Oswald C. Cobblepot	奥斯瓦尔德·C·科波特
+GFxUI/BillboardData/Evidence36RowTitle4	GFxUI/BillboardData		Priors:	前科：
+GFxUI/BillboardData/Evidence36RowData4	GFxUI/BillboardData		Assault	袭击
+GFxUI/BillboardData/Evidence37Title	GFxUI/BillboardData		Victim ID	受害者身份
+GFxUI/BillboardData/Evidence37SubTitle	GFxUI/BillboardData		Fingerprint Analysis	指纹分析
+GFxUI/BillboardData/Evidence37RowTitle1	GFxUI/BillboardData		Name:	姓名：
+GFxUI/BillboardData/Evidence37RowData1	GFxUI/BillboardData		Bryan Murphy	布莱恩·墨菲
+GFxUI/BillboardData/Evidence37RowTitle2	GFxUI/BillboardData		Occupation:	职业：
+GFxUI/BillboardData/Evidence37RowData2	GFxUI/BillboardData		Account Manager	客户经理
+GFxUI/BillboardData/Evidence37RowTitle3	GFxUI/BillboardData		Employer	雇主
+GFxUI/BillboardData/Evidence37RowData3	GFxUI/BillboardData		Gotham Merchants Bank	哥谭商业银行
+GFxUI/BillboardData/Evidence37RowTitle4	GFxUI/BillboardData		Cause of Death	死因
+GFxUI/BillboardData/Evidence37RowData4	GFxUI/BillboardData		Internal Injuries	内伤
+GFxUI/BillboardData/Evidence38Title	GFxUI/BillboardData		DNA Evidence	DNA证据
+GFxUI/BillboardData/Evidence38SubTitle	GFxUI/BillboardData		Impact Pattern	撞击形态
+GFxUI/BillboardData/Evidence38RowTitle1	GFxUI/BillboardData		Analysis:	分析：
+GFxUI/BillboardData/Evidence38RowData1	GFxUI/BillboardData		Falling Impact	坠落撞击
+GFxUI/BillboardData/Evidence38RowTitle2	GFxUI/BillboardData		Impact Speed:	撞击速度：
+GFxUI/BillboardData/Evidence38RowData2	GFxUI/BillboardData		15 mps	15米/秒
+GFxUI/BillboardData/Evidence38RowTitle3	GFxUI/BillboardData		Impact Energy:	冲击能量：
+GFxUI/BillboardData/Evidence38RowData3	GFxUI/BillboardData		8820 joules	8820焦耳
+GFxUI/BillboardData/Evidence38RowTitle4	GFxUI/BillboardData		Note:	备注：
+GFxUI/BillboardData/Evidence38RowData4	GFxUI/BillboardData		Victim died on impact	受害者落地时死亡
+GFxUI/BillboardData/Evidence39Title	GFxUI/BillboardData		Physical Evidence	物证
+GFxUI/BillboardData/Evidence39SubTitle	GFxUI/BillboardData		Debris Analysis	残骸分析
+GFxUI/BillboardData/Evidence39RowTitle1	GFxUI/BillboardData		Type:	类型：
+GFxUI/BillboardData/Evidence39RowData1	GFxUI/BillboardData		Broken Railing	断裂的栏杆
+GFxUI/BillboardData/Evidence39RowTitle2	GFxUI/BillboardData		Note:	备注：
+GFxUI/BillboardData/Evidence39RowData2	GFxUI/BillboardData		Two sets of Foot prints	两组脚印
+GFxUI/BillboardData/Evidence39RowTitle3	GFxUI/BillboardData		Note:	备注：
+GFxUI/BillboardData/Evidence39RowData3	GFxUI/BillboardData		Scattered Paperwork	散落的文件
+GFxUI/BillboardData/Evidence39RowTitle4	GFxUI/BillboardData		Analysis:	分析：
+GFxUI/BillboardData/Evidence39RowData4	GFxUI/BillboardData		Struggle over a Briefcase	争夺公文包
+GFxUI/BillboardData/Evidence40Title	GFxUI/BillboardData		Trace Evidence	微量物证
+GFxUI/BillboardData/Evidence40SubTitle	GFxUI/BillboardData		Fingerprint Analysis	指纹分析
+GFxUI/BillboardData/Evidence40RowTitle1	GFxUI/BillboardData		Suspect ID:	嫌犯身份：
+GFxUI/BillboardData/Evidence40RowData1	GFxUI/BillboardData		Robert Hanes	罗伯特·黑恩斯
+GFxUI/BillboardData/Evidence40RowTitle2	GFxUI/BillboardData		Occupation:	职业：
+GFxUI/BillboardData/Evidence40RowData2	GFxUI/BillboardData		Con Artist	骗子
+GFxUI/BillboardData/Evidence40RowTitle3	GFxUI/BillboardData		Priors:	前科：
+GFxUI/BillboardData/Evidence40RowData3	GFxUI/BillboardData		Embezzlement, Impersonating a Police Officer	侵吞公款、冒充警察
+GFxUI/BillboardData/Evidence40RowTitle4	GFxUI/BillboardData		Known Associates:	已知同伙：
+GFxUI/BillboardData/Evidence40RowData4	GFxUI/BillboardData		Unknown	未知
+GFxUI/BillboardData/Evidence41Title	GFxUI/BillboardData		Victim ID	受害者身份
+GFxUI/BillboardData/Evidence41SubTitle	GFxUI/BillboardData		Fingerprint Analysis	指纹分析
+GFxUI/BillboardData/Evidence41RowTitle1	GFxUI/BillboardData		Name:	姓名：
+GFxUI/BillboardData/Evidence41RowData1	GFxUI/BillboardData		Horace Riley	霍勒斯·莱利
+GFxUI/BillboardData/Evidence41RowTitle2	GFxUI/BillboardData		Occupation:	职业：
+GFxUI/BillboardData/Evidence41RowData2	GFxUI/BillboardData		CEO - Riley Mining	莱利矿业首席执行官
+GFxUI/BillboardData/Evidence41RowTitle3	GFxUI/BillboardData		Priors:	前科：
+GFxUI/BillboardData/Evidence41RowData3	GFxUI/BillboardData		None	无
+GFxUI/BillboardData/Evidence41RowTitle4	GFxUI/BillboardData		Note:	备注：
+GFxUI/BillboardData/Evidence41RowData4	GFxUI/BillboardData		Personal valuables untouched	随身贵重物品没有被动过
+GFxUI/BillboardData/Evidence42Title	GFxUI/BillboardData		Victim ID	受害者身份
+GFxUI/BillboardData/Evidence42SubTitle	GFxUI/BillboardData		Fingerprint Analysis	指纹分析
+GFxUI/BillboardData/Evidence42RowTitle1	GFxUI/BillboardData		Name:	姓名：
+GFxUI/BillboardData/Evidence42RowData1	GFxUI/BillboardData		Clarissa Rodriguez	克拉丽莎·罗德里格斯
+GFxUI/BillboardData/Evidence42RowTitle2	GFxUI/BillboardData		Occupation:	职业：
+GFxUI/BillboardData/Evidence42RowData2	GFxUI/BillboardData		Socialite and Activist	社交名媛，社会活动家
+GFxUI/BillboardData/Evidence42RowTitle3	GFxUI/BillboardData		Priors:	前科：
+GFxUI/BillboardData/Evidence42RowData3	GFxUI/BillboardData		None	无
+GFxUI/BillboardData/Evidence42RowTitle4	GFxUI/BillboardData		Note:	备注：
+GFxUI/BillboardData/Evidence42RowData4	GFxUI/BillboardData		Personal valuables untouched	随身贵重物品没有被动过
+GFxUI/BillboardData/Evidence43Title	GFxUI/BillboardData		DNA Evidence	DNA证据
+GFxUI/BillboardData/Evidence43SubTitle	GFxUI/BillboardData		Impact Patterns	撞击形态
+GFxUI/BillboardData/Evidence43RowTitle1	GFxUI/BillboardData		Type:	类型：
+GFxUI/BillboardData/Evidence43RowData1	GFxUI/BillboardData		Bullet Impacts	弹着点
+GFxUI/BillboardData/Evidence43RowTitle2	GFxUI/BillboardData		Bullet Caliber:	子弹口径：
+GFxUI/BillboardData/Evidence43RowData2	GFxUI/BillboardData		9 mm	9毫米
+GFxUI/BillboardData/Evidence43RowTitle3	GFxUI/BillboardData		Male Victim:	男性受害者：
+GFxUI/BillboardData/Evidence43RowData3	GFxUI/BillboardData		Punctured Lung	肺部刺穿
+GFxUI/BillboardData/Evidence43RowTitle4	GFxUI/BillboardData		Female Victim:	女性受害者：
+GFxUI/BillboardData/Evidence43RowData4	GFxUI/BillboardData		Pierced Heart	心脏贯穿
+GFxUI/BillboardData/Evidence43RowTitle5	GFxUI/BillboardData		Note:	备注：
+GFxUI/BillboardData/Evidence43RowData5	GFxUI/BillboardData		Casings missing	弹壳不见了
+GFxUI/BillboardData/Evidence44Title	GFxUI/BillboardData		Trace Evidence	微量物证
+GFxUI/BillboardData/Evidence44SubTitle	GFxUI/BillboardData		Fingerprint Analysis	指纹分析
+GFxUI/BillboardData/Evidence44RowTitle1	GFxUI/BillboardData		Name:	姓名：
+GFxUI/BillboardData/Evidence44RowData1	GFxUI/BillboardData		Ian Chase	伊恩·蔡斯
+GFxUI/BillboardData/Evidence44RowTitle2	GFxUI/BillboardData		Occupation:	职业：
+GFxUI/BillboardData/Evidence44RowData2	GFxUI/BillboardData		Entrepreneur	企业家
+GFxUI/BillboardData/Evidence44RowTitle3	GFxUI/BillboardData		Priors:	前科：
+GFxUI/BillboardData/Evidence44RowData3	GFxUI/BillboardData		Multiple investigations	多次受到调查
+GFxUI/BillboardData/Evidence44RowTitle4	GFxUI/BillboardData		Known Associates:	已知同伙：
+GFxUI/BillboardData/Evidence44RowData4	GFxUI/BillboardData		Roman Sionis	罗曼·西昂尼斯
+GFxUI/BillboardData/Evidence45Title	GFxUI/BillboardData		DNA Evidence	DNA证据
+GFxUI/BillboardData/Evidence45SubTitle	GFxUI/BillboardData		Chemical Analysis	化学分析
+GFxUI/BillboardData/Evidence45RowTitle1	GFxUI/BillboardData		Compound 1:	化合物1：
+GFxUI/BillboardData/Evidence45RowData1	GFxUI/BillboardData		Water	水
+GFxUI/BillboardData/Evidence45RowTitle2	GFxUI/BillboardData		Compound 2:	化合物2：
+GFxUI/BillboardData/Evidence45RowData2	GFxUI/BillboardData		Salt	盐
+GFxUI/BillboardData/Evidence45RowTitle3	GFxUI/BillboardData		Compound 3:	化合物3：
+GFxUI/BillboardData/Evidence45RowData3	GFxUI/BillboardData		Calcium	钙
+GFxUI/BillboardData/Evidence45RowTitle4	GFxUI/BillboardData		Compound 4:	化合物4：
+GFxUI/BillboardData/Evidence45RowData4	GFxUI/BillboardData		Iron	铁
+GFxUI/BillboardData/Evidence45RowTitle5	GFxUI/BillboardData		Substance:	物质：
+GFxUI/BillboardData/Evidence45RowData5	GFxUI/BillboardData		Perspiration	汗液
+GFxUI/BillboardData/Evidence45RowTitle6	GFxUI/BillboardData		DNA Profile:	DNA特征：
+GFxUI/BillboardData/Evidence45RowData6	GFxUI/BillboardData		Female	女性
+GFxUI/BillboardData/Evidence46Title	GFxUI/BillboardData		Trace Evidence	微量物证
+GFxUI/BillboardData/Evidence46SubTitle	GFxUI/BillboardData		Impact Pattern	撞击形态
+GFxUI/BillboardData/Evidence46RowTitle1	GFxUI/BillboardData		Trace Type:	痕迹类型：
+GFxUI/BillboardData/Evidence46RowData1	GFxUI/BillboardData		Footprint	脚印
+GFxUI/BillboardData/Evidence46RowTitle2	GFxUI/BillboardData		Impact Type:	撞击类型：
+GFxUI/BillboardData/Evidence46RowData2	GFxUI/BillboardData		Falling	坠落
+GFxUI/BillboardData/Evidence46RowTitle3	GFxUI/BillboardData		Impact Energy:	冲击能量：
+GFxUI/BillboardData/Evidence46RowData3	GFxUI/BillboardData		50 joules	50焦耳
+GFxUI/BillboardData/Evidence46RowTitle4	GFxUI/BillboardData		Analysis:	分析：
+GFxUI/BillboardData/Evidence46RowData4	GFxUI/BillboardData		Landing point	落地点
+GFxUI/BillboardData/Evidence46RowTitle5	GFxUI/BillboardData		Note:	备注：
+GFxUI/BillboardData/Evidence46RowData5	GFxUI/BillboardData		Dropped from ceiling	从天花板落下
+GFxUI/BillboardData/Evidence47Title	GFxUI/BillboardData		Trace Evidence	微量物证
+GFxUI/BillboardData/Evidence47SubTitle	GFxUI/BillboardData		Chemical Analysis	化学分析
+GFxUI/BillboardData/Evidence47RowTitle1	GFxUI/BillboardData		Analysis:	分析：
+GFxUI/BillboardData/Evidence47RowData1	GFxUI/BillboardData		Neurotoxin	神经毒素
+GFxUI/BillboardData/Evidence47RowTitle2	GFxUI/BillboardData		Primary Agent:	主要毒剂：
+GFxUI/BillboardData/Evidence47RowData2	GFxUI/BillboardData		Tetrodotoxin	河豚毒素
+GFxUI/BillboardData/Evidence47RowTitle3	GFxUI/BillboardData		Secondary Agent:	次要毒剂：
+GFxUI/BillboardData/Evidence47RowData3	GFxUI/BillboardData		Unknown	未知
+GFxUI/BillboardData/Evidence47RowTitle4	GFxUI/BillboardData		Symptoms:	症状：
+GFxUI/BillboardData/Evidence47RowData4	GFxUI/BillboardData		Hallucination, Muscle Weakness	幻觉、肌肉无力
+GFxUI/BillboardData/Evidence47RowTitle5	GFxUI/BillboardData		Onset:	起效时间：
+GFxUI/BillboardData/Evidence47RowData5	GFxUI/BillboardData		30 seconds	30秒
+GFxUI/BillboardData/Evidence48Title	GFxUI/BillboardData		Physical Evidence	物证
+GFxUI/BillboardData/Evidence48SubTitle	GFxUI/BillboardData		Shell Casing Analysis	弹壳分析
+GFxUI/BillboardData/Evidence48RowTitle1	GFxUI/BillboardData		Bullet Caliber:	子弹口径：
+GFxUI/BillboardData/Evidence48RowData1	GFxUI/BillboardData		12.7 mm (.50)	12.7毫米（.50）
+GFxUI/BillboardData/Evidence48RowTitle2	GFxUI/BillboardData		Note:	备注：
+GFxUI/BillboardData/Evidence48RowData2	GFxUI/BillboardData		Matches previous Deadshot casings	与此前死亡射手的弹壳吻合
+GFxUI/BillboardData/Evidence49Title	GFxUI/BillboardData		DNA Evidence	DNA证据
+GFxUI/BillboardData/Evidence49SubTitle	GFxUI/BillboardData		Chemical Analysis	化学分析
+GFxUI/BillboardData/Evidence49RowTitle1	GFxUI/BillboardData		Type:	类型：
+GFxUI/BillboardData/Evidence49RowData1	GFxUI/BillboardData		A+	A+
+GFxUI/BillboardData/Evidence49RowTitle2	GFxUI/BillboardData		Gender:	性别：
+GFxUI/BillboardData/Evidence49RowData2	GFxUI/BillboardData		Female	女性
+GFxUI/BillboardData/Evidence50Title	GFxUI/BillboardData		DNA Evidence	DNA证据
+GFxUI/BillboardData/Evidence50SubTitle	GFxUI/BillboardData		Chemical Analysis	化学分析
+GFxUI/BillboardData/Evidence50RowTitle1	GFxUI/BillboardData		Type:	类型：
+GFxUI/BillboardData/Evidence50RowData1	GFxUI/BillboardData		Unknown	未知
+GFxUI/BillboardData/Evidence50RowTitle2	GFxUI/BillboardData		Qualities:	特性：
+GFxUI/BillboardData/Evidence50RowData2	GFxUI/BillboardData		Adrenaline-like	类似肾上腺素
+GFxUI/BillboardData/Evidence50RowTitle3	GFxUI/BillboardData		Side Effects:	副作用：
+GFxUI/BillboardData/Evidence50RowData3	GFxUI/BillboardData		Physical Deformation	身体变形
+GFxUI/BillboardData/Evidence51Title	GFxUI/BillboardData		Trace Evidence	微量物证
+GFxUI/BillboardData/Evidence51SubTitle	GFxUI/BillboardData		Chemical Analysis	化学分析
+GFxUI/BillboardData/Evidence51RowTitle1	GFxUI/BillboardData		Primary Ingredient:	主要成分：
+GFxUI/BillboardData/Evidence51RowData1	GFxUI/BillboardData		Cocaine (70.3%)	可卡因（70.3%）
+GFxUI/BillboardData/Evidence51RowTitle2	GFxUI/BillboardData		Secondary Ingredient:	次要成分：
+GFxUI/BillboardData/Evidence51RowData2	GFxUI/BillboardData		Industrial Soap (17.3%)	工业肥皂（17.3%）
+GFxUI/BillboardData/Evidence51RowTitle3	GFxUI/BillboardData		Tertiary Ingredient:	第三成分：
+GFxUI/BillboardData/Evidence51RowData3	GFxUI/BillboardData		Baking Powder (12.4%)	泡打粉（12.4%）
+GFxUI/BillboardData/Evidence52Title	GFxUI/BillboardData		Physical Evidence	物证
+GFxUI/BillboardData/Evidence52SubTitle	GFxUI/BillboardData		Chemical Analysis	化学分析
+GFxUI/BillboardData/Evidence52RowTitle1	GFxUI/BillboardData		Analysis:	分析：
+GFxUI/BillboardData/Evidence52RowData1	GFxUI/BillboardData		Poisoned	中毒
+GFxUI/BillboardData/Evidence52RowTitle2	GFxUI/BillboardData		DNA Composition:	DNA组成：
+GFxUI/BillboardData/Evidence52RowData2	GFxUI/BillboardData		Acute Toxicity	急性中毒
+GFxUI/BillboardData/Evidence52RowTitle3	GFxUI/BillboardData		Possible Cause:	可能原因：
+GFxUI/BillboardData/Evidence52RowData3	GFxUI/BillboardData		Powerful Neurotoxin	强效神经毒素
+GFxUI/BillboardData/Evidence53Title	GFxUI/BillboardData		Trace Evidence	微量物证
+GFxUI/BillboardData/Evidence53SubTitle	GFxUI/BillboardData		Chemical Analysis	化学分析
+GFxUI/BillboardData/Evidence53RowTitle1	GFxUI/BillboardData		Analysis:	分析：
+GFxUI/BillboardData/Evidence53RowData1	GFxUI/BillboardData		Poisoned	中毒
+GFxUI/BillboardData/Evidence53RowTitle2	GFxUI/BillboardData		Poison agent:	毒剂：
+GFxUI/BillboardData/Evidence53RowData2	GFxUI/BillboardData		Unknown, likely airborne	不明，可能经空气传播
+GFxUI/BillboardData/Evidence53RowTitle3	GFxUI/BillboardData		Side Effect:	副作用：
+GFxUI/BillboardData/Evidence53RowData3	GFxUI/BillboardData		Uncontrollable laughter	无法控制地大笑
+GFxUI/CaseFiles/CrimeReport	GFxUI/CaseFiles		Casefile Report	案件报告
+GFxUI/CaseFiles/Log	GFxUI/CaseFiles		Casefile Report	案件报告

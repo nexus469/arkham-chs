@@ -1,0 +1,68 @@
+id	scene	speaker	en	zh
+DIALOGUE_KINKS_MORGUE_ALFRED_INTRO_02	抵达停尸房/MORGUE_ALFRED_INTRO_02	蝙蝠侠	Alfred, the witness to Nightwing’s murder was killed in the explosion. I’m heading to the morgue to examine the body.	阿尔弗雷德，夜翼命案的目击者在爆炸中死了。我正要去停尸房检查尸体。
+DIALOGUE_KINKS_MORGUE_ALFRED_RADIO_01	抵达停尸房/MORGUE_ALFRED_RADIO_01	阿尔弗雷德	Robin is still not responding, sir. If his disappearance is related to Master Grayson’s murder…there must be a clue in that morgue!	罗宾还是没有回话，先生。他失踪要是跟格雷森少爷的命案有关……那间停尸房里一定有线索！
+DIALOGUE_KINKS_MORGUE_ALFRED_RADIO_02	抵达停尸房/MORGUE_ALFRED_RADIO_02	阿尔弗雷德	Robin is still not responding, sir. Let’s hope there’s some clue in that morgue	罗宾还是没有回话，先生。但愿那间停尸房里能有线索。
+DIALOGUE_KINKS_MORGUE_BM_INTRO_01	抵达停尸房/MORGUE_BM_INTRO_01	蝙蝠侠	The victims of the Iceberg Lounge bombing.	冰山俱乐部爆炸案的死者。
+DIALOGUE_KINKS_MORGUE_BM_INTRO_01a	抵达停尸房/MORGUE_BM_INTRO_01a	蝙蝠侠	The coroner’s report could help me determine what happened.	法医的报告也许能帮我弄清出了什么事。
+DIALOGUE_KINKS_MORGUE_BM_INTRO_02	抵达停尸房/MORGUE_BM_INTRO_02	蝙蝠侠	The coroner identified a piece of shrapnel in one of the bodies Looks like a fragment of the bomb’s detonator. I need to analyse the bodies with the Forensics Scanner. Find enough fragments and I can determine the origin of the device.	法医在其中一具尸体里发现了一块弹片，像是炸弹引爆器的碎片。我得用取证扫描仪分析这些尸体。找到足够的碎片，我就能确定这个装置的来源。
+DIALOGUE_KINKS_MORGUE_BM_INTRO_03	抵达停尸房/MORGUE_BM_INTRO_03	蝙蝠侠	The coroner’s report may contain clues to assist with my analysis of the bodies.	法医的报告里也许有线索，能帮我分析这些尸体。
+DIALOGUE_KINKS_MORGUE_NEED_SCANNER_01	抵达停尸房/MORGUE_NEED_SCANNER_01	蝙蝠侠	I need the Forensics Scanner to search for evidence.	我得用取证扫描仪来搜查证据。
+DIALOGUE_KINKS_MORGUE_CORONER_ENTRY_1_01	法医的录音/MORGUE_CORONER_ENTRY_1_01	麦卡锡医生	Gotham City Coroner’s Office Autopsy Report. Performed 04:30 October 23 by Dr. McCarthy. No assistant present.	哥谭市法医办公室，尸检报告。10月23日4:30，由麦卡锡医生进行。无助手在场。
+DIALOGUE_KINKS_MORGUE_CORONER_ENTRY_1_02	法医的录音/MORGUE_CORONER_ENTRY_1_02	麦卡锡医生	Entry 1. So what do we have, here? A bombing. Great. Third one this month. Victims are… three Caucasian males, all mid-to late twenties. Cause of death: well, murder, obviously, it’s Gotham. I’m so bored of murder. Someone, please, fall off a roof.	第1条。好了，看看这儿有什么。炸弹爆炸。太好了。这个月第三起了。死者是……三名白人男性，都是二十五六到快三十岁。死因：这个嘛，谋杀，还用说，这可是哥谭。我真是看腻谋杀了。拜托，来个人从屋顶摔下来吧。
+DIALOGUE_KINKS_MORGUE_CORONER_ENTRY_1_03	法医的录音/MORGUE_CORONER_ENTRY_1_03	麦卡锡医生	OK, victims show signs of overpressurization and internal bleeding caused by the detonation of an explosive device. Like we haven’t seen that before. There are shrapnel wounds all over the bodies. I should take a closer look.	好，死者有冲击波超压伤和内出血的迹象，由爆炸装置引爆造成。说得好像我们以前没见过似的。尸体上到处都是弹片伤。我该仔细看看。
+DIALOGUE_KINKS_MORGUE_CORONER_ENTRY_2_01	法医的录音/MORGUE_CORONER_ENTRY_2_01	麦卡锡医生	Entry 2. Seems at least one of the victims survived the initial blast, and then bled out slowly due to shrapnel wounds in the shoulder and abdomen. Nasty way to go - very clichéd.	第2条。好像至少有一名死者没有当场炸死，是后来肩膀和腹部的弹片伤慢慢失血而死的。死得真惨——也真老套。
+DIALOGUE_KINKS_MORGUE_CORONER_ENTRY_3_01	法医的录音/MORGUE_CORONER_ENTRY_3_01	麦卡锡医生	Entry 3. I’m unable to confirm cause of death on one of the bodies. It seems this fellow was simultaneously hit by the explosion and a piece of debris lodging itself in his skull. I’ve never actually seen that before! Well done, my friend, well done indeed. Oh yes, and there’s a shrapnel wound in the thigh too.	第3条。其中一具尸体，我没法确认死因。这家伙好像是同时被爆炸击中，又被一块碎片扎进了头骨。这我还真从来没见过！干得好，朋友，干得真好。哦对了，大腿上还有一处弹片伤。
+DIALOGUE_KINKS_MORGUE_CORONER_ENTRY_4_01	法医的录音/MORGUE_CORONER_ENTRY_4_01	麦卡锡医生	Entry 4. Well this is a surprise. The shrapnel’s not just exploded furniture and drywall. I think there’s a piece of the bomb itself inside the third victim’s soleus. There’s another shrapnel wound in the chest. They’ve probably all got pieces inside of them. I can’t wait ’til morning, I’m gonna whack these piñatas and see if any more candy falls out.	第4条。哟，这可真意外。这些弹片，不光是炸碎的家具和石膏板。我看，第三名死者的比目鱼肌里，有一块炸弹本身的碎片。胸口还有一处弹片伤。他们身体里八成都有碎片。我等不到早上了，我要敲敲这几个彩罐，看看还会不会掉出糖来。
+DIALOGUE_KINKS_MORGUE_CORONER_JOKER_01	法医的录音/MORGUE_CORONER_JOKER_01	小丑	Gotham City Coroner’s Office Autopsy Report. Performed 04:25pm October 23 by Dr. J Reko. No assistant present. They’re dead, Bats. And it’s all your fault.	哥谭市法医办公室，尸检报告。10月23日下午4:25，由肖绸医生进行。无助手在场。他们死了，蝙蝠仔。全都怪你。
+DIALOGUE_KINKS_MORGUE_BODY_A_FIRST_01	检查三具尸体/MORGUE_BODY_A_FIRST_01	蝙蝠侠	Jackie Flynn. The witness. Target of the assassination.	杰基·弗林。那个目击者。暗杀的目标。
+DIALOGUE_KINKS_MORGUE_BODY_A_FIRST_02	检查三具尸体/MORGUE_BODY_A_FIRST_02	蝙蝠侠	There could be shrapnel anywhere in the bodies. I can analyze both the bone and muscle layers by switching modes on the Forensics Scanner.	尸体里任何地方都可能有弹片。切换取证扫描仪的模式，骨骼层和肌肉层我都能分析。
+DIALOGUE_KINKS_MORGUE_BODY_A_BONE_01	检查三具尸体/MORGUE_BODY_A_BONE_01	蝙蝠侠	A detonator fragment lodged in the victim’s skull.	一块引爆器碎片，嵌在死者的头骨里。
+DIALOGUE_KINKS_MORGUE_BODY_A_MUSCLE_01	检查三具尸体/MORGUE_BODY_A_MUSCLE_01	蝙蝠侠	A piece of the detonator lodged in the adductor muscle of the victim’s thigh.	一块引爆器碎片，嵌在死者大腿的内收肌里。
+DIALOGUE_KINKS_MORGUE_BODY_A_MORE_01	检查三具尸体/MORGUE_BODY_A_MORE_01	蝙蝠侠	There must be more here.	这里一定还有。
+DIALOGUE_KINKS_MORGUE_BODY_A_DONE_01	检查三具尸体/MORGUE_BODY_A_DONE_01	蝙蝠侠	There could be more of the detonator shrapnel in the remaining two victims.	另外两名死者身上，可能还有引爆器的弹片。
+DIALOGUE_KINKS_MORGUE_BODY_B_FIRST_01	检查三具尸体/MORGUE_BODY_B_FIRST_01	蝙蝠侠	Tony Flynn, the witnesses’ brother. Not the target. Just collateral damage.	托尼·弗林，目击者的兄弟。不是目标。只是受了连累。
+DIALOGUE_KINKS_MORGUE_BODY_B_BONE_01	检查三具尸体/MORGUE_BODY_B_BONE_01	蝙蝠侠	A detonator fragment lodged in the victim’s clavicle.	一块引爆器碎片，嵌在死者的锁骨里。
+DIALOGUE_KINKS_MORGUE_BODY_B_MUSCLE_01	检查三具尸体/MORGUE_BODY_B_MUSCLE_01	蝙蝠侠	Part of the bomb’s detonator punctured the lower abdomen.	炸弹引爆器的一部分，刺穿了下腹部。
+DIALOGUE_KINKS_MORGUE_BODY_C_FIRST_01	检查三具尸体/MORGUE_BODY_C_FIRST_01	蝙蝠侠	Charlie Vaughn. Mid-ranking Penguin enforcer and friend of Jackie Flynn.	查理·沃恩。企鹅人的中层打手，杰基·弗林的朋友。
+DIALOGUE_KINKS_MORGUE_BODY_C_BONE_01	检查三具尸体/MORGUE_BODY_C_BONE_01	蝙蝠侠	A detonator fragment buried in the manubrium sterni. Partial serial number.	一块引爆器碎片，扎进了胸骨柄。上面有部分序列号。
+DIALOGUE_KINKS_MORGUE_BODY_C_MUSCLE_01	检查三具尸体/MORGUE_BODY_C_MUSCLE_01	蝙蝠侠	A fragment of the detonator cut through the victim’s soleus	一块引爆器碎片，割穿了死者的比目鱼肌。
+DIALOGUE_KINKS_MORGUE_LAYER_SWITCH_BONE_01	寻找弹片时的提示/MORGUE_LAYER_SWITCH_BONE_01	蝙蝠侠	I can’t find any shrapnel in the bone layer. I should examine the muscle layer.	骨骼层里我找不到弹片。我该检查肌肉层。
+DIALOGUE_KINKS_MORGUE_LAYER_SWITCH_BONE_02	寻找弹片时的提示/MORGUE_LAYER_SWITCH_BONE_02	蝙蝠侠	There could be more shrapnel from the detonator in the muscle layer.	肌肉层里可能还有引爆器的弹片。
+DIALOGUE_KINKS_MORGUE_LAYER_SWITCH_BONE_03	寻找弹片时的提示/MORGUE_LAYER_SWITCH_BONE_03	蝙蝠侠	I’ve examined the bone layer. I should check for shrapnel in the muscle layer.	骨骼层我检查过了。我该看看肌肉层里有没有弹片。
+DIALOGUE_KINKS_MORGUE_LAYER_SWITCH_MUSCLE_01	寻找弹片时的提示/MORGUE_LAYER_SWITCH_MUSCLE_01	蝙蝠侠	The muscles seem clean, there could be more shrapnel in the bone layer.	肌肉里好像没有，骨骼层里可能还有弹片。
+DIALOGUE_KINKS_MORGUE_LAYER_SWITCH_MUSCLE_02	寻找弹片时的提示/MORGUE_LAYER_SWITCH_MUSCLE_02	蝙蝠侠	Can’t see anything more in the muscle layer. I should study the bone layer.	肌肉层里看不到别的了。我该研究骨骼层。
+DIALOGUE_KINKS_MORGUE_LAYER_SWITCH_MUSCLE_03	寻找弹片时的提示/MORGUE_LAYER_SWITCH_MUSCLE_03	蝙蝠侠	There could be more fragments of the detonator in the bone layer.	骨骼层里可能还有引爆器的碎片。
+DIALOGUE_KINKS_MORGUE_SHRAPNEL_HINTS_DIFFERENT_LAYER_01	寻找弹片时的提示/MORGUE_SHRAPNEL_HINTS_DIFFERENT_LAYER_01	蝙蝠侠	I should search the other tissue layers	我该搜查其他组织层。
+DIALOGUE_KINKS_MORGUE_SHRAPNEL_HINTS_DIFFERENT_LAYER_02	寻找弹片时的提示/MORGUE_SHRAPNEL_HINTS_DIFFERENT_LAYER_02	蝙蝠侠	Nothing in this tissue. Maybe if I search a different layer.	这层组织里什么都没有。也许我该换一层搜。
+DIALOGUE_KINKS_MORGUE_SHRAPNEL_HINTS_DIFFERENT_LAYER_03	寻找弹片时的提示/MORGUE_SHRAPNEL_HINTS_DIFFERENT_LAYER_03	蝙蝠侠	The shrapnel might be embedded in a different tissue layer.	弹片也许嵌在另一层组织里。
+DIALOGUE_KINKS_MORGUE_SHRAPNEL_HINTS_DIFFERENT_BODY_01	寻找弹片时的提示/MORGUE_SHRAPNEL_HINTS_DIFFERENT_BODY_01	蝙蝠侠	There doesn’t seem to be any more shrapnel in this body.	这具尸体里，好像没有弹片了。
+DIALOGUE_KINKS_MORGUE_SHRAPNEL_HINTS_DIFFERENT_BODY_02	寻找弹片时的提示/MORGUE_SHRAPNEL_HINTS_DIFFERENT_BODY_02	蝙蝠侠	The other bodies might contain more fragments of the detonator.	其他尸体里，可能还有引爆器的碎片。
+DIALOGUE_KINKS_MORGUE_SHRAPNEL_HINTS_DIFFERENT_BODY_03	寻找弹片时的提示/MORGUE_SHRAPNEL_HINTS_DIFFERENT_BODY_03	蝙蝠侠	No more shrapnel here. I should check the other bodies.	这里没有弹片了。我该检查其他尸体。
+DIALOGUE_KINKS_MORGUE_SHRAPNEL_HINTS_NONE_HERE_01	寻找弹片时的提示/MORGUE_SHRAPNEL_HINTS_NONE_HERE_01	蝙蝠侠	Nothing here, I need to keep searching	这里什么都没有，我得继续搜。
+DIALOGUE_KINKS_MORGUE_SHRAPNEL_HINTS_NONE_HERE_02	寻找弹片时的提示/MORGUE_SHRAPNEL_HINTS_NONE_HERE_02	蝙蝠侠	No shrapnel here	这里没有弹片。
+DIALOGUE_KINKS_MORGUE_SHRAPNEL_HINTS_NONE_HERE_03	寻找弹片时的提示/MORGUE_SHRAPNEL_HINTS_NONE_HERE_03	蝙蝠侠	No shrapnel at this location.	这个位置没有弹片。
+DIALOGUE_KINKS_MORGUE_SHRAPNEL_HINTS_LAST_BODY_01	寻找弹片时的提示/MORGUE_SHRAPNEL_HINTS_LAST_BODY_01	蝙蝠侠	There’s nothing more here. I should examine the third body.	这里没有别的了。我该检查第三具尸体。
+DIALOGUE_KINKS_MORGUE_ONE_BODY_LEFT_01	寻找弹片时的提示/MORGUE_ONE_BODY_LEFT_01	蝙蝠侠	There isn’t enough here to trace the detonator’s origin. I need to examine the third victim.	光靠这些，还查不出引爆器的来源。我得检查第三名死者。
+DIALOGUE_KINKS_MORGUE_ALL_SCANNED_01	拼合引爆器/MORGUE_ALL_SCANNED_01	蝙蝠侠	The fragments are mangled, twisted - but if I use the Batcomputer to simulate their original shape I should be able to reconstruct the detonator and identify the serial number.	碎片都变形、扭曲了，不过，要是用蝙蝠电脑模拟它们原来的形状，我应该能重建引爆器，查出序列号。
+DIALOGUE_KINKS_MORGUE_ALL_SCANNED_02	拼合引爆器/MORGUE_ALL_SCANNED_02	蝙蝠电脑	Generating reconstruction.	正在生成重建画面。
+DIALOGUE_KINKS_MORGUE_FORENSICS_COMPLETE_01	拼合引爆器/MORGUE_FORENSICS_COMPLETE_01	蝙蝠侠	The device was registered to CityVision Demolitions. They’re demolishing an old sewer system beneath Founders’ Island.	这个装置登记在城市视讯拆除公司名下。他们正在拆除创始人岛下面一处老旧的下水道系统。
+DIALOGUE_KINKS_MORGUE_FORENSICS_COMPLETE_02	拼合引爆器/MORGUE_FORENSICS_COMPLETE_02	蝙蝠侠	The sewer could be the killer’s hideout. If I target our scanners on this area, maybe I can pick up Robin’s transmitter.	那条下水道，也许就是凶手的藏身处。要是把我们的扫描仪对准那片区域，我也许能接收到罗宾的发信器。
+DIALOGUE_KINKS_MORGUE_FORENSICS_COMPLETE_02b	拼合引爆器/MORGUE_FORENSICS_COMPLETE_02b	蝙蝠电脑	Scanning…	正在扫描……
+DIALOGUE_KINKS_MORGUE_FORENSICS_COMPLETE_02c	拼合引爆器/MORGUE_FORENSICS_COMPLETE_02c	蝙蝠电脑	Decrypting radio signal.	正在解密无线电信号。
+DIALOGUE_KINKS_MORGUE_FORENSICS_COMPLETE_03	拼合引爆器/MORGUE_FORENSICS_COMPLETE_03	罗宾	Alfred… Batman… to sewer… a trap.	阿尔弗雷德……蝙蝠侠……到下水道……陷阱。
+DIALOGUE_KINKS_MORGUE_FORENSICS_COMPLETE_04	拼合引爆器/MORGUE_FORENSICS_COMPLETE_04	蝙蝠侠	He’s alive. But in danger. I’m coming, Tim.	他还活着。但有危险。我来了，蒂姆。
+DIALOGUE_KINKS_MORGUE_EVIDENCE_01	证物说明：撬棍、血样、手枪、短棍/MORGUE_EVIDENCE_01	蝙蝠电脑	Evidence number 425-176 - Crowbar recovered from Arkham Asylum. DNA evidence confirms it was used by The Joker during the torture of Jason Todd.	证物编号425-176——撬棍，取自阿卡姆疯人院。DNA证据证实，小丑折磨杰森·托德时使用过它。
+DIALOGUE_KINKS_MORGUE_EVIDENCE_02	证物说明：撬棍、血样、手枪、短棍/MORGUE_EVIDENCE_02	蝙蝠电脑	Evidence number 374-253 - The Joker’s Titan-infected blood, part of a batch delivered to hospitals during the Arkham City incident in an attempt to force Batman to develop a cure.	证物编号374-253——小丑受泰坦感染的血液，是阿卡姆之城事件期间送往各家医院的一批血液的一部分，目的是逼迫蝙蝠侠研制解药。
+DIALOGUE_KINKS_MORGUE_EVIDENCE_03	证物说明：撬棍、血样、手枪、短棍/MORGUE_EVIDENCE_03	蝙蝠电脑	Evidence number 142-503 - Handgun used by The Joker when he assaulted Barbara Gordon in her own home, leaving her paralysed from the waist down.	证物编号142-503——手枪，小丑袭击芭芭拉·戈登时使用，事发地点是她自己家中，导致她腰部以下瘫痪。
+DIALOGUE_KINKS_MORGUE_EVIDENCE_04	证物说明：撬棍、血样、手枪、短棍/MORGUE_EVIDENCE_04	蝙蝠电脑	Evidence number 761-425 - Escrima stick belonging to the vigilante known as Nightwing. Recovered from the scene of his murder at 2768 Roud Court, Bleake Island.	证物编号761-425——短棍，属于名为夜翼的义警。取自他遇害的现场，布里克岛劳德巷2768号。
+DIALOGUE_KINKS_BATCAVE_FIRST_VISIT_JT_VIDEO_01	蝙蝠洞的录像：小丑折磨杰森·托德/BATCAVE_FIRST_VISIT_JT_VIDEO_01	阿尔弗雷德	Must we relive this so often, Master Bruce?	这一幕，我们非得一遍遍重看吗，布鲁斯少爷？
+DIALOGUE_KINKS_BATCAVE_JT_VIDEO_01	蝙蝠洞的录像：小丑折磨杰森·托德/BATCAVE_JT_VIDEO_01	小丑	Have you got something to tell the nice man, Jason?	你有话要跟这位好心的先生说吗，杰森？
+DIALOGUE_KINKS_BATCAVE_JT_VIDEO_02	蝙蝠洞的录像：小丑折磨杰森·托德/BATCAVE_JT_VIDEO_02	杰森·托德	My name is Jason Todd.	我叫杰森·托德。
+DIALOGUE_KINKS_BATCAVE_JT_VIDEO_03	蝙蝠洞的录像：小丑折磨杰森·托德/BATCAVE_JT_VIDEO_03	小丑	Who do you hate?	你恨谁？
+DIALOGUE_KINKS_BATCAVE_JT_VIDEO_04	蝙蝠洞的录像：小丑折磨杰森·托德/BATCAVE_JT_VIDEO_04	杰森·托德	Batman.	蝙蝠侠。
+DIALOGUE_KINKS_BATCAVE_JT_VIDEO_05	蝙蝠洞的录像：小丑折磨杰森·托德/BATCAVE_JT_VIDEO_05	小丑	Excellent. Of course you do.	太好了。你当然恨他。
+DIALOGUE_KINKS_BATCAVE_JT_VIDEO_06	蝙蝠洞的录像：小丑折磨杰森·托德/BATCAVE_JT_VIDEO_06	小丑	Did you get that, Bats? Kid’s not yours any more. He’s mine. Mine, mine, mine. To do with as I wish.	你听清楚了吗，蝙蝠仔？这孩子不是你的了。他是我的。我的，我的，我的。我想怎么摆弄就怎么摆弄。
+DIALOGUE_KINKS_BATCAVE_JT_VIDEO_07	蝙蝠洞的录像：小丑折磨杰森·托德/BATCAVE_JT_VIDEO_07	小丑	Hey, I never asked. What’s the big secret? Who is the big, bad bat? His name. Tell me!	嘿，我从来没问过呢。那个天大的秘密是什么？那只大坏蝙蝠到底是谁？他的名字。告诉我！
+DIALOGUE_KINKS_BATCAVE_JT_VIDEO_08	蝙蝠洞的录像：小丑折磨杰森·托德/BATCAVE_JT_VIDEO_08	杰森·托德	Of course, sir. It’s-	好的，先生。他是——
+DIALOGUE_KINKS_BATCAVE_JT_VIDEO_09	蝙蝠洞的录像：小丑折磨杰森·托德/BATCAVE_JT_VIDEO_09	小丑	Never could stand a tattletale. That’s why I like to work alone. No one to spoil the punch line.	我最受不了告密鬼。所以我才喜欢单干。没人会抢先抖包袱。
+DIALOGUE_KINKS_BATCAVE_JT_VIDEO_10	蝙蝠洞的录像：小丑折磨杰森·托德/BATCAVE_JT_VIDEO_10	小丑	You should try it some time. After all, you’ve seen what happens when you drag your friends into this crazy little game of ours.	你也该试试。毕竟，把朋友拖进咱们这个疯狂的小游戏会有什么下场，你也看到了。

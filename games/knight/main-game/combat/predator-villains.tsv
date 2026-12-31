@@ -1,0 +1,289 @@
+id	scene	speaker	en	zh
+Pred_Ds_Background_Generic_01	pred_ds_background_generic	丧钟	You fight like an old man, where’s the fury gone?	你打起来像个老头，那股怒火哪儿去了？
+Pred_Ds_Background_Generic_02	pred_ds_background_generic	丧钟	I’m not the Arkham Knight, this isn’t personal and I do not retreat after a setback. I will end this, Bat, before the break of dawn.	我不是阿卡姆骑士，这不是私人恩怨，受了挫折我也不会退缩。天亮之前，我会了结这一切，蝙蝠。
+Pred_Ds_Background_Generic_03	pred_ds_background_generic	丧钟	You’re a hunter, Batman. A guerrilla. You’re good, but this is a different kind of war.	你是个猎人，蝙蝠侠。打游击的。你很厉害，可这是另一种战争。
+Pred_Ds_Background_Generic_04	pred_ds_background_generic	丧钟	It’s been a long night, Batman. The old bones starting to ache?	这一夜可真长啊，蝙蝠侠。老骨头开始疼了吧？
+Pred_Ds_Background_Generic_05	pred_ds_background_generic	丧钟	You think you can beat these men? They’ve got a real commander now.	你以为你打得过这些人？现在他们有真正的指挥官了。
+Pred_Ds_Background_Generic_06	pred_ds_background_generic	丧钟	I’ve been waiting. I always knew I’d get another shot at you.	我一直在等。我早就知道，还会有机会再跟你较量。
+Pred_Ds_Background_Generic_07	pred_ds_background_generic	丧钟	I respect you, Batman. It’s been too long since I killed a man worthy of that.	我尊敬你，蝙蝠侠。我已经太久没杀过配得上这份尊敬的人了。
+Pred_Ds_Background_Intrupt_Chkin_01	pred_ds_background_intrupt_chkin	丧钟	Possible man down. Search the area. Find him.	可能有人倒下了。搜索这一带。找到他。
+Pred_Ds_Background_Ledge_Attack_Intro_01	pred_ds_background_ledge_attack_intro	丧钟	Watch the ledges, the overhangs! He waits where you won’t expect.	盯住平台边缘，还有悬空的地方！他会等在你们想不到的地方。
+Pred_Ds_Background_Ledge_Attack_Repeat_01	pred_ds_background_ledge_attack_repeat	丧钟	Sweep those ledges!	搜查那些平台边缘！
+Pred_Ds_Background_Ledge_Attack_Repeat_02	pred_ds_background_ledge_attack_repeat	丧钟	The ledges! Look DOWN you idiots!	平台边缘！往“下”看，你们这些白痴！
+Pred_Ds_Background_Ledge_Attack_Repeat_03	pred_ds_background_ledge_attack_repeat	丧钟	He’s hanging from the ledges! Keep watch!	他挂在平台边缘上！盯紧了！
+Pred_Ds_Background_No_Sighting_01	pred_ds_background_no_sighting	丧钟	Do not drop your guard, do not lower your guns. Do not let him strike.	别放松警惕，别放下枪。别让他有机会出手。
+Pred_Ds_Background_No_Sighting_02	pred_ds_background_no_sighting	丧钟	Keep searching. He’s there. Trust me.	继续搜。他就在那儿。相信我。
+Pred_Ds_Background_No_Sighting_03	pred_ds_background_no_sighting	丧钟	Flush him out.	把他逼出来。
+Pred_Ds_Background_No_Sighting_04	pred_ds_background_no_sighting	丧钟	You’re patient, Batman. It’s what’s kept you alive so long. But these men will find you.	你很有耐心，蝙蝠侠。你能活这么久，靠的就是这个。可这些人会找到你的。
+Pred_Ds_Background_No_Sighting_05	pred_ds_background_no_sighting	丧钟	The Batman knows when to wait, when to watch and when to attack. But so do you. Stay alert.	蝙蝠侠知道什么时候该等，什么时候该看，什么时候该进攻。可你们也知道。保持警觉。
+Pred_Ds_Background_Silent_Takedown_Intro_01	pred_ds_background_silent_takedown_intro	丧钟	Divide and conquer, right Batman? You know the art of war. Double up! Cover each other’s backs, now!	分而治之，对吧，蝙蝠侠？你懂得兵法。两人一组！互相掩护背后，快！
+Pred_Ds_Floor_Grates_Intro_01	pred_ds_floor_grates_intro	丧钟	The Bat’s gone to ground. Flush him out?	那只蝙蝠钻到地下去了。把他逼出来！
+Pred_Ds_Floor_Grates_Intro_02	pred_ds_floor_grates_intro	丧钟	The floor grates! Take them out!	地板格栅！把它们炸掉！
+Pred_Ds_Floor_Grates_Intro_03	pred_ds_floor_grates_intro	丧钟	He’s using the grates. Get rid of them.	他在利用那些格栅。把它们除掉。
+Pred_Ds_Floor_Grates_Use_Grenade_01	pred_ds_floor_grates_use_grenade	丧钟	You’ve got grenades. Flush him out!	你们有手榴弹。把他逼出来！
+Pred_Ds_Floor_Grates_Use_Grenade_02	pred_ds_floor_grates_use_grenade	丧钟	He’s using the floor grates! Grenade him!	他在利用地板格栅！拿手榴弹炸他！
+Pred_Ds_Floor_Grates_Use_Grenade_03	pred_ds_floor_grates_use_grenade	丧钟	He’s in the floor! Light him up!	他在地板下面！炸他！
+Pred_Ds_Mine_Combined_Grates_01	pred_ds_mine_combined_grates	丧钟	He’s in the floor. Take out his exits and make sure there’s mines waiting for him when you do.	他在地板下面。炸掉他的出口，你们动手之前，先确保有地雷等着他。
+Pred_Ds_Mine_Combined_Ledge_01	pred_ds_mine_combined_ledge	丧钟	Watch the ledges, he can catch you off-guard. And start mining the floor!	盯住平台边缘，他会趁你们不备下手。还有，开始在地面布雷！
+Pred_Ds_Mine_Combined_Silent_Tk_01	pred_ds_mine_combined_silent_tk	丧钟	He’s creeping up behind you! Watch your backs and mine the ground.	他会从你们背后摸上来！小心背后，在地面布雷。
+Pred_Ds_Mine_Combined_Vantage_Points_01	pred_ds_mine_combined_vantage_points	丧钟	He’s striking from above. Take out his vantage points and make sure the ground’s mined, too.	他从上头袭击。炸掉他的制高点，地面也要布上雷。
+Pred_Ds_Mine_Combined_Vents_01	pred_ds_mine_combined_vents	丧钟	He’s in the vents. Mine the ground. Flush him out.	他在通风管道里。在地面布雷。把他逼出来。
+Pred_Ds_Mine_Combined_Weak_Walls_01	pred_ds_mine_combined_weak_walls	丧钟	He’s using explosives on the walls - get some of your own on the ground.	他在用炸药炸墙，你们也在地上放点自己的炸药。
+Pred_Ds_Mine_Follow_Up_01	pred_ds_mine_follow_up	丧钟	And mine the area, too!	还有，这一带也要布雷！
+Pred_Ds_Mine_Follow_Up_02	pred_ds_mine_follow_up	丧钟	And get some mines on the ground!	还有，在地上放些地雷！
+Pred_Ds_Mine_Follow_Up_03	pred_ds_mine_follow_up	丧钟	And start to mine the area, now.	还有，马上开始在这一带布雷。
+Pred_Ds_Mine_Follow_Up_04	pred_ds_mine_follow_up	丧钟	And start mining the floor.	还有，开始在地面布雷。
+Pred_Ds_Vantage_Points_Drop_Intro_Usemine_01	pred_ds_vantage_points_drop_intro_usemine	丧钟	Mine those vantage points! Let’s see what happens next time the Bat goes to roost.	在那些制高点上布雷！看看下回那只蝙蝠上去落脚，会怎么样。
+Pred_Ds_Vantage_Points_Glide_Kick_Intro_01	pred_ds_vantage_points_glide_kick_intro	丧钟	Take away his high ground! Destroy those vantage points! Right now!	夺走他的高处优势！毁掉那些制高点！马上！
+Pred_Ds_Vantage_Points_Invert_Td_Use_Mine_01	pred_ds_vantage_points_invert_td_use_mine	丧钟	Ah, the Batman’s favorite trick! Careful beneath those vantage points. Mine them.	啊，蝙蝠侠最爱的招数！从那些制高点底下走，要小心。在上头布雷。
+Pred_Ds_Vantage_Points_Repeat_Use_Mine_01	pred_ds_vantage_points_repeat_use_mine	丧钟	He’s still attacking from above! Get those perches mined!	他还在从上头袭击！在那些落脚点上布雷！
+Pred_Ds_Voicesynth_01	pred_ds_voicesynth	丧钟	The Knight’s gone! Don’t fall for the Batman’s trick. You answer to me.	骑士走了！别上蝙蝠侠的当。你们听我的。
+Pred_Ds_Wallvent_Intro_01	pred_ds_wallvent_intro	丧钟	He’s in the walls. Grenades! Flush the bastard out.	他在墙里。手榴弹！把那混蛋逼出来。
+Pred_Ds_Wallvent_Repeat_01	pred_ds_wallvent_repeat	丧钟	Grenade in the vent! Now!	往通风管道里扔手榴弹！快！
+Pred_Ds_Weakwalls_Intro_01	pred_ds_weakwalls_intro	丧钟	Careful around weak walls, barricades, anything he can break through.	当心薄弱的墙、路障，凡是他能破开的东西，都要小心。
+Pred_Ds_Weakwalls_Repeat_01	pred_ds_weakwalls_repeat	丧钟	Stay away from weak walls!	离薄弱的墙远点！
+Pred_Hq_Generic_01	pred_hq_generic	哈莉·奎茵	What are you dumbasses waiting for? Shoot him in the heart! No, scratch that, he don’t have a heart! If he did, my puddin would still be around. Shoot him in his stupid, ugly face!	你们这帮蠢货还等什么？朝他心脏开枪！不对，当我没说，他没有心！他要是有心，我的小布丁就还在。朝他那张又蠢又丑的脸开枪！
+Pred_Hq_Generic_02	pred_hq_generic	哈莉·奎茵	When we’re through with you, they’re gonna be scraping you off this roof with a shovel!	等我们收拾完你，他们就得拿铲子，把你从这屋顶上刮下来了！
+Pred_Hq_Generic_03	pred_hq_generic	哈莉·奎茵	You’re gonna pay for what you did to my puddin. And when you see him in the afterlife, tell him Harley sent ya!	你对我的小布丁做的事，得付出代价。等你在阴间见到他，告诉他，是哈莉送你去的！
+Pred_Hq_Generic_04	pred_hq_generic	哈莉·奎茵	You got a lot of nerve comin’ here, B-man. I’ve got three new Jokers and a whole army of idiots just waiting for a piece of you.	你居然敢到这儿来，胆子不小啊，蝙蝠佬。我这儿有三个新小丑，还有一整支白痴军队，都等着收拾你呢。
+Pred_Hq_Generic_05	pred_hq_generic	哈莉·奎茵	You ain’t getting in here, Bat-brain. These Jokers are mine. It’s what Mister J woulda wanted.	你进不来的，蝙蝠脑袋。这些小丑是我的。J先生也会希望这样的。
+Pred_Hq_Generic_06	pred_hq_generic	哈莉·奎茵	Kill him, dumbasses! You don’t wanna know what he’s done to this Joker-lady.I ain’t never seen a case of Stockholm Syndrome this bad! Don’t worry sweetheart! I’m a psychiatrist!	杀了他，蠢货们！他对这位小丑女士做了什么，你们不会想知道的。斯德哥尔摩综合征这么严重的，我还从来没见过！别担心，亲爱的！我可是精神科医生！
+Pred_Hq_Mandown_01	pred_hq_mandown	哈莉·奎茵	Listen you dumbasses, Mr. J. left me a list of ways to discipline you idiots for screwing up. I haven’t read it yet ’cause thinking of him hurts so bad… BUT I WILL!	听着，蠢货们，J先生给我留了一张单子，上面写着你们这帮白痴搞砸了该怎么罚。我还没看，因为一想到他，心里就好疼……可我“会看的”！
+Pred_Hq_Mandown_02	pred_hq_mandown	哈莉·奎茵	You’re embarrassing yourselves! You know what Mr. J would say? He’d say, “Harley! This is all your fault!” and then he’d punish me.	你们真是丢人现眼！你们知道J先生会怎么说吗？他会说：“哈莉！这全是你的错！”然后他就会惩罚我。
+Pred_Hq_Mandown_03	pred_hq_mandown	哈莉·奎茵	I’ve got three Jokers here, idiots! Three! D’ya remember what ONE Joker used to do to you when you screwed up. You don’t? Well you’re about to get triple reminded!	我这儿有三个小丑，白痴们！三个！还记得你们搞砸的时候，“一个”小丑会怎么对付你们吗？你们不记得了？那好，马上给你们三倍提个醒！
+Pred_Hq_Mandown_04	pred_hq_mandown	哈莉·奎茵	Look at you all, getting your heads smashed in, your bones broken, your windpipes crushed. My puddin woulda loved this!	看看你们，脑袋被砸扁，骨头被打断，气管被捏碎。我的小布丁看了一定喜欢！
+Pred_Hq_Mandown_05	pred_hq_mandown	哈莉·奎茵	Kill him! This was supposed to be the happiest day of my life! Three new Jokers! And you dumbasses are ruining it!	杀了他！今天本来该是我这辈子最幸福的一天！三个新小丑！都让你们这帮蠢货给毁了！
+Pred_Hq_Mandown_06	pred_hq_mandown	哈莉·奎茵	B-man! Why are you doing this? We just want our Mr. J back! And you dead! But mostly we just want our Mr. J!	蝙蝠佬！你为什么要这样？我们只想要我们的J先生回来！还想要你死！不过主要还是想要我们的J先生！
+Pred_Hq_Mandown_07	pred_hq_mandown	哈莉·奎茵	If there’s one thing my puddin’ taught me it’s how to motivate you goons . If you numbskulls don’t kill the Bat-brain soon you’ll be playing Russian Roulette with a single-barrel shotgun! Was that good?	要说小布丁教会了我什么，那就是怎么激励你们这帮打手。你们这些木头脑袋，要是不快点杀了那个蝙蝠脑袋，就等着拿单管霰弹枪玩俄罗斯轮盘赌吧！这么说还行吗？
+Pred_Hq_No_Sighting_01	pred_hq_no_sighting	哈莉·奎茵	You scared, B-man? You should be! I’ve got three new Jokers here and they all want you dead!	你怕了吗，蝙蝠佬？你是该怕！我这儿有三个新小丑，个个都想要你死！
+Pred_Hq_No_Sighting_02	pred_hq_no_sighting	哈莉·奎茵	You can’t hide forever, B-man. I know you’re out there. We found your Jokers and we’re gonna find you!	你躲不了一辈子的，蝙蝠佬。我知道你就在外头。我们找到了你那几个小丑，也会找到你！
+Pred_Hq_No_Sighting_03	pred_hq_no_sighting	哈莉·奎茵	Where did he go?! Find him before he finds you!	他去哪儿了？！趁他没找到你们，先找到他！
+Pred_Hq_Numdown_01	pred_hq_numdown	哈莉·奎茵	Well, that didn’t take long! Next one of you idiots to go down gets to be Big Al’s new punchbag.	哈，这么快就倒了一个！你们这帮白痴，下一个倒下的，就去给大阿尔当新沙袋。
+Pred_Hq_Numdown_Three_01	pred_hq_numdown_three	哈莉·奎茵	How hard is it to point that gun between his pointy ears and open fire?!	把枪对准他那两只尖耳朵中间，然后开火，有那么难吗？！
+Pred_Hq_Numdown_Two_01	pred_hq_numdown_two	哈莉·奎茵	Another one? Really? Work together, dumbasses!	又一个？真的假的？配合一下啊，蠢货们！
+Pred_Hq_Numleft_01	pred_hq_numleft	哈莉·奎茵	You’re the only one left, chowderhead. So stop looking so scared and kill that bat-faced loser!	就剩你一个了，呆瓜。别一副害怕的样子，去杀了那个蝙蝠脸的废物！
+Pred_Hq_Numleft_Three_01	pred_hq_numleft_three	哈莉·奎茵	Three left? Looks like I’m running out of idiots!	就剩三个了？看来我的白痴快用完了！
+Pred_Hq_Numleft_Two_01	pred_hq_numleft_two	哈莉·奎茵	How many morons does it take to kill a bat? I’m guessin’ it’s more than two. Prove me wrong dumbasses!	杀一只蝙蝠，需要几个白痴？我猜两个不够。证明我猜错了啊，蠢货们！
+Pred_Hq_Voicesynth_01	pred_hq_voicesynth	哈莉·奎茵	Listen to me! Stop listening to me! That stupid Bat-Brained loser is copying my voice somehow. Ignore what I’m saying.	听我说！别听我说！那个蠢蛋蝙蝠脑袋不知怎么的，在模仿我的声音。我说的话都别理。
+Pred_Hq_Voicesynth_02	pred_hq_voicesynth	哈莉·奎茵	I don’t know how he’s doing it, but he’s copying my voice! Ignore what I’m saying but not what I’m saying right now, OK?	不知道他是怎么弄的，可他在模仿我的声音！我说的话都别理，不过我现在说的这句除外，好吗？
+Pred_Hq_Voicesynth_03	pred_hq_voicesynth	哈莉·奎茵	I don’t know how he’s doin’ it, but he’s copying me and I don’t like it!	不知道他是怎么弄的，可他在模仿我，我不喜欢！
+Pred_Sc_Bg_No_Sighting_01	pred_sc_bg_no_sighting	稻草人	He’s still out there, waiting in the shadows. Lurking in the dark. A monster from childhood nightmares made real. A demon in the flesh.	他还在外面，在阴影中等待。潜伏在黑暗里。他是童年噩梦里的怪物，化作了现实。是有血有肉的恶魔。
+Pred_Sc_Bg_No_Sighting_02	pred_sc_bg_no_sighting	稻草人	As you recover from his last assault your heart rate will slow, your muscles will relax. Do not let this trick of biology lull you into thinking you’re safe.	从他上一次袭击中缓过来时，你们的心跳会放慢，肌肉会放松。别让这种生理上的把戏麻痹了你们，以为自己安全了。
+Pred_Sc_Bg_No_Sighting_03	pred_sc_bg_no_sighting	稻草人	Are you jumping at shadows? Dreading each corner you turn? You should be. He is still out there.	你们是不是草木皆兵？你们是不是每拐一个弯都心惊胆战？你们应该如此。他还在外面。
+Pred_Sc_Bg_No_Sighting_04	pred_sc_bg_no_sighting	稻草人	Fear evolved as a survival mechanism. It evolved to keep you safe from things that wished you harm. Batman is still hunting you. Cling to your fear.	恐惧是进化出来的生存机制。它的存在，是为了让你们远离那些想要伤害你们的东西。蝙蝠侠仍在猎杀你们。紧紧抓住你们的恐惧吧。
+Pred_Sc_Bg_No_Sighting_05	pred_sc_bg_no_sighting	稻草人	Do not mistake these lulls and pauses for the Batman’s retreat. They are theatre. He’s waiting to attack again, letting you anticipate the assault.	别把这些平静和停顿，误当成蝙蝠侠撤退了。那是一场戏。他在等着再次出击，让你们在等待中煎熬。
+Pred_Sc_Bg_Numdown_Eight_01	pred_sc_bg_numdown_eight	稻草人	Should you survive, you will find that increased synaptic plasticity has allowed your mind to record every aspect of this encounter with unusual clarity.	如果你们能活下来，就会发现，增强的突触可塑性，已经让你们的大脑异常清晰地记下了这次遭遇的每一个细节。
+Pred_Sc_Bg_Numdown_Eight_02	pred_sc_bg_numdown_eight	稻草人	These are pure, perfect memories, crystallized moments of fear.	这些是纯粹而完美的记忆，是凝成结晶的恐惧瞬间。
+Pred_Sc_Bg_Numdown_Five_01	pred_sc_bg_numdown_five	稻草人	By now, you will be in a state of heightened alertness, the glands in your brain pumping a surge of hormones - norepinephrine, hydrocortisone, adrenaline - through your insides.	到现在，你们应该已处于高度警觉的状态，脑中的腺体正把大量激素，去甲肾上腺素、氢化可的松、肾上腺素，泵入你们的体内。
+Pred_Sc_Bg_Numdown_Five_02	pred_sc_bg_numdown_five	稻草人	This is your fight-or-flight instinct calling. But let me be clear, you have no such choice.	这是你们“战斗或逃跑”的本能在召唤。但我要把话说清楚，你们没有这个选择。
+Pred_Sc_Bg_Numdown_Nine_01	pred_sc_bg_numdown_nine	稻草人	Some of you may never recover from this night. Your brain will rewire itself into a state of permanent fear response, a hair-trigger mechanism for panic that will have you bolting awake at night, clutching at your bedsheets, crying like a child.	你们当中，有些人也许永远走不出今夜。你们的大脑会重新布线，陷入永久的恐惧反应，变成一触即发的恐慌机关，让你们在夜里猛然惊醒，紧抓着床单，哭得像个孩子。
+Pred_Sc_Bg_Numdown_One_01	pred_sc_bg_numdown_one	稻草人	Give in to fear as your commander did and I will find you. Hold him off and you will be rewarded.	像你们的指挥官那样向恐惧屈服，我就会找到你们。拖住他，你们就会得到奖赏。
+Pred_Sc_Bg_Numdown_Seven_01	pred_sc_bg_numdown_seven	稻草人	Your pupils have by now dilated, in desperate, straining effort to pick out what they can in the dark. Your muscles have tensed in anticipation of the moment he strikes.	此刻，你们的瞳孔已经放大，拼命地、竭力地想在黑暗中辨认出什么。你们的肌肉已经绷紧，等着他出击的那一刻。
+Pred_Sc_Bg_Numdown_Seven_02	pred_sc_bg_numdown_seven	稻草人	Blood has been drawn away from your skin to serve more crucial functions. Perhaps you felt that - the cold chill of fear?	血液已从你们的皮肤抽离，去供应更重要的机能。也许你们感觉到了，恐惧的那股寒意？
+Pred_Sc_Bg_Numdown_Three_01	pred_sc_bg_numdown_three	稻草人	You are privileged, men. The brain’s fear mechanisms evolved in response to predation, to beasts hunting us in the dark.	你们很荣幸，各位。大脑的恐惧机制，正是为应对捕食者而进化出来的，为了应对在黑暗中猎杀我们的野兽。
+Pred_Sc_Bg_Numdown_Three_02	pred_sc_bg_numdown_three	稻草人	There can be few ordeals quite so evocative of our ancestral fears as this.	很少有什么磨难，能像眼前这样，唤起我们祖先的恐惧。
+Pred_Sc_Bg_Numdown_Two_01	pred_sc_bg_numdown_two	稻草人	Do you feel it, as he chips away at your number? The processes firing in your brains?	他一点一点蚕食你们的人数时，你们感觉到了吗？你们脑中那些被触发的反应？
+Pred_Sc_Bg_Numleft_One_01	pred_sc_bg_numleft_one	稻草人	Do you take pride in what you have reduced them to? The mewling babes your assaults exposed? I will do that to you, Dark Knight, I will peel back every layer of the Batman before the night is through.	你把他们变成这副模样，觉得骄傲吗？你的袭击，剥出了这些啼哭的婴儿。我也会这样对你，黑暗骑士，今夜结束之前，我会把蝙蝠侠一层一层地剥开。
+Pred_Sc_Bg_Numleft_Three_01	pred_sc_bg_numleft_three	稻草人	Look at them, Batman, as they quake in terror at the creature who strikes from the dark. This is how you like your prey, yes? We both use fear, Dark Knight. But only one of us understands it.	看看他们，蝙蝠侠，在那个从黑暗中出击的怪物面前，吓得瑟瑟发抖。你就喜欢猎物这个样子，对吧？我们都在使用恐惧，黑暗骑士。但我们当中只有一个人真正懂得它。
+Pred_Sc_Bg_Numleft_Two_01	pred_sc_bg_numleft_two	稻草人	Fear is not a cudgel, Batman. It’s not a sword, nor a shield. Fear is a scalpel, slicing cleanly through your victim’s pathetic pretensions to civility and exposing the whimpering beast within.	恐惧不是棍棒，蝙蝠侠。不是剑，也不是盾。恐惧是一把手术刀，干净利落地切开受害者那可悲的文明伪装，露出里面呜咽的野兽。
+Pred_Rh_Background_Generic_01	pred_rh_background_generic	阿卡姆骑士	You really think you can win, Batman? I know you better than you know yourself.	你真以为自己能赢，蝙蝠侠？我比你更了解你自己。
+Pred_Rh_Background_Generic_02	pred_rh_background_generic	阿卡姆骑士	You think you’re in control, don’t you? But behind that cowl you’re just a frightened little boy.	你以为一切尽在掌握，是吧？可在那头罩底下，你不过是个吓坏了的小男孩。
+Pred_Rh_Background_Generic_03	pred_rh_background_generic	阿卡姆骑士	Still think you’re Gotham’s savior, Batman? Well, take a look at the city you’ve failed. All this… is your creation.	你还以为自己是哥谭的救世主吗，蝙蝠侠？好好看看这座被你辜负的城市吧。这一切……都是你造成的。
+Pred_Rh_Background_Generic_04	pred_rh_background_generic	阿卡姆骑士	I’m just getting started, Batman. And I won’t stop until everyone you care about is gone.	我才刚刚开始，蝙蝠侠。不把你在乎的人统统除掉，我不会停手。
+Pred_Rh_Background_Generic_05	pred_rh_background_generic	阿卡姆骑士	What’s the matter? Guilt finally getting to you? Or is it the fact that deep down you know your days are numbered, that Gotham has fallen, that the thing you feared the most is becoming a reality?	怎么了？你终于良心不安了？还是说，你心底里清楚自己时日无多，清楚哥谭已经沦陷，你最害怕的事正在成真？
+Pred_Rh_Background_Generic_06	pred_rh_background_generic	阿卡姆骑士	You’re getting slow, Batman. Losing your edge. You know, showing your age. Maybe you’re just losing the will to fight.	你变慢了，蝙蝠侠。你没以前厉害了。你知道吗，看得出上了年纪。也许你只是没有斗志了。
+Pred_Rh_Background_Generic_07	pred_rh_background_generic	阿卡姆骑士	Remember your training, gentlemen. We’re a step ahead of him, now keep it that way.	记住你们受的训练，先生们。我们领先他一步，要保持下去。
+Pred_Rh_Background_Generic_08	pred_rh_background_generic	阿卡姆骑士	Know your enemy and know how to defeat him. Sound familiar, Batman?	了解你的敌人，就知道怎么打败他。听着耳熟吗，蝙蝠侠？
+Pred_Rh_Background_Generic_09	pred_rh_background_generic	阿卡姆骑士	It’ll happen, Batman. One slip-up, one mistake, one lucky shot. That’s all it’ll take to end you.	早晚会来的，蝙蝠侠。一次疏忽，一个失误，一颗走运的子弹。只要这样，就能了结你。
+pred_rh_background_generic_10	pred_rh_background_generic	阿卡姆骑士	If he was dangerous as he wants you to believe, he wouldn’t have to hide. It’s an act, and I’ve trained you to see through it.	他要是真像他想让你们相信的那么危险，就用不着躲。那是装出来的，我训练过你们，怎么看穿它。
+pred_rh_background_generic_11	pred_rh_background_generic	阿卡姆骑士	Keep calm and take your shots. He bleeds just like anyone else. I’ve seen it.	保持冷静，瞄准了打。他跟别人一样会流血。我亲眼见过。
+Pred_Rh_Background_Generic_Clock_Ch03_02	pred_rh_background_generic_clock_ch03	阿卡姆骑士	You were so slow, back at Ace. Scarecrow nearly detonated his bomb. I expected better.	在ACE，你可真慢啊。稻草人差点就引爆了他的炸弹。我还以为你不止这点本事。
+Pred_Rh_Background_Generic_Clock_Ch03_03	pred_rh_background_generic_clock_ch03	阿卡姆骑士	Ace was just the start. Brace yourself, Batman. It’s going to be a long night.	ACE只是开始。做好准备吧，蝙蝠侠。今晚会很漫长。
+Pred_Rh_Background_Generic_Clock_Ch03_04	pred_rh_background_generic_clock_ch03	阿卡姆骑士	You know, I just walked right in. I guess she thought she was safe.	你知道吗，我就这么走了进去。她大概以为自己很安全。
+Pred_Rh_Background_Generic_Clock_Ch03_05	pred_rh_background_generic_clock_ch03	阿卡姆骑士	This isn’t over. Ace was nothing compared to what Scarecrow and I have planned.	这还没完。跟我和稻草人的计划比起来，ACE根本不算什么。
+Pred_Rh_Background_Generic_Clock_Ch03_06	pred_rh_background_generic_clock_ch03	阿卡姆骑士	Barbara is with us now, Batman. Sure as hell safer than being with you.	现在芭芭拉在我们手里，蝙蝠侠。肯定比待在你身边安全得多。
+Pred_Rh_Background_Intrupt_Chkin_01	pred_rh_background_intrupt_chkin	阿卡姆骑士	We’ve got radio silence, someone’s down. Sweep the room.	无线电没有回应，有人倒下了。搜查房间。
+Pred_Rh_Background_Location_Ch03_Clocktower_First_Takedown_01	pred_rh_background_location_ch03_clocktower_first_takedown	阿卡姆骑士	You think you can take out MY men like some common crook’s thugs? I know your tactics, Batman. So let’s see how you cope when your prey knows how to adapt.	你以为“我的”人，你能像对付哪个小贼的打手那样放倒？我了解你的战术，蝙蝠侠。那就看看，猎物懂得随机应变的时候，你要怎么应付。
+Pred_Rh_Background_Location_Ch03_Hub_Rh_Idles_01	pred_rh_background_location_ch03_hub_rh_idles	阿卡姆骑士	Look around Batman. You’re an exile in your own city.	看看周围吧，蝙蝠侠。在你自己的城市里，你成了流放者。
+Pred_Rh_Background_Location_Ch03_Hub_Rh_Idles_02	pred_rh_background_location_ch03_hub_rh_idles	阿卡姆骑士	These Islands are mine, so are the bridges. I’m in control. Get used to it.	这些岛是我的，那些桥也是。一切由我掌控。习惯习惯吧。
+Pred_Rh_Background_Location_Ch03_Hub_Rh_Idles_03	pred_rh_background_location_ch03_hub_rh_idles	阿卡姆骑士	Scarecrow’s shown me what he’s got planned. You won’t like it.	稻草人给我看过他的计划。你不会喜欢的。
+Pred_Rh_Background_Location_Ch03_Hub_Rh_Idles_04	pred_rh_background_location_ch03_hub_rh_idles	阿卡姆骑士	Bring that car onto this island, Dark knight. See how long it lasts.	把那辆车开上这座岛试试，黑暗骑士。看它能撑多久。
+Pred_Rh_Background_Location_Ch03_Hub_Rh_Idles_05	pred_rh_background_location_ch03_hub_rh_idles	阿卡姆骑士	Y’know, you inspire a lot of a faith in your friends, it’s a shame I have to break it.	知道吗，你的朋友们对你信心十足。真可惜，我得把它打碎。
+Pred_Rh_Background_Location_Ch05_Launcher_Rh_Idles_01	pred_rh_background_location_ch05_launcher_rh_idles	阿卡姆骑士	It’s over, you know. Your mission. Your little holy war. It all ends tonight.	结束了，你知道的。你的使命。你那场小小的圣战。今晚全都要结束。
+Pred_Rh_Background_Location_Ch05_Launcher_Rh_Idles_02	pred_rh_background_location_ch05_launcher_rh_idles	阿卡姆骑士	When Scarecrow’s finished, Gotham will be dead. And all anyone will remember is the hero who let it die.	等稻草人办完事，哥谭就死了。人们只会记得，有个英雄眼睁睁看着它死去。
+Pred_Rh_Background_Location_Ch05_Launcher_Rh_Idles_03	pred_rh_background_location_ch05_launcher_rh_idles	阿卡姆骑士	Bring the Batwing into my airspace and watch it fall from the sky in flames.	把蝙蝠战机开进我的空域试试，看着它起火坠落吧。
+Pred_Rh_Background_Location_Ch05_Launcher_Rh_Idles_04	pred_rh_background_location_ch05_launcher_rh_idles	阿卡姆骑士	You’ve wandered too far off home soil, Batman. Leave or you die.	你离自己的地盘太远了，蝙蝠侠。你不走，就得死。
+Pred_Rh_Background_Location_Ch05_Launcher_Rh_Idles_05	pred_rh_background_location_ch05_launcher_rh_idles	阿卡姆骑士	You managed to get on this island. I’m not letting you off alive.	你倒是上了这座岛。我不会让你活着离开。
+Pred_Rh_Background_Location_Stagg_A1_Ch4_Conv_Mid_Md_01	pred_rh_background_location_stagg_a1_ch4_conv_mid_md	阿卡姆骑士	I was trained to hurt people. Trained to be ruthless. Trained to purge every trace of inferiority from myself until I was nothing but the best.	我受的训练，就是伤害别人。就是冷酷无情。就是把自己身上每一丝软弱都清除干净，直到只剩下最强的我。
+Pred_Rh_Background_Location_Stagg_A1_Ch4_Conv_Mid_Md_02	pred_rh_background_location_stagg_a1_ch4_conv_mid_md	阿卡姆骑士	So don’t let me down. Or I’ll purge you the same way.	所以别让我失望。不然我就用同样的办法，把你们清除掉。
+Pred_Rh_Background_Location_Stagg_A1_Ch4_Conv_Mid_Md_03	pred_rh_background_location_stagg_a1_ch4_conv_mid_md	民兵	He sounds pissed.	听着他气坏了。
+Pred_Rh_Background_Location_Stagg_A1_Ch4_Conv_Mid_Md_04	pred_rh_background_location_stagg_a1_ch4_conv_mid_md	民兵	You think?	还用你说？
+Pred_Rh_Background_Location_Stagg_A1_Ch4_Conv_Self_01	pred_rh_background_location_stagg_a1_ch4_conv_self	阿卡姆骑士	Mister Stagg has failed Scarecrow.	斯塔格先生让稻草人失望了。
+Pred_Rh_Background_Location_Stagg_A1_Ch4_Conv_Self_02	pred_rh_background_location_stagg_a1_ch4_conv_self	阿卡姆骑士	Let’s not make the same mistake. We find Batman then we find that data.	咱们别犯同样的错。咱们先找到蝙蝠侠，再找到那份数据。
+Pred_Rh_Background_Location_Stagg_A1_Ch4_Md_Misc_A_01	pred_rh_background_location_stagg_a1_ch4_md_misc_a	阿卡姆骑士	I didn’t train you to lose I trained you to hurt him! Now do it!	我训练你们，不是让你们输，是让你们去伤他！现在就去！
+Pred_Rh_Background_Location_Stagg_A1_Ch4_Md_Misc_A_02	pred_rh_background_location_stagg_a1_ch4_md_misc_a	民兵	Don’t let him leave the airship alive!	别让他活着离开飞艇！
+Pred_Rh_Background_Location_Stagg_A1_Ch4_Md_One_01	pred_rh_background_location_stagg_a1_ch4_md_one	阿卡姆骑士	He’s taken one man, that means nothing. Tactically, he’s still weak. Find him, and break him!	他放倒了一个人，那不算什么。从战术上说，他还是弱势。找到他，打垮他！
+Pred_Rh_Background_Location_Stagg_A1_Ch4_Md_One_02	pred_rh_background_location_stagg_a1_ch4_md_one	民兵	You heard what the man said!	他的话你们听见了！
+Pred_Rh_Background_Location_Stagg_A1_Ch4_Md_One_03	pred_rh_background_location_stagg_a1_ch4_md_one	民兵	Batman’s here somewhere! We take him down! No mercy!	蝙蝠侠就在这儿的什么地方！咱们干掉他！别留情！
+Pred_Rh_Background_Location_Stagg_A1_Ch4_Random_01	pred_rh_background_location_stagg_a1_ch4_random	阿卡姆骑士	I want the information on those drives. Don’t let the Bat get in the way.	我要那些硬盘里的情报。别让那只蝙蝠碍事。
+Pred_Rh_Background_Location_Stagg_A1_Ch4_Random_02	pred_rh_background_location_stagg_a1_ch4_random	阿卡姆骑士	If you fail me, you fail Scarecrow. And he has a particular way of showing his displeasure.	你们让我失望，就是让稻草人失望。他表达不满的方式，可是很特别的。
+Pred_Rh_Background_Location_Stagg_A1_Ch4_Random_03	pred_rh_background_location_stagg_a1_ch4_random	阿卡姆骑士	Remember the truth about Batman. He’s afraid. Afraid of all the hate he keeps festering inside. Afraid of what he’ll do when it comes out. He holds back, men, because he’s afraid not to.	记住蝙蝠侠的真相。他害怕。害怕内心里不断发酵的仇恨。害怕它爆发出来的时候，自己会做出什么。他手下留情，弟兄们，是因为他不敢不留。
+Pred_Rh_Background_Location_Stagg_A1_Ch7_Conv_A_01	pred_rh_background_location_stagg_a1_ch7_conv_a	阿卡姆骑士	It’s too late Batman. I already have the Cloudburst. Stagg can’t help you now. Find him men. Throw the old bastard out of his own blimp.	太晚了，蝙蝠侠。云爆已经在我手里。斯塔格现在帮不了你。弟兄们，找到他。把那个老混蛋从他自己的飞艇上扔下去。
+Pred_Rh_Background_Location_Stagg_A1_Ch7_Numdown_Fifth_01	pred_rh_background_location_stagg_a1_ch7_numdown_fifth	阿卡姆骑士	One man left. I know you can take him. But why bother? You know, Gotham is dead. So walk up to the nice man with the gun and take a bullet to the head.	还剩一个人。我知道你能干掉他。可何必呢？你知道，哥谭已经死了。所以，走到那位拿枪的好心人面前，让他往你脑袋上开一枪吧。
+Pred_Rh_Background_Location_Stagg_A1_Ch7_Numdown_First_01	pred_rh_background_location_stagg_a1_ch7_numdown_first	阿卡姆骑士	Gotham is a toxic wasteland. Its people have fled in terror. What is there left to fight for?	哥谭成了一片有毒的废土。人们都惊恐地逃走了。还有什么值得你去战斗？
+Pred_Rh_Background_Location_Stagg_A1_Ch7_Numdown_Fourth_01	pred_rh_background_location_stagg_a1_ch7_numdown_fourth	阿卡姆骑士	Gotham believed in you. You let its people think no matter how helpless they felt, how bad things got, that there was always hope. You lied.	哥谭曾经相信你。你让人们以为，不管他们多么无助，不管情况多么糟糕，总还有希望。你撒了谎。
+Pred_Rh_Background_Location_Stagg_A1_Ch7_Numdown_Second_01	pred_rh_background_location_stagg_a1_ch7_numdown_second	阿卡姆骑士	You’ve already lost, Batman. Stop scrambling to save what’s left of this city and accept it.	你已经输了，蝙蝠侠。别再手忙脚乱地去救这座城市的残骸了，认了吧。
+Pred_Rh_Background_Location_Stagg_A1_Ch7_Numdown_Third_01	pred_rh_background_location_stagg_a1_ch7_numdown_third	阿卡姆骑士	You think you’re some kind of protector? Some kind of hero? Tell that to the people of Gotham. Tell that to the people who have no city left.	你以为自己是什么守护者？什么英雄？去跟哥谭的人说吧。去跟那些已经没有城市可回的人说吧。
+Pred_Rh_Background_Location_Stagg_A1_Ch7_Numdown_Third_Alt_01	pred_rh_background_location_stagg_a1_ch7_numdown_third_alt	阿卡姆骑士	You think you’re some kind of protector? Some kind of hero? There were 6.3 million people here yesterday. You so sure they all made it out?	你以为自己是什么守护者？什么英雄？昨天，这里还有630万人。你就那么肯定，他们都逃出去了？
+Pred_Rh_Background_No_Sighting_01	pred_rh_background_no_sighting	阿卡姆骑士	He’ll be waiting for you to get sloppy, to make a mistake. Do not let that happen!	他就等着你们大意，等着你们出错。不要让他得逞！
+Pred_Rh_Background_No_Sighting_02	pred_rh_background_no_sighting	阿卡姆骑士	Stay alert. Assume he’s still out there. If he spots a weakness he’ll take advantage.	保持警觉。要当他还在外头。一旦发现弱点，他就会利用。
+Pred_Rh_Background_No_Sighting_03	pred_rh_background_no_sighting	阿卡姆骑士	Don’t get complacent. The second you think he’s gone, that’s when he’ll strike.	别掉以轻心。你们刚以为他走了，他就会出手。
+Pred_Rh_Background_No_Sighting_04	pred_rh_background_no_sighting	阿卡姆骑士	You might think you’re safe, but you’re not. The Bat’s still out there. Don’t let your guard down.	你们也许以为自己安全了，其实不然。那只蝙蝠还在外头。别放松警惕。
+Pred_Rh_Background_No_Sighting_05	pred_rh_background_no_sighting	阿卡姆骑士	He wants you to think he’s given up. He wants you to relax and take your eye off the prize. The moment you do that is the moment he’s won.	他想让你们以为他放弃了。他想让你们放松下来，忘了目标。你们一放松，他就赢了。
+Pred_Rh_Background_Numdown_01	pred_rh_background_numdown	阿卡姆骑士	I teach you every move he’s got and you still don’t see him coming. Pathetic.	他的每一招我都教过你们，可他来的时候，你们还是没发现。真可悲。
+Pred_Rh_Background_Numdown_02	pred_rh_background_numdown	阿卡姆骑士	You were supposed to be the best. You aren’t worthy of the training I passed on to you. If you were, he’d be no match for you.	你们本该是最优秀的。你们配不上我传授的训练。要是配得上，他根本不是你们的对手。
+Pred_Rh_Background_Numdown_03	pred_rh_background_numdown	阿卡姆骑士	You’re two down. Don’t let him divide you. Watch your corners. Be ready for attacks from above, from below. He’s fast.	你们倒了两个人。别让他把你们分开。留意角落。当心上头，也当心下头。他动作很快。
+Pred_Rh_Background_Numdown_04	pred_rh_background_numdown	阿卡姆骑士	Men, you’re being hunted. You’re already one man down. Regroup and show the Batman who the real predators are.	弟兄们，他在猎杀你们。你们已经倒了一个人。重新集结，让蝙蝠侠看看，谁才是真正的猎手。
+Pred_Rh_Background_Numleft_01	pred_rh_background_numleft	阿卡姆骑士	There’s just one left, Batman. Stop playing around and finish him. I’ve got plenty more.	就剩一个了，蝙蝠侠。别玩了，了结他吧。这种人我多得是。
+Pred_Rh_Background_Numleft_02	pred_rh_background_numleft	阿卡姆骑士	You three can still take him. Be smart. Be quick. Be alert.	你们三个还是能干掉他。聪明点。快一点。警觉点。
+Pred_Rh_Background_Numleft_03	pred_rh_background_numleft	阿卡姆骑士	He can’t hurt you two like I can. Batman knows how to break bones. I know real pain.	要说让你们俩吃苦头，他可比不上我。蝙蝠侠知道怎么打断骨头。我知道什么才是真正的痛苦。
+Pred_Rh_Background_Terrified_01	pred_rh_background_terrified	阿卡姆骑士	Stay focused! He wants you to panic.	集中精神！他就想让你们慌。
+Pred_Rh_Background_Terrified_02	pred_rh_background_terrified	阿卡姆骑士	He’s just a man, you can take him!	他不过是个人，你们干得过他！
+Pred_Rh_Background_Terrified_03	pred_rh_background_terrified	阿卡姆骑士	Don’t fail me! I’ll hurt you more than he ever could.	别让我失望！我会让你们比落在他手里更惨！
+Pred_Rh_Background_Terrified_04	pred_rh_background_terrified	阿卡姆骑士	Call yourself soldiers? Earn it!	你们也配叫士兵？证明给我看！
+Pred_Rh_Background_Terrified_05	pred_rh_background_terrified	阿卡姆骑士	Show me courage, not fear!	拿出勇气来，别让我看见恐惧！
+Pred_Rh_Background_Terrified_06	pred_rh_background_terrified	阿卡姆骑士	You know how to beat him, do it!	你们知道怎么打败他，动手！
+Pred_Rh_Background_Terrified_07	pred_rh_background_terrified	阿卡姆骑士	You were trained for this. Focus!	你们受过这方面的训练。集中精神！
+Pred_Rh_Background_Terrified_08	pred_rh_background_terrified	阿卡姆骑士	Take him down, no excuses!	干掉他，没有借口！
+Pred_Rh_First_Revive_01	pred_rh_first_revive	阿卡姆骑士	That’s it, medic. Keep them on their feet. You don’t kill people Batman? Fine. Don’t be surprised when they get back up.	就这样，医疗兵。让他们一直站着。你不杀人是吧，蝙蝠侠？行。那他们再爬起来的时候，可别惊讶。
+Pred_Rh_Floor_Grates_Intro_01	pred_rh_floor_grates_intro	阿卡姆骑士	Using the floor grates? Good move. Here’s mine. Batman’s under the floor. Destroy those grates and flush him out!	利用地板格栅？好招。看我的。蝙蝠侠在地板下面。炸掉那些格栅，把他逼出来！
+Pred_Rh_Floor_Grates_Intro_Repeat_01	pred_rh_floor_grates_intro_repeat	阿卡姆骑士	Remember. Floor grates. Watch them.	记住。地板格栅。盯紧了。
+Pred_Rh_Floor_Grates_Intro_Repeat_02	pred_rh_floor_grates_intro_repeat	阿卡姆骑士	He’s using the floor grates.	他在利用地板格栅。
+Pred_Rh_Floor_Grates_Intro_Repeat_03	pred_rh_floor_grates_intro_repeat	阿卡姆骑士	Keep the floor grates covered.	一直盯着地板格栅。
+Pred_Rh_Floor_Grates_Use_Grenade_Repeat_01	pred_rh_floor_grates_use_grenade_repeat	阿卡姆骑士	Use grenades to flush him out.	用手榴弹把他逼出来。
+Pred_Rh_Floor_Grates_Use_Grenade_Repeat_02	pred_rh_floor_grates_use_grenade_repeat	阿卡姆骑士	He thinks he’s being clever. Use grenades. Stop him from accessing the floor grates.	他以为自己很聪明。用手榴弹。别让他再钻地板格栅。
+Pred_Rh_Floor_Grates_Use_Grenade_Repeat_03	pred_rh_floor_grates_use_grenade_repeat	阿卡姆骑士	Let’s flush him out. Use grenades on the floor grates.	把他逼出来。用手榴弹炸地板格栅。
+Pred_Rh_Ledge_Attack_Intro_01	pred_rh_ledge_attack_intro	阿卡姆骑士	Keep an eye on those ledges. He could be hanging there, just waiting for you to walk by.	留意那些平台边缘。他可能就挂在那儿，等着你们走过去。
+Pred_Rh_Ledge_Attack_Repeat_01	pred_rh_ledge_attack_repeat	阿卡姆骑士	Remember. Check the ledges.	记住。检查平台边缘。
+Pred_Rh_Ledge_Attack_Repeat_02	pred_rh_ledge_attack_repeat	阿卡姆骑士	Check the ledges. Check all of them.	检查平台边缘。全都要检查。
+Pred_Rh_Ledge_Attack_Repeat_03	pred_rh_ledge_attack_repeat	阿卡姆骑士	Don’t let him outsmart you. Check the ledges as you move.	别让他耍了你们。一边走，一边检查平台边缘。
+Pred_Rh_Mandown_Clocktower_01	pred_rh_mandown_clocktower	阿卡姆骑士	We have a man down in the upper server room!	上层服务器机房有人倒下了！
+Pred_Rh_Mandown_Clocktower_02	pred_rh_mandown_clocktower	阿卡姆骑士	Lower server room! We have a man down!	下层服务器机房！有人倒下了！
+Pred_Rh_Mandown_Clocktower_03	pred_rh_mandown_clocktower	阿卡姆骑士	Head to the boiler room! We have a man down!	到锅炉房去！有人倒下了！
+Pred_Rh_Mandown_Clocktower_04	pred_rh_mandown_clocktower	阿卡姆骑士	Man down, on the scaffolding!	有人倒下，在脚手架上！
+Pred_Rh_Mandown_Clocktower_05	pred_rh_mandown_clocktower	阿卡姆骑士	Man down on the construction site!	有人倒下，在工地！
+Pred_Rh_Mandown_Clocktower_06	pred_rh_mandown_clocktower	阿卡姆骑士	Man down! By the generator!	有人倒下！在发电机旁边！
+Pred_Rh_Mandown_Clocktower_12	pred_rh_mandown_clocktower	阿卡姆骑士	Check near the generator, that was their last reported location.	去查发电机附近，他们最后一次报告就在那儿。
+Pred_Rh_Mandown_Clocktower_13	pred_rh_mandown_clocktower	阿卡姆骑士	They were last seen checking between the buildings. Investigate now!	他们最后一次被看见，是在两栋楼中间搜查。马上去查！
+Pred_Rh_Mandown_Clocktower_14	pred_rh_mandown_clocktower	阿卡姆骑士	Check the open ground outside!	去查外头的空地！
+Pred_Rh_Mandown_Ext_01	pred_rh_mandown_ext	阿卡姆骑士	Man down, on the South Balcony.	有人倒下，在南阳台。
+Pred_Rh_Mandown_Ext_02	pred_rh_mandown_ext	阿卡姆骑士	Man down, on the West Balcony.	有人倒下，在西阳台。
+Pred_Rh_Mandown_Ext_03	pred_rh_mandown_ext	阿卡姆骑士	Man down, on the East Balcony.	有人倒下，在东阳台。
+Pred_Rh_Mandown_Ext_04	pred_rh_mandown_ext	阿卡姆骑士	Man down, on the North Balcony.	有人倒下，在北阳台。
+Pred_Rh_Mandown_Ext_05	pred_rh_mandown_ext	阿卡姆骑士	Man down, in the restaurant.	有人倒下，在餐厅里。
+Pred_Rh_Mandown_Ext_06	pred_rh_mandown_ext	阿卡姆骑士	Man down, outside the restaurant.	有人倒下，在餐厅外头。
+Pred_Rh_Mandown_Ext_07	pred_rh_mandown_ext	阿卡姆骑士	Man down, above the restaurant.	有人倒下，在餐厅上头。
+Pred_Rh_Mandown_Ext_08	pred_rh_mandown_ext	阿卡姆骑士	Mandown, Platform 1.	有人倒下，在1号站台。
+Pred_Rh_Mandown_Ext_09	pred_rh_mandown_ext	阿卡姆骑士	Mandown, Platform 2.	有人倒下，在2号站台。
+Pred_Rh_Mandown_Ext_10	pred_rh_mandown_ext	阿卡姆骑士	Mandown in the gardens.	有人倒下，在花园里。
+Pred_Rh_Mandown_Ext_11	pred_rh_mandown_ext	阿卡姆骑士	Mandown, near the gardens.	有人倒下，在花园附近。
+Pred_Rh_Mandown_Ext_12	pred_rh_mandown_ext	阿卡姆骑士	We’ve got a man down. He’s in the ticket office elevator.	有人倒下了。他在售票处的电梯里。
+Pred_Rh_Mandown_Ext_13	pred_rh_mandown_ext	阿卡姆骑士	We’ve got a man down. He’s by the ticket office elevator.	有人倒下了。他在售票处的电梯旁边。
+Pred_Rh_Mandown_Ext_14	pred_rh_mandown_ext	阿卡姆骑士	Man down. Elevator in the restaurant.	有人倒下。在餐厅里的电梯。
+Pred_Rh_Mandown_Ext_15	pred_rh_mandown_ext	阿卡姆骑士	Man down. Elevator by the restaurant.	有人倒下。在餐厅旁边的电梯。
+Pred_Rh_Mandown_Ext_16	pred_rh_mandown_ext	阿卡姆骑士	Man down… In the kitchen.	有人倒下……在厨房里。
+Pred_Rh_Mandown_Ext_17	pred_rh_mandown_ext	阿卡姆骑士	The Uplink’s no longer covered! I want men there now!	上行终端没人守了！马上派人过去！
+Pred_Rh_Mandown_Ext_18	pred_rh_mandown_ext	阿卡姆骑士	They were searching on top of the ticket office - check up there!	他们当时在搜查售票处顶上，上去看看！
+Pred_Rh_Mandown_Ext_19	pred_rh_mandown_ext	阿卡姆骑士	Last reported location was by the ticket office - check the area.	最后一次报告是在售票处旁边，去查查那一带。
+Pred_Rh_Mandown_Ext_20	pred_rh_mandown_ext	阿卡姆骑士	They were last seen inside the train - check it!	他们最后一次被看见是在列车里，去查查！
+Pred_Rh_Mandown_Gen_01	pred_rh_mandown_gen	阿卡姆骑士	We’ve got a man down at the bottom of the staircase.	楼梯底下有人倒下了。
+Pred_Rh_Mandown_Gen_02	pred_rh_mandown_gen	阿卡姆骑士	Man Down!	有人倒下了！
+Pred_Rh_Mandown_Gen_03	pred_rh_mandown_gen	阿卡姆骑士	Man down. Top of the stairs.	有人倒下。在楼梯顶上。
+Pred_Rh_Mandown_Gen_04	pred_rh_mandown_gen	阿卡姆骑士	Man down. On the ground floor! Middle of the room!	有人倒下。在底层！房间中央！
+Pred_Rh_Mandown_Gen_05	pred_rh_mandown_gen	阿卡姆骑士	Up on the balcony! Hurry!	在上头的阳台上！快！
+Pred_Rh_Mandown_Gen_19	pred_rh_mandown_gen	阿卡姆骑士	Their last reported location was on the middle walkway. Check it out.	他们最后一次报告是在中层走道。去查查。
+Pred_Rh_Mandown_Gen_20	pred_rh_mandown_gen	阿卡姆骑士	Check the top walkway. That was their last confirmed location.	去查上层走道。那是他们最后确认的位置。
+Pred_Rh_Mandown_Gen_21	pred_rh_mandown_gen	阿卡姆骑士	Their last reported location was near the missile launcher. Find out what’s happened, now!	他们最后一次报告是在导弹发射器附近。马上查清楚出了什么事！
+Pred_Rh_Mandown_Gen_22	pred_rh_mandown_gen	阿卡姆骑士	They last reported in near the watchtower controls! Investigate immediately!	他们最后一次报告是在瞭望塔控制台附近！立刻去查！
+Pred_Rh_Mandown_Gen_23	pred_rh_mandown_gen	阿卡姆骑士	Their last known location was on the north side. Check it now.	他们最后已知的位置是在北侧。马上去查。
+Pred_Rh_Mandown_Gen_24	pred_rh_mandown_gen	阿卡姆骑士	Their last known location was on the south side. Check it now.	他们最后已知的位置是在南侧。马上去查。
+Pred_Rh_Mandown_Gen_25	pred_rh_mandown_gen	阿卡姆骑士	Investigate the east side. That was their last known location.	去查东侧。那是他们最后已知的位置。
+Pred_Rh_Mandown_Gen_26	pred_rh_mandown_gen	阿卡姆骑士	Check the west side now. That was their last known location.	马上去查西侧。那是他们最后已知的位置。
+Pred_Rh_Mandown_Gen_27	pred_rh_mandown_gen	阿卡姆骑士	You’ve got men down out there! Check last known locations!	你们有人在外头倒下了！去查最后已知的位置！
+Pred_Rh_Mandown_Stagg_01	pred_rh_mandown_stagg	阿卡姆骑士	Seems we have a man down, by the generators!	好像有人倒下了，在发电机旁边！
+Pred_Rh_Mandown_Stagg_02	pred_rh_mandown_stagg	阿卡姆骑士	Move to the observation deck!. We’ve got a man down.	到观景甲板去！有人倒下了。
+Pred_Rh_Mandown_Stagg_03	pred_rh_mandown_stagg	阿卡姆骑士	Man down by the window. Port side!	有人倒下，在窗户旁边。左舷！
+Pred_Rh_Mandown_Stagg_04	pred_rh_mandown_stagg	阿卡姆骑士	Man down by the window. Starboard side!	有人倒下，在窗户旁边。右舷！
+Pred_Rh_Mandown_Stagg_05	pred_rh_mandown_stagg	阿卡姆骑士	OK, man down in the monkey room. Move it.	好，猴子那间房有人倒下了。快去。
+Pred_Rh_Mandown_Stagg_06	pred_rh_mandown_stagg	阿卡姆骑士	Man down in the primate observation room.	灵长类观察室有人倒下了。
+Pred_Rh_Mandown_Stagg_07	pred_rh_mandown_stagg	阿卡姆骑士	Outside the monkey room. Move.	在猴子那间房外头。快去。
+Pred_Rh_Mandown_Stagg_08	pred_rh_mandown_stagg	阿卡姆骑士	Man down. Next to the primary data center.	有人倒下。在主数据中心旁边。
+Pred_Rh_Mandown_Stagg_09	pred_rh_mandown_stagg	阿卡姆骑士	Move to the primate observation. We’ve got a man down.	到灵长类观察室去。有人倒下了。
+Pred_Rh_Mandown_Stagg_10	pred_rh_mandown_stagg	阿卡姆骑士	Ground floor. Computer area, lower staircase. Move.	底层。电脑区，下层楼梯。快去。
+Pred_Rh_Mandown_Stagg_11	pred_rh_mandown_stagg	阿卡姆骑士	Man down in the lab.	有人倒下，在实验室里。
+Pred_Rh_Mandown_Stagg_12	pred_rh_mandown_stagg	阿卡姆骑士	Man down outside the lab.	有人倒下，在实验室外头。
+Pred_Rh_Mandown_Stagg_13	pred_rh_mandown_stagg	阿卡姆骑士	There’s a man down at the entrance.	入口有人倒下了。
+Pred_Rh_Mandown_Stagg_14	pred_rh_mandown_stagg	阿卡姆骑士	Man down near the exit.	有人倒下，在出口附近。
+Pred_Rh_Mandown_Stagg_15	pred_rh_mandown_stagg	阿卡姆骑士	Man down. On the platform! Near the entrance!	有人倒下。在平台上！入口附近！
+Pred_Rh_Mandown_Stagg_16	pred_rh_mandown_stagg	阿卡姆骑士	In case you didn’t notice, there’s a man down in the middle of the damn room!	万一你们没发现，这该死的房间正中央，有人倒下了！
+Pred_Rh_Mandown_Stagg_A2_01	pred_rh_mandown_stagg_a2	阿卡姆骑士	They were searching by the stern entrance. Check there.	他们当时在搜查船尾入口旁边。去那儿看看。
+Pred_Rh_Mandown_Stagg_A2_02	pred_rh_mandown_stagg_a2	阿卡姆骑士	The last report was by the power cores - search that area now!	最后一次报告是在动力核心旁边，马上搜查那一带！
+Pred_Rh_Mandown_Stagg_A2_03	pred_rh_mandown_stagg_a2	阿卡姆骑士	The man down was checking on Stagg - search near his cage!	倒下的人当时在看守斯塔格，去搜他的笼子附近！
+Pred_Rh_Mandown_Stagg_A2_04	pred_rh_mandown_stagg_a2	阿卡姆骑士	Their last report was at the quarantine chamber - search that area!	他们最后一次报告是在隔离室，去搜那一带！
+Pred_Rh_Mandown_Stagg_A2_05	pred_rh_mandown_stagg_a2	阿卡姆骑士	They should have been by the power cell dispenser - get over there now!	他们应该在能量电池分配器旁边，马上过去！
+Pred_Rh_Mandown_Stagg_A2_06	pred_rh_mandown_stagg_a2	阿卡姆骑士	They were in the central lab, go and check!	他们当时在中央实验室，去看看！
+Pred_Rh_Mandown_Stagg_A2_07	pred_rh_mandown_stagg_a2	阿卡姆骑士	They were in the starboard observation corridor, search that area!	他们当时在右舷观察走廊，去搜那一带！
+Pred_Rh_Mandown_Stagg_A2_08	pred_rh_mandown_stagg_a2	阿卡姆骑士	They were in the port observation corridor, investigate now!	他们当时在左舷观察走廊，马上去查！
+Pred_Rh_Mandown_Stagg_A2_09	pred_rh_mandown_stagg_a2	阿卡姆骑士	The last confirmed location was by the human testing pods - search the area!	最后确认的位置是在人体实验舱旁边，去搜那一带！
+Pred_Rh_Mandown_Stagg_A2_10	pred_rh_mandown_stagg_a2	阿卡姆骑士	They should have been by the lower centrifuge - check it now!	他们应该在下层离心机旁边，马上去查！
+Pred_Rh_Mine_Combined_Floor_Grates_01	pred_rh_mine_combined_floor_grates	阿卡姆骑士	He’s underneath your feet. Destroy the grates and start laying mines. Give him nowhere to hide.	他在你们脚底下。炸掉格栅，开始布雷。让他无处可躲。
+Pred_Rh_Mine_Combined_Ledges_01	pred_rh_mine_combined_ledges	阿卡姆骑士	He’s attacking from the ledges - check overhangs and get some mines on the ground!	他从平台边缘袭击，去检查悬空的地方，再在地面布些雷！
+Pred_Rh_Mine_Combined_Silent_Takedown_01	pred_rh_mine_combined_silent_takedown	阿卡姆骑士	Double up, cover each other’s blind spots and drop some mines. Let’s see him creep up on you now.	两人一组，互相盯住盲区，再布些地雷。看他现在怎么摸到你们背后。
+Pred_Rh_Mine_Combined_Vantage_Points_01	pred_rh_mine_combined_vantage_points	阿卡姆骑士	He’s striking from above. Take out the vantage points and get some mines on the ground. Cut off his movement.	他从上头袭击。炸掉制高点，再在地面布些雷。断掉他的去路。
+Pred_Rh_Mine_Combined_Vents_01	pred_rh_mine_combined_vents	阿卡姆骑士	He’s in the vents! Flush him out. Make sure there’s mines waiting for him when you do.	他在通风管道里！把他逼出来。逼出来的时候，要让地雷等着他。
+Pred_Rh_Mine_Combined_Weak_Walls_01	pred_rh_mine_combined_weak_walls	阿卡姆骑士	He’s sabotaging weak walls, be careful. And those of you with mines, start setting traps of your own.	他在破坏薄弱的墙，当心点。你们有地雷的，也开始布自己的陷阱。
+Pred_Rh_Mine_Follow_Up_01	pred_rh_mine_follow_up	阿卡姆骑士	And start setting mines, now!	还有，马上开始布雷！
+Pred_Rh_Mine_Follow_Up_02	pred_rh_mine_follow_up	阿卡姆骑士	And mine the floor!	还有，在地面布雷！
+Pred_Rh_Mine_Follow_Up_03	pred_rh_mine_follow_up	阿卡姆骑士	And start using that mine layer, quickly.	还有，把布雷器用起来，快。
+Pred_Rh_Mine_Follow_Up_04	pred_rh_mine_follow_up	阿卡姆骑士	And drop some mines, make it hard for him to move.	还有，放些地雷，让他行动不便。
+Pred_Rh_Mines_01	pred_rh_mines	阿卡姆骑士	I want that area mined! Now!	我要那一带布上雷！马上！
+Pred_Rh_Reverse_Ledge_01	pred_rh_reverse_ledge	阿卡姆骑士	Batman’s using the high-ground. Keep calm, take it slow. Don’t let him pick you off.	蝙蝠侠占着高处。保持冷静，慢慢来。别让他一个个干掉你们。
+Pred_Rh_Reverse_Ledge_02	pred_rh_reverse_ledge	阿卡姆骑士	He’s striking from above! Remember, he can come from anywhere!	他从上头袭击！记住，他从哪儿都可能冒出来！
+Pred_Rh_Reverse_Ledges_01	pred_rh_reverse_ledges	阿卡姆骑士	Watch for attacks from above!	当心上头的袭击！
+Pred_Rh_Sentry_Gun_01	pred_rh_sentry_gun	阿卡姆骑士	Deploy sentry guns. Pin him down! Now!	部署哨戒炮。压制住他！马上！
+Pred_Rh_Sentry_Gun_02	pred_rh_sentry_gun	阿卡姆骑士	I want a sentry gun in that location! Keep him pinned down.	我要那个位置有一门哨戒炮！把他压制住。
+Pred_Rh_Silent_Takedown_Intro_01	pred_rh_silent_takedown_intro	阿卡姆骑士	Sneaking up and attacking from behind? That the best you got? That’s a “page one” of the manual move. Buddy up! Work in pairs to stop him!	摸到背后偷袭？你就这点本事？这可是教科书“第一页”的招数。结伴行动！两人一组去拦住他！
+Pred_Rh_Silent_Takedown_Intro_02	pred_rh_silent_takedown_intro	阿卡姆骑士	Stuck in the past, Batman. Still using the same old moves. Team up and watch each other’s backs!	你还活在过去，蝙蝠侠。用的还是老一套。组队行动，互相掩护背后！
+Pred_Rh_Silent_Takedown_Intro_03	pred_rh_silent_takedown_intro	阿卡姆骑士	You played your hand too early, Batman. Two man teams, sweep the area, find him!	你出手太早了，蝙蝠侠。两人一组，搜查这一带，找到他！
+Pred_Rh_Silent_Takedown_Intro_04	pred_rh_silent_takedown_intro	阿卡姆骑士	Cheap shot! I’ll give you that one for free. Pair up, watch your backs!	真下作！这个我就白送你了。两人一组，小心背后！
+Pred_Rh_Silent_Takedown_Intro_05	pred_rh_silent_takedown_intro	阿卡姆骑士	I was wondering how long it would take before you pulled that move. No one goes alone. Work in pairs and find him!	我还在想，你要多久才会用这一招呢。谁都不许单独行动。两人一组，找到他！
+Pred_Rh_Silent_Takedown_Intro_06	pred_rh_silent_takedown_intro	阿卡姆骑士	He’s staying out of sight, sneaking up behind you. Keep all directions covered.	他藏着不露面，从你们背后摸上来。各个方向都要盯住。
+Pred_Rh_Silent_Takedown_Intro_07	pred_rh_silent_takedown_intro	阿卡姆骑士	Beautiful, Batman. He never saw you coming. But the others will. No one goes alone. Work in pairs and find him!	漂亮，蝙蝠侠。他根本没看见你来。可其他人会看见。谁都不许单独行动。两人一组，找到他！
+Pred_Rh_Silent_Takedown_Intro_08	pred_rh_silent_takedown_intro	阿卡姆骑士	Still creeping around, jumping guys from behind? You’ve been doing this too long. Pair up, watch your backs!	还在偷偷摸摸，从背后扑人？这一套你干得太久了。两人一组，小心背后！
+Pred_Rh_Silent_Takedown_Intro_09	pred_rh_silent_takedown_intro	阿卡姆骑士	Anyone can choke a man when his back’s turned, Batman. How about a real fight? Two man teams, sweep the area, find him!	趁人背对着，谁都能把人勒晕，蝙蝠侠。来场真正的较量怎么样？两人一组，搜查这一带，找到他！
+Pred_Rh_Silent_Takedown_Intro_10	pred_rh_silent_takedown_intro	阿卡姆骑士	All these years and you still fight like a coward. He’s creeping up behind you. Stick together.	这么多年了，你打起来还是像个懦夫。他会从你们背后摸上来。别走散。
+Pred_Rh_Silent_Takedown_Intro_11	pred_rh_silent_takedown_intro	阿卡姆骑士	Stay low, keep quiet, and take ’em out one by one, right? Not today. Team up, watch each other’s backs.	压低身子，别出声，一个一个放倒他们，对吧？今天不行。组队行动，互相掩护背后。
+Pred_Rh_Silent_Takedown_Repeat_01	pred_rh_silent_takedown_repeat	阿卡姆骑士	He’s using stealth and sneaking up behind you. Keep all directions covered.	他在潜行，从你们背后摸上来。各个方向都要盯住。
+Pred_Rh_Silent_Takedown_Repeat_02	pred_rh_silent_takedown_repeat	阿卡姆骑士	Keep all bases covered! He’s sneaking around in there.	各处都要盯住！他在里头偷偷摸摸的。
+Pred_Rh_Vantage_Points_Drop_Intro_Usemine_01	pred_rh_vantage_points_drop_intro_usemine	阿卡姆骑士	Don’t you get bored up on those things? It’s a bit clichéd, isn’t it. How about I make things interesting. He’s up on the vantage points. Get a mine planted on them!	老待在那上头，你不腻吗？有点老套了，不是吗？要不我来添点乐子？他在制高点上。在上头放颗地雷！
+Pred_Rh_Vantage_Points_Drop_Intro_Usemine_02	pred_rh_vantage_points_drop_intro_usemine	阿卡姆骑士	You’re nothing without the high ground, are you? He’s using the vantage points. Mine them!	没了高处，你什么都不是，对吧？他在利用制高点。在上头布雷！
+Pred_Rh_Vantage_Points_Glide_Kick_Intro_Usemine_01	pred_rh_vantage_points_glide_kick_intro_usemine	阿卡姆骑士	No, no. You’re not hiding up there all night Get a mine planted on his vantage point! Now!	不，不。你别想在上头躲一整晚。在他的制高点上放颗地雷！马上！
+Pred_Rh_Vantage_Points_Intro_01	pred_rh_vantage_points_intro	阿卡姆骑士	Don’t you get bored up on those things? It’s a bit clichéd, isn’t it. How about I make things interesting? He’s up on the vantage points. Bring him down to our level. Destroy them!	老待在那上头，你不腻吗？有点老套了，不是吗？要不我来添点乐子？他在制高点上。把他拉到咱们这一层来。炸掉它们！
+Pred_Rh_Vantage_Points_Intro_02	pred_rh_vantage_points_intro	阿卡姆骑士	The brave, bold Batman, lurking up high like a coward. He’s up on the vantage points. Let’s bring him down to our level.	英勇无畏的蝙蝠侠，像个懦夫一样躲在高处。他在制高点上。把他拉到咱们这一层来。
+Pred_Rh_Vantage_Points_Invert_Td_Intro_01	pred_rh_vantage_points_invert_td_intro	阿卡姆骑士	Gah, they never see you coming, do they? He’s striking from the vantage points. Destroy them.	哈，他们从来都看不见你来，对吧？他从制高点上袭击。炸掉它们。
+Pred_Rh_Vantage_Points_Invert_Td_Intro_Usemine_01	pred_rh_vantage_points_invert_td_intro_usemine	阿卡姆骑士	You’re a creature of habit, Batman. Let’s see if you can break it. He’s picking you off from the vantage point. Get a mine on there now!	你真是积习难改，蝙蝠侠。看看你能不能改掉。他从制高点上一个个干掉你们。马上在上头放颗地雷！
+Pred_Rh_Vantage_Points_Repeat_01	pred_rh_vantage_points_repeat	阿卡姆骑士	Destroy the vantage points.	炸掉制高点。
+Pred_Rh_Vantage_Points_Repeat_02	pred_rh_vantage_points_repeat	阿卡姆骑士	Take out the vantage points.	毁掉制高点。
+Pred_Rh_Vantage_Points_Repeat_03	pred_rh_vantage_points_repeat	阿卡姆骑士	Don’t let him use the vantage points against us. Destroy them.	别让他利用制高点对付咱们。炸掉它们。
+Pred_Rh_Vantage_Points_Repeat_04	pred_rh_vantage_points_repeat	阿卡姆骑士	Target the vantage points and take ’em out!	瞄准制高点，把它们打掉！
+Pred_Rh_Vantage_Points_Repeat_Usemine_01	pred_rh_vantage_points_repeat_usemine	阿卡姆骑士	Mine those vantage points!	在那些制高点上布雷！
+Pred_Rh_Voicesynth_01	pred_rh_voicesynth	阿卡姆骑士	Ok, so you have learnt some new tricks. He’s mimicking my voice. Switch channels.	好吧，你倒是学了点新花样。他在模仿我的声音。切换频道。
+Pred_Rh_Wallvent_Intro_01	pred_rh_wallvent_intro	阿卡姆骑士	So, you’re coming out of the walls now? Send something back! Get a grenade in there!	哟，你现在改从墙里冒出来了？回敬他一下！往里头扔颗手榴弹！
+Pred_Rh_Wallvent_Repeat_01	pred_rh_wallvent_repeat	阿卡姆骑士	Get a grenade in the vent!	往通风管道里扔颗手榴弹！
+Pred_Rh_Weak_Walls_01	pred_rh_weak_walls	阿卡姆骑士	Look out for weak walls. He can use them against you.	当心薄弱的墙。他会利用它们对付你们。
+Pred_Rh_Weak_Walls_02	pred_rh_weak_walls	阿卡姆骑士	Watch the walls. He can destroy them.	盯住那些墙。他能炸掉它们。
+Pred_Rh_Weak_Walls_Explode_Intro_01	pred_rh_weak_walls_explode_intro	阿卡姆骑士	You still fight like a coward Careful of weak walls and fragile structures. He can rig them to blow.	你打起来还是像个懦夫。当心薄弱的墙和不结实的东西。他会装上炸药。
+Pred_Rh_Weak_Walls_Intro_01	pred_rh_weak_walls_intro	阿卡姆骑士	Theatrics don’t impress me. Listen up! Watch for weak walls and barricades. He can punch straight through them.	装神弄鬼，唬不住我。听好了！当心薄弱的墙和路障。他能一拳打穿。
+Pred_Rh_Windows_01	pred_rh_windows	阿卡姆骑士	Stay away from the windows!	离窗户远点！
+Pred_Rh_Windows_02	pred_rh_windows	阿卡姆骑士	I said keep away from the windows!	我说了，离窗户远点！
+Pred_Rh_Windows_Intro_01	pred_rh_windows_intro	阿卡姆骑士	You’re not safe near windows. He’ll drag you right through ’em.	你们在窗户附近不安全。他会直接把你们拖出去。

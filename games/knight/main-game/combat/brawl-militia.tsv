@@ -1,0 +1,733 @@
+id	scene	speaker	en	zh
+Combat_Combat_Militia_Ct1_Medic_Buff_B_All_01	combat_combat_militia_ct1_medic_buff_b_all	民兵	Hey! Hold still!	嘿！别动！
+Combat_Combat_Militia_Ct1_Medic_Buff_B_All_02	combat_combat_militia_ct1_medic_buff_b_all	民兵	I’ll juice you up!	我来给你充电！
+Combat_Combat_Militia_Ct1_Medic_Buff_B_All_03	combat_combat_militia_ct1_medic_buff_b_all	民兵	Let me charge you!	让我给你充电！
+Combat_Combat_Militia_Ct1_Medic_Buff_B_All_04	combat_combat_militia_ct1_medic_buff_b_all	民兵	Keep still while I charge you!	我充电的时候别动！
+Combat_Combat_Militia_Ct1_Medic_Buff_B_All_05	combat_combat_militia_ct1_medic_buff_b_all	民兵	Get ready for a power up!	准备好，给你充能！
+Combat_Combat_Militia_Ct1_Medic_Buff_B_All_06	combat_combat_militia_ct1_medic_buff_b_all	民兵	Keep still, it won’t hurt!	别动，不疼的！
+Combat_Combat_Militia_Ct1_Medic_Buff_B_All_07	combat_combat_militia_ct1_medic_buff_b_all	民兵	Looks like you could use a little help.	看来你需要帮点忙。
+Combat_Combat_Militia_Ct1_Medic_Buff_B_All_08	combat_combat_militia_ct1_medic_buff_b_all	民兵	This’ll help!	这个能帮到你！
+Combat_Combat_Militia_Ct1_Medic_Buff_B_All_09	combat_combat_militia_ct1_medic_buff_b_all	民兵	He won’t touch you after this!	有了这个，他就不敢碰你了！
+Combat_Combat_Militia_Ct1_Medic_Buff_B_All_10	combat_combat_militia_ct1_medic_buff_b_all	民兵	No one can hurt you now!	现在谁也伤不了你了！
+Combat_Combat_Militia_Ct1_Medic_Buff_B_All_11	combat_combat_militia_ct1_medic_buff_b_all	民兵	This’ll protect you!	这个会保护你！
+Combat_Militia_Bm_Bmob_Exit_04	combat_militia_bm_bmob_exit	民兵	He’s out! Get after him!	他出来了！快追他！
+Combat_Militia_Bm_Bmob_Exit_06	combat_militia_bm_bmob_exit	民兵	He’s out of the car! Take him down!	他下车了！干掉他！
+Combat_Militia_Bm_Bmob_Exit_07	combat_militia_bm_bmob_exit	民兵	He’s on foot. Stop him!	他下车步行了。拦住他！
+Combat_Militia_Bm_Bmob_Hide_04	combat_militia_bm_bmob_hide	民兵	Move! He’s in the car!	快跑！他在车里！
+Combat_Militia_Bm_Bmob_Hide_05	combat_militia_bm_bmob_hide	民兵	Get to cover! Move!	找掩护！快跑！
+Combat_Militia_Bm_Bmob_Hide_06	combat_militia_bm_bmob_hide	民兵	He’s in the car! Take cover!	他在车里！快隐蔽！
+Combat_Militia_Ct1_Brute_Down_01	combat_militia_ct1_brute_down	民兵	Lieutenant down!	副官倒下了！
+Combat_Militia_Ct1_Brute_Down_02	combat_militia_ct1_brute_down	民兵	He took out the Lieutenant!	他干掉了副官！
+Combat_Militia_Ct1_Brute_Down_03	combat_militia_ct1_brute_down	民兵	He took him out!	他把他干掉了！
+Combat_Militia_Ct1_Brute_Down_04	combat_militia_ct1_brute_down	民兵	We lost the Lieutenant!	我们失去了副官！
+Combat_Militia_Ct1_Buffed_B_All_01	combat_militia_ct1_buffed_b_all	民兵	Dodge this!	躲开这个！
+Combat_Militia_Ct1_Buffed_B_All_02	combat_militia_ct1_buffed_b_all	民兵	Try and hurt me now!	现在再来伤我试试！
+Combat_Militia_Ct1_Buffed_B_All_03	combat_militia_ct1_buffed_b_all	民兵	You ready for a shock?	你准备好挨电了吗？
+Combat_Militia_Ct1_Buffed_B_All_04	combat_militia_ct1_buffed_b_all	民兵	Come on, hit me!	来啊，打我啊！
+Combat_Militia_Ct1_Buffed_B_All_05	combat_militia_ct1_buffed_b_all	民兵	Ready to get fried?	准备好被电焦了吗？
+Combat_Militia_Ct1_Buffed_B_All_06	combat_militia_ct1_buffed_b_all	民兵	Not so tough now, are you!	你现在没那么横了吧！
+Combat_Militia_Ct1_Buffed_B_All_07	combat_militia_ct1_buffed_b_all	民兵	Just try and hit me! I dare you.	来打我试试！你敢吗？
+Combat_Militia_Ct1_Buffed_B_All_08	combat_militia_ct1_buffed_b_all	民兵	Counter this one, freak!	这个你也反击试试，怪胎！
+Combat_Militia_Ct1_Buffed_B_Bm_01	combat_militia_ct1_buffed_b_bm	民兵	You can’t hit me now, Bat!	现在你打不了我了，蝙蝠！
+Combat_Militia_Ct1_Buffed_B_Bm_02	combat_militia_ct1_buffed_b_bm	民兵	Go on Bat, hit me, I dare you.	来啊，蝙蝠，打我啊，你敢吗？
+Combat_Militia_Ct1_Buffed_B_Bm_03	combat_militia_ct1_buffed_b_bm	民兵	Ready for a shock, Batman?	准备好挨电了吗，蝙蝠侠？
+Combat_Militia_Ct1_Buffed_B_Bm_04	combat_militia_ct1_buffed_b_bm	民兵	Come on, Batman, hit me!	来啊，蝙蝠侠，打我啊！
+Combat_Militia_Ct1_Buffed_B_Bm_05	combat_militia_ct1_buffed_b_bm	民兵	Hey Batman, wanna get fried?	嘿，蝙蝠侠，想被电焦吗？
+Combat_Militia_Ct1_Buffed_B_Bm_06	combat_militia_ct1_buffed_b_bm	民兵	Not so tough now, are you, Batman?	你现在没那么横了吧，蝙蝠侠？
+Combat_Militia_Ct1_Buffed_B_Bm_07	combat_militia_ct1_buffed_b_bm	民兵	You’re not the only one with hi-tech suit.	有高科技战衣的，可不只你一个。
+Combat_Militia_Ct1_Buffed_B_Bm_08	combat_militia_ct1_buffed_b_bm	民兵	Break my arm now, Batman.	现在再来折断我的胳膊啊，蝙蝠侠。
+Combat_Militia_Ct1_Buffed_B_Cw_01	combat_militia_ct1_buffed_b_cw	民兵	Hey Kitty-cat, ready to get shocked?!	嘿，小猫咪，准备好挨电了吗？！
+Combat_Militia_Ct1_Buffed_B_Cw_02	combat_militia_ct1_buffed_b_cw	民兵	C’mon, Catwoman, hit me?!	来啊，猫女，打我啊？！
+Combat_Militia_Ct1_Buffed_B_Cw_03	combat_militia_ct1_buffed_b_cw	民兵	Dodge this, Catwoman!	躲开这个，猫女！
+Combat_Militia_Ct1_Buffed_B_Cw_04	combat_militia_ct1_buffed_b_cw	民兵	Dig your claws into me now, Cat!	现在再把你的爪子抓上来啊，小猫！
+Combat_Militia_Ct1_Buffed_B_Cw_05	combat_militia_ct1_buffed_b_cw	民兵	Ready for this, Catwoman?	准备好了吗，猫女？
+Combat_Militia_Ct1_Buffed_B_Nw_01	combat_militia_ct1_buffed_b_nw	民兵	You can’t hit me now, Nightwing!	现在你打不了我了，夜翼！
+Combat_Militia_Ct1_Buffed_B_Nw_02	combat_militia_ct1_buffed_b_nw	民兵	I’ll fry you, Nightwing!	我要把你电焦，夜翼！
+Combat_Militia_Ct1_Buffed_B_Nw_03	combat_militia_ct1_buffed_b_nw	民兵	Ready to get zapped, Nightwing?	准备好触电了吗，夜翼？
+Combat_Militia_Ct1_Buffed_B_Nw_04	combat_militia_ct1_buffed_b_nw	民兵	Come on, Nightwing, do your worst!	来啊，夜翼，有什么本事都使出来！
+Combat_Militia_Ct1_Buffed_B_Nw_05	combat_militia_ct1_buffed_b_nw	民兵	Hey Nightwing, hit me with your sticks. I dare you!	嘿，夜翼，用你的棍子打我啊。你敢吗？！
+Combat_Militia_Ct1_Buffed_B_Nw_06	combat_militia_ct1_buffed_b_nw	民兵	Not so tough now, are you Nightwing?!	你现在没那么横了吧，夜翼？！
+Combat_Militia_Ct1_Buffed_B_R_01	combat_militia_ct1_buffed_b_r	民兵	Come on Robin, hit me!	来啊，罗宾，打我啊！
+Combat_Militia_Ct1_Buffed_B_R_02	combat_militia_ct1_buffed_b_r	民兵	Ready to get fried, bird boy?	准备好被电焦了吗，小鸟？
+Combat_Militia_Ct1_Buffed_B_R_03	combat_militia_ct1_buffed_b_r	民兵	You can’t hurt me, Teen Wonder!	你伤不了我，神奇少年！
+Combat_Militia_Ct1_Buffed_B_R_04	combat_militia_ct1_buffed_b_r	民兵	Ready to get zapped, Robin?	准备好触电了吗，罗宾？
+Combat_Militia_Ct1_Buffed_B_R_05	combat_militia_ct1_buffed_b_r	民兵	Hit me Robin, I dare you.	打我啊，罗宾，你敢吗？
+Combat_Militia_Ct1_Buffed_B_R_06	combat_militia_ct1_buffed_b_r	民兵	Not so tough now, Robin!	现在没那么横了吧，罗宾！
+Combat_Militia_Ct1_Buffed_B_R_07	combat_militia_ct1_buffed_b_r	民兵	You can’t hurt me, Robin.	你伤不了我，罗宾。
+Combat_Militia_Ct1_Buffed_B_R_08	combat_militia_ct1_buffed_b_r	民兵	Break my arm now, Robin.	现在再来折断我的胳膊啊，罗宾。
+Combat_Militia_Ct1_Charge_Pre_Rush_Cw_01	combat_militia_ct1_charge_pre_rush_cw	民兵	Rush her!	冲上去撞她！
+Combat_Militia_Ct1_Charge_Pre_Rush_Cw_02	combat_militia_ct1_charge_pre_rush_cw	民兵	She’s open! Rush her!	她露出破绽了！冲上去！
+Combat_Militia_Ct1_Charge_Pre_Rush_Cw_03	combat_militia_ct1_charge_pre_rush_cw	民兵	Hit her hard!	狠狠打她！
+Combat_Militia_Ct1_Charge_Pre_Rush_Cw_04	combat_militia_ct1_charge_pre_rush_cw	民兵	Charge her!	朝她冲过去！
+Combat_Militia_Ct1_Charge_Pre_Rush_Cw_05	combat_militia_ct1_charge_pre_rush_cw	民兵	Now! Rush her!	就是现在！冲上去撞她！
+Combat_Militia_Ct1_Charge_Pre_Rush_Cw_06	combat_militia_ct1_charge_pre_rush_cw	民兵	Quick! Charge!	快！冲啊！
+Combat_Militia_Ct1_Charge_Pre_Rush_Nw_01	combat_militia_ct1_charge_pre_rush_nw	民兵	Yeah! Get him!	好！抓住他！
+Combat_Militia_Ct1_Charge_Pre_Rush_Nw_02	combat_militia_ct1_charge_pre_rush_nw	民兵	He’s open - rush him!	他露出破绽了，冲上去！
+Combat_Militia_Ct1_Charge_Pre_Rush_Nw_03	combat_militia_ct1_charge_pre_rush_nw	民兵	Hit him hard!	狠狠打他！
+Combat_Militia_Ct1_Charge_Pre_Rush_Rb_01	combat_militia_ct1_charge_pre_rush_rb	民兵	Knock him off his feet!	把他撞翻！
+Combat_Militia_Ct1_Charge_Pre_Rush_Rb_02	combat_militia_ct1_charge_pre_rush_rb	民兵	Run the kid down!	撞倒那小子！
+Combat_Militia_Ct1_Charge_Pre_Rush_Rb_03	combat_militia_ct1_charge_pre_rush_rb	民兵	Kid’s open! Rush him!	那小子露出破绽了！冲上去！
+Combat_Militia_Ct1_Charge_Sucess_01	combat_militia_ct1_charge_sucess	民兵	Take that!	吃我这招！
+Combat_Militia_Ct1_Charge_Sucess_02	combat_militia_ct1_charge_sucess	民兵	Gotcha!	逮到你了！
+Combat_Militia_Ct1_Charge_Sucess_03	combat_militia_ct1_charge_sucess	民兵	Ha!	哈！
+Combat_Militia_Ct1_Charge_Sucess_04	combat_militia_ct1_charge_sucess	民兵	Want some more!?	还想要吗？！
+Combat_Militia_Ct1_Charge_Sucess_05	combat_militia_ct1_charge_sucess	民兵	Feel that!?	尝到了吗？！
+Combat_Militia_Ct1_Charge_Sucess_08	combat_militia_ct1_charge_sucess	民兵	Yeah!	好！
+Combat_Militia_Ct1_Combat_Expert_Bm_Spotted_01	combat_militia_ct1_combat_expert_bm_spotted	格斗专家	It’s the Bat.	是那只蝙蝠。
+Combat_Militia_Ct1_Combat_Expert_Bm_Spotted_02	combat_militia_ct1_combat_expert_bm_spotted	格斗专家	Engaging Batman.	正与蝙蝠侠交手。
+Combat_Militia_Ct1_Combat_Expert_Bm_Spotted_03	combat_militia_ct1_combat_expert_bm_spotted	格斗专家	It’s Batman.	是蝙蝠侠。
+Combat_Militia_Ct1_Combat_Expert_Cw_Spotted_01	combat_militia_ct1_combat_expert_cw_spotted	格斗专家	It’s the Cat!	是那只猫！
+Combat_Militia_Ct1_Combat_Expert_Cw_Spotted_02	combat_militia_ct1_combat_expert_cw_spotted	格斗专家	It’s Catwoman!	是猫女！
+Combat_Militia_Ct1_Combat_Expert_Gen_Spotted_01	combat_militia_ct1_combat_expert_gen_spotted	格斗专家	Enemy spotted!	发现敌人！
+Combat_Militia_Ct1_Combat_Expert_Gen_Spotted_02	combat_militia_ct1_combat_expert_gen_spotted	格斗专家	The enemy is here!	敌人在这儿！
+Combat_Militia_Ct1_Combat_Expert_Gen_Spotted_03	combat_militia_ct1_combat_expert_gen_spotted	格斗专家	He’s here!	他来了！
+Combat_Militia_Ct1_Combat_Expert_Gen_Spotted_04	combat_militia_ct1_combat_expert_gen_spotted	格斗专家	It’s him!	是他！
+Combat_Militia_Ct1_Combat_Expert_Gen_Spotted_05	combat_militia_ct1_combat_expert_gen_spotted	格斗专家	She’s here!	她来了！
+Combat_Militia_Ct1_Combat_Expert_Gen_Spotted_06	combat_militia_ct1_combat_expert_gen_spotted	格斗专家	It’s her!	是她！
+Combat_Militia_Ct1_Combat_Expert_General_01	combat_militia_ct1_combat_expert_general	格斗专家	Surround him!	包围他！
+Combat_Militia_Ct1_Combat_Expert_General_02	combat_militia_ct1_combat_expert_general	格斗专家	Surround her!	包围她！
+Combat_Militia_Ct1_Combat_Expert_General_03	combat_militia_ct1_combat_expert_general	格斗专家	Attack!	进攻！
+Combat_Militia_Ct1_Combat_Expert_General_04	combat_militia_ct1_combat_expert_general	格斗专家	Counter him!	反击他！
+Combat_Militia_Ct1_Combat_Expert_General_05	combat_militia_ct1_combat_expert_general	格斗专家	Counter her!	反击她！
+Combat_Militia_Ct1_Combat_Expert_General_06	combat_militia_ct1_combat_expert_general	格斗专家	Circle him!	围住他！
+Combat_Militia_Ct1_Combat_Expert_General_07	combat_militia_ct1_combat_expert_general	格斗专家	Circle her!	围住她！
+Combat_Militia_Ct1_Combat_Expert_General_08	combat_militia_ct1_combat_expert_general	格斗专家	Strike him!	打他！
+Combat_Militia_Ct1_Combat_Expert_General_09	combat_militia_ct1_combat_expert_general	格斗专家	Strike her!	打她！
+Combat_Militia_Ct1_Combat_Expert_Nw_Spotted_01	combat_militia_ct1_combat_expert_nw_spotted	格斗专家	It’s Nightwing!	是夜翼！
+Combat_Militia_Ct1_Combat_Expert_Nw_Spotted_02	combat_militia_ct1_combat_expert_nw_spotted	格斗专家	Engaging Nightwing.	正与夜翼交手。
+Combat_Militia_Ct1_Combat_Expert_Rb_Spotted_01	combat_militia_ct1_combat_expert_rb_spotted	格斗专家	It’s Robin!	是罗宾！
+Combat_Militia_Ct1_Combat_Expert_Rb_Spotted_02	combat_militia_ct1_combat_expert_rb_spotted	格斗专家	Engaging Robin.	正与罗宾交手。
+Combat_Militia_Ct1_Drones_Arrive_01	combat_militia_ct1_drones_arrive	民兵	Tanks are here! Pull out!	坦克来了！撤！
+Combat_Militia_Ct1_Drones_Arrive_02	combat_militia_ct1_drones_arrive	民兵	Pull back! Leave him to the drones!	后撤！把他交给无人机！
+Combat_Militia_Ct1_Drones_Arrive_03	combat_militia_ct1_drones_arrive	民兵	Cavalry’s here! Pull back!	援军来了！后撤！
+Combat_Militia_Ct1_Drones_Arrive_04	combat_militia_ct1_drones_arrive	民兵	Let the tanks take care of him!	让坦克收拾他！
+Combat_Militia_Ct1_Drones_Arrive_05	combat_militia_ct1_drones_arrive	民兵	Pull back! All of you!	后撤！全都后撤！
+Combat_Militia_Ct1_Drones_Arrive_06	combat_militia_ct1_drones_arrive	民兵	Fall back! Drones have target in sights!	撤退！无人机已经锁定目标！
+Combat_Militia_Ct1_Drones_Arrive_07	combat_militia_ct1_drones_arrive	民兵	Drones engaging! We’re falling back!	无人机开始交战！我们撤！
+Combat_Militia_Ct1_Drones_Arrive_08	combat_militia_ct1_drones_arrive	民兵	Fall back! Drones’ll kill him!	撤退！无人机会干掉他的！
+Combat_Militia_Ct1_Grapple_Grap_Bm_01	combat_militia_ct1_grapple_grap_bm	民兵	Finish him off!	了结他！
+Combat_Militia_Ct1_Grapple_Grap_Bm_02	combat_militia_ct1_grapple_grap_bm	民兵	Now! Finish him.	就是现在！了结他。
+Combat_Militia_Ct1_Grapple_Grap_Bm_03	combat_militia_ct1_grapple_grap_bm	民兵	I’ve got him!	我抓住他了！
+Combat_Militia_Ct1_Grapple_Grap_Bm_04	combat_militia_ct1_grapple_grap_bm	民兵	Quick! He can’t move!	快！他动不了了！
+Combat_Militia_Ct1_Grapple_Grap_Bm_05	combat_militia_ct1_grapple_grap_bm	民兵	Help me out here!	来帮帮我！
+Combat_Militia_Ct1_Grapple_Grap_Bm_06	combat_militia_ct1_grapple_grap_bm	民兵	I’ve got you now!	这下我抓住你了！
+Combat_Militia_Ct1_Grapple_Grap_Bm_07	combat_militia_ct1_grapple_grap_bm	民兵	Hit him!	打他！
+Combat_Militia_Ct1_Grapple_Grap_Bm_08	combat_militia_ct1_grapple_grap_bm	民兵	Keep still, Bat!	别动，蝙蝠！
+Combat_Militia_Ct1_Grapple_Grap_Bm_09	combat_militia_ct1_grapple_grap_bm	民兵	Little help, here!	来搭把手！
+Combat_Militia_Ct1_Grapple_Grap_Bm_10	combat_militia_ct1_grapple_grap_bm	民兵	Restraining target!	正在压制目标！
+Combat_Militia_Ct1_Grapple_Grap_Bm_11	combat_militia_ct1_grapple_grap_bm	民兵	I need an assist!	我需要支援！
+Combat_Militia_Ct1_Grapple_Grap_Cw_01	combat_militia_ct1_grapple_grap_cw	民兵	I’ve got her! Someone help!	我抓住她了！来人帮忙！
+Combat_Militia_Ct1_Grapple_Grap_Cw_02	combat_militia_ct1_grapple_grap_cw	民兵	She can’t move. Get her!	她动不了了。快打她！
+Combat_Militia_Ct1_Grapple_Grap_Cw_03	combat_militia_ct1_grapple_grap_cw	民兵	Someone finish her off!	谁来了结她！
+Combat_Militia_Ct1_Grapple_Grap_Cw_04	combat_militia_ct1_grapple_grap_cw	民兵	It’s over, Catwoman!	结束了，猫女！
+Combat_Militia_Ct1_Grapple_Grap_Cw_05	combat_militia_ct1_grapple_grap_cw	民兵	Keep still, Cat!	别动，小猫！
+Combat_Militia_Ct1_Grapple_Grap_Cw_06	combat_militia_ct1_grapple_grap_cw	民兵	Hurry! She’s strong!	快点！她力气很大！
+Combat_Militia_Ct1_Grapple_Grap_Cw_07	combat_militia_ct1_grapple_grap_cw	民兵	Quick! Finish her!	快！了结她！
+Combat_Militia_Ct1_Grapple_Grap_Nw_05	combat_militia_ct1_grapple_grap_nw	民兵	Now, kill him!	就是现在，杀了他！
+Combat_Militia_Ct1_Grapple_Grap_Nw_06	combat_militia_ct1_grapple_grap_nw	民兵	Someone finish him off!	谁来了结他！
+Combat_Militia_Ct1_Grapple_Grap_Nw_07	combat_militia_ct1_grapple_grap_nw	民兵	You’re not going anywhere!	你哪儿也别想去！
+Combat_Militia_Ct1_Grapple_Grap_Rb_01	combat_militia_ct1_grapple_grap_rb	民兵	No escape, Nightwing!	无路可逃，夜翼！
+Combat_Militia_Ct1_Grapple_Grap_Rb_02	combat_militia_ct1_grapple_grap_rb	民兵	Get him! He can’t move!	快打他！他动不了了！
+Combat_Militia_Ct1_Grapple_Grap_Rb_03	combat_militia_ct1_grapple_grap_rb	民兵	Now! Get him!	就是现在！快打他！
+Combat_Militia_Ct1_Grapple_Grap_Rb_04	combat_militia_ct1_grapple_grap_rb	民兵	I’ve got him, men!	弟兄们，我抓住他了！
+Combat_Militia_Ct1_Grapple_Grap_Rb_05	combat_militia_ct1_grapple_grap_rb	民兵	Someone, kill him!	谁来杀了他！
+Combat_Militia_Ct1_Grapple_Grap_Rb_06	combat_militia_ct1_grapple_grap_rb	民兵	Finish him off!	了结他！
+Combat_Militia_Ct1_Grapple_Grap_Rb_07	combat_militia_ct1_grapple_grap_rb	民兵	It’s over, Robin!	结束了，罗宾！
+Combat_Militia_Ct1_Grapple_Grap_Rb_08	combat_militia_ct1_grapple_grap_rb	民兵	Got you now, kid!	这下抓住你了，小子！
+Combat_Militia_Ct1_Grapple_Grap_Rb_09	combat_militia_ct1_grapple_grap_rb	民兵	Got you now, Boy Wonder.	这下抓住你了，神奇小子。
+Combat_Militia_Ct1_Grapple_Grap_Rb_10	combat_militia_ct1_grapple_grap_rb	民兵	He can’t move! Finish him!	他动不了了！了结他！
+Combat_Militia_Ct1_Grapple_Grap_Rb_11	combat_militia_ct1_grapple_grap_rb	民兵	I’ve got the little brat!	我抓住这小鬼了！
+Combat_Militia_Ct1_Grenade_01	combat_militia_ct1_grenade	民兵	Grenade!	手榴弹！
+Combat_Militia_Ct1_Grenade_02	combat_militia_ct1_grenade	民兵	Fire in the hole!	要爆炸了！
+Combat_Militia_Ct1_Grenade_03	combat_militia_ct1_grenade	民兵	Grenade out!	扔手榴弹了！
+Combat_Militia_Ct1_Gun_Gun_G_All_01	combat_militia_ct1_gun_gun_g_all	民兵	Don’t make me pull the trigger!	别逼我扣扳机！
+Combat_Militia_Ct1_Gun_Gun_G_All_02	combat_militia_ct1_gun_gun_g_all	民兵	Move and you’re dead!	敢动就打死你！
+Combat_Militia_Ct1_Gun_Gun_G_All_03	combat_militia_ct1_gun_gun_g_all	民兵	I think I’ve got myself some target practice!	看来有活靶子给我练枪了！
+Combat_Militia_Ct1_Gun_Gun_G_All_04	combat_militia_ct1_gun_gun_g_all	民兵	Killing you means nothing to me, remember that!	杀了你，对我来说不算什么，记住！
+Combat_Militia_Ct1_Gun_Gun_G_All_05	combat_militia_ct1_gun_gun_g_all	民兵	I’ll kill you as soon as breathe.	我杀你跟喘口气一样容易。
+Combat_Militia_Ct1_Gun_Gun_G_All_06	combat_militia_ct1_gun_gun_g_all	民兵	Get ready to die!	准备受死！
+Combat_Militia_Ct1_Gun_Gun_G_All_07	combat_militia_ct1_gun_gun_g_all	民兵	Don’t think I won’t kill you!	别以为我不会杀你！
+Combat_Militia_Ct1_Gun_Gun_G_Bm_01	combat_militia_ct1_gun_gun_g_bm	民兵	I’m gonna ventilate your skull, Batman! Between the eyes!	我要给你的脑壳开个洞，蝙蝠侠！就在两眼中间！
+Combat_Militia_Ct1_Gun_Gun_G_Bm_02	combat_militia_ct1_gun_gun_g_bm	民兵	Nothing I love better than killing animals!	我最喜欢的就是杀动物！
+Combat_Militia_Ct1_Gun_Gun_G_Bm_03	combat_militia_ct1_gun_gun_g_bm	民兵	The Knight was right, you’re nothing!	骑士说得对，你什么都不是！
+Combat_Militia_Ct1_Gun_Gun_G_Bm_04	combat_militia_ct1_gun_gun_g_bm	民兵	I’m not like you Batman, I kill my enemies!	我跟你不一样，蝙蝠侠，我会杀掉敌人！
+Combat_Militia_Ct1_Gun_Gun_G_Cw_01	combat_militia_ct1_gun_gun_g_cw	民兵	Let’s put that nine lives theory to the test!	来验证一下，猫是不是真有九条命！
+Combat_Militia_Ct1_Gun_Gun_G_Cw_02	combat_militia_ct1_gun_gun_g_cw	民兵	I’m gonna kill you quick and easy!	我会让你死得干脆利落！
+Combat_Militia_Ct1_Gun_Gun_G_Cw_03	combat_militia_ct1_gun_gun_g_cw	民兵	See if that whip stops a bullet!	看看那鞭子挡不挡得住子弹！
+Combat_Militia_Ct1_Gun_Gun_G_Cw_04	combat_militia_ct1_gun_gun_g_cw	民兵	Here kitty kitty, don’t be afraid.	过来啊，猫咪，别怕。
+Combat_Militia_Ct1_Gun_Gun_G_Cw_05	combat_militia_ct1_gun_gun_g_cw	民兵	I got more than nine bullets, Catwoman!	我的子弹可不止九发，猫女！
+Combat_Militia_Ct1_Gun_Gun_G_Nw_01	combat_militia_ct1_gun_gun_g_nw	民兵	Did Batman teach you to dodge bullets?	蝙蝠侠教过你怎么躲子弹吗？
+Combat_Militia_Ct1_Gun_Gun_G_Nw_02	combat_militia_ct1_gun_gun_g_nw	民兵	Time to do Blüdhaven a favor, Nightwing!	该为布鲁德海文做件好事了，夜翼！
+Combat_Militia_Ct1_Gun_Gun_G_Nw_03	combat_militia_ct1_gun_gun_g_nw	民兵	Let’s see how good you really are, Nightwing!	看看你到底有多厉害，夜翼！
+Combat_Militia_Ct1_Gun_Gun_G_R_01	combat_militia_ct1_gun_gun_g_r	民兵	Gonna make you bleed, Robin!	我要让你流血，罗宾！
+Combat_Militia_Ct1_Gun_Gun_G_R_02	combat_militia_ct1_gun_gun_g_r	民兵	The Knight said to make it slow… and painful!	骑士说了，要慢慢来……要让你疼！
+Combat_Militia_Ct1_Gun_Gun_G_R_03	combat_militia_ct1_gun_gun_g_r	民兵	Time to clip your wings, Robin!	该剪掉你的翅膀了，罗宾！
+Combat_Militia_Ct1_Gun_Gun_G_R_04	combat_militia_ct1_gun_gun_g_r	民兵	Polly wanna cracker!	小鹦鹉想吃饼干！
+Combat_Militia_Ct1_Gun_Gun_Grab_01	combat_militia_ct1_gun_gun_grab	民兵	There’s weapons here, load up!	这儿有武器，快装备！
+Combat_Militia_Ct1_Gun_Gun_Grab_02	combat_militia_ct1_gun_gun_grab	民兵	Weapons located!	发现武器！
+Combat_Militia_Ct1_Gun_Gun_Grab_03	combat_militia_ct1_gun_gun_grab	民兵	Secure the firepower!	把武器控制住！
+Combat_Militia_Ct1_Gun_Gun_Grab_04	combat_militia_ct1_gun_gun_grab	民兵	This’ll give us the advantage!	有了这个，我们就占上风了！
+Combat_Militia_Ct1_Gun_Gun_Grab_05	combat_militia_ct1_gun_gun_grab	民兵	Take a weapon!	拿件武器！
+Combat_Militia_Ct1_Gun_Gun_Grab_06	combat_militia_ct1_gun_gun_grab	民兵	Weapons, over here!	武器，在这边！
+Combat_Militia_Ct1_Gun_Gun_Grab_07	combat_militia_ct1_gun_gun_grab	民兵	Guns! Over here!	枪！在这边！
+Combat_Militia_Ct1_Gun_Gun_Grab_08	combat_militia_ct1_gun_gun_grab	民兵	We need more firepower!	我们需要更多火力！
+Combat_Militia_Ct1_Gun_Gun_Grab_09	combat_militia_ct1_gun_gun_grab	民兵	These weapons won’t fire themselves… use ’em!	这些武器可不会自己开火……用起来！
+Combat_Militia_Ct1_Gun_Gun_Grab_10	combat_militia_ct1_gun_gun_grab	民兵	Resupply and reload.	补充弹药，重新装填。
+Combat_Militia_Ct1_Gun_Gun_Jam_01	combat_militia_ct1_gun_gun_jam	民兵	Weapon’s jammed.	枪卡壳了。
+Combat_Militia_Ct1_Gun_Gun_Jam_02	combat_militia_ct1_gun_gun_jam	民兵	My damn weapon’s jammed!	我这把破枪卡壳了！
+Combat_Militia_Ct1_Heavy_Arm_Militia_Alone_01	combat_militia_ct1_heavy_arm_militia_alone	民兵壮汉	I’m going to end you!	我要了结你！
+Combat_Militia_Ct1_Heavy_Arm_Militia_Alone_02	combat_militia_ct1_heavy_arm_militia_alone	民兵壮汉	Just me and you!	就剩你跟我了！
+Combat_Militia_Ct1_Heavy_Arm_Militia_Alone_03	combat_militia_ct1_heavy_arm_militia_alone	民兵壮汉	I’m gonna to shock you!	我要电死你！
+Combat_Militia_Ct1_Heavy_Arm_Militia_Alone_04	combat_militia_ct1_heavy_arm_militia_alone	民兵壮汉	I’m going to cut you!	我要砍了你！
+Combat_Militia_Ct1_Heavy_Arm_Militia_Alone_05	combat_militia_ct1_heavy_arm_militia_alone	民兵壮汉	You won’t punch through this!	你打不穿这个的！
+Combat_Militia_Ct1_Heavy_Arm_Militia_Alone_06	combat_militia_ct1_heavy_arm_militia_alone	民兵壮汉	Try blocking these!	你倒是挡挡这些！
+Combat_Militia_Ct1_Heavy_Arm_Militia_Alone_07	combat_militia_ct1_heavy_arm_militia_alone	民兵壮汉	You’re dead!	你死定了！
+Combat_Militia_Ct1_Heavy_Arm_Militia_Alone_08	combat_militia_ct1_heavy_arm_militia_alone	民兵壮汉	This is it for you!	你的死期到了！
+Combat_Militia_Ct1_Heavy_Arm_Militia_Alone_09	combat_militia_ct1_heavy_arm_militia_alone	民兵壮汉	It’s just us now, freak.	现在就剩我们俩了，怪胎。
+Combat_Militia_Ct1_Heavy_Arm_Militia_Attack_01	combat_militia_ct1_heavy_arm_militia_attack	民兵壮汉	I’ll destroy you, Bat!	我要毁了你，蝙蝠！
+Combat_Militia_Ct1_Heavy_Arm_Militia_Attack_02	combat_militia_ct1_heavy_arm_militia_attack	民兵壮汉	You won’t get up from this!	这一下你就起不来了！
+Combat_Militia_Ct1_Heavy_Arm_Militia_Attack_03	combat_militia_ct1_heavy_arm_militia_attack	民兵壮汉	I’ll crush you!	我要碾碎你！
+Combat_Militia_Ct1_Heavy_Arm_Militia_Attack_04	combat_militia_ct1_heavy_arm_militia_attack	民兵壮汉	You’re dying right here!	你就死在这儿吧！
+Combat_Militia_Ct1_Heavy_Arm_Militia_Attack_05	combat_militia_ct1_heavy_arm_militia_attack	民兵壮汉	I’m gonna break you, Batman!	我要把你打垮，蝙蝠侠！
+Combat_Militia_Ct1_Heavy_Arm_Militia_Attack_06	combat_militia_ct1_heavy_arm_militia_attack	民兵壮汉	It ends here, freak!	到此为止了，怪胎！
+Combat_Militia_Ct1_Heavy_Arm_Militia_Attack_07	combat_militia_ct1_heavy_arm_militia_attack	民兵壮汉	This is gonna hurt!	这可会很疼！
+Combat_Militia_Ct1_Heavy_Arm_Militia_Attack_08	combat_militia_ct1_heavy_arm_militia_attack	民兵壮汉	I’m gonna put you down!	我要把你撂倒！
+Combat_Militia_Ct1_Heavy_Arm_Militia_Bm_Block_01	combat_militia_ct1_heavy_arm_militia_bm_block	民兵壮汉	Predictable, Batman!	早就料到了，蝙蝠侠！
+Combat_Militia_Ct1_Heavy_Arm_Militia_Bm_Block_02	combat_militia_ct1_heavy_arm_militia_bm_block	民兵壮汉	You can’t hurt me!	你伤不了我！
+Combat_Militia_Ct1_Heavy_Arm_Militia_Bm_Block_03	combat_militia_ct1_heavy_arm_militia_bm_block	民兵壮汉	Try harder, Bat-freak!	再加把劲，蝙蝠怪胎！
+Combat_Militia_Ct1_Heavy_Arm_Militia_Bm_Block_04	combat_militia_ct1_heavy_arm_militia_bm_block	民兵壮汉	Not gonna work!	没用的！
+Combat_Militia_Ct1_Heavy_Arm_Militia_Bm_Block_05	combat_militia_ct1_heavy_arm_militia_bm_block	民兵壮汉	Sorry!	抱歉啦！
+Combat_Militia_Ct1_Heavy_Arm_Militia_Bm_Block_06	combat_militia_ct1_heavy_arm_militia_bm_block	民兵壮汉	Take your best shot!	有什么招都使出来！
+Combat_Militia_Ct1_Heavy_Arm_Militia_Bm_Block_07	combat_militia_ct1_heavy_arm_militia_bm_block	民兵壮汉	You can’t hurt me!	你伤不了我！
+Combat_Militia_Ct1_Heavy_Arm_Militia_Bm_Block_08	combat_militia_ct1_heavy_arm_militia_bm_block	民兵壮汉	That was nothing!	根本不痛不痒！
+Combat_Militia_Ct1_Heavy_Arm_Militia_Bm_Spotted_01	combat_militia_ct1_heavy_arm_militia_bm_spotted	民兵壮汉	It’s the Bat!	是那只蝙蝠！
+Combat_Militia_Ct1_Heavy_Arm_Militia_Bm_Spotted_02	combat_militia_ct1_heavy_arm_militia_bm_spotted	民兵壮汉	It’s Batman!	是蝙蝠侠！
+Combat_Militia_Ct1_Heavy_Arm_Militia_Body_Throw_01	combat_militia_ct1_heavy_arm_militia_body_throw	民兵壮汉	Make yourself useful!	干点有用的吧！
+Combat_Militia_Ct1_Heavy_Arm_Militia_Body_Throw_02	combat_militia_ct1_heavy_arm_militia_body_throw	民兵壮汉	Catch this!	接住！
+Combat_Militia_Ct1_Heavy_Arm_Militia_Body_Throw_03	combat_militia_ct1_heavy_arm_militia_body_throw	民兵壮汉	Get back in the fight!	回来接着打！
+Combat_Militia_Ct1_Heavy_Arm_Militia_Body_Throw_04	combat_militia_ct1_heavy_arm_militia_body_throw	民兵壮汉	I say when you’re finished!	你完没完，我说了算！
+Combat_Militia_Ct1_Heavy_Arm_Militia_Body_Throw_05	combat_militia_ct1_heavy_arm_militia_body_throw	民兵壮汉	Dodge this, Batman!	躲开这个，蝙蝠侠！
+Combat_Militia_Ct1_Heavy_Arm_Militia_Cw_Block_01	combat_militia_ct1_heavy_arm_militia_cw_block	民兵壮汉	Predictable, Catwoman!	早就料到了，猫女！
+Combat_Militia_Ct1_Heavy_Arm_Militia_Cw_Block_02	combat_militia_ct1_heavy_arm_militia_cw_block	民兵壮汉	Come on, Cat, hit me!	来啊，小猫，打我啊！
+Combat_Militia_Ct1_Heavy_Arm_Militia_Gen_Block_01	combat_militia_ct1_heavy_arm_militia_gen_block	民兵壮汉	Too easy!	太容易了！
+Combat_Militia_Ct1_Heavy_Arm_Militia_Gen_Block_02	combat_militia_ct1_heavy_arm_militia_gen_block	民兵壮汉	Test me, come on!	来啊，考验考验我！
+Combat_Militia_Ct1_Heavy_Arm_Militia_Gen_Block_03	combat_militia_ct1_heavy_arm_militia_gen_block	民兵壮汉	I thought you were meant to be good!	我还以为你很厉害呢！
+Combat_Militia_Ct1_Heavy_Arm_Militia_Gen_Block_04	combat_militia_ct1_heavy_arm_militia_gen_block	民兵壮汉	Pathetic!	真可怜！
+Combat_Militia_Ct1_Heavy_Arm_Militia_Group_01	combat_militia_ct1_heavy_arm_militia_group	民兵壮汉	Get him!	拿下他！
+Combat_Militia_Ct1_Heavy_Arm_Militia_Group_02	combat_militia_ct1_heavy_arm_militia_group	民兵壮汉	He doesn’t stand a chance!	他毫无胜算！
+Combat_Militia_Ct1_Heavy_Arm_Militia_Group_03	combat_militia_ct1_heavy_arm_militia_group	民兵壮汉	Attack him!	攻击他！
+Combat_Militia_Ct1_Heavy_Arm_Militia_Group_04	combat_militia_ct1_heavy_arm_militia_group	民兵壮汉	Use your knives!	用你们的刀！
+Combat_Militia_Ct1_Heavy_Arm_Militia_Group_05	combat_militia_ct1_heavy_arm_militia_group	民兵壮汉	Shock him!	电他！
+Combat_Militia_Ct1_Heavy_Arm_Militia_Group_06	combat_militia_ct1_heavy_arm_militia_group	民兵壮汉	Chain him!	用链子锁住他！
+Combat_Militia_Ct1_Heavy_Arm_Militia_Group_07	combat_militia_ct1_heavy_arm_militia_group	民兵壮汉	You’re finished!	你完蛋了！
+Combat_Militia_Ct1_Heavy_Arm_Militia_Group_08	combat_militia_ct1_heavy_arm_militia_group	民兵壮汉	We’re going to end you!	我们要了结你！
+Combat_Militia_Ct1_Heavy_Arm_Militia_Group_09	combat_militia_ct1_heavy_arm_militia_group	民兵壮汉	Get her!	拿下她！
+Combat_Militia_Ct1_Heavy_Arm_Militia_Group_10	combat_militia_ct1_heavy_arm_militia_group	民兵壮汉	She doesn’t stand a chance!	她毫无胜算！
+Combat_Militia_Ct1_Heavy_Arm_Militia_Group_11	combat_militia_ct1_heavy_arm_militia_group	民兵壮汉	Attack her!	攻击她！
+Combat_Militia_Ct1_Heavy_Arm_Militia_Group_12	combat_militia_ct1_heavy_arm_militia_group	民兵壮汉	Shock her!	电她！
+Combat_Militia_Ct1_Heavy_Arm_Militia_Group_13	combat_militia_ct1_heavy_arm_militia_group	民兵壮汉	Chain her!	用链子锁住她！
+Combat_Militia_Ct1_Heavy_Arm_Militia_Nw_Block_01	combat_militia_ct1_heavy_arm_militia_nw_block	民兵壮汉	Predictable, Nightwing!	早就料到了，夜翼！
+Combat_Militia_Ct1_Heavy_Arm_Militia_Nw_Block_02	combat_militia_ct1_heavy_arm_militia_nw_block	民兵壮汉	Come on, pretty boy!	来啊，小白脸！
+Combat_Militia_Ct1_Heavy_Arm_Militia_Nw_Block_03	combat_militia_ct1_heavy_arm_militia_nw_block	民兵壮汉	You can’t hurt me, Nightwing!	你伤不了我，夜翼！
+Combat_Militia_Ct1_Heavy_Arm_Militia_Nw_Spotted_01	combat_militia_ct1_heavy_arm_militia_nw_spotted	民兵壮汉	Come on then, Nightwing!	那就来吧，夜翼！
+Combat_Militia_Ct1_Heavy_Arm_Militia_Nw_Spotted_02	combat_militia_ct1_heavy_arm_militia_nw_spotted	民兵壮汉	Nightwing’s here!	夜翼来了！
+Combat_Militia_Ct1_Heavy_Arm_Militia_Rb_Block_01	combat_militia_ct1_heavy_arm_militia_rb_block	民兵壮汉	Predictable, Robin!	早就料到了，罗宾！
+Combat_Militia_Ct1_Heavy_Arm_Militia_Rb_Block_02	combat_militia_ct1_heavy_arm_militia_rb_block	民兵壮汉	Is that all Batman taught you?!	蝙蝠侠就教了你这点东西？！
+Combat_Militia_Ct1_Heavy_Arm_Militia_Rb_Block_03	combat_militia_ct1_heavy_arm_militia_rb_block	民兵壮汉	You’re too weak, kid!	你太弱了，小子！
+Combat_Militia_Ct1_Heavy_Arm_Militia_Rb_Spotted_01	combat_militia_ct1_heavy_arm_militia_rb_spotted	民兵壮汉	Robin’s here!	罗宾来了！
+Combat_Militia_Ct1_Heavy_Arm_Militia_Rb_Spotted_02	combat_militia_ct1_heavy_arm_militia_rb_spotted	民兵壮汉	Bring it on, Robin.	放马过来，罗宾。
+Combat_Militia_Ct1_Heavy_Arm_Militia_Switch_01	combat_militia_ct1_heavy_arm_militia_switch	民兵壮汉	Switching!	换家伙！
+Combat_Militia_Ct1_Heavy_Arm_Militia_Switch_02	combat_militia_ct1_heavy_arm_militia_switch	民兵壮汉	Switching weapons!	更换武器！
+Combat_Militia_Ct1_Heavy_Arm_Militia_Switch_03	combat_militia_ct1_heavy_arm_militia_switch	民兵壮汉	Weapons switch!	换武器！
+Combat_Militia_Ct1_Heavy_Arm_Militia_Switch_04	combat_militia_ct1_heavy_arm_militia_switch	民兵壮汉	You’re gonna fry!	你要被电焦了！
+Combat_Militia_Ct1_Heavy_Arm_Militia_Switch_05	combat_militia_ct1_heavy_arm_militia_switch	民兵壮汉	You’re in for a shock, Bat!	你要挨电了，蝙蝠！
+Combat_Militia_Ct1_Heavy_Arm_Militia_Switch_06	combat_militia_ct1_heavy_arm_militia_switch	民兵壮汉	I’ll slice you up!	我要把你切成片！
+Combat_Militia_Ct1_Heavy_Arm_Militia_Switch_07	combat_militia_ct1_heavy_arm_militia_switch	民兵壮汉	I’ll make you bleed!	我要让你流血！
+Combat_Militia_Ct1_Heavy_Arm_Militia_Switch_08	combat_militia_ct1_heavy_arm_militia_switch	民兵壮汉	You won’t get past me!	你过不了我这关！
+Combat_Militia_Ct1_Heavy_Arm_Militia_Switch_09	combat_militia_ct1_heavy_arm_militia_switch	民兵壮汉	I’ll smash you into the ground!	我要把你砸进地里！
+Combat_Militia_Ct1_Insult_Group_Grp_Bm_01	combat_militia_ct1_insult_group_grp_bm	民兵	Let’s have some fun, boys!	弟兄们，咱们来找点乐子！
+Combat_Militia_Ct1_Insult_Group_Grp_Bm_02	combat_militia_ct1_insult_group_grp_bm	民兵	You’re surrounded Batman, no escape!	你被包围了，蝙蝠侠，无路可逃！
+Combat_Militia_Ct1_Insult_Group_Grp_Bm_03	combat_militia_ct1_insult_group_grp_bm	民兵	This ends now, take him!	到此为止了，拿下他！
+Combat_Militia_Ct1_Insult_Group_Grp_Bm_04	combat_militia_ct1_insult_group_grp_bm	民兵	Let’s see what you’re made of, Batman!	看看你到底有多少斤两，蝙蝠侠！
+Combat_Militia_Ct1_Insult_Group_Grp_Bm_05	combat_militia_ct1_insult_group_grp_bm	民兵	We’re gonna break you, Batman!	我们要把你打垮，蝙蝠侠！
+Combat_Militia_Ct1_Insult_Group_Grp_Bm_06	combat_militia_ct1_insult_group_grp_bm	民兵	We’ve trained for this moment Batman! Prepare to die!	我们训练就是为了这一刻，蝙蝠侠！准备受死！
+Combat_Militia_Ct1_Insult_Group_Grp_Bm_07	combat_militia_ct1_insult_group_grp_bm	民兵	Take him down, hard and fast!	又快又狠，干掉他！
+Combat_Militia_Ct1_Insult_Group_Grp_Bm_08	combat_militia_ct1_insult_group_grp_bm	民兵	You’re not walking away from this one, Batman!	这回你可没法活着走出去，蝙蝠侠！
+Combat_Militia_Ct1_Insult_Group_Grp_Bm_09	combat_militia_ct1_insult_group_grp_bm	民兵	Gonna make sure this hurts, Bat-freak!	我一定让你疼个够，蝙蝠怪胎！
+Combat_Militia_Ct1_Insult_Group_Grp_Bw_01	combat_militia_ct1_insult_group_grp_bw	民兵	No one’s gonna care who you are when you’re dead!	等你死了，谁还在乎你是谁！
+Combat_Militia_Ct1_Insult_Group_Grp_Bw_02	combat_militia_ct1_insult_group_grp_bw	民兵	Never know when to quit, do you, Batman?	你就是不知道什么时候该罢手，是吧，蝙蝠侠？
+Combat_Militia_Ct1_Insult_Group_Grp_Bw_03	combat_militia_ct1_insult_group_grp_bw	民兵	This ends now, Wayne!	到此为止了，韦恩！
+Combat_Militia_Ct1_Insult_Group_Grp_Bw_04	combat_militia_ct1_insult_group_grp_bw	民兵	You’re dead, Wayne!	你死定了，韦恩！
+Combat_Militia_Ct1_Insult_Group_Grp_Bw_05	combat_militia_ct1_insult_group_grp_bw	民兵	It’s over, rich boy!	结束了，阔少爷！
+Combat_Militia_Ct1_Insult_Group_Grp_Bw_06	combat_militia_ct1_insult_group_grp_bw	民兵	You were dead the minute they took off that mask!	他们摘下你面具的那一刻，你就已经死了！
+Combat_Militia_Ct1_Insult_Group_Grp_Cw_01	combat_militia_ct1_insult_group_grp_cw	民兵	Don’t be fooled men, this one’s special!	别大意，弟兄们，这个可不一般！
+Combat_Militia_Ct1_Insult_Group_Grp_Cw_02	combat_militia_ct1_insult_group_grp_cw	民兵	Time to fight some real men, Catwoman!	该跟真男人较量较量了，猫女！
+Combat_Militia_Ct1_Insult_Group_Grp_Cw_03	combat_militia_ct1_insult_group_grp_cw	民兵	Surround her! Make each one count!	包围她！每一下都要打实！
+Combat_Militia_Ct1_Insult_Group_Grp_Cw_04	combat_militia_ct1_insult_group_grp_cw	民兵	Remember your training, men! No mercy!	记住你们受的训练，弟兄们！别留情！
+Combat_Militia_Ct1_Insult_Group_Grp_Cw_06	combat_militia_ct1_insult_group_grp_cw	民兵	They won’t recognise you when we’re finished, Catwoman!	等我们打完，就没人认得出你了，猫女！
+Combat_Militia_Ct1_Insult_Group_Grp_Cw_09	combat_militia_ct1_insult_group_grp_cw	民兵	We’re gonna to drown you, Cat!	我们要淹死你，小猫！
+Combat_Militia_Ct1_Insult_Group_Grp_Cw_10	combat_militia_ct1_insult_group_grp_cw	民兵	Here kitty kitty.	过来啊，猫咪。
+Combat_Militia_Ct1_Insult_Group_Grp_Cw_11	combat_militia_ct1_insult_group_grp_cw	民兵	The boss wants you skinned. We’re gonna do it!	老大要剥了你的皮。我们这就动手！
+Combat_Militia_Ct1_Insult_Group_Grp_Cw_12	combat_militia_ct1_insult_group_grp_cw	民兵	We’re gonna hurt you, Catwoman!	我们要让你吃苦头，猫女！
+Combat_Militia_Ct1_Insult_Group_Grp_Gen_01	combat_militia_ct1_insult_group_grp_gen	民兵	This is why I signed up!	我就是为了这个才当兵的！
+Combat_Militia_Ct1_Insult_Group_Grp_Gen_02	combat_militia_ct1_insult_group_grp_gen	民兵	Kill him, now!	马上杀了他！
+Combat_Militia_Ct1_Insult_Group_Grp_Gen_03	combat_militia_ct1_insult_group_grp_gen	民兵	Take him down!	干掉他！
+Combat_Militia_Ct1_Insult_Group_Grp_Gen_04	combat_militia_ct1_insult_group_grp_gen	民兵	We’re going to make you beg for death!	我们要让你求着去死！
+Combat_Militia_Ct1_Insult_Group_Grp_Gen_05	combat_militia_ct1_insult_group_grp_gen	民兵	I promise this is going to hurt!	我保证，这会很疼！
+Combat_Militia_Ct1_Insult_Group_Grp_Gen_06	combat_militia_ct1_insult_group_grp_gen	民兵	We’re going to make you suffer!	我们要让你受尽折磨！
+Combat_Militia_Ct1_Insult_Group_Grp_Gen_07	combat_militia_ct1_insult_group_grp_gen	民兵	I don’t like your odds!	我看你胜算不大！
+Combat_Militia_Ct1_Insult_Group_Grp_Gen_08	combat_militia_ct1_insult_group_grp_gen	民兵	We’ll make this quick, I promise!	我们会很快的，我保证！
+Combat_Militia_Ct1_Insult_Group_Grp_Nw_01	combat_militia_ct1_insult_group_grp_nw	民兵	I hope you don’t disappoint us, Nightwing!	希望你别让我们失望，夜翼！
+Combat_Militia_Ct1_Insult_Group_Grp_Nw_02	combat_militia_ct1_insult_group_grp_nw	民兵	Batman won’t save you this time, Nightwing?	这回蝙蝠侠可救不了你，夜翼！
+Combat_Militia_Ct1_Insult_Group_Grp_Nw_03	combat_militia_ct1_insult_group_grp_nw	民兵	Don’t worry, Nightwing, we’ll go easy!	别担心，夜翼，我们会手下留情的！
+Combat_Militia_Ct1_Insult_Group_Grp_Nw_04	combat_militia_ct1_insult_group_grp_nw	民兵	Batman won’t recognise you when we’re finished!	等我们打完，蝙蝠侠都认不出你！
+Combat_Militia_Ct1_Insult_Group_Grp_Nw_05	combat_militia_ct1_insult_group_grp_nw	民兵	Let’s see what you’ve got, Nightwing!	看看你有什么本事，夜翼！
+Combat_Militia_Ct1_Insult_Group_Grp_Nw_06	combat_militia_ct1_insult_group_grp_nw	民兵	We’re gonna make you wish you’d never been born!	我们要让你后悔生到这世上来！
+Combat_Militia_Ct1_Insult_Group_Grp_Nw_07	combat_militia_ct1_insult_group_grp_nw	民兵	We’re gonna hurt you, Nightwing!	我们要让你吃苦头，夜翼！
+Combat_Militia_Ct1_Insult_Group_Grp_Nw_08	combat_militia_ct1_insult_group_grp_nw	民兵	The boss wants you dead. We’re the ones who are gonna do it!	老大要你死。动手的就是我们！
+Combat_Militia_Ct1_Insult_Group_Grp_Nw_09	combat_militia_ct1_insult_group_grp_nw	民兵	Don’t fight it, Nightwing! We’re just doing our job!	别反抗了，夜翼！我们只是在干活！
+Combat_Militia_Ct1_Insult_Group_Grp_Nw_10	combat_militia_ct1_insult_group_grp_nw	民兵	You’re gonna wish you’d stayed in Blüdhaven.	你会后悔没留在布鲁德海文的。
+Combat_Militia_Ct1_Insult_Group_Grp_Nw_11	combat_militia_ct1_insult_group_grp_nw	民兵	Just following orders, Nightwing! Nothing personal!	只是奉命行事，夜翼！不是针对你！
+Combat_Militia_Ct1_Insult_Group_Grp_Nw_12	combat_militia_ct1_insult_group_grp_nw	民兵	We’re going to leave you in a pool of blood!	我们要让你倒在血泊里！
+Combat_Militia_Ct1_Insult_Group_Grp_R_01	combat_militia_ct1_insult_group_grp_r	民兵	We’ll make a man out of you, Robin!	我们来把你调教成男子汉，罗宾！
+Combat_Militia_Ct1_Insult_Group_Grp_R_02	combat_militia_ct1_insult_group_grp_r	民兵	Let’s see what Batman’s taught you!	看看蝙蝠侠教了你什么！
+Combat_Militia_Ct1_Insult_Group_Grp_R_03	combat_militia_ct1_insult_group_grp_r	民兵	Batman’s going to know you died in agony!	蝙蝠侠会知道，你是痛苦地死去的！
+Combat_Militia_Ct1_Insult_Group_Grp_R_04	combat_militia_ct1_insult_group_grp_r	民兵	We’re here to teach you a lesson, Robin!	我们来给你上一课，罗宾！
+Combat_Militia_Ct1_Insult_Group_Grp_R_05	combat_militia_ct1_insult_group_grp_r	民兵	You’re going to beg us to stop!	你会求我们停手的！
+Combat_Militia_Ct1_Insult_Group_Grp_R_06	combat_militia_ct1_insult_group_grp_r	民兵	I say we make Batman a widow!	要我说，咱们让蝙蝠侠当寡妇吧！
+Combat_Militia_Ct1_Insult_Group_Grp_R_07	combat_militia_ct1_insult_group_grp_r	民兵	Running with Batman just cost you your life!	跟着蝙蝠侠混，这下你把命搭上了吧！
+Combat_Militia_Ct1_Insult_Group_Grp_R_08	combat_militia_ct1_insult_group_grp_r	民兵	We’re just doing our job, Robin!	我们只是在干活，罗宾！
+Combat_Militia_Ct1_Insult_Group_Grp_R_09	combat_militia_ct1_insult_group_grp_r	民兵	We’re here to kill, Robin!	我们是来杀人的，罗宾！
+Combat_Militia_Ct1_Insult_Group_Grp_R_10	combat_militia_ct1_insult_group_grp_r	民兵	We’ve been sent to have some fun with you, Robin!	我们是奉命来跟你找点乐子的，罗宾！
+Combat_Militia_Ct1_Insult_Group_Grp_R_11	combat_militia_ct1_insult_group_grp_r	民兵	We’re going to leave you dead!	我们要让你变成一具尸体！
+Combat_Militia_Ct1_Insult_Lone_Gen_All_01	combat_militia_ct1_insult_lone_gen_all	民兵	Time for you to die!	你的死期到了！
+Combat_Militia_Ct1_Insult_Lone_Gen_All_02	combat_militia_ct1_insult_lone_gen_all	民兵	Don’t make it too easy for me!	别让我赢得太轻松！
+Combat_Militia_Ct1_Insult_Lone_Gen_All_03	combat_militia_ct1_insult_lone_gen_all	民兵	Killing people like you is fun!	杀你这种人真好玩！
+Combat_Militia_Ct1_Insult_Lone_Gen_All_04	combat_militia_ct1_insult_lone_gen_all	民兵	Your luck just ran out!	你的好运到头了！
+Combat_Militia_Ct1_Insult_Lone_Gen_All_05	combat_militia_ct1_insult_lone_gen_all	民兵	Shh, don’t be scared!	嘘，别怕！
+Combat_Militia_Ct1_Insult_Lone_Gen_All_06	combat_militia_ct1_insult_lone_gen_all	民兵	I’m going to take my time with you!	我要慢慢收拾你！
+Combat_Militia_Ct1_Insult_Lone_Gen_All_07	combat_militia_ct1_insult_lone_gen_all	民兵	I’m going to beat the life out of you!	我要把你活活打死！
+Combat_Militia_Ct1_Insult_Lone_Gen_All_08	combat_militia_ct1_insult_lone_gen_all	民兵	You’re going to die tonight!	今晚你就得死！
+Combat_Militia_Ct1_Insult_Lone_Gen_All_09	combat_militia_ct1_insult_lone_gen_all	民兵	This is where you’re gonna die!	这儿就是你的葬身之地！
+Combat_Militia_Ct1_Insult_Lone_Gen_All_10	combat_militia_ct1_insult_lone_gen_all	民兵	Gonna rip you apart!	我要把你撕碎！
+Combat_Militia_Ct1_Insult_Lone_Gen_All_11	combat_militia_ct1_insult_lone_gen_all	民兵	You don’t stand a chance!	你毫无胜算！
+Combat_Militia_Ct1_Insult_Lone_Gen_All_12	combat_militia_ct1_insult_lone_gen_all	民兵	This won’t take long!	用不了多久！
+Combat_Militia_Ct1_Insult_Lone_Gen_Bm_01	combat_militia_ct1_insult_lone_gen_bm	民兵	Prepare to die, Batman!	准备受死，蝙蝠侠！
+Combat_Militia_Ct1_Insult_Lone_Gen_Bm_02	combat_militia_ct1_insult_lone_gen_bm	民兵	I think I can take you, Batman!	我看我能干掉你，蝙蝠侠！
+Combat_Militia_Ct1_Insult_Lone_Gen_Bm_03	combat_militia_ct1_insult_lone_gen_bm	民兵	There’s no way you live, Batman!	你绝不可能活下来，蝙蝠侠！
+Combat_Militia_Ct1_Insult_Lone_Gen_Bm_04	combat_militia_ct1_insult_lone_gen_bm	民兵	Killing you’s gonna be fun, Batman!	杀你一定很好玩，蝙蝠侠！
+Combat_Militia_Ct1_Insult_Lone_Gen_Bm_05	combat_militia_ct1_insult_lone_gen_bm	民兵	I’m going to end you, Batman!	我要了结你，蝙蝠侠！
+Combat_Militia_Ct1_Insult_Lone_Gen_Bm_06	combat_militia_ct1_insult_lone_gen_bm	民兵	I’m going to kill you, Batman!	我要杀了你，蝙蝠侠！
+Combat_Militia_Ct1_Insult_Lone_Gen_Bm_07	combat_militia_ct1_insult_lone_gen_bm	民兵	I’ll kill you, Bat!	我会杀了你，蝙蝠！
+Combat_Militia_Ct1_Insult_Lone_Gen_Bm_08	combat_militia_ct1_insult_lone_gen_bm	民兵	This will be easy, Batman!	这太容易了，蝙蝠侠！
+Combat_Militia_Ct1_Insult_Lone_Gen_Bm_09	combat_militia_ct1_insult_lone_gen_bm	民兵	This will be easy, Bat!	这太容易了，蝙蝠！
+Combat_Militia_Ct1_Insult_Lone_Gen_Bm_10	combat_militia_ct1_insult_lone_gen_bm	民兵	This will be easy, Bat-freak!	这太容易了，蝙蝠怪胎！
+Combat_Militia_Ct1_Insult_Lone_Gen_Bm_11	combat_militia_ct1_insult_lone_gen_bm	民兵	You may want to run, Bat!	我劝你还是快跑吧，蝙蝠！
+Combat_Militia_Ct1_Insult_Lone_Gen_Bm_12	combat_militia_ct1_insult_lone_gen_bm	民兵	You should run, Batman!	你该逃跑，蝙蝠侠！
+Combat_Militia_Ct1_Insult_Lone_Gen_Bm_13	combat_militia_ct1_insult_lone_gen_bm	民兵	What are you gonna do, Batman?	你能怎么样，蝙蝠侠？
+Combat_Militia_Ct1_Insult_Lone_Gen_Bm_14	combat_militia_ct1_insult_lone_gen_bm	民兵	What are you gonna do, Bat?	你能怎么样，蝙蝠？
+Combat_Militia_Ct1_Insult_Lone_Gen_Bm_15	combat_militia_ct1_insult_lone_gen_bm	民兵	You scared, Batman?	你怕了吗，蝙蝠侠？
+Combat_Militia_Ct1_Insult_Lone_Gen_Bm_16	combat_militia_ct1_insult_lone_gen_bm	民兵	You’re gonna die here, Batman!	你要死在这儿了，蝙蝠侠！
+Combat_Militia_Ct1_Insult_Lone_Gen_Bm_17	combat_militia_ct1_insult_lone_gen_bm	民兵	Time to retire, Bat!	该退休了，蝙蝠！
+Combat_Militia_Ct1_Insult_Lone_Gen_Bm_18	combat_militia_ct1_insult_lone_gen_bm	民兵	Time to retire, Batman.	该退休了，蝙蝠侠。
+Combat_Militia_Ct1_Insult_Lone_Gen_Bw_01	combat_militia_ct1_insult_lone_gen_bw	民兵	Time to retire, Wayne!	该退休了，韦恩！
+Combat_Militia_Ct1_Insult_Lone_Gen_Bw_02	combat_militia_ct1_insult_lone_gen_bw	民兵	It’s over for you, Wayne!	你完了，韦恩！
+Combat_Militia_Ct1_Insult_Lone_Gen_Bw_03	combat_militia_ct1_insult_lone_gen_bw	民兵	Any last requests, rich boy?	还有什么遗愿吗，阔少爷？
+Combat_Militia_Ct1_Insult_Lone_Gen_Bw_04	combat_militia_ct1_insult_lone_gen_bw	民兵	Give it up, Wayne. You’re outnumbered!	放弃吧，韦恩。你寡不敌众！
+Combat_Militia_Ct1_Insult_Lone_Gen_Bw_05	combat_militia_ct1_insult_lone_gen_bw	民兵	Take him down!	干掉他！
+Combat_Militia_Ct1_Insult_Lone_Gen_Bw_06	combat_militia_ct1_insult_lone_gen_bw	民兵	You’re a dead man, Wayne!	你死定了，韦恩！
+Combat_Militia_Ct1_Insult_Lone_Gen_Cw_01	combat_militia_ct1_insult_lone_gen_cw	民兵	It’s a shame I gotta mess up that pretty face!	真可惜，我得把这张漂亮脸蛋打烂！
+Combat_Militia_Ct1_Insult_Lone_Gen_Cw_02	combat_militia_ct1_insult_lone_gen_cw	民兵	Let’s see how tough you really are, Catwoman!	看看你到底有多厉害，猫女！
+Combat_Militia_Ct1_Insult_Lone_Gen_Cw_03	combat_militia_ct1_insult_lone_gen_cw	民兵	Have you ever faced a real man, Catwoman?	你跟真男人较量过吗，猫女？
+Combat_Militia_Ct1_Insult_Lone_Gen_Cw_04	combat_militia_ct1_insult_lone_gen_cw	民兵	Prepare to die, Catwoman!	准备受死，猫女！
+Combat_Militia_Ct1_Insult_Lone_Gen_Cw_05	combat_militia_ct1_insult_lone_gen_cw	民兵	I like a woman with a whip!	我喜欢拿鞭子的女人！
+Combat_Militia_Ct1_Insult_Lone_Gen_Cw_06	combat_militia_ct1_insult_lone_gen_cw	民兵	I’ll crush your skull with my bare hands!	我要空手捏碎你的脑壳！
+Combat_Militia_Ct1_Insult_Lone_Gen_Cw_07	combat_militia_ct1_insult_lone_gen_cw	民兵	You’re going to be mine, Catwoman!	你会是我的，猫女！
+Combat_Militia_Ct1_Insult_Lone_Gen_Nw_01	combat_militia_ct1_insult_lone_gen_nw	民兵	Time for you to die, Nightwing!	你的死期到了，夜翼！
+Combat_Militia_Ct1_Insult_Lone_Gen_Nw_02	combat_militia_ct1_insult_lone_gen_nw	民兵	I’m going to crush your skull, Nightwing!	我要砸碎你的脑壳，夜翼！
+Combat_Militia_Ct1_Insult_Lone_Gen_Nw_03	combat_militia_ct1_insult_lone_gen_nw	民兵	You think those tooth picks scare me, Nightwing?	你以为那两根牙签吓得倒我，夜翼？
+Combat_Militia_Ct1_Insult_Lone_Gen_Nw_04	combat_militia_ct1_insult_lone_gen_nw	民兵	Nightwing dies, tonight!	夜翼今晚就得死！
+Combat_Militia_Ct1_Insult_Lone_Gen_Nw_05	combat_militia_ct1_insult_lone_gen_nw	民兵	I like ’em pretty, Nightwing!	我就喜欢长得俊的，夜翼！
+Combat_Militia_Ct1_Insult_Lone_Gen_Nw_06	combat_militia_ct1_insult_lone_gen_nw	民兵	I’m going to smash your skull in!	我要把你的脑壳砸扁！
+Combat_Militia_Ct1_Insult_Lone_Gen_Nw_07	combat_militia_ct1_insult_lone_gen_nw	民兵	You won’t be so pretty when I’m through with you, Nightwing!	等我收拾完你，你就没这么俊了，夜翼！
+Combat_Militia_Ct1_Insult_Lone_Gen_Nw_08	combat_militia_ct1_insult_lone_gen_nw	民兵	That mask is coming off!	那面具我摘定了！
+Combat_Militia_Ct1_Insult_Lone_Gen_R_01	combat_militia_ct1_insult_lone_gen_r	民兵	Time to take Batman’s favorite boy!	该收拾蝙蝠侠最疼爱的小子了！
+Combat_Militia_Ct1_Insult_Lone_Gen_R_02	combat_militia_ct1_insult_lone_gen_r	民兵	You’re an endangered species, Robin!	你是濒危物种，罗宾！
+Combat_Militia_Ct1_Insult_Lone_Gen_R_03	combat_militia_ct1_insult_lone_gen_r	民兵	Don’t drag this out, Robin!	别拖拖拉拉的，罗宾！
+Combat_Militia_Ct1_Insult_Lone_Gen_R_04	combat_militia_ct1_insult_lone_gen_r	民兵	You’re right to be scared, Robin!	你怕就对了，罗宾！
+Combat_Militia_Ct1_Insult_Lone_Gen_R_05	combat_militia_ct1_insult_lone_gen_r	民兵	I’ll snap your neck, Robin!	我要扭断你的脖子，罗宾！
+Combat_Militia_Ct1_Insult_Lone_Gen_R_06	combat_militia_ct1_insult_lone_gen_r	民兵	I’ve got some moves to show you, Robin!	我有几招要给你看看，罗宾！
+Combat_Militia_Ct1_Insult_Lone_Gen_R_07	combat_militia_ct1_insult_lone_gen_r	民兵	My face is the last thing you’ll ever see!	我的脸，会是你看到的最后一样东西！
+Combat_Militia_Ct1_Insult_Lone_Gen_R_08	combat_militia_ct1_insult_lone_gen_r	民兵	The Bat can’t save you now, Robin!	那只蝙蝠现在救不了你了，罗宾！
+Combat_Militia_Ct1_Insult_Lone_Gen_R_09	combat_militia_ct1_insult_lone_gen_r	民兵	I’m gonna make you beg for mercy, Robin!	我要让你求饶，罗宾！
+Combat_Militia_Ct1_Insult_Lone_Gen_Tired_01	combat_militia_ct1_insult_lone_gen_tired	民兵	We’re not done!	我们还没完！
+Combat_Militia_Ct1_Insult_Lone_Gen_Tired_03	combat_militia_ct1_insult_lone_gen_tired	民兵	Engaging target!	正与目标交手！
+Combat_Militia_Ct1_Insult_Lone_Gen_Tired_04	combat_militia_ct1_insult_lone_gen_tired	民兵	I can… still take you!	我还……能干掉你！
+Combat_Militia_Ct1_Insult_Lone_Gen_Tired_05	combat_militia_ct1_insult_lone_gen_tired	民兵	Almost… got you!	差一点……就干掉你了！
+Combat_Militia_Ct1_Insult_Lone_Gen_Tired_06	combat_militia_ct1_insult_lone_gen_tired	民兵	Bring it, freak!	放马过来，怪胎！
+Combat_Militia_Ct1_Insult_Lone_Gen_Tired_07	combat_militia_ct1_insult_lone_gen_tired	民兵	You’re all mine!	你全归我了！
+Combat_Militia_Ct1_Insult_Lone_Gen_Tired_08	combat_militia_ct1_insult_lone_gen_tired	民兵	Ready for this!?	准备好了吗？！
+Combat_Militia_Ct1_Insult_Lone_Gen_Tired_09	combat_militia_ct1_insult_lone_gen_tired	民兵	Target… resisting!	目标……在反抗！
+Combat_Militia_Ct1_Insult_Lone_Gen_Tired_10	combat_militia_ct1_insult_lone_gen_tired	民兵	Gonna… kill you!	我要……杀了你！
+Combat_Militia_Ct1_Insult_Lone_Gen_Tired_11	combat_militia_ct1_insult_lone_gen_tired	民兵	Engaging… engaging!	正在交战……交战！
+Combat_Militia_Ct1_Insult_Lone_Gen_Tired_Bm_01	combat_militia_ct1_insult_lone_gen_tired_bm	民兵	Alpha target… winning!	首要目标……快赢了！
+Combat_Militia_Ct1_Insult_Lone_Gen_Tired_Bm_02	combat_militia_ct1_insult_lone_gen_tired_bm	民兵	Bring it… Bat!	放马过来……蝙蝠！
+Combat_Militia_Ct1_Insult_Lone_Gen_Tired_Bm_03	combat_militia_ct1_insult_lone_gen_tired_bm	民兵	You think we’re done, Bat?	你以为我们完了，蝙蝠？
+Combat_Militia_Ct1_Insult_Lone_Gen_Tired_Bm_04	combat_militia_ct1_insult_lone_gen_tired_bm	民兵	I’lll kill you, Batman!	我要杀了你，蝙蝠侠！
+Combat_Militia_Ct1_Insult_Lone_Gen_Tired_Bm_05	combat_militia_ct1_insult_lone_gen_tired_bm	民兵	You’re a dead Bat!	你就是只死蝙蝠！
+Combat_Militia_Ct1_Insult_Lone_Gen_Tired_Bm_06	combat_militia_ct1_insult_lone_gen_tired_bm	民兵	Is that all… you got?	就这点……本事？
+Combat_Militia_Ct1_Insult_Lone_Gen_Tired_Bm_07	combat_militia_ct1_insult_lone_gen_tired_bm	民兵	You’re dead… so dead!	你死定了……死定了！
+Combat_Militia_Ct1_Insult_Lone_Gen_Tired_Bm_08	combat_militia_ct1_insult_lone_gen_tired_bm	民兵	Batman… sighted!	发现……蝙蝠侠！
+Combat_Militia_Ct1_Insult_Lone_Gen_Tired_Bm_09	combat_militia_ct1_insult_lone_gen_tired_bm	民兵	I can do this!	我能行！
+Combat_Militia_Ct1_Insult_Lone_Gen_Tired_Bm_10	combat_militia_ct1_insult_lone_gen_tired_bm	民兵	Come on, Bat!	来啊，蝙蝠！
+Combat_Militia_Ct1_Its_Bat_01	combat_militia_ct1_its_bat	民兵	Batman! He’s here!	蝙蝠侠！他来了！
+Combat_Militia_Ct1_Its_Bat_02	combat_militia_ct1_its_bat	民兵	Target’s here! It’s Batman!	目标来了！是蝙蝠侠！
+Combat_Militia_Ct1_Its_Bat_03	combat_militia_ct1_its_bat	民兵	It’s Batman!	是蝙蝠侠！
+Combat_Militia_Ct1_Its_Bat_04	combat_militia_ct1_its_bat	民兵	Look out! It’s Batman!	小心！是蝙蝠侠！
+Combat_Militia_Ct1_Its_Bat_05	combat_militia_ct1_its_bat	民兵	Batman’s here! Engage!	蝙蝠侠来了！开战！
+Combat_Militia_Ct1_Its_Bat_06	combat_militia_ct1_its_bat	民兵	Perimeter breach! It’s Batman!	外围被突破！是蝙蝠侠！
+Combat_Militia_Ct1_Its_Bat_07	combat_militia_ct1_its_bat	民兵	Look out! It’s the Bat!	小心！是那只蝙蝠！
+Combat_Militia_Ct1_Its_Bat_08	combat_militia_ct1_its_bat	民兵	Batman! It’s Batman!	蝙蝠侠！是蝙蝠侠！
+Combat_Militia_Ct1_Its_Bat_09	combat_militia_ct1_its_bat	民兵	It’s the Bat!	是那只蝙蝠！
+Combat_Militia_Ct1_Its_Bat_10	combat_militia_ct1_its_bat	民兵	Heads up! Batman’s here!	注意！蝙蝠侠来了！
+Combat_Militia_Ct1_Its_Bat_Response_01	combat_militia_ct1_its_bat_response	民兵	Kill him!	杀了他！
+Combat_Militia_Ct1_Its_Bat_Response_02	combat_militia_ct1_its_bat_response	民兵	Take him out!	放倒他！
+Combat_Militia_Ct1_Its_Bat_Response_03	combat_militia_ct1_its_bat_response	民兵	Advance on the target!	向目标推进！
+Combat_Militia_Ct1_Its_Bat_Response_04	combat_militia_ct1_its_bat_response	民兵	Take him down!	干掉他！
+Combat_Militia_Ct1_Its_Bat_Response_05	combat_militia_ct1_its_bat_response	民兵	Get him!	拿下他！
+Combat_Militia_Ct1_Its_Bat_Response_06	combat_militia_ct1_its_bat_response	民兵	Move! Flank him!	快！包抄他！
+Combat_Militia_Ct1_Its_Bat_Response_07	combat_militia_ct1_its_bat_response	民兵	Don’t let him escape!	别让他跑了！
+Combat_Militia_Ct1_Its_Bat_Response_08	combat_militia_ct1_its_bat_response	民兵	Smash his face in!	砸烂他的脸！
+Combat_Militia_Ct1_Its_Bat_Response_09	combat_militia_ct1_its_bat_response	民兵	The bat’s here! Take him down!	那只蝙蝠来了！干掉他！
+Combat_Militia_Ct1_Its_Bat_Response_10	combat_militia_ct1_its_bat_response	民兵	Let’s break him!	咱们打垮他！
+Combat_Militia_Ct1_Its_Bat_Response_11	combat_militia_ct1_its_bat_response	民兵	He’s here!	他来了！
+Combat_Militia_Ct1_Its_Bat_Response_12	combat_militia_ct1_its_bat_response	民兵	Let’s kill this freak!	咱们杀了这怪胎！
+Combat_Militia_Ct1_Its_Bat_Response_13	combat_militia_ct1_its_bat_response	民兵	Somebody kill this freak!	谁来杀了这怪胎！
+Combat_Militia_Ct1_Its_Bat_Response_14	combat_militia_ct1_its_bat_response	民兵	Don’t just stand there, kill him!	别光站着，杀了他！
+Combat_Militia_Ct1_Its_Bat_Response_15	combat_militia_ct1_its_bat_response	民兵	Target confirmed!	目标已确认！
+Combat_Militia_Ct1_Its_Cat_01	combat_militia_ct1_its_cat	民兵	It’s Catwoman!	是猫女！
+Combat_Militia_Ct1_Its_Cat_02	combat_militia_ct1_its_cat	民兵	Catwoman! She’s here!	猫女！她来了！
+Combat_Militia_Ct1_Its_Cat_03	combat_militia_ct1_its_cat	民兵	Target’s here! It’s Catwoman!	目标来了！是猫女！
+Combat_Militia_Ct1_Its_Cat_04	combat_militia_ct1_its_cat	民兵	Perimeter breach! It’s Catwoman!	外围被突破！是猫女！
+Combat_Militia_Ct1_Its_Cat_05	combat_militia_ct1_its_cat	民兵	Catwoman’s here! Engage!	猫女来了！开战！
+Combat_Militia_Ct1_Its_Cat_06	combat_militia_ct1_its_cat	民兵	Look out! It’s Catwoman!	小心！是猫女！
+Combat_Militia_Ct1_Its_Cat_07	combat_militia_ct1_its_cat	民兵	It’s the Cat!	是那只猫！
+Combat_Militia_Ct1_Its_Cat_08	combat_militia_ct1_its_cat	民兵	Catwoman!	猫女！
+Combat_Militia_Ct1_Its_Cat_09	combat_militia_ct1_its_cat	民兵	Catwoman’s here!	猫女来了！
+Combat_Militia_Ct1_Its_Cat_10	combat_militia_ct1_its_cat	民兵	What the hell is she doing here?	她到底来这儿干什么？
+Combat_Militia_Ct1_Its_Cat_11	combat_militia_ct1_its_cat	民兵	What’s she doing here?	她来这儿干什么？
+Combat_Militia_Ct1_Jumped_On_05	combat_militia_ct1_jumped_on	民兵	Hey!	嘿！
+Combat_Militia_Ct1_Jumped_On_06	combat_militia_ct1_jumped_on	民兵	What the-	怎么回……
+Combat_Militia_Ct1_Knife_Knife_K_All_01	combat_militia_ct1_knife_knife_k_all	民兵	I’m going to open you up!	我要给你开膛破肚！
+Combat_Militia_Ct1_Knife_Knife_K_All_02	combat_militia_ct1_knife_knife_k_all	民兵	Mind if I take a souvenir!	介意我拿件纪念品吗？！
+Combat_Militia_Ct1_Knife_Knife_K_All_03	combat_militia_ct1_knife_knife_k_all	民兵	I get to look in your eyes when I twist the knife!	等我转动刀子的时候，我要看着你的眼睛！
+Combat_Militia_Ct1_Knife_Knife_K_All_04	combat_militia_ct1_knife_knife_k_all	民兵	I sharpened this blade especially for you!	这把刀我专门为你磨的！
+Combat_Militia_Ct1_Knife_Knife_K_All_05	combat_militia_ct1_knife_knife_k_all	民兵	Bleeding you will be fun!	给你放血一定很好玩！
+Combat_Militia_Ct1_Knife_Knife_K_All_06	combat_militia_ct1_knife_knife_k_all	民兵	You’re going to drown in your own blood!	你会被自己的血淹死！
+Combat_Militia_Ct1_Knife_Knife_K_All_07	combat_militia_ct1_knife_knife_k_all	民兵	The Knight said I could have fun with you!	骑士说，我可以拿你找点乐子！
+Combat_Militia_Ct1_Knife_Knife_K_All_08	combat_militia_ct1_knife_knife_k_all	民兵	I collect scalps, yours is next!	我收集头皮，下一张就是你的！
+Combat_Militia_Ct1_Knife_Knife_K_All_09	combat_militia_ct1_knife_knife_k_all	民兵	My initials will look good on your chest!	把我的名字刻在你胸口，一定很好看！
+Combat_Militia_Ct1_Knife_Knife_K_All_10	combat_militia_ct1_knife_knife_k_all	民兵	Ever seen what happens when you slit a throat?!	你见过割喉是什么样子吗？！
+Combat_Militia_Ct1_Knife_Knife_K_All_11	combat_militia_ct1_knife_knife_k_all	民兵	I’m going to give your body some new holes!	我要给你身上添几个新窟窿！
+Combat_Militia_Ct1_Knife_Knife_K_All_12	combat_militia_ct1_knife_knife_k_all	民兵	You won’t be able to scream with your throat cut!	喉咙割断了，你就叫不出来了！
+Combat_Militia_Ct1_Knife_Knife_K_All_13	combat_militia_ct1_knife_knife_k_all	民兵	This knife’s going through your heart!	这把刀要捅穿你的心脏！
+Combat_Militia_Ct1_Knife_Knife_K_All_14	combat_militia_ct1_knife_knife_k_all	民兵	I’m gonna cut you up!	我要把你割个稀巴烂！
+Combat_Militia_Ct1_Knife_Knife_K_All_15	combat_militia_ct1_knife_knife_k_all	民兵	I’m gonna mess you up good!	我要把你整得惨不忍睹！
+Combat_Militia_Ct1_Knife_Knife_K_All_16	combat_militia_ct1_knife_knife_k_all	民兵	I’ll gut you like a pig!	我要像宰猪一样把你开膛！
+Combat_Militia_Ct1_Knife_Knife_K_Bm_01	combat_militia_ct1_knife_knife_k_bm	民兵	What’s Batman like without ears?!	没了耳朵的蝙蝠侠，是什么样子？！
+Combat_Militia_Ct1_Knife_Knife_K_Bm_02	combat_militia_ct1_knife_knife_k_bm	民兵	I’m going to cut that symbol out of your chest!	我要把那个标志从你胸口割下来！
+Combat_Militia_Ct1_Knife_Knife_K_Bm_03	combat_militia_ct1_knife_knife_k_bm	民兵	I’m going bleed you slow, Batman!	我要让你慢慢流血，蝙蝠侠！
+Combat_Militia_Ct1_Knife_Knife_K_Bm_05	combat_militia_ct1_knife_knife_k_bm	民兵	I’m going to open you up like a present, Batman!	我要像拆礼物一样把你拆开，蝙蝠侠！
+Combat_Militia_Ct1_Knife_Knife_K_Bm_06	combat_militia_ct1_knife_knife_k_bm	民兵	I’m used to pain, Batman! Are you?!	我疼惯了，蝙蝠侠！你呢？！
+Combat_Militia_Ct1_Knife_Knife_K_Bm_07	combat_militia_ct1_knife_knife_k_bm	民兵	What color’s your blood, Batman?	你的血是什么颜色的，蝙蝠侠？
+Combat_Militia_Ct1_Knife_Knife_K_Bm_08	combat_militia_ct1_knife_knife_k_bm	民兵	I’m gonna bleed you, Batman!	我要让你流血，蝙蝠侠！
+Combat_Militia_Ct1_Knife_Knife_K_Bm_09	combat_militia_ct1_knife_knife_k_bm	民兵	I’m gonna cut them pointy ears off!	我要割掉那对尖耳朵！
+Combat_Militia_Ct1_Knife_Knife_K_Bm_10	combat_militia_ct1_knife_knife_k_bm	民兵	I’ll gut you, Batman!	我要把你开膛，蝙蝠侠！
+Combat_Militia_Ct1_Knife_Knife_K_Cat_01	combat_militia_ct1_knife_knife_k_cat	民兵	I hope you’re not attached to those ears, Catwoman!	但愿你舍得那对耳朵，猫女！
+Combat_Militia_Ct1_Knife_Knife_K_Cat_02	combat_militia_ct1_knife_knife_k_cat	民兵	I’m going to stick it in and break it off!	我要捅进去，再把刀折断在里头！
+Combat_Militia_Ct1_Knife_Knife_K_Cat_03	combat_militia_ct1_knife_knife_k_cat	民兵	This knife will look better dripping with your blood!	这把刀，滴着你的血才更好看！
+Combat_Militia_Ct1_Knife_Knife_K_Cat_04	combat_militia_ct1_knife_knife_k_cat	民兵	Time to put you down, Catwoman!	该给你安乐死了，猫女！
+Combat_Militia_Ct1_Knife_Knife_K_Cat_05	combat_militia_ct1_knife_knife_k_cat	民兵	We can’t have strays wandering the streets!	我们可不能让野猫满街乱跑！
+Combat_Militia_Ct1_Knife_Knife_K_Cat_06	combat_militia_ct1_knife_knife_k_cat	民兵	I’m gonna skin me a cat!	我要剥一张猫皮！
+Combat_Militia_Ct1_Knife_Knife_K_Nw_01	combat_militia_ct1_knife_knife_k_nw	民兵	I sharpened this steel just for you, Nightwing!	这把刀我专门为你磨的，夜翼！
+Combat_Militia_Ct1_Knife_Knife_K_Nw_02	combat_militia_ct1_knife_knife_k_nw	民兵	Your blood’s going to wet my blade, Nightwing!	我要用你的血润润刀，夜翼！
+Combat_Militia_Ct1_Knife_Knife_K_Nw_03	combat_militia_ct1_knife_knife_k_nw	民兵	You don’t bring sticks to a knife fight!	人家玩刀子，你却带棍子来！
+Combat_Militia_Ct1_Knife_Knife_K_Nw_04	combat_militia_ct1_knife_knife_k_nw	民兵	I’m going keep you alive and in pain, Nightwing!	我要让你活着受罪，夜翼！
+Combat_Militia_Ct1_Knife_Knife_K_Nw_05	combat_militia_ct1_knife_knife_k_nw	民兵	Gonna cut that pretty face of yours, Nightwing.	我要划花你那张俊脸，夜翼。
+Combat_Militia_Ct1_Knife_Knife_K_R_01	combat_militia_ct1_knife_knife_k_r	民兵	I can teach you how to play with knives, Robin!	我可以教你怎么玩刀，罗宾！
+Combat_Militia_Ct1_Knife_Knife_K_R_02	combat_militia_ct1_knife_knife_k_r	民兵	This blade will fit perfectly inside you, Robin!	这把刀插在你身上正合适，罗宾！
+Combat_Militia_Ct1_Knife_Knife_K_R_03	combat_militia_ct1_knife_knife_k_r	民兵	I’ve never dissected a bird before!	我还从来没解剖过鸟呢！
+Combat_Militia_Ct1_Knife_Knife_K_R_04	combat_militia_ct1_knife_knife_k_r	民兵	I hope you like the sight of blood, Robin!	但愿你不怕见血，罗宾！
+Combat_Militia_Ct1_Knife_Knife_K_R_05	combat_militia_ct1_knife_knife_k_r	民兵	I’m gonna pin you to that wall, Robin!	我要把你钉在那面墙上，罗宾！
+Combat_Militia_Ct1_Knife_Knife_K_R_06	combat_militia_ct1_knife_knife_k_r	民兵	Are you ready for me to slice off that mask?	你准备好让我把那面具割下来了吗？
+Combat_Militia_Ct1_Knife_Knife_K_R_07	combat_militia_ct1_knife_knife_k_r	民兵	I’m gonna carve you like a turkey!	我要像切火鸡一样把你切开！
+Combat_Militia_Ct1_Medic_Medic_M_All_01	combat_militia_ct1_medic_medic_m_all	民兵	Come on, man, on your feet.	来，老兄，站起来。
+Combat_Militia_Ct1_Medic_Medic_M_All_02	combat_militia_ct1_medic_medic_m_all	民兵	C’mon! You’re back in the fight.	来！你又能打了。
+Combat_Militia_Ct1_Medic_Medic_M_All_03	combat_militia_ct1_medic_medic_m_all	民兵	Come on, man, get back up!	来，老兄，快起来！
+Combat_Militia_Ct1_Medic_Medic_M_All_04	combat_militia_ct1_medic_medic_m_all	民兵	Wake up!	醒醒！
+Combat_Militia_Ct1_Medic_Medic_M_All_05	combat_militia_ct1_medic_medic_m_all	民兵	Resuscitating now!	正在抢救！
+Combat_Militia_Ct1_Medic_Medic_M_All_06	combat_militia_ct1_medic_medic_m_all	民兵	Up you get!	起来吧！
+Combat_Militia_Ct1_Medic_Medic_M_All_07	combat_militia_ct1_medic_medic_m_all	民兵	Here! This should help!	来！这个应该管用！
+Combat_Militia_Ct1_Medic_Medic_M_All_08	combat_militia_ct1_medic_medic_m_all	民兵	There we go. All fixed up.	好了。全治好了。
+Combat_Militia_Ct1_Medic_Medic_M_All_09	combat_militia_ct1_medic_medic_m_all	民兵	Performing first aid!	正在急救！
+Combat_Militia_Ct1_Medic_Medic_M_All_10	combat_militia_ct1_medic_medic_m_all	民兵	Cover me! I’m healing this guy!	掩护我！我在给这家伙治疗！
+Combat_Militia_Ct1_Medic_Medic_M_All_11	combat_militia_ct1_medic_medic_m_all	民兵	Get up, man!	起来，老兄！
+Combat_Militia_Ct1_Medic_Medic_None_Left_01	combat_militia_ct1_medic_medic_none_left	民兵	I’m out! I can’t bring you back again!	我用完了！我没法再救你一次了！
+Combat_Militia_Ct1_Medic_Medic_None_Left_02	combat_militia_ct1_medic_medic_none_left	民兵	Be careful, I’m all out!	小心点，我全用完了！
+Combat_Militia_Ct1_Medic_Medic_None_Left_03	combat_militia_ct1_medic_medic_none_left	民兵	Watch yourself I can’t revive you again!	当心点，我没法再救醒你了！
+Combat_Militia_Ct1_Medic_Medic_One_Left_01	combat_militia_ct1_medic_medic_one_left	民兵	Make this count, I’ve got one left!	好好把握，我只剩一次了！
+Combat_Militia_Ct1_Medic_Medic_One_Left_02	combat_militia_ct1_medic_medic_one_left	民兵	I’ve got one left, make it count!	我只剩一次了，好好把握！
+Combat_Militia_Ct1_Pipe_P_All_01	combat_militia_ct1_pipe_p_all	民兵	You’re not walking away from this fight!	这一仗你别想活着走出去！
+Combat_Militia_Ct1_Pipe_P_All_02	combat_militia_ct1_pipe_p_all	民兵	You and this club are going to get acquainted!	你跟这根棒子该好好认识认识了！
+Combat_Militia_Ct1_Pipe_P_All_03	combat_militia_ct1_pipe_p_all	民兵	I’ll break every bone in your body!	我要打断你每一根骨头！
+Combat_Militia_Ct1_Pipe_P_All_04	combat_militia_ct1_pipe_p_all	民兵	It’s been a while since I used one of these!	我好久没用过这玩意儿了！
+Combat_Militia_Ct1_Pipe_P_All_05	combat_militia_ct1_pipe_p_all	民兵	Gives me a chance to practise my swing!	正好让我练练挥棒！
+Combat_Militia_Ct1_Pipe_P_All_06	combat_militia_ct1_pipe_p_all	民兵	Just so you know, I’m breaking your legs first!	先告诉你一声，我第一个打断的是你的腿！
+Combat_Militia_Ct1_Pipe_P_All_07	combat_militia_ct1_pipe_p_all	民兵	I’ll break your kneecaps first!	我先打碎你的膝盖骨！
+Combat_Militia_Ct1_Pipe_P_All_08	combat_militia_ct1_pipe_p_all	民兵	I like the sound of cracking skulls!	我喜欢脑壳裂开的声音！
+Combat_Militia_Ct1_Pipe_P_All_09	combat_militia_ct1_pipe_p_all	民兵	Gonna make sure you never walk again!	我要让你再也走不了路！
+Combat_Militia_Ct1_Pipe_P_All_10	combat_militia_ct1_pipe_p_all	民兵	I’m gonna take your head off!	我要把你的脑袋打飞！
+Combat_Militia_Ct1_Pipe_P_Bm_01	combat_militia_ct1_pipe_p_bm	民兵	Your spine’s been broken once before, Batman!	你的脊梁以前就断过一回，蝙蝠侠！
+Combat_Militia_Ct1_Pipe_P_Bm_02	combat_militia_ct1_pipe_p_bm	民兵	I’m gonna cave in your skull, Batman!	我要把你的脑壳砸扁，蝙蝠侠！
+Combat_Militia_Ct1_Pipe_P_Bm_03	combat_militia_ct1_pipe_p_bm	民兵	I’ve always wanted to break the Batman!	我一直想把蝙蝠侠打垮！
+Combat_Militia_Ct1_Pipe_P_Bm_04	combat_militia_ct1_pipe_p_bm	民兵	Breaking you will be fun, Batman!	打垮你一定很好玩，蝙蝠侠！
+Combat_Militia_Ct1_Pipe_P_Bm_05	combat_militia_ct1_pipe_p_bm	民兵	I’m gonna break every bone you’ve got, Batman!	我要打断你全身的骨头，蝙蝠侠！
+Combat_Militia_Ct1_Pipe_P_Bm_06	combat_militia_ct1_pipe_p_bm	民兵	You won’t be walking away from here, Batman!	你别想活着离开这儿，蝙蝠侠！
+Combat_Militia_Ct1_Pipe_P_Cw_01	combat_militia_ct1_pipe_p_cw	民兵	Shame to break a body like yours, Catwoman!	打烂你这么好的身材，真可惜啊，猫女！
+Combat_Militia_Ct1_Pipe_P_Cw_02	combat_militia_ct1_pipe_p_cw	民兵	I’ve got a scratching post here you can try out!	我这儿有根猫抓柱，你来试试！
+Combat_Militia_Ct1_Pipe_P_Cw_03	combat_militia_ct1_pipe_p_cw	民兵	I’ll destroy you, Catwoman! Piece by piece!	我要毁了你，猫女！一块一块地毁！
+Combat_Militia_Ct1_Pipe_P_Cw_04	combat_militia_ct1_pipe_p_cw	民兵	Breaking you will be fun, Catwoman!	打垮你一定很好玩，猫女！
+Combat_Militia_Ct1_Pipe_P_Cw_05	combat_militia_ct1_pipe_p_cw	民兵	You won’t forget me, Catwoman. I promise!	你忘不了我的，猫女。我保证！
+Combat_Militia_Ct1_Pipe_P_Cw_06	combat_militia_ct1_pipe_p_cw	民兵	You won’t be walking away from here, Catwoman!	你别想活着离开这儿，猫女！
+Combat_Militia_Ct1_Pipe_P_Nw_01	combat_militia_ct1_pipe_p_nw	民兵	My stick’s bigger than yours, Nightwing!	我的棍子比你的大，夜翼！
+Combat_Militia_Ct1_Pipe_P_Nw_02	combat_militia_ct1_pipe_p_nw	民兵	Let’s see how much pain you can take, Nightwing!	看看你能忍多少疼，夜翼！
+Combat_Militia_Ct1_Pipe_P_Nw_03	combat_militia_ct1_pipe_p_nw	民兵	I’m going crack open your skull, Nightwing!	我要敲开你的脑壳，夜翼！
+Combat_Militia_Ct1_Pipe_P_Nw_04	combat_militia_ct1_pipe_p_nw	民兵	Breaking you will be fun, Nightwing!	打垮你一定很好玩，夜翼！
+Combat_Militia_Ct1_Pipe_P_Nw_05	combat_militia_ct1_pipe_p_nw	民兵	Time for a new face, Nightwing!	该换张脸了，夜翼！
+Combat_Militia_Ct1_Pipe_P_R_01	combat_militia_ct1_pipe_p_r	民兵	This bat’s bigger than you are, Robin!	这根球棒比你个头还大，罗宾！
+Combat_Militia_Ct1_Pipe_P_R_02	combat_militia_ct1_pipe_p_r	民兵	You won’t fly away this time, Robin!	这回你可飞不走了，罗宾！
+Combat_Militia_Ct1_Pipe_P_R_03	combat_militia_ct1_pipe_p_r	民兵	Batman won’t have much use for you when I’m done!	等我收拾完，你对蝙蝠侠就没什么用了！
+Combat_Militia_Ct1_Pipe_P_R_04	combat_militia_ct1_pipe_p_r	民兵	You’ll be eating through a straw after this!	打完这一架，你就只能用吸管吃饭了！
+Combat_Militia_Ct1_Pipe_P_R_05	combat_militia_ct1_pipe_p_r	民兵	Time for a new face, Robin!	该换张脸了，罗宾！
+Combat_Militia_Ct1_Pre_Rush_Bm_01	combat_militia_ct1_pre_rush_bm	民兵	Rush him!	冲上去撞他！
+Combat_Militia_Ct1_Pre_Rush_Bm_02	combat_militia_ct1_pre_rush_bm	民兵	Now! Charge!	就是现在！冲啊！
+Combat_Militia_Ct1_Pre_Rush_Bm_03	combat_militia_ct1_pre_rush_bm	民兵	Charge him!	朝他冲过去！
+Combat_Militia_Ct1_Pre_Rush_Bm_04	combat_militia_ct1_pre_rush_bm	民兵	Run him down!	撞倒他！
+Combat_Militia_Ct1_Pre_Rush_Bm_05	combat_militia_ct1_pre_rush_bm	民兵	Now! Rush him!	就是现在！冲上去撞他！
+Combat_Militia_Ct1_Pre_Rush_Bm_06	combat_militia_ct1_pre_rush_bm	民兵	Go on, charge!	上啊，冲！
+Combat_Militia_Ct1_Pre_Rush_Bm_07	combat_militia_ct1_pre_rush_bm	民兵	Knock him down!	把他撞翻！
+Combat_Militia_Ct1_React_Batarang_01	combat_militia_ct1_react_batarang	民兵	What the hell?	搞什么鬼？
+Combat_Militia_Ct1_React_Batarang_02	combat_militia_ct1_react_batarang	民兵	Something hit me.	有东西打中我了。
+Combat_Militia_Ct1_Room_Hideout_01	combat_militia_ct1_room_hideout	民兵	Remember your training!	记住你们受的训练！
+Combat_Militia_Ct1_Room_Hideout_02	combat_militia_ct1_room_hideout	民兵	Don’t forget what the boss said!	别忘了老大说的话！
+Combat_Militia_Ct1_Room_Hideout_03	combat_militia_ct1_room_hideout	民兵	Nobody said he could do that!	没人说过他还会这招！
+Combat_Militia_Ct1_Room_Hideout_04	combat_militia_ct1_room_hideout	民兵	This wasn’t in the briefing!	简报里可没说有这个！
+Combat_Militia_Ct1_Room_Hideout_05	combat_militia_ct1_room_hideout	民兵	So much for the bomb vest!	炸弹背心也不过如此！
+Combat_Militia_Ct1_Room_Hideout_06	combat_militia_ct1_room_hideout	民兵	Aim for the weak spots!	瞄准弱点打！
+Combat_Militia_Ct1_Room_Hideout_07	combat_militia_ct1_room_hideout	民兵	Shoot where the armor’s weakest!	打护甲最薄弱的地方！
+Combat_Militia_Ct1_Room_Hideout_08	combat_militia_ct1_room_hideout	民兵	Make it count!	别浪费子弹！
+Combat_Militia_Ct1_Room_Hideout_09	combat_militia_ct1_room_hideout	民兵	They never said he was this fast!	他们可没说他有这么快！
+Combat_Militia_Ct1_Room_Hideout_10	combat_militia_ct1_room_hideout	民兵	Remember the briefing! We can take him!	记住简报的内容！我们拿得下他！
+Combat_Militia_Ct1_See_Bm_Fighting_01	combat_militia_ct1_see_bm_fighting	民兵	It’s Batman! He’s attacking them! Take him down!	是蝙蝠侠！他在攻击他们！干掉他！
+Combat_Militia_Ct1_See_Bm_Fighting_02	combat_militia_ct1_see_bm_fighting	民兵	Target sighted! It’s Batman! Get him!	发现目标！是蝙蝠侠！拿下他！
+Combat_Militia_Ct1_See_Bm_Fighting_03	combat_militia_ct1_see_bm_fighting	民兵	It’s him! Move! Move!	是他！快！快！
+Combat_Militia_Ct1_See_Bm_Fighting_04	combat_militia_ct1_see_bm_fighting	民兵	It’s Batman!	是蝙蝠侠！
+Combat_Militia_Ct1_See_Bm_Fighting_05	combat_militia_ct1_see_bm_fighting	民兵	Sighting confirmed! It’s Batman!	确认发现目标！是蝙蝠侠！
+Combat_Militia_Ct1_See_Bm_Fighting_06	combat_militia_ct1_see_bm_fighting	民兵	You were right! He’s here!	你说得对！他来了！
+Combat_Militia_Ct1_See_Bm_Fighting_07	combat_militia_ct1_see_bm_fighting	民兵	It’s Batman! Kill him!	是蝙蝠侠！杀了他！
+Combat_Militia_Ct1_See_Cw_Fighting_01	combat_militia_ct1_see_cw_fighting	民兵	Target confirmed! It’s Catwoman!	目标已确认！是猫女！
+Combat_Militia_Ct1_See_Cw_Fighting_02	combat_militia_ct1_see_cw_fighting	民兵	Negative on Batman, It’s Catwoman! Take her out!	不是蝙蝠侠，是猫女！放倒她！
+Combat_Militia_Ct1_See_Cw_Fighting_03	combat_militia_ct1_see_cw_fighting	民兵	Attack in progress! It’s Catwoman!	正遭到攻击！是猫女！
+Combat_Militia_Ct1_See_Cw_Fighting_04	combat_militia_ct1_see_cw_fighting	民兵	It’s Catwoman!	是猫女！
+Combat_Militia_Ct1_Smoke_01	combat_militia_ct1_smoke	民兵	Smoke… clear out…	烟雾……快出去……
+Combat_Militia_Ct1_Smoke_02	combat_militia_ct1_smoke	民兵	Can’t… breathe…	没法……呼吸……
+Combat_Militia_Ct1_Smoke_03	combat_militia_ct1_smoke	民兵	Get out… move…	快出去……快走……
+Combat_Militia_Ct1_Someones_Fighting_01	combat_militia_ct1_someones_fighting	民兵	Contact! Converge on my position!	发现敌人！向我的位置集结！
+Combat_Militia_Ct1_Someones_Fighting_02	combat_militia_ct1_someones_fighting	民兵	All units respond! We have a code red!	所有单位请回应！进入红色警戒！
+Combat_Militia_Ct1_Someones_Fighting_03	combat_militia_ct1_someones_fighting	民兵	I hear something! On me, let’s move!	我听见动静了！跟我来，走！
+Combat_Militia_Ct1_Someones_Fighting_04	combat_militia_ct1_someones_fighting	民兵	Cover me! I’m moving in!	掩护我！我上了！
+Combat_Militia_Ct1_Someones_Fighting_05	combat_militia_ct1_someones_fighting	民兵	Contact! Over here! Go! Go!	发现敌人！在这边！快！快！
+Combat_Militia_Ct1_Someones_Fighting_06	combat_militia_ct1_someones_fighting	民兵	It came from over there! Let’s go!	声音是从那边来的！走！
+Combat_Militia_Ct1_Stagg_Cower_01	combat_militia_ct1_stagg_cower	民兵	Keep away from me!	别靠近我！
+Combat_Militia_Ct1_Stagg_Cower_02	combat_militia_ct1_stagg_cower	民兵	Stay back, freak!	别过来，怪胎！
+Combat_Militia_Ct1_Stagg_Cower_03	combat_militia_ct1_stagg_cower	民兵	You win, Batman.	你赢了，蝙蝠侠。
+Combat_Militia_Ct1_Stagg_Cower_04	combat_militia_ct1_stagg_cower	民兵	Please. I’ve had enough.	求你了。我受够了。
+Combat_Militia_Ct1_Stagg_Cower_05	combat_militia_ct1_stagg_cower	民兵	Just don’t hurt me.	别伤害我就行。
+Combat_Militia_Ct1_Stagg_Pick_Up_01	combat_militia_ct1_stagg_pick_up	民兵	No! No more. Please!	不！别再来了。求你了！
+Combat_Militia_Ct1_Stagg_Pick_Up_02	combat_militia_ct1_stagg_pick_up	民兵	Don’t kill me!	别杀我！
+Combat_Militia_Ct1_Stagg_Pick_Up_03	combat_militia_ct1_stagg_pick_up	民兵	Oh God, no!	天哪，不要！
+Combat_Militia_Ct1_Stagg_Pick_Up_04	combat_militia_ct1_stagg_pick_up	民兵	Not again! No!	别又来！不！
+Combat_Militia_Ct1_Stagg_Pick_Up_05	combat_militia_ct1_stagg_pick_up	民兵	Don’t do this! Please!	求求你，别这样！
+Combat_Militia_Ct1_Stagg_Taunt_01	combat_militia_ct1_stagg_taunt	民兵	What the hell’s wrong with him?!	他到底有什么毛病？！
+Combat_Militia_Ct1_Stagg_Taunt_02	combat_militia_ct1_stagg_taunt	民兵	I thought he didn’t kill!	我还以为他不杀人的！
+Combat_Militia_Ct1_Stagg_Taunt_03	combat_militia_ct1_stagg_taunt	民兵	Oh God, he’s gonna kill us!	天哪，他会杀了我们的！
+Combat_Militia_Ct1_Stagg_Taunt_04	combat_militia_ct1_stagg_taunt	民兵	He isn’t gonna stop!	他不会停手的！
+Combat_Militia_Ct1_Stagg_Taunt_05	combat_militia_ct1_stagg_taunt	民兵	He’s gone crazy!	他疯了！
+Combat_Militia_Ct1_Takedown_Tkdn_Arm_01	combat_militia_ct1_takedown_tkdn_arm	民兵	Man down! Man down!	有人倒下了！有人倒下了！
+Combat_Militia_Ct1_Takedown_Tkdn_Arm_02	combat_militia_ct1_takedown_tkdn_arm	民兵	We’re gonna need back up!	我们需要后援！
+Combat_Militia_Ct1_Takedown_Tkdn_Arm_03	combat_militia_ct1_takedown_tkdn_arm	民兵	Man down! He broke his arm!	有人倒下了！他打断了他的胳膊！
+Combat_Militia_Ct1_Takedown_Tkdn_Arm_04	combat_militia_ct1_takedown_tkdn_arm	民兵	His arm’s broken, I heard it snap.	他的胳膊断了，我听见咔嚓一声。
+Combat_Militia_Ct1_Takedown_Tkdn_Arm_05	combat_militia_ct1_takedown_tkdn_arm	民兵	He broke his damn arm!	他把他的胳膊给打断了，该死！
+Combat_Militia_Ct1_Takedown_Tkdn_Arm_06	combat_militia_ct1_takedown_tkdn_arm	民兵	I heard the arm break!	我听见胳膊断了！
+Combat_Militia_Ct1_Takedown_Tkdn_Arm_08	combat_militia_ct1_takedown_tkdn_arm	民兵	His arm’s broken!	他的胳膊断了！
+Combat_Militia_Ct1_Takedown_Tkdn_Arm_09	combat_militia_ct1_takedown_tkdn_arm	民兵	The Bat broke his arm!	那只蝙蝠打断了他的胳膊！
+Combat_Militia_Ct1_Takedown_Tkdn_Face_01	combat_militia_ct1_takedown_tkdn_face	民兵	He’s not moving!	他不动了！
+Combat_Militia_Ct1_Takedown_Tkdn_Face_02	combat_militia_ct1_takedown_tkdn_face	民兵	Man, that had to hurt!	天哪，那肯定很疼！
+Combat_Militia_Ct1_Takedown_Tkdn_Face_05	combat_militia_ct1_takedown_tkdn_face	民兵	Damn, that’s gotta hurt!	该死，那得多疼啊！
+Combat_Militia_Ct1_Takedown_Tkdn_Leg_01	combat_militia_ct1_takedown_tkdn_leg	民兵	Man down! Man down!	有人倒下了！有人倒下了！
+Combat_Militia_Ct1_Takedown_Tkdn_Leg_02	combat_militia_ct1_takedown_tkdn_leg	民兵	We need assistance up here now!	马上派人来支援我们！
+Combat_Militia_Ct1_Takedown_Tkdn_Leg_03	combat_militia_ct1_takedown_tkdn_leg	民兵	He’s not moving! His leg’s broken.	他不动了！他的腿断了。
+Combat_Militia_Ct1_Takedown_Tkdn_Leg_04	combat_militia_ct1_takedown_tkdn_leg	民兵	It’s his leg! I heard the bone snap!	是他的腿！我听见骨头咔嚓一声！
+Combat_Militia_Ct1_Takedown_Tkdn_Leg_05	combat_militia_ct1_takedown_tkdn_leg	民兵	He’s down!	他倒下了！
+Combat_Militia_Ct1_Takedown_Tkdn_Leg_06	combat_militia_ct1_takedown_tkdn_leg	民兵	Man down! Broken leg!	有人倒下了！腿断了！
+Combat_Militia_Ct1_Takedown_Tkdn_Leg_07	combat_militia_ct1_takedown_tkdn_leg	民兵	Broke his damn leg!	把他的腿给打断了，该死！
+Combat_Militia_Ct1_Takedown_Tkdn_Leg_08	combat_militia_ct1_takedown_tkdn_leg	民兵	I think his leg’s broken!	我看他的腿断了！
+Combat_Militia_Ct1_Taser_Taser_Taz_All_01	combat_militia_ct1_taser_taser_taz_all	民兵	50,000 volts does horrible things to the body!	五万伏的电，对身体可是很残忍的！
+Combat_Militia_Ct1_Taser_Taser_Taz_All_02	combat_militia_ct1_taser_taser_taz_all	民兵	Heart attack, incontinence, death! Take your pick!	心脏病、大小便失禁、死亡！你自己挑吧！
+Combat_Militia_Ct1_Taser_Taser_Taz_All_03	combat_militia_ct1_taser_taser_taz_all	民兵	You might be lucky and choke on your own tongue!	走运的话，你会被自己的舌头噎死！
+Combat_Militia_Ct1_Taser_Taser_Taz_All_04	combat_militia_ct1_taser_taser_taz_all	民兵	You’re gonna fry!	你要被电焦了！
+Combat_Militia_Ct1_Taser_Taser_Taz_All_05	combat_militia_ct1_taser_taser_taz_all	民兵	I’ve got a shock for you!	我来给你通通电！
+Combat_Militia_Ct1_Taser_Taser_Taz_All_06	combat_militia_ct1_taser_taser_taz_all	民兵	Get ready for a shock!	准备好挨电吧！
+Combat_Militia_Ct1_Taser_Taser_Taz_Bm_01	combat_militia_ct1_taser_taser_taz_bm	民兵	50,000 volts, Batman! Are you ready?!	五万伏，蝙蝠侠！你准备好了吗？！
+Combat_Militia_Ct1_Taser_Taser_Taz_Bm_02	combat_militia_ct1_taser_taser_taz_bm	民兵	Let’s see how protective that suit really is, Batman!	看看那身战衣到底有多护身，蝙蝠侠！
+Combat_Militia_Ct1_Taser_Taser_Taz_Bm_03	combat_militia_ct1_taser_taser_taz_bm	民兵	Any history of heart problems, Batman?	有没有心脏病史啊，蝙蝠侠？
+Combat_Militia_Ct1_Taser_Taser_Taz_Bm_04	combat_militia_ct1_taser_taser_taz_bm	民兵	How’s the heart, Batman?! Think you can take it!	心脏怎么样，蝙蝠侠？！你觉得自己受得住吗？！
+Combat_Militia_Ct1_Taser_Taser_Taz_Bm_05	combat_militia_ct1_taser_taser_taz_bm	民兵	You’re going to fry, Batman!	你要被电焦了，蝙蝠侠！
+Combat_Militia_Ct1_Taser_Taser_Taz_Bm_06	combat_militia_ct1_taser_taser_taz_bm	民兵	Gonna fry you till you burn, Batman!	我要把你电到烧起来，蝙蝠侠！
+Combat_Militia_Ct1_Taser_Taser_Taz_Cat_01	combat_militia_ct1_taser_taser_taz_cat	民兵	Gotham doesn’t need anymore strays, Catwoman!	哥谭不需要更多野猫了，猫女！
+Combat_Militia_Ct1_Taser_Taser_Taz_Cat_02	combat_militia_ct1_taser_taser_taz_cat	民兵	How does 50,000 volts sound?	五万伏听着怎么样？
+Combat_Militia_Ct1_Taser_Taser_Taz_Cat_03	combat_militia_ct1_taser_taser_taz_cat	民兵	I’ve got a surprise here, Catwoman, just for you!	我这儿有份惊喜，猫女，专门给你的！
+Combat_Militia_Ct1_Taser_Taser_Taz_Cat_04	combat_militia_ct1_taser_taser_taz_cat	民兵	This will be a blast, Catwoman, I promise!	这一下够劲得很，猫女，我保证！
+Combat_Militia_Ct1_Taser_Taser_Taz_Cat_05	combat_militia_ct1_taser_taser_taz_cat	民兵	I’m gonna burn those whiskers off!	我要把那些胡须全烧掉！
+Combat_Militia_Ct1_Taser_Taser_Taz_Nw_01	combat_militia_ct1_taser_taser_taz_nw	民兵	Those sticks won’t help you now, Nightwing!	现在那两根棍子可帮不了你，夜翼！
+Combat_Militia_Ct1_Taser_Taser_Taz_Nw_02	combat_militia_ct1_taser_taser_taz_nw	民兵	This won’t kill you, at least not the first time!	这个要不了你的命，至少头一回要不了！
+Combat_Militia_Ct1_Taser_Taser_Taz_Nw_03	combat_militia_ct1_taser_taser_taz_nw	民兵	Last time I used this the guy swallowed his tongue!	上次我用这玩意儿，那家伙把舌头都吞下去了！
+Combat_Militia_Ct1_Taser_Taser_Taz_Nw_04	combat_militia_ct1_taser_taser_taz_nw	民兵	Where’s the Bat when you’re about to get your ass fried, Nightwing!?	你就要被电焦了，那只蝙蝠在哪儿呢，夜翼？！
+Combat_Militia_Ct1_Taser_Taser_Taz_Nw_05	combat_militia_ct1_taser_taser_taz_nw	民兵	You ready for a shock, Nightwing?	你准备好挨电了吗，夜翼？
+Combat_Militia_Ct1_Taser_Taser_Taz_R_01	combat_militia_ct1_taser_taser_taz_r	民兵	Batman causes you a lot of pain, Robin!	蝙蝠侠害你吃了不少苦头啊，罗宾！
+Combat_Militia_Ct1_Taser_Taser_Taz_R_02	combat_militia_ct1_taser_taser_taz_r	民兵	Batman’s not the only risk to your health, Robin!	对你健康有害的，可不止蝙蝠侠一个，罗宾！
+Combat_Militia_Ct1_Taser_Taser_Taz_R_03	combat_militia_ct1_taser_taser_taz_r	民兵	50,000 volts, Robin! Think you can take it?	五万伏，罗宾！你觉得自己受得住吗？
+Combat_Militia_Ct1_Taser_Taser_Taz_R_04	combat_militia_ct1_taser_taser_taz_r	民兵	This won’t kill you, Robin, not straight away!	这个要不了你的命，罗宾，不会马上要！
+Combat_Militia_Ct1_Taser_Taser_Taz_R_05	combat_militia_ct1_taser_taser_taz_r	民兵	Get ready for a shock, Robin!	准备好挨电吧，罗宾！
+Combat_Militia_Ct1_Taser_Taser_Taz_R_06	combat_militia_ct1_taser_taser_taz_r	民兵	How many volts can you take, boy?	你能扛多少伏啊，小子？
+Combat_Militia_Ct1_Taunt_Far_Bm_01	combat_militia_ct1_taunt_far_bm	民兵	Batman’s keeping his distance!	蝙蝠侠在保持距离！
+Combat_Militia_Ct1_Taunt_Far_Bm_02	combat_militia_ct1_taunt_far_bm	民兵	Get back here and fight, Batman!	回来打啊，蝙蝠侠！
+Combat_Militia_Ct1_Taunt_Far_Bm_03	combat_militia_ct1_taunt_far_bm	民兵	I’m here, Batman! Fight me!	我在这儿，蝙蝠侠！跟我打！
+Combat_Militia_Ct1_Taunt_Far_Bm_04	combat_militia_ct1_taunt_far_bm	民兵	He’s not engaging!	他不肯交战！
+Combat_Militia_Ct1_Taunt_Far_Bm_05	combat_militia_ct1_taunt_far_bm	民兵	This is a chance for the Bat to fight a real man!	这可是那只蝙蝠跟真男人较量的机会！
+Combat_Militia_Ct1_Taunt_Far_Bm_06	combat_militia_ct1_taunt_far_bm	民兵	I didn’t think the Bat was a coward!	我没想到那只蝙蝠是个懦夫！
+Combat_Militia_Ct1_Taunt_Far_Bm_07	combat_militia_ct1_taunt_far_bm	民兵	You afraid of me, Batman?	你怕我吗，蝙蝠侠？
+Combat_Militia_Ct1_Taunt_Far_Bm_08	combat_militia_ct1_taunt_far_bm	民兵	What are you waiting for, Batman?	你还等什么呢，蝙蝠侠？
+Combat_Militia_Ct1_Taunt_Far_Cw_01	combat_militia_ct1_taunt_far_cw	民兵	Catwoman’s keeping her distance.	猫女在保持距离。
+Combat_Militia_Ct1_Taunt_Far_Cw_02	combat_militia_ct1_taunt_far_cw	民兵	Get over here and fight, Catwoman!	过来打啊，猫女！
+Combat_Militia_Ct1_Taunt_Far_Cw_03	combat_militia_ct1_taunt_far_cw	民兵	I’m here, Catwoman! Fight me!	我在这儿，猫女！跟我打！
+Combat_Militia_Ct1_Taunt_Far_Cw_04	combat_militia_ct1_taunt_far_cw	民兵	This is a chance for the Cat to fight a real man!	这可是那只猫跟真男人较量的机会！
+Combat_Militia_Ct1_Taunt_Far_Cw_05	combat_militia_ct1_taunt_far_cw	民兵	What’s the matter, Catwoman… Afraid?!	怎么了，猫女……害怕了？！
+Combat_Militia_Ct1_Taunt_Far_Cw_06	combat_militia_ct1_taunt_far_cw	民兵	What are you waiting for, Catwoman?	你还等什么呢，猫女？
+Combat_Militia_Ct1_Taunt_Far_Cw_07	combat_militia_ct1_taunt_far_cw	民兵	C’mon Cat, I promise I won’t disappoint!	来啊，小猫，我保证不会让你失望！
+Combat_Militia_Ct1_Taunt_Far_Gen_01	combat_militia_ct1_taunt_far_gen	民兵	Target is keeping their distance.	目标在保持距离。
+Combat_Militia_Ct1_Taunt_Far_Gen_02	combat_militia_ct1_taunt_far_gen	民兵	I’m here, fight me!	我在这儿，跟我打！
+Combat_Militia_Ct1_Taunt_Far_Gen_03	combat_militia_ct1_taunt_far_gen	民兵	What’s wrong? You too scared to fight?	怎么了？你吓得不敢打了？
+Combat_Militia_Ct1_Taunt_Far_Gen_04	combat_militia_ct1_taunt_far_gen	民兵	C’mon! What are you waiting for?	来啊！你还等什么呢？
+Combat_Militia_Ct1_Taunt_Far_Gen_05	combat_militia_ct1_taunt_far_gen	民兵	What are you waiting for?	你还等什么呢？
+Combat_Militia_Ct1_Taunt_Roof_Bm_01	combat_militia_ct1_taunt_roof_bm	民兵	Target’s up above us!	目标在我们上头！
+Combat_Militia_Ct1_Taunt_Roof_Bm_02	combat_militia_ct1_taunt_roof_bm	民兵	Eyes high! Batman’s up there.	往上看！蝙蝠侠在上头。
+Combat_Militia_Ct1_Taunt_Roof_Bm_03	combat_militia_ct1_taunt_roof_bm	民兵	It’s him. He’s above us!	是他。他在我们上头！
+Combat_Militia_Ct1_Taunt_Roof_Bm_04	combat_militia_ct1_taunt_roof_bm	民兵	Get eyes up there now!	马上盯住上头！
+Combat_Militia_Ct1_Taunt_Roof_Bm_05	combat_militia_ct1_taunt_roof_bm	民兵	Speak to me! What’s he doing?!	快告诉我！他在干什么？！
+Combat_Militia_Ct1_Taunt_Roof_Bm_06	combat_militia_ct1_taunt_roof_bm	民兵	Get down here and fight, Bat!	下来打啊，蝙蝠！
+Combat_Militia_Ct1_Taunt_Roof_Bm_07	combat_militia_ct1_taunt_roof_bm	民兵	You scared to fight me, Bat! Get down here!	你不敢跟我打吗，蝙蝠！下来啊！
+Combat_Militia_Ct1_Taunt_Roof_Cw_01	combat_militia_ct1_taunt_roof_cw	民兵	Target’s up above us!	目标在我们上头！
+Combat_Militia_Ct1_Taunt_Roof_Cw_02	combat_militia_ct1_taunt_roof_cw	民兵	I see her! She’s up there!	我看见她了！她在上头！
+Combat_Militia_Ct1_Taunt_Roof_Cw_03	combat_militia_ct1_taunt_roof_cw	民兵	Eyes high! She’s up there!	往上看！她在上头！
+Combat_Militia_Ct1_Taunt_Roof_Cw_04	combat_militia_ct1_taunt_roof_cw	民兵	Get eyes up there now!	马上盯住上头！
+Combat_Militia_Ct1_Taunt_Roof_Cw_05	combat_militia_ct1_taunt_roof_cw	民兵	Speak to me! What’s she doing?!	快告诉我！她在干什么？！
+Combat_Militia_Ct1_Taunt_Roof_Gen_01	combat_militia_ct1_taunt_roof_gen	民兵	Target’s up above us!	目标在我们上头！
+Combat_Militia_Ct1_Taunt_Roof_Gen_02	combat_militia_ct1_taunt_roof_gen	民兵	Eyes high!	往上看！
+Combat_Militia_Ct1_Taunt_Roof_Gen_03	combat_militia_ct1_taunt_roof_gen	民兵	Eyes on target location. Maintain position.	盯住目标位置。守住阵地。
+Combat_Militia_Ct1_Taunt_Roof_Gen_04	combat_militia_ct1_taunt_roof_gen	民兵	Hide up there all you like!	你爱在上头躲多久就躲多久！
+Combat_Militia_Ct1_Taunt_Roof_Gen_05	combat_militia_ct1_taunt_roof_gen	民兵	Keep hiding up there! We’ll find you!	接着在上头躲吧！我们会找到你的！
+Combat_Militia_Ct1_Taunt_Roof_Gen_06	combat_militia_ct1_taunt_roof_gen	民兵	Come down here and let me kill you!	下来，让我杀了你！
+Combat_Militia_Ct1_Taunt_Roof_Gen_07	combat_militia_ct1_taunt_roof_gen	民兵	Stay up there for all night for all I care!	你在上头待一整晚我都不在乎！
+Combat_Militia_Ct1_Taunt_Roof_Gen_08	combat_militia_ct1_taunt_roof_gen	民兵	C’mon! Get down here and fight!	来啊！下来打！
+Combat_Militia_Ct1_Taunt_Vanished_Bm_01	combat_militia_ct1_taunt_vanished_bm	民兵	We’ve lost him!	我们跟丢他了！
+Combat_Militia_Ct1_Taunt_Vanished_Bm_02	combat_militia_ct1_taunt_vanished_bm	民兵	Target has disappeared!	目标消失了！
+Combat_Militia_Ct1_Taunt_Vanished_Bm_03	combat_militia_ct1_taunt_vanished_bm	民兵	Target gone! I say again, Batman is gone!	目标不见了！重复一遍，蝙蝠侠不见了！
+Combat_Militia_Ct1_Taunt_Vanished_Bm_04	combat_militia_ct1_taunt_vanished_bm	民兵	He’s out there! In the shadows!	他就在外头！在阴影里！
+Combat_Militia_Ct1_Taunt_Vanished_Bm_05	combat_militia_ct1_taunt_vanished_bm	民兵	He’s watching us! I know it!	他在看着我们！我就知道！
+Combat_Militia_Ct1_Taunt_Vanished_Bm_06	combat_militia_ct1_taunt_vanished_bm	民兵	I told ya, he’s scared of us.	我就说吧，他怕我们。
+Combat_Militia_Ct1_Taunt_Vanished_Cw_01	combat_militia_ct1_taunt_vanished_cw	民兵	We’ve lost her!	我们跟丢她了！
+Combat_Militia_Ct1_Taunt_Vanished_Cw_02	combat_militia_ct1_taunt_vanished_cw	民兵	Target has disappeared!	目标消失了！
+Combat_Militia_Ct1_Taunt_Vanished_Cw_03	combat_militia_ct1_taunt_vanished_cw	民兵	Target lost! I say again, we have lost eyes on Catwoman!	目标丢失！重复一遍，已看不见猫女！
+Combat_Militia_Ct1_Taunt_Vanished_Cw_04	combat_militia_ct1_taunt_vanished_cw	民兵	You can’t hide from us, Cat!	你躲不过我们的，小猫！
+Combat_Militia_Ct1_Taunt_Vanished_Gen_01	combat_militia_ct1_taunt_vanished_gen	民兵	Target has disappeared!	目标消失了！
+Combat_Militia_Ct1_Taunt_Vanished_Gen_02	combat_militia_ct1_taunt_vanished_gen	民兵	Target lost! I say again, we have lost eyes on the target!	目标丢失！重复一遍，已看不见目标！
+Combat_Militia_Ct1_Taunt_Vanished_Gen_03	combat_militia_ct1_taunt_vanished_gen	民兵	Keep looking! They’re out there!	继续找！人就在外头！
+Combat_Militia_Ct1_Taunt_Vanished_Gen_04	combat_militia_ct1_taunt_vanished_gen	民兵	This isn’t over! No way!	这还没完！绝对没完！
+Combat_Militia_Ct1_Taunt_Vanished_Gen_05	combat_militia_ct1_taunt_vanished_gen	民兵	Go on! Run! Hide! We’ll find you!	去吧！跑吧！躲吧！我们会找到你的！
+Combat_Militia_Ct1_Throw_Throw_Throw_All_01	combat_militia_ct1_throw_throw_throw_all	民兵	Catch!	接着！
+Combat_Militia_Ct1_Throw_Throw_Throw_All_02	combat_militia_ct1_throw_throw_throw_all	民兵	Comin’ through!	闪开，来了！
+Combat_Militia_Ct1_Throw_Throw_Throw_All_03	combat_militia_ct1_throw_throw_throw_all	民兵	Catch this!	接住！
+Combat_Militia_Ct1_Throw_Throw_Throw_All_04	combat_militia_ct1_throw_throw_throw_all	民兵	Dodge this!	躲开这个！
+Combat_Militia_Ct1_Throw_Throw_Throw_All_05	combat_militia_ct1_throw_throw_throw_all	民兵	Look out!	小心！
+Combat_Militia_Ct1_Throw_Throw_Throw_All_06	combat_militia_ct1_throw_throw_throw_all	民兵	Catch!	接着！
+Combat_Militia_Ct1_Throw_Throw_Throw_All_07	combat_militia_ct1_throw_throw_throw_all	民兵	Dodge this!	躲开这个！
+Combat_Militia_Ct1_Throw_Throw_Throw_Bm_01	combat_militia_ct1_throw_throw_throw_bm	民兵	Catch this, Bat!	接住，蝙蝠！
+Combat_Militia_Ct1_Throw_Throw_Throw_Bm_02	combat_militia_ct1_throw_throw_throw_bm	民兵	Hey, Batman! Catch!	嘿，蝙蝠侠！接着！
+Combat_Militia_Ct1_Throw_Throw_Throw_Bm_03	combat_militia_ct1_throw_throw_throw_bm	民兵	Dodge this, Batman!	躲开这个，蝙蝠侠！
+Combat_Militia_Ct1_Throw_Throw_Throw_Bm_04	combat_militia_ct1_throw_throw_throw_bm	民兵	Look out, Batman!	小心，蝙蝠侠！
+Combat_Militia_Ct1_Throw_Throw_Throw_Cat_01	combat_militia_ct1_throw_throw_throw_cat	民兵	Catch this, Cat!	接住，小猫！
+Combat_Militia_Ct1_Throw_Throw_Throw_Cat_02	combat_militia_ct1_throw_throw_throw_cat	民兵	Hey Catwoman, look out!	嘿，猫女，小心！
+Combat_Militia_Ct1_Throw_Throw_Throw_Cat_03	combat_militia_ct1_throw_throw_throw_cat	民兵	Dodge this!	躲开这个！
+Combat_Militia_Ct1_Throw_Throw_Throw_Nw_01	combat_militia_ct1_throw_throw_throw_nw	民兵	Catch this, Nightwing!	接住，夜翼！
+Combat_Militia_Ct1_Throw_Throw_Throw_Nw_02	combat_militia_ct1_throw_throw_throw_nw	民兵	Hey, Nightwing! Catch!	嘿，夜翼！接着！
+Combat_Militia_Ct1_Throw_Throw_Throw_R_01	combat_militia_ct1_throw_throw_throw_r	民兵	Catch this, Robin!!	接住，罗宾！！
+Combat_Militia_Ct1_Throw_Throw_Throw_R_02	combat_militia_ct1_throw_throw_throw_r	民兵	Hey, Robin! Catch!	嘿，罗宾！接着！
+Combat_Militia_Guard_Bmob_01	combat_militia_guard_bmob	民兵	I’ve got eyes on the alpha target’s vehicle. Assuming defensive position.	我看见首要目标的车了。正在进入防御位置。
+Combat_Militia_Guard_Bmob_02	combat_militia_guard_bmob	民兵	I’ve found the alpha target’s vehicle. Holding position.	我找到首要目标的车了。守住位置。
+Combat_Militia_Guard_Bmob_03	combat_militia_guard_bmob	民兵	Batman’s vehicle sighted. Holding position.	发现蝙蝠侠的车。守住位置。
+Combat_Militia_Guard_Bmob_04	combat_militia_guard_bmob	民兵	Target vehicle sighted. Taking up defensive position.	发现目标车辆。正在进入防御位置。
+Combat_Militia_Guard_Bmob_05	combat_militia_guard_bmob	民兵	I’ve located the alpha target’s vehicle. Standing guard.	我找到首要目标的车了。原地警戒。
+Combat_Militia_Heavy_Arm_Militia_Cw_Spotted_01	combat_militia_heavy_arm_militia_cw_spotted	民兵壮汉	It’s the Cat!	是那只猫！
+Combat_Militia_Heavy_Arm_Militia_Cw_Spotted_02	combat_militia_heavy_arm_militia_cw_spotted	民兵壮汉	It’s Catwoman!	是猫女！
+Combat_Militia_Heavy_Arm_Militia_Gen_Spotted_01	combat_militia_heavy_arm_militia_gen_spotted	民兵壮汉	The target’s here!	目标来了！
+Combat_Militia_Heavy_Arm_Militia_Gen_Spotted_02	combat_militia_heavy_arm_militia_gen_spotted	民兵壮汉	Enemy spotted!	发现敌人！
+Combat_Militia_Heavy_Arm_Militia_Gen_Spotted_03	combat_militia_heavy_arm_militia_gen_spotted	民兵壮汉	He’s here!	他来了！
+Combat_Militia_Heavy_Arm_Militia_Gen_Spotted_04	combat_militia_heavy_arm_militia_gen_spotted	民兵壮汉	It’s him!	是他！
+Combat_Militia_Heavy_Arm_Militia_Gen_Spotted_05	combat_militia_heavy_arm_militia_gen_spotted	民兵壮汉	She’s here!	她来了！
+Combat_Militia_Heavy_Arm_Militia_Gen_Spotted_06	combat_militia_heavy_arm_militia_gen_spotted	民兵壮汉	It’s her!	是她！
+Combat_Militia_Heavy_Arm_Militia_Nw_Spotted_01	combat_militia_heavy_arm_militia_nw_spotted	民兵壮汉	It’s Nightwing!	是夜翼！
+Combat_Militia_Heavy_Arm_Militia_Rb_Spotted_01	combat_militia_heavy_arm_militia_rb_spotted	民兵壮汉	It’s Robin!	是罗宾！
+Combat_Militia_Run_Away_Losing_Men_01	combat_militia_run_away_losing_men	民兵	Taking casualties! Fall back!	出现伤亡！撤退！
+Combat_Militia_Run_Away_Losing_Men_02	combat_militia_run_away_losing_men	民兵	Fall back! We’re losing men!	撤退！我们在损失人手！
+Combat_Militia_Run_Away_Losing_Men_03	combat_militia_run_away_losing_men	民兵	Heavy casualties! Fall back.	伤亡惨重！撤退。
+Combat_Militia_Run_Away_Tanks_01	combat_militia_run_away_tanks	民兵	Armor’s here. Fall back!	装甲部队来了。撤退！
+Combat_Militia_Run_Away_Tanks_02	combat_militia_run_away_tanks	民兵	Fall back! Let the tanks deal with ’em!	撤退！让坦克对付他们！
+Combat_Militia_Run_Away_Tanks_03	combat_militia_run_away_tanks	民兵	Tanks are here! Fall back!	坦克来了！撤退！
+Combat_Militia_Shoot_Bmob_01	combat_militia_shoot_bmob	民兵	Alpha target’s vehicle! Open fire!	是首要目标的车！开火！
+Combat_Militia_Shoot_Bmob_02	combat_militia_shoot_bmob	民兵	Target vehicle sighted. Light it up!	发现目标车辆。打烂它！
+Combat_Militia_Shoot_Bmob_03	combat_militia_shoot_bmob	民兵	It’s the Bat’s vehicle! Target your fire!	是那只蝙蝠的车！集中火力！
+Combat_Militia_Shoot_Bmob_04	combat_militia_shoot_bmob	民兵	It’s the Bat’s car! Open fire!	是那只蝙蝠的车！开火！
+Combat_Militia_Shoot_Bmob_05	combat_militia_shoot_bmob	民兵	Alpha target’s vehicle sighted! Light it up!	发现首要目标的车！打烂它！
+Combat_Militia_Vs_Leader_Hit_Bm_01	combat_militia_vs_leader_hit_bm	民兵	Take him down!	干掉他！
+Combat_Militia_Vs_Leader_Hit_Bm_02	combat_militia_vs_leader_hit_bm	民兵	Don’t let up!	别松劲！
+Combat_Militia_Vs_Leader_Hit_Bm_03	combat_militia_vs_leader_hit_bm	民兵	Strike him!	打他！
+Combat_Militia_Vs_Leader_Hit_Bm_04	combat_militia_vs_leader_hit_bm	民兵	Keep on him!	咬住他！
+Combat_Militia_Vs_Leader_Hit_By_Bm_01	combat_militia_vs_leader_hit_by_bm	民兵	Defend yourself!	快防守！
+Combat_Militia_Vs_Leader_Hit_By_Bm_02	combat_militia_vs_leader_hit_by_bm	民兵	You’re better than this!	你不止这点本事！
+Combat_Militia_Vs_Leader_Hit_By_Bm_03	combat_militia_vs_leader_hit_by_bm	民兵	Stop him!	拦住他！
+Combat_Militia_Vs_Leader_Hit_By_Bm_04	combat_militia_vs_leader_hit_by_bm	民兵	He’s no match for you!	他不是你的对手！
+Combat_Militia_Vs_Leader_Hit_By_Bm_05	combat_militia_vs_leader_hit_by_bm	民兵	You’re supposed to stop him!	你该拦住他的！
+Combat_Militia_Vs_Leader_Hit_By_Bm_06	combat_militia_vs_leader_hit_by_bm	民兵	Hit him back!	还手啊！
+Combat_Militia_Vs_Leader_Tactic_Circle_01	combat_militia_vs_leader_tactic_circle	民兵	Surround him and attack!	包围他，进攻！
+Combat_Militia_Vs_Leader_Tactic_Circle_02	combat_militia_vs_leader_tactic_circle	民兵	Circle him! Attack from all sides!	围住他！从四面八方进攻！
+Combat_Militia_Vs_Leader_Tactic_Circle_03	combat_militia_vs_leader_tactic_circle	民兵	Flank him!	包抄他！
+Combat_Militia_Vs_Leader_Tactic_Frontattack_01	combat_militia_vs_leader_tactic_frontattack	民兵	Attack him, now!	马上攻击他！
+Combat_Militia_Vs_Leader_Tactic_Frontattack_02	combat_militia_vs_leader_tactic_frontattack	民兵	Finish him!	了结他！
+Combat_Militia_Vs_Leader_Tactic_Frontattack_03	combat_militia_vs_leader_tactic_frontattack	民兵	Smash him into the ground!	把他砸进地里！
+Combat_Militia_Vs_Leader_Tactic_Frontattack_04	combat_militia_vs_leader_tactic_frontattack	民兵	Annihilate him!	消灭他！
+Combat_Militia_Vs_Leader_Tactic_Frontattack_05	combat_militia_vs_leader_tactic_frontattack	民兵	Crush him!	碾碎他！
+Combat_Militia_Vs_Leader_Tactic_Rearattack_01	combat_militia_vs_leader_tactic_rearattack	民兵	Get behind him!	绕到他背后！
+Combat_Militia_Vs_Leader_Tactic_Rearattack_02	combat_militia_vs_leader_tactic_rearattack	民兵	Attack from behind!	从背后攻击！
+Combat_Militia_Vs_Leader_Tactic_Rearattack_03	combat_militia_vs_leader_tactic_rearattack	民兵	Go for the blind spot!	打他的盲区！
+Combat_Militia_Vs_Leader_Tactic_Rearattack_04	combat_militia_vs_leader_tactic_rearattack	民兵	Get round the back!	绕到后头去！

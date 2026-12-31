@@ -1,0 +1,267 @@
+id	scene	speaker	en	zh
+PRED_TYGER1.CockyPAResponse/CockyPAResponse_Riddler_Bat_01	PRED_TYGER1/CockyPAResponse	TYGER守卫1	All units, Batman is the target.	所有单位注意，目标是蝙蝠侠。
+PRED_TYGER1.CockyPAResponse/CockyPAResponse_Riddler_Cat_01	PRED_TYGER1/CockyPAResponse	TYGER守卫1	Catwoman is the target.	目标是猫女。
+PRED_TYGER1.CockyPAResponse/CockyPAResponse_Riddler_NW_01	PRED_TYGER1/CockyPAResponse	TYGER守卫1	All units should target Nightwing.	所有单位注意，瞄准夜翼。
+PRED_TYGER1.CockyPAResponse/CockyPAResponse_Riddler_Robin_01	PRED_TYGER1/CockyPAResponse	TYGER守卫1	Switching target to Robin.	目标改为罗宾。
+PRED_TYGER1.Confident/Confident_C001_02	PRED_TYGER1/Confident	TYGER守卫1	What?	什么？
+PRED_TYGER1.Confident/Confident_C002_01	PRED_TYGER1/Confident	TYGER守卫1	Got something!	有发现！
+PRED_TYGER1.Confident/Confident_C004_01	PRED_TYGER1/Confident	TYGER守卫1	Sit-rep?	情况报告？
+PRED_TYGER1.Confident/Confident_C005_01	PRED_TYGER1/Confident	TYGER守卫1	Moving to target. Cover me!	正在接近目标。掩护我！
+PRED_TYGER1.Confident/Confident_C006_01	PRED_TYGER1/Confident	TYGER守卫1	I've found some kind of device. Suspect hostile.	我发现了某种装置。怀疑是敌方的。
+PRED_TYGER1.Generic/Generic_G001_01	PRED_TYGER1/Generic	TYGER守卫1	...	……
+PRED_TYGER1.Generic/Generic_G002_01	PRED_TYGER1/Generic	TYGER守卫1	Get off me!	放开我！
+PRED_TYGER1.Generic/Generic_G004_01	PRED_TYGER1/Generic	TYGER守卫1	Cut me down off this thing!	把我从这玩意儿上放下来！
+PRED_TYGER1.Generic/Generic_G005_01	PRED_TYGER1/Generic	TYGER守卫1	Help! Anyone!	救命！来人啊！
+PRED_TYGER1.Generic/Generic_G006_01	PRED_TYGER1/Generic	TYGER守卫1	Target neutralized.	目标已解决。
+PRED_TYGER1.Generic/Generic_G007_01	PRED_TYGER1/Generic	TYGER守卫1	Target neutralized. Repeat, Catwoman is down.	目标已解决。重复，猫女倒下。
+PRED_TYGER1.Generic/Generic_G008_01	PRED_TYGER1/Generic	TYGER守卫1	Target is lost!	目标丢失！
+PRED_TYGER1.Generic/Generic_G010_01	PRED_TYGER1/Generic	TYGER守卫1	Move to locate.	前去搜索。
+PRED_TYGER1.Nervous/Nervous_ICEFREE_01	PRED_TYGER1/Nervous	TYGER守卫1	Hold still.	别动。
+PRED_TYGER1.Nervous/Nervous_ICEFREE_reply_01	PRED_TYGER1/Nervous	TYGER守卫1	Thanks, man.	谢了，伙计。
+PRED_TYGER1.Nervous/Nervous_N002_01	PRED_TYGER1/Nervous	TYGER守卫1	Target is still missing.	目标仍未找到。
+PRED_TYGER1.Nervous/Nervous_N004_01	PRED_TYGER1/Nervous	TYGER守卫1	Any one got eyes on target?	有谁看到目标吗？
+PRED_TYGER1.Nervous/Nervous_N007_01	PRED_TYGER1/Nervous	TYGER守卫1	Report. Any contact?	报告。有接触吗？
+PRED_TYGER1.Nervous/Nervous_N009_01	PRED_TYGER1/Nervous	TYGER守卫1	No sign of target	没有目标的踪影。
+PRED_TYGER1.Nervous/Nervous_N010_01	PRED_TYGER1/Nervous	TYGER守卫1	Hold up!	等等！
+PRED_TYGER1.Nervous/Nervous_N011_01	PRED_TYGER1/Nervous	TYGER守卫1	Target is moving this way.	目标正往这边来。
+PRED_TYGER1.Nervous/Nervous_N012_01	PRED_TYGER1/Nervous	TYGER守卫1	Floor breach!	地板被突破！
+PRED_TYGER1.Nervous/Nervous_N016_01	PRED_TYGER1/Nervous	TYGER守卫1	Huh?	嗯？
+PRED_TYGER1.Nervous/Nervous_N017_01	PRED_TYGER1/Nervous	TYGER守卫1	You're gonna die!	你死定了！
+PRED_TYGER1.Nervous/Nervous_N018_01	PRED_TYGER1/Nervous	TYGER守卫1	Target is moving above us.	目标在我们头顶上移动。
+PRED_TYGER1.Nervous/Nervous_N022_01	PRED_TYGER1/Nervous	TYGER守卫1	Reloading.	换子弹。
+PRED_TYGER1.Nervous/Nervous_N023_01	PRED_TYGER1/Nervous	TYGER守卫1	Target spotted above us at my location.	发现目标，在我这里的上方。
+PRED_TYGER1.Nervous/Nervous_N025_01	PRED_TYGER1/Nervous	TYGER守卫1	Contact. Move.	发现敌人。快动。
+PRED_TYGER1.Nervous/Nervous_N032_01	PRED_TYGER1/Nervous	TYGER守卫1	Casualty. My location.	有人伤亡。我这里。
+PRED_TYGER1.Nervous/Nervous_N033_01	PRED_TYGER1/Nervous	TYGER守卫1	Another casualty at my location.	我这里又有一人伤亡。
+PRED_TYGER1.Nervous/Nervous_N034_01	PRED_TYGER1/Nervous	TYGER守卫1	Man down at my location.	我这里有人倒下。
+PRED_TYGER1.Nervous/Nervous_N038_01	PRED_TYGER1/Nervous	TYGER守卫1	Hostile fire. My location.	敌方开火。我这里。
+PRED_TYGER1.Nervous/Nervous_N039_01	PRED_TYGER1/Nervous	TYGER守卫1	Moving to investigate.	前去查看。
+PRED_TYGER1.Nervous/Nervous_N040_01	PRED_TYGER1/Nervous	TYGER守卫1	Moving to disturbance. Cover me.	前往异常地点。掩护我。
+PRED_TYGER1.Nervous/Nervous_N041_01	PRED_TYGER1/Nervous	TYGER守卫1	Contact. Enemy device found.	有情况。发现敌方装置。
+PRED_TYGER1.Nervous/Nervous_N042_01	PRED_TYGER1/Nervous	TYGER守卫1	Moving to your location.	正往你那边去。
+PRED_TYGER1.Nervous/Nervous_N043_01	PRED_TYGER1/Nervous	TYGER守卫1	What's making that noise?	什么东西在发出那种声音？
+PRED_TYGER1.Nervous/Nervous_N043_02	PRED_TYGER1/Nervous	TYGER守卫1	Disable it. Now.	把它关掉。马上。
+PRED_TYGER1.Nervous/Nervous_N044_01	PRED_TYGER1/Nervous	TYGER守卫1	Unknown device located.	发现不明装置。
+PRED_TYGER1.Nervous/Nervous_N045_01	PRED_TYGER1/Nervous	TYGER守卫1	Target in sight. I repeat, visual on Batman.	目标在视野内。重复，看到蝙蝠侠。
+PRED_TYGER1.Nervous/Nervous_N046_01	PRED_TYGER1/Nervous	TYGER守卫1	Target in sight. I repeat, visual on Catwoman.	目标在视野内。重复，看到猫女。
+PRED_TYGER1.Nervous/Nervous_N047_01	PRED_TYGER1/Nervous	TYGER守卫1	Target in sight. Visual on Nightwing.	目标在视野内。看到夜翼。
+PRED_TYGER1.Nervous/Nervous_N048_01	PRED_TYGER1/Nervous	TYGER守卫1	Target in sight. Visual on Robin.	目标在视野内。看到罗宾。
+PRED_TYGER1.Nervous/Nervous_N049_01	PRED_TYGER1/Nervous	TYGER守卫1	I've got a visual on target.	我看到目标了。
+PRED_TYGER1.Nervous/Nervous_N051_01	PRED_TYGER1/Nervous	TYGER守卫1	I've got a visual on the target. I see Batman.	我看到目标了。我看见蝙蝠侠了。
+PRED_TYGER1.Nervous/Nervous_N052_01	PRED_TYGER1/Nervous	TYGER守卫1	I've got a visual on Catwoman.	我看到猫女了。
+PRED_TYGER1.Nervous/Nervous_N053_01	PRED_TYGER1/Nervous	TYGER守卫1	I've got a visual on target Nightwing.	我看到目标夜翼了。
+PRED_TYGER1.Nervous/Nervous_N054_01	PRED_TYGER1/Nervous	TYGER守卫1	Eyes on Robin. I repeat, I have visual on the target.	看到罗宾了。重复，我看到目标了。
+PRED_TYGER1.Nervous/Nervous_N055_01	PRED_TYGER1/Nervous	TYGER守卫1	Target in sight.	目标在视野内。
+PRED_TYGER1.Nervous/Nervous_N056_01	PRED_TYGER1/Nervous	TYGER守卫1	On me. Target spotted.	到我这儿来。发现目标。
+PRED_TYGER1.Nervous/Nervous_N057_01	PRED_TYGER1/Nervous	TYGER守卫1	Move to my location. Target is in the area.	到我这里来。目标就在这一带。
+PRED_TYGER1.Nervous/Nervous_N058_01	PRED_TYGER1/Nervous	TYGER守卫1	Target spotted.	发现目标。
+PRED_TYGER1.Nervous/Nervous_N062_01	PRED_TYGER1/Nervous	TYGER守卫1	Moving to cover location.	前往掩护位置。
+PRED_TYGER1.Nervous/Nervous_N063_01	PRED_TYGER1/Nervous	TYGER守卫1	Tracking target.	正在追踪目标。
+PRED_TYGER1.Nervous/Nervous_N067_01	PRED_TYGER1/Nervous	TYGER守卫1	Man down.	有人倒下。
+PRED_TYGER1.Nervous/Nervous_N068_01	PRED_TYGER1/Nervous	TYGER守卫1	Moving to cover doorway.	前去守门口。
+PRED_TYGER1.Nervous/Nervous_N069_01	PRED_TYGER1/Nervous	TYGER守卫1	Moving to cover the office!	前去守办公室！
+PRED_TYGER1.Nervous/Nervous_N070_01	PRED_TYGER1/Nervous	TYGER守卫1	Wall breach at my location.	我这里墙被突破。
+PRED_TYGER1.Nervous/Nervous_N074_01	PRED_TYGER1/Nervous	TYGER守卫1	Move it.	快动。
+PRED_TYGER1.Nervous/Nervous_N075_01	PRED_TYGER1/Nervous	TYGER守卫1	Casualty!	有人伤亡！
+PRED_TYGER1.Nervous/Nervous_N076_01	PRED_TYGER1/Nervous	TYGER守卫1	Door clear!	门口没人！
+PRED_TYGER1.Nervous/Nervous_N077_01	PRED_TYGER1/Nervous	TYGER守卫1	Office clear!	办公室没人！
+PRED_TYGER1.Nervous/Nervous_N078_01	PRED_TYGER1/Nervous	TYGER守卫1	Explosion. My location.	爆炸。我这里。
+PRED_TYGER1.Nervous/Nervous_N079_01	PRED_TYGER1/Nervous	TYGER守卫1	Ceiling breach!	天花板被突破！
+PRED_TYGER1.Nervous/Nervous_N081_01	PRED_TYGER1/Nervous	TYGER守卫1	Target is on the run.	目标正在逃跑。
+PRED_TYGER1.Nervous/Nervous_N082_01	PRED_TYGER1/Nervous	TYGER守卫1	Target has moved upwards.	目标往上去了。
+PRED_TYGER1.Nervous/Nervous_N084_01	PRED_TYGER1/Nervous	TYGER守卫1	Lost visual on target.	看不到目标了。
+PRED_TYGER1.Nervous/Nervous_N085_01	PRED_TYGER1/Nervous	TYGER守卫1	Target lost	目标丢失。
+PRED_TYGER1.Nervous/Nervous_N086_01	PRED_TYGER1/Nervous	TYGER守卫1	Spread out, search pattern delta.	散开，按德尔塔队形搜索。
+PRED_TYGER1.Nervous/Nervous_N087_01	PRED_TYGER1/Nervous	TYGER守卫1	Hold position.	原地待命。
+PRED_TYGER1.Nervous/Nervous_N088_01	PRED_TYGER1/Nervous	TYGER守卫1	No sign of hostile.	没有敌人的踪影。
+PRED_TYGER1.Nervous/Nervous_N089_01	PRED_TYGER1/Nervous	TYGER守卫1	OK.	好。
+PRED_TYGER1.Nervous/Nervous_N090_01	PRED_TYGER1/Nervous	TYGER守卫1	Clear at my location.	我这里没人。
+PRED_TYGER1.Nervous/Nervous_N095_01	PRED_TYGER1/Nervous	TYGER守卫1	Moving to the control room!	前往控制室！
+PRED_TYGER1.Nervous/Nervous_N096_01	PRED_TYGER1/Nervous	TYGER守卫1	Control room's clear!	控制室没人！
+PRED_TYGER1.Nervous/Nervous_N098_01	PRED_TYGER1/Nervous	TYGER守卫1	No visual.	看不到目标。
+PRED_TYGER1.Nervous/Nervous_N100_01	PRED_TYGER1/Nervous	TYGER守卫1	Flanking target.	从侧面包抄目标。
+PRED_TYGER1.Nervous/Nervous_N102_01	PRED_TYGER1/Nervous	TYGER守卫1	Grenade!	手榴弹！
+PRED_TYGER1.Nervous/Nervous_N105_01	PRED_TYGER1/Nervous	TYGER守卫1	Switching to thermal.	切换到热成像。
+PRED_TYGER1.Nervous/Nervous_N106_01	PRED_TYGER1/Nervous	TYGER守卫1	Vantage point clear. No sign of target.	制高点没人。没有目标的踪影。
+PRED_TYGER1.Nervous/Nervous_N108_01	PRED_TYGER1/Nervous	TYGER守卫1	Explosive primed.	炸药已启动。
+PRED_TYGER1.Nervous/Nervous_N120_01	PRED_TYGER1/Nervous	TYGER守卫1	Fire in the hole!	要爆炸了！
+PRED_TYGER1.Nervous/Nervous_N121_01	PRED_TYGER1/Nervous	TYGER守卫1	Remember your training!	别忘了你们受的训练！
+PRED_TYGER1.Nervous/Nervous_N124_01	PRED_TYGER1/Nervous	TYGER守卫1	Casualty at my location.	我这里有人伤亡。
+PRED_TYGER1.Nervous/Nervous_N129_01	PRED_TYGER1/Nervous	TYGER守卫1	On me. I'm stuck in something.	到我这儿来。我被什么东西困住了。
+PRED_TYGER1.Nervous/Nervous_N130_01	PRED_TYGER1/Nervous	TYGER守卫1	Target is using the floor grates.	目标在利用地板格栅。
+PRED_TYGER1.Nervous/Nervous_N130_02	PRED_TYGER1/Nervous	TYGER守卫1	Target is attacking via the floor.	目标从地板下偷袭。
+PRED_TYGER1.Nervous/Nervous_N130_03	PRED_TYGER1/Nervous	TYGER守卫1	Target is moving below us.	目标在我们脚下移动。
+PRED_TYGER1.Nervous/Nervous_N130_04	PRED_TYGER1/Nervous	TYGER守卫1	Target is using the floor grates to attack.	目标在利用地板格栅偷袭。
+PRED_TYGER1.Nervous/Nervous_N135_01	PRED_TYGER1/Nervous	TYGER守卫1	Checking the elevator.	检查电梯。
+PRED_TYGER1.Nervous/Nervous_N136_01	PRED_TYGER1/Nervous	TYGER守卫1	Elevator's clear!	电梯没人！
+PRED_TYGER1.Nervous/Nervous_N137_01	PRED_TYGER1/Nervous	TYGER守卫1	Target is mobile.	目标正在移动。
+PRED_TYGER1.Nervous/Nervous_N140_01	PRED_TYGER1/Nervous	TYGER守卫1	Watch your line of sight!	注意视野！
+PRED_TYGER1.Nervous/Nervous_N141_01	PRED_TYGER1/Nervous	TYGER守卫1	Stay on target. Don't lose focus.	盯紧目标。别分心。
+PRED_TYGER1.Nervous/Nervous_N150_01	PRED_TYGER1/Nervous	TYGER守卫1	Hostage is missing. I repeat, hostage is missing.	少了一个人质。重复，少了一个人质。
+PRED_TYGER1.Nervous/Nervous_N170_01	PRED_TYGER1/Nervous	TYGER守卫1	I need to fix the comm's jammer. Cover me.	我得修通讯干扰器。掩护我。
+PRED_TYGER1.Nervous/Nervous_N171_01	PRED_TYGER1/Nervous	TYGER守卫1	I need to fix this thing. Cover me.	我得修这玩意儿。掩护我。
+PRED_TYGER1.Nervous/Nervous_N172_01	PRED_TYGER1/Nervous	TYGER守卫1	Fixing my thermal. Cover me.	我在修热成像。掩护我。
+PRED_TYGER1.Nervous/Nervous_N180_01	PRED_TYGER1/Nervous	TYGER守卫1	Contact at the jammer!	干扰器那边发现敌人！
+PRED_TYGER1.Nervous/Nervous_N184_01	PRED_TYGER1/Nervous	TYGER守卫1	Bridge is secure.	桥上安全。
+PRED_TYGER1.Nervous/Nervous_N185_01	PRED_TYGER1/Nervous	TYGER守卫1	Moving to the bridge!	前往桥上！
+PRED_TYGER1.Nervous/Nervous_N191_01	PRED_TYGER1/Nervous	TYGER守卫1	Moving to the jamming tower.	前往干扰塔。
+PRED_TYGER1.Nervous/Nervous_N192_01	PRED_TYGER1/Nervous	TYGER守卫1	Jammer's functional. Over.	干扰器运转正常。完毕。
+PRED_TYGER1.Nervous/Nervous_N_commsdown	PRED_TYGER1/Nervous	TYGER守卫1	My comms have stopped working!	我的通讯断了！
+PRED_TYGER1.Nervous/Nervous_Ncommsdownagain	PRED_TYGER1/Nervous	TYGER守卫1	Comms down.	通讯中断。
+PRED_TYGER1.Nervous/Nervous_Ncommsdowntoo	PRED_TYGER1/Nervous	TYGER守卫1	Mine too!	我的也是！
+PRED_TYGER1.Nervous/Nervous_NERV_shoot_vantage_1_01	PRED_TYGER1/Nervous	TYGER守卫1	Targeting vantage points.	瞄准制高点。
+PRED_TYGER1.Nervous/Nervous_NERV_shoot_vantage_final_01	PRED_TYGER1/Nervous	TYGER守卫1	All vantage points destroyed.	所有制高点已摧毁。
+PRED_TYGER1.Nervous_N020/Nervous_N020_01	PRED_TYGER1/Nervous_N020	TYGER守卫1	Target has vanished.	目标消失了。
+PRED_TYGER1.Nervous_N020/Nervous_N020_02	PRED_TYGER1/Nervous_N020	TYGER守卫1	I've lost contact with target.	我跟丢目标了。
+PRED_TYGER1.NewGenric/NewGenric_Extinguisher_first_01	PRED_TYGER1/NewGenric	TYGER守卫4	Target was a negative. Just blew the crap out of an extinguisher.	不是目标。只是把一个灭火器打烂了。
+PRED_TYGER1.NewGenric/NewGenric_Extinguisher_first_02	PRED_TYGER1/NewGenric	TYGER守卫4	Target negative. Need to stay focused.	不是目标。得集中精神。
+PRED_TYGER1.NewGenric/NewGenric_Extinguisher_second_01	PRED_TYGER1/NewGenric	TYGER守卫4	Target is attempting to distract us. Stay focused.	目标想分散我们的注意力。集中精神。
+PRED_TYGER1.NewGenric/NewGenric_Freeze_vent_first_01	PRED_TYGER1/NewGenric	TYGER守卫4	That target was a negative. Freeze's machines are messing with the operation. Ignore.	那不是目标。急冻人的机器在干扰行动。别管它。
+PRED_TYGER1.NewGenric/NewGenric_Freeze_vent_first_02	PRED_TYGER1/NewGenric	TYGER守卫4	Damnit. It's the machines making noise. Ignore them.	该死。是机器在响。别管那些机器。
+PRED_TYGER1.NewGenric/NewGenric_Freeze_Vent_second_01	PRED_TYGER1/NewGenric	TYGER守卫4	Ignore the machines. Stay focused on the target.	别管机器。盯紧目标。
+PRED_TYGER1.NewGenric/NewGenric_Freeze_Vent_second_02	PRED_TYGER1/NewGenric	TYGER守卫4	The machines in the location are noisy. I repeat, ignore the machines.	这地方的机器很吵。重复，别管机器。
+PRED_TYGER1.NewGenric/NewGenric_Lightning_first_01	PRED_TYGER1/NewGenric	TYGER守卫4	Listen up. The machines in the location are active.	听着。这地方的机器还在运转。
+PRED_TYGER1.NewGenric/NewGenric_Lightning_first_02	PRED_TYGER1/NewGenric	TYGER守卫4	The electrical generators are active. Do not lose focus on the designated target.	发电机还在运转。盯紧指定目标，别分心。
+PRED_TYGER1.NewGenric/NewGenric_Lightning_Second_01	PRED_TYGER1/NewGenric	TYGER守卫4	Continue to ignore the machines. Stay focused on the target.	继续，别管机器。盯紧目标。
+PRED_TYGER1.NewGenric/NewGenric_Lightning_Second_02	PRED_TYGER1/NewGenric	TYGER守卫4	The machine nearly got me again. Remember, ignore them.	我又差点让那机器给骗了。记住，别管那些机器。
+PRED_TYGER1.NewGenric/NewGenric_Smoke_activate_01	PRED_TYGER1/NewGenric	TYGER守卫4	What the... Smoke...	怎么……烟……
+PRED_TYGER1.NewGenric/NewGenric_Smoke_activate_02	PRED_TYGER1/NewGenric	TYGER守卫4	Smoke.	烟。
+PRED_TYGER1.NewGenric/NewGenric_Smoke_activate_03	PRED_TYGER1/NewGenric	TYGER守卫4	What the hell?!	搞什么？！
+PRED_TYGER1.NewGenric/NewGenric_Smoke_escape_01	PRED_TYGER1/NewGenric	TYGER守卫4	Target has vanished. I repeat. I have lost the target.	目标消失了。重复。我跟丢目标了。
+PRED_TYGER1.NewGenric/NewGenric_Smoke_escape_02	PRED_TYGER1/NewGenric	TYGER守卫4	Target deployed smoke to escape. Target is on the move.	目标放烟逃跑。目标正在移动。
+PRED_TYGER1.NewGenric/NewGenric_Smoke_react_01	PRED_TYGER1/NewGenric	TYGER守卫4	Target has deployed smoke.	目标放烟了。
+PRED_TYGER1.NewGenric/NewGenric_Smoke_react_02	PRED_TYGER1/NewGenric	TYGER守卫4	Target is using smoke.	目标在放烟。
+PRED_TYGER1.NewGenric/NewGenric_Smoke_react_04	PRED_TYGER1/NewGenric	TYGER守卫4	Target has deployed smoke. Attempting to relocate target.	目标放烟了。正在设法重新找到目标。
+PRED_TYGER2.CockyPAResponse/CockyPAResponse_Riddler_Bat_01	PRED_TYGER2/CockyPAResponse	TYGER守卫2	All units, Batman is the target.	所有单位注意，目标是蝙蝠侠。
+PRED_TYGER2.CockyPAResponse/CockyPAResponse_Riddler_Cat_01	PRED_TYGER2/CockyPAResponse	TYGER守卫2	Catwoman is the target.	目标是猫女。
+PRED_TYGER2.CockyPAResponse/CockyPAResponse_Riddler_NW_01	PRED_TYGER2/CockyPAResponse	TYGER守卫2	All units should target Nightwing.	所有单位注意，瞄准夜翼。
+PRED_TYGER2.CockyPAResponse/CockyPAResponse_Riddler_Robin_01	PRED_TYGER2/CockyPAResponse	TYGER守卫2	Switching target to Robin.	目标改为罗宾。
+PRED_TYGER2.Confident/Confident_C001_02	PRED_TYGER2/Confident	TYGER守卫2	What was that?	什么声音？
+PRED_TYGER2.Confident/Confident_C002_01	PRED_TYGER2/Confident	TYGER守卫2	Got something!	有发现！
+PRED_TYGER2.Confident/Confident_C004_01	PRED_TYGER2/Confident	TYGER守卫2	Sit-rep, now!	情况报告，快！
+PRED_TYGER2.Confident/Confident_C005_01	PRED_TYGER2/Confident	TYGER守卫2	Moving to target. Cover me!	正在接近目标。掩护我！
+PRED_TYGER2.Confident/Confident_C006_01	PRED_TYGER2/Confident	TYGER守卫2	I've found some kind of device. Suspect hostile.	我发现了某种装置。怀疑是敌方的。
+PRED_TYGER2.Generic/Generic_G001_01	PRED_TYGER2/Generic	TYGER守卫2	...	……
+PRED_TYGER2.Generic/Generic_G002_01	PRED_TYGER2/Generic	TYGER守卫2	Get off me!	放开我！
+PRED_TYGER2.Generic/Generic_G004_01	PRED_TYGER2/Generic	TYGER守卫2	Cut me down off this thing!	把我从这玩意儿上放下来！
+PRED_TYGER2.Generic/Generic_G005_01	PRED_TYGER2/Generic	TYGER守卫2	Help! Anyone!	救命！来人啊！
+PRED_TYGER2.Generic/Generic_G006_01	PRED_TYGER2/Generic	TYGER守卫2	Target neutralized.	目标已解决。
+PRED_TYGER2.Generic/Generic_G007_01	PRED_TYGER2/Generic	TYGER守卫2	Target neutralized. Repeat, Catwoman is down.	目标已解决。重复，猫女倒下。
+PRED_TYGER2.Generic/Generic_G008_01	PRED_TYGER2/Generic	TYGER守卫2	Target is lost!	目标丢失！
+PRED_TYGER2.Generic/Generic_G010_01	PRED_TYGER2/Generic	TYGER守卫2	Move to locate.	前去搜索。
+PRED_TYGER2.Nervous/Nervous_ICEFREE_01	PRED_TYGER2/Nervous	TYGER守卫2	Hold still.	别动。
+PRED_TYGER2.Nervous/Nervous_ICEFREE_reply_01	PRED_TYGER2/Nervous	TYGER守卫2	Thanks, man.	谢了，伙计。
+PRED_TYGER2.Nervous/Nervous_N002_01	PRED_TYGER2/Nervous	TYGER守卫2	Target is still missing.	目标仍未找到。
+PRED_TYGER2.Nervous/Nervous_N004_01	PRED_TYGER2/Nervous	TYGER守卫2	Anyone got eyes on the target?	有谁看到目标吗？
+PRED_TYGER2.Nervous/Nervous_N007_01	PRED_TYGER2/Nervous	TYGER守卫2	Report. Any contact?	报告。有接触吗？
+PRED_TYGER2.Nervous/Nervous_N009_01	PRED_TYGER2/Nervous	TYGER守卫2	No sign of target.	没有目标的踪影。
+PRED_TYGER2.Nervous/Nervous_N010_01	PRED_TYGER2/Nervous	TYGER守卫2	Hold up!	等等！
+PRED_TYGER2.Nervous/Nervous_N011_01	PRED_TYGER2/Nervous	TYGER守卫2	Target is moving this way.	目标正往这边来。
+PRED_TYGER2.Nervous/Nervous_N012_01	PRED_TYGER2/Nervous	TYGER守卫2	Floor breach!	地板被突破！
+PRED_TYGER2.Nervous/Nervous_N016_01	PRED_TYGER2/Nervous	TYGER守卫2	Huh?	嗯？
+PRED_TYGER2.Nervous/Nervous_N017_01	PRED_TYGER2/Nervous	TYGER守卫2	You're gonna die!	你死定了！
+PRED_TYGER2.Nervous/Nervous_N018_01	PRED_TYGER2/Nervous	TYGER守卫2	Target is moving above us.	目标在我们头顶上移动。
+PRED_TYGER2.Nervous/Nervous_N022_01	PRED_TYGER2/Nervous	TYGER守卫2	Reloading.	换子弹。
+PRED_TYGER2.Nervous/Nervous_N023_01	PRED_TYGER2/Nervous	TYGER守卫2	Target spotted above us at my location.	发现目标，在我这里的上方。
+PRED_TYGER2.Nervous/Nervous_N025_01	PRED_TYGER2/Nervous	TYGER守卫2	Contact. Move.	发现敌人。快动。
+PRED_TYGER2.Nervous/Nervous_N032_01	PRED_TYGER2/Nervous	TYGER守卫2	Casualty. My location.	有人伤亡。我这里。
+PRED_TYGER2.Nervous/Nervous_N033_01	PRED_TYGER2/Nervous	TYGER守卫2	Another casualty at my location.	我这里又有一人伤亡。
+PRED_TYGER2.Nervous/Nervous_N034_01	PRED_TYGER2/Nervous	TYGER守卫2	Man down at my location.	我这里有人倒下。
+PRED_TYGER2.Nervous/Nervous_N038_01	PRED_TYGER2/Nervous	TYGER守卫2	Hostile fire. My location.	敌方开火。我这里。
+PRED_TYGER2.Nervous/Nervous_N039_01	PRED_TYGER2/Nervous	TYGER守卫2	Moving to investigate.	前去查看。
+PRED_TYGER2.Nervous/Nervous_N040_01	PRED_TYGER2/Nervous	TYGER守卫2	Moving to disturbance. Cover me.	前往异常地点。掩护我。
+PRED_TYGER2.Nervous/Nervous_N041_01	PRED_TYGER2/Nervous	TYGER守卫2	Contact. Enemy device found.	有情况。发现敌方装置。
+PRED_TYGER2.Nervous/Nervous_N042_01	PRED_TYGER2/Nervous	TYGER守卫2	Moving to your location.	正往你那边去。
+PRED_TYGER2.Nervous/Nervous_N043_01	PRED_TYGER2/Nervous	TYGER守卫2	What's making that noise?	什么东西在发出那种声音？
+PRED_TYGER2.Nervous/Nervous_N043_02	PRED_TYGER2/Nervous	TYGER守卫2	Disable it. Now.	把它关掉。马上。
+PRED_TYGER2.Nervous/Nervous_N044_01	PRED_TYGER2/Nervous	TYGER守卫2	Unknown device located.	发现不明装置。
+PRED_TYGER2.Nervous/Nervous_N045_01	PRED_TYGER2/Nervous	TYGER守卫2	Target in sight. I repeat, visual on Batman.	目标在视野内。重复，看到蝙蝠侠。
+PRED_TYGER2.Nervous/Nervous_N046_01	PRED_TYGER2/Nervous	TYGER守卫2	Target in sight. I repeat, visual on Catwoman.	目标在视野内。重复，看到猫女。
+PRED_TYGER2.Nervous/Nervous_N047_01	PRED_TYGER2/Nervous	TYGER守卫2	Target in sight. Visual on Nightwing.	目标在视野内。看到夜翼。
+PRED_TYGER2.Nervous/Nervous_N048_01	PRED_TYGER2/Nervous	TYGER守卫2	Target in sight. Visual on Robin.	目标在视野内。看到罗宾。
+PRED_TYGER2.Nervous/Nervous_N049_01	PRED_TYGER2/Nervous	TYGER守卫2	I've got a visual on target.	我看到目标了。
+PRED_TYGER2.Nervous/Nervous_N051_01	PRED_TYGER2/Nervous	TYGER守卫2	I've got a visual on the target. I see Batman.	我看到目标了。我看见蝙蝠侠了。
+PRED_TYGER2.Nervous/Nervous_N052_01	PRED_TYGER2/Nervous	TYGER守卫2	I've got a visual on Catwoman.	我看到猫女了。
+PRED_TYGER2.Nervous/Nervous_N053_01	PRED_TYGER2/Nervous	TYGER守卫2	I've got a visual on target Nightwing.	我看到目标夜翼了。
+PRED_TYGER2.Nervous/Nervous_N054_01	PRED_TYGER2/Nervous	TYGER守卫2	Eyes on Robin. I repeat, I have visual on the target.	看到罗宾了。重复，我看到目标了。
+PRED_TYGER2.Nervous/Nervous_N055_01	PRED_TYGER2/Nervous	TYGER守卫2	Target in sight.	目标在视野内。
+PRED_TYGER2.Nervous/Nervous_N056_01	PRED_TYGER2/Nervous	TYGER守卫2	On me. Target spotted.	到我这儿来。发现目标。
+PRED_TYGER2.Nervous/Nervous_N057_01	PRED_TYGER2/Nervous	TYGER守卫2	Move to my location. Target is in the area.	到我这里来。目标就在这一带。
+PRED_TYGER2.Nervous/Nervous_N058_01	PRED_TYGER2/Nervous	TYGER守卫2	Target spotted.	发现目标。
+PRED_TYGER2.Nervous/Nervous_N062_01	PRED_TYGER2/Nervous	TYGER守卫2	Moving to cover location.	前往掩护位置。
+PRED_TYGER2.Nervous/Nervous_N063_01	PRED_TYGER2/Nervous	TYGER守卫2	Tracking target.	正在追踪目标。
+PRED_TYGER2.Nervous/Nervous_N067_01	PRED_TYGER2/Nervous	TYGER守卫2	Man down.	有人倒下。
+PRED_TYGER2.Nervous/Nervous_N068_01	PRED_TYGER2/Nervous	TYGER守卫2	Moving to cover doorway.	前去守门口。
+PRED_TYGER2.Nervous/Nervous_N069_01	PRED_TYGER2/Nervous	TYGER守卫2	Moving to cover the office!	前去守办公室！
+PRED_TYGER2.Nervous/Nervous_N070_01	PRED_TYGER2/Nervous	TYGER守卫2	Wall breach at my location.	我这里墙被突破。
+PRED_TYGER2.Nervous/Nervous_N074_01	PRED_TYGER2/Nervous	TYGER守卫2	Move it.	快动。
+PRED_TYGER2.Nervous/Nervous_N075_01	PRED_TYGER2/Nervous	TYGER守卫2	Casualty!	有人伤亡！
+PRED_TYGER2.Nervous/Nervous_N076_01	PRED_TYGER2/Nervous	TYGER守卫2	Door clear!	门口没人！
+PRED_TYGER2.Nervous/Nervous_N077_01	PRED_TYGER2/Nervous	TYGER守卫2	Office clear!	办公室没人！
+PRED_TYGER2.Nervous/Nervous_N078_01	PRED_TYGER2/Nervous	TYGER守卫2	Explosion. My location.	爆炸。我这里。
+PRED_TYGER2.Nervous/Nervous_N079_01	PRED_TYGER2/Nervous	TYGER守卫2	Ceiling breach!	天花板被突破！
+PRED_TYGER2.Nervous/Nervous_N081_01	PRED_TYGER2/Nervous	TYGER守卫2	Target is on the run.	目标正在逃跑。
+PRED_TYGER2.Nervous/Nervous_N082_01	PRED_TYGER2/Nervous	TYGER守卫2	Target has moved upwards.	目标往上去了。
+PRED_TYGER2.Nervous/Nervous_N084_01	PRED_TYGER2/Nervous	TYGER守卫2	Lost visual on target.	看不到目标了。
+PRED_TYGER2.Nervous/Nervous_N085_01	PRED_TYGER2/Nervous	TYGER守卫2	Target lost.	目标丢失。
+PRED_TYGER2.Nervous/Nervous_N086_01	PRED_TYGER2/Nervous	TYGER守卫2	Spread out, search pattern delta.	散开，按德尔塔队形搜索。
+PRED_TYGER2.Nervous/Nervous_N087_01	PRED_TYGER2/Nervous	TYGER守卫2	Hold position.	原地待命。
+PRED_TYGER2.Nervous/Nervous_N088_01	PRED_TYGER2/Nervous	TYGER守卫2	No sign of hostile.	没有敌人的踪影。
+PRED_TYGER2.Nervous/Nervous_N089_01	PRED_TYGER2/Nervous	TYGER守卫2	OK.	好。
+PRED_TYGER2.Nervous/Nervous_N090_01	PRED_TYGER2/Nervous	TYGER守卫2	Clear at my location.	我这里没人。
+PRED_TYGER2.Nervous/Nervous_N095_01	PRED_TYGER2/Nervous	TYGER守卫2	Moving to the control room!	前往控制室！
+PRED_TYGER2.Nervous/Nervous_N096_01	PRED_TYGER2/Nervous	TYGER守卫2	Control room's clear!	控制室没人！
+PRED_TYGER2.Nervous/Nervous_N098_01	PRED_TYGER2/Nervous	TYGER守卫2	No visual.	看不到目标。
+PRED_TYGER2.Nervous/Nervous_N100_01	PRED_TYGER2/Nervous	TYGER守卫2	Flanking target.	从侧面包抄目标。
+PRED_TYGER2.Nervous/Nervous_N102_01	PRED_TYGER2/Nervous	TYGER守卫2	Grenade!	手榴弹！
+PRED_TYGER2.Nervous/Nervous_N105_01	PRED_TYGER2/Nervous	TYGER守卫2	Switching to thermal.	切换到热成像。
+PRED_TYGER2.Nervous/Nervous_N106_01	PRED_TYGER2/Nervous	TYGER守卫2	Vantage point clear. No sign of target.	制高点没人。没有目标的踪影。
+PRED_TYGER2.Nervous/Nervous_N108_01	PRED_TYGER2/Nervous	TYGER守卫2	Explosive primed.	炸药已启动。
+PRED_TYGER2.Nervous/Nervous_N120_01	PRED_TYGER2/Nervous	TYGER守卫2	Fire in the hole!	要爆炸了！
+PRED_TYGER2.Nervous/Nervous_N121_01	PRED_TYGER2/Nervous	TYGER守卫2	Remember your training!	别忘了你们受的训练！
+PRED_TYGER2.Nervous/Nervous_N124_01	PRED_TYGER2/Nervous	TYGER守卫2	Casualty at my location.	我这里有人伤亡。
+PRED_TYGER2.Nervous/Nervous_N129_01	PRED_TYGER2/Nervous	TYGER守卫2	On me. I'm stuck in something.	到我这儿来。我被什么东西困住了。
+PRED_TYGER2.Nervous/Nervous_N130_01	PRED_TYGER2/Nervous	TYGER守卫2	Target is using the floor grates.	目标在利用地板格栅。
+PRED_TYGER2.Nervous/Nervous_N130_02	PRED_TYGER2/Nervous	TYGER守卫2	Target is attacking via the floor.	目标从地板下偷袭。
+PRED_TYGER2.Nervous/Nervous_N130_03	PRED_TYGER2/Nervous	TYGER守卫2	Target is moving below us.	目标在我们脚下移动。
+PRED_TYGER2.Nervous/Nervous_N130_04	PRED_TYGER2/Nervous	TYGER守卫2	Target is using the floor grates to attack.	目标在利用地板格栅偷袭。
+PRED_TYGER2.Nervous/Nervous_N135_01	PRED_TYGER2/Nervous	TYGER守卫2	Checking the elevator.	检查电梯。
+PRED_TYGER2.Nervous/Nervous_N136_01	PRED_TYGER2/Nervous	TYGER守卫2	Elevator's clear!	电梯没人！
+PRED_TYGER2.Nervous/Nervous_N137_01	PRED_TYGER2/Nervous	TYGER守卫2	Target is mobile.	目标正在移动。
+PRED_TYGER2.Nervous/Nervous_N140_01	PRED_TYGER2/Nervous	TYGER守卫2	Watch your line of sight!	注意视野！
+PRED_TYGER2.Nervous/Nervous_N141_01	PRED_TYGER2/Nervous	TYGER守卫2	Stay on target. Don't lose focus.	盯紧目标。别分心。
+PRED_TYGER2.Nervous/Nervous_N150_01	PRED_TYGER2/Nervous	TYGER守卫2	Hostage is missing. I repeat, hostage is missing.	少了一个人质。重复，少了一个人质。
+PRED_TYGER2.Nervous/Nervous_N170_01	PRED_TYGER2/Nervous	TYGER守卫2	I need to fix the comms jammer. Cover me.	我得修通讯干扰器。掩护我。
+PRED_TYGER2.Nervous/Nervous_N171_01	PRED_TYGER2/Nervous	TYGER守卫2	I need to fix this thing. Cover me.	我得修这玩意儿。掩护我。
+PRED_TYGER2.Nervous/Nervous_N172_01	PRED_TYGER2/Nervous	TYGER守卫2	Fixing my thermal. Cover me.	我在修热成像。掩护我。
+PRED_TYGER2.Nervous/Nervous_N180_01	PRED_TYGER2/Nervous	TYGER守卫2	Contact at the jammer!	干扰器那边发现敌人！
+PRED_TYGER2.Nervous/Nervous_N184_01	PRED_TYGER2/Nervous	TYGER守卫2	Bridge is secure.	桥上安全。
+PRED_TYGER2.Nervous/Nervous_N185_01	PRED_TYGER2/Nervous	TYGER守卫2	Moving to the bridge!	前往桥上！
+PRED_TYGER2.Nervous/Nervous_N191_01	PRED_TYGER2/Nervous	TYGER守卫2	Moving to the jamming tower.	前往干扰塔。
+PRED_TYGER2.Nervous/Nervous_N192_01	PRED_TYGER2/Nervous	TYGER守卫2	Jammer's functional. Over.	干扰器运转正常。完毕。
+PRED_TYGER2.Nervous/Nervous_N_commsdown	PRED_TYGER2/Nervous	TYGER守卫2	My comms have stopped working!	我的通讯断了！
+PRED_TYGER2.Nervous/Nervous_Ncommsdownagain	PRED_TYGER2/Nervous	TYGER守卫2	Comms down.	通讯中断。
+PRED_TYGER2.Nervous/Nervous_Ncommsdowntoo	PRED_TYGER2/Nervous	TYGER守卫2	Mine too!	我的也是！
+PRED_TYGER2.Nervous/Nervous_NERV_shoot_vantage_1_01	PRED_TYGER2/Nervous	TYGER守卫2	Targeting vantage points.	瞄准制高点。
+PRED_TYGER2.Nervous/Nervous_NERV_shoot_vantage_final_01	PRED_TYGER2/Nervous	TYGER守卫2	All vantage points destroyed.	所有制高点已摧毁。
+PRED_TYGER2.Nervous_N020/Nervous_N020_01	PRED_TYGER2/Nervous_N020	TYGER守卫2	Target has vanished.	目标消失了。
+PRED_TYGER2.Nervous_N020/Nervous_N020_02	PRED_TYGER2/Nervous_N020	TYGER守卫2	I've lost contact with the target.	我跟丢目标了。
+PRED_TYGER2.NewGenric/NewGenric_Extinguisher_first_01	PRED_TYGER2/NewGenric	TYGER守卫3	Target was a negative. Just an extinguisher.	不是目标。只是个灭火器。
+PRED_TYGER2.NewGenric/NewGenric_Extinguisher_first_02	PRED_TYGER2/NewGenric	TYGER守卫3	Target negative.	不是目标。
+PRED_TYGER2.NewGenric/NewGenric_Extinguisher_second_01	PRED_TYGER2/NewGenric	TYGER守卫3	Target is attempting a distraction.	目标想分散我们的注意力。
+PRED_TYGER2.NewGenric/NewGenric_Freeze_vent_first_01	PRED_TYGER2/NewGenric	TYGER守卫3	That target was a negative. Freeze's machines are messing with the operation. Ignore.	那不是目标。急冻人的机器在干扰行动。别管它。
+PRED_TYGER2.NewGenric/NewGenric_Freeze_vent_first_02	PRED_TYGER2/NewGenric	TYGER守卫3	Damnit. It's the machines making noise. Ignore them.	该死。是机器在响。别管那些机器。
+PRED_TYGER2.NewGenric/NewGenric_Freeze_Vent_second_01	PRED_TYGER2/NewGenric	TYGER守卫3	Ignore the machines. Stay focused on the target.	别管机器。盯紧目标。
+PRED_TYGER2.NewGenric/NewGenric_Freeze_Vent_second_02	PRED_TYGER2/NewGenric	TYGER守卫3	The machines in the location are generating noise. Ignore the machines.	这地方的机器在发出噪音。别管机器。
+PRED_TYGER2.NewGenric/NewGenric_Lightning_first_01	PRED_TYGER2/NewGenric	TYGER守卫3	Listen up. The machines in the location are active.	听着。这地方的机器还在运转。
+PRED_TYGER2.NewGenric/NewGenric_Lightning_first_02	PRED_TYGER2/NewGenric	TYGER守卫3	The electrical generators are active. Do not lose focus on the designated target.	发电机还在运转。盯紧指定目标，别分心。
+PRED_TYGER2.NewGenric/NewGenric_Lightning_Second_01	PRED_TYGER2/NewGenric	TYGER守卫3	Continue to ignore the machines. Stay focused on the target.	继续，别管机器。盯紧目标。
+PRED_TYGER2.NewGenric/NewGenric_Lightning_Second_02	PRED_TYGER2/NewGenric	TYGER守卫3	The machine nearly got me again.	我又差点让那机器给骗了。
+PRED_TYGER2.NewGenric/NewGenric_Smoke_activate_01	PRED_TYGER2/NewGenric	TYGER守卫3	What the... Smoke...	怎么……烟……
+PRED_TYGER2.NewGenric/NewGenric_Smoke_activate_02	PRED_TYGER2/NewGenric	TYGER守卫3	Smoke.	烟。
+PRED_TYGER2.NewGenric/NewGenric_Smoke_activate_03	PRED_TYGER2/NewGenric	TYGER守卫3	What the hell?!	搞什么？！
+PRED_TYGER2.NewGenric/NewGenric_Smoke_escape_01	PRED_TYGER2/NewGenric	TYGER守卫3	Target has vanished. Repeat. I have lost the target.	目标消失了。重复。我跟丢目标了。
+PRED_TYGER2.NewGenric/NewGenric_Smoke_escape_02	PRED_TYGER2/NewGenric	TYGER守卫3	Target has deployed smoke to escape. Target is now moving.	目标放烟逃跑了。目标正在移动。
+PRED_TYGER2.NewGenric/NewGenric_Smoke_react_01	PRED_TYGER2/NewGenric	TYGER守卫3	Target has deployed smoke.	目标放烟了。
+PRED_TYGER2.NewGenric/NewGenric_Smoke_react_02	PRED_TYGER2/NewGenric	TYGER守卫3	Target is using smoke.	目标在放烟。
+PRED_TYGER2.NewGenric/NewGenric_Smoke_react_04	PRED_TYGER2/NewGenric	TYGER守卫3	Target has deployed smoke. Attempting to relocate target.	目标放烟了。正在设法重新找到目标。

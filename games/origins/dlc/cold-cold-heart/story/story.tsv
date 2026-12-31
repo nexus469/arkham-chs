@@ -1,0 +1,885 @@
+id	scene	speaker	en	zh
+EPDLC2CASH_AB0_0048_CIN_001	EPDLC2CASH_AB0/0048_CIN	企鹅人混混4	Hold it right there!	站住别动！
+EPDLC2CASH_AB0_0048_CIN_002	EPDLC2CASH_AB0/0048_CIN	企鹅人混混5	Yes! Got'em!	好！抓住他们了！
+EPDLC2CASH_AB0_0060_CIN_001	EPDLC2CASH_AB0/0060_CIN	企鹅人混混5	The butler's gone crazy!	那个管家疯了！
+EPDLC2CASH_AB0_0060_CIN_002	EPDLC2CASH_AB0/0060_CIN	阿尔弗雷德	Are you cowards afraid of an old man!?	你们这帮懦夫，连个老头都怕！？
+EPDLC2CASH_AB0_0060_CIN_003	EPDLC2CASH_AB0/0060_CIN	企鹅人混混1	Just take it easy!	别激动嘛！
+EPDLC2CASH_AB0_0060_CIN_004	EPDLC2CASH_AB0/0060_CIN	企鹅人混混4	I hope that vase wasn't worth somethin'.	但愿那个花瓶不值钱。
+EPDLC2CASH_AB0_0069_CIN_001	EPDLC2CASH_AB0/0069_CIN	阿尔弗雷德	Sir. A hand if you would?	先生。您能搭把手吗？
+EPDLC2CASH_AB0_0070_SCO_001	EPDLC2CASH_AB0/0070_SCO	蝙蝠侠	Are you okay?	你没事吧？
+EPDLC2CASH_AB0_0070_SCO_002	EPDLC2CASH_AB0/0070_SCO	阿尔弗雷德	I've been through worse.	我经历过更糟的。
+EPDLC2CASH_AB0_0070_SCO_003	EPDLC2CASH_AB0/0070_SCO	阿尔弗雷德	These are Penguin's men. What do they want with Ferris?	这些是企鹅人的手下。他们找费里斯干什么？
+EPDLC2CASH_AB0_0070_SCO_004	EPDLC2CASH_AB0/0070_SCO	蝙蝠侠	I'm not sure. They're being led by someone in a mechanized suit.	我不确定。带领他们的是一个穿机械服的人。
+EPDLC2CASH_AB0_0070_SCO_005	EPDLC2CASH_AB0/0070_SCO	蝙蝠侠	I need to find Ferris before they do.	我得赶在他们之前找到费里斯。
+EPDLC2CASH_AB0_0070_SCO_006	EPDLC2CASH_AB0/0070_SCO	阿尔弗雷德	Well, you're no use to us dressed like that. You need to put on your other suit.	您穿成这样，可帮不上我们什么忙。您得换上您的另一身衣服。
+EPDLC2CASH_AB0_0080_CIN_001	EPDLC2CASH_AB0/0080_CIN	阿尔弗雷德	The closest entrance to the Batcave is in the study.	最近的蝙蝠洞入口在书房里。
+EPDLC2CASH_AB0_0094_CIN_001	EPDLC2CASH_AB0/0094_CIN	阿尔弗雷德	With these guests about, perhaps you should look for that… item in the wine cellar.	有这些客人在，也许您该去酒窖里找找那……样东西。
+EPDLC2CASH_AB0_0094_CIN_002	EPDLC2CASH_AB0/0094_CIN	蝙蝠侠	Right.	也对。
+EPDLC2CASH_AB0_0094_CIN_003	EPDLC2CASH_AB0/0094_CIN	维琪·维尔	Bruce? Bruce, do you have a minute?	布鲁斯？布鲁斯，你有空吗？
+EPDLC2CASH_AB0_0096_IWC_001	EPDLC2CASH_AB0/0096_IWC	市民1	There's Bruce. He'll help us!	布鲁斯在那里。他会帮我们的！
+EPDLC2CASH_AB0_0096_IWC_002	EPDLC2CASH_AB0/0096_IWC	市民2	What's he going to do? Pay them to go away?	他能干什么？给他们钱，叫他们走开？
+EPDLC2CASH_AB0_0096_IWC_003	EPDLC2CASH_AB0/0096_IWC	市民3	We just hide here and keep quiet. We'll be fine.	咱们就躲在这里，别出声。咱们会没事的。
+EPDLC2CASH_AB0_0096_IWC_004	EPDLC2CASH_AB0/0096_IWC	市民1	How are we going to get out of here?	咱们怎么从这里出去？
+EPDLC2CASH_AB0_0096_IWC_005	EPDLC2CASH_AB0/0096_IWC	市民1	Where are the police!? Has someone called 9-1-1?	警察在哪！？有人打911了吗？
+EPDLC2CASH_AB0_0096_IWC_006	EPDLC2CASH_AB0/0096_IWC	市民2	These men are here to rob Bruce. They should just let us go!	这些人是来抢劫布鲁斯的。他们应该放我们走！
+EPDLC2CASH_AB0_0096_IWC_007	EPDLC2CASH_AB0/0096_IWC	市民2	Everyone be quiet! We don't want to attract attention.	大家都安静！咱们可不想引起注意。
+EPDLC2CASH_AB0_0096_IWC_008	EPDLC2CASH_AB0/0096_IWC	市民3	Ferris should just surrender. He's putting us all in danger.	费里斯就应该投降。他把我们大家都置于危险之中了。
+EPDLC2CASH_AB0_0098_SCO_001	EPDLC2CASH_AB0/0098_SCO	维琪·维尔	Someone said an iceberg just appeared - exploded - in the ballroom. I need details. What happened? Who do you think -	有人说，宴会厅里突然冒出来一座冰山，还炸开了。我需要细节。出什么事了？你觉得是谁——
+EPDLC2CASH_AB0_0098_SCO_002	EPDLC2CASH_AB0/0098_SCO	蝙蝠侠	Where's Ferris?	费里斯在哪？
+EPDLC2CASH_AB0_0098_SCO_003	EPDLC2CASH_AB0/0098_SCO	维琪·维尔	He never made it to the interview.	他根本没来参加采访。
+EPDLC2CASH_AB0_0098_SCO_005	EPDLC2CASH_AB0/0098_SCO	维琪·维尔	Wait. You're not going out there alone, are you?	等等。你不会是打算一个人出去吧？
+EPDLC2CASH_AB0_0098_SCO_006	EPDLC2CASH_AB0/0098_SCO	蝙蝠侠	Stay with Alfred. He'll keep you safe.	你跟着阿尔弗雷德。他会保护你的。
+EPDLC2CASH_AB0_0100_IWC_001	EPDLC2CASH_AB0/0100_IWC	维琪·维尔	Bruce - these are dangerous men. Let's just wait for the police.	布鲁斯，这些人很危险。咱们等警察来吧。
+EPDLC2CASH_AB0_0106_SCO_001	EPDLC2CASH_AB0/0106_SCO	阿尔弗雷德	Be careful passing through the library, Sir. Penguin's men have infiltrated the entire manor.	穿过图书室的时候小心点，先生。企鹅人的手下已经潜入了整座庄园。
+EPDLC2CASH_AB0_0106_SCO_002	EPDLC2CASH_AB0/0106_SCO	蝙蝠侠	You keep out of harms way. No more heroics.	你离危险远点。别再逞英雄了。
+EPDLC2CASH_AB0_0106_SCO_003	EPDLC2CASH_AB0/0106_SCO	阿尔弗雷德	These animals don't frighten me.	这些畜生吓不倒我。
+EPDLC2CASH_AB0_0106_SCO_004	EPDLC2CASH_AB0/0106_SCO	蝙蝠侠	Alfred…	阿尔弗雷德……
+EPDLC2CASH_AB0_0106_SCO_005	EPDLC2CASH_AB0/0106_SCO	阿尔弗雷德	You'd better get to the wine cellar before I have to take on Penguin's entire gang myself.	您最好赶快去酒窖，不然我就得亲自去对付企鹅人的整个帮派了。
+EPDLC2CASH_AB0_0106p_IWC_001	EPDLC2CASH_AB0/0106p_IWC	阿尔弗雷德	There's no time for dilly-dallying, Master Bruce. Get to the wine cellar - it's through the library.	没有时间磨蹭了，布鲁斯少爷。快去酒窖，穿过图书室就是。
+EPDLC2CASH_AB0_0106p_IWC_002	EPDLC2CASH_AB0/0106p_IWC	阿尔弗雷德	I have the situation well in hand, Master Bruce.	局面完全在我掌控之中，布鲁斯少爷。
+EPDLC2CASH_AB0_0108_CIN_001	EPDLC2CASH_AB0/0108_CIN	企鹅人混混2	Oh, man. Look at all this stuff! I'm gonna be rich!	哦，天哪。看看这么多东西！我要发财了！
+EPDLC2CASH_AB0_0117_IWC_001	EPDLC2CASH_AB0/0117_IWC	企鹅人混混1	Don't forget - I called dibs on those pearls. I'm taken'em before we torch this place.	别忘了，那些珍珠我先占了。咱们放火烧这里之前，我要拿走。
+EPDLC2CASH_AB0_0117_IWC_002	EPDLC2CASH_AB0/0117_IWC	企鹅人混混2	Gotta say, that planet thing up there's pretty damn cool.	我得说，上面那个行星什么的，真他妈酷。
+EPDLC2CASH_AB0_0117_IWC_003	EPDLC2CASH_AB0/0117_IWC	企鹅人混混3	I ain't found a damn thing in here but more books. Anyone see our boy Ferris?	我在这里头除了书，什么都没找到。有谁看见咱们那位费里斯了吗？
+EPDLC2CASH_AB0_0117_IWC_004	EPDLC2CASH_AB0/0117_IWC	企鹅人混混4	Who's got time to read this much? Seriously.	谁有工夫读这么多书啊？说真的。
+EPDLC2CASH_AB0_0117_IWC_005	EPDLC2CASH_AB0/0117_IWC	企鹅人混混5	Oh, Ferris! Come on out, pookie!	哦，费里斯！快出来吧，小宝贝！
+EPDLC2CASH_AB0_0120_IWC_001	EPDLC2CASH_AB0/0120_IWC	企鹅人混混1	Hell if I know. Just smash the barrel. Penguin wants it all smashed.	我怎么知道。砸了那桶就是了。企鹅人要把它们全砸了。
+EPDLC2CASH_AB0_0120_IWC_002	EPDLC2CASH_AB0/0120_IWC	企鹅人混混4	Why's Penguin so eager to bust up the Wayne mansion?	企鹅人为什么那么急着要砸韦恩庄园？
+EPDLC2CASH_AB0_0120_IWC_003	EPDLC2CASH_AB0/0120_IWC	企鹅人混混2	The Waynes ruined the Cobblepots back in the day. Or so he says.	当年，韦恩家毁了科波特家。至少他是这么说的。
+EPDLC2CASH_AB0_0120_IWC_004	EPDLC2CASH_AB0/0120_IWC	企鹅人混混1	Makes sense. You don't get to the top without steppin' on a few heads, know what I mean?	有道理。不踩着几个人的脑袋，你可爬不到顶上，懂我的意思吧？
+EPDLC2CASH_AB0_0120_IWC_005	EPDLC2CASH_AB0/0120_IWC	企鹅人混混5	Ain't nothin' back there 'cept more wine. Bord-ee-ux? That expensive?	那后头除了酒，什么都没有。波-耳-朵？那个贵吗？
+EPDLC2CASH_AB0_0120_IWC_006	EPDLC2CASH_AB0/0120_IWC	企鹅人混混1	It's not bord-ee-ux. It's bordukes.	不是波耳朵。是波杜克。
+EPDLC2CASH_AB0_0120_IWC_007	EPDLC2CASH_AB0/0120_IWC	企鹅人混混5	Oh. Sorry. Bordukes. Yeah! Is that expensive or what?	哦。对不起。波杜克。对！那个到底贵不贵？
+EPDLC2CASH_AB0_0120_IWC_008	EPDLC2CASH_AB0/0120_IWC	企鹅人混混1	We're inside Wayne Manor, doofus. It's all expensive.	咱们在韦恩庄园里，傻瓜。什么都贵。
+EPDLC2CASH_AB0_0130_IWC_001	EPDLC2CASH_AB0/0130_IWC	企鹅人混混3	So, why's Penguin got us workin' with this Mister Freeze?	那，企鹅人为什么叫咱们跟这个急冻人合作？
+EPDLC2CASH_AB0_0130_IWC_002	EPDLC2CASH_AB0/0130_IWC	企鹅人混混2	Why do you think? Did you see that ice ray?	你觉得呢？你看见那个冰冻射线没有？
+EPDLC2CASH_AB0_0130_IWC_003	EPDLC2CASH_AB0/0130_IWC	企鹅人混混5	You mean, Freeze forced him?	你是说，是急冻人逼他的？
+EPDLC2CASH_AB0_0130_IWC_004	EPDLC2CASH_AB0/0130_IWC	企鹅人混混2	Hell no. We help Freeze get Boyle, and he gets us more of those ice ray things.	当然不是。咱们帮急冻人抓博伊尔，他就再给咱们弄些冰冻射线的玩意。
+EPDLC2CASH_AB0_0130_IWC_005	EPDLC2CASH_AB0/0130_IWC	企鹅人混混3	Ah. I hope I get one.	啊。但愿我能分到一把。
+EPDLC2CASH_AB0_0130_IWC_006	EPDLC2CASH_AB0/0130_IWC	企鹅人混混5	You? You'd probably just freeze yourself with it.	你？你大概只会拿它把自己冻住。
+EPDLC2CASH_AB0_0130_IWC_007	EPDLC2CASH_AB0/0130_IWC	企鹅人混混3	I'll freeze your damn trap shut.	我要把你他妈的嘴给冻上。
+EPDLC2CASH_AB0_0130_IWC_008	EPDLC2CASH_AB0/0130_IWC	企鹅人混混5	Ooh. That might hurt if it came from a guy who didn't live in his mother's basement.	哎哟。要是说这话的人不住在他妈妈的地下室，说不定会伤人。
+EPDLC2CASH_AB0_0130_IWC_009	EPDLC2CASH_AB0/0130_IWC	企鹅人混混3	Hey - I rent that room from her.	嘿，那个房间是我跟她租的。
+EPDLC2CASH_AB0_0135_RAD_001	EPDLC2CASH_AB0/0135_RAD	阿尔弗雷德	Sir, if you'd come out of that cave more than once a week, you'd know that the Batcave entrance is in the wine cellar's tasting room. Look for the statue.	先生，您要是肯多从那个洞里出来几次，别一个礼拜才出来一回，就会知道，蝙蝠洞的入口在酒窖的品酒室里。去找那座雕像。
+EPDLC2CASH_AB0_0146_RAD_001	EPDLC2CASH_AB0/0146_RAD	蝙蝠侠	I need to activate that statue to enter the Batcave.	我得启动那座雕像，才能进蝙蝠洞。
+EPDLC2CASH_AB0_0150_RAD_002	EPDLC2CASH_AB0/0150_RAD	阿尔弗雷德	Watch yourself in that tunnel, Sir. It's still suffering from the damage our… visitor did on Christmas Eve.	在那条隧道里要当心，先生。我们那位……访客，在平安夜造成的破坏，还没修好呢。
+EPDLC2CASH_AB0_0160_RAD_001	EPDLC2CASH_AB0/0160_RAD	阿尔弗雷德	Master Bruce, I caught a glimpse of your mechanized-man. These hooligans are calling him Mister Freeze. You might consider donning your Extreme Environment suit.	布鲁斯少爷，我瞥见您那位机械人了。那帮流氓叫他急冻人。您不妨考虑穿上您的极端环境战衣。
+EPDLC2CASH_AB0_0160_RAD_002	EPDLC2CASH_AB0/0160_RAD	蝙蝠侠	The XE Suit? It's not ready for deployment.	XE战衣？它还没准备好投入使用。
+EPDLC2CASH_AB0_0160_RAD_003	EPDLC2CASH_AB0/0160_RAD	阿尔弗雷德	Oh dear - I hear helicopters. More Penguin brutes. Do hurry!	哦，天哪，我听见直升机了。又是企鹅人的打手。您快点！
+EPDLC2CASH_AB0_0182d_RAD_001	EPDLC2CASH_AB0/0182d_RAD	阿尔弗雷德	If you're having trouble finding your suit it's probably because I put it back in storage by the computer where it belongs.	您要是找不到您的战衣，大概是因为，我把它收回电脑旁边的储藏柜里了，那才是它该待的地方。
+EPDLC2CASH_AB1_0182m_RAD_001	EPDLC2CASH_AB1/0182m_RAD	阿尔弗雷德	Sir, before you ask - the formula we used for your glue grenades was unstable. What was left after Christmas Eve has degraded into dust.	先生，在您问之前，我先说一句：我们以前用来做粘胶弹的配方不稳定。平安夜以后剩下的那些，已经变成灰了。
+EPDLC2CASH_AB1_0200_RAD_000	EPDLC2CASH_AB1/0200_RAD	蝙蝠侠	Alfred. What happened to the power?	阿尔弗雷德。停电是怎么回事？
+EPDLC2CASH_AB1_0200_RAD_001	EPDLC2CASH_AB1/0200_RAD	阿尔弗雷德	Sir. You must hurry. They are setting the manor ablaze! I've managed to get most of the guests into the east and south wings, but -	先生。您得赶快。他们在放火烧庄园！我已经设法把大部分客人带到了东翼和南翼，但是——
+EPDLC2CASH_AB1_0200_RAD_002	EPDLC2CASH_AB1/0200_RAD	企鹅人混混4	Hey! It's the butler!	嘿！是那个管家！
+EPDLC2CASH_AB1_0200_RAD_003	EPDLC2CASH_AB1/0200_RAD	蝙蝠侠	Alfred? Alfred!	阿尔弗雷德？阿尔弗雷德！
+EPDLC2CASH_AB1_0210_IWC_001	EPDLC2CASH_AB1/0210_IWC	企鹅人混混2	It must a'bin more than one guy.	肯定不止一个人。
+EPDLC2CASH_AB1_0210_IWC_002	EPDLC2CASH_AB1/0210_IWC	企鹅人混混4	Yeah, but who? No way the cops are here. They're busy fightin' off protesters in North Gotham.	是啊，可会是谁呢？警察绝对不会在这里。他们正忙着在北哥谭对付抗议者呢。
+EPDLC2CASH_AB1_0210_IWC_003	EPDLC2CASH_AB1/0210_IWC	企鹅人混混5	Listen - whoever they were, they're still here somewhere.	听着，不管他们是谁，他们还在这里的什么地方。
+EPDLC2CASH_AB1_0210_IWC_004	EPDLC2CASH_AB1/0210_IWC	企鹅人混混3	Yeah, right. Let's finish torchin' this place and get out a'here.	得了吧。咱们赶快把这地方烧完，离开这里。
+EPDLC2CASH_AB1_0235_IWC_001	EPDLC2CASH_AB1/0235_IWC	企鹅人混混3	You're lyin', old man.	你在撒谎，老头。
+EPDLC2CASH_AB1_0235_IWC_002	EPDLC2CASH_AB1/0235_IWC	阿尔弗雷德	That book was over twelve hundred years old.	那本书有一千两百多年历史了。
+EPDLC2CASH_AB1_0235_IWC_003	EPDLC2CASH_AB1/0235_IWC	企鹅人混混4	So what? Who wants some old book?	那又怎样？谁要什么旧书啊？
+EPDLC2CASH_AB1_0235_IWC_004	EPDLC2CASH_AB1/0235_IWC	阿尔弗雷德	Bah. Keep your silly jade statue then, and I'm sure your employer will enjoy the hundreds of dollars it will garner on the black market.	呸。那你们就留着那座可笑的玉雕吧，我敢肯定，你们的雇主会很喜欢它在黑市上卖得的几百块钱。
+EPDLC2CASH_AB1_0235_IWC_005	EPDLC2CASH_AB1/0235_IWC	企鹅人混混3	Hey. Old timer. I only need a few hundred to put new rims on my ride.	嘿。老头。我只需要几百块，就能给我的车换上新轮圈。
+EPDLC2CASH_AB1_0235_IWC_006	EPDLC2CASH_AB1/0235_IWC	阿尔弗雷德	Oh, dear Lord. You've burnt several hundred thousand dollars worth of books from 11th century China. But by all means, be sure to get your new rims.	哦，天哪。你们烧掉的是十一世纪的中国古书，价值几十万美元。不过，请便，务必去把你们的新轮圈买好。
+EPDLC2CASH_AB1_0235_IWC_007	EPDLC2CASH_AB1/0235_IWC	企鹅人混混4	You… you think he's right about these books?	你……你觉得，关于这些书，他说得对吗？
+EPDLC2CASH_AB1_0235_IWC_008	EPDLC2CASH_AB1/0235_IWC	企鹅人混混3	Hell no. Look at how old they are. They're practically fallin' apart.	当然不对。你看它们多旧。都快散架了。
+EPDLC2CASH_AB1_0235_IWC_009	EPDLC2CASH_AB1/0235_IWC	企鹅人混混4	Good point.	有道理。
+EPDLC2CASH_AB1_0235_IWC_010	EPDLC2CASH_AB1/0235_IWC	企鹅人混混3	Thinks he can trick us out a'fencin' this statue. Bet'cha it's worth a thousand.	他以为能骗得我们不把这座雕像拿去销赃。我赌它值一千块。
+EPDLC2CASH_AB1_0235_IWC_011	EPDLC2CASH_AB1/0235_IWC	企鹅人混混4	Let's just finish this job and get out a'here before the roof comes down.	咱们赶快把这活干完，趁屋顶还没塌，离开这里。
+EPDLC2CASH_AB1_0236_IWC_001	EPDLC2CASH_AB1/0236_IWC	维琪·维尔	What turned your boss' skin blue?	是什么把你们老大的皮肤变蓝的？
+EPDLC2CASH_AB1_0236_IWC_002	EPDLC2CASH_AB1/0236_IWC	企鹅人混混3	Freeze? He ain't our boss. You wanna talk to the Penguin.	急冻人？他不是我们老大。你想找的是企鹅人。
+EPDLC2CASH_AB1_0236_IWC_003	EPDLC2CASH_AB1/0236_IWC	企鹅人混混1	Hey. Motor-mouth. Keep yer yap shut about the boss.	嘿。大嘴巴。老大的事，你给我闭上嘴。
+EPDLC2CASH_AB1_0236_IWC_004	EPDLC2CASH_AB1/0236_IWC	企鹅人混混3	Wha-? Oh, right.	什——？哦，对。
+EPDLC2CASH_AB1_0236_IWC_005	EPDLC2CASH_AB1/0236_IWC	企鹅人混混1	And it's Mister Freeze. I wouldn't piss him off if I was you.	还有，要叫他急冻人先生。我要是你，就不会惹他生气。
+EPDLC2CASH_AB1_0236_IWC_006	EPDLC2CASH_AB1/0236_IWC	维琪·维尔	You seriously call him Mister?	你们真的管他叫“先生”？
+EPDLC2CASH_AB1_0236_IWC_007	EPDLC2CASH_AB1/0236_IWC	企鹅人混混3	You ain't met this guy, have you?	你没见过这家伙吧？
+EPDLC2CASH_AB1_0236_IWC_008	EPDLC2CASH_AB1/0236_IWC	维琪·维尔	Is he going to kill Ferris?	他会杀费里斯吗？
+EPDLC2CASH_AB1_0236_IWC_009	EPDLC2CASH_AB1/0236_IWC	企鹅人混混3	Probably. You seen his eyes? He don't look like a happy fella if you know what I mean.	大概吧。你看见他那双眼睛了吗？他看着可不像个快乐的人，懂我的意思吧。
+EPDLC2CASH_AB1_0236_IWC_010	EPDLC2CASH_AB1/0236_IWC	企鹅人混混1	Would you stop hittin' on our hostage? She's usin' you for information.	你能不能别再跟咱们的人质搭讪了？她是在利用你打听消息。
+EPDLC2CASH_AB1_0236_IWC_011	EPDLC2CASH_AB1/0236_IWC	企鹅人混混3	Yeah, I know, but… it's Vicki Vale, man!	是啊，我知道，可是……这可是维琪·维尔啊，老兄！
+EPDLC2CASH_AB1_0237_IWC_001	EPDLC2CASH_AB1/0237_IWC	企鹅人混混4	How we gettin' out a'here?	咱们怎么从这里出去？
+EPDLC2CASH_AB1_0237_IWC_002	EPDLC2CASH_AB1/0237_IWC	企鹅人混混3	I ain't the genius that started lightin' fires while we didn't have a way out.	我可不是那个天才，还没找到出路就到处放火。
+EPDLC2CASH_AB1_0237_IWC_003	EPDLC2CASH_AB1/0237_IWC	企鹅人混混4	I ain't the one that shot the damn shield down.	我也不是那个把盾徽打下来的人。
+EPDLC2CASH_AB1_0237_IWC_004	EPDLC2CASH_AB1/0237_IWC	企鹅人混混3	Just keep lookin'. Hey. Old mansions always got secret passages! Don't they?	接着找吧。嘿。老房子总有秘密通道的！不是吗？
+EPDLC2CASH_AB1_0238p_CIN_001	EPDLC2CASH_AB1/0238p_CIN	阿尔弗雷德	Please! The crest is blocking the way out! You have to move it so we can escape!	求求您！家徽挡住了出去的路！您得把它移开，我们才能逃出去！
+EPDLC2CASH_AB1_0238r_CIN_001	EPDLC2CASH_AB1/0238r_CIN	蝙蝠侠	This way.	这边走。
+EPDLC2CASH_AB1_0238x_CIN_001	EPDLC2CASH_AB1/0238x_CIN	维琪·维尔	That was amazing! You just picked those goons apart!	太厉害了！你三下两下就把那帮打手收拾掉了！
+EPDLC2CASH_AB1_0238x_CIN_003	EPDLC2CASH_AB1/0238x_CIN	司仪	Shh! Quiet! They've got Ferris Boyle in the next room! I - I think they're going to kill him!	嘘！安静！他们抓了费里斯·博伊尔，就在隔壁房间！我——我想，他们要杀了他！
+EPDLC2CASH_AB1_0238y_IWC_001	EPDLC2CASH_AB1/0238y_IWC	阿尔弗雷德	Thank you for the rescue, er - Batman, but I believe the young miss said that Mister Boyle needs your help.	谢谢您来救我们，呃，蝙蝠侠，不过，我想那位年轻的小姐说了，博伊尔先生需要您帮忙。
+EPDLC2CASH_AB1_0238y_IWC_002	EPDLC2CASH_AB1/0238y_IWC	维琪·维尔	So, are you here to stop this Mr. Freeze? Save Ferris Boyle?	那么，你是来阻止那个急冻人的吗？来救费里斯·博伊尔？
+EPDLC2CASH_AB1_0238y_IWC_003	EPDLC2CASH_AB1/0238y_IWC	司仪	What could these men possibly want from Ferris? He's such a sweet guy!	这些人能找费里斯干什么呢？他是个多好的人啊！
+EPDLC2CASH_AB1_0238y_IWC_004	EPDLC2CASH_AB1/0238y_IWC	阿尔弗雷德	The Batman. Inside Wayne Manor! If only Master Bruce wasn't locked up in his panic room.	蝙蝠侠。就在韦恩庄园里！要是布鲁斯少爷没有把自己锁在安全室里就好了。
+EPDLC2CASH_AB1_0239_SCO_001	EPDLC2CASH_AB1/0239_SCO	蝙蝠侠	Sir. Are you alright?	先生。你没事吧？
+EPDLC2CASH_AB1_0239_SCO_002	EPDLC2CASH_AB1/0239_SCO	阿尔弗雷德	Thanks to you. The hero of Christmas Eve come to rescue us from the -	多亏了您。平安夜的英雄，来救我们脱离——
+EPDLC2CASH_AB1_0239_SCO_003	EPDLC2CASH_AB1/0239_SCO	蝙蝠侠	Can I trust you'll get these people to safety?	我能相信你，把这些人带到安全的地方吗？
+EPDLC2CASH_AB1_0239_SCO_004	EPDLC2CASH_AB1/0239_SCO	阿尔弗雷德	Er - of course - now that you've dealt with most of these hooligans.	呃，当然，既然您已经把大部分流氓都对付掉了。
+EPDLC2CASH_AB1_0239_SCO_005	EPDLC2CASH_AB1/0239_SCO	蝙蝠侠	You should restore power to your sprinkler system to deal with these fires.	你应该恢复你们的喷淋系统供电，来对付这些火。
+EPDLC2CASH_AB1_0239_SCO_006	EPDLC2CASH_AB1/0239_SCO	阿尔弗雷德	Not to worry. I won't allow Wayne Manor to burn to the ground.	不用担心。我不会让韦恩庄园烧成平地的。
+EPDLC2CASH_AB1_0240_SCO_001	EPDLC2CASH_AB1/0240_SCO	阿尔弗雷德	The Waynes are in your debt.	韦恩家欠您一个人情。
+EPDLC2CASH_AB1_0241_SCO_001	EPDLC2CASH_AB1/0241_SCO	维琪·维尔	You know, you should really do an exclusive with me. The people want to know what you're all about.	你知道吗，你真应该接受我的独家采访。大家想知道，你到底是怎么回事。
+EPDLC2CASH_AB1_0241_SCO_002	EPDLC2CASH_AB1/0241_SCO	蝙蝠侠	I've got more important things to do.	我有更重要的事要做。
+EPDLC2CASH_AB1_0241_SCO_003	EPDLC2CASH_AB1/0241_SCO	维琪·维尔	This is important. You've become a hot issue for this city. You need to state for the record what you're trying to accomplish.	这很重要。你已经成了这座城市的热门话题。你得公开说清楚，你到底想做成什么。
+EPDLC2CASH_AB1_0241_SCO_004	EPDLC2CASH_AB1/0241_SCO	蝙蝠侠	My actions state that loud and clear.	我的行动已经说得一清二楚了。
+EPDLC2CASH_AB1_0242_SCO_001	EPDLC2CASH_AB1/0242_SCO	维琪·维尔	Think about that exclusive. You need to manage that image before someone else decides to manage it for you.	考虑一下那个独家采访吧。你得管好自己的形象，不然别人就会来替你管。
+EPDLC2CASH_AB1_0244_SCO_001	EPDLC2CASH_AB1/0244_SCO	市民2	You've got a new supporter in me. Thanks again.	你多了一个支持者，就是我。再次谢谢你。
+EPDLC2CASH_AB1_0244_SCO_002	EPDLC2CASH_AB1/0244_SCO	市民2	What is happening to this damn city!?	这座该死的城市到底怎么了！？
+EPDLC2CASH_AB1_0247_SCO_001	EPDLC2CASH_AB1/0247_SCO	司仪	Are you here to stop these maniacs?	你是来阻止这帮疯子的吗？
+EPDLC2CASH_AB1_0250_IWC_001	EPDLC2CASH_AB1/0250_IWC	企鹅人混混4	We've got Boyle. Come in.	我们抓到博伊尔了。请回答。
+EPDLC2CASH_AB1_0250_IWC_002	EPDLC2CASH_AB1/0250_IWC	费里斯·博伊尔	Don't do this.	别这样。
+EPDLC2CASH_AB1_0250_IWC_005	EPDLC2CASH_AB1/0250_IWC	企鹅人混混4	Mister Freeze is on the way.	急冻人正在来的路上。
+EPDLC2CASH_AB1_0250_IWC_006	EPDLC2CASH_AB1/0250_IWC	费里斯·博伊尔	Who.. who did you say?	谁……你说是谁？
+EPDLC2CASH_AB1_0252_IWC_001	EPDLC2CASH_AB1/0252_IWC	企鹅人混混2	Keep struggling, Boyle.	你接着挣扎啊，博伊尔。
+EPDLC2CASH_AB1_0252_IWC_002	EPDLC2CASH_AB1/0252_IWC	企鹅人混混3	Yeah, you wanna get shot?	对，你想挨枪子吗？
+EPDLC2CASH_AB1_0270_CIN_001	EPDLC2CASH_AB1/0270_CIN	费里斯·博伊尔	I - I heard about you.	我——我听说过你。
+EPDLC2CASH_AB1_0280_SCO_002	EPDLC2CASH_AB1/0280_SCO	蝙蝠侠	We need to get you out of here.	我们得把你从这里带出去。
+EPDLC2CASH_AB1_0285_CIN_001	EPDLC2CASH_AB1/0285_CIN	急冻人	I have no quarrel with you.	我跟你没有过节。
+EPDLC2CASH_AB1_0285_CIN_002	EPDLC2CASH_AB1/0285_CIN	蝙蝠侠	Then you crashed the wrong party.	那你就闯错派对了。
+EPDLC2CASH_AB1_0290_CIN_000	EPDLC2CASH_AB1/0290_CIN	费里斯·博伊尔	Fries?	弗莱斯？
+EPDLC2CASH_AB1_0290_CIN_001	EPDLC2CASH_AB1/0290_CIN	费里斯·博伊尔	What do you want with me!?	你想拿我干什么！？
+EPDLC2CASH_AB1_0290_CIN_003	EPDLC2CASH_AB1/0290_CIN	急冻人	I just require a moment of your time.	我只需要占用你一点时间。
+EPDLC2CASH_AB1_0290_CIN_005	EPDLC2CASH_AB1/0290_CIN	费里斯·博伊尔	Let me go! Help! Help me!	放开我！救命！救救我！
+EPDLC2CASH_AB1_0310_IWC_001	EPDLC2CASH_AB1/0310_IWC	企鹅人混混4	How the hell'd the Bat get here so fast?	那只蝙蝠他妈的是怎么这么快就赶到这里的？
+EPDLC2CASH_AB1_0310_IWC_002	EPDLC2CASH_AB1/0310_IWC	企鹅人混混1	Don't matter now. We bagged Boyle, trashed the place, and our frozen friend made his escape. That's mission accomplished in my book.	现在无所谓了。咱们抓到了博伊尔，把这地方砸了，咱们那位冰冻朋友也跑了。在我看来，这就叫任务完成。
+EPDLC2CASH_AB1_0310_IWC_003	EPDLC2CASH_AB1/0310_IWC	企鹅人混混5	Mine too. Time to count up our loot and bug out.	我也这么看。该数数咱们的战利品，然后走人了。
+EPDLC2CASH_AB1_0312_IWC_001	EPDLC2CASH_AB1/0312_IWC	企鹅人混混1	This is quite the haul. Gonna be eatin' well this month, boys.	收获真不小啊。这个月能吃好的了，弟兄们。
+EPDLC2CASH_AB1_0312_IWC_002	EPDLC2CASH_AB1/0312_IWC	企鹅人混混4	When's our ride comin'?	接咱们的什么时候来？
+EPDLC2CASH_AB1_0312_IWC_003	EPDLC2CASH_AB1/0312_IWC	企鹅人混混5	Freeze didn't take a single thing. Doesn't he know how much money's just lyin' around this place?	急冻人一样东西都没拿。他难道不知道，这里到处都是钱吗？
+EPDLC2CASH_AB1_0312_IWC_004	EPDLC2CASH_AB1/0312_IWC	企鹅人混混3	Man. Score of a lifetime!	天哪。真是一辈子才有一回的大买卖！
+EPDLC2CASH_AB1_0312_IWC_005	EPDLC2CASH_AB1/0312_IWC	企鹅人混混2	All this money, all in one spot.	这么多钱，全在一个地方。
+EPDLC2CASH_AB1_0320_ITG_001	EPDLC2CASH_AB1/0320_ITG	蝙蝠侠	Where is he taking Ferris!?	他要把费里斯带到哪去！？
+EPDLC2CASH_AB1_0320_ITG_002	EPDLC2CASH_AB1/0320_ITG	企鹅人混混2	I - I don't know. I promise!	我——我不知道。我保证！
+EPDLC2CASH_AB1_0320_ITG_003	EPDLC2CASH_AB1/0320_ITG	蝙蝠侠	Do you have any idea how many of your friends I sent to the hospital on Christmas Eve?	你知道平安夜那天，我把你多少朋友送进了医院吗？
+EPDLC2CASH_AB1_0320_ITG_004	EPDLC2CASH_AB1/0320_ITG	企鹅人混混2	Look - one of Penguin's dealers. He's doling out the weapons Freeze gave us. He must know. We were supposed to meet up in South Gotham.	你看，是企鹅人的一个军火贩子。他在分发急冻人给我们的武器。他肯定知道。我们说好在南哥谭碰头的。
+EPDLC2CASH_AB1_0320_ITG_005	EPDLC2CASH_AB1/0320_ITG	蝙蝠侠	You can meet up in the emergency room instead.	你们可以改在急诊室碰头。
+EPDLC2CASH_AB2_0366_BRA_001	EPDLC2CASH_AB2/0366_BRA	警官3	8-2, Dispatch. Confirming that code 3 - looks like these Anarky fanatics are taking advantage of the lack of police presence down here.	8-2呼叫调度中心。确认代号3，看来，这帮安纳奇的狂热分子，趁这里没有警察，正在捣乱。
+EPDLC2CASH_AB2_0366_BRA_002	EPDLC2CASH_AB2/0366_BRA	GCPD调度员	Roger, 8-2. Continue to monitor. Do not engage without backup.	收到，8-2。继续监视。没有支援，不要交火。
+EPDLC2CASH_AB2_0366_BRA_003	EPDLC2CASH_AB2/0366_BRA	警官3	Heh. No chance a'that.	嘿。我们才不会去呢。
+EPDLC2CASH_AB2_0370_IWC_001	EPDLC2CASH_AB2/0370_IWC	企鹅人混混2	Everybody keep sharp - fingers on triggers. Anything moves out there, shoot it to hell.	大家都打起精神，手指放在扳机上。外头有什么东西动，就往死里开枪。
+EPDLC2CASH_AB2_0370_IWC_002	EPDLC2CASH_AB2/0370_IWC	企鹅人混混5	Let's make sure there ain't any cops hangin' around. The rest of the crew should be showin' up any minute.	咱们去看看，附近有没有警察。其他人随时都会到。
+EPDLC2CASH_AB2_0370_IWC_003	EPDLC2CASH_AB2/0370_IWC	企鹅人混混4	Ha! Rusty got'em good with that freeze ray, huh?	哈！拉斯蒂用那把冷冻射线枪，可把他们收拾惨了，是吧？
+EPDLC2CASH_AB2_0370_IWC_004	EPDLC2CASH_AB2/0370_IWC	企鹅人混混5	Cryogun.	是低温枪。
+EPDLC2CASH_AB2_0370_IWC_005	EPDLC2CASH_AB2/0370_IWC	企鹅人混混4	Freeze ray, cryogun, what do I care? I wish he'd left us one of'em.	冷冻射线枪，低温枪，我管它呢？我真希望他给咱们留一把。
+EPDLC2CASH_AB2_0370_IWC_006	EPDLC2CASH_AB2/0370_IWC	企鹅人混混5	Hey. What if the cop called for backup before Rusty froze him up?	嘿。要是那个警察在拉斯蒂把他冻住之前，就叫了支援怎么办？
+EPDLC2CASH_AB2_0370_IWC_007	EPDLC2CASH_AB2/0370_IWC	企鹅人混混2	That's why you need to shut up and keep your eyes open.	所以你才要闭上嘴，睁大眼睛。
+EPDLC2CASH_AB2_0380_KM1_001	EPDLC2CASH_AB2/0380_KM1	蝙蝠侠	The officer just chanced upon Penguin's men.	那名警官只是碰巧撞见了企鹅人的手下。
+EPDLC2CASH_AB2_0380_KM1_002	EPDLC2CASH_AB2/0380_KM1	蝙蝠侠	He wasn't equipped to deal with this cryotech.	他的装备不足以应付这种低温技术。
+EPDLC2CASH_AB2_0380_KM1_003	EPDLC2CASH_AB2/0380_KM1	蝙蝠侠	But the cryogun was leaking.	但那把低温枪在漏液。
+EPDLC2CASH_AB2_0380_KM1_004	EPDLC2CASH_AB2/0380_KM1	蝙蝠侠	If I hurry, this trail will lead me right to Penguin's men. Then I can make them tell me where this tech came from.	如果我赶快，这道痕迹会直接带我找到企鹅人的手下。然后我可以让他们告诉我，这种技术是从哪来的。
+EPDLC2CASH_AB2_0385_RAD_001	EPDLC2CASH_AB2/0385_RAD	蝙蝠侠	Alfred. Penguin's men are using cryogenic weapons to encase innocent people in ice. I'm going to need the Thermal Gloves in the XE Suit to break them free.	阿尔弗雷德。企鹅人的手下在用低温武器，把无辜的人封在冰里。我需要XE战衣里的加热手套，才能把他们救出来。
+EPDLC2CASH_AB2_0385_RAD_002	EPDLC2CASH_AB2/0385_RAD	阿尔弗雷德	I'll get to work immediately, Sir. Any idea where these weapons are coming from?	我马上就去弄，先生。知道这些武器是从哪来的吗？
+EPDLC2CASH_AB2_0385_RAD_003	EPDLC2CASH_AB2/0385_RAD	蝙蝠侠	I'll get that answer when I catch up with Penguin's dealer.	等我追上企鹅人的军火贩子，就能知道答案了。
+EPDLC2CASH_AB2_0395_IWC_001	EPDLC2CASH_AB2/0395_IWC	企鹅人混混5	Where'd Penguin get his hands on these cryoguns? This is crazy tech.	企鹅人从哪弄来他那些低温枪的？这技术真疯狂。
+EPDLC2CASH_AB2_0395_IWC_002	EPDLC2CASH_AB2/0395_IWC	企鹅人混混2	No idea. But those things are pretty cool, huh?	不知道。不过那些玩意真够“冷”酷的，是吧？
+EPDLC2CASH_AB2_0395_IWC_003	EPDLC2CASH_AB2/0395_IWC	企鹅人混混5	If this whole night is going to be filled with puns, I'm gonna shoot somebody.	要是今晚全是这种双关笑话，我就要开枪打人了。
+EPDLC2CASH_AB2_0395_IWC_004	EPDLC2CASH_AB2/0395_IWC	企鹅人混混2	Sorry. I just meant cool as in - you know - meh, forget it.	对不起。我说的酷，就是，你知道的，哎，算了。
+EPDLC2CASH_AB2_0402_IWC_001	EPDLC2CASH_AB2/0402_IWC	壮汉1	Leave it to you two morons to start a fire with an ice gun.	也就你们两个白痴，拿冰枪都能放起火来。
+EPDLC2CASH_AB2_0402_IWC_002	EPDLC2CASH_AB2/0402_IWC	企鹅人混混3	You didn't want us to leave evidence, right?	你不想让我们留下证据，对吧？
+EPDLC2CASH_AB2_0402_IWC_003	EPDLC2CASH_AB2/0402_IWC	企鹅人混混4	Yeah. We got the money, so what's the problem?	是啊。钱我们也拿到了，那还有什么问题？
+EPDLC2CASH_AB2_0402_IWC_004	EPDLC2CASH_AB2/0402_IWC	企鹅人混混1	The problem is, there's still the safe deposit boxes in there.	问题是，那里头还有保险箱呢。
+EPDLC2CASH_AB2_0402_IWC_005	EPDLC2CASH_AB2/0402_IWC	壮汉1	Just get the dough loaded up. We'll go back in once the fire's out.	先把钱装上车。等火灭了，咱们再进去。
+EPDLC2CASH_AB2_0402_IWC_006	EPDLC2CASH_AB2/0402_IWC	企鹅人混混3	Ain't you worried about the cops showin' up?	你就不担心警察来吗？
+EPDLC2CASH_AB2_0402_IWC_007	EPDLC2CASH_AB2/0402_IWC	壮汉1	They're busy in North Gotham and the rest are sealed up in Burnley. So who's gonna stop us?	他们在北哥谭忙着呢，其他的都困在伯恩利了。所以谁会来拦咱们？
+EPDLC2CASH_AB2_0402_IWC_008	EPDLC2CASH_AB2/0402_IWC	企鹅人混混3	Sounds good to me. Let's make some money!	听起来不错。咱们去赚钱吧！
+EPDLC2CASH_AB2_0404_IWC_001	EPDLC2CASH_AB2/0404_IWC	企鹅人混混4	Anyone else feel like it's colder tonight than it was on Christmas?	还有谁觉得，今晚比圣诞节还冷？
+EPDLC2CASH_AB2_0404_IWC_002	EPDLC2CASH_AB2/0404_IWC	企鹅人混混1	Guess we should all be thankin' the Joker for takin' out Black Mask's gang, huh?	我猜，咱们都该谢谢小丑，干掉了黑面具的帮派，是吧？
+EPDLC2CASH_AB2_0404_IWC_003	EPDLC2CASH_AB2/0404_IWC	企鹅人混混3	Stupid protesters. I mean, they really think a bit a'yellin' an' screamin's gonna change a damn thing in this city?	愚蠢的抗议者。我是说，他们真的以为，嚷嚷几声，就能改变这座城市的什么吗？
+EPDLC2CASH_AB2_0406_IWC_001	EPDLC2CASH_AB2/0406_IWC	企鹅人混混3	It's like any other gun, cept instead a'killin' a guy, you're gonna freeze'em solid.	跟别的枪没什么两样，只不过它不是把人打死，而是把人冻硬。
+EPDLC2CASH_AB2_0406_IWC_002	EPDLC2CASH_AB2/0406_IWC	企鹅人混混4	How does it work?	它是怎么弄的？
+EPDLC2CASH_AB2_0406_IWC_003	EPDLC2CASH_AB2/0406_IWC	企鹅人混混3	Just point and click.	瞄准，扣一下，就行了。
+EPDLC2CASH_AB2_0406_IWC_004	EPDLC2CASH_AB2/0406_IWC	企鹅人混混4	No, I mean - how does it make ice?	不是，我是说，它是怎么造出冰来的？
+EPDLC2CASH_AB2_0406_IWC_005	EPDLC2CASH_AB2/0406_IWC	企鹅人混混3	I look like a damn scientist to you?	你看我像他妈的科学家吗？
+EPDLC2CASH_AB2_0406_IWC_006	EPDLC2CASH_AB2/0406_IWC	企鹅人混混4	I dunno. I'm just askin'.	我不知道。我就问问嘛。
+EPDLC2CASH_AB2_0406_IWC_007	EPDLC2CASH_AB2/0406_IWC	企鹅人混混3	Quit askin' and just listen. Just be careful about what you shoot at, alright?	别问了，给我听着。小心你打的是什么，行吧？
+EPDLC2CASH_AB2_0406_IWC_008	EPDLC2CASH_AB2/0406_IWC	企鹅人混混4	Alright. Alright.	好吧。好吧。
+EPDLC2CASH_AB2_0410_ITG_001	EPDLC2CASH_AB2/0410_ITG	蝙蝠侠	Where's Freeze?	急冻人在哪？
+EPDLC2CASH_AB2_0410_ITG_002	EPDLC2CASH_AB2/0410_ITG	企鹅人混混3	You think I know?	你以为我知道？
+EPDLC2CASH_AB2_0410_ITG_003	EPDLC2CASH_AB2/0410_ITG	蝙蝠侠	You plan on celebrating the new year in traction?	你想吊着绷带过新年吗？
+EPDLC2CASH_AB2_0410_ITG_004	EPDLC2CASH_AB2/0410_ITG	企鹅人混混3	Okay. Okay! He made a deal with Penguin - weapons in exchange for some stiff - uh - Ferris Boyle. He's in GothCorp last I saw.	好吧。好吧！他跟企鹅人做了交易，拿武器换一个什么人，呃，费里斯·博伊尔。我最后看见他，是在哥谭集团。
+EPDLC2CASH_AB2_0410_ITG_005	EPDLC2CASH_AB2/0410_ITG	蝙蝠侠	You're lying! GothCorp doesn't make weapons.	你在撒谎！哥谭集团不制造武器。
+EPDLC2CASH_AB2_0410_ITG_006	EPDLC2CASH_AB2/0410_ITG	企鹅人混混3	What!? No! I - GothCorp! I swear! Look - I've got the entry codes.	什么！？不是！我——哥谭集团！我发誓！你看，我有入口密码。
+EPDLC2CASH_AB2_0410_ITG_007	EPDLC2CASH_AB2/0410_ITG	蝙蝠侠	I'll take those.	那些归我了。
+EPDLC2CASH_AB2_0430_IWC_001	EPDLC2CASH_AB2/0430_IWC	企鹅人混混4	You see that wall of ice?	你看见那面冰墙了吗？
+EPDLC2CASH_AB2_0430_IWC_002	EPDLC2CASH_AB2/0430_IWC	企鹅人混混1	I know. Crazy right?	我知道。很疯狂吧？
+EPDLC2CASH_AB2_0430_IWC_003	EPDLC2CASH_AB2/0430_IWC	企鹅人混混4	How'd he do it?	他是怎么弄出来的？
+EPDLC2CASH_AB2_0430_IWC_004	EPDLC2CASH_AB2/0430_IWC	企鹅人混混1	The guy's named Mister Freeze. Put it together, genius.	那家伙叫急冻人。自己想想，天才。
+EPDLC2CASH_AB2_0430_IWC_005	EPDLC2CASH_AB2/0430_IWC	企鹅人混混4	Why you always got to be like that? I ask a simple question… Sheesh. You got issues, man.	你为什么老是这样？我就问个简单的问题……天哪。你有毛病，老兄。
+EPDLC2CASH_AB2_0430_IWC_006	EPDLC2CASH_AB2/0430_IWC	企鹅人混混1	My only issue is with your mouth and all the questions it asks that it shouldn't be askin'.	我唯一的毛病，就是你这张嘴，还有它问的那些不该问的问题。
+EPDLC2CASH_AB2_0432_BRA_001	EPDLC2CASH_AB2/0432_BRA	GCPD调度员	7-3, status update.	7-3，请更新情况。
+EPDLC2CASH_AB2_0432_BRA_002	EPDLC2CASH_AB2/0432_BRA	GCPD调度员	Delta 7-3, come in.	德尔塔7-3，请回答。
+EPDLC2CASH_AB2_0432_BRA_003	EPDLC2CASH_AB2/0432_BRA	GCPD调度员	Any available unit, possible 701 at Pioneers Bridge.	任何可用单位，先锋桥可能发生701。
+EPDLC2CASH_AB2_0432_BRA_004	EPDLC2CASH_AB2/0432_BRA	GCPD调度员	Any available unit, possible 701 at Pioneers Bridge. Please respond.	任何可用单位，先锋桥可能发生701。请回应。
+EPDLC2CASH_AB2_0432_BRA_005	EPDLC2CASH_AB2/0432_BRA	警官1	Dispatch, 5-5. We've got no contact with units on the bridge.	调度中心，5-5。我们联系不上桥上的单位。
+EPDLC2CASH_AB2_0432_BRA_006	EPDLC2CASH_AB2/0432_BRA	GCPD调度员	Air three, 10-59 at Pioneers Bridge. Possible 701.	空中三号，先锋桥发生10-59。可能是701。
+EPDLC2CASH_AB2_0432_BRA_007	EPDLC2CASH_AB2/0432_BRA	警官3	Air three, en route.	空中三号，正在赶往现场。
+EPDLC2CASH_AB2_0434_IWC_001	EPDLC2CASH_AB2/0434_IWC	企鹅人混混1	How many more cops you think they'll send?	你觉得他们还会派多少警察来？
+EPDLC2CASH_AB2_0434_IWC_002	EPDLC2CASH_AB2/0434_IWC	企鹅人混混3	How many more you think they got?	你觉得他们还剩多少？
+EPDLC2CASH_AB2_0434_IWC_003	EPDLC2CASH_AB2/0434_IWC	企鹅人混混1	This is awesome. I LOVE this gun!	太棒了。我“爱”死这把枪了！
+EPDLC2CASH_AB2_0434_IWC_004	EPDLC2CASH_AB2/0434_IWC	企鹅人混混3	Just watch where you're pointin' it. You catch Lyndon in the crossfire again and I think he's gonna tear your head off.	你看清楚枪口对着哪。你要是再把林登卷进交叉火力，我看他会把你的脑袋拧下来。
+EPDLC2CASH_AB2_0434_IWC_005	EPDLC2CASH_AB2/0434_IWC	企鹅人混混1	Right. Sorry man, it's just. Damn, it's the coolest thing ever!	知道了。对不起，老兄，就是。该死，这真是有史以来最酷的东西！
+EPDLC2CASH_AB2_0436_BRA_001	EPDLC2CASH_AB2/0436_BRA	警官3	Dispatch, Air Three. You uh… there is a wall of ice on Pioneers Bridge. We've got multiple units down - encased in ice.	调度中心，空中三号。你，呃……先锋桥上有一面冰墙。我们有好几个单位倒下了，被封在冰里。
+EPDLC2CASH_AB2_0436_BRA_002	EPDLC2CASH_AB2/0436_BRA	GCPD调度员	Say again Air Three.	请再说一遍，空中三号。
+EPDLC2CASH_AB2_0436_BRA_003	EPDLC2CASH_AB2/0436_BRA	警官3	Yeah. You gotta see it. We need uh… I dunno. Somethin'.	是啊。你得亲眼看看。我们需要，呃……我也不知道。随便什么。
+EPDLC2CASH_AB2_0436_BRA_004	EPDLC2CASH_AB2/0436_BRA	GCPD调度员	Air Three, report status of 9-5 and 7-3.	空中三号，报告9-5和7-3的情况。
+EPDLC2CASH_AB2_0436_BRA_005	EPDLC2CASH_AB2/0436_BRA	警官3	Can't confirm, but there are multiple units frozen. Need EMS on scene.	不能确认，但有好几个单位被冻住了。需要急救人员到现场。
+EPDLC2CASH_AB2_0436_BRA_006	EPDLC2CASH_AB2/0436_BRA	GCPD调度员	10-4.	收到。
+EPDLC2CASH_AB3_0440_PSO_001	EPDLC2CASH_AB3/0440_PSO	哥谭集团广播	Security breach in the organics lab. Lockdown protocols in effect.	有机实验室安保遭到突破。封锁程序已启动。
+EPDLC2CASH_AB3_0441_CIN_001	EPDLC2CASH_AB3/0441_CIN	企鹅人	If this goes sideways, you come runnin'.	要是情况不对，你们就跑过来。
+EPDLC2CASH_AB3_0441_CIN_002	EPDLC2CASH_AB3/0441_CIN	企鹅人混混4	Sure thing, boss.	没问题，老大。
+EPDLC2CASH_AB3_0443_IWC_001	EPDLC2CASH_AB3/0443_IWC	哥谭集团保安1	What are you going to do with me?	你们要拿我怎么样？
+EPDLC2CASH_AB3_0443_IWC_002	EPDLC2CASH_AB3/0443_IWC	企鹅人混混4	You? Heh. Assumin' your friend keeps cooperatin', I'm sure we won't have to do anything… y'know… drastic.	你？嘿。只要你的朋友继续配合，我敢肯定，我们用不着……你知道的……下狠手。
+EPDLC2CASH_AB3_0448_PSO_001	EPDLC2CASH_AB3/0448_PSO	哥谭集团广播	GothCorp is researching new types of super-cooled propellants to help launch our country, and the world, into the future.	哥谭集团正在研究新型超冷推进剂，帮助我们的国家，乃至整个世界，迈向未来。
+EPDLC2CASH_AB3_0448_PSO_002	EPDLC2CASH_AB3/0448_PSO	哥谭集团广播	Whether it's satellite sensors that help farmers manage their crops, or preparing humanity for the colonization of Mars…	不管是帮助农民管理作物的卫星传感器，还是为人类移居火星做准备……
+EPDLC2CASH_AB3_0448_PSO_003	EPDLC2CASH_AB3/0448_PSO	哥谭集团广播	GothCorp in on the bleeding edge of cryotechnology for the betterment of humanity.	哥谭集团始终站在低温技术的最前沿，造福人类。
+EPDLC2CASH_AB3_0448_PSO_004	EPDLC2CASH_AB3/0448_PSO	哥谭集团广播	That's why we're called, The People Company.	正因如此，我们被称为“人民的公司”。
+EPDLC2CASH_AB3_0449_PSO_001	EPDLC2CASH_AB3/0449_PSO	哥谭集团广播	The GothCorp organics lab is devoted to researching cellular cryogenics in plants.	哥谭集团有机实验室致力于研究植物的细胞低温技术。
+EPDLC2CASH_AB3_0449_PSO_002	EPDLC2CASH_AB3/0449_PSO	哥谭集团广播	Applications of this research include the ability to grow food in inhospitable environments…	这项研究的应用包括，在恶劣环境中种植粮食……
+EPDLC2CASH_AB3_0449_PSO_003	EPDLC2CASH_AB3/0449_PSO	哥谭集团广播	And helps us keep donated organs viable for extended periods.	也帮助我们让捐献的器官长时间保持活性。
+EPDLC2CASH_AB3_0449_PSO_004	EPDLC2CASH_AB3/0449_PSO	哥谭集团广播	The future is exciting, here at the The People Company.	未来令人激动，就在这里，人民的公司。
+EPDLC2CASH_AB3_0449f_SCO_001	EPDLC2CASH_AB3/0449f_SCO	哥谭集团保安3	Those men were armed. How'd you do that?	那些人有枪。你是怎么做到的？
+EPDLC2CASH_AB3_0449f_SCO_002	EPDLC2CASH_AB3/0449f_SCO	蝙蝠侠	Where are they taking Ferris?	他们把费里斯带到哪去了？
+EPDLC2CASH_AB3_0449f_SCO_003	EPDLC2CASH_AB3/0449f_SCO	哥谭集团保安3	Mister Boyle? They uh - they're heading to the Propellant Research Wing. These guys have been raiding the whole facility.	博伊尔先生？他们，呃，正往推进剂研究区去。这帮家伙把整个设施都洗劫了。
+EPDLC2CASH_AB3_0449f_SCO_004	EPDLC2CASH_AB3/0449f_SCO	蝙蝠侠	Do you have codes to this security door?	你有这扇安全门的密码吗？
+EPDLC2CASH_AB3_0449f_SCO_005	EPDLC2CASH_AB3/0449f_SCO	哥谭集团保安3	No. I don't have clearance. But my boss does. A bunch of them took him to the Organics Lab. Through the lobby.	没有。我没有权限。但我的上司有。他们一帮人把他带去了有机实验室。穿过大厅就是。
+EPDLC2CASH_AB3_0449f_SCO_006	EPDLC2CASH_AB3/0449f_SCO	蝙蝠侠	I'll make sure they don't hurt your boss. Get yourself to safety.	我会保证他们不伤害你的上司。你去安全的地方吧。
+EPDLC2CASH_AB3_0449r_SCO_001	EPDLC2CASH_AB3/0449r_SCO	哥谭集团保安3	My boss has the codes you need. Those goons have him in the Organics Lab.	我上司有你要的密码。那帮打手把他关在有机实验室。
+EPDLC2CASH_AB3_0450_IWC_001	EPDLC2CASH_AB3/0450_IWC	企鹅人混混3	Listen to'em cryin'!	听他们哭的！
+EPDLC2CASH_AB3_0450_IWC_002	EPDLC2CASH_AB3/0450_IWC	企鹅人混混4	You better hope he don't get out'a there or it'll be your ass.	你最好希望他出不来，不然你就要倒霉了。
+EPDLC2CASH_AB3_0450_IWC_003	EPDLC2CASH_AB3/0450_IWC	企鹅人混混3	Ha. Ain't nothin' gettin' through this door now.	哈。现在什么都过不了这扇门。
+EPDLC2CASH_AB3_0450_IWC_004	EPDLC2CASH_AB3/0450_IWC	企鹅人混混4	Yeah, did you think that through? What if we gotta get in there?	是啊，你想清楚了吗？要是咱们得进去呢？
+EPDLC2CASH_AB3_0450_IWC_005	EPDLC2CASH_AB3/0450_IWC	企鹅人混混3	Uh... Oh. Bah - whatever.	呃……哦。哎，管他呢。
+EPDLC2CASH_AB3_0452_IWC_001	EPDLC2CASH_AB3/0452_IWC	企鹅人混混2	When I get out a'here I'm gonna bust all a'your heads.	等我出去，我要把你们的脑袋全砸烂。
+EPDLC2CASH_AB3_0452_IWC_002	EPDLC2CASH_AB3/0452_IWC	企鹅人混混2	This ain't funny.	这不好笑。
+EPDLC2CASH_AB3_0452_IWC_003	EPDLC2CASH_AB3/0452_IWC	企鹅人混混2	You guys are jerks.	你们这帮混蛋。
+EPDLC2CASH_AB3_0452_IWC_004	EPDLC2CASH_AB3/0452_IWC	企鹅人混混2	Is this getting old for you yet?	你们玩腻了没有？
+EPDLC2CASH_AB3_0457_IWC_001	EPDLC2CASH_AB3/0457_IWC	企鹅人混混4	You told us you were the boss, so why so shy all of a sudden? Huh? What happen to that spirit of sharin'?	你跟我们说，你是头儿，那怎么突然这么害羞了？啊？那分享的精神哪去了？
+EPDLC2CASH_AB3_0457_IWC_002	EPDLC2CASH_AB3/0457_IWC	哥谭集团保安1	I - I'm cooperating. I'm cooperating!	我——我配合。我配合！
+EPDLC2CASH_AB3_0457_IWC_003	EPDLC2CASH_AB3/0457_IWC	企鹅人混混4	I know, I know. But, we all got jobs. And my job is to shoot you if I don't think you're tellin' me the truth.	我知道，我知道。不过，咱们都有自己的活要干。而我的活就是，要是我觉得你没跟我说实话，就开枪打死你。
+EPDLC2CASH_AB3_0457_IWC_004	EPDLC2CASH_AB3/0457_IWC	哥谭集团保安1	I told you, there are no weapons here. It's just plants, tissue research.	我告诉过你，这里没有武器。只有植物，组织研究。
+EPDLC2CASH_AB3_0457_IWC_005	EPDLC2CASH_AB3/0457_IWC	企鹅人混混4	Yeah, you said.	是啊，你说过了。
+EPDLC2CASH_AB3_0457_IWC_006	EPDLC2CASH_AB3/0457_IWC	哥谭集团保安1	Then… you believe me?	那……你相信我？
+EPDLC2CASH_AB3_0457_IWC_007	EPDLC2CASH_AB3/0457_IWC	企鹅人混混4	You know what? I do, I do believe you, but to be honest, heh, I just really love my job!	你知道吗？我信，我真的信你，不过说实话，嘿，我就是太爱我的工作了！
+EPDLC2CASH_AB3_0457_IWC_008	EPDLC2CASH_AB3/0457_IWC	哥谭集团保安1	Oh God.	哦，天哪。
+EPDLC2CASH_AB3_0460_IWC_001	EPDLC2CASH_AB3/0460_IWC	企鹅人混混2	What is all this junk? Frozen food?	这一堆破烂是什么？冷冻食品？
+EPDLC2CASH_AB3_0460_IWC_002	EPDLC2CASH_AB3/0460_IWC	企鹅人混混1	Nah. Says they're trying to grow plants at low temperatures.	不是。上面写着，他们想在低温下种植物。
+EPDLC2CASH_AB3_0460_IWC_003	EPDLC2CASH_AB3/0460_IWC	企鹅人混混3	Ain't they ever heard a'global warming?	他们没听说过全球变暖吗？
+EPDLC2CASH_AB3_0460_IWC_004	EPDLC2CASH_AB3/0460_IWC	企鹅人混混1	No, like really low temps. Like on Mars.	不是，是特别低的温度。就像在火星上。
+EPDLC2CASH_AB3_0460_IWC_005	EPDLC2CASH_AB3/0460_IWC	企鹅人混混2	Seriously? That's pretty cool.	真的？那挺酷的。
+EPDLC2CASH_AB3_0460_IWC_006	EPDLC2CASH_AB3/0460_IWC	企鹅人混混3	Mars. Ain't there enough people starvin' on this planet we gotta go feedin' Martians now?	火星。这个星球上挨饿的人还不够多，咱们现在还得去喂火星人？
+EPDLC2CASH_AB3_0460_IWC_007	EPDLC2CASH_AB3/0460_IWC	企鹅人混混2	You got no imagination, you know that?	你真没有想象力，你知道吗？
+EPDLC2CASH_AB3_0462_SCO_001	EPDLC2CASH_AB3/0462_SCO	哥谭集团保安1	Holy crap. I saw you on GNN! You just saved my life!	我的天。我在GNN上看见过你！你刚刚救了我的命！
+EPDLC2CASH_AB3_0462_SCO_002	EPDLC2CASH_AB3/0462_SCO	蝙蝠侠	You have codes I need to access the Propellant Research Wing.	你有我需要的密码，用来进入推进剂研究区。
+EPDLC2CASH_AB3_0462_SCO_003	EPDLC2CASH_AB3/0462_SCO	哥谭集团保安1	I do. Here. Take them. You're going to save Mister Boyle, right?	我有。给你。拿去吧。你会去救博伊尔先生，对吧？
+EPDLC2CASH_AB3_0462_SCO_004	EPDLC2CASH_AB3/0462_SCO	蝙蝠侠	It's not safe inside GothCorp. You need to get out of here.	哥谭集团里面不安全。你得离开这里。
+EPDLC2CASH_AB3_0462_SCO_005	EPDLC2CASH_AB3/0462_SCO	哥谭集团保安1	Don't worry. I won't be hanging around. And uh, thanks, you know? Not just for me - for Gotham.	别担心。我不会在这里多待的。还有，呃，谢谢你，真的。不光是为我，也为了哥谭。
+EPDLC2CASH_AB3_0463_SCO_001	EPDLC2CASH_AB3/0463_SCO	哥谭集团保安1	For the first time, I think there's actually hope for this city.	我头一次觉得，这座城市真的还有希望。
+EPDLC2CASH_AB3_0463_SCO_002	EPDLC2CASH_AB3/0463_SCO	哥谭集团保安1	Go on. I'll be alright. Mister Boyle needs your help.	去吧。我会没事的。博伊尔先生需要你帮忙。
+EPDLC2CASH_AB3_0466_PSO_001	EPDLC2CASH_AB3/0466_PSO	哥谭集团广播	Security, please report to Propellant Research. Unauthorized access detected.	保安人员请到推进剂研究区报到。检测到未经授权的进入。
+EPDLC2CASH_AB3_0467_RAD_001	EPDLC2CASH_AB3/0467_RAD	蝙蝠侠	Alfred. How's work on the XE Suit coming?	阿尔弗雷德。XE战衣弄得怎么样了？
+EPDLC2CASH_AB3_0467_RAD_002	EPDLC2CASH_AB3/0467_RAD	阿尔弗雷德	Slowly, Sir.	很慢，先生。
+EPDLC2CASH_AB3_0467_RAD_003	EPDLC2CASH_AB3/0467_RAD	蝙蝠侠	I'm encountering ice formations impeding my progress.	我碰到冰层，挡住了我前进的路。
+EPDLC2CASH_AB3_0467_RAD_004	EPDLC2CASH_AB3/0467_RAD	阿尔弗雷德	The Thermal Gloves would certainly help you with that. I'm working as quickly as I can.	加热手套肯定能帮您对付那个。我正在尽快赶工。
+EPDLC2CASH_AB3_0467_RAD_005	EPDLC2CASH_AB3/0467_RAD	蝙蝠侠	Keep me posted.	有进展就告诉我。
+EPDLC2CASH_AB3_0468_IWC_001	EPDLC2CASH_AB3/0468_IWC	企鹅人混混1	We gotta get to Penguin, now! Where the hell's Fitzy?	咱们得去找企鹅人，现在就去！菲茨他妈的在哪？
+EPDLC2CASH_AB3_0468_IWC_002	EPDLC2CASH_AB3/0468_IWC	企鹅人混混4	He's supposed to meet us here with the security pass.	他应该带着安全通行证，来这里跟咱们会合。
+EPDLC2CASH_AB3_0468_IWC_003	EPDLC2CASH_AB3/0468_IWC	企鹅人混混1	I know that. That's why I'm askin' where he's at.	我知道。所以我才问他在哪啊。
+EPDLC2CASH_AB3_0468_IWC_004	EPDLC2CASH_AB3/0468_IWC	企鹅人混混4	Then why are you askin' us? We've all been with you.	那你干嘛问我们？我们一直都跟你在一起。
+EPDLC2CASH_AB3_0468_IWC_005	EPDLC2CASH_AB3/0468_IWC	企鹅人混混5	Knock it off. Penguin's got trouble. If we don't get to him, that'll go double for us.	别闹了。企鹅人有麻烦了。要是咱们赶不到他那里，咱们的麻烦会加倍。
+EPDLC2CASH_AB3_0468_IWC_006	EPDLC2CASH_AB3/0468_IWC	企鹅人混混4	So, what? I guess we wait for Fitzy to show?	那怎么办？我看，咱们等菲茨来吧？
+EPDLC2CASH_AB3_0468_IWC_007	EPDLC2CASH_AB3/0468_IWC	企鹅人混混1	Y'know, I can't wait to see you explain this brilliant plan to Penguin's face.	你知道吗，我真等不及看你当着企鹅人的面，跟他解释这个绝妙的计划。
+EPDLC2CASH_AB3_0470_IWC_001	EPDLC2CASH_AB3/0470_IWC	企鹅人混混1	This guy ain't got a pass.	这家伙没有通行证。
+EPDLC2CASH_AB3_0472_IWC_001	EPDLC2CASH_AB3/0472_IWC	企鹅人混混3	Dammit! We gotta' break this ice somehow.	该死！咱们得想办法把这冰打碎。
+EPDLC2CASH_AB3_0472_IWC_002	EPDLC2CASH_AB3/0472_IWC	企鹅人混混2	This is bad. I mean, Penguin's in trouble and we can't get to'em!	这下糟了。我是说，企鹅人有麻烦，咱们却到不了他那里！
+EPDLC2CASH_AB3_0472_IWC_003	EPDLC2CASH_AB3/0472_IWC	企鹅人混混3	You think Penguin's gonna let this blue-skinned freak get the drop on'em? You're crazy.	你以为企鹅人会让这个蓝皮肤的怪胎占了先机？你疯了。
+EPDLC2CASH_AB3_0472_IWC_004	EPDLC2CASH_AB3/0472_IWC	企鹅人混混2	Listen. I don't wanna be the guy who didn't show up when Penguin called. Let's just figure out a way to get in there.	听着。我可不想当企鹅人一叫，却没赶到的那个人。咱们快想办法进去。
+EPDLC2CASH_AB3_0472m_PSO_001	EPDLC2CASH_AB3/0472m_PSO	哥谭集团广播	Fueling process initiated. Cryopumps one through four engaged. Safety protocols in effect.	燃料加注程序已启动。低温泵一号至四号已开启。安全程序已启动。
+EPDLC2CASH_AB3_0474_RAD_001	EPDLC2CASH_AB3/0474_RAD	阿尔弗雷德	Sir, I'm monitoring your progress. It appears you could get into the Propellant Facility through an access hatch.	先生，我在关注您的进度。看来，您可以从一个检修舱口进入推进剂设施。
+EPDLC2CASH_AB3_0476_PSO_001	EPDLC2CASH_AB3/0476_PSO	哥谭集团广播	Stage one fueling complete. Docking process initiated.	第一阶段燃料加注完成。对接程序已启动。
+EPDLC2CASH_AB3_0476_PSO_002	EPDLC2CASH_AB3/0476_PSO	哥谭集团广播	Danger. Temperature anomaly detected in cryopump four. Potential breaches in coolant outtake.	危险。检测到四号低温泵温度异常。冷却剂出口可能存在破口。
+EPDLC2CASH_AB3_0476_PSO_003	EPDLC2CASH_AB3/0476_PSO	哥谭集团广播	Danger. Multiple breaches in coolant outtake detected.	危险。检测到冷却剂出口有多处破口。
+EPDLC2CASH_AB3_0477_PSO_001	EPDLC2CASH_AB3/0477_PSO	哥谭集团广播	Security alert. Unauthorized activation of access panel D-17. Security alert.	安全警报。检修面板D-17被未经授权启动。安全警报。
+EPDLC2CASH_AB3_0480_IWC_001	EPDLC2CASH_AB3/0480_IWC	急冻人	Give me Boyle or I'll freeze this entire room!	把博伊尔交给我，不然我就把整个房间冻住！
+EPDLC2CASH_AB3_0480_IWC_002	EPDLC2CASH_AB3/0480_IWC	企鹅人	I know you won't. Boyle's got the codes you need, an' I ain't givin' 'im up 'less I get what he's givin' ya.	我知道你不会。博伊尔有你要的密码，我得先拿到他要给你的东西，才会放了他。
+EPDLC2CASH_AB3_0480_IWC_003	EPDLC2CASH_AB3/0480_IWC	急冻人	What's behind this door is of no interest to you!	这扇门后面有什么，跟你没关系！
+EPDLC2CASH_AB3_0485_IWC_001	EPDLC2CASH_AB3/0485_IWC	企鹅人	What I'm interested in is the weapons I was promised. I know you're holdin' out on me.	跟我有关系的，是答应给我的武器。我知道你在瞒着我。
+EPDLC2CASH_AB3_0485_IWC_002	EPDLC2CASH_AB3/0485_IWC	急冻人	This will not end well for you, Cobblepot.	你不会有好下场的，科波特。
+EPDLC2CASH_AB3_0485_IWC_003	EPDLC2CASH_AB3/0485_IWC	企鹅人	Oh-ho! I think you're confused about what exactly is about to 'appen 'ere.	哦嗬！我看你是弄错了，这里马上要发生的到底是什么事。
+EPDLC2CASH_AB3_0485_IWC_004	EPDLC2CASH_AB3/0485_IWC	企鹅人	As soon as you show us that big fishbowl, my boys'll blow it open.	等你给我们看那个大鱼缸，我的弟兄们就把它炸开。
+EPDLC2CASH_AB3_0485_IWC_005	EPDLC2CASH_AB3/0485_IWC	企鹅人	And if that don't work, I'll be sure to blow your precious code right out of Mister Boyle 'ere's brains.	要是那样还不行，我一定会把你宝贵的密码，从这位博伊尔先生的脑浆里直接轰出来。
+EPDLC2CASH_AB3_0490_IWC_001	EPDLC2CASH_AB3/0490_IWC	急冻人	You got what was promised.	答应你的，你已经拿到了。
+EPDLC2CASH_AB3_0490_IWC_002	EPDLC2CASH_AB3/0490_IWC	企鹅人	Gettin' what I was promised ain't got nothin' to do with gettin' what I want.	答应我的，跟我想要的，可不是一回事。
+EPDLC2CASH_AB3_0492_IWC_001	EPDLC2CASH_AB3/0492_IWC	急冻人	I don't want to hurt you, but I will.	我不想伤害你，但我会的。
+EPDLC2CASH_AB3_0492_IWC_002	EPDLC2CASH_AB3/0492_IWC	企鹅人	Bloody'el. You're supposed to be the genius, aren'tcha? And you think you can out-muscle me? 'Ave a look around!	他妈的。你不是应该是个天才吗？你以为能硬碰硬赢我？你看看你四周！
+EPDLC2CASH_AB3_0494_IWC_001	EPDLC2CASH_AB3/0494_IWC	急冻人	This was not the deal we made.	这不是我们谈好的条件。
+EPDLC2CASH_AB3_0494_IWC_002	EPDLC2CASH_AB3/0494_IWC	企鹅人	Yeah? So? Sue me! AFTER you give me what's hidin' in that back room, of course.	是吗？那又怎样？你去告我啊！当然，先把后头那间屋子里藏着的东西给我，“然后”再说。
+EPDLC2CASH_AB3_0504_PSO_001	EPDLC2CASH_AB3/0504_PSO	哥谭集团广播	Warning. Critical failure in Propellant Research Wing. Please evacuate.	警告。推进剂研究区发生严重故障。请撤离。
+EPDLC2CASH_AB3_0504_PSO_002	EPDLC2CASH_AB3/0504_PSO	哥谭集团广播	Danger. Critical failure in stage two fueling process. Emergency protocols in effect.	危险。第二阶段燃料加注程序发生严重故障。紧急程序已启动。
+EPDLC2CASH_AB3_0504_PSO_003	EPDLC2CASH_AB3/0504_PSO	哥谭集团广播	Emergency. Propellant Research Wing compromised. Initiate evacuation procedures immediately.	紧急情况。推进剂研究区已受损。请立即启动撤离程序。
+EPDLC2CASH_AB3_0510_CSA_001	EPDLC2CASH_AB3/0510_CSA	企鹅人	You. This is your fault. You get me out a'this!	你。这都是你的错。你把我从这里弄出去！
+EPDLC2CASH_AB3_0510_CSA_002	EPDLC2CASH_AB3/0510_CSA	蝙蝠侠	What's Freeze after? Why does he need Boyle?	急冻人想要什么？他为什么需要博伊尔？
+EPDLC2CASH_AB3_0510_CSA_003	EPDLC2CASH_AB3/0510_CSA	企鹅人	Boyle's got codes he needs to access some kind a'superweapon. And now you let'em have it!	博伊尔有密码，他要用来启动什么超级武器。而你现在让他得手了！
+EPDLC2CASH_AB3_0510_CSA_004	EPDLC2CASH_AB3/0510_CSA	蝙蝠侠	That ice is the only thing saving you from getting the beating you deserve.	你现在还没挨上你该挨的那顿打，全靠那块冰。
+EPDLC2CASH_AB3_0510_CSA_005	EPDLC2CASH_AB3/0510_CSA	企鹅人	Look - you want to save our friend, Mister Boyle, yeah? But you'll never break through this ice. GothCorp has a device… a uh - it's like a drill - a cryodrill.	你看，你想救咱们的朋友，博伊尔先生，对吧？可你打不破这块冰。哥谭集团有个装置……呃，就像一台钻机，低温钻机。
+EPDLC2CASH_AB3_0510_CSA_006	EPDLC2CASH_AB3/0510_CSA	蝙蝠侠	Tell me where it is.	告诉我在哪。
+EPDLC2CASH_AB3_0510_CSA_007	EPDLC2CASH_AB3/0510_CSA	企鹅人	I 'ad my men bring all our uh - acquisitions - to the My Alibi night club. For safekeepin', of course.	我叫手下把我们所有的，呃，战利品，都搬到了“我的不在场证明”夜总会。当然，是为了妥善保管。
+EPDLC2CASH_AB3_0510_CSA_008	EPDLC2CASH_AB3/0510_CSA	蝙蝠侠	Then you better hope your men are still at My Alibi.	那你最好希望，你的手下还在“我的不在场证明”。
+EPDLC2CASH_AB3_0519_PSO_001	EPDLC2CASH_AB3/0519_PSO	企鹅人	Go get that drill My Alibi, then get back and thaw me out.	去“我的不在场证明”，把那台钻机拿来，再回来把我解冻。
+EPDLC2CASH_AB3_0520_PSO_002	EPDLC2CASH_AB3/0520_PSO	企鹅人	All those assassins and he still ain't dead. It's like a bad joke.	那么多刺客，他还没死。真像个冷笑话。
+EPDLC2CASH_AB3_0520_PSO_003	EPDLC2CASH_AB3/0520_PSO	企鹅人	What are you waitin' for? Get to My Alibi, get that drill and get back here!	你在等什么？去“我的不在场证明”，拿了那台钻机，赶快回来！
+EPDLC2CASH_AB3_0520_PSO_004	EPDLC2CASH_AB3/0520_PSO	企鹅人	You gonna just stand there? I'm gonna freeze t'death!	你就打算站在那里？我要冻死了！
+EPDLC2CASH_AB3_0520_PSO_005	EPDLC2CASH_AB3/0520_PSO	企鹅人	You wanna save Boyle? You're gonna need that drill.	你想救博伊尔吗？你会用得上那台钻机的。
+EPDLC2CASH_AB3_0532_IWC_001	EPDLC2CASH_AB3/0532_IWC	企鹅人混混5	What the hell happened!?	他妈的出什么事了！？
+EPDLC2CASH_AB3_0532_IWC_002	EPDLC2CASH_AB3/0532_IWC	企鹅人混混1	The thing just blew.	那玩意突然就炸了。
+EPDLC2CASH_AB3_0532_IWC_003	EPDLC2CASH_AB3/0532_IWC	企鹅人混混3	Don't go down there - that fog'll freeze you solid.	别下去，那雾会把你冻成冰块。
+EPDLC2CASH_AB3_0532_IWC_004	EPDLC2CASH_AB3/0532_IWC	企鹅人混混1	Maybe if we hold our breath?	要是咱们憋住气呢？
+EPDLC2CASH_AB3_0532_IWC_005	EPDLC2CASH_AB3/0532_IWC	企鹅人混混3	No, dumbass - you don't have to breathe it. It'll stick to you and next thing you know, you'll be a man-sized ice cube.	不行，蠢货，你不用吸进去。它会粘到你身上，一转眼，你就成了个人那么大的冰块。
+EPDLC2CASH_AB3_0534_IWC_001	EPDLC2CASH_AB3/0534_IWC	企鹅人混混3	This place has gone nuts!	这地方疯了！
+EPDLC2CASH_AB3_0534_IWC_002	EPDLC2CASH_AB3/0534_IWC	企鹅人混混4	Run!	快跑！
+EPDLC2CASH_AB3_0534f_IWC_001	EPDLC2CASH_AB3/0534f_IWC	企鹅人混混2	The door's frozen shut. We're trapped.	门冻住了。咱们被困住了。
+EPDLC2CASH_AB3_0534f_IWC_002	EPDLC2CASH_AB3/0534f_IWC	企鹅人混混5	Then how are we supposed to get out a'here?	那咱们要怎么从这里出去？
+EPDLC2CASH_AB3_0534f_IWC_003	EPDLC2CASH_AB3/0534f_IWC	企鹅人混混2	I dunno, but you should start figurin' it out since you're the one who brought us down here.	我不知道，不过你该开始动脑子了，是你把咱们带到这底下来的。
+EPDLC2CASH_AB3_0534f_IWC_004	EPDLC2CASH_AB3/0534f_IWC	企鹅人混混4	We just gotta stay calm and think a somethin'.	咱们得保持冷静，想个办法。
+EPDLC2CASH_AB3_0534f_IWC_005	EPDLC2CASH_AB3/0534f_IWC	企鹅人混混4	Okay - anybody got a flame thrower?	好了，有谁带了火焰喷射器吗？
+EPDLC2CASH_AB3_0534f_IWC_006	EPDLC2CASH_AB3/0534f_IWC	企鹅人混混3	I feel like I just got punched in the brain.	我感觉，好像脑子刚被人打了一拳。
+EPDLC2CASH_AB3_0538_PSO_001	EPDLC2CASH_AB3/0538_PSO	哥谭集团广播	Danger. Cryogenic reactor has failed. Containment breach in progress.	危险。低温反应堆故障。密封正在破裂。
+EPDLC2CASH_AB3_0538_PSO_002	EPDLC2CASH_AB3/0538_PSO	哥谭集团广播	Emergency. Please engage manual reactor shutdown.	紧急情况。请启动反应堆手动关闭程序。
+EPDLC2CASH_AB3_0538_PSO_003	EPDLC2CASH_AB3/0538_PSO	哥谭集团广播	Danger. Cryogenic reactor breach. Please evacuate.	危险。低温反应堆破裂。请撤离。
+EPDLC2CASH_AB3_0540_IWC_001	EPDLC2CASH_AB3/0540_IWC	企鹅人混混2	You gotta fix it!	你得把它修好！
+EPDLC2CASH_AB3_0540_IWC_002	EPDLC2CASH_AB3/0540_IWC	哥谭集团保安3	What? I'm no cryoengineer. I'm just a guard!	什么？我又不是低温工程师。我只是个保安！
+EPDLC2CASH_AB3_0540_IWC_003	EPDLC2CASH_AB3/0540_IWC	企鹅人混混2	You wanna freeze to death? You better figure it out!	你想冻死吗？那你最好想出办法来！
+EPDLC2CASH_AB3_0540_IWC_004	EPDLC2CASH_AB3/0540_IWC	哥谭集团保安3	Your friends - they busted the security system on the exit to the lobby. We can escape!	你们的朋友把通往大厅的出口安保系统弄坏了。咱们可以逃出去！
+EPDLC2CASH_AB3_0540_IWC_005	EPDLC2CASH_AB3/0540_IWC	企鹅人混混2	No one's escapin' til we get to Penguin! So I don't care what you are - a guard, an engineer, or a damn snow cone vendor. Fix this situation or my friends and I are gonna fix you. Understand?	在咱们找到企鹅人之前，谁都别想逃！所以我不管你是什么人，保安也好，工程师也好，卖刨冰的也好。把这事给我解决了，不然我和我的朋友们就来解决你。明白吗？
+EPDLC2CASH_AB3_0540_IWC_006	EPDLC2CASH_AB3/0540_IWC	哥谭集团保安3	Okay. Okay. Just… just let me think.	好吧。好吧。就……就让我想想。
+EPDLC2CASH_AB3_0560_SCO_001	EPDLC2CASH_AB3/0560_SCO	哥谭集团保安3	Where'd you come from? That was incredible!	你是从哪冒出来的？太厉害了！
+EPDLC2CASH_AB3_0560_SCO_002	EPDLC2CASH_AB3/0560_SCO	蝙蝠侠	Come with me. I'm getting you out of here.	跟我走。我把你带出去。
+EPDLC2CASH_AB3_0565_SCO_001	EPDLC2CASH_AB3/0565_SCO	哥谭集团保安3	Thanks for getting me out of there. What are you going to do now?	谢谢你把我救出来。你现在要干什么？
+EPDLC2CASH_AB3_0565_SCO_002	EPDLC2CASH_AB3/0565_SCO	蝙蝠侠	After I've recovered the cryodrill, I'm going come back here and save Ferris.	等我把低温钻机拿回来，我要回到这里，救费里斯。
+EPDLC2CASH_AB3_0565_SCO_007	EPDLC2CASH_AB3/0565_SCO	哥谭集团保安3	But… isn't Freeze gonna try to stop you?	可是……急冻人不会想拦住你吗？
+EPDLC2CASH_AB3_0565_SCO_008	EPDLC2CASH_AB3/0565_SCO	蝙蝠侠	With any luck.	那就最好了。
+EPDLC2CASH_AB3_0570_RAD_001	EPDLC2CASH_AB3/0570_RAD	蝙蝠侠	Alfred. What's the status of the XE Suit?	阿尔弗雷德。XE战衣怎么样了？
+EPDLC2CASH_AB3_0570_RAD_002	EPDLC2CASH_AB3/0570_RAD	阿尔弗雷德	I've just finished loading it into a drop container.	我刚把它装进空投箱。
+EPDLC2CASH_AB3_0570_RAD_003	EPDLC2CASH_AB3/0570_RAD	蝙蝠侠	Good news. I'm on my way to My Alibi to recover a stolen cryogenic drill. Have the Batwing drop it there.	好消息。我正往“我的不在场证明”去，取回一台被偷的低温钻机。让蝙蝠战机把它空投到那里。
+EPDLC2CASH_AB3_0570_RAD_004	EPDLC2CASH_AB3/0570_RAD	阿尔弗雷德	It's on its way.	已经在路上了。
+EPDLC2CASH_AB3_0572_RAD_001	EPDLC2CASH_AB3/0572_RAD	阿尔弗雷德	Sir, I'm detecting a group of armed men outside My Alibi. I suggest you secure the area before I initiate the drop.	先生，我检测到“我的不在场证明”外面有一群持枪男子。我建议您先控制住这片区域，我再空投。
+EPDLC2CASH_AB3_0575_IWC_001	EPDLC2CASH_AB3/0575_IWC	企鹅人混混4	Well, so much for New Year's at My Alibi.	看来，去“我的不在场证明”过新年，是没戏了。
+EPDLC2CASH_AB3_0575_IWC_002	EPDLC2CASH_AB3/0575_IWC	企鹅人混混3	No kiddin'. Why'd they freeze us out?	可不是嘛。他们为什么把咱们关在外头？
+EPDLC2CASH_AB3_0575_IWC_003	EPDLC2CASH_AB3/0575_IWC	企鹅人混混4	Jerks probably want all the chicks to themselves.	那帮混蛋大概想把妞全留给自己。
+EPDLC2CASH_AB3_0575_IWC_004	EPDLC2CASH_AB3/0575_IWC	企鹅人混混2	So? What're we gonna do?	那？咱们要干什么？
+EPDLC2CASH_AB3_0575_IWC_005	EPDLC2CASH_AB3/0575_IWC	企鹅人混混3	You wanna hit a liquor store then maybe a strip club?	要不咱们去酒铺，然后找个脱衣舞俱乐部？
+EPDLC2CASH_AB3_0575_IWC_006	EPDLC2CASH_AB3/0575_IWC	企鹅人混混2	We do that every year.	咱们每年都这么干。
+EPDLC2CASH_AB3_0575_IWC_007	EPDLC2CASH_AB3/0575_IWC	企鹅人混混4	Y'see. This is the problem with New Years Eve. You always got such high expectations and then it's such a let down. Think I'm just gonna turn in early.	你看。这就是除夕夜的问题。大家总是抱那么高的期望，结果总是让人失望。我看我还是早点睡吧。
+EPDLC2CASH_AB3_0575_IWC_008	EPDLC2CASH_AB3/0575_IWC	企鹅人混混3	When'd you become such a crotchety old buzz-kill?	你什么时候变成这么个扫兴的老古板了？
+EPDLC2CASH_AB3_0575_IWC_009	EPDLC2CASH_AB3/0575_IWC	企鹅人混混2	Screw'em. More booze and chicks for us.	管他们呢。酒和妞，咱们还能多分一点。
+EPDLC2CASH_AB3_0580_RAD_001	EPDLC2CASH_AB3/0580_RAD	阿尔弗雷德	XE Suit drop incoming, Sir.	XE战衣空投已出发，先生。
+EPDLC2CASH_AB3_0585_RAD_001	EPDLC2CASH_AB3/0585_RAD	阿尔弗雷德	Sir, if you hope to deal with Mr. Freeze, you're going to need the XE Suit. It's in the drop container on the roof near My Alibi.	先生，您要是想对付急冻人，就需要XE战衣。它就在“我的不在场证明”附近屋顶上的空投箱里。
+EPDLC2CASH_AB4_0620_CIN_001	EPDLC2CASH_AB4/0620_CIN	阿尔弗雷德	Er - Sir, I believe you said you needed the XE Suit to break through the ice at My Alibi. I wouldn't leave the cave without it.	呃，先生，我记得您说过，要打破“我的不在场证明”的冰，得有XE战衣。不带上它，我可不会离开蝙蝠洞。
+EPDLC2CASH_AB4_0622_RAD_001	EPDLC2CASH_AB4/0622_RAD	阿尔弗雷德	The Thermal Gloves should help you deal with most ice you encounter, Sir, and the suit will provide protection from cold and cryovapor. I just hope its bulk won't slow you down.	加热手套应该能帮您应付大部分的冰，先生，战衣也能抵御寒冷和低温蒸汽。我只希望它的笨重不会拖慢您。
+EPDLC2CASH_AB4_0622_RAD_002	EPDLC2CASH_AB4/0622_RAD	蝙蝠侠	The honeycomb structure insulates against extreme cold without increasing weight. It won't slow me down a bit.	蜂窝结构可以隔绝极寒，又不会增加重量。一点都不会拖慢我。
+EPDLC2CASH_AB4_0624_SCO_001	EPDLC2CASH_AB4/0624_SCO	阿尔弗雷德	Now that the XE Suit is operational, you should be able to thaw out those poor guests frozen in the Manor - if you have time.	既然XE战衣已经能用了，您应该能给庄园里那些可怜的、被冻住的客人解冻，如果您有时间的话。
+EPDLC2CASH_AB4_0624_SCO_002	EPDLC2CASH_AB4/0624_SCO	蝙蝠侠	I haven't forgotten about them.	我没有忘记他们。
+EPDLC2CASH_AB4_0660_RAD_001	EPDLC2CASH_AB4/0660_RAD	蝙蝠侠	Alfred. Are you getting readings from the XE Suit?	阿尔弗雷德。你收到XE战衣的数据了吗？
+EPDLC2CASH_AB4_0660_RAD_002	EPDLC2CASH_AB4/0660_RAD	阿尔弗雷德	Indeed I am, Sir. That suit has several prototype features - I trust you'll put it through the paces.	收到了，先生。那套战衣有好几项原型功能，我相信您会让它好好经受一下考验的。
+EPDLC2CASH_AB4_0660_RAD_003	EPDLC2CASH_AB4/0660_RAD	蝙蝠侠	That's the plan.	我就是这么打算的。
+EPDLC2CASH_AB4_0663_IWC_001	EPDLC2CASH_AB4/0663_IWC	企鹅人混混2	So then the Bat showed up and we barely made it out a'there.	后来那只蝙蝠出现了，我们差点就没跑出来。
+EPDLC2CASH_AB4_0663_IWC_002	EPDLC2CASH_AB4/0663_IWC	企鹅人混混1	Wait. You knew the Bat was in the manor, but you didn't stay to help the other guys?	等等。你知道那只蝙蝠就在庄园里，却没有留下来帮其他人？
+EPDLC2CASH_AB4_0663_IWC_003	EPDLC2CASH_AB4/0663_IWC	企鹅人混混2	Uh… No, I mean - we had the stuff we came for. The chopper was there waitin'…	呃……不是，我是说，要拿的东西我们已经拿到了。直升机也在那里等着……
+EPDLC2CASH_AB4_0663_IWC_004	EPDLC2CASH_AB4/0663_IWC	企鹅人混混1	You could a'burnt Wayne Manor to the ground AND taken down the Bat.	你本来可以把韦恩庄园烧成平地，还能放倒那只蝙蝠。
+EPDLC2CASH_AB4_0663_IWC_005	EPDLC2CASH_AB4/0663_IWC	企鹅人混混2	Have you seen this guy?	你见过那家伙吗？
+EPDLC2CASH_AB4_0663_IWC_006	EPDLC2CASH_AB4/0663_IWC	企鹅人混混1	The Bat? I saw'em on TV - that Vicki Vale spot from Christmas. He didn't look all that tough.	那只蝙蝠？我在电视上见过他，圣诞节那段维琪·维尔的报道。他看着也没多厉害。
+EPDLC2CASH_AB4_0663_IWC_007	EPDLC2CASH_AB4/0663_IWC	企鹅人混混2	He dodged an explosion and then took on like a dozen armed guys single handed. What exactly is your definition of tough?	他躲过了一场爆炸，然后一个人对付了十几个持枪的家伙。你说的厉害，到底是什么意思？
+EPDLC2CASH_AB4_0663_IWC_008	EPDLC2CASH_AB4/0663_IWC	企鹅人混混1	Keep yappin' at me like that and you'll find out.	你再这样跟我啰嗦，你就会知道了。
+EPDLC2CASH_AB4_0664_IWC_001	EPDLC2CASH_AB4/0664_IWC	企鹅人混混3	So after we empty this place out, are we gonna finally get to enjoy our New Year's Eve?	那，等咱们把这地方搬空，是不是终于能好好过除夕夜了？
+EPDLC2CASH_AB4_0664_IWC_002	EPDLC2CASH_AB4/0664_IWC	企鹅人混混3	I thought last year we said were takin' a trip someplace warm?	我还以为，去年咱们说过，要去个暖和的地方旅行呢？
+EPDLC2CASH_AB4_0664_IWC_003	EPDLC2CASH_AB4/0664_IWC	企鹅人混混5	We did. And then you parked our getaway car in a handicapped spot and so we lost the score that was supposed to pay for it.	咱们是说过。结果你把咱们的逃跑车停在了残疾人车位上，那笔本来该用来付旅费的买卖，就泡汤了。
+EPDLC2CASH_AB4_0664_IWC_004	EPDLC2CASH_AB4/0664_IWC	企鹅人混混3	One screw up and I gotta spend the whole year relivin' it. I'm gettin' a new partner.	我就搞砸了一次，结果一整年都得被人翻旧账。我要换个搭档。
+EPDLC2CASH_AB4_0664_IWC_005	EPDLC2CASH_AB4/0664_IWC	企鹅人混混5	You're gettin' a - Yeah, don't do me any favors.	你要换个——行，你可别勉强。
+EPDLC2CASH_AB4_0664_IWC_007	EPDLC2CASH_AB4/0664_IWC	企鹅人混混1	One screw up and I gotta spend the whole year relivin' it. I'm gettin' a new partner.	我就搞砸了一次，结果一整年都得被人翻旧账。我要换个搭档。
+EPDLC2CASH_AB4_0664_IWC_008	EPDLC2CASH_AB4/0664_IWC	企鹅人混混5	You're gettin' a - Yeah, go for it.	你要换个——行，你换吧。
+EPDLC2CASH_AB4_0665_IWC_001	EPDLC2CASH_AB4/0665_IWC	“大嘴巴”	Listen, we ain't goin' nowhere til you tell me exactly where the money's stashed.	听着，你不告诉我钱到底藏在哪，咱们哪都不去。
+EPDLC2CASH_AB4_0665_IWC_002	EPDLC2CASH_AB4/0665_IWC	市民3	I - I told you. I don't work here.	我——我告诉过你了。我不在这里工作。
+EPDLC2CASH_AB4_0665_IWC_003	EPDLC2CASH_AB4/0665_IWC	“大嘴巴”	Then what are you doing in the back office? Huh?	那你在后面的办公室干什么？啊？
+EPDLC2CASH_AB4_0665_IWC_004	EPDLC2CASH_AB4/0665_IWC	市民3	C'mon. I'm - I'm freezing.	拜托。我——我快冻死了。
+EPDLC2CASH_AB4_0665_IWC_005	EPDLC2CASH_AB4/0665_IWC	“大嘴巴”	Quit whinin'. At least your drink is cold.	别哭哭啼啼的。至少你的酒是冰的。
+EPDLC2CASH_AB4_0665_IWC_006	EPDLC2CASH_AB4/0665_IWC	市民3	Please. You gotta help.	求求你。你得帮帮我。
+EPDLC2CASH_AB4_0665_IWC_007	EPDLC2CASH_AB4/0665_IWC	“大嘴巴”	Clock's tickin'!	时间不等人！
+EPDLC2CASH_AB4_0666_IWC_001	EPDLC2CASH_AB4/0666_IWC	“大嘴巴”	Someone kill that crazy bastard!	谁来杀了那个疯子混蛋！
+EPDLC2CASH_AB4_0666_IWC_002	EPDLC2CASH_AB4/0666_IWC	“大嘴巴”	He ain't doin' this to me again!	他休想再这么对我！
+EPDLC2CASH_AB4_0666_IWC_003	EPDLC2CASH_AB4/0666_IWC	“大嘴巴”	How's he always find me?	他怎么总能找到我？
+EPDLC2CASH_AB4_0666_IWC_004	EPDLC2CASH_AB4/0666_IWC	“大嘴巴”	This really ain't fair.	这也太不公平了。
+EPDLC2CASH_AB4_0666_IWC_005	EPDLC2CASH_AB4/0666_IWC	“大嘴巴”	How'd he get in here!?	他怎么进来的！？
+EPDLC2CASH_AB4_0667_IWC_001	EPDLC2CASH_AB4/0667_IWC	“大嘴巴”	Okay. You win! …Again.	好吧。你赢了！……又赢了。
+EPDLC2CASH_AB4_0667_IWC_002	EPDLC2CASH_AB4/0667_IWC	“大嘴巴”	Why're you pickin' on me, huh?	你为什么老盯着我啊？
+EPDLC2CASH_AB4_0667_IWC_003	EPDLC2CASH_AB4/0667_IWC	“大嘴巴”	No more. Just - no more.	够了。真的，够了。
+EPDLC2CASH_AB4_0668_ITG_001	EPDLC2CASH_AB4/0668_ITG	蝙蝠侠	You stole a cryogenic drill from GothCorp.	你从哥谭集团偷了一台低温钻机。
+EPDLC2CASH_AB4_0668_ITG_002	EPDLC2CASH_AB4/0668_ITG	“大嘴巴”	Well - yeah. But it ain't here. Penguin said to sell off the parts. It's in pieces.	是偷了。可它不在这里。企鹅人叫我们把零件卖掉。它拆成一块块的了。
+EPDLC2CASH_AB4_0668_ITG_003	EPDLC2CASH_AB4/0668_ITG	蝙蝠侠	Where are they?	它们在哪？
+EPDLC2CASH_AB4_0668_ITG_004	EPDLC2CASH_AB4/0668_ITG	“大嘴巴”	I'll tell you. I'll tell you! Just… don't drop me off a roof, okay?	我告诉你。我告诉你！就是……别把我从屋顶上扔下去，行吗？
+EPDLC2CASH_AB4_0668_ITG_005	EPDLC2CASH_AB4/0668_ITG	蝙蝠侠	Maybe next time.	也许下次吧。
+EPDLC2CASH_AB4_0668m_IWC_001	EPDLC2CASH_AB4/0668m_IWC	市民3	Hello? Can you help me?	你好？你能帮帮我吗？
+EPDLC2CASH_AB4_0670_RAD_001	EPDLC2CASH_AB4/0670_RAD	阿尔弗雷德	Sir, your map has been updated with the locations of the components you'll need to rebuild the cryogenic drill.	先生，重组低温钻机所需要的零件，位置已经更新到您的地图上了。
+EPDLC2CASH_AB4_0670_RAD_002	EPDLC2CASH_AB4/0670_RAD	蝙蝠侠	Thanks, Alfred. I'm on it.	谢谢你，阿尔弗雷德。我这就去。
+EPDLC2CASH_AB4_0680_IWC_001	EPDLC2CASH_AB4/0680_IWC	企鹅人混混4	You don't think Mr. Freeze'll come looking for these drill parts, do ya?	你不会觉得，急冻人会来找这些钻机零件吧？
+EPDLC2CASH_AB4_0680_IWC_002	EPDLC2CASH_AB4/0680_IWC	企鹅人混混3	Penguin's probably busy puttin' that… walking popsicle at the bottom o'the 'arbor.	企鹅人这会儿大概正忙着，把那个……会走路的冰棍，沉到港口底下去呢。
+EPDLC2CASH_AB4_0680_IWC_003	EPDLC2CASH_AB4/0680_IWC	企鹅人混混2	You really gotta watch yourself. The boss ever hears you imitatin' him…	你真得小心点。要是老大哪天听见你学他说话……
+EPDLC2CASH_AB4_0680_IWC_004	EPDLC2CASH_AB4/0680_IWC	企鹅人混混3	What? It's a form of flattery.	怎么了？这是一种恭维。
+EPDLC2CASH_AB4_0680_IWC_005	EPDLC2CASH_AB4/0680_IWC	企鹅人混混2	Yeah. That's what impressionists say to try to avoid gettin' their asses handed to'em.	是啊。模仿别人的人，都这么说，好不让人把自己揍一顿。
+EPDLC2CASH_AB4_0690_IWC_001	EPDLC2CASH_AB4/0690_IWC	企鹅人混混2	What are these drill parts worth anyway?	这些钻机零件到底值多少钱啊？
+EPDLC2CASH_AB4_0690_IWC_002	EPDLC2CASH_AB4/0690_IWC	企鹅人混混5	A lot. I think. Penguin says. I mean, it's high tech, right? Gotta be worth somethin' to somebody.	很多吧。我想。企鹅人说的。我是说，这是高科技，对吧？总该有人愿意花钱买吧。
+EPDLC2CASH_AB4_0690_IWC_003	EPDLC2CASH_AB4/0690_IWC	企鹅人混混3	I say we just melt it down and sell if for scrap.	要我说，干脆把它熔了，当废铁卖。
+EPDLC2CASH_AB4_0690_IWC_004	EPDLC2CASH_AB4/0690_IWC	企鹅人混混5	How about we melt your brain down and sell it for scrap.	要不咱们把你的脑子熔了，当废铁卖。
+EPDLC2CASH_AB4_0690_IWC_005	EPDLC2CASH_AB4/0690_IWC	企鹅人混混2	Now, that's a money-makin' idea.	哎，这倒是个赚钱的主意。
+EPDLC2CASH_AB4_0700_IWC_001	EPDLC2CASH_AB4/0700_IWC	企鹅人混混2	How much longer we gotta be out in this stupid, stupid weather?	这愚蠢的、愚蠢的天气，咱们还得在外头待多久？
+EPDLC2CASH_AB4_0700_IWC_002	EPDLC2CASH_AB4/0700_IWC	企鹅人混混1	Penguin said to wait for his call. He's settin' somthin' up with a buyer.	企鹅人说，等他的电话。他正跟一个买家谈呢。
+EPDLC2CASH_AB4_0700_IWC_003	EPDLC2CASH_AB4/0700_IWC	企鹅人混混2	Yeah, but he ain't called.	是啊，可他还没打来。
+EPDLC2CASH_AB4_0700_IWC_004	EPDLC2CASH_AB4/0700_IWC	企鹅人混混4	You don't think… I mean, you think Freeze would a'turned on'em?	你不会觉得……我是说，你觉得，急冻人会不会反水，对付他？
+EPDLC2CASH_AB4_0700_IWC_005	EPDLC2CASH_AB4/0700_IWC	企鹅人混混2	I wouldn't doubt it. That guy ain't human. Looks at everything like it's his next meal.	我看有可能。那家伙不是人。他看什么，都像在看下一顿饭。
+EPDLC2CASH_AB4_0700_IWC_006	EPDLC2CASH_AB4/0700_IWC	企鹅人混混4	I know. And those eyes - goggles - whatever. Blah. Gives me… well… chills.	我知道。还有那双眼睛，护目镜，不管叫什么。呸。让我……嗯……打冷战。
+EPDLC2CASH_AB4_0700_IWC_007	EPDLC2CASH_AB4/0700_IWC	企鹅人混混1	Are you two quivering idiots sure you're in the right line a'work?	你们两个哆哆嗦嗦的白痴，确定自己入对行了吗？
+EPDLC2CASH_AB4_0704_RAD_001	EPDLC2CASH_AB4/0704_RAD	蝙蝠侠	Alfred. I've assembled the cryodrill but it requires some kind of superconducting fluid to operate.	阿尔弗雷德。我把低温钻机组装好了，但它需要一种超导液体才能工作。
+EPDLC2CASH_AB4_0704_RAD_003	EPDLC2CASH_AB4/0704_RAD	阿尔弗雷德	Here it is, Sir - an organic super-coolant used in an experimental lab run by one… Victor Fries.	找到了，先生，一种有机超级冷却剂，用在一个实验室里，主管叫……维克托·弗莱斯。
+EPDLC2CASH_AB4_0704_RAD_004	EPDLC2CASH_AB4/0704_RAD	蝙蝠侠	As in, Mister Freeze?	就是急冻人？
+EPDLC2CASH_AB4_0704_RAD_005	EPDLC2CASH_AB4/0704_RAD	阿尔弗雷德	It seems too great a coincidence to ignore. It says here that Ferris had Mister Fries' lab shut down.	这巧合太大了，不能不管。这里写着，费里斯把弗莱斯先生的实验室关了。
+EPDLC2CASH_AB4_0704_RAD_006	EPDLC2CASH_AB4/0704_RAD	蝙蝠侠	If he's a disgruntled employee out for revenge, then this is about more than just stealing weapons tech.	如果他是个心怀不满、想报仇的员工，那事情就不只是偷武器技术那么简单了。
+EPDLC2CASH_AB4_0704_RAD_007	EPDLC2CASH_AB4/0704_RAD	阿尔弗雷德	Fries' lab is under quarantine - some kind of accident.	弗莱斯的实验室正在隔离，出了某种事故。
+EPDLC2CASH_AB4_0704_RAD_008	EPDLC2CASH_AB4/0704_RAD	蝙蝠侠	I'm on my way back to GothCorp now.	我现在正回哥谭集团去。
+EPDLC2CASH_AB4_0704_RAD_002	EPDLC2CASH_AB4/0704_RAD	蝙蝠侠	See what you can find in the GothCorp database.	你看看，能从哥谭集团的数据库里找到什么。
+EPDLC2CASH_AB5_0728_PSO_001	EPDLC2CASH_AB5/0728_PSO	哥谭集团广播	Security breach in the organics lab. Lockdown protocols in effect.	有机实验室安保遭到突破。封锁程序已启动。
+EPDLC2CASH_AB5_0730_IWC_001	EPDLC2CASH_AB5/0730_IWC	企鹅人混混5	Once Fitzy gets here, we are going to rip this place apart until we find a way to get Penguin out of his …er… situation.	等菲茨一到，咱们就把这地方翻个底朝天，直到找出办法，把企鹅人从他那……呃……处境里弄出来。
+EPDLC2CASH_AB5_0730_IWC_002	EPDLC2CASH_AB5/0730_IWC	企鹅人混混5	And then, we're gonna open up this Mister Freeze like a can a'tuna.	然后，咱们要像开金枪鱼罐头一样，把这个急冻人撬开。
+EPDLC2CASH_AB5_0732_IWC_001	EPDLC2CASH_AB5/0732_IWC	壮汉1	Fitzy's here t'save your sorry asses.	菲茨来救你们这帮可怜虫了。
+EPDLC2CASH_AB5_0734_RAD_001	EPDLC2CASH_AB5/0734_RAD	蝙蝠侠	Gordon. I need GCPD and an ambulance at GothCorp to clean up a mess.	戈登。我需要GCPD和一辆救护车到哥谭集团来收拾残局。
+EPDLC2CASH_AB5_0734_RAD_002	EPDLC2CASH_AB5/0734_RAD	詹姆斯·戈登	I've got messes to clean up all over the city. Even Wayne Manor's been hit tonight - your pal, Freeze.	全城到处都有残局等着我收拾。今晚连韦恩庄园都遭了袭击，是你的朋友，急冻人干的。
+EPDLC2CASH_AB5_0734_RAD_003	EPDLC2CASH_AB5/0734_RAD	蝙蝠侠	That's who the ambulance is for.	救护车就是给他的。
+EPDLC2CASH_AB5_0734_RAD_004	EPDLC2CASH_AB5/0734_RAD	詹姆斯·戈登	Are you going to leave me a suspect who retains the use of his legs?	你能不能给我留一个还能走路的嫌犯？
+EPDLC2CASH_AB5_0734_RAD_005	EPDLC2CASH_AB5/0734_RAD	蝙蝠侠	No promises.	不保证。
+EPDLC2CASH_AB5_0740_IWC_001	EPDLC2CASH_AB5/0740_IWC	蝙蝠侠	My Thermal Gloves should work on the ice blocking that door.	我的加热手套，应该能对付堵住那扇门的冰。
+EPDLC2CASH_AB5_0744_IWC_001	EPDLC2CASH_AB5/0744_IWC	企鹅人混混4	I'm just sayin' - if Mister Freeze took out Penguin, maybe we're workin' for the wrong guy.	我就是说，要是急冻人干掉了企鹅人，也许咱们跟错人了。
+EPDLC2CASH_AB5_0744_IWC_002	EPDLC2CASH_AB5/0744_IWC	企鹅人混混5	And you think Penguin's just gonna let you switch gangs?	你以为企鹅人会让你换帮派？
+EPDLC2CASH_AB5_0744_IWC_003	EPDLC2CASH_AB5/0744_IWC	企鹅人混混4	Well, I don't -	这个，我不——
+EPDLC2CASH_AB5_0744_IWC_004	EPDLC2CASH_AB5/0744_IWC	企鹅人混混5	Freeze don't even have a gang, otherwise, why would he hire Penguin?	急冻人连个帮派都没有，不然的话，他干嘛雇企鹅人？
+EPDLC2CASH_AB5_0744_IWC_005	EPDLC2CASH_AB5/0744_IWC	企鹅人混混4	Then maybe it's a good time to join his gang - first in, ya know? Guy like that's gonna need muscle sooner or later.	那说不定，现在正是加入他帮派的好时候，头一个加入，懂吧？他那样的人，早晚会需要打手。
+EPDLC2CASH_AB5_0744_IWC_006	EPDLC2CASH_AB5/0744_IWC	企鹅人混混5	Hmm. Now you're makin' sense.	嗯。你这话说得有道理了。
+EPDLC2CASH_AB5_0751_PSO_001	EPDLC2CASH_AB5/0751_PSO	哥谭集团广播	Danger. Cryogenic reactor has failed. Containment breach in progress.	危险。低温反应堆故障。密封正在破裂。
+EPDLC2CASH_AB5_0751_PSO_002	EPDLC2CASH_AB5/0751_PSO	哥谭集团广播	Emergency. Please engage manual reactor shutdown.	紧急情况。请启动反应堆手动关闭程序。
+EPDLC2CASH_AB5_0751_PSO_003	EPDLC2CASH_AB5/0751_PSO	哥谭集团广播	Danger. Cryogenic reactor breach. Please evacuate.	危险。低温反应堆破裂。请撤离。
+EPDLC2CASH_AB5_0752_CIN_001	EPDLC2CASH_AB5/0752_CIN	企鹅人混混2	Is that - the Bat's in there! I thought he was gone!	那是——那只蝙蝠在里头！我还以为他走了！
+EPDLC2CASH_AB5_0753_IWC_001	EPDLC2CASH_AB5/0753_IWC	企鹅人混混1	HA. He can't get to us. Not while the lab's full of cryovapor.	哈。他过不来的。只要实验室里全是低温蒸汽，他就过不来。
+EPDLC2CASH_AB5_0753_IWC_002	EPDLC2CASH_AB5/0753_IWC	企鹅人混混2	I think we're safe - so long as that cryotank keeps pumping out vapors.	我想咱们很安全，只要那个低温罐还在往外喷蒸汽。
+EPDLC2CASH_AB5_0753_IWC_003	EPDLC2CASH_AB5/0753_IWC	企鹅人混混4	He can't get in here with all that cryovapor… right?	这么多低温蒸汽，他进不来的……对吧？
+EPDLC2CASH_AB5_0753_IWC_004	EPDLC2CASH_AB5/0753_IWC	企鹅人混混5	We're safe. He can't get through that vapor while there's still power to the tank.	咱们很安全。只要那个罐子还有电，他就穿不过那蒸汽。
+EPDLC2CASH_AB5_0753_IWC_005	EPDLC2CASH_AB5/0753_IWC	企鹅人混混5	This ain't the way I planned on spending my New Year's eve.	我原先可没打算这样过我的除夕夜。
+EPDLC2CASH_AB5_0754_IWC_001	EPDLC2CASH_AB5/0754_IWC	企鹅人混混5	I hope the cryovapor kills that bastard.	我希望低温蒸汽弄死那个混蛋。
+EPDLC2CASH_AB5_0754_IWC_002	EPDLC2CASH_AB5/0754_IWC	企鹅人混混3	I thought somebody was supposed to kill that sunova bitch.	我还以为，会有人去杀了那个狗娘养的呢。
+EPDLC2CASH_AB5_0754_IWC_003	EPDLC2CASH_AB5/0754_IWC	企鹅人混混4	He got the first switch.	他搞定第一个开关了。
+EPDLC2CASH_AB5_0754_IWC_004	EPDLC2CASH_AB5/0754_IWC	企鹅人混混1	What's he doin'? I can't see!	他在干什么？我看不见！
+EPDLC2CASH_AB5_0754_IWC_005	EPDLC2CASH_AB5/0754_IWC	企鹅人混混2	He's doin'… somethin'.	他在……弄什么东西。
+EPDLC2CASH_AB5_0755_IWC_001	EPDLC2CASH_AB5/0755_IWC	企鹅人混混4	Do we got a plan beyond the usual shoot'em to hell?	除了平常那套往死里开枪，咱们还有别的计划吗？
+EPDLC2CASH_AB5_0755_IWC_002	EPDLC2CASH_AB5/0755_IWC	企鹅人混混1	The lab's still full of cryovapor and the fans ain't working. I think we're safe.	实验室里还全是低温蒸汽，风扇又不转。我觉得咱们很安全。
+EPDLC2CASH_AB5_0755_IWC_003	EPDLC2CASH_AB5/0755_IWC	企鹅人混混3	If he manages to get the fans back on, that'll suck the vapor out a'that room. Then we charge in shootin'.	要是他能让风扇重新转起来，就会把那个房间里的蒸汽抽走。到时候，咱们就冲进去开枪。
+EPDLC2CASH_AB5_0755_IWC_004	EPDLC2CASH_AB5/0755_IWC	企鹅人混混5	I hope you guys brought extra ammo.	但愿你们都多带了子弹。
+EPDLC2CASH_AB5_0756_CIN_001	EPDLC2CASH_AB5/0756_CIN	企鹅人混混1	Now's our chance! Get in there and blow'em to hell!	现在是咱们的机会！冲进去，把他打成渣！
+EPDLC2CASH_AB5_0758_IWC_001	EPDLC2CASH_AB5/0758_IWC	企鹅人混混4	Guys - Freeze took out the Penguin. And it looks like he drove off the Bat. Maybe this Freeze guy's a better bet for us.	伙计们，急冻人把企鹅人干掉了。看样子，他还把那只蝙蝠赶跑了。也许，跟着这个急冻人，对咱们更有好处。
+EPDLC2CASH_AB5_0758_IWC_002	EPDLC2CASH_AB5/0758_IWC	企鹅人混混1	You keep talkin' like that I'm gonna kick your ass so hard you'll be sittin' down on your face.	你再这么说下去，我就踢你的屁股，踢得你以后只能拿脸坐着。
+EPDLC2CASH_AB5_0758_IWC_003	EPDLC2CASH_AB5/0758_IWC	企鹅人混混4	Hey. I'm just sayin'. Never hurts to keep our options open, y'know?	嘿。我就是说说嘛。多留几条路，总没有坏处，懂吧？
+EPDLC2CASH_AB5_0758_IWC_004	EPDLC2CASH_AB5/0758_IWC	企鹅人混混4	Hey. I'm just sayin'.	嘿。我就是说说嘛。
+EPDLC2CASH_AB5_0780_IWC_001	EPDLC2CASH_AB5/0780_IWC	企鹅人混混5	Oh, crap! That's the Bat!	哦，要命！是那只蝙蝠！
+EPDLC2CASH_AB5_0780_IWC_002	EPDLC2CASH_AB5/0780_IWC	企鹅人混混4	What's he doin' back here?	他又回这里来干什么？
+EPDLC2CASH_AB5_0780_IWC_003	EPDLC2CASH_AB5/0780_IWC	企鹅人混混5	Probably came back for the Penguin.	大概是为了企鹅人回来的。
+EPDLC2CASH_AB5_0782_PSO_001	EPDLC2CASH_AB5/0782_PSO	哥谭集团广播	This area under quarantine. Lockdown protocols in effect. Please evacuate to your designated safe area.	本区域已隔离。封锁程序已启动。请撤离到指定安全区域。
+EPDLC2CASH_AB5_0792_KM1_002	EPDLC2CASH_AB5/0792_KM1	蝙蝠侠	Data analysis indicates that he died from heat stroke, but the control room doesn't show signs of overheating.	数据分析显示，他死于中暑，但控制室里没有过热的迹象。
+EPDLC2CASH_AB5_0792_KM1_001	EPDLC2CASH_AB5/0792_KM1	蝙蝠侠	The security guard's gun is missing, but he didn't die from a gunshot.	保安的枪不见了，但他不是死于枪伤。
+EPDLC2CASH_AB5_0796_KM2_001	EPDLC2CASH_AB5/0796_KM2	蝙蝠侠	Two men struggled. One of them ran out of the lab - that would be the dead security guard I found.	两个人打斗过。其中一个跑出了实验室，那应该就是我找到的那个死掉的保安。
+EPDLC2CASH_AB5_0796_KM2_002	EPDLC2CASH_AB5/0796_KM2	蝙蝠侠	He must have watched the security guard die.	他一定是眼睁睁看着那个保安死去的。
+EPDLC2CASH_AB5_0796_KM2_003	EPDLC2CASH_AB5/0796_KM2	蝙蝠侠	The entire lab is coated in this crystallized condensation. But what caused it?	整个实验室都覆着这种结晶的冷凝物。但它是怎么来的？
+EPDLC2CASH_AB5_0797_KM3_001	EPDLC2CASH_AB5/0797_KM3	蝙蝠侠	These palm prints are a match for Victor Fries.	这些掌印跟维克托·弗莱斯的吻合。
+EPDLC2CASH_AB5_0797_KM3_002	EPDLC2CASH_AB5/0797_KM3	蝙蝠侠	He must have watched the security guard die.	他一定是眼睁睁看着那个保安死去的。
+EPDLC2CASH_AB5_0798_KM3_001	EPDLC2CASH_AB5/0798_KM3	蝙蝠侠	There was a physical confrontation between Victor and three men - one assailant beat Victor with a handgun.	维克托跟三个人发生过肢体冲突，其中一个袭击者用手枪砸了维克托。
+EPDLC2CASH_AB5_0798_KM3_002	EPDLC2CASH_AB5/0798_KM3	蝙蝠侠	When he fell, Victor knocked the cryo-cannon off of it's mount.	他倒下的时候，维克托把低温炮从底座上撞了下来。
+EPDLC2CASH_AB5_0798_KM3_003	EPDLC2CASH_AB5/0798_KM3	蝙蝠侠	The cannon fired and triggered an explosion.	低温炮开火，引发了爆炸。
+EPDLC2CASH_AB5_0798_KM3_004	EPDLC2CASH_AB5/0798_KM3	蝙蝠侠	The shock wave knocked the handgun free from the assailant's hand.	冲击波把手枪从袭击者手里震掉了。
+EPDLC2CASH_AB5_0798_KM3_005	EPDLC2CASH_AB5/0798_KM3	蝙蝠侠	A plume of cyro-chemicals was released. It enveloped Victor and one of the men, but the assailant must have made it out of the lab safely.	一团低温化学物质释放出来。它包住了维克托和其中一个人，但那个袭击者一定安全地逃出了实验室。
+EPDLC2CASH_AB5_0798_KM3_006	EPDLC2CASH_AB5/0798_KM3	蝙蝠侠	I need to find that handgun - it may have evidence I can use to identify the assailant.	我得找到那把手枪，上面可能有我能用的证据，可以查出袭击者的身份。
+EPDLC2CASH_AB5_0800_KM4_001	EPDLC2CASH_AB5/0800_KM4	蝙蝠侠	Extreme pressure built up inside the tank when ice sealed these outtakes.	冰封住这些出口，罐子里积聚了极大的压力。
+EPDLC2CASH_AB5_0800_KM4_002	EPDLC2CASH_AB5/0800_KM4	蝙蝠侠	It appears that this guard was frozen by the cryovapors from the resulting explosion.	看来，这个保安是被随后爆炸产生的低温蒸汽冻住的。
+EPDLC2CASH_AB5_0801_KM5_001	EPDLC2CASH_AB5/0801_KM5	蝙蝠侠	The evidence suggests the guard was frozen before the tank ruptured - perhaps by Freeze's cryocannon.	证据表明，那个保安在罐子破裂之前就被冻住了，也许是急冻人的低温炮干的。
+EPDLC2CASH_AB5_0801_KM5_002	EPDLC2CASH_AB5/0801_KM5	蝙蝠侠	These DNA traces are a match for Victor Fries.	这些DNA痕迹跟维克托·弗莱斯的吻合。
+EPDLC2CASH_AB5_0801_KM5_003	EPDLC2CASH_AB5/0801_KM5	蝙蝠侠	Spatter analysis suggests a blunt impact - someone assaulted Freeze with a weapon.	喷溅分析表明，是钝器撞击，有人用武器袭击了急冻人。
+EPDLC2CASH_AB5_0801_KM5_004	EPDLC2CASH_AB5/0801_KM5	蝙蝠侠	The cannon was knocked over and fired.	低温炮被撞翻，开了火。
+EPDLC2CASH_AB5_0801_KM5_005	EPDLC2CASH_AB5/0801_KM5	蝙蝠侠	When the tank exploded, it released a plume of cryochemicals.	罐子爆炸时，释放出一团低温化学物质。
+EPDLC2CASH_AB5_0801_KM5_006	EPDLC2CASH_AB5/0801_KM5	蝙蝠侠	The plume enveloped Freeze and the guard, but the shockwave knocked the assailant clear.	那团东西包住了急冻人和那个保安，但冲击波把袭击者震开了。
+EPDLC2CASH_AB5_0802_KM7_001	EPDLC2CASH_AB5/0802_KM7	蝙蝠侠	This fluid was frozen when the cryo-tank exploded and preserved these tracks.	低温罐爆炸时，这摊液体冻住了，把这些轮印保留了下来。
+EPDLC2CASH_AB5_0802_KM7_002	EPDLC2CASH_AB5/0802_KM7	蝙蝠侠	Someone must have wheeled a cyro-capsule out of the lab before the accident.	一定有人在事故发生之前，把一个低温舱从实验室里推了出去。
+EPDLC2CASH_AB5_0802_KM7_003	EPDLC2CASH_AB5/0802_KM7	蝙蝠侠	These scuff marks indicate a struggle.	这些擦痕说明有过打斗。
+EPDLC2CASH_AB5_0802_KM7_004	EPDLC2CASH_AB5/0802_KM7	蝙蝠侠	Victor tried to stop the men as they took the cryo-capsule.	那些人要把低温舱拿走，维克托想拦住他们。
+EPDLC2CASH_AB5_0802_KM7_005	EPDLC2CASH_AB5/0802_KM7	蝙蝠侠	So, Victor initiated the attack that set off this altercation.	所以，是维克托先动的手，引起了这场争斗。
+EPDLC2CASH_AB5_0850_CIN_001	EPDLC2CASH_AB5/0850_CIN	蝙蝠侠	Odd. Freeze was secretly doing research on Huntington's Chorea. But this is a cryogenic weapons lab.	奇怪。急冻人在偷偷研究亨廷顿舞蹈症。可这里是低温武器实验室。
+EPDLC2CASH_AB5_0850_CIN_002	EPDLC2CASH_AB5/0850_CIN	蝙蝠侠	The test subject was... Nora Fries.	实验对象是……诺拉·弗莱斯。
+EPDLC2CASH_AB5_0850_CIN_003	EPDLC2CASH_AB5/0850_CIN	蝙蝠侠	Now I know what happened here.	现在我知道这里发生过什么了。
+EPDLC2CASH_AB5_0860_CIN_001	EPDLC2CASH_AB5/0860_CIN	蝙蝠侠	Boyle hired Victor to help advance the secret cryoweapons program within GothCorp. In exchange, Boyle agreed to devote GothCorp resources to finding a cure for Nora's Huntington's.	博伊尔雇了维克托，帮忙推进哥谭集团内部秘密的低温武器计划。作为交换，博伊尔答应，用哥谭集团的资源，为诺拉的亨廷顿病寻找治疗方法。
+EPDLC2CASH_AB5_0860_CIN_002	EPDLC2CASH_AB5/0860_CIN	蝙蝠侠	But Boyle was more interested in how Victor had managed to put Nora into cryostasis.	但博伊尔更感兴趣的是，维克托是怎么让诺拉进入低温休眠的。
+EPDLC2CASH_AB5_0860_CIN_003	EPDLC2CASH_AB5/0860_CIN	蝙蝠侠	When Victor realized that Boyle had no intention of following through on their deal, he decided to do the Huntington's research himself.	维克托意识到，博伊尔根本不打算履行约定，就决定自己研究亨廷顿病。
+EPDLC2CASH_AB5_0860_CIN_004	EPDLC2CASH_AB5/0860_CIN	蝙蝠侠	But Boyle didn't like that.	但博伊尔不喜欢这样。
+EPDLC2CASH_AB5_0860_CIN_005	EPDLC2CASH_AB5/0860_CIN	蝙蝠侠	The cryochemical cocktail altered Victor's metabolism, as well the guard's.	那团低温化学混合物，改变了维克托的新陈代谢，那个保安的也一样。
+EPDLC2CASH_AB5_0860_CIN_006	EPDLC2CASH_AB5/0860_CIN	蝙蝠侠	Boyle escaped ahead of the plume and had the lab quarantined.	博伊尔赶在那团东西前面逃了出来，然后把实验室隔离了。
+EPDLC2CASH_AB5_0860_CIN_007	EPDLC2CASH_AB5/0860_CIN	蝙蝠侠	Victor survived. But he knew that leaving the super-cooled lab would kill him.	维克托活了下来。但他知道，离开那间超冷的实验室，他就会死。
+EPDLC2CASH_AB5_0860_CIN_008	EPDLC2CASH_AB5/0860_CIN	蝙蝠侠	So he built himself a suit and utilized an organic supercoolant to keep his core temperature subzero.	所以他给自己造了一套战衣，用一种有机超级冷却剂，把自己的核心体温保持在零度以下。
+EPDLC2CASH_AB5_0860_CIN_009	EPDLC2CASH_AB5/0860_CIN	蝙蝠侠	All of this violence. He's just trying to save his dying wife.	这么多暴力。他只是想救他快要死去的妻子。
+EPDLC2CASH_AB5_0880_RAD_001	EPDLC2CASH_AB5/0880_RAD	蝙蝠侠	Alfred. Send Gordon the evidence I've gathered on Boyle's crimes.	阿尔弗雷德。把我收集到的博伊尔的罪证发给戈登。
+EPDLC2CASH_AB5_0880_RAD_002	EPDLC2CASH_AB5/0880_RAD	阿尔弗雷德	I'm sorry, Master Bruce. I know you had high hopes for what Ferris could do for Gotham.	我很遗憾，布鲁斯少爷。我知道，您曾经对费里斯能为哥谭做的事，寄予厚望。
+EPDLC2CASH_AB5_0880_RAD_003	EPDLC2CASH_AB5/0880_RAD	蝙蝠侠	That doesn't matter now. Victor's plan was never to kill Boyle - he needs Boyle's security access to get his wife out of GothCorp. That's all he wants.	现在那不重要了。维克托的计划从来不是杀死博伊尔。他需要博伊尔的安全权限，才能把他的妻子从哥谭集团带出来。他想要的就只有这个。
+EPDLC2CASH_AB5_0880_RAD_004	EPDLC2CASH_AB5/0880_RAD	阿尔弗雷德	And now, you're going to stop him.	而现在，您要去阻止他。
+EPDLC2CASH_AB5_0880_RAD_005	EPDLC2CASH_AB5/0880_RAD	蝙蝠侠	I have to.	我必须这么做。
+EPDLC2CASH_AB5_0880_RAD_006	EPDLC2CASH_AB5/0880_RAD	阿尔弗雷德	And are you still going to need that gurney?	那您还需要那张轮床吗？
+EPDLC2CASH_AB5_0880_RAD_007	EPDLC2CASH_AB5/0880_RAD	蝙蝠侠	I am. But not for Victor.	需要。但不是给维克托用的。
+EPDLC2CASH_AB5_0890_PSO_001	EPDLC2CASH_AB5/0890_PSO	企鹅人	You know what I'm gonna do when I get out a'here? I'm gonna 'ave Candy pour me a nice, hot bath.	你知道我从这里出去以后，要干什么吗？我要叫坎迪给我放一大缸热乎乎的洗澡水。
+EPDLC2CASH_AB5_0890_PSO_002	EPDLC2CASH_AB5/0890_PSO	企鹅人	And then I'm gonna drown you in it!	然后，我要把你淹死在里头！
+EPDLC2CASH_AB5_0890_PSO_003	EPDLC2CASH_AB5/0890_PSO	企鹅人混混4	I'm tryin' boss. This ice is tough.	我在努力了，老大。这冰硬得很。
+EPDLC2CASH_AB5_0890_PSO_004	EPDLC2CASH_AB5/0890_PSO	企鹅人	Are you completely and utterly dense?	你是不是彻彻底底的笨蛋？
+EPDLC2CASH_AB5_0890_PSO_005	EPDLC2CASH_AB5/0890_PSO	企鹅人	Get - get over 'ere you numpty bugger! Put your scrawny little neck in my 'and so I can strangle some sense into you!	给我——给我过来，你这个蠢货！把你那瘦巴巴的小脖子放到我手里，好让我掐得你长点脑子！
+EPDLC2CASH_AB5_0890_PSO_006	EPDLC2CASH_AB5/0890_PSO	企鹅人混混4	Boss, you gotta calm down. We'll get you out a'there. Somehow.	老大，你得冷静。我们会把你弄出去的。总会有办法的。
+EPDLC2CASH_AB5_0894_SCO_001	EPDLC2CASH_AB5/0894_SCO	企鹅人	You gonna get me out a'this damn iceberg?	你要把我从这该死的冰山里弄出去吗？
+EPDLC2CASH_AB5_0894_SCO_002	EPDLC2CASH_AB5/0894_SCO	蝙蝠侠	You're good right where you are.	你待在那里就挺好。
+EPDLC2CASH_AB5_0894_SCO_003	EPDLC2CASH_AB5/0894_SCO	企鹅人	But - you can't leave me here. I'll freeze to death.	可是——你不能把我扔在这里。我会冻死的。
+EPDLC2CASH_AB5_0894_SCO_004	EPDLC2CASH_AB5/0894_SCO	蝙蝠侠	Not my problem.	不关我的事。
+EPDLC2CASH_AB5_0894_SCO_005	EPDLC2CASH_AB5/0894_SCO	企鹅人	Oh. So, you've come back to gloat, 'ave ya? I'll 'ang you with that bloody cape. You 'ear me!?	哦。所以你是回来看我笑话的，是吧？我要拿你那件该死的披风吊死你。你听见没有！？
+EPDLC2CASH_AB5_0896_IWC_001	EPDLC2CASH_AB5/0896_IWC	企鹅人	You can't leave me 'ere, Batman. I'm freezin' to death!	你不能把我扔在这里，蝙蝠侠。我要冻死了！
+EPDLC2CASH_AB5_0896_IWC_002	EPDLC2CASH_AB5/0896_IWC	企鹅人	You're a cold-hearted bastard, you know that?	你真是个冷血的混蛋，你知道吗？
+EPDLC2CASH_AB5_0896_IWC_003	EPDLC2CASH_AB5/0896_IWC	企鹅人	C'mon, Batman. You've got a price, yeah? Name it - it's yours.	拜托，蝙蝠侠。你总有个价钱吧？你开个价，就归你了。
+EPDLC2CASH_AB5_0896_IWC_004	EPDLC2CASH_AB5/0896_IWC	企鹅人	Let's be reasonable. You're not gonna let me die 'ere now are ya. …Are ya?	咱们讲讲道理吧。你不会让我死在这里的吧，对吧。……对吧？
+EPDLC2CASH_AB5_0896_IWC_005	EPDLC2CASH_AB5/0896_IWC	企鹅人	I'm gonna make your life a livin' 'ell. You hear me you pointy-eared freak!?	我要让你的日子过得跟下地狱一样。你听见没有，你这尖耳朵怪胎！？
+EPDLC2CASH_AB5_0920_RAD_001	EPDLC2CASH_AB5/0920_RAD	蝙蝠侠	Gordon. Did you receive the evidence against Boyle?	戈登。你收到博伊尔的罪证了吗？
+EPDLC2CASH_AB5_0920_RAD_002	EPDLC2CASH_AB5/0920_RAD	詹姆斯·戈登	Impressive work. The case against Boyle's a lock.	干得漂亮。博伊尔的案子铁证如山。
+EPDLC2CASH_AB5_0920_RAD_003	EPDLC2CASH_AB5/0920_RAD	蝙蝠侠	I left Cobblepot in the Propellant Facility. Bring an ice pick.	我把科波特留在推进剂设施里了。带一把碎冰锥来。
+EPDLC2CASH_AB5_0920_RAD_004	EPDLC2CASH_AB5/0920_RAD	詹姆斯·戈登	And what about Freeze?	那急冻人呢？
+EPDLC2CASH_AB5_0920_RAD_005	EPDLC2CASH_AB5/0920_RAD	蝙蝠侠	I'll provide you with the supercoolant he needs to survive, but you need to build him a refrigerated cell - he'll die outside of that suit.	我会给你提供他活命需要的超级冷却剂，但你得给他造一间冷冻牢房，他离开那套战衣就会死。
+EPDLC2CASH_AB5_0920_RAD_006	EPDLC2CASH_AB5/0920_RAD	詹姆斯·戈登	You know, you told me I was going to need an ambulance for this guy.	你知道吗，你跟我说过，这家伙我得给他叫救护车。
+EPDLC2CASH_AB5_0920_RAD_007	EPDLC2CASH_AB5/0920_RAD	蝙蝠侠	And?	所以呢？
+EPDLC2CASH_AB5_0920_RAD_008	EPDLC2CASH_AB5/0920_RAD	詹姆斯·戈登	And given the trail of fractured ribs and ruptured spleens you leave in your wake, I guess I'm a little confused.	看看你一路留下的断肋骨和破脾脏，我想我有点糊涂了。
+EPDLC2CASH_AB5_0920_RAD_009	EPDLC2CASH_AB5/0920_RAD	詹姆斯·戈登	I mean, all of a sudden you've got a soft spot for some madman bent on revenge?	我是说，你怎么突然对一个一心报仇的疯子，心软起来了？
+EPDLC2CASH_AB5_0920_RAD_010	EPDLC2CASH_AB5/0920_RAD	蝙蝠侠	He's not after revenge.	他不是为了报仇。
+EPDLC2CASH_AB5_0930_CIN_001	EPDLC2CASH_AB5/0930_CIN	费里斯·博伊尔	You're a peon, Victor. A pleb. What are you without me, huh? You've got nothing. No money. No resources. Everything around you, I built. Without me, you'd still be turning animals into ice cubes.	你是个苦力，维克托。一个下等人。没有我，你算什么，啊？你什么都没有。没有钱。没有资源。你周围的一切，都是我建起来的。没有我，你现在还在把动物变成冰块呢。
+EPDLC2CASH_AB5_0930_CIN_002	EPDLC2CASH_AB5/0930_CIN	急冻人	Your body core temperature is dangerously low, Ferris. All I want is to get Nora and leave.	你的核心体温低得危险，费里斯。我想要的，只是把诺拉带走，然后离开。
+EPDLC2CASH_AB5_0930_CIN_003	EPDLC2CASH_AB5/0930_CIN	费里斯·博伊尔	I'm not giving you the code. I'll see you both dead before I give you a damn thing.	我不会给你密码。在我给你任何东西之前，我会先看着你们俩都死掉。
+EPDLC2CASH_AB5_0930_CIN_004	EPDLC2CASH_AB5/0930_CIN	急冻人	Then join me in my fate… and freeze.	那就跟我一起承受我的命运吧……冻结吧。
+EPDLC2CASH_AB5_0940_IWC_001	EPDLC2CASH_AB5/0940_IWC	费里斯·博伊尔	You don't have the guts to do it.	你没那个胆量。
+EPDLC2CASH_AB5_0940_IWC_002	EPDLC2CASH_AB5/0940_IWC	急冻人	Keep stalling and the cold will do it for me.	你再拖下去，寒冷就会替我动手。
+EPDLC2CASH_AB5_0940_IWC_003	EPDLC2CASH_AB5/0940_IWC	费里斯·博伊尔	You stole from me, Victor. You thought I'd just let that go?	你偷了我的东西，维克托。你以为我会就这么算了？
+EPDLC2CASH_AB5_0940_IWC_004	EPDLC2CASH_AB5/0940_IWC	急冻人	You still have time, Boyle. Or are you so empty you have nothing to live for?	你还有时间，博伊尔。还是说，你空虚得连活下去的理由都没有？
+EPDLC2CASH_AB5_0940_IWC_005	EPDLC2CASH_AB5/0940_IWC	费里斯·博伊尔	You'll never save your wife. Look at you. You're out of ideas.	你永远救不了你妻子。看看你自己。你已经没有主意了。
+EPDLC2CASH_AB5_0940_IWC_006	EPDLC2CASH_AB5/0940_IWC	急冻人	A few more degrees below zero and we'll see if I need any.	再低几度，咱们就能看看，我还需不需要主意。
+EPDLC2CASH_AB5_0942_IWC_001	EPDLC2CASH_AB5/0942_IWC	费里斯·博伊尔	You stole from me, Victor. You thought I'd just let that go?	你偷了我的东西，维克托。你以为我会就这么算了？
+EPDLC2CASH_AB5_0942_IWC_002	EPDLC2CASH_AB5/0942_IWC	急冻人	You still have time, Boyle. Or are you so empty you have nothing to live for?	你还有时间，博伊尔。还是说，你空虚得连活下去的理由都没有？
+EPDLC2CASH_AB5_0944_IWC_001	EPDLC2CASH_AB5/0944_IWC	费里斯·博伊尔	You'll never save your wife. Look at you. You're out of ideas.	你永远救不了你妻子。看看你自己。你已经没有主意了。
+EPDLC2CASH_AB5_0944_IWC_002	EPDLC2CASH_AB5/0944_IWC	急冻人	A few more degrees below zero and we'll see if I need any.	再低几度，咱们就能看看，我还需不需要主意。
+EPDLC2CASH_AB5_0950_CIN_001	EPDLC2CASH_AB5/0950_CIN	蝙蝠侠	Victor. You have to let him go.	维克托。你得放他走。
+EPDLC2CASH_AB5_0950_CIN_003	EPDLC2CASH_AB5/0950_CIN	急冻人	I'm taking my wife. You can't stop me.	我要带走我的妻子。你阻止不了我。
+EPDLC2CASH_AB5_0950_CIN_004	EPDLC2CASH_AB5/0950_CIN	蝙蝠侠	I know the truth. And so will the police. Boyle will face judgment for his crimes.	我知道真相。警察也会知道。博伊尔会为他的罪行受到审判。
+EPDLC2CASH_AB5_0950_CIN_005	EPDLC2CASH_AB5/0950_CIN	费里斯·博伊尔	It - it was accident! You don't know what you're talking about!	那——那是意外！你根本不知道自己在说什么！
+EPDLC2CASH_AB5_0950_CIN_007	EPDLC2CASH_AB5/0950_CIN	急冻人	Nothing matters. Do you understand? Nothing but my Nora.	什么都不重要。你明白吗？除了我的诺拉，什么都不重要。
+EPDLC2CASH_AB5_0950_CIN_008	EPDLC2CASH_AB5/0950_CIN	蝙蝠侠	You've endangered lives all over this city. Nora would never have wanted this!	你让全城那么多人都陷入了危险。诺拉绝不会想要这样！
+EPDLC2CASH_AB5_0950_CIN_009	EPDLC2CASH_AB5/0950_CIN	急冻人	No. What she wants is to live a long life in the warmth of the sun, her hand in mine.	不对。她想要的是，在温暖的阳光下活很久很久，她的手握在我的手里。
+EPDLC2CASH_AB5_0950_CIN_010	EPDLC2CASH_AB5/0950_CIN	急冻人	But because of him, she'll only feel the icy touch of a man whose emotions run as cold as the blood in his veins!	可是因为他，她只能感受到一个男人冰冷的触碰，那个男人的感情，跟他血管里的血一样冷！
+EPDLC2CASH_AB5_0950_CIN_002	EPDLC2CASH_AB5/0950_CIN	费里斯·博伊尔	P-Put a bullet in this maniac!	给——给这个疯子一颗子弹！
+EPDLC2CASH_AB5_1010_CIN_004	EPDLC2CASH_AB5/1010_CIN	急冻人	You let him win!	你让他赢了！
+EPDLC2CASH_AB5_1010_CIN_001	EPDLC2CASH_AB5/1010_CIN	急冻人	I should have killed him - I should have killed you both.	我应该杀了他，我应该把你们俩都杀了。
+EPDLC2CASH_AB5_1010_CIN_002	EPDLC2CASH_AB5/1010_CIN	急冻人	Why didn't I just kill him?	我为什么没有直接杀了他？
+EPDLC2CASH_AB5_1010_CIN_003	EPDLC2CASH_AB5/1010_CIN	急冻人	You've killed her.	你害死了她。
+EPDLC2CASH_AB5_1020_CIN_002	EPDLC2CASH_AB5/1020_CIN	费里斯·博伊尔	Thanks for doing the heavy lifting, Batman.	谢谢你干了苦力活，蝙蝠侠。
+EPDLC2CASH_AB5_1020_CIN_003	EPDLC2CASH_AB5/1020_CIN	费里斯·博伊尔	But you shouldn't have stuck your nose in my business.	可你不该来管我的闲事。
+EPDLC2CASH_AB5_1030_CIN_001	EPDLC2CASH_AB5/1030_CIN	费里斯·博伊尔	And here I thought I was going to have a problem explaining what happened in your lab.	我本来还以为，我很难解释你实验室里发生的事呢。
+EPDLC2CASH_AB5_1030_CIN_003	EPDLC2CASH_AB5/1030_CIN	费里斯·博伊尔	I mean, the police are never going to look at me after what you did! And with this bat-freak dead, there won't be anyone left to say otherwise.	我是说，出了你做的那些事，警察绝对不会怀疑到我头上！等这个蝙蝠怪胎一死，就再也没有人能说不是这样了。
+EPDLC2CASH_AB5_1030_CIN_004	EPDLC2CASH_AB5/1030_CIN	急冻人	Nora!	诺拉！
+EPDLC2CASH_AB5_1030_CIN_008	EPDLC2CASH_AB5/1030_CIN	费里斯·博伊尔	And that just leaves you.	那就只剩下你了。
+EPDLC2CASH_AB5_1030_CIN_010	EPDLC2CASH_AB5/1030_CIN	急冻人	Please - you can save her. You just have to bypass the -	求求你，你能救她。你只要绕过——
+EPDLC2CASH_AB5_1030_CIN_011	EPDLC2CASH_AB5/1030_CIN	费里斯·博伊尔	No, Victor. She dies. But I'll keep you alive just long enough to see her go.	不，维克托。她死定了。但我会让你活到刚好看见她走。
+EPDLC2CASH_AB5_1030_CIN_005	EPDLC2CASH_AB5/1030_CIN	哥谭集团广播	Please bypass -	请绕过——
+EPDLC2CASH_AB5_1030_CIN_007	EPDLC2CASH_AB5/1030_CIN	哥谭集团广播	Bypass complete. Please restore cryogenic containment power.	绕过完成。请恢复低温密封供电。
+EPDLC2CASH_AB5_1040_IWC_001	EPDLC2CASH_AB5/1040_IWC	费里斯·博伊尔	You always were a whiny sonuva bitch.	你从来都是个爱哭鬼，狗娘养的。
+EPDLC2CASH_AB5_1040_IWC_002	EPDLC2CASH_AB5/1040_IWC	费里斯·博伊尔	Look up at me. I want to see defeat in your eyes.	抬头看着我。我要在你眼睛里看到失败。
+EPDLC2CASH_AB5_1040_IWC_003	EPDLC2CASH_AB5/1040_IWC	费里斯·博伊尔	Failure. Not a word I'm familiar with.	失败。这个词，我可不熟。
+EPDLC2CASH_AB5_1050_CSA_001	EPDLC2CASH_AB5/1050_CSA	费里斯·博伊尔	Huh!?	啊！？
+EPDLC2CASH_AB5_1050_CSA_002	EPDLC2CASH_AB5/1050_CSA	蝙蝠侠	Take a seat… humanitarian.	坐下吧……人道主义者。
+EPDLC2CASH_AB5_1050_CSA_003	EPDLC2CASH_AB5/1050_CSA	蝙蝠侠	The people...	人民……
+EPDLC2CASH_AB5_1050_CSA_004	EPDLC2CASH_AB5/1050_CSA	蝙蝠侠	Have heard enough...	已经听够了……
+EPDLC2CASH_AB5_1050_CSA_005	EPDLC2CASH_AB5/1050_CSA	蝙蝠侠	Out of you!	你的鬼话！
+EPDLC2CASH_AB5_1060_CIN_001	EPDLC2CASH_AB5/1060_CIN	哥谭集团广播	Cryogenic containment restored.	低温密封已恢复。
+EPDLC2CASH_AB5_1060_CIN_002	EPDLC2CASH_AB5/1060_CIN	蝙蝠侠	I'm sorry, Victor. I can't give you peace.	对不起，维克托。我给不了你安宁。
+EPDLC2CASH_AB5_1060_CIN_003	EPDLC2CASH_AB5/1060_CIN	蝙蝠侠	But I can give you justice.	但我能给你正义。
+EPDLC2CASH_AB5_1070_CIN_001	EPDLC2CASH_AB5/1070_CIN	蝙蝠侠	Gordon. Is it done?	戈登。办好了吗？
+EPDLC2CASH_AB5_1070_CIN_003	EPDLC2CASH_AB5/1070_CIN	蝙蝠侠	What about Victor?	维克托怎么样了？
+EPDLC2CASH_AB5_1070_CIN_004	EPDLC2CASH_AB5/1070_CIN	詹姆斯·戈登	He's doing fine. I got the uh... cryogenic coolant you left.	他没什么大碍。我收到你留下的，呃……低温冷却剂了。
+EPDLC2CASH_AB5_1070_CIN_005	EPDLC2CASH_AB5/1070_CIN	蝙蝠侠	You're going to have to rig up some kind of special facility to keep him alive outside of that suit.	你得弄一间特别的设施，才能让他在离开那套战衣以后活下来。
+EPDLC2CASH_AB5_1070_CIN_006	EPDLC2CASH_AB5/1070_CIN	詹姆斯·戈登	You know, you told me I was going to need an ambulance for Freeze.	你知道吗，你跟我说过，得给急冻人叫救护车。
+EPDLC2CASH_AB5_1070_CIN_007	EPDLC2CASH_AB5/1070_CIN	蝙蝠侠	And?	所以呢？
+EPDLC2CASH_AB5_1070_CIN_008	EPDLC2CASH_AB5/1070_CIN	詹姆斯·戈登	And, given the trail of fractured ribs and ruptured spleens we're finding tonight, I guess I'm a little confused.	看看我们今晚找到的断肋骨和破脾脏，我想我有点糊涂了。
+EPDLC2CASH_AB5_1070_CIN_009	EPDLC2CASH_AB5/1070_CIN	詹姆斯·戈登	I mean, you're telling me you've got a soft spot for some madman bent on revenge?	我是说，你这是在告诉我，你对一个一心报仇的疯子，心软了？
+EPDLC2CASH_AB5_1070_CIN_010	EPDLC2CASH_AB5/1070_CIN	蝙蝠侠	He wasn't after revenge.	他不是为了报仇。
+EPDLC2CASH_AB5_1070_CIN_002	EPDLC2CASH_AB5/1070_CIN	詹姆斯·戈登	Eh... it wasn't me. One of my ...deep undercovers.	呃……不是我。是我的一个……很深的卧底。
+EPDLC2CASH_AB5_1070_PSO_001	EPDLC2CASH_AB5/1070_PSO	新闻主播4	Breaking news out of North Gotham at this hour where protest has turned to celebration. Under extreme pressure from Gotham's citizens, Mayor Hill has just announced his resignation.	突发新闻，来自北哥谭，此时此刻，抗议已经变成了庆祝。在哥谭市民的巨大压力之下，希尔市长刚刚宣布辞职。
+EPDLC2CASH_AB5_1070_PSO_002	EPDLC2CASH_AB5/1070_PSO	新闻主播4	While Hill has not ruled out a possible run for re-election in the new year, his resignation means that Peter Grogan will likely not be the next police commissioner of Gotham.	虽然希尔没有排除在新的一年再次参选的可能，但他的辞职意味着，彼得·格罗根很可能不会成为哥谭下一任警察局长。
+EPDLC2CASH_AB5_1070_PSO_003	EPDLC2CASH_AB5/1070_PSO	新闻主播4	Speculation has already begun about who the new mayor will appoint as commissioner with many pundits naming GCPD Captain James Gordon as the front runner.	人们已经开始猜测，新市长会任命谁当局长，许多评论员认为，GCPD的詹姆斯·戈登警长是最热门的人选。
+EPDLC2CASH_AB5_1070_PSO_004	EPDLC2CASH_AB5/1070_PSO	新闻主播4	And now to South Gotham where Vicki Vale brings us this live report.	现在，我们来看南哥谭，维琪·维尔为我们带来现场报道。
+EPDLC2CASH_AB5_1070_PSO_005	EPDLC2CASH_AB5/1070_PSO	维琪·维尔	Thanks, Janine. I'm standing at the corporate headquarters of GothCorp where Captain Gordon has confirmed that GothCorp CEO, Ferris Boyle, has been taken into police custody.	谢谢，珍妮。我现在就在哥谭集团总部，戈登警长已经确认，哥谭集团首席执行官费里斯·博伊尔已经被警方拘留。
+EPDLC2CASH_AB5_1070_PSO_006	EPDLC2CASH_AB5/1070_PSO	维琪·维尔	Police report that Mister Boyle, stands accused of manslaughter, extortion, and attempted murder - shocking accusations given that just earlier tonight he accepted the Wayne Foundation's award for Humanitarian of the Year.	警方报告说，博伊尔先生被控过失杀人、勒索和谋杀未遂，这些指控令人震惊，因为就在今晚早些时候，他刚刚领取了韦恩基金会颁发的年度人道主义者奖。
+EPDLC2CASH_AB5_1070_PSO_007	EPDLC2CASH_AB5/1070_PSO	维琪·维尔	Also in custody is the notoriously elusive underworld crime boss, Oswald Cobblepot, better known as the Penguin. As well as a GothCorp cryogenicist, Victor Fries.	同时被拘留的，还有以行踪难觅著称的黑道老大，奥斯瓦尔德·科波特，也就是人们熟知的企鹅人。还有哥谭集团的低温学家，维克托·弗莱斯。
+EPDLC2CASH_AB5_1070_PSO_008	EPDLC2CASH_AB5/1070_PSO	维琪·维尔	Mr. Fries is being held under heavy guard at Gotham General receiving treatment for an undisclosed medical condition.	弗莱斯先生正在哥谭综合医院接受治疗，病情没有公布，并有重兵把守。
+EPDLC2CASH_AB5_1070_PSO_009	EPDLC2CASH_AB5/1070_PSO	维琪·维尔	Quincy Sharp has suggested that Mr. Fries is yet another example of the type of criminal that needs the specialized care that only Arkham Asylum can provide.	昆西·夏普表示，弗莱斯先生又是一个例子，说明有一类罪犯需要专门的照护，而这只有阿卡姆疯人院能提供。
+EPDLC2CASH_AB5_1070_PSO_010	EPDLC2CASH_AB5/1070_PSO	维琪·维尔	Police credit these arrests to solid police work, but this reporter suspects the vigilante known as the Batman had more than a small role to play.	警方把这些逮捕归功于扎实的警务工作，但本台记者怀疑，那位人称蝙蝠侠的义警，在其中起的作用可不小。
+EPDLC2CASH_AB5_1070_PSO_011	EPDLC2CASH_AB5/1070_PSO	维琪·维尔	On a personal note, I owe Batman a debt of gratitude for rescuing me from almost certain death earlier this evening. So, thank you, Batman. For all of us. Back to you, Janine.	就我个人来说，今晚早些时候，蝙蝠侠把我从几乎必死的境地中救了出来，我欠他一个人情。所以，谢谢你，蝙蝠侠。代表我们所有人。交还给你，珍妮。
+EPDLC2CASH_AB5_1070_PSO_012	EPDLC2CASH_AB5/1070_PSO	新闻主播4	Thank you, Vicki. The Batman continues to be one of the top stories this holiday season. So, as we here at GNN wish you all a happy and safe New Year's Eve, we'll leave you with just a few of the comments you've made about Gotham's caped crusader.	谢谢你，维琪。蝙蝠侠仍然是这个节日季最热门的话题之一。那么，GNN全体同仁祝您度过一个快乐、平安的除夕夜，同时，我们还要送上几条观众评论，都是大家说哥谭披风斗士的话。
+EPDLC2CASH_AB5_1070_PSO_013	EPDLC2CASH_AB5/1070_PSO	哥谭集团保安1	I was surrounded. Next thing I know, BAM! BOOM! KA-POW! The bastards are all on the ground, KO'd. I didn't even see him comin'!	我被包围了。一转眼，砰！轰！咔嘣！那帮混蛋全躺在地上，昏过去了。我根本没看见他是怎么来的！
+EPDLC2CASH_AB5_1070_PSO_014	EPDLC2CASH_AB5/1070_PSO	司仪	It was all a blur. He just wooshed in out of nowhere!	一切都太快了，我都没看清。他不知道从哪“嗖”地一下就冲进来了！
+EPDLC2CASH_AB5_1070_PSO_015	EPDLC2CASH_AB5/1070_PSO	警官3	Listen, I'm a cop - I can't condone what he does. But I can be grateful he's doin' it.	听着，我是个警察，我不能认同他做的事。但我可以感激他在做。
+EPDLC2CASH_AB5_1070_PSO_016	EPDLC2CASH_AB5/1070_PSO	企鹅人混混3	Oh, he's real alright. I got the bruises to prove it. He's real, he's ruthless, and there ain't nothin' in this world that's gonna stop him.	哦，他是真的，没错。我身上的淤青就是证明。他是真的，他下手无情，这世界上没有什么能拦得住他。
+EPDLC2CASH_AB5_1080_RAD_001	EPDLC2CASH_AB5/1080_RAD	阿尔弗雷德	Congratulations, Sir. Victor, Ferris, and even that scoundrel Cobblepot are all in custody. Shall we call it a night then?	恭喜您，先生。维克托、费里斯，连科波特那个无赖，都被拘留了。那么，今晚就到这里？
+EPDLC2CASH_AB5_1082_RAD_001	EPDLC2CASH_AB5/1082_RAD	蝙蝠侠	Not yet, Alfred. There's still work to be done.	还没有，阿尔弗雷德。还有事要做。
+EPDLC2CASH_AB5_1084_RAD_001	EPDLC2CASH_AB5/1084_RAD	蝙蝠侠	Feel free to turn in. I may patrol South Gotham for a while.	你尽管去睡吧。我可能要在南哥谭巡逻一会儿。
+EPDLC2CASH_AB5_1086_RAD_001	EPDLC2CASH_AB5/1086_RAD	阿尔弗雷德	Very good. Oh, and a very happy new year to you, Master Bruce.	好的。哦，还有，祝您新年快乐，布鲁斯少爷。
+EPDLC2CASH_AB5_1086_RAD_002	EPDLC2CASH_AB5/1086_RAD	蝙蝠侠	And to you, old friend.	你也一样，老朋友。
+EPDLC2CASH_AB5_0798_KM4_001	EPDLC2CASH_AB5/0798_KM4	蝙蝠侠	This DNA belongs to Victor Fries - someone assaulted Victor with a weapon.	这份DNA属于维克托·弗莱斯，有人用武器袭击了维克托。
+EPDLC2CASH_AB5_0798_KM4_002	EPDLC2CASH_AB5/0798_KM4	蝙蝠侠	The DNA smearing indicates two men were shoved into the cryo-cannon.	DNA涂抹的样子表明，有两个人被推到了低温炮上。
+EPDLC2CASH_AB5_0798_KM4_003	EPDLC2CASH_AB5/0798_KM4	蝙蝠侠	The accidental cannon fire caused an explosion which released a plume of cryo-chemicals.	低温炮意外开火，引发爆炸，释放出一团低温化学物质。
+EPDLC2CASH_AB5_0798_KM4_004	EPDLC2CASH_AB5/0798_KM4	蝙蝠侠	The plume enveloped Victor and the other man, but the assailant was knocked clear by the initial shockwave.	那团东西包住了维克托和另一个人，但袭击者被最初的冲击波震开了。
+EPDLC2CASH_AB5_0802_KM4_001	EPDLC2CASH_AB5/0802_KM4	蝙蝠侠	This fluid was frozen when the cryo-tank exploded and preserved these tracks.	低温罐爆炸时，这摊液体冻住了，把这些轮印保留了下来。
+EPDLC2CASH_AB5_0802_KM4_002	EPDLC2CASH_AB5/0802_KM4	蝙蝠侠	Someone must have wheeled a cyro-capsule out of the lab.	一定有人把一个低温舱从实验室里推了出去。
+EPDLC2CASH_AB5_0802_KM4_003	EPDLC2CASH_AB5/0802_KM4	蝙蝠侠	These scuff marks indicate a struggle.	这些擦痕说明有过打斗。
+EPDLC2CASH_AB5_0802_KM4_004	EPDLC2CASH_AB5/0802_KM4	蝙蝠侠	Victor tried to stop the men as they took the cryo-capsule.	那些人要把低温舱拿走，维克托想拦住他们。
+EPDLC2CASH_AB5_0802_KM4_005	EPDLC2CASH_AB5/0802_KM4	蝙蝠侠	So, Victor initiated the attack that set off this altercation.	所以，是维克托先动的手，引起了这场争斗。
+EPDLC2CASH_AB5_0870_RAD_001	EPDLC2CASH_AB5/0870_RAD	蝙蝠侠	Alfred. Boyle has been extorting Victor, and tried to murder him.	阿尔弗雷德。博伊尔一直在勒索维克托，还想杀了他。
+EPDLC2CASH_AB5_0870_RAD_002	EPDLC2CASH_AB5/0870_RAD	阿尔弗雷德	I'm sorry, Master Bruce. I know you had high hopes for what Ferris could do for Gotham.	我很遗憾，布鲁斯少爷。我知道，您曾经对费里斯能为哥谭做的事，寄予厚望。
+EPDLC2CASH_AB5_0870_RAD_003	EPDLC2CASH_AB5/0870_RAD	蝙蝠侠	That doesn't matter now. I understand what Victor is after: his plan was never to kill Boyle or to steal weapons - he needs Boyle's security access to get his wife out of GothCorp.	现在那不重要了。我明白维克托想要什么了：他的计划从来不是杀死博伊尔，或者偷武器。他需要博伊尔的安全权限，才能把他的妻子从哥谭集团带出来。
+EPDLC2CASH_AB5_0870_RAD_004	EPDLC2CASH_AB5/0870_RAD	阿尔弗雷德	So, Victor is the victim here.	所以，维克托才是受害者。
+EPDLC2CASH_AB5_0870_RAD_005	EPDLC2CASH_AB5/0870_RAD	蝙蝠侠	I know what you're saying, Alfred. But victim or no, this rampage has to stop.	我明白你的意思，阿尔弗雷德。但不管他是不是受害者，这场暴行都必须停下来。
+EPDLC2CASH_AB5_1070_RAD_001	EPDLC2CASH_AB5/1070_RAD	蝙蝠侠	Gordon. Did you receive the evidence against Boyle?	戈登。你收到博伊尔的罪证了吗？
+EPDLC2CASH_AB5_1070_RAD_002	EPDLC2CASH_AB5/1070_RAD	詹姆斯·戈登	Impressive work. The case against Boyle's a lock.	干得漂亮。博伊尔的案子铁证如山。
+EPDLC2CASH_AB5_1070_RAD_003	EPDLC2CASH_AB5/1070_RAD	詹姆斯·戈登	And what about Freeze?	那急冻人呢？
+EPDLC2CASH_AB5_1070_RAD_004	EPDLC2CASH_AB5/1070_RAD	急冻人	Why didn't I just kill him?	我为什么没有直接杀了他？
+EPDLC2CASH_AB5_1070_RAD_005	EPDLC2CASH_AB5/1070_RAD	蝙蝠侠	I'll provide you with the supercoolant he needs to survive, but you need to build him a refrigerated cell - he'll die outside of that suit.	我会给你提供他活命需要的超级冷却剂，但你得给他造一间冷冻牢房，他离开那套战衣就会死。
+EPDLC2CASH_AB5_1070_RAD_006	EPDLC2CASH_AB5/1070_RAD	詹姆斯·戈登	You know, you told me I was going to need an ambulance for this guy.	你知道吗，你跟我说过，这家伙我得给他叫救护车。
+EPDLC2CASH_AB5_1070_RAD_007	EPDLC2CASH_AB5/1070_RAD	蝙蝠侠	And?	所以呢？
+EPDLC2CASH_AB5_1070_RAD_008	EPDLC2CASH_AB5/1070_RAD	詹姆斯·戈登	And given the trail of fractured ribs and ruptured spleens you leave in your wake, I guess I'm a little confused.	看看你一路留下的断肋骨和破脾脏，我想我有点糊涂了。
+EPDLC2CASH_AB5_1070_RAD_009	EPDLC2CASH_AB5/1070_RAD	詹姆斯·戈登	I mean, what? All of a sudden you've got a soft spot for some madman bent on revenge?	我是说，怎么了？你怎么突然对一个一心报仇的疯子，心软起来了？
+EPDLC2CASH_AB5_1070_RAD_010	EPDLC2CASH_AB5/1070_RAD	蝙蝠侠	He wasn't after revenge.	他不是为了报仇。
+EPDLC2CASH_AB5_1100_OBF_001	EPDLC2CASH_AB5/1100_OBF	急冻人	And now your blood runs as cold as mine.	现在，你的血跟我的一样冷了。
+EPDLC2CASH_AB5_1100_OBF_003	EPDLC2CASH_AB5/1100_OBF	急冻人	The thought of killing a man should turn my stomach, but as I look at you now I feel… nothing.	杀人的念头，本该让我反胃，可是现在看着你，我感觉到的……什么都没有。
+EPDLC2CASH_AB5_1100_OBF_002	EPDLC2CASH_AB5/1100_OBF	急冻人	Nothing will stand between me and my Nora. Nothing, and no one.	什么都不能挡在我和我的诺拉之间。什么都不能，谁都不能。
+EPDLC2CASH_AB5_1100_OBF_004	EPDLC2CASH_AB5/1100_OBF	急冻人	The thought of killing a man should turn my stomach, but as I look at you now I feel... nothing.	杀人的念头，本该让我反胃，可是现在看着你，我感觉到的……什么都没有。
+EPDLC2CASH_AB5_1110_OBF_001	EPDLC2CASH_AB5/1110_OBF	企鹅人	What's a'matter, Brucey boy? D'ja choke on the pate?	怎么了，小布鲁斯？你被肝酱噎着了？
+EPDLC2CASH_AB5_1120_OBF_001	EPDLC2CASH_AB5/1120_OBF	企鹅人	And THAT'S how you ring in the New Year!	“这”才叫辞旧迎新！
+EPDLC2CASH_AB5_1120_OBF_002	EPDLC2CASH_AB5/1120_OBF	企鹅人	Break out the Champagne, boys! I think it's goin' to be a very, very good year.	开香槟吧，弟兄们！我想，这会是非常、非常好的一年。
+BossBarksDLC2_Freeze_ALFRED_Hints_Panel_001	BossBarksDLC2_Freeze/Alfred	阿尔弗雷德	Sir, you need to find the control panels for those cryogenerators and disable them!	先生，您得找到那些低温发生器的控制面板，把它们关掉！
+BossBarksDLC2_Freeze_ALFRED_IceTip_001	BossBarksDLC2_Freeze/Alfred	阿尔弗雷德	That room is filled with ice formations, Master Bruce. I suggest you use them to your advantage.	那个房间里到处是冰，布鲁斯少爷。我建议您好好利用它们。
+BossBarksDLC2_Freeze_ALFRED_Hints_Panel_002	BossBarksDLC2_Freeze/Alfred	阿尔弗雷德	Sir, you can overload those cryogenerators using your Thermal Gloves. Look for the control panels.	先生，您可以用加热手套，让那些低温发生器过载。寻找控制面板吧。
+BossBarksDLC2_Freeze_BM_Stage2MeleeAttempt_001	BossBarksDLC2_Freeze/BM	蝙蝠侠	I'm going to have to be tactical to defeat that suit's defenses.	要打破那套战衣的防御，我得讲究战术。
+BossBarksDLC2_Freeze_BM_Stage2MeleeAttempt_002	BossBarksDLC2_Freeze/BM	蝙蝠侠	The cooling unit on the back of Freeze's suit is vulnerable to attack.	急冻人战衣背后的冷却装置，容易遭到攻击。
+BossBarksDLC2_Freeze_BM_Stage2MeleeAttempt_003	BossBarksDLC2_Freeze/BM	蝙蝠侠	Taking Freeze head on while he's in that suit isn't going to work.	他穿着那套战衣的时候，正面跟他硬拼是没用的。
+BossBarksDLC2_Freeze_BM_LastTakeDown_003	BossBarksDLC2_Freeze/BM	蝙蝠侠	If I can get underneath him, I can take him from below.	如果我能到他底下，就能从下面放倒他。
+BossBarksDLC2_Freeze_FREEZE_TransStage2_001	BossBarksDLC2_Freeze/Freeze	急冻人	Let's see how well you do when the air freezes in your lungs.	我们来看看，空气在你肺里结冰的时候，你还能怎么样。
+BossBarksDLC2_Freeze_FREEZE_Stage3Waiting_001	BossBarksDLC2_Freeze/Freeze	急冻人	Why didn't I just kill him?	我为什么没有直接杀了他？
+BossBarksDLC2_Freeze_FREEZE_Stage1FreezeThug_001	BossBarksDLC2_Freeze/Freeze	急冻人	Stay out of my way.	别挡我的路。
+BossBarksDLC2_Freeze_FREEZE_Stage1FrozeBM_001	BossBarksDLC2_Freeze/Freeze	急冻人	He's immobilized!	他动不了了！
+BossBarksDLC2_Freeze_FREEZE_Stage1LoudNoiseReact_001	BossBarksDLC2_Freeze/Freeze	急冻人	Find the source of that noise!	找到那声音的来源！
+BossBarksDLC2_Freeze_FREEZE_Stage1ReactSmoke_001	BossBarksDLC2_Freeze/Freeze	急冻人	You think this smoke will hide you?	你以为这烟能藏住你？
+BossBarksDLC2_Freeze_FREEZE_Stage1SpotBM_001	BossBarksDLC2_Freeze/Freeze	急冻人	There you are!	你在这里！
+BossBarksDLC2_Freeze_FREEZE_Stage1SpotBMAnnounce_001	BossBarksDLC2_Freeze/Freeze	急冻人	He's in the open!	他暴露了！
+BossBarksDLC2_Freeze_FREEZE_Stage1TauntBM_001	BossBarksDLC2_Freeze/Freeze	急冻人	I am taking Nora. You cannot stop me.	我要带走诺拉。你阻止不了我。
+BossBarksDLC2_Freeze_FREEZE_Stage2Backup_001	BossBarksDLC2_Freeze/Freeze	急冻人	He's here!	他在这里！
+BossBarksDLC2_Freeze_FREEZE_Stage2BrokenLOS_001	BossBarksDLC2_Freeze/Freeze	急冻人	He's escaped!	他逃脱了！
+BossBarksDLC2_Freeze_FREEZE_Stage2FindAttacker_001	BossBarksDLC2_Freeze/Freeze	急冻人	Find him!	找到他！
+BossBarksDLC2_Freeze_FREEZE_Stage2FreezeThug_001	BossBarksDLC2_Freeze/Freeze	急冻人	Fools!	蠢货！
+BossBarksDLC2_Freeze_FREEZE_Stage2FrozenGargoyle_001	BossBarksDLC2_Freeze/Freeze	急冻人	I'll box you in, Batman.	我会把你困住的，蝙蝠侠。
+BossBarksDLC2_Freeze_FREEZE_Stage2ManDown_001	BossBarksDLC2_Freeze/Freeze	急冻人	This man should have been more careful.	这个人应该更小心一点。
+BossBarksDLC2_Freeze_FREEZE_Stage2MeleeCharge_001	BossBarksDLC2_Freeze/Freeze	急冻人	You will not stand in my way!	你别想挡我的路！
+BossBarksDLC2_Freeze_FREEZE_Stage2MeleeSuccess_001	BossBarksDLC2_Freeze/Freeze	急冻人	This suit gives me strength.	这套战衣给了我力量。
+BossBarksDLC2_Freeze_FREEZE_Stage2OrderSearch_001	BossBarksDLC2_Freeze/Freeze	急冻人	I want him found.	我要你们找到他。
+BossBarksDLC2_Freeze_FREEZE_Stage2Patrol_001	BossBarksDLC2_Freeze/Freeze	急冻人	Damn you, Batman, for forcing my hand.	该死的，蝙蝠侠，是你逼我出手的。
+BossBarksDLC2_Freeze_FREEZE_Stage2ReactGadget_001	BossBarksDLC2_Freeze/Freeze	急冻人	My suit protects me from such pitiful technology.	我的战衣能保护我，不受这种可悲的技术影响。
+BossBarksDLC2_Freeze_FREEZE_Stage2ReactHitGadget_001	BossBarksDLC2_Freeze/Freeze	急冻人	Your technology is inferior Batman.	你的技术比不上我的，蝙蝠侠。
+BossBarksDLC2_Freeze_FREEZE_Stage2ReactSmoke_001	BossBarksDLC2_Freeze/Freeze	急冻人	I am not affected by these parlor tricks.	这些小把戏对我没用。
+BossBarksDLC2_Freeze_FREEZE_Stage2ReactVanished_001	BossBarksDLC2_Freeze/Freeze	急冻人	Do not test my patience.	不要考验我的耐心。
+BossBarksDLC2_Freeze_FREEZE_Stage2RespondAlarm_001	BossBarksDLC2_Freeze/Freeze	急冻人	What do you see?	你们看见什么了？
+BossBarksDLC2_Freeze_FREEZE_Stage2Startled_001	BossBarksDLC2_Freeze/Freeze	急冻人	Hmm?	嗯？
+BossBarksDLC2_Freeze_FREEZE_Stage2TDRecover_001	BossBarksDLC2_Freeze/Freeze	急冻人	You are resourceful. I'll give you that.	你很有办法。这一点我承认。
+BossBarksDLC2_Freeze_FREEZE_Stage2Vanished_001	BossBarksDLC2_Freeze/Freeze	急冻人	You can't run forever.	你不可能永远逃下去。
+BossBarksDLC2_Freeze_FREEZE_Stage2Vent_001	BossBarksDLC2_Freeze/Freeze	急冻人	You're running out of hiding spots, Batman.	你快没有地方可藏了，蝙蝠侠。
+BossBarksDLC2_Freeze_FREEZE_Stage2BackupCall_001	BossBarksDLC2_Freeze/Freeze	急冻人	Where are the rest of you? Get in here and honor our bargain.	你们其他人在哪？进来，履行我们的约定。
+BossBarksDLC2_Freeze_FREEZE_TransStage3_001	BossBarksDLC2_Freeze/Freeze	急冻人	No! Nora!	不！诺拉！
+BossBarksDLC2_Freeze_FREEZE_GenericTaunts_001	BossBarksDLC2_Freeze/Freeze	急冻人	You should be helping me, Batman, not fighting me.	你应该帮我，蝙蝠侠，而不是跟我打。
+BossBarksDLC2_Freeze_FREEZE_Stage2ReactWarning1_001	BossBarksDLC2_Freeze/Freeze	急冻人	He's at tank one!	他在一号罐那里！
+BossBarksDLC2_Freeze_FREEZE_Stage2ReactWarning2_001	BossBarksDLC2_Freeze/Freeze	急冻人	He's at tank two!	他在二号罐那里！
+BossBarksDLC2_Freeze_FREEZE_Stage2ReactWarning3_001	BossBarksDLC2_Freeze/Freeze	急冻人	He's at tank three!	他在三号罐那里！
+BossBarksDLC2_Freeze_FREEZE_Stage1ReactCryo3_001	BossBarksDLC2_Freeze/Freeze	急冻人	Do not let him disable the last reactor!	不要让他关掉最后一座反应堆！
+BossBarksDLC2_Freeze_FREEZE_Stage1ReactCryo1_001	BossBarksDLC2_Freeze/Freeze	急冻人	He's targeting the reactors!	他的目标是反应堆！
+BossBarksDLC2_Freeze_FREEZE_Stage3Waiting_002	BossBarksDLC2_Freeze/Freeze	急冻人	Hang on, Nora. I've almost got you.	坚持住，诺拉。我就快接到你了。
+BossBarksDLC2_Freeze_FREEZE_Stage1FreezeThug_002	BossBarksDLC2_Freeze/Freeze	急冻人	Pay attention, damn you!	集中精神，该死的！
+BossBarksDLC2_Freeze_FREEZE_Stage1FrozeBM_002	BossBarksDLC2_Freeze/Freeze	急冻人	Now! While he's frozen!	快！趁他被冻住！
+BossBarksDLC2_Freeze_FREEZE_Stage1LoudNoiseReact_002	BossBarksDLC2_Freeze/Freeze	急冻人	He's given away his position!	他暴露了自己的位置！
+BossBarksDLC2_Freeze_FREEZE_Stage1ReactSmoke_002	BossBarksDLC2_Freeze/Freeze	急冻人	Smoke will not mask your heat, Batman.	烟雾掩盖不了你的体温，蝙蝠侠。
+BossBarksDLC2_Freeze_FREEZE_Stage1SpotBM_002	BossBarksDLC2_Freeze/Freeze	急冻人	I've got you!	抓住你了！
+BossBarksDLC2_Freeze_FREEZE_Stage1SpotBMAnnounce_002	BossBarksDLC2_Freeze/Freeze	急冻人	He's right there!	他就在那里！
+BossBarksDLC2_Freeze_FREEZE_Stage1TauntBM_002	BossBarksDLC2_Freeze/Freeze	急冻人	Do you have any idea what Boyle was doing to her!?	你知道博伊尔在对她做什么吗！？
+BossBarksDLC2_Freeze_FREEZE_Stage2Backup_002	BossBarksDLC2_Freeze/Freeze	急冻人	Get him!	抓住他！
+BossBarksDLC2_Freeze_FREEZE_Stage2BrokenLOS_002	BossBarksDLC2_Freeze/Freeze	急冻人	How did he escape?	他是怎么逃脱的？
+BossBarksDLC2_Freeze_FREEZE_Stage2FindAttacker_002	BossBarksDLC2_Freeze/Freeze	急冻人	Search the area.	搜查这片区域。
+BossBarksDLC2_Freeze_FREEZE_Stage2FreezeThug_002	BossBarksDLC2_Freeze/Freeze	急冻人	Incompetence!	无能！
+BossBarksDLC2_Freeze_FREEZE_Stage2FrozenGargoyle_002	BossBarksDLC2_Freeze/Freeze	急冻人	You won't escape that way.	你从那里逃不出去的。
+BossBarksDLC2_Freeze_FREEZE_Stage2ManDown_002	BossBarksDLC2_Freeze/Freeze	急冻人	This is how the Batman rewards incompetence.	这就是蝙蝠侠对无能的回报。
+BossBarksDLC2_Freeze_FREEZE_Stage2MeleeCharge_002	BossBarksDLC2_Freeze/Freeze	急冻人	You are a nuisance!	你真是个麻烦！
+BossBarksDLC2_Freeze_FREEZE_Stage2MeleeSuccess_002	BossBarksDLC2_Freeze/Freeze	急冻人	I am stronger than you, Batman.	我比你强，蝙蝠侠。
+BossBarksDLC2_Freeze_FREEZE_Stage2OrderSearch_002	BossBarksDLC2_Freeze/Freeze	急冻人	Flush him out. I'll do the rest.	把他逼出来。剩下的交给我。
+BossBarksDLC2_Freeze_FREEZE_Stage2Patrol_002	BossBarksDLC2_Freeze/Freeze	急冻人	You want to stop me? Then come out of the shadows!	你想阻止我？那就从阴影里出来！
+BossBarksDLC2_Freeze_FREEZE_Stage2ReactGadget_002	BossBarksDLC2_Freeze/Freeze	急冻人	A child's toy, Batman.	小孩的玩具罢了，蝙蝠侠。
+BossBarksDLC2_Freeze_FREEZE_Stage2ReactHitGadget_002	BossBarksDLC2_Freeze/Freeze	急冻人	You will not stop me with these toys, Batman.	你用这些玩具，阻止不了我，蝙蝠侠。
+BossBarksDLC2_Freeze_FREEZE_Stage2ReactSmoke_002	BossBarksDLC2_Freeze/Freeze	急冻人	You must be desperate to attempt such futile tactics against me.	你一定是走投无路了，才会对我用这种徒劳的招数。
+BossBarksDLC2_Freeze_FREEZE_Stage2ReactVanished_002	BossBarksDLC2_Freeze/Freeze	急冻人	Do not allow him to escape again.	不要再让他逃脱。
+BossBarksDLC2_Freeze_FREEZE_Stage2RespondAlarm_002	BossBarksDLC2_Freeze/Freeze	急冻人	Focus, damn you!	集中精神，该死的！
+BossBarksDLC2_Freeze_FREEZE_Stage2Startled_002	BossBarksDLC2_Freeze/Freeze	急冻人	Where are you?	你在哪里？
+BossBarksDLC2_Freeze_FREEZE_Stage2TDRecover_002	BossBarksDLC2_Freeze/Freeze	急冻人	I built this suit with multiple redundancies.	我造这套战衣的时候，做了多重备用。
+BossBarksDLC2_Freeze_FREEZE_Stage2Vanished_002	BossBarksDLC2_Freeze/Freeze	急冻人	You can't stop me by running away, Batman.	你逃跑，是阻止不了我的，蝙蝠侠。
+BossBarksDLC2_Freeze_FREEZE_Stage2Vent_002	BossBarksDLC2_Freeze/Freeze	急冻人	Soon you'll be stuck in here with me.	很快，你就会跟我一起困在这里。
+BossBarksDLC2_Freeze_FREEZE_Stage2BackupCall_002	BossBarksDLC2_Freeze/Freeze	急冻人	We made a deal. Now get in here and find the Batman.	我们达成了交易。现在，进来，找到蝙蝠侠。
+BossBarksDLC2_Freeze_FREEZE_TransStage3_002	BossBarksDLC2_Freeze/Freeze	急冻人	Nora!	诺拉！
+BossBarksDLC2_Freeze_FREEZE_GenericTaunts_002	BossBarksDLC2_Freeze/Freeze	急冻人	Boyle is the real criminal here, Batman. Help me get my wife and no one else needs to get hurt.	博伊尔才是真正的罪犯，蝙蝠侠。帮我把我的妻子带出来，就不会再有别人受伤。
+BossBarksDLC2_Freeze_FREEZE_Stage3Waiting_003	BossBarksDLC2_Freeze/Freeze	急冻人	I should have just killed him - him and the Bat.	我就该直接杀了他，杀了他和那只蝙蝠。
+BossBarksDLC2_Freeze_FREEZE_Stage1FreezeThug_003	BossBarksDLC2_Freeze/Freeze	急冻人	Leave him! Or suffer the same fate as this fool!	别管他！不然你们就跟这个蠢货一样下场！
+BossBarksDLC2_Freeze_FREEZE_Stage1LoudNoiseReact_003	BossBarksDLC2_Freeze/Freeze	急冻人	That was the Bat. Find him!	是那只蝙蝠。找到他！
+BossBarksDLC2_Freeze_FREEZE_Stage1ReactSmoke_003	BossBarksDLC2_Freeze/Freeze	急冻人	You hope to stop me with a cloud of smoke, Batman?	你指望用一团烟阻止我，蝙蝠侠？
+BossBarksDLC2_Freeze_FREEZE_Stage1SpotBM_003	BossBarksDLC2_Freeze/Freeze	急冻人	The pest shows himself!	那只害虫现身了！
+BossBarksDLC2_Freeze_FREEZE_Stage1SpotBMAnnounce_003	BossBarksDLC2_Freeze/Freeze	急冻人	There he is.	他在那里。
+BossBarksDLC2_Freeze_FREEZE_Stage1TauntBM_003	BossBarksDLC2_Freeze/Freeze	急冻人	I'm not leaving without my wife! Do you hear me!?	没有我的妻子，我不会离开！你听见没有！？
+BossBarksDLC2_Freeze_FREEZE_Stage2Backup_003	BossBarksDLC2_Freeze/Freeze	急冻人	Over here!	看这边！
+BossBarksDLC2_Freeze_FREEZE_Stage2FreezeThug_003	BossBarksDLC2_Freeze/Freeze	急冻人	Imbeciles!	蠢材！
+BossBarksDLC2_Freeze_FREEZE_Stage2FrozenGargoyle_003	BossBarksDLC2_Freeze/Freeze	急冻人	I know you're up there.	我知道你在上面。
+BossBarksDLC2_Freeze_FREEZE_Stage2MeleeCharge_003	BossBarksDLC2_Freeze/Freeze	急冻人	You do not come between a man and his wife!	你不该插到一个男人和他的妻子之间！
+BossBarksDLC2_Freeze_FREEZE_Stage2MeleeSuccess_003	BossBarksDLC2_Freeze/Freeze	急冻人	You will not hinder me much longer, Batman.	你妨碍不了我多久了，蝙蝠侠。
+BossBarksDLC2_Freeze_FREEZE_Stage2OrderSearch_003	BossBarksDLC2_Freeze/Freeze	急冻人	Do not disappoint me.	不要让我失望。
+BossBarksDLC2_Freeze_FREEZE_Stage2Patrol_003	BossBarksDLC2_Freeze/Freeze	急冻人	You have forced me to do this!	是你逼我这么做的！
+BossBarksDLC2_Freeze_FREEZE_Stage2TDRecover_003	BossBarksDLC2_Freeze/Freeze	急冻人	It will take more than that, Batman.	光靠这个可不够，蝙蝠侠。
+BossBarksDLC2_Freeze_FREEZE_TransStage3_003	BossBarksDLC2_Freeze/Freeze	急冻人	Nora. Hang on!	诺拉。坚持住！
+BossBarksDLC2_Freeze_FREEZE_GenericTaunts_003	BossBarksDLC2_Freeze/Freeze	急冻人	My wife will have her cure. And not you, not Boyle, not anyone will stop me from finding it.	我会给我的妻子找到治疗办法。你阻止不了我，博伊尔也不能，任何人都不能。
+BossBarksDLC2_Freeze_FREEZE_Stage1TauntBM_004	BossBarksDLC2_Freeze/Freeze	急冻人	I won't allow my wife to be subjected to any more tests. Do you understand!?	我不会再让我的妻子遭受更多试验。你明白吗！？
+BossBarksDLC2_Freeze_FREEZE_Stage2Backup_004	BossBarksDLC2_Freeze/Freeze	急冻人	There!	那里！
+BossBarksDLC2_Freeze_FREEZE_Stage2MeleeCharge_004	BossBarksDLC2_Freeze/Freeze	急冻人	Now I'll deal with you!	现在，我来对付你！
+BossBarksDLC2_Freeze_FREEZE_Stage2MeleeSuccess_004	BossBarksDLC2_Freeze/Freeze	急冻人	You are weak.	你很弱。
+BossBarksDLC2_Freeze_FREEZE_Stage2Patrol_004	BossBarksDLC2_Freeze/Freeze	急冻人	Well, Batman? Come out and do what you came to do.	怎么样，蝙蝠侠？出来，做你来这里要做的事。
+BossBarksDLC2_Freeze_FREEZE_Stage2TDRecover_004	BossBarksDLC2_Freeze/Freeze	急冻人	My suit is resilient, Batman!	我的战衣很结实，蝙蝠侠！
+BossBarksDLC2_Freeze_FREEZE_TransStage3_004	BossBarksDLC2_Freeze/Freeze	急冻人	I'm coming, Nora.	我来了，诺拉。
+BossBarksDLC2_Freeze_FREEZE_GenericTaunts_004	BossBarksDLC2_Freeze/Freeze	急冻人	Can't you see that we're alike, Batman? Both doing what we must for what is right?	你看不出我们很像吗，蝙蝠侠？都是为了正确的事，做我们必须做的？
+BossBarksDLC2_Freeze_FREEZE_Stage1TauntBM_005	BossBarksDLC2_Freeze/Freeze	急冻人	Do you understand what it's like to have someone taken from you?	你明白自己的亲人被夺走是什么滋味吗？
+BossBarksDLC2_Freeze_FREEZE_Stage2TDRecover_005	BossBarksDLC2_Freeze/Freeze	急冻人	You only anger me.	你只会让我生气。
+BossBarksDLC2_Freeze_FREEZE_TransStage3_005	BossBarksDLC2_Freeze/Freeze	急冻人	No. No!	不。不！
+BossBarksDLC2_Freeze_FREEZE_GenericTaunts_005	BossBarksDLC2_Freeze/Freeze	急冻人	If Boyle had honored our bargain, none of this violence would have been necessary.	如果博伊尔履行了我们的约定，这些暴力本来都不必发生。
+BossBarksDLC2_Freeze_FREEZE_Stage1TauntBM_006	BossBarksDLC2_Freeze/Freeze	急冻人	This is not your concern. It's between Boyle and me.	这跟你没关系。这是博伊尔和我之间的事。
+BossBarksDLC2_Freeze_FREEZE_Stage2MeleeCharge_006	BossBarksDLC2_Freeze/Freeze	急冻人	Stay right there!	别动！
+BossBarksDLC2_Freeze_FREEZE_Stage2TDRecover_006	BossBarksDLC2_Freeze/Freeze	急冻人	My patience wears thin.	我的耐心快用完了。
+BossBarksDLC2_Freeze_FREEZE_Stage1TauntBM_007	BossBarksDLC2_Freeze/Freeze	急冻人	There is no need for this, Batman.	没有必要这样，蝙蝠侠。
+BossBarksDLC2_Freeze_FREEZE_Stage2Patrol_007	BossBarksDLC2_Freeze/Freeze	急冻人	Have you lost your resolve? Mine remains as strong as ever.	你失去决心了吗？我的决心，还是跟以前一样坚定。
+BossBarksDLC2_Freeze_FREEZE_Stage2TDRecover_007	BossBarksDLC2_Freeze/Freeze	急冻人	Try that again.	再试一次吧。
+BossBarksDLC2_Freeze_FREEZE_Stage1TauntBM_008	BossBarksDLC2_Freeze/Freeze	急冻人	If this is how you want it to be, so be it.	如果你想要这样，那就这样吧。
+BossBarksDLC2_Freeze_PT2_BMFrozen_001	BossBarksDLC2_Freeze/PT2	企鹅人混混2	Now you're mine!	现在你是我的了！
+BossBarksDLC2_Freeze_PT2_FreezeFrozenThug_001	BossBarksDLC2_Freeze/PT2	企鹅人混混2	Whoa, man! Take it easy!	哇，老兄！别激动！
+BossBarksDLC2_Freeze_PT2_ReactHeatGloves_001	BossBarksDLC2_Freeze/PT2	企鹅人混混2	Huh?	啊？
+BossBarksDLC2_Freeze_PT2_SeeFrozenThug_001	BossBarksDLC2_Freeze/PT2	企鹅人混混2	Who froze up our pals?	谁把咱们的伙计冻住了？
+BossBarksDLC2_Freeze_PT2_AnswerFreezeBackup_001	BossBarksDLC2_Freeze/PT2	企鹅人混混2	I'm comin'.	我来了。
+BossBarksDLC2_Freeze_PT3_BMFrozen_001	BossBarksDLC2_Freeze/PT3	企鹅人混混3	Ha! The Bat's on ice!	哈！那只蝙蝠冻成冰了！
+BossBarksDLC2_Freeze_PT3_FreezeFrozenThug_001	BossBarksDLC2_Freeze/PT3	企鹅人混混3	Watch it!	小心点！
+BossBarksDLC2_Freeze_PT3_ReactHeatGloves_001	BossBarksDLC2_Freeze/PT3	企鹅人混混3	That don't sound good.	听着不太妙。
+BossBarksDLC2_Freeze_PT3_SeeFrozenThug_001	BossBarksDLC2_Freeze/PT3	企鹅人混混3	I'm beginning to regret this decision.	我开始后悔这个决定了。
+BossBarksDLC2_Freeze_PT3_AnswerFreezeBackup_001	BossBarksDLC2_Freeze/PT3	企鹅人混混3	Right away!	马上来！
+BossBarksDLC2_Freeze_PT4_BMFrozen_001	BossBarksDLC2_Freeze/PT4	企鹅人混混4	You've had it, pal!	你完蛋了，哥们！
+BossBarksDLC2_Freeze_PT4_FreezeFrozenThug_001	BossBarksDLC2_Freeze/PT4	企鹅人混混4	What'd I sign up for?	我到底答应了什么啊？
+BossBarksDLC2_Freeze_PT4_ReactHeatGloves_001	BossBarksDLC2_Freeze/PT4	企鹅人混混4	I hear something!	我听见什么了！
+BossBarksDLC2_Freeze_PT4_SeeFrozenThug_001	BossBarksDLC2_Freeze/PT4	企鹅人混混4	Too late to go back to the Penguin?	现在回去找企鹅人，还来得及吗？
+BossBarksDLC2_Freeze_PT4_AnswerFreezeBackup_001	BossBarksDLC2_Freeze/PT4	企鹅人混混4	Yes, Mister Freeze.	是，急冻人先生。
+BossBarksDLC2_Freeze_PT5_BMFrozen_001	BossBarksDLC2_Freeze/PT5	企鹅人混混5	Froze you up good, didn't he!?	他把你冻得够呛吧！？
+BossBarksDLC2_Freeze_PT5_FreezeFrozenThug_001	BossBarksDLC2_Freeze/PT5	企鹅人混混5	What'd he do!?	他干了什么！？
+BossBarksDLC2_Freeze_PT5_ReactHeatGloves_001	BossBarksDLC2_Freeze/PT5	企鹅人混混5	You hear that?	你听见没有？
+BossBarksDLC2_Freeze_PT5_SeeFrozenThug_001	BossBarksDLC2_Freeze/PT5	企鹅人混混5	Dammit. I knew this guy was crazy.	该死。我就知道这家伙是疯子。
+BossBarksDLC2_Freeze_VoG_NoraDanger_001	BossBarksDLC2_Freeze/VoG	哥谭集团广播	Cryogenic containment failing. Prime subject, Nora Fries, in danger.	低温密封正在失效。主要实验对象，诺拉·弗莱斯，处于危险中。
+BossBarksDLC2_Freeze_VoG_Tank1_001	BossBarksDLC2_Freeze/VoG	哥谭集团广播	Warning. Cryotank one - overload in progress.	警告。一号低温罐正在过载。
+BossBarksDLC2_Freeze_VoG_Tank2_001	BossBarksDLC2_Freeze/VoG	哥谭集团广播	Warning. Cryotank two - overload in progress.	警告。二号低温罐正在过载。
+BossBarksDLC2_Freeze_VoG_Tank3_001	BossBarksDLC2_Freeze/VoG	哥谭集团广播	Warning. Cryotank three - overload in progress.	警告。三号低温罐正在过载。
+BossBarksDLC2_Freeze_VoG_NoraDanger_002	BossBarksDLC2_Freeze/VoG	哥谭集团广播	Containment failure in capsule one. Prime subject, Nora Fries, in danger.	一号舱密封失效。主要实验对象，诺拉·弗莱斯，处于危险中。
+BossBarksDLC2_Freeze_VoG_Tank1_002	BossBarksDLC2_Freeze/VoG	哥谭集团广播	Warning. Containment breach in cryotank one.	警告。一号低温罐密封破裂。
+BossBarksDLC2_Freeze_VoG_Tank2_002	BossBarksDLC2_Freeze/VoG	哥谭集团广播	Warning. Containment breach in cryotank two.	警告。二号低温罐密封破裂。
+BossBarksDLC2_Freeze_VoG_Tank3_002	BossBarksDLC2_Freeze/VoG	哥谭集团广播	Warning. Containment breach in cryotank three.	警告。三号低温罐密封破裂。
+BossBarksDLC2_Freeze_PT1_BMFrozen_001	BossBarksDLC2_Freeze/pt1	企鹅人混混1	Gotcha!	抓住你了！
+BossBarksDLC2_Freeze_PT1_FreezeFrozenThug_001	BossBarksDLC2_Freeze/pt1	企鹅人混混1	Why'd you do that!?	你干嘛要那么做！？
+BossBarksDLC2_Freeze_PT1_ReactHeatGloves_001	BossBarksDLC2_Freeze/pt1	企鹅人混混1	What's that?	那是什么？
+BossBarksDLC2_Freeze_PT1_SeeFrozenThug_001	BossBarksDLC2_Freeze/pt1	企鹅人混混1	Whoa. Why are these guys froze?	哇。这些家伙怎么都冻住了？
+BossBarksDLC2_Freeze_PT1_AnswerFreezeBackup_001	BossBarksDLC2_Freeze/pt1	企鹅人混混1	On my way!	我这就来！
+EPDLC2CASH_AB0_0092_PST_001	EPDLC2CASH_AB0/0092_PST	蝙蝠侠	I can't help these people as Bruce Wayne. I need to suit up.	我以布鲁斯·韦恩的身份，帮不了这些人。我得换上战衣。
+EPDLC2CASH_AB0_0107_PST_001	EPDLC2CASH_AB0/0107_PST	蝙蝠侠	I can't use the clock entrance to the Batcave with all these guests around. I need to use the entrance in the wine cellar.	周围有这么多客人，我不能用大钟那里的入口进蝙蝠洞。我得用酒窖里的入口。
+EPDLC2CASH_AB0_0109_PST_001	EPDLC2CASH_AB0/0109_PST	蝙蝠侠	Those men are armed. I'm going to have to take them down quietly if I don't want to get shot.	那些人有枪。如果不想挨枪子，我就得无声放倒他们。
+EPDLC2CASH_AB0_0170_PST_001	EPDLC2CASH_AB0/0170_PST	蝙蝠侠	Alfred must have put my suit back into storage by the computer.	阿尔弗雷德肯定是把我的战衣收回电脑旁边的储藏柜里了。
+EPDLC2CASH_AB0_0175_PST_001	EPDLC2CASH_AB0/0175_PST	蝙蝠侠	I don't have time to prep the XE Suit for deployment. I'll need Alfred to put the finishing touches on it.	我没有时间准备XE战衣。我得让阿尔弗雷德来完成最后的工作。
+EPDLC2CASH_AB0_0182_PST_001	EPDLC2CASH_AB0/0182_PST	蝙蝠侠	I need to suit up and get back to the manor.	我得换上战衣，回庄园去。
+EPDLC2CASH_AB1_0183_PST_001	EPDLC2CASH_AB1/0183_PST	蝙蝠侠	I need to get back to the manor and find Ferris before Penguin's men do.	我得回庄园去，赶在企鹅人的手下之前找到费里斯。
+EPDLC2CASH_AB1_0184_PST_001	EPDLC2CASH_AB1/0184_PST	蝙蝠侠	I need to get back to the manor and find Ferris.	我得回庄园去，找到费里斯。
+EPDLC2CASH_AB1_0185_PST_001	EPDLC2CASH_AB1/0185_PST	蝙蝠侠	Penguin's men are in the north wing. I need to go back to the tunnel above the training area.	企鹅人的手下在北翼。我得回到训练区上面的那条隧道。
+EPDLC2CASH_AB1_0188_PST_001	EPDLC2CASH_AB1/0188_PST	蝙蝠侠	The only way back to the manor is on the elevator by the training area.	回庄园的唯一办法，就是坐训练区旁边的电梯。
+EPDLC2CASH_AB1_0230_PST_001	EPDLC2CASH_AB1/0230_PST	蝙蝠侠	Still no signal from Alfred.	阿尔弗雷德还是没有信号。
+EPDLC2CASH_AB1_0231_PST_001	EPDLC2CASH_AB1/0231_PST	蝙蝠侠	I'd better find another way into the library.	我最好另找一条路进图书室。
+EPDLC2CASH_AB1_0234_PST_001	EPDLC2CASH_AB1/0234_PST	蝙蝠侠	Dammit, Alfred.	该死，阿尔弗雷德。
+EPDLC2CASH_AB1_0238m_PST_001	EPDLC2CASH_AB1/0238m_PST	蝙蝠侠	I have to get these people to safety, but the Wayne crest is blocking the exit.	我得把这些人带到安全的地方，可韦恩家的家徽挡住了出口。
+EPDLC2CASH_AB1_0300_PSt_001	EPDLC2CASH_AB1/0300_PSt	蝙蝠侠	This door is frozen shut. I'll need to enter the ballroom through the balcony.	这扇门被冻住了。我得从阳台进宴会厅。
+EPDLC2CASH_AB1_0305_PST_001	EPDLC2CASH_AB1/0305_PST	蝙蝠侠	It looks like Freeze isn't the only one with a cryogenic weapon.	看来，有低温武器的，不只急冻人一个。
+EPDLC2CASH_AB1_0308_PST_001	EPDLC2CASH_AB1/0308_PST	蝙蝠侠	Freeze is gone. One of Penguin's goons will know where that chopper's going.	急冻人走了。企鹅人的打手里，总有人知道那架直升机要去哪。
+EPDLC2CASH_AB2_0368_PST_001	EPDLC2CASH_AB2/0368_PST	蝙蝠侠	I should deal with those Anarky followers, but first I need to track down Penguin's dealer and find out where Freeze has taken Ferris.	我应该去对付那些安纳奇的追随者，但我得先找到企鹅人的军火贩子，查出急冻人把费里斯带到哪去了。
+EPDLC2CASH_AB2_0370m_PST_001	EPDLC2CASH_AB2/0370m_PST	蝙蝠侠	If I'm going to find out where Freeze has taken Boyle, I'm going to need to pick up the trail of Penguin's dealer back at that meeting point.	如果想查出急冻人把博伊尔带到哪去了，我就得回那个碰头地点，追查企鹅人军火贩子的踪迹。
+EPDLC2CASH_AB2_0373_PST_001	EPDLC2CASH_AB2/0373_PST	蝙蝠侠	This man is alive. I should see if I can help him once I've secured the area.	这个人还活着。等我控制住这片区域，应该看看能不能帮他。
+EPDLC2CASH_AB2_0375_PST_001	EPDLC2CASH_AB2/0375_PST	蝙蝠侠	Finding Penguin's dealer is the key to finding Freeze. I should scan this area for clues that might tell me where he went.	找到企鹅人的军火贩子，是找到急冻人的关键。我应该扫描这片区域，寻找线索，看他去了哪里。
+EPDLC2CASH_AB2_0377_PST_001	EPDLC2CASH_AB2/0377_PST	蝙蝠侠	Whatever this substance is, it's slowly shutting his systems down - putting him into cryostasis.	不管这是什么物质，它都在慢慢关停他的身体机能，让他进入低温休眠。
+EPDLC2CASH_AB2_0377_PST_002	EPDLC2CASH_AB2/0377_PST	蝙蝠侠	I won't be able to safely remove him from the ice without the Thermal Gloves built into the XE suit.	没有XE战衣内置的加热手套，我没法把他从冰里安全地弄出来。
+EPDLC2CASH_AB2_0420_PST_001	EPDLC2CASH_AB2/0420_PST	蝙蝠侠	It doesn't make sense. GothCorp involved in weapons tech? There's got to be more to this.	说不通。哥谭集团也在搞武器技术？这里头肯定还有别的事。
+EPDLC2CASH_AB3_0442_PST_001	EPDLC2CASH_AB3/0442_PST	蝙蝠侠	Looks like Penguin's men have broken through security.	看来企鹅人的手下已经突破了安保。
+EPDLC2CASH_AB3_0446_PST_001	EPDLC2CASH_AB3/0446_PST	蝙蝠侠	I can't breach this door without GothCorp security codes.	没有哥谭集团的安全密码，我进不了这扇门。
+EPDLC2CASH_AB3_0447_PST_001	EPDLC2CASH_AB3/0447_PST	蝙蝠侠	I should talk to that Security Guard.	我应该去跟那个保安谈谈。
+EPDLC2CASH_AB3_0465_PST_001	EPDLC2CASH_AB3/0465_PST	蝙蝠侠	I should see if that security guard has the codes I need.	我应该看看，那个保安有没有我需要的密码。
+EPDLC2CASH_AB3_0469_PST_001	EPDLC2CASH_AB3/0469_PST	蝙蝠侠	I need to use the codes that guard gave me to get through that security and catch up with Freeze.	我得用那个保安给我的密码通过安保，追上急冻人。
+EPDLC2CASH_AB3_0473_PST_001	EPDLC2CASH_AB3/0473_PST	蝙蝠侠	I don't have access to this door. I need to find another way into the Propellant Facility.	我没有权限进这扇门。我得另找一条路进推进剂设施。
+EPDLC2CASH_AB3_0515_PST_001	EPDLC2CASH_AB3/0515_PST	蝙蝠侠	If I want to break through this barrier of ice, I'd better get to the My Alibi night club before Penguin's men decide to relocate.	如果想打破这道冰障，我最好赶在企鹅人的手下决定转移之前，到“我的不在场证明”夜总会去。
+EPDLC2CASH_AB3_0533_PST_001	EPDLC2CASH_AB3/0533_PST	蝙蝠侠	Without the XE suit, I'd never survive in that cloud of cryovapor.	没有XE战衣，我在那团低温蒸汽里活不下来。
+EPDLC2CASH_AB3_0534m_PST_001	EPDLC2CASH_AB3/0534m_PST	蝙蝠侠	All the exits are sealed in ice.	所有的出口都被冰封住了。
+EPDLC2CASH_AB3_0545_PST_001	EPDLC2CASH_AB3/0545_PST	蝙蝠侠	This cryovapor is lethal. I'll need the XE Suit if I hope to survive inside one of these clouds.	这种低温蒸汽能要人的命。如果想在这种雾里活下来，我就需要XE战衣。
+EPDLC2CASH_AB3_0555_PST_001	EPDLC2CASH_AB3/0555_PST	蝙蝠侠	I should make sure that security guard is safe.	我应该确认那个保安是安全的。
+EPDLC2CASH_AB4_0620_PST_001	EPDLC2CASH_AB4/0620_PST	蝙蝠侠	I'd better get to the My Alibi night club before Penguin's men decide to relocate.	我最好赶在企鹅人的手下决定转移之前，到“我的不在场证明”夜总会去。
+EPDLC2CASH_AB4_0650_PST_001	EPDLC2CASH_AB4/0650_PST	蝙蝠侠	The Thermal Gloves built into this suit should allow me to break up the cryo-ice blocking the door to My Alibi.	这套战衣内置的加热手套，应该能让我打碎堵住“我的不在场证明”大门的低温冰。
+EPDLC2CASH_AB4_0661_PST_001	EPDLC2CASH_AB4/0661_PST	蝙蝠侠	If I Thermocharge a Batarang, I can use it to knock out that frozen security lock.	如果我给蝙蝠镖热充能，就能用它打掉那个冻住的安全锁。
+EPDLC2CASH_AB4_0664m_PST_001	EPDLC2CASH_AB4/0664m_PST	蝙蝠侠	With the Thermal Gloves I should be able to safely release those frozen bar patrons.	有了加热手套，我应该能把那些冻住的酒吧客人安全地放出来。
+EPDLC2CASH_AB4_0674_PST_001	EPDLC2CASH_AB4/0674_PST	蝙蝠侠	Before I can break through the ice in the Propellant Facility, I'm going to need all the components of the cryo-drill.	要想打破推进剂设施里的冰，我得先凑齐低温钻机的所有零件。
+EPDLC2CASH_AB5_0733_PST_001	EPDLC2CASH_AB5/0733_PST	蝙蝠侠	That corridor is filled with cryogenic vapors. I'm going to have to go through the organics lab.	那条走廊里满是低温蒸汽。我得从有机实验室过去。
+EPDLC2CASH_AB5_0742_PST_001	EPDLC2CASH_AB5/0742_PST	蝙蝠侠	I can use a Thermocharged Batarang to bring that ice down on top of those thugs.	我可以用热充能的蝙蝠镖，把那块冰砸到那些混混头上。
+EPDLC2CASH_AB5_0746_PST_001	EPDLC2CASH_AB5/0746_PST	蝙蝠侠	I need to disable those two power conduits to stop that reactor leak. Then I need to ventilate the room of cryovapor.	我得切断那两根电力管道，才能止住反应堆泄漏。然后我得给这个房间通风，排掉低温蒸汽。
+EPDLC2CASH_AB5_0748_PST_001	EPDLC2CASH_AB5/0748_PST	蝙蝠侠	There are power conduits running through the greenhouses. I should be able to disable them with a Thermocharged Batarang.	有电力管道穿过温室。我应该可以用热充能的蝙蝠镖把它们切断。
+EPDLC2CASH_AB5_0749_PST_001	EPDLC2CASH_AB5/0749_PST	蝙蝠侠	I'll need to evacuate this lab of cryovapor before the lockdown protocol on this door is disengaged.	我得先排掉实验室里的低温蒸汽，这扇门的封锁程序才会解除。
+EPDLC2CASH_AB5_0757_PST_001	EPDLC2CASH_AB5/0757_PST	蝙蝠侠	A Thermocharged Batarang could break up the ice encasing that vantage.	热充能的蝙蝠镖也许能打碎包住那个制高点的冰。
+EPDLC2CASH_AB5_0757m_PST_001	EPDLC2CASH_AB5/0757m_PST	蝙蝠侠	I need to kill the control switches and stop the leak before I activate the fans.	我得先弄掉控制开关，止住泄漏，再启动风扇。
+EPDLC2CASH_AB5_0780_PST_001	EPDLC2CASH_AB5/0780_PST	蝙蝠侠	I need to evacuate this lab of cryovapor before the lockdown protocols on this door is disengaged.	我得先排掉实验室里的低温蒸汽，这扇门的封锁程序才会解除。
+EPDLC2CASH_AB5_0785_PST_001	EPDLC2CASH_AB5/0785_PST	蝙蝠侠	I need the supercoolant from Victor's lab to activate the cryodrill.	我需要维克托实验室里的超级冷却剂，来启动低温钻机。
+EPDLC2CASH_AB5_0790_PST_001	EPDLC2CASH_AB5/0790_PST	蝙蝠侠	There's more going on here than a simple accident - this security guard's skin has the same blue coloration as Freeze's.	这里不只是一场普通的事故，这个保安的皮肤，跟急冻人的一样发蓝。
+EPDLC2CASH_AB5_0790_PST_002	EPDLC2CASH_AB5/0790_PST	蝙蝠侠	I should set up a crime scene.	我应该重建犯罪现场。
+EPDLC2CASH_AB5_0794_PST_001	EPDLC2CASH_AB5/0794_PST	蝙蝠侠	This is some kind of crystallized chemical residue.	这是某种结晶的化学残留物。
+EPDLC2CASH_AB5_0794_PST_002	EPDLC2CASH_AB5/0794_PST	蝙蝠侠	Traces lead back into the lab.	痕迹通回实验室。
+EPDLC2CASH_AB5_0795_PST_001	EPDLC2CASH_AB5/0795_PST	蝙蝠侠	The trail ends here. I should scan for more evidence.	踪迹到这里就断了。我应该扫描，寻找更多证据。
+EPDLC2CASH_AB5_0798_PST_001	EPDLC2CASH_AB5/0798_PST	蝙蝠侠	Freeze scavenged what he needed from various prototypes to build himself a supercooled survival suit.	急冻人从各种原型里搜罗需要的东西，给自己造了一套超冷求生服。
+EPDLC2CASH_AB5_0799_PST_001	EPDLC2CASH_AB5/0799_PST	蝙蝠侠	Something was wheeled through this fluid - possibly a gurney.	有什么东西从这摊液体上推过去，可能是一张轮床。
+EPDLC2CASH_AB5_0799_PST_002	EPDLC2CASH_AB5/0799_PST	蝙蝠侠	The fluid must have frozen almost immediately for these tracks to have been preserved.	这摊液体肯定几乎立刻就冻住了，这些轮印才会保留下来。
+EPDLC2CASH_AB5_0800_PST_001	EPDLC2CASH_AB5/0800_PST	蝙蝠侠	DNA analysis confirms the gun was used to bludgeon Victor Fries.	DNA分析证实，那把枪就是用来殴打维克托·弗莱斯的。
+EPDLC2CASH_AB5_0800_PST_002	EPDLC2CASH_AB5/0800_PST	蝙蝠侠	And fingerprint analysis...	而指纹分析……
+EPDLC2CASH_AB5_0800_PST_003	EPDLC2CASH_AB5/0800_PST	蝙蝠侠	Ferris Boyle? It was Ferris. But why? What caused this confrontation?	费里斯·博伊尔？是费里斯。但是为什么？是什么引起了这场冲突？
+EPDLC2CASH_AB5_0801_PST_001	EPDLC2CASH_AB5/0801_PST	蝙蝠侠	DNA analysis confirms the gun was used to bludgeon Victor Fries.	DNA分析证实，那把枪就是用来殴打维克托·弗莱斯的。
+EPDLC2CASH_AB5_0801_PST_002	EPDLC2CASH_AB5/0801_PST	蝙蝠侠	And fingerprint analysis...	而指纹分析……
+EPDLC2CASH_AB5_0801_PST_003	EPDLC2CASH_AB5/0801_PST	蝙蝠侠	Ferris Boyle? It was Ferris. But why? What caused this confrontation?	费里斯·博伊尔？是费里斯。但是为什么？是什么引起了这场冲突？
+EPDLC2CASH_AB5_0802_PST_001	EPDLC2CASH_AB5/0802_PST	蝙蝠侠	I need to find that weapon - it may have evidence I can use to identify the assailant.	我得找到那件武器，上面可能有我能用的证据，可以查出袭击者的身份。
+EPDLC2CASH_AB5_0803_PST_001	EPDLC2CASH_AB5/0803_PST	蝙蝠侠	DNA analysis confirms the gun was used to bludgeon Victor Fries.	DNA分析证实，那把枪就是用来殴打维克托·弗莱斯的。
+EPDLC2CASH_AB5_0803_PST_002	EPDLC2CASH_AB5/0803_PST	蝙蝠侠	And fingerprint analysis shows…	而指纹分析显示……
+EPDLC2CASH_AB5_0803_PST_003	EPDLC2CASH_AB5/0803_PST	蝙蝠侠	Ferris Boyle? It was Ferris.	费里斯·博伊尔？是费里斯。
+EPDLC2CASH_AB5_0804_PST_001	EPDLC2CASH_AB5/0804_PST	蝙蝠侠	Victor scavenged what he needed from various experiments and prototypes to build himself a weaponized survival suit.	维克托从各种实验和原型里搜罗需要的东西，给自己造了一套带武器的求生服。
+EPDLC2CASH_AB5_0804_PST_002	EPDLC2CASH_AB5/0804_PST	蝙蝠侠	Hmm. This plasma is some sort of designer anti-freeze - an organic coolant.	嗯。这种浆液是一种特制的防冻剂，一种有机冷却剂。
+EPDLC2CASH_AB5_0865_PST_001	EPDLC2CASH_AB5/0865_PST	蝙蝠侠	The supercoolant Victor uses in his suit is the same fluid I need for the cryodrill.	维克托在他的战衣里用的超级冷却剂，就是我的低温钻机需要的那种液体。
+EPDLC2CASH_AB5_0870_PST_001	EPDLC2CASH_AB5/0870_PST	蝙蝠侠	I still need to pick up the supercoolant at Victor's workbench.	我还得去维克托的工作台那里，拿超级冷却剂。
+CHAR_DLC2_BATMAN_NoThermalGloves_001	CHAR_DLC2_BATMAN/NoThermalGloves	蝙蝠侠	I can't help this person without the Thermal Gloves built into the XE Suit.	没有XE战衣内置的加热手套，我帮不了这个人。
+CHAR_DLC2_BATMAN_NoThermalGloves_002	CHAR_DLC2_BATMAN/NoThermalGloves	蝙蝠侠	Once Alfred has the XE Suit prepped, I'll be able to come back and release this person.	等阿尔弗雷德准备好XE战衣，我就能回来把这个人放出来。
+CHAR_DLC2_BATMAN_NoThermalGloves_003	CHAR_DLC2_BATMAN/NoThermalGloves	蝙蝠侠	They're in temporary cryostasis. I'll need my Thermal Gloves to safely release them.	他们暂时处于低温休眠。我需要加热手套，才能把他们安全地放出来。
+CHAR_DLC2_BATMAN_NoThermalGloves_004	CHAR_DLC2_BATMAN/NoThermalGloves	蝙蝠侠	I'll come back to help this person once I have my Thermal Gloves.	等我有了加热手套，就回来帮这个人。

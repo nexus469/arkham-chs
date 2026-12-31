@@ -1,0 +1,57 @@
+id	scene	speaker	en	zh
+FRONTEND/BatmobileWeapons/ActivateThugZapper	FRONTEND/BatmobileWeapons		Activate Counter Measures	启动反制措施
+FRONTEND/BatmobileWeapons/BattleMode	FRONTEND/BatmobileWeapons		Battle Mode	战斗模式
+FRONTEND/BatmobileWeapons/BattleModeStrafe	FRONTEND/BatmobileWeapons		Strafe	平移
+FRONTEND/BatmobileWeapons/Fire	FRONTEND/BatmobileWeapons		Fire	发射
+FRONTEND/BatmobileWeapons/FireBatTracker	FRONTEND/BatmobileWeapons		Deploy Vehicle Tracker	发射车辆追踪器
+FRONTEND/BatmobileWeapons/FireCannon	FRONTEND/BatmobileWeapons		Fire 60mm Cannon	发射60毫米火炮
+FRONTEND/BatmobileWeapons/FireChainGun	FRONTEND/BatmobileWeapons		Fire Vulcan Gun	发射火神机枪
+FRONTEND/BatmobileWeapons/FireDroneHackerLv4	FRONTEND/BatmobileWeapons		Drone Hack x 4	入侵无人机 x 4
+FRONTEND/BatmobileWeapons/FireDroneHackerMulti	FRONTEND/BatmobileWeapons		Drone Hack x 3	入侵无人机 x 3
+FRONTEND/BatmobileWeapons/FireDroneHackerPerm	FRONTEND/BatmobileWeapons		Drone Hack x 2	入侵无人机 x 2
+FRONTEND/BatmobileWeapons/FireDroneHackerTemp	FRONTEND/BatmobileWeapons		Drone Hack x 1	入侵无人机 x 1
+FRONTEND/BatmobileWeapons/FireEMP	FRONTEND/BatmobileWeapons		EMP Blast	电磁脉冲
+FRONTEND/BatmobileWeapons/FireEMPLv2	FRONTEND/BatmobileWeapons		EMP Multi-Blast Level 2	多重电磁脉冲 2级
+FRONTEND/BatmobileWeapons/FireEMPLv3	FRONTEND/BatmobileWeapons		EMP Multi-Blast Level 3	多重电磁脉冲 3级
+FRONTEND/BatmobileWeapons/FireEMPLv4	FRONTEND/BatmobileWeapons		EMP Multi-Blast Level 4	多重电磁脉冲 4级
+FRONTEND/BatmobileWeapons/FireMineLauncher	FRONTEND/BatmobileWeapons		Use Weapons Generator	使用武器能量发生器
+FRONTEND/BatmobileWeapons/FireMissileBarrageLv1	FRONTEND/BatmobileWeapons		Missile Barrage Level 1	导弹齐射 1级
+FRONTEND/BatmobileWeapons/FireMissileBarrageLv2	FRONTEND/BatmobileWeapons		Missile Barrage Level 2	导弹齐射 2级
+FRONTEND/BatmobileWeapons/FireMissileBarrageLv3	FRONTEND/BatmobileWeapons		Missile Barrage Level 3	导弹齐射 3级
+FRONTEND/BatmobileWeapons/FireMissileBarrageLv4	FRONTEND/BatmobileWeapons		Missile Barrage Level 4	导弹齐射 4级
+FRONTEND/BatmobileWeapons/FireRiotSuppressor	FRONTEND/BatmobileWeapons		Fire Riot Suppressor	发射防暴枪
+FRONTEND/BatmobileWeapons/FireSonar	FRONTEND/BatmobileWeapons		Fire Sonar	发射声呐
+FRONTEND/BatmobileWeapons/FireSonarBlast	FRONTEND/BatmobileWeapons		Fire Sonar Blast	发射声呐冲击
+FRONTEND/BatmobileWeapons/FireWinch	FRONTEND/BatmobileWeapons		Fire Power Winch	发射动力绞盘
+FRONTEND/BatmobileWeapons/ImmobiliserTag	FRONTEND/BatmobileWeapons		Track Vehicle	追踪车辆
+FRONTEND/BatmobileWeapons/ImmobiliserUnTag	FRONTEND/BatmobileWeapons		Release Tracker	解除追踪器
+FRONTEND/BatmobileWeapons/PursuitModeMissile	FRONTEND/BatmobileWeapons		Fire Immobilizer	发射瘫痪弹
+FRONTEND/BatmobileWeapons/ScanCommanderTank	FRONTEND/BatmobileWeapons		Scan Cloudburst Tank	扫描云爆坦克
+FRONTEND/BatmobileWeapons/SelectSonar	FRONTEND/BatmobileWeapons		Select Forensics Scanner	选择取证扫描仪
+FRONTEND/BatmobileWeapons/Selectwinch	FRONTEND/BatmobileWeapons		Select Power Winch	选择动力绞盘
+FRONTEND/BatmobileWeapons/StartVirusUploadWinch	FRONTEND/BatmobileWeapons		Start Virus Upload	开始上传病毒
+FRONTEND/BatmobileWeapons/ToggleForensicsScan	FRONTEND/BatmobileWeapons		Toggle Forensics Scanner	切换取证扫描仪
+FRONTEND/BatmobileWeapons/WinchRelease	FRONTEND/BatmobileWeapons		Release Winch	松开绞盘
+FRONTEND/BatmobileWeapons/WinchRevEngine	FRONTEND/BatmobileWeapons		Rev Engine	轰油门
+GFxUI/Batmobile/CancelUpgrade	GFxUI/Batmobile		Choose Another Upgrade	选择其他升级
+GFxUI/Batmobile/ChooseUpgrade	GFxUI/Batmobile		Upgrade Info	升级信息
+GFxUI/Batmobile/ConfirmUpgrade	GFxUI/Batmobile		Confirm Upgrade	确认升级
+GFxUI/Batmobile/CritDodge	GFxUI/Batmobile		Dodge	闪避
+GFxUI/Batmobile/CritHeadshot	GFxUI/Batmobile		CRITICAL	致命一击
+GFxUI/Batmobile/CritPerfect	GFxUI/Batmobile		PERFECT	完美
+GFxUI/Batmobile/HeavyTankWarning	GFxUI/Batmobile		COBRA TANKS DETECTED	检测到眼镜蛇坦克
+GFxUI/Batmobile/HighlightUpgrade	GFxUI/Batmobile		Choose Upgrade	选择升级
+GFxUI/Batmobile/LowArmour	GFxUI/Batmobile		LOW ARMOR	装甲过低
+GFxUI/Batmobile/MissileLock	GFxUI/Batmobile		MISSILE LOCK	导弹锁定
+GFxUI/Batmobile/PassengerTypePassenger	GFxUI/Batmobile		PASSENGER	乘客
+GFxUI/Batmobile/PassengerTypePrisoner	GFxUI/Batmobile		PRISONER	囚犯
+GFxUI/Batmobile/Remote	GFxUI/Batmobile		REMOTE	遥控
+GFxUI/Batmobile/RemoteRangeExceeded	GFxUI/Batmobile		REMOTE RANGE EXCEEDED	超出遥控范围
+GFxUI/Batmobile/VirusFailure	GFxUI/Batmobile		CONNECTION LOST	连接中断
+GFxUI/Batmobile/VirusHeader	GFxUI/Batmobile		VIRUS UPLOAD	病毒上传
+GFxUI/Batmobile/VirusOverload	GFxUI/Batmobile		OVERLOADING	正在过载
+GFxUI/Batmobile/VirusSuccess	GFxUI/Batmobile		UPLOAD COMPLETE	上传完成
+GFxUI/Batmobile/VirusUpload	GFxUI/Batmobile		IN PROGRESS	进行中
+GFxUI/Batmobile/VirusWarning	GFxUI/Batmobile		WARNING: OUT OF RANGE	警告：超出范围
+GFxUI/Vehicles/HeavyTank_Desc_1	GFxUI/Vehicles		Cobra unmanned heavy battle tank\n Armor: High yield uranium/steel composite\n Primary weapon: XMT964 120mm smoothbore gun\n Secondary weapon: .50 cal machinegun\n Top speed: 30mph	眼镜蛇重型无人作战坦克\n 装甲：高强度铀/钢复合材料\n 主武器：XMT964 120毫米滑膛炮\n 副武器：.50口径机枪\n 最高速度：30英里/小时
+GFxUI/Vehicles/HeavyTank_Title_1	GFxUI/Vehicles		Cobra Tank	眼镜蛇坦克

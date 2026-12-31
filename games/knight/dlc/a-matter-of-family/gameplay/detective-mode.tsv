@@ -1,0 +1,68 @@
+id	scene	speaker	en	zh
+WBGMDLC_Batgirl/Detective/AmmoCrate	WBGMDLC_Batgirl/Detective		Weapons Cache. Security disarmed.	武器箱。安保装置已解除。
+WBGMDLC_Batgirl/Detective/AmmoCrate_title	WBGMDLC_Batgirl/Detective		SECURE AMMUNITION CONTAINER	加固弹药箱
+WBGMDLC_Batgirl/Detective/Bomb	WBGMDLC_Batgirl/Detective		DETONATOR	引爆器
+WBGMDLC_Batgirl/Detective/Bomb_Desc	WBGMDLC_Batgirl/Detective		Connected to an improvised explosive device.	连接着一个简易爆炸装置。
+WBGMDLC_Batgirl/Detective/BoothControl	WBGMDLC_Batgirl/Detective		ELECTRIC PANEL	电气面板
+WBGMDLC_Batgirl/Detective/BoothControl_Desc	WBGMDLC_Batgirl/Detective		Power up the booth.	给亭子通电。
+WBGMDLC_Batgirl/Detective/BumperCar	WBGMDLC_Batgirl/Detective		ELECTRIC PANEL	电气面板
+WBGMDLC_Batgirl/Detective/BumperCar_Desc	WBGMDLC_Batgirl/Detective		Power up the bumper cars.	给碰碰车通电。
+WBGMDLC_Batgirl/Detective/Control_Elevator	WBGMDLC_Batgirl/Detective		CRANE	起重机
+WBGMDLC_Batgirl/Detective/Control_Elevator_Desc	WBGMDLC_Batgirl/Detective		Used to control the crane.	用来控制起重机。
+WBGMDLC_Batgirl/Detective/CraneControl	WBGMDLC_Batgirl/Detective		CONTROL PANEL	控制面板
+WBGMDLC_Batgirl/Detective/CraneControl_Desc	WBGMDLC_Batgirl/Detective		Used to control the crane.	用来控制起重机。
+WBGMDLC_Batgirl/Detective/Door	WBGMDLC_Batgirl/Detective		CONTROL PANEL	控制面板
+WBGMDLC_Batgirl/Detective/Door_Desc	WBGMDLC_Batgirl/Detective		Hack the door.	入侵这扇门。
+WBGMDLC_Batgirl/Detective/ElectricFloor	WBGMDLC_Batgirl/Detective		ELECTRIC PANEL	电气面板
+WBGMDLC_Batgirl/Detective/ElectricFloor_Desc	WBGMDLC_Batgirl/Detective		High voltage cables can be overloaded to knockout nearby henchmen.	可以使高压电缆过载，击昏附近的手下。
+WBGMDLC_Batgirl/Detective/EscapeBoatControl	WBGMDLC_Batgirl/Detective		CONTROL PANEL	控制面板
+WBGMDLC_Batgirl/Detective/EscapeBoatControl_Desc	WBGMDLC_Batgirl/Detective		Used to power up and move the lifeboat mechanism.	用来启动并移动救生艇的机械装置。
+WBGMDLC_Batgirl/Detective/FerrisWheelBrake2	WBGMDLC_Batgirl/Detective		EMERGENCY BRAKES	紧急制动器
+WBGMDLC_Batgirl/Detective/FerrisWheelBrake2_Desc	WBGMDLC_Batgirl/Detective		Activates emergency brakes of the Ferris Wheel.	启动摩天轮的紧急制动器。
+WBGMDLC_Batgirl/Detective/FerrisWheelBreak	WBGMDLC_Batgirl/Detective		EMERGENCY BRAKE	紧急制动器
+WBGMDLC_Batgirl/Detective/FerrisWheelBreak_Desc	WBGMDLC_Batgirl/Detective		Stops the Ferris Wheel.	使摩天轮停下。
+WBGMDLC_Batgirl/Detective/FerrisWheelControl	WBGMDLC_Batgirl/Detective		CONTROL PANEL	控制面板
+WBGMDLC_Batgirl/Detective/FerrisWheelControl_Desc	WBGMDLC_Batgirl/Detective		Control the movement of the Ferris Wheel.	控制摩天轮的转动。
+WBGMDLC_Batgirl/Detective/FerrisWheelScare	WBGMDLC_Batgirl/Detective		Old Speaker System	旧扬声器系统
+WBGMDLC_Batgirl/Detective/FerrisWheelScare_Desc	WBGMDLC_Batgirl/Detective		An old speaker system. Can release a powerful sound to scare nearby henchmen.	一套旧扬声器系统。能发出巨大的声响，惊吓附近的手下。
+WBGMDLC_Batgirl/Detective/FortuneTeller	WBGMDLC_Batgirl/Detective		FORTUNE TELLER	算命机
+WBGMDLC_Batgirl/Detective/FortuneTeller_Desc	WBGMDLC_Batgirl/Detective		A coin booth. Emits lights and sounds that can either attract or scare henchmen.	投币亭。会发出灯光和声音，可以吸引或惊吓手下。
+WBGMDLC_Batgirl/Detective/Fuse_box	WBGMDLC_Batgirl/Detective		Contains fuses that can be overloaded with electricity to shut down power to all connecting circuits.	内有保险丝，可以用电使其过载，切断所有相连电路的电源。
+WBGMDLC_Batgirl/Detective/Fuse_box_title	WBGMDLC_Batgirl/Detective		FUSE BOX	保险丝盒
+WBGMDLC_Batgirl/Detective/GeneratorControlBox	WBGMDLC_Batgirl/Detective		CONTROL PANEL	控制面板
+WBGMDLC_Batgirl/Detective/GeneratorControlBox_Desc	WBGMDLC_Batgirl/Detective		Control the nearby generator. Can be caused to malfunction, attracting nearby henchmen.	控制附近的发电机。可以使它出故障，吸引附近的手下。
+WBGMDLC_Batgirl/Detective/GiantSkull	WBGMDLC_Batgirl/Detective		SKULL	骷髅头
+WBGMDLC_Batgirl/Detective/GiantSkull_Desc	WBGMDLC_Batgirl/Detective		Emits light and sound that can either attract or scare henchmen.	会发出灯光和声音，可以吸引或惊吓手下。
+WBGMDLC_Batgirl/Detective/GiantSquid	WBGMDLC_Batgirl/Detective		SQUID	乌贼
+WBGMDLC_Batgirl/Detective/GiantSquid_Desc	WBGMDLC_Batgirl/Detective		Emits light and sound that can attract henchmen.  Booby trapped by The Joker to release a debilitating gas.	会发出灯光和声音，可以吸引手下。小丑在里面装了机关，会释放使人虚弱的气体。
+WBGMDLC_Batgirl/Detective/GunLocker	WBGMDLC_Batgirl/Detective		Locker containing emergency firearm supplies.	存放应急枪械的柜子。
+WBGMDLC_Batgirl/Detective/GunLockerTitle	WBGMDLC_Batgirl/Detective		GUN LOCKER	枪柜
+WBGMDLC_Batgirl/Detective/HammerGamePlate	WBGMDLC_Batgirl/Detective		PRESSURE PLATE	压力板
+WBGMDLC_Batgirl/Detective/HammerGamePlate_Desc	WBGMDLC_Batgirl/Detective		A pressure pad mechanism connected to the High Striker game.	与大力锤游戏相连的压力板装置。
+WBGMDLC_Batgirl/Detective/HammerMinGame	WBGMDLC_Batgirl/Detective		ELECTRIC PANEL	电气面板
+WBGMDLC_Batgirl/Detective/HammerMinGame_Desc	WBGMDLC_Batgirl/Detective		Activate the High Striker game.	启动大力锤游戏。
+WBGMDLC_Batgirl/Detective/JackInABox	WBGMDLC_Batgirl/Detective		JACK-IN-THE-BOX	玩偶盒
+WBGMDLC_Batgirl/Detective/JackInABox_Desc	WBGMDLC_Batgirl/Detective		Harley Quinn’s signature Jack-in-the-Box.	哈莉·奎茵标志性的玩偶盒。
+WBGMDLC_Batgirl/Detective/JokerTeeth	WBGMDLC_Batgirl/Detective		CHATTERING TEETH	咔嗒假牙
+WBGMDLC_Batgirl/Detective/JokerTeeth_Desc	WBGMDLC_Batgirl/Detective		The Joker’s signature chattering teeth.	小丑标志性的咔嗒假牙。
+WBGMDLC_Batgirl/Detective/LadderDLC	WBGMDLC_Batgirl/Detective		SERVICE ACCESS	检修通道
+WBGMDLC_Batgirl/Detective/LadderDLC_Desc	WBGMDLC_Batgirl/Detective		Provides access between the upper and lower level.	连接上层和下层的通道。
+WBGMDLC_Batgirl/Detective/LightControl	WBGMDLC_Batgirl/Detective		LIGHT CONTROL PANEL	灯光控制面板
+WBGMDLC_Batgirl/Detective/LightControl_Desc	WBGMDLC_Batgirl/Detective		Turn off the light in the room.	关掉房间里的灯。
+WBGMDLC_Batgirl/Detective/ObjectRotate	WBGMDLC_Batgirl/Detective		Move Left/Right	左右移动
+WBGMDLC_Batgirl/Detective/OldMachienry	WBGMDLC_Batgirl/Detective		OLD MACHINERY	旧机器
+WBGMDLC_Batgirl/Detective/OldMachienry_Desc	WBGMDLC_Batgirl/Detective		An old piece of machinery.	一台旧机器。
+WBGMDLC_Batgirl/Detective/PartyBalloons	WBGMDLC_Batgirl/Detective		BALLOONS	气球
+WBGMDLC_Batgirl/Detective/PartyBalloons_Desc	WBGMDLC_Batgirl/Detective		Party balloons.	派对气球。
+WBGMDLC_Batgirl/Detective/ReinforcedGlass	WBGMDLC_Batgirl/Detective		REINFORCED GLASS	强化玻璃
+WBGMDLC_Batgirl/Detective/ReinforcedGlass_Desc	WBGMDLC_Batgirl/Detective		Reinforced glass can be broken with enough explosive force.	用足够的爆炸力可以炸碎强化玻璃。
+WBGMDLC_Batgirl/Detective/ScaryFish	WBGMDLC_Batgirl/Detective		Control Panel	控制面板
+WBGMDLC_Batgirl/Detective/ScaryFish_Desc	WBGMDLC_Batgirl/Detective		Activate the robotic fish.	启动机械鱼。
+WBGMDLC_Batgirl/Detective/TakedownTuto	WBGMDLC_Batgirl/Detective		ELECTRIC MOTOR	电动机
+WBGMDLC_Batgirl/Detective/TakedownTuto_Desc	WBGMDLC_Batgirl/Detective		Activate the gondola. Overload the system to knockout nearby henchmen.	启动缆车。使系统过载，击昏附近的手下。
+WBGMDLC_Batgirl/Detective/TapePlayer	WBGMDLC_Batgirl/Detective		SPEAKER	扬声器
+WBGMDLC_Batgirl/Detective/TapePlayer_Desc	WBGMDLC_Batgirl/Detective		A speaker connected to a nearby booth.	连接着附近一座亭子的扬声器。
+WBGMDLC_Batgirl/Detective/TapePlayerFinal	WBGMDLC_Batgirl/Detective		RECORDING DEVICE	录音设备
+WBGMDLC_Batgirl/Detective/TapePlayerFinal_Desc	WBGMDLC_Batgirl/Detective		An old recording device.	一台旧录音设备。
+WBGMDLC_Batgirl/Detective/VentChuteTitle	WBGMDLC_Batgirl/Detective		VENTILATION SHAFT	通风井
+WBGMDLC_Batgirl/Detective/VentChuteTitle_Desc	WBGMDLC_Batgirl/Detective		Vertical passage that can be used for quick travel between locations.	垂直通道，可在各处之间快速移动。

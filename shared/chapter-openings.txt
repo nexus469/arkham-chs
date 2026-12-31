@@ -1,0 +1,174 @@
+# 每章开头的框：游戏里的任务目标和读盘引语，全是游戏原文（不自己写，用现成的）。build.py 的 opening() 读它。
+# [作品/文件夹/文件名]；目标 = 编号的最后一段（疯人院写最后两段），按剧情先后；引语 = Caption 编号
+# 哪条归哪章：引语是剧情原话，用英文对过；目标看编号和台词。分不清的不写，留在“主线目标和简介”页。《阿卡姆骑士》的引语、《阿卡姆之影》的目标自动取，不用写
+[asylum/story/01-intensive-treatment]
+目标 = Ch1_Escort_Joker/Title Ch1_Capture_Joker/Title Ch1_Capture_Joker/02 Ch1_Capture_Joker/03 Ch1_Capture_Joker/04 Ch1_Capture_Joker/05 Ch1_Capture_Joker/01 Ch2_Locate_Gordon/Title Ch2_Scan_Crime_Scene/Title Ch2_Locate_Gordon/08 Ch2_Locate_Gordon/12 Ch2_Locate_Gordon/15
+[asylum/story/02-arkham-island]
+目标 = Ch2_Locate_Gordon/09 Ch2_Scan_Crime_Scene_2/Title Ch2_Locate_Gordon/10 Ch2_Locate_Gordon/16 Ch2_Locate_Gordon/11
+[asylum/story/03-medical-facility]
+目标 = Ch2_Locate_Gordon/13 Ch2_Locate_Gordon/02 Ch2_Locate_Gordon/04 Ch2_Locate_Gordon/03 Ch2_Locate_Gordon/17 Ch2_Hunt_Gordons_Killer/Title Ch2_Locate_Gordon/05 Ch2_Locate_Gordon/06
+[asylum/story/04-batcave]
+目标 = Ch3_Locate_Batcave/Title Ch3_Locate_Batcave/03 Ch3_Locate_Batcave/01 Ch3_Locate_Batcave/02 Ch3_Locate_DrYoung/01
+[asylum/story/05-arkham-mansion]
+目标 = Ch3_Locate_DrYoung/Title Ch3_Locate_DrYoung/07 Ch3_Locate_DrYoung/02 Ch3_Locate_DrYoung/03 Ch3_Locate_DrYoung/04 Ch3_Locate_DrYoung/05 Ch3_Locate_DrYoung/08 Ch3_Locate_DrYoung/06 Ch4_ShutDown_Venom_Plant/01 Ch4_ShutDown_Venom_Plant/02
+[asylum/story/06-penitentiary]
+目标 = Ch4_ShutDown_Venom_Plant/10 Ch4_ShutDown_Venom_Plant/03
+[asylum/story/07-botanical-gardens]
+目标 = Ch4_ShutDown_Venom_Plant/Title Ch4_ShutDown_Venom_Plant/04 Ch4_ShutDown_Venom_Plant/05 Ch4_ShutDown_Venom_Plant/07 Ch4_ShutDown_Venom_Plant/06 Ch4_ShutDown_Venom_Plant/08 Ch4_ShutDown_Venom_Plant/09 Ch5_Synthesize_Anti_T/01
+[asylum/story/08-killer-crocs-lair]
+目标 = Ch5_Synthesize_Anti_T/Title Ch5_Synthesize_Anti_T/02 Ch5_Synthesize_Anti_T/03 Ch5_Synthesize_Anti_T/04 Ch5_Synthesize_Anti_T/06
+[asylum/story/09-sewers]
+目标 = Ch5_Synthesize_Anti_T/05 Ch6_Stop_Titan/Title Ch6_Stop_Titan/03 Ch6_Stop_Titan/01 Ch6_Stop_Titan/02
+[asylum/story/10-poison-ivy]
+目标 = Ch6_Stop_Ivy/Title
+[asylum/story/11-jokers-party]
+目标 = Ch7_Party/Title CH7_defeat_Joker/Title
+[city/story/00-processing-center]
+目标 = CH0_Main_Escape CH0_startclimb CH0_Main_Climb
+引语 = 00 01 02 03 04 05
+[city/story/01-courthouse-catwoman]
+目标 = CH1_Sub_1_FindCourt CH1_Main_1_SaveCatwoman
+引语 = 07 08 09
+[city/story/02-courthouse-sniper]
+目标 = CH2_Sub_1_Crime1 CH2_Sub_2_Trail1
+[city/story/03-church]
+目标 = CH2_Sub_3_Crime2 CH2_Sub_4_Trail2
+引语 = 10 11
+[city/story/04-steel-mill]
+目标 = CH2_Main_FindJoker CH2_Sub_5_Steel CH2_Sub_6_Doc CH2_Sub_8_Crane CH2_Sub_7_Office
+引语 = 12 13
+[city/story/05-gcpd-building]
+目标 = CH3_Main_1_LocateMr_Freeze CH3_Sub_1_Follow_trail_GCPD
+引语 = 14 15 16
+[city/story/06-museum]
+目标 = CH3b_Main_1_Rescue_Freeze CH3b_Sub_2_Destroy_jammer_devices CH3b_Sub_3_Destroy_Final_Jammer CH3b_Sub_5_Rescue_all_GCPD CH3b_Sub_7_Collect_FreezeSuit_Override
+引语 = 17 18
+[city/story/07-grundy-and-penguin]
+目标 = CH3_Main_2_Stop_Penguin CH3_Main_Grundy
+引语 = 19 20 21 22 23
+[city/story/08-tracking-the-assassin]
+目标 = CH4_Main_Obtain_the_blood_of_Ras_al_Ghul CH4_Sub_1_Ninja_blood CH4_Sub_1_Ninja_Band CH4_Sub_1_Ninja_Chase CH4_Sub_1_Ninja_Tracker
+[city/story/09-wonder-city]
+目标 = CH4_Sub_2_Enter_Underworld CH4_Sub_2_Ninja_blood CH4_Sub_5_Scan_Robot CH4_Sub_6_Find_More_Robots CH4_Sub_7_Secret_Door CH4_Sub_3_Challenge_of_Demon CH4_Sub_4_Defeat_demons_head
+引语 = 24 25 26 27 28 29 30 31
+[city/story/10-mister-freeze]
+目标 = CH5_Main_Rescue_Sharp CH5_Sub_1_Return_to_GCPD CH5_Main_Manufacture_the_Cure CH5_Main_Freeze
+引语 = 32 33 34 35 37 38
+[city/story/11-return-to-steel-mill]
+目标 = CH6_Main_Rescue_VV CH6_Main_Get_Cure CH6_Sub_1_Infiltrate_Steel CH6_Sub_2_Get_to_Office
+引语 = 39 40 41 42
+[city/story/12-protocol-ten]
+目标 = CH7_Main_Stop_Airstrikes CH7_Sub_1_Primary_Tyger_Helicopter CH7_Sub_2_Retrieve_Tyger_Security_Codes CH7_Sub_3_Main_Entrance
+引语 = 43 44 45 46 47 48 49
+[city/story/13-monarch-theatre]
+目标 = CH8_Main_1_Talia CH8_Main_2_Cure CH8_Main_3_Stop_Joker CH8_Main_Clayface
+引语 = 50 51 52 53 54 55 57 59 60 61 63 64 66
+[origins/story/01-blackgate-prison]
+目标 = CH1_BG_Sub_FollowDestruction CH1_BG_Sub_CatchUpBlackMask01 CH1_BG_Sub_GoToExecution CH1_BG_Sub_DefeatCroc
+引语 = 00 01 02 03 04 05 06 07
+[origins/story/02-the-final-offer]
+目标 = CH2_BATCAVE_Main_AnalyzeMemoryStick CH1_BATCAVE_FindBlackMask CH2_BATCAVE_TrackPenguin CH2_BATCAVE_Main_SearchArmsDeal CH2_TOWER_Main_ExitTower CH2_OW_Jammers CH2_OW_Jammers_2 CH2_OW_Finaloffer CH2_FO_Sub_DefeatElectrocutioner CH2_FO_sub_office CH2_FO_sub_DefeatDeathstroke
+引语 = 08 09 10 11 12 13 14 15 16 17 18 19
+[origins/story/03-gcpd-building]
+目标 = CH3_LaceyTowers CH3_BATCAVE_Main_GetConcussion CH3_BATCAVE_Main_GainAccessToDatabase CH3_OW_GainAccessGCPD CH3_GCPD_Sub_GetToTheEvidenceRoom CH3_GCPD_Sub_ExitGCPD CH3_OW_GoToSewers CH3_SEW_UploadDatabase
+引语 = 20 21 22 23 24 25 26 27
+[origins/story/04-merchants-bank]
+目标 = CH4_SEW_Main_HeadToGothamBank CH4_GMB_Main_FindJoker CH4_GMB_Main_Steel CH4_SM_Sub_FindEvidencePoison CH4_SM_Sub_ExitSteelMill CH4_SM_Main_DefeatCopperhead
+引语 = 28 29 30 31 32 33 34 35 36 37
+[origins/story/06-royal-hotel]
+目标 = CH6_SM_Main_MeetElectrocutioner CH6_OW_Sub_FollowElectroSignal CH6_OW_Sub_EnterRoyal CH6_RH_Sub_AccessSecurityRoom CH6_RH_Sub_AccessPenthouse
+引语 = 38 39 40 41 42 43 44 45 46
+[origins/story/07-pioneers-bridge]
+目标 = CH7_Batcave_Main_LocateBane CH7_GCPD_Main_GoToMorgue CH7_BATCAVE_Main_GetGlueGrnd CH7_BHQ_Main_ReturnBatCave CH7_GB_Main_GetToBridge CH7_GB_Main_SecureTheBridge CH7_GB_Sub_CentralPillarBomb CH7_GB_Sub_CentralPillarBombDisarm CH7_GB_Sub_MotherBombFind CH7_GB_Sub_OldGothamBomb CH7_GB_Sub_NewGothamBomb CH7_GB_Sub_DefeatFirefly
+引语 = 47 48 49 50 51 52 53 54 55 56 57 58 59 60
+[origins/story/08-blackgate-riot]
+目标 = CH8_BATCAVE_MAIN_FindAlfred CH8_BATCAVE_Main_SaveAlfred CH8_BATCAVE_Main_FixComputer CH8_BG_Main_InfiltrateBlackGate CH8_BG_Sub_GoThroughSewers CH8_BG_Sub_DefeatBane
+引语 = 61 62 63 64 65 66 67 68 69 70 71 72
+[blackgate/story/01-catwoman]
+目标 = UI_HINT_GAME_00
+[blackgate/story/03-cell-blocks]
+目标 = UI_HINT_MAP_01 UI_HINT_GAME_02A UI_HINT_MAP_03
+[blackgate/story/04-administration]
+目标 = UI_HINT_MAP_04 UI_HINT_MAP_05 UI_HINT_MAP_06 UI_HINT_MAP_07A UI_HINT_MAP_08 UI_HINT_MAP_09
+[blackgate/story/05-industrial]
+目标 = UI_HINT_GAME_10A UI_HINT_MAP_11B
+[blackgate/story/06-arkham-wing]
+目标 = UI_HINT_MAP_14 UI_HINT_GAME_15A UI_HINT_GAME_15B UI_HINT_GAME_15C UI_HINT_MAP_16
+# 《阿卡姆骑士》：编号不等于先后，照剧情小标题重排；进度计数（1/3 这类）和像是没用上的重复目标不收
+[knight/story/00-prologue-diner]
+目标 = Ch0_Main_Suspicious_Chr1
+[knight/story/01-scarecrows-hideout]
+目标 = Ch1_Main_1 Ch1_Main_1_Sub_0 Ch1_Main_1_Sub_BMob Ch1_Main_1_Sub_1 Ch1_Main_1_Sub_2 Ch1_Main_1_Sub_12 Ch1_Main_1_Sub_14 Ch1_Main_1_Sub_4_04 Ch1_Main_1_Sub_3 Ch1_Main_1_Sub_5 Ch1_Main_1_Sub_6 Ch1_Main_1_Sub_7 Ch1_Main_1_Sub_8 Ch1_Main_1_Sub_11 Ch1_Main_1_Sub_9 Ch1_Main_1_Sub_13
+[knight/story/02-ace-chemicals]
+目标 = Ch2_Ace_Main_1_StopScarecrow Ch2_Ace_Main_1_Sub_1_LocateWorkers Ch2_Ace_Main_1_Sub_1_SubSub_1_UseTerminal Ch2_Ace_Main_1_Sub_1_SubSub_2_ScanAce Ch2_Ace_Main_1_Sub_2_SubSub_1_OpenGates Ch2_Ace_Main_1_Sub_3_ReturnWorkers Ch2_Ace_Main_2_StopScarecrow Ch2_Ace_Main_3_Escape
+[knight/story/03-rescue-oracle]
+目标 = Ch3_Main_1 Ch3_Main_1_Sub_1 Ch3_Main_1_Sub_2 Ch3_Main_1_Sub_18 Ch3_Main_1_Sub_3 Ch3_Main_1_Sub_4 Ch3_Main_1_Sub_5 Ch3_Main_1_Sub_5a Ch3_Main_1_Sub_5b Ch3_Main_1_Sub_5c Ch3_Main_1_Sub_6 Ch3_Main_1_Sub_12 Ch3_Main_1_Sub_8 Ch3_Main_1_Sub_9b Ch3_Main_1_Sub_9c Ch3_Main_1_Sub_10 Ch3_Main_1_Sub_11 Ch3_Main_1_Sub_11a Ch3_Main_1_Sub_14 Ch3_Main_1_Sub_7 Ch3_Main_1_Sub_17 Ch3_Main_1_Sub_15 Ch3_Main_1_Sub_16 Ch3_Main_1_Sub_16b
+[knight/story/04-stagg-airships]
+目标 = Ch4_Main_1 Ch4_Main_1_Sub_1 Ch4_Main_1_Sub_2 Ch4_Main_1_Sub_3 Ch4_Main_1_Sub_4 Ch4_Main_1_Sub_6 Ch4_Main_1_Sub_5 Ch4_Main_1_Sub_7
+[knight/story/05-poison-ivy]
+目标 = Ch5_Main_0 Ch5_Main_00 Ch5_Main_1 Ch5_Main_1_Sub_1 Ch5_Main_1_Sub_1_Sub_1 Ch5_Main_1_Sub_2 Ch5_Main_1_Sub_2_Sub_1 Ch5_Main_1_Sub_2_Sub_2 Ch5_Main_1_Sub_13 Ch5_Main_1_Sub_3 Ch5_Main_1_Sub_4 Ch5_Main_3 Ch5_Main_3_Sub_1 Ch5_Main_3_Sub_2 Ch5_Main_3_Sub_3_02 Ch5_Main_1_Sub_5_Sub_3_04 Ch5_Main_4
+[knight/story/06-panessa-studios]
+目标 = Ch6_Main_1_Sub_1 Ch6_Main_1 Ch6_Main_2 Ch6_Main_2_Sub_1 Ch6_Main_2_Sub_2b Ch6_Main_2_Sub_2a Ch6_Main_2_Sub_2c Ch6_Main_2_Sub_3 Ch6_Main_3
+[knight/story/07-cloudburst]
+目标 = Ch7_Main_3 Ch7_Main_3b Ch7_Main_3b_Sub_1 Ch7_Main_4 Ch7_Main_4_Sub_1 Ch7_Main_4_Sub_1_Sub_1 Ch7_Main_4_Sub_2 Ch7_Main_4_Sub_3 Ch7_Main_4_Sub_4 Ch7_Main_4_Sub_5 Ch7_Main_5
+[knight/story/08-arkham-knight-hq]
+目标 = Ch8_Main_1 Ch8_Main_1_Sub_3 Ch8_Main_1_Sub_1 Ch8_Main_1_Sub_4 Ch8_Main_1_Sub_2 Ch8_Main_1_Sub_2_SubSub_1a Ch8_Main_2
+[knight/story/09-gcpd-siege]
+目标 = Ch9_Main_1 Ch9_Main_1_Sub_1 Ch9_Main_1_Sub_2 Ch9_Main_2b Ch9_Main_2 Ch9_Main_3 Ch9_Main_4 Ch9_Main_4_Sub_1 Ch9_Main_4_Sub_2 Ch9_Main_4_Sub_3 Ch9_Main_4_Sub_4 Ch9_Main_4_Sub_5 Ch9_Main_4_Sub_6 Ch9_Main_4_Sub_7 Ch9_Main_5 Ch9_Main_5_Sub_1 Ch9_Main_6
+# 支线页的引语：按英文在台词里找到出处；《阿卡姆骑士》30、31、34、36–41、43 台词里没有原句或在主线里，照内容归
+[origins/side-missions/deadshot]
+引语 = 107
+[origins/side-missions/enigma]
+引语 = 100 101
+[origins/side-missions/anarky]
+引语 = 102
+[origins/side-missions/penguin-arms]
+引语 = 103
+[origins/side-missions/bird]
+引语 = 104
+[origins/side-missions/blackgate-prisoners]
+引语 = 105
+[origins/side-missions/cyrus-pinkney]
+引语 = 106
+[origins/side-missions/black-mask]
+引语 = 108
+[origins/side-missions/mad-hatter]
+引语 = 109
+[origins/side-missions/lady-shiva]
+引语 = 110
+[knight/side-missions/deacon-blackfire]
+引语 = 30_00
+[knight/side-missions/firefly]
+引语 = 31_00
+[knight/side-missions/penguin]
+引语 = 32_00 32_01
+[knight/side-missions/riddler]
+引语 = 33_00 33_01
+[knight/side-missions/watchtowers]
+引语 = 34_00
+[knight/side-missions/bombs-and-drones]
+引语 = 35_00
+[knight/side-missions/deathstroke]
+引语 = 35_01
+[knight/side-missions/professor-pyg]
+引语 = 36_00
+[knight/side-missions/hush]
+引语 = 37_00
+[knight/side-missions/azrael]
+引语 = 38_00
+[knight/side-missions/apcs]
+引语 = 39_00
+[knight/side-missions/fire-crews]
+引语 = 40_00
+[knight/side-missions/two-face]
+引语 = 41_00
+[knight/side-missions/checkpoints]
+引语 = 43_00
+[knight/dlc/season-of-infamy/story/ras-al-ghul]
+引语 = 44_00
+[knight/dlc/season-of-infamy/story/mr-freeze]
+引语 = 45_00
+[knight/dlc/season-of-infamy/story/mad-hatter]
+引语 = 46_00
+[knight/dlc/season-of-infamy/story/killer-croc]
+引语 = 47_00

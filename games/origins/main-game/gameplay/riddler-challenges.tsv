@@ -1,0 +1,124 @@
+id	scene	speaker	en	zh
+FRONTEND/Enigma/ParkRowTowerRestored_Title	FRONTEND/Enigma		Comms Tower Restored	通讯塔已恢复
+FRONTEND/Enigma/ParkRowTowerRestored_Nodes	FRONTEND/Enigma		Relay Network Discovered	已发现中继器网络
+FRONTEND/Enigma/ParkRowTowerRestored_Batwing	FRONTEND/Enigma		Batwing Drop Point Enabled	蝙蝠战机空降点已启用
+FRONTEND/Enigma/BoweryTowerRestored_Title	FRONTEND/Enigma		Comms Tower Restored	通讯塔已恢复
+FRONTEND/Enigma/BoweryTowerRestored_Nodes	FRONTEND/Enigma		Relay Network Discovered	已发现中继器网络
+FRONTEND/Enigma/BoweryTowerRestored_Batwing	FRONTEND/Enigma		Batwing Drop Point Enabled	蝙蝠战机空降点已启用
+FRONTEND/Enigma/AmusementMileTowerRestored_Title	FRONTEND/Enigma		Comms Tower Restored	通讯塔已恢复
+FRONTEND/Enigma/AmusementMileTowerRestored_Nodes	FRONTEND/Enigma		Relay Network Discovered	已发现中继器网络
+FRONTEND/Enigma/AmusementMileTowerRestored_Batwing	FRONTEND/Enigma		Batwing Drop Point Enabled	蝙蝠战机空降点已启用
+FRONTEND/Enigma/IndustrialTowerRestored_Title	FRONTEND/Enigma		Comms Tower Restored	通讯塔已恢复
+FRONTEND/Enigma/IndustrialTowerRestored_Nodes	FRONTEND/Enigma		Relay Network Discovered	已发现中继器网络
+FRONTEND/Enigma/IndustrialTowerRestored_Batwing	FRONTEND/Enigma		Batwing Drop Point Enabled	蝙蝠战机空降点已启用
+FRONTEND/Enigma/CoventryTowerRestored_Title	FRONTEND/Enigma		Comms Tower Restored	通讯塔已恢复
+FRONTEND/Enigma/CoventryTowerRestored_Nodes	FRONTEND/Enigma		Relay Network Discovered	已发现中继器网络
+FRONTEND/Enigma/CoventryTowerRestored_Batwing	FRONTEND/Enigma		Batwing Drop Point Enabled	蝙蝠战机空降点已启用
+FRONTEND/Enigma/DiamondTowerRestored_Title	FRONTEND/Enigma		Comms Tower Restored	通讯塔已恢复
+FRONTEND/Enigma/DiamondTowerRestored_Nodes	FRONTEND/Enigma		Relay Network Discovered	已发现中继器网络
+FRONTEND/Enigma/DiamondTowerRestored_Batwing	FRONTEND/Enigma		Batwing Drop Point Enabled	蝙蝠战机空降点已启用
+FRONTEND/Enigma/BurnleyTowerRestored_Title	FRONTEND/Enigma		Comms Tower Restored	通讯塔已恢复
+FRONTEND/Enigma/BurnleyTowerRestored_Nodes	FRONTEND/Enigma		Relay Network Discovered	已发现中继器网络
+FRONTEND/Enigma/BurnleyTowerRestored_Batwing	FRONTEND/Enigma		Batwing Drop Point Enabled	蝙蝠战机空降点已启用
+FRONTEND/Enigma/DataHandler_Title	FRONTEND/Enigma		Data Handler Interrogated	已审问数据保管人
+FRONTEND/Enigma/DataHandler01	FRONTEND/Enigma		Extortion File 01 - Datapacks Located	勒索档案 01 - 已得知数据包位置
+FRONTEND/Enigma/DataHandler02	FRONTEND/Enigma		Extortion File 02 - Datapacks Located	勒索档案 02 - 已得知数据包位置
+FRONTEND/Enigma/DataHandler03	FRONTEND/Enigma		Extortion File 03 - Datapacks Located	勒索档案 03 - 已得知数据包位置
+FRONTEND/Enigma/DataHandler04	FRONTEND/Enigma		Extortion File 04 - Datapacks Located	勒索档案 04 - 已得知数据包位置
+FRONTEND/Enigma/DataHandler05	FRONTEND/Enigma		Extortion File 05 - Datapacks Located	勒索档案 05 - 已得知数据包位置
+FRONTEND/Enigma/DataHandler06	FRONTEND/Enigma		Extortion File 06 - Datapacks Located	勒索档案 06 - 已得知数据包位置
+FRONTEND/Enigma/DataHandler07	FRONTEND/Enigma		Extortion File 07 - Datapacks Located	勒索档案 07 - 已得知数据包位置
+FRONTEND/Enigma/DataHandler08	FRONTEND/Enigma		Extortion File 08 - Datapacks Located	勒索档案 08 - 已得知数据包位置
+FRONTEND/Enigma/DataHandler09	FRONTEND/Enigma		Extortion File 09 - Datapacks Located	勒索档案 09 - 已得知数据包位置
+FRONTEND/Enigma/DataHandler10	FRONTEND/Enigma		Extortion File 10 - Datapacks Located	勒索档案 10 - 已得知数据包位置
+FRONTEND/Enigma/DataHandler11	FRONTEND/Enigma		Extortion File 11 - Datapacks Located	勒索档案 11 - 已得知数据包位置
+FRONTEND/Enigma/DataHandler12	FRONTEND/Enigma		Extortion File 12 - Datapacks Located	勒索档案 12 - 已得知数据包位置
+FRONTEND/Enigma/DataHandler13	FRONTEND/Enigma		Extortion File 13 - Datapacks Located	勒索档案 13 - 已得知数据包位置
+FRONTEND/Enigma/DataHandler14	FRONTEND/Enigma		Extortion File 14 - Datapacks Located	勒索档案 14 - 已得知数据包位置
+FRONTEND/Enigma/DataHandler15	FRONTEND/Enigma		Extortion File 15 - Datapacks Located	勒索档案 15 - 已得知数据包位置
+FRONTEND/Enigma/DataHandler16	FRONTEND/Enigma		Extortion File 16 - Datapacks Located	勒索档案 16 - 已得知数据包位置
+FRONTEND/Enigma/DataHandler17	FRONTEND/Enigma		Extortion File 17 - Datapacks Located	勒索档案 17 - 已得知数据包位置
+FRONTEND/Enigma/DataHandler18	FRONTEND/Enigma		Extortion File 18 - Datapacks Located	勒索档案 18 - 已得知数据包位置
+FRONTEND/Enigma/DataHandler19	FRONTEND/Enigma		Extortion File 19 - Datapacks Located	勒索档案 19 - 已得知数据包位置
+FRONTEND/Enigma/DataHandler20	FRONTEND/Enigma		Extortion File 20 - Datapacks Located	勒索档案 20 - 已得知数据包位置
+FRONTEND/Enigma/EnigmaHQ_Title	FRONTEND/Enigma		Investigate Enigma's HQ	调查英格玛的总部
+FRONTEND/Enigma/EnigmaHQ_Part1	FRONTEND/Enigma		Enigma's HQ Discovered	已发现英格玛的总部
+FRONTEND/Enigma/EnigmaHQ_Part2	FRONTEND/Enigma		Enigma's Server Disrupted	已破坏英格玛的服务器
+FRONTEND/Sequencer_EnigmaTower/01	FRONTEND/Sequencer_EnigmaTower		NOFLYZONE	禁飞区
+FRONTEND/Sequencer_EnigmaTower/02	FRONTEND/Sequencer_EnigmaTower		KEEPOUT	禁止入内
+FRONTEND/Sequencer_EnigmaTower/03	FRONTEND/Sequencer_EnigmaTower		IDONTTHINKSO	我看不行
+FRONTEND/Sequencer_EnigmaTower/04	FRONTEND/Sequencer_EnigmaTower		AREYOUKIDDING	你开玩笑吧
+FRONTEND/Sequencer_EnigmaTower/05	FRONTEND/Sequencer_EnigmaTower		STOPPEDYOU	拦住你了
+FRONTEND/Sequencer_EnigmaTower/06	FRONTEND/Sequencer_EnigmaTower		INCONCEIVABLE	不可思议
+FRONTEND/Sequencer_EnigmaTower/07	FRONTEND/Sequencer_EnigmaTower		UWILLREGRETTHIS	你会后悔的
+FRONTEND/Sequencer_Enigma/01	FRONTEND/Sequencer_Enigma		CHRONICLES	编年史
+FRONTEND/Sequencer_Enigma/02	FRONTEND/Sequencer_Enigma		PUZZLEBOX	谜题盒子
+FRONTEND/Sequencer_Enigma/03	FRONTEND/Sequencer_Enigma		SHELLGAME	猜豆把戏
+FRONTEND/Sequencer_Enigma/04	FRONTEND/Sequencer_Enigma		COMPLICATE	化简为繁
+FRONTEND/Sequencer_Enigma/05	FRONTEND/Sequencer_Enigma		ENTANGLE	纠缠不清
+FRONTEND/Sequencer_Enigma/06	FRONTEND/Sequencer_Enigma		PERPLEXITY	困惑不解
+FRONTEND/Sequencer_Enigma/07	FRONTEND/Sequencer_Enigma		TRUTHWILLOUT	真相大白
+FRONTEND/Sequencer_Enigma/08	FRONTEND/Sequencer_Enigma		PUZZLEMENT	百思不解
+FRONTEND/Sequencer_Enigma/09	FRONTEND/Sequencer_Enigma		QUANDARY	进退两难
+FRONTEND/Sequencer_Enigma/10	FRONTEND/Sequencer_Enigma		CHEATING	弄虚作假
+FRONTEND/Sequencer_Enigma/11	FRONTEND/Sequencer_Enigma		TRUTHCOMESOUT	水落石出
+FRONTEND/Sequencer_Enigma/12	FRONTEND/Sequencer_Enigma		INFORMATION	情报
+FRONTEND/Sequencer_Enigma/13	FRONTEND/Sequencer_Enigma		SHAKEDOWN	敲诈勒索
+FRONTEND/Sequencer_Enigma/14	FRONTEND/Sequencer_Enigma		FINALANALYSIS	最终分析
+FRONTEND/Sequencer_Enigma/15	FRONTEND/Sequencer_Enigma		COERCION	威逼胁迫
+FRONTEND/Sequencer_Enigma/16A	FRONTEND/Sequencer_Enigma		TRICKERY	诡计多端
+FRONTEND/Sequencer_Enigma/16B	FRONTEND/Sequencer_Enigma		TRIUMPHS	大获全胜
+FRONTEND/Sequencer_Enigma/16C	FRONTEND/Sequencer_Enigma		TRIUMPHS	大获全胜
+FRONTEND/Sequencer_Enigma/17A	FRONTEND/Sequencer_Enigma		CLEVERSCHEME	妙计高招
+FRONTEND/Sequencer_Enigma/17B	FRONTEND/Sequencer_Enigma		CLEVERCLEVER	妙哉妙哉
+FRONTEND/Sequencer_Enigma/17C	FRONTEND/Sequencer_Enigma		NAMETHESCENE	说出场景
+FRONTEND/Sequencer_Enigma/17D	FRONTEND/Sequencer_Enigma		BLUEDSCHEME	妙计发蓝
+FRONTEND/Sequencer_Enigma/18A	FRONTEND/Sequencer_Enigma		ILLICITSECRET	不法秘密
+FRONTEND/Sequencer_Enigma/18B	FRONTEND/Sequencer_Enigma		ILLFITTNGSUIT	不合身装
+FRONTEND/Sequencer_Enigma/18C	FRONTEND/Sequencer_Enigma		ASECRETREGRET	暗自悔恨
+FRONTEND/Sequencer_Enigma/18D	FRONTEND/Sequencer_Enigma		AHIDDENTHREAT	暗藏威胁
+FRONTEND/Sequencer_Enigma/19A	FRONTEND/Sequencer_Enigma		SECRETKNOWLEDGE	秘密学识
+FRONTEND/Sequencer_Enigma/19B	FRONTEND/Sequencer_Enigma		SECRETSPYPERSON	秘密间谍
+FRONTEND/Sequencer_Enigma/19C	FRONTEND/Sequencer_Enigma		STUMBLESUPWARDS	跌跌撞撞
+FRONTEND/Sequencer_Enigma/19D	FRONTEND/Sequencer_Enigma		STIRTHEPORRIDGE	搅搅稀粥
+FRONTEND/Sequencer_Enigma/20A	FRONTEND/Sequencer_Enigma		MALFEASANCES	渎职行为
+FRONTEND/Sequencer_Enigma/20B	FRONTEND/Sequencer_Enigma		MULTIPLYBY9	乘以九倍
+FRONTEND/Sequencer_Enigma/20C	FRONTEND/Sequencer_Enigma		MALPRACTICE	渎职误诊
+FRONTEND/Sequencer_Enigma/20D	FRONTEND/Sequencer_Enigma		BATESSENCES	蝙蝠精华
+FRONTEND/Sequencer_Enigma/21A	FRONTEND/Sequencer_Enigma		IMPROPRIETY	行为不当
+FRONTEND/Sequencer_Enigma/21B	FRONTEND/Sequencer_Enigma		IMPATIENTLY	急不可耐
+FRONTEND/Sequencer_Enigma/21C	FRONTEND/Sequencer_Enigma		BIGPROPERTY	巨额房产
+FRONTEND/Sequencer_Enigma/21D	FRONTEND/Sequencer_Enigma		IMPORTANTLY	至关重要
+FRONTEND/Sequencer_Enigma/21E	FRONTEND/Sequencer_Enigma		URSONAUGHTY	你真淘气
+FRONTEND/Sequencer_Enigma/22A	FRONTEND/Sequencer_Enigma		MISBEHAVIOR	行为不端
+FRONTEND/Sequencer_Enigma/22B	FRONTEND/Sequencer_Enigma		MISADVNTURE	不幸遭遇
+FRONTEND/Sequencer_Enigma/22C	FRONTEND/Sequencer_Enigma		MISSNOFFAIL	绝不失手
+FRONTEND/Sequencer_Enigma/22D	FRONTEND/Sequencer_Enigma		MISAPPRPRTE	挪用公款
+FRONTEND/Sequencer_Enigma/23A	FRONTEND/Sequencer_Enigma		FRAUDULENT	欺诈成性
+FRONTEND/Sequencer_Enigma/23B	FRONTEND/Sequencer_Enigma		FOROPULENT	富豪专享
+FRONTEND/Sequencer_Enigma/23C	FRONTEND/Sequencer_Enigma		FRAUDSTERS	欺诈团伙
+FRONTEND/Sequencer_Enigma/23D	FRONTEND/Sequencer_Enigma		SOINSOLENT	如此无礼
+FRONTEND/Sequencer_Enigma/24A	FRONTEND/Sequencer_Enigma		UNTRUE	不是真的
+FRONTEND/Sequencer_Enigma/24B	FRONTEND/Sequencer_Enigma		UNKIND	不够友善
+FRONTEND/Sequencer_Enigma/24C	FRONTEND/Sequencer_Enigma		SOTRUE	千真万确
+FRONTEND/Sequencer_Enigma/24D	FRONTEND/Sequencer_Enigma		UNFAIR	不太公平
+FRONTEND/Sequencer_Enigma/25A	FRONTEND/Sequencer_Enigma		BLACKBOOK	黑名单
+FRONTEND/Sequencer_Enigma/25B	FRONTEND/Sequencer_Enigma		BLACKMASK	黑面具
+FRONTEND/Sequencer_Enigma/25C	FRONTEND/Sequencer_Enigma		BIRKNSTCK	勃肯鞋
+FRONTEND/Sequencer_Enigma/25D	FRONTEND/Sequencer_Enigma		BLACKBANK	黑银行
+FRONTEND/Sequencer_Enigma/25E	FRONTEND/Sequencer_Enigma		BLACKBACK	黑脊背
+FRONTEND/Sequencer_Enigma/26A	FRONTEND/Sequencer_Enigma		ZEROTRUST	零信任
+FRONTEND/Sequencer_Enigma/26B	FRONTEND/Sequencer_Enigma		ZEPPELINS	齐柏林
+FRONTEND/Sequencer_Enigma/26C	FRONTEND/Sequencer_Enigma		BANGNBUST	砰然爆
+FRONTEND/Sequencer_Enigma/26D	FRONTEND/Sequencer_Enigma		ANTITRUST	反垄断
+FRONTEND/Sequencer_Enigma/27A	FRONTEND/Sequencer_Enigma		QUESTIONSANSWERS	有问有答
+FRONTEND/Sequencer_Enigma/27B	FRONTEND/Sequencer_Enigma		THEREARENOANSWRS	没有答案
+FRONTEND/Sequencer_Enigma/27C	FRONTEND/Sequencer_Enigma		QUESTIONEVRYTHNG	质疑一切
+FRONTEND/Sequencer_Enigma/27D	FRONTEND/Sequencer_Enigma		QUESTOFTHESLOWST	最慢之旅
+GFxUI/Enigma/SpyNodeBroken	GFxUI/Enigma		Network Relay Destroyed	网络中继器已摧毁
+GFxUI/Enigma/FragmentFound	GFxUI/Enigma		Enigma Datapacks Secured	英格玛数据包已取得
+GFxUI/Enigma/Found	GFxUI/Enigma		Found	已找到
+GFxUI/Enigma/FaceEnigma	GFxUI/Enigma		Security Network Destroyed	安保网络已摧毁
+GFxUI/Enigma/FaceEnigmaDesc	GFxUI/Enigma		Return to Enigma's HQ to disable his server	返回英格玛的总部，关闭他的服务器
+GFxUI/Enigma/RoomUnlocked	GFxUI/Enigma		Encrypted Code Deciphered	加密代码已破译
+GFxUI/Enigma/RoomUnlockedDesc	GFxUI/Enigma		Return to Enigma's HQ to access his secret room	返回英格玛的总部，进入他的密室

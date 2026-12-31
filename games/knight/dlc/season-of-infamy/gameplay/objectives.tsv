@@ -1,0 +1,67 @@
+id	scene	speaker	en	zh
+MostWanted/DLC_Freeze/BoardTicker0	MostWanted/DLC_Freeze		Distress signal broadcast from cargo vessel in port	港口内的货船发出求救信号
+MostWanted/DLC_Freeze/BoardTitle0	MostWanted/DLC_Freeze		STRICKEN VESSEL	遇险船只
+MostWanted/DLC_Freeze/H	MostWanted/DLC_Freeze		IN FROM THE COLD	走出严寒
+MostWanted/DLC_Freeze/P1	MostWanted/DLC_Freeze		Gain access to the stricken vessel	进入遇险船只
+MostWanted/DLC_Freeze/P2	MostWanted/DLC_Freeze		Follow the tracker to locate Nora	循着追踪器的信号，找到诺拉
+MostWanted/DLC_Freeze/P3	MostWanted/DLC_Freeze		Locate Nora at the rooftop in Otisburg	在奥蒂斯堡的屋顶找到诺拉
+MostWanted/DLC_Freeze/P4	MostWanted/DLC_Freeze		Help Freeze fend off the militia attack	帮助急冻人抵挡民兵的进攻
+MostWanted/DLC_Freeze/P5	MostWanted/DLC_Freeze		Most Wanted case file closed	最高通缉案件已结案
+MostWanted/DLC_Freeze/P6	MostWanted/DLC_Freeze		Defeat the militia to gain access to the ship	击败民兵，进入船内
+MostWanted/DLC_Freeze/P7	MostWanted/DLC_Freeze		Find and disable the security controls to gain access to the ship	找到并关闭安保控制装置，进入船内
+MostWanted/DLC_Freeze/S0	MostWanted/DLC_Freeze		<FONT COLOR='#AAEBFE'>UNLOCK REQUIREMENTS:</FONT> Complete <FONT COLOR='#AAEBFE'>60%</FONT> of the City of Fear Most Wanted Mission	<FONT COLOR='#AAEBFE'>解锁条件：</FONT>将“恐惧之都”最高通缉任务完成<FONT COLOR='#AAEBFE'>60%</FONT>
+MostWanted/DLC_Freeze/S1	MostWanted/DLC_Freeze		Investigate the source of the distress signal	调查求救信号的来源
+MostWanted/DLC_Freeze/S2	MostWanted/DLC_Freeze		Rescue Nora from the militia	从民兵手中救出诺拉
+MostWanted/DLC_Freeze/S3	MostWanted/DLC_Freeze		Reunite Nora with Freeze	让诺拉与急冻人团聚
+MostWanted/DLC_Ras/BoardSynopsis0	MostWanted/DLC_Ras		Most Wanted - Ra’s al Ghul	最高通缉 - 拉斯·阿勒古尔
+MostWanted/DLC_Ras/BoardTicker0	MostWanted/DLC_Ras		Unconfirmed sighting of assassins battling on Miagani rooftops	未经证实：有人目击刺客在米亚加尼岛屋顶上交战
+MostWanted/DLC_Ras/BoardTitle0	MostWanted/DLC_Ras		ASSASSINS SIGHTED	发现刺客
+MostWanted/DLC_Ras/CrimeScene1	MostWanted/DLC_Ras		Crime Scene	犯罪现场
+MostWanted/DLC_Ras/CrimeScene2	MostWanted/DLC_Ras		Crime Scene	犯罪现场
+MostWanted/DLC_Ras/H	MostWanted/DLC_Ras		SHADOW WAR	影之战
+MostWanted/DLC_Ras/P1	MostWanted/DLC_Ras		Investigate the Assassin sighting on the rooftop in Miagani Island	调查米亚加尼岛屋顶上的刺客目击事件
+MostWanted/DLC_Ras/P10	MostWanted/DLC_Ras		Return to the hospital and confront Ra’s al Ghul	返回医院，与拉斯·阿勒古尔对峙
+MostWanted/DLC_Ras/P11	MostWanted/DLC_Ras		Most Wanted case file closed	最高通缉案件已结案
+MostWanted/DLC_Ras/P12	MostWanted/DLC_Ras		Locate the start of the Assassin’s blood trail	找到刺客血迹的起点
+MostWanted/DLC_Ras/P2	MostWanted/DLC_Ras		Analyze the Assassins’ bodies to find the cause of their deaths	分析刺客的尸体，找出死因
+MostWanted/DLC_Ras/P3	MostWanted/DLC_Ras		Follow the blood trail to the League of Assassins’ hideout	沿着血迹找到刺客联盟的藏身处
+MostWanted/DLC_Ras/P4	MostWanted/DLC_Ras		Restore power to the hospital to continue following the Assassin’s blood trail	恢复医院的供电，继续沿着刺客的血迹追踪
+MostWanted/DLC_Ras/P5	MostWanted/DLC_Ras		Study the dead Assassin’s final moments to discover her intent	研究死去刺客的最后时刻，查明她的意图
+MostWanted/DLC_Ras/P6	MostWanted/DLC_Ras		Collect the Remote Electrical Charge from the GCPD evidence room	从GCPD证物室取得遥控电荷枪
+MostWanted/DLC_Ras/P7	MostWanted/DLC_Ras		Utilize the Batmobile to locate the ancient Lazarus Pit	利用蝙蝠车找到古老的拉撒路之池
+MostWanted/DLC_Ras/P8	MostWanted/DLC_Ras		Descend into the Lazarus chamber to collect the Lazarus source	下到拉撒路密室，采集拉撒路之源
+MostWanted/DLC_Ras/P9	MostWanted/DLC_Ras		Return to the hospital and confront Ra’s al Ghul	返回医院，与拉斯·阿勒古尔对峙
+MostWanted/DLC_Ras/S0	MostWanted/DLC_Ras		<FONT COLOR='#AAEBFE'>UNLOCK REQUIREMENTS:</FONT> Complete <FONT COLOR='#AAEBFE'>27%</FONT> of the City of Fear Most Wanted Mission	<FONT COLOR='#AAEBFE'>解锁条件：</FONT>将“恐惧之都”最高通缉任务完成<FONT COLOR='#AAEBFE'>27%</FONT>
+MostWanted/DLC_Ras/S1	MostWanted/DLC_Ras		Confirm the possible sighting of the League of Assassins	确认刺客联盟的疑似目击事件
+MostWanted/DLC_Ras/S2	MostWanted/DLC_Ras		Investigate the possibility of civil war in the League of Assassins	调查刺客联盟内战的可能性
+MostWanted/DLC_Ras/S3	MostWanted/DLC_Ras		Resolve the conflict between the League of Assassins	解决刺客联盟内部的冲突
+MostWanted/DLC_Croc/BoardTicker0	MostWanted/DLC_Croc		Airship crashed in Gotham Bay	飞艇在哥谭湾坠毁
+MostWanted/DLC_Croc/BoardTitle0	MostWanted/DLC_Croc		AIRSHIP CRASH	飞艇坠毁
+MostWanted/DLC_Croc/H	MostWanted/DLC_Croc		BENEATH THE SURFACE	水面之下
+MostWanted/DLC_Croc/P1	MostWanted/DLC_Croc		Locate the two missing Prison Guards in the city and collect their key cards	在城市里找到两名失踪的狱警，取得他们的门禁卡
+MostWanted/DLC_Croc/P2	MostWanted/DLC_Croc		Locate the remaining Prison Guard in the city and collect his key card	在城市里找到剩下的那名狱警，取得他的门禁卡
+MostWanted/DLC_Croc/P3	MostWanted/DLC_Croc		Locate the Warden and confront Killer Croc	找到典狱长，与杀手鳄对决
+MostWanted/DLC_Croc/P4	MostWanted/DLC_Croc		Defeat the prisoners and continue pursuit of Killer Croc	击败囚犯，继续追捕杀手鳄
+MostWanted/DLC_Croc/P5	MostWanted/DLC_Croc		Most Wanted case file closed	最高通缉案件已结案
+MostWanted/DLC_Croc/P6	MostWanted/DLC_Croc		Use the key cards to open the security door and continue pursuit of Killer Croc	使用门禁卡打开安全门，继续追捕杀手鳄
+MostWanted/DLC_Croc/S0	MostWanted/DLC_Croc		<FONT COLOR='#AAEBFE'>UNLOCK REQUIREMENTS:</FONT> Complete <FONT COLOR='#AAEBFE'>34%</FONT> of the City of Fear Most Wanted Mission	<FONT COLOR='#AAEBFE'>解锁条件：</FONT>将“恐惧之都”最高通缉任务完成<FONT COLOR='#AAEBFE'>34%</FONT>
+MostWanted/DLC_Croc/S1	MostWanted/DLC_Croc		Investigate the crashed airship in the bay to search for survivors	调查海湾里坠毁的飞艇，搜寻幸存者
+MostWanted/DLC_Croc/S2	MostWanted/DLC_Croc		Gain access to the maximum security area of Iron Heights to track down Killer Croc	进入铁之峰的最高戒备区，追踪杀手鳄
+MostWanted/DLC_Croc/S3	MostWanted/DLC_Croc		Track down Killer Croc in the Iron Heights prison airship	在铁之峰监狱飞艇上追踪杀手鳄
+MostWanted/DLC_MadHatter/BoardSynopsis0	MostWanted/DLC_MadHatter		Rescue the missing GCPD Officers	营救失踪的GCPD警官
+MostWanted/DLC_MadHatter/BoardTicker0	MostWanted/DLC_MadHatter		GCPD Officers have gone missing	GCPD警官失踪
+MostWanted/DLC_MadHatter/BoardTitle0	MostWanted/DLC_MadHatter		GCPD OFFICERS MIA	GCPD警官失踪
+MostWanted/DLC_MadHatter/GCPD_Title	MostWanted/DLC_MadHatter		GCPD Officers Kidnapped	GCPD警官遭绑架
+MostWanted/DLC_MadHatter/H	MostWanted/DLC_MadHatter		WONDERLAND	梦游仙境
+MostWanted/DLC_MadHatter/P1	MostWanted/DLC_MadHatter		Listen for the “siren’s song” near the missing police officers’ last known locations	在失踪警官最后已知的位置附近，留意“警笛之歌”
+MostWanted/DLC_MadHatter/P2	MostWanted/DLC_MadHatter		Find the missing police officers by listening for their squad cars’ sirens	循着巡逻车的警笛声，找到失踪的警官
+MostWanted/DLC_MadHatter/P3	MostWanted/DLC_MadHatter		Find the missing police officer by listening for their squad car’s siren	循着巡逻车的警笛声，找到失踪的警官
+MostWanted/DLC_MadHatter/P4	MostWanted/DLC_MadHatter		Speak to Officer Cash to update him on the status of the investigation	与凯什警官交谈，告诉他调查的进展
+MostWanted/DLC_MadHatter/P5	MostWanted/DLC_MadHatter		Interrogate Mad Hatter at GCPD	在GCPD审问疯帽匠
+MostWanted/DLC_MadHatter/P6	MostWanted/DLC_MadHatter		Most Wanted case file closed	最高通缉案件已结案
+MostWanted/DLC_MadHatter/P8	MostWanted/DLC_MadHatter		Return to the GCPD	返回GCPD
+MostWanted/DLC_MadHatter/S0	MostWanted/DLC_MadHatter		<FONT COLOR='#AAEBFE'>UNLOCK REQUIREMENTS:</FONT> Complete <FONT COLOR='#AAEBFE'>24%</FONT> of the City of Fear Most Wanted Mission	<FONT COLOR='#AAEBFE'>解锁条件：</FONT>将“恐惧之都”最高通缉任务完成<FONT COLOR='#AAEBFE'>24%</FONT>
+MostWanted/DLC_MadHatter/S1	MostWanted/DLC_MadHatter		Find out why Mad Hatter handed himself into GCPD	查明疯帽匠为何向GCPD自首
+MostWanted/DLC_MadHatter/S2	MostWanted/DLC_MadHatter		Locate and rescue Mad Hatter’s hostages	找到并救出疯帽匠的人质
+MostWanted/DLC_MadHatter/S3	MostWanted/DLC_MadHatter		Locate and rescue Mad Hatter’s remaining hostage	找到并救出疯帽匠剩下的人质
+MostWanted/DLC_MadHatter/S4	MostWanted/DLC_MadHatter		Locate and rescue Mad Hatter’s hostages	找到并救出疯帽匠的人质

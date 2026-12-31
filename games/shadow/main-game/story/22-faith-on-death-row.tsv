@@ -1,0 +1,194 @@
+id	scene	speaker	en	zh
+N2_ROW_EnterDeathRowCells_IntroBoltonPA_BOLTN_010	死囚牢房/N2_ROW_EnterDeathRowCells_IntroBoltonPA	莱尔·博尔顿	Batman just took out an antiaircraft gun as well as a tower full of guards.	蝙蝠侠刚刚毁了一门防空炮，还放倒了整座塔楼的守卫。
+N2_ROW_EnterDeathRowCells_IntroBoltonPA_BOLTN_020	死囚牢房/N2_ROW_EnterDeathRowCells_IntroBoltonPA	莱尔·博尔顿	"Quit the bitching about ""he hit me from behind"" this, ""electric punch"" that. You're outclassed."	别再抱怨什么“他从背后打我”，什么“电拳头”了。你们就是技不如人。
+N2_ROW_EnterDeathRowCells_IntroBoltonPA_BOLTN_030	死囚牢房/N2_ROW_EnterDeathRowCells_IntroBoltonPA	莱尔·博尔顿	Bravo, Batman. Keep it up. I want to see how far you can take this.	精彩，蝙蝠侠。继续。我想看看你能走到哪一步。
+N2_ROW_EnterDeathRowCells_NewGuards_TRACE_010	死囚牢房/N2_ROW_EnterDeathRowCells_NewGuards	TYGER守卫	For you guys who just punched in, the Bat came through here. We got bodies in the Infirmary to prove it.	你们几个刚来上班的听着，那只蝙蝠来过这里。咱们医务室里躺着的人就是证明。
+N2_ROW_EnterDeathRowCells_NewGuards_TRACE_020	死囚牢房/N2_ROW_EnterDeathRowCells_NewGuards	TYGER守卫	When you see him, don't hold back...because he won't.	你们看见他的时候，别手软……因为他可不会。
+N2_ROW_EnterDeathRowCells_GeneratorDown_BATMN_010	死囚牢房/N2_ROW_EnterDeathRowCells_GeneratorDown	蝙蝠侠	It powered down. I need to reactivate the generator.	断电了。我得重新启动发电机。
+N2_ROW_EnterDeathRowCells_GeneratorDown_BATMN_020	死囚牢房/N2_ROW_EnterDeathRowCells_GeneratorDown	蝙蝠侠	Power's off. I'll try the generator again.	没电了。我再去试试发电机。
+N2_ROW_EnterDeathRowCells_GeneratorDown_BATMN_030	死囚牢房/N2_ROW_EnterDeathRowCells_GeneratorDown	蝙蝠侠	It's offline. I can restore power at the generator.	没电了。我可以从发电机那里恢复供电。
+N2_ROW_EnterDeathRowCells_GeneratorToUnlock_BATMN_010	死囚牢房/N2_ROW_EnterDeathRowCells_GeneratorToUnlock	蝙蝠侠	That backup generator will power the door.	那台备用发电机能给门供电。
+N2_ROW_EnterDeathRowCells_CompleteThePuzzleNudges_BATMN_010	死囚牢房/N2_ROW_EnterDeathRowCells_CompleteThePuzzleNudges	蝙蝠侠	Once I power the door, my Decoder can break its encryption.	我给门供上电，解码器就能破解它的加密。
+N2_ROW_EnterDeathRowCells_CompleteThePuzzleNudges_BATMN_020	死囚牢房/N2_ROW_EnterDeathRowCells_CompleteThePuzzleNudges	蝙蝠侠	I'll power the generator first, then break the door's encryption with my Decoder.	我先给发电机供电，再用解码器破解门的加密。
+N2_ROW_EnterDeathRowCells_CompleteThePuzzleNudges_BATMN_025	死囚牢房/N2_ROW_EnterDeathRowCells_CompleteThePuzzleNudges	蝙蝠侠	My Decoder won't work if the door's offline. I need to charge the generator first.	门没电，我的解码器就用不了。我得先给发电机充电。
+N2_ROW_EnterDeathRowCells_CompleteThePuzzleNudges_BATMN_030	死囚牢房/N2_ROW_EnterDeathRowCells_CompleteThePuzzleNudges	蝙蝠侠	The generator holds a temporary charge. I need to hurry to the door once it's powered.	发电机的电只能维持一会。一通电，我就得赶快到门那里去。
+N2_ROW_EnterDeathRowCells_CompleteThePuzzleNudges_BATMN_040	死囚牢房/N2_ROW_EnterDeathRowCells_CompleteThePuzzleNudges	蝙蝠侠	The generator won't stay online for long. I need to use my Decoder while the door is live.	发电机撑不了多久。我得趁门有电时使用解码器。
+N2_ROW_EnterDeathRowCells_CompleteThePuzzleNudges_BATMN_050	死囚牢房/N2_ROW_EnterDeathRowCells_CompleteThePuzzleNudges	蝙蝠侠	I need to use my Decoder quickly. The generator goes offline after a few seconds.	我得赶快用解码器。几秒钟后发电机就会断电。
+N2_ROW_EnterDeathRowCells_GeneratorCharged_ALFRD_010	死囚牢房/N2_ROW_EnterDeathRowCells_GeneratorCharged	阿尔弗雷德	The door is online. Your Decoder can interface with it now.	门通电了。您的解码器现在可以与它连接。
+N2_ROW_EnterDeathRowCells_NeedCode_BATMN_010	死囚牢房/N2_ROW_EnterDeathRowCells_NeedCode	蝙蝠侠	I don't have the code.	我没有密码。
+N2_ROW_EnterDeathRowCells_NeedCode_BATMN_020	死囚牢房/N2_ROW_EnterDeathRowCells_NeedCode	蝙蝠侠	I need to find the code.	我得找到密码。
+N2_ROW_EnterDeathRowCells_NeedCode_BATMN_030	死囚牢房/N2_ROW_EnterDeathRowCells_NeedCode	蝙蝠侠	The code isn't here.	密码不在这里。
+N2_ROW_EnterDeathRowCells_NeedCode_BATMN_040	死囚牢房/N2_ROW_EnterDeathRowCells_NeedCode	蝙蝠侠	The code for this pad is somewhere else.	这个键盘的密码在别的地方。
+N2_ROW_EnterDeathRowCells_ChapelNudges_BATMN_010	死囚牢房/N2_ROW_EnterDeathRowCells_ChapelNudges	蝙蝠侠	I need to get to the Chapel.	我得去礼拜堂。
+N2_ROW_EnterDeathRowCells_ChapelNudges_BATMN_020	死囚牢房/N2_ROW_EnterDeathRowCells_ChapelNudges	蝙蝠侠	Bolton's patrol is gone, for now. I need to investigate the Chapel before they get to the crime scene.	博尔顿的巡逻队暂时走了。我得赶在他们到犯罪现场之前调查礼拜堂。
+N2_ROW_EnterDeathRowCells_FirstGate_BATMN_010	死囚牢房/N2_ROW_EnterDeathRowCells_FirstGate	蝙蝠侠	Security barricades. Locked down due to Rat sabotage.	安全路障。因为老鼠搞破坏而封锁。
+N2_ROW_EnterDeathRowCells_FirstGate_ALFRD_020	死囚牢房/N2_ROW_EnterDeathRowCells_FirstGate	阿尔弗雷德	Logs show prisoner transfers from Death Row to General Population.	日志显示，囚犯从死囚区转移到了普通囚区。
+N2_ROW_EnterDeathRowCells_FirstGate_BATMN_030	死囚牢房/N2_ROW_EnterDeathRowCells_FirstGate	蝙蝠侠	Making sure no one takes advantage of the outage.	防止有人趁停电捣乱。
+N2_ROW_EnterDeathRowCells_FirstGate_BATMN_040	死囚牢房/N2_ROW_EnterDeathRowCells_FirstGate	蝙蝠侠	Which means any prisoners I find here are Rats.	也就是说，我在这里碰到的囚犯都是老鼠。
+N2_ROW_EnterDeathRowCells_ExamRoom_TELEM_010	死囚牢房/N2_ROW_EnterDeathRowCells_ExamRoom	泰勒曼	Come on!	快走啊！
+N2_ROW_EnterDeathRowCells_ExamRoom_GRAVE_020	死囚牢房/N2_ROW_EnterDeathRowCells_ExamRoom	格雷夫斯	Just getting another look at the statue.	我再看一眼那座雕像。
+N2_ROW_EnterDeathRowCells_ExamRoom_GRAVE_040	死囚牢房/N2_ROW_EnterDeathRowCells_ExamRoom	格雷夫斯	My cousin Petey said it used to be an angel but all the death in Death Row turned it into a demon.	我表哥皮蒂说，它以前是个天使，但死囚区死的人太多，把它变成了恶魔。
+N2_ROW_EnterDeathRowCells_ExamRoom_TELEM_050	死囚牢房/N2_ROW_EnterDeathRowCells_ExamRoom	泰勒曼	Yeah well your cousin Petey's an idiot.	得了，你表哥皮蒂就是个白痴。
+N2_ROW_EnterDeathRowCells_ExamRoom_TELEM_070	死囚牢房/N2_ROW_EnterDeathRowCells_ExamRoom	泰勒曼	C'mon, I don't want to be late.	快走，我可不想迟到。
+N2_ROW_EnterDeathRowCells_FirstChapelEntranceReveal_BATMN_010	死囚牢房/N2_ROW_EnterDeathRowCells_FirstChapelEntranceReveal	蝙蝠侠	The Chapel entrance.	礼拜堂的入口。
+N2_ROW_EnterDeathRowCells_FirstChapelEntranceReveal_ALFRD_020	死囚牢房/N2_ROW_EnterDeathRowCells_FirstChapelEntranceReveal	阿尔弗雷德	Shuttered due to sabotage, no doubt.	关上了，想必是因为有人搞破坏。
+N2_ROW_RatCorridors_JustLikeSewers_BATMN_010	老鼠的地道/N2_ROW_RatCorridors_JustLikeSewers	蝙蝠侠	Just like the Gotham sewers. This isn't a prison, it's a lair.	就像哥谭的下水道。这不是监狱，是巢穴。
+N2_ROW_RatCorridors_JustLikeSewers_BATMN_020	老鼠的地道/N2_ROW_RatCorridors_JustLikeSewers	蝙蝠侠	The Rats use these tunnels to move around undetected in broad daylight.	老鼠们利用这些地道，在光天化日之下来去，不被人发现。
+N2_ROW_RatCorridors_JustLikeSewers_ALFRD_030	老鼠的地道/N2_ROW_RatCorridors_JustLikeSewers	阿尔弗雷德	Much like their namesakes.	就像真正的老鼠一样。
+N2_ROW_RatCorridors_ItsKnives_BATMN_010	老鼠的地道/N2_ROW_RatCorridors_ItsKnives	蝙蝠侠	Knives.	刀。
+N2_ROW_RatCorridors_ItsKnives_BATMN_020	老鼠的地道/N2_ROW_RatCorridors_ItsKnives	蝙蝠侠	Those Rats had knives. Contraband's out of control.	那些老鼠有刀。违禁品已经泛滥成灾了。
+N2_ROW_RatCorridors_ChapelPeekABoo_BATMN_010	老鼠的地道/N2_ROW_RatCorridors_ChapelPeekABoo	蝙蝠侠	The Chapel. This gateway's the only entrance.	礼拜堂。这道门是唯一的入口。
+N2_ROW_RatCorridors_ChapelPeekABoo_BATMN_020	老鼠的地道/N2_ROW_RatCorridors_ChapelPeekABoo	蝙蝠侠	The Rats must have a tunnel. I'll find another way around.	老鼠们一定有地道。我另找一条路绕过去。
+N2_ROW_RatCorridors_CourierRatFablab_BATMN_010	老鼠的地道/N2_ROW_RatCorridors_CourierRatFablab	蝙蝠侠	This is where they've been making the mechanical rats.	他们就是在这里制造机械老鼠的。
+N2_ROW_RatCorridors_CourierRatFablab_ALFRD_020	老鼠的地道/N2_ROW_RatCorridors_CourierRatFablab	阿尔弗雷德	I admire their ingenuity. If only they fashioned something less...volatile.	我佩服他们的巧思。只可惜他们造的东西太……易爆了。
+N2_ROW_RatRallyBrawl_RatChat_MONTE_010	打断老鼠集会/N2_ROW_RatRallyBrawl_RatChat	蒙特威尔第	All right everyone, listen up! TYGER's out in force.	好了，各位，听好！TYGER全体出动了。
+N2_ROW_RatRallyBrawl_RatChat_MONTE_020	打断老鼠集会/N2_ROW_RatRallyBrawl_RatChat	蒙特威尔第	No one goes out without someone watchin' his back.	出去的时候，背后都得有人看着。
+N2_ROW_RatRallyBrawl_RatChat_SCARL_030	打断老鼠集会/N2_ROW_RatRallyBrawl_RatChat	斯卡拉蒂	We should make our way back to our cells. Gettin' killed in Blackgate won't help our cause. Shrike was a martyr 'cause people witnessed his death.	咱们该回牢房去。死在黑门监狱，对咱们的事业没好处。伯劳鸟是殉道者，因为有人亲眼看着他死。
+N2_ROW_RatRallyBrawl_RatChat_SCARL_040	打断老鼠集会/N2_ROW_RatRallyBrawl_RatChat	斯卡拉蒂	You die in here, you're just a body.	死在这里，你就只是具尸体。
+N2_ROW_RatRallyBrawl_RatChat_BULRD_050	打断老鼠集会/N2_ROW_RatRallyBrawl_RatChat	布拉德	The Rat King called us to the clink. We must trust his word.	是鼠王召唤我们来大牢的。我们必须相信他的话。
+N2_ROW_RatRallyBrawl_RatChat_BULRD_060	打断老鼠集会/N2_ROW_RatRallyBrawl_RatChat	布拉德	Hey, anyone seen Flannegan?	嘿，有人看见弗兰尼根吗？
+N2_ROW_RatRallyBrawl_RatChat_MONTE_070	打断老鼠集会/N2_ROW_RatRallyBrawl_RatChat	蒙特威尔第	Nah. He got those new gloves from Joe and disappeared.	没有。他从乔那里拿了副新手套，就不见了。
+N2_ROW_RatRallyBrawl_RatChat_BULRD_080	打断老鼠集会/N2_ROW_RatRallyBrawl_RatChat	布拉德	New gloves? What happened to the old ones?	新手套？旧的那副怎么了？
+N2_ROW_RatRallyBrawl_RatChat_MONTE_090	打断老鼠集会/N2_ROW_RatRallyBrawl_RatChat	蒙特威尔第	GCPD tore 'em off to get prints on a knife and haul him in.	GCPD硬给扯下来的，好从刀上取指纹，然后把他抓了进来。
+N2_ROW_RatRallyBrawl_RatChat_BULRD_092	打断老鼠集会/N2_ROW_RatRallyBrawl_RatChat	布拉德	They're all corrupt, right up to D.A. Harvey Kent.	他们全都腐败，一直烂到检察官哈维·肯特。
+N2_ROW_RatRallyBrawl_RatChat_SCARL_094	打断老鼠集会/N2_ROW_RatRallyBrawl_RatChat	斯卡拉蒂	"It's ""Dent"" with a ""D."""	是“丹特”，不是“肯特”。
+N2_ROW_RatRallyBrawl_RatChat_BULRD_096	打断老鼠集会/N2_ROW_RatRallyBrawl_RatChat	布拉德	He change his name or something?	他改名了还是怎么着？
+N2_ROW_RatRallyBrawl_RatChat_SCARL_100	打断老鼠集会/N2_ROW_RatRallyBrawl_RatChat	斯卡拉蒂	No, you're an idiot. Focus.	没有，是你蠢。专心点。
+N2_ROW_RatRallyBrawl_RatChat_SCARL_105	打断老鼠集会/N2_ROW_RatRallyBrawl_RatChat	斯卡拉蒂	Bolton's still lookin' for Otis so he ain't dead, at least not by TYGER's hand.	博尔顿还在找奥蒂斯，所以他没死，至少不是死在TYGER手里。
+N2_ROW_RatRallyBrawl_RatChat_BULRD_110	打断老鼠集会/N2_ROW_RatRallyBrawl_RatChat	布拉德	We should be so lucky. The guns out there are...something.	咱们要有那么走运就好了。外面那些枪可真……了不得。
+N2_ROW_RatRallyBrawl_RatChat_SCARL_120	打断老鼠集会/N2_ROW_RatRallyBrawl_RatChat	斯卡拉蒂	A few hours ago, maybe, but they looked pretty thin on my way here.	几小时前也许是，不过我来的路上看着他们没剩几个了。
+N2_ROW_RatRallyBrawl_RatChat_MONTE_130	打断老鼠集会/N2_ROW_RatRallyBrawl_RatChat	蒙特威尔第	Yeah, well, we ain't the only ones moving through the shadows in this place.	是啊，可在这里躲在暗处走动的，不止咱们。
+N2_ROW_RatRallyBrawl_RatChat_SCARL_140	打断老鼠集会/N2_ROW_RatRallyBrawl_RatChat	斯卡拉蒂	Hey, shut up shut up. You hear that?	嘿，闭嘴，闭嘴。你们听见了吗？
+N2_ROW_RatRallyBrawl_RatChatQuietA_MONTE_020	打断老鼠集会/N2_ROW_RatRallyBrawl_RatChatQuietA	蒙特威尔第	Shut up!	闭嘴！
+N2_ROW_RatRallyBrawl_RatChatQuietB_MONTE_020	打断老鼠集会/N2_ROW_RatRallyBrawl_RatChatQuietB	蒙特威尔第	Imma punch you.	我要揍你了。
+N2_ROW_RatRallyBrawl_RatChatQuietB_BULRD_030	打断老鼠集会/N2_ROW_RatRallyBrawl_RatChatQuietB	布拉德	This mask don't help with allergies.	这面具又不防过敏。
+N2_ROW_RatRallyBrawl_RatChatQuietB_MONTE_040	打断老鼠集会/N2_ROW_RatRallyBrawl_RatChatQuietB	蒙特威尔第	Shut up, Francis.	闭嘴，弗朗西斯。
+N2_ROW_RatRallyBrawl_RatChatQuietC_BULRD_010	打断老鼠集会/N2_ROW_RatRallyBrawl_RatChatQuietC	布拉德	Sewer Power.	下水道之力。
+N2_ROW_RatRallyBrawl_RatChatQuietC_BULRD_020	打断老鼠集会/N2_ROW_RatRallyBrawl_RatChatQuietC	布拉德	That hurt!	疼死了！
+N2_ROW_RatRallyBrawl_RatChatQuietC_MONTE_030	打断老鼠集会/N2_ROW_RatRallyBrawl_RatChatQuietC	蒙特威尔第	Shut. Up!	闭。嘴！
+N2_ROW_RatRallyBrawl_Wave2Start_JOHAN_010	打断老鼠集会/N2_ROW_RatRallyBrawl_Wave2Start	约翰	You're trespassing on sacred ground! By our King's decree, Blackgate belongs to us!	你闯进了圣地！奉我们王的旨意，黑门监狱属于我们！
+N2_ROW_RatRallyBrawl_Wave3Start_JOHAN_010	打断老鼠集会/N2_ROW_RatRallyBrawl_Wave3Start	约翰	We'll crush you!	我们会碾碎你！
+N2_ROW_RatRallyBrawl_BrawlComplete_ALFRD_010	打断老鼠集会/N2_ROW_RatRallyBrawl_BrawlComplete	阿尔弗雷德	Another revival broken up.	又驱散了一场布道会。
+N2_ROW_RatRallyBrawl_BrawlComplete_BATMN_020	打断老鼠集会/N2_ROW_RatRallyBrawl_BrawlComplete	蝙蝠侠	Thankfully, no hostages this time.	幸好，这次没有人质。
+N2_ROW_RatRallyBrawl_BrawlComplete_ALFRD_030	打断老鼠集会/N2_ROW_RatRallyBrawl_BrawlComplete	阿尔弗雷德	Master Bruce...do you understand why they rebel?	布鲁斯少爷……您明白他们为什么反抗吗？
+N2_ROW_RatRallyBrawl_BrawlComplete_BATMN_040	打断老鼠集会/N2_ROW_RatRallyBrawl_BrawlComplete	蝙蝠侠	They're convicts. Not men of conviction.	他们是罪犯。不是有信念的人。
+N2_ROW_RatRallyBrawl_BrawlComplete_ALFRD_050	打断老鼠集会/N2_ROW_RatRallyBrawl_BrawlComplete	阿尔弗雷德	Who felt treated unfairly by society.	是觉得社会待自己不公的罪犯。
+N2_ROW_RatRallyBrawl_BrawlComplete_BATMN_060	打断老鼠集会/N2_ROW_RatRallyBrawl_BrawlComplete	蝙蝠侠	They made their choices. And those choices led straight to me.	他们做了选择。那些选择直接把他们带到了我面前。
+N2_ROW_RatRallyBrawl_BrawlComplete_BATMN_070	打断老鼠集会/N2_ROW_RatRallyBrawl_BrawlComplete	蝙蝠侠	How close am I to the Chapel?	我离礼拜堂还有多远？
+N2_ROW_RatRallyBrawl_BrawlComplete_ALFRD_080	打断老鼠集会/N2_ROW_RatRallyBrawl_BrawlComplete	阿尔弗雷德	Quite close. Try to find a way up.	很近了。请找找往上走的路。
+N2_ROW_RatRallyToAnteRoom_UpwardNudges_BATMN_010	打断老鼠集会/N2_ROW_RatRallyToAnteRoom_UpwardNudges	蝙蝠侠	I'm below ground level. I'll need to go up to get to the Chapel.	我在地下。我得往上走，才能到礼拜堂。
+N2_ROW_RatRallyToAnteRoom_UpwardNudges_BATMN_020	打断老鼠集会/N2_ROW_RatRallyToAnteRoom_UpwardNudges	蝙蝠侠	The Rats entered from above. I can find an exit up there too.	老鼠们是从上面进来的。我在那里也能找到出口。
+N2_ROW_RatRallyToAnteRoom_EletrifiedFloor_ALFRD_010	打断老鼠集会/N2_ROW_RatRallyToAnteRoom_EletrifiedFloor	阿尔弗雷德	The Chapel should be up ahead.	礼拜堂应该就在前面。
+N2_ROW_RatRallyToAnteRoom_EletrifiedFloor_BATMN_020	打断老鼠集会/N2_ROW_RatRallyToAnteRoom_EletrifiedFloor	蝙蝠侠	On the other side of that electrified floor.	就在那片通电地板的另一边。
+N2_ROW_RatRallyToAnteRoom_EletrifiedFloorNudges_BATMN_010	打断老鼠集会/N2_ROW_RatRallyToAnteRoom_EletrifiedFloorNudges	蝙蝠侠	Detective Vision can show me the power source for that electric floor.	侦探模式能让我找出那片通电地板的电源。
+N2_ROW_RatRallyToAnteRoom_EletrifiedFloorNudges_BATMN_020	打断老鼠集会/N2_ROW_RatRallyToAnteRoom_EletrifiedFloorNudges	蝙蝠侠	I can power down that floor. Detective Vision will show me where.	我可以切断那片地板的电。侦探模式能让我看出位置。
+N2_ROW_RatRallyToAnteRoom_BookCase_BATMN_010	打断老鼠集会/N2_ROW_RatRallyToAnteRoom_BookCase	蝙蝠侠	The medical examination room. I remember this.	体检室。我记得这里。
+N2_ROW_RatRallyToAnteRoom_BookCase_ALFRD_020	打断老鼠集会/N2_ROW_RatRallyToAnteRoom_BookCase	阿尔弗雷德	To confirm a man's health prior to his execution...	处决一个人之前，先确认他身体健康……
+N2_ROW_RatRallyToAnteRoom_BookCase_ALFRD_030	打断老鼠集会/N2_ROW_RatRallyToAnteRoom_BookCase	阿尔弗雷德	The Hippocratic Oath, hung by its foot.	希波克拉底誓言，被倒吊了起来。
+N2_ROW_RatRallyToAnteRoom_TrueChapelEntranceReveal_BATMN_010	打断老鼠集会/N2_ROW_RatRallyToAnteRoom_TrueChapelEntranceReveal	蝙蝠侠	The Chapel.	礼拜堂。
+N2_ROW_RatRallyToAnteRoom_TrueChapelEntranceReveal_BATMN_020	打断老鼠集会/N2_ROW_RatRallyToAnteRoom_TrueChapelEntranceReveal	蝙蝠侠	Time for answers.	该找出答案了。
+N2_ROW_RatRallyToAnteRoom_Gargoyles_ALFRD_010	打断老鼠集会/N2_ROW_RatRallyToAnteRoom_Gargoyles	阿尔弗雷德	Ghastly thing. At least the Chapel knows its audience.	真可怕的东西。至少礼拜堂清楚自己的听众是谁。
+N2_ROW_RatRallyToAnteRoom_Gargoyles_BATMN_020	打断老鼠集会/N2_ROW_RatRallyToAnteRoom_Gargoyles	蝙蝠侠	How old is this?	这东西有多老了？
+N2_ROW_RatRallyToAnteRoom_Gargoyles_ALFRD_030	打断老鼠集会/N2_ROW_RatRallyToAnteRoom_Gargoyles	阿尔弗雷德	No one really knows. It's one of the prison's few surviving original structures.	没人真正知道。这是监狱里为数不多幸存下来的原始建筑之一。
+N2_ROW_ChapelInvestigation_BatmanEnters_BATMN_010	搜查礼拜堂/N2_ROW_ChapelInvestigation_BatmanEnters	蝙蝠侠	Falcone claims his assailant was the prisoner, Otis Flannegan.	法尔科内声称，袭击他的人是囚犯奥蒂斯·弗兰尼根。
+N2_ROW_ChapelInvestigation_BatmanEnters_BATMN_020	搜查礼拜堂/N2_ROW_ChapelInvestigation_BatmanEnters	蝙蝠侠	There's still evidence in the Chapel from the attack on Falcone.	礼拜堂里还留着法尔科内遇袭的证据。
+N2_ROW_ChapelInvestigation_BatmanEnters_BATMN_030	搜查礼拜堂/N2_ROW_ChapelInvestigation_BatmanEnters	蝙蝠侠	I'll set up a crime scene and figure out what happened.	我来做现场勘查，查出发生了什么。
+N2_ROW_ChapelInvestigation_InvestNudge_BATMN_010	搜查礼拜堂/N2_ROW_ChapelInvestigation_InvestNudge	蝙蝠侠	Otis Flannegan didn't do this. I'll review the evidence to learn more about the real assailant's identity.	不是奥蒂斯·弗兰尼根干的。我再梳理一遍证据，查查真正的袭击者是谁。
+N2_ROW_ChapelInvestigation_ScanningPew_BATMN_010	搜查礼拜堂/N2_ROW_ChapelInvestigation_ScanningPew	蝙蝠侠	Flannegan threw Falcone through this pew...remarkable for someone of Flannegan's size. Blood spatter and prints indicate Falcone laid here following the attack.	弗兰尼根把法尔科内扔出去，砸穿了这张长椅……以弗兰尼根的体格，这很惊人。血迹飞溅和印痕表明，遇袭之后，法尔科内躺在这里。
+N2_ROW_ChapelInvestigation_ScanningPew_BATMN_020	搜查礼拜堂/N2_ROW_ChapelInvestigation_ScanningPew	蝙蝠侠	Strange. I'm not seeing any forensic evidence tying Otis Flannegan to this scene.	奇怪。我看不到任何能把奥蒂斯·弗兰尼根和现场联系起来的物证。
+N2_ROW_ChapelInvestigation_ScanningSack_BATMN_010	搜查礼拜堂/N2_ROW_ChapelInvestigation_ScanningSack	蝙蝠侠	This burlap sack was placed around Falcone's head to subdue him.	这个粗麻袋曾被套在法尔科内头上，用来制服他。
+N2_ROW_ChapelInvestigation_ScanningSack_BATMN_020	搜查礼拜堂/N2_ROW_ChapelInvestigation_ScanningSack	蝙蝠侠	It may've come off at some point in the attack if he was able to identify Flannegan...unless Falcone was lying.	既然他能认出弗兰尼根，袋子可能在袭击过程中掉了……除非法尔科内在撒谎。
+N2_ROW_ChapelInvestigation_ScanningKneeler_BATMN_010	搜查礼拜堂/N2_ROW_ChapelInvestigation_ScanningKneeler	蝙蝠侠	The assailant snuck up behind Falcone, struck him with a metal pipe, before covering his head with a sack.	袭击者悄悄摸到法尔科内身后，用金属管打了他，再用袋子套住他的头。
+N2_ROW_ChapelInvestigation_ScanningKneeler_BATMN_020	搜查礼拜堂/N2_ROW_ChapelInvestigation_ScanningKneeler	蝙蝠侠	Traces of metal on the kneeler and nail marks in the fabric. No trace of Otis's prints on the weapon, but, then again, he does wear gloves.	跪凳上有微量金属，布料上有指甲痕。凶器上没有奥蒂斯的指纹，不过话说回来，他确实戴手套。
+N2_ROW_ChapelInvestigation_ScanningKneeler_BATMN_030	搜查礼拜堂/N2_ROW_ChapelInvestigation_ScanningKneeler	蝙蝠侠	Something's not right, Alfred. Are any of the details from this attack consistent with Flannegan's crimes on the outside?	有点不对劲，阿尔弗雷德。这次袭击有哪些细节，和弗兰尼根在外面的罪行相符吗？
+N2_ROW_ChapelInvestigation_ScanningKneeler_ALFRD_040	搜查礼拜堂/N2_ROW_ChapelInvestigation_ScanningKneeler	阿尔弗雷德	No, sir. But prison can change a man, as I'm sure you're well aware.	没有，先生。但监狱会改变一个人，我相信您很清楚。
+N2_ROW_ChapelInvestigation_ScanningKneeler_BATMN_050	搜查礼拜堂/N2_ROW_ChapelInvestigation_ScanningKneeler	蝙蝠侠	I'll keep looking.	我再找找。
+N2_ROW_ChapelInvestigation_ScanningManifesto_BATMN_010	搜查礼拜堂/N2_ROW_ChapelInvestigation_ScanningManifesto	蝙蝠侠	The altar was configured to look like a shrine to the Rat King.	祭坛被布置成了鼠王神龛的样子。
+N2_ROW_ChapelInvestigation_ScanningManifesto_BATMN_020	搜查礼拜堂/N2_ROW_ChapelInvestigation_ScanningManifesto	蝙蝠侠	Falcone struck his assailant with a manifesto as he laid on the altar. It gave Falcone time to escape, but only for a moment.	法尔科内躺在祭坛上时，用一份宣言打了袭击者。这给了他逃跑的机会，但只有片刻。
+N2_ROW_ChapelInvestigation_ScanningManifesto_BATMN_030	搜查礼拜堂/N2_ROW_ChapelInvestigation_ScanningManifesto	蝙蝠侠	Hm. If Falcone struggled as much as evidence suggests, these items would've been knocked aside.	嗯。如果法尔科内挣扎得像证据显示的那么厉害，这些东西应该会被碰翻。
+N2_ROW_ChapelInvestigation_ScanningManifesto_BATMN_040	搜查礼拜堂/N2_ROW_ChapelInvestigation_ScanningManifesto	蝙蝠侠	That means they were placed on the altar after the assault. Someone with access to the Chapel staged this scene to implicate Flannegan.	也就是说，它们是袭击之后才放上祭坛的。有个能进出礼拜堂的人布置了现场，想嫁祸给弗兰尼根。
+N2_ROW_ChapelInvestigation_ScanningCandleWax_BATMN_010	搜查礼拜堂/N2_ROW_ChapelInvestigation_ScanningCandleWax	蝙蝠侠	Before throwing Falcone into the pew, the attacker hit the candelabra.	把法尔科内扔向长椅之前，袭击者撞到了烛台。
+N2_ROW_ChapelInvestigation_ScanningCandleWax_BATMN_020	搜查礼拜堂/N2_ROW_ChapelInvestigation_ScanningCandleWax	蝙蝠侠	Three sets of footprints were left in this pool of wax. First set, size 14. No discernable tread pattern.	这滩蜡油里留下了三组脚印。第一组，48码。看不出鞋底花纹。
+N2_ROW_ChapelInvestigation_ScanningCandleWax_BATMN_030	搜查礼拜堂/N2_ROW_ChapelInvestigation_ScanningCandleWax	蝙蝠侠	Whoever made these wore disposable shoe covers. The second is a partial from an Italian loafer...Falcone's.	留下脚印的人穿着一次性鞋套。第二组是半个意大利乐福鞋的印子……是法尔科内的。
+N2_ROW_ChapelInvestigation_ScanningCandleWax_BATMN_040	搜查礼拜堂/N2_ROW_ChapelInvestigation_ScanningCandleWax	蝙蝠侠	The third set was made after the wax dried...a match for the distinctive claw-like shoe prints I found in Otis Flannegan's cell.	第三组是蜡油干了之后留下的……和我在奥蒂斯·弗兰尼根牢房里发现的那种爪子般的特殊鞋印吻合。
+N2_ROW_ChapelInvestigation_ScanningCandleWax_BATMN_050	搜查礼拜堂/N2_ROW_ChapelInvestigation_ScanningCandleWax	蝙蝠侠	Otis was here, but didn't arrive at the Chapel until after the assault.	奥蒂斯来过这里，但他是在袭击之后才到礼拜堂的。
+N2_ROW_ChapelInvestigation_ScanningCandleWax_BATMN_060	搜查礼拜堂/N2_ROW_ChapelInvestigation_ScanningCandleWax	蝙蝠侠	Otis Flannegan didn't do this. I'll review the evidence and see if I can learn more about the assailant's identity.	不是奥蒂斯·弗兰尼根干的。我再梳理一遍证据，看能不能查出袭击者的身份。
+N2_ROW_ChapelInvestigation_ScanningVest_BATMN_010	搜查礼拜堂/N2_ROW_ChapelInvestigation_ScanningVest	蝙蝠侠	Fabric analysis shows a small amount of Kevlar and nylon.	布料分析显示，含有少量凯夫拉和尼龙。
+N2_ROW_ChapelInvestigation_ScanningVest_BATMN_020	搜查礼拜堂/N2_ROW_ChapelInvestigation_ScanningVest	蝙蝠侠	The assailant wore a bulletproof vest, and caught it on the candelabra during the struggle with Falcone.	袭击者穿着防弹背心，和法尔科内搏斗时，背心钩在了烛台上。
+N2_ROW_ChapelInvestigation_HintManifesto_BATMN_010	搜查礼拜堂/N2_ROW_ChapelInvestigation_HintManifesto	蝙蝠侠	This Rat King manifesto was damaged when Falcone fought back, but the rest of the altar is untouched. Someone with access to the Chapel staged this scene.	法尔科内反抗时弄坏了这份鼠王宣言，但祭坛上其他东西都完好无损。有个能进出礼拜堂的人布置了现场。
+N2_ROW_ChapelInvestigation_HintVest_BATMN_010	搜查礼拜堂/N2_ROW_ChapelInvestigation_HintVest	蝙蝠侠	A scan showed remnants of a bulletproof vest were torn on the candelabra during the attack on Falcone.	扫描显示，法尔科内遇袭时，有件防弹背心被烛台撕下了一块。
+N2_ROW_ChapelInvestigation_HintCandleWax_BATMN_010	搜查礼拜堂/N2_ROW_ChapelInvestigation_HintCandleWax	蝙蝠侠	The assailant's footprints are untraceable. Whoever attacked Falcone wore shoe covers to hide their tracks.	袭击者的脚印无法追查。袭击法尔科内的人穿了鞋套来掩盖行踪。
+N2_ROW_ChapelInvestigation_AllEvidenceScanned_BATMN_010	搜查礼拜堂/N2_ROW_ChapelInvestigation_AllEvidenceScanned	蝙蝠侠	I've scanned all available evidence. Only a small group of people in Blackgate are equipped with bulletproof vests.	我把所有证据都扫描完了。黑门监狱里只有少数人配有防弹背心。
+N2_ROW_ChapelInvestigation_AllEvidenceScanned_BATMN_020	搜查礼拜堂/N2_ROW_ChapelInvestigation_AllEvidenceScanned	蝙蝠侠	I'll narrow my search to the most likely candidates.	我把范围缩小到最有可能的人选。
+N2_ROW_ChapelInvestigation_QuizNudge_BATMN_010	搜查礼拜堂/N2_ROW_ChapelInvestigation_QuizNudge	蝙蝠侠	I need to decide who most likely attacked Falcone based on the evidence.	我得根据证据，判断谁最有可能袭击了法尔科内。
+N2_ROW_ChapelInvestigation_PopQuizPsychPersonnel_BATMN_010	搜查礼拜堂/N2_ROW_ChapelInvestigation_PopQuizPsychPersonnel	蝙蝠侠	Psychiatric personnel in Blackgate don't wear bulletproof vests.	黑门监狱的精神科人员不穿防弹背心。
+N2_ROW_ChapelInvestigation_PopQuizFalcone_BATMN_010	搜查礼拜堂/N2_ROW_ChapelInvestigation_PopQuizFalcone	蝙蝠侠	Falcone's crew may have access to bulletproof vests, which would make this an inside job. But it's not the most likely explanation.	法尔科内的手下可能弄得到防弹背心，那就是内部人干的。但这不是最可能的解释。
+N2_ROW_ChapelInvestigation_PopQuizTyger_BATMN_010	搜查礼拜堂/N2_ROW_ChapelInvestigation_PopQuizTyger	蝙蝠侠	TYGER Security have access to bulletproof vests, not to mention the Chapel itself. Someone on TYGER's payroll is responsible.	TYGER安保能弄到防弹背心，更不用说还能进出礼拜堂。是领TYGER薪水的人干的。
+N2_ROW_ChapelInvestigation_PopQuizTyger_ALFRD_020	搜查礼拜堂/N2_ROW_ChapelInvestigation_PopQuizTyger	阿尔弗雷德	Another excellent deduction, sir.	又一次漂亮的推理，先生。
+N2_ROW_ChapelInvestigation_PopQuizTyger_ALFRD_030	搜查礼拜堂/N2_ROW_ChapelInvestigation_PopQuizTyger	阿尔弗雷德	Perhaps Otis Flannegan could provide a suitable explanation for why he was framed.	奥蒂斯·弗兰尼根为什么会被嫁祸，或许他本人能给出合理的解释。
+N2_ROW_ChapelInvestigation_DetetiveVisionForcedEnd_BATMN_010	搜查礼拜堂/N2_ROW_ChapelInvestigation_DetetiveVisionForcedEnd	蝙蝠侠	I don't think I'll have to wait very long.	我想，不用等太久。
+N2_ROW_ChapelInvestigation_Softblock_BATMN_010	搜查礼拜堂/N2_ROW_ChapelInvestigation_Softblock	蝙蝠侠	I need to finish my investigation.	我得完成调查。
+N2_ROW_ChapelInvestigation_Softblock_BATMN_020	搜查礼拜堂/N2_ROW_ChapelInvestigation_Softblock	蝙蝠侠	My investigation isn't finished.	我的调查还没完。
+N2_ROW_ChapelInvestigation_Softblock_BATMN_030	搜查礼拜堂/N2_ROW_ChapelInvestigation_Softblock	蝙蝠侠	There's more to investigate.	还有别的要调查。
+N2_ROW_ChapelInvestigation_Softblock_BATMN_040	搜查礼拜堂/N2_ROW_ChapelInvestigation_Softblock	蝙蝠侠	I won't leave until I complete my investigation.	完成调查之前，我不会离开。
+N2_ROW_RatcatcherBrutalInterrogation_Intro_OTISF_030	审问奥蒂斯/N2_ROW_RatcatcherBrutalInterrogation_Intro	奥蒂斯·弗兰尼根	Well now...my son.	哎呀……我的孩子。
+N2_ROW_RatcatcherBrutalInterrogation_Intro_OTISF_050	审问奥蒂斯/N2_ROW_RatcatcherBrutalInterrogation_Intro	奥蒂斯·弗兰尼根	Have you come to confess your sins?	你是来忏悔罪过的吗？
+N2_ROW_RatcatcherBrutalInterrogation_Nudge_OTISF_010	审问奥蒂斯/N2_ROW_RatcatcherBrutalInterrogation_Nudge	奥蒂斯·弗兰尼根	You carry a heavy load...don't you? Step into the confessional. Perhaps I can lighten it for you.	你背负着沉重的担子……对不对？走进告解室吧。或许我能替你减轻一些。
+N2_ROW_RatcatcherBrutalInterrogation_Nudge_OTISF_020	审问奥蒂斯/N2_ROW_RatcatcherBrutalInterrogation_Nudge	奥蒂斯·弗兰尼根	Confess or not...that is your choice. But don't you leave me here.	忏不忏悔……由你选择。但你可别把我丢在这里。
+N2_ROW_RatcatcherBrutalInterrogation_Nudge_BATMN_030	审问奥蒂斯/N2_ROW_RatcatcherBrutalInterrogation_Nudge	蝙蝠侠	I've got Otis. Time to find out what he knows.	我抓住奥蒂斯了。该看看他知道些什么了。
+N2_ROW_RatcatcherBrutalInterrogation_Dialogue1_BATMN_010	审问奥蒂斯/N2_ROW_RatcatcherBrutalInterrogation_Dialogue1	蝙蝠侠	You were here the night Falcone was attacked.	法尔科内遇袭那晚，你在这里。
+N2_ROW_RatcatcherBrutalInterrogation_Dialogue1_BATMN_020	审问奥蒂斯/N2_ROW_RatcatcherBrutalInterrogation_Dialogue1	蝙蝠侠	Why?	为什么？
+N2_ROW_RatcatcherBrutalInterrogation_Dialogue1_OTISF_030	审问奥蒂斯/N2_ROW_RatcatcherBrutalInterrogation_Dialogue1	奥蒂斯·弗兰尼根	Searching...	在寻找……
+N2_ROW_RatcatcherBrutalInterrogation_Dialogue1_OTISF_040	审问奥蒂斯/N2_ROW_RatcatcherBrutalInterrogation_Dialogue1	奥蒂斯·弗兰尼根	...seeking my missing brethren.	……寻觅我失踪的弟兄。
+N2_ROW_RatcatcherBrutalInterrogation_Dialogue1_BATMN_050	审问奥蒂斯/N2_ROW_RatcatcherBrutalInterrogation_Dialogue1	蝙蝠侠	The prisoners.	那些囚犯。
+N2_ROW_RatcatcherBrutalInterrogation_Dialogue1_OTISF_060	审问奥蒂斯/N2_ROW_RatcatcherBrutalInterrogation_Dialogue1	奥蒂斯·弗兰尼根	Abducted in the night...	在夜里被人掳走……
+N2_ROW_RatcatcherBrutalInterrogation_Dialogue1_OTISF_070	审问奥蒂斯/N2_ROW_RatcatcherBrutalInterrogation_Dialogue1	奥蒂斯·弗兰尼根	...but still they remain lost.	……可他们至今下落不明。
+N2_ROW_RatcatcherBrutalInterrogation_Dialogue1_OTISF_080	审问奥蒂斯/N2_ROW_RatcatcherBrutalInterrogation_Dialogue1	奥蒂斯·弗兰尼根	I found only Falcone...	我只找到了法尔科内……
+N2_ROW_RatcatcherBrutalInterrogation_Dialogue1_OTISF_090	审问奥蒂斯/N2_ROW_RatcatcherBrutalInterrogation_Dialogue1	奥蒂斯·弗兰尼根	...at the mercy of the head guard.	……任由守卫头子摆布。
+N2_ROW_RatcatcherBrutalInterrogation_Dialogue1_BATMN_100	审问奥蒂斯/N2_ROW_RatcatcherBrutalInterrogation_Dialogue1	蝙蝠侠	Bolton.	博尔顿。
+N2_ROW_RatcatcherBrutalInterrogation_Dialogue1_ALFRD_110	审问奥蒂斯/N2_ROW_RatcatcherBrutalInterrogation_Dialogue1	阿尔弗雷德	That explains the broken pew.	这就能解释那张断裂的长椅了。
+N2_ROW_RatcatcherBrutalInterrogation_Dialogue1_ALFRD_120	审问奥蒂斯/N2_ROW_RatcatcherBrutalInterrogation_Dialogue1	阿尔弗雷德	It would've taken a man of tremendous strength to cause such damage, sir.	要造成那样的破坏，必须是个力大无穷的人，先生。
+N2_ROW_RatcatcherBrutalInterrogation_Dialogue2_BATMN_020	审问奥蒂斯/N2_ROW_RatcatcherBrutalInterrogation_Dialogue2	蝙蝠侠	And your mysterious king?	你那位神秘的王呢？
+N2_ROW_RatcatcherBrutalInterrogation_Dialogue2_BATMN_030	审问奥蒂斯/N2_ROW_RatcatcherBrutalInterrogation_Dialogue2	蝙蝠侠	Where is he?	他在哪？
+N2_ROW_RatcatcherBrutalInterrogation_Dialogue2_OTISF_040	审问奥蒂斯/N2_ROW_RatcatcherBrutalInterrogation_Dialogue2	奥蒂斯·弗兰尼根	I will not speak of Him to an outsider!	我不会向外人谈起“他”！
+N2_ROW_RatcatcherBrutalInterrogation_Dialogue2_BATMN_050	审问奥蒂斯/N2_ROW_RatcatcherBrutalInterrogation_Dialogue2	蝙蝠侠	Tell me!	告诉我！
+N2_ROW_RatcatcherBrutalInterrogation_Dialogue2_OTISF_060	审问奥蒂斯/N2_ROW_RatcatcherBrutalInterrogation_Dialogue2	奥蒂斯·弗兰尼根	The Rat King will reveal himself on his Day of Wrath.	鼠王会在他的愤怒之日现身。
+N2_ROW_RatcatcherBrutalInterrogation_Dialogue2_OTISF_070	审问奥蒂斯/N2_ROW_RatcatcherBrutalInterrogation_Dialogue2	奥蒂斯·弗兰尼根	Even I still have scales upon my eyes, despite my devotion.	尽管我如此虔诚，就连我的眼睛也仍被鳞片遮蔽。
+N2_ROW_RatcatcherBrutalInterrogation_Dialogue2_OTISF_080	审问奥蒂斯/N2_ROW_RatcatcherBrutalInterrogation_Dialogue2	奥蒂斯·弗兰尼根	He is coming!	他就要来了！
+N2_ROW_RatcatcherBrutalInterrogation_Dialogue2_OTISF_090	审问奥蒂斯/N2_ROW_RatcatcherBrutalInterrogation_Dialogue2	奥蒂斯·弗兰尼根	Even I do not know the hour or the day—	就连我也不知道那时辰，那日子——
+N2_ROW_RatcatcherBrutalInterrogation_Dialogue2_BATMN_100	审问奥蒂斯/N2_ROW_RatcatcherBrutalInterrogation_Dialogue2	蝙蝠侠	Enough!	够了！
+N2_ROW_RatcatcherBrutalInterrogation_Dialogue2_BATMN_110	审问奥蒂斯/N2_ROW_RatcatcherBrutalInterrogation_Dialogue2	蝙蝠侠	The Rat King is no messiah.	鼠王不是什么救世主。
+N2_ROW_RatcatcherBrutalInterrogation_Dialogue2_BATMN_120	审问奥蒂斯/N2_ROW_RatcatcherBrutalInterrogation_Dialogue2	蝙蝠侠	He's just another criminal, and I'm going to take him down.	他只是又一个罪犯，而我会把他拿下。
+N2_ROW_RatcatcherBrutalInterrogation_Dialogue3_BATMN_020	审问奥蒂斯/N2_ROW_RatcatcherBrutalInterrogation_Dialogue3	蝙蝠侠	"Your so-called ""Day of Wrath"" will kill innocent people."	你们所谓的“愤怒之日”会害死无辜的人。
+N2_ROW_RatcatcherBrutalInterrogation_Dialogue3_BATMN_030	审问奥蒂斯/N2_ROW_RatcatcherBrutalInterrogation_Dialogue3	蝙蝠侠	How do you justify that?	这你怎么解释？
+N2_ROW_RatcatcherBrutalInterrogation_Dialogue3_OTISF_040	审问奥蒂斯/N2_ROW_RatcatcherBrutalInterrogation_Dialogue3	奥蒂斯·弗兰尼根	Bruce Wayne hoards billions...	布鲁斯·韦恩囤积了数十亿……
+N2_ROW_RatcatcherBrutalInterrogation_Dialogue3_OTISF_050	审问奥蒂斯/N2_ROW_RatcatcherBrutalInterrogation_Dialogue3	奥蒂斯·弗兰尼根	...more money than he'd be able to spend in a hundred lifetimes.	……他花上一百辈子也花不完的钱。
+N2_ROW_RatcatcherBrutalInterrogation_Dialogue3_OTISF_060	审问奥蒂斯/N2_ROW_RatcatcherBrutalInterrogation_Dialogue3	奥蒂斯·弗兰尼根	Meanwhile, we starve!	与此同时，我们却在挨饿！
+N2_ROW_RatcatcherBrutalInterrogation_Dialogue3_OTISF_070	审问奥蒂斯/N2_ROW_RatcatcherBrutalInterrogation_Dialogue3	奥蒂斯·弗兰尼根	We live on the streets, ignored, invisible...	我们流落街头，没人理睬，没人看见……
+N2_ROW_RatcatcherBrutalInterrogation_Dialogue3_OTISF_080	审问奥蒂斯/N2_ROW_RatcatcherBrutalInterrogation_Dialogue3	奥蒂斯·弗兰尼根	...yet greater in number every day.	……人数却一天比一天多。
+N2_ROW_RatcatcherBrutalInterrogation_Dialogue3_OTISF_090	审问奥蒂斯/N2_ROW_RatcatcherBrutalInterrogation_Dialogue3	奥蒂斯·弗兰尼根	Our wrath...is inevitable.	我们的愤怒……不可避免。
+N2_ROW_RatcatcherBrutalInterrogation_Dialogue4_BATMN_010	审问奥蒂斯/N2_ROW_RatcatcherBrutalInterrogation_Dialogue4	蝙蝠侠	Why did Falcone think you attacked him?	法尔科内为什么认为是你袭击了他？
+N2_ROW_RatcatcherBrutalInterrogation_Dialogue4_OTISF_020	审问奥蒂斯/N2_ROW_RatcatcherBrutalInterrogation_Dialogue4	奥蒂斯·弗兰尼根	Once Bolton's vile work was finished...	博尔顿的恶行结束之后……
+N2_ROW_RatcatcherBrutalInterrogation_Dialogue4_OTISF_030	审问奥蒂斯/N2_ROW_RatcatcherBrutalInterrogation_Dialogue4	奥蒂斯·弗兰尼根	I pulled the bag from The Roman's head and called for help.	是我摘下罗马人头上的袋子，呼救的。
+N2_ROW_RatcatcherBrutalInterrogation_Dialogue4_OTISF_040	审问奥蒂斯/N2_ROW_RatcatcherBrutalInterrogation_Dialogue4	奥蒂斯·弗兰尼根	Vengeance belongs to the Rat King.	复仇属于鼠王。
+N2_ROW_RatcatcherBrutalInterrogation_Dialogue4_OTISF_050	审问奥蒂斯/N2_ROW_RatcatcherBrutalInterrogation_Dialogue4	奥蒂斯·弗兰尼根	Not to me, not to Bolton.	不属于我，也不属于博尔顿。
+N2_ROW_RatcatcherBrutalInterrogation_Dialogue4_OTISF_060	审问奥蒂斯/N2_ROW_RatcatcherBrutalInterrogation_Dialogue4	奥蒂斯·弗兰尼根	All things are in His plan, Batman.	万事皆在“他”的计划之中，蝙蝠侠。
+N2_ROW_RatcatcherBrutalInterrogation_Dialogue4_BATMN_070	审问奥蒂斯/N2_ROW_RatcatcherBrutalInterrogation_Dialogue4	蝙蝠侠	For your sake, Otis, I hope you're telling the truth.	为你自己着想，奥蒂斯，我希望你说的是实话。
+N2_ROW_RatcatcherBrutalInterrogation_Dialogue4_OTISF_080	审问奥蒂斯/N2_ROW_RatcatcherBrutalInterrogation_Dialogue4	奥蒂斯·弗兰尼根	I suffer for honesty...not lies.	我为诚实受苦……不为谎言。
+N2_ROW_RatcatcherBrutalInterrogation_Outro_ALFRD_020	审问奥蒂斯/N2_ROW_RatcatcherBrutalInterrogation_Outro	阿尔弗雷德	Are you sure he's not completely delusional, sir?	您确定他不是满脑子妄想吗，先生？
+N2_ROW_RatcatcherBrutalInterrogation_Outro_BATMN_030	审问奥蒂斯/N2_ROW_RatcatcherBrutalInterrogation_Outro	蝙蝠侠	No.	不确定。
+N2_ROW_RatcatcherBrutalInterrogation_Outro_ALFRD_040	审问奥蒂斯/N2_ROW_RatcatcherBrutalInterrogation_Outro	阿尔弗雷德	Well, that complicates things.	这下事情就复杂了。
+N2_ROW_RatcatcherBrutalInterrogation_Outro_BATMN_050	审问奥蒂斯/N2_ROW_RatcatcherBrutalInterrogation_Outro	蝙蝠侠	Bolton attacked Falcone, and he may be abducting prisoners.	博尔顿袭击了法尔科内，囚犯也可能是他掳走的。
+N2_ROW_RatcatcherBrutalInterrogation_Outro_BATMN_060	审问奥蒂斯/N2_ROW_RatcatcherBrutalInterrogation_Outro	蝙蝠侠	I need more than Otis's word. I'll search Bolton's office.	我不能光凭奥蒂斯的话。我去搜博尔顿的办公室。
+N2_ROW_RatcatcherBrutalInterrogation_Confessional_OTISF_030	审问奥蒂斯/N2_ROW_RatcatcherBrutalInterrogation_Confessional	奥蒂斯·弗兰尼根	Batman...my friend!	蝙蝠侠……我的朋友！
+N2_ROW_RatcatcherBrutalInterrogation_Confessional_OTISF_060	审问奥蒂斯/N2_ROW_RatcatcherBrutalInterrogation_Confessional	奥蒂斯·弗兰尼根	I have not sinned...and yet you punish me?	我并没有罪……你却要惩罚我？
+N2_ROW_RatcatcherBrutalInterrogation_Confessional_OTISF_100	审问奥蒂斯/N2_ROW_RatcatcherBrutalInterrogation_Confessional	奥蒂斯·弗兰尼根	Perhaps this is all part of my King's plan.	也许这一切都是我王计划的一部分。
+N2_CPL_DeathRowChapel_JokerEcho_JOKER_010	回声/N2_CPL_DeathRowChapel_JokerEcho	小丑	All this, all this rage. All directed at me, and for what? You know, if you'd actually let me finish a sentence, you might learn that we're not so different.	这一切，这满腔的怒火。全都冲着我来，是为了什么呢？你知道吗，你要是真肯让我把一句话说完，也许就会明白，咱们并没有那么不一样。
+N2_CPL_DeathRowChapel_JokerEcho_BATMN_020	回声/N2_CPL_DeathRowChapel_JokerEcho	蝙蝠侠	Joker thinks we're alike. What if he’s right?	小丑觉得我们很像。如果他是对的呢？
+N2_CPL_DeathRowChapel_JokerEcho_ALFRD_030	回声/N2_CPL_DeathRowChapel_JokerEcho	阿尔弗雷德	Nonsense, sir. Aside from a shared flair for theatrics, the two of you could not be more different.	胡说，先生。除了都有点戏剧天分，您和他简直天差地别。
+N2_CPL_DeathRowChapel_JokerEcho_BATMN_040	回声/N2_CPL_DeathRowChapel_JokerEcho	蝙蝠侠	Maybe so.	也许吧。
+N2_ROW_Vents_JokerEcho_JOKER_010	回声/N2_ROW_Vents_JokerEcho	小丑	It started out as riot-control gas, but I adjusted the recipe. A large dose will turn those brains to succotash.	这本来是防暴毒气，不过我改了改配方。大剂量下去，能把他们的脑子变成一锅烂豆子。
+N2_ROW_Vents_JokerEcho_BATMN_020	回声/N2_ROW_Vents_JokerEcho	蝙蝠侠	The Joker hides his plans in a smokescreen of chaos.	小丑用混乱做烟幕，掩藏他的计划。
+N2_ROW_Vents_JokerEcho_ALFRD_030	回声/N2_ROW_Vents_JokerEcho	阿尔弗雷德	"""Though this be madness, yet there is method in it."""	“他虽疯癫，却疯得自有章法。”
+N2_ROW_Vents_JokerEcho_BATMN_040	回声/N2_ROW_Vents_JokerEcho	蝙蝠侠	He’s clearly insane, but he acts with purpose. That's what makes him dangerous.	他显然精神失常，但行动有目的。这才是他的危险之处。
+N2_ROW_Vents_JokerEcho_ALFRD_050	回声/N2_ROW_Vents_JokerEcho	阿尔弗雷德	As long as he remains in captivity, you needn’t concern yourself with his hawks and handsaws again.	只要他还在牢里，您就不必再为他的疯言疯语费神了。

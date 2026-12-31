@@ -1,0 +1,68 @@
+id	scene	speaker	en	zh
+ui_tutorial_sprint_title.Sprint	教学		Sprint	冲刺
+ui_tutorial_smokeBomb_header	教学		Smoke Bomb	烟雾弹
+ui_tutorial_TakedownCombatOpener_Title	教学		Takedown Combat Opener	以击倒开场
+ui_tutorial_TakedownCombatOpener_Desc	教学		1) Release Grip and Trigger buttons.\n2) Reach out both hands for a <color=#DB8300>Takedown</color>.	1) 松开握把键和扳机键。\n2) 伸出双手，完成<color=#DB8300>击倒</color>。
+ui_tutorial_Batarang_Title	教学		Grab Batarang	抓取蝙蝠镖
+ui_tutorial_Batarang_Desc	教学		1) Grab <color=#DB8300>Batarang</color> from chest.\n2) Throw at distant targets.	1) 从胸前抓取<color=#DB8300>蝙蝠镖</color>。\n2) 投向远处的目标。
+ui_tutorial_Glide_Title	教学		Glide	滑翔
+ui_tutorial_Glide_Desc	教学		1) Grab cape at both sides.\n2) Lift arms to <color=#DB8300>Glide</color>.	1) 抓住身体两侧的披风。\n2) 抬起双臂开始<color=#DB8300>滑翔</color>。
+ui_tutorial_Climb_Title	教学		Climbing	攀爬
+ui_tutorial_GrapnelGun_Title	教学		Grapnel Gun	抓钩枪
+ui_tutorial_DetectiveMode_Title	教学		Detective Vision	侦探模式
+ui_tutorial_DetectiveVision_Desc	教学		Use <color=#DB8300>Detective Vision</color> to locate objects in the environment.	使用<color=#DB8300>侦探模式</color>找出环境中的物品。
+ui_tutorial_GrabAndPeak_Title	教学		Grab and Peek	抓墙窥视
+ui_tutorial_InverPerchTakeDown_Title	教学		Inverted Perch Takedown	制高点倒挂击倒
+ui_tutorial_InvertPerchTakdown_Desc	教学		1) Hang from a vantage point.\n2) Perform an <color=#DB8300>Inverted Takedown</color>.	1) 倒挂在制高点上。\n2) 施展一次<color=#DB8300>倒挂击倒</color>。
+ui_tutorial_MantleUp_Title	教学		Mantle Up	攀上
+ui_tutorial_PunchInput_Title	教学		Punching	出拳
+ui_tutorial_Sprint_TItle	教学		Click Forward - Run	按下并前推 - 奔跑
+ui_tutorial_Jump_Title	教学		Jump	跳跃
+ui_tutorial_Crouch_Title	教学		Crouch	蹲下
+ui_tutorial_Strike_Title	教学		Strike	打击
+ui_tutorial_Strike_Desc	教学		1) Make a fist.\n2) <color=#DB8300>Punch</color> from a distance.	1) 握拳。\n2) 从远处<color=#DB8300>出拳</color>。
+ui_tutorial_OnScreenCounter_Title	教学		Counter	反击
+ui_tutorial_OnScreenCounter_Desc	教学		Wait for the blue attack notification then reach out your hand to <color=#DB8300>Counter</color>.	等蓝色攻击提示出现，然后伸手<color=#DB8300>反击</color>。
+ui_tutorial_OffScreenCounter_Title	教学		Counter Offscreen	视野外反击
+ui_tutorial_OffScreenCounter_Desc	教学		Reach out straight to the side for a \n<color=#DB8300>No-Look Counter</color>.	手臂向侧面伸直，\n完成<color=#DB8300>盲反</color>。
+ui_tutorial_DefeatTheGoons_Title	教学		Defeat The Goons	击败打手
+ui_tutorial_DefeatTheGoons_Desc	教学		Increase your <color=#DB8300>Combo Count</color> by attacking your next target without receiving damage.	在不受伤的情况下攻击下一个目标，增加<color=#DB8300>连击数</color>。
+ui_tutorial_Combo_Title	教学		Combo	连击
+ui_tutorial_Combo_Desc	教学		1) Use either hand for <color=#DB8300>Straight Punches</color>.\n2) <color=#DB8300>Swing Punches</color> are hand-specific.	1) <color=#DB8300>直拳</color>用哪只手都行。\n2) <color=#DB8300>摆拳</color>必须用指定的手。
+ui_tutorial_Capestun_Title	教学		Capestun	披风击晕
+ui_tutorial_Capestun_Desc	教学		1) Grab cape at your side.\n2) Swipe to <color=#DB8300>Stun</color>.	1) 抓住身侧的披风。\n2) 挥动披风，<color=#DB8300>击晕</color>敌人。
+ui_tutorial_turn180_Title	教学		Instant Turn	瞬间转身
+ui_tutorial_SilentTakedown_Title	教学		Silent Takedown	无声击倒
+ui_tutorial_SilentTakedown_Desc	教学		1) Reach out with both hands.\n2) Choke out enemy for a <color=#DB8300>Silent Takedown</color>.	1) 伸出双手。\n2) 勒晕敌人，完成<color=#DB8300>无声击倒</color>。
+ui_tutorial_SilentTakedownCorner_Desc	教学		Crouch and grab wall to peek around the corner for a <color=#DB8300>Corner Takedown</color>.	蹲下并抓住墙壁，从转角探头，完成<color=#DB8300>转角击倒</color>。
+ui_tutorial_TakedownCombatOpener_Desc.SingleSentence	教学		Move quietly to get in close and perform a <color=#DB8300>Takedown</color>.	悄悄靠近，施展一次<color=#DB8300>击倒</color>。
+ui_tutorial_SilentTakedownCorner_Des	教学		1) Crouch into a stealthy position.\n2) Grab wall for a <color=#DB8300>Corner Takedown</color>.	1) 蹲下，进入潜行姿态。\n2) 抓住墙壁，完成<color=#DB8300>转角击倒</color>。
+ui_tutorial_SpecialCombo_Desc	教学		Reach a combo count of 8\nto unlock <color=#DB8300>Instant Takedowns</color>.	连击数达到8，\n即可解锁<color=#DB8300>瞬间击倒</color>。
+ui_TutorialTitle_TrainingModule1/5	教学		Training Module 1 of 5	训练模块 1 / 5
+ui_TutorialTitle_TrainingModule2/5	教学		Training Module 2 of 5	训练模块 2 / 5
+ui_TutorialTitle_TrainingModule3/5	教学		Training Module 3 of 5	训练模块 3 / 5
+ui_TutorialTitle_TrainingModule4/5	教学		Training Module 4 of 5	训练模块 4 / 5
+ui_TutorialTitle_TrainingModule5/5	教学		Training Module 5 of 5	训练模块 5 / 5
+ui_Batcomputer_TutorialDecode	教学		Access Batcomputer	使用蝙蝠电脑
+Tutorial.UncounterableAttack	教学		<color=#DB8300>Evade</color> attacks that cannot be countered.	<color=#DB8300>闪避</color>无法反击的攻击。
+Tutorial.BladeAttackCounter	教学		1) Counter the <color=#DB8300>Blade Attack</color>.\n2) Dodge the follow up swipes.	1) 反击<color=#DB8300>刀刃攻击</color>。\n2) 躲开后续的挥砍。
+Tutorial.SmokeBombDefensive	教学		If spotted, quickly drop a <color=#DB8300>Smoke Bomb</color>.	一旦被发现，立即丢下<color=#DB8300>烟雾弹</color>。
+Tutorial.SmokeBomb	教学		1) Grab a <color=#DB8300>Smoke Bomb</color> from your forearm.\n2) Throw at enemies to blind them.	1) 从前臂抓取<color=#DB8300>烟雾弹</color>。\n2) 投向敌人，遮蔽他们的视线。
+Tutorial.PredatorPractice	教学		Stealthily takedown all enemies \n<color=#DB8300>without being seen</color>.	悄悄击倒所有敌人，\n<color=#DB8300>不被发现</color>。
+Tutorial.UtilizeVentilation	教学		Utilize <color=#DB8300>ventilation systems</color> \nto avoid being spotted.	利用<color=#DB8300>通风系统</color>\n避免被发现。
+Tutorial.CombatSimulator	教学		Combat Simulator	格斗模拟器
+Tutorial.SwingBetweenPerches	教学		Swing between vantage points\nto <color=#DB8300>lose enemy sight</color>.	在制高点之间摆荡，\n<color=#DB8300>摆脱敌人的视线</color>。
+DecoderTutorial	教学		Adjust location and rotation to decode	调整位置和角度来解码
+Tutorials.HighPoweredRifles	教学		Batman's armor is not rated for \n<color=#DB8300>high powered rifles. </color>	蝙蝠侠的护甲挡不住\n<color=#DB8300>大威力步枪。</color>
+Tutorials.HoldToSkip	教学		Skip	跳过
+Tutorials.HoldToEnter	教学		Enter	进入
+Tutorial.PredatorSimulator	教学		Predator Simulator	猎手模拟器
+Tutorials.AerialAttack	教学		1) Cape Stun enemy.\n2) Redirect for an <color=#DB8300>Aerial Attack</color>.	1) 用披风击晕敌人。\n2) 变向，完成<color=#DB8300>空中攻击</color>。
+Tutorials.PreGlideTutorial	教学		Use Triggers to <color=#DB8300>interact with your Cape</color>.	用扳机键<color=#DB8300>操控披风</color>。
+Tutorials.Recenter	教学		Hold input when\n grappling to a vantage point\nto <color=#DB8300>recenter your view</color>.	用抓钩前往制高点时\n按住按键，\n<color=#DB8300>重新居中视角</color>。
+Tutorials.PreBatarang	教学		Use grip to <color=#DB8300>interact with your Gadgets</color>.	用握把键<color=#DB8300>操控装备</color>。
+ui_tutorial_ComboSwing_Desc	教学		<color=#DB8300>Swing Punches</color> are hand-specific.	<color=#DB8300>摆拳</color>必须用指定的手。
+ui_tutorial_ComboStraight_Desc	教学		Use either hand for <color=#DB8300>Straight Punches</color>.	<color=#DB8300>直拳</color>用哪只手都行。
+ui_tutorial_Commissary_Desc	教学		Old Joe's <color=#DB8300>Commissary Shop</color> is now open. \nPurchase decorative items for your cell.	老乔的<color=#DB8300>小卖部</color>现已营业。\n可以为牢房购买装饰品。
+Tutorials.HoldToConitnue	教学		Hold - Continue	按住 - 继续
+Tutorials.BreakChainPrompt	教学		Break Chain	挣断锁链

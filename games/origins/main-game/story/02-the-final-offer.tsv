@@ -1,0 +1,537 @@
+id	scene	speaker	en	zh
+EP2_AB1_0020_IWC_001	EP2_AB1/0020_IWC	阿尔弗雷德	Are you back for the night, sir? Shall I warm up Christmas dinner?	您今晚回来不走了吗，先生？要我把圣诞晚餐热一热吗？
+EP2_AB1_0020_IWC_002	EP2_AB1/0020_IWC	蝙蝠侠	No. It's going to be a long night, Alfred.	不了。今晚会很漫长，阿尔弗雷德。
+EP2_AB1_0020_IWC_003	EP2_AB1/0020_IWC	蝙蝠侠	I just ran into a human-shaped crocodile - who told me Black Mask has hired assassins to kill me.	我刚碰上一条人形鳄鱼，他告诉我，黑面具雇了一群刺客来杀我。
+EP2_0030/0	视频 EP2_0030	阿尔弗雷德	Assassins, Sir? As in, more than one?	一群刺客，先生？您是说，不止一个？
+EP2_0030/1	视频 EP2_0030	蝙蝠侠	That's right.	没错。
+EP2_0030/2	视频 EP2_0030	阿尔弗雷德	And you heard this from the mouth of a crocodile man?	这是您从一个鳄鱼人嘴里听来的？
+EP2_0030/3	视频 EP2_0030	蝙蝠侠	His name is Killer Croc.	他叫杀手鳄。
+EP2_0030/4	视频 EP2_0030	蝙蝠侠	And he's already behind bars.	而且他已经进了牢房。
+EP2_0030/5	视频 EP2_0030	阿尔弗雷德	Whoah... I pity his cell mate.	哇……我真同情他的狱友。
+EP2_0030/6	视频 EP2_0030	蝙蝠侠	I don't.	我不同情。
+EP2_0030/7	视频 EP2_0030	蝙蝠侠	Let's see what else is on the drone's hard drive.	我们看看无人机的硬盘里还有什么。
+EP2_0030/8	视频 EP2_0030	小丑（假扮黑面具）	Each of them gets one of these envelopes. I need them delivered - tonight!	他们每人一个这种信封。都给我送到，今晚就送！
+EP2_0030/9	视频 EP2_0030	蝙蝠侠	They're all hired killers - the best in the business.  Black Mask isn't messing around.	他们全是职业杀手，这一行里最顶尖的。黑面具可不是闹着玩的。
+EP2_0030/10	视频 EP2_0030	蝙蝠侠	Slade Wilson... Deathstroke.	斯莱德·威尔逊……丧钟。
+EP2_0030/11	视频 EP2_0030	蝙蝠侠	Former military, subject of a failed medical experiment.	退役军人，一次失败的医学实验的受试者。
+EP2_0030/12	视频 EP2_0030	阿尔弗雷德	Failed, you say?	您说失败？
+EP2_0030/13	视频 EP2_0030	蝙蝠侠	Garfield Lynns, a.k.a. Firefly.	加菲尔德·林斯，又名萤火虫。
+EP2_0030/14	视频 EP2_0030	蝙蝠侠	Burns on 90 percent of his body.	他全身90%烧伤。
+EP2_0030/15	视频 EP2_0030	蝙蝠侠	Hmm… his obsession is going to be his end.	嗯……他的执迷会要了他的命。
+EP2_0030/16	视频 EP2_0030	阿尔弗雷德	How unlike anyone I know.	跟我认识的人，可真是一点都不像呢。
+EP2_0030/17	视频 EP2_0030	蝙蝠侠	Here's a face I don't recognize...	这张脸我不认识……
+EP2_0030/18	视频 EP2_0030	蝙蝠侠	Copperhead. Strange. These reports reference a male, not a female.	铜头蛇。奇怪。这些报告说的是个男人，不是女人。
+EP2_0030/19	视频 EP2_0030	警探	Fourteen escapes, huh?	越狱十四次，是吧？
+EP2_0030/20	视频 EP2_0030	警探	Well you won't be getting out of -	不过你别想从这里逃出——
+EP2_0030/21	视频 EP2_0030	警探	What the - ?	搞什么——？
+EP2_0030/22	视频 EP2_0030	警探	Help! Help!	救命！救命！
+EP2_0030/23	视频 EP2_0030	蝙蝠侠	Floyd Lawton. AKA Deadshot.	弗洛伊德·劳顿。又名死亡射手。
+EP2_0030/24	视频 EP2_0030	贝恩的雇佣兵1	Freeze!	别动！
+EP2_0030/25	视频 EP2_0030	蝙蝠侠	Says here he's an expert sharpshooter -	这上面说，他是个神枪手——
+EP2_0030/26	视频 EP2_0030	阿尔弗雷德	How on earth...?	这究竟是怎么……？
+EP2_0030/27	视频 EP2_0030	蝙蝠侠	Suspected of many assassinations. Dangerous - but reckless.	涉嫌多起暗杀。很危险，但行事鲁莽。
+EP2_0030/28	视频 EP2_0030	蝙蝠侠	Street tough named Lester Buchinsky. Calls himself 'Electrocutioner'.	街头打手，名叫莱斯特·布钦斯基。自称“电刑人”。
+EP2_0030/29	视频 EP2_0030	阿尔弗雷德	Shocking.	可真够“来电”的。
+EP2_0030/30	视频 EP2_0030	蝙蝠侠	Shiva.	西瓦。
+EP2_0030/31	视频 EP2_0030	蝙蝠侠	Her skill is unmatched.	她的身手无人能敌。
+EP2_0030/32	视频 EP2_0030	蝙蝠侠	Bane.  Here - in Gotham?	贝恩。在这里……在哥谭？
+EP2_0030/33	视频 EP2_0030	蝙蝠侠	Why would he be taking money as a hired killer?	他为什么要拿钱当杀手？
+EP2_0030/34	视频 EP2_0030	阿尔弗雷德	Is that Warden Joseph?	那是约瑟夫典狱长吗？
+EP2_0030/35	视频 EP2_0030	蝙蝠侠	Mmm-hmm.  Must be how Black Mask got inside Blackgate Prison.	嗯。黑面具肯定就是这么进黑门监狱的。
+EP2_0030/36	视频 EP2_0030	蝙蝠侠	He uses torture for intimidation - and entertainment.	他用酷刑来恐吓别人，也用来取乐。
+EP2_0030/37	视频 EP2_0030	阿尔弗雷德	Eight assassins after your head.  What are you going to do?	八个刺客要取您的人头。您打算怎么办？
+EP2_0030/38	视频 EP2_0030	蝙蝠侠	I'm going to find out who was operating this drone - and make them tell me what they know.	我要查出是谁在操控这架无人机，让他们把知道的都告诉我。
+EP2_0030/39	视频 EP2_0030	蝙蝠侠	Then I'm going to find Black Mask - and put an end to this.	然后我要找到黑面具，了结这一切。
+EP2_AB1_0190_CIN_001	EP2_AB1/0190_CIN	阿尔弗雷德	Might I humbly suggest that instead you simply stay in tonight?	我能不能斗胆建议，您今晚干脆就待在家里？
+EP2_AB1_0190_CIN_002	EP2_AB1/0190_CIN	蝙蝠侠	This is military grade hardware. There's only one person in Gotham who can get his hands on something like this.	这是军用级的硬件。全哥谭能弄到这种东西的，只有一个人。
+EP2_AB1_0190_CIN_003	EP2_AB1/0190_CIN	蝙蝠侠	The Penguin. He's been tracking Black Mask.	企鹅人。他一直在追踪黑面具。
+EP2_AB1_0200_CIN_003	EP2_AB1/0200_CIN	阿尔弗雷德	Sir - I may be stating the obvious here - but you do realize that since you and I are the only people who know the Batman's true identity, those assassins will all fail their mandate if you'd just spend the evening here.	先生，我说的也许是明摆着的事，可您应该明白，既然知道蝙蝠侠真实身份的只有您和我，只要您今晚待在家里，那些刺客就全都完不成任务了。
+EP2_AB1_0200_CIN_004	EP2_AB1/0200_CIN	蝙蝠侠	They'll put innocents in danger to attract my attention. I can't take that risk.	他们会危害无辜的人，引我出来。我不能冒这个险。
+EP2_AB1_0200_CIN_005	EP2_AB1/0200_CIN	阿尔弗雷德	And you think it's a better idea to just put yourself in their crosshairs?	那您觉得，直接站到他们的准星底下，是更好的主意吗？
+EP2_AB1_0215_SCO_001	EP2_AB1/0215_SCO	阿尔弗雷德	You sure this is wise, Sir?	您确定这么做明智吗，先生？
+EP2_AB1_0215_SCO_002	EP2_AB1/0215_SCO	蝙蝠侠	I know what I'm doing.	我知道自己在做什么。
+EP2_AB1_0215_SCO_003	EP2_AB1/0215_SCO	阿尔弗雷德	Well in case you change your mind, and want to train tonight instead I'll keep your training facility active.	那么，万一您改了主意，今晚想训练，我会让您的训练设施一直开着。
+EP2_AB1_0220_IWC_001	EP2_AB1/0220_IWC	阿尔弗雷德	The Batwing is prepped and ready to take you to Jezebel Plaza, Sir.	蝙蝠战机已经准备好，可以送您去耶洗别广场了，先生。
+EP2_AB1_0220_IWC_002	EP2_AB1/0220_IWC	阿尔弗雷德	If you're serious about getting to Jezebel Plaza in time to find Penguin's men, you'll want to leave soon.	您要是真想及时赶到耶洗别广场，找到企鹅人的手下，就该尽快出发了。
+EP2_AB1_0220_IWC_003	EP2_AB1/0220_IWC	阿尔弗雷德	Sir, you'd better hurry if you're planning on getting to Jezebel Plaza before Penguin's men finish their business.	先生，您要是打算赶在企鹅人的手下办完事之前到耶洗别广场，最好快一点。
+EP2_AB1_0230_SCO_001	EP2_AB1/0230_SCO	阿尔弗雷德	Sir - to make your travels easier, I went ahead and set up some auto-nav points at different areas of the city. One of my preset destinations should take you right to Jezebel Plaza.	先生，为了方便您出行，我自作主张，在城里各处设了一些自动导航点。我预设的目的地里，有一个能直接带您到耶洗别广场。
+EP2_AB1_0231_SCO_002	EP2_AB1/0231_SCO	蝙蝠侠	I got it.	我知道了。
+EP2_AB1_0235_PSO_001	EP2_AB1/0235_PSO	蝙蝠侠	There.	在那里。
+OZMG_200_SOUND/0	视频 OZMG_200_SOUND	蝙蝠侠	There's only one person in Gotham who can get his hands on something like this. The Penguin. He's been tracking Black Mask.	全哥谭能弄到这种东西的，只有一个人。企鹅人。他一直在追踪黑面具。
+OZMG_200_SOUND/1	视频 OZMG_200_SOUND	蝙蝠侠	According to the drone's GPS, it's next waypoint was a rendezvous with Penguin's men at Jezebel Plaza.	根据无人机的GPS，它的下一个路径点，是在耶洗别广场跟企鹅人的手下会合。
+EP2_AB2_0261_RAD_001	EP2_AB2/0261_RAD	阿尔弗雷德	I hope you will try to keep a low profile tonight, sir.	我希望您今晚能尽量低调一点，先生。
+EP2_AB2_0261_RAD_002	EP2_AB2/0261_RAD	蝙蝠侠	Trust me. I'll take out those assassins before they even know I'm there.	相信我。我会在那些刺客发现我之前，就把他们解决掉。
+EP2_AB2_0261_RAD_003	EP2_AB2/0261_RAD	阿尔弗雷德	It's not just that.  If some curious child looks out to see who's pattering across their rooftop, they'll expect Santa Claus, not a black-clad, bat-creature.	不光是这个。要是哪个好奇的孩子往外看，想知道是谁在他们家屋顶上啪嗒啪嗒地走，他们想看到的是圣诞老人，不是一身黑的蝙蝠怪物。
+EP2_AB2_0261_RAD_004	EP2_AB2/0261_RAD	蝙蝠侠	I don't patter.	我走路不会啪嗒啪嗒的。
+Ep2_0270_P1/0	视频 Ep2_0270_P1	蝙蝠侠	Penguin. Not a dime changes hands in this city he can't tell you about. If anyone knows where Black Mask and his assassins are, it's him.	企鹅人。这座城市里，哪怕只有一毛钱易手，他都说得出来。要是有谁知道黑面具和他的刺客在哪，那就是他。
+Ep2_0270_P1/1	视频 Ep2_0270_P1	蝙蝠侠	But Penguin's hard to find. His men are doing a deal here. I'll make them talk.	可企鹅人很难找。他的手下正在这里做交易。我会让他们开口的。
+EP2_AB2_0270_CIN_001	EP2_AB2/0270_CIN	“大嘴巴”	Guys!	伙计们！
+EP2_AB2_0270_CIN_002	EP2_AB2/0270_CIN	“大嘴巴”	So, little boys - what do you want for Christmas? Oh wait. I already know.	那么，小朋友们，你们圣诞节想要什么呀？哦，等等。我早就知道了。
+EP2_AB2_0270_CIN_003	EP2_AB2/0270_CIN	“大嘴巴”	Now let's see if you've been naughty or... Nice.	现在来看看，你们是淘气呢，还是……乖呢。
+EP2_AB2_0270_CIN_004	EP2_AB2/0270_CIN	蝙蝠侠	Punk in the Santa Hat must be in charge.	那个戴圣诞帽的小混混，肯定就是管事的。
+EP2_AB2_0270_CIN_000m	EP2_AB2/0270_CIN	蝙蝠侠	Penguin. Not a dime changes hands in this city he can't tell you about. If anyone knows where Black Mask and his assassins are, it's him. But Penguin's hard to find. His men are doing a deal here. I'll make them talk.	企鹅人。这座城市里，哪怕只有一毛钱易手，他都说得出来。要是有谁知道黑面具和他的刺客在哪，那就是他。可企鹅人很难找。他的手下正在这里做交易。我会让他们开口的。
+EP2_AB2_0280_IWC_001q	EP2_AB2/0280_IWC	混混1	Where's the rest of 'em?	其余的呢？
+EP2_AB2_0280_IWC_002	EP2_AB2/0280_IWC	“大嘴巴”	Easy, tiger. When you deal with us, you're dealing with the Penguin.  This ain't some fly-by-night operation.	悠着点，大块头。你跟我们打交道，就是跟企鹅人打交道。我们可不是什么来路不明的草台班子。
+EP2_AB2_0280_IWC_003	EP2_AB2/0280_IWC	混混1	Let's see 'em then.  I didn't come all the way down here for just one gun.	那就拿出来看看。我大老远跑到这里来，可不是为了就一把枪。
+EP2_AB2_0280_IWC_004	EP2_AB2/0280_IWC	“大嘴巴”	Yes, but these aren't just any ol' guns you're buyin'.  Think of them like a fine wine - and I am your sommelier.  I want you to taste it - try it out.  Make sure you like the heft, the feel, the sighting - before I pour you the full glass.	是啊，可你要买的不是什么普通的枪。你把它们想成一瓶好酒，我就是你的侍酒师。我要你先尝一尝，试一试。看看这分量、手感、准头，你喜不喜欢，然后我再给你倒满一整杯。
+EP2_AB2_0280_IWC_005	EP2_AB2/0280_IWC	混混1	What are you talking about?	你在说什么？
+EP2_AB2_0280_IWC_006	EP2_AB2/0280_IWC	“大嘴巴”	Go on, test it out.  Fire a few rounds.	去吧，试试看。开几枪。
+EP2_AB2_0280_IWC_007	EP2_AB2/0280_IWC	混混1	It's a gun. It shoots. Now give me the rest of 'em. 'fore I test it out on you.	这是枪。它能开火。现在把其余的给我，不然我就拿你试枪。
+EP2_AB2_0280_IWC_008	EP2_AB2/0280_IWC	“大嘴巴”	A man of simple tastes. I can respect that.	真是个口味简单的人。我尊重这一点。
+EP2_AB2_0290_IWC_001	EP2_AB2/0290_IWC	混混1	What the crap?	搞什么鬼？
+EP2_AB2_0290_IWC_002	EP2_AB2/0290_IWC	企鹅人混混1	Who the hell are you?	你他妈是谁？
+EP2_AB2_0290_IWC_003	EP2_AB2/0290_IWC	企鹅人混混2	What are you waiting for?  Waste him!	你们还等什么？干掉他！
+EP2_AB2_0290_IWC_004	EP2_AB2/0290_IWC	“大嘴巴”	Guys, keep him off of me!	伙计们，别让他靠近我！
+EP2_AB2_0300_IWC_001	EP2_AB2/0300_IWC	“大嘴巴”	OK. Ok. I give up!	好吧。好吧。我投降！
+EP2_AB2_0300_IWC_002	EP2_AB2/0300_IWC	“大嘴巴”	Stop - stop!	住手，住手！
+EP2_AB2_0300_IWC_003	EP2_AB2/0300_IWC	“大嘴巴”	Don't, don't.... Whatever you're goin to do - don't.	别，别……不管你想干什么，别。
+Ep2_0310_Ep2_0320/0	视频 Ep2_0310_Ep2_0320	“大嘴巴”	Get away	走开！
+Ep2_0310_Ep2_0320/1	视频 Ep2_0310_Ep2_0320	“大嘴巴”	No... NO!	不……“不”！
+Ep2_0310_Ep2_0320/2	视频 Ep2_0310_Ep2_0320	蝙蝠侠	Where is The Penguin?	企鹅人在哪？
+Ep2_0310_Ep2_0320/3	视频 Ep2_0310_Ep2_0320	“大嘴巴”	I don't know...	我不知道……
+Ep2_0310_Ep2_0320/4	视频 Ep2_0310_Ep2_0320	蝙蝠侠	Where is he?	他在哪？
+Ep2_0310_Ep2_0320/5	视频 Ep2_0310_Ep2_0320	“大嘴巴”	I swear.	我发誓。
+Ep2_0310_Ep2_0320/6	视频 Ep2_0310_Ep2_0320	蝙蝠侠	Damn.	该死。
+Ep2_0310_Ep2_0320/7	视频 Ep2_0310_Ep2_0320	蝙蝠侠	Wake up.	醒醒。
+Ep2_0310_Ep2_0320/8	视频 Ep2_0310_Ep2_0320	“大嘴巴”	What... what happened?	怎……怎么回事？
+Ep2_0310_Ep2_0320/9	视频 Ep2_0310_Ep2_0320	蝙蝠侠	Time to talk. Where's Cobblepot?	该开口了。科波特在哪？
+Ep2_0310_Ep2_0320/10	视频 Ep2_0310_Ep2_0320	“大嘴巴”	Let me go!	放开我！
+Ep2_0310_Ep2_0320/11	视频 Ep2_0310_Ep2_0320	蝙蝠侠	If you insist…	那就如你所愿……
+Ep2_0310_Ep2_0320/12	视频 Ep2_0310_Ep2_0320	“大嘴巴”	Please... Stop, stop, I'll talk, I'll tell you anything you want to know! Please	求求你……住手，住手，我说，你想知道什么我都告诉你！求求你！
+Ep2_0310_Ep2_0320/13	视频 Ep2_0310_Ep2_0320	蝙蝠侠	Too late. I already have what I need.	太晚了。我已经拿到我要的东西了。
+Ep2_0310_Ep2_0320/14	视频 Ep2_0310_Ep2_0320	“大嘴巴”	You're crazy! You're friggin crazy!	你疯了！你他妈疯了！
+EP2_AB2_0330_RAD_001	EP2_AB2/0330_RAD	蝙蝠侠	Alfred. I'm getting interference on my com systems. Is that on your side?	阿尔弗雷德。我的通讯系统受到了干扰。是你那边的问题吗？
+EP2_AB2_0330_RAD_002	EP2_AB2/0330_RAD	阿尔弗雷德	No, sir. I'm seeing it as well. It's from the nearby GCR tower. It's the same signal jamming the Batwing's auto-nav-systems. I've highlighted the tower on your map.	不是，先生。我这边也看到了。干扰来自附近的GCR塔，跟干扰蝙蝠战机自动导航系统的是同一个信号。我已经在您的地图上标出了那座塔。
+EP2_AB2_0330_RAD_003	EP2_AB2/0330_RAD	蝙蝠侠	I'll need to stop that signal before I can track down the Penguin.	我得先切断那个信号，才能追查企鹅人的下落。
+EP1_AB5_0400_IWC_001	EP1_AB5/0400_IWC	人质3	I swear - we're the only ones here.  Look - Gotham Optics gets a call that the tower's acting funny, right? So they send a guy over. But he never shows. Probably went home for the night, lazy bastard... Anyway - when he doesn't report in, they send us over. There's no secret plan here, fellas. We're just doing our jobs.	我发誓，这里只有我们几个。你看，哥谭光学接到电话，说这座塔不太对劲，对吧？所以他们派了个人过来。可他一直没到。大概是回家过夜去了，懒鬼……总之，他没回来报到，他们就派我们过来了。这里没有什么秘密计划，哥们。我们只是在干活。
+EP1_AB5_0400_IWC_002	EP1_AB5/0400_IWC	法尔科内混混2	And we're just doing ours. See - we've been hired to make sure no one touches this tower.	我们也只是在干活。你看，有人雇我们来，就是为了不让任何人碰这座塔。
+EP1_AB5_0400_IWC_003	EP1_AB5/0400_IWC	人质3	You want us to leave? No problem. Just let us go and it'll be like none of this ever happened.	你要我们走？没问题。只要放我们走，就当什么都没发生过。
+EP1_AB5_0400_IWC_004	EP1_AB5/0400_IWC	法尔科内混混2	Yeah, but what if you decide to tell someone, hmm? So I texted the boss to ask what we should do. Gotta wait 'till he writes back.	是啊，可你要是跑去告诉别人呢？所以我给老大发了短信，问他我们该怎么办。得等他回我。
+EP1_AB5_0400_IWC_005	EP1_AB5/0400_IWC	法尔科内混混1	Can't you just, uh, call him?	你就不能，呃，给他打个电话吗？
+EP1_AB5_0400_IWC_006	EP1_AB5/0400_IWC	法尔科内混混2	He only takes texts, this guy. Weird, right? But long as he keeps paying us, he can use smoke signals for all I care.	这家伙只收短信。很怪，对吧？不过只要他一直给我们钱，他就是用烟雾传信，我也不管。
+EP1_AB5_0400_IWC_007	EP1_AB5/0400_IWC	法尔科内混混3	So, uh... does Gotham Optics give good benefits? Vacation time? Health insurance? I'm thinkin' they must set ya up pretty nice.	那，呃……哥谭光学的待遇好吗？有休假吗？医疗保险呢？我想他们给你们的条件一定不错。
+EP1_AB5_0400_IWC_008	EP1_AB5/0400_IWC	人质3	I-I guess...?	我——我想是吧……？
+EP1_AB5_0400_IWC_009	EP1_AB5/0400_IWC	法尔科内混混4	Listen to you! Thinkin about a career change?	听听你说的！想转行啊？
+EP1_AB5_0400_IWC_010	EP1_AB5/0400_IWC	法尔科内混混3	Nothin wrong with having options.	多条路总没坏处。
+EP1_AB5_0400_IWC_011	EP1_AB5/0400_IWC	法尔科内混混4	True, true. Plus, after tonight they might have some openings.	也对，也对。再说，过了今晚，他们说不定还会空出几个位子来。
+EP1_AB5_0400_IWC_012	EP1_AB5/0400_IWC	人质3	Oh no... please don't kill us	哦，不要……求求你们，别杀我们。
+EP1_AB5_0400_IWC_013	EP1_AB5/0400_IWC	法尔科内混混2	We'll see what the weirdo who hired us has to say about that.	这个嘛，得看雇我们的那个怪人怎么说了。
+EP1_AB5_0402_IWC_001	EP1_AB5/0402_IWC	法尔科内混混2	What - the? Grab the hostages!	什么——东西？抓住人质！
+EP1_AB5_0402_IWC_002	EP1_AB5/0402_IWC	法尔科内混混1	Y-you seein this?!	你——你看见没有？！
+EP1_AB5_0402_IWC_003	EP1_AB5/0402_IWC	法尔科内混混3	What the hell is it?	那到底是什么东西？
+EP1_AB5_0403_IWC_001	EP1_AB5/0403_IWC	混混5	I ain't messin' around.  Move it!	我可不是闹着玩的。快走！
+EP1_AB5_0403_IWC_002	EP1_AB5/0403_IWC	混混3	Ya got some kind of deathwish?	你是活腻了还是怎么的？
+EP1_AB5_0403_IWC_003	EP1_AB5/0403_IWC	混混4	I'll pull this trigger. I ain't playin'.	我真的会扣扳机。我可不是闹着玩的。
+EP1_AB5_0403m_IWC_001	EP1_AB5/0403m_IWC	混混5	Come on.  Where are you!?	出来啊。你在哪！？
+EP1_AB5_0403m_IWC_002	EP1_AB5/0403m_IWC	混混3	Where'd he go?	他去哪了？
+EP1_AB5_0403m_IWC_003	EP1_AB5/0403m_IWC	混混4	I don't see him!	我没看见他！
+EP1_AB5_0407_IWC_001	EP1_AB5/0407_IWC	法尔科内混混1	Is that thing out there with you!?	那个东西是不是跟你一起在外头！？
+EP1_AB5_0407_IWC_002	EP1_AB5/0407_IWC	市民1	Are you crazy?! We were answering a service call! That's it!	你疯了吗？！我们只是接到维修电话才来的！就这样！
+EP1_AB5_0407_IWC_003	EP1_AB5/0407_IWC	法尔科内混混1	You better not be lying to me...	你最好没骗我……
+EP1_AB5_0410_IWC_001	EP1_AB5/0410_IWC	法尔科内混混1	Who's out there!?	谁在外头！？
+EP1_AB5_0410_IWC_002	EP1_AB5/0410_IWC	法尔科内混混1	Show yourself!	出来！
+EP1_AB5_0412_IWC_001	EP1_AB5/0412_IWC	市民1	Screw this! I quit!	去他的！我不干了！
+EP1_AB5_0426_IWC_002	EP1_AB5/0426_IWC	法尔科内混混3	W-what the hell was that?! You think it's the guy that hired us? You piss him off or something?	那——那到底是什么？！你觉得是雇我们的那家伙吗？你是不是惹他生气了？
+EP1_AB5_0426_IWC_003	EP1_AB5/0426_IWC	法尔科内混混2	No way. Besides, I don't get the sense he's the uh, physical type.	不可能。再说，我总觉得他不像，呃，会动手的那种人。
+EP1_AB5_0426_IWC_004	EP1_AB5/0426_IWC	法尔科内混混3	Either way, we need to get the hell out of here! Now!	不管怎样，咱们得赶紧离开这鬼地方！马上！
+EP1_AB5_0426m_IWC_001	EP1_AB5/0426m_IWC	市民2	T-this was just supposed to be a service call. Fix the tower. In and out. I need a new job...	本——本来就是来修个东西的。修好塔。进来就走。我得换份工作……
+EP1_AB5_0427_IWC_001	EP1_AB5/0427_IWC	混混4	I'm out.	我不干了。
+EP1_AB5_0427_IWC_002	EP1_AB5/0427_IWC	混混3	Where you going?	你去哪？
+EP1_AB5_0427_IWC_003	EP1_AB5/0427_IWC	混混4	Where that - thing - can't get me.	去那个——东西——抓不到我的地方。
+EP1_AB5_0427m_SCO_001	EP1_AB5/0427m_SCO	蝙蝠侠	Get yourself to safety - and call the police. They'll want to see what's going on here.	你先到安全的地方去，然后报警。他们会想看看这里的情况。
+EP1_AB5_0427m_SCO_002	EP1_AB5/0427m_SCO	市民2	Ok. I will.	好。我会的。
+EP1_AB5_0429_IWC_001	EP1_AB5/0429_IWC	混混3	Whoever you are - come near me and I'll kill this guy. I ain't playin'.	不管你是谁，敢靠近我，我就杀了这家伙。我可不是闹着玩的。
+EP1_AB5_0429_IWC_002	EP1_AB5/0429_IWC	混混4	You tell 'im!  I'm sure that will help.	你说得好！我看这肯定管用。
+EP1_AB5_0429_IWC_003	EP1_AB5/0429_IWC	混混3	Hey Vince!  You seen Charlie?	嘿，文斯！你看见查理没有？
+EP1_AB5_0429_IWC_004	EP1_AB5/0429_IWC	混混4	Nah, man. I don't think he made it.	没有，老兄。我看他是没逃出来。
+EP1_AB5_0429m_SCO_001	EP1_AB5/0429m_SCO	市民3	I can fix the tower - Whatever you want. Just - please don't hurt me.	我能修好这座塔。你要什么都行。只求你……别伤害我。
+EP1_AB5_0429m_SCO_002	EP1_AB5/0429m_SCO	蝙蝠侠	All I want is for you to get yourself to safety.	我只要你到安全的地方去。
+EP1_AB5_0430_IWC_001	EP1_AB5/0430_IWC	法尔科内混混2	Come and get me!	来抓我啊！
+EP1_AB5_0430_IWC_002	EP1_AB5/0430_IWC	法尔科内混混2	What are you waiting for?	你还等什么？
+EP1_AB5_0430_IWC_003	EP1_AB5/0430_IWC	法尔科内混混2	Come on up here and fight me like a man.	上来啊，像个男人一样跟我打。
+EP2_AB2_0332_IWC_001	EP2_AB2/0332_IWC	混混5	I'm just happy to have work right now.	现在能有活干，我就很高兴了。
+EP2_AB2_0332_IWC_002	EP2_AB2/0332_IWC	混混4	But don't you think it's weird? We've never seen this guy - or heard his voice?  Nothin' but texts from an unlisted number.	可你不觉得怪吗？我们从来没见过这家伙，也没听过他的声音？只有一个不公开的号码发来的短信。
+EP2_AB2_0332_IWC_003	EP2_AB2/0332_IWC	混混5	Whaddo I care - long as the money shows up in my bank account.	我管它呢，只要钱到了我的银行账户就行。
+EP2_AB2_0332_IWC_004	EP2_AB2/0332_IWC	混混4	That's the crazy part - did you ever give him your bank account number? I sure as hell didn't.  So how is he wiring us our money?	怪就怪在这里。你把银行账号给过他吗？我可绝对没有。那他是怎么把钱汇给我们的？
+EP2_AB2_0332_IWC_005	EP2_AB2/0332_IWC	混混5	You know what your problem is? You gotta stop looking a gift horse in the mouth.	你知道你的毛病在哪吗？白送上门的好处，你就别挑三拣四了。
+EP2_AB2_0332_IWC_006	EP2_AB2/0332_IWC	混混4	Just being smart.  You think it's a coincidence we get this job the same time Black Mask puts a bounty on the Bat's head?  I don't wanna be mixed up in that - no way, no how.	我这叫聪明。黑面具悬赏那只蝙蝠的脑袋，同一时间我们就接到了这份工作，你觉得这是巧合？我可不想掺和进那种事里，想都别想，门都没有。
+EP2_AB2_0332_IWC_007	EP2_AB2/0332_IWC	混混5	That whole thing's gonna blow over.  Soon as Black Mask realizes the bat's a myth, things'll go back to normal.	整件事很快就会过去的。等黑面具发现那只蝙蝠只是个传说，一切就都恢复正常了。
+EP2_AB2_0332_IWC_008	EP2_AB2/0332_IWC	混混4	Hope you're right.  And if that means we're out a job, so be it.	希望你说得对。要是我们因此丢了工作，那就丢吧。
+EP2_AB2_0335_BRA_001	EP2_AB2/0335_BRA	企鹅人混混1	The Penguin's pretty pissed off about the deal going south.	交易搞砸了，企鹅人气得要命。
+EP2_AB2_0335_BRA_002	EP2_AB2/0335_BRA	企鹅人混混2	Yeah - if I was involved in that, I'd be on my way out of the city.	是啊，要是那事有我的份，我现在已经在出城的路上了。
+EP2_AB2_0335_BRA_003	EP2_AB2/0335_BRA	企鹅人混混1	Yeah, but I heard Jimmy's gonna try to make things right with the boss.	是啊，不过我听说吉米想去找老大，把这事补救回来。
+EP2_AB2_0335_BRA_004	EP2_AB2/0335_BRA	企鹅人混混2	He's an idiot.  Seriously.  When have you ever known Cobblepot to have mercy?	他是个白痴。说真的。你什么时候见过科波特发慈悲？
+EP2_AB2_0335_BRA_005	EP2_AB2/0335_BRA	企鹅人混混1	<Laughing> Well, it's his funeral.	（笑）好吧，那是他自己找死。
+EP2_AB2_0337_RAD_001	EP2_AB2/0337_RAD	蝙蝠侠	Alfred - I'm reading a signal from Penguin's men - but it's not associated with any known wireless frequency.	阿尔弗雷德，我收到了企鹅人手下的信号，但它不属于任何已知的无线频率。
+EP2_AB2_0337_RAD_002	EP2_AB2/0337_RAD	阿尔弗雷德	Ah yes. I see it here. Looks like Penguin runs his own private wireless network using laptop transmitters serving as ad hoc com stations. He's feeding his men frequencies via two way radio. There are two of these com stations near your position -	啊，对。我看到了。看来企鹅人在运营自己的私人无线网络，用笔记本电脑的发射器当临时通讯站。他通过对讲机把频率发给他的手下。您的位置附近，有两个这样的通讯站——
+EP2_AB2_0337_RAD_003	EP2_AB2/0337_RAD	蝙蝠侠	Good. Mark them on my map. If I can find and hack those walkie-talkies I can triangulate Penguin's position.	很好。把它们标在我的地图上。如果我能找到那些对讲机，入侵进去，就能用三角定位找到企鹅人的位置。
+EP2_AB2_0350_IWC_001	EP2_AB2/0350_IWC	企鹅人混混1	I start my trainin' tomorrow. Gonna kick ass in next year's Boiler Deck.	我明天开始训练。明年的锅炉甲板，我要大杀四方。
+EP2_AB2_0350_IWC_002	EP2_AB2/0350_IWC	企鹅人混混2	I already started lookin' into some self defense classes.	我已经开始打听自卫课程了。
+EP2_AB2_0350_IWC_003	EP2_AB2/0350_IWC	企鹅人混混1	Self defense? What's that all about?	自卫？那是什么玩意？
+EP2_AB2_0350_IWC_004	EP2_AB2/0350_IWC	企鹅人混混2	You know. Martial arts techniques on how to defend yourself from an attacker.	你知道的。就是一些武术技巧，有人攻击你的时候，怎么保护自己。
+EP2_AB2_0350_IWC_005	EP2_AB2/0350_IWC	企鹅人混混1	Defend yourself?  You just gonna stand there and defend yourself while the other guy wails on you?  You won't last two rounds.	保护自己？人家对着你一顿猛揍，你就站在那里保护自己？你撑不过两个回合。
+EP2_AB2_0350_IWC_006	EP2_AB2/0350_IWC	企鹅人混混2	You know what they say. The best offense is a good defense.	你知道大家怎么说的。最好的进攻就是防守。
+EP2_AB2_0350_IWC_007	EP2_AB2/0350_IWC	企鹅人混混1	Oh Yeah? Who said that? Your little league coach?  This is bare knuckle brawling! You'll get knocked on yer ass if you can't strike.  I swear. This is why we get guard duty in the middle of the storm of the century - 'cause you're such a dumb-ass...	哦，是吗？谁说的？你的少年棒球队教练？这可是赤手空拳的格斗！你不会出拳，就会被人打得屁股着地。我发誓，就是因为你这么蠢，我们才会在百年一遇的暴风雪里派来站岗……
+EP2_AB2_0363_BRA_001	EP2_AB2/0363_BRA	企鹅人	...the Bat Man?  You expect me to believe that?  Listen - I happen to know that the Bat Man's got way more important things to do tonight than mess with our shipment - like saving his own arse.  So next time you want to make up a story, you better hope the person you're tellin' it to is dumber than you are.  Oh wait, that's right.  There ain't no one dumber than you.	……那个蝙蝠侠？你指望我相信这个？听着，我碰巧知道，那个蝙蝠侠今晚有的是更要紧的事要办，没空来搅和我们的货，比如保住他自己的屁股。所以下次你想编故事，最好指望听你讲的人比你还笨。哦，等等，对了。这世上没有人比你更笨。
+EP2_AB2_0363_BRA_002	EP2_AB2/0363_BRA	企鹅人混混3	Mr. Cobblepot, I swear It was the Bat. He dropped Ricky off the roof of the clock tower straight into the Christmas tree.	科波特先生，我发誓，就是那只蝙蝠。他把里奇从钟楼顶上扔下来，直接扔进了圣诞树里。
+EP2_AB2_0363_BRA_003	EP2_AB2/0363_BRA	企鹅人	I don't care what you think you saw. If you're not back 'ere with my money in the next ten minutes, I'll cut your damn eyeballs out.  And then you won't have to worry about seeing nothin' ever again. Is that clear!?	我不管你觉得自己看见了什么。你要是十分钟之内不把我的钱带回来，我就把你的眼珠子挖出来。到时候你就再也不用操心看见什么东西了。听清楚了没有！？
+EP2_AB2_0363_BRA_004	EP2_AB2/0363_BRA	企鹅人混混3	Yes, Mr. Cobblepot. I'm sorry Mr. Cobblepot.	听清楚了，科波特先生。对不起，科波特先生。
+EP2_AB2_0395_IWC_001	EP2_AB2/0395_IWC	企鹅人混混4	I just don't get it.  What'd we do wrong?	我就是不明白。我们做错什么了？
+EP2_AB2_0395_IWC_002	EP2_AB2/0395_IWC	企鹅人混混1	Do wrong?	做错什么？
+EP2_AB2_0395_IWC_003	EP2_AB2/0395_IWC	企鹅人混混4	Think about it man.  All year round, ain't no one's guarding these com stations. Then - all of the sudden - on the coldest night of the year - we gots to stand guard. It's some passive aggressive form of punishment.	你想想啊，老兄。一年到头，从来没有人守这些通讯站。可突然之间，偏偏在一年里最冷的晚上，我们得来站岗。这是拐弯抹角地惩罚我们。
+EP2_AB2_0395_IWC_004	EP2_AB2/0395_IWC	企鹅人混混1	Reason we're out here is 'cause of all the assassins in town.	我们会在外头，是因为城里来了一堆刺客。
+EP2_AB2_0395_IWC_005	EP2_AB2/0395_IWC	企鹅人混混4	Assassins?  After Penguin?	刺客？是冲着企鹅人来的？
+EP2_AB2_0395_IWC_006	EP2_AB2/0395_IWC	企鹅人混混1	No they're after the Bat. Black Mask hired 'em. But Penguin's worried they might track him down or somethin' like that.	不是，他们是冲着那只蝙蝠来的。黑面具雇的。不过企鹅人担心他们会找上他，或者诸如此类的。
+EP2_AB2_0395_IWC_007	EP2_AB2/0395_IWC	企鹅人混混4	Wait a second! Ain't he selling weapons to those guys?	等一下！他不是在卖武器给那些家伙吗？
+EP2_AB2_0395_IWC_008	EP2_AB2/0395_IWC	企鹅人混混1	Some of 'em - the one's he ain't scared of.  But the rest - he don't want 'em anywheres near him.	只卖给其中几个，他不怕的那几个。至于其他人，他可不想让他们靠近他。
+EP2_AB2_0405_BRA_001	EP2_AB2/0405_BRA	企鹅人	All right everyone, listen up.  I know I oughtta cancel our annual Boiler Deck fights after what happened tonight at Jezebel Plaza, but just to show you what a nice guy I am, the fights are still on. So get yourself down to the ship right now if you want in on this.  I make myself clear?  Good. Now get a move on. I ain't waitin' for laggers.	好了，大家听好。出了今晚耶洗别广场那档子事，我知道我应该取消咱们一年一度的锅炉甲板格斗，可为了让你们看看我是个多好的人，格斗照办。所以你们想参加的，现在就给我滚到船上来。我说清楚了吧？很好。现在赶紧动起来。我可不等拖拖拉拉的人。
+EP2_AB2_0410_CIN_001	EP2_AB2/0410_CIN	蝙蝠侠	There you are. Onboard the Final Offer.	找到你了。就在最后出价号上。
+EP2_AB3_0445_IWC_001	EP2_AB3/0445_IWC	混混1	City's empty, man. I don't see why we gotta be out here standin' guard when ain't nothin's gonna happen.	城里都没人了，老兄。什么事都不会有，我不明白我们干嘛非得在外头站岗。
+EP2_AB3_0445_IWC_002	EP2_AB3/0445_IWC	混混2	That's what you think.  You heard about this guy from Santa Prisca - They say he's like 500 pounds of muscle?	那是你以为。你听说过圣普里斯卡来的那家伙没有？他们说他有五百来磅肌肉？
+EP2_AB3_0445_IWC_003	EP2_AB3/0445_IWC	混混1	Yeah I heard of 'im.  That who Penguin has us lookin' out for?	听说过，我听说过他。企鹅人就是让我们提防他吗？
+EP2_AB3_0445_IWC_004	EP2_AB3/0445_IWC	混混2	He's one of 'em.  But there's 8 assassins out tonight.  Things about to get ca-razy.	他算一个。不过今晚外头有8个刺客。这下可要疯透了。
+EP2_AB3_0445_IWC_005	EP2_AB3/0445_IWC	混混1	Sounds like yet another good reason to stay in tonight.	听起来，又多了一个今晚该待在家里的好理由。
+EP2_AB3_0459_IWC_001	EP2_AB3/0459_IWC	企鹅人混混3	So, who's the outside challenger this year?	那，今年从外面来挑战的是谁？
+EP2_AB3_0459_IWC_002	EP2_AB3/0459_IWC	企鹅人混混5	Some guy… Buchinsky?	有个家伙……布钦斯基？
+EP2_AB3_0459_IWC_003	EP2_AB3/0459_IWC	企鹅人混混3	Oh, yeah. I heard a'him. Big guy with a big mouth. Calls himself… Electric…?	哦，对。我听说过他。大个子，大嘴巴。管自己叫……电什么……？
+EP2_AB3_0459_IWC_004	EP2_AB3/0459_IWC	企鹅人混混5	That's right.  Wait a sec - they ain't gonna let'em use those gloves in the fight, is they?	没错。等一下，他们不会让他在格斗里用那双手套吧？
+EP2_AB3_0459_IWC_005	EP2_AB3/0459_IWC	企鹅人混混3	Hope not. That'd shift the odds.	希望不会。那赔率可就变了。
+EP2_AB3_0459_IWC_006	EP2_AB3/0459_IWC	企鹅人混混5	Yeah it would. I gotta call my bookie.	那是肯定的。我得给我的庄家打个电话。
+EP2_AB4_0464_IWC_001	EP2_AB4/0464_IWC	企鹅人混混3	You want to get cut, Batman?	你想挨刀子吗，蝙蝠侠？
+EP2_AB4_0464_IWC_002	EP2_AB4/0464_IWC	企鹅人混混4	Looks like someone brought a bat to a knife fight.	看来有人带着“蝙蝠”来拼刀子了。
+EP2_AB4_0468_PSO_001	EP2_AB4/0468_PSO	企鹅人	Welcome, welcome to this year's Boiler Deck fights!	欢迎，欢迎来到今年的锅炉甲板格斗！
+EP2_AB4_0468_PSO_002	EP2_AB4/0468_PSO	企鹅人	You know, I always get a laugh outta you first round lot. That's why I keep you boys 'round.	你们知道吗，你们这帮第一轮的，每次都能把我逗笑。所以我才把你们这些小子留在身边。
+EP2_AB4_0468_PSO_003	EP2_AB4/0468_PSO	企鹅人	Well that an' I need someone to clean out the pisser!	这是一个原因，还有就是，我需要人来刷小便池！
+EP2_AB4_0468_PSO_004	EP2_AB4/0468_PSO	企鹅人	An' don't think I didn't notice those of you who didn't bet on yourselves.  You're either cheap or lacking confidence. Neither are desirable qualities.  I'll sort out you lot after the tourney.  But let's get started! Who's ready for some action?	别以为我没注意到，你们当中有些人没押自己赢。你们要么是抠门，要么是没信心。哪样我都不喜欢。等比赛结束，我再来收拾你们。不过现在，咱们开始吧！谁准备好动手了？
+EP2_AB4_0474_IWC_001	EP2_AB4/0474_IWC	混混3	The latest in military surveillance gear. Not bad.	最新的军用监视设备。不错。
+EP2_AB4_0474_IWC_002	EP2_AB4/0474_IWC	混混4	Yeah.  Pretty sweet, right? My cousin was using these in the war.	是啊。很棒吧？我表哥打仗的时候就用这些。
+EP2_AB4_0474_IWC_003	EP2_AB4/0474_IWC	混混3	Boss find any buyers for 'em yet?	老大给它们找到买主没有？
+EP2_AB4_0474_IWC_004	EP2_AB4/0474_IWC	混混4	Nah. Penguin's just been testin' 'em out on his own so far.	还没有。到目前为止，都只是企鹅人自己在试用。
+EP2_AB4_0485_PSO_001	EP2_AB4/0485_PSO	坎迪	All available hands report to aft deck four.  Engine room's starting to flood. Needs to be pumped out pronto.	所有手上没活的人，到船尾四号甲板报到。引擎室开始进水了。得赶快把水抽出去。
+EP2_AB4_0490_IWC_001	EP2_AB4/0490_IWC	企鹅人混混2	Wish I had field duty - instead of cleanin' up after the accident.	真希望我是在外勤，而不是在这里收拾事故的烂摊子。
+EP2_AB4_0490_IWC_002	EP2_AB4/0490_IWC	企鹅人混混1	Why's it matter? At least it's warm in here.	那有什么关系？至少这里头暖和。
+EP2_AB4_0490_IWC_003	EP2_AB4/0490_IWC	企鹅人混混2	Yeah but tonight's the night. They're going after the Bat.	是啊，可就是今晚。他们要去对付那只蝙蝠。
+EP2_AB4_0490_IWC_004	EP2_AB4/0490_IWC	企鹅人混混1	The Bat? You serious? I thought he was like a uh... urban myth.	那只蝙蝠？你说真的？我还以为他是个，呃……都市传说呢。
+EP2_AB4_0490_IWC_005	EP2_AB4/0490_IWC	企鹅人混混2	Oh, he's real enough. Just ask Mickey.	哦，他真得很。问问米基就知道了。
+EP2_AB4_0490_IWC_006	EP2_AB4/0490_IWC	企鹅人混混1	Mickey?	米基？
+EP2_AB4_0490_IWC_007	EP2_AB4/0490_IWC	企鹅人混混2	You know, Lefty.	你知道的，就是“左手仔”。
+EP2_AB4_0490_IWC_008	EP2_AB4/0490_IWC	企鹅人混混1	Lefty? Ohhh... Lefty. Ych.	“左手仔”？哦……“左手仔”。咿。
+EP2_AB4_0510_PSO_001	EP2_AB4/0510_PSO	坎迪	Hey listen up.  Unless y'all want this ship restin' on the bottom of the channel I need some hands in the engine room right now - as in NOW, now - to pump 'er out!	嘿，都听好了。除非你们都想让这艘船沉到航道底下去，不然我现在就要几个人到引擎室来，我说的是“现在”，马上，把水抽出去！
+EP2_AB4_0515_PSO_001	EP2_AB4/0515_PSO	坎迪	All right, time for a status report:  Decks 1 and 2: still flooded. Deck 3: about half flooded still.  No real change there.	好了，该报告情况了：1号和2号甲板：还淹着。3号甲板：还是淹了大概一半。没什么变化。
+EP2_AB4_0515_PSO_002	EP2_AB4/0515_PSO	坎迪	Repairs on deck 4 are coming along quite well - and no thanks to most of you lousy lugs - we've got the flooding in the engine room under control.  That's all. Have a nice night. Enjoy the fights.	4号甲板的维修进展得相当不错，而且，可不是托你们这帮懒骨头的福，引擎室的进水已经控制住了。就这些。祝你们今晚愉快。好好看格斗吧。
+EP2_AB4_0520_IWC_001	EP2_AB4/0520_IWC	企鹅人	C'mon, son! At least make a show of it.	加油啊，小子！至少做做样子嘛。
+EP2_AB4_0520_IWC_002	EP2_AB4/0520_IWC	企鹅人	Kick'em in 'is 'ampsteads!	踢他的牙！
+EP2_AB4_0520_IWC_003	EP2_AB4/0520_IWC	企鹅人	That the best you can do? You hit like a ponce!	你就这点本事？你打起来像个娘娘腔！
+EP2_AB4_0520_IWC_004	EP2_AB4/0520_IWC	企鹅人	Crack on, now.	接着打啊，快点。
+EP2_AB4_0520_IWC_005	EP2_AB4/0520_IWC	企鹅人	Come on, now. I've seen school girls with more grit.	得了吧。我见过的女学生都比你们有种。
+EP2_AB4_0520_IWC_006	EP2_AB4/0520_IWC	企鹅人	Oh come on, ladies! Stop tryin' ta keep yer dresses clean an' fight.	哦，得了吧，姑娘们！别光顾着不弄脏裙子，给我打！
+EP2_AB4_0520_IWC_007	EP2_AB4/0520_IWC	企鹅人	Ooh! You are a wanker, aren't you?	哟！你可真是个窝囊废，对吧？
+EP2_AB4_0520_IWC_008	EP2_AB4/0520_IWC	企鹅人	Miserable. You're all miserable ain't ya?.	惨不忍睹。你们一个个都惨不忍睹，是不是？
+EP2_AB4_0528_PSO_001	EP2_AB4/0528_PSO	企鹅人	Alright lads, the rest of you losers-to-be, are gonna have to embarrass yourselves without me. God knows you can do it. I got some business to take care of in me office, and I don't want to be disturbed. Tracey'll be running the fights til I get back.	好了，伙计们，你们剩下这些注定要输的，得在我不在的时候出丑了。老天知道，你们办得到。我在办公室有点事要处理，不想被人打扰。我回来之前，格斗由特蕾西主持。
+Ep2_0560/0	视频 Ep2_0560	企鹅人	Now there's a naughty geeza. Proper naughty.	瞧瞧，来了个淘气的家伙。真够淘气的。
+Ep2_0560/1	视频 Ep2_0560	企鹅人	An'e deserves a right proper welcome. Don'e lads?	他该得到像样的欢迎。对不对，伙计们？
+Ep2_0560/2	视频 Ep2_0560	电刑人	You just saved me a lot of trouble coming here, Bat-Man.	你自己送上门来，可给我省了不少事，蝙蝠侠。
+Ep2_0560/3	视频 Ep2_0560	电刑人	I'm-a kill you. Then, I'm-a jumpstart your heart - and kill you again!	我要杀了你。然后我要给你的心脏接上电，把你救活，再杀你一次！
+Ep2_0560/4	视频 Ep2_0560		ARE YOU READY?	你准备好了吗？
+EP2_AB4_0575_SCO_001	EP2_AB4/0575_SCO	蝙蝠侠	I'm looking for Black Mask.  Where is he?	我在找黑面具。他在哪？
+EP2_AB4_0575_SCO_002	EP2_AB4/0575_SCO	电刑人	I ain't here to talk. I'm here to kick your ass.	我可不是来聊天的。我是来把你揍扁的。
+EP2_AB4_0575_SCO_003	EP2_AB4/0575_SCO	蝙蝠侠	This is your last chance.	这是你最后的机会。
+EP2_AB4_0580_IWC_001	EP2_AB4/0580_IWC	电刑人	You're about to be taught a lesson in pain.	你马上就要上一堂疼痛课了。
+EP2_AB4_0580_IWC_003	EP2_AB4/0580_IWC	电刑人	I know. Intimidating, ain't I?	我知道。我很吓人，对吧？
+EP2_AB4_0580_IWC_004	EP2_AB4/0580_IWC	电刑人	Name yourself after an animal, and you're gonna get eaten.	给自己取个动物的名字，那就等着被吃掉吧。
+EP2_AB4_0580_IWC_005	EP2_AB4/0580_IWC	电刑人	This fight'll be two hits: Me hittin' you, and you hitting 50,000 volts.	这场架总共就两下：我打“中”你，你撞上五万伏的电。
+EP2_AB4_0580_IWC_006	EP2_AB4/0580_IWC	电刑人	Just think of me as a bat zapper. Now, come to the light.	你就把我当成电蝙蝠的灯吧。来，朝着光过来。
+EP2_AB4_0580_IWC_008	EP2_AB4/0580_IWC	电刑人	Black Mask must be out'a his mind to put up fifty million for your head.	黑面具肯定是疯了，才会出五千万买你的脑袋。
+EP2_AB4_0585_CIN_001	EP2_AB4/0585_CIN	蝙蝠侠	Who wants to show me where the Penguin is?	谁想带我去见企鹅人？
+EP2_AB4_0590_CIN_001	EP2_AB4/0590_CIN	特蕾西	Alright you lousy mugs, time t'earn your supper.	好了，你们这帮废物，该干活挣饭吃了。
+EP2_AB4_0600_IWC_001	EP2_AB4/0600_IWC	特蕾西	You poncey wankers let him get to Cobblepot - it'll be the last thing ya do.	你们这帮没用的窝囊废，要是让他找到科波特，那就是你们这辈子干的最后一件事。
+EP2_AB4_0600_IWC_002	EP2_AB4/0600_IWC	特蕾西	You goin't'ave that off 'im?	你们就由着他这样？
+EP2_AB4_0600_IWC_003	EP2_AB4/0600_IWC	特蕾西	He's tryin' to get to your boss, boys.  Ya gonna let him?	他想去找你们的老大，弟兄们。你们就让他去？
+EP2_AB4_0600_IWC_004	EP2_AB4/0600_IWC	特蕾西	Oy.  You geeza's are a sorry lot!	喂。你们这帮家伙真可悲！
+EP2_AB4_0600_IWC_005	EP2_AB4/0600_IWC	特蕾西	Boys! Fightin' like this is givin' Cobblepot a bad name.	弟兄们！打成这副德行，是在给科波特丢脸。
+EP2_AB4_0600_IWC_006	EP2_AB4/0600_IWC	特蕾西	However much that hurts, you'll hurt more if he gets to Mr. Cobblepot!	不管现在多疼，要是让他找到科波特先生，你们会更疼！
+EP2_AB4_0600_IWC_007	EP2_AB4/0600_IWC	特蕾西	Did your mother teach ya to fight like that?	你们打架是跟妈妈学的吗？
+EP2_AB4_0600_IWC_008	EP2_AB4/0600_IWC	特蕾西	He's here lookin' for Cobblepot, boys.  Let's make sure he don't find 'im.	他是来找科波特的，弟兄们。咱们可别让他找到。
+EP2_AB4_0600_IWC_009	EP2_AB4/0600_IWC	特蕾西	Ay! Are you lot 'ard a'earin'?	喂！你们都聋了吗？
+EP2_AB4_0600_IWC_010	EP2_AB4/0600_IWC	特蕾西	An'ee you don' want a piece of what I'm offerin', get down 'ere and sort 'im out!	谁不想尝尝我的厉害，就给我下去，把他收拾了！
+EP2_AB4_0605_IWC_001	EP2_AB4/0605_IWC	特蕾西	Bugger it all! You lads sure are a disappointment.  To the Casino, then.  Someone's gotta warn Cobblepot of what's comin' 'is way.	真他妈见鬼！你们这帮小子太让人失望了。那就去赌场吧。得有人去提醒科波特，谁正朝他那里去。
+EP2_AB4_0608_ITG_001	EP2_AB4/0608_ITG	蝙蝠侠	Where's Cobblepot?	科波特在哪？
+EP2_AB4_0608_ITG_002	EP2_AB4/0608_ITG	企鹅人混混1	I ain't tellin' you jack.	我什么都不会告诉你。
+EP2_AB4_0608_ITG_003	EP2_AB4/0608_ITG	蝙蝠侠	A little more pressure and I'll crush your larynx. What's it going to be?	再用点力，我就会捏碎你的喉咙。你选哪样？
+EP2_AB4_0608_ITG_006	EP2_AB4/0608_ITG	企鹅人混混1	All right, all right.  He's in his office. Only way in is through the theater - on the other side of the casino. But you'll never get past Tracey.	好吧，好吧。他在他的办公室里。只有穿过剧院才进得去，剧院在赌场的另一头。不过你绝对过不了特蕾西那一关。
+EP2_AB4_0608_ITG_008	EP2_AB4/0608_ITG	蝙蝠侠	Tracey is not a problem.	特蕾西不是问题。
+EP2_AB4_0615_PSO_001	EP2_AB4/0615_PSO	特蕾西	Oy! I got a message for the Batman - from your mate the Electrocutioner. Back on 'is feet he is - and he says you may have won this round - but the fight is far from over. He'll be back for ya, Batman.  Watch your arse!	喂！我有话带给蝙蝠侠，是你的好朋友电刑人说的。他已经爬起来了，他说这一轮也许算你赢，可这场架还远远没完。他会回来找你的，蝙蝠侠。小心你的屁股！
+EP2_AB4_0620_RAD_001	EP2_AB4/0620_RAD	蝙蝠侠	Alfred  I had a run in with one of the assassins - Lester Buchinsky -	阿尔弗雷德，我刚跟其中一个刺客交过手，莱斯特·布钦斯基——
+EP2_AB4_0620_RAD_002	EP2_AB4/0620_RAD	阿尔弗雷德	The Electrocutioner - are you all right?	电刑人。您没事吧？
+EP2_AB4_0620_RAD_003	EP2_AB4/0620_RAD	蝙蝠侠	Yes.  But he managed to escape. His gloves put out a strong electromagnetic pulse. If you can isolate the signal I'll be able to track him down.	没事。但他逃掉了。他的手套会发出很强的电磁脉冲。如果你能把那个信号分离出来，我就能追踪到他。
+EP2_AB4_0620_RAD_004	EP2_AB4/0620_RAD	阿尔弗雷德	I'll get to work on that. Where are you off to now?	我这就去办。您现在要去哪？
+EP2_AB4_0620_RAD_005	EP2_AB4/0620_RAD	蝙蝠侠	I'm my way to the Final Offer's casino.  I'm going to make Penguin's assistant show me to her boss.	我正往最后出价号的赌场去。我要让企鹅人的助手带我去见她的老板。
+EP2_AB4_0625_PSO_001	EP2_AB4/0625_PSO	特蕾西	If Mister Cobblepot finishes with 'is guest and finds out you numpty prats let the Batman spoil his Boiler Deck fights - what do you think he's gonna do to you lot?	要是科波特先生招待完他的客人，发现你们这帮蠢货让蝙蝠侠搅黄了他的锅炉甲板格斗，你们觉得他会怎么对付你们？
+EP2_AB4_0625_PSO_002	EP2_AB4/0625_PSO	特蕾西	Think about it, lads!	好好想想，伙计们！
+EP2_AB4_0640_IWC_001	EP2_AB4/0640_IWC	企鹅人混混2	Yeah.  Heard the boss was just gonna send it to the bottom when he gets the new ship.	是啊。我听说老大等新船到手，就要把这艘沉到水底去。
+EP2_AB4_0640_IWC_002	EP2_AB4/0640_IWC	企鹅人混混1	Can't say I'll miss the ole rust bucket. What a'ya think he'll call her? Final Offer Two?	这破船，我可说不上会想它。你猜他会给新船取什么名字？最后出价二号？
+EP2_AB4_0640_IWC_003	EP2_AB4/0640_IWC	企鹅人混混2	You can't call it that. Final Offer's the final offer. As in, final. As in you can't make another one.	不能叫这个。最后出价就是最后的出价。最后，就是最后。就是说，你不能再出第二次了。
+EP2_AB4_0640_IWC_004	EP2_AB4/0640_IWC	企鹅人混混1	Good point. Well maybe a new name's good luck.  We could use it.	有道理。那，说不定换个新名字能带来好运。我们用得着。
+EP2_AB4_0640_IWC_005	EP2_AB4/0640_IWC	企鹅人混混2	'specially if the Bat's in here somewhere.	尤其是，如果那只蝙蝠就在这里头的话。
+EP2_AB4_0650_PSO_001	EP2_AB4/0650_PSO	特蕾西	All right, you lousy mugs, we're on full alert. I want updates, updates, updates!  Anyone seen the intruder?  Is he still even on the ship?  This is serious, lads!	好了，你们这帮废物，现在全面戒备。我要报告，报告，报告！有人看见闯进来的家伙没有？他到底还在不在船上？这可不是闹着玩的，伙计们！
+EP2_AB4_0660_IWC_001	EP2_AB4/0660_IWC	企鹅人混混3	Full alert she says.  An intruder on board, she says.	全面戒备，她说。船上有人闯进来了，她说。
+EP2_AB4_0660_IWC_002	EP2_AB4/0660_IWC	企鹅人混混4	Yeah - when was the last time we had an intruder on this ship?	是啊，咱们这艘船上次有人闯进来，是什么时候的事了？
+EP2_AB4_0660_IWC_003	EP2_AB4/0660_IWC	企鹅人混混3	Heh. Who'd think to break into this heap?	嘿。谁会想到要闯进这堆破烂里来？
+EP2_AB4_0660_IWC_004	EP2_AB4/0660_IWC	企鹅人混混4	All part of Penguin's plan I'm sure.  Question is - can Tracey stop 'em before he gets to the boss?	我看这肯定全在企鹅人的计划里。问题是，特蕾西能不能赶在他找到老大之前拦住他？
+EP2_AB4_0660_IWC_005	EP2_AB4/0660_IWC	企鹅人混混3	I ain't that worried about it. Tracey - she knows what she's doing.	我可不怎么担心。特蕾西嘛，她知道自己在做什么。
+EP2_AB4_0660_IWC_006	EP2_AB4/0660_IWC	企鹅人混混4	She's tough, ain't she?	她可真不好惹，对吧？
+EP2_AB4_0660_IWC_007	EP2_AB4/0660_IWC	企鹅人混混3	Ooo, on everything but the eyes.	哦，她哪里都不好惹，就是养眼。
+EP2_AB4_0680_IWC_001	EP2_AB4/0680_IWC	企鹅人混混2	This your passcard?	这是你的通行卡吗？
+EP2_AB4_0680_IWC_002	EP2_AB4/0680_IWC	企鹅人混混1	Must be Vinnie's. He's always forgetting stuff.	肯定是文尼的。他老是丢三落四。
+EP2_AB4_0680_IWC_003	EP2_AB4/0680_IWC	企鹅人混混2	Should I go bring it to him.	我要不要给他送过去？
+EP2_AB4_0680_IWC_004	EP2_AB4/0680_IWC	企鹅人混混1	You serious? We got'a move this cash before the Bat gets here.	你说真的？咱们得赶在那只蝙蝠来之前，把这些现金运走。
+EP2_AB4_0680_IWC_005	EP2_AB4/0680_IWC	企鹅人混混2	Right, right. Hey. You thinkin' what I'm thinkin?	对，对。嘿。我想的，你是不是也想到了？
+EP2_AB4_0680_IWC_006	EP2_AB4/0680_IWC	企鹅人混混1	I'm thinkin you should shut the hell up and pack the money.	我想的是，你该把嘴闭上，赶紧装钱。
+EP2_AB4_0680_IWC_007	EP2_AB4/0680_IWC	企鹅人混混2	But... There's so much. He ain't gonna miss it if I just take a little Christmas Bonus?	可是……有这么多呢。我就拿一点当圣诞奖金，他不会发现的吧？
+EP2_AB4_0680_IWC_008	EP2_AB4/0680_IWC	企鹅人混混1	You hear about the last guy who lifted a few bucks? Penguin told him he could work it off - at the bottom of the harbor.	上次有个家伙顺走了几块钱，你听说没有？企鹅人告诉他，可以干活抵债，到港口底下去干。
+EP2_AB4_0680_IWC_009	EP2_AB4/0680_IWC	企鹅人混混2	Hey... I was just askin'.	嘿……我就问问嘛。
+EP2_AB4_0680_IWC_010	EP2_AB4/0680_IWC	企鹅人混混1	Less askin'. More packin'.	少问。多装。
+EP2_AB4_0690_IWC_001	EP2_AB4/0690_IWC	特蕾西	Aren't you a persistent pain in me bottle?	你可真是阴魂不散，烦死人了。
+EP2_AB4_0700_IWC_001	EP2_AB4/0700_IWC	特蕾西	Mister Cobblepot ain't takin' new visitors and there ain't no way I'm lettin' you into the theater to see'em. So, you can be on your merry way.	科波特先生现在不见新客人，我也绝对不会放你进剧院去见他。所以，你还是高高兴兴地走吧。
+EP2_AB4_0700_IWC_002	EP2_AB4/0700_IWC	特蕾西	Show 'im the door, lads.	送客，伙计们。
+EP2_AB4_0710_IWC_001	EP2_AB4/0710_IWC	特蕾西	You're fightin' like a bunch a'old bitties! Take 'is head!	你们打起来像一群老太婆！把他的脑袋拧下来！
+EP2_AB4_0710_IWC_002	EP2_AB4/0710_IWC	特蕾西	You let him get to Cobblepot and you're through.  You do understand that, right?	要是让他找到科波特，你们就完了。你们明白的吧？
+EP2_AB4_0710_IWC_003	EP2_AB4/0710_IWC	特蕾西	C'mon, lads. Impress me now.	加油，伙计们。现在给我露一手。
+EP2_AB4_0710_IWC_004	EP2_AB4/0710_IWC	特蕾西	In the face you ponces!	打脸啊，你们这帮娘娘腔！
+EP2_AB4_0710_IWC_005	EP2_AB4/0710_IWC	特蕾西	You lot aimin' to see Christmas mornin?? Kill'em!	你们还想不想活着看见圣诞节早上？？杀了他！
+EP2_AB4_0710_IWC_006	EP2_AB4/0710_IWC	特蕾西	C'mon boys.  Let's show 'em how we do things 'ere on the Final Offer!	加油，弟兄们。让他瞧瞧，咱们在最后出价号上是怎么办事的！
+EP2_AB4_0710_IWC_007	EP2_AB4/0710_IWC	特蕾西	Cobblepot finds out he's come this far we're all done for.  Take. 'im. Down!	要是科波特发现他都闯到这里来了，咱们全都得完蛋。把他。给我。撂倒！
+EP2_AB4_0710_IWC_008	EP2_AB4/0710_IWC	特蕾西	What a sorry bunch'a dogs you lot are!	你们真是一群没出息的狗！
+EP2_AB4_0710_IWC_009	EP2_AB4/0710_IWC	特蕾西	Boys, yer puttin' me to sleep.  Let's see some action!	弟兄们，你们看得我都要睡着了。给我来点带劲的！
+EP2_AB4_0710_IWC_010	EP2_AB4/0710_IWC	特蕾西	Yeah.  That's how you do it!  Give it to 'im good!	对。就是这样！好好收拾他！
+EP2_AB4_0860_IWC_001	EP2_AB4/0860_IWC	企鹅人混混4	Nothin'. I just told her I was workin' Christmas Eve and there weren't a damn thing she could do 'bout it.	没什么。我就告诉她，平安夜我要干活，她一点办法都没有。
+EP2_AB4_0860_IWC_002	EP2_AB4/0860_IWC	企鹅人混混5	Like that, huh?	就这么说的，啊？
+EP2_AB4_0860_IWC_003	EP2_AB4/0860_IWC	企鹅人混混4	Yeah. Like that.  Ain't like she's makin' enough she can tell me what to do.	是啊。就这么说的。她挣的又没多到能对我指手画脚。
+EP2_AB4_0860_IWC_004	EP2_AB4/0860_IWC	企鹅人混混5	You're right. You can't let them get the upper hand.	你说得对。你不能让她们占了上风。
+EP2_AB4_0860_IWC_005	EP2_AB4/0860_IWC	企鹅人混混4	That's what my dad always said.  'Course mom would slap him right after.	我爸老是这么说。当然了，说完我妈就会扇他一巴掌。
+EP2_AB4_0860_IWC_006	EP2_AB4/0860_IWC	企鹅人混混5	Well it's true.	不过，话是没错啊。
+EP2_AB4_0865_IWC_001	EP2_AB4/0865_IWC	企鹅人混混1	Let's kill the sunova bitch!	咱们杀了那个狗娘养的！
+EP2_AB4_0867_IWC_001	EP2_AB4/0867_IWC	企鹅人混混3	Where is'e?	他在哪？
+EP2_AB4_0867_IWC_002	EP2_AB4/0867_IWC	企鹅人混混1	See? I told ya. Nothin' to worry about. Last guys probably scared 'em off.	看见没？我跟你说了吧。没什么可担心的。大概是上一拨人把他吓跑了。
+EP2_AB4_0867_IWC_003	EP2_AB4/0867_IWC	企鹅人混混4	Heh. Yeah! I'm feelin' better!	嘿。对啊！我感觉好多了！
+EP2_AB4_0867_IWC_004	EP2_AB4/0867_IWC	企鹅人混混3	Where the hell's my passcard? Dammit.	我的通行卡到底哪去了？该死。
+EP2_AB4_0880_IWC_001	EP2_AB4/0880_IWC	特蕾西	Come on, girl. You're just on the other side of the theater. Step out for a sec and give me an 'and.	拜托了，姐妹。你就在剧院那一头。出来一下，帮我一把。
+EP2_AB4_0880_IWC_002	EP2_AB4/0880_IWC	坎迪	Uh-Uh, I can't. He's doin' business. You know what that means.	不行不行，我来不了。他在谈生意。你知道那是什么意思。
+EP2_AB4_0887_IWC_001	EP2_AB4/0887_IWC	特蕾西	Yeah.  Means someone's gettin' hurt. But we got serious issues out 'ere.	知道。意思是，有人正在挨揍。可我们外头碰上大麻烦了。
+EP2_AB4_0887_IWC_002	EP2_AB4/0887_IWC	坎迪	C'mon, Trace.  You got a whole boat full a'brawlers. An what 'bout that 'Lectrocuter? He's a nasty one, you'll be fine.	得了吧，特蕾西。你有满满一船打手呢。还有那个“电什么人”呢？他可凶了，你不会有事的。
+EP2_AB4_0890_IWC_001	EP2_AB4/0890_IWC	特蕾西	I'm tellin' you - he's not some ponce in a fancy suit. He's naughty. An 'es moppin' the floor with our best 'n brightest.  Not that that's sayin' too much.	我跟你说，他可不是什么穿着花哨衣服的娘娘腔。他很不好惹。他正拿我们最厉害的几个当拖把，拖地板呢。虽说他们也没厉害到哪去。
+EP2_AB4_0890_IWC_002	EP2_AB4/0890_IWC	坎迪	I don't know.  Just handle it, sista! He's callin' me back in.	我不知道。你就看着办吧，姐们！他叫我回去了。
+EP2_AB4_0890_IWC_003c	EP2_AB4/0890_IWC	特蕾西	Candy!  You can't just leave me alone 'ere!	坎迪！你不能把我一个人扔在这里啊！
+EP2_AB4_0890_IWC_003g	EP2_AB4/0890_IWC	特蕾西	Candy! She's earned 'erself a dry slap, she 'as.	坎迪！她这是自找一记耳光，绝对是。
+EP2_AB4_0890_IWC_003m	EP2_AB4/0890_IWC	特蕾西	An' just what am I supposed to do now?	那我现在到底该怎么办？
+EP2_AB4_0890_IWC_003s	EP2_AB4/0890_IWC	特蕾西	Uggh!  Now I'm really deep in it!	啊！这下我可真是陷进去了！
+EP2_AB4_0890_IWC_003w	EP2_AB4/0890_IWC	特蕾西	I shouldda known she was no good. Uggh! What a little louse she is.	我早该知道她靠不住。啊！真是个小贱人。
+EP2_AB4_0895_CIN_001	EP2_AB4/0895_CIN	蝙蝠侠	That better be lip gloss you're reaching for.	你最好是在拿唇彩。
+EP2_AB4_0930_IWC_001	EP2_AB4/0930_IWC	壮汉1	Allo, son. You know you ain't welcome 'ere. And you know what we do to trespassers? Well, yer 'bout ta find out, ain't ya?	你好啊，小子。你知道这里不欢迎你。你也知道我们怎么对付擅自闯进来的人吧？那你马上就会知道了，是不是？
+EP2_AB4_0950_PSO_001	EP2_AB4/0950_PSO	企鹅人	Behold!  The Final Offer. Ain't she a beauty? And to think - I bought her for a song off a band of Somali pirates - they were going to sell'er for scrap, if you can believe it!	瞧瞧！最后出价号。她是不是个大美人？你想想，我用白菜价，从一帮索马里海盗手里买下了她。你敢信吗，他们本来要把她当废铁卖！
+EP2_AB4_0950_PSO_002	EP2_AB4/0950_PSO	企鹅人	Now she weren't always called the Final Offer.  That was my work of genius.  In a previous life, she was the hybrid cargo/cruise liner Olivia B. Meredith.  A proud old ship indeed.	不过她以前可不叫最后出价号。那是我的天才之作。她上辈子是客货两用邮轮，奥利维亚·B·梅雷迪思号。真是一艘值得骄傲的老船。
+EP2_AB4_0950_PSO_003	EP2_AB4/0950_PSO	企鹅人	They don't build'em like this any more. Tough as nails, and with all the amenities a man could want. Those pirates don't know what they let slip through their fingers.	现在可造不出这样的船了。坚固得要命，男人想要的设施，应有尽有。那些海盗根本不知道，他们从指缝里漏掉了什么。
+EP2_AB4_0960_IWC_000l	EP2_AB4/0960_IWC	法尔科内的保镖	You gotta know mister Falcone's not gonna stand for this.	你该知道，法尔科内先生不会容忍这种事的。
+EP2_AB4_0960_IWC_000m	EP2_AB4/0960_IWC	企鹅人混混2	You wanna end up on ice like your friends?	你想跟你的朋友一样，躺进冰柜里吗？
+EP2_AB4_0960_IWC_000p	EP2_AB4/0960_IWC	法尔科内的保镖	You're scum. All a'you. You got no idea what you're startin'.	你们是人渣。你们全都是。你们根本不知道自己惹上了什么。
+EP2_AB4_0960_IWC_001	EP2_AB4/0960_IWC	企鹅人混混2	You don't get it. The Falcones are done. Finished. A dyin' empire. It's our turn now.	你还不明白。法尔科内家族不行了。完蛋了。是个快死的帝国。现在轮到我们了。
+EP2_AB4_0960_IWC_002	EP2_AB4/0960_IWC	法尔科内的保镖	Blessed are the meek for they shall inherit the Earth.	温柔的人有福了，因为他们必承受地土。
+EP2_AB4_0960_IWC_003	EP2_AB4/0960_IWC	企鹅人混混2	You callin' me weak?	你说我软弱？
+EP2_AB4_0960_IWC_004	EP2_AB4/0960_IWC	法尔科内的保镖	Meek. It's from the bible.	是温柔。这是圣经里的话。
+EP2_AB4_0960_IWC_005	EP2_AB4/0960_IWC	企鹅人混混2	Ah. I ain't never read that book.	啊。那本书我从来没看过。
+EP2_AB4_0960_IWC_006	EP2_AB4/0960_IWC	企鹅人混混2	But if you're the prayin' type, maybe you should shut your mouth and pray your boss tells my boss what he wants to know.  Else both'a yas are gonna be... What do you guys say? 'swimmin' with the fishes'.	不过，你要是爱祷告的那种人，也许就该闭上嘴，祷告你的老大把我的老大想知道的都告诉他。不然你们俩就都得……你们这帮人怎么说来着？“去跟鱼做伴”。
+EP2_AB4_0960_IWC_007	EP2_AB4/0960_IWC	法尔科内的保镖	Swimming with the fishes? Oh that's original. You think of that yourself, ya low-class goomba?	跟鱼做伴？哦，真有创意。是你自己想出来的吗，你这下三滥的蠢货？
+EP2_AB4_0960_IWC_008	EP2_AB4/0960_IWC	企鹅人混混2	I'm warnin' ya. One more word ...	我警告你。再多说一个字……
+EP2_AB4_0970_SCO_001	EP2_AB4/0970_SCO	法尔科内的保镖	What do you want, I didn't do nothin'.	你想干什么？我什么都没干。
+EP2_AB4_0970_SCO_002	EP2_AB4/0970_SCO	蝙蝠侠	Who's your boss? What does Penguin want with him?	你的老大是谁？企鹅人找他干什么？
+EP2_AB4_0970_SCO_003	EP2_AB4/0970_SCO	法尔科内的保镖	Alberto Falcone, but I got no idea what Penguin wants with him, I swear.	阿尔贝托·法尔科内。可企鹅人找他干什么，我完全不知道，我发誓。
+EP2_AB4_0972_SCO_001	EP2_AB4/0972_SCO	法尔科内的保镖	I don't know what your game is, but old man Falcone would be in your debt if you take Cobblepot down. He's right through that door back there.	我不知道你在玩什么把戏，不过你要是放倒科波特，老法尔科内就欠你一个人情。他就在后面那扇门里头。
+EP2_AB4_0972_SCO_002	EP2_AB4/0972_SCO	蝙蝠侠	No thanks. I don't need Falcones in my debt.	不用了，谢谢。我不需要法尔科内家的人欠我人情。
+EP2_AB4_0975_SCO_001	EP2_AB4/0975_SCO	法尔科内的保镖	Mr Falcone's gonna kill me if I don't get Alberto home alive.	我要是不能把阿尔贝托活着带回家，法尔科内先生会杀了我的。
+EP2_0990/0	视频 EP2_0990	企鹅人	Now where were we, Candy?	好了，咱们刚才说到哪了，坎迪？
+EP2_0990/1	视频 EP2_0990	坎迪	You suggested little Alberto over here - hey baby -	你建议这位小阿尔贝托——嘿，宝贝——
+EP2_0990/2	视频 EP2_0990	坎迪	… try to convince his father to take early retirement. He disagreed… Called you a… Let's see…	……去劝他父亲提早退休。他不同意……还骂你是……我看看啊……
+EP2_0990/3	视频 EP2_0990	坎迪	'psychotic little bastard.'	“有精神病的小杂种。”
+EP2_0990/4	视频 EP2_0990	阿尔贝托·法尔科内	No… No, no, no, no, Please!	不……不，不，不，不，求求你！
+EP2_0990/5	视频 EP2_0990	企鹅人	Now you best listen, Falcone...	你给我听好了，法尔科内……
+EP2_0990/6	视频 EP2_0990	企鹅人	...'cos this is the last time I'll ask'.	……因为这是我最后一次问你。
+EP2_0990/7	视频 EP2_0990	企鹅人	What you gonna tell yer father?	你要怎么跟你父亲说？
+EP2_0990/8	视频 EP2_0990	阿尔贝托·法尔科内	That we're getting out of the weapons business. I promise. I'll make him do it.	就说我们要退出武器生意。我保证。我会让他照做的。
+EP2_0990/9	视频 EP2_0990	企鹅人	I see your lips flappin, Berty, but they ain't makin the sound I want to hear.	我看见你的嘴皮子在动，伯蒂，可它们说的不是我想听的。
+EP2_AB4_1000_IWC_001	EP2_AB4/1000_IWC	企鹅人	You idiots better kill him - cos if not, you better 'ope he kills you.	你们这帮白痴最好杀了他，因为要是没杀成，你们最好祈祷他把你们杀了。
+EP2_AB4_1000_IWC_002	EP2_AB4/1000_IWC	阿尔贝托·法尔科内	Please! Don't hurt me!	求求你！别伤害我！
+EP2_AB4_1005_PSO_001	EP2_AB4/1005_PSO	企鹅人	Kill'em you bloody wankers!	杀了他，你们这帮该死的窝囊废！
+EP2_AB4_1005_PSO_002	EP2_AB4/1005_PSO	企鹅人	What are you waitin' for!?	你们还等什么！？
+EP2_AB4_1005_PSO_003	EP2_AB4/1005_PSO	企鹅人	Punch him in the FACE!	朝他“脸”上打！
+EP2_AB4_1005_PSO_004	EP2_AB4/1005_PSO	企鹅人	Kick his arse you numpty prats!	踢他的屁股，你们这帮蠢货！
+EP2_AB4_1005_PSO_005	EP2_AB4/1005_PSO	企鹅人	Are you waitin' for a personal invitation?	你们还要等我发请帖吗？
+EP2_AB4_1005_PSO_006	EP2_AB4/1005_PSO	企鹅人	C'mon now! Remind me why I pay you ponces!	动手啊！让我想想，我干嘛要花钱养你们这帮娘娘腔！
+EP2_AB4_1005_PSO_007	EP2_AB4/1005_PSO	企鹅人	Don't stand there! Kill'em!	别站在那里！杀了他！
+Ep2_1010/0	视频 Ep2_1010	企鹅人	Now hold on, hold on a bloody minute!	等一下，他妈的先等一下！
+Ep2_1010/1	视频 Ep2_1010	企鹅人	I seen your act. I ain't done nothing you'd not'a done.	我见识过你的把戏了。我干的事，换了你也一样会干。
+Ep2_1010/2	视频 Ep2_1010	蝙蝠侠	Black Mask. Put a bounty on my head. Where is he?	黑面具。悬赏我的脑袋。他在哪？
+Ep2_1010/3	视频 Ep2_1010	企鹅人	I don't keep tabs on every geezer with a grudge. You're not a popular bloke in this town.	谁心里记着仇，我哪能一个个都盯着。在这座城市里，你可不讨人喜欢。
+Ep2_1010/4	视频 Ep2_1010	蝙蝠侠	You're running out of time.	你的时间不多了。
+Ep2_1010/5	视频 Ep2_1010	企鹅人	Eck... Wait - Wait... Lacey Towers. There was a murder...	呃……等等，等等……莱西大厦。那里出了命案……
+Ep2_1010/6	视频 Ep2_1010	企鹅人	It was supposed to be his safehouse... But Ol' Black Mask - e's got problems of'is own, I'd say. Someone broke in there and -	那本来应该是他的安全屋……不过照我看，老黑面具，他自己也有麻烦。有人闯了进去，然后——
+Ep2_1010/7	视频 Ep2_1010	丧钟	It appears the game is over before it even begins.	看来，游戏还没开始，就已经结束了。
+Ep2_1010/8	视频 Ep2_1010	蝙蝠侠	I'm not playing games, Slade.	我不是在玩游戏，斯莱德。
+EP2_AB5_1030_CIN_001	EP2_AB5/1030_CIN	蝙蝠侠	Tell me where I can find Black Mask.	告诉我，在哪能找到黑面具。
+Ep2_1050/0	视频 Ep2_1050	蝙蝠侠	It's over, Slade -	结束了，斯莱德——
+Ep2_1050/1	视频 Ep2_1050	丧钟	What are you!?	你是什么东西！？
+Ep2_1050/2	视频 Ep2_1050	企鹅人	Nice seein' ya, Batman. Feel free to let yourself out.	见到你很高兴，蝙蝠侠。你自己走吧，不送了。
+EP2_AB6_1130_IWC_002	EP2_AB6/1130_IWC	企鹅人	You'll have more luck gettin' into a nun's skivvies than gettin' into this room. Go on, then. Beat it a bit harder. Really make me feel it.	你想进这个房间，还不如想办法钻进修女的内裤里。来啊，接着来。再用力点敲。让我真的感觉到。
+EP2_AB6_1130_IWC_004m	EP2_AB6/1130_IWC	企鹅人	Well, as you can see, I got me 'ands full. 'ave a Merry Christmas, and piss off.	好了，你也看见了，我忙不过来。祝你圣诞快乐，给我滚吧。
+EP2_AB6_1150_RAD_001	EP2_AB6/1150_RAD	蝙蝠侠	Alfred. See if you can find any information on a murder at Lacey Towers.	阿尔弗雷德。你看看能不能找到莱西大厦命案的消息。
+EP2_AB6_1150_RAD_004	EP2_AB6/1150_RAD	阿尔弗雷德	Looks like the police are on the scene now, Sir.  Oh and this is interesting.  They're saying Black Mask is the victim.	看来警察已经在现场了，先生。哦，这可有意思了。他们说，受害者是黑面具。
+EP2_AB6_1150_RAD_005	EP2_AB6/1150_RAD	蝙蝠侠	Black Mask - dead? I'm on my way there now.	黑面具死了？我现在就去那里。
+EP2_AB6_1190_RAD_001	EP2_AB6/1190_RAD	蝙蝠侠	Alfred. Get GCPD to take a look at the Final Offer - moored at Dixon Docks.  They'll find Slade Wilson tied up and waiting for them - along with some of Penguin's illegally obtained weapons.	阿尔弗雷德。让GCPD去查一查最后出价号，它停在迪克森码头。他们会发现斯莱德·威尔逊被绑着，等着他们；还有一批企鹅人非法弄来的武器。
+EP2_AB6_1190_RAD_002	EP2_AB6/1190_RAD	阿尔弗雷德	Another anonymous tip? Will do, sir.	又是匿名举报？我会办好的，先生。
+EP2_AB1_0030_CIN_001	EP2_AB1/0030_CIN	阿尔弗雷德	Assassins, Sir? As in, more than one?	一群刺客，先生？您是说，不止一个？
+EP2_AB1_0030_CIN_002	EP2_AB1/0030_CIN	蝙蝠侠	That's right.	没错。
+EP2_AB1_0030_CIN_003	EP2_AB1/0030_CIN	阿尔弗雷德	And you heard this from the mouth of a crocodile man?	这是您从一个鳄鱼人嘴里听来的？
+EP2_AB1_0030_CIN_004	EP2_AB1/0030_CIN	蝙蝠侠	His name is Killer Croc.	他叫杀手鳄。
+EP2_AB1_0040_CIN_001	EP2_AB1/0040_CIN	蝙蝠侠	And he's already behind bars.	而且他已经进了牢房。
+EP2_AB1_0040_CIN_002	EP2_AB1/0040_CIN	阿尔弗雷德	Whoah... I pity his cell mate.	哇……我真同情他的狱友。
+EP2_AB1_0040_CIN_003	EP2_AB1/0040_CIN	蝙蝠侠	I don't.	我不同情。
+EP2_AB1_0040_CIN_004	EP2_AB1/0040_CIN	蝙蝠侠	Let's see what else is on the drone's hard drive.	我们看看无人机的硬盘里还有什么。
+EP2_AB1_0050_CIN_001	EP2_AB1/0050_CIN	小丑（假扮黑面具）	Each of them gets one of these envelopes. I need them delivered - tonight!	他们每人一个这种信封。都给我送到，今晚就送！
+EP2_AB1_0050_CIN_002	EP2_AB1/0050_CIN	蝙蝠侠	They're all hired killers - the best in the business.  Black Mask isn't messing around.	他们全是职业杀手，这一行里最顶尖的。黑面具可不是闹着玩的。
+EP2_AB1_0050_CIN_003	EP2_AB1/0050_CIN	蝙蝠侠	Slade Wilson... Deathstroke.	斯莱德·威尔逊……丧钟。
+EP2_AB1_0060_CIN_001	EP2_AB1/0060_CIN	蝙蝠侠	Former military, subject of a failed medical experiment.	退役军人，一次失败的医学实验的受试者。
+EP2_AB1_0060_CIN_002	EP2_AB1/0060_CIN	阿尔弗雷德	Failed, you say?	您说失败？
+EP2_AB1_0070_CIN_001	EP2_AB1/0070_CIN	蝙蝠侠	Garfield Lynns, a.k.a. Firefly.	加菲尔德·林斯，又名萤火虫。
+EP2_AB1_0070_CIN_002	EP2_AB1/0070_CIN	蝙蝠侠	Burns on 90 percent of his body.	他全身90%烧伤。
+EP2_AB1_0070_CIN_003	EP2_AB1/0070_CIN	蝙蝠侠	Hmm… his obsession is going to be his end.	嗯……他的执迷会要了他的命。
+EP2_AB1_0070_CIN_004	EP2_AB1/0070_CIN	阿尔弗雷德	How unlike anyone I know.	跟我认识的人，可真是一点都不像呢。
+EP2_AB1_0070_CIN_005	EP2_AB1/0070_CIN	蝙蝠侠	Here's a face I don't recognize...	这张脸我不认识……
+EP2_AB1_0070_CIN_006	EP2_AB1/0070_CIN	蝙蝠侠	Copperhead. Strange. These reports reference a male, not a female.	铜头蛇。奇怪。这些报告说的是个男人，不是女人。
+EP2_AB1_0080_CIN_001	EP2_AB1/0080_CIN	警探	Fourteen escapes, huh?	越狱十四次，是吧？
+EP2_AB1_0080_CIN_002	EP2_AB1/0080_CIN	警探	Well you won't be getting out of -	不过你别想从这里逃出——
+EP2_AB1_0080_CIN_003	EP2_AB1/0080_CIN	警探	What the - ?	搞什么——？
+EP2_AB1_0080_CIN_004	EP2_AB1/0080_CIN	警探	Help! Help!	救命！救命！
+EP2_AB1_0090_CIN_001	EP2_AB1/0090_CIN	蝙蝠侠	Floyd Lawton. AKA Deadshot.	弗洛伊德·劳顿。又名死亡射手。
+EP2_AB1_0090_CIN_002	EP2_AB1/0090_CIN	贝恩的雇佣兵1	Freeze!	别动！
+EP2_AB1_0090_CIN_003	EP2_AB1/0090_CIN	蝙蝠侠	Says here he's an expert sharpshooter -	这上面说，他是个神枪手——
+EP2_AB1_0090_CIN_004	EP2_AB1/0090_CIN	阿尔弗雷德	How on earth...?	这究竟是怎么……？
+EP2_AB1_0090_CIN_005	EP2_AB1/0090_CIN	蝙蝠侠	Suspected of many assassinations. Dangerous - but reckless.	涉嫌多起暗杀。很危险，但行事鲁莽。
+EP2_AB1_0090_CIN_006	EP2_AB1/0090_CIN	蝙蝠侠	Street tough named Lester Buchinsky. Calls himself 'Electrocutioner'.	街头打手，名叫莱斯特·布钦斯基。自称“电刑人”。
+EP2_AB1_0090_CIN_007	EP2_AB1/0090_CIN	阿尔弗雷德	Shocking.	可真够“来电”的。
+EP2_AB1_0100_CIN_001	EP2_AB1/0100_CIN	蝙蝠侠	Shiva.	西瓦。
+EP2_AB1_0110_CIN_001	EP2_AB1/0110_CIN	蝙蝠侠	Her skill is unmatched.	她的身手无人能敌。
+EP2_AB1_0120_CIN_001	EP2_AB1/0120_CIN	蝙蝠侠	Bane.  Here - in Gotham?	贝恩。在这里……在哥谭？
+EP2_AB1_0120_CIN_002	EP2_AB1/0120_CIN	蝙蝠侠	Why would he be taking money as a hired killer?	他为什么要拿钱当杀手？
+EP2_AB1_0130_CIN_001	EP2_AB1/0130_CIN	阿尔弗雷德	Is that Warden Joseph?	那是约瑟夫典狱长吗？
+EP2_AB1_0130_CIN_002	EP2_AB1/0130_CIN	蝙蝠侠	Mmm-hmm.  Must be how Black Mask got inside Blackgate Prison.	嗯。黑面具肯定就是这么进黑门监狱的。
+EP2_AB1_0130_CIN_002m	EP2_AB1/0130_CIN	蝙蝠侠	He uses torture for intimidation - and entertainment.	他用酷刑来恐吓别人，也用来取乐。
+EP2_AB1_0130_CIN_003	EP2_AB1/0130_CIN	阿尔弗雷德	Eight assassins after your head.  What are you going to do?	八个刺客要取您的人头。您打算怎么办？
+EP2_AB1_0130_CIN_004	EP2_AB1/0130_CIN	蝙蝠侠	I'm going to find out who was operating this drone - and make them tell me what they know.	我要查出是谁在操控这架无人机，让他们把知道的都告诉我。
+EP2_AB1_0130_CIN_005	EP2_AB1/0130_CIN	蝙蝠侠	Then I'm going to find Black Mask - and put an end to this.	然后我要找到黑面具，了结这一切。
+EP2_AB1_0210_CIN_000	EP2_AB1/0210_CIN	蝙蝠侠	There's only one person in Gotham who can get his hands on something like this. The Penguin. He's been tracking Black Mask.	全哥谭能弄到这种东西的，只有一个人。企鹅人。他一直在追踪黑面具。
+EP2_AB1_0210_CIN_001	EP2_AB1/0210_CIN	蝙蝠侠	According to the drone's GPS, it's next waypoint was a rendezvous with Penguin's men at Jezebel Plaza.	根据无人机的GPS，它的下一个路径点，是在耶洗别广场跟企鹅人的手下会合。
+EP2_AB1_0210_CIN_002	EP2_AB1/0210_CIN	蝙蝠侠	I'll make them talk.	我会让他们开口的。
+EP2_AB1_0250_CIN_001	EP2_AB1/0250_CIN	蝙蝠侠	Alfred. I've got -	阿尔弗雷德。我这里有个——
+EP2_AB1_0250_CIN_002	EP2_AB1/0250_CIN	阿尔弗雷德	I'm tracking it, too. It appears the control towers you use for your auto-nav-systems are putting out a jamming signal.	我也在追踪它。看来，您的自动导航系统用的那些控制塔，正在发出干扰信号。
+EP2_AB1_0250_CIN_003	EP2_AB1/0250_CIN	蝙蝠侠	Storm damage?	是暴风雪造成的损坏？
+EP2_AB1_0250_CIN_004	EP2_AB1/0250_CIN	阿尔弗雷德	You'll have to go down there and find that out for yourself, Sir.	这您就得亲自下去查清楚了，先生。
+EP2_AB1_0250_CIN_005	EP2_AB1/0250_CIN	蝙蝠侠	Got it. I'm close to one now.	明白。我现在离其中一座很近。
+EP2_AB2_0310_CIN_002	EP2_AB2/0310_CIN	“大嘴巴”	Get away	走开！
+EP2_AB2_0310_CIN_003	EP2_AB2/0310_CIN	“大嘴巴”	No... NO!	不……“不”！
+EP2_AB2_0310_CIN_004	EP2_AB2/0310_CIN	蝙蝠侠	Where is The Penguin?	企鹅人在哪？
+EP2_AB2_0310_CIN_005	EP2_AB2/0310_CIN	“大嘴巴”	I don't know...	我不知道……
+EP2_AB2_0310_CIN_006	EP2_AB2/0310_CIN	蝙蝠侠	Where is he?	他在哪？
+EP2_AB2_0310_CIN_007	EP2_AB2/0310_CIN	“大嘴巴”	I swear.	我发誓。
+EP2_AB2_0310_CIN_008	EP2_AB2/0310_CIN	蝙蝠侠	Damn.	该死。
+EP2_AB2_0320_CIN_001	EP2_AB2/0320_CIN	蝙蝠侠	Wake up.	醒醒。
+EP2_AB2_0320_CIN_002	EP2_AB2/0320_CIN	“大嘴巴”	What... what happened?	怎……怎么回事？
+EP2_AB2_0320_CIN_004	EP2_AB2/0320_CIN	蝙蝠侠	Time to talk. Where's Cobblepot?	该开口了。科波特在哪？
+EP2_AB2_0320_CIN_005	EP2_AB2/0320_CIN	“大嘴巴”	Let me go!	放开我！
+EP2_AB2_0320_CIN_006	EP2_AB2/0320_CIN	蝙蝠侠	If you insist…	那就如你所愿……
+EP2_AB2_0320_CIN_009	EP2_AB2/0320_CIN	“大嘴巴”	Please... Stop, stop, I'll talk, I'll tell you anything you want to know! Please	求求你……住手，住手，我说，你想知道什么我都告诉你！求求你！
+EP2_AB2_0320_CIN_010	EP2_AB2/0320_CIN	蝙蝠侠	Too late. I already have what I need.	太晚了。我已经拿到我要的东西了。
+EP2_AB2_0320_CIN_012	EP2_AB2/0320_CIN	“大嘴巴”	You're crazy! You're friggin crazy!	你疯了！你他妈疯了！
+EP2_AB6_1230_OBF_002	EP2_AB6/1230_OBF	企鹅人	And THAT'S why I'm the boss. Now if you'll excuse me, I got business to attend to. Piss off.	所以“我”才是老大。你别见怪，我还有生意要谈。给我滚。
+EP2_AB6_1230_OBF_003	EP2_AB6/1230_OBF	企鹅人	Boys - get 'im out outta here.  And don't ding up any o' the gear. That's worth some money.	弟兄们，把他弄出去。那些装备可别磕坏了。能值点钱的。
+EP2_AB6_1230_OBF_004	EP2_AB6/1230_OBF	企鹅人	Real shame you're dead.  You're actually worth more alive.	你死了真是可惜。其实你活着更值钱。
+EP2_AB6_1240_OBF_001	EP2_AB6/1240_OBF	丧钟	You fought well, Batman. But I am Stronger. Faster. Smarter. And so this ends the only way it could.	你打得不错，蝙蝠侠。但我更强。更快。更聪明。所以这只能有一种结局。
+EP2_AB6_1240_OBF_003	EP2_AB6/1240_OBF	丧钟	Know that you die with honor, which is more than can be said for most.	你要知道，你死得很有尊严，大多数人可没有这个福气。
+CHAR_DEATHSTROKE_ChallengeMap_Taunt_Intro_004	CHAR_DEATHSTROKE/ChallengeMap_Taunt_Intro	丧钟	I smell fear.	我闻到恐惧了。
+CHAR_DEATHSTROKE_ChallengeMap_Taunt_Intro_007	CHAR_DEATHSTROKE/ChallengeMap_Taunt_Intro	丧钟	So what are we waiting for?	那我们还等什么？
+CHAR_DEATHSTROKE_ChallengeMap_Taunt_Intro_014	CHAR_DEATHSTROKE/ChallengeMap_Taunt_Intro	丧钟	Terrific. Amateurs.	太好了。业余的。
+CHAR_DEATHSTROKE_ChallengeMap_Taunt_Intro_017	CHAR_DEATHSTROKE/ChallengeMap_Taunt_Intro	丧钟	Terrific. I can actually smell your fear.	太好了。我真的能闻到你们的恐惧。
+CHAR_DEATHSTROKE_ChallengeMap_Taunt_Intro_020	CHAR_DEATHSTROKE/ChallengeMap_Taunt_Intro	丧钟	What's the opposite of overwhelmed because that's what I'm feeling right now.	“招架不住”的反义词是什么？因为我现在就是那种感觉。
+CHAR_DEATHSTROKE_ChallengeMap_Taunt_Intro_023	CHAR_DEATHSTROKE/ChallengeMap_Taunt_Intro	丧钟	What are you amateurs supposed to be? A challenge?	你们这帮业余的，算什么？算挑战吗？
+CHAR_DEATHSTROKE_ChallengeMap_Taunt_Intro_029	CHAR_DEATHSTROKE/ChallengeMap_Taunt_Intro	丧钟	More amateurs below my pay grade...	又是一帮业余的，配不上我的价钱……
+CHAR_DEATHSTROKE_ChallengeMap_Taunt_Intro_030	CHAR_DEATHSTROKE/ChallengeMap_Taunt_Intro	丧钟	Afraid the odds aren't in your favor.	恐怕，胜算不在你们这边。
+CHAR_DEATHSTROKE_ChallengeMap_Taunt_Intro_036	CHAR_DEATHSTROKE/ChallengeMap_Taunt_Intro	丧钟	This is not gonna be pleasant for you.	你们可不会好受的。
+CHAR_DEATHSTROKE_ChallengeMap_Taunt_Intro_041	CHAR_DEATHSTROKE/ChallengeMap_Taunt_Intro	丧钟	I'll make this cold, clean, and painless.	我会干得冷静、利落，不让你们疼。
+CHAR_DEATHSTROKE_ChallengeMap_Taunt_Intro_042	CHAR_DEATHSTROKE/ChallengeMap_Taunt_Intro	丧钟	You should run	你们该逃跑。
+CHAR_DEATHSTROKE_ChallengeMap_Taunt_Intro_045	CHAR_DEATHSTROKE/ChallengeMap_Taunt_Intro	丧钟	Amusing.	有意思。
+CHAR_DEATHSTROKE_ChallengeMap_Taunt_Intro_053	CHAR_DEATHSTROKE/ChallengeMap_Taunt_Intro	丧钟	Not your lucky day, rookies.	今天不是你们走运的日子，菜鸟。
+CHAR_DEATHSTROKE_ChallengeMap_Taunt_Intro_055	CHAR_DEATHSTROKE/ChallengeMap_Taunt_Intro	丧钟	Great. Amateurs.	好极了。业余的。
+CHAR_DEATHSTROKE_ChallengeMap_Taunt_Intro_059	CHAR_DEATHSTROKE/ChallengeMap_Taunt_Intro	丧钟	Today's not a good day for rookies.	今天对菜鸟来说不是个好日子。
+CHAR_DEATHSTROKE_ChallengeMap_Taunt_Intro_060	CHAR_DEATHSTROKE/ChallengeMap_Taunt_Intro	丧钟	The more the merrier.	人越多越热闹。
+EP2_AB1_0216_PST_001	EP2_AB1/0216_PST	蝙蝠侠	I have to push myself. Batman cannot be just a man. I must be more than that. Much more.	我必须逼自己。蝙蝠侠不能只是一个人。我必须超越这个。远远超越。
+EP2_AB1_0218_PST_001	EP2_AB1/0218_PST	蝙蝠侠	I can't train now, but I will soon. I have to push myself - both here and in the field. Batman cannot be just a man. I must be more than that. Much more.	我现在不能训练，但很快就会。我必须逼自己，在这里是这样，在外面也是这样。蝙蝠侠不能只是一个人。我必须超越这个。远远超越。
+EP2_AB2_0260_PST_002	EP2_AB2/0260_PST	蝙蝠侠	I need to get to Jezebel Plaza before Penguin's men complete their arms deal.	我得赶在企鹅人的手下做完军火交易之前，到耶洗别广场。
+EP2_AB2_0260l_PST_001	EP2_AB2/0260l_PST	蝙蝠侠	If I don't get to Jezebel Plaza before that arms deal, I'll have no way to locate the Penguin.	如果我不能赶在军火交易之前到耶洗别广场，就没办法找到企鹅人了。
+EP2_AB2_0260l_PST_002	EP2_AB2/0260l_PST	蝙蝠侠	I'm running out of time. I should head for Jezebel Plaza.	我的时间不多了。我应该去耶洗别广场。
+EP2_AB2_0260m_PST_001	EP2_AB2/0260m_PST	蝙蝠侠	That looks like the crime-in-progress the GCPD Dispatcher just mentioned.  I could go investigate, perhaps stop the crime - but I also need to get to the arms deal at Jezebel Plaza.	看来那就是GCPD调度员刚才提到的，正在发生的罪案。我可以去调查，说不定能阻止罪案；但我也得赶去耶洗别广场的军火交易。
+EP2_AB2_0261m_PST_001	EP2_AB2/0261m_PST	蝙蝠侠	This is a long bridge. I should use my Grapnel Accelerator.	这座桥很长。我应该用我的抓钩加速器。
+EP2_AB2_0261m_PST_002	EP2_AB2/0261m_PST	蝙蝠侠	This is a long bridge. I should use my Grapnel Boost.	这座桥很长。我应该用我的抓钩加速。
+EP2_AB2_0262_PST_001	EP2_AB2/0262_PST	蝙蝠侠	Looks like I left my augmented reality training simulators active.   No harm in leaving them on for the night.	看来我忘了关增强现实训练模拟器。就让它们开一晚上，也没什么坏处。
+EP2_AB2_0262_PST_002	EP2_AB2/0262_PST	蝙蝠侠	I have to decide. I can go take this challenge and refine my gliding techique - or I can continue towards my objective.	我得做个决定。我可以去接受这个挑战，磨炼我的滑翔技巧；也可以继续朝我的目标前进。
+EP2_AB2_0265_PST_001	EP2_AB2/0265_PST	蝙蝠侠	Looks like I'm the first one here. I need to find a spot where I can stake this place out unnoticed.	看来我是第一个到的。我得找个地方，不引人注意地监视这里。
+EP2_AB2_0325_PST_001	EP2_AB2/0325_PST	蝙蝠侠	If I can read this SIM card, I may be able to locate Penguin.	如果我能读取这张SIM卡，也许就能找到企鹅人的位置。
+EP1_AB5_0402l_PST_001	EP1_AB5/0402l_PST	蝙蝠侠	I can drop smoke pellets to conceal my movements.	我可以扔下烟雾弹，隐藏我的行动。
+EP1_AB5_0402l_PST_002	EP1_AB5/0402l_PST	蝙蝠侠	I should use my smoke pellets here.	我应该在这里用烟雾弹。
+EP1_AB5_0402l_PST_003	EP1_AB5/0402l_PST	蝙蝠侠	Smoke pellets will confuse my opponent.	烟雾弹会迷惑我的对手。
+EP1_AB5_0403q_PST_001	EP1_AB5/0403q_PST	蝙蝠侠	I need to get up and out of danger. He can't shoot what he can't see.	我得上去，脱离危险。他看不见，就打不中。
+EP1_AB5_0404_PST_001	EP1_AB5/0404_PST	蝙蝠侠	I can use the gargoyles to move around the room in the shadows.	我可以利用石像鬼，在阴影里绕着房间移动。
+EP1_AB5_0406_PST_001	EP1_AB5/0406_PST	蝙蝠侠	Attacking head on is a good way to get myself shot, and probably the hostage too.	正面攻击只会让我挨枪子，说不定人质也会中枪。
+EP1_AB5_0408_PST_001	EP1_AB5/0408_PST	蝙蝠侠	But they won't expect an attack from above.  Nobody ever does.	但他们想不到攻击会从上面来。从来没有人想得到。
+EP1_AB5_0420_PST_001	EP1_AB5/0420_PST	蝙蝠侠	I can sneak up on the hostage taker by crawling through the vent.	我可以从通风口爬过去，悄悄接近劫持者。
+EP1_AB5_0422_PST_001	EP1_AB5/0422_PST	蝙蝠侠	I can crawl in that vent to sneak up on the hostage-taker.	我可以爬进那个通风口，悄悄接近劫持者。
+EP1_AB5_0422_PST_002	EP1_AB5/0422_PST	蝙蝠侠	The hostage-taker will see me - unless I sneak up behind him. That vent will give me the element of surprise.	劫持者会看见我，除非我悄悄绕到他背后。走那个通风口，我就能出其不意。
+EP1_AB5_0430m_PST_001	EP1_AB5/0430m_PST	蝙蝠侠	I can get the jump on this guy if I grapple up here.	如果我用抓钩从这里上去，就能打这家伙一个措手不及。
+EP1_AB5_0430m_PST_002	EP1_AB5/0430m_PST	蝙蝠侠	I can grapple up and get the jump on the last hostage-taker.	我可以用抓钩上去，打最后一个劫持者一个措手不及。
+EP1_AB5_0430m_PST_003	EP1_AB5/0430m_PST	蝙蝠侠	I can retain the element of surprise if I grapple up to the ledge behind him.	如果我用抓钩登上他背后的平台边缘，就能保持出其不意的优势。
+EP1_AB5_0450_PST_001	EP1_AB5/0450_PST	蝙蝠侠	Now I need to find the source of whatever's jamming the Batwing control system.	现在我得找到干扰蝙蝠战机控制系统的源头。
+EP2_AB2_0334_PST_001	EP2_AB2/0334_PST	蝙蝠侠	Now I can access the SIM card I took from that arms dealer and hack Penguin's communications.	现在我可以访问从那个军火贩子身上拿到的SIM卡，入侵企鹅人的通讯了。
+EP2_AB2_0360_PST_001	EP2_AB2/0360_PST	蝙蝠侠	I won't be able to find Penguin unless I get the SIM card from their walkie-talkie.	除非我拿到他们对讲机里的SIM卡，否则就找不到企鹅人。
+EP2_AB2_0360_PST_002	EP2_AB2/0360_PST	蝙蝠侠	I've got to find that walkie-talkie and get it's SIM card.	我得找到那个对讲机，拿到它的SIM卡。
+EP2_AB2_0365_PST_001	EP2_AB2/0365_PST	蝙蝠侠	I need to find the next com-station.  Then I'll be able to triangulate Penguin's position.	我得找到下一个通讯站。然后我就能用三角定位找到企鹅人的位置。
+EP2_AB2_0400_PST_001	EP2_AB2/0400_PST	蝙蝠侠	I need to find the walkie-talkie and hack its SIM card in order to find Penguin.	我得找到那个对讲机，入侵它的SIM卡，才能找到企鹅人。
+EP2_AB2_0400_PST_002	EP2_AB2/0400_PST	蝙蝠侠	I need to hack the SIM card from the walkie-talkie.	我得入侵对讲机里的SIM卡。
+EP2_AB2_0400_PST_003	EP2_AB2/0400_PST	蝙蝠侠	I'll never locate Penguin if I don't find that walkie-talkie and hack its SIM card.	如果我找不到那个对讲机，入侵它的SIM卡，就永远查不到企鹅人的位置。
+EP2_AB2_0420_PST_001	EP2_AB2/0420_PST	蝙蝠侠	Penguin's been hiding out on an old ship. No wonder he's been so hard to find.	企鹅人一直藏在一艘旧船上。难怪他这么难找。
+EP2_AB3_0455_PST_001	EP2_AB3/0455_PST	蝙蝠侠	Penguin's got snipers out.	企鹅人派了狙击手。
+EP2_AB3_0457_PST_001	EP2_AB3/0457_PST	蝙蝠侠	I'll have to take the snipers down silently to proceed.	我得先无声击倒那些狙击手，才能继续前进。
+EP2_AB3_0457_PST_002	EP2_AB3/0457_PST	蝙蝠侠	If I want to approach unnoticed, I should silently take out these snipers.	如果想不被发现地靠近，我就应该无声解决这些狙击手。
+EP2_AB4_0470_PST_001	EP2_AB4/0470_PST	蝙蝠侠	Penguin is hosting some kind of fighting tournament. That's where I need to go.	企鹅人正在办什么格斗比赛。我得去那里。
+EP2_AB4_0475_PST_001	EP2_AB4/0475_PST	蝙蝠侠	My hunch was right:  These drones are the same as the one I found at Blackgate.	我的直觉没错：这些无人机，跟我在黑门监狱找到的那架是一样的。
+EP2_AB4_0529_PST_001	EP2_AB4/0529_PST	蝙蝠侠	Sounds like Penguin will be in his office. Tracey should know where that is. I'll make her talk.	听起来，企鹅人会在他的办公室里。特蕾西应该知道在哪。我会让她开口的。
+EP2_AB4_0609_PST_001	EP2_AB4/0609_PST	蝙蝠侠	That worked better than the last interrogation.	这回比上次审问顺利。
+EP2_AB4_0610_PST_001	EP2_AB4/0610_PST	蝙蝠侠	This idiot doesn't know anything. My best bet for finding Black Mask lies with Penguin.	这个白痴什么都不知道。要找到黑面具，我最好还是从企鹅人下手。
+EP2_AB4_0610_PST_002	EP2_AB4/0610_PST	蝙蝠侠	Someone as paranoid as Black Mask wouldn't trust a loudmouth like him with any secrets. If I want to find Sionis, I need to find Penguin first.	黑面具疑心那么重，不会把任何秘密告诉他这种大嘴巴。如果我想找到西昂尼斯，就得先找到企鹅人。
+EP2_AB4_0610_PST_003	EP2_AB4/0610_PST	蝙蝠侠	Penguin will know where I can find Black Mask. Electrocutioner won't have any reliable information.	企鹅人会知道我能在哪找到黑面具。电刑人不会有什么可靠的情报。
+EP2_AB4_0617_PST_001	EP2_AB4/0617_PST	蝙蝠侠	Buchinsky's come to - and now he's on the lam. I should have tied him up - and called the cops to get him.	布钦斯基醒了，现在他跑了。我应该把他绑起来，再叫警察来抓他的。
+EP2_AB4_0675_PST_001	EP2_AB4/0675_PST	蝙蝠侠	The casino.  Penguin's assistant must be nearby. I'll make her tell me where I can find Cobblepot's Office.	这是赌场。企鹅人的助手一定就在附近。我会让她告诉我，科波特的办公室在哪。
+EP2_AB4_0720_PST_001	EP2_AB4/0720_PST	蝙蝠侠	Sounds like Cobblepot's office is connected to the theater. And the entrance is controlled from that security room.	听起来，科波特的办公室跟剧院相连。入口由那间安保室控制。
+EP2_AB4_0730_PST_001	EP2_AB4/0730_PST	蝙蝠侠	Even with this pass, I can't open this door. I need to find a way into that security room to access the theater.	就算有这张通行卡，我也打不开这扇门。我得想办法进那间安保室，才能进剧院。
+EP2_AB4_0905_PST_001	EP2_AB4/0905_PST	蝙蝠侠	This security system controls the doors to the theater and Penguin's office.	这套安保系统控制着通往剧院和企鹅人办公室的门。
+EP2_AB4_0905_PST_002	EP2_AB4/0905_PST	蝙蝠侠	I should be able to hack the security system and get the theatre door open.	我应该能入侵安保系统，打开剧院的门。
+EP2_AB4_0905_PST_003	EP2_AB4/0905_PST	蝙蝠侠	Penguin's office is connected to the theater. I need to hack the security system and get the theater doors open.	企鹅人的办公室跟剧院相连。我得入侵安保系统，打开剧院的门。
+EP2_AB5_1060_PST_001	EP2_AB5/1060_PST	蝙蝠侠	I can't let Penguin get away. There's more I need to ask him.	我不能让企鹅人跑掉。我还有话要问他。
+EP2_AB5_1065_PST_001	EP2_AB5/1065_PST	蝙蝠侠	I can use Deathstroke's device to get up to the balcony.	我可以用丧钟的装置，登上那个楼座。
+EP2_AB5_1065_PST_002	EP2_AB5/1065_PST	蝙蝠侠	I have to get up to that balcony. That device Deathstroke was using should do the trick.	我得登上那个楼座。丧钟刚才用的那个装置，应该能行。
+EP2_AB6_1080_PST_001	EP2_AB6/1080_PST	蝙蝠侠	I can use the new tool I took from Deathstroke to grapple out of here.	我可以用从丧钟那里拿来的新工具，用抓钩离开这里。
+EP2_AB6_1085_PST_001	EP2_AB6/1085_PST	蝙蝠侠	I should use the device I took from Deathstroke to grapple out of here.	我应该用从丧钟那里拿来的装置，用抓钩离开这里。
+EP2_AB6_1085_PST_002	EP2_AB6/1085_PST	蝙蝠侠	This new tool I got from Deathstroke can help me get out of here.	从丧钟那里拿到的这件新工具，能帮我离开这里。
+EP2_AB6_1140_PST_001	EP2_AB6/1140_PST	蝙蝠侠	There's no way I can get to Penguin now. My only option is to head for Lacey Towers and investigate the murder he mentioned.	我现在没办法抓到企鹅人。我唯一的选择，就是去莱西大厦，调查他提到的命案。
+EP2_AB6_1180_PST_001	EP2_AB6/1180_PST	蝙蝠侠	I doubt Black Mask would trust Deathstroke with any useful information.  I should follow Penguin's lead and hurry to Lacey Towers.	我不认为黑面具会把有用的情报告诉丧钟。我应该跟着企鹅人的线索，赶快去莱西大厦。
+EP2_AB6_1180_PST_002	EP2_AB6/1180_PST	蝙蝠侠	I don't have time to try to interrogate Deathstroke. The police are already on the scene at Lacey Towers.	我没时间审问丧钟。警察已经到莱西大厦的现场了。
+EP2_AB6_1200_PST_001	EP2_AB6/1200_PST	蝙蝠侠	Looks like I can use the Remote Claw I took from Deathstroke.	看来我可以用从丧钟那里拿来的遥控爪。
+EP2_AB6_1200_PST_002	EP2_AB6/1200_PST	蝙蝠侠	The Remote Claw I took from Deathstroke could be useful here.	我从丧钟那里拿来的遥控爪，在这里也许用得上。
+EP2_AB6_1200_PST_003	EP2_AB6/1200_PST	蝙蝠侠	I should use the device I took from Deathstroke.	我应该用从丧钟那里拿来的装置。
+EP2_AB6_1225_PST_001	EP2_AB6/1225_PST	蝙蝠侠	I should hurry to Lacey Towers - before the cops destroy all the evidence from the crime scene Penguin mentioned.	我应该赶快去莱西大厦，免得警察把企鹅人提到的那个犯罪现场的证据全毁了。

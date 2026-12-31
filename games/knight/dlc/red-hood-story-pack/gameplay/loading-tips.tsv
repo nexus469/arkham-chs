@@ -1,0 +1,34 @@
+id	scene	speaker	en	zh
+WBGMDLC_Redhood/DeathTips/Attacks	WBGMDLC_Redhood/DeathTips		Use Counter several times to contend with multiple henchmen at the same time.	多次使用反击，同时应付多名手下。
+WBGMDLC_Redhood/DeathTips/BlackMask	WBGMDLC_Redhood/DeathTips		Counter or Evade Black Mask’s laser sight before he fires.	在黑面具开火之前，反击或闪避他的激光瞄准。
+WBGMDLC_Redhood/DeathTips/BulletproofEnemy	WBGMDLC_Redhood/DeathTips		Bulletproof henchmen are invulnerable to Dual Handgun fire. Use Takedowns to neutralize them.	防弹手下不怕双枪射击。用击倒制服他们。
+WBGMDLC_Redhood/DeathTips/General1	WBGMDLC_Redhood/DeathTips		Use Tactical Mode at Vantage Points to survey the area and strategize.	在制高点使用战术模式，观察区域，规划你的进攻。
+WBGMDLC_Redhood/DeathTips/General4	WBGMDLC_Redhood/DeathTips		Grapple and swing quickly between Vantage Points to escape detection.	用抓钩在制高点之间快速摆荡，躲避侦测。
+WBGMDLC_Redhood/DeathTips/General_combat1	WBGMDLC_Redhood/DeathTips		Use Counter to avoid incoming attacks.	用反击避开来袭的攻击。
+WBGMDLC_Redhood/DeathTips/General_combat2	WBGMDLC_Redhood/DeathTips		Use Evade to avoid being surrounded.	用闪避防止被包围。
+WBGMDLC_Redhood/DeathTips/Gun_locker	WBGMDLC_Redhood/DeathTips		Prioritize henchmen trying to access weapons from crates.	优先对付想从武器箱取枪的手下。
+WBGMDLC_Redhood/DeathTips/Gun_thug	WBGMDLC_Redhood/DeathTips		Use Tactical Mode to identify and prioritize armed henchmen before engaging in combat.	开战之前，用战术模式找出持枪的手下，优先对付他们。
+WBGMDLC_Redhood/DeathTips/PredRoom01	WBGMDLC_Redhood/DeathTips		Use Tactical Mode at Vantage Points to survey the area and strategize.	在制高点使用战术模式，观察区域，规划你的进攻。
+WBGMDLC_Redhood/DeathTips/PredRoom02	WBGMDLC_Redhood/DeathTips		Grapple and swing quickly between Vantage Points to escape detection.	用抓钩在制高点之间快速摆荡，躲避侦测。
+WBGMDLC_Redhood/DeathTips/Projectiles	WBGMDLC_Redhood/DeathTips		Use Counter to catch and redirect thrown objects.	用反击接住投掷过来的物体，并掷回去。
+WBGMDLC_Redhood/DeathTips/Shield_Thug	WBGMDLC_Redhood/DeathTips		Henchmen with shields can neutralize direct attacks. Use an Aerial Attack to surprise them.	持盾的手下能抵挡正面攻击。用空中攻击出其不意。
+WBGMDLC_Redhood/DeathTips/Sniper_thugs	WBGMDLC_Redhood/DeathTips		Snipers can spot targets across vast distances. Track their laser sights and stay out of view.	狙击手能在很远的距离发现目标。留意他们的激光瞄准，待在视野之外。
+WBGMDLC_Redhood/DeathTips/Stun_Stick	WBGMDLC_Redhood/DeathTips		Henchmen with Stun Batons cannot be countered and will inflict damage if attacked directly. Shoot them or use Evade to jump over them and attack from behind.	手持电击棒的手下无法反击，直接攻击他们会受到伤害。朝他们开枪，或用闪避从头顶跃过，再从背后攻击。
+WBGMDLC_Redhood/LoadFFCTip/1	WBGMDLC_Redhood/LoadFFCTip		Incorporate gadgets seamlessly into combat with the Quickfire Gadget Controls.	用速射操作把装备流畅地融入战斗。
+WBGMDLC_Redhood/LoadFFCTip/2	WBGMDLC_Redhood/LoadFFCTip		Use Quickfire Gun Barrage to instantly defeat henchmen.	用速射枪弹连射，瞬间击败手下。
+WBGMDLC_Redhood/LoadFFCTip/3	WBGMDLC_Redhood/LoadFFCTip		Bulletproof henchmen are resistant to bullets. Use Melee or Beat Down to neutralize them.	防弹手下能抵挡子弹。用近战或猛击制服他们。
+WBGMDLC_Redhood/LoadFFCTip/4	WBGMDLC_Redhood/LoadFFCTip		Stun henchmen with a Flash Bang or Stun Kick to execute a Beat Down.	用闪光弹或踢晕使手下晕眩，再施展猛击。
+WBGMDLC_Redhood/LoadFFCTip/5	WBGMDLC_Redhood/LoadFFCTip		Use a Flash Bang to stun a henchman and start a Beat Down.	用闪光弹使手下晕眩，开始猛击。
+WBGMDLC_Redhood/LoadFFCTip/6	WBGMDLC_Redhood/LoadFFCTip		You can use your handguns to perform a Ranged Beat Down on stunned henchmen without bulletproof armor.	对于没有防弹护甲的晕眩手下，可以用手枪施展远程猛击。
+WBGMDLC_Redhood/LoadFFCTip/7	WBGMDLC_Redhood/LoadFFCTip		Use guns against armed henchmen and melee attacks against bulletproof henchmen.	用枪对付持枪的手下，用近战攻击对付防弹手下。
+WBGMDLC_Redhood/LoadFFCTip/8	WBGMDLC_Redhood/LoadFFCTip		Use Evade to escape attacks and open the distance.	用闪避躲开攻击，拉开距离。
+WBGMDLC_Redhood/LoadFFCTip/9	WBGMDLC_Redhood/LoadFFCTip		Henchmen with Stun Batons cannot be countered and will inflict damage if attacked directly. Shoot them or use Evade to jump over them and attack from behind.	手持电击棒的手下无法反击，直接攻击他们会受到伤害。朝他们开枪，或用闪避从头顶跃过，再从背后攻击。
+WBGMDLC_Redhood/LoadPredTip/1	WBGMDLC_Redhood/LoadPredTip		Guns are ineffective against a Bulletproof henchman. Try a close range Takedown to neutralize him.	枪对防弹手下不起作用。试试用近距离击倒制服他。
+WBGMDLC_Redhood/LoadPredTip/2	WBGMDLC_Redhood/LoadPredTip		Bulletproof henchmen display a purple signature in Tactical Mode.	在战术模式下，防弹手下会显示为紫色。
+WBGMDLC_Redhood/LoadPredTip/3	WBGMDLC_Redhood/LoadPredTip		Isolate armed henchmen and use Silent Takedowns to avoid detection.	把持枪的手下逐个隔开，用无声击倒避免被发现。
+WBGMDLC_Redhood/LoadPredTip/4	WBGMDLC_Redhood/LoadPredTip		Use Evade to reduce damage when under fire.	遭到射击时，用闪避减少伤害。
+WBGMDLC_Redhood/LoadPredTip/5	WBGMDLC_Redhood/LoadPredTip		Sneak behind henchmen and perform Silent Takedowns to avoid detection.	悄悄摸到手下背后，施展无声击倒，避免被发现。
+WBGMDLC_Redhood/LoadPredTip/6	WBGMDLC_Redhood/LoadPredTip		Grapple and swing quickly between Vantage Points to escape gunfire.	用抓钩在制高点之间快速摆荡，躲开枪火。
+WBGMDLC_Redhood/LoadPredTip/7	WBGMDLC_Redhood/LoadPredTip		Use Tactical Mode at Vantage Points to survey the area and strategize.	在制高点使用战术模式，观察区域，规划你的进攻。
+WBGMDLC_Redhood/LoadPredTip/8	WBGMDLC_Redhood/LoadPredTip		Zoom in on targets with your guns for a more accurate shot.	用枪瞄准时可以放大视野，射得更准。
+WBGMDLC_Redhood/LoadPredTip/9	WBGMDLC_Redhood/LoadPredTip		Zip Kicks are effective but loud.	飞索踢很有效，但动静很大。

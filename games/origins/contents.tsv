@@ -1,0 +1,97 @@
+file	part	category	title	lines
+main-game/story/01-blackgate-prison.tsv	本体	主线剧情	黑门监狱	231
+main-game/story/02-the-final-offer.tsv	本体	主线剧情	企鹅人的赌船	536
+main-game/story/03-gcpd-building.tsv	本体	主线剧情	莱西大厦、GCPD大楼	374
+main-game/story/04-merchants-bank.tsv	本体	主线剧情	商业银行、钢铁厂、铜头蛇	310
+main-game/story/06-royal-hotel.tsv	本体	主线剧情	哥谭皇家酒店	447
+main-game/story/07-pioneers-bridge.tsv	本体	主线剧情	小丑与哈琳、先锋桥	540
+main-game/story/08-blackgate-riot.tsv	本体	主线剧情	黑门监狱暴动	385
+main-game/side-missions/anarky.tsv	本体	支线	安纳奇	83
+main-game/side-missions/penguin-arms.tsv	本体	支线	企鹅人的军火	22
+main-game/side-missions/bird.tsv	本体	支线	伯德	37
+main-game/side-missions/blackgate-prisoners.tsv	本体	支线	黑门监狱逃犯	130
+main-game/side-missions/cyrus-pinkney.tsv	本体	支线	赛勒斯·平克尼	30
+main-game/side-missions/deadshot.tsv	本体	支线	死亡射手	120
+main-game/side-missions/black-mask.tsv	本体	支线	黑面具	72
+main-game/side-missions/mad-hatter.tsv	本体	支线	疯帽匠	98
+main-game/side-missions/enigma.tsv	本体	支线	英格玛	154
+main-game/side-missions/lady-shiva.tsv	本体	支线	西瓦	60
+main-game/side-missions/crime-scenes.tsv	本体	支线	案发现场	156
+main-game/side-missions/interrogations.tsv	本体	支线	审问	139
+main-game/ambient/alfred-calls.tsv	本体	环境对话	与阿尔弗雷德的通话	307
+main-game/ambient/street-crimes.tsv	本体	环境对话	街头罪案与警用电台	93
+main-game/combat/thugs.tsv	本体	战斗语音	混混语音	2112
+main-game/combat/black-mask-thugs.tsv	本体	战斗语音	黑面具混混语音	2241
+main-game/combat/bane-mercenaries.tsv	本体	战斗语音	贝恩的雇佣兵语音	1289
+main-game/combat/gcpd.tsv	本体	战斗语音	警官语音	1565
+main-game/combat/swat.tsv	本体	战斗语音	特警语音	814
+main-game/combat/deadshot-thugs.tsv	本体	战斗语音	死亡射手手下语音	32
+main-game/combat/surrender.tsv	本体	战斗语音	投降	66
+main-game/combat/predator-bosses.tsv	本体	战斗语音	潜行时的头目广播	268
+main-game/combat/challenge-bosses.tsv	本体	战斗语音	挑战模式中的头目广播	730
+main-game/combat/batman.tsv	本体	战斗语音	蝙蝠侠（战斗）	20
+main-game/combat/deathstroke.tsv	本体	战斗语音	丧钟（头目战）	155
+main-game/archives/characters.tsv	本体	资料	人物档案	451
+main-game/archives/audio-files.tsv	本体	资料	录音	212
+main-game/archives/case-files.tsv	本体	资料	案件档案	636
+main-game/archives/intelligence.tsv	本体	资料	哥谭情报	67
+main-game/archives/concept-art.tsv	本体	资料	概念图	95
+main-game/archives/names.tsv	本体	资料	人名和称呼	253
+main-game/gameplay/objectives.tsv	本体	玩法文字	目标和简介	211
+main-game/gameplay/side-objectives.tsv	本体	玩法文字	支线目标和简介	97
+main-game/gameplay/map.tsv	本体	玩法文字	地图和地名	1125
+main-game/gameplay/hints.tsv	本体	玩法文字	操作提示和教学	421
+main-game/gameplay/loading-tips.tsv	本体	玩法文字	读盘和失败提示	293
+main-game/gameplay/gadgets.tsv	本体	玩法文字	装备	245
+main-game/gameplay/upgrades.tsv	本体	玩法文字	升级和招式	946
+main-game/gameplay/detective-mode.tsv	本体	玩法文字	侦探模式扫描	618
+main-game/gameplay/riddler-challenges.tsv	本体	玩法文字	英格玛的谜题	123
+main-game/gameplay/challenges.tsv	本体	玩法文字	挑战模式、黑暗骑士系统	1730
+main-game/gameplay/skins.tsv	本体	玩法文字	皮肤	38
+main-game/gameplay/devices.tsv	本体	玩法文字	抬头显示和各种仪器画面	470
+main-game/menus/menus.tsv	本体	菜单	菜单和弹窗	684
+main-game/menus/controls.tsv	本体	菜单	按键和操作	216
+main-game/menus/launcher.tsv	本体	菜单	电脑版启动器和性能测试	5
+main-game/menus/online-account.tsv	本体	菜单	WB账号和联网	40
+main-game/menus/saves-and-errors.tsv	本体	菜单	存档和报错	55
+dlc/cold-cold-heart/story/story.tsv	DLC 冰冷的心	主线剧情	剧情	884
+dlc/cold-cold-heart/ambient/city.tsv	DLC 冰冷的心	环境对话	城内对话	106
+dlc/cold-cold-heart/archives/case-files.tsv	DLC 冰冷的心	资料	案件档案	138
+dlc/cold-cold-heart/archives/intelligence.tsv	DLC 冰冷的心	资料	哥谭情报	17
+dlc/cold-cold-heart/archives/names.tsv	DLC 冰冷的心	资料	人名和称呼	32
+dlc/cold-cold-heart/gameplay/objectives.tsv	DLC 冰冷的心	玩法文字	目标和简介	71
+dlc/cold-cold-heart/gameplay/map.tsv	DLC 冰冷的心	玩法文字	地图和地名	162
+dlc/cold-cold-heart/gameplay/hints.tsv	DLC 冰冷的心	玩法文字	操作提示和教学	67
+dlc/cold-cold-heart/gameplay/loading-tips.tsv	DLC 冰冷的心	玩法文字	读盘和失败提示	131
+dlc/cold-cold-heart/gameplay/gadgets.tsv	DLC 冰冷的心	玩法文字	装备	8
+dlc/cold-cold-heart/gameplay/upgrades.tsv	DLC 冰冷的心	玩法文字	升级和招式	8
+dlc/cold-cold-heart/gameplay/detective-mode.tsv	DLC 冰冷的心	玩法文字	侦探模式扫描	206
+dlc/cold-cold-heart/gameplay/devices.tsv	DLC 冰冷的心	玩法文字	抬头显示和各种仪器画面	24
+dlc/cold-cold-heart/menus/menus.tsv	DLC 冰冷的心	菜单	菜单和弹窗	10
+dlc/initiation/story/story.tsv	DLC 启蒙	主线剧情	剧情	11
+dlc/initiation/combat/barks.tsv	DLC 启蒙	战斗语音	敌人语音	174
+dlc/initiation/combat/master-kirigi.tsv	DLC 启蒙	战斗语音	基里吉大师的广播	206
+dlc/initiation/gameplay/loading-tips.tsv	DLC 启蒙	玩法文字	读盘和失败提示	32
+dlc/initiation/gameplay/upgrades.tsv	DLC 启蒙	玩法文字	升级和招式	1
+dlc/initiation/gameplay/challenges.tsv	DLC 启蒙	玩法文字	挑战模式、黑暗骑士系统	4
+multiplayer/combat/announcers.tsv	联机版	战斗语音	解说：小丑、贝恩、阿尔弗雷德等	1444
+multiplayer/combat/heroes.tsv	联机版	战斗语音	蝙蝠侠与罗宾	85
+multiplayer/combat/gang-members.tsv	联机版	战斗语音	帮派成员	490
+multiplayer/archives/characters.tsv	联机版	资料	人物档案	99
+multiplayer/archives/names.tsv	联机版	资料	人名和称呼	16
+multiplayer/gameplay/objectives.tsv	联机版	玩法文字	目标和简介	47
+multiplayer/gameplay/map.tsv	联机版	玩法文字	地图和地名	5
+multiplayer/gameplay/hints.tsv	联机版	玩法文字	操作提示和教学	257
+multiplayer/gameplay/loading-tips.tsv	联机版	玩法文字	读盘和失败提示	87
+multiplayer/gameplay/gadgets.tsv	联机版	玩法文字	装备	281
+multiplayer/gameplay/upgrades.tsv	联机版	玩法文字	升级和招式	54
+multiplayer/gameplay/detective-mode.tsv	联机版	玩法文字	侦探模式扫描	189
+multiplayer/gameplay/challenges.tsv	联机版	玩法文字	挑战模式、黑暗骑士系统	38
+multiplayer/gameplay/skins.tsv	联机版	玩法文字	皮肤	1
+multiplayer/gameplay/devices.tsv	联机版	玩法文字	抬头显示和各种仪器画面	310
+multiplayer/gameplay/items.tsv	联机版	玩法文字	造型和物品	605
+multiplayer/menus/menus.tsv	联机版	菜单	菜单和弹窗	813
+multiplayer/menus/controls.tsv	联机版	菜单	按键和操作	482
+multiplayer/menus/launcher.tsv	联机版	菜单	电脑版启动器和性能测试	5
+multiplayer/menus/online-account.tsv	联机版	菜单	WB账号和联网	144
+multiplayer/menus/saves-and-errors.tsv	联机版	菜单	存档和报错	87

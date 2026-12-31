@@ -1,0 +1,123 @@
+id	scene	speaker	en	zh
+Cave_C1_CH5_O_more_seis_01	Cave_C1/O_more_seis	神谕	I take it you felt that. The plants are going crazy. I'm getting seismic spikes in all locations. It's not good.	我猜你也感觉到了。那些植物疯了。各处的地震读数都在猛涨。情况不妙。
+Cave_C1_CH5_O_more_seis_02	Cave_C1/O_more_seis	蝙蝠侠	It's OK, I've got the mold samples. I'm heading to the Batcave to mix up the antidote.	没事，霉菌样本已经到手了。我正要去蝙蝠洞调配解药。
+Cave_C1_CH5_O_more_seis_03	Cave_C1/O_more_seis	神谕	Good. I'd tell you to hurry, but I'm sure you know what you're doing. Contact me in the cave if you need anything.	很好。我本来想催你快点，不过你肯定心里有数。到了洞里，需要什么就联系我。
+Cave_C1_CH5_Thug_01	Cave_C1/Thug	手下6	It's not down here!	这下面没有！
+Cave_C1_CH5_Thug_02	Cave_C1/Thug	手下5	Joker says the Bat's got a storeroom or cave or something down here!	小丑说，那只蝙蝠在下面有个仓库还是山洞什么的！
+Cave_C1_CH5_Thug_03	Cave_C1/Thug	手下4	No way!	不可能！
+Cave_C1_CH5_Thug_04	Cave_C1/Thug	手下5	Joker says he's getting his toys from somewhere. Makes sense, I guess.	小丑说，他那些玩具总得有个来处。我觉得有道理。
+Cave_C1_CH5_Thug_05	Cave_C1/Thug	手下6	If it's down here, it's hidden good, so keep looking. The boss isn't happy and I don't wanna be the one to piss him off.	要真在下面，那藏得可真好，接着找吧。老大不高兴了，我可不想当那个惹他发火的人。
+Cave_C1_CH5_Thug_06	Cave_C1/Thug	手下5	Yeah. Good point.	嗯。有道理。
+Cave_C1_CH5_Open_Batcave_01	Cave_C1/Open_Batcave	蝙蝠侠	Scan and open!	扫描，开门！
+Cave_B1_CH6_Cave_seq1_01	Cave_B1/Cave_seq1	神谕	How close are you to making the cure?	你的解药快做好了吗？
+Cave_B1_CH6_Cave_seq1_02	Cave_B1/Cave_seq1	蝙蝠侠	Close. It's been more difficult than I expected.	快了。比我预想的难。
+Cave_B1_CH6_Cave_seq1_04	Cave_B1/Cave_seq1	蝙蝠侠	The process is slow, difficult and doesn't produce much antidote.	过程又慢又难，做出来的解药也不多。
+Cave_B1_CH6_Cave_seq1_05	Cave_B1/Cave_seq1	神谕	And the good news?	那好消息呢？
+Cave_B1_CH6_Cave_seq1_06	Cave_B1/Cave_seq1	蝙蝠侠	The chemical will definitely stop Ivy. It may also reverse the Titan transformation. I need to run some more tests to be sure. I've set the computer to create more, but I need to get out of here and find Ivy.	这种药剂肯定能阻止毒藤女。也许还能逆转泰坦引起的变异。我得再多做几次测试才能确定。我让电脑继续生产，不过我得离开这儿，去找毒藤女。
+Cave_B1_CH6_Cave_seq1_07	Cave_B1/Cave_seq1	神谕	Thank God. Her plants have reached the Gotham River.	谢天谢地。她的植物已经长到哥谭河了。
+Cave_B1_CH6_Cave_seq1_08	Cave_B1/Cave_seq1	神谕	Batman!	蝙蝠侠！
+Cave_B1_CH6_Cave_seq1_09	Cave_B1/Cave_seq1	神谕	Bruce! Are you all right?	布鲁斯！你没事吧？
+Cave_B1_CH6_Cave_seq1_10	Cave_B1/Cave_seq1	蝙蝠侠	I'm fine!	我没事！
+Cave_C1_CH6_BM_Oracle_Refocus_01	Cave_C1/BM_Oracle_Refocus	神谕	Batman, I've been running a simulation on the damage Ivy's plants will do if they reach Gotham.	蝙蝠侠，我模拟了一下，要是毒藤女的植物长到哥谭，会造成多大破坏。
+Cave_C1_CH6_BM_Oracle_Refocus_02	Cave_C1/BM_Oracle_Refocus	蝙蝠侠	They won't get that far. My antidote will stop them and Ivy.	它们到不了那儿。我的解药能阻止它们，也能阻止毒藤女。
+Cave_C1_CH6_BM_Oracle_Refocus_03	Cave_C1/BM_Oracle_Refocus	神谕	I hope you're right. I'm here if you need me.	但愿你说得对。你需要我就说一声。
+Cave_A1_CH6_BM_ORACLE_1_01	Cave_A1/BM_ORACLE_1	蝙蝠侠	Oracle, we've got another problem.	神谕，我们又有麻烦了。
+Cave_A1_CH6_BM_ORACLE_1_02	Cave_A1/BM_ORACLE_1	神谕	What now!? Two-Face? Riddler? Some kind of giant Joker robot?	又怎么了！？双面人？谜语人？还是什么巨型小丑机器人？
+Cave_A1_CH6_BM_ORACLE_1_03	Cave_A1/BM_ORACLE_1	蝙蝠侠	Unfortunately, nothing that simple. I'm at the Main Sewer Junction and it appears to be polluted with Titan. Why? What's he doing now?	可惜，没那么简单。我在下水道总汇，这里好像被泰坦污染了。为什么？他又在干什么？
+Cave_A1_CH6_BM_ORACLE_1_04	Cave_A1/BM_ORACLE_1	神谕	I'll look into it.	我来查查。
+Cave_A1_CH6_BM_ORACLE_2_01	Cave_A1/BM_ORACLE_2	蝙蝠侠	The Titan water seems to be corrosive, but it shouldn't trouble the suit. What have you found out?	这些含泰坦的水好像有腐蚀性，不过应该伤不了战衣。你查到什么了？
+Cave_A1_CH6_BM_ORACLE_2_02	Cave_A1/BM_ORACLE_2	神谕	I'm not sure you're ready for this.	我不知道你听了受不受得了。
+Cave_A1_CH6_BM_ORACLE_2_03	Cave_A1/BM_ORACLE_2	蝙蝠侠	No, but go ahead.	受不了也得听，说吧。
+Cave_A1_CH6_BM_ORACLE_2_04	Cave_A1/BM_ORACLE_2	神谕	Joker's pumping all the waste product from the Titan process into that chamber.	小丑在把制造泰坦的所有废料，全抽进那个大厅。
+Cave_A1_CH6_BM_ORACLE_2_05	Cave_A1/BM_ORACLE_2	神谕	It acts as a kind of natural storage tank. Once it's full, it releases the water into the Gotham River.	那儿就像个天然的储水池。一满，就会把水排进哥谭河。
+Cave_A1_CH6_BM_ORACLE_2_06	Cave_A1/BM_ORACLE_2	神谕	Normally it's safe, but...	平时是安全的，可是……
+Cave_A1_CH6_BM_ORACLE_2_07	Cave_A1/BM_ORACLE_2	蝙蝠侠	But this time it's full of Titan. How do I stop it?	可是这次里面全是泰坦。我要怎么阻止？
+Cave_A1_CH6_BM_ORACLE_2_08	Cave_A1/BM_ORACLE_2	神谕	I'm working on it.	我正在想办法。
+Cave_A1_CH6_BM_ORACLE_3_01	Cave_A1/BM_ORACLE_3	神谕	According to the plans I have on file, there are 3 control rooms. The first is directly above you.	根据我手头的图纸，一共有三间控制室。第一间就在你正上方。
+Cave_A1_CH6_BM_ORACLE_3_02	Cave_A1/BM_ORACLE_3	蝙蝠侠	I'll shut them all down.	我会把它们全关掉。
+Cave_A1_CH6_BM_ORACLE_3_03	Cave_A1/BM_ORACLE_3	神谕	What will happen if this Titan stuff reaches Gotham?	要是这些泰坦流到哥谭，会怎么样？
+Cave_A1_CH6_BM_ORACLE_3_04	Cave_A1/BM_ORACLE_3	蝙蝠侠	It won't reach Gotham!	流不到哥谭的！
+Cave_A1_CH6_J_TV_1_01	Cave_A1/J_TV_1	小丑	Get a move on! I'm not joking. I want it done now!	动作快点！我可不是开玩笑。马上给我弄好！
+Cave_A1_CH6_J_TV_2_01	Cave_A1/J_TV_2	小丑	Something funny? I take it you've done what I told you to do?	什么事这么好笑？看来我叫你办的事，你已经办好了？
+Cave_A1_CH6_J_TV_2_02	Cave_A1/J_TV_2	小丑	I hope so. 'Cause if you're lying to me, I'll have your eyes and fingers. You understand?	但愿如此。你要是敢骗我，我就要你的眼睛和手指头。明白吗？
+Cave_A1_CH6_Thug_01	Cave_A1/Thug	手下5	You heard him. You done yet?	你听见他说的了。你好了没有？
+Cave_A1_CH6_Thug_02	Cave_A1/Thug	手下3	Yeah. We're at full power. It's pumping out gallons of the stuff.	好了。功率全开。那玩意儿正一加仑一加仑地往外抽呢。
+Cave_A1_CH6_Thug_03	Cave_A1/Thug	手下4	What will it do?	会怎么样？
+Cave_A1_CH6_Thug_04	Cave_A1/Thug	手下5	Who cares?	管他呢。
+Cave_A1_CH6_Thug_05	Cave_A1/Thug	手下3	But my mom lives down by the docks.	可我妈就住在码头边上。
+Cave_A1_CH6_Thug_06	Cave_A1/Thug	手下4	I know!	我知道！
+Cave_A1_CH6_Thug_07	Cave_A1/Thug	手下5	Everyone knows.	谁都知道。
+Cave_A1_CH6_Thug_08	Cave_A1/Thug	手下3	Don't you talk about her. I'll kill you. You understand?	不许你说她。我杀了你。明白吗？
+Cave_A1_CH6_Thug_09	Cave_A1/Thug	手下5	He's just messin'! Joker says this stuff don't do nothin' bad.	他逗你玩呢！小丑说这东西没什么坏处。
+Cave_A1_CH6_Thug_10	Cave_A1/Thug	手下3	But you can't believe a word he says.	可他的话一个字都不能信。
+Cave_A1_CH6_Thug_11	Cave_A1/Thug	手下4	Have you seen what that Titan stuff does to people? Turns 'em into monsters.	你见过那个泰坦会把人弄成什么样吗？把人变成怪物。
+Cave_A1_CH6_Thug_12	Cave_A1/Thug	手下3	But my mom...	可我妈……
+Cave_A1_CH6_Thug_13	Cave_A1/Thug	手下4	It'll be an improvement.	那对她来说是整容了。
+Cave_A1_CH6_J_TV_3_01	Cave_A1/J_TV_3	小丑	Hellooooooooooooooo! Can you hear me?	喂——！你们听得见吗？
+Cave_A1_CH6_J_TV_3_02	Cave_A1/J_TV_3	小丑	For the love of... I suppose that's you in there, Bats.	我的老天……我猜里头的是你吧，蝙蝠仔。
+Cave_A1_CH6_J_TV_3_03	Cave_A1/J_TV_3	小丑	Well, enjoy it while you can. These caves will be your tomb.	好吧，趁现在好好享受吧。这些洞穴就是你的坟墓。
+Cave_C6_Ch6_v1_thug_01	Cave_C6/v1_thug	手下5	You heard him. Shoot to kill.	你们听见他说的了。见到就开枪打死。
+Cave_C6_Ch6_v1_thug_02	Cave_C6/v1_thug	手下4	I never do anything else.	我从来都是这么干的。
+Cave_C6_Ch6_v1_thug_03	Cave_C6/v1_thug	手下5	Ha. That's not what I heard.	哈。我听到的可不是这样。
+Cave_C6_Ch6_v1_thug_04	Cave_C6/v1_thug	手下4	What're you talking about? I'm the best shot in Gotham. Everyone knows that.	你说什么呢？我是哥谭最好的枪手。谁都知道。
+Cave_C6_Ch6_v1_thug_05	Cave_C6/v1_thug	手下5	Yeah, yeah. Whatever. I obviously didn't get the e-mail.	是是是。随你怎么说。显然没人通知我。
+Cave_C6_Ch6_v1_01	Cave_C6/v1	小丑	He's down there with you. Making you all look like fools.	他就在下面，跟你们在一起。把你们全当傻瓜耍。
+Cave_B3_CH6_thug_convers_01	Cave_B3/thug_convers	手下1	Then what?	然后呢？
+Cave_B3_CH6_thug_convers_02	Cave_B3/thug_convers	手下3	He held him upside down and beat the crap outta him. The guy was a mess.	他把那家伙倒吊起来，揍了个半死。打得没个人样。
+Cave_B3_CH6_thug_convers_03	Cave_B3/thug_convers	手下4	Did he pay up?	他还钱了吗？
+Cave_B3_CH6_thug_convers_04	Cave_B3/thug_convers	手下3	Nah. He spent it all at the track.	没有。他全输在赛马场上了。
+Cave_B3_CH6_thug_convers_05	Cave_B3/thug_convers	手下1	What, you let him get away with it?	什么，你就这么放过他了？
+Cave_B3_CH6_thug_convers_06	Cave_B3/thug_convers	手下3	Do I look like an idiot?	我像白痴吗？
+Cave_B3_CH6_thug_convers_07	Cave_B3/thug_convers	手下3	When I found out he had no cash, I cut out his kidneys, his liver, few other bits I don't know the name of, and sold 'em on the street.	我一发现他没钱，就把他的肾、他的肝，还有几样叫不出名字的零碎割下来，在街上卖了。
+Cave_B3_CH6_thug_convers_08	Cave_B3/thug_convers	手下3	Some rich guy is probably walking around with 'em in him as we speak.	这会儿，说不定哪个有钱人就带着它们到处走呢。
+Cave_B3_CH6_thug_convers_09	Cave_B3/thug_convers	手下1	And people... people just buy stuff like that?	那，有人……真有人买这种东西？
+Cave_B3_CH6_thug_convers_10	Cave_B3/thug_convers	手下3	There's always a buyer out there. Whatever you're selling.	总会有人买的。不管你卖什么。
+Cave_B3_CH6_thug_convers_11	Cave_B3/thug_convers	手下4	Nice story! Got any others or do we get back to looking after this place?	故事不错！还有别的吗，还是说，咱们该回去看场子了？
+Cave_B3_CH6_thug_convers_12	Cave_B3/thug_convers	手下3	Yeah, yeah. Whatever. He asked, I told him.	是是是。随便。他问，我就说了。
+Cave_A1_CH6_BM_Oracle_ObjComplete1_01	Cave_A1/BM_Oracle_ObjComplete1	蝙蝠侠	That's the first pump disabled.	第一台水泵关掉了。
+Cave_A1_CH6_BM_Oracle_ObjComplete1_02	Cave_A1/BM_Oracle_ObjComplete1	神谕	Great, only two more to find!	太好了，再找两台就行！
+Cave_B3_CH6_J_power_01	Cave_B3/J_power	小丑	He's making you look stupid. Which admittedly isn't that hard to do, but it is not why I put you down there.	他把你们耍得像傻瓜一样。老实说，这倒也不难，可我把你们派下去，不是为了这个。
+Cave_B3_CH6_J_power_02	Cave_B3/J_power	小丑	He's trying to shut down the power! Do not let him!	他想把电切断！不许让他得手！
+Cave_B3_CH6_J_power_03	Cave_B3/J_power	小丑	Is that clear? Do you want me to send Harley, oh, damn... she's locked up. Do you want me to come down there?	听清楚没有？你们要不要我派哈莉……哦，该死……她给关起来了。你们要不要我亲自下去？
+Cave_B3_CH6_BM_Oracle_ObjComplete2_01	Cave_B3/BM_Oracle_ObjComplete2	蝙蝠侠	Oracle, that's the second pump shut off.	神谕，第二台水泵关掉了。
+Cave_B3_CH6_BM_Oracle_ObjComplete2_02	Cave_B3/BM_Oracle_ObjComplete2	神谕	Just one more to go!	还剩最后一台！
+Cave_C6_Ch6_v2_01	Cave_C6/v2	小丑	You do not listen to me. I said stop him but you let him through. Try harder! Or I'll... I'll... I'll hurt you. Badly.	你们都不听我的话。我说拦住他，你们却放他过去。给我卖力点！不然我就……我就……我就让你们吃苦头。很大的苦头。
+Cave_B4_CH6_Oracle_BM_ObjComplete3_01	Cave_B4/Oracle_BM_ObjComplete3	蝙蝠侠	That's pump 3 disabled. I'm going to head back up to the surface and track down Ivy.	三号水泵关掉了。我要回地面去找毒藤女。
+Cave_B4_CH6_Oracle_BM_ObjComplete3_02	Cave_B4/Oracle_BM_ObjComplete3	神谕	Get in touch if you need anything.	你需要什么就联系我。
+Cave_B6_CH6_Thug_intro_01	Cave_B6/Thug_intro	手下3	What are we doing here?	我们来这儿干什么？
+Cave_B6_CH6_Thug_intro_02	Cave_B6/Thug_intro	手下5	Joker sent us to back up the other guys in the room.	小丑派我们来支援屋里的弟兄。
+Cave_B6_CH6_Thug_intro_03	Cave_B6/Thug_intro	手下3	Where are they? Shouldn't we have guns?	他们人呢？我们不是该有枪吗？
+Cave_B6_CH6_Thug_intro_04	Cave_B6/Thug_intro	手下5	I don't need a gun. My body is all I need. I'm a human weapon.	我用不着枪。有这副身子就够了。我就是人形武器。
+Cave_B6_CH6_Thug_intro_05	Cave_B6/Thug_intro	手下3	No. You're an idiot and we are going to die down here.	不对。你是个白痴，我们会死在这下面的。
+Cave_B6_CH6_Thug_body_01	Cave_B6/Thug_body	手下3	What the hell happened to these guys?	这些人到底是怎么了？
+Cave_B6_CH6_Thug_body_02	Cave_B6/Thug_body	手下5	Dammit. The Bat's here!	该死。那只蝙蝠来了！
+Cave_B6_CH6_Thug_body_03	Cave_B6/Thug_body	手下3	Remind me. Why don't we have guns?	再跟我说说。我们为什么没有枪？
+Cave_B6_CH6_Thug_body_04	Cave_B6/Thug_body	手下5	Joker said we didn't need them.	小丑说我们用不着。
+Cave_B6_CH6_Thug_body_05	Cave_B6/Thug_body	手下3	Funny. I hate that guy sometimes.	真好笑。有时候我真恨那家伙。
+Cave_C6_Ch6_v3a_01	Cave_C6/v3a	小丑	I know you're down there, Bats, ruining my plans. Well, stay where you are.	我知道你在下面，蝙蝠仔，坏我的好事。好了，待在那儿别动。
+Cave_C6_Ch6_v3a_02	Cave_C6/v3a	小丑	I'm sending down a token of my displeasure. Oh gosh, I hope it doesn't hurt you too badly.	我派了样东西下去，好让你知道我有多不高兴。哎呀，但愿不会把你伤得太重。
+Overworld_A1_CH6_BM_ORACLE_01	Overworld_A1/BM_ORACLE	蝙蝠侠	Ivy's getting stronger. I need to stop her now!	毒藤女越来越强了。我得马上阻止她！
+Overworld_A1_CH6_BM_ORACLE_02	Overworld_A1/BM_ORACLE	神谕	I think she's still in the Gardens where you left her, but she'll be in control of it now. You'll be walking into a trap.	我想她还在植物园，就是你上次离开她的地方，不过现在那儿归她管了。你这是自投罗网。
+Overworld_A1_CH6_BM_ORACLE_03	Overworld_A1/BM_ORACLE	蝙蝠侠	That's what she thinks.	那只是她的想法。
+Overworld_CH6_IVY_1_01	Overworld/IVY_1	毒藤女	What do you think you can do, Batman?	你以为你能做什么，蝙蝠侠？
+Overworld_CH6_IVY_1_02	Overworld/IVY_1	毒藤女	I am everywhere. My babies know your every move.	我无处不在。你的一举一动，我的宝贝们都知道。
+Overworld_CH6_IVY_1_03	Overworld/IVY_1	毒藤女	You and your kind are arrogant enough to think you can destroy us.	你和你的同类真够狂妄的，以为能毁灭我们。
+Overworld_CH6_IVY_1_04	Overworld/IVY_1	毒藤女	You will fail and we... we will become the most powerful force on the planet.	你们会失败，而我们……我们会成为这个星球上最强大的力量。
+Overworld_CH6_IVY_2_01	Overworld/IVY_2	毒藤女	You will pay, Batman. For hurting my babies.	你会付出代价的，蝙蝠侠。因为你伤害了我的宝贝们。
+Overworld_CH6_IVY_2_02	Overworld/IVY_2	小丑	Oh God... Does she ever stop going on about those plants of hers?	天哪……她就不能不提她那些植物吗？
+Overworld_CH6_IVY_2_03	Overworld/IVY_2	毒藤女	When I finish with Batman, I'll be coming after you, Joker!	等我收拾完蝙蝠侠，下一个就是你，小丑！
+Overworld_CH6_IVY_2_04	Overworld/IVY_2	小丑	Will you really. Well, that's gratitude, isn't it? Women! You give 'em presents, experimental chemicals and nice costumes and they still turn on you.	真的啊。瞧瞧，这就是感激，对吧？女人！给她们礼物，给她们实验药剂，给她们漂亮衣服，她们还是会翻脸。
+Overworld_CH6_IVY_2_05	Overworld/IVY_2	小丑	Well, good luck to you, toots. I've got an army, a city-sized dose of Titan and a bag of weed killer.	那就祝你好运啦，宝贝。我有一支军队、够整座城市用的泰坦，还有一袋除草剂。
+Overworld_CH6_IVY_2_06	Overworld/IVY_2	小丑	Come and find me when you're done with Bat-brain. It'll be fun. You can bring the wine, I'll make the salad.	收拾完蝙蝠脑袋，就来找我吧。一定很好玩。你带酒，我来拌沙拉。
+Cells_B3_CH6_LG_Clear_01	Cells_B3/LG_Clear	路易·格林	You did it! Good work, Batman.	你做到了！干得好，蝙蝠侠。
+Cells_B3_CH6_LG_Clear_02	Cells_B3/LG_Clear	路易·格林	You found the override switch I see.	看来你找到控制开关了。
+Cells_B3_CH6_LG_Clear_02-2	Cells_B3/LG_Clear	路易·格林	Thanks again, Batman.	再次谢谢你，蝙蝠侠。
+Cells_B3_CH6_LG_Return_01	Cells_B3/LG_Return	路易·格林	We can't get the ventilation system working, Batman. The room is still full of that maniac's gas.	通风系统我们修不好，蝙蝠侠。屋里还满是那个疯子的毒气。
+Cells_B3_CH6_LG_Return_01-2	Cells_B3/LG_Return	路易·格林	Where does he get that gas? I've never seen anything like it.	他那种毒气是从哪儿弄来的？我从来没见过这种东西。
+Cells_B3_CH6_MG3_Clear_01	Cells_B3/MG3_Clear	警卫	Thank God you're one of the good guys.	谢天谢地，你是好人这边的。
+Cells_B3_CH6_MG3_Return_01	Cells_B3/MG3_Return	警卫	I can't clear the gas. Nothing's working!	毒气我清不掉。什么都不管用！
+Cells_B3_CH6_MG3_Return_01-2	Cells_B3/MG3_Return	警卫	I don't know what else we can do.	我不知道还能怎么办了。
+Overworld_CH6_Ivy_Random_Taunts_01	Overworld/Ivy_Random_Taunts	毒藤女	You're just delaying the inevitable.	你只是在拖延注定要发生的事。
+Overworld_CH6_Ivy_Random_Taunts_02	Overworld/Ivy_Random_Taunts	毒藤女	This island belongs to me now.	这座岛现在是我的了。
+Overworld_CH6_Ivy_Random_Taunts_03	Overworld/Ivy_Random_Taunts	毒藤女	It's rude to keep a girl waiting, Batman.	让女士久等可不礼貌，蝙蝠侠。
+Cave_B1_CH6_Exit_Blocked_Plants_01	Cave_B1/Exit_Blocked_Plants	蝙蝠侠	This way is blocked by plants. I need to find another way out.	这条路被植物堵住了。我得另找一条路出去。

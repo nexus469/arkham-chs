@@ -1,0 +1,141 @@
+id	scene	speaker	en	zh
+FRONTEND/Objectives/ARTrainingCompleted	FRONTEND/Objectives		AR TRAINING	AR训练
+FRONTEND/Objectives/ARTrainingCompleted1	FRONTEND/Objectives		Complete 3 more AR training challenges to unlock Grapnel Boost upgrade	再完成3项AR训练挑战，即可解锁抓钩加速升级
+FRONTEND/Objectives/ARTrainingCompleted2	FRONTEND/Objectives		Complete 2 more AR training challenges to unlock Grapnel Boost upgrade	再完成2项AR训练挑战，即可解锁抓钩加速升级
+FRONTEND/Objectives/ARTrainingCompleted3	FRONTEND/Objectives		Complete 1 more AR training challenges to unlock Grapnel Boost upgrade	再完成1项AR训练挑战，即可解锁抓钩加速升级
+FRONTEND/Objectives/ARTrainingCompleted5	FRONTEND/Objectives		Advanced AR training 1 completed	高级AR训练1已完成
+FRONTEND/Objectives/ARTrainingCompleted6	FRONTEND/Objectives		Advanced AR training 2 completed	高级AR训练2已完成
+FRONTEND/Objectives/ARTrainingCompleted7	FRONTEND/Objectives		Advanced AR training 3 completed	高级AR训练3已完成
+FRONTEND/Objectives/ARTrainingCompleted8	FRONTEND/Objectives		Advanced AR training 4 completed	高级AR训练4已完成
+FRONTEND/Objectives/ARTrainingGrapnelDeployed	FRONTEND/Objectives		Grapnel Boost upgrade deployed to Arkham City	抓钩加速升级已投放到阿卡姆之城
+FRONTEND/Objectives/ARTrainingNewExercise	FRONTEND/Objectives		New AR training downloaded from Batcomputer	已从蝙蝠电脑下载新的AR训练
+FRONTEND/Objectives/ARTrainingOnline	FRONTEND/Objectives		BATCOMPUTER UPDATE	蝙蝠电脑更新
+FRONTEND/Objectives/ARTrainingOnlineDesc	FRONTEND/Objectives		AR training online	AR训练已上线
+FRONTEND/Objectives/CH0_Main_Climb	FRONTEND/Objectives		Climb to the top of the ACE Chemicals building to collect your equipment	爬到ACE化工厂大楼楼顶，领取你的装备
+FRONTEND/Objectives/CH0_Main_Escape	FRONTEND/Objectives		Escape custody	摆脱关押
+FRONTEND/Objectives/CH0_startclimb	FRONTEND/Objectives		Climb to higher ground to contact Alfred	爬到高处联系阿尔弗雷德
+FRONTEND/Objectives/CH1_Main_1_SaveCatwoman	FRONTEND/Objectives		Save Catwoman from Two-Face	从双面人手中救出猫女
+FRONTEND/Objectives/CH1_Sub_1_FindCourt	FRONTEND/Objectives		Locate and enter Two-Face's Courthouse	找到双面人的法院并进入
+FRONTEND/Objectives/CH2_Main_FindJoker	FRONTEND/Objectives		Interrogate Joker to uncover Protocol Ten	审问小丑，查明十号协议
+FRONTEND/Objectives/CH2_Sub_1_Crime1	FRONTEND/Objectives		Scan the crime scene for ballistic evidence	扫描犯罪现场，寻找弹道证据
+FRONTEND/Objectives/CH2_Sub_2_Trail1	FRONTEND/Objectives		Locate the source of the sniper shot	找到狙击手的开枪位置
+FRONTEND/Objectives/CH2_Sub_3_Crime2	FRONTEND/Objectives		Scan the sniper rifle for forensic evidence	扫描狙击步枪，寻找取证线索
+FRONTEND/Objectives/CH2_Sub_4_Trail2	FRONTEND/Objectives		Track down the source of the radio signal to locate Joker	追踪无线电信号的来源，找到小丑
+FRONTEND/Objectives/CH2_Sub_5_Steel	FRONTEND/Objectives		Access the Sionis Steel Mill through the main chimney	从主烟囱进入西昂尼斯钢铁厂
+FRONTEND/Objectives/CH2_Sub_6_Doc	FRONTEND/Objectives		Save the doctor from Joker's thugs	从小丑的混混手中救出医生
+FRONTEND/Objectives/CH2_Sub_7_Office	FRONTEND/Objectives		Break into Joker's office in the Loading Bay	闯入装卸区的小丑办公室
+FRONTEND/Objectives/CH2_Sub_8_Crane	FRONTEND/Objectives		Bypass Harley's crane override control	绕过哈莉对起重机的控制
+FRONTEND/Objectives/CH3_Main_0_Collect_Grapple_Boost	FRONTEND/Objectives		Collect the prototype Grapnel Boost	领取抓钩加速原型
+FRONTEND/Objectives/CH3_Main_1_LocateMr_Freeze	FRONTEND/Objectives		Locate Mister Freeze and recover the cure	找到急冻人，取回解药
+FRONTEND/Objectives/CH3_Main_2_Stop_Penguin	FRONTEND/Objectives		Confront Penguin in the Iceberg Lounge	在冰山俱乐部与企鹅人对决
+FRONTEND/Objectives/CH3_Main_Grundy	FRONTEND/Objectives		Defeat Solomon Grundy	击败所罗门·格兰迪
+FRONTEND/Objectives/CH3_Sub_1_Follow_trail_GCPD	FRONTEND/Objectives		Track Freeze's location by identifying the coldest point in Arkham City	找出阿卡姆之城最冷的地方，追踪急冻人的位置
+FRONTEND/Objectives/CH3b_Main_1_Rescue_Freeze	FRONTEND/Objectives		Rescue Mister Freeze from Penguin in the Museum	从企鹅人手中救出博物馆里的急冻人
+FRONTEND/Objectives/CH3b_Sub_2_Destroy_jammer_devices	FRONTEND/Objectives		Disable Penguin's Communications Disruptors	停用企鹅人的通讯干扰器
+FRONTEND/Objectives/CH3b_Sub_3_Destroy_Final_Jammer	FRONTEND/Objectives		Disable Penguin's Final Communications Disruptor underground	停用企鹅人在地下的最后一台通讯干扰器
+FRONTEND/Objectives/CH3b_Sub_5_Rescue_all_GCPD	FRONTEND/Objectives		Rescue remaining undercover GCPD officers in the Museum	救出博物馆里其余的GCPD卧底警官
+FRONTEND/Objectives/CH3b_Sub_7_Collect_FreezeSuit_Override	FRONTEND/Objectives		Collect the security override from Freeze's suit to disable the Freeze Gun	从急冻人的战甲上取得安全覆写芯片，使急冻枪失效
+FRONTEND/Objectives/CH4_Main_Obtain_the_blood_of_Ras_al_Ghul	FRONTEND/Objectives		Locate Rā's al Ghūl and retrieve a sample of his blood	找到拉斯·阿勒古尔，采集他的血样
+FRONTEND/Objectives/CH4_Sub_1_Collect_supplies	FRONTEND/Objectives		Collect supplies at the ????	前往????领取补给
+FRONTEND/Objectives/CH4_Sub_1_Ninja_Band	FRONTEND/Objectives		Scan assassin's bandages for evidence	扫描刺客的绷带，寻找证据
+FRONTEND/Objectives/CH4_Sub_1_Ninja_Chase	FRONTEND/Objectives		Catch assassin and plant tracking device	抓住刺客，装上追踪装置
+FRONTEND/Objectives/CH4_Sub_1_Ninja_Tracker	FRONTEND/Objectives		Follow assassin using tracker device to locate Rā's al Ghūl	用追踪装置跟踪刺客，找到拉斯·阿勒古尔
+FRONTEND/Objectives/CH4_Sub_1_Ninja_blood	FRONTEND/Objectives		Scan the assassin's blood to create a forensics trail to track her down	扫描刺客的血迹，建立取证踪迹，追踪她的去向
+FRONTEND/Objectives/CH4_Sub_2_Enter_Underworld	FRONTEND/Objectives		Enter the Gotham Underground	进入哥谭地下
+FRONTEND/Objectives/CH4_Sub_2_Ninja_blood	FRONTEND/Objectives		Track the assassin's blood trail to uncover the location of Rā's al Ghūl	沿着刺客的血迹，查出拉斯·阿勒古尔的位置
+FRONTEND/Objectives/CH4_Sub_3_Challenge_of_Demon	FRONTEND/Objectives		Complete the Challenges of the Demon	完成恶魔的考验
+FRONTEND/Objectives/CH4_Sub_4_Defeat_demons_head	FRONTEND/Objectives		Defeat the Demon's Head	击败恶魔之首
+FRONTEND/Objectives/CH4_Sub_5_Scan_Robot	FRONTEND/Objectives		Reconstruct video data from the Mechanical Guardian	用机械守卫还原影像数据
+FRONTEND/Objectives/CH4_Sub_6_Find_More_Robots	FRONTEND/Objectives		Locate more Mechanical Guardians to fully reconstruct the video data	找到更多机械守卫，完整还原影像数据
+FRONTEND/Objectives/CH4_Sub_7_Secret_Door	FRONTEND/Objectives		Locate the secret entrance using the video data	利用影像数据找到秘密入口
+FRONTEND/Objectives/CH5_Main_Freeze	FRONTEND/Objectives		Defeat Mister Freeze	击败急冻人
+FRONTEND/Objectives/CH5_Main_Manufacture_the_Cure	FRONTEND/Objectives		Manufacture the cure	制造解药
+FRONTEND/Objectives/CH5_Main_Rescue_Sharp	FRONTEND/Objectives		Interrogate Quincy Sharp for information on Hugo Strange	审问昆西·夏普，了解雨果·斯特兰奇的情况
+FRONTEND/Objectives/CH5_Sub_1_Return_to_GCPD	FRONTEND/Objectives		Return to the GCPD lab to deliver the blood of Rā's al Ghūl to Mister Freeze	返回GCPD实验室，把拉斯·阿勒古尔的血样交给急冻人
+FRONTEND/Objectives/CH6_Main_Get_Cure	FRONTEND/Objectives		Retrieve the cure from Joker	从小丑手中夺回解药
+FRONTEND/Objectives/CH6_Main_Rescue_VV	FRONTEND/Objectives		Rescue Vicki Vale from chopper crash site	前往直升机坠毁地点，救出维琪·维尔
+FRONTEND/Objectives/CH6_Sub_1_Infiltrate_Steel	FRONTEND/Objectives		Infiltrate the Steel Mill	潜入钢铁厂
+FRONTEND/Objectives/CH6_Sub_2_Get_to_Office	FRONTEND/Objectives		Locate Joker in the Steel Mill	在钢铁厂找到小丑
+FRONTEND/Objectives/CH7_Main_Stop_Airstrikes	FRONTEND/Objectives		Breach Wonder Tower observation deck to stop Protocol Ten	攻入奇迹塔观景台，阻止十号协议
+FRONTEND/Objectives/CH7_Sub_1_Primary_Tyger_Helicopter	FRONTEND/Objectives		Scan the TYGER helicopters to locate the Master Control Program	扫描TYGER直升机，找到主控程序
+FRONTEND/Objectives/CH7_Sub_2_Retrieve_Tyger_Security_Codes	FRONTEND/Objectives		Retrieve Master Control Program transmitter from Primary Helicopter	从主直升机上取得主控程序发射器
+FRONTEND/Objectives/CH7_Sub_3_Main_Entrance	FRONTEND/Objectives		Gain access to Wonder Tower	设法进入奇迹塔
+FRONTEND/Objectives/CH7_Sub_4_Access_Tower	FRONTEND/Objectives		Gain access to Wonder Tower	设法进入奇迹塔
+FRONTEND/Objectives/CH8_Main_1_Talia	FRONTEND/Objectives		Follow tracker to save Talia from Joker	跟随追踪器，从小丑手中救出塔利亚
+FRONTEND/Objectives/CH8_Main_2_Cure	FRONTEND/Objectives		Get cure from Joker	从小丑手中拿到解药
+FRONTEND/Objectives/CH8_Main_3_Stop_Joker	FRONTEND/Objectives		Get the cure from Joker and stop him from becoming immortal	从小丑手中拿到解药，阻止他获得永生
+FRONTEND/Objectives/CH8_Main_Clayface	FRONTEND/Objectives		Defeat Clayface	击败泥面人
+FRONTEND/Objectives/CH8_Sub_1_Track_Talia	FRONTEND/Objectives		Follow tracker to save Talia from Joker	跟随追踪器，从小丑手中救出塔利亚
+FRONTEND/Objectives/NewIncidentDetected	FRONTEND/Objectives		BATCOMPUTER UPDATE	蝙蝠电脑更新
+FRONTEND/Objectives/NewIncidentDetectedDesc	FRONTEND/Objectives		New side mission identified	发现新的支线任务
+FRONTEND/Objectives/VS_Main_1_Tune_In	FRONTEND/Objectives		Tune into Riddler	调到谜语人的频率
+FRONTEND/Objectives/VS_Main_2_Save_Hostage	FRONTEND/Objectives		Save the hostage from Riddler	从谜语人手中救出人质
+GFxUI/Objectives/NewObjective	GFxUI/Objectives		NEW OBJECTIVE	新目标
+GFxUI/Objectives/NewPrimaryObjective	GFxUI/Objectives		NEW PRIMARY OBJECTIVE	新的主要目标
+GFxUI/Objectives/ObjectiveComplete	GFxUI/Objectives		OBJECTIVE COMPLETE	目标完成
+GFxUI/Objectives/PrimaryObjectiveComplete	GFxUI/Objectives		PRIMARY OBJECTIVE COMPLETE	主要目标完成
+GFxUI/Synopsis/Caption00	GFxUI/Synopsis		"""""This is Vicki Vale reporting live from Arkham City; the controversial super-prison built right here in the heart of Gotham."""""	“我是维琪·维尔，正在阿卡姆之城为您现场报道。这座备受争议的超级监狱，就建在哥谭的市中心。”
+GFxUI/Synopsis/Caption01	GFxUI/Synopsis		"""""Wake up, Mr. Wayne. We have much to discuss."""""	“醒醒，韦恩先生。我们有很多事要谈。”
+GFxUI/Synopsis/Caption02	GFxUI/Synopsis		"""""By the end of tonight, Protocol Ten will make me a hero just like you... BATMAN! If you try to stop me, I guarantee everyone will know your secret."""""	“今晚一过，十号协议就会让我成为英雄，跟你一样……蝙蝠侠！你要是敢阻止我，我保证让所有人都知道你的秘密。”
+GFxUI/Synopsis/Caption03	GFxUI/Synopsis		"""""Goodbye, Mr. Wayne. I very much doubt we will meet again."""""	“再见，韦恩先生。我看我们很难再见面了。”
+GFxUI/Synopsis/Caption04	GFxUI/Synopsis		"""""Welcome to hell, Brucey-boy."""""	“欢迎来到地狱，小布鲁斯。”
+GFxUI/Synopsis/Caption05	GFxUI/Synopsis		"""""I think he's broken my bloody hand!"""""	“我这该死的手好像被他打断了！”
+GFxUI/Synopsis/Caption07	GFxUI/Synopsis		"""""Screw justice. Kill her and they'll all fear us."""""	“去他妈的正义。宰了她，他们就全都怕我们了。”
+GFxUI/Synopsis/Caption08	GFxUI/Synopsis		"""""I vote for a stay of execution."""""	“我赞成暂缓行刑。”
+GFxUI/Synopsis/Caption09	GFxUI/Synopsis		"""""It was Joker. You're not safe here. No one is."""""	“是小丑。你在这儿不安全。谁都不安全。”
+GFxUI/Synopsis/Caption10	GFxUI/Synopsis		"""""Alfred, I've got a lock on the signal used to remotely control the sniper rifle. Joker's behind this."""""	“阿尔弗雷德，我锁定了遥控那把狙击步枪的信号。背后是小丑。”
+GFxUI/Synopsis/Caption11	GFxUI/Synopsis		"""""The radio transmissions are coming from within the Steel Mill."""""	“无线电信号是从钢铁厂里发出来的。”
+GFxUI/Synopsis/Caption12	GFxUI/Synopsis		"""""You fell for the ol' fake Joker gag, Batman."""""	“假小丑这种老掉牙的把戏，你也上当，蝙蝠侠。”
+GFxUI/Synopsis/Caption13	GFxUI/Synopsis		"""""Look, we're running out of time, I need your help. I nearly had a cure; it was so close and then it was taken from me."""""	“听着，时间不多了，我需要你帮忙。解药我差点就到手了，就差那么一点点，结果被人抢走了。”
+GFxUI/Synopsis/Caption14	GFxUI/Synopsis		"""""Alfred, Joker's poisoned me. He may have poisoned Gotham too. Mister Freeze has the only cure."""""	“阿尔弗雷德，小丑给我下了毒。他可能也给哥谭下了毒。唯一的解药在急冻人手里。”
+GFxUI/Synopsis/Caption15	GFxUI/Synopsis		"""""The old GCPD building. Freeze must be using one of the old forensic labs. I've got to get in there."""""	“旧GCPD大楼。急冻人一定是在用那里的旧取证实验室。我得进去。”
+GFxUI/Synopsis/Caption150	GFxUI/Synopsis		"""""Harley Quinn's preparing for some kind of siege. What's she planning?"""""	“哈莉·奎茵好像在准备应付什么围攻。她在计划什么？”
+GFxUI/Synopsis/Caption151	GFxUI/Synopsis		"""""Her goons ambushed my guys and dragged 'em towards the Steel Mill. We can't get close."""""	“她的打手伏击了我的人，把他们拖去了钢铁厂。我们靠近不了。”
+GFxUI/Synopsis/Caption152	GFxUI/Synopsis		"""""I don't think so, Bat-brain. It's dead cop time."""""	“我看未必，蝙蝠脑袋。该让警察死啦。”
+GFxUI/Synopsis/Caption153	GFxUI/Synopsis		"""""You save the cops. I'll handle the bombs"""""	“你去救警察。炸弹我来处理。”
+GFxUI/Synopsis/Caption16	GFxUI/Synopsis		"""""There were... complications. Penguin has got his hands on Freeze."""""	“出了……点岔子。企鹅人抓走了急冻人。”
+GFxUI/Synopsis/Caption17	GFxUI/Synopsis		"""""Penguin's mine. You need to stay focused on that cure or innocent people will die."""""	“企鹅人交给我。你得专心弄解药，不然会有无辜的人送命。”
+GFxUI/Synopsis/Caption18	GFxUI/Synopsis		"""""Looks like you made him angry, Batman. Good luck with that."""""	“看来你把他惹火了，蝙蝠侠。祝你好运。”
+GFxUI/Synopsis/Caption19	GFxUI/Synopsis		"""""You will regret what you did, Mr. Cobblepot."""""	“你会为你做的事后悔的，科波特先生。”
+GFxUI/Synopsis/Caption20	GFxUI/Synopsis		"""""The cure is unstable. It requires an enzyme that has been bonded to human DNA. That will take decades: time it appears you do not have."""""	“解药不稳定。它需要一种已经与人类DNA结合的酶。那要花上几十年：看样子，你没有那么多时间。”
+GFxUI/Synopsis/Caption21	GFxUI/Synopsis		"""""What if I told you I know a man who has been exposed to the enzyme you need for centuries? His name is Rā's al Ghūl."""""	“要是我说，我认识一个人，几百年来一直在接触你需要的这种酶呢？他叫拉斯·阿勒古尔。”
+GFxUI/Synopsis/Caption22	GFxUI/Synopsis		"""""All I need is a sample of Rā's' blood. It is your only hope for a cure."""""	“我只需要拉斯的一份血样。这是你得到解药的唯一希望。”
+GFxUI/Synopsis/Caption23	GFxUI/Synopsis		"""""If Rā's al Ghūl is in Arkham City, I now have a trail right to him."""""	“如果拉斯·阿勒古尔就在阿卡姆之城，那我现在有线索能直接找到他了。”
+GFxUI/Synopsis/Caption24	GFxUI/Synopsis		"""""You didn't need to get yourself arrested to see me, Bruce."""""	“你用不着为了见我把自己弄进监狱，布鲁斯。”
+GFxUI/Synopsis/Caption25	GFxUI/Synopsis		"""""Are you prepared to take the Demon Trials? You must show you are willing to take a life to save the world."""""	“你准备好接受恶魔试炼了吗？你必须证明，为了拯救世界，你愿意取人性命。”
+GFxUI/Synopsis/Caption26	GFxUI/Synopsis		"""""These tests will prove if you are strong enough to lead my forces. To save this world from the evil that is destroying it."""""	“这些考验会证明，你是否强大到足以领导我的大军，把这个世界从毁灭它的邪恶手中拯救出来。”
+GFxUI/Synopsis/Caption27	GFxUI/Synopsis		"""""You did it. Now your final challenge awaits you through this door. I pray the spirits will be kind."""""	“你做到了。你最后的考验，就在这扇门后。愿神灵仁慈。”
+GFxUI/Synopsis/Caption28	GFxUI/Synopsis		"""""You have witnessed the secret of my Lazarus Pit. Good. Now, only one of us can leave this chamber alive."""""	“你见识了我拉撒路之池的秘密。很好。那么，你我只有一个能活着离开这间密室。”
+GFxUI/Synopsis/Caption29	GFxUI/Synopsis		"""""You should have killed me."""""	“你该杀了我的。”
+GFxUI/Synopsis/Caption30	GFxUI/Synopsis		"""""You lied to me. I thought you loved me, Bruce. I thought you were ready to join our crusade."""""	“你骗了我。我以为你是爱我的，布鲁斯。我以为你准备好加入我们的圣战了。”
+GFxUI/Synopsis/Caption31	GFxUI/Synopsis		"""""The Lazarus Pit has corrupted your mind. If your pit falls into the wrong hands, you will be powerless to stop centuries of destruction. Call off your crusade or I'll be back for you."""""	“拉撒路之池已经腐蚀了你的心智。万一你的池子落入坏人之手，接下来几百年的浩劫，你将无力阻止。停止你的圣战，否则我会回来找你。”
+GFxUI/Synopsis/Caption32	GFxUI/Synopsis		"""""Citizens of Arkham. As I speak, there is a new inmate entering my facility: Quincy Sharp, Mayor of Gotham and failed Warden of Old Arkham Asylum."""""	“阿卡姆的市民们。就在我说话的时候，一名新囚犯正在进入我的设施：昆西·夏普，哥谭市长，老阿卡姆疯人院那位失败的院长。”
+GFxUI/Synopsis/Caption33	GFxUI/Synopsis		"""""Strange came to me back at the Asylum. He had powerful friends who funded everything. All I had to do was set up Arkham City and put Strange in charge."""""	“当初在疯人院，斯特兰奇找上了我。他有些很有势力的朋友，一切都由他们出钱。我只要建起阿卡姆之城，让斯特兰奇负责就行。”
+GFxUI/Synopsis/Caption34	GFxUI/Synopsis		"""""The formula is complete. The bonding process appears to have been successful."""""	“配方完成了。结合过程看来很成功。”
+GFxUI/Synopsis/Caption35	GFxUI/Synopsis		"""""You will bring me Nora, or you will die!"""""	“你要么把诺拉给我带来，要么就死！”
+GFxUI/Synopsis/Caption37	GFxUI/Synopsis		"""""Harley Quinn took the cure."""""	“哈莉·奎茵拿走了解药。”
+GFxUI/Synopsis/Caption38	GFxUI/Synopsis		"""""Then what are you waiting for? Go and get the cure back. The clown must pay for what he has done to us."""""	“那你还等什么？去把解药拿回来。那个小丑这样对我们，必须付出代价。”
+GFxUI/Synopsis/Caption39	GFxUI/Synopsis		"""""If you wanted to be cured so badly, you only had to ask."""""	“你要是这么想治好，开口求我就是了。”
+GFxUI/Synopsis/Caption40	GFxUI/Synopsis		"""""Any last requests?"""""	“还有什么最后的要求吗？”
+GFxUI/Synopsis/Caption41	GFxUI/Synopsis		"""""Free Batman and we will give you the secret of immortality."""""	“放了蝙蝠侠，我们就把永生的秘密给你。”
+GFxUI/Synopsis/Caption42	GFxUI/Synopsis		"""""We offered you this chance, Batman. Now follow your heart."""""	“我们给过你这个机会，蝙蝠侠。现在，跟随你的心吧。”
+GFxUI/Synopsis/Caption43	GFxUI/Synopsis		"""""Protocol Ten has started. Strange is launching missile strikes on Arkham City from Wonder Tower."""""	“十号协议开始了。斯特兰奇正从奇迹塔向阿卡姆之城发射导弹。”
+GFxUI/Synopsis/Caption44	GFxUI/Synopsis		"""""Wonder Tower's locked down. No way in without the codes. One of the choppers will be carrying the master control program. I just need to find that chopper."""""	“奇迹塔封锁了。没有密码就进不去。主控程序就在其中一架直升机上。我只要找到那架直升机。”
+GFxUI/Synopsis/Caption45	GFxUI/Synopsis		"""""I've got the code. I'm heading to Wonder Tower to stop Protocol Ten."""""	“密码到手了。我正往奇迹塔去，阻止十号协议。”
+GFxUI/Synopsis/Caption46	GFxUI/Synopsis		"""""This is just the beginning. You cannot stop me, soon I will command forces beyond your comprehension."""""	“这只是个开始。你阻止不了我，很快我就会掌握你无法想象的力量。”
+GFxUI/Synopsis/Caption47	GFxUI/Synopsis		"""""Your part in this is over, Professor. Strange."""""	“你的戏份到此为止了，斯特兰奇教授。”
+GFxUI/Synopsis/Caption48	GFxUI/Synopsis		"""""GET OUT OF THERE!"""""	“快离开那儿！”
+GFxUI/Synopsis/Caption49	GFxUI/Synopsis		"""""Rā's al Ghūl was the power behind Hugo Strange. This whole place was part of his plan."""""	“拉斯·阿勒古尔就是雨果·斯特兰奇背后的力量。这整个地方，都是他计划的一部分。”
+GFxUI/Synopsis/Caption50	GFxUI/Synopsis		"""""So, listen, Batman. I'm putting on a little show for you. It's going to be a doozy. A real red carpet affair. You'd better hurry though, if you take too long, the leading lady may be found dead in her dressing room."""""	“听着，蝙蝠侠。我为你准备了一场小小的演出。精彩着呢。真正的红毯盛会。不过你最好快点，要是拖得太久，没准会有人发现，女主角死在化妆间里了。”
+GFxUI/Synopsis/Caption51	GFxUI/Synopsis		"""""Hurry up and take your seat, Batman."""""	“快来就座吧，蝙蝠侠。”
+GFxUI/Synopsis/Caption52	GFxUI/Synopsis		"""""Problem solved."""""	“问题解决了。”
+GFxUI/Synopsis/Caption53	GFxUI/Synopsis		"""""Harley Quinn stole the cure for him. I took it back."""""	“哈莉·奎茵替他偷走了解药。我又拿了回来。”
+GFxUI/Synopsis/Caption54	GFxUI/Synopsis		"""""Talia!"""""	“塔利亚！”
+GFxUI/Synopsis/Caption55	GFxUI/Synopsis		"""""For one night only, standing in for yours truly, and doing a damn fine job of it, if I do say so myself, ladies and gentlemen, I give you... Clayface!"""""	“仅此一晚，替鄙人登台，而且演得真他妈棒的这位，女士们先生们，他就是……泥面人！”
+GFxUI/Synopsis/Caption57	GFxUI/Synopsis		"""""Get out of my way, Bats! I've got a date with immortality."""""	“别挡道，蝙蝠仔！我跟永生有个约会。”
+GFxUI/Synopsis/Caption59	GFxUI/Synopsis		"""""I killed your girlfriend, poisoned Gotham and hell... It's not even breakfast. And we all know you'll save me."""""	“我杀了你女朋友，给哥谭下了毒，嘿……这会儿连早饭时间都没到呢。而且咱们都知道，你会救我的。”
+GFxUI/Synopsis/Caption60	GFxUI/Synopsis		"""""Every decision you've ever made ends with death and misery. People die. I stop you. You just break out and do it again."""""	“你做过的每一个决定，结局都是死亡和痛苦。有人死去。我阻止你。你又会越狱，再来一遍。”
+GFxUI/Synopsis/Caption61	GFxUI/Synopsis		"""""Think of it as a running gag..."""""	“就当是个讲不完的笑话嘛……”
+GFxUI/Synopsis/Caption63	GFxUI/Synopsis		"""""Do you want to know something funny? Even after everything you've done, I would have saved you."""""	“你想听件好笑的事吗？就算你干了这么多坏事，我本来还是会救你的。”
+GFxUI/Synopsis/Caption64	GFxUI/Synopsis		"""""That actually is...(coughs)...pretty funny..."""""	“这还真是……（咳嗽）……挺好笑的……”
+GFxUI/Synopsis/Caption66	GFxUI/Synopsis		"""""Batman? What the hell happened in there?"""""	“蝙蝠侠？里面到底出什么事了？”

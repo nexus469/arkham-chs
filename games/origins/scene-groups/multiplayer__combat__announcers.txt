@@ -1,0 +1,178 @@
+# 联机播报页的排法。bgng / tban 贝恩帮，jgng / tjkr 小丑帮，btm 蝙蝠侠，rbn 罗宾；alfred 是对英雄说的，bane、bird 对贝恩帮说，joker、harley 对小丑帮说
+key ^\w+?\.(.+?)(?:_[0-9a-f]{6,7}(?:_\w+)?|_\d)?$
+= 各张地图：开场和结束 | 阿尔弗雷德面向蝙蝠侠与罗宾，贝恩与伯德面向贝恩帮，小丑与哈莉面向小丑帮。同一事件各人说法不同，且各有数种，游戏随机播放一句。
+== 黑门监狱
+开场: script.blackgate_scrpt_mapint
+比分: score.blackgate_*
+蝙蝠侠与罗宾获胜: script.blackgate_scrpt_mapout_tbtm
+贝恩帮获胜: script.blackgate_scrpt_mapout_tban
+小丑帮获胜: script.blackgate_scrpt_mapout_tjkr
+== 化工厂
+开场: script.chemplant_scrpt_mapint
+比分: score.chemplant_*
+蝙蝠侠与罗宾获胜: script.chemplant_scrpt_mapout_tbtm
+贝恩帮获胜: script.chemplant_scrpt_mapout_tban
+小丑帮获胜: script.chemplant_scrpt_mapout_tjkr
+== 小丑的欢乐屋
+开场: script.funhouse_scrpt_mapint
+小丑的招呼: funhouse.funhouse_funhouse
+蝙蝠侠与罗宾获胜: script.funhouse_scrpt_mapout_tbtm
+贝恩帮获胜: script.funhouse_scrpt_mapout_tban
+小丑帮获胜: script.funhouse_scrpt_mapout_tjkr
+== 奇迹之城机器人工厂
+开场: script.robotfactory_scrpt_mapint
+蝙蝠侠与罗宾获胜: script.robotfactory_scrpt_mapout_tbtm
+贝恩帮获胜: script.robotfactory_scrpt_mapout_tban
+小丑帮获胜: script.robotfactory_scrpt_mapout_tjkr
+== 屋顶
+开场: script.rooftops_scrpt_mapint
+蝙蝠侠与罗宾获胜: script.rooftops_scrpt_mapout_tbtm
+贝恩帮获胜: script.rooftops_scrpt_mapout_tban
+小丑帮获胜: script.rooftops_scrpt_mapout_tjkr
+= 援军模式 | 两个帮派交战，蝙蝠侠与罗宾从中阻止。援军耗尽后倒下即出局，击倒英雄可获得援军。
+== 开局提醒
+任务说明: ch2recap.*
+== 队长
+晋升玩家为队长: ch2captain.ch2cap_ch2cap
+晋升他人为队长: ch2captain.ch2cap_ch2notcap
+阿尔弗雷德标出队长: ch2captain.ch2cap_ch2capchg
+玩家（队长）倒下: ch2capfail.* ch2.ch2_ch2capfail
+己方队长倒下: ch2capkill.* ch2.ch2_ch2capkill
+== 蝙蝠侠被击倒
+贝恩帮所为: ch2kill.ch2kill_ch2killhero_bgng_batman ch2kill.ch2kill_ch2killhero2_bgng_batman
+小丑帮所为: ch2kill.ch2kill_ch2killhero_jgng_batman ch2kill.ch2kill_ch2killhero2_jgng_batman
+== 罗宾被击倒
+贝恩帮所为: ch2kill.ch2kill_ch2killhero_bgng_robin ch2kill.ch2kill_ch2killhero2_bgng_robin
+小丑帮所为: ch2kill.ch2kill_ch2killhero_jgng_robin ch2kill.ch2kill_ch2killhero2_jgng_robin
+== 濒临失败时击倒英雄，扭转局势
+同伴击倒蝙蝠侠: ch2comeback.ch2comeback_ch2comeback_batman ch2.ch2_ch2comeback_batman
+同伴击倒罗宾: ch2comeback.ch2comeback_ch2comeback_robin ch2.ch2_ch2comeback_robin
+玩家击倒蝙蝠侠: ch2comeback.ch2comeback_ch2youcomeback_batman ch2.ch2_ch2youcomeback_batman
+玩家击倒罗宾: ch2comeback.ch2comeback_ch2youcomeback_robin ch2.ch2_ch2youcomeback_robin
+敌方击倒蝙蝠侠: ch2comeback.ch2comeback_ch2theycomeback_batman ch2.ch2_ch2theycomback_batman
+敌方击倒罗宾: ch2comeback.ch2comeback_ch2theycomeback_robin ch2.ch2_ch2theycomback_robin
+出局者回归（击倒蝙蝠侠）: ch2respawn.ch2respawn_ch2yourespawn_batman ch2.ch2_ch2yourespawn_batman
+出局者回归（击倒罗宾）: ch2respawn.ch2respawn_ch2yourespawn_robin ch2.ch2_ch2yourespawn_robin
+== 形势
+贝恩帮控制点领先: ch2score.ch2score_ch2maj_bgng
+小丑帮控制点领先: ch2score.ch2score_ch2maj_jgng
+贝恩帮濒临失败: ch2score.ch2score_ch20tix_bgng
+小丑帮濒临失败: ch2score.ch2score_ch20tix_jgng
+英雄即将获胜: ch2score.ch2score_ch2highfear
+提示英雄优先目标: score.score_balance_*
+玩家为最后一人: ch2misc.*
+催促击杀英雄: gethero.*
+击倒招式重复: ch2.ch2_ch2boring
+== 援军
+贝恩帮援军抵达: reinforce.reinforce_reinforce_bgng
+小丑帮援军抵达: reinforce.reinforce_reinforce_jgng
+贝恩帮援军即将耗尽: reinforce.reinforce_reinforcelow_bgng
+小丑帮援军即将耗尽: reinforce.reinforce_reinforcelow_jgng
+贝恩帮援军耗尽: reinforce.reinforce_reinforceout_bgng
+小丑帮援军耗尽: reinforce.reinforce_reinforceout_jgng
+== 恐惧
+被英雄震慑: intimidation.intimid_intimid
+恢复镇定: intimidation.intimid_notintimid
+= 贝恩与小丑亲自登场 | 双方头目均可由玩家扮演。率先开门的一方，其头目方可入场。
+== 开门
+头目见手下吃力，准备前来: villian.villian_villianletinloser
+头目命手下放行: villian.villian_villianletin
+催促开门: door.door_doornag
+来迟一步: door.door_doorfail
+头目正在赶来: villian.villian_villiannear ch2.ch2_villiannear
+贝恩抵达: villian.villian_villianspawn_bane ch2.ch2_villianspawn_bane
+小丑抵达: villian.villian_villianspawn_joker ch2.ch2_villianspawn_joker
+== 敌方头目击倒英雄
+蝙蝠侠: superkill.superkill_superkill_svvbatman
+罗宾: superkill.superkill_superkill_svvrobin
+== 敌方头目倒下
+蝙蝠侠所为: superkill.superkill_superkilled_svkbatman
+罗宾所为: superkill.superkill_superkilled_svkrobin
+混混所为: superkill.superkill_superkilled_svkthug
+= “猎人与猎物”模式 | 每人仅有一条生命，出局后不再复活。
+== 开局提醒
+任务说明: hhrecap.*
+== 控制点
+即将激活: hhcp.hhcp_hhcpag_*
+已激活: hhcp.hhcp_hhcpa_*
+贝恩帮占领: hhcp.hhcp_hhcap_bgng_*
+小丑帮占领: hhcp.hhcp_hhcap_jgng_*
+阿尔弗雷德：扰频器: hhscrambler.*
+== 混混倒下
+蝙蝠侠击倒贝恩混混: hhkillthug.hhkillthug_hhbmkillthug_bgng_*
+蝙蝠侠击倒小丑混混: hhkillthug.hhkillthug_hhbmkillthug_jgng_*
+贝恩混混被小丑帮击杀: hhkillthug.hhkillthug_hhkillthug_bgng_*
+小丑混混被贝恩帮击杀: hhkillthug.hhkillthug_hhkillthug_jgng_*
+敌方剩余三人: hhthugsleft.hhthugsleft_hhthugsleft_thl3
+敌方剩余两人: hhthugsleft.hhthugsleft_hhthugsleft_thl2
+敌方剩余一人: hhthugsleft.hhthugsleft_hhthugsleft_thl1
+己方仅剩一人: hhthugsleft.hhthugsleft_hhlastthug
+== 蝙蝠侠倒下
+贝恩帮所为: hhkillbm.hhkillbm_hhkillbm_bgng
+小丑帮所为: hhkillbm.hhkillbm_hhkillbm_jgng
+== 结束
+蝙蝠侠获胜: hhoutro.hhoutro_hhoutrobmwin
+贝恩帮获胜，剩余一人: hhoutro.hhoutro_hhoutrothugwin_bgng_thl1
+贝恩帮获胜，剩余两人: hhoutro.hhoutro_hhoutrothugwin_bgng_thl2
+贝恩帮获胜，剩余三人: hhoutro.hhoutro_hhoutrothugwin_bgng_thl3
+小丑帮获胜，剩余一人: hhoutro.hhoutro_hhoutrothugwin_jgng_thl1
+小丑帮获胜，剩余两人: hhoutro.hhoutro_hhoutrothugwin_jgng_thl2
+小丑帮获胜，剩余三人: hhoutro.hhoutro_hhoutrothugwin_jgng_thl3
+= 控制点、时间与补给 | 按事件播报，内容大多相同，仅说话人不同。
+== 控制点被占领
+1号：贝恩帮: controlpoint.cp_ccape_pt1_tban
+1号：小丑帮: controlpoint.cp_ccape_pt1_tjkr
+1号：英雄: controlpoint.cp_ccape_pt1_tbtm
+2号：贝恩帮: controlpoint.cp_ccape_pt2_tban
+2号：小丑帮: controlpoint.cp_ccape_pt2_tjkr
+2号：英雄: controlpoint.cp_ccape_pt2_tbtm
+3号：贝恩帮: controlpoint.cp_ccape_pt3_tban
+3号：小丑帮: controlpoint.cp_ccape_pt3_tjkr
+3号：英雄: controlpoint.cp_ccape_pt3_tbtm
+恢复中立: controlpoint.cp_capn
+== 剩余时间
+5分钟: time.time_timeleft_tl300
+3分钟: time.time_timeleft_tl180
+2分钟: time.time_timeleft_tl120
+60秒: time.time_timeleft_tl60
+30秒: time.time_timeleft_tl30
+20秒: time.time_timeleft_tl20
+10秒: time.time_timeleft_tl10
+5秒: time.time_timeleft_tl5
+== 手榴弹补给
+已送达: grenades.*
+== 解锁装备
+取得新装备: unlock.*
+= 扮演贝恩或小丑时的台词 | 玩家扮演头目时，该角色的台词。
+== 占领控制点
+正在占领: capturing.*
+已占领: captured.*
+== 发现目标
+蝙蝠侠: spot.spot_spot_btm
+罗宾: spot.spot_spot_rbn
+敌方混混: spot.spot_spot_btg spot.spot_spot_jtg
+可疑的动静: suspicious.*
+可疑的东西: suspiciousitem.*
+== 解除对方的装置
+蝙蝠侠: neutralizeitem.neutitem_neutheroitem_batman
+罗宾: neutralizeitem.neutitem_neutheroitem_robin
+敌方头目: neutralizeitem.neutitem_neutvillainitem_*
+未注明身份: neutralizeitem.neutitem_neutitem
+== 击倒敌人
+贝恩冲撞: finishmove.finishmove_barge
+处决: finishmove.finishmove_finishmove
+击杀蝙蝠侠: killed.killed_killed_btm
+击杀罗宾: killed.killed_killed_rbn
+击杀敌方混混: killed.killed_killed_btg killed.killed_killed_jtg
+误伤同伴后道歉: sorry.*
+== 发现别人倒下
+手下击杀蝙蝠侠: witness.witness_witnesskill_btm
+手下击杀罗宾: witness.witness_witnesskill_rbn
+蝙蝠侠击倒己方成员: witness.witness_witnesskillus_btm
+罗宾击倒己方成员: witness.witness_witnesskillus_rbn
+蝙蝠侠击倒敌方成员: witness.witness_witnesskillthem_btm*
+罗宾击倒敌方成员: witness.witness_witnesskillthem_rbn*
+= 帮派视频 | 加入帮派及升级时所播视频中的台词。
+== 帮派视频
+加入帮派: video.video_videojoingang
+帮派晋升: video.video_videogangprogress

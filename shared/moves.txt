@@ -1,0 +1,145 @@
+# 资料 › 招式与升级：同一招在各作里的说明。build.py 的 moves() 读它，各作的名字和说明按英文名自动取。
+# ## 页名 | 大类 | 一句说明
+# = 小组名
+# [锚点] 英文名（去掉标点、全小写）；同一招在几作里英文名不同的，用逗号并在一起，中文名取第一个有的
+# 装备的升级在 gear.txt 那边，这里不收；! 开头的是故意不收的，后面写原因。没排到又没写 ! 的，生成时会报
+## combat | 格斗招式 | 近身战斗用到的招式与强化。装备的速射用法和装备类特殊技见“武器装备”。
+= 基本招式
+[strike] strike, strike combo
+[critical-strikes] critical strikes, critical combo strikes
+[counter] counter
+[projectile-counter] projectile counter
+[critical-counter] critical counter
+[throw-counter] throw counter
+[cape-stun] cape stun, stun attack
+[ultra-stun] ultra stun
+[super-stun] super stun
+[charged-super-stun] charged super stun
+[beatdown] beatdown
+[evade] evade
+[redirect] redirect
+[redirect-attack] redirect attack
+[push-strike] push strike
+[aerial-attack] aerial attack
+[aerial-juggle] aerial juggle
+[ground-takedown] ground takedown
+[combat-pick-up] combat pick up
+[slide-kick] slide kick
+[pocket-sand] pocket sand
+[batclaw-slam] batclaw slam
+= 对付持械敌人
+[blade-dodge] blade dodge
+[blade-dodge-takedown] blade dodge takedown
+[shield-counter] shield counter
+[stun-stick-counter] stun stick counter
+[weapon-steal] weapon steal
+[weapon-steal-2] weapon steal mk ii
+= 特殊技
+[special-takedown] special combo takedown
+[special-throw] special combo throw
+[special-multiple-takedown] special combo multiple takedown
+[special-bat-swarm] special combo bat swarm
+[special-disarm] special combo disarm and destroy
+[special-batclaw] special combo batclaw
+[special-whiplash] special combo whiplash
+[special-whip-trip] special combo whip trip
+[special-boost] special combo boost
+[double-special] double special combo move
+= 自由流
+[freeflow-focus] freeflow focus, free flow focus
+[freeflow-focus-2] freeflow focus mk ii
+[freeflow-gadgets] freeflow power gadgets, free flow power gadgets
+[combat-grading] combat grading
+## stealth | 潜行击倒 | 在敌人察觉之前将其制服的招式，以及隐藏行踪的能力。
+= 贴近敌人
+[silent-takedown] silent takedown
+[quick-silent-takedown] quick silent takedown
+[knockout-smash] knockout smash
+[double-takedown] double takedown
+[corner-cover] corner cover
+[corner-takedown] corner cover takedown
+[interrogation] interrogation
+= 从高处与边缘
+[vantage-point] vantage point
+[inverted-takedown] inverted takedown
+[drop-down-takedown] drop down takedown
+[swing-down-takedown] swing down takedown
+[hanging-ledge-takedown] hanging ledge takedown
+[ledge-takedown] ledge takedown
+[ledge-attack] ledge attack
+[ceiling-takedown] ceiling takedown
+= 借助环境
+[grate-takedown] grate takedown, floor grate takedown
+[grate-attack] grate attack
+[wall-grate-takedown] wall grate takedown
+[vent-takedown] vent takedown
+[window-takedown] window takedown
+[wooden-wall-takedown] wooden wall takedown
+[environment-takedown] environment takedown
+= 恐惧多重击倒
+[fear-takedown] fear multi takedown
+[fear-takedown-4] fear multi takedown x 4
+[fear-takedown-5] fear multi takedown x 5
+= 隐藏行踪
+[crouch] crouch, movement stealth
+[silent-stalker] silent stalker
+[return-to-shadow] return to shadow
+[heat-signature] heat signature conceal, heat signature concealment system
+[predator-grading] predator grading
+## movement | 移动与侦查 | 在城市中移动、从空中发动攻击，以及侦查环境的能力。抓钩与披风见“武器装备”。
+= 移动
+[movement] movement, traversal
+[run] run
+[slide] slide
+[grapnel-targeting] grapnel targeting
+[climb] climb
+[ceiling-climb] ceiling climb
+= 从空中进攻
+[dive-bomb] dive bomb
+[glide-kick] glide kick
+[glide-boost-attack] glide boost attack
+[drop-attack] drop attack
+[shockwave-attack] shockwave attack, shock wave attack
+[pounce] pounce
+[gliding-batclaw] gadgets while gliding batclaw
+[gliding-four] gadgets while gliding four gadgets
+[gliding-five] gadgets while gliding five gadgets
+= 侦查
+[detective-mode] detective mode, detective vision
+[environment-analysis] environment analysis
+[scan-analysis] scan analysis
+## armor-and-batmobile | 护甲与蝙蝠车 | 蝙蝠战衣各级护甲，以及蝙蝠车的驾驶操作与车身升级。蝙蝠车的武器见“武器装备”。
+= 防弹护甲
+[ballistic-1] ballistic armor v1 0, ballistic armor level 1, ballistic armor 1
+[ballistic-2] ballistic armor v2 0, ballistic armor level 2, ballistic armor 2
+[ballistic-3] ballistic armor v3 0, ballistic armor level 3, ballistic armor 3
+[ballistic-4] ballistic armor v4 0, ballistic armor level 4, ballistic armor 4
+= 近战护甲
+[melee-1] combat armor v1 0, melee armor level 1, melee armor 1
+[melee-2] combat armor v2 0, melee armor level 2, melee armor 2
+[melee-3] combat armor v3 0, melee armor level 3, melee armor 3
+[melee-4] combat armor v4 0, melee armor level 4, melee armor 4
+= 蝙蝠车驾驶
+[enter-batmobile] enter batmobile
+[summon-eject] summon and eject
+[pursuit-mode] pursuit mode
+[battle-mode] battle mode
+[aim] aim
+[strafe] strafe
+[brake] brake
+= 蝙蝠车升级
+[vehicle-armor-1] armor level 1
+[vehicle-armor-2] armor level 2
+[vehicle-armor-3] armor level 3
+[vehicle-armor-4] armor level 4
+[drag-plates] drag plates
+[energy-absorption] energy absorption efficiency
+[airborne-redirect] airborne redirect
+[assisted-takedown] batmobile assisted takedown
+[assisted-takedown-boost] batmobile assisted takedown boost
+! combat, batmobile, predator | 《阿卡姆骑士》招式列表的分类标题，不是招式
+! look zoom trigger special camera | 《阿卡姆起源》的镜头操作，不是招式
+! remote control batarang, sonic shock batarang, disruptor mine detonator | 武器装备里已有同一件，这几条是游戏文件里的另一份说明
+! grapnel, line launcher, line launcher tightrope | 《阿卡姆起源》的抓钩枪在武器装备里；绳索发射器是《阿卡姆之城》留下的，《阿卡姆起源》没有这件
+! four batarangs | 《阿卡姆疯人院》文件里有、升级菜单里没有对应的一级，只在词条页保留
+! smoke duration | 烟雾弹的升级，已收进武器装备

@@ -1,0 +1,98 @@
+id	scene	speaker	en	zh
+CH3_BM_WAKES_INTRO_02	SEQUENCE/CH3_BM_Wakes_Intro	蝙蝠侠	I'm listening.	说吧。
+CH3_BM_WAKES_INTRO_03	SEQUENCE/CH3_BM_Wakes_Intro	小丑	Is someone feeling a little down?	有人心情不好呀？
+CH3_BM_WAKES_INTRO_04	SEQUENCE/CH3_BM_Wakes_Intro	蝙蝠侠	What do you want?	你想怎么样？
+CH3_BM_WAKES_INTRO_05	SEQUENCE/CH3_BM_Wakes_Intro	小丑	Oh, Bats, cheer up. It won't kill you. Oops.	哎，蝙蝠仔，开心点嘛。又死不了人。哎哟，说错了。
+CH3_BM_WAKES_INTRO_06	SEQUENCE/CH3_BM_Wakes_Intro	蝙蝠侠	Where is the cure? Who has it?	解药在哪儿？在谁手上？
+CH3_BM_WAKES_INTRO_07	SEQUENCE/CH3_BM_Wakes_Intro	小丑	I had our cold-hearted friend Mister Freeze making it. But he's gone dark on me.	我叫咱们那位冷血的朋友急冻人在做。可他突然没了音信。
+CH3_BM_WAKES_INTRO_08	SEQUENCE/CH3_BM_Wakes_Intro	蝙蝠侠	I'll find him.	我会找到他的。
+CH3_BM_WAKES_INTRO_09	SEQUENCE/CH3_BM_Wakes_Intro	小丑	I bet you--	我敢打赌你——
+CH3_post_seq_BM_ALF_01	STEEL_C3/CH3_post_seq_BM_ALF	阿尔弗雷德	Very good, sir. Shall I arrange another press conference?	好的，先生。要不要我再安排一场新闻发布会？
+CH3_post_seq_BM_ALF_02	STEEL_C3/CH3_post_seq_BM_ALF	蝙蝠侠	I think I've had enough of press conferences.	新闻发布会，我看我是开够了。
+CH3_post_seq_BM_ALF_03	STEEL_C3/CH3_post_seq_BM_ALF	阿尔弗雷德	I'm not surprised. That loathsome Mayor has branded you--well, Bruce Wayne--a terrorist.	我并不意外。那个可恶的市长已经把您，呃，把布鲁斯·韦恩，定性为恐怖分子了。
+CH3_post_seq_BM_ALF_04	STEEL_C3/CH3_post_seq_BM_ALF	蝙蝠侠	He needs to explain why his new prison is full of weapons.	他得解释一下，他的新监狱里为什么到处是武器。
+CH3_post_seq_BM_ALF_05	STEEL_C3/CH3_post_seq_BM_ALF	蝙蝠侠	I'm going to investigate further. I'll be in touch.	我要继续调查。回头联系。
+CH3_Thug_bighead_02	STEEL_C3/CH3_Thug_bighead	囚犯2	"And then she said, ""there's no way I'm putting all that in my mouth!"""	然后她说：“我可不会把那么多全塞进嘴里！”
+CH3_Thug_bighead_03	STEEL_C3/CH3_Thug_bighead	囚犯8	Man, that's funny. What happened next?	天哪，太好笑了。后来呢？
+CH3_Thug_bighead_04	STEEL_C3/CH3_Thug_bighead	囚犯2	Not much. She choked to death.	也没什么。她噎死了。
+CH3_Thug_bighead_05	STEEL_C3/CH3_Thug_bighead	囚犯8	Man, you must have really hated your mother.	天哪，你肯定恨透了你妈。
+CH3_Thug_bighead_06	STEEL_C3/CH3_Thug_bighead	囚犯2	Like you wouldn't believe.	恨到你都不敢信。
+CH3_Thug_bighead_07	STEEL_C3/CH3_Thug_bighead	囚犯8	And she ate it all?	她全吃下去了？
+CH3_Thug_bighead_08	STEEL_C3/CH3_Thug_bighead	囚犯2	Didn't give her much choice.	没给她什么选择的余地。
+CH3_Thug_bighead_09	STEEL_C3/CH3_Thug_bighead	囚犯8	Killing your own mother with a poison birthday cake. Jeez... and I thought Joker was bad.	用有毒的生日蛋糕杀了自己亲妈。老天……我还以为小丑就够坏的了。
+CH3_Thug_Elev_JL_01	STEEL_C3/CH3_Thug_Elev_JL	囚犯2	Did you see that guy with Harley earlier?	你看见刚才跟哈莉在一起的那个家伙没有？
+CH3_Thug_Elev_JL_02	STEEL_C3/CH3_Thug_Elev_JL	囚犯3	Who? Oh, you mean Abramovici. Yeah, he's one mean son of a bitch.	谁？哦，你说阿布拉莫维奇啊。对，那混蛋可狠着呢。
+CH3_Thug_Elev_JL_03	STEEL_C3/CH3_Thug_Elev_JL	囚犯2	That guy is freakin' huge. What does he eat? People?	那家伙真他妈壮。他吃什么长大的？人肉？
+CH3_Thug_Elev_JL_04	STEEL_C3/CH3_Thug_Elev_JL	囚犯3	Who knows? I don't know if this is true, but I heard that the Joker had him sent over from some Russian freak show.	谁知道？也不知道是不是真的，我听说小丑是从俄罗斯哪个怪胎马戏团把他弄来的。
+CH3_Thug_Elev_JL_05	STEEL_C3/CH3_Thug_Elev_JL	囚犯2	Really?	真的？
+CH3_Thug_Elev_JL_06	STEEL_C3/CH3_Thug_Elev_JL	囚犯3	Yeah, but that's not the weird part. I heard he was like a Siamese twin, y'know, conjoined, stuck together. They had a big fight and well, I guess they split up.	真的，不过这还不算怪。我听说他以前像连体人，你懂的，就是连在一块儿，粘着的那种。后来他俩大吵了一架，大概就这么分家了。
+CH3_Thug_Elev_JL_07	STEEL_C3/CH3_Thug_Elev_JL	囚犯2	You're kidding? That's sick, man.	你开玩笑吧？真够变态的，伙计。
+CH3_Thug_Elev_JL_08	STEEL_C3/CH3_Thug_Elev_JL	囚犯3	All I know is that they still hate each other. I even heard that the other one went to work for Cobblepot, but, that's crazy, right?	我只知道他们现在还互相恨着。我还听说，另一个跑去给科波特干活了，不过这也太离谱了，对吧？
+CH3_Thug_Elev_JL_09	STEEL_C3/CH3_Thug_Elev_JL	囚犯2	In this place, who knows?!	在这种地方，谁知道呢？！
+CH3_Thug_Elevator_Power_01	STEEL_C3/CH3_Thug_Elevator_Power	囚犯2	We're moving! Thank God.	咱们动了！谢天谢地。
+CH3_Thug_Elevator_Power_02	STEEL_C3/CH3_Thug_Elevator_Power	囚犯3	Why ain't the power back on?	怎么电还没恢复？
+CH3_Thug_Elevator_Power_03	STEEL_C3/CH3_Thug_Elevator_Power	囚犯2	Who cares? We're movin'.	管它呢？反正动了。
+CH3_road_explosion_01	RADIO_SCAN/CH3_road_explosion	TYGER直升机	We have visual on the explosion. Thermal scans show multiple detonation points. Over.	已目视确认爆炸。热成像显示有多个起爆点。完毕。
+CH3_road_explosion_02	RADIO_SCAN/CH3_road_explosion	TYGER指挥中心	Roger that AT3.	收到，AT3。
+CH3_road_explosion_03	RADIO_SCAN/CH3_road_explosion	雨果·斯特兰奇	It appears that Mr. Cobblepot has made his move. Leave them to it. It will be interesting to witness how things progress as we approach Protocol Ten.	看来科波特先生动手了。由他们去。十号协议临近，看看事情会如何发展，倒也有趣。
+CH3_road_explosion_04	RADIO_SCAN/CH3_road_explosion	TYGER指挥中心	Affirmative. AT3, continue your patrol. Out.	收到。AT3，继续巡逻。通话结束。
+GCPD_A1_01_01	INTERROGATION/GCPD_A1_01	蝙蝠侠	Where's Freeze?	急冻人在哪儿？
+GCPD_A1_01_06	INTERROGATION/GCPD_A1_01	囚犯7	He's in the museum! Penguin's got him!	他在博物馆！在企鹅人手里！
+GCPD_A1_01_07	INTERROGATION/GCPD_A1_01	企鹅人	I'll have to cut that tongue out of your head, boy. I don't like people tellin' tales on me.	我得把你那根舌头割下来，小子。我可不喜欢别人告我的状。
+GCPD_A1_01_08	INTERROGATION/GCPD_A1_01	囚犯7	No! I'm sorry, Mr. Cobblepot. He made me tell him.	不！对不起，科波特先生。是他逼我说的。
+CH3_Thug_intro_radio_CH3_Thug_intro_01	GCPD/CH3_Thug_intro_radio	囚犯8	The Joker's crew are still outside, Mr. Cobblepot.	小丑的人还在外面，科波特先生。
+CH3_Thug_intro_radio_CH3_Thug_intro_02	GCPD/CH3_Thug_intro_radio	企鹅人	Good. Make sure it stays that way.	很好。别放他们进来。
+CH3_Thug_intro_radio_CH3_Thug_intro_03	GCPD/CH3_Thug_intro_radio	囚犯8	No problem.	没问题。
+CH3_Thug_intro_04	GCPD/CH3_Thug_intro	囚犯8	Listen up. The boss wants this place held tight. No one in or out. You see one of Joker's crew, waste 'em.	听好了。老大要咱们把这地方守严实。谁也不许进出。看见小丑的人，就把他们干掉。
+CH3_Thug_intro_06	GCPD/CH3_Thug_intro	囚犯5	What about Batman?	那蝙蝠侠呢？
+CH3_Thug_intro_07	GCPD/CH3_Thug_intro	囚犯8	Kill him too.	把他也杀了。
+CH3_Thug_intro_08	GCPD/CH3_Thug_intro	囚犯5	Just like that?	就这么简单？
+CH3_Thug_intro_09	GCPD/CH3_Thug_intro	囚犯8	Just like that!	就这么简单！
+GCPD.CH3_Penguin_Radio/CH3_Penguin_Radio_01	GCPD/CH3_Penguin_Radio	企鹅人混混	We can't find it. It's not here!	我们找不到。不在这儿！
+GCPD.CH3_Penguin_Radio/CH3_Penguin_Radio_02	GCPD/CH3_Penguin_Radio	企鹅人	Let's get this straight. Are you telling me that you are all so incompetent that you need me to come down there and help you search a room?	咱们把话说清楚。你是在告诉我，你们全都没用到这种地步，要我亲自下去帮你们搜一个房间？
+GCPD.CH3_Penguin_Radio/CH3_Penguin_Radio_03	GCPD/CH3_Penguin_Radio	企鹅人混混	Errr, no. I mean...	呃，不是。我是说……
+GCPD.CH3_Penguin_Radio/CH3_Penguin_Radio_04	GCPD/CH3_Penguin_Radio	企鹅人	Well, it sounds like that's what you're saying.	可我听着，你就是这个意思。
+GCPD.CH3_Penguin_Radio/CH3_Penguin_Radio_05	GCPD/CH3_Penguin_Radio	企鹅人混混	Please, Mr. Cobblepot. I didn't mean it. We'll find it.	求您了，科波特先生。我不是那个意思。我们会找到的。
+GCPD.CH3_Penguin_Radio/CH3_Penguin_Radio_08	GCPD/CH3_Penguin_Radio	企鹅人	Good. Oh yeah, one last thing. I hear Batman's coming your way. Good luck.	很好。哦对了，最后一件事。我听说蝙蝠侠正往你们那儿去。祝你们好运。
+Radio_intro_01	GCPD/Radio_intro	企鹅人	Can you hear me? What's going on? Oh, for the love of...	你们听得见吗？怎么回事？哦，真是见了……
+Radio_intro_02	GCPD/Radio_intro	企鹅人	If any of you idiots at the GCPD are still capable of breathing, switch to channel Puffin-Zero.	你们GCPD那边的蠢货，谁要是还有口气，就切到海雀零号频道。
+Radio_intro_03	GCPD/Radio_intro	企鹅人	Do you understand? Puffin-Zero. Now!	你们听懂了吗？海雀零号。快！
+CH3_thug_P_Lock_01	GCPD/CH3_thug_P_Lock	囚犯8	He's here, Mr. Cobblepot. Batman's here!	他来了，科波特先生。蝙蝠侠来了！
+CH3_thug_P_Lock_03	GCPD/CH3_thug_P_Lock	企鹅人	Keep him busy. I've shut down all access to the GCPD. He's not going anywhere!	拖住他。我已经切断了GCPD的所有出入口。他哪儿也去不了！
+CH3_PENG_post_int_INTERROGATION_GCPD_A1_01_09	GCPD/CH3_PENG_post_int	企鹅人	You can 'ave him, Batman. I'm safe and sound here in my Museum. Try and get me if you like. I've got plenty of surprises ready for you if you do, starting right now.	他归你了，蝙蝠侠。我在我的博物馆里舒舒服服的。你有本事就来抓我啊。你要是敢来，我给你准备了好多惊喜，现在就开始。
+Boss_intro_01	GCPD/Boss_intro	蝙蝠侠	Oracle, Freeze is attacking me. Get me the telemetry feed from his suit; now!	神谕，急冻人正在攻击我。把他战甲的遥测数据传给我。快！
+GCPD.Boss_intro/Boss_intro_02	GCPD/Boss_intro	神谕	No problem. Bruce, remember what happened last time. Don't try and take him on in a straight up fight. He's too powerful. OK, data's ready. Coming through now.	没问题。布鲁斯，别忘了上次的教训。别跟他正面硬拼。他太强了。好了，数据弄好了。马上传给你。
+CH3_BM_ALF_Codes_01	GCPD/CH3_BM_ALF_Codes	蝙蝠侠	Alfred.	阿尔弗雷德。
+CH3_BM_ALF_Codes_02	GCPD/CH3_BM_ALF_Codes	阿尔弗雷德	Hello, sir. Have you retrieved the cure from Mister Freeze?	您好，先生。您从急冻人那里拿到解药了吗？
+CH3_BM_ALF_Codes_03	GCPD/CH3_BM_ALF_Codes	蝙蝠侠	There were complications. Penguin has got his hands on Freeze and trapped me in the GCPD building.	出了点岔子。企鹅人抓走了急冻人，还把我困在了GCPD大楼里。
+CH3_BM_ALF_Codes_04	GCPD/CH3_BM_ALF_Codes	阿尔弗雷德	You do realize that you will actually die if you don't get this cure soon.	您总该明白，再不赶紧拿到解药，您可真的会死。
+CH3_BM_ALF_Codes_05	GCPD/CH3_BM_ALF_Codes	蝙蝠侠	Thanks for reminding me, Alfred. I'm in a police building. Cobblepot's obviously bribed some official into giving him the lock codes for the municipal structures. I'm downloading the unlock codes right now.	谢谢你提醒我，阿尔弗雷德。我在警局大楼里。科波特显然是收买了哪个官员，弄到了市政建筑的门锁密码。我正在下载解锁密码。
+CH3_Thug_big_head_idle_THUG_2_01	STEEL_C3/CH3_Thug_big_head_idle	囚犯2	So, do you know what's wrong with the Joker?	那你知道小丑得了什么病吗？
+CH3_Thug_big_head_idle_THUG_2_02	STEEL_C3/CH3_Thug_big_head_idle	囚犯2	Any idea where Joker got those guns from?	知道小丑那些枪是从哪儿弄来的吗？
+CH3_Thug_big_head_idle_THUG_2_03	STEEL_C3/CH3_Thug_big_head_idle	囚犯2	Do you know if Harley is going to take over if Joker dies?	你知不知道，小丑要是死了，会不会是哈莉接手？
+CH3_Thug_big_head_idle_THUG_4_01	STEEL_C3/CH3_Thug_big_head_idle	囚犯4	No idea.	不知道。
+CH3_Thug_big_head_idle_THUG_4_02	STEEL_C3/CH3_Thug_big_head_idle	囚犯4	Nope.	不知道啊。
+CH3_Thug_big_head_idle_THUG_4_03	STEEL_C3/CH3_Thug_big_head_idle	囚犯4	Can't you see I'm working here!	你没看见我在干活吗！
+CH3_Thug_wobble_01	STEEL_C3/CH3_Thug_wobble	囚犯2	What's happening?	出什么事了？
+CH3_Thug_wobble_01-2	STEEL_C3/CH3_Thug_wobble	囚犯2	Why's it moving? What's going on?	它怎么在动？怎么回事？
+CH3_Thug_wobble_02	STEEL_C3/CH3_Thug_wobble	囚犯4	I don't like this!	我不喜欢这样！
+CH3_Thug_wobble_02-2	STEEL_C3/CH3_Thug_wobble	囚犯4	I think it's broken. We're going to die in here!	我看是坏了。咱们要死在这里头了！
+CH3_Thug_Elevator2up_01	STEEL_C3/CH3_Thug_Elevator2up	囚犯2	We're going up! Why are we going up?	往上了！咱们怎么又往上了？
+CH3_Thug_Elevator2up_02	STEEL_C3/CH3_Thug_Elevator2up	囚犯3	It's not me. I ain't doin' it!	不是我。我可没动它！
+CH3_Thug_Elevator2down_01	STEEL_C3/CH3_Thug_Elevator2down	囚犯2	How are you doing that? We're going down now!	你怎么弄的？咱们怎么又往下了！
+CH3_Thug_Elevator2down_02	STEEL_C3/CH3_Thug_Elevator2down	囚犯3	I don't know! It's going crazy!	我不知道！这东西疯了！
+CH3_Thug_idle1_CH3_Thug_loops_1	GCPD/CH3_Thug_idle1	囚犯7	What does it look like?	那东西长什么样？
+CH3_Thug_idle1_CH3_Thug_loops_2	GCPD/CH3_Thug_idle1	囚犯8	How do I know?	我怎么知道？
+CH3_Thug_idle1_CH3_Thug_loops_3	GCPD/CH3_Thug_idle1	囚犯7	So how will we know when we find it?	那找到了，咱们又怎么知道就是它？
+CH3_Thug_idle2_112	GCPD/CH3_Thug_idle2	囚犯7	What does Freeze do here, anyway?	急冻人到底在这儿干什么啊？
+CH3_Thug_idle2_113	GCPD/CH3_Thug_idle2	囚犯8	No idea. All I know is Penguin wants it. It's good enough for me.	不知道。我只知道企鹅人想要那东西。我知道这个就够了。
+Ch3_DropGun_119	GCPD/Ch3_DropGun	囚犯7	Please! I give up. Look at me! I'm dropping my weapon. You don't need to hurt me!	求你了！我投降。你看看我！我把枪放下了。你不用打我！
+Freeze_working_01	GCPD/Freeze_working	急冻人	This is futile.	这是徒劳。
+Freeze_working_02	GCPD/Freeze_working	急冻人	I will not fail Nora.	我不会辜负诺拉。
+Freeze_working_03	GCPD/Freeze_working	急冻人	When this is over, the clown will suffer.	等这一切结束，那个小丑会付出代价。
+Freeze_working_04	GCPD/Freeze_working	急冻人	How can this Rā's al Ghūl hold the secret to the clown's cure. Batman must have lost his mind.	这个拉斯·阿勒古尔，怎么可能掌握着救小丑的秘密。蝙蝠侠一定是疯了。
+BM_Bombs_91	GCPD/BM_Bombs	蝙蝠侠	That doesn't sound good.	听着不太妙。
+BM_need_to_find_new_route_01	GCPD/BM_need_to_find_new_route	蝙蝠侠	Penguin's thugs have got this room locked down tight. I need to find different way in.	企鹅人的混混把这个房间守得死死的。我得另找条路进去。
+Heartbeat_01	GCPD/HeartBeat	蝙蝠侠	Penguin's keeping track of his crew using heartbeat monitors.	企鹅人在用心率监测器盯着他的手下。
+Heartbeat_02	GCPD/HeartBeat	蝙蝠侠	He'll know each time I take someone out. I need to move quickly.	我每解决一个，他都会知道。我得快点行动。
+BM_hackradio_thought_01	GCPD/BM_hackradio_thought	蝙蝠侠	If I hack this radio, I'll be able to listen in to all of Penguin's communications.	只要黑进这台无线电，我就能监听企鹅人的全部通讯。

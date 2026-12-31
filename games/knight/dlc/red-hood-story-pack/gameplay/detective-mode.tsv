@@ -1,0 +1,5 @@
+id	scene	speaker	en	zh
+WBGMDLC_Redhood/Detective/Bulletproof	WBGMDLC_Redhood/Detective		Bulletproof	防弹
+WBGMDLC_Redhood/Detective/Dead	WBGMDLC_Redhood/Detective		Condition: Neutralized	状态：已制服
+WBGMDLC_Redhood/Detective/WoodenShelf	WBGMDLC_Redhood/Detective		Wooden shelves can be broken with enough force.	木架子用足够的力量就能打破。
+WBGMDLC_Redhood/Detective/WoodenShelf_Desc	WBGMDLC_Redhood/Detective		SHELF	架子

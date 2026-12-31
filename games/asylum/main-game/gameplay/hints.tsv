@@ -1,0 +1,197 @@
+id	scene	speaker	en	zh
+Admin_B1/CH3_Search_Help/01	Admin_B1/CH3_Search_Help		Continue to search other rooms in the Mansion for Dr. Young's notes.	继续搜查老宅的其他房间，寻找杨医生的笔记。
+Admin_B1/CH3_Trail_Help/01	Admin_B1/CH3_Trail_Help		Use Detective Mode to resume following Dr Young's fingerprint trail.	用侦探模式继续追踪杨医生的指纹踪迹。
+Admin_B4/TUT_Batarang_Corners/01	Admin_B4/TUT_Batarang_Corners		Aim and throw Batarangs without being seen when you are in Corner Cover.	使用转角掩体时，可以瞄准并投掷蝙蝠镖，不会被看见。
+Admin_B4/TUT_Batarang_Corners/02	Admin_B4/TUT_Batarang_Corners		Move to the corner and peak around it.	移动到转角处，探头察看。
+Admin_B4/TUT_Batarang_Corners/03	Admin_B4/TUT_Batarang_Corners		With the Batarang selected you can aim and throw it around corners without being seen.	选中蝙蝠镖后，可以绕过转角瞄准投掷，不会被看见。
+Admin_B4/TUT_Stun_Stick_Thugs/01	Admin_B4/TUT_Stun_Stick_Thugs		Use Batman's evade move to quickly dodge over thugs carrying Stun Batons.	用蝙蝠侠的闪避动作，快速越过手持电击棒的混混。
+Admin_B4/TUT_Stun_Stick_Thugs/02	Admin_B4/TUT_Stun_Stick_Thugs		Double Tap + Direction - Evade	（按两下 + 方向）闪避
+Cave_A1/TUT_Crouch_Climb_Down/01	Cave_A1/TUT_Crouch_Climb_Down		"Climb down from an edge by crouching, then approaching the edge and executing the ""climb down"" move."	要从边缘爬下去，先蹲下，再靠近边缘，施展“爬下去”动作。
+Cave_A1/TUT_Crouch_Climb_Down/02	Cave_A1/TUT_Crouch_Climb_Down		Crouch.	蹲下。
+Cave_A1/TUT_Crouch_Climb_Down/03	Cave_A1/TUT_Crouch_Climb_Down		Approach the edge while crouched to trigger the climb down move option.	蹲着靠近边缘，就会出现爬下去的选项。
+Cave_B1/Ch3_Claw_Tutorial/01	Cave_B1/Ch3_Claw_Tutorial		The Batclaw is an attachment for Batman's grapple, it can wrench security grates off the wall and be used to drag certain kinds of crates.	蝙蝠爪是蝙蝠侠抓钩枪的附件，能把安全格栅从墙上扯下来，也能拖动某些箱子。
+Cave_B1/CH6_Cave_seq1/03	Cave_B1/CH6_Cave_seq1		Oracle, it's done.	神谕，办好了。
+Cave_B1/TUT_CH3_Claw_1/01	Cave_B1/TUT_CH3_Claw_1		The Batclaw will hook onto containers.	蝙蝠爪能钩住储物箱。
+Cave_B1/TUT_CH3_Claw_2/01	Cave_B1/TUT_CH3_Claw_2		The Batclaw can also be used to pull venting grates off walls.	蝙蝠爪还能把通风格栅从墙上拉下来。
+Cave_B1/TUT_CH3_SuperClaw_1/01	Cave_B1/TUT_CH3_SuperClaw_1		Use the Ultra Batclaw to rip down weak walls from a distance.	用强力蝙蝠爪从远处拉倒脆弱的墙壁。
+Cave_B1/TUT_CH3_SuperClaw_1/02	Cave_B1/TUT_CH3_SuperClaw_1		Ultra Batclaw	强力蝙蝠爪
+Cave_B5/CH5_Croc/05	Cave_B5/CH5_Croc		No you won't.	不，你不会的。
+Cave_C1/CH3_TUT1_Batclaw/01	Cave_C1/CH3_TUT1_Batclaw		The Batclaw can be used in combat to grab thugs.	蝙蝠爪可以在战斗中用来抓混混。
+Cave_C1/CH3_TUT1_Batclaw_Desc/01	Cave_C1/CH3_TUT1_Batclaw_Desc		Double Tap - Quick Batclaw	（按两下）快速蝙蝠爪
+Cave_C1/CH3_TUT1_Batclaw_Desc/01_KB	Cave_C1/CH3_TUT1_Batclaw_Desc		Quick Batclaw	快速蝙蝠爪
+Cells_B2/CH4_Reson_target_TUT/01	Cells_B2/CH4_Reson_target_TUT		With the Aim Gadget button held down, press the Use Gadget button to hack into the Security Control Box.	按住瞄准装备键，再按使用装备键，入侵安保控制盒。
+Cells_B2/CH4_Reson_use_TUT/01	Cells_B2/CH4_Reson_use_TUT		Use the left and right sticks to tune into the security frequency.	用左右摇杆调到安保频率。
+Garden_B5/TUT_LINE_LAUNCH/01	Garden_B5/TUT_LINE_LAUNCH		Use the Line Launcher to target a wall ahead of Batman.	用绳索发射器瞄准蝙蝠侠前方的墙壁。
+IVY/Tutorial/GooHelp	IVY/Tutorial		Place Explosive Gel	布置爆炸凝胶
+Max_A1/CH2_TUT_01_Grab/01	Max_A1/CH2_TUT_01_Grab		Approaching armed convicts from behind to use Silent Takedowns.	从背后靠近持枪的囚犯，施展无声击倒。
+Max_A1/CH2_TUT_02_BatTracker/01	Max_A1/CH2_TUT_02_BatTracker		Detective Mode contains a powerful X-ray scanner. Use it to locate enemies quickly.	侦探模式带有强力的X光扫描仪。用它快速找出敌人的位置。
+Max_A1/CH2_TUT_03_TakeDown/01	Max_A1/CH2_TUT_03_TakeDown		Pacify convicts with a slow Silent Takedown for a stealthy approach or a fast but noisy 'fear' Takedown which also scares the other convicts.	制服囚犯有两种办法：缓慢的无声击倒，适合潜行；迅速但有响声的“恐惧”击倒，还能吓到其他囚犯。
+Max_B1/TUT1_Shimmy/01	Max_B1/TUT1_Shimmy		Jump the gap towards the ledge to catch hold of it.	朝对面的边缘跳过缺口，抓住边缘。
+Max_B1/TUT1_Shimmy/02	Max_B1/TUT1_Shimmy		Shimmy along until there is space to climb up.	横移，直到有空间可以爬上去。
+Max_B1/TUT1_Shimmy/03	Max_B1/TUT1_Shimmy		Climb up towards the ledge and then shimmy along.	爬向边缘，然后横移。
+Max_B1/TUT2_Climb/01	Max_B1/TUT2_Climb		Run towards low walls or fences to climb them.	跑向矮墙或围栏，即可翻越。
+Max_B1/TUT3_GrappleJump/01	Max_B1/TUT3_GrappleJump		Climb up instantly after grappling.	抓钩后立即爬上去。
+Max_B3/TUT1_Quick_Strike/01	Max_B3/TUT1_Quick_Strike		Perform a quick strike in any direction.	朝任意方向快速打击。
+Max_B3/TUT2_Heavy_Strike/01	Max_B3/TUT2_Heavy_Strike		Perform 3 strikes in a row to start a combo flow. Continue the flow by attacking other enemies immediately.	连续打击3次，开始自由流连击。立即攻击其他敌人，保持连击不断。
+Max_B3/TUT3_Flow_Combo/01	Max_B3/TUT3_Flow_Combo		Once you've used a Heavy Strike you can continue your combo by targeting and striking other enemies.	使出重击以后，可以瞄准其他敌人继续打击，延续连击。
+Max_B3/TUT4_Crime_Scene/01	Max_B3/TUT4_Crime_Scene		In a crime scene, use Detective Mode to search for evidence.	在犯罪现场，用侦探模式搜寻证据。
+Max_B3/TUT5_Scanner/01	Max_B3/TUT5_Scanner		Scan in evidence to analyze it and track the source.	扫描证据，加以分析，追踪来源。
+Max_B3/TUT6_Trail/01	Max_B3/TUT6_Trail		Use Detective Mode to follow evidence trails.	用侦探模式追踪证据踪迹。
+Max_B3/TUT7_Counter/01	Max_B3/TUT7_Counter		Avoid damage by countering incoming attacks.	反击来袭的攻击，避免受伤。
+Max_B3/TUT8_XP/01	Max_B3/TUT8_XP		Incapacitate henchmen or find secrets to earn XP and regain health.	使手下失去行动能力，或找到秘密，就能获得经验值并恢复生命值。
+Max_B3/TUT9_Quick_Batarang/01	Max_B3/TUT9_Quick_Batarang		Throw a Batarang instantly at any time using the quick throw.	随时可以用快速投掷，立即掷出一枚蝙蝠镖。
+Max_B3/TUT9_Quick_Batarang/02	Max_B3/TUT9_Quick_Batarang		Tap - Quick Batarang	（按一下）快速蝙蝠镖
+Max_B4/CH1_Takedown_Tut/01	Max_B4/CH1_Takedown_Tut		When an enemy has been knocked to the floor, you can perform a Ground Takedown to knock them out permanently.	敌人被打倒在地时，可以施展地面击倒，使其彻底昏迷。
+Max_B4/TUT1_Gargoyles/01	Max_B4/TUT1_Gargoyles		From the gargoyle, you can target and move to other gargoyles to gain a tactical advantage.	在石像鬼上，可以瞄准其他石像鬼并移动过去，取得战术优势。
+Max_B4/TUT2_Look_Around/01	Max_B4/TUT2_Look_Around		Look around the environment to spot important objects, characters and information.	观察环境，找出重要的物体、人物和信息。
+Max_B4/TUT3_Crouch/01	Max_B4/TUT3_Crouch		Crouch to move silently and enter small areas such as vents.	蹲下可以安静移动，并进入通风管等狭小空间。
+Max_B4/TUT4_Grapple_To_Gargoyle/01	Max_B4/TUT4_Grapple_To_Gargoyle		Grapple up to gargoyles to get a better tactical view of the surrounding area and plan your attack.	抓钩到石像鬼上，更好地察看周围形势，计划你的攻击。
+Max_B4/TUT5_Zsasz/01	Max_B4/TUT5_Zsasz		Incapacitate Zsasz before he recovers.	趁萨斯还没缓过来，使其失去行动能力。
+Max_B5/TUT1_Glide/01	Max_B5/TUT1_Glide		Glide after leaping from an edge.	从边缘跃出后滑翔。
+Max_B5/TUT2_Batarang/01	Max_B5/TUT2_Batarang		Use aim mode to throw Batarangs at specific targets such as enemies or scenery.	用瞄准模式把蝙蝠镖掷向特定目标，例如敌人或环境物体。
+Max_B5/TUT3_Jump/01	Max_B5/TUT3_Jump		Run to automatically jump across gaps.	奔跑时会自动跳过缺口。
+Max_B5/TUT3_JumpB/01	Max_B5/TUT3_JumpB		Hold - Run and Jump	（按住）奔跑和跳跃
+Max_B5/TUT4_Grapple/01	Max_B5/TUT4_Grapple		Look up to grapple wherever the Grapple Icon appears.	抬头看，哪里出现抓钩图标，就能抓钩到哪里。
+Max_B5/TUT5_Investigate/01	Max_B5/TUT5_Investigate		Use Detective Mode to trace wires from fans to their control point.	用侦探模式沿着抽风机的电线，找到它们的控制点。
+Max_B5/TUT6_JumpGlide/01	Max_B5/TUT6_JumpGlide		Hold - Glide	（按住）滑翔
+Max_B6/TUT_Map1/01	Max_B6/TUT_Map1		The Holding Cells are highlighted on your map.	拘留室已在地图上标出。
+Max_B6/TUT_Map1/02	Max_B6/TUT_Map1		The map can be viewed at any time.	随时可以查看地图。
+Max_C1/CH2_Grab_TUT/01	Max_C1/CH2_Grab_TUT		Grab unsuspecting enemies and take them down in one swift, quiet move.	抓住没有防备的敌人，用迅速安静的一招将其击倒。
+Max_C1/CH2_Grab_TUT/02	Max_C1/CH2_Grab_TUT		Takedown	击倒
+Max_C1/CH2_TUT01_CornerPoint/01	Max_C1/CH2_TUT01_CornerPoint		Look around corners without being seen by using Corner Cover.	使用转角掩体，可以察看转角另一边，不会被看见。
+Max_C1/CH2_TUT01_CornerPoint/02	Max_C1/CH2_TUT01_CornerPoint		Crouch and approach a suitable corner.	蹲下，靠近合适的转角。
+Max_C1/CH2_TUT01_Investigate/01	Max_C1/CH2_TUT01_Investigate		Use Detective Mode to detect and analyze nearby threats through walls.	用侦探模式隔着墙壁检测并分析附近的威胁。
+Max_C1/CH2_TUT01_Investigate/02	Max_C1/CH2_TUT01_Investigate		Detective Mode	侦探模式
+Max_C1/CH2_TUT01_Investigate/03	Max_C1/CH2_TUT01_Investigate		Detective Mode identifies armed threats in red.	侦探模式会用红色标出持枪的威胁。
+Max_C1/CH2_TUT02_VantagePoint/01	Max_C1/CH2_TUT02_VantagePoint		When you see the grapple icon appear, press grapple to automatically swing to the nearest vantage point.	抓钩图标出现时，按抓钩键就会自动荡到最近的制高点。
+Max_C1/CH2_TUT02_VantagePoint/02	Max_C1/CH2_TUT02_VantagePoint		Grapple	抓钩
+Max_C1/CH2_TUT03_Takedown/01	Max_C1/CH2_TUT03_Takedown		Take down an enemy in a single, silent move.	用无声的一招击倒敌人。
+Max_C1/CH2_TUT03_Takedown/02	Max_C1/CH2_TUT03_Takedown		Move quietly by crouching to get in close for a Silent Takedown.	蹲下可以安静移动，靠近敌人后施展无声击倒。
+Max_C1/CH2_TUT03_Takedown/03	Max_C1/CH2_TUT03_Takedown		Hold for silent movement	按住可安静移动
+Max_C1/CH2_TUT03_Takedown/04	Max_C1/CH2_TUT03_Takedown		Tap - Drop down silently	（按一下）无声落下
+Max_C1/CH2_TUT03_Takedown/05	Max_C1/CH2_TUT03_Takedown		You can drop down silently from a gargoyle without gliding.	可以从石像鬼上无声落下，不必滑翔。
+Max_C1/CH2_TUT03_Takedown/06	Max_C1/CH2_TUT03_Takedown		Silent Takedown (get in range)	无声击倒（进入范围）
+Max_C1/CH2_TUT03_Takedown/07	Max_C1/CH2_TUT03_Takedown		Takedown thugs from behind quietly, to avoid alerting other enemies nearby.	从背后安静地击倒混混，以免惊动附近的其他敌人。
+Max_C6/TUT2_XP/01	Max_C6/TUT2_XP		Incapacitate henchmen or find secrets to earn XP and regain health.	使手下失去行动能力，或找到秘密，就能获得经验值并恢复生命值。
+Max_C6/TUT2_XP/02	Max_C6/TUT2_XP		Spend accumulated XP on unlocking new moves.	用积累的经验值解锁新招式。
+Max_C6/TUT3_Quick_Batarang/01	Max_C6/TUT3_Quick_Batarang		Quickly tap the Aim Gadget button to throw a Batarang at the nearest target.	快速按一下瞄准装备键，向最近的目标投掷蝙蝠镖。
+Medical_A1/TUT1_Map_Screen/01	Medical_A1/TUT1_Map_Screen		Map updated with missing doctors' locations.	地图已更新，标出了失踪医生的位置。
+Medical_B1/TUT1_Xray_Hint/01	Medical_B1/TUT1_Xray_Hint		Use Detective Mode to analyze the environment.	用侦探模式分析环境。
+Medical_B1/TUT2_Baterang/01	Medical_B1/TUT2_Baterang		Use Detective Mode to analyze the environment.	用侦探模式分析环境。
+Medical_B3/TUT_DET_multiple/02	Medical_B3/TUT_DET_multiple		Use the Detonator to blow multiple charges simultaneously.	用引爆器同时引爆多处炸药。
+Medical_B3/TUT_Gel_multiple/01	Medical_B3/TUT_Gel_multiple		Place multiple charges before detonation.	引爆前可以先布置多处炸药。
+Medical_B6/CH2_TUT_01_HangAttack/01	Medical_B6/CH2_TUT_01_HangAttack		Execute a hang attack from gargoyles, even through glass.	从石像鬼上施展倒挂攻击，隔着玻璃也行。
+Medical_B6/CH2_TUT_02_QuietVent/01	Medical_B6/CH2_TUT_02_QuietVent		Batman can open vent covers quietly if there are nearby threats.	附近有威胁时，蝙蝠侠可以安静地打开通风口盖板。
+Overworld_A1/CH2_INVEST_REMINDER/01	Overworld_A1/CH2_INVEST_REMINDER		Use Detective Mode to search for structural weaknesses in the exterior of the Medical Facility.	用侦探模式在医疗大楼外墙上寻找结构脆弱处。
+Overworld_A1/CH2_Investigation_Mode_Reminder/01	Overworld_A1/CH2_Investigation_Mode_Reminder		Use Detective Mode to search for structural weaknesses in the exterior of the Medical Facility.	用侦探模式在医疗大楼外墙上寻找结构脆弱处。
+Overworld_A2/CH2_Gel_Tutorial/03	Overworld_A2/CH2_Gel_Tutorial		The Explosive Gel can be used to blast through weak walls.	爆炸凝胶可以炸开脆弱的墙壁。
+Overworld_A2/CH2_Gel_Tutorial/04	Overworld_A2/CH2_Gel_Tutorial		Detonate the Explosive Gel to destroy the wall.	引爆爆炸凝胶，摧毁墙壁。
+Overworld_A2/TUT1_Sniper/01	Overworld_A2/TUT1_Sniper		The beams emitted from a sniper's infrared scope can be seen in Detective Mode.	在侦探模式下，可以看见狙击手红外瞄准镜射出的光束。
+Overworld_A3/CH3_INVEST_REMINDER/01	Overworld_A3/CH3_INVEST_REMINDER		Use the Detective Mode to identify any alternative entrances into the Arkham Mansion.	用侦探模式找出进入阿卡姆老宅的其他入口。
+Overworld_A3/TUT1_Map_Screen_Adv/01	Overworld_A3/TUT1_Map_Screen_Adv		Map updated with location information for Arkham Island.	地图已更新，加入了阿卡姆岛的地点信息。
+Overworld_A3/TUT_Ch2_upandover/01	Overworld_A3/TUT_Ch2_upandover		Move above the henchmen to avoid being shot at.	移动到手下的上方，以免遭到射击。
+Overworld_A3/TUT_Ch2_upandover/02	Overworld_A3/TUT_Ch2_upandover		Locate a route above the henchmen to avoid being detected.	找一条从手下上方经过的路线，以免被发现。
+Tutorial/Bio/01	Tutorial/Bio		View character bio information.	查看人物档案信息。
+Tutorial/Bio/02	Tutorial/Bio		Press To View	按下查看
+Tutorial/Croc_Detonate/01	Tutorial/Croc_Detonate		Select Detonator	选择引爆器
+Tutorial/Knife-thug/01	Tutorial/Knife-thug		High security henchmen carry knives and must be stunned before they are vulnerable to attacks.	高危手下携带刀具，必须先击晕，才能攻击到他们。
+Tutorial/Knife-thug/02	Tutorial/Knife-thug		Stun Attack	击晕攻击
+Tutorial/MapObj/01	Tutorial/MapObj		Check your map for current objective locations.	查看地图，了解当前目标的位置。
+Tutorial/Max_A1_Riddler_TUT/01	Tutorial/Max_A1_Riddler_TUT		Use Environment Analysis to scan and store solutions to Riddler challenges.	用环境分析扫描并储存谜语人挑战的答案。
+Tutorial/Max_A1_Riddler_TUT/02	Tutorial/Max_A1_Riddler_TUT		Hold - Scan	（按住）扫描
+Tutorial/Run/01	Tutorial/Run		To run hold down the Action Button while moving.	移动时按住动作键即可奔跑。
+Tutorial/Run/02	Tutorial/Run		Run to avoid Killer Croc's smash attack.	奔跑可以躲开杀手鳄的砸击。
+Tutorial/Scanner/01	Tutorial/Scanner		Use the Environment Analysis tool to decipher cryptic symbols.	用环境分析工具破译神秘符号。
+Tutorial/Scanner/02	Tutorial/Scanner		Hold - Scan	（按住）扫描
+Tutorial/VenomHenchman_Dodge/01	Tutorial/VenomHenchman_Dodge		Use the evade move to quickly dodge charge attacks and projectiles.	用闪避动作快速躲开冲撞和投掷物。
+Tutorial/VenomHenchman_Dodge/02	Tutorial/VenomHenchman_Dodge		Double Tap + Direction - Evade	（按两下 + 方向）闪避
+Tutorial/Zoom/01	Tutorial/Zoom		Batman's cowl can magnify his surroundings.	蝙蝠侠的头罩可以放大周围景物。
+Tutorial/Zoom/02	Tutorial/Zoom		Zoom	缩放
+Frontend/ButtonPress/DoubleTap	Frontend/ButtonPress		Double Tap	按两下
+Frontend/ButtonPress/Hold	Frontend/ButtonPress		Hold	按住
+Frontend/ButtonPress/SingleTap	Frontend/ButtonPress		Tap	按一下
+Frontend/CrimeScene/EnteredWhisky	Frontend/CrimeScene		Tap - Detective Mode	（按一下）侦探模式
+Frontend/HelpText/Bio	Frontend/HelpText		Character Bio	人物档案
+Frontend/HelpText/ButtonPromptCamera	Frontend/HelpText		Look Up	向上看
+Frontend/HelpText/ButtonPromptClimb	Frontend/HelpText		Climb	攀爬
+Frontend/HelpText/ButtonPromptClimbDown	Frontend/HelpText		Climb Down	爬下去
+Frontend/HelpText/ButtonPromptCornerGrab	Frontend/HelpText		Corner Takedown	转角击倒
+Frontend/HelpText/ButtonPromptCornerLook	Frontend/HelpText		Corner Cover	转角掩体
+Frontend/HelpText/ButtonPromptCover	Frontend/HelpText		Cover	掩体
+Frontend/HelpText/ButtonPromptCrouch	Frontend/HelpText		Crouch	蹲下
+Frontend/HelpText/ButtonPromptDisarm	Frontend/HelpText		Disarm	缴械
+Frontend/HelpText/ButtonPromptFloorGrab	Frontend/HelpText		Ground Takedown	地面击倒
+Frontend/HelpText/ButtonPromptGlide	Frontend/HelpText		Glide	滑翔
+Frontend/HelpText/ButtonPromptGlideKick	Frontend/HelpText		Glide Kick	滑翔踢
+Frontend/HelpText/ButtonPromptGrab	Frontend/HelpText		Silent Takedown	无声击倒
+Frontend/HelpText/ButtonPromptGrapple	Frontend/HelpText		Grapple	抓钩
+Frontend/HelpText/ButtonPromptHangGrab	Frontend/HelpText		Inverted Takedown	倒挂击倒
+Frontend/HelpText/ButtonPromptJump	Frontend/HelpText		Run & Jump	奔跑和跳跃
+Frontend/HelpText/ButtonPromptKick	Frontend/HelpText		Kick	踢
+Frontend/HelpText/ButtonPromptLedgeGrab	Frontend/HelpText		Ledge Takedown	边缘击倒
+Frontend/HelpText/ButtonPromptLift	Frontend/HelpText		Lift	抬起
+Frontend/HelpText/ButtonPromptNoisyTakedow	Frontend/HelpText		Takedown	击倒
+Frontend/HelpText/ButtonPromptRun	Frontend/HelpText		Hold to Run	按住奔跑
+Frontend/HelpText/ButtonPromptSearch	Frontend/HelpText		Search	搜索
+Frontend/HelpText/Cancel	Frontend/HelpText		Cancel	取消
+Frontend/HelpText/CheckGordon	Frontend/HelpText		Examine	检查
+Frontend/HelpText/ClearTheAreaLunatics	Frontend/HelpText		Incapacitate nearby threats to continue	使附近的威胁失去行动能力后才能继续
+Frontend/HelpText/ClearTheAreaThugs	Frontend/HelpText		Secure area to continue	肃清区域后才能继续
+Frontend/HelpText/Counter	Frontend/HelpText		Counter	反击
+Frontend/HelpText/DestroyPod	Frontend/HelpText		Destroy Pod	摧毁孢子囊
+Frontend/HelpText/DetectiveModeOff	Frontend/HelpText		Turn Off Detective Mode	关闭侦探模式
+Frontend/HelpText/DoorBlocked	Frontend/HelpText		Door Blocked	门被堵住
+Frontend/HelpText/DoorLocked	Frontend/HelpText		Door Locked	门已锁定
+Frontend/HelpText/DoorOpening	Frontend/HelpText		Door Opening...	正在开门……
+Frontend/HelpText/DoorUse	Frontend/HelpText		Open Door	开门
+Frontend/HelpText/ExitCover	Frontend/HelpText		Exit	离开
+Frontend/HelpText/FindCornerCover	Frontend/HelpText		Find Corner Cover	寻找转角掩体
+Frontend/HelpText/ForensicsMode	Frontend/HelpText		Detective Mode	侦探模式
+Frontend/HelpText/ForensicsScan	Frontend/HelpText		Hold - Scan In Evidence	（按住）扫描证据
+Frontend/HelpText/ForensicsXRay	Frontend/HelpText		Detective Mode	侦探模式
+Frontend/HelpText/GatherRoot	Frontend/HelpText		Gather Spore	采集孢子
+Frontend/HelpText/GetbatGel	Frontend/HelpText		Collect Explosive Gel From Batmobile	从蝙蝠车领取爆炸凝胶
+Frontend/HelpText/GrappleEscape	Frontend/HelpText		Escape	脱身
+Frontend/HelpText/GrappleJump	Frontend/HelpText		Hold During Grapple	抓钩飞行时按住
+Frontend/HelpText/GrateOpenFaster	Frontend/HelpText		Open Faster	快速打开
+Frontend/HelpText/GrateOpenQuietly	Frontend/HelpText		Open	打开
+Frontend/HelpText/GratePullDown	Frontend/HelpText		Pull Down	拉下
+Frontend/HelpText/GrateSpottedTutorial	Frontend/HelpText		Enemies will check in grates if they find a nearby unconscious body.	敌人如果发现附近有昏迷的人，就会查看格栅。
+Frontend/HelpText/Hang	Frontend/HelpText		Hang	悬挂
+Frontend/HelpText/InjectAVenom	Frontend/HelpText		Inject Anti-Venom	注射抗毒液药剂
+Frontend/HelpText/InvestigationMode	Frontend/HelpText		Tap - Detective Mode	（按一下）侦探模式
+Frontend/HelpText/IvyVineEscape	Frontend/HelpText		Break Free	挣脱
+Frontend/HelpText/LadderClimb	Frontend/HelpText		Climb	攀爬
+Frontend/HelpText/LedgeHangDown	Frontend/HelpText		Drop Down	落下
+Frontend/HelpText/LedgeHangShimmy	Frontend/HelpText		Shimmy	横移
+Frontend/HelpText/LedgeHangUp	Frontend/HelpText		Climb Up	爬上去
+Frontend/HelpText/LevelUp	Frontend/HelpText		Upgrade	升级
+Frontend/HelpText/Loading	Frontend/HelpText		Loading...	载入中……
+Frontend/HelpText/Map	Frontend/HelpText		Map / Objectives	地图与目标
+Frontend/HelpText/NormalTakedown	Frontend/HelpText		Takedown	击倒
+Frontend/HelpText/Open	Frontend/HelpText		Open	打开
+Frontend/HelpText/Paused	Frontend/HelpText		Paused	已暂停
+Frontend/HelpText/PickUpPickup	Frontend/HelpText		Pick Up Riddler Trophy	拿起谜语人奖杯
+Frontend/HelpText/PickUpSecretsMap	Frontend/HelpText		Pick Up Secrets Map	拿起秘密地图
+Frontend/HelpText/PickUpTape	Frontend/HelpText		Pick Up Interview Tape	拿起访谈录音带
+Frontend/HelpText/PredatorGoalScreen	Frontend/HelpText		Medal Challenges	奖牌挑战
+Frontend/HelpText/Pull	Frontend/HelpText		Pull	拉
+Frontend/HelpText/Quick_Batarang	Frontend/HelpText		Tap - Batarang	（按一下）蝙蝠镖
+Frontend/HelpText/Redirect	Frontend/HelpText		Redirect	变向
+Frontend/HelpText/Rescue	Frontend/HelpText		Rescue	营救
+Frontend/HelpText/ResonatorTune	Frontend/HelpText		Tune Frequency	调节频率
+Frontend/HelpText/Riddler	Frontend/HelpText		Riddler's Challenge	谜语人的挑战
+Frontend/HelpText/SixaxisSteer	Frontend/HelpText		Steer by tilting the wireless controller	倾斜无线手柄来操控方向
+Frontend/HelpText/Skip	Frontend/HelpText		Skip	跳过
+Frontend/HelpText/SPEscapeTutorial	Frontend/HelpText		Use the Grapnel Gun to escape to a gargoyle!	用抓钩枪逃到石像鬼上！
+Frontend/HelpText/SPSwingTutorial	Frontend/HelpText		Move quickly between gargoyles to lose attackers.	在石像鬼之间快速移动，甩掉攻击者。
+Frontend/HelpText/Strike	Frontend/HelpText		Strike	打击
+Frontend/HelpText/TalkTo	Frontend/HelpText		Talk To	交谈
+Frontend/HelpText/ThrowLunatic	Frontend/HelpText		Throw Lunatic	投掷疯子
+Frontend/HelpText/Use	Frontend/HelpText		Use	使用
+Frontend/HelpText/UseSpotlight	Frontend/HelpText		Use Spotlight	使用探照灯
+Frontend/HelpText/VenomGetOn	Frontend/HelpText		Get On	骑上去
+Frontend/HelpText/VenomHangOn	Frontend/HelpText		Hang On	抓紧
+Frontend/Tutorial/GlideAndKick	Frontend/Tutorial		Perform a glide kick by focusing the camera on an enemy when above.	位于敌人上方时，将镜头对准敌人，即可施展滑翔踢。
+Frontend/Tutorial/GrabAndTakedown	Frontend/Tutorial		Takedown an enemy by approaching silently and grabbing him from behind.	悄悄靠近，从背后抓住敌人，将其击倒。
+Frontend/Tutorial/InvestigationMode	Frontend/Tutorial		Use Detective Mode to locate interactive items in the environment.	用侦探模式在环境中寻找可以互动的物品。

@@ -1,0 +1,3 @@
+# 哪些界面文字是右对齐的，断行走 ../../蝙蝠侠系列/right_align.py 的 right()；格式看那个文件开头。框宽、字号从界面文件读出。读盘提示是居中的，不算
+开	装备说明	GFxUI\.int	Gadgets	Bolas_Desc_1|DoubleLineLauncher_Desc_1|FreezeBlast_Desc_1|FreezeClusterGrenade1|Freeze_Gun_Jammer1|GrappleBoost_Desc_1|JammerMineDetonation1|Magnetic_Field_Amplifier1|ReverseBatarang1	436	18	5
+开	死亡提示	.*	DeathTips	.*	275	18	12

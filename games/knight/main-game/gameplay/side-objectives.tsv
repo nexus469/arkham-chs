@@ -1,0 +1,345 @@
+id	scene	speaker	en	zh
+FRONTEND/Objectives/SS_Riddler_Cave2	FRONTEND/Objectives		ENTER BUG IF THIS TEXT IS SEEN - Investigate Riddler’s last known location	看到此文字请报告错误 - 调查谜语人最后的已知位置
+FRONTEND/Objectives/SS_Riddler_Cave2_Demo	FRONTEND/Objectives		ENTER BUG IF THIS TEXT IS SEEN - Investigate Riddler’s last known location	看到此文字请报告错误 - 调查谜语人最后的已知位置
+FRONTEND/Objectives/SS_Bank_Started	FRONTEND/Objectives		Subdue Two-Face’s thugs as they attempt to loot the bank	制服正在抢劫银行的双面人混混
+FRONTEND/Objectives/SS_DeathStroke_Finale	FRONTEND/Objectives		ENTER BUG IF THIS TEXT IS SEEN - Confront Deathstroke	看到此文字请报告错误 - 与丧钟对决
+FRONTEND/Objectives/SS_DeathStroke_Finale_Fight	FRONTEND/Objectives		ENTER BUG IF THIS TEXT IS SEEN - Defeat Deathstroke	看到此文字请报告错误 - 击败丧钟
+GFxUI/NoLocationObjective/MostWantedRiddler	GFxUI/NoLocationObjective		Find Riddler’s trophies to draw him out	找到谜语人的奖杯，引他现身
+GFxUI/NoLocationObjective/MostWantedBank	GFxUI/NoLocationObjective		Stop Two-Face and his men from robbing Gotham’s banks	阻止双面人和他的手下抢劫哥谭的银行
+GFxUI/NoLocationObjective/MostWantedPenguin	GFxUI/NoLocationObjective		Find and destroy all of Penguin’s weapon caches	找到并摧毁企鹅人的所有武器库
+GFxUI/NoLocationObjective/MostWantedPyg	GFxUI/NoLocationObjective		Find and stop the killer displaying bodies throughout Gotham	找出并阻止在哥谭各处展示尸体的凶手
+GFxUI/NoLocationObjective/MostWantedFirefly	GFxUI/NoLocationObjective		Stop Firefly from attacking Gotham’s fire stations	阻止萤火虫袭击哥谭的消防站
+GFxUI/NoLocationObjective/MostWantedManBat	GFxUI/NoLocationObjective		Investigate the winged creature stalking the skies	调查在空中出没的有翼生物
+GFxUI/NoLocationObjective/MostWantedHush	GFxUI/NoLocationObjective		Investigate the loss of contact with Lucius Fox	调查与卢修斯·福克斯失去联系的原因
+GFxUI/NoLocationObjective/MostWantedAzrael	GFxUI/NoLocationObjective		Investigate Azrael’s appearance in Gotham	调查死亡天使为何出现在哥谭
+GFxUI/NoLocationObjective/MostWantedBlackfire	GFxUI/NoLocationObjective		Investigate the Lady of Gotham and bring Jack Ryder to safety	调查哥谭女神像，将杰克·莱德带到安全的地方
+GFxUI/NoLocationObjective/MostWantedFirecrews	GFxUI/NoLocationObjective		Locate and rescue missing members of Station 17 fire crew	找到并救出17号消防站失踪的消防队员
+GFxUI/NoLocationObjective/MostWantedWatchTowers	GFxUI/NoLocationObjective		Neutralize the militia watchtowers controlling the skies of Gotham	摧毁控制哥谭天空的民兵瞭望塔
+GFxUI/NoLocationObjective/MostWantedAPC	GFxUI/NoLocationObjective		Find and neutralize all of the militia’s APCs	找到并摧毁民兵的所有装甲运兵车
+GFxUI/NoLocationObjective/MostWantedDrones	GFxUI/NoLocationObjective		Find and defuse all explosive devices deployed by the militia	找到并拆除民兵部署的所有爆炸装置
+GFxUI/Objectives/RiddlerCCTV	GFxUI/Objectives		Riddler CCTV Camera	谜语人监控摄像头
+GFxUI/Objectives/RiddlerPickup	GFxUI/Objectives		Riddler Pickup	谜语人收集品
+MostWanted/Riddler/BoardSynopsis0	MostWanted/Riddler		Track down and apprehend the Riddler	追踪并抓捕谜语人
+MostWanted/Riddler/BoardTicker0	MostWanted/Riddler		Confirmed sightings of the Riddler in and around the Gotham area	多人证实在哥谭及周边目击谜语人
+MostWanted/Riddler/BoardTitle0	MostWanted/Riddler		RIDDLER SPOTTED	发现谜语人
+MostWanted/Riddler/DemoMapIcon	MostWanted/Riddler		Riddler’s last known location	谜语人最后的已知位置
+MostWanted/Riddler/DemoMapUpdate	MostWanted/Riddler		Location added to map	位置已添加到地图
+MostWanted/Riddler/DemoObjective	MostWanted/Riddler		Investigate Riddler’s last known location	调查谜语人最后的已知位置
+MostWanted/Riddler/GCPD_Title	MostWanted/Riddler		Riddler Spotted	发现谜语人
+MostWanted/Riddler/H	MostWanted/Riddler		RIDDLER’S REVENGE	谜语人的复仇
+MostWanted/Riddler/P1	MostWanted/Riddler		Complete Riddler’s trial in the Cauldron Trainyard	完成谜语人在坩埚区调车场的试炼
+MostWanted/Riddler/P10	MostWanted/Riddler		Return to the Orphanage for Riddler’s Final Exam	回到孤儿院，参加谜语人的期末考试
+MostWanted/Riddler/P11	MostWanted/Riddler		Solve all of Riddler’s challenges to confront him	解开谜语人的所有挑战，与他对决
+MostWanted/Riddler/P12	MostWanted/Riddler		Return to the Orphanage	回到孤儿院
+MostWanted/Riddler/P13	MostWanted/Riddler		Return Riddler to the GCPD Lockup	将谜语人送回GCPD拘留所
+MostWanted/Riddler/P14	MostWanted/Riddler		Most Wanted case file closed	最高通缉案件已结案
+MostWanted/Riddler/P2	MostWanted/Riddler		Complete Riddler’s trial in Chinatown	完成谜语人在唐人街的试炼
+MostWanted/Riddler/P3	MostWanted/Riddler		Return to the Orphanage to complete “Numeracy 101”	回到孤儿院，完成“算术入门”
+MostWanted/Riddler/P4	MostWanted/Riddler		Complete Riddler’s trial beneath Elliot Memorial Hospital	完成谜语人在埃利奥特纪念医院地下的试炼
+MostWanted/Riddler/P5	MostWanted/Riddler		Complete Riddler’s trial beneath Gotham Casino	完成谜语人在哥谭赌场地下的试炼
+MostWanted/Riddler/P6	MostWanted/Riddler		Return to the Orphanage to complete “Intro to Physics”	回到孤儿院，完成“物理入门”
+MostWanted/Riddler/P7	MostWanted/Riddler		Complete Riddler’s trial near Divinity Church	完成谜语人在圣灵教堂附近的试炼
+MostWanted/Riddler/P8	MostWanted/Riddler		Return to the Orphanage to complete “Advanced Deathtraps”	回到孤儿院，完成“高级死亡陷阱”
+MostWanted/Riddler/P9	MostWanted/Riddler		Complete Riddler’s trial beneath Ranelagh Ferry Terminal	完成谜语人在拉内拉赫渡轮码头地下的试炼
+MostWanted/Riddler/RiddlerRace	MostWanted/Riddler		Riddler Race	谜语人竞速
+MostWanted/Riddler/S1	MostWanted/Riddler		Investigate Riddler’s last known location	调查谜语人最后的已知位置
+MostWanted/Riddler/S2	MostWanted/Riddler		Defeat Riddler and rescue Catwoman	击败谜语人，救出猫女
+MostWanted/Riddler/S3	MostWanted/Riddler		Defeat Riddler and his robot army	击败谜语人和他的机器人大军
+MostWanted/Riddler/S4	MostWanted/Riddler		Find Riddler’s trophies to draw him out	找到谜语人的奖杯，引他现身
+MostWanted/Riddler/S5	MostWanted/Riddler		Head to Riddler’s orphanage to rescue Catwoman	前往谜语人的孤儿院营救猫女
+MostWanted/Riddler/Ticker	MostWanted/Riddler		The Riddler sighted near Train Yard	有人在调车场附近目击谜语人
+MostWanted/Bank/BoardSynopsis0	MostWanted/Bank		Secure the banks and take down Two-Face’s men	保护银行，放倒双面人的手下
+MostWanted/Bank/BoardTicker0	MostWanted/Bank		Two-Face is leading an all-out attack on Gotham’s banks	双面人正率人全面袭击哥谭的银行
+MostWanted/Bank/BoardTitle0	MostWanted/Bank		ROBBERY IN PROGRESS	抢劫进行中
+MostWanted/Bank/GCPD_Title	MostWanted/Bank		ROBBERY IN PROGRESS	抢劫进行中
+MostWanted/Bank/H	MostWanted/Bank		TWO-FACED BANDIT	双面强盗
+MostWanted/Bank/P0	MostWanted/Bank		Stop the bank robbery on Bleake Island	阻止布里克岛的银行抢劫
+MostWanted/Bank/P1	MostWanted/Bank		Stop the bank robbery on Founders’ Island	阻止创始人岛的银行抢劫
+MostWanted/Bank/P10	MostWanted/Bank		Most Wanted case file closed	最高通缉案件已结案
+MostWanted/Bank/P2	MostWanted/Bank		Stop the bank robbery on Miagani Island	阻止米亚加尼岛的银行抢劫
+MostWanted/Bank/P4	MostWanted/Bank		Two-Face’s crew are out there somewhere	双面人的手下还在外面某处
+MostWanted/Bank/P5	MostWanted/Bank		Return Two-Face to the GCPD Lockup	将双面人送回GCPD拘留所
+MostWanted/Bank/S0	MostWanted/Bank		Stop Two-Face and his men from robbing Gotham’s banks	阻止双面人和他的手下抢劫哥谭的银行
+MostWanted/Bank/Ticker	MostWanted/Bank		Bank heists hit Gotham	哥谭接连发生银行劫案
+MostWanted/Penguin/BoardSynopsis0	MostWanted/Penguin		Find and destroy Penguin’s weapons	找到并摧毁企鹅人的武器
+MostWanted/Penguin/BoardTicker0	MostWanted/Penguin		Penguin is importing and supplying firearms to Gotham’s criminals	企鹅人正向哥谭的罪犯进口并供应枪械
+MostWanted/Penguin/BoardTitle0	MostWanted/Penguin		BLACK MARKET WEAPONS	黑市武器
+MostWanted/Penguin/GCPD_Title	MostWanted/Penguin		Black Market Weapons	黑市武器
+MostWanted/Penguin/H	MostWanted/Penguin		GUNRUNNER	枪械走私犯
+MostWanted/Penguin/P0	MostWanted/Penguin		Awaiting Penguin weapons van location update from Nightwing	等待夜翼更新企鹅人武器货车的位置
+MostWanted/Penguin/P1	MostWanted/Penguin		Contact Nightwing for a Penguin truck location, and track it back to the weapons cache	联系夜翼获取企鹅人货车的位置，跟踪它找到武器库
+MostWanted/Penguin/P10	MostWanted/Penguin		Most Wanted case file closed	最高通缉案件已结案
+MostWanted/Penguin/P11	MostWanted/Penguin		Penguin’s weapons truck escaped	企鹅人的武器货车逃走了
+MostWanted/Penguin/P2	MostWanted/Penguin		Find a way into the Penguin weapons cache and destroy it	想办法进入企鹅人的武器库，将其摧毁
+MostWanted/Penguin/P3	MostWanted/Penguin		Contact Nightwing for a Penguin truck location, and track it back to the weapons cache	联系夜翼获取企鹅人货车的位置，跟踪它找到武器库
+MostWanted/Penguin/P4	MostWanted/Penguin		Find a way into the Penguin weapons cache and destroy it	想办法进入企鹅人的武器库，将其摧毁
+MostWanted/Penguin/P5	MostWanted/Penguin		Contact Nightwing for a Penguin truck location, and track it back to the weapons cache	联系夜翼获取企鹅人货车的位置，跟踪它找到武器库
+MostWanted/Penguin/P6	MostWanted/Penguin		Find a way into the Penguin weapons cache and destroy it	想办法进入企鹅人的武器库，将其摧毁
+MostWanted/Penguin/P7	MostWanted/Penguin		Follow Nightwing’s tracker to rescue him from Penguin	跟随夜翼的追踪器，从企鹅人手里救出他
+MostWanted/Penguin/P8	MostWanted/Penguin		Destroy the Penguin weapons cache	摧毁企鹅人的武器库
+MostWanted/Penguin/P9	MostWanted/Penguin		Take Penguin to the GCPD Lockup	将企鹅人送到GCPD拘留所
+MostWanted/Penguin/S0	MostWanted/Penguin		Find and destroy all of Penguin’s weapon caches	找到并摧毁企鹅人的所有武器库
+MostWanted/Pyg/BoardSynopsis0	MostWanted/Pyg		Investigate the body and determine a cause of death	调查尸体，确定死因
+MostWanted/Pyg/BoardTicker0	MostWanted/Pyg		Mutilated body discovered posed near Merchant Bridge	商人桥附近发现一具被残害并摆出姿势的尸体
+MostWanted/Pyg/BoardTitle0	MostWanted/Pyg		UNSOLVED MURDER	未破获的谋杀案
+MostWanted/Pyg/CrimeScene1	MostWanted/Pyg		Crime Scene	犯罪现场
+MostWanted/Pyg/CrimeScene2	MostWanted/Pyg		Crime Scene	犯罪现场
+MostWanted/Pyg/CrimeScene3	MostWanted/Pyg		Crime scene	犯罪现场
+MostWanted/Pyg/CrimeScene4	MostWanted/Pyg		Crime Scene	犯罪现场
+MostWanted/Pyg/CrimeScene5	MostWanted/Pyg		Crime Scene	犯罪现场
+MostWanted/Pyg/CrimeScene6	MostWanted/Pyg		Crime Scene	犯罪现场
+MostWanted/Pyg/EndSlate_Desc	MostWanted/Pyg		Hideout location known	已查明藏身处位置
+MostWanted/Pyg/EndSlate_Desc_D	MostWanted/Pyg		Lazlo Valentin in custody	拉兹洛·瓦伦丁已被羁押
+MostWanted/Pyg/EndSlate_Desc_L	MostWanted/Pyg		Location unknown	位置不明
+MostWanted/Pyg/EndSlate_Title	MostWanted/Pyg		Lazlo Valentin aka Professor Pyg	拉兹洛·瓦伦丁，又名猪面教授
+MostWanted/Pyg/EndSlate_Title_D	MostWanted/Pyg		Lazlo Valentin aka Professor Pyg	拉兹洛·瓦伦丁，又名猪面教授
+MostWanted/Pyg/EndSlate_Title_L	MostWanted/Pyg		Serial Killer Unknown	身份不明的连环杀手
+MostWanted/Pyg/GCPD_Title_1	MostWanted/Pyg		The Perfect Crime	完美犯罪
+MostWanted/Pyg/GCPD_Title_2	MostWanted/Pyg		Investigate mutilated body	调查被残害的尸体
+MostWanted/Pyg/H	MostWanted/Pyg		THE PERFECT CRIME	完美犯罪
+MostWanted/Pyg/P1	MostWanted/Pyg		Investigate Pretty Dolls Parlor	调查漂亮娃娃美容院
+MostWanted/Pyg/P2	MostWanted/Pyg		Return Professor Pyg to the GCPD Lockup	将猪面教授送回GCPD拘留所
+MostWanted/Pyg/P3	MostWanted/Pyg		Most Wanted case file closed	最高通缉案件已结案
+MostWanted/Pyg/S0	MostWanted/Pyg		Investigate posed mutilated body	调查被残害并摆出姿势的尸体
+MostWanted/Pyg/S1	MostWanted/Pyg		Find and stop the killer displaying bodies throughout Gotham	找出并阻止在哥谭各处展示尸体的凶手
+MostWanted/Pyg/Ticker	MostWanted/Pyg		Mutilated murder victims on the streets of Gotham	哥谭街头惊现被残害的谋杀案受害者
+MostWanted/Pyg/Victim1	MostWanted/Pyg		FRANKLIN ACCARDO	富兰克林·阿卡多
+MostWanted/Pyg/Victim1_Desc	MostWanted/Pyg		Unknown victim in East Chinatown	唐人街东部的身份不明受害者
+MostWanted/Pyg/Victim1_Desc_D	MostWanted/Pyg		Victim identity: Franklin Accardo, found in East Chinatown	受害者身份：富兰克林·阿卡多，发现于唐人街东部
+MostWanted/Pyg/Victim1_Title	MostWanted/Pyg		Crime scene discovered	已发现犯罪现场
+MostWanted/Pyg/Victim1_Title_D	MostWanted/Pyg		Crime scene investigated	已调查犯罪现场
+MostWanted/Pyg/Victim2	MostWanted/Pyg		ANTHONY LUND	安东尼·伦德
+MostWanted/Pyg/Victim2_Desc	MostWanted/Pyg		Unknown victim North-East of Panessa Studios	潘尼萨制片厂东北方的身份不明受害者
+MostWanted/Pyg/Victim2_Desc_D	MostWanted/Pyg		Victim identity: Anthony Lund, found North-East of Panessa Studios	受害者身份：安东尼·伦德，发现于潘尼萨制片厂东北方
+MostWanted/Pyg/Victim2_Title	MostWanted/Pyg		Crime scene discovered	已发现犯罪现场
+MostWanted/Pyg/Victim2_Title_D	MostWanted/Pyg		Crime scene investigated	已调查犯罪现场
+MostWanted/Pyg/Victim3	MostWanted/Pyg		ROBERT KINCAID	罗伯特·金凯德
+MostWanted/Pyg/Victim3_Desc	MostWanted/Pyg		Unknown victim in Kingston	金士顿的身份不明受害者
+MostWanted/Pyg/Victim3_Desc_D	MostWanted/Pyg		Victim identity: Robert Kincaid, found in Kingston	受害者身份：罗伯特·金凯德，发现于金士顿
+MostWanted/Pyg/Victim3_Title	MostWanted/Pyg		Crime scene discovered	已发现犯罪现场
+MostWanted/Pyg/Victim3_Title_D	MostWanted/Pyg		Crime scene investigated	已调查犯罪现场
+MostWanted/Pyg/Victim4	MostWanted/Pyg		LISA MENDES	丽莎·门德斯
+MostWanted/Pyg/Victim4_Desc	MostWanted/Pyg		Unknown victim in Bristol	布里斯托尔的身份不明受害者
+MostWanted/Pyg/Victim4_Desc_D	MostWanted/Pyg		Victim identity: Lisa Mendes, found in Bristol	受害者身份：丽莎·门德斯，发现于布里斯托尔
+MostWanted/Pyg/Victim4_Title	MostWanted/Pyg		Crime scene discovered	已发现犯罪现场
+MostWanted/Pyg/Victim4_Title_D	MostWanted/Pyg		Crime scene investigated	已调查犯罪现场
+MostWanted/Pyg/Victim5	MostWanted/Pyg		ELLA MONTGOMERY	艾拉·蒙哥马利
+MostWanted/Pyg/Victim5_Desc	MostWanted/Pyg		Unknown victim in Drescher	德雷舍尔的身份不明受害者
+MostWanted/Pyg/Victim5_Desc_D	MostWanted/Pyg		Victim identity: Ella Montgomery, found in Drescher	受害者身份：艾拉·蒙哥马利，发现于德雷舍尔
+MostWanted/Pyg/Victim5_Title	MostWanted/Pyg		Crime scene discovered	已发现犯罪现场
+MostWanted/Pyg/Victim5_Title_D	MostWanted/Pyg		Crime scene investigated	已调查犯罪现场
+MostWanted/Pyg/Victim6	MostWanted/Pyg		ALISON WEARS	艾莉森·韦尔斯
+MostWanted/Pyg/Victim6_Desc	MostWanted/Pyg		Unknown victim in the North of Founders’ Island	创始人岛北部的身份不明受害者
+MostWanted/Pyg/Victim6_Desc_D	MostWanted/Pyg		Victim identity: Alison Wears, found in the North of Founders’ Island	受害者身份：艾莉森·韦尔斯，发现于创始人岛北部
+MostWanted/Pyg/Victim6_Title	MostWanted/Pyg		Crime scene discovered	已发现犯罪现场
+MostWanted/Pyg/Victim6_Title_D	MostWanted/Pyg		Crime scene investigated	已调查犯罪现场
+MostWanted/Firefly/BoardSynopsis0	MostWanted/Firefly		Apprehend Firefly and bring him to justice	抓捕萤火虫，将他绳之以法
+MostWanted/Firefly/BoardTicker0	MostWanted/Firefly		Gotham’s fire stations are under attack from known arsonist Garfield Lynns AKA Firefly	哥谭的消防站正遭到有案底的纵火犯加菲尔德·林斯（又名萤火虫）的袭击
+MostWanted/Firefly/BoardTitle0	MostWanted/Firefly		ARSONIST AT LARGE	纵火犯在逃
+MostWanted/Firefly/Failed_Title	MostWanted/Firefly		Firefly evaded capture	萤火虫逃脱了抓捕
+MostWanted/Firefly/Failed_Update	MostWanted/Firefly		Firefly has escaped	萤火虫逃走了
+MostWanted/Firefly/GCPD_Title	MostWanted/Firefly		Arsonist at Large	纵火犯在逃
+MostWanted/Firefly/H	MostWanted/Firefly		GOTHAM ON FIRE	烈火哥谭
+MostWanted/Firefly/P0	MostWanted/Firefly		There are currently no active fires reported within Gotham	哥谭目前没有火情报告
+MostWanted/Firefly/P1	MostWanted/Firefly		The Cauldron fire station is ablaze - Power up the fire suppression system to stop it spreading	坩埚区消防站正在燃烧 - 启动灭火系统，阻止火势蔓延
+MostWanted/Firefly/P2	MostWanted/Firefly		The Bristol fire station is ablaze - Power up the fire suppression system to stop it spreading	布里斯托尔消防站正在燃烧 - 启动灭火系统，阻止火势蔓延
+MostWanted/Firefly/P3	MostWanted/Firefly		The Otisburg fire station is ablaze - Power up the fire suppression system to stop it spreading	奥蒂斯堡消防站正在燃烧 - 启动灭火系统，阻止火势蔓延
+MostWanted/Firefly/P4	MostWanted/Firefly		Most Wanted case file closed	最高通缉案件已结案
+MostWanted/Firefly/P5	MostWanted/Firefly		Check Gotham’s fire stations to track down Firefly	查看哥谭的消防站，追踪萤火虫
+MostWanted/Firefly/P6	MostWanted/Firefly		Chase down and capture Firefly before he inflicts any more damage	在萤火虫造成更多破坏之前，追上并抓住他
+MostWanted/Firefly/S0	MostWanted/Firefly		Investigate reports of an arsonist loose in Gotham	调查哥谭有纵火犯出没的报告
+MostWanted/Firefly/S1	MostWanted/Firefly		Gotham’s fire stations are under attack from Firefly	萤火虫正在袭击哥谭的消防站
+MostWanted/Firefly/S2	MostWanted/Firefly		Gotham’s fire stations are under attack from Firefly	萤火虫正在袭击哥谭的消防站
+MostWanted/ManBat/BoardSynopsis0	MostWanted/ManBat		Capture and incarcerate the creature	抓捕并关押这个生物
+MostWanted/ManBat/BoardTicker0	MostWanted/ManBat		A winged creature has been spotted in the skies over Gotham	有人目击一个有翼生物出现在哥谭上空
+MostWanted/ManBat/BoardTitle0	MostWanted/ManBat		CREATURE ON THE LOOSE	怪物在逃
+MostWanted/ManBat/GCPD_Title	MostWanted/ManBat		Creature on the Loose	怪物在逃
+MostWanted/ManBat/H	MostWanted/ManBat		CREATURE OF THE NIGHT	黑夜巨兽
+MostWanted/ManBat/P1	MostWanted/ManBat		Obtain a blood sample from the winged creature for analysis	取得有翼生物的血样，以供分析
+MostWanted/ManBat/P2	MostWanted/ManBat		Search Dr. Kirk Langstrom’s lab	搜查柯克·朗斯托姆博士的实验室
+MostWanted/ManBat/P3	MostWanted/ManBat		Locate Man-Bat and administer the cure	找到人蝠，为他注射解药
+MostWanted/ManBat/P4	MostWanted/ManBat		Return Man-Bat to the GCPD Lockup	将人蝠送回GCPD拘留所
+MostWanted/ManBat/P5	MostWanted/ManBat		Most Wanted case file closed	最高通缉案件已结案
+MostWanted/ManBat/S0	MostWanted/ManBat		Investigate the winged creature stalking the skies	调查在空中出没的有翼生物
+MostWanted/ManBat/S1	MostWanted/ManBat		Cure Dr. Kirk Langstrom of the Man-Bat mutation	治好柯克·朗斯托姆博士的人蝠变异
+MostWanted/ManBat/Ticker	MostWanted/ManBat		A winged creature has been spotted flying over Gotham	有人目击一个有翼生物飞过哥谭上空
+MostWanted/Hush/BoardSynopsis0	MostWanted/Hush		Investigate premises and re-establish contact	调查大楼，重新建立联系
+MostWanted/Hush/BoardTicker0	MostWanted/Hush		All communication has been lost with Wayne Tower	与韦恩大厦失去了所有联系
+MostWanted/Hush/BoardTitle0	MostWanted/Hush		WAYNE TOWER LOCKDOWN	韦恩大厦封锁
+MostWanted/Hush/GCPD_Title	MostWanted/Hush		WAYNE TOWER LOCKDOWN	韦恩大厦封锁
+MostWanted/Hush/H	MostWanted/Hush		FRIEND IN NEED	患难之交
+MostWanted/Hush/P2	MostWanted/Hush		Search last known location at Wayne Tower	搜查最后的已知位置韦恩大厦
+MostWanted/Hush/P3	MostWanted/Hush		Confront Thomas Elliot	与托马斯·埃利奥特对峙
+MostWanted/Hush/P4	MostWanted/Hush		Most Wanted case file closed	最高通缉案件已结案
+MostWanted/Hush/S0	MostWanted/Hush		Investigate the loss of contact with Lucius Fox	调查与卢修斯·福克斯失去联系的原因
+MostWanted/Hush/Ticker	MostWanted/Hush		Wayne Tower under lockdown	韦恩大厦被封锁
+MostWanted/Azrael/BoardSynopsis0	MostWanted/Azrael		Investigate the burning bat-symbols	调查燃烧的蝙蝠标记
+MostWanted/Azrael/BoardTicker0	MostWanted/Azrael		Unidentified person spotted next to burning bat-symbols across Gotham’s rooftops	哥谭多处屋顶燃烧的蝙蝠标记旁，有人目击身份不明的人物
+MostWanted/Azrael/BoardTitle0	MostWanted/Azrael		MASKED VIGILANTE	蒙面义警
+MostWanted/Azrael/GCPD_Title	MostWanted/Azrael		Masked Vigilante	蒙面义警
+MostWanted/Azrael/H	MostWanted/Azrael		HEIR TO THE COWL	头罩继承者
+MostWanted/Azrael/P1	MostWanted/Azrael		Continue to analyze Azrael’s performance during combat challenges	继续在格斗挑战中分析死亡天使的表现
+MostWanted/Azrael/P2	MostWanted/Azrael		Analyze Azrael’s unusual neurological activity at the Clock Tower	在钟楼分析死亡天使异常的神经活动
+MostWanted/Azrael/P3	MostWanted/Azrael		Return Azrael to the GCPD Lockup	将死亡天使送回GCPD拘留所
+MostWanted/Azrael/P4	MostWanted/Azrael		Most Wanted case file closed	最高通缉案件已结案
+MostWanted/Azrael/S0	MostWanted/Azrael		Investigate reports of a masked vigilante in Gotham	调查哥谭出现蒙面义警的报告
+MostWanted/Azrael/S1	MostWanted/Azrael		Investigate Azrael’s appearance in Gotham	调查死亡天使为何出现在哥谭
+MostWanted/Azrael/Ticker	MostWanted/Azrael		Masked vigilante at large	蒙面义警在逃
+MostWanted/Blackfire/BoardSynopsis0	MostWanted/Blackfire		Search Ryder’s last known location	搜查莱德最后的已知位置
+MostWanted/Blackfire/BoardTicker0	MostWanted/Blackfire		Investigative journalist Jack Ryder has disappeared from GCPD premises	调查记者杰克·莱德从GCPD驻地失踪
+MostWanted/Blackfire/BoardTitle0	MostWanted/Blackfire		MISSING PERSON	失踪人口
+MostWanted/Blackfire/GCPD_Title	MostWanted/Blackfire		Missing Person	失踪人口
+MostWanted/Blackfire/H	MostWanted/Blackfire		LAMB TO THE SLAUGHTER	待宰羔羊
+MostWanted/Blackfire/P7	MostWanted/Blackfire		Most Wanted case file closed	最高通缉案件已结案
+MostWanted/Blackfire/S0	MostWanted/Blackfire		Investigate the Lady of Gotham and bring Jack Ryder to safety	调查哥谭女神像，将杰克·莱德带到安全的地方
+MostWanted/Firecrews/BoardSynopsis0	MostWanted/Firecrews		Investigate the crew’s last know location	调查消防队最后的已知位置
+MostWanted/Firecrews/BoardTicker0	MostWanted/Firecrews		GCPD has lost communication with Station 17 fire crew	GCPD与17号消防站的消防队失去了联系
+MostWanted/Firecrews/BoardTitle0	MostWanted/Firecrews		MISSING IN ACTION	执勤失踪
+MostWanted/Firecrews/GCPD_Title	MostWanted/Firecrews		Missing In Action	执勤失踪
+MostWanted/Firecrews/H	MostWanted/Firecrews		THE LINE OF DUTY	使命前线
+MostWanted/Firecrews/OfRescued	MostWanted/Firecrews		members of fire crew left to rescue	名消防队员待救
+MostWanted/Firecrews/P10	MostWanted/Firecrews		Most Wanted case file closed	最高通缉案件已结案
+MostWanted/Firecrews/P8	MostWanted/Firecrews		Return Fire Chief Underhill to the GCPD Lockup	将消防队长昂德希尔送回GCPD拘留所
+MostWanted/Firecrews/Rescued0	MostWanted/Firecrews		Firefighter Rescued	消防员已获救
+MostWanted/Firecrews/Rescued1	MostWanted/Firecrews		Firefighter Rescued	消防员已获救
+MostWanted/Firecrews/Rescued10	MostWanted/Firecrews		Firefighter Rescued	消防员已获救
+MostWanted/Firecrews/Rescued11	MostWanted/Firecrews		Firefighter Rescued	消防员已获救
+MostWanted/Firecrews/Rescued12	MostWanted/Firecrews		Firefighter Rescued	消防员已获救
+MostWanted/Firecrews/Rescued13	MostWanted/Firecrews		Firefighter Rescued	消防员已获救
+MostWanted/Firecrews/Rescued14	MostWanted/Firecrews		Firefighter Rescued	消防员已获救
+MostWanted/Firecrews/Rescued15	MostWanted/Firecrews		Fire Chief Rescued	消防队长已获救
+MostWanted/Firecrews/Rescued2	MostWanted/Firecrews		Firefighter Rescued	消防员已获救
+MostWanted/Firecrews/Rescued3	MostWanted/Firecrews		Firefighter Rescued	消防员已获救
+MostWanted/Firecrews/Rescued4	MostWanted/Firecrews		Firefighter Rescued	消防员已获救
+MostWanted/Firecrews/Rescued5	MostWanted/Firecrews		Firefighter Rescued	消防员已获救
+MostWanted/Firecrews/Rescued6	MostWanted/Firecrews		Firefighter Rescued	消防员已获救
+MostWanted/Firecrews/Rescued7	MostWanted/Firecrews		Firefighter Rescued	消防员已获救
+MostWanted/Firecrews/Rescued8	MostWanted/Firecrews		Firefighter Rescued	消防员已获救
+MostWanted/Firecrews/Rescued9	MostWanted/Firecrews		Firefighter Rescued	消防员已获救
+MostWanted/Firecrews/S0	MostWanted/Firecrews		Locate and rescue missing members of Station 17 fire crew	找到并救出17号消防站失踪的消防队员
+MostWanted/Firecrews/S1	MostWanted/Firecrews		Locate and rescue missing members of Station 17 fire crew	找到并救出17号消防站失踪的消防队员
+MostWanted/Firecrews/S2	MostWanted/Firecrews		Locate and rescue the Fire Chief	找到并救出消防队长
+MostWanted/Firecrews/S3	MostWanted/Firecrews		Locate and rescue missing members of Station 17 fire crew	找到并救出17号消防站失踪的消防队员
+MostWanted/Firecrews/Ticker	MostWanted/Firecrews		FDGC Station 17 crew missing in Gotham	哥谭市消防局17号消防站的消防队在哥谭失踪
+MostWanted/WatchTowers/BoardSynopsis0	MostWanted/WatchTowers		Find and neutralize the militia fortifications	找到并摧毁民兵的防御工事
+MostWanted/WatchTowers/BoardTicker0	MostWanted/WatchTowers		A network of militia watchtowers have been established throughout Gotham	民兵在哥谭各处建立了瞭望塔网络
+MostWanted/WatchTowers/BoardTitle0	MostWanted/WatchTowers		HIGH ALERT	高度警戒
+MostWanted/WatchTowers/GCPD_Title	MostWanted/WatchTowers		Neutralize Militia Watchtowers	摧毁民兵瞭望塔
+MostWanted/WatchTowers/H	MostWanted/WatchTowers		OCCUPY GOTHAM	占领哥谭
+MostWanted/WatchTowers/Hidden_H	MostWanted/WatchTowers		No militia watchtowers discovered	未发现民兵瞭望塔
+MostWanted/WatchTowers/Interact_Help	MostWanted/WatchTowers		Use the Explosive Gel on the Watchtower Command Console to disable it	对瞭望塔指挥控制台使用爆炸凝胶，使其失效
+MostWanted/WatchTowers/P2	MostWanted/WatchTowers		Most Wanted case file closed	最高通缉案件已结案
+MostWanted/WatchTowers/P77	MostWanted/WatchTowers		There are currently no reported watchtowers in the city	城内目前没有瞭望塔报告
+MostWanted/WatchTowers/S0	MostWanted/WatchTowers		Neutralize the militia watchtowers controlling the skies of Gotham	摧毁控制哥谭天空的民兵瞭望塔
+MostWanted/WatchTowers/S1	MostWanted/WatchTowers		Neutralize the militia watchtowers controlling the skies of Gotham	摧毁控制哥谭天空的民兵瞭望塔
+MostWanted/WatchTowers/S2	MostWanted/WatchTowers		Neutralize the militia watchtowers controlling the skies of Gotham	摧毁控制哥谭天空的民兵瞭望塔
+MostWanted/APC/APCCanSpawn	MostWanted/APC		An APC has been spotted in this area	此区域发现一辆装甲运兵车
+MostWanted/APC/BoardSynopsis0	MostWanted/APC		Track down and destroy the militia’s APCs	追踪并摧毁民兵的装甲运兵车
+MostWanted/APC/BoardTicker0	MostWanted/APC		Confirmed sighting of Armored Personnel Carriers throughout Gotham	已确认哥谭各处有人目击装甲运兵车
+MostWanted/APC/BoardTitle0	MostWanted/APC		APCS SPOTTED	发现装甲运兵车
+MostWanted/APC/GCPD_Title	MostWanted/APC		APCs Spotted	发现装甲运兵车
+MostWanted/APC/H	MostWanted/APC		ARMORED AND DANGEROUS	装甲危机
+MostWanted/APC/NoAPCNoSpaceDrones	MostWanted/APC		No APCs present due to strong drone presence	因无人机活动频繁，此处没有装甲运兵车
+MostWanted/APC/NoAPCsRemaining	MostWanted/APC		This area has been cleared of APCs	此区域的装甲运兵车已清除完毕
+MostWanted/APC/NoAPCTimeLimitKilled	MostWanted/APC		No APCs have been spotted in this area	此区域尚未发现装甲运兵车
+MostWanted/APC/NoAPCTimeLimitLost	MostWanted/APC		Escaped APC has not been spotted	尚未发现逃脱的装甲运兵车
+MostWanted/APC/P9	MostWanted/APC		Most Wanted case file closed	最高通缉案件已结案
+MostWanted/APC/S0	MostWanted/APC		Find and neutralize all of the militia’s APCs	找到并摧毁民兵的所有装甲运兵车
+MostWanted/APC/Scan	MostWanted/APC		Scan	扫描
+MostWanted/Drones/BoardSynopsis0	MostWanted/Drones		Find and defuse the explosives	找到并拆除爆炸物
+MostWanted/Drones/BoardTicker0	MostWanted/Drones		The militia have deployed a network of explosive devices throughout Gotham	民兵在哥谭各处部署了爆炸装置网络
+MostWanted/Drones/BoardTitle0	MostWanted/Drones		EXPLOSIVES FOUND	发现爆炸物
+MostWanted/Drones/GCPD_Title	MostWanted/Drones		Locate and defuse militia explosives	找到并拆除民兵爆炸物
+MostWanted/Drones/H	MostWanted/Drones		CAMPAIGN FOR DISARMAMENT	裁军大行动
+MostWanted/Drones/Hidden_H	MostWanted/Drones		No militia explosives discovered	未发现民兵爆炸物
+MostWanted/Drones/P10	MostWanted/Drones		Most Wanted case file closed	最高通缉案件已结案
+MostWanted/Drones/P2	MostWanted/Drones		Neutralize all watchtowers and checkpoints to confront Deathstroke	清除所有瞭望塔和检查站，与丧钟对决
+MostWanted/Drones/P3	MostWanted/Drones		Most Wanted case file closed	最高通缉案件已结案
+MostWanted/Drones/P4	MostWanted/Drones		Confront Deathstroke at Grand Avenue	在格兰德大道与丧钟对决
+MostWanted/Drones/P5	MostWanted/Drones		Return Deathstroke to the GCPD Lockup	将丧钟送回GCPD拘留所
+MostWanted/Drones/P77	MostWanted/Drones		There are currently no reported explosive devices in the city	城内目前没有爆炸装置报告
+MostWanted/Drones/S0	MostWanted/Drones		Find and defuse all explosive devices deployed by the militia	找到并拆除民兵部署的所有爆炸装置
+MostWanted/Drones/S1	MostWanted/Drones		Find and defuse all explosive devices deployed by the militia	找到并拆除民兵部署的所有爆炸装置
+MostWanted/Drones/S2	MostWanted/Drones		The militia’s network of explosive devices has been destroyed	民兵的爆炸装置网络已被摧毁
+MostWanted/Drones/S3	MostWanted/Drones		Deathstroke has assumed command of the militia and must be stopped	丧钟已接掌民兵的指挥权，必须阻止他
+MostWanted/Drones/S4	MostWanted/Drones		Deathstroke has assumed command of the militia and must be stopped	丧钟已接掌民兵的指挥权，必须阻止他
+MostWanted/Drones/S5	MostWanted/Drones		Return Deathstroke to the GCPD Lockup	将丧钟送回GCPD拘留所
+MostWanted/Drones/Ticker	MostWanted/Drones		Militia explosives deployed throughout Gotham	民兵在哥谭各处部署了爆炸物
+MostWanted/Militia/BoardSynopsis0	MostWanted/Militia		Find and neutralize the militia compounds	找到并清除民兵营地
+MostWanted/Militia/BoardTicker0	MostWanted/Militia		The militia have established a number of armed checkpoints throughout Gotham	民兵在哥谭各处建立了多座武装检查站
+MostWanted/Militia/BoardTitle0	MostWanted/Militia		Occupying Force	占领军
+MostWanted/Militia/GCPD_Title	MostWanted/Militia		Occupying Force	占领军
+MostWanted/Militia/H	MostWanted/Militia		OWN THE ROADS	横行大道
+MostWanted/Militia/Help	MostWanted/Militia		Take out the Checkpoint Commander to neutralize the compound	放倒检查站指挥官，瓦解该营地
+MostWanted/Militia/Help_Detective	MostWanted/Militia		Use Detective Mode to locate the Commander	使用侦探模式找到指挥官
+MostWanted/Militia/Hidden_H	MostWanted/Militia		No militia checkpoints discovered	未发现民兵检查站
+MostWanted/Militia/P2	MostWanted/Militia		Most Wanted case file closed	最高通缉案件已结案
+MostWanted/Militia/P77	MostWanted/Militia		There are currently no reported checkpoints in the city	城内目前没有检查站报告
+MostWanted/Militia/S0	MostWanted/Militia		Locate and destroy the militia checkpoints to clear the streets of patrolling militia soldiers and support vehicles	找到并摧毁民兵检查站，清除街上巡逻的民兵士兵和支援车辆
+MostWanted/Militia/S1	MostWanted/Militia		Locate and destroy the militia checkpoints to clear the streets of patrolling militia soldiers and support vehicles	找到并摧毁民兵检查站，清除街上巡逻的民兵士兵和支援车辆
+MostWanted/Militia/S2	MostWanted/Militia		Locate and destroy the militia checkpoints to clear the streets of patrolling militia soldiers and support vehicles	找到并摧毁民兵检查站，清除街上巡逻的民兵士兵和支援车辆
+MostWanted/KnightFall/H	MostWanted/KnightFall		COUNTDOWN TO KNIGHTFALL	骑士陨落倒计时
+MostWanted/ARChallenge/H	MostWanted/ARChallenge		Augmented Reality Challenges	增强现实挑战
+MostWanted/ARChallenge/S0	MostWanted/ARChallenge		Test and hone FreeFlow Combat, Invisible Predator and Batmobile Driving skills.	测试并磨练自由流战斗、隐形猎手和蝙蝠车驾驶技巧。
+MostWanted/Default/BoardTicker0	MostWanted/Default		Gotham City Police Department	GCPD
+MostWanted/Default/BoardTicker1	MostWanted/Default		Civilian Population Evacuation Complete	平民疏散完毕
+MostWanted/Default/BoardTicker2	MostWanted/Default		Gotham City Police Department	GCPD
+MostWanted/Default/BoardTicker3	MostWanted/Default		Gotham City Police Department	GCPD
+MostWanted/Default/BoardTicker4	MostWanted/Default		Gotham City Police Department	GCPD
+MostWanted/Default/BoardTicker5	MostWanted/Default		Gotham City Police Department	GCPD
+MostWanted/DLC1/H	MostWanted/DLC1		DLC Test Killer Croc	DLC测试 杀手鳄
+MostWanted/DLC1/P0	MostWanted/DLC1		Test Progress Killer Croc	测试进度 杀手鳄
+MostWanted/DLC1/S0	MostWanted/DLC1		Test Synopsis Killer Croc	测试简介 杀手鳄
+MostWanted/DLC2/H	MostWanted/DLC2		DLC Test Mad Hatter	DLC测试 疯帽匠
+MostWanted/DLC2/P0	MostWanted/DLC2		Test Progress Mad Hatter	测试进度 疯帽匠
+MostWanted/DLC2/S0	MostWanted/DLC2		Test Synopsis Mad Hatter	测试简介 疯帽匠
+MostWanted/DLC3/H	MostWanted/DLC3		DLC Test Black Mask	DLC测试 黑面具
+MostWanted/DLC3/P0	MostWanted/DLC3		Test Progress Black Mask	测试进度 黑面具
+MostWanted/DLC3/S0	MostWanted/DLC3		Test Synopsis Black Mask	测试简介 黑面具
+MostWanted/DLC4/H	MostWanted/DLC4		DLC Test Mr Freeze	DLC测试 急冻人
+MostWanted/DLC4/P0	MostWanted/DLC4		Test Progress Mr Freeze	测试进度 急冻人
+MostWanted/DLC4/S0	MostWanted/DLC4		Test Synopsis Mr Freeze	测试简介 急冻人
+MostWanted/DLC5/H	MostWanted/DLC5		DLC Test Ra’s Al Ghul	DLC测试 拉斯·阿勒古尔
+MostWanted/DLC5/P0	MostWanted/DLC5		Test Progress Ra’s Al Ghul	测试进度 拉斯·阿勒古尔
+MostWanted/DLC5/S0	MostWanted/DLC5		Test Synopsis Ra’s Al Ghul	测试简介 拉斯·阿勒古尔
+MostWanted/DLC6/H	MostWanted/DLC6		DLC Test Prometheus	DLC测试 普罗米修斯
+MostWanted/DLC6/P0	MostWanted/DLC6		Test Progress Prometheus	测试进度 普罗米修斯
+MostWanted/DLC6/S0	MostWanted/DLC6		Test Synopsis Prometheus	测试简介 普罗米修斯
+MostWanted/Game/H	MostWanted/Game		CITY OF FEAR	恐惧之都
+MostWanted/GCPD/BoardTitle1	MostWanted/GCPD		G.C.P.D.	GCPD
+MostWanted/GCPD/BoardTitle2	MostWanted/GCPD		MOST WANTED	最高通缉
+MostWanted/GCPD/GCPD_Title	MostWanted/GCPD		PROVIDE SUPPORT FOR GCPD	为GCPD提供支援
+MostWanted/GCPD/H	MostWanted/GCPD		Keeping Gotham Safe	守护哥谭平安
+MostWanted/Prometheus/H	MostWanted/Prometheus		Prometheus	普罗米修斯
+MostWanted/Prometheus/P1	MostWanted/Prometheus		Locate and rescue the GCPD Cops from the rigged Police Car.	找到并从被装了机关的警车里救出GCPD警官。
+MostWanted/Prometheus/S0	MostWanted/Prometheus		Stop Prometheus plan for revenge against the Gotham City Police Department.	阻止普罗米修斯向GCPD复仇的计划。
+MostWanted/Riots/01	MostWanted/Riots		Suppress the rioters	制服暴徒
+MostWanted/Riots/H	MostWanted/Riots		Blood on the streets	街头血案
+MostWanted/Scarecrow/P0	MostWanted/Scarecrow		Most Wanted case file closed	最高通缉案件已结案
+MostWanted/Scarecrow/S0	MostWanted/Scarecrow		Apprehend Scarecrow and bring him to justice	抓捕稻草人，将他绳之以法
+MostWanted/Summary/H	MostWanted/Summary		OVERALL PROGRESS	总进度
+MostWanted/Tutorial/SelectIcon	MostWanted/Tutorial		Highlight a Most Wanted Mission icon, and view more information about the mission.	选中一个最高通缉任务图标，可查看该任务的更多信息。
+MostWanted/Tutorial/SetObjective	MostWanted/Tutorial		Highlight a Most Wanted Mission icon and set it as the Current Objective.	选中一个最高通缉任务图标，可将其设为当前目标。
+MostWanted/Tutorial/SideScreen	MostWanted/Tutorial		Highlight a Most Wanted Mission icon, and view more information about the mission and pick your next objective.	选中一个最高通缉任务图标，可查看该任务的更多信息，并选择下一个目标。
+MostWanted/Tutorial/Title	MostWanted/Tutorial		Select your next mission	选择下一个任务
+MostWanted/UI/ARP	MostWanted/UI		AR	AR
+MostWanted/UI/Briefing	MostWanted/UI		Mission Briefing	任务简报
+MostWanted/UI/CurrentLeader	MostWanted/UI		CURRENT LEADER	当前领先者
+MostWanted/UI/GothamsGreatest	MostWanted/UI		GOTHAM’S GREATEST	哥谭最强
+MostWanted/UI/LazarusPit	MostWanted/UI		The story has been saved in a place that requires Season of Infamy to be installed. Please re-install it to continue your gameplay.	当前剧情存档的位置需要安装《罪恶季节》。请重新安装后继续游戏。
+MostWanted/UI/Leaderboard	MostWanted/UI		LEADERBOARD	排行榜
+MostWanted/UI/Lockup	MostWanted/UI		The story has been saved in a place that requires Season of Infamy to be installed. Please re-install it to continue your gameplay.	当前剧情存档的位置需要安装《罪恶季节》。请重新安装后继续游戏。
+MostWanted/UI/MapIconDiscovered	MostWanted/UI		Most Wanted location added to map.	最高通缉位置已添加到地图。
+MostWanted/UI/MWP	MostWanted/UI		MW %	通缉 %
+MostWanted/UI/NameLocked	MostWanted/UI		Locked	未解锁
+MostWanted/UI/NameUnknown	MostWanted/UI		Suspect Unknown	嫌疑人身份不明
+MostWanted/UI/Rank	MostWanted/UI		RANK	名次
+MostWanted/UI/RivalP	MostWanted/UI		RIVAL POINTS	对手得分
+MostWanted/UI/Score	MostWanted/UI		TOTAL	总计
+MostWanted/UI/StoryP	MostWanted/UI		STORY %	故事 %
+MostWanted/UI/SynopsisLocked	MostWanted/UI		Keep playing to unlock this Most Wanted Mission	继续游戏以解锁此最高通缉任务
+MostWanted/UI/Title	MostWanted/UI		TITLE	头衔
+MostWanted/UI/VPFreeze	MostWanted/UI		The story has been saved in a place that requires Season of Infamy to be installed. Please re-install it to continue your gameplay.	当前剧情存档的位置需要安装《罪恶季节》。请重新安装后继续游戏。
+MostWanted/UI/VPKillerCroc	MostWanted/UI		The story has been saved in a place that requires Season of Infamy to be installed. Please re-install it to continue your gameplay.	当前剧情存档的位置需要安装《罪恶季节》。请重新安装后继续游戏。
+MostWanted/UI/VPMadHatter	MostWanted/UI		The story has been saved in a place that requires Season of Infamy to be installed. Please re-install it to continue your gameplay.	当前剧情存档的位置需要安装《罪恶季节》。请重新安装后继续游戏。
+MostWanted/UI/VPRasAlGhul	MostWanted/UI		The story has been saved in a place that requires Season of Infamy to be installed. Please re-install it to continue your gameplay.	当前剧情存档的位置需要安装《罪恶季节》。请重新安装后继续游戏。

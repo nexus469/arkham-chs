@@ -1,0 +1,125 @@
+id	scene	speaker	en	zh
+Signs/Admin/1	Signs/Admin		ADMINISTRATION	行政楼
+Signs/Admin/10	Signs/Admin		RESTRICTED FILES	机密档案
+Signs/Admin/11	Signs/Admin		DO NOT OPEN BEFORE APRIL 1ST. LOVE JOKER	4月1日之前请勿打开。爱你的，小丑
+Signs/Admin/12	Signs/Admin		My Love, may this secret seem like an oasis within a desert of insanity. – Daddy	我的宝贝，愿这个秘密像疯狂沙漠里的一片绿洲。——爸爸
+Signs/Admin/13	Signs/Admin		CLOSED CIRCUIT TELEVISION AND AUDIO MONITORING	闭路电视与音频监控中
+Signs/Admin/14	Signs/Admin		SECURITY NOTICE CONCEALED FIREARMS ARE PROHIBITED IN THIS FACILITY	安保告示：本设施内禁止暗藏枪支
+Signs/Admin/15	Signs/Admin		ALL I.D. CARDS ARE TO BE SHOWN	所有证件均须出示
+Signs/Admin/16	Signs/Admin		Arrest Recognition Award, Commissioner James Gordon. For Your Outstanding Contribution to Arkham Asylum	逮捕表彰奖：詹姆斯·戈登局长。表彰你对阿卡姆疯人院的杰出贡献
+Signs/Admin/17	Signs/Admin		Electrical Hazard, Keep locked	触电危险，请保持上锁
+Signs/Admin/2	Signs/Admin		ADMINISTRATION Warden Quincy Sharp and all at Arkham Asylum would like to thank the Wayne Foundation for their continued support.	行政楼。昆西·夏普院长及阿卡姆疯人院全体同仁，感谢韦恩基金会一直以来的支持。
+Signs/Admin/3	Signs/Admin		ADMINISTRATION RECEPTION Warden Quincy Sharp and all at Arkham Asylum would like to thank the Wayne Foundation for their continued support.	行政楼接待处。昆西·夏普院长及阿卡姆疯人院全体同仁，感谢韦恩基金会一直以来的支持。
+Signs/Admin/4	Signs/Admin		ADMINISTRATION EAST WING Library & Reading Room	行政楼东翼：图书馆与阅览室
+Signs/Admin/5	Signs/Admin		ADMINISTRATION RECEPTION	行政楼接待处
+Signs/Admin/6	Signs/Admin		ADMINISTRATION NORTH WING Wardens Office	行政楼北翼：院长办公室
+Signs/Admin/7	Signs/Admin		ADMINISTRATION WEST WING Records Room Offices Dr. Young	行政楼西翼：档案室、办公室、杨医生
+Signs/Admin/8	Signs/Admin		RECORDS OFFICE	档案办公室
+Signs/Admin/9	Signs/Admin		ADMINISTRATION WEST WING	行政楼西翼
+Signs/Caves/1	Signs/Caves		DANGER KEEP OUT	危险，请勿靠近
+Signs/Caves/10	Signs/Caves		WARNING. KEEP OUT.	警告。请勿靠近。
+Signs/Caves/2	Signs/Caves		DANGER. DO NOT ENTER	危险。禁止入内
+Signs/Caves/3	Signs/Caves		Arkham Central Records. Password required	阿卡姆中央档案库。需要密码
+Signs/Caves/4	Signs/Caves		DANGER. DO NOT ENTER	危险。禁止入内
+Signs/Caves/5	Signs/Caves		SECURITY NOTICE CONCEALED FIREARMS ARE PROHIBITED IN THIS FACILITY	安保告示：本设施内禁止暗藏枪支
+Signs/Caves/6	Signs/Caves		MAINTENANCE STAFF ONLY	仅限维护人员
+Signs/Caves/7	Signs/Caves		IN MEMORY OF THOMAN WAYNE AND MARTHA WAYNE. GOTHAM'S TRUE PATRONS.	纪念托马斯·韦恩与玛莎·韦恩。哥谭真正的恩人。
+Signs/Caves/8	Signs/Caves		BOTANICAL GLASSHOUSE	植物温室
+Signs/Caves/9	Signs/Caves		CONSTANCE ARKHAM. MY DEAR WIFE THE FIRST LADY OR ARKHAM.	康斯坦丝·阿卡姆。我亲爱的妻子，阿卡姆的第一夫人。
+Signs/Cells/1	Signs/Cells		Warning	警告
+Signs/Cells/2	Signs/Cells		Danger Electrified floor ahead	危险，前方有通电地板
+Signs/Cells/3	Signs/Cells		DANGER DO NOT ENTER	危险。禁止入内
+Signs/Cells/4	Signs/Cells		Security Notice – During security lockdown, access to the gate control is strictly prohibited	安保告示：安保封锁期间，严禁使用闸门控制器
+Signs/Gardens/1	Signs/Gardens		Maintenance Staff Only	仅限维护人员
+Signs/Gardens/2	Signs/Gardens		Constance Arkham. My Dear Wife. The First Lady of Arkham	康斯坦丝·阿卡姆。我亲爱的妻子。阿卡姆的第一夫人
+Signs/Generic/1	Signs/Generic		SECURITY	安保
+Signs/Generic/10	Signs/Generic		WARNING KEEP OUT	警告。请勿靠近。
+Signs/Generic/11	Signs/Generic		EXIT	出口
+Signs/Generic/12	Signs/Generic		CONTROLLED AREA	管制区域
+Signs/Generic/13	Signs/Generic		DO NOT ENTER	禁止入内
+Signs/Generic/14	Signs/Generic		DANGER DO NOT ENTER	危险。禁止入内
+Signs/Generic/2	Signs/Generic		FOAM EXTINGUISHER	泡沫灭火器
+Signs/Generic/3	Signs/Generic		ALL I.D. CARDS ARE TO BE SHOWN	所有证件均须出示
+Signs/Generic/4	Signs/Generic		CLOSED CIRCUIT TELEVISION AND AUDIO MONITORING	闭路电视与音频监控中
+Signs/Generic/5	Signs/Generic		ARKHAM'S NEW WARDEN	阿卡姆新院长
+Signs/Generic/6	Signs/Generic		Electrical hazard. Keep Locked.	触电危险，请保持上锁
+Signs/Generic/7	Signs/Generic		INSANE	疯狂
+Signs/Generic/8	Signs/Generic		DANGER EXPOSED HIGH VOLTAGE	危险，高压电外露
+Signs/Generic/9	Signs/Generic		DANGER KEEP OUT	危险，请勿靠近
+Signs/Max/1	Signs/Max		ARKHAM ASYLUM INTENSIVE TREATMENT	阿卡姆疯人院强化治疗区
+Signs/Max/10	Signs/Max		WARNING KEEP OUT	警告。请勿靠近。
+Signs/Max/11	Signs/Max		DECONTAMINATION ROOM	净化室
+Signs/Max/12	Signs/Max		PACIFICATION CHAMBER	压制室
+Signs/Max/13	Signs/Max		SECURE TREATMENT	安全治疗区
+Signs/Max/14	Signs/Max		DECONTAMINATION	净化室
+Signs/Max/15	Signs/Max		POWER OUTPUT	输出功率
+Signs/Max/16	Signs/Max		DANGER EXPOSED HIGH VOLTAGE	危险，高压电外露
+Signs/Max/17	Signs/Max		EMERGENCY SHUTDOWN	紧急关闭
+Signs/Max/18	Signs/Max		HOLDING CELLS	拘留室
+Signs/Max/19	Signs/Max		LOBBY	大厅
+Signs/Max/2	Signs/Max		INTENSIVE TREATMENT	强化治疗区
+Signs/Max/20	Signs/Max		PATIENT ISOLATION	病人隔离
+Signs/Max/21	Signs/Max		YOU DON'T HAVE TO BE MAD TO WORK HERE... BUT IT CERTAINLY HELPS.	在这儿工作，不一定非得是疯子……不过疯一点肯定有帮助。
+Signs/Max/22	Signs/Max		LOCKDOWN	封锁
+Signs/Max/23	Signs/Max		Locker Room	更衣室
+Signs/Max/24	Signs/Max		Server Room	服务器机房
+Signs/Max/25	Signs/Max		AUTHORIZED PERSONNEL ONLY	仅限授权人员
+Signs/Max/26	Signs/Max		WARNING KEEP OUT	警告。请勿靠近。
+Signs/Max/27	Signs/Max		FOAM EXTINGUISHER	泡沫灭火器
+Signs/Max/28	Signs/Max		ALL I.D. CARDS ARE TO BE SHOWN	所有证件均须出示
+Signs/Max/29	Signs/Max		CLOSED CIRCUIT TELEVISION AND AUDIO MONITORIN	闭路电视与音频监控中
+Signs/Max/3	Signs/Max		SCANNING IN PROGRESS	正在扫描
+Signs/Max/30	Signs/Max		ARKHAM'S NEW WARDEN	阿卡姆新院长
+Signs/Max/31	Signs/Max		Electrical hazard Keep locked	触电危险，请保持上锁
+Signs/Max/32	Signs/Max		INSANE	疯狂
+Signs/Max/4	Signs/Max		Arkham Security	阿卡姆安保部
+Signs/Max/5	Signs/Max		SECURITY NOTICE CONCEALED FIREARMS ARE PROHIBITED IN THIS FACILITY	安保告示：本设施内禁止暗藏枪支
+Signs/Max/6	Signs/Max		VOICE OF ARKHAM	阿卡姆之声
+Signs/Max/7	Signs/Max		SECURE TRANSIT	安保通道
+Signs/Max/8	Signs/Max		LEVEL	楼层
+Signs/Max/9	Signs/Max		HOLDING CELLS	拘留室
+Signs/Medical/1	Signs/Medical		EXIT	出口
+Signs/Medical/10	Signs/Medical		X-Ray Room Sanatorium	X光室、疗养区
+Signs/Medical/11	Signs/Medical		Surgery Observation	手术室、观察室
+Signs/Medical/12	Signs/Medical		RADIATION	辐射
+Signs/Medical/13	Signs/Medical		CAUTION HIGH INTENSITY X-RAY BEAM	小心，高强度X光束
+Signs/Medical/14	Signs/Medical		CAUTION Beyond this point: Radio frequency fields at this site may exceed FCC rules for human exposure. For your safety, obey all posted signs and site guidelines for working in radio frequency environments.	小心：越过此处后，射频场强可能超过FCC规定的人体接触限值。为了你的安全，请遵守所有告示及在射频环境中工作的现场守则。
+Signs/Medical/15	Signs/Medical		CONTROLLED AREA	管制区域
+Signs/Medical/16	Signs/Medical		DO NOT ENTER	禁止入内
+Signs/Medical/17	Signs/Medical		CAUTION RADIOACTIVE MATERIALS	小心，放射性物质
+Signs/Medical/18	Signs/Medical		SECURITY NOTICE DURING SECURITY LOCKDOWN, ACCESS TO GATE CONTROL IS STRICTLY PROHIBITED	安保告示：安保封锁期间，严禁使用闸门控制器
+Signs/Medical/19	Signs/Medical		DANGER DO NOT ENTER	危险。禁止入内
+Signs/Medical/2	Signs/Medical		Surgery	手术室
+Signs/Medical/3	Signs/Medical		Reception	接待处
+Signs/Medical/4	Signs/Medical		Morgue	停尸房
+Signs/Medical/5	Signs/Medical		DANGER KEEP OUT	危险，请勿靠近
+Signs/Medical/6	Signs/Medical		X-Ray Room	X光室
+Signs/Medical/7	Signs/Medical		Observation	观察室
+Signs/Medical/8	Signs/Medical		Sanatorium	疗养区
+Signs/Medical/9	Signs/Medical		Observation Sanatorium	观察室、疗养区
+Signs/OW/1	Signs/OW		CONTROLLED AREA	管制区域
+Signs/OW/10	Signs/OW		ARKHAM WEST	阿卡姆岛西
+Signs/OW/10#2	Signs/OW		AMBULANCE ADVANCED LIFE SUPPORT	救护车：高级生命支持
+Signs/OW/11	Signs/OW		Intensive Treatment Penitentiary	强化治疗区、监狱
+Signs/OW/12	Signs/OW		ARKHAM ISLAND PENITENTIARY	阿卡姆岛监狱
+Signs/OW/13	Signs/OW		VISITOR CENTER	访客中心
+Signs/OW/14	Signs/OW		Medical Administration	医疗大楼、行政楼
+Signs/OW/15	Signs/OW		Medical Penitentiary	医疗大楼、监狱
+Signs/OW/16	Signs/OW		MEDICAL	医疗
+Signs/OW/17	Signs/OW		ARKHAM EAST	阿卡姆岛东
+Signs/OW/18	Signs/OW		ARKHAM WEST	阿卡姆岛西
+Signs/OW/19	Signs/OW		CONTROLLED AREA DO NOT ENTER	管制区域，禁止入内
+Signs/OW/2	Signs/OW		DO NOT ENTER	禁止入内
+Signs/OW/20	Signs/OW		ALL I.D. CARDS ARE TO BE SHOWN	所有证件均须出示
+Signs/OW/21	Signs/OW		SECURITY NOTICE CONCEALED FIREARMS ARE PROHIBITED IN THIS FACILITY	安保告示：本设施内禁止暗藏枪支
+Signs/OW/22	Signs/OW		MONSTER SALE	怪物大甩卖
+Signs/OW/23	Signs/OW		Amadeus Arkham	阿玛迪斯·阿卡姆
+Signs/OW/3	Signs/OW		BOTANICAL GLASSHOUSE	植物温室
+Signs/OW/4	Signs/OW		INTENSIVE TREATMENT	强化治疗区
+Signs/OW/5	Signs/OW		WELCOME TO BOTANICAL GARDENS	欢迎来到植物园
+Signs/OW/6	Signs/OW		ARKHAM ASYLUM Administration Checkpoint	阿卡姆疯人院行政楼检查站
+Signs/OW/7	Signs/OW		INTENSIVE TREATMENT	强化治疗区
+Signs/OW/8	Signs/OW		ARKHAM ASYLUM INTENSIVE TREATMENT	阿卡姆疯人院强化治疗区
+Signs/OW/9	Signs/OW		Cell Block	牢房区
+Signs/Visitor/1	Signs/Visitor		ALL I.D. CARDS ARE TO BE SHOWN	所有证件均须出示
+Signs/Visitor/2	Signs/Visitor		CLOSED CIRCUIT TELEVISION AND AUDIO MONITORING	闭路电视与音频监控中

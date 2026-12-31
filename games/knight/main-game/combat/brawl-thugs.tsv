@@ -1,0 +1,834 @@
+id	scene	speaker	en	zh
+Combat_Ct1_Brute_Down_01	combat_ct1_brute_down	混混	We lost the big guy!	大块头倒了！
+Combat_Ct1_Brute_Down_02	combat_ct1_brute_down	混混	Oh man, he took out the big guy!	天哪，他把大块头放倒了！
+Combat_Ct1_Brute_Down_03	combat_ct1_brute_down	混混	How’d he take him out?!	他是怎么放倒他的？！
+Combat_Ct1_Brute_Down_04	combat_ct1_brute_down	混混	Oh crap, the big guy’s down!	哦糟了，大块头倒下了！
+Combat_Ct1_Car_Thugs_See_Bm_Fight_Join_01	combat_ct1_car_thugs_see_bm_fight_join	混混	It’s Batman! Come on, let’s get over there!	是蝙蝠侠！走，咱们过去！
+Combat_Ct1_Car_Thugs_See_Bm_Nofight_Join_01	combat_ct1_car_thugs_see_bm_nofight_join	混混	There he is! It’s Batman!	他在那儿！是蝙蝠侠！
+Combat_Ct1_Car_Thugs_See_Bm_Nofight_Join_02	combat_ct1_car_thugs_see_bm_nofight_join	混混	Come on! We can take him!	来啊！咱们干得过他！
+Combat_Ct1_Car_Thugs_See_Bm_Postfight_Scared_01	combat_ct1_car_thugs_see_bm_postfight_scared	混混	Oh man, he took ’em all out!	天哪，他把他们全放倒了！
+Combat_Ct1_Car_Thugs_See_Bm_Postfight_Scared_02	combat_ct1_car_thugs_see_bm_postfight_scared	混混	Get out of here! Go! Go!	快离开这儿！跑！跑！
+Combat_Ct1_Charge_Pre_Charge_All_01	combat_ct1_charge_pre_charge_all	混混	Quick! Charge!	快！冲啊！
+Combat_Ct1_Charge_Pre_Charge_All_02	combat_ct1_charge_pre_charge_all	混混	Go on! Charge!	上啊！冲！
+Combat_Ct1_Charge_Pre_Charge_All_03	combat_ct1_charge_pre_charge_all	混混	Charge!	冲啊！
+Combat_Ct1_Charge_Pre_Charge_C_Bm_01	combat_ct1_charge_pre_charge_c_bm	混混	Knock that Bat off his feet!	把那只蝙蝠撞翻！
+Combat_Ct1_Charge_Pre_Charge_C_Bm_02	combat_ct1_charge_pre_charge_c_bm	混混	Yeah! Rush him!	好！冲上去撞他！
+Combat_Ct1_Charge_Pre_Charge_C_Bm_03	combat_ct1_charge_pre_charge_c_bm	混混	Bat’s open! Charge him!	蝙蝠露出破绽了！朝他冲过去！
+Combat_Ct1_Charge_Pre_Charge_C_Bm_04	combat_ct1_charge_pre_charge_c_bm	混混	Charge!	冲啊！
+Combat_Ct1_Charge_Pre_Charge_C_Bm_05	combat_ct1_charge_pre_charge_c_bm	混混	Knock him down!	把他撞翻！
+Combat_Ct1_Charge_Pre_Charge_C_Bm_06	combat_ct1_charge_pre_charge_c_bm	混混	Charge the Bat!	朝那只蝙蝠冲过去！
+Combat_Ct1_Charge_Pre_Charge_C_Bm_07	combat_ct1_charge_pre_charge_c_bm	混混	Knock him dead!	把他往死里撞！
+Combat_Ct1_Charge_Pre_Charge_C_Cw_01	combat_ct1_charge_pre_charge_c_cw	混混	Rush her!	冲上去撞她！
+Combat_Ct1_Charge_Pre_Charge_C_Cw_02	combat_ct1_charge_pre_charge_c_cw	混混	Charge the Cat!	朝那只猫冲过去！
+Combat_Ct1_Charge_Pre_Charge_C_Cw_03	combat_ct1_charge_pre_charge_c_cw	混混	Charge her!	朝她冲过去！
+Combat_Ct1_Charge_Pre_Charge_C_Cw_04	combat_ct1_charge_pre_charge_c_cw	混混	Go on! Get her!	上啊！拿下她！
+Combat_Ct1_Charge_Pre_Charge_C_Cw_05	combat_ct1_charge_pre_charge_c_cw	混混	Run her down!	撞倒她！
+Combat_Ct1_Charge_Pre_Charge_C_Cw_06	combat_ct1_charge_pre_charge_c_cw	混混	HIt her hard!	狠狠打她！
+Combat_Ct1_Charge_Pre_Charge_C_Cw_07	combat_ct1_charge_pre_charge_c_cw	混混	Go on! Get her!	上啊！拿下她！
+Combat_Ct1_Charge_Pre_Charge_C_Nw_01	combat_ct1_charge_pre_charge_c_nw	混混	Nightwing’s open. Charge!	夜翼露出破绽了。冲啊！
+Combat_Ct1_Charge_Pre_Charge_C_Nw_02	combat_ct1_charge_pre_charge_c_nw	混混	Go on, get him!	上啊，拿下他！
+Combat_Ct1_Charge_Pre_Charge_C_Nw_03	combat_ct1_charge_pre_charge_c_nw	混混	Rush the pretty boy!	冲上去撞那个小白脸！
+Combat_Ct1_Charge_Pre_Charge_C_Nw_04	combat_ct1_charge_pre_charge_c_nw	混混	Charge him, quick!	朝他冲过去，快！
+Combat_Ct1_Charge_Pre_Charge_C_Nw_05	combat_ct1_charge_pre_charge_c_nw	混混	Now’s your chance!	你的机会来了！
+Combat_Ct1_Charge_Pre_Charge_C_Nw_06	combat_ct1_charge_pre_charge_c_nw	混混	Ram him!	撞他！
+Combat_Ct1_Charge_Pre_Charge_C_Rb_01	combat_ct1_charge_pre_charge_c_rb	混混	Go on, ram him!	上啊，撞他！
+Combat_Ct1_Charge_Pre_Charge_C_Rb_02	combat_ct1_charge_pre_charge_c_rb	混混	Run the Boy Wonder down!	撞倒那个神奇小子！
+Combat_Ct1_Charge_Pre_Charge_C_Rb_03	combat_ct1_charge_pre_charge_c_rb	混混	Go on! Charge the brat!	上啊！朝那小鬼冲过去！
+Combat_Ct1_Charge_Pre_Charge_C_Rb_04	combat_ct1_charge_pre_charge_c_rb	混混	Kid’s open! Rush him!	那小子露出破绽了！冲上去！
+Combat_Ct1_Charge_Pre_Charge_C_Rb_05	combat_ct1_charge_pre_charge_c_rb	混混	Rush him! He’s just a kid!	冲上去！他就是个毛孩子！
+Combat_Ct1_Charge_Pre_Charge_C_Rb_06	combat_ct1_charge_pre_charge_c_rb	混混	Get him! Now!	拿下他！快！
+Combat_Ct1_Grapple_All_01	combat_ct1_grapple_all	混混	You’re all mine!	你全归我了！
+Combat_Ct1_Grapple_All_02	combat_ct1_grapple_all	混混	Hold it!	站住！
+Combat_Ct1_Grapple_All_03	combat_ct1_grapple_all	混混	I’ll slow you down!	我来拖住你！
+Combat_Ct1_Grapple_All_04	combat_ct1_grapple_all	混混	Dodge this!	躲开这个！
+Combat_Ct1_Grapple_All_05	combat_ct1_grapple_all	混混	You ain’t getting away!	你跑不掉的！
+Combat_Ct1_Grapple_G_Bm_01	combat_ct1_grapple_g_bm	混混	I’m comin’ for you, Bat!	我来找你了，蝙蝠！
+Combat_Ct1_Grapple_G_Bm_02	combat_ct1_grapple_g_bm	混混	I’ll get the Bat!	那只蝙蝠我来抓！
+Combat_Ct1_Grapple_G_Bm_03	combat_ct1_grapple_g_bm	混混	Bat’s mine!	蝙蝠是我的！
+Combat_Ct1_Grapple_G_Bm_04	combat_ct1_grapple_g_bm	混混	I’ll stop him!	我来拦住他！
+Combat_Ct1_Grapple_G_Bm_05	combat_ct1_grapple_g_bm	混混	I’ll slow him down!	我来拖住他！
+Combat_Ct1_Grapple_G_Bm_06	combat_ct1_grapple_g_bm	混混	I’ll grab him!	我来抓住他！
+Combat_Ct1_Grapple_G_Bm_07	combat_ct1_grapple_g_bm	混混	Wanna hug, Bat-freak!?	想抱抱吗，蝙蝠怪胎？！
+Combat_Ct1_Grapple_G_Cw_01	combat_ct1_grapple_g_cw	混混	Quit jumpin’ around!	别再跳来跳去了！
+Combat_Ct1_Grapple_G_Cw_02	combat_ct1_grapple_g_cw	混混	I’ll slow her down!	我来拖住她！
+Combat_Ct1_Grapple_G_Cw_03	combat_ct1_grapple_g_cw	混混	I’ll stop her!	我来拦住她！
+Combat_Ct1_Grapple_G_Cw_04	combat_ct1_grapple_g_cw	混混	She’s mine!	她归我了！
+Combat_Ct1_Grapple_G_Cw_05	combat_ct1_grapple_g_cw	混混	I’ll take care of her!	我来收拾她！
+Combat_Ct1_Grapple_G_Cw_06	combat_ct1_grapple_g_cw	混混	Let’s dance, Cat!	来跳支舞吧，小猫！
+Combat_Ct1_Grapple_G_Nw_01	combat_ct1_grapple_g_nw	混混	Take this, Nightwing!	吃我这招，夜翼！
+Combat_Ct1_Grapple_G_Nw_02	combat_ct1_grapple_g_nw	混混	I’ll slow you down!	我来拖住你！
+Combat_Ct1_Grapple_G_Nw_03	combat_ct1_grapple_g_nw	混混	You’re mine, Nightwing!	你归我了，夜翼！
+Combat_Ct1_Grapple_G_Nw_04	combat_ct1_grapple_g_nw	混混	Come here, Nightwing!	过来，夜翼！
+Combat_Ct1_Grapple_G_Rb_01	combat_ct1_grapple_g_rb	混混	I’ll grab the kid!	那小子我来抓！
+Combat_Ct1_Grapple_G_Rb_02	combat_ct1_grapple_g_rb	混混	I’ll grab him!	我来抓住他！
+Combat_Ct1_Grapple_G_Rb_03	combat_ct1_grapple_g_rb	混混	Quit dodging, brat!	别再躲了，小鬼！
+Combat_Ct1_Grapple_G_Rb_04	combat_ct1_grapple_g_rb	混混	I’m going in!	我上了！
+Combat_Ct1_Grapple_G_Rb_05	combat_ct1_grapple_g_rb	混混	You’re mine, kid!	你归我了，小子！
+Combat_Ct1_Grapple_Grap_All_01	combat_ct1_grapple_grap_all	混混	Now! Someone!	就是现在！谁来啊！
+Combat_Ct1_Grapple_Grap_All_02	combat_ct1_grapple_grap_all	混混	Somebody help!	来人帮忙！
+Combat_Ct1_Grapple_Grap_All_03	combat_ct1_grapple_grap_all	混混	Got ya!	逮到你了！
+Combat_Ct1_Grapple_Grap_All_04	combat_ct1_grapple_grap_all	混混	You’re mine!	你归我了！
+Combat_Ct1_Grapple_Grap_All_05	combat_ct1_grapple_grap_all	混混	You ain’t moving!	你动不了了！
+Combat_Ct1_Grapple_Grap_All_06	combat_ct1_grapple_grap_all	混混	You’re not shaking me off!	你甩不掉我的！
+Combat_Ct1_Grapple_Grap_Bm_01	combat_ct1_grapple_grap_bm	混混	Kill him!	杀了他！
+Combat_Ct1_Grapple_Grap_Bm_02	combat_ct1_grapple_grap_bm	混混	Got you now, Bat-freak!	这下逮到你了，蝙蝠怪胎！
+Combat_Ct1_Grapple_Grap_Bm_03	combat_ct1_grapple_grap_bm	混混	Finish him off!	了结他！
+Combat_Ct1_Grapple_Grap_Bm_04	combat_ct1_grapple_grap_bm	混混	I’ve got him!	我抓住他了！
+Combat_Ct1_Grapple_Grap_Bm_05	combat_ct1_grapple_grap_bm	混混	Keep still, would ya?	你别动行不行？
+Combat_Ct1_Grapple_Grap_Bm_06	combat_ct1_grapple_grap_bm	混混	Everyone! Hit him!	大家一起上！打他！
+Combat_Ct1_Grapple_Grap_Bm_07	combat_ct1_grapple_grap_bm	混混	Not so tough when you can’t move!	动不了，你就没那么横了吧！
+Combat_Ct1_Grapple_Grap_Bm_08	combat_ct1_grapple_grap_bm	混混	You can’t jump around now!	这下你没法跳来跳去了吧！
+Combat_Ct1_Grapple_Grap_Cw_01	combat_ct1_grapple_grap_cw	混混	Not so tough now!	现在没那么横了吧！
+Combat_Ct1_Grapple_Grap_Cw_02	combat_ct1_grapple_grap_cw	混混	You ain’t getting away!	你跑不掉的！
+Combat_Ct1_Grapple_Grap_Cw_03	combat_ct1_grapple_grap_cw	混混	She can’t move! Hit her!	她动不了了！打她！
+Combat_Ct1_Grapple_Grap_Cw_04	combat_ct1_grapple_grap_cw	混混	Somebody kill her!	谁来杀了她！
+Combat_Ct1_Grapple_Grap_Cw_05	combat_ct1_grapple_grap_cw	混混	Stop wriggling!	别扭来扭去的！
+Combat_Ct1_Grapple_Grap_Cw_06	combat_ct1_grapple_grap_cw	混混	Hold it, kitty-cat!	别动，小猫咪！
+Combat_Ct1_Grapple_Grap_Nw_01	combat_ct1_grapple_grap_nw	混混	Help me out, I’ve got him!	来帮帮我，我抓住他了！
+Combat_Ct1_Grapple_Grap_Nw_02	combat_ct1_grapple_grap_nw	混混	I’ve got Nightwing! Finish him!	我抓住夜翼了！了结他！
+Combat_Ct1_Grapple_Grap_Nw_03	combat_ct1_grapple_grap_nw	混混	Got you now, Nightwing!	这下逮到你了，夜翼！
+Combat_Ct1_Grapple_Grap_Nw_04	combat_ct1_grapple_grap_nw	混混	Someone mess up that pretty face!	谁来把那张俊脸打烂！
+Combat_Ct1_Grapple_Grap_Nw_05	combat_ct1_grapple_grap_nw	混混	Got you now, pretty boy!	这下逮到你了，小白脸！
+Combat_Ct1_Grapple_Grap_Rb_01	combat_ct1_grapple_grap_rb	混混	I ain’t letting go, Robin!	我不会松手的，罗宾！
+Combat_Ct1_Grapple_Grap_Rb_02	combat_ct1_grapple_grap_rb	混混	Not so tough now, Robin!	现在没那么横了吧，罗宾！
+Combat_Ct1_Grapple_Grap_Rb_03	combat_ct1_grapple_grap_rb	混混	Got ya now, kid.	这下逮到你了，小子。
+Combat_Ct1_Grapple_Grap_Rb_04	combat_ct1_grapple_grap_rb	混混	Got ya, little birdie!	逮到你了，小鸟！
+Combat_Ct1_Grapple_Grap_Rb_05	combat_ct1_grapple_grap_rb	混混	I’ve got the brat!	我抓住那小鬼了！
+Combat_Ct1_Grapple_Grap_Rb_06	combat_ct1_grapple_grap_rb	混混	Now’s our chance!	咱们的机会来了！
+Combat_Ct1_Grapple_Grap_Rb_07	combat_ct1_grapple_grap_rb	混混	Kill him! He can’t move!	杀了他！他动不了了！
+Combat_Ct1_Gun_G_All_01	combat_ct1_gun_g_all	混混	I’ll blast a hole through you!	我要在你身上轰个窟窿！
+Combat_Ct1_Gun_G_All_02	combat_ct1_gun_g_all	混混	I’m gonna put a bullet through your head!	我要一枪打穿你的脑袋！
+Combat_Ct1_Gun_G_All_03	combat_ct1_gun_g_all	混混	I’m gonna put a bullet through your heart!	我要一枪打穿你的心脏！
+Combat_Ct1_Gun_G_All_04	combat_ct1_gun_g_all	混混	I’ll blow your knees off!	我要把你的膝盖轰掉！
+Combat_Ct1_Gun_G_All_05	combat_ct1_gun_g_all	混混	How many holes do you want?	你想要几个窟窿？
+Combat_Ct1_Gun_G_All_06	combat_ct1_gun_g_all	混混	How many bullets will it take to stop you?	要多少颗子弹才能拦住你？
+Combat_Ct1_Gun_G_All_07	combat_ct1_gun_g_all	混混	I can keep shooting you all night!	我可以一直朝你开枪，开上一整夜！
+Combat_Ct1_Gun_G_All_08	combat_ct1_gun_g_all	混混	You feeling lucky?	你觉得自己走运吗？
+Combat_Ct1_Gun_G_All_09	combat_ct1_gun_g_all	混混	Think you can dodge a bullet!?	你以为自己躲得过子弹？！
+Combat_Ct1_Gun_G_All_10	combat_ct1_gun_g_all	混混	Can you outrun a bullet?	你跑得过子弹吗？
+Combat_Ct1_Gun_G_All_11	combat_ct1_gun_g_all	混混	I’ll shoot you like a dog!	我要像打条狗一样打死你！
+Combat_Ct1_Gun_G_All_12	combat_ct1_gun_g_all	混混	I’ll shoot your legs off!	我要用枪把你的腿打断！
+Combat_Ct1_Gun_G_All_13	combat_ct1_gun_g_all	混混	I’ll blow your legs off!	我要把你的腿轰掉！
+Combat_Ct1_Gun_G_All_14	combat_ct1_gun_g_all	混混	I’ll shoot you in the face!	我要朝你脸上开枪！
+Combat_Ct1_Gun_G_All_15	combat_ct1_gun_g_all	混混	How many bullets will it take?	到底要多少颗子弹？
+Combat_Ct1_Gun_G_All_16	combat_ct1_gun_g_all	混混	I can shoot you all night!	我能朝你开一整夜的枪！
+Combat_Ct1_Gun_G_All_17	combat_ct1_gun_g_all	混混	I’ll blast you into next week!	我要把你一枪轰到下星期去！
+Combat_Ct1_Gun_G_All_18	combat_ct1_gun_g_all	混混	I’ll stick a bullet in your gut!	我要在你肚子里塞颗子弹！
+Combat_Ct1_Gun_G_All_19	combat_ct1_gun_g_all	混混	Hope you’re bullet proof! Not!	希望你刀枪不入！才怪！
+Combat_Ct1_Gun_G_All_20	combat_ct1_gun_g_all	混混	You think you can dodge a bullet?	你以为自己躲得过子弹？
+Combat_Ct1_Gun_G_All_21	combat_ct1_gun_g_all	混混	Do you want a little lead with that?	你要不要再加点铅啊？
+Combat_Ct1_Gun_G_All_22	combat_ct1_gun_g_all	混混	How many bullets can you take?	你能挨多少颗子弹？
+Combat_Ct1_Gun_G_All_23	combat_ct1_gun_g_all	混混	Gotta love a gun, right?	枪真是个好东西，对吧？
+Combat_Ct1_Gun_G_All_24	combat_ct1_gun_g_all	混混	I’ll shoot out your spine!	我要打断你的脊梁骨！
+Combat_Ct1_Gun_G_All_25	combat_ct1_gun_g_all	混混	I’ll blow each bone outta your body!	我要把你的骨头一根根从身体里轰出来！
+Combat_Ct1_Gun_G_Bm_01	combat_ct1_gun_g_bm	混混	I’ll blow your face off, Batman!	我要轰掉你的脸，蝙蝠侠！
+Combat_Ct1_Gun_G_Bm_02	combat_ct1_gun_g_bm	混混	Can you dodge a bullet, Batman!?	你躲得过子弹吗，蝙蝠侠？！
+Combat_Ct1_Gun_G_Bm_03	combat_ct1_gun_g_bm	混混	Do you think you’re bulletproof, Batman?!	你以为自己刀枪不入吗，蝙蝠侠？！
+Combat_Ct1_Gun_G_Bm_04	combat_ct1_gun_g_bm	混混	Do you feel lucky, Bat?	你觉得自己走运吗，蝙蝠？
+Combat_Ct1_Gun_G_Cw_01	combat_ct1_gun_g_cw	混混	Always did like shooting cats!	我一直就爱开枪打猫！
+Combat_Ct1_Gun_G_Cw_02	combat_ct1_gun_g_cw	混混	Hold still, Catwoman. I’m gonna stick a bullet in your head!	别动，猫女。我要在你脑袋里塞颗子弹！
+Combat_Ct1_Gun_G_Cw_03	combat_ct1_gun_g_cw	混混	I’m going to put a bullet in you, Cat!	我要赏你一颗子弹，小猫！
+Combat_Ct1_Gun_G_Cw_04	combat_ct1_gun_g_cw	混混	Always wanted to kill me a cat!	我一直想宰只猫来着！
+Combat_Ct1_Gun_G_Cw_05	combat_ct1_gun_g_cw	混混	I’ll blow your whiskers off.	我要把你的胡须轰掉。
+Combat_Ct1_Gun_G_Nw_01	combat_ct1_gun_g_nw	混混	Gonna shoot you, pretty boy!	我要毙了你，小白脸！
+Combat_Ct1_Gun_G_Nw_02	combat_ct1_gun_g_nw	混混	Gonna put a bullet through your pretty face, Nightwing!	我要一枪打穿你那张俊脸，夜翼！
+Combat_Ct1_Gun_G_Nw_03	combat_ct1_gun_g_nw	混混	Can you dodge a bullet, Nightwing?	你躲得过子弹吗，夜翼？
+Combat_Ct1_Gun_G_R_01	combat_ct1_gun_g_r	混混	Time to shoot the Bat’s little helper!	该毙了那只蝙蝠的小帮手了！
+Combat_Ct1_Gun_G_R_02	combat_ct1_gun_g_r	混混	Hold still, Boy Wonder! I’m going to stick a bullet in your head!	别动，神奇小子！我要在你脑袋里塞颗子弹！
+Combat_Ct1_Gun_G_R_03	combat_ct1_gun_g_r	混混	Hold still, birdie!	别动，小鸟！
+Combat_Ct1_Gun_G_R_04	combat_ct1_gun_g_r	混混	I’ll blow your wings off, Robin!	我要把你的翅膀轰掉，罗宾！
+Combat_Ct1_Gun_Grab_01	combat_ct1_gun_grab	混混	There’s guns over here!	这边有枪！
+Combat_Ct1_Gun_Grab_02	combat_ct1_gun_grab	混混	Look! Guns!	看！有枪！
+Combat_Ct1_Gun_Grab_03	combat_ct1_gun_grab	混混	There’s more firepower over here!	这边还有更多火力！
+Combat_Ct1_Gun_Grab_04	combat_ct1_gun_grab	混混	Guns’ll make this easier!	有了枪就容易多了！
+Combat_Ct1_Gun_Grab_05	combat_ct1_gun_grab	混混	Grab a gun!	拿把枪！
+Combat_Ct1_Gun_Grab_06	combat_ct1_gun_grab	混混	There’s guns over here!	这边有枪！
+Combat_Ct1_Gun_Grab_07	combat_ct1_gun_grab	混混	Guns! Over here!	枪！在这边！
+Combat_Ct1_Gun_Grab_08	combat_ct1_gun_grab	混混	We need more firepower!	我们需要更多火力！
+Combat_Ct1_Gun_Grab_09	combat_ct1_gun_grab	混混	We need to use guns!	我们得用枪！
+Combat_Ct1_Gun_Grab_10	combat_ct1_gun_grab	混混	There’s guns over here!	这边有枪！
+Combat_Ct1_Gun_Gun_Jam_01	combat_ct1_gun_gun_jam	混混	Damn gun’s jammed.	这破枪卡壳了。
+Combat_Ct1_Gun_Gun_Jam_02	combat_ct1_gun_gun_jam	混混	What’s wrong with this stupid gun?	这把蠢枪是怎么搞的？
+Combat_Ct1_Heavy_Arm_Thug_Alone_01	combat_ct1_heavy_arm_thug_alone	壮汉	I’m gonna end you!	我要了结你！
+Combat_Ct1_Heavy_Arm_Thug_Alone_02	combat_ct1_heavy_arm_thug_alone	壮汉	Just me and you!	就剩你跟我了！
+Combat_Ct1_Heavy_Arm_Thug_Alone_03	combat_ct1_heavy_arm_thug_alone	壮汉	I’m gonna fry your ass!	我要把你电焦！
+Combat_Ct1_Heavy_Arm_Thug_Alone_04	combat_ct1_heavy_arm_thug_alone	壮汉	I’m gonna carve you up!	我要把你切开！
+Combat_Ct1_Heavy_Arm_Thug_Alone_05	combat_ct1_heavy_arm_thug_alone	壮汉	Punch this freak!	有种朝这儿打，怪胎！
+Combat_Ct1_Heavy_Arm_Thug_Alone_06	combat_ct1_heavy_arm_thug_alone	壮汉	How do you like knives?!	你喜欢刀子吗？！
+Combat_Ct1_Heavy_Arm_Thug_Attack_01	combat_ct1_heavy_arm_thug_attack	壮汉	Ready for a shock?!	准备好挨电了吗？！
+Combat_Ct1_Heavy_Arm_Thug_Attack_02	combat_ct1_heavy_arm_thug_attack	壮汉	I’ll cut you up, freak!	我要把你割烂，怪胎！
+Combat_Ct1_Heavy_Arm_Thug_Attack_03	combat_ct1_heavy_arm_thug_attack	壮汉	You can’t beat me!	你赢不了我！
+Combat_Ct1_Heavy_Arm_Thug_Attack_04	combat_ct1_heavy_arm_thug_attack	壮汉	Time to die, Bat!	该去死了，蝙蝠！
+Combat_Ct1_Heavy_Arm_Thug_Attack_05	combat_ct1_heavy_arm_thug_attack	壮汉	I’ll destroy you!	我要毁了你！
+Combat_Ct1_Heavy_Arm_Thug_Attack_06	combat_ct1_heavy_arm_thug_attack	壮汉	This’ll be easy!	这太容易了！
+Combat_Ct1_Heavy_Arm_Thug_Attack_07	combat_ct1_heavy_arm_thug_attack	壮汉	It’s over, freak!	结束了，怪胎！
+Combat_Ct1_Heavy_Arm_Thug_Attack_08	combat_ct1_heavy_arm_thug_attack	壮汉	I’m gonna mess you up!	我要把你打得不成人样！
+Combat_Ct1_Heavy_Arm_Thug_Bm_Block_01	combat_ct1_heavy_arm_thug_bm_block	壮汉	Keep ’em coming, Batman!	接着来啊，蝙蝠侠！
+Combat_Ct1_Heavy_Arm_Thug_Bm_Block_02	combat_ct1_heavy_arm_thug_bm_block	壮汉	Forget about it!	想都别想！
+Combat_Ct1_Heavy_Arm_Thug_Bm_Block_03	combat_ct1_heavy_arm_thug_bm_block	壮汉	You can’t touch me!	你碰不到我！
+Combat_Ct1_Heavy_Arm_Thug_Bm_Block_04	combat_ct1_heavy_arm_thug_bm_block	壮汉	Ha! Is that supposed to hurt!	哈！就这也想打疼我！
+Combat_Ct1_Heavy_Arm_Thug_Bm_Block_05	combat_ct1_heavy_arm_thug_bm_block	壮汉	Hit harder, freak!	用点力，怪胎！
+Combat_Ct1_Heavy_Arm_Thug_Bm_Spotted_01	combat_ct1_heavy_arm_thug_bm_spotted	壮汉	It’s the Bat!	是那只蝙蝠！
+Combat_Ct1_Heavy_Arm_Thug_Bm_Spotted_02	combat_ct1_heavy_arm_thug_bm_spotted	壮汉	It’s Batman!	是蝙蝠侠！
+Combat_Ct1_Heavy_Arm_Thug_Body_Throw_01	combat_ct1_heavy_arm_thug_body_throw	壮汉	You knock ’em out, I throw ’em!	你打晕一个，我就扔一个！
+Combat_Ct1_Heavy_Arm_Thug_Body_Throw_02	combat_ct1_heavy_arm_thug_body_throw	壮汉	Here’s one you met already!	这个你早就见过了！
+Combat_Ct1_Heavy_Arm_Thug_Body_Throw_03	combat_ct1_heavy_arm_thug_body_throw	壮汉	He misses you, say hello!	他想你了，打个招呼吧！
+Combat_Ct1_Heavy_Arm_Thug_Body_Throw_04	combat_ct1_heavy_arm_thug_body_throw	壮汉	Catch!	接着！
+Combat_Ct1_Heavy_Arm_Thug_Body_Throw_05	combat_ct1_heavy_arm_thug_body_throw	壮汉	Hey, look who’s back!	嘿，看看是谁回来了！
+Combat_Ct1_Heavy_Arm_Thug_Body_Throw_06	combat_ct1_heavy_arm_thug_body_throw	壮汉	Heads up, Bat!	当心头顶，蝙蝠！
+Combat_Ct1_Heavy_Arm_Thug_Cw_Block_01	combat_ct1_heavy_arm_thug_cw_block	壮汉	Keep ’em coming Catwoman!	接着来啊，猫女！
+Combat_Ct1_Heavy_Arm_Thug_Cw_Block_02	combat_ct1_heavy_arm_thug_cw_block	壮汉	Is that all you got?!	你就这点本事？！
+Combat_Ct1_Heavy_Arm_Thug_Cw_Spotted_01	combat_ct1_heavy_arm_thug_cw_spotted	壮汉	It’s the Cat!	是那只猫！
+Combat_Ct1_Heavy_Arm_Thug_Cw_Spotted_02	combat_ct1_heavy_arm_thug_cw_spotted	壮汉	It’s Catwoman!	是猫女！
+Combat_Ct1_Heavy_Arm_Thug_Gen_Block_01	combat_ct1_heavy_arm_thug_gen_block	壮汉	Is that all you got?!	你就这点本事？！
+Combat_Ct1_Heavy_Arm_Thug_Gen_Block_02	combat_ct1_heavy_arm_thug_gen_block	壮汉	I thought you’d be better!	我还以为你会更厉害呢！
+Combat_Ct1_Heavy_Arm_Thug_Gen_Block_03	combat_ct1_heavy_arm_thug_gen_block	壮汉	You’re too easy!	你太好对付了！
+Combat_Ct1_Heavy_Arm_Thug_Gen_Block_04	combat_ct1_heavy_arm_thug_gen_block	壮汉	You ain’t never hitting me!	你永远打不着我！
+Combat_Ct1_Heavy_Arm_Thug_Gen_Spotted_01	combat_ct1_heavy_arm_thug_gen_spotted	壮汉	It’s him!	是他！
+Combat_Ct1_Heavy_Arm_Thug_Gen_Spotted_02	combat_ct1_heavy_arm_thug_gen_spotted	壮汉	Look who it is!	看看这是谁！
+Combat_Ct1_Heavy_Arm_Thug_Gen_Spotted_03	combat_ct1_heavy_arm_thug_gen_spotted	壮汉	He decided to face us!	他决定来面对我们了！
+Combat_Ct1_Heavy_Arm_Thug_Gen_Spotted_04	combat_ct1_heavy_arm_thug_gen_spotted	壮汉	She’s here!	她来了！
+Combat_Ct1_Heavy_Arm_Thug_Gen_Spotted_05	combat_ct1_heavy_arm_thug_gen_spotted	壮汉	It’s her!	是她！
+Combat_Ct1_Heavy_Arm_Thug_Gen_Spotted_06	combat_ct1_heavy_arm_thug_gen_spotted	壮汉	She decided to face us!	她决定来面对我们了！
+Combat_Ct1_Heavy_Arm_Thug_Gen_Spotted_07	combat_ct1_heavy_arm_thug_gen_spotted	壮汉	The freak showed up!	那怪胎露面了！
+Combat_Ct1_Heavy_Arm_Thug_Group_01	combat_ct1_heavy_arm_thug_group	壮汉	Get him!	拿下他！
+Combat_Ct1_Heavy_Arm_Thug_Group_02	combat_ct1_heavy_arm_thug_group	壮汉	He ain’t got a chance in hell!	他一点胜算都没有！
+Combat_Ct1_Heavy_Arm_Thug_Group_03	combat_ct1_heavy_arm_thug_group	壮汉	Kill him!	杀了他！
+Combat_Ct1_Heavy_Arm_Thug_Group_04	combat_ct1_heavy_arm_thug_group	壮汉	Cut him up!	把他割烂！
+Combat_Ct1_Heavy_Arm_Thug_Group_05	combat_ct1_heavy_arm_thug_group	壮汉	Smash him!	砸扁他！
+Combat_Ct1_Heavy_Arm_Thug_Group_06	combat_ct1_heavy_arm_thug_group	壮汉	Fry him!	把他电焦！
+Combat_Ct1_Heavy_Arm_Thug_Group_07	combat_ct1_heavy_arm_thug_group	壮汉	Chain the son of a bitch!	用链子锁住这混蛋！
+Combat_Ct1_Heavy_Arm_Thug_Group_08	combat_ct1_heavy_arm_thug_group	壮汉	You’re finished!	你完蛋了！
+Combat_Ct1_Heavy_Arm_Thug_Group_09	combat_ct1_heavy_arm_thug_group	壮汉	We’re gonna put you in the ground!	我们要送你进坟墓！
+combat_ct1_heavy_arm_thug_group_10	combat_ct1_heavy_arm_thug_group	壮汉	Get her!	拿下她！
+combat_ct1_heavy_arm_thug_group_11	combat_ct1_heavy_arm_thug_group	壮汉	She ain’t got a chance in hell!	她一点胜算都没有！
+combat_ct1_heavy_arm_thug_group_12	combat_ct1_heavy_arm_thug_group	壮汉	Kill her!	杀了她！
+combat_ct1_heavy_arm_thug_group_13	combat_ct1_heavy_arm_thug_group	壮汉	Cut her up!	把她割烂！
+combat_ct1_heavy_arm_thug_group_14	combat_ct1_heavy_arm_thug_group	壮汉	Smash her!	砸扁她！
+combat_ct1_heavy_arm_thug_group_15	combat_ct1_heavy_arm_thug_group	壮汉	Fry her!	把她电焦！
+combat_ct1_heavy_arm_thug_group_16	combat_ct1_heavy_arm_thug_group	壮汉	This’ll hurt, Cat!	这可会很疼，小猫！
+Combat_Ct1_Heavy_Arm_Thug_Nw_Block_01	combat_ct1_heavy_arm_thug_nw_block	壮汉	Keep ’em coming, Nightwing!	接着来啊，夜翼！
+Combat_Ct1_Heavy_Arm_Thug_Nw_Block_02	combat_ct1_heavy_arm_thug_nw_block	壮汉	Try harder pretty boy!	再加把劲，小白脸！
+Combat_Ct1_Heavy_Arm_Thug_Nw_Spotted_01	combat_ct1_heavy_arm_thug_nw_spotted	壮汉	It’s Nightwing!	是夜翼！
+Combat_Ct1_Heavy_Arm_Thug_Nw_Spotted_02	combat_ct1_heavy_arm_thug_nw_spotted	壮汉	The pretty boy’s here!	那个小白脸来了！
+Combat_Ct1_Heavy_Arm_Thug_Rb_Block_01	combat_ct1_heavy_arm_thug_rb_block	壮汉	Keep ’em coming, Robin!	接着来啊，罗宾！
+Combat_Ct1_Heavy_Arm_Thug_Rb_Block_02	combat_ct1_heavy_arm_thug_rb_block	壮汉	Batman needs to teach you some new moves, kid!	蝙蝠侠该教你几招新的了，小子！
+Combat_Ct1_Heavy_Arm_Thug_Rb_Spotted_01	combat_ct1_heavy_arm_thug_rb_spotted	壮汉	It’s Robin!	是罗宾！
+Combat_Ct1_Heavy_Arm_Thug_Rb_Spotted_02	combat_ct1_heavy_arm_thug_rb_spotted	壮汉	It’s Batman’s little helper!	是蝙蝠侠的小帮手！
+Combat_Ct1_Heavy_Arm_Thug_Switch_03	combat_ct1_heavy_arm_thug_switch	壮汉	Let’s see how you like knives!	看看你喜不喜欢刀子！
+Combat_Ct1_Heavy_Arm_Thug_Switch_04	combat_ct1_heavy_arm_thug_switch	壮汉	I think I wanna smash you to death!	我想把你活活砸死！
+Combat_Ct1_Heavy_Arm_Thug_Switch_05	combat_ct1_heavy_arm_thug_switch	壮汉	I’m gonna shock you ’till your head explodes!	我要电到你脑袋爆开！
+Combat_Ct1_Heavy_Arm_Thug_Switch_06	combat_ct1_heavy_arm_thug_switch	壮汉	I got a shock for you, Bat!	我来给你通通电，蝙蝠！
+Combat_Ct1_Heavy_Arm_Thug_Switch_07	combat_ct1_heavy_arm_thug_switch	壮汉	I’m gonna cut you, freak!	我要割了你，怪胎！
+Combat_Ct1_Heavy_Arm_Thug_Switch_08	combat_ct1_heavy_arm_thug_switch	壮汉	You ain’t getting through me!	你过不了我这关！
+Combat_Ct1_Insult_Group_Grp_Bm_01	combat_ct1_insult_group_grp_bm	混混	We’re gonna hurt you, Batman!	我们要让你吃苦头，蝙蝠侠！
+Combat_Ct1_Insult_Group_Grp_Bm_02	combat_ct1_insult_group_grp_bm	混混	You’re dead, Bat-freak!	你死定了，蝙蝠怪胎！
+Combat_Ct1_Insult_Group_Grp_Bm_03	combat_ct1_insult_group_grp_bm	混混	Gonna bust you up Batman!	我要把你打散架，蝙蝠侠！
+Combat_Ct1_Insult_Group_Grp_Bm_04	combat_ct1_insult_group_grp_bm	混混	It’s over for you Batman!	你完了，蝙蝠侠！
+Combat_Ct1_Insult_Group_Grp_Bm_05	combat_ct1_insult_group_grp_bm	混混	Let’s kill us a Bat!	咱们来宰只蝙蝠！
+Combat_Ct1_Insult_Group_Grp_Bm_06	combat_ct1_insult_group_grp_bm	混混	The Bat dies boys!	弟兄们，那只蝙蝠今天死定了！
+Combat_Ct1_Insult_Group_Grp_Bm_07	combat_ct1_insult_group_grp_bm	混混	We’ll make sure this hurts you, Batman!	我们一定让你疼个够，蝙蝠侠！
+Combat_Ct1_Insult_Group_Grp_Bm_08	combat_ct1_insult_group_grp_bm	混混	Here comes the pain Bat-freak!	苦头来了，蝙蝠怪胎！
+Combat_Ct1_Insult_Group_Grp_Bm_09	combat_ct1_insult_group_grp_bm	混混	You’re dying right here Bat!	你就死在这儿吧，蝙蝠！
+Combat_Ct1_Insult_Group_Grp_Bm_10	combat_ct1_insult_group_grp_bm	混混	Hey look! A dead bat!	嘿，快看！一只死蝙蝠！
+Combat_Ct1_Insult_Group_Grp_Bm_11	combat_ct1_insult_group_grp_bm	混混	Gonna smash you into little pieces Bat-freak!	我要把你砸成碎渣，蝙蝠怪胎！
+Combat_Ct1_Insult_Group_Grp_Bm_12	combat_ct1_insult_group_grp_bm	混混	Killing you is gonna be fun Batman!	杀你一定很好玩，蝙蝠侠！
+Combat_Ct1_Insult_Group_Grp_Bm_13	combat_ct1_insult_group_grp_bm	混混	Any last prayers Batman, you better make ’em!	你还有什么临终祷告，就快做吧，蝙蝠侠！
+Combat_Ct1_Insult_Group_Grp_Bm_14	combat_ct1_insult_group_grp_bm	混混	You’re going down Batman!	你要完蛋了，蝙蝠侠！
+Combat_Ct1_Insult_Group_Grp_Bm_15	combat_ct1_insult_group_grp_bm	混混	Get ready to die Bat!	准备受死，蝙蝠！
+Combat_Ct1_Insult_Group_Grp_Bw_01	combat_ct1_insult_group_grp_bw	混混	We’re gonna tear you apart, Wayne!	我们要把你撕碎，韦恩！
+Combat_Ct1_Insult_Group_Grp_Bw_02	combat_ct1_insult_group_grp_bw	混混	Let’s kill us a billionaire!	咱们来宰个亿万富翁！
+Combat_Ct1_Insult_Group_Grp_Bw_03	combat_ct1_insult_group_grp_bw	混混	You ain’t Batman no more!	你再也不是蝙蝠侠了！
+Combat_Ct1_Insult_Group_Grp_Bw_04	combat_ct1_insult_group_grp_bw	混混	We ain’t afraid of you, Batman!	我们不怕你，蝙蝠侠！
+Combat_Ct1_Insult_Group_Grp_Bw_05	combat_ct1_insult_group_grp_bw	混混	We know who you are, freak!	我们知道你是谁，怪胎！
+Combat_Ct1_Insult_Group_Grp_Bw_06	combat_ct1_insult_group_grp_bw	混混	You’re gonna end up like your parents!	你会落得跟你爸妈一样的下场！
+Combat_Ct1_Insult_Group_Grp_Cw_01	combat_ct1_insult_group_grp_cw	混混	We were hoping to get a chance to fight you, Catwoman!	我们一直盼着跟你打一架呢，猫女！
+Combat_Ct1_Insult_Group_Grp_Cw_02	combat_ct1_insult_group_grp_cw	混混	This isn’t gonna be your night, Catwoman!	今晚你可不会走运，猫女！
+Combat_Ct1_Insult_Group_Grp_Cw_03	combat_ct1_insult_group_grp_cw	混混	We’re gonna skin you, Catwoman!	我们要剥了你的皮，猫女！
+Combat_Ct1_Insult_Group_Grp_Cw_04	combat_ct1_insult_group_grp_cw	混混	You’re gonna bleed like a dead cat!	你会像只死猫一样流血！
+Combat_Ct1_Insult_Group_Grp_Cw_05	combat_ct1_insult_group_grp_cw	混混	We’ll peel that mask off your face!	我们要把那面具从你脸上扒下来！
+Combat_Ct1_Insult_Group_Grp_Cw_06	combat_ct1_insult_group_grp_cw	混混	We’re going to mess up that pretty little costume!	我们要把那身漂亮的小戏服弄烂！
+Combat_Ct1_Insult_Group_Grp_Cw_07	combat_ct1_insult_group_grp_cw	混混	You can’t take us all on, Catwoman!	你对付不了我们这么多人，猫女！
+Combat_Ct1_Insult_Group_Grp_Cw_08	combat_ct1_insult_group_grp_cw	混混	We’re gonna to drown you, Cat!	我们要淹死你，小猫！
+Combat_Ct1_Insult_Group_Grp_Cw_09	combat_ct1_insult_group_grp_cw	混混	Hey, Catwoman! We’re going to kick the crap out of you!	嘿，猫女！我们要把你揍得满地找牙！
+Combat_Ct1_Insult_Group_Grp_Cw_10	combat_ct1_insult_group_grp_cw	混混	My momma said it’s bad to hurt a girl. For you, we make an exception!	我妈说，欺负女孩子不好。为了你，我们破个例！
+Combat_Ct1_Insult_Group_Grp_Cw_11	combat_ct1_insult_group_grp_cw	混混	We only want to be friends, Cat! Real good friends!	我们只想跟你交个朋友，小猫！很好很好的朋友！
+Combat_Ct1_Insult_Group_Grp_Cw_12	combat_ct1_insult_group_grp_cw	混混	The boss wants you skinned. We’re gonna do it!	老大要剥了你的皮。我们这就动手！
+Combat_Ct1_Insult_Group_Grp_Cw_13	combat_ct1_insult_group_grp_cw	混混	We’re gonna hurt you, Catwoman!	我们要让你吃苦头，猫女！
+Combat_Ct1_Insult_Group_Grp_Gen_01	combat_ct1_insult_group_grp_gen	混混	We’re gonna make this real painful!	我们要让你疼得要命！
+Combat_Ct1_Insult_Group_Grp_Gen_02	combat_ct1_insult_group_grp_gen	混混	Get ready, this is gonna hurt!	准备好，这可会很疼！
+Combat_Ct1_Insult_Group_Grp_Gen_03	combat_ct1_insult_group_grp_gen	混混	You’re gonna die freak!	你死定了，怪胎！
+Combat_Ct1_Insult_Group_Grp_Gen_04	combat_ct1_insult_group_grp_gen	混混	We’ll kill you, freak!	我们会杀了你，怪胎！
+Combat_Ct1_Insult_Group_Grp_Gen_05	combat_ct1_insult_group_grp_gen	混混	It’s over for you!	你完了！
+Combat_Ct1_Insult_Group_Grp_Gen_06	combat_ct1_insult_group_grp_gen	混混	Gonna rip you apart!	我要把你撕碎！
+Combat_Ct1_Insult_Group_Grp_Gen_07	combat_ct1_insult_group_grp_gen	混混	You don’t stand a chance against us!	跟我们打，你毫无胜算！
+Combat_Ct1_Insult_Group_Grp_Gen_08	combat_ct1_insult_group_grp_gen	混混	This won’t take long! We’ll be quick!	用不了多久！我们会很快的！
+Combat_Ct1_Insult_Group_Grp_Gen_09	combat_ct1_insult_group_grp_gen	混混	Gonna be nothing left when we’re finished with you!	等我们收拾完你，你就什么都不剩了！
+Combat_Ct1_Insult_Group_Grp_Gen_10	combat_ct1_insult_group_grp_gen	混混	This is your funeral freak!	这就是你的葬礼，怪胎！
+Combat_Ct1_Insult_Group_Grp_Gen_11	combat_ct1_insult_group_grp_gen	混混	It’s dying time!	受死的时候到了！
+Combat_Ct1_Insult_Group_Grp_Nw_02	combat_ct1_insult_group_grp_nw	混混	You’re ours now, Nightwing!	现在你归我们了，夜翼！
+Combat_Ct1_Insult_Group_Grp_Nw_03	combat_ct1_insult_group_grp_nw	混混	Where’s Batman to save you now, Nightwing?	蝙蝠侠在哪儿呢，怎么不来救你，夜翼？
+Combat_Ct1_Insult_Group_Grp_Nw_04	combat_ct1_insult_group_grp_nw	混混	What’s wrong, Nightwing? Need Batman to save you?	怎么了，夜翼？要蝙蝠侠来救你吗？
+Combat_Ct1_Insult_Group_Grp_Nw_05	combat_ct1_insult_group_grp_nw	混混	We’re gonna tear you apart, Nightwing!	我们要把你撕碎，夜翼！
+Combat_Ct1_Insult_Group_Grp_Nw_06	combat_ct1_insult_group_grp_nw	混混	Don’t worry, Nightwing! This won’t take long!	别担心，夜翼！用不了多久！
+Combat_Ct1_Insult_Group_Grp_Nw_07	combat_ct1_insult_group_grp_nw	混混	We’re gonna make you wish you’d never been born!	我们要让你后悔生到这世上来！
+Combat_Ct1_Insult_Group_Grp_Nw_08	combat_ct1_insult_group_grp_nw	混混	We’re gonna hurt you, Nightwing!	我们要让你吃苦头，夜翼！
+Combat_Ct1_Insult_Group_Grp_Nw_09	combat_ct1_insult_group_grp_nw	混混	The boss wants you dead. We’re the ones who are gonna do it!	老大要你死。动手的就是我们！
+Combat_Ct1_Insult_Group_Grp_Nw_10	combat_ct1_insult_group_grp_nw	混混	Don’t fight it, Nightwing! We’re just doing our job!	别反抗了，夜翼！我们只是在干活！
+Combat_Ct1_Insult_Group_Grp_Nw_11	combat_ct1_insult_group_grp_nw	混混	We’re here to rip you a new one, Nightwing!	我们是来把你打开花的，夜翼！
+Combat_Ct1_Insult_Group_Grp_Nw_12	combat_ct1_insult_group_grp_nw	混混	We’ve been sent to kill you, Nightwing!	我们是奉命来杀你的，夜翼！
+Combat_Ct1_Insult_Group_Grp_Nw_13	combat_ct1_insult_group_grp_nw	混混	We’re going to leave you in a pool of blood!	我们要让你倒在血泊里！
+Combat_Ct1_Insult_Group_Grp_R_01	combat_ct1_insult_group_grp_r	混混	You’re ours now, Robin!	现在你归我们了，罗宾！
+Combat_Ct1_Insult_Group_Grp_R_02	combat_ct1_insult_group_grp_r	混混	Where’s Batman to save you now, Robin?	蝙蝠侠在哪儿呢，怎么不来救你，罗宾？
+Combat_Ct1_Insult_Group_Grp_R_03	combat_ct1_insult_group_grp_r	混混	What’s wrong, Robin? You need Batman to save you?	怎么了，罗宾？要蝙蝠侠来救你吗？
+Combat_Ct1_Insult_Group_Grp_R_04	combat_ct1_insult_group_grp_r	混混	We’re gonna rip you apart, Robin!	我们要把你撕碎，罗宾！
+Combat_Ct1_Insult_Group_Grp_R_05	combat_ct1_insult_group_grp_r	混混	This won’t take long, Boy Wonder!	用不了多久，神奇小子！
+Combat_Ct1_Insult_Group_Grp_R_06	combat_ct1_insult_group_grp_r	混混	You’re going to beg us to stop!	你会求我们停手的！
+Combat_Ct1_Insult_Group_Grp_R_07	combat_ct1_insult_group_grp_r	混混	We’re going to pluck you, Robin!	我们要拔光你的毛，罗宾！
+Combat_Ct1_Insult_Group_Grp_R_08	combat_ct1_insult_group_grp_r	混混	Everyone wants you dead, Robin! We’re here to do it!	人人都想要你死，罗宾！动手的就是我们！
+Combat_Ct1_Insult_Group_Grp_R_09	combat_ct1_insult_group_grp_r	混混	We’re just doing our job, Robin!	我们只是在干活，罗宾！
+Combat_Ct1_Insult_Group_Grp_R_10	combat_ct1_insult_group_grp_r	混混	We’re here to kill, Robin!	我们是来杀人的，罗宾！
+Combat_Ct1_Insult_Group_Grp_R_11	combat_ct1_insult_group_grp_r	混混	We’ve been sent to have some fun with you, Robin!	我们是奉命来跟你找点乐子的，罗宾！
+Combat_Ct1_Insult_Group_Grp_R_12	combat_ct1_insult_group_grp_r	混混	We’re going to leave you dead!	我们要让你变成一具尸体！
+Combat_Ct1_Insult_Group_Grp_R_13	combat_ct1_insult_group_grp_r	混混	Fly away, little Robin!	飞走吧，小罗宾！
+Combat_Ct1_Insult_Lone_Gen_All_03	combat_ct1_insult_lone_gen_all	混混	You’re gonna die, freak!	你死定了，怪胎！
+Combat_Ct1_Insult_Lone_Gen_All_04	combat_ct1_insult_lone_gen_all	混混	This will be easy, freak!	这太容易了，怪胎！
+Combat_Ct1_Insult_Lone_Gen_All_05	combat_ct1_insult_lone_gen_all	混混	This is gonna hurt, freak!	这可会很疼，怪胎！
+Combat_Ct1_Insult_Lone_Gen_All_06	combat_ct1_insult_lone_gen_all	混混	You’re going to die tonight!	今晚你就得死！
+Combat_Ct1_Insult_Lone_Gen_All_07	combat_ct1_insult_lone_gen_all	混混	You’re going to die tonight!	今晚你就得死！
+Combat_Ct1_Insult_Lone_Gen_All_08	combat_ct1_insult_lone_gen_all	混混	You’re going to die here!	你会死在这儿！
+Combat_Ct1_Insult_Lone_Gen_All_14	combat_ct1_insult_lone_gen_all	混混	You scared?	你怕了吗？
+Combat_Ct1_Insult_Lone_Gen_All_15	combat_ct1_insult_lone_gen_all	混混	You’re gonna die here!	你会死在这儿！
+Combat_Ct1_Insult_Lone_Gen_All_16	combat_ct1_insult_lone_gen_all	混混	This is where you’re gonna die!	这儿就是你的葬身之地！
+Combat_Ct1_Insult_Lone_Gen_All_17	combat_ct1_insult_lone_gen_all	混混	Gonna rip you apart!	我要把你撕碎！
+Combat_Ct1_Insult_Lone_Gen_All_18	combat_ct1_insult_lone_gen_all	混混	You don’t stand a chance!	你毫无胜算！
+Combat_Ct1_Insult_Lone_Gen_All_19	combat_ct1_insult_lone_gen_all	混混	This won’t take long!	用不了多久！
+Combat_Ct1_Insult_Lone_Gen_All_20	combat_ct1_insult_lone_gen_all	混混	Your mother won’t recognize you when I’m done.	等我收拾完你，你妈都认不出你。
+Combat_Ct1_Insult_Lone_Gen_All_21	combat_ct1_insult_lone_gen_all	混混	Your mommy won’t recognize you when I’m done.	等我收拾完你，你妈咪都认不出你。
+Combat_Ct1_Insult_Lone_Gen_Bm_01	combat_ct1_insult_lone_gen_bm	混混	You’re gonna die, Batman!	你死定了，蝙蝠侠！
+Combat_Ct1_Insult_Lone_Gen_Bm_02	combat_ct1_insult_lone_gen_bm	混混	You’re gonna die, Bat-freak!	你死定了，蝙蝠怪胎！
+Combat_Ct1_Insult_Lone_Gen_Bm_03	combat_ct1_insult_lone_gen_bm	混混	You’re gonna die, Bat!	你死定了，蝙蝠！
+Combat_Ct1_Insult_Lone_Gen_Bm_04	combat_ct1_insult_lone_gen_bm	混混	I’ll kill you, Batman!	我会杀了你，蝙蝠侠！
+Combat_Ct1_Insult_Lone_Gen_Bm_05	combat_ct1_insult_lone_gen_bm	混混	I’ll kill you, freak!	我会杀了你，怪胎！
+Combat_Ct1_Insult_Lone_Gen_Bm_06	combat_ct1_insult_lone_gen_bm	混混	I’ll kill you, Bat-freak!	我会杀了你，蝙蝠怪胎！
+Combat_Ct1_Insult_Lone_Gen_Bm_07	combat_ct1_insult_lone_gen_bm	混混	I’ll kill you, Bat!	我会杀了你，蝙蝠！
+Combat_Ct1_Insult_Lone_Gen_Bm_08	combat_ct1_insult_lone_gen_bm	混混	This will be easy, Batman!	这太容易了，蝙蝠侠！
+Combat_Ct1_Insult_Lone_Gen_Bm_09	combat_ct1_insult_lone_gen_bm	混混	This will be easy, Bat!	这太容易了，蝙蝠！
+Combat_Ct1_Insult_Lone_Gen_Bm_10	combat_ct1_insult_lone_gen_bm	混混	This will be easy, Bat-freak!	这太容易了，蝙蝠怪胎！
+Combat_Ct1_Insult_Lone_Gen_Bm_11	combat_ct1_insult_lone_gen_bm	混混	This will be easy, Bat!	这太容易了，蝙蝠！
+Combat_Ct1_Insult_Lone_Gen_Bm_12	combat_ct1_insult_lone_gen_bm	混混	This is going to hurt, Batman!	这可会很疼，蝙蝠侠！
+Combat_Ct1_Insult_Lone_Gen_Bm_13	combat_ct1_insult_lone_gen_bm	混混	This is going to hurt, Bat!	这可会很疼，蝙蝠！
+Combat_Ct1_Insult_Lone_Gen_Bm_14	combat_ct1_insult_lone_gen_bm	混混	This is going to hurt, Bat-freak!	这可会很疼，蝙蝠怪胎！
+Combat_Ct1_Insult_Lone_Gen_Bm_15	combat_ct1_insult_lone_gen_bm	混混	This is going to hurt, Bat!	这可会很疼，蝙蝠！
+Combat_Ct1_Insult_Lone_Gen_Bm_16	combat_ct1_insult_lone_gen_bm	混混	You’re going to die tonight, Bat!	今晚你就得死，蝙蝠！
+Combat_Ct1_Insult_Lone_Gen_Bm_17	combat_ct1_insult_lone_gen_bm	混混	You’re going to die tonight, Batman!	今晚你就得死，蝙蝠侠！
+Combat_Ct1_Insult_Lone_Gen_Bm_18	combat_ct1_insult_lone_gen_bm	混混	You may want to run, Bat!	我劝你还是快跑吧，蝙蝠！
+Combat_Ct1_Insult_Lone_Gen_Bm_19	combat_ct1_insult_lone_gen_bm	混混	You should run, Batman!	你该逃跑，蝙蝠侠！
+Combat_Ct1_Insult_Lone_Gen_Bm_20	combat_ct1_insult_lone_gen_bm	混混	What are you gonna do, Batman?	你能怎么样，蝙蝠侠？
+Combat_Ct1_Insult_Lone_Gen_Bm_21	combat_ct1_insult_lone_gen_bm	混混	What are you gonna do, Bat?	你能怎么样，蝙蝠？
+Combat_Ct1_Insult_Lone_Gen_Bm_22	combat_ct1_insult_lone_gen_bm	混混	You scared, Batman?	你怕了吗，蝙蝠侠？
+Combat_Ct1_Insult_Lone_Gen_Bm_23	combat_ct1_insult_lone_gen_bm	混混	You’re gonna die here, Batman!	你会死在这儿，蝙蝠侠！
+Combat_Ct1_Insult_Lone_Gen_Bm_24	combat_ct1_insult_lone_gen_bm	混混	Time to retire, Bat!	该退休了，蝙蝠！
+Combat_Ct1_Insult_Lone_Gen_Bm_25	combat_ct1_insult_lone_gen_bm	混混	Time to retire, Batman.	该退休了，蝙蝠侠。
+Combat_Ct1_Insult_Lone_Gen_Bw_01	combat_ct1_insult_lone_gen_bw	混混	I’m gonna have fun with you, rich boy!	我要好好玩玩你，阔少爷！
+Combat_Ct1_Insult_Lone_Gen_Bw_02	combat_ct1_insult_lone_gen_bw	混混	Not so tough now we know who you are!	我们知道你是谁了，你就没那么横了吧！
+Combat_Ct1_Insult_Lone_Gen_Bw_03	combat_ct1_insult_lone_gen_bw	混混	You feeling lucky, playboy?	你觉得自己走运吗，花花公子？
+Combat_Ct1_Insult_Lone_Gen_Bw_04	combat_ct1_insult_lone_gen_bw	混混	Who’s gonna spend all that money when you’re dead?	等你死了，那么多钱给谁花啊？
+Combat_Ct1_Insult_Lone_Gen_Bw_05	combat_ct1_insult_lone_gen_bw	混混	I never killed a billionaire before!	我还从来没杀过亿万富翁呢！
+Combat_Ct1_Insult_Lone_Gen_Bw_06	combat_ct1_insult_lone_gen_bw	混混	Say hi to your mom and dad!	替我向你爸妈问好！
+Combat_Ct1_Insult_Lone_Gen_Cw_01	combat_ct1_insult_lone_gen_cw	混混	I like the outfit! Shame it’s gonna get bloodied up!	我喜欢这身打扮！可惜就要沾上血了！
+Combat_Ct1_Insult_Lone_Gen_Cw_02	combat_ct1_insult_lone_gen_cw	混混	Nice outfit, Catwoman!	这身打扮不错啊，猫女！
+Combat_Ct1_Insult_Lone_Gen_Cw_03	combat_ct1_insult_lone_gen_cw	混混	You’re dead!	你死定了！
+Combat_Ct1_Insult_Lone_Gen_Cw_04	combat_ct1_insult_lone_gen_cw	混混	You ain’t getting past me, Cat!	你过不了我这关，小猫！
+Combat_Ct1_Insult_Lone_Gen_Cw_05	combat_ct1_insult_lone_gen_cw	混混	You’re gonna wish you never met me!	你会后悔碰上我的！
+Combat_Ct1_Insult_Lone_Gen_Cw_06	combat_ct1_insult_lone_gen_cw	混混	I’ll break your freaking skull, Catwoman!	我要砸烂你那该死的脑壳，猫女！
+Combat_Ct1_Insult_Lone_Gen_Cw_07	combat_ct1_insult_lone_gen_cw	混混	You’re going to be mine, Catwoman!	你会是我的，猫女！
+Combat_Ct1_Insult_Lone_Gen_Cw_08	combat_ct1_insult_lone_gen_cw	混混	You going to meow for me?	你给我喵一声怎么样？
+Combat_Ct1_Insult_Lone_Gen_Cw_09	combat_ct1_insult_lone_gen_cw	混混	You’re gonna wish you never met me!	你会后悔碰上我的！
+Combat_Ct1_Insult_Lone_Gen_Nw_01	combat_ct1_insult_lone_gen_nw	混混	I’m gonna mess up your pretty face, Nightwing!	我要把你那张俊脸打烂，夜翼！
+Combat_Ct1_Insult_Lone_Gen_Nw_02	combat_ct1_insult_lone_gen_nw	混混	I’ll kill you, Nightwing!	我会杀了你，夜翼！
+Combat_Ct1_Insult_Lone_Gen_Nw_03	combat_ct1_insult_lone_gen_nw	混混	I’ll tear off your face, Nightwing!	我要撕下你的脸，夜翼！
+Combat_Ct1_Insult_Lone_Gen_Nw_04	combat_ct1_insult_lone_gen_nw	混混	You sent me to Blackgate, Nightwing! Payback time!	是你把我送进黑门监狱的，夜翼！该还债了！
+Combat_Ct1_Insult_Lone_Gen_Nw_05	combat_ct1_insult_lone_gen_nw	混混	Time to get me some wings!	我来弄对翅膀玩玩！
+Combat_Ct1_Insult_Lone_Gen_Nw_06	combat_ct1_insult_lone_gen_nw	混混	I’m going to smash your skull in!	我要把你的脑壳砸扁！
+Combat_Ct1_Insult_Lone_Gen_Nw_07	combat_ct1_insult_lone_gen_nw	混混	I’ll pound your face into the ground, Nightwing!	我要把你的脸捶进地里，夜翼！
+Combat_Ct1_Insult_Lone_Gen_Nw_08	combat_ct1_insult_lone_gen_nw	混混	I’m the one who’s going to kill you, Bat Junior!	要你命的就是我，小蝙蝠仔！
+Combat_Ct1_Insult_Lone_Gen_Nw_09	combat_ct1_insult_lone_gen_nw	混混	That mask is coming off!	那面具我摘定了！
+Combat_Ct1_Insult_Lone_Gen_R_01	combat_ct1_insult_lone_gen_r	混混	I’ll kill you , Robin!	我会杀了你，罗宾！
+Combat_Ct1_Insult_Lone_Gen_R_02	combat_ct1_insult_lone_gen_r	混混	I’ll kick the crap out of you, Robin!	我要把你揍得满地找牙，罗宾！
+Combat_Ct1_Insult_Lone_Gen_R_03	combat_ct1_insult_lone_gen_r	混混	You can’t hide from me, Robin!	你躲不过我的，罗宾！
+Combat_Ct1_Insult_Lone_Gen_R_04	combat_ct1_insult_lone_gen_r	混混	You scared, Robin? You should be!	你怕了吗，罗宾？你是该怕！
+Combat_Ct1_Insult_Lone_Gen_R_05	combat_ct1_insult_lone_gen_r	混混	I’ll bury you here, Robin!	我要把你埋在这儿，罗宾！
+Combat_Ct1_Insult_Lone_Gen_R_06	combat_ct1_insult_lone_gen_r	混混	My face is the last thing you’ll ever see!	我的脸，会是你看到的最后一样东西！
+Combat_Ct1_Insult_Lone_Gen_R_07	combat_ct1_insult_lone_gen_r	混混	I’m going to tear your stupid head off your shoulders, Robin!	我要把你那颗蠢脑袋从肩膀上拧下来，罗宾！
+Combat_Ct1_Insult_Lone_Gen_R_08	combat_ct1_insult_lone_gen_r	混混	I’m gonna make you beg for mercy, Robin!	我要让你求饶，罗宾！
+Combat_Ct1_Insult_Lone_Gen_R_09	combat_ct1_insult_lone_gen_r	混混	I won’t even break a sweat on you, boy!	收拾你，我连汗都不用出，小子！
+Combat_Ct1_Insult_Lone_Gen_Tired_01	combat_ct1_insult_lone_gen_tired	混混	I’ll… get you!	我会……逮到你的！
+Combat_Ct1_Insult_Lone_Gen_Tired_02	combat_ct1_insult_lone_gen_tired	混混	This ain’t over!	这还没完！
+Combat_Ct1_Insult_Lone_Gen_Tired_03	combat_ct1_insult_lone_gen_tired	混混	That all… you got!?	就这点……本事？！
+Combat_Ct1_Insult_Lone_Gen_Tired_04	combat_ct1_insult_lone_gen_tired	混混	I’m not done… are you?!	我还没完……你呢？！
+Combat_Ct1_Insult_Lone_Gen_Tired_05	combat_ct1_insult_lone_gen_tired	混混	My head hurts.	我头好疼。
+Combat_Ct1_Insult_Lone_Gen_Tired_06	combat_ct1_insult_lone_gen_tired	混混	I’ve got you… where I want you!	这下你……落进我手心里了！
+Combat_Ct1_Insult_Lone_Gen_Tired_08	combat_ct1_insult_lone_gen_tired	混混	I’ve had worse!	比这更惨的我都挨过！
+Combat_Ct1_Insult_Lone_Gen_Tired_09	combat_ct1_insult_lone_gen_tired	混混	Let’s… finish this!	来……做个了断吧！
+Combat_Ct1_Insult_Lone_Gen_Tired_10	combat_ct1_insult_lone_gen_tired	混混	My arm… is it broken?	我的胳膊……断了吗？
+Combat_Ct1_Insult_Lone_Gen_Tired_11	combat_ct1_insult_lone_gen_tired	混混	You don’t… scare me!	你……吓不倒我！
+Combat_Ct1_Insult_Lone_Gen_Tired_12	combat_ct1_insult_lone_gen_tired	混混	Gonna… make you dead.	我要……弄死你。
+Combat_Ct1_Insult_Lone_Gen_Tired_Bm_01	combat_ct1_insult_lone_gen_tired_bm	混混	Hey, look! Batman!	嘿，快看！蝙蝠侠！
+Combat_Ct1_Insult_Lone_Gen_Tired_Bm_02	combat_ct1_insult_lone_gen_tired_bm	混混	Bring it… Bat!	放马过来……蝙蝠！
+Combat_Ct1_Insult_Lone_Gen_Tired_Bm_03	combat_ct1_insult_lone_gen_tired_bm	混混	Is he dead yet?	他死了没有？
+Combat_Ct1_Insult_Lone_Gen_Tired_Bm_04	combat_ct1_insult_lone_gen_tired_bm	混混	You’re a… dead Bat!	你就是只……死蝙蝠！
+Combat_Ct1_Insult_Lone_Gen_Tired_Bm_05	combat_ct1_insult_lone_gen_tired_bm	混混	I can still… take you!	我还……能干掉你！
+Combat_Ct1_Insult_Lone_Gen_Tired_Bm_06	combat_ct1_insult_lone_gen_tired_bm	混混	C’mon… Bat!	来啊……蝙蝠！
+Combat_Ct1_Insult_Lone_Gen_Tired_Bm_07	combat_ct1_insult_lone_gen_tired_bm	混混	Did we beat him?	咱们打赢他了吗？
+Combat_Ct1_Its_Bat_02	combat_ct1_its_bat	混混	Batman! He’s here!	蝙蝠侠！他来了！
+Combat_Ct1_Its_Bat_03	combat_ct1_its_bat	混混	It’s the freakin’ Bat!	是那只该死的蝙蝠！
+Combat_Ct1_Its_Bat_04	combat_ct1_its_bat	混混	It’s Batman!	是蝙蝠侠！
+Combat_Ct1_Its_Bat_05	combat_ct1_its_bat	混混	Look out! It’s Batman!	小心！是蝙蝠侠！
+Combat_Ct1_Its_Bat_06	combat_ct1_its_bat	混混	The Bat’s here!	那只蝙蝠来了！
+Combat_Ct1_Its_Bat_07	combat_ct1_its_bat	混混	What’s the Bat doing here!?	那只蝙蝠来这儿干什么？！
+Combat_Ct1_Its_Bat_08	combat_ct1_its_bat	混混	Look out! It’s the Bat!	小心！是那只蝙蝠！
+Combat_Ct1_Its_Bat_09	combat_ct1_its_bat	混混	Batman! It’s Batman!	蝙蝠侠！是蝙蝠侠！
+Combat_Ct1_Its_Bat_10	combat_ct1_its_bat	混混	It’s the Bat!	是那只蝙蝠！
+Combat_Ct1_Its_Bat_11	combat_ct1_its_bat	混混	Look out! Batman’s here!	小心！蝙蝠侠来了！
+Combat_Ct1_Its_Bat_Response_01	combat_ct1_its_bat_response	混混	He’s here! Kill him!	他来了！杀了他！
+Combat_Ct1_Its_Bat_Response_02	combat_ct1_its_bat_response	混混	What are you waiting for? Kill him!	你还等什么呢？杀了他！
+Combat_Ct1_Its_Bat_Response_03	combat_ct1_its_bat_response	混混	Get him!	拿下他！
+Combat_Ct1_Its_Bat_Response_04	combat_ct1_its_bat_response	混混	Let’s kick his ass!	咱们狠狠揍他！
+Combat_Ct1_Its_Bat_Response_05	combat_ct1_its_bat_response	混混	The bat’s here! Kick his ass!	那只蝙蝠来了！狠狠揍他！
+Combat_Ct1_Its_Bat_Response_06	combat_ct1_its_bat_response	混混	Oh God! He’s here!	天哪！他来了！
+Combat_Ct1_Its_Bat_Response_07	combat_ct1_its_bat_response	混混	Let’s kill this freak!	咱们杀了这怪胎！
+Combat_Ct1_Its_Bat_Response_08	combat_ct1_its_bat_response	混混	Somebody kill this freak!	谁来杀了这怪胎！
+Combat_Ct1_Its_Bat_Response_09	combat_ct1_its_bat_response	混混	Don’t just stand there, kill him!	别光站着，杀了他！
+Combat_Ct1_Its_Bat_Response_10	combat_ct1_its_bat_response	混混	No way! It’s really him!	不会吧！真的是他！
+Combat_Ct1_Its_Bat_Response_11	combat_ct1_its_bat_response	混混	Come on, we can take him!	来啊，咱们干得过他！
+Combat_Ct1_Its_Bat_Response_12	combat_ct1_its_bat_response	混混	Let’s take this freak down!	咱们放倒这怪胎！
+Combat_Ct1_Its_Bat_Response_13	combat_ct1_its_bat_response	混混	Let’s mess him up good!	咱们把他整得惨不忍睹！
+Combat_Ct1_Its_Bat_Response_14	combat_ct1_its_bat_response	混混	Smash his face in!	砸烂他的脸！
+Combat_Ct1_Its_Bat_Response_15	combat_ct1_its_bat_response	混混	Let’s break his face!	咱们打烂他的脸！
+Combat_Ct1_Its_Cat_01	combat_ct1_its_cat	混混	It’s Catwoman!	是猫女！
+Combat_Ct1_Its_Cat_02	combat_ct1_its_cat	混混	Catwoman! She’s here!	猫女！她来了！
+Combat_Ct1_Its_Cat_03	combat_ct1_its_cat	混混	It’s Catwoman!	是猫女！
+Combat_Ct1_Its_Cat_04	combat_ct1_its_cat	混混	Who let Catwoman in here?	谁把猫女放进来的？
+Combat_Ct1_Its_Cat_05	combat_ct1_its_cat	混混	What’s Catwoman doing here?!	猫女来这儿干什么？！
+Combat_Ct1_Its_Cat_06	combat_ct1_its_cat	混混	Look out! It’s the Cat!	小心！是那只猫！
+Combat_Ct1_Its_Cat_07	combat_ct1_its_cat	混混	It’s the Cat!	是那只猫！
+Combat_Ct1_Its_Cat_08	combat_ct1_its_cat	混混	Catwoman!	猫女！
+Combat_Ct1_Its_Cat_09	combat_ct1_its_cat	混混	Catwoman’s here!	猫女来了！
+Combat_Ct1_Its_Cat_10	combat_ct1_its_cat	混混	What the hell is she doing here?	她到底来这儿干什么？
+Combat_Ct1_Its_Cat_11	combat_ct1_its_cat	混混	What’s she doing here?	她来这儿干什么？
+Combat_Ct1_Knife_K_All_01	combat_ct1_knife_k_all	混混	I’ll cut you good!	我要好好割你几刀！
+Combat_Ct1_Knife_K_All_02	combat_ct1_knife_k_all	混混	I’ll cut your face off!	我要把你的脸割下来！
+Combat_Ct1_Knife_K_All_03	combat_ct1_knife_k_all	混混	I’m gonna take your face to the boss.	我要拿你的脸去见老大。
+Combat_Ct1_Knife_K_All_04	combat_ct1_knife_k_all	混混	I’m going to enjoy cutting you!	我割你一定很过瘾！
+Combat_Ct1_Knife_K_All_05	combat_ct1_knife_k_all	混混	I’ll slice your fingers off! One by one!	我要切掉你的手指！一根一根地切！
+Combat_Ct1_Knife_K_All_06	combat_ct1_knife_k_all	混混	Hold still while I stab you!	别动，让我捅你几刀！
+Combat_Ct1_Knife_K_All_07	combat_ct1_knife_k_all	混混	I’ll stick this knife through your head!	我要把这刀子捅穿你的脑袋！
+Combat_Ct1_Knife_K_All_08	combat_ct1_knife_k_all	混混	This knife’s going through your heart!	这把刀要捅穿你的心脏！
+Combat_Ct1_Knife_K_All_09	combat_ct1_knife_k_all	混混	I’ll cut you to pieces!	我要把你割成碎片！
+Combat_Ct1_Knife_K_All_10	combat_ct1_knife_k_all	混混	I’ll take your eyes!	我要挖了你的眼睛！
+Combat_Ct1_Knife_K_All_11	combat_ct1_knife_k_all	混混	Gonna cut you in two!	我要把你劈成两半！
+Combat_Ct1_Knife_K_All_12	combat_ct1_knife_k_all	混混	I’ll cut your freakin’ arms off!	我要把你那该死的胳膊砍下来！
+Combat_Ct1_Knife_K_All_13	combat_ct1_knife_k_all	混混	You ready to be cut up?!	你准备好挨刀了吗？！
+Combat_Ct1_Knife_K_All_14	combat_ct1_knife_k_all	混混	I’m gonna carve my name in your face!	我要把我的名字刻在你脸上！
+Combat_Ct1_Knife_K_All_15	combat_ct1_knife_k_all	混混	Hold still while I cut you up!	别动，让我割你几刀！
+Combat_Ct1_Knife_K_All_16	combat_ct1_knife_k_all	混混	I’m gonna mess you up good!	我要把你整得惨不忍睹！
+Combat_Ct1_Knife_K_All_17	combat_ct1_knife_k_all	混混	Let’s see what you look like on the inside?	看看你里头长什么样？
+Combat_Ct1_Knife_K_All_18	combat_ct1_knife_k_all	混混	Gonna cut you a new one!	我要给你多开个口子！
+Combat_Ct1_Knife_K_All_19	combat_ct1_knife_k_all	混混	I’m gonna bleed you like a pig!	我要像杀猪一样给你放血！
+Combat_Ct1_Knife_K_All_20	combat_ct1_knife_k_all	混混	This knife is going through your chest!	这把刀要捅穿你的胸口！
+Combat_Ct1_Knife_K_All_21	combat_ct1_knife_k_all	混混	This knife is going through your face!	这把刀要捅穿你的脸！
+Combat_Ct1_Knife_K_All_22	combat_ct1_knife_k_all	混混	This knife is going through your heart!	这把刀要捅穿你的心脏！
+Combat_Ct1_Knife_K_All_23	combat_ct1_knife_k_all	混混	This knife is going through your chest!	这把刀要捅穿你的胸口！
+Combat_Ct1_Knife_K_All_24	combat_ct1_knife_k_all	混混	I’ll gut you like a pig!	我要像宰猪一样把你开膛！
+Combat_Ct1_Knife_K_All_25	combat_ct1_knife_k_all	混混	Ready for a slicin’!	准备好挨刀吧！
+Combat_Ct1_Knife_K_All_26	combat_ct1_knife_k_all	混混	How many pieces do you want to be in?	你想被切成几块？
+Combat_Ct1_Knife_K_Bm_01	combat_ct1_knife_k_bm	混混	I’m gonna dice you up, Bat!	我要把你切成丁，蝙蝠！
+Combat_Ct1_Knife_K_Bm_02	combat_ct1_knife_k_bm	混混	I’ll cut out your eyes, Bat?	我要把你的眼睛挖出来，蝙蝠！
+Combat_Ct1_Knife_K_Bm_03	combat_ct1_knife_k_bm	混混	Do you bleed, Bat!?	你会流血吗，蝙蝠？！
+Combat_Ct1_Knife_K_Bm_04	combat_ct1_knife_k_bm	混混	What color’s your blood, Batman?	你的血是什么颜色的，蝙蝠侠？
+Combat_Ct1_Knife_K_Bm_05	combat_ct1_knife_k_bm	混混	I’ll drink your blood, Batman!	我要喝你的血，蝙蝠侠！
+Combat_Ct1_Knife_K_Bm_06	combat_ct1_knife_k_bm	混混	I’ll cut that mask off your face, Bat!	我要把那面具从你脸上割下来，蝙蝠！
+Combat_Ct1_Knife_K_Bm_07	combat_ct1_knife_k_bm	混混	Slice and dice time, Bat!	该切片切丁了，蝙蝠！
+Combat_Ct1_Knife_K_Bm_08	combat_ct1_knife_k_bm	混混	I hope you like pain, Batman. ’Cause this is gonna hurt!	但愿你喜欢疼，蝙蝠侠。因为这可会很疼！
+Combat_Ct1_Knife_K_Bm_09	combat_ct1_knife_k_bm	混混	I’m gonna bleed you, Batman!	我要让你流血，蝙蝠侠！
+Combat_Ct1_Knife_K_Bm_10	combat_ct1_knife_k_bm	混混	I’ll cut off your pointy ears, Bat!	我要割掉你那对尖耳朵，蝙蝠！
+Combat_Ct1_Knife_K_Bm_11	combat_ct1_knife_k_bm	混混	I’ll gut you, Bat!	我要把你开膛，蝙蝠！
+Combat_Ct1_Knife_K_Cat_01	combat_ct1_knife_k_cat	混混	I’ll gut you, Cat!	我要把你开膛，小猫！
+Combat_Ct1_Knife_K_Cat_02	combat_ct1_knife_k_cat	混混	I’ll cut off your claws, Catwoman!	我要剁掉你的爪子，猫女！
+Combat_Ct1_Knife_K_Cat_03	combat_ct1_knife_k_cat	混混	I’m going to cut off your tail!	我要剁掉你的尾巴！
+Combat_Ct1_Knife_K_Cat_04	combat_ct1_knife_k_cat	混混	I’ll cut you!	我要割了你！
+Combat_Ct1_Knife_K_Cat_05	combat_ct1_knife_k_cat	混混	I’m going to enjoy cutting you!	我割你一定很过瘾！
+Combat_Ct1_Knife_K_Cat_06	combat_ct1_knife_k_cat	混混	I’ll cut your face off, Cat!	我要把你的脸割下来，小猫！
+Combat_Ct1_Knife_K_Cat_07	combat_ct1_knife_k_cat	混混	Do you like my knife, Catwoman?!	你喜欢我的刀吗，猫女？！
+Combat_Ct1_Knife_K_Cat_08	combat_ct1_knife_k_cat	混混	I’m gonna skin me a cat!	我要剥一张猫皮！
+Combat_Ct1_Knife_K_Cat_09	combat_ct1_knife_k_cat	混混	Skinning time!	剥皮的时候到了！
+Combat_Ct1_Knife_K_Cat_10	combat_ct1_knife_k_cat	混混	I’ll cut you, Cat!	我要割了你，小猫！
+Combat_Ct1_Knife_K_Cat_11	combat_ct1_knife_k_cat	混混	This knife is going in your face, Cat!	这把刀要扎进你的脸里，小猫！
+Combat_Ct1_Knife_K_Cat_12	combat_ct1_knife_k_cat	混混	I’ll cut off your whiskers!	我要割掉你的胡须！
+Combat_Ct1_Knife_K_Nw_01	combat_ct1_knife_k_nw	混混	I’m cutting that mask off of your face, Nightwing!	我要把那面具从你脸上割下来，夜翼！
+Combat_Ct1_Knife_K_Nw_02	combat_ct1_knife_k_nw	混混	You ready to have your face cut off, Nightwing!	准备好让我把你的脸割下来了吗，夜翼？
+Combat_Ct1_Knife_K_Nw_03	combat_ct1_knife_k_nw	混混	I’ll cut you up, Nightwing!	我要把你割个稀巴烂，夜翼！
+Combat_Ct1_Knife_K_Nw_04	combat_ct1_knife_k_nw	混混	I’ll cut you into tiny pieces, Nightwing!	我要把你切成小碎块，夜翼！
+Combat_Ct1_Knife_K_Nw_05	combat_ct1_knife_k_nw	混混	I’ll cut out your tongue, Nightwing!	我要割了你的舌头，夜翼！
+Combat_Ct1_Knife_K_Nw_06	combat_ct1_knife_k_nw	混混	I’m gonna cut out your eyes, Nightwing!	我要挖了你的眼睛，夜翼！
+Combat_Ct1_Knife_K_Nw_07	combat_ct1_knife_k_nw	混混	I’m gonna cut off your pretty face, Nightwing!	我要把你那张俊脸割下来，夜翼！
+Combat_Ct1_Knife_K_Nw_08	combat_ct1_knife_k_nw	混混	I’m gonna stick this knife through your freakin’ face, Nightwing!	我要把这刀子捅穿你那该死的脸，夜翼！
+Combat_Ct1_Knife_K_Nw_09	combat_ct1_knife_k_nw	混混	I am going to slice you up like a turkey, Nightwing!	我要像切火鸡一样把你切成片，夜翼！
+Combat_Ct1_Knife_K_Nw_10	combat_ct1_knife_k_nw	混混	Nice hair, Nightwing! I’ll take it!	头发不错啊，夜翼！归我了！
+Combat_Ct1_Knife_K_Nw_11	combat_ct1_knife_k_nw	混混	Get ready for a scalping, Nightwing!	准备好被剥头皮吧，夜翼！
+Combat_Ct1_Knife_K_R_01	combat_ct1_knife_k_r	混混	I’m gonna cut that hood off your head, Robin!	我要把那兜帽从你头上割下来，罗宾！
+Combat_Ct1_Knife_K_R_02	combat_ct1_knife_k_r	混混	I’m gonna cut you open, bird-boy!	我要把你开膛破肚，小鸟！
+Combat_Ct1_Knife_K_R_03	combat_ct1_knife_k_r	混混	Hey, Robin! Which part should I cut off first?	嘿，罗宾！我先割哪儿好呢？
+Combat_Ct1_Knife_K_R_04	combat_ct1_knife_k_r	混混	I’m gonna carve you like a turkey, bird-brain!	我要像切火鸡一样把你切开，鸟脑袋！
+Combat_Ct1_Knife_K_R_05	combat_ct1_knife_k_r	混混	I’m gonna carve you up, Robin!	我要把你切开，罗宾！
+Combat_Ct1_Knife_K_R_06	combat_ct1_knife_k_r	混混	Gonna cut your wings off!	我要割掉你的翅膀！
+Combat_Ct1_Knife_K_R_07	combat_ct1_knife_k_r	混混	You ready for me to slice off that mask?	你准备好让我把那面具割下来了吗？
+Combat_Ct1_Knife_K_R_08	combat_ct1_knife_k_r	混混	You ready for a cutting, Robin?	你准备好挨刀了吗，罗宾？
+Combat_Ct1_Knife_K_R_09	combat_ct1_knife_k_r	混混	Yo, Robin! I’m having your face!	哟，罗宾！你的脸归我了！
+Combat_Ct1_Knife_K_R_10	combat_ct1_knife_k_r	混混	Robin! I’m gonna cut you, boy!	罗宾！我要割了你，小子！
+Combat_Ct1_Knife_K_R_11	combat_ct1_knife_k_r	混混	You’re on your own, boy wonder! Get ready for a lesson in bleeding!	没人帮你了，神奇小子！准备好上一堂流血课吧！
+Combat_Ct1_Pipe_P_All_01	combat_ct1_pipe_p_all	混混	This thing’s going through your face!	这玩意儿要捅穿你的脸！
+Combat_Ct1_Pipe_P_All_02	combat_ct1_pipe_p_all	混混	I’ll smash your face into a pulp!	我要把你的脸砸成肉泥！
+Combat_Ct1_Pipe_P_All_03	combat_ct1_pipe_p_all	混混	I’ll break every bone in your freakin’ body!	我要打断你全身每一根该死的骨头！
+Combat_Ct1_Pipe_P_All_04	combat_ct1_pipe_p_all	混混	Batter up!	该我上场击球了！
+Combat_Ct1_Pipe_P_All_05	combat_ct1_pipe_p_all	混混	This thing’s going where the sun don’t shine!	我要把这玩意儿捅进太阳照不到的地方！
+Combat_Ct1_Pipe_P_All_06	combat_ct1_pipe_p_all	混混	I’m gonna smash your teeth out!	我要把你的牙全敲掉！
+Combat_Ct1_Pipe_P_All_07	combat_ct1_pipe_p_all	混混	I’ll turn your bones to dust!	我要把你的骨头磨成灰！
+Combat_Ct1_Pipe_P_All_08	combat_ct1_pipe_p_all	混混	I’ll grind you into the ground!	我要把你碾进地里！
+Combat_Ct1_Pipe_P_All_09	combat_ct1_pipe_p_all	混混	I’m going to break everything.	我要把你全身上下都打烂。
+Combat_Ct1_Pipe_P_All_10	combat_ct1_pipe_p_all	混混	You won’t be walking outta here!	你别想走着离开这儿！
+Combat_Ct1_Pipe_P_All_11	combat_ct1_pipe_p_all	混混	You’re gonna need a wheelchair when I’m done with ya!	等我收拾完你，你就得坐轮椅了！
+Combat_Ct1_Pipe_P_All_13	combat_ct1_pipe_p_all	混混	This thing is going to make sure you never walk again!	有了这玩意儿，你这辈子都别想走路！
+Combat_Ct1_Pipe_P_All_14	combat_ct1_pipe_p_all	混混	Your face will be dust!	你的脸会碎成渣！
+Combat_Ct1_Pipe_P_All_15	combat_ct1_pipe_p_all	混混	I’ll smash your bones to pieces!	我要把你的骨头砸个粉碎！
+Combat_Ct1_Pipe_P_All_16	combat_ct1_pipe_p_all	混混	What do you want me to break first!?	你想让我先打断哪儿？！
+Combat_Ct1_Pipe_P_All_17	combat_ct1_pipe_p_all	混混	What do you want me to hit first?!	你想让我先打哪儿？！
+Combat_Ct1_Pipe_P_All_18	combat_ct1_pipe_p_all	混混	This is going to hurt!	这可会很疼！
+Combat_Ct1_Pipe_P_Bm_01	combat_ct1_pipe_p_bm	混混	I’ll break your face, Bat!	我要打烂你的脸，蝙蝠！
+Combat_Ct1_Pipe_P_Bm_02	combat_ct1_pipe_p_bm	混混	Batter, batter, batter, batter, Batman!	挥棒，挥棒，挥棒，挥棒，打蝙蝠！
+Combat_Ct1_Pipe_P_Bm_03	combat_ct1_pipe_p_bm	混混	I’ll make your face real pretty, Batman!	我来给你的脸美美容，蝙蝠侠！
+Combat_Ct1_Pipe_P_Bm_04	combat_ct1_pipe_p_bm	混混	I’ll break your face open, Bat!	我要把你的脸打开花，蝙蝠！
+Combat_Ct1_Pipe_P_Bm_05	combat_ct1_pipe_p_bm	混混	I’ll smash and break every bone you’ve got, Batman!	我要把你每一根骨头都砸断打碎，蝙蝠侠！
+Combat_Ct1_Pipe_P_Bm_06	combat_ct1_pipe_p_bm	混混	You won’t be walking away from here, Batman!	你别想活着离开这儿，蝙蝠侠！
+Combat_Ct1_Pipe_P_Bm_07	combat_ct1_pipe_p_bm	混混	I’ll try not to hurt you too little, Bat!	我尽量不让你疼得太轻，蝙蝠！
+Combat_Ct1_Pipe_P_Bm_08	combat_ct1_pipe_p_bm	混混	Where do you want hitting first, Bat?!	你想先挨哪儿，蝙蝠？！
+Combat_Ct1_Pipe_P_Bm_09	combat_ct1_pipe_p_bm	混混	Your face is going to be spread over the ground, Batman!	你的脸会摊得满地都是，蝙蝠侠！
+Combat_Ct1_Pipe_P_Cw_01	combat_ct1_pipe_p_cw	混混	You ready for me, Cat?!	你准备好对付我了吗，小猫？！
+Combat_Ct1_Pipe_P_Cw_02	combat_ct1_pipe_p_cw	混混	I’ll break your face, Cat!	我要打烂你的脸，小猫！
+Combat_Ct1_Pipe_P_Cw_03	combat_ct1_pipe_p_cw	混混	Come here, Catwoman! You’ve got something on your face!	过来，猫女！你脸上有点东西！
+Combat_Ct1_Pipe_P_Cw_04	combat_ct1_pipe_p_cw	混混	Time to break the Cat!	该把这只猫打垮了！
+Combat_Ct1_Pipe_P_Cw_05	combat_ct1_pipe_p_cw	混混	You won’t forget me, Catwoman. I promise!	你忘不了我的，猫女。我保证！
+Combat_Ct1_Pipe_P_Cw_06	combat_ct1_pipe_p_cw	混混	You won’t be walking away from here, Catwoman!	你别想活着离开这儿，猫女！
+Combat_Ct1_Pipe_P_Cw_07	combat_ct1_pipe_p_cw	混混	Someone get Catwoman a wheelchair. She’s gonna need it!	谁去给猫女弄张轮椅。她用得着！
+Combat_Ct1_Pipe_P_Cw_08	combat_ct1_pipe_p_cw	混混	Where do you want hitting first, Cat?!	你想先挨哪儿，小猫？！
+Combat_Ct1_Pipe_P_Cw_09	combat_ct1_pipe_p_cw	混混	I’ll break you open, Catwoman. Just watch me!	我要把你打开花，猫女。你等着瞧！
+Combat_Ct1_Pipe_P_Nw_01	combat_ct1_pipe_p_nw	混混	What do you want broke first, Nightwing?	你想先断哪儿，夜翼？
+Combat_Ct1_Pipe_P_Nw_02	combat_ct1_pipe_p_nw	混混	I’ll break your face, pretty boy!	我要打烂你的脸，小白脸！
+Combat_Ct1_Pipe_P_Nw_03	combat_ct1_pipe_p_nw	混混	Come here, Nightwing!	过来，夜翼！
+Combat_Ct1_Pipe_P_Nw_04	combat_ct1_pipe_p_nw	混混	Someone order a smackdown for Nightwing? I guess they did!	有人给夜翼点了一顿暴揍？看来有啊！
+Combat_Ct1_Pipe_P_Nw_05	combat_ct1_pipe_p_nw	混混	Hope your done with walking, Nightwing.	希望你走路已经走够了，夜翼。
+Combat_Ct1_Pipe_P_Nw_06	combat_ct1_pipe_p_nw	混混	Time for a new face, Nightwing!	该换张脸了，夜翼！
+Combat_Ct1_Pipe_P_R_01	combat_ct1_pipe_p_r	混混	What shall I break first, Robin?	我先打断哪儿好呢，罗宾？
+Combat_Ct1_Pipe_P_R_02	combat_ct1_pipe_p_r	混混	I’ll break your face, pretty boy!	我要打烂你的脸，小白脸！
+Combat_Ct1_Pipe_P_R_03	combat_ct1_pipe_p_r	混混	Come here, Robin!	过来，罗宾！
+Combat_Ct1_Pipe_P_R_04	combat_ct1_pipe_p_r	混混	Where’s Batman when you’re about to get your face broke?	你的脸就要被打烂了，蝙蝠侠在哪儿呢？
+Combat_Ct1_Pipe_P_R_05	combat_ct1_pipe_p_r	混混	Someone get a chair for Robin. He’s gonna need it!	谁去给罗宾弄张轮椅。他用得着！
+Combat_Ct1_Pipe_P_R_06	combat_ct1_pipe_p_r	混混	Time for a new face, Robin!	该换张脸了，罗宾！
+Combat_Ct1_React_Batarang_01	combat_ct1_react_batarang	混混	What the hell was that?	刚才那是什么鬼东西？
+Combat_Ct1_React_Batarang_02	combat_ct1_react_batarang	混混	Huh, what hit me?	嗯？什么打中我了？
+Combat_Ct1_See_Bm_Fighting_01	combat_ct1_see_bm_fighting	混混	It’s Batman! He’s kicking their asses. Get him!	是蝙蝠侠！他在狠狠揍他们。拿下他！
+Combat_Ct1_See_Bm_Fighting_02	combat_ct1_see_bm_fighting	混混	I told you! It’s Batman! Get him!	我就说吧！是蝙蝠侠！拿下他！
+Combat_Ct1_See_Bm_Fighting_03	combat_ct1_see_bm_fighting	混混	It is him! Kill him!	真的是他！杀了他！
+Combat_Ct1_See_Bm_Fighting_04	combat_ct1_see_bm_fighting	混混	Batman! It’s Batman!	蝙蝠侠！是蝙蝠侠！
+Combat_Ct1_See_Bm_Fighting_05	combat_ct1_see_bm_fighting	混混	You were right! It’s Batman!	你说得对！是蝙蝠侠！
+Combat_Ct1_See_Bm_Fighting_06	combat_ct1_see_bm_fighting	混混	You were right! It is the Bat!	你说得对！真是那只蝙蝠！
+Combat_Ct1_See_Bm_Fighting_07	combat_ct1_see_bm_fighting	混混	The Bat’s kicking the crap out of them. Kill him!	那只蝙蝠把他们揍得满地找牙。杀了他！
+Combat_Ct1_See_Cw_Fighting_01	combat_ct1_see_cw_fighting	混混	What the hell? It’s Catwoman!	搞什么鬼？是猫女！
+Combat_Ct1_See_Cw_Fighting_02	combat_ct1_see_cw_fighting	混混	It’s not Batman, It’s Catwoman! Kill her!	不是蝙蝠侠，是猫女！杀了她！
+Combat_Ct1_See_Cw_Fighting_03	combat_ct1_see_cw_fighting	混混	See, I told you. Catwoman’s here! Hurt her!	瞧，我就说吧。猫女来了！揍她！
+Combat_Ct1_See_Cw_Fighting_04	combat_ct1_see_cw_fighting	混混	It’s Catwoman!	是猫女！
+Combat_Ct1_Smoke_01	combat_ct1_smoke	混混	What the… Smoke…	这是什……烟雾……
+Combat_Ct1_Smoke_02	combat_ct1_smoke	混混	Some… kinda smoke.	好像是……什么烟雾。
+Combat_Ct1_Smoke_03	combat_ct1_smoke	混混	What the hell?!	搞什么鬼？！
+Combat_Ct1_Someones_Fighting_01	combat_ct1_someones_fighting	混混	There’s a fight going on over there!	那边打起来了！
+Combat_Ct1_Someones_Fighting_02	combat_ct1_someones_fighting	混混	Someone’s fighting over here!	这边有人在打架！
+Combat_Ct1_Someones_Fighting_03	combat_ct1_someones_fighting	混混	There’s some kind of fight going on over there!	那边好像打起来了！
+Combat_Ct1_Someones_Fighting_04	combat_ct1_someones_fighting	混混	C’mon! There’s a fight going down!	快来！打起来了！
+Combat_Ct1_Someones_Fighting_05	combat_ct1_someones_fighting	混混	FIght! Over here!	打架了！在这边！
+Combat_Ct1_Street_See_Bm_Flee_01	combat_ct1_street_see_bm_flee	混混	Screw this. I’m gone!	去他的。我闪了！
+Combat_Ct1_Street_See_Bm_Flee_02	combat_ct1_street_see_bm_flee	混混	I’m getting out of here!	我要离开这儿！
+Combat_Ct1_Street_See_Bm_Flee_03	combat_ct1_street_see_bm_flee	混混	It’s him! Run!	是他！快跑！
+Combat_Ct1_Street_See_Bm_Flee_04	combat_ct1_street_see_bm_flee	混混	He’s here! Run!	他来了！快跑！
+Combat_Ct1_Street_See_Bm_Flee_05	combat_ct1_street_see_bm_flee	混混	Oh God! Go! Go!	天哪！跑！跑！
+Combat_Ct1_Street_See_Bm_Flee_06	combat_ct1_street_see_bm_flee	混混	Batman! He’s here!	蝙蝠侠！他来了！
+Combat_Ct1_Street_See_Bm_Flee_07	combat_ct1_street_see_bm_flee	混混	It’s the freakin’ Bat!	是那只该死的蝙蝠！
+Combat_Ct1_Street_See_Bm_Flee_08	combat_ct1_street_see_bm_flee	混混	It’s Batman!	是蝙蝠侠！
+Combat_Ct1_Street_See_Bm_Flee_09	combat_ct1_street_see_bm_flee	混混	Look out! It’s Batman!	小心！是蝙蝠侠！
+Combat_Ct1_Street_See_Bm_Flee_10	combat_ct1_street_see_bm_flee	混混	The Bat’s here!	那只蝙蝠来了！
+Combat_Ct1_Street_See_Bm_Flee_11	combat_ct1_street_see_bm_flee	混混	What’s the Bat doing here!?	那只蝙蝠来这儿干什么？！
+Combat_Ct1_Street_See_Bm_Flee_12	combat_ct1_street_see_bm_flee	混混	Look out! It’s the Bat!	小心！是那只蝙蝠！
+Combat_Ct1_Street_See_Bm_Flee_13	combat_ct1_street_see_bm_flee	混混	Batman! It’s Batman!	蝙蝠侠！是蝙蝠侠！
+Combat_Ct1_Street_See_Bm_Flee_14	combat_ct1_street_see_bm_flee	混混	It’s the Bat!	是那只蝙蝠！
+Combat_Ct1_Street_See_Bm_Flee_15	combat_ct1_street_see_bm_flee	混混	Look out! Batman’s here!	小心！蝙蝠侠来了！
+Combat_Ct1_Street_See_Bmob_Flee_02	combat_ct1_street_see_bmob_flee	混混	Run! Get away from him!	快跑！离他远点！
+Combat_Ct1_Street_See_Bmob_Flee_03	combat_ct1_street_see_bmob_flee	混混	He’s gonna run us down! Get out of here!	他要撞死我们！快离开这儿！
+Combat_Ct1_Street_See_Bmob_Flee_04	combat_ct1_street_see_bmob_flee	混混	The bat’s here! Run!	那只蝙蝠来了！快跑！
+Combat_Ct1_Street_See_Bmob_Flee_06	combat_ct1_street_see_bmob_flee	混混	Batman! He’s here!	蝙蝠侠！他来了！
+Combat_Ct1_Street_See_Bmob_Flee_07	combat_ct1_street_see_bmob_flee	混混	It’s the freakin’ Bat!	是那只该死的蝙蝠！
+Combat_Ct1_Street_See_Bmob_Flee_08	combat_ct1_street_see_bmob_flee	混混	It’s Batman!	是蝙蝠侠！
+Combat_Ct1_Street_See_Bmob_Flee_09	combat_ct1_street_see_bmob_flee	混混	Look out! It’s Batman!	小心！是蝙蝠侠！
+Combat_Ct1_Street_See_Bmob_Flee_10	combat_ct1_street_see_bmob_flee	混混	The Bat’s here!	那只蝙蝠来了！
+Combat_Ct1_Street_See_Bmob_Flee_11	combat_ct1_street_see_bmob_flee	混混	What’s the Bat doing here!?	那只蝙蝠来这儿干什么？！
+Combat_Ct1_Street_See_Bmob_Flee_12	combat_ct1_street_see_bmob_flee	混混	Look out! It’s the Bat!	小心！是那只蝙蝠！
+Combat_Ct1_Street_See_Bmob_Flee_13	combat_ct1_street_see_bmob_flee	混混	Batman! It’s Batman!	蝙蝠侠！是蝙蝠侠！
+Combat_Ct1_Street_See_Bmob_Flee_14	combat_ct1_street_see_bmob_flee	混混	It’s the Bat!	是那只蝙蝠！
+Combat_Ct1_Street_See_Bmob_Flee_15	combat_ct1_street_see_bmob_flee	混混	Look out! Batman’s here!	小心！蝙蝠侠来了！
+Combat_Ct1_Street_See_Bmob_Flee_16	combat_ct1_street_see_bmob_flee	混混	It’s him! Get out of here!	是他！快离开这儿！
+Combat_Ct1_Street_See_Bmob_Flee_17	combat_ct1_street_see_bmob_flee	混混	He’s here! Run!	他来了！快跑！
+Combat_Ct1_Street_See_Bmob_Flee_18	combat_ct1_street_see_bmob_flee	混混	Oh God! Run!	天哪！快跑！
+Combat_Ct1_Street_See_Bmob_Flee_19	combat_ct1_street_see_bmob_flee	混混	He’s in his car! Run!	他在车里！快跑！
+Combat_Ct1_Takedown_Tkdn_Arm_01	combat_ct1_takedown_tkdn_arm	混混	He broke his freakin’ arm!	他把他那胳膊给打断了！
+Combat_Ct1_Takedown_Tkdn_Arm_02	combat_ct1_takedown_tkdn_arm	混混	He snapped his arm!	他咔嚓一下弄断了他的胳膊！
+Combat_Ct1_Takedown_Tkdn_Arm_03	combat_ct1_takedown_tkdn_arm	混混	Damn, he just broke his arm!	该死，他刚打断了他的胳膊！
+Combat_Ct1_Takedown_Tkdn_Arm_04	combat_ct1_takedown_tkdn_arm	混混	Broke his damn arm!	把他的胳膊给打断了，该死！
+Combat_Ct1_Takedown_Tkdn_Arm_05	combat_ct1_takedown_tkdn_arm	混混	Man, I heard the bone snap!	天哪，我听见骨头咔嚓一声！
+Combat_Ct1_Takedown_Tkdn_Arm_06	combat_ct1_takedown_tkdn_arm	混混	Oh man, he snapped his arm!	天哪，他弄断了他的胳膊！
+Combat_Ct1_Takedown_Tkdn_Arm_07	combat_ct1_takedown_tkdn_arm	混混	Damn, that had to hurt!	该死，那肯定很疼！
+Combat_Ct1_Takedown_Tkdn_Arm_08	combat_ct1_takedown_tkdn_arm	混混	Oh man, his arm broke!	天哪，他的胳膊断了！
+Combat_Ct1_Takedown_Tkdn_Generic_01	combat_ct1_takedown_tkdn_generic	混混	Ooh, that had to hurt!	哎哟，那肯定很疼！
+Combat_Ct1_Takedown_Tkdn_Generic_02	combat_ct1_takedown_tkdn_generic	混混	He ain’t getting up from that!	这一下他可起不来了！
+Combat_Ct1_Takedown_Tkdn_Generic_03	combat_ct1_takedown_tkdn_generic	混混	Oh man… that’s brutal!	天哪……太狠了！
+Combat_Ct1_Takedown_Tkdn_Generic_04	combat_ct1_takedown_tkdn_generic	混混	Jeez, he messed him up good.	天哪，他把他整得真惨。
+Combat_Ct1_Takedown_Tkdn_Leg_01	combat_ct1_takedown_tkdn_leg	混混	He broke his freakin’ leg!	他把他那腿给打断了！
+Combat_Ct1_Takedown_Tkdn_Leg_02	combat_ct1_takedown_tkdn_leg	混混	He just snapped his leg!	他刚刚咔嚓一下弄断了他的腿！
+Combat_Ct1_Takedown_Tkdn_Leg_03	combat_ct1_takedown_tkdn_leg	混混	Damn, he broke his leg!	该死，他打断了他的腿！
+Combat_Ct1_Takedown_Tkdn_Leg_04	combat_ct1_takedown_tkdn_leg	混混	I heard the bone snap!	我听见骨头咔嚓一声！
+Combat_Ct1_Takedown_Tkdn_Leg_05	combat_ct1_takedown_tkdn_leg	混混	Broke his damn leg!	把他的腿给打断了，该死！
+Combat_Ct1_Takedown_Tkdn_Leg_06	combat_ct1_takedown_tkdn_leg	混混	Aw, I heard it snap!	哎呀，我听见咔嚓一声！
+Combat_Ct1_Takedown_Tkdn_Leg_07	combat_ct1_takedown_tkdn_leg	混混	Jeez, that’s gotta hurt!	天哪，那得多疼啊！
+Combat_Ct1_Takedown_Tkdn_Leg_08	combat_ct1_takedown_tkdn_leg	混混	He ain’t getting up from that!	这一下他可起不来了！
+Combat_Ct1_Taser_Taz_All_01	combat_ct1_taser_taz_all	混混	You ready for a shock!?	你准备好挨电了吗？！
+Combat_Ct1_Taser_Taz_All_02	combat_ct1_taser_taz_all	混混	You ready for a shocker?!	你准备好挨一下狠电了吗？！
+Combat_Ct1_Taser_Taz_All_03	combat_ct1_taser_taz_all	混混	It’s frying time!	该下锅炸了！
+Combat_Ct1_Taser_Taz_All_04	combat_ct1_taser_taz_all	混混	You’re gonna fry!	你要被电焦了！
+Combat_Ct1_Taser_Taz_All_05	combat_ct1_taser_taz_all	混混	Gonna fry your ass!	我要把你电焦！
+Combat_Ct1_Taser_Taz_All_06	combat_ct1_taser_taz_all	混混	Gonna plug you into the mains!	我要给你接上电源！
+Combat_Ct1_Taser_Taz_All_07	combat_ct1_taser_taz_all	混混	I’ve got a shock for you!	我来给你通通电！
+Combat_Ct1_Taser_Taz_All_08	combat_ct1_taser_taz_all	混混	You may want to sit down. This is going to be shocking!	你最好坐稳了。这可是会“电”到你的！
+Combat_Ct1_Taser_Taz_All_09	combat_ct1_taser_taz_all	混混	I’m gonna shock your ass!	我要电死你！
+Combat_Ct1_Taser_Taz_All_10	combat_ct1_taser_taz_all	混混	This might tingle!	可能会有点麻哦！
+Combat_Ct1_Taser_Taz_All_11	combat_ct1_taser_taz_all	混混	This is going to be a shock!	这一下可够电的！
+Combat_Ct1_Taser_Taz_All_12	combat_ct1_taser_taz_all	混混	BZZZ! BZZZ! BZZZ!	滋！滋！滋！
+Combat_Ct1_Taser_Taz_All_13	combat_ct1_taser_taz_all	混混	You ready for a thousand volts of pain?!	你准备好尝尝一千伏的滋味了吗？！
+Combat_Ct1_Taser_Taz_All_14	combat_ct1_taser_taz_all	混混	Gonna stun your ass!	我要把你电晕！
+Combat_Ct1_Taser_Taz_All_15	combat_ct1_taser_taz_all	混混	This thing’s gonna make you crispy!	这玩意儿会把你电得又香又脆！
+Combat_Ct1_Taser_Taz_All_16	combat_ct1_taser_taz_all	混混	You ready to be crispy?	你准备好变得又香又脆了吗？
+Combat_Ct1_Taser_Taz_All_17	combat_ct1_taser_taz_all	混混	Who wants some fried chicken?!	谁想吃炸鸡？！
+Combat_Ct1_Taser_Taz_All_18	combat_ct1_taser_taz_all	混混	I’m gonna stick this in your face and fry your brains!	我要把这个戳到你脸上，把你的脑子烤熟！
+Combat_Ct1_Taser_Taz_All_19	combat_ct1_taser_taz_all	混混	Get ready for a shock!	准备好挨电吧！
+Combat_Ct1_Taser_Taz_Bm_01	combat_ct1_taser_taz_bm	混混	Gonna shock you, Bat!	我要电死你，蝙蝠！
+Combat_Ct1_Taser_Taz_Bm_02	combat_ct1_taser_taz_bm	混混	This is gonna fry your wings, Bat!	这个会把你的翅膀烤焦，蝙蝠！
+Combat_Ct1_Taser_Taz_Bm_03	combat_ct1_taser_taz_bm	混混	Fried bat coming up!	炸蝙蝠马上就好！
+Combat_Ct1_Taser_Taz_Bm_04	combat_ct1_taser_taz_bm	混混	Any one order a side of fried bat wings!	谁点了一份炸蝙蝠翅！
+Combat_Ct1_Taser_Taz_Bm_05	combat_ct1_taser_taz_bm	混混	Crispy bat? No problem!	脆皮蝙蝠？没问题！
+Combat_Ct1_Taser_Taz_Bm_06	combat_ct1_taser_taz_bm	混混	I can smell fried bat wings!	我都闻到炸蝙蝠翅的味儿了！
+Combat_Ct1_Taser_Taz_Bm_07	combat_ct1_taser_taz_bm	混混	Who doesn’t like bat wings!?	谁不爱吃蝙蝠翅啊？！
+Combat_Ct1_Taser_Taz_Bm_08	combat_ct1_taser_taz_bm	混混	You’re going to fry, Batman!	你要被电焦了，蝙蝠侠！
+Combat_Ct1_Taser_Taz_Bm_09	combat_ct1_taser_taz_bm	混混	Get ready for a shock, Bat-freak!	准备好挨电吧，蝙蝠怪胎！
+Combat_Ct1_Taser_Taz_Bm_10	combat_ct1_taser_taz_bm	混混	Who ordered the crispy bat?!	脆皮蝙蝠是谁点的？！
+Combat_Ct1_Taser_Taz_Bm_11	combat_ct1_taser_taz_bm	混混	Gonna fry you till you burn, Bat!	我要把你电到烧起来，蝙蝠！
+Combat_Ct1_Taser_Taz_Cat_01	combat_ct1_taser_taz_cat	混混	Gonna shock you, Cat!	我要电死你，小猫！
+Combat_Ct1_Taser_Taz_Cat_02	combat_ct1_taser_taz_cat	混混	This is gonna fry you, Cat!	这个会把你电焦，小猫！
+Combat_Ct1_Taser_Taz_Cat_03	combat_ct1_taser_taz_cat	混混	Fried cat coming up!	炸猫马上就好！
+Combat_Ct1_Taser_Taz_Cat_04	combat_ct1_taser_taz_cat	混混	Gotham fried cat!	哥谭炸猫！
+Combat_Ct1_Taser_Taz_Cat_05	combat_ct1_taser_taz_cat	混混	Crispy cat? No problem!	脆皮猫？没问题！
+Combat_Ct1_Taser_Taz_Cat_06	combat_ct1_taser_taz_cat	混混	I can smell fried Cat!	我都闻到炸猫的味儿了！
+Combat_Ct1_Taser_Taz_Cat_07	combat_ct1_taser_taz_cat	混混	Gonna fry you till you burn, Catwoman!	我要把你电到烧起来，猫女！
+Combat_Ct1_Taser_Taz_Cat_08	combat_ct1_taser_taz_cat	混混	You’re going to fry!	你要被电焦了！
+Combat_Ct1_Taser_Taz_Cat_09	combat_ct1_taser_taz_cat	混混	You ready for a shock, Cat?	你准备好挨电了吗，小猫？
+Combat_Ct1_Taser_Taz_Cat_10	combat_ct1_taser_taz_cat	混混	Who ordered the crispy cat?!	脆皮猫是谁点的？！
+Combat_Ct1_Taser_Taz_Cat_11	combat_ct1_taser_taz_cat	混混	Get ready, Catwoman! This is going to be a shocker!	准备好，猫女！这一下可够电的！
+Combat_Ct1_Taser_Taz_Cat_12	combat_ct1_taser_taz_cat	混混	Time to plug a cat into the mains!	该给这只猫接上电源了！
+Combat_Ct1_Taser_Taz_Nw_01	combat_ct1_taser_taz_nw	混混	You’re gonna fry, Nightwing!	你要被电焦了，夜翼！
+Combat_Ct1_Taser_Taz_Nw_02	combat_ct1_taser_taz_nw	混混	You ready for a shock, Nightwing?!	你准备好挨电了吗，夜翼？！
+Combat_Ct1_Taser_Taz_Nw_03	combat_ct1_taser_taz_nw	混混	Gonna fry your stupid ass, Nightwing!	我要把你这蠢货电焦，夜翼！
+Combat_Ct1_Taser_Taz_Nw_04	combat_ct1_taser_taz_nw	混混	Where’s the Bat when your about to get your ass fried, Nightwing!?	你就要被电焦了，那只蝙蝠在哪儿呢，夜翼？！
+Combat_Ct1_Taser_Taz_Nw_05	combat_ct1_taser_taz_nw	混混	Fried Nightwing. Yum, yum!	炸夜翼。好吃，好吃！
+Combat_Ct1_Taser_Taz_Nw_06	combat_ct1_taser_taz_nw	混混	Gonna cook your ass, Nightwing!	我要把你烤熟，夜翼！
+Combat_Ct1_Taser_Taz_Nw_07	combat_ct1_taser_taz_nw	混混	Fry Nightwing!	把夜翼电焦！
+Combat_Ct1_Taser_Taz_Nw_08	combat_ct1_taser_taz_nw	混混	Get ready for a shocker, Nightwing!	准备好挨一下狠电吧，夜翼！
+Combat_Ct1_Taser_Taz_Nw_09	combat_ct1_taser_taz_nw	混混	How much can you take, Nightwing?!	你能扛多少啊，夜翼？！
+Combat_Ct1_Taser_Taz_R_01	combat_ct1_taser_taz_r	混混	You’re gonna fry, bird boy!	你要被电焦了，小鸟！
+Combat_Ct1_Taser_Taz_R_02	combat_ct1_taser_taz_r	混混	You ready for a shock, Robin?!	你准备好挨电了吗，罗宾？！
+Combat_Ct1_Taser_Taz_R_03	combat_ct1_taser_taz_r	混混	Gonna fry your stupid ass, Robin!	我要把你这蠢货电焦，罗宾！
+Combat_Ct1_Taser_Taz_R_04	combat_ct1_taser_taz_r	混混	Where’s the Bat when your about to get your ass fried, Robin!?	你就要被电焦了，那只蝙蝠在哪儿呢，罗宾？！
+Combat_Ct1_Taser_Taz_R_05	combat_ct1_taser_taz_r	混混	Crispy fried Robin. My favorite!	脆皮炸罗宾。我的最爱！
+Combat_Ct1_Taser_Taz_R_06	combat_ct1_taser_taz_r	混混	Fried Robin? Tastes just like chicken to me!	炸罗宾？吃起来跟鸡肉一个味儿！
+Combat_Ct1_Taser_Taz_R_07	combat_ct1_taser_taz_r	混混	Fry bird-boy!	把小鸟电焦！
+Combat_Ct1_Taser_Taz_R_08	combat_ct1_taser_taz_r	混混	Get ready for a shock, Robin!	准备好挨电吧，罗宾！
+Combat_Ct1_Taser_Taz_R_09	combat_ct1_taser_taz_r	混混	How many volts can you take, boy!	你能扛多少伏啊，小子！
+Combat_Ct1_Taunt_Far_Bm_01	combat_ct1_taunt_far_bm	混混	What’s wrong, Bat?! Too chicken to come fight me?! You should be!	怎么了，蝙蝠？！怂得不敢来跟我打？！你怂就对了！
+Combat_Ct1_Taunt_Far_Bm_02	combat_ct1_taunt_far_bm	混混	Come here, Batman! I’m gonna kick your ass!	过来，蝙蝠侠！我要狠狠揍你！
+Combat_Ct1_Taunt_Far_Bm_03	combat_ct1_taunt_far_bm	混混	You chicken? Come and fight me!	你怂了吗？来跟我打啊！
+Combat_Ct1_Taunt_Far_Bm_04	combat_ct1_taunt_far_bm	混混	Get over here, Bat! Or are you scared?	过来啊，蝙蝠！还是说你怕了？
+Combat_Ct1_Taunt_Far_Bm_05	combat_ct1_taunt_far_bm	混混	What’s up? Scared to fight me, Bat!	怎么啦？不敢跟我打吧，蝙蝠！
+Combat_Ct1_Taunt_Far_Bm_06	combat_ct1_taunt_far_bm	混混	You chicken-man or Batman?!	你到底是蝙蝠侠，还是胆小侠？！
+Combat_Ct1_Taunt_Far_Bm_07	combat_ct1_taunt_far_bm	混混	Come on, Bat! Come fight me!	来啊，蝙蝠！来跟我打！
+Combat_Ct1_Taunt_Far_Bm_08	combat_ct1_taunt_far_bm	混混	Is the little bat, scared of me?!	小蝙蝠怕我了吗？！
+Combat_Ct1_Taunt_Far_Bm_09	combat_ct1_taunt_far_bm	混混	What are you waiting for. Bat!	你还等什么呢，蝙蝠！
+Combat_Ct1_Taunt_Far_Cw_01	combat_ct1_taunt_far_cw	混混	You chicken, Catwoman? Come fight me!	你怂了吗，猫女？来跟我打啊！
+Combat_Ct1_Taunt_Far_Cw_02	combat_ct1_taunt_far_cw	混混	Get over here, Catwoman!	过来啊，猫女！
+Combat_Ct1_Taunt_Far_Cw_03	combat_ct1_taunt_far_cw	混混	Come here, Catwoman! I’m gonna kick your ass!	过来，猫女！我要狠狠揍你！
+Combat_Ct1_Taunt_Far_Cw_04	combat_ct1_taunt_far_cw	混混	You chicken? Come and fight me, Cat!	你怂了吗？来跟我打啊，小猫！
+Combat_Ct1_Taunt_Far_Cw_05	combat_ct1_taunt_far_cw	混混	Get over here, Cat! Or are you scared?	过来啊，小猫！还是说你怕了？
+Combat_Ct1_Taunt_Far_Cw_06	combat_ct1_taunt_far_cw	混混	What’s up? Scared to fight me, Cat! You should be!	怎么啦？不敢跟我打吧，小猫！你怕就对了！
+Combat_Ct1_Taunt_Far_Cw_07	combat_ct1_taunt_far_cw	混混	You wanna fight?! Come over and give it our best shot!	你想打架吗？！过来啊，有什么招都使出来！
+Combat_Ct1_Taunt_Far_Cw_08	combat_ct1_taunt_far_cw	混混	Come on, Cat! Come fight me!	来啊，小猫！来跟我打！
+Combat_Ct1_Taunt_Far_Cw_09	combat_ct1_taunt_far_cw	混混	Is the little cat scared of me?! Looks that way!	小猫怕我了吗？！看样子是啊！
+Combat_Ct1_Taunt_Far_Gen_01	combat_ct1_taunt_far_gen	混混	Chicken!	胆小鬼！
+Combat_Ct1_Taunt_Far_Gen_03	combat_ct1_taunt_far_gen	混混	Get over here and fight me!	过来跟我打！
+Combat_Ct1_Taunt_Far_Gen_04	combat_ct1_taunt_far_gen	混混	What’s wrong? You too scared to fight?	怎么了？你吓得不敢打了？
+Combat_Ct1_Taunt_Far_Gen_05	combat_ct1_taunt_far_gen	混混	C’mon! What are you waiting for?	来啊！你还等什么呢？
+Combat_Ct1_Taunt_Far_Gen_06	combat_ct1_taunt_far_gen	混混	What are you waiting for?	你还等什么呢？
+Combat_Ct1_Taunt_Roof_Bm_01	combat_ct1_taunt_roof_bm	混混	Wait up there all you like, Bat! I’ll still kick your ass!	你爱在上头等多久就等多久，蝙蝠！我照样狠狠揍你！
+Combat_Ct1_Taunt_Roof_Bm_02	combat_ct1_taunt_roof_bm	混混	Why are you hiding up there, Batman?	你干嘛躲在上头啊，蝙蝠侠？
+Combat_Ct1_Taunt_Roof_Bm_03	combat_ct1_taunt_roof_bm	混混	Chicken! You too scared to come down and fight me!?	胆小鬼！你怂得不敢下来跟我打？！
+Combat_Ct1_Taunt_Roof_Bm_04	combat_ct1_taunt_roof_bm	混混	Hide up there all you like, Batman!	你爱在上头躲多久就躲多久，蝙蝠侠！
+Combat_Ct1_Taunt_Roof_Bm_05	combat_ct1_taunt_roof_bm	混混	I knew you were too chicken to come down here and fight me!	我就知道你怂得不敢下来跟我打！
+Combat_Ct1_Taunt_Roof_Bm_06	combat_ct1_taunt_roof_bm	混混	Get down here and fight, Bat!	下来打啊，蝙蝠！
+Combat_Ct1_Taunt_Roof_Bm_07	combat_ct1_taunt_roof_bm	混混	You scared to fight me, Bat! Get down here!	你不敢跟我打吗，蝙蝠！下来啊！
+Combat_Ct1_Taunt_Roof_Bm_08	combat_ct1_taunt_roof_bm	混混	Come down here, Bat and fight me like a man!	下来，蝙蝠，像个男人一样跟我打！
+Combat_Ct1_Taunt_Roof_Cw_01	combat_ct1_taunt_roof_cw	混混	Get down here, Catwoman!	下来啊，猫女！
+Combat_Ct1_Taunt_Roof_Cw_02	combat_ct1_taunt_roof_cw	混混	Keep hiding up there all you like, Catwoman!	你爱在上头躲多久就躲多久，猫女！
+Combat_Ct1_Taunt_Roof_Cw_03	combat_ct1_taunt_roof_cw	混混	Come down here and let me kick your shiny butt, Cat!	下来，让我踹你那亮闪闪的屁股，小猫！
+Combat_Ct1_Taunt_Roof_Cw_04	combat_ct1_taunt_roof_cw	混混	I thought you were supposed to be scary, Cat! Get down here!	我还以为你有多吓人呢，小猫！下来啊！
+Combat_Ct1_Taunt_Roof_Cw_05	combat_ct1_taunt_roof_cw	混混	You to chicken to fight me, Cat?!	你怂得不敢跟我打吗，小猫？！
+Combat_Ct1_Taunt_Roof_Gen_01	combat_ct1_taunt_roof_gen	混混	Get down here and fight!	下来打！
+Combat_Ct1_Taunt_Roof_Gen_02	combat_ct1_taunt_roof_gen	混混	Too chicken to come down and fight me?	怂得不敢下来跟我打？
+Combat_Ct1_Taunt_Roof_Gen_03	combat_ct1_taunt_roof_gen	混混	Always knew you were too chicken to face me! Get down here and prove me wrong!	早知道你怂得不敢面对我！下来啊，证明我错了！
+Combat_Ct1_Taunt_Roof_Gen_04	combat_ct1_taunt_roof_gen	混混	Hide up there all you like!	你爱在上头躲多久就躲多久！
+Combat_Ct1_Taunt_Roof_Gen_05	combat_ct1_taunt_roof_gen	混混	Keep hiding up there! We’ll still get you!	接着在上头躲吧！我们照样会逮到你！
+Combat_Ct1_Taunt_Roof_Gen_06	combat_ct1_taunt_roof_gen	混混	Come down here and let me kill you!	下来，让我杀了你！
+Combat_Ct1_Taunt_Roof_Gen_07	combat_ct1_taunt_roof_gen	混混	What’s up?! Scared to come down here?!	怎么啦？！不敢下来？！
+Combat_Ct1_Taunt_Roof_Gen_08	combat_ct1_taunt_roof_gen	混混	What’s it like up there, chicken?!	上头待着舒服吗，胆小鬼？！
+Combat_Ct1_Taunt_Roof_Gen_09	combat_ct1_taunt_roof_gen	混混	Stay up there for all night for all I care!	你在上头待一整晚我都不在乎！
+Combat_Ct1_Taunt_Roof_Gen_10	combat_ct1_taunt_roof_gen	混混	C’mon! Get down here and fight!	来啊！下来打！
+Combat_Ct1_Taunt_Vanished_Bm_01	combat_ct1_taunt_vanished_bm	混混	Don’t know where you’ve gone, Bat! But this ain’t over!	不知道你跑哪儿去了，蝙蝠！可这还没完！
+Combat_Ct1_Taunt_Vanished_Bm_02	combat_ct1_taunt_vanished_bm	混混	Wherever you’ve gone, Batman, I’ll find you!	不管你跑到哪儿，蝙蝠侠，我都会找到你！
+Combat_Ct1_Taunt_Vanished_Bm_03	combat_ct1_taunt_vanished_bm	混混	Too chicken to fight me like a man, Batman! Figures. We all know you prefer hiding in the dark.	怂得不敢像个男人一样跟我打，蝙蝠侠！我就知道。谁都知道你就爱躲在暗处。
+Combat_Ct1_Taunt_Vanished_Bm_04	combat_ct1_taunt_vanished_bm	混混	I knew you were scared to face me, Batman!	我就知道你不敢面对我，蝙蝠侠！
+Combat_Ct1_Taunt_Vanished_Bm_05	combat_ct1_taunt_vanished_bm	混混	Go on, Bat! Run away! Hide!	去吧，蝙蝠！跑吧！躲吧！
+Combat_Ct1_Taunt_Vanished_Bm_06	combat_ct1_taunt_vanished_bm	混混	He’s too chicken to face me!	他怂得不敢面对我！
+Combat_Ct1_Taunt_Vanished_Cw_01	combat_ct1_taunt_vanished_cw	混混	What’s wrong, Catwoman? Too scared to come fight me?!	怎么了，猫女？吓得不敢来跟我打？！
+Combat_Ct1_Taunt_Vanished_Cw_02	combat_ct1_taunt_vanished_cw	混混	Too scared to take me on?! Not surprised!	不敢跟我较量？！我一点都不意外！
+Combat_Ct1_Taunt_Vanished_Cw_03	combat_ct1_taunt_vanished_cw	混混	She’s too scared to face me!	她吓得不敢面对我！
+Combat_Ct1_Taunt_Vanished_Cw_04	combat_ct1_taunt_vanished_cw	混混	Go on, Cat! Run away!	去吧，小猫！跑吧！
+Combat_Ct1_Taunt_Vanished_Gen_01	combat_ct1_taunt_vanished_gen	混混	What’s wrong? Run home to cry to your mommy?!	怎么了？你跑回家找妈咪哭去了？！
+Combat_Ct1_Taunt_Vanished_Gen_02	combat_ct1_taunt_vanished_gen	混混	I don’t care where you’ve gone! I’ll find you someday and kick the living crap outta you!	我不管你跑哪儿去了！总有一天我会找到你，把你揍得满地找牙！
+Combat_Ct1_Taunt_Vanished_Gen_03	combat_ct1_taunt_vanished_gen	混混	I always knew you were chicken!	我早就知道你是个胆小鬼！
+Combat_Ct1_Taunt_Vanished_Gen_04	combat_ct1_taunt_vanished_gen	混混	This ain’t over! No way!	这还没完！绝对没完！
+Combat_Ct1_Taunt_Vanished_Gen_05	combat_ct1_taunt_vanished_gen	混混	I see you’re too scared to face me!	看来你是吓得不敢面对我了！
+Combat_Ct1_Taunt_Vanished_Gen_06	combat_ct1_taunt_vanished_gen	混混	Go on! Run! Hide! We’ll find you!	去吧！跑吧！躲吧！我们会找到你的！
+Combat_Ct1_Taunt_Vanished_Gen_07	combat_ct1_taunt_vanished_gen	混混	Too scared to fight us? Not surprised!	吓得不敢跟我们打？我一点都不意外！
+Combat_Ct1_Throw_Throw_All_01	combat_ct1_throw_throw_all	混混	Catch!	接着！
+Combat_Ct1_Throw_Throw_All_02	combat_ct1_throw_throw_all	混混	Comin’ through!	闪开，来了！
+Combat_Ct1_Throw_Throw_All_03	combat_ct1_throw_throw_all	混混	Catch this!	接住！
+Combat_Ct1_Throw_Throw_All_04	combat_ct1_throw_throw_all	混混	Dodge this!	躲开这个！
+Combat_Ct1_Throw_Throw_All_07	combat_ct1_throw_throw_all	混混	Look out!	小心！
+Combat_Ct1_Throw_Throw_All_10	combat_ct1_throw_throw_all	混混	Catch!	接着！
+Combat_Ct1_Throw_Throw_All_11	combat_ct1_throw_throw_all	混混	Dodge this!	躲开这个！
+Combat_Ct1_Throw_Throw_Bm_01	combat_ct1_throw_throw_bm	混混	Catch this, Bat!	接住，蝙蝠！
+Combat_Ct1_Throw_Throw_Bm_02	combat_ct1_throw_throw_bm	混混	Hey, Batman! Catch!	嘿，蝙蝠侠！接着！
+Combat_Ct1_Throw_Throw_Bm_03	combat_ct1_throw_throw_bm	混混	Dodge this, Batman!	躲开这个，蝙蝠侠！
+Combat_Ct1_Throw_Throw_Bm_04	combat_ct1_throw_throw_bm	混混	Look out, Batman!	小心，蝙蝠侠！
+Combat_Ct1_Throw_Throw_Cat_01	combat_ct1_throw_throw_cat	混混	Catch this, Cat!	接住，小猫！
+Combat_Ct1_Throw_Throw_Cat_02	combat_ct1_throw_throw_cat	混混	Hey Catwoman, look out!	嘿，猫女，小心！
+Combat_Ct1_Throw_Throw_Cat_03	combat_ct1_throw_throw_cat	混混	Dodge this!	躲开这个！
+Combat_Ct1_Throw_Throw_Nw_01	combat_ct1_throw_throw_nw	混混	Catch this, Nightwing!	接住，夜翼！
+Combat_Ct1_Throw_Throw_Nw_02	combat_ct1_throw_throw_nw	混混	Hey, Nightwing! Catch!	嘿，夜翼！接着！
+Combat_Ct1_Throw_Throw_R_01	combat_ct1_throw_throw_r	混混	Catch this, Robin!!	接住，罗宾！！
+Combat_Ct1_Throw_Throw_R_02	combat_ct1_throw_throw_r	混混	Hey, Robin! Catch!	嘿，罗宾！接着！
+Combat_Player_Dual_Play_Cw_Bm_Damage_01	combat_player_dual_play_cw_bm_damage	猫女	You can do this!	你能行的！
+Combat_Player_Dual_Play_Cw_Bm_Damage_02	combat_player_dual_play_cw_bm_damage	猫女	Watch yourself!	小心点！
+Combat_Player_Dual_Play_Cw_Bm_Damage_03	combat_player_dual_play_cw_bm_damage	猫女	Stay with me!	撑住啊！
+Combat_Player_Dual_Play_Cw_Bm_Damage_04	combat_player_dual_play_cw_bm_damage	猫女	Hang in there!	坚持住！
+Combat_Player_Dual_Play_Cw_Bm_Succ_01	combat_player_dual_play_cw_bm_succ	猫女	Good work!	干得好！
+Combat_Player_Dual_Play_Cw_Bm_Succ_02	combat_player_dual_play_cw_bm_succ	猫女	Nice!	漂亮！
+Combat_Player_Dual_Play_Cw_Bm_Succ_03	combat_player_dual_play_cw_bm_succ	猫女	Not bad.	不赖嘛。
+Combat_Player_Dual_Play_Cw_Bm_Succ_04	combat_player_dual_play_cw_bm_succ	猫女	That’ll show ’em!	够他们受的！
+Combat_Player_Dual_Play_Cw_Initiates_Td_01	combat_player_dual_play_cw_initiates_td	猫女	Here you go!	给你！
+Combat_Player_Dual_Play_Cw_Initiates_Td_02	combat_player_dual_play_cw_initiates_td	猫女	All yours!	归你了！
+Combat_Player_Dual_Play_Cw_Initiates_Td_03	combat_player_dual_play_cw_initiates_td	猫女	Take it out!	干掉它！
+Combat_Player_Dual_Play_Cw_Initiates_Td_04	combat_player_dual_play_cw_initiates_td	猫女	Smash it!	砸扁它！
+Combat_Player_Dual_Play_Cw_Initiates_Td_05	combat_player_dual_play_cw_initiates_td	猫女	Bring it down!	放倒它！
+Combat_Player_Dual_Play_Cw_Initiates_Td_06	combat_player_dual_play_cw_initiates_td	猫女	Be my guest!	请便！
+Combat_Player_Dual_Play_Cw_Initiates_Td_07	combat_player_dual_play_cw_initiates_td	猫女	Don’t feel left out!	少不了你的份！
+Combat_Player_Dual_Play_Cw_Joins_Td_01	combat_player_dual_play_cw_joins_td	猫女	About time!	总算来了！
+Combat_Player_Dual_Play_Cw_Joins_Td_02	combat_player_dual_play_cw_joins_td	猫女	Why, thank you!	哎呀，谢谢！
+Combat_Player_Dual_Play_Cw_Joins_Td_03	combat_player_dual_play_cw_joins_td	猫女	Keep them coming!	接着来！
+Combat_Player_Dual_Play_Cw_Joins_Td_04	combat_player_dual_play_cw_joins_td	猫女	This one’s for you Eddie!	这个是送你的，艾迪！
+Combat_Player_Dual_Play_Cw_Joins_Td_05	combat_player_dual_play_cw_joins_td	猫女	Such a gentleman!	真是位绅士！
+Combat_Player_Dual_Play_Cw_Joins_Td_06	combat_player_dual_play_cw_joins_td	猫女	You spoil me!	你真宠我！
+Combat_Player_Dual_Play_Cw_Joins_Team_Strike_01	combat_player_dual_play_cw_joins_team_strike	猫女	Let’s not waste any time here!	咱们别浪费时间了！
+Combat_Player_Dual_Play_Cw_Joins_Team_Strike_02	combat_player_dual_play_cw_joins_team_strike	猫女	Try and keep up!	尽量跟上哦！
+Combat_Player_Dual_Play_Cw_Joins_Team_Strike_03	combat_player_dual_play_cw_joins_team_strike	猫女	There’s plenty here, take your pick!	这儿多的是，随便挑！
+Combat_Player_Dual_Play_Cw_Joins_Team_Strike_04	combat_player_dual_play_cw_joins_team_strike	猫女	Finally!	总算！
+Combat_Player_Dual_Play_Cw_Ready_01	combat_player_dual_play_cw_ready	猫女	Now!	就是现在！
+Combat_Player_Dual_Play_Cw_Ready_02	combat_player_dual_play_cw_ready	猫女	Wanna help?	想帮忙吗？
+Combat_Player_Dual_Play_Cw_Ready_03	combat_player_dual_play_cw_ready	猫女	Get it!	上！
+Combat_Player_Dual_Play_Cw_Ready_04	combat_player_dual_play_cw_ready	猫女	Ready?	准备好了吗？
+Combat_Player_Dual_Play_Cw_Ready_05	combat_player_dual_play_cw_ready	猫女	C’mon!	来啊！
+Combat_Player_Dual_Play_Cw_Ready_06	combat_player_dual_play_cw_ready	猫女	That one!	那个！
+Combat_Player_Dual_Play_Nw_Bm_Damage_01	combat_player_dual_play_nw_bm_damage	夜翼	Stay with me, Batman!	撑住啊，蝙蝠侠！
+Combat_Player_Dual_Play_Nw_Bm_Damage_02	combat_player_dual_play_nw_bm_damage	夜翼	We can take these guys!	我们干得过这帮家伙！
+Combat_Player_Dual_Play_Nw_Bm_Damage_03	combat_player_dual_play_nw_bm_damage	夜翼	Don’t let ’em win!	别让他们赢了！
+Combat_Player_Dual_Play_Nw_Bm_Damage_04	combat_player_dual_play_nw_bm_damage	夜翼	This ain’t over, come on!	这还没完，来啊！
+Combat_Player_Dual_Play_Nw_Bm_Succ_01	combat_player_dual_play_nw_bm_succ	夜翼	Brutal!	真狠！
+Combat_Player_Dual_Play_Nw_Bm_Succ_02	combat_player_dual_play_nw_bm_succ	夜翼	Nice!	漂亮！
+Combat_Player_Dual_Play_Nw_Bm_Succ_03	combat_player_dual_play_nw_bm_succ	夜翼	I like it!	我喜欢！
+Combat_Player_Dual_Play_Nw_Bm_Succ_04	combat_player_dual_play_nw_bm_succ	夜翼	Good work!	干得好！
+Combat_Player_Dual_Play_Nw_Initiates_Td_01	combat_player_dual_play_nw_initiates_td	夜翼	Head’s up!	注意了！
+Combat_Player_Dual_Play_Nw_Initiates_Td_02	combat_player_dual_play_nw_initiates_td	夜翼	Hey buddy, this is gonna hurt!	嘿，伙计，这可会很疼！
+Combat_Player_Dual_Play_Nw_Initiates_Td_03	combat_player_dual_play_nw_initiates_td	夜翼	Here you go!	给你！
+Combat_Player_Dual_Play_Nw_Initiates_Td_04	combat_player_dual_play_nw_initiates_td	夜翼	Smash him!	砸扁他！
+Combat_Player_Dual_Play_Nw_Initiates_Td_05	combat_player_dual_play_nw_initiates_td	夜翼	Just like the old days!	就跟从前一样！
+Combat_Player_Dual_Play_Nw_Joins_Td_01	combat_player_dual_play_nw_joins_td	夜翼	Oh, this’ll be too easy!	哦，这也太容易了！
+Combat_Player_Dual_Play_Nw_Joins_Td_02	combat_player_dual_play_nw_joins_td	夜翼	I’m honored!	我真是荣幸！
+Combat_Player_Dual_Play_Nw_Joins_Td_03	combat_player_dual_play_nw_joins_td	夜翼	You’re staying down!	你就给我躺着吧！
+Combat_Player_Dual_Play_Nw_Joins_Team_Strike_01	combat_player_dual_play_nw_joins_team_strike	夜翼	You wanna make it a competition?	你要不要比一比？
+Combat_Player_Dual_Play_Nw_Joins_Team_Strike_02	combat_player_dual_play_nw_joins_team_strike	夜翼	Let’s see who can take out the most!	看谁放倒得最多！
+Combat_Player_Dual_Play_Nw_Joins_Team_Strike_03	combat_player_dual_play_nw_joins_team_strike	夜翼	Make sure you keep up, Batman!	你可要跟上啊，蝙蝠侠！
+Combat_Player_Dual_Play_Nw_Joins_Team_Strike_04	combat_player_dual_play_nw_joins_team_strike	夜翼	I’ll try not to make you look too bad!	我尽量不让你太丢脸！
+Combat_Player_Dual_Play_Nw_Ready_01	combat_player_dual_play_nw_ready	夜翼	Little help?	搭把手？
+Combat_Player_Dual_Play_Nw_Ready_02	combat_player_dual_play_nw_ready	夜翼	Ready?	准备好了吗？
+Combat_Player_Dual_Play_Nw_Ready_03	combat_player_dual_play_nw_ready	夜翼	C’mon!	来啊！
+Combat_Player_Dual_Play_Nw_Ready_04	combat_player_dual_play_nw_ready	夜翼	Now!	就是现在！
+Combat_Player_Dual_Play_Nw_Ready_05	combat_player_dual_play_nw_ready	夜翼	Let’s take ’em down!	咱们把他们全放倒！
+Combat_Player_Dual_Play_Rb_Bm_Damage_01	combat_player_dual_play_rb_bm_damage	罗宾	Don’t let ’em beat you!	别被他们打败！
+Combat_Player_Dual_Play_Rb_Bm_Damage_02	combat_player_dual_play_rb_bm_damage	罗宾	Fight back, come on!	还手啊，快！
+Combat_Player_Dual_Play_Rb_Bm_Damage_03	combat_player_dual_play_rb_bm_damage	罗宾	We can’t let Harley win!	我们不能让哈莉赢！
+Combat_Player_Dual_Play_Rb_Bm_Damage_04	combat_player_dual_play_rb_bm_damage	罗宾	Hang in there, Batman!	坚持住，蝙蝠侠！
+Combat_Player_Dual_Play_Rb_Bm_Damage_05	combat_player_dual_play_rb_bm_damage	罗宾	You ok?	你没事吧？
+Combat_Player_Dual_Play_Rb_Bm_Succ_01	combat_player_dual_play_rb_bm_succ	罗宾	Good work!	干得好！
+Combat_Player_Dual_Play_Rb_Bm_Succ_02	combat_player_dual_play_rb_bm_succ	罗宾	Nice move!	好身手！
+Combat_Player_Dual_Play_Rb_Bm_Succ_03	combat_player_dual_play_rb_bm_succ	罗宾	I’ll have to use that one!	这招我以后也得用用！
+Combat_Player_Dual_Play_Rb_Bm_Succ_04	combat_player_dual_play_rb_bm_succ	罗宾	He ain’t getting up!	他起不来了！
+Combat_Player_Dual_Play_Rb_Initiate_Td_01	combat_player_dual_play_rb_initiate_td	罗宾	Here you go!	给你！
+Combat_Player_Dual_Play_Rb_Initiate_Td_02	combat_player_dual_play_rb_initiate_td	罗宾	One bad guy coming up!	坏蛋一名，马上送到！
+Combat_Player_Dual_Play_Rb_Initiate_Td_03	combat_player_dual_play_rb_initiate_td	罗宾	He’s all yours!	他归你了！
+Combat_Player_Dual_Play_Rb_Initiate_Td_04	combat_player_dual_play_rb_initiate_td	罗宾	Smash him!	砸扁他！
+Combat_Player_Dual_Play_Rb_Initiate_Td_05	combat_player_dual_play_rb_initiate_td	罗宾	Take him out!	放倒他！
+Combat_Player_Dual_Play_Rb_Initiate_Td_06	combat_player_dual_play_rb_initiate_td	罗宾	Finish him!	了结他！
+Combat_Player_Dual_Play_Rb_Joins_Td_01	combat_player_dual_play_rb_joins_td	罗宾	Thanks!	谢了！
+Combat_Player_Dual_Play_Rb_Joins_Td_02	combat_player_dual_play_rb_joins_td	罗宾	Don’t mind if I do!	那我就不客气了！
+Combat_Player_Dual_Play_Rb_Joins_Td_03	combat_player_dual_play_rb_joins_td	罗宾	I love this part!	我最喜欢这一段！
+Combat_Player_Dual_Play_Rb_Joins_Team_Strike_01	combat_player_dual_play_rb_joins_team_strike	罗宾	Say goodnight!	说晚安吧！
+Combat_Player_Dual_Play_Rb_Joins_Team_Strike_02	combat_player_dual_play_rb_joins_team_strike	罗宾	Let’s make this count!	咱们好好来一下！
+Combat_Player_Dual_Play_Rb_Joins_Team_Strike_03	combat_player_dual_play_rb_joins_team_strike	罗宾	Thought you’d never ask!	还以为你不会开口呢！
+Combat_Player_Dual_Play_Rb_Ready_01	combat_player_dual_play_rb_ready	罗宾	Ready, boss?	准备好了吗，老大？
+Combat_Player_Dual_Play_Rb_Ready_02	combat_player_dual_play_rb_ready	罗宾	That one!	那个！
+Combat_Player_Dual_Play_Rb_Ready_03	combat_player_dual_play_rb_ready	罗宾	Let’s go!	上吧！
+Combat_Player_Dual_Play_Rb_Ready_04	combat_player_dual_play_rb_ready	罗宾	That one’s open!	那个露出破绽了！
+Combat_Player_Dual_Play_Rb_Ready_05	combat_player_dual_play_rb_ready	罗宾	Now!	就是现在！
+Combat_Player_Dual_Play_Rb_Ready_06	combat_player_dual_play_rb_ready	罗宾	C’mon!	来啊！

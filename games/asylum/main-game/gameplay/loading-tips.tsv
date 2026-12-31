@@ -1,0 +1,108 @@
+id	scene	speaker	en	zh
+Frontend/DeathTips/AdminB4	Frontend/DeathTips		Zsasz panicked and killed Dr. Young. Target Zsasz when he reveals himself.	萨斯惊慌失措，杀害了杨医生。等萨斯露面时瞄准他。
+Frontend/DeathTips/BaneNoAttack	Frontend/DeathTips		Get in close to strike Bane and tear out his Venom pump when he is disorientated.	趁贝恩晕头转向，靠近打击，扯掉他的毒液泵。
+Frontend/DeathTips/BaneNoBatarang	Frontend/DeathTips		Use the Quick Batarang throw to stun Bane while he is charging.	趁贝恩冲撞时，用快速蝙蝠镖将其击晕。
+Frontend/DeathTips/CellA	Frontend/DeathTips		Use Detective Mode to identify a way to shut down the electrified floor.	用侦探模式找出关闭通电地板的办法。
+Frontend/DeathTips/CellB3Elec	Frontend/DeathTips		You failed to save the guards. Turn off the power before cutting the rope.	你没能救下警卫。先关掉电源，再割断绳子。
+Frontend/DeathTips/CellB3Toxin	Frontend/DeathTips		You were overcome by Joker Toxin. Rescue the guards before the timer reaches zero.	你被小丑毒素毒倒了。在计时器归零之前救出警卫。
+Frontend/DeathTips/Combat1	Frontend/DeathTips		Use counter to avoid incoming attacks.	用反击避开来袭的攻击。
+Frontend/DeathTips/Combat2	Frontend/DeathTips		If surrounded, use evade to escape and give yourself more space and time.	如果被包围，就用闪避脱身，为自己争取更多空间和时间。
+Frontend/DeathTips/CombatGun	Frontend/DeathTips		Use Detective Mode to identify armed inmates and prioritize before engaging in combat.	用侦探模式找出持枪囚犯，开打前先排好先后顺序。
+Frontend/DeathTips/CombatGunLocker	Frontend/DeathTips		Listen for Arkham weapon storage alarms and prioritize inmates trying to access them.	留意阿卡姆武器柜的警报声，优先对付想打开它们的囚犯。
+Frontend/DeathTips/CombatGunLockerJ	Frontend/DeathTips		Listen for Arkham weapon storage alarms and prioritize guards trying to access them.	留意阿卡姆武器柜的警报声，优先对付想打开它们的警卫。
+Frontend/DeathTips/CombatKnife	Frontend/DeathTips		Inmates with knives can block strikes and cannot be countered. Use the cape to stun them before attacking.	持刀的囚犯能格挡打击，也无法对其反击。先用披风将其击晕，再攻击。
+Frontend/DeathTips/CombatTaser	Frontend/DeathTips		Inmates with Stun Batons will damage Batman if attacked directly and cannot be countered. Use evade to jump over them and then attack from behind.	直接攻击手持电击棒的囚犯，蝙蝠侠会受伤，而且无法反击。用闪避从他们头上跳过去，再从背后攻击。
+Frontend/DeathTips/CombatTaserJ	Frontend/DeathTips		Guards with Stun Batons will damage Joker if attacked directly and cannot be countered. Use evade to jump over and then strike in their back.	直接攻击手持电击棒的警卫，小丑会受伤，而且无法反击。用闪避跳过去，再从背后打击。
+Frontend/DeathTips/Croc1	Frontend/DeathTips		Have your Batarang primed and ready for a surprise attack from Killer Croc.	准备好蝙蝠镖，应对杀手鳄的突然袭击。
+Frontend/DeathTips/Croc2	Frontend/DeathTips		Use the Batarang to short circuit Killer Croc's neck brace and send him diving back into the water.	用蝙蝠镖使杀手鳄的项圈短路，让他一头扎回水里。
+Frontend/DeathTips/Croc3	Frontend/DeathTips		Running in Croc's Lair gives away Batman's position. Only run if Killer Croc is already attacking.	在杀手鳄的巢穴里奔跑，会暴露蝙蝠侠的位置。只有杀手鳄已经在攻击时才奔跑。
+Frontend/DeathTips/Croc4	Frontend/DeathTips		Run to escape if the pontoon you are on starts to shake, before Killer Croc smashes it to pieces.	脚下的浮台开始晃动时，赶快跑开，别等杀手鳄把它砸碎。
+Frontend/DeathTips/CrocTrap	Frontend/DeathTips		Detonate the Explosive Gel trap to take down Killer Croc.	引爆爆炸凝胶陷阱，击倒杀手鳄。
+Frontend/DeathTips/DemonDual	Frontend/DeathTips		Use the strength of the demon skeletons against each other.	利用恶魔骷髅的力量，让它们互相残杀。
+Frontend/DeathTips/DemonHenchman	Frontend/DeathTips		Use evade to dodge out of the way of incoming attacks. Use the Quick Batarang to stun charging demon skeletons.	用闪避躲开来袭的攻击。用快速蝙蝠镖击晕冲撞过来的恶魔骷髅。
+Frontend/DeathTips/Fallen	Frontend/DeathTips		Grapple to rescue yourself when falling.	坠落时，用抓钩自救。
+Frontend/DeathTips/GardenB3	Frontend/DeathTips		You were spotted and the hostages were killed. Take out the control room operator without being detected.	你被发现了，人质被杀害。解决控制室的操作员，不要被发现。
+Frontend/DeathTips/GardenC2	Frontend/DeathTips		Find a way to power down the electricity supply to follow after Joker.	设法切断电力供应，继续追赶小丑。
+Frontend/DeathTips/GardenC2ch5	Frontend/DeathTips		Find a way to cross the electrified water.	设法越过通电的水面。
+Frontend/DeathTips/Gargoyle	Frontend/DeathTips		Avoid using the booby-trapped gargoyles unless absolutely necessary for a quick escape.	除非急需脱身，否则别用装有诡雷的石像鬼。
+Frontend/DeathTips/Gas	Frontend/DeathTips		Grapple to escape from toxic gas.	用抓钩逃离毒气。
+Frontend/DeathTips/IvyNoBatarang	Frontend/DeathTips		Batarang Ivy when she opens her protective shell for maximum damage.	毒藤女打开保护壳时，用蝙蝠镖打她，造成最大伤害。
+Frontend/DeathTips/IvyNoGel	Frontend/DeathTips		Destroy Ivy's protective shell with the Explosive Gel.	用爆炸凝胶摧毁毒藤女的保护壳。
+Frontend/DeathTips/JokerGun	Frontend/DeathTips		Use the middle stick to dodge Joker's gun fire.	用中间摇杆躲避小丑的枪击。
+Frontend/DeathTips/JokerGun_KB	Frontend/DeathTips		Tilt the mouse to dodge Joker's gun fire.	倾斜鼠标，躲避小丑的枪击。
+Frontend/DeathTips/JokerNoBatclaw	Frontend/DeathTips		Use the Ultra Batclaw to pull Joker down when he turns his back.	趁小丑转过身去，用强力蝙蝠爪把他拉下来。
+Frontend/DeathTips/JokerNoPunch	Frontend/DeathTips		Punch Joker when he's floored and unable to fight back.	趁小丑倒地、无力还手时，用拳头打他。
+Frontend/DeathTips/Lunatic	Frontend/DeathTips		Use Ground Takedowns to knock out Lunatics, otherwise they will keep on coming.	用地面击倒把疯子击昏，不然他们会没完没了地扑上来。
+Frontend/DeathTips/Pods	Frontend/DeathTips		Titan mutated pods detect nearby movement. Approach slowly with a Batarang at the ready to destroy spores. Tear out the pod core to destroy it.	泰坦变异孢子囊能感应到附近的动静。拿好蝙蝠镖，慢慢靠近，摧毁孢子。扯出囊核，将其摧毁。
+Frontend/DeathTips/Predator1	Frontend/DeathTips		Use gargoyles and Detective Mode to survey the location and plan your attack.	利用石像鬼和侦探模式观察地形，计划你的攻击。
+Frontend/DeathTips/Predator2	Frontend/DeathTips		Isolate vulnerable inmates and pick them off silently one by one without being seen.	孤立落单的囚犯，在不被看见的情况下，逐个无声解决。
+Frontend/DeathTips/Predator3	Frontend/DeathTips		Get in close for Silent Takedowns to avoid attracting other inmates.	靠近后施展无声击倒，以免引来其他囚犯。
+Frontend/DeathTips/Predator4	Frontend/DeathTips		If detected, grapple up and swing quickly between gargoyles to escape.	如果被发现，就抓钩上去，在石像鬼之间快速荡行脱身。
+Frontend/DeathTips/PredatorCollars	Frontend/DeathTips		Joker is monitoring the suicide collars and will alert other inmates if he notices one has gone missing. Move on quickly after performing Silent Takedowns.	小丑正在监控自杀警报项圈，发现有人失踪，就会提醒其他囚犯。施展无声击倒后，赶快离开。
+Frontend/DeathTips/PredatorJ1	Frontend/DeathTips		Use Joker's X-ray specs to survey the location and plan your attack.	用小丑的X光眼镜观察地形，计划你的攻击。
+Frontend/DeathTips/PredatorJ2	Frontend/DeathTips		Use Joker's gun wisely. It is very powerful but the gun shot sound will attract Arkham's guards to the area quickly.	好好利用小丑的枪。它威力极大，但枪声很快就会把阿卡姆警卫引过来。
+Frontend/DeathTips/RescueGordon1	Frontend/DeathTips		Harley was alerted to your presence and killed Gordon. Rescue Gordon without being detected.	哈莉察觉到你来了，杀害了戈登。营救戈登，不要被发现。
+Frontend/DeathTips/RescueGordon2	Frontend/DeathTips		Harley was alerted to your presence and killed Gordon. Avoid the inmates and find a way to Gordon.	哈莉察觉到你来了，杀害了戈登。避开囚犯，找到通往戈登那里的路。
+Frontend/DeathTips/Scarecrow	Frontend/DeathTips		Crouch behind low cover and avoid Scarecrow's gaze.	蹲在低矮的掩体后面，避开稻草人的目光。
+Frontend/DeathTips/Scarecrow2	Frontend/DeathTips		Use the Batclaw to create new cover.	用蝙蝠爪制造新的掩体。
+Frontend/DeathTips/Scarecrow3	Frontend/DeathTips		Use the Batclaw to pull down crates to hide from Scarecrow's gaze.	用蝙蝠爪拉下箱子，躲开稻草人的目光。
+Frontend/DeathTips/Scarecrow3#2	Frontend/DeathTips		Hide from Scarecrow's gaze to avoid getting caught.	躲开稻草人的目光，以免被抓住。
+Frontend/DeathTips/Sniper	Frontend/DeathTips		Use Detective Mode to identify sniper locations and targets.	用侦探模式找出狙击手的位置和目标。
+Frontend/DeathTips/VenomDual	Frontend/DeathTips		Use the strength of the Titan infected inmates against each other.	利用感染泰坦的囚犯的力量，让他们互相残杀。
+Frontend/DeathTips/VenomEvade	Frontend/DeathTips		Use evade to dodge out of the way of incoming attacks.	用闪避躲开来袭的攻击。
+Frontend/DeathTips/VenomHenchman	Frontend/DeathTips		Use evade to dodge out of the way of incoming attacks. Use the Quick Batarang to stun charging Titan henchmen.	用闪避躲开来袭的攻击。用快速蝙蝠镖击晕冲撞过来的泰坦手下。
+Frontend/DeathTips/VenomJoker	Frontend/DeathTips		Listen for the distinctive horn sound of Joker's walking bombs arming. Use Evade to escape the area as soon as possible.	小丑的行走炸弹启动时，会发出独特的喇叭声，注意听。尽快用闪避离开那片区域。
+Frontend/DeathTips/Xray1	Frontend/DeathTips		The inmates panicked and Dr. Young was killed. Take out all the Joker's inmates at once to save Dr. Young.	囚犯惊慌失措，杀害了杨医生。必须同时解决小丑的所有囚犯，才能救下杨医生。
+Frontend/DeathTips/Xray2	Frontend/DeathTips		The inmates panicked and Dr. Young was killed. Place Explosive Gel on both walls before detonating to take out all the inmates at once.	囚犯惊慌失措，杀害了杨医生。先在两面墙上都布置爆炸凝胶，再引爆，同时解决所有囚犯。
+Frontend/DeathTips/Zsasz1	Frontend/DeathTips		You were seen and the hostage was killed. Approach Zsasz from the rear to avoid being spotted.	你被看见了，人质被杀害。从背后接近萨斯，以免被发现。
+Frontend/DeathTips/Zsasz2	Frontend/DeathTips		You were seen and the hostage was killed. Take down Zsasz before he can execute the guard.	你被看见了，人质被杀害。赶在萨斯处决警卫之前将其击倒。
+Frontend/Fail_Screen/01	Frontend/Fail_Screen		You didn't take out all of Joker's thugs in one go.	你没有一次解决小丑的所有混混。
+Frontend/Fail_Screen/02	Frontend/Fail_Screen		The thugs panicked and Dr. Young was killed!	混混惊慌失措，杀害了杨医生！
+Frontend/Fail_Screen/03	Frontend/Fail_Screen		Approach Zsasz from the rear to avoid being spotted.	从背后接近萨斯，以免被发现。
+Frontend/Fail_Screen/04	Frontend/Fail_Screen		You were seen and the hostage was killed!	你被看见了，人质被杀害！
+Frontend/Fail_Screen/05	Frontend/Fail_Screen		Wait for Zsasz to expose himself before you strike.	等萨斯露出破绽再打击。
+Frontend/Fail_Screen/06	Frontend/Fail_Screen		You were seen and Dr. Young was killed!	你被看见了，杨医生被杀害！
+Frontend/Fail_Screen/07	Frontend/Fail_Screen		Turn off the power before releasing the guard.	先关掉电源，再放下警卫。
+Frontend/Fail_Screen/08	Frontend/Fail_Screen		You failed to save the guards!	你没能救下警卫！
+Frontend/Fail_Screen/09	Frontend/Fail_Screen		Rescue the guards before the bomb timer reaches zero.	在炸弹计时器归零之前救出警卫。
+Frontend/Fail_Screen/10	Frontend/Fail_Screen		You were overcome by Joker Toxin!	你被小丑毒素毒倒了！
+Frontend/Fail_Screen/11	Frontend/Fail_Screen		You were spotted and the hostages were killed.	你被发现了，人质被杀害。
+Frontend/Fail_Screen/12	Frontend/Fail_Screen		Find a safe route to the control room.	找一条通往控制室的安全路线。
+Frontend/Fail_Screen/13	Frontend/Fail_Screen		Take out Zsasz before he kills Dr. Young.	赶在萨斯杀害杨医生之前解决他。
+Frontend/Fail_Screen/14	Frontend/Fail_Screen		You failed to stop Zsasz killing Dr. Young.	你没能阻止萨斯杀害杨医生。
+Frontend/Fail_Screen/15	Frontend/Fail_Screen		Joker's thug was overcome by Joker Toxin!	小丑的混混被小丑毒素毒倒了！
+Frontend/Fail_Screen/16	Frontend/Fail_Screen		You're plant food!	你成了植物的养料！
+Frontend/Fail_Screen/Failed	Frontend/Fail_Screen		Objective Failed	目标失败
+Frontend/Tips/01	Frontend/Tips		Earn XP to regain health and upgrade to the latest WayneTech technology.	获得经验值，可以恢复生命值，并升级到最新的韦恩科技。
+Frontend/Tips/02	Frontend/Tips		Use the Quick Batarang throw to unleash an instant Batarang when under pressure.	情况紧急时，用快速蝙蝠镖立即掷出一枚蝙蝠镖。
+Frontend/Tips/03	Frontend/Tips		Maximize your combo in combat by seamlessly moving from one target to another without missing a strike.	从一个目标流畅地转向下一个目标，不要打空，就能打出最高连击。
+Frontend/Tips/04	Frontend/Tips		Earn XP bonuses in combat by chaining together large combos or by using a variety of different moves in one combo.	在战斗中打出高连击，或在一次连击中使用多种不同的招式，都能获得经验值奖励。
+Frontend/Tips/05	Frontend/Tips		Isolate armed inmates and take them out silently to avoid attracting attention.	孤立持枪的囚犯，将其无声解决，以免引起注意。
+Frontend/Tips/06	Frontend/Tips		If detected by armed thugs, grapple up and swing quickly between gargoyles to escape.	如果被持枪的混混发现，就抓钩上去，在石像鬼之间快速荡行脱身。
+Frontend/Tips/07	Frontend/Tips		Use the Evade move to reduce damage when under fire.	遭到射击时，用闪避减少伤害。
+Frontend/Tips/08	Frontend/Tips		Use the Map & Objectives screen to view your main objective at any time.	随时可以在地图与目标画面中查看主要目标。
+Frontend/Tips/09	Frontend/Tips		When stuck, use Detective Mode to search the environment for clues on how to progress.	卡住时，用侦探模式在环境中寻找继续前进的线索。
+Frontend/Tips/10	Frontend/Tips		Forensic trails show up on the map, allowing you to pick them up again at any time.	取证踪迹会显示在地图上，随时可以继续追踪。
+Frontend/Tips/11	Frontend/Tips		Unlock combat and predator challenges by solving secrets on the Riddler grid.	破解谜语人网格上的秘密，解锁格斗和猎手挑战。
+Frontend/Tips/12	Frontend/Tips		Try the Challenge Mode to improve your combat and predator skills.	试试挑战模式，提升你的格斗和猎手技巧。
+Frontend/Tips/13	Frontend/Tips		Most gadgets feature an Action Camera. Have you discovered how to activate this?	大多数装备都有动作镜头。你发现怎么启动它了吗？
+Frontend/Tips/BC01	Frontend/Tips		Build up large combos to get bigger score multipliers.	打出高连击，可以获得更高的分数倍数。
+Frontend/Tips/BC02	Frontend/Tips		Maximize your combo in combat by seamlessly moving from one target to another without missing a strike.	从一个目标流畅地转向下一个目标，不要打空，就能打出最高连击。
+Frontend/Tips/BC03	Frontend/Tips		Variation Bonus: The more moves you can combine into a single combo, the greater the variation bonus.	多样性奖励：一次连击中结合的招式越多，多样性奖励越高。
+Frontend/Tips/BC04	Frontend/Tips		Flawless Freeflow Bonus: Defeat an entire round in one single flowing combo.	完美自由流奖励：用一次流畅的连击击败整个回合的敌人。
+Frontend/Tips/BC05	Frontend/Tips		Dark Knight Bonus: Complete a round without taking a single hit.	黑暗骑士奖励：毫发无伤地完成一个回合。
+Frontend/Tips/BC06	Frontend/Tips		Perfect Knight Bonus: Complete all rounds without taking a single hit.	完美骑士奖励：毫发无伤地完成所有回合。
+Frontend/Tips/BP01	Frontend/Tips		Complete all the Predator Medal Challenges to move up the leaderboard.	完成所有猎手奖牌挑战，提升排行榜名次。
+Frontend/Tips/BP02	Frontend/Tips		Isolate armed inmates and take them out silently to avoid attracting attention.	孤立持枪的囚犯，将其无声解决，以免引起注意。
+Frontend/Tips/BP03	Frontend/Tips		If detected by armed thugs, grapple up and swing quickly between gargoyles to escape.	如果被持枪的混混发现，就抓钩上去，在石像鬼之间快速荡行脱身。
+Frontend/Tips/BP04	Frontend/Tips		Use the Evade move to reduce damage when under fire.	遭到射击时，用闪避减少伤害。
+Frontend/Tips/JC01	Frontend/Tips		Joker's gun reloads automatically between rounds. Use the quick fire to chain this into Joker's combos.	小丑的枪在两回合之间自动装弹。用快速射击把它接入小丑的连击。
+Frontend/Tips/JC02	Frontend/Tips		Variation Bonus: The more moves you can combine into a single combo, the greater the variation bonus.	多样性奖励：一次连击中结合的招式越多，多样性奖励越高。
+Frontend/Tips/JC03	Frontend/Tips		Flawless Freeflow Bonus: Defeat an entire round in one single flowing combo move.	完美自由流奖励：用一次流畅的连击击败整个回合的敌人。
+Frontend/Tips/JC04	Frontend/Tips		Who's Smiling Now? Bonus: Complete a round without taking a single hit.	“现在谁在笑？”奖励：毫发无伤地完成一个回合。
+Frontend/Tips/JC05	Frontend/Tips		Last Laugh Bonus: Complete all four rounds without taking a single hit.	最后一笑奖励：毫发无伤地完成全部四个回合。
+Frontend/Tips/JP01	Frontend/Tips		Aaron Cash is monitoring the Arkham guards and will alert them if he notices one has gone missing. Move on quickly after performing Silent Takedowns.	亚伦·凯什正在监控阿卡姆警卫，发现有人失踪，就会提醒其他警卫。施展无声击倒后，赶快离开。
+Frontend/Tips/JP02	Frontend/Tips		Joker's gun is so powerful it can take out multiple targets with a single, well aimed, shot.	小丑的枪威力极大，瞄准了打，一枪就能解决多个目标。
+Frontend/Tips/JP03	Frontend/Tips		If detected by armed guards... run!	如果被持枪警卫发现……就跑！
+Frontend/Tips/JP04	Frontend/Tips		Use the Evade move to reduce damage when under fire.	遭到射击时，用闪避减少伤害。
+Frontend/Tips/SC01	Frontend/Tips		How long can you survive the skeleton onslaught without taking a single hit?	在骷髅的猛攻下，你能毫发无伤地坚持多久？

@@ -1,0 +1,113 @@
+# 打手喊话页的排法（逐组看过）。两个声音 H1、H2，同一场合的合在一起。C 镇定、N 紧张、T 吓坏了、G 随时
+cut Enemy_H
+= 连续喊话 | 多人对答，每一步各有数种说法，游戏随机选取一句，组合为一次对话。应答关系依内容配对。
+== 疑似发现或听见异动
+有人惊叫: ?/Cocky_C001* ?/Cocky_C002* ?/Nervous_N013*
+他人询问情况: ?/Cocky_C005* ?/Nervous_N045*
+前往查看: ?/Cocky_C006*
+== 听见怪声，前往搜索
+镇定时：已发现: ?/Cocky_C007*
+镇定时：无异常: ?/Cocky_C008* ?/Cocky_C009* ?/Cocky_C010*
+紧张时：抱怨噪声: ?/Nervous_N046*
+紧张时：前往查看: ?/Nervous_N042* ?/Nervous_N043*
+紧张时：已发现: ?/Nervous_N044*
+恐慌时：听见异响: ?/Terrified_T023*
+恐慌时：已发现: ?/Terrified_T024* ?/Terrified_T025*
+== 相互询问情况
+询问: ?/Nervous_N084*
+回答：未发现: ?/Nervous_N085*
+回答：无事: ?/Nervous_N078* ?/Nervous_N080* ?/Nervous_N081*
+回应: ?/Nervous_N079*
+== 失去目标，遭训斥
+失去目标者: ?/Generic_G012*
+他人责骂: ?/Generic_G013*
+== 商议分头或集体行动
+集体行动: ?/Nervous_N007* ?/Nervous_N077*
+示意无需跟随: ?/Nervous_N076*
+散开搜索: ?/Nervous_N019*
+== 向同伙求救
+求救: ?/Terrified_T020* ?/Terrified_T022*
+他人拒绝协助: ?/Terrified_T021*
+= 听小丑广播之后 | 小丑广播之后，手下的回应。每句独立。
+== 抱怨与服从
+不限时机: ?/Cocky_C004* ?/Nervous_N063*
+医疗大楼: ?/Cocky_C015*
+看守凯什与搜寻医生: ?/Cocky_C016*
+被派往他处: ?/Cocky_C018* ?/Cocky_C019*
+广播通报有人倒下，查证属实: ?/Nervous_N065*
+= 镇定时 | 尚未重视蝙蝠侠。每句独立。
+== 空闲时
+不限地点: ?/Cocky_C003*
+医疗大楼: ?/Cocky_C011*
+看守凯什: ?/Cocky_C012*
+洞穴内: ?/Cocky_C013*
+强化治疗区: ?/Cocky_C014*
+看守戈登: ?/Cocky_C020*
+= 紧张时 | 已知蝙蝠侠在场，或已有人倒下。每句独立，游戏在对应场合随机播放一句。
+== 自言自语
+担心: ?/Nervous_N001* ?/Nervous_N002* ?/Nervous_N038* ?/Nervous_N047* ?/Nervous_N058*
+向暗处喊话: ?/Nervous_N004* ?/Nervous_N006* ?/Nervous_N041* ?/Nervous_N056*
+医院内: ?/Nervous_N088*
+档案室内: ?/Nervous_N089*
+强化治疗区: ?/Nervous_N090*
+地下洞穴内: ?/Nervous_N091*
+== 发现蝙蝠侠
+首次发现: ?/Nervous_N048*
+再次发现: ?/Nervous_N051* ?/Nervous_N053*
+呼叫同伴: ?/Nervous_N008* ?/Nervous_N054*
+目标位于上方: ?/Nervous_N015* ?/Nervous_N018*
+交战开始: ?/Nervous_N014*
+包抄: ?/Nervous_N086*
+== 失去目标
+目标消失: ?/Nervous_N003* ?/Nervous_N016*
+使用抓钩离开: ?/Nervous_N074*
+翻越栏杆离开: ?/Nervous_N073*
+未发现目标: ?/Nervous_N075*
+来自该方向: ?/Nervous_N057*
+== 寻找岗位
+守卫此处: ?/Nervous_N055*
+守卫门口: ?/Nervous_N060*
+门口无人: ?/Nervous_N068*
+守卫办公室: ?/Nervous_N061*
+办公室无人: ?/Nervous_N069*
+守卫控制室: ?/Nervous_N082*
+控制室无人: ?/Nervous_N083*
+== 有人倒下
+听见惨叫: ?/Nervous_N011*
+发现有人倒下，喊人: ?/Nervous_N032* ?/Nervous_N033* ?/Nervous_N059*
+唤醒倒地者: ?/Nervous_N020* ?/Nervous_N021* ?/Nervous_N022*
+有人被倒吊: ?/Nervous_N026* ?/Nervous_N034*
+放弃救助，继续搜索: ?/Nervous_N030* ?/Nervous_N035* ?/Nervous_N037*
+== 被倒吊者
+自行喊话: ?/Nervous_N027*
+== 墙体、地板与天花板破损
+地板消失: ?/Nervous_N009*
+提醒勿凝视洞口: ?/Nervous_N010*
+墙体消失: ?/Nervous_N062*
+墙体在近处炸开: ?/Nervous_N071*
+天花板消失: ?/Nervous_N070* ?/Nervous_N072* ?/Nervous_N092*
+== 更换弹药
+更换弹药: ?/Nervous_N017*
+= 恐慌时 | 仅剩数人。每句独立，游戏在对应场合随机播放一句。
+== 自言自语与求饶
+担心: ?/Terrified_T001* ?/Terrified_T003*
+求饶: ?/Terrified_T002* ?/Terrified_T016* ?/Terrified_T017*
+== 发现蝙蝠侠
+受惊: ?/Terrified_T005*
+开枪: ?/Terrified_T004* ?/Terrified_T006*
+目标位于上方: ?/Terrified_T007* ?/Terrified_T010*
+失去目标: ?/Terrified_T008*
+使用抓钩离开: ?/Terrified_T019*
+翻越栏杆离开: ?/Terrified_T018*
+== 有人倒下与受惊
+再有一人倒下: ?/Terrified_T014*
+受击: ?/Terrified_T015*
+被锅炉惊吓: ?/Terrified_T012* ?/Terrified_T013*
+墙体爆炸: ?/Terrified_T026*
+== 更换弹药
+更换弹药: ?/Terrified_T009*
+= 不限时机 | 不区分情绪状态。每句独立。
+== 受击与获胜
+被抓住: ?/Generic_G002*
+被倒吊者要求放下: ?/Generic_G004* ?/Generic_G005*
+蝙蝠侠死亡: ?/Generic_G011*

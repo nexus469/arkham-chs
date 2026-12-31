@@ -1,0 +1,163 @@
+id	scene	speaker	en	zh
+FRONTEND/LevelDesc/DLCFNG_A4	FRONTEND/LevelDesc		Cryodrill Component	低温钻机零件
+FRONTEND/LevelDesc/DLCFNG_T0	FRONTEND/LevelDesc		Cryodrill Component	低温钻机零件
+FRONTEND/LevelDesc/DLCFNG_C8	FRONTEND/LevelDesc		Cryodrill Component	低温钻机零件
+FRONTEND/LevelDesc/DLCFAlibi_B1_Entrance	FRONTEND/LevelDesc		My Alibi - Entrance	“我的不在场证明” - 入口
+FRONTEND/LevelDesc/DLCFAlibi_B1	FRONTEND/LevelDesc		My Alibi Nightclub	“我的不在场证明”夜总会
+FRONTEND/LevelDesc/DLCFAlibi_B1_Stairs	FRONTEND/LevelDesc		Stairwell	楼梯间
+FRONTEND/LevelDesc/DLCFAlibi_B1_DanceFloor	FRONTEND/LevelDesc		Main Dance Floor	主舞池
+FRONTEND/LevelDesc/DLCFAlibi_S1	FRONTEND/LevelDesc		Private Room	包厢
+FRONTEND/LevelDesc/NewGothamDLCF_A0	FRONTEND/LevelDesc		Coventry	考文垂
+FRONTEND/LevelDesc/NewGothamDLCF_A1	FRONTEND/LevelDesc		Coventry	考文垂
+FRONTEND/LevelDesc/NewGothamDLCF_A2	FRONTEND/LevelDesc		Coventry	考文垂
+FRONTEND/LevelDesc/NewGothamDLCF_A3	FRONTEND/LevelDesc		Coventry	考文垂
+FRONTEND/LevelDesc/NewGothamDLCF_A4	FRONTEND/LevelDesc		Coventry	考文垂
+FRONTEND/LevelDesc/NewGothamDLCF_A5	FRONTEND/LevelDesc		Coventry	考文垂
+FRONTEND/LevelDesc/NewGothamDLCF_A6	FRONTEND/LevelDesc		Coventry	考文垂
+FRONTEND/LevelDesc/NewGothamDLCF_A7	FRONTEND/LevelDesc		Coventry	考文垂
+FRONTEND/LevelDesc/NewGothamDLCF_A8	FRONTEND/LevelDesc		Coventry	考文垂
+FRONTEND/LevelDesc/NewGothamDLCF_A9	FRONTEND/LevelDesc		Coventry	考文垂
+FRONTEND/LevelDesc/NewGothamDLCF_T0	FRONTEND/LevelDesc		Coventry	考文垂
+FRONTEND/LevelDesc/NewGothamDLCF_T1	FRONTEND/LevelDesc		Coventry	考文垂
+FRONTEND/LevelDesc/NewGothamDLCF_B0	FRONTEND/LevelDesc		Diamond District	钻石区
+FRONTEND/LevelDesc/NewGothamDLCF_B1	FRONTEND/LevelDesc		Diamond District	钻石区
+FRONTEND/LevelDesc/NewGothamDLCF_B2	FRONTEND/LevelDesc		Diamond District	钻石区
+FRONTEND/LevelDesc/NewGothamDLCF_B3	FRONTEND/LevelDesc		Diamond District	钻石区
+FRONTEND/LevelDesc/NewGothamDLCF_B4	FRONTEND/LevelDesc		Diamond District	钻石区
+FRONTEND/LevelDesc/NewGothamDLCF_B5	FRONTEND/LevelDesc		Diamond District	钻石区
+FRONTEND/LevelDesc/NewGothamDLCF_B6	FRONTEND/LevelDesc		Diamond District	钻石区
+FRONTEND/LevelDesc/NewGothamDLCF_B7	FRONTEND/LevelDesc		Diamond District	钻石区
+FRONTEND/LevelDesc/NewGothamDLCF_B8	FRONTEND/LevelDesc		Diamond District	钻石区
+FRONTEND/LevelDesc/NewGothamDLCF_B9	FRONTEND/LevelDesc		Diamond District	钻石区
+FRONTEND/LevelDesc/NewGothamDLCF_C7	FRONTEND/LevelDesc		Diamond District	钻石区
+FRONTEND/LevelDesc/NewGothamDLCF_C8	FRONTEND/LevelDesc		Diamond District	钻石区
+FRONTEND/LevelDesc/BridgeDLCF_A1	FRONTEND/LevelDesc		Gotham Pioneers Bridge	哥谭先锋桥
+FRONTEND/LevelDesc/GothCorp_A1	FRONTEND/LevelDesc		Organics Research Lab	有机研究实验室
+FRONTEND/LevelDesc/GothCorp_A2	FRONTEND/LevelDesc		Cryogenic Testing Facility	低温测试设施
+FRONTEND/LevelDesc/GothCorp_B1	FRONTEND/LevelDesc		Lobby	大厅
+FRONTEND/LevelDesc/GothCorp_B1_Corridor	FRONTEND/LevelDesc		Fueling Prep Area	燃料加注准备区
+FRONTEND/LevelDesc/GothCorp_B2	FRONTEND/LevelDesc		Propellant Lab	推进剂实验室
+FRONTEND/LevelDesc/GothCorp_C1	FRONTEND/LevelDesc		Organics Lab Entry	有机实验室入口
+FRONTEND/LevelDesc/GothCorp_C2	FRONTEND/LevelDesc		Propellant Service Access	推进剂检修通道
+FRONTEND/LevelDesc/GothCorp_C3	FRONTEND/LevelDesc		Security Room	安保室
+FRONTEND/LevelDesc/GothCorp_C4	FRONTEND/LevelDesc		Secure Testing Entry	安全测试入口
+FRONTEND/LevelDesc/GothCorp_C3_FreezeLab	FRONTEND/LevelDesc		Weapons Testing Lab	武器测试实验室
+FRONTEND/LevelDesc/WayneManor_A1	FRONTEND/LevelDesc		Library	图书室
+FRONTEND/LevelDesc/WayneManor_A1_Safari	FRONTEND/LevelDesc		Study	书房
+FRONTEND/LevelDesc/WayneManor_B1	FRONTEND/LevelDesc		Ballroom	宴会厅
+FRONTEND/LevelDesc/WayneManor_B2	FRONTEND/LevelDesc		Wine Cellar	酒窖
+FRONTEND/LevelDesc/WayneManor_C1	FRONTEND/LevelDesc		Grand Hallway	大走廊
+FRONTEND/LevelDesc/WayneManor_C2	FRONTEND/LevelDesc		Secret Tunnel	秘密隧道
+FRONTEND/LevelDesc/WayneManor_S1	FRONTEND/LevelDesc		Batcave	蝙蝠洞
+GFxUI/MapDLCF/SideMissionProgress	GFxUI/MapDLCF		Collectibles Progress	收集品进度
+GFxUI/MapDLCF/CryoTrailName	GFxUI/MapDLCF		OBJECTIVES	目标
+GFxUI/MapDLCF/CryoTrailDesc	GFxUI/MapDLCF		Follow the chemical trail	追踪化学痕迹
+GFxUI/Map/Ch3_FreezeGunTrail	GFxUI/Map		Follow the chemical trail	追踪化学痕迹
+GFxUI/Map/SideMissionGenericRadius	GFxUI/Map		Victims In Ice	冰中受害者
+GFxUI/Map/Map_OW_FrozenCivilian01	GFxUI/Map		Rescue frozen victims	营救冰封受害者
+GFxUI/Map/Map_OW_FrozenCivilian01_Desc	GFxUI/Map		Rescue frozen victims	营救冰封受害者
+GFxUI/Map/Map_OW_FrozenCivilian02	GFxUI/Map		Rescue frozen victims	营救冰封受害者
+GFxUI/Map/Map_OW_FrozenCivilian02_Desc	GFxUI/Map		Rescue frozen victims	营救冰封受害者
+GFxUI/Map/Map_OW_FrozenCivilian03	GFxUI/Map		Rescue frozen victims	营救冰封受害者
+GFxUI/Map/Map_OW_FrozenCivilian03_Desc	GFxUI/Map		Rescue frozen victims	营救冰封受害者
+GFxUI/Map/Map_OW_FrozenCivilian04	GFxUI/Map		Rescue frozen victims	营救冰封受害者
+GFxUI/Map/Map_OW_FrozenCivilian04_Desc	GFxUI/Map		Rescue frozen victims	营救冰封受害者
+GFxUI/Map/Map_OW_FrozenCivilian05	GFxUI/Map		Rescue frozen victims	营救冰封受害者
+GFxUI/Map/Map_OW_FrozenCivilian05_Desc	GFxUI/Map		Rescue frozen victims	营救冰封受害者
+GFxUI/Map/Map_OW_FrozenCivilian06	GFxUI/Map		Rescue frozen victims	营救冰封受害者
+GFxUI/Map/Map_OW_FrozenCivilian06_Desc	GFxUI/Map		Rescue frozen victims	营救冰封受害者
+GFxUI/Map/Map_OW_FrozenCivilian07	GFxUI/Map		Rescue frozen victims	营救冰封受害者
+GFxUI/Map/Map_OW_FrozenCivilian07_Desc	GFxUI/Map		Rescue frozen victims	营救冰封受害者
+GFxUI/Map/Map_OW_FrozenCivilian08	GFxUI/Map		Rescue frozen victims	营救冰封受害者
+GFxUI/Map/Map_OW_FrozenCivilian08_Desc	GFxUI/Map		Rescue frozen victims	营救冰封受害者
+GFxUI/Map/Map_OW_FrozenCivilian09	GFxUI/Map		Rescue frozen victims	营救冰封受害者
+GFxUI/Map/Map_OW_FrozenCivilian09_Desc	GFxUI/Map		Rescue frozen victims	营救冰封受害者
+GFxUI/Map/Map_OW_FrozenCivilian10	GFxUI/Map		Rescue frozen victims	营救冰封受害者
+GFxUI/Map/Map_OW_FrozenCivilian10_Desc	GFxUI/Map		Rescue frozen victims	营救冰封受害者
+GFxUI/Map/Map_OW_FrozenCivilian11	GFxUI/Map		Rescue frozen victims	营救冰封受害者
+GFxUI/Map/Map_OW_FrozenCivilian11_Desc	GFxUI/Map		Rescue frozen victims	营救冰封受害者
+GFxUI/Map/Map_OW_FrozenCivilian12	GFxUI/Map		Rescue frozen victims	营救冰封受害者
+GFxUI/Map/Map_OW_FrozenCivilian12_Desc	GFxUI/Map		Rescue frozen victims	营救冰封受害者
+GFxUI/Map/Map_OW_FrozenCivilian13	GFxUI/Map		Rescue frozen victims	营救冰封受害者
+GFxUI/Map/Map_OW_FrozenCivilian13_Desc	GFxUI/Map		Rescue frozen victims	营救冰封受害者
+GFxUI/Map/Map_OW_FrozenCivilian14	GFxUI/Map		Rescue frozen victims	营救冰封受害者
+GFxUI/Map/Map_OW_FrozenCivilian14_Desc	GFxUI/Map		Rescue frozen victims	营救冰封受害者
+GFxUI/Map/Map_OW_FrozenCivilian15	GFxUI/Map		Rescue frozen victims	营救冰封受害者
+GFxUI/Map/Map_OW_FrozenCivilian15_Desc	GFxUI/Map		Rescue frozen victims	营救冰封受害者
+GFxUI/Map/Map_OW_FrozenCivilian16	GFxUI/Map		Rescue frozen victims	营救冰封受害者
+GFxUI/Map/Map_OW_FrozenCivilian16_Desc	GFxUI/Map		Rescue frozen victims	营救冰封受害者
+GFxUI/Map/Map_OW_FrozenCivilian17	GFxUI/Map		Rescue frozen victims	营救冰封受害者
+GFxUI/Map/Map_OW_FrozenCivilian17_Desc	GFxUI/Map		Rescue frozen victims	营救冰封受害者
+GFxUI/Map/Map_OW_FrozenCivilian18	GFxUI/Map		Rescue frozen victims	营救冰封受害者
+GFxUI/Map/Map_OW_FrozenCivilian18_Desc	GFxUI/Map		Rescue frozen victims	营救冰封受害者
+GFxUI/Map/Map_OW_FrozenCivilian19	GFxUI/Map		Rescue frozen victims	营救冰封受害者
+GFxUI/Map/Map_OW_FrozenCivilian19_Desc	GFxUI/Map		Rescue frozen victims	营救冰封受害者
+GFxUI/Map/Map_OW_FrozenCivilian20	GFxUI/Map		Rescue frozen victims	营救冰封受害者
+GFxUI/Map/Map_OW_FrozenCivilian20_Desc	GFxUI/Map		Rescue frozen victims	营救冰封受害者
+GFxUI/Map/Map_GC_FrozenCivilian01	GFxUI/Map		Rescue frozen victims	营救冰封受害者
+GFxUI/Map/Map_GC_FrozenCivilian01_Desc	GFxUI/Map		Rescue frozen victims	营救冰封受害者
+GFxUI/Map/Map_GC_FrozenCivilian02	GFxUI/Map		Rescue frozen victims	营救冰封受害者
+GFxUI/Map/Map_GC_FrozenCivilian02_Desc	GFxUI/Map		Rescue frozen victims	营救冰封受害者
+GFxUI/Map/Map_GC_FrozenCivilian03	GFxUI/Map		Rescue frozen victims	营救冰封受害者
+GFxUI/Map/Map_GC_FrozenCivilian03_Desc	GFxUI/Map		Rescue frozen victims	营救冰封受害者
+GFxUI/Map/Map_GC_FrozenCivilian04	GFxUI/Map		Rescue frozen victims	营救冰封受害者
+GFxUI/Map/Map_GC_FrozenCivilian04_Desc	GFxUI/Map		Rescue frozen victims	营救冰封受害者
+GFxUI/Map/Map_GC_FrozenCivilian05	GFxUI/Map		Rescue frozen victims	营救冰封受害者
+GFxUI/Map/Map_GC_FrozenCivilian05_Desc	GFxUI/Map		Rescue frozen victims	营救冰封受害者
+GFxUI/Map/Map_GC_FrozenCivilian06	GFxUI/Map		Rescue frozen victims	营救冰封受害者
+GFxUI/Map/Map_GC_FrozenCivilian06_Desc	GFxUI/Map		Rescue frozen victims	营救冰封受害者
+GFxUI/Map/Map_GC_FrozenCivilian07	GFxUI/Map		Rescue frozen victims	营救冰封受害者
+GFxUI/Map/Map_GC_FrozenCivilian07_Desc	GFxUI/Map		Rescue frozen victims	营救冰封受害者
+GFxUI/Map/Map_MA_FrozenCivilian01	GFxUI/Map		Rescue frozen victims	营救冰封受害者
+GFxUI/Map/Map_MA_FrozenCivilian01_Desc	GFxUI/Map		Rescue frozen victims	营救冰封受害者
+GFxUI/Map/Map_MA_FrozenCivilian02	GFxUI/Map		Rescue frozen victims	营救冰封受害者
+GFxUI/Map/Map_MA_FrozenCivilian02_Desc	GFxUI/Map		Rescue frozen victims	营救冰封受害者
+GFxUI/Map/Map_MA_FrozenCivilian03	GFxUI/Map		Rescue frozen victims	营救冰封受害者
+GFxUI/Map/Map_MA_FrozenCivilian03_Desc	GFxUI/Map		Rescue frozen victims	营救冰封受害者
+GFxUI/Map/ChA1_AnarkyRiot01	GFxUI/Map		Stop the riots started by Anarky's Activists in South Gotham	阻止安纳奇的活动分子在南哥谭挑起的骚乱
+GFxUI/Map/MapObj_ChA1_AnarkyRiot01_Desc	GFxUI/Map		Stop the riots started by Anarky's Activists in South Gotham	阻止安纳奇的活动分子在南哥谭挑起的骚乱
+GFxUI/Map/ChA1_AnarkyRiot02	GFxUI/Map		Stop the riots started by Anarky's Activists in South Gotham	阻止安纳奇的活动分子在南哥谭挑起的骚乱
+GFxUI/Map/MapObj_ChA1_AnarkyRiot02_Desc	GFxUI/Map		Stop the riots started by Anarky's Activists in South Gotham	阻止安纳奇的活动分子在南哥谭挑起的骚乱
+GFxUI/Map/ChA1_AnarkyRiot03	GFxUI/Map		Stop the riots started by Anarky's Activists in South Gotham	阻止安纳奇的活动分子在南哥谭挑起的骚乱
+GFxUI/Map/MapObj_ChA1_AnarkyRiot03_Desc	GFxUI/Map		Stop the riots started by Anarky's Activists in South Gotham	阻止安纳奇的活动分子在南哥谭挑起的骚乱
+GFxUI/Map/AnarkyRiotFinal	GFxUI/Map		Stop the riots started by Anarky's Activists in South Gotham	阻止安纳奇的活动分子在南哥谭挑起的骚乱
+GFxUI/Map/MapObj_AnarkyRiotFinal_Desc	GFxUI/Map		Stop the riots started by Anarky's Activists in South Gotham	阻止安纳奇的活动分子在南哥谭挑起的骚乱
+GFxUI/Map/LabCryoTrail	GFxUI/Map		Follow the blood trail	追踪血迹
+GFxUI/Map/TrailMarker	GFxUI/Map		Follow the chemical trail	追踪化学痕迹
+GFxUI/MapIcon/Map_OW_FrozenCivilian01	GFxUI/MapIcon		Rescue frozen victims	营救冰封受害者
+GFxUI/MapIcon/Map_OW_FrozenCivilian02	GFxUI/MapIcon		Rescue frozen victims	营救冰封受害者
+GFxUI/MapIcon/Map_OW_FrozenCivilian03	GFxUI/MapIcon		Rescue frozen victims	营救冰封受害者
+GFxUI/MapIcon/Map_OW_FrozenCivilian04	GFxUI/MapIcon		Rescue frozen victims	营救冰封受害者
+GFxUI/MapIcon/Map_OW_FrozenCivilian05	GFxUI/MapIcon		Rescue frozen victims	营救冰封受害者
+GFxUI/MapIcon/Map_OW_FrozenCivilian06	GFxUI/MapIcon		Rescue frozen victims	营救冰封受害者
+GFxUI/MapIcon/Map_OW_FrozenCivilian07	GFxUI/MapIcon		Rescue frozen victims	营救冰封受害者
+GFxUI/MapIcon/Map_OW_FrozenCivilian08	GFxUI/MapIcon		Rescue frozen victims	营救冰封受害者
+GFxUI/MapIcon/Map_OW_FrozenCivilian09	GFxUI/MapIcon		Rescue frozen victims	营救冰封受害者
+GFxUI/MapIcon/Map_OW_FrozenCivilian10	GFxUI/MapIcon		Rescue frozen victims	营救冰封受害者
+GFxUI/MapIcon/Map_OW_FrozenCivilian11	GFxUI/MapIcon		Rescue frozen victims	营救冰封受害者
+GFxUI/MapIcon/Map_OW_FrozenCivilian12	GFxUI/MapIcon		Rescue frozen victims	营救冰封受害者
+GFxUI/MapIcon/Map_OW_FrozenCivilian13	GFxUI/MapIcon		Rescue frozen victims	营救冰封受害者
+GFxUI/MapIcon/Map_OW_FrozenCivilian14	GFxUI/MapIcon		Rescue frozen victims	营救冰封受害者
+GFxUI/MapIcon/Map_OW_FrozenCivilian15	GFxUI/MapIcon		Rescue frozen victims	营救冰封受害者
+GFxUI/MapIcon/Map_OW_FrozenCivilian16	GFxUI/MapIcon		Rescue frozen victims	营救冰封受害者
+GFxUI/MapIcon/Map_OW_FrozenCivilian17	GFxUI/MapIcon		Rescue frozen victims	营救冰封受害者
+GFxUI/MapIcon/Map_OW_FrozenCivilian18	GFxUI/MapIcon		Rescue frozen victims	营救冰封受害者
+GFxUI/MapIcon/Map_OW_FrozenCivilian19	GFxUI/MapIcon		Rescue frozen victims	营救冰封受害者
+GFxUI/MapIcon/Map_OW_FrozenCivilian20	GFxUI/MapIcon		Rescue frozen victims	营救冰封受害者
+GFxUI/MapIcon/Map_GC_FrozenCivilian01	GFxUI/MapIcon		Rescue frozen victims	营救冰封受害者
+GFxUI/MapIcon/Map_GC_FrozenCivilian02	GFxUI/MapIcon		Rescue frozen victims	营救冰封受害者
+GFxUI/MapIcon/Map_GC_FrozenCivilian03	GFxUI/MapIcon		Rescue frozen victims	营救冰封受害者
+GFxUI/MapIcon/Map_GC_FrozenCivilian04	GFxUI/MapIcon		Rescue frozen victims	营救冰封受害者
+GFxUI/MapIcon/Map_GC_FrozenCivilian05	GFxUI/MapIcon		Rescue frozen victims	营救冰封受害者
+GFxUI/MapIcon/Map_GC_FrozenCivilian06	GFxUI/MapIcon		Rescue frozen victims	营救冰封受害者
+GFxUI/MapIcon/Map_GC_FrozenCivilian07	GFxUI/MapIcon		Rescue frozen victims	营救冰封受害者
+GFxUI/MapIcon/MapObj_ChA1_AnarkyRiot01	GFxUI/MapIcon		Stop the riots started by Anarky's Activists in South Gotham	阻止安纳奇的活动分子在南哥谭挑起的骚乱
+GFxUI/MapIcon/MapObj_ChA1_AnarkyRiot02	GFxUI/MapIcon		Stop the riots started by Anarky's Activists in South Gotham	阻止安纳奇的活动分子在南哥谭挑起的骚乱
+GFxUI/MapIcon/MapObj_ChA1_AnarkyRiot03	GFxUI/MapIcon		Stop the riots started by Anarky's Activists in South Gotham	阻止安纳奇的活动分子在南哥谭挑起的骚乱
+GFxUI/MapIcon/MapObj_ChA1_AnarkyRiot04	GFxUI/MapIcon		Stop the riots started by Anarky's Activists in South Gotham	阻止安纳奇的活动分子在南哥谭挑起的骚乱
+GFxUI/MapIcon/MapObj_AnarkyRiotFinal	GFxUI/MapIcon		Stop the riots started by Anarky's Activists in South Gotham	阻止安纳奇的活动分子在南哥谭挑起的骚乱
+GFxUI/MapIcon/Ch3_FreezeGunTrail	GFxUI/MapIcon		Follow the chemical trail	追踪化学痕迹
+GFxUI/MapIcon/Ch3_CryoTrail	GFxUI/MapIcon		Follow the chemical trail	追踪化学痕迹
+GFxUI/MapIcon/Mapobj_CryoGenerator_1	GFxUI/MapIcon		Cryogenerator 1	低温发生器1
+GFxUI/MapIcon/Mapobj_CryoGenerator_2	GFxUI/MapIcon		Cryogenerator 2	低温发生器2
+GFxUI/MapIcon/Mapobj_CryoGenerator_3	GFxUI/MapIcon		Cryogenerator 3	低温发生器3

@@ -1,0 +1,210 @@
+# 潜行：囚犯（一）的排法。编号跟《阿卡姆起源》那几页是同一套的老版本：C 镇定、N 紧张、T 吓坏了、G 随时
+key ^(?:.*_)?((?:CockyPAResponse|Confident|Nervous|Terrified|NewGenric|Generic)_.+?)(?:_\d{2})?$
+= 连续喊话 | 多人对答，每一步各有数种说法，游戏随机选取一句，组合为一次对话。应答关系依内容配对。
+== 疑似发现或听见异动
+有人惊叫: Confident_C001 Confident_C002 Nervous_N016
+他人询问情况: Confident_C004 Nervous_N042
+== 相互询问情况
+询问: Nervous_N007 Nervous_N008 Nervous_N097
+回答：未发现: Nervous_N098 Nervous_N099
+回答：无事: Nervous_N088 Nervous_N090 Nervous_N091 Nervous_N092 Nervous_N092-1 Nervous_N093 Nervous_N094
+回应: Nervous_N089
+== 失去目标，遭催促
+失去目标者: Generic_G008 Generic_G009
+他人催促: Generic_G010 Generic_G011
+== 两人险些相撞
+受惊者: Nervous_N140
+另一个: Nervous_N141
+== 商议分头或集体行动
+集体行动: Nervous_N010 Nervous_N087
+分头行动: Nervous_N013 Nervous_N014 Nervous_N086
+== 听见怪声，前往搜索
+镇定时：前往查看: Confident_C005
+镇定时：已发现: Confident_C006
+紧张时：前往查看: Nervous_N039 Nervous_N040
+紧张时：抱怨噪声: Nervous_N043
+紧张时：已发现: Nervous_N041 Nervous_N044
+恐慌时：听见异响: Terrified_T037
+恐慌时：已发现: Terrified_T038 Terrified_T039
+== 无线电失声
+镇定时：中断: Confident_C010 Confident_C011
+镇定时：起疑: Confident_C013
+紧张时：中断: Nervous_N182
+紧张时：同样中断: Nervous_N181
+== 被冻在地上
+呼救: Nervous_N129
+施救者: Nervous_N135
+道谢: Nervous_N136
+恐慌时：呼救: Terrified_T056
+恐慌时：施救者: Terrified_T174
+恐慌时：道谢: Terrified_T175
+== 向同伙求救
+求救: Terrified_T034 Terrified_T036
+他人拒绝协助: Terrified_T035
+== 轻视他人
+轻视: Terrified_T052 Nervous_N121 Nervous_N123
+他人反驳: Terrified_T053
+= 听取头目广播之后 | 头目广播之后，手下的回应。每句独立。
+== 按说话人分类
+哈莉: CockyPAResponse_Harley_*
+小丑: CockyPAResponse_Joker_*
+小丑（病重时）: CockyPAResponse_SickJ_*
+企鹅人: CockyPAResponse_Penguin_*
+雨果·斯特兰奇: CockyPAResponse_Strange_*
+谜语人：评论蝙蝠侠: CockyPAResponse_Riddler_Bat
+谜语人：评论猫女: CockyPAResponse_Riddler_Cat
+谜语人：评论夜翼: CockyPAResponse_Riddler_NW
+谜语人：评论罗宾: CockyPAResponse_Riddler_Robin
+== 催促他人照做
+小丑的命令: Nervous_N071
+企鹅人的命令: Nervous_N072
+哈莉的命令: Nervous_N073
+斯特兰奇的命令: Nervous_N074
+= 镇定时 | 初始阶段，尚未重视来者。每句独立，游戏在对应场合随机播放一句。
+== 镇定时
+空闲时: Confident_C003
+目标被驱离，仅剩自己: Confident_C020
+目标被驱离，剩余两人: Confident_C021 Confident_C022
+目标被驱离，尚余多人: Confident_C025
+猫女被驱离: Confident_C023 Confident_C024 Confident_C026
+= 紧张时 | 已知有人到来，或已有人倒下。每句独立，游戏在对应场合随机播放一句。
+== 自言自语
+担心: Nervous_N001 Nervous_N002 Nervous_N003 Nervous_N004 Nervous_N005
+向暗处喊话: Nervous_N006 Nervous_N035 Nervous_N036 Nervous_N119 Nervous_N122
+愈发恐惧: Nervous_N037 Nervous_N065 Nervous_N066
+== 发现来者
+首次发现: Nervous_N045 Nervous_N046 Nervous_N047 Nervous_N048
+再次发现: Nervous_N049 Nervous_N050 Nervous_N051 Nervous_N052 Nervous_N053 Nervous_N054
+发现他了，喊人: Nervous_N055 Nervous_N056 Nervous_N057 Nervous_N058 Nervous_N059 Nervous_N060 Nervous_N061
+目标位于上方: Nervous_N018 Nervous_N023 Nervous_N024
+目标位于地板格栅下方: Nervous_N130
+已追上: Nervous_N011 Nervous_N137
+交战开始: Nervous_N017
+包抄: Nervous_N100 Nervous_N101
+== 失去目标
+目标消失: Nervous_N020 Nervous_N021 Nervous_N084 Nervous_N085
+使用抓钩离开: Nervous_N019 Nervous_N082 Nervous_N083
+跳下离开: Nervous_N080 Nervous_N081
+== 疑似有动静
+质问来者: Nervous_N063 Nervous_N064
+被机器惊吓: Nervous_N117 Nervous_N118
+== 寻找岗位
+守卫该区域: Nervous_N009 Nervous_N062
+守卫门口: Nervous_N068
+门口无人: Nervous_N076
+守卫办公室: Nervous_N069
+办公室无人: Nervous_N077
+守卫控制室: Nervous_N095
+控制室无人: Nervous_N096
+守卫桥梁: Nervous_N185
+桥上无异常: Nervous_N184
+守卫干扰器: Nervous_N191
+干扰器正常: Nervous_N192
+== 有人倒下
+听见惨叫: Nervous_N025
+发现有人倒下，喊人: Nervous_N032 Nervous_N033 Nervous_N067 Nervous_N075
+唤醒倒地者: Nervous_N026 Nervous_N027 Nervous_N028
+有人被倒吊: Nervous_N029 Nervous_N034
+训斥与嘲笑: Nervous_N127 Nervous_N128
+放弃救助，继续搜索: Nervous_N031
+== 推断倒下原因
+坠落者: Nervous_N124
+被墙体爆炸波及: Nervous_N125 Nervous_N126
+从地板下方偷袭: Nervous_N131 Nervous_N132 Nervous_N133
+触电: Nervous_N134
+== 被倒吊者
+自行喊话: Nervous_N030
+企图将其击落: Nervous_N190
+== 摧毁高处石像鬼
+识破: Nervous_N103
+打掉之后: Nervous_N104
+第一个: Nervous_NERV_shoot_vantage_1
+第二个: Nervous_NERV_shoot_vantage_2
+第三个: Nervous_NERV_shoot_vantage_3
+第四个: Nervous_NERV_shoot_vantage_4
+第五个: Nervous_NERV_shoot_vantage_5
+第六个: Nervous_NERV_shoot_vantage_6
+第七个: Nervous_NERV_shoot_vantage_7
+最后一个: Nervous_NERV_shoot_vantage_final
+== 热成像、地雷与干扰器
+以热成像检查高处: Nervous_N105
+高处无人: Nervous_N106 Nervous_N107
+布设地雷: Nervous_N108
+地雷不会误伤己方: Nervous_N109 Nervous_N160
+干扰器故障: Nervous_N170
+地雷失效: Nervous_N171
+热成像故障: Nervous_N172
+干扰器遭触碰: Nervous_N180
+== 手榴弹与更换子弹
+投掷手榴弹: Nervous_N102
+向通风口投掷: Nervous_N120
+更换子弹: Nervous_N022
+== 受击与墙体破损
+被物体击中: Nervous_N038
+地板出现破洞: Nervous_N012 Nervous_N015
+墙体消失: Nervous_N070
+墙体在近处炸开: Nervous_N078
+天花板消失: Nervous_N079
+== 人质
+挟持人质，对蝙蝠侠: Nervous_N110 Nervous_N111 Nervous_N186
+挟持人质，对猫女: Nervous_N112 Nervous_N187
+挟持人质，对夜翼: Nervous_N113 Nervous_N188
+挟持人质，对罗宾: Nervous_N114 Nervous_N189
+押送人质: Nervous_N115
+人质减少: Nervous_N150 Nervous_N151 Nervous_N152 Nervous_N153
+= 恐慌时 | 仅剩数人。每句独立，游戏在对应场合随机播放一句。
+== 自言自语与求饶
+担心: Terrified_T001 Terrified_T007
+求饶：对蝙蝠侠: Terrified_T002 Terrified_T003
+求饶：对猫女: Terrified_T004
+求饶：对夜翼: Terrified_T005
+求饶：对罗宾: Terrified_T006
+仅剩一名壮汉: Terrified_T054 Terrified_T055
+== 发现来者
+发现了: Terrified_T028 Terrified_T029
+受惊: Terrified_T013 Terrified_T014
+向其开枪: Terrified_T009 Terrified_T015 Terrified_T016 Terrified_T017 Terrified_T018
+目标位于上方: Terrified_T019 Terrified_T022
+追击: Terrified_T177 Terrified_T178*
+失去目标: Terrified_T020
+使用抓钩离开: Terrified_T032 Terrified_T033
+跳下离开: Terrified_T030 Terrified_T031
+== 有人倒下与受击
+再有一人倒下: Terrified_T026
+受击: Terrified_T027
+墙体爆炸: Terrified_T040
+被熔炉惊吓: Terrified_T048 Terrified_T050
+== 手榴弹与装备
+投掷手榴弹: Terrified_T041
+向通风口投掷: Terrified_T051
+射击高处石像鬼: Terrified_T057
+更换子弹: Terrified_T021
+干扰器故障: Terrified_T170
+地雷失效: Terrified_T171
+热成像故障: Terrified_T172
+干扰器遭触碰: Terrified_T176
+== 人质
+以人质要挟: Terrified_T042 Terrified_T043 Terrified_T044 Terrified_T045 Terrified_T046 Terrified_T173 Terrified_T182
+人质减少: Terrified_T047 Terrified_T179 Terrified_T180 Terrified_T181
+= 不限时机 | 不区分情绪状态。每句独立，游戏在对应场合随机播放一句。
+== 受击与被擒
+被抓住: Generic_G001 Generic_G002
+被倒吊者要求放下: Generic_G004 Generic_G005
+投降: Generic_G012
+== 烟雾
+发现烟雾: *_Smoke_activate
+正在释放烟雾: *_Smoke_react
+借烟雾逃离: *_Smoke_escape
+== 被机器或灭火器惊吓
+灭火器：首次: *_Extinguisher_first
+灭火器：第二次: *_Extinguisher_second
+急冻人的机器：首次: *_Freeze_vent_first
+急冻人的机器：第二次: *_Freeze_Vent_second
+放电机器：首次: *_Lightning_first
+放电机器：第二次: *_Lightning_Second
+地雷爆炸: Generic_MineExplode*
+== 枪械卡壳
+枪械卡壳: Generic_Weapon_jam
+== 获胜
+蝙蝠侠死亡: Generic_G006
+猫女死亡: Generic_G007

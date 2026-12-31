@@ -1,0 +1,94 @@
+id	scene	speaker	en	zh
+Objectives/Ch1_Capture_Joker/01	目标 Ch1_Capture_Joker		Locate an alternative exit.	找到另一个出口。
+Objectives/Ch1_Capture_Joker/02	目标 Ch1_Capture_Joker		Rescue the guard from Zsasz.	从萨斯手中救出警卫。
+Objectives/Ch1_Capture_Joker/03	目标 Ch1_Capture_Joker		Locate an exit from the room.	找到房间的出口。
+Objectives/Ch1_Capture_Joker/04	目标 Ch1_Capture_Joker		Cross the room without entering the Joker Toxin.	穿过房间，不要接触小丑毒素。
+Objectives/Ch1_Capture_Joker/05	目标 Ch1_Capture_Joker		Defeat Joker's henchmen.	击败小丑的手下。
+Objectives/Ch1_Capture_Joker/Title	目标 Ch1_Capture_Joker		Return the Joker to custody.	把小丑重新关押起来。
+Objectives/Ch1_Escort_Joker/Title	目标 Ch1_Escort_Joker		Escort the Joker to custody.	把小丑押送收监。
+Objectives/Ch2_Follow_Frank_Trail/Title	目标 Ch2_Follow_Frank_Trail		Follow Frank Boles' trail.	追踪弗兰克·波尔斯留下的踪迹。
+Objectives/Ch2_Follow_Tobacco_Trail/Title	目标 Ch2_Follow_Tobacco_Trail		Follow the tobacco trail.	追踪烟草留下的踪迹。
+Objectives/Ch2_Hunt_Gordons_Killer/Title	目标 Ch2_Hunt_Gordons_Killer		Hunt down Commissioner Gordon's killer.	追捕杀害戈登局长的凶手。
+Objectives/Ch2_Locate_Crime_Scene/01	目标 Ch2_Locate_Crime_Scene		Escape from Intensive Treatment to the island surface.	从强化治疗区逃到岛上地面。
+Objectives/Ch2_Locate_Crime_Scene/Title	目标 Ch2_Locate_Crime_Scene		Rescue Gordon.	营救戈登。
+Objectives/Ch2_Locate_Gordon/01	目标 Ch2_Locate_Gordon		Return to the doctors in the Sanatorium and pick up Gordon's tobacco trail.	返回疗养区找医生们，重新追踪戈登留下的烟草。
+Objectives/Ch2_Locate_Gordon/02	目标 Ch2_Locate_Gordon		Locate and rescue Dr. Young.	找到并营救杨医生。
+Objectives/Ch2_Locate_Gordon/03	目标 Ch2_Locate_Gordon		Locate and rescue Dr. Kellerman.	找到并营救凯勒曼医生。
+Objectives/Ch2_Locate_Gordon/04	目标 Ch2_Locate_Gordon		Locate and rescue Dr. Chen.	找到并营救陈医生。
+Objectives/Ch2_Locate_Gordon/05	目标 Ch2_Locate_Gordon		Defeat the Scarecrow.	击败稻草人。
+Objectives/Ch2_Locate_Gordon/06	目标 Ch2_Locate_Gordon		Rescue Gordon without being detected.	营救戈登，不要被发现。
+Objectives/Ch2_Locate_Gordon/07	目标 Ch2_Locate_Gordon		Scan the crime scene area to isolate a forensic trail.	扫描犯罪现场，找出取证踪迹。
+Objectives/Ch2_Locate_Gordon/08	目标 Ch2_Locate_Gordon		Locate and analyze the Holding Cells for evidence.	找到拘留室，分析那里的证据。
+Objectives/Ch2_Locate_Gordon/09	目标 Ch2_Locate_Gordon		Protect the Batmobile.	保护蝙蝠车。
+Objectives/Ch2_Locate_Gordon/10	目标 Ch2_Locate_Gordon		Scan the Batmobile crime scene area to isolate a forensic trail.	扫描蝙蝠车旁的犯罪现场，找出取证踪迹。
+Objectives/Ch2_Locate_Gordon/11	目标 Ch2_Locate_Gordon		Locate Gordon by tracking his discarded tobacco.	追踪戈登丢下的烟草，找到他。
+Objectives/Ch2_Locate_Gordon/12	目标 Ch2_Locate_Gordon		Track Gordon's movements by following Boles' whiskey trail.	跟着波尔斯的威士忌踪迹，追踪戈登的去向。
+Objectives/Ch2_Locate_Gordon/13	目标 Ch2_Locate_Gordon		Find an alternative route into the Medical Facility.	找到进入医疗大楼的另一条路。
+Objectives/Ch2_Locate_Gordon/14	目标 Ch2_Locate_Gordon		Hunt down Commissioner Gordon's killer.	追捕杀害戈登局长的凶手。
+Objectives/Ch2_Locate_Gordon/15	目标 Ch2_Locate_Gordon		Escape from Intensive Treatment to the island surface.	从强化治疗区逃到岛上地面。
+Objectives/Ch2_Locate_Gordon/16	目标 Ch2_Locate_Gordon		Collect Explosive Gel from the Batmobile.	从蝙蝠车上领取爆炸凝胶。
+Objectives/Ch2_Locate_Gordon/17	目标 Ch2_Locate_Gordon		Return to the doctors in the Sanatorium and track down Gordon.	返回疗养区找医生们，追查戈登的下落。
+Objectives/Ch2_Locate_Gordon/Title	目标 Ch2_Locate_Gordon		Rescue Commissioner Gordon.	营救戈登局长。
+Objectives/Ch2_Protect_Batmobile/Title	目标 Ch2_Protect_Batmobile		Protect the Batmobile.	保护蝙蝠车。
+Objectives/Ch2_Scan_Crime_Scene/Title	目标 Ch2_Scan_Crime_Scene		Scan the crime scene area in Patient Processing.	扫描病人登记处的犯罪现场。
+Objectives/Ch2_Scan_Crime_Scene_2/Title	目标 Ch2_Scan_Crime_Scene_2		Scan the crime scene area around the Batmobile.	扫描蝙蝠车周围的犯罪现场。
+Objectives/Ch2_Scan_Grave/01	目标 Ch2_Scan_Grave		Scan the shallow grave.	扫描那座浅坟。
+Objectives/Ch3_Locate_Batcave/01	目标 Ch3_Locate_Batcave		Follow the cave to Dead Man's Point.	沿着洞穴前往死人崖。
+Objectives/Ch3_Locate_Batcave/02	目标 Ch3_Locate_Batcave		Activate the Batcomputer to investigate Dr. Young.	启动蝙蝠电脑，调查杨医生。
+Objectives/Ch3_Locate_Batcave/03	目标 Ch3_Locate_Batcave		Locate cave entrance to Dead Man's Point in Arkham North.	在阿卡姆岛北找到通往死人崖的洞口。
+Objectives/Ch3_Locate_Batcave/Title	目标 Ch3_Locate_Batcave		Analyze Dr. Young's research in the Batcave.	在蝙蝠洞里分析杨医生的研究。
+Objectives/Ch3_Locate_DrYoung/01	目标 Ch3_Locate_DrYoung		Return to surface via sewer system.	从下水道系统返回地面。
+Objectives/Ch3_Locate_DrYoung/02	目标 Ch3_Locate_DrYoung		Search Arkham Mansion to find Dr. Young's research notes before Joker.	抢在小丑之前，在阿卡姆老宅找到杨医生的研究笔记。
+Objectives/Ch3_Locate_DrYoung/03	目标 Ch3_Locate_DrYoung		Investigate Dr. Young's Office.	调查杨医生的办公室。
+Objectives/Ch3_Locate_DrYoung/04	目标 Ch3_Locate_DrYoung		Isolate a forensic trail for Dr. Young.	找出杨医生的取证踪迹。
+Objectives/Ch3_Locate_DrYoung/05	目标 Ch3_Locate_DrYoung		Track Dr. Young's fingerprints.	追踪杨医生的指纹。
+Objectives/Ch3_Locate_DrYoung/06	目标 Ch3_Locate_DrYoung		Rescue Dr. Young from Zsasz in the Warden's office.	从院长办公室里的萨斯手中救出杨医生。
+Objectives/Ch3_Locate_DrYoung/07	目标 Ch3_Locate_DrYoung		Locate a route into the Arkham mansion.	找到进入阿卡姆老宅的路。
+Objectives/Ch3_Locate_DrYoung/08	目标 Ch3_Locate_DrYoung		Rescue the Hostages.	营救人质。
+Objectives/Ch3_Locate_DrYoung/Title	目标 Ch3_Locate_DrYoung		Locate Dr. Young.	找到杨医生。
+Objectives/Ch3_Rescue_DrYoung/Title	目标 Ch3_Rescue_DrYoung		Rescue Dr. Young from Zsasz in the Warden's office.	从院长办公室里的萨斯手中救出杨医生。
+Objectives/Ch4_Capture_Harley/01	目标 Ch4_Capture_Harley		Capture Harley Quinn.	抓捕哈莉·奎茵。
+Objectives/Ch4_Follow_Harley_Trail/01	目标 Ch4_Follow_Harley_Trail		Shut down the security gate.	解除安保闸门。
+Objectives/Ch4_Follow_Harley_Trail/02	目标 Ch4_Follow_Harley_Trail		Track Harley Quinn's movements to locate Titan Production Facility.	追踪哈莉·奎茵的行踪，找到泰坦工厂。
+Objectives/Ch4_Follow_Warden_Trail/01	目标 Ch4_Follow_Warden_Trail		Locate the Warden using his DNA trail.	利用院长留下的DNA踪迹找到他。
+Objectives/Ch4_Isolate_Warden_Trail/01	目标 Ch4_Isolate_Warden_Trail		Isolate a forensic trail for the Warden.	找出院长的取证踪迹。
+Objectives/Ch4_ShutDown_Venom_Plant/01	目标 Ch4_ShutDown_Venom_Plant		Scan the Warden's Office to isolate a forensic trail.	扫描院长办公室，找出取证踪迹。
+Objectives/Ch4_ShutDown_Venom_Plant/02	目标 Ch4_ShutDown_Venom_Plant		Locate the Warden using his DNA trail.	利用院长留下的DNA踪迹找到他。
+Objectives/Ch4_ShutDown_Venom_Plant/03	目标 Ch4_ShutDown_Venom_Plant		Apprehend Harley Quinn.	抓捕哈莉·奎茵。
+Objectives/Ch4_ShutDown_Venom_Plant/04	目标 Ch4_ShutDown_Venom_Plant		Pick up Harley Quinn's fingerprint trail in the Botanical Gardens.	在植物园里找到哈莉·奎茵的指纹踪迹。
+Objectives/Ch4_ShutDown_Venom_Plant/05	目标 Ch4_ShutDown_Venom_Plant		Track Harley Quinn's movements to locate Titan Production Facility.	追踪哈莉·奎茵的行踪，找到泰坦工厂。
+Objectives/Ch4_ShutDown_Venom_Plant/06	目标 Ch4_ShutDown_Venom_Plant		Take down the Henchman leader without being detected.	击倒带头的手下，不要被发现。
+Objectives/Ch4_ShutDown_Venom_Plant/07	目标 Ch4_ShutDown_Venom_Plant		Find and shut down the generator powering the flooded corridor.	找到并关闭给积水走廊供电的发电机。
+Objectives/Ch4_ShutDown_Venom_Plant/08	目标 Ch4_ShutDown_Venom_Plant		Rescue the orderlies held hostage in the Aviary.	营救鸟舍里被劫持的护工。
+Objectives/Ch4_ShutDown_Venom_Plant/09	目标 Ch4_ShutDown_Venom_Plant		Destroy the Titan Vats.	摧毁泰坦储罐。
+Objectives/Ch4_ShutDown_Venom_Plant/10	目标 Ch4_ShutDown_Venom_Plant		Obtain the security key codes from the Warden.	向院长取得安全密码。
+Objectives/Ch4_ShutDown_Venom_Plant/Title	目标 Ch4_ShutDown_Venom_Plant		Destroy the Titan Production Facility in the Botanical Gardens.	摧毁植物园里的泰坦工厂。
+Objectives/Ch5_Synthesize_Anti_T/Title	目标 Ch5_Synthesize_Anti_T		Synthesize anti-Titan compound.	合成抗泰坦药剂。
+Objectives/Ch5_Synthesize_Anti_T/01	目标 Ch5_Synthesize_Anti_T		Locate Poison Ivy using her pheromone trail.	利用毒藤女的信息素踪迹找到她。
+Objectives/Ch5_Synthesize_Anti_T/02	目标 Ch5_Synthesize_Anti_T		Talk to Aaron Cash in the Arkham Mansion.	在阿卡姆老宅与亚伦·凯什交谈。
+Objectives/Ch5_Synthesize_Anti_T/03	目标 Ch5_Synthesize_Anti_T		Gain access to Killer Croc's Lair via Intensive Treatment.	从强化治疗区进入杀手鳄的巢穴。
+Objectives/Ch5_Synthesize_Anti_T/04	目标 Ch5_Synthesize_Anti_T		Collect plant spores from Killer Croc's Lair.	在杀手鳄的巢穴里采集植物孢子。
+Objectives/Ch5_Synthesize_Anti_T/05	目标 Ch5_Synthesize_Anti_T		Return to the Batcave to formulate anti-Titan compound.	返回蝙蝠洞，配制抗泰坦药剂。
+Objectives/Ch5_Synthesize_Anti_T/06	目标 Ch5_Synthesize_Anti_T		Escape from Killer Croc's Lair.	逃出杀手鳄的巢穴。
+Objectives/Ch6_Stop_Ivy/Title	目标 Ch6_Stop_Ivy		Stop Poison Ivy from destroying the island.	阻止毒藤女毁灭全岛。
+Objectives/Ch6_Stop_Titan/01	目标 Ch6_Stop_Titan		Shut down East Pump Room.	关闭东泵房。
+Objectives/Ch6_Stop_Titan/02	目标 Ch6_Stop_Titan		Shut down West Pump Room.	关闭西泵房。
+Objectives/Ch6_Stop_Titan/03	目标 Ch6_Stop_Titan		Secure pump control room.	肃清水泵控制室。
+Objectives/Ch6_Stop_Titan/Title	目标 Ch6_Stop_Titan		Stop Joker from polluting the Gotham River.	阻止小丑污染哥谭河。
+Objectives/CH7_defeat_Joker/Title	目标 CH7_defeat_Joker		Defeat Joker before he destroys Gotham.	在小丑毁灭哥谭之前击败他。
+Objectives/Ch7_Party/01	目标 Ch7_Party		Defeat Joker.	击败小丑。
+Objectives/Ch7_Party/Title	目标 Ch7_Party		Go to the party.	前往派对。
+GFxUI/Objectives/NewObjective	GFxUI/Objectives		NEW OBJECTIVE	新目标
+GFxUI/Objectives/NewPrimaryObjective	GFxUI/Objectives		NEW PRIMARY OBJECTIVE	新的主要目标
+GFxUI/Objectives/ObjectiveComplete	GFxUI/Objectives		OBJECTIVE COMPLETE	目标完成
+GFxUI/Objectives/PrimaryObjectiveComplete	GFxUI/Objectives		PRIMARY OBJECTIVE COMPLETE	主要目标完成
+Objectives/Map/A2_DeadMansPoint	Objectives/Map		Deadman's Point	死人崖
+Objectives/Map/Admin	Objectives/Map		Something to do at this location!	这个地点有事可做！
+Objectives/Map/Caves	Objectives/Map		Something to do at this location!	这个地点有事可做！
+Objectives/Map/Cells	Objectives/Map		Something to do at this location!	这个地点有事可做！
+Objectives/Map/Ch2_Locate_Crime_Scene	Objectives/Map		Investigate this crime scene.	调查这处犯罪现场。
+Objectives/Map/Ch2_Protect_Batmobile	Objectives/Map		The Batmobile is under attack!	蝙蝠车遭到攻击！
+Objectives/Map/Ch2_Scan_Crime_Scene_2	Objectives/Map		Scan the crime scene area around the Batmobile.	扫描蝙蝠车周围的犯罪现场。
+Objectives/Map/Garden	Objectives/Map		Something to do at this location!	这个地点有事可做！
+Objectives/Map/Max	Objectives/Map		Something to do at this location!	这个地点有事可做！
+Objectives/Map/Medical	Objectives/Map		Something to do at this location!	这个地点有事可做！

@@ -1,0 +1,457 @@
+id	scene	speaker	en	zh
+Bios/Alfred/02_REALNAME	Bios/Alfred		Alfred Pennyworth	阿尔弗雷德·潘尼沃斯
+Bios/Alfred/03_OCCUPATION	Bios/Alfred		Butler	管家
+Bios/Alfred/04_BASE	Bios/Alfred		Gotham City	哥谭市
+Bios/Alfred/05_EYES	Bios/Alfred		Blue	蓝色
+Bios/Alfred/06_HAIR	Bios/Alfred		Gray (formerly black)	灰色（以前是黑色）
+Bios/Alfred/07_HEIGHT	Bios/Alfred		6 ft	6英尺
+Bios/Alfred/08_WEIGHT	Bios/Alfred		160 lb	160磅
+Bios/Alfred/09_FIRST	Bios/Alfred		Batman #16 \n (April-May 1943)	《蝙蝠侠》 #16\n（1943年4月-5月）
+Bios/Alfred/ATTRIB_01	Bios/Alfred		Skilled actor	演技精湛
+Bios/Alfred/ATTRIB_02	Bios/Alfred		Trained in emergency medical techniques	受过急救训练
+Bios/Alfred/ATTRIB_03	Bios/Alfred		Proficiency with mechanical and computer systems	精通机械和计算机系统
+Bios/Alfred/ATTRIB_04	Bios/Alfred		Expert in domestic sciences	家政专家
+Bios/Alfred/ATTRIB_05	Bios/Alfred		Unflappable manner	处变不惊
+Bios/Alfred/INFO_01_NAME	Bios/Alfred		ALFRED PENNYWORTH	阿尔弗雷德·潘尼沃斯
+Bios/Alfred/STORY	Bios/Alfred		After a varied career, Alfred Pennyworth was employed as the Wayne family's butler. When Bruce Wayne's parents were killed, Alfred raised the young orphan and reluctantly aided him in his quest to become the Batman.\n\nAlfred's many skills—ranging from cooking to combat medicine—make him Batman's staunchest ally, along with a formal demeanor that grounds the Dark Knight and deflects those who might otherwise suspect Bruce Wayne's true identity.	阿尔弗雷德·潘尼沃斯换过不少职业，后来受雇成为韦恩家的管家。布鲁斯·韦恩的父母遇害后，阿尔弗雷德把年幼的孤儿抚养成人，又不情愿地帮助他追寻目标，成为蝙蝠侠。\n\n阿尔弗雷德多才多艺，从烹饪到战地医疗无所不能，是蝙蝠侠最坚定的盟友；他一本正经的举止，既让黑暗骑士不至于脱离现实，也能打发掉那些可能怀疑布鲁斯·韦恩真实身份的人。
+Bios/Azrael/02_REALNAME	Bios/Azrael		Michael Lane	迈克尔·莱恩
+Bios/Azrael/03_OCCUPATION	Bios/Azrael		Police Officer	警官
+Bios/Azrael/04_BASE	Bios/Azrael		Gotham City	哥谭市
+Bios/Azrael/05_EYES	Bios/Azrael		Brown	棕色
+Bios/Azrael/06_HAIR	Bios/Azrael		Black	黑色
+Bios/Azrael/07_HEIGHT	Bios/Azrael		6 ft 2 in	6英尺2英寸
+Bios/Azrael/08_WEIGHT	Bios/Azrael		210 lbs	210磅
+Bios/Azrael/09_FIRST	Bios/Azrael		Azrael: Death's Dark Knight #1 \n (March 2009)	《死亡天使：死神的黑暗骑士》 #1\n（2009年3月）
+Bios/Azrael/ATTRIB_01	Bios/Azrael		The Suit of Sorrows bestows enhanced strength, stamina, and speed	哀伤之铠赋予他更强的力量、耐力和速度
+Bios/Azrael/ATTRIB_02	Bios/Azrael		The Sword of Sin burns with the souls of the damned	罪恶之剑燃烧着被诅咒者的灵魂
+Bios/Azrael/ATTRIB_03	Bios/Azrael		Prone to fits of insanity	容易陷入疯狂
+Bios/Azrael/ATTRIB_04	Bios/Azrael		Military- and police-trained tactician	受过军队和警方训练的战术家
+Bios/Azrael/INFO_01_NAME	Bios/Azrael		AZRAEL	死亡天使
+Bios/Azrael/STORY	Bios/Azrael		Years ago, Michael Lane was part of a program to create the ultimate crime fighter. Instead, it turned him into an insane criminal.\n\nThwarted by Batman, Michael confessed his sins to a priest of the secret religious sect, the Order of Purity. They recruited Michael to fight evil as their crusader Azrael, wearing the mystical Suit of Sorrows and wielding the Sword of Sin.\n\nIf Michael does not keep his soul pure, the Suit of Sorrows will destroy him.	多年前，迈克尔·莱恩参加了一个打造终极打击犯罪者的计划。计划却把他变成了疯狂的罪犯。\n\n被蝙蝠侠挫败后，迈克尔向纯洁教团的一名神父忏悔了自己的罪行，那是个秘密宗教教派。他们招募了迈克尔，让他成为与邪恶作战的圣战士死亡天使，身披神秘的哀伤之铠，手持罪恶之剑。\n\n如果迈克尔不能保持灵魂纯洁，哀伤之铠就会毁掉他。
+Bios/Bane/02_REALNAME	Bios/Bane		Unknown	未知
+Bios/Bane/03_OCCUPATION	Bios/Bane		Professional Criminal	职业罪犯
+Bios/Bane/04_BASE	Bios/Bane		Gotham City	哥谭市
+Bios/Bane/05_EYES	Bios/Bane		Brown (when on Venom: Green)	棕色（使用毒液时：绿色）
+Bios/Bane/06_HAIR	Bios/Bane		Brown	棕色
+Bios/Bane/07_HEIGHT	Bios/Bane		5 ft 6 in (when on Venom: 9 ft 2 in)	5英尺6英寸（使用毒液时：9英尺2英寸）
+Bios/Bane/08_WEIGHT	Bios/Bane		140 lb (when on Venom: 350 lb)	140磅（使用毒液时：350磅）
+Bios/Bane/09_FIRST	Bios/Bane		Batman: Vengeance of Bane #1 \n (January 1993)	《蝙蝠侠：贝恩的复仇》 #1\n（1993年1月）
+Bios/Bane/ATTRIB_01	Bios/Bane		Master strategist	战略大师
+Bios/Bane/ATTRIB_02	Bios/Bane		Intense focus	极度专注
+Bios/Bane/ATTRIB_03	Bios/Bane		Abnormally strong reaction to the super-steroid Venom	对超级类固醇“毒液”的反应异常强烈
+Bios/Bane/ATTRIB_04	Bios/Bane		Determined to best all who challenge him	决心打败所有挑战他的人
+Bios/Bane/INFO_01_NAME	Bios/Bane		BANE	贝恩
+Bios/Bane/STORY	Bios/Bane		Imprisoned from birth to serve his dead father's sentence, Bane was raised inside the horrific environs of a Santa Priscan prison. Subjected to military experiments with the experimental ultra-steroid Venom, his superhuman strength and iron-forged will helped him to escape. Determined to build a criminal empire, he sought out Batman and broke the Dark Knight's spine.\n\nBut Batman recovered and managed to best Bane, cutting off Bane's precious Venom supply.\n\nSince the events at Arkham Asylum, it's rumored that Bane has turned over a new leaf in an effort to save others from similar addiction.	贝恩一出生就被关进监狱，替死去的父亲服刑，在圣普里斯卡一座骇人的监狱里长大。军方拿他做实验，注射实验性超强类固醇“毒液”，超人般的力气和钢铁般的意志帮助他逃了出来。他决心建立犯罪帝国，找上蝙蝠侠，打断了黑暗骑士的脊椎。\n\n但蝙蝠侠伤愈后，设法打败了贝恩，切断了他宝贵的毒液来源。\n\n据传阿卡姆疯人院事件之后，贝恩已经改过自新，想让其他人免于同样的毒瘾。
+Bios/Batman/02_REALNAME	Bios/Batman		Bruce Wayne	布鲁斯·韦恩
+Bios/Batman/03_OCCUPATION	Bios/Batman		World's Greatest Detective	世界最伟大的侦探
+Bios/Batman/04_BASE	Bios/Batman		Gotham City	哥谭市
+Bios/Batman/05_EYES	Bios/Batman		Blue	蓝色
+Bios/Batman/06_HAIR	Bios/Batman		Black	黑色
+Bios/Batman/07_HEIGHT	Bios/Batman		6 ft 2 in	6英尺2英寸
+Bios/Batman/08_WEIGHT	Bios/Batman		210 lb	210磅
+Bios/Batman/09_FIRST	Bios/Batman		Detective Comics #27 \n (May 1939)	《侦探漫画》 #27\n（1939年5月）
+Bios/Batman/ATTRIB_01	Bios/Batman		Trained to physical and mental peak	身心都训练到巅峰状态
+Bios/Batman/ATTRIB_02	Bios/Batman		Arsenal of gadgets, vehicles, and advanced technology	拥有大量装备、载具和先进科技
+Bios/Batman/ATTRIB_03	Bios/Batman		Inventor, detective, genius-level intelligence	发明家、侦探，拥有天才级的智力
+Bios/Batman/ATTRIB_04	Bios/Batman		Expert in most known forms of martial arts	精通大多数已知的武术
+Bios/Batman/ATTRIB_05	Bios/Batman		Trained in all aspects of criminology	受过犯罪学各方面的训练
+Bios/Batman/INFO_01_NAME	Bios/Batman		BATMAN	蝙蝠侠
+Bios/Batman/STORY	Bios/Batman		When his parents were gunned down in front of him, young Bruce Wayne resolved to rid Gotham City of the criminal element that took their lives.\n\nHe trained extensively to achieve mental and physical perfection, in addition to mastering martial arts, detective techniques, and criminal psychology.\n\nDressing as a bat to prey on criminals' fears, Batman fights crimes with the aid of specialized gadgets and vehicles, operating out of his secret Batcave below Wayne Manor.	父母在自己眼前被枪杀后，年幼的布鲁斯·韦恩下定决心，要让哥谭市摆脱夺走他们性命的罪犯。\n\n他刻苦训练，追求身心的完美，还掌握了武术、侦探技巧和犯罪心理学。\n\n蝙蝠侠打扮成蝙蝠，利用罪犯的恐惧，借助特制的装备和载具打击犯罪，以韦恩庄园地下的秘密蝙蝠洞为基地。
+Bios/Black_Mask/02_REALNAME	Bios/Black_Mask		Roman Sionis	罗曼·西昂尼斯
+Bios/Black_Mask/03_OCCUPATION	Bios/Black_Mask		Professional Criminal	职业罪犯
+Bios/Black_Mask/04_BASE	Bios/Black_Mask		Gotham City	哥谭市
+Bios/Black_Mask/05_EYES	Bios/Black_Mask		Brown	棕色
+Bios/Black_Mask/06_HAIR	Bios/Black_Mask		Brown	棕色
+Bios/Black_Mask/07_HEIGHT	Bios/Black_Mask		6 ft 1 in	6英尺1英寸
+Bios/Black_Mask/08_WEIGHT	Bios/Black_Mask		195 lb	195磅
+Bios/Black_Mask/09_FIRST	Bios/Black_Mask		Batman #386 \n (August 1985)	《蝙蝠侠》 #386\n（1985年8月）
+Bios/Black_Mask/ATTRIB_01	Bios/Black_Mask		Obsessed with masks	痴迷于面具
+Bios/Black_Mask/ATTRIB_02	Bios/Black_Mask		Harbors a hatred of Batman and Bruce Wayne	对蝙蝠侠和布鲁斯·韦恩怀恨在心
+Bios/Black_Mask/ATTRIB_03	Bios/Black_Mask		Face resembles a black skull	脸酷似黑色的骷髅头
+Bios/Black_Mask/ATTRIB_04	Bios/Black_Mask		Feared and powerful mob boss	令人生畏的强大黑帮老大
+Bios/Black_Mask/ATTRIB_05	Bios/Black_Mask		Skilled marksman, known for his double handguns	枪法精湛，以双枪闻名
+Bios/Black_Mask/INFO_01_NAME	Bios/Black_Mask		BLACK MASK	黑面具
+Bios/Black_Mask/STORY	Bios/Black_Mask		Following the suspicious death of his wealthy parents in a fire, Roman Sionis inherited their fortune and went on to bankrupt their company. Saved with a buyout by Bruce Wayne, Sionis came to resent and hate his rescuer.\n\nFixated on the concept of masks, Sionis carved one from his father's black coffin and sought revenge on Wayne; his ensuing battle with the Dark Knight caused his mask to be burnt into his skin, remaking him as the Black Mask.\n\nSionis is now a feared gang leader and one of the most powerful mob bosses in Gotham, with a burning hatred of the Batman.	罗曼·西昂尼斯富有的父母在一场大火中蹊跷丧生后，他继承了家产，却把公司经营到破产。布鲁斯·韦恩出手收购，救了公司，西昂尼斯反而对这位救星又怨又恨。\n\n西昂尼斯对面具着了迷，用父亲的黑棺材刻了一张，要找韦恩报仇；随后他与黑暗骑士交战，面具被烧进了皮肤，从此脱胎换骨，成了黑面具。\n\n如今西昂尼斯是令人畏惧的帮派头目，也是哥谭最有势力的黑帮老大之一，对蝙蝠侠恨之入骨。
+Bios/Bruce_Wayne/02_REALNAME	Bios/Bruce_Wayne		Bruce Wayne	布鲁斯·韦恩
+Bios/Bruce_Wayne/03_OCCUPATION	Bios/Bruce_Wayne		CEO/Philanthropist	首席执行官/慈善家
+Bios/Bruce_Wayne/04_BASE	Bios/Bruce_Wayne		Gotham City	哥谭市
+Bios/Bruce_Wayne/05_EYES	Bios/Bruce_Wayne		Blue	蓝色
+Bios/Bruce_Wayne/06_HAIR	Bios/Bruce_Wayne		Black	黑色
+Bios/Bruce_Wayne/07_HEIGHT	Bios/Bruce_Wayne		6 ft 2 in	6英尺2英寸
+Bios/Bruce_Wayne/08_WEIGHT	Bios/Bruce_Wayne		210 lb	210磅
+Bios/Bruce_Wayne/09_FIRST	Bios/Bruce_Wayne		Detective Comics #27 \n (May 1939)	《侦探漫画》 #27\n（1939年5月）
+Bios/Bruce_Wayne/ATTRIB_01	Bios/Bruce_Wayne		Billionaire playboy by day, Batman by night	白天是亿万富翁花花公子，晚上是蝙蝠侠
+Bios/Bruce_Wayne/ATTRIB_02	Bios/Bruce_Wayne		Gotham's most eligible bachelor	哥谭最抢手的单身汉
+Bios/Bruce_Wayne/INFO_01_NAME	Bios/Bruce_Wayne		BRUCE WAYNE	布鲁斯·韦恩
+Bios/Bruce_Wayne/STORY	Bios/Bruce_Wayne		Born into the wealthy Wayne family, Bruce Wayne had an idyllic childhood. But after witnessing his parents' violent murder in Crime Alley, Bruce dedicated his life to battling criminals.\n\nHe circled the globe for years, training his mental and physical abilities to their peak. Gotham City welcomed him home, not knowing that high society's favorite billionaire playboy is also the Batman.\n\nBruce has never been into politics but Batman alone has not been able to stop Arkham City's construction and so he has had no choice but to use his alter ego and invest millions to bring enough political pressure to bear to force its closure. He knows it is a ticking time bomb waiting to explode onto the streets of Gotham.	布鲁斯·韦恩出生于富有的韦恩家族，童年无忧无虑。但在犯罪巷目睹父母惨遭杀害后，布鲁斯便一生致力于打击罪犯。\n\n他周游世界多年，把身心能力都训练到巅峰。哥谭市欢迎他回家，却不知道，上流社会最喜爱的亿万富翁花花公子，正是蝙蝠侠。\n\n布鲁斯从不涉足政治，但单凭蝙蝠侠无法阻止阿卡姆之城的兴建，他别无选择，只能动用自己的另一重身份，投入数百万资金，施加足够的政治压力，迫使其关闭。他知道，那是一颗定时炸弹，随时会在哥谭的街头爆炸。
+Bios/Calendar_Man/02_REALNAME	Bios/Calendar_Man		Julian Day	朱利安·戴
+Bios/Calendar_Man/03_OCCUPATION	Bios/Calendar_Man		Professional Criminal	职业罪犯
+Bios/Calendar_Man/04_BASE	Bios/Calendar_Man		Gotham City	哥谭市
+Bios/Calendar_Man/05_EYES	Bios/Calendar_Man		Blue	蓝色
+Bios/Calendar_Man/06_HAIR	Bios/Calendar_Man		None (formerly brown)	无（以前是棕色）
+Bios/Calendar_Man/07_HEIGHT	Bios/Calendar_Man		5 ft 9 in	5英尺9英寸
+Bios/Calendar_Man/08_WEIGHT	Bios/Calendar_Man		215 lb	215磅
+Bios/Calendar_Man/09_FIRST	Bios/Calendar_Man		Detective Comics #259 \n (September 1958)	《侦探漫画》 #259\n（1958年9月）
+Bios/Calendar_Man/ATTRIB_01	Bios/Calendar_Man		Obsessed with quirks of the calendar	痴迷于日历上的各种特殊日子
+Bios/Calendar_Man/INFO_01_NAME	Bios/Calendar_Man		CALENDAR MAN	日历人
+Bios/Calendar_Man/STORY	Bios/Calendar_Man		Fixated on the calendar, Julian Day became Calendar Man, a villain who timed and tied his crimes thematically to certain holidays throughout the year, often leaving clues by which he could be caught.\n\nGotham City's hopes for a day off are often clouded by the knowledge that any holiday of note is likely to be shadowed by Calendar Man's presence.	朱利安·戴痴迷于日历，于是成了日历人，这个罪犯会挑特定的节日作案，主题也与节日相扣，还常常留下能抓住他的线索。\n\n哥谭市民想盼个假日，却总蒙着一层阴影，因为他们知道，但凡重要的节日，多半都逃不过日历人的影子。
+Bios/Catwoman/02_REALNAME	Bios/Catwoman		Selina Kyle	瑟琳娜·凯尔
+Bios/Catwoman/03_OCCUPATION	Bios/Catwoman		Professional Thief	职业窃贼
+Bios/Catwoman/04_BASE	Bios/Catwoman		Gotham City	哥谭市
+Bios/Catwoman/05_EYES	Bios/Catwoman		Green	绿色
+Bios/Catwoman/06_HAIR	Bios/Catwoman		Black	黑色
+Bios/Catwoman/07_HEIGHT	Bios/Catwoman		5 ft 7 in	5英尺7英寸
+Bios/Catwoman/08_WEIGHT	Bios/Catwoman		125 lb	125磅
+Bios/Catwoman/09_FIRST	Bios/Catwoman		Batman #1 \n (Spring 1940)	《蝙蝠侠》 #1\n（1940年春季）
+Bios/Catwoman/ATTRIB_01	Bios/Catwoman		Trained gymnast and athlete	受过体操和运动训练
+Bios/Catwoman/ATTRIB_02	Bios/Catwoman		Expert hand-to-hand combatant	徒手格斗专家
+Bios/Catwoman/ATTRIB_03	Bios/Catwoman		Highly skilled with whips	精通鞭术
+Bios/Catwoman/ATTRIB_04	Bios/Catwoman		Unrivaled stealth capabilities	无与伦比的潜行能力
+Bios/Catwoman/ATTRIB_05	Bios/Catwoman		Obsessed with stealing famous and well-protected items	痴迷于偷窃著名且戒备森严的物品
+Bios/Catwoman/INFO_01_NAME	Bios/Catwoman		CATWOMAN	猫女
+Bios/Catwoman/STORY	Bios/Catwoman		An orphan who learned to survive on the mean streets of Gotham, Selina Kyle turned to thievery to survive. Determined to do it with style, she learned martial arts and trained in gymnastics to perfect her skills.\n\nHer criminal activities are tempered by a reluctant altruism, making her an inconstant villain and occasional hero. She maintains a complicated, adversarial relationship with Batman that frequently turns flirtatious and occasionally romantic.\n\nSince the opening of Arkham City, reports of Catwoman burglaries are down, though underworld rumors have her hunting down Two-Face for an unknown reason.	瑟琳娜·凯尔是孤儿，在哥谭险恶的街头学会了求生，靠偷窃为生。她决心要偷得有格调，便学了武术，又接受体操训练，把身手磨炼到极致。\n\n她虽作奸犯科，却又总忍不住行善，因此这个罪犯并不纯粹，偶尔还会当一回英雄。她和蝙蝠侠是关系复杂的对手，经常打情骂俏，偶尔也会动真情。\n\n阿卡姆之城启用以来，猫女犯下的窃案少了，但黑道有传言说，她正在四处追查双面人，原因不明。
+Bios/Clayface/02_REALNAME	Bios/Clayface		Basil Karlo	巴兹尔·卡洛
+Bios/Clayface/03_OCCUPATION	Bios/Clayface		Professional Criminal	职业罪犯
+Bios/Clayface/04_BASE	Bios/Clayface		Gotham City	哥谭市
+Bios/Clayface/05_EYES	Bios/Clayface		Black	黑色
+Bios/Clayface/06_HAIR	Bios/Clayface		None	无
+Bios/Clayface/07_HEIGHT	Bios/Clayface		8 ft 2 in	8英尺2英寸
+Bios/Clayface/08_WEIGHT	Bios/Clayface		410 lb	410磅
+Bios/Clayface/09_FIRST	Bios/Clayface		Detective Comics #40 \n (June 1940)	《侦探漫画》 #40\n（1940年6月）
+Bios/Clayface/ATTRIB_01	Bios/Clayface		Can mimic anything and anyone	能模仿任何东西、任何人
+Bios/Clayface/ATTRIB_02	Bios/Clayface		Extremely difficult to injure or contain	极难伤害或关押
+Bios/Clayface/INFO_01_NAME	Bios/Clayface		CLAYFACE	泥面人
+Bios/Clayface/STORY	Bios/Clayface		Horror film icon Basil Karlo went mad when he uncovered plans for his most classic film to be remade with a different actor in the lead role. He took on the mask of the film's villain, Clayface, and killed several of the remake's cast and crew before being stopped by Batman and Robin.\n\nLater, Karlo stole and injected himself with experimental compounds that transformed him into a mass of living clay who can alter his composition to mimic anything... or anyone.	恐怖片巨星巴兹尔·卡洛得知，他最经典的影片要重拍，而且换了别人主演，于是发了疯。他戴上片中反派“泥面人”的面具，杀害了翻拍片的几名演员和工作人员，最后被蝙蝠侠和罗宾阻止。\n\n后来，卡洛偷来实验性化合物，注射到自己体内，变成了一团活的黏土，能改变自身构成，模仿任何东西……或任何人。
+Bios/Deadshot/02_REALNAME	Bios/Deadshot		Floyd Lawton	弗洛伊德·劳顿
+Bios/Deadshot/03_OCCUPATION	Bios/Deadshot		Mercenary	雇佣兵
+Bios/Deadshot/04_BASE	Bios/Deadshot		Gotham City	哥谭市
+Bios/Deadshot/05_EYES	Bios/Deadshot		Blue	蓝色
+Bios/Deadshot/06_HAIR	Bios/Deadshot		Brown	棕色
+Bios/Deadshot/07_HEIGHT	Bios/Deadshot		6 ft 1 in	6英尺1英寸
+Bios/Deadshot/08_WEIGHT	Bios/Deadshot		193 lbs	193磅
+Bios/Deadshot/09_FIRST	Bios/Deadshot		Batman #59 \n (July 1950)	《蝙蝠侠》 #59\n（1950年7月）
+Bios/Deadshot/ATTRIB_01	Bios/Deadshot		Master marksman	神射手
+Bios/Deadshot/ATTRIB_02	Bios/Deadshot		Expert with all firearms and projectiles	精通所有枪械和投射武器
+Bios/Deadshot/INFO_01_NAME	Bios/Deadshot		DEADSHOT	死亡射手
+Bios/Deadshot/STORY	Bios/Deadshot		Floyd Lawton is the deadliest gun-for-hire in the world.\n\nHe never misses a shot, especially with his pair of silenced, wrist-mounted 9mm cannons. Deadshot disdains himself almost as much as his corrupt targets; several prison psychologists have diagnosed him with “suicidal tendencies.”\n\nBatman is the only person who has made Deadshot miss... a distinction that puts the Dark Knight at the top of Deadshot's hit list.	弗洛伊德·劳顿是全世界最致命的雇佣枪手。\n\n他从不失手，尤其是用腕上那对9毫米消音枪的时候。死亡射手蔑视自己的程度，几乎不亚于他蔑视那些堕落的目标；好几位监狱心理医生都诊断他有“自杀倾向”。\n\n蝙蝠侠是唯一让死亡射手失手过的人……就凭这一点，黑暗骑士高居死亡射手的暗杀名单榜首。
+Bios/Dr_Freeze/02_REALNAME	Bios/Dr_Freeze		Dr. Victor Fries	维克托·弗莱斯博士
+Bios/Dr_Freeze/03_OCCUPATION	Bios/Dr_Freeze		Professional Criminal	职业罪犯
+Bios/Dr_Freeze/04_BASE	Bios/Dr_Freeze		Gotham City	哥谭市
+Bios/Dr_Freeze/05_EYES	Bios/Dr_Freeze		Blue	蓝色
+Bios/Dr_Freeze/06_HAIR	Bios/Dr_Freeze		None	无
+Bios/Dr_Freeze/07_HEIGHT	Bios/Dr_Freeze		6 ft 3 in	6英尺3英寸
+Bios/Dr_Freeze/08_WEIGHT	Bios/Dr_Freeze		190 lb	190磅
+Bios/Dr_Freeze/09_FIRST	Bios/Dr_Freeze		Batman #121 \n (February 1959)	《蝙蝠侠》 #121\n（1959年2月）
+Bios/Dr_Freeze/ATTRIB_01	Bios/Dr_Freeze		Scientific genius, with a specialty in cryonics	科学天才，专精低温学
+Bios/Dr_Freeze/ATTRIB_02	Bios/Dr_Freeze		Employs an extensive array of cryo-weaponry	使用多种多样的低温武器
+Bios/Dr_Freeze/ATTRIB_03	Bios/Dr_Freeze		Permanently altered to survive in a sub-freezing state	身体永久改变，只能在零度以下生存
+Bios/Dr_Freeze/ATTRIB_04	Bios/Dr_Freeze		Wears protective, freezing armor	身穿冷冻防护战甲
+Bios/Dr_Freeze/ATTRIB_05	Bios/Dr_Freeze		Motivated by grief over the fate of his wife Nora	因妻子诺拉的遭遇而悲痛，并以此为动力
+Bios/Dr_Freeze/INFO_01_NAME	Bios/Dr_Freeze		MISTER FREEZE	急冻人
+Bios/Dr_Freeze/STORY	Bios/Dr_Freeze		Victor Fries was a brilliant cryogenicist whose beloved wife Nora was stricken with a fatal degenerative disease.\n\nHe placed her in suspended animation while obsessively searching for a way to cure her; but the corporation that funded his research pulled the plug, triggering an accident that transformed Fries's body into a cold-blooded form that must always be kept below zero. At normal room temperature he will die.\n\nWielding a number of freezing weapons, he wears protective armor in his quest to somehow bring back his lovely wife and avenge her fate. Since the opening of Arkham City, Mr. Freeze has seemingly disappeared.	维克托·弗莱斯是杰出的低温学家，他心爱的妻子诺拉患上了致命的退行性疾病。\n\n他把妻子置于休眠状态，同时近乎疯狂地寻找治愈她的办法；但资助他研究的公司断了资金，引发事故，弗莱斯的身体变成了冷血的形态，必须始终保持在零度以下。在正常室温下，他就会死。\n\n他挥舞多种冷冻武器，身穿防护战甲，一心要设法救回美丽的妻子，为她的遭遇报仇。阿卡姆之城启用后，急冻人似乎就失踪了。
+Bios/Gordon/02_REALNAME	Bios/Gordon		James W. Gordon	詹姆斯·W·戈登
+Bios/Gordon/03_OCCUPATION	Bios/Gordon		Police Commissioner	警察局长
+Bios/Gordon/04_BASE	Bios/Gordon		Gotham City	哥谭市
+Bios/Gordon/05_EYES	Bios/Gordon		Blue	蓝色
+Bios/Gordon/06_HAIR	Bios/Gordon		White (formerly brown)	白色（以前是棕色）
+Bios/Gordon/07_HEIGHT	Bios/Gordon		6 ft	6英尺
+Bios/Gordon/08_WEIGHT	Bios/Gordon		180 lb	180磅
+Bios/Gordon/09_FIRST	Bios/Gordon		Detective Comics #27 \n (May 1939)	《侦探漫画》 #27\n（1939年5月）
+Bios/Gordon/ATTRIB_01	Bios/Gordon		Experienced police officer	经验丰富的警官
+Bios/Gordon/ATTRIB_02	Bios/Gordon		Trained criminologist	受过训练的犯罪学家
+Bios/Gordon/ATTRIB_03	Bios/Gordon		Proficient in hand-to-hand fighting	擅长徒手格斗
+Bios/Gordon/ATTRIB_04	Bios/Gordon		Expert marksman	神枪手
+Bios/Gordon/INFO_01_NAME	Bios/Gordon		COMMISSIONER GORDON	戈登局长
+Bios/Gordon/STORY	Bios/Gordon		Police Commissioner James W. Gordon dedicated his career to cleaning up the corruption in the Gotham City Police Department, a goal he has come a long way towards accomplishing.\n\nHe has been equally tough on crime, and in the pursuit of making Gotham City safe for all its citizens, Gordon has forged an uneasy alliance with Gotham's other top crime fighter, the mysterious vigilante known as Batman.\n\nIn the wake of Mayor Sharp's establishment of Arkham City and TYGER guards assuming most law-enforcement roles, Gordon has been increasingly marginalized—but he remains an ally to the Batman.	警察局长詹姆斯·W·戈登毕生致力于清除哥谭市警察局的腐败，如今已大有成效。\n\n他打击犯罪同样毫不手软。为了让哥谭市所有市民都能安全，戈登与哥谭另一位顶尖的打击犯罪者结成了并不稳固的同盟，那就是名叫蝙蝠侠的神秘义警。\n\n夏普市长建立阿卡姆之城、TYGER守卫接管大部分执法工作之后，戈登日益被边缘化——但他仍是蝙蝠侠的盟友。
+Bios/Harley_Quinn/02_REALNAME	Bios/Harley_Quinn		Dr. Harleen F. Quinzel	哈琳·F·奎泽尔医生
+Bios/Harley_Quinn/03_OCCUPATION	Bios/Harley_Quinn		Professional Criminal	职业罪犯
+Bios/Harley_Quinn/04_BASE	Bios/Harley_Quinn		Gotham City	哥谭市
+Bios/Harley_Quinn/05_EYES	Bios/Harley_Quinn		Blue	蓝色
+Bios/Harley_Quinn/06_HAIR	Bios/Harley_Quinn		Blonde	金色
+Bios/Harley_Quinn/07_HEIGHT	Bios/Harley_Quinn		5 ft 7 in	5英尺7英寸
+Bios/Harley_Quinn/08_WEIGHT	Bios/Harley_Quinn		140 lb	140磅
+Bios/Harley_Quinn/09_FIRST	Bios/Harley_Quinn		Batman: Harley Quinn #1 \n (October 1999)	《蝙蝠侠：哈莉·奎茵》 #1\n（1999年10月）
+Bios/Harley_Quinn/ATTRIB_01	Bios/Harley_Quinn		Surprising strength and stamina	力量和耐力惊人
+Bios/Harley_Quinn/ATTRIB_02	Bios/Harley_Quinn		Superior gymnastic skills	体操技巧高超
+Bios/Harley_Quinn/ATTRIB_03	Bios/Harley_Quinn		Total disregard for human life	完全漠视人命
+Bios/Harley_Quinn/INFO_01_NAME	Bios/Harley_Quinn		HARLEY QUINN	哈莉·奎茵
+Bios/Harley_Quinn/STORY	Bios/Harley_Quinn		An Arkham Asylum psychiatrist assigned to treat the Joker, Dr. Harleen Quinzel instead became obsessively fixated on her patient, believing herself to be in love with him.\n\nShe helped him escape and took on her own criminal identity as Harley Quinn. Quinn is a violent and unpredictable felon whose only motivation is achieving the Joker's approval.\n\nBecause of his cruel and mercurial nature, this in some ways makes her just another of his victims—albeit a very dangerous one.\n\nSince the Joker's Titan overdose in Arkham Asylum, Harley's mind has further deteriorated. She is blindly determined to put a smile back on his face.	哈琳·奎泽尔医生是阿卡姆疯人院的精神科医生，奉派治疗小丑，却对这名病人产生了病态的迷恋，相信自己爱上了他。\n\n她帮助小丑逃走，还用哈莉·奎茵的名字开始犯罪生涯。奎茵是个暴力而难以捉摸的重犯，唯一的动力就是博得小丑的认可。\n\n小丑残忍又喜怒无常，所以从某些方面看，她不过是他的又一个受害者——尽管是非常危险的一个。\n\n小丑在阿卡姆疯人院过量使用泰坦之后，哈莉的精神状况进一步恶化。她盲目地下定决心，一定要让小丑的脸上重现笑容。
+Bios/Hugo_Strange/02_REALNAME	Bios/Hugo_Strange		Hugo Strange	雨果·斯特兰奇
+Bios/Hugo_Strange/03_OCCUPATION	Bios/Hugo_Strange		Psychiatrist	精神病学家
+Bios/Hugo_Strange/04_BASE	Bios/Hugo_Strange		Gotham City	哥谭市
+Bios/Hugo_Strange/05_EYES	Bios/Hugo_Strange		Grey	灰色
+Bios/Hugo_Strange/06_HAIR	Bios/Hugo_Strange		Grey	灰色
+Bios/Hugo_Strange/07_HEIGHT	Bios/Hugo_Strange		5 ft 10 in	5英尺10英寸
+Bios/Hugo_Strange/08_WEIGHT	Bios/Hugo_Strange		180 lb	180磅
+Bios/Hugo_Strange/09_FIRST	Bios/Hugo_Strange		Detective Comics #36\n(February 1940)	《侦探漫画》 #36\n（1940年2月）
+Bios/Hugo_Strange/ATTRIB_01	Bios/Hugo_Strange		Trained to physical perfection	体能训练至完美
+Bios/Hugo_Strange/ATTRIB_02	Bios/Hugo_Strange		Brilliant psychological analyst	杰出的心理分析师
+Bios/Hugo_Strange/ATTRIB_03	Bios/Hugo_Strange		Extensive knowledge of psychoactive substances	精通精神活性物质
+Bios/Hugo_Strange/ATTRIB_04	Bios/Hugo_Strange		Obsessed with Batman and Batman's secret identity	痴迷于蝙蝠侠和蝙蝠侠的秘密身份
+Bios/Hugo_Strange/ATTRIB_05	Bios/Hugo_Strange		Plagued by schizophrenic episodes	饱受精神分裂发作困扰
+Bios/Hugo_Strange/INFO_01_NAME	Bios/Hugo_Strange		PROFESSOR HUGO STRANGE	雨果·斯特兰奇教授
+Bios/Hugo_Strange/STORY	Bios/Hugo_Strange		Infamous psychiatrist Hugo Strange claims to have unique insight on the criminal mind from years of clinical study. He persuaded Mayor Sharp that the Arkham City project was the only way for Gotham City to eliminate crime and “rogue vigilantes” like Batman.\n\nRumors persist of Strange performing ethically dubious experiments on inmates without consent, but unless hard proof comes to light, the Gotham public is happy to credit Strange with their dramatically reduced crime rate. Strange knows that Batman will hunt him down. He's counting on it.	臭名昭著的精神病学家雨果·斯特兰奇声称，多年临床研究让他对犯罪心理有独到的见解。他说服夏普市长，阿卡姆之城计划是哥谭市消灭犯罪和蝙蝠侠这类“无法无天的义警”的唯一办法。\n\n一直有传言说，斯特兰奇未经同意，就在囚犯身上做有违伦理的实验，但只要没有确凿证据，哥谭民众就乐意把犯罪率大幅下降归功于斯特兰奇。斯特兰奇知道蝙蝠侠会来追捕他。他就等着呢。
+Bios/Hush/02_REALNAME	Bios/Hush		Thomas “Tommy” Elliot	托马斯·“汤米”·埃利奥特
+Bios/Hush/03_OCCUPATION	Bios/Hush		Surgeon, Serial Killer	外科医生、连环杀手
+Bios/Hush/04_BASE	Bios/Hush		Gotham City	哥谭市
+Bios/Hush/05_EYES	Bios/Hush		Blue (formerly brown)	蓝色（以前是棕色）
+Bios/Hush/06_HAIR	Bios/Hush		Reddish-brown	红褐色
+Bios/Hush/07_HEIGHT	Bios/Hush		6 ft 3 in	6英尺3英寸
+Bios/Hush/08_WEIGHT	Bios/Hush		225 lb	225磅
+Bios/Hush/09_FIRST	Bios/Hush		Batman #609 \n (January 2003)	《蝙蝠侠》 #609\n（2003年1月）
+Bios/Hush/ATTRIB_01	Bios/Hush		Great physical strength, augmented by the drive of revenge	体力过人，又因复仇的执念而更强
+Bios/Hush/ATTRIB_02	Bios/Hush		World-class surgeon	世界级外科医生
+Bios/Hush/ATTRIB_03	Bios/Hush		Master of disguise	易容大师
+Bios/Hush/ATTRIB_04	Bios/Hush		Determined to destroy Bruce Wayne	决心毁掉布鲁斯·韦恩
+Bios/Hush/INFO_01_NAME	Bios/Hush		HUSH	缄默
+Bios/Hush/STORY	Bios/Hush		Tommy Elliot and Bruce Wayne were childhood friends and, unknown to Bruce, dark reflections of each other.\n\nA childhood sociopath, Elliot tried to kill his parents so he could control their fortune. When his plan failed due to the surgical skills of Thomas Wayne, Bruce's father, Elliot blamed the Wayne family for his problems.\n\nAn incredibly gifted surgeon as an adult, Elliot has spent decades planning an elaborate revenge scheme to destroy Bruce Wayne.	汤米·埃利奥特和布鲁斯·韦恩是儿时好友，而布鲁斯不知道的是，两人互为对方的黑暗镜像。\n\n埃利奥特从小就是反社会者，曾企图杀害父母，好掌控家产。布鲁斯的父亲托马斯·韦恩凭借外科医术，让他的计划落了空，埃利奥特便把自己的一切不幸归咎于韦恩家族。\n\n埃利奥特长大后成为才华惊人的外科医生，用几十年策划了一场精密的复仇，要毁掉布鲁斯·韦恩。
+Bios/Jack_Ryder/02_REALNAME	Bios/Jack_Ryder		Jack Ryder	杰克·莱德
+Bios/Jack_Ryder/03_OCCUPATION	Bios/Jack_Ryder		Investigative Reporter	调查记者
+Bios/Jack_Ryder/04_BASE	Bios/Jack_Ryder		Gotham City	哥谭市
+Bios/Jack_Ryder/05_EYES	Bios/Jack_Ryder		Blue	蓝色
+Bios/Jack_Ryder/06_HAIR	Bios/Jack_Ryder		Black	黑色
+Bios/Jack_Ryder/07_HEIGHT	Bios/Jack_Ryder		6 ft	6英尺
+Bios/Jack_Ryder/08_WEIGHT	Bios/Jack_Ryder		194 lb	194磅
+Bios/Jack_Ryder/09_FIRST	Bios/Jack_Ryder		Showcase #73 \n (March 1968)	《陈列橱》 #73\n（1968年3月）
+Bios/Jack_Ryder/ATTRIB_01	Bios/Jack_Ryder		Determined reporter	执着的记者
+Bios/Jack_Ryder/ATTRIB_02	Bios/Jack_Ryder		Known for his aggressive pursuit of stories	以咄咄逼人地追查新闻而闻名
+Bios/Jack_Ryder/ATTRIB_03	Bios/Jack_Ryder		Famous for his controversial talk show	以争议不断的脱口秀而出名
+Bios/Jack_Ryder/INFO_01_NAME	Bios/Jack_Ryder		JACK RYDER	杰克·莱德
+Bios/Jack_Ryder/STORY	Bios/Jack_Ryder		Jack Ryder is an investigative reporter turned controversial talk show host, well-known for his aggressive manner and his relentless determination to get to the truth.\n\nWith the opening of the controversial Arkham City at hand, Ryder hopes to discover the roots of this dangerous stronghold and expose them for the good of Gotham.	杰克·莱德原本是调查记者，后来成了争议不断的脱口秀主持人，以咄咄逼人的作风和不查出真相誓不罢休的劲头闻名。\n\n备受争议的阿卡姆之城即将启用，莱德希望查出这座危险堡垒的来历，为了哥谭把它公之于众。
+Bios/Joker/02_REALNAME	Bios/Joker		Unknown	未知
+Bios/Joker/03_OCCUPATION	Bios/Joker		Professional Criminal	职业罪犯
+Bios/Joker/04_BASE	Bios/Joker		Gotham City	哥谭市
+Bios/Joker/05_EYES	Bios/Joker		Green	绿色
+Bios/Joker/06_HAIR	Bios/Joker		Green	绿色
+Bios/Joker/07_HEIGHT	Bios/Joker		6 ft	6英尺
+Bios/Joker/08_WEIGHT	Bios/Joker		160 lb	160磅
+Bios/Joker/09_FIRST	Bios/Joker		Batman #1 \n (Spring 1940)	《蝙蝠侠》 #1\n（1940年春季）
+Bios/Joker/ATTRIB_01	Bios/Joker		Unrepentant homicidal maniac	毫无悔意的杀人狂
+Bios/Joker/ATTRIB_02	Bios/Joker		Surprisingly strong hand-to-hand combatant	徒手格斗出奇地强
+Bios/Joker/ATTRIB_03	Bios/Joker		Unknown past	身世不明
+Bios/Joker/ATTRIB_04	Bios/Joker		Employs various deadly weapons, often based on party-gag items	使用各种致命武器，常以派对恶作剧道具改造而成
+Bios/Joker/ATTRIB_05	Bios/Joker		Uses a fatal toxin that stretches victim's faces into Joker-like grin	使用致命毒素，会把受害者的脸拉扯成小丑般的笑容
+Bios/Joker/INFO_01_NAME	Bios/Joker		THE JOKER	小丑
+Bios/Joker/STORY	Bios/Joker		The self-styled Clown Prince of Crime has no superpowers beyond a capacity for incredible violence and a skill at creating deadly mayhem.\n\nSince his last encounter with the Dark Knight, the Joker has been transferred to Arkham City. Eyewitnesses claim he is stricken with a serious disease, possibly caused by his Titan overdose on Arkham Island.\n\nHe has been lying low, delivering orders through Harley Quinn, so no one can confirm if the Joker is actually in poor health or playing another sick joke.	这个自封“犯罪界的小丑王子”的人没有超能力，只有惊人的暴力本能，和制造致命混乱的本事。\n\n自从上次与黑暗骑士交手，小丑已被转移到阿卡姆之城。目击者称他患了重病，可能是在阿卡姆岛过量使用泰坦所致。\n\n他一直低调行事，通过哈莉·奎茵下达命令，所以没人能确定，小丑到底是真的病了，还是又开了一个恶劣的玩笑。
+Bios/Killer_Croc/02_REALNAME	Bios/Killer_Croc		Waylon Jones	韦伦·琼斯
+Bios/Killer_Croc/03_OCCUPATION	Bios/Killer_Croc		Alligator Wrestler, Gangster, Murderer	摔鳄鱼表演者、黑帮分子、杀人犯
+Bios/Killer_Croc/04_BASE	Bios/Killer_Croc		Mobile	行踪不定
+Bios/Killer_Croc/05_EYES	Bios/Killer_Croc		Yellow	黄色
+Bios/Killer_Croc/06_HAIR	Bios/Killer_Croc		None	无
+Bios/Killer_Croc/07_HEIGHT	Bios/Killer_Croc		9 ft	9英尺
+Bios/Killer_Croc/08_WEIGHT	Bios/Killer_Croc		310 lbs	310磅
+Bios/Killer_Croc/09_FIRST	Bios/Killer_Croc		Batman #357 \n (January 1984)	《蝙蝠侠》 #357\n（1984年1月）
+Bios/Killer_Croc/ATTRIB_01	Bios/Killer_Croc		Incredibly thick, tough skin and razor-sharp teeth and claws	皮肤厚实坚韧得惊人，牙齿和爪子锋利如刀
+Bios/Killer_Croc/ATTRIB_02	Bios/Killer_Croc		Strength and stamina are at a near-superhuman level	力量和耐力接近超人水平
+Bios/Killer_Croc/ATTRIB_03	Bios/Killer_Croc		Heightened senses and extremely fast reflexes	感官敏锐，反应极快
+Bios/Killer_Croc/ATTRIB_04	Bios/Killer_Croc		Can survive in water for extended periods of time	能在水中长时间生存
+Bios/Killer_Croc/ATTRIB_05	Bios/Killer_Croc		An intense hatred of humanity	对人类恨之入骨
+Bios/Killer_Croc/INFO_01_NAME	Bios/Killer_Croc		KILLER CROC	杀手鳄
+Bios/Killer_Croc/STORY	Bios/Killer_Croc		Born with a rare mutation that made his skin green and scaly and grew his body to grotesque proportions, Waylon Jones was raised by an alcoholic aunt and bullied relentlessly for his appearance.\n\nHe briefly worked as a carnival freak under the name Killer Croc, but his misanthropy grew with his animal nature, pushing him to a life of crime. As his physical condition and mental state deteriorate, Killer Croc becomes a more bestial foe, increasingly detached from humanity.\n\nHis whereabouts are unknown since his escape from Arkham Asylum.	韦伦·琼斯天生患有罕见的变异，皮肤发绿、长满鳞片，身体长得奇形怪状，由酗酒的姨妈带大，因为长相不断遭人欺凌。\n\n他曾短暂以“杀手鳄”之名，在马戏团当怪胎演员，但随着兽性滋长，他越来越厌恶人类，最终走上了犯罪的道路。身体状况和精神状态日益恶化，杀手鳄变得更像野兽，也与人类越来越疏远。\n\n自从逃出阿卡姆疯人院，他便下落不明。
+Bios/Mad_Hatter/02_REALNAME	Bios/Mad_Hatter		Jervis Tetch	杰维斯·泰奇
+Bios/Mad_Hatter/03_OCCUPATION	Bios/Mad_Hatter		Professional Criminal	职业罪犯
+Bios/Mad_Hatter/04_BASE	Bios/Mad_Hatter		Gotham City	哥谭市
+Bios/Mad_Hatter/05_EYES	Bios/Mad_Hatter		Blue	蓝色
+Bios/Mad_Hatter/06_HAIR	Bios/Mad_Hatter		Red	红色
+Bios/Mad_Hatter/07_HEIGHT	Bios/Mad_Hatter		4 ft 11 in	4英尺11英寸
+Bios/Mad_Hatter/08_WEIGHT	Bios/Mad_Hatter		115 lb	115磅
+Bios/Mad_Hatter/09_FIRST	Bios/Mad_Hatter		Batman #49 \n (November 1948)	《蝙蝠侠》 #49\n（1948年11月）
+Bios/Mad_Hatter/ATTRIB_01	Bios/Mad_Hatter		Master of hypnotism and mind control	催眠和精神控制大师
+Bios/Mad_Hatter/ATTRIB_02	Bios/Mad_Hatter		Obsessed with hats, especially one-of-a-kind items	痴迷于帽子，尤其是独一无二的珍品
+Bios/Mad_Hatter/ATTRIB_03	Bios/Mad_Hatter		Delusional schizophrenic with a fixation on Alice in Wonderland	妄想型精神分裂，执迷于《爱丽丝梦游仙境》
+Bios/Mad_Hatter/INFO_01_NAME	Bios/Mad_Hatter		THE MAD HATTER	疯帽匠
+Bios/Mad_Hatter/STORY	Bios/Mad_Hatter		Obsessed from a young age with Lewis Carroll's book Alice's Adventures in Wonderland, Jervis Tetch, an expert hypnotist, embraced a delusion that he was the incarnation of a character in the story, the Mad Hatter.\n\nUsing his skills for mesmerism, the Mad Hatter has committed many crimes, often themed around the book that inspired him and his love of hats and headgear, going so far as to implant his hats with mind-control chips to amplify his hypnosis skills.\n\nAbove all other headwear, however, he covets Batman's distinctive cowl, and will stop at nothing to acquire it.	催眠高手杰维斯·泰奇从小痴迷于刘易斯·卡罗尔的《爱丽丝梦游仙境》，深陷妄想，认定自己就是书中角色疯帽匠的化身。\n\n疯帽匠凭借催眠术犯下多起案件，主题常常取自给他灵感的那本书，以及他对帽子和头饰的热爱，他甚至在帽子里植入精神控制芯片，增强自己的催眠能力。\n\n不过在所有头饰里，他最垂涎的是蝙蝠侠那顶独特的头罩，为了弄到手，他会不择手段。
+Bios/Nora/02_REALNAME	Bios/Nora		Nora Fries	诺拉·弗莱斯
+Bios/Nora/03_OCCUPATION	Bios/Nora		N/A	不适用
+Bios/Nora/04_BASE	Bios/Nora		N/A	不适用
+Bios/Nora/05_EYES	Bios/Nora		Blue	蓝色
+Bios/Nora/06_HAIR	Bios/Nora		Blonde	金色
+Bios/Nora/07_HEIGHT	Bios/Nora		5 ft 6 in	5英尺6英寸
+Bios/Nora/08_WEIGHT	Bios/Nora		145 lb	145磅
+Bios/Nora/09_FIRST	Bios/Nora		Batman: Mr. Freeze \n (1997)	《蝙蝠侠：急冻人》\n（1997年）
+Bios/Nora/ATTRIB_01	Bios/Nora		Gifted dancer	极有天赋的舞者
+Bios/Nora/INFO_01_NAME	Bios/Nora		NORA FRIES	诺拉·弗莱斯
+Bios/Nora/STORY	Bios/Nora		Beautiful Nora Fries found undying love when she married the shy but brilliant cryogenicist, Victor Fries.\n\nAfter she was struck with a rare disease, Victor used his lab to freeze Nora in a state of suspended animation until he could find a cure. Since then, Nora has been trapped between life and death.\n\nVictor became Mister Freeze, willing to break every law in his desperate search for a means to cure Nora.	美丽的诺拉·弗莱斯嫁给了腼腆却才华横溢的低温学家维克托·弗莱斯，找到了至死不渝的爱情。\n\n她患上一种罕见疾病后，维克托用自己的实验室将她冷冻，让她保持休眠，直到找到治愈的办法。从那以后，诺拉一直被困在生死之间。\n\n维克托成了急冻人，为了治好诺拉，他不顾一切地寻找办法，不惜触犯所有法律。
+Bios/Oracle/02_REALNAME	Bios/Oracle		Barbara Gordon	芭芭拉·戈登
+Bios/Oracle/03_OCCUPATION	Bios/Oracle		Information Broker	情报提供者
+Bios/Oracle/04_BASE	Bios/Oracle		Gotham City	哥谭市
+Bios/Oracle/05_EYES	Bios/Oracle		Blue	蓝色
+Bios/Oracle/06_HAIR	Bios/Oracle		Red	红色
+Bios/Oracle/07_HEIGHT	Bios/Oracle		5 ft 11 in	5英尺11英寸
+Bios/Oracle/08_WEIGHT	Bios/Oracle		126 lb	126磅
+Bios/Oracle/09_FIRST	Bios/Oracle		Detective Comics #359 \n (January 1967)	《侦探漫画》 #359\n（1967年1月）
+Bios/Oracle/ATTRIB_01	Bios/Oracle		Eidetic memory—recall of everything she sees and reads	过目不忘——看过、读过的一切都记得
+Bios/Oracle/ATTRIB_02	Bios/Oracle		Extensive headquarters in Gotham City's Clocktower	在哥谭市钟楼设有庞大的总部
+Bios/Oracle/ATTRIB_03	Bios/Oracle		High-level hacking and computer skills	高超的黑客和计算机技术
+Bios/Oracle/INFO_01_NAME	Bios/Oracle		ORACLE	神谕
+Bios/Oracle/STORY	Bios/Oracle		The daughter of Gotham City's Police Commissioner James W. Gordon, Barbara Gordon was forbidden by her overprotective father from joining the GCPD.\n\nInstead, she took on the identity of Batgirl and was a crime-fighting partner of Batman for years. But that all ended when the Joker shot her through the spine.\n\nParalyzed from the waist down and confined to a wheelchair, Barbara adopted the new identity of Oracle, and now aids the Dark Knight with her computer expertise, providing Batman with a constant stream of information in the field to aid his battle against crime.	芭芭拉·戈登是哥谭市警察局长詹姆斯·W·戈登的女儿，过度保护她的父亲不许她加入GCPD。\n\n于是她化身为蝙蝠女，多年来一直是蝙蝠侠打击犯罪的搭档。但小丑开枪打穿她的脊椎后，这一切都结束了。\n\n芭芭拉腰部以下瘫痪，只能坐轮椅，她换上了新的身份“神谕”，如今用计算机专长协助黑暗骑士，不断为身在前线的蝙蝠侠提供情报，帮助他打击犯罪。
+Bios/Penguin/02_REALNAME	Bios/Penguin		Oswald Chesterfield Cobblepot	奥斯瓦尔德·切斯特菲尔德·科波特
+Bios/Penguin/03_OCCUPATION	Bios/Penguin		Black Market Racketeer	黑市商人
+Bios/Penguin/04_BASE	Bios/Penguin		Gotham City	哥谭市
+Bios/Penguin/05_EYES	Bios/Penguin		Blue	蓝色
+Bios/Penguin/06_HAIR	Bios/Penguin		Black	黑色
+Bios/Penguin/07_HEIGHT	Bios/Penguin		4 ft 10 in	4英尺10英寸
+Bios/Penguin/08_WEIGHT	Bios/Penguin		175 lb	175磅
+Bios/Penguin/09_FIRST	Bios/Penguin		Detective Comics #58 \n (December 1941)	《侦探漫画》 #58\n（1941年12月）
+Bios/Penguin/ATTRIB_01	Bios/Penguin		Criminal and financial mastermind	犯罪与金融奇才
+Bios/Penguin/ATTRIB_02	Bios/Penguin		Expert hand-to-hand combatant	徒手格斗专家
+Bios/Penguin/ATTRIB_03	Bios/Penguin		Driven to prove himself	一心想证明自己
+Bios/Penguin/ATTRIB_04	Bios/Penguin		Employs various weapons	使用多种武器
+Bios/Penguin/INFO_01_NAME	Bios/Penguin		THE PENGUIN	企鹅人
+Bios/Penguin/STORY	Bios/Penguin		The Penguin is an eccentric criminal mastermind known for his shady business dealings. Born into the wealthy Cobblepot family, Oswald was sent overseas for school as a boy. When his family hit hard times, Cobblepot immersed himself in a criminal education on the streets of London.\n\nYears later, he re-emerged as the Penguin, a black-market arms dealer in Gotham, facilitating the illegal financial activities that fund much of the city's underworld.\n\nThe Penguin seems to be prospering within Arkham City as the leader of its emerging black market.	企鹅人是个古怪的犯罪首脑，以见不得光的生意闻名。奥斯瓦尔德出生于富有的科波特家族，小时候被送到海外上学。家道中落后，科波特便在伦敦街头一头扎进了犯罪这门学问。\n\n多年后，他以企鹅人的身份重新现身，在哥谭做黑市军火商，经手各种非法金融活动，为城中大半个黑道提供资金。\n\n企鹅人在阿卡姆之城似乎混得风生水起，成了那里新兴黑市的首领。
+Bios/Poison_Ivy/02_REALNAME	Bios/Poison_Ivy		Pamela Lillian Isley	帕梅拉·莉莉安·艾斯利
+Bios/Poison_Ivy/03_OCCUPATION	Bios/Poison_Ivy		Professional Criminal	职业罪犯
+Bios/Poison_Ivy/04_BASE	Bios/Poison_Ivy		Gotham City	哥谭市
+Bios/Poison_Ivy/05_EYES	Bios/Poison_Ivy		Green	绿色
+Bios/Poison_Ivy/06_HAIR	Bios/Poison_Ivy		Red	红色
+Bios/Poison_Ivy/07_HEIGHT	Bios/Poison_Ivy		5 ft 8 in	5英尺8英寸
+Bios/Poison_Ivy/08_WEIGHT	Bios/Poison_Ivy		115 lb	115磅
+Bios/Poison_Ivy/09_FIRST	Bios/Poison_Ivy		Batman #181 \n (June 1966)	《蝙蝠侠》 #181\n（1966年6月）
+Bios/Poison_Ivy/ATTRIB_01	Bios/Poison_Ivy		Able to direct the growth of all plant life	能操控所有植物的生长
+Bios/Poison_Ivy/ATTRIB_02	Bios/Poison_Ivy		Plant genes mixed with her DNA	体内混有植物基因
+Bios/Poison_Ivy/ATTRIB_03	Bios/Poison_Ivy		Exudes natural pheromones that control victims	散发天然信息素，控制受害者
+Bios/Poison_Ivy/ATTRIB_04	Bios/Poison_Ivy		Skin secretes a deadly toxin	皮肤会分泌致命毒素
+Bios/Poison_Ivy/ATTRIB_05	Bios/Poison_Ivy		Pathological drive to protect nature from humanity	病态地想要保护自然不被人类破坏
+Bios/Poison_Ivy/INFO_01_NAME	Bios/Poison_Ivy		POISON IVY	毒藤女
+Bios/Poison_Ivy/STORY	Bios/Poison_Ivy		Botanist Pamela Isley was transformed by a science experiment gone wrong into a plant-human hybrid. With chlorophyll flowing through her veins instead of blood, she developed a toxic touch and a pheromone-fueled talent for seduction.\n\nHer unique brand of eco-terrorism often puts her into conflict with Batman, whose iron will usually protects him from her seductive powers. Since her encounter with the Dark Knight on Arkham Island, Ivy has been transferred to Arkham City.\n\nTaking refuge in a vine-covered stronghold, Ivy would rather keep humanity away than participate in the gang wars of Arkham City.	植物学家帕梅拉·艾斯利在一次出了差错的科学实验中，变成了植物与人类的混合体。她的血管里流的不是血，而是叶绿素，触碰带有剧毒，还能靠信息素施展诱惑的本领。\n\n她独有的生态恐怖主义常常让她与蝙蝠侠发生冲突，而蝙蝠侠钢铁般的意志通常能抵御她的诱惑。自从在阿卡姆岛与黑暗骑士交手后，毒藤女被转移到了阿卡姆之城。\n\n毒藤女躲进一座爬满藤蔓的堡垒，宁可把人类挡在外面，也不愿参与阿卡姆之城的帮派火并。
+Bios/Quincy_Sharp/02_REALNAME	Bios/Quincy_Sharp		Quincy Sharp	昆西·夏普
+Bios/Quincy_Sharp/03_OCCUPATION	Bios/Quincy_Sharp		Mayor of Gotham City	哥谭市长
+Bios/Quincy_Sharp/04_BASE	Bios/Quincy_Sharp		Gotham City	哥谭市
+Bios/Quincy_Sharp/05_EYES	Bios/Quincy_Sharp		Blue	蓝色
+Bios/Quincy_Sharp/06_HAIR	Bios/Quincy_Sharp		Gray	灰色
+Bios/Quincy_Sharp/07_HEIGHT	Bios/Quincy_Sharp		5 ft 8 in	5英尺8英寸
+Bios/Quincy_Sharp/08_WEIGHT	Bios/Quincy_Sharp		190 lb	190磅
+Bios/Quincy_Sharp/09_FIRST	Bios/Quincy_Sharp		Batman: Arkham Asylum \n (August 2009)	《蝙蝠侠：阿卡姆疯人院》\n（2009年8月）
+Bios/Quincy_Sharp/ATTRIB_01	Bios/Quincy_Sharp		"Intense dedication to ""clean up"" Gotham"	一心一意要“整顿”哥谭
+Bios/Quincy_Sharp/ATTRIB_02	Bios/Quincy_Sharp		Pompous and old-fashioned in demeanor	举止自负而守旧
+Bios/Quincy_Sharp/ATTRIB_03	Bios/Quincy_Sharp		Focused on his own political aspirations	只顾自己的政治抱负
+Bios/Quincy_Sharp/INFO_01_NAME	Bios/Quincy_Sharp		QUINCY SHARP	昆西·夏普
+Bios/Quincy_Sharp/STORY	Bios/Quincy_Sharp		Quincy Sharp was the warden of Arkham Asylum on the night that the Joker broke free, 18 months ago. Unknown to most, but discovered by Batman, Sharp suffered from a split personality disorder and had been committing atrocities in the asylum, believing himself to be possessed by the Spirit of Amadeus Arkham.\n\nIn reality, he was being influenced by Hugo Strange, who had provided Sharp with powerful mind control drugs that allowed him to manipulate Sharp's behaviour, enabling him to plant the seed that led to the creation of Arkham City.\n\nHugo Strange used the evidence of the atrocities committed by Sharp as collateral to make sure that, whatever happened, Sharp must remain loyal to him.	18个月前小丑逃脱的那一夜，昆西·夏普是阿卡姆疯人院的院长。大多数人不知道，但蝙蝠侠发现了，夏普患有人格分裂，相信自己被阿玛迪斯·阿卡姆之魂附身，一直在疯人院里犯下暴行。\n\n其实，他是受了雨果·斯特兰奇的影响。斯特兰奇给夏普服用强效精神控制药物，操纵他的行为，趁机埋下种子，最终促成了阿卡姆之城的建立。\n\n雨果·斯特兰奇以夏普犯下暴行的证据作把柄，确保无论发生什么，夏普都必须效忠于他。
+Bios/Ras_Ghul/02_REALNAME	Bios/Ras_Ghul		Unknown	未知
+Bios/Ras_Ghul/03_OCCUPATION	Bios/Ras_Ghul		International Terrorist	国际恐怖分子
+Bios/Ras_Ghul/04_BASE	Bios/Ras_Ghul		Mobile	行踪不定
+Bios/Ras_Ghul/05_EYES	Bios/Ras_Ghul		Green	绿色
+Bios/Ras_Ghul/06_HAIR	Bios/Ras_Ghul		Grey with white streaks	灰色，夹有白色
+Bios/Ras_Ghul/07_HEIGHT	Bios/Ras_Ghul		6 ft	6英尺
+Bios/Ras_Ghul/08_WEIGHT	Bios/Ras_Ghul		210 lb	210磅
+Bios/Ras_Ghul/09_FIRST	Bios/Ras_Ghul		Batman #232 \n (June 1971)	《蝙蝠侠》 #232\n（1971年6月）
+Bios/Ras_Ghul/ATTRIB_01	Bios/Ras_Ghul		Genius intellect and strategist	天才级智力，善于谋略
+Bios/Ras_Ghul/ATTRIB_02	Bios/Ras_Ghul		Superior strength and stamina	力量和耐力过人
+Bios/Ras_Ghul/ATTRIB_03	Bios/Ras_Ghul		Superb hand-to-hand combatant	徒手格斗高手
+Bios/Ras_Ghul/ATTRIB_04	Bios/Ras_Ghul		Nearly immortal thanks to his Lazarus Pits	凭借拉撒路之池，几乎长生不死
+Bios/Ras_Ghul/ATTRIB_05	Bios/Ras_Ghul		Commands the League of Assassins	统领刺客联盟
+Bios/Ras_Ghul/INFO_01_NAME	Bios/Ras_Ghul		RĀ'S AL GHŪL	拉斯·阿勒古尔
+Bios/Ras_Ghul/STORY	Bios/Ras_Ghul		Little is known about the early years of the nearly immortal Rā's al Ghūl, leader of the League of Assassins, whose name means “the demon's head.”\n\nHe has lived for many centuries due to the Lazarus Pits, mystical and alchemical brews that restore his youth. A brilliant master of strategy and organization, Rā's goal is to save the Earth from eventual ecological devastation by destroying most of its population.\n\nHe recognizes Batman as both a worthy foe and a possible ally—except that Batman cannot accept Rā's dystopic worldview.\n\nTo bring Batman to his side, Rā's has even orchestrated a relationship between Batman and his beautiful daughter, Talia al Ghūl.	刺客联盟的首领拉斯·阿勒古尔几乎长生不死，名字的意思是“恶魔之首”，他早年的经历鲜为人知。\n\n拉撒路之池是一种神秘的炼金药液，能让他恢复青春，他因此活了好几个世纪。拉斯是出色的战略和组织大师，他的目标是消灭地球上大部分人口，使地球免于最终的生态浩劫。\n\n他认为蝙蝠侠既是可敬的对手，也可能成为盟友——只是蝙蝠侠无法接受拉斯那种反乌托邦的世界观。\n\n为了把蝙蝠侠拉到自己这边，拉斯甚至一手促成了蝙蝠侠与他美丽的女儿塔利亚·阿勒古尔的恋情。
+Bios/Riddler/02_REALNAME	Bios/Riddler		Eddie Nashton a.k.a. Edward Nigma	艾迪·纳什顿，又名爱德华·尼格玛
+Bios/Riddler/03_OCCUPATION	Bios/Riddler		Professional Criminal	职业罪犯
+Bios/Riddler/04_BASE	Bios/Riddler		Gotham City	哥谭市
+Bios/Riddler/05_EYES	Bios/Riddler		Blue	蓝色
+Bios/Riddler/06_HAIR	Bios/Riddler		Brown	棕色
+Bios/Riddler/07_HEIGHT	Bios/Riddler		6 ft 1 in	6英尺1英寸
+Bios/Riddler/08_WEIGHT	Bios/Riddler		183 lb	183磅
+Bios/Riddler/09_FIRST	Bios/Riddler		Detective Comics #140 \n (October 1948)	《侦探漫画》 #140\n（1948年10月）
+Bios/Riddler/ATTRIB_01	Bios/Riddler		Genius Intellect	天才级智力
+Bios/Riddler/ATTRIB_02	Bios/Riddler		Driven to test others by leaving clues to his crimes	执意在犯罪时留下线索，考验他人
+Bios/Riddler/ATTRIB_03	Bios/Riddler		Compulsive need for attention	渴望受人关注，无法自拔
+Bios/Riddler/INFO_01_NAME	Bios/Riddler		THE RIDDLER	谜语人
+Bios/Riddler/STORY	Bios/Riddler		With an obsessive-compulsive need for attention, Edward Nigma is determined to be the cleverest of Gotham City's criminals, plotting elaborate trails of clues and riddles around his crimes.\n\nBatman has proven a worthy opponent, capable of unraveling the Riddler's most intricate plans, but Nigma is dedicated to creating a mystery that will stump the Dark Knight, even if he has to kill someone to do it.\n\nHumiliated by Batman on Arkham Island, Nigma is more determined than ever to bring the Caped Crusader to his knees.	爱德华·尼格玛有强迫症般的表现欲，决心做哥谭市最聪明的罪犯，每次犯罪都要精心布下一连串线索和谜语。\n\n蝙蝠侠证明了自己是个可敬的对手，能破解谜语人最复杂的计划，但尼格玛一心要造出一个能难倒黑暗骑士的谜，哪怕得为此杀人。\n\n尼格玛在阿卡姆岛被蝙蝠侠羞辱后，更加坚决地要让披风斗士跪地求饶。
+Bios/Robin/02_REALNAME	Bios/Robin		Tim Drake	蒂姆·德雷克
+Bios/Robin/03_OCCUPATION	Bios/Robin		Student	学生
+Bios/Robin/04_BASE	Bios/Robin		Gotham City	哥谭市
+Bios/Robin/05_EYES	Bios/Robin		Blue	蓝色
+Bios/Robin/06_HAIR	Bios/Robin		Black	黑色
+Bios/Robin/07_HEIGHT	Bios/Robin		5 ft 10 in	5英尺10英寸
+Bios/Robin/08_WEIGHT	Bios/Robin		170 lb	170磅
+Bios/Robin/09_FIRST	Bios/Robin		Batman #436 \n (August 1989)	《蝙蝠侠》 #436\n（1989年8月）
+Bios/Robin/ATTRIB_01	Bios/Robin		Keen detective skills	敏锐的侦探才能
+Bios/Robin/ATTRIB_02	Bios/Robin		Trained to fight crime by Batman	受蝙蝠侠训练，打击犯罪
+Bios/Robin/ATTRIB_03	Bios/Robin		Arsenal of gadgets and advanced technology	拥有各种高科技装备
+Bios/Robin/INFO_01_NAME	Bios/Robin		ROBIN	罗宾
+Bios/Robin/STORY	Bios/Robin		Young Tim Drake was in the audience the night the Flying Graysons were murdered, where he witnessed Batman leap to the scene. Inspired by Batman's heroics, Tim closely followed the chronicles of Batman and Robin.\n\nEventually deducing their secret identities using his self-taught detective skills, Tim convinced Bruce Wayne and Dick Grayson—now Nightwing—that a new Robin was needed in the never-ending battle for justice.\n\nTested by the Dark Knight himself with a grueling training regimen, Tim earned the right to become Robin, and has since lived up to the name.	“飞翔的格雷森”遇害当晚，年幼的蒂姆·德雷克就在观众席上，亲眼看到蝙蝠侠飞身赶到现场。蒂姆被蝙蝠侠的英雄行为所鼓舞，从此密切关注蝙蝠侠和罗宾的事迹。\n\n最终，蒂姆凭借自学的侦探技巧推断出了他们的秘密身份，并说服布鲁斯·韦恩和已经成为夜翼的迪克·格雷森：在这场永无止境的正义之战中，需要一位新的罗宾。\n\n黑暗骑士亲自用严酷的训练考验了他，蒂姆由此赢得了成为罗宾的资格，此后也一直没有辜负这个名字。
+Bios/Solomon_Grundy/02_REALNAME	Bios/Solomon_Grundy		Cyrus Gold	赛勒斯·戈尔德
+Bios/Solomon_Grundy/03_OCCUPATION	Bios/Solomon_Grundy		N/A	不适用
+Bios/Solomon_Grundy/04_BASE	Bios/Solomon_Grundy		Slaughter Swamp	屠宰沼泽
+Bios/Solomon_Grundy/05_EYES	Bios/Solomon_Grundy		Gray	灰色
+Bios/Solomon_Grundy/06_HAIR	Bios/Solomon_Grundy		Gray	灰色
+Bios/Solomon_Grundy/07_HEIGHT	Bios/Solomon_Grundy		Varies	不定
+Bios/Solomon_Grundy/08_WEIGHT	Bios/Solomon_Grundy		Varies	不定
+Bios/Solomon_Grundy/09_FIRST	Bios/Solomon_Grundy		All-American Comics #61 \n (October 1944)	《全美漫画》 #61\n（1944年10月）
+Bios/Solomon_Grundy/ATTRIB_01	Bios/Solomon_Grundy		Each reincarnation makes him stronger	每次转生都会变得更强
+Bios/Solomon_Grundy/ATTRIB_02	Bios/Solomon_Grundy		Incredible strength and resilience	力大无穷，极其坚韧
+Bios/Solomon_Grundy/ATTRIB_03	Bios/Solomon_Grundy		Can never be truly killed	永远无法真正被杀死
+Bios/Solomon_Grundy/INFO_01_NAME	Bios/Solomon_Grundy		SOLOMON GRUNDY	所罗门·格兰迪
+Bios/Solomon_Grundy/STORY	Bios/Solomon_Grundy		Over a century ago, murderer Cyrus Gold sought to escape justice by hiding in Slaughter Swamp, where he met a fate worse than death. Mysterious forces doomed the now immortal Grundy to an endless cycle of death and rebirth.\n\nRobbed of his memories, he adopted the name of a nursery rhyme: “Solomon Grundy, Born on a Monday, Christened on Tuesday, Married on Wednesday, Took ill on Thursday, Grew worse on Friday, Died on Saturday, Buried on Sunday. This is the end of Solomon Grundy.”	一百多年前，杀人犯赛勒斯·戈尔德为逃避法律制裁，躲进屠宰沼泽，在那里遭遇了比死更可怕的命运。神秘的力量让如今永生的格兰迪注定陷入死亡与重生的无尽循环。\n\n他失去了记忆，便用一首童谣给自己取名：“所罗门·格兰迪，星期一出生，星期二受洗，星期三结婚，星期四得病，星期五病重，星期六死去，星期日下葬。所罗门·格兰迪就此完结。”
+Bios/Talia_Ghul/02_REALNAME	Bios/Talia_Ghul		Talia al Ghūl	塔利亚·阿勒古尔
+Bios/Talia_Ghul/03_OCCUPATION	Bios/Talia_Ghul		Assassin	刺客
+Bios/Talia_Ghul/04_BASE	Bios/Talia_Ghul		Mobile	行踪不定
+Bios/Talia_Ghul/05_EYES	Bios/Talia_Ghul		Green	绿色
+Bios/Talia_Ghul/06_HAIR	Bios/Talia_Ghul		Brown	棕色
+Bios/Talia_Ghul/07_HEIGHT	Bios/Talia_Ghul		5 ft 7 in	5英尺7英寸
+Bios/Talia_Ghul/08_WEIGHT	Bios/Talia_Ghul		141 lb	141磅
+Bios/Talia_Ghul/09_FIRST	Bios/Talia_Ghul		Detective Comics #411 \n (May 1971)	《侦探漫画》 #411\n（1971年5月）
+Bios/Talia_Ghul/ATTRIB_01	Bios/Talia_Ghul		Trained in stealth and combat by the League of Assassins	由刺客联盟训练潜行和格斗
+Bios/Talia_Ghul/ATTRIB_02	Bios/Talia_Ghul		Ruthless and brilliant tactician	冷酷而出色的战术家
+Bios/Talia_Ghul/ATTRIB_03	Bios/Talia_Ghul		Runs legitimate business empires for the League	替联盟经营合法的商业帝国
+Bios/Talia_Ghul/INFO_01_NAME	Bios/Talia_Ghul		TALIA AL GHŪL	塔利亚·阿勒古尔
+Bios/Talia_Ghul/STORY	Bios/Talia_Ghul		The headstrong daughter of Rā's al Ghūl and on-again/off-again lover of Bruce Wayne, Talia al Ghūl is second in command of the League of Assassins.\n\nA master of hand-to hand combat and swordplay, Talia has dueled with Batman on several occasions and considers him an honorable opponent.\n\nDespite Batman's elusiveness, her attraction to him has only increased—an attraction that her father encourages in his mad quest for a male heir.\n\nTalia knows that one day she may be forced to choose between her father and her beloved.	塔利亚·阿勒古尔是拉斯·阿勒古尔任性的女儿，与布鲁斯·韦恩是分分合合的恋人，也是刺客联盟的第二号人物。\n\n塔利亚精通徒手格斗和剑术，曾多次与蝙蝠侠交手，视他为可敬的对手。\n\n蝙蝠侠虽然若即若离，她对他的爱慕却有增无减，她父亲疯狂地渴求一个男性继承人，对这份感情也推波助澜。\n\n塔利亚知道，总有一天，她也许不得不在父亲和爱人之间做出选择。
+Bios/Two_Face/02_REALNAME	Bios/Two_Face		Harvey Dent	哈维·丹特
+Bios/Two_Face/03_OCCUPATION	Bios/Two_Face		Professional Criminal	职业罪犯
+Bios/Two_Face/04_BASE	Bios/Two_Face		Gotham City	哥谭市
+Bios/Two_Face/05_EYES	Bios/Two_Face		Blue	蓝色
+Bios/Two_Face/06_HAIR	Bios/Two_Face		Brown/Grey	棕色 / 灰色
+Bios/Two_Face/07_HEIGHT	Bios/Two_Face		6 ft	6英尺
+Bios/Two_Face/08_WEIGHT	Bios/Two_Face		182 lb	182磅
+Bios/Two_Face/09_FIRST	Bios/Two_Face		Detective Comics #66 \n (August 1942)	《侦探漫画》 #66\n（1942年8月）
+Bios/Two_Face/ATTRIB_01	Bios/Two_Face		Hideously scarred on half of his face	半边脸严重毁容
+Bios/Two_Face/ATTRIB_02	Bios/Two_Face		Extremely skilled with his twin .45 semi-automatics	精通使用两把.45口径半自动手枪
+Bios/Two_Face/ATTRIB_03	Bios/Two_Face		Psychotic obsession with duality and the number two	病态地痴迷于两面性和数字二
+Bios/Two_Face/ATTRIB_04	Bios/Two_Face		Defers to his half-scarred coin in choices of life or death	生死抉择全听那枚一面损毁的硬币
+Bios/Two_Face/INFO_01_NAME	Bios/Two_Face		TWO-FACE	双面人
+Bios/Two_Face/STORY	Bios/Two_Face		District Attorney Harvey Dent was one of Batman's strongest allies in Gotham City, until a criminal threw acid in Dent's face, hideously scarring him.\n\nThe wounds fractured his psyche, and he was reborn Two-Face, a schizoid criminal mastermind obsessed with duality. His former good-luck charm, a “two-headed” trick silver dollar, was damaged on one side in the attack, and Dent has seized on it as a reflection of his half-scarred visage. He flips it to decide the fates of his victims.\n\nTwo-Face is thriving in Arkham City, rallying inmates to join his gang using tried and true campaign tactics.	地方检察官哈维·丹特曾是蝙蝠侠在哥谭市最坚定的盟友之一，直到一名罪犯把强酸泼到他脸上，使他严重毁容。\n\n创伤令他精神崩溃，他重生为双面人，一个痴迷于两面性的精神分裂犯罪首脑。他从前的幸运符，一枚“双头”的魔术银元，在那次袭击中一面受损，丹特认定，它映照出自己半边毁容的脸。他抛掷这枚硬币，决定受害者的命运。\n\n双面人在阿卡姆之城如鱼得水，用屡试不爽的竞选手段，号召囚犯加入他的帮派。
+Bios/Vicki_Vale/02_REALNAME	Bios/Vicki_Vale		Vicki Vale	维琪·维尔
+Bios/Vicki_Vale/03_OCCUPATION	Bios/Vicki_Vale		Investigative Journalist	调查记者
+Bios/Vicki_Vale/04_BASE	Bios/Vicki_Vale		Gotham City	哥谭市
+Bios/Vicki_Vale/05_EYES	Bios/Vicki_Vale		Blue	蓝色
+Bios/Vicki_Vale/06_HAIR	Bios/Vicki_Vale		Blonde	金色
+Bios/Vicki_Vale/07_HEIGHT	Bios/Vicki_Vale		5 ft 7 in	5英尺7英寸
+Bios/Vicki_Vale/08_WEIGHT	Bios/Vicki_Vale		121 lb	121磅
+Bios/Vicki_Vale/09_FIRST	Bios/Vicki_Vale		Batman #49 \n (October/November 1948)	《蝙蝠侠》 #49\n（1948年10月/11月）
+Bios/Vicki_Vale/ATTRIB_01	Bios/Vicki_Vale		Hard-nosed reporting skills	作风强硬的报道能力
+Bios/Vicki_Vale/ATTRIB_02	Bios/Vicki_Vale		Gotham's most trusted name in news	哥谭最受信赖的新闻人
+Bios/Vicki_Vale/INFO_01_NAME	Bios/Vicki_Vale		VICKI VALE	维琪·维尔
+Bios/Vicki_Vale/STORY	Bios/Vicki_Vale		Investigative reporter Vicki Vale got her start at the Gotham City Gazette, where she quickly rose to fame for her unwavering commitment to rooting out the ugly truths behind Gotham's corruption and poverty.\n\nFocusing more and more on Batman's feats, Vicki has recently turned her attention to the opening of Arkham City.\n\nShe'll risk life and limb to portray the danger this prison city poses to the public, perhaps overly confident that Batman will be there to catch her when she falls.	调查记者维琪·维尔从《哥谭市公报》起步，一心一意要挖出哥谭腐败和贫困背后的丑恶真相，因此迅速成名。\n\n维琪越来越关注蝙蝠侠的壮举，最近又把目光转向了阿卡姆之城的启用。\n\n她会冒着生命危险，报道这座监狱城市对公众的威胁，也许她过于自信，总觉得自己摔下来时，蝙蝠侠会接住她。
+Bios/Zsasz/02_REALNAME	Bios/Zsasz		Victor Zsasz	维克多·萨斯
+Bios/Zsasz/03_OCCUPATION	Bios/Zsasz		Professional Criminal	职业罪犯
+Bios/Zsasz/04_BASE	Bios/Zsasz		Gotham City	哥谭市
+Bios/Zsasz/05_EYES	Bios/Zsasz		Blue	蓝色
+Bios/Zsasz/06_HAIR	Bios/Zsasz		None (formerly blonde)	无（以前是金色）
+Bios/Zsasz/07_HEIGHT	Bios/Zsasz		5 ft 8 in	5英尺8英寸
+Bios/Zsasz/08_WEIGHT	Bios/Zsasz		150 lb	150磅
+Bios/Zsasz/09_FIRST	Bios/Zsasz		Batman: Shadow of the Bat #1 \n (June 1992)	《蝙蝠侠：蝙蝠之影》 #1\n（1992年6月）
+Bios/Zsasz/ATTRIB_01	Bios/Zsasz		Sociopath with no regard for human life	反社会者，完全漠视人命
+Bios/Zsasz/ATTRIB_02	Bios/Zsasz		No pattern of killing, making him difficult to track	杀人没有规律，因此难以追踪
+Bios/Zsasz/ATTRIB_03	Bios/Zsasz		Compulsive need to kill others	有杀人的强迫性冲动
+Bios/Zsasz/INFO_01_NAME	Bios/Zsasz		MR. ZSASZ	萨斯先生
+Bios/Zsasz/STORY	Bios/Zsasz		A true sociopath, Zsasz grew up in a life of ease, but nonetheless became a serial killer. Indiscriminate in his prey, body count is the only thing that matters to Zsasz.\n\nHe carves a mark for each of his victims into his own body, and is saving a special spot for the Batman.\n\nSince being thrown into Arkham City, his whereabouts are unknown, though reports of rising body counts fit his modus operandi.	萨斯是个彻头彻尾的反社会者，从小生活优渥，却还是成了连环杀手。他对猎物从不挑剔，在他眼里，唯一重要的就是杀人的数目。\n\n每杀一个人，他就在自己身上刻下一道记号，还为蝙蝠侠留着一个特别的位置。\n\n自从被扔进阿卡姆之城，他便下落不明，不过有报告说死亡人数不断上升，与他的作案手法相符。
+GFxUI/Bios/Attributes	GFxUI/Bios		ATTRIBUTES	特征
+GFxUI/Bios/Base	GFxUI/Bios		Based In	所在地
+GFxUI/Bios/Bio	GFxUI/Bios		BIO	人物档案
+GFxUI/Bios/Eyes	GFxUI/Bios		Eye Color	瞳色
+GFxUI/Bios/First	GFxUI/Bios		First Appearance	首次登场
+GFxUI/Bios/Hair	GFxUI/Bios		Hair Color	发色
+GFxUI/Bios/Height	GFxUI/Bios		Height	身高
+GFxUI/Bios/Info	GFxUI/Bios		INFORMATION	信息
+GFxUI/Bios/NoData	GFxUI/Bios		Mission not started	任务未开始
+GFxUI/Bios/Occupation	GFxUI/Bios		Occupation	职业
+GFxUI/Bios/PageBios	GFxUI/Bios		CHARACTER BIOS	人物档案
+GFxUI/Bios/PageStories1	GFxUI/Bios		ARKHAM CITY STORIES	阿卡姆之城故事
+GFxUI/Bios/PageStories2	GFxUI/Bios		ARKHAM CITY STORIES	阿卡姆之城故事
+GFxUI/Bios/Play	GFxUI/Bios		Play	播放
+GFxUI/Bios/RealName	GFxUI/Bios		Real Name	真名
+GFxUI/Bios/Stop	GFxUI/Bios		Stop	停止
+GFxUI/Bios/TapeUnlockedFor	GFxUI/Bios		Interview Tape unlocked for	已解锁访谈录音带：
+GFxUI/Bios/Tapes	GFxUI/Bios		TAPES	录音带
+GFxUI/Bios/Unlocked	GFxUI/Bios		CHARACTER BIO UNLOCKED	人物档案已解锁
+GFxUI/Bios/View	GFxUI/Bios		View	查看
+GFxUI/Bios/ViewerUnlocked	GFxUI/Bios		CHARACTER TROPHY UNLOCKED	角色奖杯已解锁
+GFxUI/Bios/Weight	GFxUI/Bios		Weight	体重

@@ -1,0 +1,522 @@
+id	scene	speaker	en	zh
+FRONTEND/GadgetHelp/BA_Back	FRONTEND/GadgetHelp		Back	返回
+FRONTEND/GadgetHelp/BA_Proceed	FRONTEND/GadgetHelp		Proceed	继续
+FRONTEND/GadgetHelp/BA_ProceedJammed	FRONTEND/GadgetHelp		Exit	退出
+FRONTEND/GadgetHelp/BA_Unzoom	FRONTEND/GadgetHelp		Return	返回
+FRONTEND/GadgetHelp/EnterClocktower	FRONTEND/GadgetHelp		Enter Clock Tower	进入钟楼
+FRONTEND/GadgetHelp/EnterGrate	FRONTEND/GadgetHelp		Enter Grate	进入格栅
+FRONTEND/GadgetHelp/Enygma	FRONTEND/GadgetHelp		Select Answer	选择答案
+FRONTEND/GadgetHelp/ExitGrate	FRONTEND/GadgetHelp		Exit Grate	离开格栅
+FRONTEND/GadgetHelp/MDualHandgunsRhUse	FRONTEND/GadgetHelp		Fire Dual Handguns	双枪射击
+FRONTEND/GadgetHelp/MHackingGadgetAim	FRONTEND/GadgetHelp		Ready Remote Hacking Device	准备远程黑客装置
+FRONTEND/GadgetHelp/MHackingGadgetSelect	FRONTEND/GadgetHelp		Select Remote Hacking Device	选择远程黑客装置
+FRONTEND/GadgetHelp/MHackingGadgetUse	FRONTEND/GadgetHelp		Use Remote Hacking Device	使用远程黑客装置
+FRONTEND/GadgetHelp/MJackInBoxDLCUse	FRONTEND/GadgetHelp		Place Jack-in-the-Box	安放玩偶盒
+FRONTEND/GadgetHelp/MJackInBoxUse	FRONTEND/GadgetHelp		Drop Jack-in-the-Box	丢下玩偶盒
+FRONTEND/GadgetHelp/MLaughingGasHarley	FRONTEND/GadgetHelp		Laughing Gas	笑气
+FRONTEND/GadgetHelp/MLaughingGasHarleyAim	FRONTEND/GadgetHelp		Ready Laughing Gas	准备笑气
+FRONTEND/GadgetHelp/MLaughingGasHarleyDrop	FRONTEND/GadgetHelp		Drop Laughing Gas	丢下笑气
+FRONTEND/GadgetHelp/MLaughingGasHarleySelect	FRONTEND/GadgetHelp		Select Laughing Gas	选择笑气
+FRONTEND/GadgetHelp/MLaughingGasHarleyUse	FRONTEND/GadgetHelp		Throw Laughing Gas	投掷笑气
+FRONTEND/GadgetHelp/MSnareTrapHqUse	FRONTEND/GadgetHelp		Throw Snare Trap	投掷套索陷阱
+FRONTEND/GadgetHelp/MStickyConcussionGrenadeRhUse	FRONTEND/GadgetHelp		Throw Flash Bang	投掷闪光弹
+FRONTEND/GadgetHelp/Overload	FRONTEND/GadgetHelp		Fire Remote Electrical Charge	发射遥控电荷
+FRONTEND/GadgetHelp/Rbatarang	FRONTEND/GadgetHelp		Batarang	蝙蝠镖
+FRONTEND/GadgetHelp/RBatarang_ControllableBmReverse	FRONTEND/GadgetHelp		Lock On Reverse Batarang Target	锁定回旋蝙蝠镖目标
+FRONTEND/GadgetHelp/RBatarang_ControllableBmReverseFire	FRONTEND/GadgetHelp		Throw Reverse Batarang	投掷回旋蝙蝠镖
+FRONTEND/GadgetHelp/RBatarang_ControllableRbReverseFire	FRONTEND/GadgetHelp		Throw Reverse Shuriken	投掷回旋手里剑
+FRONTEND/GadgetHelp/RBatarangAim	FRONTEND/GadgetHelp		Aim Batarang	瞄准蝙蝠镖
+FRONTEND/GadgetHelp/RBatarangBmMultiToggle	FRONTEND/GadgetHelp		Multi Batarang	多重蝙蝠镖
+FRONTEND/GadgetHelp/RBatarangBmSingleToggle	FRONTEND/GadgetHelp		Single Batarang	单枚蝙蝠镖
+FRONTEND/GadgetHelp/RbatarangC	FRONTEND/GadgetHelp		Remote Control Batarang	遥控蝙蝠镖
+FRONTEND/GadgetHelp/RBatarangCAim	FRONTEND/GadgetHelp		Aim Batarang	瞄准蝙蝠镖
+FRONTEND/GadgetHelp/RbatarangCAutolevel	FRONTEND/GadgetHelp		Auto Level	自动水平
+FRONTEND/GadgetHelp/RbatarangCBoost	FRONTEND/GadgetHelp		Boost	加速
+FRONTEND/GadgetHelp/RbatarangCBrake	FRONTEND/GadgetHelp		Brake	减速
+FRONTEND/GadgetHelp/RBatarangCSelect	FRONTEND/GadgetHelp		Select Remote Control Batarang	选择遥控蝙蝠镖
+FRONTEND/GadgetHelp/RBatarangCUse	FRONTEND/GadgetHelp		Throw Batarang	投掷蝙蝠镖
+FRONTEND/GadgetHelp/RbatarangCUTurn	FRONTEND/GadgetHelp		U-Turn	掉头
+FRONTEND/GadgetHelp/RBatarangNoTarget	FRONTEND/GadgetHelp		Find Batarang Target	寻找蝙蝠镖目标
+FRONTEND/GadgetHelp/RBatarangNwUse	FRONTEND/GadgetHelp		Throw Wing-Ding	投掷夜翼镖
+FRONTEND/GadgetHelp/RBatarangQuick	FRONTEND/GadgetHelp		Quickfire Batarang	速射蝙蝠镖
+FRONTEND/GadgetHelp/RBatarangRbCUse	FRONTEND/GadgetHelp		Throw Remote Control Shuriken	投掷遥控手里剑
+FRONTEND/GadgetHelp/RBatarangRbUse	FRONTEND/GadgetHelp		Throw Shuriken	投掷手里剑
+FRONTEND/GadgetHelp/Rbatarangs	FRONTEND/GadgetHelp		Batarangs	蝙蝠镖
+FRONTEND/GadgetHelp/RBatarangsAim	FRONTEND/GadgetHelp		Aim Batarangs	瞄准蝙蝠镖
+FRONTEND/GadgetHelp/RBatarangSelect	FRONTEND/GadgetHelp		Select Batarang	选择蝙蝠镖
+FRONTEND/GadgetHelp/RbatarangSonic	FRONTEND/GadgetHelp		Sonic Batarang	音波蝙蝠镖
+FRONTEND/GadgetHelp/RBatarangSonicAim	FRONTEND/GadgetHelp		Aim Sonic Batarang	瞄准音波蝙蝠镖
+FRONTEND/GadgetHelp/RBatarangSonicSelect	FRONTEND/GadgetHelp		Select Sonic Batarang	选择音波蝙蝠镖
+FRONTEND/GadgetHelp/RBatarangSonicUse	FRONTEND/GadgetHelp		Throw Sonic Batarang	投掷音波蝙蝠镖
+FRONTEND/GadgetHelp/RBatarangsSelect	FRONTEND/GadgetHelp		Select Batarangs	选择蝙蝠镖
+FRONTEND/GadgetHelp/RBatarangsUse	FRONTEND/GadgetHelp		Throw Batarangs	投掷蝙蝠镖
+FRONTEND/GadgetHelp/RBatarangUse	FRONTEND/GadgetHelp		Throw Batarang	投掷蝙蝠镖
+FRONTEND/GadgetHelp/RBatDistract	FRONTEND/GadgetHelp		Sonic Batarang	音波蝙蝠镖
+FRONTEND/GadgetHelp/RBatmobileRemoteBmAim	FRONTEND/GadgetHelp		Equip Batmobile Remote	装备蝙蝠车遥控器
+FRONTEND/GadgetHelp/RBatmobileRemoteBmSelect	FRONTEND/GadgetHelp		Select Batmobile Remote	选择蝙蝠车遥控器
+FRONTEND/GadgetHelp/RBatmobileRemoteBmUse	FRONTEND/GadgetHelp		Remote Control Batmobile	遥控蝙蝠车
+FRONTEND/GadgetHelp/RCwBolasAim	FRONTEND/GadgetHelp		Aim Bolas	瞄准流星索
+FRONTEND/GadgetHelp/RCwBolasSelect	FRONTEND/GadgetHelp		Select Bolas	选择流星索
+FRONTEND/GadgetHelp/RCwBolasUse	FRONTEND/GadgetHelp		Throw Bolas	投掷流星索
+FRONTEND/GadgetHelp/RCwBullwhip	FRONTEND/GadgetHelp		Whip	长鞭
+FRONTEND/GadgetHelp/RCwBullwhipAim	FRONTEND/GadgetHelp		Aim Whip	瞄准长鞭
+FRONTEND/GadgetHelp/RCwBullwhipDisarm	FRONTEND/GadgetHelp		Disarm	缴械
+FRONTEND/GadgetHelp/RCwBullwhipGeneric	FRONTEND/GadgetHelp		Use Whip	使用长鞭
+FRONTEND/GadgetHelp/RCwBullwhipPickup	FRONTEND/GadgetHelp		Get Pickup	取得物品
+FRONTEND/GadgetHelp/RCwBullwhipSwitch	FRONTEND/GadgetHelp		Hit Switch	触发开关
+FRONTEND/GadgetHelp/RCwBullwhipUse	FRONTEND/GadgetHelp		Trip	绊倒
+FRONTEND/GadgetHelp/RCwCaltropsAim	FRONTEND/GadgetHelp		Aim Caltrops	瞄准地刺
+FRONTEND/GadgetHelp/RCwCaltropsSelect	FRONTEND/GadgetHelp		Select Caltrops	选择地刺
+FRONTEND/GadgetHelp/RCwCaltropsUse	FRONTEND/GadgetHelp		Throw Caltrops	投掷地刺
+FRONTEND/GadgetHelp/RDisruptorSniperBmAim	FRONTEND/GadgetHelp		Aim Disruptor	瞄准干扰器
+FRONTEND/GadgetHelp/RDisruptorSniperBmForgetTrackerTarget	FRONTEND/GadgetHelp		Cancel Disruptor Target	取消干扰器目标
+FRONTEND/GadgetHelp/RDisruptorSniperBmSabotage	FRONTEND/GadgetHelp		Fire Sabotage Ammo	发射破坏弹
+FRONTEND/GadgetHelp/RDisruptorSniperBmSelect	FRONTEND/GadgetHelp		Select Disruptor	选择干扰器
+FRONTEND/GadgetHelp/RDisruptorSniperBmTracker	FRONTEND/GadgetHelp		Fire Tracker Ammo	发射追踪弹
+FRONTEND/GadgetHelp/RDisruptorSniperBmUse	FRONTEND/GadgetHelp		Fire Disruptor Ammo	发射干扰弹
+FRONTEND/GadgetHelp/RDoubleLineLaunchBm	FRONTEND/GadgetHelp		Double Line Launcher	双重绳索发射器
+FRONTEND/GadgetHelp/RFreezeClusterGrenadeBm	FRONTEND/GadgetHelp		Freeze Cluster Grenade	冰冻集束弹
+FRONTEND/GadgetHelp/RFreezeClusterGrenadeBmAim	FRONTEND/GadgetHelp		Aim Freeze Cluster Grenade	瞄准冰冻集束弹
+FRONTEND/GadgetHelp/RFreezeClusterGrenadeBmQuick	FRONTEND/GadgetHelp		Quickfire Freeze Cluster Grenade	速射冰冻集束弹
+FRONTEND/GadgetHelp/RFreezeClusterGrenadeBmSecondary	FRONTEND/GadgetHelp		Throw Freeze Cluster Mine	投掷冰冻集束地雷
+FRONTEND/GadgetHelp/RFreezeClusterGrenadeBmSelect	FRONTEND/GadgetHelp		Select Freeze Cluster Grenade	选择冰冻集束弹
+FRONTEND/GadgetHelp/RFreezeClusterGrenadeBmUse	FRONTEND/GadgetHelp		Throw Freeze Cluster Grenade	投掷冰冻集束弹
+FRONTEND/GadgetHelp/RFreezeGunJammerBm	FRONTEND/GadgetHelp		Security Override	安全覆写
+FRONTEND/GadgetHelp/RFreezeGunJammerBmUse	FRONTEND/GadgetHelp		Activate Freeze Gun Override	启动急冻枪覆写
+FRONTEND/GadgetHelp/RFreezeSprayBm	FRONTEND/GadgetHelp		Freeze Blast	冰冻弹
+FRONTEND/GadgetHelp/RFreezeSprayBmAim	FRONTEND/GadgetHelp		Aim Freeze Blast	瞄准冰冻弹
+FRONTEND/GadgetHelp/RFreezeSprayBmQuick	FRONTEND/GadgetHelp		Quickfire Freeze Blast	速射冰冻弹
+FRONTEND/GadgetHelp/RFreezeSprayBmSecondary	FRONTEND/GadgetHelp		Throw Freeze Blast Mine	投掷冰冻地雷
+FRONTEND/GadgetHelp/RFreezeSprayBmSelect	FRONTEND/GadgetHelp		Select Freeze Blast	选择冰冻弹
+FRONTEND/GadgetHelp/RFreezeSprayBmUse	FRONTEND/GadgetHelp		Throw Freeze Blast	投掷冰冻弹
+FRONTEND/GadgetHelp/RGooSprayBm	FRONTEND/GadgetHelp		Explosive Gel	爆炸凝胶
+FRONTEND/GadgetHelp/RGooSprayBmAim	FRONTEND/GadgetHelp		Prepare Explosive Gel	准备爆炸凝胶
+FRONTEND/GadgetHelp/RGooSprayBmDetonate	FRONTEND/GadgetHelp		Detonate	引爆
+FRONTEND/GadgetHelp/RGooSprayBMQDetonate	FRONTEND/GadgetHelp		Quickfire Detonate	快速引爆
+FRONTEND/GadgetHelp/RGooSprayBmQuick	FRONTEND/GadgetHelp		Quickfire Explosive Gel	速射爆炸凝胶
+FRONTEND/GadgetHelp/RGooSprayBmSelect	FRONTEND/GadgetHelp		Select Explosive Gel	选择爆炸凝胶
+FRONTEND/GadgetHelp/RGooSprayBmUse	FRONTEND/GadgetHelp		Spray Explosive Gel	喷涂爆炸凝胶
+FRONTEND/GadgetHelp/RHarpoonGunBm	FRONTEND/GadgetHelp		Batclaw	蝙蝠爪
+FRONTEND/GadgetHelp/RHarpoonGunBmAim	FRONTEND/GadgetHelp		Aim Batclaw	瞄准蝙蝠爪
+FRONTEND/GadgetHelp/RHarpoonGunBmQuick	FRONTEND/GadgetHelp		Quickfire Batclaw	速射蝙蝠爪
+FRONTEND/GadgetHelp/RHarpoonGunBmSelect	FRONTEND/GadgetHelp		Select Batclaw	选择蝙蝠爪
+FRONTEND/GadgetHelp/RHarpoonGunBmUse	FRONTEND/GadgetHelp		Fire Batclaw	发射蝙蝠爪
+FRONTEND/GadgetHelp/RHarpoonGunLv2	FRONTEND/GadgetHelp		Ultra Batclaw	强力蝙蝠爪
+FRONTEND/GadgetHelp/RHarpoonGunNw	FRONTEND/GadgetHelp		Batclaw	蝙蝠爪
+FRONTEND/GadgetHelp/RHarpoonGunNwAim	FRONTEND/GadgetHelp		Aim Batclaw	瞄准蝙蝠爪
+FRONTEND/GadgetHelp/RHarpoonGunNwUse	FRONTEND/GadgetHelp		Fire Batclaw	发射蝙蝠爪
+FRONTEND/GadgetHelp/RHarpoonGunQuick	FRONTEND/GadgetHelp		Quickfire Batclaw	速射蝙蝠爪
+FRONTEND/GadgetHelp/RiddlerREC	FRONTEND/GadgetHelp		Activate Electric Charge	激活电荷
+FRONTEND/GadgetHelp/Rinvestigate	FRONTEND/GadgetHelp		{LabelTap} Detective Mode	{LabelTap} 侦探模式
+FRONTEND/GadgetHelp/RJammerGadgetBm	FRONTEND/GadgetHelp		Jammer Gadget	干扰装置
+FRONTEND/GadgetHelp/RJammerGadgetBmDetonateMine	FRONTEND/GadgetHelp		Detonate Mine	引爆地雷
+FRONTEND/GadgetHelp/RJammerGadgetBmDisableWeapon	FRONTEND/GadgetHelp		Disable Weapon	使武器失效
+FRONTEND/GadgetHelp/RJammerGadgetBmDisarmMine	FRONTEND/GadgetHelp		Disarm Mine	拆除地雷
+FRONTEND/GadgetHelp/RJokerGun	FRONTEND/GadgetHelp		Gun	手枪
+FRONTEND/GadgetHelp/RJokerGunUse	FRONTEND/GadgetHelp		Fire Gun	手枪射击
+FRONTEND/GadgetHelp/RLineLauncherBm	FRONTEND/GadgetHelp		Line Launcher	绳索发射器
+FRONTEND/GadgetHelp/RLineLauncherBmAim	FRONTEND/GadgetHelp		Aim Line Launcher	瞄准绳索发射器
+FRONTEND/GadgetHelp/RLineLauncherBmSelect	FRONTEND/GadgetHelp		Select Line Launcher	选择绳索发射器
+FRONTEND/GadgetHelp/RLineLauncherBmUse	FRONTEND/GadgetHelp		Fire Line Launcher	发射绳索发射器
+FRONTEND/GadgetHelp/RLineLauncherDropVillain	FRONTEND/GadgetHelp		Drop Villain	丢下罪犯
+FRONTEND/GadgetHelp/RLineLauncherGrab	FRONTEND/GadgetHelp		Grab & Takedown	抓住并击倒
+FRONTEND/GadgetHelp/RLineLauncherNw	FRONTEND/GadgetHelp		Line Launcher	绳索发射器
+FRONTEND/GadgetHelp/RLineLauncherNwAim	FRONTEND/GadgetHelp		Aim Line Launcher	瞄准绳索发射器
+FRONTEND/GadgetHelp/RLineLauncherNwUse	FRONTEND/GadgetHelp		Fire Line Launcher	发射绳索发射器
+FRONTEND/GadgetHelp/RLineLauncherRescue	FRONTEND/GadgetHelp		Rescue Hostage	营救人质
+FRONTEND/GadgetHelp/RLineLauncherTightRope	FRONTEND/GadgetHelp		Wire Walk	走钢索
+FRONTEND/GadgetHelp/RMagneticBlastBeginAdjustValues	FRONTEND/GadgetHelp		Activate the Electrical Field	启动电场
+FRONTEND/GadgetHelp/RMagneticBlastBm	FRONTEND/GadgetHelp		Remote Electrical Charge	遥控电荷枪
+FRONTEND/GadgetHelp/RMagneticBlastBmAim	FRONTEND/GadgetHelp		Aim Remote Electrical Charge	瞄准遥控电荷枪
+FRONTEND/GadgetHelp/RMagneticBlastBmAttract	FRONTEND/GadgetHelp		Attract Charge	吸引电荷
+FRONTEND/GadgetHelp/RMagneticBlastBmCloseDoor	FRONTEND/GadgetHelp		Lower Shutter	放下卷帘门
+FRONTEND/GadgetHelp/RMagneticBlastBmConfirm	FRONTEND/GadgetHelp		Confirm	确认
+FRONTEND/GadgetHelp/RMagneticBlastBmFuseBox	FRONTEND/GadgetHelp		Overload Fuse Box	使保险丝盒过载
+FRONTEND/GadgetHelp/RMagneticBlastBmLowerLift	FRONTEND/GadgetHelp		Lower Elevator	降下电梯
+FRONTEND/GadgetHelp/RMagneticBlastBmOpenDoor	FRONTEND/GadgetHelp		Raise Shutter	升起卷帘门
+FRONTEND/GadgetHelp/RMagneticBlastBmQuick	FRONTEND/GadgetHelp		Quickfire Electrical Charge	速射遥控电荷
+FRONTEND/GadgetHelp/RMagneticBlastBmRaiseLift	FRONTEND/GadgetHelp		Raise Elevator	升起电梯
+FRONTEND/GadgetHelp/RMagneticBlastBmRepulse	FRONTEND/GadgetHelp		Repulse Charge	排斥电荷
+FRONTEND/GadgetHelp/RMagneticBlastBmRotateLeft	FRONTEND/GadgetHelp		Rotate Left	向左旋转
+FRONTEND/GadgetHelp/RMagneticBlastBmRotateRight	FRONTEND/GadgetHelp		Rotate Right	向右旋转
+FRONTEND/GadgetHelp/RMagneticBlastBmSelect	FRONTEND/GadgetHelp		Select Remote Electrical Charge	选择遥控电荷枪
+FRONTEND/GadgetHelp/RMagneticBlastBmShockEnemy	FRONTEND/GadgetHelp		Shock Enemy	电击敌人
+FRONTEND/GadgetHelp/RMagneticBlastBmTurnOffGenerator	FRONTEND/GadgetHelp		Turn Off	关闭
+FRONTEND/GadgetHelp/RMagneticBlastBmTurnOnGenerator	FRONTEND/GadgetHelp		Power Up	通电
+FRONTEND/GadgetHelp/RMagneticBlastBmUse	FRONTEND/GadgetHelp		Fire Remote Electrical Charge	发射遥控电荷
+FRONTEND/GadgetHelp/RNightwingSticks	FRONTEND/GadgetHelp		Electrical Blast	电流冲击
+FRONTEND/GadgetHelp/RNightwingSticksAim	FRONTEND/GadgetHelp		Ready Electrical Blast	准备电流冲击
+FRONTEND/GadgetHelp/RNightwingSticksBounceThrow	FRONTEND/GadgetHelp		Escrima Stick	短棍
+FRONTEND/GadgetHelp/RNightwingSticksBounceThrowAim	FRONTEND/GadgetHelp		Aim Escrima Stick	瞄准短棍
+FRONTEND/GadgetHelp/RNightwingSticksBounceThrowDLC	FRONTEND/GadgetHelp		Escrima Stick	短棍
+FRONTEND/GadgetHelp/RNightwingSticksBounceThrowDLCAim	FRONTEND/GadgetHelp		Aim Escrima Stick	瞄准短棍
+FRONTEND/GadgetHelp/RNightwingSticksBounceThrowDLCUse	FRONTEND/GadgetHelp		Ricochet Throw	弹射投掷
+FRONTEND/GadgetHelp/RNightwingSticksBounceThrowUse	FRONTEND/GadgetHelp		Ricochet Throw	弹射投掷
+FRONTEND/GadgetHelp/RNightwingSticksUse	FRONTEND/GadgetHelp		Trigger Electrical Blast	触发电流冲击
+FRONTEND/GadgetHelp/RNightwingWristDartAim	FRONTEND/GadgetHelp		Aim Wrist Dart	瞄准腕镖
+FRONTEND/GadgetHelp/RNightwingWristDartUse	FRONTEND/GadgetHelp		Fire Wrist Dart	发射腕镖
+FRONTEND/GadgetHelp/ROmnitronBm	FRONTEND/GadgetHelp		Remote Hacking Device	远程黑客装置
+FRONTEND/GadgetHelp/ROmnitronBmAim	FRONTEND/GadgetHelp		Aim Remote Hacking Device	瞄准远程黑客装置
+FRONTEND/GadgetHelp/ROmnitronBmSelect	FRONTEND/GadgetHelp		Select Remote Hacking Device	选择远程黑客装置
+FRONTEND/GadgetHelp/ROmnitronBmUse	FRONTEND/GadgetHelp		Hack Device	入侵装置
+FRONTEND/GadgetHelp/RResonatorTunerBmHack	FRONTEND/GadgetHelp		Hack Device	入侵装置
+FRONTEND/GadgetHelp/RRHDBmAim	FRONTEND/GadgetHelp		Aim Remote Hacking Device	瞄准远程黑客装置
+FRONTEND/GadgetHelp/RRHDBmDownloadCodes	FRONTEND/GadgetHelp		Download Codes	下载密码
+FRONTEND/GadgetHelp/RRHDBmSelect	FRONTEND/GadgetHelp		Select Remote Hacking Device	选择远程黑客装置
+FRONTEND/GadgetHelp/RRHDBmUse	FRONTEND/GadgetHelp		Use Remote Hacking Device	使用远程黑客装置
+FRONTEND/GadgetHelp/RRobinBatClawUse	FRONTEND/GadgetHelp		Zip Kick	飞索踢
+FRONTEND/GadgetHelp/RRobinBlowDart	FRONTEND/GadgetHelp		Wrist Dart	腕镖
+FRONTEND/GadgetHelp/RRobinBlowDartAim	FRONTEND/GadgetHelp		Aim Wrist Dart	瞄准腕镖
+FRONTEND/GadgetHelp/RRobinBlowDartUse	FRONTEND/GadgetHelp		Fire Dart	发射腕镖
+FRONTEND/GadgetHelp/RRobinBulletShield	FRONTEND/GadgetHelp		Keep shield raised to deflect bullets	持续举盾，弹开子弹
+FRONTEND/GadgetHelp/RRobinStaffShieldAim	FRONTEND/GadgetHelp		Raise Bullet Shield	举起防弹盾
+FRONTEND/GadgetHelp/RRobinStaffShieldBash	FRONTEND/GadgetHelp		Shield Bash	盾牌猛击
+FRONTEND/GadgetHelp/RRobinStaffShieldSelect	FRONTEND/GadgetHelp		Select Bullet Shield	选择防弹盾
+FRONTEND/GadgetHelp/RRobinStickyBombAim	FRONTEND/GadgetHelp		Ready Snap-Flash	准备闪光贴片
+FRONTEND/GadgetHelp/RRobinStickyBombDetonate	FRONTEND/GadgetHelp		Detonate Snap-Flash	引爆闪光贴片
+FRONTEND/GadgetHelp/RRobinStickyBombSelect	FRONTEND/GadgetHelp		Select Snap-Flash	选择闪光贴片
+FRONTEND/GadgetHelp/RRobinStickyBombUse	FRONTEND/GadgetHelp		Place Snap-Flash	安放闪光贴片
+FRONTEND/GadgetHelp/RSmokeBombBm	FRONTEND/GadgetHelp		Smoke Pellet	烟雾弹
+FRONTEND/GadgetHelp/RSmokeBombBmAim	FRONTEND/GadgetHelp		Ready Smoke Pellet	准备烟雾弹
+FRONTEND/GadgetHelp/RSmokeBombBmDrop	FRONTEND/GadgetHelp		Drop Smoke Pellet	丢下烟雾弹
+FRONTEND/GadgetHelp/RSmokeBombBmSelect	FRONTEND/GadgetHelp		Select Smoke Pellet	选择烟雾弹
+FRONTEND/GadgetHelp/RSmokeBombBmUse	FRONTEND/GadgetHelp		Throw Smoke Pellet	投掷烟雾弹
+FRONTEND/GadgetHelp/RSmokeBombEscape	FRONTEND/GadgetHelp		(x2) Smoke Pellet Escape	(x2) 烟雾弹脱身
+FRONTEND/GadgetHelp/RSwordRasUse	FRONTEND/GadgetHelp		Throw Sword	投掷剑
+FRONTEND/GadgetHelp/RVoiceSynthesiserBm	FRONTEND/GadgetHelp		Voice Synthesizer	语音合成器
+FRONTEND/GadgetHelp/RVoiceSynthesiserBmAim	FRONTEND/GadgetHelp		Ready Voice Synthesizer	准备语音合成器
+FRONTEND/GadgetHelp/RVoiceSynthesiserBmDeselectAllRobots	FRONTEND/GadgetHelp		Deselect All Robots	取消选择所有机器人
+FRONTEND/GadgetHelp/RVoiceSynthesiserBmDeselectRobot	FRONTEND/GadgetHelp		Deselect Robot	取消选择机器人
+FRONTEND/GadgetHelp/RVoiceSynthesiserBmDeselectThug	FRONTEND/GadgetHelp		Deselect Thug	取消选择混混
+FRONTEND/GadgetHelp/RVoiceSynthesiserBmOpenVoiceLock	FRONTEND/GadgetHelp		Activate Voice Lock	激活语音锁
+FRONTEND/GadgetHelp/RVoiceSynthesiserBmSelect	FRONTEND/GadgetHelp		Select Voice Synthesizer	选择语音合成器
+FRONTEND/GadgetHelp/RVoiceSynthesiserBmSelectRobot	FRONTEND/GadgetHelp		Select Robot	选择机器人
+FRONTEND/GadgetHelp/RVoiceSynthesiserBmSelectThug	FRONTEND/GadgetHelp		Select Thug	选择混混
+FRONTEND/GadgetHelp/RVoiceSynthesiserBmSendRobot	FRONTEND/GadgetHelp		Send Robot	派遣机器人
+FRONTEND/GadgetHelp/RVoiceSynthesiserBmSendThug	FRONTEND/GadgetHelp		Send Thug	派遣混混
+FRONTEND/GadgetHelp/RVoiceSynthesiserBmTargetThug	FRONTEND/GadgetHelp		Select Enemy	选择敌人
+FRONTEND/GadgetHelp/RVoiceSynthesiserBmUse	FRONTEND/GadgetHelp		Use Voice Synthesizer	使用语音合成器
+FRONTEND/GadgetHelp/SonicBatarangDisabled	FRONTEND/GadgetHelp		Sonic Batarangs cannot be used again in a location once a Sonic Shock Batarang has been detonated.	音波电击蝙蝠镖一旦在某处引爆，就不能在该处再次使用音波蝙蝠镖。
+FRONTEND/GadgetHelp/SonicBatarangExplanation	FRONTEND/GadgetHelp		The Sonic Batarang will disrupt nearby heartbeat monitors and attract nearby enemies.	音波蝙蝠镖会扰乱附近的心率监测器，并吸引附近的敌人。
+FRONTEND/GadgetHelp/VoiceSynthesiserBmOrderThug	FRONTEND/GadgetHelp		Order Enemy	命令敌人
+GFxUI/Disruptor/AmmoDisrupt	GFxUI/Disruptor		DISRUPTOR AMMO	干扰弹
+GFxUI/Disruptor/AmmoSabotage	GFxUI/Disruptor		SABOTAGE AMMO	破坏弹
+GFxUI/Disruptor/AmmoTrack	GFxUI/Disruptor		TRACKER AMMO	追踪弹
+GFxUI/Disruptor/Cache	GFxUI/Disruptor		WEAPONS CRATE	武器箱
+GFxUI/Disruptor/CacheDescA	GFxUI/Disruptor		Electric charge will incapacitate target if access is attempted.	目标试图打开时，会被电击失去行动能力。
+GFxUI/Disruptor/CacheDescX	GFxUI/Disruptor		Crate sabotaged: Target will be incapacitated if access is attempted.	箱子已被破坏：目标试图打开时会失去行动能力。
+GFxUI/Disruptor/CheckpointMine	GFxUI/Disruptor		SHOCK MINE	电击地雷
+GFxUI/Disruptor/CheckpointMineDescA	GFxUI/Disruptor		Mine will detonate when enemy vehicles pass in close proximity.	敌方车辆近距离经过时，地雷会引爆。
+GFxUI/Disruptor/CheckpointMineDescX	GFxUI/Disruptor		Mine sabotaged: Will detonate when enemy vehicles pass in close proximity.	地雷已被破坏：敌方车辆近距离经过时会引爆。
+GFxUI/Disruptor/DecModeDec	GFxUI/Disruptor		DETECTIVE MODE SCANNER	侦探模式扫描仪
+GFxUI/Disruptor/DecModeDecDescA	GFxUI/Disruptor		Detective Mode Scanner will self-destruct if it locks onto Batman’s signal.	侦探模式扫描仪一旦锁定蝙蝠侠的信号，就会自毁。
+GFxUI/Disruptor/DecModeDecDescX	GFxUI/Disruptor		Scanner sabotaged: Will self-destruct if it locks onto Batman’s signal.	扫描仪已被破坏：一旦锁定蝙蝠侠的信号就会自毁。
+GFxUI/Disruptor/DecModeJam	GFxUI/Disruptor		DETECTIVE MODE JAMMER	侦探模式干扰器
+GFxUI/Disruptor/DecModeJamDescA	GFxUI/Disruptor		Overload jammer to stun nearby targets and permanently disable device.	使干扰器过载，震晕附近目标，并令装置永久失效。
+GFxUI/Disruptor/DecModeJamDescX	GFxUI/Disruptor		Device sabotaged: Permanantly disabled.	装置已被破坏：永久失效。
+GFxUI/Disruptor/Drone	GFxUI/Disruptor		UNMANNED DRONE UNIT	无人机
+GFxUI/Disruptor/DroneController	GFxUI/Disruptor		DRONE CONTROL MECHANISM	无人机控制装置
+GFxUI/Disruptor/DroneControllerDescA	GFxUI/Disruptor		Device will short-circuit, incapacitating controller and destroying drone if it detects an intruder.	一旦检测到入侵者，装置就会短路，使操控者失去行动能力，并摧毁无人机。
+GFxUI/Disruptor/DroneControllerDescX	GFxUI/Disruptor		Device sabotaged: Will incapacitate user and destroy drone if it detects an intruder.	装置已被破坏：一旦检测到入侵者，就会使使用者失去行动能力，并摧毁无人机。
+GFxUI/Disruptor/DroneDescA	GFxUI/Disruptor		Drone will self-destruct when it next attempts to fire.	无人机下次试图开火时会自毁。
+GFxUI/Disruptor/DroneDescX	GFxUI/Disruptor		Drone sabotaged: Unit will self-destruct when it next attempts to fire.	无人机已被破坏：下次试图开火时会自毁。
+GFxUI/Disruptor/Invisible	GFxUI/Disruptor		OPTIC DEFLECTION ARMOR	光学偏折装甲
+GFxUI/Disruptor/InvisibleDescA	GFxUI/Disruptor		Render target visible in all vision modes.	使目标在所有视觉模式下都可见。
+GFxUI/Disruptor/InvisibleDescX	GFxUI/Disruptor		Camouflage disabled: Target visible in all vision modes.	伪装已失效：目标在所有视觉模式下都可见。
+GFxUI/Disruptor/Medic	GFxUI/Disruptor		RESUSCITATION PACK	急救包
+GFxUI/Disruptor/MedicDescA	GFxUI/Disruptor		Medic will be incapacitated if attempting a resuscitation.	医疗兵试图施救时会失去行动能力。
+GFxUI/Disruptor/MedicDescX	GFxUI/Disruptor		Pack sabotaged: Medic will be incapacitated if attempting a resuscitation.	急救包已被破坏：医疗兵试图施救时会失去行动能力。
+GFxUI/Disruptor/Mine	GFxUI/Disruptor		PORTABLE MINE	便携地雷
+GFxUI/Disruptor/MineDescA	GFxUI/Disruptor		Mine will detonate immediately when deployed, incapacitating target.	地雷一经部署就会立即引爆，使目标失去行动能力。
+GFxUI/Disruptor/MineDescX	GFxUI/Disruptor		Mine sabotaged: Will detonate immediately when deployed, incapacitating target.	地雷已被破坏：一经部署就会立即引爆，使目标失去行动能力。
+GFxUI/Disruptor/NeedsUpgrade	GFxUI/Disruptor		REQUIRES UPGRADE	需要升级
+GFxUI/Disruptor/PlacedMine	GFxUI/Disruptor		SHOCK MINE	电击地雷
+GFxUI/Disruptor/PlacedMineDescA	GFxUI/Disruptor		Instantly detonate mine, incapacitating nearby targets.	立即引爆地雷，使附近目标失去行动能力。
+GFxUI/Disruptor/Sentry	GFxUI/Disruptor		UNDEPLOYED SENTRY GUN	未部署的哨戒炮
+GFxUI/Disruptor/SentryDescA	GFxUI/Disruptor		Will self-destruct and incapacitate target when deployed.	部署时会自毁，并使目标失去行动能力。
+GFxUI/Disruptor/SentryDescX	GFxUI/Disruptor		Sentry gun sabotaged: Will incapacitate target and self-destruct when deployed.	哨戒炮已被破坏：部署时会使目标失去行动能力，并自毁。
+GFxUI/Disruptor/Tank	GFxUI/Disruptor		UNMANNED DRONE UNIT	无人机
+GFxUI/Disruptor/TankDescA	GFxUI/Disruptor		Drone will self-destruct when it next attempts to fire.	无人机下次试图开火时会自毁。
+GFxUI/Disruptor/TankDescX	GFxUI/Disruptor		Drone sabotaged: Drone will self-destruct when it next attempts to fire.	无人机已被破坏：下次试图开火时会自毁。
+GFxUI/Disruptor/Taser	GFxUI/Disruptor		STUN STICK	电击棒
+GFxUI/Disruptor/TaserDescA	GFxUI/Disruptor		Stun Stick will backfire and incapacitate enemy if they attempt to use this on Batman.	敌人试图用电击棒攻击蝙蝠侠时，会反遭电击，失去行动能力。
+GFxUI/Disruptor/TaserDescX	GFxUI/Disruptor		Stun Stick sabotaged: Will incapacitate enemy if they attempt to use this on Batman.	电击棒已被破坏：敌人试图用它攻击蝙蝠侠时会失去行动能力。
+GFxUI/Disruptor/VantageMine	GFxUI/Disruptor		PROXIMITY MINE	感应地雷
+GFxUI/Disruptor/VantageMineDescA	GFxUI/Disruptor		Disable militia explosive device.	使民兵的爆炸装置失效。
+GFxUI/Disruptor/Vehicle	GFxUI/Disruptor		VEHICLE	车辆
+GFxUI/Disruptor/VehicleDescA	GFxUI/Disruptor		Tracker ammo allows vehicles to be surveilled throughout Gotham.	追踪弹可以在整个哥谭监视车辆的行踪。
+GFxUI/Disruptor/VehicleDescB	GFxUI/Disruptor		Tracking device attached to vehicle.	追踪装置已附着在车辆上。
+GFxUI/Disruptor/Weapon	GFxUI/Disruptor		BALLISTIC WEAPONRY	枪械
+GFxUI/Disruptor/WeaponDescA	GFxUI/Disruptor		Permanently disable firing mechanism to render weapon useless.	使击发装置永久失效，让武器报废。
+GFxUI/Disruptor/WeaponDescB	GFxUI/Disruptor		Block firing mechanism to incapacitate user when fired.	堵塞击发装置，使用者开火时会失去行动能力。
+GFxUI/Disruptor/WeaponDescX	GFxUI/Disruptor		Firing mechanism blocked: User will be incapacitated if they attempt to fire.	击发装置已堵塞：使用者试图开火时会失去行动能力。
+GFxUI/Disruptor/WeaponHeavy	GFxUI/Disruptor		HIGH POWERED WEAPONRY	大威力武器
+GFxUI/Disruptor/WeaponHeavyDescA	GFxUI/Disruptor		Temporarily disable firing mechanism.	使击发装置暂时失效。
+GFxUI/Disruptor/WeaponHeavyDescX	GFxUI/Disruptor		Mechanism jammed: Weapon rendered inactive for a short time when fired.	装置已卡住：开火时，武器会短时间失效。
+GFxUI/Gadgets/Bolas_Desc_1	GFxUI/Gadgets		A projectile weapon used to knock down enemies. In combat use the Quickfire controls to unleash 3 rapid fire Bolas at a time without losing your combo.	用来打倒敌人的投掷武器。战斗中使用速射操作，可以一次快速掷出3副流星索，而且不会中断连击。
+GFxUI/Gadgets/Bolas_Title_1	GFxUI/Gadgets		Bolas	流星索
+GFxUI/Gadgets/Caltrops_Desc_1	GFxUI/Gadgets		An anti-personnel device used to leave traps for unsuspecting enemies. Anyone walking over the Caltrops will be tripped up and fall to the ground.	反人员装置，用来给毫无防备的敌人布下陷阱。走过地刺的人都会被绊倒在地。
+GFxUI/Gadgets/Caltrops_Title_1	GFxUI/Gadgets		Caltrops	地刺
+GFxUI/Gadgets/ContinuePrompt	GFxUI/Gadgets		Continue	继续
+GFxUI/Gadgets/ControlBatarang_Desc_1	GFxUI/Gadgets		Batarang that can be steered in flight.	飞行途中可以操控方向的蝙蝠镖。
+GFxUI/Gadgets/ControlBatarang_Title_1	GFxUI/Gadgets		Remote Control Batarang	遥控蝙蝠镖
+GFxUI/Gadgets/Disruptor_Desc_1	GFxUI/Gadgets		Multipurpose long-range Disruptor. Can be used to tag and track enemy vehicles, and remotely manipulate and sabotage a variety of enemy weapons and equipment.	多用途远程干扰器。可以标记并追踪敌方车辆，还能远程操控和破坏敌人的多种武器和装备。
+GFxUI/Gadgets/Disruptor_Title_1	GFxUI/Gadgets		Disruptor	干扰器
+GFxUI/Gadgets/Disruptor_Upgrade_Desc_1	GFxUI/Gadgets		Temporarily disables target tracking sensors on individual enemy drone units.	使单架敌方无人机的目标追踪传感器暂时失效。
+GFxUI/Gadgets/Disruptor_Upgrade_Title_1	GFxUI/Gadgets		Disruptor Upgrade	干扰器升级
+GFxUI/Gadgets/DoubleLineLauncher_Desc_1	GFxUI/Gadgets		Allows rapid movement between two horizontal points. Can be redeployed while riding to change direction without touching the ground.	可以在两个水平点之间快速移动。滑行途中可以再次发射，不落地就改变方向。
+GFxUI/Gadgets/DoubleLineLauncher_Title_1	GFxUI/Gadgets		Line Launcher	绳索发射器
+GFxUI/Gadgets/FreezeBlast_Desc_1	GFxUI/Gadgets		High-powered sub-zero temperature projectile which detonates on impact. Used to solidify water or temporarily incapacitate assailants.	强力的超低温投射物，撞击时引爆。可以冻结水面，或使袭击者暂时失去行动能力。
+GFxUI/Gadgets/FreezeBlast_Title_1	GFxUI/Gadgets		Freeze Blast	冰冻弹
+GFxUI/Gadgets/FreezeClusterGrenade	GFxUI/Gadgets		Freeze Cluster Grenade	冰冻集束弹
+GFxUI/Gadgets/FreezeClusterGrenade1	GFxUI/Gadgets		Creates a large freeze blast explosion capable of freezing multiple enemies to the ground at once. Trapped enemies are free to move their torsos and can still attack.	制造大范围的冰冻爆炸，能一次把多名敌人冻在地上。被困住的敌人上身仍能活动，也仍能攻击。
+GFxUI/Gadgets/GrappleBoost_Desc_1	GFxUI/Gadgets		Boosts the speed of the grapple, launching you high into the air above the target point, allowing movement across the entire city without touching the ground.	提升抓钩的速度，把你高高弹射到目标点上空，不用落地就能穿越整座城市。
+GFxUI/Gadgets/GrappleBoost_Title_1	GFxUI/Gadgets		Prototype Grapnel Boost	抓钩加速原型
+GFxUI/Gadgets/HeavyCannon_Desc_1	GFxUI/Gadgets		Fires high-powered kinetic energy penetrator shells. The ammunition’s heavy tungsten core defeats armor and destroys the target with a thermo-charged pressure wave.	发射强力动能穿甲弹。沉重的钨芯击穿装甲，并以热压冲击波摧毁目标。
+GFxUI/Gadgets/HeavyCannon_Title_1	GFxUI/Gadgets		60mm Cannon	60毫米火炮
+GFxUI/Gadgets/JammerMineDetonation	GFxUI/Gadgets		Disruptor: Mine Detonator	干扰器：地雷引爆器
+GFxUI/Gadgets/JammerMineDetonation1	GFxUI/Gadgets		Remotely detonates mines to knock down nearby enemies or to access areas and locate Riddler trophies. The Disruptor device can only be used 2 times before a recharge period is required.	远程引爆地雷，打倒附近的敌人，或进入新区域、寻找谜语人奖杯。干扰器只能使用2次，之后需要充能。
+GFxUI/Gadgets/LineLaunch_Title	GFxUI/Gadgets		Line Launch	绳索发射
+GFxUI/Gadgets/Magnetic_Field_Amplifier1	GFxUI/Gadgets		Deploys a high current charge to power generators and electromagnets. Can be fired at enemies to administer a localized non-lethal electric shock.	发射高强度电流的电荷，为发电机和电磁铁供电。也可以射向敌人，施加局部的非致命电击。
+GFxUI/Gadgets/Magnetic_Field_Amplifier1_Title	GFxUI/Gadgets		Remote Electrical Charge	遥控电荷枪
+GFxUI/Gadgets/OmnitronIllegalBroadcast	GFxUI/Gadgets		Illegal Broadcast - Signal Quarantined	非法广播 - 信号已隔离
+GFxUI/Gadgets/RemoteHackingDeviceLetters	GFxUI/Gadgets		ABCDEFGHIJKLMNOPQRSTUVWXYZ	ABCDEFGHIJKLMNOPQRSTUVWXYZ
+GFxUI/Gadgets/Resonator_Stats_1	GFxUI/Gadgets		Hacks into computer terminals to override municipal security protocols.	入侵电脑终端，绕过市政安保协议。
+GFxUI/Gadgets/ReverseBatarang	GFxUI/Gadgets		Reverse Batarang	回旋蝙蝠镖
+GFxUI/Gadgets/ReverseBatarang1	GFxUI/Gadgets		Pre-programmed Remote Batarang that loops back on itself to hit an enemy from behind, leaving them dazed and confused.	预设程序的遥控蝙蝠镖，会绕回来从背后击中敌人，让他们晕头转向。
+GFxUI/Gadgets/Statistics	GFxUI/Gadgets		STATISTICS:	统计数据：
+GFxUI/GadgetSelect/Confirm	GFxUI/GadgetSelect		Equip Gadget	装备
+GFxUI/GadgetSelect/GadgetMoves	GFxUI/GadgetSelect		GADGET FEATURES	装备功能
+GFxUI/GadgetSelect/MDualHandgunsRh	GFxUI/GadgetSelect		DUAL HANDGUNS	双枪
+GFxUI/GadgetSelect/MGooSprayBg	GFxUI/GadgetSelect		EXPLOSIVE GEL	爆炸凝胶
+GFxUI/GadgetSelect/MGooSprayBgDescription	GFxUI/GadgetSelect		A quasi-solid explosive used to temporarily incapacitate enemy targets, or explode through structural weaknesses.	半固态炸药，可以使敌人暂时失去行动能力，或炸开结构脆弱处。
+GFxUI/GadgetSelect/MHackingGadget	GFxUI/GadgetSelect		REMOTE HACKING DEVICE	远程黑客装置
+GFxUI/GadgetSelect/MHackingGadgetDescription	GFxUI/GadgetSelect		Can be used to gain access to various control modules, or break security systems to disrupt and distract enemies.	可以控制各种控制模块，或破解安保系统，扰乱并引开敌人。
+GFxUI/GadgetSelect/MJackInBox	GFxUI/GadgetSelect		JACK-IN-THE-BOX	玩偶盒
+GFxUI/GadgetSelect/MLaughingGasHarley	GFxUI/GadgetSelect		LAUGHING GAS	笑气
+GFxUI/GadgetSelect/MSnareTrapHq	GFxUI/GadgetSelect		SNARE TRAP	套索陷阱
+GFxUI/GadgetSelect/MStickyConcussionGrenadeRh	GFxUI/GadgetSelect		FLASH BANG GRENADE	闪光弹
+GFxUI/GadgetSelect/PromptMGooSprayBg1	GFxUI/GadgetSelect		{?QuickGel} Quickfire	{?QuickGel} 速射
+GFxUI/GadgetSelect/PromptMGooSprayBg2	GFxUI/GadgetSelect		{?UseGadgetShort} Spray	{?UseGadgetShort} 喷涂
+GFxUI/GadgetSelect/PromptMGooSprayBg3	GFxUI/GadgetSelect		{?DetonateCharge} Detonate	{?DetonateCharge} 引爆
+GFxUI/GadgetSelect/PromptMHackingGadget1	GFxUI/GadgetSelect		{?AimGadget_m} Enable Hacking Mode	{?AimGadget_m} 启动入侵模式
+GFxUI/GadgetSelect/PromptMHackingGadget2	GFxUI/GadgetSelect		{?UseGadget} Hack Object	{?UseGadget} 入侵物体
+GFxUI/GadgetSelect/PromptMHackingGadget3	GFxUI/GadgetSelect		{?UseGrapple} Change Subroutine	{?UseGrapple} 切换子程序
+GFxUI/GadgetSelect/PromptRBatarang_Controllable1	GFxUI/GadgetSelect		{?UseGadgetShort} Throw	{?UseGadgetShort} 投掷
+GFxUI/GadgetSelect/PromptRBatarang_Controllable2	GFxUI/GadgetSelect		{?UseGadget} Boost	{?UseGadget} 加速
+GFxUI/GadgetSelect/PromptRBatarang_Controllable3	GFxUI/GadgetSelect		{?ReadyGadgetButton} Brake	{?ReadyGadgetButton} 减速
+GFxUI/GadgetSelect/PromptRBatarang_Controllable4	GFxUI/GadgetSelect		{?SecondaryFire} Auto Level	{?SecondaryFire} 自动水平
+GFxUI/GadgetSelect/PromptRBatarang_Controllable5	GFxUI/GadgetSelect		{?UseGadgetShort} U-Turn	{?UseGadgetShort} 掉头
+GFxUI/GadgetSelect/PromptRBatarangBm1	GFxUI/GadgetSelect		{?UseGadgetShort} Throw	{?UseGadgetShort} 投掷
+GFxUI/GadgetSelect/PromptRBatarangBm2	GFxUI/GadgetSelect		{?QuickBatarang_m} Quickfire	{?QuickBatarang_m} 速射
+GFxUI/GadgetSelect/PromptRBatarangRb1	GFxUI/GadgetSelect		{?UseGadgetShort} Throw	{?UseGadgetShort} 投掷
+GFxUI/GadgetSelect/PromptRBatarangRb2	GFxUI/GadgetSelect		{?QuickBatarang_m} Quickfire	{?QuickBatarang_m} 速射
+GFxUI/GadgetSelect/PromptRBatmobileRemoteBm1	GFxUI/GadgetSelect		{?SwitchCharacter} Exit Remote Control	{?SwitchCharacter} 退出遥控
+GFxUI/GadgetSelect/PromptRBatmobileRemoteBm2	GFxUI/GadgetSelect		{?ToggleBatmobileCamera} Change Camera	{?ToggleBatmobileCamera} 切换镜头
+GFxUI/GadgetSelect/PromptRCwBolas1	GFxUI/GadgetSelect		{?UseGadgetShort} Throw	{?UseGadgetShort} 投掷
+GFxUI/GadgetSelect/PromptRCwBolas2	GFxUI/GadgetSelect		{?QuickGel} Quickfire	{?QuickGel} 速射
+GFxUI/GadgetSelect/PromptRCwBullwhip1	GFxUI/GadgetSelect		{?UseGadgetShort} Whip	{?UseGadgetShort} 挥鞭
+GFxUI/GadgetSelect/PromptRCwBullwhip2	GFxUI/GadgetSelect		{?QuickBatarang_m} Quickfire	{?QuickBatarang_m} 速射
+GFxUI/GadgetSelect/PromptRCwCaltrops1	GFxUI/GadgetSelect		{?UseGadgetShort} Throw	{?UseGadgetShort} 投掷
+GFxUI/GadgetSelect/PromptRCwCaltrops2	GFxUI/GadgetSelect		{?QuickMagBlast} Quickfire	{?QuickMagBlast} 速射
+GFxUI/GadgetSelect/PromptRDisruptorSniperBm1	GFxUI/GadgetSelect		{?UseGadgetShort} Fire	{?UseGadgetShort} 发射
+GFxUI/GadgetSelect/PromptRFreezeSprayBm1	GFxUI/GadgetSelect		{?UseGadgetShort} Fire	{?UseGadgetShort} 发射
+GFxUI/GadgetSelect/PromptRFreezeSprayBm2	GFxUI/GadgetSelect		{?QuickFreeze} Quickfire	{?QuickFreeze} 速射
+GFxUI/GadgetSelect/PromptRGooSprayBm1	GFxUI/GadgetSelect		{?QuickGel} Quickfire	{?QuickGel} 速射
+GFxUI/GadgetSelect/PromptRGooSprayBm2	GFxUI/GadgetSelect		{?UseGadgetShort} Spray	{?UseGadgetShort} 喷涂
+GFxUI/GadgetSelect/PromptRGooSprayBm3	GFxUI/GadgetSelect		{?DetonateCharge} Detonate	{?DetonateCharge} 引爆
+GFxUI/GadgetSelect/PromptRGooSprayRb1	GFxUI/GadgetSelect		{?UseGadgetShort} Spray	{?UseGadgetShort} 喷涂
+GFxUI/GadgetSelect/PromptRGooSprayRb2	GFxUI/GadgetSelect		{?DetonateCharge} Detonate	{?DetonateCharge} 引爆
+GFxUI/GadgetSelect/PromptRGooSprayRb3	GFxUI/GadgetSelect		{?QuickFreeze} Quickfire	{?QuickFreeze} 速射
+GFxUI/GadgetSelect/PromptRHarpoonGunBm1	GFxUI/GadgetSelect		{?UseGadgetShort} Fire	{?UseGadgetShort} 发射
+GFxUI/GadgetSelect/PromptRHarpoonGunBm2	GFxUI/GadgetSelect		{?QuickBatClaw} Quickfire	{?QuickBatClaw} 速射
+GFxUI/GadgetSelect/PromptRHarpoonGunNw1	GFxUI/GadgetSelect		{?UseGadgetShort} Fire	{?UseGadgetShort} 发射
+GFxUI/GadgetSelect/PromptRHarpoonGunNw2	GFxUI/GadgetSelect		{?QuickBatClaw} Quickfire	{?QuickBatClaw} 速射
+GFxUI/GadgetSelect/PromptRLineLauncherBm1	GFxUI/GadgetSelect		{?UseGadgetShort} Fire	{?UseGadgetShort} 发射
+GFxUI/GadgetSelect/PromptRLineLauncherBm2	GFxUI/GadgetSelect		{?LineLauncherStop_m} Create Tightrope (while gliding)	{?LineLauncherStop_m} 架设钢索（滑翔时）
+GFxUI/GadgetSelect/PromptRLineLauncherBm3	GFxUI/GadgetSelect		{?SecondaryFire} Create Tightrope (while zip-lining)	{?SecondaryFire} 架设钢索（滑索时）
+GFxUI/GadgetSelect/PromptRMagneticBlastBm1	GFxUI/GadgetSelect		{?UseGadgetShort} Fire Attract Charge	{?UseGadgetShort} 发射吸引电荷
+GFxUI/GadgetSelect/PromptRMagneticBlastBm2	GFxUI/GadgetSelect		{?SecondaryGadgetShort} Fire Repulse Charge	{?SecondaryGadgetShort} 发射排斥电荷
+GFxUI/GadgetSelect/PromptRMagneticBlastBm3	GFxUI/GadgetSelect		{?QuickMagBlast} Quickfire	{?QuickMagBlast} 速射
+GFxUI/GadgetSelect/PromptRMagneticBlastNw1	GFxUI/GadgetSelect		{?UseGadgetShort} Fire Attract Charge	{?UseGadgetShort} 发射吸引电荷
+GFxUI/GadgetSelect/PromptRMagneticBlastNw2	GFxUI/GadgetSelect		{?SecondaryGadgetShort} Fire Repulse Charge	{?SecondaryGadgetShort} 发射排斥电荷
+GFxUI/GadgetSelect/PromptRMagneticBlastNw3	GFxUI/GadgetSelect		{?QuickMagBlast} Quickfire	{?QuickMagBlast} 速射
+GFxUI/GadgetSelect/PromptRNightwingSticks1	GFxUI/GadgetSelect		{?UseGadgetShort} Trigger Electrical Blast	{?UseGadgetShort} 触发电流冲击
+GFxUI/GadgetSelect/PromptRNightwingSticks2	GFxUI/GadgetSelect		{?QuickGel} Quickfire	{?QuickGel} 速射
+GFxUI/GadgetSelect/PromptRNightwingSticksBounceThrow1	GFxUI/GadgetSelect		{?UseGadgetShort} Ricochet Throw	{?UseGadgetShort} 弹射投掷
+GFxUI/GadgetSelect/PromptRNightwingSticksBounceThrow2	GFxUI/GadgetSelect		{?QuickBatarang_m} Quickfire Escrima Stick	{?QuickBatarang_m} 速射短棍
+GFxUI/GadgetSelect/PromptRNightwingSticksBounceThrowDLC1	GFxUI/GadgetSelect		{?UseGadgetShort} Ricochet Throw	{?UseGadgetShort} 弹射投掷
+GFxUI/GadgetSelect/PromptRNightwingSticksBounceThrowDLC2	GFxUI/GadgetSelect		{?QuickBatarang_m} Quickfire Escrima Stick	{?QuickBatarang_m} 速射短棍
+GFxUI/GadgetSelect/PromptRRHDBg1	GFxUI/GadgetSelect		{?UseGadgetShort} Hack Device	{?UseGadgetShort} 入侵装置
+GFxUI/GadgetSelect/PromptRRHDBm1	GFxUI/GadgetSelect		{?UseGadgetShort} Hack Device	{?UseGadgetShort} 入侵装置
+GFxUI/GadgetSelect/PromptRRHDRb1	GFxUI/GadgetSelect		{?UseGadgetShort} Hack Device	{?UseGadgetShort} 入侵装置
+GFxUI/GadgetSelect/PromptRRobinBatclaw1	GFxUI/GadgetSelect		{?UseGadgetShort} Zip Kick	{?UseGadgetShort} 飞索踢
+GFxUI/GadgetSelect/PromptRRobinBatclaw2	GFxUI/GadgetSelect		{?QuickBatClaw} Quickfire	{?QuickBatClaw} 速射
+GFxUI/GadgetSelect/PromptRRobinStaffShield1	GFxUI/GadgetSelect		{?AimGadget_m} Raise Shield	{?AimGadget_m} 举盾
+GFxUI/GadgetSelect/PromptRRobinStaffShield2	GFxUI/GadgetSelect		{?UseGadgetShort} Shield Bash	{?UseGadgetShort} 盾牌猛击
+GFxUI/GadgetSelect/PromptRRobinStaffShield3	GFxUI/GadgetSelect		{?SuperComboREC} Quickfire Shield Bash	{?SuperComboREC} 速射盾牌猛击
+GFxUI/GadgetSelect/PromptRRobinStickyBomb1	GFxUI/GadgetSelect		{?UseGadgetShort} Place	{?UseGadgetShort} 安放
+GFxUI/GadgetSelect/PromptRRobinStickyBomb2	GFxUI/GadgetSelect		{?SecondaryGadgetShort} Detonate	{?SecondaryGadgetShort} 引爆
+GFxUI/GadgetSelect/PromptRRobinStickyBomb3	GFxUI/GadgetSelect		{?QuickGel} Quickfire	{?QuickGel} 速射
+GFxUI/GadgetSelect/PromptRSmokeBombBm1	GFxUI/GadgetSelect		{?UseGadgetShort} Throw	{?UseGadgetShort} 投掷
+GFxUI/GadgetSelect/PromptRSmokeBombBm2	GFxUI/GadgetSelect		{?SecondaryGadgetShort} Drop	{?SecondaryGadgetShort} 丢下
+GFxUI/GadgetSelect/PromptRSmokeBombBm3	GFxUI/GadgetSelect		{?SilentTakeDown} Drop (when under fire)	{?SilentTakeDown} 丢下（遭到射击时）
+GFxUI/GadgetSelect/PromptRVoiceSynthesiserBm1	GFxUI/GadgetSelect		{?UseGadgetShort} Select Target/Issue Order	{?UseGadgetShort} 选择目标/下达命令
+GFxUI/GadgetSelect/PromptRVoiceSynthesiserNw1	GFxUI/GadgetSelect		{?UseGadgetShort} Select Target/Issue Order	{?UseGadgetShort} 选择目标/下达命令
+GFxUI/GadgetSelect/Rbatarang_Controllable	GFxUI/GadgetSelect		REMOTE CONTROLLED BATARANG	遥控蝙蝠镖
+GFxUI/GadgetSelect/Rbatarang_ControllableDescription	GFxUI/GadgetSelect		Highly maneuverable Batarang that can be controlled after release. Used to hit switches and objects that are out of reach.	机动性极高的蝙蝠镖，掷出后仍可操控。用来击中够不到的开关和物体。
+GFxUI/GadgetSelect/Rbatarang_ControllableTut	GFxUI/GadgetSelect		REMOTE CONTROLLED BATARANG	遥控蝙蝠镖
+GFxUI/GadgetSelect/RbatarangBm	GFxUI/GadgetSelect		BATARANG	蝙蝠镖
+GFxUI/GadgetSelect/RBatarangBmDescription	GFxUI/GadgetSelect		Batman’s signature weapon. Stun unaware enemies or knock down up to three enemies at once while engaged in combat.	蝙蝠侠的标志性武器。可以击晕毫无察觉的敌人，或在战斗中一次打倒最多三名敌人。
+GFxUI/GadgetSelect/RBatarangNw	GFxUI/GadgetSelect		WING-DING	夜翼镖
+GFxUI/GadgetSelect/RBatarangRb	GFxUI/GadgetSelect		SHURIKEN	手里剑
+GFxUI/GadgetSelect/RBatarangRb_Controllable	GFxUI/GadgetSelect		REMOTE CONTROLLED SHURIKEN	遥控手里剑
+GFxUI/GadgetSelect/RBatarangRbDescription	GFxUI/GadgetSelect		Stun unaware enemies or knock down up to three enemies at once while engaged in combat.	可以击晕毫无察觉的敌人，或在战斗中一次打倒最多三名敌人。
+GFxUI/GadgetSelect/RBatDistract	GFxUI/GadgetSelect		SONIC BATARANG	音波蝙蝠镖
+GFxUI/GadgetSelect/RBatmobileAntiPersonelGun	GFxUI/GadgetSelect		RIOT SUPPRESSOR	防暴枪
+GFxUI/GadgetSelect/RBatmobileDroneScanner	GFxUI/GadgetSelect		DRONE SCANNER	无人机扫描仪
+GFxUI/GadgetSelect/RBatmobileHeavyCannon	GFxUI/GadgetSelect		60MM CANNON	60毫米火炮
+GFxUI/GadgetSelect/RBatmobileMissileLauncher	GFxUI/GadgetSelect		MISSILE LAUNCHER	导弹发射器
+GFxUI/GadgetSelect/RBatmobileRemoteBm	GFxUI/GadgetSelect		BATMOBILE REMOTE	蝙蝠车遥控器
+GFxUI/GadgetSelect/RBatmobileRemoteBmDescription	GFxUI/GadgetSelect		Remotely synchronize with the vehicle’s combat and guidance systems to engage enemies or navigate terrain.	与蝙蝠车的战斗和导航系统远程同步，可以迎战敌人或穿越地形。
+GFxUI/GadgetSelect/RBatmobileSonar	GFxUI/GadgetSelect		SONAR	声呐
+GFxUI/GadgetSelect/RBatmobileWinch	GFxUI/GadgetSelect		WINCH	绞盘
+GFxUI/GadgetSelect/RCwBolas	GFxUI/GadgetSelect		BOLAS	流星索
+GFxUI/GadgetSelect/RCwBolasDescription	GFxUI/GadgetSelect		Use this projectile weapon to knock down unaware enemies or stun them during combat.	投掷武器，可以打倒毫无察觉的敌人，或在战斗中击晕敌人。
+GFxUI/GadgetSelect/RCwBullWhip	GFxUI/GadgetSelect		WHIP	长鞭
+GFxUI/GadgetSelect/RCwBullWhipDescription	GFxUI/GadgetSelect		Multipurpose weapon used to trip, disarm or stun enemies during combat.	多用途武器，可以在战斗中绊倒敌人、将其缴械或击晕。
+GFxUI/GadgetSelect/RCwCaltrops	GFxUI/GadgetSelect		CALTROPS	地刺
+GFxUI/GadgetSelect/RCwCaltropsDescription	GFxUI/GadgetSelect		Anti-personnel devices used to trip unsuspecting enemies.	反人员装置，用来绊倒毫无防备的敌人。
+GFxUI/GadgetSelect/RDisruptorSniperBm	GFxUI/GadgetSelect		DISRUPTOR	干扰器
+GFxUI/GadgetSelect/RDisruptorSniperBmDescription	GFxUI/GadgetSelect		Remotely sabotage a variety of enemy weapons and equipment. Can also be used to tag and track vehicles.	远程破坏敌人的多种武器和装备。也可以标记并追踪车辆。
+GFxUI/GadgetSelect/RFearGasDart	GFxUI/GadgetSelect		FEAR GAS DART	恐惧毒气镖
+GFxUI/GadgetSelect/RFreezeClusterGrenadeBm	GFxUI/GadgetSelect		FREEZE CLUSTER	冰冻集束弹
+GFxUI/GadgetSelect/RFreezeGunJammerBm	GFxUI/GadgetSelect		DISRUPTOR: FREEZE OVERRIDE	干扰器：急冻枪覆写
+GFxUI/GadgetSelect/RFreezeSprayBm	GFxUI/GadgetSelect		FREEZE BLAST	冰冻弹
+GFxUI/GadgetSelect/RFreezeSprayBmDescription	GFxUI/GadgetSelect		Deliver a sub-zero explosion that will freeze an enemy in position for an extended period of time.	引发超低温爆炸，把敌人长时间冻在原地。
+GFxUI/GadgetSelect/RGooSprayBm	GFxUI/GadgetSelect		EXPLOSIVE GEL	爆炸凝胶
+GFxUI/GadgetSelect/RGooSprayBmDescription	GFxUI/GadgetSelect		A quasi-solid explosive used to temporarily incapacitate enemy targets, or explode through structural weaknesses.	半固态炸药，可以使敌人暂时失去行动能力，或炸开结构脆弱处。
+GFxUI/GadgetSelect/RGooSprayRb	GFxUI/GadgetSelect		EXPLOSIVE GEL	爆炸凝胶
+GFxUI/GadgetSelect/RGooSprayRbDescription	GFxUI/GadgetSelect		A quasi-solid explosive used to temporarily incapacitate enemy targets, or explode through structural weaknesses.	半固态炸药，可以使敌人暂时失去行动能力，或炸开结构脆弱处。
+GFxUI/GadgetSelect/RHarpoonGunBm	GFxUI/GadgetSelect		BATCLAW	蝙蝠爪
+GFxUI/GadgetSelect/RHarpoonGunBmDescription	GFxUI/GadgetSelect		Fires a claw-like projectile that latches onto out of reach objects and pulls them towards you. Can be used during combat to destabilize enemies.	发射爪形投射物，抓住够不到的物体并拉向自己。战斗中可以让敌人站立不稳。
+GFxUI/GadgetSelect/RHarpoonGunLv2	GFxUI/GadgetSelect		ULTRA BATCLAW	强力蝙蝠爪
+GFxUI/GadgetSelect/RHarpoonGunNw	GFxUI/GadgetSelect		BATCLAW	蝙蝠爪
+GFxUI/GadgetSelect/RHarpoonGunNwDescription	GFxUI/GadgetSelect		Fires a claw-like projectile that latches onto out of reach objects and pulls them towards you. Can be used during combat to destabilize enemies.	发射爪形投射物，抓住够不到的物体并拉向自己。战斗中可以让敌人站立不稳。
+GFxUI/GadgetSelect/RJammerGadgetBm	GFxUI/GadgetSelect		DISRUPTOR	干扰器
+GFxUI/GadgetSelect/RLineLauncherBm	GFxUI/GadgetSelect		LINE LAUNCHER	绳索发射器
+GFxUI/GadgetSelect/RLineLauncherBmDescription	GFxUI/GadgetSelect		Traverse areas horizontally at speed or create a perch high above the city streets. Fire again while riding to change course without dropping to the ground.	高速水平穿越区域，或在城市街道上空架设立足点。滑行途中再次发射，可以不落地就改变方向。
+GFxUI/GadgetSelect/RMagneticBlastBm	GFxUI/GadgetSelect		REMOTE ELECTRICAL CHARGE	遥控电荷枪
+GFxUI/GadgetSelect/RMagneticBlastBmDescription	GFxUI/GadgetSelect		Fires an electrical charge which can power up or shut down generators. Enemies can be targeted to administer a localized, non-lethal electric shock.	发射电荷，可以给发电机通电或使其断电。也可以对准敌人，施加局部的非致命电击。
+GFxUI/GadgetSelect/RMagneticBlastLv2	GFxUI/GadgetSelect		REMOTE ELECTRICAL CHARGE	遥控电荷枪
+GFxUI/GadgetSelect/RMagneticBlastNw	GFxUI/GadgetSelect		REMOTE ELECTRICAL CHARGE	遥控电荷枪
+GFxUI/GadgetSelect/RMagneticBlastNwDescription	GFxUI/GadgetSelect		Fires an electrical charge which can power up or shut down generators. Enemies can be targeted to administer a localized, non-lethal electric shock.	发射电荷，可以给发电机通电或使其断电。也可以对准敌人，施加局部的非致命电击。
+GFxUI/GadgetSelect/RNightwingSticks	GFxUI/GadgetSelect		ELECTRICAL BLAST	电流冲击
+GFxUI/GadgetSelect/RNightwingSticksBounceThrow	GFxUI/GadgetSelect		ESCRIMA STICK	短棍
+GFxUI/GadgetSelect/RNightwingSticksBounceThrowDescription	GFxUI/GadgetSelect		Quickfire a charged stick in melee combat to knock down threats from long range.	近身战斗中速射带电的短棍，可以打倒远处的敌人。
+GFxUI/GadgetSelect/RNightwingSticksBounceThrowDLC	GFxUI/GadgetSelect		ESCRIMA STICK	短棍
+GFxUI/GadgetSelect/RNightwingSticksBounceThrowDLCDescription	GFxUI/GadgetSelect		Quickfire a charged stick in melee combat to knock down threats from long range.	近身战斗中速射带电的短棍，可以打倒远处的敌人。
+GFxUI/GadgetSelect/RNightwingSticksDescription	GFxUI/GadgetSelect		Sends out an electrical shockwave that momentarily disorientates enemies within a close proximity.	释放电流冲击波，使近距离的敌人短暂晕头转向。
+GFxUI/GadgetSelect/RNightwingWristDart	GFxUI/GadgetSelect		WRIST DART	腕镖
+GFxUI/GadgetSelect/ROmnitronBm	GFxUI/GadgetSelect		REMOTE HACKING DEVICE	远程黑客装置
+GFxUI/GadgetSelect/ROmnitronBmDescription	GFxUI/GadgetSelect		Bypass security systems to gain access to restricted areas. Activate equipment remotely to distract, trap or take down enemy targets.	绕过安保系统，进入限制区域。可以远程启动设备，引开、困住或击倒敌人。
+GFxUI/GadgetSelect/RPromptLineLauncherBmKey1	GFxUI/GadgetSelect		{PC_RMB} + {PC_LMB} Fire	{PC_RMB} + {PC_LMB} 发射
+GFxUI/GadgetSelect/RRHDBg	GFxUI/GadgetSelect		REMOTE HACKING DEVICE	远程黑客装置
+GFxUI/GadgetSelect/RRHDBgDescription	GFxUI/GadgetSelect		Can be used to gain access to various control modules, or break security systems to disrupt and distract enemies.	可以控制各种控制模块，或破解安保系统，扰乱并引开敌人。
+GFxUI/GadgetSelect/RRHDBm	GFxUI/GadgetSelect		REMOTE HACKING DEVICE	远程黑客装置
+GFxUI/GadgetSelect/RRHDBmDescription	GFxUI/GadgetSelect		Bypass security systems to gain access to restricted areas. Activate equipment remotely to distract, trap or take down enemy targets.	绕过安保系统，进入限制区域。可以远程启动设备，引开、困住或击倒敌人。
+GFxUI/GadgetSelect/RRHDBmDescription_Upgraded	GFxUI/GadgetSelect		Gain access to restricted areas or activate equipment remotely. Upgraded for use on militia drone units, to temporarily prevent them detecting Batman.	可以进入限制区域，或远程启动设备。升级后可以对民兵无人机使用，暂时防止它们侦测到蝙蝠侠。
+GFxUI/GadgetSelect/RRHDRb	GFxUI/GadgetSelect		REMOTE HACKING DEVICE	远程黑客装置
+GFxUI/GadgetSelect/RRHDRbDescription	GFxUI/GadgetSelect		Bypass security systems to gain access to restricted areas. Activate equipment remotely to distract, trap or take down enemy targets.	绕过安保系统，进入限制区域。可以远程启动设备，引开、困住或击倒敌人。
+GFxUI/GadgetSelect/RRHDRbDescription_Upgraded	GFxUI/GadgetSelect		Gain access to restricted areas or activate equipment remotely. Upgraded for use on militia drone units, to temporarily prevent them detecting Batman.	可以进入限制区域，或远程启动设备。升级后可以对民兵无人机使用，暂时防止它们侦测到蝙蝠侠。
+GFxUI/GadgetSelect/RRobinBatClaw	GFxUI/GadgetSelect		ZIP KICK	飞索踢
+GFxUI/GadgetSelect/RRobinBatClawDescription	GFxUI/GadgetSelect		Latches onto enemies at range and propels you towards them for a devastating front kick.	抓住远处的敌人，把自己拉向对方，施展威力惊人的正面飞踢。
+GFxUI/GadgetSelect/RRobinBlowDart	GFxUI/GadgetSelect		WRIST DART	腕镖
+GFxUI/GadgetSelect/RRobinStaffShield	GFxUI/GadgetSelect		BULLET SHIELD	防弹盾
+GFxUI/GadgetSelect/RRobinStaffShieldDescription	GFxUI/GadgetSelect		Protects against incoming attacks for a limited period of time. Can be used offensively to knock down enemies.	短时间内抵挡来袭的攻击。也可以主动出击，打倒敌人。
+GFxUI/GadgetSelect/RRobinStickyBomb	GFxUI/GadgetSelect		SNAP-FLASH	闪光贴片
+GFxUI/GadgetSelect/RRobinStickyBombDescription	GFxUI/GadgetSelect		Small explosive charge can be placed on enemies and detonated at a later time to stun.	小型炸药，可以贴在敌人身上，稍后引爆将其震晕。
+GFxUI/GadgetSelect/RSmokeBombBm	GFxUI/GadgetSelect		SMOKE PELLET	烟雾弹
+GFxUI/GadgetSelect/RSmokeBombBmDescription	GFxUI/GadgetSelect		Flood an area with disorientating smoke to take down enemies in the confusion, or use to escape when under fire.	让区域内充满令人迷失方向的烟雾，趁乱击倒敌人，或在遭到射击时脱身。
+GFxUI/GadgetSelect/RVoiceSynthesiserBm	GFxUI/GadgetSelect		VOICE SYNTHESIZER	语音合成器
+GFxUI/GadgetSelect/RVoiceSynthesiserBmDescription	GFxUI/GadgetSelect		Imitate vocal signatures to bypass voice recognition security or to issue orders to enemies wearing headsets. Select targets through walls using Detective Mode.	模仿他人的声音，绕过语音识别安保，或向戴耳机的敌人下达命令。使用侦探模式可以隔墙选择目标。
+GFxUI/GadgetSelect/RVoiceSynthesiserNw	GFxUI/GadgetSelect		VOICE SYNTHESIZER	语音合成器
+GFxUI/GadgetSelect/RVoiceSynthesiserNwDescription	GFxUI/GadgetSelect		Imitate vocal signatures to bypass voice recognition security or to issue orders to enemies wearing headsets. Select targets through walls using Detective Mode.	模仿他人的声音，绕过语音识别安保，或向戴耳机的敌人下达命令。使用侦探模式可以隔墙选择目标。
+GFxUI/GadgetSelect/Select	GFxUI/GadgetSelect		Select Gadget	选择装备
+GFxUI/RHD/ActionActivate	GFxUI/RHD		ACTIVATE	启动
+GFxUI/RHD/ActionBlind	GFxUI/RHD		BLIND OPTICS	致盲光学传感器
+GFxUI/RHD/ActionClose	GFxUI/RHD		CLOSE	关闭
+GFxUI/RHD/ActionDistract	GFxUI/RHD		CREATE DISTRACTION	制造动静
+GFxUI/RHD/ActionDoorLock	GFxUI/RHD		LOCK DOOR	锁门
+GFxUI/RHD/ActionDoorUnlock	GFxUI/RHD		UNLOCK DOOR	开锁
+GFxUI/RHD/ActionDownload	GFxUI/RHD		DOWNLOAD SECURITY CODES	下载安全密码
+GFxUI/RHD/ActionExplode	GFxUI/RHD		EXPLODE	引爆
+GFxUI/RHD/ActionHack	GFxUI/RHD		HACK DEVICE	入侵装置
+GFxUI/RHD/ActionLock	GFxUI/RHD		LOCK	上锁
+GFxUI/RHD/ActionMagLockOff	GFxUI/RHD		MAGNETIC LOCK OFF	关闭磁力锁
+GFxUI/RHD/ActionMagLockOn	GFxUI/RHD		MAGNETIC LOCK ON	开启磁力锁
+GFxUI/RHD/ActionOff	GFxUI/RHD		SWITCH OFF	关闭
+GFxUI/RHD/ActionOffRiddler	GFxUI/RHD		STOP	停止
+GFxUI/RHD/ActionOffTF	GFxUI/RHD		ROTATE	旋转
+GFxUI/RHD/ActionOn	GFxUI/RHD		SWITCH ON	开启
+GFxUI/RHD/ActionOnRiddler	GFxUI/RHD		START	开始
+GFxUI/RHD/ActionOnTF	GFxUI/RHD		ROTATE	旋转
+GFxUI/RHD/ActionOpen	GFxUI/RHD		OPEN	打开
+GFxUI/RHD/ActionRemote	GFxUI/RHD		REMOTE NAVIGATION	遥控导航
+GFxUI/RHD/ActionSelfDestruct	GFxUI/RHD		SELF DESTRUCT	自毁
+GFxUI/RHD/ActionUnlock	GFxUI/RHD		UNLOCK	解锁
+GFxUI/RHD/AirshipStabilityControl	GFxUI/RHD		AIRSHIP	飞艇
+GFxUI/RHD/AirshipStabilityControl_Desc	GFxUI/RHD		STABILITY CONTROL	稳定控制器
+GFxUI/RHD/Bank_Smoke_Desc	GFxUI/RHD		DYE PACK DETERRENT	染料包防盗装置
+GFxUI/RHD/Bank_Smoke_ON	GFxUI/RHD		RELEASE DYE	释放染料
+GFxUI/RHD/BankChandelierDesc	GFxUI/RHD		RELEASE FIXTURE	松开吊灯
+GFxUI/RHD/BankChandelierTitle	GFxUI/RHD		CHANDELIER CONTROLS	吊灯控制器
+GFxUI/RHD/BankGateDesc	GFxUI/RHD		LOCK DOWN	封锁
+GFxUI/RHD/BankGateTitle	GFxUI/RHD		SECURITY GATE	安保闸门
+GFxUI/RHD/CacheClose	GFxUI/RHD		CLOSE	关闭
+GFxUI/RHD/CacheGate	GFxUI/RHD		MAIN GATE	大门
+GFxUI/RHD/CacheOpen	GFxUI/RHD		OPEN	打开
+GFxUI/RHD/EscalatorOverride	GFxUI/RHD		ESCALATOR	自动扶梯
+GFxUI/RHD/EsclatorOverload	GFxUI/RHD		OVERLOAD MOTORS	使电机过载
+GFxUI/RHD/InfoDroneLocked	GFxUI/RHD		CONNECT CODES REQUIRED	需要连接密码
+GFxUI/RHD/InfoError	GFxUI/RHD		ERROR!	错误！
+GFxUI/RHD/InfoOutOfRange	GFxUI/RHD		OUT OF RANGE	超出范围
+GFxUI/RHD/InfoTargetsAcquired	GFxUI/RHD		%1 OF %2\nTARGETS ACQUIRED	%1 / %2\n目标已锁定
+GFxUI/RHD/MagneticLock	GFxUI/RHD		MAGNETIC LOCK	磁力锁
+GFxUI/RHD/OverloadDoor	GFxUI/RHD		OVERLOAD DOOR	使门过载
+GFxUI/RHD/PortaleGen	GFxUI/RHD		PORTABLE GENERATOR	便携式发电机
+GFxUI/RHD/PromptActivate	GFxUI/RHD		Activate	启动
+GFxUI/RHD/PromptAttackTargets	GFxUI/RHD		Incapacitate Targets	使目标失去行动能力
+GFxUI/RHD/PromptAttackTargetsOOR	GFxUI/RHD		Incapacitate Targets (when in range)	使目标失去行动能力（在范围内时）
+GFxUI/RHD/PromptBlind	GFxUI/RHD		Blind	致盲
+GFxUI/RHD/PromptDownload	GFxUI/RHD		Download	下载
+GFxUI/RHD/PromptSelfDestruct	GFxUI/RHD		Self Destruct	自毁
+GFxUI/RHD/SecuFloorDesc	GFxUI/RHD		ELECTRIFY	通电
+GFxUI/RHD/SecuFloorTitle	GFxUI/RHD		SHOCK-PANEL FLOOR	通电地板
+GFxUI/RHD/TargetAlarmBell	GFxUI/RHD		ALARM SYSTEM	警报系统
+GFxUI/RHD/TargetArm	GFxUI/RHD		ROBOTIC ARM	机械臂
+GFxUI/RHD/TargetBatmobile	GFxUI/RHD		BATMOBILE	蝙蝠车
+GFxUI/RHD/TargetCamera	GFxUI/RHD		GUN EMPLACEMENT	炮台
+GFxUI/RHD/TargetCargoCrate	GFxUI/RHD		CARGO CRATE	货箱
+GFxUI/RHD/TargetCentrifuge	GFxUI/RHD		CENTRIFUGE	离心机
+GFxUI/RHD/TargetController	GFxUI/RHD		DRONE CONTROLS	无人机控制器
+GFxUI/RHD/TargetControls	GFxUI/RHD		REMOTE CONTROLS	遥控装置
+GFxUI/RHD/TargetDoor	GFxUI/RHD		SECURITY SHUTTER	安保卷帘门
+GFxUI/RHD/TargetExplosiveMaterial	GFxUI/RHD		UNSTABLE MATERIAL	不稳定物质
+GFxUI/RHD/TargetFlyingGunship	GFxUI/RHD		DRAGON DRONE	飞龙无人机
+GFxUI/RHD/TargetFlyingHeavyDrone	GFxUI/RHD		SERPENT DRONE	巨蛇无人机
+GFxUI/RHD/TargetHeavyTank	GFxUI/RHD		COBRA DRONE	眼镜蛇无人机
+GFxUI/RHD/TargetLightTank	GFxUI/RHD		RATTLER DRONE	响尾蛇无人机
+GFxUI/RHD/TargetMachinery	GFxUI/RHD		INDUSTRIAL MACHINERY	工业机械
+GFxUI/RHD/TargetMechanics	GFxUI/RHD		UNSHIELDED CIRCUITS	裸露电路
+GFxUI/RHD/TargetMiniDrone	GFxUI/RHD		BOA SENTRY DRONE	巨蚺哨戒无人机
+GFxUI/RHD/TargetMissileTank	GFxUI/RHD		MAMBA DRONE	曼巴无人机
+GFxUI/RHD/TargetPanel	GFxUI/RHD		SECURITY ACCESS PANEL	门禁面板
+GFxUI/RHD/TargetSentryGun	GFxUI/RHD		SENTRY GUN	哨戒炮
+GFxUI/RHD/TargetShieldTank	GFxUI/RHD		DIAMONDBACK DRONE	菱斑蛇无人机
+GFxUI/RHD/TargetSwitch	GFxUI/RHD		REMOTE SWITCH	遥控开关
+GFxUI/RHD/TargetSwitchRiddler	GFxUI/RHD		REMOTE CONTROL	遥控装置
+GFxUI/RHD/TargetSwitchTF	GFxUI/RHD		ELECTRONIC BUST	电动半身像
+GFxUI/RHD/TargetSwitchTF1	GFxUI/RHD		CONVEYOR SWITCH	传送带开关
+GFxUI/RHD/TargetTwinLightTank	GFxUI/RHD		TWIN RATTLER DRONE	双管响尾蛇无人机
+GFxUI/RHD/TargetVehicle	GFxUI/RHD		ENEMY VEHICLE	敌方车辆

@@ -1,0 +1,18 @@
+# 生成的网页不进仓库
+site/out/
+__pycache__/
+# 只在我的电脑上能跑的点击测试
+site/tests/
+# 做补丁的中间文件和成品
+patch/_work/
+patch/_out/
+*.zip
+# 不该传的
+*.db
+*.upk
+*.int
+*.apk
+*.dll
+*.exe
+*.ttf
+*.otf

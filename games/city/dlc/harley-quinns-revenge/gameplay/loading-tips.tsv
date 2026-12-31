@@ -1,0 +1,4 @@
+id	scene	speaker	en	zh
+FRONTEND/DeathTips/PDLCBomb	FRONTEND/DeathTips		Defuse the bombs before the time expires.	在时间用完之前拆除炸弹。
+FRONTEND/DeathTips/PDLCInterrogate	FRONTEND/DeathTips		The interrogation thug needs to survive in order to get his security code. Defeat all surrounding thugs first.	要拿到安全密码，审问对象就必须活着。先打倒周围所有混混。
+FRONTEND/DeathTips/PDLCInterrogateAirlock	FRONTEND/DeathTips		The interrogation thug needs to survive in order to question him. Defeat all surrounding thugs first.	要审问他，审问对象就必须活着。先打倒周围所有混混。

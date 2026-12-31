@@ -1,0 +1,11 @@
+id	scene	speaker	en	zh
+GFxUI/Titles/DLCFSTORYUITITLE	GFxUI/Titles		COLD, COLD HEART	冰冷的心
+GFxUI/Menus/DLCF_NewGame	GFxUI/Menus		NEW GAME	新游戏
+GFxUI/Menus/DLCF_Continue	GFxUI/Menus		CONTINUE	继续
+GFxUI/Menus/DLC_Cash	GFxUI/Menus		COLD, COLD HEART	冰冷的心
+GFxUI/MenusDesc/DLC_CASH	GFxUI/MenusDesc		Play COLD, COLD HEART	开始《冰冷的心》
+GFxUI/MenusDesc/DLC_CASH_CONTINUE	GFxUI/MenusDesc		Continue playing COLD, COLD HEART	继续《冰冷的心》
+GFxUI/UI/PCCashAchievementWarning	GFxUI/UI		Please note that Batman™: Arkham Origins Achievements can only be unlocked while playing Batman™: Arkham Origins Main Game, while Cold, Cold Heart Achievements can only be unlocked while playing the Cold, Cold Heart campaign.	请注意，《蝙蝠侠™：阿卡姆起源》的成就只能在游玩《蝙蝠侠™：阿卡姆起源》主游戏时解锁，《冰冷的心》的成就只能在游玩《冰冷的心》剧情时解锁。
+GFxUI/UI/PS3CashAchievementWarning	GFxUI/UI		Please note that Batman™: Arkham Origins Trophies can only be unlocked while playing Batman™: Arkham Origins Main Game, while Cold, Cold Heart Trophies can only be unlocked while playing the Cold, Cold Heart campaign.	请注意，《蝙蝠侠™：阿卡姆起源》的奖杯只能在游玩《蝙蝠侠™：阿卡姆起源》主游戏时解锁，《冰冷的心》的奖杯只能在游玩《冰冷的心》剧情时解锁。
+GFxUI/UI/XboxCashAchievementWarning	GFxUI/UI		Please note that Batman™: Arkham Origins Achievements can only be unlocked while playing Batman™: Arkham Origins Main Game, while Cold, Cold Heart Achievements can only be unlocked while playing the Cold, Cold Heart campaign.	请注意，《蝙蝠侠™：阿卡姆起源》的成就只能在游玩《蝙蝠侠™：阿卡姆起源》主游戏时解锁，《冰冷的心》的成就只能在游玩《冰冷的心》剧情时解锁。
+GFxUI/UI/OverwriteStoryProgressDLC	GFxUI/UI		Are you sure that you wish to overwrite your existing Cold, Cold Heart progress?	确定要覆盖现有的《冰冷的心》进度吗？

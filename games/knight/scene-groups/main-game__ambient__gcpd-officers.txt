@@ -1,0 +1,239 @@
+# GCPD 警察闲聊页的排法（逐段看过）。大类是剧情阶段，场合是谁在说；步骤名前加 @ 的是一来一回的对话，网页上每段画一个框
+cut main_gcpd_
+= 全城沦陷，稻草人藏身ACE化工厂 | 首次抵达GCPD，收押毒藤女前后。
+== 警察之间的闲谈
+@交谈: ch01_b1_gn_cop_idles_conv_1 ch01_b1_gn_cop_idles_conv_2 ch01_b1_mp_cop_idles_conv_* ch01_b1_mp_cop_idles_os_7 ch01_c1_mp_cop_idles_conv_? ch01_c1_mp_cop_idles_2 ch01_c1_mp_cop_idles_3 ch01_c1_mp_cop_idles_4
+无线电: ch01_b1_*_comms
+== 目击蝙蝠车驶入
+@停车场: ch01_c1_ent_mp_cop_idles_1 ch01_c1_ent_mp_cop_idles_2 ch01_c1_ent_mp_cop_idles_a ch01_c1_ent_mp_cop_idles_conv_* ch01_c1_ent_mp_cop_idles_tank
+== 警察与蝙蝠侠
+停车场: ch01_c1_ent_*
+楼内: ch01_b1_*_cop_idles_os_* ch01_b1_gn_cop_idles_conv_3 ch01_b1_mp_cop_idles_1
+拘留区: ch01_c1_*_cop_idles_*
+屋顶: ch01_roof_*
+== 凯什
+凯什: ch01_b1_*_cash*
+@谈及毒藤女: ch01_gcpd_postmw_cash_bm
+== 杰克·莱德
+@蝙蝠侠前来探望: ch01_c1_mp_ryder_visit
+@他的录音: ch01_c1_mp_ryder_sermon
+其本人: ch01_c1_mp_ryder_os
+== 牢房与消防员
+民兵: ch01_c1_*_militia_idles
+绑架消防员的暴徒: fire_thugs_ch01
+消防员: ch01_b1_mp_cop_idles_fire
+= ACE化工厂爆炸之后，芭芭拉被绑架 | 蝙蝠侠已更换新战衣。
+== 警察之间的闲谈
+@交谈: ch03_b1_gn_cop_idles_conv_1 ch03_b1_gn_cop_idles_conv_2 ch03_c1_gn_cop_idles_conv_1 ch03_c1_gn_cop_idles_conv_2 ch03_c1_gn_cop_idles_conv_3
+无线电: ch03_b1_*_comms
+== 警察与蝙蝠侠
+停车场: ch03_c1_ent_*
+楼内: ch03_b1_gn_cop_idles_conv_* ch03_b1_gn_cop_idles_os_*
+拘留区: ch03_c1_gn_cop_idles_conv_* ch03_c1_gn_cop_idles_os_* ch03_c1_gn_cop_idles_ant_cop ch03_c1_gn_cop_idles_bat_cop
+屋顶: ch03_roof_*
+== 凯什
+凯什: ch03_b1_*_cash*
+== 欧文斯警官（在餐馆中毒者）
+牢房中: ch03_c1_gn_cop_idles_diner_cop
+== 获救的ACE工人
+马克·张: ch03_c1_gn_cop_idles_ace_one
+亚当·布鲁尔: ch03_c1_gn_cop_idles_ace_two
+== 杰克·莱德
+@蝙蝠侠前来探望: ch03_c1_gn_ryder_visit
+@他的录音: ch03_c1_gn_ryder_interv
+其本人: ch03_c1_gn_ryder_os
+== 牢房
+民兵: ch03_c1_gn_militia_idles apc_ch3 checkpoint_ch03 watchtower_ch3
+绑架消防员的暴徒: fire_thugs_ch03
+= 稻草人夺走云爆 | 蝙蝠侠前来寻求毒藤女协助前后。
+== 释放毒藤女
+@蝙蝠侠与毒藤女: ch05_seq_*
+== 警察之间的闲谈
+@交谈: ch05_b1_conv_1 ch05_b1_conv_2 ch05_c1_mp_cop_idles_conv_1 ch05_c1_mp_cop_idles_conv_2 ch05_c1_mp_cop_idles_conv_4
+== 警察与蝙蝠侠
+停车场: ch05_c1_ent_*
+楼内: ch05_b1_os_* ch05_b1_conv_*
+拘留区: ch05_c1_mp_cop_idles_conv_* ch05_c1_mp_cop_idles_os_* ch05_c1_mp_cop_idles_ant_cop ch05_c1_mp_cop_idles_bat_cop
+屋顶: ch05_roof
+== 凯什
+@谈及戈登与芭芭拉: ch05_b1_cash_oracle
+凯什: ch05_b1_cash
+== 获救的ACE工人
+马克·张: ch05_c1_mp_cop_idles_ace_one
+亚当·布鲁尔: ch05_c1_mp_cop_idles_ace_two
+== 杰克·莱德
+@蝙蝠侠前来探望: ch05_c1_mp_ryder_visit
+@他的录音: ch05_c1_mp_ryder_interv
+其本人: ch05_c1_mp_ryder_os
+== 牢房
+民兵: ch05_c1_mp_cop_idles_militia_idles ch05_c1_mp_militia_idles ch05_c1_mp_driver apc_ch5 checkpoint_ch05 watchtower_ch5
+绑架消防员的暴徒: fire_thugs_ch05
+= 毒气笼罩全城，众人以为芭芭拉已死
+== 警察之间的闲谈
+@交谈: ch07_b1_conv_1 ch07_b1_conv_2 ch07_c1_conv_1
+无线电: ch07_b1_comms
+== 警察与蝙蝠侠
+停车场: ch07_c1_ent_*
+楼内: ch07_b1_os_1 ch07_b1_conv_*
+谈及欧文斯: ch07_b1_os_2 ch07_b1_os_2_alt
+拘留区: ch07_c1_conv_* ch07_c1_os_* ch07_c1_ant_cop ch07_c1_bat_cop
+== 凯什
+凯什: ch07_b1_cash ch07_b1_cash_welcome
+@谈及加密讯息: ch07_b1_cash_coms_officer
+后续: ch07_b1_cash_rec
+== 欧文斯警官
+获释之后: ch07_b1_diner_cop
+获释之后（已得知自己曾杀人）: ch07_b1_diner_cop_alt
+== 获救的ACE工人
+马克·张: ch07_c1_ace_one
+亚当·布鲁尔: ch07_c1_ace_two
+== 杰克·莱德
+@蝙蝠侠前来探望: ch07_c1_ryder_visit
+@他的录音: ch07_c1_ryder_forensic
+其本人: ch07_c1_ryder_os
+== 牢房
+民兵: ch07_militia ch07_c1_driver apc_ch7 checkpoint_ch07 watchtower_ch7
+绑架消防员的暴徒: fire_thugs_ch07
+= 毒藤女清除毒气 | 戈登发来加密讯息，蝙蝠侠前来取遥控电荷枪。
+== 破译戈登的讯息
+@取得遥控电荷枪之前: ch08_b1_alfred_no_rec
+@取得遥控电荷枪之后: ch08_b1_alfred_with_rec
+蝙蝠侠自语: ch08_bm_thought
+== 警察之间的闲谈
+@交谈: ch08_b1_conv_1 ch08_b1_conv_2 ch08_c1_conv_1
+无线电: ch08_b1_comms
+== 警察与蝙蝠侠
+进门时: ch08_c1_ent_bm_welcome ch08_c1_desk_serg_arrive
+停车场: ch08_c1_ent
+楼内: ch08_b1_conv_*
+为毒藤女写诗的警察: ch08_os
+谈及欧文斯: ch08_b1_os ch08_b1_os_alt
+拘留区: ch08_c1_conv_* ch08_c1_ant_cop ch08_c1_bat_cop
+离开时: ch08_c1_desk_serg ch08_c1_ent_bm_leave
+== 欧文斯警官、ACE工人与莱德
+欧文斯: ch08_b1_diner_cop
+马克·张: ch08_c1_ace_one
+亚当·布鲁尔: ch08_c1_ace_two
+莱德: ch08_ryder
+== 牢房
+民兵: ch08_driver
+= 芭芭拉获救，骑士战败 | 稻草人进攻GCPD之前。
+== 警察之间的闲谈
+@交谈: ch09_b1_conv_1 ch09_b1_conv_2 ch09_b1_conv_3 ch09_c1_conv_1
+@与蝙蝠车合影: ch09_c1_ent_mp_cop_idles_photo_op
+无线电: ch09_b1_comms
+== 警察与蝙蝠侠
+停车场: ch09_c1_ent_* ch09_post_clock_entrance
+楼内: ch09_b1_os_1 ch09_b1_os_2 ch09_b1_conv_*
+谈及欧文斯: ch09_b1_os_1_alt
+拘留区: ch09_c1_conv_* ch09_c1_os_* ch09_c1_ant_cop ch09_c1_bat_cop
+== 凯什
+凯什: ch09_b1_cash ch09_post_clock_cash
+== 欧文斯警官
+其本人: ch09_b1_diner_cop
+其本人（已得知自己曾杀人）: ch09_b1_diner_cop_alt
+== 获救的ACE工人
+马克·张: ch09_c1_ace_one
+亚当·布鲁尔: ch09_c1_ace_two
+== 杰克·莱德
+他的留言: ch09_c1_ryder_message_*
+@被蝙蝠侠救出之后: ch09_c1_ryder_visit
+其本人: ch09_c1_ryder_os
+== 牢房
+民兵: ch09_c1_militia ch09_c1_driver apc_ch9 checkpoint_ch09 watchtower_ch9
+绑架消防员的暴徒: fire_thugs_ch09
+= 稻草人进攻GCPD | 坦克正在炮轰大楼。
+== 凯什部署
+召集会议: ch09_attack_cash_briefing
+反复念叨: ch09_attack_cash_loop
+== 警察
+@争抢证物室的武器: ch09_attack_evid_room
+@电梯守卫: ch09_attack_lift_cop
+@前台守卫: ch09_attack_table_cops
+对蝙蝠侠: ch09_attack_evid_room_os ch09_attack_lift_cop_os ch09_attack_table_cops_os ch09_attack_cop_stairs* ch09_attack_desk_serg* ch09_attack_ant_cop ch09_attack_bat_cop
+== 楼内避难者
+欧文斯: ch09_attack_diner_cop
+马克·张: ch09_attack_ace_one
+亚当·布鲁尔: ch09_attack_ace_two
+莱德: ch09_attack_ryder_enter ch09_attack_ryder
+消防队长: ch09_attack_firechief
+== 牢房中的起哄
+民兵: ch09_attack_militia*
+企鹅人混混: ch09_attack_thugs_pt3
+暴徒: ch09_attack_thugs_rt6
+= GCPD防守成功
+== 警察之间的闲谈
+@交谈: ch09_post_attack_b1_metal_detect ch09_post_attack_c1_informant
+@迎接蝙蝠侠: ch09_post_attack_c1_arrive
+无线电: ch09_coms_thanks ch09_post_attack_b1_comms
+== 警察与蝙蝠侠
+停车场: ch09_post_attack_c1_ent_*
+楼内: ch09_gcpd_cop_thanks ch09_desk_os ch09_post_attack_b1_metal_detect_os ch09_post_attack_b1_lift ch09_post_attack_b1_patrol
+拘留区: ch09_post_attack_c1_informant_os ch09_post_attack_c1_ant_cop ch09_post_attack_c1_bat_cop ch09_post_attack_c1_triage
+== 凯什
+凯什: ch09_cash_thanks ch09_post_attack_b1_cash
+== 其他人
+欧文斯: ch09_post_attack_b1_diner
+马克·张: ch09_post_attack_c1_ace_one
+亚当·布鲁尔: ch09_post_attack_c1_ace_two
+莱德: ch09_post_attack_c1_ryder_intro ch09_post_attack_c1_ryder
+消防队长: ch09_post_attack_c1_firechief
+== 牢房
+民兵: ch09_post_attack_c1_driver
+= 身份公开之后 | 全城已知蝙蝠侠即布鲁斯·韦恩，稻草人在押。
+== 芭芭拉
+@蝙蝠侠与芭芭拉: ch10_b1_or_bm
+其本人: ch10_b1_oracle
+== 警察之间的闲谈
+@交谈: ch10_b1_conv_1 ch10_b1_weapons ch10_informant
+无线电: ch10_b1_comms
+== 警察与蝙蝠侠
+停车场: ch10_c1_ent_*
+楼内: ch10_b1_conv_1_os ch10_b1_weapons_os ch10_b1_lift
+迷恋毒藤女的警察: ch10_b1_ivy_cop
+拘留区: ch10_informant_os ch10_c1_ant_cop ch10_c1_bat_cop ch10_c1_desk_serg ch10_c1_triage
+曾为谜语人效力的警察: ch10_ridd_cop_os
+== 凯什
+凯什: ch10_b1_cash
+== 欧文斯警官
+其本人: ch10_diner_cop
+其本人（已得知自己曾杀人）: ch10_diner_cop_alt
+== 消防员
+队长: ch10_firemen_chief
+队员: ch10_firemen_fireman*
+== 获救者
+马克·张: ch10_c1_ace1
+亚当·布鲁尔: ch10_c1_ace2
+自猪面教授处获救者: ch10_pyg_victims_*
+== 杰克·莱德
+其本人: ch10_c1_ryder_intro ch10_c1_ryder_os
+== 牢房
+民兵: ch10_militia_m8 ch10_driver apc_ch10 checkpoint_ch10 watchtower_ch10
+暴徒: fire_thugs_ch10
+黑火信徒: blackfire_thugs_ch10
+企鹅人混混: ch10_thug_peng_*
+双面人混混: ch10_thug_tf_*
+= 支线中的落网者与获救者 | 随各支线进度变化，与主线无关。
+== 自猪面教授处获救者
+进攻之前: pyg_victims_pre_attack
+进攻时: pyg_victims_attack
+进攻之后: pyg_victims_post_attack
+== 企鹅人混混：每摧毁一座武器库更换一套
+第一个: penguin_cache_1
+第二个: penguin_cache_2
+第三个: penguin_cache_3
+第四个: penguin_cache_4
+第五个: penguin_cache_5
+== 黑火信徒
+仪式之后: blackfire_thugs_ritual_*
+== 人蝠逃脱之后
+@警察与蝙蝠侠: manbat
+= 致电凯什，报告空域与道路已肃清
+== 报告无人机已清除
+@米亚加尼岛: main_cash_aerial_cityx main_cash_ch3_cityx_* main_cash_ch5_cityx_* main_cash_ch7_cityx
+@创始人岛: main_cash_aerial_cityy_* main_cash_ch7_cityy
+@布里克岛: main_cash_aerial_cityz_* main_cash_ch5_cityz_* main_cash_ch7_cityz
+= 任务提示 | 停留过久或走错方向时播放。
+== 蝙蝠侠与小丑
+蝙蝠侠: lockup_car_park
+小丑催促处理支线: joker_reminders_*

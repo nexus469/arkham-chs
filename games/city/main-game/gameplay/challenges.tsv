@@ -1,0 +1,620 @@
+id	scene	speaker	en	zh
+DLCChallenge1/Challenge/C51_Description	DLCChallenge1/Challenge		Fill the meter by fighting enemies, then bank at any time to collect the points you've built up and raise your score. As the meter rises higher the rewards are greater, but so are the risks. Earn the highest score you can before time runs out.	与敌人战斗，填满计量条，随时可以存入，拿到累积的点数，提高分数。计量条越高，奖励越丰厚，风险也越大。在时间用完之前，尽可能取得最高分。
+DLCChallenge1/Challenge/C51_Title	DLCChallenge1/Challenge		The Joker's Carnival	小丑嘉年华
+DLCChallenge2/Challenge/C52_Description	DLCChallenge2/Challenge		Survive as long as you can against an endless wave of enemies.	面对无穷无尽的敌人，尽可能活得更久。
+DLCChallenge2/Challenge/C52_Title	DLCChallenge2/Challenge		Iceberg Lounge VIP Room	冰山俱乐部贵宾室
+DLCChallenge3/Challenge/C53_Description	DLCChallenge3/Challenge		Earn the highest score you can.	尽可能取得最高分。
+DLCChallenge3/Challenge/C53_Title	DLCChallenge3/Challenge		Freight Train	货运列车
+DLCChallenge3/Challenge/C54_Description	DLCChallenge3/Challenge		Clear the room as quickly as possible.	尽快肃清房间。
+DLCChallenge3/Challenge/C54_Title	DLCChallenge3/Challenge		Black Mask	黑面具
+DLCChallenge3/Challenge/C72_Description	DLCChallenge3/Challenge		Use 6 modifiers across 2 levels and acquire every medal.	在2个关卡中使用6个调整项，并获得所有奖牌。
+DLCChallenge3/Challenge/C72_Title	DLCChallenge3/Challenge		Black Mask Campaign	黑面具战役
+DLCChallenge3/Challenge/Destroy	DLCChallenge3/Challenge		Destroy the control box!	摧毁控制盒！
+DLCChallenge3/Challenge/GO	DLCChallenge3/Challenge		GO!	开始！
+DLCChallenge4/Challenge/C55_Description	DLCChallenge4/Challenge		Earn the highest score you can.	尽可能取得最高分。
+DLCChallenge4/Challenge/C55_Title	DLCChallenge4/Challenge		Wayne Manor Armory	韦恩庄园军械库
+DLCChallenge4/Challenge/C56_Description	DLCChallenge4/Challenge		Clear the room as quickly as possible.	尽快肃清房间。
+DLCChallenge4/Challenge/C56_Title	DLCChallenge4/Challenge		Wayne Manor Main Hall	韦恩庄园主厅
+DLCChallenge4/Challenge/C73_Description	DLCChallenge4/Challenge		Use 6 modifiers across 2 levels and acquire every medal.	在2个关卡中使用6个调整项，并获得所有奖牌。
+DLCChallenge4/Challenge/C73_Title	DLCChallenge4/Challenge		Wayne Manor Campaign	韦恩庄园战役
+DLCChallenge5/Challenge/C57_Description	DLCChallenge5/Challenge		Clear the room as quickly as possible.	尽快肃清房间。
+DLCChallenge5/Challenge/C57_Title	DLCChallenge5/Challenge		The Batcave	蝙蝠洞
+GFxUI/Challenge/AverageCombo	GFxUI/Challenge		Average Combo:	平均连击：
+GFxUI/Challenge/BaseScore	GFxUI/Challenge		Base Score	基础分数
+GFxUI/Challenge/BestScore	GFxUI/Challenge		Best Score:	最高分：
+GFxUI/Challenge/BestSingleMoveScore	GFxUI/Challenge		Best Single Move Score:	最高单招分数：
+GFxUI/Challenge/BestTime	GFxUI/Challenge		Best Time:	最快时间：
+GFxUI/Challenge/C11_Title	GFxUI/Challenge		Survival of the Fittest	适者生存
+GFxUI/Challenge/C12_Title	GFxUI/Challenge		Blind Justice	盲目的正义
+GFxUI/Challenge/C13_Title	GFxUI/Challenge		Funhouse Brawl	欢乐屋斗殴
+GFxUI/Challenge/C14_Title	GFxUI/Challenge		Hell's Gate	地狱之门
+GFxUI/Challenge/C15_Title	GFxUI/Challenge		Rooftop Rumble	屋顶乱斗
+GFxUI/Challenge/C16_Title	GFxUI/Challenge		Prison Riot	监狱暴动
+GFxUI/Challenge/C17_Title	GFxUI/Challenge		Survival of the Fittest (Extreme)	适者生存（极限）
+GFxUI/Challenge/C18_Title	GFxUI/Challenge		Blind Justice (Extreme)	盲目的正义（极限）
+GFxUI/Challenge/C19_Title	GFxUI/Challenge		Funhouse Brawl (Extreme)	欢乐屋斗殴（极限）
+GFxUI/Challenge/C20_Title	GFxUI/Challenge		Hell's Gate (Extreme)	地狱之门（极限）
+GFxUI/Challenge/C21_Title	GFxUI/Challenge		Rooftop Rumble (Extreme)	屋顶乱斗（极限）
+GFxUI/Challenge/C22_Title	GFxUI/Challenge		Prison Riot (Extreme)	监狱暴动（极限）
+GFxUI/Challenge/C31_Title	GFxUI/Challenge		Natural Selection	物竞天择
+GFxUI/Challenge/C32_Title	GFxUI/Challenge		Lost City	失落之城
+GFxUI/Challenge/C33_Title	GFxUI/Challenge		Meltdown Mayhem	熔毁大乱
+GFxUI/Challenge/C34_Title	GFxUI/Challenge		Top of the World	世界之巅
+GFxUI/Challenge/C35_Title	GFxUI/Challenge		Police Brutality	警察暴行
+GFxUI/Challenge/C36_Title	GFxUI/Challenge		End of the Line	终点站
+GFxUI/Challenge/C37_Title	GFxUI/Challenge		Natural Selection (Extreme)	物竞天择（极限）
+GFxUI/Challenge/C38_Title	GFxUI/Challenge		Lost City (Extreme)	失落之城（极限）
+GFxUI/Challenge/C39_Title	GFxUI/Challenge		Meltdown Mayhem (Extreme)	熔毁大乱（极限）
+GFxUI/Challenge/C40_Title	GFxUI/Challenge		Top of the World (Extreme)	世界之巅（极限）
+GFxUI/Challenge/C41_Title	GFxUI/Challenge		Police Brutality (Extreme)	警察暴行（极限）
+GFxUI/Challenge/C42_Title	GFxUI/Challenge		End of the Line (Extreme)	终点站（极限）
+GFxUI/Challenge/C51_Title	GFxUI/Challenge		The Joker's Carnival	小丑嘉年华
+GFxUI/Challenge/C52_Title	GFxUI/Challenge		Iceberg Lounge VIP Room	冰山俱乐部贵宾室
+GFxUI/Challenge/C53_Title	GFxUI/Challenge		Freight Train	货运列车
+GFxUI/Challenge/C54_Description	GFxUI/Challenge		Clear the room as quickly as possible.	尽快肃清房间。
+GFxUI/Challenge/C54_Title	GFxUI/Challenge		Black Mask	黑面具
+GFxUI/Challenge/C55_Title	GFxUI/Challenge		Wayne Manor Armory	韦恩庄园军械库
+GFxUI/Challenge/C56_Description	GFxUI/Challenge		Clear the room as quickly as possible.	尽快肃清房间。
+GFxUI/Challenge/C56_Title	GFxUI/Challenge		Wayne Manor Main Hall	韦恩庄园主厅
+GFxUI/Challenge/C57_Description	GFxUI/Challenge		Clear the room as quickly as possible.	尽快肃清房间。
+GFxUI/Challenge/C57_Title	GFxUI/Challenge		The Batcave	蝙蝠洞
+GFxUI/Challenge/C64_Description	GFxUI/Challenge		Use 3 modifiers across 3 levels and acquire every medal.	在3个关卡中使用3个调整项，并获得所有奖牌。
+GFxUI/Challenge/C64_Title	GFxUI/Challenge		Search and Destroy	搜索并摧毁
+GFxUI/Challenge/C65_Description	GFxUI/Challenge		Use 3 modifiers across 3 levels and acquire every medal.	在3个关卡中使用3个调整项，并获得所有奖牌。
+GFxUI/Challenge/C65_Title	GFxUI/Challenge		Street Justice	街头正义
+GFxUI/Challenge/C66_Description	GFxUI/Challenge		Use 4 modifiers across 3 levels and acquire every medal.	在3个关卡中使用4个调整项，并获得所有奖牌。
+GFxUI/Challenge/C66_Title	GFxUI/Challenge		Offensive Maneuvers	攻势行动
+GFxUI/Challenge/C67_Description	GFxUI/Challenge		Use 4 modifiers across 3 levels and acquire every medal.	在3个关卡中使用4个调整项，并获得所有奖牌。
+GFxUI/Challenge/C67_Title	GFxUI/Challenge		City Invader	城市入侵者
+GFxUI/Challenge/C68_Description	GFxUI/Challenge		Use 5 modifiers across 3 levels and acquire every medal.	在3个关卡中使用5个调整项，并获得所有奖牌。
+GFxUI/Challenge/C68_Title	GFxUI/Challenge		Midnight Assault	午夜突袭
+GFxUI/Challenge/C69_Description	GFxUI/Challenge		Use 5 modifiers across 3 levels and acquire every medal.	在3个关卡中使用5个调整项，并获得所有奖牌。
+GFxUI/Challenge/C69_Title	GFxUI/Challenge		Hostile Takeover	恶意接管
+GFxUI/Challenge/C70_Description	GFxUI/Challenge		Use 6 modifiers across 3 levels and acquire every medal.	在3个关卡中使用6个调整项，并获得所有奖牌。
+GFxUI/Challenge/C70_Title	GFxUI/Challenge		Double Jeopardy	双重危险
+GFxUI/Challenge/C71_Description	GFxUI/Challenge		Use 6 modifiers across 3 levels and acquire every medal.	在3个关卡中使用6个调整项，并获得所有奖牌。
+GFxUI/Challenge/C71_Title	GFxUI/Challenge		Ruthless Vengeance	无情复仇
+GFxUI/Challenge/C72_Description	GFxUI/Challenge		Use 6 modifiers across 2 levels and acquire every medal.	在2个关卡中使用6个调整项，并获得所有奖牌。
+GFxUI/Challenge/C72_Title	GFxUI/Challenge		Black Mask Campaign	黑面具战役
+GFxUI/Challenge/C73_Description	GFxUI/Challenge		Use 6 modifiers across 2 levels and acquire every medal.	在2个关卡中使用6个调整项，并获得所有奖牌。
+GFxUI/Challenge/C73_Title	GFxUI/Challenge		Wayne Manor Campaign	韦恩庄园战役
+GFxUI/Challenge/C74_Title	GFxUI/Challenge		Combat Expert	格斗专家
+GFxUI/Challenge/C75_Title	GFxUI/Challenge		Predator Expert	猎手专家
+GFxUI/Challenge/C76_Title	GFxUI/Challenge		Combat Master	格斗大师
+GFxUI/Challenge/C77_Title	GFxUI/Challenge		Predator Master	猎手大师
+GFxUI/Challenge/CampaignComplete	GFxUI/Challenge		Campaign Complete	战役完成
+GFxUI/Challenge/CampaignLocked	GFxUI/Challenge		Campaign Locked	战役未解锁
+GFxUI/Challenge/CampaignMastered	GFxUI/Challenge		Campaign Mastered	战役精通
+GFxUI/Challenge/CampaignProgress	GFxUI/Challenge		CAMPAIGN PROGRESS	战役进度
+GFxUI/Challenge/CampaignUnlocked	GFxUI/Challenge		CAMPAIGN UNLOCKED	战役已解锁
+GFxUI/Challenge/ChallengeBonus	GFxUI/Challenge		Perfect Fight Bonus	完美战斗奖励
+GFxUI/Challenge/ChallengeStatNameCombat0	GFxUI/Challenge		Strikes	打击
+GFxUI/Challenge/ChallengeStatNameCombat1	GFxUI/Challenge		Counters	反击
+GFxUI/Challenge/ChallengeStatNameCombat2	GFxUI/Challenge		Stuns	击晕
+GFxUI/Challenge/ChallengeStatNameCombat3	GFxUI/Challenge		Specials	特殊技
+GFxUI/Challenge/ChallengeStatNameCombat4	GFxUI/Challenge		KOs	击昏
+GFxUI/Challenge/CombatComplete	GFxUI/Challenge		COMBAT COMPLETE	战斗完成
+GFxUI/Challenge/Combo	GFxUI/Challenge		Combo	连击
+GFxUI/Challenge/CombosAchieved	GFxUI/Challenge		Combos Achieved:	达成连击：
+GFxUI/Challenge/DarkKnightBonus	GFxUI/Challenge		Perfect Round Bonus	完美回合奖励
+GFxUI/Challenge/EndlessBonus	GFxUI/Challenge		Flawless Freeflow Bonus	完美自由流奖励
+GFxUI/Challenge/Endurance	GFxUI/Challenge		Endurance Round	耐力回合
+GFxUI/Challenge/GadgetVariationBonus	GFxUI/Challenge		Gadget Variation Bonus	装备多样性奖励
+GFxUI/Challenge/LeaderboardEmpty	GFxUI/Challenge		This Leaderboard is currently empty.	此排行榜目前为空。
+GFxUI/Challenge/LeaderboardNoRanking	GFxUI/Challenge		You have not recorded a result on this Leaderboard yet.	你在此排行榜上还没有成绩。
+GFxUI/Challenge/LeaderboardTitleFriends	GFxUI/Challenge		Leaderboard - Friends Only	排行榜 - 仅好友
+GFxUI/Challenge/LeaderboardTitleMe	GFxUI/Challenge		Leaderboard - My Rank	排行榜 - 我的排名
+GFxUI/Challenge/LeaderboardTitleRanked	GFxUI/Challenge		Leaderboard - Top 100	排行榜 - 前100名
+GFxUI/Challenge/Locked	GFxUI/Challenge		Challenge Locked	挑战未解锁
+GFxUI/Challenge/MaxCombo	GFxUI/Challenge		Highest Combo:	最高连击：
+GFxUI/Challenge/Medal	GFxUI/Challenge		Medal	奖牌
+GFxUI/Challenge/Medals	GFxUI/Challenge		MEDALS:	奖牌：
+GFxUI/Challenge/MedalsCollected	GFxUI/Challenge		Earned Riddler Medals:	已获得谜语人奖牌：
+GFxUI/Challenge/MoveName	GFxUI/Challenge		Move Name	招式名称
+GFxUI/Challenge/NewHighScore	GFxUI/Challenge		NEW HIGH SCORE!	新的最高分！
+GFxUI/Challenge/NewLeaderboardScore	GFxUI/Challenge		NEW PERSONAL BEST!	刷新个人最佳！
+GFxUI/Challenge/PointsForMove	GFxUI/Challenge		Total Points	总分
+GFxUI/Challenge/PredGoal_0_Desc	GFxUI/Challenge		Explode a weak wall into a henchman to knock him out.	炸开脆弱的墙壁，击昏一名手下。
+GFxUI/Challenge/PredGoal_100	GFxUI/Challenge		Knock Knock	咚咚咚
+GFxUI/Challenge/PredGoal_100_Desc	GFxUI/Challenge		Distract a henchman with a Batarang thrown in the environment and then perform a Silent Takedown while he is distracted.	把蝙蝠镖扔到环境中引开一名手下的注意，趁他分心时施展一次无声击倒。
+GFxUI/Challenge/PredGoal_101	GFxUI/Challenge		Fire Hazard	火灾隐患
+GFxUI/Challenge/PredGoal_101_Desc	GFxUI/Challenge		Batarang a fire extinguisher and silently take down a henchman caught up in the smoke.	用蝙蝠镖击中灭火器，再无声击倒困在烟雾中的手下。
+GFxUI/Challenge/PredGoal_102	GFxUI/Challenge		Window Pain	窗痛难忍
+GFxUI/Challenge/PredGoal_102_Desc	GFxUI/Challenge		Perform a Takedown through a glass window.	隔着玻璃窗施展一次击倒。
+GFxUI/Challenge/PredGoal_103	GFxUI/Challenge		Bola'd Over	一索撂倒
+GFxUI/Challenge/PredGoal_103_Desc	GFxUI/Challenge		Knock down a henchman with the Bolas and then finish him off with a ground takedown.	用流星索打倒一名手下，再用地面击倒解决他。
+GFxUI/Challenge/PredGoal_104	GFxUI/Challenge		Mind Your Head	小心脑袋
+GFxUI/Challenge/PredGoal_104_Desc	GFxUI/Challenge		Knock down a henchman with a Shuriken and then finish him off with a ground takedown.	用手里剑打倒一名手下，再用地面击倒解决他。
+GFxUI/Challenge/PredGoal_105	GFxUI/Challenge		Mind Your Head	小心脑袋
+GFxUI/Challenge/PredGoal_105_Desc	GFxUI/Challenge		Knock down a henchman with a Wing Ding and then finish him off with a ground takedown.	用夜翼镖打倒一名手下，再用地面击倒解决他。
+GFxUI/Challenge/PredGoal_106	GFxUI/Challenge		Knock Knock	咚咚咚
+GFxUI/Challenge/PredGoal_106_Desc	GFxUI/Challenge		Distract a henchman with the Bolas thrown in the environment and then perform a Silent Takedown while he is distracted.	把流星索扔到环境中引开一名手下的注意，趁他分心时施展一次无声击倒。
+GFxUI/Challenge/PredGoal_107	GFxUI/Challenge		Knock Knock	咚咚咚
+GFxUI/Challenge/PredGoal_107_Desc	GFxUI/Challenge		Distract a henchman with a Shuriken thrown in the environment and then perform a Silent Takedown while he is distracted.	把手里剑扔到环境中引开一名手下的注意，趁他分心时施展一次无声击倒。
+GFxUI/Challenge/PredGoal_108	GFxUI/Challenge		Knock Knock	咚咚咚
+GFxUI/Challenge/PredGoal_108_Desc	GFxUI/Challenge		Distract a henchman with a Wing Ding thrown in the environment and then perform a Silent Takedown while he is distracted.	把夜翼镖扔到环境中引开一名手下的注意，趁他分心时施展一次无声击倒。
+GFxUI/Challenge/PredGoal_109	GFxUI/Challenge		Fire Hazard	火灾隐患
+GFxUI/Challenge/PredGoal_109_Desc	GFxUI/Challenge		Use the Bolas on a fire extinguisher and silently take down a henchman caught up in the smoke.	对灭火器使用流星索，再无声击倒困在烟雾中的手下。
+GFxUI/Challenge/PredGoal_10_Desc	GFxUI/Challenge		Kick 3 henchmen in one move using the Line Launcher.	用绳索发射器一次踢中3名手下。
+GFxUI/Challenge/PredGoal_110	GFxUI/Challenge		Fire Hazard	火灾隐患
+GFxUI/Challenge/PredGoal_110_Desc	GFxUI/Challenge		Use a Shuriken on a fire extinguisher and silently take down a henchman caught up in the smoke.	对灭火器使用手里剑，再无声击倒困在烟雾中的手下。
+GFxUI/Challenge/PredGoal_111	GFxUI/Challenge		Fire Hazard	火灾隐患
+GFxUI/Challenge/PredGoal_111_Desc	GFxUI/Challenge		Use a Wing Ding on a fire extinguisher and silently take down a henchman caught up in the smoke.	对灭火器使用夜翼镖，再无声击倒困在烟雾中的手下。
+GFxUI/Challenge/PredGoal_112	GFxUI/Challenge		High Speed Impact	高速冲击
+GFxUI/Challenge/PredGoal_112_Desc	GFxUI/Challenge		Use a boosted Remote Shuriken to knock a henchman over an edge.	用加速的遥控手里剑把一名手下撞下边缘。
+GFxUI/Challenge/PredGoal_113	GFxUI/Challenge		Whip Into Shape	鞭策成器
+GFxUI/Challenge/PredGoal_113_Desc	GFxUI/Challenge		Trip up a henchman with the Whip and then finish him off with a ground takedown.	用长鞭绊倒一名手下，再用地面击倒解决他。
+GFxUI/Challenge/PredGoal_11_Desc	GFxUI/Challenge		Knock down 3 henchmen with one Remote Control Batarang.	用一枚遥控蝙蝠镖打倒3名手下。
+GFxUI/Challenge/PredGoal_12_Desc	GFxUI/Challenge		Use the Sonic Shock Batarang to pacify a henchman. (Upgrade required)	用音波电击蝙蝠镖制服一名手下（需升级）。
+GFxUI/Challenge/PredGoal_13_Desc	GFxUI/Challenge		Use the Triple Batarang to knock down 3 henchmen with one throw.	用三重蝙蝠镖一次打倒3名手下。
+GFxUI/Challenge/PredGoal_14_Desc	GFxUI/Challenge		Use the Line Launcher to kick a henchman off an edge and knock him out.	用绳索发射器把一名手下踢下边缘，将其击昏。
+GFxUI/Challenge/PredGoal_15_Desc	GFxUI/Challenge		Exit a floor grate and approach silently to take down a henchman.	离开地板格栅，悄悄接近并击倒一名手下。
+GFxUI/Challenge/PredGoal_16_Desc	GFxUI/Challenge		Using the Ultra Batclaw, pull the floor out from under a henchman.	用强力蝙蝠爪抽走一名手下脚下的地板。
+GFxUI/Challenge/PredGoal_17_Desc	GFxUI/Challenge		Using the Ultra Batclaw, pull the floor out from under 2 henchmen.	用强力蝙蝠爪抽走2名手下脚下的地板。
+GFxUI/Challenge/PredGoal_18_Desc	GFxUI/Challenge		Using the Ultra Batclaw, pull the floor out from under 3 henchmen.	用强力蝙蝠爪抽走3名手下脚下的地板。
+GFxUI/Challenge/PredGoal_19_Desc	GFxUI/Challenge		Sneak up behind a henchman and perform a Silent Takedown.	悄悄绕到一名手下背后，施展一次无声击倒。
+GFxUI/Challenge/PredGoal_1_Desc	GFxUI/Challenge		Knock down a henchman with a Batarang and then finish him off with a ground takedown.	用蝙蝠镖打倒一名手下，再用地面击倒解决他。
+GFxUI/Challenge/PredGoal_20_Desc	GFxUI/Challenge		While hanging from a ledge, grab a henchman and pull him down over the edge.	悬挂在边缘时，抓住一名手下，把他拉下边缘。
+GFxUI/Challenge/PredGoal_21_Desc	GFxUI/Challenge		Use Corner Cover to hide and then take down an approaching henchman.	用转角掩体藏身，再击倒靠近的手下。
+GFxUI/Challenge/PredGoal_22_Desc	GFxUI/Challenge		Smash through a glass ceiling onto a henchman below to take him down.	撞破玻璃天花板，落到下方的手下身上，将其击倒。
+GFxUI/Challenge/PredGoal_23_Desc	GFxUI/Challenge		Perform an Inverted Takedown from a vantage point.	从制高点施展一次倒挂击倒。
+GFxUI/Challenge/PredGoal_24_Desc	GFxUI/Challenge		Drop down on top of a henchman and then knock him out on the ground.	落到一名手下身上，再趁他倒地时将其击昏。
+GFxUI/Challenge/PredGoal_25_Desc	GFxUI/Challenge		Punch an armed henchman.	拳击一名持枪的手下。
+GFxUI/Challenge/PredGoal_26_Desc	GFxUI/Challenge		Use the Ultra Batclaw to pull a wall down on a henchman.	用强力蝙蝠爪拉倒墙壁，砸中一名手下。
+GFxUI/Challenge/PredGoal_27_Desc	GFxUI/Challenge		Appear out of nowhere to surprise a terrified henchman.	突然现身，吓到一名惊恐的手下。
+GFxUI/Challenge/PredGoal_28_Desc	GFxUI/Challenge		Spray the Explosive Gel on the ground and detonate it to stun a patrolling enemy (Auto Proximity Detonation required).	把爆炸凝胶喷在地上并引爆，震晕巡逻的敌人（需自动感应引爆）。
+GFxUI/Challenge/PredGoal_29_Desc	GFxUI/Challenge		Take out the armored henchman first.	先解决有护甲的手下。
+GFxUI/Challenge/PredGoal_2_Desc	GFxUI/Challenge		Glide kick a henchman and then knock him out on the ground.	用滑翔踢踢中一名手下，再趁他倒地时将其击昏。
+GFxUI/Challenge/PredGoal_30_Desc	GFxUI/Challenge		Punch any three different armed henchmen.	拳击三名不同的持枪手下。
+GFxUI/Challenge/PredGoal_31_Desc	GFxUI/Challenge		Take down all of the henchmen without taking damage.	毫发无伤地击倒所有手下。
+GFxUI/Challenge/PredGoal_32_Desc	GFxUI/Challenge		Leave the henchman with the Jammer backpack until last.	把背着干扰背包的手下留到最后。
+GFxUI/Challenge/PredGoal_33_Desc	GFxUI/Challenge		When a henchman climbs to the top of a ladder, send him flying back down.	等一名手下爬到梯子顶端，再把他打飞下去。
+GFxUI/Challenge/PredGoal_34_Desc	GFxUI/Challenge		Perform an Inverted Takedown from a vantage point through the glass ceiling.	从制高点穿过玻璃天花板，施展一次倒挂击倒。
+GFxUI/Challenge/PredGoal_35_Desc	GFxUI/Challenge		During a Silent Takedown perform a Knockout Smash to takedown the henchman instantly.	施展无声击倒时使用重拳击昏，立即击倒手下。
+GFxUI/Challenge/PredGoal_36_Desc	GFxUI/Challenge		While standing on a ledge directly above your target, perform a Reverse Ledge Takedown on the henchman below you.	站在目标正上方的边缘时，对下方的手下施展一次反向边缘击倒。
+GFxUI/Challenge/PredGoal_37_Desc	GFxUI/Challenge		Hanging Disarm Takedown	倒挂缴械击倒
+GFxUI/Challenge/PredGoal_38_Desc	GFxUI/Challenge		While hanging from a ledge, grab two henchmen simultaneously and pull them down over the ledge.	悬挂在边缘时，同时抓住两名手下，把他们拉下边缘。
+GFxUI/Challenge/PredGoal_39_Desc	GFxUI/Challenge		Sneak up behind two henchmen and perform a Double Takedown.	悄悄绕到两名手下背后，施展一次双重击倒。
+GFxUI/Challenge/PredGoal_3_Desc	GFxUI/Challenge		Take down three henchmen at once with one wall using Explosive Gel.	用爆炸凝胶炸开一面墙，一次击倒三名手下。
+GFxUI/Challenge/PredGoal_40_Desc	GFxUI/Challenge		Double Vantage Point Takedown	双重制高点击倒
+GFxUI/Challenge/PredGoal_41_Desc	GFxUI/Challenge		Perform a Takedown while travelling on the Line Launcher.	用绳索发射器滑行时施展一次击倒。
+GFxUI/Challenge/PredGoal_42_Desc	GFxUI/Challenge		Swing Kick then Ground Takedown	先摆荡踢，再地面击倒
+GFxUI/Challenge/PredGoal_43_Desc	GFxUI/Challenge		Perform a Takedown through a Weak Wooden Wall.	穿过脆弱的木墙施展一次击倒。
+GFxUI/Challenge/PredGoal_44_Desc	GFxUI/Challenge		While climbing on the ceiling perform a Takedown on an enemy below you.	在天花板上攀爬时，对下方的敌人施展一次击倒。
+GFxUI/Challenge/PredGoal_45_Desc	GFxUI/Challenge		Perform a Pounce Attack on a henchman and then knock him out on the ground.	对一名手下施展一次猛扑攻击，再趁他倒地时将其击昏。
+GFxUI/Challenge/PredGoal_46_Desc	GFxUI/Challenge		Knock down an enemy with the Caltrops and then take him down.	用地刺绊倒一名敌人，再将其击倒。
+GFxUI/Challenge/PredGoal_47_Desc	GFxUI/Challenge		While climbing on the ceiling perform a Takedown on an enemy above you.	在天花板上攀爬时，对上方的敌人施展一次击倒。
+GFxUI/Challenge/PredGoal_48	GFxUI/Challenge		Boomerang Batarang	回旋蝙蝠镖
+GFxUI/Challenge/PredGoal_48_Desc	GFxUI/Challenge		Knock down a henchman with the Reverse Batarang and then take him down with a Silent Takedown as he looks the wrong way for Batman.	用回旋蝙蝠镖打倒一名手下，趁他朝错误方向寻找蝙蝠侠时施展无声击倒。
+GFxUI/Challenge/PredGoal_49	GFxUI/Challenge		Boom Box	爆炸箱
+GFxUI/Challenge/PredGoal_49_Desc	GFxUI/Challenge		Use Explosive Gel to stun a henchman getting a weapon from a Weapons Crate.	用爆炸凝胶震晕一名正从武器箱取武器的手下。
+GFxUI/Challenge/PredGoal_4_Desc	GFxUI/Challenge		Take down 2 henchmen with 2 different walls at once using Explosive Gel.	用爆炸凝胶同时炸开2面不同的墙，击倒2名手下。
+GFxUI/Challenge/PredGoal_50	GFxUI/Challenge		Confiscated Weapon	没收武器
+GFxUI/Challenge/PredGoal_50_Desc	GFxUI/Challenge		Use the Batclaw to disarm a henchman, then take him down (upgrade required).	用蝙蝠爪缴下一名手下的武器，再将其击倒（需升级）。
+GFxUI/Challenge/PredGoal_51	GFxUI/Challenge		Get Over Here	给我过来
+GFxUI/Challenge/PredGoal_51_Desc	GFxUI/Challenge		Use the Batclaw to pull a henchman through a window.	用蝙蝠爪把一名手下从窗户拉出来。
+GFxUI/Challenge/PredGoal_52	GFxUI/Challenge		Line Drive	直线冲刺
+GFxUI/Challenge/PredGoal_52_Desc	GFxUI/Challenge		Kick 1 henchman using the Line Launcher.	用绳索发射器踢中1名手下。
+GFxUI/Challenge/PredGoal_53	GFxUI/Challenge		Rope-a-Dope	绳上诱敌
+GFxUI/Challenge/PredGoal_53_Desc	GFxUI/Challenge		While on a Line Launcher wire walk, perform a Drop Attack on a henchman.	在绳索发射器的钢索上行走时，对一名手下施展一次坠落攻击。
+GFxUI/Challenge/PredGoal_54	GFxUI/Challenge		Switch Hitter	左右开弓
+GFxUI/Challenge/PredGoal_54_Desc	GFxUI/Challenge		Kick one henchman while on the Line Launcher, then fire the Line Launcher again from the current line and kick a different henchman.	用绳索发射器滑行时踢中一名手下，再从当前绳索上再次发射，踢中另一名手下。
+GFxUI/Challenge/PredGoal_55	GFxUI/Challenge		Shock Tactics	电击战术
+GFxUI/Challenge/PredGoal_55_Desc	GFxUI/Challenge		Shoot a henchman with the REC Gadget and cause him to fire into the air, scaring another henchman.	用遥控电荷枪射击一名手下，使他朝天开枪，吓到另一名手下。
+GFxUI/Challenge/PredGoal_56	GFxUI/Challenge		Human Cannonball	人肉炮弹
+GFxUI/Challenge/PredGoal_56_Desc	GFxUI/Challenge		Shoot an Armored henchman with the REC Gadget to send him flying back into another henchman	用遥控电荷枪射击一名有护甲的手下，使他飞出去撞上另一名手下
+GFxUI/Challenge/PredGoal_57	GFxUI/Challenge		Freeze Frame	冰冻定格
+GFxUI/Challenge/PredGoal_57_Desc	GFxUI/Challenge		Use the Freeze Blast on a henchman, then take him down while frozen.	对一名手下使用冰冻弹，趁他冻住时将其击倒。
+GFxUI/Challenge/PredGoal_58	GFxUI/Challenge		Cold War	冷战
+GFxUI/Challenge/PredGoal_58_Desc	GFxUI/Challenge		Use the Freeze Cluster Grenade to immobilize three or more henchmen at one time (upgrade required).	用冰冻集束弹同时定住三名以上手下（需升级）。
+GFxUI/Challenge/PredGoal_59	GFxUI/Challenge		Frozen Assets	冻结资产
+GFxUI/Challenge/PredGoal_59_Desc	GFxUI/Challenge		Use the Freeze Blast to immobilize a henchman getting a weapon from a weapons crate, then take him down.	用冰冻弹定住一名正从武器箱取武器的手下，再将其击倒。
+GFxUI/Challenge/PredGoal_5_Desc	GFxUI/Challenge		Take down 3 henchmen with 3 different walls at once using Explosive Gel.	用爆炸凝胶同时炸开3面不同的墙，击倒3名手下。
+GFxUI/Challenge/PredGoal_60	GFxUI/Challenge		Smoke Detector	烟雾探测器
+GFxUI/Challenge/PredGoal_60_Desc	GFxUI/Challenge		Use the Smoke Pellet to create a smoke cloud and take down a henchman as he panics in the smoke.	用烟雾弹制造烟雾，击倒在烟雾中惊慌失措的手下。
+GFxUI/Challenge/PredGoal_61	GFxUI/Challenge		Fists of Fury	狂怒铁拳
+GFxUI/Challenge/PredGoal_61_Desc	GFxUI/Challenge		Take down a henchman with a Beat Down.	用猛击放倒一名手下。
+GFxUI/Challenge/PredGoal_62	GFxUI/Challenge		Have a Nice Trip	一路走好
+GFxUI/Challenge/PredGoal_62_Desc	GFxUI/Challenge		Slide into a henchman and then knock him out on the ground.	滑铲撞倒一名手下，再趁他倒地时将其击昏。
+GFxUI/Challenge/PredGoal_63	GFxUI/Challenge		Choke Slam	锁喉摔
+GFxUI/Challenge/PredGoal_63_Desc	GFxUI/Challenge		Use the Dive Bomb Tackle to knock down a henchman, then take him out on the ground.	用俯冲扑击撞倒一名手下，再趁他倒地时将其解决。
+GFxUI/Challenge/PredGoal_64	GFxUI/Challenge		Deep Impact	天地大冲撞
+GFxUI/Challenge/PredGoal_64_Desc	GFxUI/Challenge		Use the Shock Wave Attack on two or more henchman (upgrade required).	对两名以上手下使用冲击波攻击（需升级）。
+GFxUI/Challenge/PredGoal_65	GFxUI/Challenge		Venting Anger	通风泄愤
+GFxUI/Challenge/PredGoal_65_Desc	GFxUI/Challenge		Perform a Takedown through a vent cover on a henchman.	隔着通风口盖板对一名手下施展一次击倒。
+GFxUI/Challenge/PredGoal_66	GFxUI/Challenge		Grate Moves	格外精彩
+GFxUI/Challenge/PredGoal_66_Desc	GFxUI/Challenge		While in a floor grate perform a Takedown on a henchman.	身处地板格栅中时，对一名手下施展一次击倒。
+GFxUI/Challenge/PredGoal_67	GFxUI/Challenge		Three of a Kind	三连
+GFxUI/Challenge/PredGoal_67_Desc	GFxUI/Challenge		Perform a 3 hit combo.	打出3连击。
+GFxUI/Challenge/PredGoal_68	GFxUI/Challenge		Crazy Eights	疯狂八连
+GFxUI/Challenge/PredGoal_68_Desc	GFxUI/Challenge		Perform an 8 hit combo.	打出8连击。
+GFxUI/Challenge/PredGoal_69	GFxUI/Challenge		Batarang Boost Armored Thug	加速蝙蝠镖撞护甲混混
+GFxUI/Challenge/PredGoal_69_Desc	GFxUI/Challenge		Use a Remote Batarang Boost to knock down an armored henchman and then take him down.	用加速的遥控蝙蝠镖撞倒一名有护甲的手下，再将其击倒。
+GFxUI/Challenge/PredGoal_6_Desc	GFxUI/Challenge		Line Launch through a window into a henchman on the other side.	用绳索发射器穿过窗户，撞上另一侧的手下。
+GFxUI/Challenge/PredGoal_70	GFxUI/Challenge		High Speed Impact	高速冲击
+GFxUI/Challenge/PredGoal_70_Desc	GFxUI/Challenge		Use a boosted Remote Batarang to knock a henchman over an edge.	用加速的遥控蝙蝠镖把一名手下撞下边缘。
+GFxUI/Challenge/PredGoal_71	GFxUI/Challenge		Chaos Theory	混沌理论
+GFxUI/Challenge/PredGoal_71_Desc	GFxUI/Challenge		Perform an Inverted Takedown from a vantage point on a Thermal henchman.	从制高点对一名配有热成像护目镜的手下施展一次倒挂击倒。
+GFxUI/Challenge/PredGoal_72	GFxUI/Challenge		Mined Your Step	雷区漫步
+GFxUI/Challenge/PredGoal_72_Desc	GFxUI/Challenge		Detonate a mine using the Mine Detonator as a henchman walks over it. (Upgrade required)	趁一名手下走过时，用地雷引爆器引爆地雷（需升级）。
+GFxUI/Challenge/PredGoal_73	GFxUI/Challenge		Combat Floor KO	战斗地面击昏
+GFxUI/Challenge/PredGoal_73_Desc	GFxUI/Challenge		Combat Floor KO	战斗地面击昏
+GFxUI/Challenge/PredGoal_74	GFxUI/Challenge		Floor Grab	地板下抓取
+GFxUI/Challenge/PredGoal_74_Desc	GFxUI/Challenge		Floor Grab	地板下抓取
+GFxUI/Challenge/PredGoal_75	GFxUI/Challenge		Punch KO	出拳击昏
+GFxUI/Challenge/PredGoal_75_Desc	GFxUI/Challenge		Punch KO	出拳击昏
+GFxUI/Challenge/PredGoal_76	GFxUI/Challenge		Stick Up	棍棒打劫
+GFxUI/Challenge/PredGoal_76_Desc	GFxUI/Challenge		Knock down 1 henchman with the Escrima Stick, then take him down.	用短棍打倒1名手下，再将其击倒。
+GFxUI/Challenge/PredGoal_77	GFxUI/Challenge		Triple Ricochet	三重弹射
+GFxUI/Challenge/PredGoal_77_Desc	GFxUI/Challenge		Knock down 3 henchmen at once with the Escrima Stick.	用短棍一次打倒3名手下。
+GFxUI/Challenge/PredGoal_78	GFxUI/Challenge		Pound the Beat	砸出节拍
+GFxUI/Challenge/PredGoal_78_Desc	GFxUI/Challenge		Knock down 1 henchman with the Electrical Blast, then take him down.	用电流冲击打倒1名手下，再将其击倒。
+GFxUI/Challenge/PredGoal_79	GFxUI/Challenge		Triple Header	三连战
+GFxUI/Challenge/PredGoal_79_Desc	GFxUI/Challenge		Use the Electrical Blast attack on three or more henchmen.	对三名以上手下使用电流冲击。
+GFxUI/Challenge/PredGoal_7_Desc	GFxUI/Challenge		Batclaw a henchman and pull him off a walkway to take him down.	用蝙蝠爪钩住一名手下，把他拉下走道，将其击倒。
+GFxUI/Challenge/PredGoal_80	GFxUI/Challenge		Bowled Over	人仰马翻
+GFxUI/Challenge/PredGoal_80_Desc	GFxUI/Challenge		Sneak up behind a henchman and knock him off of a walkway with the Electrical Blast.	悄悄绕到一名手下背后，用电流冲击把他轰下走道。
+GFxUI/Challenge/PredGoal_81	GFxUI/Challenge		Bullseye	正中靶心
+GFxUI/Challenge/PredGoal_81_Desc	GFxUI/Challenge		Shoot a henchman in the body with the Wrist Dart to stun them, then perform a ground takedown.	用腕镖射中一名手下的身体，使其眩晕，再施展一次地面击倒。
+GFxUI/Challenge/PredGoal_82	GFxUI/Challenge		Head Shot	爆头
+GFxUI/Challenge/PredGoal_82_Desc	GFxUI/Challenge		Shoot a henchman in the head with the Wrist Dart for a one-hit takedown.	用腕镖射中一名手下的头部，一击放倒。
+GFxUI/Challenge/PredGoal_83	GFxUI/Challenge		Triple Head Shot	三连爆头
+GFxUI/Challenge/PredGoal_83_Desc	GFxUI/Challenge		Shoot 3 henchmen in the head with the Wrist Dart for one-hit takedowns.	用腕镖射中3名手下的头部，一击一个放倒。
+GFxUI/Challenge/PredGoal_84	GFxUI/Challenge		Shield Bash	盾牌猛击
+GFxUI/Challenge/PredGoal_84_Desc	GFxUI/Challenge		Knock a henchman down with the Shield Bash and then take him down.	用盾牌猛击撞倒一名手下，再将其击倒。
+GFxUI/Challenge/PredGoal_85	GFxUI/Challenge		Bullet Shield	防弹盾
+GFxUI/Challenge/PredGoal_85_Desc	GFxUI/Challenge		Block a henchman's bullets before performing a Shield Bash, then take them down.	先挡住一名手下的子弹，再施展盾牌猛击，然后将其击倒。
+GFxUI/Challenge/PredGoal_86	GFxUI/Challenge		Shield Smash	盾牌重砸
+GFxUI/Challenge/PredGoal_86_Desc	GFxUI/Challenge		Use a Shield Bash to knock a henchman off of a ledge.	用盾牌猛击把一名手下撞下边缘。
+GFxUI/Challenge/PredGoal_87	GFxUI/Challenge		Zip Kick	飞索踢
+GFxUI/Challenge/PredGoal_87_Desc	GFxUI/Challenge		Knock a henchman down with the Zip Kick and then take him down.	用飞索踢把一名手下踢倒，再将其击倒。
+GFxUI/Challenge/PredGoal_88	GFxUI/Challenge		Zip Kick Off	飞索踢下台
+GFxUI/Challenge/PredGoal_88_Desc	GFxUI/Challenge		Use the Zip Kick to knock a henchman off of a walkway.	用飞索踢把一名手下踢下走道。
+GFxUI/Challenge/PredGoal_89	GFxUI/Challenge		Zip Kick Bowling	飞索踢保龄球
+GFxUI/Challenge/PredGoal_89_Desc	GFxUI/Challenge		Zip Kick a henchman into another henchman.	用飞索踢把一名手下踢向另一名手下。
+GFxUI/Challenge/PredGoal_8_Desc	GFxUI/Challenge		Use the Ultra Batclaw to pull 3 henchmen off a walkway at once, taking them all out.	用强力蝙蝠爪一次把3名手下拉下走道，将他们全部解决。
+GFxUI/Challenge/PredGoal_90	GFxUI/Challenge		Snap Flashed	闪光一击
+GFxUI/Challenge/PredGoal_90_Desc	GFxUI/Challenge		Knock down 1 henchman with a Snap Flash and then take him down.	用闪光贴片震倒1名手下，再将其击倒。
+GFxUI/Challenge/PredGoal_91	GFxUI/Challenge		Triple Snap Flashed	三重闪光
+GFxUI/Challenge/PredGoal_91_Desc	GFxUI/Challenge		Knock down 3 henchmen with a Snap Flash.	用闪光贴片震倒3名手下。
+GFxUI/Challenge/PredGoal_92	GFxUI/Challenge		Snap Flash Trap	闪光陷阱
+GFxUI/Challenge/PredGoal_92_Desc	GFxUI/Challenge		Place a Snap Flash on a stunned henchman, then use it to knock down a different henchman.	把闪光贴片贴在一名眩晕的手下身上，再用它震倒另一名手下。
+GFxUI/Challenge/PredGoal_93	GFxUI/Challenge		Gun Thief	偷枪贼
+GFxUI/Challenge/PredGoal_93_Desc	GFxUI/Challenge		Disarm a henchman with an aimed Whip attack.	用长鞭瞄准攻击，缴下一名手下的武器。
+GFxUI/Challenge/PredGoal_94	GFxUI/Challenge		Cat Fight	猫斗
+GFxUI/Challenge/PredGoal_94_Desc	GFxUI/Challenge		Perform a Beatdown on an armed henchman.	对一名持枪手下施展一次猛击。
+GFxUI/Challenge/PredGoal_95	GFxUI/Challenge		Lone Gunman	孤胆枪手
+GFxUI/Challenge/PredGoal_95_Desc	GFxUI/Challenge		While climbing on the ceiling, perform a Takedown on a sniper above you.	在天花板上攀爬时，对上方的狙击手施展一次击倒。
+GFxUI/Challenge/PredGoal_96	GFxUI/Challenge		Weapon Jam	枪械卡壳
+GFxUI/Challenge/PredGoal_96_Desc	GFxUI/Challenge		Use the Disruptor on one henchman's gun, let him try to use it and then take him down (upgrade required).	对一名手下的枪使用干扰器，等他试图开枪，再将其击倒（需升级）。
+GFxUI/Challenge/PredGoal_97	GFxUI/Challenge		Take the Bait	愿者上钩
+GFxUI/Challenge/PredGoal_97_Desc	GFxUI/Challenge		Attract a henchman over to a position using the Sonic Batarang and then perform a Silent Takedown (upgrade required).	用音波蝙蝠镖把一名手下引到某处，再施展一次无声击倒（需升级）。
+GFxUI/Challenge/PredGoal_98	GFxUI/Challenge		Perpetual Motion	永动不息
+GFxUI/Challenge/PredGoal_98_Desc	GFxUI/Challenge		Shoot an armored henchman with the REC Gadget and send him over an edge to knock him out.	用遥控电荷枪射击一名有护甲的手下，使他飞下边缘，将其击昏。
+GFxUI/Challenge/PredGoal_99	GFxUI/Challenge		Bringing Down the Roof	天塌下来
+GFxUI/Challenge/PredGoal_99_Desc	GFxUI/Challenge		Explode a weak ceiling onto a henchman to knock him out.	炸塌脆弱的天花板，砸中一名手下，将其击昏。
+GFxUI/Challenge/PredGoal_9_Desc	GFxUI/Challenge		Kick 2 henchmen in one move using the Line Launcher.	用绳索发射器一次踢中2名手下。
+GFxUI/Challenge/PredGoal_Desc	GFxUI/Challenge		Perform a Boomerang Batarang knock-out and then perform a Takedown.	先用回旋蝙蝠镖击昏敌人，再施展一次击倒。
+GFxUI/Challenge/PredatorComplete	GFxUI/Challenge		CHALLENGE COMPLETE	挑战完成
+GFxUI/Challenge/PredatorEventColumn	GFxUI/Challenge		Takedown	击倒
+GFxUI/Challenge/PredatorTimeColumn	GFxUI/Challenge		Time	时间
+GFxUI/Challenge/Predgoal_0	GFxUI/Challenge		Blast Zone	爆破区
+GFxUI/Challenge/Predgoal_1	GFxUI/Challenge		Mind your Head	小心脑袋
+GFxUI/Challenge/Predgoal_10	GFxUI/Challenge		Domino Effect	多米诺效应
+GFxUI/Challenge/Predgoal_11	GFxUI/Challenge		Three in a Row	三个一排
+GFxUI/Challenge/Predgoal_12	GFxUI/Challenge		Sonic Boom	音爆
+GFxUI/Challenge/Predgoal_13	GFxUI/Challenge		The Magic Number	神奇数字
+GFxUI/Challenge/Predgoal_14	GFxUI/Challenge		Kick Off	开踢
+GFxUI/Challenge/Predgoal_15	GFxUI/Challenge		Grate then Grab	出栅擒敌
+GFxUI/Challenge/Predgoal_16	GFxUI/Challenge		Whipped Up	一把抽走
+GFxUI/Challenge/Predgoal_17	GFxUI/Challenge		Two for the price of one	买一送一
+GFxUI/Challenge/Predgoal_18	GFxUI/Challenge		Three fall	三人落地
+GFxUI/Challenge/Predgoal_19	GFxUI/Challenge		Silence is Golden	沉默是金
+GFxUI/Challenge/Predgoal_2	GFxUI/Challenge		Aerial Assault	空中突袭
+GFxUI/Challenge/Predgoal_20	GFxUI/Challenge		Over the Ledge	越过边缘
+GFxUI/Challenge/Predgoal_21	GFxUI/Challenge		Round the Bend	转角遇袭
+GFxUI/Challenge/Predgoal_22	GFxUI/Challenge		Smash Landing	强行着陆
+GFxUI/Challenge/Predgoal_23	GFxUI/Challenge		Hang Time	倒挂时刻
+GFxUI/Challenge/Predgoal_24	GFxUI/Challenge		Break Your Fall	有人垫背
+GFxUI/Challenge/Predgoal_25	GFxUI/Challenge		Hit and Run	打了就跑
+GFxUI/Challenge/Predgoal_26	GFxUI/Challenge		Crash landing	从天而降
+GFxUI/Challenge/Predgoal_27	GFxUI/Challenge		Scare Tactics	恐吓战术
+GFxUI/Challenge/Predgoal_28	GFxUI/Challenge		Watch Your Step	小心脚下
+GFxUI/Challenge/Predgoal_29	GFxUI/Challenge		Armor Piercing	穿甲
+GFxUI/Challenge/Predgoal_3	GFxUI/Challenge		Crowd Control	人群控制
+GFxUI/Challenge/Predgoal_30	GFxUI/Challenge		Three Strikes	三振出局
+GFxUI/Challenge/Predgoal_31	GFxUI/Challenge		Bullet Proof	刀枪不入
+GFxUI/Challenge/Predgoal_32	GFxUI/Challenge		Don't Touch That Dial	别换台
+GFxUI/Challenge/Predgoal_33	GFxUI/Challenge		What Goes Up	有上必有下
+GFxUI/Challenge/Predgoal_34	GFxUI/Challenge		Smash and Grab	破窗擒贼
+GFxUI/Challenge/Predgoal_35	GFxUI/Challenge		Knockout Smash	重拳击昏
+GFxUI/Challenge/Predgoal_36	GFxUI/Challenge		Feet First	双脚先行
+GFxUI/Challenge/Predgoal_37	GFxUI/Challenge		Hanging Disarm Takedown	倒挂缴械击倒
+GFxUI/Challenge/Predgoal_38	GFxUI/Challenge		Friends Fly Free	朋友免费飞
+GFxUI/Challenge/Predgoal_39	GFxUI/Challenge		Skull Cracker	碰头开瓢
+GFxUI/Challenge/Predgoal_4	GFxUI/Challenge		Two for Two	两发两中
+GFxUI/Challenge/Predgoal_40	GFxUI/Challenge		Double Vantage Point Takedown	双重制高点击倒
+GFxUI/Challenge/Predgoal_41	GFxUI/Challenge		Clothes Line	晾衣绳
+GFxUI/Challenge/Predgoal_42	GFxUI/Challenge		Swing Kick	摆荡踢
+GFxUI/Challenge/Predgoal_43	GFxUI/Challenge		Breaking and Entering	破墙而入
+GFxUI/Challenge/Predgoal_44	GFxUI/Challenge		Cat Nap	猫打盹
+GFxUI/Challenge/Predgoal_45	GFxUI/Challenge		Pouncer	猛扑手
+GFxUI/Challenge/Predgoal_46	GFxUI/Challenge		Caltrop Trip	地刺绊倒
+GFxUI/Challenge/Predgoal_47	GFxUI/Challenge		Whipped Up	一鞭带走
+GFxUI/Challenge/Predgoal_5	GFxUI/Challenge		Three for Three	三发三中
+GFxUI/Challenge/Predgoal_6	GFxUI/Challenge		Break Through	破窗而入
+GFxUI/Challenge/Predgoal_7	GFxUI/Challenge		Fall Guy	拉人下马
+GFxUI/Challenge/Predgoal_8	GFxUI/Challenge		Tug of war	拔河
+GFxUI/Challenge/Predgoal_9	GFxUI/Challenge		Chain Reaction	连锁反应
+GFxUI/Challenge/Retries	GFxUI/Challenge		RETRIES:	重试：
+GFxUI/Challenge/Score	GFxUI/Challenge		Score	得分
+GFxUI/Challenge/Statistics	GFxUI/Challenge		STATISTICS	统计数据
+GFxUI/Challenge/StatisticsCombat	GFxUI/Challenge		ROUND STATISTICS	回合统计数据
+GFxUI/Challenge/StatisticsPredator	GFxUI/Challenge		PREDATOR STATISTICS	猎手统计数据
+GFxUI/Challenge/Summary	GFxUI/Challenge		Challenge Summary	挑战总结
+GFxUI/Challenge/Time	GFxUI/Challenge		TIME:	时间：
+GFxUI/Challenge/Total	GFxUI/Challenge		TOTAL	总计
+GFxUI/Challenge/TotalScore	GFxUI/Challenge		TOTAL SCORE:	总分：
+GFxUI/Challenge/TotalTime	GFxUI/Challenge		Time Taken	用时
+GFxUI/Challenge/Unlocked	GFxUI/Challenge		CHALLENGE MAP UNLOCKED	挑战地图已解锁
+GFxUI/Challenge/VariationBonus	GFxUI/Challenge		Variation Bonus	多样性奖励
+GFxUI/Challenge/Wave	GFxUI/Challenge		ROUND	回合
+GFxUI/Challenge/WaveCompleted	GFxUI/Challenge		ROUND COMPLETE	回合完成
+GFxUI/Challenge/WavesAllCompleted	GFxUI/Challenge		ALL ROUNDS COMPLETE	所有回合完成
+GFxUI/Goals/G0	GFxUI/Goals		Blast zone	爆破区
+GFxUI/Goals/G0_Desc	GFxUI/Goals		Explode a weak wall into a henchman to knock him out.	炸开脆弱的墙壁，击昏一名手下。
+GFxUI/Goals/G1	GFxUI/Goals		Mind your head	小心脑袋
+GFxUI/Goals/G10	GFxUI/Goals		Domino effect	多米诺效应
+GFxUI/Goals/G10_Desc	GFxUI/Goals		Kick 3 henchmen in one move using the Line Launcher.	用绳索发射器一次踢中3名手下。
+GFxUI/Goals/G11	GFxUI/Goals		Three in a row	三个一排
+GFxUI/Goals/G11_Desc	GFxUI/Goals		Knock down 3 henchmen with one Remote Control Batarang.	用一枚遥控蝙蝠镖打倒3名手下。
+GFxUI/Goals/G12	GFxUI/Goals		Sonic boom	音爆
+GFxUI/Goals/G12_Desc	GFxUI/Goals		Use the Sonic Shock Batarang to pacify an enemy (Upgrade required).	用音波电击蝙蝠镖制服一名敌人（需升级）。
+GFxUI/Goals/G13	GFxUI/Goals		The magic number	神奇数字
+GFxUI/Goals/G13_Desc	GFxUI/Goals		Use the Triple Batarang to knock down 3 henchmen with one throw.	用三重蝙蝠镖一次打倒3名手下。
+GFxUI/Goals/G14	GFxUI/Goals		Kick off	开踢
+GFxUI/Goals/G14_Desc	GFxUI/Goals		Use the Line Launcher to kick a henchman off an edge and knock him out.	用绳索发射器把一名手下踢下边缘，将其击昏。
+GFxUI/Goals/G15	GFxUI/Goals		Grate moves	格外精彩
+GFxUI/Goals/G15_Desc	GFxUI/Goals		Jump out of a floor grate and take down a henchman.	跃出地板格栅，击倒一名手下。
+GFxUI/Goals/G16	GFxUI/Goals		Whipped Up	一把抽走
+GFxUI/Goals/G16_Desc	GFxUI/Goals		Using the Ultra Batclaw, pull the floor out from under a henchman.	用强力蝙蝠爪抽走一名手下脚下的地板。
+GFxUI/Goals/G17	GFxUI/Goals		Two for the price of one	买一送一
+GFxUI/Goals/G17_Desc	GFxUI/Goals		Using the Ultra Batclaw, pull the floor out from under 2 henchmen.	用强力蝙蝠爪抽走2名手下脚下的地板。
+GFxUI/Goals/G18	GFxUI/Goals		Three fall	三人落地
+GFxUI/Goals/G18_Desc	GFxUI/Goals		Using the Ultra Batclaw, pull the floor out from under 3 henchmen.	用强力蝙蝠爪抽走3名手下脚下的地板。
+GFxUI/Goals/G19	GFxUI/Goals		Silence is golden	沉默是金
+GFxUI/Goals/G19_Desc	GFxUI/Goals		Sneak up behind a henchman and perform a Silent Takedown.	悄悄绕到一名手下背后，施展一次无声击倒。
+GFxUI/Goals/G1_Desc	GFxUI/Goals		Knock down a henchman with a Batarang and then take him down.	用蝙蝠镖打倒一名手下，再将其击倒。
+GFxUI/Goals/G2	GFxUI/Goals		Aerial assault	空中突袭
+GFxUI/Goals/G20	GFxUI/Goals		Over the ledge	越过边缘
+GFxUI/Goals/G20_Desc	GFxUI/Goals		While hanging from a ledge, grab a henchman and pull him off the ledge.	悬挂在边缘时，抓住一名手下，把他拉下边缘。
+GFxUI/Goals/G21	GFxUI/Goals		Round the bend	转角遇袭
+GFxUI/Goals/G21_Desc	GFxUI/Goals		Use Corner Cover to hide and then take down an approaching henchman.	用转角掩体藏身，再击倒靠近的手下。
+GFxUI/Goals/G22	GFxUI/Goals		Smash landing	强行着陆
+GFxUI/Goals/G22_Desc	GFxUI/Goals		Smash through a glass ceiling onto a henchman below to take him down.	撞破玻璃天花板，落到下方的手下身上，将其击倒。
+GFxUI/Goals/G23	GFxUI/Goals		Hang time	倒挂时刻
+GFxUI/Goals/G23_Desc	GFxUI/Goals		Perform an Inverted Takedown from a vantage point.	从制高点施展一次倒挂击倒。
+GFxUI/Goals/G24	GFxUI/Goals		Break your fall	有人垫背
+GFxUI/Goals/G24_Desc	GFxUI/Goals		Drop down on top of a henchman and then knock him out on the ground.	落到一名手下身上，再趁他倒地时将其击昏。
+GFxUI/Goals/G25	GFxUI/Goals		Hit and run	打了就跑
+GFxUI/Goals/G25_Desc	GFxUI/Goals		Punch an armed henchman.	拳击一名持枪的手下。
+GFxUI/Goals/G26	GFxUI/Goals		Crash landing	从天而降
+GFxUI/Goals/G26_Desc	GFxUI/Goals		Use the Ultra Batclaw to pull a wall down on a henchman.	用强力蝙蝠爪拉倒墙壁，砸中一名手下。
+GFxUI/Goals/G27	GFxUI/Goals		Shock tactics	惊吓战术
+GFxUI/Goals/G27_Desc	GFxUI/Goals		Appear out of nowhere to surprise a terrified henchman.	突然现身，吓到一名惊恐的手下。
+GFxUI/Goals/G28	GFxUI/Goals		Watch your step	小心脚下
+GFxUI/Goals/G28_Desc	GFxUI/Goals		Spray the Explosive Gel on the ground and detonate it to stun a patrolling enemy	把爆炸凝胶喷在地上并引爆，震晕巡逻的敌人
+GFxUI/Goals/G29	GFxUI/Goals		Pre-emptive Strike	先发制人
+GFxUI/Goals/G29_Desc	GFxUI/Goals		Take down the high security henchman (in red) first.	先击倒高危手下（红色）。
+GFxUI/Goals/G2_Desc	GFxUI/Goals		Glide kick a henchman and then knock him out on the ground.	用滑翔踢踢中一名手下，再趁他倒地时将其击昏。
+GFxUI/Goals/G3	GFxUI/Goals		Crowd control	人群控制
+GFxUI/Goals/G30	GFxUI/Goals		Three Strikes	三振出局
+GFxUI/Goals/G30_Desc	GFxUI/Goals		Punch any three different armed henchmen.	拳击三名不同的持枪手下。
+GFxUI/Goals/G31	GFxUI/Goals		Bullet Proof	刀枪不入
+GFxUI/Goals/G31_Desc	GFxUI/Goals		Take down all of the henchmen without taking damage.	毫发无伤地击倒所有手下。
+GFxUI/Goals/G32	GFxUI/Goals		Last Man Standing	最后一人
+GFxUI/Goals/G32_Desc	GFxUI/Goals		Take down the high security henchman (in red) last.	最后击倒高危手下（红色）。
+GFxUI/Goals/G33	GFxUI/Goals		What Goes Up	有上必有下
+GFxUI/Goals/G33_Desc	GFxUI/Goals		When a henchman climbs to the top of a ladder, send him flying back down.	等一名手下爬到梯子顶端，再把他打飞下去。
+GFxUI/Goals/G34	GFxUI/Goals		Smash and Grab	破窗擒贼
+GFxUI/Goals/G34_Desc	GFxUI/Goals		Perform an Inverted Takedown from a vantage point through the glass ceiling.	从制高点穿过玻璃天花板，施展一次倒挂击倒。
+GFxUI/Goals/G35	GFxUI/Goals		Quick Silent Takedown	快速无声击倒
+GFxUI/Goals/G35_Desc	GFxUI/Goals		Quick Silent Takedown	快速无声击倒
+GFxUI/Goals/G36	GFxUI/Goals		Reverse Choke Takedown	反向锁喉击倒
+GFxUI/Goals/G36_Desc	GFxUI/Goals		Reverse Choke Takedown	反向锁喉击倒
+GFxUI/Goals/G37	GFxUI/Goals		Hanging Disarm Takedown	倒挂缴械击倒
+GFxUI/Goals/G37_Desc	GFxUI/Goals		Hanging Disarm Takedown	倒挂缴械击倒
+GFxUI/Goals/G38	GFxUI/Goals		Double Ledge Takedown	双重边缘击倒
+GFxUI/Goals/G38_Desc	GFxUI/Goals		Double Ledge Takedown	双重边缘击倒
+GFxUI/Goals/G39	GFxUI/Goals		Double Head Takedown	双头相撞击倒
+GFxUI/Goals/G39_Desc	GFxUI/Goals		Double Head Takedown	双头相撞击倒
+GFxUI/Goals/G3_Desc	GFxUI/Goals		Take down 3 henchmen at once with one wall using Explosive Gel.	用爆炸凝胶炸开一面墙，一次击倒3名手下。
+GFxUI/Goals/G4	GFxUI/Goals		Two for two	两发两中
+GFxUI/Goals/G40	GFxUI/Goals		Double Vantage Point Takedown	双重制高点击倒
+GFxUI/Goals/G40_Desc	GFxUI/Goals		Double Vantage Point Takedown	双重制高点击倒
+GFxUI/Goals/G41	GFxUI/Goals		Line Launcher Grab Takedown	绳索发射器抓取击倒
+GFxUI/Goals/G41_Desc	GFxUI/Goals		Line Launcher Grab Takedown	绳索发射器抓取击倒
+GFxUI/Goals/G42	GFxUI/Goals		Swing Kick	摆荡踢
+GFxUI/Goals/G42_Desc	GFxUI/Goals		Swing Kick then Ground Takedown	先摆荡踢，再地面击倒
+GFxUI/Goals/G43	GFxUI/Goals		Takedown through weak wall	穿过脆弱墙壁击倒
+GFxUI/Goals/G43_Desc	GFxUI/Goals		Takedown through weak wall	穿过脆弱墙壁击倒
+GFxUI/Goals/G44	GFxUI/Goals		Inverted Ceiling Takedown	倒挂天花板击倒
+GFxUI/Goals/G44_Desc	GFxUI/Goals		Inverted Ceiling Takedown	倒挂天花板击倒
+GFxUI/Goals/G45	GFxUI/Goals		Pounce KO Takedown	猛扑击昏击倒
+GFxUI/Goals/G45_Desc	GFxUI/Goals		Perform a Pounce knock-out and then perform a Takedown	先用猛扑击昏敌人，再施展一次击倒
+GFxUI/Goals/G46	GFxUI/Goals		Caltrop KO Takedown	地刺击昏击倒
+GFxUI/Goals/G46_Desc	GFxUI/Goals		Perform a Caltrop knock-out and then perform a Takedown	先用地刺击昏敌人，再施展一次击倒
+GFxUI/Goals/G4_Desc	GFxUI/Goals		Take down 2 henchmen with 2 different walls at once using Explosive Gel.	用爆炸凝胶同时炸开2面不同的墙，击倒2名手下。
+GFxUI/Goals/G5	GFxUI/Goals		Three for three	三发三中
+GFxUI/Goals/G5_Desc	GFxUI/Goals		Take down 3 henchmen with 3 different walls at once using Explosive Gel.	用爆炸凝胶同时炸开3面不同的墙，击倒3名手下。
+GFxUI/Goals/G6	GFxUI/Goals		Break through	破窗而入
+GFxUI/Goals/G6_Desc	GFxUI/Goals		Line Launch through a window into a henchman on the other side.	用绳索发射器穿过窗户，撞上另一侧的手下。
+GFxUI/Goals/G7	GFxUI/Goals		Fall guy	拉人下马
+GFxUI/Goals/G7_Desc	GFxUI/Goals		Batclaw a henchman and pull him off a walkway to take him down.	用蝙蝠爪钩住一名手下，把他拉下走道，将其击倒。
+GFxUI/Goals/G8	GFxUI/Goals		Tug of war	拔河
+GFxUI/Goals/G8_Desc	GFxUI/Goals		Use the Ultra Batclaw to pull 3 henchmen off a walkway at once, taking them all out.	用强力蝙蝠爪一次把3名手下拉下走道，将他们全部解决。
+GFxUI/Goals/G9	GFxUI/Goals		Chain reaction	连锁反应
+GFxUI/Goals/G9_Desc	GFxUI/Goals		Kick 2 henchmen in one move using the Line Launcher.	用绳索发射器一次踢中2名手下。
+GFxUI/Leaderboard/LeaderboardFetch	GFxUI/Leaderboard		Retrieving Leaderboard Results.	正在获取排行榜结果。
+GFxUI/Leaderboard/LeaderboardFetchError	GFxUI/Leaderboard		Failed to retrieve Leaderboard Results.	获取排行榜结果失败。
+GFxUI/Leaderboard/LeaderboardNotOnline	GFxUI/Leaderboard		You need to be signed into Xbox LIVE to access the leaderboards.	需要登录Xbox LIVE才能查看排行榜。
+GFxUI/LiveLan/FindingServers	GFxUI/LiveLan		Searching for games...	正在搜索游戏……
+GFxUI/LiveLan/GameStart	GFxUI/LiveLan		Start	开始
+GFxUI/LiveLan/NoServers	GFxUI/LiveLan		No joinable games detected.	没有找到可加入的游戏。
+GFxUI/Lobby/Campaign	GFxUI/Lobby		Campaigns	战役
+GFxUI/Lobby/ChangeSkin	GFxUI/Lobby		Change Skin	更换皮肤
+GFxUI/Lobby/Custom	GFxUI/Lobby		Custom	自定义
+GFxUI/Lobby/ExitMessage	GFxUI/Lobby		Are you sure you wish to end the session?	确定要结束本次游戏吗？
+GFxUI/Lobby/Goals	GFxUI/Lobby		Goals	目标
+GFxUI/Lobby/Head2Head	GFxUI/Lobby		Head to Head	正面交锋
+GFxUI/Lobby/Page	GFxUI/Lobby		Page	页
+GFxUI/Lobby/Ranked	GFxUI/Lobby		Ranked	排名
+GFxUI/Lobby/Ready	GFxUI/Lobby		READY	就绪
+GFxUI/Lobby/Select	GFxUI/Lobby		Select	选择
+GFxUI/Lobby/TitleCombat	GFxUI/Lobby		COMBAT MAPS	格斗地图
+GFxUI/Lobby/TitleDLC	GFxUI/Lobby		DOWNLOADED MAPS	已下载的地图
+GFxUI/Lobby/TitlePredator	GFxUI/Lobby		PREDATOR MAPS	猎手地图
+GFxUI/Lobby/UnSelect	GFxUI/Lobby		Un-Select	取消选择
+GFxUI/MapMenu/Campaign_10_Desc	GFxUI/MapMenu		Use 6 modifiers across 2 levels and acquire every medal.	在2个关卡中使用6个调整项，并获得所有奖牌。
+GFxUI/MapMenu/Campaign_10_Title	GFxUI/MapMenu		Wayne Manor Campaign	韦恩庄园战役
+GFxUI/MapMenu/Campaign_11_Title	GFxUI/MapMenu		Combat Expert	格斗专家
+GFxUI/MapMenu/Campaign_12_Title	GFxUI/MapMenu		Predator Expert	猎手专家
+GFxUI/MapMenu/Campaign_13_Title	GFxUI/MapMenu		Combat Master	格斗大师
+GFxUI/MapMenu/Campaign_14_Title	GFxUI/MapMenu		Predator Master	猎手大师
+GFxUI/MapMenu/Campaign_1_Desc	GFxUI/MapMenu		Use 12 modifiers across 6 levels and acquire every medal. Beat this Campaign to unlock Extreme Challenge Maps!	在6个关卡中使用12个调整项，并获得所有奖牌。通过此战役即可解锁极限挑战地图！
+GFxUI/MapMenu/Campaign_1_Title	GFxUI/MapMenu		Search and Destory	搜索并摧毁
+GFxUI/MapMenu/Campaign_2_Desc	GFxUI/MapMenu		Use 12 modifiers across 6 levels and acquire every medal. Beat this Campaign to unlock Extreme Challenge Maps!	在6个关卡中使用12个调整项，并获得所有奖牌。通过此战役即可解锁极限挑战地图！
+GFxUI/MapMenu/Campaign_2_Title	GFxUI/MapMenu		Street Justice	街头正义
+GFxUI/MapMenu/Campaign_3_Desc	GFxUI/MapMenu		Use 12 modifiers across 6 levels and acquire every medal. Beat this Campaign to unlock Extreme Challenge Maps!	在6个关卡中使用12个调整项，并获得所有奖牌。通过此战役即可解锁极限挑战地图！
+GFxUI/MapMenu/Campaign_3_Title	GFxUI/MapMenu		Offensive Maneuvers	攻势行动
+GFxUI/MapMenu/Campaign_4_Desc	GFxUI/MapMenu		Use 12 modifiers across 6 levels and acquire every medal. Beat this Campaign to unlock Extreme Challenge Maps!	在6个关卡中使用12个调整项，并获得所有奖牌。通过此战役即可解锁极限挑战地图！
+GFxUI/MapMenu/Campaign_4_Title	GFxUI/MapMenu		City Invader	城市入侵者
+GFxUI/MapMenu/Campaign_5_Desc	GFxUI/MapMenu		Use 12 modifiers across 6 levels and acquire every medal. Beat this Campaign to unlock Extreme Challenge Maps!	在6个关卡中使用12个调整项，并获得所有奖牌。通过此战役即可解锁极限挑战地图！
+GFxUI/MapMenu/Campaign_5_Title	GFxUI/MapMenu		Midnight Assault	午夜突袭
+GFxUI/MapMenu/Campaign_6_Desc	GFxUI/MapMenu		Use 12 modifiers across 6 levels and acquire every medal. Beat this Campaign to unlock Extreme Challenge Maps!	在6个关卡中使用12个调整项，并获得所有奖牌。通过此战役即可解锁极限挑战地图！
+GFxUI/MapMenu/Campaign_6_Title	GFxUI/MapMenu		Hostile Takeover	恶意接管
+GFxUI/MapMenu/Campaign_7_Desc	GFxUI/MapMenu		Use 12 modifiers across 6 levels and acquire every medal. Beat this Campaign to unlock Extreme Challenge Maps!	在6个关卡中使用12个调整项，并获得所有奖牌。通过此战役即可解锁极限挑战地图！
+GFxUI/MapMenu/Campaign_7_Title	GFxUI/MapMenu		Double Jeopardy	双重危险
+GFxUI/MapMenu/Campaign_8_Desc	GFxUI/MapMenu		Use 12 modifiers across 6 levels and acquire every medal. Beat this Campaign to unlock Extreme Challenge Maps!	在6个关卡中使用12个调整项，并获得所有奖牌。通过此战役即可解锁极限挑战地图！
+GFxUI/MapMenu/Campaign_8_Title	GFxUI/MapMenu		Ruthless Vengeance	无情复仇
+GFxUI/MapMenu/Campaign_9_Desc	GFxUI/MapMenu		Use 6 modifiers across 2 levels and acquire every medal.	在2个关卡中使用6个调整项，并获得所有奖牌。
+GFxUI/MapMenu/Campaign_9_Title	GFxUI/MapMenu		Black Mask Campaign	黑面具战役
+GFxUI/MapMenu/Combat_10_Desc	GFxUI/MapMenu		Earn the highest score.	取得最高分。
+GFxUI/MapMenu/Combat_10_Title	GFxUI/MapMenu		Hell's Gate (Extreme)	地狱之门（极限）
+GFxUI/MapMenu/Combat_11_Desc	GFxUI/MapMenu		Earn the highest score.	取得最高分。
+GFxUI/MapMenu/Combat_11_Title	GFxUI/MapMenu		Rooftop Rumble (Extreme)	屋顶乱斗（极限）
+GFxUI/MapMenu/Combat_12_Desc	GFxUI/MapMenu		Earn the highest score.	取得最高分。
+GFxUI/MapMenu/Combat_12_Title	GFxUI/MapMenu		Prison Riot (Extreme)	监狱暴动（极限）
+GFxUI/MapMenu/Combat_1_Desc	GFxUI/MapMenu		Earn the highest score.	取得最高分。
+GFxUI/MapMenu/Combat_1_Title	GFxUI/MapMenu		Survival of the Fittest	适者生存
+GFxUI/MapMenu/Combat_2_Desc	GFxUI/MapMenu		Earn the highest score.	取得最高分。
+GFxUI/MapMenu/Combat_2_Title	GFxUI/MapMenu		Blind Justice	盲目的正义
+GFxUI/MapMenu/Combat_3_Desc	GFxUI/MapMenu		Earn the highest score.	取得最高分。
+GFxUI/MapMenu/Combat_3_Title	GFxUI/MapMenu		Funhouse Brawl	欢乐屋斗殴
+GFxUI/MapMenu/Combat_4_Desc	GFxUI/MapMenu		Earn the highest score.	取得最高分。
+GFxUI/MapMenu/Combat_4_Title	GFxUI/MapMenu		Hell's Gate	地狱之门
+GFxUI/MapMenu/Combat_5_Desc	GFxUI/MapMenu		Earn the highest score.	取得最高分。
+GFxUI/MapMenu/Combat_5_Title	GFxUI/MapMenu		Rooftop Rumble	屋顶乱斗
+GFxUI/MapMenu/Combat_6_Desc	GFxUI/MapMenu		Earn the highest score.	取得最高分。
+GFxUI/MapMenu/Combat_6_Title	GFxUI/MapMenu		Prison Riot	监狱暴动
+GFxUI/MapMenu/Combat_7_Desc	GFxUI/MapMenu		Earn the highest score.	取得最高分。
+GFxUI/MapMenu/Combat_7_Title	GFxUI/MapMenu		Survival of the Fittest (Extreme)	适者生存（极限）
+GFxUI/MapMenu/Combat_8_Desc	GFxUI/MapMenu		Earn the highest score.	取得最高分。
+GFxUI/MapMenu/Combat_8_Title	GFxUI/MapMenu		Blind Justice (Extreme)	盲目的正义（极限）
+GFxUI/MapMenu/Combat_9_Desc	GFxUI/MapMenu		Earn the highest score.	取得最高分。
+GFxUI/MapMenu/Combat_9_Title	GFxUI/MapMenu		Funhouse Brawl (Extreme)	欢乐屋斗殴（极限）
+GFxUI/MapMenu/Head2Head_1_Desc	GFxUI/MapMenu		Outscore the other player by taking down as many enemies as you can.	尽可能多地击倒敌人，分数超过另一名玩家。
+GFxUI/MapMenu/Head2Head_1_Title	GFxUI/MapMenu		Head to Head Challenge	正面交锋挑战
+GFxUI/MapMenu/Predator_10_Desc	GFxUI/MapMenu		Clear the room as quickly as possible	尽快肃清房间
+GFxUI/MapMenu/Predator_10_Title	GFxUI/MapMenu		Top of the World (Extreme)	世界之巅（极限）
+GFxUI/MapMenu/Predator_11_Desc	GFxUI/MapMenu		Clear the room as quickly as possible	尽快肃清房间
+GFxUI/MapMenu/Predator_11_Title	GFxUI/MapMenu		Police Brutality (Extreme)	警察暴行（极限）
+GFxUI/MapMenu/Predator_12_Desc	GFxUI/MapMenu		Clear the room as quickly as possible	尽快肃清房间
+GFxUI/MapMenu/Predator_12_Title	GFxUI/MapMenu		End of the Line (Extreme)	终点站（极限）
+GFxUI/MapMenu/Predator_1_Desc	GFxUI/MapMenu		Clear the room as quickly as possible.	尽快肃清房间。
+GFxUI/MapMenu/Predator_1_Title	GFxUI/MapMenu		Natural Selection	物竞天择
+GFxUI/MapMenu/Predator_2_Desc	GFxUI/MapMenu		Clear the room as quickly as possible.	尽快肃清房间。
+GFxUI/MapMenu/Predator_2_Title	GFxUI/MapMenu		Lost City	失落之城
+GFxUI/MapMenu/Predator_3_Desc	GFxUI/MapMenu		Clear the room as quickly as possible.	尽快肃清房间。
+GFxUI/MapMenu/Predator_3_Title	GFxUI/MapMenu		Meltdown Mayhem	熔毁大乱
+GFxUI/MapMenu/Predator_4_Desc	GFxUI/MapMenu		Clear the room as quickly as possible.	尽快肃清房间。
+GFxUI/MapMenu/Predator_4_Title	GFxUI/MapMenu		Top of the World	世界之巅
+GFxUI/MapMenu/Predator_5_Desc	GFxUI/MapMenu		Clear the room as quickly as possible.	尽快肃清房间。
+GFxUI/MapMenu/Predator_5_Title	GFxUI/MapMenu		Police Brutality	警察暴行
+GFxUI/MapMenu/Predator_6_Desc	GFxUI/MapMenu		Clear the room as quickly as possible	尽快肃清房间
+GFxUI/MapMenu/Predator_6_Title	GFxUI/MapMenu		End of the Line	终点站
+GFxUI/MapMenu/Predator_7_Desc	GFxUI/MapMenu		Clear the room as quickly as possible	尽快肃清房间
+GFxUI/MapMenu/Predator_7_Title	GFxUI/MapMenu		Natural Selection (Extreme)	物竞天择（极限）
+GFxUI/MapMenu/Predator_8_Desc	GFxUI/MapMenu		Clear the room as quickly as possible	尽快肃清房间
+GFxUI/MapMenu/Predator_8_Title	GFxUI/MapMenu		Lost City (Extreme)	失落之城（极限）
+GFxUI/MapMenu/Predator_9_Desc	GFxUI/MapMenu		Clear the room as quickly as possible	尽快肃清房间
+GFxUI/MapMenu/Predator_9_Title	GFxUI/MapMenu		Meltdown Mayhem (Extreme)	熔毁大乱（极限）
+GFxUI/Modifiers/Failed_Reason_AlreadyUsed	GFxUI/Modifiers		This Modifier has already been used during the Campaign.	此调整项在本次战役中已经用过。
+GFxUI/Modifiers/Failed_Reason_CopyAlreadyActive	GFxUI/Modifiers		A copy of this Modifier is already active.	相同的调整项已经启用。
+GFxUI/Modifiers/Failed_Reason_MoreModifersRequired1	GFxUI/Modifiers		Unless you select at least one more modifier for this challenge, you will not be able to complete the Campaign.	除非为本次挑战再选择至少一个调整项，否则将无法完成战役。
+GFxUI/Modifiers/Failed_Reason_MoreModifersRequired2	GFxUI/Modifiers		Unless you select at least two more modifiers for this challenge, you will not be able to complete the Campaign.	除非为本次挑战再选择至少两个调整项，否则将无法完成战役。
+GFxUI/Modifiers/Failed_Reason_MoreModifersRequired3	GFxUI/Modifiers		Unless you select three modifiers for this challenge, you will not be able to complete the Campaign.	除非为本次挑战选择三个调整项，否则将无法完成战役。
+GFxUI/Modifiers/Failed_Reason_NoSlotsLeft	GFxUI/Modifiers		There are no more Modifier slots available.	没有可用的调整项栏位了。
+GFxUI/Modifiers/Failed_Reason_NotUnlocked	GFxUI/Modifiers		This modifier is unlocked by playing the main game.	进行主线游戏即可解锁此调整项。
+GFxUI/Modifiers/Failed_Reason_OrCannotComplete	GFxUI/Modifiers		This Modifier must be used in this challenge, or you will not be able to complete the Campaign.	必须在本次挑战中使用此调整项，否则将无法完成战役。
+GFxUI/Modifiers/Failed_Reason_Ranked	GFxUI/Modifiers		Modifiers may not be disabled in Ranked challenges.	排名挑战中不能停用调整项。
+GFxUI/Modifiers/Failed_Title_CannotDisable	GFxUI/Modifiers		Cannot Disable Modifier	无法停用调整项
+GFxUI/Modifiers/Failed_Title_CannotEnable	GFxUI/Modifiers		Cannot Enable Modifier	无法启用调整项
+GFxUI/Modifiers/Failed_Title_CannotStart	GFxUI/Modifiers		Cannot Begin Challenge	无法开始挑战
+GFxUI/Modifiers/GoButtonNoOptions_Desc	GFxUI/Modifiers		Start the challenge.	开始挑战。
+GFxUI/Modifiers/GoButtonWithOptions_Desc	GFxUI/Modifiers		Start the challenge with the selected modifiers.	以选定的调整项开始挑战。
+GFxUI/Modifiers/GoButton_Title	GFxUI/Modifiers		Begin	开始
+GFxUI/Modifiers/ModSelect	GFxUI/Modifiers		Select modifiers:	选择调整项：
+GFxUI/Modifiers/Mod_ArmouredEnemies_Desc	GFxUI/Modifiers		One or more enemies will be equipped with armor, neutralizing standard strikes and Takedowns.	一名或多名敌人会穿上护甲，普通打击和击倒对其无效。
+GFxUI/Modifiers/Mod_ArmouredEnemies_Title	GFxUI/Modifiers		Armored Enemies	护甲敌人
+GFxUI/Modifiers/Mod_BombsAway_Desc	GFxUI/Modifiers		Avoid the falling explosives!	避开落下的爆炸物！
+GFxUI/Modifiers/Mod_BombsAway_Title	GFxUI/Modifiers		Bombs Away	炸弹来袭
+GFxUI/Modifiers/Mod_DangerZones_Desc	GFxUI/Modifiers		In Combat, Gun Racks will be activated during the challenge for enemies to obtain firearms. In Predator, the environment will have booby-trapped Vantage Points.	格斗挑战中，挑战期间会启用枪架，供敌人取得枪械。猎手挑战中，环境里会出现装有诡雷的制高点。
+GFxUI/Modifiers/Mod_DangerZones_Title	GFxUI/Modifiers		Danger Zones	危险地带
+GFxUI/Modifiers/Mod_DecreasedHealth_Desc	GFxUI/Modifiers		The player starts the challenge with reduced health.	玩家以较低的生命值开始挑战。
+GFxUI/Modifiers/Mod_DecreasedHealth_Title	GFxUI/Modifiers		Decreased Health	生命值降低
+GFxUI/Modifiers/Mod_ExtremeEnemies_CAT_Desc	GFxUI/Modifiers		In Combat, all gadgets will be disabled. In Predator, Thief Vision will be scrambled for the entire challenge.	格斗挑战中，所有装备停用。猎手挑战中，盗贼视觉在整场挑战期间受到干扰。
+GFxUI/Modifiers/Mod_ExtremeEnemies_Desc	GFxUI/Modifiers		In Combat, all gadgets will be disabled. In Predator, Detective Mode will be scrambled for the entire challenge.	格斗挑战中，所有装备停用。猎手挑战中，侦探模式在整场挑战期间受到干扰。
+GFxUI/Modifiers/Mod_ExtremeEnemies_Title	GFxUI/Modifiers		Gadget Malfunction	装备故障
+GFxUI/Modifiers/Mod_FocusAuraMultiple_Desc	GFxUI/Modifiers		Multiple enemies are surrounded by a protective aura, making them vulnerable only to attacks from one player	多名敌人被防护光环包围，只会受到其中一名玩家的攻击伤害
+GFxUI/Modifiers/Mod_FocusAuraMultiple_Title	GFxUI/Modifiers		Multiple Protective Aura	多重防护光环
+GFxUI/Modifiers/Mod_FocusAuraSimultaneous_Desc	GFxUI/Modifiers		One enemy is surrounded by a special protective aura, making them vulnerable only to a Takedown by both players at the same time!	一名敌人被特殊的防护光环包围，只有两名玩家同时击倒才有效！
+GFxUI/Modifiers/Mod_FocusAuraSimultaneous_Title	GFxUI/Modifiers		Team Up Protective Aura	合作防护光环
+GFxUI/Modifiers/Mod_FreeMedal_Desc	GFxUI/Modifiers		Player is automatically given a medal if they don't complete all 3 objectives at the end of the challenge.	挑战结束时，如果没有完成全部3个目标，会自动给玩家一枚奖牌。
+GFxUI/Modifiers/Mod_FreeMedal_Title	GFxUI/Modifiers		Free Medal	免费奖牌
+GFxUI/Modifiers/Mod_HalfStrikeDamage_Desc	GFxUI/Modifiers		Players will do half damage when performing strikes	玩家打击时只造成一半伤害
+GFxUI/Modifiers/Mod_HalfStrikeDamage_Title	GFxUI/Modifiers		Half Strike Damage	打击伤害减半
+GFxUI/Modifiers/Mod_IncreasedAggression_Desc	GFxUI/Modifiers		Enemies will be stronger, faster and tougher!	敌人会更强、更快、更耐打！
+GFxUI/Modifiers/Mod_IncreasedAggression_Title	GFxUI/Modifiers		Increased Aggression	攻击性提升
+GFxUI/Modifiers/Mod_JammerTech_Desc	GFxUI/Modifiers		One or more enemies will be equipped with Signal Jammer backpacks. Until defeated, these enemies will scramble Detective Mode.	一名或多名敌人会背上信号干扰背包。在被击败前，这些敌人会干扰侦探模式。
+GFxUI/Modifiers/Mod_JammerTech_Title	GFxUI/Modifiers		Signal Jammer Technology	信号干扰技术
+GFxUI/Modifiers/Mod_MineTech_Desc	GFxUI/Modifiers		One or more enemies will be equipped with anti-personnel mines.	一名或多名敌人会配备反人员地雷。
+GFxUI/Modifiers/Mod_MineTech_Title	GFxUI/Modifiers		Mine Layer Technology	布雷技术
+GFxUI/Modifiers/Mod_MinedVantagePoints_Desc	GFxUI/Modifiers		The environment will have mined Vantage Points	环境中的制高点会布有地雷
+GFxUI/Modifiers/Mod_MinedVantagePoints_Title	GFxUI/Modifiers		Mined Vantage Points	布雷制高点
+GFxUI/Modifiers/Mod_OneHandTied_Desc	GFxUI/Modifiers		In Combat, counter icons will not be displayed before an enemy attacks. In Predator, the player will not be able to perform a Silent Takedown from behind.	格斗挑战中，敌人攻击前不会显示反击图标。猎手挑战中，玩家无法从背后施展无声击倒。
+GFxUI/Modifiers/Mod_OneHandTied_Title	GFxUI/Modifiers		One Hand Tied	绑住一只手
+GFxUI/Modifiers/Mod_OneHitKill_Desc	GFxUI/Modifiers		Players will die when they are hit once by an enemy!	玩家被敌人击中一次就会死亡！
+GFxUI/Modifiers/Mod_OneHitKill_Title	GFxUI/Modifiers		One Hit Kill	一击毙命
+GFxUI/Modifiers/Mod_PoisonedChalice_Desc	GFxUI/Modifiers		Players will begin the challenge poisoned with their health slowly decreasing. Defeat enemies to regain health!	玩家以中毒状态开始挑战，生命值会慢慢减少。击败敌人可以恢复生命值！
+GFxUI/Modifiers/Mod_PoisonedChalice_Title	GFxUI/Modifiers		Poisoned Chalice	毒酒
+GFxUI/Modifiers/Mod_PreMined_Desc	GFxUI/Modifiers		The environment will start pre-mined with proximity activated explosives	环境中会预先布下感应式炸药
+GFxUI/Modifiers/Mod_PreMined_Title	GFxUI/Modifiers		Pre-mined	预先布雷
+GFxUI/Modifiers/Mod_ProtectiveAura_Desc	GFxUI/Modifiers		One enemy will be surrounded with a protective aura which prevents them from taking damage. The aura moves from enemy to enemy over time.	一名敌人会被防护光环包围，不会受到伤害。光环会随时间在敌人之间转移。
+GFxUI/Modifiers/Mod_ProtectiveAura_Title	GFxUI/Modifiers		Protective Aura	防护光环
+GFxUI/Modifiers/Mod_ReplenishingHealth_Desc	GFxUI/Modifiers		The player will slowly regain lost health over time.	玩家失去的生命值会随时间慢慢恢复。
+GFxUI/Modifiers/Mod_ReplenishingHealth_Title	GFxUI/Modifiers		Replenishing Health	生命值恢复
+GFxUI/Modifiers/Mod_ScatteredWeapons_Desc	GFxUI/Modifiers		In Combat, enemies will pick up and throw objects at you. In Predator, the environment will start pre-mined with proximity activated explosives.	格斗挑战中，敌人会捡起物体朝你扔。猎手挑战中，环境里会预先布下感应式炸药。
+GFxUI/Modifiers/Mod_ScatteredWeapons_Title	GFxUI/Modifiers		Scattered Weapons	遍地武器
+GFxUI/Modifiers/Mod_SuperPowered_Desc	GFxUI/Modifiers		Gain the ability to punch through Shields, Armor and Tasers without getting blocked. In Predator, you will move faster when crouched.	出拳能打穿盾牌、护甲和电击器，不会被挡住。猎手挑战中，蹲下时移动更快。
+GFxUI/Modifiers/Mod_SuperPowered_Title	GFxUI/Modifiers		Super Powered	超级力量
+GFxUI/Modifiers/Mod_TakedownProjectiles_Desc	GFxUI/Modifiers		Upgrades your primary projectile weapon to knock out enemies with a single hit when thrown with the Quickfire button.	升级你的主要投掷武器，用速射键投掷时，一击就能击昏敌人。
+GFxUI/Modifiers/Mod_TakedownProjectiles_Title	GFxUI/Modifiers		Takedown Projectiles	击倒投射物
+GFxUI/Modifiers/Mod_TimeLimit_Desc	GFxUI/Modifiers		Adds a time limit to complete the challenge. Defeat enemies to extend your time.	为挑战加上时间限制。击败敌人可以延长时间。
+GFxUI/Modifiers/Mod_TimeLimit_Title	GFxUI/Modifiers		Time Limit	时间限制
+GFxUI/Modifiers/Mod_TrackingDevices_Desc	GFxUI/Modifiers		Thugs will be alerted when other thugs are taken out silently	其他混混被无声解决时，混混会得到警报
+GFxUI/Modifiers/Mod_TrackingDevices_Title	GFxUI/Modifiers		Tracking devices	追踪装置
+GFxUI/Modifiers/Remaining	GFxUI/Modifiers		Remaining modifiers:	剩余调整项：
+GFxUI/Modifiers/SelectMod	GFxUI/Modifiers		MODIFIER SELECT	选择调整项
+GFxUI/Modifiers/SelectUpToThree	GFxUI/Modifiers		Select up to 3 modifiers:	最多选择3个调整项：
+GFxUI/Modifiers/StartButton	GFxUI/Modifiers		START!	开始！

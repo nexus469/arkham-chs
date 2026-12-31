@@ -1,0 +1,200 @@
+id	scene	speaker	en	zh
+Char_Batman_Ff_Sprinkler_Cleararea	char_batman_ff_sprinkler_cleararea	蝙蝠侠	I need to make sure there are no nearby threats before powering up the sprinkler system.	启动喷淋系统之前，我得确认附近没有威胁。
+Char_Batman_Gadgets_Disruptor_01	char_batman_gadgets_disruptor	蝙蝠侠	I can’t overload a weapon of that size. The explosion could kill the gunman.	这么大的武器我不能让它过载。爆炸可能会炸死枪手。
+Char_Batman_Gadgets_Disruptor_02	char_batman_gadgets_disruptor	蝙蝠侠	I can’t overload the rocket launcher. The explosion would kill the user.	我不能让火箭发射器过载。爆炸会炸死使用者。
+Char_Batman_Gadgets_Disruptor_Cant_Shoot_Robot_01	char_batman_gadgets_disruptor_cant_shoot_robot	蝙蝠侠	The robot’s guns run off its shielded power core. It won’t work.	机器人的枪由带护盾的动力核心供能。没用的。
+Char_Batman_Gadgets_Disruptor_Cant_Shoot_Sentry_Gun_01	char_batman_gadgets_disruptor_cant_shoot_sentry_gun	蝙蝠侠	I can’t disrupt a deployed sentry gun.	部署好的哨戒炮，我干扰不了。
+Char_Batman_Gadgets_Disruptor_Cant_Shoot_Watchtower_01	char_batman_gadgets_disruptor_cant_shoot_watchtower	蝙蝠侠	I can’t disrupt a watchtower turret.	瞭望塔的炮塔，我干扰不了。
+Char_Batman_Gadgets_Disruptor_Drone_Disable_01	char_batman_gadgets_disruptor_drone_disable	蝙蝠侠	The drone’s sensors are temporarily disabled but I can only hack one at a time, so the previous drone will be back online.	无人机的传感器暂时失效了，但我一次只能黑入一架，所以上一架会恢复运作。
+Char_Batman_Gadgets_Disruptor_Need_Upgrade_01	char_batman_gadgets_disruptor_need_upgrade	蝙蝠侠	I can’t sabotage that until I upgrade the Disruptor.	升级干扰器之前，我破坏不了那个。
+Char_Batman_Gadgets_Disruptor_No_Ammo_01	char_batman_gadgets_disruptor_no_ammo	蝙蝠侠	I’m out of ammo.	我没弹药了。
+Char_Batman_Gadgets_Disruptor_Use_Rhd_For_Sentry_Gun_01	char_batman_gadgets_disruptor_use_rhd_for_sentry_gun	蝙蝠侠	I can’t disrupt a deployed sentry gun. I should use the Remote Hacking Device to blind it.	部署好的哨戒炮，我干扰不了。我该用远程黑客装置让它失明。
+Char_Batman_Gadgets_Disruptor_Use_Rhd_For_Watchtower_01	char_batman_gadgets_disruptor_use_rhd_for_watchtower	蝙蝠侠	I can’t disrupt a watchtower turret. I should use the Remote Hacking Device to blind it.	瞭望塔的炮塔，我干扰不了。我该用远程黑客装置让它失明。
+Char_Batman_Gadgets_Fg_Water_Too_Turbulent_01	char_batman_gadgets_fg_water_too_turbulent	蝙蝠侠	The water is too turbulent for an ice raft.	水流太急，放不了冰筏。
+Char_Batman_Gadgets_Need_Gadget_08	char_batman_gadgets_need_gadget	蝙蝠侠	I should use the Remote Batmobile controls.	我该用远程操控蝙蝠车。
+Char_Batman_Gadgets_Quickfire_Explosive_01	char_batman_gadgets_quickfire_explosive	蝙蝠侠	I need to get close and apply the explosive directly to destroy that wall.	要炸毁那面墙，我得靠近，把炸药直接装上去。
+Char_Batman_Gadgets_Rhd_01	char_batman_gadgets_rhd	蝙蝠侠	That’s a bad idea…	这主意不好……
+Char_Batman_Gadgets_Rhd_Out_Of_Range_01	char_batman_gadgets_rhd_out_of_range	蝙蝠侠	The target’s out of range.	目标超出范围了。
+Char_Batman_Gadgets_Voice_Synth_No_Target_01	char_batman_gadgets_voice_synth_no_target	蝙蝠侠	I need to pick a target before giving an order.	下命令之前，我得先选个目标。
+Char_Batman_Gadgets_Voice_Synth_No_Target_02	char_batman_gadgets_voice_synth_no_target	蝙蝠侠	I can’t give an order without choosing a target first.	不先选好目标，我没法下命令。
+Char_Batman_Gadgets_Voice_Synth_No_Target_03	char_batman_gadgets_voice_synth_no_target	蝙蝠侠	Before activating an order I need to pick a target.	启用命令之前，我得选个目标。
+Char_Batman_Gadgets_Voice_Synthesiser_01	char_batman_gadgets_voice_synthesiser	蝙蝠侠	They’ll get suspicious if I use it too often.	我用得太频繁，他们会起疑的。
+Char_Batman_Gadgets_Voice_Synthesiser_03	char_batman_gadgets_voice_synthesiser	蝙蝠侠	The thugs won’t follow any more orders.	这些混混不会再听任何命令了。
+Char_Batman_Gadgets_Voice_Synthesiser_04	char_batman_gadgets_voice_synthesiser	蝙蝠侠	I’m locked out. The Arkham Knight has flipped to an encrypted channel.	我接不进去了。阿卡姆骑士切换到了加密频道。
+Char_Batman_Gadgets_Voice_Synthesiser_05	char_batman_gadgets_voice_synthesiser	蝙蝠侠	This won’t work with Jason in the room.	杰森就在这房间里，这招没用。
+Char_Batman_Gadgets_Voice_Synthesiser_07	char_batman_gadgets_voice_synthesiser	蝙蝠侠	The men will suspect something if I use it again too soon.	我这么快又用一次，这些人会起疑的。
+Char_Batman_Gadgets_Voice_Synthesiser_08	char_batman_gadgets_voice_synthesiser	蝙蝠侠	That won’t work, they’ve switched channels.	没用的，他们换频道了。
+Char_Batman_Gadgets_Voice_Synthesiser_09	char_batman_gadgets_voice_synthesiser	蝙蝠侠	I can’t crack their new voice codes. This won’t work.	我破解不了他们的新语音密码。没用的。
+Char_Batman_Gadgets_Voice_Synthesiser_10	char_batman_gadgets_voice_synthesiser	蝙蝠侠	If I overuse the synthesizer it could tell the enemy I’m here.	语音合成器用得太多，敌人可能会察觉我在这儿。
+Char_Batman_Gadgets_Voice_Synthesiser_12	char_batman_gadgets_voice_synthesiser	蝙蝠侠	Jason’s here. I can’t use the synthesizer.	杰森在这儿。我不能用语音合成器。
+Char_Batman_Gadgets_Voice_Synthesiser_13	char_batman_gadgets_voice_synthesiser	蝙蝠侠	They’re onto me. They won’t follow any more orders.	他们识破我了。他们不会再听任何命令了。
+Char_Batman_Gadgets_Voice_Synthesiser_15	char_batman_gadgets_voice_synthesiser	蝙蝠侠	He’s busy. He won’t follow my commands.	他正忙着。他不会听我的命令。
+Char_Batman_Gadgets_Voice_Synthesiser_16	char_batman_gadgets_voice_synthesiser	蝙蝠侠	He won’t follow my orders while he’s busy.	他忙着的时候，不会听我的命令。
+Char_Batman_Gadgets_Voice_Synthesiser_17	char_batman_gadgets_voice_synthesiser	蝙蝠侠	Too busy. He won’t listen to my orders.	太忙了。他不会听我的命令。
+Char_Batman_Gadgets_Voice_Synthesiser_18	char_batman_gadgets_voice_synthesiser	蝙蝠侠	The Voice Synthesizer won’t work while he’s busy with something else.	他忙着别的事，语音合成器不管用。
+Char_Batman_Gadgets_Voice_Synthesiser_24	char_batman_gadgets_voice_synthesiser	蝙蝠侠	I can’t use the synthesizer while the Arkham Knight is still talking.	阿卡姆骑士还在说话，我不能用语音合成器。
+Char_Batman_Gadgets_Voice_Synthesiser_25	char_batman_gadgets_voice_synthesiser	蝙蝠侠	I need to wait for Harley to finish speaking before I use the synthesizer.	我得等哈莉说完，才能用语音合成器。
+Char_Batman_Gadgets_Vs_Invalid_Loc_01	char_batman_gadgets_vs_invalid_loc	蝙蝠侠	I need to choose a location they can reach before I issue an order.	下命令之前，我得选一个他们到得了的位置。
+Char_Batman_Gadgets_Vs_Invalid_Target_01	char_batman_gadgets_vs_invalid_target	蝙蝠侠	I need to choose a location to issue an order.	要下命令，我得先选个位置。
+Char_Batman_Gadgets_Vs_No_Headset_01	char_batman_gadgets_vs_no_headset	蝙蝠侠	That won’t work, he isn’t wearing a headset.	没用的，他没戴耳机。
+Char_Batman_Gadgets_Vs_No_Headset_1	char_batman_gadgets_vs_no_headset	蝙蝠侠	No good, he isn’t wearing a headset.	不行，他没戴耳机。
+Char_Batman_Gadgets_Vs_No_Headset_02	char_batman_gadgets_vs_no_headset	蝙蝠侠	It won’t work, he’s off-comms.	没用的，他没连通讯。
+Char_Batman_Gadgets_Vs_No_Headset_03	char_batman_gadgets_vs_no_headset	蝙蝠侠	I can’t misdirect him. He’s not wearing a headset.	我没法误导他。他没戴耳机。
+Char_Batman_Gadgets_Vs_Overused_Ds_01	char_batman_gadgets_vs_overused_ds	蝙蝠侠	I’m locked out. Deathstroke has switched to an encrypted channel.	我接不进去了。丧钟切换到了加密频道。
+Char_Batman_Gadgets_Vs_Overused_Ds_02	char_batman_gadgets_vs_overused_ds	蝙蝠侠	That won’t work, they’ve switched radio channels.	没用的，他们换无线电频道了。
+Char_Batman_Gadgets_Vs_Overused_Ds_03	char_batman_gadgets_vs_overused_ds	蝙蝠侠	I can’t crack their new voice codes. This won’t work.	我破解不了他们的新语音密码。没用的。
+Char_Batman_Gadgets_Vs_Overused_Sc_01	char_batman_gadgets_vs_overused_sc	蝙蝠侠	The thugs will only listen to Scarecrow’s orders.	这些混混只听稻草人的命令。
+Char_Batman_Gadgets_Vs_Overused_Sc_02	char_batman_gadgets_vs_overused_sc	蝙蝠侠	It won’t work. The men are following Scarecrow’s orders and no one else.	没用的。这些人只听稻草人的命令，别人的都不听。
+Char_Batman_Gadgets_Vs_Overused_Thug_01	char_batman_gadgets_vs_overused_thug	蝙蝠侠	They’re on to me. They won’t follow any more orders from the Arkham Knight.	他们识破我了。他们不会再听阿卡姆骑士的任何命令。
+Char_Batman_Gadgets_Vs_Still_Talking_Ak_01	char_batman_gadgets_vs_still_talking_ak	蝙蝠侠	I need to wait for the Akrham Knight to finish speaking before I use the synthesizer.	我得等阿卡姆骑士说完，才能用语音合成器。
+Char_Batman_Gadgets_Vs_Still_Talking_Ak_02	char_batman_gadgets_vs_still_talking_ak	蝙蝠侠	If the Arkham Knight’s talking I can’t use the synthesizer.	阿卡姆骑士说话的时候，我不能用语音合成器。
+Char_Batman_Gadgets_Vs_Still_Talking_Ds_01	char_batman_gadgets_vs_still_talking_ds	蝙蝠侠	I should wait for Deathstroke to stop his broadcast before ordering his men around.	我该等丧钟广播完，再去指挥他的人。
+Char_Batman_Gadgets_Vs_Still_Talking_Ds_02	char_batman_gadgets_vs_still_talking_ds	蝙蝠侠	I can’t use the synthesizer until Deathstroke has finished his broadcast.	丧钟广播完之前，我不能用语音合成器。
+Char_Batman_Gadgets_Vs_Still_Talking_Ds_03	char_batman_gadgets_vs_still_talking_ds	蝙蝠侠	I need to wait for Deathstroke to finish his broadcast before I use the synthesizer.	我得等丧钟广播完，才能用语音合成器。
+Char_Batman_Gadgets_Vs_Stilltalking_Hq_01	char_batman_gadgets_vs_stilltalking_hq	蝙蝠侠	I can’t use the synthesizer while Harley is still talking.	哈莉还在说话，我不能用语音合成器。
+Char_Batman_Gadgets_Vs_Stilltalking_Hq_02	char_batman_gadgets_vs_stilltalking_hq	蝙蝠侠	If Harley’s talking I can’t use the synthesizer.	哈莉说话的时候，我不能用语音合成器。
+Char_Batman_Gadgets_Vs_Thug_Wary_Of_Target_Fuel_Cell_01	char_batman_gadgets_vs_thug_wary_of_target_fuel_cell	蝙蝠侠	It’s no good. They know fuel cells can explode.	不行。他们知道燃料电池会爆炸。
+Char_Batman_Gadgets_Vs_Thug_Wary_Of_Target_Generator_01	char_batman_gadgets_vs_thug_wary_of_target_generator	蝙蝠侠	I won’t be able to draw them out. They know the generators can be sabotaged.	我引不出他们的。他们知道发电机可以做手脚。
+Char_Batman_Gadgets_Vs_Thug_Wary_Of_Target_Gun_Crate_01	char_batman_gadgets_vs_thug_wary_of_target_gun_crate	蝙蝠侠	It won’t work. They know the gun crates can be sabotaged.	没用的。他们知道武器箱可以做手脚。
+Char_Batman_Gadgets_Vs_Thug_Wary_Of_Target_Mine_01	char_batman_gadgets_vs_thug_wary_of_target_mine	蝙蝠侠	It’s no good. They know I can detonate the mines.	不行。他们知道我能引爆地雷。
+Char_Batman_Gadgets_Vs_Thug_Wary_Of_Target_Sentry_Gun_01	char_batman_gadgets_vs_thug_wary_of_target_sentry_gun	蝙蝠侠	That won’t work. They know I can override the sentry guns.	没用的。他们知道我能操控哨戒炮。
+Char_Batman_Gadgets_Vs_Under_Fire_01	char_batman_gadgets_vs_under_fire	蝙蝠侠	I’m under attack. That won’t work.	我正遭到攻击。没用的。
+Char_Batman_Gadgets_Vsyn_Cal_Harley_06	char_batman_gadgets_vsyn_cal_harley	哈莉·奎茵	Voice calibration complete.	语音校准完成。
+Char_Batman_Gadgets_Vsyn_Cal_Stagg_01	char_batman_gadgets_vsyn_cal_stagg	西蒙·斯塔格	Simon Stagg: Open.	西蒙·斯塔格：打开。
+Char_Batman_Gadgets_Vsyn_Cal_Stagg_07	char_batman_gadgets_vsyn_cal_stagg	西蒙·斯塔格	Voice calibration complete.	语音校准完成。
+Char_Batman_Gadgets_Weapon_Crate_01	char_batman_gadgets_weapon_crate	蝙蝠侠	The weapons crate is sabotaged. I should target the firearms they’re holding.	武器箱已经做过手脚了。我该对付他们手里的枪。
+Char_Batman_Misc_01	char_batman_misc	蝙蝠侠	I can’t do that yet.	我还做不到。
+Char_Batman_Misc_Cant_01	char_batman_misc_cant	蝙蝠侠	I can’t do that now.	现在不行。
+Char_Batman_Misc_Cant_02	char_batman_misc_cant	蝙蝠侠	I can’t do that at this time.	目前不行。
+Char_Batman_Misc_Cobra_Barrage_01	char_batman_misc_cobra_barrage	蝙蝠侠	If I can get a visual on the tank’s weak point, I can hit it from long range with a missile barrage.	只要能看见那辆坦克的弱点，我就能用导弹齐射远距离击中它。
+Char_Batman_Misc_Cobra_Barrage_Energy_01	char_batman_misc_cobra_barrage_energy	蝙蝠侠	The Missile Barrage requires two energy charges to be effective against the Cobra units.	导弹齐射需要两格能量，才能对眼镜蛇坦克起效。
+Char_Batman_Misc_Cobra_Barrage_Energy_B_01	char_batman_misc_cobra_barrage_energy_b	蝙蝠侠	The Drone Virus requires two weapon energy charges to be effective against the Cobra units.	无人机病毒需要两格武器能量，才能对眼镜蛇坦克起效。
+Char_Batman_Misc_Emp_01	char_batman_misc_emp	蝙蝠侠	That won’t work. The tank’s shielded from EMP attacks.	没用的。那辆坦克有屏蔽，不怕电磁脉冲攻击。
+Char_Batman_Misc_Minigun_Tkdn_01	char_batman_misc_minigun_tkdn	蝙蝠侠	I can’t take the minigunner down silently. I’ll need to finish him with a series of strikes.	我没法悄无声息地放倒转管机枪手。我得用一连串攻击解决他。
+Char_Batman_Misc_Need_Car_05	char_batman_misc_need_car	蝙蝠侠	I need to stay in the Batmobile.	我得留在蝙蝠车里。
+Char_Batman_Misc_No_Bmob_01	char_batman_misc_no_bmob	蝙蝠侠	I can’t use the Batmobile right now.	我现在不能用蝙蝠车。
+Char_Batman_Misc_No_Bmob_02	char_batman_misc_no_bmob	蝙蝠侠	I can’t access the Batmobile.	我没法使用蝙蝠车。
+Char_Batman_Misc_No_Bmob_03	char_batman_misc_no_bmob	蝙蝠侠	I need the Batmobile to do that.	我得有蝙蝠车才行。
+Voice_Mimic_Hq_Film_A1_03	voice_mimic_hq_film_a1	哈莉·奎茵	Check outside the control room.	去查查控制室外头。
+Voice_Mimic_Hq_Film_A1_07	voice_mimic_hq_film_a1	哈莉·奎茵	Check the area behind the main hall.	去查查主厅后面那块。
+Voice_Mimic_Hq_Film_A1_08	voice_mimic_hq_film_a1	哈莉·奎茵	Check the set in the main hall.	去查查主厅里的布景。
+Voice_Mimic_Hq_Film_A1_09	voice_mimic_hq_film_a1	哈莉·奎茵	Check the stage in the main hall.	去查查主厅里的舞台。
+voice_mimic_hq_film_a1_10	voice_mimic_hq_film_a1	哈莉·奎茵	Go check out the haunted house set.	去看看鬼屋布景。
+voice_mimic_hq_film_a1_11	voice_mimic_hq_film_a1	哈莉·奎茵	Go look on the haunted house stage.	去鬼屋舞台上瞧瞧。
+voice_mimic_hq_film_a1_12	voice_mimic_hq_film_a1	哈莉·奎茵	Check the main entrance.	去查查正门。
+voice_mimic_hq_film_a1_13	voice_mimic_hq_film_a1	哈莉·奎茵	Check behind the haunted house.	去查查鬼屋后头。
+Voice_Mimic_Hq_Film_Roof_01	voice_mimic_hq_film_roof	哈莉·奎茵	Check the helipad!	去查查直升机停机坪！
+Voice_Mimic_Hq_Film_Roof_02	voice_mimic_hq_film_roof	哈莉·奎茵	Go look near the elevator!	去电梯附近瞧瞧！
+Voice_Mimic_Hq_Film_Roof_03	voice_mimic_hq_film_roof	哈莉·奎茵	Check the security room!	去查查安保室！
+Voice_Mimic_Hq_Film_Roof_04	voice_mimic_hq_film_roof	哈莉·奎茵	Check the film set.	去查查片场布景。
+Voice_Mimic_Hq_Film_Roof_05	voice_mimic_hq_film_roof	哈莉·奎茵	Go look in the corridor.	去走廊里瞧瞧。
+Voice_Mimic_Hq_Film_Roof_06	voice_mimic_hq_film_roof	哈莉·奎茵	Check by the T-Rex.	去查查霸王龙旁边。
+Voice_Mimic_Hq_Film_Roof_07	voice_mimic_hq_film_roof	哈莉·奎茵	Check near the security room.	去查查安保室附近。
+Voice_Mimic_Hq_Film_Roof_08	voice_mimic_hq_film_roof	哈莉·奎茵	Go take a look near the rocket.	去火箭附近看一眼。
+Voice_Mimic_Hq_Generic_01	voice_mimic_hq_generic	阿卡姆骑士	Go check the grate over there.	去检查那边的格栅。
+Voice_Mimic_Hq_Generic_02	voice_mimic_hq_generic	哈莉·奎茵	Go check the grate over there.	去查查那边的格栅。
+Voice_Mimic_Hq_Generic_03	voice_mimic_hq_generic	哈莉·奎茵	Check that wall vent.	去查查墙上那个通风口。
+Voice_Mimic_Hq_Generic_04	voice_mimic_hq_generic	哈莉·奎茵	You! Go check the window over there.	你！去查查那边的窗户。
+Voice_Mimic_Hq_Generic_05	voice_mimic_hq_generic	哈莉·奎茵	Go check that mine!	去查查那颗地雷！
+Voice_Mimic_Hq_Generic_06	voice_mimic_hq_generic	哈莉·奎茵	Go check the alarm system.	去查查警报系统。
+Voice_Mimic_Hq_Generic_07	voice_mimic_hq_generic	哈莉·奎茵	Check that wall opening.	去查查墙上那个洞口。
+Voice_Mimic_Hq_Generic_08	voice_mimic_hq_generic	哈莉·奎茵	Check that weapons crate.	去查查那个武器箱。
+voice_mimic_hq_generic_10	voice_mimic_hq_generic	哈莉·奎茵	Go look over there.	去那边瞧瞧。
+voice_mimic_hq_generic_11	voice_mimic_hq_generic	哈莉·奎茵	Check that glowy energy cell thing.	去查查那个发光的能量电池玩意儿。
+voice_mimic_hq_generic_12	voice_mimic_hq_generic	哈莉·奎茵	That wall don’t look right. Go take a look.	那面墙看着不对劲。去看一眼。
+voice_mimic_hq_generic_13	voice_mimic_hq_generic	哈莉·奎茵	Open.	打开。
+voice_mimic_hq_generic_14	voice_mimic_hq_generic	哈莉·奎茵	Check that sentry gun.	去查查那门哨戒炮。
+voice_mimic_hq_generic_15	voice_mimic_hq_generic	哈莉·奎茵	Check the sentry gun crate.	去查查哨戒炮箱子。
+voice_mimic_hq_generic_16	voice_mimic_hq_generic	哈莉·奎茵	Check the generator.	去查查发电机。
+Voice_Mimic_Rh_Generic_05	voice_mimic_rh_generic	阿卡姆骑士	That wall looks unstable. Go take a look.	那面墙看着不稳。去看一下。
+Voice_Mimic_Rh_Generic_06	voice_mimic_rh_generic	阿卡姆骑士	Double check that mine. Make sure it’s set correctly.	再检查一遍那颗地雷。确认设置正确。
+Voice_Mimic_Rh_Generic_07	voice_mimic_rh_generic	阿卡姆骑士	Check that weapons crate.	检查那个武器箱。
+Voice_Mimic_Rh_Generic_08	voice_mimic_rh_generic	阿卡姆骑士	Take position over there.	去那边就位。
+Voice_Mimic_Rh_Generic_09	voice_mimic_rh_generic	阿卡姆骑士	Go check the alarm system.	去检查警报系统。
+Voice_Mimic_Rh_Generic_10	voice_mimic_rh_generic	阿卡姆骑士	Make sure that robot arm’s shut down.	确认那条机械臂已经关闭。
+Voice_Mimic_Rh_Generic_11	voice_mimic_rh_generic	阿卡姆骑士	Check the area around the centrifuge.	检查离心机周围。
+Voice_Mimic_Rh_Generic_12	voice_mimic_rh_generic	阿卡姆骑士	Check the readings on the energy cell.	检查能量电池的读数。
+Voice_Mimic_Rh_Generic_13	voice_mimic_rh_generic	阿卡姆骑士	Make sure that generator’s powered down.	确认那台发电机已经断电。
+Voice_Mimic_Rh_Generic_14	voice_mimic_rh_generic	阿卡姆骑士	Check that wall vent.	检查墙上那个通风口。
+Voice_Mimic_Rh_Generic_15	voice_mimic_rh_generic	阿卡姆骑士	Check that wall opening.	检查墙上那个洞口。
+Voice_Mimic_Rh_Generic_16	voice_mimic_rh_generic	阿卡姆骑士	Go check the window over there.	去检查那边的窗户。
+Voice_Mimic_Rh_Generic_17	voice_mimic_rh_generic	阿卡姆骑士	Check that sentry gun!	检查那门哨戒炮！
+Voice_Mimic_Rh_Loc_Ace_A4_01	voice_mimic_rh_loc_ace_a4	阿卡姆骑士	Go check the bridge.	去检查桥。
+Voice_Mimic_Rh_Loc_Ace_A4_02	voice_mimic_rh_loc_ace_a4	阿卡姆骑士	Check the stairs.	检查楼梯。
+Voice_Mimic_Rh_Loc_Ace_A4_03	voice_mimic_rh_loc_ace_a4	阿卡姆骑士	Check the chemical dispensing unit.	检查化学品分配器。
+Voice_Mimic_Rh_Loc_Ace_A4_04	voice_mimic_rh_loc_ace_a4	阿卡姆骑士	Go investigate the chemical inlet.	去调查化学品进料口。
+Voice_Mimic_Rh_Loc_Ace_A4_05	voice_mimic_rh_loc_ace_a4	阿卡姆骑士	Check the stairs at the mixing chamber.	检查混合室的楼梯。
+Voice_Mimic_Rh_Loc_Ace_A4_06	voice_mimic_rh_loc_ace_a4	阿卡姆骑士	Go check the stairwell.	去检查楼梯间。
+Voice_Mimic_Rh_Loc_Ace_A4_07	voice_mimic_rh_loc_ace_a4	阿卡姆骑士	Check the substation.	检查变电站。
+Voice_Mimic_Rh_Loc_Ace_A4_08	voice_mimic_rh_loc_ace_a4	阿卡姆骑士	Go and check the pump house.	去检查泵房。
+Voice_Mimic_Rh_Loc_Ace_A4_09	voice_mimic_rh_loc_ace_a4	阿卡姆骑士	Go take a look on the roof.	去屋顶上看一下。
+Voice_Mimic_Rh_Loc_Ace_A4_10	voice_mimic_rh_loc_ace_a4	阿卡姆骑士	Check the dispenser.	检查分配器。
+Voice_Mimic_Rh_Loc_Ace_A4_11	voice_mimic_rh_loc_ace_a4	阿卡姆骑士	Go take a look at the inlet valve.	去看一下进料阀。
+Voice_Mimic_Rh_Loc_Ace_A4_12	voice_mimic_rh_loc_ace_a4	阿卡姆骑士	Check the filtration unit.	检查过滤装置。
+Voice_Mimic_Rh_Loc_Ace_A4_13	voice_mimic_rh_loc_ace_a4	阿卡姆骑士	Check the top floor.	检查顶楼。
+Voice_Mimic_Rh_Loc_Clocktower_01	voice_mimic_rh_loc_clocktower	阿卡姆骑士	Check the upper server room.	检查上层服务器机房。
+Voice_Mimic_Rh_Loc_Clocktower_02	voice_mimic_rh_loc_clocktower	阿卡姆骑士	Take a look in the lower server room.	去下层服务器机房看一下。
+Voice_Mimic_Rh_Loc_Clocktower_03	voice_mimic_rh_loc_clocktower	阿卡姆骑士	Check the boiler room.	检查锅炉房。
+Voice_Mimic_Rh_Loc_Clocktower_04	voice_mimic_rh_loc_clocktower	阿卡姆骑士	Check the scaffold.	检查脚手架。
+Voice_Mimic_Rh_Loc_Clocktower_05	voice_mimic_rh_loc_clocktower	阿卡姆骑士	Take a look at the construction site.	去工地看一下。
+Voice_Mimic_Rh_Loc_Clocktower_06	voice_mimic_rh_loc_clocktower	阿卡姆骑士	Go look outside.	去外面看看。
+Voice_Mimic_Rh_Loc_Clocktower_07	voice_mimic_rh_loc_clocktower	阿卡姆骑士	Check between the buildings.	检查楼与楼之间。
+Voice_Mimic_Rh_Loc_Clocktower_08	voice_mimic_rh_loc_clocktower	阿卡姆骑士	Check the generator.	检查发电机。
+Voice_Mimic_Rh_Loc_Container_Yard_01	voice_mimic_rh_loc_container_yard	阿卡姆骑士	Go check the bridge.	去检查桥。
+Voice_Mimic_Rh_Loc_Container_Yard_02	voice_mimic_rh_loc_container_yard	阿卡姆骑士	Check the control tower.	检查控制塔。
+Voice_Mimic_Rh_Loc_Container_Yard_03	voice_mimic_rh_loc_container_yard	阿卡姆骑士	Take a look outside the control tower.	去控制塔外面看一下。
+Voice_Mimic_Rh_Loc_Container_Yard_04	voice_mimic_rh_loc_container_yard	阿卡姆骑士	Check the Metrovision area.	检查都市视讯那片区域。
+Voice_Mimic_Rh_Loc_Container_Yard_05	voice_mimic_rh_loc_container_yard	阿卡姆骑士	Check the Sionis area.	检查西昂尼斯那片区域。
+Voice_Mimic_Rh_Loc_Ext_01	voice_mimic_rh_loc_ext	阿卡姆骑士	Check the north balcony.	检查北阳台。
+Voice_Mimic_Rh_Loc_Ext_02	voice_mimic_rh_loc_ext	阿卡姆骑士	Check the south balcony.	检查南阳台。
+Voice_Mimic_Rh_Loc_Ext_03	voice_mimic_rh_loc_ext	阿卡姆骑士	Check the east balcony.	检查东阳台。
+Voice_Mimic_Rh_Loc_Ext_04	voice_mimic_rh_loc_ext	阿卡姆骑士	Check the west balcony.	检查西阳台。
+Voice_Mimic_Rh_Loc_Ext_05	voice_mimic_rh_loc_ext	阿卡姆骑士	Take a look in the restaurant.	去餐厅里看一下。
+Voice_Mimic_Rh_Loc_Ext_06	voice_mimic_rh_loc_ext	阿卡姆骑士	Check on top of the restaurant.	检查餐厅顶上。
+Voice_Mimic_Rh_Loc_Ext_07	voice_mimic_rh_loc_ext	阿卡姆骑士	Go check platform 1.	去检查1号站台。
+Voice_Mimic_Rh_Loc_Ext_08	voice_mimic_rh_loc_ext	阿卡姆骑士	Check the tracks, platform 2.	检查轨道，2号站台。
+Voice_Mimic_Rh_Loc_Ext_09	voice_mimic_rh_loc_ext	阿卡姆骑士	Go check the gardens.	去检查花园。
+Voice_Mimic_Rh_Loc_Ext_10	voice_mimic_rh_loc_ext	阿卡姆骑士	Check the elevator at the ticket office.	检查售票处的电梯。
+Voice_Mimic_Rh_Loc_Ext_11	voice_mimic_rh_loc_ext	阿卡姆骑士	Check the restaurant elevator.	检查餐厅的电梯。
+Voice_Mimic_Rh_Loc_Ext_12	voice_mimic_rh_loc_ext	阿卡姆骑士	Go and check the kitchen.	去检查厨房。
+Voice_Mimic_Rh_Loc_Ext_13	voice_mimic_rh_loc_ext	阿卡姆骑士	Go check inside the train car.	去检查车厢里面。
+Voice_Mimic_Rh_Loc_Hideout_A3_01	voice_mimic_rh_loc_hideout_a3	阿卡姆骑士	Check the Chinese restaurant.	检查中餐馆。
+Voice_Mimic_Rh_Loc_Hideout_A3_02	voice_mimic_rh_loc_hideout_a3	阿卡姆骑士	Take a look in the kitchen.	去厨房里看一下。
+Voice_Mimic_Rh_Loc_Hideout_A3_03	voice_mimic_rh_loc_hideout_a3	阿卡姆骑士	Check the restaurant entrance.	检查餐馆入口。
+Voice_Mimic_Rh_Loc_Hideout_A3_04	voice_mimic_rh_loc_hideout_a3	阿卡姆骑士	Take a look in the old toy store.	去旧玩具店里看一下。
+Voice_Mimic_Rh_Loc_Hideout_A3_05	voice_mimic_rh_loc_hideout_a3	阿卡姆骑士	Check the scaffold.	检查脚手架。
+Voice_Mimic_Rh_Loc_Hideout_A3_06	voice_mimic_rh_loc_hideout_a3	阿卡姆骑士	Check the bridge.	检查桥。
+Voice_Mimic_Rh_Loc_Hideout_A3_07	voice_mimic_rh_loc_hideout_a3	阿卡姆骑士	Check the escalators.	检查自动扶梯。
+Voice_Mimic_Rh_Loc_Hideout_A3_08	voice_mimic_rh_loc_hideout_a3	阿卡姆骑士	Check the upper balcony.	检查上层阳台。
+Voice_Mimic_Rh_Loc_Hideout_A3_09	voice_mimic_rh_loc_hideout_a3	阿卡姆骑士	Check the Krank toy store.	检查克兰克玩具店。
+Voice_Mimic_Rh_Loc_Hideout_A3_10	voice_mimic_rh_loc_hideout_a3	阿卡姆骑士	Take a look in the back of the toy store.	去玩具店后面看一下。
+Voice_Mimic_Rh_Loc_Hideout_A3_11	voice_mimic_rh_loc_hideout_a3	阿卡姆骑士	Check the command center.	检查指挥中心。
+Voice_Mimic_Rh_Loc_Hideout_A3_13	voice_mimic_rh_loc_hideout_a3	阿卡姆骑士	Check the jewelry store.	检查珠宝店。
+Voice_Mimic_Rh_Loc_Hideout_A3_14	voice_mimic_rh_loc_hideout_a3	阿卡姆骑士	Check the upper balcony.	检查上层阳台。
+Voice_Mimic_Rh_Loc_Hideout_A3_15	voice_mimic_rh_loc_hideout_a3	阿卡姆骑士	Check the elevators.	检查电梯。
+Voice_Mimic_Rh_Loc_Hideout_A3_16	voice_mimic_rh_loc_hideout_a3	阿卡姆骑士	Take a look on the upper level.	去上层看一下。
+Voice_Mimic_Rh_Loc_Hideout_A3_17	voice_mimic_rh_loc_hideout_a3	阿卡姆骑士	Go check the lower level.	去检查下层。
+Voice_Mimic_Rh_Loc_Hideout_A3_18	voice_mimic_rh_loc_hideout_a3	阿卡姆骑士	Go take a look by the wishing well.	去许愿井旁边看一下。
+Voice_Mimic_Rh_Loc_Stagg_01	voice_mimic_rh_loc_stagg	阿卡姆骑士	Check by the generators.	检查发电机旁边。
+Voice_Mimic_Rh_Loc_Stagg_02	voice_mimic_rh_loc_stagg	阿卡姆骑士	Investigate the observation deck.	调查观景甲板。
+Voice_Mimic_Rh_Loc_Stagg_03	voice_mimic_rh_loc_stagg	阿卡姆骑士	Check by the window, port side.	检查窗户旁边，左舷。
+Voice_Mimic_Rh_Loc_Stagg_04	voice_mimic_rh_loc_stagg	阿卡姆骑士	Check by the window, starboard side.	检查窗户旁边，右舷。
+Voice_Mimic_Rh_Loc_Stagg_05	voice_mimic_rh_loc_stagg	阿卡姆骑士	Check in primate observation.	检查灵长类观察室。
+Voice_Mimic_Rh_Loc_Stagg_06	voice_mimic_rh_loc_stagg	阿卡姆骑士	Check the lab.	检查实验室。
+Voice_Mimic_Rh_Loc_Stagg_07	voice_mimic_rh_loc_stagg	阿卡姆骑士	Check by the entrance.	检查入口旁边。
+Voice_Mimic_Rh_Loc_Stagg_08	voice_mimic_rh_loc_stagg	阿卡姆骑士	Check the platform near the entrance.	检查入口附近的平台。
+Voice_Mimic_Rh_Loc_Stagg_A2_01	voice_mimic_rh_loc_stagg_a2	阿卡姆骑士	Check the stern entrance.	检查船尾入口。
+Voice_Mimic_Rh_Loc_Stagg_A2_02	voice_mimic_rh_loc_stagg_a2	阿卡姆骑士	Investigate the center lab.	调查中央实验室。
+Voice_Mimic_Rh_Loc_Stagg_A2_03	voice_mimic_rh_loc_stagg_a2	阿卡姆骑士	Check in the quarantine chamber.	检查隔离室。
+Voice_Mimic_Rh_Loc_Stagg_A2_04	voice_mimic_rh_loc_stagg_a2	阿卡姆骑士	Take position by the energy cell dispensers.	去能量电池分配器旁边就位。
+Voice_Mimic_Rh_Loc_Stagg_A2_05	voice_mimic_rh_loc_stagg_a2	阿卡姆骑士	Investigate the port observation corridor.	调查左舷观察走廊。
+Voice_Mimic_Rh_Loc_Stagg_A2_06	voice_mimic_rh_loc_stagg_a2	阿卡姆骑士	Check by the power cores.	检查动力核心旁边。
+Voice_Mimic_Rh_Loc_Stagg_A2_07	voice_mimic_rh_loc_stagg_a2	阿卡姆骑士	Go check by Stagg’s cage.	去检查斯塔格的笼子旁边。
+Voice_Mimic_Rh_Loc_Stagg_A2_08	voice_mimic_rh_loc_stagg_a2	阿卡姆骑士	Check along starboard observation.	沿右舷观察走廊检查。
+Voice_Mimic_Rh_Loc_Stagg_A2_09	voice_mimic_rh_loc_stagg_a2	阿卡姆骑士	Check by the human testing pods.	检查人体实验舱旁边。
+Voice_Mimic_Rh_Loc_Stagg_A2_10	voice_mimic_rh_loc_stagg_a2	阿卡姆骑士	Take position by the lower centrifuge.	去下层离心机旁边就位。
+Voice_Mimic_Rh_Loc_Watchtower_01	voice_mimic_rh_loc_watchtower	阿卡姆骑士	Take up position on the south side.	去南侧就位。
+Voice_Mimic_Rh_Loc_Watchtower_02	voice_mimic_rh_loc_watchtower	阿卡姆骑士	Take up position on the north side.	去北侧就位。
+Voice_Mimic_Rh_Loc_Watchtower_03	voice_mimic_rh_loc_watchtower	阿卡姆骑士	Go and check on the watchtower control unit.	去检查瞭望塔的控制装置。
+Voice_Mimic_Rh_Loc_Watchtower_04	voice_mimic_rh_loc_watchtower	阿卡姆骑士	Take up position on the west side.	去西侧就位。
+Voice_Mimic_Rh_Loc_Watchtower_05	voice_mimic_rh_loc_watchtower	阿卡姆骑士	Take up position on the east side.	去东侧就位。

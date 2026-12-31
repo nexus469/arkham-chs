@@ -1,0 +1,75 @@
+# 骑士的说话人、档案、模型、任务各对到谁（代号看 ../../蝙蝠侠系列/人物.txt；手工维护，核对用 tools/people.py）
+# 代号 | 说话人 | 档案（Bios 节名） | 模型（Showcase 键） | 支线、DLC（文件名）
+batman | 蝙蝠侠 | Batman, Bruce_Wayne | Batman* , DLCBatmanComplete
+alfred | 阿尔弗雷德 | Alfred | Alfred
+lucius-fox | 卢修斯·福克斯 | Lucius_Fox | LuciusFox | waynetech-track-pack
+gordon | 戈登 | Gordon | Gordon
+barbara-gordon | 神谕, 蝙蝠女 | Oracle, Batgirl | Oracle | a-matter-of-family, a-flip-of-a-coin
+robin | 罗宾 | Robin | Robin* | a-flip-of-a-coin, a-matter-of-family
+nightwing | 夜翼 | Nightwing | Nightwing* | penguin, gcpd-lockdown
+jason-todd | 阿卡姆骑士, 红头罩, 杰森·托德 | Arkham_Knight, RedHood, Jason_Todd | ArkhamKnight, AKRedhood, DLCRedHood*, JasonToddRobin | red-hood-story-pack
+catwoman | 猫女 | Catwoman | Catwoman* | riddler, catwomans-revenge
+azrael | 死亡天使 | Azrael | Azrael | azrael
+thomas-martha-wayne | | Martha_Wayne |
+aaron-cash | 凯什 | Aaron_Cash | AaronCash
+jack-ryder | 杰克·莱德 | Jack_Ryder | JackRyder | deacon-blackfire
+vicki-vale | 维琪·维尔 | Vicki_Vale | VickyVale
+joker | 小丑 | Joker | Joker* | a-matter-of-family
+harley-quinn | 哈莉·奎茵, 哈琳 | Harley_Quinn | HarleyQuinn, DLCHarleyQuinn* | harley-quinn-story-pack, a-matter-of-family
+scarecrow | 稻草人 | Scarecrow | Scarecrow
+riddler | 谜语人 | Riddler | Riddler | riddler, catwomans-revenge
+penguin | 企鹅人 | Penguin | Penguin | penguin, gcpd-lockdown
+two-face | 双面人 | Two_Face | TwoFace | two-face, a-flip-of-a-coin
+poison-ivy | 毒藤女 | Poison_Ivy | PoisonIvy | harley-quinn-story-pack
+deathstroke | 丧钟 | Deathstroke | Deathstroke | deathstroke
+firefly | 萤火虫 | Firefly | Firefly | firefly
+professor-pyg | 猪面教授, 猪面 | Professor_Pyg | Pyg | professor-pyg
+man-bat | 柯克·朗斯托姆, 人蝠 | ManBat, Kirk_And_Francine_Langstrom | Manbat, KirkLangstrom | man-bat
+francine-langstrom | 弗朗辛·朗斯托姆 | Kirk_And_Francine_Langstrom | | man-bat
+deacon-blackfire | 黑火执事 | Deacon_Blackfire | DeaconBlackfire | deacon-blackfire
+hush | 缄默 | Hush | Hush | hush
+killer-croc | 杀手鳄 | | DLCKillerCroc | killer-croc
+mad-hatter | 疯帽匠 | | DLCMadHatter | mad-hatter
+mr-freeze | 急冻人 | | DLCMr_Freeze | mr-freeze
+nora-fries | 诺拉 | | DLCNora | mr-freeze
+ras-al-ghul | 拉斯·阿勒古尔 | | DLCRas_Al_Ghul | ras-al-ghul
+nyssa-raatko | 妮莎 | | DLCNyssa_Raatko | ras-al-ghul
+black-mask | 黑面具 | | | red-hood-story-pack
+simon-stagg | 西蒙·斯塔格 | Simon_Stagg | SimonStagg
+alex-sartorius | 博士 | |
+henry-adams | 亨利·亚当斯 | Henry_Adams | HenryAdams
+johnny-charisma | 约翰尼·卡里斯玛 | Johnny_Charisma | JohnnyCharisma
+albert-king | 阿尔伯特·金 | Albert_King | AlbertKing
+christina-bell | 克里斯蒂娜·贝尔 | Christina_Bell | ChristinaBell
+fire-chief-underhill | 消防队长 | FIRE_CHIEF | | fire-crews
+edward-burke | 爱德华·伯克 | | | a-matter-of-family
+mark-cheung | 马克·张 | |
+adam-brewer | 亚当·布鲁尔 | |
+officer-owens | 欧文斯警官 | |
+iron-heights-warden | 典狱长 | | | killer-croc
+militia | 民兵, 民兵壮汉, 民兵首领, 民兵副官, 格斗专家 | | AKMilitia, AKCheckpointCommander, AKCombatExpert, AKInvisibilitySuit, AKMiniGunner, AKMultiWeapon
+thugs | 混混, 壮汉 | | Rioters
+joker-thugs | 小丑混混 | |
+harley-thugs | 哈莉混混 | | HarleyThug, HarleyArmoured, HarleyMinigun
+penguin-thugs | 企鹅人混混 | | PenguinThug, PenguinArmoured
+two-face-thugs | 双面人混混 | | TwoFaceThug
+black-mask-thugs | 黑面具混混 | |
+gcpd-officers | 警官, 女警官, F-291, GCPD警官 1 | | GCPDFemale, GCPDMale
+bludhaven-officers | BPD警官 | |
+firefighters | 消防员 | | Firemen | fire-crews
+civilians | 市民, 急救员, 特里·努南, 平民, 母亲, 人质, 女招待 | | Civilian, EpilogueFamily, Waitress, ACEWorker
+prisoners | 囚犯 | | DLCPrisoners | killer-croc
+prison-guards | 狱警 | | DLCPrison_Guards | killer-croc
+league-of-assassins | 忠诚派, 反叛派 | | DLCLOA_Loyalists, DLCLOA_Rebels, DLCLOA_Thugs | ras-al-ghul
+order-of-st-dumas | 教团 | | | azrael
+dollotrons | 玩偶人 | | Dollotrons | professor-pyg
+blackfire-cult | | | BlackfireCult | deacon-blackfire
+reporters | | | Reporter
+paramedics | | | Paramedic
+stagg-scientists | | | StaggScientist
+computers | 蝙蝠电脑, ACE电脑, 斯塔格电脑, 电脑 | |
+
+# 不是人的模型（图鉴里归别的类，不进人物页）
+车辆机器 | AKAirborneDrone, AKAPC, AKAttackChopper, AKCommanderTank, AKExcavator, AKHeavyTank, AKHumvee, AKLightTank*, AKMiniPredatorDrone, AKMissileLauncher, AKPredatorDrone, AKRadar, AKRelayDrone, Batmobile*, Batpod, Batwing, DumpsterTruck, Excavator, PenguinVan, PoliceCar, PoliceHelicopter, RiddlerMech, RiddlerRobot, SchoolBus, SWATVan, Taxi
+动物和幻觉 | Chimp, DemonCivilian
+界面标题 | Batmobiles, Characters, Players, RaceOnly, ThumbActive, Unlocked, Vehicles

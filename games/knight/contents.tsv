@@ -1,0 +1,138 @@
+file	part	category	title	lines
+main-game/story/00-prologue-diner.tsv	本体	主线剧情	序章 餐馆	422
+main-game/story/01-scarecrows-hideout.tsv	本体	主线剧情	第1章 稻草人的藏身处、神谕、钟楼	468
+main-game/story/02-ace-chemicals.tsv	本体	主线剧情	第2章 ACE化工厂	587
+main-game/story/03-rescue-oracle.tsv	本体	主线剧情	第3章 营救神谕、企鹅人的武器库	1083
+main-game/story/04-stagg-airships.tsv	本体	主线剧情	第4章 斯塔格飞艇	371
+main-game/story/05-poison-ivy.tsv	本体	主线剧情	第5章 毒藤女、眼镜蛇、摧毁雷达	419
+main-game/story/06-panessa-studios.tsv	本体	主线剧情	第6章 潘尼萨制片厂的小丑感染者	782
+main-game/story/07-cloudburst.tsv	本体	主线剧情	第7章 云爆	390
+main-game/story/08-arkham-knight-hq.tsv	本体	主线剧情	第8章 阿卡姆骑士总部	498
+main-game/story/09-gcpd-siege.tsv	本体	主线剧情	第9章 GCPD保卫战	307
+main-game/story/10-ending.tsv	本体	主线剧情	第10章 结局	274
+main-game/side-missions/riddler.tsv	本体	支线	谜语人与猫女	1309
+main-game/side-missions/mission-updates.tsv	本体	支线	任务进展通报（阿尔弗雷德、卢修斯等）	36
+main-game/side-missions/two-face.tsv	本体	支线	双面人（银行）	112
+main-game/side-missions/penguin.tsv	本体	支线	企鹅人（武器库）	485
+main-game/side-missions/professor-pyg.tsv	本体	支线	猪面教授（完美犯罪）	229
+main-game/side-missions/firefly.tsv	本体	支线	萤火虫	89
+main-game/side-missions/man-bat.tsv	本体	支线	人蝠	60
+main-game/side-missions/hush.tsv	本体	支线	缄默	76
+main-game/side-missions/azrael.tsv	本体	支线	死亡天使	181
+main-game/side-missions/deacon-blackfire.tsv	本体	支线	黑火执事	93
+main-game/side-missions/deathstroke.tsv	本体	支线	丧钟	261
+main-game/side-missions/fire-crews.tsv	本体	支线	消防队	566
+main-game/side-missions/watchtowers.tsv	本体	支线	瞭望塔	308
+main-game/side-missions/checkpoints.tsv	本体	支线	检查站	174
+main-game/side-missions/apcs.tsv	本体	支线	装甲运兵车	137
+main-game/side-missions/bombs-and-drones.tsv	本体	支线	民兵炸弹与无人机	92
+main-game/side-missions/knightfall-protocol.tsv	本体	支线	骑士陨落协议	6
+main-game/ambient/joker-rooftop.tsv	本体	环境对话	小丑的屋顶台词	126
+main-game/ambient/batman-and-radio.tsv	本体	环境对话	蝙蝠侠自语与通用通讯	77
+main-game/ambient/gcpd-officers.tsv	本体	环境对话	GCPD总部：警员与访客	1148
+main-game/ambient/gcpd-lockup.tsv	本体	环境对话	GCPD总部：在押反派	332
+main-game/ambient/gcpd-evidence-room.tsv	本体	环境对话	GCPD总部：证物室	86
+main-game/ambient/gcpd-fire-crews.tsv	本体	环境对话	GCPD总部：获救的消防员	111
+main-game/ambient/street-thugs.tsv	本体	环境对话	街头混混	668
+main-game/ambient/street-militia.tsv	本体	环境对话	街头民兵	506
+main-game/ambient/police-choppers.tsv	本体	环境对话	警用直升机通讯	215
+main-game/ambient/street-vehicles.tsv	本体	环境对话	街头车辆	334
+main-game/combat/brawl-thugs.tsv	本体	战斗语音	格斗：混混与蝙蝠侠	833
+main-game/combat/brawl-militia.tsv	本体	战斗语音	格斗：民兵	732
+main-game/combat/predator-thugs.tsv	本体	战斗语音	潜行：混混	779
+main-game/combat/predator-militia.tsv	本体	战斗语音	潜行：民兵	1978
+main-game/combat/predator-two-face.tsv	本体	战斗语音	潜行：双面人手下	104
+main-game/combat/predator-villains.tsv	本体	战斗语音	潜行：反派（阿卡姆骑士、丧钟、哈莉、稻草人）	288
+main-game/combat/drone-operators.tsv	本体	战斗语音	无人机操作员	649
+main-game/combat/vehicle-chases.tsv	本体	战斗语音	车辆追逐	12
+main-game/combat/voice-synthesizer.tsv	本体	战斗语音	语音合成器与战斗音效	199
+main-game/combat/ar-training.tsv	本体	战斗语音	AR训练	5
+main-game/combat/death-screens.tsv	本体	战斗语音	死亡画面嘲讽	75
+main-game/archives/audio-tapes.tsv	本体	资料	录音带	239
+main-game/archives/characters.tsv	本体	资料	人物档案	527
+main-game/archives/gotham-stories.tsv	本体	资料	哥谭故事	161
+main-game/archives/riddles.tsv	本体	资料	谜题	41
+main-game/archives/showcase.tsv	本体	资料	展示和概念图	526
+main-game/archives/names.tsv	本体	资料	人名和称呼	435
+main-game/gameplay/objectives.tsv	本体	玩法文字	主线目标和简介	301
+main-game/gameplay/side-objectives.tsv	本体	玩法文字	支线目标和简介	344
+main-game/gameplay/map.tsv	本体	玩法文字	地图和地名	641
+main-game/gameplay/hints.tsv	本体	玩法文字	操作提示和教学	860
+main-game/gameplay/loading-tips.tsv	本体	玩法文字	读盘和失败提示	183
+main-game/gameplay/gadgets.tsv	本体	玩法文字	装备	521
+main-game/gameplay/batmobile.tsv	本体	玩法文字	蝙蝠车	56
+main-game/gameplay/upgrades.tsv	本体	玩法文字	升级和招式	1075
+main-game/gameplay/detective-mode.tsv	本体	玩法文字	侦探模式扫描	550
+main-game/gameplay/riddler-challenges.tsv	本体	玩法文字	谜语人挑战	158
+main-game/gameplay/ar-challenges.tsv	本体	玩法文字	AR挑战	1209
+main-game/gameplay/skins.tsv	本体	玩法文字	皮肤	33
+main-game/gameplay/devices.tsv	本体	玩法文字	抬头显示和各种仪器画面	497
+main-game/menus/menus.tsv	本体	菜单	菜单和弹窗	584
+main-game/menus/controls.tsv	本体	菜单	设置和按键	762
+main-game/menus/launcher.tsv	本体	菜单	电脑版启动器和安装程序	172
+main-game/menus/online-account.tsv	本体	菜单	WB账号和联网	277
+dlc/harley-quinn-story-pack/story/story.tsv	DLC 哈莉·奎茵故事包	主线剧情	剧情	137
+dlc/harley-quinn-story-pack/combat/barks.tsv	DLC 哈莉·奎茵故事包	战斗语音	格斗与潜行语音	1890
+dlc/harley-quinn-story-pack/gameplay/objectives.tsv	DLC 哈莉·奎茵故事包	玩法文字	目标和简介	18
+dlc/harley-quinn-story-pack/gameplay/map.tsv	DLC 哈莉·奎茵故事包	玩法文字	地图和地名	5
+dlc/harley-quinn-story-pack/gameplay/hints.tsv	DLC 哈莉·奎茵故事包	玩法文字	操作提示和教学	15
+dlc/harley-quinn-story-pack/gameplay/loading-tips.tsv	DLC 哈莉·奎茵故事包	玩法文字	读盘和失败提示	33
+dlc/harley-quinn-story-pack/gameplay/gadgets.tsv	DLC 哈莉·奎茵故事包	玩法文字	装备	5
+dlc/harley-quinn-story-pack/gameplay/upgrades.tsv	DLC 哈莉·奎茵故事包	玩法文字	升级和招式	2
+dlc/harley-quinn-story-pack/gameplay/detective-mode.tsv	DLC 哈莉·奎茵故事包	玩法文字	侦探模式扫描	53
+dlc/harley-quinn-story-pack/gameplay/devices.tsv	DLC 哈莉·奎茵故事包	玩法文字	抬头显示和各种仪器画面	2
+dlc/harley-quinn-story-pack/menus/menus.tsv	DLC 哈莉·奎茵故事包	菜单	菜单和弹窗	1
+dlc/harley-quinn-story-pack/menus/achievements.tsv	DLC 哈莉·奎茵故事包	菜单	成就	6
+dlc/red-hood-story-pack/story/story.tsv	DLC 红头罩故事包	主线剧情	剧情	61
+dlc/red-hood-story-pack/combat/barks.tsv	DLC 红头罩故事包	战斗语音	格斗与潜行语音	1245
+dlc/red-hood-story-pack/gameplay/objectives.tsv	DLC 红头罩故事包	玩法文字	目标和简介	12
+dlc/red-hood-story-pack/gameplay/hints.tsv	DLC 红头罩故事包	玩法文字	操作提示和教学	5
+dlc/red-hood-story-pack/gameplay/loading-tips.tsv	DLC 红头罩故事包	玩法文字	读盘和失败提示	33
+dlc/red-hood-story-pack/gameplay/gadgets.tsv	DLC 红头罩故事包	玩法文字	装备	3
+dlc/red-hood-story-pack/gameplay/detective-mode.tsv	DLC 红头罩故事包	玩法文字	侦探模式扫描	4
+dlc/red-hood-story-pack/menus/menus.tsv	DLC 红头罩故事包	菜单	菜单和弹窗	1
+dlc/red-hood-story-pack/menus/achievements.tsv	DLC 红头罩故事包	菜单	成就	6
+dlc/a-matter-of-family/story/story.tsv	DLC 蝙蝠女：家务事	主线剧情	剧情	280
+dlc/a-matter-of-family/ambient/chatter.tsv	DLC 蝙蝠女：家务事	环境对话	闲谈	650
+dlc/a-matter-of-family/combat/barks.tsv	DLC 蝙蝠女：家务事	战斗语音	格斗与潜行语音	1687
+dlc/a-matter-of-family/archives/audio-tapes.tsv	DLC 蝙蝠女：家务事	资料	录音带	18
+dlc/a-matter-of-family/gameplay/objectives.tsv	DLC 蝙蝠女：家务事	玩法文字	目标和简介	29
+dlc/a-matter-of-family/gameplay/map.tsv	DLC 蝙蝠女：家务事	玩法文字	地图和地名	12
+dlc/a-matter-of-family/gameplay/hints.tsv	DLC 蝙蝠女：家务事	玩法文字	操作提示和教学	11
+dlc/a-matter-of-family/gameplay/loading-tips.tsv	DLC 蝙蝠女：家务事	玩法文字	读盘和失败提示	43
+dlc/a-matter-of-family/gameplay/gadgets.tsv	DLC 蝙蝠女：家务事	玩法文字	装备	4
+dlc/a-matter-of-family/gameplay/upgrades.tsv	DLC 蝙蝠女：家务事	玩法文字	升级和招式	1
+dlc/a-matter-of-family/gameplay/detective-mode.tsv	DLC 蝙蝠女：家务事	玩法文字	侦探模式扫描	67
+dlc/a-matter-of-family/gameplay/devices.tsv	DLC 蝙蝠女：家务事	玩法文字	抬头显示和各种仪器画面	71
+dlc/a-matter-of-family/menus/controls.tsv	DLC 蝙蝠女：家务事	菜单	设置和按键	1
+dlc/gcpd-lockdown/story/story.tsv	DLC 夜翼：GCPD封锁	主线剧情	剧情	123
+dlc/gcpd-lockdown/combat/barks.tsv	DLC 夜翼：GCPD封锁	战斗语音	格斗与潜行语音	164
+dlc/gcpd-lockdown/gameplay/objectives.tsv	DLC 夜翼：GCPD封锁	玩法文字	目标和简介	13
+dlc/gcpd-lockdown/gameplay/hints.tsv	DLC 夜翼：GCPD封锁	玩法文字	操作提示和教学	3
+dlc/gcpd-lockdown/gameplay/detective-mode.tsv	DLC 夜翼：GCPD封锁	玩法文字	侦探模式扫描	2
+dlc/gcpd-lockdown/menus/controls.tsv	DLC 夜翼：GCPD封锁	菜单	设置和按键	1
+dlc/catwomans-revenge/story/story.tsv	DLC 猫女的复仇	主线剧情	剧情	37
+dlc/catwomans-revenge/combat/barks.tsv	DLC 猫女的复仇	战斗语音	格斗与潜行语音	236
+dlc/catwomans-revenge/gameplay/objectives.tsv	DLC 猫女的复仇	玩法文字	目标和简介	9
+dlc/catwomans-revenge/gameplay/hints.tsv	DLC 猫女的复仇	玩法文字	操作提示和教学	3
+dlc/catwomans-revenge/gameplay/loading-tips.tsv	DLC 猫女的复仇	玩法文字	读盘和失败提示	3
+dlc/catwomans-revenge/menus/controls.tsv	DLC 猫女的复仇	菜单	设置和按键	4
+dlc/a-flip-of-a-coin/story/story.tsv	DLC 罗宾：抛硬币	主线剧情	剧情	123
+dlc/a-flip-of-a-coin/combat/barks.tsv	DLC 罗宾：抛硬币	战斗语音	格斗与潜行语音	120
+dlc/a-flip-of-a-coin/gameplay/objectives.tsv	DLC 罗宾：抛硬币	玩法文字	目标和简介	8
+dlc/season-of-infamy/story/killer-croc.tsv	DLC 罪恶季节（急冻人、疯帽匠、杀手鳄、拉斯）	主线剧情	杀手鳄	254
+dlc/season-of-infamy/story/mad-hatter.tsv	DLC 罪恶季节（急冻人、疯帽匠、杀手鳄、拉斯）	主线剧情	疯帽匠	101
+dlc/season-of-infamy/story/mr-freeze.tsv	DLC 罪恶季节（急冻人、疯帽匠、杀手鳄、拉斯）	主线剧情	急冻人	126
+dlc/season-of-infamy/story/ras-al-ghul.tsv	DLC 罪恶季节（急冻人、疯帽匠、杀手鳄、拉斯）	主线剧情	拉斯·阿勒古尔	175
+dlc/season-of-infamy/ambient/gcpd-lockup.tsv	DLC 罪恶季节（急冻人、疯帽匠、杀手鳄、拉斯）	环境对话	GCPD总部：在押反派	113
+dlc/season-of-infamy/combat/barks.tsv	DLC 罪恶季节（急冻人、疯帽匠、杀手鳄、拉斯）	战斗语音	格斗与潜行语音	237
+dlc/season-of-infamy/archives/audio-tapes.tsv	DLC 罪恶季节（急冻人、疯帽匠、杀手鳄、拉斯）	资料	录音带	38
+dlc/season-of-infamy/gameplay/objectives.tsv	DLC 罪恶季节（急冻人、疯帽匠、杀手鳄、拉斯）	玩法文字	目标和简介	66
+dlc/season-of-infamy/gameplay/map.tsv	DLC 罪恶季节（急冻人、疯帽匠、杀手鳄、拉斯）	玩法文字	地图和地名	37
+dlc/season-of-infamy/gameplay/hints.tsv	DLC 罪恶季节（急冻人、疯帽匠、杀手鳄、拉斯）	玩法文字	操作提示和教学	13
+dlc/season-of-infamy/gameplay/loading-tips.tsv	DLC 罪恶季节（急冻人、疯帽匠、杀手鳄、拉斯）	玩法文字	读盘和失败提示	2
+dlc/season-of-infamy/gameplay/detective-mode.tsv	DLC 罪恶季节（急冻人、疯帽匠、杀手鳄、拉斯）	玩法文字	侦探模式扫描	5
+dlc/crime-fighter-challenge-packs/combat/barks.tsv	DLC AR挑战包	战斗语音	格斗与潜行语音	175
+dlc/waynetech-track-pack/story/story.tsv	DLC 韦恩科技赛道	主线剧情	剧情	91
+dlc/waynetech-track-pack/archives/showcase.tsv	DLC 韦恩科技赛道	资料	展示和概念图	2
+dlc/waynetech-track-pack/gameplay/ar-challenges.tsv	DLC 韦恩科技赛道	玩法文字	AR挑战	6

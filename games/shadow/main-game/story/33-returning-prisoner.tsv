@@ -1,0 +1,365 @@
+id	scene	speaker	en	zh
+N3_AW_WardToBatcave_AlfredCall_BATMN_010	第三夜结束，返回蝙蝠洞/N3_AW_WardToBatcave_AlfredCall	蝙蝠侠	I've got a sample of the substance Crane's been using in his experiments for further analysis.	克莱恩实验用的那种物质，我拿到了一份样本，可以进一步分析。
+N3_AW_WardToBatcave_AlfredCall_ALFRD_020	第三夜结束，返回蝙蝠洞/N3_AW_WardToBatcave_AlfredCall	阿尔弗雷德	The Chemical Analysis Station should make quick work of that. Do you think it might be connected to the Rat King?	化学分析台应该很快就能得出结果。您认为它和鼠王有关吗？
+N3_AW_WardToBatcave_AlfredCall_BATMN_030	第三夜结束，返回蝙蝠洞/N3_AW_WardToBatcave_AlfredCall	蝙蝠侠	It's all connected.	全都有关。
+N3_BAT_WardToBatcave_ChemicalAnalyzer_ALFRD_010	第三夜结束，返回蝙蝠洞/N3_BAT_WardToBatcave_ChemicalAnalyzer	阿尔弗雷德	"The substance is a proprietary compound known as ""Shadow,"" patent pending."	这种物质是一种名为“暗影”的专有化合物，正在申请专利。
+N3_BAT_WardToBatcave_ChemicalAnalyzer_ALFRD_020	第三夜结束，返回蝙蝠洞/N3_BAT_WardToBatcave_ChemicalAnalyzer	阿尔弗雷德	Toxic, highly caustic in concentration, though quickly neutralized via contact with the air.	有毒，浓度高时腐蚀性极强，不过一接触空气就会迅速中和。
+N3_BAT_WardToBatcave_ChemicalAnalyzer_ALFRD_030	第三夜结束，返回蝙蝠洞/N3_BAT_WardToBatcave_ChemicalAnalyzer	阿尔弗雷德	As administered, the compound has strong psychoactive qualities.	按他的给药方式，这种化合物有强烈的精神活性。
+N3_BAT_WardToBatcave_ChemicalAnalyzer_ALFRD_040	第三夜结束，返回蝙蝠洞/N3_BAT_WardToBatcave_ChemicalAnalyzer	阿尔弗雷德	Too strong for therapeutic use, however, by a factor of ten or so.	但用于治疗的话，药性太强了，大约超出十倍。
+N3_BAT_WardToBatcave_ChemicalAnalyzer_BATMN_050	第三夜结束，返回蝙蝠洞/N3_BAT_WardToBatcave_ChemicalAnalyzer	蝙蝠侠	"Project ""Umbra."" Crane was using it as a shortcut to bring out his patients' Shadows."	“暗影”计划。克莱恩用它走捷径，把病人的暗影引出来。
+N3_BAT_WardToBatcave_SoftblockThirtySeconds_BATMN_010	第三夜结束，返回蝙蝠洞/N3_BAT_WardToBatcave_SoftblockThirtySeconds	蝙蝠侠	I'll talk to Alfred and use the Chemical Analysis Station to analyze this sample from Crane's lab.	我和阿尔弗雷德谈谈，再用化学分析台分析克莱恩实验室的样本。
+N3_BAT_WardToBatcave_SoftblockFifteenSeconds_BATMN_010	第三夜结束，返回蝙蝠洞/N3_BAT_WardToBatcave_SoftblockFifteenSeconds	蝙蝠侠	I'll analyze the sample of formula from Crane's lab.	我来分析克莱恩实验室的配方样本。
+N3_BAT_WardToBatcave_Softblock_BATMN_010	第三夜结束，返回蝙蝠洞/N3_BAT_WardToBatcave_Softblock	蝙蝠侠	Time to check in with Alfred.	该和阿尔弗雷德联系了。
+N3_BAT_WardToBatcave_UnintegratedShadow_BATMN_010	第三夜结束，返回蝙蝠洞/N3_BAT_WardToBatcave_UnintegratedShadow	蝙蝠侠	What would an unintegrated Shadow look like?	没有被整合的暗影会是什么样子？
+N3_BAT_WardToBatcave_UnintegratedShadow_ALFRD_020	第三夜结束，返回蝙蝠洞/N3_BAT_WardToBatcave_UnintegratedShadow	阿尔弗雷德	Like the patient, I should think, but in a more terrible aspect. So a Rat might look like a Rat...but with longer teeth.	我想，会和病人一样，只是面目更可怕。所以，老鼠看起来还是老鼠……只是牙更长。
+N3_BAT_WardToBatcave_UnintegratedShadow_BATMN_030	第三夜结束，返回蝙蝠洞/N3_BAT_WardToBatcave_UnintegratedShadow	蝙蝠侠	Or a crown?	还是说，戴着王冠？
+N3_BAT_WardToBatcave_UnintegratedShadow_ALFRD_040	第三夜结束，返回蝙蝠洞/N3_BAT_WardToBatcave_UnintegratedShadow	阿尔弗雷德	You think an inmate, one of Crane's patients, is the Rat King?	您认为鼠王是一名囚犯，是克莱恩的病人之一？
+N3_BAT_WardToBatcave_UnintegratedShadow_BATMN_050	第三夜结束，返回蝙蝠洞/N3_BAT_WardToBatcave_UnintegratedShadow	蝙蝠侠	He mentioned the one who was taken, but returned.	他提到过那个被带走，却又回来的人。
+N3_BAT_WardToBatcave_UnintegratedShadow_ALFRD_060	第三夜结束，返回蝙蝠洞/N3_BAT_WardToBatcave_UnintegratedShadow	阿尔弗雷德	To Solitary, yes. I must recommend you go as Batman. You know who you need to talk to, and frankly, sir, it's dangerous.	是的，回到了禁闭区。我必须建议您以蝙蝠侠的身份去。您知道该找谁谈，而且坦白说，先生，那里很危险。
+N3_BAT_WardToBatcave_UnintegratedShadow_BATMN_070	第三夜结束，返回蝙蝠洞/N3_BAT_WardToBatcave_UnintegratedShadow	蝙蝠侠	No, Alfred. I have to work with these people, not against them. I'm going to Solitary as a fellow inmate.	不，阿尔弗雷德。我得和这些人合作，而不是和他们作对。我要以狱友的身份去禁闭区。
+N3_BAT_WardToBatcave_UnintegratedShadow_ALFRD_080	第三夜结束，返回蝙蝠洞/N3_BAT_WardToBatcave_UnintegratedShadow	阿尔弗雷德	I had a feeling you'd say that. Good luck out there, Mr. Malone. I do hope you won't need it.	我就猜到您会这么说。祝您好运，马龙先生。但愿您用不上。
+N3_BAT_WardToBatcave_CarlJung_ALFRD_010	第三夜结束，返回蝙蝠洞/N3_BAT_WardToBatcave_CarlJung	阿尔弗雷德	I doubt Carl Jung would approve. Integrating one's shadow requires years of therapy.	我想卡尔·荣格不会赞成。整合自己的暗影，需要多年的治疗。
+N3_BAT_WardToBatcave_CarlJung_ALFRD_020	第三夜结束，返回蝙蝠洞/N3_BAT_WardToBatcave_CarlJung	阿尔弗雷德	There are no shortcuts when untangling matters of the heart.	理清心事，没有捷径可走。
+N3_GEN_BatcaveToCell_MatchesCell_MATCH_010	第三夜结束，返回蝙蝠洞/N3_GEN_BatcaveToCell_MatchesCell	马龙	I gotta sleep. Tomorrow's a big day.	我得睡了。明天是个大日子。
+D4_GEN_GordonTakesMatchesFromCell_HOBBS_010	戈登带走马龙/D4_GEN_GordonTakesMatchesFromCell	狱警霍布斯	Rise and shine, Malone. You have a visitor.	起床了，马龙。有人来看你。
+D4_GEN_GordonTakesMatchesFromCell_MATCH_020	戈登带走马龙/D4_GEN_GordonTakesMatchesFromCell	马龙	Conjugal, I hope.	但愿是夫妻探视。
+D4_GEN_GordonTakesMatchesFromCell_DEAMR_030	戈登带走马龙/D4_GEN_GordonTakesMatchesFromCell	狱警迪默	Prisoner Malone, hands through the slot.	囚犯马龙，把手从口子里伸出来。
+D4_GEN_GordonTakesMatchesFromCell_DEAMR_033	戈登带走马龙/D4_GEN_GordonTakesMatchesFromCell	狱警迪默	Prisoner Malone, hands through the hole here, now.	囚犯马龙，把手从这个洞里伸出来，马上。
+D4_GEN_GordonTakesMatchesFromCell_DEAMR_035	戈登带走马龙/D4_GEN_GordonTakesMatchesFromCell	狱警迪默	Malone! Your hands, this slot. Now.	马龙！你的手，这个口子。马上。
+D4_GEN_GordonTakesMatchesFromCell_DEAMR_037	戈登带走马龙/D4_GEN_GordonTakesMatchesFromCell	狱警迪默	We don’t got all day, Malone. I need your hands out here.	我们没有一整天跟你耗，马龙。把手伸到这边来。
+D4_GEN_GordonTakesMatchesFromCell_GORDN_040	戈登带走马龙/D4_GEN_GordonTakesMatchesFromCell	詹姆斯·戈登	You been making a name for yourself.	你最近名声响了不少啊。
+D4_GEN_GordonTakesMatchesFromCell_GORDN_045	戈登带走马龙/D4_GEN_GordonTakesMatchesFromCell	詹姆斯·戈登	Some might say you’re going places.	有人会说，你前途无量。
+D4_GEN_GordonTakesMatchesFromCell_MATCH_050	戈登带走马龙/D4_GEN_GordonTakesMatchesFromCell	马龙	I got no idea what the hell you're talking about.	我完全不知道你在说什么鬼话。
+D4_GEN_GordonTakesMatchesFromCell_GORDN_060	戈登带走马龙/D4_GEN_GordonTakesMatchesFromCell	詹姆斯·戈登	Get him out of there.	把他弄出来。
+D4_GEN_GordonTakesMatchesFromCell_DEAMR_070	戈登带走马龙/D4_GEN_GordonTakesMatchesFromCell	狱警迪默	When the door opens, walk towards me.	门一开，就朝我走过来。
+D4_GEN_GordonTakesMatchesFromCell_DEAMR_075	戈登带走马龙/D4_GEN_GordonTakesMatchesFromCell	狱警迪默	Step forward slowly.	慢慢往前走。
+D4_GEN_GordonTakesMatchesFromCell_GORDN_080	戈登带走马龙/D4_GEN_GordonTakesMatchesFromCell	詹姆斯·戈登	No need to be gentle, boys.	不用手下留情，弟兄们。
+D4_GEN_GordonTakesMatchesFromCell_HOBBS_110	戈登带走马龙/D4_GEN_GordonTakesMatchesFromCell	狱警霍布斯	Guess this is a conjugal visit after all, Malone.	看来这还真是夫妻探视，马龙。
+D4_GEN_GordonTakesMatchesFromCell_HOBBS_130	戈登带走马龙/D4_GEN_GordonTakesMatchesFromCell	狱警霍布斯	'Cause you are about to get f—	因为你马上就要被——
+D4_GEN_GordonTakesMatchesFromCell_GORDN_160	戈登带走马龙/D4_GEN_GordonTakesMatchesFromCell	詹姆斯·戈登	Nice try, asshole.	想得美，混蛋。
+D4_GEN_GordonTakesMatchesFromCell_HOBBS_170	戈登带走马龙/D4_GEN_GordonTakesMatchesFromCell	狱警霍布斯	Guess this is a conjugal visit after all, Malone.	看来这还真是夫妻探视，马龙。
+D4_GEN_GordonTakesMatchesFromCell_HOBBS_180	戈登带走马龙/D4_GEN_GordonTakesMatchesFromCell	狱警霍布斯	Cause you're about to get fu—	因为你马上就要被干——
+D4_GEN_GordonTakesMatchesFromCell_PlayerDelaysA_DEAMR_010	戈登带走马龙/D4_GEN_GordonTakesMatchesFromCell_PlayerDelaysA	狱警迪默	Step forward. Now.	往前走。马上。
+D4_GEN_GordonTakesMatchesFromCell_PlayerDelaysB_DEAMR_010	戈登带走马龙/D4_GEN_GordonTakesMatchesFromCell_PlayerDelaysB	狱警迪默	Outta your cell, Malone.	从牢房里出来，马龙。
+D4_GEN_GordonTakesMatchesFromCell_PlayerDelaysC_DEAMR_010	戈登带走马龙/D4_GEN_GordonTakesMatchesFromCell_PlayerDelaysC	狱警迪默	Only makin' this worse for yourself.	你这是自找苦吃。
+D4_ADM_InterrogationIntro_HARVY_010	戈登与丹特审问马龙/D4_ADM_InterrogationIntro	哈维·丹特	Go time.	开始吧。
+D4_ADM_InterrogationIntro_GORDN_020	戈登与丹特审问马龙/D4_ADM_InterrogationIntro	詹姆斯·戈登	Irving Malone.	欧文·马龙。
+D4_ADM_InterrogationIntro_HARVY_030	戈登与丹特审问马龙/D4_ADM_InterrogationIntro	哈维·丹特	Or do you prefer...	还是你更喜欢……
+D4_ADM_InterrogationIntro_HARVY_035	戈登与丹特审问马龙/D4_ADM_InterrogationIntro	哈维·丹特	"""Matches?"""	“火柴”？
+D4_ADM_InterrogationIntro_MATCH_040	戈登与丹特审问马龙/D4_ADM_InterrogationIntro	马龙	I prefer to be back in my cell.	我还是更想回自己的牢房。
+D4_ADM_InterrogationIntro_HARVY_053	戈登与丹特审问马龙/D4_ADM_InterrogationIntro	哈维·丹特	Yeah well, we, uh...	嗯，这个，我们，呃……
+D4_ADM_InterrogationIntro_HARVY_055	戈登与丹特审问马龙/D4_ADM_InterrogationIntro	哈维·丹特	Just want to talk.	只是想谈谈。
+D4_ADM_InterrogationIntro_MATCH_060	戈登与丹特审问马龙/D4_ADM_InterrogationIntro	马龙	Yeah, sure.	行，你说是就是。
+D4_ADM_InterrogationIntro_MATCH_065	戈登与丹特审问马龙/D4_ADM_InterrogationIntro	马龙	This got anything to do with your Rat problem?	这跟你们那边闹老鼠的事有关吗？
+D4_ADM_InterrogationIntro_GORDN_070	戈登与丹特审问马龙/D4_ADM_InterrogationIntro	詹姆斯·戈登	You tell us.	你来告诉我们。
+D4_ADM_InterrogationIntro_HARVY_080	戈登与丹特审问马龙/D4_ADM_InterrogationIntro	哈维·丹特	This is your cell...	这是你的牢房……
+D4_ADM_InterrogationIntro_HARVY_090	戈登与丹特审问马龙/D4_ADM_InterrogationIntro	哈维·丹特	isn't it?	对吧？
+D4_ADM_InterrogationIntro_HARVY_100	戈登与丹特审问马龙/D4_ADM_InterrogationIntro	哈维·丹特	Huh, and it's 3 AM, but...	嗯，现在是凌晨三点，可是……
+D4_ADM_InterrogationIntro_HARVY_110	戈登与丹特审问马龙/D4_ADM_InterrogationIntro	哈维·丹特	where are you?	你在哪？
+D4_ADM_InterrogationIntro_HARVY_120	戈登与丹特审问马龙/D4_ADM_InterrogationIntro	哈维·丹特	Matches?	火柴？
+D4_ADM_InterrogationDialogueChoiceA_MATCH_010	戈登与丹特审问马龙/D4_ADM_InterrogationDialogueChoiceA	马龙	Swinging from the rafters.	在房梁上荡来荡去呢。
+D4_ADM_InterrogationDialogueChoiceA_MATCH_015	戈登与丹特审问马龙/D4_ADM_InterrogationDialogueChoiceA	马龙	Don't you know I'm Batman?	你不知道我就是蝙蝠侠吗？
+D4_ADM_InterrogationDialogueChoiceA_GORDN_020	戈登与丹特审问马龙/D4_ADM_InterrogationDialogueChoiceA	詹姆斯·戈登	Batman would've never allowed something like this happen on his watch.	要是蝙蝠侠在场，绝不会让这样的事发生。
+D4_ADM_InterrogationDialogueChoiceB_MATCH_010	戈登与丹特审问马龙/D4_ADM_InterrogationDialogueChoiceB	马龙	Staying in my summer cottage.	住在我的避暑别墅里。
+D4_ADM_InterrogationDialogueChoiceB_MATCH_015	戈登与丹特审问马龙/D4_ADM_InterrogationDialogueChoiceB	马龙	You're talking to Bruce Wayne here.	你可是在跟布鲁斯·韦恩说话。
+D4_ADM_InterrogationDialogueChoiceB_HARVY_020	戈登与丹特审问马龙/D4_ADM_InterrogationDialogueChoiceB	哈维·丹特	That's cute, smartass.	真逗，自作聪明的家伙。
+D4_ADM_InterrogationDialogueChoiceB_HARVY_030	戈登与丹特审问马龙/D4_ADM_InterrogationDialogueChoiceB	哈维·丹特	Bruce Wayne's a friend.	布鲁斯·韦恩是我的朋友。
+D4_ADM_InterrogationDialogueChoiceB_HARVY_040	戈登与丹特审问马龙/D4_ADM_InterrogationDialogueChoiceB	哈维·丹特	He wouldn't do something like this.	他不会做这样的事。
+D4_ADM_InterrogationQuestioning_MATCH_010	戈登与丹特审问马龙/D4_ADM_InterrogationQuestioning	马龙	Something like what?	哪样的事？
+D4_ADM_InterrogationQuestioning_GORDN_020	戈登与丹特审问马龙/D4_ADM_InterrogationQuestioning	詹姆斯·戈登	Like...	比如……
+D4_ADM_InterrogationQuestioning_GORDN_023	戈登与丹特审问马龙/D4_ADM_InterrogationQuestioning	詹姆斯·戈登	an inmate named Yamashiro.	一个叫山城的囚犯。
+D4_ADM_InterrogationQuestioning_GORDN_025	戈登与丹特审问马龙/D4_ADM_InterrogationQuestioning	詹姆斯·戈登	He's dead.	他死了。
+D4_ADM_InterrogationQuestioning_MATCH_030	戈登与丹特审问马龙/D4_ADM_InterrogationQuestioning	马龙	He's dead?	他死了？
+D4_ADM_InterrogationQuestioning_MATCH_035	戈登与丹特审问马龙/D4_ADM_InterrogationQuestioning	马龙	Hey, now wait a minute. If you—	嘿，等一下。你要是——
+D4_ADM_InterrogationQuestioning_HARVY_040	戈登与丹特审问马龙/D4_ADM_InterrogationQuestioning	哈维·丹特	Presumed dead, of course.	当然，是推定死亡。
+D4_ADM_InterrogationQuestioning_HARVY_045	戈登与丹特审问马龙/D4_ADM_InterrogationQuestioning	哈维·丹特	GCPD is still trying to recover his body.	GCPD还在设法找回他的尸体。
+D4_ADM_InterrogationQuestioning_MATCH_050	戈登与丹特审问马龙/D4_ADM_InterrogationQuestioning	马龙	So he could just be missing.	那他也可能只是失踪了。
+D4_ADM_InterrogationQuestioning_MATCH_060	戈登与丹特审问马龙/D4_ADM_InterrogationQuestioning	马龙	You know, a lot of inmates going missing lately.	你知道，最近有不少囚犯失踪。
+D4_ADM_InterrogationQuestioning_GORDN_070	戈登与丹特审问马龙/D4_ADM_InterrogationQuestioning	詹姆斯·戈登	Put out your left hand.	把左手伸出来。
+D4_ADM_InterrogationQuestioning_GORDN_073	戈登与丹特审问马龙/D4_ADM_InterrogationQuestioning	詹姆斯·戈登	Come on. Your left hand.	快点。你的左手。
+D4_ADM_InterrogationQuestioning_GORDN_075	戈登与丹特审问马龙/D4_ADM_InterrogationQuestioning	詹姆斯·戈登	Let's see it.	让我们看看。
+D4_ADM_InterrogationQuestioning_GORDN_077	戈登与丹特审问马龙/D4_ADM_InterrogationQuestioning	詹姆斯·戈登	Put your left hand out now.	马上把左手伸出来。
+D4_ADM_InterrogationQuestioning_HARVY_080	戈登与丹特审问马龙/D4_ADM_InterrogationQuestioning	哈维·丹特	That is a nasty cut.	这伤口可真不轻。
+D4_ADM_InterrogationQuestioning_GORDN_090	戈登与丹特审问马龙/D4_ADM_InterrogationQuestioning	詹姆斯·戈登	Looks fresh, too.	看着也很新。
+D4_ADM_InterrogationQuestioning_HARVY_110	戈登与丹特审问马龙/D4_ADM_InterrogationQuestioning	哈维·丹特	Hm.	嗯。
+D4_ADM_InterrogationQuestioning_GORDN_130	戈登与丹特审问马龙/D4_ADM_InterrogationQuestioning	詹姆斯·戈登	Flip your hand over.	把手翻过来。
+D4_ADM_InterrogationQuestioning_GORDN_140	戈登与丹特审问马龙/D4_ADM_InterrogationQuestioning	詹姆斯·戈登	You heard me, Malone.	你听见我的话了，马龙。
+D4_ADM_InterrogationQuestioning_GORDN_150	戈登与丹特审问马龙/D4_ADM_InterrogationQuestioning	詹姆斯·戈登	Flip your hand over.	把手翻过来。
+D4_ADM_InterrogationQuestioning_GORDN_160	戈登与丹特审问马龙/D4_ADM_InterrogationQuestioning	詹姆斯·戈登	Flip your hand over.	把手翻过来。
+D4_ADM_InterrogationQuestioning_GORDN_170	戈登与丹特审问马龙/D4_ADM_InterrogationQuestioning	詹姆斯·戈登	Now.	马上。
+D4_ADM_MatchesAccused_HARVY_030	戈登与丹特审问马龙/D4_ADM_MatchesAccused	哈维·丹特	Take it easy.	冷静点。
+D4_ADM_MatchesAccused_GORDN_040	戈登与丹特审问马龙/D4_ADM_MatchesAccused	詹姆斯·戈登	Yamashiro's real name...	山城的真名……
+D4_ADM_MatchesAccused_GORDN_043	戈登与丹特审问马龙/D4_ADM_MatchesAccused	詹姆斯·戈登	"was ""Chris Nakano."""	叫“克里斯·中野”。
+D4_ADM_MatchesAccused_GORDN_047	戈登与丹特审问马龙/D4_ADM_MatchesAccused	詹姆斯·戈登	You killed an undercover cop, you asshole!	你杀了一个卧底警察，你这混蛋！
+D4_ADM_MatchesAccused_MATCH_050	戈登与丹特审问马龙/D4_ADM_MatchesAccused	马龙	Hey, hey. I didn't kill anyone!	嘿，嘿。我没杀任何人！
+D4_ADM_MatchesAccused_GORDN_060	戈登与丹特审问马龙/D4_ADM_MatchesAccused	詹姆斯·戈登	No!	胡说！
+D4_ADM_MatchesAccused_GORDN_063	戈登与丹特审问马龙/D4_ADM_MatchesAccused	詹姆斯·戈登	He was a good man!	他是个好人！
+D4_ADM_MatchesAccused_GORDN_065	戈登与丹特审问马龙/D4_ADM_MatchesAccused	詹姆斯·戈登	He was a family man!	他有家室！
+D4_ADM_MatchesAccused_HARVY_070	戈登与丹特审问马龙/D4_ADM_MatchesAccused	哈维·丹特	I know, but I need him on the stand!	我知道，可我需要他出庭！
+D4_ADM_MatchesAccused_MATCH_080	戈登与丹特审问马龙/D4_ADM_MatchesAccused	马龙	How is any of this on me!?	这些怎么就算到我头上了？！
+D4_ADM_MatchesAccused_HARVY_083	戈登与丹特审问马龙/D4_ADM_MatchesAccused	哈维·丹特	This is Nakano's knife.	这是中野的刀。
+D4_ADM_MatchesAccused_GORDN_090	戈登与丹特审问马龙/D4_ADM_MatchesAccused	詹姆斯·戈登	A gift from me when he joined the force.	他入职的时候我送的礼物。
+D4_ADM_MatchesAccused_HARVY_093	戈登与丹特审问马龙/D4_ADM_MatchesAccused	哈维·丹特	DNA came back with two hits.	DNA比对出了两个人。
+D4_ADM_MatchesAccused_HARVY_095	戈登与丹特审问马龙/D4_ADM_MatchesAccused	哈维·丹特	Chris's blood on the handle.	刀柄上是克里斯的血。
+D4_ADM_MatchesAccused_GORDN_100	戈登与丹特审问马龙/D4_ADM_MatchesAccused	詹姆斯·戈登	And yours on the blade.	刀刃上是你的。
+D4_ADM_MatchesAccused_MATCH_110	戈登与丹特审问马龙/D4_ADM_MatchesAccused	马龙	You got nothin'. A judge'll throw this garbage out!	你什么证据都没有。法官才不会认这些垃圾！
+D4_ADM_MatchesAccused_MATCH_115	戈登与丹特审问马龙/D4_ADM_MatchesAccused	马龙	You got no motive!	你们根本找不出动机！
+D4_ADM_MatchesAccused_GORDN_120	戈登与丹特审问马龙/D4_ADM_MatchesAccused	詹姆斯·戈登	No motive?	没有动机？
+D4_ADM_MatchesAccused_GORDN_130	戈登与丹特审问马龙/D4_ADM_MatchesAccused	詹姆斯·戈登	I got a dozen eyewitnesses, including Captain Bolton...	我有十几个目击者，包括博尔顿队长……
+D4_ADM_MatchesAccused_GORDN_132	戈登与丹特审问马龙/D4_ADM_MatchesAccused	詹姆斯·戈登	that saw you in a fight with Nakano your first day here!	都看见你来这里的第一天就和中野打了一架！
+D4_ADM_MatchesAccused_GORDN_134	戈登与丹特审问马龙/D4_ADM_MatchesAccused	詹姆斯·戈登	And this—	而且这——
+D4_ADM_MatchesAccused_GORDN_136	戈登与丹特审问马龙/D4_ADM_MatchesAccused	詹姆斯·戈登	This isn't any...	这不是什么……
+D4_ADM_MatchesAccused_GORDN_138	戈登与丹特审问马龙/D4_ADM_MatchesAccused	詹姆斯·戈登	pissing contest between two cons.	两个囚犯斗气较劲。
+D4_ADM_MatchesAccused_GORDN_170	戈登与丹特审问马龙/D4_ADM_MatchesAccused	詹姆斯·戈登	Hey.	嘿。
+D4_ADM_MatchesAccused_GORDN_172	戈登与丹特审问马龙/D4_ADM_MatchesAccused	詹姆斯·戈登	Don't they say...	他们不是说……
+D4_ADM_MatchesAccused_GORDN_174	戈登与丹特审问马龙/D4_ADM_MatchesAccused	詹姆斯·戈登	that when the Rat King arrives...	鼠王到来的时候……
+D4_ADM_MatchesAccused_GORDN_176	戈登与丹特审问马龙/D4_ADM_MatchesAccused	詹姆斯·戈登	it'll be as an inmate?	会以囚犯的身份吗？
+D4_ADM_MatchesAccused_HARVY_178	戈登与丹特审问马龙/D4_ADM_MatchesAccused	哈维·丹特	Carmine Falcone's flunky sure does fit the bill.	卡迈恩·法尔科内的跟班，还真对得上号。
+D4_ADM_MatchesAccused_GORDN_190	戈登与丹特审问马龙/D4_ADM_MatchesAccused	詹姆斯·戈登	Either way, you're on the hook...	不管怎样，你都脱不了干系……
+D4_ADM_MatchesAccused_GORDN_195	戈登与丹特审问马龙/D4_ADM_MatchesAccused	詹姆斯·戈登	for killing one of the last honest cops in Gotham City!	你杀了哥谭市最后几个正直的警察之一！
+D4_ADM_MatchesAccused_GORDN_200	戈登与丹特审问马龙/D4_ADM_MatchesAccused	詹姆斯·戈登	You feel that, Malone?	你感觉到了吗，马龙？
+D4_ADM_MatchesAccused_GORDN_205	戈登与丹特审问马龙/D4_ADM_MatchesAccused	詹姆斯·戈登	Those are the walls closing in.	那是四面的墙在向你合拢。
+D4_ADM_MatchesAccused_GORDN_270	戈登与丹特审问马龙/D4_ADM_MatchesAccused	詹姆斯·戈登	Take this scumbag back to his cell.	把这个人渣押回牢房。
+D4_ADM_MatchesAccused_HARVY_280	戈登与丹特审问马龙/D4_ADM_MatchesAccused	哈维·丹特	There will be a pre-trial hearing.	会有一场审前听证。
+D4_ADM_MatchesAccused_HARVY_290	戈登与丹特审问马龙/D4_ADM_MatchesAccused	哈维·丹特	I'll see you there...	到时候见……
+D4_ADM_MatchesAccused_HARVY_300	戈登与丹特审问马龙/D4_ADM_MatchesAccused	哈维·丹特	Matches.	火柴。
+D4_GEN_WakeInCell_YardStation_BRNDN_010	返回监区/D4_GEN_WakeInCell_YardStation	霍华德·布兰登	Heard you pissed off Gordon so bad, he went bad cop on ya. I almost respect you for that.	听说你把戈登惹毛了，气得他对你唱起了黑脸。就冲这个，我差点要佩服你了。
+D4_GEN_WakeInCell_YardStationTrailing_BRNDN_010	返回监区/D4_GEN_WakeInCell_YardStationTrailing	霍华德·布兰登	Buzz off, inmate.	滚开，囚犯。
+D4_GEN_WakeInCell_SiProximityLine_SIJHN_010	返回监区/D4_GEN_WakeInCell_SiProximityLine	狱警西	Not many convicts get hauled in after they're in prison.	人都坐牢了还被抓去审的，可没几个。
+D4_GEN_WakeInCell_FindFalconeNudges_MATCH_010	返回监区/D4_GEN_WakeInCell_FindFalconeNudges	马龙	Gotta find Falcone. He'll be on his throne near Max Security.	得找到法尔科内。他会在最高戒备区附近，坐在他的宝座上。
+D4_GEN_WakeInCell_FindFalconeNudges_MATCH_020	返回监区/D4_GEN_WakeInCell_FindFalconeNudges	马龙	Falcone holds court near Max Security.	法尔科内在最高戒备区附近坐镇。
+D4_GEN_WakeInCell_FindFalconeNudges_MATCH_030	返回监区/D4_GEN_WakeInCell_FindFalconeNudges	马龙	Falcone can get me into Solitary. I'll check his turf near Max Security.	法尔科内能把我弄进禁闭区。我去最高戒备区附近他的地盘看看。
+D4_GEN_WakeInCell_FindFalconeNudges_MATCH_040	返回监区/D4_GEN_WakeInCell_FindFalconeNudges	马龙	Falcone's gotta be just outside Max Security.	法尔科内肯定就在最高戒备区外面。
+D4_GEN_WakeInCell_RunningOutOfTime_MATCH_010	返回监区/D4_GEN_WakeInCell_RunningOutOfTime	马龙	Gordon's over the edge.	戈登已经失控了。
+D4_GEN_WakeInCell_RunningOutOfTime_MATCH_020	返回监区/D4_GEN_WakeInCell_RunningOutOfTime	马龙	And I'm out of time. This is it. The Day of Wrath.	我也没时间了。就是今天。愤怒之日。
+D4_GEN_WakeInCell_RunningOutOfTime_MATCH_030	返回监区/D4_GEN_WakeInCell_RunningOutOfTime	马龙	"I gotta get into Solitary to find who Crane was talkin' about... ""The one who came back."""	我得进禁闭区，找出克莱恩说的是谁……“那个回来的人”。
+D4_GEN_WakeInCell_RunningOutOfTime_MATCH_040	返回监区/D4_GEN_WakeInCell_RunningOutOfTime	马龙	I need Falcone's help. He's in the Yard.	我需要法尔科内帮忙。他在放风场。
+D4_GEN_WakeInCell_Nudges_MATCH_010	返回监区/D4_GEN_WakeInCell_Nudges	马龙	Falcone can get me into Solitary. I'll find him in the Yard.	法尔科内能把我弄进禁闭区。我去放风场找他。
+D4_GEN_WakeInCell_Nudges_MATCH_020	返回监区/D4_GEN_WakeInCell_Nudges	马龙	Falcone holds court in the Yard. I need his help to get into Solitary.	法尔科内在放风场坐镇。要进禁闭区，我需要他帮忙。
+D4_GEN_WakeInCell_Nudges_MATCH_030	返回监区/D4_GEN_WakeInCell_Nudges	马龙	Gotta question the Rat in Solitary. Falcone can get me in. He's in the Yard.	得去禁闭区审问那只老鼠。法尔科内能把我弄进去。他在放风场。
+D4_GEN_CommonRoomTVD4_VICKI_010	返回监区/D4_GEN_CommonRoomTVD4	维琪·维尔	After weeks of violence, Gotham last night was something it hasn’t been in a long time: quiet.	经历了数周的暴力之后，昨晚的哥谭有了久违的样子：平静。
+D4_GEN_CommonRoomTVD4_VICKI_020	返回监区/D4_GEN_CommonRoomTVD4	维琪·维尔	Signs of what’s been called the Rat Uprising are visible on every street, but what’s not visible on this morning of the foretold “Day of Wrath” is any sign of the would-be perpetrators themselves.	这场被称为“老鼠起义”的动乱，每条街上都看得见痕迹，但在预言中的“愤怒之日”这天早晨，那些潜在的行凶者却不见踪影。
+D4_GEN_CommonRoomTVD4_VICKI_030	返回监区/D4_GEN_CommonRoomTVD4	维琪·维尔	There’s no wrath, and no Rats. And, for that matter, no Bats. It was all I could do to find Commissioner Gordon.	没有愤怒，也没有老鼠。说到这个，也没有蝙蝠。我费尽力气，才找到了戈登局长。
+D4_GEN_CommonRoomTVD4_VICKI_040	返回监区/D4_GEN_CommonRoomTVD4	维琪·维尔	Commissioner, are you any closer to identifying the Rat King? Speculation’s falling on Black Mask, Julian Day, Oswald Cobblepot…	局长，你查明鼠王的身份有进展吗？外界猜测的人选有黑面具，朱利安·戴，奥斯瓦尔德·科波特……
+D4_GEN_CommonRoomTVD4_GORDN_050	返回监区/D4_GEN_CommonRoomTVD4	詹姆斯·戈登	We don’t deal in speculation, Ms. Vale. We deal in evidence. And when we have it, you’ll know, because we’ll make an arrest.	我们不靠猜测，维尔女士。我们靠证据。等我们有了证据，你会知道的，因为我们会抓人。
+D4_GEN_CommonRoomTVD4_VICKI_060	返回监区/D4_GEN_CommonRoomTVD4	维琪·维尔	One more thing. Batman hasn’t been seen in Gotham for days. Is he considered missing?	还有一件事。蝙蝠侠已经好几天没在哥谭露面了。他算失踪吗？
+D4_GEN_CommonRoomTVD4_GORDN_070	返回监区/D4_GEN_CommonRoomTVD4	詹姆斯·戈登	I can confirm that no one’s filed a missing persons report on the Batman.	我可以确认，没有人为蝙蝠侠报过失踪。
+D4_GEN_CommonRoomTVD4_GORDN_080	返回监区/D4_GEN_CommonRoomTVD4	詹姆斯·戈登	Beyond that…no comment.	除此之外……无可奉告。
+D4_GEN_CommonRoomTVD4_VICKI_090	返回监区/D4_GEN_CommonRoomTVD4	维琪·维尔	Wait!	等等！
+D4_GEN_CommonRoomTVD4_VICKI_100	返回监区/D4_GEN_CommonRoomTVD4	维琪·维尔	You can’t just “no comment” this away, Jim.	你可不能一句“无可奉告”就打发了，吉姆。
+D4_GEN_CommonRoomTVD4_VICKI_110	返回监区/D4_GEN_CommonRoomTVD4	维琪·维尔	Something’s about to happen. I can feel it. We all can, including you, I see it on your face.	有事要发生了。我感觉得到。我们都感觉得到，包括你，从你脸上就看得出来。
+D4_GEN_CommonRoomTVD4_VICKI_120	返回监区/D4_GEN_CommonRoomTVD4	维琪·维尔	People are barely hanging on. Batman’s nowhere to be found. Give me something, Jim. Anything. Please.	人们都快撑不住了。蝙蝠侠不知去向。透露一点吧，吉姆。什么都行。求你了。
+D4_GEN_CommonRoomTVD4_GORDN_130	返回监区/D4_GEN_CommonRoomTVD4	詹姆斯·戈登	I’m sorry.	对不起。
+D4_GEN_CommonRoomTVD4_VICKI_140	返回监区/D4_GEN_CommonRoomTVD4	维琪·维尔	And so the question remains unanswered: where have the Rats gone, and where has Batman gone? Perhaps both questions have the same answer: Blackgate.	于是问题依然没有答案：老鼠去了哪里，蝙蝠侠又去了哪里？也许两个问题的答案是同一个：黑门监狱。
+D4_GEN_CommonRoomTVD4_VICKI_150	返回监区/D4_GEN_CommonRoomTVD4	维琪·维尔	What does that mean for us? Apparently only time will tell.	这对我们意味着什么？看来只有时间能告诉我们。
+D4_GEN_CommonRoomTVD4_VICKI_160	返回监区/D4_GEN_CommonRoomTVD4	维琪·维尔	In closing, on this ominously peaceful morning, I ask you to consider something.	最后，在这个平静得不祥的早晨，请各位想一想。
+D4_GEN_CommonRoomTVD4_VICKI_170	返回监区/D4_GEN_CommonRoomTVD4	维琪·维尔	With even the city’s protectors seeming to share a sense of impending doom, one has to wonder what Gotham has come to when an end to violence can only mean that things are about to get much, much worse.	连这座城市的守护者似乎都感到大难临头，不禁要问，哥谭究竟落到了什么地步，连暴力的平息，都只能意味着事情即将变得糟糕得多。
+D4_GEN_CommonRoomTVD4_VICKI_180	返回监区/D4_GEN_CommonRoomTVD4	维琪·维尔	This is Vicki Vale, live at the GCPD, urging you all to stay safe…and take care of each other.	我是维琪·维尔，在GCPD为你现场报道，请大家注意安全……也彼此照应。
+D4_YRD_MeetFalconeInYard_FalconeConvoPartA_KRISH_010	会见法尔科内/D4_YRD_MeetFalconeInYard_FalconeConvoPartA	克里希南	Hold it.	站住。
+D4_YRD_MeetFalconeInYard_FalconeConvoPartA_KRISH_020	会见法尔科内/D4_YRD_MeetFalconeInYard_FalconeConvoPartA	克里希南	Any weapons on ya?	你身上带武器了吗？
+D4_YRD_MeetFalconeInYard_FalconeConvoPartA_FALCN_030	会见法尔科内/D4_YRD_MeetFalconeInYard_FalconeConvoPartA	卡迈恩·法尔科内	He's good, Lou.	他没问题，卢。
+D4_YRD_MeetFalconeInYard_FalconeConvoPartA_FALCN_040	会见法尔科内/D4_YRD_MeetFalconeInYard_FalconeConvoPartA	卡迈恩·法尔科内	Kid didn't save my neck the other day just to cut it open.	这孩子前几天救下我的脖子，可不是为了再把它割开。
+D4_YRD_MeetFalconeInYard_FalconeConvoPartA_FALCN_050	会见法尔科内/D4_YRD_MeetFalconeInYard_FalconeConvoPartA	卡迈恩·法尔科内	Malone, get over here.	马龙，过来。
+D4_YRD_MeetFalconeInYard_FalconeConvoPartA_FALCN_070	会见法尔科内/D4_YRD_MeetFalconeInYard_FalconeConvoPartA	卡迈恩·法尔科内	I heard Commissioner Gordon paid you a visit this morning.	我听说戈登局长今早来找过你。
+D4_YRD_MeetFalconeInYard_FalconeConvoPartA_FALCN_080	会见法尔科内/D4_YRD_MeetFalconeInYard_FalconeConvoPartA	卡迈恩·法尔科内	What gives?	怎么回事？
+D4_YRD_MeetFalconeInYard_FalconeConvoPartBoptionA_MATCH_010	会见法尔科内/D4_YRD_MeetFalconeInYard_FalconeConvoPartBoptionA	马龙	He thinks I murdered Nakano.	他觉得是我谋杀了中野。
+D4_YRD_MeetFalconeInYard_FalconeConvoPartBoptionA_FALCN_020	会见法尔科内/D4_YRD_MeetFalconeInYard_FalconeConvoPartBoptionA	卡迈恩·法尔科内	Murder?	谋杀？
+D4_YRD_MeetFalconeInYard_FalconeConvoPartBoptionA_FALCN_030	会见法尔科内/D4_YRD_MeetFalconeInYard_FalconeConvoPartBoptionA	卡迈恩·法尔科内	Sweet boy like you? Ha!	就你这么个乖孩子？哈！
+D4_YRD_MeetFalconeInYard_FalconeConvoPartBoptionA_FALCN_040	会见法尔科内/D4_YRD_MeetFalconeInYard_FalconeConvoPartBoptionA	卡迈恩·法尔科内	"And who or what is a ""Nakano?"""	还有，“中野”是谁，还是什么东西？
+D4_YRD_MeetFalconeInYard_FalconeConvoPartBoptionB_MATCH_010	会见法尔科内/D4_YRD_MeetFalconeInYard_FalconeConvoPartBoptionB	马龙	Bastard called me a cop killer.	那混蛋说我是杀警察的凶手。
+D4_YRD_MeetFalconeInYard_FalconeConvoPartBoptionB_MATCH_020	会见法尔科内/D4_YRD_MeetFalconeInYard_FalconeConvoPartBoptionB	马龙	To my face.	当着我的面说的。
+D4_YRD_MeetFalconeInYard_FalconeConvoPartBoptionB_FALCN_030	会见法尔科内/D4_YRD_MeetFalconeInYard_FalconeConvoPartBoptionB	卡迈恩·法尔科内	Hm.	嗯。
+D4_YRD_MeetFalconeInYard_FalconeConvoPartBoptionB_FALCN_040	会见法尔科内/D4_YRD_MeetFalconeInYard_FalconeConvoPartBoptionB	卡迈恩·法尔科内	Badge of honor, kid.	这是荣誉勋章，孩子。
+D4_YRD_MeetFalconeInYard_FalconeConvoPartBoptionB_FALCN_050	会见法尔科内/D4_YRD_MeetFalconeInYard_FalconeConvoPartBoptionB	卡迈恩·法尔科内	So... Who'd old Gordo say you axed, anyway?	那……老戈登说你干掉了谁？
+D4_YRD_MeetFalconeInYard_FalconeConvoPartC_MATCH_010	会见法尔科内/D4_YRD_MeetFalconeInYard_FalconeConvoPartC	马龙	Yamashiro.	山城。
+D4_YRD_MeetFalconeInYard_FalconeConvoPartC_MATCH_020	会见法尔科内/D4_YRD_MeetFalconeInYard_FalconeConvoPartC	马龙	Real name was Chris Nakano.	真名叫克里斯·中野。
+D4_YRD_MeetFalconeInYard_FalconeConvoPartC_MATCH_030	会见法尔科内/D4_YRD_MeetFalconeInYard_FalconeConvoPartC	马龙	He was GCPD.	他是GCPD的人。
+D4_YRD_MeetFalconeInYard_FalconeConvoPartC_FALCN_040	会见法尔科内/D4_YRD_MeetFalconeInYard_FalconeConvoPartC	卡迈恩·法尔科内	What?	什么？
+D4_YRD_MeetFalconeInYard_FalconeConvoPartC_FALCN_050	会见法尔科内/D4_YRD_MeetFalconeInYard_FalconeConvoPartC	卡迈恩·法尔科内	Our Rat's a pig?!	咱们的老鼠是头条子猪？！
+D4_YRD_MeetFalconeInYard_FalconeConvoPartC_FALCN_060	会见法尔科内/D4_YRD_MeetFalconeInYard_FalconeConvoPartC	卡迈恩·法尔科内	Of all the shit...	真他妈活见鬼……
+D4_YRD_MeetFalconeInYard_FalconeConvoPartC_FALCN_070	会见法尔科内/D4_YRD_MeetFalconeInYard_FalconeConvoPartC	卡迈恩·法尔科内	So... You kill him?	那……你杀了他？
+D4_YRD_MeetFalconeInYard_FalconeConvoPartC_MATCH_080	会见法尔科内/D4_YRD_MeetFalconeInYard_FalconeConvoPartC	马龙	Of course not.	当然没有。
+D4_YRD_MeetFalconeInYard_FalconeConvoPartC_MATCH_090	会见法尔科内/D4_YRD_MeetFalconeInYard_FalconeConvoPartC	马龙	Did you?	是你干的？
+D4_YRD_MeetFalconeInYard_FalconeConvoPartC_FALCN_100	会见法尔科内/D4_YRD_MeetFalconeInYard_FalconeConvoPartC	卡迈恩·法尔科内	The hell kind of question is that?	这他妈算什么问题？
+D4_YRD_MeetFalconeInYard_FalconeConvoPartC_MATCH_110	会见法尔科内/D4_YRD_MeetFalconeInYard_FalconeConvoPartC	马龙	You were suspicious of him.	你怀疑过他。
+D4_YRD_MeetFalconeInYard_FalconeConvoPartC_MATCH_120	会见法尔科内/D4_YRD_MeetFalconeInYard_FalconeConvoPartC	马龙	Fact, just yesterday, you were—	其实，就在昨天，你还——
+D4_YRD_MeetFalconeInYard_FalconeConvoPartC_FALCN_130	会见法尔科内/D4_YRD_MeetFalconeInYard_FalconeConvoPartC	卡迈恩·法尔科内	I'm suspicious of a lot of people.	我怀疑的人多了。
+D4_YRD_MeetFalconeInYard_FalconeConvoPartC_FALCN_140	会见法尔科内/D4_YRD_MeetFalconeInYard_FalconeConvoPartC	卡迈恩·法尔科内	But I didn't kill him.	但我没杀他。
+D4_YRD_MeetFalconeInYard_FalconeConvoPartC_FALCN_150	会见法尔科内/D4_YRD_MeetFalconeInYard_FalconeConvoPartC	卡迈恩·法尔科内	Never even found the guy.	压根就没找到那家伙。
+D4_YRD_MeetFalconeInYard_FalconeConvoPartC_MATCH_160	会见法尔科内/D4_YRD_MeetFalconeInYard_FalconeConvoPartC	马龙	Apparently someone did.	看来有人找到了。
+D4_YRD_MeetFalconeInYard_FalconeConvoPartC_FALCN_170	会见法尔科内/D4_YRD_MeetFalconeInYard_FalconeConvoPartC	卡迈恩·法尔科内	Matches Malone.	“火柴”马龙。
+D4_YRD_MeetFalconeInYard_FalconeConvoPartC_FALCN_180	会见法尔科内/D4_YRD_MeetFalconeInYard_FalconeConvoPartC	卡迈恩·法尔科内	Why are you here?	你来这里干什么？
+D4_YRD_MeetFalconeInYard_FalconeConvoPartC_FALCN_190	会见法尔科内/D4_YRD_MeetFalconeInYard_FalconeConvoPartC	卡迈恩·法尔科内	Gordon send you?	戈登派你来的？
+D4_YRD_MeetFalconeInYard_FalconeConvoPartC_FALCN_200	会见法尔科内/D4_YRD_MeetFalconeInYard_FalconeConvoPartC	卡迈恩·法尔科内	You wearing a wire?!	你身上带窃听器了？！
+D4_YRD_MeetFalconeInYard_FalconeConvoPartC_MATCH_210	会见法尔科内/D4_YRD_MeetFalconeInYard_FalconeConvoPartC	马龙	One stupid question at a time.	蠢问题一个一个来。
+D4_YRD_MeetFalconeInYard_FalconeConvoPartC_FALCN_220	会见法尔科内/D4_YRD_MeetFalconeInYard_FalconeConvoPartC	卡迈恩·法尔科内	Hey, don't get smart with me!	嘿，别跟我耍嘴皮子！
+D4_YRD_MeetFalconeInYard_FalconeConvoPartC_MATCH_230	会见法尔科内/D4_YRD_MeetFalconeInYard_FalconeConvoPartC	马龙	Sorry, boss.	抱歉，老板。
+D4_YRD_MeetFalconeInYard_FalconeConvoPartC_MATCH_240	会见法尔科内/D4_YRD_MeetFalconeInYard_FalconeConvoPartC	马龙	It's nothing like that. It's just...	没那回事。只是……
+D4_YRD_MeetFalconeInYard_FalconeConvoPartC_MATCH_250	会见法尔科内/D4_YRD_MeetFalconeInYard_FalconeConvoPartC	马龙	Gordon's got me stressed.	戈登弄得我压力很大。
+D4_YRD_MeetFalconeInYard_FalconeConvoPartC_FALCN_270	会见法尔科内/D4_YRD_MeetFalconeInYard_FalconeConvoPartC	卡迈恩·法尔科内	I feel that.	这我懂。
+D4_YRD_MeetFalconeInYard_FalconeConvoPartC_FALCN_280	会见法尔科内/D4_YRD_MeetFalconeInYard_FalconeConvoPartC	卡迈恩·法尔科内	You know, you should try yoga.	你知道吗，你该试试瑜伽。
+D4_YRD_MeetFalconeInYard_FalconeConvoPartC_FALCN_290	会见法尔科内/D4_YRD_MeetFalconeInYard_FalconeConvoPartC	卡迈恩·法尔科内	I been doing it since I got in here.	我进来以后就一直在练。
+D4_YRD_MeetFalconeInYard_FalconeConvoPartC_FALCN_300	会见法尔科内/D4_YRD_MeetFalconeInYard_FalconeConvoPartC	卡迈恩·法尔科内	Really works.	真的管用。
+D4_YRD_MeetFalconeInYard_FalconeConvoPartC_FALCN_310	会见法尔科内/D4_YRD_MeetFalconeInYard_FalconeConvoPartC	卡迈恩·法尔科内	Lou can attest.	卢可以作证。
+D4_YRD_MeetFalconeInYard_FalconeConvoPartC_KRISH_320	会见法尔科内/D4_YRD_MeetFalconeInYard_FalconeConvoPartC	克里希南	He’s like a different guy.	他就像换了个人。
+D4_YRD_MeetFalconeInYard_FalconeConvoPartC_FALCN_330	会见法尔科内/D4_YRD_MeetFalconeInYard_FalconeConvoPartC	卡迈恩·法尔科内	Eh?	嗯？
+D4_YRD_MeetFalconeInYard_FalconeConvoPartC_FALCN_340	会见法尔科内/D4_YRD_MeetFalconeInYard_FalconeConvoPartC	卡迈恩·法尔科内	So... What do you want, kid?	那么……你想要什么，孩子？
+D4_YRD_MeetFalconeInYard_FalconeConvoPartDoptionA_MATCH_010	会见法尔科内/D4_YRD_MeetFalconeInYard_FalconeConvoPartDoptionA	马龙	I need your help to get into Solitary.	我需要你帮忙，让我进禁闭区。
+D4_YRD_MeetFalconeInYard_FalconeConvoPartDoptionA_FALCN_020	会见法尔科内/D4_YRD_MeetFalconeInYard_FalconeConvoPartDoptionA	卡迈恩·法尔科内	What?!	什么？！
+D4_YRD_MeetFalconeInYard_FalconeConvoPartDoptionA_FALCN_030	会见法尔科内/D4_YRD_MeetFalconeInYard_FalconeConvoPartDoptionA	卡迈恩·法尔科内	I just busted you out yesterday!	我昨天才把你捞出来！
+D4_YRD_MeetFalconeInYard_FalconeConvoPartDoptionB_MATCH_010	会见法尔科内/D4_YRD_MeetFalconeInYard_FalconeConvoPartDoptionB	马龙	Get me into Solitary.	把我弄进禁闭区。
+D4_YRD_MeetFalconeInYard_FalconeConvoPartDoptionB_FALCN_020	会见法尔科内/D4_YRD_MeetFalconeInYard_FalconeConvoPartDoptionB	卡迈恩·法尔科内	The hell for?	干什么去？
+D4_YRD_MeetFalconeInYard_FalconeConvoPartDoptionB_FALCN_030	会见法尔科内/D4_YRD_MeetFalconeInYard_FalconeConvoPartDoptionB	卡迈恩·法尔科内	You leave your wallet behind or something?	你把钱包落在里面了还是怎么着？
+D4_YRD_MeetFalconeInYard_FalconeConvoPartE_FALCN_010	会见法尔科内/D4_YRD_MeetFalconeInYard_FalconeConvoPartE	卡迈恩·法尔科内	You’re crazy, kid.	你疯了，孩子。
+D4_YRD_MeetFalconeInYard_FalconeConvoPartE_FALCN_020	会见法尔科内/D4_YRD_MeetFalconeInYard_FalconeConvoPartE	卡迈恩·法尔科内	And I’m here for it.	不过我喜欢。
+D4_YRD_MeetFalconeInYard_FalconeConvoPartE_FALCN_030	会见法尔科内/D4_YRD_MeetFalconeInYard_FalconeConvoPartE	卡迈恩·法尔科内	Sure, I can get you into Solitary.	行，我能把你弄进禁闭区。
+D4_YRD_MeetFalconeInYard_FalconeConvoPartE_FALCN_040	会见法尔科内/D4_YRD_MeetFalconeInYard_FalconeConvoPartE	卡迈恩·法尔科内	There’s a wall of TYGER guards in our way...	有一堵TYGER守卫组成的墙挡着咱们……
+D4_YRD_MeetFalconeInYard_FalconeConvoPartE_FALCN_050	会见法尔科内/D4_YRD_MeetFalconeInYard_FalconeConvoPartE	卡迈恩·法尔科内	But most of those bricks are on my payroll.	不过那些砖头大多数都拿我的钱。
+D4_YRD_MeetFalconeInYard_FalconeConvoPartE_FALCN_060	会见法尔科内/D4_YRD_MeetFalconeInYard_FalconeConvoPartE	卡迈恩·法尔科内	Go pick up an earpiece from the Commissary.	去小卖部拿个耳机。
+D4_YRD_MeetFalconeInYard_FalconeConvoPartE_FALCN_070	会见法尔科内/D4_YRD_MeetFalconeInYard_FalconeConvoPartE	卡迈恩·法尔科内	Let's go cause some trouble.	咱们去惹点麻烦。
+D4_YRD_MeetFalconeInYard_NoEarpieceNudges_MATCH_010	会见法尔科内/D4_YRD_MeetFalconeInYard_NoEarpieceNudges	马龙	I need to talk to the Rat that Crane mentioned.	我得和克莱恩提到的那只老鼠谈谈。
+D4_YRD_MeetFalconeInYard_NoEarpieceNudges_MATCH_020	会见法尔科内/D4_YRD_MeetFalconeInYard_NoEarpieceNudges	马龙	The Rat Crane mentioned is in Solitary.	克莱恩提到的那只老鼠在禁闭区。
+D4_YRD_MeetFalconeInYard_NoEarpieceNudges_MATCH_030	会见法尔科内/D4_YRD_MeetFalconeInYard_NoEarpieceNudges	马龙	Falcone's getting me into Solitary. Time to pay that Rat a visit.	法尔科内会把我弄进禁闭区。该去拜访那只老鼠了。
+D4_YRD_MeetFalconeInYard_EarpieceNudges_MATCH_010	会见法尔科内/D4_YRD_MeetFalconeInYard_EarpieceNudges	马龙	I ain't gettin' to Solitary without Falcone's help. I'll get the earpiece from the Commissary.	没有法尔科内帮忙，我进不了禁闭区。我去小卖部拿耳机。
+D4_YRD_MeetFalconeInYard_EarpieceNudges_MATCH_020	会见法尔科内/D4_YRD_MeetFalconeInYard_EarpieceNudges	马龙	I need Falcone's earpiece to get into Solitary. It's at the Commissary.	要进禁闭区，我得有法尔科内的耳机。就在小卖部。
+D4_YRD_MeetFalconeInYard_EarpieceNudges_MATCH_030	会见法尔科内/D4_YRD_MeetFalconeInYard_EarpieceNudges	马龙	Gotta get to Solitary and talk to the Rat Crane mentioned. There's an earpiece for me in the Commissary.	得去禁闭区，和克莱恩提到的那只老鼠谈谈。小卖部有个给我的耳机。
+D4_YRD_GoToCommissary_AfterFalconeShortButtonPressB_FALCN_010	小卖部取耳机，进入禁闭区/D4_YRD_GoToCommissary_AfterFalconeShortButtonPressB	卡迈恩·法尔科内	Well go on, Malone. Get going.	去啊，马龙。快动身。
+D4_YRD_GoToCommissary_AfterFalconeShortButtonPressA_FALCN_010	小卖部取耳机，进入禁闭区/D4_YRD_GoToCommissary_AfterFalconeShortButtonPressA	卡迈恩·法尔科内	Go the Commissary, kid. Earpiece is waiting for you there.	去小卖部，孩子。耳机在那等着你呢。
+D4_GEN_GoToCommissary_NoEarpieceShortButtonPressB_ONIEL_010	小卖部取耳机，进入禁闭区/D4_GEN_GoToCommissary_NoEarpieceShortButtonPressB	狱警奥尼尔	I'm not letting you into Solitary.	我不会放你进禁闭区的。
+D4_GEN_GoToCommissary_NoEarpieceShortButtonPressA_ONIEL_010	小卖部取耳机，进入禁闭区/D4_GEN_GoToCommissary_NoEarpieceShortButtonPressA	狱警奥尼尔	No drop-ins, Malone.	这里不能随便串门，马龙。
+D4_YRD_GoToSolitary_EarpieceInCheckB_MATCH_010	小卖部取耳机，进入禁闭区/D4_YRD_GoToSolitary_EarpieceInCheckB	马龙	I need to check in with Falcone. I should put in the earpiece before I leave.	我得和法尔科内联系。我离开之前应该先戴上耳机。
+D4_YRD_GoToSolitary_EarpieceInCheckA_MATCH_010	小卖部取耳机，进入禁闭区/D4_YRD_GoToSolitary_EarpieceInCheckA	马龙	I shouldn't leave the Commissary without putting in the earpiece and talking to Falcone.	没戴上耳机，没和法尔科内说上话之前，我不该离开小卖部。
+D4_YRD_GoToSolitary_EarpieceIn_FALCN_010	小卖部取耳机，进入禁闭区/D4_YRD_GoToSolitary_EarpieceIn	卡迈恩·法尔科内	Malone, you reading me?	马龙，你听得见我吗？
+D4_YRD_GoToSolitary_EarpieceIn_MATCH_020	小卖部取耳机，进入禁闭区/D4_YRD_GoToSolitary_EarpieceIn	马龙	Loud and clear, boss.	听得清清楚楚，老板。
+D4_YRD_GoToSolitary_EarpieceIn_FALCN_030	小卖部取耳机，进入禁闭区/D4_YRD_GoToSolitary_EarpieceIn	卡迈恩·法尔科内	Good. So why we going to Solitary?	好。那咱们去禁闭区干什么？
+D4_YRD_GoToSolitary_EarpieceIn_MATCH_040	小卖部取耳机，进入禁闭区/D4_YRD_GoToSolitary_EarpieceIn	马龙	To see a Rat, find out what he knows. Keepin' you safe from the Rat King.	去见一只老鼠，看看他知道些什么。免得你被鼠王害了。
+D4_YRD_GoToSolitary_EarpieceIn_FALCN_050	小卖部取耳机，进入禁闭区/D4_YRD_GoToSolitary_EarpieceIn	卡迈恩·法尔科内	Damn Rats are a menace. If it ain't them, it's the DA. Dent thinks he’s gonna nail me at trial, y'know.	该死的老鼠真是祸害。不是他们，就是检察官。你知道吗，丹特以为他能在法庭上钉死我。
+D4_YRD_GoToSolitary_EarpieceIn_MATCH_060	小卖部取耳机，进入禁闭区/D4_YRD_GoToSolitary_EarpieceIn	马龙	But he's not?	他办不到？
+D4_YRD_GoToSolitary_EarpieceIn_FALCN_070	小卖部取耳机，进入禁闭区/D4_YRD_GoToSolitary_EarpieceIn	卡迈恩·法尔科内	Ha. I got enough dirt on these judges to bury City Hall.	哈。我手里那些法官的黑料，多得能把市政厅埋了。
+D4_YRD_GoToSolitary_EarpieceIn_FALCN_080	小卖部取耳机，进入禁闭区/D4_YRD_GoToSolitary_EarpieceIn	卡迈恩·法尔科内	You wanna know the beauty of it? I got it under lock and key, right here. Audio, video, the works.	你想知道妙在哪吗？我都锁着呢，就在这里。录音，录像，应有尽有。
+D4_YRD_GoToSolitary_EarpieceIn_MATCH_090	小卖部取耳机，进入禁闭区/D4_YRD_GoToSolitary_EarpieceIn	马龙	No shit.	不是吧。
+D4_YRD_GoToSolitary_EarpieceIn_FALCN_100	小卖部取耳机，进入禁闭区/D4_YRD_GoToSolitary_EarpieceIn	卡迈恩·法尔科内	Anything happens to me, kid, there’s a ledger in a vault in Max Security.	我要是有个三长两短，孩子，最高戒备区的保险库里有本账本。
+D4_YRD_GoToSolitary_EarpieceIn_FALCN_110	小卖部取耳机，进入禁闭区/D4_YRD_GoToSolitary_EarpieceIn	卡迈恩·法尔科内	Password’s “Louisa.” That’s my get-of-Blackgate-free card.	密码是“路易莎”。那就是我的黑门监狱免费出狱卡。
+D4_YRD_GoToSolitary_EarpieceIn_MATCH_120	小卖部取耳机，进入禁闭区/D4_YRD_GoToSolitary_EarpieceIn	马龙	Why are you telling me all this?	你为什么要告诉我这些？
+D4_YRD_GoToSolitary_EarpieceIn_FALCN_130	小卖部取耳机，进入禁闭区/D4_YRD_GoToSolitary_EarpieceIn	卡迈恩·法尔科内	You saved my life, and my empire. Now let's make this rat squeak.	你救了我的命，也保住了我的帝国。好了，咱们去让这只老鼠吱吱叫。
+D4_YRD_GoToCommissary_AfterEarpieceInShortButtonPressE_FALCN_010	小卖部取耳机，进入禁闭区/D4_YRD_GoToCommissary_AfterEarpieceInShortButtonPressE	卡迈恩·法尔科内	Where did I go wrong, fellas? How did I end up sitting in this trash room with a mute ape who doesn't understand simple instruction?	我到底哪里做错了，伙计们？我怎么会落到这步田地，跟一头听不懂简单命令的哑巴猩猩坐在这垃圾屋里？
+D4_YRD_GoToCommissary_AfterEarpieceInShortButtonPressD_FALCN_010	小卖部取耳机，进入禁闭区/D4_YRD_GoToCommissary_AfterEarpieceInShortButtonPressD	卡迈恩·法尔科内	Malone, what are we doing here? Playing games? Quit screwing around and go to Solitary.	马龙，咱们这是在干什么？玩游戏呢？别瞎胡闹了，去禁闭区。
+D4_YRD_GoToCommissary_AfterEarpieceInShortButtonPressC_FALCN_010	小卖部取耳机，进入禁闭区/D4_YRD_GoToCommissary_AfterEarpieceInShortButtonPressC	卡迈恩·法尔科内	This shit ain't rocket surgery. You walk outta my sight and we can still talk. That's what the earpiece is for, ok?	这破事又不是什么火箭手术。你走出我的视线，咱们照样能说话。耳机就是干这个用的，懂了吗？
+D4_YRD_GoToCommissary_AfterEarpieceInShortButtonPressB_FALCN_010	小卖部取耳机，进入禁闭区/D4_YRD_GoToCommissary_AfterEarpieceInShortButtonPressB	卡迈恩·法尔科内	Malone, my boy. The entire purpose of the earpiece in your ear is for us to communicate remotely, capisce? Get to Solitary, will you?	马龙，我的好孩子。你耳朵里那个耳机，全部的用处就是让咱们远程说话，明白吗？你去禁闭区，行不行？
+D4_YRD_GoToCommissary_AfterEarpieceInShortButtonPressA_FALCN_010	小卖部取耳机，进入禁闭区/D4_YRD_GoToCommissary_AfterEarpieceInShortButtonPressA	卡迈恩·法尔科内	Hotshot. The hell are you doing back here? You're supposed to be in Solitary.	大能人。你他妈回这里来干什么？你该在禁闭区才对。
+D4_GEN_BeforeOtisInSolitary_TygerGuardProx_WILCO_010	小卖部取耳机，进入禁闭区/D4_GEN_BeforeOtisInSolitary_TygerGuardProx	狱警威尔科克斯	Who the hell are you?	你他妈是谁？
+D4_GEN_BeforeOtisInSolitary_TygerGuardProx_FALCN_020	小卖部取耳机，进入禁闭区/D4_GEN_BeforeOtisInSolitary_TygerGuardProx	卡迈恩·法尔科内	Tell 'em you're with me, kid. They'll fall in line.	告诉他们你是我的人，孩子。他们会听话的。
+D4_GEN_BeforeOtisInSolitary_TygerGuardProx_MATCH_030	小卖部取耳机，进入禁闭区/D4_GEN_BeforeOtisInSolitary_TygerGuardProx	马龙	The Roman sent me. Mind letting me through? I got business in Solitary.	罗马人派我来的。让我过去行吗？我在禁闭区有事要办。
+D4_GEN_BeforeOtisInSolitary_TygerGuardProx_WILCO_040	小卖部取耳机，进入禁闭区/D4_GEN_BeforeOtisInSolitary_TygerGuardProx	狱警威尔科克斯	Gotta be shittin' me. We take the Roman's money, not his orders.	开什么玩笑。我们拿罗马人的钱，可不听他的命令。
+D4_GEN_BeforeOtisInSolitary_TygerGuardProx_WILCO_050	小卖部取耳机，进入禁闭区/D4_GEN_BeforeOtisInSolitary_TygerGuardProx	狱警威尔科克斯	Now, if you got more of his cash on you, we can talk.	不过，你身上要是还有他的现金，咱们可以谈谈。
+D4_GEN_BeforeOtisInSolitary_TygerGuardDialogueA_MATCH_010	小卖部取耳机，进入禁闭区/D4_GEN_BeforeOtisInSolitary_TygerGuardDialogueA	马龙	Yeah, I'm fresh out. Sorry. You mind opening the door? I've had a long morning.	哎，我刚好花光了。抱歉。你能开个门吗？我这一早上够漫长的了。
+D4_GEN_BeforeOtisInSolitary_TygerGuardDialogueA_WILCO_020	小卖部取耳机，进入禁闭区/D4_GEN_BeforeOtisInSolitary_TygerGuardDialogueA	狱警威尔科克斯	It's about to get longer. Let's show him who's boss, boys!	还会更漫长的。咱们让他见识见识谁说了算，弟兄们！
+D4_GEN_BeforeOtisInSolitary_TygerGuardDialogueB_MATCH_010	小卖部取耳机，进入禁闭区/D4_GEN_BeforeOtisInSolitary_TygerGuardDialogueB	马龙	I ain't giving you a dime. Now open the door. C'mon, move.	我一毛钱都不会给你。把门打开。快点，动起来。
+D4_GEN_BeforeOtisInSolitary_TygerGuardDialogueB_WILCO_020	小卖部取耳机，进入禁闭区/D4_GEN_BeforeOtisInSolitary_TygerGuardDialogueB	狱警威尔科克斯	Disrespectful punk. We're gonna clean your clock!	没大没小的小混混。我们要把你揍得找不着北！
+D4_GEN_BeforeOtisInSolitary_TygerGuardPunchResponse_MATCH_010	小卖部取耳机，进入禁闭区/D4_GEN_BeforeOtisInSolitary_TygerGuardPunchResponse	马龙	Try again.	再试一次。
+D4_GEN_BeforeOtisInSolitary_TygerGuardPunchKnockOut_MATCH_010	小卖部取耳机，进入禁闭区/D4_GEN_BeforeOtisInSolitary_TygerGuardPunchKnockOut	马龙	Thank you, and goodnight.	谢谢，晚安。
+D4_GEN_BeforeOtisInSolitary_TygerGuardInterrogation_MATCH_010	小卖部取耳机，进入禁闭区/D4_GEN_BeforeOtisInSolitary_TygerGuardInterrogation	马龙	Gimme the keycode to the door.	把门的密码给我。
+D4_GEN_BeforeOtisInSolitary_TygerGuardInterrogation_WILCO_030	小卖部取耳机，进入禁闭区/D4_GEN_BeforeOtisInSolitary_TygerGuardInterrogation	狱警威尔科克斯	You ain't getting it.	你休想。
+D4_GEN_BeforeOtisInSolitary_TygerGuardInterrogationEnd_FALCN_010	小卖部取耳机，进入禁闭区/D4_GEN_BeforeOtisInSolitary_TygerGuardInterrogationEnd	卡迈恩·法尔科内	Did you just lay 'em all out?	你把他们全放倒了？
+D4_GEN_BeforeOtisInSolitary_TygerGuardInterrogationEnd_MATCH_020	小卖部取耳机，进入禁闭区/D4_GEN_BeforeOtisInSolitary_TygerGuardInterrogationEnd	马龙	They started it.	是他们先动手的。
+D4_GEN_BeforeOtisInSolitary_TygerGuardInterrogationEnd_FALCN_030	小卖部取耳机，进入禁闭区/D4_GEN_BeforeOtisInSolitary_TygerGuardInterrogationEnd	卡迈恩·法尔科内	Well, try using your words next time. We don't need this heat.	那你下次试试动嘴。咱们犯不着惹这种麻烦。
+D4_YRD_GoToSolitary_AfterO'NeilChat_FALCN_010	小卖部取耳机，进入禁闭区/D4_YRD_GoToSolitary_AfterO'NeilChat	卡迈恩·法尔科内	You better not be trying to screw me, Malone.	你最好别想坑我，马龙。
+D4_YRD_GoToSolitary_AfterO'NeilChat_MATCH_020	小卖部取耳机，进入禁闭区/D4_YRD_GoToSolitary_AfterO'NeilChat	马龙	It's all part of the plan, boss.	这都在计划之内，老板。
+D4_GEN_Solitary_JokerCell_MATCH_030	小卖部取耳机，进入禁闭区/D4_GEN_Solitary_JokerCell	马龙	Huh, Quinzel came by this morning and transferred the Joker outta here.	嗯，奎泽尔今早来过，把小丑转走了。
+D4_GEN_RatcatcherConvo_RatcatcherInCellNudge_MATCH_010	与奥蒂斯交谈/D4_GEN_RatcatcherConvo_RatcatcherInCellNudge	马龙	Now which cell is Otis in?	好了，奥蒂斯在哪间牢房？
+D4_GEN_RatcatcherConvo_RatcatcherInCellNudge_MATCH_020	与奥蒂斯交谈/D4_GEN_RatcatcherConvo_RatcatcherInCellNudge	马龙	Need to find Otis Flannegan.	得找到奥蒂斯·弗兰尼根。
+D4_GEN_RatcatcherConvo_RatcatcherInCellNudge_MATCH_030	与奥蒂斯交谈/D4_GEN_RatcatcherConvo_RatcatcherInCellNudge	马龙	Where is Otis’s cell?	奥蒂斯的牢房在哪？
+D4_GEN_RatcatcherConvo_RatcatcherInCell_MATCH_010	与奥蒂斯交谈/D4_GEN_RatcatcherConvo_RatcatcherInCell	马龙	Where there’s rats...	有老鼠的地方……
+D4_GEN_RatcatcherConvo_RatcatcherInCell_MATCH_020	与奥蒂斯交谈/D4_GEN_RatcatcherConvo_RatcatcherInCell	马龙	There’s a catcher.	就有捕鼠人。
+D4_GEN_RatcatcherConvo_RatcatcherInCell_OTISF_030	与奥蒂斯交谈/D4_GEN_RatcatcherConvo_RatcatcherInCell	奥蒂斯·弗兰尼根	Matches Malone...	“火柴”马龙……
+D4_GEN_RatcatcherConvo_RatcatcherInCell_OTISF_040	与奥蒂斯交谈/D4_GEN_RatcatcherConvo_RatcatcherInCell	奥蒂斯·弗兰尼根	The Rat King’s favorite son.	鼠王最宠爱的儿子。
+D4_GEN_RatcatcherConvo_RatcatcherInCell_OptionA_MATCH_010	与奥蒂斯交谈/D4_GEN_RatcatcherConvo_RatcatcherInCell_OptionA	马龙	Favorite son?	最宠爱的儿子？
+D4_GEN_RatcatcherConvo_RatcatcherInCell_OptionA_MATCH_015	与奥蒂斯交谈/D4_GEN_RatcatcherConvo_RatcatcherInCell_OptionA	马龙	I thought that was you.	我还以为那是你呢。
+D4_GEN_RatcatcherConvo_RatcatcherInCell_OptionA_OTISF_020	与奥蒂斯交谈/D4_GEN_RatcatcherConvo_RatcatcherInCell_OptionA	奥蒂斯·弗兰尼根	There’s room for all.	人人都有位置。
+D4_GEN_RatcatcherConvo_RatcatcherInCell_OptionA_OTISF_025	与奥蒂斯交谈/D4_GEN_RatcatcherConvo_RatcatcherInCell_OptionA	奥蒂斯·弗兰尼根	Rats have big families.	老鼠的家族很大。
+D4_GEN_RatcatcherConvo_RatcatcherInCell_OptionA_MATCH_030	与奥蒂斯交谈/D4_GEN_RatcatcherConvo_RatcatcherInCell_OptionA	马龙	Eh, not as big as before.	呃，没以前那么大了。
+D4_GEN_RatcatcherConvo_RatcatcherInCell_OptionA_MATCH_040	与奥蒂斯交谈/D4_GEN_RatcatcherConvo_RatcatcherInCell_OptionA	马龙	Lotta inmates going missing.	好多囚犯都失踪了。
+D4_GEN_RatcatcherConvo_RatcatcherInCell_OptionB_MATCH_010	与奥蒂斯交谈/D4_GEN_RatcatcherConvo_RatcatcherInCell_OptionB	马龙	I’m nobody’s subject.	我不是谁的臣民。
+D4_GEN_RatcatcherConvo_RatcatcherInCell_OptionB_OTISF_020	与奥蒂斯交谈/D4_GEN_RatcatcherConvo_RatcatcherInCell_OptionB	奥蒂斯·弗兰尼根	You are his progeny.	你是他的子嗣。
+D4_GEN_RatcatcherConvo_RatcatcherInCell_OptionB_OTISF_023	与奥蒂斯交谈/D4_GEN_RatcatcherConvo_RatcatcherInCell_OptionB	奥蒂斯·弗兰尼根	Whether you accept that in your heart or not...	不管你心里接不接受……
+D4_GEN_RatcatcherConvo_RatcatcherInCell_OptionB_OTISF_025	与奥蒂斯交谈/D4_GEN_RatcatcherConvo_RatcatcherInCell_OptionB	奥蒂斯·弗兰尼根	His family grows.	他的家族都在壮大。
+D4_GEN_RatcatcherConvo_RatcatcherInCell_OptionB_MATCH_030	与奥蒂斯交谈/D4_GEN_RatcatcherConvo_RatcatcherInCell_OptionB	马龙	Grows or shrinks?	是壮大还是缩小？
+D4_GEN_RatcatcherConvo_RatcatcherInCell_OptionB_MATCH_040	与奥蒂斯交谈/D4_GEN_RatcatcherConvo_RatcatcherInCell_OptionB	马龙	Inmates are going missing.	有囚犯不断失踪。
+D4_GEN_RatcatcherConvo_InnerSanctum_OTISF_010	与奥蒂斯交谈/D4_GEN_RatcatcherConvo_InnerSanctum	奥蒂斯·弗兰尼根	He welcomes them to his inner sanctum. *chuckle*	他欢迎他们进入他的圣所。（轻笑）
+D4_GEN_RatcatcherConvo_InnerSanctum_OTISF_020	与奥蒂斯交谈/D4_GEN_RatcatcherConvo_InnerSanctum	奥蒂斯·弗兰尼根	All to prepare for the day.	一切都是为了迎接那一天。
+D4_GEN_RatcatcherConvo_InnerSanctum_MATCH_030	与奥蒂斯交谈/D4_GEN_RatcatcherConvo_InnerSanctum	马龙	Yeah, the Day of Wrath.	是啊，愤怒之日。
+D4_GEN_RatcatcherConvo_InnerSanctum_MATCH_035	与奥蒂斯交谈/D4_GEN_RatcatcherConvo_InnerSanctum	马龙	How you know about all this?	这些你是怎么知道的？
+D4_GEN_RatcatcherConvo_InnerSanctum_OTISF_040	与奥蒂斯交谈/D4_GEN_RatcatcherConvo_InnerSanctum	奥蒂斯·弗兰尼根	I’ve been there.	我去过那里。
+D4_GEN_RatcatcherConvo_InnerSanctum_MATCH_050	与奥蒂斯交谈/D4_GEN_RatcatcherConvo_InnerSanctum	马龙	You been where, Otis?	你去过哪里，奥蒂斯？
+D4_GEN_RatcatcherConvo_InnerSanctum_OTISF_060	与奥蒂斯交谈/D4_GEN_RatcatcherConvo_InnerSanctum	奥蒂斯·弗兰尼根	I cannot say.	我不能说。
+D4_GEN_RatcatcherConvo_InnerSanctum_OTISF_065	与奥蒂斯交谈/D4_GEN_RatcatcherConvo_InnerSanctum	奥蒂斯·弗兰尼根	I was blindfolded.	我被蒙着眼睛。
+D4_GEN_RatcatcherConvo_InnerSanctum_OTISF_070	与奥蒂斯交谈/D4_GEN_RatcatcherConvo_InnerSanctum	奥蒂斯·弗兰尼根	For to look upon his glory is to be stricken—	因为目睹他荣光的人，必遭重击——
+D4_GEN_RatcatcherConvo_InnerSanctum_MATCH_075	与奥蒂斯交谈/D4_GEN_RatcatcherConvo_InnerSanctum	马龙	Yeah, yeah, yeah, yeah, yeah.	行行行行行。
+D4_GEN_RatcatcherConvo_InnerSanctum_MATCH_080	与奥蒂斯交谈/D4_GEN_RatcatcherConvo_InnerSanctum	马龙	So you don’t remember anything?	所以你什么都不记得？
+D4_GEN_RatcatcherConvo_InnerSanctum_OTISF_090	与奥蒂斯交谈/D4_GEN_RatcatcherConvo_InnerSanctum	奥蒂斯·弗兰尼根	The King’s realm exists beyond the walls of our reality.	吾王的国度，存在于我们现实的墙外。
+D4_GEN_RatcatcherConvo_InnerSanctum_OTISF_100	与奥蒂斯交谈/D4_GEN_RatcatcherConvo_InnerSanctum	奥蒂斯·弗兰尼根	It is not for us to speak of.	那不是我们可以谈论的。
+D4_GEN_RatcatcherConvo_InnerSanctum_OptionA_MATCH_010	与奥蒂斯交谈/D4_GEN_RatcatcherConvo_InnerSanctum_OptionA	马龙	Well, if the Rat King's recruiting...	那要是鼠王在招人……
+D4_GEN_RatcatcherConvo_InnerSanctum_OptionA_MATCH_015	与奥蒂斯交谈/D4_GEN_RatcatcherConvo_InnerSanctum_OptionA	马龙	How come he didn't recruit you?	他怎么没招你？
+D4_GEN_RatcatcherConvo_InnerSanctum_OptionA_OTISF_020	与奥蒂斯交谈/D4_GEN_RatcatcherConvo_InnerSanctum_OptionA	奥蒂斯·弗兰尼根	He did recruit me, you see.	你看，他招了我。
+D4_GEN_RatcatcherConvo_InnerSanctum_OptionA_OTISF_030	与奥蒂斯交谈/D4_GEN_RatcatcherConvo_InnerSanctum_OptionA	奥蒂斯·弗兰尼根	To remain...	让我留下……
+D4_GEN_RatcatcherConvo_InnerSanctum_OptionA_OTISF_040	与奥蒂斯交谈/D4_GEN_RatcatcherConvo_InnerSanctum_OptionA	奥蒂斯·弗兰尼根	And deliver the faithful unto him.	把虔诚的人送到他面前。
+D4_GEN_RatcatcherConvo_InnerSanctum_OptionB_MATCH_010	与奥蒂斯交谈/D4_GEN_RatcatcherConvo_InnerSanctum_OptionB	马龙	That can’t have felt great...	那滋味肯定不好受……
+D4_GEN_RatcatcherConvo_InnerSanctum_OptionB_MATCH_015	与奥蒂斯交谈/D4_GEN_RatcatcherConvo_InnerSanctum_OptionB	马龙	Getting summoned, only to be cast out.	被召了去，却又被赶出来。
+D4_GEN_RatcatcherConvo_InnerSanctum_OptionB_OTISF_020	与奥蒂斯交谈/D4_GEN_RatcatcherConvo_InnerSanctum_OptionB	奥蒂斯·弗兰尼根	No, no, no...	不，不，不……
+D4_GEN_RatcatcherConvo_InnerSanctum_OptionB_OTISF_025	与奥蒂斯交谈/D4_GEN_RatcatcherConvo_InnerSanctum_OptionB	奥蒂斯·弗兰尼根	You misunderstand.	你误会了。
+D4_GEN_RatcatcherConvo_InnerSanctum_OptionB_OTISF_030	与奥蒂斯交谈/D4_GEN_RatcatcherConvo_InnerSanctum_OptionB	奥蒂斯·弗兰尼根	He wishes me to remain...	他希望我留下……
+D4_GEN_RatcatcherConvo_InnerSanctum_OptionB_OTISF_040	与奥蒂斯交谈/D4_GEN_RatcatcherConvo_InnerSanctum_OptionB	奥蒂斯·弗兰尼根	And deliver the faithful unto him.	把虔诚的人送到他面前。
+D4_GEN_RatcatcherConvo_HeraldOfTheKing_MATCH_010	与奥蒂斯交谈/D4_GEN_RatcatcherConvo_HeraldOfTheKing	马龙	So you can’t help me find him?	那你没法帮我找到他？
+D4_GEN_RatcatcherConvo_HeraldOfTheKing_OTISF_030	与奥蒂斯交谈/D4_GEN_RatcatcherConvo_HeraldOfTheKing	奥蒂斯·弗兰尼根	Oh, but I can!	哦，我可以！
+D4_GEN_RatcatcherConvo_HeraldOfTheKing_OTISF_040	与奥蒂斯交谈/D4_GEN_RatcatcherConvo_HeraldOfTheKing	奥蒂斯·弗兰尼根	Though my eyes could not see, my ears bore witness to his glory!	我的眼睛虽然看不见，但我的耳朵见证了他的荣光！
+D4_GEN_RatcatcherConvo_HeraldOfTheKing_OTISF_060	与奥蒂斯交谈/D4_GEN_RatcatcherConvo_HeraldOfTheKing	奥蒂斯·弗兰尼根	A great horn heralding the king!	一声巨大的号角，宣告吾王驾临！
+D4_GEN_RatcatcherConvo_HeraldOfTheKing_MATCH_080	与奥蒂斯交谈/D4_GEN_RatcatcherConvo_HeraldOfTheKing	马龙	Well, that sounds great.	嗯，听着真不错。
+D4_GEN_RatcatcherConvo_HeraldOfTheKing_MATCH_085	与奥蒂斯交谈/D4_GEN_RatcatcherConvo_HeraldOfTheKing	马龙	Can you take me to him or not?	你到底能不能带我去见他？
+D4_GEN_RatcatcherConvo_HeraldOfTheKing_OTISF_090	与奥蒂斯交谈/D4_GEN_RatcatcherConvo_HeraldOfTheKing	奥蒂斯·弗兰尼根	I can do better.	我有更好的办法。
+D4_GEN_RatcatcherConvo_HeraldOfTheKing_OTISF_095	与奥蒂斯交谈/D4_GEN_RatcatcherConvo_HeraldOfTheKing	奥蒂斯·弗兰尼根	I can bring the Rat King to you.	我能把鼠王带到你面前。
+D4_GEN_RatcatcherConvo_HearHisWord_MATCH_010	与奥蒂斯交谈/D4_GEN_RatcatcherConvo_HearHisWord	马龙	I gotta say, he’s a little smaller than I expected.	不得不说，他比我想的要小一点。
+D4_GEN_RatcatcherConvo_HearHisWord_OTISF_020	与奥蒂斯交谈/D4_GEN_RatcatcherConvo_HearHisWord	奥蒂斯·弗兰尼根	Play it.	放出来。
+D4_GEN_RatcatcherConvo_HearHisWord_OTISF_023	与奥蒂斯交谈/D4_GEN_RatcatcherConvo_HearHisWord	奥蒂斯·弗兰尼根	Hear his word.	聆听他的话语。
+D4_GEN_RatcatcherConvo_HearHisWord_OTISF_025	与奥蒂斯交谈/D4_GEN_RatcatcherConvo_HearHisWord	奥蒂斯·弗兰尼根	Revel in his truth!	沉醉于他的真理！
+D4_GEN_RatcatcherConvo_HearHisWord_MATCH_030	与奥蒂斯交谈/D4_GEN_RatcatcherConvo_HearHisWord	马龙	Thanks, Otis.	谢了，奥蒂斯。
+D4_GEN_RatcatcherConvo_HearHisWord_MATCH_040	与奥蒂斯交谈/D4_GEN_RatcatcherConvo_HearHisWord	马龙	I’ll see you around.	回头见。
+D4_GEN_RatcatcherConvo_Nightfall_OTISF_010	与奥蒂斯交谈/D4_GEN_RatcatcherConvo_Nightfall	奥蒂斯·弗兰尼根	Your night will come, O favored son.	你的夜晚终将到来，受宠的儿子啊。
+D4_GEN_RatcatcherConvo_Nightfall_OTISF_013	与奥蒂斯交谈/D4_GEN_RatcatcherConvo_Nightfall	奥蒂斯·弗兰尼根	I’m sure of it.	我确信无疑。
+D4_GEN_RatcatcherConvo_Nightfall_OTISF_015	与奥蒂斯交谈/D4_GEN_RatcatcherConvo_Nightfall	奥蒂斯·弗兰尼根	I am sure of it!	我确信无疑！
+D4_GEN_RatcatcherConvo_Nightfall_MATCH_020	与奥蒂斯交谈/D4_GEN_RatcatcherConvo_Nightfall	马龙	I gotta get this tape to Barbara for analysis.	我得把这盘磁带交给芭芭拉分析。
+D4_GEN_RatcatcherConvo_Nightfall_MATCH_030	与奥蒂斯交谈/D4_GEN_RatcatcherConvo_Nightfall	马龙	Maybe we can pinpoint where the recording was made.	也许我们能查出这段录音是在哪里录的。
+D4_GEN_AfterOtisInSolitary_FalconeOverEarpiece_FALCN_010	与奥蒂斯交谈/D4_GEN_AfterOtisInSolitary_FalconeOverEarpiece	卡迈恩·法尔科内	That's it?! You put my ass in the wind for some phoney baloney tape?!	就这？！你让我冒这么大的风险，就为了一盘骗人的破磁带？！
+D4_GEN_AfterOtisInSolitary_FalconeOverEarpiece_FALCN_020	与奥蒂斯交谈/D4_GEN_AfterOtisInSolitary_FalconeOverEarpiece	卡迈恩·法尔科内	Flannegan's a nut! How does this help us take down the Rat King?!	弗兰尼根是个疯子！这怎么帮咱们干掉鼠王？！
+D4_GEN_AfterOtisInSolitary_FalconeOverEarpiece_MATCH_030	与奥蒂斯交谈/D4_GEN_AfterOtisInSolitary_FalconeOverEarpiece	马龙	Ah, no, boss, you, you're breaking up. I'm gonna get to the bottom of this, don't you worry.	啊，不，老板，你，你的声音断断续续的。我会查个水落石出的，你别担心。
+D4_GEN_AfterOtisInSolitary_FalconeOverEarpiece_MATCH_035	与奥蒂斯交谈/D4_GEN_AfterOtisInSolitary_FalconeOverEarpiece	马龙	Jackasses.	一群蠢驴。
+D4_GEN_AfterOtisInSolitary_FalconeOverEarpiece_FALCN_040	与奥蒂斯交谈/D4_GEN_AfterOtisInSolitary_FalconeOverEarpiece	卡迈恩·法尔科内	Malone? Malone?!? Hey Lou, this lousy thing's on the fritz again.	马龙？马龙？！？嘿，卢，这破玩意又出毛病了。
+D4_GEN_ReturnToCell_TygerGuardRaggedBreath_WILCO_040	返回牢房/D4_GEN_ReturnToCell_TygerGuardRaggedBreath	狱警威尔科克斯	What, more? You're kidding. I'm done.	什么，还来？开什么玩笑。我不行了。
+D4_GEN_ReturnToCell_TygerGuardRaggedBreath_WILCO_050	返回牢房/D4_GEN_ReturnToCell_TygerGuardRaggedBreath	狱警威尔科克斯	Malone, I'm cooked. Leave me alone.	马龙，我废了。放过我吧。
+D4_GEN_ReturnToCell_TygerGuardRaggedBreath_WILCO_060	返回牢房/D4_GEN_ReturnToCell_TygerGuardRaggedBreath	狱警威尔科克斯	Get outta here. I ain't standing in your way.	走吧。我不拦你。
+D4_YRD_ReturnToCell_O'NeilP2ConvoProx_ONIEL_010	返回牢房/D4_YRD_ReturnToCell_O'NeilP2ConvoProx	狱警奥尼尔	You finished?	你完事了？
+D4_YRD_ReturnToCell_O'NeilP2HandEarpiecePrompt_MATCH_010	返回牢房/D4_YRD_ReturnToCell_O'NeilP2HandEarpiecePrompt	马龙	Hold out your hand. I got something for you.	把手伸出来。我有东西给你。
+D4_YRD_ReturnToCell_O'NeilP2HandEarpieceNudgeA_ONIEL_010	返回牢房/D4_YRD_ReturnToCell_O'NeilP2HandEarpieceNudgeA	狱警奥尼尔	Well? What do you got?	怎么？你有什么？
+D4_YRD_ReturnToCell_O'NeilP2HandEarpieceNudgeB_ONIEL_010	返回牢房/D4_YRD_ReturnToCell_O'NeilP2HandEarpieceNudgeB	狱警奥尼尔	Ain't you gonna hand me somethin'?	你不是要给我什么吗？
+D4_YRD_ReturnToCell_O'NeilP2AfterEarpiece_ONIEL_010	返回牢房/D4_YRD_ReturnToCell_O'NeilP2AfterEarpiece	狱警奥尼尔	What's this?	这是什么？
+D4_YRD_ReturnToCell_O'NeilP2AfterEarpiece_MATCH_020	返回牢房/D4_YRD_ReturnToCell_O'NeilP2AfterEarpiece	马龙	Leverage.	筹码。
+D4_YRD_ReturnToCell_O'NeilP2AfterEarpiece_MATCH_030	返回牢房/D4_YRD_ReturnToCell_O'NeilP2AfterEarpiece	马龙	Also, Falcone's got an incriminating ledger in a vault in Max Security.	还有，法尔科内有本账本，记着见不得人的东西，就在最高戒备区的保险库里。
+D4_YRD_ReturnToCell_O'NeilP2AfterEarpiece_MATCH_040	返回牢房/D4_YRD_ReturnToCell_O'NeilP2AfterEarpiece	马龙	"Password's ""Louisa."" You're welcome."	密码是“路易莎”。不用谢。
+D4_YRD_ReturnToCell_O'NeilP2AfterEarpiece_ONIEL_050	返回牢房/D4_YRD_ReturnToCell_O'NeilP2AfterEarpiece	狱警奥尼尔	Get back to your cell.	回你的牢房去。
+N4_ANY_VicSageRadioBroadcast_BlackgatePowderkeg_VSAGE_010	维克·塞奇的电台/N4_ANY_VicSageRadioBroadcast_BlackgatePowderkeg	维克·塞奇	Folks, this is Vic Sage with an apology. “Ask the Question” is starting a little late today.	各位，我是维克·塞奇，先向你们道个歉。“提出疑问”今天开播晚了一点。
+N4_ANY_VicSageRadioBroadcast_BlackgatePowderkeg_VSAGE_020	维克·塞奇的电台/N4_ANY_VicSageRadioBroadcast_BlackgatePowderkeg	维克·塞奇	Among other items of interest, my sources tell me Blackgate Prison is a powderkeg.	除了其他值得关注的消息，我的线人告诉我，黑门监狱现在就是个火药桶。
+N4_ANY_VicSageRadioBroadcast_BlackgatePowderkeg_VSAGE_030	维克·塞奇的电台/N4_ANY_VicSageRadioBroadcast_BlackgatePowderkeg	维克·塞奇	Naturally, I can’t say more without specifics. So for now, we’ll start with a call from a regular in Burnley. Marissa, ask the question.	当然，没有具体细节，我不能多说。所以现在，我们先接听伯恩利一位常客的来电。玛丽莎，请提出疑问。
+N4_ANY_VicSageRadioBroadcast_BlackgatePowderkeg_MRISA_040	维克·塞奇的电台/N4_ANY_VicSageRadioBroadcast_BlackgatePowderkeg	玛丽莎	Hello, Vic. Listen, I’m curious... So, what do you think about the multiple sightings of Batman reported at Blackgate?	你好，维克。听着，我很好奇……有人多次报告在黑门监狱看见蝙蝠侠，你怎么看？
+N4_ANY_VicSageRadioBroadcast_BlackgatePowderkeg_VSAGE_050	维克·塞奇的电台/N4_ANY_VicSageRadioBroadcast_BlackgatePowderkeg	维克·塞奇	Great question, Marissa. My guess would be because that’s where the Rats are.	问得好，玛丽莎。我猜是因为老鼠都在那里。
+N4_ANY_VicSageRadioBroadcast_BlackgatePowderkeg_VSAGE_060	维克·塞奇的电台/N4_ANY_VicSageRadioBroadcast_BlackgatePowderkeg	维克·塞奇	Batman’s so-called “War on Crime” isn’t as altruistic as people think. He mostly targets criminals that threaten Gotham’s elite.	蝙蝠侠所谓的“向犯罪宣战”，并不像人们想的那么无私。他针对的，多半是威胁到哥谭精英的罪犯。
+N4_ANY_VicSageRadioBroadcast_BlackgatePowderkeg_VSAGE_070	维克·塞奇的电台/N4_ANY_VicSageRadioBroadcast_BlackgatePowderkeg	维克·塞奇	On my website, I’ve provided a detailed breakdown of Batman’s fight on behalf of Gotham’s aristocracy. They decide his agenda.	我在自己的网站上详细剖析了蝙蝠侠是怎么为哥谭的贵族而战的。他的目标由他们决定。
+N4_ANY_VicSageRadioBroadcast_BlackgatePowderkeg_MRISA_080	维克·塞奇的电台/N4_ANY_VicSageRadioBroadcast_BlackgatePowderkeg	玛丽莎	Oh, I’ve seen it. Very incriminating. The links to Bruce Wayne alone are shocking.	哦，我看过了。铁证如山。光是和布鲁斯·韦恩的关联就够吓人的。
+N4_ANY_VicSageRadioBroadcast_BlackgatePowderkeg_VSAGE_090	维克·塞奇的电台/N4_ANY_VicSageRadioBroadcast_BlackgatePowderkeg	维克·塞奇	Coming from you, that means a lot.	你能这么说，对我意义重大。
+N4_ANY_VicSageRadioBroadcast_BlackgatePowderkeg_VSAGE_100	维克·塞奇的电台/N4_ANY_VicSageRadioBroadcast_BlackgatePowderkeg	维克·塞奇	It’s unfortunate, because the ordinary people of this city are in desperate need of a real champion. Someone to address the real problems...	这很遗憾，因为这座城市的普通人迫切需要一位真正的捍卫者。一个能解决真正问题的人……
+N4_ANY_VicSageRadioBroadcast_BlackgatePowderkeg_VSAGE_110	维克·塞奇的电台/N4_ANY_VicSageRadioBroadcast_BlackgatePowderkeg	维克·塞奇	Street criminals, sure, but more so the ones pulling their strings. Gotham’s corrupt puppet masters.	街头罪犯当然要管，但更要管的，是在背后牵线的人。操控哥谭的那些腐败黑手。
+N4_ANY_VicSageRadioBroadcast_BlackgatePowderkeg_MRISA_120	维克·塞奇的电台/N4_ANY_VicSageRadioBroadcast_BlackgatePowderkeg	玛丽莎	Yeah, but Vic, isn’t that champion you?	是啊，可是维克，那位捍卫者不就是你吗？
+N4_ANY_VicSageRadioBroadcast_BlackgatePowderkeg_VSAGE_130	维克·塞奇的电台/N4_ANY_VicSageRadioBroadcast_BlackgatePowderkeg	维克·塞奇	Flattering, Marissa, but no. I do my part, but it’s not nearly enough. Which is why I’ve been working on a new venture.	过奖了，玛丽莎，但不是。我尽了我的一份力，可还远远不够。所以我一直在筹备一项新事业。
+N4_ANY_VicSageRadioBroadcast_BlackgatePowderkeg_VSAGE_140	维克·塞奇的电台/N4_ANY_VicSageRadioBroadcast_BlackgatePowderkeg	维克·塞奇	Though it’s too early to talk about that.	不过现在谈这个还为时过早。
+N4_ANY_VicSageRadioBroadcast_BlackgatePowderkeg_MRISA_150	维克·塞奇的电台/N4_ANY_VicSageRadioBroadcast_BlackgatePowderkeg	玛丽莎	Ah, Vic, you tease! Is it related to your one-on-one training sessions with ex-champ Ted Grant?	啊，维克，你真会吊人胃口！是不是跟你和前拳王泰德·格兰特的一对一训练有关？
+N4_ANY_VicSageRadioBroadcast_BlackgatePowderkeg_VSAGE_160	维克·塞奇的电台/N4_ANY_VicSageRadioBroadcast_BlackgatePowderkeg	维克·塞奇	To borrow a catchphrase from the Commissioner himself: no comment.	借用局长本人的口头禅：无可奉告。
+N4_ANY_VicSageRadioBroadcast_BlackgatePowderkeg_MRISA_170	维克·塞奇的电台/N4_ANY_VicSageRadioBroadcast_BlackgatePowderkeg	玛丽莎	OK, if I guessed the answer, would you admit it?	好吧，要是我猜中了答案，你会承认吗？
+N4_ANY_VicSageRadioBroadcast_BlackgatePowderkeg_VSAGE_180	维克·塞奇的电台/N4_ANY_VicSageRadioBroadcast_BlackgatePowderkeg	维克·塞奇	You know that what matters here isn’t the answer. It’s always been...the Question.	你知道，这里重要的不是答案。从来都是……疑问。

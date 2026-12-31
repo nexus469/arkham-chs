@@ -1,0 +1,498 @@
+id	scene	speaker	en	zh
+FRONTEND/Sequencer_PuzzleFake/RR4_1	FRONTEND/Sequencer_PuzzleFake		CEREBLATE	脑祝
+FRONTEND/Sequencer_PuzzleFake/RR5_1	FRONTEND/Sequencer_PuzzleFake		EFFORTGENCE	努智
+FRONTEND/Sequencer_PuzzleFake/RR5_2	FRONTEND/Sequencer_PuzzleFake		LOGICATICAL	逻析
+FRONTEND/Sequencer_PuzzleReal/01	FRONTEND/Sequencer_PuzzleReal		CONTEMPLATE	深思
+FRONTEND/Sequencer_PuzzleReal/02	FRONTEND/Sequencer_PuzzleReal		DELIBERATE	慎思
+FRONTEND/Sequencer_PuzzleReal/03	FRONTEND/Sequencer_PuzzleReal		INTELLIGENCE	智力
+FRONTEND/Sequencer_PuzzleReal/04	FRONTEND/Sequencer_PuzzleReal		PERCEPTIVENESS	敏锐
+FRONTEND/Sequencer_PuzzleReal/05	FRONTEND/Sequencer_PuzzleReal		INSIGHTFULNESS	洞见
+FRONTEND/Sequencer_PuzzleReal/06	FRONTEND/Sequencer_PuzzleReal		COMPREHENSION	理解
+FRONTEND/Sequencer_PuzzleReal/07	FRONTEND/Sequencer_PuzzleReal		EFFORTLESSNESS	轻松
+FRONTEND/Sequencer_PuzzleReal/08	FRONTEND/Sequencer_PuzzleReal		INGENUOUSNESS	率直
+FRONTEND/Sequencer_PuzzleReal/09	FRONTEND/Sequencer_PuzzleReal		INTELLECTUAL	才智
+FRONTEND/Sequencer_PuzzleReal/10	FRONTEND/Sequencer_PuzzleReal		CEREBRAL	理智
+FRONTEND/Sequencer_PuzzleReal/11	FRONTEND/Sequencer_PuzzleReal		DEADEND	死路
+FRONTEND/Sequencer_PuzzleReal/12	FRONTEND/Sequencer_PuzzleReal		LOGICAL	逻辑
+FRONTEND/Sequencer_PuzzleReal/13	FRONTEND/Sequencer_PuzzleReal		ANALYTICAL	分析
+FRONTEND/Sequencer_PuzzleReal/14	FRONTEND/Sequencer_PuzzleReal		BRAINPOWER	脑力
+GFxUI/BatScanner/AceWorker0	GFxUI/BatScanner		MARTIN DRESCHER	马丁·德雷舍尔
+GFxUI/BatScanner/AceWorker1	GFxUI/BatScanner		ADAM BREWER	亚当·布鲁尔
+GFxUI/BatScanner/AceWorker2	GFxUI/BatScanner		GERALD WICKER	杰拉德·威克
+GFxUI/BatScanner/AceWorker3	GFxUI/BatScanner		MARK CHEUNG	马克·张
+GFxUI/BatScanner/AceWorker4	GFxUI/BatScanner		STEVEN REILLY	史蒂文·赖利
+GFxUI/BatScanner/AceWorkerInfoHtml0	GFxUI/BatScanner		MARTIN DRESCHER \n AGE: 38 \n AGRICULTURAL CHEMICALS \n COMPLIANCE ENGINEER \n SS: 709-02-6654	马丁·德雷舍尔 \n 年龄：38 \n 农用化学品 \n 合规工程师 \n 社会安全号码：709-02-6654
+GFxUI/BatScanner/AceWorkerInfoHtml1	GFxUI/BatScanner		ADAM BREWER \n AGE: 49 \n SYNTHETICS MANUFACTURING \n LEAD PROCESS ENGINEER \n SS: 723-07-6587	亚当·布鲁尔 \n 年龄：49 \n 合成材料制造 \n 首席工艺工程师 \n 社会安全号码：723-07-6587
+GFxUI/BatScanner/AceWorkerInfoHtml2	GFxUI/BatScanner		GERALD WICKER \n AGE: 35 \n MAINTENANCE \n SAFETY ENGINEER \n SS: 698-09-0987	杰拉德·威克 \n 年龄：35 \n 维护部 \n 安全工程师 \n 社会安全号码：698-09-0987
+GFxUI/BatScanner/AceWorkerInfoHtml3	GFxUI/BatScanner		MARK CHEUNG \n AGE: 45 \n UNIT OPERATIONS \n SYSTEM OPERATOR \n SS: 861-06-8976	马克·张 \n 年龄：45 \n 单元操作 \n 系统操作员 \n 社会安全号码：861-06-8976
+GFxUI/BatScanner/AceWorkerInfoHtml4	GFxUI/BatScanner		STEVEN REILLY \n AGE: 42 \n PLANT OPERATIONS \n SENIOR TECHNICIAN \n SS: 985-11-9878	史蒂文·赖利 \n 年龄：42 \n 工厂运营 \n 高级技师 \n 社会安全号码：985-11-9878
+GFxUI/BatScanner/Analyse	GFxUI/BatScanner		Analyze	分析
+GFxUI/BatScanner/AudioTowerDetail	GFxUI/BatScanner		RADIO RECEIVER ONLINE\nFREQUENCY RANGE 270-280 MHz	无线电接收器已上线\n频率范围 270-280 MHz
+GFxUI/BatScanner/FreeCameraMove	GFxUI/BatScanner		Orient camera	调整镜头
+GFxUI/BatScanner/IdentMicrowave	GFxUI/BatScanner		MICROWAVE RADIATION	微波辐射
+GFxUI/BatScanner/IdentRadio	GFxUI/BatScanner		RADIO TRANSMISSION	无线电信号
+GFxUI/BatScanner/Move	GFxUI/BatScanner		Move target	移动目标
+GFxUI/BatScanner/MoveMicrowaveTower	GFxUI/BatScanner		Rotate Microwave Receiver	旋转微波接收器
+GFxUI/BatScanner/MoveRadioTower	GFxUI/BatScanner		Rotate Radio Receiver	旋转无线电接收器
+GFxUI/BatScanner/RadiationTowerDetail	GFxUI/BatScanner		MICROWAVE RECEIVER ONLINE\nFREQUENCY RANGE 11-25 GHz	微波接收器已上线\n频率范围 11-25 GHz
+GFxUI/BatScanner/ScanInitiated	GFxUI/BatScanner		SCAN INITIATED	扫描已启动
+GFxUI/BatScanner/SignalFound	GFxUI/BatScanner		SIGNAL FOUND	发现信号
+GFxUI/BatScanner/SourceDetected	GFxUI/BatScanner		SOURCE DETECTED	检测到信号源
+GFxUI/BatScanner/Speed	GFxUI/BatScanner		Flight speed	飞行速度
+GFxUI/BatScanner/SuccessCentreDetail	GFxUI/BatScanner		FEAR TOXIN PRECURSORS IDENTIFIED	已识别恐惧毒素前体
+GFxUI/BatScanner/SuccessSourceDetail	GFxUI/BatScanner		POSITIVE MATCH\nLOCATION: ACE CHEMICALS	匹配成功\n位置：ACE化工厂
+GFxUI/BatScanner/Unidentified	GFxUI/BatScanner		Unidentified	未识别
+GFxUI/BatScanner/Unknown	GFxUI/BatScanner		UNKNOWN	未知
+GFxUI/Breakables/Complete	GFxUI/Breakables		RIDDLER CHALLENGE COMPLETE	谜语人挑战完成
+GFxUI/ContentBeacons/Approach	GFxUI/ContentBeacons		Approach beacon for more information	靠近信标以获取更多信息
+GFxUI/ContentBeacons/Cancel	GFxUI/ContentBeacons		Cancel	取消
+GFxUI/ContentBeacons/Continue	GFxUI/ContentBeacons		Continue	继续
+GFxUI/ContentBeacons/HarleyStory_Action	GFxUI/ContentBeacons		LAUNCH STORY	开始故事
+GFxUI/ContentBeacons/HarleyStory_Description	GFxUI/ContentBeacons		Become Harley Quinn for the first time in the Arkham series and wreak havoc in the Blüdhaven Police Department with her unique weapons, gadgets, and abilities.	在阿卡姆系列中首次化身哈莉·奎茵，用她独特的武器、装备和能力，在布鲁德海文警局大闹一场。
+GFxUI/ContentBeacons/HarleyStory_Subtitle	GFxUI/ContentBeacons		PLAY AS HARLEY QUINN	扮演哈莉·奎茵
+GFxUI/ContentBeacons/HarleyStory_Title	GFxUI/ContentBeacons		HARLEY QUINN STORY	哈莉·奎茵故事
+GFxUI/ContentBeacons/Launch	GFxUI/ContentBeacons		This will launch into a separate set of content outside of the main game.\nAre you sure you want to exit?\n\nYour progress will be saved, and you may return here at any time.	即将进入主游戏之外的独立内容。\n确定要退出吗？\n\n你的进度会被保存，随时可以返回这里。
+GFxUI/ContentBeacons/LaunchError	GFxUI/ContentBeacons		Content not found!\nPlease make sure you have this content installed, and then try again.	找不到内容！\n请确认已安装此内容，然后重试。
+GFxUI/ContentBeacons/ScarecrowStory_Action	GFxUI/ContentBeacons		LAUNCH STORY	开始故事
+GFxUI/ContentBeacons/ScarecrowStory_Description	GFxUI/ContentBeacons		Battle Scarecrow and survive the nightmare! Race through the burning streets of Gotham as Scarecrow attacks you with giant needles, fireballs and falling cars to engulf you in the Darkness.	与稻草人战斗，从噩梦中活下来！在哥谭燃烧的街道上疾驰，稻草人会用巨型针头、火球和坠落的汽车攻击你，要把你吞没在黑暗里。
+GFxUI/ContentBeacons/ScarecrowStory_Subtitle	GFxUI/ContentBeacons		LIVE THE NIGHTMARE	亲历噩梦
+GFxUI/ContentBeacons/ScarecrowStory_Title	GFxUI/ContentBeacons		SCARECROW STORY	稻草人故事
+GFxUI/Download/AceTrackerUpload	GFxUI/Download		Uploading ACE Chemicals IDs	正在上传ACE化工厂员工身份
+GFxUI/Download/Boost	GFxUI/Download		Requesting Grapnel Boost drop off	正在请求空投抓钩加速装置
+GFxUI/Download/LineLauncher	GFxUI/Download		Requesting Line Launcher drop off	正在请求空投绳索发射器
+GFxUI/Download/Prints	GFxUI/Download		Uploading fingerprints to Batcomputer	正在将指纹上传至蝙蝠电脑
+GFxUI/Download/RiddlerCodes	GFxUI/Download		DECRYPTING RIDDLER CODES	正在解密谜语人代码
+GFxUI/Download/Rinformants	GFxUI/Download		Downloading known Riddler associates	正在下载已知的谜语人同伙
+GFxUI/DownloadProgress/Complete	GFxUI/DownloadProgress		Complete	完成
+GFxUI/DownloadProgress/Download	GFxUI/DownloadProgress		Downloading	正在下载
+GFxUI/DownloadProgress/Initialise	GFxUI/DownloadProgress		Initializing	正在初始化
+GFxUI/DownloadProgress/PygComplete	GFxUI/DownloadProgress		Results Complete	分析结果完成
+GFxUI/DownloadProgress/PygDownload	GFxUI/DownloadProgress		Analyzing Results	正在分析结果
+GFxUI/DownloadProgress/PygInitalise	GFxUI/DownloadProgress		Initializing Blood Scanner	正在初始化血液扫描仪
+GFxUI/DownloadProgress/Uploading	GFxUI/DownloadProgress		Uploading	正在上传
+GFxUI/HUD/AERIAL	GFxUI/HUD		AERIAL	空中
+GFxUI/HUD/AerialDrone	GFxUI/HUD		AERIAL DRONES	飞行无人机
+GFxUI/HUD/ArkhamKnight	GFxUI/HUD		ARKHAM KNIGHT	阿卡姆骑士
+GFxUI/HUD/BatmobileEject	GFxUI/HUD		BATMOBILE EJECT MECHANISM	蝙蝠车弹射机构
+GFxUI/HUD/BatmobileUnderAttack	GFxUI/HUD		BATMOBILE UNDER ATTACK	蝙蝠车遭到攻击
+GFxUI/HUD/BeaconDrone	GFxUI/HUD		BEACON DRONES	信标无人机
+GFxUI/HUD/BeaconIncoming	GFxUI/HUD		WARNING	警告
+GFxUI/HUD/Beacons	GFxUI/HUD		EXPLOSIVE DEVICES	爆炸装置
+GFxUI/HUD/BodySuitUpgrades	GFxUI/HUD		ARMOR / MOBILITY UPGRADE	装甲 / 机动性升级
+GFxUI/HUD/BombsToDefuse	GFxUI/HUD		EXPLOSIVES	炸药
+GFxUI/HUD/BonusesTitle	GFxUI/HUD		BONUSES	奖励
+GFxUI/HUD/BoostOnlineLine1	GFxUI/HUD		AFTERBURNER	加力推进器
+GFxUI/HUD/BoostOnlineLine2	GFxUI/HUD		ONLINE	已上线
+GFxUI/HUD/BootingRadar	GFxUI/HUD		INITIALIZING RADAR	正在初始化雷达
+GFxUI/HUD/Broadcasting	GFxUI/HUD		BROADCASTING	正在广播
+GFxUI/HUD/ChallengeRevealed	GFxUI/HUD		AR CHALLENGE REVEALED	AR挑战已显示
+GFxUI/HUD/ChallengeRevealInstructions	GFxUI/HUD		Press {pDPadL} for unlock requirements	按 {pDPadL} 查看解锁条件
+GFxUI/HUD/ChallengeRevealInstructionsKey	GFxUI/HUD		Press {kDPadL} for unlock requirements	按 {kDPadL} 查看解锁条件
+GFxUI/HUD/ChallengesRevealed	GFxUI/HUD		AR CHALLENGES REVEALED	AR挑战已显示
+GFxUI/HUD/ChallengeUnlocked	GFxUI/HUD		AR CHALLENGE UNLOCKED	AR挑战已解锁
+GFxUI/HUD/ChallengeUnlockInstructions	GFxUI/HUD		Press {pDPadL} to view AR Challenge	按 {pDPadL} 查看AR挑战
+GFxUI/HUD/ChallengeUnlockInstructionsKey	GFxUI/HUD		Press {kDPadL} to view AR Challenge	按 {kDPadL} 查看AR挑战
+GFxUI/HUD/Checkpoint	GFxUI/HUD		CHECKPOINTS	检查站
+GFxUI/HUD/CityX	GFxUI/HUD		MIAGANI ISLAND	米亚加尼岛
+GFxUI/HUD/CityY	GFxUI/HUD		FOUNDERS’ ISLAND	创始人岛
+GFxUI/HUD/CityZ	GFxUI/HUD		BLEAKE ISLAND	布里克岛
+GFxUI/HUD/ComboEarly	GFxUI/HUD		Early	太早
+GFxUI/HUD/ComboLate	GFxUI/HUD		Late	太晚
+GFxUI/HUD/ComboPerfect	GFxUI/HUD		Perfect	完美
+GFxUI/HUD/CowlHud	GFxUI/HUD		INITIATING COWL INTERFACE	正在启动头罩界面
+GFxUI/HUD/Critical	GFxUI/HUD		CRITICAL STRIKE	精准打击
+GFxUI/HUD/CriticalBeatdown	GFxUI/HUD		CRITICAL BEAT DOWN	精准猛击
+GFxUI/HUD/CriticalCounter	GFxUI/HUD		CRITICAL COUNTER	精准反击
+GFxUI/HUD/DatabaseMatch	GFxUI/HUD		DATABASE MATCH	数据库匹配
+GFxUI/HUD/Diff1	GFxUI/HUD		VERY LOW	非常低
+GFxUI/HUD/Diff2	GFxUI/HUD		LOW	低
+GFxUI/HUD/Diff3	GFxUI/HUD		MEDIUM	中
+GFxUI/HUD/Diff4	GFxUI/HUD		HIGH	高
+GFxUI/HUD/Diff5	GFxUI/HUD		EXTREME	极高
+GFxUI/HUD/Difficulty	GFxUI/HUD		SECURITY LEVEL	安保等级
+GFxUI/HUD/Disarmed	GFxUI/HUD		DISARMED	已解除武装
+GFxUI/HUD/East	GFxUI/HUD		E	东
+GFxUI/HUD/Expired	GFxUI/HUD		EXPIRED	已过期
+GFxUI/HUD/FearTakedownAvailable	GFxUI/HUD		FEAR	恐惧
+GFxUI/HUD/FocusObjective	GFxUI/HUD		TARGET DETAIL	目标详情
+GFxUI/HUD/GauntletIllegalBroadcast	GFxUI/HUD		ILLEGAL BROADCAST	非法广播
+GFxUI/HUD/GrapnelBoost2	GFxUI/HUD		GRAPNEL BOOST MK II	抓钩加速 Mk II
+GFxUI/HUD/HealthBatman	GFxUI/HUD		BATMAN	蝙蝠侠
+GFxUI/HUD/HealthBruceWayne	GFxUI/HUD		BRUCE WAYNE	布鲁斯·韦恩
+GFxUI/HUD/HealthCatwoman	GFxUI/HUD		CATWOMAN	猫女
+GFxUI/HUD/HealthNightwing	GFxUI/HUD		NIGHTWING	夜翼
+GFxUI/HUD/HealthRobin	GFxUI/HUD		ROBIN	罗宾
+GFxUI/HUD/HealthTwoface	GFxUI/HUD		TWO-FACE	双面人
+GFxUI/HUD/HeavyDrone	GFxUI/HUD		COBRA TANKS	眼镜蛇坦克
+GFxUI/HUD/HeavyTankLockon	GFxUI/HUD		TARGET LOCK	锁定目标
+GFxUI/HUD/Humvee	GFxUI/HUD		COMMAND APCS	指挥官装甲运兵车
+GFxUI/HUD/InformantFoundOne	GFxUI/HUD		INFORMANT IDENTIFIED	已识别线人
+GFxUI/HUD/InformantNotFound	GFxUI/HUD		SCAN ABORTED	扫描中止
+GFxUI/HUD/InformantScanning	GFxUI/HUD		FACIAL RECOGNITION SCAN	面部识别扫描
+GFxUI/HUD/Intel	GFxUI/HUD		INCOMING INTEL	收到情报
+GFxUI/HUD/IntelInstructions	GFxUI/HUD		Press {pDPadR} to view	按 {pDPadR} 查看
+GFxUI/HUD/IntelInstructionsKey	GFxUI/HUD		Press {kDPadR} to view	按 {kDPadR} 查看
+GFxUI/HUD/LastBroadcastLocation	GFxUI/HUD		LAST BROADCAST LOCATION	最后广播位置
+GFxUI/HUD/Level	GFxUI/HUD		LEVEL	等级
+GFxUI/HUD/LevelUp	GFxUI/HUD		UPGRADE	升级
+GFxUI/HUD/LightDrone	GFxUI/HUD		LIGHT DRONES	轻型无人机
+GFxUI/HUD/Loot	GFxUI/HUD		LOOT	战利品
+GFxUI/HUD/Max	GFxUI/HUD		MAX	最大
+GFxUI/HUD/MaxGaugeBonus	GFxUI/HUD		Max Gauge	满格
+GFxUI/HUD/MissileLaunchDetected	GFxUI/HUD		MISSILE LAUNCH DETECTED	检测到导弹发射
+GFxUI/HUD/MissileWarning	GFxUI/HUD		MISSILE LOCK	导弹锁定
+GFxUI/HUD/NoAccess	GFxUI/HUD		NO ACCESS	无法进入
+GFxUI/HUD/NoBatmobile	GFxUI/HUD		BATMOBILE	蝙蝠车
+GFxUI/HUD/North	GFxUI/HUD		N	北
+GFxUI/HUD/NoSignal	GFxUI/HUD		OUT OF RANGE	超出范围
+GFxUI/HUD/NumBlackfire	GFxUI/HUD		Deacon Blackfire	黑火执事
+GFxUI/HUD/NumBrutes	GFxUI/HUD		Brutes	壮汉
+GFxUI/HUD/NumCamouflage	GFxUI/HUD		Stealth Suit	隐身战衣
+GFxUI/HUD/NumCombatExperts	GFxUI/HUD		Combat Experts	格斗专家
+GFxUI/HUD/NumCroc	GFxUI/HUD		Killer Croc	杀手鳄
+GFxUI/HUD/NumDMD	GFxUI/HUD		Detective Mode Scanner	侦探模式扫描仪
+GFxUI/HUD/NumDollotrons	GFxUI/HUD		Dollotrons	玩偶人
+GFxUI/HUD/NumDrones	GFxUI/HUD		Mini Drones	小型无人机
+GFxUI/HUD/NumEnemiesTitle	GFxUI/HUD		ENEMY TYPES	敌人类型
+GFxUI/HUD/NumEquipmentTitle	GFxUI/HUD		ENEMY EQUIPMENT	敌人装备
+GFxUI/HUD/NumJammers	GFxUI/HUD		Detective Mode Jammer	侦探模式干扰器
+GFxUI/HUD/NumJokerBoxer	GFxUI/HUD		Albert King	阿尔伯特·金
+GFxUI/HUD/NumMedics	GFxUI/HUD		Medics	医疗兵
+GFxUI/HUD/NumMilitia	GFxUI/HUD		Soldiers	士兵
+GFxUI/HUD/NumMines	GFxUI/HUD		Mine Packs	地雷包
+GFxUI/HUD/NumMiniguns	GFxUI/HUD		Minigunners	转管机枪手
+GFxUI/HUD/NumPyg	GFxUI/HUD		Professor Pyg	猪面教授
+GFxUI/HUD/NumRedHood	GFxUI/HUD		Arkham Knight	阿卡姆骑士
+GFxUI/HUD/NumRiddlerMech	GFxUI/HUD		Riddler Mech	谜语人机甲
+GFxUI/HUD/NumRobots	GFxUI/HUD		Riddler Robots	谜语机器人
+GFxUI/HUD/NumSentryGuns	GFxUI/HUD		Sentry Guns	哨戒炮
+GFxUI/HUD/NumSnipers	GFxUI/HUD		Snipers	狙击手
+GFxUI/HUD/NumThugs	GFxUI/HUD		Thugs	混混
+GFxUI/HUD/NumWeapons_Bats	GFxUI/HUD		Bats/Batons	球棒/警棍
+GFxUI/HUD/NumWeapons_GunCrates	GFxUI/HUD		Weapons Crates	武器箱
+GFxUI/HUD/NumWeapons_Guns	GFxUI/HUD		Guns	枪械
+GFxUI/HUD/NumWeapons_Knives	GFxUI/HUD		Knives	刀具
+GFxUI/HUD/NumWeapons_Shields	GFxUI/HUD		Shields	盾牌
+GFxUI/HUD/NumWeapons_StunSticks	GFxUI/HUD		Stun Sticks	电击棒
+GFxUI/HUD/NumWeaponsTitle	GFxUI/HUD		WEAPON TYPES	武器类型
+GFxUI/HUD/PickupScanNew	GFxUI/HUD		Riddler trophy added to Map	谜语人奖杯已添加到地图
+GFxUI/HUD/PickupScanning	GFxUI/HUD		Tagging Riddler trophy	正在标记谜语人奖杯
+GFxUI/HUD/PickupScanOld	GFxUI/HUD		Riddler trophy already tagged	谜语人奖杯已标记过
+GFxUI/HUD/PredAwarenessDisabled	GFxUI/HUD		Predator Awareness Disabled	猎手意识已停用
+GFxUI/HUD/ProxContacts	GFxUI/HUD		HOSTILES:	敌人：
+GFxUI/HUD/Proximity	GFxUI/HUD		EXPLOSIVE GEL\nPROXIMITY DETECTION	爆炸凝胶\n感应探测
+GFxUI/HUD/Pull	GFxUI/HUD		Pull	拉
+GFxUI/HUD/Push	GFxUI/HUD		Push	推
+GFxUI/HUD/RadarOnline	GFxUI/HUD		RADAR ONLINE	雷达已上线
+GFxUI/HUD/RiddlerInformant	GFxUI/HUD		Riddler’s Informant	谜语人的线人
+GFxUI/HUD/Seconds	GFxUI/HUD		s	秒
+GFxUI/HUD/ShockAbsorption	GFxUI/HUD		RESPONSIVE SHOCK ABSORPTION	响应式减震
+GFxUI/HUD/Shoot	GFxUI/HUD		SHOOT	射击
+GFxUI/HUD/SideStoryDiscovered	GFxUI/HUD		MISSION DISCOVERED	发现任务
+GFxUI/HUD/SideStoryDiscoverInstructions	GFxUI/HUD		Press {pDPadR} to view mission	按 {pDPadR} 查看任务
+GFxUI/HUD/SideStoryDiscoverInstructionsKey	GFxUI/HUD		Press {kDPadR} to view mission	按 {kDPadR} 查看任务
+GFxUI/HUD/SignalDirection	GFxUI/HUD		SIGNAL DIRECTION	信号方向
+GFxUI/HUD/South	GFxUI/HUD		S	南
+GFxUI/HUD/SuicideCarGauge	GFxUI/HUD		CONTROL TELEMETRY DECRYPTION	正在解密控制遥测数据
+GFxUI/HUD/SystemOnline	GFxUI/HUD		SYSTEM ONLINE	系统已上线
+GFxUI/HUD/ThreatLevel	GFxUI/HUD		THREAT LEVEL	威胁等级
+GFxUI/HUD/threatlevelclear	GFxUI/HUD		THREATS ELIMINATED	威胁已清除
+GFxUI/HUD/ThreatLevelJammed	GFxUI/HUD		TELEMETRY BLOCKED	遥测数据受阻
+GFxUI/HUD/ThrowCounter	GFxUI/HUD		Throw Counter	投掷反击
+GFxUI/HUD/TiltHeader	GFxUI/HUD		AIRSHIP STABILITY RANGE	飞艇稳定范围
+GFxUI/HUD/WatchTower	GFxUI/HUD		WATCHTOWERS	瞭望塔
+GFxUI/HUD/West	GFxUI/HUD		W	西
+GFxUI/HUD/XP	GFxUI/HUD		XP	经验值
+GFxUI/HUD/XP_CombatSummary	GFxUI/HUD		COMBAT SUMMARY	格斗总结
+GFxUI/HUD/XP_Combo_Bonus	GFxUI/HUD		Max Combo	最高连击
+GFxUI/HUD/XP_FearTakedownBonus	GFxUI/HUD		Fear Multi-Takedown	恐惧多重击倒
+GFxUI/HUD/XP_GadgetVariation_Bonus	GFxUI/HUD		Gadget Variation	装备多样性
+GFxUI/HUD/XP_HealthRemaining	GFxUI/HUD		Health	生命值
+GFxUI/HUD/XP_NeverSeenBonus	GFxUI/HUD		Never Seen	从未被发现
+GFxUI/HUD/XP_NeverShotBonus	GFxUI/HUD		Never Shot	从未中弹
+GFxUI/HUD/XP_NoHitBonus	GFxUI/HUD		No Hit	毫发无伤
+GFxUI/HUD/XP_PerfectFreeflowBonus	GFxUI/HUD		Perfect FreeFlow	完美自由流
+GFxUI/HUD/XP_PredatorSummary	GFxUI/HUD		PREDATOR SUMMARY	猎手总结
+GFxUI/HUD/XP_PredatorTakedownVariation	GFxUI/HUD		Takedown Variation	击倒多样性
+GFxUI/HUD/XP_Variation_Bonus	GFxUI/HUD		Variation	多样性奖励
+GFxUI/InGame/AccessDenied	GFxUI/InGame		ACCESS DENIED	拒绝访问
+GFxUI/InGame/AccessGranted	GFxUI/InGame		Access Granted	允许访问
+GFxUI/InGame/AzraelReconstructing	GFxUI/InGame		RECONSTRUCTING IMPLANTED MEMORY	正在重建植入的记忆
+GFxUI/InGame/AzraelWaveForm	GFxUI/InGame		WAVEFORM RECONSTRUCTION	波形重建
+GFxUI/InGame/BatCom	GFxUI/InGame		Welcome	欢迎
+GFxUI/InGame/BatComMap	GFxUI/InGame		Map Results	地图结果
+GFxUI/InGame/BatComSearch	GFxUI/InGame		Searching	正在搜索
+GFxUI/InGame/BatComUpload	GFxUI/InGame		Uploading Sound File	正在上传声音文件
+GFxUI/InGame/CatAccessDenied	GFxUI/InGame		Access Denied	拒绝访问
+GFxUI/InGame/CatAccessGranted	GFxUI/InGame		Access Granted	允许访问
+GFxUI/InGame/CatAccounts	GFxUI/InGame		Accounts	账户
+GFxUI/InGame/CatActivate	GFxUI/InGame		Activated	已启动
+GFxUI/InGame/CatCover	GFxUI/InGame		Cover-up Protocol	掩盖协议
+GFxUI/InGame/CatKyle	GFxUI/InGame		Selina Kyle	瑟琳娜·凯尔
+GFxUI/InGame/CatNigma	GFxUI/InGame		Edward Nigma	爱德华·尼格玛
+GFxUI/InGame/CatPlans	GFxUI/InGame		Plans	计划
+GFxUI/InGame/CatPloys	GFxUI/InGame		Ploys	诡计
+GFxUI/InGame/CatSchemes	GFxUI/InGame		Schemes	阴谋
+GFxUI/InGame/CatSecurity	GFxUI/InGame		Security	安保
+GFxUI/InGame/CatSelf	GFxUI/InGame		Self-destruct Sequence	自毁程序
+GFxUI/InGame/CatStratgem	GFxUI/InGame		Stratagems	计谋
+GFxUI/InGame/Complete	GFxUI/InGame		Complete	完成
+GFxUI/InGame/GCPDgordonAudio	GFxUI/InGame		Gordon	戈登
+GFxUI/InGame/GCPDheader	GFxUI/InGame		Broadcast	广播
+GFxUI/InGame/GCPDswatAudio	GFxUI/InGame		SWAT	特警
+GFxUI/InGame/LoadingRemote	GFxUI/InGame		Loading Remote Vehicle Control	正在载入载具远程控制
+GFxUI/InGame/Scanning	GFxUI/InGame		Scanning…	正在扫描……
+GFxUI/InGame/SearchingBatmobile	GFxUI/InGame		Searching…	正在搜索……
+GFxUI/InGame/StaggAccessGranted	GFxUI/InGame		Access Granted	允许访问
+GFxUI/InGame/StaggCCTV	GFxUI/InGame		CCTV System	监控系统
+GFxUI/InGame/StaggWeaponSecuritySystem	GFxUI/InGame		Weapon Security System	武器安保系统
+GFxUI/InGame/WayneTowerAwaiting	GFxUI/InGame		Awaiting Login	等待登录
+GFxUI/InGame/WayneTowerScanning	GFxUI/InGame		Scanning Retina	正在扫描视网膜
+GFxUI/MadHatterBomb/PromptHack	GFxUI/MadHatterBomb		Target Emitters	瞄准发射器
+GFxUI/MadHatterMinigame/ButtonPromptBothBeams	GFxUI/MadHatterMinigame		Target Emitters	瞄准发射器
+GFxUI/Minigame/MBAnalyzeLangstrom	GFxUI/Minigame		Analyzing Sample:\nKirk Langstrom	正在分析样本：\n柯克·朗斯托姆
+GFxUI/Minigame/MBAnalyzeManBat	GFxUI/Minigame		Analyzing Sample:\n’Man-Bat’	正在分析样本：\n“人蝠”
+GFxUI/Minigame/MBAnalyzeVampireBat	GFxUI/Minigame		Analyzing Sample:\nVampire Bat	正在分析样本：\n吸血蝠
+GFxUI/Minigame/MBChangeSample	GFxUI/Minigame		Changing Sample…	正在更换样本……
+GFxUI/Minigame/MBContinue	GFxUI/Minigame		Continue	继续
+GFxUI/Minigame/MBControls	GFxUI/Minigame		Rotate Resequencer Drums	旋转重测序仪滚筒
+GFxUI/Minigame/MBDetailLangstrom	GFxUI/Minigame		Nucleotide Degradation Detected\n\nDisrupted codon sequences correlate with progressive nonsyndromic deafness symptoms.	检测到核苷酸降解\n\n密码子序列遭到破坏，与渐进性非综合征型耳聋的症状相关。
+GFxUI/Minigame/MBDetailManBat	GFxUI/Minigame		Highly Unstable Mutation\n\nForeign genetic material exhibiting aggressive and malignant replication. Triggering extreme physiological and psychological changes in subject.	高度不稳定突变\n\n外源遗传物质呈现侵略性恶性复制。引发受试者极端的生理和心理变化。
+GFxUI/Minigame/MBDetailVampireBat	GFxUI/Minigame		Compatible Dominant Sequences\n\n97% probability that these codon sequences can be spliced into host DNA to repair and enhance auditory system.	兼容的显性序列\n\n这些密码子序列有97%的概率可以拼接到宿主DNA中，修复并增强听觉系统。
+GFxUI/Minigame/MBMinigameComplete	GFxUI/Minigame		Resequencing Complete\nTranscriptase Synthesized	重测序完成\n转录酶已合成
+GFxUI/Minigame/MBStartSpooling	GFxUI/Minigame		Resequencer\nCommence Spooling	重测序仪\n开始卷动
+GFxUI/ModularHud/CloudburstTankScan	GFxUI/ModularHud		CLOUDBURST OVERCHARGE	云爆过度充能
+GFxUI/PasswordCracker/BombDiffuse	GFxUI/PasswordCracker		HACKING EXPLOSIVE DEVICE	正在入侵爆炸装置
+GFxUI/PasswordCracker/CommsConnect	GFxUI/PasswordCracker		CONNECTING…	正在连接……
+GFxUI/PasswordCracker/CommsDisrupted	GFxUI/PasswordCracker		Communication with Batcomputer jammed	与蝙蝠电脑的通讯受到干扰
+GFxUI/PasswordCracker/CommsInit	GFxUI/PasswordCracker		INITIALIZING…	正在初始化……
+GFxUI/PasswordCracker/CompromiseSourceData	GFxUI/PasswordCracker		Compromise Source Data?	破坏源数据？
+GFxUI/PasswordCracker/DataUnlocked	GFxUI/PasswordCracker		DATA INTERFACE UNLOCKED	数据接口已解锁
+GFxUI/PasswordCracker/DONT_GothamMunicipalNetwork	GFxUI/PasswordCracker		Gotham Municipal Network	哥谭市政网络
+GFxUI/PasswordCracker/DONT_MobileElectronicDevice	GFxUI/PasswordCracker		Mobile Electronic Device	移动电子设备
+GFxUI/PasswordCracker/DONT_RiddlerMatrix	GFxUI/PasswordCracker		Riddler Matrix	谜语人矩阵
+GFxUI/PasswordCracker/DOTT_AccessBridge	GFxUI/PasswordCracker		Access Bridge	通行桥
+GFxUI/PasswordCracker/DOTT_AccessDoor	GFxUI/PasswordCracker		Access Door	通行门
+GFxUI/PasswordCracker/DOTT_ControlBox	GFxUI/PasswordCracker		Security Console	安保控制台
+GFxUI/PasswordCracker/DOTT_DisplayCabinet	GFxUI/PasswordCracker		Display Cabinet	展示柜
+GFxUI/PasswordCracker/DOTT_ElectrifiedFenceActivate	GFxUI/PasswordCracker		Electrified Fence Activation	启动电网
+GFxUI/PasswordCracker/DOTT_ElectrifiedFenceDeactivate	GFxUI/PasswordCracker		Electrified Fence Control	电网控制器
+GFxUI/PasswordCracker/DOTT_ElevatorControlCall	GFxUI/PasswordCracker		Elevator Control	电梯控制器
+GFxUI/PasswordCracker/DOTT_ElevatorControlLower	GFxUI/PasswordCracker		Elevator Control - Lower	电梯控制器 - 下降
+GFxUI/PasswordCracker/DOTT_ElevatorControlRaise	GFxUI/PasswordCracker		Elevator Control - Raise	电梯控制器 - 上升
+GFxUI/PasswordCracker/DOTT_MaintenanceAccess	GFxUI/PasswordCracker		Maintenance Access	检修入口
+GFxUI/PasswordCracker/DOTT_RiddlerBarrier	GFxUI/PasswordCracker		Electrified Barrier	通电屏障
+GFxUI/PasswordCracker/DOTT_RiddlerElectricFloor	GFxUI/PasswordCracker		Electrified Floor	通电地板
+GFxUI/PasswordCracker/DOTT_SecurityDoor	GFxUI/PasswordCracker		Security Door	安全门
+GFxUI/PasswordCracker/DOTT_TowerMaintenanceHatch	GFxUI/PasswordCracker		Tower Maintenance Hatch	塔楼检修舱口
+GFxUI/PasswordCracker/DOTT_TunnelAccess	GFxUI/PasswordCracker		Tunnel Access	隧道入口
+GFxUI/PasswordCracker/DownloadComplete	GFxUI/PasswordCracker		DOWNLOAD COMPLETE	下载完成
+GFxUI/PasswordCracker/DownloadDataConnection	GFxUI/PasswordCracker		DOWNLOAD CONTROL CODES	下载控制代码
+GFxUI/PasswordCracker/Exchanged	GFxUI/PasswordCracker		EXCHANGED	已交换
+GFxUI/PasswordCracker/ExchangingKey	GFxUI/PasswordCracker		EXCHANGING KEY…	正在交换密钥……
+GFxUI/PasswordCracker/Instructions	GFxUI/PasswordCracker		Rotate analogue sticks slowly to find the point at which the letters stop tumbling to crack the code.	慢慢旋转摇杆，找到文字停止翻滚的位置，即可破解密码。
+GFxUI/PasswordCracker/InstructionsKeyboard	GFxUI/PasswordCracker		Rotate slowly to find the point at which the letters stop tumbling to crack the code.	慢慢旋转，找到文字停止翻滚的位置，即可破解密码。
+GFxUI/PasswordCracker/InstructionsXbox	GFxUI/PasswordCracker		Rotate left and right sticks slowly to find the point at which the letters stop tumbling to crack the code.	慢慢旋转左右摇杆，找到文字停止翻滚的位置，即可破解密码。
+GFxUI/PasswordCracker/InterfaceOutofRange	GFxUI/PasswordCracker		INTERFACE OUT OF RANGE	接口超出范围
+GFxUI/PasswordCracker/OverloadControl	GFxUI/PasswordCracker		Overload control mechanism?	使控制装置过载？
+GFxUI/PasswordCracker/PasswordAccepted	GFxUI/PasswordCracker		PASSWORD ACCEPTED	密码正确
+GFxUI/PasswordCracker/PasswordRejected	GFxUI/PasswordCracker		PASSWORD REJECTED	密码错误
+GFxUI/PasswordCracker/PromptFinish	GFxUI/PasswordCracker		Hack Terminal	入侵终端
+GFxUI/PasswordCracker/PromptHack	GFxUI/PasswordCracker		Tune Passkeys	调谐密钥
+GFxUI/PasswordCracker/RandomCharacters	GFxUI/PasswordCracker		BEIDOTUQPWLMSJXKYN	雷火风水山泽天地日月星辰金木土石云电
+GFxUI/PasswordCracker/RiddlerElectrifiedFloor	GFxUI/PasswordCracker		Electrified Floor Panels	通电地板
+GFxUI/PasswordCracker/ScanningDataConnection	GFxUI/PasswordCracker		SCANNING FOR DATA CONNECTION	正在扫描数据连接
+GFxUI/PasswordCracker/SecurityLevel	GFxUI/PasswordCracker		SECURITY LEVEL	安保等级
+GFxUI/PasswordCracker/Success	GFxUI/PasswordCracker		EXPLOSIVE DEFUSED	炸药已拆除
+GFxUI/PasswordCracker/SuccessBottomBanner	GFxUI/PasswordCracker		ACCESS GRANTED	允许访问
+GFxUI/PasswordCracker/SuccessTopBanner	GFxUI/PasswordCracker		DECRYPTION COMPLETE	解密完成
+GFxUI/PasswordCracker/SyncComplete	GFxUI/PasswordCracker		SYNCHRONIZING COMPLETE	同步完成
+GFxUI/PasswordCracker/TargetKilled	GFxUI/PasswordCracker		Target Eliminated	目标已消灭
+GFxUI/PasswordCracker/TargetNew	GFxUI/PasswordCracker		New Target	新目标
+GFxUI/PasswordCracker/TargetNext	GFxUI/PasswordCracker		NEXT TARGET	下一个目标
+GFxUI/PasswordCracker/TitleHacking	GFxUI/PasswordCracker		HACKING:	正在入侵：
+GFxUI/PasswordCracker/TitleTarget	GFxUI/PasswordCracker		TARGET:	目标：
+GFxUI/Passwords/DLC_Freeze_Boat	GFxUI/Passwords		CRYOGENICS	CRYOGENICS
+GFxUI/Passwords/FilmA1_Fan	GFxUI/Passwords		IMPELLER	IMPELLER
+GFxUI/Passwords/HideoutA2_Circuit	GFxUI/Passwords		SEMICONDUCTORS	SEMICONDUCTORS
+GFxUI/Passwords/HideoutA2_Circuit2	GFxUI/Passwords		CONDUCTIVITY	CONDUCTIVITY
+GFxUI/Passwords/HideoutA2_Raft	GFxUI/Passwords		UNDERNEATH	UNDERNEATH
+GFxUI/Passwords/HideoutA3_Robot	GFxUI/Passwords		ROBOTICS	ROBOTICS
+GFxUI/Passwords/Orphan15_SecretRoom_Fake1	GFxUI/Passwords		MISTERFAIL	MISTERFAIL
+GFxUI/Passwords/Orphan15_SecretRoom_Fake2	GFxUI/Passwords		DARKDOFUSS	DARKDOFUSS
+GFxUI/Passwords/Orphan15_SecretRoom_Real	GFxUI/Passwords		MASTERPLAN	MASTERPLAN
+GFxUI/Passwords/StaggA1_Monkey1	GFxUI/Passwords		SIMIAN	SIMIAN
+GFxUI/Passwords/StaggA1_Monkey2	GFxUI/Passwords		BAMBOO	BAMBOO
+GFxUI/Passwords/StaggA2_Monkey1	GFxUI/Passwords		PRIMATES	PRIMATES
+GFxUI/Passwords/StaggA2_Monkey2	GFxUI/Passwords		CHIMPANZEE	CHIMPANZEE
+GFxUI/Passwords/StaggB1_Airlock_Real	GFxUI/Passwords		NUCLEICACIDS	NUCLEICACIDS
+GFxUI/Passwords/StaggB1_CageDoor_Real	GFxUI/Passwords		LIPIDS	LIPIDS
+GFxUI/Passwords/StaggB1_FirstDoor_Real	GFxUI/Passwords		ELEMENTS	ELEMENTS
+GFxUI/Passwords/StaggB1_Lift_Real	GFxUI/Passwords		CARBOHYDRATE	CARBOHYDRATE
+GFxUI/Passwords/StaggC1_BallRoll	GFxUI/Passwords		GRADIENT	GRADIENT
+GFxUI/Passwords/StaggC1_Cage_Door	GFxUI/Passwords		FRICTION	FRICTION
+GFxUI/Passwords/StaggC1_Door_Real	GFxUI/Passwords		PROTEINS	PROTEINS
+GFxUI/Passwords/StaggC1_RoofHatch_Real	GFxUI/Passwords		BIOCHEMISTRY	BIOCHEMISTRY
+GFxUI/PhotoScan/BatmanUnderAttack	GFxUI/PhotoScan		Cannot Scan During Combat	战斗中无法扫描
+GFxUI/PhotoScan/HeavyTankNotWellFramed	GFxUI/PhotoScan		Subject Not Centered	目标未居中
+GFxUI/PhotoScan/HeavyTankObscured	GFxUI/PhotoScan		Subject Obscured	目标被遮挡
+GFxUI/PhotoScan/HeavyTankOffscreen	GFxUI/PhotoScan		Subject Out of View	目标不在画面内
+GFxUI/PhotoScan/HeavyTankScan	GFxUI/PhotoScan		Heavy Tank Analysis	重型坦克分析
+GFxUI/PhotoScan/HeavyTankTooSmall	GFxUI/PhotoScan		Subject Too Small	目标太小
+GFxUI/Robbery/EnemiesDefeated	GFxUI/Robbery		Hostiles Defeated	击败敌人
+GFxUI/Scanner/A	GFxUI/Scanner		A	A
+GFxUI/Scanner/AB	GFxUI/Scanner		AB	AB
+GFxUI/Scanner/Aborted	GFxUI/Scanner		ABORTED	已中止
+GFxUI/Scanner/BloodTypeDetected	GFxUI/Scanner		BLOOD TYPE DETECTED	检测到血型
+GFxUI/Scanner/Bone	GFxUI/Scanner		BONE	骨骼
+GFxUI/Scanner/ChemicalAnalysis	GFxUI/Scanner		CHEMICAL ANALYSIS	化学分析
+GFxUI/Scanner/Completed	GFxUI/Scanner		COMPLETED	已完成
+GFxUI/Scanner/CompletedNothing	GFxUI/Scanner		NO EVIDENCE	没有证据
+GFxUI/Scanner/CompletedRescan	GFxUI/Scanner		ALREADY SCANNED	已扫描过
+GFxUI/Scanner/CrashBullet	GFxUI/Scanner		Bullet Impact Point	弹着点
+GFxUI/Scanner/CrashCar	GFxUI/Scanner		Militia vehicle	民兵车辆
+GFxUI/Scanner/CrashDebris	GFxUI/Scanner		Broken pallet	破损的托盘
+GFxUI/Scanner/CrashDoor	GFxUI/Scanner		Militia vehicle door	民兵车辆车门
+GFxUI/Scanner/CrashDriver	GFxUI/Scanner		Militia vehicle driver	民兵车辆驾驶员
+GFxUI/Scanner/CrashSimCard	GFxUI/Scanner		Arkham Knight’s encryption protocols	阿卡姆骑士的加密协议
+GFxUI/Scanner/Detected	GFxUI/Scanner		DETECTED	已检测到
+GFxUI/Scanner/DownloadingData	GFxUI/Scanner		DOWNLOADING RECORDS	正在下载记录
+GFxUI/Scanner/Evidence	GFxUI/Scanner		EVIDENCE	证据
+GFxUI/Scanner/EvidenceDetail_FingerPrintBruceWayne	GFxUI/Scanner		Bruce Wayne	布鲁斯·韦恩
+GFxUI/Scanner/EvidenceDetail_FingerPrintUnknown	GFxUI/Scanner		UNKNOWN FINGERPRINT	未知指纹
+GFxUI/Scanner/EvidenceDetail_FootPrintHush	GFxUI/Scanner		FOOT PRINT 7’23’’	脚印 7'23''
+GFxUI/Scanner/EvidenceDetail_HushSurgery	GFxUI/Scanner		HIGH PRECISION SURGERY	高精度手术
+GFxUI/Scanner/EvidenceDetail_PlasticCoating	GFxUI/Scanner		Electric substation cable	变电站电缆
+GFxUI/Scanner/EvidenceDetail_Rust	GFxUI/Scanner		IRON (III) OXIDE	氧化铁
+GFxUI/Scanner/EvidenceDetail_VictimBlood	GFxUI/Scanner		Victim’s blood	受害者的血
+GFxUI/Scanner/EvidenceType_BloodSample	GFxUI/Scanner		Blood sample	血液样本
+GFxUI/Scanner/EvidenceType_BulletImpact	GFxUI/Scanner		Bullet impact	弹着点
+GFxUI/Scanner/EvidenceType_ChemicalSample	GFxUI/Scanner		CHEMICAL SAMPLE	化学样本
+GFxUI/Scanner/EvidenceType_DeadBody	GFxUI/Scanner		CADAVER	尸体
+GFxUI/Scanner/EvidenceType_FingerPrint	GFxUI/Scanner		FINGER PRINT	指纹
+GFxUI/Scanner/EvidenceType_FootPrint	GFxUI/Scanner		FOOT PRINT	脚印
+GFxUI/Scanner/EvidenceType_Incision	GFxUI/Scanner		INCISION	切口
+GFxUI/Scanner/EvidenceType_PlasticCoating	GFxUI/Scanner		Cable plastic coating	电缆塑料外皮
+GFxUI/Scanner/EvidenceType_RadioTransmitter	GFxUI/Scanner		Radio Transmitter	无线电发射器
+GFxUI/Scanner/EvidenceType_ShellCasing	GFxUI/Scanner		Shell Casing	弹壳
+GFxUI/Scanner/Finished	GFxUI/Scanner		DOWNLOAD COMPLETE	下载完成
+GFxUI/Scanner/Generic_Identified	GFxUI/Scanner		EVIDENCE IDENTIFIED	证据已识别
+GFxUI/Scanner/Generic_Match	GFxUI/Scanner		MATCH FOUND	找到匹配
+GFxUI/Scanner/Generic_Processing	GFxUI/Scanner		PROCESSING EVIDENCE	正在处理证据
+GFxUI/Scanner/Generic_Searching	GFxUI/Scanner		SEARCHING DATABASE	正在搜索数据库
+GFxUI/Scanner/Generic_Unidentified	GFxUI/Scanner		NO MATCH	无匹配
+GFxUI/Scanner/IDConfirmed	GFxUI/Scanner		IDENTITY CONFIRMED	身份已确认
+GFxUI/Scanner/Initializing	GFxUI/Scanner		INITIALIZING SCAN	正在初始化扫描
+GFxUI/Scanner/JokerBoxer	GFxUI/Scanner		VIRUS SCAN	病毒扫描
+GFxUI/Scanner/JokerCharisma	GFxUI/Scanner		COLOGNE PARTICLE SCAN	古龙水微粒扫描
+GFxUI/Scanner/JokerLady	GFxUI/Scanner		FOOTPRINT SCAN	脚印扫描
+GFxUI/Scanner/LevelTitle	GFxUI/Scanner		SCAN LEVEL	扫描层级
+GFxUI/Scanner/Metalpins	GFxUI/Scanner		Metal Pins	金属钉
+GFxUI/Scanner/MissingPersonsDatabase	GFxUI/Scanner		MISSING PERSONS DATABASE	失踪人口数据库
+GFxUI/Scanner/MissingPersonsMatchPrefix	GFxUI/Scanner		Matches:	匹配：
+GFxUI/Scanner/Mode_Blood	GFxUI/Scanner		DNA TRACE ID	DNA痕迹识别
+GFxUI/Scanner/Mode_Cold	GFxUI/Scanner		TEMPERATURE TRACKING	温度追踪
+GFxUI/Scanner/Mode_Distortion	GFxUI/Scanner		DETECTIVE MODE JAMMED	侦探模式受到干扰
+GFxUI/Scanner/Mode_EmField	GFxUI/Scanner		ELECTROMAGNETIC FIELD	电磁场
+GFxUI/Scanner/Mode_FingerPrint	GFxUI/Scanner		FINGERPRINT TRACKING	指纹追踪
+GFxUI/Scanner/Mode_FootPrint	GFxUI/Scanner		FOOTPRINT TRACKING	脚印追踪
+GFxUI/Scanner/Mode_Investigate	GFxUI/Scanner		DETECTIVE MODE	侦探模式
+GFxUI/Scanner/Mode_Scanner	GFxUI/Scanner		EVIDENCE SCANNER	证据扫描仪
+GFxUI/Scanner/Mode_Vapour	GFxUI/Scanner		VAPOR TRACKING	蒸气追踪
+GFxUI/Scanner/Muscle	GFxUI/Scanner		MUSCLE	肌肉
+GFxUI/Scanner/NinjaBlood01	GFxUI/Scanner		SCANNED ASSASSIN BLOOD	已扫描刺客血液
+GFxUI/Scanner/NPCCount	GFxUI/Scanner		%d HOSTILES DETECTED\r > %d ARMED\r > %d UNARMED	检测到%d名敌人\r > %d名持械\r > %d名徒手
+GFxUI/Scanner/O	GFxUI/Scanner		-O	-O
+GFxUI/Scanner/Playback	GFxUI/Scanner		PLAYBACK	回放
+GFxUI/Scanner/PygArthritis	GFxUI/Scanner		ARTHRITIS	关节炎
+GFxUI/Scanner/PygBirthmark	GFxUI/Scanner		DISTINCTIVE BIRTHMARK	独特的胎记
+GFxUI/Scanner/PygBullet	GFxUI/Scanner		RIFLE BULLET	步枪子弹
+GFxUI/Scanner/PygEar	GFxUI/Scanner		EAR DEFORMITY	耳部畸形
+GFxUI/Scanner/PygFingers	GFxUI/Scanner		EXTRA FINGER	多指
+GFxUI/Scanner/PygFrost	GFxUI/Scanner		PROSTHETIC PHALANX	义肢趾骨
+GFxUI/Scanner/PygGlasseye	GFxUI/Scanner		GLASS EYE	义眼
+GFxUI/Scanner/PygHip	GFxUI/Scanner		HIP REPLACEMENT	髋关节置换
+GFxUI/Scanner/PygKidney	GFxUI/Scanner		REMOVED KIDNEY	肾脏已摘除
+GFxUI/Scanner/PygMetalpins	GFxUI/Scanner		METAL PINS	金属钉
+GFxUI/Scanner/PygMetalPlate	GFxUI/Scanner		METAL PLATE	金属板
+GFxUI/Scanner/PygPacemaker	GFxUI/Scanner		PACEMAKER	心脏起搏器
+GFxUI/Scanner/PygRing	GFxUI/Scanner		WEDDING RING	结婚戒指
+GFxUI/Scanner/PygScars	GFxUI/Scanner		PRISON SCARS	监狱疤痕
+GFxUI/Scanner/PygShark	GFxUI/Scanner		SHARK BITE WOUND	鲨鱼咬伤
+GFxUI/Scanner/PygSkinburn	GFxUI/Scanner		CHEMICAL BURN	化学烧伤
+GFxUI/Scanner/PygTattoo	GFxUI/Scanner		REMOVED TATTOO	已去除的纹身
+GFxUI/Scanner/PygVoice	GFxUI/Scanner		VOICE BOX	人工发声器
+GFxUI/Scanner/Reconstructing	GFxUI/Scanner		RECONSTRUCTING	正在重建
+GFxUI/Scanner/Rescanning	GFxUI/Scanner		ALREADY SCANNED	已扫描过
+GFxUI/Scanner/Scanning	GFxUI/Scanner		SCANNING	正在扫描
+GFxUI/Scanner/ScanningNothing	GFxUI/Scanner		SCANNING	正在扫描
+GFxUI/Scanner/Skin	GFxUI/Scanner		SKIN	皮肤
+GFxUI/Scanner/Stagg	GFxUI/Scanner		STAGG’S HAND PRINT	斯塔格的掌印
+GFxUI/Scanner/Type	GFxUI/Scanner		TYPE:	类型：
+GFxUI/Scanner/Unknown	GFxUI/Scanner		UNKNOWN	未知
+GFxUI/Tracking/AirwavesSaturated1	GFxUI/Tracking		AIRWAVES	电波
+GFxUI/Tracking/AirwavesSaturated2	GFxUI/Tracking		SATURATED	已饱和
+GFxUI/Tracking/BroadcastIntercept	GFxUI/Tracking		BROADCAST INTERCEPTED	已截获广播
+GFxUI/Tracking/CannotLocalise	GFxUI/Tracking		CANNOT LOCALIZE	无法定位
+GFxUI/Tracking/CloudburstOvercharge	GFxUI/Tracking		CORE TEMPERATURE CRITICAL	核心温度告急
+GFxUI/Tracking/CloudburstTankScan	GFxUI/Tracking		COOLANT LINE ANALYSIS	冷却管分析
+GFxUI/Tracking/GunshipStabilisationFailure	GFxUI/Tracking		STABILIZATION FAILURE	稳定失效
+GFxUI/Tracking/LocalSurveillance	GFxUI/Tracking		LOCAL SURVEILLANCE	本地监听
+GFxUI/Tracking/Max	GFxUI/Tracking		MAX	最大
+GFxUI/Tracking/Min	GFxUI/Tracking		MIN	最小
+GFxUI/Tracking/NoSignal	GFxUI/Tracking		NO SIGNAL	无信号
+GFxUI/Tracking/OneShotDroneScan	GFxUI/Tracking		DRONE TANK ANALYSIS	无人坦克分析
+GFxUI/Tracking/Range	GFxUI/Tracking		RANGE	范围
+GFxUI/Tracking/SimonStagg	GFxUI/Tracking		SIMON STAGG	西蒙·斯塔格
+GFxUI/Tracking/SurveillanceAlert	GFxUI/Tracking		SURVEILLANCE ALERT	监视警报
+GFxUI/Tracking/TrailComplete	GFxUI/Tracking		COMPLETED	已完成
+GFxUI/Tracking/TrailTitle	GFxUI/Tracking		FORENSIC TRACKING	取证追踪
+GFxUI/Tracking/TripleTrailBoxer	GFxUI/Tracking		ALBERT KING	阿尔伯特·金
+GFxUI/Tracking/TripleTrailCharisma	GFxUI/Tracking		JONATHAN BROWNE	乔纳森·布朗
+GFxUI/Tracking/TripleTrailLady	GFxUI/Tracking		CHRISTINA BELL	克里斯蒂娜·贝尔
+GFxUI/Tracking/VehicleHealth	GFxUI/Tracking		ARMOR INTEGRITY	装甲完整度
+GFxUI/Tracking/VehicleHealthAPC	GFxUI/Tracking		APC STRUCTURAL INTEGRITY	装甲运兵车结构完整度
+GFxUI/Tracking/VehicleHealthBankChase	GFxUI/Tracking		VAN STRUCTURAL INTEGRITY	货车结构完整度
+GFxUI/Tracking/VehicleHealthGunship	GFxUI/Tracking		REMOTE GUNSHIP ARMOR	遥控武装直升机装甲
+GFxUI/Tracking/VehicleLockon	GFxUI/Tracking		SIGNAL LOCK	信号已锁定
+GFxUI/Tracking/VehicleLockonStationary	GFxUI/Tracking		VEHICLE AT REST	车辆静止
+GFxUI/Tracking/VehicleNoLockon	GFxUI/Tracking		SIGNAL DECAYING	信号减弱
+GFxUI/Tracking/VehicleNoLockonUrgent	GFxUI/Tracking		RE-ESTABLISH VISUAL CONTACT	重新建立目视接触
+GFxUI/VideoOverlay/Connecting	GFxUI/VideoOverlay		CONNECTING	正在连接
+GFxUI/VideoOverlay/ConnectionFail	GFxUI/VideoOverlay		CONNECTION FAIL	连接失败
+GFxUI/VideoOverlay/ConnectionLost	GFxUI/VideoOverlay		CONNECTION LOST	连接中断
+GFxUI/VideoOverlay/HeaderUnknownBroadcast	GFxUI/VideoOverlay		WARNING: Unknown Broadcast	警告：未知广播
+GFxUI/VideoOverlay/IDUnkown	GFxUI/VideoOverlay		IDENTITY UNKNOWN	身份未知
+GFxUI/VideoOverlay/UpgradeConfirm1	GFxUI/VideoOverlay		Confirm CPU Virus Upgrade	确认CPU病毒升级
+GFxUI/VideoOverlay/UpgradeConfirm2	GFxUI/VideoOverlay		Confirm EMP Upgrade	确认电磁脉冲升级
+GFxUI/VideoOverlay/UpgradeConfirm3	GFxUI/VideoOverlay		Confirm Weapon Generator Mk III Upgrade	确认武器能量发生器 Mk III 升级
+GFxUI/VideoOverlay/UpgradeConfirm4	GFxUI/VideoOverlay		Confirm Weapon Generator Mk IV Upgrade	确认武器能量发生器 Mk IV 升级
+GFxUI/VideoOverlay/UpgradeHighlight1	GFxUI/VideoOverlay		CPU Virus	CPU病毒
+GFxUI/VideoOverlay/UpgradeHighlight2	GFxUI/VideoOverlay		EMP	电磁脉冲
+GFxUI/VideoOverlay/UpgradeHighlight3	GFxUI/VideoOverlay		Weapon Generator Mk III	武器能量发生器 Mk III
+GFxUI/VideoOverlay/UpgradeHighlight4	GFxUI/VideoOverlay		Weapon Generator Mk IV	武器能量发生器 Mk IV
+GFxUI/VideoOverlay/UpgradeInitialScreen	GFxUI/VideoOverlay		Select Batmobile Upgrade	选择蝙蝠车升级
+GFxUI/VidSurv/Analyse	GFxUI/VidSurv		Zoom	缩放
+GFxUI/VidSurv/AnalyseCell	GFxUI/VidSurv		Scan for Evidence	扫描证据
+GFxUI/VidSurv/Back	GFxUI/VidSurv		Back	返回
+GFxUI/VidSurv/Exit	GFxUI/VidSurv		Exit	退出
+GFxUI/VidSurv/Keypad	GFxUI/VidSurv		Keypad Access	键盘门禁
+GFxUI/VidSurv/Loc_CH03_Evidence_0	GFxUI/VidSurv		Clock Tower - Video Surveillance	钟楼 - 监控录像
+GFxUI/VidSurv/Loc_CH03_Evidence_1	GFxUI/VidSurv		Clock Tower - Street A	钟楼 - 街道A
+GFxUI/VidSurv/Loc_CH03_Evidence_2	GFxUI/VidSurv		Clock Tower - Street B	钟楼 - 街道B
+GFxUI/VidSurv/Loc_CH03_Evidence_3	GFxUI/VidSurv		Clock Tower - Street C	钟楼 - 街道C
+GFxUI/VidSurv/Loc_CH03_Evidence_4	GFxUI/VidSurv		Clock Tower - Street D	钟楼 - 街道D
+GFxUI/VidSurv/Move	GFxUI/VidSurv		Move	移动
+GFxUI/VidSurv/Scan	GFxUI/VidSurv		Rotate to View Footage	旋转以查看录像
+GFxUI/VidSurv/ScanCell	GFxUI/VidSurv		Scan	扫描
+GFxUI/VidSurv/ScanPC	GFxUI/VidSurv		Rewind or Fast-Forward Footage	倒退或快进录像
+GFxUI/VidSurv/SelectCamera	GFxUI/VidSurv		Select Camera	选择镜头
+GFxUI/VidSurv/SelectCell	GFxUI/VidSurv		Select Cell	选择牢房
+GFxUI/VidSurv/Shutdown	GFxUI/VidSurv		Shutdown	关闭
+GFxUI/VoiceSynthMiniGame/ButtonPromptChangeWaveLength	GFxUI/VoiceSynthMiniGame		Modify Sample Pitch	调整样本音高
+GFxUI/VoiceSynthMiniGame/ButtonPromptModulation	GFxUI/VoiceSynthMiniGame		Change Wave Modulation	改变声波调制
+GFxUI/VoiceSynthMiniGame/CheckSolution	GFxUI/VoiceSynthMiniGame		Verify Voice Print Accuracy	验证声纹准确度
+GFxUI/VoiceSynthMiniGame/Complete	GFxUI/VoiceSynthMiniGame		VOICE CALIBRATION COMPLETE	语音校准完成
+GFxUI/VoiceSynthMiniGame/LoadingVoice	GFxUI/VoiceSynthMiniGame		LOADING VOICE SAMPLE	正在载入语音样本
+GFxUI/VoiceSynthMiniGame/Processing	GFxUI/VoiceSynthMiniGame		PROCESSING	正在处理
+GFxUI/VoiceSynthMiniGame/Verifying	GFxUI/VoiceSynthMiniGame		VERIFYING	正在验证

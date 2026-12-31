@@ -1,0 +1,74 @@
+id	scene	speaker	en	zh
+N1_MAX_PowerPlant_MissionReminder_BATMN_010	发电厂/N1_MAX_PowerPlant_MissionReminder	蝙蝠侠	Time to head back to Booking. The Explosive Gel will open the door to Falcone.	该回登记处了。爆炸凝胶能打开通往法尔科内的门。
+N1_MAX_PowerPlant_BoltonTauntPA_BOLTN_010	发电厂/N1_MAX_PowerPlant_BoltonTauntPA	莱尔·博尔顿	A special guest has arrived.	有位贵客到了。
+N1_MAX_PowerPlant_BoltonTauntPA_BOLTN_020	发电厂/N1_MAX_PowerPlant_BoltonTauntPA	莱尔·博尔顿	Keep on your toes, TYGER. We now know that the Bat kills.	都打起精神，TYGER。我们现在知道，蝙蝠会杀人。
+N1_MAX_PowerPlant_BoltonTauntPA_BOLTN_030	发电厂/N1_MAX_PowerPlant_BoltonTauntPA	莱尔·博尔顿	And Batman, sorry about the security.	还有，蝙蝠侠，戒备森严了点，请见谅。
+N1_MAX_PowerPlant_BoltonTauntPA_BOLTN_040	发电厂/N1_MAX_PowerPlant_BoltonTauntPA	莱尔·博尔顿	No disrespect intended.	我们没有不敬的意思。
+N1_MAX_PowerPlant_BoltonTauntPA_BOLTN_050	发电厂/N1_MAX_PowerPlant_BoltonTauntPA	莱尔·博尔顿	More guns to Booking.	再派些枪手去登记处。
+N1_MAX_PowerPlant_WayneTechCrateA_SIJHN_010	发电厂/N1_MAX_PowerPlant_WayneTechCrateA	狱警西	AA Guns and Batman? And I thought this would be a slow night.	又是防空炮，又是蝙蝠侠？我还以为今晚会很闲呢。
+N1_MAX_PowerPlant_WayneTechCrateA_WARIG_020	发电厂/N1_MAX_PowerPlant_WayneTechCrateA	狱警韦林	Can it! No one comes to the Power Station. Is that box secure?	闭嘴！没人会来发电站。那个箱子锁好了吗？
+N1_MAX_PowerPlant_WayneTechCrateA_SIJHN_030	发电厂/N1_MAX_PowerPlant_WayneTechCrateA	狱警西	I can't open it. Man, if we're found out...I mean, Bolton's gonna—	我打不开。哥们，咱们要是被发现……我是说，博尔顿会——
+N1_MAX_PowerPlant_WayneTechCrateA_WARIG_040	发电厂/N1_MAX_PowerPlant_WayneTechCrateA	狱警韦林	Bolton's all flex, no punch.	博尔顿就会摆架子，没真本事。
+N1_MAX_PowerPlant_WayneTechCrateB_BATMN_010	发电厂/N1_MAX_PowerPlant_WayneTechCrateB	蝙蝠侠	A Waynetech crate. Left over from an earlier visit.	韦恩科技的箱子。上次来的时候留下的。
+N1_MAX_PowerPlant_WayneTechCrateB_ALFRD_020	发电厂/N1_MAX_PowerPlant_WayneTechCrateB	阿尔弗雷德	Defunct, after Mr. Fox's last firmware update.	福克斯先生上次更新固件之后，它就作废了。
+N1_MAX_PowerPlant_WayneTechCrateB_BATMN_030	发电厂/N1_MAX_PowerPlant_WayneTechCrateB	蝙蝠侠	It'll take more time to open than it's worth. I'm heading to find Falcone.	打开它要花的时间不值得。我去找法尔科内。
+N1_MAX_ExplosiveGelTutorial_LimpetLocked_ALFRD_010	发电厂/N1_MAX_ExplosiveGelTutorial_LimpetLocked	阿尔弗雷德	"Locked. Another ""Bolton Special."""	锁住了。又是一道“博尔顿特供”。
+N1_MAX_ExplosiveGelTutorial_LimpetLocked_BATMN_020	发电厂/N1_MAX_ExplosiveGelTutorial_LimpetLocked	蝙蝠侠	Not so special anymore.	已经没那么特别了。
+N1_MAX_ExplosiveGelTutorial_LimpetLocked_BATMN_030	发电厂/N1_MAX_ExplosiveGelTutorial_LimpetLocked	蝙蝠侠	The Explosive Gel will make short work of these.	爆炸凝胶三两下就能解决它们。
+N1_MAX_ExplosiveGelTutorial_LimpetLockedNudgeA_BATMN_010	发电厂/N1_MAX_ExplosiveGelTutorial_LimpetLockedNudgeA	蝙蝠侠	The Explosive Gel can shatter these Limpet locks.	爆炸凝胶能炸碎这些吸附锁。
+N1_MAX_ExplosiveGelTutorial_LimpetLockedNudgeB_BATMN_010	发电厂/N1_MAX_ExplosiveGelTutorial_LimpetLockedNudgeB	蝙蝠侠	I need to destroy all three clamps at the same time.	我得同时摧毁三个夹具。
+N1_MAX_ExplosiveGelTutorial_LimpetLockedNudgeC_BATMN_010	发电厂/N1_MAX_ExplosiveGelTutorial_LimpetLockedNudgeC	蝙蝠侠	If I plant one charge on each clamp, I can blow off the entire Limpet lock.	我在每个夹具上各放一处炸药，就能把整个吸附锁炸掉。
+N1_MAX_ExplosiveGelTutorial_LimpetLockedNudgeD_BATMN_010	发电厂/N1_MAX_ExplosiveGelTutorial_LimpetLockedNudgeD	蝙蝠侠	I need to fire the Explosive Gel at each of the three clamps.	我得把爆炸凝胶分别射到三个夹具上。
+N1_MAX_ExplosiveGelTutorial_LimpetLockedNudgeD_BATMN_020	发电厂/N1_MAX_ExplosiveGelTutorial_LimpetLockedNudgeD	蝙蝠侠	Detonating the explosives will destroy the Limpet lock.	引爆炸药就能摧毁吸附锁。
+N1_MAX_ExplosiveGelTutorial_LimpetLockReengage_BATMN_010	发电厂/N1_MAX_ExplosiveGelTutorial_LimpetLockReengage	蝙蝠侠	The clamp re-engages unless I destroy all three at once.	除非我同时摧毁三个，否则夹具会重新锁紧。
+N1_MAX_ExplosiveGelTutorial_LimpetUnlocked_ALFRD_010	发电厂/N1_MAX_ExplosiveGelTutorial_LimpetUnlocked	阿尔弗雷德	Capital, sir.	妙极了，先生。
+N1_MAX_ExplosiveGelTutorial_LimpetUnlocked_BATMN_020	发电厂/N1_MAX_ExplosiveGelTutorial_LimpetUnlocked	蝙蝠侠	TYGER trusted their braces so well, they left the doors unlocked.	TYGER太相信他们的夹具了，连门都没锁。
+N1_MAX_ExplosiveGelTutorial_LimpetUnlocked_BATMN_030	发电厂/N1_MAX_ExplosiveGelTutorial_LimpetUnlocked	蝙蝠侠	I'm coming for you, Falcone.	我来找你了，法尔科内。
+N1_MAX_ClimbExplosiveGelCombo_Intro_BATMN_010	发电厂/N1_MAX_ClimbExplosiveGelCombo_Intro	蝙蝠侠	Locked.	锁住了。
+N1_MAX_ClimbExplosiveGelCombo_Intro_ALFRD_020	发电厂/N1_MAX_ClimbExplosiveGelCombo_Intro	阿尔弗雷德	And no brace to destroy.	而且没有夹具可以摧毁。
+N1_MAX_ClimbExplosiveGelCombo_Intro_BATMN_025	发电厂/N1_MAX_ClimbExplosiveGelCombo_Intro	蝙蝠侠	Blocked. Caved in.	堵住了。塌方了。
+N1_MAX_ClimbExplosiveGelCombo_Intro_BATMN_030	发电厂/N1_MAX_ClimbExplosiveGelCombo_Intro	蝙蝠侠	I'll find another way.	我另找一条路。
+N1_MAX_ClimbExplosiveGelCombo_ClimbNudge_BATMN_010	发电厂/N1_MAX_ClimbExplosiveGelCombo_ClimbNudge	蝙蝠侠	This brickwork is uneven.	这片砖墙凹凸不平。
+N1_MAX_ClimbExplosiveGelCombo_ClimbNudge_BATMN_020	发电厂/N1_MAX_ClimbExplosiveGelCombo_ClimbNudge	蝙蝠侠	I can scale these bricks.	我可以攀着这些砖上去。
+N1_MAX_ClimbExplosiveGelCombo_ClimbNudge_BATMN_030	发电厂/N1_MAX_ClimbExplosiveGelCombo_ClimbNudge	蝙蝠侠	The wall above the door is weak. I can climb and check it out.	门上方的墙不结实。我可以爬上去看看。
+N1_MAX_ClimbExplosiveGelCombo_ClimbGelNudgeA_BATMN_010	发电厂/N1_MAX_ClimbExplosiveGelCombo_ClimbGelNudgeA	蝙蝠侠	Explosive Gel can destroy this wall.	爆炸凝胶能摧毁这面墙。
+N1_MAX_ClimbExplosiveGelCombo_ClimbGelNudgeB_BATMN_010	发电厂/N1_MAX_ClimbExplosiveGelCombo_ClimbGelNudgeB	蝙蝠侠	The Explosive Gel has a short range, but I can hit the wall if I hold onto a brick.	爆炸凝胶射程不远，但只要我抓住一块砖，就能射到那面墙。
+N1_MAX_ClimbExplosiveGelCombo_ClimbGelNudgeC_BATMN_010	发电厂/N1_MAX_ClimbExplosiveGelCombo_ClimbGelNudgeC	蝙蝠侠	I need to destroy the wall above the door.	我得炸掉门上方的墙。
+N1_MAX_ClimbExplosiveGelCombo_ClimbGelNudgeC_BATMN_020	发电厂/N1_MAX_ClimbExplosiveGelCombo_ClimbGelNudgeC	蝙蝠侠	If I hang on with one hand and shoot the Explosive Gel with the other, I can place a charge and blow it open.	我一只手抓牢，另一只手发射爆炸凝胶，就能放好炸药，把它炸开。
+N1_MAX_CellBlockBoltonPAs_A_BOLTN_010	发电厂/N1_MAX_CellBlockBoltonPAs_A	莱尔·博尔顿	Seems the Roman has a visitor. Condition Orange. Weapons free. You catch someone not in their cell…light ‘em up!	看来罗马人有客人了。橙色警戒。允许自由开火。你们发现有人不在牢房里……就给我朝他们打！
+N1_MAX_CellBlockBoltonPAs_B_BOLTN_010	发电厂/N1_MAX_CellBlockBoltonPAs_B	莱尔·博尔顿	Look alive, TYGER. He’s using explosives. Keep an eye on weak points in the structure. I don’t want any of these animals running wild.	都精神点，TYGER。他在用炸药。留意建筑的薄弱点。我可不想让这些畜生到处乱跑。
+N1_MAX_CellBlockBoltonPAs_C_BOLTN_010	发电厂/N1_MAX_CellBlockBoltonPAs_C	莱尔·博尔顿	We barely got this place renovated after Round 2 of The Blackgate Incidents, and our visitor is already tearing down walls.	“黑门事件”第二回合之后，这里才刚翻修好，咱们的客人就已经在拆墙了。
+N1_MAX_ElevatorRoomReturn_Intro_BATMN_010	返回电梯间/N1_MAX_ElevatorRoomReturn_Intro	蝙蝠侠	Alfred, I'm back in front of the Watchtower elevators.	阿尔弗雷德，我回到瞭望塔的电梯前了。
+N1_MAX_ElevatorRoomReturn_Intro_ALFRD_020	返回电梯间/N1_MAX_ElevatorRoomReturn_Intro	阿尔弗雷德	They've barricaded your path back to Booking.	他们把您回登记处的路封死了。
+N1_MAX_ElevatorRoomReturn_Intro_BATMN_030	返回电梯间/N1_MAX_ElevatorRoomReturn_Intro	蝙蝠侠	I saw a door leading to Prisoner Holding in the Barracks next door.	我在隔壁营房看见一扇门，通往囚犯拘留区。
+N1_MAX_ElevatorRoomReturn_Intro_BATMN_040	返回电梯间/N1_MAX_ElevatorRoomReturn_Intro	蝙蝠侠	I'll check it out.	我去看看。
+N1_MAX_ElevatorRoomReturn_RatBombIntro_BATMN_010	返回电梯间/N1_MAX_ElevatorRoomReturn_RatBombIntro	蝙蝠侠	Mechanical rats. I can destroy them with a Batarang.	机械老鼠。我用蝙蝠镖就能摧毁它们。
+N1_MAX_ElevatorRoomReturn_RatBombFirst_ALFRD_010	返回电梯间/N1_MAX_ElevatorRoomReturn_RatBombFirst	阿尔弗雷德	Strange vermin, sir.	真是奇怪的害虫，先生。
+N1_MAX_ElevatorRoomReturn_RatBombFirst_BATMN_020	返回电梯间/N1_MAX_ElevatorRoomReturn_RatBombFirst	蝙蝠侠	The Rats must have let them loose after I took out the guards.	一定是我解决守卫之后，老鼠们把它们放出来的。
+N1_MAX_ElevatorRoomReturn_RatBombInjured_ALFRD_020	返回电梯间/N1_MAX_ElevatorRoomReturn_RatBombInjured	阿尔弗雷德	Are you all right, Master Bruce?	您没事吧，布鲁斯少爷？
+N1_MAX_ElevatorRoomReturn_RatBombInjured_BATMN_030	返回电梯间/N1_MAX_ElevatorRoomReturn_RatBombInjured	蝙蝠侠	I'm fine. I'll have to destroy these when I see them.	我没事。以后看见这东西，见一个毁一个。
+N1_MAX_ElevatorRoomReturn_RatBombInjured_ALFRD_040	返回电梯间/N1_MAX_ElevatorRoomReturn_RatBombInjured	阿尔弗雷德	Seems you aren't the only one toying with explosives tonight.	看来今晚摆弄炸药的，不只您一个。
+N1_MAX_SecurityRoomReturn_LaserGateClosed_BATMN_010	返回登记处/N1_MAX_SecurityRoomReturn_LaserGateClosed	蝙蝠侠	There must be a switch to turn this off.	一定有开关能关掉它。
+N1_MAX_SecurityRoomReturn_GuardChat_STNGE_010	返回登记处/N1_MAX_SecurityRoomReturn_GuardChat	狱警斯坦奇	The Bat hits hard.	那只蝙蝠下手真重。
+N1_MAX_SecurityRoomReturn_GuardChat_PEARS_020	返回登记处/N1_MAX_SecurityRoomReturn_GuardChat	狱警皮尔逊	Glad I still have my teeth. The real ones, anyway.	幸好我的牙还在。至少真牙还在。
+N1_MAX_SecurityRoomReturn_GuardChat_STNGE_030	返回登记处/N1_MAX_SecurityRoomReturn_GuardChat	狱警斯坦奇	You hear anything from the Watchtower?	瞭望塔那边，你有消息吗？
+N1_MAX_SecurityRoomReturn_GuardChat_PEARS_040	返回登记处/N1_MAX_SecurityRoomReturn_GuardChat	狱警皮尔逊	Nope, not the Power Station neither.	没有，发电站也没有。
+N1_MAX_SecurityRoomReturn_GuardChat_STNGE_050	返回登记处/N1_MAX_SecurityRoomReturn_GuardChat	狱警斯坦奇	We probably shoulda called it in.	咱们也许早该上报的。
+N1_MAX_SecurityRoomReturn_GuardChat_PEARS_060	返回登记处/N1_MAX_SecurityRoomReturn_GuardChat	狱警皮尔逊	You wanna get busted for stealin', be my guest.	你想因为偷东西被抓，那就请便。
+N1_MAX_SecurityRoomReturn_GuardChat_PEARS_070	返回登记处/N1_MAX_SecurityRoomReturn_GuardChat	狱警皮尔逊	A beating from Batman's a workers comp claim. No one reports a beating from Bolton if they're smart.	挨蝙蝠侠一顿揍，能申请工伤赔偿。挨博尔顿一顿揍，聪明人都不会上报。
+N1_MAX_SecurityRoomReturn_GuardChatTrailing_STNGE_010	返回登记处/N1_MAX_SecurityRoomReturn_GuardChatTrailing	狱警斯坦奇	Bolton's wise to the Bat in the prison.	博尔顿已经知道蝙蝠在监狱里了。
+N1_MAX_SecurityRoomReturn_GuardChatTrailing_PEARS_020	返回登记处/N1_MAX_SecurityRoomReturn_GuardChatTrailing	狱警皮尔逊	None too pleased I imagine. He's lost half the guys guarding Falcone.	我猜他可不怎么高兴。守着法尔科内的人，他已经折了一半。
+N1_MAX_SecurityRoomReturn_GuardChatTrailing_STNGE_030	返回登记处/N1_MAX_SecurityRoomReturn_GuardChatTrailing	狱警斯坦奇	Probably why he locked the joint down and armed the rest of us.	难怪他封锁了这里，还给我们剩下的人都发了枪。
+N1_MAX_SecurityRoomReturn_KoolAidMan_PEARS_010	返回登记处/N1_MAX_SecurityRoomReturn_KoolAidMan	狱警皮尔逊	Dammit!	该死！
+N1_MAX_SecurityRoomReturn_KoolAidMan_STNGE_020	返回登记处/N1_MAX_SecurityRoomReturn_KoolAidMan	狱警斯坦奇	Shoot him!	开枪打他！
+N1_MAX_SecurityRoomReturn_AllClear_BATMN_010	返回登记处/N1_MAX_SecurityRoomReturn_AllClear	蝙蝠侠	Alfred, I'm back in Security.	阿尔弗雷德，我回到安保室了。
+N1_MAX_SecurityRoomReturn_AllClear_ALFRD_020	返回登记处/N1_MAX_SecurityRoomReturn_AllClear	阿尔弗雷德	And that laser barrier means to keep you there.	而那道激光屏障想把您留在那里。
+N1_MAX_SecurityRoomReturn_AllClear_BATMN_030	返回登记处/N1_MAX_SecurityRoomReturn_AllClear	蝙蝠侠	The way to Falcone's through Booking. I'll either have to go around or turn off the lasers.	要去找法尔科内，得穿过登记处。我要么绕过去，要么关掉激光。
+N1_MAX_SecurityRoomReturn_LaserGateOpen_BATMN_010	返回登记处/N1_MAX_SecurityRoomReturn_LaserGateOpen	蝙蝠侠	Now, to find Falcone.	现在，去找法尔科内。
+N1_MAX_SecurityRoomReturnNudges_A_BATMN_010	返回登记处/N1_MAX_SecurityRoomReturnNudges_A	蝙蝠侠	A switch will drop those lasers.	有个开关能关掉那些激光。
+N1_MAX_SecurityRoomReturnNudges_B_BATMN_010	返回登记处/N1_MAX_SecurityRoomReturnNudges_B	蝙蝠侠	I can turn off those lasers with a switch.	我可以用开关关掉那些激光。
+N1_MAX_SecurityRoomReturnNudges_C_BATMN_010	返回登记处/N1_MAX_SecurityRoomReturnNudges_C	蝙蝠侠	I can go straight to Booking if I drop those lasers. I'll look for a switch.	关掉那些激光，我就能直接去登记处。我找找开关。
+N1_MAX_PowerPlant_BlackMaskEchoA_BKMSK_010	回声/N1_MAX_PowerPlant_BlackMaskEchoA	黑面具	I came to this hole to close the books on my competitors. Especially the Joker. And I can’t let you stand in my way.	我来这个鬼地方，是要跟我的竞争对手算总账。尤其是小丑。我不能让你挡我的路。
+N1_MAX_PowerPlant_BlackMaskEchoA_BATMN_020	回声/N1_MAX_PowerPlant_BlackMaskEchoA	蝙蝠侠	Black Mask was planning to blow up the entire prison...and everyone in it.	黑面具计划炸掉整座监狱……连同里面的所有人。
+N1_MAX_PowerPlant_BlackMaskEchoA_ALFRD_030	回声/N1_MAX_PowerPlant_BlackMaskEchoA	阿尔弗雷德	It appears honor among thieves doesn’t really exist in Blackgate.	看来在黑门监狱，盗亦有道这回事并不存在。
+N1_MAX_PowerPlant_BlackMaskEchoA_BATMN_040	回声/N1_MAX_PowerPlant_BlackMaskEchoA	蝙蝠侠	Sionis never had any honor to begin with. He reveled in cruelty more than profit or power.	西昂尼斯从来就没有什么道义。比起利益和权力，他更享受残忍。

@@ -1,0 +1,304 @@
+id	scene	speaker	en	zh
+D3_GEN_SolitaryCell_Awake_MATCH_010	醒来，小丑在隔壁/D3_GEN_SolitaryCell_Awake	马龙	Uh...my head.	呃……我的头。
+D3_GEN_SolitaryCell_Awake_MATCH_020	醒来，小丑在隔壁/D3_GEN_SolitaryCell_Awake	马龙	What the hell did you guys give me?	你们到底给我用了什么？
+D3_GEN_SolitaryCell_Awake_RONIS_030	醒来，小丑在隔壁/D3_GEN_SolitaryCell_Awake	狱警罗尼	Dr. Crane gave you something for the pain.	克莱恩医生给你开了点止痛的。
+D3_GEN_SolitaryCell_Awake_MATCH_040	醒来，小丑在隔壁/D3_GEN_SolitaryCell_Awake	马龙	Crane...	克莱恩……
+D3_GEN_SolitaryCell_Wallbang_MATCH_010	醒来，小丑在隔壁/D3_GEN_SolitaryCell_Wallbang	马龙	You gonna let me outta here or what?	你们到底放不放我出去？
+D3_GEN_SolitaryCell_Wallbang_MATCH_020	醒来，小丑在隔壁/D3_GEN_SolitaryCell_Wallbang	马龙	I don't belong with these animals.	我跟这些畜生不是一路的。
+D3_GEN_SolitaryCell_Wallbang_MATCH_030	醒来，小丑在隔壁/D3_GEN_SolitaryCell_Wallbang	马龙	I'd like to go back to my cell now.	我现在想回我的牢房。
+D3_GEN_SolitaryCell_Wallbang_MATCH_040	醒来，小丑在隔壁/D3_GEN_SolitaryCell_Wallbang	马龙	I really need to get outta here!	我真的得从这里出去！
+D3_GEN_SolitaryCell_ShaveAndaHaircutStart_JOKER_010	醒来，小丑在隔壁/D3_GEN_SolitaryCell_ShaveAndaHaircutStart	小丑	Shave and a haircut...	刮刮脸，剪剪发……
+D3_GEN_SolitaryCell_ShaveAndaHaircutNoResponse_JOKER_010	醒来，小丑在隔壁/D3_GEN_SolitaryCell_ShaveAndaHaircutNoResponse	小丑	Suit yourself.	随你便。
+D3_GEN_SolitaryCell_ShaveAndaHaircutResponse_JOKER_010	醒来，小丑在隔壁/D3_GEN_SolitaryCell_ShaveAndaHaircutResponse	小丑	Two bits!	两毛五！
+D3_GEN_SolitaryCell_JokerConvoStart_JOKER_010	醒来，小丑在隔壁/D3_GEN_SolitaryCell_JokerConvoStart	小丑	Well look who’s finally awake!	哎呀，看看是谁终于醒了！
+D3_GEN_SolitaryCell_JokerConvoStart_MATCH_020	醒来，小丑在隔壁/D3_GEN_SolitaryCell_JokerConvoStart	马龙	The hell you talkin' about? You some kinda Joker?	你在胡说什么？你是什么小丑吗？
+D3_GEN_SolitaryCell_JokerConvoStart_JOKER_030	醒来，小丑在隔壁/D3_GEN_SolitaryCell_JokerConvoStart	小丑	Joker? Hardly knew ‘er! Ah, nothing like an old friend to make the joint feel less...solitary.	小丑？没想到小丑竟是我自己！啊，有个老朋友在，这鬼地方就没那么……孤单了。
+D3_GEN_SolitaryCell_JokerConvoStart_MATCH_040	醒来，小丑在隔壁/D3_GEN_SolitaryCell_JokerConvoStart	马龙	"""Old friend?"" You got the wrong guy. Pretty sure I'd remember meeting a freak like you."	“老朋友？”你认错人了。我敢肯定，见过你这种怪胎，我不会忘。
+D3_GEN_SolitaryCell_JokerConvoStart_JOKER_050	醒来，小丑在隔壁/D3_GEN_SolitaryCell_JokerConvoStart	小丑	Tut tut, Batsy-boo. The East End voice might fool the rest of these dimwits, but me? You and I have something special.	啧啧，小蝙蝠宝贝。那套东区口音也许能骗过这里其他的笨蛋，可是骗我？你和我之间，可是很特别的。
+D3_GEN_SolitaryCell_JokerConvoPartB_BATMN_010	醒来，小丑在隔壁/D3_GEN_SolitaryCell_JokerConvoPartB	蝙蝠侠	What do you want?	你想要什么？
+D3_GEN_SolitaryCell_JokerConvoPartB_JOKER_020	醒来，小丑在隔壁/D3_GEN_SolitaryCell_JokerConvoPartB	小丑	Right now? A gallon of gas, a book of matches, and a ham sandwich. But I'll settle for a little chit-chat. Ever since the last riot down here it's gotten so dreadfully boring.	现在吗？一加仑汽油，一盒火柴，外加一个火腿三明治。不过，随便聊聊我也行。自从上次这里闹过暴动，日子就无聊得要命。
+D3_GEN_SolitaryCell_JokerConvoPartCoptionA_BATMN_010	醒来，小丑在隔壁/D3_GEN_SolitaryCell_JokerConvoPartCoptionA	蝙蝠侠	The Rat King. What do you know?	鼠王。你知道什么？
+D3_GEN_SolitaryCell_JokerConvoPartCoptionA_JOKER_020	醒来，小丑在隔壁/D3_GEN_SolitaryCell_JokerConvoPartCoptionA	小丑	What, you expect me to solve the case for you? You're the detective.	怎么，你还指望我替你破案？你才是侦探。
+D3_GEN_SolitaryCell_JokerConvoPartCoptionA_BATMN_030	醒来，小丑在隔壁/D3_GEN_SolitaryCell_JokerConvoPartCoptionA	蝙蝠侠	And you're the maniac who tried to burn down the city.	而你是想把整座城市烧光的疯子。
+D3_GEN_SolitaryCell_JokerConvoPartCoptionA_JOKER_060	醒来，小丑在隔壁/D3_GEN_SolitaryCell_JokerConvoPartCoptionA	小丑	Look, I’d love to take credit for everything going on right now, but this one actually isn't me.	听着，现在发生的这一切，我倒是很想揽到自己名下，可这回还真不是我。
+D3_GEN_SolitaryCell_JokerConvoPartCoptionA_JOKER_080	醒来，小丑在隔壁/D3_GEN_SolitaryCell_JokerConvoPartCoptionA	小丑	And I want you to know when it’s me, baby. That you and I will be playing our little game until the day we die.	要是我干的，我一定让你知道，宝贝。你和我会一直玩我们的小游戏，直到死的那天。
+D3_GEN_SolitaryCell_JokerConvoPartCoptionA_JOKER_090	醒来，小丑在隔壁/D3_GEN_SolitaryCell_JokerConvoPartCoptionA	小丑	Besides, the first rule of comedy is: never repeat a gag.	再说了，喜剧的第一条规矩就是：绝不重复同一个包袱。
+D3_GEN_SolitaryCell_JokerConvoPartCoptionB_BATMN_010	醒来，小丑在隔壁/D3_GEN_SolitaryCell_JokerConvoPartCoptionB	蝙蝠侠	How long have you been in solitary?	你在禁闭区关了多久？
+D3_GEN_SolitaryCell_JokerConvoPartCoptionB_JOKER_020	醒来，小丑在隔壁/D3_GEN_SolitaryCell_JokerConvoPartCoptionB	小丑	Ooh, look who's fishing for leads! Oh, don't tell me I'm a suspect in whatever foul deeds you're investigating.	哦，看看是谁在套线索！哦，你可别告诉我，不管你在查什么坏事，我都是嫌疑人。
+D3_GEN_SolitaryCell_JokerConvoPartCoptionB_BATMN_030	醒来，小丑在隔壁/D3_GEN_SolitaryCell_JokerConvoPartCoptionB	蝙蝠侠	You're always a suspect.	你永远是嫌疑人。
+D3_GEN_SolitaryCell_JokerConvoPartCoptionB_JOKER_040	醒来，小丑在隔壁/D3_GEN_SolitaryCell_JokerConvoPartCoptionB	小丑	I bet you say that to all the girls. Unfortunately for you, Sherlock, I've been locked in here ever since you stopped me from exploding the warden.	我敢说你跟每个姑娘都这么讲。可惜啊，福尔摩斯，自从你阻止我炸掉典狱长，我就一直锁在这里。
+D3_GEN_SolitaryCell_JokerConvoPartCoptionB_JOKER_050	醒来，小丑在隔壁/D3_GEN_SolitaryCell_JokerConvoPartCoptionB	小丑	Funny, I didn’t think they’d throw me in the hole for failing to kill someone.	真好笑，我没想到，没杀成人也会被他们丢进禁闭室。
+D3_GEN_SolitaryCell_JokerConvoPartD_BATMN_010	醒来，小丑在隔壁/D3_GEN_SolitaryCell_JokerConvoPartD	蝙蝠侠	You have no idea what's going on in Gotham?	哥谭出了什么事，你一点都不知道？
+D3_GEN_SolitaryCell_JokerConvoPartD_JOKER_020	醒来，小丑在隔壁/D3_GEN_SolitaryCell_JokerConvoPartD	小丑	I mean honestly, you finally put the hurt on Gotham's criminal underworld and suddenly there's a brand-new rodent stealing your spotlight.	说真的，你总算重创了哥谭的黑社会，结果一转眼，冒出来一只全新的啮齿动物抢你的风头。
+D3_GEN_SolitaryCell_JokerConvoPartD_BATMN_030	醒来，小丑在隔壁/D3_GEN_SolitaryCell_JokerConvoPartD	蝙蝠侠	Bats aren't rodents.	蝙蝠不是啮齿动物。
+D3_GEN_SolitaryCell_JokerConvoPartD_JOKER_040	醒来，小丑在隔壁/D3_GEN_SolitaryCell_JokerConvoPartD	小丑	Ew. Bet you're fun at parties.	呃。你在派对上一定特别招人喜欢。
+D3_GEN_SolitaryCell_JokerConvoPartEoptionA_BATMN_010	醒来，小丑在隔壁/D3_GEN_SolitaryCell_JokerConvoPartEoptionA	蝙蝠侠	What do you know about Dr. Quinzel?	奎泽尔医生的事，你知道多少？
+D3_GEN_SolitaryCell_JokerConvoPartEoptionA_JOKER_020	醒来，小丑在隔壁/D3_GEN_SolitaryCell_JokerConvoPartEoptionA	小丑	Who? Ooh, the blondie? Is she still working here? If you ask me, she could really use a career change.	谁？哦，那个金发妞？她还在这上班？要我说，她真该换份工作了。
+D3_GEN_SolitaryCell_JokerConvoPartEoptionA_JOKER_030	醒来，小丑在隔壁/D3_GEN_SolitaryCell_JokerConvoPartEoptionA	小丑	I don't suppose you know anyone who's hiring. Oh! Maybe she could be your little sidekick!	你大概也不认识什么在招人的吧。哦！也许她可以做你的小跟班！
+D3_GEN_SolitaryCell_JokerConvoPartEoptionA_BATMN_040	醒来，小丑在隔壁/D3_GEN_SolitaryCell_JokerConvoPartEoptionA	蝙蝠侠	I work alone.	我单独行动。
+D3_GEN_SolitaryCell_JokerConvoPartEoptionA_JOKER_050	醒来，小丑在隔壁/D3_GEN_SolitaryCell_JokerConvoPartEoptionA	小丑	Oh come on! The Adventures of Batsy and Doctor Ditz! It'll play great with the tweens.	哦，拜托！“小蝙蝠与傻妞医生历险记”！小朋友们准爱看。
+D3_GEN_SolitaryCell_JokerConvoPartEoptionB_BATMN_010	醒来，小丑在隔壁/D3_GEN_SolitaryCell_JokerConvoPartEoptionB	蝙蝠侠	What do you know about Dr. Crane?	克莱恩医生的事，你知道多少？
+D3_GEN_SolitaryCell_JokerConvoPartEoptionB_JOKER_020	醒来，小丑在隔壁/D3_GEN_SolitaryCell_JokerConvoPartEoptionB	小丑	Fine fellow. Really...turned this place around.	人不错。真的……让这地方焕然一新。
+D3_GEN_SolitaryCell_JokerConvoPartEoptionB_JOKER_030	醒来，小丑在隔壁/D3_GEN_SolitaryCell_JokerConvoPartEoptionB	小丑	The good doctor and I have had some fascinating discussions.	这位好医生和我有过几次引人入胜的讨论。
+D3_GEN_SolitaryCell_JokerConvoPartEoptionB_BATMN_040	醒来，小丑在隔壁/D3_GEN_SolitaryCell_JokerConvoPartEoptionB	蝙蝠侠	You're his patient?	你是他的病人？
+D3_GEN_SolitaryCell_JokerConvoPartEoptionB_JOKER_050	醒来，小丑在隔壁/D3_GEN_SolitaryCell_JokerConvoPartEoptionB	小丑	Or he's mine. Primarily, we're just colleagues.	也可能他是我的。主要嘛，我们只是同行。
+D3_GEN_SolitaryCell_JokerConvoPartEoptionB_JOKER_060	醒来，小丑在隔壁/D3_GEN_SolitaryCell_JokerConvoPartEoptionB	小丑	It's rare to meet someone with such a passion for chemistry in a place like this.	在这种地方，难得遇见一个对化学这么有热情的人。
+D3_GEN_SolitaryCell_JokerConvoPartEoptionC_BATMN_010	醒来，小丑在隔壁/D3_GEN_SolitaryCell_JokerConvoPartEoptionC	蝙蝠侠	What do you know about TYGER?	TYGER的事，你知道多少？
+D3_GEN_SolitaryCell_JokerConvoPartEoptionC_JOKER_020	醒来，小丑在隔壁/D3_GEN_SolitaryCell_JokerConvoPartEoptionC	小丑	Well, they're surprisingly good at keeping me in this little room for weeks at a time.	这个嘛，他们把我在这小房间里一关就是几个星期，这一手倒是出奇地在行。
+D3_GEN_SolitaryCell_JokerConvoPartEoptionC_JOKER_030	醒来，小丑在隔壁/D3_GEN_SolitaryCell_JokerConvoPartEoptionC	小丑	Frankie Boles has a baby on the way and he’s actually sure it’s his. Oh, and I heard you were a bit of a jerk to Captain Bolton.	弗兰基·波尔斯快当爸爸了，他还真就确定孩子是他的。哦，我还听说你对博尔顿队长不太客气。
+D3_GEN_SolitaryCell_JokerConvoPartEoptionC_JOKER_040	醒来，小丑在隔壁/D3_GEN_SolitaryCell_JokerConvoPartEoptionC	小丑	A real shocker, considering your mutual affinity for police brutality.	真叫人吃惊，毕竟你们俩都那么热爱警察暴力。
+D3_GEN_SolitaryCell_JokerConvoPartEoptionC_BATMN_050	醒来，小丑在隔壁/D3_GEN_SolitaryCell_JokerConvoPartEoptionC	蝙蝠侠	Bolton's a sadist. I fight to stop people from hurting others, not because I enjoy it.	博尔顿是虐待狂。我战斗是为了阻止人们伤害别人，不是因为我享受它。
+D3_GEN_SolitaryCell_JokerConvoPartEoptionC_JOKER_060	醒来，小丑在隔壁/D3_GEN_SolitaryCell_JokerConvoPartEoptionC	小丑	And that's the second time you've lied to me tonight. You know this really would be easier if we could just be honest with each other.	这是你今晚第二次对我撒谎了。你知道吗，要是我们能彼此坦诚，事情真的会容易得多。
+D3_GEN_SolitaryCell_JokerConvoPartF_BATMN_010	醒来，小丑在隔壁/D3_GEN_SolitaryCell_JokerConvoPartF	蝙蝠侠	If you know something about the Rat King, tell me. You could be his next target.	关于鼠王，你要是知道什么，就告诉我。他下一个目标可能就是你。
+D3_GEN_SolitaryCell_JokerConvoPartF_JOKER_020	醒来，小丑在隔壁/D3_GEN_SolitaryCell_JokerConvoPartF	小丑	Oh, heaven forfend! I certainly hope no one breaks me out of solitary to try and recruit me for the Day of Wrath!	哦，老天保佑！我可千万不希望有谁把我从禁闭区劫出去，拉我去参加愤怒之日！
+D3_GEN_SolitaryCell_JokerConvoPartF_JOKER_040	醒来，小丑在隔壁/D3_GEN_SolitaryCell_JokerConvoPartF	小丑	"And they say you're not funny. Thanks for the laughs, Bat—I mean ""Matches."""	他们还说你不好笑。谢谢你逗我开心，蝙——我是说，“火柴”。
+D3_GEN_SolitaryCell_JokerConvoPartF_JOKER_050	醒来，小丑在隔壁/D3_GEN_SolitaryCell_JokerConvoPartF	小丑	Now if you'll excuse me, I seem to need more beauty sleep ever since someone dropped me into a vat of acid. Ciao!	好了，失陪了，自从有人把我丢进一大缸酸液，我好像就更需要睡美容觉了。拜拜！
+D3_GEN_1nightSolitaryJokerTalk_ConvoOnePrompt_JOKER_010	夜间再访小丑/D3_GEN_1nightSolitaryJokerTalk_ConvoOnePrompt	小丑	Psst! You awake? I haven’t heard the screws bustling around in a while. You know what that means?	嘘！你醒着吗？我好一会没听见看守走来走去了。你知道这意味着什么吗？
+D3_GEN_1nightSolitaryJokerTalk_ConvoOnePartAOptionOne_JOKER_010	夜间再访小丑/D3_GEN_1nightSolitaryJokerTalk_ConvoOnePartAOptionOne	小丑	Not the talkative type, huh. Wait, is anyone even over there? Oh, get it together, Joker. You’re starting to sound crazy.	不爱说话，嗯。等等，那边到底有没有人啊？哦，振作点，小丑。你听起来都像个疯子了。
+D3_GEN_1nightSolitaryJokerTalk_ConvoOnePartAOptionTwo_MATCH_010	夜间再访小丑/D3_GEN_1nightSolitaryJokerTalk_ConvoOnePartAOptionTwo	马龙	Shift change?	换班了？
+D3_GEN_1nightSolitaryJokerTalk_ConvoOnePartAOptionTwo_JOKER_020	夜间再访小丑/D3_GEN_1nightSolitaryJokerTalk_ConvoOnePartAOptionTwo	小丑	That’s right! Slumber party! Truth or dare! You go first, but don’t ask where any bodies are buried!	没错！睡衣派对！真心话大冒险！你先来，不过别问我尸体埋在哪！
+D3_GEN_1nightSolitaryJokerTalk_ConvoOnePartAOptionTwo_MATCH_030	夜间再访小丑/D3_GEN_1nightSolitaryJokerTalk_ConvoOnePartAOptionTwo	马龙	The hell are you talkin’ about? My name’s Malone.	你在胡说什么？我叫马龙。
+D3_GEN_1nightSolitaryJokerTalk_ConvoOnePartAOptionTwo_JOKER_040	夜间再访小丑/D3_GEN_1nightSolitaryJokerTalk_ConvoOnePartAOptionTwo	小丑	Tut tut, Batsy-boo. The East End voice might fool the rest of these dimwits, but me? Oh, you and I have something special.	啧啧，小蝙蝠宝贝。那套东区口音也许能骗过这里其他的笨蛋，可是骗我？哦，你和我之间，可是很特别的。
+D3_GEN_1nightSolitaryJokerTalk_ConvoOnePartAOptionTwo_BATMN_050	夜间再访小丑/D3_GEN_1nightSolitaryJokerTalk_ConvoOnePartAOptionTwo	蝙蝠侠	What do you want?	你想要什么？
+D3_GEN_1nightSolitaryJokerTalk_ConvoOnePartAOptionTwo_JOKER_060	夜间再访小丑/D3_GEN_1nightSolitaryJokerTalk_ConvoOnePartAOptionTwo	小丑	Right now? A gallon of gas, a book of matches, and a ham sandwich. But I'll settle for a little chit-chat.	现在吗？一加仑汽油，一盒火柴，外加一个火腿三明治。不过，随便聊聊我也行。
+D3_GEN_1nightSolitaryJokerTalk_ConvoOnePartAOptionTwo_JOKER_070	夜间再访小丑/D3_GEN_1nightSolitaryJokerTalk_ConvoOnePartAOptionTwo	小丑	Ever since the last riot down here it's gotten so dreadfully boring.	自从上次这里闹过暴动，日子就无聊得要命。
+D3_GEN_1nightSolitaryJokerTalk_ConvoOnePartBOptionOne_BATMN_010	夜间再访小丑/D3_GEN_1nightSolitaryJokerTalk_ConvoOnePartBOptionOne	蝙蝠侠	The Rat King. What do you know?	鼠王。你知道什么？
+D3_GEN_1nightSolitaryJokerTalk_ConvoOnePartBOptionOne_JOKER_020	夜间再访小丑/D3_GEN_1nightSolitaryJokerTalk_ConvoOnePartBOptionOne	小丑	What, you expect me to solve the case for you? You're the detective.	怎么，你还指望我替你破案？你才是侦探。
+D3_GEN_1nightSolitaryJokerTalk_ConvoOnePartBOptionOne_BATMN_030	夜间再访小丑/D3_GEN_1nightSolitaryJokerTalk_ConvoOnePartBOptionOne	蝙蝠侠	And you're the maniac who tried to burn down the city.	而你是想把整座城市烧光的疯子。
+D3_GEN_1nightSolitaryJokerTalk_ConvoOnePartBOptionOne_JOKER_040	夜间再访小丑/D3_GEN_1nightSolitaryJokerTalk_ConvoOnePartBOptionOne	小丑	Look, I’d love to take credit for everything going on right now, but this one actually isn't me.	听着，现在发生的这一切，我倒是很想揽到自己名下，可这回还真不是我。
+D3_GEN_1nightSolitaryJokerTalk_ConvoOnePartBOptionOne_JOKER_050	夜间再访小丑/D3_GEN_1nightSolitaryJokerTalk_ConvoOnePartBOptionOne	小丑	And I want you to know when it’s me, baby. That way you and I will be playing our little game until the day we die.	要是我干的，我一定让你知道，宝贝。那样你和我就会一直玩我们的小游戏，直到死的那天。
+D3_GEN_1nightSolitaryJokerTalk_ConvoOnePartBOptionOne_JOKER_060	夜间再访小丑/D3_GEN_1nightSolitaryJokerTalk_ConvoOnePartBOptionOne	小丑	Besides, the first rule of comedy is: never repeat a gag.	再说了，喜剧的第一条规矩就是：绝不重复同一个包袱。
+D3_GEN_1nightSolitaryJokerTalk_ConvoOnePartBOptionTwo_BATMN_010	夜间再访小丑/D3_GEN_1nightSolitaryJokerTalk_ConvoOnePartBOptionTwo	蝙蝠侠	How long have you been in solitary?	你在禁闭区关了多久？
+D3_GEN_1nightSolitaryJokerTalk_ConvoOnePartBOptionTwo_JOKER_020	夜间再访小丑/D3_GEN_1nightSolitaryJokerTalk_ConvoOnePartBOptionTwo	小丑	Ooh, look who's fishing for leads! Don't tell me I'm a suspect in whatever foul deeds you're investigating.	哦，看看是谁在套线索！你可别告诉我，不管你在查什么坏事，我都是嫌疑人。
+D3_GEN_1nightSolitaryJokerTalk_ConvoOnePartBOptionTwo_BATMN_030	夜间再访小丑/D3_GEN_1nightSolitaryJokerTalk_ConvoOnePartBOptionTwo	蝙蝠侠	You are always a suspect.	你永远都是嫌疑人。
+D3_GEN_1nightSolitaryJokerTalk_ConvoOnePartBOptionTwo_JOKER_040	夜间再访小丑/D3_GEN_1nightSolitaryJokerTalk_ConvoOnePartBOptionTwo	小丑	Ooh, I bet you say that to all the girls. Unfortunately for you, Sherlock, I've been locked in here ever since you stopped me from exploding the warden.	哦，我敢说你跟每个姑娘都这么讲。可惜啊，福尔摩斯，自从你阻止我炸掉典狱长，我就一直锁在这里。
+D3_GEN_1nightSolitaryJokerTalk_ConvoOnePartBOptionTwo_JOKER_050	夜间再访小丑/D3_GEN_1nightSolitaryJokerTalk_ConvoOnePartBOptionTwo	小丑	Funny, I didn’t think they’d throw me in the hole for failing to kill someone.	真好笑，我没想到，没杀成人也会被他们丢进禁闭室。
+D3_GEN_1nightSolitaryJokerTalk_ConvoOnePartC_BATMN_010	夜间再访小丑/D3_GEN_1nightSolitaryJokerTalk_ConvoOnePartC	蝙蝠侠	You have no idea what's going on in Gotham?	哥谭出了什么事，你一点都不知道？
+D3_GEN_1nightSolitaryJokerTalk_ConvoOnePartC_JOKER_020	夜间再访小丑/D3_GEN_1nightSolitaryJokerTalk_ConvoOnePartC	小丑	I mean honestly, you finally put the hurt on Gotham's criminal underworld and suddenly there's a brand-new rodent stealing your spotlight. Meanwhile, I’m boxed up like—	说真的，你总算重创了哥谭的黑社会，结果一转眼，冒出来一只全新的啮齿动物抢你的风头。而我呢，却被关在盒子里，像个——
+D3_GEN_1nightSolitaryJokerTalk_ConvoOnePartC_BATMN_030	夜间再访小丑/D3_GEN_1nightSolitaryJokerTalk_ConvoOnePartC	蝙蝠侠	Bats are not rodents.	蝙蝠不是啮齿动物。
+D3_GEN_1nightSolitaryJokerTalk_ConvoOnePartC_JOKER_040	夜间再访小丑/D3_GEN_1nightSolitaryJokerTalk_ConvoOnePartC	小丑	Ew. Bet you're fun at parties.	呃。你在派对上一定特别招人喜欢。
+D3_GEN_1nightSolitaryJokerTalk_ConvoOnePartD_ROBIN_010	夜间再访小丑/D3_GEN_1nightSolitaryJokerTalk_ConvoOnePartD	狱警罗宾斯	Malone! You, uh…you got a visitor.	马龙！你，呃……有人来看你。
+D3_GEN_1nightSolitaryJokerTalk_ConvoOnePartD_JOKER_020	夜间再访小丑/D3_GEN_1nightSolitaryJokerTalk_ConvoOnePartD	小丑	Well, speaking of parties! Don’t worry, Matches, I’ll keep quiet. Three’s a crowd, after all. See you soon.	嘿，说派对，派对就到！别担心，火柴，我不会出声的。毕竟，三个人就太挤了。回头见。
+D3_GEN_2nightSolitaryJokerTalk_ConvoOnePrompt_JOKER_010	夜间再访小丑/D3_GEN_2nightSolitaryJokerTalk_ConvoOnePrompt	小丑	Knock knock!	咚咚咚！
+D3_GEN_2nightSolitaryJokerTalk_ConvoOnePartAOptionOne_JOKER_010	夜间再访小丑/D3_GEN_2nightSolitaryJokerTalk_ConvoOnePartAOptionOne	小丑	Fine, I won’t share my daring escape plan, then. It probably wouldn’t have worked anyway, unless you’re two contortionists with a blowtorch.	行，那我就不分享我的大胆越狱计划了。反正多半也行不通，除非你是两个带着喷灯的柔术演员。
+D3_GEN_2nightSolitaryJokerTalk_ConvoOnePartAOptionTwo_MATCH_010	夜间再访小丑/D3_GEN_2nightSolitaryJokerTalk_ConvoOnePartAOptionTwo	马龙	Who’s there?	谁呀？
+D3_GEN_2nightSolitaryJokerTalk_ConvoOnePartAOptionTwo_JOKER_020	夜间再访小丑/D3_GEN_2nightSolitaryJokerTalk_ConvoOnePartAOptionTwo	小丑	Joker.	小丑。
+D3_GEN_2nightSolitaryJokerTalk_ConvoOnePartAOptionTwo_MATCH_030	夜间再访小丑/D3_GEN_2nightSolitaryJokerTalk_ConvoOnePartAOptionTwo	马龙	Joker who?	哪个小丑？
+D3_GEN_2nightSolitaryJokerTalk_ConvoOnePartAOptionTwo_JOKER_040	夜间再访小丑/D3_GEN_2nightSolitaryJokerTalk_ConvoOnePartAOptionTwo	小丑	You don’t remember me?! I’m hurt! And a little surprised.	你不记得我了？！我好受伤！还有点意外。
+D3_GEN_2nightSolitaryJokerTalk_ConvoOnePartAOptionTwo_JOKER_050	夜间再访小丑/D3_GEN_2nightSolitaryJokerTalk_ConvoOnePartAOptionTwo	小丑	I was the one who took all those blows to the head last Christmas. You were on the other end of all the punching, Bats.	去年圣诞节，脑袋上挨了那么多拳的就是我。出拳的那一头是你啊，蝙蝠仔。
+D3_GEN_2nightSolitaryJokerTalk_ConvoOnePartAOptionTwo_MATCH_060	夜间再访小丑/D3_GEN_2nightSolitaryJokerTalk_ConvoOnePartAOptionTwo	马龙	The hell are you talkin’ about? My name’s Malone.	你在胡说什么？我叫马龙。
+D3_GEN_2nightSolitaryJokerTalk_ConvoOnePartAOptionTwo_JOKER_070	夜间再访小丑/D3_GEN_2nightSolitaryJokerTalk_ConvoOnePartAOptionTwo	小丑	Tut tut, Batsy-boo. The East End voice might fool the rest of these dimwits, but me? Tsk, tsk. Oh, you and I have something special.	啧啧，小蝙蝠宝贝。那套东区口音也许能骗过这里其他的笨蛋，可是骗我？啧，啧。哦，你和我之间，可是很特别的。
+D3_GEN_2nightSolitaryJokerTalk_ConvoOnePartAOptionTwo_BATMN_080	夜间再访小丑/D3_GEN_2nightSolitaryJokerTalk_ConvoOnePartAOptionTwo	蝙蝠侠	What do you want?	你想要什么？
+D3_GEN_2nightSolitaryJokerTalk_ConvoOnePartAOptionTwo_JOKER_090	夜间再访小丑/D3_GEN_2nightSolitaryJokerTalk_ConvoOnePartAOptionTwo	小丑	Right now? A gallon of gas, a book of matches, and a ham sandwich. But I'll settle for a little chit-chat.	现在吗？一加仑汽油，一盒火柴，外加一个火腿三明治。不过，随便聊聊我也行。
+D3_GEN_2nightSolitaryJokerTalk_ConvoOnePartBOptionOne_BATMN_010	夜间再访小丑/D3_GEN_2nightSolitaryJokerTalk_ConvoOnePartBOptionOne	蝙蝠侠	The Rat King. What do you know?	鼠王。你知道什么？
+D3_GEN_2nightSolitaryJokerTalk_ConvoOnePartBOptionOne_JOKER_020	夜间再访小丑/D3_GEN_2nightSolitaryJokerTalk_ConvoOnePartBOptionOne	小丑	What, you expect me to solve the case for you? You're the detective.	怎么，你还指望我替你破案？你才是侦探。
+D3_GEN_2nightSolitaryJokerTalk_ConvoOnePartBOptionOne_BATMN_030	夜间再访小丑/D3_GEN_2nightSolitaryJokerTalk_ConvoOnePartBOptionOne	蝙蝠侠	And you're the maniac who tried to burn down the city.	而你是想把整座城市烧光的疯子。
+D3_GEN_2nightSolitaryJokerTalk_ConvoOnePartBOptionOne_JOKER_040	夜间再访小丑/D3_GEN_2nightSolitaryJokerTalk_ConvoOnePartBOptionOne	小丑	Look, I’d love to take credit for everything going on right now, but this one actually isn't me.	听着，现在发生的这一切，我倒是很想揽到自己名下，可这回还真不是我。
+D3_GEN_2nightSolitaryJokerTalk_ConvoOnePartBOptionOne_JOKER_050	夜间再访小丑/D3_GEN_2nightSolitaryJokerTalk_ConvoOnePartBOptionOne	小丑	And I want you to know when it’s me, baby. That way, you and I will be playing our little game until the day we die.	要是我干的，我一定让你知道，宝贝。那样，你和我就会一直玩我们的小游戏，直到死的那天。
+D3_GEN_2nightSolitaryJokerTalk_ConvoOnePartBOptionOne_JOKER_060	夜间再访小丑/D3_GEN_2nightSolitaryJokerTalk_ConvoOnePartBOptionOne	小丑	Besides, the first rule of comedy is: never repeat a gag.	再说了，喜剧的第一条规矩就是：绝不重复同一个包袱。
+D3_GEN_2nightSolitaryJokerTalk_ConvoOnePartBOptionTwo_BATMN_010	夜间再访小丑/D3_GEN_2nightSolitaryJokerTalk_ConvoOnePartBOptionTwo	蝙蝠侠	How long have you been in solitary?	你在禁闭区关了多久？
+D3_GEN_2nightSolitaryJokerTalk_ConvoOnePartBOptionTwo_JOKER_020	夜间再访小丑/D3_GEN_2nightSolitaryJokerTalk_ConvoOnePartBOptionTwo	小丑	Ooh, look who's fishing for leads! Don't tell me I'm a suspect in whatever foul deeds you're investigating.	哦，看看是谁在套线索！你可别告诉我，不管你在查什么坏事，我都是嫌疑人。
+D3_GEN_2nightSolitaryJokerTalk_ConvoOnePartBOptionTwo_BATMN_030	夜间再访小丑/D3_GEN_2nightSolitaryJokerTalk_ConvoOnePartBOptionTwo	蝙蝠侠	You are always a suspect.	你永远都是嫌疑人。
+D3_GEN_2nightSolitaryJokerTalk_ConvoOnePartBOptionTwo_JOKER_040	夜间再访小丑/D3_GEN_2nightSolitaryJokerTalk_ConvoOnePartBOptionTwo	小丑	I bet you say that to all the girls. Unfortunately for you, Sherlock, I've been locked in here ever since you stopped me from exploding the warden.	我敢说你跟每个姑娘都这么讲。可惜啊，福尔摩斯，自从你阻止我炸掉典狱长，我就一直锁在这里。
+D3_GEN_2nightSolitaryJokerTalk_ConvoOnePartBOptionTwo_JOKER_050	夜间再访小丑/D3_GEN_2nightSolitaryJokerTalk_ConvoOnePartBOptionTwo	小丑	Funny, I didn’t think they’d throw me in the hole for failing to kill someone.	真好笑，我没想到，没杀成人也会被他们丢进禁闭室。
+D3_GEN_2nightSolitaryJokerTalk_ConvoOnePartC_BATMN_010	夜间再访小丑/D3_GEN_2nightSolitaryJokerTalk_ConvoOnePartC	蝙蝠侠	You have no idea what's going on in Gotham?	哥谭出了什么事，你一点都不知道？
+D3_GEN_2nightSolitaryJokerTalk_ConvoOnePartC_JOKER_020	夜间再访小丑/D3_GEN_2nightSolitaryJokerTalk_ConvoOnePartC	小丑	I mean honestly, you finally put the hurt on Gotham's criminal underworld and suddenly there's a brand-new rodent stealing your spotlight. Meanwhile, I’m boxed up like—	说真的，你总算重创了哥谭的黑社会，结果一转眼，冒出来一只全新的啮齿动物抢你的风头。而我呢，却被关在盒子里，像个——
+D3_GEN_2nightSolitaryJokerTalk_ConvoOnePartC_BATMN_030	夜间再访小丑/D3_GEN_2nightSolitaryJokerTalk_ConvoOnePartC	蝙蝠侠	Bats are not rodents.	蝙蝠不是啮齿动物。
+D3_GEN_2nightSolitaryJokerTalk_ConvoOnePartC_JOKER_040	夜间再访小丑/D3_GEN_2nightSolitaryJokerTalk_ConvoOnePartC	小丑	Ew. Bet you're fun at parties. Yeesh.	呃。你在派对上一定特别招人喜欢。真是的。
+D3_GEN_2nightSolitaryJokerTalk_ConvoOnePartD_ROBIN_010	夜间再访小丑/D3_GEN_2nightSolitaryJokerTalk_ConvoOnePartD	狱警罗宾斯	Shut up in there, willya?! It’s called SOLITARY confinement for a reason!	里面的给我闭嘴，行不行？！这里叫“单独”禁闭，是有道理的！
+D3_GEN_2nightSolitaryJokerTalk_ConvoOnePartD_JOKER_020	夜间再访小丑/D3_GEN_2nightSolitaryJokerTalk_ConvoOnePartD	小丑	Everyone’s a critic! Fine, fine, fine. Ahh, I need to get my beauty sleep anyway. Seems like I’m always a little pale ever since someone dropped me into a vat of acid. Huh?	谁都要来挑刺！好好好。啊，反正我也该睡美容觉了。自从有人把我丢进一大缸酸液，我好像总是有点苍白。嗯？
+D3_GEN_2nightSolitaryJokerTalk_ConvoOnePartD_BATMN_030	夜间再访小丑/D3_GEN_2nightSolitaryJokerTalk_ConvoOnePartD	蝙蝠侠	Enough talk for now.	今天说得够多了。
+D3_GEN_2nightSolitaryJokerTalk_ConvoTwoPartPrompt_JOKER_010	夜间再访小丑/D3_GEN_2nightSolitaryJokerTalk_ConvoTwoPartPrompt	小丑	Psst! Hey buddy, you awake? I haven’t heard the screws bustling around in a while. You know what that means?	嘘！嘿，哥们，你醒着吗？我好一会没听见看守走来走去了。你知道这意味着什么吗？
+D3_GEN_2nightSolitaryJokerTalk_ConvoTwoPartAOptionOne_JOKER_010	夜间再访小丑/D3_GEN_2nightSolitaryJokerTalk_ConvoTwoPartAOptionOne	小丑	Not the talkative type, huh. Serves me right for trying to make a friend.	不爱说话，嗯。想交个朋友，活该我碰钉子。
+D3_GEN_2nightSolitaryJokerTalk_ConvoTwoPartAOptionOne_JOKER_020	夜间再访小丑/D3_GEN_2nightSolitaryJokerTalk_ConvoTwoPartAOptionOne	小丑	Rassin’ frasssin’ Batman grumble mumble stuck in here consarn it mumble mutter SO! BORING!	叽里咕噜蝙蝠侠嘟嘟囔囔困在这该死的地方哼哼唧唧真是！太！无聊了！
+D3_GEN_2nightSolitaryJokerTalk_ConvoTwoPartAOptionTwo_BATMN_010	夜间再访小丑/D3_GEN_2nightSolitaryJokerTalk_ConvoTwoPartAOptionTwo	蝙蝠侠	That it’s time to get out of here.	意味着该离开这里了。
+D3_GEN_2nightSolitaryJokerTalk_ConvoTwoPartAOptionTwo_JOKER_020	夜间再访小丑/D3_GEN_2nightSolitaryJokerTalk_ConvoTwoPartAOptionTwo	小丑	That’s right! Slumber party! Truth or dare! You go first, but don’t ask where any bodies are buried!	没错！睡衣派对！真心话大冒险！你先来，不过别问我尸体埋在哪！
+D3_GEN_2nightSolitaryJokerTalk_ConvoTwoPartBOptionOne_BATMN_010	夜间再访小丑/D3_GEN_2nightSolitaryJokerTalk_ConvoTwoPartBOptionOne	蝙蝠侠	I need a way out of here.	我得想办法离开这里。
+D3_GEN_2nightSolitaryJokerTalk_ConvoTwoPartBOptionOne_JOKER_020	夜间再访小丑/D3_GEN_2nightSolitaryJokerTalk_ConvoTwoPartBOptionOne	小丑	Well, if your cell’s anything like mine, there’s a big metal door at one end. I’d try walking through it, it’s usually how people move between rooms when they don’t have a skylight to break.	这个嘛，要是你的牢房跟我的一样，那一头就有扇大铁门。我会试着从门里走出去，没有天窗可砸的时候，人们一般都是这样从一个房间走到另一个房间的。
+D3_GEN_2nightSolitaryJokerTalk_ConvoTwoPartBOptionOne_BATMN_030	夜间再访小丑/D3_GEN_2nightSolitaryJokerTalk_ConvoTwoPartBOptionOne	蝙蝠侠	Not funny. There has to be another way.	不好笑。一定还有别的办法。
+D3_GEN_2nightSolitaryJokerTalk_ConvoTwoPartBOptionOne_JOKER_040	夜间再访小丑/D3_GEN_2nightSolitaryJokerTalk_ConvoTwoPartBOptionOne	小丑	There is another way, but last time I tried it, they took my shoelaces.	是还有别的办法，不过我上次试的时候，他们把我的鞋带没收了。
+D3_GEN_2nightSolitaryJokerTalk_ConvoTwoPartBOptionOne_BATMN_050	夜间再访小丑/D3_GEN_2nightSolitaryJokerTalk_ConvoTwoPartBOptionOne	蝙蝠侠	You can borrow mine.	我的可以借你。
+D3_GEN_2nightSolitaryJokerTalk_ConvoTwoPartBOptionOne_JOKER_060	夜间再访小丑/D3_GEN_2nightSolitaryJokerTalk_ConvoTwoPartBOptionOne	小丑	Batman! Was that a joke?! And a dark one, too. Must be rubbin' off on you.	蝙蝠侠！你刚才是讲了个笑话吗？！还是个黑色笑话。你一定是跟我学坏了。
+D3_GEN_2nightSolitaryJokerTalk_ConvoTwoPartBOptionTwo_BATMN_010	夜间再访小丑/D3_GEN_2nightSolitaryJokerTalk_ConvoTwoPartBOptionTwo	蝙蝠侠	Where’s the Rat King?	鼠王在哪？
+D3_GEN_2nightSolitaryJokerTalk_ConvoTwoPartBOptionTwo_JOKER_020	夜间再访小丑/D3_GEN_2nightSolitaryJokerTalk_ConvoTwoPartBOptionTwo	小丑	Beats me! You’d think someone who wanted chaos and destruction throughout Gotham would’ve jumped at the chance to get me involved.	我哪知道！按说一个想让全哥谭陷入混乱和毁灭的人，应该抢着拉我入伙才对。
+D3_GEN_2nightSolitaryJokerTalk_ConvoTwoPartBOptionTwo_BATMN_030	夜间再访小丑/D3_GEN_2nightSolitaryJokerTalk_ConvoTwoPartBOptionTwo	蝙蝠侠	And he hasn’t?	他没有吗？
+D3_GEN_2nightSolitaryJokerTalk_ConvoTwoPartBOptionTwo_JOKER_040	夜间再访小丑/D3_GEN_2nightSolitaryJokerTalk_ConvoTwoPartBOptionTwo	小丑	Bats. Really. Do you think I’d be chatting this much with YOU if I had ANY other options? It’s always work, work, work.	蝙蝠仔。真的。你觉得我要是“还有”别的选择，会跟“你”聊这么多吗？你永远只有工作，工作，工作。
+D3_GEN_2nightSolitaryJokerTalk_ConvoTwoPartBOptionTwo_JOKER_050	夜间再访小丑/D3_GEN_2nightSolitaryJokerTalk_ConvoTwoPartBOptionTwo	小丑	You never ask how MY plans for killing sprees are going.	你从来不问“我的”连环杀人计划进展如何。
+D3_GEN_2nightSolitaryJokerTalk_ConvoTwoPartBOptionTwo_BATMN_060	夜间再访小丑/D3_GEN_2nightSolitaryJokerTalk_ConvoTwoPartBOptionTwo	蝙蝠侠	During the last riot, you left bombs all over the prison. You know where the Rat King is hiding.	上次暴动时，你在监狱里到处放了炸弹。你知道鼠王藏在哪。
+D3_GEN_2nightSolitaryJokerTalk_ConvoTwoPartBOptionTwo_JOKER_070	夜间再访小丑/D3_GEN_2nightSolitaryJokerTalk_ConvoTwoPartBOptionTwo	小丑	You know, persistence is one of your best qualities, but I’m being honest with you. I wouldn’t know the Rat King’s secret lair from a hole in the ground.	你知道吗，坚持不懈是你最大的优点之一，可我对你说的是实话。就算鼠王的秘密巢穴摆在我面前，我也只当是地上的一个洞。
+D3_GEN_2nightSolitaryJokerTalk_ConvoTwoPartC_ROBIN_010	夜间再访小丑/D3_GEN_2nightSolitaryJokerTalk_ConvoTwoPartC	狱警罗宾斯	Malone! You, uh...you got a visitor.	马龙！你，呃……有人来看你。
+D3_GEN_2nightSolitaryJokerTalk_ConvoTwoPartC_JOKER_020	夜间再访小丑/D3_GEN_2nightSolitaryJokerTalk_ConvoTwoPartC	小丑	Ooh, look who’s becoming a made man! Well, have fun with all that, “Matches.” See you soon.	哦，看看是谁要成正式帮派分子了！好吧，祝你玩得开心，“火柴”。回头见。
+D3_GEN_3nightSolitaryJokerTalk_ConvoOnePrompt_JOKER_010	夜间再访小丑/D3_GEN_3nightSolitaryJokerTalk_ConvoOnePrompt	小丑	Shave and a hair-cut...	刮刮脸，剪剪发……
+D3_GEN_3nightSolitaryJokerTalk_ConvoOnePromptIgnore_JOKER_010	夜间再访小丑/D3_GEN_3nightSolitaryJokerTalk_ConvoOnePromptIgnore	小丑	Suit yourself. It's bedtime anyway.	随你便。反正也该睡了。
+D3_GEN_3nightSolitaryJokerTalk_ConvoOnePromptResponse_JOKER_010	夜间再访小丑/D3_GEN_3nightSolitaryJokerTalk_ConvoOnePromptResponse	小丑	Two bits!	两毛五！
+D3_GEN_3nightSolitaryJokerTalk_ConvoOnePartA_JOKER_010	夜间再访小丑/D3_GEN_3nightSolitaryJokerTalk_ConvoOnePartA	小丑	Well, look who’s finally awake!	哎呀，看看是谁终于醒了！
+D3_GEN_3nightSolitaryJokerTalk_ConvoOnePartA_MATCH_020	夜间再访小丑/D3_GEN_3nightSolitaryJokerTalk_ConvoOnePartA	马龙	The hell you talkin' about? You some kinda Joker?	你在胡说什么？你是什么小丑吗？
+D3_GEN_3nightSolitaryJokerTalk_ConvoOnePartA_JOKER_030	夜间再访小丑/D3_GEN_3nightSolitaryJokerTalk_ConvoOnePartA	小丑	Hardly knew ‘er! Ah, nothing like an old friend to make the joint feel less...solitary.	没想到小丑竟是我自己！啊，有个老朋友在，这鬼地方就没那么……孤单了。
+D3_GEN_3nightSolitaryJokerTalk_ConvoOnePartA_MATCH_040	夜间再访小丑/D3_GEN_3nightSolitaryJokerTalk_ConvoOnePartA	马龙	"""Old friend?"" You got the wrong guy. Yeah, I'm pretty sure I'd remember meeting a freak like you."	“老朋友？”你认错人了。我敢肯定，见过你这种怪胎，我不会忘。
+D3_GEN_3nightSolitaryJokerTalk_ConvoOnePartA_JOKER_050	夜间再访小丑/D3_GEN_3nightSolitaryJokerTalk_ConvoOnePartA	小丑	Tut tut, Batsy-boo. The East End voice might fool the rest of these dimwits, but me? Tsk, tsk. Oh, you and I have something special.	啧啧，小蝙蝠宝贝。那套东区口音也许能骗过这里其他的笨蛋，可是骗我？啧，啧。哦，你和我之间，可是很特别的。
+D3_GEN_3nightSolitaryJokerTalk_ConvoOnePartA_BATMN_060	夜间再访小丑/D3_GEN_3nightSolitaryJokerTalk_ConvoOnePartA	蝙蝠侠	What do you want?	你想要什么？
+D3_GEN_3nightSolitaryJokerTalk_ConvoOnePartA_JOKER_070	夜间再访小丑/D3_GEN_3nightSolitaryJokerTalk_ConvoOnePartA	小丑	Right now? A gallon of gas, a book of matches, and a ham sandwich. But I'll settle for a little chit-chat.	现在吗？一加仑汽油，一盒火柴，外加一个火腿三明治。不过，随便聊聊我也行。
+D3_GEN_3nightSolitaryJokerTalk_ConvoOnePartA_JOKER_080	夜间再访小丑/D3_GEN_3nightSolitaryJokerTalk_ConvoOnePartA	小丑	Ever since the last riot down here, it's gotten so dreadfully boring.	自从上次这里闹过暴动，日子就无聊得要命。
+D3_GEN_3nightSolitaryJokerTalk_ConvoOnePartBOptionOne_BATMN_010	夜间再访小丑/D3_GEN_3nightSolitaryJokerTalk_ConvoOnePartBOptionOne	蝙蝠侠	The Rat King. What do you know?	鼠王。你知道什么？
+D3_GEN_3nightSolitaryJokerTalk_ConvoOnePartBOptionOne_JOKER_020	夜间再访小丑/D3_GEN_3nightSolitaryJokerTalk_ConvoOnePartBOptionOne	小丑	What, you expect me to solve the case for you? You're the detective.	怎么，你还指望我替你破案？你才是侦探。
+D3_GEN_3nightSolitaryJokerTalk_ConvoOnePartBOptionOne_BATMN_030	夜间再访小丑/D3_GEN_3nightSolitaryJokerTalk_ConvoOnePartBOptionOne	蝙蝠侠	And you're the maniac who tried to burn down the city.	而你是想把整座城市烧光的疯子。
+D3_GEN_3nightSolitaryJokerTalk_ConvoOnePartBOptionOne_JOKER_040	夜间再访小丑/D3_GEN_3nightSolitaryJokerTalk_ConvoOnePartBOptionOne	小丑	Look, I’d love to take credit for everything going on right now, but this one actually isn't me.	听着，现在发生的这一切，我倒是很想揽到自己名下，可这回还真不是我。
+D3_GEN_3nightSolitaryJokerTalk_ConvoOnePartBOptionOne_JOKER_050	夜间再访小丑/D3_GEN_3nightSolitaryJokerTalk_ConvoOnePartBOptionOne	小丑	And I want you to know when it’s me, baby. That way you and I will be playing our little game until the day we die.	要是我干的，我一定让你知道，宝贝。那样你和我就会一直玩我们的小游戏，直到死的那天。
+D3_GEN_3nightSolitaryJokerTalk_ConvoOnePartBOptionOne_JOKER_060	夜间再访小丑/D3_GEN_3nightSolitaryJokerTalk_ConvoOnePartBOptionOne	小丑	Besides, the first rule of comedy is: never repeat a gag.	再说了，喜剧的第一条规矩就是：绝不重复同一个包袱。
+D3_GEN_3nightSolitaryJokerTalk_ConvoOnePartBOptionTwo_BATMN_010	夜间再访小丑/D3_GEN_3nightSolitaryJokerTalk_ConvoOnePartBOptionTwo	蝙蝠侠	How long have you been in solitary?	你在禁闭区关了多久？
+D3_GEN_3nightSolitaryJokerTalk_ConvoOnePartBOptionTwo_JOKER_020	夜间再访小丑/D3_GEN_3nightSolitaryJokerTalk_ConvoOnePartBOptionTwo	小丑	Ooh, look who's fishing for leads! Don't tell me I'm a suspect in whatever foul deeds you're investigating.	哦，看看是谁在套线索！你可别告诉我，不管你在查什么坏事，我都是嫌疑人。
+D3_GEN_3nightSolitaryJokerTalk_ConvoOnePartBOptionTwo_BATMN_030	夜间再访小丑/D3_GEN_3nightSolitaryJokerTalk_ConvoOnePartBOptionTwo	蝙蝠侠	You are always a suspect.	你永远都是嫌疑人。
+D3_GEN_3nightSolitaryJokerTalk_ConvoOnePartBOptionTwo_JOKER_040	夜间再访小丑/D3_GEN_3nightSolitaryJokerTalk_ConvoOnePartBOptionTwo	小丑	Heh heh, I bet you say that to all the girls. Unfortunately for you, Sherlock, I've been locked in here ever since you stopped me from exploding the warden.	嘿嘿，我敢说你跟每个姑娘都这么讲。可惜啊，福尔摩斯，自从你阻止我炸掉典狱长，我就一直锁在这里。
+D3_GEN_3nightSolitaryJokerTalk_ConvoOnePartBOptionTwo_JOKER_050	夜间再访小丑/D3_GEN_3nightSolitaryJokerTalk_ConvoOnePartBOptionTwo	小丑	Funny, I didn’t think they’d throw me in the hole for failing to kill someone.	真好笑，我没想到，没杀成人也会被他们丢进禁闭室。
+D3_GEN_3nightSolitaryJokerTalk_ConvoOnePartC_BATMN_010	夜间再访小丑/D3_GEN_3nightSolitaryJokerTalk_ConvoOnePartC	蝙蝠侠	You have no idea what's going on in Gotham?	哥谭出了什么事，你一点都不知道？
+D3_GEN_3nightSolitaryJokerTalk_ConvoOnePartC_JOKER_020	夜间再访小丑/D3_GEN_3nightSolitaryJokerTalk_ConvoOnePartC	小丑	I mean honestly, you finally put the hurt on Gotham's criminal underworld and suddenly there's a brand-new rodent stealing your spotlight. Meanwhile, I’m boxed up like—	说真的，你总算重创了哥谭的黑社会，结果一转眼，冒出来一只全新的啮齿动物抢你的风头。而我呢，却被关在盒子里，像个——
+D3_GEN_3nightSolitaryJokerTalk_ConvoOnePartC_BATMN_030	夜间再访小丑/D3_GEN_3nightSolitaryJokerTalk_ConvoOnePartC	蝙蝠侠	Bats are not rodents.	蝙蝠不是啮齿动物。
+D3_GEN_3nightSolitaryJokerTalk_ConvoOnePartC_JOKER_040	夜间再访小丑/D3_GEN_3nightSolitaryJokerTalk_ConvoOnePartC	小丑	Ew. Bet you're fun at parties.	呃。你在派对上一定特别招人喜欢。
+D3_GEN_3nightSolitaryJokerTalk_ConvoOnePartD_ROBIN_010	夜间再访小丑/D3_GEN_3nightSolitaryJokerTalk_ConvoOnePartD	狱警罗宾斯	Shut up in there, willya?!	里面的给我闭嘴，行不行？！
+D3_GEN_3nightSolitaryJokerTalk_ConvoOnePartD_JOKER_020	夜间再访小丑/D3_GEN_3nightSolitaryJokerTalk_ConvoOnePartD	小丑	Everyone’s a critic! Fine, fine, fine. Ahh, I need to get my beauty sleep anyway. Seems like I’m always a little pale ever since someone dropped me into a vat of acid. Huh?	谁都要来挑刺！好好好。啊，反正我也该睡美容觉了。自从有人把我丢进一大缸酸液，我好像总是有点苍白。嗯？
+D3_GEN_3nightSolitaryJokerTalk_ConvoOnePartD_BATMN_030	夜间再访小丑/D3_GEN_3nightSolitaryJokerTalk_ConvoOnePartD	蝙蝠侠	Enough talk for now.	今天说得够多了。
+D3_GEN_3nightSolitaryJokerTalk_ConvoOnePartD_ROBIN_040	夜间再访小丑/D3_GEN_3nightSolitaryJokerTalk_ConvoOnePartD	狱警罗宾斯	Knock it off!	别闹了！
+D3_GEN_3nightSolitaryJokerTalk_ConvoOnePartD_ROBIN_050	夜间再访小丑/D3_GEN_3nightSolitaryJokerTalk_ConvoOnePartD	狱警罗宾斯	I said quiet!	我说安静！
+D3_GEN_3nightSolitaryJokerTalk_ConvoOnePartD_ROBIN_060	夜间再访小丑/D3_GEN_3nightSolitaryJokerTalk_ConvoOnePartD	狱警罗宾斯	Pipe down, jackass.	小声点，蠢货。
+D3_GEN_3nightSolitaryJokerTalk_ConvoOnePartD_ROBIN_070	夜间再访小丑/D3_GEN_3nightSolitaryJokerTalk_ConvoOnePartD	狱警罗宾斯	Will you shut up already?	你到底闭不闭嘴？
+D3_GEN_3nightSolitaryJokerTalk_ConvoOnePartD_ROBIN_080	夜间再访小丑/D3_GEN_3nightSolitaryJokerTalk_ConvoOnePartD	狱警罗宾斯	Hey! It’s called SOLITARY confinement for a reason!	嘿！这里叫“单独”禁闭，是有道理的！
+D3_GEN_3nightSolitaryJokerTalk_ConvoTwoPrompt_JOKER_010	夜间再访小丑/D3_GEN_3nightSolitaryJokerTalk_ConvoTwoPrompt	小丑	Knock knock!	咚咚咚！
+D3_GEN_3nightSolitaryJokerTalk_ConvoTwoPartAOptionOne_JOKER_010	夜间再访小丑/D3_GEN_3nightSolitaryJokerTalk_ConvoTwoPartAOptionOne	小丑	What, no more conversation? OK, solve the mystery on your own then! See if I care! I don’t need you anyway!	怎么，不聊了？行啊，那你自己破案去吧！看我在不在乎！反正我也不需要你！
+D3_GEN_3nightSolitaryJokerTalk_ConvoTwoPartAOptionOne_JOKER_020	夜间再访小丑/D3_GEN_3nightSolitaryJokerTalk_ConvoTwoPartAOptionOne	小丑	Didn’t our team-up last night mean anything to you?!	昨晚我们的联手，难道对你就没有一点意义吗？！
+D3_GEN_3nightSolitaryJokerTalk_ConvoTwoPartAOptionTwo_BATMN_010	夜间再访小丑/D3_GEN_3nightSolitaryJokerTalk_ConvoTwoPartAOptionTwo	蝙蝠侠	Joker.	小丑。
+D3_GEN_3nightSolitaryJokerTalk_ConvoTwoPartAOptionTwo_JOKER_020	夜间再访小丑/D3_GEN_3nightSolitaryJokerTalk_ConvoTwoPartAOptionTwo	小丑	No, no, no. You’re supposed to say, “Who’s there?” Do you really not know how this goes? Let’s try again. Knock knock!	不对，不对，不对。你应该说，“谁呀？”你真不知道这个怎么玩？再来一次。咚咚咚！
+D3_GEN_3nightSolitaryJokerTalk_ConvoTwoPartBOptionOne_BATMN_010	夜间再访小丑/D3_GEN_3nightSolitaryJokerTalk_ConvoTwoPartBOptionOne	蝙蝠侠	Who’s there?	谁呀？
+D3_GEN_3nightSolitaryJokerTalk_ConvoTwoPartBOptionOne_JOKER_020	夜间再访小丑/D3_GEN_3nightSolitaryJokerTalk_ConvoTwoPartBOptionOne	小丑	What? It’s me, the Joker. Eww, they must’ve hit you pretty hard before they threw you in here.	什么？是我啊，小丑。呃，他们把你丢进来之前，一定打得挺狠。
+D3_GEN_3nightSolitaryJokerTalk_ConvoTwoPartBOptionOne_JOKER_040	夜间再访小丑/D3_GEN_3nightSolitaryJokerTalk_ConvoTwoPartBOptionOne	小丑	Oh, don’t be like that. Not my fault you walked into it. Now, where were we?	哦，别这样。你自己撞上来的，可不怪我。好了，我们刚才说到哪了？
+D3_GEN_3nightSolitaryJokerTalk_ConvoTwoPartBOptionTwo_BATMN_010	夜间再访小丑/D3_GEN_3nightSolitaryJokerTalk_ConvoTwoPartBOptionTwo	蝙蝠侠	I don’t have time for jokes.	我没时间开玩笑。
+D3_GEN_3nightSolitaryJokerTalk_ConvoTwoPartBOptionTwo_JOKER_020	夜间再访小丑/D3_GEN_3nightSolitaryJokerTalk_ConvoTwoPartBOptionTwo	小丑	Well, well. It’s a shame they didn’t lock you up next to the Serious Conversationalist then, isn’t it?	哎呀呀。那真可惜，他们没把你关在“严肃谈话家”隔壁，对吧？
+D3_GEN_3nightSolitaryJokerTalk_ConvoTwoPartBOptionTwo_JOKER_030	夜间再访小丑/D3_GEN_3nightSolitaryJokerTalk_ConvoTwoPartBOptionTwo	小丑	Now what’s on your mind, sunshine?	好了，你在想什么呢，阳光男孩？
+D3_GEN_3nightSolitaryJokerTalk_ConvoTwoPartCOptionOne_BATMN_010	夜间再访小丑/D3_GEN_3nightSolitaryJokerTalk_ConvoTwoPartCOptionOne	蝙蝠侠	I need a way out of here.	我得想办法离开这里。
+D3_GEN_3nightSolitaryJokerTalk_ConvoTwoPartCOptionOne_JOKER_020	夜间再访小丑/D3_GEN_3nightSolitaryJokerTalk_ConvoTwoPartCOptionOne	小丑	Well, if your cell’s anything like mine, there’s a big metal door at one end. I’d try walking through it, it’s usually how people move between rooms when they don’t have a skylight to break.	这个嘛，要是你的牢房跟我的一样，那一头就有扇大铁门。我会试着从门里走出去，没有天窗可砸的时候，人们一般都是这样从一个房间走到另一个房间的。
+D3_GEN_3nightSolitaryJokerTalk_ConvoTwoPartCOptionOne_BATMN_030	夜间再访小丑/D3_GEN_3nightSolitaryJokerTalk_ConvoTwoPartCOptionOne	蝙蝠侠	Not funny. There has to be another way.	不好笑。一定还有别的办法。
+D3_GEN_3nightSolitaryJokerTalk_ConvoTwoPartCOptionOne_JOKER_040	夜间再访小丑/D3_GEN_3nightSolitaryJokerTalk_ConvoTwoPartCOptionOne	小丑	There is another way, but last time I tried it they took my shoelaces.	是还有别的办法，不过我上次试的时候，他们把我的鞋带没收了。
+D3_GEN_3nightSolitaryJokerTalk_ConvoTwoPartCOptionOne_BATMN_050	夜间再访小丑/D3_GEN_3nightSolitaryJokerTalk_ConvoTwoPartCOptionOne	蝙蝠侠	You can borrow mine.	我的可以借你。
+D3_GEN_3nightSolitaryJokerTalk_ConvoTwoPartCOptionOne_JOKER_060	夜间再访小丑/D3_GEN_3nightSolitaryJokerTalk_ConvoTwoPartCOptionOne	小丑	Batman! Was that a joke?! And a dark one, too. Must be rubbing off on you.	蝙蝠侠！你刚才是讲了个笑话吗？！还是个黑色笑话。你一定是跟我学坏了。
+D3_GEN_3nightSolitaryJokerTalk_ConvoTwoPartCOptionTwo_BATMN_010	夜间再访小丑/D3_GEN_3nightSolitaryJokerTalk_ConvoTwoPartCOptionTwo	蝙蝠侠	Where’s the Rat King?	鼠王在哪？
+D3_GEN_3nightSolitaryJokerTalk_ConvoTwoPartCOptionTwo_JOKER_020	夜间再访小丑/D3_GEN_3nightSolitaryJokerTalk_ConvoTwoPartCOptionTwo	小丑	Beats me! You’d think someone who wanted chaos and destruction throughout Gotham would’ve jumped at the chance to get me involved.	我哪知道！按说一个想让全哥谭陷入混乱和毁灭的人，应该抢着拉我入伙才对。
+D3_GEN_3nightSolitaryJokerTalk_ConvoTwoPartCOptionTwo_BATMN_030	夜间再访小丑/D3_GEN_3nightSolitaryJokerTalk_ConvoTwoPartCOptionTwo	蝙蝠侠	And he hasn’t?	他没有吗？
+D3_GEN_3nightSolitaryJokerTalk_ConvoTwoPartCOptionTwo_JOKER_040	夜间再访小丑/D3_GEN_3nightSolitaryJokerTalk_ConvoTwoPartCOptionTwo	小丑	Bats. Really. Do you think I’d be chatting this much with you if I had any other options? It’s always work, work, work.	蝙蝠仔。真的。你觉得我要是还有别的选择，会跟你聊这么多吗？你永远只有工作，工作，工作。
+D3_GEN_3nightSolitaryJokerTalk_ConvoTwoPartCOptionTwo_JOKER_050	夜间再访小丑/D3_GEN_3nightSolitaryJokerTalk_ConvoTwoPartCOptionTwo	小丑	You never ask how my plans for killing sprees are going.	你从来不问我的连环杀人计划进展如何。
+D3_GEN_3nightSolitaryJokerTalk_ConvoTwoPartCOptionTwo_BATMN_060	夜间再访小丑/D3_GEN_3nightSolitaryJokerTalk_ConvoTwoPartCOptionTwo	蝙蝠侠	During the last riot, you left bombs all over the prison. You know where the Rat King is hiding.	上次暴动时，你在监狱里到处放了炸弹。你知道鼠王藏在哪。
+D3_GEN_3nightSolitaryJokerTalk_ConvoTwoPartCOptionTwo_JOKER_070	夜间再访小丑/D3_GEN_3nightSolitaryJokerTalk_ConvoTwoPartCOptionTwo	小丑	You know, persistence is one of your best qualities, but I’m being honest with you. I wouldn’t know the Rat King’s secret lair from a hole in the ground.	你知道吗，坚持不懈是你最大的优点之一，可我对你说的是实话。就算鼠王的秘密巢穴摆在我面前，我也只当是地上的一个洞。
+D3_GEN_3nightSolitaryJokerTalk_ConvoTwoPartD_ROBIN_010	夜间再访小丑/D3_GEN_3nightSolitaryJokerTalk_ConvoTwoPartD	狱警罗宾斯	How many times I gotta tell you? This ain’t a damn social club!	我得跟你们说多少遍？这里不是什么该死的联谊俱乐部！
+D3_GEN_3nightSolitaryJokerTalk_ConvoTwoPartD_JOKER_020	夜间再访小丑/D3_GEN_3nightSolitaryJokerTalk_ConvoTwoPartD	小丑	Oh, cram it up your TYGER hole, Robbins. I don’t come to your job and commit unspeakable offenses against helpless victims, do I?	哦，塞回你的老虎屁眼里去吧，罗宾斯。我可没跑到你上班的地方，对无助的受害者犯下难以启齿的罪行，对吧？
+D3_GEN_3nightSolitaryJokerTalk_ConvoTwoPartD_JOKER_030	夜间再访小丑/D3_GEN_3nightSolitaryJokerTalk_ConvoTwoPartD	小丑	Oh, wait. I do. Well, hate to say it, “Matches,” but he’s got a point. We’ll chat later.	哦，等等。我还真干过。好吧，虽然不想承认，“火柴”，但他说得有道理。我们晚点再聊。
+D3_GEN_3nightSolitaryJokerTalk_ConvoTwoPartD_BATMN_040	夜间再访小丑/D3_GEN_3nightSolitaryJokerTalk_ConvoTwoPartD	蝙蝠侠	I won’t get anything else out of that clown. I need to rest, then focus on getting out of here.	我从那个小丑嘴里问不出别的了。我得休息，然后专心想办法离开这里。
+D3_GEN_3nightSolitaryJokerTalk_ConvoThreePrompt_JOKER_010	夜间再访小丑/D3_GEN_3nightSolitaryJokerTalk_ConvoThreePrompt	小丑	Psst! Hey buddy, you awake? I haven’t heard the screws bustling around in a while. You know what that means?	嘘！嘿，哥们，你醒着吗？我好一会没听见看守走来走去了。你知道这意味着什么吗？
+D3_GEN_3nightSolitaryJokerTalk_ConvoThreePartAOptionOne_JOKER_010	夜间再访小丑/D3_GEN_3nightSolitaryJokerTalk_ConvoThreePartAOptionOne	小丑	Oh! Not the talkative type, huh? Well, maybe you should detect some good icebreakers for the next time they throw you in the hole.	哦！你不爱说话，是吧？好吧，下次他们再把你丢进禁闭室，也许你该先侦查几句好的开场白。
+D3_GEN_3nightSolitaryJokerTalk_ConvoThreePartAOptionTwo_BATMN_010	夜间再访小丑/D3_GEN_3nightSolitaryJokerTalk_ConvoThreePartAOptionTwo	蝙蝠侠	That it’s time to get out of here.	意味着该离开这里了。
+D3_GEN_3nightSolitaryJokerTalk_ConvoThreePartAOptionTwo_JOKER_020	夜间再访小丑/D3_GEN_3nightSolitaryJokerTalk_ConvoThreePartAOptionTwo	小丑	That’s right! Slumber party! Truth or dare! You go first, but don’t ask where any bodies are buried!	没错！睡衣派对！真心话大冒险！你先来，不过别问我尸体埋在哪！
+D3_GEN_3nightSolitaryJokerTalk_ConvoThreePartBOptionOne_BATMN_010	夜间再访小丑/D3_GEN_3nightSolitaryJokerTalk_ConvoThreePartBOptionOne	蝙蝠侠	What do you know about Dr. Quinzel?	奎泽尔医生的事，你知道多少？
+D3_GEN_3nightSolitaryJokerTalk_ConvoThreePartBOptionOne_JOKER_020	夜间再访小丑/D3_GEN_3nightSolitaryJokerTalk_ConvoThreePartBOptionOne	小丑	Let's see, Dr. Quin— Ooh, the blondie? Is she still working here? Well, if you ask me, she could really use a career change. I don't suppose you know anyone who's hiring?	让我想想，奎泽——哦，那个金发妞？她还在这上班？要我说，她真该换份工作了。你大概也不认识什么在招人的吧？
+D3_GEN_3nightSolitaryJokerTalk_ConvoThreePartBOptionOne_JOKER_030	夜间再访小丑/D3_GEN_3nightSolitaryJokerTalk_ConvoThreePartBOptionOne	小丑	Ooh! Maybe she could be your little sidekick!	哦！也许她可以做你的小跟班！
+D3_GEN_3nightSolitaryJokerTalk_ConvoThreePartBOptionOne_BATMN_040	夜间再访小丑/D3_GEN_3nightSolitaryJokerTalk_ConvoThreePartBOptionOne	蝙蝠侠	I work alone.	我单独行动。
+D3_GEN_3nightSolitaryJokerTalk_ConvoThreePartBOptionOne_JOKER_050	夜间再访小丑/D3_GEN_3nightSolitaryJokerTalk_ConvoThreePartBOptionOne	小丑	Oh, come on! The Adventures of Batsy and Doctor Ditz! It'll play great with the tweens.	哦，拜托！“小蝙蝠与傻妞医生历险记”！小朋友们准爱看。
+D3_GEN_3nightSolitaryJokerTalk_ConvoThreePartBOptionOne_BATMN_060	夜间再访小丑/D3_GEN_3nightSolitaryJokerTalk_ConvoThreePartBOptionOne	蝙蝠侠	No.	不行。
+D3_GEN_3nightSolitaryJokerTalk_ConvoThreePartBOptionOne_JOKER_070	夜间再访小丑/D3_GEN_3nightSolitaryJokerTalk_ConvoThreePartBOptionOne	小丑	Teh. Fine, fine. If you’re too uptight to give the girl a chance, well, one man’s trash is another man’s treasure.	嘿。好吧，好吧。既然你这么死板，不肯给那姑娘一个机会，那么，一个人的垃圾，就是另一个人的宝贝。
+D3_GEN_3nightSolitaryJokerTalk_ConvoThreePartBOptionTwo_BATMN_010	夜间再访小丑/D3_GEN_3nightSolitaryJokerTalk_ConvoThreePartBOptionTwo	蝙蝠侠	What do you know about Dr. Crane?	克莱恩医生的事，你知道多少？
+D3_GEN_3nightSolitaryJokerTalk_ConvoThreePartBOptionTwo_JOKER_020	夜间再访小丑/D3_GEN_3nightSolitaryJokerTalk_ConvoThreePartBOptionTwo	小丑	Ooh, Dr. Crane, is it? Fine fellow. Really...turned this place around. The good doctor and I had some fascinating discussions.	哦，克莱恩医生，是吧？人不错。真的……让这地方焕然一新。这位好医生和我有过几次引人入胜的讨论。
+D3_GEN_3nightSolitaryJokerTalk_ConvoThreePartBOptionTwo_BATMN_030	夜间再访小丑/D3_GEN_3nightSolitaryJokerTalk_ConvoThreePartBOptionTwo	蝙蝠侠	You're his patient?	你是他的病人？
+D3_GEN_3nightSolitaryJokerTalk_ConvoThreePartBOptionTwo_JOKER_040	夜间再访小丑/D3_GEN_3nightSolitaryJokerTalk_ConvoThreePartBOptionTwo	小丑	Or he's mine, heh? Oh, kidding, primarily, we're just colleagues. It's rare to meet someone with such a passion for chemistry in a place like this.	说不定他才是我的病人呢？哦，开玩笑，主要嘛，我们只是同行。在这种地方，难得遇见一个对化学这么有热情的人。
+D3_GEN_3nightSolitaryJokerTalk_ConvoThreePartBOptionThree_BATMN_010	夜间再访小丑/D3_GEN_3nightSolitaryJokerTalk_ConvoThreePartBOptionThree	蝙蝠侠	What do you know about TYGER?	TYGER的事，你知道多少？
+D3_GEN_3nightSolitaryJokerTalk_ConvoThreePartBOptionThree_JOKER_020	夜间再访小丑/D3_GEN_3nightSolitaryJokerTalk_ConvoThreePartBOptionThree	小丑	Hmm, well, they're surprisingly good at keeping me in this little room for weeks at a time.	嗯，好吧，他们把我在这小房间里一关就是几个星期，这一手倒是出奇地在行。
+D3_GEN_3nightSolitaryJokerTalk_ConvoThreePartBOptionThree_JOKER_030	夜间再访小丑/D3_GEN_3nightSolitaryJokerTalk_ConvoThreePartBOptionThree	小丑	Frankie Boles has a baby on the way and he’s actually sure it’s his. Oh, and I heard you were a bit of a jerk to Captain Bolton, huh?	弗兰基·波尔斯快当爸爸了，他还真就确定孩子是他的。哦，我还听说你对博尔顿队长不太客气，是不是？
+D3_GEN_3nightSolitaryJokerTalk_ConvoThreePartBOptionThree_JOKER_040	夜间再访小丑/D3_GEN_3nightSolitaryJokerTalk_ConvoThreePartBOptionThree	小丑	A real shocker, considering your mutual affinity for police brutality.	真叫人吃惊，毕竟你们俩都那么热爱警察暴力。
+D3_GEN_3nightSolitaryJokerTalk_ConvoThreePartBOptionThree_BATMN_050	夜间再访小丑/D3_GEN_3nightSolitaryJokerTalk_ConvoThreePartBOptionThree	蝙蝠侠	Bolton is a sadist. I fight to stop people from hurting others, not because I enjoy it.	博尔顿是虐待狂。我战斗是为了阻止人们伤害别人，不是因为我享受它。
+D3_GEN_3nightSolitaryJokerTalk_ConvoThreePartBOptionThree_JOKER_060	夜间再访小丑/D3_GEN_3nightSolitaryJokerTalk_ConvoThreePartBOptionThree	小丑	And that's the second time you've lied to me since you got here. You know this really would be easier if we could just be honest with each other.	这是你来这里以后，第二次对我撒谎了。你知道吗，要是我们能彼此坦诚，事情真的会容易得多。
+D3_GEN_3nightSolitaryJokerTalk_ConvoThreePartC_BATMN_010	夜间再访小丑/D3_GEN_3nightSolitaryJokerTalk_ConvoThreePartC	蝙蝠侠	If you know something about the Rat King, tell me. You could be his next target.	关于鼠王，你要是知道什么，就告诉我。他下一个目标可能就是你。
+D3_GEN_3nightSolitaryJokerTalk_ConvoThreePartC_JOKER_020	夜间再访小丑/D3_GEN_3nightSolitaryJokerTalk_ConvoThreePartC	小丑	Oh, heaven forfend! I certainly hope no one breaks me out of solitary to try and recruit me for the Day of Wrath!	哦，老天保佑！我可千万不希望有谁把我从禁闭区劫出去，拉我去参加愤怒之日！
+D3_GEN_3nightSolitaryJokerTalk_ConvoThreePartC_JOKER_030	夜间再访小丑/D3_GEN_3nightSolitaryJokerTalk_ConvoThreePartC	小丑	"And they say you're not funny. Thanks for the laughs, Bat—ooh, I mean ""Matches."" Wink!"	他们还说你不好笑。谢谢你逗我开心，蝙——哦，我是说，“火柴”。眨眼！
+D3_GEN_3nightSolitaryJokerTalk_ConvoThreePartC_JOKER_040	夜间再访小丑/D3_GEN_3nightSolitaryJokerTalk_ConvoThreePartC	小丑	Now what’s next…spin the bottle? Kind of difficult with a concrete wall between us. Now don’t go putting my hand in a bowl of water while I sleep!	接下来玩什么……转瓶子？中间隔着水泥墙，有点难办。你可别趁我睡着，把我的手放进水盆里！
+D3_GEN_3nightSolitaryJokerTalk_ConvoThreePartC_BATMN_050	夜间再访小丑/D3_GEN_3nightSolitaryJokerTalk_ConvoThreePartC	蝙蝠侠	This isn’t funny, Joker. People are going to—	这不好笑，小丑。会有人——
+D3_GEN_3nightSolitaryJokerTalk_ConvoThreePartD_ROBIN_010	夜间再访小丑/D3_GEN_3nightSolitaryJokerTalk_ConvoThreePartD	狱警罗宾斯	Malone! You, uh...you got a visitor.	马龙！你，呃……有人来看你。
+D3_GEN_JokerSolitaryIdle_IdleLines_JOKER_010	夜间再访小丑/D3_GEN_JokerSolitaryIdle_IdleLines	小丑	Not really the curious type, are you?	你这人不怎么好奇，是吧？
+D3_GEN_JokerSolitaryIdle_IdleLines_JOKER_020	夜间再访小丑/D3_GEN_JokerSolitaryIdle_IdleLines	小丑	I spy with my little eye, something that starts with…solitary.	来玩猜东西吧。我看见一样东西，打头的字是……禁闭。
+D3_GEN_JokerSolitaryIdle_IdleLines_JOKER_030	夜间再访小丑/D3_GEN_JokerSolitaryIdle_IdleLines	小丑	There…there aren’t any other clowns out there killing people, are there?	外面……外面没有别的小丑在杀人吧？
+D3_GEN_JokerSolitaryIdle_IdleLines_JOKER_040	夜间再访小丑/D3_GEN_JokerSolitaryIdle_IdleLines	小丑	You know, out in Gotham, a place like this would run three grand a month!	你知道吗，在哥谭，这样的房子一个月得三千块！
+D3_GEN_JokerSolitaryIdle_IdleLines_JOKER_050	夜间再访小丑/D3_GEN_JokerSolitaryIdle_IdleLines	小丑	You know what would really brighten this place up? A couple of succulents. Or maybe a ficus. Oh, who am I kidding? I can't keep anything alive.	你知道什么能让这地方亮堂起来吗？几盆多肉。或者来盆榕树。哦，我骗谁呢？我什么都养不活。
+D3_GEN_JokerSolitaryIdle_IdleLines_JOKER_060	夜间再访小丑/D3_GEN_JokerSolitaryIdle_IdleLines	小丑	Solitary ain't so bad, you know. I’ve been using the time to work on my screenplay. It’s called “Stabbing Commissioner Gordon with a Hundred Cocktail Forks.” Kind of a coming-of-age thing with a little rom-com thrown in there.	其实禁闭区也没那么糟。我一直在利用这段时间写我的剧本。剧名叫“用一百把鸡尾酒叉捅死戈登局长”。算是成长故事，再加一点浪漫喜剧。
+D3_GEN_JokerSolitaryIdle_IdleLines_JOKER_070	夜间再访小丑/D3_GEN_JokerSolitaryIdle_IdleLines	小丑	Say, you seen this stuff about Venom? Tell me, who are the marketing wizards who came up with that one, huh?	话说，你见过这个叫“毒液”的东西吗？告诉我，想出这名字的是哪位营销天才啊？
+D3_GEN_JokerSolitaryIdle_IdleLines_JOKER_080	夜间再访小丑/D3_GEN_JokerSolitaryIdle_IdleLines	小丑	I’ve been working on some bits for my tight five. A-hem. Take my knife…please! Hm? Huh? Hello? Is this thing on? Ugh, tough crowd.	我一直在打磨我的五分钟段子。咳咳。把我的刀拿走吧……求求你了！嗯？嗯？喂？话筒开着吗？呃，今天的观众真难伺候。
+D3_GEN_JokerSolitaryIdle_Song_JOKER_010	夜间再访小丑/D3_GEN_JokerSolitaryIdle_Song	小丑	Say what you will, but the acoustics in here are fantastic. ECHO!	别的不说，这里的回音效果真是棒极了。回音！
+D3_GEN_JokerSolitaryIdle_Song_JOKER_020	夜间再访小丑/D3_GEN_JokerSolitaryIdle_Song	小丑	I am the very model of a modern clown-faced murderer\nMy plans for Gotham City will grow deadly and absurder-er\nI do some of my killing with a smile making chemical\nMy battles with the Batman are vi-o-lent and polemical\nAsk about Harleen and I will say that I’ve never heard of her	我就是现代小丑脸杀手的最佳典范\n我对哥谭的计划越来越要命又荒诞\n有时我杀人用上让人发笑的药丸\n我跟蝙蝠侠的战斗又火爆又难缠\n要问起哈琳，我会说跟她素未谋面
+D3_GEN_JokerSolitaryIdle_Song_JOKER_040	夜间再访小丑/D3_GEN_JokerSolitaryIdle_Song	小丑	Ohhhhhhhh, I am the very model of a modern clown-faced murderer! Huh? Ugh...	哦——我就是现代小丑脸杀手的最佳典范！嗯？呃……
+D3_GEN_TalkToFalcone_FALCN_005	法尔科内寻找马龙/D3_GEN_TalkToFalcone	卡迈恩·法尔科内	Matches Malone.	“火柴”马龙。
+D3_GEN_TalkToFalcone_FALCN_006	法尔科内寻找马龙/D3_GEN_TalkToFalcone	卡迈恩·法尔科内	I smell a rat!	我闻到老鼠味了！
+D3_GEN_TalkToFalcone_FALCN_010	法尔科内寻找马龙/D3_GEN_TalkToFalcone	卡迈恩·法尔科内	Not you kid.	不是说你，孩子。
+D3_GEN_TalkToFalcone_FALCN_013	法尔科内寻找马龙/D3_GEN_TalkToFalcone	卡迈恩·法尔科内	You’re a standup guy.	你是个讲义气的人。
+D3_GEN_TalkToFalcone_FALCN_017	法尔科内寻找马龙/D3_GEN_TalkToFalcone	卡迈恩·法尔科内	One person in this whole stinking world I can trust.	这个臭气熏天的世界上，我唯一能信任的人。
+D3_GEN_TalkToFalcone_FALCN_020	法尔科内寻找马龙/D3_GEN_TalkToFalcone	卡迈恩·法尔科内	You saved my life.	你救了我的命。
+D3_GEN_TalkToFalcone_FALCN_025	法尔科内寻找马龙/D3_GEN_TalkToFalcone	卡迈恩·法尔科内	I'm here to repay the debt.	我是来还你这个人情的。
+D3_GEN_TalkToFalcone_MATCH_030	法尔科内寻找马龙/D3_GEN_TalkToFalcone	马龙	Then get me the hell out of here.	那就把我弄出去。
+D3_GEN_TalkToFalcone_FALCN_040	法尔科内寻找马龙/D3_GEN_TalkToFalcone	卡迈恩·法尔科内	Oh, I am.	哦，我正要这么做。
+D3_GEN_TalkToFalcone_FALCN_043	法尔科内寻找马龙/D3_GEN_TalkToFalcone	卡迈恩·法尔科内	Cause you and me got a job to do.	因为你跟我有件活要干。
+D3_GEN_TalkToFalcone_FALCN_047	法尔科内寻找马龙/D3_GEN_TalkToFalcone	卡迈恩·法尔科内	Together.	一起干。
+D3_GEN_TalkToFalcone_MATCH_060	法尔科内寻找马龙/D3_GEN_TalkToFalcone	马龙	Jeez, man. You all right?	天哪，伙计。你没事吧？
+D3_GEN_TalkToFalcone_FALCN_070	法尔科内寻找马龙/D3_GEN_TalkToFalcone	卡迈恩·法尔科内	Sorry.	抱歉。
+D3_GEN_TalkToFalcone_FALCN_075	法尔科内寻找马龙/D3_GEN_TalkToFalcone	卡迈恩·法尔科内	I haven't felt this way since I helped my kid Alberto with his 3rd grade science project.	自从帮我儿子阿尔贝托做三年级的科学作业以后，我就没有过这种感觉了。
+D3_GEN_TalkToFalcone_FALCN_080	法尔科内寻找马龙/D3_GEN_TalkToFalcone	卡迈恩·法尔科内	It turned out awful.	最后做得一塌糊涂。
+D3_GEN_TalkToFalcone_FALCN_085	法尔科内寻找马龙/D3_GEN_TalkToFalcone	卡迈恩·法尔科内	Like Alberto, but—	就像阿尔贝托一样，不过——
+D3_GEN_TalkToFalcone_MATCH_090	法尔科内寻找马龙/D3_GEN_TalkToFalcone	马龙	Falcone, what's the job?	法尔科内，是什么活？
+D3_GEN_TalkToFalcone_FALCN_100	法尔科内寻找马龙/D3_GEN_TalkToFalcone	卡迈恩·法尔科内	Not here.	别在这说。
+D3_GEN_TalkToFalcone_FALCN_110	法尔科内寻找马龙/D3_GEN_TalkToFalcone	卡迈恩·法尔科内	The walls have ears.	隔墙有耳。
+D3_GEN_TalkToFalcone_FALCN_120	法尔科内寻找马龙/D3_GEN_TalkToFalcone	卡迈恩·法尔科内	Speaking of which...	说到耳朵……
+D3_GEN_TalkToFalcone_FALCN_125	法尔科内寻找马龙/D3_GEN_TalkToFalcone	卡迈恩·法尔科内	...put this in one of yours.	……把这个塞进你的耳朵里。
+D3_GEN_TalkToFalcone_FALCN_130	法尔科内寻找马龙/D3_GEN_TalkToFalcone	卡迈恩·法尔科内	In a second, a guard will let you out of your cell.	等一下会有守卫放你出牢房。
+D3_GEN_TalkToFalcone_FALCN_140	法尔科内寻找马龙/D3_GEN_TalkToFalcone	卡迈恩·法尔科内	We'll be in touch after that.	之后我们会联系你。
+D3_GEN_TalkToFalcone_Nudge_FALCN_010	法尔科内寻找马龙/D3_GEN_TalkToFalcone_Nudge	卡迈恩·法尔科内	Take the earpiece.	把耳机拿去。
+D3_GEN_TalkToFalcone_Nudge_FALCN_020	法尔科内寻找马龙/D3_GEN_TalkToFalcone_Nudge	卡迈恩·法尔科内	Malone. Earpiece.	马龙。耳机。
+D3_GEN_TalkToFalcone_Nudge_FALCN_030	法尔科内寻找马龙/D3_GEN_TalkToFalcone_Nudge	卡迈恩·法尔科内	You want out or not? Take the damn earpiece.	你到底想不想出去？拿上那该死的耳机。
+D3_GEN_TalkToFalcone_Nudge_FALCN_040	法尔科内寻找马龙/D3_GEN_TalkToFalcone_Nudge	卡迈恩·法尔科内	Put it in yer ear.	塞进你耳朵里。
+D3_GEN_TalkToFalcone_Nudge_FALCN_050	法尔科内寻找马龙/D3_GEN_TalkToFalcone_Nudge	卡迈恩·法尔科内	It's called an earpiece. Put it in.	这东西叫耳机。戴上。
+D3_GEN_TalkToFalcone_Nudge_FALCN_060	法尔科内寻找马龙/D3_GEN_TalkToFalcone_Nudge	卡迈恩·法尔科内	Earpiece. In yer ear, Malone.	耳机。戴到耳朵里，马龙。
+D3_GEN_SolitaryCell_GuardIntro_HOBBS_010	获释，途经黑面具/D3_GEN_SolitaryCell_GuardIntro	狱警霍布斯	Out you go, Malone. Guess it pays to have powerful friends.	出来吧，马龙。看来有几个有权有势的朋友就是好。
+D3_GEN_SolitaryCell_BlackMaskIntro_MATCH_010	获释，途经黑面具/D3_GEN_SolitaryCell_BlackMaskIntro	马龙	Knock knock.	咚咚咚。
+D3_GEN_SolitaryCell_BlackMaskIntro_MATCH_020	获释，途经黑面具/D3_GEN_SolitaryCell_BlackMaskIntro	马龙	Anybody home?	有人在家吗？
+D3_GEN_SolitaryCell_BlackMaskIntro_MATCH_030	获释，途经黑面具/D3_GEN_SolitaryCell_BlackMaskIntro	马龙	You in there?	你在里面吗？
+D3_GEN_SolitaryCell_BlackMaskIntro_MATCH_040	获释，途经黑面具/D3_GEN_SolitaryCell_BlackMaskIntro	马龙	Hey, I wanna talk for a second.	嘿，我想聊两句。
+D3_GEN_SolitaryCell_BlackMaskIntro_MATCH_050	获释，途经黑面具/D3_GEN_SolitaryCell_BlackMaskIntro	马龙	You up for a chat?	你想聊聊吗？
+D3_GEN_SolitaryCell_BlackMaskPartA_BKMSK_010	获释，途经黑面具/D3_GEN_SolitaryCell_BlackMaskPartA	黑面具	Hey! Malone, right? Let’s talk.	嘿！马龙，对吧？咱们聊聊。
+D3_GEN_SolitaryCell_BlackMaskPartA_MATCH_020	获释，途经黑面具/D3_GEN_SolitaryCell_BlackMaskPartA	马龙	All right. I'm listening.	行。我听着。
+D3_GEN_SolitaryCell_BlackMaskPartA_BKMSK_030	获释，途经黑面具/D3_GEN_SolitaryCell_BlackMaskPartA	黑面具	Only a coupla’ days and you're already in with Falcone, huh?	才来几天，你就已经跟法尔科内搭上了？
+D3_GEN_SolitaryCell_BlackMaskPartA_BKMSK_040	获释，途经黑面具/D3_GEN_SolitaryCell_BlackMaskPartA	黑面具	You work fast, kid. I respect that.	你动作挺快，孩子。我佩服。
+D3_GEN_SolitaryCell_BlackMaskPartBOptionA_MATCH_010	获释，途经黑面具/D3_GEN_SolitaryCell_BlackMaskPartBOptionA	马龙	Sionis. I know your reputation.	西昂尼斯。我听过你的名声。
+D3_GEN_SolitaryCell_BlackMaskPartBOptionA_BKMSK_020	获释，途经黑面具/D3_GEN_SolitaryCell_BlackMaskPartBOptionA	黑面具	Then you know that no matter what Falcone, Cobblepot, or any of these freakshows say, my family still runs this town.	那你就该知道，不管法尔科内，科波特还是这些怪物说什么，这座城市还是我们家说了算。
+D3_GEN_SolitaryCell_BlackMaskPartBOptionA_MATCH_030	获释，途经黑面具/D3_GEN_SolitaryCell_BlackMaskPartBOptionA	马龙	That so? Must be tough to run Gotham from a windowless shitbox.	是吗？待在没窗户的破屎盒子里管哥谭，一定很辛苦吧。
+D3_GEN_SolitaryCell_BlackMaskPartBOptionB_MATCH_010	获释，途经黑面具/D3_GEN_SolitaryCell_BlackMaskPartBOptionB	马龙	Black Mask. Didn't you used to be somebody?	黑面具。你以前不是个人物吗？
+D3_GEN_SolitaryCell_BlackMaskPartBOptionB_BKMSK_020	获释，途经黑面具/D3_GEN_SolitaryCell_BlackMaskPartBOptionB	黑面具	Heh. Ya got guts, Malone. Don’t make me cut 'em out and feed 'em to you.	嘿。你有胆，马龙。别逼我把你的胆挖出来喂给你吃。
+D3_GEN_SolitaryCell_BlackMaskPartC_BKMSK_010	获释，途经黑面具/D3_GEN_SolitaryCell_BlackMaskPartC	黑面具	Look. I admit it. I lost everything. Joker and the Bat made sure of that.	听着。我承认。我什么都没了。小丑和那只蝙蝠干的好事。
+D3_GEN_SolitaryCell_BlackMaskPartC_BKMSK_020	获释，途经黑面具/D3_GEN_SolitaryCell_BlackMaskPartC	黑面具	But here’s the thing with rock bottom: the only way is up.	但跌到谷底有个好处：接下来只能往上走。
+D3_GEN_SolitaryCell_BlackMaskPartC_BKMSK_030	获释，途经黑面具/D3_GEN_SolitaryCell_BlackMaskPartC	黑面具	Hell, with a smart guy like you? I can take it all back.	要是有你这样的聪明人帮忙？我能把一切都夺回来。
+D3_GEN_SolitaryCell_BlackMaskPartC_MATCH_040	获释，途经黑面具/D3_GEN_SolitaryCell_BlackMaskPartC	马龙	What, like a sidekick?	什么，当你的跟班？
+D3_GEN_SolitaryCell_BlackMaskPartC_BKMSK_050	获释，途经黑面具/D3_GEN_SolitaryCell_BlackMaskPartC	黑面具	More like an...associate. All you gotta do is find something sharp, and carve that clown a second smile.	更像是……合伙人。你只要找件锋利的东西，给那个小丑刻上第二道笑容。
+D3_GEN_SolitaryCell_BlackMaskPartC_MATCH_060	获释，途经黑面具/D3_GEN_SolitaryCell_BlackMaskPartC	马龙	Nah. I work alone.	算了。我单独行动。
+D3_GEN_SolitaryCell_BlackMaskMatchesLeaves_BKMSK_010	获释，途经黑面具/D3_GEN_SolitaryCell_BlackMaskMatchesLeaves	黑面具	You’ll regret this, Malone!	你会后悔的，马龙！
+D3_GEN_SolitaryCell_BlackMaskMatchesLeaves_BKMSK_020	获释，途经黑面具/D3_GEN_SolitaryCell_BlackMaskMatchesLeaves	黑面具	The Sionis name is gonna mean something again real soon, only you won't be around to see it!	西昂尼斯这个名字很快又会响当当的，只是你活不到那时候了！
+D3_GEN_SolitaryCell_BlackMaskMatchesReturns_BKMSK_010	获释，途经黑面具/D3_GEN_SolitaryCell_BlackMaskMatchesReturns	黑面具	I get outta here, we’re gonna have a long chat. Maybe use a power drill to...make my point.	等我出去，咱们得好好聊聊。也许用上电钻……好把话说“透”。
+D3_GEN_SolitaryCell_FireFlyProx_FRFLY_010	途经萤火虫/D3_GEN_SolitaryCell_FireFlyProx	萤火虫	"Hey. Did I hear 'em call you ""Matches?"""	嘿。我刚才是不是听见他们叫你“火柴”？
+D3_GEN_SolitaryCell_FireFlyPartA_MATCH_010	途经萤火虫/D3_GEN_SolitaryCell_FireFlyPartA	马龙	You got a problem with that?	你有意见？
+D3_GEN_SolitaryCell_FireFlyPartA_FRFLY_020	途经萤火虫/D3_GEN_SolitaryCell_FireFlyPartA	萤火虫	No problem, friend. In fact, I like it. Not a bad nickname for a...fellow firebug.	没意见，朋友。说实话，我喜欢。对一个……纵火同好来说，这绰号不赖。
+D3_GEN_SolitaryCell_FireFlyPartA_MATCH_030	途经萤火虫/D3_GEN_SolitaryCell_FireFlyPartA	马龙	“Alleged.”	是“涉嫌”。
+D3_GEN_SolitaryCell_FireFlyPartA_FRFLY_040	途经萤火虫/D3_GEN_SolitaryCell_FireFlyPartA	萤火虫	Ha. What'd you allegedly torch?	哈。那你涉嫌烧了什么？
+D3_GEN_SolitaryCell_FireFlyPartBOptionA_MATCH_010	途经萤火虫/D3_GEN_SolitaryCell_FireFlyPartBOptionA	马龙	That spotlight the cops use to call Batman.	警察用来叫蝙蝠侠的那盏探照灯。
+D3_GEN_SolitaryCell_FireFlyPartBOptionA_FRFLY_020	途经萤火虫/D3_GEN_SolitaryCell_FireFlyPartBOptionA	萤火虫	Oh, buddy! A man after my own heart. Name's Garfield Lynns.	哦，哥们！咱们真是同道中人。我叫加菲尔德·林斯。
+D3_GEN_SolitaryCell_FireFlyPartBOptionA_MATCH_030	途经萤火虫/D3_GEN_SolitaryCell_FireFlyPartBOptionA	马龙	Yeah, I heard of you. You tried to blow up Pioneer's Bridge.	嗯，我听说过你。你想炸掉先锋桥。
+D3_GEN_SolitaryCell_FireFlyPartBOptionA_FRFLY_040	途经萤火虫/D3_GEN_SolitaryCell_FireFlyPartBOptionA	萤火虫	Woulda been my masterpiece if not for the Bat. A glorious molten funeral pyre. Coulda watched it for hours.	要不是那只蝙蝠，那会是我的杰作。一座烧熔了的火葬堆，多么辉煌。我能看上好几个小时。
+D3_GEN_SolitaryCell_FireFlyPartBOptionA_MATCH_050	途经萤火虫/D3_GEN_SolitaryCell_FireFlyPartBOptionA	马龙	Jeez. That what landed you in the hole?	天哪。你就是因为这个进禁闭室的？
+D3_GEN_SolitaryCell_FireFlyPartBOptionB_MATCH_010	途经萤火虫/D3_GEN_SolitaryCell_FireFlyPartBOptionB	马龙	None of your business.	关你什么事。
+D3_GEN_SolitaryCell_FireFlyPartBOptionB_FRFLY_020	途经萤火虫/D3_GEN_SolitaryCell_FireFlyPartBOptionB	萤火虫	C'mon, at least let a fellow artist imagine something nice going up in flames.	别这样，至少让同行艺术家想象一下，有什么好东西烧起来的样子。
+D3_GEN_SolitaryCell_FireFlyPartBOptionB_FRFLY_030	途经萤火虫/D3_GEN_SolitaryCell_FireFlyPartBOptionB	萤火虫	Been down here for months without a spark of inspiration.	我在这底下待了几个月，连一点灵感的火花都没有。
+D3_GEN_SolitaryCell_FireFlyPartBOptionB_MATCH_040	途经萤火虫/D3_GEN_SolitaryCell_FireFlyPartBOptionB	马龙	Serves you right. Your Pioneer Bridge fiasco made me two hours late to dinner with my gal. By the time we got to dessert, she was my ex.	你活该。你在先锋桥搞的那出闹剧，害我跟我女人吃晚饭迟到了两个小时。等吃到甜点，她就已经是我前女友了。
+D3_GEN_SolitaryCell_FireFlyPartBOptionB_FRFLY_050	途经萤火虫/D3_GEN_SolitaryCell_FireFlyPartBOptionB	萤火虫	I did you a favor, Matches. Nothing’ll burn you down quicker than a dame.	我这是帮了你，火柴。没什么比女人更能把你烧个精光。
+D3_GEN_SolitaryCell_FireFlyPartBOptionB_MATCH_060	途经萤火虫/D3_GEN_SolitaryCell_FireFlyPartBOptionB	马龙	That thing with the bridge... That how you wound up in Solitary?	桥上那件事……你就是因为那个进禁闭区的？
+D3_GEN_SolitaryCell_FireFlyPartC_FRFLY_010	途经萤火虫/D3_GEN_SolitaryCell_FireFlyPartC	萤火虫	Nah. I talked some of the new TYGER guys into letting me work the kitchen — so long as I stayed away from the stove.	不是。我说动了几个新来的TYGER，让我去厨房干活——只要我离炉子远点。
+D3_GEN_SolitaryCell_FireFlyPartC_MATCH_020	途经萤火虫/D3_GEN_SolitaryCell_FireFlyPartC	马龙	Smart move on their part.	他们倒是挺聪明。
+D3_GEN_SolitaryCell_FireFlyPartC_FRFLY_030	途经萤火虫/D3_GEN_SolitaryCell_FireFlyPartC	萤火虫	That’s what they thought. First chance I got, I shoved the cook's arm in the fryer. Skin’s cracklin’... He’s screaming. A real feast for the senses.	他们也是这么想的。我一逮到机会，就把厨子的胳膊按进了油锅。皮肤滋滋作响……他放声惨叫。真是一场感官盛宴。
+D3_GEN_SolitaryCell_FireFlyPartC_MATCH_040	途经萤火虫/D3_GEN_SolitaryCell_FireFlyPartC	马龙	Jeez, Garfield, you're a hot mess.	天哪，加菲尔德，你可真够疯的。
+D3_GEN_SolitaryCell_FireFlyMatchesReturns_FRFLY_010	途经萤火虫/D3_GEN_SolitaryCell_FireFlyMatchesReturns	萤火虫	Mark my words: Blackgate’s gonna burn again. And again, and again, and again...	记住我的话：黑门监狱还会再烧起来。再一次，再一次，又再一次……

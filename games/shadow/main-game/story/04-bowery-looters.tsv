@@ -1,0 +1,188 @@
+id	scene	speaker	en	zh
+N0_SEW_BankOfGotham_BankDoors_ALFRD_010	银行入口/N0_SEW_BankOfGotham_BankDoors	阿尔弗雷德	Dr. Thompkins is calling in. She's quite insistent.	汤普金斯医生来电。她非要跟您谈。
+N0_SEW_BankOfGotham_BankDoors_LESLI_020	银行入口/N0_SEW_BankOfGotham_BankDoors	莱丝莉·汤普金斯	Bruce, can Harvey and I expect you at the courthouse tonight? We're planning a fundraiser for crime prevention.	布鲁斯，今晚你会来法院见我和哈维吗？我们在筹备一场预防犯罪的募捐会。
+N0_SEW_BankOfGotham_BankDoors_BATMN_030	银行入口/N0_SEW_BankOfGotham_BankDoors	蝙蝠侠	I am crime prevention.	我就是预防犯罪。
+N0_SEW_BankOfGotham_BankDoors_LESLI_040	银行入口/N0_SEW_BankOfGotham_BankDoors	莱丝莉·汤普金斯	You can’t punch your way through every problem that—	你不可能什么问题都靠拳头——
+N0_SEW_BankOfGotham_BankDoors_BATMN_050	银行入口/N0_SEW_BankOfGotham_BankDoors	蝙蝠侠	Give Harvey my best.	替我向哈维问好。
+N0_SEW_BankOfGotham_BankDoorsOpen_ALFRD_010	银行入口/N0_SEW_BankOfGotham_BankDoorsOpen	阿尔弗雷德	You were rather curt with the woman who raised you.	她可是把您抚养长大的人，您刚才未免太冷淡了。
+N0_SEW_BankOfGotham_BankDoorsOpen_BATMN_020	银行入口/N0_SEW_BankOfGotham_BankDoorsOpen	蝙蝠侠	I have a city to save.	我还有一座城市要救。
+N0_SEW_BankOfGotham_Batsignal_BATMN_010	银行入口/N0_SEW_BankOfGotham_Batsignal	蝙蝠侠	I have to stop this.	我必须阻止这一切。
+N0_SEW_BankOfGotham_Batsignal_ALFRD_020	银行入口/N0_SEW_BankOfGotham_Batsignal	阿尔弗雷德	Gordon seems to agree.	看来戈登也这么想。
+N0_SEW_BankOfGotham_Batsignal_BATMN_030	银行入口/N0_SEW_BankOfGotham_Batsignal	蝙蝠侠	The Bat-Signal.	蝙蝠信号灯。
+N0_SEW_BankOfGotham_Batsignal_BATMN_040	银行入口/N0_SEW_BankOfGotham_Batsignal	蝙蝠侠	I'll deal with any looters on my way.	路上碰到劫掠者，我会一并收拾。
+N0_BOW_BoweryStreet_RopesPOI_BATMN_010	包厘街/N0_BOW_BoweryStreet_RopesPOI	蝙蝠侠	They rappelled down.	他们是用绳索降下来的。
+N0_BOW_BoweryStreet_BarricadePOI_BATMN_010	包厘街/N0_BOW_BoweryStreet_BarricadePOI	蝙蝠侠	Barricaded from outside.	从外面封死的。
+N0_BOW_BoweryStreet_BarricadePOI_BATMN_020	包厘街/N0_BOW_BoweryStreet_BarricadePOI	蝙蝠侠	The looters didn't just want money. They wanted chaos.	劫掠者要的不只是钱。他们要的是混乱。
+N0_BOW_BoweryStreet_CupolaPOI_ALFRD_010	包厘街/N0_BOW_BoweryStreet_CupolaPOI	阿尔弗雷德	Still broken after Mr. LeBlanc's Christmas tumble.	圣诞节勒布朗先生摔下来砸坏的，到现在还没修好。
+N0_BOW_BoweryStreet_CupolaPOI_BATMN_020	包厘街/N0_BOW_BoweryStreet_CupolaPOI	蝙蝠侠	They rebuilt Blackgate twice, but this not even once.	他们把黑门监狱都重建了两次，这里却一次也没修过。
+N0_BOW_LiquorStoreRobbery_Nervous_GRAVE_010	包厘街/N0_BOW_LiquorStoreRobbery_Nervous	格雷夫斯	You see that?	你看见了吗？
+N0_BOW_LiquorStoreRobbery_Nervous_BASIL_020	包厘街/N0_BOW_LiquorStoreRobbery_Nervous	巴西利科	The Bat-Signal. Why, you afraid?	蝙蝠信号灯。怎么，你怕了？
+N0_BOW_LiquorStoreRobbery_Nervous_GRAVE_030	包厘街/N0_BOW_LiquorStoreRobbery_Nervous	格雷夫斯	Uh, yeah, cuz the Bat don't make arrests.	呃，是啊，因为蝙蝠可不抓人。
+N0_BOW_LiquorStoreRobbery_Nervous_BASIL_040	包厘街/N0_BOW_LiquorStoreRobbery_Nervous	巴西利科	Remember what our King says, when you got nothing, you got nothing to fear.	记住我们的王说的，一无所有，就一无所惧。
+N0_BOW_LiquorStoreRobbery_Nervous_GRAVE_050	包厘街/N0_BOW_LiquorStoreRobbery_Nervous	格雷夫斯	I'm serious. I ran with Falcone before Batman put the boss away.	我说真的。蝙蝠侠把老板送进去之前，我跟过法尔科内。
+N0_BOW_LiquorStoreRobbery_Nervous_BASIL_060	包厘街/N0_BOW_LiquorStoreRobbery_Nervous	巴西利科	You don't have a boss. You have a King now.	你没有老板了。你现在有王。
+N0_BOW_LiquorStoreRobbery_Looting_BASIL_010	包厘街/N0_BOW_LiquorStoreRobbery_Looting	巴西利科	See those bankers? They grabbed what they could from the vault too!	看见那些银行家没？他们也从金库里能捞多少捞多少！
+N0_BOW_LiquorStoreRobbery_Looting_GRAVE_020	包厘街/N0_BOW_LiquorStoreRobbery_Looting	格雷夫斯	More'n enough for them and us.	多得很，他们和咱们都够分。
+N0_BOW_LiquorStoreRobbery_Looting_BASIL_030	包厘街/N0_BOW_LiquorStoreRobbery_Looting	巴西利科	Yep. That's what tonight's all about.	没错。今晚图的就是这个。
+N0_BOW_LiquorStoreRobbery_Nudge_BATMN_010	包厘街/N0_BOW_LiquorStoreRobbery_Nudge	蝙蝠侠	The looters fled through these gates.	劫掠者是从这几扇门逃走的。
+N0_BOW_LiquorStoreRobbery_Nudge_BATMN_020	包厘街/N0_BOW_LiquorStoreRobbery_Nudge	蝙蝠侠	They're close.	他们就在附近。
+N0_BOW_LiquorStoreRobbery_Nudge_BATMN_030	包厘街/N0_BOW_LiquorStoreRobbery_Nudge	蝙蝠侠	I'll sweep the streets on my way to Gordon.	去找戈登的路上，我顺便把街上清一清。
+N0_BOW_LiquorStoreRobbery_Nudge_BATMN_040	包厘街/N0_BOW_LiquorStoreRobbery_Nudge	蝙蝠侠	The looters left through the Bowery Gates next to the police cruiser.	劫掠者是从警车旁的包厘街大门离开的。
+N0_BOW_LiquorStoreRobbery_Panic_GRAVE_010	包厘街/N0_BOW_LiquorStoreRobbery_Panic	格雷夫斯	Hey, get out here! It's the Bat!	嘿，快出来！蝙蝠来了！
+N0_BOW_LiquorStoreRobbery_Taunt_BASIL_010	包厘街/N0_BOW_LiquorStoreRobbery_Taunt	巴西利科	You're gonna burn with the Bowery!	你会跟包厘街一起烧成灰！
+N0_BOW_SneakAround_Nudge_BATMN_010	包厘街/N0_BOW_SneakAround_Nudge	蝙蝠侠	I'll use Detective Vision to find a way around the gate.	我用侦探模式找条路绕过大门。
+N0_BOW_SneakAround_Nudge_BATMN_020	包厘街/N0_BOW_SneakAround_Nudge	蝙蝠侠	I need to avoid being spotted.	我得避免被发现。
+N0_BOW_SneakAround_Nudge_BATMN_030	包厘街/N0_BOW_SneakAround_Nudge	蝙蝠侠	I'll find a way in using Detective Vision.	我用侦探模式找条路进去。
+PAYPHONE_RileysPub_Overheard_RILEY_010	包厘街/PAYPHONE_RileysPub_Overheard	莱利	I built this place with my own two hands. I'm not letting some terrorists rip it to shreds.	这地方是我一砖一瓦亲手建起来的。我绝不让什么恐怖分子把它拆烂。
+PAYPHONE_RileysPub_Overheard_PAULY_020	包厘街/PAYPHONE_RileysPub_Overheard	保罗	What about the cops?	警察呢？
+PAYPHONE_RileysPub_Overheard_RILEY_030	包厘街/PAYPHONE_RileysPub_Overheard	莱利	This is the Bowery. Cops're too scared to show their faces down here. I gotta do this.	这里是包厘街。警察吓得连脸都不敢露。我只能这么做。
+PAYPHONE_RileysPub_Overheard_PAULY_040	包厘街/PAYPHONE_RileysPub_Overheard	保罗	You're going to get killed!	你会送命的！
+PAYPHONE_RileysPub_Overheard_RILEY_050	包厘街/PAYPHONE_RileysPub_Overheard	莱利	I may be old and busted, but I can take care of myself.	我也许又老又不中用，但还照顾得了自己。
+PAYPHONE_RileysPub_Overheard_RILEY_060	包厘街/PAYPHONE_RileysPub_Overheard	莱利	I got the 12 gauge. Any Rat sticks his head through this door, I'll blow it clean off.	我有把12号霰弹枪。哪只老鼠敢把头伸进这扇门，我就把它轰掉。
+PAYPHONE_RileysPub_Overheard_PAULY_070	包厘街/PAYPHONE_RileysPub_Overheard	保罗	Think of your family, Riley.	想想你的家人，莱利。
+PAYPHONE_RileysPub_Overheard_RILEY_080	包厘街/PAYPHONE_RileysPub_Overheard	莱利	That's why I'm doin' this. Our kids need to learn how to defend what's theirs.	我这么做就是为了他们。咱们的孩子得学会怎么保卫自己的东西。
+PAYPHONE_RileysPub_Overheard_RILEY_090	包厘街/PAYPHONE_RileysPub_Overheard	莱利	Go to my cousin's until all this Rat stuff blows over, all right?	去我表亲家待着，等老鼠这档子事过去再说，好吗？
+PAYPHONE_RileysPub_Overheard_PAULY_100	包厘街/PAYPHONE_RileysPub_Overheard	保罗	Please be safe.	求你千万小心。
+PAYPHONE_RileysPub_Overheard_RILEY_110	包厘街/PAYPHONE_RileysPub_Overheard	莱利	I'll be fine. Love you. Gotta go.	我会没事的。爱你。我得挂了。
+N0_JEZ_JezebelGunsBreach_Eavesdrop_WHTNG_010	潜入耶洗别枪械店/N0_JEZ_JezebelGunsBreach_Eavesdrop	怀廷	"Owner's down. Can't ""stand your ground"" if you ain't standin'."	店主倒了。站都站不住，还怎么“坚守阵地”。
+N0_JEZ_JezebelGunsBreach_Eavesdrop_SCARL_020	潜入耶洗别枪械店/N0_JEZ_JezebelGunsBreach_Eavesdrop	斯卡拉蒂	Secure the street. Guns are going to the roof.	守住街道。枪要运到屋顶去。
+N0_JEZ_JezebelGunsBreach_Eavesdrop_WHTNG_030	潜入耶洗别枪械店/N0_JEZ_JezebelGunsBreach_Eavesdrop	怀廷	Nothin' but the best for the pigsty.	给猪圈用的，就得是最好的。
+N0_JEZ_JezebelGunsBreach_Eavesdrop_SCARL_040	潜入耶洗别枪械店/N0_JEZ_JezebelGunsBreach_Eavesdrop	斯卡拉蒂	Make sure no one bothers our guys.	别让人打扰咱们的弟兄。
+N0_JEZ_JezebelGunsBreach_Comms_ALFRD_010	潜入耶洗别枪械店/N0_JEZ_JezebelGunsBreach_Comms	阿尔弗雷德	Vents weave through the Bowery's complex.	通风管道贯穿整个包厘街建筑群。
+N0_JEZ_JezebelGunsBreach_Comms_BATMN_020	潜入耶洗别枪械店/N0_JEZ_JezebelGunsBreach_Comms	蝙蝠侠	They can't shoot what they can't see.	他们看不见的东西，就打不中。
+N0_JEZ_JezebelGunsBreach_StealthTutorial_BATMN_010	潜入耶洗别枪械店/N0_JEZ_JezebelGunsBreach_StealthTutorial	蝙蝠侠	They're armed. I need to be smart about this.	他们有枪。我得动动脑子。
+N0_JEZ_JezebelGunsBreach_GrateNudge_ALFRD_010	潜入耶洗别枪械店/N0_JEZ_JezebelGunsBreach_GrateNudge	阿尔弗雷德	There is a passageway under that street grate.	那块街道格栅下面有条通道。
+N0_JEZ_JezebelGunsBreach_GrateNudge_BATMN_020	潜入耶洗别枪械店/N0_JEZ_JezebelGunsBreach_GrateNudge	蝙蝠侠	No one's watching their backs.	没人留意他们的背后。
+N0_JEZ_JezebelGunsBreach_GrateNudge_BATMN_030	潜入耶洗别枪械店/N0_JEZ_JezebelGunsBreach_GrateNudge	蝙蝠侠	I can flank them.	我可以绕到他们侧面。
+N0_JEZ_JezebelGunsBreach_GrateNudge_BATMN_040	潜入耶洗别枪械店/N0_JEZ_JezebelGunsBreach_GrateNudge	蝙蝠侠	They're covering the gun store entrance. The grates will take me around their line of sight.	他们守着枪店入口。走格栅下面，我就能绕开他们的视线。
+N0_JEZ_JezebelGunsBreach_GrateNudge_BATMN_050	潜入耶洗别枪械店/N0_JEZ_JezebelGunsBreach_GrateNudge	蝙蝠侠	The gun store's fallen. I'll use the grates on the ground.	枪店已经失守。我走地面的格栅。
+N0_JEZ_JezebelGunsBreach_Spotted_WHTNG_010	潜入耶洗别枪械店/N0_JEZ_JezebelGunsBreach_Spotted	怀廷	It's Batman!	是蝙蝠侠！
+N0_JEZ_JezebelGunsBreach_Spotted_SCARL_020	潜入耶洗别枪械店/N0_JEZ_JezebelGunsBreach_Spotted	斯卡拉蒂	Light him up!	朝他开火！
+N0_JEZ_JezebelGunsBreach_SpottedLost_WHTNG_010	潜入耶洗别枪械店/N0_JEZ_JezebelGunsBreach_SpottedLost	怀廷	Check that grate.	查查那块格栅。
+N0_JEZ_JezebelGunsBreach_SpottedLost_WHTNG_020	潜入耶洗别枪械店/N0_JEZ_JezebelGunsBreach_SpottedLost	怀廷	You're a seven-foot freak in body armor! You think you can hide!?	你一个穿防弹衣的七英尺的大怪胎！你还以为自己藏得住？！
+N0_JEZ_JezebelGunsBreach_SpottedParanoid_SCARL_010	潜入耶洗别枪械店/N0_JEZ_JezebelGunsBreach_SpottedParanoid	斯卡拉蒂	Dammit.	该死。
+N0_JEZ_JezebelGunsBreach_SpottedParanoid_WHTNG_020	潜入耶洗别枪械店/N0_JEZ_JezebelGunsBreach_SpottedParanoid	怀廷	OK. So the seven-foot freak in body armor can hide.	好吧。看来穿防弹衣的七英尺的大怪胎还真藏得住。
+N0_JEZ_JezebelGunsBreach_SpottedParanoid_SCARL_030	潜入耶洗别枪械店/N0_JEZ_JezebelGunsBreach_SpottedParanoid	斯卡拉蒂	Positions! He's still around!	各就各位！他还在附近！
+N0_JEZ_JezebelGunsBreach_Behind_SCARL_010	潜入耶洗别枪械店/N0_JEZ_JezebelGunsBreach_Behind	斯卡拉蒂	Behind us!	在我们后面！
+N0_JEZ_JezebelGunsBreach_Solo_WHTNG_010	潜入耶洗别枪械店/N0_JEZ_JezebelGunsBreach_Solo	怀廷	Pretty quiet back there. Makes a guy feel alone.	后面怎么这么安静。弄得人怪孤单的。
+N0_JEZ_JezebelGunsBreach_LastGuy_BATMN_010	潜入耶洗别枪械店/N0_JEZ_JezebelGunsBreach_LastGuy	蝙蝠侠	Call Gordon. GCPD needs to get these guns off the street. And the owner needs medical attention.	通知戈登。GCPD得把这些枪从街上收走。店主也需要救治。
+N0_JEZ_JezebelGunsBreach_LastGuy_BATMN_020	潜入耶洗别枪械店/N0_JEZ_JezebelGunsBreach_LastGuy	蝙蝠侠	I'm going in.	我进去了。
+N0_JEZ_JezebelGunsBreach_BarricadeNudge_BATMN_010	潜入耶洗别枪械店/N0_JEZ_JezebelGunsBreach_BarricadeNudge	蝙蝠侠	The front's barricaded.	正门被封死了。
+N0_JEZ_JezebelGunsBreach_BarricadeNudge_BATMN_020	潜入耶洗别枪械店/N0_JEZ_JezebelGunsBreach_BarricadeNudge	蝙蝠侠	The front's blocked. I need to find another way in.	正门堵住了。我得另找一条路进去。
+N0_JEZ_JezebelGunsBreach_BarricadeNudge_BATMN_030	潜入耶洗别枪械店/N0_JEZ_JezebelGunsBreach_BarricadeNudge	蝙蝠侠	They're moving stolen guns across the rooftops. I have to get in there.	他们正从屋顶转移偷来的枪。我必须进去。
+N0_JEZ_JezebelGunsBreach_BarricadeNudge_BATMN_040	潜入耶洗别枪械店/N0_JEZ_JezebelGunsBreach_BarricadeNudge	蝙蝠侠	I can take the Rats in the gun store by surprise if I enter through a vent.	从通风口进去，我就能出其不意地对付枪店里的老鼠。
+N0_JEZ_JezebelGunsBreach_Store_JEZPA_010	潜入耶洗别枪械店/N0_JEZ_JezebelGunsBreach_Store	耶洗别枪械店广播	Thanks for shopping Jezebel Guns, where it’s always right to bear arms!	感谢光临耶洗别枪械店，在这里，持枪永远是正当权利！
+N0_JEZ_JezebelGunsBreach_Store_JEZPA_020	潜入耶洗别枪械店/N0_JEZ_JezebelGunsBreach_Store	耶洗别枪械店广播	Welcome to Jezebel Guns! We put the friend in friendly fire.	欢迎光临耶洗别枪械店！“友军火力”，友好当先。
+N0_JEZ_JezebelGunsBreach_Store_JEZPA_030	潜入耶洗别枪械店/N0_JEZ_JezebelGunsBreach_Store	耶洗别枪械店广播	Welcome to Jezebel Guns, Gotham’s finest selection of firearms, explosives, and home defense land mines.	欢迎光临耶洗别枪械店，枪械，炸药和家庭防卫地雷，全哥谭就数我们最齐全。
+N0_JEZ_JezebelGunsBreach_Store_JEZPA_040	潜入耶洗别枪械店/N0_JEZ_JezebelGunsBreach_Store	耶洗别枪械店广播	Thanks for shopping Jezebel Guns, where the Second Amendment is our first priority!	感谢光临耶洗别枪械店，在这里，第二修正案就是我们的第一要务！
+N0_JEZ_JezebelGunsBreach_Store_JEZPA_050	潜入耶洗别枪械店/N0_JEZ_JezebelGunsBreach_Store	耶洗别枪械店广播	Welcome to Jezebel Guns, where we blow away the competition with explosive savings!	欢迎光临耶洗别枪械店，爆炸性优惠，把同行统统轰飞！
+N0_JEZ_JezebelGunsInterior_IntroInterrupt_JOHAN_030	枪械店混战/N0_JEZ_JezebelGunsInterior_IntroInterrupt	约翰	Shut up and focus! The guys out front went radio silent.	闭嘴，专心点！前面的人没有回音了。
+N0_JEZ_JezebelGunsInterior_Intro_TELEM_010	枪械店混战/N0_JEZ_JezebelGunsInterior_Intro	泰勒曼	Your safety's on. Your hands shaking?	你保险没开。你手在抖？
+N0_JEZ_JezebelGunsInterior_Intro_SBAST_020	枪械店混战/N0_JEZ_JezebelGunsInterior_Intro	塞巴斯蒂安	Shut up! I heard fighting outside.	闭嘴！我听见外面有打斗声。
+N0_JEZ_JezebelGunsInterior_Intro_TELEM_030	枪械店混战/N0_JEZ_JezebelGunsInterior_Intro	泰勒曼	Secure the store.	守住店里。
+N0_JEZ_JezebelGunsInterior_IntroB_SBAST_010	枪械店混战/N0_JEZ_JezebelGunsInterior_IntroB	塞巴斯蒂安	Word from the Sewers is Batman saved the cops. AND they took our King's radios.	下水道那边传来消息，蝙蝠侠救了那些警察。那帮警察“还”拿走了我们王的电台。
+N0_JEZ_JezebelGunsInterior_IntroB_TELEM_020	枪械店混战/N0_JEZ_JezebelGunsInterior_IntroB	泰勒曼	Good. Maybe the pigs'll actually get the message.	好啊。说不定那帮猪总算能明白咱们的意思了。
+N0_JEZ_JezebelGunsInterior_IntroB_SBAST_030	枪械店混战/N0_JEZ_JezebelGunsInterior_IntroB	塞巴斯蒂安	Or they get the boss and spoil tonight's plan.	要么他们就抓住老大，搅黄今晚的计划。
+N0_JEZ_JezebelGunsInterior_Emergence_BATMN_010	枪械店混战/N0_JEZ_JezebelGunsInterior_Emergence	蝙蝠侠	I'll take them apart one by one.	我会逐个解决他们。
+N0_JEZ_JezebelGunsInterior_FirstWaveWin_ALFRD_010	枪械店混战/N0_JEZ_JezebelGunsInterior_FirstWaveWin	阿尔弗雷德	Activity on the roof. Three descending by elevator.	屋顶有动静。三个人正乘电梯下来。
+N0_JEZ_JezebelGunsInterior_FirstWaveWin_BATMN_020	枪械店混战/N0_JEZ_JezebelGunsInterior_FirstWaveWin	蝙蝠侠	Good. Three more guns off the street.	很好。街上又能少三把枪。
+N0_JEZ_JezebelGunsInterior_FirstWaveWin_BATMN_030	枪械店混战/N0_JEZ_JezebelGunsInterior_FirstWaveWin	蝙蝠侠	I'll find a position up above and get the drop on them.	我到上面找个位置，给他们来个突袭。
+N0_JEZ_JezebelGunsInterior_AnnoyedRats_BULRD_010	枪械店混战/N0_JEZ_JezebelGunsInterior_AnnoyedRats	布拉德	Where's the next pallet?	下一批货呢？
+N0_JEZ_JezebelGunsInterior_AnnoyedRats_BULRD_020	枪械店混战/N0_JEZ_JezebelGunsInterior_AnnoyedRats	布拉德	Jackasses.	一群蠢货。
+N0_JEZ_JezebelGunsInterior_SpottedDowned_BULRD_010	枪械店混战/N0_JEZ_JezebelGunsInterior_SpottedDowned	布拉德	I knew it. Guns ready! Now's your chance to kill a Bat.	我就知道。枪都准备好！现在就是你宰蝙蝠的机会。
+N0_JEZ_JezebelGunsInterior_StrategyNudge_BATMN_010	枪械店混战/N0_JEZ_JezebelGunsInterior_StrategyNudge	蝙蝠侠	Taking guns head-on is suicide. I'll take them by surprise.	正面硬拼枪械等于自杀。我要打他们个出其不意。
+N0_JEZ_JezebelGunsInterior_StrategyNudge_BATMN_020	枪械店混战/N0_JEZ_JezebelGunsInterior_StrategyNudge	蝙蝠侠	I can't beat a gun head-on. I'll attack from above.	我正面打不过枪。我从上面进攻。
+N0_JEZ_JezebelGunsInterior_StrategyNudge_BATMN_030	枪械店混战/N0_JEZ_JezebelGunsInterior_StrategyNudge	蝙蝠侠	The gargoyles are perfect for launching a surprise attack.	那些石像鬼正适合发动突袭。
+N0_JEZ_JezebelGunsInterior_StrategyNudge_BATMN_040	枪械店混战/N0_JEZ_JezebelGunsInterior_StrategyNudge	蝙蝠侠	My grapnel gun can get me to the gargoyles up above.	我可以用抓钩枪登上高处的石像鬼。
+N0_JEZ_JezebelGunsInterior_StrategyNudge_BATMN_050	枪械店混战/N0_JEZ_JezebelGunsInterior_StrategyNudge	蝙蝠侠	I can ambush them from the gargoyles above or the grates below.	我可以从上方的石像鬼或下方的格栅伏击他们。
+N0_JEZ_JezebelGunsInterior_NewWaveNudge_BATMN_010	枪械店混战/N0_JEZ_JezebelGunsInterior_NewWaveNudge	蝙蝠侠	I can see the whole room from above. I'll get into position.	从上面我能看清整个房间。我去就位。
+N0_JEZ_JezebelGunsInterior_NewWaveNudge_BATMN_020	枪械店混战/N0_JEZ_JezebelGunsInterior_NewWaveNudge	蝙蝠侠	I'll have an advantage on the gargoyles above. I'll get into position.	上方的石像鬼能给我优势。我去就位。
+N0_JEZ_JezebelGunsInterior_NewWaveNudge_BATMN_030	枪械店混战/N0_JEZ_JezebelGunsInterior_NewWaveNudge	蝙蝠侠	I'll catch them off guard from above.	我从上方打他们个措手不及。
+N0_JEZ_JezebelGunsInterior_NewWaveNudge_BATMN_040	枪械店混战/N0_JEZ_JezebelGunsInterior_NewWaveNudge	蝙蝠侠	I need to get into position up above.	我得到上面就位。
+N0_JEZ_JezebelGunsInterior_SecondWaveWin_ALFRD_010	枪械店混战/N0_JEZ_JezebelGunsInterior_SecondWaveWin	阿尔弗雷德	GCPD's on their way. It seems your effort has emboldened them.	GCPD正在赶来。看来您的努力给他们壮了胆。
+N0_JEZ_JezebelGunsInterior_SecondWaveWin_BATMN_020	枪械店混战/N0_JEZ_JezebelGunsInterior_SecondWaveWin	蝙蝠侠	The Rats on the roof are targeting the police precincts.	屋顶上的老鼠瞄准了各个警察分局。
+N0_JEZ_JezebelGunsInterior_SecondWaveWin_BATMN_030	枪械店混战/N0_JEZ_JezebelGunsInterior_SecondWaveWin	蝙蝠侠	I have to get to Gordon.	我得赶到戈登那里。
+N0_JEZ_JezebelGunsInterior_SecondWaveWin_ALFRD_040	枪械店混战/N0_JEZ_JezebelGunsInterior_SecondWaveWin	阿尔弗雷德	The elevator awaits.	电梯在恭候您了。
+N0_JEZ_JezebelGunsInterior_ElevatorJam_BATMN_010	枪械店混战/N0_JEZ_JezebelGunsInterior_ElevatorJam	蝙蝠侠	Jammed.	卡住了。
+N0_JEZ_JezebelGunsInterior_ElevatorJam_ALFRD_020	枪械店混战/N0_JEZ_JezebelGunsInterior_ElevatorJam	阿尔弗雷德	Well past the service date.	早就过了检修日期。
+N0_JEZ_JezebelGunsInterior_ElevatorJam_ALFRD_030	枪械店混战/N0_JEZ_JezebelGunsInterior_ElevatorJam	阿尔弗雷德	It could be broken further, to your advantage.	不妨再弄坏一点，对您有利。
+N0_JEZ_JezebelGunsInterior_OpenNudge1_BATMN_010	枪械店混战/N0_JEZ_JezebelGunsInterior_OpenNudge1	蝙蝠侠	These doors look weak.	这些门看起来不结实。
+N0_JEZ_JezebelGunsInterior_OpenNudge1_ALFRD_020	枪械店混战/N0_JEZ_JezebelGunsInterior_OpenNudge1	阿尔弗雷德	You tripped an emergency lockdown.	您触发了紧急封锁。
+N0_JEZ_JezebelGunsInterior_OpenNudge1_BATMN_030	枪械店混战/N0_JEZ_JezebelGunsInterior_OpenNudge1	蝙蝠侠	Where's the manual override?	手动解除装置在哪？
+N0_JEZ_JezebelGunsInterior_OpenNudge1_ALFRD_040	枪械店混战/N0_JEZ_JezebelGunsInterior_OpenNudge1	阿尔弗雷德	On this model…directly above you.	这个型号的……就在您头顶正上方。
+N0_JEZ_JezebelGunsInterior_OpenNudge2_BATMN_010	枪械店混战/N0_JEZ_JezebelGunsInterior_OpenNudge2	蝙蝠侠	That emergency access hatch is unlocked.	那个紧急检修口没锁。
+N0_JEZ_JezebelGunsInterior_OpenNudge2_BATMN_020	枪械店混战/N0_JEZ_JezebelGunsInterior_OpenNudge2	蝙蝠侠	There. The handbrake.	在那。手刹。
+N0_JEZ_JezebelGunsInterior_OpenNudge3_BATMN_010	枪械店混战/N0_JEZ_JezebelGunsInterior_OpenNudge3	蝙蝠侠	I can release the elevator with that handbrake.	我可以用那个手刹松开电梯。
+N0_JEZ_JezebelGunsInterior_OpenNudge4_BATMN_010	枪械店混战/N0_JEZ_JezebelGunsInterior_OpenNudge4	蝙蝠侠	The elevator goes straight to the roof.	电梯直通屋顶。
+N0_JEZ_JezebelGunsInterior_OpenNudge5_BATMN_010	枪械店混战/N0_JEZ_JezebelGunsInterior_OpenNudge5	蝙蝠侠	The Rats are moving guns on the rooftop. I've got to stop them.	老鼠们正在屋顶搬运枪支。我得阻止他们。
+N0_JEZ_JezebelGunsInterior_OpenNudge6_BATMN_010	枪械店混战/N0_JEZ_JezebelGunsInterior_OpenNudge6	蝙蝠侠	I'll take the elevator to the roof and stop the Rats from moving more guns.	我乘电梯上屋顶，阻止老鼠们继续搬运枪支。
+N0_JEZ_JezebelGunsInterior_ButtonBad_BATMN_010	枪械店混战/N0_JEZ_JezebelGunsInterior_ButtonBad	蝙蝠侠	Broken.	坏了。
+N0_JEZ_JezebelGunsInterior_ElevatorButton_BATMN_010	枪械店混战/N0_JEZ_JezebelGunsInterior_ElevatorButton	蝙蝠侠	It's already heading down. More Rats are on their way.	电梯已经下来了。更多老鼠正在赶来。
+N0_JEZ_JezebelGunsInterior_OpenNudgeNew_BATMN_010	枪械店混战/N0_JEZ_JezebelGunsInterior_OpenNudgeNew	蝙蝠侠	The manual override is directly above me.	手动解除装置就在我头顶正上方。
+N0_JEZ_PAVar1_JEZPA_010	枪械店的广告广播/N0_JEZ_PAVar1	耶洗别枪械店广播	This Fourth of July, celebrate the rebirth of the American fighting spirit!	今年独立日，让我们庆祝美国战斗精神的重生！
+N0_JEZ_PAVar1_JEZPA_020	枪械店的广告广播/N0_JEZ_PAVar1	耶洗别枪械店广播	This week, Armor piercing rounds are just $17.76!	本周，穿甲弹只要17.76美元！
+N0_JEZ_PAVar2_JEZPA_010	枪械店的广告广播/N0_JEZ_PAVar2	耶洗别枪械店广播	At Jezebel, we have a gun in our pocket AND we’re happy to see you!	在耶洗别，我们兜里有枪，“而且”见到你也很高兴！
+N0_JEZ_PAVar3_JEZPA_010	枪械店的广告广播/N0_JEZ_PAVar3	耶洗别枪械店广播	At Jezebel Guns, you’re not just a customer. You’re a heavily armed customer with some very reasonable demands.	在耶洗别枪械店，你不只是顾客。你是全副武装的顾客，提的要求还特别合理。
+N0_JEZ_PAVar4_JEZPA_010	枪械店的广告广播/N0_JEZ_PAVar4	耶洗别枪械店广播	Gunning for a big discount? Set your sights on our Frequent Fire program!	想瞄准大折扣？快锁定我们的“常射客”积分计划！
+N0_JEZ_PAVar5_JEZPA_010	枪械店的广告广播/N0_JEZ_PAVar5	耶洗别枪械店广播	At Jezebel Guns, we shoot first, shoot later, and shoot a couple times in between, just for the hell of it.	在耶洗别枪械店，我们先开枪，后开枪，中间再开几枪，就图个痛快。
+N0_JEZ_PAVar6_JEZPA_010	枪械店的广告广播/N0_JEZ_PAVar6	耶洗别枪械店广播	Don’t be fooled by falling crime rates! Anyone who says you have enough ammo is probably a filthy communist.	别被犯罪率下降骗了！谁要是说你的弹药够多了，那他八成是个肮脏的共产分子。
+N0_JEZ_PAVar7_JEZPA_010	枪械店的广告广播/N0_JEZ_PAVar7	耶洗别枪械店广播	Close only counts in horseshoes and hand grenades, and we sure don’t sell horseshoes!	差一点也算数的，只有扔马蹄铁和扔手榴弹，而我们可不卖马蹄铁！
+N0_JEZ_PAVar8_JEZPA_010	枪械店的广告广播/N0_JEZ_PAVar8	耶洗别枪械店广播	You can’t spell fully automatic handgun without F-U-N!	没有F-U-N（乐趣），就拼不出fully automatic handgun（全自动手枪）！
+N0_JEZ_PAVar8_JEZPA_020	枪械店的广告广播/N0_JEZ_PAVar8	耶洗别枪械店广播	Get the new Dunhill Arms MPC-90, now in hot pink, lime green, and chrome!	新款邓希尔军械MPC-90到货，现有亮粉，青柠绿和铬银三色！
+N0_JEZ_PAVar9_JEZPA_010	枪械店的广告广播/N0_JEZ_PAVar9	耶洗别枪械店广播	Get a bigger barrel today with the biggest compensators allowed by law!	今天就换根更大的枪管，配上法律允许的最大号补偿器！
+N0_JEZ_PAVar10_JEZPA_010	枪械店的广告广播/N0_JEZ_PAVar10	耶洗别枪械店广播	The AmerTek BG-80 is here with the stopping power of an RPG in new compact size!	美科BG-80隆重上市，威力堪比RPG，全新小巧尺寸！
+N0_JEZ_PAVar11_JEZPA_010	枪械店的广告广播/N0_JEZ_PAVar11	耶洗别枪械店广播	Are serial numbers distracting from the look of your favorite firearm?	序列号是不是破坏了你爱枪的外观？
+N0_JEZ_PAVar11_JEZPA_020	枪械店的广告广播/N0_JEZ_PAVar11	耶洗别枪械店广播	Smooth them out with our new Friendly File service!	用我们新推出的“友情打磨”服务，把它磨平！
+N0_JEZ_PAVar12_JEZPA_010	枪械店的广告广播/N0_JEZ_PAVar12	耶洗别枪械店广播	In Gotham City, 50% of deaths are due to gun-related injuries. At Jezebel Guns, we think we can get that to at least 75!	在哥谭市，50%的死亡与枪伤有关。在耶洗别枪械店，我们认为至少能提高到75！
+N0_JEZ_PAVar13_JEZPA_010	枪械店的广告广播/N0_JEZ_PAVar13	耶洗别枪械店广播	Jezebel Guns: Because you’re not going to stop an 8-foot crocodile man with a knife.	耶洗别枪械店：因为你不可能拿把刀就拦住一个八英尺高的鳄鱼人。
+N0_JEZ_PAVar14_JEZPA_010	枪械店的广告广播/N0_JEZ_PAVar14	耶洗别枪械店广播	Thanks for voting us the Gotham Globe’s Best Armory six years in a row!	感谢你连续六年把我们选为“哥谭环球报”最佳军械库！
+N0_JEZ_PrecinctRooftops_ElevatorRide_ALFRD_010	警局屋顶/N0_JEZ_PrecinctRooftops_ElevatorRide	阿尔弗雷德	The rooftop cohort appears anxious.	屋顶上那伙人似乎很焦躁。
+N0_JEZ_PrecinctRooftops_ElevatorRide_BATMN_020	警局屋顶/N0_JEZ_PrecinctRooftops_ElevatorRide	蝙蝠侠	They should be. They're the last men standing, and I'm almost there.	他们是该焦躁。就剩他们还站着了，而我马上就到。
+N0_JEZ_PrecinctRooftops_ElevatorSurprise_TELEM_010	警局屋顶/N0_JEZ_PrecinctRooftops_ElevatorSurprise	泰勒曼	It's Batman! Shoot him!	是蝙蝠侠！开枪打他！
+N0_JEZ_PrecinctRooftops_ElevatorSurprise_TELEM_020	警局屋顶/N0_JEZ_PrecinctRooftops_ElevatorSurprise	泰勒曼	It's Batman! Kill him!	是蝙蝠侠！杀了他！
+N0_JEZ_PrecinctRooftops_ElevatorTrick_MONTE_010	警局屋顶/N0_JEZ_PrecinctRooftops_ElevatorTrick	蒙特威尔第	Who called the elevator? And where's our guns?	谁叫的电梯？咱们的枪呢？
+N0_JEZ_PrecinctRooftops_ElevatorTrick_TELEM_020	警局屋顶/N0_JEZ_PrecinctRooftops_ElevatorTrick	泰勒曼	Where's our guys?!	咱们的人呢？！
+N0_JEZ_PrecinctRooftops_ElevatorTrick_BATMN_030	警局屋顶/N0_JEZ_PrecinctRooftops_ElevatorTrick	蝙蝠侠	No more stalking. I have to get to Gordon.	不用再潜行了。我得赶到戈登那里。
+N0_JEZ_PrecinctRooftops_Overheard_TELEM_010	警局屋顶/N0_JEZ_PrecinctRooftops_Overheard	泰勒曼	All right, more guns. Shoulda had 'em leave a few before they left.	好了，还有枪要搬。早该让他们走之前留下几把。
+N0_JEZ_PrecinctRooftops_Overheard_MONTE_020	警局屋顶/N0_JEZ_PrecinctRooftops_Overheard	蒙特威尔第	We coulda been halfway to shootin' Gordon by now. I got money I'll be the first.	这会儿咱们本来都快去打戈登了。我敢打赌，第一个得手的是我。
+N0_JEZ_PrecinctRooftops_Overheard_TELEM_030	警局屋顶/N0_JEZ_PrecinctRooftops_Overheard	泰勒曼	This is the Rat King's holy work!	这可是鼠王的神圣事业！
+N0_JEZ_PrecinctRooftops_Overheard_MONTE_040	警局屋顶/N0_JEZ_PrecinctRooftops_Overheard	蒙特威尔第	And we can have fun along the way. Unless you think you can't keep up.	咱们顺便找点乐子也行嘛。除非你觉得自己跟不上。
+N0_JEZ_PrecinctRooftops_Nudge_BATMN_030	警局屋顶/N0_JEZ_PrecinctRooftops_Nudge	蝙蝠侠	I need to get to Gordon.	我得赶到戈登那里。
+N0_JEZ_PrecinctRooftops_Nudge_BATMN_050	警局屋顶/N0_JEZ_PrecinctRooftops_Nudge	蝙蝠侠	The only way to Gordon is through these Rats.	要见戈登，就必须先解决这些老鼠。
+N0_JEZ_PrecinctRooftops_Nudge_BATMN_060	警局屋顶/N0_JEZ_PrecinctRooftops_Nudge	蝙蝠侠	I'll drop down and take them out.	我跳下去解决他们。
+N0_JEZ_PrecinctRooftops_Nudge_BATMN_070	警局屋顶/N0_JEZ_PrecinctRooftops_Nudge	蝙蝠侠	I'll drop into the elevator, take out these Rats, and get to Gordon.	我跳进电梯，解决这些老鼠，再去找戈登。
+N0_JEZ_PrecinctRooftops_Win_BATMN_010	警局屋顶/N0_JEZ_PrecinctRooftops_Win	蝙蝠侠	I'm near Gordon's office. Tell him to get inside.	我在戈登的办公室附近。叫他进屋去。
+N0_JEZ_PrecinctRooftops_Win_ALFRD_020	警局屋顶/N0_JEZ_PrecinctRooftops_Win	阿尔弗雷德	He is away from his desk.	他不在办公桌前。
+N0_JEZ_PrecinctRooftops_Win_BATMN_030	警局屋顶/N0_JEZ_PrecinctRooftops_Win	蝙蝠侠	Probably stepped out for a smoke.	多半是出去抽烟了。
+N0_JEZ_PrecinctRooftops_Win_ALFRD_040	警局屋顶/N0_JEZ_PrecinctRooftops_Win	阿尔弗雷德	A novel way for tobacco to kill you.	抽烟害死人，这倒是种新死法。
+N0_JEZ_PrecinctRooftops_Leaving_GCPD1_010	警局屋顶/N0_JEZ_PrecinctRooftops_Leaving	GCPD警官	On site at the Bowery. Got a lot of guns here.	已到达包厘街现场。这里有很多枪。
+N0_JEZ_PrecinctRooftops_Leaving_PILOT_020	警局屋顶/N0_JEZ_PrecinctRooftops_Leaving	驾驶员	Copy. Air support reporting guns along rooftops.	收到。空中支援报告，屋顶上也有枪。
+N0_JEZ_PrecinctRooftops_Leaving_GCPD1_030	警局屋顶/N0_JEZ_PrecinctRooftops_Leaving	GCPD警官	We'll watch our heads.	我们会留意头顶。
+N0_JEZ_PrecinctRooftops_Softlock_BATMN_010	警局屋顶/N0_JEZ_PrecinctRooftops_Softlock	蝙蝠侠	No good.	行不通。
+N0_TFO_Rooftop_GordonSpotted_BATMN_010	警局屋顶/N0_TFO_Rooftop_GordonSpotted	蝙蝠侠	Gordon.	戈登。
+N0_BOW_Echo_LeBlanc_BATMN_010	回声与电台/N0_BOW_Echo_LeBlanc	蝙蝠侠	Time to talk. Where's Cobblepot?!	该开口了。科波特在哪？！
+N0_BOW_Echo_LeBlanc_LBLNC_020	回声与电台/N0_BOW_Echo_LeBlanc	里奇·勒布朗	Let me go!	放开我！
+N0_BOW_Echo_LeBlanc_BATMN_030	回声与电台/N0_BOW_Echo_LeBlanc	蝙蝠侠	If you insist.	那就如你所愿。
+N0_BOW_Echo_LeBlanc_LBLNC_040	回声与电台/N0_BOW_Echo_LeBlanc	里奇·勒布朗	AAAAAAAHHH! You're crazy! You're friggin' crazy!	啊啊啊啊！你疯了！你他妈疯了！
+N0_BOW_Echo_LeBlanc_BATMN_050	回声与电台/N0_BOW_Echo_LeBlanc	蝙蝠侠	Ricky LeBlanc.	里奇·勒布朗。
+N0_BOW_Echo_LeBlanc_ALFRD_060	回声与电台/N0_BOW_Echo_LeBlanc	阿尔弗雷德	His incarceration makes your detective work a bit more difficult, I imagine.	他进了监狱，您的侦探工作想必也难办了些。
+N0_BOW_Echo_LeBlanc_BATMN_070	回声与电台/N0_BOW_Echo_LeBlanc	蝙蝠侠	He's where he belongs, but I’ll admit I miss having him around.	他待在该待的地方，但我承认，有点怀念他在外面的日子。
+N0_BOW_Echo_LeBlanc_ALFRD_080	回声与电台/N0_BOW_Echo_LeBlanc	阿尔弗雷德	As an informant?	当线人？
+N0_BOW_Echo_LeBlanc_BATMN_090	回声与电台/N0_BOW_Echo_LeBlanc	蝙蝠侠	As a target for striking fear.	当恐吓的对象。
+N0_BOW_BoweryEntrance_DeadshotEcho_DSHOT_010	回声与电台/N0_BOW_BoweryEntrance_DeadshotEcho	死亡射手	Face to face at last. If fate's decided today's the day, so be it. Just finish me quickly, will ya?	终于面对面了。如果命运决定就是今天，那就这样吧。给我个痛快，行吗？
+N0_BOW_BoweryEntrance_DeadshotEcho_BATMN_020	回声与电台/N0_BOW_BoweryEntrance_DeadshotEcho	蝙蝠侠	Deadshot. Another prisoner who’s been off the grid.	死亡射手。又一个行踪不明的囚犯。
+N0_BOW_BoweryEntrance_DeadshotEcho_ALFRD_030	回声与电台/N0_BOW_BoweryEntrance_DeadshotEcho	阿尔弗雷德	I fear you’ll be facing him again soon.	恐怕您很快又要面对他了。
+N0_BOW_BoweryEntrance_DeadshotEcho_BATMN_040	回声与电台/N0_BOW_BoweryEntrance_DeadshotEcho	蝙蝠侠	I’ve been in Lawton's sights before, but he always pulls his shots.	我以前也被劳顿瞄准过，但他总是故意打偏。
+N0_BOW_BoweryEntrance_DeadshotEcho_ALFRD_050	回声与电台/N0_BOW_BoweryEntrance_DeadshotEcho	阿尔弗雷德	Curious. What sort of marksman deliberately misses his target?	真奇怪。什么样的神枪手会故意打不中目标？
+N0_BOW_BoweryEntrance_DeadshotEcho_BATMN_060	回声与电台/N0_BOW_BoweryEntrance_DeadshotEcho	蝙蝠侠	One with a death wish, and he wants me to grant it.	一心求死，还想让我成全他的那种。
+N0_BOW_BoweryEntrance_DeadshotEchoAlt_BATMN_010	回声与电台/N0_BOW_BoweryEntrance_DeadshotEchoAlt	蝙蝠侠	I’ve faced Floyd Lawton twice now, and he’s only gotten deadlier.	我和弗洛伊德·劳顿交过两次手，他一次比一次致命。
+N0_BOW_BoweryEntrance_DeadshotEchoAlt_ALFRD_020	回声与电台/N0_BOW_BoweryEntrance_DeadshotEchoAlt	阿尔弗雷德	He remains unmatched as a marksman, sir.	论枪法，他依然无人能及，先生。
+N0_BOW_BoweryEntrance_DeadshotEchoAlt_BATMN_030	回声与电台/N0_BOW_BoweryEntrance_DeadshotEchoAlt	蝙蝠侠	Lucky for me, there’s only one Deadshot.	算我走运，死亡射手只有一个。
+N0_DecoderRadio_JackRyderRadio_RYDER_010	回声与电台/N0_DecoderRadio_JackRyderRadio	杰克·莱德	You're listening to Jack Ryder After Hours and who am I? Jack Ryder.	你正在收听“杰克·莱德下班后”，而我是谁？杰克·莱德。
+N0_DecoderRadio_JackRyderRadio_RYDER_020	回声与电台/N0_DecoderRadio_JackRyderRadio	杰克·莱德	But it's not important who I am. 'Cause this show is about something bigger than celebrity, bigger than ratings, bigger than corporate sponsors.	不过我是谁不重要。因为这个节目关乎更大的东西，大过名气，大过收听率，大过企业赞助商。
+N0_DecoderRadio_JackRyderRadio_RYDER_030	回声与电台/N0_DecoderRadio_JackRyderRadio	杰克·莱德	"This show, these ""hours After Hours""—they're about the Truth, with a capital T. There's no spin here, folks. No one trying to force-feed you an agenda."	这个节目，这些“下班后”的时光——关乎“真相”，大写的真相。各位，这里没有添油加醋。没人想硬塞给你什么立场。
+N0_DecoderRadio_JackRyderRadio_RYDER_040	回声与电台/N0_DecoderRadio_JackRyderRadio	杰克·莱德	Don't get me wrong, you're going to hear callers into the show, they're going to have opinions. Hell, I'm going to have opinions. I might even sound reasonable, every once in a while.	别误会，你会听到听众打进来，他们会有自己的看法。说实话，我也会有我的看法。偶尔，我说的话可能还挺有道理。
+N0_DecoderRadio_JackRyderRadio_RYDER_050	回声与电台/N0_DecoderRadio_JackRyderRadio	杰克·莱德	But don't trust me. In fact, don't trust anybody or anything, except the truth. Truth that has made this the most listened-to radio show in Gotham history.	但是别相信我。事实上，什么人，什么事都别信，除了真相。正是真相，让这个节目成为哥谭史上收听人数最多的广播节目。
+N0_DecoderRadio_JackRyderRadio_RYDER_060	回声与电台/N0_DecoderRadio_JackRyderRadio	杰克·莱德	Because if the truth is a disease, I don't want a cure. And, speaking of cures, this show is made possible by the generous support of our sponsor, Dr. Yatz's Wonder Tonic.	因为如果真相是一种病，那我不想被治好。说到治病，本节目由我们的赞助商亚茨医生神奇滋补水慷慨赞助播出。
+N0_DecoderRadio_JackRyderRadio_RYDER_070	回声与电台/N0_DecoderRadio_JackRyderRadio	杰克·莱德	I drink it. All my friends drink it. Hell, even my enemies drink it, and believe you me, I've made a couple of those in my day.	我喝。我的朋友全都喝。就连我的仇人都喝，相信我，我这辈子还真结过几个仇家。
+N0_DecoderRadio_JackRyderRadio_RYDER_080	回声与电台/N0_DecoderRadio_JackRyderRadio	杰克·莱德	Dr. Yatz's Wonder Tonic. If you see a familiar face with an unfamiliar spring in their step, it's no wonder—it's Dr. Yatz.	亚茨医生神奇滋补水。要是你看见一张熟面孔，脚步却轻快得不像本人，这没什么神奇的——是亚茨医生的功劳。

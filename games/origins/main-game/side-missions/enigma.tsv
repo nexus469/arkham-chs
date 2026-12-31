@@ -1,0 +1,155 @@
+id	scene	speaker	en	zh
+MW_RIDDLE_0050_KM1_001	MW_RIDDLE/0050_KM1	蝙蝠侠	I should start by identifying the victim.	我应该先确认受害者的身份。
+MW_RIDDLE_0060_KM2_001	MW_RIDDLE/0060_KM2	蝙蝠侠	Victim's name is David Shannon, a Gotham Optics employee sent here to repair a faulty network tower. But what killed him? Scanning the DNA impact on the wall should provide an answer.	受害者叫大卫·香农，是哥谭光学的员工，被派来修理一座出故障的网络塔。但是什么杀死了他？扫描墙上的DNA痕迹，应该能找到答案。
+MW_RIDDLE_0070_KM3_001	MW_RIDDLE/0070_KM3	蝙蝠侠	Impact analysis indicates the victim was killed by some kind of explosion, originating at that access panel. I should scan it for additional clues.	冲击分析表明，受害者死于某种爆炸，爆炸源头就在那块门禁面板。我应该扫描它，寻找更多线索。
+MW_RIDDLE_0070_KM3_002	MW_RIDDLE/0070_KM3	蝙蝠侠	It looks like the panel was rigged to detonate when swiped with a keycard. Someone really didn't want this tower repaired. And it looks like that same someone left a set of fingerprints behind.	看来，有人在面板上做了手脚，一刷门禁卡就会引爆。有人很不想让这座塔修好。而且，看来还是同一个人，留下了一组指纹。
+MW_RIDDLE_0075_RAD_001	MW_RIDDLE/0075_RAD	蝙蝠侠	Alfred. I'm uploading some prints for analysis. Let me know what comes back.	阿尔弗雷德。我正在上传几枚指纹，做分析。有结果就告诉我。
+MW_RIDDLE_0075_RAD_002	MW_RIDDLE/0075_RAD	阿尔弗雷德	Certainly, sir. Searching now... And here we are: They belong to one John F. Baker. He's a rather unremarkable criminal. Small jobs, mostly. Only... That's curious.	好的，先生。正在搜索……有了：指纹属于一个叫约翰·F·贝克的人。一个没什么特别的罪犯。大多是小打小闹。只不过……这可奇怪了。
+MW_RIDDLE_0075_RAD_003	MW_RIDDLE/0075_RAD	蝙蝠侠	What's curious?	哪里奇怪？
+MW_RIDDLE_0075_RAD_004	MW_RIDDLE/0075_RAD	阿尔弗雷德	Mister Baker's dead, sir. His body was recovered from the Diamond District just under an hour ago.	贝克先生已经死了，先生。不到一个小时前，有人在钻石区找到了他的尸体。
+MW_RIDDLE_0075_RAD_005	MW_RIDDLE/0075_RAD	蝙蝠侠	Looks like someone's tying up loose ends.	看来有人不想留下尾巴。
+MW_RIDDLE_0075_RAD_006	MW_RIDDLE/0075_RAD	蝙蝠侠	I can bypass the booby-trapped access panel with my Cryptographic Sequencer. But I'll need the encryption codes from the victim's access card. Reviewing the crime scene will show me where it is.	我可以用密码序列器绕过那块装了诡雷的门禁面板。但我需要受害者门禁卡上的加密码。回看犯罪现场，我就能知道它在哪里。
+MW_RIDDLE_0080_KM4_001	MW_RIDDLE/0080_KM4	蝙蝠侠	This card has the codes I need to hack any of the network tower's access panels.	这张卡里有我要的密码，可以入侵任何一座网络塔的门禁面板。
+MW_RIDDLE_0090_RAD_001	MW_RIDDLE/0090_RAD	蝙蝠侠	Alfred. Contact the GCPD. Let them know about the body. Send the data from my analysis too.	阿尔弗雷德。联系GCPD。告诉他们这具尸体的事。把我的分析数据也发过去。
+MW_RIDDLE_0090_RAD_002	MW_RIDDLE/0090_RAD	阿尔弗雷德	Certainly, sir. Does this mean you've found the source of the disturbance?	好的，先生。这是不是说，您找到干扰的源头了？
+MW_RIDDLE_0090_RAD_003	MW_RIDDLE/0090_RAD	蝙蝠侠	I think so.	我想是的。
+MW_RIDDLE_0100_CIN_001	MW_RIDDLE/0100_CIN	英格玛	Well, well. If it isn't the King Thug himself. Figured it was only a matter of time before you showed up. Sorry about the mess downstairs.	哎呀呀。这不是头号打手本人吗。我早就料到，你迟早会来。楼下弄得一团糟，对不住了。
+MW_RIDDLE_0100_CIN_002	MW_RIDDLE/0100_CIN	蝙蝠侠	Who is this?	你是谁？
+MW_RIDDLE_0100_CIN_003	MW_RIDDLE/0100_CIN	英格玛	Think of me as a great big mystery! One you're never going to solve.	你就把我当成一个大大的谜吧！一个你永远解不开的谜。
+MW_RIDDLE_0100_CIN_004	MW_RIDDLE/0100_CIN	蝙蝠侠	Enigma, then.	那就是英格玛了。
+MW_RIDDLE_0100_CIN_005	MW_RIDDLE/0100_CIN	英格玛	Oh ho ho. You must think you're so clever. Well how's this for clever: I've taken control of towers all over the city. As long as they're active, your Batwing's useless. And it looks like it's gonna stay that way. I mean, this one's practically BEGGING to be taken offline and you still can't hack it. Pun intended, of course.	哦呵呵。你一定觉得自己很聪明吧。那这个够不够聪明：全城的塔，都已经归我控制了。只要它们还开着，你的蝙蝠战机就是废物。看来以后也还是废物。我是说，这一座简直是在求着别人把它弄下线，可你还是黑不动它。当然，我是故意一语双关。
+MW_RIDDLE_0120_RAD_001	MW_RIDDLE/0120_RAD	英格玛	Hmmm... Black Mask's not going to like this.	嗯……黑面具可不会喜欢这个。
+MW_RIDDLE_0120_RAD_002	MW_RIDDLE/0120_RAD	蝙蝠侠	What are you talking about?	你在说什么？
+MW_RIDDLE_0120_RAD_003	MW_RIDDLE/0120_RAD	英格玛	Wouldn't you like to know.	你很想知道吧？
+MW_RIDDLE_0130_RAD_001	MW_RIDDLE/0130_RAD	阿尔弗雷德	I see you've regained control of the Batwing, sir. I suppose it's off to Jezebel Plaza, then?	我看您已经重新控制蝙蝠战机了，先生。那么，接下来是去耶洗别广场？
+MW_RIDDLE_0130_RAD_002	MW_RIDDLE/0130_RAD	蝙蝠侠	That's the plan. But then... I've also got a lead on Enigma.	是这么打算的。不过……我也有英格玛的线索。
+MW_RIDDLE_0130_RAD_003	MW_RIDDLE/0130_RAD	阿尔弗雷德	Don't overthink it too much, sir. We both know you'll eventually wind up doing both.	别想得太多，先生。我们都知道，您最后两件事都会去做的。
+MW_RIDDLE_0140_PSO_001	MW_RIDDLE/0140_PSO	英格玛	What are you doing back here, hmmm? Taking a break from tearing up the city? Well, you're wasting your time. This tower's given up all its secrets - at least the ones your limited cognitive capacity allows you to process.	你又回这里来干什么，嗯？拆这座城市拆累了，休息一下？那你是在浪费时间。这座塔的秘密已经全交出来了，至少是你那点有限的脑子处理得了的那些。
+MW_RIDDLE_0154_CIN_001	MW_RIDDLE/0154_CIN	蝙蝠侠	Enigma? Where are you?	英格玛？你在哪？
+MW_RIDDLE_0154_CIN_002	MW_RIDDLE/0154_CIN	英格玛	I'm right here! Well - figuratively speaking anyway. Disappointed I didn't choose to meet up in person?	我就在这里啊！当然，这是打个比方。我没有选择当面见你，你失望了吗？
+MW_RIDDLE_0154_CIN_006	MW_RIDDLE/0154_CIN	蝙蝠侠	What's this about? Sionis hire you to throw me off his trail?	这是怎么回事？是西昂尼斯雇你来，把我引开，不让我追他吗？
+MW_RIDDLE_0154_CIN_009	MW_RIDDLE/0154_CIN	英格玛	Think of me as an information broker. I've got data handlers everywhere - feeding me all kinds of interesting stuff!	你就把我当成一个情报贩子吧。到处都有我的数据保管人，给我送来各种有意思的东西！
+MW_RIDDLE_0154_CIN_010	MW_RIDDLE/0154_CIN	蝙蝠侠	And you think this is going to destroy Gotham?	你觉得这能毁掉哥谭？
+MW_RIDDLE_0154_CIN_011	MW_RIDDLE/0154_CIN	英格玛	Oh, yes. See - bullet wounds and broken bones will eventually heal. But incriminating photos? Videos? Emails? That kind of damage can never be repaired. Tomorrow morning - when I release everything I've got, the city's going to collapse. Resignations. Arrests. Deaths. It'll be chaos in the streets, Batman! And there's not a thing you can do to stop me!	哦，当然。你看，枪伤和断骨早晚会好。可是见不得人的照片呢？视频呢？电子邮件呢？那种伤害永远修不好。等明天早上，我把手上的东西全公开，这座城市就会垮掉。辞职的。被捕的。死掉的。街上会乱成一团，蝙蝠侠！而你什么都做不了，阻止不了我！
+MW_RIDDLE_0154_CIN_007	MW_RIDDLE/0154_CIN	英格玛	You're a TERRIBLE detective. Me? Working for Sionis? I was just doing him a favor by crippling your ride.	你真是个糟“透”了的侦探。我？给西昂尼斯干活？我不过是帮他个忙，废掉了你的座驾。
+MW_RIDDLE_0154_CIN_008	MW_RIDDLE/0154_CIN	蝙蝠侠	If you're not working for him, then what's your angle?	如果你不是在给他干活，那你图的是什么？
+MW_RIDDLE_0162_CSA_001	MW_RIDDLE/0162_CSA	英格玛	I figured you'd try and get all caveman on my equipment. It's password protected, I'm afraid - with 10,000 volts of electricity. You've lost, Batman. Might as well head home and get some rest. With everyone's deepest, darkest secrets about to go on public display - I've got a feeling tomorrow's going to be a very busy day for you.	我就知道，你会想用野人的办法对付我的设备。恐怕，它是有密码保护的，用一万伏的电。你输了，蝙蝠侠。你还不如回家去，歇一歇。所有人最深、最黑暗的秘密马上就要公之于众，我总觉得，明天对你来说，会是非常忙的一天。
+MW_RIDDLE_0164_IWC_001	MW_RIDDLE/0164_IWC	英格玛	Why are you here? Hmmm? There's nothing you can do to stop the transfer.	你来这里干什么？嗯？传输已经停不下来了，你什么都做不了。
+MW_RIDDLE_0164_IWC_002	MW_RIDDLE/0164_IWC	英格玛	The server's still secure, Batman. Sorry about that!	服务器还是很安全，蝙蝠侠。不好意思！
+MW_RIDDLE_0164_IWC_003	MW_RIDDLE/0164_IWC	英格玛	Come in out of the cold, Batman! Take a seat. Relax. It's not like you can do anything to stop me.	外头冷，快进来吧，蝙蝠侠！坐下。放松点。反正你也没办法阻止我。
+MW_RIDDLE_0164_IWC_004	MW_RIDDLE/0164_IWC	英格玛	Ladies and gentlemen, please give a warm welcome to the WORLD'S WORST DETECTIVE!	女士们先生们，请热烈欢迎“世界最糟的侦探”！
+MW_RIDDLE_0164_IWC_005	MW_RIDDLE/0164_IWC	英格玛	What exactly are you looking to accomplish by coming back here like this? It's embarrassing.	你这么跑回来，到底想干成什么？真是丢人。
+MW_RIDDLE_0164_IWC_006	MW_RIDDLE/0164_IWC	英格玛	If you're really the best Gotham has to offer, then there is truly no hope for this city.	如果你真的是哥谭能拿出来的最好的，那这座城市就真的没救了。
+MW_RIDDLE_0170_PSO_001	MW_RIDDLE/0170_PSO	英格玛	Well look who just showed up! Have you really decided to try and take me on? Get to it, then! I'm looking forward to watching you fail.	哟，看看是谁来了！你真的决定要来挑战我吗？那就动手吧！我很期待看你失败。
+MW_RIDDLE_0180_PSO_001	MW_RIDDLE/0180_PSO	英格玛	Seriously? That's what you're going with?	说真的？你就打算这么干？
+MW_RIDDLE_0180_PSO_002	MW_RIDDLE/0180_PSO	英格玛	I knew you weren't very bright, but this is a new low.	我知道你不太聪明，可这回真是跌到底了。
+MW_RIDDLE_0180_PSO_003	MW_RIDDLE/0180_PSO	英格玛	Not so easy when you've got to use your brains instead of your fists...	你得动脑子，不能动拳头，就没那么容易了吧……
+MW_RIDDLE_0182_PSO_001	MW_RIDDLE/0182_PSO	英格玛	Typical. I mean - why apply cognitive resources to a problem when you can just throw crap at it!	果然是你。我是说，既然可以乱扔垃圾去砸，又何必动脑子去想问题呢！
+MW_RIDDLE_0184_PSO_001	MW_RIDDLE/0184_PSO	英格玛	Look at that! You figured out how to push a button! It's a Christmas Miracle!	快看哪！你弄明白怎么按按钮了！真是个圣诞奇迹！
+MW_RIDDLE_0186_PSO_001	MW_RIDDLE/0186_PSO	英格玛	Careful you don't tear that ridiculous suit of yours!	小心点，别把你那身可笑的衣服给扯破了！
+MW_RIDDLE_0188_PSO_001	MW_RIDDLE/0188_PSO	英格玛	You know, if you'd asked nicely, I'd of opened it for you.	你知道吗，你要是好好说，我本来会给你开门的。
+MW_RIDDLE_0190_PSO_001	MW_RIDDLE/0190_PSO	英格玛	Giving up so soon? Not that I blame you. This sort of thing really isn't your strong suit...	这么快就放弃了？不过我也不怪你。这种事真的不是你的强项……
+MW_RIDDLE_0200_CIN_001	MW_RIDDLE/0200_CIN	英格玛	Congratulations are in order! Maybe you're not as stupid as I've been led to believe.	该恭喜你了！也许你没有我以为的那么蠢。
+MW_RIDDLE_0200_CIN_002	MW_RIDDLE/0200_CIN	蝙蝠侠	Why are you doing this, Enigma?	你为什么要做这些，英格玛？
+MW_RIDDLE_0200_CIN_003	MW_RIDDLE/0200_CIN	英格玛	Direct! I like it. So I'll tell you. Gotham's sullied. It's filled with brutes who control this city through violence and intimidation.	直接！我喜欢。那我就告诉你。哥谭被玷污了。到处都是用暴力和恐吓控制这座城市的莽汉。
+MW_RIDDLE_0200_CIN_004	MW_RIDDLE/0200_CIN	蝙蝠侠	You didn't answer my question.	你没有回答我的问题。
+MW_RIDDLE_0200_CIN_005	MW_RIDDLE/0200_CIN	英格玛	Because you didn't let me finish! I want to get rid of them, Batman. To improve Gotham's intellectual and moral standing. But I'm not a thug like you. My approach is a bit more refined.	因为你没让我说完！我要把他们清除掉，蝙蝠侠。提升哥谭的智力和道德水平。但我不是你那样的打手。我的办法，要更讲究一点。
+MW_RIDDLE_0200_CIN_008	MW_RIDDLE/0200_CIN	蝙蝠侠	What you're doing is no different than stealing. There's nothing refined about it.	你做的事，跟偷没有两样。没有什么讲究可言。
+MW_RIDDLE_0200_CIN_009	MW_RIDDLE/0200_CIN	英格玛	Your response is as predictable as it is banal. Goodbye.	你的回答，既好猜，又乏味。再见。
+MW_RIDDLE_0210_PSO_001	MW_RIDDLE/0210_PSO	英格玛	You're aware you've no reason to be here, right? Fly away little bat.	你知道你没有理由待在这里，对吧？快飞走吧，小蝙蝠。
+MW_RIDDLE_0230_PSO_001	MW_RIDDLE/0230_PSO	英格玛	Ready for round three, then? Let's see what you can do. Oh. Right. There are also some things we should discuss. But we can attend to them when you're finished. Assuming you can finish...	那么，准备好第三回合了吗？来看看你有什么本事。哦。对了。还有几件事，我们应该谈一谈。不过，等你干完了再说吧。前提是你干得完……
+MW_RIDDLE_0240_PSO_001	MW_RIDDLE/0240_PSO	英格玛	I do so enjoy matching wits with intellectual equals. A shame I've yet to meet one.	我最喜欢跟智力相当的人斗智了。可惜，我还没碰见过一个。
+MW_RIDDLE_0240_PSO_002	MW_RIDDLE/0240_PSO	英格玛	Wake me up when you've made some progress...	等你有了进展再叫醒我吧……
+MW_RIDDLE_0240_PSO_003	MW_RIDDLE/0240_PSO	英格玛	Looks like you're stuck. Seems to be a recurring theme with you.	看来你卡住了。好像你老是这样。
+MW_RIDDLE_0242_PSO_001	MW_RIDDLE/0242_PSO	英格玛	Careful now! That's public property you're destroying!	当心！你毁的可是公共财产！
+MW_RIDDLE_0244_PSO_001	MW_RIDDLE/0244_PSO	英格玛	I bet steering that thing requires a whole lot of concentration -- OOOPS! SORRY ABOUT THAT!	我敢打赌，开那玩意得很专心吧——哎哟！不好意思！
+MW_RIDDLE_0246_PSO_001	MW_RIDDLE/0246_PSO	英格玛	Crawling around in vents like a common rat. How... expected.	像只普通老鼠一样，在通风口里爬来爬去。真是……一点都不意外。
+MW_RIDDLE_0248_PSO_001	MW_RIDDLE/0248_PSO	英格玛	Oh, that poor door! You really should apologize.	哦，那扇门好可怜！你真该道个歉。
+MW_RIDDLE_0250_PSO_001	MW_RIDDLE/0250_PSO	英格玛	Given up? Don't be sad. Your mind's just not built for this sort of thing.	放弃了？别难过。你的脑子天生就不是干这个的。
+MW_RIDDLE_0260_CIN_001	MW_RIDDLE/0260_CIN	英格玛	Interesting! Watching you figure that one out was a real treat. I'll make sure the next one is even more provocative.	有意思！看你把那个解开，真是一种享受。我保证，下一个还会更刺激。
+MW_RIDDLE_0260_CIN_002	MW_RIDDLE/0260_CIN	蝙蝠侠	This isn't a game, Enigma.	这不是游戏，英格玛。
+MW_RIDDLE_0260_CIN_003	MW_RIDDLE/0260_CIN	英格玛	Oh, but it is! And one you're more than welcome to stop playing. Now - you need to stop interfering with my work. Tackling these towers is one thing - but... My handlers. My data. My network relays. Those aren't meant for you. So back off!	哦，可这就是啊！而且你随时可以退出，不玩了。现在，你得停止干涉我的工作。对付这些塔是一回事，但是……我的保管人。我的数据。我的网络中继器。那些可不是给你的。所以，给我靠边站！
+MW_RIDDLE_0270_PSO_001	MW_RIDDLE/0270_PSO	英格玛	I hope you haven't come here expecting a congratulatory exclamation. Because the only words of encouragement I've got for you are OFF!	希望你不是跑来听什么祝贺的话的。因为我能给你的唯一鼓励，就是“滚”！
+MW_RIDDLE_0290_PSO_001	MW_RIDDLE/0290_PSO	英格玛	Hello again! I'm afraid you'll find I've stepped things up considerably. Which means I think our time together is drawing to a close. It's been fun, Batman. But all good things must come to an end.	你好，又见面了！恐怕你会发现，我把难度提高了不少。也就是说，我们在一起的时光快要结束了。玩得很开心，蝙蝠侠。但好事总有结束的时候。
+MW_RIDDLE_0300_PSO_001	MW_RIDDLE/0300_PSO	英格玛	Looks like you've finally met your match!	看来，你终于碰上对手了！
+MW_RIDDLE_0300_PSO_002	MW_RIDDLE/0300_PSO	英格玛	You are just so bad at this. It's mind boggling that you've made it as far as you have.	你真的太不擅长这个了。你能走到这一步，真让人想不通。
+MW_RIDDLE_0300_PSO_003	MW_RIDDLE/0300_PSO	英格玛	Okay. I'm starting to feel bad, so here's a hint: Give up go home.	好吧。我都开始过意不去了，给你一个提示：放弃吧，回家去。
+MW_RIDDLE_0302_PSO_001	MW_RIDDLE/0302_PSO	英格玛	Well - I guess that's one way to solve a problem.	哎，这也算是一种解决问题的办法吧。
+MW_RIDDLE_0304_PSO_001	MW_RIDDLE/0304_PSO	英格玛	I'm disappointed Batman. You do realize there are other ways to overcome obstacles beyond smashing them?	我很失望，蝙蝠侠。你知道吧，要克服障碍，除了砸烂它们，还有别的办法？
+MW_RIDDLE_0306_PSO_001	MW_RIDDLE/0306_PSO	英格玛	Who needs doors, anyway!	反正谁也不需要门！
+MW_RIDDLE_0310_PSO_001	MW_RIDDLE/0310_PSO	英格玛	I think you've made the right decision. Recognizing when you've been beaten is the first step on the road to self-improvement.	我觉得你做了正确的决定。知道自己被打败了，是走向自我提升的第一步。
+MW_RIDDLE_0320_CIN_001	MW_RIDDLE/0320_CIN	英格玛	H-How?! I... I was sure you'd fail. No one is this lucky.	怎——怎么会？！我……我敢肯定你会失败的。没有人运气这么好。
+MW_RIDDLE_0320_CIN_002	MW_RIDDLE/0320_CIN	蝙蝠侠	You need to stop this.	你得停下来。
+MW_RIDDLE_0320_CIN_003	MW_RIDDLE/0320_CIN	英格玛	Stop what? Cleaning up the streets? Ensuring the GCPD actually does its job? Removing corruption from the system? Was it one of those in particular you took issue with, or all of them?	停下什么？清理街道吗？保证GCPD真的去干活吗？把腐败从体制里清除吗？你是反对其中哪一条呢，还是全都反对？
+MW_RIDDLE_0320_CIN_004	MW_RIDDLE/0320_CIN	蝙蝠侠	You're using the data you've stolen to blackmail people.	你在用偷来的数据勒索别人。
+MW_RIDDLE_0320_CIN_005	MW_RIDDLE/0320_CIN	英格玛	So? It gets the job done. And it's certainly kinder than the beatings you're so fond of doling out. Think on that.	那又怎样？这能把事办成。而且，肯定比你那么喜欢赏给别人的拳头要仁慈。好好想想吧。
+MW_RIDDLE_0340_PSO_001	MW_RIDDLE/0340_PSO	英格玛	I suggest you get back to whatever nonsense it is you normally preoccupy yourself with. Grunting and knocking things over seems to be more your speed.	我建议你回去干你平时瞎忙的那些事吧。哼哧哼哧，把东西撞翻，好像更适合你。
+MW_RIDDLE_0360_PSO_001	MW_RIDDLE/0360_PSO	英格玛	Well this is definitely the last time we'll be speaking. And frankly, I'm glad. Your self-righteous posturing is getting on my nerves.	好了，这绝对是我们最后一次说话了。说实在的，我很高兴。你那副自以为正义的样子，我已经看烦了。
+MW_RIDDLE_0370_PSO_001	MW_RIDDLE/0370_PSO	英格玛	Just give up already. I've got real work to do.	你快放弃吧。我还有正经事要做。
+MW_RIDDLE_0370_PSO_002	MW_RIDDLE/0370_PSO	英格玛	How pedestrian! Try and put some effort into it, at least.	真没新意！你至少也用点心思吧。
+MW_RIDDLE_0370_PSO_003	MW_RIDDLE/0370_PSO	英格玛	Come on! Just admit I got the better of you and be on your way.	得了吧！你就承认，我比你强，然后走你的路吧。
+MW_RIDDLE_0372_PSO_001	MW_RIDDLE/0372_PSO	英格玛	I'm upping the stakes, Batman - just like I promised. Tread carefully.	我要加大赌注了，蝙蝠侠，跟我答应你的一样。小心行事。
+MW_RIDDLE_0374_PSO_001	MW_RIDDLE/0374_PSO	英格玛	Oh, boy! You sure showed that grate who's in charge!	哦，天哪！你真让那扇格栅知道了，谁才是老大！
+MW_RIDDLE_0376_PSO_001	MW_RIDDLE/0376_PSO	英格玛	Another day, another door. They're just no match for you!	又是一天，又是一扇门。它们可真不是你的对手！
+MW_RIDDLE_0380_PSO_001	MW_RIDDLE/0380_PSO	英格玛	Well isn't this a shocking turn of events - Batman's giving up!	哎，这可真是令人震惊的转折，蝙蝠侠居然要放弃了！
+MW_RIDDLE_0390_CIN_001	MW_RIDDLE/0390_CIN	英格玛	You're cheating aren't you? You're getting help from someone. But who... Who's smart enough to outsmart me?!	你在作弊，对不对？有人在帮你。可是谁……谁聪明到能胜过我？！
+MW_RIDDLE_0390_CIN_002	MW_RIDDLE/0390_CIN	蝙蝠侠	No one's helping me, Enigma. Did you ever consider maybe you're not as clever as you think?	没有人在帮我，英格玛。你有没有想过，也许你没有自己想的那么聪明？
+MW_RIDDLE_0390_CIN_003	MW_RIDDLE/0390_CIN	英格玛	Says the man who seems to have mistaken Christmas Eve for Halloween! In case you haven't noticed - I've got the entire city under surveillance, feeding me all of its dirty little secrets. And I did it all on your watch, oh Great Guardian of Gotham. So what do you have to say to THAT?	说这话的人，好像把平安夜当成了万圣节！万一你没注意到，我告诉你，整座城市都在我的监视之下，它那些肮脏的小秘密，全都在往我这里送。而且，这些都是我在你眼皮底下办成的，哦，伟大的哥谭守护者。“这个”你怎么说？
+MW_RIDDLE_0390_CIN_005	MW_RIDDLE/0390_CIN	蝙蝠侠	I'm taking your network down.	我要毁掉你的网络。
+MW_RIDDLE_0390_CIN_006	MW_RIDDLE/0390_CIN	英格玛	Spoken like a true Neanderthal. Well - you can certainly try.	真像个尼安德特人说的话。好吧，你尽管试试。
+MW_RIDDLE_0420_PSO_001	MW_RIDDLE/0420_PSO	英格玛	It's over, Batman. I've put everything I've got into this one! Throw yourself at it for a while, if you must. But you're not cracking it. Not a chance.	结束了，蝙蝠侠。我把我的全部本事都用在这一个上了！你要是非得往上撞，那就撞一阵子吧。可你解不开的。门都没有。
+MW_RIDDLE_0430_PSO_001	MW_RIDDLE/0430_PSO	英格玛	Alright. We've had our fun. But this endeavor's grown tiresome.	好了。我们都玩够了。可这件事，已经让我厌烦了。
+MW_RIDDLE_0430_PSO_002	MW_RIDDLE/0430_PSO	英格玛	Who do you think you're helping, anyway? It's not like the people I'm collecting information on are innocent. Far from it, in fact.	你到底以为自己在帮谁啊？我搜集资料的那些人，又不是什么无辜的人。其实差得远呢。
+MW_RIDDLE_0430_PSO_003	MW_RIDDLE/0430_PSO	英格玛	I thought you had a city to save? So what are you doing, wasting time with me?	我还以为你有座城市要拯救呢？那你在干什么，跟我在这里浪费时间？
+MW_RIDDLE_0432_PSO_001	MW_RIDDLE/0432_PSO	英格玛	Nice gloves, Batman. Looted them from Lester's still warm corpse, if I recall correctly. Classy.	手套不错啊，蝙蝠侠。要是我没记错，是你从莱斯特还没凉透的尸体上扒下来的吧。真有格调。
+MW_RIDDLE_0434_PSO_001	MW_RIDDLE/0434_PSO	英格玛	I get it. You're strong enough to tear doors off their hinges. You can stop showing off now!	我明白了。你力气大，连门都能从铰链上扯下来。现在你可以别再显摆了！
+MW_RIDDLE_0440_PSO_001	MW_RIDDLE/0440_PSO	英格玛	Slinking away, are you? I guess in the end, you just didn't measure up, did you. But when the bar's been set so high - who can?	你溜走了，是吧？我猜，到最后，你还是不够格，对不对。不过，标准定得这么高，谁够得上呢？
+MW_RIDDLE_0450_CIN_001	MW_RIDDLE/0450_CIN	英格玛	Alright, you've made your point. So why don't we just agree to disagree and go our separate ways.	好了，你已经证明你的本事了。那我们干脆各持己见，各走各的路，怎么样。
+MW_RIDDLE_0450_CIN_002	MW_RIDDLE/0450_CIN	蝙蝠侠	I don't think so.	我看不行。
+MW_RIDDLE_0450_CIN_003	MW_RIDDLE/0450_CIN	英格玛	What's wrong with you? It's not like I'm backing the bad guys here. Well - not usually.	你有什么毛病？我又没有站在坏人那边。好吧，通常没有。
+MW_RIDDLE_0450_CIN_004	MW_RIDDLE/0450_CIN	蝙蝠侠	You're invading people's privacy.	你在侵犯别人的隐私。
+MW_RIDDLE_0450_CIN_005	MW_RIDDLE/0450_CIN	英格玛	You've got how many Assassins running around out there, and you're lecturing me on selling personal information? Way to prioritize! You going after Gotham Optics next? Or maybe some telemarketers? Oooo!	外面有几个刺客在到处跑，而你倒来教训我，说我倒卖个人信息？你可真会分轻重！接下来，你是不是要去对付哥谭光学了？还是对付那些打推销电话的？哦呵！
+MW_RIDDLE_0450_CIN_006	MW_RIDDLE/0450_CIN	蝙蝠侠	If that information gets into the wrong hands, people could get hurt because of you.	如果那些资料落到坏人手里，会有人因为你受伤。
+MW_RIDDLE_0450_CIN_007	MW_RIDDLE/0450_CIN	英格玛	And people DO get hurt because of you. So I assume you'll be handing yourself over to the police now?	而确实有人因为你受伤。所以，我想你现在就要去警察局自首了吧？
+MW_RIDDLE_0450_CIN_008	MW_RIDDLE/0450_CIN	英格玛	That's what I thought.	我想也是。
+MW_RIDDLE_0460_PSO_001	MW_RIDDLE/0460_PSO	英格玛	Normally I'd casually observe the tragedy of your incompetence. But now I'm starting to wonder if you're just mocking me. You know, there's a fine line between subtle and stupid, and I just don't know which side you belong on...	平时，我会随便看看，你有多无能，有多可悲。可现在我开始怀疑，你是不是在耍我。你知道吗，含蓄和愚蠢之间，就隔着一条细细的线，我就是不知道，你在哪一边……
+MW_RIDDLE_0480_PSO_001	MW_RIDDLE/0480_PSO	英格玛	Stay away from the tower, Batman! I've got work to do. And now you're just getting in my way.	离那座塔远点，蝙蝠侠！我还有活要干。现在你就是在碍我的事。
+MW_RIDDLE_0490_PSO_001	MW_RIDDLE/0490_PSO	英格玛	Keep it up, Batman - and you're going to be very, very sorry.	你再这样下去，蝙蝠侠，你会非常、非常后悔的。
+MW_RIDDLE_0490_PSO_002	MW_RIDDLE/0490_PSO	英格玛	Oh you're tenacious. I'll give you that. But you're still no match for my vastly superior intellect - as you'll soon discover.	哦，你很顽强。这一点我承认。可你还是比不过我这高出一大截的智慧，你很快就会明白的。
+MW_RIDDLE_0490_PSO_003	MW_RIDDLE/0490_PSO	英格玛	You're quickly approaching the point of no return. I'd turn back if I were you!	你马上就要走到没法回头的地方了。我要是你，就掉头回去！
+MW_RIDDLE_0492_PSO_001	MW_RIDDLE/0492_PSO	英格玛	Sorry Batman, but it's time for us to say goodbye. If it's any consolation, I've asked them to kill you quickly.	抱歉，蝙蝠侠，不过到了说再见的时候了。如果这能让你好受点，我已经叫他们给你个痛快了。
+MW_RIDDLE_0494_PSO_001	MW_RIDDLE/0494_PSO	英格玛	So that's how you wanna play it, then. Alright. No more mister nice guy.	你是想这么玩啊。行。好人我不当了。
+MW_RIDDLE_0496_PSO_001	MW_RIDDLE/0496_PSO	英格玛	Batman! What did that door ever do to you?!	蝙蝠侠！那扇门到底哪里惹到你了？！
+MW_RIDDLE_0500_PSO_001	MW_RIDDLE/0500_PSO	英格玛	Just as I suspected - mine is the superior intellect. No hard feelings, I hope.	跟我想的一样，我的智慧更胜一筹。希望你别往心里去。
+MW_RIDDLE_0510_CIN_001	MW_RIDDLE/0510_CIN	英格玛	You must be feeling pretty good about yourself, Batman. I mean, you took down all the towers! Which means you've foiled my plan... Except, oh wait, I already have all the data I need. And as soon as I'm done uploading it - so will everyone in Gotham.	你一定很得意吧，蝙蝠侠。我是说，所有的塔，你都拿下了！也就是说，你挫败了我的计划……只不过，哦，等等，我已经拿到需要的所有数据了。只要我一上传完，哥谭的每个人就都有了。
+MW_RIDDLE_0510_CIN_002	MW_RIDDLE/0510_CIN	蝙蝠侠	There's still time for me to put an end to this.	我还来得及结束这一切。
+MW_RIDDLE_0510_CIN_003	MW_RIDDLE/0510_CIN	英格玛	True. There is. Just not very much. It was a valiant attempt, though. You get an A for effort! But an F for impact.	没错。来得及。只是时间不太多了。不过，你尽力了，值得表扬。努力得优！成果得零。
+MW_RIDDLE_0510_CIN_004	MW_RIDDLE/0510_CIN	蝙蝠侠	I've outsmarted every precaution you've taken. You're not nearly as clever as you think.	你设下的每一道防备，我都识破了。你远没有自己想的那么聪明。
+MW_RIDDLE_0510_CIN_005	MW_RIDDLE/0510_CIN	英格玛	You're going to pay for that, Batman. Just you wait.	这笔账，你会还的，蝙蝠侠。走着瞧。
+MW_RIDDLE_0530_PSO_001	MW_RIDDLE/0530_PSO	英格玛	Okay, now I'm confused. You've made it this far - so you know - you know there's nothing left for you here. So you have to tell me - what are you doing? Does your brain just sort of shut down from time to time? Or do you just need to hear the sound of my voice?	好吧，现在我糊涂了。你都走到这一步了，所以你知道，你知道这里已经没有你要的东西了。所以你得告诉我，你在干什么？你的脑子是不是时不时就会关机？还是说，你就是需要听听我的声音？
+MW_RIDDLE_0566_RAD_001	MW_RIDDLE/0566_RAD	阿尔弗雷德	Well done, sir. It appears you've shut down one of Enigma's district networks. Keep at it!	干得漂亮，先生。看来您关掉了英格玛的一个分区网络。继续努力！
+MW_RIDDLE_0567_RAD_001	MW_RIDDLE/0567_RAD	阿尔弗雷德	I'm detecting a decrease in Enigma's network security strength. Finish off the remaining relays, and he'll be completely exposed.	我发现，英格玛的网络安保强度在下降。把剩下的中继器都解决掉，他就完全暴露了。
+MW_RIDDLE_0570_PSO_001	MW_RIDDLE/0570_PSO	英格玛	Well, look at that! You figured it out. I'm impressed. Annoyed too. But your achievement signals a level of intellect rarely seen in Gotham. It seems you're quite the riddle...	哇，看看！你解开了。我很佩服。也很恼火。不过，你的成就说明，你的智力水平在哥谭很少见。看来，你本身就是一道谜……
+MW_RIDDLE_0570_PSO_002	MW_RIDDLE/0570_PSO	英格玛	Now don't get too comfortable. You see, I learned something else tonight. The nastiest, dirtiest little secret you can imagine. It puts the rest of my collection to shame. But I'm going to wait to release it - if only because it means I get to watch you squirm as you wonder what on Earth it is...	可别太放松了。你看，今晚我还知道了另一件事。是你能想象到的，最下流、最肮脏的小秘密。它让我收藏的别的东西都相形见绌。但我要等一等再公开，就算只是为了看你坐立不安，琢磨它到底是什么……
+MW_RIDDLE_0570_PSO_003	MW_RIDDLE/0570_PSO	英格玛	I'll be in touch soon!	我很快会联系你的！
+MW_RIDDLE_0590_PSO_001	MW_RIDDLE/0590_PSO	英格玛	Uh-uh! No key, no entry!	不行！没有钥匙，不能进！
+MW_RIDDLE_0610_OBF_001	MW_RIDDLE/0610_OBF	英格玛	And here I thought I'd finally met my intellectual equal... So much for that.	我还以为，我终于遇到智力相当的人了呢……看来不是。
+MW_RIDDLE_0610_OBF_002	MW_RIDDLE/0610_OBF	英格玛	Brains always triumph over brawn, my friend. Always.	头脑永远胜过蛮力，我的朋友。永远。
+MW_RIDDLE_0040_PST_001	MW_RIDDLE/0040_PST	蝙蝠侠	I don't think this tower malfunction is from storm damage. I need to set up a crime scene and find out what happened.	我不认为这座塔的故障是暴风雪造成的。我得重建犯罪现场，查清出了什么事。
+MW_RIDDLE_0042_PST_001	MW_RIDDLE/0042_PST	蝙蝠侠	I should investigate this crime scene before going any further.	在继续前进之前，我应该先调查这个犯罪现场。
+MW_RIDDLE_0110_PST_001	MW_RIDDLE/0110_PST	蝙蝠侠	With the jammer offline, I can travel here with the Batwing.	干扰器下线了，我就可以坐蝙蝠战机到这里来了。
+MW_RIDDLE_0113_PST_001	MW_RIDDLE/0113_PST	蝙蝠侠	That must be where Enigma's set up shop. I need to pay him a visit.	那里一定就是英格玛的据点。我得去拜访他一下。
+MW_RIDDLE_0116_PST_001	MW_RIDDLE/0116_PST	蝙蝠侠	Those relays are part of a distributed security system. I wonder what they're protecting…	那些中继器是一个分布式安保系统的一部分。我在想，它们在保护什么……
+MW_RIDDLE_0152_PST_001	MW_RIDDLE/0152_PST	蝙蝠侠	Whatever these relays are protecting - it can't be good. I should destroy any more I come across.	不管这些中继器在保护什么，都不会是好事。我以后再碰见，都应该毁掉。
+MW_RIDDLE_0153_PST_001	MW_RIDDLE/0153_PST	蝙蝠侠	I need to take down all of these relays if I'm going to stop Enigma from releasing his data.	我得把这些中继器全部拿下，才能阻止英格玛公开他的数据。
+MW_RIDDLE_0155_PST_001	MW_RIDDLE/0155_PST	蝙蝠侠	One way or another, I'm shutting you down…	不管怎样，我都要让你停手……
+MW_RIDDLE_0156_PST_001	MW_RIDDLE/0156_PST	蝙蝠侠	Destroying all the network relays will let me access his server. It's the only way to stop him.	把网络中继器全部毁掉，我就能进入他的服务器。这是阻止他的唯一办法。
+MW_RIDDLE_0156_PST_002	MW_RIDDLE/0156_PST	蝙蝠侠	Those must be the handlers he was talking about. I can use them to track down the extortion data he's been collecting.	那些一定就是他说的保管人。我可以利用他们，找到他一直在收集的勒索资料。
+MW_RIDDLE_0157_PST_001	MW_RIDDLE/0157_PST	蝙蝠侠	Those must be the handlers he was talking about. I can use them to track down the extortion data he's been collecting.	那些一定就是他说的保管人。我可以利用他们，找到他一直在收集的勒索资料。
+MW_RIDDLE_0158_PST_001	MW_RIDDLE/0158_PST	蝙蝠侠	Hmmm. An encrypted data drive. Looks like it's part of a larger set. If I can collect enough of these, I should be able to read the file.	嗯。加密的数据盘。看起来是一整套里的一块。如果我能收集到足够多，应该就能读出这个文件。
+MW_RIDDLE_0160_PST_001	MW_RIDDLE/0160_PST	蝙蝠侠	I've completed a dataset. I can listen to the recording now.	我凑齐一套数据了。现在我可以听这段录音了。
+MW_RIDDLE_0181_PST_001	MW_RIDDLE/0181_PST	蝙蝠侠	There's a fuse box inside - if I could somehow overload it with electricity...	里面有个保险丝盒，如果我能想办法用电让它过载……
+MW_RIDDLE_0181_PST_002	MW_RIDDLE/0181_PST	蝙蝠侠	I need to figure out a way to transfer that electricity to the fuse box inside the room. That will open the door.	我得想办法，把那边的电传到房间里的保险丝盒上。那样就能打开门。
+MW_RIDDLE_0181_PST_003	MW_RIDDLE/0181_PST	蝙蝠侠	Maybe I can use my Batarang to transfer an electrical charge to that fuse box...	也许我可以用蝙蝠镖，把电荷传到那个保险丝盒上……
+MW_RIDDLE_0580_PST_001	MW_RIDDLE/0580_PST	蝙蝠侠	Looks like he's no longer an imminent threat. I can close this case - for now, at least.	看来他不再是眼前的威胁了。我可以结掉这个案子了，至少暂时可以。
+MW_RIDDLE_0592_PST_001	MW_RIDDLE/0592_PST	蝙蝠侠	Hmmm. The encryption here is similar to what Enigma was using to protect the extortion data. Collecting them all should let me generate a cipher to bypass it.	嗯。这里的加密，跟英格玛用来保护勒索资料的差不多。把资料全部收集齐，我应该就能生成一个密码，破解它。

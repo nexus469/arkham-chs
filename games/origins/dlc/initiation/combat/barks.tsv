@@ -1,0 +1,175 @@
+id	scene	speaker	en	zh
+COMBAT_BARKS_DLC1_NB_ASS1_GUN_GUN_G_NB_001	CB_DLC1_NB_ASS1_GUN/GUN_Gen	刺客1	Die!	死吧！
+COMBAT_BARKS_DLC1_NB_ASS1_GUN_GUN_G_NB_002	CB_DLC1_NB_ASS1_GUN/GUN_Gen	刺客1	Baaai-Yahhh!	呀——！
+COMBAT_BARKS_DLC1_NB_ASS1_GUN_GUN_G_NB_003	CB_DLC1_NB_ASS1_GUN/GUN_Gen	刺客1	Oshhh-Ahhh!	喝——啊！
+COMBAT_BARKS_DLC1_NB_ASS1_KNIFE_KNIFE_K_NB_001	CB_DLC1_NB_ASS1_KNIFE/KNIFE_Gen	刺客1	Kyun-Daeee!	看——招！
+COMBAT_BARKS_DLC1_NB_ASS1_KNIFE_KNIFE_K_NB_002	CB_DLC1_NB_ASS1_KNIFE/KNIFE_Gen	刺客1	Sa-Laaaa!	杀——！
+COMBAT_BARKS_DLC1_NB_ASS1_KNIFE_KNIFE_K_NB_003	CB_DLC1_NB_ASS1_KNIFE/KNIFE_Gen	刺客1	Ayyyy-hahh!	啊——哈！
+COMBAT_BARKS_DLC1_NB_ASS1_THROW_THROW_THROW_NB_001	CB_DLC1_NB_ASS1_THROW/THROW_Gen	刺客1	Shhhhaaa!	嘶——啊！
+COMBAT_BARKS_DLC1_NB_ASS1_THROW_THROW_THROW_NB_002	CB_DLC1_NB_ASS1_THROW/THROW_Gen	刺客1	Rhaaaaa!	吼——！
+COMBAT_BARKS_DLC1_NB_ASS1_THROW_THROW_THROW_NB_003	CB_DLC1_NB_ASS1_THROW/THROW_Gen	刺客1	Koy-yahh!	喝——呀！
+PRED_DLC1_NB_ASS1_Generic_Callout_Group_NB_001	PRED_DLC1_NB_ASS1/Generic	刺客1	Search each nook and crevasse!	每个角落、每道缝隙都给我搜！
+PRED_DLC1_NB_ASS1_Generic_Callout_Solo_NB_001	PRED_DLC1_NB_ASS1/Generic	刺客1	We must find him!	我们必须找到他！
+PRED_DLC1_NB_ASS1_Generic_Chase_NB_001	PRED_DLC1_NB_ASS1/Generic	刺客1	Toyahhhhh!	吼——呀！
+PRED_DLC1_NB_ASS1_Generic_Find_Mandown_NB_001	PRED_DLC1_NB_ASS1/Generic	刺客1	Weakling!	软脚虾！
+PRED_DLC1_NB_ASS1_Generic_Hear_Something_NB_001	PRED_DLC1_NB_ASS1/Generic	刺客1	Where did he go?	他去哪了？
+PRED_DLC1_NB_ASS1_Generic_HitBy_Something_NB_001	PRED_DLC1_NB_ASS1/Generic	刺客1	Tahh!	哈！
+PRED_DLC1_NB_ASS1_Generic_KO_NB_001	PRED_DLC1_NB_ASS1/Generic	刺客1	I hope he suffered!	我希望他吃够了苦头！
+PRED_DLC1_NB_ASS1_Generic_LOS_Lost_NB_001	PRED_DLC1_NB_ASS1/Generic	刺客1	Oh crap!	哦，该死！
+PRED_DLC1_NB_ASS1_Generic_Order_Find_NB_001	PRED_DLC1_NB_ASS1/Generic	刺客1	Focus and find him!	集中精神，找到他！
+PRED_DLC1_NB_ASS1_Generic_React_Grapple_NB_001	PRED_DLC1_NB_ASS1/Generic	刺客1	Look up!	往上看！
+PRED_DLC1_NB_ASS1_Generic_React_RailingJump_NB_001	PRED_DLC1_NB_ASS1/Generic	刺客1	Coward.	懦夫。
+PRED_DLC1_NB_ASS1_Generic_Shoot_AboveAt_NB_001	PRED_DLC1_NB_ASS1/Generic	刺客1	Above.	上面。
+PRED_DLC1_NB_ASS1_Generic_Shoot_NB_001	PRED_DLC1_NB_ASS1/Generic	刺客1	You should run!	你最好快跑！
+PRED_DLC1_NB_ASS1_Generic_Spot_Above_NB_001	PRED_DLC1_NB_ASS1/Generic	刺客1	Above!	上面！
+PRED_DLC1_NB_ASS1_Generic_Spot_Alarm_NB_001	PRED_DLC1_NB_ASS1/Generic	刺客1	Here!	这里！
+PRED_DLC1_NB_ASS1_Generic_Spot_Callout_NB_001	PRED_DLC1_NB_ASS1/Generic	刺客1	There!	那里！
+PRED_DLC1_NB_ASS1_Generic_Spot_NB_001	PRED_DLC1_NB_ASS1/Generic	刺客1	Osssh-Ahhh!	喝——啊！
+PRED_DLC1_NB_ASS1_Generic_Callout_Group_NB_002	PRED_DLC1_NB_ASS1/Generic	刺客1	Let's end this now!	咱们现在就了结这一切！
+PRED_DLC1_NB_ASS1_Generic_Callout_Solo_NB_002	PRED_DLC1_NB_ASS1/Generic	刺客1	Where is the American?	那个美国人在哪？
+PRED_DLC1_NB_ASS1_Generic_Chase_NB_002	PRED_DLC1_NB_ASS1/Generic	刺客1	Uneducated Bastard!	没教养的混蛋！
+PRED_DLC1_NB_ASS1_Generic_Find_Mandown_NB_002	PRED_DLC1_NB_ASS1/Generic	刺客1	You pitiful one!	你这可怜虫！
+PRED_DLC1_NB_ASS1_Generic_First_Spot_NB_002	PRED_DLC1_NB_ASS1/Generic	刺客1	Make him suffer!	让他吃点苦头！
+PRED_DLC1_NB_ASS1_Generic_Hear_Something_NB_002	PRED_DLC1_NB_ASS1/Generic	刺客1	Eisssh.	啧。
+PRED_DLC1_NB_ASS1_Generic_HitBy_Something_NB_002	PRED_DLC1_NB_ASS1/Generic	刺客1	Isssh!	嘶！
+PRED_DLC1_NB_ASS1_Generic_KO_NB_002	PRED_DLC1_NB_ASS1/Generic	刺客1	Waste of time.	浪费时间。
+PRED_DLC1_NB_ASS1_Generic_LOS_Lost_NB_002	PRED_DLC1_NB_ASS1/Generic	刺客1	Ah! Oh crap!	啊！哦，该死！
+PRED_DLC1_NB_ASS1_Generic_Order_Find_NB_002	PRED_DLC1_NB_ASS1/Generic	刺客1	We will shame him!	我们要让他丢脸！
+PRED_DLC1_NB_ASS1_Generic_React_Grapple_NB_002	PRED_DLC1_NB_ASS1/Generic	刺客1	Look above!	看上面！
+PRED_DLC1_NB_ASS1_Generic_React_RailingJump_NB_002	PRED_DLC1_NB_ASS1/Generic	刺客1	Coward!	懦夫！
+PRED_DLC1_NB_ASS1_Generic_Shoot_AboveAt_NB_002	PRED_DLC1_NB_ASS1/Generic	刺客1	Over there!	在那边！
+PRED_DLC1_NB_ASS1_Generic_Shoot_NB_002	PRED_DLC1_NB_ASS1/Generic	刺客1	Yahhh-Tohhhh!	呀——喝！
+PRED_DLC1_NB_ASS1_Generic_Spot_Above_NB_002	PRED_DLC1_NB_ASS1/Generic	刺客1	He's there!	他在那里！
+PRED_DLC1_NB_ASS1_Generic_Spot_Alarm_NB_002	PRED_DLC1_NB_ASS1/Generic	刺客1	Over here!	在这边！
+PRED_DLC1_NB_ASS1_Generic_Spot_Callout_NB_002	PRED_DLC1_NB_ASS1/Generic	刺客1	Stop him!	拦住他！
+PRED_DLC1_NB_ASS1_Generic_Spot_NB_002	PRED_DLC1_NB_ASS1/Generic	刺客1	Oshhhheee!	喝——咿！
+PRED_DLC1_NB_ASS1_Generic_Chase_NB_003	PRED_DLC1_NB_ASS1/Generic	刺客1	Crap!	该死！
+PRED_DLC1_NB_ASS1_Generic_HitBy_Something_NB_003	PRED_DLC1_NB_ASS1/Generic	刺客1	Ohssh!	喝！
+PRED_DLC1_NB_ASS1_Generic_KO_NB_003	PRED_DLC1_NB_ASS1/Generic	刺客1	He never have a chance!	他根本没有机会！
+PRED_DLC1_NB_ASS1_Generic_LOS_Lost_NB_003	PRED_DLC1_NB_ASS1/Generic	刺客1	Where is he?	他在哪？
+PRED_DLC1_NB_ASS1_Generic_Shoot_AboveAt_NB_003	PRED_DLC1_NB_ASS1/Generic	刺客1	Ky-hah!	哈——啊！
+PRED_DLC1_NB_ASS1_Generic_Spot_Callout_NB_003	PRED_DLC1_NB_ASS1/Generic	刺客1	Shame him!	让他丢脸！
+PRED_DLC1_NB_ASS1_Generic_Spot_NB_003	PRED_DLC1_NB_ASS1/Generic	刺客1	Kyai-ahhhh!	呀——啊！
+PRED_DLC1_NB_ASS1_Generic_Chase_NB_004	PRED_DLC1_NB_ASS1/Generic	刺客1	Foreigner!	外国佬！
+PRED_DLC1_NB_ASS1_Generic_KO_NB_004	PRED_DLC1_NB_ASS1/Generic	刺客1	Sleep well!	睡个好觉吧！
+PRED_DLC1_NB_ASS1_Generic_Spot_Callout_NB_004	PRED_DLC1_NB_ASS1/Generic	刺客1	Defeat him!	打败他！
+PRED_DLC1_NB_ASS1_Generic_Chase_NB_005	PRED_DLC1_NB_ASS1/Generic	刺客1	Crazy!	疯了！
+PRED_DLC1_NB_ASS1_Generic_KO_NB_005	PRED_DLC1_NB_ASS1/Generic	刺客1	This is no place for foreigners!	这里不是外国人待的地方！
+PRED_DLC1_NB_ASS1_Generic_Chase_NB_006	PRED_DLC1_NB_ASS1/Generic	刺客1	Freaking monkey!	该死的猴子！
+PRED_DLC1_NB_ASS1_Generic_KO_NB_006	PRED_DLC1_NB_ASS1/Generic	刺客1	Good bye outsider!	再见了，外人！
+PRED_DLC1_NB_ASS1_Generic_Chase_NB_007	PRED_DLC1_NB_ASS1/Generic	刺客1	Bastard!	混蛋！
+PRED_DLC1_NB_ASS1_Generic_KO_NB_007	PRED_DLC1_NB_ASS1/Generic	刺客1	He's dead!	他死了！
+PRED_DLC1_NB_ASS1_Generic_Chase_NB_008	PRED_DLC1_NB_ASS1/Generic	刺客1	Newbie!	菜鸟！
+PRED_DLC1_NB_ASS1_Generic_KO_NB_008	PRED_DLC1_NB_ASS1/Generic	刺客1	Oh yeah!	哦，好耶！
+PRED_DLC1_NB_ASS1_Generic_Chase_NB_009	PRED_DLC1_NB_ASS1/Generic	刺客1	You thug!	你这恶棍！
+PRED_DLC1_NB_ASS1_Generic_Chase_NB_010	PRED_DLC1_NB_ASS1/Generic	刺客1	You deserve to die!	你该死！
+PRED_DLC1_NB_ASS1_Generic_KO_NB_010	PRED_DLC1_NB_ASS1/Generic	刺客1	Yeah! Oh yeah!	好耶！哦，好耶！
+PRED_DLC1_NB_ASS1_Generic_Chase_NB_011	PRED_DLC1_NB_ASS1/Generic	刺客1	You pig!	你这头猪！
+PRED_DLC1_NB_ASS1_Generic_Chase_NB_012	PRED_DLC1_NB_ASS1/Generic	刺客1	Uneducated bastard!	没教养的混蛋！
+PRED_DLC1_NB_ASS1_Generic_Chase_NB_013	PRED_DLC1_NB_ASS1/Generic	刺客1	You worthless bastard!	你这一文不值的混蛋！
+PRED_DLC1_NB_ASS1_Generic_Chase_NB_015	PRED_DLC1_NB_ASS1/Generic	刺客1	Loser!	窝囊废！
+PRED_DLC1_NB_NINTH1_Generic_Callout_Group_NB_001	PRED_DLC1_NB_NINTH1/Generic	刺客1	He is using the shadows!	他在利用阴影！
+PRED_DLC1_NB_NINTH1_Generic_Callout_Solo_NB_001	PRED_DLC1_NB_NINTH1/Generic	刺客1	Where are you, tea boy?	你在哪，泡茶小子？
+PRED_DLC1_NB_NINTH1_Generic_Chase_NB_001	PRED_DLC1_NB_NINTH1/Generic	刺客1	Hap-Sahhh!	哈——呀！
+PRED_DLC1_NB_NINTH1_Generic_Find_Mandown_NB_001	PRED_DLC1_NB_NINTH1/Generic	刺客1	He's down.	他倒下了。
+PRED_DLC1_NB_NINTH1_Generic_First_Spot_NB_001	PRED_DLC1_NB_NINTH1/Generic	刺客1	Over there!	在那边！
+PRED_DLC1_NB_NINTH1_Generic_Hear_Something_NB_001	PRED_DLC1_NB_NINTH1/Generic	刺客1	Sahhh...	嗬——
+PRED_DLC1_NB_NINTH1_Generic_HitBy_Something_NB_001	PRED_DLC1_NB_NINTH1/Generic	刺客1	Whah!	哇哈！
+PRED_DLC1_NB_NINTH1_Generic_KO_NB_001	PRED_DLC1_NB_NINTH1/Generic	刺客1	Kill the foreigner!	杀了那个外国佬！
+PRED_DLC1_NB_NINTH1_Generic_LOS_Lost_NB_001	PRED_DLC1_NB_NINTH1/Generic	刺客1	He moves quick.	他动作很快。
+PRED_DLC1_NB_NINTH1_Generic_Order_Find_NB_001	PRED_DLC1_NB_NINTH1/Generic	刺客1	Focus. He's around here.	集中精神。他就在附近。
+PRED_DLC1_NB_NINTH1_Generic_React_Grapple_NB_001	PRED_DLC1_NB_NINTH1/Generic	刺客1	He's fast.	他很快。
+PRED_DLC1_NB_NINTH1_Generic_React_RailingJump_NB_001	PRED_DLC1_NB_NINTH1/Generic	刺客1	He jumped.	他跳了。
+PRED_DLC1_NB_NINTH1_Generic_Shoot_NB_001	PRED_DLC1_NB_NINTH1/Generic	刺客1	Run!	快跑！
+PRED_DLC1_NB_NINTH1_Generic_Spot_Callout_NB_001	PRED_DLC1_NB_NINTH1/Generic	刺客1	There!	那里！
+PRED_DLC1_NB_NINTH1_Generic_Callout_Group_NB_002	PRED_DLC1_NB_NINTH1/Generic	刺客1	Find him!	找到他！
+PRED_DLC1_NB_NINTH1_Generic_Callout_Solo_NB_002	PRED_DLC1_NB_NINTH1/Generic	刺客1	I will find you.	我会找到你的。
+PRED_DLC1_NB_NINTH1_Generic_Find_Mandown_NB_002	PRED_DLC1_NB_NINTH1/Generic	刺客1	You pitiful one!	你这可怜虫！
+PRED_DLC1_NB_NINTH1_Generic_First_Spot_NB_002	PRED_DLC1_NB_NINTH1/Generic	刺客1	Get him!	抓住他！
+PRED_DLC1_NB_NINTH1_Generic_HitBy_Something_NB_002	PRED_DLC1_NB_NINTH1/Generic	刺客1	Ohss!	喝！
+PRED_DLC1_NB_NINTH1_Generic_KO_NB_002	PRED_DLC1_NB_NINTH1/Generic	刺客1	He was a weak one!	他太弱了！
+PRED_DLC1_NB_NINTH1_Generic_LOS_Lost_NB_002	PRED_DLC1_NB_NINTH1/Generic	刺客1	He vanished.	他消失了。
+PRED_DLC1_NB_NINTH1_Generic_Order_Find_NB_002	PRED_DLC1_NB_NINTH1/Generic	刺客1	He cannot hide forever.	他不可能永远躲着。
+PRED_DLC1_NB_NINTH1_Generic_React_Grapple_NB_002	PRED_DLC1_NB_NINTH1/Generic	刺客1	Above!	上面！
+PRED_DLC1_NB_NINTH1_Generic_React_RailingJump_NB_002	PRED_DLC1_NB_NINTH1/Generic	刺客1	Below! Below!	下面！下面！
+PRED_DLC1_NB_NINTH1_Generic_Shoot_AboveAt_NB_002	PRED_DLC1_NB_NINTH1/Generic	刺客1	Chahyaaa!	喳——呀！
+PRED_DLC1_NB_NINTH1_Generic_Shoot_NB_002	PRED_DLC1_NB_NINTH1/Generic	刺客1	I see you!	我看见你了！
+PRED_DLC1_NB_NINTH1_Generic_Spot_Above_NB_002	PRED_DLC1_NB_NINTH1/Generic	刺客1	Look! There!	看！那里！
+PRED_DLC1_NB_NINTH1_Generic_Spot_Alarm_NB_002	PRED_DLC1_NB_NINTH1/Generic	刺客1	He's here!	他在这里！
+PRED_DLC1_NB_NINTH1_Generic_Spot_Callout_NB_002	PRED_DLC1_NB_NINTH1/Generic	刺客1	Over here!	在这边！
+PRED_DLC1_NB_NINTH1_Generic_Spot_NB_002	PRED_DLC1_NB_NINTH1/Generic	刺客1	Ussssha!	喝——啊！
+PRED_DLC1_NB_NINTH1_Generic_HitBy_Something_NB_003	PRED_DLC1_NB_NINTH1/Generic	刺客1	Sahh!	呀！
+PRED_DLC1_NB_NINTH1_Generic_KO_NB_003	PRED_DLC1_NB_NINTH1/Generic	刺客1	He had no chance!	他没有机会！
+PRED_DLC1_NB_NINTH1_Generic_LOS_Lost_NB_003	PRED_DLC1_NB_NINTH1/Generic	刺客1	Lost him!	跟丢他了！
+PRED_DLC1_NB_NINTH1_Generic_Shoot_AboveAt_NB_003	PRED_DLC1_NB_NINTH1/Generic	刺客1	Shoot!	开枪！
+PRED_DLC1_NB_NINTH1_Generic_Spot_Alarm_NB_003	PRED_DLC1_NB_NINTH1/Generic	刺客1	Geogi!	那边！
+PRED_DLC1_NB_NINTH1_Generic_Spot_Callout_NB_003	PRED_DLC1_NB_NINTH1/Generic	刺客1	Kill him!	杀了他！
+PRED_DLC1_NB_NINTH1_Generic_Spot_NB_003	PRED_DLC1_NB_NINTH1/Generic	刺客1	Tahh-hoo	哒——呼！
+PRED_DLC1_NB_NINTH1_Generic_Chase_NB_004	PRED_DLC1_NB_NINTH1/Generic	刺客1	Crap!	该死！
+PRED_DLC1_NB_NINTH1_Generic_KO_NB_004	PRED_DLC1_NB_NINTH1/Generic	刺客1	You do not belong here!	你不属于这里！
+PRED_DLC1_NB_NINTH1_Generic_KO_NB_005	PRED_DLC1_NB_NINTH1/Generic	刺客1	No room for you here.	这里没有你的位置。
+PRED_DLC1_NB_NINTH1_Generic_KO_NB_006	PRED_DLC1_NB_NINTH1/Generic	刺客1	The test is over. You fail!	考验结束了。你失败了！
+PRED_DLC1_NB_NINTH1_Generic_KO_NB_007	PRED_DLC1_NB_NINTH1/Generic	刺客1	Hurry up and die!	快点死吧！
+PRED_DLC1_NB_NINTH1_Generic_KO_NB_009	PRED_DLC1_NB_NINTH1/Generic	刺客1	Yeah! Oh yeah!	好耶！哦，好耶！
+PRED_DLC1_NB_NINTH1_Generic_KO_NB_010	PRED_DLC1_NB_NINTH1/Generic	刺客1	Astalavista, baby.	后会有期，宝贝。
+PRED_DLC1_NB_NINTH2_Generic_Callout_Group_NB_001	PRED_DLC1_NB_NINTH2/Generic	刺客2	Keep looking for him!	接着找他！
+PRED_DLC1_NB_NINTH2_Generic_Callout_Solo_NB_001	PRED_DLC1_NB_NINTH2/Generic	刺客2	We must not let the cowboy get away!	咱们绝对不能让那个牛仔跑了！
+PRED_DLC1_NB_NINTH2_Generic_Chase_NB_001	PRED_DLC1_NB_NINTH2/Generic	刺客2	Ssssag!	啧！
+PRED_DLC1_NB_NINTH2_Generic_Find_Mandown_NB_001	PRED_DLC1_NB_NINTH2/Generic	刺客2	What's wrong with you?	你有什么毛病？
+PRED_DLC1_NB_NINTH2_Generic_First_Spot_NB_001	PRED_DLC1_NB_NINTH2/Generic	刺客2	American!	美国佬！
+PRED_DLC1_NB_NINTH2_Generic_Hear_Something_NB_001	PRED_DLC1_NB_NINTH2/Generic	刺客2	Whei..	喂……
+PRED_DLC1_NB_NINTH2_Generic_HitBy_Something_NB_001	PRED_DLC1_NB_NINTH2/Generic	刺客2	Tahh!	哒！
+PRED_DLC1_NB_NINTH2_Generic_KO_NB_001	PRED_DLC1_NB_NINTH2/Generic	刺客2	Tea-boy is dead.	泡茶小子死了。
+PRED_DLC1_NB_NINTH2_Generic_LOS_Lost_NB_001	PRED_DLC1_NB_NINTH2/Generic	刺客2	Issssh!	嘶！
+PRED_DLC1_NB_NINTH2_Generic_Order_Find_NB_001	PRED_DLC1_NB_NINTH2/Generic	刺客2	I will not be disgraced!	我不会丢这个脸的！
+PRED_DLC1_NB_NINTH2_Generic_React_Grapple_NB_001	PRED_DLC1_NB_NINTH2/Generic	刺客2	Look up! He's hiding above.	往上看！他躲在上面。
+PRED_DLC1_NB_NINTH2_Generic_React_RailingJump_NB_001	PRED_DLC1_NB_NINTH2/Generic	刺客2	He's running.	他在跑。
+PRED_DLC1_NB_NINTH2_Generic_Shoot_AboveAt_NB_001	PRED_DLC1_NB_NINTH2/Generic	刺客2	Up there.	在上面。
+PRED_DLC1_NB_NINTH2_Generic_Shoot_NB_001	PRED_DLC1_NB_NINTH2/Generic	刺客2	You should run!	你最好快跑！
+PRED_DLC1_NB_NINTH2_Generic_Spot_Above_NB_001	PRED_DLC1_NB_NINTH2/Generic	刺客	He's above!	他在上面！
+PRED_DLC1_NB_NINTH2_Generic_Spot_Alarm_NB_001	PRED_DLC1_NB_NINTH2/Generic	刺客2	American, here!	美国佬，这里！
+PRED_DLC1_NB_NINTH2_Generic_Spot_Callout_NB_001	PRED_DLC1_NB_NINTH2/Generic	刺客	Here!	这里！
+PRED_DLC1_NB_NINTH2_Generic_Spot_NB_001	PRED_DLC1_NB_NINTH2/Generic	刺客	Tah-Yahh!	哒——呀！
+PRED_DLC1_NB_NINTH2_Generic_Callout_Group_NB_002	PRED_DLC1_NB_NINTH2/Generic	刺客2	Hurry and find him!	快点，找到他！
+PRED_DLC1_NB_NINTH2_Generic_Callout_Solo_NB_002	PRED_DLC1_NB_NINTH2/Generic	刺客2	Stop hiding and show yourself!	别躲了，现身吧！
+PRED_DLC1_NB_NINTH2_Generic_Chase_NB_002	PRED_DLC1_NB_NINTH2/Generic	刺客	Crazy!	疯了！
+PRED_DLC1_NB_NINTH2_Generic_Find_Mandown_NB_002	PRED_DLC1_NB_NINTH2/Generic	刺客2	Hurry up and get up!	快点，起来！
+PRED_DLC1_NB_NINTH2_Generic_First_Spot_NB_002	PRED_DLC1_NB_NINTH2/Generic	刺客2	Take him!	抓住他！
+PRED_DLC1_NB_NINTH2_Generic_Hear_Something_NB_002	PRED_DLC1_NB_NINTH2/Generic	刺客	Wahhh...	哇——
+PRED_DLC1_NB_NINTH2_Generic_HitBy_Something_NB_002	PRED_DLC1_NB_NINTH2/Generic	刺客2	Chaah!	喳！
+PRED_DLC1_NB_NINTH2_Generic_KO_NB_002	PRED_DLC1_NB_NINTH2/Generic	刺客2	It's over!	结束了！
+PRED_DLC1_NB_NINTH2_Generic_LOS_Lost_NB_002	PRED_DLC1_NB_NINTH2/Generic	刺客2	Isssho!	咿——哟！
+PRED_DLC1_NB_NINTH2_Generic_Order_Find_NB_002	PRED_DLC1_NB_NINTH2/Generic	刺客2	Look above!	看上面！
+PRED_DLC1_NB_NINTH2_Generic_React_Grapple_NB_002	PRED_DLC1_NB_NINTH2/Generic	刺客2	Cheonjang eulboseyo!	看天花板！
+PRED_DLC1_NB_NINTH2_Generic_React_RailingJump_NB_002	PRED_DLC1_NB_NINTH2/Generic	刺客2	Get him! Hurry, get him!	抓住他！快，抓住他！
+PRED_DLC1_NB_NINTH2_Generic_Shoot_AboveAt_NB_002	PRED_DLC1_NB_NINTH2/Generic	刺客2	Hawwwp-Ahh!	哈——啊！
+PRED_DLC1_NB_NINTH2_Generic_Shoot_NB_002	PRED_DLC1_NB_NINTH2/Generic	刺客2	Yahhh-Sahhh!	呀——哈！
+PRED_DLC1_NB_NINTH2_Generic_Spot_Above_NB_002	PRED_DLC1_NB_NINTH2/Generic	刺客2	He's there!	他在那里！
+PRED_DLC1_NB_NINTH2_Generic_Spot_Alarm_NB_002	PRED_DLC1_NB_NINTH2/Generic	刺客2	I see him!	我看见他了！
+PRED_DLC1_NB_NINTH2_Generic_Spot_Callout_NB_002	PRED_DLC1_NB_NINTH2/Generic	刺客	Stop him!	拦住他！
+PRED_DLC1_NB_NINTH2_Generic_Spot_NB_002	PRED_DLC1_NB_NINTH2/Generic	刺客2	Whaaah-hoo!	哇——呼！
+PRED_DLC1_NB_NINTH2_Generic_Chase_NB_003	PRED_DLC1_NB_NINTH2/Generic	刺客	Stupid jerk!	蠢蛋！
+PRED_DLC1_NB_NINTH2_Generic_HitBy_Something_NB_003	PRED_DLC1_NB_NINTH2/Generic	刺客2	Ohssh!	喝！
+PRED_DLC1_NB_NINTH2_Generic_KO_NB_003	PRED_DLC1_NB_NINTH2/Generic	刺客2	The outsider has failed.	那个外人失败了。
+PRED_DLC1_NB_NINTH2_Generic_LOS_Lost_NB_003	PRED_DLC1_NB_NINTH2/Generic	刺客2	Where did he go?	他去哪了？
+PRED_DLC1_NB_NINTH2_Generic_Shoot_AboveAt_NB_003	PRED_DLC1_NB_NINTH2/Generic	刺客2	Haap-Toh!	哈——喝！
+PRED_DLC1_NB_NINTH2_Generic_Spot_Alarm_NB_003	PRED_DLC1_NB_NINTH2/Generic	刺客2	I see him! I see him!	我看见他了！我看见他了！
+PRED_DLC1_NB_NINTH2_Generic_Spot_Callout_NB_003	PRED_DLC1_NB_NINTH2/Generic	刺客2	Destroy him!	灭了他！
+PRED_DLC1_NB_NINTH2_Generic_Spot_NB_003	PRED_DLC1_NB_NINTH2/Generic	刺客2	Kyai-ahhhh!	呀——啊！
+PRED_DLC1_NB_NINTH2_Generic_Chase_NB_004	PRED_DLC1_NB_NINTH2/Generic	刺客2	Fool!	傻瓜！
+PRED_DLC1_NB_NINTH2_Generic_KO_NB_004	PRED_DLC1_NB_NINTH2/Generic	刺客2	Too bad. The American made best ja-ja-miung.	真可惜。那个美国佬做的炸酱面最好吃了。
+PRED_DLC1_NB_NINTH2_Generic_LOS_Lost_NB_004	PRED_DLC1_NB_NINTH2/Generic	刺客2	Find the hiding coward!	找到那个躲起来的懦夫！
+PRED_DLC1_NB_NINTH2_Generic_Spot_Callout_NB_004	PRED_DLC1_NB_NINTH2/Generic	刺客2	Teach him a lesson!	给他点教训！
+PRED_DLC1_NB_NINTH2_Generic_Chase_NB_005	PRED_DLC1_NB_NINTH2/Generic	刺客	You deserve to die!	你该死！
+PRED_DLC1_NB_NINTH2_Generic_KO_NB_005	PRED_DLC1_NB_NINTH2/Generic	刺客2	Fail	失败。
+PRED_DLC1_NB_NINTH2_Generic_KO_NB_006	PRED_DLC1_NB_NINTH2/Generic	刺客2	No chance.	没有机会。
+PRED_DLC1_NB_NINTH2_Generic_Chase_NB_007	PRED_DLC1_NB_NINTH2/Generic	刺客	Sob!	狗娘养的！
+PRED_DLC1_NB_NINTH2_Generic_KO_NB_007	PRED_DLC1_NB_NINTH2/Generic	刺客2	He's dead!	他死了！
+PRED_DLC1_NB_NINTH2_Generic_KO_NB_008	PRED_DLC1_NB_NINTH2/Generic	刺客2	We won!	我们赢了！
+PRED_DLC1_NB_NINTH2_Generic_KO_NB_009	PRED_DLC1_NB_NINTH2/Generic	刺客	Oh yeah!	哦，好耶！
+PRED_DLC1_NB_NINTH2_Generic_KO_NB_010	PRED_DLC1_NB_NINTH2/Generic	刺客2	Bye-Bye, Kauboi.	拜拜，牛仔。
+PRED_DLC1_NB_NINTH2_Generic_Chase_NB_011	PRED_DLC1_NB_NINTH2/Generic	刺客	Foreigner!	外国佬！
+PRED_DLC1_NB_NINTH2_Generic_Chase_NB_012	PRED_DLC1_NB_NINTH2/Generic	刺客	You deserve to rot!	你该烂掉！
+PRED_DLC1_NB_NINTH2_Generic_Chase_NB_013	PRED_DLC1_NB_NINTH2/Generic	刺客	Jerk!	混账！
+PRED_DLC1_NB_NINTH2_Generic_Chase_NB_014	PRED_DLC1_NB_NINTH2/Generic	刺客	Thug!	恶棍！
+PRED_DLC1_NB_NINTH2_Generic_Chase_NB_015	PRED_DLC1_NB_NINTH2/Generic	刺客	Ugly!	丑八怪！

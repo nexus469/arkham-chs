@@ -1,0 +1,29 @@
+id	scene	speaker	en	zh
+PDLC/Huds/DaysEarlier	PDLC/Huds		TWO DAYS EARLIER...	两天前……
+PDLC/Huds/EvidenceBloodTrail	PDLC/Huds		Officer's blood trail	警官的血迹
+PDLC/Huds/EvidenceCopBlood	PDLC/Huds		GCPD Officer: Tony Wicker	GCPD警官：托尼·威克
+PDLC/Huds/EvidenceWalkTalk	PDLC/Huds		GCPD Police Radio	GCPD警用无线电
+PDLC/Huds/HarleyHealth	PDLC/Huds		HARLEY QUINN	哈莉·奎茵
+PDLC/Huds/MapShipyard	PDLC/Huds		Shipyard	船厂
+PDLC/Huds/OWCopCrimeScene	PDLC/Huds		GCPD Cops Last Known Position	GCPD警察最后出现的位置
+PDLC/Huds/OWShipyardResBoxPw	PDLC/Huds		HIDEAWAY	藏身处
+PDLC/Huds/SpoilerWarning	PDLC/Huds		This chapter takes place after the events of the Main Story mode. It is recommended that you complete the Main Story mode before continuing.	本章发生在主线故事模式的事件之后。建议先完成主线故事模式，再继续本章。
+PDLC/TVMOVIE/LEFT	PDLC/TVMOVIE		You left me to die.	你丢下我等死。
+StoryDLC1/Huds/DaysEarlier	StoryDLC1/Huds		TWO DAYS EARLIER...	两天前……
+StoryDLC1/Huds/EvidenceCopBlood	StoryDLC1/Huds		GCPD Officer: Tony Wicker	GCPD警官：托尼·威克
+StoryDLC1/Huds/EvidenceWalkTalk	StoryDLC1/Huds		GCPD Police Radio	GCPD警用无线电
+StoryDLC1/Huds/HarleyRevengeTitle	StoryDLC1/Huds		&HARLEY QUINN'S REVENGE	&哈莉·奎茵的复仇
+StoryDLC1/Huds/MapShipyard	StoryDLC1/Huds		Shipyard	船厂
+StoryDLC1/Huds/OWCopCrimeScene	StoryDLC1/Huds		GCPD Cops Last Known Position	GCPD警察最后出现的位置
+StoryDLC1/Huds/OWShipyardResBoxPw	StoryDLC1/Huds		HIDEAWAY	藏身处
+StoryDLC1/Sequencer_Bomb/01	StoryDLC1/Sequencer_Bomb		DEADBAT	蝙蝠已死
+StoryDLC1/Sequencer_Bomb/02	StoryDLC1/Sequencer_Bomb		MURDERER	杀人凶手
+StoryDLC1/Sequencer_Bomb/03	StoryDLC1/Sequencer_Bomb		JOKERFOREVER	小丑永存
+StoryDLC1/Sequencer_OW/01	StoryDLC1/Sequencer_OW		HIDEAWAY	藏身处
+StoryDLC1/Title1/CVHarleyNew	StoryDLC1/Title1		Mourning Harley	哀悼的哈莉
+StoryDLC1/Title1/CVHarleyThugs	StoryDLC1/Title1		Harley's Thugs	哈莉的混混
+StoryDLC1/Title1/CVHarleyTitan	StoryDLC1/Title1		Harley's Titan Thug	哈莉的泰坦混混
+StoryDLC1/Title1/Continue	StoryDLC1/Title1		Resume mission from last checkpoint.	从上一个检查点继续任务。
+StoryDLC1/Title1/New	StoryDLC1/Title1		Start a new mission set after the events of Arkham City (Contains spoilers from Main Story)	开始阿卡姆之城事件之后的新任务（含主线故事剧透）
+StoryDLC1/Title1/Title	StoryDLC1/Title1		HARLEY QUINN'S REVENGE	哈莉·奎茵的复仇
+StoryDLC1/Tracking/PDLCBombs	StoryDLC1/Tracking		Detonation Frequency Tracker	引爆频率追踪器

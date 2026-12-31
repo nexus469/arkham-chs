@@ -1,0 +1,70 @@
+id	scene	speaker	en	zh
+ui_deathtip_boss_bolton01	失败提示		Blind Bolton so he doesn't see your attacks coming.	遮蔽博尔顿的视线，让他看不见你的攻击。
+ui_deathtip_boss_bolton02	失败提示		Watch where Bolton swings his chains and evade away from them.	留意博尔顿甩动锁链的方向，闪避开来。
+ui_deathtip_boss_bolton03	失败提示		Beware of Bolton when he is electrified and find the ideal moment to stun him.	博尔顿带电时要当心，抓准时机将他击晕。
+ui_deathtip_boss_falcone01	失败提示		Falcone can't block and shoot at the same time. Distract him with a well-thrown Batarang.	法尔科内无法同时格挡和射击。准确投出蝙蝠镖，分散他的注意力。
+ui_deathtip_boss_falcone02	失败提示		Evade incoming fire from Falcone's Gatling Gun and SMGs.	闪避法尔科内的加特林机枪和冲锋枪的火力。
+ui_deathtip_boss_falcone03	失败提示		Falcone's platform is unstable. Triggering explosives by the pillars might be enough to bring it down.	法尔科内所在的平台并不稳固。引爆柱子旁的炸药，也许就能让它塌下来。
+ui_deathtip_boss_shadowbatman01	失败提示		Listen for Shadow Batman's footsteps in the fog.	在雾中留意暗影蝙蝠侠的脚步声。
+ui_deathtip_boss_shadowbatman02	失败提示		Evade opposite to the tilt direction of Shadow Batman's Batarang.	留意暗影蝙蝠侠的蝙蝠镖往哪边倾斜，朝相反方向闪避。
+ui_deathtip_boss_shadowbatman03	失败提示		Batclaw the minion bats to get the advantage.	用蝙蝠爪对付他的蝙蝠喽啰，取得优势。
+ui_deathtip_boss_shrike01	失败提示		Shrike can kill with a single, well-aimed shot. Use cover and floor grates to stay out of sight.	伯劳鸟只要瞄准，一枪就能致命。利用掩体和地板格栅躲开他的视线。
+ui_deathtip_combat_armor01	失败提示		Armored enemies are invulnerable to most attacks. Use a Cape Stun followed by a Beatdown to damage them.	大多数攻击对身穿护甲的敌人无效。先用披风击晕，再用猛击造成伤害。
+ui_deathtip_combat_batarang01	失败提示		Throw your Batarang at an enemy to stun them.	向敌人投出蝙蝠镖，将其击晕。
+ui_deathtip_combat_batarang02	失败提示		Upgrade the Batarang to hit multiple targets with one throw.	升级蝙蝠镖，一次投掷即可击中多个目标。
+ui_deathtip_combat_blade01	失败提示		Use Blade Dodge to quickly avoid multiple attacks by blade-wielding enemies.	用刀刃闪避迅速躲开持刀敌人的连续攻击。
+ui_deathtip_combat_capestun01	失败提示		Grab your cape and swipe forward to perform a Cape Stun.	抓住披风向前挥动，施展披风击晕。
+ui_deathtip_combat_counter01	失败提示		Reach out toward attacks with a blue \nwarning prompt to Counter them.	朝带有蓝色提示的攻击\n伸手，将其反击。
+ui_deathtip_combat_counter02	失败提示		Reach out with both arms to Counter two attacking enemies at once.	伸出双臂，同时反击两名进攻的敌人。
+ui_deathtip_combat_counter03	失败提示		Fully extend your arm to the side \nto Counter an offscreen attack.	手臂向侧面完全伸直，\n反击视野外的攻击。
+ui_deathtip_general_ratbomb	失败提示		Hit the Rat Bombs with your Batarang before getting close.	靠近老鼠炸弹之前，先用蝙蝠镖击中它。
+ui_deathtip_combat_evade01	失败提示		Attacks with a red warning prompt cannot be Countered. Evade to avoid these attacks.	带有红色提示的攻击无法反击。用闪避躲开这些攻击。
+ui_deathtip_combat_evade02	失败提示		When surrounded, try using Evade to escape.	被包围时，试着用闪避脱身。
+ui_deathtip_combat_explosivegel01	失败提示		Explosive Gel can knock down enemies in combat.	爆炸凝胶可以在战斗中震倒敌人。
+ui_deathtip_combat_groundtakedown01	失败提示		Floored enemies can be knocked out by a Ground Takedown.	用地面击倒可以击昏倒地的敌人。
+ui_deathtip_combat_shield01	失败提示		Enemies with shields can block most attacks. Use a Cape Stun followed by an Aerial Attack to break their defense.	持盾的敌人能挡住大多数攻击。先用披风击晕，再用空中攻击突破防御。
+ui_deathtip_combat_shockgloves01	失败提示		Charge the Shock Gloves by achieving a x12 combo score.	连击达到x12，即可为电击手套充电。
+ui_deathtip_combat_shockgloves02	失败提示		Shock Glove strikes cannot be blocked, making them very effective against enemies with armor, shields, and batons.	电击手套的打击无法格挡，对有护甲，盾牌和警棍的敌人非常有效。
+ui_deathtip_combat_shockgloves03	失败提示		Upgrade the Shock Gloves to Counter attacks from Shields and Stun Batons.	升级电击手套后，可以反击盾牌和电击棒的攻击。
+ui_deathtip_combat_slidekick01	失败提示		Crouch while Sprinting to slide-kick enemies and knock them down.	冲刺时蹲下，用滑铲踢倒敌人。
+ui_deathtip_combat_specialcombo01	失败提示		"When the combo meter flashes, press <sprite name=""Y""> or <sprite name=""B""> to ready a Special Combo."	"连击计数闪烁时，按<sprite name=""Y"">或<sprite name=""B"">准备特殊技。"
+ui_deathtip_combat_specialcombo02	失败提示		Ready a Special Combo and Punch an enemy for an Instant Takedown.	准备好特殊技后出拳打中敌人，即可瞬间击倒。
+ui_deathtip_combat_specialcombo03	失败提示		Ready a Special Combo and throw the Batarang for an Explosive Batarang attack.	准备好特殊技后投出蝙蝠镖，即可发动爆炸蝙蝠镖攻击。
+ui_deathtip_combat_specialcombo04	失败提示		Ready a Special Combo and use the Batclaw for an instant KO.	准备好特殊技后使用蝙蝠爪，即可瞬间击昏敌人。
+ui_deathtip_combat_specialcombo05	失败提示		Ready a Special Combo and punch downward to unleash a Bat Swarm that stuns nearby enemies.	准备好特殊技后向下出拳，放出蝠群，击晕附近的敌人。
+ui_deathtip_combat_strike01	失败提示		Punch toward an enemy to lunge in and attack.	朝敌人出拳，即可突进攻击。
+ui_deathtip_combat_stunbaton01	失败提示		"Enemies with Stun Batons will damage you when attacked directly. Use Redirect <sprite name=""R_Stick_Up""> to jump over them and attack from behind."	"正面攻击持电击棒的敌人会使你受伤。用变向<sprite name=""R_Stick_Up"">跳过他们，从背后攻击。"
+ui_deathtip_general_batclaw01	失败提示		Upgrade the Batclaw to disarm enemies.	升级蝙蝠爪后，可以缴下敌人的武器。
+ui_deathtip_general_grapnel01	失败提示		Hold the grapple button to hang from some ledges instead of mantling over them.	按住抓钩键，可以悬挂在某些边缘下方，而不直接攀上去。
+ui_deathtip_general_steam01	失败提示		Time your movements carefully to avoid getting seared by steam vents.	把握好移动的时机，避免被蒸汽口烫伤。
+ui_deathtip_general_waynetech01	失败提示		Research and upgrade your abilities from the WayneTech screen.	在韦恩科技画面中研究并升级能力。
+ui_deathtip_predator_batarang01	失败提示		Throw the Batarang to lure an enemy away from his patrol.	投出蝙蝠镖，把敌人引离巡逻路线。
+ui_deathtip_predator_batarang02	失败提示		The Sonic Batarang's alarm can draw the attention of distant enemies.	音波蝙蝠镖的警报能吸引远处敌人的注意。
+ui_deathtip_predator_bodyfound01	失败提示		Enemies will check vents and vantage points if they find an unconscious ally.	敌人发现昏迷的同伴后，会检查通风口和制高点。
+ui_deathtip_predator_bodyfound02	失败提示		Enemies will search the area if they spot an unconscious ally hanging from a vantage point.	敌人发现同伴昏迷着吊在制高点下时，会搜索周围区域。
+ui_deathtip_predator_crouch01	失败提示		Crouch to move silently and quickly.	蹲下可以无声而迅速地移动。
+ui_deathtip_predator_detectivevision01	失败提示		Detective Vision's powerful X-ray \nscanner can locate enemies quickly.	侦探模式强大的X光\n扫描能迅速找出敌人。
+ui_deathtip_predator_detectivevision02	失败提示		Detective Vision can help you identify and prioritize armed enemies before you engage.	侦探模式能帮你在交战前辨认出持枪敌人，决定先对付谁。
+ui_deathtip_predator_disruptor01	失败提示		The Disruptor disables firearms and other devices and is especially useful against snipers.	干扰器能使枪械和其他装置失灵，对付狙击手时尤其有用。
+ui_deathtip_predator_evade01	失败提示		Evade to mitigate damage when under fire.	遭到枪击时用闪避减少伤害。
+ui_deathtip_predator_explosivegel01	失败提示		Explosive Gel can be used to blast through breakable floors and walls.	爆炸凝胶可以炸穿脆弱的地板和墙壁。
+ui_deathtip_predator_explosivegel02	失败提示		The Explosive Gel detonator can trigger multiple charges at once.	爆炸凝胶的引爆器可以同时引爆多处炸药。
+ui_deathtip_predator_heartbeat01	失败提示		Enemy heartbeat monitors will alert guards to your location after a Silent Takedown. Keep moving to avoid detection.	无声击倒之后，敌人的心率监测器会把你的位置通知其他守卫。不断移动，避免被发现。
+ui_deathtip_predator_jammer01	失败提示		Neutralizing the enemy with the Signal Jammer backpack will unscramble Detective Vision.	击倒背着信号干扰背包的敌人，即可恢复侦探模式。
+ui_deathtip_predator_jammer02	失败提示		Disable a distant enemy's Signal Jammer backpack with the Disruptor to unscramble Detective Vision.	用干扰器使远处敌人的信号干扰背包失灵，即可恢复侦探模式。
+ui_deathtip_predator_perchtrap01	失败提示		Avoid using booby-trapped vantage points unless they're essential for a quick escape.	除非急需逃脱，否则不要使用设有诡雷的制高点。
+ui_deathtip_predator_shotgun01	失败提示		Shotgunners deal massive damage up close. Stun them at range with a gadget, or sneak in close for a Silent Takedown.	霰弹枪手在近距离伤害极高。用装备从远处击晕他们，或潜行靠近，完成无声击倒。
+ui_deathtip_predator_silenttakedown01	失败提示		Approach enemies from behind and reach out to perform a Silent Takedown.	从背后接近敌人，伸手施展无声击倒。
+ui_deathtip_predator_silenttakedown02	失败提示		Use Silent Takedowns to avoid alerting other enemies.	用无声击倒避免惊动其他敌人。
+ui_deathtip_predator_slide01	失败提示		Crouch while Sprinting to slide into wall vents.	冲刺时蹲下，即可滑进墙上的通风口。
+ui_deathtip_predator_smokebomb01	失败提示		Smoke bombs provide cover for hasty retreats.	烟雾弹能掩护你迅速撤退。
+ui_deathtip_predator_sniper01	失败提示		Snipers have long-range night vision and can spot you from far away. Avoid their targeting lasers to stay hidden.	狙击手有远程夜视能力，很远就能发现你。避开他们的瞄准激光，保持隐蔽。
+ui_deathtip_predator_sniper02	失败提示		If a Sniper targets you, use Evade to quickly break their line of sight.	被狙击手瞄准时，用闪避迅速脱离他的视线。
+ui_deathtip_predator_tactics01	失败提示		Isolate enemies and silently pick them off one by one without being seen.	把敌人分开，在不被发现的情况下，悄无声息地逐个解决。
+ui_deathtip_predator_thermal01	失败提示		Enemies with thermal vision goggles can scan nearby vantage points and spot you. Track their movements carefully.	戴热成像护目镜的敌人能扫描附近的制高点并发现你。密切留意他们的动向。
+ui_deathtip_predator_vantagepoints01	失败提示		Use Detective Vision from vantage points to survey the area and plan your attack	在制高点上使用侦探模式，观察周围，制定攻击计划
+ui_deathtip_predator_vantagepoints02	失败提示		If detected, grapple up and quickly swing between vantage points to escape.	一旦被发现，就用抓钩上升，在制高点之间迅速摆荡逃脱。
+ui_deathtip_predator_vantagepoints03	失败提示		Move quickly between vantage points to evade pursuers.	在制高点之间迅速移动，甩开追兵。
+ui_deathtip_predator_vantagepoints04	失败提示		Use vantage points to get behind enemies undetected.	利用制高点绕到敌人身后，不被发现。
+ui_deathtip_general_batclaw01_alt	失败提示		The Batclaw can disarm enemies.	蝙蝠爪可以缴下敌人的武器。
+ui_deathtip_general_xp01	失败提示		Earn XP to regain health and upgrade to the latest WayneTech technology.	获得经验值，可以恢复生命值，并升级到最新的韦恩科技。

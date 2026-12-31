@@ -1,0 +1,52 @@
+# 之城：全系列人物（../蝙蝠侠系列/人物.txt 的代号）各对到这一作的谁。代号 | 说话人 | 人物档案的节名 | 模型（这一作没导） | 相关的任务文件
+# tools/publish.py 导出时核对说话人和档案不漏不重
+batman | 蝙蝠侠 | Batman, Bruce_Wayne
+alfred | 阿尔弗雷德 | Alfred
+gordon | 詹姆斯·戈登 | Gordon
+barbara-gordon | 神谕 | Oracle
+robin | 罗宾 | Robin | | harley-quinns-revenge
+catwoman | 猫女 | Catwoman | | catwoman-pack, 01-courthouse-catwoman
+azrael | 死亡天使, 神秘的注视者 | Azrael | | azrael
+thomas-martha-wayne | 玛莎·韦恩 |
+aaron-cash | 亚伦·凯什 | | | 03-church
+jack-ryder | 杰克·莱德 | Jack_Ryder
+vicki-vale | 维琪·维尔 | Vicki_Vale | | 11-return-to-steel-mill
+joker | 小丑 | Joker | | 04-steel-mill, 13-monarch-theatre
+harley-quinn | 哈莉·奎茵 | Harley_Quinn | | harley-quinns-revenge
+riddler | 谜语人 | Riddler | | riddler, riddler-informants
+penguin | 企鹅人 | Penguin | | 06-museum, 07-grundy-and-penguin
+two-face | 双面人 | Two_Face | | 01-courthouse-catwoman, 02-courthouse-sniper
+poison-ivy | 毒藤女 | Poison_Ivy | | catwoman-pack
+hush | 托马斯·埃利奥特 | Hush | | hush
+killer-croc | 杀手鳄 | Killer_Croc | | killer-croc
+mad-hatter | 疯帽匠 | Mad_Hatter | | mad-hatter
+mr-freeze | 急冻人 | Dr_Freeze | | 10-mister-freeze, nora-fries
+nora-fries | | Nora | | nora-fries
+ras-al-ghul | 拉斯·阿勒古尔 | Ras_Ghul | | 09-wonder-city, 12-protocol-ten
+talia-al-ghul | 塔利亚·阿勒古尔 | Talia_Ghul | | 09-wonder-city
+black-mask | 黑面具 | Black_Mask
+bane | 贝恩 | Bane | | bane
+victor-zsasz | 维克多·萨斯 | Zsasz | | zsasz
+clayface | 泥面人 | Clayface | | 13-monarch-theatre
+calendar-man | 日历人 | Calendar_Man | | calendar-man
+hugo-strange | 雨果·斯特兰奇 | Hugo_Strange | | 12-protocol-ten
+deadshot | 死亡射手 | Deadshot | | deadshot
+solomon-grundy | 所罗门·格兰迪 | Solomon_Grundy | | 07-grundy-and-penguin
+quincy-sharp | 昆西·夏普 | Quincy_Sharp | | 10-mister-freeze
+abramovici-twins | 阿布拉莫维奇1, 阿布拉莫维奇2 | | | nora-fries
+stacy-baker | 斯泰西·贝克 | | | 04-steel-mill
+fiona-wilson | 菲奥娜·威尔逊 | | | 09-wonder-city
+eddie-burlow | 艾迪·伯洛
+william-north | 威廉·诺斯
+anne-bishop | 安妮·毕晓普
+adam-hamasaki | 亚当·滨崎
+inmates | 囚犯1, 囚犯2, 囚犯3, 囚犯4, 囚犯5, 囚犯6, 囚犯7, 囚犯8, 囚犯9, 囚犯10, 囚犯11, 囚犯12
+penguin-thugs | 企鹅人混混
+two-face-thugs | 双面人混混
+political-prisoners | 政治犯1, 政治犯2, 政治犯3, 政治犯5, 政治犯6, 政治犯7, 政治犯8, 大卫·希金斯, 欧内斯特·雷, 伊恩·鲍尔 | | | political-prisoners
+tyger-guards | TYGER守卫, TYGER守卫1, TYGER守卫2, TYGER守卫3, TYGER守卫4, TYGER直升机, TYGER指挥中心
+gcpd-officers | GCPD警官1, GCPD警官2, GCPD警官3, GCPD警官4, 琼斯警官, 米勒警官, 迈克尔斯警官, 福雷斯特警官, 斯特里克兰警官, 惠特曼警官, 桑切斯警官, 丹宁警官, 警员
+medical-team | 医生2, 医生3, 医生4, 医疗队护卫1, 人质
+league-of-assassins | 刺客, 刺客1
+broadcasts | 播报员, 警用电台, 主持人, 电梯播报, 语音留言
+computers | 蝙蝠电脑

@@ -1,0 +1,39 @@
+# “恶名之季”喊话页的排法（逐段看过）。四条支线各一类；步骤名前加 @ 的是对话
+cut dlc_rs_main_
+= 急冻人 | 民兵挟持诺拉，胁迫急冻人效力。分两场潜行战：先在船上，后至屋顶营救诺拉。
+== 船上：民兵对话
+@码头：登船之前: freeze_s02_docks_pre_combat
+@蝙蝠侠出现前: freeze_pred_boat_pre_bat_*
+@发现蝙蝠侠之后: freeze_pred_boat_seen_bat_*
+@即将全灭时: freeze_pred_boat_bat_beaten_*
+== 船上：单句
+蝙蝠侠清空货船之后: freeze_s01_boat_bm_pred_done
+报告区域安全: freeze_pred_boat_loc_fill_boat
+报告蝙蝠侠位置: freeze_pred_boat_react_play_loc_boat
+报告倒地者位置（高声）: freeze_pred_boat_mandown_loud_give_loc
+报告倒地者位置（平常语气）: freeze_pred_boat_mandown_plain_give_loc
+== 屋顶：民兵对话
+@蝙蝠侠出现前: freeze_pred_pre_bat_*
+@发现蝙蝠侠之后: freeze_pred_seen_bat_*
+@即将全灭时: freeze_pred_bat_beaten_*
+== 屋顶：单句
+报告区域安全: freeze_pred_loc_fill_roof
+报告蝙蝠侠位置: freeze_pred_react_play_loc_roof
+报告倒地者位置（高声）: freeze_pred_mandown_loud_give_loc
+报告倒地者位置（平常语气）: freeze_pred_mandown_plain_give_loc
+= 疯帽匠 | 蝙蝠侠坠入书中，疯帽匠旁观战斗并以押韵的语句评论。
+== 书中
+第一页: mad_hatter_gcpd_book_page_one_combat
+第二页: mad_hatter_gcpd_book_page_two_combat
+第三页: mad_hatter_gcpd_book_page_three_combat mad_hatter_gcpd_book_page_three_combat_b
+第三页：催促杀死兔子: mad_hatter_gcpd_book_page_three_combat_tkdn
+= 杀手鳄 | 坠毁的铁之峰监狱飞艇上，囚犯在格斗中的台词。
+== 铁之峰囚犯
+日常: croc_combat_generic
+与杀手鳄并肩作战: croc_combat_boss
+@首战之后：蝙蝠侠与夜翼: croc_s03_1st_fight_post_combat
+= 拉斯·阿勒古尔 | 刺客联盟分为两派，此处为格斗中的台词。
+== 忠诚派与反叛派
+医院前台：初次遭遇: ras_s03_hospital_reception_initial_visit_combat
+忠诚派: ras_barks_loyalist_initiate ras_barks_loyalist_one ras_barks_loyalist_two
+反叛派: ras_barks_rebel_one ras_barks_rebel_two

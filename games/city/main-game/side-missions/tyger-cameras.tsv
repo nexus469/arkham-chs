@@ -1,0 +1,18 @@
+id	scene	speaker	en	zh
+All_Cam_destroy_01	CAMERAS/All_Cam_destroy	TYGER指挥中心	All the cameras in Sector One are down.	1号区的摄像头全坏了。
+All_Cam_destroy_02	CAMERAS/All_Cam_destroy	TYGER指挥中心	We've lost all cameras in Sector Two.	2号区的摄像头全部失联。
+All_Cam_destroy_03	CAMERAS/All_Cam_destroy	TYGER指挥中心	We're reporting camera failures all over Sector Three.	报告，3号区到处都是摄像头故障。
+All_Cam_destroy_04	CAMERAS/All_Cam_destroy	TYGER指挥中心	All cameras are down in Sector Four.	4号区的摄像头全坏了。
+All_Cam_destroy_ALL	CAMERAS/All_Cam_destroy	TYGER指挥中心	We've lost all cameras in Arkham City. Surveillance systems are down. We're blind here.	阿卡姆之城的摄像头全部失联。监控系统瘫痪。我们成瞎子了。
+Destroyed_Sector_1_01	CAMERAS/Destroyed_Sector_1	TYGER指挥中心	I've got a camera out in Sector One.	1号区有个摄像头断了信号。
+Destroyed_Sector_1_02	CAMERAS/Destroyed_Sector_1	TYGER指挥中心	We've lost a camera in Sector One.	1号区有一个摄像头失联。
+Destroyed_Sector_1_03	CAMERAS/Destroyed_Sector_1	TYGER指挥中心	Camera down in Sector One.	1号区有摄像头失灵。
+Destroyed_sector_2_01	CAMERAS/Destroyed_Sector_2	TYGER指挥中心	I've got malfunction on a camera in Sector Two.	2号区有个摄像头出了故障。
+Destroyed_sector_2_02	CAMERAS/Destroyed_Sector_2	TYGER指挥中心	We've lost a camera in Sector Two.	2号区有一个摄像头失联。
+Destroyed_sector_2_03	CAMERAS/Destroyed_Sector_2	TYGER指挥中心	Camera down in Sector Two.	2号区有摄像头失灵。
+Destroyed_sector_3_01	CAMERAS/Destroyed_Sector_3	TYGER指挥中心	Dammit. There's a camera busted in Sector Three.	该死。3号区坏了一个摄像头。
+Destroyed_sector_3_02	CAMERAS/Destroyed_Sector_3	TYGER指挥中心	We've lost a camera in Sector Three.	3号区有一个摄像头失联。
+Destroyed_sector_3_03	CAMERAS/Destroyed_Sector_3	TYGER指挥中心	There seems to be a camera malfunction in Sector Three.	3号区好像有摄像头故障。
+Destroyed_sector_4_01	CAMERAS/Destroyed_Sector_4	TYGER指挥中心	I've got a camera out in Sector Four.	4号区有个摄像头断了信号。
+Destroyed_sector_4_02	CAMERAS/Destroyed_Sector_4	TYGER指挥中心	We've lost a camera in Sector Four.	4号区有一个摄像头失联。
+Destroyed_sector_4_03	CAMERAS/Destroyed_Sector_4	TYGER指挥中心	Camera down in Sector Four.	4号区有摄像头失灵。

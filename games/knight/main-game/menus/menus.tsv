@@ -1,0 +1,585 @@
+id	scene	speaker	en	zh
+FRONTEND/DLC/CantCompleteMissionWithDLCBatmobile	FRONTEND/DLC		This mission cannot be completed without access to Battle Mode	没有战斗模式就无法完成此任务
+FRONTEND/Side_Stories/Beacon_Difficulty_Easy	FRONTEND/Side_Stories		Easy	简单
+FRONTEND/Side_Stories/Beacon_Difficulty_Extreme	FRONTEND/Side_Stories		Extreme	极难
+FRONTEND/Side_Stories/Beacon_Difficulty_Hard	FRONTEND/Side_Stories		Hard	困难
+FRONTEND/Side_Stories/Beacon_Difficulty_Medium	FRONTEND/Side_Stories		Medium	中等
+FRONTEND/TRC/Checkpoint	FRONTEND/TRC		Checkpoint	检查点
+FRONTEND/TRC/Saving	FRONTEND/TRC		Saving content. Please don’t turn off your console.	正在保存内容。请不要关闭主机。
+FRONTEND/TRC/SavingMsg	FRONTEND/TRC		Saving	正在保存
+GFxUI/ArkhamEpisodes/Menu	GFxUI/ArkhamEpisodes		How do you wish to proceed with this story content?	要如何继续这段故事内容？
+GFxUI/ArkhamEpisodes/MenuRestart	GFxUI/ArkhamEpisodes		Are you sure you wish to restart this story content? Your previous progress in this story content will be lost.	确定要重新开始这段故事内容吗？之前的进度将会丢失。
+GFxUI/ArkhamEpisodes/NoDataTitle	GFxUI/ArkhamEpisodes		NO CONTENT DETECTED	未检测到内容
+GFxUI/Backscreen/Bios	GFxUI/Backscreen		BATCOMPUTER	蝙蝠电脑
+GFxUI/Backscreen/Map3D	GFxUI/Backscreen		MAP	地图
+GFxUI/Backscreen/Riddler	GFxUI/Backscreen		RIDDLER	谜语人
+GFxUI/Backscreen/Upgrade	GFxUI/Backscreen		WAYNETECH	韦恩科技
+GFxUI/DifficultyInfo/Easy	GFxUI/DifficultyInfo		For novice players or those new to the action adventure genre only. Enemies are no match for the strength, gadgets and intelligence of The Batman.	仅供新手，或初次接触动作冒险类游戏的玩家。敌人完全敌不过蝙蝠侠的力量、装备和智慧。
+GFxUI/DifficultyInfo/Hard	GFxUI/DifficultyInfo		WARNING! Enemies are faster, tougher and more dangerous right from the start. Challenges will push Batman to the limit. This should only be attempted by players who are experts at Batman: Arkham Asylum, or the very brave!	警告！敌人从一开始就更快、更强悍、更危险。种种挑战会把蝙蝠侠逼到极限。只建议精通《蝙蝠侠：阿卡姆疯人院》的玩家，或非常勇敢的人尝试！
+GFxUI/DifficultyInfo/Normal	GFxUI/DifficultyInfo		A balanced difficulty option suitable for most players. Enemies are tough, aggressive and merciless but you are The Batman, ready to bring justice to the streets.	适合大多数玩家的均衡难度。敌人强悍、好斗、毫不留情，但你是蝙蝠侠，准备好为街头带来正义。
+GFxUI/FrontEnd/CorruptSave	GFxUI/FrontEnd		CORRUPT SAVE!	存档损坏！
+GFxUI/FrontEnd/leaderboard	GFxUI/FrontEnd		LEADERBOARD	排行榜
+GFxUI/FrontEnd/Menu_Options	GFxUI/FrontEnd		OPTIONS	选项
+GFxUI/FrontEnd/Menu_Start	GFxUI/FrontEnd		PRESS START	按下开始键
+GFxUI/FrontEnd/OfCampaign	GFxUI/FrontEnd		Campaign Medals	战役奖牌
+GFxUI/FrontEnd/OfCustom	GFxUI/FrontEnd		Custom Medals	自定义奖牌
+GFxUI/FrontEnd/OfRanked	GFxUI/FrontEnd		Ranked Medals	排名奖牌
+GFxUI/FrontEnd/Purchase	GFxUI/FrontEnd		PURCHASE {PAD_Y}	购买 {PAD_Y}
+GFxUI/FrontEnd/PurchaseKey	GFxUI/FrontEnd		PURCHASE {kUI_Y}	购买 {kUI_Y}
+GFxUI/FrontEnd/SaveGame1	GFxUI/FrontEnd		SAVED GAME 1	存档 1
+GFxUI/FrontEnd/SaveGame2	GFxUI/FrontEnd		SAVED GAME 2	存档 2
+GFxUI/FrontEnd/SaveGame3	GFxUI/FrontEnd		SAVED GAME 3	存档 3
+GFxUI/FrontEnd/SaveGame4	GFxUI/FrontEnd		SAVED GAME 4	存档 4
+GFxUI/FrontEnd/SaveGameSelect	GFxUI/FrontEnd		SAVED GAME SELECT	选择存档
+GFxUI/FrontEnd/SelectChallengeType	GFxUI/FrontEnd		SELECT CHALLENGE TYPE	选择挑战类型
+GFxUI/FrontEnd/SelectChallengeTypeCampaignsDesc	GFxUI/FrontEnd		Are you tough enough to take on Riddler’s Campaigns? Fight your way through a brutal gauntlet of challenges, while tactically choosing which modifiers to use on each map. The only requirement is that you must have used every modifier by the end of the Campaign.	你有本事挑战谜语人的战役吗？闯过一连串残酷的挑战，并有策略地为每张地图选择调整项。唯一的要求是，到战役结束时，每个调整项都必须用过。
+GFxUI/FrontEnd/SelectChallengeTypeCustomDesc	GFxUI/FrontEnd		Choose your map and then apply multiple modifiers to create your own unique challenge. There are thousands of possibilities!	选择地图，再套用多个调整项，打造专属于你的挑战。有成千上万种可能！
+GFxUI/FrontEnd/SelectChallengeTypeRankedDesc	GFxUI/FrontEnd		Take on the various challenge maps, and use the online leaderboards to compare your skills against your friends and the best players in the world.	挑战各种地图，通过在线排行榜，与好友和全球顶尖玩家一较高下。
+GFxUI/FrontEnd/StartNewGame	GFxUI/FrontEnd		EMPTY	空
+GFxUI/FrontEnd/TitleBatman	GFxUI/FrontEnd		BATMAN	蝙蝠侠
+GFxUI/GameOver/ChallengeMessage	GFxUI/GameOver		Do you wish to retry, or quit to the Challenge Menu?	要重试，还是退出到挑战菜单？
+GFxUI/GameOver/ChallengeTitle	GFxUI/GameOver		Challenge failed.	挑战失败。
+GFxUI/GameOver/Quit	GFxUI/GameOver		Quit	退出
+GFxUI/GameOver/Retry	GFxUI/GameOver		Retry	重试
+GFxUI/GameOver/StoryMessage	GFxUI/GameOver		Do you wish to retry, or quit to the Main Menu?	要重试，还是退出到主菜单？
+GFxUI/GameOver/StoryTitle	GFxUI/GameOver		Your mission has failed.	任务失败。
+GFxUI/GameOver/Title	GFxUI/GameOver		Your mission has failed. Do you wish to retry, or quit to the Main Menu?	任务失败。要重试，还是退出到主菜单？
+GFxUI/Global/Away	GFxUI/Global		(Away)	（反方向）
+GFxUI/Global/Loading	GFxUI/Global		Loading…	载入中……
+GFxUI/Global/SameTime	GFxUI/Global		(At The Same Time)	（同时）
+GFxUI/Global/TapAndHold	GFxUI/Global		Double {LabelTap} Then {LabelHold}	{LabelTap}两次，然后{LabelHold}
+GFxUI/Global/TimesTwo	GFxUI/Global		(x2)	(x2)
+GFxUI/IntroCredits/Title_A	GFxUI/IntroCredits		a	由
+GFxUI/IntroCredits/Title_And	GFxUI/IntroCredits		and	与
+GFxUI/IntroCredits/Title_ArkhamCity	GFxUI/IntroCredits		ARKHAM CITY	阿卡姆之城
+GFxUI/IntroCredits/Title_Batman	GFxUI/IntroCredits		BATMAN	蝙蝠侠
+GFxUI/IntroCredits/Title_Presents	GFxUI/IntroCredits		presents	呈献
+GFxUI/IntroCredits/Title_Production	GFxUI/IntroCredits		production	制作
+GFxUI/Loading/Hints	GFxUI/Loading		HINTS	提示
+GFxUI/Loading/Institute	GFxUI/Loading		INSTITUTE FOR THE CRIMINALLY INSANE	精神失常罪犯收容所
+GFxUI/Loading/ObjectivesTitle	GFxUI/Loading		CURRENT OBJECTIVES	当前目标
+GFxUI/Menu/16xAnisotropic	GFxUI/Menu		16X ANISOTROPIC	各向异性过滤16X
+GFxUI/Menu/2xAnisotropic	GFxUI/Menu		2X ANISOTROPIC	各向异性过滤2X
+GFxUI/Menu/4xAnisotropic	GFxUI/Menu		4X ANISOTROPIC	各向异性过滤4X
+GFxUI/Menu/8xAnisotropic	GFxUI/Menu		8X ANISOTROPIC	各向异性过滤8X
+GFxUI/Menu/Active	GFxUI/Menu		ACTIVE	启用
+GFxUI/Menu/Adaptive	GFxUI/Menu		ADAPTIVE	自适应
+GFxUI/Menu/AntiAliasing	GFxUI/Menu		ANTI-ALIASING	抗锯齿
+GFxUI/Menu/ArkhamEpisodes	GFxUI/Menu		ARKHAM EPISODES	阿卡姆故事
+GFxUI/Menu/AudioDynRange	GFxUI/Menu		SPEAKERS	扬声器
+GFxUI/Menu/Batcave	GFxUI/Menu		SHOWCASE	展示厅
+GFxUI/Menu/BatmobileNoBattleMode	GFxUI/Menu		<FONT COLOR='#FFCC00'>[DISCLAIMER]</FONT> This Batmobile does not support the advanced weapon capabilities and maneuverability of the standard model, and will only be available in certain game modes.	<FONT COLOR='#FFCC00'>[声明]</FONT> 这辆蝙蝠车不具备标准型号的先进武器和机动性能，只能在特定游戏模式中使用。
+GFxUI/Menu/BatmobilesAlwaysAvailable	GFxUI/Menu		CONGRATULATIONS!\n\nAll Batmobiles are now available for use in Story mode.	恭喜！\n\n所有蝙蝠车现在都可以在故事模式中使用。
+GFxUI/Menu/BattleModeToggle	GFxUI/Menu		BATTLE MODE TOGGLE	战斗模式切换
+GFxUI/Menu/Bordered	GFxUI/Menu		WINDOWED (WITH BORDER)	窗口化（有边框）
+GFxUI/Menu/CalendarComingSoon	GFxUI/Menu		<FONT SIZE='24' COLOR='#5CB3CF'>COMING SOON</FONT>	<FONT SIZE='24' COLOR='#5CB3CF'>即将推出</FONT>
+GFxUI/Menu/CalendarDownloading	GFxUI/Menu		<FONT COLOR='#FFCC00'>DOWNLOADING… </FONT>	<FONT COLOR='#FFCC00'>正在下载……</FONT>
+GFxUI/Menu/CalendarInstalled	GFxUI/Menu		<FONT COLOR='#FFCC00'>INSTALLED</FONT>	<FONT COLOR='#FFCC00'>已安装</FONT>
+GFxUI/Menu/CalendarOwned	GFxUI/Menu		<FONT COLOR='#FFCC00'>OWNED</FONT>	<FONT COLOR='#FFCC00'>已拥有</FONT>
+GFxUI/Menu/CalendarSeasonPass	GFxUI/Menu		SEASON PASS	季票
+GFxUI/Menu/CalendarSeasonPassPrice	GFxUI/Menu		<FONT COLOR='#FFCC00'>SEASON PASS</FONT><FONT SIZE='14' COLOR='#C4DDDD'> OR </FONT><FONT COLOR='#FFFFFF'>%1</FONT>	<FONT COLOR='#FFCC00'>季票</FONT><FONT SIZE='14' COLOR='#C4DDDD'>或</FONT><FONT COLOR='#FFFFFF'>%1</FONT>
+GFxUI/Menu/CalendarSuspended	GFxUI/Menu		<FONT COLOR='#FFCC00'>DOWNLOAD SUSPENDED</FONT>	<FONT COLOR='#FFCC00'>下载已暂停</FONT>
+GFxUI/Menu/CalendarUnavailable	GFxUI/Menu		This item is currently unavailable…\nCheck back later.	此项目目前不可用……\n请稍后再来查看。
+GFxUI/Menu/CameraAssist	GFxUI/Menu		CAMERA ASSIST	镜头辅助
+GFxUI/Menu/Cancel	GFxUI/Menu		CANCEL	取消
+GFxUI/Menu/ChallengeMode	GFxUI/Menu		AR CHALLENGES	AR挑战
+GFxUI/Menu/CharacterLocked	GFxUI/Menu		LOCKED	未解锁
+GFxUI/Menu/Characters	GFxUI/Menu		CHARACTER TROPHIES	角色奖杯
+GFxUI/Menu/ChromaticAberration	GFxUI/Menu		CHROMATIC ABERRATION	色差
+GFxUI/Menu/CombatEasyMode	GFxUI/Menu		EASY COMBAT	简单战斗
+GFxUI/Menu/ConceptGallery	GFxUI/Menu		CONCEPT ART	概念图
+GFxUI/Menu/Continue	GFxUI/Menu		CONTINUE	继续
+GFxUI/Menu/ContinueGame	GFxUI/Menu		CONTINUE STORY	继续故事
+GFxUI/Menu/ContinueGamePlus	GFxUI/Menu		CONTINUE STORY+	继续故事+
+GFxUI/Menu/Credits	GFxUI/Menu		CREDITS	制作人员
+GFxUI/Menu/Deadly	GFxUI/Menu		DEADLY	致命
+GFxUI/Menu/Demo	GFxUI/Menu		PLAY DEMO	开始试玩
+GFxUI/Menu/DemoContinue	GFxUI/Menu		CONTINUE DEMO	继续试玩
+GFxUI/Menu/Difficulty	GFxUI/Menu		DIFFICULTY	难度
+GFxUI/Menu/Disabled	GFxUI/Menu		DISABLED	禁用
+GFxUI/Menu/DisplayMode	GFxUI/Menu		DISPLAY MODE	显示方式
+GFxUI/Menu/DLCStore	GFxUI/Menu		DOWNLOADABLE CONTENT	可下载内容
+GFxUI/Menu/DynamicRange_Headphones	GFxUI/Menu		HEADPHONES	耳机
+GFxUI/Menu/DynamicRange_HiFi	GFxUI/Menu		NORMAL SPEAKERS	普通扬声器
+GFxUI/Menu/DynamicRange_HomeCinema	GFxUI/Menu		LARGE SPEAKERS	大型扬声器
+GFxUI/Menu/DynamicRange_ProHeadphones	GFxUI/Menu		PRO HEADPHONES	专业耳机
+GFxUI/Menu/DynamicRange_TV	GFxUI/Menu		TV	电视
+GFxUI/Menu/Easy	GFxUI/Menu		EASY	简单
+GFxUI/Menu/EndChallenge	GFxUI/Menu		ABORT CHALLENGE	放弃挑战
+GFxUI/Menu/EVENTCALENDAR	GFxUI/Menu		DOWNLOADABLE CONTENT	可下载内容
+GFxUI/Menu/Exit	GFxUI/Menu		EXIT	退出
+GFxUI/Menu/Extras	GFxUI/Menu		EXTRAS	附加内容
+GFxUI/Menu/FilmGrain	GFxUI/Menu		FILM GRAIN	胶片颗粒
+GFxUI/Menu/ForceOriginalVoiceCast	GFxUI/Menu		FORCE ORIGINAL VOICE CAST	强制使用原版配音
+GFxUI/Menu/FullScreen	GFxUI/Menu		FULLSCREEN	全屏
+GFxUI/Menu/FXAA	GFxUI/Menu		FXAA	FXAA
+GFxUI/Menu/FXAAEnhanced	GFxUI/Menu		FXAA ENHANCED	FXAA增强
+GFxUI/Menu/Gamma	GFxUI/Menu		BRIGHTNESS	亮度
+GFxUI/Menu/Hard	GFxUI/Menu		HARD	困难
+GFxUI/Menu/Headphones	GFxUI/Menu		HEADPHONES	耳机
+GFxUI/Menu/Help	GFxUI/Menu		HELP	帮助
+GFxUI/Menu/High	GFxUI/Menu		HIGH	高
+GFxUI/Menu/Hints	GFxUI/Menu		HINTS	提示
+GFxUI/Menu/InGameStore	GFxUI/Menu		DOWNLOADABLE CONTENT	可下载内容
+GFxUI/Menu/InGameStoreDownload	GFxUI/Menu		DOWNLOAD	下载
+GFxUI/Menu/InGameStoreDownloading	GFxUI/Menu		DOWNLOADING	正在下载
+GFxUI/Menu/InGameStoreFree	GFxUI/Menu		FREE	免费
+GFxUI/Menu/InGameStoreOriginalPrice	GFxUI/Menu		ORIGINALLY	原价
+GFxUI/Menu/InGameStoreOwn	GFxUI/Menu		PURCHASED	已购买
+GFxUI/Menu/InGameStorePrice	GFxUI/Menu		PRICE	价格
+GFxUI/Menu/InGameStoreUnavailable	GFxUI/Menu		This item is currently unavailable	此项目目前不可用
+GFxUI/Menu/InteractiveDebris	GFxUI/Menu		INTERACTIVE PAPER DEBRIS	互动纸屑
+GFxUI/Menu/InteractiveSmoke	GFxUI/Menu		INTERACTIVE SMOKE/FOG	互动烟雾
+GFxUI/Menu/InvertBatarangGlide	GFxUI/Menu		INVERT BATARANG FLIGHT CONTROLS	反转蝙蝠镖飞行操控
+GFxUI/Menu/InvertGlide	GFxUI/Menu		INVERT FLIGHT CONTROLS	反转飞行操控
+GFxUI/Menu/InvertLook	GFxUI/Menu		INVERT LOOK	反转视角
+GFxUI/Menu/InvertRotation	GFxUI/Menu		INVERT ROTATION	反转旋转
+GFxUI/Menu/Knightmare	GFxUI/Menu		KNIGHTMARE	噩梦
+GFxUI/Menu/Large	GFxUI/Menu		LARGE	大
+GFxUI/Menu/LevelOfDetail	GFxUI/Menu		LEVEL OF DETAIL	细节层次
+GFxUI/Menu/LightShafts	GFxUI/Menu		ENHANCED LIGHT SHAFTS	增强光束
+GFxUI/Menu/Low	GFxUI/Menu		LOW	低
+GFxUI/Menu/MaxFPS	GFxUI/Menu		MAX FPS	最高帧率
+GFxUI/Menu/Medium	GFxUI/Menu		MEDIUM	中
+GFxUI/Menu/MotionBlur	GFxUI/Menu		MOTION BLUR	动态模糊
+GFxUI/Menu/MouseSensitivity	GFxUI/Menu		MOUSE SENSITIVITY	鼠标灵敏度
+GFxUI/Menu/MouseSmoothing	GFxUI/Menu		MOUSE SMOOTHING	鼠标平滑
+GFxUI/Menu/NewGame	GFxUI/Menu		NEW STORY	新故事
+GFxUI/Menu/NewGamePlus	GFxUI/Menu		NEW STORY +	新故事+
+GFxUI/Menu/No	GFxUI/Menu		NO	否
+GFxUI/Menu/Normal	GFxUI/Menu		NORMAL	普通
+GFxUI/Menu/Off	GFxUI/Menu		OFF	关
+GFxUI/Menu/Ok	GFxUI/Menu		OK	确定
+GFxUI/Menu/On	GFxUI/Menu		ON	开
+GFxUI/Menu/Options3D	GFxUI/Menu		3D OPTIONS	3D选项
+GFxUI/Menu/OptionsAudio	GFxUI/Menu		AUDIO OPTIONS	音频选项
+GFxUI/Menu/OptionsBenchmark	GFxUI/Menu		PC PERFORMANCE TEST	PC性能测试
+GFxUI/Menu/OptionsControls	GFxUI/Menu		CONTROLS	操作
+GFxUI/Menu/OptionsControlsGamepad	GFxUI/Menu		GAMEPAD CONTROLS	手柄操作
+GFxUI/Menu/OptionsControlsKeyboard	GFxUI/Menu		KEYBOARD CONTROLS	键盘操作
+GFxUI/Menu/OptionsGame	GFxUI/Menu		GAME OPTIONS	游戏选项
+GFxUI/Menu/OptionsGraphics	GFxUI/Menu		GRAPHICS OPTIONS	画面选项
+GFxUI/Menu/OptionsMenu	GFxUI/Menu		OPTIONS	选项
+GFxUI/Menu/OptionsMovesList	GFxUI/Menu		MOVES LIST	招式列表
+GFxUI/Menu/OptionsPhotoMode	GFxUI/Menu		PHOTO MODE	拍照模式
+GFxUI/Menu/OptionsResume	GFxUI/Menu		RESUME	继续
+GFxUI/Menu/PadSpeaker	GFxUI/Menu		{Controller} speaker	{Controller}扬声器
+GFxUI/Menu/PredatorAwareness	GFxUI/Menu		PREDATOR AWARENESS	猎手意识
+GFxUI/Menu/Quit	GFxUI/Menu		QUIT	退出
+GFxUI/Menu/RaceOnly	GFxUI/Menu		RACE ONLY	仅限竞速
+GFxUI/Menu/RainFx	GFxUI/Menu		ENHANCED RAIN	增强雨水
+GFxUI/Menu/Reset	GFxUI/Menu		RESET TO DEFAULT	恢复默认
+GFxUI/Menu/Resolution	GFxUI/Menu		RESOLUTION	分辨率
+GFxUI/Menu/Restart	GFxUI/Menu		RESTART	重新开始
+GFxUI/Menu/Retry	GFxUI/Menu		RETRY	重试
+GFxUI/Menu/SelectedBatmobileInvalid	GFxUI/Menu		The currently selected Batmobile isn’t available yet for this game mode.  Please return to the Showcase menu and select a Batmobile which supports Battle Mode.	当前选择的蝙蝠车在此游戏模式中尚不可用。请返回展示厅菜单，选择支持战斗模式的蝙蝠车。
+GFxUI/Menu/Settings	GFxUI/Menu		SETTINGS	设置
+GFxUI/Menu/ShadowQuality	GFxUI/Menu		SHADOW QUALITY	阴影质量
+GFxUI/Menu/SixAxis	GFxUI/Menu		MOTION SENSOR FUNCTION	动作感应功能
+GFxUI/Menu/SkinSelect	GFxUI/Menu		SKIN SELECTION	皮肤选择
+GFxUI/Menu/Small	GFxUI/Menu		SMALL	小
+GFxUI/Menu/StartGame	GFxUI/Menu		START GAME	开始游戏
+GFxUI/Menu/Stats	GFxUI/Menu		STATISTICS	统计数据
+GFxUI/Menu/StorySynopsis	GFxUI/Menu		STORY SYNOPSIS	剧情梗概
+GFxUI/Menu/Subtitles	GFxUI/Menu		SUBTITLES	字幕
+GFxUI/Menu/TextureFiltering	GFxUI/Menu		TEXTURE FILTERING	纹理过滤
+GFxUI/Menu/TextureResolution	GFxUI/Menu		TEXTURE RESOLUTION	纹理分辨率
+GFxUI/Menu/Trilinear	GFxUI/Menu		TRILINEAR	三线性
+GFxUI/Menu/Unassign	GFxUI/Menu		UNASSIGN	取消指定
+GFxUI/Menu/Unavailable	GFxUI/Menu		UNAVAILABLE	不可用
+GFxUI/Menu/Vibration	GFxUI/Menu		VIBRATION	震动
+GFxUI/Menu/VolumeDialogue	GFxUI/Menu		DIALOGUE VOLUME	对白音量
+GFxUI/Menu/VolumeMusic	GFxUI/Menu		MUSIC VOLUME	音乐音量
+GFxUI/Menu/VolumeSFX	GFxUI/Menu		SOUND EFFECTS VOLUME	音效音量
+GFxUI/Menu/VRamUsageTitle	GFxUI/Menu		VIDEO MEMORY USAGE	显存使用量
+GFxUI/Menu/VSync	GFxUI/Menu		V-SYNC	垂直同步
+GFxUI/Menu/WBID	GFxUI/Menu		WBPlay	WBPlay
+GFxUI/Menu/Windowed	GFxUI/Menu		WINDOWED (NO BORDER)	窗口化（无边框）
+GFxUI/Menu/Yes	GFxUI/Menu		YES	是
+GFxUI/MissionWheel/ActivateKnightfall	GFxUI/MissionWheel		{PAD_X} ACTIVATE KNIGHTFALL PROTOCOL	{PAD_X} 启动骑士陨落协议
+GFxUI/MissionWheel/ActivateKnightfallKey	GFxUI/MissionWheel		{kUI_X} ACTIVATE KNIGHTFALL PROTOCOL	{kUI_X} 启动骑士陨落协议
+GFxUI/MissionWheel/ARPercentage	GFxUI/MissionWheel		CHALLENGE %	挑战 %
+GFxUI/MissionWheel/ARScore	GFxUI/MissionWheel		CHALLENGE SCORE	挑战得分
+GFxUI/MissionWheel/Back	GFxUI/MissionWheel		Back	返回
+GFxUI/MissionWheel/CaseProgress	GFxUI/MissionWheel		CASE PROGRESS	案件进度
+GFxUI/MissionWheel/CaseSynopsis	GFxUI/MissionWheel		CASE SYNOPSIS	案件梗概
+GFxUI/MissionWheel/CategoryPercentage	GFxUI/MissionWheel		CATEGORY %	类别 %
+GFxUI/MissionWheel/CategoryProgress	GFxUI/MissionWheel		CATEGORY PROGRESS	类别进度
+GFxUI/MissionWheel/CategorySynopsis	GFxUI/MissionWheel		CATEGORY SYNOPSIS	类别梗概
+GFxUI/MissionWheel/ChallengeGoals	GFxUI/MissionWheel		CHALLENGE GOALS	挑战目标
+GFxUI/MissionWheel/ChallengePercentage	GFxUI/MissionWheel		PERCENTAGE	百分比
+GFxUI/MissionWheel/ChallengeProgress	GFxUI/MissionWheel		CHALLENGE PROGRESS	挑战进度
+GFxUI/MissionWheel/Challenges	GFxUI/MissionWheel		AR CHALLENGES	AR挑战
+GFxUI/MissionWheel/ChallengeSynopsis	GFxUI/MissionWheel		CHALLENGE SYNOPSIS	挑战梗概
+GFxUI/MissionWheel/ChangeARBoardFilter	GFxUI/MissionWheel		Change Filter	更换筛选
+GFxUI/MissionWheel/CurrentLeader	GFxUI/MissionWheel		CURRENT LEADER	当前领先者
+GFxUI/MissionWheel/DeactivateKnightfall	GFxUI/MissionWheel		{PAD_X} DEACTIVATE KNIGHTFALL PROTOCOL	{PAD_X} 停用骑士陨落协议
+GFxUI/MissionWheel/ExpandLeaderboard	GFxUI/MissionWheel		Expand Leaderboard	展开排行榜
+GFxUI/MissionWheel/GothamKnight	GFxUI/MissionWheel		GOTHAM KNIGHT	哥谭骑士
+GFxUI/MissionWheel/GothamsGreatest	GFxUI/MissionWheel		GOTHAMS GREATEST	哥谭最强
+GFxUI/MissionWheel/Intel	GFxUI/MissionWheel		INTEL	情报
+GFxUI/MissionWheel/Knightfall_Count1	GFxUI/MissionWheel		Apprehend the final villain to secure the city and activate the full Knightfall protocol.	抓捕最后1名反派，确保城市安全，启动完整的骑士陨落协议。
+GFxUI/MissionWheel/Knightfall_Count2	GFxUI/MissionWheel		Apprehend the final 2 villains to secure the city and activate the full Knightfall protocol.	抓捕最后2名反派，确保城市安全，启动完整的骑士陨落协议。
+GFxUI/MissionWheel/Knightfall_Count3	GFxUI/MissionWheel		Apprehend the final 3 villains to secure the city and activate the full Knightfall protocol.	抓捕最后3名反派，确保城市安全，启动完整的骑士陨落协议。
+GFxUI/MissionWheel/Knightfall_Count4	GFxUI/MissionWheel		Apprehend the final 4 villains to secure the city and activate the full Knightfall protocol.	抓捕最后4名反派，确保城市安全，启动完整的骑士陨落协议。
+GFxUI/MissionWheel/Knightfall_Count5	GFxUI/MissionWheel		Apprehend the final 5 villains to secure the city and activate the full Knightfall protocol.	抓捕最后5名反派，确保城市安全，启动完整的骑士陨落协议。
+GFxUI/MissionWheel/Knightfall_Count6	GFxUI/MissionWheel		Apprehend the final 6 villains to secure the city and activate the full Knightfall protocol.	抓捕最后6名反派，确保城市安全，启动完整的骑士陨落协议。
+GFxUI/MissionWheel/Knightfall_Count7	GFxUI/MissionWheel		Apprehend the final 7 villains to secure the city and activate the full Knightfall protocol.	抓捕最后7名反派，确保城市安全，启动完整的骑士陨落协议。
+GFxUI/MissionWheel/KnightfallActive	GFxUI/MissionWheel		KNIGHTFALL PROTOCOL IS ACTIVE	骑士陨落协议已启动
+GFxUI/MissionWheel/KnightfallBegin	GFxUI/MissionWheel		Apprehend Gotham’s Most Wanted to secure the city and activate the Knightfall protocol.	抓捕哥谭的最高通缉犯，确保城市安全，启动骑士陨落协议。
+GFxUI/MissionWheel/KnightfallHalfComplete	GFxUI/MissionWheel		Apprehend all of Gotham’s Most Wanted to secure the city and reveal the full Knightfall protocol.	抓捕哥谭的所有最高通缉犯，确保城市安全，揭晓完整的骑士陨落协议。
+GFxUI/MissionWheel/LeaderboardPlayerTitle	GFxUI/MissionWheel		TITLE	头衔
+GFxUI/MissionWheel/LeaderboardTitle	GFxUI/MissionWheel		LEADERBOARD	排行榜
+GFxUI/MissionWheel/Locked	GFxUI/MissionWheel		LOCKED	未解锁
+GFxUI/MissionWheel/MidKnightfall_Count1	GFxUI/MissionWheel		Apprehend 1 more of Gotham’s Most Wanted to activate the Knightfall protocol.	再抓捕1名哥谭的最高通缉犯，即可启动骑士陨落协议。
+GFxUI/MissionWheel/MidKnightfall_Count2	GFxUI/MissionWheel		Apprehend 2 of Gotham’s Most Wanted to activate the Knightfall protocol.	抓捕2名哥谭的最高通缉犯，即可启动骑士陨落协议。
+GFxUI/MissionWheel/MidKnightfall_Count3	GFxUI/MissionWheel		Apprehend 3 of Gotham’s Most Wanted to activate the Knightfall protocol.	抓捕3名哥谭的最高通缉犯，即可启动骑士陨落协议。
+GFxUI/MissionWheel/MidKnightfall_Count4	GFxUI/MissionWheel		Apprehend 4 of Gotham’s Most Wanted to activate the Knightfall protocol.	抓捕4名哥谭的最高通缉犯，即可启动骑士陨落协议。
+GFxUI/MissionWheel/MidKnightfall_Count5	GFxUI/MissionWheel		Apprehend 5 of Gotham’s Most Wanted to activate the Knightfall protocol.	抓捕5名哥谭的最高通缉犯，即可启动骑士陨落协议。
+GFxUI/MissionWheel/MidKnightfall_Count6	GFxUI/MissionWheel		Apprehend 6 of Gotham’s Most Wanted to activate the Knightfall protocol.	抓捕6名哥谭的最高通缉犯，即可启动骑士陨落协议。
+GFxUI/MissionWheel/MidKnightfall_Count7	GFxUI/MissionWheel		Apprehend 7 of Gotham’s Most Wanted to activate the Knightfall protocol.	抓捕7名哥谭的最高通缉犯，即可启动骑士陨落协议。
+GFxUI/MissionWheel/MostWanted	GFxUI/MissionWheel		MOST WANTED	最高通缉
+GFxUI/MissionWheel/MWPercentage	GFxUI/MissionWheel		MW%	通缉 %
+GFxUI/MissionWheel/New	GFxUI/MissionWheel		NEW	新
+GFxUI/MissionWheel/NewMissions	GFxUI/MissionWheel		EXPANSION MISSIONS	扩展任务
+GFxUI/MissionWheel/RiddlerTrophies	GFxUI/MissionWheel		RIDDLES SOLVED	已解开谜语
+GFxUI/MissionWheel/RivalPoints	GFxUI/MissionWheel		RIVAL POINTS	对手得分
+GFxUI/MissionWheel/RotateSelect	GFxUI/MissionWheel		Rotate Selection	旋转选择
+GFxUI/MissionWheel/SelectAR	GFxUI/MissionWheel		Challenges	挑战
+GFxUI/MissionWheel/SelectCategory	GFxUI/MissionWheel		SELECT A CATEGORY	选择类别
+GFxUI/MissionWheel/SelectMW	GFxUI/MissionWheel		Most Wanted Missions	最高通缉任务
+GFxUI/MissionWheel/SelectNextMission	GFxUI/MissionWheel		SELECT NEXT MISSION	选择下一个任务
+GFxUI/MissionWheel/SetCategory	GFxUI/MissionWheel		View Category	查看类别
+GFxUI/MissionWheel/SetCategoryQuick	GFxUI/MissionWheel		View Category {LabelRelease}	查看类别 {LabelRelease}
+GFxUI/MissionWheel/SetWayPoint	GFxUI/MissionWheel		Set Waypoint	设置路径点
+GFxUI/MissionWheel/SetWayPointQuick	GFxUI/MissionWheel		Set Waypoint {LabelRelease}	设置路径点 {LabelRelease}
+GFxUI/MissionWheel/SignIn	GFxUI/MissionWheel		Sign In	登录
+GFxUI/MissionWheel/StarsTotal	GFxUI/MissionWheel		TOTAL	总计
+GFxUI/MissionWheel/Status	GFxUI/MissionWheel		STATUS:	状态：
+GFxUI/MissionWheel/StoryPercentage	GFxUI/MissionWheel		STORY %	故事 %
+GFxUI/MissionWheel/Total	GFxUI/MissionWheel		TOTAL	总计
+GFxUI/MissionWheel/TotalScore	GFxUI/MissionWheel		TOTAL SCORE	总分
+GFxUI/MissionWheel/TutorialTextBox_AR	GFxUI/MissionWheel		Use the <FONT COLOR='#ABECFF'>AR Challenge</FONT> screen to set your waypoint to any of the available challenges.\n \nAs challenges are earned they will be automatically added to this screen.\n \nFor <FONT COLOR='#FF7900'>locked</FONT> challenges, the <FONT COLOR='#ABECFF'>unlock requirements</FONT> can also be viewed here.	在<FONT COLOR='#ABECFF'>AR挑战</FONT>画面中，可以把路径点设为任意可用的挑战。\n \n获得新挑战后，会自动添加到此画面。\n \n对于<FONT COLOR='#FF7900'>未解锁</FONT>的挑战，也可以在这里查看<FONT COLOR='#ABECFF'>解锁条件</FONT>。
+GFxUI/MissionWheel/TutorialTextBox_ARTitle	GFxUI/MissionWheel		AR CHALLENGES	AR挑战
+GFxUI/MissionWheel/TutorialTextBox_MW	GFxUI/MissionWheel		Use the <FONT COLOR='#ABECFF'>Mission Select</FONT> screen to select your next target in Gotham City.\n\nWhen locating a new <FONT COLOR='#FF7900'>super-villain</FONT> or <FONT COLOR='#FF7900'>mission</FONT> they will be automatically added to this screen.\n\nSelect this <FONT COLOR='#00FF88'>icon</FONT> if you want to return to hunting down <FONT COLOR='#FF7900'>Scarecrow</FONT>.	在<FONT COLOR='#ABECFF'>任务选择</FONT>画面中，选择你在哥谭市的下一个目标。\n\n找到新的<FONT COLOR='#FF7900'>超级反派</FONT>或<FONT COLOR='#FF7900'>任务</FONT>后，会自动添加到此画面。\n\n如果想继续追捕<FONT COLOR='#FF7900'>稻草人</FONT>，就选择这个<FONT COLOR='#00FF88'>图标</FONT>。
+GFxUI/MissionWheel/TutorialTextBox_MW_DLC	GFxUI/MissionWheel		Additional Expansion Missions are now available. You can now toggle between the <FONT COLOR='#ABECFF'>Most Wanted</FONT> and <FONT COLOR='#ABECFF'>Expansion Missions</FONT> screens.	现在可以进行更多扩展任务。你可以在<FONT COLOR='#ABECFF'>最高通缉</FONT>和<FONT COLOR='#ABECFF'>扩展任务</FONT>画面之间切换。
+GFxUI/MissionWheel/TutorialTextBox_MWTitle	GFxUI/MissionWheel		MISSION SELECT	任务选择
+GFxUI/MissionWheel/Unavailable	GFxUI/MissionWheel		U/A	不可用
+GFxUI/MissionWheel/Unknown	GFxUI/MissionWheel		UNKNOWN	未知
+GFxUI/Months/1	GFxUI/Months		January	一月
+GFxUI/Months/10	GFxUI/Months		October	十月
+GFxUI/Months/11	GFxUI/Months		November	十一月
+GFxUI/Months/12	GFxUI/Months		December	十二月
+GFxUI/Months/2	GFxUI/Months		February	二月
+GFxUI/Months/3	GFxUI/Months		March	三月
+GFxUI/Months/4	GFxUI/Months		April	四月
+GFxUI/Months/5	GFxUI/Months		May	五月
+GFxUI/Months/6	GFxUI/Months		June	六月
+GFxUI/Months/7	GFxUI/Months		July	七月
+GFxUI/Months/8	GFxUI/Months		August	八月
+GFxUI/Months/9	GFxUI/Months		September	九月
+GFxUI/Movie/KeyPaused	GFxUI/Movie		UNPAUSE: {kUI_B}	取消暂停：{kUI_B}
+GFxUI/Movie/KeySkip	GFxUI/Movie		Skip: {PC_LMB}	跳过：{PC_LMB}
+GFxUI/Movie/KeySkip2	GFxUI/Movie		Skip: {PC_UI_B}	跳过：{PC_UI_B}
+GFxUI/Movie/Loading	GFxUI/Movie		LOADING…	载入中……
+GFxUI/Movie/PadPaused	GFxUI/Movie		UNPAUSE: {PAD_START}	取消暂停：{PAD_START}
+GFxUI/Movie/PadSkip	GFxUI/Movie		Skip: {PAD_B}	跳过：{PAD_B}
+GFxUI/Movie/PadSkip2	GFxUI/Movie		Skip: {PAD_A}	跳过：{PAD_A}
+GFxUI/PhotoMode/Camera	GFxUI/PhotoMode		CAMERA	镜头
+GFxUI/PhotoMode/CameraDistance	GFxUI/PhotoMode		DISTANCE	距离
+GFxUI/PhotoMode/CameraTilt	GFxUI/PhotoMode		TILT	倾斜
+GFxUI/PhotoMode/CameraZoom	GFxUI/PhotoMode		ZOOM	缩放
+GFxUI/PhotoMode/DOF	GFxUI/PhotoMode		DEPTH OF FIELD	景深
+GFxUI/PhotoMode/DOFDistance	GFxUI/PhotoMode		FOCUS DISTANCE	对焦距离
+GFxUI/PhotoMode/DOFValue	GFxUI/PhotoMode		STRENGTH	强度
+GFxUI/PhotoMode/Filter	GFxUI/PhotoMode		FILTER	滤镜
+GFxUI/PhotoMode/FilterIntensity	GFxUI/PhotoMode		INTENSITY	强度
+GFxUI/PhotoMode/FilterType	GFxUI/PhotoMode		TYPE	类型
+GFxUI/PhotoMode/FilterType0	GFxUI/PhotoMode		NONE	无
+GFxUI/PhotoMode/FilterType1	GFxUI/PhotoMode		CRUSADER	斗士
+GFxUI/PhotoMode/FilterType10	GFxUI/PhotoMode		TOXIC	剧毒
+GFxUI/PhotoMode/FilterType2	GFxUI/PhotoMode		THE KNIGHT	骑士
+GFxUI/PhotoMode/FilterType3	GFxUI/PhotoMode		NOIR	黑色电影
+GFxUI/PhotoMode/FilterType4	GFxUI/PhotoMode		FEAR	恐惧
+GFxUI/PhotoMode/FilterType5	GFxUI/PhotoMode		COLD	寒冷
+GFxUI/PhotoMode/FilterType6	GFxUI/PhotoMode		KILLING JOKE	致命玩笑
+GFxUI/PhotoMode/FilterType7	GFxUI/PhotoMode		POISON	毒药
+GFxUI/PhotoMode/FilterType8	GFxUI/PhotoMode		FILM	胶片
+GFxUI/PhotoMode/FilterType9	GFxUI/PhotoMode		ROBIN	罗宾
+GFxUI/PhotoMode/Frame	GFxUI/PhotoMode		FRAME	边框
+GFxUI/PhotoMode/FrameIntensity	GFxUI/PhotoMode		INTENSITY	强度
+GFxUI/PhotoMode/FrameType	GFxUI/PhotoMode		TYPE	类型
+GFxUI/PhotoMode/FrameType0	GFxUI/PhotoMode		NONE	无
+GFxUI/PhotoMode/FrameType1	GFxUI/PhotoMode		ASYLUM BLACK	疯人院黑
+GFxUI/PhotoMode/FrameType2	GFxUI/PhotoMode		ASYLUM WHITE	疯人院白
+GFxUI/PhotoMode/FrameType3	GFxUI/PhotoMode		NOSTALGIA	怀旧
+GFxUI/PhotoMode/FrameType4	GFxUI/PhotoMode		BATCOMPUTER	蝙蝠电脑
+GFxUI/PhotoMode/FrameType5	GFxUI/PhotoMode		BATTLE MODE	战斗模式
+GFxUI/PhotoMode/FrameType6	GFxUI/PhotoMode		SWARM	蝠群
+GFxUI/PhotoMode/FrameType7	GFxUI/PhotoMode		CINEMA	影院
+GFxUI/PhotoMode/FrameType8	GFxUI/PhotoMode		BORDER BLACK	黑框
+GFxUI/PhotoMode/FrameType9	GFxUI/PhotoMode		BORDER WHITE	白框
+GFxUI/PhotoMode/Image	GFxUI/PhotoMode		IMAGE	图像
+GFxUI/PhotoMode/ImageBrightness	GFxUI/PhotoMode		BRIGHTNESS	亮度
+GFxUI/PhotoMode/ImageExposure	GFxUI/PhotoMode		EXPOSURE	曝光
+GFxUI/PhotoMode/Logo	GFxUI/PhotoMode		LOGO	标志
+GFxUI/PhotoMode/LogoPosition	GFxUI/PhotoMode		POSITION	位置
+GFxUI/PhotoMode/LogoPosition0	GFxUI/PhotoMode		OFF	关
+GFxUI/PhotoMode/LogoPosition1	GFxUI/PhotoMode		BOTTOM RIGHT	右下
+GFxUI/PhotoMode/LogoPosition2	GFxUI/PhotoMode		BOTTOM LEFT	左下
+GFxUI/PhotoMode/LogoPosition3	GFxUI/PhotoMode		TOP LEFT	左上
+GFxUI/PhotoMode/LogoPosition4	GFxUI/PhotoMode		TOP RIGHT	右上
+GFxUI/PhotoMode/LogoScale	GFxUI/PhotoMode		SIZE	大小
+GFxUI/PhotoMode/LogoScale0	GFxUI/PhotoMode		SMALL	小
+GFxUI/PhotoMode/LogoScale1	GFxUI/PhotoMode		BIG	大
+GFxUI/PhotoMode/Msg1Off	GFxUI/PhotoMode		Enable Quick Photo Mode: <FONT COLOR='#666666'>OFF</FONT>	启用快速拍照模式：<FONT COLOR='#666666'>关</FONT>
+GFxUI/PhotoMode/Msg1On	GFxUI/PhotoMode		Enable Quick Photo Mode: <FONT COLOR='#FFCC00'>ON</FONT>	启用快速拍照模式：<FONT COLOR='#FFCC00'>开</FONT>
+GFxUI/PhotoMode/Title	GFxUI/PhotoMode		PHOTO MODE	拍照模式
+GFxUI/PhotoMode/Vignette	GFxUI/PhotoMode		VIGNETTE	暗角
+GFxUI/PhotoMode/VignetteIntensity	GFxUI/PhotoMode		INTENSITY	强度
+GFxUI/PhotoMode/VignetteType	GFxUI/PhotoMode		TYPE	类型
+GFxUI/PhotoMode/VignetteType0	GFxUI/PhotoMode		OFF	关
+GFxUI/PhotoMode/VignetteType1	GFxUI/PhotoMode		ON	开
+GFxUI/PopUpMsg/AbortChallengeYN	GFxUI/PopUpMsg		All unsaved progress will be lost. Are you sure you want to quit the current challenge?	所有未保存的进度都将丢失。确定要退出当前挑战吗？
+GFxUI/PopUpMsg/ApplyGraphicsChangeAndExitYN	GFxUI/PopUpMsg		Settings have changed. Do you want to apply these changes?	设置已更改。要应用这些更改吗？
+GFxUI/PopUpMsg/ApplyGraphicsChangeYN	GFxUI/PopUpMsg		Do you want to apply these changes?	要应用这些更改吗？
+GFxUI/PopUpMsg/ButtonPCDuplicateKeyBindYN	GFxUI/PopUpMsg		That key is already in use, map anyway?	该按键已被使用，仍要绑定吗？
+GFxUI/PopUpMsg/ChangeRequiresRestart	GFxUI/PopUpMsg		Changes to the Interactive Smoke or Debris settings will not take effect until restarting the game.	互动烟雾和纸屑设置的更改，需要重新启动游戏才会生效。
+GFxUI/PopUpMsg/ConfirmGraphicsChangeYN	GFxUI/PopUpMsg		Do you want to save your changes?	要保存更改吗？
+GFxUI/PopUpMsg/ConfirmKeybindingChangeYN	GFxUI/PopUpMsg		Confirm keybind change?	确认更改按键绑定？
+GFxUI/PopUpMsg/ConfirmResolutionChangeYN	GFxUI/PopUpMsg		Do you want to keep these display settings?	要保留这些显示设置吗？
+GFxUI/PopUpMsg/CorruptSaveMessage	GFxUI/PopUpMsg		The saved game is corrupt. Please delete it.	存档已损坏。请将其删除。
+GFxUI/PopUpMsg/CorruptSaveMessage2	GFxUI/PopUpMsg		The saved game is corrupt.	存档已损坏。
+GFxUI/PopUpMsg/CorruptSaveMessage2Overwrite	GFxUI/PopUpMsg		Would you like to overwrite the corrupt save?	要覆盖损坏的存档吗？
+GFxUI/PopUpMsg/DeleteSaveGameMessage	GFxUI/PopUpMsg		Are you sure that you wish to delete this saved game?	确定要删除此存档吗？
+GFxUI/PopUpMsg/EndChallenge	GFxUI/PopUpMsg		Any medals gained in this challenge will be lost. Are you sure you want to abort the current challenge?	本次挑战中获得的奖牌都将丢失。确定要放弃当前挑战吗？
+GFxUI/PopUpMsg/ExitCampaignYN	GFxUI/PopUpMsg		All unsaved progress will be lost. Are you sure you want to quit the current challenge?	所有未保存的进度都将丢失。确定要退出当前挑战吗？
+GFxUI/PopUpMsg/ExitFrontendYN	GFxUI/PopUpMsg		All unsaved progress will be lost. Are you sure you want to quit the current game?	所有未保存的进度都将丢失。确定要退出当前游戏吗？
+GFxUI/PopUpMsg/InsufficientFreespaceMessage	GFxUI/PopUpMsg		Insufficient freespace.	可用空间不足。
+GFxUI/PopUpMsg/KeybindPopupMessage	GFxUI/PopUpMsg		The current binding for this action is shown below. Press a valid key to rebind it:	此动作目前的绑定如下所示。按下有效的按键重新绑定：
+GFxUI/PopUpMsg/KeyButtonDuplicateKeyBindYN	GFxUI/PopUpMsg		That key is already in use, map anyway?	该按键已被使用，仍要绑定吗？
+GFxUI/PopUpMsg/LoadBackupSave	GFxUI/PopUpMsg		If you choose to continue your save from this backup save, then your most recent progress will be lost.\n\nContinue from backup save?	如果选择从这个备份存档继续，最近的进度将会丢失。\n\n要从备份存档继续吗？
+GFxUI/PopUpMsg/NewGamePlus	GFxUI/PopUpMsg		NEW STORY + UNLOCKED!	新故事+已解锁！
+GFxUI/PopUpMsg/NewGamePlus_AltOutfit	GFxUI/PopUpMsg		ALTERNATIVE BATMAN OUTFITS	蝙蝠侠替换服装
+GFxUI/PopUpMsg/NewGamePlus_AltOutfit_Info	GFxUI/PopUpMsg		Any downloaded alternative Batman outfits can now be worn in the Main Story mode and New Story +. Choose your alternative outfit after continuing your game from the Main Menu.	已下载的蝙蝠侠替换服装，现在可以在主线故事模式和新故事+中穿着。从主菜单继续游戏后，即可选择替换服装。
+GFxUI/PopUpMsg/NewGamePlus_Desc	GFxUI/PopUpMsg		New Story + available from Main Menu	可从主菜单进入新故事+
+GFxUI/PopUpMsg/NewGamePlus_Title	GFxUI/PopUpMsg		NEW GAME MODE UNLOCKED	已解锁新的游戏模式
+GFxUI/PopUpMsg/NewGamePlusInfo	GFxUI/PopUpMsg		Take on the story mode again but this time armed with every gadget and upgrade you have already collected. However, you’re going to need them, as this is the ultimate challenge, with tough new enemy configurations, and faster, better armed enemies right from the start.\n\nIMPORTANT: New Story + is a separate mode accessed from the Main Menu and does NOT affect the progress of your original game. XP, upgrades, and gadgets are shared between both modes.	再次挑战故事模式，这次带上你已经收集的所有装备和升级。不过你会用得上它们，因为这是终极挑战：敌人的布局更棘手，而且从一开始就更快、武装更精良。\n\n重要提示：新故事+是从主菜单进入的独立模式，不会影响你原来的游戏进度。经验值、升级和装备在两种模式间共享。
+GFxUI/PopUpMsg/NewGamePlusInfo2	GFxUI/PopUpMsg		Take on the story mode again but this time armed with every gadget and upgrade you have already collected. However, you’re going to need them, as this is the ultimate challenge, with no counter icons, tough new enemy configurations, and faster, better armed enemies right from the start.\n\nIMPORTANT: New Story + is a separate mode accessed from the Main Menu and does NOT affect the progress of your original game. XP, upgrades, gadgets and Riddler trophies are shared between both modes.	再次挑战故事模式，这次带上你已经收集的所有装备和升级。不过你会用得上它们，因为这是终极挑战：没有反击提示，敌人的布局更棘手，而且从一开始就更快、武装更精良。\n\n重要提示：新故事+是从主菜单进入的独立模式，不会影响你原来的游戏进度。经验值、升级、装备和谜语人奖杯在两种模式间共享。
+GFxUI/PopUpMsg/NoServers	GFxUI/PopUpMsg		No joinable games detected.	没有找到可加入的游戏。
+GFxUI/PopUpMsg/RestartCampaignYN	GFxUI/PopUpMsg		Are you sure you want to restart?	确定要重新开始吗？
+GFxUI/PopUpMsg/RestartYN	GFxUI/PopUpMsg		All unsaved progress will be lost. Are you sure you want to restart from the last checkpoint?	所有未保存的进度都将丢失。确定要从上一个检查点重新开始吗？
+GFxUI/PopUpMsg/RevertAllToDefaultYN	GFxUI/PopUpMsg		Revert all keys to default?	将所有按键恢复为默认？
+GFxUI/PopUpMsg/SelectDifficulty	GFxUI/PopUpMsg		Please choose a difficulty level.	请选择难度。
+GFxUI/Progress/CurrentStatus	GFxUI/Progress		Current Status:	当前状态：
+GFxUI/Progress/LastLocation	GFxUI/Progress		Last Known Location:	最后已知位置：
+GFxUI/Progress/ViewBio	GFxUI/Progress		View Bio	查看人物档案
+GFxUI/ScreenTitle/ArkhamEpisodes	GFxUI/ScreenTitle		{UI_TITLE}ARKHAM ART{CO} EPISODES	{UI_TITLE}阿卡姆{CO} 故事
+GFxUI/ScreenTitle/BatCave	GFxUI/ScreenTitle		SHOWCASE	展示厅
+GFxUI/ScreenTitle/ChallengeSelect	GFxUI/ScreenTitle		{UI_TITLE}CHALLENGE{CO} SELECT	{UI_TITLE}选择{CO} 挑战
+GFxUI/ScreenTitle/Characters	GFxUI/ScreenTitle		{UI_TITLE}CHARACTER{CO} TROPHIES	{UI_TITLE}角色{CO} 奖杯
+GFxUI/ScreenTitle/ConceptGallery	GFxUI/ScreenTitle		{UI_TITLE}CONCEPT ART{CO} GALLERY	{UI_TITLE}概念图{CO} 图库
+GFxUI/ScreenTitle/DifficultySelect	GFxUI/ScreenTitle		{UI_TITLE}NEW GAME{CO} OPTIONS	{UI_TITLE}新游戏{CO} 选项
+GFxUI/ScreenTitle/EventCalendar	GFxUI/ScreenTitle		{UI_TITLE}DOWNLOADABLE{CO} CONTENT	{UI_TITLE}可下载{CO} 内容
+GFxUI/ScreenTitle/ExtrasMenu	GFxUI/ScreenTitle		EXTRAS	附加内容
+GFxUI/ScreenTitle/FrontendCredits	GFxUI/ScreenTitle		CREDITS	制作人员
+GFxUI/ScreenTitle/InGameStore	GFxUI/ScreenTitle		{UI_TITLE}DOWNLOADABLE{CO} CONTENT	{UI_TITLE}可下载{CO} 内容
+GFxUI/ScreenTitle/MainMenu	GFxUI/ScreenTitle		{UI_TITLE}MAIN{CO} MENU	{UI_TITLE}主{CO} 菜单
+GFxUI/ScreenTitle/Options3D	GFxUI/ScreenTitle		{UI_TITLE}3D{CO} OPTIONS	{UI_TITLE}3D{CO} 选项
+GFxUI/ScreenTitle/OptionsAudio	GFxUI/ScreenTitle		{UI_TITLE}AUDIO{CO} OPTIONS	{UI_TITLE}音频{CO} 选项
+GFxUI/ScreenTitle/OptionsBenchmark	GFxUI/ScreenTitle		{UI_TITLE}PC{CO} PERFORMANCE	{UI_TITLE}PC{CO} 性能
+GFxUI/ScreenTitle/OptionsControls	GFxUI/ScreenTitle		CONTROLS	操作
+GFxUI/ScreenTitle/OptionsGame	GFxUI/ScreenTitle		{UI_TITLE}GAME{CO} OPTIONS	{UI_TITLE}游戏{CO} 选项
+GFxUI/ScreenTitle/OptionsGraphics	GFxUI/ScreenTitle		{UI_TITLE}OPTIONS ART{CO} GRAPHICS	{UI_TITLE}画面{CO} 选项
+GFxUI/ScreenTitle/OptionsMenu	GFxUI/ScreenTitle		{UI_TITLE}OPTIONS{CO} MENU	{UI_TITLE}选项{CO} 菜单
+GFxUI/ScreenTitle/Pause	GFxUI/ScreenTitle		{UI_TITLE}PAUSE{CO} MENU	{UI_TITLE}暂停{CO} 菜单
+GFxUI/ScreenTitle/PauseOptionsAudio	GFxUI/ScreenTitle		{UI_TITLE}AUDIO{CO} OPTIONS	{UI_TITLE}音频{CO} 选项
+GFxUI/ScreenTitle/PauseOptionsGame	GFxUI/ScreenTitle		{UI_TITLE}GAME{CO} OPTIONS	{UI_TITLE}游戏{CO} 选项
+GFxUI/ScreenTitle/PauseOptionsGraphics	GFxUI/ScreenTitle		{UI_TITLE}GRAPHICS {CO} OPTIONS	{UI_TITLE}画面{CO} 选项
+GFxUI/ScreenTitle/RiddlerCharacterSelect	GFxUI/ScreenTitle		{UI_TITLE}CHALLENGE{CO} MODE (placeholder)	{UI_TITLE}挑战{CO} 模式（占位）
+GFxUI/ScreenTitle/SaveSlotSelect	GFxUI/ScreenTitle		{UI_TITLE}SELECT{CO} SAVED GAME	{UI_TITLE}选择{CO} 存档
+GFxUI/ScreenTitle/SkinSelect	GFxUI/ScreenTitle		{UI_TITLE}SKIN{CO} SELECTION	{UI_TITLE}选择{CO} 皮肤
+GFxUI/ScreenTitle/Stats	GFxUI/ScreenTitle		STATISTICS	统计数据
+GFxUI/ScreenTitle/StorySynopsis	GFxUI/ScreenTitle		{UI_TITLE}STORY{CO} SYNOPSIS	{UI_TITLE}剧情{CO} 梗概
+GFxUI/ScreenTitle/WBIDUnlocksAndRewards	GFxUI/ScreenTitle		{UI_TITLE}WBPLAY{CO} REWARDS	{UI_TITLE}WBPLAY{CO} 奖励
+GFxUI/SideStory/Prefix	GFxUI/SideStory		MOST WANTED:	最高通缉：
+GFxUI/SideStory/SUI_Close	GFxUI/SideStory		Case File Completed	案件档案已完成
+GFxUI/SideStory/SUI_Open	GFxUI/SideStory		New Most Wanted Added	已添加新的最高通缉
+GFxUI/SideStory/SUI_Update	GFxUI/SideStory		Case File Updated	案件档案已更新
+GFxUI/Statistics/Bios	GFxUI/Statistics		Batcomputer Data	蝙蝠电脑资料
+GFxUI/Statistics/Catwoman	GFxUI/Statistics		Catwoman	猫女
+GFxUI/Statistics/CatwomanNA	GFxUI/Statistics		Catwoman - Not Installed	猫女 - 未安装
+GFxUI/Statistics/CF_ARTraining	GFxUI/Statistics		A.R. Training	AR训练
+GFxUI/Statistics/CollectTotal	GFxUI/Statistics		Overall Progress	总进度
+GFxUI/Statistics/Concepts	GFxUI/Statistics		Concept Art	概念图
+GFxUI/Statistics/CW_Loot	GFxUI/Statistics		Loot Retrieved	已取回战利品
+GFxUI/Statistics/CW_Total	GFxUI/Statistics		Overall Progress	总进度
+GFxUI/Statistics/CW_Trophies	GFxUI/Statistics		Riddler Trophies	谜语人奖杯
+GFxUI/Statistics/CW_Upgrades	GFxUI/Statistics		Upgrades	升级
+GFxUI/Statistics/EP1_Story	GFxUI/Statistics		Story Percentage	故事完成度
+GFxUI/Statistics/EP1_Total	GFxUI/Statistics		Overall Progress	总进度
+GFxUI/Statistics/Informants	GFxUI/Statistics		Informants Interrogated	已审问线人
+GFxUI/Statistics/MainStory	GFxUI/Statistics		Story Mode	故事模式
+GFxUI/Statistics/PercentComplete	GFxUI/Statistics		% Complete	% 完成
+GFxUI/Statistics/Ridder_Medals	GFxUI/Statistics		Riddler’s Revenge Medals	谜语人的复仇奖牌
+GFxUI/Statistics/Riddler_Bm_CampMedals	GFxUI/Statistics		Campaign Medals	战役奖牌
+GFxUI/Statistics/Riddler_Bm_Medals	GFxUI/Statistics		Ranked Medals	排名奖牌
+GFxUI/Statistics/Riddler_Medals	GFxUI/Statistics		Challenge Medals	挑战奖牌
+GFxUI/Statistics/Riddler_Total	GFxUI/Statistics		Overall Progress	总进度
+GFxUI/Statistics/RiddlerDLC_Bm_CampMedals	GFxUI/Statistics		Batman’s Campaign Medals	蝙蝠侠战役奖牌
+GFxUI/Statistics/RiddlerDLC_Bm_Medals	GFxUI/Statistics		Batman’s Ranked Medals	蝙蝠侠排名奖牌
+GFxUI/Statistics/RiddlerDLC_Cw_CampMedals	GFxUI/Statistics		Catwoman’s Campaign Medals	猫女战役奖牌
+GFxUI/Statistics/RiddlerDLC_Cw_Medals	GFxUI/Statistics		Catwoman’s Ranked Medals	猫女排名奖牌
+GFxUI/Statistics/RiddlerDLC_Medals	GFxUI/Statistics		Challenge Medals	挑战奖牌
+GFxUI/Statistics/RiddlerDLC_Nw_CampMedals	GFxUI/Statistics		Nightwing’s Campaign Medals	夜翼战役奖牌
+GFxUI/Statistics/RiddlerDLC_Nw_Medals	GFxUI/Statistics		Nightwing’s Ranked Medals	夜翼排名奖牌
+GFxUI/Statistics/RiddlerDLC_Rb_CampMedals	GFxUI/Statistics		Robin’s Campaign Medals	罗宾战役奖牌
+GFxUI/Statistics/RiddlerDLC_Rb_Medals	GFxUI/Statistics		Robin’s Ranked Medals	罗宾排名奖牌
+GFxUI/Statistics/RiddlerDLC_Total	GFxUI/Statistics		Overall Progress	总进度
+GFxUI/Statistics/RiddlersRevenge	GFxUI/Statistics		Riddler’s Revenge	谜语人的复仇
+GFxUI/Statistics/RiddlersRevengeDLC	GFxUI/Statistics		Riddler’s Revenge Downloadable Content	谜语人的复仇可下载内容
+GFxUI/Statistics/Riddles	GFxUI/Statistics		Riddler Secrets	谜语人秘密
+GFxUI/Statistics/StoryMode	GFxUI/Statistics		Original	原版
+GFxUI/Statistics/StoryModePlus	GFxUI/Statistics		New Story +	新故事+
+GFxUI/Statistics/StoryProgress	GFxUI/Statistics		Main Story Progress	主线故事进度
+GFxUI/Statistics/Total	GFxUI/Statistics		Overall Progress	总进度
+GFxUI/Statistics/Trophies	GFxUI/Statistics		Character Trophies	角色奖杯
+GFxUI/Statistics/Upgrades	GFxUI/Statistics		WayneTech Upgrades	韦恩科技升级
+GFxUI/Statistics/UpgradesCollectables	GFxUI/Statistics		Upgrades and Collectables	升级与收集品
+GFxUI/UI/3DTV	GFxUI/UI		3DTV	3DTV
+GFxUI/UI/ArmouredBatmanUnlocked	GFxUI/UI		Congratulations! You have unlocked the Armored Batsuit for use in the Challenge Mode.	恭喜！你解锁了装甲蝙蝠战衣，可在挑战模式中使用。
+GFxUI/UI/BackupSave	GFxUI/UI		Backup Save	备份存档
+GFxUI/UI/BiosUnlocked	GFxUI/UI		Character Bios	人物档案
+GFxUI/UI/Campaign	GFxUI/UI		Campaign	战役
+GFxUI/UI/CatwomanEpisodeInfo	GFxUI/UI		You already have a Game in progress, but you can replay the Catwoman story sections via the “Catwoman Episode” menu option.	你已有进行中的游戏，但可以通过“猫女篇”菜单选项重玩猫女的故事章节。
+GFxUI/UI/ChallengeDied	GFxUI/UI		CHALLENGE FAILED	挑战失败
+GFxUI/UI/ChallengeExit	GFxUI/UI		Exit the Challenge?	退出挑战？
+GFxUI/UI/ChallengeMode	GFxUI/UI		CHALLENGE MODE	挑战模式
+GFxUI/UI/ChallengeRetry	GFxUI/UI		Retry Challenge?	重试挑战？
+GFxUI/UI/Challenges	GFxUI/UI		Challenges	挑战
+GFxUI/UI/CharacterBio	GFxUI/UI		CHARACTER BIOS	人物档案
+GFxUI/UI/CharacterViewer	GFxUI/UI		Character Trophies	角色奖杯
+GFxUI/UI/ChooseDifficulty	GFxUI/UI		CHOOSE DIFFICULTY	选择难度
+GFxUI/UI/CompletedChallenges	GFxUI/UI		Completed Challenges:	已完成的挑战：
+GFxUI/UI/CompleteSuitUnlocked	GFxUI/UI		Congratulations! You have been awarded the Batsuit V8.05 - Prestige Edition.	恭喜！你获得了蝙蝠战衣 V8.05 - 尊享版。
+GFxUI/UI/ConfirmDelete	GFxUI/UI		Are you sure you wish to delete this Save Game?	确定要删除此存档吗？
+GFxUI/UI/ConfirmUpgrade	GFxUI/UI		Are you sure you wish to take this upgrade?	确定要选择这项升级吗？
+GFxUI/UI/Continue	GFxUI/UI		Continue	继续
+GFxUI/UI/ControlConfig	GFxUI/UI		Controller Configuration	手柄配置
+GFxUI/UI/Controls	GFxUI/UI		View Controls	查看操作
+GFxUI/UI/Credits	GFxUI/UI		Credits	制作人员
+GFxUI/UI/Custom	GFxUI/UI		Custom	自定义
+GFxUI/UI/DemoChallenge	GFxUI/UI		DEMO CHALLENGE	试玩挑战
+GFxUI/UI/Difficulty	GFxUI/UI		Difficulty	难度
+GFxUI/UI/Disable	GFxUI/UI		Disable	停用
+GFxUI/UI/Easy	GFxUI/UI		EASY	简单
+GFxUI/UI/Either	GFxUI/UI		Either	任一
+GFxUI/UI/Enable	GFxUI/UI		Enable	启用
+GFxUI/UI/FetchingFiles	GFxUI/UI		Looking for save games.	正在查找存档。
+GFxUI/UI/FreeFlowCombat	GFxUI/UI		FreeFlow Combat	自由流战斗
+GFxUI/UI/FullKnightFallBanner	GFxUI/UI		Congratulations! Thank you for playing Batman: Arkham Knight, from everyone at Rocksteady Studios.	恭喜！Rocksteady Studios全体成员感谢你游玩《蝙蝠侠：阿卡姆骑士》。
+GFxUI/UI/GalleryPage1	GFxUI/UI		Page 1	第 1 页
+GFxUI/UI/GalleryPage2	GFxUI/UI		Page 2	第 2 页
+GFxUI/UI/GalleyPage1	GFxUI/UI		PAGE 1	第 1 页
+GFxUI/UI/GalleyPage2	GFxUI/UI		PAGE 2	第 2 页
+GFxUI/UI/GalleyPage3	GFxUI/UI		PAGE 3	第 3 页
+GFxUI/UI/GalleyPage4	GFxUI/UI		PAGE 4	第 4 页
+GFxUI/UI/GameOver	GFxUI/UI		MISSION FAILED	任务失败
+GFxUI/UI/Gamepad	GFxUI/UI		XBOX 360	XBOX 360
+GFxUI/UI/Gamepad2	GFxUI/UI		CONTROLLER FOR WINDOWS	Windows版手柄
+GFxUI/UI/GameSubTitle	GFxUI/UI		(F8 Build)	(F8 Build)
+GFxUI/UI/GameTitle	GFxUI/UI		ARKHAM KNIGHT	阿卡姆骑士
+GFxUI/UI/GCPDCells	GFxUI/UI		HOLDING CELLS	拘留室
+GFxUI/UI/GCPDCounter	GFxUI/UI		LOCKUP CAPACITY:	拘留所容量：
+GFxUI/UI/GCPDSecurity	GFxUI/UI		MAXIMUM SECURITY	最高戒备区
+GFxUI/UI/Hard	GFxUI/UI		HARD	困难
+GFxUI/UI/HardDifficultyWarning	GFxUI/UI		Enemies are tougher and have better awareness of Batman’s hiding places.\n\nThere is no attack indicator to assist in combat.\n\nThis should only be attempted by players who are experts at Batman: Arkham Asylum, or the very brave!	敌人更强悍，也更善于察觉蝙蝠侠的藏身之处。\n\n没有攻击提示来辅助战斗。\n\n只建议精通《蝙蝠侠：阿卡姆疯人院》的玩家，或非常勇敢的人尝试！
+GFxUI/UI/HideStats	GFxUI/UI		Hide Statistics	隐藏统计数据
+GFxUI/UI/Hint	GFxUI/UI		HINT	提示
+GFxUI/UI/Horizontal	GFxUI/UI		Horizontal	水平
+GFxUI/UI/InfiColor	GFxUI/UI		INFICOLOR	INFICOLOR
+GFxUI/UI/Information	GFxUI/UI		INFORMATION	信息
+GFxUI/UI/InstalledContinue	GFxUI/UI		Continue {pUI_A}	继续 {pUI_A}
+GFxUI/UI/Intro	GFxUI/UI		Intro	开场
+GFxUI/UI/KeepOptionChanges	GFxUI/UI		Do you want to keep the changed Options?	要保留更改后的选项吗？
+GFxUI/UI/Keyboard	GFxUI/UI		Keyboard	键盘
+GFxUI/UI/KeyboardAlt	GFxUI/UI		Keyboard Alt.	键盘（备选）
+GFxUI/UI/Knightmare	GFxUI/UI		KNIGHTMARE	噩梦
+GFxUI/UI/LockedCategory	GFxUI/UI		GRID LOCKED	网格已锁定
+GFxUI/UI/MainMenu	GFxUI/UI		MAIN MENU	主菜单
+GFxUI/UI/Metres	GFxUI/UI		Metres	米
+GFxUI/UI/MidKnightFallBanner	GFxUI/UI		Apprehend all of Gotham’s Most Wanted to complete Batman: Arkham Knight and reveal the full Knightfall protocol.	抓捕哥谭的所有最高通缉犯，即可通关《蝙蝠侠：阿卡姆骑士》，并揭晓完整的骑士陨落协议。
+GFxUI/UI/Mode0	GFxUI/UI		Type-A	A型
+GFxUI/UI/Mode1	GFxUI/UI		Type-B	B型
+GFxUI/UI/Mode2	GFxUI/UI		Type-C	C型
+GFxUI/UI/New	GFxUI/UI		NEW	新
+GFxUI/UI/NewGame	GFxUI/UI		NEW GAME	新游戏
+GFxUI/UI/NextLoc	GFxUI/UI		Next Location	下一个地点
+GFxUI/UI/No	GFxUI/UI		No	否
+GFxUI/UI/NoContinueWithoutCatwoman	GFxUI/UI		The playable Catwoman downloadable content was not found. You have saved at a point that requires playable Catwoman to be present to continue your game progress.	找不到可操控猫女的可下载内容。你存档的位置需要可操控的猫女，才能继续游戏进度。
+GFxUI/UI/Normal	GFxUI/UI		NORMAL	普通
+GFxUI/UI/NoSaveLoseProgress	GFxUI/UI		Any progress may be lost, are you sure you wish to return?	可能会丢失进度，确定要返回吗？
+GFxUI/UI/NoStoryProgress	GFxUI/UI		Story not started.	故事尚未开始。
+GFxUI/UI/Off	GFxUI/UI		Off	关
+GFxUI/UI/On	GFxUI/UI		On	开
+GFxUI/UI/OverwriteStoryProgress	GFxUI/UI		Are you sure that you wish to overwrite your existing Story progress?	确定要覆盖现有的故事进度吗？
+GFxUI/UI/Page	GFxUI/UI		SECTION	章节
+GFxUI/UI/Paused	GFxUI/UI		PAUSE MENU	暂停菜单
+GFxUI/UI/PredatorGoals	GFxUI/UI		PREDATOR MEDAL CHALLENGES	猎手奖牌挑战
+GFxUI/UI/PressStart	GFxUI/UI		PRESS {pUI_A} TO START	按 {pUI_A} 开始
+GFxUI/UI/PrevLoc	GFxUI/UI		Previous Location	上一个地点
+GFxUI/UI/ProfileSelect	GFxUI/UI		PROFILE SELECT	选择档案
+GFxUI/UI/ProfileStats	GFxUI/UI		PROFILE STATISTICS	档案统计
+GFxUI/UI/Quit	GFxUI/UI		QUIT	退出
+GFxUI/UI/Rank	GFxUI/UI		Rank	名次
+GFxUI/UI/Ranked	GFxUI/UI		Ranked	排名
+GFxUI/UI/Replay	GFxUI/UI		Replay	重玩
+GFxUI/UI/Restart	GFxUI/UI		Restart from Checkpoint	从检查点重新开始
+GFxUI/UI/RestartChallenge	GFxUI/UI		Restart Challenge	重新开始挑战
+GFxUI/UI/Resume	GFxUI/UI		RESUME	继续
+GFxUI/UI/Retry	GFxUI/UI		RETRY	重试
+GFxUI/UI/Retry2	GFxUI/UI		Retry Challenge	重试挑战
+GFxUI/UI/RetryChallenge	GFxUI/UI		Retry from the beginning?	从头重试？
+GFxUI/UI/RetryCount	GFxUI/UI		Retries Available:	剩余重试次数：
+GFxUI/UI/ReturnToFrontend	GFxUI/UI		Return to Frontend {pUI_B}	返回主画面 {pUI_B}
+GFxUI/UI/Riddler	GFxUI/UI		Riddles	谜语
+GFxUI/UI/SavePending	GFxUI/UI		Please wait a moment while game data is saved.	正在保存游戏数据，请稍候。
+GFxUI/UI/SaveSlotCorrupt	GFxUI/UI		CORRUPT SAVE!	存档损坏！
+GFxUI/UI/SaveSlotFuture	GFxUI/UI		SAVED FROM A NEWER VERSION OF THE GAME	由更新版本的游戏保存
+GFxUI/UI/SaveSlotNew	GFxUI/UI		EMPTY	空
+GFxUI/UI/Saving	GFxUI/UI		SAVING…	正在保存……
+GFxUI/UI/Score	GFxUI/UI		Score:	得分：
+GFxUI/UI/Secrets	GFxUI/UI		Secrets:	秘密：
+GFxUI/UI/SevenDays	GFxUI/UI		Present Day	现在
+GFxUI/UI/ShowStats	GFxUI/UI		Show Statistics	显示统计数据
+GFxUI/UI/SignedIn	GFxUI/UI		Signed in as:	登录身份：
+GFxUI/UI/SixAxis	GFxUI/UI		Motion sensor function	动作感应功能
+GFxUI/UI/StartGame	GFxUI/UI		Start Game	开始游戏
+GFxUI/UI/StoryMode	GFxUI/UI		CONTINUE STORY	继续故事
+GFxUI/UI/Subtitles	GFxUI/UI		SUBTITLES	字幕
+GFxUI/UI/Time	GFxUI/UI		Time:	时间：
+GFxUI/UI/TimeLastSaved1Hour	GFxUI/UI		You last saved over an hour ago.	你上次保存是在一个多小时前。
+GFxUI/UI/TimeLastSaved1Min	GFxUI/UI		You last saved 1 minute ago.	你上次保存是在1分钟前。
+GFxUI/UI/TimeLastSavedLess1Min	GFxUI/UI		You last saved less than 1 minute ago.	你上次保存是在不到1分钟前。
+GFxUI/UI/TimeLastSavedMins	GFxUI/UI		You last saved * minutes ago.	你上次保存是在*分钟前。
+GFxUI/UI/TimePlayed	GFxUI/UI		Time Played:	游戏时间：
+GFxUI/UI/TimeRemaining	GFxUI/UI		Reverting Changes in	恢复更改倒计时：
+GFxUI/UI/TotalComplete	GFxUI/UI		COMPLETE	完成
+GFxUI/UI/TotalScore	GFxUI/UI		TOTAL	总计
+GFxUI/UI/UnlockedChallenges	GFxUI/UI		Unlocked Challenges:	已解锁的挑战：
+GFxUI/UI/UnlockedCharBios	GFxUI/UI		Unlocked Character Bios:	已解锁的人物档案：
+GFxUI/UI/Upgrades	GFxUI/UI		Upgrades	升级
+GFxUI/UI/Vertical	GFxUI/UI		Vertical	垂直
+GFxUI/UI/ViewBio	GFxUI/UI		{?Map} View Character Bio	{?Map} 查看人物档案
+GFxUI/UI/ViewChallenge	GFxUI/UI		{?Map} View Challenge	{?Map} 查看挑战
+GFxUI/UI/ViewChallengeWheel	GFxUI/UI		{?DPadL} to View AR Challenges	{?DPadL} 查看AR挑战
+GFxUI/UI/ViewCityStory	GFxUI/UI		{?Map} View City Story	{?Map} 查看哥谭故事
+GFxUI/UI/ViewDatabase	GFxUI/UI		{?Map} View Case File	{?Map} 查看案件档案
+GFxUI/UI/ViewMap	GFxUI/UI		{?Map} Location added to map	{?Map} 位置已添加到地图
+GFxUI/UI/ViewNewSideStory	GFxUI/UI		{?DPadR} View Mission Select	{?DPadR} 查看任务选择
+GFxUI/UI/ViewRiddler	GFxUI/UI		{?Map} View Riddler Grid	{?Map} 查看谜语人网格
+GFxUI/UI/ViewSideStory	GFxUI/UI		{?DPadR} View Mission Select	{?DPadR} 查看任务选择
+GFxUI/UI/ViewTape	GFxUI/UI		{?Map} Listen to Voicemail	{?Map} 收听语音留言
+GFxUI/UI/ViewUpgrade	GFxUI/UI		{?Map} View Upgrades	{?Map} 查看升级
+GFxUI/UI/WaveComplete	GFxUI/UI		Wave Complete	本波完成
+GFxUI/UI/Yes	GFxUI/UI		Yes	是

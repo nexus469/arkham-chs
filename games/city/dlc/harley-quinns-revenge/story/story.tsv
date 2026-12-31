@@ -1,0 +1,485 @@
+id	scene	speaker	en	zh
+PDLC_Intro/0	视频 PDLC_Intro	罗宾	I'm in. Any news, Barb?	我进来了。有消息吗，芭芭？
+PDLC_Intro/1	视频 PDLC_Intro	神谕	No. He's been gone 2 days. I'm worried. You know what he's been like since...	没有。他已经失踪2天了。我很担心。你也知道他最近是什么样子，自从……
+PDLC_Intro/2	视频 PDLC_Intro	罗宾	I'll find him.	我会找到他的。
+PDLC_Intro/3	视频 PDLC_Intro	神谕	I hope you're right.	但愿你是对的。
+PDLC_Intro/4	视频 PDLC_Intro	罗宾	Harley Quinn's preparing for some kind of siege. What's she planning?	哈莉·奎茵好像在准备应付什么围攻。她在计划什么？
+PDLC_Intro/5	视频 PDLC_Intro	神谕	Find Batman and get the hell out of there. OK?	找到蝙蝠侠，然后赶紧离开那儿。好吗？
+PDLC_Intro/6	视频 PDLC_Intro	罗宾	Don't worry, Barb, it's me, remember?	别担心，芭芭，是我啊，忘了？
+PDLC_Intro/7	视频 PDLC_Intro	神谕	You sound just like him.	你说话真像他。
+PDLC_A1_CH1_ROBIN_ORACLE_Catchup_01	PDLC/PDLC_A1_CH1_ROBIN_ORACLE_Catchup	罗宾	Barb, I've found the missing cops. Quinn's got 'em.	芭芭，我找到失踪的警察了。他们在奎茵手里。
+PDLC_A1_CH1_ROBIN_ORACLE_Catchup_02	PDLC/PDLC_A1_CH1_ROBIN_ORACLE_Catchup	神谕	Any sign of Bruce?	有布鲁斯的踪影吗？
+PDLC_A1_CH1_ROBIN_ORACLE_Catchup_03	PDLC/PDLC_A1_CH1_ROBIN_ORACLE_Catchup	罗宾	Negative. I'm gonna keep looking. Harley's telling the cops she's got some sort of plan for them. They'll be safe, for now.	没有。我接着找。哈莉跟警察们说，她有个什么计划要用上他们。他们暂时是安全的。
+PDLC_A1_CH1_ROBIN_ORACLE_Catchup_04	PDLC/PDLC_A1_CH1_ROBIN_ORACLE_Catchup	神谕	Be careful.	小心。
+PDLC_A1_CH1_ROBIN_ORACLE_Catchup_05	PDLC/PDLC_A1_CH1_ROBIN_ORACLE_Catchup	罗宾	This'll end OK, I promise.	会没事的，我保证。
+PDLC_A1_CH1_ROBIN_ORACLE_Catchup_06	PDLC/PDLC_A1_CH1_ROBIN_ORACLE_Catchup	神谕	You think? He's not been the same since... He won't even talk about Talia, or Joker.	是吗？他变了，自从……他连塔利亚都不肯谈，小丑也是。
+PDLC_A1_CH1_ROBIN_ORACLE_Catchup_07	PDLC/PDLC_A1_CH1_ROBIN_ORACLE_Catchup	罗宾	We'll help him once we find him. It's all we can do.	等找到他，我们会帮他的。我们能做的也只有这个。
+PDLC_A1_CH1_HQ_intro_one_shot_01	PDLC/PDLC_A1_CH1_HQ_intro_one_shot	哈莉·奎茵	Shut up you idiots, I'm trying to think here!	都闭嘴，蠢货们，我在想事情呢！
+PDLC_A1_CH1_HQ_intro_one_shot_02	PDLC/PDLC_A1_CH1_HQ_intro_one_shot	GCPD警官3	Does it hurt?	动脑子疼不疼啊？
+PDLC_A1_CH1_HQ_intro_one_shot_03	PDLC/PDLC_A1_CH1_HQ_intro_one_shot	哈莉·奎茵	Shut your stupid mouth. You're just lucky I need you later.	闭上你的臭嘴。算你走运，我待会儿还用得着你。
+PDLC_A1_CH1_HQ_TAUNT_COPS_02	PDLC/PDLC_A1_CH1_HQ_TAUNT_COPS	GCPD警官3	Please. The GCPD will storm this place. You'll all get killed.	求求你。GCPD会冲进来的。你们全都会没命。
+PDLC_A1_CH1_HQ_TAUNT_COPS_03	PDLC/PDLC_A1_CH1_HQ_TAUNT_COPS	哈莉·奎茵	Really? I - don't - think - so.	是吗？我——看——未必。
+PDLC_A1_CH1_HQ_TAUNT_COPS_05	PDLC/PDLC_A1_CH1_HQ_TAUNT_COPS	GCPD警官3	You're crazy!	你疯了！
+PDLC_A1_CH1_HQ_TAUNT_COPS_06	PDLC/PDLC_A1_CH1_HQ_TAUNT_COPS	哈莉·奎茵	No. I'm in mourning. You may want to remember that.	没有。我在服丧。你最好记住这一点。
+PDLC_A1_CH1_RADIO_WAYNE_01	PDLC/PDLC_A1_CH1_RADIO_WAYNE	维琪·维尔	Good evening, Gotham. This is Vicki Vale reporting live at the Arkham City site.	晚上好，哥谭。我是维琪·维尔，正在阿卡姆之城旧址为您现场报道。
+PDLC_A1_CH1_RADIO_WAYNE_02	PDLC/PDLC_A1_CH1_RADIO_WAYNE	维琪·维尔	The siege between Harley Quinn and the GCPD is now in its second day. Minutes ago, I asked Commissioner Gordon to comment on reports that Batman himself is missing.	哈莉·奎茵与GCPD之间的对峙已进入第二天。几分钟前，有报道称蝙蝠侠本人失踪，我请戈登局长对此发表评论。
+PDLC_A1_CH1_RADIO_WAYNE_03	PDLC/PDLC_A1_CH1_RADIO_WAYNE	詹姆斯·戈登	The situation here is on-going. As you can see, the GCPD is doing its best to keep the area contained.	这里的情况仍在发展。你们也看到了，GCPD正在全力控制这片区域。
+PDLC_A1_CH1_RADIO_WAYNE_04	PDLC/PDLC_A1_CH1_RADIO_WAYNE	维琪·维尔	Commissioner, can you comment on reports that Batman is in Arkham City?	局长，有报道说蝙蝠侠就在阿卡姆之城，您能评论一下吗？
+PDLC_A1_CH1_RADIO_WAYNE_05	PDLC/PDLC_A1_CH1_RADIO_WAYNE	詹姆斯·戈登	Last time I checked, Miss Vale, Batman did not come under my jurisdiction.	据我所知，维尔小姐，蝙蝠侠不归我管。
+PDLC_A1_CH1_RADIO_WAYNE_06	PDLC/PDLC_A1_CH1_RADIO_WAYNE	维琪·维尔	Really? Are you telling Gotham that you do not unofficially sanction his activities? And what about Joker's body? Can you tell Gotham where it is?	真的吗？您是在告诉哥谭，您没有私下默许他的行动？那小丑的尸体呢？您能告诉哥谭，它在哪儿吗？
+PDLC_A1_CH1_RADIO_WAYNE_07	PDLC/PDLC_A1_CH1_RADIO_WAYNE	詹姆斯·戈登	We're done here. Get these reporters moved out of my damn sight.	就到这儿吧。把这些记者给我弄走，别让我看见。
+PDLC_A1_CH1_RADIO_WAYNE_08	PDLC/PDLC_A1_CH1_RADIO_WAYNE	维琪·维尔	Rumors persist that this is some kind of retaliation over the death of the Joker two weeks ago. Arkham City is once again in a state of lock-down.	一直有传言说，这是对两周前小丑之死的某种报复。阿卡姆之城再度进入封锁状态。
+PDLC_A1_CH1_RADIO_WAYNE_09	PDLC/PDLC_A1_CH1_RADIO_WAYNE	维琪·维尔	If Batman is indeed in there, I hope he's safe. From my experience, Arkham City is not a place you want to find yourself trapped in. This is Vicki Vale. More, as it happens.	如果蝙蝠侠真的在里面，我希望他平安无事。以我的经验，谁都不会想被困在阿卡姆之城。我是维琪·维尔。有新进展，我们随时播报。
+PDLC_A1_CH1_POST_INTRO_THUGS_01	PDLC/PDLC_A1_CH1_POST_INTRO_THUGS	囚犯1	Who the hell is this loser?	这个废物是谁啊？
+PDLC_A1_CH1_POST_INTRO_THUGS_02	PDLC/PDLC_A1_CH1_POST_INTRO_THUGS	囚犯2	It's Robin. Kill him!	是罗宾。宰了他！
+PDLC_C1_CH1_Thugs_intro_chat_01	PDLC/PDLC_C1_CH1_Thugs_intro_chat	囚犯5	You heard from Harley?	你有哈莉的消息吗？
+PDLC_C1_CH1_Thugs_intro_chat_02	PDLC/PDLC_C1_CH1_Thugs_intro_chat	囚犯8	Nah. She's probably still crying.	没有。她大概还在哭呢。
+PDLC_C1_CH1_Thugs_intro_chat_03	PDLC/PDLC_C1_CH1_Thugs_intro_chat	囚犯5	She better get over the boss soon. She's turning into a liability.	她最好赶紧把老大放下。她快成累赘了。
+PDLC_C1_CH1_Thugs_intro_chat_04	PDLC/PDLC_C1_CH1_Thugs_intro_chat	囚犯8	And what? You thinking of takin' over?	然后呢？你想接手？
+PDLC_C1_CH1_Thugs_intro_chat_05	PDLC/PDLC_C1_CH1_Thugs_intro_chat	囚犯5	Maybe?	也许吧？
+PDLC_C1_CH1_Thugs_intro_chat_06	PDLC/PDLC_C1_CH1_Thugs_intro_chat	囚犯8	That I'd like to see.	那我倒想看看。
+PDLC_C1_CH1_Thugs_intro_chat_07	PDLC/PDLC_C1_CH1_Thugs_intro_chat	囚犯5	You think I can't do it?	你觉得我不行？
+PDLC_C1_CH1_Thugs_intro_chat_08	PDLC/PDLC_C1_CH1_Thugs_intro_chat	囚犯8	What's your gimmick? Freeze is a crazy scientist who's got that freezer gun, Two-Face has got that burnt thing going on... What's yours?	你有什么招牌？急冻人是个有急冻枪的疯狂科学家，双面人有他那半张烧焦的脸……你有什么？
+PDLC_C1_CH1_Thugs_intro_chat_09	PDLC/PDLC_C1_CH1_Thugs_intro_chat	囚犯5	I'll figure something out.	我会想出来的。
+PDLC_C1_CH1_Thugs_intro_chat_10	PDLC/PDLC_C1_CH1_Thugs_intro_chat	囚犯8	Yeah right. Best you've got is you killed all that family on Thanksgiving day 'cause your mommy burnt the turkey and you promised to get her a new one.	得了吧。你最拿得出手的，就是感恩节那天杀了人家全家，就因为你妈妈把火鸡烤焦了，你答应给她弄只新的。
+PDLC_C1_CH1_Thugs_intro_chat_11	PDLC/PDLC_C1_CH1_Thugs_intro_chat	囚犯1	The Turkey Man? I like it.	火鸡佬？我喜欢。
+PDLC_C1_CH1_Thugs_intro_chat_12	PDLC/PDLC_C1_CH1_Thugs_intro_chat	囚犯5	You gonna shut your mouth or do you want me to do it for you?	你自己闭嘴，还是要我帮你闭？
+PDLC_C1_CH1_Thugs_intro_chat_13	PDLC/PDLC_C1_CH1_Thugs_intro_chat	囚犯8	What's up, turkey man?	怎么了，火鸡佬？
+PDLC_C1_CH1_Thugs_intro_chat_14	PDLC/PDLC_C1_CH1_Thugs_intro_chat	囚犯1	Gobble gobble.	咕噜咕噜。
+PDLC_C1_CH1_Thugs_intro_chat_15	PDLC/PDLC_C1_CH1_Thugs_intro_chat	囚犯5	Just shut up. I mean it.	闭嘴。我说真的。
+PDLC_C1_CH1_Thugs_intro_chat_16	PDLC/PDLC_C1_CH1_Thugs_intro_chat	囚犯8	Chill out. We're just messin' with ya.	别急嘛。我们逗你玩呢。
+PDLC_C1_CH1_Thugs_behind_explosivewall_intro_chat_01	PDLC/PDLC_C1_CH1_Thugs_behind_explosivewall_intro_chat	囚犯5	I don't like it.	我不喜欢这样。
+PDLC_C1_CH1_Thugs_behind_explosivewall_intro_chat_02	PDLC/PDLC_C1_CH1_Thugs_behind_explosivewall_intro_chat	囚犯1	I know, but what choice do we have. Harley's gone crazy since J died.	我知道，可咱们有什么办法。小丑死了以后，哈莉就疯了。
+PDLC_C1_CH1_Thugs_behind_explosivewall_intro_chat_03	PDLC/PDLC_C1_CH1_Thugs_behind_explosivewall_intro_chat	囚犯2	She was crazy before.	她以前就疯。
+PDLC_C1_CH1_Thugs_behind_explosivewall_intro_chat_04	PDLC/PDLC_C1_CH1_Thugs_behind_explosivewall_intro_chat	囚犯5	Yeah, well. Now she's crazier. She just wants revenge. You heard her.	是啊。她现在更疯了。她只想报仇。你也听见她说的了。
+PDLC_C1_CH1_Thugs_behind_explosivewall_intro_chat_05	PDLC/PDLC_C1_CH1_Thugs_behind_explosivewall_intro_chat	囚犯1	At least she's got the Bat. Once he's dead, maybe she'll calm down?	至少她抓到那只蝙蝠了。等他死了，没准她能消停点？
+PDLC_C1_CH1_Thugs_behind_explosivewall_intro_chat_06	PDLC/PDLC_C1_CH1_Thugs_behind_explosivewall_intro_chat	囚犯2	I doubt it. She's lost it. How do we know she won't just kill all of us in some crazy revenge driven plan. It wouldn't be the first time someone tried something like that.	我看未必。她已经疯了。谁知道她会不会为了什么疯狂的复仇计划，把咱们全杀了。干这种事的又不是没有过。
+PDLC_C1_CH1_Thugs_behind_explosivewall_intro_chat_07	PDLC/PDLC_C1_CH1_Thugs_behind_explosivewall_intro_chat	囚犯5	That is a good point. We should get a plan together. Work out how to get the hell outta this place if things turn bad.	说得有道理。咱们该凑个计划。想好万一情况变糟，怎么离开这儿。
+PDLC_C1_CH1_Thugs_behind_explosivewall_intro_chat_08	PDLC/PDLC_C1_CH1_Thugs_behind_explosivewall_intro_chat	囚犯1	Turn bad? Joker's dead, Harley's crazy and we're still stuck in this hell hole. How much worse can things get?	变糟？小丑死了，哈莉疯了，咱们还困在这个鬼地方。还能糟到哪儿去？
+PDLC_C1_CH1_Thugs_behind_explosivewall_intro_chat_09	PDLC/PDLC_C1_CH1_Thugs_behind_explosivewall_intro_chat	囚犯2	Things always get worse.	总会更糟的。
+PDLC_B1_CH1_THUGS_Talk_about_Belt_01	PDLC/PDLC_B1_CH1_THUGS_Talk_about_Belt	囚犯8	Go on! Pick it up!	去啊！捡起来！
+PDLC_B1_CH1_THUGS_Talk_about_Belt_02	PDLC/PDLC_B1_CH1_THUGS_Talk_about_Belt	囚犯2	No way, man. That thing's dangerous. You saw what it did!	不行，伙计。那东西危险。你也看见它干了什么！
+PDLC_B1_CH1_THUGS_Talk_about_Belt_03	PDLC/PDLC_B1_CH1_THUGS_Talk_about_Belt	囚犯8	It's just a belt.	不就是条腰带嘛。
+PDLC_B1_CH1_THUGS_Talk_about_Belt_04	PDLC/PDLC_B1_CH1_THUGS_Talk_about_Belt	囚犯2	No, it's Batman's belt.	不对，那是蝙蝠侠的腰带。
+PDLC_B1_CH1_THUGS_Talk_about_Belt_05	PDLC/PDLC_B1_CH1_THUGS_Talk_about_Belt	囚犯8	So what? It's still just a belt. What? You afraid of a little electric shock?	那又怎么样？还不就是条腰带。怎么？电一下你就怕了？
+PDLC_B1_CH1_THUGS_Talk_about_Belt_06	PDLC/PDLC_B1_CH1_THUGS_Talk_about_Belt	囚犯3	Don't do it. He's screwin' with ya!	别碰。他耍你呢！
+PDLC_B1_CH1_THUGS_Talk_about_Belt_07	PDLC/PDLC_B1_CH1_THUGS_Talk_about_Belt	囚犯8	No I'm not!	我没有！
+PDLC_B1_CH1_THUGS_Talk_about_Belt_08	PDLC/PDLC_B1_CH1_THUGS_Talk_about_Belt	囚犯2	I knew it!	我就知道！
+PDLC_B1_CH1_THUGS_Talk_about_Belt_09	PDLC/PDLC_B1_CH1_THUGS_Talk_about_Belt	囚犯3	Last guy who tried to pick up that belt got 50,000 volts running through him.	上一个想捡那条腰带的，身上通了五万伏的电。
+PDLC_B1_CH1_THUGS_Talk_about_Belt_10	PDLC/PDLC_B1_CH1_THUGS_Talk_about_Belt	囚犯2	Screw you! You pick it up!	去你的！你去捡！
+PDLC_B1_CH1_THUGS_Talk_about_Belt_11	PDLC/PDLC_B1_CH1_THUGS_Talk_about_Belt	囚犯8	No way. That thing's dangerous.	才不。那东西危险。
+PDLC_B2_CH1_Intro_conv_thug_and_HQ_01	PDLC/PDLC_B2_CH1_Intro_conv_thug_and_HQ	哈莉·奎茵	Anything?	有动静吗？
+PDLC_B2_CH1_Intro_conv_thug_and_HQ_02	PDLC/PDLC_B2_CH1_Intro_conv_thug_and_HQ	囚犯5	Nothing yet. Don't sweat it. If anyone comes this way, I'll make them regret it.	还没有。别担心。谁要是从这边来，我就让他后悔。
+PDLC_B2_CH1_Intro_conv_thug_and_HQ_03	PDLC/PDLC_B2_CH1_Intro_conv_thug_and_HQ	哈莉·奎茵	You'd better. I've lost contact with the rest of the guys and I don't like it.	最好是这样。我跟其他人断了联系，我不喜欢这样。
+PDLC_B2_CH1_Intro_conv_thug_and_HQ_04	PDLC/PDLC_B2_CH1_Intro_conv_thug_and_HQ	囚犯5	It's not a problem. When I kill this sucker, it'll be cool. Then, I can maybe come see you?	没问题的。等我宰了这个倒霉蛋，就万事大吉了。然后，我能不能去看看你？
+PDLC_B2_CH1_Intro_conv_thug_and_HQ_05	PDLC/PDLC_B2_CH1_Intro_conv_thug_and_HQ	哈莉·奎茵	What?	什么？
+PDLC_B2_CH1_Intro_conv_thug_and_HQ_06	PDLC/PDLC_B2_CH1_Intro_conv_thug_and_HQ	囚犯5	Nothing.	没什么。
+PDLC_B2_CH1_Intro_conv_thug_and_HQ_07	PDLC/PDLC_B2_CH1_Intro_conv_thug_and_HQ	哈莉·奎茵	Did you just make a move on me?	你刚才是在跟我调情吗？
+PDLC_B2_CH1_Intro_conv_thug_and_HQ_08	PDLC/PDLC_B2_CH1_Intro_conv_thug_and_HQ	囚犯5	Errr, no. I... I mean, I'm just being friendly. Trying to help.	呃，不是。我……我是说，我只是友好一下。想帮帮忙。
+PDLC_B2_CH1_Intro_conv_thug_and_HQ_09	PDLC/PDLC_B2_CH1_Intro_conv_thug_and_HQ	哈莉·奎茵	I'm a widow. Do you think you can measure up to my Joker. He... He was the best a girl could get... I miss him so much, and you... you think it's OK to move in on his turf?	我可是个寡妇。你觉得你比得上我的小丑？他……他是女孩子能找到的最好的……我好想他，而你……你居然觉得可以来占他的地盘？
+PDLC_B2_CH1_Intro_conv_thug_and_HQ_10	PDLC/PDLC_B2_CH1_Intro_conv_thug_and_HQ	囚犯5	No, please... you don't understand.	不是，求求你……你误会了。
+PDLC_B2_CH1_Intro_conv_thug_and_HQ_11	PDLC/PDLC_B2_CH1_Intro_conv_thug_and_HQ	哈莉·奎茵	Oh, I understand.	哦，我明白得很。
+PDLC_B2_CH1_Intro_conv_thug_and_HQ_12	PDLC/PDLC_B2_CH1_Intro_conv_thug_and_HQ	囚犯5	No, really.	不是，真的。
+PDLC_B2_CH1_Intro_conv_thug_and_HQ_13	PDLC/PDLC_B2_CH1_Intro_conv_thug_and_HQ	哈莉·奎茵	Just do what I want and I may forgive you. Fail me and you'll regret it. Oh, Mister J. How did you deal with these idiots?	照我说的做，没准我会原谅你。要是让我失望，你会后悔的。哦，J先生。你以前是怎么对付这帮蠢货的呀？
+PDLC_B2_CH1_Doorweld_01	PDLC/PDLC_B2_CH1_Doorweld	囚犯1	C'mon! Hurry the hell up!	快点！他妈的快点！
+PDLC_B2_CH1_Doorweld_02	PDLC/PDLC_B2_CH1_Doorweld	囚犯2	Just making sure it's done right.	就是要保证焊好了。
+PDLC_B2_CH1_Doorweld_03	PDLC/PDLC_B2_CH1_Doorweld	囚犯1	Harley's overreacting. Batman came through here earlier and now he's ours.	哈莉反应过头了。蝙蝠侠早先从这儿过去，现在已经落到咱们手里了。
+PDLC_B2_CH1_Doorweld_04	PDLC/PDLC_B2_CH1_Doorweld	囚犯2	Yeah, but what if some other hero comes to save him?	是啊，可万一又来个什么英雄救他呢？
+PDLC_B2_CH1_Doorweld_05	PDLC/PDLC_B2_CH1_Doorweld	囚犯1	What? Like that kid he works with? I'm not scared of no kid.	什么？像跟他一块儿干的那个小子？我才不怕什么小子。
+PDLC_B2_CH1_Doorweld_06	PDLC/PDLC_B2_CH1_Doorweld	囚犯2	What about the Cat? She sometimes works with him.	那只猫呢？她有时候也跟他一块儿干。
+PDLC_B2_CH1_Doorweld_07	PDLC/PDLC_B2_CH1_Doorweld	囚犯1	I'm not scared of her either.	我也不怕她。
+PDLC_B2_CH1_Doorweld_08	PDLC/PDLC_B2_CH1_Doorweld	囚犯2	Well, I am. Which is why I'm gonna do this right.	可我怕。所以我要把这活干好。
+PDLC_B2_CH1_Sniper_down_HQ_radio_01	PDLC/PDLC_B2_CH1_Sniper_down_HQ_radio	哈莉·奎茵	Hello? Are you there? What's happening?	喂？你在吗？出什么事了？
+PDLC_B2_CH1_Sniper_down_HQ_radio_02	PDLC/PDLC_B2_CH1_Sniper_down_HQ_radio	哈莉·奎茵	Oh, for the love of... What's wrong with you people? Hello! Whoever you are! I know you're there. You hear me? I know you're there and it's too late.	哦，我的老天……你们这些人都怎么回事？喂！不管你是谁！我知道你在那儿。你听见没有？我知道你在那儿，而且已经太晚了。
+CINEMATIC_INTRO_09	PDLC/CINEMATIC_INTRO	小丑	...You left me to die. You left me to die. You left--	……你丢下我等死。你丢下我等死。你丢下——
+PDLC_OUTSIDE_CH2_BM_GORDON_PREINTRO_PDLC_OUTSIDE_CH2_BM_GORDON_Intro_01	PDLC/PDLC_OUTSIDE_CH2_BM_GORDON_PREINTRO	詹姆斯·戈登	Just keep the damn site covered. I don't want that madwoman getting out of there, understand?	把这破地方给我守住就行。我不想让那个疯女人跑出去，懂吗？
+PDLC_OUTSIDE_CH2_BM_GORDON_PREINTRO_PDLC_OUTSIDE_CH2_BM_GORDON_Intro_02	PDLC/PDLC_OUTSIDE_CH2_BM_GORDON_PREINTRO	蝙蝠侠	Harley Quinn?	哈莉·奎茵？
+PDLC_OUTSIDE_CH2_BM_GORDON_Intro_03	PDLC/PDLC_OUTSIDE_CH2_BM_GORDON_Intro	詹姆斯·戈登	How did you guess? Her goons ambushed my guys and dragged 'em towards the Steel Mill. We can't get close.	你怎么猜到的？她的打手伏击了我的人，把他们拖去了钢铁厂。我们靠近不了。
+PDLC_OUTSIDE_CH2_BM_GORDON_Intro_04	PDLC/PDLC_OUTSIDE_CH2_BM_GORDON_Intro	蝙蝠侠	I'll handle it.	交给我。
+PDLC_OUTSIDE_CH2_BM_GORDON_Intro_05	PDLC/PDLC_OUTSIDE_CH2_BM_GORDON_Intro	詹姆斯·戈登	You sure? You know she blames you, right? It could be a trap.	你确定？你知道她怪你吧？这可能是陷阱。
+PDLC_OUTSIDE_CH2_BM_GORDON_Intro_06	PDLC/PDLC_OUTSIDE_CH2_BM_GORDON_Intro	蝙蝠侠	Fall back and stop anyone else getting hurt. I'll handle the rest.	往后撤，别让其他人再受伤。剩下的交给我。
+PDLC_OUTSIDE_CH2_BM_Setup_crimescene_01	PDLC/PDLC_OUTSIDE_CH2_BM_Setup_crimescene	蝙蝠侠	That radio belonged to a cop.	那台无线电是一名警察的。
+PDLC_OUTSIDE_CH2_BM_Setup_crimescene_02	PDLC/PDLC_OUTSIDE_CH2_BM_Setup_crimescene	蝙蝠侠	There may be evidence around here of where he was taken. I should set up a crime scene.	这附近也许有证据，能查出他被带去了哪里。我该在这里做现场勘查。
+PDLC_OUTSIDE_CH2_BM_Setup_crimescene_03	PDLC/PDLC_OUTSIDE_CH2_BM_Setup_crimescene	蝙蝠侠	This blood belonged to the cop.	这是那名警察的血。
+PDLC_OUTSIDE_CH2_BM_Setup_crimescene_04	PDLC/PDLC_OUTSIDE_CH2_BM_Setup_crimescene	蝙蝠侠	I should follow it and see where they took him.	我该跟着血迹，看他们把他带去了哪儿。
+PDLC_OUTSIDE_CH2_RADIO_GORDON_CATCHUP_01	PDLC/PDLC_OUTSIDE_CH2_RADIO_GORDON_CATCHUP	詹姆斯·戈登	All units, this is Gordon. As of now, the Arkham City site is locked down. We still have missing officers on site, and we are doing our best to find them.	所有单位注意，我是戈登。即刻起，阿卡姆之城旧址全面封锁。我们仍有警员在现场失踪，我们正在尽全力寻找他们。
+PDLC_OUTSIDE_CH2_RADIO_GORDON_CATCHUP_02	PDLC/PDLC_OUTSIDE_CH2_RADIO_GORDON_CATCHUP	詹姆斯·戈登	All GCPD officers must retreat immediately. That's now people. No heroics, understand? I've lost too many people to that place.	所有GCPD警员必须立即撤退。我说的是现在，各位。别逞英雄，懂吗？我在那地方已经失去太多人了。
+PDLC_OUTSIDE_CH2_RADIO_GORDON_CATCHUP_03	PDLC/PDLC_OUTSIDE_CH2_RADIO_GORDON_CATCHUP	詹姆斯·戈登	SWAT teams are now in perimeter positions and exits out to sea are being contained. I am not losing anyone else to that woman.	特警队已在外围就位，通往海上的出口也正在封锁。我不会再让任何人折在那个女人手里。
+PDLC_OUTSIDE_CH2_RADIO_GORDON_CATCHUP_04	PDLC/PDLC_OUTSIDE_CH2_RADIO_GORDON_CATCHUP	维琪·维尔	Excuse me, Comissioner?	打扰一下，局长？
+PDLC_OUTSIDE_CH2_RADIO_GORDON_CATCHUP_05	PDLC/PDLC_OUTSIDE_CH2_RADIO_GORDON_CATCHUP	詹姆斯·戈登	Not a good time, Miss Vale. You! Get this... reporter moved. Now.	现在不是时候，维尔小姐。你！把这个……记者请走。马上。
+PDLC_OUTSIDE_CH2_RADIO_GORDON_CATCHUP_06	PDLC/PDLC_OUTSIDE_CH2_RADIO_GORDON_CATCHUP	维琪·维尔	Is Batman in Arkham City? Hey! Keep your hands to yourself buddy! What's the secret Commissioner?! What are you trying to hide?	蝙蝠侠在阿卡姆之城吗？嘿！别碰我，伙计！到底有什么秘密，局长？！你想隐瞒什么？
+PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_01	PDLC/PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat	囚犯1	Where did the cops go?	那些警察哪儿去了？
+PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_02	PDLC/PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat	囚犯8	Harley had 'em moved.	哈莉叫人把他们转走了。
+PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_03	PDLC/PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat	囚犯1	Where?	转哪儿去了？
+PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_04	PDLC/PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat	囚犯8	You know where.	你知道是哪儿。
+PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_05	PDLC/PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat	囚犯1	Oh, to the secret...	哦，转到秘密……
+PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_06	PDLC/PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat	囚犯3	Shut up, you idiot.	闭嘴，你这白痴。
+PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_07	PDLC/PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat	囚犯1	What?	什么？
+PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_08	PDLC/PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat	囚犯8	No one's supposed to know about it, are they? Think about it. What if someone's listening in on one of them microphone things, or worse, Batman's listening. You wanna be the one to tell Harley you screwed up?	那地方不该让人知道的，对吧？你想想。万一有人在用那种麦克风什么的偷听呢，更糟的是，万一是蝙蝠侠在听呢。你想去告诉哈莉，你搞砸了吗？
+PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_09	PDLC/PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat	囚犯1	You think Batman's here?	你觉得蝙蝠侠来了？
+PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_10	PDLC/PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat	囚犯8	Could be. Who knows?	有可能。谁知道？
+PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_11	PDLC/PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat	囚犯3	I dunno. I heard he's gone dark, you know, since J died.	我说不好。我听说他没了踪影，你懂的，自从小丑死了以后。
+PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_12	PDLC/PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat	囚犯1	Since he killed him, you mean.	你是说，自从他杀了小丑以后。
+PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_13	PDLC/PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat	囚犯8	You don't know that. Batman don't kill, right?	你又没法确定。蝙蝠侠不杀人的，对吧？
+PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_14	PDLC/PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat	囚犯3	I was there. Batman came walking out of that movie theater carrying the boss.	我当时在场。蝙蝠侠抱着老大，从那家电影院走了出来。
+PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_15	PDLC/PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat	囚犯1	Looked pretty guilty to me.	我看他就是一副有愧的样子。
+PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_16	PDLC/PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat	囚犯3	Harley just broke down. Ain't been the same since.	哈莉当场就崩溃了。从那以后就变了个人。
+PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_17	PDLC/PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat	囚犯8	I still don't think Batman killed him.	我还是觉得蝙蝠侠没杀他。
+PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat_18	PDLC/PDLC_OUTSIDE_CH2_Thugs_outside_steelmill_chat	囚犯3	It don't matter what you think. Harley's got those cops and she's all kinds of crazy right now. I'm just happy she's got someone else to take it out on. Know what I mean?	你怎么觉得不重要。那些警察在哈莉手里，她现在疯得没边了。我只是庆幸，她能拿别人撒气。你懂我意思吧？
+PDLC_OUTSIDE_CH2_THUGS_guard_switch_01	PDLC/PDLC_OUTSIDE_CH2_THUGS_guard_switch	囚犯8	What are we doing in here anyway? Guarding this stupid switch. Man, I thought this place was a secret. Who's gonna come in here anyway?	咱们到底待在这儿干什么啊？守着这个破开关。天哪，我还以为这地方是秘密呢。谁会进来啊？
+PDLC_OUTSIDE_CH2_THUGS_guard_switch_02	PDLC/PDLC_OUTSIDE_CH2_THUGS_guard_switch	囚犯1	Batman?	蝙蝠侠？
+PDLC_OUTSIDE_CH2_THUGS_guard_switch_03	PDLC/PDLC_OUTSIDE_CH2_THUGS_guard_switch	囚犯8	Yeah, right. Ain't this thing supposed to be impossible to crack? And anyway, I heard that since Joker died, he's hardly been seen. Figure he's feeling all guilty.	得了吧。这玩意儿不是说不可能破解吗？再说，我听说小丑死了以后，就没怎么见过他了。我看他是心里有愧。
+PDLC_OUTSIDE_CH2_THUGS_guard_switch_04	PDLC/PDLC_OUTSIDE_CH2_THUGS_guard_switch	囚犯1	Do you think he killed Joker?	你觉得是他杀了小丑吗？
+PDLC_OUTSIDE_CH2_THUGS_guard_switch_05	PDLC/PDLC_OUTSIDE_CH2_THUGS_guard_switch	囚犯8	Nah. Not his style.	不会。不是他的风格。
+PDLC_OUTSIDE_CH2_THUGS_guard_switch_06	PDLC/PDLC_OUTSIDE_CH2_THUGS_guard_switch	囚犯1	Things change. It's not like they were friends.	那可说不准。他们又不是朋友。
+PDLC_OUTSIDE_CH2_THUGS_guard_switch_07	PDLC/PDLC_OUTSIDE_CH2_THUGS_guard_switch	囚犯8	True. Still, don't answer why we're stuck in here guarding a stupid switch for Quinn.	也对。不过还是没说清楚，咱们干吗要困在这儿，替奎茵守着个破开关。
+PDLC_OUTSIDE_CH2_THUGS_guard_switch_08	PDLC/PDLC_OUTSIDE_CH2_THUGS_guard_switch	囚犯1	I like to think we're doing it so she doesn't put a bullet in our heads. Or worse.	我觉得，咱们是为了不让她往咱们脑袋上开一枪。或者更糟。
+PDLC_OUTSIDE_CH2_THUGS_guard_switch_09	PDLC/PDLC_OUTSIDE_CH2_THUGS_guard_switch	囚犯8	That's a good reason.	这个理由不错。
+INTERROGATION_Harley_Security_01	PDLC/INTERROGATION_Harley_Security	蝙蝠侠	Tell me how to get through that door and don't waste time lying. I'll know.	告诉我怎么过那扇门，别浪费时间撒谎。我会知道的。
+INTERROGATION_Harley_Security_02	PDLC/INTERROGATION_Harley_Security	囚犯8	Oh, God. Harley gave code cards to the people she trusts most. You need 3 codes to get in. Please. I'll tell you where they are. Just don't hurt me!	天哪。哈莉把密码卡给了她最信任的几个人。要3组密码才能进去。求求你。我告诉你他们在哪儿。只要别伤害我！
+INTERROGATION_Harley_Security_03	PDLC/INTERROGATION_Harley_Security	蝙蝠侠	I'll do my best.	我尽量。
+INTERROGATION_Harley03_01	PDLC/INTERROGATION_Harley03	蝙蝠侠	Give - me - the - code.	把——密码——给——我。
+INTERROGATION_Harley03_02	PDLC/INTERROGATION_Harley03	囚犯8	Yeah, no problem. See. I'm doing what you wanted.	好，没问题。你看。我照你说的做了。
+INTERROGATION_Harley03_03	PDLC/INTERROGATION_Harley03	蝙蝠侠	There was never any doubt in my mind..	我从来没怀疑过。
+INTERROGATION_Harley01_01	PDLC/INTERROGATION_Harley01	蝙蝠侠	The code! Now.	密码！快说。
+INTERROGATION_Harley01_02	PDLC/INTERROGATION_Harley01	囚犯1	Please. Don't hurt me! Here it is.	求求你。别伤害我！给你。
+INTERROGATION_Harley01_03	PDLC/INTERROGATION_Harley01	蝙蝠侠	Night night.	晚安喽。
+INTERROGATION_Harley02_01	PDLC/INTERROGATION_Harley02	蝙蝠侠	The code. Give me it or get ready to hurt.	密码。给我，不然就准备吃苦头。
+INTERROGATION_Harley02_02	PDLC/INTERROGATION_Harley02	囚犯2	Here it is. Please, I don't want any trouble.	给你。求求你，我不想惹麻烦。
+INTERROGATION_Harley02_03	PDLC/INTERROGATION_Harley02	蝙蝠侠	Too late.	太晚了。
+PDLC_STEEL_B1_CH2_RADIO_VICKI_VALE_01	PDLC/PDLC_STEEL_B1_CH2_RADIO_VICKI_VALE	维琪·维尔	This is Vicki Vale live outside the now condemned Arkham City site which, just weeks after those fateful events that rocked all of Gotham, is in chaos once again.	我是维琪·维尔，在现已废弃的阿卡姆之城旧址外为您现场报道。在那场震动整个哥谭的重大事件发生仅仅几周之后，这里再度陷入混乱。
+PDLC_STEEL_B1_CH2_RADIO_VICKI_VALE_02	PDLC/PDLC_STEEL_B1_CH2_RADIO_VICKI_VALE	维琪·维尔	Minutes ago, I saw Batman himself talking to Commissioner Gordon of the GCPD. What were they discussing?	几分钟前，我看见蝙蝠侠本人正在跟GCPD的戈登局长交谈。他们在谈什么？
+PDLC_STEEL_B1_CH2_RADIO_VICKI_VALE_03	PDLC/PDLC_STEEL_B1_CH2_RADIO_VICKI_VALE	维琪·维尔	We're hearing reports that a number of police officers are missing and looking at the outside of the Arkham buildings, it seems pretty obvious that Harley Quinn is involved somehow.	据我们得到的消息，有多名警员失踪，而从阿卡姆这些建筑的外观来看，显然，哈莉·奎茵多少牵涉其中。
+PDLC_STEEL_B1_CH2_RADIO_VICKI_VALE_04	PDLC/PDLC_STEEL_B1_CH2_RADIO_VICKI_VALE	维琪·维尔	"Quinn was moved from Arkham City, on the night that her boyfriend, the Joker, died. Psychiatric reports filed to the city indicated that she was, and I'm quoting the examining doctor directly here, ""losing it big time."""	奎茵在男友小丑死亡的当晚，被转移出了阿卡姆之城。提交给市里的精神评估报告显示，她，以下是主诊医生的原话，“疯得厉害”。
+PDLC_STEEL_B1_CH2_RADIO_VICKI_VALE_05	PDLC/PDLC_STEEL_B1_CH2_RADIO_VICKI_VALE	维琪·维尔	Quinn broke out from the temporary holding facility three days ago. It appears that her current location is right behind me. Back to the studio.	三天前，奎茵从临时关押设施越狱。看来她现在就在我身后。交还给演播室。
+PDLC_STEEL_B1_CH2_Thugs_taunt_hanging_cop_01	PDLC/PDLC_STEEL_B1_CH2_Thugs_taunt_hanging_cop	GCPD警官2	Please. You don't need to do this.	求求你们。你们没必要这样。
+PDLC_STEEL_B1_CH2_Thugs_taunt_hanging_cop_02	PDLC/PDLC_STEEL_B1_CH2_Thugs_taunt_hanging_cop	囚犯1	Sure, we don't need to do this, but that won't stop us. Do you realize how hard it is being a henchman? Listening to orders from a crazy person and following them without question?	没错，我们是没必要这样，不过那可拦不住我们。你知道当手下有多难吗？听一个疯子发号施令，还得二话不说照办？
+PDLC_STEEL_B1_CH2_Thugs_taunt_hanging_cop_03	PDLC/PDLC_STEEL_B1_CH2_Thugs_taunt_hanging_cop	囚犯2	Yeah. Do you think I like being shouted at by that crazy woman?	是啊。你以为我喜欢被那个疯女人吼来吼去？
+PDLC_STEEL_B1_CH2_Thugs_taunt_hanging_cop_04	PDLC/PDLC_STEEL_B1_CH2_Thugs_taunt_hanging_cop	囚犯1	Exactly. It's hard. Not hard like sitting on your ass, eating donuts. That must be real hard.	就是啊。真难。不像你们，坐在那儿吃甜甜圈。那才叫真难呢。
+PDLC_STEEL_B1_CH2_Thugs_taunt_hanging_cop_05	PDLC/PDLC_STEEL_B1_CH2_Thugs_taunt_hanging_cop	囚犯2	That's why we like to unwind with a game.	所以我们喜欢玩个游戏放松放松。
+PDLC_STEEL_B1_CH2_Thugs_taunt_hanging_cop_06	PDLC/PDLC_STEEL_B1_CH2_Thugs_taunt_hanging_cop	囚犯1	"It was gonna be ""pin the tail on the dead cop"", but then we had a better idea."	本来想玩“给死警察钉尾巴”，后来我们有了个更好的主意。
+PDLC_STEEL_B1_CH2_Thugs_taunt_hanging_cop_07	PDLC/PDLC_STEEL_B1_CH2_Thugs_taunt_hanging_cop	囚犯2	Pinata time!	打彩罐啦！
+PDLC_STEEL_B1_CH2_Thugs_taunt_hanging_cop_08	PDLC/PDLC_STEEL_B1_CH2_Thugs_taunt_hanging_cop	GCPD警官2	Oh, god, no! Help!	天哪，不要！救命！
+PDLC_STEEL_B1_CH2_Thugs_taunt_hanging_cop_09	PDLC/PDLC_STEEL_B1_CH2_Thugs_taunt_hanging_cop	囚犯1	I wanna see what you've got inside you, and if it ain't candy, I'm gonna be real disappointed.	我想看看你肚子里有什么，要不是糖果，我可会很失望的。
+PDLC_STEEL_B1_CH2_BM_rescue_cop_conv_01	PDLC/PDLC_STEEL_B1_CH2_BM_rescue_cop_conv	蝙蝠侠	You're safe.	你安全了。
+PDLC_STEEL_B1_CH2_BM_rescue_cop_conv_02	PDLC/PDLC_STEEL_B1_CH2_BM_rescue_cop_conv	GCPD警官2	Man, am I glad to see you.	天哪，我见到你可太高兴了。
+PDLC_STEEL_B1_CH2_BM_rescue_cop_conv_03	PDLC/PDLC_STEEL_B1_CH2_BM_rescue_cop_conv	蝙蝠侠	What happened? Where are the others?	出什么事了？其他人呢？
+PDLC_STEEL_B1_CH2_BM_rescue_cop_conv_04	PDLC/PDLC_STEEL_B1_CH2_BM_rescue_cop_conv	GCPD警官2	We were ambushed. They dragged us outside the steel mill and beat the crap out of us. These bastards dragged off the others and brought me here.	我们中了埋伏。他们把我们拖到钢铁厂外面，狠狠揍了一顿。这帮混蛋把其他人拖走了，把我带到了这儿。
+PDLC_STEEL_B1_CH2_BM_rescue_cop_conv_05	PDLC/PDLC_STEEL_B1_CH2_BM_rescue_cop_conv	蝙蝠侠	I'll find them. Wait here. Hide.	我会找到他们的。在这儿等着。躲起来。
+PDLC_B1_CH2_THUG_TAUNTS_COP_INTRO_01	PDLC/PDLC_B1_CH2_THUG_TAUNTS_COP_INTRO	囚犯2	Don't cry, pig. You're still alive, aren't you?	别哭，条子。你不是还活着吗？
+PDLC_B1_CH2_THUG_TAUNTS_COP_INTRO_02	PDLC/PDLC_B1_CH2_THUG_TAUNTS_COP_INTRO	囚犯2	Now, don't get me wrong. I can't guarantee that you'll stay that way. Look around. If I don't kill you, one of my friends up there will. Go on. Take a look. See those sniper rifles? Real nasty.	不过，你可别误会。你能不能一直活下去，我可不敢保证。看看周围。就算我不杀你，上面也有我哪个朋友会动手。来，看一眼。看见那些狙击步枪了吗？真够狠的。
+PDLC_B1_CH2_THUG_TAUNTS_COP_INTRO_03	PDLC/PDLC_B1_CH2_THUG_TAUNTS_COP_INTRO	囚犯2	I hear they can target little tiny bits of you and blow them off, one at a time.	我听说它们能瞄准你身上一小块一小块的地方，一次打掉一块。
+PDLC_B1_CH2_THUG_TAUNTS_COP_INTRO_04	PDLC/PDLC_B1_CH2_THUG_TAUNTS_COP_INTRO	囚犯2	Oh, c'mon. It can't be a surprise. I mean look, I'm one of the bad guys, right? You're one of the good guys. We just don't get along. It's the way it is. Nothing we can do about it.	哦，得了吧。这有什么好惊讶的。你看，我是坏人，对吧？你是好人。咱们就是合不来。就是这么回事。谁也没办法。
+PDLC_B1_CH2_THUG_TAUNTS_COP_INTRO_05	PDLC/PDLC_B1_CH2_THUG_TAUNTS_COP_INTRO	囚犯2	So, no matter what I do to you, you know that eventually, if you're still tied up and I'm still able to do it, I'll kill you. Hell, I may torture you first, cut off an ear, maybe both, but I will kill you.	所以，不管我怎么对付你，你都知道，到最后，只要你还绑着，我还有本事动手，我就会杀了你。嗨，我没准先折磨折磨你，割掉你一只耳朵，没准两只都割，不过我会杀了你的。
+PDLC_B1_CH2_THUG_TAUNTS_COP_INTRO_06	PDLC/PDLC_B1_CH2_THUG_TAUNTS_COP_INTRO	囚犯2	Oh, don't go passin' out on me. The fun's just starting.	哦，别给我昏过去啊。好玩的才刚开始。
+PDLC_B2_CH2_Thugs_intro_01	PDLC/PDLC_B2_CH2_Thugs_intro	囚犯8	Just chill out, man. We're safe. No one knows we're down here. It's a secret base, right?	放松点，伙计。咱们很安全。没人知道咱们在这下面。这可是秘密基地，对吧？
+PDLC_B2_CH2_Thugs_intro_02	PDLC/PDLC_B2_CH2_Thugs_intro	囚犯2	What about Batman? Or that kid he hangs out with.	那蝙蝠侠呢？还有跟他混的那个小子。
+PDLC_B2_CH2_Thugs_intro_03	PDLC/PDLC_B2_CH2_Thugs_intro	囚犯8	They're keeping a low profile since he killed J.	自从他杀了小丑，他们就一直躲着不露面。
+PDLC_B2_CH2_Thugs_intro_04	PDLC/PDLC_B2_CH2_Thugs_intro	囚犯5	C'mon. Batman didn't kill Joker. That crap he injected himself with at the asylum killed him. You saw what he looked like.	得了吧。蝙蝠侠没杀小丑。是小丑在疯人院给自己打的那玩意儿害死了他。他那副样子你也看见了。
+PDLC_B2_CH2_Thugs_intro_05	PDLC/PDLC_B2_CH2_Thugs_intro	囚犯8	Not how I heard it.	我听说的可不是这样。
+PDLC_B2_CH2_Thugs_intro_06	PDLC/PDLC_B2_CH2_Thugs_intro	囚犯5	Then you heard wrong.	那你听错了。
+PDLC_B2_CH2_Thugs_intro_07	PDLC/PDLC_B2_CH2_Thugs_intro	囚犯2	Well I heard it from Harley and she should know. She was there.	我是听哈莉说的，她总该知道吧。她当时在场。
+PDLC_B2_CH2_Thugs_intro_08	PDLC/PDLC_B2_CH2_Thugs_intro	囚犯5	No she wasn't. I was outside the theater with her. Batman just came out carrying J.	才怪，她不在。我跟她一块儿在剧院外面。蝙蝠侠抱着小丑就这么走了出来。
+PDLC_B2_CH2_Thugs_intro_09	PDLC/PDLC_B2_CH2_Thugs_intro	囚犯8	Really?	真的？
+PDLC_B2_CH2_Thugs_intro_10	PDLC/PDLC_B2_CH2_Thugs_intro	囚犯5	The thing I don't get is Clayface. How'd Joker pull that switcheroo on the Bat?	我想不明白的是泥面人。小丑是怎么跟那只蝙蝠玩出那手掉包计的？
+PDLC_B2_CH2_Thugs_intro_11	PDLC/PDLC_B2_CH2_Thugs_intro	囚犯8	I guess sometimes you don't see what's right under your nose.	大概有时候，东西就在鼻子底下，你也看不见。
+PDLC_B2_CH2_Thugs_intro_12	PDLC/PDLC_B2_CH2_Thugs_intro	囚犯5	I just had a thought. What if it was Clayface that Batman carried out?	我刚想到一件事。万一蝙蝠侠抱出来的是泥面人呢？
+PDLC_B2_CH2_Thugs_intro_13	PDLC/PDLC_B2_CH2_Thugs_intro	囚犯8	Now you're just embarrassing yourself. That's the stupidest thing I ever heard. Do you think this is TV or something?	你这就是在丢人现眼了。我这辈子没听过这么蠢的话。你当这是在演电视啊？
+PDLC_B2_CH2_Thugs_intro_14	PDLC/PDLC_B2_CH2_Thugs_intro	囚犯5	Oh, but two Jokers ain't. Think what you like, man. I think there's more going on here than we know. I can feel it.	哦，那两个小丑就不蠢？你爱怎么想就怎么想吧，伙计。我觉得这事没咱们知道的那么简单。我有感觉。
+SEQ_BM_SAVE_COP_HQ_01	PDLC/SEQ_BM_SAVE_COP_HQ	蝙蝠侠	You're safe.	你安全了。
+SEQ_BM_SAVE_COP_HQ_02	PDLC/SEQ_BM_SAVE_COP_HQ	哈莉·奎茵	I don't think so, Bat-brain.	我看未必，蝙蝠脑袋。
+SEQ_BM_SAVE_COP_HQ_03	PDLC/SEQ_BM_SAVE_COP_HQ	哈莉·奎茵	It's dead cop time.	该让警察死啦。
+SEQ_BM_SAVE_COP_HQ_04	PDLC/SEQ_BM_SAVE_COP_HQ	哈莉·奎茵	Does it hurt? Too bad!	疼吗？活该！
+SEQ_BM_SAVE_COP_HQ_04a	PDLC/SEQ_BM_SAVE_COP_HQ	哈莉·奎茵	C'mon, boys.	走吧，弟兄们。
+SEQ_BM_SAVE_COP_HQ_06	PDLC/SEQ_BM_SAVE_COP_HQ	囚犯2	What's it doing?	它在干什么？
+SEQ_BM_SAVE_COP_HQ_08	PDLC/SEQ_BM_SAVE_COP_HQ	哈莉·奎茵	Hurry up, idiots.	快点，蠢货们。
+SEQ_BM_SAVE_COP_HQ_09	PDLC/SEQ_BM_SAVE_COP_HQ	囚犯2	C'mon, don't piss off Harley.	快点，别惹哈莉发火。
+PDLC_A1_CH3_RADIO_UPDATE_GOTHAM_01	PDLC/PDLC_A1_CH3_RADIO_UPDATE_GOTHAM	维琪·维尔	Still no news here at Arkham City. There are sketchy reports that Robin was seen entering the site only a few hours ago. At this time we cannot confirm it is true, but if it is, what does this mean for Batman?	阿卡姆之城这边仍然没有消息。有不太确切的报道称，几小时前，有人看见罗宾进入了旧址。目前我们无法证实，但如果属实，这对蝙蝠侠意味着什么？
+PDLC_A1_CH3_RADIO_UPDATE_GOTHAM_02	PDLC/PDLC_A1_CH3_RADIO_UPDATE_GOTHAM	维琪·维尔	Does this confirm he is in trouble and in Arkham City? Or is Robin acting alone?	这是否证实他就在阿卡姆之城，而且有了麻烦？还是说，罗宾是在单独行动？
+PDLC_A1_CH3_RADIO_UPDATE_GOTHAM_03	PDLC/PDLC_A1_CH3_RADIO_UPDATE_GOTHAM	维琪·维尔	As you may recall, he was present at Gotham General, and a number of other city hospitals on that final, fatal day when the truth about Hugo Strange's plan played out on our TV screens and in the case of this reporter, in front of her eyes.	您也许还记得，在最后那个致命的日子，他曾出现在哥谭综合医院和市内其他多家医院，那一天，雨果·斯特兰奇计划的真相，在我们的电视屏幕上一一上演，而对本记者来说，就发生在她眼前。
+PDLC_A1_CH3_RADIO_UPDATE_GOTHAM_04	PDLC/PDLC_A1_CH3_RADIO_UPDATE_GOTHAM	维琪·维尔	As we now know, Joker's infected blood was delivered to the hospitals and administered to patients, infecting them too.	现在我们知道，小丑带有感染的血液被送到各家医院，输给了病人，使他们也受到感染。
+PDLC_A1_CH3_RADIO_UPDATE_GOTHAM_05	PDLC/PDLC_A1_CH3_RADIO_UPDATE_GOTHAM	维琪·维尔	As far as we know, Batman delivered a cure and it appears that all known victims of the Joker's plot are responding well.	据我们所知，蝙蝠侠送来了解药，看来，小丑阴谋的所有已知受害者都恢复得不错。
+PDLC_A1_CH3_RADIO_UPDATE_GOTHAM_06	PDLC/PDLC_A1_CH3_RADIO_UPDATE_GOTHAM	维琪·维尔	When I met Batman in Arkham City, it was clear that he was suffering too. Was he infected by Joker? Is he alright now? He refused to answer my questions that night, but if I see him again, you can be sure that I will find out.	我在阿卡姆之城见到蝙蝠侠的时候，他显然也在受罪。他被小丑感染了吗？他现在没事了吗？那天晚上，他拒绝回答我的问题，不过，要是再见到他，请您放心，我一定会问个明白。
+PDLC_A1_CH3_RADIO_UPDATE_GOTHAM_07	PDLC/PDLC_A1_CH3_RADIO_UPDATE_GOTHAM	维琪·维尔	You're listening to the Vicki Vale show, Gotham. More as it happens here, at Arkham City.	您正在收听的是维琪·维尔秀，哥谭。阿卡姆之城这边有新进展，我们随时播报。
+PDLC_B1_CH3_Robin_oracle_catchup_01	PDLC/PDLC_B1_CH3_Robin_oracle_catchup	神谕	Tim? What's going on? Have you found him?	蒂姆？怎么回事？你找到他了吗？
+PDLC_B1_CH3_Robin_oracle_catchup_02	PDLC/PDLC_B1_CH3_Robin_oracle_catchup	罗宾	Kinda.	算是吧。
+PDLC_B1_CH3_Robin_oracle_catchup_03	PDLC/PDLC_B1_CH3_Robin_oracle_catchup	神谕	What does that mean?	那是什么意思？
+PDLC_B1_CH3_Robin_oracle_catchup_04	PDLC/PDLC_B1_CH3_Robin_oracle_catchup	罗宾	Don't worry. I think I'm close. I'll let you know.	别担心。我想我快找到了。有消息我告诉你。
+PDLC_A1_CH3_HQ_INTRO_01	PDLC/PDLC_A1_CH3_HQ_INTRO	哈莉·奎茵	Listen up, dumb-asses!	都听好了，蠢货们！
+PDLC_A1_CH3_HQ_INTRO_02	PDLC/PDLC_A1_CH3_HQ_INTRO	哈莉·奎茵	I want this room kept secure. In fact, I need this room kept secure. I don't care how you do it. Just don't let me down. Mister J wouldn't like it if you failed me, would he?	这间屋子，我要你们守好。说真的，这间屋子必须守好。我不管你们怎么做。别让我失望就行。你们要是让我失望，J先生会不高兴的，对吧？
+PDLC_A1_CH3_HQ_INTRO_03	PDLC/PDLC_A1_CH3_HQ_INTRO	哈莉·奎茵	No he wouldn't. He'd be very upset. He'd probably kill you all. Or, break your legs, or, glue your eyes open, or, make you eat a grenade. Hell, who am I kidding? He'd do something much better. He was Mister J, right? He always knew what to do. I'm just here. Alone. Relying on you idiots. So don't fail me!	对，他会不高兴。他会很生气。他大概会把你们全杀了。要么打断你们的腿，要么把你们的眼皮粘住合不上，要么叫你们吞颗手榴弹。唉，我骗谁呢？他会想出更棒的主意。他可是J先生，对吧？他总是知道该怎么办。现在就剩我。孤零零的。只能靠你们这帮蠢货。所以别让我失望！
+PDLC_C2_CH3_Thugs_searching_01	PDLC/PDLC_C2_CH3_Thugs_searching	囚犯8	Found anything?	找到什么没有？
+PDLC_C2_CH3_Thugs_searching_02	PDLC/PDLC_C2_CH3_Thugs_searching	囚犯2	Nah. It's just full of crap! Like the rest of this place.	没有。全是破烂！跟这地方别处一个样。
+PDLC_C2_CH3_Thugs_searching_03	PDLC/PDLC_C2_CH3_Thugs_searching	囚犯8	Keep lookin'. There must be something here. We need money, man. Only way we're gonna get outta this crazy town.	接着找。这儿肯定有点什么。咱们需要钱，伙计。要离开这座疯狂的城市，只有这个办法。
+PDLC_C2_CH3_Thugs_searching_04	PDLC/PDLC_C2_CH3_Thugs_searching	囚犯2	I think that by the time you're just searching through a bunch of random crates for a solution, you've pretty much run outta options. We're screwed.	我觉得，等你沦落到乱翻一堆箱子来找出路，基本上就是走投无路了。咱们完蛋了。
+PDLC_C2_CH3_Thugs_searching_05	PDLC/PDLC_C2_CH3_Thugs_searching	囚犯8	Don't give up. We'll find something. Maybe a weapon we can sell, or some super-villains secret stash. It happens, don't it?	别灰心。咱们会找到东西的。没准是件能卖钱的武器，要么是哪个超级反派的秘密私藏。这种事也是有的，对吧？
+PDLC_C2_CH3_Thugs_searching_06	PDLC/PDLC_C2_CH3_Thugs_searching	囚犯2	Not to us. We're gonna die in here. If it ain't Harley losin' it and sticking a gun to our heads, it'll be some other freak.	轮不到咱们。咱们会死在这里头。就算不是哈莉发疯，拿枪顶着咱们的脑袋，也会是别的什么怪胎。
+PDLC_B3_CH3_Thugs_in_tunnel_01	PDLC/PDLC_B3_CH3_Thugs_in_tunnel	囚犯1	Five minutes with the Bat. That's all I need. Payback for Joker.	让我跟那只蝙蝠待五分钟。我只要五分钟。替小丑报仇。
+PDLC_B3_CH3_Thugs_in_tunnel_02	PDLC/PDLC_B3_CH3_Thugs_in_tunnel	囚犯2	He's just up there, right? What's stopping you?	他就在上面，对吧？谁拦着你了？
+PDLC_B3_CH3_Thugs_in_tunnel_03	PDLC/PDLC_B3_CH3_Thugs_in_tunnel	囚犯1	Nothing, I guess.	大概没人拦着。
+PDLC_B3_CH3_Thugs_in_tunnel_04	PDLC/PDLC_B3_CH3_Thugs_in_tunnel	囚犯2	Then do it. March in that room, climb up and teach Batman a lesson. We'll watch.	那就去啊。大步走进那间屋子，爬上去，教训教训蝙蝠侠。我们看着。
+PDLC_B3_CH3_Thugs_in_tunnel_05	PDLC/PDLC_B3_CH3_Thugs_in_tunnel	囚犯8	I'll help you get up there.	我帮你爬上去。
+PDLC_B3_CH3_Thugs_in_tunnel_06	PDLC/PDLC_B3_CH3_Thugs_in_tunnel	囚犯1	No, it can wait. Harley's got a plan. Don't wanna get in the way, do I?	算了，不急。哈莉有计划。我可不想碍事，对吧？
+PDLC_B3_CH3_Thugs_in_tunnel_07	PDLC/PDLC_B3_CH3_Thugs_in_tunnel	囚犯2	Is it hard being a little chicken?	当个小怂包，是不是很辛苦？
+PDLC_B3_CH3_Thugs_in_tunnel_08	PDLC/PDLC_B3_CH3_Thugs_in_tunnel	囚犯1	I'm not chicken. I'm just doin' what I'm told.	我没怂。我只是听命行事。
+PDLC_B3_CH3_Thugs_in_tunnel_09	PDLC/PDLC_B3_CH3_Thugs_in_tunnel	囚犯8	Yeah, right.	得了吧。
+SEQ_ROBIN_HQ_KEY_01	PDLC/SEQ_ROBIN_HQ_KEY	哈莉·奎茵	Get off me!	放开我！
+SEQ_ROBIN_HQ_KEY_02	PDLC/SEQ_ROBIN_HQ_KEY	罗宾	The key!	钥匙！
+SEQ_ROBIN_HQ_KEY_03	PDLC/SEQ_ROBIN_HQ_KEY	哈莉·奎茵	You'll never find it, dumb-ass!	你永远找不到的，蠢货！
+SEQ_ROBIN_HQ_KEY_04	PDLC/SEQ_ROBIN_HQ_KEY	罗宾	Really?	是吗？
+SEQ_ROBIN_HQ_KEY_05	PDLC/SEQ_ROBIN_HQ_KEY	哈莉·奎茵	No! That's mine! Let me go!	不！那是我的！放开我！
+SEQ_ROBIN_HQ_KEY_06	PDLC/SEQ_ROBIN_HQ_KEY	罗宾	Whatever you say.	你说放就放。
+SEQ_ROBIN_FINDS_BATMAN_01	PDLC/SEQ_ROBIN_FINDS_BATMAN	罗宾	I've found him.	我找到他了。
+SEQ_ROBIN_FINDS_BATMAN_02	PDLC/SEQ_ROBIN_FINDS_BATMAN	神谕	Thank God. Is he OK?	谢天谢地。他没事吧？
+SEQ_ROBIN_FINDS_BATMAN_03	PDLC/SEQ_ROBIN_FINDS_BATMAN	罗宾	Quinn's got him trapped.	奎茵把他困住了。
+SEQ_ROBIN_FINDS_BATMAN_04	PDLC/SEQ_ROBIN_FINDS_BATMAN	神谕	Well get him out of it.	那就把他救出来啊。
+SEQ_ROBIN_FINDS_BATMAN_05	PDLC/SEQ_ROBIN_FINDS_BATMAN	罗宾	Looking at this place, she's crazier than we thought. I'm gonna search the area and try to work out how to save him.	看看这地方，她比我们想的还疯。我去搜搜这一带，看看怎么才能救他。
+SEQ_ROBIN_RESCUES_BM_01	PDLC/SEQ_ROBIN_RESCUES_BM	蝙蝠侠	What kept you?	你怎么这么久？
+SEQ_ROBIN_RESCUES_BM_02	PDLC/SEQ_ROBIN_RESCUES_BM	罗宾	"Ever heard of ""thank you?"""	你听说过“谢谢”两个字吗？
+SEQ_ROBIN_RESCUES_BM_03	PDLC/SEQ_ROBIN_RESCUES_BM	蝙蝠侠	What happened to the cops?	警察们怎么样了？
+SEQ_ROBIN_RESCUES_BM_04	PDLC/SEQ_ROBIN_RESCUES_BM	罗宾	I guess not.	看来是没听说过。
+SEQ_ROBIN_RESCUES_BM_05	PDLC/SEQ_ROBIN_RESCUES_BM	哈莉·奎茵	You don't need to worry about them, Bat-brain. They'll be dead soon, oh, and so - will - you!	你不用替他们操心，蝙蝠脑袋。他们马上就要死了，哦，还有——你——也一样！
+SEQ_ROBIN_RESCUES_BM_06	PDLC/SEQ_ROBIN_RESCUES_BM	蝙蝠侠	You save the cops. I'll handle the bombs.	你去救警察。炸弹我来处理。
+SEQ_ROBIN_RESCUES_BM_07	PDLC/SEQ_ROBIN_RESCUES_BM	哈莉·奎茵	Good luck with that, losers.	那祝你们好运喽，废物们。
+PDLC_B3_CH4_HQ_BOMB_INTRO_02	PDLC/PDLC_B3_CH4_HQ_BOMB_INTRO	哈莉·奎茵	This is it! Just you, me and the only thing that can stop this entire place blowing sky high.	就是现在！只有你，我，还有唯一能阻止这整个地方炸上天的东西。
+PDLC_B3_CH4_BM_post_bomb_explain_01	PDLC/PDLC_B3_CH4_BM_post_bomb_explain	蝙蝠侠	I knew it. The bombs have been built using explosives stolen from the GCPD lockup last week.	果然。这些炸弹用的炸药，是上周从GCPD证物室里偷走的。
+PDLC_B3_CH4_BM_post_bomb_explain_02	PDLC/PDLC_B3_CH4_BM_post_bomb_explain	蝙蝠侠	Harley Quinn hasn't changed the detonation frequency.	哈莉·奎茵没有更改引爆频率。
+PDLC_B3_CH4_BM_post_bomb_explain_03	PDLC/PDLC_B3_CH4_BM_post_bomb_explain	蝙蝠侠	I'll calibrate the cowl to locate any other objects tuned into this frequency.	我来校准头罩，找出其他调到这个频率的东西。
+HQ_PA_bombsdeactivated_01	PDLC/HQ_PA_bombsdeactivated	哈莉·奎茵	I suppose you're feeling pretty pleased with yourself, Bat-brain.	我猜你现在挺得意的吧，蝙蝠脑袋。
+HQ_PA_bombsdeactivated_02	PDLC/HQ_PA_bombsdeactivated	哈莉·奎茵	Well don't! It's not over. You can't stop me! I won't let you!	哼，别得意！还没完呢。你阻止不了我！我不会让你得逞的！
+HQ_PA_bombsdeactivated_03	PDLC/HQ_PA_bombsdeactivated	哈莉·奎茵	I've got a surprise for you. Something that would make my Joker proud. I'm here with him now. You man enough to come find us?	我给你准备了个惊喜。一个会让我的小丑骄傲的惊喜。我现在就跟他在一起。你是个男人吗，敢不敢来找我们？
+SEQ_BM_HQ_END_01	PDLC/SEQ_BM_HQ_END	蝙蝠侠	Give me that!	给我！
+SEQ_BM_HQ_END_02	PDLC/SEQ_BM_HQ_END	哈莉·奎茵	Take it, dumb-ass. Won't... do you... any good.	拿去吧，蠢货。对你……也……没什么用。
+PDLC_Outro/0	视频 PDLC_Outro	蝙蝠侠	No...	不……
+PDLC_Outro/1	视频 PDLC_Outro	哈莉·奎茵	You should have left me to die! Then I could have been back together... with... Mister J!	你该丢下我等死的！那样我就能……跟J先生……团聚了！
+PDLC_Outro/2	视频 PDLC_Outro	蝙蝠侠	Quiet!	安静！
+PDLC_Outro/3	视频 PDLC_Outro	蝙蝠侠	Where's Robin?	罗宾在哪儿？
+PDLC_Outro/4	视频 PDLC_Outro	詹姆斯·戈登	I thought he was with you.	我还以为他跟你在一起。
+PDLC_Outro/5	视频 PDLC_Outro	哈莉·奎茵	See! It hurts, don't it?!	看见没有！很疼吧，啊？！
+PDLC_Outro/6	视频 PDLC_Outro	蝙蝠侠	What have you done?	你干了什么？
+PDLC_Outro/7	视频 PDLC_Outro	哈莉·奎茵	Now... Now you know how it feels!	现在……现在你知道是什么滋味了！
+PDLC_Outro/8	视频 PDLC_Outro	罗宾	So, you miss me?	怎么，你想我了？
+PDLC_Outro/9	视频 PDLC_Outro		Where are the cops?	警察们在哪儿？
+PDLC_Outro/10	视频 PDLC_Outro	罗宾	They're safe.	他们没事。
+PDLC_Outro/11	视频 PDLC_Outro	蝙蝠侠	I'm done here.	我的事办完了。
+PDLC_Outro/12	视频 PDLC_Outro	詹姆斯·戈登	Hey, kid, is he alright?	嘿，孩子，他没事吧？
+PDLC_Outro/13	视频 PDLC_Outro	罗宾	Yeah, sure... course he is.	没事，当然……他当然没事。
+PDLC_OutroFail/0	视频 PDLC_OutroFail	蝙蝠侠	No...	不……
+DEATH_01	PDLC/Death	哈莉·奎茵	Oh, no! You're all dead. Who's gonna save Batman now?	哦，糟糕！你死透了。这下谁来救蝙蝠侠啊？
+DEATH_02	PDLC/Death	哈莉·奎茵	Tough luck, Birdbrain.	真不走运，鸟脑袋。
+DEATH_03	PDLC/Death	哈莉·奎茵	You're gonna pay for letting Mister J die.	你眼看着J先生死，会付出代价的。
+DEATH_04	PDLC/Death	哈莉·奎茵	Good. I hope it hurts.	太好了。但愿疼死你。
+PDLC_A1_CH1_HQ_POST_SEEN_IDLES_01	PDLC/PDLC_A1_CH1_HQ_POST_SEEN_IDLES	哈莉·奎茵	Now, what am I gonna do with you?	那么，我该拿你怎么办呢？
+PDLC_A1_CH1_HQ_POST_SEEN_IDLES_02	PDLC/PDLC_A1_CH1_HQ_POST_SEEN_IDLES	哈莉·奎茵	What would Mister J do? Cut you into tiny pieces and send you to an orphanage baked in pies? Is that funny? What do you think, piggy?	换了J先生会怎么做？把你切成碎块，烤进馅饼里，送到孤儿院去？好笑吗？你觉得呢，小猪？
+PDLC_A1_CH1_HQ_POST_SEEN_IDLES_03	PDLC/PDLC_A1_CH1_HQ_POST_SEEN_IDLES	GCPD警官3	Screw you!	去你的！
+PDLC_A1_CH1_HQ_POST_SEEN_IDLES_04	PDLC/PDLC_A1_CH1_HQ_POST_SEEN_IDLES	哈莉·奎茵	Oh, I don't think you want to talk to me like that. I've got what you call post-traumatic stress, brought on by the violent death of a loved one. My doctor tells me they might trigger uncontrollable bouts of guilt, or acts of extreme random violence. Too bad for him.	哦，我想你不会愿意这么跟我说话的。我得了那个叫什么，创伤后应激障碍，是因为我爱的人死得很惨。我的医生说，这可能会引发没法控制的愧疚，或者极端的、随机的暴力行为。他可真倒霉。
+PDLC_A1_CH1_HQ_POST_SEEN_IDLES_05	PDLC/PDLC_A1_CH1_HQ_POST_SEEN_IDLES	GCPD警官3	You're crazy! Your boyfriend got what was coming to him.	你疯了！你男朋友是罪有应得。
+PDLC_A1_CH1_HQ_POST_SEEN_IDLES_06	PDLC/PDLC_A1_CH1_HQ_POST_SEEN_IDLES	哈莉·奎茵	What?! Are you trying to make me mad? I should kill you for that. I should cut out your tongue for my Joker... Oh, Mister J.... Why did you leave me? Why? What did I do?	什么？！你是想惹我发火吗？就凭这句话，我该宰了你。我该割下你的舌头，献给我的小丑……哦，J先生……你为什么丢下我？为什么？我做错了什么？
+PDLC_C1_CH1_Thugs_intro_randoms_01	PDLC/PDLC_C1_CH1	囚犯5	One of you idiots call me Turkey Man again, and I'll put my fist through your face.	你们这帮蠢货，谁再叫我火鸡佬，我就一拳打穿他的脸。
+PDLC_C1_CH1_Thugs_intro_randoms_02	PDLC/PDLC_C1_CH1	囚犯5	We really need to think of getting ourselves another job.	咱们真该想想换份工作了。
+PDLC_C1_CH1_Thugs_intro_randoms_03	PDLC/PDLC_C1_CH1	囚犯5	Never thought we'd be back here hiding out in some dark, wet tunnel.	没想到咱们又回到这儿，躲在又黑又湿的隧道里。
+PDLC_C1_CH1_Thugs_behind_exwall_taunts_to_Robin_01	PDLC/PDLC_C1_CH1_Thugs_behind_exwall_taunts_to_Robin	囚犯5	Well look who it is?	哟，瞧瞧这是谁？
+PDLC_C1_CH1_Thugs_behind_exwall_taunts_to_Robin_02	PDLC/PDLC_C1_CH1_Thugs_behind_exwall_taunts_to_Robin	囚犯1	Batman's little helper come to save the day. What's up? Miss him?	蝙蝠侠的小帮手来力挽狂澜了。怎么了？想他了？
+PDLC_C1_CH1_Thugs_behind_exwall_taunts_to_Robin_03	PDLC/PDLC_C1_CH1_Thugs_behind_exwall_taunts_to_Robin	囚犯2	What you gonna do? You chicken or what?	你能怎么样？你怂了还是怎么着？
+PDLC_B1_CH1_THUGS_Talk_about_Belt_idles_01	PDLC/PDLC_B1_CH1_THUGS_Talk_about_Belt_idles	囚犯2	What's it doing here, anyway?	它怎么会在这儿啊？
+PDLC_B1_CH1_THUGS_Talk_about_Belt_idles_02	PDLC/PDLC_B1_CH1_THUGS_Talk_about_Belt_idles	囚犯3	We got it off of the Bat when we caught him.	我们抓到那只蝙蝠的时候，从他身上弄下来的。
+PDLC_B1_CH1_THUGS_Talk_about_Belt_idles_03	PDLC/PDLC_B1_CH1_THUGS_Talk_about_Belt_idles	囚犯8	Must have some kinda booby trap.	肯定装了什么机关陷阱。
+PDLC_B1_CH1_THUGS_Talk_about_Belt_idles_04	PDLC/PDLC_B1_CH1_THUGS_Talk_about_Belt_idles	囚犯2	Give him his due, man, Batman is one clever bastard. Always got a trick up his sleeve.	话说回来，伙计，蝙蝠侠那混蛋是真聪明。总是留着一手。
+PDLC_B1_CH1_THUGS_Talk_about_Belt_idles_05	PDLC/PDLC_B1_CH1_THUGS_Talk_about_Belt_idles	囚犯8	Not anymore. Quinn's got him and he's gonna die. Simple. He's done. Joker's dead. Batman soon will be. It's a new world.	以后没有了。奎茵抓到他了，他死定了。就这么简单。他完了。小丑死了。蝙蝠侠也快了。变天了。
+PDLC_B1_CH1_THUGS_Talk_about_Belt_THUG2_random_01	PDLC/PDLC_B1_CH1	囚犯2	Batman's good as dead.	蝙蝠侠跟死了没两样。
+PDLC_B1_CH1_THUGS_Talk_about_Belt_THUG2_random_02	PDLC/PDLC_B1_CH1	囚犯2	When Batman's dead, hopefully Harley will chill the hell out.	等蝙蝠侠死了，但愿哈莉能他妈消停点。
+PDLC_B1_CH1_THUGS_Talk_about_Belt_THUG2_random_03	PDLC/PDLC_B1_CH1	囚犯2	Harley's been getting crazier and crazier.	哈莉越来越疯了。
+PDLC_B1_CH1_THUGS_Talk_about_Belt_THUG8_random_01	PDLC/PDLC_B1_CH1	囚犯8	How much do you think it's worth?	你说这玩意儿值多少钱？
+PDLC_B1_CH1_THUGS_Talk_about_Belt_THUG8_random_02	PDLC/PDLC_B1_CH1	囚犯8	When Batman's dead, that thing's mine. Figure Mad Hatter or, hell, I don't know, the Toyman would pay good money for it.	等蝙蝠侠死了，那东西就归我了。我看疯帽匠，要么，嗨，我哪知道，那个玩具人，肯定愿意出大价钱。
+PDLC_B1_CH1_THUGS_Talk_about_Belt_THUG8_random_03	PDLC/PDLC_B1_CH1	囚犯8	Can't believe Batman let us just take the belt off of him.	真不敢相信，蝙蝠侠就这么让咱们把腰带从他身上摘下来了。
+PDLC_B2_CH1_Doorweld_Idle_thug1_01	PDLC/PDLC_B2_CH1	囚犯1	C'mon. I ain't got all night.	快点。我可没有一整晚。
+PDLC_B2_CH1_Doorweld_Idle_thug1_02	PDLC/PDLC_B2_CH1	囚犯1	Do you need instructions for that thing?	那玩意儿你是不是还得看说明书啊？
+PDLC_B2_CH1_Doorweld_Idle_thug1_03	PDLC/PDLC_B2_CH1	囚犯1	If I'd known you would take this long, I woulda brought something to read.	早知道你要弄这么久，我就带点东西来看了。
+PDLC_B2_CH1_Doorweld_Idle_thug2_01	PDLC/PDLC_B2_CH1	囚犯2	Shut up. One of us is working here.	闭嘴。咱俩里头有一个在干活。
+PDLC_B2_CH1_Doorweld_Idle_thug2_02	PDLC/PDLC_B2_CH1	囚犯2	You got somewhere better to be?	你有更好的地方要去吗？
+PDLC_B2_CH1_Doorweld_Idle_thug2_03	PDLC/PDLC_B2_CH1	囚犯2	You wanna do it? Be my guest.	你想干？请便。
+PDLC_B2_CH1_Gun_fired_taunts_01	PDLC/PDLC_B2_CH1	囚犯5	C'mon! Stick your head out so I can blow it off!	快啊！把脑袋伸出来，好让我轰掉它！
+PDLC_B2_CH1_Gun_fired_taunts_02	PDLC/PDLC_B2_CH1	囚犯5	I don't know who you are, but you ain't comin' any closer!	我不知道你是谁，不过你别想再靠近了！
+PDLC_B2_CH1_Gun_fired_taunts_03	PDLC/PDLC_B2_CH1	囚犯5	What's up?! Scared to face me?!	怎么了？！不敢面对我吗？！
+PDLC_B2_CH1_Gun_firing_close_01	PDLC/PDLC_B2_CH1	囚犯5	What the hell? Hello?!	怎么回事？喂？！
+PDLC_B2_CH1_Gun_firing_close_02	PDLC/PDLC_B2_CH1	囚犯5	Something's triggering the gun?	是有什么东西触发了枪吗？
+PDLC_OUTSIDE_CH2_BM_GORDON_Intro_idles_01	PDLC/PDLC_OUTSIDE_CH2	詹姆斯·戈登	You look terrible.	你脸色糟透了。
+PDLC_OUTSIDE_CH2_BM_GORDON_Intro_idles_02	PDLC/PDLC_OUTSIDE_CH2	詹姆斯·戈登	I know you blame yourself. Don't. It wasn't your fault.	我知道你在自责。别这样。不怪你。
+PDLC_OUTSIDE_CH2_BM_GORDON_Intro_idles_03	PDLC/PDLC_OUTSIDE_CH2	詹姆斯·戈登	When this mess is cleared up, we need to talk about that other problem. Remember?	等这堆烂摊子收拾完，咱们得谈谈另外那个问题。记得吗？
+PDLC_OUTSIDE_CH2_RADIO_IDLES_01	PDLC/PDLC_OUTSIDE_CH2	警用电台	Unit 26, please report.	26号车组，请报告。
+PDLC_OUTSIDE_CH2_RADIO_IDLES_02	PDLC/PDLC_OUTSIDE_CH2	警用电台	Unit 71 is reporting a 10-14 on Wayne boulevard. I repeat, a 10-14 on Wayne.	71号车组报告，韦恩大道发生10-14。重复，韦恩大道，10-14。
+PDLC_OUTSIDE_CH2_RADIO_IDLES_03	PDLC/PDLC_OUTSIDE_CH2	警用电台	All units, please report in.	所有单位注意，请报告情况。
+PDLC_OUTSIDE_CH2_RADIO_IDLES_04	PDLC/PDLC_OUTSIDE_CH2	警用电台	We've got a suspected 10-10 at city hall.	市政厅有疑似10-10。
+PDLC_OUTSIDE_CH2_RADIO_IDLES_05	PDLC/PDLC_OUTSIDE_CH2	警用电台	The earlier 10-54 is now at Gotham General.	早先那起10-54，现在到了哥谭综合医院。
+PDLC_OUTSIDE_CH2_RADIO_IDLES_06	PDLC/PDLC_OUTSIDE_CH2	警用电台	Understood unit 963. Please verify your address.	明白，963号车组。请核实你的地址。
+PDLC_OUTSIDE_CH2_RADIO_IDLES_07	PDLC/PDLC_OUTSIDE_CH2	警用电台	Dispatch. I've got a 10-12 at my location. Send backup.	调度中心。我这里有10-12。请派支援。
+PDLC_OUTSIDE_CH2_RADIO_IDLES_08	PDLC/PDLC_OUTSIDE_CH2	警用电台	Shots fired. Officer down, officer down! I need backup, now!	有人开枪。有警员倒下，有警员倒下！我需要支援，快！
+PDLC_OUTSIDE_CH2_RADIO_IDLES_09	PDLC/PDLC_OUTSIDE_CH2	警用电台	Possible 10-16 at my location. Following suspect on 5th and main.	我这里可能有10-16。正在第五街和主街路口跟踪嫌犯。
+PDLC_OUTSIDE_CH2_RADIO_IDLES_10	PDLC/PDLC_OUTSIDE_CH2	警用电台	Suspect down. I repeat suspect down.	嫌犯倒下。重复，嫌犯倒下。
+PDLC_OUTSIDE_CH2_RADIO_IDLES_11	PDLC/PDLC_OUTSIDE_CH2	警用电台	Where's my backup?	我的支援呢？
+PDLC_OUTSIDE_CH2_RADIO_IDLES_12	PDLC/PDLC_OUTSIDE_CH2	警用电台	Dispatch, I've got a cat stuck up a tree. Owner is freaking out here. Please advise.	调度中心，有只猫困在树上了。主人在这儿都快急疯了。请指示。
+PDLC_OUTSIDE_CH2_RADIO_IDLES_13	PDLC/PDLC_OUTSIDE_CH2	警用电台	Dispatch. There's a multi-vehicle pile-up here at the Miller intersection. Requesting emergency teams ASAP. That's a 10-53 at Miller.	调度中心。米勒路口这边发生多车连环相撞。请尽快派急救队。米勒路口，10-53。
+PDLC_STEEL_B1_CH2_Cop_screams_for_help_01	PDLC/PDLC_STEEL_B1_CH2_Cop_screams_for_help	GCPD警官2	Help me!	救救我！
+PDLC_STEEL_B1_CH2_Cop_screams_for_help_02	PDLC/PDLC_STEEL_B1_CH2_Cop_screams_for_help	GCPD警官2	Help!	救命！
+PDLC_STEEL_B1_CH2_Cop_screams_for_help_03	PDLC/PDLC_STEEL_B1_CH2_Cop_screams_for_help	GCPD警官2	Someone! Help!	来人啊！救命！
+PDLC_STEEL_B1_CH2_Cop_screams_for_help_04	PDLC/PDLC_STEEL_B1_CH2_Cop_screams_for_help	GCPD警官2	Please!	求求你！
+PDLC_STEEL_B1_CH2_BM_rescue_cop_saved_idles_01	PDLC/PDLC_STEEL_B1_CH2	GCPD警官2	Thanks. I thought they were going to kill me.	谢谢。我还以为他们要杀了我。
+PDLC_STEEL_B1_CH2_BM_rescue_cop_saved_idles_02	PDLC/PDLC_STEEL_B1_CH2	GCPD警官2	You saved my life, man.	你救了我的命，伙计。
+PDLC_STEEL_B1_CH2_COP_get_me_down_01	PDLC/PDLC_STEEL_B1_CH2	GCPD警官2	C'mon. Get me down!	快啊。放我下来！
+PDLC_STEEL_B1_CH2_COP_get_me_down_02	PDLC/PDLC_STEEL_B1_CH2	GCPD警官2	What're you waiting for? Get me down!	你还等什么？放我下来！
+PDLC_STEEL_B1_CH2_BM_rescue_cop_conv_post_01	PDLC/PDLC_STEEL_B1_CH2_BM_rescue_cop_conv_post	GCPD警官2	You OK? Don't want to talk? No problem. I'll just be waiting here.	你没事吧？不想说话？没关系。我就在这儿等着。
+PDLC_STEEL_B1_CH2_COP_cheers_BM_01	PDLC/PDLC_STEEL_B1_CH2_COP_cheers_BM	GCPD警官2	Bet you're sorry now!	你现在后悔了吧！
+PDLC_STEEL_B1_CH2_COP_cheers_BM_02	PDLC/PDLC_STEEL_B1_CH2_COP_cheers_BM	GCPD警官2	Go on, Batman! Kick their asses!	上啊，蝙蝠侠！踢烂他们的屁股！
+PDLC_STEEL_B1_CH2_COP_cheers_BM_03	PDLC/PDLC_STEEL_B1_CH2_COP_cheers_BM	GCPD警官2	Oh, did he hurt you?	哦，他弄疼你啦？
+PDLC_STEEL_B1_CH2_COP_cheers_BM_04	PDLC/PDLC_STEEL_B1_CH2_COP_cheers_BM	GCPD警官2	What you got to say now? Oh, what's wrong? Is he hurting you?	现在你还有什么话说？哦，怎么了？他在揍你吗？
+PDLC_B1_CH2_Thug_taunts_random_01	PDLC/PDLC_B1_CH2	囚犯2	Don't cry, pig. I'm just getting started.	别哭，条子。我才刚开始呢。
+PDLC_B1_CH2_Thug_taunts_random_02	PDLC/PDLC_B1_CH2	囚犯2	Longer you keep alive, longer this is gonna hurt.	你活得越久，就会疼得越久。
+PDLC_B1_CH2_Thug_taunts_random_03	PDLC/PDLC_B1_CH2	囚犯2	You ever think it would end this way?	你有没有想过会是这个结局？
+PDLC_B1_CH2_Thug_taunts_random_04	PDLC/PDLC_B1_CH2	囚犯2	You got a wife? A girlfriend? You want me to go look 'em up when I'm done with you?	你有老婆吗？女朋友呢？要不要我收拾完你，再去找找她们？
+PDLC_B1_CH2_HELPME_01	PDLC/PDLC_B1_CH2_HELPME	GCPD警官1	I'm tied up here, Batman.	我被绑在这儿了，蝙蝠侠。
+PDLC_B1_CH2_HELPME_02	PDLC/PDLC_B1_CH2_HELPME	GCPD警官1	Please, get me outta this thing.	求求你，把我从这东西里弄出去。
+PDLC_A1_CH3_HQ_Help_01	PDLC/PDLC_A1_CH3	哈莉·奎茵	Help me!	救救我！
+PDLC_A1_CH3_HQ_Help_02	PDLC/PDLC_A1_CH3	哈莉·奎茵	Get over here, you idiots!	快过来，蠢货们！
+PDLC_A1_CH3_HQ_Help_03	PDLC/PDLC_A1_CH3	哈莉·奎茵	Get this idiot off of me!	把这个白痴从我身上弄开！
+PDLC_A1_CH3_HQ_orders_aware_01	PDLC/PDLC_A1_CH3	哈莉·奎茵	Find him, find him, find him!	找到他，找到他，找到他！
+PDLC_A1_CH3_HQ_orders_aware_02	PDLC/PDLC_A1_CH3	哈莉·奎茵	Keep looking. He's here.	接着找。他就在这儿。
+PDLC_A1_CH3_HQ_orders_aware_03	PDLC/PDLC_A1_CH3	哈莉·奎茵	If you let me down, I'll be very upset.	你们要是让我失望，我会很不高兴的。
+PDLC_A1_CH3_HQ_orders_aware_04	PDLC/PDLC_A1_CH3	哈莉·奎茵	Don't let him get away, find him.	别让他跑了，找到他。
+PDLC_A1_CH3_HQ_orders_aware_05	PDLC/PDLC_A1_CH3	哈莉·奎茵	It's just the Bat's little friend. Kill him!	不过是那只蝙蝠的小朋友。宰了他！
+PDLC_A1_CH3_HQ_orders_aware_06	PDLC/PDLC_A1_CH3	哈莉·奎茵	Hey, Robin! You lookin' for Mister Big Bad Bat? Well, you're too late!	嘿，罗宾！你在找大坏蝙蝠先生吗？哼，你来晚了！
+PDLC_A1_CH3_HQ_orders_unaware_01	PDLC/PDLC_A1_CH3	哈莉·奎茵	We're doin' this for Mister J, boys. Don't let him down.	我们这么做是为了J先生，弟兄们。别让他失望。
+PDLC_A1_CH3_HQ_orders_unaware_02	PDLC/PDLC_A1_CH3	哈莉·奎茵	If anyone comes in my secret base, I want them dead.	谁要是进了我的秘密基地，我就要他死。
+PDLC_A1_CH3_HQ_orders_unaware_03	PDLC/PDLC_A1_CH3	哈莉·奎茵	Don't worry. This is all part of my plan.	别担心。这全在我的计划里。
+PDLC_A1_CH3_HQ_orders_unaware_04	PDLC/PDLC_A1_CH3	哈莉·奎茵	Don't let you're guard down, boys. You see anyone acting weird, you blow off their head. Understand?	别放松警惕，弟兄们。看见谁举动古怪，就轰掉他的脑袋。懂吗？
+PDLC_A1_CH3_HQ_orders_unaware_05	PDLC/PDLC_A1_CH3	哈莉·奎茵	This reminds me of being back at Arkham Asylum. Back... back with... Mister... J.	这让我想起了在阿卡姆疯人院的时候。那时候……跟……J……先生在一起。
+PDLC_A1_CH3_HQ_reinforcement_01	PDLC/PDLC_A1_CH3	哈莉·奎茵	Get in here, boys! These losers have failed me!	快进来，弟兄们！这帮废物让我失望了！
+PDLC_A1_CH3_HQ_reinforcement_02	PDLC/PDLC_A1_CH3	哈莉·奎茵	I need help! NOW!	我需要帮忙！马上！
+PDLC_A1_CH3_HQ_reinforcement_03	PDLC/PDLC_A1_CH3	哈莉·奎茵	Someone get me a new delivery of idiots. These ones are all sleepy!	谁去给我再送一批蠢货来。这一批全睡着了！
+PDLC_A1_CH3_HQ_spotted_01	PDLC/PDLC_A1_CH3	哈莉·奎茵	Robin! It's Robin!	罗宾！是罗宾！
+PDLC_A1_CH3_HQ_spotted_02	PDLC/PDLC_A1_CH3	哈莉·奎茵	There's Robin! There, there, there!	罗宾在那儿！那儿，那儿，那儿！
+PDLC_A1_CH3_HQ_spotted_03	PDLC/PDLC_A1_CH3	哈莉·奎茵	What are you doing? He's here!	你们在干什么？他就在这儿！
+PDLC_A1_CH3_HQ_spotted_04	PDLC/PDLC_A1_CH3	哈莉·奎茵	Look, he's over there!	看，他在那边！
+PDLC_A1_CH3_HQ_spotted_05	PDLC/PDLC_A1_CH3	哈莉·奎茵	Stay still Boy Blunder! I need to kill ya!	别动，神经小子！我得宰了你！
+PDLC_A1_CH3_HQ_spotted_06	PDLC/PDLC_A1_CH3	哈莉·奎茵	Where do you think you're going?!	你想往哪儿跑？！
+PDLC_A1_CH3_PDLC_COP1_IDLE_01	PDLC/PDLC_A1_CH3	GCPD警官1	Thanks. Batman tried to save me but they caught him. I don't know where he is.	谢谢。蝙蝠侠想救我，可他们抓住了他。我不知道他在哪儿。
+PDLC_A1_CH3_PDLC_COP1_IDLE_02	PDLC/PDLC_A1_CH3	GCPD警官1	That woman's crazy. You shoulda heard the kinda things she was saying.	那个女人疯了。你真该听听她说的都是些什么话。
+PDLC_A1_CH3_PDLC_COP3_IDLE_01	PDLC/PDLC_A1_CH3	GCPD警官3	Hope you hurt those guys real bad.	希望你把那帮家伙狠狠揍了一顿。
+PDLC_A1_CH3_PDLC_COP3_IDLE_02	PDLC/PDLC_A1_CH3	GCPD警官3	I heard Quinn talking about Batman being dead. That's not true, right?	我听奎茵说蝙蝠侠死了。不是真的吧？
+PDLC_A1_CH3_PDLC_COP4_IDLE_01	PDLC/PDLC_A1_CH3	GCPD警官4	Thanks. So you're Robin. Figured you'd be shorter.	谢谢。原来你就是罗宾。我还以为你会矮一点。
+PDLC_A1_CH3_PDLC_COP4_IDLE_02	PDLC/PDLC_A1_CH3	GCPD警官4	You found Batman yet? Hope he's OK.	你找到蝙蝠侠没有？希望他没事。
+PDLC_A1_CH3_HQ_dangle_01	PDLC/PDLC_A1_CH3_HQ_dangle	哈莉·奎茵	Get me down, Birdbrain!	放我下来，鸟脑袋！
+PDLC_A1_CH3_HQ_dangle_02	PDLC/PDLC_A1_CH3_HQ_dangle	哈莉·奎茵	I feel dizzy!	我头晕！
+PDLC_B3_CH3_taunt_random_01	PDLC/PDLC_B3_CH3	囚犯1	Come here and play!	过来玩啊！
+PDLC_B3_CH3_taunt_random_02	PDLC/PDLC_B3_CH3	囚犯2	Don't be scared, we won't hurt you too bad!	别怕，我们不会把你揍得太惨的！
+PDLC_B3_CH3_taunt_random_03	PDLC/PDLC_B3_CH3	囚犯1	You chicken, Robin?	你怂了吗，罗宾？
+PDLC_B3_CH3_Thugs_in_tunnel_return_01	PDLC/PDLC_B3_CH3_Thugs_in_tunnel_return	囚犯1	Well, look who it is!	哟，瞧瞧这是谁！
+PDLC_B3_CH3_Thugs_in_tunnel_return_02	PDLC/PDLC_B3_CH3_Thugs_in_tunnel_return	囚犯2	Little Robin come back to play.	小罗宾又来玩啦。
+PDLC_B3_CH3_Thugs_in_tunnel_return_03	PDLC/PDLC_B3_CH3_Thugs_in_tunnel_return	囚犯1	You ready for us to kick your ass, little bird boy?	你准备好让我们踢烂你的屁股了吗，小鸟？
+PDLC_B3_CH3_Thugs_in_tunnel_return_04	PDLC/PDLC_B3_CH3_Thugs_in_tunnel_return	囚犯2	We don't mind.	我们不介意。
+PDLC_B3_CH3_Thugs_in_tunnel_return_05	PDLC/PDLC_B3_CH3_Thugs_in_tunnel_return	囚犯8	Nah, we'll have fun. Break your wings, then your scrawny little neck too.	才不介意呢，好玩得很。先折断你的翅膀，再拧断你那细脖子。
+PDLC_B3_CH4_HQ_COUNTER_TAUNT_03	PDLC/PDLC_B3_CH4	哈莉·奎茵	Like I didn't see that one coming!	说得好像我没料到似的！
+PDLC_B3_CH4_HQ_COUNTER_TAUNT_04	PDLC/PDLC_B3_CH4	哈莉·奎茵	You're gonna have to do better than that, dumb-ass!	你得使点更厉害的招数，蠢货！
+PDLC_B3_CH4_HQ_COUNTER_TAUNT_05	PDLC/PDLC_B3_CH4	哈莉·奎茵	What? Do you think I'm that stupid?!	怎么？你以为我有那么蠢？！
+PDLC_B3_CH4_HQ_COUNTER_TAUNT_07	PDLC/PDLC_B3_CH4	哈莉·奎茵	Give it up, already. No way you'll get me!	放弃吧，快点。你抓不到我的！
+PDLC_B3_CH4_HQ_COUNTER_TAUNT_08	PDLC/PDLC_B3_CH4	哈莉·奎茵	Just give up now, you loser!	赶紧放弃吧，你这废物！
+PDLC_B3_CH4_HQ_COUNTER_TAUNT_09	PDLC/PDLC_B3_CH4	哈莉·奎茵	Mister J wouldn't fall for that, and neither will I!	J先生不会上这种当，我也不会！
+PDLC_B3_CH4_HQ_FAR_TAUNT_01	PDLC/PDLC_B3_CH4	哈莉·奎茵	This is it, Bat-brain! Just you, me and the bomb!	就是现在，蝙蝠脑袋！只有你，我，还有炸弹！
+PDLC_B3_CH4_HQ_FAR_TAUNT_02	PDLC/PDLC_B3_CH4	哈莉·奎茵	What is it? Do you think you can just come up here and stop me?! Well me and my explosives don't agree!	怎么？你以为你跑上来就能阻止我？！哼，我和我的炸药都不同意！
+PDLC_B3_CH4_HQ_FAR_TAUNT_03	PDLC/PDLC_B3_CH4	哈莉·奎茵	This is perfect! You're gonna die in here and I'll be with Mister J forever!	真是太完美了！你会死在这里头，而我会永远跟J先生在一起！
+PDLC_B3_CH4_HQ_FAR_TAUNT_04	PDLC/PDLC_B3_CH4	哈莉·奎茵	Come on then! Try and stop me! I double dare you!	那就来啊！来阻止我啊！我谅你不敢，谅你绝对不敢！
+PDLC_B3_CH4_HQ_FAR_TAUNT_05	PDLC/PDLC_B3_CH4	哈莉·奎茵	What's keeping you!? Scared to look me in the eye and tell me you're sorry?! Well it won't do you no good. It ends here, Bat!	什么事把你绊住了？！你不敢看着我的眼睛，跟我说对不起吗？！哼，说了也没用。一切到此为止，蝙蝠！
+PDLC_B3_CH4_HQ_FAR_TAUNT_06	PDLC/PDLC_B3_CH4	哈莉·奎茵	You're gonna burn for what you did!	你会为你干的事被烧成灰！
+PDLC_B3_CH4_HQ_FAR_TAUNT_07	PDLC/PDLC_B3_CH4	哈莉·奎茵	If Mister J could see you now, he'd be laughing! Waiting to watch you die!	J先生要是现在能看见你，他会笑出来的！等着看你死！
+PDLC_B3_CH4_BM_SAVED_HQ_TAUNT_01	PDLC/PDLC_B3_CH4_BM_SAVED_HQ_TAUNT	哈莉·奎茵	Can you hear me down there, Bird-boy?	你在下面听得见吗，小鸟？
+PDLC_B3_CH4_BM_SAVED_HQ_TAUNT_02	PDLC/PDLC_B3_CH4_BM_SAVED_HQ_TAUNT	哈莉·奎茵	How does it feel? Do you think he knows he's going to die? I hope so. I want him to know how my Joker felt.	感觉怎么样？你说他知不知道自己快死了？但愿他知道。我要让他知道，我的小丑当时是什么感受。
+PDLC_B3_CH4_BM_SAVED_HQ_TAUNT_03	PDLC/PDLC_B3_CH4_BM_SAVED_HQ_TAUNT	哈莉·奎茵	That's why I get to watch it happen from my secret room. You'll never find us. You don't even know that there's a shipyard here. Do you!?	所以我才能在我的秘密房间里看着。你永远找不到我们。你连这儿有个船厂都不知道。对吧？！
+PDLC_B3_CH4_BM_SAVED_HQ_TAUNT_04	PDLC/PDLC_B3_CH4_BM_SAVED_HQ_TAUNT	囚犯5	Errr. Harley... I errr, think you may have told him...	呃。哈莉……我，呃，觉得你好像已经告诉他了……
+PDLC_B3_CH4_BM_SAVED_HQ_TAUNT_05	PDLC/PDLC_B3_CH4_BM_SAVED_HQ_TAUNT	哈莉·奎茵	You should ignore what I said. I was... I was joking. Yeah, that's it. Bye.	我说的话你别当真。我是……我是开玩笑的。对，就是这样。拜拜。
+PDLC.HARLEY_HEADS/HARLEY_HEADS_01	PDLC/HARLEY_HEADS	哈莉·奎茵	Leave me alone! Do you hear? Leave me alone!	别来烦我！你听见没有？别来烦我！
+PDLC.HARLEY_HEADS/HARLEY_HEADS_02	PDLC/HARLEY_HEADS	哈莉·奎茵	What? I thought I told you chumps to stop bothering me. That doc they made me see told me to get a little me time. He told me it would help me get over... Mister... J.	干吗？我不是告诉过你们这帮傻瓜，别来烦我吗。他们逼我去看的那个医生，叫我给自己留点时间。他说，这样能帮我走出……J……先生的事。
+PDLC.HARLEY_HEADS/HARLEY_HEADS_03	PDLC/HARLEY_HEADS	哈莉·奎茵	Are you guys just plain stupid? I said do not disturb.	你们是真蠢吗？我说了，请勿打扰。
+PDLC.HARLEY_HEADS/HARLEY_HEADS_04	PDLC/HARLEY_HEADS	哈莉·奎茵	Hey, dumb-ass! Yes, you! I want to be left alone. I am working on a plan and I need to make sure that it is the best plan in the world, and I can't do it with you bothering me.	嘿，蠢货！对，就是你！我想一个人待着。我在想一个计划，一定得是全世界最棒的计划，有你们来烦我，我就想不出来。
+PDLC.HARLEY_HEADS/HARLEY_HEADS_05	PDLC/HARLEY_HEADS	哈莉·奎茵	I hope you enjoyed pressing that button, dumb-ass. Now you've made my list. It's a long list of all the people who pissed off me and Mr. J. And... and now he's gone... It's up to me to make you pay!	我希望你按那个按钮按得开心，蠢货。这下你上了我的名单了。这份名单可长了，上面全是惹我和J先生生气的人。现在……现在他不在了……就得靠我来让你们付出代价！
+ADDITIONAL_01	PDLC/ADDITIONAL	哈莉·奎茵	What? Did you think it was gonna be that easy? Well think again, loser! Oh, no! You weren't expecting that, were you?!	怎么？你以为会这么容易？再想想吧，废物！哦，没门儿！你没料到会这样吧？！
+ADDITIONAL_03	PDLC/ADDITIONAL	哈莉·奎茵	Destroy him, my robots.	消灭他，我的机器人们。
+THUG2_Random_COLD_01	PDLC/THUG2_Random	囚犯2	Still cold as hell out here.	这外面还是冷得要命。
+THUG2_Random_COLD_02	PDLC/THUG2_Random	囚犯2	Would it kill Harley to give us something warm to wear?	哈莉给咱们发点暖和的衣服穿，会死吗？
+THUG2_Random_COLD_03	PDLC/THUG2_Random	囚犯2	I am sick of freezing my ass off for this woman.	为了这女人冻得要死，我受够了。
+THUG2_Random_COPS_01	PDLC/THUG2_Random	囚犯2	How come we can't just off the cops and get the hell outta here?	咱们干吗不直接干掉那些警察，赶紧离开这儿？
+THUG2_Random_COPS_02	PDLC/THUG2_Random	囚犯2	Those dumb-ass cops should never have got themselves caught. What happens now is their fault.	那帮蠢货警察，就不该让人抓住。现在出什么事，都怪他们自己。
+THUG2_Random_COPS_03	PDLC/THUG2_Random	囚犯2	Figure Gordon wouldn't be dumb enough to let more of his cops get caught.	我看戈登也不至于傻到，再让他的警察被抓。
+THUG2_Random_STUFF_01	PDLC/THUG2_Random	囚犯2	Man, I've got a bad feeling about all this.	天哪，这事我总有种不好的预感。
+THUG2_Random_STUFF_02	PDLC/THUG2_Random	囚犯2	Harley's still screwed up. No way am I going to piss her off.	哈莉还没缓过来呢。我可不敢惹她发火。
+THUG2_Random_STUFF_03	PDLC/THUG2_Random	囚犯2	If you ask me, Harley should just go get herself some help. Give up on this revenge kick she's on.	要我说，哈莉就该去找人看看病。别再一门心思想着报仇了。
+THUG2_Random_STUFF_04	PDLC/THUG2_Random	囚犯2	Hey, I think I just found a little piece of Strange. Is that his ear? Nah, it's just some piece a rotting meat.	嘿，我好像找到斯特兰奇的一小块了。那是他的耳朵吗？不对，就是块烂肉。
+THUG2_Random_STUFF_05	PDLC/THUG2_Random	囚犯2	I want out of here, first chance I get.	只要有机会，我马上就离开这儿。
+THUG2_Random_STUFF_06	PDLC/THUG2_Random	囚犯2	Still can't believe J's dead. It just don't seem right.	还是不敢相信小丑死了。总觉得不对劲。
+THUG1_Random_COLD_01	PDLC/THUG1_Random	囚犯1	Still here. Still freezing my ass off.	还在这儿。我还是冻得要死。
+THUG1_Random_COLD_02	PDLC/THUG1_Random	囚犯1	Can't we just get this done and get the hell outta Arkham City? I'm freezing here.	咱们能不能赶紧把这事办完，离开阿卡姆之城啊？我快冻死了。
+THUG1_Random_COLD_03	PDLC/THUG1_Random	囚犯1	How cold does it have to be before someone thinks to give us coats?	得冷成什么样，才有人想到给咱们发件外套啊？
+THUG1_Random_COPS_01	PDLC/THUG1_Random	囚犯1	One way or another, those cops are dead.	不管怎么样，那些警察都死定了。
+THUG1_Random_COPS_02	PDLC/THUG1_Random	囚犯1	Never liked cops. Hope Harley sticks it to 'em good.	我一向不喜欢警察。希望哈莉好好收拾收拾他们。
+THUG1_Random_COPS_03	PDLC/THUG1_Random	囚犯1	How come I don't get the chance to off one of those pigs?	怎么就轮不到我来干掉一个条子呢？
+THUG1_Random_STUFF_01	PDLC/THUG1_Random	囚犯1	Batman don't dare show his face round here.	蝙蝠侠不敢在这儿露面的。
+THUG1_Random_STUFF_02	PDLC/THUG1_Random	囚犯1	I don't care what they say. I know Batman killed the Joker. I just know it.	我不管他们怎么说。我知道是蝙蝠侠杀了小丑。我就是知道。
+THUG1_Random_STUFF_03	PDLC/THUG1_Random	囚犯1	C'mon, Harley. Off the pigs and let's get the hell out of here.	快点吧，哈莉。干掉那些条子，咱们赶紧离开这儿。
+THUG1_Random_STUFF_04	PDLC/THUG1_Random	囚犯1	Wonder if Harley's gonna start dating again?	不知道哈莉会不会再找男朋友？
+THUG1_Random_STUFF_05	PDLC/THUG1_Random	囚犯1	If I see Batman, Robin or one of them other do-gooders, I'm sticking a bullet between their eyes.	要是让我看见蝙蝠侠、罗宾，还是哪个多管闲事的，我就往他两眼中间送颗子弹。
+THUG1_Random_STUFF_06	PDLC/THUG1_Random	囚犯1	Can't wait to get out of this place once and for all.	等不及要彻底离开这地方了。
+THUG3_Random_COLD_01	PDLC/THUG3_Random	囚犯3	Did it ever occur to that crazy woman to make these damn outfits a little warmer?	那个疯女人有没有想过，把这些破衣服做得暖和一点？
+THUG3_Random_COLD_02	PDLC/THUG3_Random	囚犯3	So cold.	真冷。
+THUG3_Random_COLD_03	PDLC/THUG3_Random	囚犯3	How come it's always so damn cold here?	这儿怎么老是这么冷？
+THUG3_Random_COPS_01	PDLC/THUG3_Random	囚犯3	Figure those cops are just a trap to get Batman.	我看那些警察就是个陷阱，好引蝙蝠侠上钩。
+THUG3_Random_COPS_02	PDLC/THUG3_Random	囚犯3	Harley's probably killed those cops by now.	哈莉这会儿大概已经把那些警察杀了吧。
+THUG3_Random_COPS_03	PDLC/THUG3_Random	囚犯3	If a cop is stupid enough to come to Arkham City, he deserves all the torture he gets.	哪个警察要是蠢到跑来阿卡姆之城，受什么折磨都是活该。
+THUG3_Random_STUFF_01	PDLC/THUG3_Random	囚犯3	Harley's gone all kinds of crazy since J died.	自从小丑死了，哈莉就疯得没边了。
+THUG3_Random_STUFF_02	PDLC/THUG3_Random	囚犯3	Can't believe that Vicki Vale still wants to report from this place.	真不敢相信，那个维琪·维尔还想在这地方做报道。
+THUG3_Random_STUFF_03	PDLC/THUG3_Random	囚犯3	Wonder if there are any other bad guys round here? Did they all get moved?	不知道这附近还有没有别的坏蛋？他们是不是全都转走了？
+THUG3_Random_STUFF_04	PDLC/THUG3_Random	囚犯3	I hate it here. Sooner I get out the better.	我讨厌这儿。我越早离开越好。
+THUG3_Random_STUFF_05	PDLC/THUG3_Random	囚犯3	No way is Joker dead. I just don't believe it.	小丑不可能死了。我就是不信。
+THUG3_Random_STUFF_06	PDLC/THUG3_Random	囚犯3	Joker's one tricky son of a bitch. He's not dead. It was Clayface, or some kinda mannequin. It must of been.	小丑那混蛋狡猾得很。他没死。死的是泥面人，要么就是什么假人。肯定是。
+THUG5_Random_COLD_01	PDLC/THUG5_Random	囚犯5	So freakin' cold.	真他妈冷。
+THUG5_Random_COLD_02	PDLC/THUG5_Random	囚犯5	If I have to stay out here much longer, figure I'll get frostbite, or worse.	再在外面待下去，我看我要长冻疮了，搞不好更糟。
+THUG5_Random_COLD_03	PDLC/THUG5_Random	囚犯5	Is it summer yet? Oh no. It's just more damn snow.	夏天到了没有？哦，没有。只有更多该死的雪。
+THUG5_Random_COPS_01	PDLC/THUG5_Random	囚犯5	How come I never get to be the one to kill a cop?	怎么从来轮不到我来杀警察？
+THUG5_Random_COPS_02	PDLC/THUG5_Random	囚犯5	Surprised Harley's kept the cops alive this long.	哈莉居然让那些警察活到现在，真稀奇。
+THUG5_Random_COPS_03	PDLC/THUG5_Random	囚犯5	Harley's gone freaking crazy. Those cops don't stand a chance.	哈莉是真他妈疯了。那些警察一点机会都没有。
+THUG5_Random_STUFF_01	PDLC/THUG5_Random	囚犯5	What am I doin' back here?	我怎么又回到这儿来了？
+THUG5_Random_STUFF_02	PDLC/THUG5_Random	囚犯5	Arkham City. Same old craphole.	阿卡姆之城。还是那个老粪坑。
+THUG5_Random_STUFF_03	PDLC/THUG5_Random	囚犯5	This place is full of bad memories. Just reminds me of Batman carrying Joker's body out.	这地方全是不好的回忆。总让我想起蝙蝠侠抱着小丑的尸体出来。
+THUG5_Random_STUFF_04	PDLC/THUG5_Random	囚犯5	Harley's really got it in for the Bat now.	现在哈莉可是恨死那只蝙蝠了。
+THUG5_Random_STUFF_05	PDLC/THUG5_Random	囚犯5	Wonder what happened to Freeze?	不知道急冻人后来怎么样了？
+THUG5_Random_STUFF_06	PDLC/THUG5_Random	囚犯5	Who'd a thought that Bruce Wayne got out of this place alive?	谁想得到，布鲁斯·韦恩居然活着离开了这地方？
+PDLC_OUTSIDE_CH2_BM_searcharea_01	PDLC/PDLC_OUTSIDE_CH2_BM_searcharea	蝙蝠侠	Quinn's thugs were talking about the missing cops. If they were here, they may have left some evidence that I can follow.	奎茵的混混刚才在谈失踪的警察。如果警察来过这里，也许会留下些证据，让我能追踪。
+PDLC_OUTSIDE_CH2_BM_CODES_01	PDLC/PDLC_OUTSIDE_CH2_BM_CODES	蝙蝠侠	That's one code. I need two more.	一组密码到手。我还差两组。
+PDLC_OUTSIDE_CH2_BM_CODES_02	PDLC/PDLC_OUTSIDE_CH2_BM_CODES	蝙蝠侠	One more code and I can break Harley Quinn's security system.	我再拿到一组密码，就能破解哈莉·奎茵的安保系统。
+PDLC_OUTSIDE_CH2_BM_CODES_03	PDLC/PDLC_OUTSIDE_CH2_BM_CODES	蝙蝠侠	That's all the codes. Next stop, Harley Quinn.	密码齐了。下一站，哈莉·奎茵。
+PDLC_OUTSIDE_CH2_BM_CODES_05	PDLC/PDLC_OUTSIDE_CH2_BM_CODES	蝙蝠侠	Without the codes, I can't save the cops.	没有密码，我救不了那些警察。
+PDLC_OUTSIDE_CH2_BM_CODES_06	PDLC/PDLC_OUTSIDE_CH2_BM_CODES	蝙蝠侠	This is useless without the codes. I need to get them first.	没有密码，这东西没用。我得先拿到密码。
+PDLC_STEEL_B1_CH2_Batman_spots_hanging_cop_01	PDLC/PDLC_STEEL_B1_CH2_Batman_spots_hanging_cop	蝙蝠侠	There's one of the cops.	有个警察在那儿。
+PDLC_B3_CH4_BM_examine_bomb_01	PDLC/PDLC_B3_CH4_BM_examine_bomb	蝙蝠侠	The workings of this bomb look familiar.	这颗炸弹的构造看着眼熟。
+PDLC_B3_CH4_BM_examine_bomb_02	PDLC/PDLC_B3_CH4_BM_examine_bomb	蝙蝠侠	I need to shut it down then examine it.	我得先关掉它，再检查。
+BATMAN_help_and_thoughts_KeyCardThug_Help_01	PDLC/BATMAN_help_and_thoughts	蝙蝠侠	He's the one with the code. I can't afford to take him out until he gives me it.	密码在他手里。没拿到之前，我不能放倒他。
+BATMAN_help_and_thoughts_KeyCardThug_Help_02	PDLC/BATMAN_help_and_thoughts	蝙蝠侠	That thug's got the code. I need to leave him until last so that he tells me what I want to know.	那个混混手里有密码。我得把他留到最后，让他告诉我想知道的事。
+BATMAN_help_and_thoughts_Save_cops_01	PDLC/BATMAN_help_and_thoughts	蝙蝠侠	I can't leave until I rescue the cops.	救出警察之前，我不能走。
+BATMAN_help_and_thoughts_Save_cops_02	PDLC/BATMAN_help_and_thoughts	蝙蝠侠	I came here to find the missing cops. I can't leave until they're safe.	我是来找失踪警察的。他们没安全之前，我不能走。
+BATMAN_help_and_thoughts_Bomb_01	PDLC/BATMAN_help_and_thoughts_Bomb	蝙蝠侠	I need to shut down that bomb before leaving.	我得先关掉那颗炸弹再走。
+BATMAN_help_and_thoughts_Robin_Cops_01	PDLC/BATMAN_help_and_thoughts_Robin_Cops	蝙蝠侠	Robin can handle the cops. I need to go after the bombs.	警察交给罗宾就行。我得去处理炸弹。
+BATMAN_help_and_thoughts_Save_cop_01	PDLC/BATMAN_help_and_thoughts_Save_cop	蝙蝠侠	I need to save that cop. They'll kill him if I leave.	我得去救那个警察。我一走，他们就会杀了他。
+ROBIN_help_and_thoughts_BATMAN_in_bubble_01	PDLC/ROBIN_help_and_thoughts	罗宾	Batman's running out of time. I need to get him out of that thing fast.	蝙蝠侠的时间不多了。我得赶紧把他从那东西里弄出来。
+ROBIN_help_and_thoughts_BATMAN_in_bubble_02	PDLC/ROBIN_help_and_thoughts	罗宾	The air's running out in that thing Batman's trapped in. I need to hurry.	困住蝙蝠侠的那东西里，空气快用完了。我得抓紧。
+ROBIN_help_and_thoughts_BUBBLE_BATARANG_01	PDLC/ROBIN_help_and_thoughts	罗宾	The glass won't break. I need to find another way to save him.	玻璃打不破。我得另想办法救他。
+ROBIN_help_and_thoughts_BUBBLE_BATARANG_02	PDLC/ROBIN_help_and_thoughts	罗宾	That glass is too thick. I need to find a different way to free Batman.	玻璃太厚了。我得换个办法救出蝙蝠侠。
+ROBIN_help_and_thoughts_DoorLocked_01	PDLC/ROBIN_help_and_thoughts	罗宾	This door's sealed. I need to find a different route.	这扇门封死了。我得另找条路。
+ROBIN_help_and_thoughts_DoorLocked_02	PDLC/ROBIN_help_and_thoughts	罗宾	I can't get through this way. They've welded the door shut.	我从这儿过不去。他们把门焊死了。
+ROBIN_help_and_thoughts_FIND_Batman_01	PDLC/ROBIN_help_and_thoughts	罗宾	I need to find Batman.	我得找到蝙蝠侠。
+ROBIN_help_and_thoughts_FIND_Batman_02	PDLC/ROBIN_help_and_thoughts	罗宾	Batman's got to be in here somewhere.	蝙蝠侠肯定就在这里面某个地方。
+ROBIN_help_and_thoughts_FIND_Batman_03	PDLC/ROBIN_help_and_thoughts	罗宾	C'mon, Bruce, where are you?	快点啊，布鲁斯，你在哪儿？
+ROBIN_help_and_thoughts_FIND_BATMAN_postbelt_01	PDLC/ROBIN_help_and_thoughts	罗宾	Batman must be nearby, I should keep looking for him.	蝙蝠侠一定就在附近，我该接着找他。
+ROBIN_help_and_thoughts_FIND_BATMAN_postbelt_02	PDLC/ROBIN_help_and_thoughts	罗宾	If he's still alive, Batman needs my help. Harley must have taken his gadgets.	如果蝙蝠侠还活着，那他需要我帮忙。哈莉一定拿走了他的装备。
+ROBIN_help_and_thoughts_FIND_BATMAN_postbelt_03	PDLC/ROBIN_help_and_thoughts	罗宾	The utility belt's defense system stopped the thugs using his kit. Hopefully he is nearby. I need to find him.	万能腰带的防御系统，让那帮混混用不了他的装备。但愿他就在附近。我得找到他。
+ROBIN_help_and_thoughts_SCAN_Bubble_01	PDLC/ROBIN_help_and_thoughts_SCAN_Bubble	罗宾	Damn it. He's trapped in that thing. Looks like he's entered some sort of meditative state. I don't have much time, he's running out of air.	该死。他被困在那东西里了。看样子，他进入了某种冥想状态。我时间不多了，他的空气快用完了。
+ROBIN_help_and_thoughts_SCAN_Dont_Leave_01	PDLC/ROBIN_help_and_thoughts_SCAN_Dont_Leave	罗宾	Do what Batman would do. Don't leave before searching for evidence.	学学蝙蝠侠会怎么做。先找找证据再走。
+ROBIN_help_and_thoughts_SCAN_Key_Reminder_01	PDLC/ROBIN_help_and_thoughts_SCAN_Key_Reminder	罗宾	I need to find Harley Quinn or Batman will die in that thing.	我得找到哈莉·奎茵，不然蝙蝠侠会死在那东西里。
+ROBIN_help_and_thoughts_SCAN_Statue_01	PDLC/ROBIN_help_and_thoughts_SCAN_Statue	罗宾	Harley's built some kind of monument to the Joker and it's stopping me from getting to Batman.	哈莉给小丑造了一座什么纪念碑，害得我没法靠近蝙蝠侠。
+ROBIN_help_and_thoughts_SCAN_switch_01	PDLC/ROBIN_help_and_thoughts_SCAN_switch	罗宾	This security panel appears to control the statue. Batman will die in there if I don't find the key. I guess I should go find Harley Quinn and ask her for it.	这块安保面板好像是控制雕像的。我找不到钥匙，蝙蝠侠就会死在里面。看来我该去找哈莉·奎茵，管她要。

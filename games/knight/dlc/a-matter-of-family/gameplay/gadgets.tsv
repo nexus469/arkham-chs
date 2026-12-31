@@ -1,0 +1,5 @@
+id	scene	speaker	en	zh
+WBGMDLC_Batgirl/GadgetHelp/ActionHack	WBGMDLC_Batgirl/GadgetHelp		Hack	入侵
+WBGMDLC_Batgirl/GadgetHelp/ActionToggle	WBGMDLC_Batgirl/GadgetHelp		Toggle Subroutine	切换子程序
+WBGMDLC_Batgirl/GadgetHelp/ChangeSubroutine	WBGMDLC_Batgirl/GadgetHelp		Switch Subroutine	切换子程序
+WBGMDLC_Batgirl/GadgetHelp/HackDenied	WBGMDLC_Batgirl/GadgetHelp		No Target Available	没有可用目标

@@ -1,0 +1,242 @@
+id	scene	speaker	en	zh
+Demo/UI/Demo	Demo/UI		DEMO	试玩版
+Demo/UI/Exit_Dashboard	Demo/UI		EXIT DEMO	退出试玩版
+Demo/UI/Exit_Dashboard_Confirm	Demo/UI		Are you sure you wish to exit the demo?	确定要退出试玩版吗？
+Frontend/TRC/Checkpoint	Frontend/TRC		Checkpoint	检查点
+Frontend/TRC/DLC_Bad	Frontend/TRC		Downloadable content is damaged or missing.\nUnable to load the Challenge.	可下载内容已损坏或缺失。\n无法载入挑战。
+Frontend/TRC/InfocastError	Frontend/TRC		Unable to connect to the Eidos information server. Please try again later.	无法连接到Eidos信息服务器。请稍后再试。
+Frontend/TRC/Saving	Frontend/TRC		Saving content. Please don't turn off your console.	正在保存内容。请不要关闭主机。
+Frontend/TRC/SavingMsg	Frontend/TRC		Saving	正在保存
+GFxUI/ArmoredBatman/01	GFxUI/ArmoredBatman		Congratulations!!	恭喜！！
+GFxUI/ArmoredBatman/02	GFxUI/ArmoredBatman		Armored Batsuit unlocked for use in Challenge Mode	装甲蝙蝠战衣已解锁，可在挑战模式中使用
+GFxUI/Benchmark/Average	GFxUI/Benchmark		Average	平均
+GFxUI/Benchmark/Benchmark	GFxUI/Benchmark		Benchmark	基准测试
+GFxUI/Benchmark/BenchmarkResults	GFxUI/Benchmark		Benchmark Results (FPS)	基准测试结果（FPS）
+GFxUI/Benchmark/FPS	GFxUI/Benchmark		FPS	FPS
+GFxUI/Benchmark/Maximum	GFxUI/Benchmark		Maximum	最高
+GFxUI/Benchmark/Minimum	GFxUI/Benchmark		Minimum	最低
+GFxUI/Bio/Attributes	GFxUI/Bio		Attributes	特征
+GFxUI/Bio/BaseOfOps	GFxUI/Bio		Base Of Operations	行动基地
+GFxUI/Bio/Close	GFxUI/Bio		Close	关闭
+GFxUI/Bio/Eyes	GFxUI/Bio		Eyes	眼睛
+GFxUI/Bio/Facts	GFxUI/Bio		Facts	资料
+GFxUI/Bio/FirstAppear	GFxUI/Bio		First Appearance	首次登场
+GFxUI/Bio/Hair	GFxUI/Bio		Hair	头发
+GFxUI/Bio/Height	GFxUI/Bio		Height	身高
+GFxUI/Bio/Mystery	GFxUI/Bio		Mystery	谜团
+GFxUI/Bio/Occupation	GFxUI/Bio		Occupation	职业
+GFxUI/Bio/PlayTape	GFxUI/Bio		Play Tape	播放录音带
+GFxUI/Bio/ReadCipher	GFxUI/Bio		Decipher Chronicle	破译编年史
+GFxUI/Bio/RealName	GFxUI/Bio		Real Name	真名
+GFxUI/Bio/Rotate	GFxUI/Bio		Rotate	旋转
+GFxUI/Bio/SelectTape	GFxUI/Bio		Select Tape	选择录音带
+GFxUI/Bio/StopCipher	GFxUI/Bio		Stop Reading	停止阅读
+GFxUI/Bio/StopTape	GFxUI/Bio		Stop Tape	停止录音带
+GFxUI/Bio/Story	GFxUI/Bio		Story	故事
+GFxUI/Bio/Tapes	GFxUI/Bio		Patient Interviews	病人访谈
+GFxUI/Bio/Tapes2	GFxUI/Bio		Deciphered messages	已破译的讯息
+GFxUI/Bio/Title	GFxUI/Bio		Character Bios	人物档案
+GFxUI/Bio/Unknown	GFxUI/Bio		Unknown	未知
+GFxUI/Bio/Unlocked	GFxUI/Bio		Character Bio Unlocked	人物档案已解锁
+GFxUI/Bio/View	GFxUI/Bio		View	查看
+GFxUI/Bio/ViewerUnlocked	GFxUI/Bio		Character Trophy Unlocked	角色奖杯已解锁
+GFxUI/Bio/Weight	GFxUI/Bio		Weight	体重
+GFxUI/Bio/Zoom	GFxUI/Bio		Zoom	缩放
+GFxUI/Frontend/CorruptSave	GFxUI/Frontend		CORRUPT SAVE!	存档损坏！
+GFxUI/Frontend/Menu_Options	GFxUI/Frontend		OPTIONS	选项
+GFxUI/Frontend/Menu_Start	GFxUI/Frontend		PRESS START	按下开始键
+GFxUI/Frontend/SaveGame1	GFxUI/Frontend		SAVED GAME 1	存档 1
+GFxUI/Frontend/SaveGame2	GFxUI/Frontend		SAVED GAME 2	存档 2
+GFxUI/Frontend/SaveGame3	GFxUI/Frontend		SAVED GAME 3	存档 3
+GFxUI/Frontend/SaveGame4	GFxUI/Frontend		SAVED GAME 4	存档 4
+GFxUI/Frontend/SaveGameSelect	GFxUI/Frontend		SAVED GAME SELECT	选择存档
+GFxUI/Frontend/StartNewGame	GFxUI/Frontend		START NEW GAME	开始新游戏
+GFxUI/Global/BareHands	GFxUI/Global		Bare Hands	赤手空拳
+GFxUI/Global/Dagger	GFxUI/Global		Dagger	匕首
+GFxUI/Global/G36c	GFxUI/Global		G36c Rifle	G36c步枪
+GFxUI/Global/Metal Pipe	GFxUI/Global		Metal Pipe	金属管
+GFxUI/Global/New	GFxUI/Global		NEW	新
+GFxUI/Global/Scanning_Enabled	GFxUI/Global		Scanning is Enabled	扫描已启用
+GFxUI/Global/Shock Baton	GFxUI/Global		Shock Baton	电击棒
+GFxUI/Global/Shotgun	GFxUI/Global		Shotgun	霰弹枪
+GFxUI/HUD/Critical	GFxUI/HUD		Critical Strike	精准打击
+GFxUI/HUD/LevelUp	GFxUI/HUD		UPGRADE	升级
+GFxUI/HUD/XP	GFxUI/HUD		XP	经验值
+GFxUI/HUD/XP_Combo_Bonus	GFxUI/HUD		MAX COMBO BONUS	最高连击奖励
+GFxUI/HUD/XP_Variation_Bonus	GFxUI/HUD		VARIATION BONUS	多样性奖励
+GFxUI/Months/1	GFxUI/Months		January	一月
+GFxUI/Months/10	GFxUI/Months		October	十月
+GFxUI/Months/11	GFxUI/Months		November	十一月
+GFxUI/Months/12	GFxUI/Months		December	十二月
+GFxUI/Months/2	GFxUI/Months		Feburary	二月
+GFxUI/Months/3	GFxUI/Months		March	三月
+GFxUI/Months/4	GFxUI/Months		April	四月
+GFxUI/Months/5	GFxUI/Months		May	五月
+GFxUI/Months/6	GFxUI/Months		June	六月
+GFxUI/Months/7	GFxUI/Months		July	七月
+GFxUI/Months/8	GFxUI/Months		August	八月
+GFxUI/Months/9	GFxUI/Months		September	九月
+GFxUI/UI/Time	GFxUI/UI		Time:	时间：
+GFxUI/UI/TimePlayed	GFxUI/UI		Time Played:	游戏时间：
+GFxUI/UI/TotalComplete	GFxUI/UI		Completed	已完成
+GFxUI/UI/TotalScore	GFxUI/UI		TOTAL	总计
+GFxUI/UI/UnlockedChallenges	GFxUI/UI		Unlocked Challenges:	已解锁的挑战：
+GFxUI/UI/UnlockedCharBios	GFxUI/UI		Unlocked Character Bios:	已解锁的人物档案：
+GFxUI/UI/UnlockedCharBios#2	GFxUI/UI		Character Bios:	人物档案：
+GFxUI/UI/Upgrades	GFxUI/UI		Upgrades	升级
+GFxUI/UI/Vibration	GFxUI/UI		VIBRATION	震动
+GFxUI/UI/ViewBio	GFxUI/UI		View Character Bio	查看人物档案
+GFxUI/UI/ViewMap	GFxUI/UI		Location added to map	位置已添加到地图
+GFxUI/UI/ViewUpgrade	GFxUI/UI		View Upgrades	查看升级
+GFxUI/UI/VolumeDialogue	GFxUI/UI		DIALOGUE VOLUME	对白音量
+GFxUI/UI/VolumeMusic	GFxUI/UI		MUSIC VOLUME	音乐音量
+GFxUI/UI/VolumeSFX	GFxUI/UI		SFX VOLUME	音效音量
+GFxUI/UI/Vsync	GFxUI/UI		V-Sync	垂直同步
+GFxUI/UI/Yes	GFxUI/UI		YES	是
+GFxUI/UI/ACCEPT	GFxUI/UI		Accept	接受
+GFxUI/UI/Actions	GFxUI/UI		Actions	动作
+GFxUI/UI/ADJUST	GFxUI/UI		Adjust	调整
+GFxUI/UI/ArmouredBatmanUnlocked	GFxUI/UI		Congratulations! You have unlocked the Armored Batsuit for use in the Challenge Mode.	恭喜！你解锁了装甲蝙蝠战衣，可在挑战模式中使用。
+GFxUI/UI/Autoflow	GFxUI/UI		AUTO COUNTERS	自动反击
+GFxUI/UI/AutoFlowOff	GFxUI/UI		Counters must be performed manually with the counter button.	必须用反击键手动反击。
+GFxUI/UI/AutoFlowOn	GFxUI/UI		Counters are performed automatically on the strike button.	按打击键时会自动反击。
+GFxUI/UI/BiosUnlocked	GFxUI/UI		Character Bios	人物档案
+GFxUI/UI/CameraAssist	GFxUI/UI		Camera Assist	镜头辅助
+GFxUI/UI/CameraAssistHelpText	GFxUI/UI		Camera will track Batman's movement direction automatically when walking or crouching.	步行或蹲下时，镜头会自动跟随蝙蝠侠的移动方向。
+GFxUI/UI/CANCEL	GFxUI/UI		Back	返回
+GFxUI/UI/ChallengeDied	GFxUI/UI		CHALLENGE FAILED	挑战失败
+GFxUI/UI/ChallengeExit	GFxUI/UI		Exit the Challenge?	退出挑战？
+GFxUI/UI/ChallengeMode	GFxUI/UI		CHALLENGE MODE	挑战模式
+GFxUI/UI/ChallengeRetry	GFxUI/UI		Retry Challenge?	重试挑战？
+GFxUI/UI/Challenges	GFxUI/UI		Challenges	挑战
+GFxUI/UI/CharacterBio	GFxUI/UI		CHARACTER BIOS	人物档案
+GFxUI/UI/CharacterViewer	GFxUI/UI		Character Trophies	角色奖杯
+GFxUI/UI/ChooseDifficulty	GFxUI/UI		CHOOSE DIFFICULTY	选择难度
+GFxUI/UI/Close	GFxUI/UI		Close	关闭
+GFxUI/UI/CompletedChallenges	GFxUI/UI		Completed Challenges:	已完成的挑战：
+GFxUI/UI/ConfirmDelete	GFxUI/UI		Are you sure you wish to delete this Save Game?	确定要删除此存档吗？
+GFxUI/UI/Continue	GFxUI/UI		Continue	继续
+GFxUI/UI/ControlConfig	GFxUI/UI		Controller Configuration	手柄配置
+GFxUI/UI/Controls	GFxUI/UI		View Controls	查看操作
+GFxUI/UI/ControlType	GFxUI/UI		Control Type	操作类型
+GFxUI/UI/Credits	GFxUI/UI		Credits	制作人员
+GFxUI/UI/Cycle	GFxUI/UI		Cycle	切换
+GFxUI/UI/DateString	GFxUI/UI		%2d/%2d/%2d	%2d/%2d/%2d
+GFxUI/UI/Defaults	GFxUI/UI		Restore Defaults	恢复默认设置
+GFxUI/UI/Delete	GFxUI/UI		Delete	删除
+GFxUI/UI/DemoChallenge	GFxUI/UI		DEMO CHALLENGE	试玩挑战
+GFxUI/UI/DLCChallengeMode	GFxUI/UI		Downloadable Content	可下载内容
+GFxUI/UI/DLCChallengeModeExtra	GFxUI/UI		Extra Content	额外内容
+GFxUI/UI/DLCMsgArmouredBatman	GFxUI/UI		The Armored Batsuit is available to use in 'Challenge Mode' once you have unlocked Challenges by playing the Story Mode.	在故事模式中解锁挑战后，即可在“挑战模式”中使用装甲蝙蝠战衣。
+GFxUI/UI/DLCMsgJoker	GFxUI/UI		Joker is available to play in 'Challenge Mode' once you have unlocked Challenges by playing the Story Mode.	在故事模式中解锁挑战后，即可在“挑战模式”中使用小丑。
+GFxUI/UI/Easy	GFxUI/UI		EASY	简单
+GFxUI/UI/Exit	GFxUI/UI		EXIT TO DESKTOP	退出到桌面
+GFxUI/UI/ExitFromPause	GFxUI/UI		All unsaved progress will be lost. Are you sure you want to quit the current game?	所有未保存的进度都将丢失。确定要退出当前游戏吗？
+GFxUI/UI/ExitGame	GFxUI/UI		Are you sure you wish to exit?	确定要退出吗？
+GFxUI/UI/FreeFlowCombat	GFxUI/UI		Freeflow Combat	自由流战斗
+GFxUI/UI/GameOver	GFxUI/UI		MISSION FAILED	任务失败
+GFxUI/UI/Gamepad	GFxUI/UI		Xbox 360 Controller for Windows	Windows版Xbox 360手柄
+GFxUI/UI/Gamma	GFxUI/UI		BRIGHTNESS	亮度
+GFxUI/UI/GammaHelpText	GFxUI/UI		The darkened Batman logo on the picture above should only just be visible.	上图中变暗的蝙蝠侠标志应调到刚刚能看见的程度。
+GFxUI/UI/Hard	GFxUI/UI		HARD	困难
+GFxUI/UI/HardDifficultyWarning	GFxUI/UI		Enemies are tougher and have better awareness of Batman's hiding places.\n\nThere is no attack indicator to assist in combat.\n\nThis should only be attempted by players who are experts at Batman: Arkham Asylum, or the very brave!	敌人更强悍，也更善于察觉蝙蝠侠的藏身之处。\n\n没有攻击提示来辅助战斗。\n\n只建议精通《蝙蝠侠：阿卡姆疯人院》的玩家，或非常勇敢的人尝试！
+GFxUI/UI/InfoCastDefault	GFxUI/UI		Welcome to Batman: Arkham Asylum. Greetings from the Infocast messaging system. Not currently able to connect to server...	欢迎来到《蝙蝠侠：阿卡姆疯人院》。Infocast信息系统向你问好。目前无法连接到服务器……
+GFxUI/UI/InvertGlide	GFxUI/UI		INVERT FLIGHT	反转飞行
+GFxUI/UI/InvertLook	GFxUI/UI		INVERT LOOK	反转视角
+GFxUI/UI/InvertRot	GFxUI/UI		INVERT ROTATION	反转旋转
+GFxUI/UI/KeepOptionChanges	GFxUI/UI		Do you want to keep the changed Options?	要保留更改后的选项吗？
+GFxUI/UI/Keyboard	GFxUI/UI		Keyboard	键盘
+GFxUI/UI/KeyboardAlt	GFxUI/UI		Keyboard Alt.	键盘（备选）
+GFxUI/UI/MainMenu	GFxUI/UI		MAIN MENU	主菜单
+GFxUI/UI/Map	GFxUI/UI		MAP	地图
+GFxUI/UI/Mode0	GFxUI/UI		Type-A	A型
+GFxUI/UI/Mode1	GFxUI/UI		Type-B	B型
+GFxUI/UI/Mode2	GFxUI/UI		Type-C	C型
+GFxUI/UI/Move	GFxUI/UI		Move	移动
+GFxUI/UI/Movement	GFxUI/UI		Movement	移动
+GFxUI/UI/New	GFxUI/UI		NEW	新
+GFxUI/UI/NewGame	GFxUI/UI		NEW GAME	新游戏
+GFxUI/UI/NextLoc	GFxUI/UI		Next Location	下一个地点
+GFxUI/UI/No	GFxUI/UI		NO	否
+GFxUI/UI/NoController	GFxUI/UI		Please reconnect the controller.	请重新连接手柄。
+GFxUI/UI/Normal	GFxUI/UI		NORMAL	普通
+GFxUI/UI/Off	GFxUI/UI		OFF	关
+GFxUI/UI/On	GFxUI/UI		ON	开
+GFxUI/UI/Options	GFxUI/UI		OPTIONS	选项
+GFxUI/UI/OptionsAudio	GFxUI/UI		AUDIO OPTIONS	音频选项
+GFxUI/UI/OptionsGame	GFxUI/UI		GAME OPTIONS	游戏选项
+GFxUI/UI/PadOnly	GFxUI/UI		This option only applies to Gamepads.	此选项仅适用于手柄。
+GFxUI/UI/Page	GFxUI/UI		SECTION	章节
+GFxUI/UI/Paused	GFxUI/UI		PAUSED	已暂停
+GFxUI/UI/Play	GFxUI/UI		Play	开始
+GFxUI/UI/PredatorGoals	GFxUI/UI		PREDATOR MEDAL CHALLENGES	猎手奖牌挑战
+GFxUI/UI/PressStart	GFxUI/UI		PRESS START	按下开始键
+GFxUI/UI/PrevLoc	GFxUI/UI		Previous Location	上一个地点
+GFxUI/UI/ProfileSelect	GFxUI/UI		PROFILE SELECT	选择档案
+GFxUI/UI/ProfileStats	GFxUI/UI		PROFILE STATISTICS	档案统计
+GFxUI/UI/Quit	GFxUI/UI		QUIT	退出
+GFxUI/UI/Rank	GFxUI/UI		RANK	名次
+GFxUI/UI/Rank#2	GFxUI/UI		Rank	名次
+GFxUI/UI/Render3D	GFxUI/UI		3D Display	3D显示
+GFxUI/UI/Restart	GFxUI/UI		Restart from Checkpoint	从检查点重新开始
+GFxUI/UI/RestartChallenge	GFxUI/UI		Restart Challenge	重新开始挑战
+GFxUI/UI/RestartYN	GFxUI/UI		All unsaved progress will be lost. Are you sure you want to restart from the last checkpoint?	所有未保存的进度都将丢失。确定要从上一个检查点重新开始吗？
+GFxUI/UI/Resume	GFxUI/UI		RESUME	继续
+GFxUI/UI/Retry	GFxUI/UI		RETRY	重试
+GFxUI/UI/Retry2	GFxUI/UI		Replay Challenge	重玩挑战
+GFxUI/UI/RetryChallenge	GFxUI/UI		Retry from the beginning?	从头重试？
+GFxUI/UI/Riddler	GFxUI/UI		Riddles	谜语
+GFxUI/UI/SavePending	GFxUI/UI		Please wait a moment while game data is saved.	正在保存游戏数据，请稍候。
+GFxUI/UI/Score	GFxUI/UI		Score:	得分：
+GFxUI/UI/Secrets	GFxUI/UI		Secrets:	秘密：
+GFxUI/UI/Secrets#2	GFxUI/UI		Secrets:	秘密：
+GFxUI/UI/Select	GFxUI/UI		Select	选择
+GFxUI/UI/Show	GFxUI/UI		Show	显示
+GFxUI/UI/SignedIn	GFxUI/UI		Signed In:	已登录：
+GFxUI/UI/SixAxis	GFxUI/UI		Motion sensor function	动作感应功能
+GFxUI/UI/Skip	GFxUI/UI		Skip	跳过
+GFxUI/UI/StoryMode	GFxUI/UI		CONTINUE STORY	继续故事
+GFxUI/UI/Subtitles	GFxUI/UI		SUBTITLES	字幕
+GFxUI/UI/SubtitlesLow	GFxUI/UI		Subtitles	字幕
+GFxUI/UI/SubtitleStr0	GFxUI/UI		Subtitles: Off	字幕：关
+GFxUI/UI/SubtitleStr1	GFxUI/UI		Subtitles: On	字幕：开
+GFxUI/UI/TextLabelGOTY	GFxUI/UI		GAME OF THE YEAR	年度版
+GFxUI/UI_MiscMovies/BatMobileAttackWarning	GFxUI/UI_MiscMovies		WARNING: BATMOBILE SENSOR ALERT	警告：蝙蝠车传感器警报
+GFxUI/UI_MiscMovies/HQFilterbody	GFxUI/UI_MiscMovies		Exclude matches not containing chlorophyll	排除不含叶绿素的匹配结果
+GFxUI/UI_MiscMovies/HQFiltermain	GFxUI/UI_MiscMovies		Modifying fingerprint filter	正在调整指纹筛选条件
+GFxUI/UI_MiscMovies/RiddlerLOC	GFxUI/UI_MiscMovies		Riddler broadcast location identified	已查明谜语人广播的位置
+GFxUI/UI_MiscMovies/RiddlerLOCBody	GFxUI/UI_MiscMovies		Apt 1511, 225 O'Neil Avenue, Old Gotham	老哥谭奥尼尔大道225号1511室
+GFxUI/UI_MiscMovies/Riddlertrace	GFxUI/UI_MiscMovies		Tracing broadcast location	正在追踪广播位置
+GFxUI/UI_MiscMovies/RiddlertraceBody	GFxUI/UI_MiscMovies		Signal encrypted with 512-bit cipher	信号采用512位加密
+GFxUI/UI_MiscMovies/Riddlerupload	GFxUI/UI_MiscMovies		Uploading location to Gotham City PD	正在向GCPD上传位置
+GFxUI/UI_MiscMovies/RiddlerUploadBody	GFxUI/UI_MiscMovies		Apt 1511, 225 O'Neil Avenue, Old Gotham	老哥谭奥尼尔大道225号1511室
+GFxUI/UI_MiscMovies/YoungFilterbody	GFxUI/UI_MiscMovies		Exclude matches older than 60 minutes based on degradation	根据降解程度，排除超过60分钟的匹配结果
+GFxUI/UI_MiscMovies/YoungFiltermain	GFxUI/UI_MiscMovies		Modifying fingerprint filter	正在调整指纹筛选条件
+Presence/Presence/Frontend	Presence/Presence		In the Front End	在开始画面
+Presence/Presence/Idle	Presence/Presence		Idle	闲置
+Presence/Presence/StoryMode	Presence/Presence		Story Mode	故事模式
+Presence/Presence_Challenge/Challenge_Combat	Presence/Presence_Challenge		Combat Challenge	格斗挑战
+Presence/Presence_Challenge/Challenge_Predator	Presence/Presence_Challenge		Predator Challenge	猎手挑战
+Presence/Presence_Story/Admin	Presence/Presence_Story		Arkham Administration	阿卡姆行政楼
+Presence/Presence_Story/Cave	Presence/Presence_Story		Catacombs	地下墓穴
+Presence/Presence_Story/Cell	Presence/Presence_Story		Extreme Incarceration	特级禁闭区
+Presence/Presence_Story/Garden	Presence/Presence_Story		Botanical Glasshouse	植物温室
+Presence/Presence_Story/Max	Presence/Presence_Story		Intensive Treatment	强化治疗区
+Presence/Presence_Story/Medical	Presence/Presence_Story		Medical Facility	医疗大楼
+Presence/Presence_Story/Overworld	Presence/Presence_Story		Arkham Island	阿卡姆岛
+Presence/Presence_Story/Visitor	Presence/Presence_Story		Visitor Center	访客中心
+PC/UI/AltF4Exit	PC/UI		Are you sure you wish to Exit the Game? Any unsaved progress will be lost.	确定要退出游戏吗？所有未保存的进度都将丢失。
+PC/UI/BmLauncherInfo	PC/UI		To change controls and display settings, right click the game icon in Windows Vista and select Launcher, or select Game Setup from the Start menu in Windows XP.	要更改操作和显示设置，请在Windows Vista中右键点击游戏图标并选择“启动器”，或在Windows XP的“开始”菜单中选择“游戏设置”。
+PC/UI/CorruptSave	PC/UI		The save is corrupt. Please delete it.	存档已损坏。请将其删除。
+PC/UI/DLCNeedsLoggedIn	PC/UI		You need to be signed into a LIVE Profile to access Downloadable Content.	需要登录LIVE档案，才能使用可下载内容。
+PC/UI/ExitToDesktopMsg	PC/UI		Are you sure you wish to exit to desktop?	确定要退出到桌面吗？
+PC/UI/LeaderboardFetch	PC/UI		Retrieving Leaderboard Results.	正在获取排行榜结果。
+PC/UI/LeaderboardFetchError	PC/UI		Failed to retrieve Leaderboard Results.	获取排行榜结果失败。
+PC/UI/LeaderboardNotOnline	PC/UI		You need to be connected to LIVE to access the leaderboards.	需要连接LIVE，才能查看排行榜。
+PC/UI/Marketplace	PC/UI		LIVE Marketplace	LIVE市场
+PC/UI/NeedFreespace	PC/UI		Insufficient free space to create a new save game.	可用空间不足，无法创建新的游戏存档。
+PC/UI/NoDLCPresent	PC/UI		New downloadable content available. Connect to LIVE Marketplace to download.	有新的可下载内容。请连接LIVE市场下载。
+PC/UI/NoDLCPresentSoon	PC/UI		Connect to LIVE Marketplace to download additional content.	请连接LIVE市场，下载更多内容。
+PC/UI/OnlineDisabled	PC/UI		Online service is disabled due to parental control restrictions.	由于家长控制限制，在线服务已停用。
+PC/UI/PressStart	PC/UI		Click to Start	点击开始
+PC/UI/SavingDesc	PC/UI		INFORMATION ONLY:\nThis game supports Autosave and this icon will appear whenever game data is being saved.\n\nPlease do not turn off your computer while this icon is visible.	提示：\n本游戏支持自动保存，保存游戏数据时会出现此图标。\n\n显示此图标时，请不要关闭计算机。

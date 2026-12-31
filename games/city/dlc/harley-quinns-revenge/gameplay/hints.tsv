@@ -1,0 +1,7 @@
+id	scene	speaker	en	zh
+FRONTEND/HelpText/PDLCBMCage	FRONTEND/HelpText		Examine Cage	检查笼子
+FRONTEND/HelpText/PDLCBombs	FRONTEND/HelpText		Scanning for bomb detonation frequencies	正在扫描炸弹引爆频率
+FRONTEND/HelpText/PDLCCardReader	FRONTEND/HelpText		Examine Security Panel	检查安保面板
+FRONTEND/HelpText/PDLCDisarmBomb	FRONTEND/HelpText		Disarm Bomb	拆除炸弹
+FRONTEND/HelpText/PDLCHarleyInform	FRONTEND/HelpText		Take out all thugs EXCEPT Harley informant to interrogate him	解决所有混混，只留下哈莉的线人来审问
+FRONTEND/HelpText/PDLCSaveBM	FRONTEND/HelpText		Free Batman	救出蝙蝠侠

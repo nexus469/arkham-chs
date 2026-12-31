@@ -1,0 +1,181 @@
+id	scene	speaker	en	zh
+DLC0/Challenge/C25_Desc	DLC0/Challenge		Get the highest score you can against this inmate onslaught.	迎战蜂拥而来的囚犯，尽量拿到最高分。
+DLC0/Challenge/C25_Title	DLC0/Challenge		Totally Insane	彻底疯狂
+DLC0/Challenge/C26_Title	DLC0/Challenge		Nocturnal Hunter	夜行猎人
+DLC0/Challenge/C27_Title	DLC0/Challenge		Heart of Darkness	黑暗之心
+DLC0/Challenge/C28_Title	DLC0/Challenge		Hothouse Prey	温室猎物
+DLC0/Challenge/C29_Title	DLC0/Challenge		Crime Alley	犯罪巷
+DLC0/Challenge/C30_Desc	DLC0/Challenge		How long can you survive in Scarecrow's world without taking a single blow?	在稻草人的世界里，你能毫发无伤地坚持多久？
+DLC0/Challenge/C30_Title	DLC0/Challenge		Scarecrow Nightmare	稻草人噩梦
+DLC1/Challenge/C25_Desc	DLC1/Challenge		Get the highest score you can against this inmate onslaught.	迎战蜂拥而来的囚犯，尽量拿到最高分。
+DLC1/Challenge/C25_Title	DLC1/Challenge		Totally Insane	彻底疯狂
+DLC1/Challenge/C26_Title	DLC1/Challenge		Nocturnal Hunter	夜行猎人
+DLC1/Challenge/PackName	DLC1/Challenge		(Insane Night Map Pack)	（疯狂之夜地图包）
+DLC2/Challenge/C29_Title	DLC2/Challenge		Crime Alley	犯罪巷
+DLC2/Challenge/PackName	DLC2/Challenge		(Crime Alley Challenge Map)	（犯罪巷挑战地图）
+DLC3/Challenge/C30_Desc	DLC3/Challenge		How long can you survive in Scarecrow's world without taking a single blow?	在稻草人的世界里，你能毫发无伤地坚持多久？
+DLC3/Challenge/C30_Title	DLC3/Challenge		Scarecrow Nightmare	稻草人噩梦
+DLC3/Challenge/PackName	DLC3/Challenge		(The Scarecrow Challenge Map)	（稻草人挑战地图）
+DLC6/Challenge/C27_Title	DLC6/Challenge		Heart of Darkness	黑暗之心
+DLC6/Challenge/C28_Title	DLC6/Challenge		Hothouse Prey	温室猎物
+DLC6/Challenge/PackName	DLC6/Challenge		(Prey in the Darkness Map Pack)	（黑暗猎物地图包）
+GFxUI/Challenge/Predgoal_21	GFxUI/Challenge		Round the bend	转角遇袭
+GFxUI/Challenge/Predgoal_22	GFxUI/Challenge		Smash landing	强行着陆
+GFxUI/Challenge/Predgoal_23	GFxUI/Challenge		Hang time	倒挂时刻
+GFxUI/Challenge/Predgoal_24	GFxUI/Challenge		Break your fall	有人垫背
+GFxUI/Challenge/Predgoal_25	GFxUI/Challenge		Hit and run	打了就跑
+GFxUI/Challenge/Predgoal_26	GFxUI/Challenge		Crash landing	从天而降
+GFxUI/Challenge/Predgoal_27	GFxUI/Challenge		Shock tactics	惊吓战术
+GFxUI/Challenge/Predgoal_28	GFxUI/Challenge		Watch your step	小心脚下
+GFxUI/Challenge/Predgoal_29	GFxUI/Challenge		Pre-emptive Strike	先发制人
+GFxUI/Challenge/Predgoal_3	GFxUI/Challenge		Crowd control	人群控制
+GFxUI/Challenge/Predgoal_30	GFxUI/Challenge		Three Strikes	三振出局
+GFxUI/Challenge/Predgoal_31	GFxUI/Challenge		Bullet Proof	刀枪不入
+GFxUI/Challenge/Predgoal_32	GFxUI/Challenge		Last Man Standing	最后一人
+GFxUI/Challenge/Predgoal_33	GFxUI/Challenge		What Goes Up	有上必有下
+GFxUI/Challenge/Predgoal_34	GFxUI/Challenge		Smash and Grab	破窗擒贼
+GFxUI/Challenge/Predgoal_4	GFxUI/Challenge		Two for two	两发两中
+GFxUI/Challenge/Predgoal_5	GFxUI/Challenge		Three for three	三发三中
+GFxUI/Challenge/Predgoal_6	GFxUI/Challenge		Break through	破窗而入
+GFxUI/Challenge/Predgoal_7	GFxUI/Challenge		Fall guy	拉人下马
+GFxUI/Challenge/Predgoal_8	GFxUI/Challenge		Tug of war	拔河
+GFxUI/Challenge/Predgoal_9	GFxUI/Challenge		Chain reaction	连锁反应
+GFxUI/Challenge/PredGoalDesc_0	GFxUI/Challenge		Explode a weak wall into a henchman to knock him out.	炸开脆弱的墙壁，击昏一名手下。
+GFxUI/Challenge/PredGoalDesc_1	GFxUI/Challenge		Knock down a henchman with a Batarang and then take him down.	用蝙蝠镖打倒一名手下，再将其击倒。
+GFxUI/Challenge/PredGoalDesc_10	GFxUI/Challenge		Kick 3 henchmen in one move using the Line Launcher.	用绳索发射器一次踢中3名手下。
+GFxUI/Challenge/PredGoalDesc_11	GFxUI/Challenge		Knock down 3 henchmen with one Remote Control Batarang (Upgrade required).	用一枚遥控蝙蝠镖打倒3名手下（需升级）。
+GFxUI/Challenge/PredGoalDesc_12	GFxUI/Challenge		Use the Sonic Shock Batarang to pacify a henchman (Upgrade required).	用音波电击蝙蝠镖制服一名手下（需升级）。
+GFxUI/Challenge/PredGoalDesc_13	GFxUI/Challenge		Use the Triple Batarang to knock down 3 henchmen with one throw (Upgrade required).	投掷一次三重蝙蝠镖，打倒3名手下（需升级）。
+GFxUI/Challenge/PredGoalDesc_14	GFxUI/Challenge		Use the Line Launcher to kick a henchman off an edge and knock him out.	用绳索发射器把一名手下踢下边缘，将其击昏。
+GFxUI/Challenge/PredGoalDesc_15	GFxUI/Challenge		Jump out of a floor grate and take down a henchman.	跃出地板格栅，击倒一名手下。
+GFxUI/Challenge/PredGoalDesc_16	GFxUI/Challenge		Using the Ultra Batclaw, pull the floor out from under a henchman.	用强力蝙蝠爪抽走一名手下脚下的地板。
+GFxUI/Challenge/PredGoalDesc_17	GFxUI/Challenge		Using the Ultra Batclaw, pull the floor out from under 2 henchmen.	用强力蝙蝠爪抽走2名手下脚下的地板。
+GFxUI/Challenge/PredGoalDesc_18	GFxUI/Challenge		Using the Ultra Batclaw, pull the floor out from under 3 henchmen.	用强力蝙蝠爪抽走3名手下脚下的地板。
+GFxUI/Challenge/PredGoalDesc_19	GFxUI/Challenge		Sneak up behind a henchman and perform a Silent Takedown.	悄悄绕到一名手下背后，施展一次无声击倒。
+GFxUI/Challenge/PredGoalDesc_2	GFxUI/Challenge		Glide kick a henchman and then knock him out on the ground.	用滑翔踢踢中一名手下，再趁他倒地时将其击昏。
+GFxUI/Challenge/PredGoalDesc_20	GFxUI/Challenge		While hanging from a ledge, grab a henchman and pull him off the ledge.	悬挂在边缘时，抓住一名手下，把他拉下边缘。
+GFxUI/Challenge/PredGoalDesc_21	GFxUI/Challenge		Use Corner Cover to hide and then take down an approaching henchman.	用转角掩体藏身，再击倒靠近的手下。
+GFxUI/Challenge/PredGoalDesc_22	GFxUI/Challenge		Smash through a glass ceiling onto a henchman below to take him down.	撞破玻璃天花板，落到下方的手下身上，将其击倒。
+GFxUI/Challenge/PredGoalDesc_23	GFxUI/Challenge		Perform an Inverted Takedown from a vantage point (Upgrade required).	从制高点施展一次倒挂击倒（需升级）。
+GFxUI/Challenge/PredGoalDesc_24	GFxUI/Challenge		Drop down on top of a henchman and then knock him out on the ground.	落到一名手下身上，再趁他倒地时将其击昏。
+GFxUI/Challenge/ArmouredBatman	GFxUI/Challenge		Batman (Armored)	蝙蝠侠（装甲）
+GFxUI/Challenge/Batman	GFxUI/Challenge		Batman	蝙蝠侠
+GFxUI/Challenge/ByFriends	GFxUI/Challenge		Friends Only	仅好友
+GFxUI/Challenge/ByRank	GFxUI/Challenge		Top 100	前100名
+GFxUI/Challenge/C1_Title	GFxUI/Challenge		Maximum Punishment	最大惩罚
+GFxUI/Challenge/C10_Title	GFxUI/Challenge		Intensive Treatment (Extreme)	强化治疗区（极限）
+GFxUI/Challenge/C11_Title	GFxUI/Challenge		Silent Knight	静夜骑士
+GFxUI/Challenge/C12_Title	GFxUI/Challenge		Silent Knight (Extreme)	静夜骑士（极限）
+GFxUI/Challenge/C13_Title	GFxUI/Challenge		Sewer Bat	下水道蝙蝠
+GFxUI/Challenge/C14_Title	GFxUI/Challenge		Sewer Bat (Extreme)	下水道蝙蝠（极限）
+GFxUI/Challenge/C15_Title	GFxUI/Challenge		Record Breaker	破纪录者
+GFxUI/Challenge/C16_Title	GFxUI/Challenge		Record Breaker (Extreme)	破纪录者（极限）
+GFxUI/Challenge/C17_Title	GFxUI/Challenge		Shock and Awe	震慑
+GFxUI/Challenge/C18_Title	GFxUI/Challenge		Shock and Awe (Extreme)	震慑（极限）
+GFxUI/Challenge/C19_Title	GFxUI/Challenge		Survival Tactics	生存战术
+GFxUI/Challenge/C2_Title	GFxUI/Challenge		Paging Dr. Joker	呼叫小丑医生
+GFxUI/Challenge/C20_Title	GFxUI/Challenge		Survival Tactics (Extreme)	生存战术（极限）
+GFxUI/Challenge/C21_Title	GFxUI/Challenge		Rumble in the Jungle	丛林乱斗
+GFxUI/Challenge/C22_Title	GFxUI/Challenge		Rumble in the Jungle (Extreme)	丛林乱斗（极限）
+GFxUI/Challenge/C23_Title	GFxUI/Challenge		Invisible Predator	隐形猎手
+GFxUI/Challenge/C24_Title	GFxUI/Challenge		Invisible Predator (Extreme)	隐形猎手（极限）
+GFxUI/Challenge/C3_Title	GFxUI/Challenge		Gutter Tactics	阴沟战术
+GFxUI/Challenge/C30_Desc0	GFxUI/Challenge		How long can you survive in Scarecrow's world?	在稻草人的世界里，你能坚持多久？
+GFxUI/Challenge/C30_Title	GFxUI/Challenge		Scarecrow Nightmare	稻草人噩梦
+GFxUI/Challenge/C4_Title	GFxUI/Challenge		Administered Pain	疼痛处方
+GFxUI/Challenge/C5_Title	GFxUI/Challenge		Caged Fighter	笼中斗士
+GFxUI/Challenge/C6_Title	GFxUI/Challenge		Hell's Hacienda	地狱庄园
+GFxUI/Challenge/C7_Title	GFxUI/Challenge		Giggles in the Gardens	植物园傻笑
+GFxUI/Challenge/C8_Title	GFxUI/Challenge		Cavern of Love	爱之洞穴
+GFxUI/Challenge/C9_Title	GFxUI/Challenge		Intensive Treatment	强化治疗区
+GFxUI/Challenge/ChallengeBonus	GFxUI/Challenge		Perfect Knight Bonus	完美骑士奖励
+GFxUI/Challenge/ChangeCharacter	GFxUI/Challenge		Change Character	更换角色
+GFxUI/Challenge/ChooseWeapon	GFxUI/Challenge		Choose your character...	选择你的角色……
+GFxUI/Challenge/Close	GFxUI/Challenge		Back	返回
+GFxUI/Challenge/Comingsoon	GFxUI/Challenge		COMING SOON!	即将推出！
+GFxUI/Challenge/CurrentRankings	GFxUI/Challenge		Current Rankings	当前排名
+GFxUI/Challenge/DarkKnightBonus	GFxUI/Challenge		Dark Knight Bonus	黑暗骑士奖励
+GFxUI/Challenge/Downloadable_Desc	GFxUI/Challenge		Downloadable Content, which is not yet available.	尚未推出的可下载内容。
+GFxUI/Challenge/Downloadable_Title	GFxUI/Challenge		Downloadable	可下载
+GFxUI/Challenge/EndlessBonus	GFxUI/Challenge		Flawless Freeflow Bonus	完美自由流奖励
+GFxUI/Challenge/FindMe	GFxUI/Challenge		My Rank	我的排名
+GFxUI/Challenge/Joker	GFxUI/Challenge		Joker	小丑
+GFxUI/Challenge/Joker_ChallengeBonus	GFxUI/Challenge		Last Laugh Bonus	最后一笑奖励
+GFxUI/Challenge/Joker_DarkKnightBonus	GFxUI/Challenge		Who's Smiling Now? Bonus	“现在谁在笑？”奖励
+GFxUI/Challenge/Joker_EndlessBonus	GFxUI/Challenge		Flawless Freeflow Bonus	完美自由流奖励
+GFxUI/Challenge/Joker_VariationBonus	GFxUI/Challenge		Variation Bonus	多样性奖励
+GFxUI/Challenge/JokerCombat	GFxUI/Challenge		Take down the Arkham guards while scoring as many points as possible.	击倒阿卡姆警卫，尽量拿到最高分。
+GFxUI/Challenge/JokerPredator	GFxUI/Challenge		Defeat the Arkham guards as quickly as possible.	以最快的速度击败阿卡姆警卫。
+GFxUI/Challenge/Leaderboard	GFxUI/Challenge		Leaderboard	排行榜
+GFxUI/Challenge/LeaderboardEmpty	GFxUI/Challenge		This Leaderboard is currently empty.	此排行榜目前为空。
+GFxUI/Challenge/LeaderboardNoRanking	GFxUI/Challenge		You have not recorded a result on this Leaderboard yet.	你在此排行榜上还没有成绩。
+GFxUI/Challenge/LeaderboardTitleFriends	GFxUI/Challenge		Leaderboard - Friends Only	排行榜 - 仅好友
+GFxUI/Challenge/LeaderboardTitleMe	GFxUI/Challenge		Leaderboard - My Rank	排行榜 - 我的排名
+GFxUI/Challenge/LeaderboardTitleRanked	GFxUI/Challenge		Leaderboard - Top 100	排行榜 - 前100名
+GFxUI/Challenge/Locked_Desc	GFxUI/Challenge		This Challenge is currently locked.	此挑战目前未解锁。
+GFxUI/Challenge/Locked_Title	GFxUI/Challenge		Locked	未解锁
+GFxUI/Challenge/LockedCharacter	GFxUI/Challenge		Unavailable	不可用
+GFxUI/Challenge/MedEasyPred	GFxUI/Challenge		Medical Predator	医疗大楼猎手
+GFxUI/Challenge/MedHardPred	GFxUI/Challenge		Medical Predator (Extreme)	医疗大楼猎手（极限）
+GFxUI/Challenge/New	GFxUI/Challenge		NEW!	新！
+GFxUI/Challenge/NewHighScore	GFxUI/Challenge		NEW HIGH SCORE!	新的最高分！
+GFxUI/Challenge/NewLeaderboardScore	GFxUI/Challenge		NEW PERSONAL BEST!	刷新个人最佳！
+GFxUI/Challenge/Next	GFxUI/Challenge		Next	下一个
+GFxUI/Challenge/PredatorComplete	GFxUI/Challenge		CHALLENGE COMPLETE	挑战完成
+GFxUI/Challenge/Predgoal_0	GFxUI/Challenge		Blast zone	爆破区
+GFxUI/Challenge/Predgoal_1	GFxUI/Challenge		Mind your head	小心脑袋
+GFxUI/Challenge/Predgoal_10	GFxUI/Challenge		Domino effect	多米诺效应
+GFxUI/Challenge/Predgoal_11	GFxUI/Challenge		Three in a row	三个一排
+GFxUI/Challenge/Predgoal_12	GFxUI/Challenge		Sonic boom	音爆
+GFxUI/Challenge/Predgoal_13	GFxUI/Challenge		The magic number	神奇数字
+GFxUI/Challenge/Predgoal_14	GFxUI/Challenge		Kick off	开踢
+GFxUI/Challenge/Predgoal_15	GFxUI/Challenge		Grate moves	格外精彩
+GFxUI/Challenge/Predgoal_16	GFxUI/Challenge		Come on down	下来吧
+GFxUI/Challenge/Predgoal_17	GFxUI/Challenge		Two for the price of one	买一送一
+GFxUI/Challenge/Predgoal_18	GFxUI/Challenge		Three fall	三人落地
+GFxUI/Challenge/Predgoal_19	GFxUI/Challenge		Silence is golden	沉默是金
+GFxUI/Challenge/Predgoal_2	GFxUI/Challenge		Aerial assault	空中突袭
+GFxUI/Challenge/Predgoal_20	GFxUI/Challenge		Over the ledge	越过边缘
+GFxUI/Challenge/PredGoalDesc_25	GFxUI/Challenge		Punch an armed henchman.	拳击一名持枪的手下。
+GFxUI/Challenge/PredGoalDesc_26	GFxUI/Challenge		Use the Ultra Batclaw to pull a wall down on a henchman.	用强力蝙蝠爪拉倒墙壁，砸中一名手下。
+GFxUI/Challenge/PredGoalDesc_27	GFxUI/Challenge		Appear out of nowhere to surprise a terrified henchman.	突然现身，吓到一名惊恐的手下。
+GFxUI/Challenge/PredGoalDesc_28	GFxUI/Challenge		Spray the Explosive Gel on the floor to stun a patrolling henchman (Auto Proximity Detonation required).	把爆炸凝胶喷在地上，震晕一名巡逻的手下（需自动感应引爆）。
+GFxUI/Challenge/PredGoalDesc_29	GFxUI/Challenge		Take down the high security henchman (in red) first.	先击倒高危手下（红色）。
+GFxUI/Challenge/PredGoalDesc_3	GFxUI/Challenge		Take down 3 henchmen at once with one wall using Explosive Gel.	用爆炸凝胶炸开一面墙，一次击倒3名手下。
+GFxUI/Challenge/PredGoalDesc_30	GFxUI/Challenge		Punch any three different armed henchmen.	拳击三名不同的持枪手下。
+GFxUI/Challenge/PredGoalDesc_31	GFxUI/Challenge		Take down all of the henchmen without taking damage.	毫发无伤地击倒所有手下。
+GFxUI/Challenge/PredGoalDesc_32	GFxUI/Challenge		Take down the high security henchman (in red) last.	最后击倒高危手下（红色）。
+GFxUI/Challenge/PredGoalDesc_33	GFxUI/Challenge		When a henchman climbs to the top of a ladder, send him flying back down.	等一名手下爬到梯子顶端，再把他打飞下去。
+GFxUI/Challenge/PredGoalDesc_34	GFxUI/Challenge		Perform an Inverted Takedown from a vantage point through the glass ceiling (Upgrade required).	从制高点穿过玻璃天花板，施展一次倒挂击倒（需升级）。
+GFxUI/Challenge/PredGoalDesc_4	GFxUI/Challenge		Take down 2 henchmen with 2 different walls at once using Explosive Gel.	用爆炸凝胶同时炸开2面不同的墙，击倒2名手下。
+GFxUI/Challenge/PredGoalDesc_5	GFxUI/Challenge		Take down 3 henchmen with 3 different walls at once using Explosive Gel.	用爆炸凝胶同时炸开3面不同的墙，击倒3名手下。
+GFxUI/Challenge/PredGoalDesc_6	GFxUI/Challenge		Line Launch through a window into a henchman on the other side.	用绳索发射器穿过窗户，撞上另一侧的手下。
+GFxUI/Challenge/PredGoalDesc_7	GFxUI/Challenge		Batclaw a henchman and pull him off a walkway to take him down.	用蝙蝠爪钩住一名手下，把他拉下走道，将其击倒。
+GFxUI/Challenge/PredGoalDesc_8	GFxUI/Challenge		Use the Ultra Batclaw to pull 3 henchmen off a walkway at once, taking them all out.	用强力蝙蝠爪一次把3名手下拉下走道，将他们全部解决。
+GFxUI/Challenge/PredGoalDesc_9	GFxUI/Challenge		Kick 2 henchmen in one move using the Line Launcher.	用绳索发射器一次踢中2名手下。
+GFxUI/Challenge/PredObj	GFxUI/Challenge		Take down all escaped henchmen as quickly as possible.	以最快的速度击倒所有逃脱的手下。
+GFxUI/Challenge/PredObj_Hard	GFxUI/Challenge		Take down all escaped henchmen as quickly as possible without taking damage.	毫发无伤，以最快的速度击倒所有逃脱的手下。
+GFxUI/Challenge/PredObj_Joker	GFxUI/Challenge		Take down all the Arkham guards to escape the asylum.	击倒所有阿卡姆警卫，逃出疯人院。
+GFxUI/Challenge/Previous	GFxUI/Challenge		Previous	上一个
+GFxUI/Challenge/Score	GFxUI/Challenge		Score	得分
+GFxUI/Challenge/Select	GFxUI/Challenge		Select	选择
+GFxUI/Challenge/ShowGamerCard	GFxUI/Challenge		Gamer Card	玩家卡
+GFxUI/Challenge/Start	GFxUI/Challenge		Start	开始
+GFxUI/Challenge/Stats	GFxUI/Challenge		Status	状态
+GFxUI/Challenge/TotalTime	GFxUI/Challenge		Time Taken	用时
+GFxUI/Challenge/Unlocked	GFxUI/Challenge		Challenge Unlocked	挑战已解锁
+GFxUI/Challenge/VariationBonus	GFxUI/Challenge		Variation Bonus	多样性奖励
+GFxUI/Challenge/View	GFxUI/Challenge		View	查看
+GFxUI/Challenge/Wave	GFxUI/Challenge		ROUND	回合
+GFxUI/Challenge/WaveCompleted	GFxUI/Challenge		ROUND COMPLETE	回合完成
+GFxUI/Challenge/WavesAllCompleted	GFxUI/Challenge		ALL ROUNDS COMPLETE	所有回合完成
+GFxUI/CombatFlow/Complete	GFxUI/CombatFlow		Challenge Complete	挑战完成
+GFxUI/CombatFlow/Failed	GFxUI/CombatFlow		Challenge Failed	挑战失败
+GFxUI/CombatFlow/HealthChallenge	GFxUI/CombatFlow		Perfect Knight Bonus	完美骑士奖励
+GFxUI/CombatFlow/HealthWave	GFxUI/CombatFlow		Dark Knight Bonus	黑暗骑士奖励
+GFxUI/CombatFlow/Total	GFxUI/CombatFlow		Total Score	总分
+GFxUI/CombatFlow/Wave1	GFxUI/CombatFlow		Round 1	第1回合
+GFxUI/CombatFlow/Wave2	GFxUI/CombatFlow		Round 2	第2回合
+GFxUI/CombatFlow/Wave3	GFxUI/CombatFlow		Round 3	第3回合
+GFxUI/CombatFlow/Wave4	GFxUI/CombatFlow		Round 4	第4回合
+GFxUI/CombatFlow/WaveComplete	GFxUI/CombatFlow		Round Complete	回合完成

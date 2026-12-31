@@ -1,0 +1,67 @@
+id	scene	speaker	en	zh
+hud_detectivevision_scanheader_button	扫描说明		BUTTON	按钮
+hud_detectivevision_scanheader_ceilinggrate	扫描说明		CEILING GRATE	天花板格栅
+hud_detectivevision_scanheader_electricbarrier	扫描说明		ELECTRIC BARRIER	电力屏障
+hud_detectivevision_scanheader_electriccontrolpanel	扫描说明		ELECTRIC CONTROL PANEL	电力控制面板
+hud_detectivevision_scanheader_electricfloor	扫描说明		ELECTRIFIED FLOOR	通电地板
+hud_detectivevision_scanheader_fireextinguisher	扫描说明		FIRE EXTINGUISHER	灭火器
+hud_detectivevision_scanheader_floorgrate	扫描说明		FLOOR GRATE	地板格栅
+hud_detectivevision_scanheader_fragile	扫描说明		FRAGILE	易碎
+hud_detectivevision_scanheader_gadgetpod	扫描说明		DROP POD	空投舱
+hud_detectivevision_scanheader_heartbeatmonitor	扫描说明		HEARTBEAT MONITORS	心率监测器
+hud_detectivevision_scanheader_lever	扫描说明		LEVER	拉杆
+hud_detectivevision_scanheader_limpetlock	扫描说明		TUNGSTEN ALLOY LOCK	钨合金锁
+hud_detectivevision_scanheader_maxsecbunkerdoor	扫描说明		HIGH SECURITY DOOR	高度戒备门
+hud_detectivevision_scanheader_proximitymine	扫描说明		PROXIMITY MINE	感应地雷
+hud_detectivevision_scanheader_punchdoor	扫描说明		SOFT WOOD PANELLING	脆弱木墙板
+hud_detectivevision_scanheader_securitylock	扫描说明		SECURITY LOCK	安全锁
+hud_detectivevision_scanheader_shockglovesbox	扫描说明		ELECTRIC CAPACITOR	电容器
+hud_detectivevision_scanheader_shockglovesnodes	扫描说明		CAPACITOR NODES	电容器节点
+hud_detectivevision_scanheader_structuralweakness	扫描说明		STRUCTURAL WEAKNESS	结构脆弱处
+hud_detectivevision_scanheader_thermalgoggles	扫描说明		THERMAL GOGGLES	热成像护目镜
+hud_detectivevision_scanheader_vantagepoint	扫描说明		VANTAGE POINT	制高点
+hud_detectivevision_scanheader_wallgrate	扫描说明		WALL GRATE	墙面格栅
+hud_detectivevision_scanheader_weaponscrate	扫描说明		WEAPONS CRATE	武器箱
+hud_detectivevision_scaninfo_Bullet_Hole	扫描说明		Small Caliber Slug	小口径弹头
+hud_detectivevision_scaninfo_Bullet_Hole_Info	扫描说明		Embedded in the wood frame of the painting.	嵌在画作的木框里。
+hud_detectivevision_scaninfo_button	扫描说明		A mechanical button that controls nearby machinery	控制附近机械的按钮
+hud_detectivevision_scaninfo_Chemicalburn_info	扫描说明		Material is chemically melted.	材质被化学物质熔化。
+hud_detectivevision_scaninfo_chemicalburns	扫描说明		Acrid Reaction	刺激性化学反应
+hud_detectivevision_scaninfo_Crane_FootPrints	扫描说明		Crane	克莱恩
+hud_detectivevision_scaninfo_Crane_FootPrints_Info	扫描说明		Small shoe size, pressure indicates he was on his heels.	鞋码较小，受力情况表明他当时脚跟着地。
+hud_detectivevision_scaninfo_cranedodge	扫描说明		Shattered Vial	碎裂的药瓶
+hud_detectivevision_scaninfo_cranedodge_info	扫描说明		Dropped by Crane while falling.	克莱恩摔倒时掉落。
+hud_detectivevision_scaninfo_detail_structuralweakness	扫描说明		Can be destroyed by a focused explosion	可用集中爆炸摧毁
+hud_detectivevision_scaninfo_electricbarrier	扫描说明		An impenetrable electricity field that will cause injury until it is disabled	无法穿越的电场，停用前触碰会受伤
+hud_detectivevision_scaninfo_electriccontrolpanel	扫描说明		An electrical panel that controls nearby machinery	控制附近机械的电力面板
+hud_detectivevision_scaninfo_electricfloor	扫描说明		Incapacitates with a nonlethal electrical shock	释放非致命电击，使人失去行动能力
+hud_detectivevision_scaninfo_fireextinguisher	扫描说明		Contains pressurized gas used to extinguish fires	内含用于灭火的加压气体
+hud_detectivevision_scaninfo_gadgetpod	扫描说明		Delivers gadgets to Batman in the field	将装备投送给身处现场的蝙蝠侠
+hud_detectivevision_scaninfo_harleen_shoeprints	扫描说明		Shoe Prints	鞋印
+hud_detectivevision_scaninfo_harleen_shoeprints_Info	扫描说明		Heels, dug into the wood.	高跟鞋，鞋跟嵌进了木头。
+hud_detectivevision_scaninfo_heartbeatmonitor	扫描说明		Sends an alert when unconsciousness is detected	检测到佩戴者昏迷时发出警报
+hud_detectivevision_scaninfo_jammer	扫描说明		Disrupt Detective Vision when within range	在范围内干扰侦探模式
+hud_detectivevision_scaninfo_Keyboard	扫描说明		Broken Keyboard	损坏的键盘
+hud_detectivevision_scaninfo_Keyboard_Info	扫描说明		Pulled from the computer and smashed in two.	从电脑上扯下来，砸成了两截。
+hud_detectivevision_scaninfo_lever	扫描说明		A mechanical lever that controls nearby machinery	控制附近机械的拉杆
+hud_detectivevision_scaninfo_limpetlock	扫描说明		A shaped explosive gel charge will force the lock to release	用爆炸凝胶定向爆破，可强行打开此锁
+hud_detectivevision_scaninfo_maintenancetunnelaccess	扫描说明		Access point for maintenance tunnels	检修通道入口
+hud_detectivevision_scaninfo_maxsecbunkerdoorlocked	扫描说明		Door Locked	门已锁定
+hud_detectivevision_scaninfo_maxsecbunkerdoorunlocked	扫描说明		Door Unlocked	门已解锁
+hud_detectivevision_scaninfo_proximitymine	扫描说明		Explosive charges connected to motion sensors. Any nearby movement will cause them to explode.	与动作感应器相连的炸药。附近一有动静就会爆炸。
+hud_detectivevision_scaninfo_punchdoor	扫描说明		Weak wood panelling can be broken with enough force	脆弱的木墙板，力道足够就能打破
+hud_detectivevision_scaninfo_safe_header	扫描说明		SAFE	保险箱
+hud_detectivevision_scaninfo_securitylock	扫描说明		A WayneTech security lock that can be hacked with the correct codes	韦恩科技安全锁，可用正确的密码破解
+hud_detectivevision_scaninfo_ShadowSubstance	扫描说明		Vial	药瓶
+hud_detectivevision_scaninfo_ShadowSubstance_Info	扫描说明		A broken vial containing a powdery black substance.	碎裂的药瓶，内有黑色粉末状物质。
+hud_detectivevision_scaninfo_shockglovesbox	扫描说明		An electrical control mechanism that requires a charge to activate	需要充电才能启动的电力控制装置
+hud_detectivevision_scaninfo_shockglovesnodes	扫描说明		Contact points for accepting an electric charge	接收电荷的接触点
+hud_detectivevision_scaninfo_thermalgoggles	扫描说明		Enables scanning of shadowy areas like perches	可扫描制高点等阴暗区域
+hud_detectivevision_scaninfo_vabtagepointtrapped	扫描说明		A booby-trapped covert position from which to survey a location. Rigged with a short-fuse proximity explosive	用来观察某处的隐蔽位置，已设诡雷。装有短引信感应炸药
+hud_detectivevision_scaninfo_vantagepoint	扫描说明		A covert position from which to survey a location	用来观察某处的隐蔽位置
+hud_detectivevision_scaninfo_weaponscrate	扫描说明		Contains a backup cache of firearms	存放备用枪械
+hud_detectivevision_scaninfo_Wesker_FootPrints	扫描说明		Wesker	韦斯克
+hud_detectivevision_scaninfo_Wesker_FootPrints_Info	扫描说明		Large, smeared prints.	鞋印很大，且有拖曳痕迹。
+hud_detectivevision_scanheader_jammer	扫描说明		JAMMERS	干扰背包
+hud_detectivevision_scaninfo_antiaircraftgun	扫描说明		A WayneTech anti-aircraft 20mm autocannon with target acquisition and tracking radar	韦恩科技20毫米自动防空炮，配有目标捕获与跟踪雷达
+hud_detectivevision_scanheader_antiaircraftgun	扫描说明		ANTI-AIRCRAFT GUN	防空炮

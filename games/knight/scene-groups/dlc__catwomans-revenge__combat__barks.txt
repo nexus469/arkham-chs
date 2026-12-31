@@ -1,0 +1,43 @@
+# 猫女 DLC 喊话页的排法（逐段看过）。步骤名前加 @ 的是对话
+cut dlc_rs_main_catwoman_
+= 玩具店：猫女窃取门禁卡 | 由谜语人的打手把守，猫女须逐一击倒并取得三张门禁卡。
+== 打手对话
+@开场：头目训话: pred_thug_intro
+@发现猫女之前: pred_keys_pre_cat_*
+@开始害怕: pred_alert_conv_*
+@发现第一人倒下: pred_barks_mandown_vic_1_*
+@发现第二人倒下: pred_barks_mandown_vic_2_*
+@发现第三人倒下: pred_barks_mandown_vic_3_*
+@发现第四人倒下: pred_barks_mandown_vic_4_*
+@发现第五人倒下: pred_barks_mandown_vic_5_*
+@再有一人倒下，濒临崩溃: pred_barks_pre_terror_seen_*
+@即将全灭时: pred_beaten_*
+== 打手单句
+发现猫女并封锁大楼: pred_keys_cw_spotted
+发现目标: pred_barks_see_her
+追击: pred_barks_startchase_fem pred_barks_startchase_nosighting_fem pred_barks_see_fem_chase pred_barks_jumped_down_fem
+目标位于上方: pred_barks_seegrapple_*
+目标位于地板下方: pred_barks_see_fem_grate_react
+失去目标: pred_barks_lost_player_female
+自我壮胆: pred_alert_one_shots
+猫女死亡: pred_barks_player_dead_female
+== 猫女的台词
+取得第一张: pred_keys_one
+取得第二张: pred_keys_two
+取得第三张: pred_keys_three
+提醒返回终端: pred_keys_reminder
+打手尚未清除，无法进入: puzzle_cant_use_pred
+打手已全部清除: puzzle_pred_finished
+= 地下：迎战谜语人的机器人 | 谜语人在狱中通过电话指挥机器人。
+== 按先后顺序
+@谜语人致电其电脑: combat_riddler_phone_call
+猫女准备启动电梯: combat_use_switch combat_cw_use_terminal
+@电梯下行: combat_lift_start
+@击退第一波: combat_wave_one_done
+@击退第二波: combat_wave_two_done
+@击退第三波: combat_wave_three_done
+电梯抵达: combat_lift_done
+全部击败: combat_combat_done
+== 谜语人战斗中喊话
+随机喊话: combat_rid_barks
+释放刀片: combat_blades_one combat_blades_two combat_blades_three

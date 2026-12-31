@@ -1,0 +1,32 @@
+id	scene	speaker	en	zh
+GFxUI/Riddler/ChallengeSolved	GFxUI/Riddler		Riddler Challenge Complete	谜语人挑战完成
+GFxUI/Riddler/CipherFound	GFxUI/Riddler		Chronicle of Arkham scanned	已扫描阿卡姆编年史
+GFxUI/Riddler/CipherReFound	GFxUI/Riddler		Chronicle of Arkham already scanned	阿卡姆编年史已扫描过
+GFxUI/Riddler/EnvAnalysis	GFxUI/Riddler		Environment Analysis	环境分析
+GFxUI/Riddler/EnvNothing	GFxUI/Riddler		No Subject Detected	未检测到目标
+GFxUI/Riddler/EnvObscured	GFxUI/Riddler		Subject Obscured	目标被遮挡
+GFxUI/Riddler/EnvOutOfView	GFxUI/Riddler		Subject Out Of View	目标不在画面内
+GFxUI/Riddler/EnvTooSmall	GFxUI/Riddler		Subject Too Small	目标太小
+GFxUI/Riddler/Found	GFxUI/Riddler		FOUND	已找到
+GFxUI/Riddler/JokerTeethDestroyed10	GFxUI/Riddler		Destroyed 10 Joker Teeth	已摧毁10个小丑假牙
+GFxUI/Riddler/JokerTeethDestroyed20	GFxUI/Riddler		Destroyed 20 Joker Teeth	已摧毁20个小丑假牙
+GFxUI/Riddler/JokerTeethDestroyed5	GFxUI/Riddler		Destroyed 5 Joker Teeth	已摧毁5个小丑假牙
+GFxUI/Riddler/KeyIcon	GFxUI/Riddler		Unlocks a reward	解锁一项奖励
+GFxUI/Riddler/MapFound	GFxUI/Riddler		Riddler Map Found	已找到谜语人地图
+GFxUI/Riddler/MapFound2	GFxUI/Riddler		Secrets Revealed On Map	秘密已显示在地图上
+GFxUI/Riddler/PickupFound	GFxUI/Riddler		Riddler Trophy Found	已找到谜语人奖杯
+GFxUI/Riddler/ProjectAlign	GFxUI/Riddler		Solution not aligned	答案未对准
+GFxUI/Riddler/ProjectPartial	GFxUI/Riddler		Solution partially detected	检测到部分答案
+GFxUI/Riddler/RiddleReSolved	GFxUI/Riddler		Riddle Already Solved	谜语已解开过
+GFxUI/Riddler/RiddleSolved	GFxUI/Riddler		Riddle Solved	谜语已解开
+GFxUI/Riddler/TapeFound	GFxUI/Riddler		Patient Interview Found	已找到病人访谈
+GFxUI/Riddler/TeethDestroyed	GFxUI/Riddler		Teeth Destroyed:	已摧毁假牙：
+GFxUI/Riddler/Title	GFxUI/Riddler		Riddler's Challenge	谜语人的挑战
+GFxUI/Riddler/TitleCipher	GFxUI/Riddler		Chronicle of Arkham	阿卡姆编年史
+GFxUI/Riddler/TitleJokerTeeth	GFxUI/Riddler		Joker Teeth	小丑假牙
+GFxUI/Riddler/TitleMap	GFxUI/Riddler		Mystery	谜团
+GFxUI/Riddler/TitlePickup	GFxUI/Riddler		Riddler Trophy	谜语人奖杯
+GFxUI/Riddler/TitleRiddle	GFxUI/Riddler		Riddle	谜语
+GFxUI/Riddler/TitleTape	GFxUI/Riddler		Patient Interview Tape	病人访谈录音带
+GFxUI/Riddler/ToScan	GFxUI/Riddler		Hold - Scan in the solution to the riddle	按住 - 扫描谜语的答案
+GFxUI/Riddler/TotalComplete	GFxUI/Riddler		Total Complete	总完成度

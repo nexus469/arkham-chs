@@ -1,0 +1,252 @@
+id	scene	speaker	en	zh
+DC_01_GROUNDZERO_NAME	侦探案件：线索和结案		GROUND ZERO	爆心
+DC_01_GROUNDZERO_SOLVED	侦探案件：线索和结案		An explosive bracelet was smuggled into Blackgate and affixed to the Toyman's wrist. He was most likely being coerced into some action by a party outside the prison. Toyman decided to risk removing the bracelet using specialized tools he fabricated for the job. In doing so, he triggered the bomb in the bracelet, setting off a massive explosion that not only killed him, but did considerable damage to the prison.	有人把一只爆炸手镯偷运进黑门，戴在了玩具人的手腕上。他多半是被监狱外的某一方胁迫，要他做某件事。玩具人决定冒险，用专门为此自制的工具取下手镯。在这个过程中，他触发了手镯里的炸弹，引起大爆炸，不仅炸死了他自己，还严重破坏了监狱。
+DC_01_ITEMA_FLAVORTEXT	侦探案件：线索和结案		The burned and partially melted remains of needle-nose jewelry pliers. Tool marks indicate that they were hand made.	一把珠宝用尖嘴钳的残骸，已经烧焦，部分熔化。工具痕迹表明，它是手工制作的。
+DC_01_ITEMA_TITLE	侦探案件：线索和结案		NEEDLE-NOSE PLIERS	尖嘴钳
+DC_01_ITEMB_FLAVORTEXT	侦探案件：线索和结案		A piece of a bracelet, whose hollowed interior contains the residue of a powerful explosive material. Scratches on it are consistent with manipulation by precision tools. DNA material found on the metal matches that of the villain known as Toyman.	手镯的一块残片，中空的内部残留着威力强大的爆炸物。上面的划痕与使用精密工具留下的痕迹吻合。金属上发现的DNA物质，与人称玩具人的反派相符。
+DC_01_ITEMB_TITLE	侦探案件：线索和结案		CHUNK OF CURVED METAL	弯曲的金属块
+DC_01_ITEMC_FLAVORTEXT	侦探案件：线索和结案		Rubble fragments composed of the specialized polymers and other materials used to make Blackgate's cells. Scoring on these fragments suggest they came from near the source of an explosion.	瓦砾碎片，由建造黑门牢房所用的特种聚合物和其他材料构成。碎片上的刻痕表明，它们来自爆炸源附近。
+DC_01_ITEMC_TITLE	侦探案件：线索和结案		RUBBLE FRAGMENTS	瓦砾碎片
+DC_02_ITEMA_FLAVORTEXT	侦探案件：线索和结案		A gas mask used by law enforcement personnel in the event of a chemical attack. The filter shows trace levels of a primitive form of Joker Gas.	执法人员遭遇化学攻击时使用的防毒面具。滤罐里检出微量的小丑毒气，是早期的粗糙配方。
+DC_02_ITEMA_TITLE	侦探案件：线索和结案		GAS MASK	防毒面具
+DC_02_ITEMB_FLAVORTEXT	侦探案件：线索和结案		Spray food cans from the prison cafeteria supply. The cans are empty of both their edible contents and the aerosol gas that allows them to be sprayed.	监狱食堂供应的食品喷罐。罐里可以吃的东西没了，用来喷射的气体也没了。
+DC_02_ITEMB_TITLE	侦探案件：线索和结案		EMPTY CANS	空罐子
+DC_02_ITEMC_FLAVORTEXT	侦探案件：线索和结案		Plumbing and ventilation pipes, held together with duct tape. Pieces of cloth fit between the pipes.	水管和通风管，用强力胶带绑在一起。管道之间塞着布片。
+DC_02_ITEMC_TITLE	侦探案件：线索和结案		METAL PIPES	金属管道
+DC_02_ITEMD_FLAVORTEXT	侦探案件：线索和结案		A dead guard with a rictus grin, similar to several others in the area. The grin indicates that he was exposed to Joker Gas.	一名死去的狱警，脸上带着僵硬的咧嘴笑，跟这一带另外几名狱警一样。这种笑容说明，他接触过小丑毒气。
+DC_02_ITEMD_TITLE	侦探案件：线索和结案		DEAD GUARD	死去的狱警
+DC_02_JOKERWILD_NAME	侦探案件：线索和结案		THE JOKER IS WILD	小丑出牌
+DC_02_JOKERWILD_SOLVED	侦探案件：线索和结案		Before the explosion rocked Blackgate, the Joker was enacting a plan of his own. He stole spray food cans from the prison kitchen during work hours, and separated nitrous oxide, a key component of Joker Gas, from the cans' other contents using a filtering device made from pipes and cloth. He took advantage of the post-explosion confusion to procure a gas mask, then made his way to the Administration building, where he gassed as many guards as he could.	在爆炸震动黑门之前，小丑就在实施他自己的计划。他趁干活的时候，从监狱厨房偷走食品喷罐，再用管道和布做成的过滤装置，从罐里分离出一氧化二氮，这是小丑毒气的关键成分。他趁着爆炸后的混乱弄到一只防毒面具，然后前往行政楼，在那里释放毒气，把能毒倒的狱警都毒倒了。
+DC_03_ITEMA_FLAVORTEXT	侦探案件：线索和结案		The assistant warden, killed by a bullet to the forehead. Powder burns, angle of entry, and abrasions on the pants indicate he was kneeling when executed.	副典狱长，额头中弹身亡。火药灼痕、子弹射入的角度和裤子上的擦痕表明，他是跪着被处决的。
+DC_03_ITEMA_TITLE	侦探案件：线索和结案		ASSISTANT WARDEN	副典狱长
+DC_03_ITEMB_FLAVORTEXT	侦探案件：线索和结案		A map of the Administration building in cross-section, from the sewers up. Labels match the handwriting of the assistant warden. A strip detailing part of the warden's office has been torn away.	一张行政楼的剖面图，从下水道一直画到上面。标注的笔迹与副典狱长相符。画着典狱长办公室局部的那一条，已经被撕掉了。
+DC_03_ITEMB_TITLE	侦探案件：线索和结案		HAND DRAWN MAP	手绘地图
+DC_03_ITEMC_FLAVORTEXT	侦探案件：线索和结案		A West Point graduation ring. The face of the ring is scuffed, and trapped between the embossed letters are flakes of clown-white skin.	一枚西点军校的毕业戒指。戒面有磨损，凸起的字母之间，夹着小丑那种白色的皮屑。
+DC_03_ITEMC_TITLE	侦探案件：线索和结案		CLASS RING	毕业戒指
+DC_03_ITEMD_FLAVORTEXT	侦探案件：线索和结案		A glass eye showing signs of uneven scratching, as though it had fallen to the floor after being knocked loose. Three months ago, the warden was fitted with a glass eye. This may be his.	一只义眼，表面有不均匀的划痕，像是被打落后掉在了地上。三个月前，典狱长装了一只义眼。这可能就是他的。
+DC_03_ITEMD_TITLE	侦探案件：线索和结案		GLASS EYE	义眼
+DC_03_KIDNAPPED_NAME	侦探案件：线索和结案		KIDNAPPED	绑架
+DC_03_KIDNAPPED_SOLVED	侦探案件：线索和结案		After escaping confinement, the Joker sought out the assistant warden and cornered him. The Joker forced the man to draw a map of the Administration building, specifically focusing on Warden Joseph's office. He devised the best way to surprise and capture the warden. Joseph, a graduate of West Point, was not taken willingly. They traded punches, and the warden's glass eye was knocked out.	小丑逃出牢房后，找到副典狱长，把他堵在了角落里。小丑逼他画出行政楼的地图，重点是约瑟夫典狱长的办公室。然后，小丑想好了突袭并抓住典狱长的最佳办法。约瑟夫毕业于西点军校，不肯乖乖就范。两人互相挥拳，典狱长的义眼被打掉了。
+DC_04_ITEMA_FLAVORTEXT	侦探案件：线索和结案		Skeletons with missing skulls. Damage to the C1 vertebrae suggests the heads were torn off. The skeletons show varying levels of decomposition, from several weeks to several years. Many of them are clothed in the tattered remains of prison coveralls.	几具没有头骨的骨架。第一颈椎的损伤表明，头是被扯下来的。骨架的腐烂程度各不相同，从几个星期到几年都有。许多骨架上，还穿着破烂的囚服残片。
+DC_04_ITEMA_TITLE	侦探案件：线索和结案		SKELETAL REMAINS	骸骨
+DC_04_ITEMB_FLAVORTEXT	侦探案件：线索和结案		Small samples of moss and lichen. These organisms are not native to the sewers, but grow outdoors where there is sunlight, in wet or marshy areas.	少量苔藓和地衣样本。这些生物并非下水道里原有的，而是生长在室外有阳光的潮湿或沼泽地带。
+DC_04_ITEMB_TITLE	侦探案件：线索和结案		PLANT MATTER	植物
+DC_04_ITEMC_FLAVORTEXT	侦探案件：线索和结案		"A faded and water-damaged sheet of paper promoting the arrival in Gotham of a traveling circus and its ""Albino Strongman!"" The flyer is several decades old."	一张褪了色、受过潮的纸，宣传一个巡回马戏团来到哥谭，还有他们的“白化病大力士！”。这张传单有几十年历史了。
+DC_04_ITEMC_TITLE	侦探案件：线索和结案		CIRCUS FLYER	马戏团传单
+DC_04_SIXTYFEET_NAME	侦探案件：线索和结案		SIXTY FEET UNDER	入土六十英尺
+DC_04_SIXTYFEET_SOLVED	侦探案件：线索和结案		The sewers have been a popular option for attempted prison escapes over the decades. Evidence indicates many inmates crossed paths with Solomon Grundy. Grundy, an undead monstrosity, is normally a denizen of Slaughter Swamp, but this area must be a favorite retreat of his when weather gets inhospitable, or when he needs to hide out. It seems Grundy favors tearing off and crushing would-be escapees' heads.	几十年来，想越狱的人常常选择走下水道。证据表明，许多囚犯都碰上了所罗门·格兰迪。格兰迪是个不死的怪物，平时住在屠宰沼泽，不过，每当天气恶劣，或者需要躲藏的时候，这里一定是他最爱的藏身处。看来，格兰迪喜欢把想越狱的人的头扯下来，再捏碎。
+DC_05_BIRDOFPREY_NAME	侦探案件：线索和结案		BIRD OF PREY	猛禽
+DC_05_BIRDOFPREY_SOLVED	侦探案件：线索和结案		The Penguin's been planning an escape for some time. His men have been digging tunnels with small spades, avoiding the guards using a schedule of their shift changes. The Blackgate explosion, however, allowed him an unforeseen opportunity to speed up his escape. He went immediately for the weapons locker in the Cell block area, using a torch from a maintenance crew to loosen its keypad, and then a spade to pry it loose. He armed his men and decided to force his way out of Blackgate.	企鹅人策划越狱已经有一段时间了。他的手下一直在用小铲子挖地道，靠狱警的换班表避开他们。不过，黑门的爆炸给了他一个意想不到的机会，可以加快越狱。他立刻去找牢房区的武器柜，用维修队的焊枪把密码键盘烤松，再用铲子撬下来。他给手下配上武器，决定强行杀出黑门。
+DC_05_ITEMA_FLAVORTEXT	侦探案件：线索和结案		An acetylene torch, half-empty and still warm: indications it has been used relatively recently. It bears the logo of Gotham HVAC Supply and Repair, a company subcontracted to do maintenance work in Blackgate.	一把乙炔焊枪，气体还剩一半，仍有余温，说明不久前才用过。上面印着哥谭暖通空调供应与维修公司的标志，这家公司承包了黑门的维修工作。
+DC_05_ITEMA_TITLE	侦探案件：线索和结案		MAINTENANCE TORCH	维修焊枪
+DC_05_ITEMB_FLAVORTEXT	侦探案件：线索和结案		A keypad similar to others securing Blackgate's weapons lockers. It has been ripped from the wall and left here, and scorch marks around its edges indicate it was heated beforehand to perhaps make it easier to pry loose.	一块密码键盘，跟黑门其他武器柜上的差不多。它被人从墙上扯下来，丢在这里。边缘的灼痕表明，事先有人给它加过热，也许是为了方便撬下来。
+DC_05_ITEMB_TITLE	侦探案件：线索和结案		DAMAGED KEYPAD	损坏的密码键盘
+DC_05_ITEMC_FLAVORTEXT	侦探案件：线索和结案		A clipboard holding several sheets of paper detailing the rotation schedules of Blackgate's guards.	一块写字夹板，夹着几张纸，详细列出了黑门狱警的轮班表。
+DC_05_ITEMC_TITLE	侦探案件：线索和结案		PRISON CLIPBOARD	监狱写字夹板
+DC_05_ITEMD_FLAVORTEXT	侦探案件：线索和结案		A small, easy-to-conceal garden tool with a worn blade and encrusted with old dirt. The soil samples match the ground on which Blackgate sits.	一把便于隐藏的园艺小铲，铲刃已经磨损，上面结着一层旧土。土壤样本与黑门所在的地面相符。
+DC_05_ITEMD_TITLE	侦探案件：线索和结案		SMALL SPADE	小铲子
+DC_06_BREAKOUT_NAME	侦探案件：线索和结案		BREAKOUT BREAK-IN	越狱中的闯入
+DC_06_BREAKOUT_SOLVED	侦探案件：线索和结案		Once the riot started, lockdown security protocols were initiated to seal off the prison's power plant. However, Black Mask and his men severed key hydraulic fluid cables, keeping many doors leading to the plant open. They pried other doors open with a crowbar, and used the same crowbar to smash open a weapons locker. Then, with a homemade frequency modulator, they overrode the electronic signal that locked the final security doors to the power plant and made their way inside, crushing any resistance.	暴动一开始，封锁安保协议就启动了，要封闭监狱的发电厂。然而，黑面具和他的手下切断了关键的液压油管，让许多通往发电厂的门一直开着。其他的门，他们用撬棍撬开，还用同一根撬棍砸开了一个武器柜。接着，他们用自制的频率调制器，覆写了锁住发电厂最后几道安全门的电子信号，闯了进去，把一切抵抗都碾碎了。
+DC_06_ITEMA_FLAVORTEXT	侦探案件：线索和结案		A pool of hydraulic fluid and part of a hose. Hydraulic fluid is commonly found in prisons, where it is used to help power the movement of heavy equipment, such as doors.	一滩液压油，还有一截软管。液压油在监狱里很常见，用来驱动门之类的重型设备。
+DC_06_ITEMA_TITLE	侦探案件：线索和结案		HYDRAULIC FLUID HOSE	液压油软管
+DC_06_ITEMB_FLAVORTEXT	侦探案件：线索和结案		A device assembled using common prison shop parts, about the size of a fist. When activated, it can change or override the signal sent from one device or system to another.	一个用监狱车间常见零件拼成的装置，大约拳头大小。启动后，能改变或覆写一台设备或一套系统发给另一方的信号。
+DC_06_ITEMB_TITLE	侦探案件：线索和结案		SMALL HANDMADE DEVICE	自制小装置
+DC_06_ITEMC_FLAVORTEXT	侦探案件：线索和结案		A standard crowbar, slightly bent and scuffed at both ends, as though recently used against strong metal.	一根普通的撬棍，略微弯曲，两头都有磨损，像是不久前撬过坚硬的金属。
+DC_06_ITEMC_TITLE	侦探案件：线索和结案		SCUFFED CROWBAR	磨损的撬棍
+DC_07_ITEMA_FLAVORTEXT	侦探案件：线索和结案		"A crude floor plan of the prison, with the word ""Happyland"" written over the Cell blocks, ""Smiletown"" inscribed over the Industrial area, and ""Murderville"" scrawled over the Administration building."	一张粗略的监狱平面图，牢房区上写着“快乐园”，工业区上写着“微笑镇”，行政楼上则潦草地写着“谋杀村”。
+DC_07_ITEMA_TITLE	侦探案件：线索和结案		BLACKGATE MAP	黑门地图
+DC_07_ITEMB_FLAVORTEXT	侦探案件：线索和结案		A large screw cap, of the type commonly used on gas cylinders to protect the valve during transport. Residue indicates a faint trace of Joker Gas.	一个大号螺旋盖，常用在气瓶上，在运输时保护阀门。残留物显示，有微量的小丑毒气。
+DC_07_ITEMB_TITLE	侦探案件：线索和结案		CYLINDER CAP	气瓶盖
+DC_07_ITEMC_FLAVORTEXT	侦探案件：线索和结案		"A dated textbook from the prison library's vocational section entitled ""Principles of Large Facility Ventilation"". It has been heavily annotated with red and green crayons."	一本过时的课本，出自监狱图书馆的职业培训区，书名是《大型设施通风原理》。上面用红色和绿色的蜡笔，写满了批注。
+DC_07_ITEMC_TITLE	侦探案件：线索和结案		VENTILATION MANUAL	通风手册
+DC_07_NOLAUGHINGMATTER_NAME	侦探案件：线索和结案		NO LAUGHING MATTER	非同“笑”可
+DC_07_NOLAUGHINGMATTER_SOLVED	侦探案件：线索和结案		The Joker loves Blackgate. Not being imprisoned there, but the location, the views, the layout - it's everything he's been looking for in a home. It would be perfect... if no one else lived there. So, in an effort to make that a reality, he's concocted some of his infamous Joker Gas and studied the prison's ventilation system, intending to poison Blackgate's populace. A simple, elegant and brutal way to acquire a dream home.	小丑爱上了黑门。他爱的不是被关在里面，而是这里的位置、风景和格局，他想要的家，就该是这个样子。要是没有别人住在这儿……那就完美了。所以，为了让这个愿望成真，他调配了一些臭名昭著的小丑毒气，还研究了监狱的通风系统，打算毒死黑门里所有的人。要弄到梦想中的家，这个办法简单、优雅，又残忍。
+DC_08_BIRDCAGE_NAME	侦探案件：线索和结案		CELL BLOCK BIRD CAGE	牢房区鸟笼
+DC_08_BIRDCAGE_SOLVED	侦探案件：线索和结案		When chaos erupted in Blackgate after the explosion, the Penguin acted swiftly. First, he disabled the observation cameras in the Cell blocks. Next, he used broken bathroom mirrors to redirect the laser sensors that protected the emergency weapons lockers, so he could surreptitiously arm his men. Finally, he ordered electrical wiring placed across all doorways. The first wave of guards received a powerful jolt that knocked them unconscious. The Penguin used them as human shields to repel further attacks.	爆炸之后，黑门陷入混乱，企鹅人迅速行动。首先，他弄坏了牢房区的监控摄像头。接着，他用打碎的浴室镜子，把保护应急武器柜的感应激光折射到别处，好偷偷给手下配上武器。最后，他下令在所有门口都拉上电线。第一批狱警遭到强力电击，昏了过去。企鹅人拿他们当人肉盾牌，击退了后面的进攻。
+DC_08_ITEMA_FLAVORTEXT	侦探案件：线索和结案		Pieces of a wall-mounted Blackgate security camera which looked over the Cell blocks' common area, where prisoners congregated, and offered a view of multiple cell doors. The remains of other security cameras can be seen throughout the Cell blocks.	黑门一个壁装安保摄像头的碎片。它原来监视着牢房区的公共区域，囚犯都聚在那里，还能看到多间牢房的门。整个牢房区里，到处都能看到其他安保摄像头的残骸。
+DC_08_ITEMA_TITLE	侦探案件：线索和结案		BROKEN SECURITY CAMERA	破碎的安保摄像头
+DC_08_ITEMB_FLAVORTEXT	侦探案件：线索和结案		A shard of a bathroom mirror. Its surface is uneven, particularly at the center, as though a strong beam had been focused there for a long period of time.	一块浴室镜子的碎片。表面凹凸不平，中间尤其明显，像是有一道强光束长时间照在那里。
+DC_08_ITEMB_TITLE	侦探案件：线索和结案		MIRROR SHARD	镜子碎片
+DC_08_ITEMC_FLAVORTEXT	侦探案件：线索和结案		Strands of cords and wires, ripped from power boxes forced open throughout the Cell blocks.	一根根电缆和电线，是从牢房区各处被撬开的电箱里扯出来的。
+DC_08_ITEMC_TITLE	侦探案件：线索和结案		ELECTRICAL WIRING	电线
+DC_09_FINALSTAND_NAME	侦探案件：线索和结案		FINAL STAND	最后的坚守
+DC_09_FINALSTAND_SOLVED	侦探案件：线索和结案		As Black Mask laid siege to the power plant, a single guard barricaded himself near the master turbine control and attempted to ward off the villain and his men. He held out as best he could, but knew that he wasn't going to last forever. He made a final phone call to his wife to say goodbye before he was eventually overrun and murdered. Black Mask then severed the guard's thumb and used it to open the biometric locks on the plant's control systems.	黑面具围攻发电厂的时候，一名狱警独自在主涡轮机控制台附近筑起路障，想把这个反派和他的手下挡在外面。他尽力坚持，但他知道，自己不可能永远撑下去。他给妻子打了最后一通电话道别，最终寡不敌众，惨遭杀害。随后，黑面具切下这名狱警的拇指，用它打开了发电厂控制系统的生物识别锁。
+DC_09_ITEMA_FLAVORTEXT	侦探案件：线索和结案		A cell phone for personal use in standby mode. The last outgoing call is still present in the device's RAM. In the call, a guard bids farewell to his wife. Gunfire can be heard in the background.	一部处于待机状态的私人手机。最后一通拨出的电话，还留在内存里。电话中，一名狱警正在和妻子道别。背景里能听到枪声。
+DC_09_ITEMA_TITLE	侦探案件：线索和结案		CELL PHONE	手机
+DC_09_ITEMB_FLAVORTEXT	侦探案件：线索和结案		Spent shells from prison-issue weapons, indication of a recent firefight.	监狱配发武器打出的空弹壳，说明不久前发生过枪战。
+DC_09_ITEMB_TITLE	侦探案件：线索和结案		SHELL CASINGS	弹壳
+DC_09_ITEMC_FLAVORTEXT	侦探案件：线索和结案		An adult male thumb, indelicately and hurriedly cut from its host hand. Its proximity to a control panel indicates it may have been taken for its thumbprint, as many controls in this area have biometric locks.	一根成年男性的拇指，切得粗暴又匆忙。它就在控制面板附近，说明切下它可能是为了取指纹，因为这一带的许多控制器都装有生物识别锁。
+DC_09_ITEMC_TITLE	侦探案件：线索和结案		SEVERED THUMB	被切下的拇指
+DC_10_BIDDINGWAR_NAME	侦探案件：线索和结案		THE BIDDING WAR	竞价战
+DC_10_BIDDINGWAR_SOLVED	侦探案件：线索和结案		Each of the three kingpins that took charge of Blackgate recognized that Deadshot would make a valuable ally. Each in turn made his pitch to Deadshot, who shrewdly accepted all offers. But he wasn't really interested in their money. What he wanted was the freedom to move about the prison, and the ability to play one side against another when it worked to his advantage.	占领黑门的三个犯罪头目都看出，死亡射手会是个很有价值的盟友。他们一个接一个，向死亡射手开出条件，而他很精明，全都答应了。但他其实并不在乎他们的钱。他想要的，是能在监狱里随意走动，还能在对自己有利的时候，挑动一方去对付另一方。
+DC_10_ITEMA_FLAVORTEXT	侦探案件：线索和结案		Common issue bearer bonds for $10,000 each, evidently smuggled into the prison. They bear the fingerprints of the Penguin.	常见的不记名债券，每张面额1万美元，显然是偷运进监狱的。上面有企鹅人的指纹。
+DC_10_ITEMA_TITLE	侦探案件：线索和结案		BEARER BONDS	不记名债券
+DC_10_ITEMB_FLAVORTEXT	侦探案件：线索和结案		A handful of Krugerrands, evidently smuggled into the prison. They bear the fingerprints of Black Mask.	一把克鲁格金币，显然是偷运进监狱的。上面有黑面具的指纹。
+DC_10_ITEMB_TITLE	侦探案件：线索和结案		GOLD COINS	金币
+DC_10_ITEMC_FLAVORTEXT	侦探案件：线索和结案		"Chaotic lettering, written in blood with a fingertip, promises the bearer ""eleventy billion dollars."" It is signed with a capital letter ""J."""	用指尖蘸血写的字，乱七八糟，承诺付给持有人“十百千亿美元”。落款是一个大写字母“J”。
+DC_10_ITEMC_TITLE	侦探案件：线索和结案		HANDWRITTEN I.O.U.	手写欠条
+DC_10_ITEMD_FLAVORTEXT	侦探案件：线索和结案		"A hand drawn firing range target. It has multiple holes in it, though their size and shape indicate they were made by small projectiles such as pebbles, not bullets. The holes spell out ""FL"", the initials of several Blackgate inmates, most notably Floyd Lawton, a.k.a. Deadshot."	一张手绘的射击靶纸。上面有好几个洞，不过从大小和形状来看，是小石子之类的小东西打的，不是子弹。这些洞拼成了“FL”，这是黑门几名囚犯的姓名首字母，其中最出名的是弗洛伊德·劳顿，又名死亡射手。
+DC_10_ITEMD_TITLE	侦探案件：线索和结案		HOMEMADE PAPER TARGET	自制纸靶
+DC_11_ITEMA_FLAVORTEXT	侦探案件：线索和结案		A personal journal the size of a paperback, with a strap across its face and a small lock securing the pages inside.	一本平装书大小的私人日记，封面上横着一条带子，用一把小锁把内页锁住。
+DC_11_ITEMA_TITLE	侦探案件：线索和结案		PERSONAL JOURNAL	私人日记
+DC_11_ITEMB_FLAVORTEXT	侦探案件：线索和结案		A manila folder with the employment history and supervisory notes for Doctor Harleen Quinzel. The most recent note is a disciplinary one, criticizing the doctor for attempting to deliver contraband to the Joker: a can of spray cheese from the cafeteria.	一个牛皮纸文件夹，里面是哈琳·奎泽尔医生的工作经历和上级评语。最近的一条是处分记录，批评这位医生企图把违禁品交给小丑：一罐从食堂拿来的喷雾奶酪。
+DC_11_ITEMB_TITLE	侦探案件：线索和结案		PERSONNEL FILE	人事档案
+DC_11_ITEMC_FLAVORTEXT	侦探案件：线索和结案		A miniature metal key of a size and make commonly associated with diary locks.	一把微型金属钥匙，从大小和样式来看，一般是用来开日记本锁的。
+DC_11_ITEMC_TITLE	侦探案件：线索和结案		TINY KEY	小钥匙
+DC_11_ORDERS_NAME	侦探案件：线索和结案		DOCTOR'S ORDERS	医嘱
+DC_11_ORDERS_SOLVED	侦探案件：线索和结案		"Psychiatrist Harleen Quinzel is a relatively new staff member at Blackgate. Her personnel file details an increasing schedule of visits and sessions with one inmate, the Joker, culminating in an attempt to smuggle a can of spray cheese into his cell; an incident, the file notes with alarm, that could indicate the Joker taking psychological control of the young doctor. Her personal journal also reveals a growing obsession with the Joker, whom she initially refers to as ""Patient ARK119805"" but later begins calling ""Mister J..."", with hearts drawn around the words."	精神科医生哈琳·奎泽尔到黑门工作的时间还不长。她的人事档案详细记录，她对一名囚犯，也就是小丑，探视和面谈越来越频繁，最后甚至企图把一罐喷雾奶酪偷偷带进他的牢房；档案不安地指出，这件事可能表明，小丑正在从心理上控制这位年轻医生。她的私人日记也透露出，她对小丑越来越痴迷。起初，她称他为“ARK119805号病人”，后来却开始叫他“J先生……”，还在这几个字周围画满了爱心。
+DC_12_ITEMA_FLAVORTEXT	侦探案件：线索和结案		A length of rope, tied into a noose. Partially dried flecks of blood dot the loop, and the rope is roughly severed at the end.	一段打成绞索的绳子。绳圈上有半干的点点血迹，绳子末端被粗暴地割断了。
+DC_12_ITEMA_TITLE	侦探案件：线索和结案		NOOSE	绞索
+DC_12_ITEMB_FLAVORTEXT	侦探案件：线索和结案		A standard issue guards uniform shirt, with evenly-spaced tears along the collar, as though it had been simultaneously slashed with multiple blades.	一件标准配发的狱警制服衬衫，衣领上有几道间距均匀的裂口，像是同时被好几把刀划过。
+DC_12_ITEMB_TITLE	侦探案件：线索和结案		GUARDS UNIFORM	狱警制服
+DC_12_ITEMC_FLAVORTEXT	侦探案件：线索和结案		A door to a guards station. The pattern of dents suggests it was damaged and forced by multiple attackers.	狱警值班室的门。从凹痕的分布来看，是被好几个人一起砸坏、强行闯开的。
+DC_12_ITEMC_TITLE	侦探案件：线索和结案		DAMAGED DOOR	损坏的门
+DC_12_ITEMD_FLAVORTEXT	侦探案件：线索和结案		"A standard issue prison slipper, with the name ""Turner"" written in marker on the strap."	一只标准配发的监狱拖鞋，带子上用记号笔写着“特纳”这个名字。
+DC_12_ITEMD_TITLE	侦探案件：线索和结案		PRISONER'S SLIPPER	囚犯的拖鞋
+DC_12_ITEME_FLAVORTEXT	侦探案件：线索和结案		A piece of plumbing piping, similar to the pipes that run overhead in many of the prison's corridors. It appears to have been sliced at the end by a particularly sharp blade.	一截水管，跟监狱许多走廊顶上的管道差不多。末端像是被特别锋利的刀刃切断的。
+DC_12_ITEME_TITLE	侦探案件：线索和结案		CUT PIPE	被切断的管道
+DC_12_LIFELINE_NAME	侦探案件：线索和结案		A LIFE ON THE LINE	命悬一线
+DC_12_LIFELINE_SOLVED	侦探案件：线索和结案		In the frenzy after the explosion that shook Blackgate, a mob of bloodthirsty prisoners descended on a guards station, forced open the door and seized the man within. Wrapping a noose around his neck, they began to hang him from an overhead pipe. But Bronze Tiger, real name Ben Turner, arrived on the scene and, having retrieved his claw gloves, waded into the fray. He sliced through the pipe and cut the guard free of the noose. The sheer number of prisoners proved too much for Bronze Tiger to fend off, and he was subdued and captured.	爆炸震动黑门之后，在一片疯狂中，一群嗜血的囚犯冲向一间狱警值班室，强行破门，抓住了里面的人。他们把绞索套在他的脖子上，要把他吊死在头顶的管道上。但青铜虎，真名本·特纳，赶到了现场。他已经取回自己的利爪手套，冲进了混战。他切断管道，又割断绞索，救下了那名狱警。可囚犯的人数实在太多，青铜虎抵挡不住，最终被制服，抓了起来。
+DC_13_ITEMA_FLAVORTEXT	侦探案件：线索和结案		A small computer of a type common among prison department heads. This one evidently belonged to the director of plant operations as, prominent among its files, are schematics for Blackgate's power grid.	一台小型电脑，监狱各部门主管常用的那种。这一台显然属于设施运营主管，因为在里面的文件中，最显眼的就是黑门的电网图纸。
+DC_13_ITEMA_TITLE	侦探案件：线索和结案		TABLET COMPUTER	平板电脑
+DC_13_ITEMB_FLAVORTEXT	侦探案件：线索和结案		A picture of a woman matching the description of Black Mask's girlfriend.	一张女子的照片，长相与黑面具的女友相符。
+DC_13_ITEMB_TITLE	侦探案件：线索和结案		PHOTO	照片
+DC_13_ITEMC_FLAVORTEXT	侦探案件：线索和结案		Various tools of the type used by a prison dentist. These tools are precise, metallic, and very sharp.	监狱牙医使用的各种工具。这些工具都是金属制的，精密，而且非常锋利。
+DC_13_ITEMC_TITLE	侦探案件：线索和结案		DENTAL INSTRUMENTS	牙科器械
+DC_13_ITEMD_FLAVORTEXT	侦探案件：线索和结案		Dated slips of paper, each with different handwriting. Together they document the movement of the Joker throughout Blackgate over a period of several weeks.	几张标有日期的纸条，每张的笔迹都不一样。它们合在一起，记录了小丑几个星期里在黑门各处的行踪。
+DC_13_ITEMD_TITLE	侦探案件：线索和结案		CRUMPLED PAPERS	皱巴巴的纸片
+DC_13_POWERPLAY_NAME	侦探案件：线索和结案		POWER PLAY	夺电夺权
+DC_13_POWERPLAY_SOLVED	侦探案件：线索和结案		Nursing a deep hatred, Black Mask has been plotting the death of the Joker. While having his men track the Joker's movement around Blackgate to get a sense of his routine, Black Mask gathered a set of dental tools, apparently planning to torture his target by ruining his legendary smile. The explosion offered the perfect opportunity for Black Mask to get close to the Joker. He stole the director of plant operations' tablet computer and made for the Industrial area, to manipulate the prison's power and flush the Joker out.	黑面具怀着深仇大恨，一直在谋划杀死小丑。他一面让手下跟踪小丑在黑门各处的行动，摸清他的日常规律，一面收集了一套牙科工具，看来是打算毁掉目标那标志性的笑容，以此折磨他。爆炸给了黑面具接近小丑的绝佳机会。他偷走设施运营主管的平板电脑，赶往工业区，想操纵监狱的电力，把小丑逼出来。
+DC_14_INFORMATION_NAME	侦探案件：线索和结案		INFORMATION GATHERING	收集情报
+DC_14_INFORMATION_SOLVED	侦探案件：线索和结案		One or several inmates, it would appear, have been gathering information on certain Blackgate prisoners for someone outside the prison walls... Someone in the Metropolis area code, judging by the phone number on the business card, which the Bat-Computer confirms corresponds to a pay telephone there. The fact that Count Vertigo's background sheet was burned and then discarded would indicate that he was deemed unsuitable. It is unknown if any information was transmitted from prison to outside party, but clearly the prisoners represented here are of great interest to someone.	看来，有一名或几名囚犯，一直在替监狱高墙外的某个人，收集黑门某些囚犯的情报……从名片上的电话号码来看，那个人在大都会的区号范围内。蝙蝠电脑证实，这个号码属于那里的一部付费电话。眩晕伯爵的背景资料被烧掉后又丢弃，说明他被认定为不合适的人选。目前还不清楚，是否已经有情报从监狱传给了外面的人，但很显然，有人对这里列出的囚犯非常感兴趣。
+DC_14_ITEMA_FLAVORTEXT	侦探案件：线索和结案		A thumb drive containing Blackgate-conducted psychological evaluations of several inmates, including Bronze Tiger. This information must have been copied from the prison computer mainframe.	一个U盘，里面有黑门对几名囚犯所做的心理评估，包括青铜虎。这些资料一定是从监狱的电脑主机里拷贝出来的。
+DC_14_ITEMA_TITLE	侦探案件：线索和结案		THUMB DRIVE	U盘
+DC_14_ITEMB_FLAVORTEXT	侦探案件：线索和结案		A DVD containing prison surveillance footage of inmate Floyd Lawton, a.k.a. Deadshot.	一张DVD，里面是监狱监控拍下的囚犯弗洛伊德·劳顿，又名死亡射手。
+DC_14_ITEMB_TITLE	侦探案件：线索和结案		DVD	DVD
+DC_14_ITEMC_FLAVORTEXT	侦探案件：线索和结案		A piece of burned paper that appears to be from an incarceration history of Werner Vertigo, a.k.a. the supervillain Count Vertigo.	一张烧焦的纸，看来出自沃纳·维尔蒂戈（又名超级反派眩晕伯爵）的服刑记录。
+DC_14_ITEMC_TITLE	侦探案件：线索和结案		BURNED PAPER	烧焦的纸
+DC_14_ITEMD_FLAVORTEXT	侦探案件：线索和结案		A business card. It's off-white, with a telephone number centered and embossed in black.	一张名片。米白色，正中用黑色凸印着一个电话号码。
+DC_14_ITEMD_TITLE	侦探案件：线索和结案		BUSINESS CARD	名片
+DC_SOLVED_TEXT	侦探案件：线索和结案		TOUCH TO VIEW	轻触查看
+DC_01_GROUNDZERO_TITLE	侦探案件：线索名		%GREEN%Ground Zero%WHITE%	%GREEN%爆心%WHITE%
+DC_01_ITEMA_PROBE_ANALZYER	侦探案件：线索名		Detective Case Clue: Burned needle-nose pliers.	侦探案件线索：烧焦的尖嘴钳。
+DC_01_ITEMA_PROBE_NAME	侦探案件：线索名		Burned needle-nose pliers	烧焦的尖嘴钳
+DC_01_ITEMB_CURVEDMETAL_ANALZYER	侦探案件：线索名		Detective Case Clue: Portion of a metal bracelet.	侦探案件线索：金属手镯的一部分。
+DC_01_ITEMB_CURVEDMETAL_NAME	侦探案件：线索名		Portion of a metal bracelet	金属手镯的一部分
+DC_01_ITEMC_RUBBLE_ANALZYER	侦探案件：线索名		Detective Case Clue: Rubble fragments.	侦探案件线索：瓦砾碎片。
+DC_01_ITEMC_RUBBLE_NAME	侦探案件：线索名		Rubble fragments	瓦砾碎片
+DC_02_ITEMA_GASMASK_ANALYZER	侦探案件：线索名		Detective Case Clue: Police-issue gas mask.	侦探案件线索：警用防毒面具。
+DC_02_ITEMA_GASMASK_NAME	侦探案件：线索名		Police-issue gas mask	警用防毒面具
+DC_02_ITEMB_FOODCANS_ANALYZER	侦探案件：线索名		Detective Case Clue: Spray food cans.	侦探案件线索：食品喷罐。
+DC_02_ITEMB_FOODCANS_NAME	侦探案件：线索名		Spray food cans	食品喷罐
+DC_02_ITEMC_PIPES_ANALYZER	侦探案件：线索名		Detective Case Clue: Odd assemblage of metal pipes.	侦探案件线索：古怪的金属管道组合。
+DC_02_ITEMC_PIPES_NAME	侦探案件：线索名		Odd assemblage of metal pipes	古怪的金属管道组合
+DC_02_ITEMD_DEADGUARD_ANALYZER	侦探案件：线索名		Detective Case Clue: Dead guard.	侦探案件线索：死去的狱警。
+DC_02_ITEMD_DEADGUARD_NAME	侦探案件：线索名		Dead guard	死去的狱警
+DC_02_JOKERWILD_TITLE	侦探案件：线索名		%GREEN%The Joker Is Wild%WHITE%	%GREEN%小丑出牌%WHITE%
+DC_03_ITEMA_ASSISTWARDEN_ANALYZER	侦探案件：线索名		Detective Case Clue: Deceased assistant warden.	侦探案件线索：死去的副典狱长。
+DC_03_ITEMA_ASSISTWARDEN_NAME	侦探案件：线索名		Deceased assistant warden	死去的副典狱长
+DC_03_ITEMB_MAP_ANALYZER	侦探案件：线索名		Detective Case Clue: Hand-drawn map of Administration.	侦探案件线索：手绘的行政楼地图。
+DC_03_ITEMB_MAP_NAME	侦探案件：线索名		Hand-drawn map of Administration	手绘的行政楼地图
+DC_03_ITEMC_RING_ANALYZER	侦探案件：线索名		Detective Case Clue: Class ring.	侦探案件线索：毕业戒指。
+DC_03_ITEMC_RING_NAME	侦探案件：线索名		Class ring	毕业戒指
+DC_03_ITEMD_GLASSEYE_ANALYZER	侦探案件：线索名		Detective Case Clue: Glass eye.	侦探案件线索：义眼。
+DC_03_ITEMD_GLASSEYE_NAME	侦探案件：线索名		Glass eye	义眼
+DC_03_KIDNAPPED_TITLE	侦探案件：线索名		%GREEN%Kidnapped%WHITE%	%GREEN%绑架%WHITE%
+DC_04_ITEMA_BONES_ANALYZER	侦探案件：线索名		Detective Case Clue: Pile of human bones.	侦探案件线索：一堆人骨。
+DC_04_ITEMA_BONES_NAME	侦探案件：线索名		Pile of human bones	一堆人骨
+DC_04_ITEMB_PLANTMATTER_ANALYZER	侦探案件：线索名		Detective Case Clue: Plant matter.	侦探案件线索：植物。
+DC_04_ITEMB_PLANTMATTER_NAME	侦探案件：线索名		Plant matter	植物
+DC_04_ITEMC_FLYER_ANALYZER	侦探案件：线索名		Detective Case Clue: Circus flyer.	侦探案件线索：马戏团传单。
+DC_04_ITEMC_FLYER_NAME	侦探案件：线索名		Circus flyer	马戏团传单
+DC_04_SIXTYFEET_TITLE	侦探案件：线索名		%GREEN%Sixty Feet Under%WHITE%	%GREEN%入土六十英尺%WHITE%
+DC_05_BIRDOFPREY_TITLE	侦探案件：线索名		%GREEN%Bird Of Prey%WHITE%	%GREEN%猛禽%WHITE%
+DC_05_ITEMA_TORCH_ANALYZER	侦探案件：线索名		Detective Case Clue: Acetylene torch.	侦探案件线索：乙炔焊枪。
+DC_05_ITEMA_TORCH_NAME	侦探案件：线索名		Acetylene torch	乙炔焊枪
+DC_05_ITEMB_KEYPAD_ANALYZER	侦探案件：线索名		Detective Case Clue: Damaged keypad.	侦探案件线索：损坏的密码键盘。
+DC_05_ITEMB_KEYPAD_NAME	侦探案件：线索名		Damaged keypad	损坏的密码键盘
+DC_05_ITEMC_CLIPBOARD_ANALYZER	侦探案件：线索名		Detective Case Clue: Clipboard.	侦探案件线索：写字夹板。
+DC_05_ITEMC_CLIPBOARD_NAME	侦探案件：线索名		Clipboard	写字夹板
+DC_05_ITEMD_SPADE_ANALYZER	侦探案件：线索名		Detective Case Clue: Small spade.	侦探案件线索：小铲子。
+DC_05_ITEMD_SPADE_NAME	侦探案件：线索名		Small spade	小铲子
+DC_06_BREAKOUT_TITLE	侦探案件：线索名		%GREEN%Breakout Break-In%WHITE%	%GREEN%越狱中的闯入%WHITE%
+DC_06_ITEMA_HOSE_ANALYZER	侦探案件：线索名		Detective Case Clue: Rubber hose in a pool of fluid.	侦探案件线索：一滩液体里的橡胶软管。
+DC_06_ITEMA_HOSE_NAME	侦探案件：线索名		Rubber hose in a pool of fluid	一滩液体里的橡胶软管
+DC_06_ITEMB_DEVICE_ANALYZER	侦探案件：线索名		Detective Case Clue: Homemade device.	侦探案件线索：自制装置。
+DC_06_ITEMB_DEVICE_NAME	侦探案件：线索名		Homemade device	自制装置
+DC_06_ITEMC_CROWBAR_ANALYZER	侦探案件：线索名		Detective Case Clue: Crowbar.	侦探案件线索：撬棍。
+DC_06_ITEMC_CROWBAR_NAME	侦探案件：线索名		Crowbar	撬棍
+DC_07_ITEMA_MAP_ANALYZER	侦探案件：线索名		Detective Case Clue: Hand-drawn Blackgate map.	侦探案件线索：手绘的黑门地图。
+DC_07_ITEMA_MAP_NAME	侦探案件：线索名		Hand-drawn Blackgate map	手绘的黑门地图
+DC_07_ITEMB_STOPPER_ANALYZER	侦探案件：线索名		Detective Case Clue: Cylinder cap.	侦探案件线索：气瓶盖。
+DC_07_ITEMB_STOPPER_NAME	侦探案件：线索名		Cylinder cap	气瓶盖
+DC_07_ITEMC_BOOK_ANALYZER	侦探案件：线索名		Detective Case Clue: Ventilation manual.	侦探案件线索：通风手册。
+DC_07_ITEMC_BOOK_NAME	侦探案件：线索名		Ventilation manual	通风手册
+DC_07_NOLAUGHINGMATTER_TITLE	侦探案件：线索名		%GREEN%No Laughing Matter%WHITE%	%GREEN%非同“笑”可%WHITE%
+DC_08_BIRDCAGE_TITLE	侦探案件：线索名		%GREEN%Cell Block Bird Cage%WHITE%	%GREEN%牢房区鸟笼%WHITE%
+DC_08_ITEMA_CAMERA_ANALYZER	侦探案件：线索名		Detective Case Clue: Broken security camera.	侦探案件线索：破碎的安保摄像头。
+DC_08_ITEMA_CAMERA_NAME	侦探案件：线索名		Broken security camera	破碎的安保摄像头
+DC_08_ITEMB_MIRROR_ANALYZER	侦探案件：线索名		Detective Case Clue: Mirror shard.	侦探案件线索：镜子碎片。
+DC_08_ITEMB_MIRROR_NAME	侦探案件：线索名		Mirror shard	镜子碎片
+DC_08_ITEMC_WIRES_ANALYZER	侦探案件：线索名		Detective Case Clue: Electrical wiring.	侦探案件线索：电线。
+DC_08_ITEMC_WIRES_NAME	侦探案件：线索名		Electrical wiring	电线
+DC_09_FINALSTAND_TITLE	侦探案件：线索名		%GREEN%Final Stand%WHITE%	%GREEN%最后的坚守%WHITE%
+DC_09_ITEMA_CELLPHONE_ANALYZER	侦探案件：线索名		Detective Case Clue: Cell phone.	侦探案件线索：手机。
+DC_09_ITEMA_CELLPHONE_NAME	侦探案件：线索名		Cell phone	手机
+DC_09_ITEMB_BULLETS_ANALYZER	侦探案件：线索名		Detective Case Clue: Bullet casings.	侦探案件线索：弹壳。
+DC_09_ITEMB_BULLETS_NAME	侦探案件：线索名		Bullet casings	弹壳
+DC_09_ITEMC_THUMB_ANALYZER	侦探案件：线索名		Detective Case Clue: Severed thumb.	侦探案件线索：被切下的拇指。
+DC_09_ITEMC_THUMB_NAME	侦探案件：线索名		Severed thumb	被切下的拇指
+DC_10_BIDDINGWAR_TITLE	侦探案件：线索名		%GREEN%The Bidding War%WHITE%	%GREEN%竞价战%WHITE%
+DC_10_ITEMA_BONDS_ANALYZER	侦探案件：线索名		Detective Case Clue: Bearer bonds.	侦探案件线索：不记名债券。
+DC_10_ITEMA_BONDS_NAME	侦探案件：线索名		Bearer bonds	不记名债券
+DC_10_ITEMB_COINS_ANALYZER	侦探案件：线索名		Detective Case Clue: Gold coins.	侦探案件线索：金币。
+DC_10_ITEMB_COINS_NAME	侦探案件：线索名		Gold coins	金币
+DC_10_ITEMC_IOU_ANALYZER	侦探案件：线索名		Detective Case Clue: Handwritten IOU.	侦探案件线索：手写欠条。
+DC_10_ITEMC_IOU_NAME	侦探案件：线索名		Handwritten IOU	手写欠条
+DC_10_ITEMD_TARGET_ANALYZER	侦探案件：线索名		Detective Case Clue: Homemade paper target.	侦探案件线索：自制纸靶。
+DC_10_ITEMD_TARGET_NAME	侦探案件：线索名		Homemade paper target	自制纸靶
+DC_11_ITEMA_JOURNAL_ANALYZER	侦探案件：线索名		Detective Case Clue: Personal journal.	侦探案件线索：私人日记。
+DC_11_ITEMA_JOURNAL_NAME	侦探案件：线索名		Personal journal	私人日记
+DC_11_ITEMB_FILE_ANALYZER	侦探案件：线索名		Detective Case Clue: Personnel file.	侦探案件线索：人事档案。
+DC_11_ITEMB_FILE_NAME	侦探案件：线索名		Personnel file	人事档案
+DC_11_ITEMC_KEY_ANALYZER	侦探案件：线索名		Detective Case Clue: Tiny key.	侦探案件线索：小钥匙。
+DC_11_ITEMC_KEY_NAME	侦探案件：线索名		Tiny key	小钥匙
+DC_11_ORDERS_TITLE	侦探案件：线索名		%GREEN%Doctor's Orders%WHITE%	%GREEN%医嘱%WHITE%
+DC_12_ITEMA_NOOSE_ANALYZER	侦探案件：线索名		Detective Case Clue: Rope noose.	侦探案件线索：绞索。
+DC_12_ITEMA_NOOSE_NAME	侦探案件：线索名		Rope noose	绞索
+DC_12_ITEMB_SHIRT_ANALYZER	侦探案件：线索名		Detective Case Clue: Torn guard's shirt.	侦探案件线索：狱警的破衬衫。
+DC_12_ITEMB_SHIRT_NAME	侦探案件：线索名		Torn guard's shirt	狱警的破衬衫
+DC_12_ITEMC_DOOR_ANALYZER	侦探案件：线索名		Detective Case Clue: Damaged door.	侦探案件线索：损坏的门。
+DC_12_ITEMC_DOOR_NAME	侦探案件：线索名		Damaged door	损坏的门
+DC_12_ITEMD_SLIPPER_ANALYZER	侦探案件：线索名		Detective Case Clue: Prisoner's slipper.	侦探案件线索：囚犯的拖鞋。
+DC_12_ITEMD_SLIPPER_NAME	侦探案件：线索名		Prisoner's slipper	囚犯的拖鞋
+DC_12_ITEME_CUTPIPE_ANALYZER	侦探案件：线索名		Detective Case Clue: Cut pipe.	侦探案件线索：被切断的管道。
+DC_12_ITEME_CUTPIPE_NAME	侦探案件：线索名		Cut pipe	被切断的管道
+DC_12_LIFELINE_TITLE	侦探案件：线索名		%GREEN%A Life On The Line%WHITE%	%GREEN%命悬一线%WHITE%
+DC_13_ITEMA_TABLET_ANALYZER	侦探案件：线索名		Detective Case Clue: Tablet computer.	侦探案件线索：平板电脑。
+DC_13_ITEMA_TABLET_NAME	侦探案件：线索名		Tablet computer	平板电脑
+DC_13_ITEMB_PHOTO_ANALYZER	侦探案件：线索名		Detective Case Clue: Wallet photo.	侦探案件线索：钱包照片。
+DC_13_ITEMB_PHOTO_NAME	侦探案件：线索名		Wallet photo	钱包照片
+DC_13_ITEMC_DENTALTOOLS_ANALYZER	侦探案件：线索名		Detective Case Clue: Dental tools.	侦探案件线索：牙科工具。
+DC_13_ITEMC_DENTALTOOLS_NAME	侦探案件：线索名		Dental tools	牙科工具
+DC_13_ITEMD_CRUMPLEDPAPER_ANALYZER	侦探案件：线索名		Detective Case Clue: Pile of crumpled papers.	侦探案件线索：一堆皱巴巴的纸片。
+DC_13_ITEMD_CRUMPLEDPAPER_NAME	侦探案件：线索名		Pile of crumpled papers	一堆皱巴巴的纸片
+DC_13_POWERPLAY_TITLE	侦探案件：线索名		%GREEN%Power Play%WHITE%	%GREEN%夺电夺权%WHITE%
+DC_14_INFORMATION_TITLE	侦探案件：线索名		%GREEN%Information Gathering%WHITE%	%GREEN%收集情报%WHITE%
+DC_14_ITEMA_THUMBDRIVE_ANALYZER	侦探案件：线索名		Detective Case Clue: Computer thumb drive.	侦探案件线索：电脑U盘。
+DC_14_ITEMA_THUMBDRIVE_NAME	侦探案件：线索名		Computer thumb drive	电脑U盘
+DC_14_ITEMB_DVD_ANALYZER	侦探案件：线索名		Detective Case Clue: Recordable DVD.	侦探案件线索：可刻录DVD。
+DC_14_ITEMB_DVD_NAME	侦探案件：线索名		Recordable DVD	可刻录DVD
+DC_14_ITEMC_PAPER_ANALYZER	侦探案件：线索名		Detective Case Clue: Burned paper in a trash basket.	侦探案件线索：废纸篓里烧焦的纸。
+DC_14_ITEMC_PAPER_NAME	侦探案件：线索名		Burned paper in a trash basket	废纸篓里烧焦的纸
+DC_14_ITEMD_CARD_ANALYZER	侦探案件：线索名		Detective Case Clue: Business card.	侦探案件线索：名片。
+DC_14_ITEMD_CARD_NAME	侦探案件：线索名		Business card	名片
+DC_CASE_SOLVED	侦探案件：线索名		CASE SOLVED	案件已侦破
+DC_FINAL_CLUE_TEXT	侦探案件：线索名		Case Updated: %CASE_NAME%\n\nClue Found: %CLUE_NAME%\n\n%CLUES_FOUND%/%MAX_CLUES% Clues Found.\n\nCase Solved	案件已更新：%CASE_NAME%\n\n已找到线索：%CLUE_NAME%\n\n已找到%CLUES_FOUND%/%MAX_CLUES%条线索。\n\n案件已侦破
+DC_FINAL_CLUE_TITLE	侦探案件：线索名		FINAL DETECTIVE CASE CLUE DISCOVERED	已发现侦探案件的最后一条线索
+DC_FIRST_CLUE_TEXT	侦探案件：线索名		New Detective Case Discovered: %CASE_NAME%\n\nClue Found: %CLUE_NAME%\n\n%CLUES_FOUND%/%MAX_CLUES% Clues Found.	已发现新的侦探案件：%CASE_NAME%\n\n已找到线索：%CLUE_NAME%\n\n已找到%CLUES_FOUND%/%MAX_CLUES%条线索。
+DC_FIRST_CLUE_TITLE	侦探案件：线索名		NEW DETECTIVE CASE DISCOVERED	已发现新的侦探案件
+DC_OTHER_CLUE_TEXT	侦探案件：线索名		Case Updated: %CASE_NAME%\n\nClue Found: %CLUE_NAME%\n\n%CLUES_FOUND%/%MAX_CLUES% Clues Found.	案件已更新：%CASE_NAME%\n\n已找到线索：%CLUE_NAME%\n\n已找到%CLUES_FOUND%/%MAX_CLUES%条线索。
+DC_OTHER_CLUE_TITLE	侦探案件：线索名		DETECTIVE CASE CLUE DISCOVERED	已发现侦探案件的线索
+DC_SOLVED_NEW_ART	侦探案件：线索名		NEW CONCEPT ART UNLOCKED	已解锁新的概念图

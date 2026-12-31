@@ -1,0 +1,217 @@
+id	scene	speaker	en	zh
+BM_LETMEIN_01	CHURCH_B1/BM_LETMEIN	蝙蝠侠	Open up!	开门！
+BM_LETMEIN_02	CHURCH_B1/BM_LETMEIN	艾迪·伯洛	Thank God it's you, Batman.	谢天谢地是你，蝙蝠侠。
+CHURCH_B1.CH2_HQ_intro/CH2_HQ_intro_01	CHURCH_B1/CH2_HQ_intro	哈莉·奎茵	Comin' through, B-man!	借过，蝙蝠佬！
+CH2_HQ_INTRO2_01	CHURCH_B1/CH2_HQ_INTRO2	囚犯1	Let the lady go, bat freak! Or these people all get a bullet in their heads!	放开那位女士，蝙蝠怪胎！不然这些人脑袋上每人挨一枪！
+CHURCH_B1.CH2_HQ_INTRO2/CH2_HQ_INTRO2_02	CHURCH_B1/CH2_HQ_INTRO2	哈莉·奎茵	I think you should do what he says. It would be a shame to get blood all over my nice new outfit. What do you think, Bat-Brain? Like it? What am I saying, 'course you do. Who wouldn't?	我看你最好照他说的做。要是把我这身漂亮新衣服溅上血，多可惜啊。你觉得呢，蝙蝠脑袋？喜欢吗？瞧我说的，你当然喜欢。谁会不喜欢呢？
+CH2_HQ_INTRO2_03	CHURCH_B1/CH2_HQ_INTRO2	哈莉·奎茵	So, anyway, here's the deal. Mister J is really not up to a visit right now. He's not feeling himself... Well, actually, he was earlier, but that's not what I meant.	好啦，是这么回事。J先生现在真不方便见客。他身上不大舒服……呃，其实他刚才舒服过一回，不过我不是说那个。
+CH2_HQ_INTRO2_05	CHURCH_B1/CH2_HQ_INTRO2	哈莉·奎茵	He's not doing so good and that idiot doctor I sent from here didn't help. I've seen more smarts from these bozos.	他情况不太好，我从这儿送去的那个白痴医生也没帮上忙。连这帮傻瓜都比她聪明。
+CH2_HQ_INTRO2_08	CHURCH_B1/CH2_HQ_INTRO2	哈莉·奎茵	I've got to run, boys. If he tries anything funny: KILL HIM!	我得走了，弟兄们。他要是耍花样：就宰了他！
+CH2_THUG_hostage_chat_01	CHURCH_B1/CH2_THUG_hostage_chat	囚犯1	Can you see him? Where is he?	你看得见他吗？他在哪儿？
+CH2_THUG_hostage_chat_02	CHURCH_B1/CH2_THUG_hostage_chat	囚犯2	I don't know where he is. I can't see him! He could come from anywhere!	我不知道他在哪儿。我看不见他！他从哪儿都能冒出来！
+CH2_THUG_hostage_chat_03	CHURCH_B1/CH2_THUG_hostage_chat	囚犯1	Stay calm! Bat! Can you hear me? Get out of here. Leave now or the bitch has a hole where her head used to be!	冷静！蝙蝠！你听得见吗？滚出去。马上滚，不然这贱人的脑袋就只剩一个窟窿！
+CH2_THUG_hostage_chat_04	CHURCH_B1/CH2_THUG_hostage_chat	囚犯2	Yeah! Leave us alone!	对！别来惹我们！
+CH2_BM_free_01	CHURCH_B1/CH2_BM_free	蝙蝠侠	The room is secure, you're safe now!	这里已经安全了，你们没事了！
+CH2_BM_free_02	CHURCH_B1/CH2_BM_free	亚伦·凯什	Thank God. Yo, Batman, thanks for the help!	谢天谢地。哟，蝙蝠侠，多谢帮忙！
+CH2_Cash_speech_01	CHURCH_B1/CH2_Cash_speech	亚伦·凯什	OK, people, listen up. We're in control here. Not these animals.	好了，各位，听我说。这里由我们做主。不是那帮畜生。
+CH2_Cash_speech_02	CHURCH_B1/CH2_Cash_speech	亚伦·凯什	I want this place locked down tight. All medical staff, check supplies. Find out if anything was taken.	把这地方给我封死。医护人员去清点物资。看看有没有东西被拿走。
+CH2_Cash_speech_03	CHURCH_B1/CH2_Cash_speech	医生3	What about Stacy? Isn't anyone going after her?	那斯泰西呢？就没人去找她吗？
+CH2_Cash_speech_04	CHURCH_B1/CH2_Cash_speech	亚伦·凯什	I don't know if any of you just noticed, but Batman just saved our asses. If anyone can find her, he'll do it.	我不知道你们注意到没有，刚才是蝙蝠侠救了我们的命。要说谁能找到她，那就是他。
+CH2_Cash_speech_05	CHURCH_B1/CH2_Cash_speech	亚伦·凯什	OK, does everyone understand? Look after the wounded, keep the bad guys out. We're a team! Let's keep it that way!	好了，都听明白了吗？照顾好伤员，别让坏人进来。我们是一个团队！别散了！
+CH2_POST_G4_unties_MD3_01	CHURCH_B1/CH2_POST_G4_unties_MD3	威廉·诺斯	I'll get you free, Doc.	我来给你松绑，医生。
+CH2_POST_G4_unties_MD3_02	CHURCH_B1/CH2_POST_G4_unties_MD3	医生3	Thank you.	谢谢你。
+CH2_BM_Cash_postrescue_01	CHURCH_B1/CH2_BM_Cash_postrescue	亚伦·凯什	Thank God you got here, Batman.	谢天谢地你来了，蝙蝠侠。
+CH2_BM_Cash_postrescue_02	CHURCH_B1/CH2_BM_Cash_postrescue	蝙蝠侠	After what happened at the asylum, I thought you'd settle for a quiet desk job.	疯人院出了那种事，我还以为你会找份安安稳稳的文职。
+CH2_BM_Cash_postrescue_03	CHURCH_B1/CH2_BM_Cash_postrescue	亚伦·凯什	Yeah, right. When Sharp closed down the asylum, it turned out that there wasn't much work for an ex-security guard who failed to stop a mass breakout. This is the only work I can get.	得了吧。夏普关掉疯人院以后，我才发现，一个没拦住大规模越狱的前警卫，根本找不到什么工作。我能找到的只有这个。
+CH2_BM_Cash_postrescue_04	CHURCH_B1/CH2_BM_Cash_postrescue	蝙蝠侠	What happened back there wasn't your fault, Cash. What was Harley Quinn doing here?	那次的事不怪你，凯什。哈莉·奎茵来这儿干什么？
+CH2_BM_Cash_postrescue_05	CHURCH_B1/CH2_BM_Cash_postrescue	亚伦·凯什	That crazy bitch busted in a couple of hours ago with the rest of these idiots. Took something up the tower and then blew up the staircase.	那个疯婆子几个小时前带着这帮蠢货闯了进来。拿了个东西上塔楼，然后把楼梯炸了。
+CH2_BM_Cash_postrescue_06	CHURCH_B1/CH2_BM_Cash_postrescue	蝙蝠侠	Thanks. I'll check it out.	谢谢。我去看看。
+CH2_BM_Cash_postrescue_07	CHURCH_B1/CH2_BM_Cash_postrescue	亚伦·凯什	Wait! I mean, sorry, Batman, I forgot: Couple of them grabbed one of the docs. Quinn said something about needing her to fix up the Joker.	等等！我是说，抱歉，蝙蝠侠，我忘了：他们有几个人抓走了一位医生。奎茵说什么要她去给小丑治病。
+CH2_BM_Cash_postrescue_08	CHURCH_B1/CH2_BM_Cash_postrescue	蝙蝠侠	If she's alive, I'll find her. You concentrate on securing this church. It should keep you all safe.	只要她还活着，我就会找到她。你专心守好这座教堂。守住了，你们就安全。
+CH2_BM_Cash_postrescue_09	CHURCH_B1/CH2_BM_Cash_postrescue	亚伦·凯什	Will do. Hope you find the doc. Her name's Stacy Baker. She's one of the good ones.	没问题。希望你能找到她。她叫斯泰西·贝克。她是个好人。
+CH2_post_MD2_comfort_FD4_01	CHURCH_B1/CH2_post_MD2_comfort_FD4	医生2	Please try and relax. We're OK. Batman saved us.	放松点。我们没事了。蝙蝠侠救了我们。
+CH2_post_MD2_comfort_FD4_02	CHURCH_B1/CH2_post_MD2_comfort_FD4	医生4	Relax. We were attacked by the people we're supposed to be helping.	放松？我们是来帮这些人的，结果被他们打了。
+CH2_post_MD2_comfort_FD4_BM_01	CHURCH_B1/CH2_post_MD2_comfort_FD4_BM	医生2	What the hell made that woman come in here and do all this? Why kill us?	那女人到底为什么要跑来干这种事？为什么要杀我们？
+CH2_post_MD2_comfort_FD4_BM_02	CHURCH_B1/CH2_post_MD2_comfort_FD4_BM	蝙蝠侠	Quinn's only priority is to protect Joker. She's dangerous.	奎茵只在乎保护小丑。她很危险。
+CH2_post_MD2_comfort_FD4_BM_03	CHURCH_B1/CH2_post_MD2_comfort_FD4_BM	医生2	So I see. Well, thanks, Batman. It's funny, I figured people would be grateful to have us here. I guess I was wrong.	我看出来了。总之谢谢你，蝙蝠侠。说来好笑，我还以为我们来了，大家会感激呢。看来我想错了。
+CH2_post_MD3_tend_OC_BM_int_01	CHURCH_B1/CH2_post_MD3_tend_OC_BM_int	蝙蝠侠	Are you alright?	你没事吧？
+CH2_post_MD3_tend_OC_BM_int_02	CHURCH_B1/CH2_post_MD3_tend_OC_BM_int	医生3	I am. This poor guy got hurt pretty bad when that crazy woman attacked. This whole place is a melting pot of gangs and violence. If you don't fit in, you tend not to last too long.	我没事。那个疯女人来袭击的时候，这可怜的家伙伤得不轻。这地方就是一锅大杂烩，到处是帮派和暴力。融不进去的人，往往活不长。
+CH2_post_G3tendFD3_01	CHURCH_B1/CH2_post_G3tendFD3	安妮·毕晓普	Lie still, you'll be OK.	躺着别动，你会没事的。
+CH2_post_G3tendFD3_02	CHURCH_B1/CH2_post_G3tendFD3	医生3	What happened?	出什么事了？
+CH2_post_G3tendFD3_03	CHURCH_B1/CH2_post_G3tendFD3	安妮·毕晓普	Harley Quinn burst in with a squad of prisoners. You were hit in the head.	哈莉·奎茵带着一队囚犯冲了进来。你头上挨了一下。
+CH2_post_G3tendFD3_04	CHURCH_B1/CH2_post_G3tendFD3	医生3	I don't remember... Are we safe now?	我不记得了……我们现在安全了吗？
+CH2_post_G3tendFD3_05	CHURCH_B1/CH2_post_G3tendFD3	安妮·毕晓普	Yes, Batman saved us.	安全了，蝙蝠侠救了我们。
+CH2_post_G3toBM_01	CHURCH_B1/CH2_post_G3toBM	蝙蝠侠	Is she going to be alright?	她会没事吧？
+CH2_post_G3toBM_02	CHURCH_B1/CH2_post_G3toBM	安妮·毕晓普	I think so. She got hit in the head pretty hard when Harley Quinn came in. We should get a squad together, hit back.	应该会。哈莉·奎茵闯进来的时候，她头上挨得不轻。我们该拉一支队伍，打回去。
+CH2_post_G3toBM_03	CHURCH_B1/CH2_post_G3toBM	蝙蝠侠	There's too many of them, officer. Stay here with the wounded.	他们人太多了，警官。留在这儿照顾伤员。
+CH2_BM_Sniper_01	CHURCH_B1/CH2_BM_Sniper	蝙蝠侠	There's the gun. It looks like it's being controlled remotely by Joker.	枪在这儿。看样子是小丑在遥控。
+TVMOVIE/CH2_JK_belfry/01	TVMOVIE/CH2_JK_belfry	小丑	Well, look who it is.	哟，瞧瞧这是谁。
+TVMOVIE/CH2_JK_belfry/02	TVMOVIE/CH2_JK_belfry	小丑	I haven't seen you for, how long has it been? Let's see, there was an asylum, some monsters, and oh, that's right, you left me to die.	我们有多久没见了？我想想，有座疯人院，有些怪物，哦，对了，你丢下我等死。
+TVMOVIE/CH2_JK_belfry/03	TVMOVIE/CH2_JK_belfry	小丑	Now you probably don't remember it that way, but who cares?	你大概不记得是这么回事，不过谁在乎呢？
+TVMOVIE/CH2_JK_belfry/04	TVMOVIE/CH2_JK_belfry	小丑	You just need to worry about the bombs.	你只需要操心那些炸弹就行了。
+TVMOVIE/CH2_JK_belfry/05	TVMOVIE/CH2_JK_belfry	小丑	Hurry up now. Clock's ticking.	快点啊。时间可不等人。
+TVMOVIE/CH2_ScannedGUN/01	TVMOVIE/CH2_ScannedGUN	小丑	That's cheating! You know, I can't imagine an afterlife without you, my dear, soon-to-be-dead pal.	你作弊！你知道吗，要是死后的世界没有你，我还真想象不出来，我亲爱的、马上就要没命的老朋友。
+TVMOVIE/CH2_ScannedGUN/02	TVMOVIE/CH2_ScannedGUN	小丑	Time to die. I'll see you soon! BYEEEE!	受死吧。回头见！拜——拜！
+Ch2_POST_Explosion_BM_Cash_03	CHURCH_B1/Ch2_POST_Explosion_BM_Cash	亚伦·凯什	That psycho never learns, does he? What do you think he's planning now?	那个疯子就是不长记性，是吧？你觉得他这回又在打什么主意？
+Ch2_POST_Explosion_BM_Cash_04	CHURCH_B1/Ch2_POST_Explosion_BM_Cash	蝙蝠侠	Who can say. Do you know anything about Protocol Ten?	谁知道呢。十号协议，你有没有听说过？
+Ch2_POST_Explosion_BM_Cash_05	CHURCH_B1/Ch2_POST_Explosion_BM_Cash	亚伦·凯什	Is it some kind of hemorrhoid cream?	是一种痔疮膏吗？
+Ch2_POST_Explosion_BM_Cash_06	CHURCH_B1/Ch2_POST_Explosion_BM_Cash	蝙蝠侠	I doubt it.	我看不是。
+Ch2_BM_ALF_Post_Gun_01	CHURCH_B1/Ch2_BM_ALF_Post_Gun	蝙蝠侠	Alfred, I've got a lock on the signal used to remotely control the sniper rifle. Joker's behind this.	阿尔弗雷德，我锁定了遥控那把狙击步枪的信号。背后是小丑。
+Ch2_BM_ALF_Post_Gun_02	CHURCH_B1/Ch2_BM_ALF_Post_Gun	阿尔弗雷德	Was there ever any doubt?	难道还会有别人吗？
+Ch2_BM_ALF_Post_Gun_03	CHURCH_B1/Ch2_BM_ALF_Post_Gun	蝙蝠侠	The radio signal should lead me right to him.	我顺着无线电信号，应该就能找到他。
+Ch2_BM_ALF_Post_Gun_04	CHURCH_B1/Ch2_BM_ALF_Post_Gun	阿尔弗雷德	Good luck, sir.	祝您好运，先生。
+RIDDLER_FIRST_RIDDLE_INTRO_01	CHURCH_B1/RIDDLER_FIRST_RIDDLE_INTRO	谜语人	Oh no, where have they gone? Could it be that while you were out doing what you do, I, the Riddler, snuck in and took all those poor, stupid fools?	哎呀，人都到哪儿去了？莫非是趁你在外面忙你那些事，我，谜语人，溜进来把那帮可怜的蠢货全抓走了？
+RIDDLER_FIRST_RIDDLE_INTRO_02	CHURCH_B1/RIDDLER_FIRST_RIDDLE_INTRO	蝙蝠侠	Where have you taken them?	你把他们带到哪儿去了？
+RIDDLER_FIRST_RIDDLE_INTRO_03	CHURCH_B1/RIDDLER_FIRST_RIDDLE_INTRO	谜语人	Questions, questions, Dark Knight. It's not you who needs answers here, it's me. You answer my riddles and I tell you where they are. You answer my riddles and they don't die.	问题，全是问题，黑暗骑士。该要答案的不是你，是我。你解我的谜语，我就告诉你他们在哪儿。你解开我的谜语，他们就不用死。
+RIDDLER_FIRST_RIDDLE_INTRO_04	CHURCH_B1/RIDDLER_FIRST_RIDDLE_INTRO	谜语人	So, shall we begin?	那么，我们开始吧？
+RIDDLER_FIRST_RIDDLE_INTRO_05	CHURCH_B1/RIDDLER_FIRST_RIDDLE_INTRO	谜语人	I'm an instrument whose music always comes from the heart. What am I?	我是一种乐器，乐声总是发自内心。我是什么？
+Riddlerguard_intro_01	CHURCH_B1/Riddlerguard_intro	艾迪·伯洛	I didn't want to do it, but he made me. He had my friend. He stuck a knife in his leg. It's all my fault but, he was going to kill him.	我不想那么做，是他逼我的。他抓了我的朋友，往我朋友腿上捅了一刀。都是我的错，可他会杀了我朋友的。
+Riddlerguard_intro_02	CHURCH_B1/Riddlerguard_intro	蝙蝠侠	Where is he?	他在哪儿？
+Riddlerguard_intro_03	CHURCH_B1/Riddlerguard_intro	艾迪·伯洛	He's insane. He told me to get everyone out of the church. He said they'd all die if I didn't. I was scared. He kept blaming you.	他是个疯子。他叫我把所有人带出教堂。他说我不照做，他们全都得死。我吓坏了。他一直说这都怪你。
+Riddlerguard_intro_04	CHURCH_B1/Riddlerguard_intro	蝙蝠侠	You're safe now.	你现在安全了。
+Riddlerguard_intro_05	CHURCH_B1/Riddlerguard_intro	艾迪·伯洛	He told me to tell you something. He was very, very specific. It's just some numbers: 2-7-5, 3-2-5. I have no idea what they mean.	他要我给你带句话。他说得特别、特别仔细。就是几个数字：2-7-5，3-2-5。我完全不知道是什么意思。
+Riddlerguard_intro_06	CHURCH_B1/Riddlerguard_intro	蝙蝠侠	They sound like a radio frequency.	听着像是无线电频率。
+Riddler_guard_ENIGMA_01	CHURCH_B1/Riddler_guard_ENIGMA	艾迪·伯洛	Did you figure out what the numbers mean?	你弄明白那些数字是什么意思了吗？
+Riddler_guard_ENIGMA_02	CHURCH_B1/Riddler_guard_ENIGMA	蝙蝠侠	Yes. It's just one of Riddler's games. He gave you something, right?	弄明白了。不过是谜语人的游戏。他给了你一样东西，对吧？
+Riddler_guard_ENIGMA_03	CHURCH_B1/Riddler_guard_ENIGMA	艾迪·伯洛	Yeah. It's just a box. I don't know what it does.	对。就是个盒子。我不知道是干什么用的。
+Riddler_guard_ENIGMA_04	CHURCH_B1/Riddler_guard_ENIGMA	蝙蝠侠	I'll figure it out. You should head back to the church, you'll be safer there.	我会弄清楚的。你回教堂里去吧，那儿更安全。
+Riddler_saves_Sharp_Vale_conv_01	CHURCH_B1/Riddler_saves_Sharp_Vale_conv	维琪·维尔	So, we meet again, Mr. Mayor.	我们又见面了，市长先生。
+Riddler_saves_Sharp_Vale_conv_02	CHURCH_B1/Riddler_saves_Sharp_Vale_conv	昆西·夏普	Miss Vale, I really don't have anything to say.	维尔小姐，我真的没什么好说的。
+Riddler_saves_Sharp_Vale_conv_03	CHURCH_B1/Riddler_saves_Sharp_Vale_conv	维琪·维尔	Really? How about the fact that it was you that hired Hugo Strange?	是吗？当初聘用雨果·斯特兰奇的就是你，这件事怎么说？
+Riddler_saves_Sharp_Vale_conv_04	CHURCH_B1/Riddler_saves_Sharp_Vale_conv	昆西·夏普	It wasn't my fault.	那不怪我。
+Riddler_saves_Sharp_Vale_conv_05	CHURCH_B1/Riddler_saves_Sharp_Vale_conv	维琪·维尔	Oh? Then whose was it? Gotham wants to know. Gotham needs to know.	哦？那怪谁？哥谭想知道。哥谭有必要知道。
+Riddler_saves_Sharp_Vale_conv_06	CHURCH_B1/Riddler_saves_Sharp_Vale_conv	昆西·夏普	I have no comment. Now please, leave me alone.	无可奉告。好了，求你让我一个人待着吧。
+Informant_outside_01	CHURCH_B1/Informant_outside	谜语人	Don't get too comfortable, Dark Knight. All through Arkham City, deep, deep undercover are people working to ensure that I am informed of what the other so-called super-criminals are planning. Right now, one of them is arranging a little welcoming committee for you outside.	别放松得太早，黑暗骑士。在阿卡姆之城各处，有人潜伏得很深很深，专门替我打探，其他那些所谓的超级罪犯在盘算什么。眼下，其中一位正在外面，给你安排一场小小的欢迎会。
+CH2_MD2_hostage_01	CHURCH_B1/CH2_MD2_hostage	医生2	Please, let me go.	求求你，放了我吧。
+CH2_MD2_hostage_01-2	CHURCH_B1/CH2_MD2_hostage	医生2	I'm here to help you people. Why are you doing this?	我是来帮你们的。你为什么要这样？
+CH2_FD3_weep_weep-2	CHURCH_B1/CH2_FD3_weep	医生3	I want to go home.	我想回家。
+CH2_Cash_hostage_chat_01	CHURCH_B1/CH2_Cash_hostage_chat	亚伦·凯什	When this is over, I'm going to make you regret this.	等这事完了，我会让你后悔的。
+CH2_Cash_hostage_chat_01-2	CHURCH_B1/CH2_Cash_hostage_chat	亚伦·凯什	Batman's gonna hurt you. I can't wait.	蝙蝠侠会好好收拾你的。我等不及了。
+CH2_Cash_hostage_chat_01-3	CHURCH_B1/CH2_Cash_hostage_chat	亚伦·凯什	Batman's here. You should give up now.	蝙蝠侠来了。你还是赶紧投降吧。
+CH2_Cash_hostage_chat_02	CHURCH_B1/CH2_Cash_hostage_chat	囚犯3	Shut up! Shut up!	闭嘴！闭嘴！
+CH2_Cash_hostage_chat_02-2	CHURCH_B1/CH2_Cash_hostage_chat	囚犯3	If you don't shut the hell up, I'll kill you myself.	你他妈再不闭嘴，我就亲手宰了你。
+CH2_Cash_hostage_chat_02-3	CHURCH_B1/CH2_Cash_hostage_chat	囚犯3	Will you shut the hell up!	你他妈能不能闭嘴！
+CH2_THUG_IDLE_SCARED_01	CHURCH_B1/CH2_THUG_IDLE_SCARED	囚犯1	Don't you move, Batman. Just stay there and this will all end OK.	别动，蝙蝠侠。老实待在那儿，大家就都没事。
+CH2_THUG_IDLE_SCARED_02	CHURCH_B1/CH2_THUG_IDLE_SCARED	囚犯2	"What do you mean ""end OK?"" She. Left us. Alone. With. Batman."	什么叫“都没事”？她。丢下。咱们。单独。对付。蝙蝠侠。
+CH2_THUG_IDLE_SCARED_03	CHURCH_B1/CH2_THUG_IDLE_SCARED	囚犯1	Keep it together. He's ours. What's he gonna do?	稳住。他已经落到咱们手里了。他还能怎么样？
+CH2_THUG_IDLE_SCARED_04	CHURCH_B1/CH2_THUG_IDLE_SCARED	囚犯2	Good point, I mean it's not like he has a reputation for breaking free of traps and smashing people's faces. Oh no, that's right. That's exactly what he does.	有道理，他又不是出了名的会挣脱陷阱、打烂人脸。哦，不对，他就是。他专干这个。
+CH2_THUG_IDLE_SCARED_05	CHURCH_B1/CH2_THUG_IDLE_SCARED	囚犯1	I said stay calm. I've got a gun pointing at his damn head. What's he going to do?	我说了，冷静。我的枪正指着他的脑袋呢。他还能怎么样？
+CH2_THUG_IDLE_SCARED_06	CHURCH_B1/CH2_THUG_IDLE_SCARED	囚犯2	Oh, I don't know. Throw a smoke bomb, break your face and string me up from the ceiling?	哦，我哪知道。扔颗烟雾弹，打烂你的脸，再把我吊到天花板上？
+CH2_THUG_IDLE_SCARED_07	CHURCH_B1/CH2_THUG_IDLE_SCARED	囚犯1	How's he going to do that? He can't do that, can he?	他怎么可能做到？他做不到的，对吧？
+CH2_THUG_IDLE_SCARED_08	CHURCH_B1/CH2_THUG_IDLE_SCARED	囚犯3	I thought you said we were in control.	你不是说咱们占着上风吗？
+CH2_THUG_IDLE_SCARED_09	CHURCH_B1/CH2_THUG_IDLE_SCARED	囚犯1	I did, I mean, we are. There's four of us. Just one of him!	我是说过，咱们现在也是啊。咱们四个人。他就一个！
+CH2_THUG_IDLE_SCARED_10	CHURCH_B1/CH2_THUG_IDLE_SCARED	囚犯2	I saw him take out ten people back at the asylum.	在疯人院的时候，我亲眼看见他放倒了十个人。
+CH2_THUG_IDLE_SCARED_11	CHURCH_B1/CH2_THUG_IDLE_SCARED	囚犯1	Will you just shut the hell up? OK, new plan. We kill him now.	你他妈能不能闭嘴？好，换个计划。咱们现在就杀了他。
+CH2_THUG_IDLE_SCARED_12	CHURCH_B1/CH2_THUG_IDLE_SCARED	囚犯2	What?	什么？
+CH2_THUG_IDLE_SCARED_13	CHURCH_B1/CH2_THUG_IDLE_SCARED	囚犯3	Yeah, let's do it.	对，动手吧。
+CH2_THUG_IDLE_SCARED_14	CHURCH_B1/CH2_THUG_IDLE_SCARED	囚犯1	OK, one... two...	好，一……二……
+CH2_THUG_IDLE_SCARED_15	CHURCH_B1/CH2_THUG_IDLE_SCARED	囚犯2	Are you sure? Won't Harley be pissed?	你确定？哈莉不会发火吗？
+CH2_THUG_IDLE_SCARED_16	CHURCH_B1/CH2_THUG_IDLE_SCARED	囚犯1	Why should she care? One...two...	她干吗要管？一……二……
+CH2_THUG_IDLE_SCARED_17	CHURCH_B1/CH2_THUG_IDLE_SCARED	囚犯3	Do we shoot on three?	咱们是数到三就开枪吗？
+CH2_THUG_IDLE_SCARED_18	CHURCH_B1/CH2_THUG_IDLE_SCARED	囚犯1	Yes on three. Like one, two, three, shoot.	对，数到三。就是一，二，三，开枪。
+CH2_THUG_IDLE_SCARED_19	CHURCH_B1/CH2_THUG_IDLE_SCARED	囚犯2	Okay, okay, let's just get it done. This is freakin' me out.	行行行，赶紧弄完吧。我都快吓死了。
+CH2_THUG_IDLE_SCARED_20	CHURCH_B1/CH2_THUG_IDLE_SCARED	囚犯1	Good. Now, one... two... three... Kill him!	好。听着，一……二……三……杀了他！
+CH2_THUG_hostage1_friend_gone_01	CHURCH_B1/CH2_THUG_hostage1_friend_gone	囚犯1	Where is he? What's happening?!	他在哪儿？出什么事了？！
+CH2_THUG_hostage1_friend_gone_gone	CHURCH_B1/CH2_THUG_hostage1_friend_gone	囚犯1	What's going on? Answer me! Oh God, he got you, he freakin' got you. Stay back Bat! Stay back!	怎么回事？回答我！天哪，他抓到你了，他真把你抓了。别过来，蝙蝠！别过来！
+CH2_THUG_hostage2_friend_gone_01	CHURCH_B1/CH2_THUG_hostage2_friend_gone	囚犯2	Are you still there? Answer me!	你还在吗？回答我！
+CH2_THUG_hostage2_friend_gone_gone	CHURCH_B1/CH2_THUG_hostage2_friend_gone	囚犯2	Keep it together! Hello? What's happening? Answer me, man! What's going on?	稳住！喂？出什么事了？回答我啊，伙计！怎么回事？
+CH2_thug_GONE_01	CHURCH_B1/CH2_thug_GONE	囚犯1	Where's he gone?	他上哪儿去了？
+CH2_thug_GONE_02	CHURCH_B1/CH2_thug_GONE	囚犯2	He's vanished! He disappeared!	他不见了！凭空消失了！
+CH2_thug_GONE_03	CHURCH_B1/CH2_thug_GONE	囚犯3	No, he's here...somewhere!	不对，他就在这儿……不知道在哪儿！
+CH2_thug_GONE_04	CHURCH_B1/CH2_thug_GONE	囚犯2	Screw that! He's gonna get us!	去他妈的！他会来收拾我们的！
+CH2_thug_GONE_05	CHURCH_B1/CH2_thug_GONE	囚犯1	We need to get out of here!	我们得赶紧离开这儿！
+CH2_thug_GONE_06	CHURCH_B1/CH2_thug_GONE	囚犯1	Don't come near me, Batman. I've got a hostage!	别靠近我，蝙蝠侠。我手里有人质！
+CH2_thug_GONE_07	CHURCH_B1/CH2_thug_GONE	囚犯2	He's gonna get us!	他会来收拾我们的！
+CH2_thug_GONE_08	CHURCH_B1/CH2_thug_GONE	囚犯1	Batman! Can you hear me?! Try and get us and these people die!	蝙蝠侠！你听得见吗？！你敢动我们，这些人就死定了！
+CH2_thug_GONE_09	CHURCH_B1/CH2_thug_GONE	囚犯2	That won't stop him! Oh, man. I'm gonna die in here.	那拦不住他的！天哪。我要死在这儿了。
+CH2_thug_stay_01	CHURCH_B1/CH2_thug_stay	囚犯1	Hold it right there!	站住别动！
+CH2_thug_stay_02	CHURCH_B1/CH2_thug_stay	囚犯2	Stay still!	不许动！
+CH2_thug_stay_03	CHURCH_B1/CH2_thug_stay	囚犯3	We'll shoot!	我们要开枪了！
+CH2_thug_shoot_01	CHURCH_B1/CH2_thug_shoot	囚犯1	Open fire!	开火！
+CH2_thug_shoot_02	CHURCH_B1/CH2_thug_shoot	囚犯2	Kill him!	杀了他！
+CH2_thug_shoot_03	CHURCH_B1/CH2_thug_shoot	囚犯3	Die, Bat!	去死吧，蝙蝠！
+CH2_post_MD2_01	CHURCH_B1/CH2_post_MD2	医生2	Thank you for your help back there. I thought... well, you know.	谢谢你刚才救了我们。我还以为……唉，你懂的。
+CH2_post_MD2_02	CHURCH_B1/CH2_post_MD2	医生2	Those animals came in and beat the hell out these guys. It was horrible.	那帮畜生一进来，就把这些人往死里打。太可怕了。
+CH2_post_MD2_03	CHURCH_B1/CH2_post_MD2	医生2	I want to get out of here. All I can think about is going home.	我想离开这儿。我满脑子就想着回家。
+CH2_post_MD3_idles_01	CHURCH_B1/CH2_post_MD3_idles	医生3	Why did they attack us?	他们为什么要袭击我们？
+CH2_post_MD3_idles_02	CHURCH_B1/CH2_post_MD3_idles	医生3	I'd quit this place if I could, but you know, in this economy...	要是能辞职，我早就不干了，可你也知道，现在这世道……
+CH2_post_MD3_idles_03	CHURCH_B1/CH2_post_MD3_idles	医生3	I never thought I'd actually get to meet Batman.	没想到我还真能见到蝙蝠侠。
+CH2_post_MD3_tend_OC_01	CHURCH_B1/CH2_post_MD3_tend_OC	医生3	Can you understand what I am saying?	你听得懂我说话吗？
+CH2_post_MD3_tend_OC_01-2	CHURCH_B1/CH2_post_MD3_tend_OC	医生3	You were attacked by an inmate. You're in the medical center.	你被囚犯打伤了。你在医疗中心。
+CH2_post_MD3_tend_OC_01-3	CHURCH_B1/CH2_post_MD3_tend_OC	医生3	We're here to help you.	我们是来帮你的。
+Ch2_post_FD3_distraught_01	CHURCH_B1/Ch2_post_FD3_distraught	医生3	I want to go home!	我想回家！
+Ch2_post_FD3_distraught_01-2	CHURCH_B1/Ch2_post_FD3_distraught	医生3	I hate it here.	我讨厌这里。
+Ch2_post_FD3_distraught_01-3	CHURCH_B1/Ch2_post_FD3_distraught	医生3	I only wanted to help.	我只是想帮忙。
+CH2_post_G3_talk_Idles_01	CHURCH_B1/CH2_post_G3_talk_Idles	安妮·毕晓普	I can't believe Quinn had the nerve to attack a church.	我真不敢相信，奎茵竟敢袭击教堂。
+Ch2_post_G6_by_thug_01	CHURCH_B1/Ch2_post_G6_by_thug	医疗队护卫1	These animals will pay.	这帮畜生会付出代价的。
+Ch2_post_G6_by_thug_01-2	CHURCH_B1/Ch2_post_G6_by_thug	医疗队护卫1	We're only here to help these people.	我们只是来帮这些人的。
+Ch2_post_G6_by_thug_01-3	CHURCH_B1/Ch2_post_G6_by_thug	医疗队护卫1	This place is getting as bad as old Arkham.	这地方快跟以前的疯人院一样糟了。
+CH2_G4_idle_idle	CHURCH_B1/CH2_G4_idle	威廉·诺斯	After the asylum, I volunteered to work in Cash's crew. Figured we could make a difference.	疯人院那事以后，我自愿来凯什的队里干活。想着我们也许能出份力。
+CH2_G4_idle_idle-2	CHURCH_B1/CH2_G4_idle	威廉·诺斯	I remember when Harley Quinn took control of the pacification chamber, back at the asylum.	我还记得在疯人院的时候，哈莉·奎茵占了压制室。
+CH2_G4_idle_idle-3	CHURCH_B1/CH2_G4_idle	威廉·诺斯	I can't believe Sharp let this place get so out of control. How did Strange get so much power? I'd never heard of him before he took over.	我真不敢相信，夏普竟让这地方失控成这样。斯特兰奇哪来那么大的权力？他接手以前，我听都没听过这个人。
+Ch2_Cash_idle_Idle	CHURCH_B1/Ch2_Cash_idle	亚伦·凯什	What's wrong with these people? We're here to help.	这些人是怎么了？我们是来帮忙的啊。
+Ch2_Cash_idle_Idle-2	CHURCH_B1/Ch2_Cash_idle	亚伦·凯什	Remember what it was like back on Arkham Island? This is worse.	还记得在阿卡姆岛的时候吗？这儿比那时候还糟。
+Ch2_Cash_idle_Idle-3	CHURCH_B1/Ch2_Cash_idle	亚伦·凯什	I can't believe I signed up for this crap again.	真不敢相信，我又报名来受这份罪。
+Post_zero_joker_message_01	CHURCH_B1/Post_zero_joker_message	小丑	What are you waiting for? We both know how this is going to turn out. You're going to come and find me. You can't stop yourself, can you? Sometimes, I wonder if all this will just end with one of us looking down at the other's corpse, trying to work out what to do next. The only question is whose body will it be?	你还等什么？咱俩都知道结果会怎样。你会来找我的。你就是忍不住，对吧？有时候我会想，这一切到头来，会不会就是咱们俩一个低头看着另一个的尸体，琢磨着接下来该干什么。唯一的问题是，那会是谁的尸体？
+Post_zero_joker_message_02	CHURCH_B1/Post_zero_joker_message	小丑	I know who I'm rooting for. What about you?	我知道我支持谁。你呢？
+Post_zero_joker_message_03	CHURCH_B1/Post_zero_joker_message	小丑	Now get out of there now, or you'll ruin everything.	赶紧从那儿出来，不然你会把一切都搞砸的。
+CH2_Joker_countdown_01	CHURCH_B1/CH2_Joker_countdown	小丑	5...	5……
+CH2_Joker_countdown_02	CHURCH_B1/CH2_Joker_countdown	小丑	4...	4……
+CH2_Joker_countdown_03	CHURCH_B1/CH2_Joker_countdown	小丑	3...	3……
+CH2_Joker_countdown_04	CHURCH_B1/CH2_Joker_countdown	小丑	2...	2……
+CH2_Joker_countdown_05	CHURCH_B1/CH2_Joker_countdown	小丑	1...	1……
+CH2_Joker_countdown_06	CHURCH_B1/CH2_Joker_countdown	小丑	See you soon, Bats.	回头见，蝙蝠仔。
+Ch2_POST_Explosion_BM_Cash_idles_01	CHURCH_B1/Ch2_POST_Explosion_BM_Cash_idles	亚伦·凯什	You're going to stop Joker, right?	你会阻止小丑的，对吧？
+Ch2_POST_Explosion_BM_Cash_idles_02	CHURCH_B1/Ch2_POST_Explosion_BM_Cash_idles	亚伦·凯什	I'm glad you're here, Batman.	你在就好了，蝙蝠侠。
+Ch2_POST_Explosion_BM_Cash_idles_03	CHURCH_B1/Ch2_POST_Explosion_BM_Cash_idles	亚伦·凯什	For a few minutes back there, I thought Arkham City may actually have been a good idea.	刚才有那么几分钟，我还觉得阿卡姆之城没准真是个好主意呢。
+RIDDLER_FIRST_RIDDLE_PROMPTS_01	CHURCH_B1/RIDDLER_FIRST_RIDDLE_PROMPTS	谜语人	Oh, I can't believe I've beaten you so soon.	哦，我真不敢相信，这么快就赢了你。
+RIDDLER_FIRST_RIDDLE_PROMPTS_02	CHURCH_B1/RIDDLER_FIRST_RIDDLE_PROMPTS	谜语人	Oh, this is embarrassing. I'm an instrument? I've got something to do with the heart?	哦，真丢人。我是一种乐器？我跟心脏有关系？
+RIDDLER_FIRST_RIDDLE_PROMPTS_03	CHURCH_B1/RIDDLER_FIRST_RIDDLE_PROMPTS	谜语人	Oh, for the love of... I'm a thing that pumps blood, I'm an instrument that sounds like that thing.	哦，我的老天……我是给身体供血的东西，也是一种带“管”字的乐器。
+RIDDLER_FIRST_RIDDLE_PROMPTS_04	CHURCH_B1/RIDDLER_FIRST_RIDDLE_PROMPTS	谜语人	I'm at the back of the room? I'm covered in pipes. Like a door, I have keys.	我在房间的最里头？我浑身都是管子。跟钢琴一样，我有琴键。
+Riddler_guard_sitting_idles_pre_01	CHURCH_B1/Riddler_guard_sitting_idles_pre	艾迪·伯洛	Over here, Batman! Help me!	这边，蝙蝠侠！救救我！
+Riddler_guard_sitting_idles_pre_02	CHURCH_B1/Riddler_guard_sitting_idles_pre	艾迪·伯洛	Batman, Please! Over here!	蝙蝠侠，求你了！在这儿！
+Riddler_guard_sitting_idles_pre_03	CHURCH_B1/Riddler_guard_sitting_idles_pre	艾迪·伯洛	It's the Riddler! He did this!	是谜语人！是他干的！
+Riddler_guard_post_idles_01	CHURCH_B1/Riddler_guard_post_idles	艾迪·伯洛	I'm sorry. This was all my fault.	对不起。这都怪我。
+Riddler_guard_post_idles_02	CHURCH_B1/Riddler_guard_post_idles	艾迪·伯洛	Riddler's got everyone who worked here.	在这儿工作的人，全被谜语人抓走了。
+Riddler_guard_post_idles_03	CHURCH_B1/Riddler_guard_post_idles	艾迪·伯洛	Strange never really approved of this operation. We're here to help out, he would rather just leave 'em all to rot.	斯特兰奇从来就不赞成我们来。我们是来帮忙的，他却宁愿让他们都烂在这里。
+Riddler_guard_post_idles_04	CHURCH_B1/Riddler_guard_post_idles	艾迪·伯洛	You've got to save them.	你一定要救救他们。
+Riddler_saves_Anne_Bishop_01	CHURCH_B1/Riddler_saves	安妮·毕晓普	Thanks for saving me back there.	谢谢你那会儿救了我。
+Riddler_saves_Anne_Bishop_02	CHURCH_B1/Riddler_saves	安妮·毕晓普	Hope you've had a chance to stick your fist in Nigma's face.	希望你有机会往尼格玛脸上来一拳。
+Riddler_saves_FemDoc_01	CHURCH_B1/Riddler_saves	医生3	Thank you, Batman.	谢谢你，蝙蝠侠。
+Riddler_saves_FemDoc_02	CHURCH_B1/Riddler_saves	医生3	It took me a while to get all the way back here.	我费了好大工夫才回到这儿。
+Riddler_saves_Hamasaki_01	CHURCH_B1/Riddler_saves	亚当·滨崎	I made it. I couldn't have done it without you.	我回来了。没有你，我做不到。
+Riddler_saves_Hamasaki_02	CHURCH_B1/Riddler_saves	亚当·滨崎	Is this night over yet?	今晚还没完吗？
+Riddler_saves_Male_doc_01	CHURCH_B1/Riddler_saves	医生2	I owe you my life. I won't forget that.	我欠你一条命。我不会忘记的。
+Riddler_saves_Male_doc_02	CHURCH_B1/Riddler_saves	医生2	Why did Riddler do all this?	谜语人为什么要干这些事？
+Riddler_saves_North_01	CHURCH_B1/Riddler_saves	威廉·诺斯	Thanks for getting me out of that freak show.	谢谢你把我从那场变态表演里救出来。
+Riddler_saves_North_02	CHURCH_B1/Riddler_saves	威廉·诺斯	Have you found the Riddler yet? When you do, how about you bring him over here and let me and Denny over there have five minutes alone with him?	你找到谜语人没有？你找到了就把他带过来，让我和那边的丹尼跟他单独待五分钟，怎么样？
+Riddler_saves_Sharp_01	CHURCH_B1/Riddler_saves	昆西·夏普	Please, just leave me alone.	求求你，让我一个人待着吧。
+Riddler_saves_Sharp_02	CHURCH_B1/Riddler_saves	昆西·夏普	I told you everything.	我全都告诉你了。
+Riddler_saves_Vale_01	CHURCH_B1/Riddler_saves	维琪·维尔	Would you like to set the record straight? Tell Gotham exactly what's happening in Arkham City?	你愿不愿意把事情说清楚？告诉哥谭，阿卡姆之城里到底在发生什么？
+Riddler_saves_Vale_02	CHURCH_B1/Riddler_saves	维琪·维尔	How about that interview, Batman?	接受我的采访怎么样，蝙蝠侠？
+Riddler_saves_Burlow_ALL_RIddler_complete_01	CHURCH_B1/Riddler_saves_Burlow	艾迪·伯洛	I just heard from Cash, they're all fine. You did it.	凯什刚来了消息，他们全都没事。你做到了。
+Riddler_saves_Burlow_ALL_RIddler_complete_02	CHURCH_B1/Riddler_saves_Burlow	艾迪·伯洛	Sounds like Cash is having some fun with Riddler.	听起来，凯什正拿谜语人寻开心呢。
+Riddler_saves_Burlow_found1_01	CHURCH_B1/Riddler_saves_Burlow	艾迪·伯洛	You did it. Thanks, Batman.	你做到了。谢谢你，蝙蝠侠。
+Riddler_saves_Burlow_found1_02	CHURCH_B1/Riddler_saves_Burlow	艾迪·伯洛	I knew you could do it!	我就知道你能行！
+Riddler_saves_Burlow_found2_01	CHURCH_B1/Riddler_saves_Burlow	艾迪·伯洛	Adam's back and so's Bill.	亚当回来了，比尔也回来了。
+Riddler_saves_Burlow_found2_02	CHURCH_B1/Riddler_saves_Burlow	艾迪·伯洛	Officer North came back a little while ago. Did Riddler really stick him in some crazy moving cups? It sounds like he's lucky to be alive.	诺斯警官刚回来不久。谜语人真把他塞进了什么会转的疯狂杯子里？听起来他能活着真是命大。
+Riddler_saves_Burlow_found3_01	CHURCH_B1/Riddler_saves_Burlow	艾迪·伯洛	You found the Doc, too. Great work, Batman.	你把医生也找到了。真有你的，蝙蝠侠。
+Riddler_saves_Burlow_found3_02	CHURCH_B1/Riddler_saves_Burlow	艾迪·伯洛	It sounds like Riddler's gone crazy this time. Who knew he was building all these crazy machines?	听起来谜语人这回是真疯了。谁想得到，他造了这么多疯狂的机器？
+Riddler_saves_Burlow_found4_01	CHURCH_B1/Riddler_saves_Burlow	艾迪·伯洛	The doc just got here. He looked terrible when we opened the door.	医生刚到。我们开门的时候，他那样子可惨了。
+Riddler_saves_Burlow_found4_02	CHURCH_B1/Riddler_saves_Burlow	艾迪·伯洛	Riddler must be pissed though, right?	不过谜语人肯定气坏了，对吧？
+Riddler_saves_Burlow_found5_01	CHURCH_B1/Riddler_saves_Burlow	艾迪·伯洛	Anne got back and said there weren't any more Riddler rooms. Where are the other guys?	安妮回来了，说再没有别的谜语人房间了。其他人在哪儿？
+Riddler_saves_Burlow_found5_02	CHURCH_B1/Riddler_saves_Burlow	艾迪·伯洛	You're still going to go after Riddler, right?	你还是会去抓谜语人的，对吧？
+Riddler_saves_Burlow_Sharp_found_01	CHURCH_B1/Riddler_saves_Burlow	艾迪·伯洛	Sharp, huh? Never thought I'd see that a-hole again.	夏普啊？我没想到还会再见到那个混蛋。
+Riddler_saves_Burlow_Sharp_found_02	CHURCH_B1/Riddler_saves_Burlow	艾迪·伯洛	I was going to ask what Sharp did to deserve being thrown in here, but seeing as how I remember what he did back at the asylum, I think this may be just the place for him.	我本来想问问，夏普干了什么，才会被关进这里。不过，一想起他当年在疯人院干的那些事，我倒觉得这地方正适合他。
+Riddler_saves_Burlow_Sharp_vale_found_01	CHURCH_B1/Riddler_saves_Burlow	艾迪·伯洛	Seems like Vicki Vale is still trying to get herself an exclusive on this place.	看来维琪·维尔还想给这地方弄个独家报道。
+Riddler_saves_Burlow_Sharp_vale_found_02	CHURCH_B1/Riddler_saves_Burlow	艾迪·伯洛	Maybe Vicki Vale should ask Sharp about where all the lunatics from the asylum ended up.	也许维琪·维尔该问问夏普，疯人院那些疯子最后都去哪儿了。
+Tut_hostage_in_church1_01	CHAR_BATMAN/Tut_hostage_in_church1	蝙蝠侠	He's got a hostage. I need to get behind him without being seen.	他手里有人质。我得绕到他身后，不能让他看见。
+Pred_tutorial_01	CHURCH_B1/Pred_tutorial	蝙蝠侠	Attacking armed thugs head on is suicide. I need to disappear, pick them off silently, one by one.	正面攻击持枪混混，等于送死。我得隐藏起来，悄无声息地把他们一个个解决。
+Pred_tutorial_02	CHURCH_B1/Pred_tutorial	蝙蝠侠	They don't know where I am. Good, let's keep it that way.	他们不知道我在哪儿。很好，就这么保持下去。
+Pred_tutorial_03	CHURCH_B1/Pred_tutorial	蝙蝠侠	Time to survey the room. Plan out my tactics.	该观察一下房间了。先想好战术。
+Pred_tutorial_04	CHURCH_B1/Pred_tutorial	蝙蝠侠	Four thugs, all armed, two hostages. This is gonna be easy.	四个混混，全都有枪，两名人质。小菜一碟。
+Pred_tutorial_06	CHURCH_B1/Pred_tutorial	蝙蝠侠	If I get behind those two without being seen, I can take them both in one move.	只要绕到那两个人身后不被看见，我就能一招解决他们两个。
+Pred_tutorial_07	CHURCH_B1/Pred_tutorial	蝙蝠侠	He's got a hostage. I can glide to the scaffolding above him without being seen and take him down from there.	他手里有人质。我可以滑翔到他头顶的脚手架上，不被发现，从那儿把他放倒。
+Pred_tutorial_08	CHURCH_B1/Pred_tutorial	蝙蝠侠	That idiot thinks he's safe in the confessional. He's just made it easier for me to get in behind him.	那个蠢货以为躲在告解室里就安全了。这下我从背后接近他更容易了。
+CH2_BM_GOTO_TOWER_01s	CHURCH_B1/CH2_BM_GOTO_TOWER	蝙蝠侠	The gunshot came from the bell tower.	枪声是从钟楼传来的。
+CH2_BM_GOTO_TOWER_02	CHURCH_B1/CH2_BM_GOTO_TOWER	蝙蝠侠	I need to find a way up there.	我得想办法上去。

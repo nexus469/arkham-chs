@@ -1,0 +1,88 @@
+id	scene	speaker	en	zh
+online/FRONTEND/TRC/Checkpoint	FRONTEND/TRC		Checkpoint	检查点
+online/FRONTEND/TRC/Saving	FRONTEND/TRC		Saving content. Please don't turn off your console.	正在保存内容。请不要关闭主机。
+online/FRONTEND/TRC/SavingMsg	FRONTEND/TRC		Saving	正在保存
+online/PC/Device/InvalidSave	PC/Device		Save data is invalid or corrupted. This could be because the console was powered off while saving, or it may have been created by another user.\nYou can delete the corrupted data or continue without saving.	存档数据无效或已损坏。可能是保存时关闭了主机的电源，也可能由其他用户创建。\n你可以删除损坏的数据，或在不保存的情况下继续。
+online/PC/Device/SelectOnA	PC/Device		Continue	继续
+online/PC/Device/SelectOnB	PC/Device		Choose	选择
+online/PC/Error/1	PC/Error		A sign-in change occurred. You are now being returned to the title screen.	登录状态已更改。现在将返回标题画面。
+online/PC/Error/10	PC/Error		You have been disconnected due to a duplicate login. You are now being returned to the title screen.	由于重复登录，连接已断开。现在将返回标题画面。
+online/PC/Error/11	PC/Error		Invalid Steam user.	无效的Steam用户。
+online/PC/Error/2	PC/Error		A sign-in change occurred. You are now being returned to the title screen.	登录状态已更改。现在将返回标题画面。
+online/PC/Error/3	PC/Error		A sign-in change occurred. You are now being returned to the title screen.	登录状态已更改。现在将返回标题画面。
+online/PC/Error/5	PC/Error		Connection to Steam has been dropped.	与Steam的连接已断开。
+online/PC/Error/6	PC/Error		No network connection!	没有网络连接！
+online/PC/Error/7	PC/Error		Steam service is temporarily unavailable.	Steam服务暂时不可用。
+online/PC/Error/8	PC/Error		An update is required before connection to Steam is possible.	需要先更新，才能连接到Steam。
+online/PC/Error/9	PC/Error		Steam Servers are too busy to handle the request.	Steam服务器繁忙，无法处理请求。
+online/PC/Error/CorruptDLC	PC/Error		Damaged downloadable content detected. Please download it again, or delete it.	检测到已损坏的可下载内容。请重新下载或将其删除。
+online/PC/Error/LiveProblem	PC/Error		Steam Issue	Steam问题
+online/PC/Error/NoLoginNoSave	PC/Error		You have not signed into Steam. Are you sure you wish to continue? If you do, you will not be able to save the game, or access any Steam features.	你尚未登录Steam。确定要继续吗？如果继续，将无法保存游戏，也无法使用任何Steam功能。
+online/PC/Error/PurchaseTimeout	PC/Error		Purchase transaction has timed out.	购买交易已超时。
+online/PC/Error/SteamNotRunning	PC/Error		Steam must be running in order to launch the game.	必须先运行Steam，才能启动游戏。
+online/PC/General/SaveGameDetail	PC/General		Save %d\nCompleted: %d%% - %s\nChallenges: %s\nRiddler: %s\nUpgrades: %s\nBios: %s	存档 %d\n已完成：%d%% - %s\n挑战：%s\n谜语人：%s\n升级：%s\n档案：%s
+online/PS3/Device/InvalidSave	PS3/Device		Save data is invalid or corrupted. This could be because the PlayStation®3 computer entertainment system was powered off while saving, or the player settings may have been created by another user. Saving of progress and unlocking of trophies will be disabled while using this data.\nYou can delete the corrupted save data or continue without saving.	存档数据无效或已损坏。可能是保存时关闭了PlayStation®3主机的电源，也可能是玩家设置由其他用户创建。使用此数据时，将无法保存进度，也无法解锁奖杯。\n你可以删除损坏的存档数据，或在不保存的情况下继续。
+online/PS3/Device/No	PS3/Device		No	否
+online/PS3/Device/SelectOnA	PS3/Device		Continue	继续
+online/PS3/Device/SelectOnB	PS3/Device		Choose	选择
+online/PS3/Device/Yes	PS3/Device		Yes	是
+online/PS3/Error/1	PS3/Error		You have been signed out of PlayStation®Network, which has forced the disconnection of the game session.	你已从PlayStation®Network注销，游戏联机已强制断开。
+online/PS3/Error/10	PS3/Error		You have been disconnected due to a duplicate login. You are now being returned to the title screen.	由于重复登录，连接已断开。现在将返回标题画面。
+online/PS3/Error/11	PS3/Error		Invalid user.	用户无效。
+online/PS3/Error/2	PS3/Error		You have been disconnected from PlayStation®Network. You must be signed in to PlayStation®Network to access online features. You will now be returned to the title screen.	你已从PlayStation®Network断开连接。必须登录PlayStation®Network，才能使用在线功能。现在将返回标题画面。
+online/PS3/Error/3	PS3/Error		You have been signed out of PlayStation®Network, which has forced the disconnection of the game session.	你已从PlayStation®Network注销，游戏联机已强制断开。
+online/PS3/Error/5	PS3/Error		Connection to PlayStation®Network has been dropped.	与PlayStation®Network的连接已中断。
+online/PS3/Error/6	PS3/Error		Connection to PlayStation®Network has been lost.\n\nPlease sign in, or continue offline without Leaderboard access.	与PlayStation®Network的连接已断开。\n\n请登录，或离线继续（无法使用排行榜）。
+online/PS3/Error/7	PS3/Error		PlayStation®Network service is temporarily unavailable.	PlayStation®Network服务暂时不可用。
+online/PS3/Error/8	PS3/Error		An update is required before connection to PlayStation®Network is possible.	需要先更新，才能连接PlayStation®Network。
+online/PS3/Error/9	PS3/Error		PlayStation®Network Servers are too busy to handle the request.	PlayStation®Network服务器太忙，无法处理请求。
+online/PS3/Error/CorruptDLC	PS3/Error		Game data is corrupt. Please exit the game and delete this game data.	游戏数据已损坏。请退出游戏，并删除此游戏数据。
+online/PS3/Error/NotSaveOwner	PS3/Error		This saved game is owned by another user. If you proceed, the save data will be overwritten. Are you sure you wish to proceed?\n\nTo continue to be awarded trophies please quit and restart the game.	此存档属于其他用户。如果继续，存档数据将被覆盖。确定要继续吗？\n\n如果想继续获得奖杯，请退出并重新启动游戏。
+online/PS3/Error/PurchaseTimeout	PS3/Error		Purchase transaction has timed out.	购买交易已超时。
+online/PS3/Error/StatsWrite	PS3/Error		Unable to connect to the PlayStation®Network. Please check your network connection.\n\nDo you wish to continue to wait?	无法连接PlayStation®Network。请检查你的网络连接。\n\n要继续等待吗？
+online/PS3/Error/TrophyUserMismatch	PS3/Error		A discrepancy has been found between the creator of the save data and the trophy user. To continue to be awarded trophies please quit and restart the game and create a new game in a new save data slot.	存档数据的创建者与奖杯用户不一致。如果想继续获得奖杯，请退出并重新启动游戏，在新的存档数据栏位中创建新游戏。
+online/PS3/Error/UnableToSignIn	PS3/Error		Unable to connect to the PlayStation®Network. Please check your network connection.\n\nSelect Yes to retry signing in, or No to play offline.	无法连接PlayStation®Network。请检查你的网络连接。\n\n选择“是”重新尝试登录，或选择“否”离线游玩。
+online/PS3/Error/UnableToSignInGeneral	PS3/Error		Unable to connect to the PlayStation®Network. Please check your network connection.\n\nSelect Yes to retry signing in, or No to Continue.	无法连接PlayStation®Network。请检查你的网络连接。\n\n选择“是”重新尝试登录，或选择“否”继续。
+online/PS3/General/SaveGameDescription	PS3/General		Multiplayer Settings	多人游戏设置
+online/PS3/General/SaveGameTitle	PS3/General		Batman™: Arkham Origins Online	蝙蝠侠™：阿卡姆起源 在线版
+online/PS3/Installing/Installing	PS3/Installing		Installing game data...	正在安装游戏数据……
+online/PS3/Installing/InstallingInfo	PS3/Installing		The minimum installation required is 1177MB of free space. Please note that additional game data may be installed in the background to increase performance throughout the title. The maximum game data that can be installed is 3.8GB.	最少需要1177MB可用空间才能安装。请注意，为提升游戏整体性能，可能会在后台安装更多游戏数据。最多可安装3.8GB游戏数据。
+online/SDGFxUI/StateTransitionError/Message	SDGFxUI/StateTransitionError		Please wait...	请稍候……
+online/SDGFxUI/StateTransitionError/Title	SDGFxUI/StateTransitionError		WAITING FOR HOST	正在等待主机
+online/Xbox/Device/InvalidSave	Xbox/Device		Save data has been corrupted and can be deleted within the Storage section of the Dashboard. You will now continue without saving.	存档数据已损坏，可在主界面的“存储”部分将其删除。现在将在不保存的情况下继续。
+online/Xbox/Device/NoDevice	Xbox/Device		Are you sure you want to continue without selecting a storage device? Autosaving will be disabled. You must select a storage device to re-enable autosaving. Multiplayer progression will still be stored online.	确定不选择存储设备就继续吗？自动保存将停用。必须选择存储设备，才能重新启用自动保存。多人游戏进度仍会在线保存。
+online/Xbox/Device/NoOnB	Xbox/Device		No	否
+online/Xbox/Device/OverwriteMessage	Xbox/Device		Are you sure you wish to overwrite the save present on this device?	确定要覆盖此设备上现有的存档吗？
+online/Xbox/Device/RemovedMessage	Xbox/Device		The selected storage device has been removed. Autosaving is now disabled. You must select a storage device to re-enable autosaving. Multiplayer progression will still be stored online.	所选的存储设备已被移除。自动保存现已停用。必须选择存储设备，才能重新启用自动保存。多人游戏进度仍会在线保存。
+online/Xbox/Device/RemovedTitle	Xbox/Device		Storage Device Removed	存储设备已移除
+online/Xbox/Device/SelectMessage	Xbox/Device		Are you sure you wish to Continue without selecting a Storage Device? Gameplay will not be saved until one is selected.	确定不选择存储设备就继续吗？选择存储设备之前，不会保存游戏进度。
+online/Xbox/Device/SelectOnA	Xbox/Device		Continue	继续
+online/Xbox/Device/SelectOnB	Xbox/Device		Choose	选择
+online/Xbox/Device/SelectTitle	Xbox/Device		Storage Device	存储设备
+online/Xbox/Device/YesOnA	Xbox/Device		Yes	是
+online/Xbox/Error/1	Xbox/Error		Your Xbox LIVE sign-in status has changed. You will now be returned to the title screen.	你的Xbox LIVE登录状态已更改。现在将返回标题画面。
+online/Xbox/Error/10	Xbox/Error		You have been disconnected due to a duplicate login. You are now being returned to the title screen.	由于重复登录，连接已断开。现在将返回标题画面。
+online/Xbox/Error/11	Xbox/Error		Invalid Xbox LIVE user.	Xbox LIVE用户无效。
+online/Xbox/Error/14	Xbox/Error		The storage device containing required downloadable content was removed. You are now being returned to the title screen.	包含所需可下载内容的存储设备已被移除。现在将返回标题画面。
+online/Xbox/Error/15	Xbox/Error		New downloadable content is ready for use. You are now being returned to the title screen.	新的可下载内容已可使用。现在将返回标题画面。
+online/Xbox/Error/2	Xbox/Error		Your Xbox LIVE sign-in status has changed. You will now be returned to the title screen.	你的Xbox LIVE登录状态已更改。现在将返回标题画面。
+online/Xbox/Error/3	Xbox/Error		Your connection to Xbox LIVE has been lost, please check your connection and try again. You will now be returned to the title screen.	你与Xbox LIVE的连接已断开，请检查连接后重试。现在将返回标题画面。
+online/Xbox/Error/5	Xbox/Error		Your connection to Xbox LIVE has been lost, please check your connection and try again. You will now be returned to the title screen.	你与Xbox LIVE的连接已断开，请检查连接后重试。现在将返回标题画面。
+online/Xbox/Error/6	Xbox/Error		No network connection!	没有网络连接！
+online/Xbox/Error/7	Xbox/Error		Xbox LIVE service is temporarily unavailable.	Xbox LIVE服务暂时不可用。
+online/Xbox/Error/8	Xbox/Error		An update is required before connection to Xbox LIVE is possible.	需要更新后才能连接Xbox LIVE。
+online/Xbox/Error/9	Xbox/Error		Xbox LIVE Servers are too busy to handle the request.	Xbox LIVE服务器太忙，无法处理请求。
+online/Xbox/Error/BadDLC_Button	Xbox/Error		Return to Xbox Dashboard	返回Xbox主界面
+online/Xbox/Error/BadDLC_ButtonRestart	Xbox/Error		Restart Batman: Arkham City	重新启动《蝙蝠侠：阿卡姆之城》
+online/Xbox/Error/BadDLC_Desc	Xbox/Error		\nDamaged downloadable content detected.\n\nIf it is corrupt please download it again, or delete it using the Xbox Dashboard.\n\nBatman: Arkham City will now return to the Xbox Dashboard.	\n检测到已损坏的可下载内容。\n\n如果内容已损坏，请重新下载，或在Xbox主界面将其删除。\n\n《蝙蝠侠：阿卡姆之城》现在将返回Xbox主界面。
+online/Xbox/Error/BadDLC_DescRestart	Xbox/Error		\nMissing downloadable content detected.\n\nIf the content was on a Xbox 360 Memory Unit, please do not remove it during game play.\n\nBatman: Arkham City will now return to the title screen.	\n检测到可下载内容缺失。\n\n如果内容存放在Xbox 360存储卡上，请不要在游戏过程中将其移除。\n\n《蝙蝠侠：阿卡姆之城》现在将返回标题画面。
+online/Xbox/Error/BadDLC_Title	Xbox/Error		DOWNLOADABLE CONTENT ISSUE	可下载内容问题
+online/Xbox/Error/CorruptDLC	Xbox/Error		Damaged or unavailable downloadable content detected.\n\nPlease download it again, or delete it from the Xbox Dashboard.	检测到已损坏或不可用的可下载内容。\n\n请重新下载，或在Xbox主界面将其删除。
+online/Xbox/Error/LiveProblem	Xbox/Error		Xbox LIVE Issue	Xbox LIVE问题
+online/Xbox/Error/NoLoginNoSave	Xbox/Error		You have not signed into a Gamer Profile. Are you sure you wish to continue? If you do, you will not be able to save the game, or access any Xbox LIVE Marketplace content.	你尚未登录玩家档案。确定要继续吗？如果继续，将无法保存游戏，也无法访问任何Xbox LIVE市场内容。
+online/Xbox/Error/PurchaseTimeout	Xbox/Error		Purchase transaction has timed out.	购买交易已超时。
+online/Xbox/Error/SelectorDisabled	Xbox/Error		The Storage Device Selector is unavailable because you have chosen to play without being able to save your progress.	你选择了不保存进度进行游戏，因此无法使用存储设备选择器。
+online/Xbox/Error/StorageDeviceRemoved	Xbox/Error		The selected storage device has been removed. Please select a different one to continue.	所选的存储设备已被移除。请选择其他存储设备后继续。
+online/Xbox/General/SaveGameDetail	Xbox/General		Completed: %d%% (%s)	已完成：%d%%（%s）
+online/Xbox/IncorrectDiscText/	Xbox/IncorrectDiscText		Please insert the specified disc.	请插入指定的光盘。
+online/Xbox/IncorrectDiscTitle/	Xbox/IncorrectDiscTitle		Incorrect Disc	光盘不正确

@@ -1,0 +1,197 @@
+id	scene	speaker	en	zh
+CH5_BM_OR_LAZARUS_02	UNDER_A1/CH5_BM_OR_LAZARUS	神谕	Bruce? Where the hell have you been? I thought you were dead.	布鲁斯？你到底上哪儿去了？我还以为你死了。
+CH5_BM_OR_LAZARUS_03	UNDER_A1/CH5_BM_OR_LAZARUS	蝙蝠侠	Sorry to disappoint you.	不好意思，让你失望了。
+CH5_BM_OR_LAZARUS_04	UNDER_A1/CH5_BM_OR_LAZARUS	神谕	Did you find Rā's? Hold on, your suit's reading are back to normal. Are you cured? What's going on?	你找到拉斯没有？等等，你战衣的读数恢复正常了。你好了吗？怎么回事？
+CH5_BM_OR_LAZARUS_05	UNDER_A1/CH5_BM_OR_LAZARUS	蝙蝠侠	"Rā's and his forces are based underneath Arkham City, extracting some kind of naturally occurring chemical he's called ""Lazarus"". He's been using it for centuries, slowly perfecting the process until he was even able to bring himself back from the dead."	拉斯和他的人马，在阿卡姆之城地下建了基地，提取某种天然形成的化学物质，他称之为“拉撒路”。他用了几百年，不断改进工艺，到后来甚至能让自己死而复生。
+CH5_BM_OR_LAZARUS_06	UNDER_A1/CH5_BM_OR_LAZARUS	神谕	And you took some?	你也用了？
+CH5_BM_OR_LAZARUS_07	UNDER_A1/CH5_BM_OR_LAZARUS	蝙蝠侠	He forced me to. Small doses appear to heal most ailments, but even the small amount I ingested had a few nasty side effects. Prolonged exposure has driven Rā's over the edge.	他逼我用的。小剂量似乎能治好大多数病痛，可我只喝了那么一点，就有些糟糕的副作用。长期使用，已经把拉斯逼疯了。
+CH5_BM_OR_LAZARUS_08	UNDER_A1/CH5_BM_OR_LAZARUS	神谕	So, do you think you're cured?	那你觉得你好了吗？
+CH5_BM_OR_LAZARUS_09	UNDER_A1/CH5_BM_OR_LAZARUS	蝙蝠侠	No. The effects are temporary. Rā's tried to convince me to use his pit, but the risks are too great. When I'm done here, I'll need to investigate this Lazarus technology further. I told Rā's to shut his pit down.	没有。效果只是暂时的。拉斯想说服我用他的池子，但风险太大了。等这里的事完了，我得进一步调查这种拉撒路科技。我叫拉斯关掉他的池子。
+CH5_BM_OR_LAZARUS_10	UNDER_A1/CH5_BM_OR_LAZARUS	神谕	And you think he will?	你觉得他会照做？
+CH5_BM_OR_LAZARUS_11	UNDER_A1/CH5_BM_OR_LAZARUS	蝙蝠侠	Unlikely; Rā's is addicted to the pit. I've given him one chance to break that addiction or I'll be back to do it myself.	不太可能；拉斯对那池子上了瘾。我给了他一次机会戒掉，否则我会回来亲自动手。
+CH5_BM_NW_01	UNDER_A1/CH5_BM_NW	蝙蝠侠	Did Robin get you that blood sample?	罗宾把血样给你了吗？
+CH5_BM_NW_02	UNDER_A1/CH5_BM_NW	神谕	Yeah, he's down at Gotham General. It's going crazy there. I'll patch through.	给了，他在哥谭综合医院。那儿都乱套了。我给你接过去。
+CH5_BM_NW_03	UNDER_A1/CH5_BM_NW	罗宾	Hey, Barb, am I glad to hear from you.	嘿，芭芭，我听到你的声音可太高兴了。
+CH5_BM_NW_04	UNDER_A1/CH5_BM_NW	蝙蝠侠	It's me. What's happening there?	是我。那边情况怎么样？
+CH5_BM_NW_05	UNDER_A1/CH5_BM_NW	罗宾	Bruce, it's not good. Gotham General has at least thirty confirmed cases, there are nearly fifty at Mercy and it's looking like the pattern repeats all over the city.	布鲁斯，不妙。哥谭综合医院至少有三十个确诊病例，慈悲医院有将近五十个，看样子全城到处都是这样。
+CH5_BM_NW_06	UNDER_A1/CH5_BM_NW	神谕	I've run a simulation. Joker's blood could be in as many as 2000 people by the morning. The first fatalities are expected soon after that.	我做了模拟。到早上，小丑的血可能会进入多达2000人的体内。预计之后不久就会出现第一批死者。
+CH5_BM_NW_07	UNDER_A1/CH5_BM_NW	蝙蝠侠	I'm on my way back to Freeze right now. Hopefully the blood sample I extracted from Rā's will complete the formula.	我正在回去找急冻人的路上。希望我从拉斯身上采到的血样，能让配方完成。
+CH5_BM_NW_12	UNDER_A1/CH5_BM_NW	神谕	I hope you're right.	但愿你是对的。
+Ch5_Strange_to_ARK__1	CHAR_STRANGE/Ch5_Strange_to_ARK	雨果·斯特兰奇	Citizens of Arkham. As I speak, there is a new inmate entering my facility. The more nostalgic among you will recognize him as Quincy Sharp, Mayor of Gotham and failed Warden of Old Arkham Asylum.	阿卡姆的市民们。就在我说话的时候，一名新囚犯正在进入我的设施。你们当中念旧的人，会认出他就是昆西·夏普，哥谭市长，也是老阿卡姆疯人院那位失败的院长。
+Ch5_Strange_to_ARK__2	CHAR_STRANGE/Ch5_Strange_to_ARK	雨果·斯特兰奇	Please provide him with the welcome he deserves.	请给他应有的欢迎。
+CH5_MAYOR_01_01	INTERROGATION/CH5_MAYOR_01	昆西·夏普	No! Please. No.	不！求求你。不要。
+CH5_MAYOR_01_02	INTERROGATION/CH5_MAYOR_01	蝙蝠侠	I want to know all about Strange and how you're tied into all this.	斯特兰奇的事，还有你在这里头扮演什么角色，我全都要知道。
+CH5_MAYOR_01_03	INTERROGATION/CH5_MAYOR_01	昆西·夏普	I'll tell you everything. Strange came to me back at the Asylum. He told me he had friends; powerful friends. The sort of people who could make things happen. All I had to do was turn a blind eye to his experiments, and work on my campaign. He said his friends would ensure that I won.	我全都告诉你。当初在疯人院，斯特兰奇找上了我。他说他有朋友；很有势力的朋友。那种能呼风唤雨的人。我只要对他的实验睁一只眼闭一只眼，专心竞选就行。他说，他的朋友会保证我当选。
+CH5_MAYOR_01_04	INTERROGATION/CH5_MAYOR_01	蝙蝠侠	Who are they?	他们是谁？
+CH5_MAYOR_01_04b	INTERROGATION/CH5_MAYOR_01	昆西·夏普	No!	不要！
+CH5_MAYOR_01_05	INTERROGATION/CH5_MAYOR_01	昆西·夏普	I have no idea. I never met them. They funded everything. Money was no problem. All I had to do was set up Arkham City and put Strange in charge; it made perfect sense. The scum of Gotham needed to be punished. It would be my legacy.	我不知道。我从来没见过他们。所有的钱都是他们出的。钱根本不是问题。我只要建起阿卡姆之城，让斯特兰奇负责就行；这完全说得通啊。哥谭的渣滓必须受到惩罚。这会是我留给后世的功绩。
+CH5_MAYOR_01_06	INTERROGATION/CH5_MAYOR_01	蝙蝠侠	Strange has been removing anyone with evidence against him and sending them into Arkham City. Enjoy your legacy.	谁手里有斯特兰奇的罪证，他就把谁弄走，送进阿卡姆之城。好好享受你的功绩吧。
+CH5_working_with_freeze_01	CHAR_JOKER/CH5_working_with_freeze	小丑	What are you doing, Bats? I thought we were friends, working together and all that.	你在干什么呢，蝙蝠仔？我还以为咱们是朋友，在齐心协力呢。
+CH5_working_with_freeze_02	CHAR_JOKER/CH5_working_with_freeze	小丑	From where I'm lying, desperately clutching at what's left of my life, it seems like you've betrayed me and started working with the walking ice-box.	我躺在这儿，拼命抓着我这条小命，可在我看来，你好像背叛了我，跟那个会走路的冰箱搭上伙了。
+CH5_working_with_freeze_03	CHAR_JOKER/CH5_working_with_freeze	小丑	Well two can play at that game. Try and get back to that double-crossing snowman in the G.C.P.D. without my guys blowing your pointy head off. I double dare you.	好啊，这一手你会，我也会。你倒是回GCPD去见那个两面三刀的雪人啊，看我的人会不会把你那颗尖脑袋轰掉。我谅你不敢，谅你绝对不敢。
+5_11/0	视频 5_11	急冻人	Impressive, Batman. I doubted you would actually return.	了不起，蝙蝠侠。我本来不信你真会回来。
+5_11/1	视频 5_11	蝙蝠侠	I'm a man of my word, Victor. You should know that by now.	我说话算话，维克托。你早该知道了。
+5_11/2	视频 5_11	急冻人	The formula is complete. The bonding process appears to have been successful.	配方完成了。结合过程看来很成功。
+5_11/3	视频 5_11	急冻人	How are you feeling?	你感觉怎么样？
+5_11/4	视频 5_11	急冻人	You look unwell.	你脸色不好。
+5_11/5	视频 5_11	蝙蝠侠	Give it to me.	给我。
+5_11/6	视频 5_11	急冻人	I'm afraid I cannot do that, Batman.	恐怕不行，蝙蝠侠。
+5_11/7	视频 5_11	急冻人	You have given me your last order.	你别想再对我发号施令了。
+5_11/8	视频 5_11	蝙蝠侠	This is not a time for negotiation.	现在不是讨价还价的时候。
+5_11/9	视频 5_11	急冻人	I think it is. The clown has my wife.	我看正是时候。我妻子在那个小丑手里。
+5_11/10	视频 5_11	急冻人	Bring her back to me.	把她带回来给我。
+5_11/11	视频 5_11	蝙蝠侠	You don't want to do this, Freeze.	你不会想这么做的，急冻人。
+5_11/12	视频 5_11	急冻人	Oh, I believe I do. You will bring me Nora, or you will die!	哦，我想得很。你要么把诺拉给我带来，要么就死！
+FightIntro_01	CHAR_FREEZE/FightIntro	急冻人	You are in my world now, Batman.	你现在进了我的世界，蝙蝠侠。
+FightIntro_02	CHAR_FREEZE/FightIntro	急冻人	If you will not help me, you will die here.	你要是不肯帮我，就死在这里吧。
+5_12/0	视频 5_12	急冻人	Please, find Nora. She is all I have left.	求求你，找到诺拉。我只剩下她了。
+5_12/1	视频 5_12	蝙蝠侠	It's over.	都结束了。
+5_12/2	视频 5_12	急冻人	That was all I could manufacture.	我能做出来的，只有那一份。
+5_12/3	视频 5_12	蝙蝠侠	Harley Quinn took it.	被哈莉·奎茵拿走了。
+5_12/4	视频 5_12	急冻人	Then what are you waiting for? Go and get it back. The clown must pay for what he has done to us.	那你还等什么？去拿回来。那个小丑这样对我们，必须付出代价。
+5_12/5	视频 5_12	蝙蝠侠	It's not that simple. Joker's got the Steel Mill locked down. Getting in will not be easy.	没那么简单。小丑把钢铁厂封死了。想进去可不容易。
+5_12/6	视频 5_12	急冻人	Perhaps I can help.	也许我能帮忙。
+5_12/7	视频 5_12	急冻人	I've been working on a new projectile system.	我一直在研制一种新的投射装置。
+5_12/8	视频 5_12	急冻人	Maybe these will provide the edge you need.	也许它们能帮你占得先机。
+5_12/9	视频 5_12	蝙蝠侠	I promise you, Victor, I will find Nora.	我答应你，维克托，我会找到诺拉。
+CH5_to_8_2FTHUG_TO_PENG_01	MUSEUM_C1/CH5_to_8_2FTHUG_TO_PENG	囚犯6	Well look who it is, little Mr. Cobblepot all locked up in his own museum.	哟，瞧瞧这是谁啊，小科波特先生，被关在自己的博物馆里了。
+CH5_to_8_2FTHUG_TO_PENG_02	MUSEUM_C1/CH5_to_8_2FTHUG_TO_PENG	囚犯8	Did the big bad bat do this? Or was it the Cat?	是那只大坏蝙蝠干的？还是那只猫？
+CH5_to_8_2FTHUG_TO_PENG_03	MUSEUM_C1/CH5_to_8_2FTHUG_TO_PENG	企鹅人	Laugh, boy. I'll get outta here, and then you are gonna regret this.	笑吧，小子。等我出去，你会后悔的。
+CH5_to_8_2FTHUG_TO_PENG_04	MUSEUM_C1/CH5_to_8_2FTHUG_TO_PENG	囚犯6	Really? I'll let the boss know when he gets here.	是吗？等老大来了，我转告他。
+CH5_to_8_2FTHUG_TO_PENG_05	MUSEUM_C1/CH5_to_8_2FTHUG_TO_PENG	企鹅人	What!?	什么？！
+CH5_to_8_2FTHUG_TO_PENG_06	MUSEUM_C1/CH5_to_8_2FTHUG_TO_PENG	囚犯6	Oh, sorry, didn't I mention? Oh, sorry about that. Two-Face is on his way back. He's got his eyes on this place to set up camp.	哦，不好意思，我没说吗？哎呀，真对不起。双面人正往回赶呢。他看中了这地方，要来安营扎寨。
+CH5_to_8_2FTHUG_TO_PENG_07	MUSEUM_C1/CH5_to_8_2FTHUG_TO_PENG	企鹅人	He wouldn't dare.	他不敢。
+CH5_to_8_2FTHUG_TO_PENG_08	MUSEUM_C1/CH5_to_8_2FTHUG_TO_PENG	囚犯6	Really? What's stopping him? You?	是吗？谁拦得住他？你吗？
+CH5_to_8_2FTHUG_TO_PENG_09	MUSEUM_C1/CH5_to_8_2FTHUG_TO_PENG	企鹅人	You tell Harvey that if he even steps one foot in this place, I'll kill him. I'll tear him in half, though, he'll probably like that, won't he?	你去告诉哈维，他敢踏进这地方一步，我就宰了他。我会把他撕成两半，不过他大概还挺喜欢，对吧？
+CH5_to_8_2FTHUG_TO_PENG_10	MUSEUM_C1/CH5_to_8_2FTHUG_TO_PENG	囚犯6	Tell him yourself. He'll be here soon.	你自己跟他说吧。他马上就到。
+CH5_to_8_thugs_01	MUSEUM_A1/CH5_to_8_thugs	囚犯6	Look at all this stuff! How'd he get it all in here?	看看这么多东西！他怎么全弄进来的？
+CH5_to_8_thugs_02	MUSEUM_A1/CH5_to_8_thugs	囚犯7	Cobblepot owned this museum way before Arkham CIty was built. I guess he had 'em then.	早在阿卡姆之城建起来以前，科波特就是这博物馆的主人了。大概那时候就有了。
+CH5_to_8_thugs_03	MUSEUM_A1/CH5_to_8_thugs	囚犯8	And what? They just built a wall round his arms factory?	然后呢？他们就直接在他的军火厂外面砌了一圈墙？
+CH5_to_8_thugs_04	MUSEUM_A1/CH5_to_8_thugs	囚犯7	I guess.	大概吧。
+CH5_to_8_thugs_05	MUSEUM_A1/CH5_to_8_thugs	囚犯8	And they wonder why we all end up killing each other. I mean, have you seen the crap he's got in here?	他们还纳闷，咱们怎么会互相残杀。你看看他这儿都有些什么玩意儿啊？
+CH5_to_8_thugs_06	MUSEUM_A1/CH5_to_8_thugs	囚犯6	Tell me about it. I've seen shotguns, mines, hell, he even had rocket launchers.	可不是嘛。我看见有霰弹枪、地雷，妈的，他连火箭筒都有。
+CH5_to_8_thugs_07	MUSEUM_A1/CH5_to_8_thugs	囚犯7	He used to have Freeze's suit too. It was in a cabinet over there. Freeze must have got it back.	他以前还有急冻人的战甲呢。就在那边的柜子里。肯定是让急冻人拿回去了。
+CH5_to_8_thugs_08	MUSEUM_A1/CH5_to_8_thugs	囚犯6	I'm surprised Penguin's not stuck in a block of ice now. You know what Freeze is like.	企鹅人居然没被冻成冰块，真稀奇。急冻人什么样，你又不是不知道。
+CH5_to_8_2FThug_01	MUSEUM_B1/CH5_to_8_2FThug	囚犯1	And Penguin really did that?	企鹅人真干了那种事？
+CH5_to_8_2FThug_02	MUSEUM_B1/CH5_to_8_2FThug	囚犯2	Yeah, he sat up there while people ripped each other apart so they could join his gang.	真干了，他就坐在上面，看着别人自相残杀，就为了能进他的帮。
+CH5_to_8_2FThug_03	MUSEUM_B1/CH5_to_8_2FThug	囚犯6	It's true. It was a fight to the death. He dropped the bodies in the fish tank. Fed 'em to his shark.	是真的。那是死斗。死了的他就扔进鱼缸。喂他的鲨鱼。
+CH5_to_8_2FThug_04	MUSEUM_B1/CH5_to_8_2FThug	囚犯1	His shark?	他的鲨鱼？
+CH5_to_8_2FThug_05	MUSEUM_B1/CH5_to_8_2FThug	囚犯6	Yeah, there's a big pool through there. He's got a shark in it.	对，从那儿过去有个大水池。他在里面养着一条鲨鱼。
+CH5_to_8_2FThug_06	MUSEUM_B1/CH5_to_8_2FThug	囚犯1	Man, I thought people made up all that crap about Cobblepot. Guess it was all true.	天哪，我还以为科波特那些事都是别人瞎编的。原来全是真的。
+CH5_to_8_2FThug_talk_shark_01	MUSEUM_B2/CH5_to_8_2FThug_talk_shark	囚犯3	How deep do you think it is?	你说这水有多深？
+CH5_to_8_2FThug_talk_shark_02	MUSEUM_B2/CH5_to_8_2FThug_talk_shark	囚犯6	Deep enough to hold one big-ass shark.	深得能装下一条他妈的大鲨鱼。
+CH5_to_8_2FThug_talk_shark_03	MUSEUM_B2/CH5_to_8_2FThug_talk_shark	囚犯7	Still can't believe Penguin's got a shark in here.	我还是不敢相信，企鹅人在这儿养了条鲨鱼。
+CH5_to_8_2FThug_talk_shark_04	MUSEUM_B2/CH5_to_8_2FThug_talk_shark	囚犯6	That's nothing. He also had some kind of monster under the Iceberg Lounge.	这算什么。他在冰山俱乐部下面还养了个怪物呢。
+CH5_to_8_2FThug_talk_shark_05	MUSEUM_B2/CH5_to_8_2FThug_talk_shark	囚犯3	Monster?	怪物？
+CH5_to_8_2FThug_talk_shark_06	MUSEUM_B2/CH5_to_8_2FThug_talk_shark	囚犯6	Yeah. Some giant dead-lookin' thing.	对。一个像死人一样的大块头。
+CH5_to_8_2FThug_talk_shark_07	MUSEUM_B2/CH5_to_8_2FThug_talk_shark	囚犯3	That is bull.	扯淡。
+CH5_to_8_2FThug_talk_shark_08	MUSEUM_B2/CH5_to_8_2FThug_talk_shark	囚犯7	It's all true. Jimmy saw it.	全是真的。吉米亲眼看见的。
+CH5_to_8_2FThug_talk_shark_09	MUSEUM_B2/CH5_to_8_2FThug_talk_shark	囚犯3	Now I know you're making this crap up. Jimmy's a liar.	这下我知道你在瞎编了。吉米就是个骗子。
+CH5_to_8_2FThug_talk_shark_10	MUSEUM_B2/CH5_to_8_2FThug_talk_shark	囚犯6	Well, I believe him. He used to roll with Cobblepot before switching sides and joining up with Two-Face. He said he saw it.	反正我信他。他以前跟科波特混，后来才换边投了双面人。他说他看见了。
+CH5_to_8_2FThug_talk_shark_11	MUSEUM_B2/CH5_to_8_2FThug_talk_shark	囚犯3	And where's Jimmy now?	那吉米现在人呢？
+CH5_to_8_2FThug_talk_shark_12	MUSEUM_B2/CH5_to_8_2FThug_talk_shark	囚犯7	The shark ate 'im.	被鲨鱼吃了。
+CH5_to_8_2FThug_talk_shark_13	MUSEUM_B2/CH5_to_8_2FThug_talk_shark	囚犯3	How convenient. Next time you feel like wasting my time, telling me about some fantasy crap, make sure the only guy who can back you isn't dead, OK?	可真巧。下次你再想浪费我的时间，跟我讲这种没影的破事，先保证唯一能给你作证的人没死，行吗？
+CH5_plus_post_door_chat_01	MUSEUM_S1/CH5_plus_post_door_chat	琼斯警官	You came back. Cool. I guess you heard the radio.	你回来了。太好了。看来你听到无线电了。
+CH5_plus_post_door_chat_02	MUSEUM_S1/CH5_plus_post_door_chat	蝙蝠侠	I did. What did you find?	我听到了。你们找到了什么？
+CH5_plus_post_door_chat_03	MUSEUM_S1/CH5_plus_post_door_chat	琼斯警官	This. Tom over there thinks it has something to do with mines. He used to work bomb disposal. Figured you could use it.	这个。那边的汤姆觉得跟地雷有关。他以前干过拆弹。我们想着你也许用得上。
+CH5_plus_post_door_chat_04	MUSEUM_S1/CH5_plus_post_door_chat	蝙蝠侠	I'll take a look.	我看看。
+BMsmashSculpt_01	CHAR_FREEZE/BMsmashSculpt	急冻人	No! You will suffer for that!	不！你会为此受尽折磨！
+BMsmashSculpt_02	CHAR_FREEZE/BMsmashSculpt	急冻人	Nora! No.	诺拉！不。
+BMsmashSculpt_03	CHAR_FREEZE/BMsmashSculpt	急冻人	That was not wise, Batman.	这可不明智，蝙蝠侠。
+BMsmashSculpt_04	CHAR_FREEZE/BMsmashSculpt	急冻人	You are just making this worse. I will not allow you to defile my wife's memory.	你这样只会更惨。我绝不允许你玷污我对妻子的怀念。
+Destroy_Generic_01	CHAR_FREEZE/Destroy_Generic	急冻人	These will not help you again.	这些东西再也帮不了你。
+Destroy_Generic_01-2	CHAR_FREEZE/Destroy_Generic	急冻人	I will not allow you to use these against me.	我不会让你用这些来对付我。
+Destroy_Generic_01-3	CHAR_FREEZE/Destroy_Generic	急冻人	I can destroy these with ease.	我毁掉这些，不费吹灰之力。
+Destroy_Generic_01-4	CHAR_FREEZE/Destroy_Generic	急冻人	Pathetic. I can destroy anything you would use against me.	可悲。你想用来对付我的东西，我都能毁掉。
+Destroy_Generic_01-5	CHAR_FREEZE/Destroy_Generic	急冻人	These things are nothing.	这些东西算不了什么。
+DisableDetectiveMode_01	CHAR_FREEZE/DisableDetectiveMode	急冻人	Your toys will not help you.	你的玩具帮不了你。
+DisableDetectiveMode_01-2	CHAR_FREEZE/DisableDetectiveMode	急冻人	Your detective mode is useless against me.	你的侦探模式对我没用。
+DisableDetectiveMode_01-3	CHAR_FREEZE/DisableDetectiveMode	急冻人	Technology will not help you. I can disable it within seconds.	科技帮不了你。我几秒钟就能让它失效。
+DisableGlideKick_01	CHAR_FREEZE/DisableGlideKick	急冻人	Your aerial advantage has ended, Batman.	你的空中优势到此为止，蝙蝠侠。
+DisableGlideKick_01-2	CHAR_FREEZE/DisableGlideKick	急冻人	The sky is no longer yours.	天空不再属于你了。
+FailedSilentTakedown_01	CHAR_FREEZE/FailedSilentTakedown	急冻人	There is no way you can get close to me now.	现在你休想靠近我。
+FailedSilentTakedown_01-2	CHAR_FREEZE/FailedSilentTakedown	急冻人	You cannot sneak up on me, Batman.	你没法偷袭我，蝙蝠侠。
+FailedWeaponJamming_01	CHAR_FREEZE/FailedWeaponJamming	急冻人	I told you I would not allow you to use my weapons against me.	我说过，我不会让你用我的武器来对付我。
+FailedWeaponJamming_01-2	CHAR_FREEZE/FailedWeaponJamming	急冻人	Try all you like, Batman. The weapon override will work no more.	随便你怎么试，蝙蝠侠。武器覆写不会再起作用了。
+FailedWeaponJamming_01-3	CHAR_FREEZE/FailedWeaponJamming	急冻人	You must think I am stupid, Batman. That will not work against me again.	你一定觉得我很蠢，蝙蝠侠。同一招对我不会再有用。
+FailedWeaponJamming_01-4	CHAR_FREEZE/FailedWeaponJamming	急冻人	I allowed you to use the override system to stop Penguin. You are a fool to think I would not stop you using it against me.	我准许你用覆写系统阻止企鹅人。你竟以为我会任由你用它来对付我，真是愚蠢。
+FindFootprintTrail_01	CHAR_FREEZE/FindFootprintTrail	急冻人	I can see where you have been, Batman.	我看得出你去过哪儿，蝙蝠侠。
+FindFootprintTrail_01-2	CHAR_FREEZE/FindFootprintTrail	急冻人	The heat of your footprints betrays you.	你脚印的热量出卖了你。
+FindFootprintTrail_01-3	CHAR_FREEZE/FindFootprintTrail	急冻人	Your movements are all too easy to track.	你的行踪太容易追踪了。
+FindFootprintTrail_01-4	CHAR_FREEZE/FindFootprintTrail	急冻人	I can see your footprints. You cannot hide.	我看得见你的脚印。你躲不掉的。
+FireFreezeBeam_01	CHAR_FREEZE/FireFreezeBeam	急冻人	I will turn your blood to ice!	我要让你的血结成冰！
+FireFreezeBeam_01-2	CHAR_FREEZE/FireFreezeBeam	急冻人	Freeze!	冻住吧！
+FireFreezeBeam_01-3	CHAR_FREEZE/FireFreezeBeam	急冻人	Feel the cold!	感受寒冷吧！
+FireGrenadeBlind_01	CHAR_FREEZE/FireGrenadeBlind	急冻人	I will flush you out!	我会把你逼出来的！
+FireGrenadeBlind_01-2	CHAR_FREEZE/FireGrenadeBlind	急冻人	You cannot hide from me!	你躲不过我！
+FireGrenadeBlind_01-3	CHAR_FREEZE/FireGrenadeBlind	急冻人	You are not safe. I will find you.	你并不安全。我会找到你的。
+FireGrenadeBlind_01-4	CHAR_FREEZE/FireGrenadeBlind	急冻人	There is nowhere to hide, Batman!	你无处可躲，蝙蝠侠！
+FireGrenadeDirect_01	CHAR_FREEZE/FireGrenadeDirect	急冻人	Do not think you can defeat me from a distance, Batman.	别以为隔着老远就能打败我，蝙蝠侠。
+FireGrenadeDirect_01-2	CHAR_FREEZE/FireGrenadeDirect	急冻人	Come closer! Fight me like a man.	靠近点！像个男人一样跟我打。
+FireSeekers_01	CHAR_FREEZE/FireSeekers	急冻人	Your body heat will betray you.	你的体温会出卖你。
+FireSeekers_01-2	CHAR_FREEZE/FireSeekers	急冻人	You cannot hide in the cold, Batman. This world is mine.	寒冷里藏不住你，蝙蝠侠。这个世界是我的。
+FreezeSmashedSculpture_00	CHAR_FREEZE/FreezeSmashedSculpture	急冻人	No! Nora! I will end you for making me do that.	不！诺拉！你逼我做出这种事，我要了结你。
+HearBM_01	CHAR_FREEZE/HearBM	急冻人	I hear you, Batman!	我听见你了，蝙蝠侠！
+HearBM_01-2	CHAR_FREEZE/HearBM	急冻人	I believed you to be quiet. I was wrong.	我还以为你动静很小。是我想错了。
+HearBM_01-3	CHAR_FREEZE/HearBM	急冻人	You should make less noise.	你该轻一点。
+HearBM_01-4	CHAR_FREEZE/HearBM	急冻人	You are too noisy, Batman. You will regret that mistake.	你太吵了，蝙蝠侠。你会为这个错误后悔的。
+HearLineLauncher_01	CHAR_FREEZE/HearLineLauncher	急冻人	I recognize that sound. I know what you are trying to do.	我认得那个声音。我知道你想干什么。
+HearLineLauncher_02	CHAR_FREEZE/HearLineLauncher	急冻人	That sound again.	又是那个声音。
+HearLineLauncher_03	CHAR_FREEZE/HearLineLauncher	急冻人	I can hear what you're doing.	我听得出你在干什么。
+NeutraliseWindow_01	CHAR_FREEZE/NeutraliseWindow	急冻人	No more climbing through windows for you.	你别想再从窗户爬进来了。
+NeutraliseWindow_01-2	CHAR_FREEZE/NeutraliseWindow	急冻人	This window is now closed.	这扇窗现在封死了。
+Neutralize_Generic_01	CHAR_FREEZE/Neutralize_Generic	急冻人	Do not underestimate me, Batman. You will not do that again.	别小看我，蝙蝠侠。你别想再来一次。
+Neutralize_Generic_01-2	CHAR_FREEZE/Neutralize_Generic	急冻人	I will not allow you to do that again!	我不会让你再来一次！
+Neutralize_Generic_01-3	CHAR_FREEZE/Neutralize_Generic	急冻人	I understand your strategies, Batman. I will defeat them all.	我了解你的策略，蝙蝠侠。我会一一破解。
+Neutralize_Generic_01-4	CHAR_FREEZE/Neutralize_Generic	急冻人	This is my world, Batman. You can do nothing to me that I cannot better.	这里是我的世界，蝙蝠侠。你对我用的每一招，我都能更胜一筹。
+Neutralize_Generic_01-5	CHAR_FREEZE/Neutralize_Generic	急冻人	This is not going to work a second time, Batman.	这一招不会再管用了，蝙蝠侠。
+Neutralize_Generic_01-6	CHAR_FREEZE/Neutralize_Generic	急冻人	I will not succumb to that strategy a second time.	同样的策略，我不会栽第二次。
+Neutralize_Generic_01-7	CHAR_FREEZE/Neutralize_Generic	急冻人	That strategy ends here.	这个策略到此为止。
+Neutralize_Generic_01-8	CHAR_FREEZE/Neutralize_Generic	急冻人	That was the last time you use that against me.	这一招，你别想再用来对付我了。
+NeverAgainTauntGeneric_01	CHAR_FREEZE/NeverAgainTauntGeneric	急冻人	That will not happen again.	不会再有下次了。
+NeverAgainTauntGeneric_01-2	CHAR_FREEZE/NeverAgainTauntGeneric	急冻人	I learn from my mistakes, Batman. Do you?	我会吸取教训，蝙蝠侠。你呢？
+NeverAgainTauntGeneric_01-3	CHAR_FREEZE/NeverAgainTauntGeneric	急冻人	I can evolve my strategies. Can you?	我能改进我的策略。你能吗？
+NeverAgainTauntLineLauncher_01	CHAR_FREEZE/NeverAgainTauntLineLauncher	急冻人	I wondered what was making that sound. Now I know.	我还在想，那是什么发出的声音。现在我知道了。
+NeverAgainTauntLineLauncher_02	CHAR_FREEZE/NeverAgainTauntLineLauncher	急冻人	You should invest in gadgets that do not give away your position.	你该花点钱，买些不会暴露位置的装备。
+NeverAgainTauntLineLauncher_03	CHAR_FREEZE/NeverAgainTauntLineLauncher	急冻人	If you continue to rely upon your gadgets, I will destroy you sooner than I thought.	你要是继续依赖你的装备，我会比预想的更早毁掉你。
+NeverAgainTauntLineLauncher_04	CHAR_FREEZE/NeverAgainTauntLineLauncher	急冻人	I was foolish to not recognize that sound before. I will not make the same mistake again.	先前没认出那个声音，是我愚蠢。我不会再犯同样的错误。
+NeverAgainTauntMagblast_01	CHAR_FREEZE/NeverAgainTauntMagblast	急冻人	Magnets? They will not help you.	磁铁？那帮不了你。
+NeverAgainTauntMagblast_01-2	CHAR_FREEZE/NeverAgainTauntMagblast	急冻人	So you wish to use magnets against me? I do not think so.	你想用磁铁来对付我？我看不行。
+NeverAgainTauntSilentTD_01	CHAR_FREEZE/NeverAgainTauntSilentTD	急冻人	That is the last time that will work on me.	这一招，对我不会再管用了。
+NeverAgainTauntSilentTD_01-2	CHAR_FREEZE/NeverAgainTauntSilentTD	急冻人	That strategy will never work again.	这个策略永远不会再奏效。
+NoticedWalkingInCircles_01	CHAR_FREEZE/NoticedWalkingInCircles	急冻人	I do not have time for children's games.	我没时间玩小孩子的把戏。
+ReachedEndOfTrail_01	CHAR_FREEZE/ReachedEndOfTrail	急冻人	Where are you?	你在哪儿？
+ReachedEndOfTrail_01-2	CHAR_FREEZE/ReachedEndOfTrail	急冻人	Where have you gone?	你去哪儿了？
+RecogniseSound_01	CHAR_FREEZE/RecogniseSound	急冻人	What is that noise?	那是什么响动？
+RecogniseSound_02	CHAR_FREEZE/RecogniseSound	急冻人	What is that sound?	那是什么声音？
+SeekerDestroyed_01	CHAR_FREEZE/SeekerDestroyed	急冻人	Thank you for showing me your location.	谢谢你告诉我你的位置。
+SeekerDestroyed_01-2	CHAR_FREEZE/SeekerDestroyed	急冻人	Now, I have your position.	现在，我知道你在哪儿了。
+SeekerDestroyed_01-3	CHAR_FREEZE/SeekerDestroyed	急冻人	Your actions betray your position.	你的举动出卖了你的位置。
+SeekerDestroyed_01-4	CHAR_FREEZE/SeekerDestroyed	急冻人	Every action you take reveals your location.	你的每一个举动，都会暴露你的位置。
+SeekerFindsBatman_01	CHAR_FREEZE/SeekerFindsBatman	急冻人	You are mine.	你是我的了。
+SeekerFindsBatman_01-2	CHAR_FREEZE/SeekerFindsBatman	急冻人	I have you now.	我抓到你了。
+SeekerFindsBatman_01-3	CHAR_FREEZE/SeekerFindsBatman	急冻人	I warned you, Batman. you cannot hide from me.	我警告过你，蝙蝠侠。你躲不过我。
+SeekerFindsBatman_01-4	CHAR_FREEZE/SeekerFindsBatman	急冻人	Did you feel that, Batman. It was nothing. Next time I will destroy you.	你感觉到了吗，蝙蝠侠？这不算什么。下一次，我会毁掉你。
+SpotBM_01	CHAR_FREEZE/SpotBM	急冻人	I see you, Batman.	我看见你了，蝙蝠侠。
+SpotBM_01-2	CHAR_FREEZE/SpotBM	急冻人	There you are!	你在这儿啊！
+SpotBM_02	CHAR_FREEZE/SpotBM	急冻人	I can see you. Prepare to die.	我看得见你。受死吧。
+SpotBM_04	CHAR_FREEZE/SpotBM	急冻人	I have you now, Batman.	我抓到你了，蝙蝠侠。
+SpotBM_05	CHAR_FREEZE/SpotBM	急冻人	I see you.	我看见你了。
+TakeDownReaction_01	CHAR_FREEZE/TakeDownReaction	急冻人	NO!	不！
+TakeDownReaction_01-2	CHAR_FREEZE/TakeDownReaction	急冻人	What? How?	什么？怎么会？
+TakeDownReaction_01-3	CHAR_FREEZE/TakeDownReaction	急冻人	No!	不！
+TakeDownReaction_01-4	CHAR_FREEZE/TakeDownReaction	急冻人	Get off me!	放开我！
+TakeDownReaction_01-7	CHAR_FREEZE/TakeDownReaction	急冻人	Where did you...?	你是从哪儿……？
+TauntWithoutVisual_01	CHAR_FREEZE/TauntWithoutVisual	急冻人	Hide if you wish, Batman. I will find you and end you.	你想躲就躲吧，蝙蝠侠。我会找到你，了结你。
+TauntWithoutVisual_01-2	CHAR_FREEZE/TauntWithoutVisual	急冻人	You cannot hide forever, Batman.	你躲不了一辈子，蝙蝠侠。
+TauntWithoutVisual_01-3	CHAR_FREEZE/TauntWithoutVisual	急冻人	The clown will pay for taking my wife.	那个小丑抓走我妻子，会付出代价的。
+TauntWithoutVisual_01-4	CHAR_FREEZE/TauntWithoutVisual	急冻人	This room will be your tomb.	这间屋子会成为你的坟墓。
+TauntWithVisual_01	CHAR_FREEZE/TauntWithVisual	急冻人	I know where you are!	我知道你在哪儿！
+TauntWithVisual_01-2	CHAR_FREEZE/TauntWithVisual	急冻人	You will not escape from me, Batman.	你逃不出我的手心，蝙蝠侠。
+TauntWithVisual_01-3	CHAR_FREEZE/TauntWithVisual	急冻人	I will end you and find Nora myself.	我会先了结你，再自己去找诺拉。
+TauntWithVisual_01-4	CHAR_FREEZE/TauntWithVisual	急冻人	You should have agreed to find my wife. Now this place will be your tomb.	你该答应去找我妻子的。现在，这里会成为你的坟墓。
+WeaponJammingReaction_01	CHAR_FREEZE/WeaponJammingReaction	急冻人	I see you are attempting to use my weapons against me. Do you really think I will allow that?	看来你想用我的武器来对付我。你真以为我会让你得逞？
+FreezeHeadOn_CHAR_BATMAN_Freeze_01	CHAR_FREEZE/FreezeHeadOn	蝙蝠侠	Attacking Freeze head on is suicide.	正面攻击急冻人等于送死。
+FreezeRepeatTactic_CHAR_BATMAN_Freeze_02	CHAR_FREEZE/FreezeRepeatTactic	蝙蝠侠	Freeze is too smart to fall for the same attack twice.	急冻人太聪明了，同一招骗不了他两次。
+FreezeRepeatTactic_CHAR_BATMAN_Freeze_03	CHAR_FREEZE/FreezeRepeatTactic	蝙蝠侠	I need to keep changing my tactics. Surprise attacks are the only way to take Freeze down.	我得不断改变战术。要打倒急冻人，只能靠出其不意。
+FreezeSightedWarning_CHAR_BATMAN_Freeze_06	CHAR_FREEZE/FreezeSightedWarning	蝙蝠侠	I can't allow Freeze to see me. He's too dangerous.	不能让急冻人看见我。他太危险了。

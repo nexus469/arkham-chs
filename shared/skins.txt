@@ -1,0 +1,99 @@
+# 资料 › 战衣与皮肤。网站 build.py 的 skins() 读它。每行：[锚点] 中文名 | 出处…
+# 出处代号：c=《阿卡姆之城》 k=《阿卡姆骑士》皮肤名 s=《阿卡姆骑士》图鉴 o=《阿卡姆起源》 m=《阿卡姆起源》联机版 b=《阿卡姆起源 黑门监狱》
+# 名字、英文、说明都从各作原文取；漏了或写错编号，生成时会报
+## batman | 蝙蝠侠
+= 阿卡姆系列
+[batman] 蝙蝠侠 | c:Batman k:Batman o:Batman b:ORIGINS
+[arkham-original] 初代阿卡姆版 | s:BatmanAsylum
+[arkham-city] 《阿卡姆之城》版 | m:Batman_AC
+[arkham-origins] 《阿卡姆起源》版 | m:Batman_OZ
+[dark-knight-origins] 黑暗骑士（《阿卡姆起源》） | k:Batman_The_Dark_Knight_Origins s:BatmanDKVariant o:Batman_DarkKnight m:Batman_DarkKnight
+[worst-nightmare] 最可怕的噩梦 | o:BatmanAbstract o:Batman_Abstract o:Batman_WorstNight m:Batman_Worst_Nightmare
+[v743] 蝙蝠战衣 V7.43 | s:BatmanMK2
+[v803] 蝙蝠战衣 V8.03 | s:BatmanMK8
+[v804] 蝙蝠战衣 V8.04 | s:BatmanPristine
+[v805] 蝙蝠战衣 V8.05 | s:DLCBatmanComplete
+= 漫画
+[first-appearance] 初次登场版 | k:Batman_1st_Appearance s:Batman1stAppear o:Batman_1stappear m:Batman_1st_Appearance
+[1970s] 1970年代版 | c:Batman_Seventies k:Batman_Seventies s:Batman1970 m:Batman_1970
+[dark-knight-returns] 《黑暗骑士归来》版 | c:Batman_Dark_Knight k:Batman_The_Dark_Knight_Returns s:BatmanDKReturns m:Batman_Dark_Knight b:RETURNS
+[year-one] 《第一年》版 | c:Batman_Year_one m:Batman_Year_One
+[gaslight] 《煤气灯下的哥谭》版 | o:Batman_GotGaslight m:Batman_Gaslight
+[knightfall] 《骑士陨落》版 | o:Batman_KnightFall m:Batman_Knightfall
+[long-halloween] 《漫长的万圣节》版 | o:Batman_LgHalloween m:Batman_Long_Halloween
+[thrillkiller] 《惊悚杀手》版 | o:Batman_Thrillkiller m:Batman_ThrillKiller
+[round-table] 圆桌黑暗骑士 | o:Batman_Roundtable m:Batman_Round_Table
+[one-million] 百万蝙蝠侠 | o:Batman_OneMillion m:Batman_1_Million b:MILLION
+[red-son] 《红色之子》版 | o:Batman_RedSon m:Batman_Red_Son b:REDSON
+[sinestro-corps] 塞尼斯托军团版 | c:Batman_Corps m:Batman_Corps
+[blackest-night] 《至黑之夜》版 | k:Batman_Blackest_Night o:Batman_BlkestNight m:Batman_Blackest_Night b:BLACKESTNIGHT
+[brightest-day] 《至明之日》版 | o:Batman_BrightDay m:Batman_BrightestDay
+[batman-inc] 《蝙蝠侠群英会》版 | c:Batman_inc k:Batman_inc s:BatmanInc m:Batman_Inc
+[noel] 《诺埃尔》版 | s:BatmanNoel o:Batman_Noel m:Batman_Noel
+[earth-one] 《一号地球》版 | c:Batman_Earth1 m:Batman_Earth_1
+[earth-2] 地球2 | k:Batman_Earth2 o:Batman_EarthTwo m:Batman_Earth_Two b:EARTH2
+[earth-2-dark-knight] 地球2黑暗骑士 | s:BatmanEarth2 o:Batman_EarthTwoAlt m:Batman_Earth_Two_Alt
+[new-52] 新52版 | s:BatmanNew52 o:Batman_New52 b:NEW52
+[new-52-graphic] 新52图案版 | k:Batman_New_52_Graphic o:Batman_N52Graphic m:Batman_New_52_Graphic
+[new-52-metallic] 新52金属版 | o:Batman_N52Metallic m:Batman_New_52_Metallic
+[zero-year] 零年 | b:ZEROYEAR
+[justice-league-3000] 《正义联盟3000》版 | s:BatmanJusticel3000
+[grey-black] 经典灰黑版 | s:BatmanPre52
+[zur-en-arrh] Zur-En-Arrh蝙蝠侠 | k:Batman_Zur_En_Arrh s:BatmanZurEnArrh
+[alex-ross] 亚历克斯·罗斯版 | k:Batman_Alex_Ross
+[jim-lee] 吉姆·李版 | k:Batman_Jim_Lee
+= 影视、动画和其他游戏
+[classic-tv] 经典电视剧版 | k:Batman_Classic_TV_Series s:BatmanClassicTV o:Batman_60stvshow m:Batman_60s_TVShow b:60SBATMAN
+[movie-1989] 1989年电影版 | s:BatmanBurton
+[animated] 动画版 | c:Batman_Animated k:Batman_Animated m:Batman_AS
+[beyond] 未来蝙蝠侠 | c:Batman_Beyond k:Batman_Beyond s:BatmanBeyond m:Batman_Beyond
+[movie-2008] 2008年电影版 | s:BatmanDarkKnight
+[gotham-knight] 哥谭骑士（动漫版） | k:Batman_Gotham_Knight s:BatmanGothamKnight
+[beware] 当心蝙蝠侠 | b:BEWARE
+[flashpoint] 《闪点悖论》版 | k:Batman_Flashpoint_Paradox s:BatmanFlashParadox
+[injustice] 《不义联盟》版 | o:Batman_Injustice m:Batman_Injustice
+[movie-2016] 2016年《蝙蝠侠大战超人》版 | s:BatmanSnyder
+[the-batman] 新蝙蝠侠（2022年） | k:Batman_The_Batman s:BatmanTheBatman
+= 布鲁斯·韦恩
+[bruce-initiation] 《启蒙》版布鲁斯·韦恩 | o:NinjaBruce
+[bruce-vigilante] 义警布鲁斯·韦恩 | o:NinjaBruce_Vigilante
+## robin | 罗宾
+[robin] 罗宾 | c:Robin k:Robin
+[robin-arkham-city] 《阿卡姆之城》版 | m:Robin_AC
+[robin-origins] 《阿卡姆起源》版 | m:Robin_OZ
+[robin-origins-alt] 《阿卡姆起源》版（另一造型） | m:Robin_OZ_Alt
+[robin-tv] 经典电视剧版 | k:Robin_Classic_TV_Series s:RobinClassicTV
+[robin-animated] 动画版 | c:Robin_Animated m:Robin_AS
+[robin-tim-drake] 经典蒂姆·德雷克版 | k:Robin_Classic_Tim_Drake s:RobinTimDrake m:Robin_TimDrake_1990
+[robin-one-year-later] 《一年之后》版 | k:Robin_One_Year_Later s:RobinOneYearLater m:Robin_TimDrake_2000
+[red-robin] 红罗宾 | c:Robin_Red m:Robin_Red
+[robin-damian] 达米安·韦恩 | k:Robin_Damian_Wayne
+[robin-new-52] 新52版 | s:RobinDickGrson52
+## nightwing | 夜翼
+[nightwing] 夜翼 | c:NightWing k:NightWing
+[nightwing-classic] 初代阿卡姆版 | k:Nightwing_Classic s:NightwingArkhamCity
+[nightwing-animated] 动画版 | c:NightWing_Animated
+[nightwing-new-52] 新52版 | k:Nightwing_New52 s:NightwingNew52
+## catwoman | 猫女
+[catwoman] 猫女 | c:Catwoman k:Catwoman
+[catwoman-tv] 经典电视剧版 | k:Catwoman_Classic_TV_Series s:CatwomanClassicTV
+[catwoman-1990s] 1990年代版 | k:Catwoman_1990 s:Catwoman90s
+[catwoman-animated] 动画版 | c:Catwoman_Animated k:Batgirl_Bruce_Timm
+[catwoman-halloween] 《漫长的万圣节》版 | c:Catwoman_Halloween
+## others | 其他角色
+[batgirl-tv] 蝙蝠女：经典电视剧版 | k:Batgirl_Classic_TV_Series
+[batgirl-new-52] 蝙蝠女：新52版 | k:Batgirl_New_52
+[harley-classic] 哈莉·奎茵：经典版 | s:DLCHarleyQuinnBT
+[deathstroke] 丧钟 | o:DeathStroke
+[deathstroke-injustice] 丧钟：《不义联盟》版 | o:DeathStroke_Injustice
+[deathstroke-judas] 丧钟：《犹大契约》版 | o:DeathStroke_Judas
+## batmobile | 蝙蝠车
+[batmobile-1970s] 1970年代蝙蝠侠主题 | s:BatmobileComic
+[batmobile-robin] 罗宾主题 | s:BatmobileRedRobin
+[batmobile-riddler] 谜语人主题 | s:BatmobileRiddler
+[batmobile-rocksteady] ROCKSTEADY主题 | s:BatmobileRocksteady
+[batmobile-prototype] 蝙蝠车原型 | s:BatmobilePrototype
+[batmobile-arkham] 初代阿卡姆蝙蝠车 | s:BatmobileAsylum
+[batmobile-1960s] 1960年代电视剧版 | s:BatmobileClassic
+[batmobile-1989] 1989年电影版 | s:BatmobileBurton
+[batmobile-tumbler] 2008年Tumbler | s:BatmobileTumbler

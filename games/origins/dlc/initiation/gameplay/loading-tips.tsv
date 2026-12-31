@@ -1,0 +1,33 @@
+id	scene	speaker	en	zh
+FRONTEND/LoadCampaingTipNinjaBruceDLC2/1	FRONTEND/LoadCampaingTipNinjaBruceDLC2		You do not rush to attack a room filled with one's enemies. You patiently isolate and silence your opponents one by one.	房间里到处是敌人，不要急着进攻。要耐心地把对手一个个隔开，再一个个让他们闭嘴。
+FRONTEND/LoadCampaingTipNinjaBruceDLC3/1	FRONTEND/LoadCampaingTipNinjaBruceDLC3		A warrior does not foolishly try to take on ten opponents like a stubborn ox. He escapes, opens the distance, and focuses on defeating one opponent at a time.	武者不会像头倔牛一样，傻乎乎地去对付十个对手。他会脱身，拉开距离，专心一次打败一个。
+FRONTEND/LoadCampaingTipNinjaBruceDLC4/1	FRONTEND/LoadCampaingTipNinjaBruceDLC4		A true warrior surveys the area. He knows all weak spots and escape routes before making his first move.	真正的武者会先看清周围。他在出手之前，就知道所有的弱点和退路。
+FRONTEND/LoadCampaingTipNinjaBruceDLC5/1	FRONTEND/LoadCampaingTipNinjaBruceDLC5		In combat the key to victory is the ability to defend as skillfully and effectively as you attack.	战斗中，取胜的关键是，防守要跟进攻一样娴熟、有效。
+FRONTEND/LoadPredNBTip/1	FRONTEND/LoadPredNBTip		Isolate armed enemies and take them out silently to avoid attracting attention.	孤立持枪敌人，将其无声解决，以免引起注意。
+FRONTEND/LoadPredNBTip/2	FRONTEND/LoadPredNBTip		Use Evade to reduce damage when under fire.	遭到射击时，用闪避减少伤害。
+FRONTEND/LoadPredNBTip/3	FRONTEND/LoadPredNBTip		If discovered by armed enemies, grapple up and move quickly between vantage points to lose them.	如果被持枪敌人发现，就用抓钩上去，在制高点之间快速移动，甩掉他们。
+FRONTEND/LoadPredNBTip/4	FRONTEND/LoadPredNBTip		If discovered unexpectedly by a single armed enemy, use the Quickfire Shuriken to knock him down and escape.	如果意外被单独一名持枪敌人发现，就用速射手里剑将其打倒，然后脱身。
+FRONTEND/LoadPredNBTip/5	FRONTEND/LoadPredNBTip		The Shuriken can be used to send enemies flying off walkways.	手里剑可以把敌人从走道上打飞下去。
+FRONTEND/LoadPredNBTip/6	FRONTEND/LoadPredNBTip		Use Caltrops to knock down enemies.	用地刺打倒敌人。
+FRONTEND/LoadPredNBTip/7	FRONTEND/LoadPredNBTip		Use Kujiki Bomb to escape difficult situations.	用九字烟雾弹脱离险境。
+FRONTEND/LoadPredNBTip/8	FRONTEND/LoadPredNBTip		Use Concentration to survey the area and plan your attack.	用专注观察周围，计划你的进攻。
+FRONTEND/LoadPredNBTip/9	FRONTEND/LoadPredNBTip		The Smoke Pellet can be used as an offensive weapon as well. Throw this into the middle of a tightly packed group of enemies to temporarily stun them.	烟雾弹也可以用来进攻。把它扔进密集的敌群中，可以将其暂时震晕。
+FRONTEND/LoadPredNBTip/10	FRONTEND/LoadPredNBTip		Get in close behind enemies for Silent Takedowns to avoid detection.	从背后贴近敌人，施展无声击倒，避免被发现。
+FRONTEND/LoadPredNBTip/11	FRONTEND/LoadPredNBTip		Keep on the move to avoid detection.	不断移动，避免被发现。
+FRONTEND/LoadCombatTipNB/1	FRONTEND/LoadCombatTipNB		Build up large combos to earn bigger score multipliers.	打出高连击，可以获得更高的分数倍数。
+FRONTEND/LoadCombatTipNB/2	FRONTEND/LoadCombatTipNB		Use the Quickfire gadget controls to incorporate your gadgets seamlessly into combat.	用速射操作把装备流畅地融入战斗。
+FRONTEND/LoadCombatTipNB/3	FRONTEND/LoadCombatTipNB		Maximize your combo in combat by seamlessly moving from one target to another without making a mistake.	从一个目标流畅地转向下一个目标，不要失误，就能打出最高连击。
+FRONTEND/LoadCombatTipNB/4	FRONTEND/LoadCombatTipNB		Variation Bonus: The more moves you can combine into a single combo, the greater the variation bonus.	多样性奖励：一次连击中结合的招式越多，多样性奖励越高。
+FRONTEND/LoadCombatTipNB/5	FRONTEND/LoadCombatTipNB		Gadget Variation Bonus: Earn a bonus for using different types of gadgets during the round.	装备多样性奖励：一回合中使用不同类型的装备，可以获得奖励。
+FRONTEND/LoadCombatTipNB/6	FRONTEND/LoadCombatTipNB		Flawless Free Flow Bonus: Defeat an entire round in one single flowing combo.	完美自由流奖励：用一次流畅的连击击败整个回合的敌人。
+FRONTEND/LoadCombatTipNB/7	FRONTEND/LoadCombatTipNB		Perfect Round Bonus: Complete a round without taking a single hit.	完美回合奖励：毫发无伤地完成一个回合。
+FRONTEND/LoadCombatTipNB/8	FRONTEND/LoadCombatTipNB		Perfect Fight Bonus: Complete all rounds without taking a single hit.	完美战斗奖励：毫发无伤地完成所有回合。
+FRONTEND/LoadCombatTipNB/9	FRONTEND/LoadCombatTipNB		Gadget Quickfire is a vital skill for Gadget Variation Bonus. Practice the various quick uses.	要获得装备多样性奖励，速射装备是必备技巧。多练习各种速射操作。
+FRONTEND/LoadCombatTipNB/10	FRONTEND/LoadCombatTipNB		Quickfiring gadgets is a VERY powerful technique. Master Quickfire grants powerful crowd control abilities.	速射装备是“非常”强大的技巧。掌握速射，就有强大的控制敌群能力。
+FRONTEND/LoadCombatTipNB/11	FRONTEND/LoadCombatTipNB		Countering is a useful tactic against incoming attacks.	反击是应付来袭攻击的有效战术。
+FRONTEND/LoadCombatTipNB/12	FRONTEND/LoadCombatTipNB		Use Evade to escape when surrounded by enemies.	被敌人包围时，用闪避脱身。
+FRONTEND/LoadCombatTipNB/13	FRONTEND/LoadCombatTipNB		Use the Kujiki Bomb and Beatdown move against armored enemies to take them out.	对有护甲的敌人使用九字烟雾弹和猛击，解决他们。
+FRONTEND/LoadCombatTipNB/14	FRONTEND/LoadCombatTipNB		Knock down more than one enemy with Quickfire Shurikens.	用速射手里剑打倒不止一名敌人。
+FRONTEND/LoadCombatTipNB/15	FRONTEND/LoadCombatTipNB		Use Caltrops to disarm enemies.	用地刺缴下敌人的武器。
+FRONTEND/LoadCombatTipNB/16	FRONTEND/LoadCombatTipNB		Maximize your combo in combat by seamlessly moving from enemy to enemy without making a mistake.	从一名敌人流畅地转向另一名敌人，不要失误，就能打出最高连击。
+FRONTEND/LoadCombatTipNB/17	FRONTEND/LoadCombatTipNB		Once you enter Focus Mode you are granted extreme attack distance and speed.	进入专注模式后，你的攻击距离和速度会大幅提升。

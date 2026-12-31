@@ -1,0 +1,25 @@
+id	scene	speaker	en	zh
+FRONTEND/Sequencer_GothCorp/OW_A8	FRONTEND/Sequencer_GothCorp		UNDERTHEWEATHER	身体不适
+FRONTEND/Sequencer_GothCorp/B1_1	FRONTEND/Sequencer_GothCorp		PHILANTHROPY	慈善事业
+FRONTEND/Sequencer_GothCorp/A1_1	FRONTEND/Sequencer_GothCorp		CRYOGENICS	低温学
+FRONTEND/Sequencer_Alibi/B1_1	FRONTEND/Sequencer_Alibi		DISCRETION	严守秘密
+FRONTEND/Sequencer_Alibi/B1_2	FRONTEND/Sequencer_Alibi		STAGES	登台表演
+FRONTEND/Sequencer_Alibi/B1_3	FRONTEND/Sequencer_Alibi		VIPSONLY	贵宾专用
+FRONTEND/Sequencer_Anarky/DLCFAnarky_01	FRONTEND/Sequencer_Anarky		REVOLUTION	革命
+FRONTEND/Sequencer_Anarky/DLCFAnarky_02	FRONTEND/Sequencer_Anarky		PLAINWORDS	直言不讳
+FRONTEND/Sequencer_Anarky/DLCFAnarky_03	FRONTEND/Sequencer_Anarky		RESISTANCE	反抗
+FRONTEND/Sequencer_GothCorp_Outside/B1_1	FRONTEND/Sequencer_GothCorp_Outside		HUMANITARIAN	人道主义
+GFxUI/HUD/XP_PRED_TAKEDOWN_ICESMASH	GFxUI/HUD		Ice Smash Takedown:	碎冰击倒：
+GFxUI/HUD/HealthMrFreeze	GFxUI/HUD		Mr. Freeze	急冻人
+GFxUI/HUD/ProxContact_Stalactite	GFxUI/HUD		Hostiles:	敌人：
+GFxUI/HUD/Proximity_Stalactite	GFxUI/HUD		Unstable Stalactite	不稳定的冰锥
+GFxUI/Download/GothCorpCodes1	GFxUI/Download		Downloading GothCorp entry codes…	正在下载哥谭集团入口密码……
+GFxUI/Download/GothCorpCodes2	GFxUI/Download		Downloading GothCorp security codes…	正在下载哥谭集团安全密码……
+GFxUI/Download/AnarchistRiotBombs	GFxUI/Download		Updating bomb location…	正在更新炸弹位置……
+GFxUI/RadioScanner/StationName_BeforeAnarky	GFxUI/RadioScanner		GOTHAM RADIO	哥谭电台
+GFxUI/RadioScanner/StationName_AfterAnarky	GFxUI/RadioScanner		GOTHAM RADIO	哥谭电台
+GFxUI/RadioScanner/StationName_BeforeGC	GFxUI/RadioScanner		GC RADIO NEWS	GC电台新闻
+GFxUI/RadioScanner/StationName_AfterGC	GFxUI/RadioScanner		GC RADIO NEWS	GC电台新闻
+GFxUI/Tracking/TrackingJammerTowers	GFxUI/Tracking		Disruptor Signal Tracker	干扰器信号追踪器
+GFxUI/AnarkyTag/Title	GFxUI/AnarkyTag		Activist Tags	活动分子涂鸦
+GFxUI/AnarkyTag/Desc	GFxUI/AnarkyTag		Activist Tags Found	已找到活动分子涂鸦

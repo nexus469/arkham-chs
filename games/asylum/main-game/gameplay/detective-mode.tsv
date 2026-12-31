@@ -1,0 +1,171 @@
+id	scene	speaker	en	zh
+Forensics/Trails/Frank	Forensics/Trails		Alcohol sample: Frank Boles.	酒精样本：弗兰克·波尔斯。
+Forensics/Trails/Gordon	Forensics/Trails		Tobacco ID: Wild Country.	烟草识别：旷野牌。
+Forensics/Trails/Harley	Forensics/Trails		Fingerprints ID: Harley Quinn.	指纹识别：哈莉·奎茵。
+Forensics/Trails/Ivy	Forensics/Trails		Pheromone ID: Pamela Isley.	信息素识别：帕梅拉·艾斯利。
+Forensics/Trails/Warden	Forensics/Trails		DNA ID: Quincy Sharp.	DNA识别：昆西·夏普。
+Forensics/Trails/Young	Forensics/Trails		Dr. Young's Fingerprints.	杨医生的指纹。
+Forensics/WHISKEY/ScanInfo	Forensics/WHISKEY		Chemical composition confirmed. Mixture based on a liquid suspension containing 71.034 parts CORN and 22.966 parts BARLEY and 6 parts RYE. Compound suspended in H2O with trace elements of OAK. Suspension alcohol rating: 86% proof American. Chemical breakdown confirmed as Whiskey / Bourbon. Analysis suggests match for ROCKHILL BOURBON. Available at 13 stores in Gotham.	化学成分已确认。混合物以悬浮液为基底，含玉米71.034份、大麦22.966份、黑麦6份。化合物悬浮于H2O中，含微量橡木成分。悬浮液酒精度：86美制酒度。化学分析确认为威士忌/波本。分析显示与罗克希尔波本相符。哥谭有13家商店出售。
+Forensics/WHISKEY/ScanInfoTitle	Forensics/WHISKEY		Whiskey Scanned.	威士忌已扫描。
+GFxUI/Investigate/bpm	GFxUI/Investigate		bpm	次/分
+GFxUI/Investigate/Chromato	GFxUI/Investigate		Chromato	色谱
+GFxUI/Investigate/Crazy	GFxUI/Investigate		Condition: Crazed	状态：疯狂
+GFxUI/Investigate/Critical	GFxUI/Investigate		Condition: Terrified	状态：惊恐
+GFxUI/Investigate/Fine	GFxUI/Investigate		Condition: Calm	状态：平静
+GFxUI/Investigate/HostilesArmed	GFxUI/Investigate		Armed	持械
+GFxUI/Investigate/HostilesDetected	GFxUI/Investigate		Hostiles Detected	检测到敌人
+GFxUI/Investigate/HostilesUnArmed	GFxUI/Investigate		Unarmed	徒手
+GFxUI/Investigate/HostileTakenDown	GFxUI/Investigate		Hostile taken down	敌人已被击倒
+GFxUI/Investigate/Unconcious	GFxUI/Investigate		Condition: Unconscious	状态：昏迷
+GFxUI/Investigate/Undead	GFxUI/Investigate		Condition: Undead	状态：不死之身
+GFxUI/Investigate/Wounded	GFxUI/Investigate		Condition: Nervous	状态：紧张
+GFxUI/Scanner/Aborted	GFxUI/Scanner		Aborted	已中止
+GFxUI/Scanner/AtomAlcohol	GFxUI/Scanner		Alcohol:	酒精：
+GFxUI/Scanner/AtomLogPrintHarley	GFxUI/Scanner		Assumed Fingerprint of Harley Quinn.	推定为哈莉·奎茵的指纹。
+GFxUI/Scanner/AtomLogPrintYoung	GFxUI/Scanner		Assumed Fingerprint of Dr. Young.	推定为杨医生的指纹。
+GFxUI/Scanner/AtomLogQuincy	GFxUI/Scanner		Assumed DNA of Quincy Sharp.	推定为昆西·夏普的DNA。
+GFxUI/Scanner/AtomLogTobacco	GFxUI/Scanner		Tobacco:	烟草：
+GFxUI/Scanner/AtomLogWhiskey	GFxUI/Scanner		Whiskey:	威士忌：
+GFxUI/Scanner/AtomNicotine	GFxUI/Scanner		Nicotine:	尼古丁：
+GFxUI/Scanner/AtomPrintHarlequin	GFxUI/Scanner		Fingerprint: Harley Quinn Match 100%.	指纹：与哈莉·奎茵的匹配度100%。
+GFxUI/Scanner/AtomPrintYoung	GFxUI/Scanner		Fingerprint: Dr. Young Match 100%.	指纹：与杨医生的匹配度100%。
+GFxUI/Scanner/AtomQuincy	GFxUI/Scanner		DNA Result: Quincy Sharp Match 100%.	DNA结果：与昆西·夏普的匹配度100%。
+GFxUI/Scanner/AtomTobacco	GFxUI/Scanner		Tobacco:	烟草：
+GFxUI/Scanner/AtomWhiskey	GFxUI/Scanner		Whiskey:	威士忌：
+GFxUI/Scanner/Completed	GFxUI/Scanner		Completed	已完成
+GFxUI/Scanner/Detected	GFxUI/Scanner		Detected	已检测到
+GFxUI/Scanner/Evidence	GFxUI/Scanner		Evidence	证据
+GFxUI/Scanner/IvyPheromone	GFxUI/Scanner		Naturally produced chemicals that affect members of the same species. Ivy's can affect the will of any male she meets.	天然产生的化学物质，会影响同一物种的成员。毒藤女的信息素，能左右她遇到的任何男性的意志。
+GFxUI/Scanner/Mode_Blood	GFxUI/Scanner		DNA Trace ID	DNA痕迹识别
+GFxUI/Scanner/Mode_FingerPrint	GFxUI/Scanner		Fingerprint tracking	指纹追踪
+GFxUI/Scanner/Mode_FootPrint	GFxUI/Scanner		Footprint tracking	脚印追踪
+GFxUI/Scanner/Mode_Investigate	GFxUI/Scanner		Detective Mode	侦探模式
+GFxUI/Scanner/Mode_Scanner	GFxUI/Scanner		Evidence scanner	证据扫描仪
+GFxUI/Scanner/Mode_Tobacco	GFxUI/Scanner		Tobacco tracking	烟草追踪
+GFxUI/Scanner/Mode_Vapour	GFxUI/Scanner		Vapor tracking	蒸气追踪
+GFxUI/Scanner/NPCCount	GFxUI/Scanner		%d Hostiles Detected.\n > %d Armed.\n > %d Unarmed.	检测到%d名敌人。\n > %d名持械。\n > %d名徒手。
+GFxUI/Scanner/ResultsPrintsHarley	GFxUI/Scanner		Deoxyribonucleic acid (DNA) is a nucleic acid that contains the genetic instructions \n\n The main role of DNA molecules is the long-term storage of information.\n\n The code is read by copying stretches of DNA into the related nucleic acid RNA, in a process called transcription.\n\n DNA is organized into structures called chromosomes. \nProcess called DNA replication.\n DNA is a long polymer made from repeating units called nucleotides. The DNA chain is 22 to 26 Ångströms wide (2.2 to 2.6 nanometer) and one nucleotide unit is 3.3 Å (0.33 nm) long\n\n DNA polymers can be enormous molecules containing millions of nucleotides.\n\n Chromosome number 1, is approximately 220 million base pairs long. In living organisms, DNA does not usually exist as a single molecule base linked to a sugar is called a nucleoside\n\n multiple nucleotides are linked together in DNA	脱氧核糖核酸（DNA）是一种含有遗传指令的核酸\n\n DNA分子的主要作用是长期储存信息。\n\n 读取这种密码时，会把DNA片段复制到相关的核酸RNA上，这一过程称为转录。\n\n DNA组织成名为染色体的结构。\n这一过程称为DNA复制。\n DNA是由名为核苷酸的重复单元构成的长链聚合物。DNA链宽22到26埃（2.2到2.6纳米），一个核苷酸单元长3.3埃（0.33纳米）\n\n DNA聚合物可以是含有数百万个核苷酸的巨大分子。\n\n 第1号染色体长约2.2亿个碱基对。在生物体内，DNA通常不以单个分子的形式存在，碱基与糖相连，称为核苷\n\n 多个核苷酸在DNA中连接在一起
+GFxUI/Scanner/ResultsPrintsYoung	GFxUI/Scanner		Deoxyribonucleic acid (DNA) is a nucleic acid that contains the genetic instructions \n\n The main role of DNA molecules is the long-term storage of information.\n\n The code is read by copying stretches of DNA into the related nucleic acid RNA, in a process called transcription.\n\n DNA is organized into structures called chromosomes. \nProcess called DNA replication.\n DNA is a long polymer made from repeating units called nucleotides. The DNA chain is 22 to 26 Ångströms wide (2.2 to 2.6 nanometer) and one nucleotide unit is 3.3 Å (0.33 nm) long\n\n DNA polymers can be enormous molecules containing millions of nucleotides.\n\n Chromosome number 1, is approximately 220 million base pairs long. In living organisms, DNA does not usually exist as a single molecule base linked to a sugar is called a nucleoside\n\n multiple nucleotides are linked together in DNA	脱氧核糖核酸（DNA）是一种含有遗传指令的核酸\n\n DNA分子的主要作用是长期储存信息。\n\n 读取这种密码时，会把DNA片段复制到相关的核酸RNA上，这一过程称为转录。\n\n DNA组织成名为染色体的结构。\n这一过程称为DNA复制。\n DNA是由名为核苷酸的重复单元构成的长链聚合物。DNA链宽22到26埃（2.2到2.6纳米），一个核苷酸单元长3.3埃（0.33纳米）\n\n DNA聚合物可以是含有数百万个核苷酸的巨大分子。\n\n 第1号染色体长约2.2亿个碱基对。在生物体内，DNA通常不以单个分子的形式存在，碱基与糖相连，称为核苷\n\n 多个核苷酸在DNA中连接在一起
+GFxUI/Scanner/ResultsQuincy	GFxUI/Scanner		This is blood, gore, other bloody stuff. Mayhaps a bloody mary. Or just mary without blood. In any even this is surely without mistake Blood.	这是血、血块，还有别的血淋淋的东西。兴许是一杯血腥玛丽。也可能只是没有血的玛丽。总而言之，这千真万确，肯定是血。
+GFxUI/Scanner/ResultsTobacco	GFxUI/Scanner		Nicotine is an alkaloid -Solanaceae. -Tobacco and coca. Nicotine constitute 0.6-3.0%. Biosynthesis in roots -Function antiherbivore chemical. Potent neurotoxin. Nicotine derivatives- imidacloprid. Nicotine is hygroscopic. Nitrogenous base nicotine forms salts with acids. Nicotine easily penetrates the skin. Nicotine is metabolized in the liver by cytochrome:P450 enzymes. PCYP2A6, CYP2B6. Metabolite = Cotinine. Tobacco smoking. Mol.mass 162.26 g/mole Density 1.01 g/cm3 Melt Point -79*C (-110*F) Boiling Point 247*C (477*F)	尼古丁是一种生物碱。茄科植物。烟草和古柯。尼古丁占0.6-3.0%。在根部生物合成，功能为抗食草动物的化学物质。强效神经毒素。尼古丁衍生物：吡虫啉。尼古丁具有吸湿性。尼古丁为含氮碱基，可与酸形成盐。尼古丁很容易渗入皮肤。尼古丁在肝脏中由细胞色素P450酶代谢。PCYP2A6、CYP2B6。代谢物＝可替宁。吸食烟草。摩尔质量162.26 g/mole，密度1.01 g/cm3，熔点-79*C（-110*F），沸点247*C（477*F）
+GFxUI/Scanner/ResultsWhiskey	GFxUI/Scanner		Chemical composition confirmed. Mixture based on a liquid suspension. Containing 1.034 parts CORN 22.966 parts BARLEY 6 parts RYE. Compound suspended in H2O with trace elements of OAK. Suspension alcohol rating: 86% proof American. Chemical breakdown confirmed Whiskey / Bourbon. Analysis suggests match for ROCKHILL BOURBON. Available at 13 stores in Gotham	化学成分已确认。混合物以悬浮液为基底。含玉米1.034份、大麦22.966份、黑麦6份。化合物悬浮于H2O中，含微量橡木成分。悬浮液酒精度：86美制酒度。化学分析确认为威士忌/波本。分析显示与罗克希尔波本相符。哥谭有13家商店出售
+GFxUI/Scanner/Scanning	GFxUI/Scanner		Scanning	正在扫描
+Investigation/Batstuff/Batmobile	Investigation/Batstuff		A fully customized assault vehicle.	完全定制的突击载具。
+Investigation/Batstuff/Batmobile_title	Investigation/Batstuff		The Batmobile	蝙蝠车
+Investigation/Batstuff/Batwing	Investigation/Batstuff		A hi-specification VTOL jet powered air craft.	高性能喷气式垂直起降飞行器。
+Investigation/Batstuff/Batwing_title	Investigation/Batstuff		The Batwing	蝙蝠战机
+Investigation/Items/Batclaw_Crate	Investigation/Items		Secure Arkham containers. Used to store documentation and patient items.	阿卡姆的安保储物箱。用来存放文件和病人物品。
+Investigation/Items/Batclaw_Crate_claw	Investigation/Items		Secure Arkham containers. Used to store documentation and patient items. Can be pulled using the Batclaw.	阿卡姆的安保储物箱。用来存放文件和病人物品。可以用蝙蝠爪拉动。
+Investigation/Items/Batclaw_Crate_title	Investigation/Items		Arkham Security Container	阿卡姆安保储物箱
+Investigation/Items/DoorLocked	Investigation/Items		Blocked	受阻
+Investigation/Items/DoorTitle	Investigation/Items		High Security Door	高度戒备门
+Investigation/Items/DoorUnlocked	Investigation/Items		Unlocked	未锁定
+Investigation/Items/Extractor_Control	Investigation/Items		Terminal used to control the extraction fans. A panic button is fitted to activate in an emergency. Smash glass to activate.	用来控制抽风机的终端。装有紧急按钮，供紧急情况下启动。打碎玻璃即可启动。
+Investigation/Items/Extractor_Control_Bat	Investigation/Items		Terminal used to control the extraction fans. A panic button is fitted to activate in an emergency. Smash glass to activate.	用来控制抽风机的终端。装有紧急按钮，供紧急情况下启动。打碎玻璃即可启动。
+Investigation/Items/Extractor_ControlTitle	Investigation/Items		Extractor Control Point	抽风机控制点
+Investigation/Items/Extractor_Fan_Off	Investigation/Items		Used to remove airborne toxins and purify the air in Arkham Asylum.	用来清除阿卡姆疯人院空气中的毒素，净化空气。
+Investigation/Items/Extractor_Fan_On	Investigation/Items		Operational and purifying the air.	运转中，正在净化空气。
+Investigation/Items/Extractor_Fan_Title	Investigation/Items		Extractor Fan	抽风机
+Investigation/Items/FloorPanel	Investigation/Items		Activated in emergencies to incapacitate escaping inmates.	紧急情况下启动，使逃跑的囚犯失去行动能力。
+Investigation/Items/FloorPanelTitle	Investigation/Items		Electrified Security Floor	通电安保地板
+Investigation/Items/HipFlask	Investigation/Items		Hip flask. Usually used to hold alcohol. A favorite of the drunks of Gotham.	随身酒壶。通常用来装酒。哥谭酒鬼的最爱。
+Investigation/Items/HomingPod	Investigation/Items		A gelatinous container of mutated spores created by Poison Ivy to defend her plants.	毒藤女为保护她的植物制造的胶状囊体，里面装着变异孢子。
+Investigation/Items/HomingPod_title	Investigation/Items		Airborne Spore Pod	飘浮孢子囊
+Investigation/Items/LiveCables	Investigation/Items		Power cables provide electricty for devices throughout the asylum.	电缆为疯人院各处的设备供电。
+Investigation/Items/LiveCablesTitle	Investigation/Items		Live Power Cable	带电电缆
+Investigation/Items/PlayTape	Investigation/Items		Tape recorders are used to keep records of patient sessions.	录音机用来记录与病人的谈话。
+Investigation/Items/PlayTapeTitle	Investigation/Items		Tape Recorder	录音机
+Investigation/Items/Pontoon	Investigation/Items		Old wooden platforms used to create makeshift walkways for maintenance access.	老旧的木平台，用来搭成临时走道，方便维护人员出入。
+Investigation/Items/PontoonTitle	Investigation/Items		Floating Wooden Platform	浮动木平台
+Investigation/Items/Power_cable	Investigation/Items		Power cables provide electricity to electrical devices.	为电气设备供电的电缆。
+Investigation/Items/ProxPod	Investigation/Items		Titan Mutated Plant	泰坦变异植物
+Investigation/Items/ProxPod_Tile	Investigation/Items		Releases deadly airborne spores when movement detected. Approach with caution. Core must be destroyed to render inactive.	检测到动静，就会释放致命的飘浮孢子。靠近时要小心。必须摧毁核心才能使其失效。
+Investigation/Items/Riddler	Investigation/Items		Hidden around Arkham by Edward Nigma AKA The Riddler.	由爱德华·尼格玛（又名谜语人）藏在阿卡姆各处。
+Investigation/Items/RiddlerTitle	Investigation/Items		Riddler Trophy	谜语人奖杯
+Investigation/Items/Rope	Investigation/Items		Length of natural fibers, braided together. Susceptible to Batarang hits.	一段编在一起的天然纤维。可以用蝙蝠镖割断。
+Investigation/Items/Rope_Hostage	Investigation/Items		Length of natural fibers, braided together. Susceptible to Batarang hits.	一段编在一起的天然纤维。可以用蝙蝠镖割断。
+Investigation/Items/Rope_Thug	Investigation/Items		Length of natural fibers, braided together. Susceptible to Batarang hits.	一段编在一起的天然纤维。可以用蝙蝠镖割断。
+Investigation/Items/RopeTitle	Investigation/Items		Rope	绳子
+Investigation/Items/SecretsMap	Investigation/Items		A hand drawn map that appears to show the location of all the Riddler's challenges.	一张手绘地图，似乎标出了谜语人所有挑战的位置。
+Investigation/Items/SecretsMapTitle	Investigation/Items		Riddler Secrets Map	谜语人秘密地图
+Investigation/Items/SecurityGate	Investigation/Items		Electrical security gates stop patients from escaping Arkham Asylum.	通电的安保闸门，防止病人逃出阿卡姆疯人院。
+Investigation/Items/SecurityGateTitle	Investigation/Items		Security Gate	安保闸门
+Investigation/Items/Spore	Investigation/Items		The root is encrusted with the mold spores required to create the anti-Titan formula.	根上长满了配制抗泰坦药剂所需的霉菌孢子。
+Investigation/Items/SporeTitle	Investigation/Items		Mutated Plant Root	变异植物的根
+Investigation/Items/Tape	Investigation/Items		Tape recording of patient interviews. May provide psychological insight about the various Arkham inmates.	病人访谈的录音带。也许能让你从心理上了解阿卡姆的各色囚犯。
+Investigation/Items/TapeTitle	Investigation/Items		Arkham Interview Tape	阿卡姆访谈录音带
+Investigation/Items/TitanVat	Investigation/Items		Contains Titan-based compound. Explosive.	装有以泰坦为基础的化合物。易爆。
+Investigation/Items/TitanVatTitle	Investigation/Items		Titan Vat	泰坦储罐
+Investigation/Items/WaterPipeA	Investigation/Items		Water is contaminated with a Titan-based waste product.	水受到了泰坦废料的污染。
+Investigation/Items/WaterPipeATitle	Investigation/Items		Pipe Observation Window	管道观察窗
+Investigation/Items/WaterPipeB3	Investigation/Items		Water is contaminated with a Titan-based waste product. Exposure to contaminated water is fatal.	水受到了泰坦废料的污染。接触受污染的水会致命。
+Investigation/Items/WaterPipeB3Title	Investigation/Items		Pipe Observation Window	管道观察窗
+Investigation/Items/WaterPipeB6	Investigation/Items		Water is contaminated with a Titan-based waste product. Exposure to contaminated water is fatal.	水受到了泰坦废料的污染。接触受污染的水会致命。
+Investigation/Items/WaterPipeB6Title	Investigation/Items		Pipe Observation Window	管道观察窗
+Investigation/Items/WaterPipePurifiedA	Investigation/Items		Water purity at an acceptable level.	水的纯净度处于可接受水平。
+Investigation/Items/WaterPipePurifiedB3	Investigation/Items		Water purity at an acceptable level.	水的纯净度处于可接受水平。
+Investigation/Items/WaterPipePurifiedB6	Investigation/Items		Water purity at an acceptable level.	水的纯净度处于可接受水平。
+Investigation/People/Boles	Investigation/People		"Frank Boles. One of Joker's ""inside men"" at Arkham."	弗兰克·波尔斯。小丑在阿卡姆的“内应”之一。
+Investigation/People/Dead	Investigation/People		Status: Deceased	状态：已死亡
+Investigation/People/FriendlyState	Investigation/People		Identity: Unknown	身份：未知
+Investigation/People/Gordon	Investigation/People		Jim Gordon. Police Commissioner and the only person I can trust in Gotham.	吉姆·戈登。警察局长，也是哥谭唯一能让我信任的人。
+Investigation/People/Harley_Quinn	Investigation/People		Harley Quinn. She was once an Arkham Psychiatrist, but she fell in love with he wrong guy, Joker! Now she's as crazy as he is.	哈莉·奎茵。她以前是阿卡姆的精神科医生，可她爱错了人，爱上了小丑！现在，她跟他一样疯。
+Investigation/People/Joker	Investigation/People		Joker, clown prince of crime. A sociopath responsible for thousands of murders in Gotham City.	小丑，犯罪界的小丑王子。反社会者，对哥谭市数千起谋杀负有责任。
+Investigation/People/Killer_Croc	Investigation/People		Killer Croc. He was once Wayland Jones, but now is little more than a monster and suspected cannibal.	杀手鳄。他曾经是韦伦·琼斯，如今不过是个怪物，还有吃人的嫌疑。
+Investigation/People/Venom	Investigation/People		Titan Mutation. Members of Joker's gang mutated into monstrous killing machines through exposure to Titan.	泰坦变异体。小丑的手下接触泰坦以后，变异成了可怕的杀人机器。
+Investigation/People/Venom_def	Investigation/People		Human mutation	人类变异
+Investigation/People/Venom_infarction	Investigation/People		C.O.D: Myocardial infarction caused by interrupted blood supply to heart.	死因：心脏供血中断引起的心肌梗死。
+Investigation/People/Venom_un	Investigation/People		Unknown. Probable human mutation.	未知。可能是人类变异。
+Investigation/People/Warden	Investigation/People		Quincy Sharp, current Warden of Arkham Asylum.	昆西·夏普，阿卡姆疯人院现任院长。
+Investigation/People/Young	Investigation/People		Dr. Young. The current Head of Research at Arkham Asylum.	杨医生。阿卡姆疯人院现任研究部主任。
+Investigation/People/Zsasz	Investigation/People		Victor Zsasz. He slits his victims' throats and carves a tally into his body. Evil and insane.	维克多·萨斯。他割开受害者的喉咙，再在自己身上刻记号计数。邪恶而疯狂。
+Investigation/Scenery/GASDisruptBoxTitle	Investigation/Scenery		Sabotaged Security Control	被破坏的安保控制器
+Investigation/Scenery/Generator	Investigation/Scenery		Backup generators provide electrical power to the Penitentiary in the event of a power outage.	停电时，备用发电机为监狱供电。
+Investigation/Scenery/GeneratorTitle	Investigation/Scenery		Power Generator	发电机
+Investigation/Scenery/GooWall	Investigation/Scenery		Structurally weak walls will collapse with a controlled explosion.	结构脆弱的墙壁，受到可控爆炸就会坍塌。
+Investigation/Scenery/GooWallHarpOnlyBefore	Investigation/Scenery		Out of reach.	够不到。
+Investigation/Scenery/GooWallPostGel	Investigation/Scenery		Structurally weak walls will collapse with a controlled explosion.	结构脆弱的墙壁，受到可控爆炸就会坍塌。
+Investigation/Scenery/GooWallPostHarp	Investigation/Scenery		Structurally weak walls will collapse through a controlled explosion or when pulled with enough force.	结构脆弱的墙壁，受到可控爆炸或被足够的力量拉扯就会坍塌。
+Investigation/Scenery/GooWallPostHarpOnlyAfter	Investigation/Scenery		Structurally weak walls will collapse when pulled with enough force.	结构脆弱的墙壁，被足够的力量拉扯就会坍塌。
+Investigation/Scenery/GooWallThugsBoth	Investigation/Scenery		Falling debris from structural weaknesses could hurt bystanders.	结构脆弱处掉落的碎块可能伤到旁边的人。
+Investigation/Scenery/GooWallThugsGoo	Investigation/Scenery		Falling debris from structural weaknesses could hurt bystanders.	结构脆弱处掉落的碎块可能伤到旁边的人。
+Investigation/Scenery/GooWallThugsHarpoon	Investigation/Scenery		Falling debris from structural weaknesses could hurt bystanders.	结构脆弱处掉落的碎块可能伤到旁边的人。
+Investigation/Scenery/GooWallTitle	Investigation/Scenery		Structural Weakness	结构脆弱处
+Investigation/Scenery/GroundLevelGrate	Investigation/Scenery		A metal cover to stop patients escaping. Held in place tightly by security bolts. Can be removed with enough force.	防止病人逃跑的金属盖板。用安全螺栓牢牢固定。用足够的力量可以拆下。
+Investigation/Scenery/GroundLevelGrateTitle	Investigation/Scenery		Secure Ventilation Cover	加固通风口盖板
+Investigation/Scenery/GunLocker	Investigation/Scenery		Locker containing Arkham guard firearm supplies to be used only in a breakout attempt.	存放阿卡姆警卫枪械的柜子，只在有人越狱时使用。
+Investigation/Scenery/GunLockerTitle	Investigation/Scenery		Gun Locker	枪柜
+Investigation/Scenery/HarpoonGrate	Investigation/Scenery		Wall mounted and held in place with security bolts.	装在墙上，用安全螺栓固定。
+Investigation/Scenery/HarpoonGrateBatclaw	Investigation/Scenery		Wall mounted and held in place with security bolts.	装在墙上，用安全螺栓固定。
+Investigation/Scenery/HarpoonGrateSpeech	Investigation/Scenery		Wall mounted and held in place with security bolts.	装在墙上，用安全螺栓固定。
+Investigation/Scenery/HarpoonGrateTitle	Investigation/Scenery		Ventilation Cover	通风口盖板
+Investigation/Scenery/HarpoonWall	Investigation/Scenery		Out of reach.	够不到。
+Investigation/Scenery/HarpoonWallTitle	Investigation/Scenery		Structural Weakness	结构脆弱处
+Investigation/Scenery/JOKERDisruptBox	Investigation/Scenery		Security protocol corrupted by the Joker. Device will be significantly more difficult to bypass.	安保协议被小丑破坏了。绕过该装置的难度会大大增加。
+Investigation/Scenery/JOKERDisruptBoxTitle	Investigation/Scenery		Corrupt Security Control Box	被破坏的安保控制盒
+Investigation/Scenery/JokerToxinCylinder	Investigation/Scenery		A cylinder of the deadly chemical created by the Joker. Attacks the nervous system, causing a slow, painful death.	一罐小丑制造的致命化学品。会攻击神经系统，使人缓慢而痛苦地死去。
+Investigation/Scenery/JokerToxinCylinderTitle	Investigation/Scenery		Joker Toxin Cylinder	小丑毒素罐
+Investigation/Scenery/StainedGlass	Investigation/Scenery		Imitation glass floor designed to blend in with Arkham decor.	仿制的玻璃地板，设计上与阿卡姆的装饰融为一体。
+Investigation/Scenery/StainedGlassTitle	Investigation/Scenery		Reinforced Glass Floor	强化玻璃地板
+Investigation/Scenery/VantagePoint	Investigation/Scenery		Gargoyles provide a suitable vantage point from which to survey a room.	石像鬼是合适的制高点，可以从上面观察整个房间。
+Investigation/Scenery/VantagePointBomb	Investigation/Scenery		Booby-trapped gargoyle. Rigged with a short-fuse proximity explosive.	装有诡雷的石像鬼。上面接了短引信的感应炸药。
+Investigation/Scenery/VantagePointDestroy	Investigation/Scenery		Destroyed by the Joker's booby trap.	被小丑的诡雷炸毁。
+Investigation/Scenery/VantagePointDestroyTitle	Investigation/Scenery		Destroyed Vantage Point	损毁的制高点
+Investigation/Scenery/VantagePointTitle	Investigation/Scenery		Vantage Point	制高点
+Investigation/Scenery/BatSignal	Investigation/Scenery		To be used in times of need and darkness.	危难和黑暗之时使用。
+Investigation/Scenery/BatSignalTitle	Investigation/Scenery		The Bat-Signal	蝙蝠信号灯
+Investigation/Scenery/BreakableGlass	Investigation/Scenery		Non-reinforced glass can be broken with enough force.	未经加固的玻璃，用足够的力量就能打碎。
+Investigation/Scenery/BreakableGlassTitle	Investigation/Scenery		Fragile Glass	易碎玻璃
+Investigation/Scenery/Chandelier	Investigation/Scenery		Hanging by a fiber rope. The rope is at the limit of its tensile strength.	用纤维绳吊着。绳子的抗拉强度已到极限。
+Investigation/Scenery/ChandelierTitle	Investigation/Scenery		Chandelier	枝形吊灯
+Investigation/Scenery/CounterWeight	Investigation/Scenery		Structurally weak, should collapse with a controlled explosion.	结构脆弱，受到可控爆炸应该就会坍塌。
+Investigation/Scenery/CounterWeightTitle	Investigation/Scenery		Elevator Counterweight	电梯配重
+Investigation/Scenery/DisruptBox	Investigation/Scenery		Developed by WayneTech, these control points are considered hack-proof. Security sub systems designed by Lucius Fox.	由韦恩科技研发，这些控制点号称无法破解。安保子系统由卢修斯·福克斯设计。
+Investigation/Scenery/DisruptBoxTimed	Investigation/Scenery		A safety measure that resets power after a short circuit has occurred.	一种安全措施，短路以后会重新接通电源。
+Investigation/Scenery/DisruptBoxTimedTitle	Investigation/Scenery		Power Control Override	电源控制器
+Investigation/Scenery/DisruptBoxTitle	Investigation/Scenery		Security Gate Control	安保闸门控制器
+Investigation/Scenery/DisruptBoxTitlePump	Investigation/Scenery		Pump Control	水泵控制器
+Investigation/Scenery/DisruptDISABLEBox	Investigation/Scenery		Developed by WayneTech, these control points are considered hack-proof. Currently inactive.	由韦恩科技研发，这些控制点号称无法破解。目前未启用。
+Investigation/Scenery/FloorGrate	Investigation/Scenery		Access points for maintenance tunnels.	检修通道的入口。
+Investigation/Scenery/FloorGrateTitle	Investigation/Scenery		Floor Grate	地板格栅
+Investigation/Scenery/GASDisruptBox	Investigation/Scenery		Modified to release Joker Toxin if tampered with. Caution advised.	经过改装，一旦乱动就会释放小丑毒素。请小心。

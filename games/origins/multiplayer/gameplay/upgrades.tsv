@@ -1,0 +1,55 @@
+id	scene	speaker	en	zh
+online/PC/AbilityNames/AbilityBack	PC/AbilityNames		Back	返回
+online/PC/AbilityNames/AbilityCapeStunSecondaryGadget	PC/AbilityNames		Cape Stun/Gadget Secondary Feature	披风击晕/装备次要功能
+online/PC/AbilityNames/AbilityComboBatSwarm	PC/AbilityNames		Special Combo Bat Swarm	特殊技：蝠群
+online/PC/AbilityNames/AbilityComboTakedown	PC/AbilityNames		Special Combo Takedown	特殊技：击倒
+online/PC/AbilityNames/AbilityCounterAimGadget	PC/AbilityNames		Counter/Takedown/Aim Gadget	反击/击倒/瞄准装备
+online/PC/AbilityNames/AbilityCrouch	PC/AbilityNames		Crouch	蹲下
+online/PC/AbilityNames/AbilityDetectiveMode	PC/AbilityNames		Detective Mode	侦探模式
+online/PC/AbilityNames/AbilityDisarmAndDestroy	PC/AbilityNames		Special Combo Disarm and Destroy	特殊技：缴械并摧毁
+online/PC/AbilityNames/AbilityForward	PC/AbilityNames		Forward	前进
+online/PC/AbilityNames/AbilityGrapple	PC/AbilityNames		Grapple	抓钩
+online/PC/AbilityNames/AbilityLeft	PC/AbilityNames		Left	向左
+online/PC/AbilityNames/AbilityMultiGroundTakedown	PC/AbilityNames		Special Combo Multi Ground Takedown	特殊技：群体地面击倒
+online/PC/AbilityNames/AbilityNextGadget	PC/AbilityNames		Next Gadget	下一件装备
+online/PC/AbilityNames/AbilityPreviousGadget	PC/AbilityNames		Previous Gadget	上一件装备
+online/PC/AbilityNames/AbilityPushToTalk	PC/AbilityNames		Push to Talk	按键通话
+online/PC/AbilityNames/AbilityRight	PC/AbilityNames		Right	向右
+online/PC/AbilityNames/AbilityRunGlideUse	PC/AbilityNames		Run/Glide/Use	奔跑/滑翔/使用
+online/PC/AbilityNames/AbilityScoreboard	PC/AbilityNames		Scoreboard	记分板
+online/PC/AbilityNames/AbilitySelectGadget1	PC/AbilityNames		Select Gadget 1	选择装备1
+online/PC/AbilityNames/AbilitySelectGadget10	PC/AbilityNames		Select Gadget 10	选择装备10
+online/PC/AbilityNames/AbilitySelectGadget11	PC/AbilityNames		Select Gadget 11	选择装备11
+online/PC/AbilityNames/AbilitySelectGadget12	PC/AbilityNames		Select Gadget 12	选择装备12
+online/PC/AbilityNames/AbilitySelectGadget2	PC/AbilityNames		Select Gadget 2	选择装备2
+online/PC/AbilityNames/AbilitySelectGadget3	PC/AbilityNames		Select Gadget 3	选择装备3
+online/PC/AbilityNames/AbilitySelectGadget4	PC/AbilityNames		Select Gadget 4	选择装备4
+online/PC/AbilityNames/AbilitySelectGadget5	PC/AbilityNames		Select Gadget 5	选择装备5
+online/PC/AbilityNames/AbilitySelectGadget6	PC/AbilityNames		Select Gadget 6	选择装备6
+online/PC/AbilityNames/AbilitySelectGadget7	PC/AbilityNames		Select Gadget 7	选择装备7
+online/PC/AbilityNames/AbilitySelectGadget8	PC/AbilityNames		Select Gadget 8	选择装备8
+online/PC/AbilityNames/AbilitySelectGadget9	PC/AbilityNames		Select Gadget 9	选择装备9
+online/PC/AbilityNames/AbilityQuickfireGadget1	PC/AbilityNames		Quickfire Gadget 1	速射装备1
+online/PC/AbilityNames/AbilityQuickfireGadget2	PC/AbilityNames		Quickfire Gadget 2	速射装备2
+online/PC/AbilityNames/AbilityQuickfireGadget3	PC/AbilityNames		Quickfire Gadget 3	速射装备3
+online/PC/AbilityNames/AbilityQuickfireGadget4	PC/AbilityNames		Quickfire Gadget 4	速射装备4
+online/PC/AbilityNames/AbilityQuickfireGadget5	PC/AbilityNames		Quickfire Gadget 5	速射装备5
+online/PC/AbilityNames/AbilityQuickfireGadget6	PC/AbilityNames		Quickfire Gadget 6	速射装备6
+online/PC/AbilityNames/AbilityQuickfireGadget11	PC/AbilityNames		Quickfire Gadget 11	速射装备11
+online/PC/AbilityNames/AbilityStrikeUseGadget	PC/AbilityNames		Strike/Use Gadget	打击/使用装备
+online/PC/AbilityNames/AbilityThugAim	PC/AbilityNames		Aim	瞄准
+online/PC/AbilityNames/AbilityThugChangeWeapon	PC/AbilityNames		Change Weapon	更换武器
+online/PC/AbilityNames/AbilityThugCover	PC/AbilityNames		Cover/Item Brake	掩体/物品刹车
+online/PC/AbilityNames/AbilityThugFire	PC/AbilityNames		Fire/Item Fire	开火/物品开火
+online/PC/AbilityNames/AbilityThugGrenade	PC/AbilityNames		Grenade	手榴弹
+online/PC/AbilityNames/AbilityThugHoldBreath	PC/AbilityNames		Hold Breath	屏住呼吸
+online/PC/AbilityNames/AbilityThugItemCancel	PC/AbilityNames		Item Cancel	取消物品
+online/PC/AbilityNames/AbilityThugItemLeft	PC/AbilityNames		Item Left	左侧物品
+online/PC/AbilityNames/AbilityThugItemRight	PC/AbilityNames		Item Right	右侧物品
+online/PC/AbilityNames/AbilityThugMelee	PC/AbilityNames		Melee	近战
+online/PC/AbilityNames/AbilityThugMovement	PC/AbilityNames		Sprint/Evade/Interact/Item Accelerate	冲刺/闪避/互动/物品加速
+online/PC/AbilityNames/AbilityThugReload	PC/AbilityNames		Reload	换弹匣
+online/PC/AbilityNames/AbilityThugZoom	PC/AbilityNames		Zoom	缩放
+online/PC/AbilityNames/AbilityToggleCrouch	PC/AbilityNames		ToggleCrouch	切换蹲姿
+online/PC/AbilityNames/AbilityToggleThugVision	PC/AbilityNames		Enhanced Vision	增强视野
+online/PC/AbilityNames/AbilityZoom	PC/AbilityNames		Zoom	缩放

@@ -1,0 +1,604 @@
+id	scene	speaker	en	zh
+ALL_Bucket_CHAR_GENTHUG01_COLD_Cold_COLD_Cold	CHAR_GENTHUG01/ALL_Bucket_CHAR_GENTHUG01_COLD_Cold	囚犯1	Jeez, it's cold.	天哪，真冷。
+ALL_Bucket_CHAR_GENTHUG01_COLD_Cold_2_COLD_Cold-2	CHAR_GENTHUG01/ALL_Bucket_CHAR_GENTHUG01_COLD_Cold_2	囚犯1	I don't think I've ever been this cold.	我这辈子好像都没这么冷过。
+ALL_Bucket_CHAR_GENTHUG01_COLD_Cold_3_COLD_Cold-3	CHAR_GENTHUG01/ALL_Bucket_CHAR_GENTHUG01_COLD_Cold_3	囚犯1	What's up with this weather?	这天气是怎么回事？
+ALL_Bucket_CHAR_GENTHUG01_COLD_Cold_4_COLD_Cold-4	CHAR_GENTHUG01/ALL_Bucket_CHAR_GENTHUG01_COLD_Cold_4	囚犯1	I can't feel my fingers, I'm so cold.	冷得我手指头都没知觉了。
+ALL_Bucket_CHAR_GENTHUG01_COLD_Cold_5_COLD_Cold-5	CHAR_GENTHUG01/ALL_Bucket_CHAR_GENTHUG01_COLD_Cold_5	囚犯1	It's colder than the snowman's heart out here.	外头比那个雪人的心还冷。
+ALL_Bucket_CHAR_GENTHUG01_COLD_Cold_6_COLD_Cold-6	CHAR_GENTHUG01/ALL_Bucket_CHAR_GENTHUG01_COLD_Cold_6	囚犯1	There's got to be a way to keep warm.	总有办法暖和暖和吧。
+ALL_Bucket_CHAR_GENTHUG01_COLD_Cold_7_COLD_Cold-7	CHAR_GENTHUG01/ALL_Bucket_CHAR_GENTHUG01_COLD_Cold_7	囚犯1	More snow. Great.	又下雪了。好极了。
+ALL_Bucket_CHAR_GENTHUG01_COLD_Cold_8_COLD_Cold-8	CHAR_GENTHUG01/ALL_Bucket_CHAR_GENTHUG01_COLD_Cold_8	囚犯1	How come they didn't give us something to keep us warm when they threw us in here?	他们把咱们扔进来的时候，怎么也不给点保暖的东西？
+ALL_Bucket_CHAR_GENTHUG01_COLD_Cold_9_COLD_Cold-9	CHAR_GENTHUG01/ALL_Bucket_CHAR_GENTHUG01_COLD_Cold_9	囚犯1	Hey, Strange! How 'bout you send us down some kind of coat! We're freezing our asses off down here!	嘿，斯特兰奇！给咱们送几件外套下来怎么样！我们在下面都快冻死了！
+ALL_Bucket_CHAR_GENTHUG01_SeeRiddlerTrophy_03_SeeRiddlerTrophy_03	CHAR_GENTHUG01/ALL_Bucket_CHAR_GENTHUG01_SeeRiddlerTrophy_03	囚犯1	I heard the Riddler was back. Looks like they were right.	我听说谜语人回来了。看来是真的。
+ALL_Bucket_CHAR_GENTHUG01_SeeRiddlerTrophy_11_SeeRiddlerTrophy_11	CHAR_GENTHUG01/ALL_Bucket_CHAR_GENTHUG01_SeeRiddlerTrophy_11	囚犯1	I saw things like these back at the asylum. Riddler left them for Batman.	我在疯人院见过这种东西。是谜语人留给蝙蝠侠的。
+ALL_Bucket_CHAR_GENTHUG01_SeeRiddlerTrophy_13_SeeRiddlerTrophy_13	CHAR_GENTHUG01/ALL_Bucket_CHAR_GENTHUG01_SeeRiddlerTrophy_13	囚犯1	What's wrong with the Riddler freak. Hasn't he got better things to do than just leave green question marks all over Arkham City.	谜语人那怪胎有什么毛病？他就没有更好的事做吗，非要在阿卡姆之城到处留绿色的问号？
+ALL_Bucket_CHAR_GENTHUG01_SeeRiddlerTrophy_14_SeeRiddlerTrophy_14	CHAR_GENTHUG01/ALL_Bucket_CHAR_GENTHUG01_SeeRiddlerTrophy_14	囚犯1	So Riddler's back, huh. Figures. I've seen these weird question marks all over Arkham City.	看来谜语人回来了啊。难怪。我看见阿卡姆之城到处都是这种怪问号。
+JOKER_Bucket_CHAR_GENTHUG01_JOKER_02_02	CHAR_GENTHUG01/JOKER_Bucket_CHAR_GENTHUG01_JOKER_02	囚犯1	Joker wants you to think he's sick. Then, wham! He's gotcha!	小丑就想让你以为他病了。然后，砰！上当了吧！
+ALL_Bucket_CHAR_GENTHUG02_COLD_Cold_COLD_Cold	CHAR_GENTHUG02/ALL_Bucket_CHAR_GENTHUG02_COLD_Cold	囚犯2	Someone turn on the heat.	谁去把暖气打开啊。
+ALL_Bucket_CHAR_GENTHUG02_COLD_Cold_2_COLD_Cold-2	CHAR_GENTHUG02/ALL_Bucket_CHAR_GENTHUG02_COLD_Cold_2	囚犯2	Think I've got frostbite.	我看我长冻疮了。
+ALL_Bucket_CHAR_GENTHUG02_COLD_Cold_3_COLD_Cold-3	CHAR_GENTHUG02/ALL_Bucket_CHAR_GENTHUG02_COLD_Cold_3	囚犯2	Crazy, freakin' weather.	这天气真他妈疯了。
+ALL_Bucket_CHAR_GENTHUG02_COLD_Cold_4_COLD_Cold-4	CHAR_GENTHUG02/ALL_Bucket_CHAR_GENTHUG02_COLD_Cold_4	囚犯2	I can't feel my fingers, I'm so cold.	冷得我手指头都没知觉了。
+ALL_Bucket_CHAR_GENTHUG02_COLD_Cold_5_COLD_Cold-5	CHAR_GENTHUG02/ALL_Bucket_CHAR_GENTHUG02_COLD_Cold_5	囚犯2	Man, I would kill for a cup of joe about now.	天哪，这会儿能有杯咖啡，叫我杀人都行。
+ALL_Bucket_CHAR_GENTHUG02_COLD_Cold_6_COLD_Cold-6	CHAR_GENTHUG02/ALL_Bucket_CHAR_GENTHUG02_COLD_Cold_6	囚犯2	Any chance it could stop snowing, just for one, freakin' minute?	雪能不能停一停，就停他妈一分钟？
+ALL_Bucket_CHAR_GENTHUG02_COLD_Cold_7_COLD_Cold-7	CHAR_GENTHUG02/ALL_Bucket_CHAR_GENTHUG02_COLD_Cold_7	囚犯2	Another beautiful warm day in paradise. Not!	天堂里又是阳光灿烂、暖洋洋的一天。才怪！
+ALL_Bucket_CHAR_GENTHUG02_COLD_Cold_8_COLD_Cold-8	CHAR_GENTHUG02/ALL_Bucket_CHAR_GENTHUG02_COLD_Cold_8	囚犯2	Would it kill someone to give us coats?	给我们几件外套，会死人吗？
+ALL_Bucket_CHAR_GENTHUG02_COLD_Cold_9_COLD_Cold-9	CHAR_GENTHUG02/ALL_Bucket_CHAR_GENTHUG02_COLD_Cold_9	囚犯2	Maybe I could burn something.	没准我可以烧点什么。
+ALL_Bucket_CHAR_GENTHUG02_TEMP_01_TEMP_01	CHAR_GENTHUG02/ALL_Bucket_CHAR_GENTHUG02_TEMP_01	囚犯2	Poison Ivy. I ain't seen that crazy chick since back at the asylum.	毒藤女。从疯人院以后，我就没见过那个疯婆娘了。
+ALL_Bucket_CHAR_GENTHUG02_TEMP_02_TEMP_02	CHAR_GENTHUG02/ALL_Bucket_CHAR_GENTHUG02_TEMP_02	囚犯2	Just got to remember. You see weird ass plants round here and you know you've found Poison Ivy, which is a bad thing.	只要记住。在这附近看见怪里怪气的植物，就是碰上毒藤女了，那可不是好事。
+ALL_Bucket_CHAR_GENTHUG02_TEMP_03_TEMP_03	CHAR_GENTHUG02/ALL_Bucket_CHAR_GENTHUG02_TEMP_03	囚犯2	Someone said they saw Bane round here somewhere.	有人说在这附近看见贝恩了。
+ALL_Bucket_CHAR_GENTHUG02_TEMP_04_TEMP_04	CHAR_GENTHUG02/ALL_Bucket_CHAR_GENTHUG02_TEMP_04	囚犯2	I thought Bane was dead but guess what? He's in this toilet of a city, somewhere.	我还以为贝恩死了，结果你猜怎么着？他就在这座粪坑城里的什么地方。
+ALL_Bucket_CHAR_GENTHUG02_TEMP_05_TEMP_05	CHAR_GENTHUG02/ALL_Bucket_CHAR_GENTHUG02_TEMP_05	囚犯2	Zsasz. That guy gives me the creeps.	萨斯。那家伙让我浑身发毛。
+ALL_Bucket_CHAR_GENTHUG02_TEMP_06_TEMP_06	CHAR_GENTHUG02/ALL_Bucket_CHAR_GENTHUG02_TEMP_06	囚犯2	Why doesn't someone just pick up those phones.	怎么就没人去接那些电话啊。
+ALL_Bucket_CHAR_GENTHUG02_TEMP_07_TEMP_07	CHAR_GENTHUG02/ALL_Bucket_CHAR_GENTHUG02_TEMP_07	囚犯2	Hey, how come the phones still work, anyway?	嘿，这些电话怎么还能用啊？
+ALL_Bucket_CHAR_GENTHUG02_TEMP_08_TEMP_08	CHAR_GENTHUG02/ALL_Bucket_CHAR_GENTHUG02_TEMP_08	囚犯2	No one's seen Wyatt since he went looking for something down in the sewers. Croc got him for sure.	自从怀亚特到下水道去找什么东西，就没人再见过他。他肯定让杀手鳄逮住了。
+ALL_Bucket_CHAR_GENTHUG02_TEMP_09_TEMP_09	CHAR_GENTHUG02/ALL_Bucket_CHAR_GENTHUG02_TEMP_09	囚犯2	The food in this joint tastes like crap. No wonder some of the freaks choose to eat people instead.	这鬼地方的饭吃着像屎。难怪有些怪胎宁可吃人。
+ALL_Bucket_CHAR_GENTHUG02_TEMP_10_TEMP_10	CHAR_GENTHUG02/ALL_Bucket_CHAR_GENTHUG02_TEMP_10	囚犯2	Somewhere there's one big-ass vault full of money and everything else Strange has taken from us. Man, I wish I knew where it was.	有个大得吓人的金库，里面全是钱，还有斯特兰奇从咱们这儿拿走的东西。天哪，我真想知道在哪儿。
+ALL_Bucket_CHAR_GENTHUG02_TEMP_11_TEMP_11	CHAR_GENTHUG02/ALL_Bucket_CHAR_GENTHUG02_TEMP_11	囚犯2	Catwoman needs to be careful. Some of these maniacs ain't seen a woman in years.	猫女可得小心点。这儿有些疯子，好多年没见过女人了。
+ALL_Bucket_CHAR_GENTHUG02_TEMP_12_TEMP_12	CHAR_GENTHUG02/ALL_Bucket_CHAR_GENTHUG02_TEMP_12	囚犯2	I'm not complaining, but Batman ain't been seen for ages. Did someone get lucky and off that freak?	我可不是抱怨，不过好久没人见过蝙蝠侠了。是不是有人走运，把那怪胎干掉了？
+ALL_Bucket_CHAR_GENTHUG02_TEMP_13_TEMP_13	CHAR_GENTHUG02/ALL_Bucket_CHAR_GENTHUG02_TEMP_13	囚犯2	I heard Joker poisoned the Bat. Ha, how'd he manage that?	我听说小丑给那只蝙蝠下了毒。哈，他怎么办到的？
+ALL_Bucket_CHAR_GENTHUG02_TEMP_14_TEMP_14	CHAR_GENTHUG02/ALL_Bucket_CHAR_GENTHUG02_TEMP_14	囚犯2	Can't believe it. Batman and Freeze. Two cold-hearted bastards working together.	真不敢相信。蝙蝠侠和急冻人。两个冷血的混蛋，居然搭伙了。
+ALL_Bucket_CHAR_GENTHUG02_TEMP_15_TEMP_15	CHAR_GENTHUG02/ALL_Bucket_CHAR_GENTHUG02_TEMP_15	囚犯2	With any luck, the Bat's dead by now.	运气好的话，那只蝙蝠这会儿已经死了。
+ALL_Bucket_CHAR_GENTHUG02_TEMP_16_TEMP_16	CHAR_GENTHUG02/ALL_Bucket_CHAR_GENTHUG02_TEMP_16	囚犯2	Joker blew that Vicki Vale reporter lady of the sky. He's still got it.	小丑把那个叫维琪·维尔的女记者从天上打下来了。他宝刀未老啊。
+ALL_Bucket_CHAR_GENTHUG02_TEMP_17_TEMP_17	CHAR_GENTHUG02/ALL_Bucket_CHAR_GENTHUG02_TEMP_17	囚犯2	Can't believe Batman and Freeze were kicking the crap outta each other and I didn't get to see.	真不敢相信，蝙蝠侠和急冻人往死里打，我居然没看着。
+ALL_Bucket_CHAR_GENTHUG02_TEMP_18_TEMP_18	CHAR_GENTHUG02/ALL_Bucket_CHAR_GENTHUG02_TEMP_18	囚犯2	That idiot mayor must regret bad-mouthing the Bat now.	那个白痴市长，现在肯定后悔说那只蝙蝠的坏话了。
+ALL_Bucket_CHAR_GENTHUG02_TEMP_19_TEMP_19	CHAR_GENTHUG02/ALL_Bucket_CHAR_GENTHUG02_TEMP_19	囚犯2	Catwoman and the plant lady. Man, those two are hot.	猫女和那个植物女。天哪，那两个可真辣。
+ALL_Bucket_CHAR_GENTHUG02_TEMP_20_TEMP_20	CHAR_GENTHUG02/ALL_Bucket_CHAR_GENTHUG02_TEMP_20	囚犯2	Why the hell are they shooting at us? What did we do?	他们干吗朝咱们开枪？咱们干什么了？
+ALL_Bucket_CHAR_GENTHUG02_TEMP_21_TEMP_21	CHAR_GENTHUG02/ALL_Bucket_CHAR_GENTHUG02_TEMP_21	囚犯2	They're using the helicopters to kill us all. No one said they could do that.	他们用直升机来杀咱们所有人。可没人说过他们能这么干。
+ALL_Bucket_CHAR_GENTHUG02_TEMP_22_TEMP_22	CHAR_GENTHUG02/ALL_Bucket_CHAR_GENTHUG02_TEMP_22	囚犯2	The Steel Mill's burning. Where are they gonna hit next?	钢铁厂着火了。他们接下来要打哪儿？
+ALL_Bucket_CHAR_GENTHUG02_TEMP_23_TEMP_23	CHAR_GENTHUG02/ALL_Bucket_CHAR_GENTHUG02_TEMP_23	囚犯2	What the hell's going on here? I thought the choppers were watching us, not trying to kill us.	到底怎么回事？我还以为直升机是来监视咱们的，不是来杀咱们的。
+ALL_Bucket_CHAR_GENTHUG02_TEMP_24_TEMP_24	CHAR_GENTHUG02/ALL_Bucket_CHAR_GENTHUG02_TEMP_24	囚犯2	The clown's dead. Never thought I'd see this day.	那个小丑死了。我没想到真有这么一天。
+ALL_Bucket_CHAR_GENTHUG02_TEMP_25_TEMP_25	CHAR_GENTHUG02/ALL_Bucket_CHAR_GENTHUG02_TEMP_25	囚犯2	That bitch Catwoman got all the loot. How come no one told me about it?	猫女那贱人把好东西全拿走了。怎么没人告诉我？
+ALL_Bucket_CHAR_GENTHUG02_TEMP_26_TEMP_26	CHAR_GENTHUG02/ALL_Bucket_CHAR_GENTHUG02_TEMP_26	囚犯2	Joker's not dead. No way.	小丑没死。绝不可能。
+ALL_Bucket_CHAR_GENTHUG02_TEMP_27_TEMP_27	CHAR_GENTHUG02/ALL_Bucket_CHAR_GENTHUG02_TEMP_27	囚犯2	Joker's just playin' Batman. He's not dead. He can't be. Not Joker.	小丑就是在耍蝙蝠侠。他没死。不可能死。小丑不会死的。
+ALL_Bucket_CHAR_GENTHUG02_TEMP_28_TEMP_28	CHAR_GENTHUG02/ALL_Bucket_CHAR_GENTHUG02_TEMP_28	囚犯2	Two Joker's? How do we know there ain't a third?	两个小丑？咱们怎么知道没有第三个？
+ALL_Bucket_CHAR_GENTHUG02_TEMP_29_TEMP_29	CHAR_GENTHUG02/ALL_Bucket_CHAR_GENTHUG02_TEMP_29	囚犯2	Sky looks so much better when it's not full of helicopters that are all trying to kill us.	天上没有那么多想杀了咱们的直升机，看着好多了。
+ALL_Bucket_CHAR_GENTHUG02_TEMP_30_TEMP_30	CHAR_GENTHUG02/ALL_Bucket_CHAR_GENTHUG02_TEMP_30	囚犯2	Strange tried to kill us all. I'm glad he's dead.	斯特兰奇想把咱们全杀了。他死了，我很高兴。
+ALL_Bucket_CHAR_GENTHUG02_TEMP_31_TEMP_31	CHAR_GENTHUG02/ALL_Bucket_CHAR_GENTHUG02_TEMP_31	囚犯2	Everyone's dying 'round here. Strange, then Joker. Who's going to be next?	这儿人人都在死。先是斯特兰奇，再是小丑。下一个会是谁？
+ALL_Bucket_CHAR_GENTHUG02_TEMP_32_TEMP_32	CHAR_GENTHUG02/ALL_Bucket_CHAR_GENTHUG02_TEMP_32	囚犯2	So Strange is dead. Good. Serves the son of a bitch right.	这么说，斯特兰奇死了。很好。那混蛋活该。
+ALL_Bucket_CHAR_GENTHUG02_TEMP_33_TEMP_33	CHAR_GENTHUG02/ALL_Bucket_CHAR_GENTHUG02_TEMP_33	囚犯2	When that damn tower exploded, I thought we were all going to die.	那座破塔爆炸的时候，我还以为咱们全都得死。
+ALL_Bucket_CHAR_GENTHUG02_TEMP_34_TEMP_34	CHAR_GENTHUG02/ALL_Bucket_CHAR_GENTHUG02_TEMP_34	囚犯2	What are they waiting for? They got to build another prison or what?	他们还等什么？他们是得再造座监狱还是怎么着？
+ALL_Bucket_CHAR_GENTHUG02_TEMP_35_TEMP_35	CHAR_GENTHUG02/ALL_Bucket_CHAR_GENTHUG02_TEMP_35	囚犯2	Who's in charge of this place now? Maybe I can try getting out of here.	现在这地方归谁管？没准我可以试试出去。
+ALL_Bucket_CHAR_GENTHUG02_TEMP_36_TEMP_36	CHAR_GENTHUG02/ALL_Bucket_CHAR_GENTHUG02_TEMP_36	囚犯2	They'll move us somewhere else. They won't let us stay here long.	他们会把咱们转到别处去。不会让咱们在这儿待太久。
+ALL_Bucket_CHAR_GENTHUG02_TEMP_37_TEMP_37	CHAR_GENTHUG02/ALL_Bucket_CHAR_GENTHUG02_TEMP_37	囚犯2	Is Blackgate still even open? Isn't it a shopping mall now?	黑门监狱还开着吗？不是改成购物中心了吗？
+ALL_Bucket_CHAR_GENTHUG02_TEMP_100_TEMP_100	CHAR_GENTHUG02/ALL_Bucket_CHAR_GENTHUG02_TEMP_100	囚犯2	I used to play down this way when I was a kid. Place hasn't really changed much.	我小时候常来这一带玩。这地方其实没怎么变。
+ALL_Bucket_CHAR_GENTHUG02_TEMP_101_TEMP_101	CHAR_GENTHUG02/ALL_Bucket_CHAR_GENTHUG02_TEMP_101	囚犯2	What's the deal with all the new weapons those TYGER creeps are using. They're insane.	那些TYGER的怪胎用的新武器是怎么回事？真够疯狂的。
+ALL_Bucket_CHAR_GENTHUG02_TEMP_102_TEMP_102	CHAR_GENTHUG02/ALL_Bucket_CHAR_GENTHUG02_TEMP_102	囚犯2	Wonder if the Scarecrow made it here? Every other freak did.	不知道稻草人来了没有？别的怪胎可都来了。
+ALL_Bucket_CHAR_GENTHUG02_TEMP_103_TEMP_103	CHAR_GENTHUG02/ALL_Bucket_CHAR_GENTHUG02_TEMP_103	囚犯2	Was that the old warden? I thought he was mayor now. No way could Strange get the Mayor of Gotham freakin' City sent in here.	刚才那是以前的院长吗？我还以为他现在是市长呢。斯特兰奇不可能把他妈的哥谭市长弄进来吧。
+ALL_Bucket_CHAR_GENTHUG02_TEMP_104_TEMP_104	CHAR_GENTHUG02/ALL_Bucket_CHAR_GENTHUG02_TEMP_104	囚犯2	There are cameras everywhere. They can see everything we do but it's like they don't care.	到处都是摄像头。咱们干什么他们都看得见，可他们好像根本不在乎。
+ALL_Bucket_CHAR_GENTHUG02_TEMP_105_TEMP_105	CHAR_GENTHUG02/ALL_Bucket_CHAR_GENTHUG02_TEMP_105	囚犯2	The Catwoman is one hot piece. She could do whatever she wants to me. Won't see me complaining.	那个猫女真是个尤物。她想对我干什么都行。我绝不抱怨。
+JOKER_Bucket_CHAR_GENTHUG02_TEMP_46_TEMP_46	CHAR_GENTHUG02/JOKER_Bucket_CHAR_GENTHUG02_TEMP_46	囚犯2	Joker's looking really bad.	小丑的脸色真的很差。
+JOKER_Bucket_CHAR_GENTHUG02_TEMP_47_TEMP_47	CHAR_GENTHUG02/JOKER_Bucket_CHAR_GENTHUG02_TEMP_47	囚犯2	Joker looks like someone dipped him in acid.	小丑看着像被人在酸液里泡过。
+JOKER_Bucket_CHAR_GENTHUG02_TEMP_48_TEMP_48	CHAR_GENTHUG02/JOKER_Bucket_CHAR_GENTHUG02_TEMP_48	囚犯2	Harley's already acting weird. If the Joker dies, what'll she do?	哈莉已经不大正常了。要是小丑死了，她会干出什么来？
+JOKER_Bucket_CHAR_GENTHUG02_TEMP_49_TEMP_49	CHAR_GENTHUG02/JOKER_Bucket_CHAR_GENTHUG02_TEMP_49	囚犯2	I'm steering way out the way when it comes to a grieving Harley Quinn.	一个死了男人的哈莉·奎茵，我可得躲远点。
+JOKER_Bucket_CHAR_GENTHUG02_TEMP_50_TEMP_50	CHAR_GENTHUG02/JOKER_Bucket_CHAR_GENTHUG02_TEMP_50	囚犯2	No way can I work for Harley if Joker's not around. I may need to go beg Two-Face for a job.	小丑要是不在了，我绝不能给哈莉干活。没准我得去求双面人赏口饭吃。
+JOKER_Bucket_CHAR_GENTHUG02_TEMP_51_TEMP_51	CHAR_GENTHUG02/JOKER_Bucket_CHAR_GENTHUG02_TEMP_51	囚犯2	I can't keep up round here. Is Freeze still working for Joker or what?	这儿的事我都跟不上了。急冻人到底还给不给小丑干活？
+JOKER_Bucket_CHAR_GENTHUG02_TEMP_52_TEMP_52	CHAR_GENTHUG02/JOKER_Bucket_CHAR_GENTHUG02_TEMP_52	囚犯2	No way was Batman really helpin' out the Joker.	蝙蝠侠绝不可能真的在帮小丑。
+JOKER_Bucket_CHAR_GENTHUG02_TEMP_53_TEMP_53	CHAR_GENTHUG02/JOKER_Bucket_CHAR_GENTHUG02_TEMP_53	囚犯2	If Joker really poisoned the Bat, then that is the funniest thing I heard in years.	要是小丑真给那只蝙蝠下了毒，那是我这些年听过最好笑的事。
+JOKER_Bucket_CHAR_GENTHUG02_TEMP_54_TEMP_54	CHAR_GENTHUG02/JOKER_Bucket_CHAR_GENTHUG02_TEMP_54	囚犯2	Batman ain't getting past me to Freeze. I'll kill him for the Joker.	蝙蝠侠别想从我这儿过去找急冻人。我要替小丑宰了他。
+JOKER_Bucket_CHAR_GENTHUG02_TEMP_55_TEMP_55	CHAR_GENTHUG02/JOKER_Bucket_CHAR_GENTHUG02_TEMP_55	囚犯2	Next we'll show that ugly-faced, ex-DA who's really in charge.	接下来，咱们就让那个丑脸前检察官看看，到底谁说了算。
+JOKER_Bucket_CHAR_GENTHUG02_TEMP_56_TEMP_56	CHAR_GENTHUG02/JOKER_Bucket_CHAR_GENTHUG02_TEMP_56	囚犯2	Joker's always one step ahead of Batman. No one really knows what's going on in that head of his.	小丑总是比蝙蝠侠快一步。谁也不知道，他脑袋里到底在想什么。
+JOKER_Bucket_CHAR_GENTHUG02_TEMP_57_TEMP_57	CHAR_GENTHUG02/JOKER_Bucket_CHAR_GENTHUG02_TEMP_57	囚犯2	Freeze won't dare attack while we've got his old lady.	只要他老婆在咱们手里，急冻人就不敢动手。
+JOKER_Bucket_CHAR_GENTHUG02_TEMP_58_TEMP_58	CHAR_GENTHUG02/JOKER_Bucket_CHAR_GENTHUG02_TEMP_58	囚犯2	I can't believe it. Harley got that cure from Batman. What a loser.	我真不敢相信。哈莉从蝙蝠侠手里抢来了解药。他可真窝囊。
+JOKER_Bucket_CHAR_GENTHUG02_TEMP_59_TEMP_59	CHAR_GENTHUG02/JOKER_Bucket_CHAR_GENTHUG02_TEMP_59	囚犯2	How the hell did Batman just take us out like we're nothing?	蝙蝠侠怎么放倒咱们，就跟玩儿似的？
+JOKER_Bucket_CHAR_GENTHUG02_TEMP_60_TEMP_60	CHAR_GENTHUG02/JOKER_Bucket_CHAR_GENTHUG02_TEMP_60	囚犯2	Soon, Arkham City will burn taking us all down with it.	很快，阿卡姆之城就会烧起来，咱们全得跟着完蛋。
+JOKER_Bucket_CHAR_GENTHUG02_TEMP_61_TEMP_61	CHAR_GENTHUG02/JOKER_Bucket_CHAR_GENTHUG02_TEMP_61	囚犯2	Joker looks fine. Maybe he was never ill.	小丑看着挺好的。没准他根本就没病。
+JOKER_Bucket_CHAR_GENTHUG02_TEMP_62_TEMP_62	CHAR_GENTHUG02/JOKER_Bucket_CHAR_GENTHUG02_TEMP_62	囚犯2	Maybe Joker just did that thing to his face with makeup or something. He's fooled everyone.	没准小丑脸上那东西是拿化妆弄的。他把所有人都骗了。
+JOKER_Bucket_CHAR_GENTHUG02_TEMP_63_TEMP_63	CHAR_GENTHUG02/JOKER_Bucket_CHAR_GENTHUG02_TEMP_63	囚犯2	No one will dare take us on.	没人敢来惹咱们。
+JOKER_Bucket_CHAR_GENTHUG02_TEMP_64_TEMP_64	CHAR_GENTHUG02/JOKER_Bucket_CHAR_GENTHUG02_TEMP_64	囚犯2	I don't know how Joker got hold of these TYGER guns, but I like his style.	我不知道小丑怎么弄到这些TYGER枪的，不过我喜欢他的作风。
+JOKER_Bucket_CHAR_GENTHUG02_TEMP_65_TEMP_65	CHAR_GENTHUG02/JOKER_Bucket_CHAR_GENTHUG02_TEMP_65	囚犯2	Batman's nowhere to be found.	哪儿都找不到蝙蝠侠。
+JOKER_Bucket_CHAR_GENTHUG02_TEMP_66_TEMP_66	CHAR_GENTHUG02/JOKER_Bucket_CHAR_GENTHUG02_TEMP_66	囚犯2	An immortal Joker? I'm not sure that's such a good idea after all.	永生的小丑？我倒觉得，这未必是什么好主意。
+JOKER_Bucket_CHAR_GENTHUG02_TEMP_67_TEMP_67	CHAR_GENTHUG02/JOKER_Bucket_CHAR_GENTHUG02_TEMP_67	囚犯2	Joker's schooled the Bat.	小丑好好教训了那只蝙蝠。
+JOKER_Bucket_CHAR_GENTHUG02_TEMP_68_TEMP_68	CHAR_GENTHUG02/JOKER_Bucket_CHAR_GENTHUG02_TEMP_68	囚犯2	Everyone will know my name when I drag Batman's bloody corpse to the boss.	等我把蝙蝠侠血淋淋的尸体拖到老大面前，人人都会知道我的名字。
+JOKER_Bucket_CHAR_GENTHUG02_TEMP_69_TEMP_69	CHAR_GENTHUG02/JOKER_Bucket_CHAR_GENTHUG02_TEMP_69	囚犯2	Was that woman really Batman's girlfriend? Where'd he find time for a woman?	那个女的真是蝙蝠侠的女朋友？他哪有时间找女人啊？
+JOKER_Bucket_CHAR_GENTHUG02_TEMP_70_TEMP_70	CHAR_GENTHUG02/JOKER_Bucket_CHAR_GENTHUG02_TEMP_70	囚犯2	Joker's going to live forever. You hear that? Forever!	小丑要永远活下去了。你听见没有？永远！
+JOKER_Bucket_CHAR_GENTHUG02_TEMP_71_TEMP_71	CHAR_GENTHUG02/JOKER_Bucket_CHAR_GENTHUG02_TEMP_71	囚犯2	Joker will make us all immortal. I know he will.	小丑会让咱们全都永生的。我知道他会。
+JOKER_Bucket_CHAR_GENTHUG02_TEMP_72_TEMP_72	CHAR_GENTHUG02/JOKER_Bucket_CHAR_GENTHUG02_TEMP_72	囚犯2	Harley's gone nuts. She just keeps crying.	哈莉疯了。她一直在哭。
+JOKER_Bucket_CHAR_GENTHUG02_TEMP_73_TEMP_73	CHAR_GENTHUG02/JOKER_Bucket_CHAR_GENTHUG02_TEMP_73	囚犯2	I don't know what to do. It's all turned to crap.	我不知道该怎么办。全变成一坨屎了。
+JOKER_Bucket_CHAR_GENTHUG02_TEMP_74_TEMP_74	CHAR_GENTHUG02/JOKER_Bucket_CHAR_GENTHUG02_TEMP_74	囚犯2	Harley hasn't been seen since Joker died. I heard she's just rocking back and forwards with that crazy doll thing Joker used to play with.	小丑死了以后，就没人见过哈莉。我听说她抱着小丑以前玩的那个疯娃娃，一直前后晃。
+JOKER_Bucket_CHAR_GENTHUG02_TEMP_75_TEMP_75	CHAR_GENTHUG02/JOKER_Bucket_CHAR_GENTHUG02_TEMP_75	囚犯2	Man, has that stupid bitch not run out of tears yet?	天哪，那个蠢婆娘的眼泪怎么还没流干啊？
+PENGUIN_Bucket_CHAR_GENTHUG02_TEMP_76_TEMP_76	CHAR_GENTHUG02/PENGUIN_Bucket_CHAR_GENTHUG02_TEMP_76	囚犯2	Penguin has all the best gear.	最好的装备都在企鹅人手里。
+PENGUIN_Bucket_CHAR_GENTHUG02_TEMP_78_TEMP_78	CHAR_GENTHUG02/PENGUIN_Bucket_CHAR_GENTHUG02_TEMP_78	囚犯2	That monster Penguin's got under that place stinks like it's been dead for a hundred years.	企鹅人关在下面的那个怪物，臭得像死了一百年似的。
+PENGUIN_Bucket_CHAR_GENTHUG02_TEMP_79_TEMP_79	CHAR_GENTHUG02/PENGUIN_Bucket_CHAR_GENTHUG02_TEMP_79	囚犯2	Batman won't get anywhere near this place.	蝙蝠侠别想靠近这地方。
+PENGUIN_Bucket_CHAR_GENTHUG02_TEMP_80_TEMP_80	CHAR_GENTHUG02/PENGUIN_Bucket_CHAR_GENTHUG02_TEMP_80	囚犯2	We need to strike back. Teach the clown a lesson.	咱们得还击。给那个小丑一点教训。
+PENGUIN_Bucket_CHAR_GENTHUG02_TEMP_81_TEMP_81	CHAR_GENTHUG02/PENGUIN_Bucket_CHAR_GENTHUG02_TEMP_81	囚犯2	How come Penguin keeps all those trophies of his? It's just weird and creepy.	企鹅人干吗留着他那么多战利品？又怪又瘆人。
+PENGUIN_Bucket_CHAR_GENTHUG02_TEMP_82_TEMP_82	CHAR_GENTHUG02/PENGUIN_Bucket_CHAR_GENTHUG02_TEMP_82	囚犯2	Zsasz broke out of his case. Freak could be anywhere.	萨斯从他的柜子里逃出去了。那怪胎哪儿都有可能。
+PENGUIN_Bucket_CHAR_GENTHUG02_TEMP_83_TEMP_83	CHAR_GENTHUG02/PENGUIN_Bucket_CHAR_GENTHUG02_TEMP_83	囚犯2	If I take Bruce Wayne back to the Penguin, I'll be made.	我要是把布鲁斯·韦恩带回去给企鹅人，就发达了。
+PENGUIN_Bucket_CHAR_GENTHUG02_TEMP_84_TEMP_84	CHAR_GENTHUG02/PENGUIN_Bucket_CHAR_GENTHUG02_TEMP_84	囚犯2	Penguin's got some weird crap in that museum of his.	企鹅人那座博物馆里，有些怪东西。
+PENGUIN_Bucket_CHAR_GENTHUG02_TEMP_85_TEMP_85	CHAR_GENTHUG02/PENGUIN_Bucket_CHAR_GENTHUG02_TEMP_85	囚犯2	We need to fight back now and stop Two-Face.	咱们现在就得还击，拦住双面人。
+PENGUIN_Bucket_CHAR_GENTHUG02_TEMP_86_TEMP_86	CHAR_GENTHUG02/PENGUIN_Bucket_CHAR_GENTHUG02_TEMP_86	囚犯2	Only way to join Penguin is to fight. Weeds out the runts.	要跟企鹅人，只有打架这一条路。把软蛋都筛出去。
+PENGUIN_Bucket_CHAR_GENTHUG02_TEMP_87_TEMP_87	CHAR_GENTHUG02/PENGUIN_Bucket_CHAR_GENTHUG02_TEMP_87	囚犯2	Penguin only takes the best. Like me.	企鹅人只要最好的。比如我。
+PENGUIN_Bucket_CHAR_GENTHUG02_TEMP_88_TEMP_88	CHAR_GENTHUG02/PENGUIN_Bucket_CHAR_GENTHUG02_TEMP_88	囚犯2	Man, I want a taste of what goes on in that VIP Lounge.	天哪，那个贵宾室里的好事，我也想尝尝。
+PENGUIN_Bucket_CHAR_GENTHUG02_TEMP_89_TEMP_89	CHAR_GENTHUG02/PENGUIN_Bucket_CHAR_GENTHUG02_TEMP_89	囚犯2	Penguin's got it all. You name it, he'll get it.	企鹅人什么都有。你说得出来的，他都能弄到。
+PENGUIN_Bucket_CHAR_GENTHUG02_TEMP_90_TEMP_90	CHAR_GENTHUG02/PENGUIN_Bucket_CHAR_GENTHUG02_TEMP_90	囚犯2	Is there anything Penguin can't get? I doubt it.	还有什么是企鹅人弄不到的吗？我看没有。
+PENGUIN_Bucket_CHAR_GENTHUG02_TEMP_91_TEMP_91	CHAR_GENTHUG02/PENGUIN_Bucket_CHAR_GENTHUG02_TEMP_91	囚犯2	Freeze is just the bargaining chip we need.	急冻人正是咱们需要的筹码。
+PENGUIN_Bucket_CHAR_GENTHUG02_TEMP_92_TEMP_92	CHAR_GENTHUG02/PENGUIN_Bucket_CHAR_GENTHUG02_TEMP_92	囚犯2	Without Freeze, I hear Joker don't stand a chance.	我听说，没有急冻人，小丑一点机会都没有。
+PENGUIN_Bucket_CHAR_GENTHUG02_TEMP_93_TEMP_93	CHAR_GENTHUG02/PENGUIN_Bucket_CHAR_GENTHUG02_TEMP_93	囚犯2	Cobblepot's taken all Freezes weapons. There's got to be a joke in there somewhere.	科波特拿走了急冻人所有的武器。这里头肯定能编出个笑话来。
+PENGUIN_Bucket_CHAR_GENTHUG02_TEMP_94_TEMP_94	CHAR_GENTHUG02/PENGUIN_Bucket_CHAR_GENTHUG02_TEMP_94	囚犯2	Can't wait 'til that dirty clown takes his last breath.	真等不及那个脏小丑咽下最后一口气。
+PENGUIN_Bucket_CHAR_GENTHUG02_TEMP_95_TEMP_95	CHAR_GENTHUG02/PENGUIN_Bucket_CHAR_GENTHUG02_TEMP_95	囚犯2	How the hell did this happen? Penguin's down, what now?	怎么会这样？企鹅人倒了，现在怎么办？
+PENGUIN_Bucket_CHAR_GENTHUG02_TEMP_96_TEMP_96	CHAR_GENTHUG02/PENGUIN_Bucket_CHAR_GENTHUG02_TEMP_96	囚犯2	Two-Face or Joker? What kind of choice is that?	双面人还是小丑？这算什么选择啊？
+PENGUIN_Bucket_CHAR_GENTHUG02_TEMP_97_TEMP_97	CHAR_GENTHUG02/PENGUIN_Bucket_CHAR_GENTHUG02_TEMP_97	囚犯2	Penguin hasn't been seen in hours. What the hell did the Bat do to him?	好几个小时没人见过企鹅人了。那只蝙蝠到底把他怎么了？
+PENGUIN_Bucket_CHAR_GENTHUG02_TEMP_98_TEMP_98	CHAR_GENTHUG02/PENGUIN_Bucket_CHAR_GENTHUG02_TEMP_98	囚犯2	Penguin's gone. We're screwed.	企鹅人不在了。咱们完蛋了。
+PENGUIN_Bucket_CHAR_GENTHUG02_TEMP_99_TEMP_99	CHAR_GENTHUG02/PENGUIN_Bucket_CHAR_GENTHUG02_TEMP_99	囚犯2	That crazy ninja cut off three people's heads when we tried to catch her. My buddy lost a leg. No way am I going anywhere near that weird bitch again.	咱们去抓那个疯忍者的时候，她砍了三个人的脑袋。我兄弟没了一条腿。我可绝不会再靠近那个怪女人。
+TWOFACE_Bucket_CHAR_GENTHUG02_TEMP_38_TEMP_38	CHAR_GENTHUG02/TWOFACE_Bucket_CHAR_GENTHUG02_TEMP_38	囚犯2	Penguin is nothin'.	企鹅人什么都不是。
+TWOFACE_Bucket_CHAR_GENTHUG02_TEMP_39_TEMP_39	CHAR_GENTHUG02/TWOFACE_Bucket_CHAR_GENTHUG02_TEMP_39	囚犯2	Penguin should be stuffed in that stinkin' museum of his.	企鹅人该给做成标本，摆进他那座臭博物馆里。
+TWOFACE_Bucket_CHAR_GENTHUG02_TEMP_40_TEMP_40	CHAR_GENTHUG02/TWOFACE_Bucket_CHAR_GENTHUG02_TEMP_40	囚犯2	The boss wants Catwoman shot on site. I'm cool with that.	老大要咱们见到猫女就开枪。我没意见。
+TWOFACE_Bucket_CHAR_GENTHUG02_TEMP_41_TEMP_41	CHAR_GENTHUG02/TWOFACE_Bucket_CHAR_GENTHUG02_TEMP_41	囚犯2	Bet Joker feels pretty stupid now. He's gonna die in that rust bucket of a steel mill.	小丑现在肯定觉得自己挺蠢的。他要死在他那座破铜烂铁的钢铁厂里了。
+TWOFACE_Bucket_CHAR_GENTHUG02_TEMP_42_TEMP_42	CHAR_GENTHUG02/TWOFACE_Bucket_CHAR_GENTHUG02_TEMP_42	囚犯2	How the hell did Penguin get all those guns? It's insane.	企鹅人到底怎么弄到那么多枪的？太疯狂了。
+TWOFACE_Bucket_CHAR_GENTHUG02_TEMP_43_TEMP_43	CHAR_GENTHUG02/TWOFACE_Bucket_CHAR_GENTHUG02_TEMP_43	囚犯2	Joker's gone. Now it's time for Two-Face to take back Arkham City.	小丑没了。现在该双面人来夺回阿卡姆之城了。
+TWOFACE_Bucket_CHAR_GENTHUG02_TEMP_44_TEMP_44	CHAR_GENTHUG02/TWOFACE_Bucket_CHAR_GENTHUG02_TEMP_44	囚犯2	Joker's losers will beg us for mercy and the boss will just toss that coin.	小丑的那帮废物会来求我们开恩，老大就会抛一抛硬币。
+TWOFACE_Bucket_CHAR_GENTHUG02_TEMP_45_TEMP_45	CHAR_GENTHUG02/TWOFACE_Bucket_CHAR_GENTHUG02_TEMP_45	囚犯2	Joker's dead and the boss is laughing.	小丑死了，老大在笑呢。
+ALL_Bucket_CHAR_GENTHUG03_COLD_Cold_COLD_Cold	CHAR_GENTHUG03/ALL_Bucket_CHAR_GENTHUG03_COLD_Cold	囚犯3	Jeez, it's cold.	天哪，真冷。
+ALL_Bucket_CHAR_GENTHUG03_COLD_Cold_2_COLD_Cold-2	CHAR_GENTHUG03/ALL_Bucket_CHAR_GENTHUG03_COLD_Cold_2	囚犯3	I don't think I've ever been this cold.	我这辈子好像都没这么冷过。
+ALL_Bucket_CHAR_GENTHUG03_COLD_Cold_3_COLD_Cold-3	CHAR_GENTHUG03/ALL_Bucket_CHAR_GENTHUG03_COLD_Cold_3	囚犯3	What's up with this weather?	这天气是怎么回事？
+ALL_Bucket_CHAR_GENTHUG03_COLD_Cold_4_COLD_Cold-4	CHAR_GENTHUG03/ALL_Bucket_CHAR_GENTHUG03_COLD_Cold_4	囚犯3	I can't feel my fingers, I'm so cold.	冷得我手指头都没知觉了。
+ALL_Bucket_CHAR_GENTHUG03_COLD_Cold_5_COLD_Cold-5	CHAR_GENTHUG03/ALL_Bucket_CHAR_GENTHUG03_COLD_Cold_5	囚犯3	What I wouldn't give for a hot cup a coffee right now.	这会儿要能有杯热咖啡，让我拿什么换都行。
+ALL_Bucket_CHAR_GENTHUG03_COLD_Cold_6_COLD_Cold-6	CHAR_GENTHUG03/ALL_Bucket_CHAR_GENTHUG03_COLD_Cold_6	囚犯3	Got to find some way to get warmed up.	得想个办法暖和暖和。
+ALL_Bucket_CHAR_GENTHUG03_COLD_Cold_7_COLD_Cold-7	CHAR_GENTHUG03/ALL_Bucket_CHAR_GENTHUG03_COLD_Cold_7	囚犯3	More snow. Great.	又下雪了。好极了。
+ALL_Bucket_CHAR_GENTHUG03_COLD_Cold_8_COLD_Cold-8	CHAR_GENTHUG03/ALL_Bucket_CHAR_GENTHUG03_COLD_Cold_8	囚犯3	How come they didn't give us something to keep warm in when they threw us in here?	他们把咱们扔进来的时候，怎么也不给点保暖的东西？
+ALL_Bucket_CHAR_GENTHUG03_COLD_Cold_9_COLD_Cold-9	CHAR_GENTHUG03/ALL_Bucket_CHAR_GENTHUG03_COLD_Cold_9	囚犯3	Hey, Strange! How 'bout you send us down some kind of coat! We're freezing our asses off down here!	嘿，斯特兰奇！给咱们送几件外套下来怎么样！我们在下面都快冻死了！
+ALL_Bucket_CHAR_GENTHUG03_SeeRiddlerTrophy_02_SeeRiddlerTrophy_02	CHAR_GENTHUG03/ALL_Bucket_CHAR_GENTHUG03_SeeRiddlerTrophy_02	囚犯3	Who leaves green question marks around the place?	谁在这儿到处留绿色的问号啊？
+ALL_Bucket_CHAR_GENTHUG03_SeeRiddlerTrophy_05_SeeRiddlerTrophy_05	CHAR_GENTHUG03/ALL_Bucket_CHAR_GENTHUG03_SeeRiddlerTrophy_05	囚犯3	Did the Riddler leave those things around? Looks like his kind of thing.	这些东西是谜语人留下的吗？看着像他的风格。
+ALL_Bucket_CHAR_GENTHUG03_SeeRiddlerTrophy_07_SeeRiddlerTrophy_07	CHAR_GENTHUG03/ALL_Bucket_CHAR_GENTHUG03_SeeRiddlerTrophy_07	囚犯3	Why's Riddler leaving these things all over Arkham City?	谜语人干吗在阿卡姆之城到处留这种东西？
+ALL_Bucket_CHAR_GENTHUG03_SeeRiddlerTrophy_12_SeeRiddlerTrophy_12	CHAR_GENTHUG03/ALL_Bucket_CHAR_GENTHUG03_SeeRiddlerTrophy_12	囚犯3	Wonder what I'd get for one of those Riddler things?	我不知道谜语人的这种东西，能卖多少钱？
+ALL_Bucket_CHAR_GENTHUG03_TEMP_01_TEMP_01	CHAR_GENTHUG03/ALL_Bucket_CHAR_GENTHUG03_TEMP_01	囚犯3	I heard Ivy was in here. That chick's hot but there's no way I'm going anywhere near her.	我听说毒藤女也在这儿。那妞是辣，不过我绝不会靠近她。
+ALL_Bucket_CHAR_GENTHUG03_TEMP_02_TEMP_02	CHAR_GENTHUG03/ALL_Bucket_CHAR_GENTHUG03_TEMP_02	囚犯3	No way am I going near any crazy plants in this place. Ivy's may be hot, but she's dangerous too.	这地方的怪植物，我可绝不靠近。毒藤女也许辣，可她也危险。
+ALL_Bucket_CHAR_GENTHUG03_TEMP_03_TEMP_03	CHAR_GENTHUG03/ALL_Bucket_CHAR_GENTHUG03_TEMP_03	囚犯3	I heard Bane's in Arkham City somewhere.	我听说贝恩也在阿卡姆之城。
+ALL_Bucket_CHAR_GENTHUG03_TEMP_04_TEMP_04	CHAR_GENTHUG03/ALL_Bucket_CHAR_GENTHUG03_TEMP_04	囚犯3	How did Bane get to be in Arkham City? Didn't Batman smash that car of his into him back at the asylum?	贝恩怎么会在阿卡姆之城？在疯人院的时候，蝙蝠侠不是开车把他给撞了吗？
+ALL_Bucket_CHAR_GENTHUG03_TEMP_05_TEMP_05	CHAR_GENTHUG03/ALL_Bucket_CHAR_GENTHUG03_TEMP_05	囚犯3	Is Zsasz really the payphone killer? Sounds like the sick kind of thing he'd do.	萨斯真的是那个电话杀手吗？听着就像他干得出来的变态事。
+ALL_Bucket_CHAR_GENTHUG03_TEMP_06_TEMP_06	CHAR_GENTHUG03/ALL_Bucket_CHAR_GENTHUG03_TEMP_06	囚犯3	I hate the sound of those payphones. It always gives me the creeps.	我讨厌那些公用电话的声音。总是让我浑身发毛。
+ALL_Bucket_CHAR_GENTHUG03_TEMP_07_TEMP_07	CHAR_GENTHUG03/ALL_Bucket_CHAR_GENTHUG03_TEMP_07	囚犯3	Is this Arkham City or a telephone exchange? How come those things work, anyway?	这儿到底是阿卡姆之城，还是电话局啊？那些东西怎么还能用？
+ALL_Bucket_CHAR_GENTHUG03_TEMP_08_TEMP_08	CHAR_GENTHUG03/ALL_Bucket_CHAR_GENTHUG03_TEMP_08	囚犯3	I ain't seen Killer Croc since I got here. I guess he's down in the sewers somewhere.	我来了以后就没见过杀手鳄。他大概是在下水道里吧。
+ALL_Bucket_CHAR_GENTHUG03_TEMP_09_TEMP_09	CHAR_GENTHUG03/ALL_Bucket_CHAR_GENTHUG03_TEMP_09	囚犯3	The food in here stinks. I heard Black Mask owns the factory that makes that crap.	这儿的饭真难吃。我听说做这玩意儿的工厂，是黑面具开的。
+ALL_Bucket_CHAR_GENTHUG03_TEMP_10_TEMP_10	CHAR_GENTHUG03/ALL_Bucket_CHAR_GENTHUG03_TEMP_10	囚犯3	Where does all the crap that Strange confiscates go? He must be keeping it somewhere, right?	斯特兰奇没收的那些东西都到哪儿去了？他肯定收在什么地方，对吧？
+ALL_Bucket_CHAR_GENTHUG03_TEMP_11_TEMP_11	CHAR_GENTHUG03/ALL_Bucket_CHAR_GENTHUG03_TEMP_11	囚犯3	People are saying Joker poisoned Batman. Is he gonna die too? Hope so.	大家都说小丑给蝙蝠侠下了毒。他也会死吗？但愿会。
+ALL_Bucket_CHAR_GENTHUG03_TEMP_12_TEMP_12	CHAR_GENTHUG03/ALL_Bucket_CHAR_GENTHUG03_TEMP_12	囚犯3	Batman and Freeze working together. Now that's something I didn't expect.	蝙蝠侠和急冻人搭伙。这我可真没料到。
+ALL_Bucket_CHAR_GENTHUG03_TEMP_13_TEMP_13	CHAR_GENTHUG03/ALL_Bucket_CHAR_GENTHUG03_TEMP_13	囚犯3	Batman's probably dead by now.	蝙蝠侠这会儿大概已经死了。
+ALL_Bucket_CHAR_GENTHUG03_TEMP_14_TEMP_14	CHAR_GENTHUG03/ALL_Bucket_CHAR_GENTHUG03_TEMP_14	囚犯3	Vicki Vale was shot down by Joker. Now that's got classic Joker written all over it.	维琪·维尔让小丑打下来了。这可真是小丑的老手笔。
+ALL_Bucket_CHAR_GENTHUG03_TEMP_15_TEMP_15	CHAR_GENTHUG03/ALL_Bucket_CHAR_GENTHUG03_TEMP_15	囚犯3	Heard Batman and Freeze were having some kind of epic fight back there. Man, I woulda paid to see that fight.	听说蝙蝠侠和急冻人在那边打了一场大架。天哪，那一架，花钱我都愿意看。
+ALL_Bucket_CHAR_GENTHUG03_TEMP_16_TEMP_16	CHAR_GENTHUG03/ALL_Bucket_CHAR_GENTHUG03_TEMP_16	囚犯3	Why the hell did Batman save that useless mayor. It's that idiot's fault we're all in this mess.	蝙蝠侠干吗要救那个没用的市长？咱们落到这步田地，全怪那个白痴。
+ALL_Bucket_CHAR_GENTHUG03_TEMP_17_TEMP_17	CHAR_GENTHUG03/ALL_Bucket_CHAR_GENTHUG03_TEMP_17	囚犯3	I keep hearing that Catwoman and Poison Ivy have something going on. I'd love to see what those got have cooking.	我老听说，猫女和毒藤女有一腿。我真想看看那两位在搞什么。
+ALL_Bucket_CHAR_GENTHUG03_TEMP_18_TEMP_18	CHAR_GENTHUG03/ALL_Bucket_CHAR_GENTHUG03_TEMP_18	囚犯3	Why the hell are they shooting at us?	他们干吗朝咱们开枪？
+ALL_Bucket_CHAR_GENTHUG03_TEMP_19_TEMP_19	CHAR_GENTHUG03/ALL_Bucket_CHAR_GENTHUG03_TEMP_19	囚犯3	They're killing everyone. What the hell's going on in here?	他们见人就杀。这里头到底怎么回事？
+ALL_Bucket_CHAR_GENTHUG03_TEMP_20_TEMP_20	CHAR_GENTHUG03/ALL_Bucket_CHAR_GENTHUG03_TEMP_20	囚犯3	They blew the crap out of Joker's Steel Mill. It's like Strange is targeting all the leaders.	他们把小丑的钢铁厂炸烂了。好像斯特兰奇专挑各个头目下手。
+ALL_Bucket_CHAR_GENTHUG03_TEMP_21_TEMP_21	CHAR_GENTHUG03/ALL_Bucket_CHAR_GENTHUG03_TEMP_21	囚犯3	What the hell's going on. First the choppers keep us covered, now they're killing us.	到底怎么回事？先是直升机盯着咱们，现在又来杀咱们。
+ALL_Bucket_CHAR_GENTHUG03_TEMP_22_TEMP_22	CHAR_GENTHUG03/ALL_Bucket_CHAR_GENTHUG03_TEMP_22	囚犯3	So, Joker's dead. What next?	这么说，小丑死了。接下来呢？
+ALL_Bucket_CHAR_GENTHUG03_TEMP_23_TEMP_23	CHAR_GENTHUG03/ALL_Bucket_CHAR_GENTHUG03_TEMP_23	囚犯3	Man, I can't believe Catwoman got all the loot from Strange's vault. How come I didn't know about it?	天哪，我真不敢相信，猫女把斯特兰奇金库里的好东西全拿走了。我怎么不知道有这回事？
+ALL_Bucket_CHAR_GENTHUG03_TEMP_24_TEMP_24	CHAR_GENTHUG03/ALL_Bucket_CHAR_GENTHUG03_TEMP_24	囚犯3	Joker's not dead. He can't be.	小丑没死。他不可能死。
+ALL_Bucket_CHAR_GENTHUG03_TEMP_25_TEMP_25	CHAR_GENTHUG03/ALL_Bucket_CHAR_GENTHUG03_TEMP_25	囚犯3	C'mon, how many times has Joker died already. It's just a trick. Batman fell for it.	得了吧，小丑都死过多少回了。就是个把戏。蝙蝠侠上当了。
+ALL_Bucket_CHAR_GENTHUG03_TEMP_26_TEMP_26	CHAR_GENTHUG03/ALL_Bucket_CHAR_GENTHUG03_TEMP_26	囚犯3	Two Joker's? Who'd've thought it?	两个小丑？谁想得到啊？
+ALL_Bucket_CHAR_GENTHUG03_TEMP_27_TEMP_27	CHAR_GENTHUG03/ALL_Bucket_CHAR_GENTHUG03_TEMP_27	囚犯3	One minute the choppers are killing us all, the next they're just gone. Hey, I'm not complaining, but it's weird, right?	前一分钟直升机还在杀咱们所有人，后一分钟就全没了。嘿，我可不是抱怨，不过真怪，对吧？
+ALL_Bucket_CHAR_GENTHUG03_TEMP_28_TEMP_28	CHAR_GENTHUG03/ALL_Bucket_CHAR_GENTHUG03_TEMP_28	囚犯3	I can't believe that bastard Strange tried to kill us all.	我真不敢相信，斯特兰奇那混蛋居然想把咱们全杀了。
+ALL_Bucket_CHAR_GENTHUG03_TEMP_29_TEMP_29	CHAR_GENTHUG03/ALL_Bucket_CHAR_GENTHUG03_TEMP_29	囚犯3	So, Joker's dead, Strange is dead, what now?	这么说，小丑死了，斯特兰奇也死了，现在怎么办？
+ALL_Bucket_CHAR_GENTHUG03_TEMP_30_TEMP_30	CHAR_GENTHUG03/ALL_Bucket_CHAR_GENTHUG03_TEMP_30	囚犯3	Hope there are little pieces of Strange spread all over Arkham City.	但愿斯特兰奇碎成一小块一小块，撒满阿卡姆之城。
+ALL_Bucket_CHAR_GENTHUG03_TEMP_31_TEMP_31	CHAR_GENTHUG03/ALL_Bucket_CHAR_GENTHUG03_TEMP_31	囚犯3	I'm sure I saw Batman and some other guy falling from the tower when it exploded. Who the hell was that other guy?	我敢肯定，塔爆炸的时候，我看见蝙蝠侠和另一个人掉下来了。另外那个人到底是谁啊？
+ALL_Bucket_CHAR_GENTHUG03_TEMP_32_TEMP_32	CHAR_GENTHUG03/ALL_Bucket_CHAR_GENTHUG03_TEMP_32	囚犯3	How come they're still keeping us in here? Arkham City will be closed down, right?	他们怎么还把咱们关在这儿？阿卡姆之城会关掉的，对吧？
+ALL_Bucket_CHAR_GENTHUG03_TEMP_33_TEMP_33	CHAR_GENTHUG03/ALL_Bucket_CHAR_GENTHUG03_TEMP_33	囚犯3	Who's running Arkham City now? Gordon? Batman?	现在阿卡姆之城归谁管？戈登？蝙蝠侠？
+ALL_Bucket_CHAR_GENTHUG03_TEMP_34_TEMP_34	CHAR_GENTHUG03/ALL_Bucket_CHAR_GENTHUG03_TEMP_34	囚犯3	They're gonna move us somewhere soon, I know it.	他们很快就会把咱们转走的，我知道。
+ALL_Bucket_CHAR_GENTHUG03_TEMP_35_TEMP_35	CHAR_GENTHUG03/ALL_Bucket_CHAR_GENTHUG03_TEMP_35	囚犯3	Are we going back to Blackgate? What about the old asylum? Is it still there?	咱们是要回黑门监狱吗？那老疯人院呢？还在吗？
+ALL_Bucket_CHAR_GENTHUG03_TEMP_100_TEMP_100	CHAR_GENTHUG03/ALL_Bucket_CHAR_GENTHUG03_TEMP_100	囚犯3	I grew up in this neighbourhood – doesn't look any different!	我就是在这一带长大的，看着一点没变！
+ALL_Bucket_CHAR_GENTHUG03_TEMP_101_TEMP_101	CHAR_GENTHUG03/ALL_Bucket_CHAR_GENTHUG03_TEMP_101	囚犯3	Can't believe TYGER has Sentry guns – it's like an arms race in this place.	真不敢相信，TYGER还有哨戒炮，这地方简直在搞军备竞赛。
+ALL_Bucket_CHAR_GENTHUG03_TEMP_102_TEMP_102	CHAR_GENTHUG03/ALL_Bucket_CHAR_GENTHUG03_TEMP_102	囚犯3	I've seen everyone in this place 'cept Scarecrow. I guess Croc really did tear him apart.	这地方谁我都见过了，就差稻草人。看来杀手鳄真把他撕碎了。
+ALL_Bucket_CHAR_GENTHUG03_TEMP_103_TEMP_103	CHAR_GENTHUG03/ALL_Bucket_CHAR_GENTHUG03_TEMP_103	囚犯3	How the hell did Strange manage to send the Mayor in here?	斯特兰奇怎么有本事把市长弄进来？
+ALL_Bucket_CHAR_GENTHUG03_TEMP_104_TEMP_104	CHAR_GENTHUG03/ALL_Bucket_CHAR_GENTHUG03_TEMP_104	囚犯3	I could swear I'm being watched.	我敢发誓，有人在盯着我。
+ALL_Bucket_CHAR_GENTHUG03_TEMP_105_TEMP_105	CHAR_GENTHUG03/ALL_Bucket_CHAR_GENTHUG03_TEMP_105	囚犯3	Man, if I'm gonna get the crap kicked out of me by someone, I'll pick Catwoman anytime.	天哪，要是非得让谁把我揍个半死，我随时都选猫女。
+ALL_Bucket_CHAR_GENTHUG03_TEMP_106_TEMP_106	CHAR_GENTHUG03/ALL_Bucket_CHAR_GENTHUG03_TEMP_106	囚犯3	Catwoman looks hot. How does she get to walk around this place and not get grabbed by some psycho?	猫女可真辣。她怎么能在这地方走来走去，没让哪个疯子给抓了？
+ALL_Bucket_CHAR_GENTHUG03_TEMP_107_TEMP_107	CHAR_GENTHUG03/ALL_Bucket_CHAR_GENTHUG03_TEMP_107	囚犯3	No one's seen Batman for hours. If I was him I'd find a way out of here too.	好几个小时没人见过蝙蝠侠了。我要是他，也会想办法离开这儿。
+JOKER_Bucket_CHAR_GENTHUG03_TEMP_45_TEMP_45	CHAR_GENTHUG03/JOKER_Bucket_CHAR_GENTHUG03_TEMP_45	囚犯3	I wonder if the boss is gonna make it? He looked like crap back there.	不知道老大能不能挺过来？刚才他那脸色跟鬼一样。
+JOKER_Bucket_CHAR_GENTHUG03_TEMP_46_TEMP_46	CHAR_GENTHUG03/JOKER_Bucket_CHAR_GENTHUG03_TEMP_46	囚犯3	Joker is looking really sick.	小丑看着真的病得不轻。
+JOKER_Bucket_CHAR_GENTHUG03_TEMP_47_TEMP_47	CHAR_GENTHUG03/JOKER_Bucket_CHAR_GENTHUG03_TEMP_47	囚犯3	Harley is gonna go freakin' nuts if Joker dies. I don't want to be around when that happens.	要是小丑死了，哈莉会他妈疯掉的。到时候我可不想在旁边。
+JOKER_Bucket_CHAR_GENTHUG03_TEMP_48_TEMP_48	CHAR_GENTHUG03/JOKER_Bucket_CHAR_GENTHUG03_TEMP_48	囚犯3	I don't want to be anywhere near Harley when Joker buys it.	小丑咽气的时候，我可不想离哈莉近了。
+JOKER_Bucket_CHAR_GENTHUG03_TEMP_49_TEMP_49	CHAR_GENTHUG03/JOKER_Bucket_CHAR_GENTHUG03_TEMP_49	囚犯3	If Joker drops dead then I ain't following Harley. I'd rather sign up with Two-Face. Hell, I may have to.	要是小丑一命呜呼，我才不跟哈莉。我宁可去投双面人。嗨，没准我只能去。
+JOKER_Bucket_CHAR_GENTHUG03_TEMP_50_TEMP_50	CHAR_GENTHUG03/JOKER_Bucket_CHAR_GENTHUG03_TEMP_50	囚犯3	So Batman double crossed Freeze, right? Didn't Freeze trick Joker? Man, it's hard to keep up round here.	这么说，是蝙蝠侠骗了急冻人，对吧？急冻人不是耍了小丑吗？天哪，这儿的事真是跟不上。
+JOKER_Bucket_CHAR_GENTHUG03_TEMP_51_TEMP_51	CHAR_GENTHUG03/JOKER_Bucket_CHAR_GENTHUG03_TEMP_51	囚犯3	Can't believe Batman was working with Joker in the first place.	真不敢相信，蝙蝠侠居然会跟小丑合作。
+JOKER_Bucket_CHAR_GENTHUG03_TEMP_52_TEMP_52	CHAR_GENTHUG03/JOKER_Bucket_CHAR_GENTHUG03_TEMP_52	囚犯3	Rumor has it Joker poisoned Batman. Hope it's true. Sooner he's gone the better.	有传言说，小丑给蝙蝠侠下了毒。但愿是真的。他越早没了越好。
+JOKER_Bucket_CHAR_GENTHUG03_TEMP_53_TEMP_53	CHAR_GENTHUG03/JOKER_Bucket_CHAR_GENTHUG03_TEMP_53	囚犯3	I'm gonna be the one to stop Batman getting to Freeze.	拦住蝙蝠侠、不让他找到急冻人的，准是我。
+JOKER_Bucket_CHAR_GENTHUG03_TEMP_54_TEMP_54	CHAR_GENTHUG03/JOKER_Bucket_CHAR_GENTHUG03_TEMP_54	囚犯3	Penguin's gone, Batman's next: then Two-Face.	企鹅人没了，下一个是蝙蝠侠，再下一个是双面人。
+JOKER_Bucket_CHAR_GENTHUG03_TEMP_55_TEMP_55	CHAR_GENTHUG03/JOKER_Bucket_CHAR_GENTHUG03_TEMP_55	囚犯3	Joker's always one step ahead of Batman. Whatever's happening, Joker's got a plan B.	小丑总是比蝙蝠侠快一步。不管出什么事，小丑都有B计划。
+JOKER_Bucket_CHAR_GENTHUG03_TEMP_56_TEMP_56	CHAR_GENTHUG03/JOKER_Bucket_CHAR_GENTHUG03_TEMP_56	囚犯3	Joker's got Freeze's wife on ice. He won't try nothing funny.	小丑把急冻人的老婆冻着呢。他不敢耍花样的。
+JOKER_Bucket_CHAR_GENTHUG03_TEMP_57_TEMP_57	CHAR_GENTHUG03/JOKER_Bucket_CHAR_GENTHUG03_TEMP_57	囚犯3	Harley outsmarted Batman . Who'd a thought it?	哈莉把蝙蝠侠给耍了。谁想得到啊？
+JOKER_Bucket_CHAR_GENTHUG03_TEMP_58_TEMP_58	CHAR_GENTHUG03/JOKER_Bucket_CHAR_GENTHUG03_TEMP_58	囚犯3	We were like 50 armed gunmen and Batman just walked though us like he was in a kindergarten.	我们有差不多50个带枪的，可蝙蝠侠就这么走过来了，跟逛幼儿园似的。
+JOKER_Bucket_CHAR_GENTHUG03_TEMP_59_TEMP_59	CHAR_GENTHUG03/JOKER_Bucket_CHAR_GENTHUG03_TEMP_59	囚犯3	Soon, this place is going to turn into a straight up war-zone.	很快，这地方就会变成真刀真枪的战场。
+JOKER_Bucket_CHAR_GENTHUG03_TEMP_60_TEMP_60	CHAR_GENTHUG03/JOKER_Bucket_CHAR_GENTHUG03_TEMP_60	囚犯3	Whatever that cure was, it's amazing Joker looks like new.	不管那解药是什么，太神了，小丑看着跟没病过一样。
+JOKER_Bucket_CHAR_GENTHUG03_TEMP_61_TEMP_61	CHAR_GENTHUG03/JOKER_Bucket_CHAR_GENTHUG03_TEMP_61	囚犯3	I want to get me some of whatever Joker is taking. That craps better than any plastic surgery I've ever seen.	小丑用的那玩意儿，我也想弄点。比我见过的什么整容手术都管用。
+JOKER_Bucket_CHAR_GENTHUG03_TEMP_62_TEMP_62	CHAR_GENTHUG03/JOKER_Bucket_CHAR_GENTHUG03_TEMP_62	囚犯3	We've got more security than the Gotham Bank.	咱们这儿的安保比哥谭银行还严。
+JOKER_Bucket_CHAR_GENTHUG03_TEMP_63_TEMP_63	CHAR_GENTHUG03/JOKER_Bucket_CHAR_GENTHUG03_TEMP_63	囚犯3	Joker's using TYGER weapons. I don't know he got 'em, but I'm glad he did.	小丑在用TYGER的武器。我不知道他怎么弄到的，不过我很高兴他弄到了。
+JOKER_Bucket_CHAR_GENTHUG03_TEMP_64_TEMP_64	CHAR_GENTHUG03/JOKER_Bucket_CHAR_GENTHUG03_TEMP_64	囚犯3	No sign of Batman.	没有蝙蝠侠的踪影。
+JOKER_Bucket_CHAR_GENTHUG03_TEMP_65_TEMP_65	CHAR_GENTHUG03/JOKER_Bucket_CHAR_GENTHUG03_TEMP_65	囚犯3	Joker's gonna become immortal so screw you, Batman.	小丑要永生了，所以，去你的吧，蝙蝠侠。
+JOKER_Bucket_CHAR_GENTHUG03_TEMP_66_TEMP_66	CHAR_GENTHUG03/JOKER_Bucket_CHAR_GENTHUG03_TEMP_66	囚犯3	Joker's outsmarted Batman, again.	小丑又把蝙蝠侠给耍了。
+JOKER_Bucket_CHAR_GENTHUG03_TEMP_67_TEMP_67	CHAR_GENTHUG03/JOKER_Bucket_CHAR_GENTHUG03_TEMP_67	囚犯3	Finally . I get to be the one who puts a bullet in Batman's skull.	总算轮到我了。往蝙蝠侠脑袋里送子弹的人，就是我。
+JOKER_Bucket_CHAR_GENTHUG03_TEMP_68_TEMP_68	CHAR_GENTHUG03/JOKER_Bucket_CHAR_GENTHUG03_TEMP_68	囚犯3	Joker's got Batman's girlfriend. Never thought he had time for women.	小丑抓了蝙蝠侠的女朋友。没想到他还有时间找女人。
+JOKER_Bucket_CHAR_GENTHUG03_TEMP_69_TEMP_69	CHAR_GENTHUG03/JOKER_Bucket_CHAR_GENTHUG03_TEMP_69	囚犯3	Joker's going to live forever. Maybe he'll give me a taste too.	小丑要永远活下去了。没准他也会给我尝一口。
+JOKER_Bucket_CHAR_GENTHUG03_TEMP_70_TEMP_70	CHAR_GENTHUG03/JOKER_Bucket_CHAR_GENTHUG03_TEMP_70	囚犯3	Once Joker's immortal we're getting out of Arkham City and Gotham will pay.	等小丑永生了，咱们就离开阿卡姆之城，哥谭会付出代价的。
+JOKER_Bucket_CHAR_GENTHUG03_TEMP_71_TEMP_71	CHAR_GENTHUG03/JOKER_Bucket_CHAR_GENTHUG03_TEMP_71	囚犯3	Harley's gone crazy. She's worse than the Joker.	哈莉疯了。她比小丑还糟。
+JOKER_Bucket_CHAR_GENTHUG03_TEMP_72_TEMP_72	CHAR_GENTHUG03/JOKER_Bucket_CHAR_GENTHUG03_TEMP_72	囚犯3	I don't know what to do. Work for Harley or just try to find a way out of here.	我不知道该怎么办。给哈莉干活，还是想办法离开这儿。
+JOKER_Bucket_CHAR_GENTHUG03_TEMP_73_TEMP_73	CHAR_GENTHUG03/JOKER_Bucket_CHAR_GENTHUG03_TEMP_73	囚犯3	Harley hasn't been seen since Joker died. I heard she's been crying since Batman carried his body out of here.	小丑死了以后，就没人见过哈莉。我听说自从蝙蝠侠抱着他的尸体出去，她就一直在哭。
+JOKER_Bucket_CHAR_GENTHUG03_TEMP_74_TEMP_74	CHAR_GENTHUG03/JOKER_Bucket_CHAR_GENTHUG03_TEMP_74	囚犯3	Harley's still crying. I don't think she'll ever get over it.	哈莉还在哭。我看她永远缓不过来了。
+PENGUIN_Bucket_CHAR_GENTHUG03_TEMP_75_TEMP_75	CHAR_GENTHUG03/PENGUIN_Bucket_CHAR_GENTHUG03_TEMP_75	囚犯3	Penguin gets all the best weapons.	最好的武器都让企鹅人弄到了。
+PENGUIN_Bucket_CHAR_GENTHUG03_TEMP_77_TEMP_77	CHAR_GENTHUG03/PENGUIN_Bucket_CHAR_GENTHUG03_TEMP_77	囚犯3	I'm gonna find Batman for Penguin. Then I'm gonna watch as Batman is fed to the monster.	我要替企鹅人找到蝙蝠侠。然后我就看着蝙蝠侠被拿去喂那个怪物。
+PENGUIN_Bucket_CHAR_GENTHUG03_TEMP_78_TEMP_78	CHAR_GENTHUG03/PENGUIN_Bucket_CHAR_GENTHUG03_TEMP_78	囚犯3	Batman won't get close. I see him, he's dead.	蝙蝠侠靠近不了的。要是让我看见他，他就死定了。
+PENGUIN_Bucket_CHAR_GENTHUG03_TEMP_79_TEMP_79	CHAR_GENTHUG03/PENGUIN_Bucket_CHAR_GENTHUG03_TEMP_79	囚犯3	C'mon. When are we gonna strike back at the clown?	快点吧。咱们什么时候才还击那个小丑啊？
+PENGUIN_Bucket_CHAR_GENTHUG03_TEMP_80_TEMP_80	CHAR_GENTHUG03/PENGUIN_Bucket_CHAR_GENTHUG03_TEMP_80	囚犯3	Where did that weird puppet in the trophy room come from? I'm sure I've seen it somewhere before.	陈列室里那个怪木偶是从哪儿来的？我敢肯定，以前在哪儿见过。
+PENGUIN_Bucket_CHAR_GENTHUG03_TEMP_81_TEMP_81	CHAR_GENTHUG03/PENGUIN_Bucket_CHAR_GENTHUG03_TEMP_81	囚犯3	I can't believe Zsasz broke free. He could be anywhere.	我真不敢相信，萨斯逃出去了。他哪儿都有可能。
+PENGUIN_Bucket_CHAR_GENTHUG03_TEMP_82_TEMP_82	CHAR_GENTHUG03/PENGUIN_Bucket_CHAR_GENTHUG03_TEMP_82	囚犯3	I'm gonna catch Bruce Wayne and collect my reward from Penguin.	我要抓住布鲁斯·韦恩，去企鹅人那儿领赏。
+PENGUIN_Bucket_CHAR_GENTHUG03_TEMP_83_TEMP_83	CHAR_GENTHUG03/PENGUIN_Bucket_CHAR_GENTHUG03_TEMP_83	囚犯3	Why the hell is that weird looking Ninja in penguin's trophy cabinet?	企鹅人的陈列柜里，怎么会有那个怪模怪样的忍者？
+PENGUIN_Bucket_CHAR_GENTHUG03_TEMP_84_TEMP_84	CHAR_GENTHUG03/PENGUIN_Bucket_CHAR_GENTHUG03_TEMP_84	囚犯3	Two-Face is expanding all the time. We need to fight back. Show 'em who's in charge here.	双面人一直在扩张。咱们得还击。让他们看看，这儿到底谁说了算。
+PENGUIN_Bucket_CHAR_GENTHUG03_TEMP_85_TEMP_85	CHAR_GENTHUG03/PENGUIN_Bucket_CHAR_GENTHUG03_TEMP_85	囚犯3	Had to kill 15 guys to get in Penguin's gang. Heard that was a record.	为了进企鹅人的帮，我杀了15个人。听说是最高纪录。
+PENGUIN_Bucket_CHAR_GENTHUG03_TEMP_86_TEMP_86	CHAR_GENTHUG03/PENGUIN_Bucket_CHAR_GENTHUG03_TEMP_86	囚犯3	Joker let's any idiot join up with him. Penguin only picks the best.	小丑什么白痴都收。企鹅人只挑最好的。
+PENGUIN_Bucket_CHAR_GENTHUG03_TEMP_87_TEMP_87	CHAR_GENTHUG03/PENGUIN_Bucket_CHAR_GENTHUG03_TEMP_87	囚犯3	I do this right, and Cobblepot gives me access to the VIP room. Can't wait.	要是这事我办好了，科波特就让我进贵宾室。等不及了。
+PENGUIN_Bucket_CHAR_GENTHUG03_TEMP_88_TEMP_88	CHAR_GENTHUG03/PENGUIN_Bucket_CHAR_GENTHUG03_TEMP_88	囚犯3	Penguin's weapons are the best.	企鹅人的武器是最好的。
+PENGUIN_Bucket_CHAR_GENTHUG03_TEMP_89_TEMP_89	CHAR_GENTHUG03/PENGUIN_Bucket_CHAR_GENTHUG03_TEMP_89	囚犯3	I hear Penguin's just got a shipment of rocket launchers. Cool. Can't wait to light me up a clown.	我听说企鹅人刚到了一批火箭筒。太好了。我等不及要点着一个小丑了。
+PENGUIN_Bucket_CHAR_GENTHUG03_TEMP_90_TEMP_90	CHAR_GENTHUG03/PENGUIN_Bucket_CHAR_GENTHUG03_TEMP_90	囚犯3	Penguin said Freeze was gonna win us this war. Didn't look like much when I saw him.	企鹅人说，急冻人会帮咱们打赢这一仗。我见到他的时候，看着也不怎么样。
+PENGUIN_Bucket_CHAR_GENTHUG03_TEMP_91_TEMP_91	CHAR_GENTHUG03/PENGUIN_Bucket_CHAR_GENTHUG03_TEMP_91	囚犯3	Now we have Freeze, Joker's gonna die.	现在急冻人在咱们手里，小丑死定了。
+PENGUIN_Bucket_CHAR_GENTHUG03_TEMP_92_TEMP_92	CHAR_GENTHUG03/PENGUIN_Bucket_CHAR_GENTHUG03_TEMP_92	囚犯3	Penguin's got Freeze's tech. he'll be invincible.	企鹅人拿到了急冻人的技术。他会天下无敌的。
+PENGUIN_Bucket_CHAR_GENTHUG03_TEMP_93_TEMP_93	CHAR_GENTHUG03/PENGUIN_Bucket_CHAR_GENTHUG03_TEMP_93	囚犯3	Not long now. Joker will be dead and we'll rule this town.	快了。小丑会死，这地方就归咱们管了。
+PENGUIN_Bucket_CHAR_GENTHUG03_TEMP_94_TEMP_94	CHAR_GENTHUG03/PENGUIN_Bucket_CHAR_GENTHUG03_TEMP_94	囚犯3	If Penguin's gone, what the hell do we do now?	要是企鹅人没了，咱们现在怎么办？
+PENGUIN_Bucket_CHAR_GENTHUG03_TEMP_95_TEMP_95	CHAR_GENTHUG03/PENGUIN_Bucket_CHAR_GENTHUG03_TEMP_95	囚犯3	Two-Face is unpredictable but Joker is crazy. It's like picking between a bullet or a knife.	双面人说变就变，小丑是个疯子。这就像在子弹和刀子之间选一个。
+PENGUIN_Bucket_CHAR_GENTHUG03_TEMP_96_TEMP_96	CHAR_GENTHUG03/PENGUIN_Bucket_CHAR_GENTHUG03_TEMP_96	囚犯3	Is Batman really still in the museum? I ain't seen him leave.	蝙蝠侠真的还在博物馆里？我可没看见他出来。
+PENGUIN_Bucket_CHAR_GENTHUG03_TEMP_97_TEMP_97	CHAR_GENTHUG03/PENGUIN_Bucket_CHAR_GENTHUG03_TEMP_97	囚犯3	I haven't heard from Penguin in hours. I don't like it.	我好几个小时没有企鹅人的消息了。我不喜欢这样。
+PENGUIN_Bucket_CHAR_GENTHUG03_TEMP_98_TEMP_98	CHAR_GENTHUG03/PENGUIN_Bucket_CHAR_GENTHUG03_TEMP_98	囚犯3	No way am I going near that museum. That freakin' Ninja killed like 20 guys trying to catch her. She'll be wanting revenge.	我可绝不靠近那座博物馆。那个该死的忍者，抓她的时候被她杀了差不多20个人。她肯定想报仇。
+TWOFACE_Bucket_CHAR_GENTHUG03_TEMP_36_TEMP_36	CHAR_GENTHUG03/TWOFACE_Bucket_CHAR_GENTHUG03_TEMP_36	囚犯3	We own Penguin's turf now.	企鹅人的地盘现在是咱们的了。
+TWOFACE_Bucket_CHAR_GENTHUG03_TEMP_37_TEMP_37	CHAR_GENTHUG03/TWOFACE_Bucket_CHAR_GENTHUG03_TEMP_37	囚犯3	With Penguin out of the way, it's just that sick freak we need to finish off now. Don't think it will be too hard. Heard he's nearly dead.	企鹅人不碍事了，咱们现在就剩那个病怪胎要收拾。我看不会太难。听说他都快死了。
+TWOFACE_Bucket_CHAR_GENTHUG03_TEMP_38_TEMP_38	CHAR_GENTHUG03/TWOFACE_Bucket_CHAR_GENTHUG03_TEMP_38	囚犯3	Two-Face wants Catwoman dead. Fine with me.	双面人要猫女死。我没意见。
+TWOFACE_Bucket_CHAR_GENTHUG03_TEMP_39_TEMP_39	CHAR_GENTHUG03/TWOFACE_Bucket_CHAR_GENTHUG03_TEMP_39	囚犯3	Now we own the museum and the courthouse. Joker's just got the crappy old steel mill.	现在博物馆和法院都是咱们的。小丑就剩那座破钢铁厂。
+TWOFACE_Bucket_CHAR_GENTHUG03_TEMP_40_TEMP_40	CHAR_GENTHUG03/TWOFACE_Bucket_CHAR_GENTHUG03_TEMP_40	囚犯3	Can't believe how many guns Penguin had locked up in that museum of his. We're gonna be invincible now.	真不敢相信，企鹅人在他那座博物馆里锁了这么多枪。咱们现在天下无敌了。
+TWOFACE_Bucket_CHAR_GENTHUG03_TEMP_41_TEMP_41	CHAR_GENTHUG03/TWOFACE_Bucket_CHAR_GENTHUG03_TEMP_41	囚犯3	With Joker out of the way, soon we'll own all of Arkham City.	小丑不碍事了，整个阿卡姆之城很快就都是咱们的了。
+TWOFACE_Bucket_CHAR_GENTHUG03_TEMP_42_TEMP_42	CHAR_GENTHUG03/TWOFACE_Bucket_CHAR_GENTHUG03_TEMP_42	囚犯3	If what's left of Joker's crew don't want to work for that crazy bitch Quinn, they'll have to beg us for mercy.	小丑剩下的人，要是不想给奎茵那个疯婆子干活，就得来求咱们开恩。
+TWOFACE_Bucket_CHAR_GENTHUG03_TEMP_43_TEMP_43	CHAR_GENTHUG03/TWOFACE_Bucket_CHAR_GENTHUG03_TEMP_43	囚犯3	Joker's dead. Funniest thing I heard in years.	小丑死了。这是我这些年听过最好笑的事。
+ALL_Bucket_CHAR_GENTHUG04_COLD_Cold_COLD_Cold	CHAR_GENTHUG04/ALL_Bucket_CHAR_GENTHUG04_COLD_Cold	囚犯4	So cold. I can see my breath.	真冷。我都看得见自己哈的气。
+ALL_Bucket_CHAR_GENTHUG04_COLD_Cold_2_COLD_Cold-2	CHAR_GENTHUG04/ALL_Bucket_CHAR_GENTHUG04_COLD_Cold_2	囚犯4	I'm freezing my ass off, here.	我在这儿都快冻死了。
+ALL_Bucket_CHAR_GENTHUG04_COLD_Cold_3_COLD_Cold-3	CHAR_GENTHUG04/ALL_Bucket_CHAR_GENTHUG04_COLD_Cold_3	囚犯4	Let me guess, more snow.	让我猜猜，又下雪了。
+ALL_Bucket_CHAR_GENTHUG04_COLD_Cold_4_COLD_Cold-4	CHAR_GENTHUG04/ALL_Bucket_CHAR_GENTHUG04_COLD_Cold_4	囚犯4	I can't feel my fingers.	我手指头没知觉了。
+ALL_Bucket_CHAR_GENTHUG04_COLD_Cold_5_COLD_Cold-5	CHAR_GENTHUG04/ALL_Bucket_CHAR_GENTHUG04_COLD_Cold_5	囚犯4	So cold.	真冷。
+ALL_Bucket_CHAR_GENTHUG04_COLD_Cold_6_COLD_Cold-6	CHAR_GENTHUG04/ALL_Bucket_CHAR_GENTHUG04_COLD_Cold_6	囚犯4	This must be some kind of joke.	这肯定是什么玩笑吧。
+ALL_Bucket_CHAR_GENTHUG04_COLD_Cold_7_COLD_Cold-7	CHAR_GENTHUG04/ALL_Bucket_CHAR_GENTHUG04_COLD_Cold_7	囚犯4	If I find out all this is for a crazy TV show. I am going to find the person that stuck me in this freezer and kill him.	要是让我查出来，这全是为了哪个疯狂的电视节目，我就去找到把我塞进这冰柜的人，宰了他。
+ALL_Bucket_CHAR_GENTHUG04_COLD_Cold_8_COLD_Cold-8	CHAR_GENTHUG04/ALL_Bucket_CHAR_GENTHUG04_COLD_Cold_8	囚犯4	C'mon. Stop snowing.	行行好。别下雪了。
+ALL_Bucket_CHAR_GENTHUG04_COLD_Cold_9_COLD_Cold-9	CHAR_GENTHUG04/ALL_Bucket_CHAR_GENTHUG04_COLD_Cold_9	囚犯4	Any chance of some warm clothes down here?	能不能送点暖和的衣服下来啊？
+ALL_Bucket_CHAR_GENTHUG05_COLD_Cold_COLD_Cold	CHAR_GENTHUG05/ALL_Bucket_CHAR_GENTHUG05_COLD_Cold	囚犯5	I'm freezing. Can't feel my toes.	我快冻死了。脚趾头都没知觉了。
+ALL_Bucket_CHAR_GENTHUG05_COLD_Cold_2_COLD_Cold-2	CHAR_GENTHUG05/ALL_Bucket_CHAR_GENTHUG05_COLD_Cold_2	囚犯5	It's like the freaking North Pole.	跟他妈的北极似的。
+ALL_Bucket_CHAR_GENTHUG05_COLD_Cold_3_COLD_Cold-3	CHAR_GENTHUG05/ALL_Bucket_CHAR_GENTHUG05_COLD_Cold_3	囚犯5	Worst. Winter. Ever.	史上。最烂。的冬天。
+ALL_Bucket_CHAR_GENTHUG05_COLD_Cold_4_COLD_Cold-4	CHAR_GENTHUG05/ALL_Bucket_CHAR_GENTHUG05_COLD_Cold_4	囚犯5	Feel like my toes are gonna fall off.	我感觉脚趾头都要掉下来了。
+ALL_Bucket_CHAR_GENTHUG05_COLD_Cold_5_COLD_Cold-5	CHAR_GENTHUG05/ALL_Bucket_CHAR_GENTHUG05_COLD_Cold_5	囚犯5	I just need a drink. I'd drink my own pee if I thought I'd get warm.	我就想喝口酒。要是能暖和，叫我喝自己的尿都行。
+ALL_Bucket_CHAR_GENTHUG05_COLD_Cold_6_COLD_Cold-6	CHAR_GENTHUG05/ALL_Bucket_CHAR_GENTHUG05_COLD_Cold_6	囚犯5	Focus on keeping warm.	专心想着怎么暖和。
+ALL_Bucket_CHAR_GENTHUG05_COLD_Cold_7_COLD_Cold-7	CHAR_GENTHUG05/ALL_Bucket_CHAR_GENTHUG05_COLD_Cold_7	囚犯5	Oh, great. More freakin' snow.	哦，好极了。又下他妈的雪了。
+ALL_Bucket_CHAR_GENTHUG05_COLD_Cold_8_COLD_Cold-8	CHAR_GENTHUG05/ALL_Bucket_CHAR_GENTHUG05_COLD_Cold_8	囚犯5	How come they didn't give us something to keep us warm when they threw us in here?	他们把咱们扔进来的时候，怎么也不给点保暖的东西？
+ALL_Bucket_CHAR_GENTHUG05_COLD_Cold_9_COLD_Cold-9	CHAR_GENTHUG05/ALL_Bucket_CHAR_GENTHUG05_COLD_Cold_9	囚犯5	They had to lock us in this icebox with nothing warm to wear.	他们非要把咱们锁进这个冰柜，还不给暖和的衣服穿。
+ALL_Bucket_CHAR_GENTHUG05_TEMP_01_TEMP_01	CHAR_GENTHUG05/ALL_Bucket_CHAR_GENTHUG05_TEMP_01	囚犯5	Is Poison Ivy really in here?	毒藤女真的在这儿吗？
+ALL_Bucket_CHAR_GENTHUG05_TEMP_02_TEMP_02	CHAR_GENTHUG05/ALL_Bucket_CHAR_GENTHUG05_TEMP_02	囚犯5	I hate that Ivy witch. Gives me the creeps and some kind of weird rash everytime I go near her plants.	我讨厌毒藤女那个巫婆。让我浑身发毛，每次靠近她的植物，还会起一种怪疹子。
+ALL_Bucket_CHAR_GENTHUG05_TEMP_03_TEMP_03	CHAR_GENTHUG05/ALL_Bucket_CHAR_GENTHUG05_TEMP_03	囚犯5	Bane? Maybe he's got something to do with those crate things.	贝恩？没准他跟那些箱子有关系。
+ALL_Bucket_CHAR_GENTHUG05_TEMP_04_TEMP_04	CHAR_GENTHUG05/ALL_Bucket_CHAR_GENTHUG05_TEMP_04	囚犯5	How did Bane get to be in Arkham City?	贝恩怎么会在阿卡姆之城？
+ALL_Bucket_CHAR_GENTHUG05_TEMP_05_TEMP_05	CHAR_GENTHUG05/ALL_Bucket_CHAR_GENTHUG05_TEMP_05	囚犯5	Zsasz cut up my buddy Ash. He was lucky to get away. Still got scars in places I don't like to think about.	萨斯把我兄弟阿什给割了。他能逃掉算走运。有些地方到现在还有疤，我都不愿意去想。
+ALL_Bucket_CHAR_GENTHUG05_TEMP_06_TEMP_06	CHAR_GENTHUG05/ALL_Bucket_CHAR_GENTHUG05_TEMP_06	囚犯5	Ring, ring. Ring, ring. Answer the damn phone already.	铃铃，铃铃。铃铃，铃铃。赶紧接那破电话啊。
+ALL_Bucket_CHAR_GENTHUG05_TEMP_07_TEMP_07	CHAR_GENTHUG05/ALL_Bucket_CHAR_GENTHUG05_TEMP_07	囚犯5	I don't get it? Why are the phones always ringing.	我不明白。那些电话怎么老是在响？
+ALL_Bucket_CHAR_GENTHUG05_TEMP_08_TEMP_08	CHAR_GENTHUG05/ALL_Bucket_CHAR_GENTHUG05_TEMP_08	囚犯5	I think I saw Croc poking his ugly head out of the sewers once. Taught me not to go down there.	我好像有一回看见，杀手鳄从下水道里伸出他那颗丑脑袋。从那以后我就不下去了。
+ALL_Bucket_CHAR_GENTHUG05_TEMP_09_TEMP_09	CHAR_GENTHUG05/ALL_Bucket_CHAR_GENTHUG05_TEMP_09	囚犯5	Don't know what's worse. Starving to death or eating the crap they feed us in here.	不知道哪样更糟。是饿死，还是吃他们给咱们的那玩意儿。
+ALL_Bucket_CHAR_GENTHUG05_TEMP_10_TEMP_10	CHAR_GENTHUG05/ALL_Bucket_CHAR_GENTHUG05_TEMP_10	囚犯5	I heard there's a vault round here somewhere, stuffed full of cash.	我听说这附近有个金库，里面塞满了钞票。
+ALL_Bucket_CHAR_GENTHUG05_TEMP_11_TEMP_11	CHAR_GENTHUG05/ALL_Bucket_CHAR_GENTHUG05_TEMP_11	囚犯5	This place never changes.	这地方永远不会变。
+ALL_Bucket_CHAR_GENTHUG05_TEMP_12_TEMP_12	CHAR_GENTHUG05/ALL_Bucket_CHAR_GENTHUG05_TEMP_12	囚犯5	Who the hell authorized Strange to give TYGER those kind of weapons? It's not fair.	是谁批准斯特兰奇给TYGER那种武器的？不公平。
+ALL_Bucket_CHAR_GENTHUG05_TEMP_13_TEMP_13	CHAR_GENTHUG05/ALL_Bucket_CHAR_GENTHUG05_TEMP_13	囚犯5	I've seen 'em all in this place. Joker, Two-Face, Black Mask, hell, I think I even saw Killer Croc.	这地方谁我都见过了。小丑，双面人，黑面具，嗨，我好像连杀手鳄都见过。
+ALL_Bucket_CHAR_GENTHUG05_TEMP_14_TEMP_14	CHAR_GENTHUG05/ALL_Bucket_CHAR_GENTHUG05_TEMP_14	囚犯5	How the hell did Strange manage to send the Mayor in here?	斯特兰奇怎么有本事把市长弄进来？
+ALL_Bucket_CHAR_GENTHUG05_TEMP_15_TEMP_15	CHAR_GENTHUG05/ALL_Bucket_CHAR_GENTHUG05_TEMP_15	囚犯5	I hate all these cameras. Hate being watched all the time.	我讨厌这么多摄像头。讨厌老是有人盯着。
+ALL_Bucket_CHAR_GENTHUG05_TEMP_16_TEMP_16	CHAR_GENTHUG05/ALL_Bucket_CHAR_GENTHUG05_TEMP_16	囚犯5	Catwoman shouldn't get involved in other people's business. She could get hurt.	猫女不该管别人的闲事。她会受伤的。
+ALL_Bucket_CHAR_GENTHUG05_TEMP_17_TEMP_17	CHAR_GENTHUG05/ALL_Bucket_CHAR_GENTHUG05_TEMP_17	囚犯5	How does Catwoman stay alive in a place like this?	猫女在这种地方怎么活下来的？
+ALL_Bucket_CHAR_GENTHUG05_TEMP_18_TEMP_18	CHAR_GENTHUG05/ALL_Bucket_CHAR_GENTHUG05_TEMP_18	囚犯5	No one's seen Batman for hours. I heard he went down underground.	好几个小时没人见过蝙蝠侠了。我听说他到地下去了。
+ALL_Bucket_CHAR_GENTHUG05_TEMP_19_TEMP_19	CHAR_GENTHUG05/ALL_Bucket_CHAR_GENTHUG05_TEMP_19	囚犯5	People are saying Joker poisoned Batman.	大家都说小丑给蝙蝠侠下了毒。
+ALL_Bucket_CHAR_GENTHUG05_TEMP_20_TEMP_20	CHAR_GENTHUG05/ALL_Bucket_CHAR_GENTHUG05_TEMP_20	囚犯5	Why would Batman and Freeze work together.	蝙蝠侠和急冻人干吗要搭伙？
+ALL_Bucket_CHAR_GENTHUG05_TEMP_21_TEMP_21	CHAR_GENTHUG05/ALL_Bucket_CHAR_GENTHUG05_TEMP_21	囚犯5	Not seen Batman for hours. Hope he's dead.	好几个小时没见过蝙蝠侠了。但愿他死了。
+ALL_Bucket_CHAR_GENTHUG05_TEMP_22_TEMP_22	CHAR_GENTHUG05/ALL_Bucket_CHAR_GENTHUG05_TEMP_22	囚犯5	Joker sent Vicki Vale a news flash strapped to a missile.	小丑给维琪·维尔送了条快讯，绑在导弹上送的。
+ALL_Bucket_CHAR_GENTHUG05_TEMP_23_TEMP_23	CHAR_GENTHUG05/ALL_Bucket_CHAR_GENTHUG05_TEMP_23	囚犯5	Batman went back to the GCPD. Did him and Freeze fight or what?	蝙蝠侠回GCPD去了。他跟急冻人打起来了还是怎么着？
+ALL_Bucket_CHAR_GENTHUG05_TEMP_24_TEMP_24	CHAR_GENTHUG05/ALL_Bucket_CHAR_GENTHUG05_TEMP_24	囚犯5	Batman should have left the mayor to rot in here.	蝙蝠侠该让市长烂在这儿的。
+ALL_Bucket_CHAR_GENTHUG05_TEMP_25_TEMP_25	CHAR_GENTHUG05/ALL_Bucket_CHAR_GENTHUG05_TEMP_25	囚犯5	Catwoman and Poison Ivy. Those bitches I wouldn't go anywhere near.	猫女和毒藤女。那两个婆娘，我可绝不靠近。
+ALL_Bucket_CHAR_GENTHUG05_TEMP_26_TEMP_26	CHAR_GENTHUG05/ALL_Bucket_CHAR_GENTHUG05_TEMP_26	囚犯5	Why the hell are they shooting at us?	他们干吗朝咱们开枪？
+ALL_Bucket_CHAR_GENTHUG05_TEMP_27_TEMP_27	CHAR_GENTHUG05/ALL_Bucket_CHAR_GENTHUG05_TEMP_27	囚犯5	They're killing everyone!	他们见人就杀！
+ALL_Bucket_CHAR_GENTHUG05_TEMP_28_TEMP_28	CHAR_GENTHUG05/ALL_Bucket_CHAR_GENTHUG05_TEMP_28	囚犯5	I saw them blow big holes in the Steel Mill. Was Joker still in there?	我看见他们在钢铁厂上炸出好几个大洞。小丑还在里头吗？
+ALL_Bucket_CHAR_GENTHUG05_TEMP_29_TEMP_29	CHAR_GENTHUG05/ALL_Bucket_CHAR_GENTHUG05_TEMP_29	囚犯5	What the hell's going on? They're just killing us all?	到底怎么回事？他们就这么把咱们全杀了？
+ALL_Bucket_CHAR_GENTHUG05_TEMP_30_TEMP_30	CHAR_GENTHUG05/ALL_Bucket_CHAR_GENTHUG05_TEMP_30	囚犯5	So, Joker's dead. Who's next?	这么说，小丑死了。下一个是谁？
+ALL_Bucket_CHAR_GENTHUG05_TEMP_31_TEMP_31	CHAR_GENTHUG05/ALL_Bucket_CHAR_GENTHUG05_TEMP_31	囚犯5	Man, I can't believe Catwoman broke into Strange's vault. How did she even know where it was?	天哪，我真不敢相信，猫女闯进了斯特兰奇的金库。她怎么会知道在哪儿？
+ALL_Bucket_CHAR_GENTHUG05_TEMP_32_TEMP_32	CHAR_GENTHUG05/ALL_Bucket_CHAR_GENTHUG05_TEMP_32	囚犯5	Joker's not dead. It's just a trick.	小丑没死。就是个把戏。
+ALL_Bucket_CHAR_GENTHUG05_TEMP_33_TEMP_33	CHAR_GENTHUG05/ALL_Bucket_CHAR_GENTHUG05_TEMP_33	囚犯5	C'mon, how many times has Joker died already. I lost count.	得了吧，小丑都死过多少回了。我都数不清了。
+ALL_Bucket_CHAR_GENTHUG05_TEMP_34_TEMP_34	CHAR_GENTHUG05/ALL_Bucket_CHAR_GENTHUG05_TEMP_34	囚犯5	Two Joker's? I don't believe it.	两个小丑？我可不信。
+ALL_Bucket_CHAR_GENTHUG05_TEMP_35_TEMP_35	CHAR_GENTHUG05/ALL_Bucket_CHAR_GENTHUG05_TEMP_35	囚犯5	At least no one's trying to kill us today.	至少今天没人想杀咱们。
+ALL_Bucket_CHAR_GENTHUG05_TEMP_36_TEMP_36	CHAR_GENTHUG05/ALL_Bucket_CHAR_GENTHUG05_TEMP_36	囚犯5	I can't believe Strange thought he could just kill us all.	我真不敢相信，斯特兰奇以为他能就这么把咱们全杀了。
+ALL_Bucket_CHAR_GENTHUG05_TEMP_37_TEMP_37	CHAR_GENTHUG05/ALL_Bucket_CHAR_GENTHUG05_TEMP_37	囚犯5	It's a new era. The Joker's gone.	新时代来了。小丑没了。
+ALL_Bucket_CHAR_GENTHUG05_TEMP_38_TEMP_38	CHAR_GENTHUG05/ALL_Bucket_CHAR_GENTHUG05_TEMP_38	囚犯5	Strange is spread all over Arkham City now.	斯特兰奇现在撒得满阿卡姆之城都是。
+ALL_Bucket_CHAR_GENTHUG05_TEMP_39_TEMP_39	CHAR_GENTHUG05/ALL_Bucket_CHAR_GENTHUG05_TEMP_39	囚犯5	Strange's tower just exploded. Did Batman blow it up?	斯特兰奇的塔刚刚炸了。是蝙蝠侠炸的吗？
+ALL_Bucket_CHAR_GENTHUG05_TEMP_40_TEMP_40	CHAR_GENTHUG05/ALL_Bucket_CHAR_GENTHUG05_TEMP_40	囚犯5	How come they're still keeping us in here?	他们怎么还把咱们关在这儿？
+ALL_Bucket_CHAR_GENTHUG05_TEMP_41_TEMP_41	CHAR_GENTHUG05/ALL_Bucket_CHAR_GENTHUG05_TEMP_41	囚犯5	Who's running Arkham City now?	现在阿卡姆之城归谁管？
+ALL_Bucket_CHAR_GENTHUG05_TEMP_42_TEMP_42	CHAR_GENTHUG05/ALL_Bucket_CHAR_GENTHUG05_TEMP_42	囚犯5	They're gonna move us somewhere soon. At least, I hope they do.	他们很快就会把咱们转走。至少，我希望会。
+ALL_Bucket_CHAR_GENTHUG05_TEMP_43_TEMP_43	CHAR_GENTHUG05/ALL_Bucket_CHAR_GENTHUG05_TEMP_43	囚犯5	Are we going back to Blackgate? I thought they turned that rat-infested hell hole into a shopping mall.	咱们是要回黑门监狱吗？我还以为，他们把那个老鼠成灾的鬼地方改成购物中心了。
+JOKER_Bucket_CHAR_GENTHUG05_TEMP_52_TEMP_52	CHAR_GENTHUG05/JOKER_Bucket_CHAR_GENTHUG05_TEMP_52	囚犯5	Joker looked worse than I've ever seen anyone look.	我从来没见过谁的脸色比小丑还差。
+JOKER_Bucket_CHAR_GENTHUG05_TEMP_53_TEMP_53	CHAR_GENTHUG05/JOKER_Bucket_CHAR_GENTHUG05_TEMP_53	囚犯5	The Joker's looking real sick.	小丑看着病得真重。
+JOKER_Bucket_CHAR_GENTHUG05_TEMP_54_TEMP_54	CHAR_GENTHUG05/JOKER_Bucket_CHAR_GENTHUG05_TEMP_54	囚犯5	I don't want to be around when Joker dies. Harley will lose it.	小丑死的时候，我可不想在旁边。哈莉会发疯的。
+JOKER_Bucket_CHAR_GENTHUG05_TEMP_55_TEMP_55	CHAR_GENTHUG05/JOKER_Bucket_CHAR_GENTHUG05_TEMP_55	囚犯5	I don't want to be anywhere near Harley when Joker dies.	小丑死的时候，我可不想离哈莉近了。
+JOKER_Bucket_CHAR_GENTHUG05_TEMP_57_TEMP_57	CHAR_GENTHUG05/JOKER_Bucket_CHAR_GENTHUG05_TEMP_57	囚犯5	So Batman double crossed Freeze, right?	这么说，是蝙蝠侠骗了急冻人，对吧？
+JOKER_Bucket_CHAR_GENTHUG05_TEMP_58_TEMP_58	CHAR_GENTHUG05/JOKER_Bucket_CHAR_GENTHUG05_TEMP_58	囚犯5	Can't believe Batman was working with Joker at all. They hate each other.	真不敢相信，蝙蝠侠居然会跟小丑合作。他们互相恨着呢。
+JOKER_Bucket_CHAR_GENTHUG05_TEMP_59_TEMP_59	CHAR_GENTHUG05/JOKER_Bucket_CHAR_GENTHUG05_TEMP_59	囚犯5	Batman's looking real bad too. I guess it's true what they say; Joker must have poisoned him.	蝙蝠侠的脸色也很差。看来大家说的是真的；准是小丑给他下了毒。
+JOKER_Bucket_CHAR_GENTHUG05_TEMP_60_TEMP_60	CHAR_GENTHUG05/JOKER_Bucket_CHAR_GENTHUG05_TEMP_60	囚犯5	I'll stop Batman for the boss.	我替老大拦住蝙蝠侠。
+JOKER_Bucket_CHAR_GENTHUG05_TEMP_61_TEMP_61	CHAR_GENTHUG05/JOKER_Bucket_CHAR_GENTHUG05_TEMP_61	囚犯5	Penguin's gone. Batman's next.	企鹅人没了。下一个是蝙蝠侠。
+JOKER_Bucket_CHAR_GENTHUG05_TEMP_62_TEMP_62	CHAR_GENTHUG05/JOKER_Bucket_CHAR_GENTHUG05_TEMP_62	囚犯5	Joker's always got a plan. Always.	小丑总是有计划的。总是有。
+JOKER_Bucket_CHAR_GENTHUG05_TEMP_63_TEMP_63	CHAR_GENTHUG05/JOKER_Bucket_CHAR_GENTHUG05_TEMP_63	囚犯5	Joker's got Freeze's wife. He doesn't dare attack us.	急冻人的老婆在小丑手里。他不敢来打咱们。
+JOKER_Bucket_CHAR_GENTHUG05_TEMP_64_TEMP_64	CHAR_GENTHUG05/JOKER_Bucket_CHAR_GENTHUG05_TEMP_64	囚犯5	Harley stole the cure off Batman. Nice.	哈莉从蝙蝠侠手里偷来了解药。真不错。
+JOKER_Bucket_CHAR_GENTHUG05_TEMP_65_TEMP_65	CHAR_GENTHUG05/JOKER_Bucket_CHAR_GENTHUG05_TEMP_65	囚犯5	Batman's making us look like fools.	蝙蝠侠把咱们弄得像一帮傻瓜。
+JOKER_Bucket_CHAR_GENTHUG05_TEMP_66_TEMP_66	CHAR_GENTHUG05/JOKER_Bucket_CHAR_GENTHUG05_TEMP_66	囚犯5	This place is going to hell.	这地方全乱套了。
+JOKER_Bucket_CHAR_GENTHUG05_TEMP_67_TEMP_67	CHAR_GENTHUG05/JOKER_Bucket_CHAR_GENTHUG05_TEMP_67	囚犯5	What's in that cure? Joker looks fantastic. Maybe I can get some.	那解药里到底有什么？小丑看着棒极了。没准我也能弄点。
+JOKER_Bucket_CHAR_GENTHUG05_TEMP_68_TEMP_68	CHAR_GENTHUG05/JOKER_Bucket_CHAR_GENTHUG05_TEMP_68	囚犯5	I want some of that cure. Looks like new.	我也想要点那种解药。小丑看着跟没病过一样。
+JOKER_Bucket_CHAR_GENTHUG05_TEMP_69_TEMP_69	CHAR_GENTHUG05/JOKER_Bucket_CHAR_GENTHUG05_TEMP_69	囚犯5	No one's getting past us. We're invincible.	谁也别想从咱们这儿过去。咱们天下无敌。
+JOKER_Bucket_CHAR_GENTHUG05_TEMP_70_TEMP_70	CHAR_GENTHUG05/JOKER_Bucket_CHAR_GENTHUG05_TEMP_70	囚犯5	Where did the Joker get these guns?	小丑这些枪是从哪儿弄来的？
+JOKER_Bucket_CHAR_GENTHUG05_TEMP_71_TEMP_71	CHAR_GENTHUG05/JOKER_Bucket_CHAR_GENTHUG05_TEMP_71	囚犯5	Batman's nowhere to be seen.	哪儿都看不见蝙蝠侠。
+JOKER_Bucket_CHAR_GENTHUG05_TEMP_72_TEMP_72	CHAR_GENTHUG05/JOKER_Bucket_CHAR_GENTHUG05_TEMP_72	囚犯5	Batman's about to become yesterday's news.	蝙蝠侠马上就要成过去式了。
+JOKER_Bucket_CHAR_GENTHUG05_TEMP_73_TEMP_73	CHAR_GENTHUG05/JOKER_Bucket_CHAR_GENTHUG05_TEMP_73	囚犯5	Joker's outsmarted Batman. How does that feel, bat?	小丑把蝙蝠侠给耍了。滋味怎么样，蝙蝠？
+JOKER_Bucket_CHAR_GENTHUG05_TEMP_74_TEMP_74	CHAR_GENTHUG05/JOKER_Bucket_CHAR_GENTHUG05_TEMP_74	囚犯5	I'm going to kill Batman and then I'll be famous.	我要杀了蝙蝠侠，然后我就出名了。
+JOKER_Bucket_CHAR_GENTHUG05_TEMP_75_TEMP_75	CHAR_GENTHUG05/JOKER_Bucket_CHAR_GENTHUG05_TEMP_75	囚犯5	Who was that woman with the Joker? Looked hot. Has he traded Harley in for a new model?	跟小丑在一起的那个女的是谁？挺辣的。他把哈莉甩了，换新的了？
+JOKER_Bucket_CHAR_GENTHUG05_TEMP_76_TEMP_76	CHAR_GENTHUG05/JOKER_Bucket_CHAR_GENTHUG05_TEMP_76	囚犯5	Joker's going to live forever. No one will be safe.	小丑要永远活下去了。谁都别想安全。
+JOKER_Bucket_CHAR_GENTHUG05_TEMP_77_TEMP_77	CHAR_GENTHUG05/JOKER_Bucket_CHAR_GENTHUG05_TEMP_77	囚犯5	We're getting the hell out of Arkham City and then, Gotham will pay for sending us here.	咱们要离开阿卡姆之城了，到时候，哥谭要为把咱们送进来付出代价。
+JOKER_Bucket_CHAR_GENTHUG05_TEMP_78_TEMP_78	CHAR_GENTHUG05/JOKER_Bucket_CHAR_GENTHUG05_TEMP_78	囚犯5	Harley's gone insane. Can't blame her, I guess.	哈莉疯了。我大概也不能怪她。
+JOKER_Bucket_CHAR_GENTHUG05_TEMP_79_TEMP_79	CHAR_GENTHUG05/JOKER_Bucket_CHAR_GENTHUG05_TEMP_79	囚犯5	I don't know what to do. Work for Harley or just sit down and wait for someone to kill me.	我不知道该怎么办。给哈莉干活，还是干脆坐下，等着别人来杀我。
+JOKER_Bucket_CHAR_GENTHUG05_TEMP_80_TEMP_80	CHAR_GENTHUG05/JOKER_Bucket_CHAR_GENTHUG05_TEMP_80	囚犯5	Harley hasn't been seen since Joker died. Maybe she offed herself?	小丑死了以后，就没人见过哈莉。没准她自我了断了？
+JOKER_Bucket_CHAR_GENTHUG05_TEMP_81_TEMP_81	CHAR_GENTHUG05/JOKER_Bucket_CHAR_GENTHUG05_TEMP_81	囚犯5	Harley still crying. I kinda feel bad for her.	哈莉还在哭。我都有点替她难过了。
+PENGUIN_Bucket_CHAR_GENTHUG05_TEMP_82_TEMP_82	CHAR_GENTHUG05/PENGUIN_Bucket_CHAR_GENTHUG05_TEMP_82	囚犯5	Cobblepot's got it all.	科波特什么都有。
+PENGUIN_Bucket_CHAR_GENTHUG05_TEMP_83_TEMP_83	CHAR_GENTHUG05/PENGUIN_Bucket_CHAR_GENTHUG05_TEMP_83	囚犯5	I saw those things back at Arkham Island. They seem even worse here.	我在阿卡姆岛见过那些东西。在这儿好像更糟。
+PENGUIN_Bucket_CHAR_GENTHUG05_TEMP_84_TEMP_84	CHAR_GENTHUG05/PENGUIN_Bucket_CHAR_GENTHUG05_TEMP_84	囚犯5	When I drag Batman to the boss, he give me my reward.	等我把蝙蝠侠拖到老大面前，他就会给我赏钱。
+PENGUIN_Bucket_CHAR_GENTHUG05_TEMP_85_TEMP_85	CHAR_GENTHUG05/PENGUIN_Bucket_CHAR_GENTHUG05_TEMP_85	囚犯5	Batman's gonna die.	蝙蝠侠死定了。
+PENGUIN_Bucket_CHAR_GENTHUG05_TEMP_86_TEMP_86	CHAR_GENTHUG05/PENGUIN_Bucket_CHAR_GENTHUG05_TEMP_86	囚犯5	C'mon. I'm getting bored waiting to go kick so clown butt.	快点吧。我都等烦了，赶紧去踢几个小丑的屁股。
+PENGUIN_Bucket_CHAR_GENTHUG05_TEMP_87_TEMP_87	CHAR_GENTHUG05/PENGUIN_Bucket_CHAR_GENTHUG05_TEMP_87	囚犯5	Penguin keeps the weirdest stuff in those cabinets of his.	企鹅人那些柜子里，放的东西怪得不得了。
+PENGUIN_Bucket_CHAR_GENTHUG05_TEMP_88_TEMP_88	CHAR_GENTHUG05/PENGUIN_Bucket_CHAR_GENTHUG05_TEMP_88	囚犯5	I can't believe Zsasz broke out.	我真不敢相信，萨斯逃出去了。
+PENGUIN_Bucket_CHAR_GENTHUG05_TEMP_89_TEMP_89	CHAR_GENTHUG05/PENGUIN_Bucket_CHAR_GENTHUG05_TEMP_89	囚犯5	Bruce Wayne's gonna be mine. I'll keep him for a day or two and then give him to the boss.	布鲁斯·韦恩是我的了。我要留他一两天，再交给老大。
+PENGUIN_Bucket_CHAR_GENTHUG05_TEMP_90_TEMP_90	CHAR_GENTHUG05/PENGUIN_Bucket_CHAR_GENTHUG05_TEMP_90	囚犯5	Penguin scares the crap out of me.	企鹅人能把我吓死。
+PENGUIN_Bucket_CHAR_GENTHUG05_TEMP_91_TEMP_91	CHAR_GENTHUG05/PENGUIN_Bucket_CHAR_GENTHUG05_TEMP_91	囚犯5	Two-Face is taking more and more turf. We need a plan.	双面人占的地盘越来越多。咱们得有个计划。
+PENGUIN_Bucket_CHAR_GENTHUG05_TEMP_92_TEMP_92	CHAR_GENTHUG05/PENGUIN_Bucket_CHAR_GENTHUG05_TEMP_92	囚犯5	I nearly died in that gladiator pit.	我差点死在那个角斗场里。
+PENGUIN_Bucket_CHAR_GENTHUG05_TEMP_93_TEMP_93	CHAR_GENTHUG05/PENGUIN_Bucket_CHAR_GENTHUG05_TEMP_93	囚犯5	Only way to join up with Penguin is to fight us and see if you make the grade.	要跟企鹅人，只有一条路，跟我们打一架，看你够不够格。
+PENGUIN_Bucket_CHAR_GENTHUG05_TEMP_94_TEMP_94	CHAR_GENTHUG05/PENGUIN_Bucket_CHAR_GENTHUG05_TEMP_94	囚犯5	Only thing I want is access to the VIP room. I heard that place is insane.	我就想要一样，能进贵宾室。我听说那地方疯得很。
+PENGUIN_Bucket_CHAR_GENTHUG05_TEMP_95_TEMP_95	CHAR_GENTHUG05/PENGUIN_Bucket_CHAR_GENTHUG05_TEMP_95	囚犯5	Penguin's got more guns than anyone else in this place. You name it, he's got it.	这地方谁的枪都没有企鹅人多。你说得出来的，他都有。
+PENGUIN_Bucket_CHAR_GENTHUG05_TEMP_96_TEMP_96	CHAR_GENTHUG05/PENGUIN_Bucket_CHAR_GENTHUG05_TEMP_96	囚犯5	I hear Penguin's just got a new shipment. Can't wait to see what goodies he's got this time.	我听说企鹅人刚到了一批新货。等不及想看看，这回他弄到了什么好东西。
+PENGUIN_Bucket_CHAR_GENTHUG05_TEMP_97_TEMP_97	CHAR_GENTHUG05/PENGUIN_Bucket_CHAR_GENTHUG05_TEMP_97	囚犯5	Freeze just looks like a weird old man out of that costume.	急冻人脱了那身戏服，看着就是个怪老头。
+PENGUIN_Bucket_CHAR_GENTHUG05_TEMP_98_TEMP_98	CHAR_GENTHUG05/PENGUIN_Bucket_CHAR_GENTHUG05_TEMP_98	囚犯5	We've got Freeze. Screw Joker!	急冻人在咱们手里。去他的小丑！
+PENGUIN_Bucket_CHAR_GENTHUG05_TEMP_99_TEMP_99	CHAR_GENTHUG05/PENGUIN_Bucket_CHAR_GENTHUG05_TEMP_99	囚犯5	Penguin's gonna win. I can feel it.	企鹅人会赢的。我有感觉。
+PENGUIN_Bucket_CHAR_GENTHUG05_TEMP_100_TEMP_100	CHAR_GENTHUG05/PENGUIN_Bucket_CHAR_GENTHUG05_TEMP_100	囚犯5	The Joker will be dead soon.	小丑马上就要死了。
+PENGUIN_Bucket_CHAR_GENTHUG05_TEMP_101_TEMP_101	CHAR_GENTHUG05/PENGUIN_Bucket_CHAR_GENTHUG05_TEMP_101	囚犯5	Can't believe Penguin got taken out.	真不敢相信，企鹅人让人给放倒了。
+PENGUIN_Bucket_CHAR_GENTHUG05_TEMP_102_TEMP_102	CHAR_GENTHUG05/PENGUIN_Bucket_CHAR_GENTHUG05_TEMP_102	囚犯5	What do we do now? They'll all be coming for us now.	咱们现在怎么办？他们全都会来找咱们的。
+PENGUIN_Bucket_CHAR_GENTHUG05_TEMP_103_TEMP_103	CHAR_GENTHUG05/PENGUIN_Bucket_CHAR_GENTHUG05_TEMP_103	囚犯5	I should try and find a way to get back in the museum and arm myself. Maybe start my own gang.	我该想办法回博物馆，弄点家伙。没准自己拉个帮派。
+PENGUIN_Bucket_CHAR_GENTHUG05_TEMP_104_TEMP_104	CHAR_GENTHUG05/PENGUIN_Bucket_CHAR_GENTHUG05_TEMP_104	囚犯5	Penguin's vanished. We're all screwed here.	企鹅人不见了。咱们在这儿全完蛋了。
+PENGUIN_Bucket_CHAR_GENTHUG05_TEMP_105_TEMP_105	CHAR_GENTHUG05/PENGUIN_Bucket_CHAR_GENTHUG05_TEMP_105	囚犯5	What's going to happen to al the stuff penguin had in his trophy cabinets.	企鹅人陈列柜里那么多东西，以后怎么办啊？
+TWOFACE_Bucket_CHAR_GENTHUG05_TEMP_44_TEMP_44	CHAR_GENTHUG05/TWOFACE_Bucket_CHAR_GENTHUG05_TEMP_44	囚犯5	We own Penguin's turf. Screw the bird-man.	企鹅人的地盘是咱们的了。去他的鸟人。
+TWOFACE_Bucket_CHAR_GENTHUG05_TEMP_45_TEMP_45	CHAR_GENTHUG05/TWOFACE_Bucket_CHAR_GENTHUG05_TEMP_45	囚犯5	With Penguin out the way, it's Joker next.	企鹅人不碍事了，下一个就是小丑。
+TWOFACE_Bucket_CHAR_GENTHUG05_TEMP_46_TEMP_46	CHAR_GENTHUG05/TWOFACE_Bucket_CHAR_GENTHUG05_TEMP_46	囚犯5	Two-Face wants Catwoman dead. It'll be my pleasure.	双面人要猫女死。乐意效劳。
+TWOFACE_Bucket_CHAR_GENTHUG05_TEMP_47_TEMP_47	CHAR_GENTHUG05/TWOFACE_Bucket_CHAR_GENTHUG05_TEMP_47	囚犯5	Now we own the museum and the courthouse. Joker can't be smiling about that.	现在博物馆和法院都是咱们的。小丑这下肯定笑不出来了。
+TWOFACE_Bucket_CHAR_GENTHUG05_TEMP_48_TEMP_48	CHAR_GENTHUG05/TWOFACE_Bucket_CHAR_GENTHUG05_TEMP_48	囚犯5	Can't believe how many guns penguin had locked up in that museum of his.	真不敢相信，企鹅人在他那座博物馆里锁了这么多枪。
+TWOFACE_Bucket_CHAR_GENTHUG05_TEMP_49_TEMP_49	CHAR_GENTHUG05/TWOFACE_Bucket_CHAR_GENTHUG05_TEMP_49	囚犯5	Won't be long and we'll own this whole town.	用不了多久，这整座城就都是咱们的了。
+TWOFACE_Bucket_CHAR_GENTHUG05_TEMP_50_TEMP_50	CHAR_GENTHUG05/TWOFACE_Bucket_CHAR_GENTHUG05_TEMP_50	囚犯5	Joker's idiots can come and beg us to let them live.	小丑的那帮白痴，可以来求咱们饶他们一命。
+TWOFACE_Bucket_CHAR_GENTHUG05_TEMP_51_TEMP_51	CHAR_GENTHUG05/TWOFACE_Bucket_CHAR_GENTHUG05_TEMP_51	囚犯5	Joker's dead. Good.	小丑死了。太好了。
+ALL_Bucket_CHAR_GENTHUG06_COLD_Cold_COLD_Cold	CHAR_GENTHUG06/ALL_Bucket_CHAR_GENTHUG06_COLD_Cold	囚犯6	It's like ice.	跟冰似的。
+ALL_Bucket_CHAR_GENTHUG06_COLD_Cold_2_COLD_Cold-2	CHAR_GENTHUG06/ALL_Bucket_CHAR_GENTHUG06_COLD_Cold_2	囚犯6	So cold, I can't even think.	真冷，我连脑子都转不动了。
+ALL_Bucket_CHAR_GENTHUG06_COLD_Cold_3_COLD_Cold-3	CHAR_GENTHUG06/ALL_Bucket_CHAR_GENTHUG06_COLD_Cold_3	囚犯6	Even the snot in my nose is frozen.	连我鼻子里的鼻涕都冻住了。
+ALL_Bucket_CHAR_GENTHUG06_COLD_Cold_4_COLD_Cold-4	CHAR_GENTHUG06/ALL_Bucket_CHAR_GENTHUG06_COLD_Cold_4	囚犯6	I can't feel my fingers, I'm so cold.	冷得我手指头都没知觉了。
+ALL_Bucket_CHAR_GENTHUG06_COLD_Cold_5_COLD_Cold-5	CHAR_GENTHUG06/ALL_Bucket_CHAR_GENTHUG06_COLD_Cold_5	囚犯6	I didn't know they were going to lock us in a meat locker practically naked.	我可不知道，他们会把咱们差不多光着身子锁进冷库。
+ALL_Bucket_CHAR_GENTHUG06_COLD_Cold_6_COLD_Cold-6	CHAR_GENTHUG06/ALL_Bucket_CHAR_GENTHUG06_COLD_Cold_6	囚犯6	Hey, Strange! How 'bout you send us down some kind of coat! We're freezing our asses off down here!	嘿，斯特兰奇！给咱们送几件外套下来怎么样！我们在下面都快冻死了！
+ALL_Bucket_CHAR_GENTHUG06_COLD_Cold_7_COLD_Cold-7	CHAR_GENTHUG06/ALL_Bucket_CHAR_GENTHUG06_COLD_Cold_7	囚犯6	More snow. Great.	又下雪了。好极了。
+ALL_Bucket_CHAR_GENTHUG06_COLD_Cold_8_COLD_Cold-8	CHAR_GENTHUG06/ALL_Bucket_CHAR_GENTHUG06_COLD_Cold_8	囚犯6	We're freezing in here, Strange! Send us down some warm clothes!	我们在这儿都快冻死了，斯特兰奇！给我们送点暖和的衣服下来！
+ALL_Bucket_CHAR_GENTHUG06_COLD_Cold_9_COLD_Cold-9	CHAR_GENTHUG06/ALL_Bucket_CHAR_GENTHUG06_COLD_Cold_9	囚犯6	Yo, Strange! How about a couple blankets, scarfs, earmuffs, anything! We're freaking freezing here!	哟，斯特兰奇！来几条毯子、围巾、耳罩，什么都行啊！我们都快他妈冻死了！
+ALL_Bucket_CHAR_GENTHUG06_TEMP_01_TEMP_01	CHAR_GENTHUG06/ALL_Bucket_CHAR_GENTHUG06_TEMP_01	囚犯6	Ivy's not been in here long and she's already got weird plants growin' all over the place.	毒藤女来了没多久，就已经弄得到处都长着怪植物。
+ALL_Bucket_CHAR_GENTHUG06_TEMP_02_TEMP_02	CHAR_GENTHUG06/ALL_Bucket_CHAR_GENTHUG06_TEMP_02	囚犯6	I learned my lesson back at the asylum. Stay the hell away from weird ass-plants.	我在疯人院学到教训了。怪里怪气的植物，离它们远点。
+ALL_Bucket_CHAR_GENTHUG06_TEMP_03_TEMP_03	CHAR_GENTHUG06/ALL_Bucket_CHAR_GENTHUG06_TEMP_03	囚犯6	I ain't seen Bane yet, but rumor is he's here somewhere.	我还没见过贝恩，不过有传言说，他就在这儿什么地方。
+ALL_Bucket_CHAR_GENTHUG06_TEMP_04_TEMP_04	CHAR_GENTHUG06/ALL_Bucket_CHAR_GENTHUG06_TEMP_04	囚犯6	I guess Bane survived his little encounter back at the asylum. Not many people who can go head to head with the freakin' Batmobile and survive.	看来在疯人院那次小小的遭遇，贝恩活下来了。能跟他妈的蝙蝠车正面对撞还活着的，可没几个人。
+ALL_Bucket_CHAR_GENTHUG06_TEMP_05_TEMP_05	CHAR_GENTHUG06/ALL_Bucket_CHAR_GENTHUG06_TEMP_05	囚犯6	Is Zsasz really the payphone killer?	萨斯真的是那个电话杀手吗？
+ALL_Bucket_CHAR_GENTHUG06_TEMP_06_TEMP_06	CHAR_GENTHUG06/ALL_Bucket_CHAR_GENTHUG06_TEMP_06	囚犯6	Those payphones drive me nuts. Always with the ringing.	那些公用电话快把我逼疯了。老是响个没完。
+ALL_Bucket_CHAR_GENTHUG06_TEMP_07_TEMP_07	CHAR_GENTHUG06/ALL_Bucket_CHAR_GENTHUG06_TEMP_07	囚犯6	Let's get this straight. They don't give us enough food, we don't get warm clothing, but the damn payphones still work fine. Great plan, Strange.	咱们理一理。他们不给咱们足够的吃的，不给咱们暖和的衣服，可那些破公用电话倒是好好的能用。真是好计划，斯特兰奇。
+ALL_Bucket_CHAR_GENTHUG06_TEMP_08_TEMP_08	CHAR_GENTHUG06/ALL_Bucket_CHAR_GENTHUG06_TEMP_08	囚犯6	I ain't seen Killer Croc since I got here. I guess he's down in the sewers somewhere.	我来了以后就没见过杀手鳄。他大概是在下水道里吧。
+ALL_Bucket_CHAR_GENTHUG06_TEMP_09_TEMP_09	CHAR_GENTHUG06/ALL_Bucket_CHAR_GENTHUG06_TEMP_09	囚犯6	The food in here tastes like a goat puked it up.	这儿的饭，吃着像山羊吐出来的。
+ALL_Bucket_CHAR_GENTHUG06_TEMP_10_TEMP_10	CHAR_GENTHUG06/ALL_Bucket_CHAR_GENTHUG06_TEMP_10	囚犯6	Strange has got a room somewhere in this place that's full of all the loot he's taken off of us guys. Just give me five minutes in that place and I'll come out a millionaire.	斯特兰奇在这地方有间屋子，里面全是他从咱们弟兄身上拿走的好东西。让我在那儿待五分钟，出来我就是百万富翁。
+ALL_Bucket_CHAR_GENTHUG06_TEMP_11_TEMP_11	CHAR_GENTHUG06/ALL_Bucket_CHAR_GENTHUG06_TEMP_11	囚犯6	Where's Batman gone? I haven't seen him for hours.	蝙蝠侠上哪儿去了？我好几个小时没见过他了。
+ALL_Bucket_CHAR_GENTHUG06_TEMP_12_TEMP_12	CHAR_GENTHUG06/ALL_Bucket_CHAR_GENTHUG06_TEMP_12	囚犯6	I heard Batman doesn't look too well at the moment. Has he got the same thing as the Joker?	我听说蝙蝠侠现在脸色不太好。他是不是得了跟小丑一样的病？
+ALL_Bucket_CHAR_GENTHUG06_TEMP_13_TEMP_13	CHAR_GENTHUG06/ALL_Bucket_CHAR_GENTHUG06_TEMP_13	囚犯6	I don't believe Batman is working with Freeze. Someone is definitely screwing over the other. Just got to wait and see who.	我不信蝙蝠侠会跟急冻人搭伙。肯定有一个在坑另一个。就等着看是谁了。
+ALL_Bucket_CHAR_GENTHUG06_TEMP_14_TEMP_14	CHAR_GENTHUG06/ALL_Bucket_CHAR_GENTHUG06_TEMP_14	囚犯6	With any luck, Batman's already dead.	运气好的话，蝙蝠侠已经死了。
+ALL_Bucket_CHAR_GENTHUG06_TEMP_15_TEMP_15	CHAR_GENTHUG06/ALL_Bucket_CHAR_GENTHUG06_TEMP_15	囚犯6	I heard that reporter Vale was in the copter Joker shot down.	我听说小丑打下来的那架直升机上，有那个叫维尔的记者。
+ALL_Bucket_CHAR_GENTHUG06_TEMP_16_TEMP_16	CHAR_GENTHUG06/ALL_Bucket_CHAR_GENTHUG06_TEMP_16	囚犯6	Freeze and Batman were fighting back at the G.C.P.D. Sounded like something out of a movie.	急冻人和蝙蝠侠刚才在GCPD打起来了。听着跟电影似的。
+ALL_Bucket_CHAR_GENTHUG06_TEMP_17_TEMP_17	CHAR_GENTHUG06/ALL_Bucket_CHAR_GENTHUG06_TEMP_17	囚犯6	So Batman saved the mayor. What an idiot.	这么说，蝙蝠侠救了市长。真是个白痴。
+ALL_Bucket_CHAR_GENTHUG06_TEMP_18_TEMP_18	CHAR_GENTHUG06/ALL_Bucket_CHAR_GENTHUG06_TEMP_18	囚犯6	Catwoman and Poison Ivy working together? I've heard crazier ideas.	猫女跟毒藤女搭伙？更疯狂的主意我也听过。
+ALL_Bucket_CHAR_GENTHUG06_TEMP_19_TEMP_19	CHAR_GENTHUG06/ALL_Bucket_CHAR_GENTHUG06_TEMP_19	囚犯6	Why the hell are they shooting at us?	他们干吗朝咱们开枪？
+ALL_Bucket_CHAR_GENTHUG06_TEMP_20_TEMP_20	CHAR_GENTHUG06/ALL_Bucket_CHAR_GENTHUG06_TEMP_20	囚犯6	Strange is crazy. How does he think he's going to get away with killing us all.	斯特兰奇疯了。把咱们全杀了，他以为他能没事？
+ALL_Bucket_CHAR_GENTHUG06_TEMP_21_TEMP_21	CHAR_GENTHUG06/ALL_Bucket_CHAR_GENTHUG06_TEMP_21	囚犯6	Damn, the Steel Mill was hit. Where next?	该死，钢铁厂中弹了。接下来是哪儿？
+ALL_Bucket_CHAR_GENTHUG06_TEMP_22_TEMP_22	CHAR_GENTHUG06/ALL_Bucket_CHAR_GENTHUG06_TEMP_22	囚犯6	The choppers are killing everyone. Who authorized that?	直升机见人就杀。是谁批准的？
+ALL_Bucket_CHAR_GENTHUG06_TEMP_23_TEMP_23	CHAR_GENTHUG06/ALL_Bucket_CHAR_GENTHUG06_TEMP_23	囚犯6	So, Joker's dead. End of an era, man. End of a freakin' era.	这么说，小丑死了。一个时代结束了，伙计。一个他妈的时代结束了。
+ALL_Bucket_CHAR_GENTHUG06_TEMP_24_TEMP_24	CHAR_GENTHUG06/ALL_Bucket_CHAR_GENTHUG06_TEMP_24	囚犯6	How the hell did Catwoman get away with all that crap from Strange's vault?	猫女怎么能从斯特兰奇的金库里拿走那么多东西？
+ALL_Bucket_CHAR_GENTHUG06_TEMP_25_TEMP_25	CHAR_GENTHUG06/ALL_Bucket_CHAR_GENTHUG06_TEMP_25	囚犯6	Joker's not dead. I don't believe it.	小丑没死。我不信。
+ALL_Bucket_CHAR_GENTHUG06_TEMP_26_TEMP_26	CHAR_GENTHUG06/ALL_Bucket_CHAR_GENTHUG06_TEMP_26	囚犯6	Joker's died before. He'll die again. No way is he dead for good. He... he can't be.	小丑以前也死过。他以后还会死。他不可能真就这么死了。他……他不可能死。
+ALL_Bucket_CHAR_GENTHUG06_TEMP_27_TEMP_27	CHAR_GENTHUG06/ALL_Bucket_CHAR_GENTHUG06_TEMP_27	囚犯6	So Joker had Clayface impersonating him? How the hell didn't I notice?	这么说，是小丑让泥面人假扮他？我怎么没看出来呢？
+ALL_Bucket_CHAR_GENTHUG06_TEMP_28_TEMP_28	CHAR_GENTHUG06/ALL_Bucket_CHAR_GENTHUG06_TEMP_28	囚犯6	Man, I sure feel better now there ain't a bunch of helicopters trying to kill us.	天哪，现在没有一帮直升机想杀咱们，我感觉好多了。
+ALL_Bucket_CHAR_GENTHUG06_TEMP_29_TEMP_29	CHAR_GENTHUG06/ALL_Bucket_CHAR_GENTHUG06_TEMP_29	囚犯6	I hope Strange died in a really painful way.	但愿斯特兰奇死得特别惨。
+ALL_Bucket_CHAR_GENTHUG06_TEMP_30_TEMP_30	CHAR_GENTHUG06/ALL_Bucket_CHAR_GENTHUG06_TEMP_30	囚犯6	What next? Are they going to build a bigger prison or what?	接下来呢？他们是要造座更大的监狱还是怎么着？
+ALL_Bucket_CHAR_GENTHUG06_TEMP_31_TEMP_31	CHAR_GENTHUG06/ALL_Bucket_CHAR_GENTHUG06_TEMP_31	囚犯6	I hear Strange was in the tower when it blew. Now he's all over Arkham City.	我听说塔爆炸的时候，斯特兰奇就在里头。现在他撒得满阿卡姆之城都是。
+ALL_Bucket_CHAR_GENTHUG06_TEMP_32_TEMP_32	CHAR_GENTHUG06/ALL_Bucket_CHAR_GENTHUG06_TEMP_32	囚犯6	Batman was fighting someone when the tower blew. Who was it?	塔爆炸的时候，蝙蝠侠正跟谁打架。是谁啊？
+ALL_Bucket_CHAR_GENTHUG06_TEMP_33_TEMP_33	CHAR_GENTHUG06/ALL_Bucket_CHAR_GENTHUG06_TEMP_33	囚犯6	Where are they gonna move us to next?	他们接下来要把咱们转到哪儿去？
+ALL_Bucket_CHAR_GENTHUG06_TEMP_34_TEMP_34	CHAR_GENTHUG06/ALL_Bucket_CHAR_GENTHUG06_TEMP_34	囚犯6	I guess Arkham City needs a new warden.	看来阿卡姆之城需要个新典狱长了。
+ALL_Bucket_CHAR_GENTHUG06_TEMP_35_TEMP_35	CHAR_GENTHUG06/ALL_Bucket_CHAR_GENTHUG06_TEMP_35	囚犯6	Gordon's gonna shut down Arkham City soon. Then where are we gonna go? I kind of like it now that Strange and the Joker's gone.	戈登很快就会把阿卡姆之城关掉。到时候咱们去哪儿？斯特兰奇和小丑都没了，我倒有点喜欢这儿了。
+ALL_Bucket_CHAR_GENTHUG06_TEMP_36_TEMP_36	CHAR_GENTHUG06/ALL_Bucket_CHAR_GENTHUG06_TEMP_36	囚犯6	Where next? Blackgate? Some new prison? Who'd be stupid enough to build another crazy prison after what went down here.	接下来去哪儿？黑门监狱？哪座新监狱？这儿出了那种事，谁会蠢到再造一座疯狂的监狱啊。
+ALL_Bucket_CHAR_GENTHUG06_TEMP_100_TEMP_100	CHAR_GENTHUG06/ALL_Bucket_CHAR_GENTHUG06_TEMP_100	囚犯6	I ain't been round this neighborhood since ten years ago. Still stinks.	我十年没来过这一带了。还是那么臭。
+ALL_Bucket_CHAR_GENTHUG06_TEMP_101_TEMP_101	CHAR_GENTHUG06/ALL_Bucket_CHAR_GENTHUG06_TEMP_101	囚犯6	How the hell is it alright for TYGER to be using guns like those. This is a prison, not a war-zone.	TYGER怎么能用那种枪？这儿是监狱，又不是战场。
+ALL_Bucket_CHAR_GENTHUG06_TEMP_102_TEMP_102	CHAR_GENTHUG06/ALL_Bucket_CHAR_GENTHUG06_TEMP_102	囚犯6	The only freak I ain't seen is Scarecrow. Maybe, maybe this is all one of his freakin' nightmares.	我唯一没见过的怪胎，就是稻草人。没准，没准这全是他弄出来的噩梦。
+ALL_Bucket_CHAR_GENTHUG06_TEMP_103_TEMP_103	CHAR_GENTHUG06/ALL_Bucket_CHAR_GENTHUG06_TEMP_103	囚犯6	Strange sent old Sharpie in here. How the hell did he get that kind of power?	斯特兰奇把老夏普弄进来了。他哪儿来那么大的权力？
+ALL_Bucket_CHAR_GENTHUG06_TEMP_104_TEMP_104	CHAR_GENTHUG06/ALL_Bucket_CHAR_GENTHUG06_TEMP_104	囚犯6	I hate being watched. There are cameras everywhere.	我讨厌被人盯着。到处都是摄像头。
+ALL_Bucket_CHAR_GENTHUG06_TEMP_105_TEMP_105	CHAR_GENTHUG06/ALL_Bucket_CHAR_GENTHUG06_TEMP_105	囚犯6	Catwoman sure is hot. I'd love me a piece of her.	猫女是真辣。我真想跟她亲热亲热。
+ALL_Bucket_CHAR_GENTHUG06_TEMP_106_TEMP_106	CHAR_GENTHUG06/ALL_Bucket_CHAR_GENTHUG06_TEMP_106	囚犯6	Catwoman should watch out. Walking round looking like that could get her in trouble.	猫女得当心点。那副样子走来走去，会惹上麻烦的。
+JOKER_Bucket_CHAR_GENTHUG06_TEMP_45_TEMP_45	CHAR_GENTHUG06/JOKER_Bucket_CHAR_GENTHUG06_TEMP_45	囚犯6	Is the boss gonna make it? He didn't look to good.	老大挺得过来吗？他脸色不太好。
+JOKER_Bucket_CHAR_GENTHUG06_TEMP_46_TEMP_46	CHAR_GENTHUG06/JOKER_Bucket_CHAR_GENTHUG06_TEMP_46	囚犯6	Joker is looking really sick. Last person I saw looking that bad was my ex-girlfriend, and she'd been in the ocean three weeks when they pulled her out.	小丑看着真的病得不轻。我上回见到脸色那么差的，是我前女友，她在海里泡了三个星期才捞上来。
+JOKER_Bucket_CHAR_GENTHUG06_TEMP_47_TEMP_47	CHAR_GENTHUG06/JOKER_Bucket_CHAR_GENTHUG06_TEMP_47	囚犯6	Harley is gonna go full on crazy when Joker dies.	等小丑死了，哈莉会彻底疯掉。
+JOKER_Bucket_CHAR_GENTHUG06_TEMP_48_TEMP_48	CHAR_GENTHUG06/JOKER_Bucket_CHAR_GENTHUG06_TEMP_48	囚犯6	When Joker buys it, I'm getting as far away from Harley as I can.	等小丑咽了气，我要离哈莉越远越好。
+JOKER_Bucket_CHAR_GENTHUG06_TEMP_49_TEMP_49	CHAR_GENTHUG06/JOKER_Bucket_CHAR_GENTHUG06_TEMP_49	囚犯6	If Joker dies, I am getting the hell away from Harley. She'll be out of control.	要是小丑死了，我就赶紧离哈莉远远的。她会失控的。
+JOKER_Bucket_CHAR_GENTHUG06_TEMP_50_TEMP_50	CHAR_GENTHUG06/JOKER_Bucket_CHAR_GENTHUG06_TEMP_50	囚犯6	So Freeze was working for Joker, then Batman was working with Freeze and now Freeze is fighting Batman. It's hard to keep up in here.	急冻人先是给小丑干活，后来蝙蝠侠又跟急冻人搭伙，现在急冻人又跟蝙蝠侠打起来了。这儿的事真是跟不上。
+JOKER_Bucket_CHAR_GENTHUG06_TEMP_52_TEMP_52	CHAR_GENTHUG06/JOKER_Bucket_CHAR_GENTHUG06_TEMP_52	囚犯6	Someone told me Joker poisoned Batman. It's his last laugh. It is pretty funny.	有人告诉我，小丑给蝙蝠侠下了毒。这是他的最后一笑。还挺好笑的。
+JOKER_Bucket_CHAR_GENTHUG06_TEMP_53_TEMP_53	CHAR_GENTHUG06/JOKER_Bucket_CHAR_GENTHUG06_TEMP_53	囚犯6	I'll stop Batman and Freeze. No one's getting away with double crossing Joker while I'm still alive.	我会拦住蝙蝠侠和急冻人。只要我还活着，谁骗了小丑都别想没事。
+JOKER_Bucket_CHAR_GENTHUG06_TEMP_54_TEMP_54	CHAR_GENTHUG06/JOKER_Bucket_CHAR_GENTHUG06_TEMP_54	囚犯6	Penguin's finished, Batman's next.	企鹅人完了，下一个是蝙蝠侠。
+JOKER_Bucket_CHAR_GENTHUG06_TEMP_55_TEMP_55	CHAR_GENTHUG06/JOKER_Bucket_CHAR_GENTHUG06_TEMP_55	囚犯6	People shouldn't of written off the Joker. He gets pushed into a corner, he comes out fighting... usually with a knife.	大家不该以为小丑就完了。把他逼到墙角，他就会杀出来……通常还拿着刀。
+JOKER_Bucket_CHAR_GENTHUG06_TEMP_56_TEMP_56	CHAR_GENTHUG06/JOKER_Bucket_CHAR_GENTHUG06_TEMP_56	囚犯6	Freeze don't dare attack us while Joker's still got his bitch on ice.	只要小丑还把他老婆冻着，急冻人就不敢来打咱们。
+JOKER_Bucket_CHAR_GENTHUG06_TEMP_57_TEMP_57	CHAR_GENTHUG06/JOKER_Bucket_CHAR_GENTHUG06_TEMP_57	囚犯6	I think Harley may just have outsmarted Batman. Is is April first already?	我看哈莉没准真把蝙蝠侠给耍了。这就到愚人节了？
+JOKER_Bucket_CHAR_GENTHUG06_TEMP_58_TEMP_58	CHAR_GENTHUG06/JOKER_Bucket_CHAR_GENTHUG06_TEMP_58	囚犯6	Batman goes through an army of snipers like we were children.	蝙蝠侠穿过一大群狙击手，就像我们是小孩子。
+JOKER_Bucket_CHAR_GENTHUG06_TEMP_59_TEMP_59	CHAR_GENTHUG06/JOKER_Bucket_CHAR_GENTHUG06_TEMP_59	囚犯6	I gotta find somewhere safe to hole up. Won't be long before this entire place is on fire.	我得找个安全的地方躲起来。用不了多久，这整个地方都会烧起来。
+JOKER_Bucket_CHAR_GENTHUG06_TEMP_60_TEMP_60	CHAR_GENTHUG06/JOKER_Bucket_CHAR_GENTHUG06_TEMP_60	囚犯6	Freeze should market that cure. Joker looks like a movie star.	急冻人该把那解药拿去卖。小丑看着像个电影明星。
+JOKER_Bucket_CHAR_GENTHUG06_TEMP_61_TEMP_61	CHAR_GENTHUG06/JOKER_Bucket_CHAR_GENTHUG06_TEMP_61	囚犯6	Whatever Joker took, it made him good as new.	不管小丑用了什么，他跟没病过一样了。
+JOKER_Bucket_CHAR_GENTHUG06_TEMP_62_TEMP_62	CHAR_GENTHUG06/JOKER_Bucket_CHAR_GENTHUG06_TEMP_62	囚犯6	No one's getting past us. We're armed to the teeth and ready for anyone.	谁也别想从咱们这儿过去。咱们武装到了牙齿，谁来都不怕。
+JOKER_Bucket_CHAR_GENTHUG06_TEMP_63_TEMP_63	CHAR_GENTHUG06/JOKER_Bucket_CHAR_GENTHUG06_TEMP_63	囚犯6	Joker's using TYGER weapons. Where'd he get 'em from?	小丑在用TYGER的武器。他从哪儿弄来的？
+JOKER_Bucket_CHAR_GENTHUG06_TEMP_64_TEMP_64	CHAR_GENTHUG06/JOKER_Bucket_CHAR_GENTHUG06_TEMP_64	囚犯6	No sign of Batman. Just how I like it.	没有蝙蝠侠的踪影。正合我意。
+JOKER_Bucket_CHAR_GENTHUG06_TEMP_65_TEMP_65	CHAR_GENTHUG06/JOKER_Bucket_CHAR_GENTHUG06_TEMP_65	囚犯6	I hear Joker's planning on becoming imortal, sounds crazy, but hey, it's Joker. Anything's possible.	我听说小丑打算永生，听着挺疯狂的，不过，嘿，他是小丑嘛。什么都有可能。
+JOKER_Bucket_CHAR_GENTHUG06_TEMP_66_TEMP_66	CHAR_GENTHUG06/JOKER_Bucket_CHAR_GENTHUG06_TEMP_66	囚犯6	Joker's tricked the Bat. That idiot never learns.	小丑把那只蝙蝠给耍了。那白痴就是不长记性。
+JOKER_Bucket_CHAR_GENTHUG06_TEMP_67_TEMP_67	CHAR_GENTHUG06/JOKER_Bucket_CHAR_GENTHUG06_TEMP_67	囚犯6	Finally. I get to kill Batman and everyone will know my name.	终于轮到我杀蝙蝠侠了，人人都会知道我的名字。
+JOKER_Bucket_CHAR_GENTHUG06_TEMP_68_TEMP_68	CHAR_GENTHUG06/JOKER_Bucket_CHAR_GENTHUG06_TEMP_68	囚犯6	Who was that chick with the Joker? Someone said it was Batman's girlfriend, but that can't be true, can it?	跟小丑在一起的那个妞是谁？有人说是蝙蝠侠的女朋友，不可能是真的吧？
+JOKER_Bucket_CHAR_GENTHUG06_TEMP_69_TEMP_69	CHAR_GENTHUG06/JOKER_Bucket_CHAR_GENTHUG06_TEMP_69	囚犯6	Joker's going to live forever so screw you Gotham!	小丑要永远活下去了，所以，去你的吧，哥谭！
+JOKER_Bucket_CHAR_GENTHUG06_TEMP_70_TEMP_70	CHAR_GENTHUG06/JOKER_Bucket_CHAR_GENTHUG06_TEMP_70	囚犯6	Won't be long now. Joker's gonna march his way out of this hell hole and show Gotham who's boss.	快了。小丑要大摇大摆地走出这个鬼地方，让哥谭知道谁是老大。
+JOKER_Bucket_CHAR_GENTHUG06_TEMP_71_TEMP_71	CHAR_GENTHUG06/JOKER_Bucket_CHAR_GENTHUG06_TEMP_71	囚犯6	Harley's gone crazy. No way am I going near her.	哈莉疯了。我可绝不靠近她。
+JOKER_Bucket_CHAR_GENTHUG06_TEMP_72_TEMP_72	CHAR_GENTHUG06/JOKER_Bucket_CHAR_GENTHUG06_TEMP_72	囚犯6	I don't know what to do. Joker's dead and Harley's not stopped crying since.	我不知道该怎么办。小丑死了，哈莉到现在哭都没停过。
+JOKER_Bucket_CHAR_GENTHUG06_TEMP_73_TEMP_73	CHAR_GENTHUG06/JOKER_Bucket_CHAR_GENTHUG06_TEMP_73	囚犯6	Harley hasn't been seen since Joker died. I heard she killed the last person who asked how she was feelin'.	小丑死了以后，就没人见过哈莉。我听说上一个问她心情怎么样的人，让她给杀了。
+JOKER_Bucket_CHAR_GENTHUG06_TEMP_74_TEMP_74	CHAR_GENTHUG06/JOKER_Bucket_CHAR_GENTHUG06_TEMP_74	囚犯6	Harley's still crying. She should look out. If she's not careful someone may just walk up to her and put her out of her misery.	哈莉还在哭。她得当心点。一不小心，没准就有人走过去，给她个痛快。
+PENGUIN_Bucket_CHAR_GENTHUG06_TEMP_75_TEMP_75	CHAR_GENTHUG06/PENGUIN_Bucket_CHAR_GENTHUG06_TEMP_75	囚犯6	Penguin got all the best crap in Arkham City.	阿卡姆之城最好的玩意儿，都让企鹅人弄到了。
+PENGUIN_Bucket_CHAR_GENTHUG06_TEMP_77_TEMP_77	CHAR_GENTHUG06/PENGUIN_Bucket_CHAR_GENTHUG06_TEMP_77	囚犯6	Penguin wants Batman stopped and taken to him. It'll be my pleasure.	企鹅人要咱们拦住蝙蝠侠，抓去见他。乐意效劳。
+PENGUIN_Bucket_CHAR_GENTHUG06_TEMP_78_TEMP_78	CHAR_GENTHUG06/PENGUIN_Bucket_CHAR_GENTHUG06_TEMP_78	囚犯6	Batman won't get anywhere near this place. Soon as I see him, he's gonna be missing little pieces of his brain.	蝙蝠侠别想靠近这地方。只要让我看见他，他就得少几块脑子。
+PENGUIN_Bucket_CHAR_GENTHUG06_TEMP_79_TEMP_79	CHAR_GENTHUG06/PENGUIN_Bucket_CHAR_GENTHUG06_TEMP_79	囚犯6	We need to stop standing around and strike back. Joker needs to pay.	咱们别光站着了，该还击了。小丑得付出代价。
+PENGUIN_Bucket_CHAR_GENTHUG06_TEMP_80_TEMP_80	CHAR_GENTHUG06/PENGUIN_Bucket_CHAR_GENTHUG06_TEMP_80	囚犯6	What the hell is that weird ass puppet back in the trophy cabinet?	陈列柜里那个怪里怪气的木偶到底是什么玩意儿？
+PENGUIN_Bucket_CHAR_GENTHUG06_TEMP_81_TEMP_81	CHAR_GENTHUG06/PENGUIN_Bucket_CHAR_GENTHUG06_TEMP_81	囚犯6	I can't believe Zsasz broke free. He could be anywhere.	我真不敢相信，萨斯逃出去了。他哪儿都有可能。
+PENGUIN_Bucket_CHAR_GENTHUG06_TEMP_82_TEMP_82	CHAR_GENTHUG06/PENGUIN_Bucket_CHAR_GENTHUG06_TEMP_82	囚犯6	Bruce Wayne's mine. I'll march that rich a-hole up to the Penguin and collect my reward.	布鲁斯·韦恩是我的。我要押着那个有钱的混蛋去见企鹅人，领我的赏。
+PENGUIN_Bucket_CHAR_GENTHUG06_TEMP_83_TEMP_83	CHAR_GENTHUG06/PENGUIN_Bucket_CHAR_GENTHUG06_TEMP_83	囚犯6	Why the hell is that weird looking Ninja in Penguin's trophy cabinet?	企鹅人的陈列柜里，怎么会有那个怪模怪样的忍者？
+PENGUIN_Bucket_CHAR_GENTHUG06_TEMP_84_TEMP_84	CHAR_GENTHUG06/PENGUIN_Bucket_CHAR_GENTHUG06_TEMP_84	囚犯6	Two-Face's forces are spreading out and taking over. We need to strike back now.	双面人的人马正在扩张，到处抢地盘。咱们现在就得还击。
+PENGUIN_Bucket_CHAR_GENTHUG06_TEMP_85_TEMP_85	CHAR_GENTHUG06/PENGUIN_Bucket_CHAR_GENTHUG06_TEMP_85	囚犯6	The only way to get into Penguin's gang is to fight in the gladiator pit. I lasted 3 hours.	要进企鹅人的帮，只有在角斗场里打。我撑了3个小时。
+PENGUIN_Bucket_CHAR_GENTHUG06_TEMP_86_TEMP_86	CHAR_GENTHUG06/PENGUIN_Bucket_CHAR_GENTHUG06_TEMP_86	囚犯6	Penguin only hires the best. All the other losers can go screw themselves.	企鹅人只雇最好的。别的废物都滚一边去。
+PENGUIN_Bucket_CHAR_GENTHUG06_TEMP_87_TEMP_87	CHAR_GENTHUG06/PENGUIN_Bucket_CHAR_GENTHUG06_TEMP_87	囚犯6	I'm getting VIP access to the Iceberg Lounge. All I gotta do is kill Batman. Should be easy.	我要拿到冰山俱乐部贵宾室的资格了。我只要杀了蝙蝠侠就行。应该很容易。
+PENGUIN_Bucket_CHAR_GENTHUG06_TEMP_88_TEMP_88	CHAR_GENTHUG06/PENGUIN_Bucket_CHAR_GENTHUG06_TEMP_88	囚犯6	Penguin's got all the best toys.	最好的玩具都在企鹅人手里。
+PENGUIN_Bucket_CHAR_GENTHUG06_TEMP_89_TEMP_89	CHAR_GENTHUG06/PENGUIN_Bucket_CHAR_GENTHUG06_TEMP_89	囚犯6	Penguin just took delivery of some new weapons. I hear they're the best money can buy.	企鹅人刚收到一批新武器。我听说是有钱能买到的最好的货。
+PENGUIN_Bucket_CHAR_GENTHUG06_TEMP_90_TEMP_90	CHAR_GENTHUG06/PENGUIN_Bucket_CHAR_GENTHUG06_TEMP_90	囚犯6	Freeze looks like crap. Maybe that's just because we took his precious suit,	急冻人脸色真差。没准只是因为咱们拿走了他的宝贝战甲。
+PENGUIN_Bucket_CHAR_GENTHUG06_TEMP_91_TEMP_91	CHAR_GENTHUG06/PENGUIN_Bucket_CHAR_GENTHUG06_TEMP_91	囚犯6	Joker's going to have to find himself a new mad scientist if he wants to get fixed.	小丑要想治好，得另找一个疯子科学家了。
+PENGUIN_Bucket_CHAR_GENTHUG06_TEMP_92_TEMP_92	CHAR_GENTHUG06/PENGUIN_Bucket_CHAR_GENTHUG06_TEMP_92	囚犯6	Penguin's got Freeze and all his gadgets, No one will dare go up against us now.	急冻人和他所有的装备都在企鹅人手里，现在没人敢跟咱们作对了。
+PENGUIN_Bucket_CHAR_GENTHUG06_TEMP_93_TEMP_93	CHAR_GENTHUG06/PENGUIN_Bucket_CHAR_GENTHUG06_TEMP_93	囚犯6	Not long now, Joker. Not long now.	快了，小丑。快了。
+PENGUIN_Bucket_CHAR_GENTHUG06_TEMP_94_TEMP_94	CHAR_GENTHUG06/PENGUIN_Bucket_CHAR_GENTHUG06_TEMP_94	囚犯6	Man, Penguin lost. What now?	天哪，企鹅人输了。现在怎么办？
+PENGUIN_Bucket_CHAR_GENTHUG06_TEMP_95_TEMP_95	CHAR_GENTHUG06/PENGUIN_Bucket_CHAR_GENTHUG06_TEMP_95	囚犯6	Who's best? Joker or Two-Face? Man, they're as bad as each other.	哪个好一点？小丑还是双面人？天哪，他俩一样坏。
+PENGUIN_Bucket_CHAR_GENTHUG06_TEMP_96_TEMP_96	CHAR_GENTHUG06/PENGUIN_Bucket_CHAR_GENTHUG06_TEMP_96	囚犯6	I haven't seen Batman leave the museum. is he still in there?	我没看见蝙蝠侠离开博物馆。他还在里面吗？
+PENGUIN_Bucket_CHAR_GENTHUG06_TEMP_97_TEMP_97	CHAR_GENTHUG06/PENGUIN_Bucket_CHAR_GENTHUG06_TEMP_97	囚犯6	Penguin went dark a while ago. What the hell are we supposed to do now?	企鹅人没音信有一阵子了。咱们现在到底该怎么办？
+PENGUIN_Bucket_CHAR_GENTHUG06_TEMP_98_TEMP_98	CHAR_GENTHUG06/PENGUIN_Bucket_CHAR_GENTHUG06_TEMP_98	囚犯6	The ninja Penguin kept in that damn cabinet escaped. No way am I going to try and stop her. I saw what she did to the last guy who tried.	企鹅人关在那个破柜子里的忍者逃走了。我可绝不去拦她。上一个想拦她的人是什么下场，我看见了。
+TWOFACE_Bucket_CHAR_GENTHUG06_TEMP_37_TEMP_37	CHAR_GENTHUG06/TWOFACE_Bucket_CHAR_GENTHUG06_TEMP_37	囚犯6	Penguin's gone. Oh, we own this place now.	企鹅人没了。哦，现在这地方是咱们的了。
+TWOFACE_Bucket_CHAR_GENTHUG06_TEMP_38_TEMP_38	CHAR_GENTHUG06/TWOFACE_Bucket_CHAR_GENTHUG06_TEMP_38	囚犯6	Penguin's lost. Now it's just us against the Joker. Two-Face wants him dead.	企鹅人输了。现在就是咱们跟小丑的事了。双面人要他死。
+TWOFACE_Bucket_CHAR_GENTHUG06_TEMP_39_TEMP_39	CHAR_GENTHUG06/TWOFACE_Bucket_CHAR_GENTHUG06_TEMP_39	囚犯6	Two-Face wants Catwoman dead. Guess he owes her for what she did to him back at the courtroom.	双面人要猫女死。看来是为了她在法庭上对他干的事，要跟她算账。
+TWOFACE_Bucket_CHAR_GENTHUG06_TEMP_40_TEMP_40	CHAR_GENTHUG06/TWOFACE_Bucket_CHAR_GENTHUG06_TEMP_40	囚犯6	Joker must be crapping himself. Two-Face is coming to get him.	小丑肯定吓得拉裤子了。双面人要去收拾他了。
+TWOFACE_Bucket_CHAR_GENTHUG06_TEMP_41_TEMP_41	CHAR_GENTHUG06/TWOFACE_Bucket_CHAR_GENTHUG06_TEMP_41	囚犯6	Can't believe how many guns Penguin had locked up in that museum of his. We're gonna be invincible now.	真不敢相信，企鹅人在他那座博物馆里锁了这么多枪。咱们现在天下无敌了。
+TWOFACE_Bucket_CHAR_GENTHUG06_TEMP_42_TEMP_42	CHAR_GENTHUG06/TWOFACE_Bucket_CHAR_GENTHUG06_TEMP_42	囚犯6	With Joker out of the way, this place will be ours.	小丑不碍事了，这地方就是咱们的了。
+TWOFACE_Bucket_CHAR_GENTHUG06_TEMP_43_TEMP_43	CHAR_GENTHUG06/TWOFACE_Bucket_CHAR_GENTHUG06_TEMP_43	囚犯6	Joker's crew are being led by Quinn. I heard she's been a mess since her boyfriend bought it.	现在是奎茵带着小丑的人。我听说自从她男朋友咽了气，她就垮了。
+TWOFACE_Bucket_CHAR_GENTHUG06_TEMP_44_TEMP_44	CHAR_GENTHUG06/TWOFACE_Bucket_CHAR_GENTHUG06_TEMP_44	囚犯6	Joker's dead. Makes me laugh every time I think about it.	小丑死了。我每次想起来都要笑。
+CHAR_JL2.IDLES/IDLES_01	CHAR_JL2/IDLES	阿布拉莫维奇2	You look so strong. You're not so strong. I kill you with one hand.	你看着很强。你其实没那么强。我一只手就能杀你。
+IDLES_06	CHAR_JL2/IDLES	阿布拉莫维奇2	Why won't you die?	你怎么还不死？
+IDLES_07	CHAR_JL2/IDLES	阿布拉莫维奇2	I shall kill you!	我要杀了你！
+IDLES_08	CHAR_JL2/IDLES	阿布拉莫维奇2	Look at you! How can you beat me?!	瞧瞧你！你怎么可能打得过我？！
+OUTCAST_1.BM_Leave_Fight/BM_Leave_Fight_Cocky-3	OUTCAST_1/BM_Leave_Fight	囚犯10	Yeah you better run! You come back and I am going to kick your ass, Batman!	知道怕了吧，快跑！你敢回来，我就踢烂你的屁股，蝙蝠侠！
+OUTCAST_1.BM_Leave_Fight/BM_Leave_Fight_Cocky-4	OUTCAST_1/BM_Leave_Fight	囚犯10	The streets are ours, Batman!	街上是我们的，蝙蝠侠！
+OUTCAST_1.Cower_BM/Cower_BM_cower	OUTCAST_1/Cower_BM	囚犯10	Don't hurt me!	别伤害我！
+OUTCAST_1.Cower_BM/Cower_BM_cower-2	OUTCAST_1/Cower_BM	囚犯10	Please! Leave me alone!	求求你！放过我吧！
+OUTCAST_1.Cower_BM/Cower_BM_cower-3	OUTCAST_1/Cower_BM	囚犯10	Go away! Go away!	走开！走开！
+OUTCAST_1.Cower_BM/Cower_BM_cower-4	OUTCAST_1/Cower_BM	囚犯10	Get off of me!	放开我！
+OUTCAST_1.Player_Leave_Fight/Player_Leave_Fight_BM_Leave_Fight_Cocky	OUTCAST_1/Player_Leave_Fight	囚犯10	Hey, where you going?	嘿，你去哪儿？
+OUTCAST_1.Player_Leave_Fight/Player_Leave_Fight_BM_Leave_Fight_Cocky-2	OUTCAST_1/Player_Leave_Fight	囚犯10	Yeah, run!	跑啊，接着跑！
+OUTCAST_1.Run_BM/Run_BM_Run	OUTCAST_1/Run_BM	囚犯10	It's Batman. Get out of here!	是蝙蝠侠。快跑！
+OUTCAST_1.Run_BM/Run_BM_Run-2	OUTCAST_1/Run_BM	囚犯10	It's the Bat! Run!	是那只蝙蝠！快跑！
+OUTCAST_1.Run_BM/Run_BM_Run-3	OUTCAST_1/Run_BM	囚犯10	Why the hell is he here? Quick, get out of here!	他怎么会在这儿？快，赶紧走！
+OUTCAST_1.Run_BM/Run_BM_Run-4	OUTCAST_1/Run_BM	囚犯10	Run, run. He's here!	快跑，快跑。他来了！
+OUTCAST_1.See_BM/See_BM_See	OUTCAST_1/See_BM	囚犯10	It's Batman!	是蝙蝠侠！
+OUTCAST_1.See_BM/See_BM_See-2	OUTCAST_1/See_BM	囚犯10	Oh, God! It's him!	天哪！是他！
+OUTCAST_1.See_BM/See_BM_See-3	OUTCAST_1/See_BM	囚犯10	Batman's here!	蝙蝠侠来了！
+OUTCAST_2.BM_Leave_Fight/BM_Leave_Fight_Cocky-3	OUTCAST_2/BM_Leave_Fight	囚犯11	What are you scared of Batman? Worried I'll kick your ass?!	你怕什么啊，蝙蝠侠？怕我踢烂你的屁股？！
+OUTCAST_2.BM_Leave_Fight/BM_Leave_Fight_Cocky-4	OUTCAST_2/BM_Leave_Fight	囚犯11	You ain't welcome here, Batman!	这儿不欢迎你，蝙蝠侠！
+OUTCAST_2.Cower_BM/Cower_BM_cower	OUTCAST_2/Cower_BM	囚犯11	Don't hurt me!	别伤害我！
+OUTCAST_2.Cower_BM/Cower_BM_cower-2	OUTCAST_2/Cower_BM	囚犯11	Please! Don't do it, man. Leave me alone!	求求你！别这样，伙计。放过我吧！
+OUTCAST_2.Cower_BM/Cower_BM_cower-3	OUTCAST_2/Cower_BM	囚犯11	Get away! Please! I didn't do nothin'.	走开！求求你！我什么都没干。
+OUTCAST_2.Cower_BM/Cower_BM_cower-4	OUTCAST_2/Cower_BM	囚犯11	Please don't hurt me! Please! Please!	求求你，别伤害我！求求你！求求你！
+OUTCAST_2.Player_Leave_Fight/Player_Leave_Fight_BM_Leave_Fight_Cocky	OUTCAST_2/Player_Leave_Fight	囚犯11	Hey! Come back, chicken!	嘿！回来，怂包！
+OUTCAST_2.Player_Leave_Fight/Player_Leave_Fight_BM_Leave_Fight_Cocky-2	OUTCAST_2/Player_Leave_Fight	囚犯11	Go on! Run!	快！跑吧！
+OUTCAST_2.Run_BM/Run_BM_Run	OUTCAST_2/Run_BM	囚犯11	It's Batman.	是蝙蝠侠。
+OUTCAST_2.Run_BM/Run_BM_Run-2	OUTCAST_2/Run_BM	囚犯11	He's here!	他来了！
+OUTCAST_2.Run_BM/Run_BM_Run-3	OUTCAST_2/Run_BM	囚犯11	Oh God. He's found us!	天哪。他找到我们了！
+OUTCAST_2.Run_BM/Run_BM_Run-4	OUTCAST_2/Run_BM	囚犯11	Run! Run! The Bat's found us!	快跑！快跑！那只蝙蝠找到我们了！
+OUTCAST_2.See_BM/See_BM_See	OUTCAST_2/See_BM	囚犯11	It's Batman!	是蝙蝠侠！
+OUTCAST_2.See_BM/See_BM_See-2	OUTCAST_2/See_BM	囚犯11	It's him!	是他！
+OUTCAST_2.See_BM/See_BM_See-3	OUTCAST_2/See_BM	囚犯11	Look out!	小心！
+David_H_CAT_01	REACT/David_H	大卫·希金斯	It's you!	是你！
+David_H_CAT_02	REACT/David_H	大卫·希金斯	Catwoman?	猫女？
+David_H_CAT_03	REACT/David_H	大卫·希金斯	Please don't hurt me!	求求你，别伤害我！
+David_H_CAT_04	REACT/David_H	大卫·希金斯	I didn't do anything!	我什么都没干！
+David_H_Recognise	REACT/David_H	大卫·希金斯	Look who it is.	瞧瞧这是谁。
+David_H_Recognise-2	REACT/David_H	大卫·希金斯	Am I glad to see you.	我见到你可太高兴了。
+David_H_Recognise-3	REACT/David_H	大卫·希金斯	Hey, look! Batman's back.	嘿，快看！蝙蝠侠回来了。
+David_H_Recognise-4	REACT/David_H	大卫·希金斯	Someone's in trouble now.	这下有人要倒霉了。
+David_H_Surprised-3	REACT/David_H	大卫·希金斯	Batman! Where the hell did you come from?	蝙蝠侠！你是从哪儿冒出来的？
+David_H_Surprised-4	REACT/David_H	大卫·希金斯	It's like you came out of nowhere.	你就像凭空冒出来的一样。
+Ernest_R_CAT_01	REACT/Ernest_R	欧内斯特·雷	It's you!	是你！
+Ernest_R_CAT_02	REACT/Ernest_R	欧内斯特·雷	Catwoman?	猫女？
+Ernest_R_CAT_03	REACT/Ernest_R	欧内斯特·雷	Please don't hurt me!	求求你，别伤害我！
+Ernest_R_Recognise	REACT/Ernest_R	欧内斯特·雷	Batman's back.	蝙蝠侠回来了。
+Ernest_R_Recognise-2	REACT/Ernest_R	欧内斯特·雷	It's the Bat.	是那只蝙蝠。
+Ernest_R_Recognise-3	REACT/Ernest_R	欧内斯特·雷	There's Batman!	蝙蝠侠在那儿！
+Ernest_R_Recognise-4	REACT/Ernest_R	欧内斯特·雷	So Batman's still here!	原来蝙蝠侠还在这儿！
+Ernest_R_Surprised-3	REACT/Ernest_R	欧内斯特·雷	Jeez!	天哪！
+Ernest_R_Surprised-4	REACT/Ernest_R	欧内斯特·雷	What the hell?	怎么回事？
+Gen_Hobo1_Recognise_01	REACT/Gen_Hobo1	政治犯1	It's you!	是你！
+Gen_Hobo1_Recognise_02	REACT/Gen_Hobo1	政治犯1	Batman?	蝙蝠侠？
+Gen_Hobo1_Recognise_03	REACT/Gen_Hobo1	政治犯1	Please don't hurt me!	求求你，别伤害我！
+Gen_Hobo1_Recognise_04	REACT/Gen_Hobo1	政治犯1	Please. I didn't do anything wrong!	求求你。我没干什么坏事！
+Gen_Hobo1_Surprised_03	REACT/Gen_Hobo1	政治犯1	Jeez, it's you!	天哪，是你！
+Gen_Hobo1_Surprised_04	REACT/Gen_Hobo1	政治犯1	Where the hell did you come from?	你是从哪儿冒出来的？
+Gen_Hobo2_Recognise_01	REACT/Gen_Hobo2	政治犯1	It's you!	是你！
+Gen_Hobo2_CAT_02	REACT/Gen_Hobo2	政治犯1	Catwoman?	猫女？
+Gen_Hobo2_Recognise_03	REACT/Gen_Hobo2	政治犯1	Please don't hurt me!	求求你，别伤害我！
+Gen_Hobo2_Recognise_02	REACT/Gen_Hobo2	政治犯1	Batman?	蝙蝠侠？
+Gen_Hobo2_Recognise_04	REACT/Gen_Hobo2	政治犯1	Please. I didn't do anything wrong!	求求你。我没干什么坏事！
+Gen_Hobo2_Surprised_03	REACT/Gen_Hobo2	政治犯1	Jeez, it's you!	天哪，是你！
+Gen_Hobo2_Surprised_04	REACT/Gen_Hobo2	政治犯1	Where the hell did you come from?	你是从哪儿冒出来的？
+Gen_Hobo3_CAT_01	REACT/Gen_Hobo3	政治犯3	It's you!	是你！
+Gen_Hobo3_CAT_02	REACT/Gen_Hobo3	政治犯3	Catwoman?	猫女？
+Gen_Hobo3_CAT_03	REACT/Gen_Hobo3	政治犯3	Please don't hurt me!	求求你，别伤害我！
+Hobo_5_CAT_01	REACT/Hobo_5	政治犯5	It's you!	是你！
+Hobo_5_CAT_02	REACT/Hobo_5	政治犯5	Catwoman?	猫女？
+Hobo_5_CAT_03	REACT/Hobo_5	政治犯5	Please don't hurt me!	求求你，别伤害我！
+Hobo_5_Recognise	REACT/Hobo_5	政治犯5	Batman's back.	蝙蝠侠回来了。
+Hobo_5_Recognise-2	REACT/Hobo_5	政治犯5	It's the Bat.	是那只蝙蝠。
+Hobo_5_Recognise-3	REACT/Hobo_5	政治犯5	There's Batman!	蝙蝠侠在那儿！
+Hobo_5_Recognise-4	REACT/Hobo_5	政治犯5	So Batman's still here!	原来蝙蝠侠还在这儿！
+Hobo_5_Surprised-3	REACT/Hobo_5	政治犯5	Jeez!	天哪！
+Hobo_5_Surprised-4	REACT/Hobo_5	政治犯5	What the hell?	怎么回事？
+Hobo_6_CAT_01	REACT/Hobo_6	政治犯6	It's you!	是你！
+Hobo_6_CAT_02	REACT/Hobo_6	政治犯6	Catwoman?	猫女？
+Hobo_6_CAT_03	REACT/Hobo_6	政治犯6	Please don't hurt me!	求求你，别伤害我！
+Hobo_6_CAT_04	REACT/Hobo_6	政治犯6	I didn't do anything!	我什么都没干！
+Hobo_6_Recognise	REACT/Hobo_6	政治犯6	Look who it is.	瞧瞧这是谁。
+Hobo_6_Recognise-2	REACT/Hobo_6	政治犯6	Am I glad to see you.	我见到你可太高兴了。
+Hobo_6_Recognise-3	REACT/Hobo_6	政治犯6	Hey, look! Batman's back.	嘿，快看！蝙蝠侠回来了。
+Hobo_6_Recognise-4	REACT/Hobo_6	政治犯6	Someone's in trouble now.	这下有人要倒霉了。
+Hobo_6_Surprised-2	REACT/Hobo_6	政治犯6	What the...?!	什么……？！
+Hobo_6_Surprised-3	REACT/Hobo_6	政治犯6	Batman! Where the hell did you come from?	蝙蝠侠！你是从哪儿冒出来的？
+Hobo_6_Surprised-4	REACT/Hobo_6	政治犯6	It's like you came out of nowhere.	你就像凭空冒出来的一样。
+Ian_B_CAT_01	REACT/Ian_B	伊恩·鲍尔	It's you!	是你！
+Ian_B_CAT_02	REACT/Ian_B	伊恩·鲍尔	Catwoman?	猫女？
+Ian_B_CAT_03	REACT/Ian_B	伊恩·鲍尔	Please don't hurt me!	求求你，别伤害我！
+Ian_B_Recognise	REACT/Ian_B	伊恩·鲍尔	Hey, he's still here!	嘿，他还在这儿！
+Ian_B_Recognise-2	REACT/Ian_B	伊恩·鲍尔	Hey, Batman!	嘿，蝙蝠侠！
+Ian_B_Recognise-3	REACT/Ian_B	伊恩·鲍尔	I feel safer already.	我已经觉得安全多了。
+Ian_B_Recognise-4	REACT/Ian_B	伊恩·鲍尔	I can't believe he's still in here.	我真不敢相信，他还在这儿。
+Ian_B_Surprised-3	REACT/Ian_B	伊恩·鲍尔	Oh Jeez!	天哪！
+Ian_B_Surprised-4	REACT/Ian_B	伊恩·鲍尔	What the hell?	怎么回事？
+Jack_R_Recognise-2	REACT/Jack_R	杰克·莱德	Thank God for that. Batman's back.	谢天谢地。蝙蝠侠回来了。
+Jack_R_Recognise-3	REACT/Jack_R	杰克·莱德	Batman's back.	蝙蝠侠回来了。
+Jack_R_Surprised-3	REACT/Jack_R	杰克·莱德	Jeez, it's you!	天哪，是你！
+Jack_R_Surprised-4	REACT/Jack_R	杰克·莱德	Where the hell did you come from?	你是从哪儿冒出来的？
+SetA-CB_2_GUN-Thug_08.GUN_SetA/GUN_SetA_JAM_01	SetA-CB_2_GUN-Thug_08/GUN_SetA	囚犯1	Damn gun's jammed.	该死，枪卡壳了。
+SetA-CB_2_GUN-Thug_08.GUN_SetA/GUN_SetA_JAM_02	SetA-CB_2_GUN-Thug_08/GUN_SetA	囚犯1	What's wrong with this stupid gun?	这把破枪怎么回事？
+SetA-CB_3_GUN-Thug_03.GUN_SetA/GUN_SetA_JAM_01	SetA-CB_3_GUN-Thug_03/GUN_SetA	囚犯8	Damn gun. What's wrong with you?	该死的枪。你怎么回事？
+SetA-CB_3_GUN-Thug_03.GUN_SetA/GUN_SetA_JAM_02	SetA-CB_3_GUN-Thug_03/GUN_SetA	囚犯8	What's wrong with this stupid gun?	这把破枪怎么回事？
+SetB-CB_2_GUN-Thug_08.GUN_SetA/GUN_SetA_JAM_01	SetB-CB_2_GUN-Thug_08/GUN_SetA	囚犯1	Damn gun's jammed.	该死，枪卡壳了。
+SetB-CB_2_GUN-Thug_08.GUN_SetA/GUN_SetA_JAM_02	SetB-CB_2_GUN-Thug_08/GUN_SetA	囚犯1	What's wrong with this stupid gun?	这把破枪怎么回事？
+SetB-CB_3_GUN-Thug_03.GUN_SetA/GUN_SetA_JAM_01	SetB-CB_3_GUN-Thug_03/GUN_SetA	囚犯8	Damn gun. What's wrong with you?	该死的枪。你怎么回事？
+SetB-CB_3_GUN-Thug_03.GUN_SetA/GUN_SetA_JAM_02	SetB-CB_3_GUN-Thug_03/GUN_SetA	囚犯8	What's wrong with this stupid gun?	这把破枪怎么回事？
+SetC-CB_2_GUN-Thug_08.GUN_SetA/GUN_SetA_JAM_01	SetC-CB_2_GUN-Thug_08/GUN_SetA	囚犯1	Damn gun's jammed.	该死，枪卡壳了。
+SetC-CB_2_GUN-Thug_08.GUN_SetA/GUN_SetA_JAM_02	SetC-CB_2_GUN-Thug_08/GUN_SetA	囚犯1	What's wrong with this stupid gun?	这把破枪怎么回事？
+CollectGrapnelBoost_01	STREETS_A3/CollectGrapnelBoost	阿尔弗雷德	I see you have called in the Batwing, sir. Did I forget to pack something?	看来您把蝙蝠战机叫来了，先生。我是不是忘了带什么？
+CollectGrapnelBoost_02	STREETS_A3/CollectGrapnelBoost	蝙蝠侠	No, Alfred. I think I need the Grapnel Boost.	没有，阿尔弗雷德。我想我需要抓钩加速装置。
+CollectGrapnelBoost_03	STREETS_A3/CollectGrapnelBoost	阿尔弗雷德	But Mr. Fox told you it's not yet ready for field deployment. It's still in the prototype stage.	可福克斯先生告诉过您，它还不能投入实战。还在原型机阶段。
+CollectGrapnelBoost_04	STREETS_A3/CollectGrapnelBoost	蝙蝠侠	I've done enough training. I'm ready.	我训练够了。我准备好了。
+PENG_THUG_INSTRUCTOR_01	STREETS_A5/PENG_THUG_INSTRUCTOR	囚犯2	What the hell do you call that? Again!	你管那叫什么？再来！
+PENG_THUG_INSTRUCTOR_03	STREETS_A5/PENG_THUG_INSTRUCTOR	囚犯2	Keep it going!	别停！
+PENG_THUG_INSTRUCTOR_05	STREETS_A5/PENG_THUG_INSTRUCTOR	囚犯2	Not good enough! Faster!	不够好！再快点！
+PENG_THUG_INSTRUCTOR_06	STREETS_A5/PENG_THUG_INSTRUCTOR	囚犯2	Penguin wants the ultimate fighting force in Arkham City. You are it!	企鹅人要在阿卡姆之城打造最强的战斗部队。那就是你们！
+PENG_THUG_INSTRUCTOR_07	STREETS_A5/PENG_THUG_INSTRUCTOR	囚犯2	Do you need me to show you how it's done?	要不要我来教教你们怎么做？
+PENG_THUG_INSTRUCTOR_08	STREETS_A5/PENG_THUG_INSTRUCTOR	囚犯2	Keep it up! 1, 2, 3, 4, 5!	坚持住！一，二，三，四，五！
+PENG_THUG_INSTRUCTOR_09	STREETS_A5/PENG_THUG_INSTRUCTOR	囚犯2	Don't you dare let Penguin down! Keep it moving!	不许让企鹅人失望！动起来！
+PENG_THUG_INSTRUCTOR_11	STREETS_A5/PENG_THUG_INSTRUCTOR	囚犯2	Keep going!	接着来！
+PENG_THUG_INSTRUCTOR_12	STREETS_A5/PENG_THUG_INSTRUCTOR	囚犯2	Don't you dare stop!	不许停！

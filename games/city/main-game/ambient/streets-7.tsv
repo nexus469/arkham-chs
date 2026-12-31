@@ -1,0 +1,45 @@
+id	scene	speaker	en	zh
+CH7_BM_ALF_Tower_01	STREETS_A3/CH7_BM_ALF_Tower	蝙蝠侠	I've got the code. I'm heading to Wonder Tower.	密码到手了。我正往奇迹塔去。
+CH7_BM_ALF_Tower_02	STREETS_A3/CH7_BM_ALF_Tower	神谕	Good. You're doing the right thing. The code should let you enter via the guard room near the main gate.	很好。你做得对。有了密码，你应该能从正门附近的守卫室进去。
+CH7_BM_ALF_Tower_03	STREETS_A3/CH7_BM_ALF_Tower	蝙蝠侠	Don't lose Talia's signal. When I'm finished in the tower, I'm going after her. She doesn't know Joker, she's out of her depth. I need to save her.	别跟丢塔利亚的信号。等我在塔里办完事，就去找她。她不了解小丑，她应付不来的。我得救她。
+CH7_NEW_DILEMMA_01	STREETS_A3/CH7_NEW_DILEMMA	蝙蝠侠	Oracle, Strange is launching missile strikes on Arkham City from Wonder Tower. You shut this place down; Joker's taken Talia, I'm going after them.	神谕，斯特兰奇正从奇迹塔向阿卡姆之城发射导弹。你把这地方关掉；小丑抓走了塔利亚，我去追他们。
+CH7_NEW_DILEMMA_02	STREETS_A3/CH7_NEW_DILEMMA	神谕	You can't. Hundreds will be killed. I need your help to stop the attack.	你不能去。会死几百人的。我需要你帮忙阻止攻击。
+CH7_NEW_DILEMMA_03	STREETS_A3/CH7_NEW_DILEMMA	蝙蝠侠	He'll kill Talia.	他会杀了塔利亚。
+CH7_NEW_DILEMMA_04	STREETS_A3/CH7_NEW_DILEMMA	阿尔弗雷德	You need to think this through. Batman can't let all these people die.	您得想清楚。蝙蝠侠不能让这么多人死掉。
+CH7_NEW_DILEMMA_05	STREETS_A3/CH7_NEW_DILEMMA	蝙蝠侠	My tracker's not activating. Re-route all Wayne-Tech satellites to boost the signal.	我的追踪器没有启动。调用韦恩科技的所有卫星来增强信号。
+CH7_NEW_DILEMMA_06	STREETS_A3/CH7_NEW_DILEMMA	阿尔弗雷德	I can't do that. I realize it is difficult, sir, but you need to decide if one life is worth sacrificing to save a thousand?	我不能那么做。我知道这很难，先生，可您得决定，牺牲一条命，去救一千条命，值不值得？
+CH7_NEW_DILEMMA_07	STREETS_A3/CH7_NEW_DILEMMA	蝙蝠侠	Don't do this, Alfred.	别这样，阿尔弗雷德。
+CH7_NEW_DILEMMA_08	STREETS_A3/CH7_NEW_DILEMMA	阿尔弗雷德	Batman must save Gotham.	蝙蝠侠必须拯救哥谭。
+CH7_NEW_DILEMMA_10	STREETS_A3/CH7_NEW_DILEMMA	阿尔弗雷德	I'm sorry, but deep down, you know I'm right.	对不起，可在内心深处，您知道我是对的。
+CH7_NEW_DILEMMA_11	STREETS_A3/CH7_NEW_DILEMMA	蝙蝠侠	Oracle, do not lose Talia's signal. OK, the tower's locked down. No way in without the codes. One of the choppers will be carrying the master control program. I just need to find that chopper.	神谕，别跟丢塔利亚的信号。好，奇迹塔封锁了。没有密码就进不去。主控程序就在其中一架直升机上。我只要找到那架直升机。
+CH7_OWD1_subway_thugs_01	STREETS_A4/CH7_OWD1_subway_thugs	囚犯1	Sorry, station's closed!	对不住了，车站关门了！
+CH7_OWD1_subway_thugs_02	STREETS_A4/CH7_OWD1_subway_thugs	囚犯3	What are you gonna do now?	这下你怎么办啊？
+CH7_OWD1_subway_thugs_03	STREETS_A4/CH7_OWD1_subway_thugs	囚犯1	Hey, here's an idea. Why don't you go back up top and let one of Strange's bombs blow the crap out of you. You're not welcome down here. Hell, you're not welcome anywhere.	嘿，我给你出个主意。你干吗不回上面去，让斯特兰奇的哪颗炸弹把你炸成渣。下面不欢迎你。嗨，哪儿都不欢迎你。
+CH7_OWD5_blast_door_thugs_01	STREETS_A4/CH7_OWD5_blast_door_thugs	囚犯6	Well look who it is.	哟，瞧瞧这是谁。
+CH7_OWD5_blast_door_thugs_02	STREETS_A4/CH7_OWD5_blast_door_thugs	囚犯3	What's wrong, Batman!? Too dangerous up there for you?	怎么了，蝙蝠侠？！上面对你来说太危险了？
+CH7_OWD5_blast_door_thugs_03	STREETS_A4/CH7_OWD5_blast_door_thugs	囚犯8	Shame.	真可惜。
+CH7_OWD5_blast_door_thugs_04	STREETS_A4/CH7_OWD5_blast_door_thugs	囚犯6	Yeah. No way are you coming in here.	是啊。你休想进来。
+CH7_OWD5_blast_door_thugs_05	STREETS_A4/CH7_OWD5_blast_door_thugs	囚犯8	Just turn back and find yourself somewhere else to hide.	转身回去，另找个地方躲吧。
+CH7_OWD5_blast_door_thugs_06	STREETS_A4/CH7_OWD5_blast_door_thugs	囚犯6	You're used to hiding in the dark, ain't ya?	你不是习惯躲在黑地方吗？
+CH7_OWD5_blast_door_thugs_07	STREETS_A4/CH7_OWD5_blast_door_thugs	囚犯8	So turn the hell around. You ain't comin' in here.	所以给我转身滚回去。你别想进来。
+CH7_get_BM_01	STREETS_A5/CH7_get_BM	TYGER守卫1	Time to die!	受死吧！
+CH7_inmate_beg_01	STREETS_A5/CH7_inmate_beg	伊恩·鲍尔	No, please, you don't need to...	不，求求你，你不用……
+CH7_inmate_beg_02	STREETS_A5/CH7_inmate_beg	伊恩·鲍尔	Please! Don't do it again!	求求你！别再来了！
+CH7_inmate_beg_03	STREETS_A5/CH7_inmate_beg	伊恩·鲍尔	You don't need to do this!	你不用这样的！
+CH7_post_fight_conversation_01	STREETS_A5/CH7_post_fight_conversation	伊恩·鲍尔	Sorry, I know we shouldn't have, but it's chaos in there.	对不起，我知道我们不该那样，可里头全乱套了。
+CH7_post_fight_conversation_02	STREETS_A5/CH7_post_fight_conversation	蝙蝠侠	Strange is killing everyone he sent in here. He calls it Protocol Ten.	斯特兰奇在杀掉所有被他送进来的人。他管这叫十号协议。
+CH7_post_fight_conversation_03	STREETS_A5/CH7_post_fight_conversation	伊恩·鲍尔	What do you want us to do?	你要我们怎么做？
+CH7_post_fight_conversation_04	STREETS_A5/CH7_post_fight_conversation	蝙蝠侠	Wait here. I'm going after Strange.	在这儿等着。我去找斯特兰奇。
+Ch7_post_fight_thanks_01	STREETS_A5/Ch7_post_fight_thanks	伊恩·鲍尔	Did you see that? He took 'em all down.	你看见没有？他把他们全放倒了。
+CH7_processing_intro_01	STREETS_A5/CH7_processing_intro	TYGER守卫2	This is unit 42. We have apprehended the 3 escaped new inmates. They were heading for the underground tunnel system.	这里是42号小队。我们抓获了3名逃脱的新囚犯。他们当时正往地下隧道系统去。
+CH7_processing_intro_02	STREETS_A5/CH7_processing_intro	雨果·斯特兰奇	Excellent work.	干得好。
+CH7_processing_intro_03	STREETS_A5/CH7_processing_intro	雨果·斯特兰奇	Hold them in processing. We will let you know when we are ready to move them down to the execution chamber.	把他们关在收押中心。等我们准备好，会通知你们把他们押去行刑室。
+CH7_processing_intro_04	STREETS_A5/CH7_processing_intro	TYGER守卫2	Affirmative, Command.	收到，指挥部。
+CH7_processing_intro_05	STREETS_A5/CH7_processing_intro	伊恩·鲍尔	Help us!	救救我们！
+CH7_processing_intro_06	STREETS_A5/CH7_processing_intro	政治犯5	Please! Someone!	求求你！来人啊！
+CH7_TYGER2_TASER_01	STREETS_A5/CH7_TYGER2_TASER	TYGER守卫2	Stay still!	不许动！
+CH7_TYGER2_TASER_02	STREETS_A5/CH7_TYGER2_TASER	TYGER守卫2	Do not fight back!	不许反抗！
+CH7_TYGER2_TASER_03	STREETS_A5/CH7_TYGER2_TASER	TYGER守卫2	Scum!	渣滓！
+CH7_TYGER3_AIMING_01	STREETS_A5/CH7_TYGER3_AIMING	TYGER守卫3	Teach them not to escape!	教教他们，看还敢不敢逃！
+CH7_TYGER3_AIMING_02	STREETS_A5/CH7_TYGER3_AIMING	TYGER守卫3	The prisoner is struggling!	囚犯在挣扎！
+CH7_TYGER3_AIMING_03	STREETS_A5/CH7_TYGER3_AIMING	TYGER守卫3	Show him what we do to people who try to escape!	让他看看，想逃跑的人，我们是怎么对付的！

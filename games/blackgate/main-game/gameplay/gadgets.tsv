@@ -1,0 +1,78 @@
+id	scene	speaker	en	zh
+INV_60SBATMAN_DESCRIPTION	装备和战衣		Batman's suit from the classic TV Series. Take 25%% less damage, health regeneration rate is 50%% faster and deal 50%% more damage.	经典电视剧中的蝙蝠侠战衣。受到的伤害减少25%%，生命值恢复速度加快50%%，造成的伤害增加50%%。
+INV_60SBATMAN_TITLE	装备和战衣		1960'S BATMAN	1960年代蝙蝠侠
+INV_ARMOR_DESCRIPTION	装备和战衣		Collect 4 pieces to increase the amount of damage you can take by 50%%.	集齐4件，能承受的伤害就增加50%%。
+INV_ARMOR_TITLE	装备和战衣		ARMOR	护甲
+INV_BAT_SUIT_TITLE	装备和战衣		BATSUIT	蝙蝠战衣
+INV_BATARANG_DESCRIPTION	装备和战衣		Your signature weapon. Use it to stun unaware enemies or hit out of reach objects.	你的标志性武器。用来击晕毫无察觉的敌人，或击中够不到的物体。
+INV_BATARANG_TITLE	装备和战衣		BATARANG	蝙蝠镖
+INV_BATCLAW_DESCRIPTION	装备和战衣		Fires a claw-like projectile that interacts with out of reach objects and pulls them towards you.	发射爪形投射物，抓住够不到的物体并拉向自己。
+INV_BATCLAW_TITLE	装备和战衣		BATCLAW	蝙蝠爪
+INV_BATSUIT_LB_LOCKOUT	装备和战衣		Equipping this Batsuit will make this playthrough ineligible for the Leaderboards. Do you wish to continue?	装备这套蝙蝠战衣后，本次游戏的成绩将不能计入排行榜。要继续吗？
+INV_BATSUIT_LB_LOCKOUT_TITLE	装备和战衣		Equip Batsuit	装备蝙蝠战衣
+INV_BEWARE_DESCRIPTION	装备和战衣		Reduces damage from bullets by 50%%.	子弹造成的伤害减少50%%。
+INV_BEWARE_HOWTO_UNLOCK	装备和战衣		Unlock after starting Batman: Arkham Origins Blackgate.	开始《蝙蝠侠：阿卡姆起源 黑门监狱》后解锁。
+INV_BEWARE_TITLE	装备和战衣		BEWARE THE BATMAN	当心蝙蝠侠
+INV_BLACKESTNIGHT_DESCRIPTION	装备和战衣		Batman's suit when he returns from the grave. Makes you impervious to damage.	蝙蝠侠从坟墓中归来时的战衣。不受任何伤害。
+INV_BLACKESTNIGHT_TITLE	装备和战衣		BLACKEST NIGHT	至黑之夜
+INV_CRYPTO_DESCRIPTION	装备和战衣		The Crypto Sequencer is used to hack into security consoles throughout Blackgate. Some panels require special clearance keys found in the prison.	密码序列器用来入侵黑门各处的安保控制台。有些面板需要特殊权限的密钥，可以在监狱里找到。
+INV_CRYPTO_TITLE	装备和战衣		CRYPTO SEQUENCER	密码序列器
+INV_CRYPTOALPHA_HEADER	装备和战衣		ALPHA	阿尔法
+INV_CRYPTOBETA_HEADER	装备和战衣		BETA	贝塔
+INV_CRYPTODELTA_HEADER	装备和战衣		DELTA	德尔塔
+INV_CRYPTOGAMMA_HEADER	装备和战衣		GAMMA	伽马
+INV_CRYPTOKEYS_HEADER	装备和战衣		CRYPTO KEYS	密钥
+INV_EARTH2_DESCRIPTION	装备和战衣		Batman's suit from Earth 2. 25%% bonus to damage dealt and 50%% bonus to health regeneration rate.	地球2的蝙蝠侠战衣。造成的伤害增加25%%，生命值恢复速度加快50%%。
+INV_EARTH2_TITLE	装备和战衣		EARTH 2	地球2
+INV_EQUIP_TITLE	装备和战衣		EQUIP	装备
+INV_EQUIPPED_TITLE	装备和战衣		EQUIPPED	已装备
+INV_EXPLOSIVE_HEADER	装备和战衣		EXPLOSIVE	爆炸
+INV_GELLAUNCHER_DESCRIPTION	装备和战衣		This pneumatic gun fires canisters of explosive gel, which can be remotely detonated. Up to 3 charges can be placed at any given time.	这把气动枪能发射一罐罐爆炸凝胶，可以遥控引爆。最多可同时安放3枚。
+INV_GELLAUNCHER_TITLE	装备和战衣		GEL LAUNCHER	凝胶发射器
+INV_GELUPGRADES_HEADER	装备和战衣		GEL UPGRADES	凝胶升级
+INV_GLUE_HEADER	装备和战衣		GLUE	粘胶
+INV_GLUEGEL_DESCRIPTION	装备和战衣		Cartridges of adhesive gel packed in a explosive housing. Detonating the cartridge spreads the glue gel out, stopping any moving objects.	装在爆炸外壳里的粘性凝胶弹。引爆后，粘胶会扩散开来，让移动的物体停住。
+INV_GLUEGEL_TITLE	装备和战衣		GLUE GEL CARTRIDGE	粘胶弹
+INV_GRAPNEL_DESCRIPTION	装备和战衣		The Grapnel Gun is an essential part of your navigation equipment. Once a valid point is hit with the Grapnel Gun, you will be pulled up to that location.	抓钩枪是你行动时必不可少的装备。抓钩枪击中有效的位置后，就会把你拉到那里。
+INV_GRAPNEL_TITLE	装备和战衣		GRAPNEL GUN	抓钩枪
+INV_HEAVYGAUNTLETS_DESCRIPTION	装备和战衣		Each upgrade increases combat damage. 25%% increase for the first upgrade, 50%% increase for the second upgrade, and 100%% increase for the third upgrade.	每次升级都会增加格斗伤害。第一次升级增加25%%，第二次增加50%%，第三次增加100%%。
+INV_HEAVYGAUNTLETS_TITLE	装备和战衣		HEAVY GAUNTLETS	重型臂铠
+INV_INCOMPLETE_TITLE	装备和战衣		SUIT INCOMPLETE	战衣未集齐
+INV_LEVEL01_HEADER	装备和战衣		LEVEL 01	等级01
+INV_LEVEL02_HEADER	装备和战衣		LEVEL 02	等级02
+INV_LEVEL03_HEADER	装备和战衣		LEVEL 03	等级03
+INV_LINELAUNCHER_DESCRIPTION	装备和战衣		Launches a cable between two walls, creating a zip line.	在两面墙之间发射缆绳，架成滑索。
+INV_LINELAUNCHER_TITLE	装备和战衣		LINE LAUNCHER	绳索发射器
+INV_LOCKED_TITLE	装备和战衣		SUIT LOCKED	战衣未解锁
+INV_MILLION_DESCRIPTION	装备和战衣		Batman's suit in the 853rd century. Take 25%% less damage.	853世纪的蝙蝠侠战衣。受到的伤害减少25%%。
+INV_MILLION_TITLE	装备和战衣		ONE MILLION	百万蝙蝠侠
+INV_NEW52_DESCRIPTION	装备和战衣		New 52, new Batsuit. Deal 25%% more damage.	新52，新蝙蝠战衣。造成的伤害增加25%%。
+INV_NEW52_TITLE	装备和战衣		NEW 52	新52
+INV_ORIGINS_DESCRIPTION	装备和战衣		The basic Batsuit providing minimal protection and offensive capabilities.	基本的蝙蝠战衣，只有最低限度的防护和攻击能力。
+INV_ORIGINS_TITLE	装备和战衣		ARKHAM: ORIGINS	阿卡姆起源
+INV_PROXIMITYGEL_DESCRIPTION	装备和战衣		Fire onto the floor or surfaces and proximity gel will detonate when an enemy moves near by. The gel can be remotely detonated as well.	射到地板或其他表面上，有敌人在附近走动时，感应凝胶就会爆炸。也可以遥控引爆。
+INV_PROXIMITYGEL_TITLE	装备和战衣		PROXIMITY GEL CARTRIDGE	感应凝胶弹
+INV_PROXY_HEADER	装备和战衣		PROXIMITY	感应
+INV_REDSON_DESCRIPTION	装备和战衣		Batmankoff's suit from Red Son. Improves health regeneration rate 50%%.	《红色之子》中蝙蝠侠科夫的战衣。生命值恢复速度加快50%%。
+INV_REDSON_TITLE	装备和战衣		RED SON	红色之子
+INV_RETURNS_DESCRIPTION	装备和战衣		Batman's suit from the Dark Knight Returns. 50%% bonus to damage dealt, and makes you impervious to damage.	《黑暗骑士归来》中的蝙蝠侠战衣。造成的伤害增加50%%，并且不受任何伤害。
+INV_RETURNS_TITLE	装备和战衣		DARK KNIGHT RETURNS	黑暗骑士归来
+INV_RUSH_DESCRIPTION	装备和战衣		Defeating enemies with full health will charge a rush bar. More damage is dealt per rush bar. Taking damage will empty a rush bar.	生命值全满时击败敌人，会充满一格冲劲。冲劲格数越多，造成的伤害越高。受到伤害会清空一格冲劲。
+INV_RUSH_TITLE	装备和战衣		RUSH	冲劲
+INV_SHOCKBATARANG_DESCRIPTION	装备和战衣		Batarang charged with electricity used to power or short devices. Electricity will ark between shock Batarangs, causing devices to turn on or short out.	带电的蝙蝠镖，用来给装置供电或使其短路。电击蝙蝠镖之间会形成电弧，让装置启动或短路。
+INV_SHOCKBATARANG_TITLE	装备和战衣		SHOCK BATARANG	电击蝙蝠镖
+INV_SUIT_HOWTO_UNLOCK	装备和战衣		Collect all 5 pieces to unlock suit	集齐5件，解锁战衣
+INV_SUITS_TITLE	装备和战衣		SUITS	战衣
+INV_TIGHTROPE_DESCRIPTION	装备和战衣		When using the Line Launcher, climb onto the cable to use it as a tightrope.	使用绳索发射器时，可以爬到缆绳上，当作钢索行走。
+INV_TIGHTROPE_TITLE	装备和战衣		TIGHTROPE	走钢索
+INV_UPGRADES_HEADER	装备和战衣		UPGRADES	升级
+INV_ZEROYEAR_DESCRIPTION	装备和战衣		Batman's early suit in the New 52.	新52中，蝙蝠侠早期的战衣。
+INV_ZEROYEAR_HOWTO_UNLOCK	装备和战衣		Unlock from the main menu by logging in with your Warner Bros. ID. (WBID)	在主菜单登录Warner Bros. ID（WBID）即可解锁。
+INV_ZEROYEAR_TITLE	装备和战衣		ZERO YEAR	零年
+BM_INV_BATARANG	装备和战衣		Batarang	蝙蝠镖
+BM_INV_BATARANGSHOCK	装备和战衣		Shock Batarang	电击蝙蝠镖
+BM_INV_BATCLAW	装备和战衣		Batclaw	蝙蝠爪
+BM_INV_GELGLUE	装备和战衣		Glue Gel Launcher	粘胶发射器
+BM_INV_GELLAUNCHER	装备和战衣		Gel Launcher	凝胶发射器
+BM_INV_GELPROXIMITY	装备和战衣		Proximity Gel Launcher	感应凝胶发射器
+BM_INV_LINELAUNCHER	装备和战衣		Line Launcher	绳索发射器

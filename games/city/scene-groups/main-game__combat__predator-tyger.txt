@@ -1,0 +1,122 @@
+# 潜行：TYGER守卫的排法。编号跟《阿卡姆起源》那几页是同一套的老版本：C 镇定、N 紧张、T 吓坏了、G 随时
+key ^(?:.*_)?((?:CockyPAResponse|Confident|Nervous|Terrified|NewGenric|Generic)_.+?)(?:_\d{2})?$
+= 连续喊话 | 多人对答，每一步各有数种说法，游戏随机选取一句，组合为一次对话。应答关系依内容配对。
+== 疑似发现或听见异动
+有人惊叫: Confident_C001 Confident_C002 Nervous_N016
+他人询问情况: Confident_C004 Nervous_N042
+== 相互询问情况
+询问: Nervous_N007
+回答：未发现: Nervous_N098
+回答：无事: Nervous_N088 Nervous_N090
+回应: Nervous_N089
+== 失去目标，遭催促
+失去目标者: Generic_G008
+他人催促: Generic_G010
+== 两人险些相撞
+受惊者: Nervous_N140
+另一个: Nervous_N141
+== 商议分头或集体行动
+集体行动: Nervous_N010 Nervous_N087
+分头行动: Nervous_N086
+== 听见怪声，前往搜索
+镇定时：前往查看: Confident_C005
+镇定时：已发现: Confident_C006
+紧张时：前往查看: Nervous_N039 Nervous_N040
+紧张时：抱怨噪声: Nervous_N043
+紧张时：已发现: Nervous_N041 Nervous_N044
+== 无线电失声
+紧张时：中断: Nervous_N_commsdown Nervous_Ncommsdownagain
+紧张时：同样中断: Nervous_Ncommsdowntoo
+== 被冻在地上
+呼救: Nervous_N129
+施救者: Nervous_ICEFREE
+道谢: Nervous_ICEFREE_reply
+== 轻视他人
+轻视: Nervous_N121
+= 听取头目广播之后 | 头目广播之后，手下的回应。每句独立。
+== 按说话人分类
+谜语人：评论蝙蝠侠: CockyPAResponse_Riddler_Bat
+谜语人：评论猫女: CockyPAResponse_Riddler_Cat
+谜语人：评论夜翼: CockyPAResponse_Riddler_NW
+谜语人：评论罗宾: CockyPAResponse_Riddler_Robin
+== 催促他人照做
+斯特兰奇的命令: Nervous_N074
+= 紧张时 | 已知有人到来，或已有人倒下。每句独立，游戏在对应场合随机播放一句。
+== 自言自语
+担心: Nervous_N002 Nervous_N004
+== 发现来者
+首次发现: Nervous_N045 Nervous_N046 Nervous_N047 Nervous_N048
+再次发现: Nervous_N049 Nervous_N051 Nervous_N052 Nervous_N053 Nervous_N054
+发现他了，喊人: Nervous_N055 Nervous_N056 Nervous_N057 Nervous_N058
+目标位于上方: Nervous_N018 Nervous_N023
+目标位于地板格栅下方: Nervous_N130
+已追上: Nervous_N011 Nervous_N137
+交战开始: Nervous_N017
+包抄: Nervous_N100
+== 失去目标
+目标消失: Nervous_N020 Nervous_N084 Nervous_N085
+使用抓钩离开: Nervous_N082
+跳下离开: Nervous_N081
+== 疑似有动静
+质问来者: Nervous_N063
+== 寻找岗位
+守卫该区域: Nervous_N009 Nervous_N062
+守卫门口: Nervous_N068
+门口无人: Nervous_N076
+守卫办公室: Nervous_N069
+办公室无人: Nervous_N077
+守卫控制室: Nervous_N095
+控制室无人: Nervous_N096
+检查电梯: Nervous_N135
+电梯无人: Nervous_N136
+守卫桥梁: Nervous_N185
+桥上无异常: Nervous_N184
+守卫干扰器: Nervous_N191
+干扰器正常: Nervous_N192
+== 有人倒下
+听见惨叫: Nervous_N025
+发现有人倒下，喊人: Nervous_N032 Nervous_N033 Nervous_N067 Nervous_N075
+有人被倒吊: Nervous_N034
+== 推断倒下原因
+坠落者: Nervous_N124
+== 摧毁高处石像鬼
+第一个: Nervous_NERV_shoot_vantage_1
+最后一个: Nervous_NERV_shoot_vantage_final
+== 热成像、地雷与干扰器
+以热成像检查高处: Nervous_N105
+高处无人: Nervous_N106
+布设地雷: Nervous_N108
+干扰器故障: Nervous_N170
+地雷失效: Nervous_N171
+热成像故障: Nervous_N172
+干扰器遭触碰: Nervous_N180
+== 手榴弹与更换子弹
+投掷手榴弹: Nervous_N102
+向通风口投掷: Nervous_N120
+更换子弹: Nervous_N022
+== 受击与墙体破损
+被物体击中: Nervous_N038
+地板出现破洞: Nervous_N012
+墙体消失: Nervous_N070
+墙体在近处炸开: Nervous_N078
+天花板消失: Nervous_N079
+== 人质
+人质减少: Nervous_N150
+= 不限时机 | 不区分情绪状态。每句独立，游戏在对应场合随机播放一句。
+== 受击与被擒
+被抓住: Generic_G001 Generic_G002
+被倒吊者要求放下: Generic_G004 Generic_G005
+== 烟雾
+发现烟雾: *_Smoke_activate
+正在释放烟雾: *_Smoke_react
+借烟雾逃离: *_Smoke_escape
+== 被机器或灭火器惊吓
+灭火器：首次: *_Extinguisher_first
+灭火器：第二次: *_Extinguisher_second
+急冻人的机器：首次: *_Freeze_vent_first
+急冻人的机器：第二次: *_Freeze_Vent_second
+放电机器：首次: *_Lightning_first
+放电机器：第二次: *_Lightning_Second
+== 获胜
+蝙蝠侠死亡: Generic_G006
+猫女死亡: Generic_G007

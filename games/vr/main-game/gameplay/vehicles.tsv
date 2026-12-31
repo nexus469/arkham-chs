@@ -1,0 +1,97 @@
+id	scene	speaker	en	zh
+010E84C948FBC187802E72AFCE221F97	载具参数		Active Protection Systems	主动防护系统
+02EE9F0F4D06A8BD4E1AA4B4460AC67F	载具参数		WHEELS	车轮
+1CB3BB5D4327B55FC97B53AC42012765	载具参数		WHEELS	车轮
+4EE9C50C4EB1F11065F0A39B8586ECAB	载具参数		WHEELS	车轮
+56856C234F9559294ABD2FA09A594D18	载具参数		WHEELS	车轮
+8A3214B84EB29EC0749B238F134F3B4F	载具参数		WHEELS	车轮
+D7C7D30449EFE8C94D383885DF3BEE76	载具参数		WHEELS	车轮
+D80016F54AC058A53E998BB51B279371	载具参数		WHEELS	车轮
+03C041E445168A3769F20AB32DBE896F	载具参数		Blast-resistant cockpit	防爆驾驶舱
+044B5B32404A1DBA2063C98116344E4B	载具参数		Stealth-capable	可隐蔽行动
+055E5EF24AE72D0FD712EE8ED1A3ADBD	载具参数		4 all-terrain tires to rear	后轮：4个全地形轮胎
+06BFDCB04824E1ADFE3DCD8972E78645	载具参数		COCKPIT	驾驶舱
+3C1CA37049DFAC966C603E9C8F2CA881	载具参数		COCKPIT	驾驶舱
+534D5E544A15D5353521C4879D1653E8	载具参数		COCKPIT	驾驶舱
+55ACD4354CA246CA23A8488EDE754EF7	载具参数		COCKPIT	驾驶舱
+B97229864D1DC11546A8FFBB4E4CEF56	载具参数		COCKPIT	驾驶舱
+D5ECC21C4252A9EE16993A8767DFAB29	载具参数		COCKPIT	驾驶舱
+F7CF5A8947B965362A50C8A62BBC9BE9	载具参数		COCKPIT	驾驶舱
+08294D1B43DDC9E690E246A03DD13F45	载具参数		Secondary nitro-methane tank	备用硝基甲烷燃料箱
+084702484CA5A61DAC87EFA637BF6DD8	载具参数		Automatic transmission	自动变速箱
+096A5BDF40F16AD2222A46942D73C239	载具参数		Self-diagnostics system	自诊断系统
+0AB52541415084E5FE747081F0F0A6FE	载具参数		VULCAN GUN	火神机枪
+Vehicle/7/DESC	可选的载具		Aerial support and reconnaissance vehicle	空中支援和侦察载具
+1599BC504D2D314A1D2DDFA4EBA1ABF6	载具参数		Hybrid WayneTech V4.25 power cell with jet turbine	韦恩科技V4.25混合动力电池，带喷气涡轮
+Vehicle/7/TITLE	可选的载具		BATWING	蝙蝠战机
+184BA63F4CE9F2B55BAAAAB1CC2000DE	载具参数		Top speed: 330 mph with booster, 0-60 mph in 3.7 seconds	最高速度：330英里/小时（使用助推器），0-60英里/小时加速3.7秒
+1D4115764E7A52EC311F958398F5DF92	载具参数		Material: Bullet proof synthetic fibers	材料：防弹合成纤维
+243789BE44373A03CA5D608DBC9D8AEA	载具参数		VTOL Capability	可垂直起降
+259C08AC42F6849BCD7BCF8E74B28128	载具参数		Ammunition Gauge: 25mm	弹药口径：25毫米
+285502354D89A190E80144800B06FB00	载具参数		Top speed: 4,400 mph	最高速度：4,400英里/小时
+328ADE7C4C3097F39B9139AE6B26A80F	载具参数		Cowl-linked targeting system	与头罩联动的瞄准系统
+34AE6F644CDD60BE1354B0B393C934C2	载具参数		Rear wheel drive	后轮驱动
+Vehicle/1/DESC	可选的载具		Dual-purpose combat and pursuit vehicle. Hybrid WayneTech V4.25 power cell.	战斗、追击两用载具。韦恩科技V4.25混合动力电池。
+3CC096914941011EF1BC2594BCD51971	载具参数		Powertrain: H-drive capable of 360 lateral spin for combat maneuvering	动力系统：H型驱动，可360度横向旋转，供战斗机动
+427E28D64B4DC735FA5B75809ED8B468	载具参数		Remote piloting capability	可远程驾驶
+4955CFDB46050BB867AA29B548AA657A	载具参数		ENGINE	发动机
+6D4D45944AF827DF8F0B449403B2B2B1	载具参数		ENGINE	发动机
+83F212E941E52BED66CBCDAD394DAC1B	载具参数		ENGINE	发动机
+C91FBC74413F2C3383D7AA8B45A4EA09	载具参数		ENGINE	发动机
+DF47A538406F151EEA296BAE08E9AD9B	载具参数		ENGINE	发动机
+F518ADF841D981E4E428BDB519ECFE43	载具参数		ENGINE	发动机
+FEBEFED84DA6973DA93C099115E8511E	载具参数		ENGINE	发动机
+4AC0F7CF4A640FA89FF3BE85C44F12B8	载具参数		Top speed: 115 mph; 0-60 in 5.6 seconds	最高速度：115英里/小时；0-60英里/小时加速5.6秒
+4E04F7ED407D65DA81C687A1A8D200AD	载具参数		Ammunition Type: 60mm high explosive penetrator shells	弹药类型：60毫米高爆穿甲弹
+590CC1A54DE37E6FA243CA87A5CF0897	载具参数		Horsepower: 1200 bhp	马力：1200制动马力
+5959AD0D40557D997FF0C49F1F2E4774	载具参数		Ai and remote guidance systems	AI和远程制导系统
+EA82AF014B215D0F30D1E098D7ADBD3C	载具参数		Ai and remote guidance systems	AI和远程制导系统
+613F473944BA1627BF3EBAA0492AA079	载具参数		Voice-command recognition system	语音指令识别系统
+63E1786A4C9C79863242E290540B263F	载具参数		Diameter: 4 ft 7 in (1.40m)	直径：4英尺7英寸（1.40米）
+6484398A46FE813F60BC12BD6244DBFC	载具参数		Non-lethal combat suite	非致命战斗套件
+6664E6844244377688141ABB666E958D	载具参数		WayneTech traction control system	韦恩科技牵引力控制系统
+Vehicle/2/DESC	可选的载具		Armored high-speed pursuit vehicle	装甲高速追击载具
+69EA6E5B446D10EA9C06689CC70C9CC2	载具参数		CANNON	火炮
+6B12B749400AD85E18E1BFA65D69F96A	载具参数		Estimated to penetrate 820mm of steel armor at point blank range	预计零距离可击穿820毫米厚的钢装甲
+7849250A4073AA332067CBA157DCA0BD	载具参数		Full Batcomputer integration	与蝙蝠电脑完全整合
+Vehicle/4/DESC	可选的载具		Jet engine powered with ceramic fractal armor	喷气发动机驱动，配备陶瓷分形装甲
+Vehicle/1/TITLE	可选的载具		BATMOBILE	蝙蝠车
+7E42117040C17668B13751BA7F9BB39F	载具参数		Twin.50 caliber retractable machine guns	双联装.50口径可收放机枪
+Vehicle/4/TITLE	可选的载具		1989 MOVIE BATMOBILE	1989年电影版蝙蝠车
+Vehicle/5/TITLE	可选的载具		2008 TUMBLER BATMOBILE	2008年Tumbler蝙蝠车
+Vehicle/2/TITLE	可选的载具		ARKHAM ASYLUM BATMOBILE	《阿卡姆疯人院》版蝙蝠车
+90F38C4E42CE5DC81A17218632DF574B	载具参数		Reinforced double bubble canopies	加固双气泡座舱盖
+91D2BDA64ED26EDEFCE727A1F8CF2F48	载具参数		Two-seat cockpit	双座驾驶舱
+E49840F44EBDE28D68865A8DB4172F2C	载具参数		Two-seat cockpit	双座驾驶舱
+Vehicle/3/TITLE	可选的载具		1960s TV SERIES BATMOBILE	1960年代电视剧版蝙蝠车
+928F47D848A7ADCDA97866A59F0E2EC9	载具参数		High aspect tires	高扁平比轮胎
+94CD8830454900C6A78952B2503AA823	载具参数		Top speed: 160 mph, 0-60 mph in 3.2 seconds	最高速度：160英里/小时，0-60英里/小时加速3.2秒
+9C14952549FDB8D7022F67BEC63C7885	载具参数		Tread wear resistant tires	耐磨轮胎
+Vehicle/6/DESC	可选的载具		Advanced prototype with dynamic suspension	先进原型车，配备动态悬挂
+A4E236A14DA14029CF62EDA7FFA474BB	载具参数		Horsepower 900 bhp	马力：900制动马力
+A53399084DBBB843F72385BA0DF25D8F	载具参数		Suspension: Hydraulic arm-mounted wheel hub motor	悬挂：液压臂式轮毂电机
+A5EB531F4C9580A5EE4707BB0801E90A	载具参数		Cast alloy wheels	铸造合金轮毂
+A671600343C6BB6A0A490BAB3C09505E	载具参数		Muzzle Velocity: 1.680 meters per second	炮口初速：1,680米/秒
+A793F9114FD2159A8E359D8FF10D9359	载具参数		500 horsepower (370 kW)	500马力（370千瓦）
+AB95A46D491B664ED66DA68C38D9106F	载具参数		Material: Advanced synthetic fibre composite	材料：先进合成纤维复合材料
+Vehicle/5/DESC	可选的载具		Highly modified military prototype	深度改装的军用原型车
+ABEC1B2D4DE9C222CD644C818AF0C187	载具参数		Enhanced intel and recon capabilities	更强的情报和侦察能力
+AD59DFFC483FBFB4C3DBB1AABFF13C0D	载具参数		Jet Turbine	喷气涡轮
+B0D6B7984960C5E77D4CF18BB163667A	载具参数		Electromagnetic ejector seat	电磁弹射座椅
+B5232DD64828B4133453D791B1002DB1	载具参数		Bullet proof synthetic fibres	防弹合成纤维
+BBD09AFD41EE755ACB37758923645898	载具参数		Top speed: 205 mph; 0-60 mph in 2.8 seconds	最高速度：205英里/小时；0-60英里/小时加速2.8秒
+C596AC4441E0A9513B0945AC4221F8B9	载具参数		Top speed: 209 mph; 0-60 mph in 2.7 seconds	最高速度：209英里/小时；0-60英里/小时加速2.7秒
+CD8465604E3C1ACC3FE0F9B2CD2996A0	载具参数		Length: 1.8 meters	长度：1.8米
+CF8A0BD74796D910220DBFB9DA47D3F0	载具参数		390 cubic inch V-8 engine with jet turbine	390立方英寸V-8发动机，带喷气涡轮
+Vehicle/6/TITLE	可选的载具		2016 BATMAN V SUPERMAN BATMOBILE	2016年《蝙蝠侠大战超人》版蝙蝠车
+D5749D504C9FE0C54FBEE1B6237094E5	载具参数		5.7 liter GM V8 + jet engine	5.7升通用V8发动机+喷气发动机
+D61836524E6F24095E010E933914C05B	载具参数		BatPhone, BatScope, and BatEye technology	蝙蝠电话、蝙蝠镜和蝙蝠眼技术
+D90EE9FA42ED0C28CA638AA60C07B4ED	载具参数		Advanced all-terrain traction technology	先进的全地形牵引技术
+E174C09641B3C4091631258F84A5840E	载具参数		Purpose: Anti-tank and surface to air combat	用途：反坦克和地对空作战
+EE85091D48E2A312BEFBA680C82D261E	载具参数		Material: Prototype synthetic fibre composite	材料：原型合成纤维复合材料
+EF7CA6DC4E2BA248CA2E719D0B864BA1	载具参数		Ejectable Batpod	可弹射分离的蝙蝠摩托
+F1120FA14E096D1C745EB2A6387EA1C2	载具参数		Remote Batcomputer integration	与蝙蝠电脑远程整合
+F20C138F423703000E1C7BB4934985A1	载具参数		Low-noise stealth functionality	低噪音隐蔽功能
+F67B3FBE407632F9E5CB62A370175702	载具参数		Prototype Hybrid WayneTech power cell	韦恩科技原型混合动力电池
+F78A066847D476FE02F5D58089159268	载具参数		2 enhanced grip dirt tires to front	前轮：2个强抓地力越野轮胎
+Vehicle/3/DESC	可选的载具		High performance modified concept car	高性能改装概念车

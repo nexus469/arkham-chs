@@ -1,0 +1,50 @@
+# 主线潜行时头目广播的排法
+= 按主线先后 | 蝙蝠侠潜行期间，头目通过广播催促手下并向他喊话。每句独立。
+== GCPD：霍华德·布兰登对特警
+开场: Tannoy_EP3_AB2_0501/TanIntro
+催促手下: Tannoy_EP3_AB2_0501/Taunt Tannoy_EP3_AB2_0501/TauntBM
+长时间无动静: Tannoy_EP3_AB2_0501/CalmBM
+第一人倒下: Tannoy_EP3_AB2_0501/OneManDown Tannoy_EP3_AB2_0501/OneManDownBM
+再有一人倒下: Tannoy_EP3_AB2_0501/TakeDownBM Tannoy_EP3_AB2_0501/takedown
+第三人倒下: Tannoy_EP3_AB2_0501/ThreeManDown Tannoy_EP3_AB2_0501/ThreeManDownBM
+剩余三人: Tannoy_EP3_AB2_0501/ThreeManLeft Tannoy_EP3_AB2_0501/ThreeManLeftBM
+剩余两人: Tannoy_EP3_AB2_0501/TwoManLeft Tannoy_EP3_AB2_0501/TwoManLeftBM
+剩余最后一人: Tannoy_EP3_AB2_0501/LastManLeft Tannoy_EP3_AB2_0501/LastManLeftBM
+广播断了，修好之后: Tannoy_EP3_AB2_0501/CommRest
+广播再次中断并修复: Tannoy_EP3_AB2_0501/CommRestAgain
+== 小丑对黑面具的手下
+开场: Tannoy_EP4_AB2_0129/TanIntro
+催促手下: Tannoy_EP4_AB2_0129/Taunt Tannoy_EP4_AB2_0129/TauntBM
+长时间无动静: Tannoy_EP4_AB2_0129/CalmBM
+第一人倒下: Tannoy_EP4_AB2_0129/OneManDown Tannoy_EP4_AB2_0129/OneManDownBM
+再有一人倒下: Tannoy_EP4_AB2_0129/TakeDownBM Tannoy_EP4_AB2_0129/takedown
+第三人倒下: Tannoy_EP4_AB2_0129/ThreeManDown Tannoy_EP4_AB2_0129/ThreeManDownBM
+剩余三人: Tannoy_EP4_AB2_0129/ThreeManLeft Tannoy_EP4_AB2_0129/ThreeManLeftBM
+剩余两人: Tannoy_EP4_AB2_0129/TwoManLeft Tannoy_EP4_AB2_0129/TwoManLeftBM
+剩余最后一人: Tannoy_EP4_AB2_0129/LastManLeft Tannoy_EP4_AB2_0129/LastManLeftBM
+广播断了，修好之后: Tannoy_EP4_AB2_0129/CommRest
+广播再次中断并修复: Tannoy_EP4_AB2_0129/CommRestAgain
+== 小丑对贝恩的雇佣兵
+开场: Tannoy_EP6_AB4_0531/TanIntro
+催促手下: Tannoy_EP6_AB4_0531/Taunt Tannoy_EP6_AB4_0531/TauntBM
+长时间无动静: Tannoy_EP6_AB4_0531/CalmBM
+第一人倒下: Tannoy_EP6_AB4_0531/OneManDown Tannoy_EP6_AB4_0531/OneManDownBM
+再有一人倒下: Tannoy_EP6_AB4_0531/TakeDownBM Tannoy_EP6_AB4_0531/takedown
+第三人倒下: Tannoy_EP6_AB4_0531/ThreeManDown Tannoy_EP6_AB4_0531/ThreeManDownBM
+剩余三人: Tannoy_EP6_AB4_0531/ThreeManLeft Tannoy_EP6_AB4_0531/ThreeManLeftBM
+剩余两人: Tannoy_EP6_AB4_0531/TwoManLeft Tannoy_EP6_AB4_0531/TwoManLeftBM
+剩余最后一人: Tannoy_EP6_AB4_0531/LastManLeft Tannoy_EP6_AB4_0531/LastManLeftBM
+广播断了，修好之后: Tannoy_EP6_AB4_0531/CommRest
+广播再次中断并修复: Tannoy_EP6_AB4_0531/CommRestAgain
+== 黑门监狱：小丑对囚犯
+开场: Tannoy_EP8_AB3_0273/TanIntro
+催促手下: Tannoy_EP8_AB3_0273/Taunt Tannoy_EP8_AB3_0273/TauntBM
+长时间无动静: Tannoy_EP8_AB3_0273/CalmBM
+第一人倒下: Tannoy_EP8_AB3_0273/OneManDown Tannoy_EP8_AB3_0273/OneManDownBM
+再有一人倒下: Tannoy_EP8_AB3_0273/TakeDownBM Tannoy_EP8_AB3_0273/takedown
+第三人倒下: Tannoy_EP8_AB3_0273/ThreeManDown Tannoy_EP8_AB3_0273/ThreeManDownBM
+剩余三人: Tannoy_EP8_AB3_0273/ThreeManLeft Tannoy_EP8_AB3_0273/ThreeManLeftBM
+剩余两人: Tannoy_EP8_AB3_0273/TwoManLeft Tannoy_EP8_AB3_0273/TwoManLeftBM
+剩余最后一人: Tannoy_EP8_AB3_0273/LastManLeft Tannoy_EP8_AB3_0273/LastManLeftBM
+广播断了，修好之后: Tannoy_EP8_AB3_0273/CommRest
+广播再次中断并修复: Tannoy_EP8_AB3_0273/CommRestAgain

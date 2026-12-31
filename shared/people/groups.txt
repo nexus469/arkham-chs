@@ -1,0 +1,14 @@
+# 人物页、左栏、首页共用的分组，按重要程度排：当过头目 > 有自己的支线 > 剧情里重要 > 露过面 > 出声 > 提到 > 手下和群众；一人只归一类，取七作里最高的一档；重要的我方人物都放第一组。首页只列前四组。组名 = 代号，代号跟 人物.txt 一致；build.py 会报漏的、重的。各作 publish.py 把它复制成 shared/people/groups.txt，改这里，别改副本
+主角与盟友 = batman robin nightwing barbara-gordon alfred lucius-fox gordon catwoman aaron-cash leslie-thompkins vicki-vale jack-ryder talia-al-ghul takeo-yamashiro thomas-martha-wayne
+主要反派 = joker harley-quinn scarecrow riddler penguin two-face poison-ivy bane deathstroke black-mask killer-croc mr-freeze ras-al-ghul jason-todd
+其他头目 = firefly deadshot clayface solomon-grundy copperhead electrocutioner bronze-tiger carmine-falcone lyle-bolton shrike rat-king albert-king abramovici-twins
+支线人物 = mad-hatter victor-zsasz calendar-man hush azrael man-bat professor-pyg deacon-blackfire anarky lady-shiva bird
+重要剧情人物 = hugo-strange quincy-sharp penny-young simon-stagg henry-adams johnny-charisma christina-bell howard-branden commissioner-loeb warden-joseph ferris-boyle frank-boles master-kirigi ratcatcher ventriloquist nora-fries nyssa-raatko amanda-waller rick-flag
+次要人物 = sarah-cassidy gretchen-whistler stephen-kellerman adrian-chen jordan-fraser carl-todd robert-stirling louie-green eddie-burlow william-north zach-franklin henry-smith ian-kennedy stacy-baker fiona-wilson anne-bishop adam-hamasaki officer-owens fire-chief-underhill mark-cheung adam-brewer iron-heights-warden francine-langstrom harvey-bullock alberto-falcone dr-mccarthy joe-chill donnegan judge-rios
+仅有语音的人物 = vic-sage alexandra-brackett rob-touchstone maroni amadeus-arkham edward-burke cyrus-pinkney alex-sartorius
+仅被提及的人物 = great-white-shark humpty-dumpty killer-moth maxie-zeus prometheus tweedledum-tweedledee bob-johnson anaica-fritch bridget-clancy
+帮派成员 = candy tracey lefty-leblanc
+群众：罪犯与帮派 = rats blackgate-inmates bane-mercenaries anarky-followers inmates joker-henchmen thugs joker-thugs harley-thugs penguin-thugs two-face-thugs black-mask-thugs prisoners league-of-assassins order-of-st-dumas dollotrons blackfire-cult
+群众：警察、守卫与士兵 = gcpd-officers bludhaven-officers swat suicide-squad-staff tyger-guards arkham-guards prison-guards militia
+群众：平民与医护 = civilians political-prisoners medical-team arkham-staff paramedics firefighters reporters gothcorp-staff stagg-scientists
+设备与广播 = computers broadcasts

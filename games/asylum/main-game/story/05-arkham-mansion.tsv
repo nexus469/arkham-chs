@@ -1,0 +1,375 @@
+id	scene	speaker	en	zh
+Admin_C1_CH3_HM_NoEntry_01	Admin_C1/HM_NoEntry	手下5	Well, look who it is!	哟，看看是谁来了！
+Admin_C1_CH3_HM_NoEntry_02	Admin_C1/HM_NoEntry	手下2	Yeah. Big bad Batman. C'mon, tough guy! Come and get us!	是啊。了不起的蝙蝠侠。来啊，硬汉！来抓我们啊！
+Admin_C1_CH3_HM_NoEntry_03	Admin_C1/HM_NoEntry	手下5	Oh. Look at him, stuck out there. Ain't ya got a cat to rescue from a tree or something?	哦。看看他，傻站在外头。你不是该去树上救猫什么的吗？
+Admin_C1_CH3_HM_NoEntry_04	Admin_C1/HM_NoEntry	手下2	That's right. Go on. Get lost. We're in control. Joker'll finish you off.	没错。走吧。滚远点。这儿归我们管。小丑会收拾你的。
+Admin_C1_CH3_HM_ShowOff_01	Admin_C1/HM_ShowOff	手下2	Yeah. I can't believe Batman just left.	是啊。我真不敢相信，蝙蝠侠就这么走了。
+Admin_C1_CH3_HM_ShowOff_02	Admin_C1/HM_ShowOff	手下5	Yeah, the stinking coward limped off, cape between his legs. If he'd tried to come through, I'd take him on. He wouldn't stand a chance!	可不是，那个胆小鬼，夹着披风一瘸一拐地溜了。他要是敢过来，我就跟他单挑。他根本不是对手！
+Admin_C1_CH3_HM_ShowOff_03	Admin_C1/HM_ShowOff	手下2	Yeah. Yeah, me too. I'd rip his head off and give it to Joker for a paperweight.	对。对，我也是。我要把他的脑袋拧下来，送给小丑当镇纸。
+Admin_C1_CH3_HM_ShowOff_04	Admin_C1/HM_ShowOff	手下5	Always sucking up to the boss.	你就知道拍老大马屁。
+Admin_C1_CH3_HM_ShowOff_05	Admin_C1/HM_ShowOff	手下2	What's that supposed to mean?	你这话什么意思？
+Admin_C1_CH3_HM_ShowOff_06	Admin_C1/HM_ShowOff	手下5	You heard me.	你听见我说的了。
+Admin_C1_CH3_HM_Control_01	Admin_C1/HM_Control	手下5	So what you gonna do when we're finally out of here?	等咱们终于从这儿出去，你打算干什么？
+Admin_C1_CH3_HM_Control_02	Admin_C1/HM_Control	手下2	I've got a cousin in Metropolis who needs some heavies for his security company. You know, knocking on doors, collecting money...	我有个表哥在大都会，他的保安公司缺几个打手。你懂的，敲敲门，收收钱……
+Admin_C1_CH3_HM_Control_03	Admin_C1/HM_Control	手下5	Breaking some legs if they don't pay.	他们不给钱就打断腿。
+Admin_C1_CH3_HM_Control_04	Admin_C1/HM_Control	手下2	Good times. You want in? I could put in a good word.	想想就痛快。你想来吗？我可以替你说句好话。
+Admin_C1_CH3_HM_Control_05	Admin_C1/HM_Control	手下5	Sounds great, I'm up for that.	听着不错，算我一个。
+Admin_A1_CH3_J_Notes_01	Admin_A1/J_Notes	小丑	Joker here with a little update for you all.	我是小丑，给大家通报一下最新情况。
+Admin_A1_CH3_J_Notes_02	Admin_A1/J_Notes	小丑	First the good news. We have Dr. Young. Bad news is she's not talking. She's hidden a document somewhere in the mansion. I want it found!	先说好消息。杨医生在我们手里。坏消息是，她不肯开口。她把一份文件藏在老宅里什么地方。给我找出来！
+Admin_A1_CH3_J_Notes_03	Admin_A1/J_Notes	小丑	I've got a plan or 6 to loosen her tongue, but in the meantime, search every kook and granny. There's a prize for whoever finds them.	要让她松口，我有那么一两个计划，或者六个。不过现在，给我把每个疯子、每个老奶奶都搜一遍。谁找到了，重重有赏。
+Admin_A1_CH3_HM_Notes_04	Admin_A1/HM_Notes	手下	Come on, keep looking, Joker wants the notes found. Look everywhere!	快点，接着找，小丑要这些笔记。到处都找找！
+Admin_A1_CH3_HM_Notes_04-2	Admin_A1/HM_Notes	手下	He sounds mad. Hurry up and find them.	听他口气，火大了。快点找出来。
+Admin_A1_CH3_HM_Notes_05	Admin_A1/HM_Notes	手下2	Prize, huh? Last prize he gave out cost my buddy his legs. Joker was laughing for hours.	奖品是吧？上次他发的奖品，让我兄弟丢了两条腿。小丑笑了好几个钟头。
+Admin_A1_CH3_Thug_bodies_01	Admin_A1/Thug_bodies	手下2	What's going on!?	怎么回事！？
+Admin_A1_CH3_Thug_bodies_02	Admin_A1/Thug_bodies	手下5	I don't know. There's an army of us. Who did this?	我不知道。我们有一大帮人呢。这是谁干的？
+Admin_A1_CH3_Thug_bodies_03	Admin_A1/Thug_bodies	手下2	It's the Bat. He's here. It must be him.	是那只蝙蝠。他来了。准是他。
+Admin_A1_CH3_Thug_bodies_04	Admin_A1/Thug_bodies	手下5	Maybe it was Zsasz. That guy's crazy.	说不定是萨斯。那家伙疯得很。
+Admin_A1_CH3_Thug_bodies_05	Admin_A1/Thug_bodies	手下2	No way. They're all still breathing. Zsasz never leaves anyone alive.	不可能。他们都还喘着气呢。萨斯从来不留活口。
+Admin_C8_Ch3_Hostage_01	Admin_C8/Hostage	手下	Just shut the hell up. We're in control. Where did she go?	闭上你的嘴。这儿归我们管。她去哪儿了？
+Admin_C8_Ch3_Hostage_02	Admin_C8/Hostage	人质	I don't know!	我不知道！
+Admin_C8_Ch3_Hostage_03	Admin_C8/Hostage	手下	Answer me!	回答我！
+Admin_C8_Ch3_Hostage_04	Admin_C8/Hostage	人质	I said I don't know. She could be anywhere.	我说了我不知道。她在哪儿都有可能。
+Admin_C8_Ch3_Hostage_05	Admin_C8/Hostage	手下	Are you looking to die? Are you? I'm not screwing around. Where did she go?	你想找死吗？是不是？我可不是闹着玩的。她去哪儿了？
+Admin_C8_Ch3_Hostage_06	Admin_C8/Hostage	人质	Listen. We tried to tell you. We have no idea where she went!	听着。我们早就想告诉你了。我们根本不知道她去哪儿了！
+Admin_C8_Ch3_Hostage_07	Admin_C8/Hostage	手下	Maybe you wanna think again before I blow your head off. See if that jogs anything loose!	你最好再想想，不然我把你的脑袋轰掉。看看能不能震出点什么来！
+Admin_C8_CH3_Hostage_approach_01	Admin_C8/Hostage_approach	警卫3	You're not getting out of here, you know.	你知道你是跑不掉的。
+Admin_C8_CH3_Hostage_approach_02	Admin_C8/Hostage_approach	护工2	Yeah? Well, you're going down!	是吗？你才要完蛋！
+Admin_C8_CH3_Hostage_approach_03	Admin_C8/Hostage_approach	手下5	Shut up! We've got this whole building locked down!	闭嘴！整栋楼都让我们封锁了！
+Admin_C8_CH3_Hostage_approach_04	Admin_C8/Hostage_approach	警卫3	You really think so?	你真这么想？
+Admin_C8_CH3_Hostage_approach_05	Admin_C8/Hostage_approach	护工2	Oh yeah? Wanna think again? Look behind you.	是吗？要不要再想想？看看你背后。
+Admin_C8_CH3_Hostage_approach_06	Admin_C8/Hostage_approach	手下5	Do I look stupid? Do you think I'm just going to turn around so one of you lame asses can jump me? Like that'll happen.	你当我傻啊？以为我会转过身去，好让你们哪个废物扑上来？想得美。
+Admin_C8_CH3_Collar_SEQ_01	Admin_C8/Collar_SEQ	蝙蝠侠	What's that collar do? Why's it making that noise?	那项圈是干什么的？怎么会发出那种声音？
+Admin_C8_CH3_Collar_SEQ_02	Admin_C8/Collar_SEQ	警卫3	It's the suicide collar! But it sounds weird.	是自杀警报项圈！可声音不太对劲。
+Admin_C8_CH3_Collar_SEQ_03	Admin_C8/Collar_SEQ	蝙蝠侠	Suicide collar?	自杀警报项圈？
+Admin_C8_CH3_Collar_SEQ_04	Admin_C8/Collar_SEQ	警卫3	They've got some other name, but, well, we just use 'em to monitor patients' heartbeats. If it drops too low, the alarm goes off and a crash team rushes in.	这东西另有个名字，不过，嗯，我们只是用它来监测病人的心跳。要是心跳太弱，警报就会响，急救小组马上冲进来。
+Admin_C8_CH3_Hostage_Saved_01	Admin_C8/Hostage_Saved	警卫3	Cash is in the next room. Sounds like he's taking a beating. You'd better help him.	凯什在隔壁。听声音他正在挨揍。你最好去帮帮他。
+Admin_C8_CH3_Hostage_Saved_02	Admin_C8/Hostage_Saved	蝙蝠侠	I'll take care of it, you stay here.	我来处理，你们待在这儿。
+Admin_C8_CH3_Collar_Joker_01	Admin_C8/Collar_Joker	小丑	And so does my crew if you trigger one. How do you like them apples, Bats? Standing around in the... hmm, let's see... ah, the west wing.	你要是触发一个，我的人也会冲进来。怎么样，服不服，蝙蝠仔？你这会儿正站在……嗯，我看看……啊，西翼。
+Admin_C8_CH3_Collar_Joker_02	Admin_C8/Collar_Joker	小丑	They'd be there now if they weren't busy knocking a little sense into Cash. I'll tell you what, I won't spoil the surprise and let them know you're coming.	他们本来已经在那儿了，只不过正忙着给凯什开开窍。这样吧，我不扫你的兴，就不告诉他们你要来了。
+Admin_B2_CH3_Cash_interrogation_01	Admin_B2/Cash_interrogation	手下5	Hit him again! Harder!	再打他！用力点！
+Admin_B2_CH3_Cash_interrogation_02	Admin_B2/Cash_interrogation	亚伦·凯什	Arghh. You're gonna need more than that.	啊。你们这点本事可不够。
+Admin_B2_CH3_Cash_interrogation_03	Admin_B2/Cash_interrogation	手下4	Why you... Get Joker on the radio. Tell him he's not talking.	你这混……用无线电呼叫小丑。告诉他，这家伙不肯开口。
+Admin_B2_CH3_Cash_interrogation_04	Admin_B2/Cash_interrogation	手下5	Tell us where the bitch went.	告诉我们那贱人去哪儿了。
+Admin_B2_CH3_Cash_interrogation_05	Admin_B2/Cash_interrogation	手下4	Tell us or we'll cut off your other hand.	快说，不然我们把你另一只手也剁了。
+Admin_B2_CH3_Cash_interrogation_06	Admin_B2/Cash_interrogation	亚伦·凯什	Do what you want. I'm not talking.	随你们便。我不会说的。
+Admin_B2_CH3_Cash_interrogation_07	Admin_B2/Cash_interrogation	手下5	Sure you will! Harley Quinn is on her way up here soon. She knows ways to loosen your tongue!	你会说的！哈莉·奎茵马上就上来了。她有的是办法让你松口！
+Admin_B2_CH3_Cash_interrogation_08	Admin_B2/Cash_interrogation	手下4	And you don't wanna find out how she does it!	你可不会想知道她用的是什么办法！
+Admin_B2_CH3_Cash_interrogation_09	Admin_B2/Cash_interrogation	亚伦·凯什	She can do her worst. I ain't talkin'. Period!	有什么本事让她尽管使出来。我不会说的。没得商量！
+Admin_B2_CH3_G3_Resc_01	Admin_B2/G3_Resc	亚伦·凯什	Thanks.	谢了。
+Admin_B2_CH3_G3_Resc_02	Admin_B2/G3_Resc	蝙蝠侠	Where did Dr. Young go?	杨医生去哪儿了？
+Admin_B2_CH3_G3_Resc_03	Admin_B2/G3_Resc	亚伦·凯什	I told her to run. These guys came in looking for her. I told her to go to her office and hide.	我叫她快跑。这帮家伙进来找她。我叫她去自己的办公室躲起来。
+Admin_B2_CH3_G3_Resc_04	Admin_B2/G3_Resc	蝙蝠侠	Does she keep her records there?	她的资料放在那儿吗？
+Admin_B2_CH3_G3_Resc_05	Admin_B2/G3_Resc	亚伦·凯什	I guess! She was pretty desperate to get in there! Her office is over there!	应该是吧！她拼了命要进去！她的办公室就在那边！
+Admin_B2_CH3_G3_Resc_06	Admin_B2/G3_Resc	蝙蝠侠	How long ago was this? I need to find her notes before Joker gets his hands on them!	这是多久以前的事？我得赶在小丑前头找到她的笔记！
+Admin_B2_CH3_G3_Resc_07	Admin_B2/G3_Resc	亚伦·凯什	20 minutes? Maybe more. What's so important about the notes?	20分钟？也许更久。那些笔记有什么要紧的？
+Admin_B2_CH3_G3_Resc_08	Admin_B2/G3_Resc	蝙蝠侠	Joker wants them. That makes them important. Stay here! I'm going to find her.	小丑想要。这就够要紧了。待在这儿！我去找她。
+Admin_B2_CH3_G3_Resc_09	Admin_B2/G3_Resc	亚伦·凯什	Not a problem. I'll try the radio. See if anyone else is around.	没问题。我用无线电试试。看看附近还有没有别人。
+Admin_B2_CH3_Guard_on_Radio_01	Admin_B2/Guard_on_Radio	亚伦·凯什	Arkham Control, can you hear me?	阿卡姆指挥中心，听得见吗？
+Admin_B2_CH3_Guard_on_Radio_01-2	Admin_B2/Guard_on_Radio	亚伦·凯什	Arkham Control, do you copy? Over.	阿卡姆指挥中心，收到了吗？完毕。
+Admin_B2_CH3_Guard_on_Radio_01-3	Admin_B2/Guard_on_Radio	亚伦·凯什	What's wrong with this thing? Hello, anyone there?	这玩意儿怎么回事？喂，有人吗？
+Admin_B2_CH3_Guard_on_Radio_01-4	Admin_B2/Guard_on_Radio	亚伦·凯什	Hello, hello. If anyone is on this channel, please respond.	喂，喂。要是有人在这个频道，请回答。
+Admin_B2_CH3_Guard_on_Radio_01-5	Admin_B2/Guard_on_Radio	亚伦·凯什	Central Control, please respond.	中央指挥中心，请回答。
+Admin_B2_CH3_Guard_on_Radio_01-6	Admin_B2/Guard_on_Radio	亚伦·凯什	This is Security Officer Cash, we are in the Mansion and have encountered armed inmates. Please respond.	我是安保警官凯什，我们在老宅里，遇到了有武器的囚犯。请回答。
+Admin_B2_CH3_Guard_on_Radio_01-7	Admin_B2/Guard_on_Radio	亚伦·凯什	Hello, hello. Someone, please respond.	喂，喂。谁都行，请回答。
+Admin_B2_CH3_Guard_on_Radio_01-8	Admin_B2/Guard_on_Radio	亚伦·凯什	Is anyone out there? We need assistance, over.	有人吗？我们需要支援，完毕。
+Admin_C5_Ch3_Joker_notes_01	Admin_C5/Joker_notes	小丑	Going after the notes yourself, eh, Bats? Good luck!	自己去找笔记啊，蝙蝠仔？祝你好运！
+Admin_C5_Ch3_Joker_notes_02	Admin_C5/Joker_notes	小丑	I've got a crew working over the Doctor as I speak. They'll squeeze the formula out of her soon enough.	就在我说话的时候，我的人正在收拾那位医生。过不了多久，就能把配方从她嘴里挤出来。
+Admin_C5_Ch3_Joker_notes_03	Admin_C5/Joker_notes	小丑	Not to mention the army of clowns ripping this place apart. One way or another, the formula will be mine.	更别说还有一支小丑大军，正把这地方翻个底朝天。不管怎么样，配方都会是我的。
+Admin_C5_Ch3_Joker_notes_04	Admin_C5/Joker_notes	小丑	Why don't you just give up? Go on, roll over and die for once! Be your best friend!	你干吗不干脆认输呢？来吧，打个滚，死一次给我看看！我就当你最好的朋友！
+Admin_B3_CH3_thug_pull_door_01	Admin_B3/thug_pull_door	手下5	It's not going to open!	这门打不开的！
+Admin_B3_CH3_thug_pull_door_02	Admin_B3/thug_pull_door	手下6	Hold on. I think I've got it!	等一下。我看快好了！
+Admin_B3_CH3_thug_pull_door_03	Admin_B3/thug_pull_door	手下2	You said that 10 minutes ago!	十分钟前你就这么说了！
+Admin_B3_CH3_thug_pull_door_04	Admin_B3/thug_pull_door	手下5	You can be the one to tell him. I'm not gonna!	你去跟他说吧。我可不去！
+Admin_B3_CH3_thug_pull_door_05	Admin_B3/thug_pull_door	手下6	It'll be open any second... Damn it!	马上就开了……该死！
+Admin_B3_CH3_thug_pull_door_06	Admin_B3/thug_pull_door	手下2	You're an idiot. Joker's not gonna be happy. And you know what that means!	你这白痴。小丑会不高兴的。你也知道那是什么下场！
+Admin_B3_CH3_thug_pull_door_07	Admin_B3/thug_pull_door	手下6	Quiet. Just shut up. I'm trying! I'm trying!	安静。闭嘴行不行。我在弄呢！我在弄呢！
+Admin_B3_CH3_BM_Intro_01	Admin_B3/BM_Intro	蝙蝠侠	Joker's thugs were trying to get into that office!	小丑的混混刚才想闯进那间办公室！
+Admin_B3_CH3_BM_Intro_02	Admin_B3/BM_Intro	蝙蝠侠	It looks like they couldn't get through the main door. Got to find a different way in.	看来他们打不开正门。得找别的办法进去。
+Admin_B3_CH3_Forens_Help_01	Admin_B3/Forens_Help	蝙蝠侠	Someone has already got to the safe! The only question now is who opened it!	已经有人动过保险箱了！现在唯一的问题是，谁打开的！
+Admin_B3_CH3_Forens_Help_02	Admin_B3/Forens_Help	蝙蝠侠	No sign of forced entry. Whoever opened it knew the combination. Hmmm.	没有撬过的痕迹。打开它的人知道密码。嗯。
+Admin_B3_CH3_Forens_Help_03	Admin_B3/Forens_Help	蝙蝠侠	Let's see!	来看看！
+Admin_B3_CH3_Forens_Help_04	Admin_B3/Forens_Help	蝙蝠侠	Good. Dr. Young got to her notes before Joker. She's taken them to hide somewhere.	很好。杨医生赶在小丑前头拿到了笔记。她把它们带走，藏到别处去了。
+Admin_B3_CH3_Forens_Help_05	Admin_B3/Forens_Help	蝙蝠侠	I need to follow her and find out where she put them.	我得跟上她，查出她把笔记放在哪儿。
+Admin_B3_CH3_Forens_Trail_01	Admin_B3/Forens_Trail	蝙蝠侠	Oracle. I'm on Dr. Young's trail. I've had to calibrate the scanner to only show recent prints.	神谕。我正在追踪杨医生。我把扫描仪重新校准了，只显示最近留下的指纹。
+Admin_B3_CH3_Forens_Trail_02	Admin_B3/Forens_Trail	蝙蝠侠	If I follow these, I will find her or the notes.	我跟着这些指纹走，就能找到她，或者找到笔记。
+Admin_B3_CH3_Forens_Trail_03	Admin_B3/Forens_Trail	神谕	I hope it works. Just so you know, the GCPD found one of Joker's bombs downtown. It was full of marzipan and kittens.	希望管用。告诉你一声，GCPD在市中心找到一颗小丑的炸弹。里头塞满了杏仁糖和小猫。
+Admin_B3_CH3_Forens_Trail_04	Admin_B3/Forens_Trail	蝙蝠侠	As I thought. It's just a twisted diversion.	果然不出我所料。只是变态的障眼法。
+Admin_B3_CH3_Forens_Trail_05	Admin_B3/Forens_Trail	蝙蝠侠	The real action's on Arkham!	真正的好戏在阿卡姆！
+Admin_B3_CH3_Door_Barge_02	Admin_B3/Door_Barge	手下5	Joker was right! He's over there!	小丑说得没错！他在那边！
+Admin_B3_CH3_Door_Barge_03	Admin_B3/Door_Barge	手下6	Get him!	抓住他！
+Admin_B3_CH3_Door_Barge_04	Admin_B3/Door_Barge	手下5	Waste him!	干掉他！
+Admin_C3_Ch3_thugs_01	Admin_C3/thugs	手下1	So where they takin' her?	他们要把她带到哪儿去？
+Admin_C3_Ch3_thugs_02	Admin_C3/thugs	手下3	No idea. Joker doesn't tell us his plans.	不知道。小丑又不告诉我们他的计划。
+Admin_C3_Ch3_thugs_03	Admin_C3/thugs	手下1	She looked scared. Maybe she knew what was coming.	她看着很害怕。也许她知道等着她的是什么。
+Admin_C3_Ch3_thugs_04	Admin_C3/thugs	手下3	Maybe. I heard he's brought someone in to deal with her.	也许吧。我听说他找了个人来对付她。
+Admin_C3_Ch3_thugs_05	Admin_C3/thugs	手下1	He should have asked me. I'd have made her talk. Would've been fun.	他该来找我的。我一定能让她开口。肯定很好玩。
+Admin_B1_Ch3_J_Intro_01	Admin_B1/J_Intro	小丑	Welcome to the Arkham Library. History is so important. A traumatic event here! A murder there! It's enough to drive anyone crazy!	欢迎来到阿卡姆图书馆。历史太重要了。这儿出了件惨剧！那儿出了桩命案！谁看了都得发疯！
+Admin_B1_Ch3_J_Intro_02	Admin_B1/J_Intro	小丑	Congratulations! Now all you have to do is take a stroll downstairs and save the helpless hostages. Right?	恭喜！现在，你只要慢慢走下楼，救出那些无助的人质就行了。对吧？
+Admin_B1_CH3_2mins_01	Admin_B1/2mins	小丑	Oh. How frustrating. Thought it was going to be easy, didn't you? Has tonight taught you nothing?	哦。真叫人泄气。你还以为会很容易，是吧？今晚你还没学乖吗？
+Admin_B1_CH3_2mins_02	Admin_B1/2mins	小丑	In 2 minutes the room will fill with happy gas. The audience will be in fits of ecstasy. And then die!	两分钟以后，屋里就会灌满快乐气体。观众会乐得前仰后合。然后死掉！
+Admin_B1_CH3_J_BM_Stairs_01	Admin_B1/J_BM_Stairs	小丑	Do you really think I'd let you take the stairs?	你真以为我会让你走楼梯吗？
+Admin_B1_CH3_J_BM_Stairs_02	Admin_B1/J_BM_Stairs	小丑	Oh, leaving the party so soon? What about the other guests? They'll just die if you don't turn up and save the day.	哦，这么快就要离开派对了？其他客人怎么办？你要是不来救场，他们会死的，真的会死。
+Admin_B1_Ch3_Hostage_rescue_01	Admin_B1/Hostage_rescue	护工1	Thank you, Batman. Are they all gone?	谢谢你，蝙蝠侠。他们都走了吗？
+Admin_B1_Ch3_Hostage_rescue_02	Admin_B1/Hostage_rescue	蝙蝠侠	Yes, you're safe! What happened?	对，你们安全了！出什么事了？
+Admin_B1_Ch3_Hostage_rescue_03	Admin_B1/Hostage_rescue	护工1	It... It all happened so fast. Some patients broke in. Began tearing up the place. Like they were looking for something.	一切……一切都太快了。有些病人闯进来。他们把这儿翻得乱七八糟。好像在找什么东西。
+Admin_B1_Ch3_Hostage_rescue_04	Admin_B1/Hostage_rescue	护工1	Bill here fought back, but there were too many! They took Doctor Young. She rushed in here and they followed!	比尔还手了，可他们人太多了！他们抓走了杨医生。她刚跑进这儿，他们就追来了！
+Admin_B1_Ch3_Hostage_rescue_05	Admin_B1/Hostage_rescue	警卫3	I'm sorry. When I came to, we were all tied up. Doc Young was gone!	对不起。等我醒过来，我们全给绑住了。杨医生已经不见了！
+Admin_B1_Ch3_Hostage_rescue_06	Admin_B1/Hostage_rescue	警卫3	I heard a voice on one of the radios. It sounded like they were being told to meet in the Warden's office!	我听见有台无线电里有人说话。好像是叫他们去院长办公室集合！
+Admin_B1_CH3_Young_Trail_Reminder_01	Admin_B1/Young_Trail_Reminder	蝙蝠侠	So, Dr. Young was trying to hide her research notes on the formula when she was caught. Where did you hide them?	看来，杨医生被抓的时候，正想把配方的研究笔记藏起来。你把它们藏哪儿了？
+Admin_B1_CH3_BM_Notes_01	Admin_B1/BM_Notes	蝙蝠侠	Oracle. I found Dr. Young's formula.	神谕。我找到杨医生的配方了。
+Admin_B1_CH3_BM_Notes_02	Admin_B1/BM_Notes	神谕	Great! So does that mean you've stopped Joker?	太好了！那你已经拦住小丑了？
+Admin_B1_CH3_BM_Notes_03	Admin_B1/BM_Notes	蝙蝠侠	It's never this simple with him.	碰上他，事情从来没这么简单。
+Admin_B1_CH3_Young_Hostage_01	Admin_B1/Young_Hostage	小丑	What's that you've got there, Bats? No! Not the formula. What am I going to do? Who can help me now?	你手里拿的是什么啊，蝙蝠仔？不！别是配方啊。我该怎么办？现在谁能帮帮我？
+Admin_B1_CH3_Young_Hostage_02	Admin_B1/Young_Hostage	小丑	What's that? How about our old friend Zsasz? Hmmm, I did bump into him on the way back from the Gardens, where no doubt he was acting out some twisted fantasy.	你说什么？找咱们的老朋友萨斯？嗯，我从植物园回来的路上还真碰见他了，他准是在那儿演什么变态的戏码。
+Admin_B1_CH3_Young_Hostage_03	Admin_B1/Young_Hostage	小丑	Maybe he could get her talking? I think he probably can. Great plan, Bats.	说不定他能让她开口？我看很有可能。好主意，蝙蝠仔。
+Admin_C9_CH3_Parents_Death_1_01	Admin_C9/Parents_Death_1	托马斯·韦恩	I can't believe you insisted on sitting through that movie again, Bruce. Come on. We'll be late for Alfred.	我真不敢相信，你非要把那部电影再看一遍，布鲁斯。走吧。阿尔弗雷德要等急了。
+Admin_C9_CH3_Parents_Death_1_02	Admin_C9/Parents_Death_1	小时候的布鲁斯	I'm sorry, Daddy.	对不起，爸爸。
+Admin_C9_CH3_Parents_Death_1_03	Admin_C9/Parents_Death_1	玛莎·韦恩	Go easy on him, Tom. He loved it so. Alfred will wait. Keep up, Bruce!	别怪他了，汤姆。他那么喜欢。阿尔弗雷德会等的。跟上，布鲁斯！
+Admin_C9_CH3_Parents_Death_2_01	Admin_C9/Parents_Death_2	玛莎·韦恩	Where are you taking us?	你要带我们去哪儿？
+Admin_C9_CH3_Parents_Death_2_02	Admin_C9/Parents_Death_2	托马斯·韦恩	We can cut through here.	我们可以从这儿抄近路。
+Admin_C9_CH3_Parents_Death_2_03	Admin_C9/Parents_Death_2	玛莎·韦恩	But it's starting to rain. Bruce is tired! Can't we just wait for him here?	可是下雨了。布鲁斯累了！我们在这儿等他不行吗？
+Admin_C9_CH3_Parents_Death_2_04	Admin_C9/Parents_Death_2	托马斯·韦恩	Come on. Keep up. We're nearly there!	走吧。跟上。我们就快到了！
+Admin_C9_CH3_Parents_Death_3_01	Admin_C9/Parents_Death_3	乔·齐尔	Hold it there, lady!	站住别动，女士！
+Admin_C9_CH3_Parents_Death_3_02	Admin_C9/Parents_Death_3	玛莎·韦恩	Oh God!	天哪！
+Admin_C9_CH3_Parents_Death_3_03	Admin_C9/Parents_Death_3	托马斯·韦恩	Please! There's no need for this!	求求你！没必要这样！
+Admin_C9_CH3_Parents_Death_3_04	Admin_C9/Parents_Death_3	乔·齐尔	Stay where you are. I'll shoot!	别动。我要开枪了！
+Admin_C9_CH3_Parents_Death_3_05	Admin_C9/Parents_Death_3	托马斯·韦恩	I'll give you whatever you want.	你要什么我都给你。
+Admin_C9_CH3_Parents_Death_3_07	Admin_C9/Parents_Death_3	小时候的布鲁斯	Daddy!	爸爸！
+Admin_C9_CH3_Parents_Death_3_08	Admin_C9/Parents_Death_3	玛莎·韦恩	Tom. Oh God, oh God. Tom.	汤姆。天哪，天哪。汤姆。
+Admin_C9_CH3_Parents_Death_3_09	Admin_C9/Parents_Death_3	乔·齐尔	Be quiet, lady. Just shut up. Give me those pearls.	安静，女士。闭嘴。把珍珠项链给我。
+Admin_C9_CH3_Parents_Death_3_10	Admin_C9/Parents_Death_3	玛莎·韦恩	Stay away from me. Run, Bruce!	离我远点。快跑，布鲁斯！
+Admin_C9_CH3_Parents_Death_3_11	Admin_C9/Parents_Death_3	小时候的布鲁斯	Mommy!	妈妈！
+Scarecrow_Taunts_S2_VO_01	Scarecrow_Taunts/S2_VO	詹姆斯·戈登	C'mon, kid, this way. Take a seat in my office.	来，孩子，这边走。到我办公室坐坐。
+Scarecrow_Taunts_S2_VO_02	Scarecrow_Taunts/S2_VO	警员	Is he OK?	他没事吧？
+Scarecrow_Taunts_S2_VO_03	Scarecrow_Taunts/S2_VO	警员	He'll be fine. Kid like that, with all that money. He'll be just fine.	他会没事的。那种孩子，那么有钱。他一点事都不会有。
+Scarecrow_Taunts_S2_VO_04	Scarecrow_Taunts/S2_VO	詹姆斯·戈登	Shut up. Now! He's 8 years old and all alone. Money won't fix that.	闭嘴。马上！他才8岁，孤零零一个人。钱可解决不了这个。
+Scarecrow_Taunts_S2_VO_05	Scarecrow_Taunts/S2_VO	警员	Whatever you say, Gordon. His butler's on his way to pick him up. You hear that? He's got a butler.	随你怎么说，戈登。他家管家正赶来接他。听见没有？人家有管家。
+Scarecrow_Taunts_S2_VO_06	Scarecrow_Taunts/S2_VO	詹姆斯·戈登	I'm sorry about that. I just need to ask you some questions. Can I get you anything? You OK?	刚才真对不起。我只是得问你几个问题。要我给你拿点什么吗？你还好吗？
+Scarecrow_Taunts_S2_VO_07	Scarecrow_Taunts/S2_VO	詹姆斯·戈登	I know you don't feel like answering me, but it's the only way to catch who did this.	我知道你不想回答我，可是要抓住干这件事的人，只有这个办法。
+Scarecrow_Taunts_S2_VO_08	Scarecrow_Taunts/S2_VO	小时候的布鲁斯	Why did he do it, Officer? Why?	他为什么要这样，警官？为什么？
+Scarecrow_Taunts_S2_VO_09	Scarecrow_Taunts/S2_VO	詹姆斯·戈登	I don't know. It's this city. There's something wrong with it. And listen, son, call me Jim.	我不知道。是这座城市的缘故。它哪里出了毛病。还有，听着，孩子，叫我吉姆就好。
+Admin_A1_CH3_SCAREPOST_01	Admin_A1/SCAREPOST	小丑	Has anyone seen the Bat?	有人看见那只蝙蝠吗？
+Admin_A1_CH3_SCAREPOST_02	Admin_A1/SCAREPOST	小丑	C'mon, someone must have seen where he went!	快说啊，总有人看见他去哪儿了吧！
+Admin_A1_CH3_SCAREPOST_03	Admin_A1/SCAREPOST	小丑	Big scary man? Wears a cape? Jumps out of the shadows and beats up useless thugs?	又高又大，怪吓人的？披着披风？专门从暗处跳出来，痛打没用的混混？
+Admin_A1_CH3_SCAREPOST_04	Admin_A1/SCAREPOST	小丑	Anyone? No? Good!	有人吗？没有？很好！
+Admin_B4_Ch3_J_intro_01	Admin_B4/J_intro	小丑	Oh, there you are!	哦，你来了！
+Admin_B4_Ch3_J_intro_02	Admin_B4/J_intro	小丑	I've been waiting for you, listening to Zsasz make the good Doctor scream while you played around in Scarecrow's world.	我一直在等你，你在稻草人的世界里玩的时候，我就在这儿听萨斯把那位好医生弄得哇哇叫。
+Admin_B4_Ch3_J_intro_03	Admin_B4/J_intro	小丑	How was it this time? Learn anything about yourself? Oh, tell me. Pull up a seat! Talk to me! I'm all ears.	这次怎么样？对自己有什么新认识吗？哦，跟我说说。搬把椅子坐！跟我聊聊！我洗耳恭听。
+Admin_B4_Ch3_J_intro_04	Admin_B4/J_intro	小丑	Actually, that reminds me. I could've sworn I heard Zsasz cutting her ears off. Certainly sounded like it.	对了，这倒提醒了我。我敢发誓，刚才听见萨斯把她的耳朵割下来了。听声音准是那样。
+Admin_B4_Ch3_Zsasz_Intro_01	Admin_B4/Zsasz_Intro	维克多·萨斯	Stay where you are, Batman! Listen to me carefully.	站在那儿别动，蝙蝠侠！仔细听我说。
+Admin_B4_Ch3_Zsasz_Intro_02	Admin_B4/Zsasz_Intro	维克多·萨斯	Come any closer and I'll paint the room crimson with her blood!	再靠近一步，我就用她的血，把这屋子涂成猩红色！
+Admin_B4_Ch3_Zsasz_Intro_04	Admin_B4/Zsasz_Intro	潘妮·杨	Help me! Please, somebody help me!	救救我！求求你们，谁来救救我！
+Admin_B4_Ch3_Zsasz_Joker_Conversation_01	Admin_B4/Zsasz_Joker_Conversation	维克多·萨斯	I know you're still out there! Won't be long and you'll hear her final song!	我知道你还在外面！要不了多久，你就能听见她最后一首歌了！
+Admin_B4_Ch3_Zsasz_Joker_Conversation_02	Admin_B4/Zsasz_Joker_Conversation	小丑	Zsasz...What are you talking about? Just kill her. She's useless to me now.	萨斯……你在说什么呢？杀了她就是了。她对我已经没用了。
+Admin_B4_Ch3_Zsasz_Joker_Conversation_03	Admin_B4/Zsasz_Joker_Conversation	维克多·萨斯	But if I kill her, the Bat will get me!	可我要是杀了她，那只蝙蝠会来抓我！
+Admin_B4_Ch3_Zsasz_Joker_Conversation_04	Admin_B4/Zsasz_Joker_Conversation	小丑	You're not scared of a little bat, are you, Slicey?	你该不会怕一只小蝙蝠吧，小切切？
+Admin_B4_Ch3_Zsasz_Joker_Conversation_05	Admin_B4/Zsasz_Joker_Conversation	维克多·萨斯	Stay back, Batman! I mean it!	退后，蝙蝠侠！我说真的！
+Admin_B4_Ch3_Zsasz_Joker_Conversation_06	Admin_B4/Zsasz_Joker_Conversation	小丑	Yeah, stay back, Batman! You don't want more blood on your hands, do you?	对，退后，蝙蝠侠！你不想手上再沾血吧？
+Admin_B4_Ch3_Zsasz_Joker_Conversation_07	Admin_B4/Zsasz_Joker_Conversation	维克多·萨斯	I can see the veins in her neck throbbing. I can smell her sweat and tears as they run over her flesh!	我看得见她脖子上的血管在跳。我闻得到她的汗，她的眼泪，从她的皮肉上淌下来！
+Admin_B4_Ch3_Zsasz_Joker_Conversation_08	Admin_B4/Zsasz_Joker_Conversation	小丑	That's the spirit! Now stick it to her!	这就对了！好，给她来一刀！
+Admin_B4_Ch3_Zsasz_Joker_Conversation_09	Admin_B4/Zsasz_Joker_Conversation	维克多·萨斯	I... I need to make the kill, I can't... wait.	我……我非杀不可，等……等不及了。
+Admin_B4_Ch3_Zsasz_Joker_Conversation_10	Admin_B4/Zsasz_Joker_Conversation	维克多·萨斯	...She's just begging to be slaughtered...	……她就是在求我宰了她……
+Admin_B4_Ch3_Zsasz_Joker_Conversation_12	Admin_B4/Zsasz_Joker_Conversation	维克多·萨斯	Good night, Ms. Young...	晚安，杨小姐……
+Cutscene/CH3_307/01	过场 307_Harley_kills_Young	潘妮·杨	You monster! You evil, evil, evil monster!	你这怪物！你这恶毒、恶毒、恶毒的怪物！
+Cutscene/CH3_307/02	过场 307_Harley_kills_Young	蝙蝠侠	He's not going anywhere. You can stop now.	他哪儿也去不了了。你可以停手了。
+Cutscene/CH3_307/03	过场 307_Harley_kills_Young	潘妮·杨	Sorry... I'm so sorry!	对不起……我真的很对不起！
+Cutscene/CH3_307/04	过场 307_Harley_kills_Young	蝙蝠侠	I saw Bane.	我看见贝恩了。
+Cutscene/CH3_307/05	过场 307_Harley_kills_Young	潘妮·杨	I know, I... Joker threatened me. I wanted to stop the experiment. I tried to give him his money back.	我知道，我……小丑威胁我。我想停掉实验。我想把钱退还给他。
+Cutscene/CH3_307/06	过场 307_Harley_kills_Young	蝙蝠侠	Joker doesn't take no for an answer!	小丑可听不得一个“不”字！
+Cutscene/CH3_307/07	过场 307_Harley_kills_Young	潘妮·杨	He wants an army. A horrible twisted force to destroy Gotham. But he couldn't do it without the formula. I hid it, but...	他想要一支军队。一支可怕的、扭曲的力量，用来毁掉哥谭。可他没有配方就办不到。我把配方藏起来了，可是……
+Cutscene/CH3_307/08	过场 307_Harley_kills_Young	蝙蝠侠	So now he has Venom, and your formula.	所以，他现在有了毒液，还有你的配方。
+Cutscene/CH3_307/09	过场 307_Harley_kills_Young	潘妮·杨	God. He has gallons of the stuff. There's a lab, hidden in the Gardens. It's locked off, but the security key codes for the entire island are in the Warden's safe!	天哪。那东西他有好几加仑。有一间实验室，藏在植物园里。那儿锁着，可全岛的安全密码都在院长的保险箱里！
+Cutscene/CH3_307/10	过场 307_Harley_kills_Young	蝙蝠侠	What else is Joker planning?	小丑还有什么计划？
+Cutscene/CH3_307/11	过场 307_Harley_kills_Young	潘妮·杨	How should I know? You think anything he says make sense?	我怎么会知道？你觉得他说的话有哪句讲得通？
+Cutscene/CH3_307/12	过场 307_Harley_kills_Young	潘妮·杨	I think he's insane... Oh my God!	我看他是疯了……天哪！
+Cutscene/CH3_307/13	过场 307_Harley_kills_Young	蝙蝠侠	Get out of the way!	快躲开！
+Cutscene/CH3_307/14	过场 307_Harley_kills_Young	哈莉·奎茵	Poor Dr. Young. Still, you know how Mr. J hates a squealer.	可怜的杨医生。不过，你也知道，J先生最讨厌告密的。
+Cutscene/CH3_307/16	过场 307_Harley_kills_Young	哈莉·奎茵	Talkin' about squealers.	说到告密的，叫得还挺响。
+Cutscene/CH3_307/17	过场 307_Harley_kills_Young	昆西·夏普	Somebody help me!	谁来救救我！
+Cutscene/CH3_307/18	过场 307_Harley_kills_Young	哈莉·奎茵	That old loony actually thinks he runs this place! Talk about crazy! Well, Bats, places to go! Get him, boys!	那个老疯子还真以为这地方归他管呢！这才叫疯！好了，蝙蝠仔，我还有事呢！收拾他，弟兄们！
+Cutscene/CH3_307/19	过场 307_Harley_kills_Young	哈莉·奎茵	If he gets up, knock him down, but not too rough. Mr. J needs him at the party.	他要是爬起来，就把他打趴下，不过别下手太重。派对上J先生还用得着他。
+Admin_B4_CH4_BM_O_Catchup_WS_01	Admin_B4/BM_O_Catchup_WS	蝙蝠侠	Oracle! Dr. Young is dead. Have you figured out a way past these security gates? Before she died, she told me there's a production plant hidden somewhere in the Gardens.	神谕！杨医生死了。你有办法绕过这些安保闸门吗？她死前告诉我，植物园里藏着一座工厂。
+Admin_B4_CH4_BM_O_Catchup_WS_02	Admin_B4/BM_O_Catchup_WS	神谕	The WayneTech security protocols seem to be hack-proof. Lucius did a good job. It's a two-part biometric sequence apparently generated by the Warden, using a code sequencer.	韦恩科技的安保协议好像没法破解。卢修斯干得真好。那是一段分成两部分的生物识别序列，好像是院长用密码序列器生成的。
+Admin_B4_CH4_BM_O_Catchup_WS_03	Admin_B4/BM_O_Catchup_WS	蝙蝠侠	And destroyed by Joker in the safe explosion. Harley Quinn has the Warden, and he's the only chance we have to get past these gates.	小丑炸保险箱的时候，把它毁了。院长在哈莉·奎茵手里，我们要过这些闸门，只能靠他了。
+Admin_B4_CH4_BM_O_Catchup_WS_04	Admin_B4/BM_O_Catchup_WS	神谕	OK. Good luck.	好。祝你好运。
+Admin_B1_CH4_Hostage_Conversation_01	Admin_B1/Hostage_Conversation	警卫3	Right. You're back, any luck finding Dr. Young?	哦，你回来了，找到杨医生了吗？
+Admin_B1_CH4_Hostage_Conversation_02	Admin_B1/Hostage_Conversation	蝙蝠侠	I found her, but Harley Quinn got to her first. She's dead.	我找到了她，可是哈莉·奎茵抢先了一步。她死了。
+Admin_B1_CH4_Hostage_Conversation_03	Admin_B1/Hostage_Conversation	护工1	She's dead? Dr. Young? They'll get us next. We won't survive the night!	她死了？杨医生？下一个就是我们。我们活不过今晚了！
+Admin_B1_CH4_Hostage_Conversation_04	Admin_B1/Hostage_Conversation	蝙蝠侠	You should be safe here. I'm going after Quinn. She has the Warden!	你们在这儿应该是安全的。我去追奎茵。院长在她手里！
+Admin_B2_CH4_Cash_Warden_01	Admin_B2/Cash_Warden	亚伦·凯什	Batman, where's Dr. Young?	蝙蝠侠，杨医生呢？
+Admin_B2_CH4_Cash_Warden_02	Admin_B2/Cash_Warden	蝙蝠侠	I'm sorry. Harley Quinn murdered her.	对不起。哈莉·奎茵杀了她。
+Admin_B2_CH4_Cash_Warden_03	Admin_B2/Cash_Warden	亚伦·凯什	She's dead. Oh man, I'm sorry. I should've done something. Why did I let her come over here.	她死了。天哪，真对不起。我当时应该做点什么的。我干吗让她过来。
+Admin_B2_CH4_Cash_Warden_04	Admin_B2/Cash_Warden	蝙蝠侠	Young was working with Joker. She would've got here one way or another. Before she died, she spoke about a lab hidden in the Gardens. Do you know anything about it?	杨医生在跟小丑合作。不管怎么样，她都会想办法来的。她死前提到，植物园里藏着一间实验室。你知道什么吗？
+Admin_B2_CH4_Cash_Warden_05	Admin_B2/Cash_Warden	亚伦·凯什	No, sorry. The Gardens have been locked down for months. Wardens orders.	不知道，抱歉。植物园已经封锁好几个月了。院长的命令。
+Admin_B2_CH4_Cash_Warden_06	Admin_B2/Cash_Warden	蝙蝠侠	I'm going after the Warden, you stay here and look after everyone.	我去找院长，你待在这儿，照顾好大家。
+Admin_B2_CH4_Cash_Warden_07	Admin_B2/Cash_Warden	亚伦·凯什	Will do, Batman.	没问题，蝙蝠侠。
+Admin_A1_CH4_Ambush_radio_01	Admin_A1/Ambush_radio	手下3	Any sign of him yet?	看见他了吗？
+Admin_A1_CH4_Ambush_radio_02	Admin_A1/Ambush_radio	手下2	Geez, what're you doin'? Tryin' to get me beat up?	天哪，你干什么？想害我挨揍啊？
+Admin_A1_CH4_Ambush_radio_03	Admin_A1/Ambush_radio	手下4	Shut up over there.	那边的，闭嘴。
+Admin_A1_CH4_Ambush_radio_04	Admin_A1/Ambush_radio	手下3	We're in the tunnel. Waiting for the Bat. Harley Quinn just went through. Why's she got the old man with her?	我们在隧道里。等那只蝙蝠。哈莉·奎茵刚过去。她干吗带着那个老头？
+Admin_A1_CH4_Ambush_radio_05	Admin_A1/Ambush_radio	手下2	Maybe she likes older guys. Stop yakking. You'll ruin everything.	说不定她喜欢老一点的。别啰唆了。你会把事情全搞砸的。
+Admin_A1_CH4_Ambush_radio_06	Admin_A1/Ambush_radio	手下3	Geez. Calm down!	天哪。冷静点！
+Admin_A1_CH4_Ambush_radio_07	Admin_A1/Ambush_radio	手下4	Tell him to shut it. Now!	叫他闭嘴。马上！
+Admin_A1_CH4_Ambush_radio_08	Admin_A1/Ambush_radio	手下2	You heard that, right?	你听见了吧？
+Admin_A1_CH4_Ambush_radio_09	Admin_A1/Ambush_radio	手下3	Yeah, yeah. You know where to find me. Later.	听见了，听见了。你知道上哪儿找我。回头见。
+Admin_A1_CH4_Ambush_radio_10	Admin_A1/Ambush_radio	手下4	Idiot.	白痴。
+Admin_C1_CH4_HQ_Warden_01	Admin_C1/HQ_Warden	昆西·夏普	Let me go, you crazy bitch.	放开我，你这疯婆子。
+Admin_C1_CH4_HQ_Warden_02	Admin_C1/HQ_Warden	哈莉·奎茵	Ummm! Sharpie used a bad word. Mama spank!	哎哟！老夏普说脏话了。妈妈要打屁股！
+Admin_C1_CH4_HQ_Warden_04	Admin_C1/HQ_Warden	哈莉·奎茵	Hey, Bats, you gonna join the party or what?	嘿，蝙蝠仔，你到底来不来参加派对啊？
+Overworld_A3_CH4_WS_SPOOF3_01	Overworld_A3/WS_SPOOF3	昆西·夏普	As of 10 minutes ago, I have made it illegal to walk on the floor in any part of the asylum. Anyone caught doing so will be... This is stupid... Anyone caught will have their legs removed and perform magic tricks for Emperor Joker. There, I did it, I...	从10分钟前起，我宣布，在疯人院任何地方踩地板，都是违法的。一经发现，将……这太蠢了……一经发现，砍掉双腿，还要给小丑皇帝表演魔术。好了，我念完了，我……
+Overworld_A3_CH4_WS_SPOOF3_02	Overworld_A3/WS_SPOOF3	哈莉·奎茵	You're doing great, Sharpie. Ready for more?	你念得真棒，老夏普。准备好念下一条了吗？
+Overworld_A3_CH4_WS_SPOOF_01	Overworld_A3/WS_SPOOF	昆西·夏普	This is the Warden! Will all remaining Arkham staff please surrender to Joker!	我是院长！请所有剩下的阿卡姆员工，向小丑投降！
+Overworld_A3_CH4_WS_SPOOF_01-2	Overworld_A3/WS_SPOOF	昆西·夏普	This is Warden Sharp! Will all... I'm doing what you want!	我是夏普院长！请所有……我不是照你说的做了吗！
+Overworld_A3_CH4_WS_SPOOF_01-3	Overworld_A3/WS_SPOOF	昆西·夏普	All access to the mainland is... denied. All Arkham staff should sit down and place their hands upon their heads...	所有通往大陆的通道……一律关闭。所有阿卡姆员工，请坐下，双手抱头……
+Overworld_A3_CH4_WS_SPOOF2_01	Overworld_A3/WS_SPOOF2	昆西·夏普	This is the Warden. It is vital that everyone unload their side arms immediately. I recommend unloading them into... I can't read this. Unloading them into your head.	我是院长。请所有人立即清空随身手枪里的子弹，事关重大。建议你们把子弹打进……我念不下去。打进自己的脑袋。
+Overworld_A1_CH4_Thugs_Threaten_Hostage_01	Overworld_A1/Thugs_Threaten_Hostage	手下1	Not so tough when we're not strapped down.	我们没给绑着，你们就神气不起来了吧。
+Overworld_A1_CH4_Thugs_Threaten_Hostage_02	Overworld_A1/Thugs_Threaten_Hostage	手下2	Yeah, wanna check my pulse now, Doc? Not gonna be so easy when I'm not doped up.	就是，现在还想量我的脉搏吗，医生？我没嗑药，可没那么好对付。
+Overworld_A1_CH4_Thugs_Threaten_Hostage_03	Overworld_A1/Thugs_Threaten_Hostage	手下3	You're always doped up!	你什么时候不嗑药了！
+Overworld_A1_CH4_Thugs_Threaten_Hostage_04	Overworld_A1/Thugs_Threaten_Hostage	手下2	Heh, suppose I am. Takes the edge off the day.	嘿，也是。嗑点药，日子好过些。
+Overworld_A1_CH4_Thugs_Threaten_Hostage_05	Overworld_A1/Thugs_Threaten_Hostage	手下1	And makes kicking the hell out of these orderlies more fun.	踢起这些护工来也更带劲。
+Overworld_A1_CH4_Thugs_Threaten_Hostage_06	Overworld_A1/Thugs_Threaten_Hostage	手下4	You hear that? We're gonna kick you some more.	听见没有？我们还要接着踢你。
+Overworld_A1_CH4_Thugs_Threaten_Hostage_07	Overworld_A1/Thugs_Threaten_Hostage	手下3	Don't go passing out on us. We'll only wake you up and do it again.	别昏过去啊。我们只会把你弄醒，再来一遍。
+Overworld_A1_CH4_Hostage_Rescued_01	Overworld_A1/Hostage_Rescued	护工1	Thank you, Batman. The guard wouldn't have lasted much longer.	谢谢你，蝙蝠侠。再晚一会儿，那个警卫就撑不住了。
+Overworld_A1_CH4_Hostage_Rescued_02	Overworld_A1/Hostage_Rescued	蝙蝠侠	Is he OK?	他没事吧？
+Overworld_A1_CH4_Hostage_Rescued_03	Overworld_A1/Hostage_Rescued	护工1	He struck his head when they knocked him to the ground.	他们把他打倒在地的时候，他撞到了头。
+Overworld_A1_CH4_Hostage_Rescued_04	Overworld_A1/Hostage_Rescued	蝙蝠侠	Move him away from here as soon as you can. Take him to the Medical Facility. It's the safest place on the island.	尽快把他从这儿带走。送他去医疗大楼。那是岛上最安全的地方。
+Overworld_A1_CH4_Hostage_Rescued_05	Overworld_A1/Hostage_Rescued	护工1	OK, I'll go with him as soon as he's able to stand.	好，等他能站起来，我就陪他过去。
+Overworld_C3_Ch4_Final_Gate_Locked_01	Overworld_C3/Final_Gate_Locked	手下1	That's the last gate. We locked them all. The Bat's not getting through here.	这是最后一道闸门。我们全锁上了。那只蝙蝠过不来。
+Overworld_C3_Ch4_Final_Gate_Locked_02	Overworld_C3/Final_Gate_Locked	手下2	But if the Joker wanted to slow Batman down, why'd he open up access to this tunnel in the first place?	可是，小丑要是想拖住蝙蝠侠，当初干吗要打开这条隧道？
+Overworld_C3_Ch4_Final_Gate_Locked_03	Overworld_C3/Final_Gate_Locked	手下3	Questioning the boss again? You've done nothing but whine since we got busted out.	又在质疑老大？从我们给救出来到现在，你就没停过抱怨。
+Overworld_C3_Ch4_Final_Gate_Locked_04	Overworld_C3/Final_Gate_Locked	手下4	Yeah, Joker sends his girlfriend down and tells us to guard the tunnel, we guard the tunnel. Joker tells us to kill the Bat, we kill the Bat.	就是，小丑派他女朋友下来，叫我们守隧道，我们就守隧道。小丑叫我们杀那只蝙蝠，我们就杀那只蝙蝠。
+Overworld_C3_Ch4_Final_Gate_Locked_05	Overworld_C3/Final_Gate_Locked	手下1	Joker told me to kill my sister once.	小丑有一次叫我杀了我妹妹。
+Overworld_C3_Ch4_Final_Gate_Locked_06	Overworld_C3/Final_Gate_Locked	手下2	Did ya do it?	你干了吗？
+Overworld_C3_Ch4_Final_Gate_Locked_07	Overworld_C3/Final_Gate_Locked	手下1	Hell yeah. Never liked her anyway.	那当然。反正我一直不喜欢她。
+Overworld_C3_Ch4_Final_Gate_Locked_08	Overworld_C3/Final_Gate_Locked	手下4	You're cold, man. Funny thing. He said the same to me. I told him I ain't even have a sister. He just kept telling me to do it. So I got in my car and ran over the first bitch I saw. Joker seemed happy.	你可真狠，伙计。说来好笑。他跟我也说过一样的话。我告诉他，我根本没有妹妹。他还是一个劲儿叫我去干。我就钻进车里，看见第一个娘们就撞了过去。小丑好像挺高兴。
+Overworld_C3_Ch4_Final_Gate_Locked_09	Overworld_C3/Final_Gate_Locked	手下1	He's a barrel of laughs. Kind of a mystery, y'know? I mean, don't get me wrong, but he acts all... crazy one minute and then the next he's all plans and jobs. Who knows what goes on in that head?	他可真逗。就是有点叫人捉摸不透，你懂吧？我是说，别误会，他一会儿……疯疯癫癫的，一会儿又满嘴计划和活儿。谁知道他脑袋里在想什么？
+Overworld_C3_Ch4_Final_Gate_Locked_10	Overworld_C3/Final_Gate_Locked	手下5	Not our problem. But if he sends Harley back down here, we'll really be in trouble. Anyone got anything to drink?	那不关我们的事。不过，他要是再把哈莉派下来，我们可就真麻烦了。谁有喝的？
+Overworld_C3_Ch4_Final_Gate_Locked_11	Overworld_C3/Final_Gate_Locked	手下3	Nope. Got a handful of meds from a dead nurse back in Medical. Took 'em. Not even a buzz. Where was she taking the Warden anyway?	没有。我从医疗大楼一个死护士身上弄了一把药。全吃了。一点感觉都没有。哈莉到底要把院长带到哪儿去？
+Overworld_C3_Ch4_Final_Gate_Locked_12	Overworld_C3/Final_Gate_Locked	手下1	Would you all just shut the hell up? This is supposed to be an ambush.	你们能不能都闭嘴？这可是埋伏。
+Overworld_C3_Ch4_Final_Gate_Locked_13	Overworld_C3/Final_Gate_Locked	手下5	Yeah, yeah. Just wanted something to take the edge off. Ya know.	知道了，知道了。只是想找点东西放松一下。你懂的。
+Overworld_C3_Ch4_Final_Gate_Locked_14	Overworld_C3/Final_Gate_Locked	手下1	Just keep it down. I don't wanna take any chances.	小声点。我可不想冒险。
+Admin_A1_CH3_TV_Atmos_01	Admin_A1/TV_Atmos	疯人院宣传片	When you or someone you know is seriously distressed, there are few institutions where they can be taken and where you can be reassured that they are safe and undergoing the finest care available.	当您或您认识的人遭受严重的精神困扰时，能够收治他们，并让您确信他们安全无虞、得到最好照料的机构，寥寥无几。
+Admin_A1_CH3_TV_Atmos_02	Admin_A1/TV_Atmos	疯人院宣传片	Welcome to Arkham Asylum. Our staff are here to help you.	欢迎来到阿卡姆疯人院。我们的员工随时为您服务。
+Admin_A1_CH3_TV_Atmos_03	Admin_A1/TV_Atmos	疯人院宣传片	When Amadeus Arkham built this fine institution, few would have believed it could be the premier psychiatric evaluation and rehabilitation center it has become. Everyone knows the stories of the various so-called super criminals who've been treated here, but that is only half the story. Our low security wings offer normal but troubled individuals a safe haven for recovery.	阿玛迪斯·阿卡姆创建这所出色的机构时，很少有人相信，它会成为如今首屈一指的精神评估与康复中心。人人都听说过，各种所谓的超级罪犯曾在这里接受治疗，但那只是故事的一半。我们的低戒备区，为普通的精神困扰者提供了安全的康复港湾。
+Admin_A1_CH3_TV_Atmos_05	Admin_A1/TV_Atmos	疯人院宣传片	An extensive breakdown of our costs and healthcare packages can be found at the front desk or at www.Arkhamcare.com/prices. We accept most major HMOs.	关于费用和医疗套餐的详细说明，请到前台索取，或访问 www.Arkhamcare.com/prices。我们接受大多数主要的医疗保险。
+Admin_A1_CH3_TV_Atmos_06	Admin_A1/TV_Atmos	疯人院宣传片	Our website contains everything you need to know about our facility and how we can help you. Did you know that the children's area on the site can provide you with a detailed but discreet psychiatric profile of your problem offspring?	我们的网站上有您需要的一切信息，包括本院概况，以及我们如何为您提供帮助。您知道吗？网站的儿童专区可以为您提供一份问题子女的精神档案，详细而保密。
+Admin_A1_CH3_TV_Atmos_07	Admin_A1/TV_Atmos	疯人院宣传片	Times have changed at this establishment and through our pioneering techniques we believe that anyone can be cured.	如今，本院已今非昔比，凭借我们开创性的技术，我们相信，任何人都可以治好。
+Admin_A1_CH3_TV_Atmos_08	Admin_A1/TV_Atmos	疯人院宣传片	We represent all medical specialties and offer a wide range of medical, surgical, diagnostic and wellness programs. High quality of care, coupled with Arkham Asylum's convenient location, have ensured we are voted the number one facility in the entire state.	我们涵盖所有医学专科，提供多种内科、外科、诊断和保健服务。优质的护理，加上阿卡姆疯人院便利的位置，让我们当选为全州第一的医疗机构。
+Admin_A1_CH3_TV_Atmos_09	Admin_A1/TV_Atmos	疯人院宣传片	Arkham Asylum is a 500-bed psychiatric hospital, serving the entire Gotham area. We offer internships and in the last 2 years have continuously hired from our city's finest universities. Our intern package ensures you get the best start in your new career. Pick up a leaflet today.	阿卡姆疯人院是一所拥有500张床位的精神病院，服务整个哥谭地区。我们提供实习机会，过去两年里，不断从本市最好的大学招聘人才。我们的实习计划，能让您的新事业有个最好的开端。今天就来领一份宣传单吧。
+Admin_A1_CH3_TV_Atmos_10	Admin_A1/TV_Atmos	疯人院宣传片	Will all patients please remain calm and move slowly to their accommodation.	请所有病人保持镇定，慢慢返回各自的病房。
+Admin_A1_CH3_TV_Atmos_11	Admin_A1/TV_Atmos	疯人院宣传片	Remember, a happy patient is a quiet patient.	请记住，快乐的病人，就是安静的病人。
+Overworld_Ch4_J_signup3_01	Overworld/J_signup3	小丑	Can you hear me, Bats? You getting worried yet?	你听得见吗，蝙蝠仔？你开始担心了没有？
+Overworld_Ch4_J_signup3_01-2	Overworld/J_signup3	小丑	All those monsters marching on Gotham.	那么多怪物，浩浩荡荡开进哥谭。
+Overworld_Ch4_J_signup3_01-3	Overworld/J_signup3	小丑	How many monsters do you think it will take to tear this city down? Bring it to its knees, begging for mercy. 100? 10? 1!	你觉得要多少怪物，才能把这座城市踏平？让它跪在地上求饶？100个？10个？1个！
+Overworld_Ch4_J_signup3_01-4	Overworld/J_signup3	小丑	I'm getting excited just thinking about it, Bats. All that pain and misery. For a second there I wish I still had little old Harley what's-her-name here with me.	光是想想，我就兴奋起来了，蝙蝠仔。那么多痛苦，那么多不幸。有那么一瞬间，我还真希望亲爱的哈莉什么什么的，能在这儿陪着我。
+Overworld_Ch4_J_signup3_01-5	Overworld/J_signup3	小丑	Do you want me to cook up a Titan monster for you, Bats? Everyone needs a pet. Even me. In fact, I need thousands of them.	要不要我给你做一只泰坦怪物，蝙蝠仔？谁都需要一只宠物。我也一样。其实，我需要好几千只。
+Admin_B2_CH3_G3_Chair_All_enemy_01	Admin_B2/G3_Chair_All_enemy	亚伦·凯什	I counted 6 inmates. They have guns.	我数过，有6个囚犯。他们有枪。
+Admin_B2_CH3_G3_Chair_All_enemy_02	Admin_B2/G3_Chair_All_enemy	蝙蝠侠	I know. Stay silent!	我知道。别出声！
+Admin_B2_CH3_G3_Chair_some_enemy_01	Admin_B2/G3_Chair_some_enemy	亚伦·凯什	There were 6 guys. All armed.	刚才有6个人。全都有武器。
+Admin_B2_CH3_G3_Chair_some_enemy_02	Admin_B2/G3_Chair_some_enemy	蝙蝠侠	Not anymore. Stay silent and I'll be back.	现在没有了。别出声，我会回来的。
+Admin_B1_CH3_J_Intro_rushed_01	Admin_B1/J_Intro_rushed	小丑	Reading the last page first? Shame on you! Well, here's the punch line. 2 minutes and the giggle gas goes boom, permanently cheering up those miserable doctors. Tick tock, tick tock.	先看最后一页？真不害臊！好吧，结局告诉你。两分钟以后，笑气轰的一声，那些愁眉苦脸的医生，就永远开心起来了。滴答，滴答。
+Admin_B1_Ch3_Hostage_rescue_short_01	Admin_B1/Hostage_rescue_short	护工1	Thank you, Batman. Are they all gone?	谢谢你，蝙蝠侠。他们都走了吗？
+Admin_B1_Ch3_Hostage_rescue_short_02	Admin_B1/Hostage_rescue_short	蝙蝠侠	Yes, you're safe! What happened?	对，你们安全了！出什么事了？
+Admin_B1_Ch3_Hostage_rescue_short_03	Admin_B1/Hostage_rescue_short	护工1	It... It all happened so fast. Some patients broke in. Began tearing up the place. Like they were looking for something.	一切……一切都太快了。有些病人闯进来。他们把这儿翻得乱七八糟。好像在找什么东西。
+Admin_B1_Ch3_Hostage_rescue_short_04	Admin_B1/Hostage_rescue_short	护工1	Bill here fought back, but there were too many! They took Doctor Young. She rushed in here and they followed!	比尔还手了，可他们人太多了！他们抓走了杨医生。她刚跑进这儿，他们就追来了！
+Admin_B1_Ch3_Hostage_rescue_short_05	Admin_B1/Hostage_rescue_short	警卫3	I'm sorry. When I came to, we were all tied up. Doc Young was gone!	对不起。等我醒过来，我们全给绑住了。杨医生已经不见了！
+Admin_B4_Ch3_Zsasz_Kills_Young_01	Admin_B4/Zsasz_Kills_Young	小丑	Now that was unexpected! Who'd have figured a deranged murderer would kill the poor little doctor?	这可真没想到！谁能料到，一个精神失常的杀人犯，会杀了那个可怜的小医生呢？
+Admin_A1_CH3_HM_Batman_01	Admin_A1/HM_Batman	手下	Batman's here!	蝙蝠侠来了！
+Admin_A1_CH3_HM_Batman_01-2	Admin_A1/HM_Batman	手下	It's Batman!	是蝙蝠侠！
+Admin_A1_CH3_HM_Batman_01-3	Admin_A1/HM_Batman	手下	Get him!	抓住他！
+Admin_A1_CH3_HM_Batman_01-4	Admin_A1/HM_Batman	手下	He's here!	他来了！
+Admin_A1_CH3_HM_Batman2_01	Admin_A1/HM_Batman2	手下	You're going down!	你要完蛋了！
+Admin_A1_CH3_HM_Batman2_01-2	Admin_A1/HM_Batman2	手下	You're mine!	你是我的了！
+Admin_A1_CH3_HM_Batman2_01-3	Admin_A1/HM_Batman2	手下	Time to die, Batman!	受死吧，蝙蝠侠！
+Admin_A1_CH3_HM_Batman2_01-4	Admin_A1/HM_Batman2	手下	Kick his ass!	揍他个屁滚尿流！
+Admin_A1_CH3_Thug_bodies_idle_01	Admin_A1/Thug_bodies_idle	手下	I don't like this!	我不喜欢这样！
+Admin_A1_CH3_Thug_bodies_idle_01-2	Admin_A1/Thug_bodies_idle	手下	So, so what, we just wait here?	那，那怎么办，我们就在这儿等着？
+Admin_A1_CH3_Thug_bodies_idle_01-3	Admin_A1/Thug_bodies_idle	手下	We're staying here, then?	那我们就待在这儿了？
+Admin_A1_CH3_Thug_bodies_idle_02	Admin_A1/Thug_bodies_idle	手下	The boss wants us here, so we stay here.	老大要我们守在这儿，我们就守在这儿。
+Admin_A1_CH3_Thug_bodies_idle_02-2	Admin_A1/Thug_bodies_idle	手下	I don't like it any more than you do.	我也跟你一样不喜欢。
+Admin_A1_CH3_Thug_bodies_idle_02-3	Admin_A1/Thug_bodies_idle	手下	We just stay here and keep a lookout for the Bat, or Zsasz, or whatever else did this.	我们就待在这儿，盯着那只蝙蝠，或者萨斯，管他是什么东西干的。
+Admin_A1_CH3_Thug_Ransack_01	Admin_A1/Thug_Ransack	手下	You found it yet?	你找到没有？
+Admin_A1_CH3_Thug_Ransack_01-2	Admin_A1/Thug_Ransack	手下	This is stupid.	这也太蠢了。
+Admin_A1_CH3_Thug_Ransack_01-3	Admin_A1/Thug_Ransack	手下	It could be anywhere!	哪儿都有可能！
+Admin_A1_CH3_Thug_Ransack_02	Admin_A1/Thug_Ransack	手下	Shut up. Just keep looking!	闭嘴。接着找！
+Admin_A1_CH3_Thug_Ransack_02-2	Admin_A1/Thug_Ransack	手下	It's not here!	不在这儿！
+Admin_A1_CH3_Thug_Ransack_02-3	Admin_A1/Thug_Ransack	手下	Where is it?	在哪儿呢？
+Admin_A1_CH3_Thug_Ransack_03	Admin_A1/Thug_Ransack	手下	We've been looking for ages. It's not here!	我们都找了老半天了。不在这儿！
+Admin_A1_CH3_Thug_Ransack_03-2	Admin_A1/Thug_Ransack	手下	Don't stop. Just find 'em.	别停。把东西找出来。
+Admin_A1_CH3_Thug_Ransack_03-3	Admin_A1/Thug_Ransack	手下	Joker wants it. We find it! No excuses.	小丑要，我们就得找到！别找借口。
+Admin_C8_CH3_Hostage_Batman_01	Admin_C8/Hostage_Batman	警卫	Yeah, hit him!	好，揍他！
+Admin_C8_CH3_Hostage_Batman_01-2	Admin_C8/Hostage_Batman	警卫	Go Batman!	加油，蝙蝠侠！
+Admin_C8_CH3_Hostage_Help_01	Admin_C8/Hostage_Help	警卫	Batman, is the records room safe?	蝙蝠侠，档案室安全吗？
+Admin_C8_CH3_Thug_idle_01	Admin_C8/Thug_idle	手下	Tell me where she is!	告诉我她在哪儿！
+Admin_C8_CH3_Thug_idle_01-2	Admin_C8/Thug_idle	手下	Joker wants Dr. Young. The longer you take telling me where she is, the more I'm gonna hurt you.	小丑要找杨医生。你拖得越久不说，我让你吃的苦头就越多。
+Admin_C8_CH3_Thug_idle_01-3	Admin_C8/Thug_idle	手下	We'll find her. One way or another.	我们会找到她的。不管用什么办法。
+Admin_C8_CH3_Thug_idle_01-4	Admin_C8/Thug_idle	手下	Where is she?	她在哪儿？
+Admin_B2_CH3_Cash_reply_01	Admin_B2/Cash_reply	亚伦·凯什	Just cut me loose. Fight me like a man.	有种就放开我。像个男人一样跟我打。
+Admin_B2_CH3_Cash_reply_01-2	Admin_B2/Cash_reply	亚伦·凯什	Do what you want.	随你们便。
+Admin_B2_CH3_Cash_reply_01-3	Admin_B2/Cash_reply	亚伦·凯什	I'm... not... talking.	我……不会……说的。
+Admin_B2_CH3_Cash_reply_01-4	Admin_B2/Cash_reply	亚伦·凯什	You want me to talk? Make me!	你想让我开口？有本事你来啊！
+Admin_B2_CH3_Cash_shout_01	Admin_B2/Cash_shout	亚伦·凯什	Hey! Batman. Over here!	嘿！蝙蝠侠。在这儿！
+Admin_B2_CH3_Cash_shout_01-2	Admin_B2/Cash_shout	亚伦·凯什	Over here! Get us free.	在这儿！给我们松绑。
+Admin_B2_CH3_Cash_shout_01-3	Admin_B2/Cash_shout	亚伦·凯什	Batman. We're tied up. Need help!	蝙蝠侠。我们被绑住了。帮帮忙！
+Admin_B2_CH3_G3_Idles_chair_01	Admin_B2/G3_Idles_chair	警卫	I should have done something.	我当时应该做点什么的。
+Admin_B2_CH3_G3_Idles_chair_01-2	Admin_B2/G3_Idles_chair	警卫	I should've seen the signs.	我早该看出苗头的。
+Admin_B2_CH3_G3_Idles_chair_01-3	Admin_B2/G3_Idles_chair	警卫	Joker's free. I could have stopped him.	小丑跑出来了。我本来可以拦住他的。
+Admin_B2_CH3_Henchman_threats_01	Admin_B2/Henchman_threats	手下	I can sit here all night and watch you bleed.	我可以在这儿坐一整晚，看着你流血。
+Admin_B2_CH3_Henchman_threats_01-2	Admin_B2/Henchman_threats	手下	Tell us where she went!	告诉我们她去哪儿了！
+Admin_B2_CH3_Henchman_threats_01-3	Admin_B2/Henchman_threats	手下	We can make the pain stop. Let you go.	我们可以让你不疼。放你走。
+Admin_B2_CH3_Henchman_threats_01-4	Admin_B2/Henchman_threats	手下	C'mon. What's she to you, anyway?	说吧。她跟你到底是什么关系？
+Admin_B2_CH3_Henchman_threats_02	Admin_B2/Henchman_threats	手下	Yeah. She's just some dumb bitch who we need to talk to. Nothing else.	就是。她不过是个蠢贱人，我们找她谈谈而已。没别的。
+Admin_B2_CH3_Henchman_threats_02-2	Admin_B2/Henchman_threats	手下	We don't wanna hurt you.	我们不想伤害你。
+Admin_B2_CH3_Henchman_threats_02-3	Admin_B2/Henchman_threats	手下	Why defend her? She wouldn't help you.	干吗护着她？换了她，可不会帮你。
+Admin_B2_CH3_Henchman_threats_02-4	Admin_B2/Henchman_threats	手下	Don't make me hit you again.	别逼我再打你。
+Admin_B2_CH3_MG_C8Hostage_01	Admin_B2/MG_C8Hostage	警卫	Thanks for the help back there.	谢谢你刚才帮忙。
+Admin_B3_CH3_thug_pull_door_loop_01	Admin_B3/thug_pull_door_loop	手下	We're running out of time!	我们快来不及了！
+Admin_B3_CH3_thug_pull_door_loop_01-2	Admin_B3/thug_pull_door_loop	手下	The boss wants results!	老大要的是结果！
+Admin_B3_CH3_thug_pull_door_loop_01-3	Admin_B3/thug_pull_door_loop	手下	We ain't got all night!	我们可没有一整晚！
+Admin_B3_CH3_thug_pull_door_loop_02	Admin_B3/thug_pull_door_loop	手下	Shut it! I'm trying!	闭嘴！我在弄呢！
+Admin_B3_CH3_thug_pull_door_loop_02-2	Admin_B3/thug_pull_door_loop	手下	It won't budge!	一动不动！
+Admin_B3_CH3_thug_pull_door_loop_02-3	Admin_B3/thug_pull_door_loop	手下	You wanna try? It's not moving!	要不你来试试？纹丝不动！
+Admin_B3_CH3_thug_pull_door_loop_03	Admin_B3/thug_pull_door_loop	手下	Just do it!	快点弄！
+Admin_B3_CH3_thug_pull_door_loop_03-2	Admin_B3/thug_pull_door_loop	手下	Don't have to explain it to me!	用不着跟我解释！
+Admin_B3_CH3_thug_pull_door_loop_03-3	Admin_B3/thug_pull_door_loop	手下	How 'bout I just get Joker on the cell? You can give him your excuses!	要不我直接给小丑打个电话？你自己去跟他找借口！
+Admin_B1_CH3_Batman_Vent_01	Admin_B1/Batman_Vent	小丑	You guys are a disgrace. You let him get away! What kind of henchmen are you anyway?	你们真丢人。居然让他跑了！你们这算什么手下？
+Admin_B1_CH3_Batman_Vent_02	Admin_B1/Batman_Vent	小丑	Just get out of my sight. Run. Hide. Whatever. I'll deal with you later!	别让我再看见你们。跑也好，躲也好，随你们便。回头再跟你们算账！
+Admin_B1_CH3_Timer_Count_01	Admin_B1/Timer_Count	小丑	10...	10……
+Admin_B1_CH3_Timer_Count_02	Admin_B1/Timer_Count	小丑	9...	9……
+Admin_B1_CH3_Timer_Count_03	Admin_B1/Timer_Count	小丑	8...	8……
+Admin_B1_CH3_Timer_Count_04	Admin_B1/Timer_Count	小丑	7...	7……
+Admin_B1_CH3_Timer_Count_05	Admin_B1/Timer_Count	小丑	6...	6……
+Admin_B1_CH3_Timer_Count_06	Admin_B1/Timer_Count	小丑	5...	5……
+Admin_B1_CH3_Timer_Count_07	Admin_B1/Timer_Count	小丑	4...	4……
+Admin_B1_CH3_Timer_Count_08	Admin_B1/Timer_Count	小丑	3...	3……
+Admin_B1_CH3_Timer_Count_09	Admin_B1/Timer_Count	小丑	2...	2……
+Admin_B1_CH3_Timer_Count_10	Admin_B1/Timer_Count	小丑	1...	1……
+Admin_B1_CH3_Count_Comments_02	Admin_B1/Count_Comments	小丑	One minute thirty to go. Gotta say I'm getting bored already! Maybe I should just press the button and... Only joking!	还有一分三十秒。不得不说，我已经有点无聊了！要不我干脆按下按钮……开玩笑的！
+Admin_B1_CH3_Count_Comments_03	Admin_B1/Count_Comments	小丑	Remember the hostages? They're entering their final 60 seconds of remembering to breathe. Tick tock, tick tock.	还记得那些人质吗？再过60秒，他们就要忘记怎么呼吸了。滴答，滴答。
+Admin_B1_CH3_Count_Comments_04	Admin_B1/Count_Comments	小丑	Just 30 seconds left. I hope all that running about hasn't ruined that exquisite costume of yours.	只剩30秒了。但愿这么跑来跑去，没弄坏你那身精美的戏服。
+Admin_B1_CH3_Hostage_Reminder_01	Admin_B1/Hostage_Reminder	人质	Batman! Get us out of here!	蝙蝠侠！救我们出去！
+Admin_B1_CH3_Hostage_Reminder_01-2	Admin_B1/Hostage_Reminder	人质	Help us!	救救我们！
+Admin_B1_CH3_Hostage_Reminder_01-3	Admin_B1/Hostage_Reminder	人质	Batman! We're tied up, we can't get out!	蝙蝠侠！我们给绑住了，出不去！
+Admin_C4_Ch3_tazer_01	Admin_C4/tazer	手下	You try and get past me, Bats, and I will fry you!	你敢从我这儿过去，蝙蝠仔，我就把你电焦！
+Admin_B1_CH4_Post_Hostage_Conversation_02	Admin_B1/Post_Hostage_Conversation	人质	God. I can't believe Dr. Young is dead too.	天哪。我真不敢相信，杨医生也死了。
+Admin_B2_CH4_Cash_ManUp_01	Admin_B2/Cash_ManUp	亚伦·凯什	Zach, there was nothing you could do.	扎克，你当时什么也做不了。
+Admin_B2_CH4_Cash_ManUp_01-2	Admin_B2/Cash_ManUp	亚伦·凯什	C'mon. We'll get through this.	好了。我们会挺过去的。
+Admin_B2_CH4_Cash_ManUp_01-3	Admin_B2/Cash_ManUp	亚伦·凯什	It's going to be fine. Batman will do his thing. Joker will be stopped.	会没事的。蝙蝠侠自有办法。小丑会被拦住的。
+Admin_B2_CH4_Cash_NoAnswer_01	Admin_B2/Cash_NoAnswer	亚伦·凯什	The comms are screwed, I can't reach anyone.	通讯全完了，我谁也联系不上。
+Admin_B2_CH4_Cash_NoAnswer_01-2	Admin_B2/Cash_NoAnswer	亚伦·凯什	I can't get anyone, I'll keep trying.	联系不上任何人，我再试试。
+Overworld_A1_CH4_Hostage_Rescued_Post_01	Overworld_A1/Hostage_Rescued_Post	护工1	It doesn't look serious. He should wake up any time now.	看着不严重。他应该随时会醒。
+Overworld_A1_CH4_Hostage_Rescued_Post_01-2	Overworld_A1/Hostage_Rescued_Post	护工1	I managed to avoid getting hurt too bad. I didn't fight back, unlike Nate here.	我还算走运，没受什么重伤。我没还手，不像内特。
+Admin_A1_CH3_BM_Bell_01	Admin_A1/BM_Bell	蝙蝠侠	Zsasz has Dr. Young trapped in the Warden's office. I've got to get out of here.	萨斯把杨医生困在院长办公室里。我得离开这儿。
+Admin_A1_CH3_BM_Bell_02	Admin_A1/BM_Bell	蝙蝠侠	It's locked. I need to find another way down.	锁住了。我得另找一条路下去。
+Admin_C1_CH3_BM_Note_01	Admin_C1/BM_Note	蝙蝠侠	I need to find those notes before Joker does.	我得赶在小丑前头找到那些笔记。
+Admin_B2_CH3_BM_Cash_01	Admin_B2/BM_Cash	蝙蝠侠	Cash needs my help. I can't leave him to die!	凯什需要我去救。我不能丢下他等死！
+Admin_B2_CH3_BM_Cash_01-2	Admin_B2/BM_Cash	蝙蝠侠	They'll kill Cash if I leave.	我要是走了，他们会杀了凯什。
+Admin_B2_CH3_BM_Cash_01-3	Admin_B2/BM_Cash	蝙蝠侠	Those guards are in danger! I can't leave them here.	那些警卫有危险！我不能把他们丢在这儿。
+Admin_B2_CH3_BM_Exit_01	Admin_B2/BM_Exit	蝙蝠侠	I need to save the hostages!	我得去救人质！
+Admin_B1_CH3_BATMAN_examines_glass_01	Admin_B1/BATMAN_examines_glass	蝙蝠侠	This floor isn't as old as it looks. Reinforced glass with steel supports. The colors are just printed on. The Gel won't break it!	这地板没有看上去那么旧。是钢架支撑的强化玻璃。颜色只是印上去的。凝胶炸不开它！
+Admin_B1_CH3_BM_Exit_01	Admin_B1/BM_Exit	蝙蝠侠	I've got to save the hostages!	我得去救人质！
+Admin_B1_CH3_BM_Exit_01-2	Admin_B1/BM_Exit	蝙蝠侠	The hostages need my help!	人质需要我去救！
+Admin_B4_Ch4_Cant_Leave_01	Admin_B4/Cant_Leave	蝙蝠侠	I can't leave without finding a trail to lead me to the Warden.	我还不能走，得先找到能追踪院长的踪迹。
+Admin_B2_CH4_BM_Prompt_01	Admin_B2/BM_Prompt	蝙蝠侠	I should follow the Warden's blood trail, I need those security codes.	我该跟着院长的血迹走，我需要那些安全密码。
+Overworld_A1_CH4_Batman_Leaves_Hostage_01	Overworld_A1/Batman_Leaves_Hostage	蝙蝠侠	I can't leave the hostages!	我不能丢下人质！
+Overworld_A1_CH4_Batman_Leaves_Hostage_01-2	Overworld_A1/Batman_Leaves_Hostage	蝙蝠侠	They'll die if I don't take out Joker's thugs.	我要是不放倒小丑的混混，他们就会死。

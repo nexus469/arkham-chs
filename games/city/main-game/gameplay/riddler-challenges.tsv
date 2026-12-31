@@ -1,0 +1,300 @@
+id	scene	speaker	en	zh
+GFxUI/Breakables/Balloon12	GFxUI/Breakables		Destroyed 12 Joker Balloons	已摧毁12个小丑气球
+GFxUI/Breakables/Balloon3	GFxUI/Breakables		Destroyed 3 Joker Balloons	已摧毁3个小丑气球
+GFxUI/Breakables/Balloon6	GFxUI/Breakables		Destroyed 6 Joker Balloons	已摧毁6个小丑气球
+GFxUI/Breakables/Balloon9	GFxUI/Breakables		Destroyed 9 Joker Balloons	已摧毁9个小丑气球
+GFxUI/Breakables/Camera12	GFxUI/Breakables		Destroyed 12 TYGER Security Cameras	已摧毁12个TYGER安保摄像头
+GFxUI/Breakables/Camera3	GFxUI/Breakables		Destroyed 3 TYGER Security Cameras	已摧毁3个TYGER安保摄像头
+GFxUI/Breakables/Camera6	GFxUI/Breakables		Destroyed 6 TYGER Security Cameras	已摧毁6个TYGER安保摄像头
+GFxUI/Breakables/Camera9	GFxUI/Breakables		Destroyed 9 TYGER Security Cameras	已摧毁9个TYGER安保摄像头
+GFxUI/Breakables/Complete	GFxUI/Breakables		RIDDLER CHALLENGE COMPLETE	谜语人挑战完成
+GFxUI/Breakables/Head12	GFxUI/Breakables		Destroyed 12 Harley Heads	已摧毁12个哈莉假人头
+GFxUI/Breakables/Head3	GFxUI/Breakables		Destroyed 3 Harley Heads	已摧毁3个哈莉假人头
+GFxUI/Breakables/Head6	GFxUI/Breakables		Destroyed 6 Harley Heads	已摧毁6个哈莉假人头
+GFxUI/Breakables/Head9	GFxUI/Breakables		Destroyed 9 Harley Heads	已摧毁9个哈莉假人头
+GFxUI/Breakables/Penguin12	GFxUI/Breakables		Destroyed 12 Penguins	已摧毁12个企鹅玩偶
+GFxUI/Breakables/Penguin3	GFxUI/Breakables		Destroyed 3 Penguins	已摧毁3个企鹅玩偶
+GFxUI/Breakables/Penguin6	GFxUI/Breakables		Destroyed 6 Penguins	已摧毁6个企鹅玩偶
+GFxUI/Breakables/Penguin9	GFxUI/Breakables		Destroyed 9 Penguins	已摧毁9个企鹅玩偶
+GFxUI/Breakables/Teeth12	GFxUI/Breakables		Destroyed 12 Joker Teeth	已摧毁12个小丑假牙
+GFxUI/Breakables/Teeth3	GFxUI/Breakables		Destroyed 3 Joker Teeth	已摧毁3个小丑假牙
+GFxUI/Breakables/Teeth6	GFxUI/Breakables		Destroyed 6 Joker Teeth	已摧毁6个小丑假牙
+GFxUI/Breakables/Teeth9	GFxUI/Breakables		Destroyed 9 Joker Teeth	已摧毁9个小丑假牙
+GFxUI/Breakables/Under12	GFxUI/Breakables		Destroyed 12 Demon Seals	已摧毁12个恶魔印记
+GFxUI/Breakables/Under3	GFxUI/Breakables		Destroyed 3 Demon Seals	已摧毁3个恶魔印记
+GFxUI/Breakables/Under6	GFxUI/Breakables		Destroyed 6 Demon Seals	已摧毁6个恶魔印记
+GFxUI/Breakables/Under9	GFxUI/Breakables		Destroyed 9 Demon Seals	已摧毁9个恶魔印记
+GFxUI/Enygma/AnswerRiddle	GFxUI/Enygma		Answer Riddle	解答谜语
+GFxUI/Enygma/Cooldown	GFxUI/Enygma		COOLDOWN:	冷却：
+GFxUI/Enygma/CooldownDetails	GFxUI/Enygma		The cooldown period has ended. You can have another go.	冷却结束。你可以再试一次。
+GFxUI/Enygma/CooldownTitle	GFxUI/Enygma		Enigma Device	谜语机
+GFxUI/Enygma/CurrentRiddle	GFxUI/Enygma		RIDDLE ME THIS:	猜个谜吧：
+GFxUI/Enygma/R1_01L	GFxUI/Enygma		FUNC	功
+GFxUI/Enygma/R1_01R	GFxUI/Enygma		URITY	安
+GFxUI/Enygma/R1_03L	GFxUI/Enygma		SEC	秘
+GFxUI/Enygma/R1_03R	GFxUI/Enygma		TION	能
+GFxUI/Enygma/R1_05L	GFxUI/Enygma		INSEC	不
+GFxUI/Enygma/R1_05R	GFxUI/Enygma		RET	密
+GFxUI/Enygma/R1_ANSWER	GFxUI/Enygma		SECRET	秘密
+GFxUI/Enygma/R1_QUESTION	GFxUI/Enygma		If you know me, you'll want to share me but if you share me, I'll be gone. What am I?	你知道了我，就会想把我分享出去，可你一分享，我就不在了。我是什么？
+GFxUI/Enygma/R2_01L	GFxUI/Enygma		ANGRI	愤
+GFxUI/Enygma/R2_01R	GFxUI/Enygma		MOON	月
+GFxUI/Enygma/R2_02L	GFxUI/Enygma		B	白
+GFxUI/Enygma/R2_03R	GFxUI/Enygma		NESS	暗
+GFxUI/Enygma/R2_04L	GFxUI/Enygma		RING	戒
+GFxUI/Enygma/R2_05L	GFxUI/Enygma		DARK	黑
+GFxUI/Enygma/R2_05R	GFxUI/Enygma		ROOM	室
+GFxUI/Enygma/R2_ANSWER	GFxUI/Enygma		DARKNESS	黑暗
+GFxUI/Enygma/R2_QUESTION	GFxUI/Enygma		The more there is, the less you see. What could I be?	我越多，你能看见的就越少。我会是什么呢？
+GFxUI/Enygma/R3_01L	GFxUI/Enygma		BRA	冰
+GFxUI/Enygma/R3_01R	GFxUI/Enygma		NY	币
+GFxUI/Enygma/R3_02L	GFxUI/Enygma		BROO	胸
+GFxUI/Enygma/R3_02R	GFxUI/Enygma		TAGRAM	块
+GFxUI/Enygma/R3_04L	GFxUI/Enygma		PEN	硬
+GFxUI/Enygma/R3_04R	GFxUI/Enygma		DING	壳
+GFxUI/Enygma/R3_05L	GFxUI/Enygma		S	盐
+GFxUI/Enygma/R3_05R	GFxUI/Enygma		ALTY	度
+GFxUI/Enygma/R3_ANSWER	GFxUI/Enygma		PENNY	硬币
+GFxUI/Enygma/R3_QUESTION	GFxUI/Enygma		I have a head, a tail, but never any legs. Do you know what I am?	我有正面，也有反面，却从来没有脚。你知道我是什么吗？
+GFxUI/Enygma/R4_01L	GFxUI/Enygma		AVOID	躲
+GFxUI/Enygma/R4_01R	GFxUI/Enygma		TTER	碎
+GFxUI/Enygma/R4_02L	GFxUI/Enygma		SHA	影
+GFxUI/Enygma/R4_02R	GFxUI/Enygma		ING	开
+GFxUI/Enygma/R4_03L	GFxUI/Enygma		BRO	打
+GFxUI/Enygma/R4_03R	GFxUI/Enygma		STU	布
+GFxUI/Enygma/R4_04L	GFxUI/Enygma		UNCO	揭
+GFxUI/Enygma/R4_04R	GFxUI/Enygma		DOW	子
+GFxUI/Enygma/R4_05R	GFxUI/Enygma		VER	像
+GFxUI/Enygma/R4_06R	GFxUI/Enygma		KEN	响
+GFxUI/Enygma/R4_ANSWER	GFxUI/Enygma		SHADOW	影子
+GFxUI/Enygma/R4_QUESTION	GFxUI/Enygma		I'll be right under your feet, in the midday sun; you cannot lose me, no matter how you run. What am I?	正午的太阳下，我就在你脚底；不管你怎么跑，都甩不掉我。我是什么？
+GFxUI/Enygma/R5_01L	GFxUI/Enygma		SLO	懒
+GFxUI/Enygma/R5_01R	GFxUI/Enygma		TH	惰
+GFxUI/Enygma/R5_02L	GFxUI/Enygma		OR	神
+GFxUI/Enygma/R5_02R	GFxUI/Enygma		ACLE	谕
+GFxUI/Enygma/R5_03L	GFxUI/Enygma		MIR	镜
+GFxUI/Enygma/R5_03R	GFxUI/Enygma		ROR	子
+GFxUI/Enygma/R5_04L	GFxUI/Enygma		BAND	绷
+GFxUI/Enygma/R5_04R	GFxUI/Enygma		AGE	带
+GFxUI/Enygma/R5_05L	GFxUI/Enygma		BAN	毒
+GFxUI/Enygma/R5_05R	GFxUI/Enygma		E	药
+GFxUI/Enygma/R5_06L	GFxUI/Enygma		ZOP	啪
+GFxUI/Enygma/R5_06R	GFxUI/Enygma		POZ	砰
+GFxUI/Enygma/R5_ANSWER	GFxUI/Enygma		MIRROR	镜子
+GFxUI/Enygma/R5_QUESTION	GFxUI/Enygma		Hit me hard and I will crack but you'll never stop me from staring back. What am I?	你用力打我，我就会裂开，可我永远会盯着你看。我是什么？
+GFxUI/Enygma/Riddle1	GFxUI/Enygma		If you know me, you'll want to share me but if you share me, I'll be gone. What am I?	你知道了我，就会想把我分享出去，可你一分享，我就不在了。我是什么？
+GFxUI/Enygma/Riddle2	GFxUI/Enygma		The more there is, the less you see. What could I be?	我越多，你能看见的就越少。我会是什么呢？
+GFxUI/Enygma/Riddle3	GFxUI/Enygma		I have a head, a tail, but never any legs. Do you know what I am?	我有正面，也有反面，却从来没有脚。你知道我是什么吗？
+GFxUI/Enygma/Riddle4	GFxUI/Enygma		I'll be right under your feet, in the midday sun; you cannot lose me, no matter how you run. What am I?	正午的太阳下，我就在你脚底；不管你怎么跑，都甩不掉我。我是什么？
+GFxUI/Enygma/Riddle5	GFxUI/Enygma		Hit me hard and I will crack but you'll never stop me from staring back. What am I?	你用力打我，我就会裂开，可我永远会盯着你看。我是什么？
+GFxUI/Enygma/RotateLeft	GFxUI/Enygma		Rotate left wheel	转动左轮
+GFxUI/Enygma/RotateRight	GFxUI/Enygma		Rotate right wheel	转动右轮
+GFxUI/Enygma/SelectSolution	GFxUI/Enygma		SELECT SOLUTION:	选择答案：
+GFxUI/Enygma/Solved	GFxUI/Enygma		SOLVED	已解开
+GFxUI/Riddler/BatChal_01	GFxUI/Riddler		Glide continuously for over 150 meters (without using the Grapnel Boost upgrade)	连续滑翔超过150米（不使用抓钩加速升级）
+GFxUI/Riddler/BatChal_02	GFxUI/Riddler		Glide continuously for 250 meters (Grapnel Boost upgrade permitted)	连续滑翔250米（可使用抓钩加速升级）
+GFxUI/Riddler/BatChal_03	GFxUI/Riddler		Perform a vertical dive for over 50 meters	垂直俯冲超过50米
+GFxUI/Riddler/BatChal_04	GFxUI/Riddler		Perform five consecutive line launches without touching the ground	连续五次使用绳索发射器，中途不落地
+GFxUI/Riddler/BatChal_05	GFxUI/Riddler		Glide for 30 meters while maintaining a height of less than 5 meters above the water	滑翔30米，且始终离水面不到5米
+GFxUI/Riddler/BatChal_06	GFxUI/Riddler		Achieve a x20 combat combo	战斗中达成20连击
+GFxUI/Riddler/BatChal_07	GFxUI/Riddler		Use 3 Quickfire gadgets in one combat encounter	在一场战斗中使用3种速射装备
+GFxUI/Riddler/BatChal_08	GFxUI/Riddler		Achieve a x5 variation bonus in one combat encounter	在一场战斗中获得5倍多样性奖励
+GFxUI/Riddler/BatChal_09	GFxUI/Riddler		Aerial Attack off a stunned enemy into another (3 required)	从被击晕的敌人身上跃起，用空中攻击打中另一名敌人（需3次）
+GFxUI/Riddler/BatChal_10	GFxUI/Riddler		Use the Slide to trip an enemy (3 required)	用滑铲绊倒敌人（需3次）
+GFxUI/Riddler/BatChal_11	GFxUI/Riddler		Perform a Beat Down to finish an enemy (5 required)	用猛击终结敌人（需5次）
+GFxUI/Riddler/BatChal_12	GFxUI/Riddler		Counter an enemy projectile (3 required)	反击敌人的投射物（需3次）
+GFxUI/Riddler/BatChal_13	GFxUI/Riddler		Hit an explosive object with a Batarang before it is thrown	在敌人扔出爆炸物之前，用蝙蝠镖击中它
+GFxUI/Riddler/BatChal_14	GFxUI/Riddler		Take out 2 enemies at once with the Glide Boost Attack	用滑翔加速攻击同时解决2名敌人
+GFxUI/Riddler/BatChal_15	GFxUI/Riddler		Use a Combo Batarang in combat (10 required)	在战斗中使用连击蝙蝠镖（需10次）
+GFxUI/Riddler/BatChal_16	GFxUI/Riddler		Perform a Batclaw Slam (5 required)	施展蝙蝠爪重摔（需5次）
+GFxUI/Riddler/BatChal_17	GFxUI/Riddler		Use the Quickfire Remote Electrical Charge during a combo (5 required)	在连击中使用速射遥控电荷枪（需5次）
+GFxUI/Riddler/BatChal_18	GFxUI/Riddler		Use the Quickfire Explosive Gel during a combo (5 required)	在连击中使用速射爆炸凝胶（需5次）
+GFxUI/Riddler/BatChal_19	GFxUI/Riddler		Use the Quickfire Freeze Blast during a combo (5 required)	在连击中使用速射冰冻弹（需5次）
+GFxUI/Riddler/BatChal_20	GFxUI/Riddler		Use the Smoke Pellet to disorientate enemies into attacking each other	用烟雾弹迷惑敌人，让他们自相攻击
+GFxUI/Riddler/BatChal_21	GFxUI/Riddler		Finish a fight with a Combo Batarang (3 required)	用连击蝙蝠镖结束战斗（需3次）
+GFxUI/Riddler/BatChal_22	GFxUI/Riddler		Use the Remote Electrical Charge to get an armed enemy to fire his weapon and surprise at least one other nearby enemy	用遥控电荷枪让持枪敌人开火，吓到附近至少一名其他敌人
+GFxUI/Riddler/BatChal_23	GFxUI/Riddler		Use the Remote Electrical Charge to force an enemy to hit another enemy (3 required)	用遥控电荷枪迫使一名敌人击中另一名敌人（需3次）
+GFxUI/Riddler/BatChal_24	GFxUI/Riddler		Use the Remote Electrical Charge to blast one armored thug into any other thug	用遥控电荷枪把一名有护甲的混混轰到其他混混身上
+GFxUI/Riddler/BatChal_25	GFxUI/Riddler		Use the Freeze Cluster Grenade to immobilize three or more henchmen at one time (upgrade required).	用冰冻集束弹同时定住三名以上手下（需升级）。
+GFxUI/Riddler/BatChal_26	GFxUI/Riddler		Use the Freeze Blast to freeze an armed enemy before taking him out	先用冰冻弹冻住持枪敌人，再解决他
+GFxUI/Riddler/BatChal_27	GFxUI/Riddler		Use the Freeze Blast to freeze an enemy then a Batarang to knock them down	先用冰冻弹冻住敌人，再用蝙蝠镖将其打倒
+GFxUI/Riddler/BatChal_28	GFxUI/Riddler		Use the Smoke Pellet to disorientate an armed enemy and follow up with a Takedown	用烟雾弹迷惑持枪敌人，随后将其击倒
+GFxUI/Riddler/BatChal_29	GFxUI/Riddler		Disarm an enemy using the Batclaw Disarm (3 required)	用蝙蝠爪缴械夺走敌人的武器（需3次）
+GFxUI/Riddler/BatChal_30	GFxUI/Riddler		Use the Disruptor to jam the gun of an armed enemy and then get him to try and fire	用干扰器让持枪敌人的枪失灵，再引他开枪
+GFxUI/Riddler/BatChal_31	GFxUI/Riddler		Use the Remote Electrical Charge to temporarily disable a backpack Jammer device	用遥控电荷枪使干扰背包暂时失效
+GFxUI/Riddler/BatChal_32	GFxUI/Riddler		Perform a Grapnel Boost Takedown	施展一次抓钩加速击倒
+GFxUI/Riddler/BatChal_33	GFxUI/Riddler		Use the Reverse Batarang to knock down an enemy	用回旋蝙蝠镖打倒一名敌人
+GFxUI/Riddler/BatChal_34	GFxUI/Riddler		Take down an enemy using the Sonic Shock Batarang	用音波电击蝙蝠镖击倒一名敌人
+GFxUI/Riddler/BatChal_35	GFxUI/Riddler		Kick an enemy while riding on the Line Launcher (3 required)	乘绳索发射器滑行时踢中敌人（需3次）
+GFxUI/Riddler/BatChal_36	GFxUI/Riddler		While riding on the Line Launcher towards an unaware enemy, use the Takedown attack to drop down and knock them out	乘绳索发射器滑向未察觉的敌人时，使用击倒攻击，落下将其击昏
+GFxUI/Riddler/BatChal_37	GFxUI/Riddler		Perform an Inverted Takedown from a Vantage Point	从制高点施展一次倒挂击倒
+GFxUI/Riddler/BatChal_38	GFxUI/Riddler		Perform a Knockout Smash (5 required)	施展重拳击昏（需5次）
+GFxUI/Riddler/BatChal_39	GFxUI/Riddler		Catch a Remote Batarang	接住一枚遥控蝙蝠镖
+GFxUI/Riddler/BatChal_40	GFxUI/Riddler		Fly a fully boosted Remote Batarang into a thug and send him flying through the air	用全力加速的遥控蝙蝠镖撞击混混，把他撞飞
+GFxUI/Riddler/BatChal_41	GFxUI/Riddler		Use Caltrops to stun an enemy (3 required)	用地刺击晕敌人（需3次）
+GFxUI/Riddler/BatChal_42	GFxUI/Riddler		Perform a Special Combo Whiplash and Special Combo Whip Trip in one combo flow	在一次连击中施展特殊技鞭笞和特殊技长鞭绊倒
+GFxUI/Riddler/BatChal_43	GFxUI/Riddler		Complete one Claw Climb using at least 8 separate leaps without missing the timing for a single jump	完成一次利爪攀爬，至少跳跃8次，且每次都踩准时机
+GFxUI/Riddler/BatChal_44	GFxUI/Riddler		Perform a Pounce attack (3 Required)	施展猛扑攻击（需3次）
+GFxUI/Riddler/BatChal_45	GFxUI/Riddler		Use the Quickfire Whip attack during combat (3 required)	在战斗中使用速射长鞭攻击（需3次）
+GFxUI/Riddler/BatChal_BestCombo	GFxUI/Riddler		Best:	最佳：
+GFxUI/Riddler/BatChal_BestDistance	GFxUI/Riddler		Best Distance:	最远距离：
+GFxUI/Riddler/BatChal_Current	GFxUI/Riddler		Progress:	进度：
+GFxUI/Riddler/CWPickupFound	GFxUI/Riddler		Riddler trophy found	已找到谜语人奖杯
+GFxUI/Riddler/CameraHubHacked	GFxUI/Riddler		TYGER CAMERA NETWORK HACKED	已入侵TYGER监控网络
+GFxUI/Riddler/CameraHubHacked2	GFxUI/Riddler		Security camera locations in this sector added to map	本区域的安保摄像头位置已添加到地图
+GFxUI/Riddler/CatwomanRequiredForChallenge	GFxUI/Riddler		Playable Catwoman must be installed to complete this challenge.	必须安装可操控猫女的内容，才能完成此挑战。
+GFxUI/Riddler/CatwomanRequiredForTrophy	GFxUI/Riddler		Playable Catwoman must be installed to collect this item.	必须安装可操控猫女的内容，才能收集此物品。
+GFxUI/Riddler/ChallengeSolved	GFxUI/Riddler		RIDDLER CHALLENGE COMPLETE	谜语人挑战完成
+GFxUI/Riddler/ConceptArtUnlocked	GFxUI/Riddler		NEW CONCEPT ART UNLOCKED	已解锁新的概念图
+GFxUI/Riddler/ConceptArtUnlocked1	GFxUI/Riddler		Concept Art can be viewed from the front end main menu.	概念图可在主菜单中查看。
+GFxUI/Riddler/EnvAnalysis	GFxUI/Riddler		ENVIRONMENT ANALYSIS	环境分析
+GFxUI/Riddler/EnvNothing	GFxUI/Riddler		No Subject Detected	未检测到目标
+GFxUI/Riddler/EnvObscured	GFxUI/Riddler		Subject Obscured	目标被遮挡
+GFxUI/Riddler/EnvOutOfView	GFxUI/Riddler		Subject Out Of View	目标不在画面内
+GFxUI/Riddler/EnvTooSmall	GFxUI/Riddler		Subject Too Small	目标太小
+GFxUI/Riddler/Found	GFxUI/Riddler		FOUND	已找到
+GFxUI/Riddler/InterrogationDone	GFxUI/Riddler		INFORMANT INTERROGATED	已审问线人
+GFxUI/Riddler/InterrogationDone2	GFxUI/Riddler		Riddler secrets added to map	谜语人的秘密已添加到地图
+GFxUI/Riddler/InterrogationDoneNumberLeft	GFxUI/Riddler		%d Interrogation subjects left	还剩%d名审问对象
+GFxUI/Riddler/JokerTeethDestroyed10	GFxUI/Riddler		Destroyed 10 Joker Teeth	已摧毁10个小丑假牙
+GFxUI/Riddler/JokerTeethDestroyed20	GFxUI/Riddler		Destroyed 20 Joker Teeth	已摧毁20个小丑假牙
+GFxUI/Riddler/JokerTeethDestroyed5	GFxUI/Riddler		Destroyed 5 Joker Teeth	已摧毁5个小丑假牙
+GFxUI/Riddler/KeyIcon	GFxUI/Riddler		Unlocks a reward	解锁一项奖励
+GFxUI/Riddler/Listen	GFxUI/Riddler		Listen to tape now	立即播放录音带
+GFxUI/Riddler/LocalTotal	GFxUI/Riddler		Local Total	本地合计
+GFxUI/Riddler/Location	GFxUI/Riddler		Location	位置
+GFxUI/Riddler/MapFound	GFxUI/Riddler		Riddler Map Found	已找到谜语人地图
+GFxUI/Riddler/MapFound2	GFxUI/Riddler		Secrets Revealed On Map	秘密已显示在地图上
+GFxUI/Riddler/NoRiddlesYet	GFxUI/Riddler		Patience Batman! My riddles will be revealed to you when I decide you are ready for them...	耐心点，蝙蝠侠！等我认为你准备好了，自然会把谜语告诉你……
+GFxUI/Riddler/PickupFound	GFxUI/Riddler		Riddler trophy found	已找到谜语人奖杯
+GFxUI/Riddler/ProjectAlign	GFxUI/Riddler		Solution not aligned	答案未对准
+GFxUI/Riddler/ProjectPartial	GFxUI/Riddler		Solution partially detected	检测到部分答案
+GFxUI/Riddler/RequirementsNotMet	GFxUI/Riddler		You do not have the required gadget / upgrade to complete this challenge	你没有完成此挑战所需的装备/升级
+GFxUI/Riddler/RiddleReSolved	GFxUI/Riddler		RIDDLE ALREADY SOLVED	谜语已解开过
+GFxUI/Riddler/RiddleSolved	GFxUI/Riddler		RIDDLE SOLVED	谜语已解开
+GFxUI/Riddler/RowCompleted	GFxUI/Riddler		ROW COMPLETED	整行完成
+GFxUI/Riddler/Skip	GFxUI/Riddler		Skip	跳过
+GFxUI/Riddler/TapeFound	GFxUI/Riddler		Prisoner Interview Found	已找到囚犯访谈录音
+GFxUI/Riddler/TapeUnlocked	GFxUI/Riddler		NEW TAPE UNLOCKED	已解锁新录音带
+GFxUI/Riddler/TapeUnlocked1	GFxUI/Riddler		Listen to interview tapes on the Character Bios screen	可在人物档案画面收听访谈录音带
+GFxUI/Riddler/TeethDestroyed	GFxUI/Riddler		Teeth Destroyed:	已摧毁假牙：
+GFxUI/Riddler/Title	GFxUI/Riddler		Riddler's Challenge	谜语人的挑战
+GFxUI/Riddler/TitleJokerTeeth	GFxUI/Riddler		Joker Teeth	小丑假牙
+GFxUI/Riddler/TitleMap	GFxUI/Riddler		Mystery	谜团
+GFxUI/Riddler/TitlePickup	GFxUI/Riddler		Riddler Trophy	谜语人奖杯
+GFxUI/Riddler/TitleRiddle	GFxUI/Riddler		Riddle	谜语
+GFxUI/Riddler/TitleTape	GFxUI/Riddler		Prisoner Interview Tape	囚犯访谈录音带
+GFxUI/Riddler/ToScan	GFxUI/Riddler		Hold - Scan in the solution to the riddle	按住 - 扫描谜语的答案
+GFxUI/Riddler/TotalComplete	GFxUI/Riddler		Total Complete	总完成度
+RIDDLER/BatChal/01	RIDDLER/BatChal		Glide continuously for over 150 meters (without using the Grapnel Boost upgrade)	连续滑翔超过150米（不使用抓钩加速升级）
+RIDDLER/BatChal/02	RIDDLER/BatChal		Glide continuously for 250 meters (Grapnel Boost upgrade permitted)	连续滑翔250米（可使用抓钩加速升级）
+RIDDLER/BatChal/03	RIDDLER/BatChal		Perform a vertical dive for over 50 meters	垂直俯冲超过50米
+RIDDLER/BatChal/04	RIDDLER/BatChal		Perform five consecutive line launches without touching the ground	连续五次使用绳索发射器，中途不落地
+RIDDLER/BatChal/05	RIDDLER/BatChal		Glide for 30 meters while maintaining a height of less than 5 meters above the water	滑翔30米，且始终离水面不到5米
+RIDDLER/BatChal/06	RIDDLER/BatChal		Achieve a x20 combat combo	战斗中达成20连击
+RIDDLER/BatChal/07	RIDDLER/BatChal		Use 3 Quickfire gadgets in one combat encounter	在一场战斗中使用3种速射装备
+RIDDLER/BatChal/08	RIDDLER/BatChal		Achieve a x5 variation bonus in one combat encounter	在一场战斗中获得5倍多样性奖励
+RIDDLER/BatChal/09	RIDDLER/BatChal		Aerial Attack off a stunned enemy into another (3 required)	从被击晕的敌人身上跃起，用空中攻击打中另一名敌人（需3次）
+RIDDLER/BatChal/10	RIDDLER/BatChal		Use the Slide to trip an enemy (3 required)	用滑铲绊倒敌人（需3次）
+RIDDLER/BatChal/11	RIDDLER/BatChal		Perform a Beat Down to finish an enemy (5 required)	用猛击终结敌人（需5次）
+RIDDLER/BatChal/12	RIDDLER/BatChal		Counter an enemy projectile (3 required)	反击敌人的投射物（需3次）
+RIDDLER/BatChal/13	RIDDLER/BatChal		Hit an explosive object with a Batarang before it is thrown	在敌人扔出爆炸物之前，用蝙蝠镖击中它
+RIDDLER/BatChal/14	RIDDLER/BatChal		Take out 2 enemies at once with the Glide Boost Attack	用滑翔加速攻击同时解决2名敌人
+RIDDLER/BatChal/15	RIDDLER/BatChal		Use a Combo Batarang in combat (10 required)	在战斗中使用连击蝙蝠镖（需10次）
+RIDDLER/BatChal/16	RIDDLER/BatChal		Perform a Batclaw Slam (5 required)	施展蝙蝠爪重摔（需5次）
+RIDDLER/BatChal/17	RIDDLER/BatChal		Use the Quickfire Remote Electrical Charge during a combo (5 required)	在连击中使用速射遥控电荷枪（需5次）
+RIDDLER/BatChal/18	RIDDLER/BatChal		Use the Quickfire Explosive Gel during a combo (5 required)	在连击中使用速射爆炸凝胶（需5次）
+RIDDLER/BatChal/19	RIDDLER/BatChal		Use the Quickfire Freeze Blast during a combo (5 required)	在连击中使用速射冰冻弹（需5次）
+RIDDLER/BatChal/20	RIDDLER/BatChal		Use the Smoke Pellet to disorientate enemies into attacking each other	用烟雾弹迷惑敌人，让他们自相攻击
+RIDDLER/BatChal/21	RIDDLER/BatChal		Finish a fight with a Combo Batarang (3 required)	用连击蝙蝠镖结束战斗（需3次）
+RIDDLER/BatChal/22	RIDDLER/BatChal		Use the Remote Electrical Charge to get an armed enemy to fire his weapon and surprise at least one other nearby enemy	用遥控电荷枪让持枪敌人开火，吓到附近至少一名其他敌人
+RIDDLER/BatChal/23	RIDDLER/BatChal		Use the Remote Electrical Charge to force an enemy to hit another enemy (3 required)	用遥控电荷枪迫使一名敌人击中另一名敌人（需3次）
+RIDDLER/BatChal/24	RIDDLER/BatChal		Use the Remote Electrical Charge to blast one armored thug into any other thug	用遥控电荷枪把一名有护甲的混混轰到其他混混身上
+RIDDLER/BatChal/25	RIDDLER/BatChal		Use the Freeze Cluster Grenade to immobilize three or more henchmen at one time (upgrade required).	用冰冻集束弹同时定住三名以上手下（需升级）。
+RIDDLER/BatChal/26	RIDDLER/BatChal		Use the Freeze Blast to freeze an armed enemy before taking him out	先用冰冻弹冻住持枪敌人，再解决他
+RIDDLER/BatChal/27	RIDDLER/BatChal		Use the Freeze Blast to freeze an enemy then a Batarang to knock them down	先用冰冻弹冻住敌人，再用蝙蝠镖将其打倒
+RIDDLER/BatChal/28	RIDDLER/BatChal		Use the Smoke Pellet to disorientate an armed enemy and follow up with a Takedown	用烟雾弹迷惑持枪敌人，随后将其击倒
+RIDDLER/BatChal/29	RIDDLER/BatChal		Disarm an enemy using the Batclaw Disarm (3 required)	用蝙蝠爪缴械夺走敌人的武器（需3次）
+RIDDLER/BatChal/30	RIDDLER/BatChal		Use the Disruptor to jam the gun of an armed enemy and then get him to try and fire	用干扰器让持枪敌人的枪失灵，再引他开枪
+RIDDLER/BatChal/31	RIDDLER/BatChal		Use the Remote Electrical Charge to temporarily disable a backpack Jammer device	用遥控电荷枪使干扰背包暂时失效
+RIDDLER/BatChal/32	RIDDLER/BatChal		Perform a Grapnel Boost Takedown	施展一次抓钩加速击倒
+RIDDLER/BatChal/33	RIDDLER/BatChal		Use the Reverse Batarang to knock down an enemy	用回旋蝙蝠镖打倒一名敌人
+RIDDLER/BatChal/34	RIDDLER/BatChal		Take down an enemy using the Sonic Shock Batarang	用音波电击蝙蝠镖击倒一名敌人
+RIDDLER/BatChal/35	RIDDLER/BatChal		Kick an enemy while riding on the Line Launcher (3 required)	乘绳索发射器滑行时踢中敌人（需3次）
+RIDDLER/BatChal/36	RIDDLER/BatChal		While riding on the Line Launcher towards an unaware enemy, use the Takedown attack to drop down and knock them out	乘绳索发射器滑向未察觉的敌人时，使用击倒攻击，落下将其击昏
+RIDDLER/BatChal/37	RIDDLER/BatChal		Perform an Inverted Takedown from a Vantage Point	从制高点施展一次倒挂击倒
+RIDDLER/BatChal/38	RIDDLER/BatChal		Perform a Knockout Smash (5 required)	施展重拳击昏（需5次）
+RIDDLER/BatChal/39	RIDDLER/BatChal		Catch a Remote Batarang	接住一枚遥控蝙蝠镖
+RIDDLER/BatChal/40	RIDDLER/BatChal		Fly a fully boosted Remote Batarang into a thug and send him flying through the air	用全力加速的遥控蝙蝠镖撞击混混，把他撞飞
+RIDDLER/BatChal/41	RIDDLER/BatChal		Use Caltrops to stun an enemy (3 required)	用地刺击晕敌人（需3次）
+RIDDLER/BatChal/42	RIDDLER/BatChal		Perform a Special Combo Whiplash and Special Combo Whip Trip in one combo flow	在一次连击中施展特殊技鞭笞和特殊技长鞭绊倒
+RIDDLER/BatChal/43	RIDDLER/BatChal		Complete one Claw Climb using at least 8 separate leaps without missing the timing for a single jump	完成一次利爪攀爬，至少跳跃8次，且每次都踩准时机
+RIDDLER/BatChal/44	RIDDLER/BatChal		Perform a Pounce attack (3 Required)	施展猛扑攻击（需3次）
+RIDDLER/BatChal/45	RIDDLER/BatChal		Use the Quickfire Whip attack during combat (3 required)	在战斗中使用速射长鞭攻击（需3次）
+RIDDLER/Grid/Balloon12	RIDDLER/Grid		Joker Balloon	小丑气球
+RIDDLER/Grid/Balloon12Desc	RIDDLER/Grid		Can the knight burst the clown's bubble?	骑士能戳破小丑的美梦吗？
+RIDDLER/Grid/Balloon3	RIDDLER/Grid		Joker Balloon	小丑气球
+RIDDLER/Grid/Balloon3Desc	RIDDLER/Grid		Would a pin prove quite as dangerous to the real clown?	换成真的小丑，一根针还会这么危险吗？
+RIDDLER/Grid/Balloon6	RIDDLER/Grid		Joker Balloon	小丑气球
+RIDDLER/Grid/Balloon6Desc	RIDDLER/Grid		Stay away from sharp objects, Dark Knight, or this may burst.	离尖锐的东西远点，黑暗骑士，不然这个会爆的。
+RIDDLER/Grid/Balloon9	RIDDLER/Grid		Joker Balloon	小丑气球
+RIDDLER/Grid/Balloon9Desc	RIDDLER/Grid		Pop goes the clown?	砰的一声，小丑没了？
+RIDDLER/Grid/BatmanCombat	RIDDLER/Grid		Combat Challenge	格斗挑战
+RIDDLER/Grid/BatmanGadget	RIDDLER/Grid		Gadget Challenge	装备挑战
+RIDDLER/Grid/BatmanNav	RIDDLER/Grid		Navigational Challenge	移动挑战
+RIDDLER/Grid/CWPickup	RIDDLER/Grid		Catwoman Trophy	猫女奖杯
+RIDDLER/Grid/CWPickupDesc	RIDDLER/Grid		Will the cat bag all the trophies?	猫能把所有奖杯都收入囊中吗？
+RIDDLER/Grid/Camera12	RIDDLER/Grid		TYGER Security Camera	TYGER安保摄像头
+RIDDLER/Grid/Camera12Desc	RIDDLER/Grid		Why are the TYGER's eyes in the sky?	为什么老虎的眼睛长在天上？
+RIDDLER/Grid/Camera3	RIDDLER/Grid		TYGER Security Camera	TYGER安保摄像头
+RIDDLER/Grid/Camera3Desc	RIDDLER/Grid		These Tyger's eyes burn bright in the sky.	老虎，老虎，你的眼睛在空中熊熊发光。
+RIDDLER/Grid/Camera6	RIDDLER/Grid		TYGER Security Camera	TYGER安保摄像头
+RIDDLER/Grid/Camera6Desc	RIDDLER/Grid		Do you feel like you're being watched? Maybe you are.	你是不是觉得有人在看着你？也许真有。
+RIDDLER/Grid/Camera9	RIDDLER/Grid		TYGER Security Camera	TYGER安保摄像头
+RIDDLER/Grid/Camera9Desc	RIDDLER/Grid		How many eyes are watching from the skies?	天上有多少只眼睛在看着？
+RIDDLER/Grid/CameraHub	RIDDLER/Grid		TYGER CCTV Relay Hub	TYGER闭路电视中继枢纽
+RIDDLER/Grid/CameraHubDesc	RIDDLER/Grid		Interrogate the TYGER's brain, and you may learn how to blind it.	审问一下老虎的大脑，也许就能知道怎么弄瞎它。
+RIDDLER/Grid/Catwoman	RIDDLER/Grid		Catwoman Challenge	猫女挑战
+RIDDLER/Grid/Chip	RIDDLER/Grid		CHIP	芯片
+RIDDLER/Grid/Head12	RIDDLER/Grid		Harley Head	哈莉假人头
+RIDDLER/Grid/Head12Desc	RIDDLER/Grid		I charge you with willful destruction of Joker's property, Dark Knight.	我指控你蓄意破坏小丑的财产，黑暗骑士。
+RIDDLER/Grid/Head3	RIDDLER/Grid		Harley Head	哈莉假人头
+RIDDLER/Grid/Head3Desc	RIDDLER/Grid		I'm surprised that Joker hasn't knocked the head off this annoying woman already.	小丑居然还没把这个烦人女人的脑袋敲下来，真让我惊讶。
+RIDDLER/Grid/Head6	RIDDLER/Grid		Harley Head	哈莉假人头
+RIDDLER/Grid/Head6Desc	RIDDLER/Grid		Will someone please shut up that annoying woman?	谁来让那个烦人的女人闭嘴？
+RIDDLER/Grid/Head9	RIDDLER/Grid		Harley Head	哈莉假人头
+RIDDLER/Grid/Head9Desc	RIDDLER/Grid		This chatty idiot needs gagging; permanently.	这个喋喋不休的白痴需要把嘴堵上；永远堵上。
+RIDDLER/Grid/Penguin12	RIDDLER/Grid		Penguin	企鹅玩偶
+RIDDLER/Grid/Penguin12Desc	RIDDLER/Grid		No matter what you throw at it, this bird won't fly away.	不管你朝它扔什么，这只鸟都不会飞走。
+RIDDLER/Grid/Penguin3	RIDDLER/Grid		Penguin	企鹅玩偶
+RIDDLER/Grid/Penguin3Desc	RIDDLER/Grid		Which ice cold birds can't fly?	哪种冷冰冰的鸟不会飞？
+RIDDLER/Grid/Penguin6	RIDDLER/Grid		Penguin	企鹅玩偶
+RIDDLER/Grid/Penguin6Desc	RIDDLER/Grid		These birds are dressed for dinner. Are you hungry?	这些鸟穿好了礼服，准备赴宴。你饿了吗？
+RIDDLER/Grid/Penguin9	RIDDLER/Grid		Penguin	企鹅玩偶
+RIDDLER/Grid/Penguin9Desc	RIDDLER/Grid		Is this lone bird looking for its emperor?	这只孤零零的鸟，是在找它的帝王吗？
+RIDDLER/Grid/Pickup	RIDDLER/Grid		Riddler Trophy	谜语人奖杯
+RIDDLER/Grid/PickupDesc	RIDDLER/Grid		Will you be able to find them all?	你能把它们全都找到吗？
+RIDDLER/Grid/Pred	RIDDLER/Grid		Invisible Predator Challenge	隐形猎手挑战
+RIDDLER/Grid/Riddle	RIDDLER/Grid		Riddle	谜语
+RIDDLER/Grid/Tape	RIDDLER/Grid		Interview Tape	访谈录音带
+RIDDLER/Grid/Teeth12	RIDDLER/Grid		Joker Teeth	小丑假牙
+RIDDLER/Grid/Teeth12Desc	RIDDLER/Grid		Are you cold? No? Then what's all the chattering about?	你冷吗？不冷？那牙齿咔嗒咔嗒响什么？
+RIDDLER/Grid/Teeth3	RIDDLER/Grid		Joker Teeth	小丑假牙
+RIDDLER/Grid/Teeth3Desc	RIDDLER/Grid		What's that annoying noise?	那是什么烦人的声音？
+RIDDLER/Grid/Teeth6	RIDDLER/Grid		Joker Teeth	小丑假牙
+RIDDLER/Grid/Teeth6Desc	RIDDLER/Grid		Chatter, chatter, chatter. Why won't you just shut up?	咔嗒，咔嗒，咔嗒。你怎么就不能闭嘴呢？
+RIDDLER/Grid/Teeth9	RIDDLER/Grid		Joker Teeth	小丑假牙
+RIDDLER/Grid/Teeth9Desc	RIDDLER/Grid		I can hear you from here, are you cold or just scared?	我在这儿都听得见，你是冷，还是怕了？
+RIDDLER/Grid/TitleCatwomanPickPocket	RIDDLER/Grid		Catwoman PickPocket	猫女扒窃
+RIDDLER/Grid/TitleCatwomanPickup	RIDDLER/Grid		Catwoman Pickup	猫女收集品
+RIDDLER/Grid/TitleRiddle	RIDDLER/Grid		Riddle	谜语
+RIDDLER/Grid/TitleTape	RIDDLER/Grid		Tape	录音带
+RIDDLER/Grid/TitleTrophy	RIDDLER/Grid		Riddler Trophy	谜语人奖杯
+RIDDLER/Grid/Under12	RIDDLER/Grid		Demon Seal	恶魔印记
+RIDDLER/Grid/Under12Desc	RIDDLER/Grid		Is this the the signature of a demon?	这是恶魔的签名吗？
+RIDDLER/Grid/Under3	RIDDLER/Grid		Demon Seal	恶魔印记
+RIDDLER/Grid/Under3Desc	RIDDLER/Grid		How does the demon make his mark?	恶魔是怎么留下印记的？
+RIDDLER/Grid/Under6	RIDDLER/Grid		Demon Seal	恶魔印记
+RIDDLER/Grid/Under6Desc	RIDDLER/Grid		Do you know how to write the demon's name?	你知道恶魔的名字怎么写吗？
+RIDDLER/Grid/Under9	RIDDLER/Grid		Demon Seal	恶魔印记
+RIDDLER/Grid/Under9Desc	RIDDLER/Grid		This name will seal the deal for us all.	这个名字，会为我们所有人盖下印记。

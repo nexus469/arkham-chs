@@ -1,0 +1,88 @@
+id	scene	speaker	en	zh
+online/SDDeathScreenTips/ExecutedByThug/ExecutedByThug01	SDDeathScreenTips/ExecutedByThug		Elites can be lethal at close range as well. Stay alert!	精英在近距离同样致命。保持警觉！
+online/SDDeathScreenTips/Generic/GenericTip01	SDDeathScreenTips/Generic		Use Evade to escape dangerous situations.	用闪避脱离危险。
+online/SDDeathScreenTips/Generic/GenericTip02	SDDeathScreenTips/Generic		Watch out for grenades! An icon will appear if one has landed nearby.	小心手榴弹！附近有手榴弹落地时，会出现图标。
+online/SDDeathScreenTips/GrenadedByThug/GrenadedByThug01	SDDeathScreenTips/GrenadedByThug		Watch out for grenades! An icon will appear if one has landed nearby.	小心手榴弹！附近有手榴弹落地时，会出现图标。
+online/SDDeathScreenTips/GrenadedByThug/GrenadedByThug02	SDDeathScreenTips/GrenadedByThug		Grenades detonate on impact with an enemy.	手榴弹碰到敌人就会爆炸。
+online/SDDeathScreenTips/GrenadedByThug/GrenadedByThug03	SDDeathScreenTips/GrenadedByThug		A direct hit to the head with a grenade is lethal.	手榴弹直接命中头部会致命。
+online/SDDeathScreenTips/MeleedByHero/MeleeByHero01	SDDeathScreenTips/MeleedByHero		Heroes can't punch through bullets. At ground level, you have the advantage...as long as you have Ammo.	英雄的拳头打不穿子弹。在地面上，你占优势……只要你还有弹药。
+online/SDDeathScreenTips/MeleedByHero/MeleeByHero02	SDDeathScreenTips/MeleedByHero		Melee is time-consuming for Heroes. Sticking close to teammates gives you an advantage.	英雄用近战解决敌人很花时间。紧靠队友会让你占优势。
+online/SDDeathScreenTips/MeleedByHero/MeleeByHero03	SDDeathScreenTips/MeleedByHero		Evading a punching Hero can give you a critical edge.	躲开英雄的拳头，能让你占得关键的先机。
+online/SDDeathScreenTips/ShotByThug/ShotByThug01	SDDeathScreenTips/ShotByThug		If you take damage from bullets, immediately take cover or evade. You'll die fast otherwise.	如果受到枪伤，请立即躲进掩体或闪避。不然你很快就会死。
+online/SDDeathScreenTips/ShotByThug/ShotByThug02	SDDeathScreenTips/ShotByThug		Use Enhanced Vision or Detective Vision to locate hostile Elites.	用增强视野或侦探模式找出敌方精英。
+online/SDDeathScreenTips/ShotByThug/ShotByThug03	SDDeathScreenTips/ShotByThug		Each weapon has its own strengths and weaknesses. Learn them all to counter them effectively.	每种武器都有长处和短处。全部了解，才能有效应对。
+online/SDDeathScreenTips/ShotByThug/ShotByThug04	SDDeathScreenTips/ShotByThug		Headshots do much more damage. Don't give your enemies time to get a headshot, keep moving!	爆头伤害高得多。别给敌人瞄准你头部的时间，保持移动！
+online/SDDeathScreenTips/TakendownByHero/TakendownByHero01	SDDeathScreenTips/TakendownByHero		Heroes can't perform Takedowns on you at close range if you are looking at them. Stay vigilant!	只要你正看着英雄，他们就无法在近距离击倒你。保持警惕！
+online/SDDeathScreenTips/TakendownByHero/TakendownByHero02	SDDeathScreenTips/TakendownByHero		Use Enhanced Vision to locate Batman and Robin.	用增强视野找出蝙蝠侠和罗宾。
+online/SDDeathScreenTips/TakendownByHero/TakendownByHero03	SDDeathScreenTips/TakendownByHero		Heroes are vulnerable while doing Takedowns. You're in much greater danger if you're isolated.	英雄在施展击倒时很脆弱。你落单时，危险会大得多。
+online/SDDeathScreenTips/TakendownByHero/TakendownByHero04	SDDeathScreenTips/TakendownByHero		Heroes can't initiate Takedowns against you while you are evading.	你闪避的时候，英雄无法对你施展击倒。
+online/SDGFxUI/LoadingScreenHint/BlackGate00	SDGFxUI/LoadingScreenHint		Loading...	载入中……
+online/SDGFxUI/LoadingScreenHint/BlackGate01	SDGFxUI/LoadingScreenHint		Loading...	载入中……
+online/SDGFxUI/LoadingScreenHint/BlackGate02	SDGFxUI/LoadingScreenHint		Loading...	载入中……
+online/SDGFxUI/LoadingScreenHint/ChemPlant00	SDGFxUI/LoadingScreenHint		Loading...	载入中……
+online/SDGFxUI/LoadingScreenHint/ChemPlant01	SDGFxUI/LoadingScreenHint		Loading...	载入中……
+online/SDGFxUI/LoadingScreenHint/ChemPlant02	SDGFxUI/LoadingScreenHint		Loading...	载入中……
+online/SDGFxUI/LoadingScreenHint/Funhouse00	SDGFxUI/LoadingScreenHint		Loading...	载入中……
+online/SDGFxUI/LoadingScreenHint/Funhouse01	SDGFxUI/LoadingScreenHint		Loading...	载入中……
+online/SDGFxUI/LoadingScreenHint/Funhouse02	SDGFxUI/LoadingScreenHint		Loading...	载入中……
+online/SDGFxUI/LoadingScreenHint/LoadScreen1000	SDGFxUI/LoadingScreenHint		Loading...	载入中……
+online/SDGFxUI/LoadingScreenHint/LoadScreen1001	SDGFxUI/LoadingScreenHint		Loading...	载入中……
+online/SDGFxUI/LoadingScreenHint/LoadScreen1002	SDGFxUI/LoadingScreenHint		Loading...	载入中……
+online/SDLoadingScreenTips/GDGIBeTheBatman/0	SDLoadingScreenTips/GDGIBeTheBatman		In Be The Batman mode, it's every man for himself. The first one to score a kill gets to become Batman.	在“成为蝙蝠侠”模式中，各人顾各人。第一个完成击杀的人，就能成为蝙蝠侠。
+online/SDLoadingScreenTips/GDGIBeTheBatman/1	SDLoadingScreenTips/GDGIBeTheBatman		Killing Batman in Be The Batman mode allows you to become Batman.	在“成为蝙蝠侠”模式中，杀死蝙蝠侠，你就能成为蝙蝠侠。
+online/SDLoadingScreenTips/GDGIBeTheBatman/2	SDLoadingScreenTips/GDGIBeTheBatman		The first player to score 10 points in Be The Batman wins the round.	在“成为蝙蝠侠”模式中，第一个得到10分的玩家赢得本回合。
+online/SDLoadingScreenTips/GDGIGangland/0	SDLoadingScreenTips/GDGIGangland		More details about the advanced features of Invisible Predator Online are available to view in the Videos section of the main menu.	隐形猎手在线进阶功能的更多详情，可以在主菜单的“视频”部分观看。
+online/SDLoadingScreenTips/GDGIGangland/1	SDLoadingScreenTips/GDGIGangland		Bane and Joker are potent enemies, but they don't regenerate health, or return if defeated.	贝恩和小丑是强大的敌人，但他们不会恢复生命值，被打败后也不会再回来。
+online/SDLoadingScreenTips/GDGIGangland.Hero/0	SDLoadingScreenTips/GDGIGangland.Hero		Drive off the Super-Villain Gangs! Fill the Intimidation meter by taking out the Gang Elites. Be careful: if they kill you, Intimidation will be reduced.	赶走超级反派的帮派！解决帮派精英，填满威慑槽。小心：你要是被他们杀死，威慑值会降低。
+online/SDLoadingScreenTips/GDGIGangland.Hero/1	SDLoadingScreenTips/GDGIGangland.Hero		Vary your Takedowns for faster Intimidation.	变换击倒招式，威慑值提升得更快。
+online/SDLoadingScreenTips/GDGIGangland.Hero/10	SDLoadingScreenTips/GDGIGangland.Hero		Ambush the Elites when they need to use Ammo Crates, or try to activate a Super-Villain entry point.	趁精英要用弹药箱，或想启动超级反派入口时，伏击他们。
+online/SDLoadingScreenTips/GDGIGangland.Hero/11	SDLoadingScreenTips/GDGIGangland.Hero		Anticipate the Elites’ movements: lay in wait or set traps with your Explosive Gel.	预判精英的行动：埋伏起来，或用爆炸凝胶布下陷阱。
+online/SDLoadingScreenTips/GDGIGangland.Hero/12	SDLoadingScreenTips/GDGIGangland.Hero		Never tackle Elites head on. Grapple away and take the time to flank them. They're much more vulnerable from above, below or behind.	绝不要正面对付精英。用抓钩离开，花点时间包抄他们。从上方、下方或背后下手，他们会脆弱得多。
+online/SDLoadingScreenTips/GDGIGangland.Hero/13	SDLoadingScreenTips/GDGIGangland.Hero		Alfred will mark out the Gang Captains with a white star. Focus on hunting them for an Intimidation boost.	阿尔弗雷德会用白星标出帮派队长。专心猎杀他们，可以大幅提升威慑值。
+online/SDLoadingScreenTips/GDGIGangland.Hero/14	SDLoadingScreenTips/GDGIGangland.Hero		Don't attack enemies in the middle of a firefight, or in groups. Try to pick off stragglers instead.	不要攻击正在交火或成群的敌人。试着逐个干掉落单的敌人。
+online/SDLoadingScreenTips/GDGIGangland.Hero/15	SDLoadingScreenTips/GDGIGangland.Hero		If the Gangs are sticking together, use your gadgets to split them up and disorient them.	如果帮派成员聚在一起，用你的装备把他们分开，扰乱他们的方向。
+online/SDLoadingScreenTips/GDGIGangland.Hero/2	SDLoadingScreenTips/GDGIGangland.Hero		Batman and Robin can’t capture Control Points. Plant your Scrambler to neutralize them instead.	蝙蝠侠和罗宾不能占领控制点。请安放扰频器，让控制点恢复中立。
+online/SDLoadingScreenTips/GDGIGangland.Hero/3	SDLoadingScreenTips/GDGIGangland.Hero		Alfred informs you of key tactical information before the Gangs receive it. Use this to your advantage.	阿尔弗雷德会先于帮派，把关键的战术情报告诉你。好好利用这个优势。
+online/SDLoadingScreenTips/GDGIGangland.Hero/4	SDLoadingScreenTips/GDGIGangland.Hero		Robin can use his Zip Kick to quickly close with and knockdown Elites at medium range.	罗宾可以用飞索踢，迅速接近并踢倒中距离的精英。
+online/SDLoadingScreenTips/GDGIGangland.Hero/5	SDLoadingScreenTips/GDGIGangland.Hero		Robin can use his Bullet Shield to close with Elites, allowing him to use his Shield Bash move.	罗宾可以用防弹盾接近精英，再施展盾牌猛击。
+online/SDLoadingScreenTips/GDGIGangland.Hero/6	SDLoadingScreenTips/GDGIGangland.Hero		Melee attacks are not effective against Bane or Joker. Attempt them at your own peril.	近战攻击对贝恩和小丑没什么效果。要试的话，后果自负。
+online/SDLoadingScreenTips/GDGIGangland.Hero/7	SDLoadingScreenTips/GDGIGangland.Hero		The Gangs are even more dangerous at zero reinforcements, so take extra care.	帮派没有援军时更加危险，所以要格外小心。
+online/SDLoadingScreenTips/GDGIGangland.Hero/8	SDLoadingScreenTips/GDGIGangland.Hero		Predator Challenges are a very effective way to hone your skills for Invisible Predator Online.	猎手挑战是磨炼隐形猎手在线技巧的好办法。
+online/SDLoadingScreenTips/GDGIGangland.Hero/9	SDLoadingScreenTips/GDGIGangland.Hero		If you are discovered and fired upon during a Silent Takedown, try a Knockout Smash. You won’t score as much Intimidation, but you can escape more quickly.	如果在无声击倒过程中被发现并遭到射击，试试重拳击昏。得到的威慑值没那么多，但能更快脱身。
+online/SDLoadingScreenTips/GDGIGangland.Thug/0	SDLoadingScreenTips/GDGIGangland.Thug		Be cautious in combat. Getting killed by the other Gang costs you a reinforcement, and moves them closer to victory.	战斗中要谨慎。被另一个帮派杀死，会让你们损失一名援军，也让他们离胜利更近。
+online/SDLoadingScreenTips/GDGIGangland.Thug/1	SDLoadingScreenTips/GDGIGangland.Thug		When all the reinforcements for your Gang are depleted, you will not be able to respawn.	你的帮派用光所有援军后，你就无法重生了。
+online/SDLoadingScreenTips/GDGIGangland.Thug/2	SDLoadingScreenTips/GDGIGangland.Thug		In Invisible Predator Online, killing a Hero when your Gang's reinforcements are at zero allows all your dead Gang members to come back.	在隐形猎手在线中，你的帮派没有援军时，只要杀死一名英雄，所有死去的帮派成员就都能回来。
+online/SDLoadingScreenTips/GDGIGangland.Thug/3	SDLoadingScreenTips/GDGIGangland.Thug		Get to a Grenade pickup spawn first to get three extra grenades.	率先赶到手榴弹补给点，可以多得三颗手榴弹。
+online/SDLoadingScreenTips/GDGIGangland.Thug/4	SDLoadingScreenTips/GDGIGangland.Thug		Joker and Bane are capable of turning the tide of battle. Adjust your tactics accordingly.	小丑和贝恩能够扭转战局。请相应调整你的战术。
+online/SDLoadingScreenTips/GDGIGangland.Thug/5	SDLoadingScreenTips/GDGIGangland.Thug		Wear down the enemy Gang's reinforcements, and then finish them off to win.	先耗光敌方帮派的援军，再把他们收拾干净，就能获胜。
+online/SDLoadingScreenTips/GDGIGangland.Thug/6	SDLoadingScreenTips/GDGIGangland.Thug		When your Super-Villain Boss announces they're on their way, get to the marked entry door first to play as them.	你的超级反派老大宣布要来时，率先赶到标出的入口门，就能扮演他。
+online/SDLoadingScreenTips/GDGIGangland.Thug/7	SDLoadingScreenTips/GDGIGangland.Thug		Batman and Robin will attempt to foil your plans and scare you off. Take them out to neutralize their threat.	蝙蝠侠和罗宾会想破坏你们的计划，把你们吓跑。解决他们，消除威胁。
+online/SDLoadingScreenTips/GDGIGangland.Thug/8	SDLoadingScreenTips/GDGIGangland.Thug		If Batman and Robin's Intimidation is getting high, focus on them to lower Intimidation and prevent them from winning.	如果蝙蝠侠和罗宾的威慑值越来越高，就专心对付他们，降低威慑值，不让他们获胜。
+online/SDLoadingScreenTips/GDGIGangland.Thug/9	SDLoadingScreenTips/GDGIGangland.Thug		Be wary when approaching Super-Villain entry points and Ammo Crates: Heroes and enemy Gang Elites may try to ambush you there.	接近超级反派入口和弹药箱时要当心：英雄和敌方帮派的精英可能会在那里伏击你。
+online/SDLoadingScreenTips/GDGIHunterHunted.Hero/0	SDLoadingScreenTips/GDGIHunterHunted.Hero		In Hunter, Hunted mode you only have one life to live. Exercise extreme caution!	在“猎人与猎物”模式中，你只有一条命。务必万分小心！
+online/SDLoadingScreenTips/GDGIHunterHunted.Hero/1	SDLoadingScreenTips/GDGIHunterHunted.Hero		It's especially dangerous to attack a disciplined Gang in Hunter, Hunted mode. Use your gadgets and the environment to divide and conquer.	在“猎人与猎物”模式中，攻击配合有序的帮派特别危险。利用你的装备和环境，把他们各个击破。
+online/SDLoadingScreenTips/GDGIHunterHunted.Hero/2	SDLoadingScreenTips/GDGIHunterHunted.Hero		Gangs can also win the round in Hunter, Hunted mode by taking two control points. You must balance caution and aggression.	在“猎人与猎物”模式中，帮派占领两个控制点也能赢得本回合。你必须在谨慎和进攻之间取得平衡。
+online/SDLoadingScreenTips/GDGIHunterHunted.Thug/0	SDLoadingScreenTips/GDGIHunterHunted.Thug		In Hunter, Hunted mode you only have one life to live. Exercise extreme caution!	在“猎人与猎物”模式中，你只有一条命。务必万分小心！
+online/SDLoadingScreenTips/GDGIHunterHunted.Thug/1	SDLoadingScreenTips/GDGIHunterHunted.Thug		In Hunter, Hunted mode it's especially important to stick together and work as a team. Going solo is a recipe for disaster!	在“猎人与猎物”模式中，待在一起、团队合作尤其重要。单独行动只会招来灾难！
+online/SDLoadingScreenTips/GDGIHunterHunted.Thug/2	SDLoadingScreenTips/GDGIHunterHunted.Thug		Taking 2 Control Points is the other way to win a round of Hunter, Hunted.	占领2个控制点，是赢得“猎人与猎物”回合的另一种方法。
+online/SDLoadingScreenTips/Hero/0	SDLoadingScreenTips/Hero		Find your enemies with Detective Vision.	用侦探模式找出敌人。
+online/SDLoadingScreenTips/Hero/1	SDLoadingScreenTips/Hero		Approach Gang Elites quickly and carefully. Get above, behind or below an unaware hostile, then take them down.	要迅速而小心地接近帮派精英。绕到毫无察觉的敌人上方、背后或下方，再把他击倒。
+online/SDLoadingScreenTips/Hero/2	SDLoadingScreenTips/Hero		Use Ground Takedowns to finish off prone enemies.	用地面击倒收拾倒地的敌人。
+online/SDLoadingScreenTips/Hero/3	SDLoadingScreenTips/Hero		Remain unseen and use Takedowns. Melee leaves you vulnerable: use it only as a last resort.	别被人看见，多用击倒。近战会让你很容易受到攻击：只能当最后的手段。
+online/SDLoadingScreenTips/Hero/4	SDLoadingScreenTips/Hero		The Scrambler can also be used to disrupt a Gang Elite’s Enhanced Vision.	扰频器还可以扰乱帮派精英的增强视野。
+online/SDLoadingScreenTips/Hero/5	SDLoadingScreenTips/Hero		Select and throw a Smoke Pellet to temporarily blind groups of enemies.	选择并投掷烟雾弹，可以让成群的敌人暂时失明。
+online/SDLoadingScreenTips/Hero/6	SDLoadingScreenTips/Hero		While running, you have access to new attacks including a slide and a flying kick.	奔跑时可以使用新的攻击，包括滑铲和飞踢。
+online/SDLoadingScreenTips/Hero/7	SDLoadingScreenTips/Hero		Batman's Cluster Batarang can knock over multiple Elites, but requires a moment with clear line of sight to lock on.	蝙蝠侠的集束蝙蝠镖可以打倒多名精英，但需要一点时间，在视线无阻的情况下锁定目标。
+online/SDLoadingScreenTips/Hero/8	SDLoadingScreenTips/Hero		Batman's Explosive Batarang can knock out multiple Elites with a sonic explosion, but takes a few seconds after planting to go off.	蝙蝠侠的爆炸蝙蝠镖能用音波爆炸击昏多名精英，但安放后要过几秒才会爆炸。
+online/SDLoadingScreenTips/Thug/0	SDLoadingScreenTips/Thug		Use Enhanced Vision to track your enemies. Conserve battery use: it recharges over time.	用增强视野追踪敌人。节省电量：电量会随时间慢慢恢复。
+online/SDLoadingScreenTips/Thug/1	SDLoadingScreenTips/Thug		Keep grates, ledges, edges and corners covered to prevent Heroes from taking you down.	盯住格栅、平台、边缘和转角，防止英雄把你击倒。
+online/SDLoadingScreenTips/Thug/10	SDLoadingScreenTips/Thug		Batman's Explosive Batarang can knock out many Elites with a sonic explosion, but takes a few seconds after planting to go off.	蝙蝠侠的爆炸蝙蝠镖能用音波爆炸击昏许多精英，但安放后要过几秒才会爆炸。
+online/SDLoadingScreenTips/Thug/11	SDLoadingScreenTips/Thug		Batman's Cluster Batarang can knock over multiple Elites, but requires a moment with clear line of sight to lock on.	蝙蝠侠的集束蝙蝠镖可以打倒多名精英，但需要一点时间，在视线无阻的情况下锁定目标。
+online/SDLoadingScreenTips/Thug/2	SDLoadingScreenTips/Thug		If you run out of ammo, switch to your backup weapon or use Ammo Crates to restock.	如果没有弹药了，换用备用武器，或用弹药箱补充。
+online/SDLoadingScreenTips/Thug/3	SDLoadingScreenTips/Thug		Take cover for protection and to steady your aim.	躲进掩体，既能保护自己，也能稳住瞄准。
+online/SDLoadingScreenTips/Thug/4	SDLoadingScreenTips/Thug		You have a Frag Grenade. Use it.	你有一颗破片手榴弹。用掉它。
+online/SDLoadingScreenTips/Thug/5	SDLoadingScreenTips/Thug		Dashing can get you around quickly, but you need time to recover.	冲刺能让你快速移动，但之后需要时间恢复。
+online/SDLoadingScreenTips/Thug/6	SDLoadingScreenTips/Thug		Different Elite control schemes are available in the Options menu.	选项菜单里有不同的精英操作方案可选。
+online/SDLoadingScreenTips/Thug/7	SDLoadingScreenTips/Thug		Evading is the most effective counter to melee attacks.	闪避是对付近战攻击最有效的办法。
+online/SDLoadingScreenTips/Thug/8	SDLoadingScreenTips/Thug		Protect yourself from Batman and Robin's Explosive Gel by looking directly at it when it detonates.	蝙蝠侠和罗宾的爆炸凝胶爆炸时，直视它就能保护自己。
+online/SDLoadingScreenTips/Thug/9	SDLoadingScreenTips/Thug		Your Arkham Online Rating reflects your level of experience in Arkham Origins Online.	你的阿卡姆在线评级，反映你在《阿卡姆起源》在线模式中的经验水平。

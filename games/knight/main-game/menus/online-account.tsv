@@ -1,0 +1,278 @@
+id	scene	speaker	en	zh
+GFxUI/WBID/AccountCreated	GFxUI/WBID		Congratulations, your WBID was created successfully! You are now all set to take advantage of Batman: Arkham City™ community features! An email has been sent to the email address you entered. Click on the link in the email to verify your email address.	恭喜，你的WBID已创建成功！现在可以享受《蝙蝠侠：阿卡姆之城™》的社区功能了！我们已向你填写的邮箱发送了一封邮件。请点击邮件中的链接，验证你的邮箱地址。
+GFxUI/WBID/Busy	GFxUI/WBID		Busy…	请稍候……
+GFxUI/WBID/ConfirmSkip	GFxUI/WBID		If you sign up for WBID you’ll get access to all the Batman: Arkham City™ community features such as;\n-Special online competitions and challenges!\n-Earn community reputation\n-Earn special rewards!\nVisit http://community.batmanarkhamcity.com for more information.	注册WBID，即可使用《蝙蝠侠：阿卡姆之城™》的所有社区功能，例如：\n-特别在线比赛和挑战！\n-提高社区声望\n-获得特别奖励！\n更多信息请访问 http://community.batmanarkhamcity.com。
+GFxUI/WBID/CreateButton	GFxUI/WBID		Create WBID/Sign In	创建WBID/登录
+GFxUI/WBID/CreateNew	GFxUI/WBID		No email and password association was found. If this is an existing WBID please enter correct email & password.	找不到匹配的邮箱和密码。如果这是已有的WBID，请输入正确的邮箱和密码。
+GFxUI/WBID/CreateOrSkip	GFxUI/WBID		Sign in to your WBID or quickly make a new WBID to use.	登录你的WBID，或快速创建一个新的WBID。
+GFxUI/WBID/DashConfirmPassword	GFxUI/WBID		Confirm Password	确认密码
+GFxUI/WBID/DashEnterEmail	GFxUI/WBID		Enter Email	输入邮箱
+GFxUI/WBID/DashEnterEmailWBID	GFxUI/WBID		Enter Email for your WBID	输入你的WBID邮箱
+GFxUI/WBID/DashEnterPassword	GFxUI/WBID		Enter Password	输入密码
+GFxUI/WBID/DashEnterPasswordWBID	GFxUI/WBID		Enter Password for your WBID	输入你的WBID密码
+GFxUI/WBID/ForgotPass	GFxUI/WBID		If your email %s is a registered WBID, an email will be sent to it containing your new password.	如果你的邮箱 %s 已注册WBID，我们会向它发送一封含有新密码的邮件。
+GFxUI/WBID/Instructions	GFxUI/WBID		Please enter your email address & password associated with your WBID. If you don’t have a WBID, one will be automatically created for you.	请输入与你的WBID关联的邮箱地址和密码。如果你没有WBID，系统会自动为你创建一个。
+GFxUI/WBID/LoggedIn	GFxUI/WBID		Thanks for registering your WBID with Batman Arkham City™ !	感谢你在《蝙蝠侠：阿卡姆之城™》中注册WBID！
+GFxUI/WBID/NewEmail	GFxUI/WBID		The email you entered is already registered with WBID. Please enter a new one or go back and select Forgot Password.	你输入的邮箱已注册过WBID。请输入新的邮箱，或返回并选择“忘记密码”。
+GFxUI/WBID/PasswordNoMatch	GFxUI/WBID		Please re-enter your password correctly.	请重新正确输入你的密码。
+GFxUI/WBID/RemindButton	GFxUI/WBID		Remind Me Next Time	下次提醒我
+GFxUI/WBID/SkipButton	GFxUI/WBID		Skip WBID	跳过WBID
+GFxWBID/Events/April	GFxWBID/Events		April Event	四月活动
+GFxWBID/Events/August	GFxWBID/Events		August Event	八月活动
+GFxWBID/Events/Congratulations	GFxWBID/Events		CONGRATULATIONS	恭喜
+GFxWBID/Events/December	GFxWBID/Events		December Event	十二月活动
+GFxWBID/Events/EventEnded	GFxWBID/Events		EVENT HAS ENDED	活动已结束
+GFxWBID/Events/EventWillBegin	GFxWBID/Events		EVENT WILL BEGIN SOON	活动即将开始
+GFxWBID/Events/February	GFxWBID/Events		February Event	二月活动
+GFxWBID/Events/January	GFxWBID/Events		January Event	一月活动
+GFxWBID/Events/July	GFxWBID/Events		July Event	七月活动
+GFxWBID/Events/June	GFxWBID/Events		June Event	六月活动
+GFxWBID/Events/March	GFxWBID/Events		March Event	三月活动
+GFxWBID/Events/May	GFxWBID/Events		May Event	五月活动
+GFxWBID/Events/NotCompleted	GFxWBID/Events		NOT COMPLETED	未完成
+GFxWBID/Events/NotParticipated	GFxWBID/Events		YOU HAVE NOT PARTICIPATED	你没有参加
+GFxWBID/Events/NotQualified	GFxWBID/Events		UNQUALIFIED	未获得资格
+GFxWBID/Events/November	GFxWBID/Events		November Event	十一月活动
+GFxWBID/Events/October	GFxWBID/Events		October Event	十月活动
+GFxWBID/Events/Participate	GFxWBID/Events		Participate	参加
+GFxWBID/Events/PlayAgain	GFxWBID/Events		Play Again	再玩一次
+GFxWBID/Events/PlayersOnline	GFxWBID/Events		Players Online	在线玩家
+GFxWBID/Events/PlayEvent	GFxWBID/Events		Play Event	进行活动
+GFxWBID/Events/Qualified	GFxWBID/Events		YOU’VE QUALIFIED	你已获得资格
+GFxWBID/Events/September	GFxWBID/Events		September Event	九月活动
+GFxWBID/Events/ViewEvent	GFxWBID/Events		View Event	查看活动
+GFxWBID/Rewards/ClaimAllRewards	GFxWBID/Rewards		Claim All Rewards	领取所有奖励
+GFxWBID/Rewards/Claimed	GFxWBID/Rewards		Reward Claimed	奖励已领取
+GFxWBID/Rewards/ClaimReward	GFxWBID/Rewards		Claim Reward	领取奖励
+GFxWBID/Rewards/GoToRewards	GFxWBID/Rewards		GO CLAIM REWARDS	去领取奖励
+GFxWBID/Rewards/No	GFxWBID/Rewards		NO	否
+GFxWBID/Rewards/NotClaimedYet	GFxWBID/Rewards		REWARD NOT YET CLAIMED	奖励尚未领取
+GFxWBID/Rewards/PendingRewards	GFxWBID/Rewards		PENDING REWARDS	待领取的奖励
+GFxWBID/Rewards/RewardReceived	GFxWBID/Rewards		REWARD RECEIVED	已收到奖励
+GFxWBID/Rewards/Unclaimed	GFxWBID/Rewards		Pending Reward Claim	奖励待领取
+GFxWBID/Rewards/UnclaimedRewards	GFxWBID/Rewards		You Have Unclaimed Rewards	你有未领取的奖励
+GFxWBID/Rewards/YouHave	GFxWBID/Rewards		YOU HAVE	你有
+GFxWBID/Unlocks/ConsoleEight	GFxWBID/Unlocks		100 Bosses	100名头目
+GFxWBID/Unlocks/ConsoleEight_Desc	GFxWBID/Unlocks		Mobile: Assassinate 100 Mob Bosses	手机版：刺杀100名黑帮头目
+GFxWBID/Unlocks/ConsoleFive	GFxWBID/Unlocks		Neighborhood 3	第3街区
+GFxWBID/Unlocks/ConsoleFive_Desc	GFxWBID/Unlocks		Mobile: Move Hideout to Neighborhood 3	手机版：将藏身处迁到第3街区
+GFxWBID/Unlocks/ConsoleFour	GFxWBID/Unlocks		Defeat Batman	击败蝙蝠侠
+GFxWBID/Unlocks/ConsoleFour_Desc	GFxWBID/Unlocks		Mobile: Defeat Batman	手机版：击败蝙蝠侠
+GFxWBID/Unlocks/ConsoleNine	GFxWBID/Unlocks		Spend $10,000,000	花费$10,000,000
+GFxWBID/Unlocks/ConsoleNine_Desc	GFxWBID/Unlocks		Mobile: Spend $10,000,000 on Luxury Items	手机版：在奢侈品上花费$10,000,000
+GFxWBID/Unlocks/ConsoleOne	GFxWBID/Unlocks		Name Gang	为帮派命名
+GFxWBID/Unlocks/ConsoleOne_Desc	GFxWBID/Unlocks		Mobile: Name Your Gang	手机版：为你的帮派命名
+GFxWBID/Unlocks/ConsoleSeven	GFxWBID/Unlocks		HUB Medic	HUB医疗兵
+GFxWBID/Unlocks/ConsoleSeven_Desc	GFxWBID/Unlocks		Mobile: Transport HUB Medic Madness	手机版：运送HUB医疗兵
+GFxWBID/Unlocks/ConsoleSix	GFxWBID/Unlocks		Defend Hideout	守卫藏身处
+GFxWBID/Unlocks/ConsoleSix_Desc	GFxWBID/Unlocks		Mobile: Successfully Defend Hideout Against 30 Opponents	手机版：成功守住藏身处，击退30名对手
+GFxWBID/Unlocks/ConsoleTen	GFxWBID/Unlocks		Defeat Super Villains	击败超级反派
+GFxWBID/Unlocks/ConsoleTen_Desc	GFxWBID/Unlocks		Mobile: Defeat 250 Super Villains	手机版：击败250名超级反派
+GFxWBID/Unlocks/ConsoleThree	GFxWBID/Unlocks		Lvl 50 Hideout	50级藏身处
+GFxWBID/Unlocks/ConsoleThree_Desc	GFxWBID/Unlocks		Mobile: Advance Hideout to Level 50	手机版：将藏身处升到50级
+GFxWBID/Unlocks/ConsoleTwo	GFxWBID/Unlocks		Supervillians	超级反派
+GFxWBID/Unlocks/ConsoleTwo_Desc	GFxWBID/Unlocks		Mobile: Unlock 2nd Supervillain (Cannot Be Scarecrow)	手机版：解锁第2名超级反派（不能是稻草人）
+GFxWBID/Unlocks/MobileEight	GFxWBID/Unlocks		Complete Riddler	完成谜语人内容
+GFxWBID/Unlocks/MobileEight_Desc	GFxWBID/Unlocks		Console: Complete Four of Ridder’s Caves/Rooms	主机版：完成谜语人的四个洞穴/房间
+GFxWBID/Unlocks/MobileFive	GFxWBID/Unlocks		Drive the Batmobile	驾驶蝙蝠车
+GFxWBID/Unlocks/MobileFive_Desc	GFxWBID/Unlocks		Console: Drive the Batmobile on Three Islands by Chapter 5	主机版：在第5章前，驾驶蝙蝠车到过三座岛
+GFxWBID/Unlocks/MobileFour	GFxWBID/Unlocks		Militia Watchtower	民兵瞭望塔
+GFxWBID/Unlocks/MobileFour_Desc	GFxWBID/Unlocks		Console: Take Out a Militia Watchtower in Chapter 3	主机版：在第3章拿下一座民兵瞭望塔
+GFxWBID/Unlocks/MobileNine	GFxWBID/Unlocks		Destroy Three Caches	摧毁三处武器库
+GFxWBID/Unlocks/MobileNine_Desc	GFxWBID/Unlocks		Console: Destroy Three Penguin Weapon Caches	主机版：摧毁企鹅人的三处武器库
+GFxWBID/Unlocks/MobileOne	GFxWBID/Unlocks		Locate Scarecrow	找到稻草人
+GFxWBID/Unlocks/MobileOne_Desc	GFxWBID/Unlocks		Console: Locate Scarecrow in Chapter 1	主机版：在第1章找到稻草人
+GFxWBID/Unlocks/MobileSeven	GFxWBID/Unlocks		Stop Two-Face	阻止双面人
+GFxWBID/Unlocks/MobileSeven_Desc	GFxWBID/Unlocks		Console: Stop Two-Face From Robbing the Bank in Gotham City	主机版：阻止双面人抢劫哥谭市的银行
+GFxWBID/Unlocks/MobileSix	GFxWBID/Unlocks		Defuse Four Explosives	拆除四个爆炸物
+GFxWBID/Unlocks/MobileSix_Desc	GFxWBID/Unlocks		Console: Defuse Four Explosive Devices Deployed Onto the Gotham Streets	主机版：拆除哥谭街头的四个爆炸装置
+GFxWBID/Unlocks/MobileTen	GFxWBID/Unlocks		Lock Up Super Villains	关押超级反派
+GFxWBID/Unlocks/MobileTen_Desc	GFxWBID/Unlocks		Console: Lock Up Three Different Super Villains	主机版：关押三名不同的超级反派
+GFxWBID/Unlocks/MobileThree	GFxWBID/Unlocks		Rescue Three Members	营救三名队员
+GFxWBID/Unlocks/MobileThree_Desc	GFxWBID/Unlocks		Console: Rescue Three Members of the Fire Crew From Station 17	主机版：营救17号消防站的三名消防队员
+GFxWBID/Unlocks/MobileTwo	GFxWBID/Unlocks		Meet Catwoman	与猫女见面
+GFxWBID/Unlocks/MobileTwo_Desc	GFxWBID/Unlocks		Console: Meet Catwoman in Chapter 3	主机版：在第3章与猫女见面
+GFxWBID/WBID/Accept	GFxWBID/WBID		Accept	接受
+GFxWBID/WBID/AcceptBoilerPlate	GFxWBID/WBID		Agree	同意
+GFxWBID/WBID/AccountCreationAlreadyExistsMsg	GFxWBID/WBID		An account with the same email address already exists. Please sign in with your email address and password. If you have forgotten your password, please go to http://www.wbplay.com/help to reset your password.	使用该邮箱的账号已存在。请用你的邮箱和密码登录。如果忘记了密码，请前往 http://www.wbplay.com/help 重置密码。
+GFxWBID/WBID/AccountCreationAlreadyExistsTitle	GFxWBID/WBID		Account Already Exists	账号已存在
+GFxWBID/WBID/AccountCreationFailedMsg	GFxWBID/WBID		An error has occurred. Please try again later.	发生错误。请稍后重试。
+GFxWBID/WBID/AccountCreationFailedTitle	GFxWBID/WBID		Account Creation Failed	账号创建失败
+GFxWBID/WBID/AccountCreationSuccessMsg	GFxWBID/WBID		Congratulations! You’ve signed in to WBPlay.	恭喜！你已登录WBPlay。
+GFxWBID/WBID/AccountCreationSuccessMsgDurango	GFxWBID/WBID		Congratulations! You’ve signed in to WBPlay.	恭喜！你已登录WBPlay。
+GFxWBID/WBID/AccountCreationSuccessMsgOrbis	GFxWBID/WBID		Congratulations! You’ve signed in to WBPlay.	恭喜！你已登录WBPlay。
+GFxWBID/WBID/AccountCreationSuccessMsgPatch1	GFxWBID/WBID		Congratulations! You’ve signed in to WBPlay™. You’ve been awarded the Anime Batman Skin!	恭喜！你已登录WBPlay™。你获得了动漫版蝙蝠侠皮肤！
+GFxWBID/WBID/AccountCreationSuccessMsgPatch1Durango	GFxWBID/WBID		Congratulations! You’ve signed in to WBPlay™. You’ve been awarded the Anime Batman Skin!	恭喜！你已登录WBPlay™。你获得了动漫版蝙蝠侠皮肤！
+GFxWBID/WBID/AccountCreationSuccessMsgPatch1Orbis	GFxWBID/WBID		Congratulations! You’ve signed in to WBPlay™. You’ve been awarded the Anime Batman Skin!	恭喜！你已登录WBPlay™。你获得了动漫版蝙蝠侠皮肤！
+GFxWBID/WBID/AccountCreationSuccessTitle	GFxWBID/WBID		Account Creation Success	账号创建成功
+GFxWBID/WBID/AccountLinkFailedMsg	GFxWBID/WBID		Invalid password or email. If you forgot your password, please visit http://wbplay.wbgames.com/help to reset it.	密码或邮箱无效。如果忘记了密码，请访问 http://wbplay.wbgames.com/help 重置。
+GFxWBID/WBID/AccountLinkFailedTitle	GFxWBID/WBID		Unable to Link Account	无法关联账号
+GFxWBID/WBID/Back	GFxWBID/WBID		Back	返回
+GFxWBID/WBID/Busy	GFxWBID/WBID		Connecting	正在连接
+GFxWBID/WBID/ButtonAcceptPrivacyPolicy	GFxWBID/WBID		Agree	同意
+GFxWBID/WBID/ButtonConfirmRejectBoilerPlate	GFxWBID/WBID		Decline	拒绝
+GFxWBID/WBID/ButtonConfirmRejectPolicy	GFxWBID/WBID		Decline	拒绝
+GFxWBID/WBID/ButtonConfirmSkipForever	GFxWBID/WBID		Skip	跳过
+GFxWBID/WBID/ButtonForgotPassword	GFxWBID/WBID		Forgot Password?	忘记密码？
+GFxWBID/WBID/ButtonGenericContinue	GFxWBID/WBID		OK	确定
+GFxWBID/WBID/ButtonMainCreateWBID	GFxWBID/WBID		Create WBID	创建WBID
+GFxWBID/WBID/ButtonMainRemindNextTime	GFxWBID/WBID		Remind Me Next Time	下次提醒我
+GFxWBID/WBID/ButtonMainSkipForever	GFxWBID/WBID		Skip: Don’t Remind Me	跳过：不再提醒
+GFxWBID/WBID/ButtonMainUseExistingWBID	GFxWBID/WBID		Use Existing WBPlay Account	使用已有的WBPlay账号
+GFxWBID/WBID/ButtonSubmitExistingWBID	GFxWBID/WBID		Continue	继续
+GFxWBID/WBID/ButtonSubmitNewWBID	GFxWBID/WBID		Continue	继续
+GFxWBID/WBID/ChangePassword	GFxWBID/WBID		Change Password	更改密码
+GFxWBID/WBID/CommunityAccountLinkSuccessMsgPatch1	GFxWBID/WBID		Thanks for signing into the Batman Arkham Knight Community site! You’ve been awarded the Zur-En-Arrh Batman Skin!	感谢你登录《蝙蝠侠：阿卡姆骑士》社区网站！你获得了Zur-En-Arrh蝙蝠侠皮肤！
+GFxWBID/WBID/ConfirmAge	GFxWBID/WBID		Enter your age:	输入你的年龄：
+GFxWBID/WBID/ConfirmLoggedInDescription	GFxWBID/WBID		Batman™: Arkham Knight has been linked to your WBID, %s	《蝙蝠侠™：阿卡姆骑士》已关联到你的WBID：%s
+GFxWBID/WBID/ConfirmLoggedInTitle	GFxWBID/WBID		LINKED WBID	已关联的WBID
+GFxWBID/WBID/ConfirmSkipForeverDescription	GFxWBID/WBID		Warner Bros. ID (WBPlay)\nBy linking Batman™: Arkham Knight to WBPlay, you will have access to exclusive community features:\n- Special Online competitions and Challenges\n- Earn Community Reputation\n- Earn Special Rewards	Warner Bros. ID（WBPlay）\n将《蝙蝠侠™：阿卡姆骑士》关联到WBPlay，即可使用专属社区功能：\n- 特别在线比赛和挑战\n- 赢得社区声望\n- 赢得特殊奖励
+GFxWBID/WBID/ConfirmSkipForeverTitle	GFxWBID/WBID		SKIP WBID?	跳过WBID？
+GFxWBID/WBID/ConnectionStatusAgeRestriction	GFxWBID/WBID		Age restricted	年龄受限
+GFxWBID/WBID/ConnectionStatusGameUpdateRequired	GFxWBID/WBID		Game update required	需要更新游戏
+GFxWBID/WBID/ConnectionStatusNotConnected	GFxWBID/WBID		Not Connected	未连接
+GFxWBID/WBID/ConnectionStatusNotSignedIn	GFxWBID/WBID		Not signed in	未登录
+GFxWBID/WBID/ConnectionStatusPending	GFxWBID/WBID		Pending	等待中
+GFxWBID/WBID/ConnectionStatusSignedIn	GFxWBID/WBID		Signed in	已登录
+GFxWBID/WBID/ConnectionStatusTitle	GFxWBID/WBID		Connection Status	连接状态
+GFxWBID/WBID/Create	GFxWBID/WBID		Join WBPlay	加入WBPlay
+GFxWBID/WBID/CreateNewWbidTitle	GFxWBID/WBID		Create New WBPlay Account	创建新的WBPlay账号
+GFxWBID/WBID/Dissociate	GFxWBID/WBID		Dissociate Account	解除账号关联
+GFxWBID/WBID/EnterEmailDesc	GFxWBID/WBID		Please enter your email address.	请输入你的邮箱地址。
+GFxWBID/WBID/EnterPassDesc	GFxWBID/WBID		Please enter your password.	请输入你的密码。
+GFxWBID/WBID/EnvironmentTitle	GFxWBID/WBID		Environment	环境
+GFxWBID/WBID/ForgotPassword	GFxWBID/WBID		Forgot Password	忘记密码
+GFxWBID/WBID/ForgotPasswordEmailMsg	GFxWBID/WBID		You will receive and email shortly with instructions on how to reset the password for your WBPlay account.	你很快会收到一封邮件，说明如何重置你的WBPlay账号密码。
+GFxWBID/WBID/ForgotPasswordEmailTitle	GFxWBID/WBID		Forgot Password Email	忘记密码邮件
+GFxWBID/WBID/GameUpdateRequiredPS4Msg	GFxWBID/WBID		{Network} features disabled due to a required game update. Please update the game and try again.	由于需要更新游戏，{Network}功能已停用。请更新游戏后重试。
+GFxWBID/WBID/GameUpdateRequiredPS4Title	GFxWBID/WBID		Game Update Required	需要更新游戏
+GFxWBID/WBID/GameUpdateRequiredSteamMsg	GFxWBID/WBID		Features are disabled due to a game update being required. Please update the game and try again.	由于需要更新游戏，相关功能已停用。请更新游戏后重试。
+GFxWBID/WBID/GameUpdateRequiredSteamTitle	GFxWBID/WBID		Game Update Required	需要更新游戏
+GFxWBID/WBID/GameUpdateRequiredXB1Msg	GFxWBID/WBID		Features are disabled due to a game update being required. Please update the game and try again.	由于需要更新游戏，相关功能已停用。请更新游戏后重试。
+GFxWBID/WBID/GameUpdateRequiredXB1Title	GFxWBID/WBID		Game Update Required	需要更新游戏
+GFxWBID/WBID/HidePassword	GFxWBID/WBID		Hide Password	隐藏密码
+GFxWBID/WBID/HydraStatusConnected	GFxWBID/WBID		Connected	已连接
+GFxWBID/WBID/HydraStatusNotConnected	GFxWBID/WBID		Not connected	未连接
+GFxWBID/WBID/HydraStatusTitle	GFxWBID/WBID		Hydra Status	Hydra状态
+GFxWBID/WBID/IncompleteConfirmDetails	GFxWBID/WBID		Please confirm your password to continue.	请确认你的密码后继续。
+GFxWBID/WBID/IncompleteCreateNewDetails	GFxWBID/WBID		Please enter your email address and a password to continue.	请输入你的邮箱地址和密码后继续。
+GFxWBID/WBID/IncompleteResetPasswordDetails	GFxWBID/WBID		Please enter your WBID email address to continue.	请输入你的WBID邮箱地址后继续。
+GFxWBID/WBID/IncompleteSignInDetails	GFxWBID/WBID		Please enter your WBID email address and password to continue.	请输入你的WBID邮箱地址和密码后继续。
+GFxWBID/WBID/IncompleteSignInTitle	GFxWBID/WBID		NOT COMPLETE	未填写完整
+GFxWBID/WBID/IneligibleAgeMsg	GFxWBID/WBID		Unable to create a WBPlay account due to your age. Please visit http://www.wbplay.com/help for more information.	由于你的年龄，无法创建WBPlay账号。更多信息请访问 http://www.wbplay.com/help
+GFxWBID/WBID/IneligibleAgePS4Msg	GFxWBID/WBID		{Network} features disable due to Parental Restrictions.	由于家长限制，{Network}功能已停用。
+GFxWBID/WBID/IneligibleAgeTitle	GFxWBID/WBID		Ineligible Age	年龄不符合要求
+GFxWBID/WBID/IneligibleRegionMsg	GFxWBID/WBID		Sorry, we cannot create a WBPlay account for your region.	抱歉，我们无法为你所在的地区创建WBPlay账号。
+GFxWBID/WBID/IneligibleRegionTitle	GFxWBID/WBID		Ineligible Region	地区不符合要求
+GFxWBID/WBID/InvalidAgeEmpty	GFxWBID/WBID		Please enter your age to proceed.	请输入你的年龄后继续。
+GFxWBID/WBID/InvalidAgeFormatDescription	GFxWBID/WBID		Date of birth must be in the format ’MMDDYYYY’	出生日期的格式必须为“MMDDYYYY”（月日年）
+GFxWBID/WBID/InvalidAgeFormatDescriptionUK	GFxWBID/WBID		Date of birth must be in the format ’DDMMYYYY’	出生日期的格式必须为“DDMMYYYY”（日月年）
+GFxWBID/WBID/InvalidAgeFormatTitle	GFxWBID/WBID		INVALID DATE OF BIRTH	出生日期无效
+GFxWBID/WBID/InvalidEmailDescription	GFxWBID/WBID		The email address you have entered is not a valid email address.	你输入的不是有效的邮箱地址。
+GFxWBID/WBID/InvalidEmailTitle	GFxWBID/WBID		EMAIL ADDRESS INVALID	邮箱地址无效
+GFxWBID/WBID/InvalidPasswordDescription	GFxWBID/WBID		"Password must be 6-32 characters including letters and numbers.\nExamples are “42Entity8Thematic"", “Repaint13013"", “1604Reforestation”"	密码必须为6-32个字符，并包含字母和数字。\n例如“42Entity8Thematic”、“Repaint13013”、“1604Reforestation”
+GFxWBID/WBID/InvalidPasswordTitle	GFxWBID/WBID		INVALID PASSWORD	密码无效
+GFxWBID/WBID/LegalDownloadFailedMsg	GFxWBID/WBID		Unable to retrieve the Terms of Service and Privacy Policy for WBPlay. Please try again later.	无法获取WBPlay的服务条款和隐私政策。请稍后重试。
+GFxWBID/WBID/LegalDownloadFailedTitle	GFxWBID/WBID		Download Failed	下载失败
+GFxWBID/WBID/Link	GFxWBID/WBID		Sign in with WBPlay Account	使用WBPlay账号登录
+GFxWBID/WBID/MainMenuBodyLinked	GFxWBID/WBID		You are already linked to a WBPlay account.	你已关联WBPlay账号。
+GFxWBID/WBID/MainMenuBodyUnLinked	GFxWBID/WBID		By signing into WBPlay in Batman: Arkham Knight, you gain access to exclusive bonus content!	在《蝙蝠侠：阿卡姆骑士》中登录WBPlay，即可获得专属奖励内容！
+GFxWBID/WBID/MainMenuBodyUnLinkedPatch1	GFxWBID/WBID		Sign into WBPlay™ in Batman: Arkham Knight to receive the Anime Batman Skin and gain access to future exclusive bonus content!	在《蝙蝠侠：阿卡姆骑士》中登录WBPlay™，即可获得动漫版蝙蝠侠皮肤，以及今后的专属奖励内容！
+GFxWBID/WBID/MainMenuDescription	GFxWBID/WBID		Warner Bros. ID (WBID)\nBy signing into WBPlay in Batman: Arkham Knight, you gain access to exclusive bonus content!	Warner Bros. ID（WBID）\n在《蝙蝠侠：阿卡姆骑士》中登录WBPlay，即可获得专属奖励内容！
+GFxWBID/WBID/MainMenuTitle	GFxWBID/WBID		WBPlay	WBPlay
+GFxWBID/WBID/NetworkDebug	GFxWBID/WBID		WBPlay Network Status	WBPlay网络状态
+GFxWBID/WBID/NetworkErrorDescription	GFxWBID/WBID		There was an error connecting to the network. Please try again from the Main Menu	连接网络时发生错误。请从主菜单重试
+GFxWBID/WBID/NetworkErrorTitle	GFxWBID/WBID		NETWORK CONNECTION ERROR	网络连接错误
+GFxWBID/WBID/NewUserPP	GFxWBID/WBID		Privacy Policy	隐私政策
+GFxWBID/WBID/NewUserPrivacyPolicy	GFxWBID/WBID		PRIVACY POLICY	隐私政策
+GFxWBID/WBID/NewUserTOS	GFxWBID/WBID		Terms of Service	服务条款
+GFxWBID/WBID/NotConnectedInternetMsg	GFxWBID/WBID		Steam online features require an internet connection. Please reconnect and try again.	Steam在线功能需要互联网连接。请重新连接后重试。
+GFxWBID/WBID/NotconnectedInternetTitle	GFxWBID/WBID		Not Connected to Internet	未连接互联网
+GFxWBID/WBID/NotConnectedPS4Msg	GFxWBID/WBID		The connection to {Network} has been lost. Please check your internet connection.	与{Network}的连接已断开。请检查你的互联网连接。
+GFxWBID/WBID/NotConnectedPS4Title	GFxWBID/WBID		Not Connected to {Network}	未连接到{Network}
+GFxWBID/WBID/NotConnectedSteamMsg	GFxWBID/WBID		You are not connected to Steam.	你没有连接到Steam。
+GFxWBID/WBID/NotConnectedSteamTitle	GFxWBID/WBID		Not Connected to Steam	未连接到Steam
+GFxWBID/WBID/NotConnectedXB1Msg	GFxWBID/WBID		Xbox Live features require an internet connection. Please reconnect and try again.	Xbox Live功能需要互联网连接。请重新连接后重试。
+GFxWBID/WBID/NotConnectedXB1Title	GFxWBID/WBID		Not Connected to Xbox Live	未连接到Xbox Live
+GFxWBID/WBID/NotSignedInPS4Msg	GFxWBID/WBID		You are not signed in to a Sony Entertainment Network account.	你没有登录Sony Entertainment Network账号。
+GFxWBID/WBID/NotSignedInPS4Title	GFxWBID/WBID		Not Signed In to {Network}	未登录{Network}
+GFxWBID/WBID/NotSignedInSteamMsg	GFxWBID/WBID		You must be signed into Steam to use this feature. Please sign in and try again.	必须登录Steam才能使用此功能。请登录后重试。
+GFxWBID/WBID/NotSignedInSteamTitle	GFxWBID/WBID		Not Signed into a Steam Account	未登录Steam账号
+GFxWBID/WBID/NotSignedInXB1Msg	GFxWBID/WBID		You are not signed in to an Xbox One Profile	你没有登录Xbox One档案
+GFxWBID/WBID/NotSignedInXB1Title	GFxWBID/WBID		Not Signed In to Xbox Profile	未登录Xbox档案
+GFxWBID/WBID/PasswordFieldEmpty	GFxWBID/WBID		PASSWORD FIELD EMPTY	密码为空
+GFxWBID/WBID/PasswordMismatchDescription	GFxWBID/WBID		Please re-enter your password twice successfully.	请重新输入两次相同的密码。
+GFxWBID/WBID/PasswordMismatchTitle	GFxWBID/WBID		PASSWORDS DON’T MATCH	两次密码不一致
+GFxWBID/WBID/PasswordResetDescription	GFxWBID/WBID		If “%s” is a registered WBID, a message has been sent to you with instructions for resetting your password.	如果“%s”是已注册的WBID，我们已向你发送重置密码的说明。
+GFxWBID/WBID/PasswordResetTitle	GFxWBID/WBID		PASSWORD RESET	重置密码
+GFxWBID/WBID/PleaseWait	GFxWBID/WBID		Please Wait	请稍候
+GFxWBID/WBID/PleaseWaitWBID	GFxWBID/WBID		Connecting to WBPlay. Please try again in a moment.	正在连接WBPlay。请稍后重试。
+GFxWBID/WBID/PrivacyPolicyPS4Msg	GFxWBID/WBID		Accepting this agreement will link your Sony Entertainment Network account to your WBPlay account. In order to do so, we will obtain your Online ID from PlayStation™Network, transfer it to the US, and use it in accordance with our privacy policy.	接受此协议后，你的Sony Entertainment Network账号将与你的WBPlay账号关联。为此，我们会从PlayStation™Network获取你的在线ID，将其传送至美国，并按照我们的隐私政策使用。
+GFxWBID/WBID/ReceiveEmails	GFxWBID/WBID		Receive news and updates from WB	接收WB的新闻和更新信息
+GFxWBID/WBID/RejectBoilerPlateDescription	GFxWBID/WBID		If you do not accept, WBID cannot be enabled.	如果不接受，将无法启用WBID。
+GFxWBID/WBID/RejectBoilerPlateTitle	GFxWBID/WBID		DECLINE?	拒绝？
+GFxWBID/WBID/RejectPrivacyPolicyFirstTimeDescription	GFxWBID/WBID		If you do not accept the Privacy Policy, WBID will be disabled.	如果不接受隐私政策，WBID将被停用。
+GFxWBID/WBID/RejectPrivacyPolicyFirstTimeTitle	GFxWBID/WBID		DECLINE PRIVACY POLICY?	拒绝隐私政策？
+GFxWBID/WBID/RejectPrivacyPolicyUpdateDescription	GFxWBID/WBID		If you do not accept the Privacy Policy update, WBID will be disabled.	如果不接受隐私政策的更新，WBID将被停用。
+GFxWBID/WBID/RejectPrivacyPolicyUpdateTitle	GFxWBID/WBID		DECLINE PRIVACY POLICY UPDATE?	拒绝隐私政策的更新？
+GFxWBID/WBID/RemindEmailVerificationDescription	GFxWBID/WBID		"Be sure to confirm your email address “%s"". If you need to change this, go to www.batmanarkhamcity.com."	请务必确认你的邮箱地址“%s”。如需更改，请前往 www.batmanarkhamcity.com。
+GFxWBID/WBID/RemindEmailVerificationTitle	GFxWBID/WBID		EMAIL REMINDER	邮箱提醒
+GFxWBID/WBID/ResendEmail	GFxWBID/WBID		Re-send Email	重新发送邮件
+GFxWBID/WBID/ResendEmailMsg	GFxWBID/WBID		You will receive a Reset Password email if an account exists with [email address]. Follow the instructions in the email to reset your password. \nIf you do not receive a Reset Password email within the next couple hours, please check your Junk E-mail folder and ensure WBGames.com is on your safe sender list. If you still do not receive the email afterwards, the account might not exist. Please contact WB Games support at http://support.wbgames.com for further assistance.	如果[邮箱地址]对应的账号存在，你会收到一封重置密码的邮件。请按照邮件中的说明重置密码。\n如果几个小时内没有收到重置密码的邮件，请检查垃圾邮件文件夹，并确保WBGames.com在你的安全发件人名单中。如果之后仍未收到邮件，该账号可能不存在。请通过 http://support.wbgames.com 联系WB Games客服，获取进一步帮助。
+GFxWBID/WBID/ResendEmailTitle	GFxWBID/WBID		Re-send Email	重新发送邮件
+GFxWBID/WBID/Scroll	GFxWBID/WBID		Scroll	滚动
+GFxWBID/WBID/Select	GFxWBID/WBID		Select	选择
+GFxWBID/WBID/ServiceUnavailableMsg	GFxWBID/WBID		The WBPlay service is not available at this time. Please try again later.	WBPlay服务目前不可用。请稍后重试。
+GFxWBID/WBID/ServiceUnavailableTitle	GFxWBID/WBID		Service Unavailable	服务不可用
+GFxWBID/WBID/TextfieldEmail	GFxWBID/WBID		Email Address:	邮箱地址：
+GFxWBID/WBID/TextfieldPassword	GFxWBID/WBID		Enter Password:	输入密码：
+GFxWBID/WBID/TextfieldPasswordConfirm	GFxWBID/WBID		Confirm Password:	确认密码：
+GFxWBID/WBID/TitleWBIDOptions	GFxWBID/WBID		WBPlay Account Options	WBPlay账号选项
+GFxWBID/WBID/UnderageDescription	GFxWBID/WBID		We are sorry, but you don’t qualify for a Warner Bros. ID account at this time.	很抱歉，你目前不符合注册Warner Bros. ID账号的条件。
+GFxWBID/WBID/UnderageTitle	GFxWBID/WBID		UNDERAGE NOTIFICATION	未达年龄通知
+GFxWBID/WBID/Unlink	GFxWBID/WBID		Unlink WBPlay Account	取消关联WBPlay账号
+GFxWBID/WBID/UnlinkConfirmMsg	GFxWBID/WBID		Are you sure you want to unlink your WBPlay account?	确定要取消关联你的WBPlay账号吗？
+GFxWBID/WBID/UnlinkConfirmTitle	GFxWBID/WBID		Confirm Unlink	确认取消关联
+GFxWBID/WBID/UnlinkFailedMsg	GFxWBID/WBID		Account failed to Unlink	取消关联账号失败
+GFxWBID/WBID/UnlinkFailedTitle	GFxWBID/WBID		Unlink Failed	取消关联失败
+GFxWBID/WBID/UnlinkOfferMsg	GFxWBID/WBID		Would you like to unlink the following WBPlay account?	要取消关联以下WBPlay账号吗？
+GFxWBID/WBID/UnlinkSuccessMsg	GFxWBID/WBID		Your account was successfully unlinked.	你的账号已成功取消关联。
+GFxWBID/WBID/UnlinkSuccessTitle	GFxWBID/WBID		Unlink Success	取消关联成功
+GFxWBID/WBID/UpdatedPrivacyPolicy	GFxWBID/WBID		PRIVACY POLICY UPDATE	隐私政策更新
+GFxWBID/WBID/UseExistingDescription	GFxWBID/WBID		Please enter your WBID email address and password to create a Batman™: Arkham Knight community profile.	请输入你的WBID邮箱地址和密码，创建《蝙蝠侠™：阿卡姆骑士》社区档案。
+GFxWBID/WBID/UseExistingTitle	GFxWBID/WBID		USE EXISTING WBPlay ACCOUNT	使用已有的WBPlay账号
+GFxWBID/WBID/WBIDAssociationNotifyDescription	GFxWBID/WBID		Congratulations, Batman™: Arkham Knight has been successfully linked to your WBID!\n\nIf you have already verified your WBID email address, you now have access to all of the WBID benefits!	恭喜，《蝙蝠侠™：阿卡姆骑士》已成功关联到你的WBID！\n\n如果你已验证WBID邮箱地址，现在就能享受WBID的所有权益！
+GFxWBID/WBID/WBIDAssociationNotifyTitle	GFxWBID/WBID		WBID ASSOCIATION NOTIFY	WBID关联通知
+GFxWBID/WBID/WBIDCreatedDescription	GFxWBID/WBID		Congratulations, your WBID was successfully created! A message has been sent to your WBID email address. Click on the link within to complete your community website profile and earn your exclusive reward.	恭喜，你的WBID已创建成功！我们已向你的WBID邮箱发送了一封邮件。请点击其中的链接，完成你的社区网站档案，并领取专属奖励。
+GFxWBID/WBID/WBIDCreatedTitle	GFxWBID/WBID		WBID CREATION SUCCESSFUL	WBID创建成功
+GFxWBID/WBID/WBIDNotFoundDescription	GFxWBID/WBID		Your WBID could not be verified. Please check your email address and/or password and try again.	无法验证你的WBID。请检查你的邮箱地址和密码，然后重试。
+GFxWBID/WBID/WBIDNotFoundTitle	GFxWBID/WBID		WBID ASSOCIATION FAIL	WBID关联失败
+GFxWBID/WBID/WBIDTitle	GFxWBID/WBID		WBID	WBID
+GFxWBID/WBID/WBPlayCodeTitle	GFxWBID/WBID		WBPlay Code	WBPlay代码
+GFxWBID/WBID/WBPlayGenericErrorMsg	GFxWBID/WBID		An error has occurred. Please try again later.	发生错误。请稍后重试。
+GFxWBID/WBID/WBPlayGenericErrorTitle	GFxWBID/WBID		WBPlay	WBPlay
+GFxWBID/WBID/WBPlayStatusDisabledByKillSwitch	GFxWBID/WBID		Disabled by killswitch	已被远程停用
+GFxWBID/WBID/WBPlayStatusDisabledFailedToInitialize	GFxWBID/WBID		Failed to initialize	初始化失败
+GFxWBID/WBID/WBPlayStatusDisabledIneligibleAge	GFxWBID/WBID		Ineligible age	年龄不符合要求
+GFxWBID/WBID/WBPlayStatusDisabledIneligibleRegion	GFxWBID/WBID		Ineligible region	地区不符合要求
+GFxWBID/WBID/WBPlayStatusDisabledNoHydra	GFxWBID/WBID		Hydra disabled	Hydra已停用
+GFxWBID/WBID/WBPlayStatusGameUpdateRequired	GFxWBID/WBID		Game update required	需要更新游戏
+GFxWBID/WBID/WBPlayStatusInitializing	GFxWBID/WBID		Initializing	正在初始化
+GFxWBID/WBID/WBPlayStatusInvalid	GFxWBID/WBID		Invalid	无效
+GFxWBID/WBID/WBPlayStatusNotConnected	GFxWBID/WBID		Not Connected	未连接
+GFxWBID/WBID/WBPlayStatusNotSignedIn	GFxWBID/WBID		Not signed in	未登录
+GFxWBID/WBID/WBPlayStatusOffline	GFxWBID/WBID		Offline	离线
+GFxWBID/WBID/WBPlayStatusOfflineButReadyForLinking	GFxWBID/WBID		Ready for linking	可以关联
+GFxWBID/WBID/WBPlayStatusOnline	GFxWBID/WBID		Online	在线
+GFxWBID/WBID/WBPlayStatusServiceUnavailable	GFxWBID/WBID		Service unavailable	服务不可用
+GFxWBID/WBID/WBPlayStatusTitle	GFxWBID/WBID		WBPlay Status	WBPlay状态
+GFxWBID/WBID/WBPlaySuccessTitle	GFxWBID/WBID		WBPlay Success	WBPlay成功
+GFxWBID/WBID/WBPlayWBIDNotFoundMsg	GFxWBID/WBID		The email address you have entered is not a valid WBPlay account.	你输入的邮箱地址不是有效的WBPlay账号。
+GFxWBID/WBID/WBPlayWBIDNotFoundTitle	GFxWBID/WBID		WBPlay	WBPlay
+GFxWBID/WBPlay/ManageAccount	GFxWBID/WBPlay		Manage Account	管理账号
+GFxWBID/WBPlay/NotSignedIn	GFxWBID/WBPlay		NOT SIGNED IN	未登录
+GFxWBID/WBPlay/SignedIn	GFxWBID/WBPlay		SIGNED IN	已登录
+GFxWBID/WBPlay/SignIn	GFxWBID/WBPlay		Sign In to WBPlay	登录WBPlay
+GFxWBID/WBPlay/SignInToClaim	GFxWBID/WBPlay		Sign In to Claim Reward	登录后领取奖励
+GFxWBID/WBPlay/TryAgain	GFxWBID/WBPlay		Try Again	重试
+GFxWBID/WBPlay/WBPlay	GFxWBID/WBPlay		WBPlay	WBPlay

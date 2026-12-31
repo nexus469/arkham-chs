@@ -1,0 +1,372 @@
+id	scene	speaker	en	zh
+Main_Ch04_S01_Stagg_C1_Drone_Intro_01	main_ch04_s01_stagg_c1_drone_intro	民兵	Does it work?	它能用吗？
+Main_Ch04_S01_Stagg_C1_Drone_Intro_02	main_ch04_s01_stagg_c1_drone_intro	民兵	Of course it works.	当然能用。
+Main_Ch04_S01_Stagg_C1_Drone_Intro_03	main_ch04_s01_stagg_c1_drone_intro	民兵	I’ve never seen anything like it.	我从没见过这种东西。
+Main_Ch04_S01_Stagg_C1_Drone_Intro_04	main_ch04_s01_stagg_c1_drone_intro	民兵	That’s because it’s new. State of the art drone technology.	因为它是新的。最尖端的无人机技术。
+Main_Ch04_S01_Stagg_C1_Drone_Intro_05	main_ch04_s01_stagg_c1_drone_intro	民兵	What can it do?	它有什么本事？
+Main_Ch04_S01_Stagg_C1_Drone_Intro_06	main_ch04_s01_stagg_c1_drone_intro	民兵	We went over this in the briefing. The controller - that’s me - operates the drone from a remote position. The onboard software allows for independent targeting of up to 3 hostiles.	简报上都讲过了。由操控员，也就是我，在远处操作无人机。机载软件最多能独立锁定3个敌人。
+Main_Ch04_S01_Stagg_C1_Drone_Intro_07	main_ch04_s01_stagg_c1_drone_intro	民兵	3? I thought we just need to target Batman?	3个？我还以为目标只有蝙蝠侠呢？
+Main_Ch04_S01_Stagg_C1_Drone_Intro_08	main_ch04_s01_stagg_c1_drone_intro	民兵	Correct. The other two are just a bonus. Now, watch and learn.	没错。另外两个是赠送的。好了，看好了，学着点。
+Main_Ch04_S01_Stagg_C1_Drone_Hover_Idle_01	main_ch04_s01_stagg_c1_drone_hover_idle	民兵	The onboard CPU creates a unique and un-hackable network. This device is the only thing that can pass control information back.	机载处理器会建立一个独一无二、无法入侵的网络。只有这台设备能把控制信息传回去。
+Main_Ch04_S01_Stagg_C1_Drone_Hover_Idle_02	main_ch04_s01_stagg_c1_drone_hover_idle	民兵	Then aren’t you the weak link?	那你不就成了薄弱环节？
+Main_Ch04_S01_Stagg_C1_Drone_Hover_Idle_03	main_ch04_s01_stagg_c1_drone_hover_idle	民兵	There is nothing weak about me.	我浑身上下没一处薄弱。
+Main_Ch04_S01_Stagg_C1_Drone_Hover_Attack_01	main_ch04_s01_stagg_c1_drone_hover_attack	民兵	Hey! What are you doing?	嘿！你干什么？
+Main_Ch04_S01_Stagg_C1_Drone_Hover_Attack_02	main_ch04_s01_stagg_c1_drone_hover_attack	民兵	Just giving you a little demonstration. As you can see, the targeting and manoeuvrability systems are almost perfect.	给你们演示一下。你们看，瞄准系统和机动系统几乎完美。
+Main_Ch04_S01_Stagg_C1_Drone_Hover_Attack_04	main_ch04_s01_stagg_c1_drone_hover_attack	民兵	Take a look. The light is white. That’s good. That means it’s just identified you as a friendly. In this mode you are safe. Just remember. When the light is red, you become a target.	看。灯是白的。这就对了。说明它刚把你识别为友军。这种模式下你是安全的。记住，灯变红的时候，你就成了目标。
+Main_Ch04_S01_Stagg_C1_Drone_Hover_Attack_05	main_ch04_s01_stagg_c1_drone_hover_attack	民兵	And what are we supposed to do then?!	那时候咱们该怎么办？！
+Main_Ch04_S01_Stagg_C1_Drone_Hover_Attack_06	main_ch04_s01_stagg_c1_drone_hover_attack	民兵	Then you stay out of its way.	那你就别挡它的道。
+Main_Ch04_S01_Stagg_C1_Drone_Red_01	main_ch04_s01_stagg_c1_drone_red	民兵	You see that? The light’s gone red.	你看见没有？灯变红了。
+Main_Ch04_S01_Stagg_C1_Drone_Red_02	main_ch04_s01_stagg_c1_drone_red	民兵	That’s bad, right? You said something about ’hostiles’.	这可不妙，对吧？你刚才说什么“敌人”来着。
+Main_Ch04_S01_Stagg_C1_Drone_Red_03	main_ch04_s01_stagg_c1_drone_red	民兵	It’s er… it’s nothing, it’s supposed to do that. It’s calibrating.	这个，呃……没事，本来就该这样。它在校准。
+Main_Ch04_S01_Stagg_C1_Drone_Red_04	main_ch04_s01_stagg_c1_drone_red	民兵	You know what you’re doing with that thing?	那玩意儿你到底会不会用？
+Main_Ch04_S01_Stagg_C1_Drone_Red_05	main_ch04_s01_stagg_c1_drone_red	民兵	Of course I do. I took the damn course remember.	我当然会。我可是上过那该死的课的，记得吧。
+Main_Ch04_S01_Stagg_C1_Bm_Try_Door_01	main_ch04_s01_stagg_c1_bm_try_door	斯塔格电脑	FINGERPRINTS NOT RECOGNIZED. ACCESS DENIED.	无法识别指纹。拒绝访问。
+Main_Ch04_S01_Stagg_C1_Stagg_Speech_01	main_ch04_s01_stagg_c1_stagg_speech	西蒙·斯塔格	Welcome. My name is Simon Stagg, CEO of Stagg Enterprises, and I’m going to make the world a better place.	欢迎。我是西蒙·斯塔格，斯塔格企业首席执行官，我要让世界变得更美好。
+Main_Ch04_S01_Stagg_C1_Stagg_Speech_02	main_ch04_s01_stagg_c1_stagg_speech	西蒙·斯塔格	Stagg Enterprises has existed at the forefront of biomedical research for two decades. And we’ve come here, to Gotham City, to showcase our vision for a safer, cleaner, healthier world.	二十年来，斯塔格企业一直走在生物医学研究的最前沿。我们来到哥谭市，是为了展示我们的愿景：一个更安全、更清洁、更健康的世界。
+Main_Ch04_S01_Stagg_C1_Stagg_Speech_03	main_ch04_s01_stagg_c1_stagg_speech	西蒙·斯塔格	If you’ve been invited onto one of my clean energy airships it’s because you’re a gifted researcher who might find a place for his or herself within our organization. Or perhaps you’re an investor we believe to be blessed with the clarity of vision necessary to see the impact our many innovations could have.	您受邀登上我的清洁能源飞艇，也许因为您是一位有天赋的研究者，有望在我们的机构中找到自己的位置。又或者您是一位投资者，我们相信您独具慧眼，能看到我们的众多创新将带来怎样的影响。
+Main_Ch04_S01_Stagg_C1_Stagg_Speech_04	main_ch04_s01_stagg_c1_stagg_speech	西蒙·斯塔格	On board these very ships, for instance, you’ll see proof of our airborne inoculation and treatment program - technology that allows us to deliver vast quantities of medicine to hundreds of thousands of patients at the push of a button.	比如，就在这两艘飞艇上，您将亲眼见证我们的空中接种与治疗计划。有了这项技术，只需按下一个按钮，就能将大量药物送到数十万患者身边。
+Main_Ch04_S01_Stagg_C1_Stagg_Speech_05	main_ch04_s01_stagg_c1_stagg_speech	西蒙·斯塔格	So please, enjoy your visit. All I request is that you stay with your designated guide. Guests who leave their group will be detained until we land. Thank you.	那么，请尽情参观。我只有一个要求：请跟随为您指定的向导。擅自离队的宾客将被扣留，直至降落。谢谢。
+Main_Ch04_S01_Stagg_C1_Bm_Alf_Dead_Workers_01	main_ch04_s01_stagg_c1_bm_alf_dead_workers	阿尔弗雷德	I see you have found your way in, sir. Any sign of Mister Stagg?	看来您找到进去的路了，先生。有斯塔格先生的踪影吗？
+Main_Ch04_S01_Stagg_C1_Bm_Alf_Dead_Workers_02	main_ch04_s01_stagg_c1_bm_alf_dead_workers	蝙蝠侠	Not yet. But the Arkham Knight and Scarecrow’s forces have moved through this place, killing everyone.	还没有。但阿卡姆骑士和稻草人的部队扫荡过这里，见人就杀。
+Main_Ch04_S01_Stagg_C1_Bm_Alf_Dead_Workers_03	main_ch04_s01_stagg_c1_bm_alf_dead_workers	阿尔弗雷德	They must be there for a reason, sir. What are they planning?	他们去那儿肯定有原因，先生。他们在计划什么？
+Main_Ch04_S01_Stagg_C1_Bm_Alf_Dead_Workers_04	main_ch04_s01_stagg_c1_bm_alf_dead_workers	蝙蝠侠	Barbara’s the priority. When she’s safe, I’ll deal with them.	先救芭芭拉。等她安全了，我再对付他们。
+Main_Ch04_S01_Stagg_C1_Bm_Alf_Dead_Workers_05	main_ch04_s01_stagg_c1_bm_alf_dead_workers	阿尔弗雷德	But, sir… You have the chance to end this now. Capture Scarecrow and you can save the whole city. It’s what Miss Gordon would want.	可是，先生……您现在就有机会结束这一切。抓住稻草人，您就能拯救整座城市。戈登小姐也会这么希望的。
+Main_Ch04_S01_Stagg_C1_Bm_Alf_Dead_Workers_06	main_ch04_s01_stagg_c1_bm_alf_dead_workers	蝙蝠侠	I’m not losing anyone else, Alfred.	我不会再失去任何人了，阿尔弗雷德。
+Main_Ch04_S01_Stagg_C1_Start_Rocking_01	main_ch04_s01_stagg_c1_start_rocking	小丑	Oh, Bats, you rock my world!	哦，蝙蝠仔，你真让我神魂颠倒！
+Main_Ch04_S01_Stagg_C1_Jk_Hatch_Bypass_02	main_ch04_s01_stagg_c1_jk_hatch_bypass	小丑	What have we here? A way out? Nothing gets past you, Bats. That’s exactly the kind of initiative we need if we’re going to find Barbara. Unless you just accidentally rolled her off the side of this airship… I’m sure she’s fine.	瞧瞧这是什么？出路？什么都逃不过你的眼睛，蝙蝠仔。咱们想找到芭芭拉，靠的就是这股主动劲儿。除非你刚才不小心把她从飞艇边上滚下去了……她肯定没事的。
+Main_Ch04_S01_Stagg_C1_Brute_Taunt_03	main_ch04_s01_stagg_c1_brute_taunt	民兵壮汉	I’ve been waiting for a shot at you, Batman. Come on! I’ll cut you to shreds!	我一直等着收拾你呢，蝙蝠侠。来啊！我要把你撕成碎片！
+Main_Ch04_S03_Stagg_B1_Stagg_Beat_Intro_01	main_ch04_s03_stagg_b1_stagg_beat_intro	民兵	Where are the files?!	文件在哪儿？！
+Main_Ch04_S03_Stagg_B1_Stagg_Beat_Intro_02	main_ch04_s03_stagg_b1_stagg_beat_intro	西蒙·斯塔格	I’m… not telling… you!	我……不会……告诉你！
+Main_Ch04_S03_Stagg_B1_Stagg_Beat_Intro_03	main_ch04_s03_stagg_b1_stagg_beat_intro	民兵	You want us to cut off your fingers? I don’t mind. We start with the fingers and see how high we go before you tell us.	想让我们切掉你的手指吗？我无所谓。我们就从手指开始，看看要切到哪儿你才肯说。
+Main_Ch04_S03_Stagg_B1_Stagg_Beat_Intro_04	main_ch04_s03_stagg_b1_stagg_beat_intro	西蒙·斯塔格	Please!	求求你！
+Main_Ch04_S03_Stagg_B1_Stagg_Beat_Intro_05	main_ch04_s03_stagg_b1_stagg_beat_intro	民兵	We will find them, you know? We’ve got crews tearing this place apart. Longer it takes… the more you hurt. Choice is yours.	你知道我们早晚会找到的，对吧？我们的人正把这地方翻个底朝天。时间拖得越久……你就越疼。你自己选。
+Main_Ch04_S03_Stagg_B1_Stagg_Beat_Intro_06	main_ch04_s03_stagg_b1_stagg_beat_intro	西蒙·斯塔格	He can’t have them! They’re mine.	不能给他！那些是我的。
+Main_Ch04_S03_Stagg_B1_Stagg_Beat_Intro_07	main_ch04_s03_stagg_b1_stagg_beat_intro	民兵	Correction. Were yours. Soon they’ll be Scarecrow’s and you’ll be dead. You just need to decide how many pieces get buried.	纠正一下。曾经是你的。很快就是稻草人的了，而你会是个死人。你只需要决定，埋的时候分成几块。
+Main_Ch04_S03_Stagg_B1_Stagg_Beat_Intro_08	main_ch04_s03_stagg_b1_stagg_beat_intro	民兵	You! Hit Mister Stagg some more. See if you can help him remember where he put those files.	你！再揍斯塔格先生几下。看你能不能帮他想起来，文件放哪儿了。
+Main_Ch04_S03_Stagg_B1_Stagg_Beat_Intro_09	main_ch04_s03_stagg_b1_stagg_beat_intro	民兵	Yes, sir!	遵命！
+Main_Ch04_S03_Stagg_B1_Bm_Arrive_01	main_ch04_s03_stagg_b1_bm_arrive	西蒙·斯塔格	Batman! Thank God you’re here!	蝙蝠侠！谢天谢地，你来了！
+Main_Ch04_S04_Stagg_B1_Bm_Stagg_Conv_01	main_ch04_s04_stagg_b1_bm_stagg_conv	西蒙·斯塔格	Thank you! They were going to kill me.	谢谢你！他们要杀我。
+Main_Ch04_S04_Stagg_B1_Bm_Stagg_Conv_02	main_ch04_s04_stagg_b1_bm_stagg_conv	蝙蝠侠	Why? What did you do?	为什么？你做了什么？
+Main_Ch04_S04_Stagg_B1_Bm_Stagg_Conv_03	main_ch04_s04_stagg_b1_bm_stagg_conv	西蒙·斯塔格	Nothing! These animals came in and just started shooting.	什么也没做！这帮畜生一进来就开枪。
+Main_Ch04_S04_Stagg_B1_Bm_Stagg_Conv_04	main_ch04_s04_stagg_b1_bm_stagg_conv	蝙蝠侠	They were collecting those cylinders.	他们在收集那些圆筒。
+Main_Ch04_S04_Stagg_B1_Bm_Stagg_Conv_05	main_ch04_s04_stagg_b1_bm_stagg_conv	西蒙·斯塔格	Nimbus generators. A totally clean power cell technology we’ve been developing.	雨云发生器。我们正在开发的一种完全清洁的能量电池技术。
+Main_Ch04_S04_Stagg_B1_Bm_Stagg_Conv_06	main_ch04_s04_stagg_b1_bm_stagg_conv	蝙蝠侠	Where’s Scarecrow?	稻草人在哪儿？
+Main_Ch04_S04_Stagg_B1_Bm_Stagg_Conv_07	main_ch04_s04_stagg_b1_bm_stagg_conv	西蒙·斯塔格	He’s on the second airship.	他在第二艘飞艇上。
+Main_Ch04_S04_Stagg_B1_Bm_Stagg_Conv_08	main_ch04_s04_stagg_b1_bm_stagg_conv	蝙蝠侠	Did he have anyone with him?	他有没有带着什么人？
+Main_Ch04_S04_Stagg_B1_Bm_Stagg_Conv_09	main_ch04_s04_stagg_b1_bm_stagg_conv	西蒙·斯塔格	Oh, you mean Barbara Gordon.	哦，你说的是芭芭拉·戈登。
+Main_Ch04_S04_Stagg_B1_Bm_Stagg_Conv_10	main_ch04_s04_stagg_b1_bm_stagg_conv	小丑	I think we both know she’s probably dead, don’t we, Bats?	咱俩都知道，她八成已经死了，对吧，蝙蝠仔？
+Main_Ch04_S04_Stagg_B1_J_Post_Push_Comment_01	main_ch04_s04_stagg_b1_j_post_push_comment	小丑	Nearly, Bats. I could feel you losing control there. A little more of that delicious fear gas and it will be all over. For you.	差一点，蝙蝠仔。我感觉得到，你快控制不住了。那美味的恐惧毒气再来一点，一切就都结束了。对你来说。
+Main_Ch04_S03_Stagg_B1_Stagg_Help_02	main_ch04_s03_stagg_b1_stagg_help	民兵	Target is secured. We’re bringing him to Ark 2, over.	目标已控制。我们正带他去方舟2号，完毕。
+Main_Ch04_S03_Stagg_B1_Stagg_Help_03	main_ch04_s03_stagg_b1_stagg_help	西蒙·斯塔格	Batman! No!	蝙蝠侠！不！
+Main_Ch04_S03_Stagg_B1_Stagg_Help_04	main_ch04_s03_stagg_b1_stagg_help	民兵	Quiet!	闭嘴！
+Main_Ch04_S03_Stagg_B1_Stagg_Help_05	main_ch04_s03_stagg_b1_stagg_help	民兵	Wave goodbye, that’s the last time you’ll see him.	挥手道别吧，你再也见不到他了。
+Main_Ch04_S05_Stagg_B1_Sc_Leaving_Speech_01	main_ch04_s05_stagg_b1_sc_leaving_speech	稻草人	Did you think you’d stopped me at ACE Chemicals, Batman? You merely delayed the inevitable.	你以为你在ACE化工厂阻止了我吗，蝙蝠侠？你不过是推迟了必然的结局。
+Main_Ch04_S05_Stagg_B1_Sc_Leaving_Speech_02	main_ch04_s05_stagg_b1_sc_leaving_speech	稻草人	Gotham is mine, to do with as I please. And the same can be said of your friend.	哥谭是我的，任我处置。你的朋友也一样。
+Main_Ch04_S05_Stagg_B1_Sc_Leaving_Speech_03	main_ch04_s05_stagg_b1_sc_leaving_speech	稻草人	Poor little Barbara Gordon. Close your eyes. Can you see her? Cowering in the darkness? Cursing the hero who failed her?	可怜的小芭芭拉·戈登。闭上眼睛。你能看见她吗？在黑暗中瑟缩？咒骂着那个辜负了她的英雄？
+Main_Ch04_S05_Stagg_B1_Sc_Leaving_Speech_04	main_ch04_s05_stagg_b1_sc_leaving_speech	稻草人	She has become your weakness, your obsession, dragging you deeper into the abyss.	她已经成了你的弱点，你的执念，把你拖进更深的深渊。
+Main_Ch04_S05_Stagg_B1_Sc_Leaving_Speech_05	main_ch04_s05_stagg_b1_sc_leaving_speech	稻草人	I could have her killed right now. It would be cruel. Sadistic. Brutal. But I have other plans in store for both of you.	我现在就可以叫人杀了她。那会很残忍。很变态。很血腥。但我对你们俩另有安排。
+Main_Ch04_S05_Stagg_B1_Jk_Post_Choking_01	main_ch04_s05_stagg_b1_jk_post_choking	小丑	Look, about what happened down there. I wasn’t trying to kill YOU. I was trying to kill your mind! So, er, we still pals?	听着，刚才底下那事。我不是想杀你。我是想杀掉你的心智！那么，呃，咱们还是好哥们吧？
+Main_Ch04_S05_Stagg_B1_Jk_Post_Choking_02	main_ch04_s05_stagg_b1_jk_post_choking	小丑	Yeah. Friends for life!	是啊。一辈子的朋友！
+Main_Ch04_S05_Stagg_B1_Jk_Post_Choking_05	main_ch04_s05_stagg_b1_jk_post_choking	小丑	Anyway, don’t blame me. Blame Scarecrow and his patented Joker-liberating miracle tonic!	总之，别怪我。要怪就怪稻草人，还有他那专利产品，“释放小丑神奇滋补水”！
+Scenes_Gauntlet_Alfred_Ch04_So5_Stagg_B1_01	scenes_gauntlet_alfred_ch04_so5_stagg_b1	蝙蝠侠	Stagg’s been taken to Scarecrow on the second airship but it’s protected by gun turrets.	斯塔格被带到第二艘飞艇上见稻草人了，但那里有炮塔防守。
+Scenes_Gauntlet_Alfred_Ch04_So5_Stagg_B1_02	scenes_gauntlet_alfred_ch04_so5_stagg_b1	阿尔弗雷德	Bear with me a moment, sir. Right, the schematics show a security terminal in the Research Laboratory towards the rear of your current vessel. You should be able to disable the turrets from there.	请稍等，先生。好，图纸显示，在您目前这艘飞艇尾部的研究实验室里，有一台安保终端。您应该可以从那里关掉炮塔。
+Main_Ch04_S07_Stagg_A1_Leader_Intro_01	main_ch04_s07_stagg_a1_leader_intro	民兵	One hard drive, sir!	一块硬盘，长官！
+Main_Ch04_S07_Stagg_A1_Leader_Intro_02	main_ch04_s07_stagg_a1_leader_intro	民兵	Good work. I want this place stripped bare! If Mister Stagg thinks he can keep his files hidden, he’s wrong.	干得好。我要把这地方扒个精光！斯塔格先生要是以为他藏得住文件，那就错了。
+Main_Ch04_S07_Stagg_A1_Leader_Intro_03	main_ch04_s07_stagg_a1_leader_intro	民兵	We’re gonna tear this damn airship apart to find them!	咱们就算把这艘破飞艇拆了，也要找出来！
+Main_Ch04_S07_Stagg_A1_Leader_Intro_04	main_ch04_s07_stagg_a1_leader_intro	民兵	And what about the Bat?	那只蝙蝠怎么办？
+Main_Ch04_S07_Stagg_A1_Leader_Intro_05	main_ch04_s07_stagg_a1_leader_intro	民兵	That’s what the drone is for! Let him come! I’ll drag his corpse to Scarecrow myself!	无人机就是干这个的！让他来！我会亲自把他的尸体拖去给稻草人！
+Main_Ch04_S07_Stagg_A1_Rh_Intro_Alt_01	main_ch04_s07_stagg_a1_rh_intro_alt	阿卡姆骑士	You’ve got a stowaway gentlemen. Find him.	你们飞艇上有人偷渡，先生们。找到他。
+Main_Ch04_S07_Stagg_A1_Rh_Intro_Alt_02	main_ch04_s07_stagg_a1_rh_intro_alt	民兵	No way! Batman’s not stupid enough to try and come up here! We’re in a damn airship.	不可能！蝙蝠侠不会蠢到跑上来的！咱们这可是在飞艇上。
+Main_Ch04_S07_Stagg_A1_Rh_Intro_Alt_03	main_ch04_s07_stagg_a1_rh_intro_alt	民兵	If he comes in here he’s dead.	他敢进来就死定了。
+Main_Ch04_S07_Stagg_A1_Rh_Intro_Alt_04	main_ch04_s07_stagg_a1_rh_intro_alt	阿卡姆骑士	Don’t get cocky. You are NOTHING compared to him. Make good use of that drone.	别得意忘形。跟他比，你们什么都不是。好好利用那架无人机。
+Main_Ch04_S07_Stagg_A1_Rh_Outro_Alt_01	main_ch04_s07_stagg_a1_rh_outro_alt	阿卡姆骑士	Nice work, Batman. But c’mon, let’s be honest: It’s the new suit, right? Not the worn-out hero inside.	干得漂亮，蝙蝠侠。不过说真的，咱们老实讲：是新战衣的功劳，对吧？可不是里头那个疲惫不堪的英雄。
+Main_Ch04_S07_Stagg_A1_Jk_Finger_Prints_01	main_ch04_s07_stagg_a1_jk_finger_prints	小丑	So what’s the deal here? Reconstructing a match using all these itty bitty pieces? Oh, and speaking of itty bitty pieces, what do you think they’re going to do to Barbara?	这是在干吗呢？用这些零零碎碎的小块拼出一整套？哦，说到零零碎碎的小块，你觉得他们会把芭芭拉怎么样？
+Main_Ch04_S07_Stagg_A1_Jk_Finger_Prints_02	main_ch04_s07_stagg_a1_jk_finger_prints	小丑	So, you’re going to use a reconstruction of Staggy’s handprint to access the computer? That’s genius, Bats, really. Ooh! I know! When you’re done let’s hack his online dating profile.	原来你是要用复原的斯塔格掌印进他的电脑？真是天才，蝙蝠仔，真的。哦！我知道了！等你弄完，咱们去黑他的网上交友资料吧。
+Main_Ch04_S07_Stagg_A1_Login_Welcome_01	main_ch04_s07_stagg_a1_login_welcome	斯塔格电脑	Welcome, Mr. Stagg.	欢迎，斯塔格先生。
+Main_Ch04_S01_Stagg_C1_Bm_Try_Door_Success_01	main_ch04_s01_stagg_c1_bm_try_door_success	斯塔格电脑	IDENTIFICATION CONFIRMED. GOOD EVENING, MISTER STAGG.	身份已确认。晚上好，斯塔格先生。
+Main_Ch04_S09_Stagg_B1_Bm_Tilt_Destroyed_01	main_ch04_s09_stagg_b1_bm_tilt_destroyed	蝙蝠侠	The access point to the stability controls has been destroyed.	稳定控制器的接入点被毁了。
+Main_Ch04_S09_Stagg_B1_Buff_Intro_01	main_ch04_s09_stagg_b1_buff_intro	民兵	What the hell did you do to me?	你到底对我干了什么？
+Main_Ch04_S09_Stagg_B1_Buff_Intro_02	main_ch04_s09_stagg_b1_buff_intro	民兵	Helped you, idiot. Anyone who touches you now gets a thousand volts.	帮你啊，白痴。现在谁碰你，谁就挨一千伏。
+Scenes_Gauntlet_Lucius_Ch04_S09_Stagg_B1_Upgrade_Request_01	scenes_gauntlet_lucius_ch04_s09_stagg_b1_upgrade_request	卢修斯·福克斯	Apologies for the interruption, Mister Wayne, but I can ready another upgrade for the car if you’d like to take your pick.	抱歉打扰，韦恩先生，我可以再为您的车准备一项升级，请您挑选。
+Main_Ch04_S10_Stagg_B2_Cell_1_Tape_01	main_ch04_s10_stagg_b2_cell_1_tape	斯塔格电脑	ACCESSING RESEARCH NOTES: USER ID STAGG, SIMON. OCTOBER 29TH.	正在访问研究笔记：用户ID，斯塔格，西蒙。10月29日。
+Main_Ch04_S10_Stagg_B2_Cell_1_Tape_02	main_ch04_s10_stagg_b2_cell_1_tape	西蒙·斯塔格	The revised formula works perfectly. It passes through clothing and is readily absorbed through the skin and eyes. Gas masks are useless. The results are horrifying.	改良后的配方效果完美。它能穿透衣物，很容易经皮肤和眼睛吸收。防毒面具毫无用处。效果骇人。
+Main_Ch04_S10_Stagg_B2_Cell_1_Tape_03	main_ch04_s10_stagg_b2_cell_1_tape	西蒙·斯塔格	Combined with the Cloudburst, the potential is world changing. And lucrative.	配合云爆，它的潜力足以改变世界。而且利润丰厚。
+Main_Ch04_S10_Stagg_B2_Cell_1_Tape_04	main_ch04_s10_stagg_b2_cell_1_tape	西蒙·斯塔格	Yet Dr. Crane remains uninterested in commercial opportunities. He intends to squander our work, MY work, on a vendetta! It’s time to dissolve our partnership. I should leave Gotham before his return.	可克莱恩博士仍然对商业机会不感兴趣。他打算把我们的成果，我的成果，浪费在私人恩怨上！是时候解除我们的合作关系了。我该趁他回来之前离开哥谭。
+Main_Ch04_S10_Stagg_B2_Cell_2_Tape_00	main_ch04_s10_stagg_b2_cell_2_tape	斯塔格电脑	ACCESSING RESEARCH NOTES: USER ID STAGG, SIMON. OCTOBER 14TH.	正在访问研究笔记：用户ID，斯塔格，西蒙。10月14日。
+Main_Ch04_S10_Stagg_B2_Cell_2_Tape_01	main_ch04_s10_stagg_b2_cell_2_tape	西蒙·斯塔格	Now we’re getting somewhere!	我们总算有点眉目了！
+Main_Ch04_S10_Stagg_B2_Cell_2_Tape_03	main_ch04_s10_stagg_b2_cell_2_tape	西蒙·斯塔格	In fact, we’ve had to restrain the patient. Haven’t we, Mr. Huxley?	事实上，我们不得不把病人绑起来。对吧，赫胥黎先生？
+Main_Ch04_S10_Stagg_B2_Cell_2_Tape_04	main_ch04_s10_stagg_b2_cell_2_tape	市民	I’ll kill you, I’ll kill you all!	我要杀了你，我要把你们全杀了！
+Main_Ch04_S10_Stagg_B2_Cell_3_Tape_00	main_ch04_s10_stagg_b2_cell_3_tape	斯塔格电脑	ACCESSING RESEARCH NOTES: USER ID STAGG, SIMON. OCTOBER 2ND.	正在访问研究笔记：用户ID，斯塔格，西蒙。10月2日。
+Main_Ch04_S10_Stagg_B2_Cell_3_Tape_01	main_ch04_s10_stagg_b2_cell_3_tape	西蒙·斯塔格	Patient number 4. Two weeks after exposure.	4号病人。接触后两周。
+Main_Ch04_S10_Stagg_B2_Cell_3_Tape_02	main_ch04_s10_stagg_b2_cell_3_tape	西蒙·斯塔格	How are we today, Daniel?	今天感觉怎么样，丹尼尔？
+Main_Ch04_S10_Stagg_B2_Cell_3_Tape_04	main_ch04_s10_stagg_b2_cell_3_tape	西蒙·斯塔格	Daniel, would you like to go home?	丹尼尔，你想回家吗？
+Main_Ch04_S10_Stagg_B2_Cell_3_Tape_07	main_ch04_s10_stagg_b2_cell_3_tape	西蒙·斯塔格	Mild terror. Permanent damage. Not good enough.	轻度恐惧。永久性损伤。还不够好。
+Main_Ch04_S10_Stagg_B2_Cell_4_Tape_00	main_ch04_s10_stagg_b2_cell_4_tape	斯塔格电脑	ACCESSING RESEARCH NOTES: USER ID STAGG, SIMON. SEPTEMBER 20TH.	正在访问研究笔记：用户ID，斯塔格，西蒙。9月20日。
+Main_Ch04_S10_Stagg_B2_Cell_4_Tape_01	main_ch04_s10_stagg_b2_cell_4_tape	市民	Please make it stop!	求求你，让它停下！
+Main_Ch04_S10_Stagg_B2_Cell_4_Tape_02	main_ch04_s10_stagg_b2_cell_4_tape	西蒙·斯塔格	Human testing has not been the breakthrough I hoped for.	人体试验没有带来我期望的突破。
+Main_Ch04_S10_Stagg_B2_Cell_4_Tape_03	main_ch04_s10_stagg_b2_cell_4_tape	市民	I wanna go home I wanna go home.	我想回家我想回家。
+Main_Ch04_S10_Stagg_B2_Cell_4_Tape_05	main_ch04_s10_stagg_b2_cell_4_tape	西蒙·斯塔格	The Cloudburst works perfectly, though I’ve temporarily obscured that fact from Dr. Crane. I must perfect his formula myself first.	云爆运转完美，不过我暂时向克莱恩博士隐瞒了这一点。我得先自己把他的配方完善好。
+Main_Ch04_S10_Stagg_B2_Cell_5_Tape_00	main_ch04_s10_stagg_b2_cell_5_tape	斯塔格电脑	ACCESSING RESEARCH NOTES: USER ID STAGG, SIMON. SEPTEMBER 3RD.	正在访问研究笔记：用户ID，斯塔格，西蒙。9月3日。
+Main_Ch04_S10_Stagg_B2_Cell_5_Tape_01	main_ch04_s10_stagg_b2_cell_5_tape	西蒙·斯塔格	When Dr. Crane approached me I thought the man had finally realized the value of his chemical expertise.	克莱恩博士来找我的时候，我还以为他终于明白自己的化学才能有多值钱了。
+Main_Ch04_S10_Stagg_B2_Cell_5_Tape_02	main_ch04_s10_stagg_b2_cell_5_tape	西蒙·斯塔格	But no. He’s still ’Scarecrow’ to the bone.	可惜不是。他骨子里还是那个“稻草人”。
+Main_Ch04_S10_Stagg_B2_Cell_5_Tape_03	main_ch04_s10_stagg_b2_cell_5_tape	西蒙·斯塔格	The man invents a formula that could cure depression! Turn an entire army upon itself! And he uses it to… frighten people!	这个人发明的配方，能治好抑郁症！能让一整支军队自相残杀！而他却用来……吓唬人！
+Main_Ch04_S10_Stagg_B2_Cell_5_Tape_04	main_ch04_s10_stagg_b2_cell_5_tape	西蒙·斯塔格	Fine, Dr. Crane. I’ll keep working on your Cloudburst.	好吧，克莱恩博士。我会继续研究你的云爆。
+Main_Ch04_S10_Stagg_B2_Cell_5_Tape_05	main_ch04_s10_stagg_b2_cell_5_tape	西蒙·斯塔格	But I’ll keep working on your toxin as well.	但我也会继续研究你的毒素。
+Main_Ch04_S10_Stagg_B2_Cell_5_Tape_07	main_ch04_s10_stagg_b2_cell_5_tape	西蒙·斯塔格	I’ll show him there’s money to be made here. One way or another.	我要让他看看，这里头有钱可赚。不管用什么办法。
+Main_Ch04_S10_Stagg_B2_Cell_6_Jk_01	main_ch04_s10_stagg_b2_cell_6_jk	小丑	Fear toxin may be dangerous for you and your loved ones. Prolonged exposure to fear toxin may induce episodes of extreme psychological trauma. I’m telling you, Bats, they just keep making this stuff sound better and better.	“恐惧毒素可能对您和您的亲人造成危险。长期接触恐惧毒素，可能诱发极度的心理创伤。”我跟你说，蝙蝠仔，这玩意儿他们真是越说越诱人了。
+Scenes_Gauntlet_Alfred_Ch04_Bm_Alf_Stagg_A2_Cb_Hint_01	scenes_gauntlet_alfred_ch04_bm_alf_stagg_a2_cb_hint	蝙蝠侠	Alfred, Stagg and Scarecrow were working together on a project codenamed: Cloudburst.	阿尔弗雷德，斯塔格和稻草人在合作一个项目，代号：云爆。
+Scenes_Gauntlet_Alfred_Ch04_Bm_Alf_Stagg_A2_Cb_Hint_02	scenes_gauntlet_alfred_ch04_bm_alf_stagg_a2_cb_hint	阿尔弗雷德	But if that’s the case, sir, why is Scarecrow attacking Stagg?	可要是这样的话，先生，稻草人为什么要攻击斯塔格呢？
+Scenes_Gauntlet_Alfred_Ch04_Bm_Alf_Stagg_A2_Cb_Hint_03	scenes_gauntlet_alfred_ch04_bm_alf_stagg_a2_cb_hint	蝙蝠侠	Stagg must’ve double crossed him. He’s here for the device.	肯定是斯塔格出卖了他。他是来拿装置的。
+Scenes_Gauntlet_Alfred_Ch04_Bm_Alf_Stagg_A2_Cb_Hint_05	scenes_gauntlet_alfred_ch04_bm_alf_stagg_a2_cb_hint	蝙蝠侠	I’m giving you remote access to Stagg’s computer network. Search for anything related to the Cloudburst. I need to know what it is.	我给你开通了远程访问斯塔格电脑网络的权限。搜索跟云爆有关的一切。我要知道它是什么。
+Scenes_Gauntlet_Alfred_Ch04_Bm_Alf_Stagg_A2_Cb_Hint_06	scenes_gauntlet_alfred_ch04_bm_alf_stagg_a2_cb_hint	阿尔弗雷德	As you wish, sir.	遵命，先生。
+Main_Ch04_S10_Stagg_B2_Sc_Intercept_02	main_ch04_s10_stagg_b2_sc_intercept	稻草人	Gentlemen, an announcement. Our one-time friend Mr. Stagg neglected to keep the Cloudburst charged and ready for operation. We will need to do the job ourselves.	先生们，我有事宣布。我们昔日的朋友斯塔格先生，没有让云爆充好能、随时待命。只好由我们自己来做了。
+Main_Ch04_S10_Stagg_B2_Sc_Intercept_01	main_ch04_s10_stagg_b2_sc_intercept	稻草人	I need men in Biological Engineering ferrying energy cells to charge the device, and I need more men to defend them. Do not fail me.	我需要人手在生物工程区搬运能量电池，为装置充能，还需要更多人手保护他们。别让我失望。
+Main_Ch04_S11_Stagg_A2_Stagg_Militia_Intro_Conv_01	main_ch04_s11_stagg_a2_stagg_militia_intro_conv	西蒙·斯塔格	Please. Let me go! I’ve got so much money even Batman won’t be able to stop us!	求求你。放了我！我的钱多得连蝙蝠侠都拦不住咱们！
+Main_Ch04_S11_Stagg_A2_Stagg_Militia_Intro_Conv_02	main_ch04_s11_stagg_a2_stagg_militia_intro_conv	民兵壮汉	But you couldn’t stop yourself betraying Scarecrow for a little more.	可你为了再多捞一点，还不是背叛了稻草人。
+Main_Ch04_S11_Stagg_A2_Stagg_Militia_Intro_Conv_03	main_ch04_s11_stagg_a2_stagg_militia_intro_conv	西蒙·斯塔格	I’m sorry! I’m so sorry.	对不起！我真的对不起。
+Main_Ch04_S11_Stagg_A2_Stagg_Militia_Intro_Conv_06	main_ch04_s11_stagg_a2_stagg_militia_intro_conv	民兵壮汉	Nah, you’re not sorry yet. But when Scarecrow’s toxin starts pumping into this cell? I think you just might be.	才怪，你还没觉得对不起呢。不过等稻草人的毒素灌进这间牢房？我看你就会了。
+Main_Ch04_S11_Stagg_A2_Stagg_Militia_Intro_Conv_07	main_ch04_s11_stagg_a2_stagg_militia_intro_conv	西蒙·斯塔格	Oh God no… I’ve seen what that stuff does. Someone! Help me. Please!	天啊，不……我见过那东西的厉害。来人！救救我。求求你们！
+Main_Ch04_S11_Stagg_A2_Stagg_Militia_Interrupted_01	main_ch04_s11_stagg_a2_stagg_militia_interrupted	民兵副官	The Batman is here! Do not let him through! Scarecrow needs to finish his work!	蝙蝠侠来了！别让他过去！稻草人得完成他的工作！
+Main_Ch04_S11_Stagg_A2_Stagg_Militia_Interrupted_02	main_ch04_s11_stagg_a2_stagg_militia_interrupted	西蒙·斯塔格	Thank God. Help me! They’re going to kill me!	谢天谢地。救救我！他们要杀我！
+Main_Ch04_S11_Stagg_A2_Militia_After_Stagg_01	main_ch04_s11_stagg_a2_militia_after_stagg	民兵副官	Alright, all of you. We need to charge the Cloudburst and stop Batman from getting to the boss. Fail at either of those objectives and I will PERSONALLY make sure you’re sucking on fear gas with Stagg. Got it?	好了，所有人听着。我们要给云爆充能，还要阻止蝙蝠侠接近老大。这两件事哪件办砸了，我都会亲自让你们跟斯塔格一起吸恐惧毒气。明白没有？
+Main_Ch04_S11_Stagg_A2_Sc_More_Power_First_01	main_ch04_s11_stagg_a2_sc_more_power_first	稻草人	Our work is nearly done. My calibrations are almost complete and the Cloudburst will soon be charged. Until then, keep supplying me with energy cells.	我们的工作就要完成了。我的校准即将结束，云爆很快就会充满。在那之前，继续给我送能量电池。
+Main_Ch04_S11_Stagg_A2_Ak_Two_Teams_01	main_ch04_s11_stagg_a2_ak_two_teams	阿卡姆骑士	You were warned, gentlemen. Batman is here. Let’s show him what we’ve learned. I want two teams. Team one! Keep charging the Cloudburst. Team two… find him.	早就警告过你们了，先生们。蝙蝠侠来了。让他看看我们学到了什么。给我分成两队。一队！继续给云爆充能。二队……去找他。
+Main_Ch04_S11_Stagg_A2_Ak_Two_Teams_02	main_ch04_s11_stagg_a2_ak_two_teams	民兵副官	Not a problem!	没问题！
+Main_Ch04_S11_Stagg_A2_Ak_Two_Teams_03	main_ch04_s11_stagg_a2_ak_two_teams	民兵	You hear that, Batman? We know you’re here!	你听见了吗，蝙蝠侠？我们知道你在这儿！
+Main_Ch04_S11_Stagg_A2_Ak_Intercept_03	main_ch04_s11_stagg_a2_ak_intercept	阿卡姆骑士	Scarecrow, my men have stopped reporting in. And that only means one thing. You have seconds at best. Are we ready?	稻草人，我的人没有回话了。这只有一种可能。你最多还有几秒钟。我们准备好了吗？
+Main_Ch04_S11_Stagg_A2_Ak_Intercept_02	main_ch04_s11_stagg_a2_ak_intercept	稻草人	Not yet. The Cloudburst must be fully charged.	还没有。云爆必须充满能量。
+Main_Ch04_S11_Stagg_A2_Ak_Intercept_01	main_ch04_s11_stagg_a2_ak_intercept	阿卡姆骑士	Then we’ll have to do it off-site. Prepare for extraction.	那我们就只能换个地方弄了。准备撤离。
+Main_Ch04_S11_Stagg_A2_Bm_Stagg_Conv_01	main_ch04_s11_stagg_a2_bm_stagg_conv	西蒙·斯塔格	You’ve got to get me out of here! They’re insane.	你得把我弄出去！他们都疯了。
+Main_Ch04_S11_Stagg_A2_Bm_Stagg_Conv_02	main_ch04_s11_stagg_a2_bm_stagg_conv	蝙蝠侠	You lied to me. You’ve got one more chance, Stagg. One.	你骗了我。再给你一次机会，斯塔格。就一次。
+Main_Ch04_S11_Stagg_A2_Bm_Stagg_Conv_03	main_ch04_s11_stagg_a2_bm_stagg_conv	西蒙·斯塔格	I… OK, OK, look. Scarecrow came to me. He needed my help with the Cloudburst.	我……好，好，听着。稻草人来找我。他需要我帮他弄云爆。
+Main_Ch04_S11_Stagg_A2_Bm_Stagg_Conv_08	main_ch04_s11_stagg_a2_bm_stagg_conv	蝙蝠侠	What does it do?!	它是干什么用的？！
+Main_Ch04_S11_Stagg_A2_Bm_Stagg_Conv_09	main_ch04_s11_stagg_a2_bm_stagg_conv	西蒙·斯塔格	No… no, no, no. Don’t let them touch me!	不……不，不，不。别让他们碰我！
+Main_Ch04_S11_Stagg_A2_Bm_Stagg_Conv_10	main_ch04_s11_stagg_a2_bm_stagg_conv	蝙蝠侠	The Cloudburst, Stagg, tell me what it’s for!	云爆，斯塔格，告诉我它是干什么用的！
+Main_Ch04_S11_Stagg_A2_Bm_Stagg_Conv_11	main_ch04_s11_stagg_a2_bm_stagg_conv	西蒙·斯塔格	I don’t… it’s all over my skin! It’s crawling all over my face!	我不……我浑身都是！它在我脸上爬！
+Main_Ch04_S11_Stagg_A2_Bm_Stagg_Conv_12	main_ch04_s11_stagg_a2_bm_stagg_conv	蝙蝠侠	I should leave you to your nightmares.	我该让你一个人去面对你的噩梦。
+Main_Ch04_S12_Stagg_B3_Jk_Intro_01	main_ch04_s12_stagg_b3_jk_intro	小丑	OK, this is it. The moment we’ve both been waiting for. Scarecrow’s just down there. So, are you gonna stop him and save Oracle? Or am I going to get another hit of that delicious gas while you watch, helpless, as she dies? How do we decide?	好了，时候到了。咱俩一直在等的这一刻。稻草人就在下面。那么，你是要阻止他，救出神谕？还是让我再吸一口那美味的毒气，而你只能眼睁睁地看着她死？咱们怎么决定呢？
+Main_Ch04_S12_Stagg_B3_Two_Sc_Jk_Intro_01	main_ch04_s12_stagg_b3_two_sc_jk_intro	小丑	Roll up, roll up, it’s the ’Pick The Real Scarecrow Show’.	走过路过，不要错过，《挑出真稻草人》节目开始啦。
+Main_Ch04_S12_Stagg_B3_Two_Sc_Jk_Intro_02	main_ch04_s12_stagg_b3_two_sc_jk_intro	小丑	So where’s our first contestant?	咱们的第一位参赛选手在哪儿？
+Main_Ch04_S12_Stagg_B3_Two_Sc_Jk_Intro_03	main_ch04_s12_stagg_b3_two_sc_jk_intro	小丑	You! The one with the ears, step up and have a go. What’s your name, sir? Bruce? So, which one will it be, Bruce?	你！长耳朵的那位，上来试试手气。怎么称呼，先生？布鲁斯？那么，选哪一个呢，布鲁斯？
+Main_Ch04_S12_Stagg_B3_Two_Sc_Jk_Confusionquestion1_01	main_ch04_s12_stagg_b3_two_sc_jk_confusionquestion1	小丑	Difficult, isn’t it? Is it the one on the left? Or the one on the right?	很难吧？是左边那个？还是右边那个？
+Main_Ch04_S12_Stagg_B3_Two_Sc_Jk_Confusionquestion1_02	main_ch04_s12_stagg_b3_two_sc_jk_confusionquestion1	小丑	Making the RIGHT choice is so hard, isn’t it? But what’s the alternative? You don’t want to be LEFT watching the real Scarecrow destroy your precious city.	选“对”可真难，是不是？可还有别的路吗？你总不想被“撂”在一边，看着真正的稻草人毁掉你心爱的城市吧。
+Main_Ch04_S12_Stagg_B3_Jk_Fake_Sc_01	main_ch04_s12_stagg_b3_jk_fake_sc	小丑	Bad luck, Bats!	手气真背，蝙蝠仔！
+Main_Ch04_S12_Stagg_B3_Sc_Jk_Intro_01	main_ch04_s12_stagg_b3_sc_jk_intro	稻草人	You’re not dying, it just feels like you are. My toxin is filling your lungs, drowning you in your greatest fears.	你不会死，只是感觉像要死了。我的毒素正充满你的肺，让你溺死在自己最深的恐惧里。
+Main_Ch04_S12_Stagg_B3_Sc_Jk_Intro_02	main_ch04_s12_stagg_b3_sc_jk_intro	稻草人	What can you see? A city engulfed in fear? Betrayed by those you trust the most? Your darkest secrets revealed?	你看见了什么？一座被恐惧吞没的城市？你最信任的人背叛了你？你最黑暗的秘密被揭穿？
+Main_Ch04_S12_Stagg_B3_Sc_Jk_Intro_03	main_ch04_s12_stagg_b3_sc_jk_intro	稻草人	As I tear your mind apart, Gotham will watch. I will cut that mask from your face and the whole world will see the fear in your eyes. Then they too will understand.	当我撕碎你的心智，哥谭会看着。我会割下你脸上的面具，全世界都会看到你眼中的恐惧。到那时，他们也会明白。
+Main_Ch04_S12_Stagg_B3_Sc_Jk_Intro_04	main_ch04_s12_stagg_b3_sc_jk_intro	稻草人	There is no savior.	没有救世主。
+Main_Ch04_S12_Stagg_B3_Sc_Jk_Intro_05	main_ch04_s12_stagg_b3_sc_jk_intro	稻草人	No more hope…	再也没有希望……
+Main_Ch04_S12_Stagg_B3_Sc_Jk_Intro_06	main_ch04_s12_stagg_b3_sc_jk_intro	稻草人	No more Batman.	再也没有蝙蝠侠。
+Main_Ch04_S12_Stagg_B3_Sc_Jk_Intro_08	main_ch04_s12_stagg_b3_sc_jk_intro	蝙蝠侠	Maybe it’s already happened.	说不定，早就没有了。
+Main_Ch04_S12_Stagg_B3_Sc_Jk_Intro_09	main_ch04_s12_stagg_b3_sc_jk_intro	稻草人	What?	什么？
+Main_Ch04_S12_Stagg_B3_Jk_Thoughts_01	main_ch04_s12_stagg_b3_jk_thoughts	小丑	Look at me! I’m amazing! And this body… I can’t believe how strong it is!	看看我！我太厉害了！还有这副身体……我真不敢相信它这么强壮！
+Main_Ch04_S12_Stagg_B3_Jk_Militia_Down_01	main_ch04_s12_stagg_b3_jk_militia_down	小丑	Get up and fight!	起来打啊！
+Main_Ch04_S12_Stagg_B3_Jk_Militia_Down_02	main_ch04_s12_stagg_b3_jk_militia_down	小丑	Come on! Fight me!	来啊！跟我打！
+Main_Ch04_S12_Stagg_B3_Jk_Militia_Down_03	main_ch04_s12_stagg_b3_jk_militia_down	小丑	You scared?!	你怕了？！
+Main_Ch04_S12_Stagg_B3_Jk_Militia_Down_04	main_ch04_s12_stagg_b3_jk_militia_down	小丑	Get up! I’m not finished with you!	起来！我还没跟你打完呢！
+Main_Ch04_S12_Stagg_B3_Jk_Militia_Down_05	main_ch04_s12_stagg_b3_jk_militia_down	小丑	Face me!	来面对我！
+Main_Ch04_S12_Stagg_B3_Jk_Militia_Down_06	main_ch04_s12_stagg_b3_jk_militia_down	小丑	I’m just getting started!	我才刚热身呢！
+Main_Ch04_S12_Stagg_B3_Sc_Circle_Bm_01	main_ch04_s12_stagg_b3_sc_circle_bm	稻草人	Astonishing. Such brutality.	惊人。何等的残暴。
+Main_Ch04_S12_Stagg_B3_Sc_Circle_Bm_02	main_ch04_s12_stagg_b3_sc_circle_bm	稻草人	You almost killed these men. You were ready to abandon your beliefs, everything you stand for.	你差点杀了这些人。你准备抛弃自己的信念，抛弃你所坚持的一切。
+Main_Ch04_S12_Stagg_B3_Sc_Circle_Bm_04	main_ch04_s12_stagg_b3_sc_circle_bm	稻草人	You tell yourself you are not like us. You tell yourself you are something more, something better.	你告诉自己，你跟我们不一样。你告诉自己，你比我们高尚，比我们好。
+Main_Ch04_S12_Stagg_B3_Sc_Circle_Bm_05	main_ch04_s12_stagg_b3_sc_circle_bm	稻草人	But fear reveals the truth, erodes your self-control. Soon you will kill and become that which you hate the most. Soon, the Bat will be broken!	但恐惧会揭示真相，侵蚀你的自制。很快你就会杀人，变成你最痛恨的那种人。很快，蝙蝠就会被击垮！
+Scenes_Ch04_Cloudburst_Stolen_02	scenes_ch04_cloudburst_stolen	小丑	Come on! Finish him!	快啊！解决他！
+Scenes_Ch04_Cloudburst_Stolen_03	scenes_ch04_cloudburst_stolen	小丑	Look at him.	看看他。
+Scenes_Ch04_Cloudburst_Stolen_04	scenes_ch04_cloudburst_stolen	小丑	He’s no better than the creep who killed your parents. You need to do something… You need to stop him.	他跟杀你父母的那个混蛋没什么两样。你得做点什么……你得阻止他。
+Scenes_Ch04_Cloudburst_Stolen_05	scenes_ch04_cloudburst_stolen	小丑	Good.	很好。
+Scenes_Ch04_Cloudburst_Stolen_06a	scenes_ch04_cloudburst_stolen	稻草人	Something’s changed.	有什么地方变了。
+Scenes_Ch04_Cloudburst_Stolen_06b	scenes_ch04_cloudburst_stolen	稻草人	You’re different!	你不一样了！
+Scenes_Ch04_Cloudburst_Stolen_07	scenes_ch04_cloudburst_stolen	小丑	I prefer to call it a work in progress, but it does show potential.	我更愿意称之为半成品，不过确实很有潜力。
+Scenes_Ch04_Cloudburst_Stolen_08	scenes_ch04_cloudburst_stolen	蝙蝠侠	You’re trapped. There’s nowhere to run.	你被困住了。无路可逃。
+Scenes_Ch04_Cloudburst_Stolen_09	scenes_ch04_cloudburst_stolen	稻草人	Who said anything about running?	谁说我要逃了？
+Scenes_Gauntlet_Alfred_Ch04_S05_Stagg_B1_Alt_01	scenes_gauntlet_alfred_ch04_s05_stagg_b1_alt	蝙蝠侠	Stagg’s been taken to Scarecrow on the second airship.	斯塔格被带到第二艘飞艇上见稻草人了。
+Scenes_Gauntlet_Alfred_Ch04_S05_Stagg_B1_Alt_02	scenes_gauntlet_alfred_ch04_s05_stagg_b1_alt	阿尔弗雷德	I’ve been analyzing the schematics and it appears to be defended by automated gun turrets. There is a security terminal in the Research Laboratory towards the rear of your current vessel. You should be able to disable the turrets from there.	我一直在分析图纸，第二艘飞艇似乎有自动炮塔防守。在您目前这艘飞艇尾部的研究实验室里，有一台安保终端。您应该可以从那里关掉炮塔。
+Scenes_Gauntlet_Lucius_Ch04_S09_Stagg_B1_Upgrade_A_01	scenes_gauntlet_lucius_ch04_s09_stagg_b1_upgrade_a	卢修斯·福克斯	The most aggressive option, Mister Wayne? I’m surprised that wasn’t your first choice. I’ll start work right away.	最具攻击性的选项吗，韦恩先生？您没有一开始就选它，我倒是很惊讶。我这就开工。
+Scenes_Gauntlet_Lucius_Ch04_S09_Stagg_B1_Upgrade_B_01	scenes_gauntlet_lucius_ch04_s09_stagg_b1_upgrade_b	卢修斯·福克斯	That’ll certainly put the Bat amongst the pigeons, Mister Wayne. I’ll start work right away.	这下可真要搅得他们鸡飞蝠跳了，韦恩先生。我这就开工。
+Scenes_Gauntlet_Lucius_Ch04_S09_Stagg_B1_Upgrade_C_01	scenes_gauntlet_lucius_ch04_s09_stagg_b1_upgrade_c	卢修斯·福克斯	I’m sure your weapons pack quite enough punch as it is, sir, but a little extra never hurt.	您的武器火力想必已经够猛了，先生，不过再加一点也没坏处。
+Scenes_Gauntlet_Lucius_Ch04_S09_Stagg_B1_Upgrade_D_01	scenes_gauntlet_lucius_ch04_s09_stagg_b1_upgrade_d	卢修斯·福克斯	Excellent choice, sir. Nothing like a short range EMP blast to afford one a little breathing room. Don’t worry. The Batmobile’s immune.	选得好，先生。要想喘口气，没什么比一记短程电磁脉冲更管用。别担心，蝙蝠车不受影响。
+Main_Ch04_S01_Stagg_C1_Drone_Idles_01	main_ch04_s01_stagg_c1_drone_idles	民兵	Just ran a quick diagnostic check, all clear.	刚做了一次快速诊断，一切正常。
+Main_Ch04_S01_Stagg_C1_Drone_Idles_02	main_ch04_s01_stagg_c1_drone_idles	民兵	Check this place out. Mr. Stagg doesn’t seem like he’s got money worries.	瞧瞧这地方。斯塔格先生看着可不像缺钱的样子。
+Main_Ch04_S01_Stagg_C1_Drone_Idles_03	main_ch04_s01_stagg_c1_drone_idles	民兵	I’m surprised there’s not more turbulence up here, I wouldn’t even know how to go about stabilizing this thing.	我还奇怪呢，这上头居然不怎么颠。换作是我，根本不知道怎么让这玩意儿保持平稳。
+Main_Ch04_S01_Stagg_C1_Drone_Idles_04	main_ch04_s01_stagg_c1_drone_idles	民兵	If I owned one of these, don’t think I’d ever leave.	我要是有这么一艘，估计永远都不想下去。
+Main_Ch04_S01_Stagg_C1_Drone_Idles_05	main_ch04_s01_stagg_c1_drone_idles	民兵	Scarecrow’s keeping his cards close to his chest on this one. Not even unit commanders know what’s happening.	稻草人这回守口如瓶。连各队的指挥官都不知道要干什么。
+Main_Ch04_S01_Stagg_C1_Drone_Idles_06	main_ch04_s01_stagg_c1_drone_idles	民兵	Hard to tell who hates Batman more. Scarecrow or the Knight.	说不好谁更恨蝙蝠侠。是稻草人，还是骑士。
+Main_Ch04_S01_Stagg_C1_Drone_Os_01	main_ch04_s01_stagg_c1_drone_os	民兵	I don’t trust machines. Never have. Has this thing even been field-tested?	我信不过机器。从来都信不过。这玩意儿做过实地测试吗？
+Main_Ch04_S01_Stagg_C1_Drone_Os_02	main_ch04_s01_stagg_c1_drone_os	民兵	Call me paranoid but I’m sure the light’s not supposed to be red.	就当我疑神疑鬼吧，可我敢肯定，那灯不该是红的。
+Main_Ch04_S01_Stagg_C1_Drone_Os_03	main_ch04_s01_stagg_c1_drone_os	民兵	That thing’s making me nervous. If I end up getting zapped I’m blaming you.	那玩意儿让我心里发毛。我要是挨了电，就算在你头上。
+Main_Ch04_S01_Stagg_C1_Drone_Os_04	main_ch04_s01_stagg_c1_drone_os	民兵	Relax guys. The drone’s programmed to target Batman and no one else. Trust me, I read the manual.	放松点，各位。无人机设定的目标是蝙蝠侠，没有别人。相信我，我看过说明书。
+Main_Ch04_S01_Stagg_C1_Drone_Os_05	main_ch04_s01_stagg_c1_drone_os	民兵	I still don’t get why this light’s red. Must still be calibrating.	我还是不明白这灯怎么是红的。肯定还在校准。
+Main_Ch04_S01_Stagg_C1_Jk_Hatch_Reminder_01	main_ch04_s01_stagg_c1_jk_hatch_reminder	小丑	That trapdoor sure looks inviting, doesn’t it?	那扇活板门看着挺诱人的，是不是？
+Main_Ch04_S01_Stagg_C1_Jk_Hatch_Reminder_02	main_ch04_s01_stagg_c1_jk_hatch_reminder	小丑	Look at the size of this thing! I haven’t measured but I think it might even be bigger than your codpiece! There’s no way you’re going to be able to shift this.	瞧这玩意儿多大！我没量过，不过搞不好比你的护裆还大！你不可能挪得动它。
+Main_Ch04_S01_Stagg_C1_Jk_Hatch_Reminder_03	main_ch04_s01_stagg_c1_jk_hatch_reminder	小丑	Come on, Bats, just find a way to move this container.	来嘛，蝙蝠仔，想个办法把这货箱挪开。
+Main_Ch04_S01_Stagg_C1_Jk_Stability_Control_01	main_ch04_s01_stagg_c1_jk_stability_control	小丑	Interesting. If there was only some way to move this baby.	有意思。要是有什么办法能挪动这宝贝就好了。
+Main_Ch04_S01_Stagg_C1_Jk_Stability_Control_02	main_ch04_s01_stagg_c1_jk_stability_control	小丑	Whatever it is, it’s probably close. Real close. Right under our pointy noses close!	不管是什么，肯定就在附近。特别近。就在咱们的尖鼻子底下！
+Main_Ch04_S01_Stagg_C1_Jk_Stability_Control_03	main_ch04_s01_stagg_c1_jk_stability_control	小丑	Oh, are you thinking what I’m thinking?	哦，你跟我想到一块儿去了吗？
+Main_Ch04_S03_Stagg_B1_Militia_Idles_01	main_ch04_s03_stagg_b1_militia_idles	民兵	Keep loading those cells.	接着装那些电池。
+Main_Ch04_S03_Stagg_B1_Militia_Idles_02	main_ch04_s03_stagg_b1_militia_idles	民兵	Move it!	快点！
+Main_Ch04_S03_Stagg_B1_Militia_Idles_03	main_ch04_s03_stagg_b1_militia_idles	民兵	Let’s keep it moving!	别停下！
+Main_Ch04_S03_Stagg_B1_Militia_Idles_04	main_ch04_s03_stagg_b1_militia_idles	民兵	You’re only making it worse for yourself, Stagg.	你这是自讨苦吃，斯塔格。
+Main_Ch04_S03_Stagg_B1_Militia_Idles_05	main_ch04_s03_stagg_b1_militia_idles	西蒙·斯塔格	Please, you’re hurting me!	求求你，你弄疼我了！
+Main_Ch04_S03_Stagg_B1_Militia_Idles_06	main_ch04_s03_stagg_b1_militia_idles	民兵	Scarecrow will make you talk.	稻草人会让你开口的。
+Main_Ch04_S03_Stagg_B1_Militia_Idles_07	main_ch04_s03_stagg_b1_militia_idles	民兵	If you had spoken to me you would’ve saved yourself a lot of pain.	你要是早跟我说，就能少受好多罪。
+Main_Ch04_S03_Stagg_B1_Militia_Idles_08	main_ch04_s03_stagg_b1_militia_idles	民兵	Orders are to get as much of these as we can. Let’s go!	上头的命令是，这东西咱们能弄多少弄多少。动手！
+Main_Ch04_S03_Stagg_B1_Militia_Idles_09	main_ch04_s03_stagg_b1_militia_idles	民兵	Ark 2, this is Ark 1, we are loading, ready in 5, over.	方舟2号，这里是方舟1号，我们正在装载，5分钟后就绪，完毕。
+Main_Ch04_S03_Stagg_B1_Militia_Idles_10	main_ch04_s03_stagg_b1_militia_idles	西蒙·斯塔格	Whatever he’s paying you, I’ll double it!	不管他给你们多少钱，我出双倍！
+Main_Ch04_S03_Stagg_B1_Militia_Idles_11	main_ch04_s03_stagg_b1_militia_idles	民兵	It’s too late for you, Stagg. He’s going to rip your mind apart!	你没救了，斯塔格。他会把你的脑子撕碎！
+Main_Ch04_S03_Stagg_B1_Militia_Idles_12	main_ch04_s03_stagg_b1_militia_idles	西蒙·斯塔格	If I knew what files you meant, I would tell you, I swear.	我要是知道你们说的是什么文件，一定会告诉你们的，我发誓。
+Main_Ch04_S03_Stagg_B1_Stagg_Idles_02	main_ch04_s03_stagg_b1_stagg_idles	西蒙·斯塔格	I’ve been hearing about your efforts to thwart Scarecrow. You have him rattled.	我听说了你为阻挠稻草人做的那些事。你让他慌了神。
+Main_Ch04_S03_Stagg_B1_Stagg_Idles_03	main_ch04_s03_stagg_b1_stagg_idles	西蒙·斯塔格	Never thought I’d have the Dark Knight on one of my ships. Certainly not under these circumstances.	从没想过黑暗骑士会登上我的飞艇。更没想过是在这种情形下。
+Main_Ch04_S03_Stagg_B1_Stagg_Idles_04	main_ch04_s03_stagg_b1_stagg_idles	西蒙·斯塔格	Are you sure all of these men are incapacitated?	你确定这些人都不能动弹了吗？
+Main_Ch04_S04_Stagg_B1_Stagg_Help_01	main_ch04_s04_stagg_b1_stagg_help	西蒙·斯塔格	I need help here.	来人帮帮我。
+Main_Ch04_S04_Stagg_B1_Stagg_Help_1	main_ch04_s04_stagg_b1_stagg_help	西蒙·斯塔格	Help me.	帮帮我。
+Main_Ch04_S04_Stagg_B1_Stagg_Help_02	main_ch04_s04_stagg_b1_stagg_help	西蒙·斯塔格	Please.	求求你。
+Main_Ch04_S07_Stagg_A1_Mil_1_Carry_Idles_01	main_ch04_s07_stagg_a1_mil_1_carry_idles	民兵	Why am I wasting my time carrying around this junk.	我干吗浪费时间搬这些破烂？
+Main_Ch04_S07_Stagg_A1_Mil_1_Carry_Idles_02	main_ch04_s07_stagg_a1_mil_1_carry_idles	民兵	What’s the point in searching for a bunch of hard drives?	找一堆硬盘有什么意义？
+Main_Ch04_S07_Stagg_A1_Mil_1_Carry_Idles_03	main_ch04_s07_stagg_a1_mil_1_carry_idles	民兵	I’m a soldier. Someone else should searching for this crap.	我是当兵的。这种破事该叫别人来干。
+Main_Ch04_S07_Stagg_A1_Mil_1_Carry_Idles_04	main_ch04_s07_stagg_a1_mil_1_carry_idles	民兵	Do I look like work in IT?	我看着像搞电脑的吗？
+Main_Ch04_S07_Stagg_A1_Mil_1_Carry_Idles_05	main_ch04_s07_stagg_a1_mil_1_carry_idles	民兵	Since when is it a good idea to get a bunch of soldiers working on computers?	什么时候开始，叫一帮当兵的来弄电脑成了好主意？
+Main_Ch04_S07_Stagg_A1_Mil_1_Carry_Idles_06	main_ch04_s07_stagg_a1_mil_1_carry_idles	民兵	Wonder what’s on these drives anyway? Maybe there’s some pictures they don’t want no one seeing.	这些硬盘里到底有什么？说不定有什么见不得人的照片。
+Main_Ch04_S07_Stagg_A1_Mil_2_Carry_Idles_01	main_ch04_s07_stagg_a1_mil_2_carry_idles	民兵	I got better things to do than search for hard drives.	我有的是比找硬盘更要紧的事。
+Main_Ch04_S07_Stagg_A1_Mil_2_Carry_Idles_02	main_ch04_s07_stagg_a1_mil_2_carry_idles	民兵	What’s on these things, anyway?	这些玩意儿里到底有什么？
+Main_Ch04_S07_Stagg_A1_Mil_2_Carry_Idles_03	main_ch04_s07_stagg_a1_mil_2_carry_idles	民兵	It’s gotta be easier to pay some nerd to hack into these computers?	花钱雇个书呆子黑进这些电脑，不是更省事？
+Main_Ch04_S07_Stagg_A1_Mil_2_Carry_Idles_04	main_ch04_s07_stagg_a1_mil_2_carry_idles	民兵	Do I look like I know about computers?	我看着像懂电脑的吗？
+Main_Ch04_S07_Stagg_A1_Mil_2_Carry_Idles_05	main_ch04_s07_stagg_a1_mil_2_carry_idles	民兵	I’m paid to kill people, not to strip down computers.	雇我是来杀人的，不是来拆电脑的。
+Main_Ch04_S07_Stagg_A1_Mil_2_Carry_Idles_06	main_ch04_s07_stagg_a1_mil_2_carry_idles	民兵	What’s so important about these drives anyway?	这些硬盘到底有什么要紧的？
+Main_Ch04_S07_Stagg_A1_Mil_3_Carry_Idles_01	main_ch04_s07_stagg_a1_mil_3_carry_idles	民兵	What the hell does Scarecrow want with a load of hard drives?	稻草人要一堆硬盘到底干什么？
+Main_Ch04_S07_Stagg_A1_Mil_3_Carry_Idles_02	main_ch04_s07_stagg_a1_mil_3_carry_idles	民兵	There’s got to be more going on here.	这里头肯定有别的名堂。
+Main_Ch04_S07_Stagg_A1_Mil_3_Carry_Idles_03	main_ch04_s07_stagg_a1_mil_3_carry_idles	民兵	I guess these things must be important.	看来这些东西肯定很重要。
+Main_Ch04_S07_Stagg_A1_Mil_3_Carry_Idles_04	main_ch04_s07_stagg_a1_mil_3_carry_idles	民兵	Hope we find what Scarecrow’s looking for soon.	但愿能快点找到稻草人要的东西。
+Main_Ch04_S07_Stagg_A1_Mil_3_Carry_Idles_05	main_ch04_s07_stagg_a1_mil_3_carry_idles	民兵	I remember when I used to get paid to kill people. Not search for pieces of computer.	我还记得从前雇我是去杀人的。不是来找电脑零件的。
+Main_Ch04_S07_Stagg_A1_Mil_3_Carry_Idles_06	main_ch04_s07_stagg_a1_mil_3_carry_idles	民兵	These drives must have something really important on them.	这些硬盘里肯定有非常重要的东西。
+Main_Ch04_S07_Stagg_A1_Go_Find_Batman_01	main_ch04_s07_stagg_a1_go_find_batman	民兵	You! Stop looking for drives! Your new target is Batman!	你！别找硬盘了！你的新目标是蝙蝠侠！
+Main_Ch04_S07_Stagg_A1_Go_Find_Batman_02	main_ch04_s07_stagg_a1_go_find_batman	民兵	Mission changed! Find Batman!	任务变更！找到蝙蝠侠！
+Main_Ch04_S07_Stagg_A1_Go_Find_Batman_03	main_ch04_s07_stagg_a1_go_find_batman	民兵	I need you to switch up and start searching for Batman!	你给我换个任务，去搜蝙蝠侠！
+Main_Ch04_S07_Stagg_A1_Go_Find_Batman_04	main_ch04_s07_stagg_a1_go_find_batman	民兵	New mission soldier! Go find me the Bat!	新任务，士兵！去给我找到那只蝙蝠！
+Main_Ch04_S07_Stagg_A1_Leader_Drop_Off_Comment_01	main_ch04_s07_stagg_a1_leader_drop_off_comment	民兵	Good work. Go find me another.	干得好。再给我找一块来。
+Main_Ch04_S07_Stagg_A1_Leader_Drop_Off_Comment_02	main_ch04_s07_stagg_a1_leader_drop_off_comment	民兵	Is that all you found? I need them all!	你就找到这些？我全都要！
+Main_Ch04_S07_Stagg_A1_Leader_Drop_Off_Comment_03	main_ch04_s07_stagg_a1_leader_drop_off_comment	民兵	Scarecrow says find all the drives. Keep searching!	稻草人说了，所有硬盘都要找到。接着搜！
+Main_Ch04_S07_Stagg_A1_Leader_Drop_Off_Comment_04	main_ch04_s07_stagg_a1_leader_drop_off_comment	民兵	We need to find all the drives! Keep looking!	咱们得找到所有硬盘！接着找！
+Main_Ch04_S07_Stagg_A1_Leader_Drop_Off_Comment_05	main_ch04_s07_stagg_a1_leader_drop_off_comment	民兵	Good work!	干得好！
+Main_Ch04_S07_Stagg_A1_Leader_Drop_Off_Comment_06	main_ch04_s07_stagg_a1_leader_drop_off_comment	民兵	Nice job!	干得不错！
+Main_Ch04_S07_Stagg_A1_Leader_Orders_01	main_ch04_s07_stagg_a1_leader_orders	民兵	Head over to the generators and look for more!	去发电机那边再找找！
+Main_Ch04_S07_Stagg_A1_Leader_Orders_02	main_ch04_s07_stagg_a1_leader_orders	民兵	Head over to the observation deck! Find me more!	去观景甲板！再给我找！
+Main_Ch04_S07_Stagg_A1_Leader_Orders_03	main_ch04_s07_stagg_a1_leader_orders	民兵	Go search over on the port side!	去左舷那边搜！
+Main_Ch04_S07_Stagg_A1_Leader_Orders_04	main_ch04_s07_stagg_a1_leader_orders	民兵	Go search over on the Starboard side! There’s got to be more!	去右舷那边搜！肯定还有！
+Main_Ch04_S07_Stagg_A1_Leader_Orders_05	main_ch04_s07_stagg_a1_leader_orders	民兵	Go take a look over near the monkey storage!	去猴舍附近看看！
+Main_Ch04_S07_Stagg_A1_Leader_Orders_06	main_ch04_s07_stagg_a1_leader_orders	民兵	Go back and keep searching the primary data section!	回去，接着搜主数据区！
+Main_Ch04_S07_Stagg_A1_Leader_Orders_07	main_ch04_s07_stagg_a1_leader_orders	民兵	Check the labs!	查查那些实验室！
+Main_Ch04_S07_Stagg_A1_Leader_Orders_08	main_ch04_s07_stagg_a1_leader_orders	民兵	Go check near the labs!	去实验室附近查查！
+Main_Ch04_S07_Stagg_A1_Leader_Orders_09	main_ch04_s07_stagg_a1_leader_orders	民兵	Go check over there!	去那边查查！
+main_ch04_s07_stagg_a1_leader_orders_10	main_ch04_s07_stagg_a1_leader_orders	民兵	Go find me more! Check down there!	再去给我找！查查下面！
+main_ch04_s07_stagg_a1_leader_orders_11	main_ch04_s07_stagg_a1_leader_orders	民兵	We’re not done! Go check up there!	咱们还没完呢！上去查查！
+Main_Ch04_S07_Stagg_A1_Leader_Taken_Out_01	main_ch04_s07_stagg_a1_leader_taken_out	民兵	Batman’s here! He’s taken out Alick.	蝙蝠侠来了！他放倒了亚历克。
+Main_Ch04_S07_Stagg_A1_Leader_Taken_Out_02	main_ch04_s07_stagg_a1_leader_taken_out	民兵	Batman’s here! He’s taken out Mark.	蝙蝠侠来了！他放倒了马克。
+Main_Ch04_S07_Stagg_A1_Leader_Taken_Out_03	main_ch04_s07_stagg_a1_leader_taken_out	民兵	Batman’s here! He’s taken out Tim.	蝙蝠侠来了！他放倒了蒂姆。
+Main_Ch04_S07_Stagg_A1_Leader_Taken_Out_Finish_01	main_ch04_s07_stagg_a1_leader_taken_out_finish	民兵	Well, he’s not going to be giving any orders for awhile. Screw the data, concentrate on Batman!	好吧，他一时半会儿是没法发号施令了。别管数据了，专心对付蝙蝠侠！
+Main_Ch04_S07_Stagg_A1_Leader_To_Room_01	main_ch04_s07_stagg_a1_leader_to_room	民兵	Keep looking! We have specific orders! Find the hard drives!	接着找！咱们的命令写得很清楚！把硬盘找出来！
+Main_Ch04_S07_Stagg_A1_Leader_To_Room_02	main_ch04_s07_stagg_a1_leader_to_room	民兵	I am not going to be the one to fail Scarecrow! We have all seen what he is capable of!	让稻草人失望的人可不能是我！他有什么手段，我们都见识过！
+Main_Ch04_S07_Stagg_A1_Leader_To_Room_03	main_ch04_s07_stagg_a1_leader_to_room	民兵	When you find one of the drives, bring it back to me!	你们找到硬盘就拿回来给我！
+Main_Ch04_S07_Stagg_A1_Leader_To_Room_04	main_ch04_s07_stagg_a1_leader_to_room	民兵	Mister Stagg will not tell us what we want to know! We will tear this room apart and then we will tear him apart!	斯塔格先生不肯说我们想知道的事！我们先拆了这个房间，再拆了他！
+Main_Ch04_S07_Stagg_A1_Leader_To_Room_05	main_ch04_s07_stagg_a1_leader_to_room	民兵	What is holding you up!? Find me those drives!	你们磨蹭什么？！给我把硬盘找出来！
+Main_Ch04_S07_Stagg_A1_Leader_To_Room_06	main_ch04_s07_stagg_a1_leader_to_room	民兵	We are on a schedule here!	我们可是有时间表的！
+Main_Ch04_S09_Stagg_B1_Post_Revive_Idles_04	main_ch04_s09_stagg_b1_post_revive_idles	民兵	No way the Bat’s brave enough to come back here.	那只蝙蝠肯定没胆子再回来。
+Main_Ch04_S09_Stagg_B1_Post_Revive_Idles_05	main_ch04_s09_stagg_b1_post_revive_idles	民兵	You think we look beat up? You should have seen the Bat.	你觉得我们看着挨了揍？你该去看看那只蝙蝠成什么样了。
+Main_Ch04_S09_Stagg_B1_Post_Revive_Idles_06	main_ch04_s09_stagg_b1_post_revive_idles	民兵	Looks like we scared the Bat off.	看来我们把那只蝙蝠吓跑了。
+Main_Ch04_S09_Stagg_B1_Post_Revive_Idles_07	main_ch04_s09_stagg_b1_post_revive_idles	民兵	I remember… something hitting me.	我记得……有什么东西打了我。
+Main_Ch04_S09_Stagg_B1_Post_Revive_Idles_08	main_ch04_s09_stagg_b1_post_revive_idles	民兵	So, er, was the Batman here? Did we beat him?	那，呃，蝙蝠侠来过这儿吗？我们打赢他了吗？
+Main_Ch04_S09_Stagg_B1_Thug_Idles_01	main_ch04_s09_stagg_b1_thug_idles	民兵	I nearly had him, you know.	我差点就逮住他了，你知道吗？
+Main_Ch04_S09_Stagg_B1_Thug_Idles_02	main_ch04_s09_stagg_b1_thug_idles	民兵	I thought the Arkham Knight’s combat training was supposed to have prepared us for the Bat.	我还以为阿卡姆骑士的格斗训练，能让我们对付得了那只蝙蝠呢。
+Main_Ch04_S09_Stagg_B1_Thug_Idles_03	main_ch04_s09_stagg_b1_thug_idles	民兵	Man, my head still hurts. Batman hits hard.	老天，我的头还疼着呢。蝙蝠侠下手可真重。
+Main_Ch04_S11_Stagg_A2_Sc_More_Power_Follow_Up_01	main_ch04_s11_stagg_a2_sc_more_power_follow_up	稻草人	Are you afraid of what I will do when the Cloudburst is charged? Don’t be. I have guaranteed your protection. Fear what will happen to you should you fail to charge it.	你们害怕云爆充满之后，我会做什么吗？不必。我已经保证过你们的安全。该怕的是，万一你们没能充满它，自己会有什么下场。
+Main_Ch04_S11_Stagg_A2_Sc_More_Power_Follow_Up_02	main_ch04_s11_stagg_a2_sc_more_power_follow_up	稻草人	The Cloudburst will be the method of my vengeance. Should you fail to prepare it I shall take that vengeance out upon you.	云爆将是我复仇的手段。如果你们没能把它准备好，我就拿你们来复仇。
+Main_Ch04_S11_Stagg_A2_Sc_More_Power_Follow_Up_03	main_ch04_s11_stagg_a2_sc_more_power_follow_up	稻草人	The men at ACE Chemicals’ failed me. You may have noticed that there are none among your number now.	ACE化工厂的人辜负了我。你们或许注意到了，他们现在一个都不在你们中间。
+Main_Ch04_S11_Stagg_A2_Sc_More_Power_Follow_Up_04	main_ch04_s11_stagg_a2_sc_more_power_follow_up	稻草人	The Cloudburst still isn’t ready. Keep supplying me with cells.	云爆还没有准备好。继续给我送电池。
+Main_Ch04_S11_Stagg_A2_Sc_More_Power_Follow_Up_05	main_ch04_s11_stagg_a2_sc_more_power_follow_up	稻草人	The flow of power to the Cloudburst must not cease. Keep loading the cells.	供给云爆的能量不能中断。继续装电池。
+Main_Ch04_S11_Stagg_A2_Sc_More_Power_Follow_Up_06	main_ch04_s11_stagg_a2_sc_more_power_follow_up	稻草人	We are not done, men, I need more power!	还没完，伙计们，我需要更多能量！
+Main_Ch04_S11_Stagg_A2_Stagg_Bm_Ignore_01	main_ch04_s11_stagg_a2_stagg_bm_ignore	西蒙·斯塔格	No, no! Come back, Batman! Please.	不，不！回来，蝙蝠侠！求求你。
+Main_Ch04_S11_Stagg_A2_Stagg_Bm_Ignore_02	main_ch04_s11_stagg_a2_stagg_bm_ignore	西蒙·斯塔格	I thought you saved people, Batman!	我还以为你是救人的，蝙蝠侠！
+Main_Ch04_S11_Stagg_A2_Stagg_Bm_Ignore_03	main_ch04_s11_stagg_a2_stagg_bm_ignore	西蒙·斯塔格	Damn you, Batman, you selfish bastard!	去你的，蝙蝠侠，你这个自私的混蛋！
+Main_Ch04_S11_Stagg_A2_Stagg_Help_Me_01	main_ch04_s11_stagg_a2_stagg_help_me	西蒙·斯塔格	Batman, you’ll help me, right?	蝙蝠侠，你会救我的，对吧？
+Main_Ch04_S11_Stagg_A2_Stagg_Help_Me_02	main_ch04_s11_stagg_a2_stagg_help_me	西蒙·斯塔格	Let me out, Batman! Please. I can help!	放我出去，蝙蝠侠！求求你。我能帮忙！
+Main_Ch04_S11_Stagg_A2_Stagg_Help_Me_03	main_ch04_s11_stagg_a2_stagg_help_me	西蒙·斯塔格	Please, Batman. Let me out. I’ll tell you everything.	求求你，蝙蝠侠。放我出去。我什么都告诉你。
+Main_Ch04_S11_Stagg_A2_Stagg_Help_Me_04	main_ch04_s11_stagg_a2_stagg_help_me	西蒙·斯塔格	I have money! I’ll give you money! I swear!	我有钱！我给你钱！我发誓！
+Main_Ch04_S11_Stagg_A2_Stagg_Help_Me_05	main_ch04_s11_stagg_a2_stagg_help_me	西蒙·斯塔格	Is someone there? Let me out. Please!	有人吗？放我出去。求求你！
+Main_Ch04_S11_Stagg_A2_Stagg_Help_Me_06	main_ch04_s11_stagg_a2_stagg_help_me	西蒙·斯塔格	Please, the gas could start any second!	求求你，毒气随时都会放出来！
+Main_Ch04_S11_Stagg_A2_Stagg_Help_Me_07	main_ch04_s11_stagg_a2_stagg_help_me	西蒙·斯塔格	For the love of god someone let me out!	看在上帝的分上，谁来放我出去！
+Main_Ch04_S11_Stagg_A2_Stagg_Help_Pred_01	main_ch04_s11_stagg_a2_stagg_help_pred	西蒙·斯塔格	Batman? Please let me out, I’ll tell you everything.	蝙蝠侠？求你放我出去，我什么都告诉你。
+Main_Ch04_S11_Stagg_A2_Stagg_Idles_01	main_ch04_s11_stagg_a2_stagg_idles	西蒙·斯塔格	No, please! Please! Let me out! Don’t gas me.	别，求求你！求求你！放我出去！别对我放毒气。
+Main_Ch04_S11_Stagg_A2_Stagg_Idles_02	main_ch04_s11_stagg_a2_stagg_idles	西蒙·斯塔格	Please, I saw what it did to the test subjects, please!	求求你，我见过它把实验对象弄成什么样，求求你！
+Main_Ch04_S11_Stagg_A2_Stagg_Idles_03	main_ch04_s11_stagg_a2_stagg_idles	西蒙·斯塔格	I’ll pay you! Everything I’ve got. I swear!	我给你钱！我的全部家当。我发誓！
+Main_Ch04_S11_Stagg_A2_Stagg_Idles_04	main_ch04_s11_stagg_a2_stagg_idles	西蒙·斯塔格	Please, don’t do it. I beg you.	求求你，别这么做。求你了。
+Main_Ch04_S11_Stagg_A2_Stagg_Idles_05	main_ch04_s11_stagg_a2_stagg_idles	西蒙·斯塔格	I’ll do anything, but please, please, not the toxin.	叫我干什么都行，但是求求你，求求你，别用毒素。
+Main_Ch04_S12_Stagg_B3_Jk_Idles_01	main_ch04_s12_stagg_b3_jk_idles	小丑	What are you waiting for? The answer? A question? C’mon! Pick already!	你还等什么呢？等答案？等题目？快点！选啊！
+Main_Ch04_S12_Stagg_B3_Jk_Idles_02	main_ch04_s12_stagg_b3_jk_idles	小丑	You need a hand? Left or right? Right or wrong? Come on, the choice is yours.	你要人伸把手吗？左手还是右手？对的还是错的？来嘛，你自己选。
+Main_Ch04_S12_Stagg_B3_Jk_Idles_03	main_ch04_s12_stagg_b3_jk_idles	小丑	You need to phone a friend? Sidekicks don’t count!	你要打电话问朋友吗？跟班可不算！
+Main_Ch04_S12_Stagg_B3_Jk_Idles_04	main_ch04_s12_stagg_b3_jk_idles	小丑	You do remember that the fate of poor little Barbara is in the balance here.	你没忘吧，可怜的小芭芭拉，命运可全悬在这上头呢。
+Main_Ch04_S12_Stagg_B3_Two_Sc_Jk_Picktarget_01	main_ch04_s12_stagg_b3_two_sc_jk_picktarget	小丑	No, no, that’s not the right one!	不，不，不是那个！
+Main_Ch04_S12_Stagg_B3_Two_Sc_Jk_Picktarget_02	main_ch04_s12_stagg_b3_two_sc_jk_picktarget	小丑	Yes! That’s definitely the right one.	对！绝对就是那个。
+Main_Ch04_S01_Stagg_C1_01	main_ch04_s01_stagg_c1	蝙蝠侠	I should now have full rotational control of the airship’s stability system. However, the hacking device will only work within a certain range of any control terminal.	现在我应该能完全控制飞艇稳定系统的倾转了。不过，黑客装置只有在控制终端的一定范围内才能工作。
+Main_Ch04_S01_Stagg_C1_Bm_Analyze_Drone_01	main_ch04_s01_stagg_c1_bm_analyze_drone	蝙蝠侠	If I can download the security codes from the soldier controlling the drone I’ll be able to turn it against them.	我只要从操控无人机的士兵身上下载安全密码，就能让它反过来对付他们。
+Main_Ch04_S01_Stagg_C1_Bm_Codes_Ready_02	main_ch04_s01_stagg_c1_bm_codes_ready	蝙蝠侠	I’ve downloaded the codes. I can aim at the drone or its designated targets to turn it against them.	我下载好密码了。我瞄准无人机或它锁定的目标，就能让它反过来对付他们。
+Main_Ch04_S01_Stagg_C1_Bm_Crush_Thought_01	main_ch04_s01_stagg_c1_bm_crush_thought	蝙蝠侠	If I try and adjust the airship’s stability I could be crushed.	现在调整飞艇的稳定系统，我可能会被压死。
+Main_Ch04_S01_Stagg_C1_Bm_Crush_Thought_02	main_ch04_s01_stagg_c1_bm_crush_thought	蝙蝠侠	I could be crushed if I try and alter the airship’s stability.	现在改变飞艇的平衡，我可能会被压死。
+Main_Ch04_S01_Stagg_C1_Bm_Crush_Thought_03	main_ch04_s01_stagg_c1_bm_crush_thought	蝙蝠侠	Moving containers could crush me if I try and access the airship’s stability.	操作飞艇的稳定系统，移动的货箱可能会把我压死。
+Main_Ch04_S01_Stagg_C1_Bm_Crush_Thought_04	main_ch04_s01_stagg_c1_bm_crush_thought	蝙蝠侠	Accessing the airship’s stability from here is too dangerous, I could be crushed.	从这里操作飞艇的稳定系统太危险，我可能会被压死。
+Main_Ch04_S01_Stagg_C1_Bm_Drone_01	main_ch04_s01_stagg_c1_bm_drone	蝙蝠侠	Those soldiers are using an unmanned drone.	那些士兵在使用无人机。
+Main_Ch04_S01_Stagg_C1_Bm_Got_Codes_01	main_ch04_s01_stagg_c1_bm_got_codes	蝙蝠侠	I’ve got the codes, now I can turn that drone against them.	我拿到密码了，现在可以让那架无人机反过来对付他们。
+Main_Ch04_S01_Stagg_C1_Bm_Hatch_01	main_ch04_s01_stagg_c1_bm_hatch	蝙蝠侠	The maintenance hatch to the lower level could provide access to the rest of the airship.	通往下层的检修舱口，也许能带我去飞艇的其他地方。
+Main_Ch04_S01_Stagg_C1_Bm_Lobby_Door_01	main_ch04_s01_stagg_c1_bm_lobby_door	蝙蝠侠	It’s locked electronically. If I can find the control panel I should be able to override it with the Remote Hacking Device.	这是电子锁。我只要找到控制面板，应该就能用远程黑客装置解开。
+Main_Ch04_S01_Stagg_C1_Bm_Open_Door_01	main_ch04_s01_stagg_c1_bm_open_door	蝙蝠侠	I need to find a way to take out the soldiers first.	我得先想办法解决那些士兵。
+Main_Ch04_S01_Stagg_C1_Bm_Open_Door_02	main_ch04_s01_stagg_c1_bm_open_door	蝙蝠侠	I need to neutralize the soldiers first before I try and open the door.	开门之前，我得先制服那些士兵。
+Main_Ch04_S01_Stagg_C1_Bm_Open_Door_03	main_ch04_s01_stagg_c1_bm_open_door	蝙蝠侠	I’ll be killed confronting those soldiers at such close range. Taking them out is my first priority.	这么近的距离跟那些士兵正面交手，我会没命的。我的当务之急是解决他们。
+Main_Ch04_S01_Stagg_C1_Bm_Open_Door_04	main_ch04_s01_stagg_c1_bm_open_door	蝙蝠侠	Before I try and hack the door control I need to deal with those armed guards.	破解门禁之前，我得先对付那些武装守卫。
+Main_Ch04_S01_Stagg_C1_Bm_Stand_Clear_01	main_ch04_s01_stagg_c1_bm_stand_clear	蝙蝠侠	I should stand clear of the containers before tilting the airship.	让飞艇倾斜之前，我该离货箱远点。
+Main_Ch04_S01_Stagg_C1_Bm_Thought_Hatch_01	main_ch04_s01_stagg_c1_bm_thought_hatch	蝙蝠侠	The hatch is locked from inside. If I can locate the control panel, I’ll be able to bypass security using the Remote Hacking Device.	舱口从里面锁住了。我只要找到控制面板，就能用远程黑客装置绕过安保。
+Main_Ch04_S03_Stagg_B1_Bm_See_Stagg_01	main_ch04_s03_stagg_b1_bm_see_stagg	蝙蝠侠	Those soldiers have got Stagg and from the look of him, he won’t last much longer. I need to save him.	那些士兵抓住了斯塔格，看样子他撑不了多久了。我得救他。
+Main_Ch04_S03_Stagg_B1_Bm_Stagg_Thought_01	main_ch04_s03_stagg_b1_bm_stagg_thought	蝙蝠侠	I need to speak to Stagg first. He’s my only lead to finding Scarecrow.	我得先跟斯塔格谈谈。要找到稻草人，他是我唯一的线索。
+Main_Ch04_S05_Stagg_B1_Bm_Stability_02	main_ch04_s05_stagg_b1_bm_stability	蝙蝠侠	I should search the area for another stability terminal I can hack.	我该在这一带找找，看有没有别的稳定终端可以入侵。
+Main_Ch04_S05_Stagg_B1_Bm_Stability_01	main_ch04_s05_stagg_b1_bm_stability	蝙蝠侠	There must be another stability terminal nearby I can override.	附近肯定还有一台稳定终端，能让我接管。
+Main_Ch04_S05_Stagg_B1_Bm_Synth_01	main_ch04_s05_stagg_b1_bm_synth	蝙蝠侠	These access points are programmed to only recognize Stagg’s voice.	这些接入点设定为只识别斯塔格的声音。
+Main_Ch04_S07_Stagg_A1_Bm_Cctv_Incorrect_01	main_ch04_s07_stagg_a1_bm_cctv_incorrect	蝙蝠侠	This won’t help. I need to see if Stagg touched anything on his way out.	这没用。我得看看斯塔格出去的时候碰过什么。
+Main_Ch04_S07_Stagg_A1_Bm_Cctv_Incorrect_03	main_ch04_s07_stagg_a1_bm_cctv_incorrect	蝙蝠侠	I need an image of Stagg touching parts of the room.	我需要斯塔格接触房间某处的画面。
+Main_Ch04_S07_Stagg_A1_Bm_Cctv_Incorrect_02	main_ch04_s07_stagg_a1_bm_cctv_incorrect	蝙蝠侠	There’s nothing here. I need to find surfaces he touched during his abduction.	这里什么都没有。我得找到他被绑架时碰过的表面。
+Main_Ch04_S07_Stagg_A1_Bm_Cctv_Incorrect_05	main_ch04_s07_stagg_a1_bm_cctv_incorrect	蝙蝠侠	There’s nothing here to help me. I need to find moments when Stagg’s hand came into contact with a surface in the room.	这里没有能帮上我忙的。我得找到斯塔格的手接触房间表面的那些瞬间。
+Main_Ch04_S07_Stagg_A1_Bm_Cctv_Incorrect_04	main_ch04_s07_stagg_a1_bm_cctv_incorrect	蝙蝠侠	This is no good. He isn’t touching anything in this frame.	这没用。他在这一帧里什么都没碰。
+Main_Ch04_S07_Stagg_A1_Bm_Console_Thought_01	main_ch04_s07_stagg_a1_bm_console_thought	蝙蝠侠	The turrets are controlled from that console.	炮塔由那个控制台控制。
+Main_Ch04_S07_Stagg_A1_Bm_Correct_Cell_Four_01	main_ch04_s07_stagg_a1_bm_correct_cell_four	蝙蝠侠	Stagg left a handprint near the exit to the room.	斯塔格在房间出口附近留下了掌印。
+Main_Ch04_S07_Stagg_A1_Bm_Correct_Cell_One_01	main_ch04_s07_stagg_a1_bm_correct_cell_one	蝙蝠侠	Stagg will have left a handprint on the floor there.	斯塔格应该在那块地板上留下了掌印。
+Main_Ch04_S07_Stagg_A1_Bm_Correct_Cell_One_02	main_ch04_s07_stagg_a1_bm_correct_cell_one	蝙蝠侠	I should check for other places he touched. There’s more chance of getting a full set of prints.	我该看看他还碰过哪些地方。这样更有机会凑齐一套完整的指纹。
+Main_Ch04_S07_Stagg_A1_Bm_Correct_Cell_Three_01	main_ch04_s07_stagg_a1_bm_correct_cell_three	蝙蝠侠	He touched that railing when he steadied himself.	他扶稳身子的时候碰到了那根栏杆。
+Main_Ch04_S07_Stagg_A1_Bm_Correct_Cell_Two_01	main_ch04_s07_stagg_a1_bm_correct_cell_two	蝙蝠侠	He touched the floor after he was thrown down the stairs.	他被扔下楼梯以后，碰到了地板。
+Main_Ch04_S07_Stagg_A1_Bm_Follow_Scarecrow_Thought_01	main_ch04_s07_stagg_a1_bm_follow_scarecrow_thought	蝙蝠侠	That’s the weapons dealt with; Scarecrow’s next.	武器解决了，接下来是稻草人。
+Main_Ch04_S07_Stagg_A1_Bm_Get_Closer_01	main_ch04_s07_stagg_a1_bm_get_closer	蝙蝠侠	I need to get closer.	我得再靠近点。
+Main_Ch04_S07_Stagg_A1_Bm_Incorrect_Cell_06	main_ch04_s07_stagg_a1_bm_incorrect_cell	蝙蝠侠	He isn’t leaving any fingerprints in this frame.	他在这一帧里没有留下指纹。
+Main_Ch04_S07_Stagg_A1_Bm_Minidrone_Needs_Target_01	main_ch04_s07_stagg_a1_bm_minidrone_needs_target	蝙蝠侠	I should wait until the drone has a target.	我该等无人机有了目标再说。
+Main_Ch04_S07_Stagg_A1_Bm_Need_Prints_Thought_01	main_ch04_s07_stagg_a1_bm_need_prints_thought	蝙蝠侠	The security system needs Simon Stagg’s fingerprints. Without them I’m locked out.	安保系统需要西蒙·斯塔格的指纹。没有指纹我就进不去。
+Main_Ch04_S07_Stagg_A1_Bm_Not_Quite_03	main_ch04_s07_stagg_a1_bm_not_quite	蝙蝠侠	He’s unlikely to have left any prints at that moment.	他在那一刻不太可能留下指纹。
+Main_Ch04_S07_Stagg_A1_Bm_Not_Quite_02	main_ch04_s07_stagg_a1_bm_not_quite	蝙蝠侠	Not good enough. I need to find points where Stagg is likely to have left fingerprints behind.	还不行。我得找到斯塔格可能留下指纹的地方。
+Main_Ch04_S07_Stagg_A1_Bm_Not_Quite_01	main_ch04_s07_stagg_a1_bm_not_quite	蝙蝠侠	That’s not a full handprint. I need to find moments when Stagg’s hand is flat on a surface.	这不是完整的掌印。我得找到斯塔格的手平按在表面上的瞬间。
+Main_Ch04_S07_Stagg_A1_Bm_Prints_Progress_Four_01	main_ch04_s07_stagg_a1_bm_prints_progress_four	蝙蝠侠	He left prints from his ring finger and little finger here.	他在这里留下了无名指和小指的指纹。
+Main_Ch04_S07_Stagg_A1_Bm_Prints_Progress_More_A_01	main_ch04_s07_stagg_a1_bm_prints_progress_more_a	蝙蝠侠	I should search for more prints.	我该再找找别的指纹。
+Main_Ch04_S07_Stagg_A1_Bm_Prints_Progress_More_B_01	main_ch04_s07_stagg_a1_bm_prints_progress_more_b	蝙蝠侠	I should find more prints to reconstruct a full set.	我该找到更多指纹，重建完整的一套。
+Main_Ch04_S07_Stagg_A1_Bm_Return_To_Console_Thought_01	main_ch04_s07_stagg_a1_bm_return_to_console_thought	蝙蝠侠	I’ve got the full set. I should be able to access Stagg’s computer system now.	我凑齐了。我现在应该能进入斯塔格的电脑系统了。
+Main_Ch04_S07_Stagg_A1_Bm_Scan_Twice_01	main_ch04_s07_stagg_a1_bm_scan_twice	蝙蝠侠	I’ve already scanned this print. I should find another.	这枚指纹我已经扫描过了。我该去找别的。
+Main_Ch04_S07_Stagg_A1_Bm_Scans_Remaining_One_Left_01	main_ch04_s07_stagg_a1_bm_scans_remaining_one_left	蝙蝠侠	One site left…	还剩一处……
+Main_Ch04_S07_Stagg_A1_Bm_Scans_Remaining_Three_Left_01	main_ch04_s07_stagg_a1_bm_scans_remaining_three_left	蝙蝠侠	Three locations left to scan.	还有三处没扫描。
+Main_Ch04_S07_Stagg_A1_Bm_Scans_Remaining_Two_Left_01	main_ch04_s07_stagg_a1_bm_scans_remaining_two_left	蝙蝠侠	Two spots left to scan.	还有两处没扫描。
+Main_Ch04_S07_Stagg_A1_Bm_Secure_Area_Thought_01	main_ch04_s07_stagg_a1_bm_secure_area_thought	蝙蝠侠	There’s the console. I need to clear the room of hostiles before I can use it.	控制台就在那儿。使用之前，我得先清除房间里的敌人。
+Main_Ch04_S07_Stagg_A1_Bm_Target_Controller_01	main_ch04_s07_stagg_a1_bm_target_controller	蝙蝠侠	I should target the soldier controlling the drone.	我该瞄准操控无人机的士兵。
+Main_Ch04_S07_Stagg_A1_Bm_Thoughts_Turret_01	main_ch04_s07_stagg_a1_bm_thoughts_turret	蝙蝠侠	I can’t remotely disable the turrets on the other airship, but I can control the turrets on this ship.	我没法遥控关掉另一艘飞艇上的炮塔，但可以控制这艘飞艇上的。
+Main_Ch04_S07_Stagg_A1_Bm_Use_Cctv_Thought_01	main_ch04_s07_stagg_a1_bm_use_cctv_thought	蝙蝠侠	The weapons system controls are locked behind a scanner keyed to Stagg’s fingerprints.	武器系统的控制权被扫描仪锁住了，需要斯塔格的指纹。
+Main_Ch04_S07_Stagg_A1_Bm_Use_Cctv_Thought_02	main_ch04_s07_stagg_a1_bm_use_cctv_thought	蝙蝠侠	Without a clean set of his prints I’m locked out. Maybe the CCTV camera feed can help me.	没有一套清晰的指纹，我就进不去。监控录像也许能帮上我的忙。
+Main_Ch04_S07_Stagg_A1_Bm_Use_Cctv_Thought_03	main_ch04_s07_stagg_a1_bm_use_cctv_thought	蝙蝠侠	I should scan the footage to see if Stagg’s hands touched any surfaces during the abduction. I might be able to reconstruct the full set of prints.	我该查看录像，看斯塔格的手在绑架过程中有没有碰过什么表面。我也许能重建一套完整的指纹。
+Main_Ch04_S07_Stagg_A1_Bm_Use_Console_Thought_01	main_ch04_s07_stagg_a1_bm_use_console_thought	蝙蝠侠	Now that they’re out the way, I can use that console to disable the airship’s defenses.	他们不碍事了，我可以用那个控制台关掉飞艇的防御系统。
+Main_Ch04_S07_Stagg_A1_Prints_Progress_One_01	main_ch04_s07_stagg_a1_prints_progress_one	蝙蝠侠	I’ve got an index fingerprint here.	这里有一枚食指指纹。
+Main_Ch04_S07_Stagg_A1_Prints_Progress_Three_01	main_ch04_s07_stagg_a1_prints_progress_three	蝙蝠侠	I’ve completed reconstruction of Stagg’s thumbprint.	我重建完斯塔格的拇指指纹了。
+Main_Ch04_S07_Stagg_A1_Prints_Progress_Two_01	main_ch04_s07_stagg_a1_prints_progress_two	蝙蝠侠	I’ve been able to reconstruct Stagg’s middle fingerprint.	我成功重建了斯塔格的中指指纹。
+Main_Ch04_S07_Stagg_A1_Video_Done_01	main_ch04_s07_stagg_a1_video_done	蝙蝠侠	I know where Stagg left his prints, now I just have to scan those locations.	斯塔格留下指纹的地方我都知道了，现在只要去扫描那些位置。
+Main_Ch04_S09_Stagg_B1_Bm_Buff_Thought_01	main_ch04_s09_stagg_b1_bm_buff_thought	蝙蝠侠	The militia’s combat suits can temporarily carry an electric charge. I won’t be able to hit them when they’re in that state.	民兵的作战服可以暂时带电。他们处于那种状态时，我没法攻击他们。
+Main_Ch04_S09_Stagg_B1_Bm_Cant_Tilt_03	main_ch04_s09_stagg_b1_bm_cant_tilt	蝙蝠侠	My connection to the tilt controls has been severed.	我跟倾斜控制系统的连接被切断了。
+Main_Ch04_S09_Stagg_B1_Bm_Cant_Tilt_01	main_ch04_s09_stagg_b1_bm_cant_tilt	蝙蝠侠	My connection to the airship’s tilt controls has been broken.	我跟飞艇倾斜控制系统的连接断开了。
+Main_Ch04_S09_Stagg_B1_Bm_Cant_Tilt_02	main_ch04_s09_stagg_b1_bm_cant_tilt	蝙蝠侠	That won’t work. I’m no longer connected to the tilt controls.	这没用。我已经连不上倾斜控制系统了。
+Main_Ch04_S11_Stagg_A2_Bm_Minigunner_Last_01	main_ch04_s11_stagg_a2_bm_minigunner_last	蝙蝠侠	It’ll attract a lot of attention when I take out the minigunner. I should leave him until last.	我放倒转管机枪手会引来很多注意。我该把他留到最后。

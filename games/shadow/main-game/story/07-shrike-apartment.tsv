@@ -1,0 +1,87 @@
+id	scene	speaker	en	zh
+N0_APT_InvestigateApt_DontTellHere_ALFRD_010	公寓内/N0_APT_InvestigateApt_DontTellHere	阿尔弗雷德	Why didn't you tell Ms. Gordon that Shrike took a shot at her father?	您为什么不告诉戈登小姐，伯劳鸟向她父亲开了枪？
+N0_APT_InvestigateApt_DontTellHere_BATMN_020	公寓内/N0_APT_InvestigateApt_DontTellHere	蝙蝠侠	Barbara doesn't need another reason to stay involved.	芭芭拉不需要更多理由继续插手。
+N0_APT_InvestigateApt_GetFocused_BATMN_010	公寓内/N0_APT_InvestigateApt_GetFocused	蝙蝠侠	I need to pick up Shrike's trail again. Reestablishing chemical trace.	我得重新找到伯劳鸟的踪迹。正在重建化学追踪。
+N0_APT_InvestigateApt_AnsweringMachine_DISPA_010	公寓内/N0_APT_InvestigateApt_AnsweringMachine	监狱电话语音	"You have a call from... ""BOONE CARVER""...at Blackgate Prison."	您有一通来电，来电人……“布恩·卡佛”……来自黑门监狱。
+N0_APT_InvestigateApt_AnsweringMachine_BOONE_010	公寓内/N0_APT_InvestigateApt_AnsweringMachine	伯劳鸟	Brother, it's me. Sorry to split but I got called to serve.	兄弟，是我。抱歉不辞而别，我被召去效力了。
+N0_APT_InvestigateApt_AnsweringMachine_BOONE_020	公寓内/N0_APT_InvestigateApt_AnsweringMachine	伯劳鸟	I can't tell you everything that happens next, but it's like our Rat King says: the only way out is through the cops, the courts, and the clink.	接下来的事，我不能全告诉你，但就像我们的鼠王说的：唯一的出路，就是闯过警察，法庭和大牢。
+N0_APT_InvestigateApt_AnsweringMachine_BOONE_030	公寓内/N0_APT_InvestigateApt_AnsweringMachine	伯劳鸟	I know you understand. Love you brother, see you soon.	我知道你会明白的。爱你，兄弟，很快再见。
+N0_APT_InvestigateApt_AnsweringMachine_BATMN_040	公寓内/N0_APT_InvestigateApt_AnsweringMachine	蝙蝠侠	The cops, the courts, and the clink...	警察，法庭，大牢……
+N0_APT_InvestigateApt_ShrikeRoom_BATMN_010	公寓内/N0_APT_InvestigateApt_ShrikeRoom	蝙蝠侠	Shrike's room. Looks like his stint in Blackgate radicalized him.	伯劳鸟的房间。看来在黑门监狱的那段日子让他变得激进了。
+N0_APT_InvestigateApt_CharityLetter_BATMN_010	公寓内/N0_APT_InvestigateApt_CharityLetter	蝙蝠侠	Rejection letter from a Youth Crisis Center. Shut down due to lack of funding.	青少年危机中心的回绝信。中心因缺乏资金关闭了。
+N0_APT_InvestigateApt_CharityLetter_ALFRD_020	公寓内/N0_APT_InvestigateApt_CharityLetter	阿尔弗雷德	And with it, these boys thrown to the streets.	这些孩子也就跟着流落街头了。
+N0_APT_InvestigateApt_GraysonRoom_BATMN_010	公寓内/N0_APT_InvestigateApt_GraysonRoom	蝙蝠侠	Posters for local bands.	本地乐队的海报。
+N0_APT_InvestigateApt_GraysonRoom_ALFRD_020	公寓内/N0_APT_InvestigateApt_GraysonRoom	阿尔弗雷德	I suppose some fanatics are fans as well.	看来有些狂热信徒，也是狂热乐迷。
+N0_APT_InvestigateApt_HalysCircusArticle_ALFRD_010	公寓内/N0_APT_InvestigateApt_HalysCircusArticle	阿尔弗雷德	Tragic.	真是悲剧。
+N0_APT_InvestigateApt_HalysCircusArticle_BATMN_020	公寓内/N0_APT_InvestigateApt_HalysCircusArticle	蝙蝠侠	I was there. I remember.	我当时在场。我记得。
+N0_APT_InvestigateApt_GraffitiScan_BATMN_010	公寓内/N0_APT_InvestigateApt_GraffitiScan	蝙蝠侠	"""Cops, courts, clink...the pillars must fall."""	“警察，法庭，大牢……支柱必须倒塌。”
+N0_APT_InvestigateApt_GraffitiScan_BATMN_020	公寓内/N0_APT_InvestigateApt_GraffitiScan	蝙蝠侠	The paint in this graffiti contains trace amounts of butane, similar to what's in Shrike's lighter. That's why his trail lead here.	这幅涂鸦的颜料里含有微量丁烷，和伯劳鸟打火机里的相似。所以他的踪迹会通向这里。
+N0_APT_InvestigateApt_GraffitiScan_BATMN_030	公寓内/N0_APT_InvestigateApt_GraffitiScan	蝙蝠侠	I need to find more evidence.	我得找到更多证据。
+N0_APT_InvestigateApt_Bookcase_BATMN_010	公寓内/N0_APT_InvestigateApt_Bookcase	蝙蝠侠	Shrike's trail ends at this bookshelf. There must be something behind it.	伯劳鸟的踪迹到这个书架就断了。后面一定有东西。
+N0_APT_InvestigateApt_Bookcase_BATMN_020	公寓内/N0_APT_InvestigateApt_Bookcase	蝙蝠侠	I'll move the bookshelf.	我把书架移开。
+N0_APT_InvestigateApt_SafeNudge_BATMN_010	公寓内/N0_APT_InvestigateApt_SafeNudge	蝙蝠侠	A safe. Four-digit passcode. I should locate more evidence to unlock it.	保险箱。四位密码。我应该找出更多证据来打开它。
+N0_APT_InvestigateApt_SafeNudge_BATMN_020	公寓内/N0_APT_InvestigateApt_SafeNudge	蝙蝠侠	Setting up a perimeter now.	现在划定现场范围。
+N0_APT_InvestigateApt_SafeNudgeAlt_BATMN_010	公寓内/N0_APT_InvestigateApt_SafeNudgeAlt	蝙蝠侠	A safe. Six-digit passcode. I should locate more evidence to unlock it.	保险箱。六位密码。我应该找出更多证据来打开它。
+N0_APT_InvestigateApt_PasscodeNudge_BATMN_010	公寓内/N0_APT_InvestigateApt_PasscodeNudge	蝙蝠侠	I should look for clues related to the safe's passcode.	我应该寻找与保险箱密码有关的线索。
+N0_APT_InvestigateApt_PasscodeNudge_BATMN_020	公寓内/N0_APT_InvestigateApt_PasscodeNudge	蝙蝠侠	I can't open the safe with brute force. I need to find the passcode.	这个保险箱，我不能硬开。我得找到密码。
+N0_APT_InvestigateApt_PasscodeNudge_BATMN_030	公寓内/N0_APT_InvestigateApt_PasscodeNudge	蝙蝠侠	Shrike may have left evidence that can help me figure out the safe's password.	伯劳鸟可能留下了证据，能帮我找出保险箱的密码。
+N0_APT_InvestigateApt_PasscodeCheater_ALFRD_010	公寓内/N0_APT_InvestigateApt_PasscodeCheater	阿尔弗雷德	Lucky guess, sir?	碰巧猜中的吗，先生？
+N0_APT_InvestigateApt_PasscodeCheater_BATMN_020	公寓内/N0_APT_InvestigateApt_PasscodeCheater	蝙蝠侠	Something like that.	差不多吧。
+N0_APT_InvestigateApt_PhotoGCPD_BATMN_010	公寓内/N0_APT_InvestigateApt_PhotoGCPD	蝙蝠侠	"GCPD Headquarters. ""The cops."" Police are targets of the Rats."	GCPD总部。“警察。”警方是老鼠的目标。
+N0_APT_InvestigateApt_PhotoGCPD_BATMN_020	公寓内/N0_APT_InvestigateApt_PhotoGCPD	蝙蝠侠	"The number is: ""4."""	数字是：“4”。
+N0_APT_InvestigateApt_PhotoGCPD_BATMN_030	公寓内/N0_APT_InvestigateApt_PhotoGCPD	蝙蝠侠	"The numbers are: ""04."""	数字是：“04”。
+N0_APT_InvestigateApt_PhotoCourthouse_BATMN_010	公寓内/N0_APT_InvestigateApt_PhotoCourthouse	蝙蝠侠	"Solomon Wayne Courthouse. ""The courts""—Rats are targeting the justice system."	所罗门·韦恩法院。“法庭”——老鼠瞄准了司法系统。
+N0_APT_InvestigateApt_PhotoCourthouse_BATMN_020	公寓内/N0_APT_InvestigateApt_PhotoCourthouse	蝙蝠侠	"The numbers are: ""1"" — ""1."""	数字是：“1”——“1”。
+N0_APT_InvestigateApt_PhotoBlackgate_BATMN_010	公寓内/N0_APT_InvestigateApt_PhotoBlackgate	蝙蝠侠	"Blackgate Prison. AKA ""The clink."" The Rats have their sights set on it."	黑门监狱。也就是“大牢”。老鼠盯上了这里。
+N0_APT_InvestigateApt_PhotoBlackgate_BATMN_020	公寓内/N0_APT_InvestigateApt_PhotoBlackgate	蝙蝠侠	"The number is: ""8."""	数字是：“8”。
+N0_APT_InvestigateApt_PhotoBlackgate_BATMN_030	公寓内/N0_APT_InvestigateApt_PhotoBlackgate	蝙蝠侠	"The numbers are: ""80."""	数字是：“80”。
+N0_APT_InvestigateApt_PhotoScanA_BATMN_010	公寓内/N0_APT_InvestigateApt_PhotoScanA	蝙蝠侠	Detecting traces of acetic acid, ammonium sulfate...this photo was captured on 35mm film and developed in a home lab.	检测到微量乙酸，硫酸铵……这张照片用35毫米胶卷拍摄，在家里冲洗。
+N0_APT_InvestigateApt_PhotoScanA_BATMN_020	公寓内/N0_APT_InvestigateApt_PhotoScanA	蝙蝠侠	Shrike etched a number into the photo using an alkaline agent.	伯劳鸟用碱性药剂在照片上蚀刻了一个数字。
+N0_APT_InvestigateApt_PhotoScanA_BATMN_030	公寓内/N0_APT_InvestigateApt_PhotoScanA	蝙蝠侠	Impossible to see with the naked eye but rendered visible under UV light. Could be a message.	肉眼看不见，但在紫外线下会显现。也许是一条讯息。
+N0_APT_InvestigateApt_PhotoScanB_BATMN_010	公寓内/N0_APT_InvestigateApt_PhotoScanB	蝙蝠侠	Another number handwritten in alkaline film agent.	又一个用碱性显影剂手写的数字。
+N0_APT_InvestigateApt_PhotoScanB_BATMN_020	公寓内/N0_APT_InvestigateApt_PhotoScanB	蝙蝠侠	Shrike wanted someone to find these, so he hid them in invisible ink before placing them in a stop bath. Clever.	伯劳鸟希望有人找到它们，所以先用隐形墨水写好，再放进停显液里。很聪明。
+N0_APT_InvestigateApt_PhotoScanC_BATMN_010	公寓内/N0_APT_InvestigateApt_PhotoScanC	蝙蝠侠	One last number's embedded in this photo. Shrike was hiding these for someone close to him.	这张照片里藏着最后一个数字。伯劳鸟是为了某个亲近的人，才把它们藏起来的。
+N0_APT_InvestigateApt_PhotosComplete_BATMN_010	公寓内/N0_APT_InvestigateApt_PhotosComplete	蝙蝠侠	Three photos with numbers on them. A total of four digits combined. This must be the safe's passcode. But in what order?	三张照片上都有数字。加起来一共四位。这一定就是保险箱的密码。可顺序是什么？
+N0_APT_InvestigateApt_PhotosComplete_BATMN_015	公寓内/N0_APT_InvestigateApt_PhotosComplete	蝙蝠侠	Three photos with numbers on them. A total of six digits combined. This must be the safe's passcode. But in what order?	三张照片上都有数字。加起来一共六位。这一定就是保险箱的密码。可顺序是什么？
+N0_APT_InvestigateApt_PhotosComplete_BATMN_020	公寓内/N0_APT_InvestigateApt_PhotosComplete	蝙蝠侠	"GCPD, Wayne Courthouse, Blackgate Prison. Three photos with hidden numbers on each of them. ""Cops, courts, clink."" 4-11-8. That must be the safe's passcode."	GCPD，韦恩法院，黑门监狱。三张照片，每张都藏着数字。“警察，法庭，大牢。”4-11-8。这一定就是保险箱的密码。
+N0_APT_InvestigateApt_PhotosComplete_BATMN_030	公寓内/N0_APT_InvestigateApt_PhotosComplete	蝙蝠侠	"GCPD, Wayne Courthouse, Blackgate Prison. Three photos with hidden numbers on each of them. ""Cops, courts, clink."" 04-11-80. That must be the safe's passcode."	GCPD，韦恩法院，黑门监狱。三张照片，每张都藏着数字。“警察，法庭，大牢。”04-11-80。这一定就是保险箱的密码。
+N0_APT_InvestigateApt_Nudge_BATMN_010	公寓内/N0_APT_InvestigateApt_Nudge	蝙蝠侠	"""Cops, courts, clink...the pillars must fall."" The graffiti could hint at the order of the passcode numbers."	“警察，法庭，大牢……支柱必须倒塌。”涂鸦可能暗示了密码数字的顺序。
+N0_APT_InvestigateApt_Nudge_BATMN_020	公寓内/N0_APT_InvestigateApt_Nudge	蝙蝠侠	"""The cops, the courts, the clink."" I'll try entering the code in that order."	“警察，法庭，大牢。”我试着按这个顺序输入密码。
+N0_APT_InTheWalls_Trace_BATMN_010	墙后通道与锅炉房/N0_APT_InTheWalls_Trace	蝙蝠侠	A secret passage.	一条秘密通道。
+N0_APT_InTheWalls_Trace_ALFRD_030	墙后通道与锅炉房/N0_APT_InTheWalls_Trace	阿尔弗雷德	Like the one connecting the sewers with Bank of Gotham.	就像连接下水道和哥谭银行的那条。
+N0_APT_InTheWalls_Trace_BATMN_040	墙后通道与锅炉房/N0_APT_InTheWalls_Trace	蝙蝠侠	Rats move behind the walls.	老鼠在墙后面活动。
+N0_APT_InvestigateBoiler_Perimeter_BATMN_010	墙后通道与锅炉房/N0_APT_InvestigateBoiler_Perimeter	蝙蝠侠	I've lost Shrike's trail. Poor ventilation in here.	我跟丢了伯劳鸟的踪迹。这里通风很差。
+N0_APT_InvestigateBoiler_Perimeter_BATMN_020	墙后通道与锅炉房/N0_APT_InvestigateBoiler_Perimeter	蝙蝠侠	I'll need to search for more evidence.	我得寻找更多证据。
+N0_APT_InvestigateBoiler_Nudge_BATMN_010	墙后通道与锅炉房/N0_APT_InvestigateBoiler_Nudge	蝙蝠侠	I can't leave until I search for more evidence.	找到更多证据之前，我不能离开。
+N0_APT_InvestigateBoiler_Nudge2_BATMN_010	墙后通道与锅炉房/N0_APT_InvestigateBoiler_Nudge2	蝙蝠侠	There's still more evidence in this room.	这个房间里还有更多证据。
+N0_APT_InvestigateBoiler_ChemTrace1_BATMN_010	墙后通道与锅炉房/N0_APT_InvestigateBoiler_ChemTrace1	蝙蝠侠	The nitrocellulose could help me reestablish a trace on Shrike and his accomplice.	硝化纤维素也许能帮我重新追踪伯劳鸟和他的同伙。
+N0_APT_InvestigateBoiler_ChemTrace2_BATMN_010	墙后通道与锅炉房/N0_APT_InvestigateBoiler_ChemTrace2	蝙蝠侠	Got it. Heading to the Monarch Theatre now.	找到了。现在前往君主剧院。
+N0_APT_InvestigateBoiler_NitroHint_BATMN_010	墙后通道与锅炉房/N0_APT_InvestigateBoiler_NitroHint	蝙蝠侠	Nitrocellulose is a lethal chemical, but Shrike wasn't building a bomb.	硝化纤维素是致命的化学品，但伯劳鸟不是在造炸弹。
+N0_APT_InvestigateBoiler_Nitro_BATMN_010	墙后通道与锅炉房/N0_APT_InvestigateBoiler_Nitro	蝙蝠侠	Nitrocellulose. Highly flammable. And extremely dangerous in large quantities.	硝化纤维素。高度易燃。大量存放极其危险。
+N0_APT_InvestigateBoiler_Nitro_BATMN_020	墙后通道与锅炉房/N0_APT_InvestigateBoiler_Nitro	蝙蝠侠	Shrike could've been using it to build a bomb.	伯劳鸟可能用它来制造炸弹。
+N0_APT_InvestigateBoiler_Nitro_BATMN_030	墙后通道与锅炉房/N0_APT_InvestigateBoiler_Nitro	蝙蝠侠	I should keep looking.	我应该继续找。
+N0_APT_InvestigateBoiler_FilmStockHint_BATMN_010	墙后通道与锅炉房/N0_APT_InvestigateBoiler_FilmStockHint	蝙蝠侠	Shrike was making nitrate film stock. But there's only a handful of places in Gotham that can project 35mm reels.	伯劳鸟在制作硝酸片基胶片。可哥谭能放映35毫米胶片的地方屈指可数。
+N0_APT_InvestigateBoiler_FilmStock_BATMN_010	墙后通道与锅炉房/N0_APT_InvestigateBoiler_FilmStock	蝙蝠侠	Shrike wasn't building a bomb. The nitrocellulose was used to make nitrate film stock.	伯劳鸟不是在造炸弹。硝化纤维素是用来制作硝酸片基胶片的。
+N0_APT_InvestigateBoiler_FilmStock_BATMN_020	墙后通道与锅炉房/N0_APT_InvestigateBoiler_FilmStock	蝙蝠侠	A Rat King propaganda film... This must've been the editing room. But there's no projector here. Where would they screen it?	鼠王的宣传片……这里一定是剪辑室。可这里没有放映机。他们会在哪里放映？
+N0_APT_InvestigateBoiler_PrintHint_BATMN_010	墙后通道与锅炉房/N0_APT_InvestigateBoiler_PrintHint	蝙蝠侠	Shrike and his accomplice left prints all over these film reels. Propaganda for the Rat King.	这些胶片上到处都是伯劳鸟和他同伙的指纹。是给鼠王做的宣传。
+N0_APT_InvestigateBoiler_Fingerprints_BATMN_010	墙后通道与锅炉房/N0_APT_InvestigateBoiler_Fingerprints	蝙蝠侠	Two sets of fingerprints. Shrike had an accomplice.	两组指纹。伯劳鸟有同伙。
+N0_APT_InvestigateBoiler_Fingerprints_BATMN_020	墙后通道与锅炉房/N0_APT_InvestigateBoiler_Fingerprints	蝙蝠侠	These other prints could belong to his roommate.	另一组指纹可能是他室友的。
+N0_APT_InvestigateBoiler_Fingerprints_BATMN_030	墙后通道与锅炉房/N0_APT_InvestigateBoiler_Fingerprints	蝙蝠侠	Alfred, can you find any matches for these prints? GCPD database searches are coming up empty.	阿尔弗雷德，你能找到匹配这些指纹的人吗？GCPD数据库里什么也搜不到。
+N0_APT_InvestigateBoiler_Fingerprints_ALFRD_040	墙后通道与锅炉房/N0_APT_InvestigateBoiler_Fingerprints	阿尔弗雷德	I'm not finding anything either. Unlike Shrike, the owner of those prints doesn't appear to have a criminal record.	我也一无所获。和伯劳鸟不同，这组指纹的主人似乎没有犯罪记录。
+N0_APT_InvestigateBoiler_Fingerprints_BATMN_050	墙后通道与锅炉房/N0_APT_InvestigateBoiler_Fingerprints	蝙蝠侠	The night is young.	夜还长着呢。
+N0_APT_InvestigateBoiler_AllScanned_BATMN_010	墙后通道与锅炉房/N0_APT_InvestigateBoiler_AllScanned	蝙蝠侠	I've scanned all available evidence. I can determine where Shrike and his accomplice have gone based on what I've found.	我把所有证据都扫描完了。根据找到的东西，我可以判断伯劳鸟和他的同伙去了哪里。
+N0_APT_InvestigateBoiler_QuizAce_BATMN_010	墙后通道与锅炉房/N0_APT_InvestigateBoiler_QuizAce	蝙蝠侠	There's nothing to suggest Shrike and his accomplice headed to Ace Chemicals.	没有任何迹象表明，伯劳鸟和他的同伙去了ACE化工厂。
+N0_APT_InvestigateBoiler_QuizGCPD_BATMN_010	墙后通道与锅炉房/N0_APT_InvestigateBoiler_QuizGCPD	蝙蝠侠	The GCPD is a Rat target, but Shrike was already there once tonight. I doubt he'd return with his accomplice.	GCPD是老鼠的目标，但伯劳鸟今晚已经去过一次。我不认为他会带着同伙再回去。
+N0_APT_InvestigateBoiler_QuizMonarch_BATMN_010	墙后通道与锅炉房/N0_APT_InvestigateBoiler_QuizMonarch	蝙蝠侠	The Monarch Theatre. If Shrike and his accomplice were making films for the Rat King, they could be screening them there.	君主剧院。如果伯劳鸟和他的同伙在为鼠王拍片，就可能在那里放映。
+N0_APT_InvestigateBoiler_QuizMonarch_ALFRD_020	墙后通道与锅炉房/N0_APT_InvestigateBoiler_QuizMonarch	阿尔弗雷德	Excellent deduction, sir. I am noticing an unusual amount of activity near there.	推理得漂亮，先生。我注意到那附近的动静异常频繁。
+N0_APT_InvestigateBoiler_VentNudge_BATMN_010	墙后通道与锅炉房/N0_APT_InvestigateBoiler_VentNudge	蝙蝠侠	Shrike left through that vent.	伯劳鸟从那个通风口离开了。
+N0_APT_InvestigateBoiler_VentNudge_BATMN_020	墙后通道与锅炉房/N0_APT_InvestigateBoiler_VentNudge	蝙蝠侠	Shrike's trail is still warm. He went through the vent.	伯劳鸟的踪迹还没凉。他从通风口走了。
+N0_APT_InvestigateBoiler_VentNudge_BATMN_030	墙后通道与锅炉房/N0_APT_InvestigateBoiler_VentNudge	蝙蝠侠	Shrike just left. I can catch him if I follow through that vent.	伯劳鸟刚离开。从那个通风口跟上去，我就能抓住他。
+N0_GTM_RKRadioGotham_RATKG_010	鼠王的广播/N0_GTM_RKRadioGotham	鼠王	Prick up your ears and heed my tale of a sinking ship.	竖起你们的耳朵，听我讲一个沉船的故事。
+N0_GTM_RKRadioGotham_RATKG_020	鼠王的广播/N0_GTM_RKRadioGotham	鼠王	When black storms rage above the roofs, good Gothamites become afraid.	当黑色风暴在屋顶之上肆虐，善良的哥谭人便心生恐惧。
+N0_GTM_RKRadioGotham_RATKG_030	鼠王的广播/N0_GTM_RKRadioGotham	鼠王	Their shelter they will find in the coin-counting cottages of industry, shored up safe from fear.	他们会在实业家数钱的小屋里找到庇护，加固得严严实实，不必担惊受怕。
+N0_GTM_RKRadioGotham_RATKG_040	鼠王的广播/N0_GTM_RKRadioGotham	鼠王	But what of us Rats? Underfed, underfoot, waterlogged Rats of the city?	可我们这些老鼠呢？食不果腹，任人践踏，浑身湿透的城市老鼠呢？
+N0_GTM_RKRadioGotham_RATKG_050	鼠王的广播/N0_GTM_RKRadioGotham	鼠王	No salvation here for us. The wallet is empty, the crumbling pantry bare of crumbs.	这里没有我们的救赎。钱包空空，破败的食橱里连碎屑都不剩。
+N0_GTM_RKRadioGotham_RATKG_060	鼠王的广播/N0_GTM_RKRadioGotham	鼠王	As Gotham sinks, our mischief will rise from its middens.	当哥谭沉没，我们的鼠群将从垃圾堆中崛起。
+N0_GTM_RKRadioGotham_RATKG_070	鼠王的广播/N0_GTM_RKRadioGotham	鼠王	Fueled by faith, faith that we will build a boat of the boardrooms and banking wires and diluvial detritus of the city.	信念驱动着我们，我们相信，我们会用这座城市的董事会议室，银行电汇和洪水留下的残骸，造出一艘船。
+N0_GTM_RKRadioGotham_RATKG_080	鼠王的广播/N0_GTM_RKRadioGotham	鼠王	We will rise and they will be afraid.	我们将会崛起，而他们将会恐惧。

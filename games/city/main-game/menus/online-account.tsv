@@ -1,0 +1,98 @@
+id	scene	speaker	en	zh
+GFxUI/WBID/AccountCreated	GFxUI/WBID		Congratulations, your WBID was created successfully! You are now all set to take advantage of Batman: Arkham City™ community features! An email has been sent to the email address you entered. Click on the link in the email to verify your email address.	恭喜，你的WBID已创建成功！现在可以享受《蝙蝠侠：阿卡姆之城™》的社区功能了！我们已向你填写的邮箱发送了一封邮件。请点击邮件中的链接，验证你的邮箱地址。
+GFxUI/WBID/Busy	GFxUI/WBID		Busy...	正在处理……
+GFxUI/WBID/ConfirmSkip	GFxUI/WBID		If you sign up for WBID you'll get access to all the Batman: Arkham City™ community features such as;\n-Special online competitions and challenges!\n-Earn community reputation\n-Earn special rewards!\nVisit http://community.batmanarkhamcity.com for more information.	注册WBID，即可使用《蝙蝠侠：阿卡姆之城™》的所有社区功能，例如：\n-特别在线比赛和挑战！\n-提高社区声望\n-获得特别奖励！\n更多信息请访问 http://community.batmanarkhamcity.com。
+GFxUI/WBID/CreateButton	GFxUI/WBID		Create WBID/Sign In	创建WBID/登录
+GFxUI/WBID/CreateNew	GFxUI/WBID		No email and password association was found. If this is an existing WBID please enter correct email & password.	找不到匹配的邮箱和密码。如果这是已有的WBID，请输入正确的邮箱和密码。
+GFxUI/WBID/CreateOrSkip	GFxUI/WBID		Sign in to your WBID or quickly make a new WBID to use.	登录你的WBID，或快速创建一个新的WBID。
+GFxUI/WBID/DashConfirmPassword	GFxUI/WBID		Confirm Password	确认密码
+GFxUI/WBID/DashEnterEmail	GFxUI/WBID		Enter Email	输入邮箱
+GFxUI/WBID/DashEnterEmailWBID	GFxUI/WBID		Enter Email for your WBID	输入你的WBID邮箱
+GFxUI/WBID/DashEnterPassword	GFxUI/WBID		Enter Password	输入密码
+GFxUI/WBID/DashEnterPasswordWBID	GFxUI/WBID		Enter Password for your WBID	输入你的WBID密码
+GFxUI/WBID/ForgotPass	GFxUI/WBID		If your email %s is a registered WBID, an email will be sent to it containing your new password.	如果你的邮箱 %s 已注册WBID，我们会向它发送一封含有新密码的邮件。
+GFxUI/WBID/Instructions	GFxUI/WBID		Please enter your email address & password associated with your WBID. If you don't have a WBID, one will be automatically created for you.	请输入与你的WBID关联的邮箱地址和密码。如果你没有WBID，系统会自动为你创建一个。
+GFxUI/WBID/LoggedIn	GFxUI/WBID		Thanks for registering your WBID with Batman Arkham City™ !	感谢你在《蝙蝠侠：阿卡姆之城™》中注册WBID！
+GFxUI/WBID/NewEmail	GFxUI/WBID		The email you entered is already registered with WBID. Please enter a new one or go back and select Forgot Password.	你输入的邮箱已注册过WBID。请输入新的邮箱，或返回并选择“忘记密码”。
+GFxUI/WBID/PasswordNoMatch	GFxUI/WBID		Please re-enter your password correctly.	请重新正确输入你的密码。
+GFxUI/WBID/RemindButton	GFxUI/WBID		Remind Me Next Time	下次提醒我
+GFxUI/WBID/SkipButton	GFxUI/WBID		Skip WBID	跳过WBID
+GFxWBID/WBID/AcceptBoilerPlate	GFxWBID/WBID		Agree	同意
+GFxWBID/WBID/AnnounceEmailVerificationDescription	GFxWBID/WBID		Your WBID has been verified.\nCongratulations, you now have access to all of the WBID benefits!	你的WBID已通过验证。\n恭喜，你现在可以享受WBID的所有权益！
+GFxWBID/WBID/AnnounceEmailVerificationTitle	GFxWBID/WBID		SUCCESS	成功
+GFxWBID/WBID/BoilerPlateLegal	GFxWBID/WBID		DATA TRANSFER PERMISSION	数据传输许可
+GFxWBID/WBID/Busy	GFxWBID/WBID		Connecting	正在连接
+GFxWBID/WBID/ButtonAcceptPrivacyPolicy	GFxWBID/WBID		Agree	同意
+GFxWBID/WBID/ButtonConfirmRejectBoilerPlate	GFxWBID/WBID		Decline	拒绝
+GFxWBID/WBID/ButtonConfirmRejectPolicy	GFxWBID/WBID		Decline	拒绝
+GFxWBID/WBID/ButtonConfirmSkipForever	GFxWBID/WBID		Skip	跳过
+GFxWBID/WBID/ButtonForgotPassword	GFxWBID/WBID		Forgot Password?	忘记密码？
+GFxWBID/WBID/ButtonGenericContinue	GFxWBID/WBID		OK	确定
+GFxWBID/WBID/ButtonMainCreateWBID	GFxWBID/WBID		Create WBID	创建WBID
+GFxWBID/WBID/ButtonMainRemindNextTime	GFxWBID/WBID		Remind Me Next Time	下次提醒我
+GFxWBID/WBID/ButtonMainSkipForever	GFxWBID/WBID		Skip: Don't Remind Me	跳过：不再提醒
+GFxWBID/WBID/ButtonMainUseExistingWBID	GFxWBID/WBID		Use Existing WBID	使用已有的WBID
+GFxWBID/WBID/ButtonSubmitExistingWBID	GFxWBID/WBID		Continue	继续
+GFxWBID/WBID/ButtonSubmitNewWBID	GFxWBID/WBID		Continue	继续
+GFxWBID/WBID/ConfirmLoggedInDescription	GFxWBID/WBID		Batman: Arkham City™ has been linked to your WBID, %s	《蝙蝠侠：阿卡姆之城™》已关联到你的WBID：%s
+GFxWBID/WBID/ConfirmLoggedInTitle	GFxWBID/WBID		LINKED WBID	已关联的WBID
+GFxWBID/WBID/ConfirmSkipForeverDescription	GFxWBID/WBID		Warner Bros. ID (WBID)\nBy linking Batman: Arkham City™ to a WBID, you will have access to exclusive community features:\n- Special Online competitions and Challenges\n- Earn Community Reputation\n- Earn Special Rewards\n\nVisit www.batmanarkhamcity.com for more information.	Warner Bros. ID（WBID）\n将《蝙蝠侠：阿卡姆之城™》关联到WBID，即可使用专属社区功能：\n- 特别在线比赛和挑战\n- 提高社区声望\n- 获得特别奖励\n\n更多信息请访问 www.batmanarkhamcity.com。
+GFxWBID/WBID/ConfirmSkipForeverTitle	GFxWBID/WBID		SKIP WBID?	跳过WBID？
+GFxWBID/WBID/CreateNewWbidDescription	GFxWBID/WBID		Please enter an email address and password to create a WBID.	请输入邮箱和密码，创建WBID。
+GFxWBID/WBID/CreateNewWbidTitle	GFxWBID/WBID		CREATE NEW WBID	创建新的WBID
+GFxWBID/WBID/DashConfirmPassword	GFxWBID/WBID		CONFIRM PASSWORD	确认密码
+GFxWBID/WBID/DashConfirmPasswordLong	GFxWBID/WBID		Confirm the password entered for your WBID	确认为你的WBID输入的密码
+GFxWBID/WBID/DashEnterBirthday	GFxWBID/WBID		ENTER DATE OF BIRTH	输入出生日期
+GFxWBID/WBID/DashEnterBirthdayLong	GFxWBID/WBID		Enter your date of birth in the format 'MMDDYYYY'	按“MMDDYYYY”格式输入你的出生日期
+GFxWBID/WBID/DashEnterBirthdayLongUK	GFxWBID/WBID		Enter your date of birth in the format 'DDMMYYYY'	按“DDMMYYYY”格式输入你的出生日期
+GFxWBID/WBID/DashEnterEmail	GFxWBID/WBID		EMAIL ADDRESS	邮箱地址
+GFxWBID/WBID/DashEnterEmailLongExistingWBID	GFxWBID/WBID		Enter your existing WBID email address	输入你已有的WBID邮箱地址
+GFxWBID/WBID/DashEnterEmailLongNewWBID	GFxWBID/WBID		Enter your email address to create a new WBID	输入你的邮箱地址，创建新的WBID
+GFxWBID/WBID/DashEnterPassword	GFxWBID/WBID		ENTER PASSWORD	输入密码
+GFxWBID/WBID/DashEnterPasswordLong	GFxWBID/WBID		"Enter password for your WBID. Password must be 6-32 characters including letters and numbers. Example: ""42Entity8Thematic"""	输入你的WBID密码。密码必须为6-32个字符，并包含字母和数字。例如：“42Entity8Thematic”
+GFxWBID/WBID/EmailInUseDescription	GFxWBID/WBID		Your email address is already a registered WBID. Please enter your existing WBID and password, or reset your password if you have forgotten it.	你的邮箱地址已注册过WBID。请输入已有的WBID和密码；如果忘记了密码，请重置。
+GFxWBID/WBID/EmailInUseTitle	GFxWBID/WBID		EMAIL ALREADY REGISTERED	邮箱已注册
+GFxWBID/WBID/IncompleteConfirmDetails	GFxWBID/WBID		Please confirm your password to continue.	请确认你的密码后继续。
+GFxWBID/WBID/IncompleteCreateNewDetails	GFxWBID/WBID		Please enter your email address and a password to continue.	请输入你的邮箱地址和密码后继续。
+GFxWBID/WBID/IncompleteResetPasswordDetails	GFxWBID/WBID		Please enter your WBID email address to continue.	请输入你的WBID邮箱地址后继续。
+GFxWBID/WBID/IncompleteSignInDetails	GFxWBID/WBID		Please enter your WBID email address and password to continue.	请输入你的WBID邮箱地址和密码后继续。
+GFxWBID/WBID/IncompleteSignInTitle	GFxWBID/WBID		NOT COMPLETE	未填写完整
+GFxWBID/WBID/InvalidAgeFormatDescription	GFxWBID/WBID		Date of birth must be in the format 'MMDDYYYY'	出生日期的格式必须为“MMDDYYYY”（月日年）
+GFxWBID/WBID/InvalidAgeFormatDescriptionUK	GFxWBID/WBID		Date of birth must be in the format 'DDMMYYYY'	出生日期的格式必须为“DDMMYYYY”（日月年）
+GFxWBID/WBID/InvalidAgeFormatTitle	GFxWBID/WBID		INVALID DATE OF BIRTH	出生日期无效
+GFxWBID/WBID/InvalidEmailDescription	GFxWBID/WBID		The email address you have entered is not a valid email address.	你输入的不是有效的邮箱地址。
+GFxWBID/WBID/InvalidEmailTitle	GFxWBID/WBID		EMAIL ADDRESS INVALID	邮箱地址无效
+GFxWBID/WBID/InvalidPasswordDescription	GFxWBID/WBID		"Password must be 6-32 characters including letters and numbers.\nExamples are ""42Entity8Thematic"", ""Repaint13013"", ""1604Reforestation"""	密码必须为6-32个字符，并包含字母和数字。\n例如“42Entity8Thematic”、“Repaint13013”、“1604Reforestation”
+GFxWBID/WBID/InvalidPasswordTitle	GFxWBID/WBID		INVALID PASSWORD	密码无效
+GFxWBID/WBID/MainMenuDescription	GFxWBID/WBID		Warner Bros. ID (WBID)\nBy linking Batman: Arkham City™ to a WBID, you will have access to exclusive community features.	Warner Bros. ID（WBID）\n将《蝙蝠侠：阿卡姆之城™》关联到WBID，即可使用专属社区功能。
+GFxWBID/WBID/MainMenuTitle	GFxWBID/WBID		WBID MENU	WBID菜单
+GFxWBID/WBID/NetworkErrorDescription	GFxWBID/WBID		There was an error connecting to the network. Please try again from the Main Menu	连接网络时发生错误。请从主菜单重试
+GFxWBID/WBID/NetworkErrorTitle	GFxWBID/WBID		NETWORK CONNECTION ERROR	网络连接错误
+GFxWBID/WBID/NewUserPrivacyPolicy	GFxWBID/WBID		PRIVACY POLICY	隐私政策
+GFxWBID/WBID/PasswordMismatchDescription	GFxWBID/WBID		Please re-enter your password twice successfully.	请重新输入两次相同的密码。
+GFxWBID/WBID/PasswordMismatchTitle	GFxWBID/WBID		PASSWORDS DON'T MATCH	两次密码不一致
+GFxWBID/WBID/PasswordResetDescription	GFxWBID/WBID		"If ""%s"" is a registered WBID, a message has been sent to you with instructions for resetting your password."	如果“%s”是已注册的WBID，我们已向你发送重置密码的说明。
+GFxWBID/WBID/PasswordResetTitle	GFxWBID/WBID		PASSWORD RESET	重置密码
+GFxWBID/WBID/RejectBoilerPlateDescription	GFxWBID/WBID		If you do not accept, WBID cannot be enabled.	如果不接受，将无法启用WBID。
+GFxWBID/WBID/RejectBoilerPlateTitle	GFxWBID/WBID		DECLINE?	拒绝？
+GFxWBID/WBID/RejectPrivacyPolicyFirstTimeDescription	GFxWBID/WBID		If you do not accept the Privacy Policy, WBID will be disabled.	如果不接受隐私政策，WBID将被停用。
+GFxWBID/WBID/RejectPrivacyPolicyFirstTimeTitle	GFxWBID/WBID		DECLINE PRIVACY POLICY?	拒绝隐私政策？
+GFxWBID/WBID/RejectPrivacyPolicyUpdateDescription	GFxWBID/WBID		If you do not accept the Privacy Policy update, WBID will be disabled.	如果不接受隐私政策的更新，WBID将被停用。
+GFxWBID/WBID/RejectPrivacyPolicyUpdateTitle	GFxWBID/WBID		DECLINE PRIVACY POLICY UPDATE?	拒绝隐私政策的更新？
+GFxWBID/WBID/RemindEmailVerificationDescription	GFxWBID/WBID		"Be sure to confirm your email address ""%s"". If you need to change this, go to www.batmanarkhamcity.com."	请务必确认你的邮箱地址“%s”。如需更改，请前往 www.batmanarkhamcity.com。
+GFxWBID/WBID/RemindEmailVerificationTitle	GFxWBID/WBID		EMAIL REMINDER	邮箱提醒
+GFxWBID/WBID/TextfieldEmail	GFxWBID/WBID		Email Address:	邮箱地址：
+GFxWBID/WBID/TextfieldPassword	GFxWBID/WBID		Enter Password:	输入密码：
+GFxWBID/WBID/TextfieldPasswordConfirm	GFxWBID/WBID		Confirm Password:	确认密码：
+GFxWBID/WBID/UnderageDescription	GFxWBID/WBID		We are sorry, but you don't qualify for a Warner Bros. ID account at this time.	很抱歉，你目前不符合注册Warner Bros. ID账号的条件。
+GFxWBID/WBID/UnderageTitle	GFxWBID/WBID		UNDERAGE NOTIFICATION	未达年龄通知
+GFxWBID/WBID/UpdatedPrivacyPolicy	GFxWBID/WBID		PRIVACY POLICY UPDATE	隐私政策更新
+GFxWBID/WBID/UseExistingDescription	GFxWBID/WBID		Please enter your WBID email address and password to create a Batman: Arkham City™ community profile.	请输入你的WBID邮箱地址和密码，创建《蝙蝠侠：阿卡姆之城™》社区档案。
+GFxWBID/WBID/UseExistingTitle	GFxWBID/WBID		USE EXISTING WBID	使用已有的WBID
+GFxWBID/WBID/WBIDAssociationNotifyDescription	GFxWBID/WBID		Congratulations, Batman: Arkham City™ has been successfully linked to your WBID!\n\nIf you have already verified your WBID email address, you now have access to all of the WBID benefits!	恭喜，《蝙蝠侠：阿卡姆之城™》已成功关联到你的WBID！\n\n如果你已经验证过WBID邮箱地址，现在就可以享受WBID的所有权益！
+GFxWBID/WBID/WBIDAssociationNotifyTitle	GFxWBID/WBID		WBID ASSOCIATION NOTIFY	WBID关联通知
+GFxWBID/WBID/WBIDCreatedDescription	GFxWBID/WBID		Congratulations, your WBID was successfully created! A message has been sent to your WBID email address. Click on the link within to complete your community website profile and earn your exclusive reward.	恭喜，你的WBID已创建成功！我们已向你的WBID邮箱发送了一封邮件。请点击其中的链接，完成你的社区网站档案，并领取专属奖励。
+GFxWBID/WBID/WBIDCreatedTitle	GFxWBID/WBID		WBID CREATION SUCCESSFUL	WBID创建成功
+GFxWBID/WBID/WBIDNotFoundDescription	GFxWBID/WBID		Your WBID could not be verified. Please check your email address and/or password and try again.	无法验证你的WBID。请检查你的邮箱地址和密码，然后重试。
+GFxWBID/WBID/WBIDNotFoundTitle	GFxWBID/WBID		WBID ASSOCIATION FAIL	WBID关联失败
+GFxWBID/WBID/WBIDTitle	GFxWBID/WBID		WBID	WBID

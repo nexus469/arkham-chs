@@ -1,0 +1,275 @@
+id	scene	speaker	en	zh
+N1_MAX_HintExplodeGenerator_BATMN_010	返回拘留区/N1_MAX_HintExplodeGenerator	蝙蝠侠	I need to disable that barrier.	我得关掉那道屏障。
+N1_MAX_HintExplodeGenerator_BATMN_020	返回拘留区/N1_MAX_HintExplodeGenerator	蝙蝠侠	I need to get through that barrier.	我得通过那道屏障。
+N1_MAX_HintExplodeGenerator_BATMN_030	返回拘留区/N1_MAX_HintExplodeGenerator	蝙蝠侠	Detective Vision will show me the power generator for that barrier.	侦探模式能让我找出那道屏障的发电机。
+N1_MAX_HintExplosiveGel_BATMN_010	返回拘留区/N1_MAX_HintExplosiveGel	蝙蝠侠	I need to disable that barrier.	我得关掉那道屏障。
+N1_MAX_HintExplosiveGel_BATMN_020	返回拘留区/N1_MAX_HintExplosiveGel	蝙蝠侠	I need to get through that barrier.	我得通过那道屏障。
+N1_MAX_HintExplosiveGel_BATMN_030	返回拘留区/N1_MAX_HintExplosiveGel	蝙蝠侠	I can get my Explosive Gel in range by planting it on the cart.	我把爆炸凝胶放到推车上，就能送进有效范围。
+N1_MAX_HintExplosiveGel_BATMN_040	返回拘留区/N1_MAX_HintExplosiveGel	蝙蝠侠	That button will deactivate the barrier.	那个按钮能关掉屏障。
+N1_MAX_HintExplosiveGelCart_BATMN_010	返回拘留区/N1_MAX_HintExplosiveGelCart	蝙蝠侠	Explosive Gel will destroy the generator, but I need to get it past the barrier.	爆炸凝胶能摧毁发电机，但我得先让它越过屏障。
+N1_MAX_HintExplosiveGelCart_BATMN_020	返回拘留区/N1_MAX_HintExplosiveGelCart	蝙蝠侠	I can get my Explosive Gel in range by planting it on the cart.	我把爆炸凝胶放到推车上，就能送进有效范围。
+N1_MAX_HintExplosiveGelCart_BATMN_030	返回拘留区/N1_MAX_HintExplosiveGelCart	蝙蝠侠	I need to take out that generator with Explosive Gel. If I plant it on the cart, I can move it in range.	我得用爆炸凝胶炸掉那台发电机。我把它放到推车上，就能送进有效范围。
+N1_MAX_Barracks_WrongWayA_BATMN_010	返回拘留区/N1_MAX_Barracks_WrongWayA	蝙蝠侠	This door leads to the elevators.	这扇门通往电梯。
+N1_MAX_Barracks_WrongWayA_BATMN_020	返回拘留区/N1_MAX_Barracks_WrongWayA	蝙蝠侠	I need to head back to Prisoner Holding.	我得回囚犯拘留区。
+N1_MAX_Barracks_WrongWayB_BATMN_010	返回拘留区/N1_MAX_Barracks_WrongWayB	蝙蝠侠	The door through Security is locked.	通往安保室的门锁住了。
+N1_MAX_Barracks_WrongWayB_BATMN_020	返回拘留区/N1_MAX_Barracks_WrongWayB	蝙蝠侠	I can get to Falcone through Prisoner Holding.	穿过囚犯拘留区，我就能找到法尔科内。
+N1_MAX_Barracks_HoldingSwitch_BATMN_010	返回拘留区/N1_MAX_Barracks_HoldingSwitch	蝙蝠侠	The manual lock override will open the door into the Holding cells.	手动解锁装置能打开通往拘留室的门。
+N1_MAX_PrisonerHoldingReturn_LimpetLockNudgeA_BATMN_010	返回拘留区/N1_MAX_PrisonerHoldingReturn_LimpetLockNudgeA	蝙蝠侠	Shut tight. Could be limpet locks on the other side. To destroy them, I'll need to find a way around first.	关得很死。另一侧可能装了吸附锁。要摧毁它们，我得先找到绕过去的路。
+N1_MAX_PrisonerHoldingReturn_LimpetLockNudgeB_BATMN_010	返回拘留区/N1_MAX_PrisonerHoldingReturn_LimpetLockNudgeB	蝙蝠侠	The door won't open. Might be limpet locks on the other side. I'll find another way into Booking.	门打不开。另一侧也许装了吸附锁。我另找一条路进登记处。
+N1_MAX_PrisonerHoldingReturn_LimpetLockNudgeC_BATMN_010	返回拘留区/N1_MAX_PrisonerHoldingReturn_LimpetLockNudgeC	蝙蝠侠	I've got the Explosive Gel. Now I can get through the locks in Booking and get to Falcone.	我有爆炸凝胶了。现在我可以炸开登记处的锁，去找法尔科内。
+N1_MAX_PrisonerHoldingReturn_BoltonPA_BOLTN_010	返回拘留区/N1_MAX_PrisonerHoldingReturn_BoltonPA	莱尔·博尔顿	One man. All you have to do is stop one man.	一个人。你们只要拦住一个人就行。
+N1_MAX_PrisonerHoldingReturn_BoltonPA_BOLTN_020	返回拘留区/N1_MAX_PrisonerHoldingReturn_BoltonPA	莱尔·博尔顿	This makes you all look bad.	这让你们所有人都很难看。
+N1_MAX_PrisonerHoldingReturn_BoltonPA_BOLTN_030	返回拘留区/N1_MAX_PrisonerHoldingReturn_BoltonPA	莱尔·博尔顿	But not as bad as you'll look once we've had a talk about it.	不过等咱们好好谈过之后，你们会更难看。
+N1_MAX_PrisonerHoldingReturn_EavesDropping_DOMIN_010	返回拘留区/N1_MAX_PrisonerHoldingReturn_EavesDropping	狱警多米尼克	Bolton's pissed. More than usual.	博尔顿气炸了。比平时更厉害。
+N1_MAX_PrisonerHoldingReturn_EavesDropping_DEAMR_020	返回拘留区/N1_MAX_PrisonerHoldingReturn_EavesDropping	狱警迪默	Screw him!	去他的！
+N1_MAX_PrisonerHoldingReturn_EavesDropping_DEAMR_030	返回拘留区/N1_MAX_PrisonerHoldingReturn_EavesDropping	狱警迪默	We clean up our boys the Batman busts up, then release the guys in these cells on Bolton's orders...just so they could back up Falcone.	咱们收拾被蝙蝠侠打残的弟兄，然后又按博尔顿的命令，把这些牢房里的家伙放出来……就为了让他们去给法尔科内撑腰。
+N1_MAX_PrisonerHoldingReturn_EavesDropping_DOMIN_040	返回拘留区/N1_MAX_PrisonerHoldingReturn_EavesDropping	狱警多米尼克	Apparently both the Rat King and the Bat want a piece of the Roman tonight.	看来今晚鼠王和蝙蝠都想找罗马人的麻烦。
+N1_MAX_PrisonerHoldingReturn_EavesDropping_DOMIN_050	返回拘留区/N1_MAX_PrisonerHoldingReturn_EavesDropping	狱警多米尼克	I'm more'n happy to throw some prisoners between ol' Carmine and those freaks.	往老卡迈恩和那些怪胎中间丢几个囚犯，我求之不得。
+N1_MAX_PrisonerHoldingReturn_EavesDropping_DEAMR_060	返回拘留区/N1_MAX_PrisonerHoldingReturn_EavesDropping	狱警迪默	Call me a softie, but I usually draw the line at human shields.	说我心软也好，拿人当肉盾，我一般是不干的。
+N1_MAX_PrisonerTransferReturn_OverhearFalcone_FALCN_010	移送区/N1_MAX_PrisonerTransferReturn_OverhearFalcone	卡迈恩·法尔科内	That freak put me in Blackgate, and you putzes can't keep him out!	就是那个怪胎把我送进黑门的，你们这帮蠢货竟然拦不住他！
+N1_MAX_PrisonerTransferReturn_OverhearFalcone_FALCN_020	移送区/N1_MAX_PrisonerTransferReturn_OverhearFalcone	卡迈恩·法尔科内	Things've gone downhill since I was in charge. You guys are supposed to be protectin' me.	我不管事之后，这里真是一天不如一天。你们可是应该保护我的。
+N1_MAX_PrisonerTransferReturn_OverhearFalcone_FALCN_030	移送区/N1_MAX_PrisonerTransferReturn_OverhearFalcone	卡迈恩·法尔科内	Deal with him, will ya?	你去收拾他，行吗？
+N1_MAX_PrisonerTransferReturn_ObjectiveStatement_BATMN_010	移送区/N1_MAX_PrisonerTransferReturn_ObjectiveStatement	蝙蝠侠	I can't interrogate Falcone with these guards at my back.	背后有这些守卫，我没法审问法尔科内。
+N1_MAX_PrisonerTransferReturn_ObjectiveStatement_BATMN_020	移送区/N1_MAX_PrisonerTransferReturn_ObjectiveStatement	蝙蝠侠	I'll take them out before I destroy the Limpet locks on the Warehouse door.	我先解决他们，再去摧毁仓库门上的吸附锁。
+N1_MAX_PrisonerTransferReturn_GuardsLockDoor_SIJHN_010	移送区/N1_MAX_PrisonerTransferReturn_GuardsLockDoor	狱警西	Never thought my main job would be to protect a convict.	真没想到，我的主要工作竟然是保护一个囚犯。
+N1_MAX_PrisonerTransferReturn_GuardsLockDoor_MRTNZ_020	移送区/N1_MAX_PrisonerTransferReturn_GuardsLockDoor	狱警马丁内斯	Better Falcone than any of the schmucks under him. Guy's a job-creator.	保护法尔科内，总比保护他手下那些蠢货强。那家伙能创造就业。
+N1_MAX_PrisonerTransferReturn_GuardsLockDoor_MRTNZ_030	移送区/N1_MAX_PrisonerTransferReturn_GuardsLockDoor	狱警马丁内斯	And it's always good to have a backup plan.	而且多个后备计划总是好的。
+N1_MAX_PrisonerTransferReturn_GelOnDoorStealth_BATMN_010	移送区/N1_MAX_PrisonerTransferReturn_GelOnDoorStealth	蝙蝠侠	I'll take out the patrol one-by-one.	我会逐个解决巡逻队。
+N1_MAX_PrisonerTransferReturn_GelOnDoorSpotted_MRTNZ_010	移送区/N1_MAX_PrisonerTransferReturn_GelOnDoorSpotted	狱警马丁内斯	He's trying to get Falcone! Shoot him!	他要去抓法尔科内！开枪打他！
+N1_MAX_PrisonerTransferReturn_AllClear_BATMN_010	移送区/N1_MAX_PrisonerTransferReturn_AllClear	蝙蝠侠	Time to see what Falcone knows about the Rat King.	该看看法尔科内知道鼠王的什么事了。
+N1_MAX_SealingTheDoor_MESSN_190	移送区/N1_MAX_SealingTheDoor	狱警梅辛杰	What happens if we can’t remove these tomorrow?	明天咱们要是拆不掉这些锁怎么办？
+N1_MAX_SealingTheDoor_MESSN_210	移送区/N1_MAX_SealingTheDoor	狱警梅辛杰	Oh yeah? How far down you think they’ll put us?	是吗？你觉得他们会把咱们降到多低？
+N1_MAX_LimpetLocks_ALFRD_050	移送区/N1_MAX_LimpetLocks	阿尔弗雷德	I’ve just the thing, but you’re going to have to get some elevation.	我正好有合适的东西，不过您得先登上高处。
+N1_MAX_PrisonerTransferReturn_PAGuardDownA_BOLTN_010	移送区的广播（随机）/N1_MAX_PrisonerTransferReturn_PAGuardDownA	莱尔·博尔顿	A TYGER Guard is down.	一名TYGER守卫倒下了。
+N1_MAX_PrisonerTransferReturn_PAGuardDownB_BOLTN_010	移送区的广播（随机）/N1_MAX_PrisonerTransferReturn_PAGuardDownB	莱尔·博尔顿	Man down!	有人倒下了！
+N1_MAX_PrisonerTransferReturn_PAGuardDownC_BOLTN_010	移送区的广播（随机）/N1_MAX_PrisonerTransferReturn_PAGuardDownC	莱尔·博尔顿	One of you got taken out. Find out who!	你们有人被放倒了。查清是谁！
+N1_MAX_PrisonerTransferReturn_PAGuardDownD_BOLTN_010	移送区的广播（随机）/N1_MAX_PrisonerTransferReturn_PAGuardDownD	莱尔·博尔顿	Someone's knocked out. I'm taking it out of everyone's pay.	有人被打晕了。这笔账我要从所有人的工资里扣。
+N1_MAX_PrisonerTransferReturn_PAGuardDownE_BOLTN_010	移送区的广播（随机）/N1_MAX_PrisonerTransferReturn_PAGuardDownE	莱尔·博尔顿	A patrol's offline. Find out if he's alive, then kick him.	有个巡逻的没了信号。看看他还活着没有，然后踹他一脚。
+N1_MAX_PrisonerTransferReturn_PAGuardDownF_BOLTN_010	移送区的广播（随机）/N1_MAX_PrisonerTransferReturn_PAGuardDownF	莱尔·博尔顿	TYGER down. If he wakes up, he's fired.	TYGER有人倒下。他要是醒了，就告诉他被开除了。
+N1_MAX_PrisonerTransferReturn_PAGuardDownG_BOLTN_010	移送区的广播（随机）/N1_MAX_PrisonerTransferReturn_PAGuardDownG	莱尔·博尔顿	Someone's heartrate dropped. Find the body.	有人的心率下降了。找到人。
+N1_MAX_PrisonerTransferReturn_PAGuardDownH_BOLTN_010	移送区的广播（随机）/N1_MAX_PrisonerTransferReturn_PAGuardDownH	莱尔·博尔顿	A heart monitor's orange. Check in.	有个心率监测器变橙了。报告情况。
+N1_MAX_PrisonerTransferReturn_PAGuardDownI_BOLTN_010	移送区的广播（随机）/N1_MAX_PrisonerTransferReturn_PAGuardDownI	莱尔·博尔顿	Hey. You breathing?	嘿。你还在喘气吗？
+N1_MAX_PrisonerTransferReturn_PAGuardDownJ_BOLTN_010	移送区的广播（随机）/N1_MAX_PrisonerTransferReturn_PAGuardDownJ	莱尔·博尔顿	A heart monitor went offline. Look into it.	有个心率监测器断线了。去查查。
+N1_MAX_PrisonerTransferReturn_PAdiscoverdA_BOLTN_010	移送区的广播（随机）/N1_MAX_PrisonerTransferReturn_PAdiscoverdA	莱尔·博尔顿	Open fire!	开火！
+N1_MAX_PrisonerTransferReturn_PAdiscoverdB_BOLTN_010	移送区的广播（随机）/N1_MAX_PrisonerTransferReturn_PAdiscoverdB	莱尔·博尔顿	Shoot him!	开枪打他！
+N1_MAX_PrisonerTransferReturn_PAdiscoverdC_BOLTN_010	移送区的广播（随机）/N1_MAX_PrisonerTransferReturn_PAdiscoverdC	莱尔·博尔顿	There he is!	他在那！
+N1_MAX_PrisonerTransferReturn_PAdiscoverdD_BOLTN_010	移送区的广播（随机）/N1_MAX_PrisonerTransferReturn_PAdiscoverdD	莱尔·博尔顿	Take him down!	把他拿下！
+N1_MAX_PrisonerTransferReturn_PAdiscoverdE_BOLTN_010	移送区的广播（随机）/N1_MAX_PrisonerTransferReturn_PAdiscoverdE	莱尔·博尔顿	Don't let him get away!	别让他跑了！
+N1_MAX_PrisonerTransferReturn_PAdiscoverdF_BOLTN_010	移送区的广播（随机）/N1_MAX_PrisonerTransferReturn_PAdiscoverdF	莱尔·博尔顿	Drop him!	放倒他！
+N1_MAX_PrisonerTransferReturn_PAdiscoverdG_BOLTN_010	移送区的广播（随机）/N1_MAX_PrisonerTransferReturn_PAdiscoverdG	莱尔·博尔顿	There! Now!	那边！快！
+N1_MAX_PrisonerTransferReturn_PAwhileAlertedA_BOLTN_010	移送区的广播（随机）/N1_MAX_PrisonerTransferReturn_PAwhileAlertedA	莱尔·博尔顿	Show him what happens when you mess with TYGER.	让他看看，招惹TYGER是什么下场。
+N1_MAX_PrisonerTransferReturn_PAwhileAlertedC_BOLTN_010	移送区的广播（随机）/N1_MAX_PrisonerTransferReturn_PAwhileAlertedC	莱尔·博尔顿	Keep him pinned!	别让他动弹！
+N1_MAX_PrisonerTransferReturn_PAwhileAlertedD_BOLTN_010	移送区的广播（随机）/N1_MAX_PrisonerTransferReturn_PAwhileAlertedD	莱尔·博尔顿	Shadows won't help you now.	现在阴影也帮不了你了。
+N1_MAX_PrisonerTransferReturn_PAwhileAlertedE_BOLTN_010	移送区的广播（随机）/N1_MAX_PrisonerTransferReturn_PAwhileAlertedE	莱尔·博尔顿	Finish him off!	了结他！
+N1_MAX_PrisonerTransferReturn_PAwhileAlertedF_BOLTN_010	移送区的广播（随机）/N1_MAX_PrisonerTransferReturn_PAwhileAlertedF	莱尔·博尔顿	He's running! Corner him!	他在跑！堵住他！
+N1_MAX_PrisonerTransferReturn_PAwhileAlertedG_BOLTN_010	移送区的广播（随机）/N1_MAX_PrisonerTransferReturn_PAwhileAlertedG	莱尔·博尔顿	Waste him!	干掉他！
+N1_MAX_PrisonerTransferReturn_PAwhileHiddenA_BOLTN_010	移送区的广播（随机）/N1_MAX_PrisonerTransferReturn_PAwhileHiddenA	莱尔·博尔顿	Our insurance covers friendly fire. See him again, let loose!	咱们的保险涵盖误伤。再看见他，就尽管打！
+N1_MAX_PrisonerTransferReturn_PAwhileHiddenB_BOLTN_010	移送区的广播（随机）/N1_MAX_PrisonerTransferReturn_PAwhileHiddenB	莱尔·博尔顿	You have one job. Find him, and end him.	你们只有一件事要做。找到他，干掉他。
+N1_MAX_PrisonerTransferReturn_PAwhileHiddenC_BOLTN_010	移送区的广播（随机）/N1_MAX_PrisonerTransferReturn_PAwhileHiddenC	莱尔·博尔顿	Demerits for everyone who lost him. Actually, if you kill him...half-demerits.	让他跑掉的，全都记过。不过，你们要是能杀了他……就只记半个过。
+N1_MAX_PrisonerTransferReturn_PAwhileHiddenD_BOLTN_010	移送区的广播（随机）/N1_MAX_PrisonerTransferReturn_PAwhileHiddenD	莱尔·博尔顿	I gave you guns. Must I aim them for you too?	枪我给你们了。难道还要我替你们瞄准？
+N1_MAX_PrisonerTransferReturn_PAwhileHiddenE_BOLTN_010	移送区的广播（随机）/N1_MAX_PrisonerTransferReturn_PAwhileHiddenE	莱尔·博尔顿	He's still around. He doesn't run from a fight.	他还在附近。他不会临阵脱逃。
+N1_MAX_PrisonerTransferReturn_PAwhileHiddenF_BOLTN_010	移送区的广播（随机）/N1_MAX_PrisonerTransferReturn_PAwhileHiddenF	莱尔·博尔顿	I've never seen such failure.	我从没见过这么失败的表现。
+N1_MAX_PrisonerTransferReturn_PAcompleted_BOLTN_010	移送区的广播（随机）/N1_MAX_PrisonerTransferReturn_PAcompleted	莱尔·博尔顿	Magnificent.	了不起。
+N1_MAX_ChasingFalcone_NudgeUnexplodedLimpetLocks_BATMN_010	前往仓库/N1_MAX_ChasingFalcone_NudgeUnexplodedLimpetLocks	蝙蝠侠	I need to get to Falcone.	我得去找法尔科内。
+N1_MAX_ChasingFalcone_NudgeA_BATMN_010	前往仓库/N1_MAX_ChasingFalcone_NudgeA	蝙蝠侠	Falcone went from Booking to the Warehouse.	法尔科内从登记处去了仓库。
+N1_MAX_ChasingFalcone_NudgeB_BATMN_010	前往仓库/N1_MAX_ChasingFalcone_NudgeB	蝙蝠侠	I have the Explosive Gel. I'll destroy the Limpet locks on the bay door and enter the Warehouse.	我有爆炸凝胶。我去摧毁卷帘门上的吸附锁，进入仓库。
+N1_MAX_ChasingFalcone_NudgeLimpetLockAdjacent_BATMN_010	前往仓库/N1_MAX_ChasingFalcone_NudgeLimpetLockAdjacent	蝙蝠侠	I'll destroy these Limpet locks with the Explosive Gel.	我用爆炸凝胶摧毁这些吸附锁。
+N1_MAX_ChasingFalcone_NudgeExplodedLimpetLocks_BATMN_010	前往仓库/N1_MAX_ChasingFalcone_NudgeExplodedLimpetLocks	蝙蝠侠	The door to the Warehouse is open. Falcone can't be far off.	通往仓库的门开了。法尔科内应该不远了。
+N1_MAX_ChasingFalcone_NudgeC_BATMN_010	前往仓库/N1_MAX_ChasingFalcone_NudgeC	蝙蝠侠	I need real answers. I'll head to the Warehouse to find Falcone.	我需要真正的答案。我去仓库找法尔科内。
+N1_MAX_FalconeApproach_Direction_BATMN_010	前往仓库/N1_MAX_FalconeApproach_Direction	蝙蝠侠	Falcone's through here.	法尔科内就在里面。
+N1_MAX_FalconeApproach_CartPuzzleNudge_BATMN_010	前往仓库/N1_MAX_FalconeApproach_CartPuzzleNudge	蝙蝠侠	I need to move past this cart.	我得越过这辆推车。
+N1_MAX_FalconeApproach_CartPuzzleNudge_BATMN_020	前往仓库/N1_MAX_FalconeApproach_CartPuzzleNudge	蝙蝠侠	I can use this handle to move the cart.	我可以用这个手柄移动推车。
+N1_MAX_FalconeApproach_CartPuzzleNudge_BATMN_030	前往仓库/N1_MAX_FalconeApproach_CartPuzzleNudge	蝙蝠侠	I need to get past this cart. I'll use the handle to move it.	我得越过这辆推车。我用手柄把它移开。
+N1_MAX_FalconeApproach_PATauntA_FALCN_010	前往仓库/N1_MAX_FalconeApproach_PATauntA	卡迈恩·法尔科内	Night’s barely started, and you idiots already blew it. When I say “no one gets in” — ah, hell.	今晚才刚开始，你们这些白痴就搞砸了。我说“谁也不许进来”的时候——啊，见鬼。
+N1_MAX_FalconeApproach_PATauntA_FALCN_020	前往仓库/N1_MAX_FalconeApproach_PATauntA	卡迈恩·法尔科内	I know you hear me, freak. I own this prison.	我知道你听得见，怪胎。这座监狱是我的。
+N1_MAX_FalconeApproach_PATauntA_FALCN_030	前往仓库/N1_MAX_FalconeApproach_PATauntA	卡迈恩·法尔科内	They’re all in my pocket.	他们全都被我收买了。
+N1_MAX_FalconeApproach_PATauntB_FALCN_010	前往仓库/N1_MAX_FalconeApproach_PATauntB	卡迈恩·法尔科内	My lawyers'll have me out by Christmas.	圣诞节之前，我的律师就能把我弄出去。
+N1_MAX_FalconeApproach_PATauntB_FALCN_020	前往仓库/N1_MAX_FalconeApproach_PATauntB	卡迈恩·法尔科内	Blackgate's a footnote in Falcone history…just like you.	黑门监狱在法尔科内的历史上只是个脚注……就跟你一样。
+N1_MAX_FalconeApproach_PATauntC_FALCN_010	前往仓库/N1_MAX_FalconeApproach_PATauntC	卡迈恩·法尔科内	Gotham’s mine, Batman. Always has been… Always will be.	哥谭是我的，蝙蝠侠。一直都是……永远都是。
+N1_MAX_FalconeApproach_PATauntC_FALCN_020	前往仓库/N1_MAX_FalconeApproach_PATauntC	卡迈恩·法尔科内	Even in here, I’ve got real power.	就算在这里面，我也有真正的权力。
+N1_MAX_FalconeApproach_PATauntD_FALCN_010	前往仓库/N1_MAX_FalconeApproach_PATauntD	卡迈恩·法尔科内	You come in here and threaten me?	你跑到这里来威胁我？
+N1_MAX_FalconeApproach_PATauntD_FALCN_020	前往仓库/N1_MAX_FalconeApproach_PATauntD	卡迈恩·法尔科内	You’re dead! Dead!	你死定了！死定了！
+N1_MAX_FalconeApproach_PATauntE_FALCN_010	前往仓库/N1_MAX_FalconeApproach_PATauntE	卡迈恩·法尔科内	Rats, Bats, Penguins… Ha! Bring the whole damn zoo, freak!	老鼠，蝙蝠，企鹅……哈！把整个该死的动物园都带来吧，怪胎！
+N1_MAX_FalconeApproach_PAoptionalFalconeA_FALCN_010	前往仓库/N1_MAX_FalconeApproach_PAoptionalFalconeA	卡迈恩·法尔科内	What are you doing here, Bat?! You’re thicker than these walls, y’know? I’m already in prison!	你来这干什么，蝙蝠？！你的脑袋比这些墙还厚，知道吗？我已经在坐牢了！
+N1_MAX_FalconeApproach_PAoptionalFalconeB_FALCN_010	前往仓库/N1_MAX_FalconeApproach_PAoptionalFalconeB	卡迈恩·法尔科内	Listen up, boys. I paid good money to enjoy a nice, quiet evening. So keep that walking freakshow away from me, or it’s your asses.	听好了，弟兄们。我花了大价钱，就为了舒舒服服过个清静的晚上。所以别让那个会走路的怪物靠近我，不然你们就等着瞧。
+N1_MAX_FalconeApproach_PAoptionalFalconeC_FALCN_010	前往仓库/N1_MAX_FalconeApproach_PAoptionalFalconeC	卡迈恩·法尔科内	Hey Batman, tell your boy Gordon to go make a coupla’ arrests, huh? The morons he’s been bringing in lately, ain’t exactly up to snuff.	嘿，蝙蝠侠，叫你那个小弟戈登去多抓几个人，行吧？他最近送进来的那些白痴，水平可不怎么样。
+N1_MAX_FalconeApproach_PAoptionalFalconeD_FALCN_010	前往仓库/N1_MAX_FalconeApproach_PAoptionalFalconeD	卡迈恩·法尔科内	I’m not paying you idiots to just let him waltz in like that! Have you tried…oh, I don’t know…SHOOTING HIM IN THE FACE?!	我付钱给你们这些白痴，可不是让他这么大摇大摆走进来的！你们有没有试过……哦，我也不知道……“朝他脸上开枪”？！
+N1_MAX_FalconeApproach_PAoptionalFalconeE_FALCN_010	前往仓库/N1_MAX_FalconeApproach_PAoptionalFalconeE	卡迈恩·法尔科内	"Coward...trying to kick a man when he's down. Seems more ""vulture"" than ""bat"" to me."	懦夫……专挑人落魄的时候踢上一脚。我看你更像“秃鹫”，不像“蝙蝠”。
+N1_MAX_FalconeApproach_PAoptionalFalconeF_FALCN_010	前往仓库/N1_MAX_FalconeApproach_PAoptionalFalconeF	卡迈恩·法尔科内	Oh, I get it now. First the Rat, and then the Bat, coming to finish the job. A real confederacy of rodents, is that right?!	哦，我现在明白了。先是老鼠，再是蝙蝠，都来把活干完。真是耗子大联盟，是不是？！
+N1_MAX_FalconePreEncounter_PowerGeneratorDown_RCHRD_010	前往仓库/N1_MAX_FalconePreEncounter_PowerGeneratorDown	理查德	You guys hear that?	你们听见了吗？
+N1_MAX_FalconePreEncounter_GuardChatterA_RCHRD_010	前往仓库/N1_MAX_FalconePreEncounter_GuardChatterA	理查德	I'm outta my cell half an hour, and Batman's already here.	我才出牢房半小时，蝙蝠侠就已经来了。
+N1_MAX_FalconePreEncounter_GuardChatterA_JAMES_020	前往仓库/N1_MAX_FalconePreEncounter_GuardChatterA	詹姆斯	Hope you stretched.	希望你做过拉伸。
+N1_MAX_FalconePreEncounter_GuardChatterA_RCHRD_030	前往仓库/N1_MAX_FalconePreEncounter_GuardChatterA	理查德	I been doin' yoga with the boss. Don't worry about me.	我一直跟着老板练瑜伽。别替我操心。
+N1_MAX_FalconePreEncounter_GuardChatterB_RCHRD_010	前往仓库/N1_MAX_FalconePreEncounter_GuardChatterB	理查德	I'm tellin' ya man, yoga's done me a world a' good.	跟你说，哥们，瑜伽对我好处大着呢。
+N1_MAX_FalconePreEncounter_GuardChatterB_RCHRD_020	前往仓库/N1_MAX_FalconePreEncounter_GuardChatterB	理查德	Sayin' your mantras when you get your chocolates aligned.	一边念“馒头罗”，一边把你的“巧克力”对齐。
+N1_MAX_FalconePreEncounter_GuardChatterB_JAMES_030	前往仓库/N1_MAX_FalconePreEncounter_GuardChatterB	詹姆斯	"First off, it's pronounced ""mantra."""	首先，那念“曼怛罗”。
+N1_MAX_FalconePreEncounter_GuardChatterB_JAMES_040	前往仓库/N1_MAX_FalconePreEncounter_GuardChatterB	詹姆斯	"Second, they're called ""chakras."""	第二，那叫“查克拉”。
+N1_MAX_FalconePreEncounter_GuardChatterB_JAMES_050	前往仓库/N1_MAX_FalconePreEncounter_GuardChatterB	詹姆斯	"Third, Imma teach you ""head in the toilet"" pose if you don't focus."	第三，你要是再不专心，我就教你一招“脑袋塞马桶式”。
+N1_MAX_FalconePreEncounter_GuardChatterB_RCHRD_060	前往仓库/N1_MAX_FalconePreEncounter_GuardChatterB	理查德	Whoa, whoa. Sounds like YOU need yoga.	哇，哇。听起来该练瑜伽的是“你”。
+N1_MAX_FalconePreEncounter_BatmanSpotted_JAMES_010	前往仓库/N1_MAX_FalconePreEncounter_BatmanSpotted	詹姆斯	Y'gonna die on Falcone's doorstep, Batman!	你会死在法尔科内的门口，蝙蝠侠！
+N1_MAX_FalconePreEncounter_FalconePAcheckUp_FALCN_010	前往仓库/N1_MAX_FalconePreEncounter_FalconePAcheckUp	卡迈恩·法尔科内	Hey, you guys dead or what? Heh. Third-stringers.	嘿，你们都死了还是怎么着？嘿。一帮三流替补。
+N1_MAX_FalconePreEncounter_FalconePAcheckUp_FALCN_020	前往仓库/N1_MAX_FalconePreEncounter_FalconePAcheckUp	卡迈恩·法尔科内	Guess the Bat got you.	看来蝙蝠把你们解决了。
+N1_MAX_FalconePreEncounter_FalconePAcheckUp_FALCN_030	前往仓库/N1_MAX_FalconePreEncounter_FalconePAcheckUp	卡迈恩·法尔科内	Time to roll out the red carpet.	该铺红地毯迎客了。
+N1_MAX_FalconePreEncounter_Softlock_BATMN_010	前往仓库/N1_MAX_FalconePreEncounter_Softlock	蝙蝠侠	Armed guards on the other side of this door. I need to get the drop on them.	这扇门另一侧有持枪守卫。我得突袭他们。
+N1_MAX_FalconePreEncounter_Softlock_BATMN_020	前往仓库/N1_MAX_FalconePreEncounter_Softlock	蝙蝠侠	I'll find another way around.	我另找一条路绕过去。
+N1_MAX_FalconePreEncounter_Softlock_BATMN_030	前往仓库/N1_MAX_FalconePreEncounter_Softlock	蝙蝠侠	Catch them by surprise.	给他们来个出其不意。
+N1_MAX_FalconeBossfight_Intro_BATMN_010	对战法尔科内/N1_MAX_FalconeBossfight_Intro	蝙蝠侠	Where's the Rat King, Falcone?	鼠王在哪，法尔科内？
+N1_MAX_FalconeBossfight_Intro_FALCN_020	对战法尔科内/N1_MAX_FalconeBossfight_Intro	卡迈恩·法尔科内	He's a no-show!	他没露面！
+N1_MAX_FalconeBossfight_Intro_FALCN_030	对战法尔科内/N1_MAX_FalconeBossfight_Intro	卡迈恩·法尔科内	Unless he's you, Batman?	除非他就是你，蝙蝠侠？
+N1_MAX_FalconeBossfight_Intro_FALCN_040	对战法尔科内/N1_MAX_FalconeBossfight_Intro	卡迈恩·法尔科内	What's the caped crusader doing behind bars, anyway?	话说，披风斗士跑到牢里来干什么？
+N1_MAX_FalconeBossfight_Intro_BATMN_050	对战法尔科内/N1_MAX_FalconeBossfight_Intro	蝙蝠侠	Moving you to the infirmary.	送你去医务室。
+N1_MAX_FalconeBossfight_Intro_FALCN_060	对战法尔科内/N1_MAX_FalconeBossfight_Intro	卡迈恩·法尔科内	Ahhh. Hey, the Bat does comedy, too! Well, I'm happy to play along.	啊哈。嘿，蝙蝠还会讲笑话！行啊，我很乐意奉陪。
+N1_MAX_FalconeBossfight_Intro_FALCN_080	对战法尔科内/N1_MAX_FalconeBossfight_Intro	卡迈恩·法尔科内	Show him a good time, boys!	好好招待他，弟兄们！
+N1_MAX_FalconeBossfight_DoorIdle_BATMN_010	对战法尔科内/N1_MAX_FalconeBossfight_DoorIdle	蝙蝠侠	Falcone's goons can't protect him now.	法尔科内的打手现在保护不了他了。
+N1_MAX_FalconeBossfight_DoorIdle_BATMN_020	对战法尔科内/N1_MAX_FalconeBossfight_DoorIdle	蝙蝠侠	Time for answers.	该给我答案了。
+N1_MAX_FalconeBossfight_DoorIdle_BATMN_030	对战法尔科内/N1_MAX_FalconeBossfight_DoorIdle	蝙蝠侠	There's Falcone.	法尔科内在那。
+N1_MAX_FalconeBossfight_DoorIdle_FALCN_040	对战法尔科内/N1_MAX_FalconeBossfight_DoorIdle	卡迈恩·法尔科内	You're a persistent son of a bitch.	你这狗娘养的可真难缠。
+N1_MAX_FalconeBossfight_DoorIdle_FALCN_050	对战法尔科内/N1_MAX_FalconeBossfight_DoorIdle	卡迈恩·法尔科内	Step closer!	走近点！
+N1_MAX_FalconeBossfight_DoorIdle_FALCN_060	对战法尔科内/N1_MAX_FalconeBossfight_DoorIdle	卡迈恩·法尔科内	You're trespassin', Batman.	你这是非法入侵，蝙蝠侠。
+N1_MAX_FalconeBossfight_DoorIdle_FALCN_070	对战法尔科内/N1_MAX_FalconeBossfight_DoorIdle	卡迈恩·法尔科内	You just gonna haunt the doorway?	你就打算像个鬼似的杵在门口？
+N1_MAX_FalconeBossfight_DoorIdle_VERNO_070	对战法尔科内/N1_MAX_FalconeBossfight_DoorIdle	弗农	Hey boss, I think he's afraid of ya!	嘿，老板，我看他是怕你！
+N1_MAX_FalconeBossfight_DoorIdle_FALCN_080	对战法尔科内/N1_MAX_FalconeBossfight_DoorIdle	卡迈恩·法尔科内	You comin' in? You're lettin' the heat out.	你进不进来？热气都让你放跑了。
+N1_MAX_FalconeBossfight_DoorIdle_VERNO_080	对战法尔科内/N1_MAX_FalconeBossfight_DoorIdle	弗农	That costume looks even stupider in person.	那身戏服当面看更蠢了。
+N1_MAX_FalconeBossfight_DoorIdle_VERNO_090	对战法尔科内/N1_MAX_FalconeBossfight_DoorIdle	弗农	If you're smart, you'll turn around now.	你要是聪明，现在就掉头回去。
+N1_MAX_FalconeBossfight_CartOneDeployed_FALCN_010	对战法尔科内/N1_MAX_FalconeBossfight_CartOneDeployed	卡迈恩·法尔科内	Safeties off, boys! Shoot him, and dump his body in the cart.	打开保险，弟兄们！开枪打他，再把他的尸体扔进推车。
+N1_MAX_FalconeBossfight_CartOneDeployed_FALCN_020	对战法尔科内/N1_MAX_FalconeBossfight_CartOneDeployed	卡迈恩·法尔科内	Grab some guns, boys! Shoot him, and dump his body in a cart.	拿上枪，弟兄们！开枪打他，再把他的尸体扔进推车。
+N1_MAX_FalconeBossfight_PillarOneDestroyed_FALCN_010	对战法尔科内/N1_MAX_FalconeBossfight_PillarOneDestroyed	卡迈恩·法尔科内	Gah! Dammit! You takin' the whole building down?	啊！该死！你要把整栋楼都拆了吗？
+N1_MAX_FalconeBossfight_ShootPhaseOneDone_FALCN_010	对战法尔科内/N1_MAX_FalconeBossfight_ShootPhaseOneDone	卡迈恩·法尔科内	Agh, waste of time. Get in there and take him down!	啊，浪费时间。都给我上，把他拿下！
+N1_MAX_FalconeBossfight_CardTwoDeployed_FALCN_010	对战法尔科内/N1_MAX_FalconeBossfight_CardTwoDeployed	卡迈恩·法尔科内	Put a bullet in his head!	给他脑袋上来一枪！
+N1_MAX_FalconeBossfight_PillarTwoDestroyed_FALCN_010	对战法尔科内/N1_MAX_FalconeBossfight_PillarTwoDestroyed	卡迈恩·法尔科内	Gah! Enough screwin' around.	啊！别再闹了。
+N1_MAX_FalconeBossfight_PillarTwoDestroyed_FALCN_020	对战法尔科内/N1_MAX_FalconeBossfight_PillarTwoDestroyed	卡迈恩·法尔科内	I'll shred ya!	我要把你撕成碎片！
+N1_MAX_FalconeBossfight_MinigunReveal_FALCN_010	对战法尔科内/N1_MAX_FalconeBossfight_MinigunReveal	卡迈恩·法尔科内	Say cheese, Batman. I'll make it Swiss!	说“芝士”，蝙蝠侠。我把你打成瑞士奶酪！
+N1_MAX_FalconeBossfight_MinigunReveal_FALCN_015	对战法尔科内/N1_MAX_FalconeBossfight_MinigunReveal	卡迈恩·法尔科内	I hoped I'd get to use this.	我就盼着能用上这个。
+N1_MAX_FalconeBossfight_MinigunReveal_FALCN_020	对战法尔科内/N1_MAX_FalconeBossfight_MinigunReveal	卡迈恩·法尔科内	Try'n dodge this!	看你怎么躲这个！
+N1_MAX_FalconeBossfight_MinigunReveal_FALCN_030	对战法尔科内/N1_MAX_FalconeBossfight_MinigunReveal	卡迈恩·法尔科内	Hey Bats, stay put! Got a present for ya.	嘿，蝙蝠仔，别动！有份礼物给你。
+N1_MAX_FalconeBossfight_MinigunReveal_FALCN_040	对战法尔科内/N1_MAX_FalconeBossfight_MinigunReveal	卡迈恩·法尔科内	Christmas in July! Die freak!	七月过圣诞！去死吧，怪胎！
+N1_MAX_FalconeBossfight_ShootPhaseTwoDone_FALCN_010	对战法尔科内/N1_MAX_FalconeBossfight_ShootPhaseTwoDone	卡迈恩·法尔科内	He's blowin' up the floor!	他在炸地板！
+N1_MAX_FalconeBossfight_ShootPhaseTwoDone_FALCN_020	对战法尔科内/N1_MAX_FalconeBossfight_ShootPhaseTwoDone	卡迈恩·法尔科内	Keep him away from the cart!	别让他靠近推车！
+N1_MAX_FalconeBossfight_FalconePunchedA_BATMN_020	对战法尔科内/N1_MAX_FalconeBossfight_FalconePunchedA	蝙蝠侠	One last time.	我最后问一次。
+N1_MAX_FalconeBossfight_FalconePunchedA_BATMN_030	对战法尔科内/N1_MAX_FalconeBossfight_FalconePunchedA	蝙蝠侠	The Rat King.	鼠王。
+N1_MAX_FalconeBossfight_FalconePunchedA_BATMN_040	对战法尔科内/N1_MAX_FalconeBossfight_FalconePunchedA	蝙蝠侠	Who is he?!	他是谁？！
+N1_MAX_FalconeBossfight_FalconePunchedA_FALCN_050	对战法尔科内/N1_MAX_FalconeBossfight_FalconePunchedA	卡迈恩·法尔科内	Your mother!	你妈！
+N1_MAX_FalconeBossfight_FalconePunchedB_BATMN_020	对战法尔科内/N1_MAX_FalconeBossfight_FalconePunchedB	蝙蝠侠	You saw him!	你见过他！
+N1_MAX_FalconeBossfight_FalconePunchedB_FALCN_030	对战法尔科内/N1_MAX_FalconeBossfight_FalconePunchedB	卡迈恩·法尔科内	He came at me from the shadows!	他是从暗处偷袭我的！
+N1_MAX_FalconeBossfight_FalconePunchedB_FALCN_040	对战法尔科内/N1_MAX_FalconeBossfight_FalconePunchedB	卡迈恩·法尔科内	Stabbed me in the back!	从背后捅了我一刀！
+N1_MAX_FalconeBossfight_FalconeKnifeAttack_BATMN_050	对战法尔科内/N1_MAX_FalconeBossfight_FalconeKnifeAttack	蝙蝠侠	Not good enough!	这不够！
+N1_MAX_FalconeBossfight_FalconeKnifeAttack_FALCN_070	对战法尔科内/N1_MAX_FalconeBossfight_FalconeKnifeAttack	卡迈恩·法尔科内	Fine.	好吧。
+N1_MAX_FalconeBossfight_FalconeKnifeAttack_FALCN_080	对战法尔科内/N1_MAX_FalconeBossfight_FalconeKnifeAttack	卡迈恩·法尔科内	I got bagged, OK?	我被套了头，行了吧？
+N1_MAX_FalconeBossfight_FalconeKnifeAttack_FALCN_090	对战法尔科内/N1_MAX_FalconeBossfight_FalconeKnifeAttack	卡迈恩·法尔科内	Lights out.	眼前一黑。
+N1_MAX_FalconeBossfight_FalconeKnifeAttack_FALCN_100	对战法尔科内/N1_MAX_FalconeBossfight_FalconeKnifeAttack	卡迈恩·法尔科内	Couldn't see a goddamn thing.	他妈的什么也看不见。
+N1_MAX_FalconeBossfight_FalconeKnifeAttack_FALCN_110	对战法尔科内/N1_MAX_FalconeBossfight_FalconeKnifeAttack	卡迈恩·法尔科内	When the bag came off, he was there.	头套摘掉的时候，他就在那。
+N1_MAX_FalconeBossfight_FalconeKnifeAttack_FALCN_120	对战法尔科内/N1_MAX_FalconeBossfight_FalconeKnifeAttack	卡迈恩·法尔科内	In the chapel.	在礼拜堂里。
+N1_MAX_FalconeBossfight_FalconeKnifeAttack_BATMN_130	对战法尔科内/N1_MAX_FalconeBossfight_FalconeKnifeAttack	蝙蝠侠	Who?!	谁？！
+N1_MAX_FalconeBossfight_FalconeKnifeAttack_FALCN_140	对战法尔科内/N1_MAX_FalconeBossfight_FalconeKnifeAttack	卡迈恩·法尔科内	Otis Flannegan.	奥蒂斯·弗兰尼根。
+N1_MAX_FalconeBossfight_FalconeKnifeAttack_FALCN_150	对战法尔科内/N1_MAX_FalconeBossfight_FalconeKnifeAttack	卡迈恩·法尔科内	You know him?	你认识他吗？
+N1_MAX_FalconeBossfight_FalconeKnifeAttack_FALCN_160	对战法尔科内/N1_MAX_FalconeBossfight_FalconeKnifeAttack	卡迈恩·法尔科内	High priest of crazy.	疯子里的大祭司。
+N1_MAX_FalconeBossfight_FalconeKnifeAttack_FALCN_170	对战法尔科内/N1_MAX_FalconeBossfight_FalconeKnifeAttack	卡迈恩·法尔科内	Lives in the walls.	住在墙里。
+N1_MAX_FalconeBossfight_FalconeKnifeAttack_BATMN_180	对战法尔科内/N1_MAX_FalconeBossfight_FalconeKnifeAttack	蝙蝠侠	Otis Flannegan is the Rat King?	奥蒂斯·弗兰尼根就是鼠王？
+N1_MAX_FalconeBossfight_FalconeKnifeAttack_FALCN_190	对战法尔科内/N1_MAX_FalconeBossfight_FalconeKnifeAttack	卡迈恩·法尔科内	He wasn't handing out business cards.	他又没给我递名片。
+N1_MAX_FalconeBossfight_FalconeHeadbutted_FALCN_020	对战法尔科内/N1_MAX_FalconeBossfight_FalconeHeadbutted	卡迈恩·法尔科内	You got a funny way of saying thanks, freak.	你道谢的方式还真特别，怪胎。
+N1_MAX_FalconeBossfight_FalconeHeadbutted_FALCN_030	对战法尔科内/N1_MAX_FalconeBossfight_FalconeHeadbutted	卡迈恩·法尔科内	Jesus.	天哪。
+N1_MAX_FalconeBossfight_FalconeDefeated_FALCN_010	对战法尔科内/N1_MAX_FalconeBossfight_FalconeDefeated	卡迈恩·法尔科内	Son of a—argh!	狗娘养——啊！
+N1_MAX_FalconeBossfight_FalconeCleverTaunts_FALCN_010	交战中的喊话与提示/N1_MAX_FalconeBossfight_FalconeCleverTaunts	卡迈恩·法尔科内	Yer sick in the head, freak!	你脑子有病，怪胎！
+N1_MAX_FalconeBossfight_FalconeCleverTaunts_FALCN_020	交战中的喊话与提示/N1_MAX_FalconeBossfight_FalconeCleverTaunts	卡迈恩·法尔科内	Since you showed up, Gotham's only gotten worse!	自从你出现，哥谭只是越来越糟！
+N1_MAX_FalconeBossfight_FalconeCleverTaunts_FALCN_030	交战中的喊话与提示/N1_MAX_FalconeBossfight_FalconeCleverTaunts	卡迈恩·法尔科内	Dumbass vigilante! You wanna control Gotham, you gotta organize!	蠢货义警！想控制哥谭，你就得有组织！
+N1_MAX_FalconeBossfight_FalconeCleverTaunts_FALCN_040	交战中的喊话与提示/N1_MAX_FalconeBossfight_FalconeCleverTaunts	卡迈恩·法尔科内	First I wanted ya dead to protect my bottom line. Now, I just want ya dead!	一开始我要你死，是为了保住我的钱。现在，我就是要你死！
+N1_MAX_FalconeBossfight_FalconeCleverTaunts_FALCN_050	交战中的喊话与提示/N1_MAX_FalconeBossfight_FalconeCleverTaunts	卡迈恩·法尔科内	Eat dirt, Jabroni!	吃土去吧，废物！
+N1_MAX_FalconeBossfight_FalconeCleverTaunts_FALCN_060	交战中的喊话与提示/N1_MAX_FalconeBossfight_FalconeCleverTaunts	卡迈恩·法尔科内	I'll feed ya to yer own bats!	我要拿你去喂你自己的蝙蝠！
+N1_MAX_FalconeBossfight_FalconeCleverTaunts_FALCN_070	交战中的喊话与提示/N1_MAX_FalconeBossfight_FalconeCleverTaunts	卡迈恩·法尔科内	Yer gonna sink in the harbor. Maybe I'll even kill ya first!	你会沉到港口底下。说不定我还会先把你杀了！
+N1_MAX_FalconeBossfight_FalconeCleverTaunts_FALCN_080	交战中的喊话与提示/N1_MAX_FalconeBossfight_FalconeCleverTaunts	卡迈恩·法尔科内	Now I'm glad you came to Blackgate! Save me havin' to kill ya when I get out!	我现在倒高兴你来了黑门！省得我出去以后还得去杀你！
+N1_MAX_FalconeBossfight_FalconeCleverTaunts_FALCN_090	交战中的喊话与提示/N1_MAX_FalconeBossfight_FalconeCleverTaunts	卡迈恩·法尔科内	After this, I'll go after your pals Dent and Gordon!	解决了你，我就去收拾你的朋友丹特和戈登！
+N1_MAX_FalconeBossfight_FalconeCleverTaunts_FALCN_100	交战中的喊话与提示/N1_MAX_FalconeBossfight_FalconeCleverTaunts	卡迈恩·法尔科内	I'll turn that cape into a door mat!	我要把那件披风做成门垫！
+N1_MAX_FalconeBossfight_FalconeGrenadeTaunts_FALCN_010	交战中的喊话与提示/N1_MAX_FalconeBossfight_FalconeGrenadeTaunts	卡迈恩·法尔科内	Try not to splatter on my suit.	可别溅到我的西装上。
+N1_MAX_FalconeBossfight_FalconeGrenadeTaunts_FALCN_020	交战中的喊话与提示/N1_MAX_FalconeBossfight_FalconeGrenadeTaunts	卡迈恩·法尔科内	Catch!	接着！
+N1_MAX_FalconeBossfight_FalconeGrenadeTaunts_FALCN_030	交战中的喊话与提示/N1_MAX_FalconeBossfight_FalconeGrenadeTaunts	卡迈恩·法尔科内	They'll fit what's left of ya in a freezer bag.	你剩下的那点东西，一个保鲜袋就装得下。
+N1_MAX_FalconeBossfight_FalconeGatlingTaunts_FALCN_010	交战中的喊话与提示/N1_MAX_FalconeBossfight_FalconeGatlingTaunts	卡迈恩·法尔科内	Big boss, big gun!	大老板，大枪！
+N1_MAX_FalconeBossfight_FalconeGatlingTaunts_FALCN_020	交战中的喊话与提示/N1_MAX_FalconeBossfight_FalconeGatlingTaunts	卡迈恩·法尔科内	Say cheese! I'll make ya into Swiss!	说“芝士”！我把你打成瑞士奶酪！
+N1_MAX_FalconeBossfight_FalconeGatlingTaunts_FALCN_030	交战中的喊话与提示/N1_MAX_FalconeBossfight_FalconeGatlingTaunts	卡迈恩·法尔科内	This is for killin' elephants...and Bats!	这是用来打大象……还有蝙蝠的！
+N1_MAX_FalconeBossfightExert_GrenadeCocky_FALCN_010	交战中的喊话与提示/N1_MAX_FalconeBossfightExert_GrenadeCocky	卡迈恩·法尔科内	Fire in the hole!	要爆炸了！
+N1_MAX_FalconeBossfightExert_GrenadeCocky_FALCN_020	交战中的喊话与提示/N1_MAX_FalconeBossfightExert_GrenadeCocky	卡迈恩·法尔科内	Catch!	接着！
+N1_MAX_FalconeBossfightExert_GrenadeCocky_FALCN_030	交战中的喊话与提示/N1_MAX_FalconeBossfightExert_GrenadeCocky	卡迈恩·法尔科内	Hot potato!	烫手山芋！
+N1_MAX_FalconeBossfightExert_GrenadeCocky_FALCN_040	交战中的喊话与提示/N1_MAX_FalconeBossfightExert_GrenadeCocky	卡迈恩·法尔科内	That suit blast-proof?	你那身衣服防爆吗？
+N1_MAX_FalconeBossfightExert_GrenadeCocky_FALCN_050	交战中的喊话与提示/N1_MAX_FalconeBossfightExert_GrenadeCocky	卡迈恩·法尔科内	Can't hide from this!	这个你躲不掉！
+N1_MAX_FalconeBossfightExert_GrenadeFrustrated_FALCN_010	交战中的喊话与提示/N1_MAX_FalconeBossfightExert_GrenadeFrustrated	卡迈恩·法尔科内	Eat it!	吃我这个！
+N1_MAX_FalconeBossfightExert_GrenadeFrustrated_FALCN_020	交战中的喊话与提示/N1_MAX_FalconeBossfightExert_GrenadeFrustrated	卡迈恩·法尔科内	Die!	去死！
+N1_MAX_FalconeBossfightExert_GrenadeFrustrated_FALCN_030	交战中的喊话与提示/N1_MAX_FalconeBossfightExert_GrenadeFrustrated	卡迈恩·法尔科内	Hope ya lose a leg!	炸断你一条腿！
+N1_MAX_FalconeBossfightExert_GrenadeFrustrated_FALCN_040	交战中的喊话与提示/N1_MAX_FalconeBossfightExert_GrenadeFrustrated	卡迈恩·法尔科内	This'll stop ya!	这下你跑不了了！
+N1_MAX_FalconeBossfightExert_GrenadeFrustrated_FALCN_050	交战中的喊话与提示/N1_MAX_FalconeBossfightExert_GrenadeFrustrated	卡迈恩·法尔科内	Hey Bat! Go boom!	嘿，蝙蝠！砰！
+N1_MAX_FalconeBossfightExert_GrenadeFrantic_FALCN_010	交战中的喊话与提示/N1_MAX_FalconeBossfightExert_GrenadeFrantic	卡迈恩·法尔科内	Bastard!	混蛋！
+N1_MAX_FalconeBossfightExert_GrenadeFrantic_FALCN_020	交战中的喊话与提示/N1_MAX_FalconeBossfightExert_GrenadeFrantic	卡迈恩·法尔科内	Y'gonna die in MY prison!	你会死在“我的”监狱里！
+N1_MAX_FalconeBossfightExert_GrenadeFrantic_FALCN_040	交战中的喊话与提示/N1_MAX_FalconeBossfightExert_GrenadeFrantic	卡迈恩·法尔科内	Yer leavin' here in a sandwich bag!	你得装在三明治袋里离开这！
+N1_MAX_FalconeBossfightExert_GrenadeFrantic_FALCN_050	交战中的喊话与提示/N1_MAX_FalconeBossfightExert_GrenadeFrantic	卡迈恩·法尔科内	Yer dead, you hear me?!	你死定了，听见没有？！
+N1_MAX_FalconeBossfightExert_TauntCocky_FALCN_010	交战中的喊话与提示/N1_MAX_FalconeBossfightExert_TauntCocky	卡迈恩·法尔科内	Whoever kills the Bat gets a steak dinner!	谁杀了蝙蝠，我请他吃牛排大餐！
+N1_MAX_FalconeBossfightExert_TauntCocky_FALCN_020	交战中的喊话与提示/N1_MAX_FalconeBossfightExert_TauntCocky	卡迈恩·法尔科内	He's got nothin'. Trample him!	他没招了。踩扁他！
+N1_MAX_FalconeBossfightExert_TauntCocky_FALCN_030	交战中的喊话与提示/N1_MAX_FalconeBossfightExert_TauntCocky	卡迈恩·法尔科内	You're on my turf now.	你现在在我的地盘上。
+N1_MAX_FalconeBossfightExert_TauntCocky_FALCN_040	交战中的喊话与提示/N1_MAX_FalconeBossfightExert_TauntCocky	卡迈恩·法尔科内	Big career opportunity boys. Kill him!	升职的大好机会，弟兄们。杀了他！
+N1_MAX_FalconeBossfightExert_TauntCocky_FALCN_050	交战中的喊话与提示/N1_MAX_FalconeBossfightExert_TauntCocky	卡迈恩·法尔科内	Yer outnumbered twenty to one!	我们二十个打你一个！
+N1_MAX_FalconeBossfightExert_TauntFrustrated_FALCN_010	交战中的喊话与提示/N1_MAX_FalconeBossfightExert_TauntFrustrated	卡迈恩·法尔科内	Show Bolton who's the toughest crew here!	让博尔顿看看，这里谁的人马最硬！
+N1_MAX_FalconeBossfightExert_TauntFrustrated_FALCN_020	交战中的喊话与提示/N1_MAX_FalconeBossfightExert_TauntFrustrated	卡迈恩·法尔科内	Light him up!	开火打他！
+N1_MAX_FalconeBossfightExert_TauntFrustrated_FALCN_030	交战中的喊话与提示/N1_MAX_FalconeBossfightExert_TauntFrustrated	卡迈恩·法尔科内	Don't let up, you louts!	别停手，你们这些笨蛋！
+N1_MAX_FalconeBossfightExert_TauntFrustrated_FALCN_040	交战中的喊话与提示/N1_MAX_FalconeBossfightExert_TauntFrustrated	卡迈恩·法尔科内	Get yer boots bloody, boys.	让靴子沾点血，弟兄们。
+N1_MAX_FalconeBossfightExert_TauntFrustrated_FALCN_050	交战中的喊话与提示/N1_MAX_FalconeBossfightExert_TauntFrustrated	卡迈恩·法尔科内	Tear him apart!	把他撕碎！
+N1_MAX_FalconeBossfightExert_TauntFrantic_FALCN_010	交战中的喊话与提示/N1_MAX_FalconeBossfightExert_TauntFrantic	卡迈恩·法尔科内	Crush him, or I'll crush you!	碾碎他，不然我就碾碎你们！
+N1_MAX_FalconeBossfightExert_TauntFrantic_FALCN_020	交战中的喊话与提示/N1_MAX_FalconeBossfightExert_TauntFrantic	卡迈恩·法尔科内	I'll walk outta Blackgate over your dead body!	我会踩着你的尸体走出黑门监狱！
+N1_MAX_FalconeBossfightExert_TauntFrantic_FALCN_030	交战中的喊话与提示/N1_MAX_FalconeBossfightExert_TauntFrantic	卡迈恩·法尔科内	Gotham's my town!	哥谭是我的！
+N1_MAX_FalconeBossfightExert_TauntFrantic_FALCN_040	交战中的喊话与提示/N1_MAX_FalconeBossfightExert_TauntFrantic	卡迈恩·法尔科内	My empire ain't gonna die today!	我的帝国今天可不会完蛋！
+N1_MAX_FalconeBossfightExert_TauntFrantic_FALCN_050	交战中的喊话与提示/N1_MAX_FalconeBossfightExert_TauntFrantic	卡迈恩·法尔科内	Go punch a clown, Bat-freak!	去揍小丑吧，蝙蝠怪胎！
+N1_MAX_FalconeBossfightExert_SummonCocky_FALCN_010	交战中的喊话与提示/N1_MAX_FalconeBossfightExert_SummonCocky	卡迈恩·法尔科内	Get in there!	给我上！
+N1_MAX_FalconeBossfightExert_SummonCocky_FALCN_020	交战中的喊话与提示/N1_MAX_FalconeBossfightExert_SummonCocky	卡迈恩·法尔科内	Take him out!	干掉他！
+N1_MAX_FalconeBossfightExert_SummonCocky_FALCN_030	交战中的喊话与提示/N1_MAX_FalconeBossfightExert_SummonCocky	卡迈恩·法尔科内	Go!	上！
+N1_MAX_FalconeBossfightExert_SummonFrustrated_FALCN_010	交战中的喊话与提示/N1_MAX_FalconeBossfightExert_SummonFrustrated	卡迈恩·法尔科内	Hop to it!	动作快！
+N1_MAX_FalconeBossfightExert_SummonFrustrated_FALCN_020	交战中的喊话与提示/N1_MAX_FalconeBossfightExert_SummonFrustrated	卡迈恩·法尔科内	Crush him!	碾碎他！
+N1_MAX_FalconeBossfightExert_SummonFrustrated_FALCN_030	交战中的喊话与提示/N1_MAX_FalconeBossfightExert_SummonFrustrated	卡迈恩·法尔科内	Smash his face!	砸烂他的脸！
+N1_MAX_FalconeBossfightExert_SummonGoons_FALCN_010	交战中的喊话与提示/N1_MAX_FalconeBossfightExert_SummonGoons	卡迈恩·法尔科内	Show me you guys ain't worthless!	让我看看，你们不是一帮废物！
+N1_MAX_FalconeBossfightExert_SummonGoons_FALCN_020	交战中的喊话与提示/N1_MAX_FalconeBossfightExert_SummonGoons	卡迈恩·法尔科内	Kill him already!	快杀了他！
+N1_MAX_FalconeBossfightExert_SummonGoons_FALCN_030	交战中的喊话与提示/N1_MAX_FalconeBossfightExert_SummonGoons	卡迈恩·法尔科内	I want him dead!	我要他死！
+N1_MAX_FalconeBossfightExert_ShotHitCocky_FALCN_010	交战中的喊话与提示/N1_MAX_FalconeBossfightExert_ShotHitCocky	卡迈恩·法尔科内	Ooh, did that sting?	哦，疼不疼？
+N1_MAX_FalconeBossfightExert_ShotHitCocky_FALCN_020	交战中的喊话与提示/N1_MAX_FalconeBossfightExert_ShotHitCocky	卡迈恩·法尔科内	Little harder than a punch, eh?	比拳头硬一点，是吧？
+N1_MAX_FalconeBossfightExert_ShotHitCocky_FALCN_030	交战中的喊话与提示/N1_MAX_FalconeBossfightExert_ShotHitCocky	卡迈恩·法尔科内	Walk it off.	走两步就好了。
+N1_MAX_FalconeBossfightExert_ShotHitFrustrated_FALCN_010	交战中的喊话与提示/N1_MAX_FalconeBossfightExert_ShotHitFrustrated	卡迈恩·法尔科内	Stay down!	别起来！
+N1_MAX_FalconeBossfightExert_ShotHitFrustrated_FALCN_020	交战中的喊话与提示/N1_MAX_FalconeBossfightExert_ShotHitFrustrated	卡迈恩·法尔科内	I'll shred your kneecaps!	我要把你的膝盖打烂！
+N1_MAX_FalconeBossfightExert_ShotHitFrustrated_FALCN_030	交战中的喊话与提示/N1_MAX_FalconeBossfightExert_ShotHitFrustrated	卡迈恩·法尔科内	Next one's between the eyes!	下一枪打你眉心！
+N1_MAX_FalconeBossfightExert_ShotDodgedCocky_FALCN_010	交战中的喊话与提示/N1_MAX_FalconeBossfightExert_ShotDodgedCocky	卡迈恩·法尔科内	Quit hoppin' around!	别跳来跳去的！
+N1_MAX_FalconeBossfightExert_ShotDodgedCocky_FALCN_020	交战中的喊话与提示/N1_MAX_FalconeBossfightExert_ShotDodgedCocky	卡迈恩·法尔科内	That's right, dance!	对了，跳舞吧！
+N1_MAX_FalconeBossfightExert_ShotDodgedCocky_FALCN_030	交战中的喊话与提示/N1_MAX_FalconeBossfightExert_ShotDodgedCocky	卡迈恩·法尔科内	Jumpy bastard.	真能蹦的混蛋。
+N1_MAX_FalconeBossfightExert_ShotDodgedFrust_FALCN_010	交战中的喊话与提示/N1_MAX_FalconeBossfightExert_ShotDodgedFrust	卡迈恩·法尔科内	I'll cripple ya!	我要把你打残！
+N1_MAX_FalconeBossfightExert_ShotDodgedFrust_FALCN_020	交战中的喊话与提示/N1_MAX_FalconeBossfightExert_ShotDodgedFrust	卡迈恩·法尔科内	Quit screwin' around!	别耍花样了！
+N1_MAX_FalconeBossfightExert_ShotDodgedFrust_FALCN_030	交战中的喊话与提示/N1_MAX_FalconeBossfightExert_ShotDodgedFrust	卡迈恩·法尔科内	How the hell he's dodgin' bullets!?	他怎么连子弹都躲得开？！
+N1_MAX_FalconeBossfightExert_MidComShotFrantic_FALCN_010	交战中的喊话与提示/N1_MAX_FalconeBossfightExert_MidComShotFrantic	卡迈恩·法尔科内	Dance like a butterfly, die like a Bat!	舞如蝴蝶，死如蝙蝠！
+N1_MAX_FalconeBossfightExert_MidComShotFrantic_FALCN_020	交战中的喊话与提示/N1_MAX_FalconeBossfightExert_MidComShotFrantic	卡迈恩·法尔科内	Get down boys! I'll take care of him myself!	趴下，弟兄们！我亲自收拾他！
+N1_MAX_FalconeBossfightExert_MidComShotFrantic_FALCN_030	交战中的喊话与提示/N1_MAX_FalconeBossfightExert_MidComShotFrantic	卡迈恩·法尔科内	He's fast on his feet. I'll shoot 'em off!	他脚下挺快。我把他的脚打断！
+N1_MAX_FalconeBossfightExert_MidComShotFrantic_FALCN_040	交战中的喊话与提示/N1_MAX_FalconeBossfightExert_MidComShotFrantic	卡迈恩·法尔科内	Taking matters into my own hands!	我亲自动手！
+N1_MAX_FalconeBossfightExert_MidComShotFrantic_FALCN_050	交战中的喊话与提示/N1_MAX_FalconeBossfightExert_MidComShotFrantic	卡迈恩·法尔科内	Play stupid games, win stupid prizes, Bat!	自作自受，蝙蝠！
+N1_MAX_FalconeBossfightHint_GrenadeDamage_BATMN_010	交战中的喊话与提示/N1_MAX_FalconeBossfightHint_GrenadeDamage	蝙蝠侠	I have to get away from those grenades.	我得躲开那些手榴弹。
+N1_MAX_FalconeBossfightHint_GrenadeDamage_BATMN_020	交战中的喊话与提示/N1_MAX_FalconeBossfightHint_GrenadeDamage	蝙蝠侠	No time to attack when Falcone throws a grenade.	法尔科内扔手榴弹时没空进攻。
+N1_MAX_FalconeBossfightHint_GrenadeDamage_BATMN_030	交战中的喊话与提示/N1_MAX_FalconeBossfightHint_GrenadeDamage	蝙蝠侠	I can attack again, after I dodge a grenade.	躲开手榴弹之后，我就能再次进攻。
+N1_MAX_FalconeBossfightHint_GunDamage_BATMN_010	交战中的喊话与提示/N1_MAX_FalconeBossfightHint_GunDamage	蝙蝠侠	I have to dodge Falcone's bullets.	我得躲开法尔科内的子弹。
+N1_MAX_FalconeBossfightHint_GunDamage_BATMN_020	交战中的喊话与提示/N1_MAX_FalconeBossfightHint_GunDamage	蝙蝠侠	That minigun will eat me alive.	那挺转管机枪会把我撕碎。
+N1_MAX_FalconeBossfightHint_GunDamage_BATMN_030	交战中的喊话与提示/N1_MAX_FalconeBossfightHint_GunDamage	蝙蝠侠	If I don't dodge this gunfire, I'm dead.	不躲开这些枪弹，我就死定了。
+N1_MAX_FalconeBossfightHint_BatarangFalcone_BATMN_010	交战中的喊话与提示/N1_MAX_FalconeBossfightHint_BatarangFalcone	蝙蝠侠	I can break his fire with a Batarang.	我可以用蝙蝠镖打断他的射击。
+N1_MAX_FalconeBossfightHint_BatarangFalcone_BATMN_020	交战中的喊话与提示/N1_MAX_FalconeBossfightHint_BatarangFalcone	蝙蝠侠	A Batarang will interrupt his gunfire.	蝙蝠镖能打断他的枪火。
+N1_MAX_FalconeBossfightHint_BatarangFalcone_BATMN_030	交战中的喊话与提示/N1_MAX_FalconeBossfightHint_BatarangFalcone	蝙蝠侠	I can knock him off balance with a Batarang.	我可以用蝙蝠镖让他失去平衡。
+N1_MAX_FalconeBossfightHint_TeaseCarts_BATMN_010	交战中的喊话与提示/N1_MAX_FalconeBossfightHint_TeaseCarts	蝙蝠侠	I can plant Explosive Gel on the carts underneath Falcone.	我可以把爆炸凝胶放到推车上，送到法尔科内脚下。
+N1_MAX_FalconeBossfightHint_TeaseCarts_BATMN_020	交战中的喊话与提示/N1_MAX_FalconeBossfightHint_TeaseCarts	蝙蝠侠	The floor Falcone's on is weak.	法尔科内脚下的地板不结实。
+N1_MAX_FalconeBossfightHint_TeaseCarts_BATMN_030	交战中的喊话与提示/N1_MAX_FalconeBossfightHint_TeaseCarts	蝙蝠侠	The carts can carry Explosive Gel underneath Falcone.	推车能把爆炸凝胶运到法尔科内脚下。
+N1_MAX_FalconeBossfightHint_CartReminder_BATMN_010	交战中的喊话与提示/N1_MAX_FalconeBossfightHint_CartReminder	蝙蝠侠	The cart worked. I'll try that again.	推车管用。我再来一次。
+N1_MAX_FalconeBossfightHint_CartReminder_BATMN_020	交战中的喊话与提示/N1_MAX_FalconeBossfightHint_CartReminder	蝙蝠侠	Falcone's floor took damage from the Explosive Gel.	爆炸凝胶炸坏了法尔科内脚下的地板。
+N1_MAX_FalconeBossfightHint_CartReminder_BATMN_030	交战中的喊话与提示/N1_MAX_FalconeBossfightHint_CartReminder	蝙蝠侠	I can weaken Falcone's floor again with the cart.	我可以再用推车削弱法尔科内脚下的地板。
+N1_MAX_FalconeBossfightHint_FinalCart_BATMN_010	交战中的喊话与提示/N1_MAX_FalconeBossfightHint_FinalCart	蝙蝠侠	One more explosion will bring Falcone down.	再炸一次，就能让法尔科内掉下来。
+N1_MAX_FalconeBossfightHint_FinalCart_BATMN_020	交战中的喊话与提示/N1_MAX_FalconeBossfightHint_FinalCart	蝙蝠侠	Another blast from Explosive Gel will end this.	再来一次爆炸凝胶，就能结束这一切。
+N1_MAX_FalconeBossfightHint_FinalCart_BATMN_030	交战中的喊话与提示/N1_MAX_FalconeBossfightHint_FinalCart	蝙蝠侠	A third cart will do it.	第三辆推车就能解决问题。
+N1_MAX_FalconeBossfightHint_UseBatgel_BATMN_010	交战中的喊话与提示/N1_MAX_FalconeBossfightHint_UseBatgel	蝙蝠侠	The cart can carry an Explosive Gel charge to Falcone.	推车能把爆炸凝胶运到法尔科内那里。
+N1_MAX_FalconeBossfightHint_UseBatgel_BATMN_020	交战中的喊话与提示/N1_MAX_FalconeBossfightHint_UseBatgel	蝙蝠侠	If I attach Explosive Gel to a cart then return it to its corral, I can attack Falcone.	我把爆炸凝胶装到推车上，再送回停车位，就能攻击法尔科内。
+N1_MAX_FalconeBossfightHint_UseBatgel_BATMN_030	交战中的喊话与提示/N1_MAX_FalconeBossfightHint_UseBatgel	蝙蝠侠	Explosive Gel will destroy the munitions under Falcone. I'll use the cart.	爆炸凝胶能引爆法尔科内脚下的弹药。我用推车运过去。
+N1_MAX_FalconeBossfightHint_UseLevel_BATMN_010	交战中的喊话与提示/N1_MAX_FalconeBossfightHint_UseLevel	蝙蝠侠	I can return the cart with its lever.	我可以用拉杆把推车送回去。
+N1_MAX_FalconeBossfightHint_UseLevel_BATMN_020	交战中的喊话与提示/N1_MAX_FalconeBossfightHint_UseLevel	蝙蝠侠	The cart will go back if I pull its lever.	我拉动拉杆，推车就会回去。
+N1_MAX_FalconeBossfightHint_UseLevel_BATMN_030	交战中的喊话与提示/N1_MAX_FalconeBossfightHint_UseLevel	蝙蝠侠	Pulling the lever will send the cart back.	拉动拉杆就能把推车送回去。
+N1_MAX_FalconeBossfightHint_DetonateBatgel_BATMN_010	交战中的喊话与提示/N1_MAX_FalconeBossfightHint_DetonateBatgel	蝙蝠侠	I can detonate the Explosive Gel at any distance.	离多远我都能引爆爆炸凝胶。
+N1_MAX_FalconeBossfightHint_DetonateBatgel_BATMN_020	交战中的喊话与提示/N1_MAX_FalconeBossfightHint_DetonateBatgel	蝙蝠侠	The Explosive Gel will detonate those munitions.	爆炸凝胶能引爆那些弹药。
+N1_MAX_FalconeBossfightHint_DetonateBatgel_BATMN_030	交战中的喊话与提示/N1_MAX_FalconeBossfightHint_DetonateBatgel	蝙蝠侠	The Explosive Gel is in place.	爆炸凝胶就位了。
+N1_MAX_FalconeBossfightHint_BadTiming_BATMN_010	交战中的喊话与提示/N1_MAX_FalconeBossfightHint_BadTiming	蝙蝠侠	The Explosive Gel needs to be underneath Falcone.	爆炸凝胶得在法尔科内脚下才行。
+N1_MAX_FalconeBossfightHint_BadTiming_BATMN_020	交战中的喊话与提示/N1_MAX_FalconeBossfightHint_BadTiming	蝙蝠侠	The cart needs to return to its corral before I detonate the Explosive Gel.	我引爆爆炸凝胶之前，得先让推车回到停车位。
+N1_MAX_FalconeBossfightHint_BadTiming_BATMN_030	交战中的喊话与提示/N1_MAX_FalconeBossfightHint_BadTiming	蝙蝠侠	Too early. I need to wait to detonate the Explosive Gel.	太早了。我得等一等再引爆爆炸凝胶。
+N1_MAX_FalconeBossfightHint_ForgotBatgel_BATMN_010	交战中的喊话与提示/N1_MAX_FalconeBossfightHint_ForgotBatgel	蝙蝠侠	I need to plant Explosive Gel before I return the cart.	送回推车之前，我得先放上爆炸凝胶。
+N1_MAX_FalconeBossfightHint_ForgotBatgel_BATMN_020	交战中的喊话与提示/N1_MAX_FalconeBossfightHint_ForgotBatgel	蝙蝠侠	The cart does no good without Explosive Gel.	没有爆炸凝胶，推车就没用。
+N1_MAX_FalconeBossfightHint_ForgotBatgel_BATMN_030	交战中的喊话与提示/N1_MAX_FalconeBossfightHint_ForgotBatgel	蝙蝠侠	Explosive Gel will destroy Falcone's floor if I plant it on a cart.	我把爆炸凝胶放到推车上，就能摧毁法尔科内脚下的地板。

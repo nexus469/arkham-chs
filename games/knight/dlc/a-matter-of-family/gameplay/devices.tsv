@@ -1,0 +1,72 @@
+id	scene	speaker	en	zh
+WBGMDLC_Batgirl/BatScanner/OilrigHostage0	WBGMDLC_Batgirl/BatScanner		Ferris Wheel	摩天轮
+WBGMDLC_Batgirl/BatScanner/OilrigHostage1	WBGMDLC_Batgirl/BatScanner		Ghost Ship	幽灵船
+WBGMDLC_Batgirl/BatScanner/OilrigHostage2	WBGMDLC_Batgirl/BatScanner		Merry-Go-Round	旋转木马
+WBGMDLC_Batgirl/BatScanner/OilrigHostageInfoHtml0	WBGMDLC_Batgirl/BatScanner		2 GCPD Officers detected.	检测到2名GCPD警官。
+WBGMDLC_Batgirl/BatScanner/OilrigHostageInfoHtml1	WBGMDLC_Batgirl/BatScanner		4 GCPD Officers detected.	检测到4名GCPD警官。
+WBGMDLC_Batgirl/BatScanner/OilrigHostageInfoHtml2	WBGMDLC_Batgirl/BatScanner		3 GCPD Officers detected.	检测到3名GCPD警官。
+WBGMDLC_Batgirl/BatScanner/Unidentified	WBGMDLC_Batgirl/BatScanner		Unidentified	未识别
+WBGMDLC_Batgirl/ControlHack/ObjectExit	WBGMDLC_Batgirl/ControlHack		Exit	退出
+WBGMDLC_Batgirl/ControlHack/ObjectRotate	WBGMDLC_Batgirl/ControlHack		Move Left/Right	左右移动
+WBGMDLC_Batgirl/ControlHack/ObjectRotateCamLeft	WBGMDLC_Batgirl/ControlHack		Previous Camera	上一个镜头
+WBGMDLC_Batgirl/ControlHack/ObjectSideCamRight	WBGMDLC_Batgirl/ControlHack		Next Camera	下一个镜头
+WBGMDLC_Batgirl/Error/NoTarget	WBGMDLC_Batgirl/Error		No Target Available	没有可用目标
+WBGMDLC_Batgirl/Error/TooClose	WBGMDLC_Batgirl/Error		Warning! Too Close.	警告！距离太近。
+WBGMDLC_Batgirl/Hacking/Activate	WBGMDLC_Batgirl/Hacking		Activate	启动
+WBGMDLC_Batgirl/Hacking/Activate_Booth_Desc	WBGMDLC_Batgirl/Hacking		Activate booth	启动亭子
+WBGMDLC_Batgirl/Hacking/Activate_BumperCar_Desc	WBGMDLC_Batgirl/Hacking		Activate the bumper cars	启动碰碰车
+WBGMDLC_Batgirl/Hacking/Activate_Hammmer_Desc	WBGMDLC_Batgirl/Hacking		Activate to the High Striker game	启动大力锤游戏
+WBGMDLC_Batgirl/Hacking/Attract	WBGMDLC_Batgirl/Hacking		Attract	吸引
+WBGMDLC_Batgirl/Hacking/Attract_Desc	WBGMDLC_Batgirl/Hacking		Cause a distraction to lure nearby henchmen.	制造动静，引来附近的手下。
+WBGMDLC_Batgirl/Hacking/Blind	WBGMDLC_Batgirl/Hacking		Blind	致盲
+WBGMDLC_Batgirl/Hacking/Blind_Desc	WBGMDLC_Batgirl/Hacking		Temporarily shut down the lights in the room	暂时关掉房间里的灯
+WBGMDLC_Batgirl/Hacking/Close	WBGMDLC_Batgirl/Hacking		Close	关闭
+WBGMDLC_Batgirl/Hacking/Close_Desc	WBGMDLC_Batgirl/Hacking		Shut and lock the door.	关上并锁住门。
+WBGMDLC_Batgirl/Hacking/Control	WBGMDLC_Batgirl/Hacking		Control	控制
+WBGMDLC_Batgirl/Hacking/Control_BumperCar_Desc	WBGMDLC_Batgirl/Hacking		Take control of the bumper car	控制碰碰车
+WBGMDLC_Batgirl/Hacking/Control_Elevator_Desc	WBGMDLC_Batgirl/Hacking		Take control of the crane	控制起重机
+WBGMDLC_Batgirl/Hacking/Control_EscapeBoat_Desc	WBGMDLC_Batgirl/Hacking		Take control of the rescue boat	控制救生艇
+WBGMDLC_Batgirl/Hacking/Control_FerrisWheel_Desc	WBGMDLC_Batgirl/Hacking		Take control of the Ferris Wheel.	控制摩天轮。
+WBGMDLC_Batgirl/Hacking/Crane	WBGMDLC_Batgirl/Hacking		Crane	起重机
+WBGMDLC_Batgirl/Hacking/Deactivate	WBGMDLC_Batgirl/Hacking		Deactivate	停用
+WBGMDLC_Batgirl/Hacking/Deactivate_Desc	WBGMDLC_Batgirl/Hacking		Defuse the bomb	拆除炸弹
+WBGMDLC_Batgirl/Hacking/Disable	WBGMDLC_Batgirl/Hacking		Disable	停用
+WBGMDLC_Batgirl/Hacking/Door	WBGMDLC_Batgirl/Hacking		Door	门
+WBGMDLC_Batgirl/Hacking/Enable	WBGMDLC_Batgirl/Hacking		Enable	启用
+WBGMDLC_Batgirl/Hacking/FerrisControl	WBGMDLC_Batgirl/Hacking		Ferris Control	摩天轮控制器
+WBGMDLC_Batgirl/Hacking/Firearm	WBGMDLC_Batgirl/Hacking		Firearm	枪械
+WBGMDLC_Batgirl/Hacking/Generator	WBGMDLC_Batgirl/Hacking		Generator	发电机
+WBGMDLC_Batgirl/Hacking/HostilesNumber	WBGMDLC_Batgirl/Hacking		Hostiles:	敌人：
+WBGMDLC_Batgirl/Hacking/LightingControl	WBGMDLC_Batgirl/Hacking		Control	控制
+WBGMDLC_Batgirl/Hacking/Lights	WBGMDLC_Batgirl/Hacking		Lights	灯光
+WBGMDLC_Batgirl/Hacking/Open	WBGMDLC_Batgirl/Hacking		Unlock	解锁
+WBGMDLC_Batgirl/Hacking/Open_Desc	WBGMDLC_Batgirl/Hacking		Unlock and open the gate	解锁并打开大门
+WBGMDLC_Batgirl/Hacking/Pipe	WBGMDLC_Batgirl/Hacking		Pipe	管道
+WBGMDLC_Batgirl/Hacking/Scare	WBGMDLC_Batgirl/Hacking		Scare	惊吓
+WBGMDLC_Batgirl/Hacking/Scare_Desc	WBGMDLC_Batgirl/Hacking		Startle nearby henchmen to weaken their defenses.	惊吓附近的手下，削弱他们的防御。
+WBGMDLC_Batgirl/Hacking/Scare_FerrisWheel_Desc	WBGMDLC_Batgirl/Hacking		Scare henchmen in the room with a loud noise.	用巨响惊吓房间里的手下。
+WBGMDLC_Batgirl/Hacking/Speaker	WBGMDLC_Batgirl/Hacking		Speaker	扬声器
+WBGMDLC_Batgirl/Hacking/Stun	WBGMDLC_Batgirl/Hacking		Stun	击晕
+WBGMDLC_Batgirl/Hacking/Takedown	WBGMDLC_Batgirl/Hacking		Takedown	击倒
+WBGMDLC_Batgirl/Hacking/Takedown_Desc	WBGMDLC_Batgirl/Hacking		Overload the electrical grid to shock nearby henchmen.	使电网过载，电击附近的手下。
+WBGMDLC_Batgirl/Hacking/TakedownGas	WBGMDLC_Batgirl/Hacking		Takedown	击倒
+WBGMDLC_Batgirl/Hacking/TakedownGas_Desc	WBGMDLC_Batgirl/Hacking		Smoke system has been booby trapped by The Joker to release a powerful knockout gas that can take out nearby henchmen.	小丑在烟雾系统里装了机关，会释放强力迷魂气体，可以放倒附近的手下。
+WBGMDLC_Batgirl/Hacking/Trap	WBGMDLC_Batgirl/Hacking		Trap	陷阱
+WBGMDLC_Batgirl/Hacking/Turret	WBGMDLC_Batgirl/Hacking		Turret	炮塔
+WBGMDLC_Batgirl/Passwords/BoothMiniGame1_Real	WBGMDLC_Batgirl/Passwords		KINGDOM	KINGDOM
+WBGMDLC_Batgirl/Passwords/BoothMiniGame2_Real	WBGMDLC_Batgirl/Passwords		PRINCESS	PRINCESS
+WBGMDLC_Batgirl/Passwords/CraneWithExplosive_Real	WBGMDLC_Batgirl/Passwords		BEYOND	BEYOND
+WBGMDLC_Batgirl/Passwords/EntranceBomb_Fake1	WBGMDLC_Batgirl/Passwords		PHONY	PHONY
+WBGMDLC_Batgirl/Passwords/EntranceBomb_Real	WBGMDLC_Batgirl/Passwords		FRAUD	FRAUD
+WBGMDLC_Batgirl/Passwords/FerrisWheel_Real	WBGMDLC_Batgirl/Passwords		WEEEEEEE	WEEEEEEE
+WBGMDLC_Batgirl/Passwords/GhostShipEntrance_Door_Real	WBGMDLC_Batgirl/Passwords		MERCHANTS	MERCHANTS
+WBGMDLC_Batgirl/Passwords/GhostShipHostage_Fake	WBGMDLC_Batgirl/Passwords		BATFAKE	BATFAKE
+WBGMDLC_Batgirl/Passwords/GhostShipHostage_Real	WBGMDLC_Batgirl/Passwords		BABYBRAIN	BABYBRAIN
+WBGMDLC_Batgirl/Passwords/LifeBoat_Real	WBGMDLC_Batgirl/Passwords		MAGICAL	MAGICAL
+WBGMDLC_Batgirl/Passwords/OilRigEntrance_Door_Real	WBGMDLC_Batgirl/Passwords		CHILDHOOD	CHILDHOOD
+WBGMDLC_Batgirl/Passwords/OilRigUnderCrane_Real	WBGMDLC_Batgirl/Passwords		JOURNEY	JOURNEY
+WBGMDLC_Batgirl/Passwords/OilRigUnderDoor_Real	WBGMDLC_Batgirl/Passwords		WEALTH	WEALTH
+WBGMDLC_Batgirl/Passwords/RideMiniGame1_Real	WBGMDLC_Batgirl/Passwords		FOREVER	FOREVER
+WBGMDLC_Batgirl/Passwords/RideMiniGame2_Real	WBGMDLC_Batgirl/Passwords		SHAMAN	SHAMAN
+WBGMDLC_Batgirl/Passwords/SharkBomb_Fake1	WBGMDLC_Batgirl/Passwords		IMPOSTOR	IMPOSTOR
+WBGMDLC_Batgirl/Passwords/SharkBomb_Real	WBGMDLC_Batgirl/Passwords		CHARLATAN	CHARLATAN

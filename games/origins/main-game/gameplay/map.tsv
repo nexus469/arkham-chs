@@ -1,0 +1,1126 @@
+id	scene	speaker	en	zh
+FRONTEND/LevelDesc/Anarky_S1	FRONTEND/LevelDesc		Abandoned Courthouse	废弃的法院
+FRONTEND/LevelDesc/Anarky	FRONTEND/LevelDesc		Abandoned Courthouse	废弃的法院
+FRONTEND/LevelDesc/Appartment_S0	FRONTEND/LevelDesc		Lacey Towers	莱西大厦
+FRONTEND/LevelDesc/Appartment_S1	FRONTEND/LevelDesc		Sionis' Safehouse	西昂尼斯的安全屋
+FRONTEND/LevelDesc/BaneHQ	FRONTEND/LevelDesc		Bane's Field HQ	贝恩的战地总部
+FRONTEND/LevelDesc/BatcaveHQ_A1	FRONTEND/LevelDesc		Batcave	蝙蝠洞
+FRONTEND/LevelDesc/BatcaveHQ_S1	FRONTEND/LevelDesc		Crime Alley	犯罪巷
+FRONTEND/LevelDesc/BatcaveHQ	FRONTEND/LevelDesc		Batcave	蝙蝠洞
+FRONTEND/LevelDesc/Bank	FRONTEND/LevelDesc		Gotham Merchants Bank	哥谭商业银行
+FRONTEND/LevelDesc/Bank_A1	FRONTEND/LevelDesc		Gotham Merchants Bank	哥谭商业银行
+FRONTEND/LevelDesc/Batman	FRONTEND/LevelDesc		Physical Challenges	体能挑战
+FRONTEND/LevelDesc/Boat	FRONTEND/LevelDesc		The Final Offer	“最后出价号”
+FRONTEND/LevelDesc/Bumley	FRONTEND/LevelDesc		Burnley	伯恩利
+FRONTEND/LevelDesc/CargoShip	FRONTEND/LevelDesc		The Final Offer	“最后出价号”
+FRONTEND/LevelDesc/Church_B1	FRONTEND/LevelDesc		Church	教堂
+FRONTEND/LevelDesc/Church	FRONTEND/LevelDesc		Church	教堂
+FRONTEND/LevelDesc/Coventry	FRONTEND/LevelDesc		Coventry	考文垂
+FRONTEND/LevelDesc/DiamandDistrict	FRONTEND/LevelDesc		Diamond District	钻石区
+FRONTEND/LevelDesc/Enigma_S1	FRONTEND/LevelDesc		Enigma's HQ	英格玛的总部
+FRONTEND/LevelDesc/Enigma	FRONTEND/LevelDesc		Enigma's HQ	英格玛的总部
+FRONTEND/LevelDesc/GCPD	FRONTEND/LevelDesc		Gotham City Police Dept.	哥谭市警察局
+FRONTEND/LevelDesc/GCPD_A1	FRONTEND/LevelDesc		Gotham City Police Dept.	哥谭市警察局
+FRONTEND/LevelDesc/GCPD_A1_Secret1	FRONTEND/LevelDesc		Ventilation System	通风系统
+FRONTEND/LevelDesc/GothamBridge	FRONTEND/LevelDesc		Gotham Pioneers Bridge	哥谭先锋桥
+FRONTEND/LevelDesc/JokerDream_S3	FRONTEND/LevelDesc		Comedy Club	喜剧俱乐部
+FRONTEND/LevelDesc/JokerDream_S4	FRONTEND/LevelDesc		Chemical Plant	化工厂
+FRONTEND/LevelDesc/LizardLounge	FRONTEND/LevelDesc		My Alibi	“我的不在场证明”
+FRONTEND/LevelDesc/SleazyClub	FRONTEND/LevelDesc		My Alibi Nightclub	“我的不在场证明”夜总会
+FRONTEND/LevelDesc/MadHatter_A1	FRONTEND/LevelDesc		Hat Shop	帽子店
+FRONTEND/LevelDesc/MadHatter	FRONTEND/LevelDesc		Hat Shop	帽子店
+FRONTEND/LevelDesc/MadHatter_02	FRONTEND/LevelDesc		Rabbit Hole	兔子洞
+FRONTEND/LevelDesc/MadHatter_03	FRONTEND/LevelDesc		Wonderland	仙境
+FRONTEND/LevelDesc/Mall	FRONTEND/LevelDesc		Jezebel Plaza	耶洗别广场
+FRONTEND/LevelDesc/OW_A	FRONTEND/LevelDesc		Park Row	公园街
+FRONTEND/LevelDesc/OW_A1	FRONTEND/LevelDesc		Park Row	公园街
+FRONTEND/LevelDesc/OW_E	FRONTEND/LevelDesc		The Bowery	包厘街
+FRONTEND/LevelDesc/OW_E1	FRONTEND/LevelDesc		The Bowery	包厘街
+FRONTEND/LevelDesc/OW_B	FRONTEND/LevelDesc		Amusement Mile	游乐区
+FRONTEND/LevelDesc/OW_B0	FRONTEND/LevelDesc		Amusement Mile	游乐区
+FRONTEND/LevelDesc/OW_C	FRONTEND/LevelDesc		Industrial District	工业区
+FRONTEND/LevelDesc/OWC	FRONTEND/LevelDesc		Industrial District	工业区
+FRONTEND/LevelDesc/OldGotham_A	FRONTEND/LevelDesc		Park Row	公园街
+FRONTEND/LevelDesc/OldGotham_B	FRONTEND/LevelDesc		Amusement Mile	游乐区
+FRONTEND/LevelDesc/OldGotham_C	FRONTEND/LevelDesc		Industrial District	工业区
+FRONTEND/LevelDesc/OldGotham_E	FRONTEND/LevelDesc		The Bowery	包厘街
+FRONTEND/LevelDesc/OldGotham_F	FRONTEND/LevelDesc		The Bowery	包厘街
+FRONTEND/LevelDesc/OldGotham_H	FRONTEND/LevelDesc		Sheldon Park	谢尔顿公园
+FRONTEND/LevelDesc/Bridge	FRONTEND/LevelDesc		Gotham Pioneers Bridge	哥谭先锋桥
+FRONTEND/LevelDesc/NewGotham_A	FRONTEND/LevelDesc		Coventry	考文垂
+FRONTEND/LevelDesc/NewGotham_B	FRONTEND/LevelDesc		Diamond District	钻石区
+FRONTEND/LevelDesc/NewGotham_C	FRONTEND/LevelDesc		Burnley	伯恩利
+FRONTEND/LevelDesc/OldGotham_A0	FRONTEND/LevelDesc		Park Row	公园街
+FRONTEND/LevelDesc/OldGotham_A1	FRONTEND/LevelDesc		Park Row	公园街
+FRONTEND/LevelDesc/OldGotham_A2	FRONTEND/LevelDesc		Park Row	公园街
+FRONTEND/LevelDesc/OldGotham_A3	FRONTEND/LevelDesc		Park Row	公园街
+FRONTEND/LevelDesc/OldGotham_A4	FRONTEND/LevelDesc		Park Row	公园街
+FRONTEND/LevelDesc/OldGotham_A5	FRONTEND/LevelDesc		Park Row	公园街
+FRONTEND/LevelDesc/OldGotham_A6	FRONTEND/LevelDesc		Park Row	公园街
+FRONTEND/LevelDesc/OldGotham_A7	FRONTEND/LevelDesc		Park Row	公园街
+FRONTEND/LevelDesc/OldGotham_A8	FRONTEND/LevelDesc		Park Row	公园街
+FRONTEND/LevelDesc/OldGotham_A9	FRONTEND/LevelDesc		Park Row	公园街
+FRONTEND/LevelDesc/OldGotham_B0	FRONTEND/LevelDesc		Amusement Mile	游乐区
+FRONTEND/LevelDesc/OldGotham_B1	FRONTEND/LevelDesc		Amusement Mile	游乐区
+FRONTEND/LevelDesc/OldGotham_B2	FRONTEND/LevelDesc		Amusement Mile	游乐区
+FRONTEND/LevelDesc/OldGotham_B3	FRONTEND/LevelDesc		Amusement Mile	游乐区
+FRONTEND/LevelDesc/OldGotham_B4	FRONTEND/LevelDesc		Amusement Mile	游乐区
+FRONTEND/LevelDesc/OldGotham_B5	FRONTEND/LevelDesc		Amusement Mile	游乐区
+FRONTEND/LevelDesc/OldGotham_T0	FRONTEND/LevelDesc		Amusement Mile	游乐区
+FRONTEND/LevelDesc/OldGotham_B6	FRONTEND/LevelDesc		Amusement Mile	游乐区
+FRONTEND/LevelDesc/OldGotham_B7	FRONTEND/LevelDesc		Amusement Mile	游乐区
+FRONTEND/LevelDesc/OldGotham_B8	FRONTEND/LevelDesc		Amusement Mile	游乐区
+FRONTEND/LevelDesc/OldGotham_B9	FRONTEND/LevelDesc		Amusement Mile	游乐区
+FRONTEND/LevelDesc/OldGotham_C1	FRONTEND/LevelDesc		Industrial District	工业区
+FRONTEND/LevelDesc/OldGotham_C2	FRONTEND/LevelDesc		Industrial District	工业区
+FRONTEND/LevelDesc/OldGotham_C3	FRONTEND/LevelDesc		Industrial District	工业区
+FRONTEND/LevelDesc/OldGotham_C4	FRONTEND/LevelDesc		Industrial District	工业区
+FRONTEND/LevelDesc/OldGotham_C5	FRONTEND/LevelDesc		Industrial District	工业区
+FRONTEND/LevelDesc/OldGotham_C6	FRONTEND/LevelDesc		Industrial District	工业区
+FRONTEND/LevelDesc/OldGotham_C7	FRONTEND/LevelDesc		Industrial District	工业区
+FRONTEND/LevelDesc/OldGotham_C8	FRONTEND/LevelDesc		Industrial District	工业区
+FRONTEND/LevelDesc/OldGotham_C9	FRONTEND/LevelDesc		Industrial District	工业区
+FRONTEND/LevelDesc/OldGotham_D0	FRONTEND/LevelDesc		Park Row - Sewers Access	公园街 - 下水道入口
+FRONTEND/LevelDesc/OldGotham_D1	FRONTEND/LevelDesc		Park Row - Sewers Access	公园街 - 下水道入口
+FRONTEND/LevelDesc/OldGotham_D2	FRONTEND/LevelDesc		Park Row - Sewers	公园街 - 下水道
+FRONTEND/LevelDesc/OldGotham_E1	FRONTEND/LevelDesc		The Bowery	包厘街
+FRONTEND/LevelDesc/OldGotham_E2	FRONTEND/LevelDesc		The Bowery	包厘街
+FRONTEND/LevelDesc/OldGotham_E3	FRONTEND/LevelDesc		The Bowery	包厘街
+FRONTEND/LevelDesc/OldGotham_E4	FRONTEND/LevelDesc		The Bowery	包厘街
+FRONTEND/LevelDesc/OldGotham_E5	FRONTEND/LevelDesc		The Bowery	包厘街
+FRONTEND/LevelDesc/OldGotham_E6	FRONTEND/LevelDesc		The Bowery	包厘街
+FRONTEND/LevelDesc/OldGotham_E7	FRONTEND/LevelDesc		The Bowery	包厘街
+FRONTEND/LevelDesc/OldGotham_E8	FRONTEND/LevelDesc		The Bowery	包厘街
+FRONTEND/LevelDesc/OldGotham_F1	FRONTEND/LevelDesc		The Bowery	包厘街
+FRONTEND/LevelDesc/OldGotham_F2	FRONTEND/LevelDesc		Sheldon Park	谢尔顿公园
+FRONTEND/LevelDesc/OldGotham_L1	FRONTEND/LevelDesc		Sheldon Park	谢尔顿公园
+FRONTEND/LevelDesc/OldGotham_L2	FRONTEND/LevelDesc		Sheldon Park	谢尔顿公园
+FRONTEND/LevelDesc/OldGotham_H1	FRONTEND/LevelDesc		Sheldon Park	谢尔顿公园
+FRONTEND/LevelDesc/OldGotham_H2	FRONTEND/LevelDesc		Sheldon Park	谢尔顿公园
+FRONTEND/LevelDesc/OldGotham_H3	FRONTEND/LevelDesc		Sheldon Park	谢尔顿公园
+FRONTEND/LevelDesc/Bridge_A1	FRONTEND/LevelDesc		Gotham Pioneers Bridge	哥谭先锋桥
+FRONTEND/LevelDesc/Bridge_A2	FRONTEND/LevelDesc		Gotham Pioneers Bridge	哥谭先锋桥
+FRONTEND/LevelDesc/Bridge_A3	FRONTEND/LevelDesc		Gotham Pioneers Bridge	哥谭先锋桥
+FRONTEND/LevelDesc/NewGotham_A0	FRONTEND/LevelDesc		Coventry	考文垂
+FRONTEND/LevelDesc/NewGotham_A1	FRONTEND/LevelDesc		Coventry	考文垂
+FRONTEND/LevelDesc/NewGotham_A2	FRONTEND/LevelDesc		Coventry	考文垂
+FRONTEND/LevelDesc/NewGotham_A3	FRONTEND/LevelDesc		Coventry	考文垂
+FRONTEND/LevelDesc/NewGotham_A4	FRONTEND/LevelDesc		Coventry	考文垂
+FRONTEND/LevelDesc/NewGotham_A5	FRONTEND/LevelDesc		Coventry	考文垂
+FRONTEND/LevelDesc/NewGotham_A6	FRONTEND/LevelDesc		Coventry	考文垂
+FRONTEND/LevelDesc/NewGotham_A7	FRONTEND/LevelDesc		Coventry	考文垂
+FRONTEND/LevelDesc/NewGotham_A8	FRONTEND/LevelDesc		Coventry	考文垂
+FRONTEND/LevelDesc/NewGotham_A9	FRONTEND/LevelDesc		Coventry	考文垂
+FRONTEND/LevelDesc/NewGotham_T0	FRONTEND/LevelDesc		Coventry	考文垂
+FRONTEND/LevelDesc/NewGotham_T1	FRONTEND/LevelDesc		Coventry	考文垂
+FRONTEND/LevelDesc/NewGotham_B0	FRONTEND/LevelDesc		Diamond District	钻石区
+FRONTEND/LevelDesc/NewGotham_B1	FRONTEND/LevelDesc		Diamond District	钻石区
+FRONTEND/LevelDesc/NewGotham_B2	FRONTEND/LevelDesc		Diamond District	钻石区
+FRONTEND/LevelDesc/NewGotham_B3	FRONTEND/LevelDesc		Diamond District	钻石区
+FRONTEND/LevelDesc/NewGotham_B4	FRONTEND/LevelDesc		Diamond District	钻石区
+FRONTEND/LevelDesc/NewGotham_B5	FRONTEND/LevelDesc		Diamond District	钻石区
+FRONTEND/LevelDesc/NewGotham_B6	FRONTEND/LevelDesc		Diamond District	钻石区
+FRONTEND/LevelDesc/NewGotham_B7	FRONTEND/LevelDesc		Diamond District	钻石区
+FRONTEND/LevelDesc/NewGotham_B8	FRONTEND/LevelDesc		Diamond District	钻石区
+FRONTEND/LevelDesc/NewGotham_B9	FRONTEND/LevelDesc		Diamond District	钻石区
+FRONTEND/LevelDesc/NewGotham_C0	FRONTEND/LevelDesc		Burnley	伯恩利
+FRONTEND/LevelDesc/NewGotham_C1	FRONTEND/LevelDesc		Burnley	伯恩利
+FRONTEND/LevelDesc/NewGotham_C2	FRONTEND/LevelDesc		Burnley	伯恩利
+FRONTEND/LevelDesc/NewGotham_C3	FRONTEND/LevelDesc		Burnley	伯恩利
+FRONTEND/LevelDesc/NewGotham_C4	FRONTEND/LevelDesc		Burnley	伯恩利
+FRONTEND/LevelDesc/NewGotham_C5	FRONTEND/LevelDesc		Burnley	伯恩利
+FRONTEND/LevelDesc/NewGotham_C6	FRONTEND/LevelDesc		Burnley	伯恩利
+FRONTEND/LevelDesc/NewGotham_C7	FRONTEND/LevelDesc		Diamond District	钻石区
+FRONTEND/LevelDesc/NewGotham_C8	FRONTEND/LevelDesc		Diamond District	钻石区
+FRONTEND/LevelDesc/NewGotham_D0	FRONTEND/LevelDesc		Burnley	伯恩利
+FRONTEND/LevelDesc/PDLCIN	FRONTEND/LevelDesc		Shipyard	船厂
+FRONTEND/LevelDesc/PDLCIN_A1	FRONTEND/LevelDesc		Dry Dock	干船坞
+FRONTEND/LevelDesc/PDLCIN_B1	FRONTEND/LevelDesc		Warehouse	仓库
+FRONTEND/LevelDesc/PDLCIN_B2	FRONTEND/LevelDesc		Pump Room	泵房
+FRONTEND/LevelDesc/PDLCIN_B3	FRONTEND/LevelDesc		Shrine Room	灵堂
+FRONTEND/LevelDesc/PDLCIN_C1	FRONTEND/LevelDesc		Access Corridor A	连接走廊A
+FRONTEND/LevelDesc/PDLCIN_C2	FRONTEND/LevelDesc		Access Corridor B	连接走廊B
+FRONTEND/LevelDesc/PDLCOW	FRONTEND/LevelDesc		Industrial District	工业区
+FRONTEND/LevelDesc/PDLCOW_B1	FRONTEND/LevelDesc		Amusement Mile	游乐区
+FRONTEND/LevelDesc/PDLCOW_B2	FRONTEND/LevelDesc		Amusement Mile	游乐区
+FRONTEND/LevelDesc/PDLCOW_B3	FRONTEND/LevelDesc		Amusement Mile	游乐区
+FRONTEND/LevelDesc/PDLCOW_B4	FRONTEND/LevelDesc		Amusement Mile	游乐区
+FRONTEND/LevelDesc/PDLCOW_B5	FRONTEND/LevelDesc		Amusement Mile	游乐区
+FRONTEND/LevelDesc/PDLCOW_B6	FRONTEND/LevelDesc		Amusement Mile	游乐区
+FRONTEND/LevelDesc/PDLCOW_B7	FRONTEND/LevelDesc		Amusement Mile	游乐区
+FRONTEND/LevelDesc/PDLCOW_C1	FRONTEND/LevelDesc		Industrial District	工业区
+FRONTEND/LevelDesc/PDLCOW_C2	FRONTEND/LevelDesc		Industrial District	工业区
+FRONTEND/LevelDesc/PDLCOW_C3	FRONTEND/LevelDesc		Industrial District	工业区
+FRONTEND/LevelDesc/PDLCOW_C4	FRONTEND/LevelDesc		Industrial District	工业区
+FRONTEND/LevelDesc/PDLCOW_C5	FRONTEND/LevelDesc		Industrial District	工业区
+FRONTEND/LevelDesc/PDLCOW_C6	FRONTEND/LevelDesc		Industrial District	工业区
+FRONTEND/LevelDesc/PDLCOW_C7	FRONTEND/LevelDesc		Industrial District	工业区
+FRONTEND/LevelDesc/PDLCSM	FRONTEND/LevelDesc		Steel Mill	钢铁厂
+FRONTEND/LevelDesc/PDLCSM_B1	FRONTEND/LevelDesc		Loading Bay	装卸区
+FRONTEND/LevelDesc/Appartment	FRONTEND/LevelDesc		Lacey Towers	莱西大厦
+FRONTEND/LevelDesc/PoliceStation	FRONTEND/LevelDesc		Gotham City Police Dept.	哥谭市警察局
+FRONTEND/LevelDesc/Prison	FRONTEND/LevelDesc		Blackgate Prison	黑门监狱
+FRONTEND/LevelDesc/ProtoThrowingCards	FRONTEND/LevelDesc		Throwing Cards Gallery	飞牌长廊
+FRONTEND/LevelDesc/RoyalHotel	FRONTEND/LevelDesc		Gotham Royal City Hotel	哥谭皇家酒店
+FRONTEND/LevelDesc/Shiva_B1	FRONTEND/LevelDesc		Shopping Complex	购物中心
+FRONTEND/LevelDesc/Shiva_S1	FRONTEND/LevelDesc		Wonder Tower - Lobby	奇迹塔 - 大厅
+FRONTEND/LevelDesc/SteelMill	FRONTEND/LevelDesc		Steel Mill	钢铁厂
+FRONTEND/LevelDesc/Tower	FRONTEND/LevelDesc		BGI Tower	BGI大厦
+FRONTEND/LevelDesc/BaneHQ_S1	FRONTEND/LevelDesc		Bane's Field HQ	贝恩的战地总部
+FRONTEND/LevelDesc/BaneHQ_S1_BaneOffice	FRONTEND/LevelDesc		Bane's Private Office	贝恩的私人办公室
+FRONTEND/LevelDesc/BaneHQ_S1_StairsUpper	FRONTEND/LevelDesc		Bane's Field HQ - Entrance	贝恩的战地总部 - 入口
+FRONTEND/LevelDesc/RegentHotel	FRONTEND/LevelDesc		Gotham City Royal Hotel	哥谭皇家酒店
+FRONTEND/LevelDesc/RegentHotel_Persistent_ParkingElevator	FRONTEND/LevelDesc		Parking Elevator	停车场电梯
+FRONTEND/LevelDesc/RegentHotel_B1_Parking	FRONTEND/LevelDesc		Hotel Parking	酒店停车场
+FRONTEND/LevelDesc/RegentHotel_C3_MainEntrance	FRONTEND/LevelDesc		Royal Hotel Main Entrance	皇家酒店正门
+FRONTEND/LevelDesc/RegentHotel_B2_HotelLobby	FRONTEND/LevelDesc		Hotel Lobby	酒店大堂
+FRONTEND/LevelDesc/RegentHotel_B2_5thFloorCorridor	FRONTEND/LevelDesc		East Tower - 10th Floor	东塔楼 - 10楼
+FRONTEND/LevelDesc/RegentHotel_C4_5thFloor_Corridor	FRONTEND/LevelDesc		East Tower - 10th Floor	东塔楼 - 10楼
+FRONTEND/LevelDesc/RegentHotel_C1_MaintenanceRoom	FRONTEND/LevelDesc		10th Floor - Laundry Room	10楼 - 洗衣房
+FRONTEND/LevelDesc/RegentHotel_C1_ElevatorShaft	FRONTEND/LevelDesc		East Tower - Elevator Shaft	东塔楼 - 电梯井
+FRONTEND/LevelDesc/RegentHotel_C1_EastTower15thFloorCorridor	FRONTEND/LevelDesc		East Tower - 19th Floor	东塔楼 - 19楼
+FRONTEND/LevelDesc/RegentHotel_C1_15thFloorCorridor	FRONTEND/LevelDesc		West Tower - 19th Floor	西塔楼 - 19楼
+FRONTEND/LevelDesc/RegentHotel_C2_VentilationShaft	FRONTEND/LevelDesc		West Tower - Ventilation Shaft	西塔楼 - 通风井
+FRONTEND/LevelDesc/RegentHotel_C5_19thFloor	FRONTEND/LevelDesc		West Tower - 25th Floor	西塔楼 - 25楼
+FRONTEND/LevelDesc/RegentHotel_A1_GameRoom	FRONTEND/LevelDesc		West Tower - Ballroom	西塔楼 - 宴会厅
+FRONTEND/LevelDesc/RegentHotel_B4_BallroomCorridor	FRONTEND/LevelDesc		West Tower - 25th Floor	西塔楼 - 25楼
+FRONTEND/LevelDesc/RegentHotel_B4_SuspendedBar	FRONTEND/LevelDesc		Overview Bar	观景酒吧
+FRONTEND/LevelDesc/RegentHotel_B3_RegentFacade	FRONTEND/LevelDesc		Exterior Facade	外墙
+FRONTEND/LevelDesc/RegentHotel_B3_EastTowerTerrasse	FRONTEND/LevelDesc		East Tower Terrace	东塔楼露台
+FRONTEND/LevelDesc/RegentHotel_B3_EastTowerFacade	FRONTEND/LevelDesc		East Tower Facade	东塔楼外墙
+FRONTEND/LevelDesc/RegentHotel_B3_28thFloorCorridor	FRONTEND/LevelDesc		East Tower - 28th Floor	东塔楼 - 28楼
+FRONTEND/LevelDesc/RegentHotel_B3_19thFloorCorridor	FRONTEND/LevelDesc		West Tower - 19th Floor	西塔楼 - 19楼
+FRONTEND/LevelDesc/RegentHotel_B3_PentHouse	FRONTEND/LevelDesc		East Tower Penthouse	东塔楼顶层公寓
+FRONTEND/LevelDesc/RegentHotel_B3_Library	FRONTEND/LevelDesc		Penthouse Library	顶层公寓图书室
+FRONTEND/LevelDesc/RegentHotel_B3_overviewcorridor	FRONTEND/LevelDesc		East Tower - 25th Floor	东塔楼 - 25楼
+FRONTEND/LevelDesc/RegentHotel_C6_PoolRoomCorridor	FRONTEND/LevelDesc		East Tower - 40th Floor	东塔楼 - 40楼
+FRONTEND/LevelDesc/RegentHotel_A2_PoolRoomArea	FRONTEND/LevelDesc		East Tower - Swimming Pool	东塔楼 - 游泳池
+FRONTEND/LevelDesc/PoliceStation_A1_MainElevator	FRONTEND/LevelDesc		Rooftop Maintenance	屋顶维护区
+FRONTEND/LevelDesc/PoliceStation_A1_maintenance	FRONTEND/LevelDesc		Maintenance Access	检修入口
+FRONTEND/LevelDesc/PoliceStation_A1_StorageRoom	FRONTEND/LevelDesc		SWAT - Storage Room	特警队 - 储藏室
+FRONTEND/LevelDesc/PoliceStation_A1_MainFloor	FRONTEND/LevelDesc		GCPD - Bullpen	GCPD - 办公大厅
+FRONTEND/LevelDesc/PoliceStation_B1_SouthCorridor	FRONTEND/LevelDesc		GCPD - Investigations	GCPD - 调查科
+FRONTEND/LevelDesc/PoliceStation_B1_ServerRoom	FRONTEND/LevelDesc		Server Room	服务器机房
+FRONTEND/LevelDesc/PoliceStation_B1_ShootingRange	FRONTEND/LevelDesc		Shooting Range	靶场
+FRONTEND/LevelDesc/PoliceStation_B2_SouthCorridor	FRONTEND/LevelDesc		Basement Access	地下室入口
+FRONTEND/LevelDesc/PoliceStation_B2_PrisonElevator	FRONTEND/LevelDesc		Elevator	电梯
+FRONTEND/LevelDesc/PoliceStation_B2_BasementCorridor	FRONTEND/LevelDesc		Cell Block Access	牢房区入口
+FRONTEND/LevelDesc/PoliceStation_B2_Prison	FRONTEND/LevelDesc		Holding Cells	拘留室
+FRONTEND/LevelDesc/PoliceStation_B2_GCPD_Morgue	FRONTEND/LevelDesc		GCPD - Morgue	GCPD - 停尸房
+FRONTEND/LevelDesc/PoliceStation_C1_NorthCorridor	FRONTEND/LevelDesc		SWAT Division	特警分队
+FRONTEND/LevelDesc/PoliceStation_C1_InterrogationRoom	FRONTEND/LevelDesc		SWAT - Interrogation Room	特警队 - 审讯室
+FRONTEND/LevelDesc/PoliceStation_C2_DetectiveOffice	FRONTEND/LevelDesc		SWAT - Manager's Office	特警队 - 主管办公室
+FRONTEND/LevelDesc/PoliceStation_C2_SwatLocker	FRONTEND/LevelDesc		SWAT - Locker Room	特警队 - 更衣室
+FRONTEND/LevelDesc/PoliceStation_C2_SwatCorridor	FRONTEND/LevelDesc		SWAT - Conference Room	特警队 - 会议室
+FRONTEND/LevelDesc/PoliceStation_C3_Nursery	FRONTEND/LevelDesc		Infirmary	医务室
+FRONTEND/LevelDesc/PoliceStation_C3_AbandonnedElevator	FRONTEND/LevelDesc		Derelict Elevator Shaft	旧电梯井
+FRONTEND/LevelDesc/PoliceStation_C3_GCPD_Sewers	FRONTEND/LevelDesc		Burnley Sewers - East	伯恩利下水道 - 东
+FRONTEND/LevelDesc/PoliceStation_C3_EvidenceRoom	FRONTEND/LevelDesc		Evidence Locker	证物室
+FRONTEND/LevelDesc/PoliceStation_C6_LockerRoom	FRONTEND/LevelDesc		Locker Room	更衣室
+FRONTEND/LevelDesc/PoliceStation_C6_GordonOffice	FRONTEND/LevelDesc		Capt. Gordon's Office	戈登警长办公室
+FRONTEND/LevelDesc/PoliceStation_C6_VentilationArea	FRONTEND/LevelDesc		Maintenance Access	检修入口
+FRONTEND/LevelDesc/PoliceStation_B3_GCPDTelecom	FRONTEND/LevelDesc		GCPD Telecom Room	GCPD电信室
+FRONTEND/LevelDesc/PoliceStation_C4_NewGothamSewers	FRONTEND/LevelDesc		Burnley Sewers - West	伯恩利下水道 - 西
+FRONTEND/LevelDesc/PoliceStation_C5_SewersExchange	FRONTEND/LevelDesc		Sewers - Water Treatment	下水道 - 水处理区
+FRONTEND/LevelDesc/PoliceStation_C7_FoundationCorridor	FRONTEND/LevelDesc		GCPD Telecom Access	GCPD电信室入口
+FRONTEND/LevelDesc/PoliceStation_C7_AbandonnedBurnleySewers	FRONTEND/LevelDesc		Burnley Sewers	伯恩利下水道
+FRONTEND/LevelDesc/GothamBridge_C1_Entrance	FRONTEND/LevelDesc		Maintenance Room	维护室
+FRONTEND/LevelDesc/GothamBridge_C1	FRONTEND/LevelDesc		Freight Elevator Shaft	货运电梯井
+FRONTEND/LevelDesc/GothamBridge_C1_ShaftCorridor	FRONTEND/LevelDesc		Maintenance Elevator Access	维护电梯入口
+FRONTEND/LevelDesc/GothamBridge_C1_ShaftEngineRoom	FRONTEND/LevelDesc		Storage Room	储藏室
+FRONTEND/LevelDesc/GothamBridge_C1_ShaftUpperPart	FRONTEND/LevelDesc		Train Station Maintenance	火车站维护区
+FRONTEND/LevelDesc/GothamBridge_A1	FRONTEND/LevelDesc		Boiler Room	锅炉房
+FRONTEND/LevelDesc/GothamBridge_A1_ServiceRoom	FRONTEND/LevelDesc		Boiler Room Maintenance Corridor	锅炉房检修走廊
+FRONTEND/LevelDesc/GothamBridge_B1	FRONTEND/LevelDesc		Train Station	火车站
+FRONTEND/LevelDesc/GothamBridge_B1_ControlRoom	FRONTEND/LevelDesc		Control Room	控制室
+FRONTEND/LevelDesc/GothamBridge_B1_HangarSouth	FRONTEND/LevelDesc		Train Depot	列车车库
+FRONTEND/LevelDesc/GothamBridge_A3	FRONTEND/LevelDesc		Maintenance Corridor (South)	检修走廊（南）
+FRONTEND/LevelDesc/GothamBridge_A3_Destruction	FRONTEND/LevelDesc		Pioneers Bridge (South)	先锋桥（南）
+FRONTEND/LevelDesc/GothamBridge_A3_BombRoom	FRONTEND/LevelDesc		South Pillar Electrical Room	南桥塔配电室
+FRONTEND/LevelDesc/GothamBridge_B2	FRONTEND/LevelDesc		South Pillar Electrical Room	南桥塔配电室
+FRONTEND/LevelDesc/GothamBridge_C4	FRONTEND/LevelDesc		Pioneers Bridge (North)	先锋桥（北）
+FRONTEND/LevelDesc/GothamBridge_C4_FFCArena	FRONTEND/LevelDesc		Pioneers Bridge	先锋桥
+FRONTEND/LevelDesc/SteelMill_A1	FRONTEND/LevelDesc		Loading Bay	装卸区
+FRONTEND/LevelDesc/Steel_A1_Office	FRONTEND/LevelDesc		Sionis' Office	西昂尼斯的办公室
+FRONTEND/LevelDesc/Steel_A1_BackOffice	FRONTEND/LevelDesc		Loading Bay	装卸区
+FRONTEND/LevelDesc/Steel_A1_OfficeDepot	FRONTEND/LevelDesc		Loading Bay Depot	装卸区仓库
+FRONTEND/LevelDesc/SteelMill_B1	FRONTEND/LevelDesc		Warehouse	仓库
+FRONTEND/LevelDesc/Steel_B1_WarehouseLocker	FRONTEND/LevelDesc		Warehouse Locker	仓库储物间
+FRONTEND/LevelDesc/Steel_B1_WarehouseDepotSecret	FRONTEND/LevelDesc		Warehouse Depot	仓库库房
+FRONTEND/LevelDesc/Steel_B1_WarehouseDepot	FRONTEND/LevelDesc		Concealed Room	隐蔽房间
+FRONTEND/LevelDesc/Steel_B1_WarehouseShaft	FRONTEND/LevelDesc		Elevator Access	电梯入口
+FRONTEND/LevelDesc/Steel_B1_Sewers	FRONTEND/LevelDesc		Sewers	下水道
+FRONTEND/LevelDesc/SteelMill_C1	FRONTEND/LevelDesc		Hidden Facility Maintenance	隐秘设施维护区
+FRONTEND/LevelDesc/SteelMill_S1	FRONTEND/LevelDesc		Drug Lab	制毒室
+FRONTEND/LevelDesc/Steel_S1_TortureRoom	FRONTEND/LevelDesc		Black Mask's Office	黑面具的办公室
+FRONTEND/LevelDesc/SleazyClub_B1_Entrance	FRONTEND/LevelDesc		My Alibi - Entrance	“我的不在场证明” - 入口
+FRONTEND/LevelDesc/SleazyClub_B1	FRONTEND/LevelDesc		My Alibi Nightclub	“我的不在场证明”夜总会
+FRONTEND/LevelDesc/SleazyClub_B1_Stairs	FRONTEND/LevelDesc		Stairwell	楼梯间
+FRONTEND/LevelDesc/SleazyClub_B1_DanceFloor	FRONTEND/LevelDesc		Main Dance Floor	主舞池
+FRONTEND/LevelDesc/SleazyClub_S1	FRONTEND/LevelDesc		Private Room	包厢
+FRONTEND/LevelDesc/Prison_A1	FRONTEND/LevelDesc		Nexus	枢纽
+FRONTEND/LevelDesc/PrisonA1Access	FRONTEND/LevelDesc		Cell Block B Access	B牢房区入口
+FRONTEND/LevelDesc/Prison_B1	FRONTEND/LevelDesc		Cell Block A	A牢房区
+FRONTEND/LevelDesc/Prison_B1_Corridor	FRONTEND/LevelDesc		Block A Holding Cells	A区拘留室
+FRONTEND/LevelDesc/Prison_B2	FRONTEND/LevelDesc		Prisoner Processing	囚犯收押区
+FRONTEND/LevelDesc/Prison_B2_CalendarMan	FRONTEND/LevelDesc		Julian Day's Cell	朱利安·戴的牢房
+FRONTEND/LevelDesc/Prison_B2_Control	FRONTEND/LevelDesc		Control Room	控制室
+FRONTEND/LevelDesc/Prison_B2_Deathrow	FRONTEND/LevelDesc		Death Row	死囚区
+FRONTEND/LevelDesc/Prison_B3	FRONTEND/LevelDesc		Cell Block B	B牢房区
+FRONTEND/LevelDesc/Prison_C1	FRONTEND/LevelDesc		Cell Block A Access	A牢房区入口
+FRONTEND/LevelDesc/Prison_C1_Rooftop	FRONTEND/LevelDesc		Exercise Yard	放风场
+FRONTEND/LevelDesc/Prison_C1_WestWingA	FRONTEND/LevelDesc		Blackgate Prison - West Wing	黑门监狱 - 西翼
+FRONTEND/LevelDesc/Prison_C2	FRONTEND/LevelDesc		Execution Chamber Access	行刑室入口
+FRONTEND/LevelDesc/Prison_C2_GasRoom	FRONTEND/LevelDesc		Execution Chamber	行刑室
+FRONTEND/LevelDesc/Prison_C2_Chapel	FRONTEND/LevelDesc		Prison Chapel	监狱礼拜堂
+FRONTEND/LevelDesc/Prion_C2_Corridor	FRONTEND/LevelDesc		Security Corridor	安保走廊
+FRONTEND/LevelDesc/Prison_C3	FRONTEND/LevelDesc		Blackgate - Sewers Access	黑门监狱 - 下水道入口
+FRONTEND/LevelDesc/Prison_C4	FRONTEND/LevelDesc		Blackgate - Main Entrance	黑门监狱 - 正门
+FRONTEND/LevelDesc/Prison_C5	FRONTEND/LevelDesc		Block B Holding Cells	B区拘留室
+FRONTEND/LevelDesc/Prison_C6	FRONTEND/LevelDesc		Panopticon Access	圆形监狱入口
+FRONTEND/LevelDesc/Prison_C7	FRONTEND/LevelDesc		Prison Maintenance	监狱维护区
+FRONTEND/LevelDesc/Prison_S1	FRONTEND/LevelDesc		Watch Tower	瞭望塔
+FRONTEND/LevelDesc/Prison_S2	FRONTEND/LevelDesc		Panopticon	圆形监狱
+FRONTEND/LevelDesc/Prison_S2_Corridor	FRONTEND/LevelDesc		Panopticon Access	圆形监狱入口
+FRONTEND/LevelDesc/Prison_S3	FRONTEND/LevelDesc		Maximum Security Ward	最高戒备监区
+FRONTEND/LevelDesc/CargoShip_B1	FRONTEND/LevelDesc		Gun Shop	枪械店
+FRONTEND/LevelDesc/CargoShip_C2	FRONTEND/LevelDesc		Deck 1	1号甲板
+FRONTEND/LevelDesc/CargoShip_S1	FRONTEND/LevelDesc		Boiler Deck	锅炉甲板
+FRONTEND/LevelDesc/CargoShip_C1	FRONTEND/LevelDesc		Deck Access Corridor	甲板通道走廊
+FRONTEND/LevelDesc/CargoShip_S3	FRONTEND/LevelDesc		Upper Deck	上层甲板
+FRONTEND/LevelDesc/CargoShip_C3	FRONTEND/LevelDesc		Upper Deck	上层甲板
+FRONTEND/LevelDesc/CargoShip_B2	FRONTEND/LevelDesc		Casino	赌场
+FRONTEND/LevelDesc/CargoShip_B2_Corridor	FRONTEND/LevelDesc		Foyer	门厅
+FRONTEND/LevelDesc/CargoShip_A1	FRONTEND/LevelDesc		Theater	剧院
+FRONTEND/LevelDesc/9_4	FRONTEND/LevelDesc		Cyrus Pinkney's Crypt	赛勒斯·平克尼的墓穴
+FRONTEND/LevelDesc/Pinkney_A1	FRONTEND/LevelDesc		Cyrus Pinkney's Crypt	赛勒斯·平克尼的墓穴
+FRONTEND/LevelDesc/Tower_A1	FRONTEND/LevelDesc		Coventry GCR Tower	考文垂GCR塔
+FRONTEND/LevelDesc/Tower_C1	FRONTEND/LevelDesc		GCR Tower - Control Room	GCR塔 - 控制室
+GFxUI/FloorNames/SteelMill_Floor2	GFxUI/FloorNames		B	B
+GFxUI/FloorNames/GCPD_B1	GFxUI/FloorNames		B	B
+GFxUI/FloorNames/GCPD_Sewers_Floor0	GFxUI/FloorNames		S	S
+GFxUI/FloorNames/Regent_Floor0	GFxUI/FloorNames		P	P
+GFxUI/Map/AddSSWaypoint	GFxUI/Map		Set As Current Objective	设为当前目标
+GFxUI/Map/AddWaypoint	GFxUI/Map		Set Custom Waypoint	设置自定义路径点
+GFxUI/Map/BasementLevel	GFxUI/Map		BASEMENT LEVEL	地下层
+GFxUI/Map/Bios	GFxUI/Map		Profile	档案
+GFxUI/Map/CaseFileIcon	GFxUI/Map		Details	详情
+GFxUI/Map/CaseFiles	GFxUI/Map		SIDE MISSIONS	支线任务
+GFxUI/Map/Center	GFxUI/Map		Center	居中
+GFxUI/Map/ChallengeMode	GFxUI/Map		Training Console	训练控制台
+GFxUI/Map/ChallengeModeDescription	GFxUI/Map		Use this training console to access challenge mode and combat training.	用这台训练控制台进入挑战模式和格斗训练。
+GFxUI/Map/ChangeFilter	GFxUI/Map		Side Mission Progress	支线任务进度
+GFxUI/Map/ClearWaypoint	GFxUI/Map		Remove Waypoint	移除路径点
+GFxUI/Map/Close	GFxUI/Map		Close	关闭
+GFxUI/Map/CloseDB	GFxUI/Map		Gotham City	哥谭市
+GFxUI/Map/Closed	GFxUI/Map		CLOSED	已结案
+GFxUI/Map/CoordEast	GFxUI/Map		E	东
+GFxUI/Map/CoordNorth	GFxUI/Map		N	北
+GFxUI/Map/CoordSouth	GFxUI/Map		S	南
+GFxUI/Map/CoordWest	GFxUI/Map		W	西
+GFxUI/Map/CrimeScene0_0	GFxUI/Map		Crime Scene	犯罪现场
+GFxUI/Map/CrimeScene1_0	GFxUI/Map		Suspect	嫌犯
+GFxUI/Map/OG_CHO1_Scene	GFxUI/Map		Jezebel Plaza Fall	耶洗别广场坠楼案
+GFxUI/Map/NG_CHO1_Target	GFxUI/Map		Jezebel Plaza Fall	耶洗别广场坠楼案
+GFxUI/Map/OG_CHU1_Scene	GFxUI/Map		Crime Alley Shootings	犯罪巷枪击案
+GFxUI/Map/OG_CHU1_Target	GFxUI/Map		Crime Alley Shootings	犯罪巷枪击案
+GFxUI/Map/OG_CHC1_Scene	GFxUI/Map		Amusement Mile Mauling	游乐区重伤致死案
+GFxUI/Map/OG_CHC1_Target	GFxUI/Map		Amusement Mile Mauling	游乐区重伤致死案
+GFxUI/Map/OG_CHN1_Scene	GFxUI/Map		Dixon Docks Shooting	迪克森码头枪击案
+GFxUI/Map/NG_CHN1_Target	GFxUI/Map		Dixon Docks Shooting	迪克森码头枪击案
+GFxUI/Map/NG_CHM1_Scene	GFxUI/Map		Burnley Hit and Run	伯恩利肇事逃逸案
+GFxUI/Map/NG_CHM1_Target	GFxUI/Map		Burnley Hit and Run	伯恩利肇事逃逸案
+GFxUI/Map/NG_CHQ1_Scene	GFxUI/Map		Coventry Fire	考文垂火灾案
+GFxUI/Map/NG_CHQ1_Target	GFxUI/Map		Coventry Fire	考文垂火灾案
+GFxUI/Map/CriminalDatabase	GFxUI/Map		Most Wanted	最高通缉
+GFxUI/Map/Deceased	GFxUI/Map		Deceased	已死亡
+GFxUI/Map/East	GFxUI/Map		East	东
+GFxUI/Map/Enter	GFxUI/Map		Enter Location	进入地点
+GFxUI/Map/ExitToOverworld	GFxUI/Map		EXIT	出口
+GFxUI/Map/FastTravel	GFxUI/Map		Fast Travel	快速移动
+GFxUI/Map/Garden	GFxUI/Map		Botanical Gardens	植物园
+GFxUI/Map/GoalReachedUserDesc	GFxUI/Map		Custom waypoint	自定义路径点
+GFxUI/Map/GoalReachedUserIconTitle	GFxUI/Map		REACHED OBJECTIVE MARKER FOR:	已到达目标标记：
+GFxUI/Map/GoalReachedUserTitle	GFxUI/Map		REACHED OBJECTIVE MARKER FOR:	已到达目标标记：
+GFxUI/Map/GoalSetUserDesc	GFxUI/Map		Custom waypoint	自定义路径点
+GFxUI/Map/GoalSetUserIconTitle	GFxUI/Map		OBJECTIVE MARKER CHANGED TO:	目标标记已更改为：
+GFxUI/Map/GoalSetUserTitle	GFxUI/Map		OBJECTIVE MARKER CHANGED TO:	目标标记已更改为：
+GFxUI/Map/GothamCity	GFxUI/Map		GOTHAM CITY	哥谭市
+GFxUI/Map/GroundLevel	GFxUI/Map		GROUND LEVEL	地面层
+GFxUI/Map/HideRiddler	GFxUI/Map		Hidden	已隐藏
+GFxUI/Map/MapObj_InSubMap	GFxUI/Map		There is something to do at this location!	这个地点有事可做！
+GFxUI/Map/MapUnavailable	GFxUI/Map		MAP NOT AVAILABLE	地图不可用
+GFxUI/Map/North	GFxUI/Map		North	北
+GFxUI/Map/NotAvailable	GFxUI/Map		MAP NOT AVAILABLE	地图不可用
+GFxUI/Map/OW	GFxUI/Map		Old Gotham - Streets	老哥谭 - 街道
+GFxUI/Map/NewG	GFxUI/Map		South Gotham	南哥谭
+GFxUI/Map/OldG	GFxUI/Map		North Gotham	北哥谭
+GFxUI/Map/Brid	GFxUI/Map		Gotham Pioneers Bridge	哥谭先锋桥
+GFxUI/Map/BatCaveHQ	GFxUI/Map		Batcave	蝙蝠洞
+GFxUI/Map/CargoShip	GFxUI/Map		Final Offer	“最后出价号”
+GFxUI/Map/RegentHotel	GFxUI/Map		Royal Hotel	皇家酒店
+GFxUI/Map/SleazyClub	GFxUI/Map		My Alibi	“我的不在场证明”
+GFxUI/Map/SteelMill	GFxUI/Map		Sionis Steel Mill	西昂尼斯钢铁厂
+GFxUI/Map/GothamBridge	GFxUI/Map		Gotham Pioneers Bridge	哥谭先锋桥
+GFxUI/Map/Appartment	GFxUI/Map		Lacey Towers	莱西大厦
+GFxUI/Map/PoliceStation	GFxUI/Map		GCPD	GCPD
+GFxUI/Map/Prison	GFxUI/Map		Blackgate Prison	黑门监狱
+GFxUI/Map/Bank	GFxUI/Map		Gotham Merchants Bank	哥谭商业银行
+GFxUI/Map/JokerDream	GFxUI/Map		Joker	小丑
+GFxUI/Map/BaneHQ	GFxUI/Map		Bane's Field HQ	贝恩的战地总部
+GFxUI/Map/Church	GFxUI/Map		Church	教堂
+GFxUI/Map/Tower	GFxUI/Map		Coventry Tower	考文垂塔
+GFxUI/Map/Enigma	GFxUI/Map		Enigma's Headquarters	英格玛的总部
+GFxUI/Map/Pinkney	GFxUI/Map		Tomb	墓穴
+GFxUI/Map/MadHatter	GFxUI/Map		Haberdashery	服饰店
+GFxUI/Map/Anarky	GFxUI/Map		Courthouse	法院
+GFxUI/Map/Shiva	GFxUI/Map		Sheldon Park	谢尔顿公园
+GFxUI/Map/GCPD	GFxUI/Map		GCPD Precinct	GCPD分局
+GFxUI/Map/Objectives	GFxUI/Map		OBJECTIVES	目标
+GFxUI/Map/ObjectivesTitle	GFxUI/Map		MAIN OBJECTIVES:	主要目标：
+GFxUI/Map/Pan	GFxUI/Map		Pan	平移
+GFxUI/Map/Progress	GFxUI/Map		Progress	进度
+GFxUI/Map/RemoveWaypoint	GFxUI/Map		Return To Main Objective	返回主要目标
+GFxUI/Map/Rescued	GFxUI/Map		RESCUED	已救出
+GFxUI/Map/RestrictedArea	GFxUI/Map		SHELDON PARK	谢尔顿公园
+GFxUI/Map/SetFilter	GFxUI/Map		View Side Mission Info	查看支线任务信息
+GFxUI/Map/ShowAll	GFxUI/Map		Show all	全部显示
+GFxUI/Map/ShowBatman	GFxUI/Map		Show Batman	显示蝙蝠侠
+GFxUI/Map/ShowRiddler	GFxUI/Map		Show?	显示？
+GFxUI/Map/Steel	GFxUI/Map		Sionis Steel Mill	西昂尼斯钢铁厂
+GFxUI/Map/SteelWorks	GFxUI/Map		Sionis Steel Mill	西昂尼斯钢铁厂
+GFxUI/Map/Title	GFxUI/Map		Map & Objectives	地图与目标
+GFxUI/Map/View	GFxUI/Map		View	查看
+GFxUI/Map/West	GFxUI/Map		West	西
+GFxUI/Map/WorldMap	GFxUI/Map		Gotham City	哥谭市
+GFxUI/Map/Zoom	GFxUI/Map		Zoom	缩放
+GFxUI/Map/ZoomIn	GFxUI/Map		Zoom in	放大
+GFxUI/Map/ZoomOut	GFxUI/Map		Zoom out	缩小
+GFxUI/Map/TabMenuTitle1	GFxUI/Map		MAP SYSTEM	地图系统
+GFxUI/Map/TabMenuTitle2	GFxUI/Map		MOST WANTED	最高通缉
+GFxUI/Map/ParkRow	GFxUI/Map		Park Row	公园街
+GFxUI/Map/AmusementMile	GFxUI/Map		Amusement Mile	游乐区
+GFxUI/Map/Bowery	GFxUI/Map		Bowery	包厘街
+GFxUI/Map/Bridge	GFxUI/Map		Gotham Pioneers Bridge	哥谭先锋桥
+GFxUI/Map/Industrial	GFxUI/Map		Industrial	工业区
+GFxUI/Map/SheldonPark	GFxUI/Map		Sheldon Park	谢尔顿公园
+GFxUI/Map/Coventry	GFxUI/Map		Coventry	考文垂
+GFxUI/Map/Diamond	GFxUI/Map		Diamond District	钻石区
+GFxUI/Map/Burnley	GFxUI/Map		Burnley	伯恩利
+GFxUI/Map/EnigmaCCTV	GFxUI/Map		Network Relay	网络中继器
+GFxUI/Map/EnigmaPickup	GFxUI/Map		Enigma Datapack	英格玛数据包
+GFxUI/Map/DynamicEventsLocator	GFxUI/Map		Crime In Progress	正在发生的罪案
+GFxUI/Map/Pointofinterest1_1	GFxUI/Map		Point of Interest	值得注意的地点
+GFxUI/Map/Pointofinterest1_2	GFxUI/Map		Point of Interest	值得注意的地点
+GFxUI/Map/Pointofinterest1_3	GFxUI/Map		Point of Interest	值得注意的地点
+GFxUI/Map/Pointofinterest1_4	GFxUI/Map		Point of Interest	值得注意的地点
+GFxUI/Map/ChE1_EnigmaHQ_NGC3	GFxUI/Map		Investigate the source of Enigma's transmission	调查英格玛的信号来源
+GFxUI/Map/ChE1_EnigmaHQ_NGC3_02	GFxUI/Map		Disable Enigma's server once all relays are destroyed.	摧毁所有中继器后，关闭英格玛的服务器。
+GFxUI/Map/Enigma2_4	GFxUI/Map		Enigma's HQ	英格玛的总部
+GFxUI/Map/EnigmaHQ	GFxUI/Map		Enigma's HQ	英格玛的总部
+GFxUI/Map/DirectedEventInformant0_0	GFxUI/Map		Enigma Data Handler	英格玛的数据保管人
+GFxUI/Map/DirectedEventInformant0_1	GFxUI/Map		Enigma Data Handler	英格玛的数据保管人
+GFxUI/Map/DirectedEventInformant0_2	GFxUI/Map		Enigma Data Handler	英格玛的数据保管人
+GFxUI/Map/DirectedEventInformant0_3	GFxUI/Map		Enigma Data Handler	英格玛的数据保管人
+GFxUI/Map/DirectedEventInformant0_4	GFxUI/Map		Enigma Data Handler	英格玛的数据保管人
+GFxUI/Map/DirectedEventInformant0_5	GFxUI/Map		Enigma Data Handler	英格玛的数据保管人
+GFxUI/Map/DirectedEventInformant0_6	GFxUI/Map		Enigma Data Handler	英格玛的数据保管人
+GFxUI/Map/DirectedEventInformant0_7	GFxUI/Map		Enigma Data Handler	英格玛的数据保管人
+GFxUI/Map/DirectedEventInformant0_8	GFxUI/Map		Enigma Data Handler	英格玛的数据保管人
+GFxUI/Map/Informant_01	GFxUI/Map		Interrogate to reveal location of Enigma Datapacks for Extortion File 01	审问，得知勒索档案 01 的英格玛数据包位置
+GFxUI/Map/Informant_02	GFxUI/Map		Interrogate to reveal location of Enigma Datapacks for Extortion File 02	审问，得知勒索档案 02 的英格玛数据包位置
+GFxUI/Map/Informant_03	GFxUI/Map		Interrogate to reveal location of Enigma Datapacks for Extortion File 03	审问，得知勒索档案 03 的英格玛数据包位置
+GFxUI/Map/Informant_04	GFxUI/Map		Interrogate to reveal location of Enigma Datapacks for Extortion File 04	审问，得知勒索档案 04 的英格玛数据包位置
+GFxUI/Map/Informant_05	GFxUI/Map		Interrogate to reveal location of Enigma Datapacks for Extortion File 05	审问，得知勒索档案 05 的英格玛数据包位置
+GFxUI/Map/Informant_06	GFxUI/Map		Interrogate to reveal location of Enigma Datapacks for Extortion File 06	审问，得知勒索档案 06 的英格玛数据包位置
+GFxUI/Map/Informant_07	GFxUI/Map		Interrogate to reveal location of Enigma Datapacks for Extortion File 07	审问，得知勒索档案 07 的英格玛数据包位置
+GFxUI/Map/Informant_08	GFxUI/Map		Interrogate to reveal location of Enigma Datapacks for Extortion File 08	审问，得知勒索档案 08 的英格玛数据包位置
+GFxUI/Map/Informant_09	GFxUI/Map		Interrogate to reveal location of Enigma Datapacks for Extortion File 09	审问，得知勒索档案 09 的英格玛数据包位置
+GFxUI/Map/Informant_10	GFxUI/Map		Interrogate to reveal location of Enigma Datapacks for Extortion File 10	审问，得知勒索档案 10 的英格玛数据包位置
+GFxUI/Map/Informant_11	GFxUI/Map		Interrogate to reveal location of Enigma Datapacks for Extortion File 11	审问，得知勒索档案 11 的英格玛数据包位置
+GFxUI/Map/Informant_12	GFxUI/Map		Interrogate to reveal location of Enigma Datapacks for Extortion File 12	审问，得知勒索档案 12 的英格玛数据包位置
+GFxUI/Map/Informant_13	GFxUI/Map		Interrogate to reveal location of Enigma Datapacks for Extortion File 13	审问，得知勒索档案 13 的英格玛数据包位置
+GFxUI/Map/Informant_14	GFxUI/Map		Interrogate to reveal location of Enigma Datapacks for Extortion File 14	审问，得知勒索档案 14 的英格玛数据包位置
+GFxUI/Map/Informant_15	GFxUI/Map		Interrogate to reveal location of Enigma Datapacks for Extortion File 15	审问，得知勒索档案 15 的英格玛数据包位置
+GFxUI/Map/Informant_16	GFxUI/Map		Interrogate to reveal location of Enigma Datapacks for Extortion File 16	审问，得知勒索档案 16 的英格玛数据包位置
+GFxUI/Map/Informant_17	GFxUI/Map		Interrogate to reveal location of Enigma Datapacks for Extortion File 17	审问，得知勒索档案 17 的英格玛数据包位置
+GFxUI/Map/Informant_18	GFxUI/Map		Interrogate to reveal location of Enigma Datapacks for Extortion File 18	审问，得知勒索档案 18 的英格玛数据包位置
+GFxUI/Map/Informant_19	GFxUI/Map		Interrogate to reveal location of Enigma Datapacks for Extortion File 19	审问，得知勒索档案 19 的英格玛数据包位置
+GFxUI/Map/Informant_20	GFxUI/Map		Interrogate to reveal location of Enigma Datapacks for Extortion File 20	审问，得知勒索档案 20 的英格玛数据包位置
+GFxUI/Map/AmusementMile_Camera_1	GFxUI/Map		Destroy all Relays to access the server at Enigma's HQ	摧毁所有中继器，进入英格玛总部的服务器
+GFxUI/Map/AmusementMile_Camera_2	GFxUI/Map		Destroy all Relays to access the server at Enigma's HQ	摧毁所有中继器，进入英格玛总部的服务器
+GFxUI/Map/AmusementMile_Camera_3	GFxUI/Map		Destroy all Relays to access the server at Enigma's HQ	摧毁所有中继器，进入英格玛总部的服务器
+GFxUI/Map/AmusementMile_Camera_4	GFxUI/Map		Destroy all Relays to access the server at Enigma's HQ	摧毁所有中继器，进入英格玛总部的服务器
+GFxUI/Map/AmusementMile_Camera_5	GFxUI/Map		Destroy all Relays to access the server at Enigma's HQ	摧毁所有中继器，进入英格玛总部的服务器
+GFxUI/Map/AmusementMile_Camera_6	GFxUI/Map		Destroy all Relays to access the server at Enigma's HQ	摧毁所有中继器，进入英格玛总部的服务器
+GFxUI/Map/AmusementMile_Camera_7	GFxUI/Map		Destroy all Relays to access the server at Enigma's HQ	摧毁所有中继器，进入英格玛总部的服务器
+GFxUI/Map/AmusementMile_Camera_8	GFxUI/Map		Destroy all Relays to access the server at Enigma's HQ	摧毁所有中继器，进入英格玛总部的服务器
+GFxUI/Map/AmusementMile_Camera_9	GFxUI/Map		Destroy all Relays to access the server at Enigma's HQ	摧毁所有中继器，进入英格玛总部的服务器
+GFxUI/Map/AmusementMile_Camera_10	GFxUI/Map		Destroy all Relays to access the server at Enigma's HQ	摧毁所有中继器，进入英格玛总部的服务器
+GFxUI/Map/AmusementMile_Pickup_1	GFxUI/Map		Complete the set to decipher Extortion File 05	集齐整套，破译勒索档案 05
+GFxUI/Map/AmusementMile_Pickup_2	GFxUI/Map		Complete the set to decipher Extortion File 05	集齐整套，破译勒索档案 05
+GFxUI/Map/AmusementMile_Pickup_3	GFxUI/Map		Complete the set to decipher Extortion File 05	集齐整套，破译勒索档案 05
+GFxUI/Map/AmusementMile_Pickup_4	GFxUI/Map		Complete the set to decipher Extortion File 05	集齐整套，破译勒索档案 05
+GFxUI/Map/AmusementMile_Pickup_5	GFxUI/Map		Complete the set to decipher Extortion File 05	集齐整套，破译勒索档案 05
+GFxUI/Map/AmusementMile_Pickup_6	GFxUI/Map		Complete the set to decipher Extortion File 05	集齐整套，破译勒索档案 05
+GFxUI/Map/AmusementMile_Pickup_7	GFxUI/Map		Complete the set to decipher Extortion File 06	集齐整套，破译勒索档案 06
+GFxUI/Map/AmusementMile_Pickup_8	GFxUI/Map		Complete the set to decipher Extortion File 06	集齐整套，破译勒索档案 06
+GFxUI/Map/AmusementMile_Pickup_9	GFxUI/Map		Complete the set to decipher Extortion File 06	集齐整套，破译勒索档案 06
+GFxUI/Map/AmusementMile_Pickup_10	GFxUI/Map		Complete the set to decipher Extortion File 06	集齐整套，破译勒索档案 06
+GFxUI/Map/AmusementMile_Pickup_11	GFxUI/Map		Complete the set to decipher Extortion File 06	集齐整套，破译勒索档案 06
+GFxUI/Map/AmusementMile_Pickup_12	GFxUI/Map		Complete the set to decipher Extortion File 06	集齐整套，破译勒索档案 06
+GFxUI/Map/AmusementMile_Pickup_13	GFxUI/Map		Complete the set to decipher Extortion File 07	集齐整套，破译勒索档案 07
+GFxUI/Map/AmusementMile_Pickup_14	GFxUI/Map		Complete the set to decipher Extortion File 07	集齐整套，破译勒索档案 07
+GFxUI/Map/AmusementMile_Pickup_15	GFxUI/Map		Complete the set to decipher Extortion File 07	集齐整套，破译勒索档案 07
+GFxUI/Map/AmusementMile_Pickup_16	GFxUI/Map		Complete the set to decipher Extortion File 07	集齐整套，破译勒索档案 07
+GFxUI/Map/AmusementMile_Pickup_17	GFxUI/Map		Complete the set to decipher Extortion File 07	集齐整套，破译勒索档案 07
+GFxUI/Map/AmusementMile_Pickup_18	GFxUI/Map		Complete the set to decipher Extortion File 07	集齐整套，破译勒索档案 07
+GFxUI/Map/FinalOffer_Pickup_1	GFxUI/Map		Complete the set to decipher Extortion File 05	集齐整套，破译勒索档案 05
+GFxUI/Map/FinalOffer_Pickup_2	GFxUI/Map		Complete the set to decipher Extortion File 05	集齐整套，破译勒索档案 05
+GFxUI/Map/FinalOffer_Pickup_3	GFxUI/Map		Complete the set to decipher Extortion File 05	集齐整套，破译勒索档案 05
+GFxUI/Map/FinalOffer_Pickup_4	GFxUI/Map		Complete the set to decipher Extortion File 05	集齐整套，破译勒索档案 05
+GFxUI/Map/FinalOffer_Pickup_5	GFxUI/Map		Complete the set to decipher Extortion File 06	集齐整套，破译勒索档案 06
+GFxUI/Map/FinalOffer_Pickup_6	GFxUI/Map		Complete the set to decipher Extortion File 06	集齐整套，破译勒索档案 06
+GFxUI/Map/FinalOffer_Pickup_7	GFxUI/Map		Complete the set to decipher Extortion File 06	集齐整套，破译勒索档案 06
+GFxUI/Map/FinalOffer_Pickup_8	GFxUI/Map		Complete the set to decipher Extortion File 06	集齐整套，破译勒索档案 06
+GFxUI/Map/FinalOffer_Pickup_9	GFxUI/Map		Complete the set to decipher Extortion File 07	集齐整套，破译勒索档案 07
+GFxUI/Map/FinalOffer_Pickup_10	GFxUI/Map		Complete the set to decipher Extortion File 07	集齐整套，破译勒索档案 07
+GFxUI/Map/FinalOffer_Pickup_11	GFxUI/Map		Complete the set to decipher Extortion File 07	集齐整套，破译勒索档案 07
+GFxUI/Map/FinalOffer_Pickup_12	GFxUI/Map		Complete the set to decipher Extortion File 07	集齐整套，破译勒索档案 07
+GFxUI/Map/Bowery_Camera_1	GFxUI/Map		Destroy all Relays to access the server at Enigma's HQ	摧毁所有中继器，进入英格玛总部的服务器
+GFxUI/Map/Bowery_Camera_2	GFxUI/Map		Destroy all Relays to access the server at Enigma's HQ	摧毁所有中继器，进入英格玛总部的服务器
+GFxUI/Map/Bowery_Camera_3	GFxUI/Map		Destroy all Relays to access the server at Enigma's HQ	摧毁所有中继器，进入英格玛总部的服务器
+GFxUI/Map/Bowery_Camera_4	GFxUI/Map		Destroy all Relays to access the server at Enigma's HQ	摧毁所有中继器，进入英格玛总部的服务器
+GFxUI/Map/Bowery_Camera_5	GFxUI/Map		Destroy all Relays to access the server at Enigma's HQ	摧毁所有中继器，进入英格玛总部的服务器
+GFxUI/Map/Bowery_Camera_6	GFxUI/Map		Destroy all Relays to access the server at Enigma's HQ	摧毁所有中继器，进入英格玛总部的服务器
+GFxUI/Map/Bowery_Camera_7	GFxUI/Map		Destroy all Relays to access the server at Enigma's HQ	摧毁所有中继器，进入英格玛总部的服务器
+GFxUI/Map/Bowery_Camera_8	GFxUI/Map		Destroy all Relays to access the server at Enigma's HQ	摧毁所有中继器，进入英格玛总部的服务器
+GFxUI/Map/Bowery_Camera_9	GFxUI/Map		Destroy all Relays to access the server at Enigma's HQ	摧毁所有中继器，进入英格玛总部的服务器
+GFxUI/Map/Bowery_Camera_10	GFxUI/Map		Destroy all Relays to access the server at Enigma's HQ	摧毁所有中继器，进入英格玛总部的服务器
+GFxUI/Map/Bowery_Pickup_1	GFxUI/Map		Complete the set to decipher Extortion File 03	集齐整套，破译勒索档案 03
+GFxUI/Map/Bowery_Pickup_2	GFxUI/Map		Complete the set to decipher Extortion File 03	集齐整套，破译勒索档案 03
+GFxUI/Map/Bowery_Pickup_3	GFxUI/Map		Complete the set to decipher Extortion File 03	集齐整套，破译勒索档案 03
+GFxUI/Map/Bowery_Pickup_4	GFxUI/Map		Complete the set to decipher Extortion File 03	集齐整套，破译勒索档案 03
+GFxUI/Map/Bowery_Pickup_5	GFxUI/Map		Complete the set to decipher Extortion File 03	集齐整套，破译勒索档案 03
+GFxUI/Map/Bowery_Pickup_6	GFxUI/Map		Complete the set to decipher Extortion File 03	集齐整套，破译勒索档案 03
+GFxUI/Map/Bowery_Pickup_7	GFxUI/Map		Complete the set to decipher Extortion File 03	集齐整套，破译勒索档案 03
+GFxUI/Map/Bowery_Pickup_8	GFxUI/Map		Complete the set to decipher Extortion File 03	集齐整套，破译勒索档案 03
+GFxUI/Map/Bowery_Pickup_9	GFxUI/Map		Complete the set to decipher Extortion File 04	集齐整套，破译勒索档案 04
+GFxUI/Map/Bowery_Pickup_10	GFxUI/Map		Complete the set to decipher Extortion File 04	集齐整套，破译勒索档案 04
+GFxUI/Map/Bowery_Pickup_11	GFxUI/Map		Complete the set to decipher Extortion File 04	集齐整套，破译勒索档案 04
+GFxUI/Map/Bowery_Pickup_12	GFxUI/Map		Complete the set to decipher Extortion File 04	集齐整套，破译勒索档案 04
+GFxUI/Map/Bowery_Pickup_13	GFxUI/Map		Complete the set to decipher Extortion File 04	集齐整套，破译勒索档案 04
+GFxUI/Map/Bowery_Pickup_14	GFxUI/Map		Complete the set to decipher Extortion File 04	集齐整套，破译勒索档案 04
+GFxUI/Map/Bowery_Pickup_15	GFxUI/Map		Complete the set to decipher Extortion File 04	集齐整套，破译勒索档案 04
+GFxUI/Map/Bowery_Pickup_16	GFxUI/Map		Complete the set to decipher Extortion File 04	集齐整套，破译勒索档案 04
+GFxUI/Map/Bowery_Pickup_17	GFxUI/Map		Complete the set to decipher Extortion File 04	集齐整套，破译勒索档案 04
+GFxUI/Map/HatShop_Pickup_1	GFxUI/Map		Complete the set to decipher Extortion File 03	集齐整套，破译勒索档案 03
+GFxUI/Map/Bank_Pickup_1	GFxUI/Map		Complete the set to decipher Extortion File 03	集齐整套，破译勒索档案 03
+GFxUI/Map/Bank_Pickup_2	GFxUI/Map		Complete the set to decipher Extortion File 04	集齐整套，破译勒索档案 04
+GFxUI/Map/Bridge_Pickup_1	GFxUI/Map		Complete the set to decipher Extortion File 11	集齐整套，破译勒索档案 11
+GFxUI/Map/Bridge_Pickup_2	GFxUI/Map		Complete the set to decipher Extortion File 11	集齐整套，破译勒索档案 11
+GFxUI/Map/Bridge_Pickup_3	GFxUI/Map		Complete the set to decipher Extortion File 11	集齐整套，破译勒索档案 11
+GFxUI/Map/Bridge_Pickup_4	GFxUI/Map		Complete the set to decipher Extortion File 11	集齐整套，破译勒索档案 11
+GFxUI/Map/Bridge_Pickup_5	GFxUI/Map		Complete the set to decipher Extortion File 11	集齐整套，破译勒索档案 11
+GFxUI/Map/Bridge_Pickup_6	GFxUI/Map		Complete the set to decipher Extortion File 12	集齐整套，破译勒索档案 12
+GFxUI/Map/Bridge_Pickup_7	GFxUI/Map		Complete the set to decipher Extortion File 12	集齐整套，破译勒索档案 12
+GFxUI/Map/Bridge_Pickup_8	GFxUI/Map		Complete the set to decipher Extortion File 12	集齐整套，破译勒索档案 12
+GFxUI/Map/Bridge_Pickup_9	GFxUI/Map		Complete the set to decipher Extortion File 12	集齐整套，破译勒索档案 12
+GFxUI/Map/Bridge_Pickup_10	GFxUI/Map		Complete the set to decipher Extortion File 12	集齐整套，破译勒索档案 12
+GFxUI/Map/BridgeInterior_Pickup_1	GFxUI/Map		Complete the set to decipher Extortion File 11	集齐整套，破译勒索档案 11
+GFxUI/Map/BridgeInterior_Pickup_2	GFxUI/Map		Complete the set to decipher Extortion File 11	集齐整套，破译勒索档案 11
+GFxUI/Map/BridgeInterior_Pickup_3	GFxUI/Map		Complete the set to decipher Extortion File 11	集齐整套，破译勒索档案 11
+GFxUI/Map/BridgeInterior_Pickup_4	GFxUI/Map		Complete the set to decipher Extortion File 11	集齐整套，破译勒索档案 11
+GFxUI/Map/BridgeInterior_Pickup_5	GFxUI/Map		Complete the set to decipher Extortion File 11	集齐整套，破译勒索档案 11
+GFxUI/Map/BridgeInterior_Pickup_6	GFxUI/Map		Complete the set to decipher Extortion File 12	集齐整套，破译勒索档案 12
+GFxUI/Map/BridgeInterior_Pickup_7	GFxUI/Map		Complete the set to decipher Extortion File 12	集齐整套，破译勒索档案 12
+GFxUI/Map/BridgeInterior_Pickup_8	GFxUI/Map		Complete the set to decipher Extortion File 12	集齐整套，破译勒索档案 12
+GFxUI/Map/BridgeInterior_Pickup_9	GFxUI/Map		Complete the set to decipher Extortion File 12	集齐整套，破译勒索档案 12
+GFxUI/Map/BridgeInterior_Pickup_10	GFxUI/Map		Complete the set to decipher Extortion File 12	集齐整套，破译勒索档案 12
+GFxUI/Map/Burnley_Camera_1	GFxUI/Map		Destroy all Relays to access the server at Enigma's HQ	摧毁所有中继器，进入英格玛总部的服务器
+GFxUI/Map/Burnley_Camera_2	GFxUI/Map		Destroy all Relays to access the server at Enigma's HQ	摧毁所有中继器，进入英格玛总部的服务器
+GFxUI/Map/Burnley_Camera_3	GFxUI/Map		Destroy all Relays to access the server at Enigma's HQ	摧毁所有中继器，进入英格玛总部的服务器
+GFxUI/Map/Burnley_Camera_4	GFxUI/Map		Destroy all Relays to access the server at Enigma's HQ	摧毁所有中继器，进入英格玛总部的服务器
+GFxUI/Map/Burnley_Camera_5	GFxUI/Map		Destroy all Relays to access the server at Enigma's HQ	摧毁所有中继器，进入英格玛总部的服务器
+GFxUI/Map/Burnley_Camera_6	GFxUI/Map		Destroy all Relays to access the server at Enigma's HQ	摧毁所有中继器，进入英格玛总部的服务器
+GFxUI/Map/Burnley_Camera_7	GFxUI/Map		Destroy all Relays to access the server at Enigma's HQ	摧毁所有中继器，进入英格玛总部的服务器
+GFxUI/Map/Burnley_Camera_8	GFxUI/Map		Destroy all Relays to access the server at Enigma's HQ	摧毁所有中继器，进入英格玛总部的服务器
+GFxUI/Map/Burnley_Camera_9	GFxUI/Map		Destroy all Relays to access the server at Enigma's HQ	摧毁所有中继器，进入英格玛总部的服务器
+GFxUI/Map/Burnley_Camera_10	GFxUI/Map		Destroy all Relays to access the server at Enigma's HQ	摧毁所有中继器，进入英格玛总部的服务器
+GFxUI/Map/Burnley_Pickup_1	GFxUI/Map		Complete the set to decipher Extortion File 18	集齐整套，破译勒索档案 18
+GFxUI/Map/Burnley_Pickup_2	GFxUI/Map		Complete the set to decipher Extortion File 18	集齐整套，破译勒索档案 18
+GFxUI/Map/Burnley_Pickup_3	GFxUI/Map		Complete the set to decipher Extortion File 18	集齐整套，破译勒索档案 18
+GFxUI/Map/Burnley_Pickup_4	GFxUI/Map		Complete the set to decipher Extortion File 18	集齐整套，破译勒索档案 18
+GFxUI/Map/Burnley_Pickup_5	GFxUI/Map		Complete the set to decipher Extortion File 19	集齐整套，破译勒索档案 19
+GFxUI/Map/Burnley_Pickup_6	GFxUI/Map		Complete the set to decipher Extortion File 18	集齐整套，破译勒索档案 18
+GFxUI/Map/Burnley_Pickup_7	GFxUI/Map		Complete the set to decipher Extortion File 19	集齐整套，破译勒索档案 19
+GFxUI/Map/Burnley_Pickup_8	GFxUI/Map		Complete the set to decipher Extortion File 19	集齐整套，破译勒索档案 19
+GFxUI/Map/Burnley_Pickup_9	GFxUI/Map		Complete the set to decipher Extortion File 18	集齐整套，破译勒索档案 18
+GFxUI/Map/Burnley_Pickup_10	GFxUI/Map		Complete the set to decipher Extortion File 18	集齐整套，破译勒索档案 18
+GFxUI/Map/Burnley_Pickup_11	GFxUI/Map		Complete the set to decipher Extortion File 20	集齐整套，破译勒索档案 20
+GFxUI/Map/Burnley_Pickup_12	GFxUI/Map		Complete the set to decipher Extortion File 18	集齐整套，破译勒索档案 18
+GFxUI/Map/Burnley_Pickup_13	GFxUI/Map		Complete the set to decipher Extortion File 18	集齐整套，破译勒索档案 18
+GFxUI/Map/Burnley_Pickup_14	GFxUI/Map		Complete the set to decipher Extortion File 18	集齐整套，破译勒索档案 18
+GFxUI/Map/Burnley_Pickup_15	GFxUI/Map		Complete the set to decipher Extortion File 20	集齐整套，破译勒索档案 20
+GFxUI/Map/GCPD_Pickup_1	GFxUI/Map		Complete the set to decipher Extortion File 19	集齐整套，破译勒索档案 19
+GFxUI/Map/GCPD_Pickup_2	GFxUI/Map		Complete the set to decipher Extortion File 19	集齐整套，破译勒索档案 19
+GFxUI/Map/GCPD_Pickup_3	GFxUI/Map		Complete the set to decipher Extortion File 19	集齐整套，破译勒索档案 19
+GFxUI/Map/GCPD_Pickup_4	GFxUI/Map		Complete the set to decipher Extortion File 19	集齐整套，破译勒索档案 19
+GFxUI/Map/GCPD_Pickup_5	GFxUI/Map		Complete the set to decipher Extortion File 19	集齐整套，破译勒索档案 19
+GFxUI/Map/GCPD_Pickup_6	GFxUI/Map		Complete the set to decipher Extortion File 19	集齐整套，破译勒索档案 19
+GFxUI/Map/GCPD_Pickup_7	GFxUI/Map		Complete the set to decipher Extortion File 19	集齐整套，破译勒索档案 19
+GFxUI/Map/GCPD_Pickup_8	GFxUI/Map		Complete the set to decipher Extortion File 20	集齐整套，破译勒索档案 20
+GFxUI/Map/GCPD_Pickup_9	GFxUI/Map		Complete the set to decipher Extortion File 20	集齐整套，破译勒索档案 20
+GFxUI/Map/GCPD_Pickup_10	GFxUI/Map		Complete the set to decipher Extortion File 20	集齐整套，破译勒索档案 20
+GFxUI/Map/GCPD_Pickup_11	GFxUI/Map		Complete the set to decipher Extortion File 20	集齐整套，破译勒索档案 20
+GFxUI/Map/GCPD_Pickup_12	GFxUI/Map		Complete the set to decipher Extortion File 20	集齐整套，破译勒索档案 20
+GFxUI/Map/GCPD_Pickup_13	GFxUI/Map		Complete the set to decipher Extortion File 20	集齐整套，破译勒索档案 20
+GFxUI/Map/GCPD_Pickup_14	GFxUI/Map		Complete the set to decipher Extortion File 20	集齐整套，破译勒索档案 20
+GFxUI/Map/EnigmaHQ_Pickup_1	GFxUI/Map		Complete the set to decipher Extortion File 20	集齐整套，破译勒索档案 20
+GFxUI/Map/Coventry_Camera_1	GFxUI/Map		Destroy all Relays to access the server at Enigma's HQ	摧毁所有中继器，进入英格玛总部的服务器
+GFxUI/Map/Coventry_Camera_2	GFxUI/Map		Destroy all Relays to access the server at Enigma's HQ	摧毁所有中继器，进入英格玛总部的服务器
+GFxUI/Map/Coventry_Camera_3	GFxUI/Map		Destroy all Relays to access the server at Enigma's HQ	摧毁所有中继器，进入英格玛总部的服务器
+GFxUI/Map/Coventry_Camera_4	GFxUI/Map		Destroy all Relays to access the server at Enigma's HQ	摧毁所有中继器，进入英格玛总部的服务器
+GFxUI/Map/Coventry_Camera_5	GFxUI/Map		Destroy all Relays to access the server at Enigma's HQ	摧毁所有中继器，进入英格玛总部的服务器
+GFxUI/Map/Coventry_Camera_6	GFxUI/Map		Destroy all Relays to access the server at Enigma's HQ	摧毁所有中继器，进入英格玛总部的服务器
+GFxUI/Map/Coventry_Camera_7	GFxUI/Map		Destroy all Relays to access the server at Enigma's HQ	摧毁所有中继器，进入英格玛总部的服务器
+GFxUI/Map/Coventry_Camera_8	GFxUI/Map		Destroy all Relays to access the server at Enigma's HQ	摧毁所有中继器，进入英格玛总部的服务器
+GFxUI/Map/Coventry_Camera_9	GFxUI/Map		Destroy all Relays to access the server at Enigma's HQ	摧毁所有中继器，进入英格玛总部的服务器
+GFxUI/Map/Coventry_Camera_10	GFxUI/Map		Destroy all Relays to access the server at Enigma's HQ	摧毁所有中继器，进入英格玛总部的服务器
+GFxUI/Map/Coventry_Pickup_1	GFxUI/Map		Complete the set to decipher Extortion File 13	集齐整套，破译勒索档案 13
+GFxUI/Map/Coventry_Pickup_2	GFxUI/Map		Complete the set to decipher Extortion File 13	集齐整套，破译勒索档案 13
+GFxUI/Map/Coventry_Pickup_3	GFxUI/Map		Complete the set to decipher Extortion File 13	集齐整套，破译勒索档案 13
+GFxUI/Map/Coventry_Pickup_4	GFxUI/Map		Complete the set to decipher Extortion File 13	集齐整套，破译勒索档案 13
+GFxUI/Map/Coventry_Pickup_5	GFxUI/Map		Complete the set to decipher Extortion File 13	集齐整套，破译勒索档案 13
+GFxUI/Map/Coventry_Pickup_6	GFxUI/Map		Complete the set to decipher Extortion File 13	集齐整套，破译勒索档案 13
+GFxUI/Map/Coventry_Pickup_7	GFxUI/Map		Complete the set to decipher Extortion File 13	集齐整套，破译勒索档案 13
+GFxUI/Map/Coventry_Pickup_8	GFxUI/Map		Complete the set to decipher Extortion File 13	集齐整套，破译勒索档案 13
+GFxUI/Map/Coventry_Pickup_9	GFxUI/Map		Complete the set to decipher Extortion File 14	集齐整套，破译勒索档案 14
+GFxUI/Map/Coventry_Pickup_10	GFxUI/Map		Complete the set to decipher Extortion File 14	集齐整套，破译勒索档案 14
+GFxUI/Map/Coventry_Pickup_11	GFxUI/Map		Complete the set to decipher Extortion File 14	集齐整套，破译勒索档案 14
+GFxUI/Map/Coventry_Pickup_12	GFxUI/Map		Complete the set to decipher Extortion File 14	集齐整套，破译勒索档案 14
+GFxUI/Map/Coventry_Pickup_13	GFxUI/Map		Complete the set to decipher Extortion File 14	集齐整套，破译勒索档案 14
+GFxUI/Map/Coventry_Pickup_14	GFxUI/Map		Complete the set to decipher Extortion File 14	集齐整套，破译勒索档案 14
+GFxUI/Map/Coventry_Pickup_15	GFxUI/Map		Complete the set to decipher Extortion File 14	集齐整套，破译勒索档案 14
+GFxUI/Map/Coventry_Pickup_16	GFxUI/Map		Complete the set to decipher Extortion File 14	集齐整套，破译勒索档案 14
+GFxUI/Map/Coventry_Pickup_17	GFxUI/Map		Complete the set to decipher Extortion File 14	集齐整套，破译勒索档案 14
+GFxUI/Map/LaceyTower_Pickup_1	GFxUI/Map		Complete the set to decipher Extortion File 13	集齐整套，破译勒索档案 13
+GFxUI/Map/MyAlibi_Pickup_1	GFxUI/Map		Complete the set to decipher Extortion File 13	集齐整套，破译勒索档案 13
+GFxUI/Map/MyAlibi_Pickup_2	GFxUI/Map		Complete the set to decipher Extortion File 14	集齐整套，破译勒索档案 14
+GFxUI/Map/Diamond_Camera_1	GFxUI/Map		Destroy all Relays to access the server at Enigma's HQ	摧毁所有中继器，进入英格玛总部的服务器
+GFxUI/Map/Diamond_Camera_2	GFxUI/Map		Destroy all Relays to access the server at Enigma's HQ	摧毁所有中继器，进入英格玛总部的服务器
+GFxUI/Map/Diamond_Camera_3	GFxUI/Map		Destroy all Relays to access the server at Enigma's HQ	摧毁所有中继器，进入英格玛总部的服务器
+GFxUI/Map/Diamond_Camera_4	GFxUI/Map		Destroy all Relays to access the server at Enigma's HQ	摧毁所有中继器，进入英格玛总部的服务器
+GFxUI/Map/Diamond_Camera_5	GFxUI/Map		Destroy all Relays to access the server at Enigma's HQ	摧毁所有中继器，进入英格玛总部的服务器
+GFxUI/Map/Diamond_Camera_6	GFxUI/Map		Destroy all Relays to access the server at Enigma's HQ	摧毁所有中继器，进入英格玛总部的服务器
+GFxUI/Map/Diamond_Camera_7	GFxUI/Map		Destroy all Relays to access the server at Enigma's HQ	摧毁所有中继器，进入英格玛总部的服务器
+GFxUI/Map/Diamond_Camera_8	GFxUI/Map		Destroy all Relays to access the server at Enigma's HQ	摧毁所有中继器，进入英格玛总部的服务器
+GFxUI/Map/Diamond_Camera_9	GFxUI/Map		Destroy all Relays to access the server at Enigma's HQ	摧毁所有中继器，进入英格玛总部的服务器
+GFxUI/Map/Diamond_Camera_10	GFxUI/Map		Destroy all Relays to access the server at Enigma's HQ	摧毁所有中继器，进入英格玛总部的服务器
+GFxUI/Map/Diamond_Pickup_1	GFxUI/Map		Complete the set to decipher Extortion File 15	集齐整套，破译勒索档案 15
+GFxUI/Map/Diamond_Pickup_2	GFxUI/Map		Complete the set to decipher Extortion File 15	集齐整套，破译勒索档案 15
+GFxUI/Map/Diamond_Pickup_3	GFxUI/Map		Complete the set to decipher Extortion File 15	集齐整套，破译勒索档案 15
+GFxUI/Map/Diamond_Pickup_4	GFxUI/Map		Complete the set to decipher Extortion File 15	集齐整套，破译勒索档案 15
+GFxUI/Map/Diamond_Pickup_5	GFxUI/Map		Complete the set to decipher Extortion File 15	集齐整套，破译勒索档案 15
+GFxUI/Map/Diamond_Pickup_6	GFxUI/Map		Complete the set to decipher Extortion File 15	集齐整套，破译勒索档案 15
+GFxUI/Map/Diamond_Pickup_7	GFxUI/Map		Complete the set to decipher Extortion File 16	集齐整套，破译勒索档案 16
+GFxUI/Map/Diamond_Pickup_8	GFxUI/Map		Complete the set to decipher Extortion File 16	集齐整套，破译勒索档案 16
+GFxUI/Map/Diamond_Pickup_9	GFxUI/Map		Complete the set to decipher Extortion File 16	集齐整套，破译勒索档案 16
+GFxUI/Map/Diamond_Pickup_10	GFxUI/Map		Complete the set to decipher Extortion File 16	集齐整套，破译勒索档案 16
+GFxUI/Map/Diamond_Pickup_11	GFxUI/Map		Complete the set to decipher Extortion File 16	集齐整套，破译勒索档案 16
+GFxUI/Map/Diamond_Pickup_12	GFxUI/Map		Complete the set to decipher Extortion File 16	集齐整套，破译勒索档案 16
+GFxUI/Map/Diamond_Pickup_13	GFxUI/Map		Complete the set to decipher Extortion File 17	集齐整套，破译勒索档案 17
+GFxUI/Map/Diamond_Pickup_14	GFxUI/Map		Complete the set to decipher Extortion File 17	集齐整套，破译勒索档案 17
+GFxUI/Map/Diamond_Pickup_15	GFxUI/Map		Complete the set to decipher Extortion File 17	集齐整套，破译勒索档案 17
+GFxUI/Map/Diamond_Pickup_16	GFxUI/Map		Complete the set to decipher Extortion File 17	集齐整套，破译勒索档案 17
+GFxUI/Map/Diamond_Pickup_17	GFxUI/Map		Complete the set to decipher Extortion File 17	集齐整套，破译勒索档案 17
+GFxUI/Map/Diamond_Pickup_18	GFxUI/Map		Complete the set to decipher Extortion File 17	集齐整套，破译勒索档案 17
+GFxUI/Map/Hotel_Pickup_1	GFxUI/Map		Complete the set to decipher Extortion File 15	集齐整套，破译勒索档案 15
+GFxUI/Map/Hotel_Pickup_2	GFxUI/Map		Complete the set to decipher Extortion File 15	集齐整套，破译勒索档案 15
+GFxUI/Map/Hotel_Pickup_3	GFxUI/Map		Complete the set to decipher Extortion File 15	集齐整套，破译勒索档案 15
+GFxUI/Map/Hotel_Pickup_4	GFxUI/Map		Complete the set to decipher Extortion File 15	集齐整套，破译勒索档案 15
+GFxUI/Map/Hotel_Pickup_5	GFxUI/Map		Complete the set to decipher Extortion File 16	集齐整套，破译勒索档案 16
+GFxUI/Map/Hotel_Pickup_6	GFxUI/Map		Complete the set to decipher Extortion File 16	集齐整套，破译勒索档案 16
+GFxUI/Map/Hotel_Pickup_7	GFxUI/Map		Complete the set to decipher Extortion File 16	集齐整套，破译勒索档案 16
+GFxUI/Map/Hotel_Pickup_8	GFxUI/Map		Complete the set to decipher Extortion File 16	集齐整套，破译勒索档案 16
+GFxUI/Map/Hotel_Pickup_9	GFxUI/Map		Complete the set to decipher Extortion File 17	集齐整套，破译勒索档案 17
+GFxUI/Map/Hotel_Pickup_10	GFxUI/Map		Complete the set to decipher Extortion File 17	集齐整套，破译勒索档案 17
+GFxUI/Map/Hotel_Pickup_11	GFxUI/Map		Complete the set to decipher Extortion File 17	集齐整套，破译勒索档案 17
+GFxUI/Map/Hotel_Pickup_12	GFxUI/Map		Complete the set to decipher Extortion File 17	集齐整套，破译勒索档案 17
+GFxUI/Map/Industrial_Camera_1	GFxUI/Map		Destroy all Relays to access the server at Enigma's HQ	摧毁所有中继器，进入英格玛总部的服务器
+GFxUI/Map/Industrial_Camera_2	GFxUI/Map		Destroy all Relays to access the server at Enigma's HQ	摧毁所有中继器，进入英格玛总部的服务器
+GFxUI/Map/Industrial_Camera_3	GFxUI/Map		Destroy all Relays to access the server at Enigma's HQ	摧毁所有中继器，进入英格玛总部的服务器
+GFxUI/Map/Industrial_Camera_4	GFxUI/Map		Destroy all Relays to access the server at Enigma's HQ	摧毁所有中继器，进入英格玛总部的服务器
+GFxUI/Map/Industrial_Camera_5	GFxUI/Map		Destroy all Relays to access the server at Enigma's HQ	摧毁所有中继器，进入英格玛总部的服务器
+GFxUI/Map/Industrial_Camera_6	GFxUI/Map		Destroy all Relays to access the server at Enigma's HQ	摧毁所有中继器，进入英格玛总部的服务器
+GFxUI/Map/Industrial_Camera_7	GFxUI/Map		Destroy all Relays to access the server at Enigma's HQ	摧毁所有中继器，进入英格玛总部的服务器
+GFxUI/Map/Industrial_Camera_8	GFxUI/Map		Destroy all Relays to access the server at Enigma's HQ	摧毁所有中继器，进入英格玛总部的服务器
+GFxUI/Map/Industrial_Camera_9	GFxUI/Map		Destroy all Relays to access the server at Enigma's HQ	摧毁所有中继器，进入英格玛总部的服务器
+GFxUI/Map/Industrial_Camera_10	GFxUI/Map		Destroy all Relays to access the server at Enigma's HQ	摧毁所有中继器，进入英格玛总部的服务器
+GFxUI/Map/Industrial_Pickup_1	GFxUI/Map		Complete the set to decipher Extortion File 08	集齐整套，破译勒索档案 08
+GFxUI/Map/Industrial_Pickup_2	GFxUI/Map		Complete the set to decipher Extortion File 08	集齐整套，破译勒索档案 08
+GFxUI/Map/Industrial_Pickup_3	GFxUI/Map		Complete the set to decipher Extortion File 08	集齐整套，破译勒索档案 08
+GFxUI/Map/Industrial_Pickup_4	GFxUI/Map		Complete the set to decipher Extortion File 08	集齐整套，破译勒索档案 08
+GFxUI/Map/Industrial_Pickup_5	GFxUI/Map		Complete the set to decipher Extortion File 08	集齐整套，破译勒索档案 08
+GFxUI/Map/Industrial_Pickup_6	GFxUI/Map		Complete the set to decipher Extortion File 08	集齐整套，破译勒索档案 08
+GFxUI/Map/Industrial_Pickup_7	GFxUI/Map		Complete the set to decipher Extortion File 09	集齐整套，破译勒索档案 09
+GFxUI/Map/Industrial_Pickup_8	GFxUI/Map		Complete the set to decipher Extortion File 09	集齐整套，破译勒索档案 09
+GFxUI/Map/Industrial_Pickup_9	GFxUI/Map		Complete the set to decipher Extortion File 09	集齐整套，破译勒索档案 09
+GFxUI/Map/Industrial_Pickup_10	GFxUI/Map		Complete the set to decipher Extortion File 09	集齐整套，破译勒索档案 09
+GFxUI/Map/Industrial_Pickup_11	GFxUI/Map		Complete the set to decipher Extortion File 09	集齐整套，破译勒索档案 09
+GFxUI/Map/Industrial_Pickup_12	GFxUI/Map		Complete the set to decipher Extortion File 09	集齐整套，破译勒索档案 09
+GFxUI/Map/Industrial_Pickup_13	GFxUI/Map		Complete the set to decipher Extortion File 10	集齐整套，破译勒索档案 10
+GFxUI/Map/Industrial_Pickup_14	GFxUI/Map		Complete the set to decipher Extortion File 10	集齐整套，破译勒索档案 10
+GFxUI/Map/Industrial_Pickup_15	GFxUI/Map		Complete the set to decipher Extortion File 10	集齐整套，破译勒索档案 10
+GFxUI/Map/Industrial_Pickup_16	GFxUI/Map		Complete the set to decipher Extortion File 10	集齐整套，破译勒索档案 10
+GFxUI/Map/Industrial_Pickup_17	GFxUI/Map		Complete the set to decipher Extortion File 10	集齐整套，破译勒索档案 10
+GFxUI/Map/Industrial_Pickup_18	GFxUI/Map		Complete the set to decipher Extortion File 10	集齐整套，破译勒索档案 10
+GFxUI/Map/Industrial_Pickup_19	GFxUI/Map		Complete the set to decipher Extortion File 10	集齐整套，破译勒索档案 10
+GFxUI/Map/SteelMill_Pickup_1	GFxUI/Map		Complete the set to decipher Extortion File 08	集齐整套，破译勒索档案 08
+GFxUI/Map/SteelMill_Pickup_2	GFxUI/Map		Complete the set to decipher Extortion File 08	集齐整套，破译勒索档案 08
+GFxUI/Map/SteelMill_Pickup_3	GFxUI/Map		Complete the set to decipher Extortion File 08	集齐整套，破译勒索档案 08
+GFxUI/Map/SteelMill_Pickup_4	GFxUI/Map		Complete the set to decipher Extortion File 08	集齐整套，破译勒索档案 08
+GFxUI/Map/SteelMill_Pickup_5	GFxUI/Map		Complete the set to decipher Extortion File 09	集齐整套，破译勒索档案 09
+GFxUI/Map/SteelMill_Pickup_6	GFxUI/Map		Complete the set to decipher Extortion File 09	集齐整套，破译勒索档案 09
+GFxUI/Map/SteelMill_Pickup_7	GFxUI/Map		Complete the set to decipher Extortion File 09	集齐整套，破译勒索档案 09
+GFxUI/Map/SteelMill_Pickup_8	GFxUI/Map		Complete the set to decipher Extortion File 09	集齐整套，破译勒索档案 09
+GFxUI/Map/SteelMill_Pickup_9	GFxUI/Map		Complete the set to decipher Extortion File 10	集齐整套，破译勒索档案 10
+GFxUI/Map/SteelMill_Pickup_10	GFxUI/Map		Complete the set to decipher Extortion File 10	集齐整套，破译勒索档案 10
+GFxUI/Map/SteelMill_Pickup_11	GFxUI/Map		Complete the set to decipher Extortion File 10	集齐整套，破译勒索档案 10
+GFxUI/Map/ParkRow_Camera_1	GFxUI/Map		Destroy all Relays to access the server at Enigma's HQ	摧毁所有中继器，进入英格玛总部的服务器
+GFxUI/Map/ParkRow_Camera_2	GFxUI/Map		Destroy all Relays to access the server at Enigma's HQ	摧毁所有中继器，进入英格玛总部的服务器
+GFxUI/Map/ParkRow_Camera_3	GFxUI/Map		Destroy all Relays to access the server at Enigma's HQ	摧毁所有中继器，进入英格玛总部的服务器
+GFxUI/Map/ParkRow_Camera_4	GFxUI/Map		Destroy all Relays to access the server at Enigma's HQ	摧毁所有中继器，进入英格玛总部的服务器
+GFxUI/Map/ParkRow_Camera_5	GFxUI/Map		Destroy all Relays to access the server at Enigma's HQ	摧毁所有中继器，进入英格玛总部的服务器
+GFxUI/Map/ParkRow_Camera_6	GFxUI/Map		Destroy all Relays to access the server at Enigma's HQ	摧毁所有中继器，进入英格玛总部的服务器
+GFxUI/Map/ParkRow_Camera_7	GFxUI/Map		Destroy all Relays to access the server at Enigma's HQ	摧毁所有中继器，进入英格玛总部的服务器
+GFxUI/Map/ParkRow_Camera_8	GFxUI/Map		Destroy all Relays to access the server at Enigma's HQ	摧毁所有中继器，进入英格玛总部的服务器
+GFxUI/Map/ParkRow_Camera_9	GFxUI/Map		Destroy all Relays to access the server at Enigma's HQ	摧毁所有中继器，进入英格玛总部的服务器
+GFxUI/Map/ParkRow_Camera_10	GFxUI/Map		Destroy all Relays to access the server at Enigma's HQ	摧毁所有中继器，进入英格玛总部的服务器
+GFxUI/Map/ParkRow_Pickup_1	GFxUI/Map		Complete the set to decipher Extortion File 01	集齐整套，破译勒索档案 01
+GFxUI/Map/ParkRow_Pickup_2	GFxUI/Map		Complete the set to decipher Extortion File 01	集齐整套，破译勒索档案 01
+GFxUI/Map/ParkRow_Pickup_3	GFxUI/Map		Complete the set to decipher Extortion File 01	集齐整套，破译勒索档案 01
+GFxUI/Map/ParkRow_Pickup_4	GFxUI/Map		Complete the set to decipher Extortion File 01	集齐整套，破译勒索档案 01
+GFxUI/Map/ParkRow_Pickup_5	GFxUI/Map		Complete the set to decipher Extortion File 01	集齐整套，破译勒索档案 01
+GFxUI/Map/ParkRow_Pickup_6	GFxUI/Map		Complete the set to decipher Extortion File 01	集齐整套，破译勒索档案 01
+GFxUI/Map/ParkRow_Pickup_7	GFxUI/Map		Complete the set to decipher Extortion File 01	集齐整套，破译勒索档案 01
+GFxUI/Map/ParkRow_Pickup_8	GFxUI/Map		Complete the set to decipher Extortion File 01	集齐整套，破译勒索档案 01
+GFxUI/Map/ParkRow_Pickup_9	GFxUI/Map		Complete the set to decipher Extortion File 02	集齐整套，破译勒索档案 02
+GFxUI/Map/ParkRow_Pickup_10	GFxUI/Map		Complete the set to decipher Extortion File 02	集齐整套，破译勒索档案 02
+GFxUI/Map/ParkRow_Pickup_11	GFxUI/Map		Complete the set to decipher Extortion File 02	集齐整套，破译勒索档案 02
+GFxUI/Map/ParkRow_Pickup_12	GFxUI/Map		Complete the set to decipher Extortion File 02	集齐整套，破译勒索档案 02
+GFxUI/Map/ParkRow_Pickup_13	GFxUI/Map		Complete the set to decipher Extortion File 02	集齐整套，破译勒索档案 02
+GFxUI/Map/ParkRow_Pickup_14	GFxUI/Map		Complete the set to decipher Extortion File 02	集齐整套，破译勒索档案 02
+GFxUI/Map/ParkRow_Pickup_15	GFxUI/Map		Complete the set to decipher Extortion File 02	集齐整套，破译勒索档案 02
+GFxUI/Map/ParkRow_Pickup_16	GFxUI/Map		Complete the set to decipher Extortion File 02	集齐整套，破译勒索档案 02
+GFxUI/Map/ParkRow_Pickup_17	GFxUI/Map		Complete the set to decipher Extortion File 02	集齐整套，破译勒索档案 02
+GFxUI/Map/Courthouse_Pickup_1	GFxUI/Map		Complete the set to decipher Extortion File 01	集齐整套，破译勒索档案 01
+GFxUI/Map/Church_Pickup_1	GFxUI/Map		Complete the set to decipher Extortion File 01	集齐整套，破译勒索档案 01
+GFxUI/Map/BaneHQ_Pickup_1	GFxUI/Map		Complete the set to decipher Extortion File 02	集齐整套，破译勒索档案 02
+GFxUI/Map/Tower0	GFxUI/Map		Comms Tower - Coventry	通讯塔 - 考文垂
+GFxUI/Map/Tower1	GFxUI/Map		Comms Tower - The Bowery	通讯塔 - 包厘街
+GFxUI/Map/Tower2	GFxUI/Map		Comms Tower - Park Row	通讯塔 - 公园街
+GFxUI/Map/Tower3	GFxUI/Map		Comms Tower - Industrial District	通讯塔 - 工业区
+GFxUI/Map/Tower4	GFxUI/Map		Comms Tower - Burnley	通讯塔 - 伯恩利
+GFxUI/Map/Tower5	GFxUI/Map		Comms Tower - Diamond District	通讯塔 - 钻石区
+GFxUI/Map/Tower6	GFxUI/Map		Comms Tower - Amusement Mile	通讯塔 - 游乐区
+GFxUI/Map/Tower0Desc	GFxUI/Map		Restore towers to unlock Batwing Drop Points and reveal Enigma's Network Relays.	恢复通讯塔，解锁蝙蝠战机空降点，并显示英格玛的网络中继器。
+GFxUI/Map/Tower1Desc	GFxUI/Map		Restore towers to unlock Batwing Drop Points and reveal Enigma's Network Relays.	恢复通讯塔，解锁蝙蝠战机空降点，并显示英格玛的网络中继器。
+GFxUI/Map/Tower2Desc	GFxUI/Map		Restore towers to unlock Batwing Drop Points and reveal Enigma's Network Relays.	恢复通讯塔，解锁蝙蝠战机空降点，并显示英格玛的网络中继器。
+GFxUI/Map/Tower3Desc	GFxUI/Map		Restore towers to unlock Batwing Drop Points and reveal Enigma's Network Relays.	恢复通讯塔，解锁蝙蝠战机空降点，并显示英格玛的网络中继器。
+GFxUI/Map/Tower4Desc	GFxUI/Map		Restore towers to unlock Batwing Drop Points and reveal Enigma's Network Relays.	恢复通讯塔，解锁蝙蝠战机空降点，并显示英格玛的网络中继器。
+GFxUI/Map/Tower5Desc	GFxUI/Map		Restore towers to unlock Batwing Drop Points and reveal Enigma's Network Relays.	恢复通讯塔，解锁蝙蝠战机空降点，并显示英格玛的网络中继器。
+GFxUI/Map/Tower6Desc	GFxUI/Map		Restore towers to unlock Batwing Drop Points and reveal Enigma's Network Relays.	恢复通讯塔，解锁蝙蝠战机空降点，并显示英格玛的网络中继器。
+GFxUI/Map/Destination0	GFxUI/Map		Batwing Drop Point	蝙蝠战机空降点
+GFxUI/Map/Destination1	GFxUI/Map		Batwing Drop Point	蝙蝠战机空降点
+GFxUI/Map/Destination2	GFxUI/Map		Batwing Drop Point	蝙蝠战机空降点
+GFxUI/Map/Destination3	GFxUI/Map		Batwing Drop Point	蝙蝠战机空降点
+GFxUI/Map/Destination4	GFxUI/Map		Batwing Drop Point	蝙蝠战机空降点
+GFxUI/Map/Destination5	GFxUI/Map		Batwing Drop Point	蝙蝠战机空降点
+GFxUI/Map/Destination6	GFxUI/Map		Batwing Drop Point	蝙蝠战机空降点
+GFxUI/Map/Destination7	GFxUI/Map		Batwing Drop Point	蝙蝠战机空降点
+GFxUI/Map/FT_NewGothamA2	GFxUI/Map		Fast travel to Coventry District	快速移动到考文垂区
+GFxUI/Map/FT_NewGothamT0	GFxUI/Map		Fast travel to Coventry District	快速移动到考文垂区
+GFxUI/Map/FT_NewGothamB0	GFxUI/Map		Fast travel to Diamond District	快速移动到钻石区
+GFxUI/Map/FT_NewGothamD0	GFxUI/Map		Fast travel to Burnley District	快速移动到伯恩利区
+GFxUI/Map/FT_NewGothamC6	GFxUI/Map		Fast travel to Burnley District	快速移动到伯恩利区
+GFxUI/Map/FT_OldGothamC1	GFxUI/Map		Fast travel to Industrial District	快速移动到工业区
+GFxUI/Map/FT_OldGothamB0	GFxUI/Map		Fast travel to Amusement Mile District	快速移动到游乐区
+GFxUI/Map/FT_OldGothamA2	GFxUI/Map		Fast travel to Park Row District	快速移动到公园街区
+GFxUI/Map/FT_OldGothamE4	GFxUI/Map		Fast travel to Bowery District	快速移动到包厘街区
+GFxUI/Map/FT_Prison	GFxUI/Map		Blackgate Prison	黑门监狱
+GFxUI/Map/FT_Batcave	GFxUI/Map		Return to Batcave	返回蝙蝠洞
+GFxUI/Map/SidemissionPenguin	GFxUI/Map		Penguin's Arms Caches	企鹅人的军火箱
+GFxUI/Map/PenguinTitle	GFxUI/Map		Penguin's Arms Caches	企鹅人的军火箱
+GFxUI/Map/PenguinDescription01	GFxUI/Map		Use the Disruptor to destroy Penguin's 6 arms caches	用干扰器摧毁企鹅人的6个军火箱
+GFxUI/Map/PenguinDescription02	GFxUI/Map		5 arms caches remaining	剩余5个军火箱
+GFxUI/Map/PenguinDescription03	GFxUI/Map		4 arms caches remaining	剩余4个军火箱
+GFxUI/Map/PenguinDescription04	GFxUI/Map		3 arms caches remaining	剩余3个军火箱
+GFxUI/Map/PenguinDescription05	GFxUI/Map		2 arms caches remaining	剩余2个军火箱
+GFxUI/Map/PenguinDescription06	GFxUI/Map		1 arms cache remaining	剩余1个军火箱
+GFxUI/Map/PenguinDescription07	GFxUI/Map		Penguin Most Wanted Complete	企鹅人最高通缉已完成
+GFxUI/Map/ChP1_Cache1	GFxUI/Map		Use the Disruptor to destroy Penguin's Arms Cache	用干扰器摧毁企鹅人的军火箱
+GFxUI/Map/ChP1_Cache2	GFxUI/Map		Use the Disruptor to destroy Penguin's Arms Cache	用干扰器摧毁企鹅人的军火箱
+GFxUI/Map/ChP1_Cache3	GFxUI/Map		Use the Disruptor to destroy Penguin's Arms Cache	用干扰器摧毁企鹅人的军火箱
+GFxUI/Map/ChP1_Cache4	GFxUI/Map		Use the Disruptor to destroy Penguin's Arms Cache	用干扰器摧毁企鹅人的军火箱
+GFxUI/Map/ChP1_Cache5	GFxUI/Map		Use the Disruptor to destroy Penguin's Arms Cache	用干扰器摧毁企鹅人的军火箱
+GFxUI/Map/ChP1_Cache6	GFxUI/Map		Use the Disruptor to destroy Penguin's Arms Cache	用干扰器摧毁企鹅人的军火箱
+GFxUI/Map/MapObj_ChP1_Cache1_desc	GFxUI/Map		Destroy Penguin's Arms Cache	摧毁企鹅人的军火箱
+GFxUI/Map/MapObj_ChP1_Cache2_desc	GFxUI/Map		Destroy Penguin's Arms Cache	摧毁企鹅人的军火箱
+GFxUI/Map/MapObj_ChP1_Cache3_desc	GFxUI/Map		Destroy Penguin's Arms Cache	摧毁企鹅人的军火箱
+GFxUI/Map/MapObj_ChP1_Cache4_desc	GFxUI/Map		Destroy Penguin's Arms Cache	摧毁企鹅人的军火箱
+GFxUI/Map/MapObj_ChP1_Cache5_desc	GFxUI/Map		Destroy Penguin's Arms Cache	摧毁企鹅人的军火箱
+GFxUI/Map/MapObj_ChP1_Cache6_desc	GFxUI/Map		Destroy Penguin's Arms Cache	摧毁企鹅人的军火箱
+GFxUI/Map/BlackMaskTitle	GFxUI/Map		Black Mask's Drug Stashes	黑面具的藏毒点
+GFxUI/Map/SidemissionBlackMask	GFxUI/Map		Black Mask's Drug Stashes	黑面具的藏毒点
+GFxUI/Map/BlackMaskDescription01	GFxUI/Map		Destroy Black Mask's 6 drug stashes	摧毁黑面具的6个藏毒点
+GFxUI/Map/BlackMaskDescription02	GFxUI/Map		5 drug stashes remaining	剩余5个藏毒点
+GFxUI/Map/BlackMaskDescription03	GFxUI/Map		4 drug stashes remaining	剩余4个藏毒点
+GFxUI/Map/BlackMaskDescription04	GFxUI/Map		3 drug stashes remaining	剩余3个藏毒点
+GFxUI/Map/BlackMaskDescription05	GFxUI/Map		2 drug stashes remaining	剩余2个藏毒点
+GFxUI/Map/BlackMaskDescription06	GFxUI/Map		1 drug stash remaining	剩余1个藏毒点
+GFxUI/Map/BlackMaskDescription07	GFxUI/Map		Confront Black Mask at the Church	在教堂与黑面具对决
+GFxUI/Map/BlackMaskDescription08	GFxUI/Map		Destroy the last drug stash	摧毁最后一个藏毒点
+GFxUI/Map/BlackMaskDescription09	GFxUI/Map		Interrogate Black Mask	审问黑面具
+GFxUI/Map/BlackMaskDescription10	GFxUI/Map		Black Mask Most Wanted Complete	黑面具最高通缉已完成
+GFxUI/Map/ChJ1_Stash1	GFxUI/Map		Use Explosive Gel to destroy Black Mask's Drug Stash	用爆炸凝胶摧毁黑面具的藏毒点
+GFxUI/Map/ChJ1_Stash2	GFxUI/Map		Use Explosive Gel to destroy Black Mask's Drug Stash	用爆炸凝胶摧毁黑面具的藏毒点
+GFxUI/Map/ChJ1_Stash3	GFxUI/Map		Use Explosive Gel to destroy Black Mask's Drug Stash	用爆炸凝胶摧毁黑面具的藏毒点
+GFxUI/Map/ChJ1_Stash4	GFxUI/Map		Use Explosive Gel to destroy Black Mask's Drug Stash	用爆炸凝胶摧毁黑面具的藏毒点
+GFxUI/Map/ChJ1_Stash5	GFxUI/Map		Use Explosive Gel to destroy Black Mask's Drug Stash	用爆炸凝胶摧毁黑面具的藏毒点
+GFxUI/Map/ChJ1_Stash6	GFxUI/Map		Use Explosive Gel to destroy Black Mask's Drug Stash	用爆炸凝胶摧毁黑面具的藏毒点
+GFxUI/Map/ChJ1_Final	GFxUI/Map		Confront Black Mask at the Church	在教堂与黑面具对决
+GFxUI/Map/MapObj_CHJ1_STASH1_Desc	GFxUI/Map		Destroy Black Mask's Drug Stash	摧毁黑面具的藏毒点
+GFxUI/Map/MapObj_CHJ1_STASH2_Desc	GFxUI/Map		Destroy Black Mask's Drug Stash	摧毁黑面具的藏毒点
+GFxUI/Map/MapObj_CHJ1_STASH3_Desc	GFxUI/Map		Destroy Black Mask's Drug Stash	摧毁黑面具的藏毒点
+GFxUI/Map/MapObj_CHJ1_STASH4_Desc	GFxUI/Map		Destroy Black Mask's Drug Stash	摧毁黑面具的藏毒点
+GFxUI/Map/MapObj_CHJ1_STASH5_Desc	GFxUI/Map		Destroy Black Mask's Drug Stash	摧毁黑面具的藏毒点
+GFxUI/Map/MapObj_CHJ1_STASH6_Desc	GFxUI/Map		Destroy Black Mask's Drug Stash	摧毁黑面具的藏毒点
+GFxUI/Map/MapObj_ChJ1_Final_Desc	GFxUI/Map		Confront Black Mask at the Church	在教堂与黑面具对决
+GFxUI/Map/BirdTitle	GFxUI/Map		Bird	伯德
+GFxUI/Map/Sidemissionbird	GFxUI/Map		Bird	伯德
+GFxUI/Map/BirdDescription01	GFxUI/Map		Investigate the gang fight	调查帮派斗殴
+GFxUI/Map/BirdDescription02	GFxUI/Map		Interrogate the last enemy standing	审问最后一名站着的敌人
+GFxUI/Map/BirdDescription03	GFxUI/Map		Investigate the gang fight	调查帮派斗殴
+GFxUI/Map/BirdDescription04	GFxUI/Map		Interrogate the last enemy standing	审问最后一名站着的敌人
+GFxUI/Map/BirdDescription05	GFxUI/Map		Scan the area around the canister	扫描罐子周围的区域
+GFxUI/Map/BirdDescription06	GFxUI/Map		Confront Bird at My Alibi Nightclub	在“我的不在场证明”夜总会与伯德对决
+GFxUI/Map/BirdDescription07	GFxUI/Map		Enter My Alibi Nightclub and confront Bird	进入“我的不在场证明”夜总会，与伯德对决
+GFxUI/Map/BirdDescription08	GFxUI/Map		Bird Most Wanted Complete	伯德最高通缉已完成
+GFxUI/Map/ChB1_Brawl1	GFxUI/Map		Investigate the gang fight	调查帮派斗殴
+GFxUI/Map/ChB1_Brawl2	GFxUI/Map		Investigate the gang fight	调查帮派斗殴
+GFxUI/Map/ChB3_DrugToScan	GFxUI/Map		Scan matchbook for chemical analysis	扫描火柴盒，进行化学分析
+GFxUI/Map/ChB3_MyAlibi	GFxUI/Map		Confront Bird at My Alibi	在“我的不在场证明”与伯德对决
+GFxUI/Map/MapObj_ChB3_MyAlibi_Desc	GFxUI/Map		Confront Bird at My Alibi	在“我的不在场证明”与伯德对决
+GFxUI/Map/MapObj_ChB3_DrugToScan_Desc	GFxUI/Map		Scan the area around the canister	扫描罐子周围的区域
+GFxUI/Map/MapObj_ChB1_Brawl2_Desc	GFxUI/Map		Investigate the gang fight	调查帮派斗殴
+GFxUI/Map/MapObj_ChB1_Brawl1_Desc	GFxUI/Map		Investigate the gang fight	调查帮派斗殴
+GFxUI/Map/MadHatterTitle	GFxUI/Map		Mad Hatter	疯帽匠
+GFxUI/Map/SideMissionMadHatter	GFxUI/Map		Mad Hatter	疯帽匠
+GFxUI/Map/MW_MadHatter	GFxUI/Map		Defeat Jervis and rescue Alice	击败杰维斯，救出爱丽丝
+GFxUI/Map/MW_MadHatter_Desc	GFxUI/Map		Defeat Jervis and rescue Alice	击败杰维斯，救出爱丽丝
+GFxUI/Map/MapObj_MW_MadHatter_Desc	GFxUI/Map		Defeat Jervis and rescue Alice	击败杰维斯，救出爱丽丝
+GFxUI/Map/MW_MadHatter_Done	GFxUI/Map		Mad Hatter Defeated	已击败疯帽匠
+GFxUI/Map/MapObj_MadHatter_Marker_E6_Desc	GFxUI/Map		Defeat Jervis and rescue Alice	击败杰维斯，救出爱丽丝
+GFxUI/Map/MadHatter_Marker_E6	GFxUI/Map		Defeat Jervis and rescue Alice	击败杰维斯，救出爱丽丝
+GFxUI/Map/PinkneyTitle	GFxUI/Map		Cyrus Pinkney's secrets	赛勒斯·平克尼的秘密
+GFxUI/Map/SidemissionPinkney	GFxUI/Map		Cyrus Pinkney's secrets	赛勒斯·平克尼的秘密
+GFxUI/Map/PinkneyDescription01	GFxUI/Map		Investigate Cyrus Pinkney's Crypt	调查赛勒斯·平克尼的墓穴
+GFxUI/Map/PinkneyDescription02	GFxUI/Map		Cyrus Pinkney's Secrets Complete	赛勒斯·平克尼的秘密已完成
+GFxUI/Map/PointOfInterest9_4	GFxUI/Map		Point of Interest	值得注意的地点
+GFxUI/Map/ChY1_Scan9	GFxUI/Map		Investigate Cyrus Pinkney's Crypt	调查赛勒斯·平克尼的墓穴
+GFxUI/Map/AnarkyTitle	GFxUI/Map		Anarky	安纳奇
+GFxUI/Map/SideMissionAnarky	GFxUI/Map		Anarky	安纳奇
+GFxUI/Map/AnarkyDescription01	GFxUI/Map		Investigate Anarky's projection	调查安纳奇的投影
+GFxUI/Map/AnarkyDescription02	GFxUI/Map		Defuse Anarky's first bomb	拆除安纳奇的第一枚炸弹
+GFxUI/Map/AnarkyDescription03	GFxUI/Map		Investigate Anarky's second projection	调查安纳奇的第二个投影
+GFxUI/Map/AnarkyDescription04	GFxUI/Map		Defuse Anarky's second bomb	拆除安纳奇的第二枚炸弹
+GFxUI/Map/AnarkyDescription05	GFxUI/Map		Investigate Anarky's third projection	调查安纳奇的第三个投影
+GFxUI/Map/AnarkyDescription06	GFxUI/Map		Defuse Anarky's third bomb	拆除安纳奇的第三枚炸弹
+GFxUI/Map/AnarkyDescription07	GFxUI/Map		Confront Anarky at the courthouse	在法院与安纳奇对决
+GFxUI/Map/AnarkyDescription08	GFxUI/Map		Confront Anarky at the courthouse	在法院与安纳奇对决
+GFxUI/Map/AnarkyDescription09	GFxUI/Map		Anarky Most Wanted Complete	安纳奇最高通缉已完成
+GFxUI/Map/ChA1_AnarkyBomb01	GFxUI/Map		Locate and defuse Anarky's first bomb	找到并拆除安纳奇的第一枚炸弹
+GFxUI/Map/ChA1_AnarkyBomb02	GFxUI/Map		Locate and defuse Anarky's second bomb	找到并拆除安纳奇的第二枚炸弹
+GFxUI/Map/ChA1_AnarkyBomb03	GFxUI/Map		Locate and defuse Anarky's third bomb	找到并拆除安纳奇的第三枚炸弹
+GFxUI/Map/ChA1_AnarkyThug01	GFxUI/Map		Locate and speak with Anarky's supporter	找到安纳奇的支持者，并与其交谈
+GFxUI/Map/ChA1_AnarkyThug02	GFxUI/Map		Locate and speak with Anarky's supporter	找到安纳奇的支持者，并与其交谈
+GFxUI/Map/ChA1_AnarkyThug03	GFxUI/Map		Locate and speak with Anarky's supporter	找到安纳奇的支持者，并与其交谈
+GFxUI/Map/MapObj_ChA1_AnarkyCourthouse	GFxUI/Map		Confront Anarky at the courthouse	在法院与安纳奇对决
+GFxUI/Map/MapObj_CHA1_AnarkyThug01_Desc	GFxUI/Map		Speak with Anarky's supporter	与安纳奇的支持者交谈
+GFxUI/Map/MapObj_CHA1_AnarkyThug02_Desc	GFxUI/Map		Speak with Anarky's supporter	与安纳奇的支持者交谈
+GFxUI/Map/MapObj_CHA1_AnarkyThug03_Desc	GFxUI/Map		Speak with Anarky's supporter	与安纳奇的支持者交谈
+GFxUI/Map/ChA1_AnarkyCourthouse	GFxUI/Map		Confront Anarky at the courthouse	在法院与安纳奇对决
+GFxUI/Map/MapObj_ChA1_AnarkyCourthouse_Desc	GFxUI/Map		Confront Anarky at the courthouse	在法院与安纳奇对决
+GFxUI/Map/MapObj_CHA1_AnarkyBomb01_Desc	GFxUI/Map		Locate and defuse Anarky's first bomb	找到并拆除安纳奇的第一枚炸弹
+GFxUI/Map/MapObj_CHA1_AnarkyBomb02_Desc	GFxUI/Map		Locate and defuse Anarky's second bomb	找到并拆除安纳奇的第二枚炸弹
+GFxUI/Map/MapObj_CHA1_AnarkyBomb03_Desc	GFxUI/Map		Locate and defuse Anarky's third bomb	找到并拆除安纳奇的第三枚炸弹
+GFxUI/Map/SideMissionDeadshot	GFxUI/Map		Deadshot	死亡射手
+GFxUI/Map/DeadShotDescription01	GFxUI/Map		Find S.O.S. broadcast location	找到求救信号的广播地点
+GFxUI/Map/DeadShotDescription02	GFxUI/Map		Look for crash survivors	寻找坠机幸存者
+GFxUI/Map/DeadShotDescription03	GFxUI/Map		Replay crime scene from roof	从屋顶重播犯罪现场
+GFxUI/Map/DeadShotDescription04	GFxUI/Map		Find the helicopter's tail rotor	找到直升机的尾桨
+GFxUI/Map/DeadShotDescription05	GFxUI/Map		Find the shooter's location	找到枪手的位置
+GFxUI/Map/DeadShotDescription06	GFxUI/Map		Find Deadshot's firing position	找到死亡射手的射击位置
+GFxUI/Map/DeadShotDescription07	GFxUI/Map		Confront Deadshot at the Gotham Merchants Bank	在哥谭商业银行与死亡射手对决
+GFxUI/Map/DeadShotDescription08	GFxUI/Map		Defeat Deadshot	击败死亡射手
+GFxUI/Map/DeadShotDescription09	GFxUI/Map		Deadshot Most Wanted Complete	死亡射手最高通缉已完成
+GFxUI/Map/ChD1_SOSLoactionDeadshot_OGE1	GFxUI/Map		Find S.O.S. broadcast location	找到求救信号的广播地点
+GFxUI/Map/ChD1_CrashLocationDeadshot_OGE1	GFxUI/Map		Look for crash survivors	寻找坠机幸存者
+GFxUI/Map/ChD1_BackToRoof_OGE1	GFxUI/Map		Replay the crime scene from the roof	从屋顶重播犯罪现场
+GFxUI/Map/ChD1_BankEntranceDeadshot_OGF1	GFxUI/Map		Confront Deadshot at the Gotham Merchants Bank	在哥谭商业银行与死亡射手对决
+GFxUI/Map/DeadShotTitle01	GFxUI/Map		Cry for help	求救
+GFxUI/Map/DeadShotTitle02	GFxUI/Map		Single Bullet Theory	单颗子弹理论
+GFxUI/Map/CrimeScene2_1	GFxUI/Map		Crash Location	坠机地点
+GFxUI/Map/MapObj_CHD1_BankEntranceDeadshot_OGF1_Desc	GFxUI/Map		Confront Deadshot at the Gotham Merchants Bank	在哥谭商业银行与死亡射手对决
+GFxUI/Map/CrimeScene3_1	GFxUI/Map		Cry for help	求救
+GFxUI/Map/MapObj_CHD1_BackToRoof_OGE1	GFxUI/Map		Crash Location - Roof Top	坠机地点 - 屋顶
+GFxUI/Map/ARChallenge	GFxUI/Map		AR Challenge	AR挑战
+GFxUI/Map/ARChallenge1	GFxUI/Map		Basic Glide Drill 1	初级滑翔训练1
+GFxUI/Map/ARChallenge2	GFxUI/Map		Basic Glide Drill 2	初级滑翔训练2
+GFxUI/Map/ARChallenge3	GFxUI/Map		Basic Glide Drill 3	初级滑翔训练3
+GFxUI/Map/ARChallenge4	GFxUI/Map		Basic Glide Drill 4	初级滑翔训练4
+GFxUI/Map/ARChallenge5	GFxUI/Map		Intermediate Glide Drill 1	中级滑翔训练1
+GFxUI/Map/ARChallenge6	GFxUI/Map		Intermediate Glide Drill 2	中级滑翔训练2
+GFxUI/Map/ARChallenge7	GFxUI/Map		Advanced Glide Drill 1	高级滑翔训练1
+GFxUI/Map/ARChallenge8	GFxUI/Map		Advanced Glide Drill 2	高级滑翔训练2
+GFxUI/Map/ARChallenge1_0	GFxUI/Map		AR Glide Drill	AR滑翔训练
+GFxUI/Map/ARChallenge2_0	GFxUI/Map		AR Glide Drill	AR滑翔训练
+GFxUI/Map/ARChallenge3_0	GFxUI/Map		AR Glide Drill	AR滑翔训练
+GFxUI/Map/ARChallenge4_0	GFxUI/Map		AR Glide Drill	AR滑翔训练
+GFxUI/Map/ARChallenge5_0	GFxUI/Map		AR Glide Drill	AR滑翔训练
+GFxUI/Map/ARChallenge6_0	GFxUI/Map		AR Glide Drill	AR滑翔训练
+GFxUI/Map/ARChallenge7_0	GFxUI/Map		AR Glide Drill	AR滑翔训练
+GFxUI/Map/ARChallenge8_0	GFxUI/Map		AR Glide Drill	AR滑翔训练
+GFxUI/Map/ShivaTitle01	GFxUI/Map		Shiva's Test of Worth	西瓦的资格考验
+GFxUI/Map/Sidemissionshiva	GFxUI/Map		Shiva's Test	西瓦的考验
+GFxUI/Map/ShivaDescription01	GFxUI/Map		"Find the ""innocent man"""	找到那个“无辜的人”
+GFxUI/Map/ShivaDescription02	GFxUI/Map		Cut the power electrifying the pool	切断让水池带电的电源
+GFxUI/Map/ShivaDescription03	GFxUI/Map		Scan the area for a trail	扫描区域，寻找痕迹
+GFxUI/Map/ShivaDescription04	GFxUI/Map		Follow the trail	追踪痕迹
+GFxUI/Map/ShivaDescription05	GFxUI/Map		Confront Shiva	与西瓦对决
+GFxUI/Map/ShivaDescription06	GFxUI/Map		Defeat Shiva	击败西瓦
+GFxUI/Map/ShivaDescription07	GFxUI/Map		Shiva Still Active - Most Wanted File Pending…	西瓦仍在活动 - 最高通缉档案待结案……
+GFxUI/Map/TrailMarker#2	GFxUI/Map		Follow the blood trail	追踪血迹
+GFxUI/Map/ShivaSSBloodTrail	GFxUI/Map		Follow the blood trail to find the cop's partner	追踪血迹，找到那名警察的搭档
+GFxUI/Map/ChS1_CopPosition_NGC8	GFxUI/Map		"Locate and save the ""innocent man"""	找到并救出那个“无辜的人”
+GFxUI/Map/MapObj_Chs1_CopPosition_NGC8_Desc	GFxUI/Map		"Locate and save the ""innocent man"""	找到并救出那个“无辜的人”
+GFxUI/Map/MapObj_chs1_shivaPosition_OGH3_Desc	GFxUI/Map		Confront Shiva	与西瓦对决
+GFxUI/Map/ChS3_2ndCopPosition_NGA3	GFxUI/Map		Follow the blood trail to find the cop's partner	追踪血迹，找到那名警察的搭档
+GFxUI/Map/MapObj_ChS3_2ndCopPosition_NGA3_Desc	GFxUI/Map		Follow the blood trail to find the cop's partner	追踪血迹，找到那名警察的搭档
+GFxUI/Map/ChS1_ShivaPosition_OGH3	GFxUI/Map		Confront Shiva	与西瓦对决
+GFxUI/Map/SideMissionShivaIcon	GFxUI/Map		Shiva's Test	西瓦的考验
+GFxUI/Map/SideMissionBlackgate	GFxUI/Map		Escaped Blackgate Prisoners	越狱的黑门监狱囚犯
+GFxUI/Map/BlackGatePrisonerDescription01	GFxUI/Map		20 Blackgate prisoners remaining	剩余20名黑门监狱囚犯
+GFxUI/Map/BlackGatePrisonerDescription02	GFxUI/Map		19 Blackgate prisoners remaining	剩余19名黑门监狱囚犯
+GFxUI/Map/BlackGatePrisonerDescription03	GFxUI/Map		18 Blackgate prisoners remaining	剩余18名黑门监狱囚犯
+GFxUI/Map/BlackGatePrisonerDescription04	GFxUI/Map		17 Blackgate prisoners remaining	剩余17名黑门监狱囚犯
+GFxUI/Map/BlackGatePrisonerDescription05	GFxUI/Map		16 Blackgate prisoners remaining	剩余16名黑门监狱囚犯
+GFxUI/Map/BlackGatePrisonerDescription06	GFxUI/Map		15 Blackgate prisoners remaining	剩余15名黑门监狱囚犯
+GFxUI/Map/BlackGatePrisonerDescription07	GFxUI/Map		14 Blackgate prisoners remaining	剩余14名黑门监狱囚犯
+GFxUI/Map/BlackGatePrisonerDescription08	GFxUI/Map		13 Blackgate prisoners remaining	剩余13名黑门监狱囚犯
+GFxUI/Map/BlackGatePrisonerDescription09	GFxUI/Map		12 Blackgate prisoners remaining	剩余12名黑门监狱囚犯
+GFxUI/Map/BlackGatePrisonerDescription10	GFxUI/Map		11 Blackgate prisoners remaining	剩余11名黑门监狱囚犯
+GFxUI/Map/BlackGatePrisonerDescription11	GFxUI/Map		10 Blackgate prisoners remaining	剩余10名黑门监狱囚犯
+GFxUI/Map/BlackGatePrisonerDescription12	GFxUI/Map		09 Blackgate prisoners remaining	剩余09名黑门监狱囚犯
+GFxUI/Map/BlackGatePrisonerDescription13	GFxUI/Map		08 Blackgate prisoners remaining	剩余08名黑门监狱囚犯
+GFxUI/Map/BlackGatePrisonerDescription14	GFxUI/Map		07 Blackgate prisoners remaining	剩余07名黑门监狱囚犯
+GFxUI/Map/BlackGatePrisonerDescription15	GFxUI/Map		06 Blackgate prisoners remaining	剩余06名黑门监狱囚犯
+GFxUI/Map/BlackGatePrisonerDescription16	GFxUI/Map		05 Blackgate prisoners remaining	剩余05名黑门监狱囚犯
+GFxUI/Map/BlackGatePrisonerDescription17	GFxUI/Map		04 Blackgate prisoners remaining	剩余04名黑门监狱囚犯
+GFxUI/Map/BlackGatePrisonerDescription18	GFxUI/Map		03 Blackgate prisoners remaining	剩余03名黑门监狱囚犯
+GFxUI/Map/BlackGatePrisonerDescription19	GFxUI/Map		02 Blackgate prisoners remaining	剩余02名黑门监狱囚犯
+GFxUI/Map/BlackGatePrisonerDescription20	GFxUI/Map		01 Blackgate prisoner remaining	剩余01名黑门监狱囚犯
+GFxUI/Map/BlackgatePrisonerTitle	GFxUI/Map		Blackgate Prisoner Most Wanted	黑门监狱囚犯最高通缉
+GFxUI/Map/BlackGatePrisonerDescription21	GFxUI/Map		Escaped Blackgate prisoner Most Wanted complete	越狱的黑门监狱囚犯最高通缉已完成
+GFxUI/Map/MapOBJ_MW_BGP_Prisoner_01_Desc	GFxUI/Map		Apprehend the Blackgate prisoner	抓捕黑门监狱囚犯
+GFxUI/Map/MapOBJ_MW_BGP_Prisoner_02_Desc	GFxUI/Map		Apprehend the Blackgate prisoner	抓捕黑门监狱囚犯
+GFxUI/Map/MapOBJ_MW_BGP_Prisoner_03_Desc	GFxUI/Map		Apprehend the Blackgate prisoner	抓捕黑门监狱囚犯
+GFxUI/Map/MapOBJ_MW_BGP_Prisoner_04_Desc	GFxUI/Map		Apprehend the Blackgate prisoner	抓捕黑门监狱囚犯
+GFxUI/Map/MapOBJ_MW_BGP_Prisoner_05_Desc	GFxUI/Map		Apprehend the Blackgate prisoner	抓捕黑门监狱囚犯
+GFxUI/Map/MapOBJ_MW_BGP_Prisoner_06_Desc	GFxUI/Map		Apprehend the Blackgate prisoner	抓捕黑门监狱囚犯
+GFxUI/Map/MapOBJ_MW_BGP_Prisoner_07_Desc	GFxUI/Map		Apprehend the Blackgate prisoner	抓捕黑门监狱囚犯
+GFxUI/Map/MapOBJ_MW_BGP_Prisoner_08_Desc	GFxUI/Map		Apprehend the Blackgate prisoner	抓捕黑门监狱囚犯
+GFxUI/Map/MapOBJ_MW_BGP_Prisoner_09_Desc	GFxUI/Map		Apprehend the Blackgate prisoner	抓捕黑门监狱囚犯
+GFxUI/Map/MapOBJ_MW_BGP_Prisoner_10_Desc	GFxUI/Map		Apprehend the Blackgate prisoner	抓捕黑门监狱囚犯
+GFxUI/Map/MapOBJ_MW_BGP_Prisoner_11_Desc	GFxUI/Map		Apprehend the Blackgate prisoner	抓捕黑门监狱囚犯
+GFxUI/Map/MapOBJ_MW_BGP_Prisoner_12_Desc	GFxUI/Map		Apprehend the Blackgate prisoner	抓捕黑门监狱囚犯
+GFxUI/Map/MapOBJ_MW_BGP_Prisoner_13_Desc	GFxUI/Map		Apprehend the Blackgate prisoner	抓捕黑门监狱囚犯
+GFxUI/Map/MapOBJ_MW_BGP_Prisoner_14_Desc	GFxUI/Map		Apprehend the Blackgate prisoner	抓捕黑门监狱囚犯
+GFxUI/Map/MapOBJ_MW_BGP_Prisoner_15_Desc	GFxUI/Map		Apprehend the Blackgate prisoner	抓捕黑门监狱囚犯
+GFxUI/Map/MapOBJ_MW_BGP_Prisoner_16_Desc	GFxUI/Map		Apprehend the Blackgate prisoner	抓捕黑门监狱囚犯
+GFxUI/Map/MapOBJ_MW_BGP_Prisoner_17_Desc	GFxUI/Map		Apprehend the Blackgate prisoner	抓捕黑门监狱囚犯
+GFxUI/Map/MapOBJ_MW_BGP_Prisoner_18_Desc	GFxUI/Map		Apprehend the Blackgate prisoner	抓捕黑门监狱囚犯
+GFxUI/Map/MapOBJ_MW_BGP_Prisoner_19_Desc	GFxUI/Map		Apprehend the Blackgate prisoner	抓捕黑门监狱囚犯
+GFxUI/Map/MapOBJ_MW_BGP_Prisoner_20_Desc	GFxUI/Map		Apprehend the Blackgate prisoner	抓捕黑门监狱囚犯
+GFxUI/Map/MW_BGP_Prisoner_01	GFxUI/Map		Apprehend BlackGate prisoner 01	抓捕黑门监狱囚犯 01
+GFxUI/Map/MW_BGP_Prisoner_02	GFxUI/Map		Apprehend BlackGate prisoner 02	抓捕黑门监狱囚犯 02
+GFxUI/Map/MW_BGP_Prisoner_03	GFxUI/Map		Apprehend BlackGate prisoner 03	抓捕黑门监狱囚犯 03
+GFxUI/Map/MW_BGP_Prisoner_04	GFxUI/Map		Apprehend BlackGate prisoner 04	抓捕黑门监狱囚犯 04
+GFxUI/Map/MW_BGP_Prisoner_05	GFxUI/Map		Apprehend BlackGate prisoner 05	抓捕黑门监狱囚犯 05
+GFxUI/Map/MW_BGP_Prisoner_06	GFxUI/Map		Apprehend BlackGate prisoner 06	抓捕黑门监狱囚犯 06
+GFxUI/Map/MW_BGP_Prisoner_07	GFxUI/Map		Apprehend BlackGate prisoner 07	抓捕黑门监狱囚犯 07
+GFxUI/Map/MW_BGP_Prisoner_08	GFxUI/Map		Apprehend BlackGate prisoner 08	抓捕黑门监狱囚犯 08
+GFxUI/Map/MW_BGP_Prisoner_09	GFxUI/Map		Apprehend BlackGate prisoner 09	抓捕黑门监狱囚犯 09
+GFxUI/Map/MW_BGP_Prisoner_10	GFxUI/Map		Apprehend BlackGate prisoner 10	抓捕黑门监狱囚犯 10
+GFxUI/Map/MW_BGP_Prisoner_11	GFxUI/Map		Apprehend BlackGate prisoner 11	抓捕黑门监狱囚犯 11
+GFxUI/Map/MW_BGP_Prisoner_12	GFxUI/Map		Apprehend BlackGate prisoner 12	抓捕黑门监狱囚犯 12
+GFxUI/Map/MW_BGP_Prisoner_13	GFxUI/Map		Apprehend BlackGate prisoner 13	抓捕黑门监狱囚犯 13
+GFxUI/Map/MW_BGP_Prisoner_14	GFxUI/Map		Apprehend BlackGate prisoner 14	抓捕黑门监狱囚犯 14
+GFxUI/Map/MW_BGP_Prisoner_15	GFxUI/Map		Apprehend BlackGate prisoner 15	抓捕黑门监狱囚犯 15
+GFxUI/Map/MW_BGP_Prisoner_16	GFxUI/Map		Apprehend BlackGate prisoner 16	抓捕黑门监狱囚犯 16
+GFxUI/Map/MW_BGP_Prisoner_17	GFxUI/Map		Apprehend BlackGate prisoner 17	抓捕黑门监狱囚犯 17
+GFxUI/Map/MW_BGP_Prisoner_18	GFxUI/Map		Apprehend BlackGate prisoner 18	抓捕黑门监狱囚犯 18
+GFxUI/Map/MW_BGP_Prisoner_19	GFxUI/Map		Apprehend BlackGate prisoner 19	抓捕黑门监狱囚犯 19
+GFxUI/Map/MW_BGP_Prisoner_20	GFxUI/Map		Apprehend BlackGate prisoner 20	抓捕黑门监狱囚犯 20
+GFxUI/Map/MainObj	GFxUI/Map		Main Objectives:	主要目标：
+GFxUI/Map/SideObj	GFxUI/Map		Side Mission:	支线任务：
+GFxUI/MapIcon/AssassinBandages	GFxUI/MapIcon		Scan Assassin's Bandages	扫描刺客的绷带
+GFxUI/MapIcon/Breakable	GFxUI/MapIcon		Breakable Object	可破坏物
+GFxUI/MapIcon/Pickup	GFxUI/MapIcon		Enigma Datapack	英格玛数据包
+GFxUI/MapIcon/Player	GFxUI/MapIcon		Current Location	当前位置
+GFxUI/MapIcon/CCTV	GFxUI/MapIcon		Network Relay	网络中继器
+GFxUI/MapIcon/Riddle	GFxUI/MapIcon		Puzzle	谜题
+GFxUI/MapIcon/OW_SimCards	GFxUI/MapIcon		Collect first SIM card to triangulate Penguin's position	取得第一张SIM卡，三角定位企鹅人的位置
+GFxUI/MapIcon/OW_SimCards2	GFxUI/MapIcon		Collect second SIM card to triangulate Penguin's position	取得第二张SIM卡，三角定位企鹅人的位置
+GFxUI/MapIcon/Bridge	GFxUI/MapIcon		Pioneers Bridge	先锋桥
+GFxUI/MapIcon/MapObj_ChY1_Scan9	GFxUI/MapIcon		Cyrus Pinkney's Crypt	赛勒斯·平克尼的墓穴
+GFxUI/MapIcon/Shivassbloodtrail	GFxUI/MapIcon		Blood Trail	血迹
+GFxUI/MapIcon/Mapobj_informant_01	GFxUI/MapIcon		Enigma Data Handler	英格玛的数据保管人
+GFxUI/MapIcon/Mapobj_informant_02	GFxUI/MapIcon		Enigma Data Handler	英格玛的数据保管人
+GFxUI/MapIcon/Mapobj_informant_03	GFxUI/MapIcon		Enigma Data Handler	英格玛的数据保管人
+GFxUI/MapIcon/Mapobj_informant_04	GFxUI/MapIcon		Enigma Data Handler	英格玛的数据保管人
+GFxUI/MapIcon/Mapobj_informant_05	GFxUI/MapIcon		Enigma Data Handler	英格玛的数据保管人
+GFxUI/MapIcon/Mapobj_informant_06	GFxUI/MapIcon		Enigma Data Handler	英格玛的数据保管人
+GFxUI/MapIcon/Mapobj_informant_07	GFxUI/MapIcon		Enigma Data Handler	英格玛的数据保管人
+GFxUI/MapIcon/Mapobj_informant_08	GFxUI/MapIcon		Enigma Data Handler	英格玛的数据保管人
+GFxUI/MapIcon/Mapobj_informant_09	GFxUI/MapIcon		Enigma Data Handler	英格玛的数据保管人
+GFxUI/MapIcon/Mapobj_informant_10	GFxUI/MapIcon		Enigma Data Handler	英格玛的数据保管人
+GFxUI/MapIcon/Mapobj_informant_11	GFxUI/MapIcon		Enigma Data Handler	英格玛的数据保管人
+GFxUI/MapIcon/Mapobj_informant_12	GFxUI/MapIcon		Enigma Data Handler	英格玛的数据保管人
+GFxUI/MapIcon/Mapobj_informant_13	GFxUI/MapIcon		Enigma Data Handler	英格玛的数据保管人
+GFxUI/MapIcon/Mapobj_informant_14	GFxUI/MapIcon		Enigma Data Handler	英格玛的数据保管人
+GFxUI/MapIcon/Mapobj_informant_15	GFxUI/MapIcon		Enigma Data Handler	英格玛的数据保管人
+GFxUI/MapIcon/Mapobj_informant_16	GFxUI/MapIcon		Enigma Data Handler	英格玛的数据保管人
+GFxUI/MapIcon/Mapobj_informant_17	GFxUI/MapIcon		Enigma Data Handler	英格玛的数据保管人
+GFxUI/MapIcon/Mapobj_informant_18	GFxUI/MapIcon		Enigma Data Handler	英格玛的数据保管人
+GFxUI/MapIcon/Mapobj_informant_19	GFxUI/MapIcon		Enigma Data Handler	英格玛的数据保管人
+GFxUI/MapIcon/Mapobj_informant_20	GFxUI/MapIcon		Enigma Data Handler	英格玛的数据保管人
+GFxUI/MapIcon/Mapobj_CHE1_EnigmaHQ_NGC3	GFxUI/MapIcon		Enigma's HQ	英格玛的总部
+GFxUI/MapIcon/Mapobj_CHE1_EnigmaHQ_NGC3_02	GFxUI/MapIcon		Enigma's HQ	英格玛的总部
+GFxUI/MapIcon/2_4	GFxUI/MapIcon		Enigma's HQ	英格玛的总部
+GFxUI/MapIcon/Mapobj_ChA1_AnarkyThug01	GFxUI/MapIcon		Anarky Supporter 1	安纳奇的支持者1
+GFxUI/MapIcon/Mapobj_ChA1_AnarkyThug02	GFxUI/MapIcon		Anarky Supporter 2	安纳奇的支持者2
+GFxUI/MapIcon/Mapobj_ChA1_AnarkyThug03	GFxUI/MapIcon		Anarky Supporter 3	安纳奇的支持者3
+GFxUI/MapIcon/Mapobj_ChA1_AnarkyBomb01	GFxUI/MapIcon		First Anarky Bomb	安纳奇的第一枚炸弹
+GFxUI/MapIcon/Mapobj_ChA1_AnarkyBomb02	GFxUI/MapIcon		Second Anarky Bomb	安纳奇的第二枚炸弹
+GFxUI/MapIcon/Mapobj_ChA1_AnarkyBomb03	GFxUI/MapIcon		Third Anarky Bomb	安纳奇的第三枚炸弹
+GFxUI/MapIcon/Mapobj_ChA1_AnarkyCourthouse	GFxUI/MapIcon		Courthouse	法院
+GFxUI/MapIcon/ChA1_AnarkyThug01	GFxUI/MapIcon		Anarky Supporter 1	安纳奇的支持者1
+GFxUI/MapIcon/ChA1_AnarkyThug02	GFxUI/MapIcon		Anarky Supporter 2	安纳奇的支持者2
+GFxUI/MapIcon/ChA1_AnarkyThug03	GFxUI/MapIcon		Anarky Supporter 3	安纳奇的支持者3
+GFxUI/MapIcon/ChA1_AnarkyBomb01	GFxUI/MapIcon		First Anarky Bomb	安纳奇的第一枚炸弹
+GFxUI/MapIcon/ChA1_AnarkyBomb02	GFxUI/MapIcon		Second Anarky Bomb	安纳奇的第二枚炸弹
+GFxUI/MapIcon/ChA1_AnarkyBomb03	GFxUI/MapIcon		Third Anarky Bomb	安纳奇的第三枚炸弹
+GFxUI/MapIcon/ChA1_AnarkyCourthouse	GFxUI/MapIcon		Courthouse	法院
+GFxUI/MapIcon/Mapobj_ARChallenge1	GFxUI/MapIcon		AR Glide Drill	AR滑翔训练
+GFxUI/MapIcon/Mapobj_ARChallenge2	GFxUI/MapIcon		AR Glide Drill	AR滑翔训练
+GFxUI/MapIcon/Mapobj_ARChallenge3	GFxUI/MapIcon		AR Glide Drill	AR滑翔训练
+GFxUI/MapIcon/Mapobj_ARChallenge4	GFxUI/MapIcon		AR Glide Drill	AR滑翔训练
+GFxUI/MapIcon/Mapobj_ARChallenge5	GFxUI/MapIcon		AR Glide Drill	AR滑翔训练
+GFxUI/MapIcon/Mapobj_ARChallenge6	GFxUI/MapIcon		AR Glide Drill	AR滑翔训练
+GFxUI/MapIcon/Mapobj_ARChallenge7	GFxUI/MapIcon		AR Glide Drill	AR滑翔训练
+GFxUI/MapIcon/Mapobj_ARChallenge8	GFxUI/MapIcon		AR Glide Drill	AR滑翔训练
+GFxUI/MapIcon/Mapobj_ChD1_CrashLocationDeadshot_OGE1	GFxUI/MapIcon		Crash Location	坠机地点
+GFxUI/MapIcon/Mapobj_ChD1_SOSLoactionDeadshot_OGE1	GFxUI/MapIcon		S.O.S. Broadcast	求救信号广播
+GFxUI/MapIcon/MapObj_CHD1_BackToRoof_OGE1	GFxUI/MapIcon		Crash Location - Roof Top	坠机地点 - 屋顶
+GFxUI/MapIcon/MapObj_CHD1_BankEntranceDeadshot_OGF1	GFxUI/MapIcon		Gotham Merchants Bank	哥谭商业银行
+GFxUI/MapIcon/Mapobj_ChS1_ShivaPosition_OGH3	GFxUI/MapIcon		Meeting with Shiva	与西瓦会面
+GFxUI/MapIcon/Mapobj_ChS1_CopPosition_NGC8	GFxUI/MapIcon		Shiva's first test	西瓦的第一个考验
+GFxUI/MapIcon/MapObj_CHS3_2ndCopPosition_NGA3	GFxUI/MapIcon		Blood Trail	血迹
+GFxUI/MapIcon/Mapobj_ChB1_Brawl1	GFxUI/MapIcon		Gang fight	帮派斗殴
+GFxUI/MapIcon/Mapobj_ChB1_Brawl1_Desc	GFxUI/MapIcon		Investigate the gang fight	调查帮派斗殴
+GFxUI/MapIcon/Mapobj_ChB1_Brawl2	GFxUI/MapIcon		Gang fight	帮派斗殴
+GFxUI/MapIcon/Mapobj_ChB1_Brawl2_Desc	GFxUI/MapIcon		Investigate the gang fight	调查帮派斗殴
+GFxUI/MapIcon/Mapobj_ChB3_MyAlibi_Desc	GFxUI/MapIcon		Confront Bird at My Alibi	在“我的不在场证明”与伯德对决
+GFxUI/MapIcon/Mapobj_ChB3_MyAlibi	GFxUI/MapIcon		My Alibi	“我的不在场证明”
+GFxUI/MapIcon/MapObj_CHB3_DrugToScan	GFxUI/MapIcon		Scan the area around the canister	扫描罐子周围的区域
+GFxUI/MapIcon/FT_NewGothamT0	GFxUI/MapIcon		Coventry Drop Point	考文垂空降点
+GFxUI/MapIcon/FT_NewGothamB0	GFxUI/MapIcon		Diamond District Drop Point	钻石区空降点
+GFxUI/MapIcon/FT_NewGothamC6	GFxUI/MapIcon		Burnley Drop Point	伯恩利空降点
+GFxUI/MapIcon/FT_OldGothamC1	GFxUI/MapIcon		Industrial District Drop Point	工业区空降点
+GFxUI/MapIcon/FT_OldGothamB0	GFxUI/MapIcon		Amusement Mile Drop Point	游乐区空降点
+GFxUI/MapIcon/FT_OldGothamA2	GFxUI/MapIcon		Park Row Drop Point	公园街空降点
+GFxUI/MapIcon/FT_OldGothamE4	GFxUI/MapIcon		Bowery Drop Point	包厘街空降点
+GFxUI/MapIcon/Tower0	GFxUI/MapIcon		Comms Tower - Coventry	通讯塔 - 考文垂
+GFxUI/MapIcon/Tower1	GFxUI/MapIcon		Comms Tower - The Bowery	通讯塔 - 包厘街
+GFxUI/MapIcon/Tower2	GFxUI/MapIcon		Comms Tower - Park Row	通讯塔 - 公园街
+GFxUI/MapIcon/Tower3	GFxUI/MapIcon		Comms Tower - Industrial District	通讯塔 - 工业区
+GFxUI/MapIcon/Tower4	GFxUI/MapIcon		Comms Tower - Burnley	通讯塔 - 伯恩利
+GFxUI/MapIcon/Tower5	GFxUI/MapIcon		Comms Tower - Diamond District	通讯塔 - 钻石区
+GFxUI/MapIcon/Tower6	GFxUI/MapIcon		Comms Tower - Amusement Mile	通讯塔 - 游乐区
+GFxUI/MapIcon/MapObj_CHJ1_STASH1	GFxUI/MapIcon		Black Mask's Drug Stash	黑面具的藏毒点
+GFxUI/MapIcon/MapObj_CHJ1_STASH2	GFxUI/MapIcon		Black Mask's Drug Stash	黑面具的藏毒点
+GFxUI/MapIcon/MapObj_CHJ1_STASH3	GFxUI/MapIcon		Black Mask's Drug Stash	黑面具的藏毒点
+GFxUI/MapIcon/MapObj_CHJ1_STASH4	GFxUI/MapIcon		Black Mask's Drug Stash	黑面具的藏毒点
+GFxUI/MapIcon/MapObj_CHJ1_STASH5	GFxUI/MapIcon		Black Mask's Drug Stash	黑面具的藏毒点
+GFxUI/MapIcon/MapObj_CHJ1_STASH6	GFxUI/MapIcon		Black Mask's Drug Stash	黑面具的藏毒点
+GFxUI/MapIcon/MapObj_ChJ1_Final	GFxUI/MapIcon		Confront Black Mask at the Church	在教堂与黑面具对决
+GFxUI/MapIcon/MapObj_ChP1_Cache1	GFxUI/MapIcon		Penguin's Arms Cache	企鹅人的军火箱
+GFxUI/MapIcon/MapObj_ChP1_Cache2	GFxUI/MapIcon		Penguin's Arms Cache	企鹅人的军火箱
+GFxUI/MapIcon/MapObj_ChP1_Cache3	GFxUI/MapIcon		Penguin's Arms Cache	企鹅人的军火箱
+GFxUI/MapIcon/MapObj_ChP1_Cache4	GFxUI/MapIcon		Penguin's Arms Cache	企鹅人的军火箱
+GFxUI/MapIcon/MapObj_ChP1_Cache5	GFxUI/MapIcon		Penguin's Arms Cache	企鹅人的军火箱
+GFxUI/MapIcon/MapObj_ChP1_Cache6	GFxUI/MapIcon		Penguin's Arms Cache	企鹅人的军火箱
+GFxUI/MapIcon/MapObj_MW_MadHatter	GFxUI/MapIcon		Mad Hatter's Hideout	疯帽匠的藏身处
+GFxUI/MapIcon/MapObj_MadHatter_Marker_E6	GFxUI/MapIcon		Mad Hatter's Hideout	疯帽匠的藏身处
+GFxUI/MapIcon/MapObj_MW_MadHatter_Desc	GFxUI/MapIcon		Defeat Jervis and rescue Alice	击败杰维斯，救出爱丽丝
+GFxUI/MapIcon/CH2_TowerLocation	GFxUI/MapIcon		Deactivate the jamming signal	停用干扰信号
+GFxUI/MapIcon/Ch2_Batcave_Main_SearchArmsDeal	GFxUI/MapIcon		Interrogate Penguin's arms dealer	审问企鹅人的军火贩子
+GFxUI/MapIcon/CH3_LaceyTowersEntrance	GFxUI/MapIcon		Lacey Towers	莱西大厦
+GFxUI/MapIcon/CH3_LaceyTowers	GFxUI/MapIcon		Lacey Towers	莱西大厦
+GFxUI/MapIcon/Ch3_GCPDEntrance	GFxUI/MapIcon		GCPD	GCPD
+GFxUI/MapIcon/Ch3_GCPDEntrance_2	GFxUI/MapIcon		GCPD	GCPD
+GFxUI/MapIcon/Ch3_GCPDEntrance_3	GFxUI/MapIcon		GCPD	GCPD
+GFxUI/MapIcon/Ch3_SewerEntrance	GFxUI/MapIcon		Sewer Entrance	下水道入口
+GFxUI/MapIcon/Ch4_GothamBank	GFxUI/MapIcon		Gotham Merchants Bank	哥谭商业银行
+GFxUI/MapIcon/CHD1_SOSLocationDeadshot_OGE1	GFxUI/MapIcon		S.O.S broadcast location	求救信号的广播地点
+GFxUI/MapIcon/CH4_SteelMill	GFxUI/MapIcon		Steel Mill	钢铁厂
+GFxUI/MapIcon/OW_CH2_FindPenguin	GFxUI/MapIcon		Final Offer	“最后出价号”
+GFxUI/MapIcon/CH6_HighestPoint	GFxUI/MapIcon		Pioneers Bridge	先锋桥
+GFxUI/MapIcon/Ch6_RegentHotel	GFxUI/MapIcon		Gotham City Royal Hotel	哥谭皇家酒店
+GFxUI/MapIcon/CH7_BATCAVE_Main_LocateBane2	GFxUI/MapIcon		Locate the tracker placed on Bane	找到放在贝恩身上的追踪器
+GFxUI/MapIcon/CH7_GCPD	GFxUI/MapIcon		Scan the corpse in the GCPD Morgue	扫描GCPD停尸房里的尸体
+GFxUI/MapIcon/MapObj_CH01_Scene	GFxUI/MapIcon		Crime Scene - Jezebel Plaza Fall	犯罪现场 - 耶洗别广场坠楼案
+GFxUI/MapIcon/MapObj_NG_CHM1_Scene	GFxUI/MapIcon		Crime Scene Location	犯罪现场位置
+GFxUI/MapIcon/MapObj_NG_CHM1_Target	GFxUI/MapIcon		Suspect Location	嫌犯位置
+GFxUI/MapIcon/MapObj_OG_CHO1_Scene	GFxUI/MapIcon		Crime Scene Location	犯罪现场位置
+GFxUI/MapIcon/MapObj_NG_CHO1_Target	GFxUI/MapIcon		Suspect Location	嫌犯位置
+GFxUI/MapIcon/MapObj_OG_CHU1_Scene	GFxUI/MapIcon		Crime Scene Location	犯罪现场位置
+GFxUI/MapIcon/MapObj_OG_CHU1_Target	GFxUI/MapIcon		Suspect Location	嫌犯位置
+GFxUI/MapIcon/MapObj_OG_CHC1_Target	GFxUI/MapIcon		Suspect Location	嫌犯位置
+GFxUI/MapIcon/MapObj_OG_CHC1_Scene	GFxUI/MapIcon		Crime Scene Location	犯罪现场位置
+GFxUI/MapIcon/MapObj_NG_CHQ1_Scene	GFxUI/MapIcon		Crime Scene Location	犯罪现场位置
+GFxUI/MapIcon/MapObj_NG_CHQ1_Target	GFxUI/MapIcon		Suspect Location	嫌犯位置
+GFxUI/MapIcon/MapObj_OG_CHN1_Scene	GFxUI/MapIcon		Crime Scene Location	犯罪现场位置
+GFxUI/MapIcon/MapObj_NG_CHN1_Target	GFxUI/MapIcon		Suspect Location	嫌犯位置
+GFxUI/MapIcon/MapObj_MW_BGP_Prisoner_01	GFxUI/MapIcon		Apprehend BlackGate prisoner 01	抓捕黑门监狱囚犯 01
+GFxUI/MapIcon/MapObj_MW_BGP_Prisoner_02	GFxUI/MapIcon		Apprehend BlackGate prisoner 02	抓捕黑门监狱囚犯 02
+GFxUI/MapIcon/MapObj_MW_BGP_Prisoner_03	GFxUI/MapIcon		Apprehend BlackGate prisoner 03	抓捕黑门监狱囚犯 03
+GFxUI/MapIcon/MapObj_MW_BGP_Prisoner_04	GFxUI/MapIcon		Apprehend BlackGate prisoner 04	抓捕黑门监狱囚犯 04
+GFxUI/MapIcon/MapObj_MW_BGP_Prisoner_05	GFxUI/MapIcon		Apprehend BlackGate prisoner 05	抓捕黑门监狱囚犯 05
+GFxUI/MapIcon/MapObj_MW_BGP_Prisoner_06	GFxUI/MapIcon		Apprehend BlackGate prisoner 06	抓捕黑门监狱囚犯 06
+GFxUI/MapIcon/MapObj_MW_BGP_Prisoner_07	GFxUI/MapIcon		Apprehend BlackGate prisoner 07	抓捕黑门监狱囚犯 07
+GFxUI/MapIcon/MapObj_MW_BGP_Prisoner_08	GFxUI/MapIcon		Apprehend BlackGate prisoner 08	抓捕黑门监狱囚犯 08
+GFxUI/MapIcon/MapObj_MW_BGP_Prisoner_09	GFxUI/MapIcon		Apprehend BlackGate prisoner 09	抓捕黑门监狱囚犯 09
+GFxUI/MapIcon/MapObj_MW_BGP_Prisoner_10	GFxUI/MapIcon		Apprehend BlackGate prisoner 10	抓捕黑门监狱囚犯 10
+GFxUI/MapIcon/MapObj_MW_BGP_Prisoner_11	GFxUI/MapIcon		Apprehend BlackGate prisoner 11	抓捕黑门监狱囚犯 11
+GFxUI/MapIcon/MapObj_MW_BGP_Prisoner_12	GFxUI/MapIcon		Apprehend BlackGate prisoner 12	抓捕黑门监狱囚犯 12
+GFxUI/MapIcon/MapObj_MW_BGP_Prisoner_13	GFxUI/MapIcon		Apprehend BlackGate prisoner 13	抓捕黑门监狱囚犯 13
+GFxUI/MapIcon/MapObj_MW_BGP_Prisoner_14	GFxUI/MapIcon		Apprehend BlackGate prisoner 14	抓捕黑门监狱囚犯 14
+GFxUI/MapIcon/MapObj_MW_BGP_Prisoner_15	GFxUI/MapIcon		Apprehend BlackGate prisoner 15	抓捕黑门监狱囚犯 15
+GFxUI/MapIcon/MapObj_MW_BGP_Prisoner_16	GFxUI/MapIcon		Apprehend BlackGate prisoner 16	抓捕黑门监狱囚犯 16
+GFxUI/MapIcon/MapObj_MW_BGP_Prisoner_17	GFxUI/MapIcon		Apprehend BlackGate prisoner 17	抓捕黑门监狱囚犯 17
+GFxUI/MapIcon/MapObj_MW_BGP_Prisoner_18	GFxUI/MapIcon		Apprehend BlackGate prisoner 18	抓捕黑门监狱囚犯 18
+GFxUI/MapIcon/MapObj_MW_BGP_Prisoner_19	GFxUI/MapIcon		Apprehend BlackGate prisoner 19	抓捕黑门监狱囚犯 19
+GFxUI/MapIcon/MapObj_MW_BGP_Prisoner_20	GFxUI/MapIcon		Apprehend BlackGate prisoner 20	抓捕黑门监狱囚犯 20

@@ -1,0 +1,150 @@
+# 蝙蝠女 DLC 喊话页的排法。写法见同目录的民兵那份。这一页没有整段对话；小丑混混有四个声音，同一场合的合在一起
+cut dlc_bg_barks_
+= 最终战：小丑与哈莉 | 每句独立，游戏在对应场合随机播放一句。
+== 小丑与哈莉
+小丑开场: bossbarks_jk_intro
+小丑向哈莉求助: bossbarks_jk_hqbackup
+哈莉赶到: bossbarks_hq_hqbackupres
+哈莉指挥手下进攻: bossbarks_hq_callbackup
+哈莉目睹小丑受击: bossbarks_hq_jokerhit
+哈莉命中: bossbarks_hq_playerhit
+哈莉施展特殊技: bossbarks_hq_supermovestart
+特殊技命中: bossbarks_hq_supermovesuccess
+特殊技落空: bossbarks_hq_supermovefail
+== 蝙蝠女、罗宾与戈登
+切换至蝙蝠女: bossbarks_bg_switched
+切换至蝙蝠女，面对小丑: bossbarks_bg_switched_joker
+切换至罗宾: bossbarks_rb_switched
+切换至罗宾，面对小丑: bossbarks_rb_switched_joker
+戈登鼓舞: bossbarks_gord_gen
+戈登提醒哈莉位于背后: bossbarks_gord_harleybehind
+= 蝙蝠女的台词 | 每句独立，游戏在对应场合随机播放一句。
+== 击倒敌人
+击倒一人: char_bg_takedown
+同时击倒两人: char_bg_doubletakedown
+呼叫罗宾协同: combat_player_dual_play_bg_initiate_td
+与罗宾协同击倒: combat_player_dual_play_bg_joins_td
+== 破解与滑翔
+开始破解: char_bg_hackbegin
+破解完成: char_bg_hackfinish
+附近不安全，无法破解: char_bg_hack_danger
+开始拆炸弹: char_bg_bombhackbegin
+哈莉旁观拆弹: char_hq_bombhackprogress
+风力过大: char_bg_windy
+= 哈莉的广播 | 哈莉通过广播喊话，每句独立。
+== 对蝙蝠女
+无法找到她: tannoy_nosighting
+空闲时: tannoy_taunt_bg
+击倒一名手下: tannoy_onedown_bg
+剩余三人: tannoy_threeleft_bg
+剩余两人: tannoy_twoleft_bg
+剩余一人: tannoy_oneleft_bg
+== 对手下
+空闲时: tannoy_taunt_thug
+听见有人受击: tannoy_takedown
+一人倒下: tannoy_onedown_thug
+三人倒下: tannoy_threedown_thug
+剩余三人: tannoy_threeleft_thug
+剩余两人: tannoy_twoleft_thug
+剩余一人: tannoy_oneleft_thug
+== 手下对首次倒下广播的反应
+手下议论: pred_jkth?_tannoy_first_mandown_response
+= 小丑混混：潜行时 | 每句独立，游戏在对应场合随机播放一句，相邻各句不构成对话。
+== 空闲时的自言自语
+蝙蝠女出现前: pred_jkth?_idle_bg_nospotted
+已经有人倒下: pred_jkth?_nerv_idle_done_mandown
+落单者: pred_jkth?_nerv_group_lone?
+仅剩一人: pred_jkth?_taunt_lastman
+== 发现蝙蝠女
+首次发现: pred_jkth?_react_play_see_bg_first
+再次发现: pred_jkth?_react_play_see_bg_2nd_loud
+位于地板格栅内: pred_jkth?_react_play_see_bg_grate pred_jkth?_react_play_seevententry
+交战开始: pred_jkth?_attack
+悄然接近背后: pred_jkth?_react_play_sneak_behind
+== 追击
+追赶: pred_jkth?_react_play_startchase pred_jkth?_react_play_startchase_lone pred_jkth?_react_play_see_bg_chase pred_jkth?_react_play_handoveratguardperim
+无人掌握其位置: pred_jkth?_react_play_startchase_nosighting
+其使用抓钩离开: pred_jkth?_react_play_seegrapple*
+追至门口停止: pred_jkth?_react_play_stopatguardperim_door
+== 失去目标
+自制高点逃离: pred_jkth?_react_play_playervantageescape
+守住该区域: pred_jkth?_react_play_finishguardperim_*
+搜索: pred_jkth?_taunt_search_batgirl
+目标已离开: pred_jkth?_nerv_litepredcalm
+== 烟雾
+发现烟雾: pred_jkth?_react_play_smoke_post pred_jkth?_react_play_smokeend_dismiss
+借烟雾逃离: pred_jkth?_react_play_smokeend_escape
+灭火器: pred_jkth?_react_play_smokeend_extinguisher_*
+== 听见异响
+被击中者: pred_jkth?_react_noise_pt1_impact_thug pred_jkth?_react_noise_pt1_impact_close
+远处同伴: pred_jkth?_react_noise_pt1_impact_far pred_jkth?_react_play_hear_unknown pred_jkth?_react_play_noisy_takedown pred_jkth?_react_play_hear_takedown_loud_conv
+旁人询问: pred_jkth?_react_noise_pt1_impact_local_see_impact
+有人回答: pred_jkth?_react_noise_pt2_b_*
+未发现目标: pred_jkth?_react_noise_pt3_a_*
+== 反复受到干扰
+有物体落在附近: pred_jkth?_react_noise_pt0_impact_initial pred_jkth?_react_noise_pt0_impact_repeat pred_jkth?_react_noise_pt0_impact_search
+不予理会: pred_jkth?_react_noise_pt0_impact_dismiss
+反复发生: pred_jkth?_react_noise_repeat_*
+== 有人倒下
+发现有人异常: pred_jkth?_mandown_see_mandown
+检查倒地者伤处: pred_jkth?_mandown_diagnose
+确认倒下: pred_jkth?_mandown_bg_local_confirm_casualty
+再有一人倒下: pred_jkth?_mandown_another_md
+放下被倒吊者: pred_jkth?_mandown_manup
+被击倒的瞬间: pred_jkth?_takedown
+== 苏醒之后
+判断为蝙蝠女所为: pred_jkth?_mandown_recover_batman pred_jkth?_mandown_recover_gen
+推测倒下原因: pred_jkth?_mandown_recover_*
+== 愈发恐惧
+仅剩一人，强作镇定: pred_jkth?_terror_laststand_loud_in pred_jkth?_terror_laststand_loud_a pred_jkth?_terror_laststand_loud_b pred_jkth?_terror_laststand_loud_c
+== 互相提醒
+提醒保持队形: pred_jkth?_nerv_remind_tactics_loud_buddy
+检查格栅、高处与脆弱墙体: pred_jkth?_nerv_remind_tactics_loud_*
+== 商讨对策
+炸毁格栅: pred_jkth?_nerv_adaptive_ai_grate
+检查平台边缘: pred_jkth?_nerv_adaptive_ai_ledge
+摧毁制高点: pred_jkth?_nerv_adaptive_ai_vantage_point
+投掷手榴弹: pred_jkth?_react_play_grenade_*
+== 扫描
+收到信号: pred_jkth?_react_play_surv_scan_signal_*
+锁定目标: pred_jkth?_react_play_surv_scan_lock_loud pred_jkth?_react_play_surv_scan_lock_returns_loud pred_jkth?_react_play_surv_scan_lock_false_*
+扫描到目标位置: pred_jkth?_react_play_surv_scan_ident_*
+信号中断: pred_jkth?_react_play_surv_scan_lost_sig_loud pred_jkth?_react_play_surv_scan_lock_return_lost
+== 装备与环境异常
+枪械卡壳: pred_jkth?_react_play_gunjam
+修理装备: pred_jkth?_react_env_fix_*
+地雷: pred_jkth?_react_env_minedisabled
+炸药: pred_jkth?_react_play_goomine_found pred_jkth?_react_play_explosivepileexplode*
+墙体与地板被破坏: pred_jkth?_react_env_missing_wall pred_jkth?_react_env_missing_floor
+格栅被移除: pred_jkth?_react_env_missing_grate*
+被困室内: pred_jkth?_lockedin_* pred_jkth?_react_env_locked_in_container_response
+警报突然响起: pred_jkth?_nerv_startle_react_obj_light_alarm_1st
+== 听见虚假命令
+答应: pred_jkth?_voicesynth_acknowledge_order
+检查后无异常: pred_jkth?_voicesynth_all_clear
+== 获胜
+蝙蝠女死亡: pred_jkth?_react_play_playerdead
+= 小丑混混：格斗时 | 每句独立，游戏在对应场合随机播放一句。蝙蝠女单独行动与和罗宾同行时，台词不同。
+== 发现他们到来
+仅蝙蝠女: combat_jkth?_its_bg
+蝙蝠女与罗宾: combat_jkth?_its_heroes
+旁人附和: combat_jkth?_its_bg_response
+== 辱骂与威胁
+多人辱骂蝙蝠女: combat_jkth?_insult_group_grp_bg
+多人辱骂二人: combat_jkth?_insult_group_grp_heroes
+单人辱骂蝙蝠女: combat_jkth?_insult_lone_gen_bg
+单人辱骂二人: combat_jkth?_insult_lone_gen_heroes
+仅剩一人，对蝙蝠女: combat_jkth?_lastman_gen_bg
+仅剩一人，对二人: combat_jkth?_lastman_gen_heroes
+== 头目指挥
+包围: combat_jkth?_leader_tactic_circle*
+正面进攻: combat_jkth?_leader_tactic_frontattack*
+从背后进攻: combat_jkth?_leader_tactic_rearattack*
+交战中喊话: combat_jkth?_leader_hit_by_bg combat_jkth?_leader_hit_bg
+== 交战时
+冲锋: combat_jkth?_charge
+抓住目标: combat_jkth?_grab
+使用棍棒: combat_jkth?_pipe_p_bg combat_jkth?_pipe_p_heroes
+电击棒: combat_jkth?_taz_bg combat_jkth?_taz_heroes
+投掷物品: combat_jkth?_throw_bg combat_jkth?_throw_heroes
+遭遇烟雾弹: combat_jkth?_gas

@@ -1,0 +1,97 @@
+id	scene	speaker	en	zh
+Bat_Symbol_01	SIDE_BANE/Bat_Symbol	蝙蝠侠	Someone's ignited a distress flare on this rooftop. Either someone inside needs my help or it's a trap.	有人在这处屋顶上点了求救信号弹。要么是里面有人需要我帮忙，要么就是陷阱。
+INTRO_PRE_MUSEUM_01	SIDE_BANE/INTRO_PRE_MUSEUM	贝恩	Surprised to see me, Batman?	见到我很惊讶吗，蝙蝠侠？
+INTRO_PRE_MUSEUM_02	SIDE_BANE/INTRO_PRE_MUSEUM	蝙蝠侠	A little. Last time I saw you, you were wrapped around the hood of my car.	有一点。上次见到你，你正糊在我的车头上。
+INTRO_PRE_MUSEUM_03	SIDE_BANE/INTRO_PRE_MUSEUM	贝恩	You knew it would not kill me.	你知道那杀不死我。
+INTRO_PRE_MUSEUM_04	SIDE_BANE/INTRO_PRE_MUSEUM	蝙蝠侠	I wasn't trying to. I'm in no mood for a fight. What are you doing here?	我也没想杀你。我没心情打架。你在这儿干什么？
+INTRO_PRE_MUSEUM_05	SIDE_BANE/INTRO_PRE_MUSEUM	贝恩	Doctor Young's TITAN formula. The payaso managed to send some off Arkham Island before you stopped him.	是杨医生的泰坦药剂。在你阻止那个小丑之前，他设法把一些泰坦运出了阿卡姆岛。
+INTRO_PRE_MUSEUM_06	SIDE_BANE/INTRO_PRE_MUSEUM	蝙蝠侠	How much more did Joker manage to get off the island?	小丑到底从岛上运出来多少？
+INTRO_PRE_MUSEUM_07	SIDE_BANE/INTRO_PRE_MUSEUM	贝恩	Too much. That is why I am here. I will not allow the basura of this city to abuse the TITAN. Dr. Young used me to create it. It is my duty to destroy what remains.	太多了。所以我才在这里。我不会允许这座城市的垃圾滥用泰坦。杨医生用我创造了它。毁掉剩余的泰坦，是我的责任。
+INTRO_PRE_MUSEUM_08	SIDE_BANE/INTRO_PRE_MUSEUM	蝙蝠侠	I'll help you, but understand this: if you try anything, I'm taking you down too. We find TITAN containers: we destroy them. Deal?	我可以帮你，但你要明白：你敢耍花样，我连你一起放倒。我们找到泰坦容器：就毁掉。成交？
+INTRO_PRE_MUSEUM_09	SIDE_BANE/INTRO_PRE_MUSEUM	贝恩	Of course. Each container has a radio beacon built in. There were twelve containers left in this city. We take six each, then we meet back here.	当然。每个容器都装有无线电信标。这座城市里还剩十二个容器。我们各找六个，然后回这里碰头。
+INTRO_PRE_MUSEUM_10	SIDE_BANE/INTRO_PRE_MUSEUM	蝙蝠侠	Six each? Fine. Today isn't a good day to lie to me, Bane. Remember that.	各六个？好。今天不是对我撒谎的好日子，贝恩。记住了。
+Crate1_thug_conv_01	SIDE_BANE/Crate1_thug_conv	囚犯1	What do you think's in it anyway?	你说这里面到底装的什么？
+Crate1_thug_conv_02	SIDE_BANE/Crate1_thug_conv	囚犯6	TITAN.	泰坦。
+Crate1_thug_conv_03	SIDE_BANE/Crate1_thug_conv	囚犯1	Seriously? You mean that stuff that the Joker was using back at the asylum?	真的？你是说小丑当初在疯人院用的那玩意儿？
+Crate1_thug_conv_04	SIDE_BANE/Crate1_thug_conv	囚犯6	Yup. That's the stuff.	没错。就是那玩意儿。
+Crate1_thug_conv_05	SIDE_BANE/Crate1_thug_conv	囚犯1	But, that crap turns people into monsters. What would happen if , you know, the other psychos got their hands on it?	可那东西会把人变成怪物啊。要是，你懂的，让别的疯子弄到手了，会怎么样？
+Crate1_thug_conv_06	SIDE_BANE/Crate1_thug_conv	囚犯6	Why do you think the boss wants us to keep this stuff safe. Stop anyone else screwin' with it.	不然你以为老大干吗要咱们看好这玩意儿。就是不让别人乱动。
+Crate2_thug_conv_01	SIDE_BANE/Crate2_thug_conv	囚犯11	Is this crate really full of TITAN?	这箱子里真的装满了泰坦？
+Crate2_thug_conv_02	SIDE_BANE/Crate2_thug_conv	囚犯8	Yeah. I heard the Joker sent a bunch of it off island before stickin' the rest of it in himself.	真的。我听说小丑先从岛上运出来一批，然后把剩下的全打进自己身体里了。
+Crate2_thug_conv_03	SIDE_BANE/Crate2_thug_conv	囚犯11	That's why he's sick, right?	所以他才病了，对吧？
+Crate2_thug_conv_04	SIDE_BANE/Crate2_thug_conv	囚犯8	I guess.	大概吧。
+Crate2_thug_conv_05	SIDE_BANE/Crate2_thug_conv	囚犯11	It's not toxic is it, or radioactive or whatever? You saw what it did to the Joker?	它没毒吧？还是有辐射什么的？你看见它把小丑弄成什么样了吧？
+Crate2_thug_conv_06	SIDE_BANE/Crate2_thug_conv	囚犯8	I don't think so... nah, it can't be. We just do what we're told and guard it for the man in charge.	我觉得没有……不会，不可能。咱们听命行事就行，替管事的那位看好它。
+Crate3_thug_conv_01	SIDE_BANE/Crate3_thug_conv	囚犯3	Why don't we just take some?	咱们干吗不拿点来用？
+Crate3_thug_conv_02	SIDE_BANE/Crate3_thug_conv	囚犯5	You stupid or what?	你是傻了还是怎么着？
+Crate3_thug_conv_03	SIDE_BANE/Crate3_thug_conv	囚犯3	Think about it. We open up this crate and take a big hit of that sweet TITAN, and then no one can tell us what to do. Not the Joker, not Two-Face. No one.	你想想。咱们打开箱子，好好来上一大口泰坦，以后就谁也别想指使咱们了。小丑不行，双面人也不行。谁都不行。
+Crate3_thug_conv_04	SIDE_BANE/Crate3_thug_conv	囚犯5	Did you see what that crap did to Joker?	你没看见那玩意儿把小丑弄成什么样了？
+Crate3_thug_conv_05	SIDE_BANE/Crate3_thug_conv	囚犯3	He took a lot though, right?	可他用得太多了，对吧？
+Crate3_thug_conv_06	SIDE_BANE/Crate3_thug_conv	囚犯5	Who knows. I'm happy just guarding it for the boss. No way do I want to be turned into some mutant freak and then die.	谁知道。我给老大看着就挺好。我才不想变成什么变异怪胎，然后死掉。
+Crate4_thug_conv_01	SIDE_BANE/Crate4_thug_conv	囚犯9	I don't like it. Guarding this thing's got to be dangerous, don't it?	我不喜欢这样。看守这东西肯定很危险，对吧？
+Crate4_thug_conv_02	SIDE_BANE/Crate4_thug_conv	囚犯2	We'll be fine. It's just a little TITAN, that's all.	咱们没事的。不就是点泰坦嘛，没别的。
+Crate4_thug_conv_03	SIDE_BANE/Crate4_thug_conv	囚犯9	That's all?	没别的？
+Crate4_thug_conv_04	SIDE_BANE/Crate4_thug_conv	囚犯2	Yeah. we'll be fine.	对啊。咱们没事的。
+Crate4_thug_conv_05	SIDE_BANE/Crate4_thug_conv	囚犯9	And what? You don't think one of the other lunatics who think they run this place won't try and steal back? Or worse.	然后呢？你就不怕那些自以为是这儿老大的疯子，有哪个想来把它抢回去？或者更糟？
+Crate4_thug_conv_06	SIDE_BANE/Crate4_thug_conv	囚犯2	Let's try. I'll guard the TITAN for the boss. If we keep it safe. He'll look after us. We'll be made, so shut up and keep look out!	让他们来试试。我替老大看着泰坦。只要看好了，他就会照应咱们。咱们就发达了，所以闭上嘴，好好放哨！
+Crate5_thug_conv_01	SIDE_BANE/Crate5_thug_conv	囚犯2	And you're sure this TITAN stuff ain't dangerous?	你确定这泰坦玩意儿不危险？
+Crate5_thug_conv_02	SIDE_BANE/Crate5_thug_conv	囚犯3	How can it be? It's in a big crate.	怎么会危险？它装在大箱子里呢。
+Crate5_thug_conv_03	SIDE_BANE/Crate5_thug_conv	囚犯2	But you saw what it did to Joker, didn't you? He puffed up like some kind of monster.	可你也看见它把小丑弄成什么样了，对吧？他胀得跟个怪物似的。
+Crate5_thug_conv_04	SIDE_BANE/Crate5_thug_conv	囚犯3	Yeah, but he had to inject it, didn't he. We're safe just guarding it.	是啊，可他是注射进去的，不是吗。咱们光看着就没事。
+Crate5_thug_conv_05	SIDE_BANE/Crate5_thug_conv	囚犯2	I don't know. No one told me anything about guarding freakin' TITAN crates when the boss sent me out here.	我说不好。老大派我过来的时候，可没人跟我说要看守他妈的泰坦箱子。
+Crate5_thug_conv_06	SIDE_BANE/Crate5_thug_conv	囚犯3	Plans change. Now shut up!.	计划变了。行了，闭嘴！
+Crate6_thug_conv_01	SIDE_BANE/Crate6_thug_conv	囚犯6	That's it! I'm sick of standing out here. I'm gonna crack open the crate and drink the TITAN myself.	够了！老站在这外面，我受够了。我要撬开箱子，自己把泰坦喝了。
+Crate6_thug_conv_02	SIDE_BANE/Crate6_thug_conv	囚犯10	Really?	真的？
+Crate6_thug_conv_03	SIDE_BANE/Crate6_thug_conv	囚犯6	Yeah, what's the worst that can happen?	真的，最坏还能怎么样？
+Crate6_thug_conv_04	SIDE_BANE/Crate6_thug_conv	囚犯10	You get all big, Batman kicks your ass and you rot to death in a prison city?	你变得又高又大，蝙蝠侠把你揍一顿，然后你在监狱城里烂到死？
+Crate6_thug_conv_05	SIDE_BANE/Crate6_thug_conv	囚犯6	You're a funny guy.	你可真幽默。
+Crate6_thug_conv_06	SIDE_BANE/Crate6_thug_conv	囚犯10	And you'll be a dead one if you drink the TITAN. We're paid to guard it, so we guard. OK?	你要是喝了泰坦，那就是个死人。咱们拿钱就是来看守的，那就好好看守。行吗？
+Pre_tyger_conv_01	SIDE_BANE/Pre_tyger_conv	蝙蝠侠	I've destroyed the containers, Bane.	我把容器都毁了，贝恩。
+Pre_tyger_conv_02	SIDE_BANE/Pre_tyger_conv	贝恩	Good, now we...	很好，现在我们……
+Pre_tyger_conv_03	SIDE_BANE/Pre_tyger_conv	TYGER守卫3	On the ground, prisoner! Now!	趴下，囚犯！快！
+Pre_tyger_conv_05	SIDE_BANE/Pre_tyger_conv	贝恩	Help me, Batman. We must not allow these puppets to take the TITAN.	帮帮我，蝙蝠侠。我们绝不能让这些傀儡把泰坦拿走。
+SIDE_BANE.End/End_01	SIDE_BANE/End	蝙蝠侠	As I was saying, I've destroyed mine. I take it you've done the same?	我刚才说了，我那份已经毁掉了。你也一样吧？
+SIDE_BANE.End/End_02	SIDE_BANE/End	贝恩	In a manner of speaking, yes.	可以这么说，是的。
+End_03	SIDE_BANE/End	贝恩	TITAN is too powerful to be used against me. I needed it all for myself. Now do me a favor, and die!	泰坦太强大了，不能让人拿来对付我。我需要把它全部据为己有。现在，帮我个忙，去死吧！
+END_05	SIDE_BANE/End	贝恩	NO!	不！
+END_06	SIDE_BANE/End	蝙蝠侠	I knew I couldn't trust you, Bane. So I used you instead.	我就知道不能信你，贝恩。所以我反过来利用了你。
+END_07	SIDE_BANE/End	贝恩	What?	什么？
+END_08	SIDE_BANE/End	蝙蝠侠	Simple. You rounded up the remaining TITAN. Now I can destroy it.	很简单。你把剩下的泰坦都集中到了一起。现在我可以一次毁掉。
+END_09	SIDE_BANE/End	贝恩	STOP!	住手！
+Jokerthug_line_Pre_tyger_conv_06	SIDE_BANE/Jokerthug_line	囚犯1	Give us the TITAN, Bane!	把泰坦交给我们，贝恩！
+CAUGHT_CONV_01	SIDE_BANE/CAUGHT_CONV	蝙蝠侠	I warned you, Bane.	我警告过你，贝恩。
+CAUGHT_CONV_02	SIDE_BANE/CAUGHT_CONV	贝恩	Free me!	放我出去！
+CAUGHT_CONV_03	SIDE_BANE/CAUGHT_CONV	蝙蝠侠	No. You'll get out, eventually. I'm too busy to keep fighting you.	不行。你早晚会出来的。我太忙，没空老跟你打。
+CAUGHT_CONV_04	SIDE_BANE/CAUGHT_CONV	贝恩	No!	不！
+INTRO_POST_MUSEUM_01	SIDE_BANE/INTRO_POST_MUSEUM	贝恩	Surprised to see me, Batman?	见到我很惊讶吗，蝙蝠侠？
+INTRO_POST_MUSEUM_02	SIDE_BANE/INTRO_POST_MUSEUM	蝙蝠侠	A little. Last time I saw you, you were wrapped around the hood of my car.	有一点。上次见到你，你正糊在我的车头上。
+INTRO_POST_MUSEUM_03	SIDE_BANE/INTRO_POST_MUSEUM	贝恩	You knew it would not kill me.	你知道那杀不死我。
+INTRO_POST_MUSEUM_04	SIDE_BANE/INTRO_POST_MUSEUM	蝙蝠侠	I wasn't trying to. I'm in no mood for a fight. What are you doing here?	我也没想杀你。我没心情打架。你在这儿干什么？
+INTRO_POST_MUSEUM_05	SIDE_BANE/INTRO_POST_MUSEUM	贝恩	Doctor Young's TITAN formula. The payaso managed to send some off Arkham Island before you stopped him.	是杨医生的泰坦药剂。在你阻止那个小丑之前，他设法把一些泰坦运出了阿卡姆岛。
+INTRO_POST_MUSEUM_06	SIDE_BANE/INTRO_POST_MUSEUM	蝙蝠侠	I know. Penguin had his own TITAN Guards. How much more did Joker send out?	我知道。企鹅人就有自己的泰坦守卫。小丑到底运出来多少？
+INTRO_POST_MUSEUM_07	SIDE_BANE/INTRO_POST_MUSEUM	贝恩	Too much. That is why I am here. I will not allow the basura of this city to abuse the TITAN. Dr. Young used me to create it. It is my duty to destroy what remains.	太多了。所以我才在这里。我不会允许这座城市的垃圾滥用泰坦。杨医生用我创造了它。毁掉剩余的泰坦，是我的责任。
+INTRO_POST_MUSEUM_08	SIDE_BANE/INTRO_POST_MUSEUM	蝙蝠侠	I'll help you, but understand this: if you try anything, I'm taking you down too. We find TITAN containers: we destroy them. Deal?	我可以帮你，但你要明白：你敢耍花样，我连你一起放倒。我们找到泰坦容器：就毁掉。成交？
+INTRO_POST_MUSEUM_09	SIDE_BANE/INTRO_POST_MUSEUM	贝恩	Of course. Each container has a radio beacon built in. There were twelve containers left in this city. We take six each, then we meet back here.	当然。每个容器都装有无线电信标。这座城市里还剩十二个容器。我们各找六个，然后回这里碰头。
+INTRO_POST_MUSEUM_10	SIDE_BANE/INTRO_POST_MUSEUM	蝙蝠侠	Six each? Fine. Today isn't a good day to lie to me, Bane. Remember that.	各六个？好。今天不是对我撒谎的好日子，贝恩。记住了。
+INTRO_ANSWERS_THREEANDLESS_01	SIDE_BANE/INTRO_ANSWERS_THREEANDLESS	蝙蝠侠	I'm ahead of you, Bane. You find your six, I'll take care of what's left. You've got some catching up to do. And remember, I'm trusting you. Don't make me regret that.	我走在你前面了，贝恩。你去找你那六个，剩下的我来处理。你得加把劲才能追上。还有记住，我是信任你的。别让我后悔。
+INTRO_ANSWERS_FOUR_01	SIDE_BANE/INTRO_ANSWERS_FOUR	蝙蝠侠	Not anymore. I found two earlier. I destroyed them. Don't do anything to make me doubt your motives here. Understand?	已经没那么多了。我之前找到两个。我已经把它们毁了。别做任何让我怀疑你动机的事。懂吗？
+INTRO_ANSWERS_FIVE_01	SIDE_BANE/INTRO_ANSWERS_FIVE	蝙蝠侠	Five. I found one earlier and destroyed it.	五个。我之前找到一个，已经毁了。
+Post_intro_idles_01	SIDE_BANE/Post_intro_idles	贝恩	TITAN must not leave Arkham City.	绝不能让泰坦离开阿卡姆之城。
+Post_intro_idles_02	SIDE_BANE/Post_intro_idles	贝恩	Shouldn't you be looking for the containers?	你不是该去找容器吗？
+Post_intro_idles_03	SIDE_BANE/Post_intro_idles	贝恩	What is it? Are you afraid you will fail?	怎么了？你怕自己会失败？
+Bane_look_at_map_01	SIDE_BANE/Bane_look_at_map	贝恩	Where next?	接下来去哪儿？
+Bane_look_at_map_02	SIDE_BANE/Bane_look_at_map	贝恩	That payaso will pay for this.	那个小丑会为此付出代价。
+Bane_look_at_map_03	SIDE_BANE/Bane_look_at_map	贝恩	I must get it all.	我必须把它们全找到。
+Bane_look_at_map_04	SIDE_BANE/Bane_look_at_map	贝恩	Where should I go next?	接下来我该去哪儿？
+STOP_01	SIDE_BANE/Stop	贝恩	Stop!	住手！
+STOP_02	SIDE_BANE/Stop	贝恩	Please!	求求你！
+STOP_03	SIDE_BANE/Stop	贝恩	No!	不！
+SIDE_BANE.IDLES/IDLES_01	SIDE_BANE/IDLES	贝恩	I will kill you for that!	我会为这个杀了你！
+SIDE_BANE.IDLES/IDLES_03	SIDE_BANE/IDLES	贝恩	Let me out of here!	放我出去！
+SIDE_BANE.IDLES/IDLES_04	SIDE_BANE/IDLES	贝恩	You can't do this to me!	你不能这样对我！
+Pre_crate_captured_idles_01	SIDE_BANE/Pre_crate_captured_idles	贝恩	Let me out of here!	放我出去！
+Pre_crate_captured_idles_02	SIDE_BANE/Pre_crate_captured_idles	贝恩	Do not do this, Batman!	不要这样，蝙蝠侠！
+BM_comments_crate_before_Bane_01	SIDE_BANE/BM_comments_crate_before_Bane	蝙蝠侠	That was one of the TITAN containers Joker had back at Arkham Asylum. What is it doing here?	那是小丑当初在阿卡姆疯人院用过的泰坦容器。怎么会在这儿？
+Crate_destroy_hint_01	SIDE_BANE/Crate_destroy_hint	蝙蝠侠	This TITAN container is well protected. The only way to destroy it is to use explosive gel.	这个泰坦容器保护得很严。要摧毁它，只能用爆炸凝胶。
+Crate_destroyed_hint_01	SIDE_BANE/Crate_destroyed_hint	蝙蝠侠	I need to find and destroy the rest of the TITAN containers.	我得找出剩下的泰坦容器，全部毁掉。
+All_Crates_01	SIDE_BANE/All_Crates	蝙蝠侠	Now that all the TITAN containers are destroyed. I should go back to Bane and see how he's doing.	泰坦容器已经全毁了。我该回去找贝恩，看看他那边怎么样。

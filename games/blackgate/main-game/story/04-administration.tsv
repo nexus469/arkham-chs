@@ -1,0 +1,149 @@
+id	scene	speaker	en	zh
+11_Run_In_With_Joker	行政楼撞见小丑/11_Run_In_With_Joker	蝙蝠侠	Joker...	小丑……
+11_Run_In_With_Joker/1	行政楼撞见小丑/11_Run_In_With_Joker	小丑	Hello, valued guest!	你好啊，尊贵的客人！
+11_Run_In_With_Joker/2	行政楼撞见小丑/11_Run_In_With_Joker	小丑	Do you like what I've done to the place? I haven't quite finished.	我把这地方布置成这样，你喜欢吗？我还没完全弄好呢。
+11_Run_In_With_Joker/3	行政楼撞见小丑/11_Run_In_With_Joker	小丑	I'm sure you'll see more of my... improvements as you go along.	我敢肯定，你一路走下去，还会看到更多我的……改良。
+11_Run_In_With_Joker/4	行政楼撞见小丑/11_Run_In_With_Joker	蝙蝠侠	I'm not going anywhere, Joker, and neither are you.	我哪儿也不去，小丑，你也一样。
+11_Run_In_With_Joker/5	行政楼撞见小丑/11_Run_In_With_Joker	蝙蝠侠	You'll give me the codes for the Crypto Sequencer, and we'll end this here.	把密码序列器的密码交给我，我们就在这里了结这事。
+11_Run_In_With_Joker/6	行政楼撞见小丑/11_Run_In_With_Joker	小丑	Mm, no. I don't think so.	嗯，不行。我可不这么想。
+11_Run_In_With_Joker/7	行政楼撞见小丑/11_Run_In_With_Joker	小丑	I'm going to the warden's office to finish my alterations, while you go find the warden.	我要去典狱长办公室，把我的改造工程做完，而你呢，去找典狱长。
+11_Run_In_With_Joker/8	行政楼撞见小丑/11_Run_In_With_Joker	小丑	I won't even make you search, that's how gracious a host I am. The warden's in the conference room.	我都不用你费劲去找，我这个主人就是这么好客。典狱长在会议室。
+11_Run_In_With_Joker/9	行政楼撞见小丑/11_Run_In_With_Joker	小丑	He's... tied up in a meeting, and tempers are running high.	他……被会议给“绑”住了，会上的火药味很浓。
+11_Run_In_With_Joker/10	行政楼撞见小丑/11_Run_In_With_Joker	小丑	Getting explosive, you might say!	可以说，一点就炸！
+Play_BM_CW_VO_HUD_006a	门上有炸弹，典狱长被困/Play_BM_CW_VO_HUD_006a	猫女	Boy, when you do things, you do 'em with a bang, don't you? I heard that all the way over in the Industrial Facility!	哎哟，你做起事来，动静可真够大的，是吧？我在工业区那头都听见了！
+Play_BM_CW_VO_HUD_006b	门上有炸弹，典狱长被困/Play_BM_CW_VO_HUD_006b	蝙蝠侠	What were you doing over there?	你在那边做什么？
+Play_BM_CW_VO_HUD_006c	门上有炸弹，典狱长被困/Play_BM_CW_VO_HUD_006c	猫女	Playing well with others. You should try it sometime.	跟别人好好玩呀。你有空也该试试。
+Play_BM_CW_VO_HUD_006d	门上有炸弹，典狱长被困/Play_BM_CW_VO_HUD_006d	蝙蝠侠	"I'm not big on ""play."""	我对“玩”没什么兴趣。
+Play_BM_CW_VO_HUD_006e	门上有炸弹，典狱长被困/Play_BM_CW_VO_HUD_006e	猫女	Yeah, I'm starting to see that. Any luck getting those codes from the Joker?	是啊，我开始看出来了。从小丑那儿弄到密码没有？
+Play_BM_CW_VO_HUD_006f	门上有炸弹，典狱长被困/Play_BM_CW_VO_HUD_006f	蝙蝠侠	Not yet. That's going to take some work.	还没有。这得花点工夫。
+Play_BM_CW_VO_HUD_006g	门上有炸弹，典狱长被困/Play_BM_CW_VO_HUD_006g	猫女	You better start working, then. Those hostages are gonna start running out of air pretty quickly.	那你最好赶紧下工夫。那些人质的空气，很快就要不够用了。
+Play_BM_CW_VO_HUD_006h	门上有炸弹，典狱长被困/Play_BM_CW_VO_HUD_006h	蝙蝠侠	Meaning?	什么意思？
+Play_BM_CW_VO_HUD_006i	门上有炸弹，典狱长被困/Play_BM_CW_VO_HUD_006i	猫女	Meaning the Joker. He shut off the ventilation down there. Can't be more than a few hours of air left.	我是说小丑。他把下面的通风关掉了。剩下的空气，顶多只够几个小时。
+Play_BM_CW_VO_HUD_006j	门上有炸弹，典狱长被困/Play_BM_CW_VO_HUD_006j	蝙蝠侠	Would have been nice to know that a little earlier.	这事你要是早点告诉我就好了。
+Play_JOKER_VO_COM_001	门上有炸弹，典狱长被困/Play_JOKER_VO_COM_001	小丑	Bad timing! You just happened to show up on the day the prison decided to spray for bats!	你来得真不巧！监狱偏偏决定今天喷药灭蝙蝠！
+Play_JOKER_VO_COM_002	门上有炸弹，典狱长被困/Play_JOKER_VO_COM_002	小丑	Librarians in danger, Batman, check it out! Get it? Librarian? Check it out?	图书管理员有危险，蝙蝠侠，快来“借”走吧！听懂了吗？图书管理员？“借”走？
+Play_JOKER_VO_COM_003	门上有炸弹，典狱长被困/Play_JOKER_VO_COM_003	小丑	Rude, Batman, very rude! Wish I could say it's been a gas, but it hasn't... THIS is a gas!	没礼貌，蝙蝠侠，太没礼貌了！我真想说跟你玩得挺带劲，可惜没有……“这个”气才叫带劲！
+Play_WARDEN_BM_VO_IG_001a	门上有炸弹，典狱长被困/Play_WARDEN_BM_VO_IG_001a	马丁·约瑟夫	Batman, stop! The door's rigged to blow if it's opened!	蝙蝠侠，别动！门上装了炸药，一开就炸！
+Play_WARDEN_BM_VO_IG_001b	门上有炸弹，典狱长被困/Play_WARDEN_BM_VO_IG_001b	蝙蝠侠	What about the other offices?	其他办公室呢？
+Play_WARDEN_BM_VO_IG_001c	门上有炸弹，典狱长被困/Play_WARDEN_BM_VO_IG_001c	马丁·约瑟夫	The Joker wired them all with explosives.	小丑给它们全都装上了炸药。
+Play_WARDEN_BM_VO_IG_001c/1	门上有炸弹，典狱长被困/Play_WARDEN_BM_VO_IG_001c	马丁·约瑟夫	You've got to find another way in. Maybe the roof, if you can get up there.	你得另找一条路进来。也许可以走屋顶，要是你上得去的话。
+Play_WARDEN_BM_VO_IG_001d	门上有炸弹，典狱长被困/Play_WARDEN_BM_VO_IG_001d	蝙蝠侠	Okay. Sit tight, warden.	好。坐着别动，典狱长。
+Play_WARDEN_BM_VO_IG_001e	门上有炸弹，典狱长被困/Play_WARDEN_BM_VO_IG_001e	马丁·约瑟夫	Good advice, masked man. Like I have a choice.	好建议，蒙面人。说得好像我有得选似的。
+Play_WARDEN_BM_VO_IG_002a	门上有炸弹，典狱长被困/Play_WARDEN_BM_VO_IG_002a	蝙蝠侠	Warden! Can you hear me?	典狱长！你听得见我说话吗？
+Play_WARDEN_BM_VO_IG_002b	门上有炸弹，典狱长被困/Play_WARDEN_BM_VO_IG_002b	马丁·约瑟夫	Took you long enough.	你可真够慢的。
+Play_WARDEN_BM_VO_IG_002c	门上有炸弹，典狱长被困/Play_WARDEN_BM_VO_IG_002c	蝙蝠侠	I was catching up with an old friend. Tell me what you know so far.	我刚才在跟一个老朋友叙旧。把你目前知道的都告诉我。
+Play_WARDEN_BM_VO_IG_002d	门上有炸弹，典狱长被困/Play_WARDEN_BM_VO_IG_002d	马丁·约瑟夫	Gotta hand it to that clown. The wiring for the explosives is pretty sophisticated.	不得不佩服那个小丑。炸药的线路接得相当复杂。
+Play_WARDEN_BM_VO_IG_002d/1	门上有炸弹，典狱长被困/Play_WARDEN_BM_VO_IG_002d	马丁·约瑟夫	Joker used some of the security junction boxes as controllers.	小丑拿几个安保接线盒当了控制器。
+Play_WARDEN_BM_VO_IG_002d/2	门上有炸弹，典狱长被困/Play_WARDEN_BM_VO_IG_002d	马丁·约瑟夫	Cut one wire, and say goodbye to the whole thing.	剪断一根线，这里就全完了。
+Play_WARDEN_BM_VO_IG_002e	门上有炸弹，典狱长被困/Play_WARDEN_BM_VO_IG_002e	蝙蝠侠	If I can't deal with the wires directly to disable the explosives, I'll have to short out the controllers.	既然不能直接动那些线来解除炸药，我就只能让控制器短路。
+Play_WARDEN_BM_VO_IG_002e/1	门上有炸弹，典狱长被困/Play_WARDEN_BM_VO_IG_002e	蝙蝠侠	I'll need something that can produce an electric pulse to do that.	要这么做，我得用上能产生电脉冲的东西。
+Play_WARDEN_BM_VO_IG_002f	门上有炸弹，典狱长被困/Play_WARDEN_BM_VO_IG_002f	马丁·约瑟夫	There's an exit to the maintenance tunnels right below these offices.	这些办公室正下方，有个通往检修通道的出口。
+Play_WARDEN_BM_VO_IG_002f/1	门上有炸弹，典狱长被困/Play_WARDEN_BM_VO_IG_002f	马丁·约瑟夫	There might be something down there you can use.	那下面也许有你能用的东西。
+Play_WARDEN_BM_VO_IG_002g	门上有炸弹，典狱长被困/Play_WARDEN_BM_VO_IG_002g	蝙蝠侠	I'll be back.	我会回来的。
+Play_JOKER_VO_COM_005a	小丑的游戏节目/Play_JOKER_VO_COM_005a	小丑	Live, from Blackgate, it's everyone's favorite new game show, Match or DIE!	黑门现场直播，人人都爱的全新游戏节目，“配对，要么死”！
+Play_JOKER_VO_COM_005a/1	小丑的游戏节目/Play_JOKER_VO_COM_005a	小丑	Brought to you by Shermie's Squirting Flowers and Larry's Poisoned Licorice, now in new trout flavor.	本节目由谢米喷水花和拉里毒甘草糖赞助播出，毒甘草糖现已推出全新鳟鱼口味。
+Play_JOKER_VO_COM_005a/2	小丑的游戏节目/Play_JOKER_VO_COM_005a	小丑	Help me welcome our first contestant, a housewife from Pasadena who loves blue underwear and blingy belts... say hello to Batman!	请和我一起欢迎第一位选手，来自帕萨迪纳的家庭主妇，她喜欢蓝色内裤和亮闪闪的腰带……跟蝙蝠侠打个招呼吧！
+Play_JOKER_VO_COM_005a/3	小丑的游戏节目/Play_JOKER_VO_COM_005a	小丑	Here's how we play our game—solve the puzzle, and I'll give you what you need to rescue the warden!	我们的游戏是这么玩的：解开谜题，我就把救典狱长要用的东西给你！
+Play_JOKER_VO_COM_005a/4	小丑的游戏节目/Play_JOKER_VO_COM_005a	小丑	If you DON'T solve it, well, you'll leave with a lovely parting gift—a lifetime supply of dead prison officials! Ready to play? Let's match...or die!	要是“没”解开，那么，你会带着一份可爱的临别礼物离场：够你用一辈子的监狱官员尸体！准备好了吗？来配对吧……要么死！
+12_Deadshot_Intro	死亡射手/12_Deadshot_Intro	死亡射手	Y'know, Bats, I've always known you use your cape to disguise exactly where your body is.	你知道吗，蝙蝠仔，我一直清楚，你用披风来掩盖身体的确切位置。
+12_Deadshot_Intro/1	死亡射手/12_Deadshot_Intro	死亡射手	But I think this is the first time I've actually seen how it works! Nice!	可这大概是我头一回亲眼见识，它是怎么管用的！漂亮！
+12_Deadshot_Intro/2	死亡射手/12_Deadshot_Intro	蝙蝠侠	What angle are you working here? Which of the three kingpins hired you?	你在打什么算盘？那三个犯罪头目，是哪一个雇了你？
+12_Deadshot_Intro/3	死亡射手/12_Deadshot_Intro	死亡射手	All of 'em. Not that they know that. Triple pay for a single job.	全都雇了。不过他们不知道。一份活，三份钱。
+12_Deadshot_Intro/4	死亡射手/12_Deadshot_Intro	死亡射手	I told each one I'd be their man, protecting them from cops or whatever else tried to storm the prison.	我跟他们每个人都说，我替他卖命，帮他挡住警察，或者别的什么想闯进监狱的东西。
+12_Deadshot_Intro/5	死亡射手/12_Deadshot_Intro	死亡射手	"And bad news for you, Bats, you definitely qualify as ""whatever else""!"	坏消息是，蝙蝠仔，你绝对算得上“别的什么东西”！
+13_Deadshot_Outro	死亡射手落网/13_Deadshot_Outro	蝙蝠侠	Hate to be the bearer of bad news, Deadshot,	我也不想带来坏消息，死亡射手，
+13_Deadshot_Outro/1	死亡射手落网/13_Deadshot_Outro	蝙蝠侠	But you're going to be collecting your triple fee in prison currency.	可你那三份酬金，只能用监狱里的货币来领了。
+13_Deadshot_Outro/2	死亡射手落网/13_Deadshot_Outro	猫女	Why are you wasting your time with small fries?	你干吗把时间浪费在小喽啰身上？
+13_Deadshot_Outro/3	死亡射手落网/13_Deadshot_Outro	猫女	There are hostages down in the Arkham Wing that need help, remember?	下面的阿卡姆分区里还有人质等着救呢，记得吗？
+13_Deadshot_Outro/4	死亡射手落网/13_Deadshot_Outro	蝙蝠侠	I remember.	我记得。
+13_Deadshot_Outro/5	死亡射手落网/13_Deadshot_Outro	猫女	So try to keep your mind on rescuing.	那就尽量把心思放在救人上。
+13_Deadshot_Outro/6	死亡射手落网/13_Deadshot_Outro	猫女	I'll watch your back.	我会替你留意背后。
+13_Deadshot_Outro/7	死亡射手落网/13_Deadshot_Outro	蝙蝠侠	Why do I not find that very comforting?	我听了，怎么一点也不觉得安心？
+13_Deadshot_Outro/8	死亡射手落网/13_Deadshot_Outro	猫女	Men. They're so cute when they think they're in control of a situation.	男人啊。他们自以为掌控局面的时候，可真可爱。
+31_Waller_Cutaway_3	幕后看中死亡射手/31_Waller_Cutaway_3	???	Hmm. We could use a marksman and an expert in firearms...	嗯。我们用得上一个神枪手兼枪械专家……
+31_Waller_Cutaway_3/1	幕后看中死亡射手/31_Waller_Cutaway_3	士兵	I don't like it. Deadshot's an unstable personality.	我不赞成。死亡射手性情不稳定。
+31_Waller_Cutaway_3/2	幕后看中死亡射手/31_Waller_Cutaway_3	???	Personality's not a qualification for the job I want him for.	我要他干的活，不看性情。
+14_Warden_Rescue	救出典狱长/14_Warden_Rescue	蝙蝠侠	Warden, are you hurt?	典狱长，你受伤了吗？
+14_Warden_Rescue/1	救出典狱长/14_Warden_Rescue	马丁·约瑟夫	No. Just angry this is happening in my prison.	没有。只是在我的监狱里出了这种事，我很火大。
+14_Warden_Rescue/2	救出典狱长/14_Warden_Rescue	蝙蝠侠	Joker's gone to your office and barricaded himself in. Is there any other way to—?	小丑去了你的办公室，把自己堵在了里面。有没有别的路可以——？
+14_Warden_Rescue/3	救出典狱长/14_Warden_Rescue	马丁·约瑟夫	Yes, there's a panic hatch in my office behind the book shelf.	有，我办公室的书架后面，有个应急逃生口。
+14_Warden_Rescue/4	救出典狱长/14_Warden_Rescue	马丁·约瑟夫	It leads down to the sewers beneath Blackgate.	下去就是黑门底下的下水道。
+14_Warden_Rescue/5	救出典狱长/14_Warden_Rescue	马丁·约瑟夫	The prison board made me put it in just in case a riot got out of hand.	是监狱委员会要我装的，以防暴动失控。
+14_Warden_Rescue/6	救出典狱长/14_Warden_Rescue	蝙蝠侠	So why didn't you use it when things went crazy out there?	那外面乱起来的时候，你为什么没用？
+14_Warden_Rescue/7	救出典狱长/14_Warden_Rescue	马丁·约瑟夫	I wasn't going to leave my staff. But the Joker must have found out about the escape hatch somehow. He came up through it and caught me.	我不会丢下我的员工。可小丑一定是不知怎么发现了那个逃生口。他从那儿爬上来，抓住了我。
+14_Warden_Rescue/8	救出典狱长/14_Warden_Rescue	蝙蝠侠	I'll have to head to the Industrial Complex's sewer access and go down to go up, and Joker knows it. Warden, find yourself a safe place to hide until—	我得去工业区的下水道入口，先下去，再上来，而且小丑知道这一点。典狱长，给自己找个安全的地方躲着，直到——
+14_Warden_Rescue/9	救出典狱长/14_Warden_Rescue	马丁·约瑟夫	I won't hide while my people need me. A hard case like Black Mask can take my eye, but I'll never let anyone take my staff.	我的人还需要我，我就不会躲起来。黑面具那样的狠角色能夺走我一只眼睛，但我绝不会让任何人夺走我的员工。
+14_Warden_Rescue/10	救出典狱长/14_Warden_Rescue	马丁·约瑟夫	You deal with the Joker. I'll help them.	你对付小丑。我去帮他们。
+14_Warden_Rescue/11	救出典狱长/14_Warden_Rescue	蝙蝠侠	Understood.	明白。
+15_Joker_Intro	打小丑/15_Joker_Intro	小丑	Ah, Batman! Now I can officially welcome you to my new winter, summer, spring and fall home!	啊，蝙蝠侠！现在我可以正式欢迎你，光临我新的冬季、夏季、春季兼秋季别墅了！
+15_Joker_Intro/1	打小丑/15_Joker_Intro	小丑	Clearly, you saw some of my new decorations along your way here.	看来你一路过来，已经见到了我的一些新装饰。
+15_Joker_Intro/2	打小丑/15_Joker_Intro	小丑	So, tell me, what do you think of the place?	那么，告诉我，你觉得这地方怎么样？
+15_Joker_Intro/3	打小丑/15_Joker_Intro	蝙蝠侠	I think you're done playing house, Joker.	我觉得，你的过家家该结束了，小丑。
+15_Joker_Intro/4	打小丑/15_Joker_Intro	蝙蝠侠	And you're giving me the codes for the Crypto Sequencer! I want that key card. Now!	把密码序列器的密码给我！我要那张门禁卡。快！
+15_Joker_Intro/5	打小丑/15_Joker_Intro	小丑	These are my favorite decorations. I've attached these little gas canisters on a time release to all the prison's major air conduits.	这些是我最喜欢的装饰。我把这些小毒气罐，接在了监狱所有的主通风管道上，定时释放。
+15_Joker_Intro/6	打小丑/15_Joker_Intro	小丑	It started out as riot-control gas, but I adjusted the recipe.	这本来是防暴毒气，不过我改了改配方。
+15_Joker_Intro/7	打小丑/15_Joker_Intro	小丑	Now a small dose can give me control of the brains of the inmates and hostages.	现在，小剂量就能让我控制囚犯和人质的脑子。
+15_Joker_Intro/8	打小丑/15_Joker_Intro	小丑	A large dose will turn those brains to succotash.	大剂量下去，能把他们的脑子变成一锅烂豆子。
+15_Joker_Intro/9	打小丑/15_Joker_Intro	蝙蝠侠	Shut off the time release, Joker.	关掉定时释放，小丑。
+15_Joker_Intro/10	打小丑/15_Joker_Intro	小丑	No can do, Bats. Only the computer here can turn off the gas-a-go-go...	办不到，蝙蝠仔。只有这儿的电脑，才能关掉这场毒气大派对……
+15_Joker_Intro/11	打小丑/15_Joker_Intro	小丑	and it can only do that with the Sequencer Codes!	而且还得有序列器密码才行！
+15_Joker_Intro/12	打小丑/15_Joker_Intro	小丑	And I just don't know where those are. Probably packed with the pots and pans.	至于密码在哪儿，我可就不知道了。大概跟锅碗瓢盆打包在一起了吧。
+15_Joker_Intro/13	打小丑/15_Joker_Intro	小丑	So much for a new homeowner to do!	刚搬进新家，要忙的事可真多啊！
+15_Joker_Intro/14	打小丑/15_Joker_Intro	小丑	And speaking as a homeowner, I believe you qualify as a prowler on private property.	既然说到我是屋主，我认为，你算是私闯民宅的贼。
+15_Joker_Intro/15	打小丑/15_Joker_Intro	小丑	And I'm within my rights to defend my property AT ALL COSTS!	而我有权保卫我的财产，不惜一切代价！
+16_Joker_Outro	小丑落网，氧气没断过/16_Joker_Outro	蝙蝠侠	Use the Crypto Sequencer's codes. Shut down gas release.	用密码序列器的密码。关闭毒气释放。
+16_Joker_Outro/1	小丑落网，氧气没断过/16_Joker_Outro	蝙蝠侠	See if I can get an overview of the prison's systems.	看看我能不能调出监狱各个系统的总览。
+16_Joker_Outro/2	小丑落网，氧气没断过/16_Joker_Outro	蝙蝠侠	Hm? Oxygen flow to the Arkham Wing reading as normal?	嗯？阿卡姆分区的氧气供应，显示正常？
+16_Joker_Outro/3	小丑落网，氧气没断过/16_Joker_Outro	蝙蝠侠	With no recent interruptions? Then why did Catwoman say...?	近期也没有中断过？那猫女为什么说……？
+Play_BM_CW_VO_HUD_009a_1	小丑落网，氧气没断过/Play_BM_CW_VO_HUD_009a_1	蝙蝠侠	Catwoman, Joker has been neutralized. I've got the Sequencer Codes for the Arkham Wing.	猫女，小丑已经被制服了。我拿到了阿卡姆分区的序列器密码。
+Play_BM_CW_VO_HUD_009b_4	小丑落网，氧气没断过/Play_BM_CW_VO_HUD_009b_4	猫女	That leaves Penguin and Black Mask. Pick your punk, handsome.	那就剩企鹅人和黑面具了。挑个混蛋下手吧，帅哥。
+Play_BM_CW_VO_HUD_009c	小丑落网，氧气没断过/Play_BM_CW_VO_HUD_009c	蝙蝠侠	Data from the warden's terminal shows the ventilation system in the Arkham Wing never lost air flow.	典狱长终端上的数据显示，阿卡姆分区的通风系统，气流从来没有中断过。
+Play_BM_CW_VO_HUD_009c/1	小丑落网，氧气没断过/Play_BM_CW_VO_HUD_009c	蝙蝠侠	What aren't you telling me, Catwoman?	你有什么事瞒着我，猫女？
+Play_BM_CW_VO_HUD_009d	小丑落网，氧气没断过/Play_BM_CW_VO_HUD_009d	猫女	Hey, a girl's got to keep some secrets, right? Preserve a little mystery for next time. 'Til then, handsome!	嘿，女孩子总得留点秘密，对吧？给下次保留一点神秘感。到时候见，帅哥！
+Play_BM_CW_VO_HUD_009a_2	小丑落网，氧气没断过/Play_BM_CW_VO_HUD_009a_2	蝙蝠侠	Catwoman, I've got the Sequencer Codes for the Arkham Wing.	猫女，我拿到了阿卡姆分区的序列器密码。
+Play_BM_CW_VO_HUD_009b_1	小丑落网，氧气没断过/Play_BM_CW_VO_HUD_009b_1	猫女	Great. All that's left is Penguin. Hit 'em hard, handsome.	太好了。就剩企鹅人了。狠狠揍他，帅哥。
+Play_BM_CW_VO_HUD_009b_2	小丑落网，氧气没断过/Play_BM_CW_VO_HUD_009b_2	猫女	Good, all that's left is Black Mask. Hit 'em hard, handsome.	很好，就剩黑面具了。狠狠揍他，帅哥。
+Play_BM_CW_VO_HUD_009b_3	小丑落网，氧气没断过/Play_BM_CW_VO_HUD_009b_3	猫女	So now it's down to Black Mask. Wrap this up, handsome.	那现在就只差黑面具了。收个尾吧，帅哥。
+Play_BM_VO_IG_016	门上有炸弹，典狱长被困/Play_BM_VO_IG_016	蝙蝠侠	Stay put for now. It's too dangerous out there.	先待在这儿别动。外面太危险了。
+Play_BM_VO_IG_017	门上有炸弹，典狱长被困/Play_BM_VO_IG_017	蝙蝠侠	Go grab the others and get somewhere safe.	去叫上其他人，找个安全的地方。
+Play_Hostage_VO_IG_001	门上有炸弹，典狱长被困/Play_Hostage_VO_IG_001	人质	Ok, you got it.	好，听你的。
+Play_Hostage_VO_IG_002	门上有炸弹，典狱长被困/Play_Hostage_VO_IG_002	人质	Thanks, Batman.	谢谢，蝙蝠侠。
+Play_JOKER_VO_COM_004	门上有炸弹，典狱长被困/Play_JOKER_VO_COM_004	小丑	Watching you wander around, it's so boring... If this keeps up, I'm going to have to kill the warden soon just to keep myself occupied!	看你到处瞎转悠，实在太无聊了……再这么下去，我很快就只好杀了典狱长，给自己找点事做！
+Play_JOKER_VO_COM_005b	小丑的游戏节目/Play_JOKER_VO_COM_005b	小丑	Score one for our contestant!	我们的选手得一分！
+Play_JOKER_VO_COM_005c	小丑的游戏节目/Play_JOKER_VO_COM_005c	小丑	Hey, have you played this game before?	嘿，你以前是不是玩过这个游戏？
+Play_JOKER_VO_COM_005d	小丑的游戏节目/Play_JOKER_VO_COM_005d	小丑	Impressive start! But you've got a long way to go!	开局不错啊！不过，你还有好长的路要走呢！
+Play_JOKER_VO_COM_005e	小丑的游戏节目/Play_JOKER_VO_COM_005e	小丑	Ooh, epic fail!	哎哟，错得离谱！
+Play_JOKER_VO_COM_005f	小丑的游戏节目/Play_JOKER_VO_COM_005f	小丑	Luh-HOOOSER!	窝——囊——废！
+Play_JOKER_VO_COM_005g	小丑的游戏节目/Play_JOKER_VO_COM_005g	小丑	We have GOT to start screening our contestants better.	以后挑选手，我们可真得严格点了。
+Play_Deadshot_VO_IG_001	死亡射手/Play_Deadshot_VO_IG_001	死亡射手	Can't get a shot.	找不到射击角度。
+Play_Deadshot_VO_IG_002	死亡射手/Play_Deadshot_VO_IG_002	死亡射手	Damn spotlight	该死的探照灯。
+Play_Deadshot_VO_IG_003	死亡射手/Play_Deadshot_VO_IG_003	死亡射手	All right, let's get serious.	好了，来真的吧。
+Play_Deadshot_VO_IG_003a	死亡射手/Play_Deadshot_VO_IG_003a	死亡射手	*Gets taken out* voxes	（被击倒的叫声）
+Play_JOKER_VO_COM_006a	打小丑/Play_JOKER_VO_COM_006a	小丑	Hello, Comedy Weekly magazine?	喂，是《喜剧周刊》吗？
+Play_JOKER_VO_COM_006a/1	打小丑/Play_JOKER_VO_COM_006a	小丑	I'll have to call you back, Batman's trying to beat me up.	我得待会儿再打给你，蝙蝠侠正要揍我呢。
+Play_JOKER_VO_COM_006a/2	打小丑/Play_JOKER_VO_COM_006a	小丑	Yes, I suppose that IS pretty funny!	是啊，我想这“确实”挺好笑的！
+Play_JOKER_VO_COM_006b	打小丑/Play_JOKER_VO_COM_006b	小丑	Hey, Bats, did you hear the one about the uncoordinated superhero and the brilliant, handsome clown?	嘿，蝙蝠仔，那个笑话你听过没有？笨手笨脚的超级英雄，和才华横溢、英俊潇洒的小丑？
+Play_JOKER_VO_COM_006c	打小丑/Play_JOKER_VO_COM_006c	小丑	Is this nice? Do I come to your guano-filled wherever-you-live and pick a fight with you?	你这样像话吗？我什么时候跑到你那个满地蝙蝠屎、天知道在哪儿的家里，找你打过架？
+Play_JOKER_VO_COM_006d	打小丑/Play_JOKER_VO_COM_006d	小丑	Were you scared of clowns as a child? Because you should have been...	你小时候怕不怕小丑？你早就该怕的……
+Play_JOKER_VO_COM_006e	打小丑/Play_JOKER_VO_COM_006e	小丑	Any flying rodents I should notify as your next of kin?	有没有哪只会飞的老鼠是你的近亲，要我去给它报个丧？
+Play_JOKER_VO_COM_006f	打小丑/Play_JOKER_VO_COM_006f	小丑	Did anyone ever tell you that with that cape, you look just like an idiot?	有没有人跟你说过，披着那件披风，你看起来就像个白痴？
+Play_JOKER_VO_COM_006g	打小丑/Play_JOKER_VO_COM_006g	小丑	Really, Batman, there are guys who've been in the infirmary here for forty years who move faster than you do.	说真的，蝙蝠侠，这儿医务室里有些躺了四十年的家伙，动作都比你快。
+Play_JOKER_VO_COM_006h	打小丑/Play_JOKER_VO_COM_006h	小丑	You'll never foil my master plan, NEVER! Did that sound all right? I've been working on that.	你永远别想挫败我的宏伟计划，永远别想！这句听着还行吗？我一直在练呢。
+Play_JOKER_VO_COM_006i	打小丑/Play_JOKER_VO_COM_006i	小丑	Do you know what it takes to be the Joker?	你知道要当上小丑，得有些什么吗？
+Play_JOKER_VO_COM_006i/1	打小丑/Play_JOKER_VO_COM_006i	小丑	A brilliant sense of comedy, a cunning mind, and three years of dental work!	绝妙的喜剧感、狡猾的头脑，还有三年的牙科治疗！
+Play_JOKER_VO_COM_006j	打小丑/Play_JOKER_VO_COM_006j	小丑	If I'm the Joker and you're Batman, why is it you're making me laugh?	既然我是小丑，你是蝙蝠侠，怎么反倒是你在逗我笑？
+Play_JOKER_VO_COM_006k	打小丑/Play_JOKER_VO_COM_006k	小丑	When you scowl and hunch over and try to look all creepy like that, does anyone actually take you seriously?	你皱着眉、弓着背，拼命装出那副瘆人的样子，真有人把你当回事吗？
+Play_JOKER_VO_IG_001	打小丑/Play_JOKER_VO_IG_001	小丑	Okay, Bats, let's get ready to RRRRRRUMBA!!!	好了，蝙蝠仔，准备来跳伦——伦——伦——伦巴吧！！！
+Play_JOKER_VO_IG_001a	打小丑/Play_JOKER_VO_IG_001a	小丑	It's a good thing no one's watching this, Batman, because that was embarrassing.	幸好没人在看，蝙蝠侠，因为刚才那下太丢人了。
+Play_JOKER_VO_IG_001b	打小丑/Play_JOKER_VO_IG_001b	小丑	Impressive! Impressively terrible, I mean.	了不起！我是说，烂得了不起。
+Play_JOKER_VO_IG_001c	打小丑/Play_JOKER_VO_IG_001c	小丑	Are you trying to knock me out by making me laugh?	你是想把我活活笑晕过去吗？
+Play_JOKER_VO_IG_001d	打小丑/Play_JOKER_VO_IG_001d	小丑	Mind if I do my nails while we fight? Because this is BO-RING!	打架的时候我修修指甲，你不介意吧？因为这实在太无——聊了！
+Play_JOKER_VO_IG_001e	打小丑/Play_JOKER_VO_IG_001e	小丑	Tag, you're it!	抓到你了，换你当鬼！
+Play_JOKER_VO_IG_001f	打小丑/Play_JOKER_VO_IG_001f	小丑	Darling, you dance divinely.	亲爱的，你跳得真美。
+Play_JOKER_VO_IG_001g	打小丑/Play_JOKER_VO_IG_001g	小丑	I have got to get a better archenemy.	我真得换个像样点的宿敌了。
+Play_BM_VO_HINT_05	门上有炸弹，典狱长被困/Play_BM_VO_HINT_05	蝙蝠侠	Joker has the warden. Rescuing him should be my first priority.	典狱长在小丑手里。我得先把他救出来。
+Play_BM_VO_HINT_06	门上有炸弹，典狱长被困/Play_BM_VO_HINT_06	蝙蝠侠	I need that Cable Launcher to get to the warden.	要去找典狱长，我得有那个绳索发射器。
+Play_BM_VO_HINT_06/1	门上有炸弹，典狱长被困/Play_BM_VO_HINT_06	蝙蝠侠	There might be one in the Administration building construction area.	行政楼的施工区里也许有一个。
+Play_BM_VO_HINT_07ab	门上有炸弹，典狱长被困/Play_BM_VO_HINT_07ab	蝙蝠侠	I can get around to the warden by using the roof entrance of the Admin building.	从行政楼的屋顶入口，我可以绕到典狱长那儿。
+Play_BM_VO_HINT_08	门上有炸弹，典狱长被困/Play_BM_VO_HINT_08	蝙蝠侠	I need something to short out the explosive devices. The basement is a good place to start looking.	我需要能让爆炸装置短路的东西。可以先从地下室找起。
+Play_BM_VO_HINT_09	从下水道进典狱长办公室/Play_BM_VO_HINT_09	蝙蝠侠	The secret entrance to the warden's office is only accessible from the Industrial Facility.	典狱长办公室的秘密入口，只能从工业区进去。

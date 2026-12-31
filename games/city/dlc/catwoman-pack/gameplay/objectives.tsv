@@ -1,0 +1,18 @@
+id	scene	speaker	en	zh
+CWEP/DESC/1	CWEP/DESC		Two-Face has stolen something belonging to Catwoman. She wants it back.	双面人偷走了猫女的东西。她要拿回来。
+CWEP/DESC/2	CWEP/DESC		With the plans retrieved, Catwoman needs to convince Poison Ivy to help her break into Hugo Strange's Confiscated Goods Vault.	图纸已经到手，猫女得说服毒藤女帮她闯进雨果·斯特兰奇的没收物资金库。
+CWEP/DESC/3	CWEP/DESC		Poison Ivy has smashed open an underground tunnel into the Confiscated Goods Vault. Now, Catwoman needs to take on the elite TYGER guards to pull off the heist of a lifetime.	毒藤女砸开了一条地下隧道，直通没收物资金库。现在，猫女要对付精锐的TYGER守卫，完成一生中最大的盗窃。
+CWEP/DESC/4	CWEP/DESC		With Batman saved, it's time to leave Arkham City, once and for all...	蝙蝠侠已经获救，是时候彻底离开阿卡姆之城了……
+CWEP/DESC/Locked	CWEP/DESC		Unlock this episode by playing the story mode.	进行故事模式即可解锁本章。
+FRONTEND/Objectives/CW2_Main_Ivy	FRONTEND/Objectives		Convince Poison Ivy to use her plants to access the Confiscated Goods Vault	说服毒藤女用她的植物打通没收物资金库
+FRONTEND/Objectives/CW2_Sub_Gadgets	FRONTEND/Objectives		Retrieve equipment from Catwoman's hideout	从猫女的藏身处取回装备
+FRONTEND/Objectives/CW2_Sub_Lair	FRONTEND/Objectives		Break into Poison Ivy's lair	闯入毒藤女的巢穴
+FRONTEND/Objectives/CW3_Main_Batman	FRONTEND/Objectives		Rescue Batman from the Steel Mill wreckage	从钢铁厂废墟中救出蝙蝠侠
+FRONTEND/Objectives/CW3_Main_Break_In_Storage	FRONTEND/Objectives		Break into the Confiscated Goods Vault	闯入没收物资金库
+FRONTEND/Objectives/CW3_Main_Break_In_Vault	FRONTEND/Objectives		Break into the main vault to collect the loot	闯入主金库，取得战利品
+FRONTEND/Objectives/CW3_Main_Escape	FRONTEND/Objectives		Escape Arkham City with the loot	带着战利品逃出阿卡姆之城
+FRONTEND/Objectives/CW3_Sub_Pickpocket	FRONTEND/Objectives		Pickpocket three key cards from the TYGER guards without being seen or heard	从TYGER守卫身上偷取三张门禁卡，不被看见或听见
+FRONTEND/Objectives/CW3_Sub_Unlock_Vault	FRONTEND/Objectives		Return to the security room to unlock the vault	返回安保室，解锁金库
+FRONTEND/Objectives/CW9_Main_Loot	FRONTEND/Objectives		Beat up the Two-Face thugs in Arkham City to retrieve Catwoman's loot	痛打阿卡姆之城里双面人的混混，找回猫女的战利品
+FRONTEND/Objectives/CW9_Main_TwoFace	FRONTEND/Objectives		Retrieve Catwoman's loot from Two-Face in the Museum	在博物馆从双面人手中夺回猫女的战利品
+FRONTEND/Objectives/CW9_Main_Valuables	FRONTEND/Objectives		Retrieve Catwoman's loot from her hideout and leave Arkham City	从猫女的藏身处取回战利品，离开阿卡姆之城

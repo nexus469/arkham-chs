@@ -1,0 +1,39 @@
+id	scene	speaker	en	zh
+DIALOGUE_KINKS_BATCAVE_DATABASE_START_UP_01	人物数据库/BATCAVE_DATABASE_START_UP_01	蝙蝠电脑	Initializing POI database.	正在初始化相关人物数据库。
+DIALOGUE_KINKS_BATCAVE_DATABASE_SEARCH_00	人物数据库/BATCAVE_DATABASE_SEARCH_00	蝙蝠电脑	Activating Robin’s location tracker.	正在启动罗宾的位置追踪器。
+DIALOGUE_KINKS_BATCAVE_DATABASE_SEARCH_00b	人物数据库/BATCAVE_DATABASE_SEARCH_00b	蝙蝠电脑	Searching	正在搜索。
+DIALOGUE_KINKS_BATCAVE_DATABASE_SEARCH_01	人物数据库/BATCAVE_DATABASE_SEARCH_01	蝙蝠电脑	Location tracker not detected.	未检测到位置追踪器。
+DIALOGUE_KINKS_BATCAVE_DATABASE_SEARCH_01b	人物数据库/BATCAVE_DATABASE_SEARCH_01b	蝙蝠电脑	Activating Nightwing’s location tracker.	正在启动夜翼的位置追踪器。
+DIALOGUE_KINKS_BATCAVE_DATABASE_SEARCH_02	人物数据库/BATCAVE_DATABASE_SEARCH_02	蝙蝠电脑	Nightwing location identified.	已确定夜翼的位置。
+DIALOGUE_KINKS_BATCAVE_DATABASE_NO_LOC_01	人物数据库/BATCAVE_DATABASE_NO_LOC_01	蝙蝠电脑	Location tracker not detected.	未检测到位置追踪器。
+DIALOGUE_KINKS_BATCAVE_DATABASE_ALFRED_01	人物数据库/BATCAVE_DATABASE_ALFRED_01	蝙蝠电脑	Alfred Pennyworth	阿尔弗雷德·潘尼沃斯
+DIALOGUE_KINKS_BATCAVE_DATABASE_BATMAN_01	人物数据库/BATCAVE_DATABASE_BATMAN_01	蝙蝠电脑	Batman. Gotham city vigilante.	蝙蝠侠。哥谭市义警。
+DIALOGUE_KINKS_BATCAVE_DATABASE_CHILL_01	人物数据库/BATCAVE_DATABASE_CHILL_01	蝙蝠电脑	Joe Chill	乔·齐尔
+DIALOGUE_KINKS_BATCAVE_DATABASE_CROC_01	人物数据库/BATCAVE_DATABASE_CROC_01	蝙蝠电脑	Waylon Jones AKA Killer Croc.	韦伦·琼斯，又名杀手鳄。
+DIALOGUE_KINKS_BATCAVE_DATABASE_HARLEY_QUINN_01	人物数据库/BATCAVE_DATABASE_HARLEY_QUINN_01	蝙蝠电脑	Harleen Quinzel AKA Harley Quinn.	哈琳·奎泽尔，又名哈莉·奎茵。
+DIALOGUE_KINKS_BATCAVE_DATABASE_JOKER_01	人物数据库/BATCAVE_DATABASE_JOKER_01	蝙蝠电脑	The Joker	小丑
+DIALOGUE_KINKS_BATCAVE_DATABASE_JOKER_BIO_01_alt	人物数据库/BATCAVE_DATABASE_JOKER_BIO_01_alt	蝙蝠电脑	Anarchic criminal. Deceased. Previous convictions include, kidnapping, torture, extortion, racketeering, fraud, grave robbing, unlicensed dentistry. Counterfeiting, bullying, cyber bullying, badger-baiting, bear-baiting, duck-baiting, wildlife smuggling, monkey-baiting, iguana-baiting, rhino-baiting. Failure to adequately restrain a rhino, identity theft, malicious mischief, trespassing, arson, assault, larceny, grand larceny, spectacular larceny. Vandalism, forgery, impersonating a police officer, impersonating a doctor, impersonating an airline pilot, unlicensed cabaret entertainment, theft of livestock, unlicensed taxidermy, involuntary manslaughter, voluntary manslaughter, enthusiastic manslaughter. Desecration of a corpse, improper disposition of a body, improper labeling of meat products, cannibalism, homicide, regicide, attempted omnicide. Littering. My only regret is I didn’t do more.	无政府主义罪犯。已死亡。以往罪名包括：绑架、酷刑、敲诈、有组织犯罪、诈骗、盗墓、无证行医拔牙。伪造货币、霸凌、网络霸凌、斗獾、斗熊、斗鸭、走私野生动物、斗猴、斗鬣蜥、斗犀牛。未能妥善拴住犀牛、身份盗窃、恶意破坏、非法侵入、纵火、伤害、盗窃、重大盗窃、壮观盗窃。毁坏财物、伪造文书、冒充警察、冒充医生、冒充飞行员、无证歌舞表演、盗窃牲畜、无证制作动物标本、过失杀人、激情杀人、热情杀人。侮辱尸体、违规处置尸体、肉制品标签不实、食人、杀人、弑君、灭绝全人类未遂。乱扔垃圾。我唯一的遗憾，就是没多干点。
+DIALOGUE_KINKS_BATCAVE_DATABASE_JOKER_BIO_02	人物数据库/BATCAVE_DATABASE_JOKER_BIO_02	小丑	That was a busy week!	那一周可真忙！
+DIALOGUE_KINKS_BATCAVE_DATABASE_JOKER_BIO_03	人物数据库/BATCAVE_DATABASE_JOKER_BIO_03	小丑	My only regret is I didn’t do more.	我唯一的遗憾，就是没多干点。
+DIALOGUE_KINKS_BATCAVE_DATABASE_MARTHA_W_01	人物数据库/BATCAVE_DATABASE_MARTHA_W_01	蝙蝠电脑	Martha Wayne.	玛莎·韦恩
+DIALOGUE_KINKS_BATCAVE_DATABASE_NIGHTWING_01	人物数据库/BATCAVE_DATABASE_NIGHTWING_01	蝙蝠电脑	Richard Grayson, AKA Nightwing.	理查德·格雷森，又名夜翼。
+DIALOGUE_KINKS_BATCAVE_DATABASE_PENGUIN_01	人物数据库/BATCAVE_DATABASE_PENGUIN_01	蝙蝠电脑	Oswald Cobblepot AKA The Penguin.	奥斯瓦尔德·科波特，又名企鹅人。
+DIALOGUE_KINKS_BATCAVE_DATABASE_ROBIN_01	人物数据库/BATCAVE_DATABASE_ROBIN_01	蝙蝠电脑	Tim Drake, AKA Robin.	蒂姆·德雷克，又名罗宾。
+DIALOGUE_KINKS_BATCAVE_DATABASE_THOMAS_W_01	人物数据库/BATCAVE_DATABASE_THOMAS_W_01	蝙蝠电脑	Thomas Wayne.	托马斯·韦恩
+DIALOGUE_KINKS_BATCAVE_DATABASE_THUG_01	人物数据库/BATCAVE_DATABASE_THUG_01	蝙蝠电脑	Tommy “Twinkletoes” Benson	汤米·“舞步”·本森
+DIALOGUE_KINKS_BATCAVE_DATABASE_THUG_2_01	人物数据库/BATCAVE_DATABASE_THUG_2_01	蝙蝠电脑	Frank “Boxcutter” Ellerby	弗兰克·“美工刀”·埃勒比
+DIALOGUE_KINKS_BATCAVE_DATABASE_SHUT_DOWN_01	人物数据库/BATCAVE_DATABASE_SHUT_DOWN_01	蝙蝠电脑	Shutdown initiated.	正在关机。
+DIALOGUE_KINKS_BATCAVE_CASE_FILES_01	案件档案/BATCAVE_CASE_FILES_01	蝙蝠电脑	Case file open	案件档案已打开。
+DIALOGUE_KINKS_BATCAVE_CASE_FILES_02	案件档案/BATCAVE_CASE_FILES_02	蝙蝠电脑	Evidence displayed	证物已显示。
+DIALOGUE_KINKS_BATCAVE_CASE_FILES_AA_01	案件档案/BATCAVE_CASE_FILES_AA_01	蝙蝠电脑	Case file: Arkham Asylum	案件档案：阿卡姆疯人院
+DIALOGUE_KINKS_BATCAVE_CASE_FILES_AA_02	案件档案/BATCAVE_CASE_FILES_AA_02	蝙蝠电脑	Experiments on Bane led by Doctor Penelope Young resulted in the creation of Titan formula. The Joker planned to use the drug to create an army of superhuman henchmen.	潘妮洛普·杨医生主持了对贝恩的实验，由此制成泰坦药剂。小丑打算用这种药造出一支超人般的打手大军。
+DIALOGUE_KINKS_BATCAVE_CASE_FILES_AA_03	案件档案/BATCAVE_CASE_FILES_AA_03	蝙蝠电脑	When Young refused to deliver the Titan formula, The Joker took control of Arkham Asylum, releasing dangerous inmates including Jonathan Crane, aka Scarecrow.	杨拒绝交出泰坦药剂，小丑便占领了阿卡姆疯人院，放出了危险的囚犯，其中包括乔纳森·克莱恩，又名稻草人。
+DIALOGUE_KINKS_BATCAVE_CASE_FILES_AA_04	案件档案/BATCAVE_CASE_FILES_AA_04	蝙蝠电脑	When confronted by Batman, The Joker took a massive dose of Titan and transformed into a superhuman monster. When Batman defeated him, the effects of the Titan formula appeared to subside but The Joker’s physiology had been permanently damaged.	面对蝙蝠侠，小丑用了大剂量的泰坦，变成了一个超人般的怪物。蝙蝠侠打败他之后，泰坦药剂的作用似乎消退了，但小丑的身体已经受到永久损伤。
+DIALOGUE_KINKS_BATCAVE_CASE_FILES_AC_01	案件档案/BATCAVE_CASE_FILES_AC_01	蝙蝠电脑	Case file: Arkham City.	案件档案：阿卡姆之城
+DIALOGUE_KINKS_BATCAVE_CASE_FILES_AC_02	案件档案/BATCAVE_CASE_FILES_AC_02	蝙蝠电脑	The Joker’s Titan overdose left him terminally ill, an affliction he passed on to Batman via a blood transfusion during the Arkham City incident. With Batman’s help, Victor Fries was able to develop an antidote.	小丑因泰坦过量，患上绝症，他在阿卡姆之城事件期间通过输血，把病传给了蝙蝠侠。在蝙蝠侠的帮助下，维克托·弗莱斯研制出了解药。
+DIALOGUE_KINKS_BATCAVE_CASE_FILES_AC_03	案件档案/BATCAVE_CASE_FILES_AC_03	蝙蝠电脑	Ra’s al Ghul emerged as the mastermind behind Arkham City and the plot to kill its inmates, known as Protocol 10. When confronted, Ra’s killed himself with his own sword. His body went missing and was never recovered.	原来，拉斯·阿勒古尔才是阿卡姆之城的幕后主使，他还密谋杀光里面的囚犯，这就是“十号协议”。事情败露后，拉斯用自己的剑自尽。他的尸体不翼而飞，一直没有找到。
+DIALOGUE_KINKS_BATCAVE_CASE_FILES_AC_04	案件档案/BATCAVE_CASE_FILES_AC_04	蝙蝠电脑	After Batman used the antidote on himself, The Joker attacked him and destroyed the remaining serum. The Joker succumbed to his illness and died, prompting Harley Quinn to seek violent retribution.	蝙蝠侠自己用了解药，小丑随即袭击他，毁掉了剩下的血清。小丑病发身亡，哈莉·奎茵因此展开暴力报复。
+DIALOGUE_KINKS_BATCAVE_CASE_FILES_RID_01	案件档案/BATCAVE_CASE_FILES_RID_01	蝙蝠电脑	Case file: Edward Nigma	案件档案：爱德华·尼格玛
+DIALOGUE_KINKS_BATCAVE_CASE_FILES_RID_02	案件档案/BATCAVE_CASE_FILES_RID_02	蝙蝠电脑	Before breaking free of Arkham Asylum during Joker’s takeover, Riddler left a breadcrumb trail of clues and trophies to taunt Batman, inadvertently leading to his recapture.	小丑占领阿卡姆疯人院期间，谜语人在逃出去之前，一路留下线索和奖杯来嘲弄蝙蝠侠，不料却害自己又被抓了回去。
+DIALOGUE_KINKS_BATCAVE_CASE_FILES_RID_03	案件档案/BATCAVE_CASE_FILES_RID_03	蝙蝠电脑	In Arkham City, RIddler drew Batman back into his deadly games. Wielding his signature cane, he used hostages to secure the Dark Knight’s participation.	在阿卡姆之城，谜语人又把蝙蝠侠拉进他的死亡游戏。他挥舞着标志性的手杖，用人质逼黑暗骑士参加。
+DIALOGUE_KINKS_BATCAVE_CASE_FILES_RID_04	案件档案/BATCAVE_CASE_FILES_RID_04	蝙蝠电脑	Riddler has not been sighted since the shutdown of Arkham City. Yet it’s unlikely he will not want to challenge Batman again.	自阿卡姆之城关闭以来，谜语人一直没有露面。不过，他不太可能不想再次挑战蝙蝠侠。

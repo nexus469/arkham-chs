@@ -1,0 +1,157 @@
+id	scene	speaker	en	zh
+CS_001_0010_PSO_001	CS_001/0010_PSO	警官5	Area's been secured and prepped. Requesting a detective on site ASAP.	现场已经封锁，准备好了。请求尽快派一名警探来现场。
+CS_001_0010_PSO_002	CS_001/0010_PSO	GCPD调度员	Copy, 3-7. Delta 4-1 has been assigned.	收到，3-7。已指派德尔塔4-1前往。
+CS_001_0030_KM1_001	CS_001/0030_KM1	蝙蝠侠	Owen Grant. He's an investigative journalist. Did an interview with him last year. Must've been chasing a big story to be out here… There's a camera strap around his neck. But where's the rest of it?	欧文·格兰特。他是个调查记者。去年我接受过他的采访。他跑到这里来，一定是在追一条大新闻……他脖子上有一条相机带。可相机其他部分在哪？
+CS_001_0040_KM2_001	CS_001/0040_KM2	蝙蝠侠	This trail indicates the victim tried to escape before succumbing to his wounds.	这道痕迹表明，受害者在伤重倒下之前，曾经试图逃走。
+CS_001_0050_KM3_001	CS_001/0050_KM3	蝙蝠侠	Spatter analysis indicates the shot came from below. Grant must have dropped the camera when he was hit. Reviewing the reconstruction will help me find it - assuming the shooter didn't get there first.	血迹喷溅分析表明，子弹是从下面打上来的。格兰特中枪时，一定掉了相机。回看现场重建，能帮我找到它，前提是枪手没有先我一步。
+CS_001_0060_RAD_001	CS_001/0060_RAD	蝙蝠侠	Alfred?	阿尔弗雷德？
+CS_001_0060_RAD_002	CS_001/0060_RAD	阿尔弗雷德	Sir?	先生？
+CS_001_0060_RAD_003	CS_001/0060_RAD	蝙蝠侠	I'm sending you some data taken from a camera. See if you can ID the subject in the shots.	我发给你一些从相机里取出的数据。看看你能不能认出照片里的人是谁。
+CS_001_0060_RAD_004	CS_001/0060_RAD	阿尔弗雷德	Certainly, sir. Just give me a moment... Here we are. A one Chucky Berks. I'm sending you his last known location.	好的，先生。请稍等……有了。一个叫查基·伯克斯的人。我把他最后已知的位置发给您。
+CS_001_0065_PSO_001	CS_001/0065_PSO	查基·伯克斯	Ya gotta help me! We need to get back there before the cops show up! If they find his camera...	你得帮帮我！咱们得赶在警察来之前回到那里去！要是他们找到他的相机……
+CS_001_0065_PSO_002	CS_001/0065_PSO	混混3	You crazy? That place is probably swarming with 'em already. You want my advice? Jump on the next bus out of Gotham. You're done here.	你疯了？那地方现在大概早就挤满警察了。你想听我的建议吗？坐下一班长途车，离开哥谭。你在这里混不下去了。
+CS_001_0065_PSO_003	CS_001/0065_PSO	查基·伯克斯	Look - if they've showed up - fine - we walk. But if they haven't. If there's still time... Please! I'm beggin' ya.	你看，要是他们已经来了，行，咱们就走。可要是没来呢？要是还来得及……求求你！我求你了。
+CS_001_0065_PSO_004	CS_001/0065_PSO	混混3	And I'm telling you forget it.	我也跟你说，想都别想。
+CS_001_0065_PSO_005	CS_001/0065_PSO	查基·伯克斯	You think they won't trace this back to you too? Hmmm? Find out about our little counterfeiting scheme? What do you think that guy was doin down there? Sightseeing? They're already on to us.	你以为他们不会顺着这个查到你头上吗？嗯？查出咱们那点造假钞的把戏？你觉得那家伙跑到底下来是干什么的？观光吗？他们已经盯上咱们了。
+CS_001_0065_PSO_006	CS_001/0065_PSO	混混3	How the hell'd that happen?	那他妈是怎么搞的？
+CS_001_0065_PSO_007	CS_001/0065_PSO	查基·伯克斯	You tell me! I'm not the one buying flashy cars and new suits - buying rounds for everybody at the bar. Hell, you've even got an entourage now!	你倒来问我！买花哨的车、买新西装、在酒吧里请所有人喝酒的，可不是我。说真的，你现在都有一帮跟班了！
+CS_001_0065_PSO_008	CS_001/0065_PSO	混混3	I don't know what you're talking about.	我不知道你在说什么。
+CS_001_0065_PSO_009	CS_001/0065_PSO	查基·伯克斯	Sure you don't. Either way - it looks like if I go down, you go down.	你当然不知道了。不管怎样，看来，要是我完了，你也得完。
+CS_001_0065_PSO_010	CS_001/0065_PSO	混混3	Gimme a minute! I need to think about this…	给我一分钟！我得好好想想……
+CS_001_0070_ITG_001	CS_001/0070_ITG	查基·伯克斯	W-what do you want?	你——你想干什么？
+CS_001_0070_ITG_002	CS_001/0070_ITG	蝙蝠侠	Justice. You killed a man. Why?	正义。你杀了一个人。为什么？
+CS_001_0070_ITG_003	CS_001/0070_ITG	查基·伯克斯	He was gonna expose our counterfeiting. I didn't have a choice.	他要揭发我们造假钞的事。我没有选择。
+CS_001_0070_ITG_004	CS_001/0070_ITG	蝙蝠侠	You always have a choice.	你永远都有选择。
+CS_001_0080_RAD_001	CS_001/0080_RAD	蝙蝠侠	Alfred, let GCPD know that Chucky Berks has been apprehended for the murder of Owen Grant. Send them my current location along with the case file details.	阿尔弗雷德，告诉GCPD，查基·伯克斯因为谋杀欧文·格兰特，已经被抓到了。把我现在的位置和案件档案一起发给他们。
+CS_001_0080_RAD_002	CS_001/0080_RAD	阿尔弗雷德	At once, sir.	马上就办，先生。
+CS_002_0010_PSO_001	CS_002/0010_PSO	警官2	Dispatch do you copy?	调度中心，听得见吗？
+CS_002_0010_PSO_002	CS_002/0010_PSO	GCPD调度员	Go ahead.	请讲。
+CS_002_0010_PSO_003	CS_002/0010_PSO	警官2	Got a body down here. Mid 30's. No ID. No witnesses. Injuries are consistent with repeated blunt force trauma. Requesting a homicide team on site.	这里有一具尸体。三十多岁。没有身份证件。没有目击者。伤势像是遭到反复的钝器重击。请求派凶案组来现场。
+CS_002_0010_PSO_004	CS_002/0010_PSO	GCPD调度员	Copy that. Will send you our first available.	收到。我们会把第一个能出动的小组派过去。
+CS_002_0030_KM1_001	CS_002/0030_KM1	蝙蝠侠	These bruising patterns are inconsistent with the police report of multiple strikes. The victim suffered one massive blow that shattered multiple bones.	这些瘀伤的分布，跟警方报告说的多次击打不符。受害者只挨了一下重击，力量极大，打断了好几根骨头。
+CS_002_0040_KM2_001	CS_002/0040_KM2	蝙蝠侠	These spatter patterns confirm this man was killed by a single large object, travelling at high velocity. Reconstructing the event should reveal the murder weapon.	这些血迹喷溅的分布证实，这个人是被一个高速飞来的大型物体打死的。重建事发经过，应该能找出凶器。
+CS_002_0050_RAD_002	CS_002/0050_RAD	蝙蝠侠	Alfred? I need a last known location for a perp named Andrew Carter. According to the GCPD database, he was released from Blackgate just over a month ago.	阿尔弗雷德？我需要一个名叫安德鲁·卡特的罪犯最后已知的位置。根据GCPD的数据库，他一个多月前刚从黑门监狱放出来。
+CS_002_0050_RAD_003	CS_002/0050_RAD	阿尔弗雷德	I'm sending you what I have. Hold on. There's a notation here indicating he's stopped attending court-mandated therapy sessions recently and is believed to be quite unstable. Do be careful.	我把我有的发给您。请等一下。这里有一条注释说，他最近不再参加法院规定的心理治疗，据信情绪很不稳定。请您千万小心。
+CS_002_0050_RAD_004	CS_002/0050_RAD	蝙蝠侠	I always am.	我一直都很小心。
+CS_002_0055_PSO_001	CS_002/0055_PSO	安德鲁·卡特	It is done.	办好了。
+CS_002_0055_PSO_002	CS_002/0055_PSO	贝恩的雇佣兵1	Good. Had he shared what he knew, everything would be at risk.	很好。要是他把知道的说出去，一切都会陷入危险。
+CS_002_0055_PSO_003	CS_002/0055_PSO	安德鲁·卡特	Have I proven my loyalty, then?	那么，我证明我的忠诚了吗？
+CS_002_0055_PSO_004	CS_002/0055_PSO	贝恩的雇佣兵1	It is a beginning. Few are those we have brought into the fold. You understand we must be careful.	这只是一个开始。我们吸收的人很少。你明白，我们必须小心。
+CS_002_0055_PSO_005	CS_002/0055_PSO	安德鲁·卡特	Only tell me what you wish, and it will be done.	你只要告诉我想要什么，我就一定办到。
+CS_002_0055_PSO_006	CS_002/0055_PSO	贝恩的雇佣兵1	For now we wait. Bane will send word when he needs us.	现在，我们等着。贝恩需要我们的时候，会传话来的。
+CS_002_0060_ITG_001	CS_002/0060_ITG	安德鲁·卡特	Ah. The shadow from his dreams. The one who must be broken. I was told you might come.	啊。他梦中的那个影子。必须被折断的那一个。我听说你可能会来。
+CS_002_0060_ITG_002	CS_002/0060_ITG	蝙蝠侠	You killed a man tonight. Why?	你今晚杀了一个人。为什么？
+CS_002_0060_ITG_003	CS_002/0060_ITG	安德鲁·卡特	He saw. He would speak. We could not allow it.	他看见了。他会说出去。我们不能让这种事发生。
+CS_002_0060_ITG_004	CS_002/0060_ITG	蝙蝠侠	What did he see? What's Bane planning?	他看见了什么？贝恩在计划什么？
+CS_002_0060_ITG_005	CS_002/0060_ITG	安德鲁·卡特	I will say no more.	我不会再说了。
+CS_002_0060_ITG_006	CS_002/0060_ITG	蝙蝠侠	Then we're done talking.	那我们就没什么好谈的了。
+CS_002_0070_RAD_001	CS_002/0070_RAD	蝙蝠侠	Alfred, let the GCPD know that Andrew Carter's been apprehended in connection with the Amusement Mile murder. They can pick him up at my location.	阿尔弗雷德，告诉GCPD，安德鲁·卡特因为游乐区的命案，已经被抓到了。他们可以来我的位置领人。
+CS_002_0070_RAD_002	CS_002/0070_RAD	阿尔弗雷德	Well done, sir. That's one less troublemaker for Gotham to worry about.	干得漂亮，先生。哥谭又少了一个惹麻烦的人。
+CS_003_0010_PSO_001	CS_003/0010_PSO	警官2	Dispatch, this Officer Meyer. We've got a hit and run just outside the precinct. Looks like it might be one of our own.	调度中心，我是迈耶警官。分局门口发生肇事逃逸。看起来可能是我们自己人。
+CS_003_0010_PSO_002	CS_003/0010_PSO	GCPD调度员	Your request has been logged. All available homicide units are out on calls. First one back is yours.	你的请求已登记。所有可用凶案组都出任务去了。第一个回来的就归你们。
+CS_003_0030_KM1_001	CS_003/0030_KM1	蝙蝠侠	Victim is Nate Ramo, a member of the SWAT division. His whole team is currently under investigation by internal affairs. I wonder what he was doing here…	受害者是内特·拉莫，特警分队的成员。他的整个小队都在接受内务部调查。我在想，他在这里干什么……
+CS_003_0040_KM2_001	CS_003/0040_KM2	蝙蝠侠	Looks like he was thrown a considerable distance by the vehicle. I can use the spatter distribution to determine the point of initial impact.	看来他被车撞飞了很远。我可以用血迹喷溅的分布，确定最初撞击的位置。
+CS_003_0050_KM3_001	CS_003/0050_KM3	蝙蝠侠	This is where Ramo was killed. DNA evidence indicates the car was travelling at a high rate of speed. But the angle of spatter shows the driver lost control and the car was weaving. I should review the crime scene - see if anything else was hit.	拉莫就是在这里被杀的。DNA证据表明，那辆车当时速度很快。但血迹喷溅的角度显示，司机失去了控制，车子左摇右晃。我应该回看犯罪现场，看看车子还撞到了什么。
+CS_003_0065_PSO_001	CS_003/0065_PSO	约翰·德马科	We're good fellas. He never made it inside.	没事了，伙计们。他没能走进去。
+CS_003_0065_PSO_002	CS_003/0065_PSO	特警4	We're good?! You took him out in front of the freakin GCPD! They're gonna be all over this. And then they're gonna be all over us!	没事了？！你在他妈的GCPD门口把他干掉了！他们会死咬着这事不放的。然后就会死咬着咱们不放！
+CS_003_0065_PSO_003	CS_003/0065_PSO	约翰·德马科	Relax. With Ramo out of the picture they got nothing. This time next week, we'll all be back at work.	放心吧。拉莫没了，他们什么证据都没有。下礼拜这个时候，咱们就全都回去上班了。
+CS_003_0065_PSO_004	CS_003/0065_PSO	特警4	What if he's got tapes or something? Some kinda written confession? This is bad.	要是他有录音带什么的呢？写了什么认罪书呢？这下糟了。
+CS_003_0065_PSO_005	CS_003/0065_PSO	约翰·德马科	I searched his place after I took him out. It was clean.	我干掉他以后，搜过他的住处。什么都没有。
+CS_003_0065_PSO_006	CS_003/0065_PSO	特警4	He could've stashed stuff somewhere.	他可能把东西藏在别的地方了。
+CS_003_0065_PSO_007	CS_003/0065_PSO	约翰·德马科	And if he did? It's not like he can tell anyone where it is. We just gotta keep our heads down and our mouths shut.	藏了又怎样？他又没法告诉别人在哪。咱们只要低调点，把嘴闭上就行。
+CS_003_0065_PSO_008	CS_003/0065_PSO	特警4	I hope you're right.	但愿你说得对。
+CS_003_0065_PSO_009	CS_003/0065_PSO	约翰·德马科	I *know* I'm right.	我*知道*我说得对。
+CS_003_0070_ITG_001	CS_003/0070_ITG	蝙蝠侠	Why'd you do it, DeMarco? Why'd you kill Ramo?	你为什么要这么做，德马科？你为什么要杀拉莫？
+CS_003_0070_ITG_002	CS_003/0070_ITG	约翰·德马科	IAD didn't have enough to make the charges stick, but the kid got scared. Made a deal and decided to talk. Traitor.	内务部的证据不够，罪名定不下来，可那小子害怕了。跟他们做了交易，决定开口。叛徒。
+CS_003_0070_ITG_003	CS_003/0070_ITG	蝙蝠侠	You'd have been out of jail in a few years on the drug charges. But now? Murder means life.	光是贩毒的罪名，你过几年就能出狱。可现在呢？谋杀就是一辈子。
+CS_003_0070_ITG_004	CS_003/0070_ITG	约翰·德马科	We'll see about that.	走着瞧吧。
+CS_003_0070_ITG_005	CS_003/0070_ITG	蝙蝠侠	With all the evidence I've collected, it won't take long for the jury to convict.	有我收集的这些证据，陪审团用不了多久就会定罪。
+CS_003_0070_ITG_006	CS_003/0070_ITG	约翰·德马科	Funny thing about evidence, it has a tendency to disappear.	证据这东西，说来好笑，它常常会不见。
+CS_003_0070_ITG_007	CS_003/0070_ITG	蝙蝠侠	Not on my watch.	有我在，就不会。
+CS_003_0080_RAD_001	CS_003/0080_RAD	蝙蝠侠	Alfred, let GCPD know that Ramo's murderer has been captured. I'm also sending you a taped confession. We'll bring down the rest of the team with him.	阿尔弗雷德，告诉GCPD，杀害拉莫的凶手抓到了。我也会发给你一段认罪录音。我们会把他小队里的其他人，跟他一起扳倒。
+CS_004_0010_PSO_001	CS_004/0010_PSO	警官4	Dispatch, 4-9.	调度中心，这里是4-9。
+CS_004_0010_PSO_002	CS_004/0010_PSO	GCPD调度员	4-9, go ahead.	4-9，请讲。
+CS_004_0010_PSO_003	CS_004/0010_PSO	警官4	So the fire's almost out, but it looks like we've got a body here. Cause of death currently unknown. Gonna need a forensics team to take a look.	火差不多扑灭了，不过这里好像有一具尸体。目前死因不明。需要取证组来看一看。
+CS_004_0010_PSO_004	CS_004/0010_PSO	GCPD调度员	Copy that. We'll get someone to you. Keep the site secured until they arrive.	收到。我们会派人过去。在他们到达之前，守好现场。
+CS_004_0030_KM1_001	CS_004/0030_KM1	蝙蝠侠	Dental records indicate his name is Alex Cane. He's a small-time arms dealer that frequently works with the Penguin. Cause of death was a gunshot wound to the heart. The fire must have been set in an attempt to cover the killer's tracks.	牙科记录显示，他叫亚历克斯·凯恩。他是个小军火贩子，常跟企鹅人合作。死因是心脏中枪。火一定是有人放的，想掩盖凶手的痕迹。
+CS_004_0040_KM2_001	CS_004/0040_KM2	蝙蝠侠	DNA evidence indicates the killer fired from close range. This suggests the two men knew each other. Maybe it was a deal that went bad.	DNA证据表明，凶手是近距离开的枪。这说明两个人认识。也许是一桩谈崩了的交易。
+CS_004_0050_KM3_001	CS_004/0050_KM3	蝙蝠侠	Interesting. The fire was actually started by the victim. Chemical residue points to an incendiary grenade. Guess an arms dealer always comes prepared. The spread pattern means the killer would have been trapped here, though. But there's no second body. He must have found a way out.	有意思。火其实是受害者自己放的。化学残留物指向一枚燃烧弹。看来军火贩子总是有备而来。不过，从火势蔓延的路线看，凶手应该会被困在这里。可是没有第二具尸体。他一定找到了出路。
+CS_004_0060_KM4_001	CS_004/0060_KM4	蝙蝠侠	The killer made his way up the wall in an attempt to avoid being overcome. I should follow his route and see where it takes me.	凶手为了不被火吞没，爬上了墙。我应该沿着他的路线，看看它通向哪里。
+CS_004_0070_KM5_001	CS_004/0070_KM5	蝙蝠侠	Hmmm. There's no way he could reach that ladder… I should review the crime scene to see how he made his escape.	嗯。他不可能够得到那架梯子……我应该回看犯罪现场，看看他是怎么逃走的。
+CS_004_0080_KM6_001	CS_004/0080_KM6	蝙蝠侠	These prints belong to Qing Lu, one of Penguin's top hitman. Chances are I'll find him at the docks. I wonder what Cane did to deserve this.	这些指纹属于卢青，企鹅人手下的一流杀手之一。我很可能在码头能找到他。我在想，凯恩到底做了什么，落得这个下场。
+CS_004_0085_PSO_001	CS_004/0085_PSO	卢青	So you in or out?	那，你到底干不干？
+CS_004_0085_PSO_002	CS_004/0085_PSO	企鹅人混混2	If Cane's dead like you say, why ain't we heard nothin' bout it?	要是凯恩真像你说的，已经死了，为什么我们什么都没听说？
+CS_004_0085_PSO_003	CS_004/0085_PSO	卢青	Oh don't worry, you will.	哦，别担心，你会听说的。
+CS_004_0085_PSO_004	CS_004/0085_PSO	企鹅人混混2	Yeah? Why? Was you there when he dropped?	是吗？为什么？他倒下的时候，你在场？
+CS_004_0085_PSO_005	CS_004/0085_PSO	卢青	I'm the one that did it.	是我干的。
+CS_004_0085_PSO_006	CS_004/0085_PSO	企鹅人混混1	What?!	什么？！
+CS_004_0085_PSO_007	CS_004/0085_PSO	卢青	Don't gimme that look. Guy was getting lazy and you know it. It's bad for business. But good for us. Someone's gonna have to take his place.	别这么看我。那家伙变懒了，你也知道。这对生意不好。可对咱们有好处。总得有人去顶他的位子。
+CS_004_0085_PSO_008	CS_004/0085_PSO	企鹅人混混2	I dunno... I need to think about it.	我不知道……我得想一想。
+CS_004_0085_PSO_009	CS_004/0085_PSO	卢青	Don't take too long. I got a line of guys that would kill for this gig.	别想太久。我有一大排人等着，为了这份差事，杀人都愿意。
+CS_004_0090_ITG_001	CS_004/0090_ITG	卢青	What do you want?	你想干什么？
+CS_004_0090_ITG_002	CS_004/0090_ITG	蝙蝠侠	Answers. Did Penguin order you to kill Alex Cane?	我要答案。是企鹅人命令你杀亚历克斯·凯恩的吗？
+CS_004_0090_ITG_003	CS_004/0090_ITG	卢青	I don't think so. If anything, Cobblepot's gonna have *me* killed for doing it.	我不这么认为。要说有什么，科波特知道了，会叫人把*我*杀掉。
+CS_004_0090_ITG_004	CS_004/0090_ITG	蝙蝠侠	Then why?	那是为什么？
+CS_004_0090_ITG_005	CS_004/0090_ITG	卢青	I was sick of playing heavy. I figured if Cane, you know, disappeared, I might be able to move up in the world.	我当打手当够了。我想，要是凯恩，那个，不见了，我也许就能往上爬一爬。
+CS_004_0090_ITG_006	CS_004/0090_ITG	蝙蝠侠	You're not moving anywhere now.	现在你哪里都爬不了了。
+CS_004_0100_RAD_001	CS_004/0100_RAD	蝙蝠侠	Alfred, let the GCPD know where they can find Cane's killer. You can forward them all the evidence too.	阿尔弗雷德，告诉GCPD，在哪能找到杀凯恩的凶手。你也可以把所有证据都转给他们。
+CS_004_0100_RAD_002	CS_004/0100_RAD	阿尔弗雷德	It's already done, sir.	已经办好了，先生。
+CS_005_0010_PSO_001	CS_005/0010_PSO	GCPD调度员	Any available homicide unit, please respond to 187 in the Bowery. Officers on scene report victim appears to have fallen from a nearby building.	任何可用的凶案组，请前往包厘街处理一起凶杀案。现场警员报告，受害者似乎是从附近的大楼坠落。
+CS_005_0030_KM1_001	CS_005/0030_KM1	蝙蝠侠	Bryan Murphy. An account manager at the Gotham Merchants Bank. Cause of death: internal injuries sustained on impact. Now I know what happened. Time to find out how and why.	布莱恩·墨菲。哥谭商业银行的客户经理。死因：坠地时造成的内伤。现在我知道出了什么事。该查清楚是怎么发生的，又是为什么。
+CS_005_0040_KM2_001	CS_005/0040_KM2	蝙蝠侠	This blood spatter indicates a high velocity impact. I should check the roof.	这处血迹喷溅说明是高速撞击。我应该去查看屋顶。
+CS_005_0060_KM3_001	CS_005/0060_KM3	蝙蝠侠	Hmmm. Two sets of footprints means the victim wasn't alone. And the scattered paperwork suggests he had a briefcase. I need to find that.	嗯。两组脚印，说明受害者不是一个人。而散落的文件表明，他带着一个公文包。我得找到它。
+CS_005_0070_RAD_002	CS_005/0070_RAD	蝙蝠侠	Alfred? I need the last known location of Robert Hanes. I'll send over everything I've got in case it helps.	阿尔弗雷德？我需要罗伯特·黑恩斯最后已知的位置。我把我有的都发给你，也许能帮上忙。
+CS_005_0070_RAD_003	CS_005/0070_RAD	阿尔弗雷德	No need, sir. I already have a search area. Check your display.	不用了，先生。我已经有搜索范围了。您看一下您的显示屏。
+CS_005_0070_RAD_001	CS_005/0070_RAD	蝙蝠侠	Interesting. There are two sets of fingerprints here. One belongs to the victim. The other to Robert Hanes, a well-known con artist.	有意思。这里有两组指纹。一组属于受害者。另一组属于罗伯特·黑恩斯，一个有名的骗子。
+CS_005_0075_PSO_001	CS_005/0075_PSO	罗伯特·黑恩斯	So what do you think?	那你觉得怎么样？
+CS_005_0075_PSO_002	CS_005/0075_PSO	混混1	I can make the IDs - but you sure it's gonna work?	身份证我能做，可你确定这行得通？
+CS_005_0075_PSO_003	CS_005/0075_PSO	罗伯特·黑恩斯	I've got the account numbers and passwords. If we've got driver's licenses that say we're the guys, then as far as the bank's concerned, we're the guys.	我有账号和密码。只要咱们有写着咱们就是那些人的驾照，在银行看来，咱们就是那些人。
+CS_005_0075_PSO_004	CS_005/0075_PSO	混混1	What if they, uh, recognize one of us?	要是他们，呃，认出咱们中的一个呢？
+CS_005_0075_PSO_005	CS_005/0075_PSO	罗伯特·黑恩斯	I specifically chose clients from out of town. Most of them have never even set foot inside the bank.	我特意挑的是外地客户。他们大多数从来没踏进过那家银行。
+CS_005_0075_PSO_006	CS_005/0075_PSO	混混1	Alright. But if this goes pear-shaped, it's on you.	好吧。不过要是搞砸了，就算你的。
+CS_005_0075_PSO_007	CS_005/0075_PSO	罗伯特·黑恩斯	Relax, guy. I've been doing this a *long* time. And I never make mistakes.	放心吧，老兄。我干这行*很*久了。而且我从来不出错。
+CS_005_0080_ITG_001	CS_005/0080_ITG	罗伯特·黑恩斯	What do you want?!	你想干什么？！
+CS_005_0080_ITG_002	CS_005/0080_ITG	蝙蝠侠	What happened to Bryan Murphy?	布莱恩·墨菲怎么了？
+CS_005_0080_ITG_003	CS_005/0080_ITG	罗伯特·黑恩斯	We had a deal! He gave me the account numbers, I faked being the client, and cleared out the account. In exchange, he gets a cut. It's a con I've run a hundred times. But then he starts to get nervous. Tries to back out.	我们谈好了的！他把账号给我，我假扮那个客户，把账户取空。作为交换，他分一份。这个骗局我干过上百回了。可后来他开始害怕。想退出。
+CS_005_0080_ITG_004	CS_005/0080_ITG	蝙蝠侠	So you threw him off a roof?	所以你把他从屋顶上扔了下去？
+CS_005_0080_ITG_005	CS_005/0080_ITG	罗伯特·黑恩斯	I couldn't risk him warning the bank. Or going to the cops. I had to protect my interests!	我不能冒险让他去提醒银行。或者去找警察。我得保护我的利益！
+CS_005_0080_ITG_006	CS_005/0080_ITG	蝙蝠侠	And how'd that work out for you?	那你的办法，管用了吗？
+CS_005_0090_RAD_001	CS_005/0090_RAD	蝙蝠侠	Alfred, contact the GCPD and let them know Bryan Murphy's killer has been apprehended. Send over the evidence as well.	阿尔弗雷德，联系GCPD，告诉他们，杀害布莱恩·墨菲的凶手抓到了。证据也发过去。
+CS_005_0090_RAD_002	CS_005/0090_RAD	阿尔弗雷德	Consider it done, sir!	包在我身上，先生！
+CS_006_0010_PSO_001	CS_006/0010_PSO	警官5	Dispatch, this is Officer Franklin. Go ahead and let homicide know that the Park Row crime scene has been secured. Oh, and tell 'em to bring a second meat wagon. We've got two D.B.s down here.	调度中心，我是富兰克林警官。告诉凶案组，公园街的犯罪现场已经封锁好了。哦，叫他们再带一辆运尸车来。我们这里有两具尸体。
+CS_006_0030_KM1_001	CS_006/0030_KM1	蝙蝠侠	This is Horace Riley: heir to the Riley mining empire. Odd. He still has his wallet and watch.	这是霍勒斯·莱利，莱利矿业帝国的继承人。奇怪。他的钱包和手表都还在。
+CS_006_0040_KM2_001	CS_006/0040_KM2	蝙蝠侠	Clarissa Rodriguez: Riley propose to her just weeks ago. Socialite and activist. Even though it's worth a fortune, her necklace wasn't taken. This wasn't a robbery.	克拉丽莎·罗德里格斯：莱利几个礼拜前才向她求过婚。社交名媛，也是社会活动家。虽然她的项链值一大笔钱，却没有被拿走。这不是抢劫。
+CS_006_0050_KM3_001	CS_006/0050_KM3	蝙蝠侠	The reconstruction indicates Horace's lung was punctured. He drowned in his own blood. Clarissa took a single shot to the heart. Death was instantaneous. Both shots were from an automatic. Finding the casings will let me identify the killer.	现场重建表明，霍勒斯的肺被打穿了。他被自己的血淹死了。克拉丽莎心脏中了一枪。当场死亡。两枪都是自动手枪打的。找到弹壳，我就能认出凶手。
+CS_006_0060_KM4_001	CS_006/0060_KM4	蝙蝠侠	Looks like he tried to clean up after himself. But one of the casings fell through this grate, I can check it for prints.	看来他想收拾掉自己的痕迹。但有一枚弹壳，从这道格栅掉下去了，我可以检查它有没有指纹。
+CS_006_0070_RAD_002	CS_006/0070_RAD	蝙蝠侠	Alfred? I need a location on Ian Chase.	阿尔弗雷德？我需要伊恩·蔡斯的位置。
+CS_006_0070_RAD_003	CS_006/0070_RAD	阿尔弗雷德	Isn't that the fellow from your Halloween party? As I recall, you had to throw him out. Is he troubling Miss Rodriguez again?	那不是您万圣节派对上的那个家伙吗？我记得，您不得不把他赶了出去。他又在骚扰罗德里格斯小姐了？
+CS_006_0070_RAD_004	CS_006/0070_RAD	蝙蝠侠	She's dead. Horace too.	她死了。霍勒斯也是。
+CS_006_0070_RAD_005	CS_006/0070_RAD	阿尔弗雷德	Oh dear. I suppose we should have seen this coming.	哦，天哪。我想，我们应该早就料到的。
+CS_006_0070_RAD_006	CS_006/0070_RAD	蝙蝠侠	The location, Alfred?	他的位置呢，阿尔弗雷德？
+CS_006_0070_RAD_007	CS_006/0070_RAD	阿尔弗雷德	Sent, sir. And my condolences as well.	已发送，先生。也请您节哀。
+CS_006_0075_PSO_001	CS_006/0075_PSO	黑面具混混1	You gotta leave town, man. They're gonna know it was you.	你得离开这座城市，老兄。他们会知道是你干的。
+CS_006_0075_PSO_002	CS_006/0075_PSO	伊恩·蔡斯	They can know it. But they can't PROVE it. And that's what matters.	他们可以知道。但他们没法“证明”。而那才是要紧的。
+CS_006_0075_PSO_003	CS_006/0075_PSO	黑面具混混1	What makes you so sure?	你怎么那么肯定？
+CS_006_0075_PSO_004	CS_006/0075_PSO	伊恩·蔡斯	I've been planning this for awhile. Covered every angle.	我计划了好久了。每个细节都想到了。
+CS_006_0075_PSO_005	CS_006/0075_PSO	黑面具混混1	I don't know... The cops have all kinds of tools. Real sci-fi stuff. Laser beams and powders and sometimes even psychics! Don't you watch TV?	我不知道……警察有各种各样的手段。真的是科幻片里那种。激光、粉末，有时候甚至还请通灵的人！你不看电视吗？
+CS_006_0075_PSO_006	CS_006/0075_PSO	伊恩·蔡斯	Life isn't like it is on TV. You don't get to live happily ever after with the woman you love. Instead, she leaves you for your best friend!	生活跟电视上不一样。你不会和你爱的女人从此过上幸福的生活。反而，她会为了你最好的朋友离开你！
+CS_006_0075_PSO_007	CS_006/0075_PSO	黑面具混混1	Sorry man... Didn't mean to bring it all back.	对不起，老兄……我不是想让你再想起这些。
+CS_006_0075_PSO_008	CS_006/0075_PSO	伊恩·蔡斯	It's fine, it's fine. Just give me a minute.	没事，没事。给我一分钟就好。
+CS_006_0080_ITG_001	CS_006/0080_ITG	伊恩·蔡斯	What do you think you're doing?! Do you know who I am!?	你以为你在干什么？！你知道我是谁吗！？
+CS_006_0080_ITG_002	CS_006/0080_ITG	蝙蝠侠	I know *exactly* who you are. You didn't do it for money, you didn't even do it for love.	我*完全*知道你是谁。你不是为了钱，你甚至也不是为了爱。
+CS_006_0080_ITG_003	CS_006/0080_ITG	伊恩·蔡斯	You're... choking... me... I... Can't... breathe....	你……掐着……我……我……喘……不过气……
+CS_006_0080_ITG_004	CS_006/0080_ITG	蝙蝠侠	Not out of jealousy, not out of anger, you did it because you're a small, selfish, malicious…	不是因为嫉妒，也不是因为愤怒，你这么做，是因为你是个渺小、自私、恶毒的……
+CS_006_0080_ITG_005	CS_006/0080_ITG	阿尔弗雷德	Sir? Is everything all right? Your vital signs are rather erratic.	先生？一切都好吗？您的生命体征相当不稳定。
+CS_006_0080_ITG_006	CS_006/0080_ITG	伊恩·蔡斯	What... the hell's... wrong with you?!	你……到底……有什么毛病？！
+CS_006_0090_RAD_001	CS_006/0090_RAD	蝙蝠侠	Alfred, let the GCPD know that Ian Chase has been apprehended. I'm also sending you the evidence I collected.	阿尔弗雷德，告诉GCPD，伊恩·蔡斯抓到了。我也把收集到的证据发给你。
+CS_006_0090_RAD_002	CS_006/0090_RAD	阿尔弗雷德	Certainly, sir. And might I recommend you be on your way? No need to spend any more time there, hmm?	当然，先生。我能不能建议您尽快离开？没必要在那里再多待了，是不是？
+CS_001_0020_PST_001	CS_001/0020_PST	蝙蝠侠	According to the police report, the victim died from a single gunshot wound to the chest. But who killed him? And why? Examining the body should provide a lead.	根据警方报告，受害者死于胸部的一处枪伤。但是谁杀了他？又是为什么？检查尸体，应该能找到线索。
+CS_002_0020_PST_001	CS_002/0020_PST	蝙蝠侠	The police claim they have no leads. But there has to be something here. What didn't they see?	警方声称没有线索。但这里一定有什么。他们漏看了什么？
+CS_002_0045_PST_001	CS_002/0045_PST	蝙蝠侠	The prints belong to Andrew Carter. He has a pretty lengthy record, but nothing that indicates this level of violence. Notes indicate he's been suffering paranoid delusions. Guess he finally lost control.	指纹属于安德鲁·卡特。他的前科很长，但没有任何迹象显示，他有这么强的暴力倾向。记录说，他患有偏执妄想症。看来他最后还是失控了。
+CS_003_0020_PST_001	CS_003/0020_PST	蝙蝠侠	A hit and run just outside GCPD? This was no accident.	GCPD门口的肇事逃逸？这不是意外。
+CS_003_0060_PST_001	CS_003/0060_PST	蝙蝠侠	Chemical analysis indicates a specific brand of paint. That narrows down the make and model of the car. And cross-referencing these specs with a list of his team members returns a single name: John DeMarco. Time to pay him a visit.	化学分析检出了一种特定品牌的车漆。这就能缩小车的品牌和型号范围。再把这些规格跟他的队友名单交叉比对，只有一个名字：约翰·德马科。该去拜访他了。
+CS_004_0020_PST_001	CS_004/0020_PST	蝙蝠侠	The fire damage is going to make evidence collection difficult. I should start by identifying the victim.	火灾造成的破坏，会让证据很难收集。我应该先确认受害者的身份。
+CS_005_0020_PST_001	CS_005/0020_PST	蝙蝠侠	The police know the victim fell from a nearby building, but there's not much else in the file. His identity might shed some light on things.	警方知道受害者是从附近的大楼坠落的，但档案里别的东西不多。他的身份，也许能让人看出点眉目。
+CS_005_0050_PST_001	CS_005/0050_PST	蝙蝠侠	The railing here is broken. Was it an accident or was he pushed?	这里的栏杆断了。是意外，还是有人把他推下去的？
+CS_006_0020_PST_001	CS_006/0020_PST	蝙蝠侠	Two victims, both shot dead. I know them.	两名受害者，都是中枪身亡。我认识他们。
+CS_006_0065_PST_001	CS_006/0065_PST	蝙蝠侠	Those prints… I know who did this.	那些指纹……我知道是谁干的了。

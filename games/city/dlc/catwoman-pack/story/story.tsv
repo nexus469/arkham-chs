@@ -1,0 +1,279 @@
+id	scene	speaker	en	zh
+0_CW_Intro/0	视频 0_CW_Intro	双面人混混	Look what I found!	看看我找到了什么！
+0_CW_Intro/1	视频 0_CW_Intro	双面人混混	Don't touch it, man. He'll kill you!	别碰，伙计。他会宰了你的！
+0_CW_Intro/2	视频 0_CW_Intro	双面人混混	How long till the Boss gets here?	老大还要多久才到？
+0_CW_Intro/3	视频 0_CW_Intro	双面人混混	He'll be here.	他会来的。
+0_CW_Intro/4	视频 0_CW_Intro	双面人混混	Riley said he saw the Bat. Is he here too?	莱利说他看见那只蝙蝠了。他也在这儿？
+0_CW_Intro/5	视频 0_CW_Intro	双面人混混	In Arkham City? Why would he come here? You guys just need to chill the hell out.	在阿卡姆之城？他来这儿干吗？你们几个，都他妈放松点儿。
+0_CW_Intro/6	视频 0_CW_Intro	双面人混混	It's Batman!	是蝙蝠侠！
+0_CW_Intro/7	视频 0_CW_Intro	双面人混混	What the hell?!	搞什么？！
+0_CW_Intro/8	视频 0_CW_Intro	猫女	Sorry to disappoint you, boys.	不好意思，让你们失望了，小伙子们。
+CH0_CATWOMAN_INTRO_08	SEQUENCE/CH0_CATWOMAN_INTRO	猫女	It's just little ol' me.	不过是小女子我嘛。
+CH0_CATWOMAN_OUTRO_01	SEQUENCE/CH0_CATWOMAN_OUTRO	猫女	Try and get one over on me, will you, Harv? I don't think so.	你想耍我，哈维？没门儿。
+CH0_CATWOMAN_OUTRO_04	SEQUENCE/CH0_CATWOMAN_OUTRO	双面人	Get your filthy paws off that, now.	把你的脏爪子从那上面拿开，快。
+CH0_CATWOMAN_OUTRO_05	SEQUENCE/CH0_CATWOMAN_OUTRO	双面人	I think you should do as he says.	我看你最好照他说的做。
+CW2_intro_mono_01	CHAR_CATWOMAN/CW2_intro_mono	猫女	Sounds like the detective will be busy with the Joker for a while. Good.	听起来，那位侦探要在小丑那儿忙上一阵子了。很好。
+CW2_intro_mono_02	CHAR_CATWOMAN/CW2_intro_mono	猫女	Gives this kitten some time to play.	正好给我这只小猫一点玩耍的时间。
+CW2_intro_mono_03	CHAR_CATWOMAN/CW2_intro_mono	猫女	So, what next? Help tall, brooding, and handsome, or help myself to all the loot Professor Strange has locked up in that vault of his?	那么，接下来呢？是去帮那位高大阴郁的帅哥，还是把斯特兰奇教授锁在金库里的宝贝，都归我自己？
+CW2_intro_mono_04	CHAR_CATWOMAN/CW2_intro_mono	猫女	I know, difficult choice, right?	我知道，真难选，对吧？
+CW2_intro_mono_06	CHAR_CATWOMAN/CW2_intro_mono	猫女	Hmmm, what will it be? Find Croc and have him rip a hole into the vault? Ask Penguin for some explosives? Not my style. I always prefer a woman's touch in these situations.	嗯，选什么好呢？去找杀手鳄，让他在金库上撕个窟窿？跟企鹅人要点炸药？不是我的风格。这种场合，我一向更喜欢女人的手法。
+CW2_intro_mono_07	CHAR_CATWOMAN/CW2_intro_mono	猫女	Stay where you are, Ivy. I'm coming to get you.	待着别动，毒藤女。我来找你了。
+CHURCH_LETMEIN_01	SIDE_CAT/CHURCH_LETMEIN	猫女	Let me in!	让我进去！
+CHURCH_LETMEIN_02	SIDE_CAT/CHURCH_LETMEIN	艾迪·伯洛	Sorry, lady, church is closed.	对不起，小姐，教堂不开放。
+CHURCH_LETMEIN_03	SIDE_CAT/CHURCH_LETMEIN	猫女	Well that's just plain rude.	哎，真没礼貌。
+CAT_GOTO_IVY_01	SEQUENCE/CAT_GOTO_IVY	猫女	Hello? Ivy? You here?	有人吗？毒藤女？你在吗？
+CAT_GOTO_IVY_02	SEQUENCE/CAT_GOTO_IVY	毒藤女	You shouldn't have come here!	你不该来这儿！
+CAT_GOTO_IVY_04	SEQUENCE/CAT_GOTO_IVY	猫女	Oh, c'mon. You're not seriously going to hold that against me forever, are you?	哎，得了吧。你不会真要为那件事记恨我一辈子吧？
+CAT_GOTO_IVY_05	SEQUENCE/CAT_GOTO_IVY	毒藤女	You killed them all.	你把它们全害死了。
+CAT_GOTO_IVY_06	SEQUENCE/CAT_GOTO_IVY	猫女	They were just flowers, Ivy. I'll buy you some new ones. I know a place that...	不过是几朵花嘛，毒藤女。我给你买新的。我知道有个地方……
+CAT_GOTO_IVY_07	SEQUENCE/CAT_GOTO_IVY	猫女	C'mon, Red. Can't we just...	别这样，小红。咱们就不能……
+CAT_GOTO_IVY_10	SEQUENCE/CAT_GOTO_IVY	猫女	Oh, for the love of...	哦，我的老天……
+CAT_GOTO_IVY_11	SEQUENCE/CAT_GOTO_IVY	猫女	Hey, Pammy, here's an idea! If you want a boyfriend, how about trying the dating route? Beats this voodoo crap.	嘿，小帕，我有个主意！你要是想要男朋友，不如试试去约会？总比搞这套巫术强。
+CAT_IVY_1_01	SEQUENCE/CAT_IVY_1	猫女	Look, Red, I just need your help.	听着，小红，我只是需要你帮忙。
+CAT_IVY_1_02	SEQUENCE/CAT_IVY_1	毒藤女	Never!	休想！
+CAT_IVY_1_03	SEQUENCE/CAT_IVY_1	猫女	Not again.	又来了。
+CAT_IVY_1_04	SEQUENCE/CAT_IVY_1	毒藤女	You've got some nerve, Selina.	你胆子可真不小，瑟琳娜。
+CW2_Round2_over_01	CHAR_CATWOMAN/CW2_Round2_over	猫女	Are we done yet, Ivy? I just want to talk. That's all.	我们打完了没有，毒藤女？我只想谈谈。没别的。
+CW2_Round2_over_02	CHAR_CATWOMAN/CW2_Round2_over	毒藤女	If you're still breathing, it's not over.	你只要还有口气，就没完。
+CW2_Round2_over_03	CHAR_CATWOMAN/CW2_Round2_over	猫女	She's consistent. I'll give her that.	她倒是始终如一。这点我得承认。
+CAT_IVY_2_02	SEQUENCE/CAT_IVY_2	猫女	Are we not done yet, Ivy? I told you, that thing with the flowers wasn't my fault. You know it, I know it.	咱们还没闹完吗，毒藤女？我跟你说过了，那些花的事不怪我。你知道，我也知道。
+CAT_IVY_2_03	SEQUENCE/CAT_IVY_2	毒藤女	You should have watered them. You said you would water them. Now there's only one left and Strange has it, sealed in his vault.	你该给它们浇水的。你说过你会浇的。现在只剩一株了，还在斯特兰奇手里，锁在他的金库里。
+CAT_IVY_2_04	SEQUENCE/CAT_IVY_2	猫女	Well, in that case, I think we can strike a deal. I need a way into his vault and I think you're just the girl to help. If you get me in there, I'll get your plant. Deal?	哦，既然这样，我看咱们可以做笔交易。我得进他的金库，我看你正好能帮上忙。你把我弄进去，我把你的植物带出来。成交？
+CAT_IVY_2_05	SEQUENCE/CAT_IVY_2	毒藤女	I should kill you.	我该杀了你。
+CAT_IVY_2_08	SEQUENCE/CAT_IVY_2	毒藤女	FINE!	行吧！
+CAT_IVY_2_09	SEQUENCE/CAT_IVY_2	猫女	No kiss? I'm kind of disappointed.	不亲一个？我有点失望呢。
+CAT_IVY_2_10	SEQUENCE/CAT_IVY_2	毒藤女	OUT! NOW!	出去！马上！
+CW3_vault_mono_01	CHAR_CATWOMAN/CW3_vault_mono	猫女	OK, there's the vault. Looks like a standard 3 card security protocol.	好，金库就在那儿。看着是标准的三卡安保。
+CW3_vault_mono_02	CHAR_CATWOMAN/CW3_vault_mono	猫女	Really, you'd think these people would have learned by now.	真是的，这些人怎么就学不乖呢。
+CW3_vault_mono_03	CHAR_CATWOMAN/CW3_vault_mono	猫女	Hopefully, the keys are down there, deep in the pockets of those TYGER guards.	但愿钥匙就在下面，揣在那些TYGER守卫的口袋深处。
+CW3_vault_mono_04	CHAR_CATWOMAN/CW3_vault_mono	猫女	I'll need to be quick and stay out of sight. One wrong move and the failsafes will trigger and that vault will locked down: permanently.	我得动作快，还不能让人看见。走错一步，就会触发自动保护，金库也会锁死：永远锁死。
+Guards_by_vault_01	SIDE_CAT/Guards_by_vault	TYGER守卫1	What's going on?	怎么回事？
+Guards_by_vault_02	SIDE_CAT/Guards_by_vault	TYGER守卫2	Someone's opening the vault.	有人在开金库。
+Guards_by_vault_03	SIDE_CAT/Guards_by_vault	TYGER守卫1	Is this a drill?	是演习吗？
+Guards_by_vault_04	SIDE_CAT/Guards_by_vault	TYGER守卫2	If it is, no one told us. Listen up! The room is hot. Spread out and search for intruders. No prisoners. Move!	就算是，也没人通知我们。听好了！房里有人。散开，搜查入侵者。不留活口。快！
+Guards_by_vault_05	SIDE_CAT/Guards_by_vault	TYGER守卫1	I don't like this. Do you think it's Batman?	我不喜欢这样。你觉得是蝙蝠侠吗？
+Guards_by_vault_06	SIDE_CAT/Guards_by_vault	TYGER守卫2	I hope not. We've got special orders for him. With any luck, it's just some Arkham scum trying to get rich. We can have a little fun with them.	但愿不是。他那边我们另有命令。运气好的话，就是哪个想发财的阿卡姆人渣。咱们可以拿他们找点乐子。
+Batman_Joker_spotted_01	SIDE_CAT/Batman_Joker_spotted	TYGER守卫1	This is TYGER 54. We have confirmation that target is in the Steel Mill. I repeat: Batman is in the Steel Mill.	这里是TYGER 54。已确认目标在钢铁厂内。重复：蝙蝠侠在钢铁厂内。
+Batman_Joker_spotted_02	SIDE_CAT/Batman_Joker_spotted	雨果·斯特兰奇	Good. Make it our first target. Protocol Ten will wipe both the Batman and the Joker from this earth.	很好。把那里定为我们的首个目标。十号协议会把蝙蝠侠和小丑一并从世上抹去。
+Batman_Joker_spotted_03	SIDE_CAT/Batman_Joker_spotted	TYGER守卫1	Target is set.	目标已设定。
+Batman_Joker_spotted_04	SIDE_CAT/Batman_Joker_spotted	雨果·斯特兰奇	Then let Protocol Ten commence.	那么，十号协议开始吧。
+Batman_Joker_spotted_05	SIDE_CAT/Batman_Joker_spotted	TYGER守卫1	Understood.	明白。
+Batman_Joker_spotted_06	SIDE_CAT/Batman_Joker_spotted	TYGER守卫1	Commencing in 3...	倒计时3……
+Batman_Joker_spotted_07	SIDE_CAT/Batman_Joker_spotted	TYGER守卫1	2...	2……
+Batman_Joker_spotted_08	SIDE_CAT/Batman_Joker_spotted	TYGER守卫1	1...	1……
+CH6_tyger_at_hole_01	SIDE_CAT/CH6_tyger_at_hole	TYGER守卫3	Call it in.	向上面报告。
+CH6_tyger_at_hole_02	SIDE_CAT/CH6_tyger_at_hole	TYGER守卫1	TYGER command. We're in sector 2. We were attacked. The vault is compromised. We believe the attacker was Poison Ivy. Over.	TYGER指挥部。我们在2号区。我们遭到了攻击。金库已被攻破。我们认为袭击者是毒藤女。完毕。
+CH6_tyger_at_hole_03	SIDE_CAT/CH6_tyger_at_hole	TYGER守卫4	Roger that TYGER 87. Hold your position and await orders. Over.	收到，TYGER 87。原地待命。完毕。
+CH6_tyger_at_hole_04	SIDE_CAT/CH6_tyger_at_hole	TYGER守卫1	Affirmative.	收到。
+CH6_tyger_at_hole_05	SIDE_CAT/CH6_tyger_at_hole	TYGER守卫3	Set up a perimeter. Protect the entrance.	建立警戒线。守住入口。
+Ch6_vault_intro_01	SIDE_CAT/Ch6_vault_intro	雨果·斯特兰奇	It appears we have caught our intruder. Teach her a lesson.	看来我们抓到入侵者了。给她点教训。
+Ch6_vault_intro_02	SIDE_CAT/Ch6_vault_intro	雨果·斯特兰奇	Oh, tonight just keeps getting better. Batman will soon be dead and now I have you too, Miss Kyle.	哦，今晚真是好事连连。蝙蝠侠马上就要死了，现在连你也落到了我手里，凯尔小姐。
+CH6_vault_01	SIDE_CAT/CH6_vault	猫女	Looks like this kitten's got the cream.	看来这只小猫偷到腥了。
+Strange_lockdown_01	SIDE_CAT/Strange_lockdown	雨果·斯特兰奇	The vault has been compromised. Shut it down.	金库被攻破了。封锁金库。
+Strange_lockdown_02	SIDE_CAT/Strange_lockdown	雨果·斯特兰奇	Lock down all access to the vault. It appears we have an intruder.	封锁金库的所有出入口。看来我们这儿有入侵者。
+Batdown_01	SIDE_CAT/Batdown	TYGER守卫3	All units. We have visual confirmation. The Steel Mill is hit. Batman is down, I repeat Batman is down.	所有单位注意。已目视确认。钢铁厂被击中。蝙蝠侠倒下了，重复，蝙蝠侠倒下了。
+Batdown_02	SIDE_CAT/Batdown	雨果·斯特兰奇	Good. Wait until Protocol Ten has completed and send out a squad to retrieve the Batman's body.	很好。等十号协议完成，派一支小队去取回蝙蝠侠的尸体。
+Batdown_03	SIDE_CAT/Batdown	TYGER守卫3	Understood, sir.	明白，长官。
+CH6_Dilemma_01	SIDE_CAT/CH6_Dilemma	猫女	You can do it. Just walk right out of here and leave him. It's easy.	你能做到的。从这儿走出去，丢下他。很简单。
+CH6_Dilemma_02	SIDE_CAT/CH6_Dilemma	猫女	It's not like he'll die, it's Batman, right?	他又不会死，他可是蝙蝠侠，对吧？
+CH6_Dilemma_03	SIDE_CAT/CH6_Dilemma	猫女	Since when did you grow a conscience?	你什么时候长出良心来了？
+CH6_Dilemma_04	SIDE_CAT/CH6_Dilemma	猫女	Screw him.	去他的。
+CATsaveBAT_01	SEQUENCE/CATsaveBAT	猫女	Well, what do we have here?	哎哟，瞧瞧这是什么？
+CATsaveBAT_03	SEQUENCE/CATsaveBAT	猫女	Figured you could use my help.	我猜你可能需要我帮忙。
+CATsaveBAT_04	SEQUENCE/CATsaveBAT	蝙蝠侠	You're right, I think I chipped a nail back there.	你说得对，刚才我好像把指甲弄劈了。
+CATsaveBAT_05alt	SEQUENCE/CATsaveBAT	猫女	You stick with the brooding, I'll handle the wisecracks.	你负责板着脸就好，俏皮话归我来说。
+CATsaveBAT_06	SEQUENCE/CATsaveBAT	猫女	I guess we both know what Protocol Ten is now, right? If you're planning on stopping it, you need to hurry.	现在咱们都知道十号协议是什么了，对吧？你要是打算阻止它，就得抓紧。
+CATmeetBAT_01-3	SEQUENCE/CATmeetBAT	猫女	Just couldn't keep away, huh? Can't say I blame you.	就是忍不住要回来，是吧？我也不能怪你。
+CATmeetBAT_02	SEQUENCE/CATmeetBAT	蝙蝠侠	There's still work to do here in Arkham City.	阿卡姆之城里还有事要做。
+CATmeetBAT_03-2	SEQUENCE/CATmeetBAT	猫女	Good luck with that. Some enterprising individuals decided to help themselves to my things. I intend to get it all back.	那祝你好运。有几位很有干劲的家伙，擅自拿走了我的东西。我打算全拿回来。
+Tunnel_collapse_01	SIDE_CAT/Tunnel_collapse	猫女	Great. See what I give up for you, Batman. You'd better not be dead already.	好极了。看看我为你放弃了什么，蝙蝠侠。你最好还没死。
+Underground_shake_01	SIDE_CAT/Underground_shake	猫女	Good girl, Ivy. I can always count on you to make the earth move. I guess you're tunneling into Strange's vault below ground.	真乖，毒藤女。要让大地震一震，找你准没错。看来你正从地底下挖进斯特兰奇的金库。
+CH6_cw_ivy_chat_01	SIDE_CAT/CH6_cw_ivy_chat	毒藤女	I told you to go!	我叫你走！
+CH6_cw_ivy_chat_02	SIDE_CAT/CH6_cw_ivy_chat	猫女	C'mon, Pam. It's me. I told you I'd find your plants.	别这样嘛，帕梅拉。是我啊。我说过我会找到你的植物的。
+CH6_cw_ivy_chat_03	SIDE_CAT/CH6_cw_ivy_chat	毒藤女	You're lucky I haven't expanded the spores in your lungs to choke you to death. Leave. Now.	我没让你肺里的孢子胀开，把你活活憋死，算你走运。走。马上。
+CH8b_ivy_chat_01	SIDE_CAT/CH8b_ivy_chat	毒藤女	Where have you been? Where is my... You haven't got it, have you?	你去哪儿了？我的……在哪儿？你没拿到，对不对？
+CH8b_ivy_chat_02	SIDE_CAT/CH8b_ivy_chat	猫女	Yeah, about that... Look, red, it wasn't my fault. Strange didn't...	是啊，说到这个……听着，小红，不怪我。是斯特兰奇没……
+CH8b_ivy_chat_03	SIDE_CAT/CH8b_ivy_chat	毒藤女	I'll kill him!	我要杀了他！
+CH8b_ivy_chat_04	SIDE_CAT/CH8b_ivy_chat	猫女	Be my guest.	请便。
+CH8b_ivy_chat_05	SIDE_CAT/CH8b_ivy_chat	毒藤女	I'll kill all of you!	我要把你们全杀了！
+CH8b_ivy_chat_06	SIDE_CAT/CH8b_ivy_chat	猫女	OK then. I think I'll be going now.	好吧。我看我该走了。
+CH8b_ivy_chat_07	SIDE_CAT/CH8b_ivy_chat	毒藤女	Yes go! Join the rest of the meat. I'll destroy them all. First Strange, then Gotham. No one will be safe.	好啊，走吧！去跟剩下的那些肉待在一起。我要把他们全毁掉。先是斯特兰奇，然后是哥谭。谁也别想安全。
+Thugs_outside_apart_01	SIDE_CAT/Thugs_outside_apart	囚犯8	Is she dead?	她死了吗？
+Thugs_outside_apart_05	SIDE_CAT/Thugs_outside_apart	囚犯9	Hang on! She's wakin' up!	等等！她醒了！
+Thugs_outside_apart_06	SIDE_CAT/Thugs_outside_apart	囚犯8	Damn it! What are we gonna do?	该死！咱们怎么办？
+Thugs_outside_apart_07	SIDE_CAT/Thugs_outside_apart	囚犯9	Kill her again!	再杀她一次！
+TF_thugs_search_for_apart_01	SIDE_CAT/TF_thugs_search_for_apart	囚犯10	How are we supposed to find out where she lives anyway?	她住哪儿，咱们怎么找得到啊？
+TF_thugs_search_for_apart_02	SIDE_CAT/TF_thugs_search_for_apart	囚犯6	Two-Face said she lives somewhere near here.	双面人说她就住这附近。
+TF_thugs_search_for_apart_03	SIDE_CAT/TF_thugs_search_for_apart	囚犯10	So what? How does he know?	那又怎么样？他怎么知道？
+TF_thugs_search_for_apart_04	SIDE_CAT/TF_thugs_search_for_apart	囚犯6	How am I supposed to know. I don't question the boss. You shouldn't either.	我怎么知道他怎么知道。我可不质疑老大。你也别。
+TF_thugs_search_for_apart_05	SIDE_CAT/TF_thugs_search_for_apart	囚犯10	I know, I know. How come he's so pissed all of a sudden anyway?	知道了，知道了。他怎么突然发这么大火啊？
+TF_thugs_search_for_apart_06	SIDE_CAT/TF_thugs_search_for_apart	囚犯6	Oh, I dunno. Maybe it's because Catwoman left him hanging over that acid tank?	哦，我哪知道。没准是因为猫女把他吊在了酸液缸上面？
+TF_thugs_search_for_apart_07	SIDE_CAT/TF_thugs_search_for_apart	囚犯10	Really?	真的？
+TF_thugs_search_for_apart_08	SIDE_CAT/TF_thugs_search_for_apart	囚犯6	Yeah. He had her just where he wanted her and the bitch broke free.	真的。他本来都把她捏在手心里了，结果那贱人挣脱了。
+TF_thugs_search_for_apart_09	SIDE_CAT/TF_thugs_search_for_apart	囚犯10	Seriously? How come I miss all this stuff?	真的啊？这种事怎么我老是错过？
+TF_thugs_search_for_apart_10	SIDE_CAT/TF_thugs_search_for_apart	囚犯6	Maybe it's because you spend half your life eating that crap in those tins, and the other half on the crapper.	没准是因为你半辈子都在吃那些罐头里的破玩意儿，另外半辈子都在蹲厕所。
+TF_thugs_search_for_apart_11	SIDE_CAT/TF_thugs_search_for_apart	囚犯10	Yeah, there's something wrong with it.	是啊，那东西是有毛病。
+TF_thugs_search_for_apart_12	SIDE_CAT/TF_thugs_search_for_apart	囚犯6	Then here's an idea. Stop eating it and find out where Catwoman's been hiding.	那我给你出个主意。别吃了，去找找猫女躲在哪儿。
+TF_intro1_01	SIDE_CAT/TF_intro1	双面人	She won't dare come back here.	她不敢回来的。
+TF_intro1_02	SIDE_CAT/TF_intro1	双面人	Oh, she'll dare. She'll come straight back here for her pretty little things, and when she does, I want you guys to blow that bitch apart!	哦，她敢。她会直接回来找她那些漂亮的小玩意儿，等她一来，我要你们把那贱人轰成碎片！
+TF_intro1_03	SIDE_CAT/TF_intro1	囚犯6	I'm looking forward to it, sir.	我都等不及了，先生。
+TF_intro1_04	SIDE_CAT/TF_intro1	双面人	Good! This is our chance for glory! Word is Joker's dead and we all saw what happened to the runt that used to run this place!	很好！这是我们大显身手的机会！听说小丑死了，而以前管这儿的那个小矮子是什么下场，咱们都看见了！
+TF_intro1_05	SIDE_CAT/TF_intro1	双面人	We are the future of Arkham! We are the future of Gotham!	我们就是阿卡姆的未来！我们就是哥谭的未来！
+TF_intro1_06	SIDE_CAT/TF_intro1	双面人	No one will dare stand up to us.	谁也不敢跟我们作对。
+TF_intro1_07	SIDE_CAT/TF_intro1	双面人	Because if they do, we'll cut them in two!	因为他们要是敢，我们就把他们劈成两半！
+TF_shes_here_01	SIDE_CAT/TF_shes_here	双面人	I told you she'd be here! Kill her! Kill her!	我跟你们说过她会来的！杀了她！杀了她！
+TF_shes_here_02	SIDE_CAT/TF_shes_here	双面人	Find her! Don't let her get to us!	找到她！别让她靠近我们！
+TF_shes_here_03	SIDE_CAT/TF_shes_here	双面人	She's here! I told you she'd come! Get her!	她来了！我跟你们说过她会来的！抓住她！
+TF_shes_here_04	SIDE_CAT/TF_shes_here	双面人	Find her and skin that cat-bitch!	找到她，把那只贱猫的皮剥下来！
+TF_shes_here_05	SIDE_CAT/TF_shes_here	双面人	Find the bitch. Don't let her get away again!	找到那贱人。别再让她跑了！
+TWOFACE_END_01	SEQUENCE/TWOFACE_END	双面人	No!	不！
+TWOFACE_END_02	SEQUENCE/TWOFACE_END	猫女	Sorry, Harv. This really isn't your night, is it?	抱歉啦，哈维。今晚你真是不走运，对吧？
+TWOFACE_END_03	SEQUENCE/TWOFACE_END	猫女	Now, tell me where you've hidden the rest of my stuff, or I'll even out the other side of your face.	好了，告诉我，我剩下的东西藏在哪儿，不然我就把你另外半边脸也弄成一样的。
+TWOFACE_END_04	SEQUENCE/TWOFACE_END	双面人	I only took half. The rest I gave away. I win, bitch.	我只拿了一半。剩下的我都送人了。我赢了，贱人。
+TWOFACE_END_05	SEQUENCE/TWOFACE_END	猫女	Enough with the two's already.	别再跟我玩你那套“二”了。
+TWOFACE_END_06	SEQUENCE/TWOFACE_END	猫女	It just keeps getting you into trouble.	它老是给你惹麻烦。
+TWOFACE_END2_01	SEQUENCE/TWOFACE_END2	双面人	What are you waiting for? Help me!	你还等什么？来帮我啊！
+TWOFACE_END2_03	SEQUENCE/TWOFACE_END2	囚犯1	Yeah, screw this!	得了吧，我不干了！
+TWOFACE_END2_04	SEQUENCE/TWOFACE_END2	猫女	Always works.	每次都管用。
+TWOFACE_END2_05	SEQUENCE/TWOFACE_END2	双面人	No!	不！
+TWOFACE_END2_06	SEQUENCE/TWOFACE_END2	猫女	Sorry, Harv. This really isn't your night, is it?	抱歉啦，哈维。今晚你真是不走运，对吧？
+TWOFACE_END2_07	SEQUENCE/TWOFACE_END2	猫女	Now, tell me where you've hidden the rest of my stuff, or I'll even out your face.	好了，告诉我，我剩下的东西藏在哪儿，不然我就把你两边脸弄成一样的。
+TWOFACE_END2_08	SEQUENCE/TWOFACE_END2	双面人	I only took half. The rest I gave away. I win, bitch.	我只拿了一半。剩下的我都送人了。我赢了，贱人。
+TWOFACE_END2_09	SEQUENCE/TWOFACE_END2	猫女	Enough with the two's already.	别再跟我玩你那套“二”了。
+TWOFACE_END2_10	SEQUENCE/TWOFACE_END2	猫女	It just keeps getting you into trouble.	它老是给你惹麻烦。
+MEET_BANE_01	SIDE_CAT/MEET_BANE	贝恩	Get me out of here!	放我出去！
+MEET_BANE_02	SIDE_CAT/MEET_BANE	猫女	It's that kind of attitude, that gets you in these kind of situations.	你就是因为这种态度，才会落到这种地步。
+MEET_BANE_03	SIDE_CAT/MEET_BANE	贝恩	If you don't open this door, I'll kill you too!	你要是不开门，我连你也杀！
+MEET_BANE_04	SIDE_CAT/MEET_BANE	猫女	Will you really? See you later, Bane. Hopefully next time you'll know how to talk to a lady.	你真的会吗？回头见，贝恩。希望下次你能学会怎么跟女士说话。
+MEET_CM_01	SIDE_CAT/MEET_CM	猫女	Well, well. Julian Day. What are you doing here?	哎哟，哎哟。朱利安·戴。你怎么会在这儿？
+MEET_CM_02	SIDE_CAT/MEET_CM	日历人	Catwoman? How very nice to see you here.	猫女？在这儿见到你真是太好了。
+MEET_CM_03	SIDE_CAT/MEET_CM	猫女	Don't get too excited, there's no way I'm letting you free. Not after that Falcone mess.	别高兴得太早，我可不会放你出去。法尔科内家出了那种乱子以后，休想。
+MEET_CM_04	SIDE_CAT/MEET_CM	日历人	How funny that you should mention that illustrious family, and so close to your birthday. Tell me, are you expecting anything specific from your father this year?	你会提起那个显赫的家族，真有意思，离你生日又这么近。告诉我，今年你有没有在等你父亲给你什么特别的东西？
+MEET_CM_05	SIDE_CAT/MEET_CM	猫女	What do you mean?	你什么意思？
+MEET_CM_06	SIDE_CAT/MEET_CM	日历人	Oh, nothing really. I'll be seeing you kitty cat, this year or next.	哦，没什么。咱们会再见的，小猫咪，不是今年，就是明年。
+MEET_Deadshot_01	SIDE_CAT/MEET_Deadshot	死亡射手	Hey! Over here!	嘿！在这儿！
+MEET_Deadshot_02	SIDE_CAT/MEET_Deadshot	死亡射手	C'mon! Get me out of this thing!	快啊！放我出去！
+MEET_Deadshot_03	SIDE_CAT/MEET_Deadshot	死亡射手	I'll get out of this thing, and I'll hunt you down, Catwoman!	等我出去了，我会追杀你的，猫女！
+MEET_Freeze_01	SIDE_CAT/MEET_Freeze	猫女	Well, isn't this nice. I guess Batman found your wife after all.	哎哟，多温馨啊。看来蝙蝠侠到底还是找到了你妻子。
+MEET_Freeze_02	SIDE_CAT/MEET_Freeze	急冻人	Yes. My beautiful Nora is now safe.	是的。我美丽的诺拉现在安全了。
+MEET_Freeze_03	SIDE_CAT/MEET_Freeze	猫女	So, is now a good time to talk to you about an idea I had to steal the Pharaoh's diamond from the Egyptian Museum? It's really hot there and, well, all this latex really makes a girl sweat...	那么，我有个主意，去埃及博物馆偷法老的钻石，现在跟你谈方便吗？那边可热了，而且，唉，穿着这一身乳胶，真是让人直冒汗……
+MEET_Freeze_04	SIDE_CAT/MEET_Freeze	急冻人	Leave me with my wife, Catwoman.	让我和我妻子单独待着，猫女。
+MEET_Freeze_05	SIDE_CAT/MEET_Freeze	猫女	Just asking, Freeze, just asking.	就是问问，急冻人，就是问问。
+MEET_Hatter_01	SIDE_CAT/MEET_Hatter	疯帽匠	Are you Alice?	你是爱丽丝吗？
+MEET_Hatter_02	SIDE_CAT/MEET_Hatter	猫女	Sorry, Jervis, it's me... Catwoman?	抱歉，杰维斯，是我……猫女？
+MEET_Hatter_03	SIDE_CAT/MEET_Hatter	疯帽匠	Alice? I need my Alice.	爱丽丝？我要我的爱丽丝。
+MEET_Hatter_04	SIDE_CAT/MEET_Hatter	猫女	Wow, Strange really did a number on you, didn't he? Listen, I'm going to go and find Alice, OK? I hear she's with the Cheshire Cat... somewhere.	哇，斯特兰奇真是把你整得够惨的，是吧？听着，我去帮你找爱丽丝，好吗？我听说她跟柴郡猫在一块儿……不知道在哪儿。
+MEET_PENGUIN_01	SIDE_CAT/MEET_PENGUIN	猫女	What the hell are you supposed to be?	你这是扮的什么东西啊？
+MEET_PENGUIN_02	SIDE_CAT/MEET_PENGUIN	企鹅人	Piss off!	滚蛋！
+MEET_PENGUIN_03	SIDE_CAT/MEET_PENGUIN	猫女	Really? OK, if you insist.	真的？好吧，如你所愿。
+MEET_PENGUIN_04	SIDE_CAT/MEET_PENGUIN	猫女	Oh, I forgot to say. Speak to me like that again, Penguin, and I'll show you just what it feels like for a poor little bird to be torn apart by a cat.	哦，我忘了说。你再敢这么跟我说话，企鹅人，我就让你尝尝，可怜的小鸟被猫撕碎是什么滋味。
+MEET_PENGUIN_05	SIDE_CAT/MEET_PENGUIN	企鹅人	Please, don't hurt me! I didn't mean it.	求求你，别伤害我！我不是那个意思。
+MEET_PENGUIN_06	SIDE_CAT/MEET_PENGUIN	猫女	That's much nicer. See, you can be nice, Oswald. See you around.	这就好多了。你看，你也会好好说话嘛，奥斯瓦尔德。回头见。
+Cat_01_01	INTERROGATION/Cat_01	猫女	Where are my things? Tell me, or I'll slice you apart, piece by piece.	我的东西在哪儿？告诉我，不然我就把你一片一片切开。
+Cat_01_02	INTERROGATION/Cat_01	囚犯6	Two-Face has got 'em! He's at the museum. OK?	在双面人那儿！他在博物馆。行了吧？
+Cat_01_02b	INTERROGATION/Cat_01	猫女	Thanks.	谢啦。
+Cat_01_3_Cat_01_03	INTERROGATION/Cat_01_3	猫女	Thanks. So you decided to come crawling back then, Harv. Pity. Oh, well. Time for this kitten to teach you some manners once and for all.	谢啦。这么说，你还是灰溜溜地爬回来了，哈维。真可惜。算了。该让我这只小猫彻底教教你什么叫礼貌了。
+New_plant_destroy_01	CHAR_CATWOMAN/New_plant_destroy	猫女	I guess this is what Ivy wanted me to find.	看来这就是毒藤女要我找的东西。
+New_plant_destroy_02	CHAR_CATWOMAN/New_plant_destroy	猫女	Whoops!	哎呀！
+CW2_PI_Gas_idles_CHAR_CATWOMAN_CW2_PI_Gas_idles_01	CHAR_IVY/CW2_PI_Gas_idles	毒藤女	You can't outrun nature, Selina. My spores will fill your lungs and kill you from within.	你跑不过大自然的，瑟琳娜。我的孢子会充满你的肺，从里面把你杀死。
+CW2_PI_Gas_idles_CHAR_CATWOMAN_CW2_PI_Gas_idles_02	CHAR_IVY/CW2_PI_Gas_idles	毒藤女	Do you really think you can beat mother nature?	你真以为你能打败大自然母亲？
+CW2_PI_Gas_idles_CHAR_CATWOMAN_CW2_PI_Gas_idles_03	CHAR_IVY/CW2_PI_Gas_idles	毒藤女	I've spent weeks perfecting the toxins that will destroy your pathetic meat sack of a body.	我花了好几个星期改良这些毒素，它们会毁掉你那副可悲的臭皮囊。
+CW2_PI_Gas_idles_CHAR_CATWOMAN_CW2_PI_Gas_idles_04	CHAR_IVY/CW2_PI_Gas_idles	毒藤女	A billion micro-organisms will enter your bloodstream. Spores will grow, replacing the blood in your veins, and when I'm done, your flesh will be replaced with bark.	十亿个微生物会钻进你的血液。孢子会生长，取代你血管里的血。等我大功告成，你的皮肉都会变成树皮。
+Order_guards_02	CHAR_IVY/Order_guards	毒藤女	Save me from this ugly intruder.	快来救救我，赶走这个丑陋的入侵者。
+Order_guards_04	CHAR_IVY/Order_guards	毒藤女	I will love whoever kills this woman forever.	谁杀了这个女人，我就永远爱他。
+Order_guards_06	CHAR_IVY/Order_guards	毒藤女	Don't let her hurt me.	别让她伤害我。
+Order_guards_08	CHAR_IVY/Order_guards	毒藤女	Kill her for me, boys.	替我杀了她，小伙子们。
+Order_guards_12	CHAR_IVY/Order_guards	毒藤女	She must be stopped.	必须拦住她。
+Order_guards_14	CHAR_IVY/Order_guards	毒藤女	Turn her into plant food.	把她变成植物的养料。
+CW2_Round1_over_01	CHAR_CATWOMAN/CW2_Round1_over	猫女	You done, Red?	你玩够了吗，小红？
+Plant_grabs_01	CHAR_IVY/Plant_grabs	毒藤女	Can you feel my plants crushing your spine?	感觉到我的植物在压碎你的脊梁骨吗？
+Plant_grabs_02	CHAR_IVY/Plant_grabs	毒藤女	You're caught in my trap.	你掉进我的陷阱了。
+Plant_grabs_03	CHAR_IVY/Plant_grabs	毒藤女	Don't struggle. It will be over quicker.	别挣扎。那样结束得更快。
+Plant_grabs_04	CHAR_IVY/Plant_grabs	毒藤女	Careless little cat. All tied up and ready to drown.	粗心的小猫。捆得结结实实，就等着淹死了。
+Plant_grabs_05	CHAR_IVY/Plant_grabs	毒藤女	You should really be more careful, Selina.	你真该小心点的，瑟琳娜。
+Plant_grabs_06	CHAR_IVY/Plant_grabs	毒藤女	My plants will choke the life out of you.	我的植物会把你活活勒死。
+Plant_grabs_07	CHAR_IVY/Plant_grabs	毒藤女	My plants will break your bones, crush your skull, and bury you in the dirt.	我的植物会折断你的骨头，压碎你的脑壳，把你埋进土里。
+Post_CW_IVY_IDLES_1_IVY_01	SIDE_CAT/Post_CW_IVY_IDLES	毒藤女	Don't worry, my darlings, you're all safe now.	别担心，我的宝贝们，你们现在都安全了。
+Post_CW_IVY_IDLES_1_IVY_02	SIDE_CAT/Post_CW_IVY_IDLES	毒藤女	I won't let anyone hurt you again.	我不会再让任何人伤害你们。
+Post_CW_IVY_IDLES_1_IVY_03	SIDE_CAT/Post_CW_IVY_IDLES	毒藤女	We're all perfectly safe now.	我们现在都非常安全。
+Post_CW_IVY_IDLES_2_THUG2_01	SIDE_CAT/Post_CW_IVY_IDLES	囚犯2	I love you, Ivy.	我爱你，毒藤女。
+Post_CW_IVY_IDLES_2_THUG2_02	SIDE_CAT/Post_CW_IVY_IDLES	囚犯2	You are the most beautiful thing I have ever seen.	你是我见过最美的。
+Post_CW_IVY_IDLES_2_THUG2_03	SIDE_CAT/Post_CW_IVY_IDLES	囚犯2	Whatever you say, Ivy. I'm not going anywhere.	你说什么都行，毒藤女。我哪儿也不去。
+Post_CW_IVY_IDLES_3_THUG1_01	SIDE_CAT/Post_CW_IVY_IDLES	囚犯1	I love you too. Don't forget about me.	我也爱你。别忘了我。
+Post_CW_IVY_IDLES_3_THUG1_02	SIDE_CAT/Post_CW_IVY_IDLES	囚犯1	Will you marry me?	你愿意嫁给我吗？
+Post_CW_IVY_IDLES_3_THUG1_03	SIDE_CAT/Post_CW_IVY_IDLES	囚犯1	I can't imagine life without you, Ivy.	没有你的日子，我没法想象，毒藤女。
+Post_CW_IVY_IDLES_4_IVY_02	SIDE_CAT/Post_CW_IVY_IDLES	毒藤女	Don't fight, boys. I love you all too.	别打架，小伙子们。我也爱你们每一个。
+Post_CW_IVY_IDLES_4_IVY_03	SIDE_CAT/Post_CW_IVY_IDLES	毒藤女	You're all going to do whatever I say. You'll do whatever I want.	你们都会听我的话。我要你们做什么，你们就会做什么。
+CW3_destroy_plant_intro_CW3_destroy_plants_01	CHAR_CATWOMAN/CW3_destroy_plant_intro	猫女	Try and tie me up in your plants, like hell.	想用你那些植物把我捆起来？做梦。
+CW3_destroy_plants_02	CHAR_CATWOMAN/CW3_destroy_plants	猫女	How does that feel, Ivy?	滋味怎么样，毒藤女？
+CW3_destroy_plants_03	CHAR_CATWOMAN/CW3_destroy_plants	猫女	Oh, does that hurt much, Ivy?	哦，疼得厉害吗，毒藤女？
+CH6_ivy_idles_01	SIDE_CAT/CH6_ivy_idles	毒藤女	I told you to go.	我叫你走了。
+CH6_ivy_idles_02	SIDE_CAT/CH6_ivy_idles	毒藤女	You meat sacks are all the same. Go away.	你们这些臭皮囊全都一个样。走开。
+CH8_Ivy_Idles_01	SIDE_CAT/CH8_Ivy_Idles	毒藤女	I'll grow plants though their veins.	我要让植物从他们的血管里长出来。
+CH8_Ivy_Idles_02	SIDE_CAT/CH8_Ivy_Idles	毒藤女	I'll rip Gotham apart.	我要把哥谭撕成碎片。
+CH8_Ivy_Idles_03	SIDE_CAT/CH8_Ivy_Idles	毒藤女	This world will suffer because of that meat sack.	这个世界会因为那个臭皮囊而遭殃。
+TF_look_for_her_01	SIDE_CAT/TF_look_for_her	双面人	Don't let me down. When she gets here, I want her dead!	别让我失望。等她来了，我要她死！
+TF_look_for_her_02	SIDE_CAT/TF_look_for_her	双面人	She's coming, I know her too well.	她就要来了，我太了解她了。
+TF_look_for_her_03	SIDE_CAT/TF_look_for_her	双面人	Keep looking. She could be here already.	接着找。她没准已经到了。
+TF_look_for_her_04	SIDE_CAT/TF_look_for_her	双面人	We both want her dead. The first one who finds her gets to be my right hand guy.	我们俩都要她死。谁第一个找到她，谁就是我的左膀右臂。
+TF_look_for_her_05	SIDE_CAT/TF_look_for_her	双面人	She'll be here. I know she will.	她会来的。我知道她会。
+TF_fire_01	SIDE_CAT/TF_fire	双面人	Kill her!	杀了她！
+TF_fire_02	SIDE_CAT/TF_fire	双面人	Get her!	抓住她！
+TF_fire_03	SIDE_CAT/TF_fire	双面人	Stop her!	拦住她！
+TF_fire_04	SIDE_CAT/TF_fire	双面人	Rip that bitch a new one!	把那贱人给我撕烂！
+TF_fire_05	SIDE_CAT/TF_fire	双面人	Kill her! Now!	杀了她！马上！
+TF_fire_06	SIDE_CAT/TF_fire	双面人	What are you waiting for!	你们还等什么！
+TF_Backup_01	SIDE_CAT/TF_Backup	双面人	What are you waiting for? Help me!	你还等什么？来帮我啊！
+TF_Backup_02	SIDE_CAT/TF_Backup	双面人	We'll kill you for this!	我们会为这个宰了你！
+TF_Backup_03	SIDE_CAT/TF_Backup	双面人	The bitch! We need to stop her.	那个贱人！我们得拦住她。
+Fight_Taunts_Taunt_01	CHAR_CATWOMAN/Fight_Taunts_Taunt	猫女	I'm lost, boys. Can anyone help a girl?	我迷路了，小伙子们。谁来帮帮我这个姑娘？
+Fight_Taunts_Taunt_02	CHAR_CATWOMAN/Fight_Taunts_Taunt	猫女	I'm not sure I feel comfortable surrounded by so much ugly.	被这么多丑八怪围着，我可不太自在。
+Fight_Taunts_Taunt_03	CHAR_CATWOMAN/Fight_Taunts_Taunt	猫女	Seriously, you boys don't stand a chance.	说真的，你们几个一点胜算都没有。
+Fight_Taunts_Taunt_04	CHAR_CATWOMAN/Fight_Taunts_Taunt	猫女	You may want to just run and hide.	你们还是跑去躲起来吧。
+Fight_Taunts_Taunt_05	CHAR_CATWOMAN/Fight_Taunts_Taunt	猫女	Any of you have an itch that needs scratching?	你们谁身上痒痒，要我来挠挠？
+Fight_Taunts_Taunt_06	CHAR_CATWOMAN/Fight_Taunts_Taunt	猫女	Don't make me humiliate you, boys.	别逼我让你们丢人，小伙子们。
+Fight_Taunts_Taunt_07	CHAR_CATWOMAN/Fight_Taunts_Taunt	猫女	You wouldn't hit a girl, would you?	你们总不会打女孩子吧？
+Frontend_taunt_Catwoman	CHAR_CATWOMAN/Frontend_taunt	猫女	I think I'm going to enjoy this.	我想，我会玩得很开心的。
+Frontend_taunt_Catwoman-2	CHAR_CATWOMAN/Frontend_taunt	猫女	I thought we were friends, Riddler.	我还以为咱们是朋友呢，谜语人。
+Frontend_taunt_Catwoman-3	CHAR_CATWOMAN/Frontend_taunt	猫女	This is going to be purr-fect.	这下可太喵了。
+Frontend_taunt_Catwoman-4	CHAR_CATWOMAN/Frontend_taunt	猫女	I'll go easy on you.	我会对你手下留情的。
+Frontend_taunt_Catwoman-5	CHAR_CATWOMAN/Frontend_taunt	猫女	I'll try and make it fast.	我尽量快一点。
+Frontend_taunt_Catwoman-6	CHAR_CATWOMAN/Frontend_taunt	猫女	I'm going to give you my full attention.	我会全心全意对付你的。
+Frontend_taunt_Catwoman-7	CHAR_CATWOMAN/Frontend_taunt	猫女	Good thing I've sharpened my claws.	幸好我磨过爪子了。
+CW_FindIvy_01	CHAR_CATWOMAN/CW_FindIvy	猫女	OK, Selina, time to find Ivy. Lets hope she's forgiven me. Of course she has. She wouldn't hold a grudge.	好了，瑟琳娜，该去找毒藤女了。但愿她已经原谅我了。她当然原谅了。她才不会记仇呢。
+CW_see_vine_01	CHAR_CATWOMAN/CW_see_vine	猫女	There're Ivy's vines... and there's the storage facility.	那边是毒藤女的藤蔓……那边就是仓库。
+CW_see_vine_02	CHAR_CATWOMAN/CW_see_vine	猫女	Nice work, Red. Time to get in there.	干得漂亮，小红。该进去了。
+Outside_lair_01	SIDE_CAT/Outside_lair	猫女	Well what do we have here? Weird, out of place plants... check. Mindless, hypnotized henchmen... check. The oh so subtle odor of rotting pumpkins...check.	哎哟，瞧瞧这是什么？古里古怪、长得不是地方的植物……有了。没脑子、被催眠的手下……有了。还有那股淡淡的烂南瓜味儿……也有了。
+Outside_lair_02	SIDE_CAT/Outside_lair	猫女	Looks like I've found the entrance to Ivy's lair.	看来我找到毒藤女巢穴的入口了。
+Get_kit_at_IVY_01	SIDE_CAT/Get_kit_at_IVY	猫女	It's probably not the wisest move to go up against Ivy without the rest of my kit.	我没带齐装备就去对付毒藤女，大概不是什么明智之举。
+Get_kit_at_IVY_02	SIDE_CAT/Get_kit_at_IVY	猫女	I should go to my safehouse first.	我该先去一趟我的安全屋。
+Get_stuff_01	SIDE_CAT/Get_stuff	猫女	Time to get my things and quit this damn town for good.	该拿上我的东西，永远离开这座破城了。
+CW3_Getcards_01	CHAR_CATWOMAN/CW3_Getcards	猫女	I can't do anything without the three key cards. The only way to get them is to get close enough to the guards and help myself to them.	没有那三张门禁卡，我什么也干不了。我想拿到手，只有凑到守卫身边，自己动手拿。
+CW3_Getcards_02	CHAR_CATWOMAN/CW3_Getcards	猫女	I need to steal the key cards from the guards.	我得从守卫身上偷来门禁卡。
+CW3_Key_reminder_Key_reminder_01	CHAR_CATWOMAN/CW3_Key_reminder	猫女	What are you waiting for, Selina. You've got the keys. Get your ass to the control room and open that vault.	你还等什么，瑟琳娜。钥匙都到手了。赶紧去控制室，把金库打开。
+CW3_Key_reminder_Key_reminder_02	CHAR_CATWOMAN/CW3_Key_reminder	猫女	I've got the key cards. Next stop, open the vault from the control room.	门禁卡到手了。下一站，去控制室打开金库。
+CW3_be_quick_01	CHAR_CATWOMAN/CW3_be_quick	猫女	The TYGER guards would have heard the explosion. I'm going to need to work quickly.	TYGER守卫肯定听见爆炸声了。我得抓紧动手。
+CW3_clear_room_first_CW_clear_room_first_01	CHAR_CATWOMAN/CW3_clear_room_first	猫女	I need to concentrate on the vault. I'd better clear the room of distractions first.	我得专心对付金库。最好先把屋里碍事的清干净。
+CW3_clear_room_first_CW_clear_room_first_02	CHAR_CATWOMAN/CW3_clear_room_first	猫女	Can't afford for these guards to get in my way, I need to clear them out before tackling the vault.	不能让这些守卫碍我的事，得先把他们清掉，再对付金库。
+CW3_Goto_SecRoom_01	CHAR_CATWOMAN/CW3_Goto_SecRoom	猫女	That's all the keys. Next stop, the security room.	门禁卡齐了。下一站，安保室。
+Get_thugs_first_01	SIDE_CAT/Get_thugs_first	猫女	Those idiots will hear me if I open the window. I'd better take them out first.	我要是开窗，那帮蠢货会听见的。最好先收拾掉他们。
+Grates_01	CHAR_CATWOMAN/Grates	猫女	Look at yourself, Selina. Don't even think of doing that.	看看你自己，瑟琳娜。想都别想。
+Grates_02	CHAR_CATWOMAN/Grates	猫女	There's no way I can tear those things off.	我可扯不动那些东西。
+Grates_03	CHAR_CATWOMAN/Grates	猫女	How does he manage to pull those things off anyway?	他到底是怎么把那些东西扯下来的？
+CW3_dont_leave_goto_vault_01	CHAR_CATWOMAN/CW3_dont_leave_goto_vault	猫女	What's wrong with you, Selina? Trying to leave without retrieving your precious loot from Strange's vault.	你怎么回事，瑟琳娜？斯特兰奇金库里的宝贝还没拿回来，你就想走？
+CW3_save_Bat_01	CHAR_CATWOMAN/CW3_save_Bat	猫女	Is a girl's work never done? Hold on, handsome, I'm coming to save you.	女人的活儿就永远干不完吗？撑住，帅哥，我来救你了。
+CW3_save_Bat_02	CHAR_CATWOMAN/CW3_save_Bat	猫女	Do I have to do everything around here? Don't die, Batman, I'm coming to save you.	这儿什么事都得我来做吗？别死啊，蝙蝠侠，我来救你了。
+CW3_remind_save_Bat_01	CHAR_CATWOMAN/CW3_remind_save_Bat	猫女	I can't leave Batman to die. I need to find him.	我不能丢下蝙蝠侠等死。我得找到他。
+CW3_remind_save_Bat_02	CHAR_CATWOMAN/CW3_remind_save_Bat	猫女	C'mon, Selina. You've got to save Batman. No matter what.	快点，瑟琳娜。你得去救蝙蝠侠。说什么都得救。
+CW3_remind_save_Bat_03	CHAR_CATWOMAN/CW3_remind_save_Bat	猫女	You'll never forgive yourself, Selina. Save Batman then get out of here.	不然你永远不会原谅自己的，瑟琳娜。救了蝙蝠侠，再离开这儿。
+Goto_Apart_02	CHAR_CATWOMAN/Goto_Apart	猫女	I need to get my kit from my apartment.	我得回公寓去拿我的装备。
+Goto_Apart_03	CHAR_CATWOMAN/Goto_Apart	猫女	No way I can face Ivy without my things. I'd be naked without them.	没有我那些东西，我可没法去见毒藤女。不带上就跟光着身子一样。
+CW_Home_01	CHAR_CATWOMAN/CW_Home	猫女	It's good to be home.	回家真好。
+CW_Home_02	CHAR_CATWOMAN/CW_Home	猫女	Home sweet home.	甜蜜的家啊。
+CW_find_safe_02	CHAR_CATWOMAN/CW_find_safe	猫女	I can't leave without cracking that safe. It's the reason I came here.	没打开那个保险箱，我不能走。我就是为它来的。
+CW_find_safe_03	CHAR_CATWOMAN/CW_find_safe	猫女	Now that they're all taken care of, it's time to get what I came for out of that safe.	他们都被收拾掉了，该把我要的东西从保险箱里拿出来了。
+CW_all_loot_01	CHAR_CATWOMAN/CW_all_loot	猫女	That's all of it. Now, what's a girl to do?	全都找回来了。那么，我这个女孩子接下来干什么好呢？
+CW_all_loot_02	CHAR_CATWOMAN/CW_all_loot	猫女	I could quit this crazy town, but where's the fun in that?	我可以离开这座疯狂的城市，不过那还有什么意思？
+Zsasz_room_01	SIDE_CAT/Zsasz_room	猫女	No way am I going in there. Of all the people in Arkham City, Mister Zsasz gives me the creeps.	我才不进去呢。阿卡姆之城这么多人里，就数萨斯先生让我浑身发毛。
+RIDDLERS_games_01	SIDE_CAT/RIDDLERS_games	猫女	Do you ever learn, Eddie? I'm not interested in your silly little games.	你就是不长记性，是吧，艾迪？我对你那些无聊的小把戏没兴趣。
+RIDDLERS_games_02	SIDE_CAT/RIDDLERS_games	猫女	This cat's not playing your stupid games, Riddler.	这只猫不玩你的蠢游戏，谜语人。

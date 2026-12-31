@@ -1,0 +1,573 @@
+id	scene	speaker	en	zh
+GFxUI/DifficultyInfo/Easy	GFxUI/DifficultyInfo		For novice players or those new to the action adventure genre only. Enemies are no match for the strength, gadgets and intelligence of The Batman.	仅供新手，或初次接触动作冒险类游戏的玩家。敌人完全敌不过蝙蝠侠的力量、装备和智慧。
+GFxUI/DifficultyInfo/Hard	GFxUI/DifficultyInfo		WARNING! Enemies are faster, tougher and more dangerous right from the start. Challenges will push Batman to the limit. This should only be attempted by players who are experts at Batman: Arkham Asylum, or the very brave!	警告！敌人从一开始就更快、更强悍、更危险。种种挑战会把蝙蝠侠逼到极限。只建议精通《蝙蝠侠：阿卡姆疯人院》的玩家，或非常勇敢的人尝试！
+GFxUI/DifficultyInfo/Normal	GFxUI/DifficultyInfo		A balanced difficulty option suitable for most players. Enemies are tough, aggressive and merciless but you are The Batman, ready to bring justice to the streets.	适合大多数玩家的均衡难度。敌人强悍、好斗、毫不留情，但你是蝙蝠侠，准备好为街头带来正义。
+GFxUI/FrontEnd/CorruptSave	GFxUI/FrontEnd		CORRUPT SAVE!	存档损坏！
+GFxUI/FrontEnd/Menu_Options	GFxUI/FrontEnd		OPTIONS	选项
+GFxUI/FrontEnd/Menu_Start	GFxUI/FrontEnd		PRESS START	按下开始键
+GFxUI/FrontEnd/OfCampaign	GFxUI/FrontEnd		Campaigns Medals	战役奖牌
+GFxUI/FrontEnd/OfCustom	GFxUI/FrontEnd		Custom Medals	自定义奖牌
+GFxUI/FrontEnd/OfRanked	GFxUI/FrontEnd		Medals	奖牌
+GFxUI/FrontEnd/SaveGame1	GFxUI/FrontEnd		SAVED GAME 1	存档 1
+GFxUI/FrontEnd/SaveGame2	GFxUI/FrontEnd		SAVED GAME 2	存档 2
+GFxUI/FrontEnd/SaveGame3	GFxUI/FrontEnd		SAVED GAME 3	存档 3
+GFxUI/FrontEnd/SaveGame4	GFxUI/FrontEnd		SAVED GAME 4	存档 4
+GFxUI/FrontEnd/SaveGameSelect	GFxUI/FrontEnd		SAVED GAME SELECT	选择存档
+GFxUI/FrontEnd/SelectChallengeType	GFxUI/FrontEnd		SELECT CHALLENGE TYPE	选择挑战类型
+GFxUI/FrontEnd/SelectChallengeTypeCampaignsDesc	GFxUI/FrontEnd		Are you tough enough to take on Riddler's Campaigns? Fight your way through a brutal gauntlet of challenges, while tactically choosing which modifiers to use on each map. The only requirement is that you must have used every modifier by the end of the Campaign.	你有本事挑战谜语人的战役吗？闯过一连串残酷的挑战，并有策略地为每张地图选择调整项。唯一的要求是，到战役结束时，每个调整项都必须用过。
+GFxUI/FrontEnd/SelectChallengeTypeCustomDesc	GFxUI/FrontEnd		Choose your map and then apply multiple modifiers to create your own unique challenge. There are thousands of possibilities!	选择地图，再套用多个调整项，打造专属于你的挑战。有成千上万种可能！
+GFxUI/FrontEnd/SelectChallengeTypeRankedDesc	GFxUI/FrontEnd		Take on the various challenge maps to improve your skills.	挑战各张地图，提高你的技巧。
+GFxUI/FrontEnd/StartNewGame	GFxUI/FrontEnd		EMPTY	空
+GFxUI/GameOver/CampaignTitle	GFxUI/GameOver		You have failed the Campaign. Do you wish to retry, or quit to the Campaign Menu?	战役失败。要重试，还是退出到战役菜单？
+GFxUI/GameOver/CampaignTitleNoRetries	GFxUI/GameOver		You have failed the Campaign and have no more retries available.	战役失败，重试次数已用完。
+GFxUI/GameOver/ChallengeTitle	GFxUI/GameOver		You have failed the Challenge. Do you wish to retry, or quit to the Challenge Menu?	挑战失败。要重试，还是退出到挑战菜单？
+GFxUI/GameOver/Quit	GFxUI/GameOver		Quit	退出
+GFxUI/GameOver/Retry	GFxUI/GameOver		Retry	重试
+GFxUI/GameOver/Title	GFxUI/GameOver		Your mission has failed. Do you wish to retry, or quit to the Main Menu?	任务失败。要重试，还是退出到主菜单？
+GFxUI/Global/Loading	GFxUI/Global		Loading...	载入中……
+GFxUI/Global/__Away	GFxUI/Global		(Away)	（反方向）
+GFxUI/Global/__Hold	GFxUI/Global		(Hold)	（按住）
+GFxUI/Global/__Release	GFxUI/Global		(Release)	（松开）
+GFxUI/Global/__SameTime	GFxUI/Global		(At The Same Time)	（同时）
+GFxUI/Global/__Tap	GFxUI/Global		(Tap)	（按一下）
+GFxUI/Global/__TapAndHold	GFxUI/Global		(Double Tap Then Hold)	（按两下后按住）
+GFxUI/Global/__TimesTwo	GFxUI/Global		(x2)	(x2)
+GFxUI/IntroCredits/Title_A	GFxUI/IntroCredits		a	由
+GFxUI/IntroCredits/Title_And	GFxUI/IntroCredits		and	与
+GFxUI/IntroCredits/Title_ArkhamCity	GFxUI/IntroCredits		ARKHAM CITY	阿卡姆之城
+GFxUI/IntroCredits/Title_Batman	GFxUI/IntroCredits		BATMAN	蝙蝠侠
+GFxUI/IntroCredits/Title_Presents	GFxUI/IntroCredits		presents	呈献
+GFxUI/IntroCredits/Title_Production	GFxUI/IntroCredits		production	制作
+GFxUI/Loading/Institute	GFxUI/Loading		INSTITUTE FOR THE CRIMINALLY INSANE	精神失常罪犯收容所
+GFxUI/Loading/ObjectivesTitle	GFxUI/Loading		CURRENT OBJECTIVES:	当前目标：
+GFxUI/Menus/1Player_Catwoman	GFxUI/Menus		Play without Catwoman	不使用猫女进行游戏
+GFxUI/Menus/1Player_Continue	GFxUI/Menus		CONTINUE STORY	继续故事
+GFxUI/Menus/1Player_ContinuePlus	GFxUI/Menus		CONTINUE STORY PLUS	继续故事+
+GFxUI/Menus/1Player_NewGame	GFxUI/Menus		NEW GAME	新游戏
+GFxUI/Menus/1Player_NewGamePlus	GFxUI/Menus		NEW GAME PLUS	新游戏+
+GFxUI/Menus/1Player_Replay	GFxUI/Menus		REPLAY	重玩
+GFxUI/Menus/1Player_Vslice	GFxUI/Menus		START DEMO	开始试玩版
+GFxUI/Menus/1_01	GFxUI/Menus		Intro	开场
+GFxUI/Menus/1_01b	GFxUI/Menus		Twoface Intro	双面人登场
+GFxUI/Menus/1_02	GFxUI/Menus		Catwoman saved	猫女获救
+GFxUI/Menus/2_03	GFxUI/Menus		Joker	小丑
+GFxUI/Menus/3_04	GFxUI/Menus		Meet the Penguin	见到企鹅人
+GFxUI/Menus/3_05	GFxUI/Menus		Find Mister Freeze	找到急冻人
+GFxUI/Menus/3_06	GFxUI/Menus		Solomon Grundy Intro	所罗门·格兰迪登场
+GFxUI/Menus/3_07	GFxUI/Menus		Batman Identifies the Cure	蝙蝠侠确认解药
+GFxUI/Menus/4_08	GFxUI/Menus		Meet Nightwing	见到夜翼
+GFxUI/Menus/4_09	GFxUI/Menus		Meet Talia	见到塔利亚
+GFxUI/Menus/4_10	GFxUI/Menus		The Ressurection of R'as al Ghūl, part 1	拉斯·阿勒古尔的复活（上）
+GFxUI/Menus/4_10b	GFxUI/Menus		The Ressurection of R'as al Ghūl, part 2	拉斯·阿勒古尔的复活（下）
+GFxUI/Menus/5_11	GFxUI/Menus		Mister Freeze GCPD Intro	急冻人在GCPD登场
+GFxUI/Menus/5_12	GFxUI/Menus		Joker Steals the Cure	小丑偷走解药
+GFxUI/Menus/6_13	GFxUI/Menus		Batman Confronts Joker	蝙蝠侠与小丑对峙
+GFxUI/Menus/6_14	GFxUI/Menus		Talia's Sacrifice	塔利亚的牺牲
+GFxUI/Menus/7_15	GFxUI/Menus		Batman Confronts Strange	蝙蝠侠与斯特兰奇对峙
+GFxUI/Menus/8_16	GFxUI/Menus		Talia Kills the Wrong Joker	塔利亚杀错了小丑
+GFxUI/Menus/8_17	GFxUI/Menus		Everybody Dies in the End	最后全都死了
+GFxUI/Menus/CWEP1	GFxUI/Menus		CATWOMAN EPISODE 1	猫女篇第1章
+GFxUI/Menus/CWEP2	GFxUI/Menus		CATWOMAN EPISODE 2	猫女篇第2章
+GFxUI/Menus/CWEP3	GFxUI/Menus		CATWOMAN EPISODE 3	猫女篇第3章
+GFxUI/Menus/CWEP4	GFxUI/Menus		CATWOMAN EPISODE 4	猫女篇第4章
+GFxUI/Menus/Catwoman_EPs	GFxUI/Menus		CATWOMAN EPISODES	猫女篇
+GFxUI/Menus/CharacterLocked	GFxUI/Menus		Locked	未解锁
+GFxUI/Menus/Debug_AbilitiesTest	GFxUI/Menus		Test area for Batman controls	蝙蝠侠操作测试区
+GFxUI/Menus/Debug_DebugLevelSelect	GFxUI/Menus		Debug Level Select	调试关卡选择
+GFxUI/Menus/Demo_01	GFxUI/Menus		Clayface transformation prototype	泥面人变形原型
+GFxUI/Menus/Exit_Exit	GFxUI/Menus		EXIT	退出
+GFxUI/Menus/Extras_Bios	GFxUI/Menus		Bios	人物档案
+GFxUI/Menus/Extras_Characters	GFxUI/Menus		CHARACTER TROPHIES	角色奖杯
+GFxUI/Menus/Extras_Cinematics	GFxUI/Menus		Cinematics	过场动画
+GFxUI/Menus/Extras_ConceptGallery	GFxUI/Menus		CONCEPT ART	概念图
+GFxUI/Menus/Extras_Secrets	GFxUI/Menus		Secrets	秘密
+GFxUI/Menus/Extras_Stats	GFxUI/Menus		STATISTICS	统计数据
+GFxUI/Menus/Extras_Trophys	GFxUI/Menus		Trophys	奖杯
+GFxUI/Menus/Friendlies_GoodGuard	GFxUI/Menus		Good guard	友好守卫
+GFxUI/Menus/Friendlies_Hobo	GFxUI/Menus		Hobo	流浪汉
+GFxUI/Menus/Friendlies_JackRyder	GFxUI/Menus		Jack Ryder	杰克·莱德
+GFxUI/Menus/Friendlies_KidnappedDoctor	GFxUI/Menus		Kidnapped Doctor	被绑架的医生
+GFxUI/Menus/Friendlies_Paramedic	GFxUI/Menus		Paramedic	急救员
+GFxUI/Menus/Friendlies_Reporter	GFxUI/Menus		Reporter	记者
+GFxUI/Menus/Friendlies_UndercoverCop	GFxUI/Menus		Undercover cop	卧底警察
+GFxUI/Menus/Friendlies_VickyVale	GFxUI/Menus		Vicki Vale	维琪·维尔
+GFxUI/Menus/Heads_DoctorHeads	GFxUI/Menus		Heads set, doctors	头部套装，医生
+GFxUI/Menus/Heads_EnemyHeads	GFxUI/Menus		Head set, enemies	头部套装，敌人
+GFxUI/Menus/Heads_Generic1	GFxUI/Menus		Head set, generic 1	头部套装，通用1
+GFxUI/Menus/Heads_Generic2	GFxUI/Menus		Head set, generic 2	头部套装，通用2
+GFxUI/Menus/Heads_GoodGuardHeads	GFxUI/Menus		Heads set, guards	头部套装，守卫
+GFxUI/Menus/Heads_HoboHeads	GFxUI/Menus		Heads set, hobos	头部套装，流浪汉
+GFxUI/Menus/Heads_PenguinFactionHeads	GFxUI/Menus		Heads set, Penguin faction	头部套装，企鹅人阵营
+GFxUI/Menus/Heads_ReporterHeads	GFxUI/Menus		Heads set, reporters	头部套装，记者
+GFxUI/Menus/Heads_TwoFaceOutcasts	GFxUI/Menus		Heads set, TwoFace outcasts	头部套装，双面人囚犯
+GFxUI/Menus/Heads_UndercoverCopHeads	GFxUI/Menus		Heads set, undercover cops	头部套装，卧底警察
+GFxUI/Menus/Live_Live	GFxUI/Menus		Games for Windows - LIVE	Games for Windows - LIVE
+GFxUI/Menus/Map_Showcase	GFxUI/Menus		Characters Showcase Level	角色展示关卡
+GFxUI/Menus/ModeLocked	GFxUI/Menus		MODE LOCKED	模式未解锁
+GFxUI/Menus/Options_3D	GFxUI/Menus		3D OPTIONS	3D选项
+GFxUI/Menus/Options_Audio	GFxUI/Menus		AUDIO OPTIONS	音频选项
+GFxUI/Menus/Options_Benchmark	GFxUI/Menus		BENCHMARK	基准测试
+GFxUI/Menus/Options_Controls	GFxUI/Menus		CONTROLS	操作
+GFxUI/Menus/Options_Credits	GFxUI/Menus		CREDITS	制作人员
+GFxUI/Menus/Options_Game	GFxUI/Menus		GAME OPTIONS	游戏选项
+GFxUI/Menus/Options_Menu	GFxUI/Menus		OPTIONS	选项
+GFxUI/Menus/PauseExit_Exit	GFxUI/Menus		EXIT	退出
+GFxUI/Menus/Player_Batman	GFxUI/Menus		The Batman	蝙蝠侠
+GFxUI/Menus/Player_BatmanRabbitHead	GFxUI/Menus		Batman (Rabbit head)	蝙蝠侠（兔头）
+GFxUI/Menus/Player_BatmanUnmasked	GFxUI/Menus		Batman, Unmasked	蝙蝠侠，未戴面具
+GFxUI/Menus/Player_Batman_1970	GFxUI/Menus		Batman, 1970	蝙蝠侠，1970
+GFxUI/Menus/Player_Batman_AS	GFxUI/Menus		Batman, Animated series	蝙蝠侠，动画版
+GFxUI/Menus/Player_Batman_Beyond	GFxUI/Menus		Batman, Beyond	未来蝙蝠侠
+GFxUI/Menus/Player_Batman_DK	GFxUI/Menus		Batman, The Dark Knight Returns	蝙蝠侠，黑暗骑士归来
+GFxUI/Menus/Player_Batman_Earth_1	GFxUI/Menus		Batman, Earth One (DLC)	蝙蝠侠，一号地球（DLC）
+GFxUI/Menus/Player_BruceWayne	GFxUI/Menus		Bruce Wayne	布鲁斯·韦恩
+GFxUI/Menus/Player_Catwoman	GFxUI/Menus		Catwoman	猫女
+GFxUI/Menus/Player_Catwoman_AS	GFxUI/Menus		Catwoman, Animated series	猫女，动画版
+GFxUI/Menus/Player_Nightwing	GFxUI/Menus		Nightwing	夜翼
+GFxUI/Menus/Player_RedRobin	GFxUI/Menus		Red Robin	红罗宾
+GFxUI/Menus/Player_Robin	GFxUI/Menus		Robin	罗宾
+GFxUI/Menus/Player_Robin_AS	GFxUI/Menus		Robin, Animated series	罗宾，动画版
+GFxUI/Menus/Player_TaliaAlGhul	GFxUI/Menus		Talia al Ghūl	塔利亚·阿勒古尔
+GFxUI/Menus/Player_TwoFace	GFxUI/Menus		Twoface	双面人
+GFxUI/Menus/Restart_Restart	GFxUI/Menus		RESTART	重新开始
+GFxUI/Menus/Resume_Resume	GFxUI/Menus		RESUME	继续
+GFxUI/Menus/Riddler_Campaign	GFxUI/Menus		CAMPAIGNS	战役
+GFxUI/Menus/Riddler_Custom	GFxUI/Menus		CUSTOM CHALLENGES	自定义挑战
+GFxUI/Menus/Riddler_Leaderboards	GFxUI/Menus		View Leaderboards\n(Not Available)	查看排行榜\n（不可用）
+GFxUI/Menus/Riddler_Ranked	GFxUI/Menus		CHALLENGES	挑战
+GFxUI/Menus/Riddler_Riddler	GFxUI/Menus		RIDDLER'S REVENGE	谜语人的复仇
+GFxUI/Menus/Story_DLC	GFxUI/Menus		EXTRA MISSIONS	额外任务
+GFxUI/Menus/Story_Synopsis	GFxUI/Menus		STORY SYNOPSIS	剧情梗概
+GFxUI/Menus/Thugs_ClayfaceDrones	GFxUI/Menus		Clayface Drones	泥面人分身
+GFxUI/Menus/Thugs_GrundyFollower	GFxUI/Menus		Grundy's follower	格兰迪的随从
+GFxUI/Menus/Thugs_JokerLieut	GFxUI/Menus		Joker's Lieutenant	小丑的副官
+GFxUI/Menus/Thugs_JokerThugs	GFxUI/Menus		Joker's thugs	小丑的混混
+GFxUI/Menus/Thugs_JokerTitan	GFxUI/Menus		Joker's Titan Thug	小丑的泰坦混混
+GFxUI/Menus/Thugs_LeagueOfAssasins	GFxUI/Menus		League of Assassins	刺客联盟
+GFxUI/Menus/Thugs_MadHatterThug	GFxUI/Menus		Mad Hatter Thug	疯帽匠混混
+GFxUI/Menus/Thugs_Outcasts	GFxUI/Menus		Outcasts	囚犯
+GFxUI/Menus/Thugs_PengThug	GFxUI/Menus		Penguin thug	企鹅人混混
+GFxUI/Menus/Thugs_PengThugs	GFxUI/Menus		Penguin Thugs	企鹅人混混
+GFxUI/Menus/Thugs_PengThugsRefactioned	GFxUI/Menus		Penguin thugs, refactioned	企鹅人混混，重组
+GFxUI/Menus/Thugs_PengThugsRefactioned2	GFxUI/Menus		Penguin thugs, refactioned2	企鹅人混混，重组2
+GFxUI/Menus/Thugs_PengTitan	GFxUI/Menus		Penguin's Titan thug	企鹅人的泰坦混混
+GFxUI/Menus/Thugs_PenguinLieutenant	GFxUI/Menus		Penguin Lieutenant	企鹅人的副官
+GFxUI/Menus/Thugs_TwoFaceThugs	GFxUI/Menus		TwoFace thugs	双面人混混
+GFxUI/Menus/Thugs_TygerGuards	GFxUI/Menus		TYGER Guards	TYGER守卫
+GFxUI/Menus/Thugs_TygerGuardsArmoured	GFxUI/Menus		TYGER Guards, armored	TYGER守卫，有护甲
+GFxUI/Menus/Villains_Azrael	GFxUI/Menus		Azrael	死亡天使
+GFxUI/Menus/Villains_Black_Mask	GFxUI/Menus		Black Mask	黑面具
+GFxUI/Menus/Villains_CalendarMan	GFxUI/Menus		Calendar Man	日历人
+GFxUI/Menus/Villains_Clayface	GFxUI/Menus		Clayface	泥面人
+GFxUI/Menus/Villains_Dead_Shot	GFxUI/Menus		Deadshot	死亡射手
+GFxUI/Menus/Villains_Harley	GFxUI/Menus		Harley Quinn	哈莉·奎茵
+GFxUI/Menus/Villains_HugoStrange	GFxUI/Menus		Hugo Strange	雨果·斯特兰奇
+GFxUI/Menus/Villains_Hush	GFxUI/Menus		Hush	缄默
+GFxUI/Menus/Villains_Joker	GFxUI/Menus		Joker	小丑
+GFxUI/Menus/Villains_JokerSick	GFxUI/Menus		Joker, sick	小丑，病中
+GFxUI/Menus/Villains_MadHatter	GFxUI/Menus		Mad Hatter	疯帽匠
+GFxUI/Menus/Villains_MrFreeze	GFxUI/Menus		Mister Freeze, with suit	急冻人，穿战甲
+GFxUI/Menus/Villains_MrFreezeSuitless	GFxUI/Menus		Mister Freeze, suitless	急冻人，未穿战甲
+GFxUI/Menus/Villains_Penguin	GFxUI/Menus		Penguin	企鹅人
+GFxUI/Menus/Villains_QuincySharp	GFxUI/Menus		Quincy Sharp	昆西·夏普
+GFxUI/Menus/Villains_RasAlGhul	GFxUI/Menus		Rā's al Ghūl	拉斯·阿勒古尔
+GFxUI/Menus/Villains_Riddler	GFxUI/Menus		The Riddler	谜语人
+GFxUI/Menus/Villains_Solomon_Grundy	GFxUI/Menus		Solomon Grundy	所罗门·格兰迪
+GFxUI/Menus/Vslice	GFxUI/Menus		START DEMO	开始试玩版
+GFxUI/Menus/WBID_WBID	GFxUI/Menus		WBID	WBID
+GFxUI/MenusDesc/CatwomanEPs	GFxUI/MenusDesc		Replay Catwoman's story episodes.	重玩猫女的故事章节。
+GFxUI/MenusDesc/CatwomanEPs_Locked	GFxUI/MenusDesc		Downloadable content package required.	需要可下载内容包。
+GFxUI/MenusDesc/CatwomanEPs_StartStory	GFxUI/MenusDesc		Unlocked by playing the Story.	进行故事模式即可解锁。
+GFxUI/MenusDesc/Characters	GFxUI/MenusDesc		View 3D character models.	查看3D角色模型。
+GFxUI/MenusDesc/Characters_Locked	GFxUI/MenusDesc		Unlock by solving Riddler secrets in the Main Story mode.	在主线故事模式中破解谜语人的秘密即可解锁。
+GFxUI/MenusDesc/ConceptGallery	GFxUI/MenusDesc		View environment and character concept art.	查看场景和角色概念图。
+GFxUI/MenusDesc/ConceptGallery_Locked	GFxUI/MenusDesc		Unlock by solving Riddler secrets in the Main Story mode.	在主线故事模式中破解谜语人的秘密即可解锁。
+GFxUI/MenusDesc/Continue	GFxUI/MenusDesc		Resume game from last checkpoint.	从上一个检查点继续游戏。
+GFxUI/MenusDesc/ContinuePlus	GFxUI/MenusDesc		Resume New Game Plus from last checkpoint.	从上一个检查点继续新游戏+。
+GFxUI/MenusDesc/Credits	GFxUI/MenusDesc		View Batman: Arkham City™ credits.	查看《蝙蝠侠：阿卡姆之城》制作人员名单。
+GFxUI/MenusDesc/Exit	GFxUI/MenusDesc		Quit game.	退出游戏。
+GFxUI/MenusDesc/LIVE	GFxUI/MenusDesc		Open Guide.	打开向导。
+GFxUI/MenusDesc/NewGame	GFxUI/MenusDesc		Start the Main Story mode.	开始主线故事模式。
+GFxUI/MenusDesc/NewGamePlus	GFxUI/MenusDesc		Start with all gadgets to take on tough new enemy configurations.	带着所有装备开始，迎战更难对付的新敌人组合。
+GFxUI/MenusDesc/NewGamePlus_Locked	GFxUI/MenusDesc		Complete the Main Story on Normal or Hard difficulty to unlock this mode.	以普通或困难难度完成主线故事，即可解锁此模式。
+GFxUI/MenusDesc/Options3D	GFxUI/MenusDesc		Adjust 3D settings.	调整3D设置。
+GFxUI/MenusDesc/OptionsAudio	GFxUI/MenusDesc		Adjust volume and subtitles settings.	调整音量和字幕设置。
+GFxUI/MenusDesc/OptionsBenchmark	GFxUI/MenusDesc		Test your PC's performance.	测试电脑性能。
+GFxUI/MenusDesc/OptionsControls	GFxUI/MenusDesc		View controls.	查看操作。
+GFxUI/MenusDesc/OptionsGame	GFxUI/MenusDesc		Adjust gameplay and brightness settings.	调整游戏玩法和亮度设置。
+GFxUI/MenusDesc/OptionsMenu	GFxUI/MenusDesc		Adjust game settings and view controls.	调整游戏设置并查看操作。
+GFxUI/MenusDesc/Restart	GFxUI/MenusDesc		Restart from last saved checkpoint.	从上一个保存的检查点重新开始。
+GFxUI/MenusDesc/RestartChallenge	GFxUI/MenusDesc		Restart the challenge.	重新开始挑战。
+GFxUI/MenusDesc/Resume	GFxUI/MenusDesc		Return to gameplay.	返回游戏。
+GFxUI/MenusDesc/Riddler	GFxUI/MenusDesc		Take on Standard, Campaign and Custom challenge maps.	挑战标准、战役和自定义挑战地图。
+GFxUI/MenusDesc/Riddler_Locked	GFxUI/MenusDesc		Unlock by solving Riddler secrets in the Main Story mode.	在主线故事模式中破解谜语人的秘密即可解锁。
+GFxUI/MenusDesc/Stats	GFxUI/MenusDesc		View gameplay statistics.	查看游戏统计数据。
+GFxUI/MenusDesc/Stats_Locked	GFxUI/MenusDesc		No gameplay statistics recorded yet.	尚无游戏统计数据。
+GFxUI/MenusDesc/StoryDLC	GFxUI/MenusDesc		Experience a new story chapter in Arkham City.	体验阿卡姆之城的全新故事章节。
+GFxUI/MenusDesc/StoryDLC_Locked	GFxUI/MenusDesc		Downloadable content package required.	需要可下载内容包。
+GFxUI/MenusDesc/Synopsis	GFxUI/MenusDesc		Previously in Arkham City...	阿卡姆之城前情提要……
+GFxUI/MenusDesc/Synopsis_Locked	GFxUI/MenusDesc		Unlock by progressing through the Main Story mode.	推进主线故事模式即可解锁。
+GFxUI/MenusDesc/VSlice	GFxUI/MenusDesc		15 minute demo of Batman: Arkham City™.	《蝙蝠侠：阿卡姆之城》15分钟试玩。
+GFxUI/MenusDesc/WBID	GFxUI/MenusDesc		Enter your WBID login and password here.	在此输入你的WBID账号和密码。
+GFxUI/Months/1	GFxUI/Months		January	一月
+GFxUI/Months/10	GFxUI/Months		October	十月
+GFxUI/Months/11	GFxUI/Months		November	十一月
+GFxUI/Months/12	GFxUI/Months		December	十二月
+GFxUI/Months/2	GFxUI/Months		February	二月
+GFxUI/Months/3	GFxUI/Months		March	三月
+GFxUI/Months/4	GFxUI/Months		April	四月
+GFxUI/Months/5	GFxUI/Months		May	五月
+GFxUI/Months/6	GFxUI/Months		June	六月
+GFxUI/Months/7	GFxUI/Months		July	七月
+GFxUI/Months/8	GFxUI/Months		August	八月
+GFxUI/Months/9	GFxUI/Months		September	九月
+GFxUI/Options/AcceptAndContinue	GFxUI/Options		Accept and Continue	接受并继续
+GFxUI/Options/AutoFlowOff	GFxUI/Options		Counters must be performed manually with the counter button.	必须用反击键手动反击。
+GFxUI/Options/AutoFlowOn	GFxUI/Options		Counters are performed automatically on the strike button.	按打击键时会自动反击。
+GFxUI/Options/Autoflow	GFxUI/Options		Auto Counters	自动反击
+GFxUI/Options/Brightness	GFxUI/Options		Brightness	亮度
+GFxUI/Options/BuyCode	GFxUI/Options		Buy Code	购买代码
+GFxUI/Options/CameraAssist	GFxUI/Options		Camera Assist	镜头辅助
+GFxUI/Options/Continue	GFxUI/Options		Continue	继续
+GFxUI/Options/ContinueWithoutCW	GFxUI/Options		Continue without Catwoman	不使用猫女继续
+GFxUI/Options/ControlType	GFxUI/Options		Control Type	操作类型
+GFxUI/Options/Difficulty	GFxUI/Options		Difficulty	难度
+GFxUI/Options/EyeInversion3D	GFxUI/Options		Invert Eyes	反转双眼
+GFxUI/Options/ForgotPassword	GFxUI/Options		Forgot password	忘记密码
+GFxUI/Options/Hints	GFxUI/Options		Hints	提示
+GFxUI/Options/Hints2	GFxUI/Options		Hints	提示
+GFxUI/Options/Intensity3D	GFxUI/Options		Intensity	强度
+GFxUI/Options/InvertBatarang	GFxUI/Options		Invert Batarang Flight Controls	反转蝙蝠镖飞行操控
+GFxUI/Options/InvertGlide	GFxUI/Options		Invert Flight Controls	反转飞行操控
+GFxUI/Options/InvertLook	GFxUI/Options		Invert Look	反转视角
+GFxUI/Options/InvertRotation	GFxUI/Options		Invert Rotation	反转旋转
+GFxUI/Options/NewWBID	GFxUI/Options		This is a new WBID	这是新的WBID
+GFxUI/Options/PadOnly	GFxUI/Options		This option only applies to Gamepads.	此选项仅适用于手柄。
+GFxUI/Options/PublicPrivate	GFxUI/Options		Public Game?	公开游戏？
+GFxUI/Options/ReEnter	GFxUI/Options		Re-enter email and password	重新输入邮箱和密码
+GFxUI/Options/ReadEULA	GFxUI/Options		Read EULA	阅读最终用户许可协议
+GFxUI/Options/ReadPrivacyPolicy	GFxUI/Options		Read Privacy Policy	阅读隐私政策
+GFxUI/Options/ReadTermsService	GFxUI/Options		Read Terms of Service	阅读服务条款
+GFxUI/Options/RedeemCode	GFxUI/Options		Redeem code	兑换代码
+GFxUI/Options/Render3D	GFxUI/Options		Render 3D	3D渲染
+GFxUI/Options/SixAxis	GFxUI/Options		SIXAXIS™ wireless controller Glide	SIXAXIS™无线手柄滑翔
+GFxUI/Options/Splitscreen	GFxUI/Options		Splitscreen Type	分屏类型
+GFxUI/Options/StorageDevice	GFxUI/Options		Storage Device	存储设备
+GFxUI/Options/Subtitles	GFxUI/Options		Subtitles	字幕
+GFxUI/Options/Vibration	GFxUI/Options		Vibration	震动
+GFxUI/Options/VolumeDialogue	GFxUI/Options		Dialogue Volume	对白音量
+GFxUI/Options/VolumeHeadset	GFxUI/Options		Headset Volume	耳机音量
+GFxUI/Options/VolumeMusic	GFxUI/Options		Music Volume	音乐音量
+GFxUI/Options/VolumeSFX	GFxUI/Options		SFX Volume	音效音量
+GFxUI/Options/Vsync	GFxUI/Options		V-Sync	垂直同步
+GFxUI/PopUpMsg/AbortCampaignYN	GFxUI/PopUpMsg		All unsaved progress will be lost. Are you sure you want to quit the current Campaign?	所有未保存的进度都将丢失。确定要退出当前战役吗？
+GFxUI/PopUpMsg/AbortChallengeYN	GFxUI/PopUpMsg		All unsaved progress will be lost. Are you sure you want to quit the current challenge?	所有未保存的进度都将丢失。确定要退出当前挑战吗？
+GFxUI/PopUpMsg/CorruptSaveMessage	GFxUI/PopUpMsg		The save game is corrupt. Please delete it.	存档已损坏。请将其删除。
+GFxUI/PopUpMsg/CorruptSaveMessage2	GFxUI/PopUpMsg		The save game is corrupt.	存档已损坏。
+GFxUI/PopUpMsg/CorruptSaveMessage2Overwrite	GFxUI/PopUpMsg		Would you like to overwrite the corrupt save?	要覆盖损坏的存档吗？
+GFxUI/PopUpMsg/DeleteSaveGameMessage	GFxUI/PopUpMsg		Are you sure that you wish to delete that save game?	确定要删除该存档吗？
+GFxUI/PopUpMsg/ExitCampaignYN	GFxUI/PopUpMsg		Any medals gained in this challenge will be lost. Are you sure you want to quit the current challenge?	在本次挑战中获得的奖牌都将丢失。确定要退出当前挑战吗？
+GFxUI/PopUpMsg/ExitFrontendYN	GFxUI/PopUpMsg		All unsaved progress will be lost. Are you sure you want to quit the current game?	所有未保存的进度都将丢失。确定要退出当前游戏吗？
+GFxUI/PopUpMsg/InsufficientFreespaceMessage	GFxUI/PopUpMsg		Insufficient freespace.	可用空间不足。
+GFxUI/PopUpMsg/NewGamePlus	GFxUI/PopUpMsg		NEW GAME PLUS UNLOCKED!	新游戏+已解锁！
+GFxUI/PopUpMsg/NewGamePlusInfo	GFxUI/PopUpMsg		Take on the story mode again but this time armed with every gadget and upgrade you have already collected. However, you're going to need them, as this is the ultimate challenge, with tough new enemy configurations, and faster, better armed enemies right from the start.\n\nIMPORTANT: New Game Plus is a separate mode accessed from the Main Menu and does NOT affect the progress of your original game. XP, upgrades, and gadgets are shared between both modes.	带着已收集的所有装备和升级，再次挑战故事模式。你会用得上它们的，因为这是终极挑战：全新的强悍敌人配置，而且敌人从一开始就更快，武器也更精良。\n\n重要提示：新游戏+是从主菜单进入的独立模式，“不会”影响原有游戏的进度。两种模式共享经验值、升级和装备。
+GFxUI/PopUpMsg/NewGamePlusInfo2	GFxUI/PopUpMsg		Take on the story mode again but this time armed with every gadget and upgrade you have already collected. However, you're going to need them, as this is the ultimate challenge, with no counter icons, tough new enemy configurations, and faster, better armed enemies right from the start.\n\nIMPORTANT: New Game Plus is a separate mode accessed from the Main Menu and does NOT affect the progress of your original game. XP, upgrades, gadgets and Riddler trophies are shared between both modes.	带着已收集的所有装备和升级，再次挑战故事模式。你会用得上它们的，因为这是终极挑战：没有反击图标，有全新的强悍敌人配置，而且敌人从一开始就更快，武器也更精良。\n\n重要提示：新游戏+是从主菜单进入的独立模式，“不会”影响原有游戏的进度。两种模式共享经验值、升级、装备和谜语人奖杯。
+GFxUI/PopUpMsg/NewGamePlus_AltOutfit	GFxUI/PopUpMsg		ALTERNATIVE BATMAN OUTFITS	蝙蝠侠替换服装
+GFxUI/PopUpMsg/NewGamePlus_AltOutfit_Info	GFxUI/PopUpMsg		Any downloaded alternative Batman outfits can now be worn in the Main Story mode and New Game Plus. Choose your alternative outfit after continuing your game from the Main Menu.	已下载的蝙蝠侠替换服装，现在可以在主线故事模式和新游戏+中穿戴。从主菜单继续游戏后，即可选择替换服装。
+GFxUI/PopUpMsg/NoServers	GFxUI/PopUpMsg		No joinable games detected.	没有找到可加入的游戏。
+GFxUI/PopUpMsg/RestartCampaignYN	GFxUI/PopUpMsg		Any medals gained in this challenge will be lost. Are you sure you want to restart from the beginning of this challenge?	在本次挑战中获得的奖牌都将丢失。确定要从头重新开始本次挑战吗？
+GFxUI/PopUpMsg/RestartYN	GFxUI/PopUpMsg		All unsaved progress will be lost. Are you sure you want to restart from the last checkpoint?	所有未保存的进度都将丢失。确定要从上一个检查点重新开始吗？
+GFxUI/PopUpMsg/SelectDifficulty	GFxUI/PopUpMsg		Please choose a difficulty level.	请选择难度。
+GFxUI/Progress/CurrentStatus	GFxUI/Progress		Current Status:	当前状态：
+GFxUI/Progress/LastLocation	GFxUI/Progress		Last Known Location:	最后已知位置：
+GFxUI/Progress/ViewBio	GFxUI/Progress		View Bio	查看人物档案
+GFxUI/Prompt/ACCEPT	GFxUI/Prompt		Accept	接受
+GFxUI/Prompt/Actions	GFxUI/Prompt		Actions	动作
+GFxUI/Prompt/Adjust	GFxUI/Prompt		Adjust	调整
+GFxUI/Prompt/Back	GFxUI/Prompt		Back	返回
+GFxUI/Prompt/Cancel	GFxUI/Prompt		Back	返回
+GFxUI/Prompt/Close	GFxUI/Prompt		Close	关闭
+GFxUI/Prompt/Continue	GFxUI/Prompt		Continue	继续
+GFxUI/Prompt/Cycle	GFxUI/Prompt		Cycle	切换
+GFxUI/Prompt/Delete	GFxUI/Prompt		Delete	删除
+GFxUI/Prompt/ExitSession	GFxUI/Prompt		Exit Session	结束本次游戏
+GFxUI/Prompt/Filter	GFxUI/Prompt		Change Filter	更换筛选
+GFxUI/Prompt/GamerTag	GFxUI/Prompt		Gamer card	玩家卡
+GFxUI/Prompt/Leaderboard	GFxUI/Prompt		Leaderboard	排行榜
+GFxUI/Prompt/Map	GFxUI/Prompt		Map	地图
+GFxUI/Prompt/MapChange	GFxUI/Prompt		Change Map	更换地图
+GFxUI/Prompt/MapDetails	GFxUI/Prompt		Campaign Details	战役详情
+GFxUI/Prompt/Move	GFxUI/Prompt		Move	移动
+GFxUI/Prompt/Movement	GFxUI/Prompt		Movement	移动
+GFxUI/Prompt/Play	GFxUI/Prompt		Play	播放
+GFxUI/Prompt/PlayerMenu	GFxUI/Prompt		Player Menu	玩家菜单
+GFxUI/Prompt/Reset	GFxUI/Prompt		Defaults	默认设置
+GFxUI/Prompt/Scroll	GFxUI/Prompt		Scroll	滚动
+GFxUI/Prompt/Select	GFxUI/Prompt		Select	选择
+GFxUI/Prompt/Show	GFxUI/Prompt		Show	显示
+GFxUI/Prompt/Skip	GFxUI/Prompt		Skip	跳过
+GFxUI/SideStory/Prefix	GFxUI/SideStory		SIDE MISSION:	支线任务：
+GFxUI/SideStory/SUI_Close	GFxUI/SideStory		Side Story Completed	支线故事已完成
+GFxUI/SideStory/SUI_Open	GFxUI/SideStory		New Side Story Added	已添加新的支线故事
+GFxUI/SideStory/SUI_Update	GFxUI/SideStory		Side Story Updated	支线故事已更新
+GFxUI/Statistics/Bios	GFxUI/Statistics		Bat Computer Data	蝙蝠电脑资料
+GFxUI/Statistics/CF_ARTraining	GFxUI/Statistics		A.R. Training	AR训练
+GFxUI/Statistics/CF_Azrael	GFxUI/Statistics		Watcher in the Wings	幕后的注视者
+GFxUI/Statistics/CF_Bane	GFxUI/Statistics		Fragile Alliance	脆弱同盟
+GFxUI/Statistics/CF_Bullies	GFxUI/Statistics		Acts of Violence	暴力行径
+GFxUI/Statistics/CF_DeadShot	GFxUI/Statistics		Shot in the Dark	暗处冷枪
+GFxUI/Statistics/CF_FreezeCluster	GFxUI/Statistics		Hot and Cold	忽冷忽热
+GFxUI/Statistics/CF_Hush	GFxUI/Statistics		Identity Theft	身份盗窃案
+GFxUI/Statistics/CF_IceBergCops	GFxUI/Statistics		Remote Hideaway	偏僻藏身处
+GFxUI/Statistics/CF_Mad_Hatter	GFxUI/Statistics		The Tea Party	疯狂茶会
+GFxUI/Statistics/CF_Nora	GFxUI/Statistics		Heart of Ice	冰冷之心
+GFxUI/Statistics/CF_Riddler	GFxUI/Statistics		Enigma Conundrum	谜中之谜
+GFxUI/Statistics/CF_Zsasz	GFxUI/Statistics		Cold Call Killer	来电杀手
+GFxUI/Statistics/CW_Loot	GFxUI/Statistics		Loot Retrieved	已取回战利品
+GFxUI/Statistics/CW_Total	GFxUI/Statistics		Overall Progress	总进度
+GFxUI/Statistics/CW_Trophies	GFxUI/Statistics		Riddler Trophies	谜语人奖杯
+GFxUI/Statistics/CW_Upgrades	GFxUI/Statistics		Upgrades	升级
+GFxUI/Statistics/Catwoman	GFxUI/Statistics		Catwoman	猫女
+GFxUI/Statistics/CatwomanNA	GFxUI/Statistics		Catwoman - Not Installed	猫女 - 未安装
+GFxUI/Statistics/CollectTotal	GFxUI/Statistics		Overall Progress	总进度
+GFxUI/Statistics/Concepts	GFxUI/Statistics		Concept Art	概念图
+GFxUI/Statistics/EP1_Story	GFxUI/Statistics		Story Percentage	故事完成度
+GFxUI/Statistics/EP1_Total	GFxUI/Statistics		Overall Progress	总进度
+GFxUI/Statistics/EP1_Trophies	GFxUI/Statistics		Harley Balloons	哈莉气球
+GFxUI/Statistics/Episode1	GFxUI/Statistics		Harley Quinn's Revenge	哈莉·奎茵的复仇
+GFxUI/Statistics/Informants	GFxUI/Statistics		Informants Interrogated	已审问线人
+GFxUI/Statistics/MainStory	GFxUI/Statistics		Story Mode	故事模式
+GFxUI/Statistics/PercentComplete	GFxUI/Statistics		% Complete	% 完成
+GFxUI/Statistics/Ridder_Medals	GFxUI/Statistics		Riddler's Revenge Medals	谜语人的复仇奖牌
+GFxUI/Statistics/RiddlerDLC_Bm_CampMedals	GFxUI/Statistics		Batman's Campaign Medals	蝙蝠侠战役奖牌
+GFxUI/Statistics/RiddlerDLC_Bm_Medals	GFxUI/Statistics		Batman's Ranked Medals	蝙蝠侠排名奖牌
+GFxUI/Statistics/RiddlerDLC_Cw_CampMedals	GFxUI/Statistics		Catwoman's Campaign Medals	猫女战役奖牌
+GFxUI/Statistics/RiddlerDLC_Cw_Medals	GFxUI/Statistics		Catwoman's Ranked Medals	猫女排名奖牌
+GFxUI/Statistics/RiddlerDLC_Medals	GFxUI/Statistics		Challenge Medals	挑战奖牌
+GFxUI/Statistics/RiddlerDLC_Nw_CampMedals	GFxUI/Statistics		Nightwing's Campaign Medals	夜翼战役奖牌
+GFxUI/Statistics/RiddlerDLC_Nw_Medals	GFxUI/Statistics		Nightwing's Ranked Medals	夜翼排名奖牌
+GFxUI/Statistics/RiddlerDLC_Rb_CampMedals	GFxUI/Statistics		Robin's Campaign Medals	罗宾战役奖牌
+GFxUI/Statistics/RiddlerDLC_Rb_Medals	GFxUI/Statistics		Robin's Ranked Medals	罗宾排名奖牌
+GFxUI/Statistics/RiddlerDLC_Total	GFxUI/Statistics		Overall Progress	总进度
+GFxUI/Statistics/Riddler_Bm_CampMedals	GFxUI/Statistics		Campaign Medals	战役奖牌
+GFxUI/Statistics/Riddler_Bm_Medals	GFxUI/Statistics		Ranked Medals	排名奖牌
+GFxUI/Statistics/Riddler_Medals	GFxUI/Statistics		Challenge Medals	挑战奖牌
+GFxUI/Statistics/Riddler_Total	GFxUI/Statistics		Overall Progress	总进度
+GFxUI/Statistics/RiddlersRevenge	GFxUI/Statistics		Riddler's Revenge	谜语人的复仇
+GFxUI/Statistics/RiddlersRevengeDLC	GFxUI/Statistics		Riddler's Revenge Downloadable Content	谜语人的复仇可下载内容
+GFxUI/Statistics/Riddles	GFxUI/Statistics		Riddler Secrets	谜语人秘密
+GFxUI/Statistics/StoryMode	GFxUI/Statistics		Original	原版
+GFxUI/Statistics/StoryModePlus	GFxUI/Statistics		Story +	故事+
+GFxUI/Statistics/StoryProgress	GFxUI/Statistics		Main Story Progress	主线故事进度
+GFxUI/Statistics/Total	GFxUI/Statistics		Overall Progress	总进度
+GFxUI/Statistics/Trophies	GFxUI/Statistics		Character Trophies	角色奖杯
+GFxUI/Statistics/Upgrades	GFxUI/Statistics		WayneTech Upgrades	韦恩科技升级
+GFxUI/Statistics/UpgradesCollectables	GFxUI/Statistics		Upgrades and Collectables	升级与收集品
+GFxUI/TabMenu/Bios	GFxUI/TabMenu		BATCOMPUTER DATA	蝙蝠电脑资料
+GFxUI/TabMenu/Enygma	GFxUI/TabMenu		ENIGMA	谜题
+GFxUI/TabMenu/Map	GFxUI/TabMenu		MAP/OBJECTIVES	地图与目标
+GFxUI/TabMenu/Riddler	GFxUI/TabMenu		RIDDLES	谜语
+GFxUI/TabMenu/Upgrade	GFxUI/TabMenu		WAYNETECH	韦恩科技
+GFxUI/Titles/Actions	GFxUI/Titles		ACTIONS	动作
+GFxUI/Titles/CatwomanEpisodes	GFxUI/Titles		CATWOMAN EPISODES	猫女篇
+GFxUI/Titles/CharacterSelect	GFxUI/Titles		SELECT CHARACTER	选择角色
+GFxUI/Titles/CharacterViewer	GFxUI/Titles		CHARACTER TROPHIES	角色奖杯
+GFxUI/Titles/Combat	GFxUI/Titles		COMBAT	格斗
+GFxUI/Titles/ConceptArt	GFxUI/Titles		CONCEPT ART GALLERY	概念图库
+GFxUI/Titles/Confirm	GFxUI/Titles		CONFIRM	确认
+GFxUI/Titles/Congratulations	GFxUI/Titles		CONGRATULATIONS	恭喜
+GFxUI/Titles/DifficultySelect	GFxUI/Titles		NEW GAME OPTIONS	新游戏选项
+GFxUI/Titles/Gadgets	GFxUI/Titles		GADGETS	装备
+GFxUI/Titles/GameTypeSelect	GFxUI/Titles		SELECT CHALLENGE TYPE	选择挑战类型
+GFxUI/Titles/Loading	GFxUI/Titles		LOADING	载入中
+GFxUI/Titles/MainMenu	GFxUI/Titles		MAIN MENU	主菜单
+GFxUI/Titles/MapSelect	GFxUI/Titles		SELECT CHALLENGE	选择挑战
+GFxUI/Titles/MapSelectCampaign	GFxUI/Titles		SELECT CAMPAIGN	选择战役
+GFxUI/Titles/MapSelectCustom	GFxUI/Titles		SELECT CUSTOM CHALLENGE	选择自定义挑战
+GFxUI/Titles/MapSelectRanked	GFxUI/Titles		SELECT CHALLENGE	选择挑战
+GFxUI/Titles/Movements	GFxUI/Titles		NAVIGATION	移动
+GFxUI/Titles/Options3D	GFxUI/Titles		3D OPTIONS	3D选项
+GFxUI/Titles/OptionsAudio	GFxUI/Titles		AUDIO OPTIONS	音频选项
+GFxUI/Titles/OptionsControls	GFxUI/Titles		CONTROLS	操作
+GFxUI/Titles/OptionsGame	GFxUI/Titles		GAME OPTIONS	游戏选项
+GFxUI/Titles/Previously	GFxUI/Titles		PREVIOUSLY...	前情提要……
+GFxUI/Titles/Redeem	GFxUI/Titles		REDEEM CODE	兑换代码
+GFxUI/Titles/Riddler	GFxUI/Titles		RIDDLER'S REVENGE	谜语人的复仇
+GFxUI/Titles/Riddler2	GFxUI/Titles		RIDDLER'S\nREVENGE	谜语人的\n复仇
+GFxUI/Titles/SkinSelect	GFxUI/Titles		SELECT CHARACTER SKIN	选择角色皮肤
+GFxUI/Titles/SlotSelect	GFxUI/Titles		SELECT SAVED GAME	选择存档
+GFxUI/Titles/Stats	GFxUI/Titles		STATISTICS	统计数据
+GFxUI/Titles/Synopsis	GFxUI/Titles		STORY SYNOPSIS	剧情梗概
+GFxUI/Titles/WBID	GFxUI/Titles		WBID LOGIN	WBID登录
+GFxUI/ToolTip/Brightness	GFxUI/ToolTip		The darkened Batman logo on the picture above should only just be visible.	上图中变暗的蝙蝠侠标志应调到刚刚能看见的程度。
+GFxUI/ToolTip/CameraAssist	GFxUI/ToolTip		Camera will track Batman's movement direction automatically when walking or crouching.	步行或蹲下时，镜头会自动跟随蝙蝠侠的移动方向。
+GFxUI/ToolTip/EyeInversion3D	GFxUI/ToolTip		This setting requires 3DTV mode to be enabled.	此设置需要先启用3D电视模式。
+GFxUI/ToolTip/Hints	GFxUI/ToolTip		Hints will be given upon death or when stuck on a tough challenge. This option can be turned on or off at any time during play from the Game Options menu.	死亡或卡在困难挑战时会给出提示。游戏过程中随时可以从游戏选项菜单开启或关闭此选项。
+GFxUI/ToolTip/Hints2	GFxUI/ToolTip		Hints will be given upon death or when stuck on a tough challenge.	死亡或卡在困难挑战时会给出提示。
+GFxUI/ToolTip/TutorialText	GFxUI/ToolTip		Provides tutorial messages for new players.	为新玩家提供教学信息。
+GFxUI/UI/3DTV	GFxUI/UI		3DTV	3DTV
+GFxUI/UI/ArmouredBatmanUnlocked	GFxUI/UI		Congratulations! You have unlocked the Armored Batsuit for use in the Challenge Mode.	恭喜！你解锁了装甲蝙蝠战衣，可在挑战模式中使用。
+GFxUI/UI/BiosUnlocked	GFxUI/UI		Character Bios	人物档案
+GFxUI/UI/Campaign	GFxUI/UI		Campaign	战役
+GFxUI/UI/CatwomanEpisodeInfo	GFxUI/UI		"You already have a Game in progress, but you can replay the Catwoman story sections via the ""Catwoman Episode"" menu option."	你已有进行中的游戏，但可以通过“猫女篇”菜单选项重玩猫女的故事章节。
+GFxUI/UI/ChallengeDied	GFxUI/UI		CHALLENGE FAILED	挑战失败
+GFxUI/UI/ChallengeExit	GFxUI/UI		Exit the Challenge?	退出挑战？
+GFxUI/UI/ChallengeMode	GFxUI/UI		CHALLENGE MODE	挑战模式
+GFxUI/UI/ChallengeRetry	GFxUI/UI		Retry Challenge?	重试挑战？
+GFxUI/UI/Challenges	GFxUI/UI		Challenges	挑战
+GFxUI/UI/CharacterBio	GFxUI/UI		CHARACTER BIOS	人物档案
+GFxUI/UI/CharacterViewer	GFxUI/UI		Character Trophies	角色奖杯
+GFxUI/UI/ChooseDifficulty	GFxUI/UI		CHOOSE DIFFICULTY	选择难度
+GFxUI/UI/CompletedChallenges	GFxUI/UI		Completed Challenges:	已完成的挑战：
+GFxUI/UI/ConfirmDelete	GFxUI/UI		Are you sure you wish to delete this Save Game?	确定要删除此存档吗？
+GFxUI/UI/ConfirmUpgrade	GFxUI/UI		Are you sure you wish to take this upgrade?	确定要选择这项升级吗？
+GFxUI/UI/Continue	GFxUI/UI		Continue	继续
+GFxUI/UI/ControlConfig	GFxUI/UI		Controller Configuration	手柄配置
+GFxUI/UI/Controls	GFxUI/UI		View Controls	查看操作
+GFxUI/UI/Credits	GFxUI/UI		Credits	制作人员
+GFxUI/UI/Custom	GFxUI/UI		Custom	自定义
+GFxUI/UI/DemoChallenge	GFxUI/UI		DEMO CHALLENGE	试玩挑战
+GFxUI/UI/Difficulty	GFxUI/UI		Difficulty	难度
+GFxUI/UI/Disable	GFxUI/UI		Disable	停用
+GFxUI/UI/Easy	GFxUI/UI		EASY	简单
+GFxUI/UI/Either	GFxUI/UI		Either	任一
+GFxUI/UI/Enable	GFxUI/UI		Enable	启用
+GFxUI/UI/FreeFlowCombat	GFxUI/UI		Freeflow Combat	自由流战斗
+GFxUI/UI/GalleyPage1	GFxUI/UI		PAGE 1	第 1 页
+GFxUI/UI/GalleyPage2	GFxUI/UI		PAGE 2	第 2 页
+GFxUI/UI/GalleyPage3	GFxUI/UI		PAGE 3	第 3 页
+GFxUI/UI/GalleyPage4	GFxUI/UI		PAGE 4	第 4 页
+GFxUI/UI/GameOver	GFxUI/UI		MISSION FAILED	任务失败
+GFxUI/UI/Gamepad	GFxUI/UI		XBOX 360	XBOX 360
+GFxUI/UI/Gamepad2	GFxUI/UI		CONTROLLER FOR WINDOWS	Windows版手柄
+GFxUI/UI/Hard	GFxUI/UI		HARD	困难
+GFxUI/UI/HardDifficultyWarning	GFxUI/UI		Enemies are tougher and have better awareness of Batman's hiding places.\n\nThere is no attack indicator to assist in combat.\n\nThis should only be attempted by players who are experts at Batman: Arkham Asylum, or the very brave!	敌人更强悍，也更善于察觉蝙蝠侠的藏身之处。\n\n没有攻击提示来辅助战斗。\n\n只建议精通《蝙蝠侠：阿卡姆疯人院》的玩家，或非常勇敢的人尝试！
+GFxUI/UI/HideStats	GFxUI/UI		Hide Statistics	隐藏统计数据
+GFxUI/UI/Hint	GFxUI/UI		HINT	提示
+GFxUI/UI/Horizontal	GFxUI/UI		Horizontal	水平
+GFxUI/UI/InfiColor	GFxUI/UI		INFICOLOR	INFICOLOR
+GFxUI/UI/Information	GFxUI/UI		Information	信息
+GFxUI/UI/Intro	GFxUI/UI		Intro	开场
+GFxUI/UI/KeepOptionChanges	GFxUI/UI		Do you want to keep the changed Options?	要保留更改后的选项吗？
+GFxUI/UI/Keyboard	GFxUI/UI		Keyboard	键盘
+GFxUI/UI/KeyboardAlt	GFxUI/UI		Keyboard Alt.	键盘（备选）
+GFxUI/UI/MainMenu	GFxUI/UI		MAIN MENU	主菜单
+GFxUI/UI/Metres	GFxUI/UI		m	米
+GFxUI/UI/Mode0	GFxUI/UI		Type-A	A型
+GFxUI/UI/Mode1	GFxUI/UI		Type-B	B型
+GFxUI/UI/Mode2	GFxUI/UI		Type-C	C型
+GFxUI/UI/New	GFxUI/UI		NEW	新
+GFxUI/UI/NewGame	GFxUI/UI		NEW GAME	新游戏
+GFxUI/UI/NextLoc	GFxUI/UI		Next Location	下一个地点
+GFxUI/UI/No	GFxUI/UI		No	否
+GFxUI/UI/NoContinueWithoutCatwoman	GFxUI/UI		The playable Catwoman downloadable content was not found. You have saved at a point that requires playable Catwoman to be present to continue your game progress.	找不到可操控猫女的可下载内容。你存档的位置需要可操控的猫女，才能继续游戏进度。
+GFxUI/UI/NoSaveLoseProgress	GFxUI/UI		Any progress may be lost, are you sure you wish to return?	可能会丢失进度，确定要返回吗？
+GFxUI/UI/NoStoryProgress	GFxUI/UI		Story not started.	故事尚未开始。
+GFxUI/UI/Normal	GFxUI/UI		NORMAL	普通
+GFxUI/UI/Off	GFxUI/UI		Off	关
+GFxUI/UI/On	GFxUI/UI		On	开
+GFxUI/UI/OverwriteStoryProgress	GFxUI/UI		Are you sure that you wish to overwrite your existing Story progress?	确定要覆盖现有的故事进度吗？
+GFxUI/UI/Page	GFxUI/UI		SECTION	章节
+GFxUI/UI/Paused	GFxUI/UI		PAUSE MENU	暂停菜单
+GFxUI/UI/PredatorGoals	GFxUI/UI		PREDATOR MEDAL CHALLENGES	猎手奖牌挑战
+GFxUI/UI/PressStart	GFxUI/UI		Press START	按下开始键
+GFxUI/UI/PrevLoc	GFxUI/UI		Previous Location	上一个地点
+GFxUI/UI/ProfileSelect	GFxUI/UI		PROFILE SELECT	选择档案
+GFxUI/UI/ProfileStats	GFxUI/UI		PROFILE STATISTICS	档案统计
+GFxUI/UI/Quit	GFxUI/UI		QUIT	退出
+GFxUI/UI/Rank	GFxUI/UI		Rank	名次
+GFxUI/UI/Ranked	GFxUI/UI		Ranked	排名
+GFxUI/UI/Replay	GFxUI/UI		Replay	重玩
+GFxUI/UI/Restart	GFxUI/UI		Restart from Checkpoint	从检查点重新开始
+GFxUI/UI/RestartChallenge	GFxUI/UI		Restart Challenge	重新开始挑战
+GFxUI/UI/Resume	GFxUI/UI		RESUME	继续
+GFxUI/UI/Retry	GFxUI/UI		RETRY	重试
+GFxUI/UI/Retry2	GFxUI/UI		Retry Challenge	重试挑战
+GFxUI/UI/RetryChallenge	GFxUI/UI		Retry from the beginning?	从头重试？
+GFxUI/UI/RetryCount	GFxUI/UI		Retries Available:	剩余重试次数：
+GFxUI/UI/Riddler	GFxUI/UI		Riddles	谜语
+GFxUI/UI/SavePending	GFxUI/UI		Please wait a moment while game data is saved.	正在保存游戏数据，请稍候。
+GFxUI/UI/Saving	GFxUI/UI		Saving...	正在保存……
+GFxUI/UI/Score	GFxUI/UI		Score:	得分：
+GFxUI/UI/Secrets	GFxUI/UI		Secrets:	秘密：
+GFxUI/UI/ShowStats	GFxUI/UI		Show Statistics	显示统计数据
+GFxUI/UI/SignedIn	GFxUI/UI		Signed in as:	登录身份：
+GFxUI/UI/SixAxis	GFxUI/UI		Motion sensor function	动作感应功能
+GFxUI/UI/StartGame	GFxUI/UI		Start Game	开始游戏
+GFxUI/UI/StoryMode	GFxUI/UI		CONTINUE STORY	继续故事
+GFxUI/UI/Subtitles	GFxUI/UI		SUBTITLES	字幕
+GFxUI/UI/Time	GFxUI/UI		Time:	时间：
+GFxUI/UI/TimePlayed	GFxUI/UI		Time Played:	游戏时间：
+GFxUI/UI/TotalComplete	GFxUI/UI		COMPLETE	完成
+GFxUI/UI/TotalScore	GFxUI/UI		TOTAL	总计
+GFxUI/UI/UnlockedChallenges	GFxUI/UI		Unlocked Challenges:	已解锁的挑战：
+GFxUI/UI/UnlockedCharBios	GFxUI/UI		Unlocked Character Bios:	已解锁的人物档案：
+GFxUI/UI/Upgrades	GFxUI/UI		Upgrades	升级
+GFxUI/UI/Vertical	GFxUI/UI		Vertical	垂直
+GFxUI/UI/ViewBio	GFxUI/UI		View Character Bio	查看人物档案
+GFxUI/UI/ViewCityStory	GFxUI/UI		View Arkham City Story	查看阿卡姆之城故事
+GFxUI/UI/ViewDatabase	GFxUI/UI		View Case File	查看案件档案
+GFxUI/UI/ViewEnygma	GFxUI/UI		View Enigma Emulation	查看谜语机模拟
+GFxUI/UI/ViewMap	GFxUI/UI		Location added to map	位置已添加到地图
+GFxUI/UI/ViewNewDeadshotVictim	GFxUI/UI		View Deadshot Victim Location	查看死亡射手受害者位置
+GFxUI/UI/ViewNewHushVictim	GFxUI/UI		View Murder Victim Location	查看命案受害者位置
+GFxUI/UI/ViewNewSideStory	GFxUI/UI		View New Side Mission	查看新的支线任务
+GFxUI/UI/ViewRiddler	GFxUI/UI		View Riddler Grid	查看谜语人网格
+GFxUI/UI/ViewTape	GFxUI/UI		Listen to Voicemail	收听语音留言
+GFxUI/UI/ViewUpgrade	GFxUI/UI		View Upgrades	查看升级
+GFxUI/UI/WaveComplete	GFxUI/UI		Wave Complete	本波完成
+GFxUI/UI/Yes	GFxUI/UI		Yes	是
+PC/Prompt/DLCStore	PC/Prompt		LIVE Marketplace	LIVE市场
+PC/Prompt/SteamStore	PC/Prompt		Steam Store	Steam商店
+PC/UI/BmLauncherInfo	PC/UI		To change controls and display settings, right click the game icon in the Games Explorer in Windows 7/Vista and select Launcher, or select Launcher from the Start menu in Windows XP.	要更改操作和显示设置，请在Windows 7/Vista的“游戏资源管理器”中右键单击游戏图标，选择“启动器”；或在Windows XP的开始菜单中选择“启动器”。
+PC/UI/CatwomanInfo	PC/UI		Catwoman is a unique character with her own story, moves, and weapons. Unlock Catwoman by redeeming the 1st purchaser code included in the game case, or by visiting LIVE Marketplace.	猫女是个独特的角色，有自己的故事、招式和武器。兑换游戏包装盒内的首批购买者代码，或前往LIVE市场，即可解锁猫女。
+PC/UI/ChallengeNeedsLoggedIn	PC/UI		You need to be signed into a LIVE Profile and connected to LIVE to access the leaderboards. Scores will not be recorded on the leaderboards. Do you wish to proceed offline?	需要登录LIVE档案并连接LIVE，才能查看排行榜。分数不会记录在排行榜上。要离线继续吗？
+PC/UI/CorruptSave	PC/UI		The save is corrupt. Please delete it.	存档已损坏。请将其删除。
+PC/UI/DLCNeedsLoggedIn	PC/UI		You need to be signed into a LIVE Profile to access Downloadable Content.	需要登录LIVE档案，才能使用可下载内容。
+PC/UI/Exit	PC/UI		Are you sure you wish to exit to desktop? Any unsaved progress will be lost.	确定要退出到桌面吗？所有未保存的进度都将丢失。
+PC/UI/ExitToDesktopMsg	PC/UI		Are you sure you wish to exit to desktop?	确定要退出到桌面吗？
+PC/UI/Gamertag	PC/UI		Gamertag	玩家代号
+PC/UI/GoOnlineForStore	PC/UI		You must be signed into a LIVE-enabled profile to access the LIVE Marketplace.	必须登录启用LIVE的档案，才能访问LIVE市场。
+PC/UI/LeaderboardFetch	PC/UI		Retrieving Leaderboard Results.	正在获取排行榜结果。
+PC/UI/LeaderboardFetchError	PC/UI		Failed to retrieve Leaderboard Results.	获取排行榜结果失败。
+PC/UI/LeaderboardNotOnline	PC/UI		You need to be connected to LIVE to access the leaderboards.	需要连接LIVE，才能查看排行榜。
+PC/UI/Marketplace	PC/UI		LIVE Marketplace	LIVE市场
+PC/UI/NeedFreespace	PC/UI		Insufficient free space to create a new save game.	可用空间不足，无法创建新的游戏存档。
+PC/UI/NoDLCPresent	PC/UI		New downloadable content available. Connect to LIVE Marketplace to download.	有新的可下载内容。请连接LIVE市场下载。
+PC/UI/NoDLCPresentSoon	PC/UI		Connect to LIVE Marketplace to download additional content.	请连接LIVE市场，下载更多内容。
+PC/UI/NoSavingWithoutSteamClient	PC/UI		The Steam Client must be running for save functionality to be available... The Game will not save your progress to disc unless you restart the Game with the Steam Client running.	必须运行Steam客户端，才能使用存档功能……除非在Steam客户端运行时重新启动游戏，否则游戏不会把进度保存到硬盘。
+PC/UI/NoSteamStore	PC/UI		Unable to open the Steam Store. Please ensure that the Steam client is active and that the Steam Overlay is enabled.	无法打开Steam商店。请确认Steam客户端正在运行，并且已启用Steam界面。
+PC/UI/OnlineDisabled	PC/UI		Online service is disabled due to parental control restrictions.	由于家长控制限制，在线服务已停用。
+PC/UI/PressStart	PC/UI		Click to Start	点击开始
+PC/UI/SavingDesc	PC/UI		This game supports Autosave and this icon will appear whenever game data is being saved.\n\nPlease do not turn off your computer while this icon is visible.	本游戏支持自动保存，保存游戏数据时会出现此图标。\n\n此图标显示时，请不要关闭电脑。
+PC/UI/ScanningDLC	PC/UI		Searching for Downloadable Content.	正在搜索可下载内容。
+PC/UI/ScanningDLCTitle	PC/UI		Please Wait...	请稍候……
+PC/UI/SteamInitFailure	PC/UI		Unable to connect to an active Steam client. Please ensure that Steam is running.	无法连接到正在运行的Steam客户端。请确认Steam正在运行。
+PC/UI/SteamNotLoggedIn	PC/UI		You are not currently logged in to a Steam account.	你目前没有登录Steam账号。
+PC/UI/WBIDMustBeSignedIn	PC/UI		You need to be signed into a LIVE gamer profile and connected to LIVE to access the WBID login.	需要登录LIVE玩家档案并连接LIVE，才能进行WBID登录。
+Xbox/Prompt/DLCStore	Xbox/Prompt		Xbox LIVE Marketplace	Xbox LIVE市场
+Xbox/UI/CatwomanInfo	Xbox/UI		Catwoman is a unique character with her own story, moves, and weapons. Unlock Catwoman by redeeming the 1st purchaser code included in the game case, or by visiting Xbox LIVE Marketplace.	猫女是一名独特的角色，有自己的剧情、招式和武器。使用游戏盒内附的首批购买者代码兑换，或前往Xbox LIVE市场，即可解锁猫女。
+Xbox/UI/ChallengeNeedsLoggedIn	Xbox/UI		You need to be signed into a Xbox LIVE Gamer Profile and connected to Xbox LIVE to access the leaderboards. Scores will not be recorded on the leaderboards. Do you wish to proceed offline?	需要登录Xbox LIVE玩家档案并连接Xbox LIVE，才能查看排行榜。分数不会记录在排行榜上。要离线继续吗？
+Xbox/UI/CorruptDLCFound	Xbox/UI		Corrupt downloadable content detected. It will not be available for use. Please delete it using the Xbox Dashboard.	检测到已损坏的可下载内容，无法使用。请在Xbox主界面将其删除。
+Xbox/UI/CorruptSave	Xbox/UI		The save is corrupt. Please delete it.	存档已损坏。请将其删除。
+Xbox/UI/DLCAvailable	Xbox/UI		Downloadable Content Available.	有可用的可下载内容。
+Xbox/UI/DLCHasChanged_MainMenu	Xbox/UI		A sign-in or Downloadable Content change has taken place. Returning to the Main Menu.	登录状态或可下载内容已更改。正在返回主菜单。
+Xbox/UI/DLCNeedsLoggedIn	Xbox/UI		You need to be signed into a Gamer Profile to access Downloadable Content.	需要登录玩家档案，才能使用可下载内容。
+Xbox/UI/DLCNeedsSavingEnabled	Xbox/UI		You need to be signed into a Gamer Profile, and have selected a Storage Device, to access Downloadable Content.	需要登录玩家档案并选择存储设备，才能使用可下载内容。
+Xbox/UI/DeviceHDD	Xbox/UI		Hard Drive	硬盘
+Xbox/UI/DeviceSelector	Xbox/UI		Select Storage Device	选择存储设备
+Xbox/UI/Gamertag	Xbox/UI		Gamertag	玩家代号
+Xbox/UI/GoOnlineForStore	Xbox/UI		You need to be signed into Xbox LIVE to access the Xbox LIVE Marketplace.	需要登录Xbox LIVE，才能访问Xbox LIVE市场。
+Xbox/UI/LeaderboardFetch	Xbox/UI		Retrieving Leaderboard Results.	正在获取排行榜结果。
+Xbox/UI/LeaderboardFetchError	Xbox/UI		Failed to retrieve Leaderboard Results.	获取排行榜结果失败。
+Xbox/UI/LeaderboardNotOnline	Xbox/UI		You need to be signed into Xbox LIVE to access the leaderboards.	需要登录Xbox LIVE才能查看排行榜。
+Xbox/UI/Marketplace	Xbox/UI		Xbox LIVE Marketplace	Xbox LIVE市场
+Xbox/UI/NeedFreespace	Xbox/UI		Insufficient free space to create a new save game. Open the Device selector?	可用空间不足，无法创建新的游戏存档。要打开存储设备选择器吗？
+Xbox/UI/NoController	Xbox/UI		Please reconnect the controller.	请重新连接手柄。
+Xbox/UI/NoDLCPresent	Xbox/UI		New downloadable content available. Connect to Xbox LIVE Marketplace to download.	有新的可下载内容。请连接Xbox LIVE市场下载。
+Xbox/UI/NoDLCPresentSoon	Xbox/UI		Connect to Xbox LIVE Marketplace to download additional content.	请连接Xbox LIVE市场，下载更多内容。
+Xbox/UI/OnlineDisabled	Xbox/UI		Online service is disabled due to parental control restrictions.	由于家长控制限制，在线服务已停用。
+Xbox/UI/SavingDesc	Xbox/UI		This game supports Autosave and this icon will appear whenever game data is being saved.\n\nPlease do not turn off your console while this icon is visible.	本游戏支持自动保存，保存游戏数据时会出现此图标。\n\n此图标显示时，请不要关闭主机。
+Xbox/UI/ScanningDLC	Xbox/UI		Searching for Downloadable Content.\nPlease do not remove any storage device.	正在搜索可下载内容。\n请不要移除任何存储设备。
+Xbox/UI/ScanningDLCTitle	Xbox/UI		Please Wait...	请稍候……
+Xbox/UI/WBIDMustBeSignedIn	Xbox/UI		You need to be signed into a Xbox LIVE Profile and connected to Xbox LIVE to access the WBID login.	需要登录Xbox LIVE档案并连接Xbox LIVE，才能使用WBID登录。

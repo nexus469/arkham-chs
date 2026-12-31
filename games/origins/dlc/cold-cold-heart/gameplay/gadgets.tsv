@@ -1,0 +1,9 @@
+id	scene	speaker	en	zh
+DLCFreeze/GadgetHelp/ButtonPromptHeatGloves	DLCFreeze/GadgetHelp		Activate Thermal Gloves	启动加热手套
+FRONTEND/GadgetHelp/ButtonPromptHeatGloves	FRONTEND/GadgetHelp		Activate Thermal Gloves	启动加热手套
+FRONTEND/GadgetHelp/MShockGlovesDischarge	FRONTEND/GadgetHelp		Charge	充能
+GFxUI/GadgetSelect/MHeatGlovesBm	GFxUI/GadgetSelect		Thermal Gloves	加热手套
+GFxUI/GadgetSelect/MBatarangBmHeat	GFxUI/GadgetSelect		Thermal Batarang	热能蝙蝠镖
+GFxUI/GadgetSelect/MBatarang_MultiTargetHeat	GFxUI/GadgetSelect		Triple Thermal Batarang	三重热能蝙蝠镖
+GFxUI/GadgetSelect/MBatarang_ControllableHeat	GFxUI/GadgetSelect		Remote Thermal Batarang	遥控热能蝙蝠镖
+GFxUI/GadgetSelect/MDualClawDLCF	GFxUI/GadgetSelect		Remote Claw	遥控爪

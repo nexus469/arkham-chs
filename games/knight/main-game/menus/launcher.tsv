@@ -1,0 +1,173 @@
+id	scene	speaker	en	zh
+PC/AutoRun/IDS_ABOUT_COPYRIGHT	PC/AutoRun		Copyright (C) 2008 Rocksteady Studios Ltd	Copyright (C) 2008 Rocksteady Studios Ltd
+PC/AutoRun/IDS_ABOUT_TITLE	PC/AutoRun		About BmAutorun	关于BmAutorun
+PC/AutoRun/IDS_ABOUT_VERSION	PC/AutoRun		BmAutorun Version 1.0	BmAutorun 1.0版
+PC/AutoRun/IDS_ABOUTBOX	PC/AutoRun		&About BmAutorun…	&关于BmAutorun……
+PC/AutoRun/IDS_APPERROR_DEFAULT	PC/AutoRun		Error Running App	程序运行错误
+PC/AutoRun/IDS_APPERROR_FILE_NOT_FOUND	PC/AutoRun		The specified file was not found	未找到指定文件
+PC/AutoRun/IDS_DLG_INSTALL_DEMO	PC/AutoRun		Install Demo	安装试玩版
+PC/AutoRun/IDS_DLG_INSTALL_DX	PC/AutoRun		Install DirectX	安装DirectX
+PC/AutoRun/IDS_DLG_INSTALL_GAME	PC/AutoRun		Install Game	安装游戏
+PC/AutoRun/IDS_DLG_PLAY_GAME	PC/AutoRun		Play Game	开始游戏
+PC/AutoRun/IDS_DLG_QUIT	PC/AutoRun		Quit	退出
+PC/AutoRun/IDS_DLG_SETUP_GAME	PC/AutoRun		Game Setup	游戏设置
+PC/AutoRun/IDS_DLG_VIEW_README	PC/AutoRun		View Readme	查看自述文件
+PC/AutoRun/IDS_LAUNCHFAIL	PC/AutoRun		Failed to Launch autorun.exe. Another Instance is already running.	无法启动autorun.exe。已有另一个实例在运行。
+PC/AutoRun/IDS_LAUNCHFAIL_TITLE	PC/AutoRun		Application Failed To Launch	应用程序未能启动
+PC/AutoRun/IDS_OK	PC/AutoRun		OK	确定
+PC/Benchmark/Active	PC/Benchmark		Benchmark Active	基准测试进行中
+PC/Benchmark/Average	PC/Benchmark		Average	平均
+PC/Benchmark/Current	PC/Benchmark		Current	当前
+PC/Benchmark/Finished	PC/Benchmark		Benchmark complete - press any key	基准测试完成 - 按任意键
+PC/Benchmark/Maximum	PC/Benchmark		Maximum	最高
+PC/Benchmark/Minimum	PC/Benchmark		Minimum	最低
+PC/BmLauncher/COM_AIM_GADGET	PC/BmLauncher		Aim Gadget	瞄准装备
+PC/BmLauncher/COM_BACK	PC/BmLauncher		Backward	后退
+PC/BmLauncher/COM_CAPESTUN	PC/BmLauncher		Cape Stun	披风击晕
+PC/BmLauncher/COM_COMBAT_TAKEDOWN	PC/BmLauncher		Special Combo Takedown	特殊技：击倒
+PC/BmLauncher/COM_COMBATTAKEDOWN	PC/BmLauncher		Combat Takedown	战斗击倒
+PC/BmLauncher/COM_COUNTER	PC/BmLauncher		Counter/Takedown	反击 / 击倒
+PC/BmLauncher/COM_CROUCH	PC/BmLauncher		Crouch	蹲下
+PC/BmLauncher/COM_CROUCH_TOGGLE	PC/BmLauncher		Toggle Crouch	切换蹲姿
+PC/BmLauncher/COM_CRYPTO_TUNE	PC/BmLauncher		Use Cryptographic Sequencer	使用密码序列器
+PC/BmLauncher/COM_DETECTIVE_MODE	PC/BmLauncher		Detective Mode	侦探模式
+PC/BmLauncher/COM_FORWARD	PC/BmLauncher		Forward	前进
+PC/BmLauncher/COM_GADGET_SECONDARY	PC/BmLauncher		Gadget Secondary Feature	装备次要功能
+PC/BmLauncher/COM_GADGETS	PC/BmLauncher		Select Gadget	选择装备
+PC/BmLauncher/COM_GRAPPLE	PC/BmLauncher		Grapple	抓钩
+PC/BmLauncher/COM_GRAPPLE_OR_GADGET	PC/BmLauncher		Use Gadget/Grapple	使用装备 / 抓钩
+PC/BmLauncher/COM_GRAPPLE_USE_STRIKE	PC/BmLauncher		Grapple/Use Gadget/Strike	抓钩 / 使用装备 / 打击
+PC/BmLauncher/COM_LEFT	PC/BmLauncher		Left	向左
+PC/BmLauncher/COM_LEVELUP	PC/BmLauncher		Level Up/Map Menu	升级 / 地图菜单
+PC/BmLauncher/COM_MAP	PC/BmLauncher		WayneTech	韦恩科技
+PC/BmLauncher/COM_MOVEMENT	PC/BmLauncher		Movement	移动
+PC/BmLauncher/COM_NEXT_GADGET	PC/BmLauncher		Next Gadget	下一件装备
+PC/BmLauncher/COM_PREV_GADGET	PC/BmLauncher		Previous Gadget	上一件装备
+PC/BmLauncher/COM_PRIMARY_GROUP_COMBAT	PC/BmLauncher		Special Combo Bat Swarm	特殊技：蝠群
+PC/BmLauncher/COM_QUICK_GADGET0	PC/BmLauncher		Quickfire Gadget 1	速射装备1
+PC/BmLauncher/COM_QUICK_GADGET1	PC/BmLauncher		Quickfire Gadget 2	速射装备2
+PC/BmLauncher/COM_QUICK_GADGET2	PC/BmLauncher		Quickfire Gadget 3	速射装备3
+PC/BmLauncher/COM_QUICK_GADGET3	PC/BmLauncher		Quickfire Gadget 4	速射装备4
+PC/BmLauncher/COM_QUICK_GADGET4	PC/BmLauncher		Quickfire Gadget 5	速射装备5
+PC/BmLauncher/COM_QUICKBATARANG	PC/BmLauncher		Quickfire Batarang	速射蝙蝠镖
+PC/BmLauncher/COM_QUICKBATCLAW	PC/BmLauncher		Quickfire Batclaw	速射蝙蝠爪
+PC/BmLauncher/COM_READY	PC/BmLauncher		Ready Gadget/Counter	准备装备 / 反击
+PC/BmLauncher/COM_RIGHT	PC/BmLauncher		Right	向右
+PC/BmLauncher/COM_RUN_GLIDE_USE	PC/BmLauncher		Run/Glide/Use	奔跑/滑翔/使用
+PC/BmLauncher/COM_SECONDARY_GROUP_COMBAT	PC/BmLauncher		Special Combo Multi Ground Takedown	特殊技：群体地面击倒
+PC/BmLauncher/COM_SEL_GADGET0	PC/BmLauncher		Select Gadget 1	选择装备1
+PC/BmLauncher/COM_SEL_GADGET1	PC/BmLauncher		Select Gadget 2	选择装备2
+PC/BmLauncher/COM_SEL_GADGET10	PC/BmLauncher		Select Gadget 11	选择装备11
+PC/BmLauncher/COM_SEL_GADGET11	PC/BmLauncher		Select Gadget 12	选择装备12
+PC/BmLauncher/COM_SEL_GADGET2	PC/BmLauncher		Select Gadget 3	选择装备3
+PC/BmLauncher/COM_SEL_GADGET3	PC/BmLauncher		Select Gadget 4	选择装备4
+PC/BmLauncher/COM_SEL_GADGET4	PC/BmLauncher		Select Gadget 5	选择装备5
+PC/BmLauncher/COM_SEL_GADGET5	PC/BmLauncher		Select Gadget 6	选择装备6
+PC/BmLauncher/COM_SEL_GADGET6	PC/BmLauncher		Select Gadget 7	选择装备7
+PC/BmLauncher/COM_SEL_GADGET7	PC/BmLauncher		Select Gadget 8	选择装备8
+PC/BmLauncher/COM_SEL_GADGET8	PC/BmLauncher		Select Gadget 9	选择装备9
+PC/BmLauncher/COM_SEL_GADGET9	PC/BmLauncher		Select Gadget 10	选择装备10
+PC/BmLauncher/COM_STRIKE	PC/BmLauncher		Strike	打击
+PC/BmLauncher/COM_TAKEDOWN	PC/BmLauncher		Takedown	击倒
+PC/BmLauncher/COM_THROW	PC/BmLauncher		Throw	投掷
+PC/BmLauncher/COM_USE	PC/BmLauncher		Use	使用
+PC/BmLauncher/COM_USE_GADGET	PC/BmLauncher		Use Gadget	使用装备
+PC/BmLauncher/COM_WEAPON_DESTROY	PC/BmLauncher		Special Combo Disarm and Destroy	特殊技：缴械并摧毁
+PC/BmLauncher/COM_ZOOM	PC/BmLauncher		Zoom	缩放
+PC/BmLauncher/DX11TESSELLATION	PC/BmLauncher		DIRECTX 11 TESSELLATION	DIRECTX 11 曲面细分
+PC/BmLauncher/FORM_BADSHADER	PC/BmLauncher		Batman: Arkham City requires a graphics card which supports shader model 3.0 or later.	《蝙蝠侠：阿卡姆骑士》需要支持着色器模型3.0或更高版本的显卡。
+PC/BmLauncher/FORM_BADSHADER_TITLE	PC/BmLauncher		Error	错误
+PC/BmLauncher/FORM_CANCEL	PC/BmLauncher		Cancel	取消
+PC/BmLauncher/FORM_CTL_SETTINGS	PC/BmLauncher		Settings	设置
+PC/BmLauncher/FORM_CTL_TAB_GADGETS	PC/BmLauncher		Gadget Select	选择装备
+PC/BmLauncher/FORM_CTL_TAB_MOVEMENT	PC/BmLauncher		Controls	操作
+PC/BmLauncher/FORM_CTL_TITLE	PC/BmLauncher		Options	选项
+PC/BmLauncher/FORM_DSP_AO	PC/BmLauncher		Ambient Occlusion	环境光遮蔽
+PC/BmLauncher/FORM_DSP_BLOOM	PC/BmLauncher		Bloom	泛光
+PC/BmLauncher/FORM_DSP_BY	PC/BmLauncher		by	×
+PC/BmLauncher/FORM_DSP_DETAIL_LEVEL	PC/BmLauncher		Detail Level	细节等级
+PC/BmLauncher/FORM_DSP_DISABLED	PC/BmLauncher		Disabled	关闭
+PC/BmLauncher/FORM_DSP_DISTORTION	PC/BmLauncher		Distortion	扭曲效果
+PC/BmLauncher/FORM_DSP_DRIVER_VERSION_WARNING	PC/BmLauncher		Your NVIDIA(TM) Graphics Driver is not up to date - for the best in-game experience, we recommend that you update your driver	你的NVIDIA(TM)显卡驱动程序不是最新版本。为获得最佳游戏体验，建议更新驱动程序。
+PC/BmLauncher/FORM_DSP_DX11_FEATURES	PC/BmLauncher		MVSS and HBAO	MVSS和HBAO
+PC/BmLauncher/FORM_DSP_DYNAMIC_LIGHTS	PC/BmLauncher		Dynamic Lights	动态光源
+PC/BmLauncher/FORM_DSP_DYNAMIC_SHADOWS	PC/BmLauncher		Dynamic Shadows	动态阴影
+PC/BmLauncher/FORM_DSP_EFFECTS	PC/BmLauncher		Effects	效果
+PC/BmLauncher/FORM_DSP_ENABLED	PC/BmLauncher		Enabled	开启
+PC/BmLauncher/FORM_DSP_FOG_VOLUMES	PC/BmLauncher		Fog Volumes	体积雾
+PC/BmLauncher/FORM_DSP_FULLSCREEN	PC/BmLauncher		Fullscreen	全屏
+PC/BmLauncher/FORM_DSP_HIGH	PC/BmLauncher		High	高
+PC/BmLauncher/FORM_DSP_LENSFLARES	PC/BmLauncher		Lens Flares	镜头光晕
+PC/BmLauncher/FORM_DSP_LIGHTSHAFTS	PC/BmLauncher		Light Shafts	光束
+PC/BmLauncher/FORM_DSP_LOW	PC/BmLauncher		Low	低
+PC/BmLauncher/FORM_DSP_MEDIUM	PC/BmLauncher		Medium	中
+PC/BmLauncher/FORM_DSP_MOTION_BLUR	PC/BmLauncher		Motion Blur	动态模糊
+PC/BmLauncher/FORM_DSP_MSAA	PC/BmLauncher		Anti-Aliasing	抗锯齿
+PC/BmLauncher/FORM_DSP_MSAA_16xCSAA	PC/BmLauncher		NVIDIA(TM) 16x CSAA	NVIDIA(TM) 16x CSAA
+PC/BmLauncher/FORM_DSP_MSAA_16xQCSAA	PC/BmLauncher		NVIDIA(TM) 16xQ CSAA	NVIDIA(TM) 16xQ CSAA
+PC/BmLauncher/FORM_DSP_MSAA_2xMSAA	PC/BmLauncher		2x MSAA	2x MSAA
+PC/BmLauncher/FORM_DSP_MSAA_32xCSAA	PC/BmLauncher		NVIDIA(TM) 32x CSAA	NVIDIA(TM) 32x CSAA
+PC/BmLauncher/FORM_DSP_MSAA_4xMSAA	PC/BmLauncher		4x MSAA	4x MSAA
+PC/BmLauncher/FORM_DSP_MSAA_8xCSAA	PC/BmLauncher		NVIDIA(TM) 8x CSAA	NVIDIA(TM) 8x CSAA
+PC/BmLauncher/FORM_DSP_MSAA_8xMSAA	PC/BmLauncher		8x MSAA	8x MSAA
+PC/BmLauncher/FORM_DSP_MSAA_Disabled	PC/BmLauncher		Disabled	关闭
+PC/BmLauncher/FORM_DSP_MSAA_Incompatible	PC/BmLauncher		NVIDIA(TM) 8000+ required	需要NVIDIA(TM) 8000系列或更高
+PC/BmLauncher/FORM_DSP_MSAA_WARNING	PC/BmLauncher		Your hardware does not support Multi Sample Anti-Aliasing.\nMulti Sample Anti-Aliasing will be disabled.	你的硬件不支持多重采样抗锯齿。\n多重采样抗锯齿将被禁用。
+PC/BmLauncher/FORM_DSP_NO	PC/BmLauncher		No	否
+PC/BmLauncher/FORM_DSP_NORMAL	PC/BmLauncher		Normal	普通
+PC/BmLauncher/FORM_DSP_OFF	PC/BmLauncher		Off	关
+PC/BmLauncher/FORM_DSP_PHYSX_WARNING	PC/BmLauncher		Your hardware does not support NVIDIA(TM) Hardware Accelerated PhysX(TM).\nPerformance will be reduced without dedicated hardware.	你的硬件不支持NVIDIA(TM)硬件加速PhysX(TM)。\n没有专用硬件，性能将会下降。
+PC/BmLauncher/FORM_DSP_PHYSXLEVELTM	PC/BmLauncher		Hardware Accelerated PhysX(TM)	硬件加速PhysX(TM)
+PC/BmLauncher/FORM_DSP_PHYSXLEVELTM_T1	PC/BmLauncher		NVIDIA(TM) GeForce GTX 560 or better recommended	推荐使用NVIDIA(TM) GeForce GTX 560或更好的显卡
+PC/BmLauncher/FORM_DSP_PHYSXLEVELTM_T2	PC/BmLauncher		NVIDIA(TM) GeForce GTX 570 + dedicated GTX 460 or better recommended	推荐使用NVIDIA(TM) GeForce GTX 570，另加一块专用GTX 460或更好的显卡
+PC/BmLauncher/FORM_DSP_PIXELS	PC/BmLauncher		pixels	像素
+PC/BmLauncher/FORM_DSP_REFLECTIONS	PC/BmLauncher		Reflections	反射
+PC/BmLauncher/FORM_DSP_RESOLUTION	PC/BmLauncher		Resolution	分辨率
+PC/BmLauncher/FORM_DSP_RESOLUTION_WS	PC/BmLauncher		WS	WS
+PC/BmLauncher/FORM_DSP_SETTINGS	PC/BmLauncher		Display Settings	显示设置
+PC/BmLauncher/FORM_DSP_SPH_HARMONICS	PC/BmLauncher		Spherical Harmonic Lighting	球谐光照
+PC/BmLauncher/FORM_DSP_STEREO	PC/BmLauncher		NVIDIA(TM) Stereoscopic 3D	NVIDIA(TM) 立体3D
+PC/BmLauncher/FORM_DSP_STEREO_NONE	PC/BmLauncher		Not Available	不可用
+PC/BmLauncher/FORM_DSP_STEREO_NONE_TIP	PC/BmLauncher		(NVIDIA(TM) GeForce 8800+ required for 3D Vision)	（3D Vision需要NVIDIA(TM) GeForce 8800或更高型号）
+PC/BmLauncher/FORM_DSP_STEREO_NOT_ENABLED	PC/BmLauncher		Disabled in NVIDIA(TM) Control Panel	已在NVIDIA(TM)控制面板中禁用
+PC/BmLauncher/FORM_DSP_STEREO_NOT_SUPPORTED	PC/BmLauncher		GeForce 8800+ required	需要GeForce 8800或更高型号
+PC/BmLauncher/FORM_DSP_STEREO_NVIDIA_3DV_ENABLED	PC/BmLauncher		NVIDIA(TM) 3D Vision enabled	NVIDIA(TM) 3D Vision已启用
+PC/BmLauncher/FORM_DSP_STEREO_NVIDIA_3DV_NOT_ENABLED	PC/BmLauncher		NVIDIA(TM) 3D Vision disabled	NVIDIA(TM) 3D Vision已禁用
+PC/BmLauncher/FORM_DSP_STEREO_NVIDIA_3DV_NOT_ENABLED_TIP	PC/BmLauncher		(Use NVIDIA(TM) Control Panel to enable 3D Vision)	（请在NVIDIA(TM)控制面板中启用3D Vision）
+PC/BmLauncher/FORM_DSP_STEREO_NVIDIA_3DV_NOT_INITIALISED	PC/BmLauncher		Not Available	不可用
+PC/BmLauncher/FORM_DSP_STEREO_STATUS	PC/BmLauncher		Stereoscopic 3D Status	立体3D状态
+PC/BmLauncher/FORM_DSP_STEREO_WARNING_NOT_ENABLED	PC/BmLauncher		NVIDIA(TM) Stereoscopic 3D is not enabled in the NVIDIA(TM) Control Panel.\nNVIDIA(TM) Stereoscopic 3D will be disabled.	NVIDIA(TM)立体3D未在NVIDIA(TM)控制面板中启用。\nNVIDIA(TM)立体3D将被禁用。
+PC/BmLauncher/FORM_DSP_STEREO_WARNING_NOT_SUPPORTED	PC/BmLauncher		Your hardware does not support NVIDIA(TM) Stereoscopic 3D.\nNVIDIA(TM) Stereoscopic 3D will be disabled.	你的硬件不支持NVIDIA(TM)立体3D。\nNVIDIA(TM)立体3D将被禁用。
+PC/BmLauncher/FORM_DSP_TITLE	PC/BmLauncher		Display Settings	显示设置
+PC/BmLauncher/FORM_DSP_ULTRA	PC/BmLauncher		Extreme	极限
+PC/BmLauncher/FORM_DSP_USEDX10	PC/BmLauncher		Use DirectX 10	使用DirectX 10
+PC/BmLauncher/FORM_DSP_USEDX11	PC/BmLauncher		DirectX 11 Features	DirectX 11 功能
+PC/BmLauncher/FORM_DSP_VERY_HIGH	PC/BmLauncher		Very High	非常高
+PC/BmLauncher/FORM_DSP_VSYNC	PC/BmLauncher		V Sync	垂直同步
+PC/BmLauncher/FORM_DSP_YES	PC/BmLauncher		Yes	是
+PC/BmLauncher/FORM_EXIT	PC/BmLauncher		Exit	退出
+PC/BmLauncher/FORM_GETKEY_HELP	PC/BmLauncher		Press the key to bind	请按下要绑定的按键
+PC/BmLauncher/FORM_GETKEY_TITLE	PC/BmLauncher		Select Key	选择按键
+PC/BmLauncher/FORM_GETKEY_UNBIND	PC/BmLauncher		Unassign	取消指定
+PC/BmLauncher/FORM_MINPC_HEADING	PC/BmLauncher		Minimum System Warning	最低系统配置警告
+PC/BmLauncher/FORM_MINPC_MESSAGE	PC/BmLauncher		Warning! Your computer does not meet the ’Batman: Arkham City’ minimum system requirements. If you continue you may experience poor performance.	警告！你的电脑不满足《蝙蝠侠：阿卡姆骑士》的最低系统配置要求。如果继续，游戏运行可能不流畅。
+PC/BmLauncher/FORM_OK	PC/BmLauncher		OK	确定
+PC/BmLauncher/FORM_PLAY	PC/BmLauncher		Play	开始游戏
+PC/BmLauncher/FORM_README	PC/BmLauncher		View Readme File	查看自述文件
+PC/BmLauncher/FORM_README_TITLE	PC/BmLauncher		Read Me	自述文件
+PC/BmLauncher/FORM_RESET	PC/BmLauncher		Reset To Defaults	恢复默认设置
+PC/BmLauncher/FORM_TITLE	PC/BmLauncher		Batman Launcher	蝙蝠侠启动器
+PC/BmLauncher/FXAA	PC/BmLauncher		FXAA	FXAA
+PC/BmLauncher/FXAA_HI	PC/BmLauncher		FXAA (high)	FXAA（高）
+PC/BmLauncher/FXAA_MED	PC/BmLauncher		FXAA (medium)	FXAA（中）
+PC/BmLauncher/MSAA_FXAA_LO	PC/BmLauncher		FXAA (low)	FXAA（低）
+PC/Installer/Cancel	PC/Installer		Cancel	取消
+PC/Installer/ConfirmCancel	PC/Installer		Are you sure you want to cancel Batman: Arkham City installation?	确定要取消安装《蝙蝠侠：阿卡姆骑士》吗？
+PC/Installer/Heading	PC/Installer		Batman: Arkham City Setup	《蝙蝠侠：阿卡姆骑士》安装程序
+PC/Installer/Installing	PC/Installer		Installing Batman: Arkham City	正在安装《蝙蝠侠：阿卡姆骑士》
+PC/Installer/No	PC/Installer		No	否
+PC/Installer/OK	PC/Installer		OK	确定
+PC/Installer/PleaseInsert	PC/Installer		Please insert ’Batman: Arkham City Installation Disk 2’	请插入“《蝙蝠侠：阿卡姆骑士》安装光盘2”
+PC/Installer/PleaseInsertDisk1	PC/Installer		Please insert ’Batman: Arkham City™ Installation Disk 1’	请插入“《蝙蝠侠：阿卡姆骑士》安装光盘1”
+PC/Installer/PleaseWait	PC/Installer		Please wait while Windows configures Batman: Arkham City.	Windows正在配置《蝙蝠侠：阿卡姆骑士》，请稍候。
+PC/Installer/Yes	PC/Installer		Yes	是

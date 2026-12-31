@@ -1,0 +1,452 @@
+id	scene	speaker	en	zh
+Bios/Alfred/02_REALNAME	Bios/Alfred		Alfred Pennyworth	阿尔弗雷德·潘尼沃斯
+Bios/Alfred/03_OCCUPATION	Bios/Alfred		Butler	管家
+Bios/Alfred/04_BASE	Bios/Alfred		Gotham City	哥谭市
+Bios/Alfred/05_EYES	Bios/Alfred		Blue	蓝色
+Bios/Alfred/06_HAIR	Bios/Alfred		Gray (formerly black)	灰色（以前是黑色）
+Bios/Alfred/07_HEIGHT	Bios/Alfred		6 ft	6英尺
+Bios/Alfred/08_WEIGHT	Bios/Alfred		170 lbs	170磅
+Bios/Alfred/ATTRIB_01	Bios/Alfred		Long time butler of the Wayne family	韦恩家多年的管家
+Bios/Alfred/ATTRIB_02	Bios/Alfred		Legal guardian of Bruce Wayne in his youth	布鲁斯·韦恩年少时的法定监护人
+Bios/Alfred/ATTRIB_03	Bios/Alfred		Trusted friend and loyal companion	值得信赖的朋友，忠诚的伙伴
+Bios/Alfred/INFO_01_NAME	Bios/Alfred		ALFRED PENNYWORTH	阿尔弗雷德·潘尼沃斯
+Bios/Alfred/STORY	Bios/Alfred		Alfred claims to have been an accomplished actor before he signed on to be the Wayne family butler, but records hint at a history with military intelligence. Being an actor could have been a cover, or acting could just be a very useful skill for an intelligence officer to have. For Alfred's part, he's not offering up details, but his extensive medical knowledge suggests he's more than a common thespian. Alfred is still having trouble accepting the reality of Bruce Wayne's double life and continues to push Bruce to give up his crusade for more mundane pursuits.	阿尔弗雷德自称在受雇成为韦恩家的管家之前，是个颇有成就的演员，但记录暗示他曾在军事情报部门工作。当演员也许是掩护，也可能只是因为演技对情报人员来说非常有用。阿尔弗雷德自己不肯透露细节，但他丰富的医学知识表明，他不只是个普通的戏剧演员。阿尔弗雷德至今难以接受布鲁斯·韦恩过着双重生活的事实，不断劝布鲁斯放弃他的圣战，去过更平凡的日子。
+Bios/Cyrus_Pinkney/02_REALNAME	Bios/Cyrus_Pinkney		Cyrus Pinkney	赛勒斯·平克尼
+Bios/Cyrus_Pinkney/03_OCCUPATION	Bios/Cyrus_Pinkney		Architect	建筑师
+Bios/Cyrus_Pinkney/04_BASE	Bios/Cyrus_Pinkney		Gotham City	哥谭市
+Bios/Cyrus_Pinkney/05_EYES	Bios/Cyrus_Pinkney		Brown	棕色
+Bios/Cyrus_Pinkney/06_HAIR	Bios/Cyrus_Pinkney		Brown	棕色
+Bios/Cyrus_Pinkney/07_HEIGHT	Bios/Cyrus_Pinkney		5 ft 10 in	5英尺10英寸
+Bios/Cyrus_Pinkney/08_WEIGHT	Bios/Cyrus_Pinkney		165 lbs	165磅
+Bios/Cyrus_Pinkney/ATTRIB_01	Bios/Cyrus_Pinkney		Visionary architect from Gotham's early-industrial age	哥谭工业时代早期富有远见的建筑师
+Bios/Cyrus_Pinkney/ATTRIB_02	Bios/Cyrus_Pinkney		Worked with Solomon Wayne to help build Gotham's biggest landmarks	与所罗门·韦恩合作，建造了哥谭最大的地标建筑
+Bios/Cyrus_Pinkney/INFO_01_NAME	Bios/Cyrus_Pinkney		CYRUS PINKNEY	赛勒斯·平克尼
+Bios/Cyrus_Pinkney/STORY	Bios/Cyrus_Pinkney		Cyrus Pinkney is an architect who lived during the mid-1800s and died on the eve of his fortieth birthday. He is responsible for designing many iconic Gotham buildings and saw them constructed with the financial backing of Judge Solomon Wayne who was inspired when he saw Pinkney's plans for the city. Both men believed in the power of these designs to drive out malevolence, but many consider Pinkney's style to be dark, dreary, and grotesque.	赛勒斯·平克尼是十九世纪中叶的建筑师，在四十岁生日前夜去世。哥谭许多标志性建筑都出自他的设计，所罗门·韦恩法官看到平克尼为这座城市所做的规划，深受启发，出资把它们建了起来。两人都相信，这些设计有驱除邪恶的力量，但许多人认为，平克尼的风格阴暗、沉闷、怪诞。
+Bios/Bane/02_REALNAME	Bios/Bane		Unknown	未知
+Bios/Bane/03_OCCUPATION	Bios/Bane		Fugitive	逃犯
+Bios/Bane/04_BASE	Bios/Bane		South America	南美洲
+Bios/Bane/05_EYES	Bios/Bane		Brown (on Venom: Green)	棕色（注射毒液后：绿色）
+Bios/Bane/06_HAIR	Bios/Bane		Brown	棕色
+Bios/Bane/07_HEIGHT	Bios/Bane		EST 7 ft 5 in	约7英尺5英寸
+Bios/Bane/08_WEIGHT	Bios/Bane		EST 500lbs+	估计超过500磅
+Bios/Bane/ATTRIB_01	Bios/Bane		Supreme strength and agility combined with the mind of a master tactician	拥有超凡的力量和敏捷，又有战术大师的头脑
+Bios/Bane/ATTRIB_02	Bios/Bane		Seems dependent on a substance delivery system - possible weakness	似乎依赖一套药物输送装置，可能是弱点
+Bios/Bane/INFO_01_NAME	Bios/Bane		BANE	贝恩
+Bios/Bane/STORY	Bios/Bane		"Bane is a fugitive wanted by the government of Santa Prisca following a prison break from Peña Duro. While no records have been found to substantiate this, rumors allege Bane was born and raised within the prison walls - a seemingly impossible feat in the all-male penitentiary. \n\nBane is believed to be travelling with a large group of his fellow escapees. Most notable is his chief subordinate, ""Bird"". Bane is rumored to have super-human size and strength. Most believe this to be a result of his abuse of performance enhancing drugs, including the popular narcotic, Venom. Combined with a keen mind, this makes Bane an extreme threat."	贝恩从佩尼亚杜罗监狱越狱，是圣普里斯卡政府通缉的逃犯。有传言说，贝恩是在那座监狱的高墙之内出生和长大的，不过没有找到可以证实的记录；在一座只关男犯的监狱里，这似乎根本不可能。\n\n据信，贝恩正与一大群一同越狱的人结伴而行。其中最值得注意的是他的首席部下，“伯德”。传言贝恩拥有超人的体型和力量。多数人认为，这是因为他滥用增强体能的药物，包括流行的毒品“毒液”。再加上敏锐的头脑，贝恩是极大的威胁。
+Bios/Batman/02_REALNAME	Bios/Batman		Bruce Wayne	布鲁斯·韦恩
+Bios/Batman/03_OCCUPATION	Bios/Batman		Vigilante	义警
+Bios/Batman/04_BASE	Bios/Batman		Gotham City	哥谭市
+Bios/Batman/05_EYES	Bios/Batman		Blue	蓝色
+Bios/Batman/06_HAIR	Bios/Batman		Black	黑色
+Bios/Batman/07_HEIGHT	Bios/Batman		6 ft 2 in	6英尺2英寸
+Bios/Batman/08_WEIGHT	Bios/Batman		200 lbs	200磅
+Bios/Batman/ATTRIB_01	Bios/Batman		GCPD knows little about Batman - he is wanted for questioning	GCPD对蝙蝠侠所知甚少，正在通缉他，要他接受审问
+Bios/Batman/ATTRIB_02	Bios/Batman		Criminal elements are beginning to realize Batman is a threat to them	犯罪分子开始意识到，蝙蝠侠是他们的威胁
+Bios/Batman/ATTRIB_03	Bios/Batman		Still widespread skepticism regarding his existence	许多人仍然怀疑他是否存在
+Bios/Batman/ATTRIB_04	Bios/Batman		Conflicting reports - is he one man - or many?	报告互相矛盾：他是一个人，还是好几个人？
+Bios/Batman/INFO_01_NAME	Bios/Batman		BATMAN	蝙蝠侠
+Bios/Batman/STORY	Bios/Batman		"From GCPD files: Suspect is believed to be responsible for multiple assaults against both criminals and law enforcement officials. Identity of suspect currently unknown - may be a single individual or multiple individuals working together. Conflicting reports of suspect physiology range from ""dark specter"" to ""large winged creature"". Lack of photographic and forensic evidence makes it difficult to confirm or refute these claims. \n\n First sighting reported nearly 2 years ago, though frequency has recently increased. Multiple reports of suspect employing custom-built armored vehicle and unlicensed low-flying aircraft. \n\nWARNING: Considered armed and extremely dangerous. Approach with extreme caution. Multiple outstanding warrants. \n\nADDITIONAL: IMMEDIATELY notify desk officer in Vigilante Task Force if suspect is sighted or evidence obtained."	摘自GCPD档案：据信，嫌犯多次袭击罪犯和执法人员。嫌犯身份目前不明，可能是一个人，也可能是多人合作。关于嫌犯外貌的报告互相矛盾，从“黑暗的幽灵”到“有翅膀的大型生物”都有。由于缺少照片和取证证据，这些说法难以证实或否定。\n\n首次目击报告在将近2年前，近来次数有所增加。多份报告称，嫌犯使用定制的装甲车，以及没有执照的低空飞行器。\n\n警告：应视为携带武器，极度危险。接近时务必极度谨慎。有多份未执行的逮捕令。\n\n补充：如发现嫌犯或取得证据，请“立即”通知义警专案组值班警官。
+Bios/Black_Mask/02_REALNAME	Bios/Black_Mask		Roman Sionis	罗曼·西昂尼斯
+Bios/Black_Mask/03_OCCUPATION	Bios/Black_Mask		Crime Lord	犯罪头目
+Bios/Black_Mask/04_BASE	Bios/Black_Mask		Gotham City	哥谭市
+Bios/Black_Mask/05_EYES	Bios/Black_Mask		Brown	棕色
+Bios/Black_Mask/06_HAIR	Bios/Black_Mask		Brown	棕色
+Bios/Black_Mask/07_HEIGHT	Bios/Black_Mask		6 ft 1 in	6英尺1英寸
+Bios/Black_Mask/08_WEIGHT	Bios/Black_Mask		195 lbs	195磅
+Bios/Black_Mask/ATTRIB_01	Bios/Black_Mask		Runs the largest organized crime operation in Gotham City	经营哥谭市最大的犯罪组织
+Bios/Black_Mask/ATTRIB_02	Bios/Black_Mask		Members of his organization wear black masks to conceal their identities	组织成员戴黑面具掩盖身份
+Bios/Black_Mask/ATTRIB_03	Bios/Black_Mask		Most members are also employees of Sionis' legitimate businesses	多数成员同时也是西昂尼斯合法企业的员工
+Bios/Black_Mask/ATTRIB_04	Bios/Black_Mask		Makes extensive use of torture techniques to satisfy his sadistic appetites	大量使用酷刑，满足自己的施虐欲
+Bios/Black_Mask/INFO_01_NAME	Bios/Black_Mask		BLACK MASK	黑面具
+Bios/Black_Mask/STORY	Bios/Black_Mask		Roman Sionis is one of Gotham's most powerful crime lords, though thus far he has managed to avoid conviction. He maintains several legitimate businesses - though many are believed to be fronts for illegal operations. Notable businesses in his portfolio include: Janus Cosmetics, Gotham Merchants Bank and the now-defunct Sionis Steel Works. \n\n Sionis has been charged with embezzling city funds, murder, racketeering, distribution of illegal narcotics, and other offenses but never convicted. Witnesses for the prosecution have been known to recant, die, or disappear. He owns half the police officers in Gotham along with several judges and city councillors. Those he can't buy, he intimidates with torture or eliminates.	罗曼·西昂尼斯是哥谭最有势力的犯罪头目之一，不过至今都设法逃脱了定罪。他名下有几家合法企业，但据信多数都是非法活动的幌子。其中较有名的有：雅努斯化妆品、哥谭商业银行，以及现已倒闭的西昂尼斯钢铁厂。\n\n西昂尼斯曾被控侵吞市政资金、谋杀、敲诈勒索、贩卖毒品等多项罪名，却从未被定罪。控方证人不是翻供，就是死亡，或者失踪。他收买了哥谭一半的警察，还有几名法官和市议员。收买不了的人，他就用酷刑恐吓，或者除掉。
+Bios/Bruce_Wayne/02_REALNAME	Bios/Bruce_Wayne		Bruce Wayne	布鲁斯·韦恩
+Bios/Bruce_Wayne/03_OCCUPATION	Bios/Bruce_Wayne		CEO, Wayne Industries	韦恩工业首席执行官
+Bios/Bruce_Wayne/04_BASE	Bios/Bruce_Wayne		Gotham City	哥谭市
+Bios/Bruce_Wayne/05_EYES	Bios/Bruce_Wayne		Blue	蓝色
+Bios/Bruce_Wayne/06_HAIR	Bios/Bruce_Wayne		Black	黑色
+Bios/Bruce_Wayne/07_HEIGHT	Bios/Bruce_Wayne		6 ft 2 in	6英尺2英寸
+Bios/Bruce_Wayne/08_WEIGHT	Bios/Bruce_Wayne		200 lbs	200磅
+Bios/Bruce_Wayne/ATTRIB_01	Bios/Bruce_Wayne		Billionaire heir to the Wayne Empire	韦恩帝国的亿万富翁继承人
+Bios/Bruce_Wayne/ATTRIB_02	Bios/Bruce_Wayne		Philanthropist and playboy	慈善家，花花公子
+Bios/Bruce_Wayne/ATTRIB_03	Bios/Bruce_Wayne		For all of his public prestige, he is a private man who rarely discusses personal topics	虽然声名显赫，却注重隐私，很少谈论私事
+Bios/Bruce_Wayne/INFO_01_NAME	Bios/Bruce_Wayne		BRUCE WAYNE	布鲁斯·韦恩
+Bios/Bruce_Wayne/STORY	Bios/Bruce_Wayne		From GCPD files: Thomas and Martha Wayne were gunned down in an alley outside the Monarch Theater when Bruce Wayne was just a boy. He was raised by the Wayne family butler, Alfred Pennyworth, but disappeared in his late teens for several years. Upon his return to Gotham two years ago, the sole surviving Wayne made an impression on the city with his philanthropy as well as his aggressive reluctance to discuss exactly where he was or what he was doing during his time away. All reports indicate Wayne Industries and Wayne himself are inscrutable, but someone with this much power and influence should be watched closely.	摘自GCPD档案：布鲁斯·韦恩还是个孩子的时候，托马斯和玛莎·韦恩在君主剧院外的小巷里遭枪杀。他由韦恩家的管家阿尔弗雷德·潘尼沃斯抚养长大，但在十八九岁时失踪了好几年。两年前回到哥谭后，这位韦恩家唯一在世的人给全城留下了深刻印象，既因为他的慈善事业，也因为他坚决不肯谈论自己离开期间到底去了哪里、做了什么。所有报告都表明，韦恩工业和韦恩本人让人捉摸不透，但拥有如此权势和影响力的人，应当密切留意。
+Bios/Calendar_Man/02_REALNAME	Bios/Calendar_Man		Julian Gregory Day	朱利安·格雷戈里·戴
+Bios/Calendar_Man/03_OCCUPATION	Bios/Calendar_Man		Fugitive	逃犯
+Bios/Calendar_Man/04_BASE	Bios/Calendar_Man		Gotham City	哥谭市
+Bios/Calendar_Man/05_EYES	Bios/Calendar_Man		Blue	蓝色
+Bios/Calendar_Man/06_HAIR	Bios/Calendar_Man		None (formerly brown)	无（以前是棕色）
+Bios/Calendar_Man/07_HEIGHT	Bios/Calendar_Man		5 ft 9 in	5英尺9英寸
+Bios/Calendar_Man/08_WEIGHT	Bios/Calendar_Man		215 lbs	215磅
+Bios/Calendar_Man/ATTRIB_01	Bios/Calendar_Man		Obsessive Compulsive psychotic	有强迫症的精神病患者
+Bios/Calendar_Man/ATTRIB_02	Bios/Calendar_Man		Convicted of multiple murders and sentenced to die on Christmas Eve	犯下多起谋杀罪，被判在平安夜处死
+Bios/Calendar_Man/ATTRIB_03	Bios/Calendar_Man		Sentencing judge was Fremont Harkness	判刑的法官是弗里蒙特·哈克尼斯
+Bios/Calendar_Man/INFO_01_NAME	Bios/Calendar_Man		CALENDAR MAN	日历人
+Bios/Calendar_Man/STORY	Bios/Calendar_Man		"Julian Day, aka Gotham's ""Calendar Killer"" aka ""Calendar Man"" was brought to justice thanks to Batman's diligence in apprehending the killer. Many were surprised by Judge Harkness' decision to give Day the death penalty despite the state labelling him criminally insane. Julian Day was set free just minutes before his scheduled execution on Christmas Eve during the break-in at Blackgate Prison that saw Police Commissioner Loeb murdered. While it is unlikely Calendar Man was involved with the assassins or the bounty, he remains a threat to this city, particularly given his obsession with dates and holidays."	朱利安·戴，又名哥谭的“日历杀手”、“日历人”，多亏蝙蝠侠锲而不舍地追捕，才被绳之以法。虽然州政府认定他是精神病罪犯，哈克尼斯法官仍判处戴死刑，让许多人感到意外。平安夜，黑门监狱被人闯入，警察局长洛布遇害；就在预定行刑前几分钟，朱利安·戴被放走了。日历人不太可能与那些刺客或赏金有关，但他仍是这座城市的威胁，尤其是考虑到他对日期和节日的痴迷。
+Bios/Comm_Loeb/02_REALNAME	Bios/Comm_Loeb		Gillian B. Loeb	吉利恩·B·洛布
+Bios/Comm_Loeb/03_OCCUPATION	Bios/Comm_Loeb		GCPD Commissioner	GCPD局长
+Bios/Comm_Loeb/04_BASE	Bios/Comm_Loeb		Gotham City	哥谭市
+Bios/Comm_Loeb/05_EYES	Bios/Comm_Loeb		Brown	棕色
+Bios/Comm_Loeb/06_HAIR	Bios/Comm_Loeb		Grey	灰色
+Bios/Comm_Loeb/07_HEIGHT	Bios/Comm_Loeb		5 ft 7 in	5英尺7英寸
+Bios/Comm_Loeb/08_WEIGHT	Bios/Comm_Loeb		210 lbs	210磅
+Bios/Comm_Loeb/ATTRIB_01	Bios/Comm_Loeb		Slick, deeply corrupt police commissioner	圆滑、极度腐败的警察局长
+Bios/Comm_Loeb/ATTRIB_02	Bios/Comm_Loeb		Politically untouchable	政治上没人动得了他
+Bios/Comm_Loeb/ATTRIB_03	Bios/Comm_Loeb		Alleged to have connections to Gotham's major crime families	据称与哥谭各大犯罪家族有联系
+Bios/Comm_Loeb/INFO_01_NAME	Bios/Comm_Loeb		COMMISSIONER LOEB	洛布局长
+Bios/Comm_Loeb/STORY	Bios/Comm_Loeb		As much politician as policeman, Gillian Loeb is a blight on Gotham. He runs the city like a criminal kingpin and the police under his command are used as his personal enforcers. He is particularly close with Lieutenant Branden and his shoot-first SWAT teams. Under Loeb's watch, the city has experienced relative peace between the various crime families. This peace that has allowed them to exploit and extort the citizens who live and work on their turf. As long as Loeb remains in power, so too will the kingpins.	吉利恩·洛布既是警察，也是政客，是哥谭的祸害。他像犯罪头目一样统治这座城市，手下的警察就是他的私人打手。他跟布兰登队长，还有那支先开枪再说的特警队，关系特别密切。在洛布治下，各犯罪家族之间相对太平。而这种太平，让他们得以剥削和勒索在他们地盘上生活、工作的市民。只要洛布还掌权，那些犯罪头目也就不会倒。
+Bios/Warden_Joseph/02_REALNAME	Bios/Warden_Joseph		Martin Joseph	马丁·约瑟夫
+Bios/Warden_Joseph/03_OCCUPATION	Bios/Warden_Joseph		Blackgate Prison Warden	黑门监狱典狱长
+Bios/Warden_Joseph/04_BASE	Bios/Warden_Joseph		Gotham City	哥谭市
+Bios/Warden_Joseph/05_EYES	Bios/Warden_Joseph		Dark Brown	深棕色
+Bios/Warden_Joseph/06_HAIR	Bios/Warden_Joseph		Black	黑色
+Bios/Warden_Joseph/07_HEIGHT	Bios/Warden_Joseph		5 ft 11 in	5英尺11英寸
+Bios/Warden_Joseph/08_WEIGHT	Bios/Warden_Joseph		195 lbs	195磅
+Bios/Warden_Joseph/ATTRIB_01	Bios/Warden_Joseph		Rumored to be more concerned with the politics of his office than his responsibilities	传言说，比起职责，他更关心官场上的事
+Bios/Warden_Joseph/ATTRIB_02	Bios/Warden_Joseph		A family man - no known associations with criminal elements	顾家的人，没有已知的犯罪关系
+Bios/Warden_Joseph/ATTRIB_03	Bios/Warden_Joseph		Career prison administrator	职业监狱管理者
+Bios/Warden_Joseph/INFO_01_NAME	Bios/Warden_Joseph		WARDEN JOSEPH	约瑟夫典狱长
+Bios/Warden_Joseph/STORY	Bios/Warden_Joseph		Though Joseph has a degree in criminology and spent a short time in police administration, he has never worked a beat or done time as a prison guard. He was hired because of his administrative abilities, and tasked with finding ways to increase prison profitability. While he has experienced some degree of success, it has come at a cost. The number of inmates has ballooned while maintenance expenditures have been cut, causing the facility to fall into disrepair and disrepute. There are more and more guards on the payroll of Black Mask and the Penguin and the prison has become a haven for criminals and criminal activity. It should be noted that Joseph himself does not appear to have any criminal ties. He is simply trying to do the job he was hired to do.	约瑟夫有犯罪学学位，也短暂做过警务行政工作，却从没巡过街，也没当过狱警。他因行政能力受聘，任务是设法提高监狱的盈利。他取得了一定的成功，但也付出了代价。囚犯人数暴增，维护开支却被削减，监狱因此失修，名声败坏。越来越多的狱警拿黑面具和企鹅人的钱，监狱成了罪犯和犯罪活动的避风港。需要说明的是，约瑟夫本人似乎没有任何犯罪关系。他只是想做好受聘来做的工作。
+Bios/Deadshot/02_REALNAME	Bios/Deadshot		Floyd Lawton	弗洛伊德·劳顿
+Bios/Deadshot/03_OCCUPATION	Bios/Deadshot		Mercenary	雇佣兵
+Bios/Deadshot/04_BASE	Bios/Deadshot		Mobile	行踪不定
+Bios/Deadshot/05_EYES	Bios/Deadshot		Blue	蓝色
+Bios/Deadshot/06_HAIR	Bios/Deadshot		Brown	棕色
+Bios/Deadshot/07_HEIGHT	Bios/Deadshot		6 ft 1 in	6英尺1英寸
+Bios/Deadshot/08_WEIGHT	Bios/Deadshot		200 lbs	200磅
+Bios/Deadshot/ATTRIB_01	Bios/Deadshot		Master marksman	神射手
+Bios/Deadshot/ATTRIB_02	Bios/Deadshot		Former military, specific background redacted	退役军人，具体背景已被涂黑
+Bios/Deadshot/ATTRIB_03	Bios/Deadshot		Reckless attitude suggests mental instability	行事鲁莽，表明精神不稳定
+Bios/Deadshot/ATTRIB_04	Bios/Deadshot		Among the best sharpshooters in the world	全世界最顶尖的神枪手之一
+Bios/Deadshot/INFO_01_NAME	Bios/Deadshot		DEADSHOT	死亡射手
+Bios/Deadshot/STORY	Bios/Deadshot		Lawton was a lethal military sniper with a long list of assassinations, but according to his records, he often takes unnecessary risks or makes his plans unnecessarily complex. Perhaps this is why he was discharged from service and took up mercenary work. Though his military record is mostly redacted, his psychological profile suggests he harbors deep feelings of guilt regarding his accidental murder of his own brother.	劳顿曾是致命的军方狙击手，暗杀记录很长，但根据他的档案，他常冒不必要的风险，或者把计划弄得过于复杂。也许正因如此，他被军队开除，当起了雇佣兵。他的服役记录大多已被涂黑，不过心理侧写表明，他误杀了自己的哥哥，内心深处一直为此愧疚。
+Bios/Lefty_Leblanc/02_REALNAME	Bios/Lefty_Leblanc		Richard Leblanc	理查德·勒布朗
+Bios/Lefty_Leblanc/03_OCCUPATION	Bios/Lefty_Leblanc		Arms dealer	军火贩子
+Bios/Lefty_Leblanc/04_BASE	Bios/Lefty_Leblanc		Gotham City	哥谭市
+Bios/Lefty_Leblanc/05_EYES	Bios/Lefty_Leblanc		Blue	蓝色
+Bios/Lefty_Leblanc/06_HAIR	Bios/Lefty_Leblanc		Brown	棕色
+Bios/Lefty_Leblanc/07_HEIGHT	Bios/Lefty_Leblanc		6 ft 3 in	6英尺3英寸
+Bios/Lefty_Leblanc/08_WEIGHT	Bios/Lefty_Leblanc		220 lbs	220磅
+Bios/Lefty_Leblanc/ATTRIB_01	Bios/Lefty_Leblanc		Like most bullies, he breaks when faced with someone stronger	跟多数恶霸一样，碰上更强的人就垮掉
+Bios/Lefty_Leblanc/ATTRIB_02	Bios/Lefty_Leblanc		Leblanc has mid-level connections all over the city	勒布朗在全城都有中层人脉
+Bios/Lefty_Leblanc/ATTRIB_03	Bios/Lefty_Leblanc		Could be a potential informant given his contacts	考虑到他的人脉，可以发展成线人
+Bios/Lefty_Leblanc/ATTRIB_04	Bios/Lefty_Leblanc		Works for Oswald Cobblepot	为奥斯瓦尔德·科波特做事
+Bios/Lefty_Leblanc/INFO_01_NAME	Bios/Lefty_Leblanc		RICKY 'LOOSE LIPS' LEBLANC	里奇·“大嘴巴”·勒布朗
+Bios/Lefty_Leblanc/STORY	Bios/Lefty_Leblanc		Leblanc was a small time gun runner who fell in with Penguin's crew and now works exclusively for Cobblepot. Leblanc conducts arms deals with various buyers and sellers all over the city. He fancies himself a comedian and a ladies man but he's nothing more than a common criminal who should be behind bars.	勒布朗原是个小军火贩子，后来跟企鹅人那伙人混到了一起，如今只为科波特做事。勒布朗在全城跟各路买家、卖家做军火交易。他自以为是个喜剧演员，还是个万人迷，其实不过是个该关进监狱的普通罪犯。
+Bios/James_Gordon/02_REALNAME	Bios/James_Gordon		James W. Gordon	詹姆斯·W·戈登
+Bios/James_Gordon/03_OCCUPATION	Bios/James_Gordon		Police Captain	警长
+Bios/James_Gordon/04_BASE	Bios/James_Gordon		Gotham City	哥谭市
+Bios/James_Gordon/05_EYES	Bios/James_Gordon		Blue	蓝色
+Bios/James_Gordon/06_HAIR	Bios/James_Gordon		Brown	棕色
+Bios/James_Gordon/07_HEIGHT	Bios/James_Gordon		6 ft	6英尺
+Bios/James_Gordon/08_WEIGHT	Bios/James_Gordon		180 lbs	180磅
+Bios/James_Gordon/ATTRIB_01	Bios/James_Gordon		Potentially one of Gotham's only honest cops	可能是哥谭仅有的几个正直警察之一
+Bios/James_Gordon/ATTRIB_02	Bios/James_Gordon		Hard-nosed and by-the-book	顽固，照章办事
+Bios/James_Gordon/ATTRIB_03	Bios/James_Gordon		Corruption within GCPD is a threat to his career and potentially, his life	GCPD内部的腐败威胁着他的前途，甚至可能是他的生命
+Bios/James_Gordon/INFO_01_NAME	Bios/James_Gordon		CAPTAIN GORDON	戈登警长
+Bios/James_Gordon/STORY	Bios/James_Gordon		Gordon has been appointed the head of the Vigilante Task Force charged with bringing in the Batman and he takes this job very seriously. Batman is no friend to the police and should tread with extreme caution when engaging officers, particularly since many of them maintain criminal associations, in the pay of Black Mask, Penguin, or worse. As yet Gordon's record remains clean, but it remains to be seen if he can be trusted.	戈登被任命为义警专案组组长，负责抓捕蝙蝠侠，他对这份工作非常认真。警察不是蝙蝠侠的朋友，跟警员打交道时务必极度谨慎，尤其是他们当中许多人与罪犯勾结，拿黑面具、企鹅人甚至更坏的人的钱。到目前为止，戈登的记录仍是清白的，但他是否值得信任，还有待观察。
+Bios/Harleen_Quinzel/02_REALNAME	Bios/Harleen_Quinzel		Harleen F. Quinzel	哈琳·F·奎泽尔
+Bios/Harleen_Quinzel/03_OCCUPATION	Bios/Harleen_Quinzel		Psychiatrist (Intern)	精神科医生（实习）
+Bios/Harleen_Quinzel/04_BASE	Bios/Harleen_Quinzel		Gotham City	哥谭市
+Bios/Harleen_Quinzel/05_EYES	Bios/Harleen_Quinzel		Blue	蓝色
+Bios/Harleen_Quinzel/06_HAIR	Bios/Harleen_Quinzel		Blonde	金色
+Bios/Harleen_Quinzel/07_HEIGHT	Bios/Harleen_Quinzel		5 ft 7 in	5英尺7英寸
+Bios/Harleen_Quinzel/08_WEIGHT	Bios/Harleen_Quinzel		140 lbs	140磅
+Bios/Harleen_Quinzel/ATTRIB_01	Bios/Harleen_Quinzel		Keen interest in the criminal mind	对犯罪者的心理有浓厚兴趣
+Bios/Harleen_Quinzel/ATTRIB_02	Bios/Harleen_Quinzel		Intern at Blackgate Prison	黑门监狱实习生
+Bios/Harleen_Quinzel/ATTRIB_03	Bios/Harleen_Quinzel		Most senior medical staff member working on December 24th	12月24日当班的最高级别医务人员
+Bios/Harleen_Quinzel/INFO_01_NAME	Bios/Harleen_Quinzel		HARLEEN QUINZEL	哈琳·奎泽尔
+Bios/Harleen_Quinzel/STORY	Bios/Harleen_Quinzel		Quinzel is finishing up her psychology residency at Blackgate Prison. It seems odd that a student would try to work at a facility that has little desire to rehabilitate its inmates, but perhaps her interest in the criminal mind will bear fruit.	奎泽尔即将完成在黑门监狱的心理学实习。一个学生，居然想在一所无意让囚犯改过自新的机构工作，似乎有些奇怪，不过，她对犯罪者心理的兴趣，也许会有所收获。
+Bios/DeathStroke/02_REALNAME	Bios/DeathStroke		Slade Wilson	斯莱德·威尔逊
+Bios/DeathStroke/03_OCCUPATION	Bios/DeathStroke		Mercenary	雇佣兵
+Bios/DeathStroke/04_BASE	Bios/DeathStroke		Mobile	行踪不定
+Bios/DeathStroke/05_EYES	Bios/DeathStroke		Blue	蓝色
+Bios/DeathStroke/06_HAIR	Bios/DeathStroke		Grey	灰色
+Bios/DeathStroke/07_HEIGHT	Bios/DeathStroke		6 ft 5 in	6英尺5英寸
+Bios/DeathStroke/08_WEIGHT	Bios/DeathStroke		225 lbs	225磅
+Bios/DeathStroke/ATTRIB_01	Bios/DeathStroke		Medically enhanced physical and mental abilities	身心能力经医学手段强化
+Bios/DeathStroke/ATTRIB_02	Bios/DeathStroke		Master of multiple combat techniques	精通多种格斗技巧
+Bios/DeathStroke/ATTRIB_03	Bios/DeathStroke		Strategic mind	富有战略头脑
+Bios/DeathStroke/ATTRIB_04	Bios/DeathStroke		Missing his right eye	失去右眼
+Bios/DeathStroke/INFO_01_NAME	Bios/DeathStroke		DEATHSTROKE	丧钟
+Bios/DeathStroke/STORY	Bios/DeathStroke		Wilson was an accomplished member of the special forces. This distinction earned him admittance into a covert program where he was subjected to extensive mental and physical augmentation. The procedures left him with increased mental function, as well as enhanced speed, strength, and stamina. Though much of the file is redacted, it appears that Slade was eventually discharged from the military, though the exact circumstances are not specified. He has since taken up work as a mercenary. His augmentations, coupled with his mastery of hand-to-hand combat make him a formidable opponent - possibly one of the most dangerous Batman has ever, or will ever, face.	威尔逊曾是特种部队的杰出成员。凭借这份成绩，他被选入一项秘密计划，身心都接受了大幅强化。这些手术提升了他的脑力，也增强了他的速度、力量和耐力。档案大部分已被涂黑，不过看来斯莱德最终离开了军队，具体情况没有说明。此后他当起了雇佣兵。他的强化能力，加上精湛的徒手格斗，使他成为可怕的对手，可能是蝙蝠侠过去和将来所面对的最危险的敌人之一。
+Bios/Shiva/02_REALNAME	Bios/Shiva		Unknown	未知
+Bios/Shiva/03_OCCUPATION	Bios/Shiva		Assassin	刺客
+Bios/Shiva/04_BASE	Bios/Shiva		Unknown	未知
+Bios/Shiva/05_EYES	Bios/Shiva		Brown	棕色
+Bios/Shiva/06_HAIR	Bios/Shiva		Black	黑色
+Bios/Shiva/07_HEIGHT	Bios/Shiva		5 ft 7 in	5英尺7英寸
+Bios/Shiva/08_WEIGHT	Bios/Shiva		135 lbs	135磅
+Bios/Shiva/ATTRIB_01	Bios/Shiva		Martial arts Grandmaster	武术宗师
+Bios/Shiva/ATTRIB_02	Bios/Shiva		Unmatched skill in hand-to-hand combat	徒手格斗无人能敌
+Bios/Shiva/INFO_01_NAME	Bios/Shiva		SHIVA	西瓦
+Bios/Shiva/STORY	Bios/Shiva		Police records are thin, but indications are that Shiva is a highly trained and extremely dangerous assassin. Rumor is that she selects many of her targets simply to test her skills. There are no known survivors from these encounters. The threat she represents cannot be underestimated.	警方记录很少，但种种迹象表明，西瓦是训练有素、极度危险的刺客。传言说，她挑选许多目标，只是为了考验自己的身手。这些交锋中，没有已知的幸存者。绝不能低估她的威胁。
+Bios/Copperhead/02_REALNAME	Bios/Copperhead		Unknown	未知
+Bios/Copperhead/03_OCCUPATION	Bios/Copperhead		Contract Killer	职业杀手
+Bios/Copperhead/04_BASE	Bios/Copperhead		South America	南美洲
+Bios/Copperhead/05_EYES	Bios/Copperhead		Yellow	黄色
+Bios/Copperhead/06_HAIR	Bios/Copperhead		Blonde	金色
+Bios/Copperhead/07_HEIGHT	Bios/Copperhead		5 ft 10 in	5英尺10英寸
+Bios/Copperhead/08_WEIGHT	Bios/Copperhead		145 lbs	145磅
+Bios/Copperhead/ATTRIB_01	Bios/Copperhead		Tattooing suggests Central American gang membership	纹身表明可能是中美洲帮派成员
+Bios/Copperhead/ATTRIB_02	Bios/Copperhead		Master escape artist	脱逃大师
+Bios/Copperhead/ATTRIB_03	Bios/Copperhead		Abnormal physiology allows for unnatural contortions	身体构造异常，能做出不自然的扭曲动作
+Bios/Copperhead/ATTRIB_04	Bios/Copperhead		May be one of a larger group operating under the same name	可能属于一个以同一名号行动的团伙
+Bios/Copperhead/INFO_01_NAME	Bios/Copperhead		COPPERHEAD	铜头蛇
+Bios/Copperhead/STORY	Bios/Copperhead		"Records indicate ""Copperhead"" is an alias used by hitmen working for Central and South American drug cartels, but this Copperhead is clearly female. This could indicate that the name Copperhead is actually a title or label for an underworld organization. Either way, Copperhead seems capable of escaping nearly all forms of confinement. Kill techniques range from strangulation and crushed bones to acute toxicity resulting in death."	记录显示，“铜头蛇”是中南美洲贩毒集团杀手使用的化名，但这个铜头蛇显然是女性。这可能说明，铜头蛇其实是某个地下组织的头衔或称号。不管怎样，铜头蛇似乎能从几乎任何形式的关押中脱逃。杀人手法从勒死、压碎骨头，到急性中毒致死，不一而足。
+Bios/Joker/02_REALNAME	Bios/Joker		Unknown	未知
+Bios/Joker/03_OCCUPATION	Bios/Joker		Unknown	未知
+Bios/Joker/04_BASE	Bios/Joker		Unknown	未知
+Bios/Joker/05_EYES	Bios/Joker		Green	绿色
+Bios/Joker/06_HAIR	Bios/Joker		Green	绿色
+Bios/Joker/07_HEIGHT	Bios/Joker		6 ft 1in	6英尺1英寸
+Bios/Joker/08_WEIGHT	Bios/Joker		165 lbs	165磅
+Bios/Joker/ATTRIB_01	Bios/Joker		Psychopath	精神变态
+Bios/Joker/ATTRIB_02	Bios/Joker		Highly Intelligent	智力极高
+Bios/Joker/ATTRIB_03	Bios/Joker		Unpredictable	不可预测
+Bios/Joker/INFO_01_NAME	Bios/Joker		THE JOKER	小丑
+Bios/Joker/STORY	Bios/Joker		"I prepared for muggers, killers, thieves. Criminals, increasingly extreme in their methods and personality. But I never imagined someone like ""The Joker"". There is no information on him in any criminal database. As far as records go, it's as if he stepped out of thin air. He appears to be a highly resourceful psychopath with a sadistic intelligence, who delights in causing chaos, destruction and human suffering. Skilled with explosives and firearms. He displays personality traits consistent with criminal insanity, though his mental instability did not hinder his ability to infiltrate and take over Black Mask's criminal organization. His capacity for wanton destruction makes him a threat to the entire city. He must be stopped."	我为抢劫犯、杀人犯、小偷做好了准备。罪犯们的手段和性格，越来越极端。但我从没想过，会有“小丑”这样的人。任何罪犯数据库里都没有他的资料。从记录上看，他就像凭空冒出来的一样。他似乎是个极有办法的精神变态，有着施虐狂的智慧，以制造混乱、破坏和痛苦为乐。擅长使用炸药和枪械。他表现出精神病罪犯的人格特征，但精神不稳定并没有妨碍他潜入并接管黑面具的犯罪组织。他肆意破坏的能力，威胁着整座城市。必须阻止他。
+Bios/Killer_Croc/02_REALNAME	Bios/Killer_Croc		Waylon Jones	韦伦·琼斯
+Bios/Killer_Croc/03_OCCUPATION	Bios/Killer_Croc		Career criminal	惯犯
+Bios/Killer_Croc/04_BASE	Bios/Killer_Croc		Gotham City	哥谭市
+Bios/Killer_Croc/05_EYES	Bios/Killer_Croc		Yellow	黄色
+Bios/Killer_Croc/06_HAIR	Bios/Killer_Croc		None	无
+Bios/Killer_Croc/07_HEIGHT	Bios/Killer_Croc		9 ft 8 in	9英尺8英寸
+Bios/Killer_Croc/08_WEIGHT	Bios/Killer_Croc		850 lbs+	850磅以上
+Bios/Killer_Croc/ATTRIB_01	Bios/Killer_Croc		Instinctual hunter with heightened senses	感官敏锐的天生猎手
+Bios/Killer_Croc/ATTRIB_02	Bios/Killer_Croc		Dynamic physiology - appearance continually changes	身体不断变化，外貌也一直在变
+Bios/Killer_Croc/INFO_01_NAME	Bios/Killer_Croc		KILLER CROC	杀手鳄
+Bios/Killer_Croc/STORY	Bios/Killer_Croc		Medical records class Jones as suffering from a rare form of an epidermolytic hyperkeratosis. It normally causes skin to scale. But there's more to Jones than that. It's true that his skin has grown dense enough to repel gunfire, but that doesn't explain the rest of the changes; his size, sense of smell, unexplained dental eruptions, and warped digits. The degree to which he has been affected is remarkable and suggests this may actually be a form of atavism that simply resembles hyperkeratosis. It may also be the result of intentional genetic manipulation. Further study is required. Regardless of their origin, his strength and ferocity make him an immense physical threat.	医疗记录认定，琼斯患有一种罕见的表皮松解性角化过度症。这种病通常会让皮肤长出鳞片。但琼斯的情况不止如此。他的皮肤确实厚得能挡住子弹，但这无法解释其他变化：他的体型、嗅觉、来历不明的牙齿增生，还有变形的手指。病变的程度十分惊人，这说明它其实可能是一种返祖现象，只是看起来像角化过度症。也可能是有人蓄意操纵基因的结果。需要进一步研究。不论起因为何，他的力量和凶猛都是极大的人身威胁。
+Bios/Mad_Hatter/02_REALNAME	Bios/Mad_Hatter		Jervis Tetch	杰维斯·泰奇
+Bios/Mad_Hatter/03_OCCUPATION	Bios/Mad_Hatter		Clothing Retailer	服装零售商
+Bios/Mad_Hatter/04_BASE	Bios/Mad_Hatter		Gotham City	哥谭市
+Bios/Mad_Hatter/05_EYES	Bios/Mad_Hatter		Blue	蓝色
+Bios/Mad_Hatter/06_HAIR	Bios/Mad_Hatter		Red	红色
+Bios/Mad_Hatter/07_HEIGHT	Bios/Mad_Hatter		4 ft 11 in	4英尺11英寸
+Bios/Mad_Hatter/08_WEIGHT	Bios/Mad_Hatter		115 lbs	115磅
+Bios/Mad_Hatter/ATTRIB_01	Bios/Mad_Hatter		Delusional	有妄想症
+Bios/Mad_Hatter/ATTRIB_02	Bios/Mad_Hatter		Obsessive	偏执
+Bios/Mad_Hatter/ATTRIB_03	Bios/Mad_Hatter		Knowledge of mind controlling chemicals and devices	懂得控制心智的化学药物和装置
+Bios/Mad_Hatter/ATTRIB_04	Bios/Mad_Hatter		Records suggest tenuous grasp on reality	记录显示，他与现实脱节
+Bios/Mad_Hatter/ATTRIB_05	Bios/Mad_Hatter		Former neurologist	前神经科医生
+Bios/Mad_Hatter/INFO_01_NAME	Bios/Mad_Hatter		THE MAD HATTER	疯帽匠
+Bios/Mad_Hatter/STORY	Bios/Mad_Hatter		While not a physical threat, Tetch's research into brain chemistry and hypnotism makes him a menace to the unsuspecting. Tetch's name is listed in connection with several cold cases and appears on many watchlists. Law enforcement seems to be waiting for him to take the next step. He has an unhealthy fixation with Alice's Adventures in Wonderland, and believes himself to be a character from the book.	泰奇本人虽然没有人身威胁，但他研究大脑化学和催眠术，对毫无防备的人来说很危险。泰奇的名字与好几桩悬案有关，还出现在许多监视名单上。执法部门似乎在等他采取下一步行动。他对《爱丽丝梦游仙境》有一种不健康的痴迷，认为自己就是书中的人物。
+Bios/Firefly/02_REALNAME	Bios/Firefly		Garfield Lynns	加菲尔德·林斯
+Bios/Firefly/03_OCCUPATION	Bios/Firefly		Pyrotechnics Expert	烟火专家
+Bios/Firefly/04_BASE	Bios/Firefly		Mobile	行踪不定
+Bios/Firefly/05_EYES	Bios/Firefly		Brown	棕色
+Bios/Firefly/06_HAIR	Bios/Firefly		None (was brown)	无（以前是棕色）
+Bios/Firefly/07_HEIGHT	Bios/Firefly		5 ft 11 in	5英尺11英寸
+Bios/Firefly/08_WEIGHT	Bios/Firefly		165 lbs	165磅
+Bios/Firefly/ATTRIB_01	Bios/Firefly		Obsessive-compulsive pyromaniac	有强迫症的纵火狂
+Bios/Firefly/ATTRIB_02	Bios/Firefly		Multiple instances of severe burns all over his body	全身多处严重烧伤
+Bios/Firefly/ATTRIB_03	Bios/Firefly		Utilizes custom-made flamethrower, jetpack, and incendiary grenades	使用定制的火焰喷射器、喷气背包和燃烧弹
+Bios/Firefly/INFO_01_NAME	Bios/Firefly		FIREFLY	萤火虫
+Bios/Firefly/STORY	Bios/Firefly		Lynns has specialized knowledge of incendiary devices, yet often gets burned by the fires he's creating. What little is in his medical records suggests he does not seek treatment for the pain - it seems to invoke a pleasure response in him. This is a dangerous combination. His obsession with fire is driving him to take ever larger risks and if he is not stopped, he's going to destroy himself and potentially much of the city with him.	林斯精通燃烧装置，却常被自己放的火烧伤。从他寥寥无几的医疗记录来看，他从不为疼痛求医，疼痛似乎反而让他感到愉悦。这种组合很危险。他对火的痴迷，驱使他冒越来越大的风险，如果不阻止他，他会毁掉自己，还可能连带毁掉大半座城市。
+Bios/Barbara_Gordon/02_REALNAME	Bios/Barbara_Gordon		Barbara Gordon	芭芭拉·戈登
+Bios/Barbara_Gordon/03_OCCUPATION	Bios/Barbara_Gordon		High School Student	高中生
+Bios/Barbara_Gordon/04_BASE	Bios/Barbara_Gordon		Gotham City	哥谭市
+Bios/Barbara_Gordon/05_EYES	Bios/Barbara_Gordon		Blue	蓝色
+Bios/Barbara_Gordon/06_HAIR	Bios/Barbara_Gordon		Red	红色
+Bios/Barbara_Gordon/07_HEIGHT	Bios/Barbara_Gordon		5 ft 2 in	5英尺2英寸
+Bios/Barbara_Gordon/08_WEIGHT	Bios/Barbara_Gordon		105 lbs	105磅
+Bios/Barbara_Gordon/ATTRIB_01	Bios/Barbara_Gordon		Eidetic memory	过目不忘
+Bios/Barbara_Gordon/ATTRIB_02	Bios/Barbara_Gordon		Extensive knowledge of telecommunications infrastructure, network security	精通电信基础设施和网络安全
+Bios/Barbara_Gordon/ATTRIB_03	Bios/Barbara_Gordon		Supportive of alternate forms of law enforcement	支持另类的执法方式
+Bios/Barbara_Gordon/ATTRIB_04	Bios/Barbara_Gordon		Hacker	黑客
+Bios/Barbara_Gordon/INFO_01_NAME	Bios/Barbara_Gordon		BARBARA GORDON	芭芭拉·戈登
+Bios/Barbara_Gordon/STORY	Bios/Barbara_Gordon		Barbara is the daughter of GCPD Captain James Gordon. At barely fifteen, she has a remarkably mature understanding of the way this city works - and the corruption that flows through it. She is one of the few who seems to understand Batman's goals and supports his efforts. The zealousness with which she tries to expose corruption could get her into trouble one day - she should be watched carefully for her own safety.	芭芭拉是GCPD詹姆斯·戈登警长的女儿。她才十五岁，却对这座城市如何运作、腐败如何渗透其中，有着极为成熟的认识。她似乎是少数理解蝙蝠侠的目标、支持他行动的人之一。她揭露腐败的热情，总有一天可能给她惹来麻烦。为了她的安全，应当小心留意。
+Bios/Penguin/02_REALNAME	Bios/Penguin		Oswald C. Cobblepot	奥斯瓦尔德·C·科波特
+Bios/Penguin/03_OCCUPATION	Bios/Penguin		Black Market Racketeer	黑市商人
+Bios/Penguin/04_BASE	Bios/Penguin		Gotham City	哥谭市
+Bios/Penguin/05_EYES	Bios/Penguin		Blue	蓝色
+Bios/Penguin/06_HAIR	Bios/Penguin		Black	黑色
+Bios/Penguin/07_HEIGHT	Bios/Penguin		4 ft 10 in	4英尺10英寸
+Bios/Penguin/08_WEIGHT	Bios/Penguin		175 lbs	175磅
+Bios/Penguin/ATTRIB_01	Bios/Penguin		Up and coming crime boss	正在崛起的犯罪头目
+Bios/Penguin/ATTRIB_02	Bios/Penguin		Extensive underworld connections	在黑道人脉广泛
+Bios/Penguin/ATTRIB_03	Bios/Penguin		Cunning and paranoia make him a difficult foe to nail down	狡猾又多疑，很难抓住他的把柄
+Bios/Penguin/INFO_01_NAME	Bios/Penguin		THE PENGUIN	企鹅人
+Bios/Penguin/STORY	Bios/Penguin		The Penguin operates a black market on his modified luxury liner, the Final Offer. Cobblepot is tapped into Gotham's underworld like no other - if there's a deal going on somewhere in the city, Cobblepot knows about it, and is probably involved in some way. He is careful about maintaining a low profile when it comes to his gang's dealings, which makes it difficult to pin this criminal activity directly on him. While he doesn't offer much in the way of a physical threat, he does carry concealed weapons and keeps a large number of his thugs around to protect him.	企鹅人在他改装过的豪华邮轮“最后出价号”上经营黑市。没有人比科波特更了解哥谭的黑道：城里任何地方有交易，科波特都知道，而且多半也有份。他小心地在帮派交易中保持低调，因此很难把这些犯罪活动直接归到他头上。他本人没有多大的人身威胁，但随身藏有武器，身边还有大批混混保护。
+Bios/Tracey/02_REALNAME	Bios/Tracey		Tracey Buxton	特蕾西·巴克斯顿
+Bios/Tracey/03_OCCUPATION	Bios/Tracey		Penguin's Assistant	企鹅人的助手
+Bios/Tracey/04_BASE	Bios/Tracey		Gotham City	哥谭市
+Bios/Tracey/05_EYES	Bios/Tracey		Brown	棕色
+Bios/Tracey/06_HAIR	Bios/Tracey		Blonde	金色
+Bios/Tracey/07_HEIGHT	Bios/Tracey		5 ft 8 in	5英尺8英寸
+Bios/Tracey/08_WEIGHT	Bios/Tracey		130 lbs	130磅
+Bios/Tracey/ATTRIB_01	Bios/Tracey		Streetwise and tough	熟悉街头，作风强硬
+Bios/Tracey/ATTRIB_02	Bios/Tracey		Mid level leadership position	中层头目
+Bios/Tracey/INFO_01_NAME	Bios/Tracey		TRACEY	特蕾西
+Bios/Tracey/STORY	Bios/Tracey		Tracey's earned her status in Penguin's operation owing to a tough-as-nails, no-nonsense attitude. Penguin uses her to keep his crew in line when he's not around. It's not clear why she would have fallen in with Cobblepot. It's likely that the two met while he was living abroad. Perhaps he's grooming her to take over his operation some day. While she represents only a minimal physical threat, she is as dangerous as anyone else who picks up a gun and is willing to use it.	特蕾西强硬、从不废话，因此在企鹅人的帮派里挣得了地位。企鹅人不在的时候，就由她来管住手下。她为什么会跟科波特混到一起，还不清楚。很可能是他旅居国外时认识的。也许他在培养她，有朝一日接管他的生意。她本人的人身威胁很小，但任何人只要拿起枪并且愿意开枪，都一样危险。
+Bios/Branden/02_REALNAME	Bios/Branden		Howard Branden	霍华德·布兰登
+Bios/Branden/03_OCCUPATION	Bios/Branden		GCPD SWAT Lieutenant	GCPD特警队队长
+Bios/Branden/04_BASE	Bios/Branden		Gotham City	哥谭市
+Bios/Branden/05_EYES	Bios/Branden		Blue	蓝色
+Bios/Branden/06_HAIR	Bios/Branden		Brown	棕色
+Bios/Branden/07_HEIGHT	Bios/Branden		6 ft 3 in	6英尺3英寸
+Bios/Branden/08_WEIGHT	Bios/Branden		230 lbs	230磅
+Bios/Branden/ATTRIB_01	Bios/Branden		Trigger happy leader of GCPD's feared tactical unit	GCPD令人闻风丧胆的战术小队头领，动不动就开枪
+Bios/Branden/ATTRIB_02	Bios/Branden		Commonly extorts and intimidates criminals and innocents	经常勒索和恐吓罪犯，也不放过无辜者
+Bios/Branden/ATTRIB_03	Bios/Branden		One of the dirtiest cops on the force	警局里最黑的警察之一
+Bios/Branden/ATTRIB_04	Bios/Branden		Skilled marksman, proven tactical combat skills	枪法娴熟，战术战斗能力久经考验
+Bios/Branden/INFO_01_NAME	Bios/Branden		BRANDEN	布兰登
+Bios/Branden/STORY	Bios/Branden		Branden represents everything that's wrong with the GCPD. He is on the take from nearly every major criminal syndicate in town and preys on the weak by extorting money through intimidation. He was Loeb's protégé, but with Loeb gone, Branden will be looking to secure his promotion through other means. He is not in the running for commissioner, but he will be certain to make sure the next one maintains the arrangements Loeb established.	GCPD的一切毛病，都体现在布兰登身上。城里几乎每个大犯罪集团的钱他都收，还靠恐吓勒索弱者。他是洛布一手提拔的，如今洛布死了，布兰登会用别的办法谋求升迁。他不在局长人选之列，但他一定会确保，下一任局长维持洛布定下的那些安排。
+Bios/Alberto_Falcone/02_REALNAME	Bios/Alberto_Falcone		Alberto Falcone	阿尔贝托·法尔科内
+Bios/Alberto_Falcone/03_OCCUPATION	Bios/Alberto_Falcone		Professional Criminal	职业罪犯
+Bios/Alberto_Falcone/04_BASE	Bios/Alberto_Falcone		Gotham City	哥谭市
+Bios/Alberto_Falcone/05_EYES	Bios/Alberto_Falcone		Dark Brown	深棕色
+Bios/Alberto_Falcone/06_HAIR	Bios/Alberto_Falcone		Black	黑色
+Bios/Alberto_Falcone/07_HEIGHT	Bios/Alberto_Falcone		5 ft 8 in	5英尺8英寸
+Bios/Alberto_Falcone/08_WEIGHT	Bios/Alberto_Falcone		150 lbs	150磅
+Bios/Alberto_Falcone/ATTRIB_01	Bios/Alberto_Falcone		Son of mob boss Carmine Falcone	黑帮老大卡迈恩·法尔科内之子
+Bios/Alberto_Falcone/ATTRIB_02	Bios/Alberto_Falcone		Medical records indicate history of mental illness	医疗记录显示有精神病史
+Bios/Alberto_Falcone/INFO_01_NAME	Bios/Alberto_Falcone		ALBERTO FALCONE	阿尔贝托·法尔科内
+Bios/Alberto_Falcone/STORY	Bios/Alberto_Falcone		The Falcones are one of Gotham's most powerful crime families. Carmine Falcone has ruled his part of the city for years, but has started losing ground to newcomers Black Mask and Cobblepot. Still, the Falcone family remains active throughout Gotham - posing a threat to the safety and security of its citizens.	法尔科内家族是哥谭最有势力的犯罪家族之一。卡迈恩·法尔科内统治着城里属于他的地盘已有多年，但面对黑面具和科波特这些新人，他开始节节败退。不过，法尔科内家族仍活跃在哥谭各处，威胁着市民的安全。
+Bios/Enigma/02_REALNAME	Bios/Enigma		Edward Nashton	爱德华·纳什顿
+Bios/Enigma/03_OCCUPATION	Bios/Enigma		GCPD Cyber Crime Division	GCPD网络犯罪科
+Bios/Enigma/04_BASE	Bios/Enigma		Gotham City	哥谭市
+Bios/Enigma/05_EYES	Bios/Enigma		Blue	蓝色
+Bios/Enigma/06_HAIR	Bios/Enigma		Black	黑色
+Bios/Enigma/07_HEIGHT	Bios/Enigma		6 ft 1 in	6英尺1英寸
+Bios/Enigma/08_WEIGHT	Bios/Enigma		183 lbs	183磅
+Bios/Enigma/ATTRIB_01	Bios/Enigma		Real name of hacker known as Enigma	黑客“英格玛”的真名
+Bios/Enigma/ATTRIB_02	Bios/Enigma		Incredible intellect, but also highly insecure	智力惊人，但极度缺乏安全感
+Bios/Enigma/ATTRIB_03	Bios/Enigma		Compulsive need to prove his superiority	忍不住要证明自己高人一等
+Bios/Enigma/ATTRIB_04	Bios/Enigma		Master hacker	黑客大师
+Bios/Enigma/INFO_01_NAME	Bios/Enigma		ENIGMA	英格玛
+Bios/Enigma/STORY	Bios/Enigma		Enigma has been revealed to be a man named Edward Nashton, head of the GCPD's Cyber Crime division. This revelation explains how he was able to access the city's communications network and obtain the extortion data he planned to release. Though his current whereabouts are unknown, having obtained his true identity should make him tracking him down easier.	现已查明，英格玛就是GCPD网络犯罪科科长爱德华·纳什顿。这就解释了，他为什么能进入全城的通讯网络，取得他打算公开的勒索资料。他目前下落不明，但既然知道了他的真实身份，追踪他应该会更容易。
+Bios/Enigma_Unknown/02_REALNAME	Bios/Enigma_Unknown		Unknown	未知
+Bios/Enigma_Unknown/03_OCCUPATION	Bios/Enigma_Unknown		Professional Criminal	职业罪犯
+Bios/Enigma_Unknown/04_BASE	Bios/Enigma_Unknown		Gotham City	哥谭市
+Bios/Enigma_Unknown/05_EYES	Bios/Enigma_Unknown		Unknown	未知
+Bios/Enigma_Unknown/06_HAIR	Bios/Enigma_Unknown		Unknown	未知
+Bios/Enigma_Unknown/07_HEIGHT	Bios/Enigma_Unknown		Unknown	未知
+Bios/Enigma_Unknown/08_WEIGHT	Bios/Enigma_Unknown		Unknown	未知
+Bios/Enigma_Unknown/ATTRIB_01	Bios/Enigma_Unknown		Incredible intellect, but also highly insecure	智力惊人，但极度缺乏安全感
+Bios/Enigma_Unknown/ATTRIB_02	Bios/Enigma_Unknown		Compulsive need to prove his superiority	忍不住要证明自己高人一等
+Bios/Enigma_Unknown/ATTRIB_03	Bios/Enigma_Unknown		Master hacker	黑客大师
+Bios/Enigma_Unknown/INFO_01_NAME	Bios/Enigma_Unknown		ENIGMA	英格玛
+Bios/Enigma_Unknown/STORY	Bios/Enigma_Unknown		Enigma seems able to defeat almost all forms of network security. Batman's own network is under threat of attack and steps must be taken to ensure no future incursions. If he was able to access the Batcomputer, there's no telling how much damage he could do. Fortunately, his insecurities cause him to act out. The more he draws attention to himself, the easier he becomes to track down and take out.	英格玛似乎能攻破几乎所有的网络安保。蝙蝠侠自己的网络也有遭到攻击的危险，必须采取措施，确保以后不再被入侵。如果他能进入蝙蝠电脑，造成的破坏将无法估量。幸好，他缺乏安全感，忍不住要表现自己。他越是吸引注意，就越容易被追踪和拿下。
+Bios/Candy/02_REALNAME	Bios/Candy		Unknown	未知
+Bios/Candy/03_OCCUPATION	Bios/Candy		Penguin's Assistant	企鹅人的助手
+Bios/Candy/04_BASE	Bios/Candy		Gotham City	哥谭市
+Bios/Candy/05_EYES	Bios/Candy		Brown	棕色
+Bios/Candy/06_HAIR	Bios/Candy		Black	黑色
+Bios/Candy/07_HEIGHT	Bios/Candy		5 ft 8 in	5英尺8英寸
+Bios/Candy/08_WEIGHT	Bios/Candy		135 lbs	135磅
+Bios/Candy/ATTRIB_01	Bios/Candy		Using Penguin for income	靠企鹅人赚钱
+Bios/Candy/ATTRIB_02	Bios/Candy		Criminal record exists only in association with Penguin	犯罪记录全都与企鹅人有关
+Bios/Candy/ATTRIB_03	Bios/Candy		Potential for rehabilitation	有改过自新的可能
+Bios/Candy/INFO_01_NAME	Bios/Candy		CANDY	坎迪
+Bios/Candy/STORY	Bios/Candy		Candy was raised on the streets, but managed to pull herself up and earn a business degree. Unfortunately, lean times and a contracting job market caused her to fall in with Penguin's crowd. The recession has driven many well educated people to take desperate action to support themselves, but that's no excuse for criminal behavior. Her crimes are minor, however, making her an excellent candidate for rehabilitation.	坎迪在街头长大，却靠自己的努力拿到了商科学位。可惜，时世艰难，就业市场萎缩，她最终跟企鹅人那伙人混到了一起。经济衰退让许多受过良好教育的人为了生计铤而走险，但这不能成为犯罪的借口。不过，她的罪行较轻，很有希望改过自新。
+Bios/Anarky/02_REALNAME	Bios/Anarky		Unknown	未知
+Bios/Anarky/03_OCCUPATION	Bios/Anarky		Political activist	政治活动家
+Bios/Anarky/04_BASE	Bios/Anarky		Gotham City	哥谭市
+Bios/Anarky/05_EYES	Bios/Anarky		Unknown	未知
+Bios/Anarky/06_HAIR	Bios/Anarky		Unknown	未知
+Bios/Anarky/07_HEIGHT	Bios/Anarky		5 ft 6 in	5英尺6英寸
+Bios/Anarky/08_WEIGHT	Bios/Anarky		145 lbs	145磅
+Bios/Anarky/ATTRIB_01	Bios/Anarky		Self-titled 'voice of the people'	自封的“人民的声音”
+Bios/Anarky/ATTRIB_02	Bios/Anarky		Extremist who will do anything to achieve his goals	为达目的不择手段的极端分子
+Bios/Anarky/ATTRIB_03	Bios/Anarky		Sees corporations and government as enemies that must be destroyed	把大公司和政府视为必须摧毁的敌人
+Bios/Anarky/ATTRIB_04	Bios/Anarky		Growing following among youth and disillusioned	在年轻人和幻灭的人当中，追随者越来越多
+Bios/Anarky/INFO_01_NAME	Bios/Anarky		ANARKY	安纳奇
+Bios/Anarky/STORY	Bios/Anarky		Anarky wants to purge Gotham of corruption, but his methods involve wanton destruction. His idealism is matched with a self-importance that makes reasoning with him nearly impossible - he needs to be dealt with physically and imprisoned to keep this city safe. Should be approached with caution.	安纳奇想要清除哥谭的腐败，但他的方法是肆意破坏。他有多理想主义，就有多自以为是，跟他讲道理几乎不可能。为了这座城市的安全，必须用武力对付他，把他关起来。接近时应当谨慎。
+Bios/Electrocutioner/02_REALNAME	Bios/Electrocutioner		Lester Buchinsky	莱斯特·布钦斯基
+Bios/Electrocutioner/03_OCCUPATION	Bios/Electrocutioner		Pit fighter	地下拳手
+Bios/Electrocutioner/04_BASE	Bios/Electrocutioner		Gotham City	哥谭市
+Bios/Electrocutioner/05_EYES	Bios/Electrocutioner		Brown	棕色
+Bios/Electrocutioner/06_HAIR	Bios/Electrocutioner		Brown	棕色
+Bios/Electrocutioner/07_HEIGHT	Bios/Electrocutioner		6 ft 4 in	6英尺4英寸
+Bios/Electrocutioner/08_WEIGHT	Bios/Electrocutioner		225 lbs	225磅
+Bios/Electrocutioner/ATTRIB_01	Bios/Electrocutioner		Street tough out to make a name for himself	想闯出名堂的街头打手
+Bios/Electrocutioner/ATTRIB_02	Bios/Electrocutioner		Has surprising skill in electrical engineering	在电气工程方面有惊人的才能
+Bios/Electrocutioner/ATTRIB_03	Bios/Electrocutioner		Big mouth	爱吹牛
+Bios/Electrocutioner/INFO_01_NAME	Bios/Electrocutioner		THE ELECTROCUTIONER	电刑人
+Bios/Electrocutioner/STORY	Bios/Electrocutioner		More brawns than brains is the initial assessment of Buchinsky, but he has been able to create some kind of custom-made weaponized gloves that pack a powerful electrical discharge. Their craftsmanship suggests there is more going on between his ears than the sound of his own boasting, though he may have had help constructing them – perhaps even had them made by someone else. His arrogance and overconfidence are his weakness.	初步评估，布钦斯基四肢发达，头脑简单，但他能造出某种定制的武器手套，释放强力电流。这份手艺说明，他脑袋里装的不只是自吹自擂，不过也可能有人帮他制作，甚至是别人替他做的。狂妄和过度自信是他的弱点。
+Bios/Harvey_Bullock/02_REALNAME	Bios/Harvey_Bullock		Harvey Bullock	哈维·布洛克
+Bios/Harvey_Bullock/03_OCCUPATION	Bios/Harvey_Bullock		Police Detective	警探
+Bios/Harvey_Bullock/04_BASE	Bios/Harvey_Bullock		Gotham City	哥谭市
+Bios/Harvey_Bullock/05_EYES	Bios/Harvey_Bullock		Brown	棕色
+Bios/Harvey_Bullock/06_HAIR	Bios/Harvey_Bullock		Brown	棕色
+Bios/Harvey_Bullock/07_HEIGHT	Bios/Harvey_Bullock		6 ft 1 in	6英尺1英寸
+Bios/Harvey_Bullock/08_WEIGHT	Bios/Harvey_Bullock		295 lbs	295磅
+Bios/Harvey_Bullock/ATTRIB_01	Bios/Harvey_Bullock		Quick to judge – doesn't hesitate to use his strength to brutalize suspects	轻下判断，动不动就仗着力气殴打嫌犯
+Bios/Harvey_Bullock/ATTRIB_02	Bios/Harvey_Bullock		Loves his job – having power over people makes him feel good about himself	热爱工作，手里有管人的权力，让他自我感觉良好
+Bios/Harvey_Bullock/ATTRIB_03	Bios/Harvey_Bullock		Seems conflicted where Gordon is concerned	对戈登的态度似乎很矛盾
+Bios/Harvey_Bullock/INFO_01_NAME	Bios/Harvey_Bullock		HARVEY BULLOCK	哈维·布洛克
+Bios/Harvey_Bullock/STORY	Bios/Harvey_Bullock		Bullock is typical of most of the GCPD officers – he's on the take, and uses his position of authority to his advantage. However, careful examination of his record and recent activities suggests he does follow the law when dealing with civilians. Perhaps there's hope yet for Harvey. With the right motivation and direction, he could turn out to be a good cop, but for now he should be considered just as dirty as any other GCPD officer.	布洛克是典型的GCPD警官：收黑钱，利用职权谋取私利。不过，仔细查看他的记录和近期活动，会发现他对待平民时确实守法。也许哈维还有希望。有合适的动力和引导，他可能成为一个好警察，但眼下，应当把他看作跟其他GCPD警官一样黑。
+Bios/Vicki_Vale/02_REALNAME	Bios/Vicki_Vale		Vicki Vale	维琪·维尔
+Bios/Vicki_Vale/03_OCCUPATION	Bios/Vicki_Vale		Investigative Journalist	调查记者
+Bios/Vicki_Vale/04_BASE	Bios/Vicki_Vale		Gotham City	哥谭市
+Bios/Vicki_Vale/05_EYES	Bios/Vicki_Vale		Blue	蓝色
+Bios/Vicki_Vale/06_HAIR	Bios/Vicki_Vale		Blonde	金色
+Bios/Vicki_Vale/07_HEIGHT	Bios/Vicki_Vale		5 ft 7 in	5英尺7英寸
+Bios/Vicki_Vale/08_WEIGHT	Bios/Vicki_Vale		121 lbs	121磅
+Bios/Vicki_Vale/ATTRIB_01	Bios/Vicki_Vale		Young reporter seeking to make a name for herself	想要闯出名声的年轻记者
+Bios/Vicki_Vale/ATTRIB_02	Bios/Vicki_Vale		Fixated on Bruce Wayne and telling his story	执着于布鲁斯·韦恩，想讲述他的故事
+Bios/Vicki_Vale/INFO_01_NAME	Bios/Vicki_Vale		VICKI VALE	维琪·维尔
+Bios/Vicki_Vale/STORY	Bios/Vicki_Vale		Vale's stories often attack corrupt officials head-on – that is, when she can get the stories by her editor. While a noble sentiment, the people she targets don't take kindly to being thrust into the public eye. She could find herself in trouble if she doesn't find a more subtle way to do her job. Still, it's admirable to see a journalist unafraid to expose the truth in a city defined by corruption and lies. Gotham needs more people like her.	维尔的报道常常正面抨击腐败官员，前提是能过得了编辑那一关。这份心意很可贵，但她盯上的那些人，可不喜欢被推到公众面前。如果她不找个更含蓄的方式工作，可能会惹上麻烦。不过，在一座充斥腐败和谎言的城市里，能看到一个不怕揭露真相的记者，令人敬佩。哥谭需要更多像她这样的人。
+Bios/Bird/02_REALNAME	Bios/Bird		"Angel ""Bird"" Vallelunga"	安赫尔·“伯德”·巴列伦加
+Bios/Bird/03_OCCUPATION	Bios/Bird		Bane's Lieutenant	贝恩的副手
+Bios/Bird/04_BASE	Bios/Bird		South America	南美洲
+Bios/Bird/05_EYES	Bios/Bird		Brown	棕色
+Bios/Bird/06_HAIR	Bios/Bird		Black	黑色
+Bios/Bird/07_HEIGHT	Bios/Bird		6 ft 2 in	6英尺2英寸
+Bios/Bird/08_WEIGHT	Bios/Bird		215 lbs	215磅
+Bios/Bird/ATTRIB_01	Bios/Bird		One of the many prisoners who escaped Peña Duro with Bane's help	在贝恩帮助下逃出佩尼亚杜罗监狱的众多囚犯之一
+Bios/Bird/ATTRIB_02	Bios/Bird		Has training in knife fighting and the use of explosives	受过刀战和爆破训练
+Bios/Bird/ATTRIB_03	Bios/Bird		Unshakable loyalty to Bane	对贝恩忠心不二
+Bios/Bird/INFO_01_NAME	Bios/Bird		BIRD	伯德
+Bios/Bird/STORY	Bios/Bird		"Like Bane, Bird has no criminal record prior to his incarceration. Though records of Peña Duro are sketchy at best, they contain no mention of a ""Bird"" alias. His admission and incarceration paperwork appear to have been lost. Unless of course, there is truth to the rumors, and he was born and raised inside the prison, like Bane. Since his escape, Bird has been responsible for all kinds of heinous crimes committed at the behest of his master. This is a man who will obey any order without question and lay down his life without a second thought. In short, a fanatic – and very dangerous because of it."	跟贝恩一样，伯德在入狱之前没有犯罪记录。佩尼亚杜罗监狱的记录本来就残缺不全，其中没有提到过“伯德”这个化名。他的入狱和关押文件似乎已经丢失。除非传言是真的，他也像贝恩一样，是在监狱里出生和长大的。越狱以来，伯德听命于主人，犯下了各种令人发指的罪行。此人会不加质疑地服从任何命令，毫不犹豫地献出生命。总之，他是个狂热分子，也因此非常危险。
+GFxUI/Bios/Attributes	GFxUI/Bios		NOTES	备注
+GFxUI/Bios/Base	GFxUI/Bios		Based In	所在地
+GFxUI/Bios/Bio	GFxUI/Bios		Profile	档案
+GFxUI/Bios/Eyes	GFxUI/Bios		Eye Color	瞳色
+GFxUI/Bios/First	GFxUI/Bios		First Appearance	首次登场
+GFxUI/Bios/Hair	GFxUI/Bios		Hair Color	发色
+GFxUI/Bios/Height	GFxUI/Bios		Height	身高
+GFxUI/Bios/Info	GFxUI/Bios		INFORMATION	信息
+GFxUI/Bios/NoData	GFxUI/Bios		Mission not started	任务未开始
+GFxUI/Bios/Occupation	GFxUI/Bios		Occupation	职业
+GFxUI/Bios/PageBios	GFxUI/Bios		CHARACTER PROFILES	人物档案
+GFxUI/Bios/PageStories1	GFxUI/Bios		GOTHAM CITY STORIES	哥谭故事
+GFxUI/Bios/PageStories2	GFxUI/Bios		GOTHAM CITY STORIES	哥谭故事
+GFxUI/Bios/PageStory1	GFxUI/Bios		STORY1	故事1
+GFxUI/Bios/PageStory2	GFxUI/Bios		STORY2	故事2
+GFxUI/Bios/Play	GFxUI/Bios		Play	播放
+GFxUI/Bios/RealName	GFxUI/Bios		Real Name	真名
+GFxUI/Bios/Stop	GFxUI/Bios		Stop	停止
+GFxUI/Bios/TapeUnlockedFor	GFxUI/Bios		Extortion File unlocked for	勒索档案已解锁：
+GFxUI/Bios/Tapes	GFxUI/Bios		Extortion File	勒索档案
+GFxUI/Bios/CyrusPages	GFxUI/Bios		JOURNAL ENTRY	日记
+GFxUI/Bios/Unlocked	GFxUI/Bios		CHARACTER PROFILE UNLOCKED	人物档案已解锁
+GFxUI/Bios/View	GFxUI/Bios		View	查看
+GFxUI/Bios/ViewerUnlocked	GFxUI/Bios		CHARACTER TROPHY UNLOCKED	角色奖杯已解锁
+GFxUI/Bios/Weight	GFxUI/Bios		Weight	体重
+GFxUI/Bios/Profiles	GFxUI/Bios		PROFILES	档案
+GFxUI/Bios/AudioFiles	GFxUI/Bios		AUDIO FILES	音频文件
+GFxUI/Bios/OverallProgress	GFxUI/Bios		PROGRESS	进度
+GFxUI/Bios/SuspectCaptured	GFxUI/Bios		CAPTURED	已抓获
+GFxUI/Bios/SuspectCaptured_Bane	GFxUI/Bios		CAPTURED	已抓获
+GFxUI/Bios/SuspectCaptured_Deadshot	GFxUI/Bios		CAPTURED	已抓获
+GFxUI/Bios/SuspectCaptured_DeathStroke	GFxUI/Bios		CAPTURED	已抓获
+GFxUI/Bios/SuspectCaptured_Shiva	GFxUI/Bios		DEFEATED	已击败
+GFxUI/Bios/SuspectCaptured_Killer_Croc	GFxUI/Bios		CAPTURED	已抓获
+GFxUI/Bios/SuspectCaptured_Firefly	GFxUI/Bios		CAPTURED	已抓获
+GFxUI/Bios/SuspectCaptured_Electrocutioner	GFxUI/Bios		DECEASED	已死亡
+GFxUI/Bios/SuspectCaptured_Copperhead	GFxUI/Bios		CAPTURED	已抓获
+GFxUI/Bios/Updated	GFxUI/Bios		CHARACTER PROFILE UPDATED	人物档案已更新
+GFxUI/Database/Title	GFxUI/Database		Database	数据库
+GFxUI/Database/Profiles	GFxUI/Database		Profiles	档案
+GFxUI/Database/ProfilesDesc	GFxUI/Database		Database of relevant personnel files	相关人员档案数据库
+GFxUI/Database/GothamIntelligence	GFxUI/Database		Gotham Intel	哥谭情报
+GFxUI/Database/GothamIntelligenceDesc	GFxUI/Database		Database of significant locations and organizations	重要地点和组织数据库
+GFxUI/Database/OngoingInvestigation	GFxUI/Database		Synopsis	梗概
+GFxUI/Database/OngoingInvestigationDesc	GFxUI/Database		Highlights of Batman's recent activities	蝙蝠侠近期活动要点
+GFxUI/Database/CrimeReport	GFxUI/Database		Casefile Report	案件报告
+GFxUI/Database/CrimeReportDesc	GFxUI/Database		Database of pertinent casefile information	相关案件档案信息数据库
+GFxUI/Database/CrimeReportDesc_Locked	GFxUI/Database		No Open Casefiles	没有进行中的案件档案
+GFxUI/Database/CrimeReportUpdated	GFxUI/Database		Updated	已更新
+GFxUI/Database/OverallProgress	GFxUI/Database		PROGRESS	进度

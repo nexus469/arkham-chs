@@ -1,0 +1,422 @@
+id	scene	speaker	en	zh
+FRONTEND/HelpText/2FaceSafe	FRONTEND/HelpText		Crack Safe	撬开保险箱
+FRONTEND/HelpText/ARTrainingInitialHelp	FRONTEND/HelpText		Glide through all the targets without touching the ground to complete the AR Glide Drill.	不接触地面，滑翔穿过所有目标，完成AR滑翔训练。
+FRONTEND/HelpText/ARTrainingLocation	FRONTEND/HelpText		View AR Glide Drill	查看AR滑翔训练
+FRONTEND/HelpText/Activate	FRONTEND/HelpText		Use	使用
+FRONTEND/HelpText/Analyse	FRONTEND/HelpText		Analyze	分析
+FRONTEND/HelpText/AnalyseBomb	FRONTEND/HelpText		Analyze Bomb	分析炸弹
+FRONTEND/HelpText/AnalyseBlackMaskComputer	FRONTEND/HelpText		Analyze Black Mask's Computer	分析黑面具的电脑
+FRONTEND/HelpText/AnalyseGlueCrateComponent	FRONTEND/HelpText		Inspect Crate	检查板条箱
+FRONTEND/HelpText/ActivateCrane	FRONTEND/HelpText		Move Crane	移动起重机
+FRONTEND/HelpText/ActivateLift	FRONTEND/HelpText		Activate Lift	启动升降机
+FRONTEND/HelpText/ActivatePhone	FRONTEND/HelpText		Play Message	播放留言
+FRONTEND/HelpText/ActivateJIDB	FRONTEND/HelpText		Activate Jack In The Box	启动玩偶盒
+FRONTEND/HelpText/ArmouredThugs	FRONTEND/HelpText		Use the Beatdown to take out enemies wearing body armor.	用猛击解决穿着防弹衣的敌人。
+FRONTEND/HelpText/ArmouredLieutenants	FRONTEND/HelpText		Use the Ultra Stun to start a Beatdown on an Enforcer.	对壮汉使用强力击晕，即可开始猛击。
+FRONTEND/HelpText/BatclawSlam	FRONTEND/HelpText		Batclaw Slam	蝙蝠爪重摔
+FRONTEND/HelpText/BatarangHatter	FRONTEND/HelpText		Use Batarangs to destroy the lanterns and open the gate.	用蝙蝠镖打碎灯笼，打开大门。
+FRONTEND/HelpText/BatarangRule	FRONTEND/HelpText		Avoid attacking from a gargoyle when enemies are looking directly at you. This will alert them to your position.	敌人正看着你时，不要从石像鬼上攻击。这会让他们察觉你的位置。
+FRONTEND/HelpText/BatwingReminderLT	FRONTEND/HelpText		The Batwing is available for fast travel between locations.	可以用蝙蝠战机在各地点之间快速移动。
+FRONTEND/HelpText/Bio	FRONTEND/HelpText		Character Bio	人物档案
+FRONTEND/HelpText/BoostFail	FRONTEND/HelpText		The Grapnel Accelerator will not engage in close quarter grapple situations.	近距离使用抓钩时，抓钩加速器不会启动。
+FRONTEND/HelpText/ButtonPromptAerialAttackOffThug	FRONTEND/HelpText		Aerial Attack	空中攻击
+FRONTEND/HelpText/ButtonPromptAerialAttackOffWall	FRONTEND/HelpText		(Towards Wall) Aerial Attack Off Wall	（朝向墙壁）蹬墙空中攻击
+FRONTEND/HelpText/ButtonPromptBeatDown	FRONTEND/HelpText		Beatdown	猛击
+FRONTEND/HelpText/ButtonPromptCamera	FRONTEND/HelpText		Look Up	向上看
+FRONTEND/HelpText/ButtonPromptCatwalkToCeiling	FRONTEND/HelpText		Climb to Ceiling	爬上天花板
+FRONTEND/HelpText/ButtonPromptCeilingToCatwalk	FRONTEND/HelpText		Climb Up	爬上去
+FRONTEND/HelpText/ButtonPromptCeilingToDangle	FRONTEND/HelpText		Climb to Ledge	爬到边缘
+FRONTEND/HelpText/ButtonPromptClimb	FRONTEND/HelpText		Climb	攀爬
+FRONTEND/HelpText/ButtonPromptClimbDown	FRONTEND/HelpText		Climb Down	爬下去
+FRONTEND/HelpText/ButtonPromptCombatAnalysis	FRONTEND/HelpText		View Batcomputer Analysis	查看蝙蝠电脑分析
+FRONTEND/HelpText/ButtonPromptCombatTkd	FRONTEND/HelpText		Combat Takedown	战斗击倒
+FRONTEND/HelpText/ButtonPromptCornerGrab	FRONTEND/HelpText		Corner Takedown	转角击倒
+FRONTEND/HelpText/ButtonPromptCornerLook	FRONTEND/HelpText		Snap to Cover	贴靠掩体
+FRONTEND/HelpText/ButtonPromptCover	FRONTEND/HelpText		Cover	掩体
+FRONTEND/HelpText/ButtonPromptCoverToCover	FRONTEND/HelpText		Cover to Cover	掩体间移动
+FRONTEND/HelpText/ButtonPromptCrouch	FRONTEND/HelpText		Crouch	蹲下
+FRONTEND/HelpText/ButtonPromptDangleToCeiling	FRONTEND/HelpText		Climb to Ceiling	爬上天花板
+FRONTEND/HelpText/ButtonPromptDisableJammer	FRONTEND/HelpText		Disable Communications Disruptor	停用通讯干扰器
+FRONTEND/HelpText/ButtonPromptRotateGear	FRONTEND/HelpText		Activate Gear	启动齿轮
+FRONTEND/HelpText/ButtonPromptDisarm	FRONTEND/HelpText		Disarm	缴械
+FRONTEND/HelpText/ButtonPromptDoubleGrab	FRONTEND/HelpText		Silent Double Takedown	无声双重击倒
+FRONTEND/HelpText/ButtonPromptDropAttack	FRONTEND/HelpText		Drop Attack	坠落攻击
+FRONTEND/HelpText/ButtonPromptDropFromCeiling	FRONTEND/HelpText		Drop Down	落下
+FRONTEND/HelpText/ButtonPromptEnvironmentTakedown	FRONTEND/HelpText		Environmental Takedown	环境击倒
+FRONTEND/HelpText/ButtonPromptFlipToCeiling	FRONTEND/HelpText		Flip to Ceiling	翻上天花板
+FRONTEND/HelpText/ButtonPromptFloorGrab	FRONTEND/HelpText		Ground Takedown	地面击倒
+FRONTEND/HelpText/ButtonPromptGameCamera	FRONTEND/HelpText		Look	观察
+FRONTEND/HelpText/ButtonPromptGlide	FRONTEND/HelpText		Glide	滑翔
+FRONTEND/HelpText/ButtonPromptZipLine	FRONTEND/HelpText		Zipline	滑索
+FRONTEND/HelpText/ButtonPromptZipBreachWall	FRONTEND/HelpText		Breach Wall	破墙
+FRONTEND/HelpText/ButtonPromptToWire	FRONTEND/HelpText		To Wire	上缆绳
+FRONTEND/HelpText/ButtonPromptWireTakedown	FRONTEND/HelpText		Tightrope Takedown	钢索击倒
+FRONTEND/HelpText/ButtonPromptZiplineTakedown	FRONTEND/HelpText		Zipline Takedown	滑索击倒
+FRONTEND/HelpText/ButtonPromptGlideKick	FRONTEND/HelpText		Glide Kick	滑翔踢
+FRONTEND/HelpText/ButtonPromptGlideDroneBombTkd	FRONTEND/HelpText		Airborne Takedown	空中击倒
+FRONTEND/HelpText/ButtonPromptGrab	FRONTEND/HelpText		Silent Takedown	无声击倒
+FRONTEND/HelpText/ButtonPromptGrab2	FRONTEND/HelpText		Silent Takedown (when directly above target)	无声击倒（在目标正上方时）
+FRONTEND/HelpText/ButtonPromptGrab3	FRONTEND/HelpText		Silent Takedown (when directly behind target)	无声击倒（在目标正后方时）
+FRONTEND/HelpText/ButtonPromptGrapple	FRONTEND/HelpText		Grapple	抓钩
+FRONTEND/HelpText/ButtonPromptGrappleHang	FRONTEND/HelpText		Grapple (Hang from Ledge)	抓钩（悬挂在边缘）
+FRONTEND/HelpText/ButtonPromptGlueGrenade	FRONTEND/HelpText		Use Glue Grenade to seal steam	用粘胶弹封住蒸汽
+FRONTEND/HelpText/ButtonPromptGrappleVantage	FRONTEND/HelpText		Grapple to Vantage Point	用抓钩上制高点
+FRONTEND/HelpText/ButtonPromptGrateFromCeiling	FRONTEND/HelpText		Open Grate	打开格栅
+FRONTEND/HelpText/ButtonPromptGrateToCeiling	FRONTEND/HelpText		Open Grate	打开格栅
+FRONTEND/HelpText/ButtonPromptHangDoubleGrab	FRONTEND/HelpText		Inverted Double Takedown	倒挂双重击倒
+FRONTEND/HelpText/ButtonPromptHangGrab	FRONTEND/HelpText		Inverted Takedown	倒挂击倒
+FRONTEND/HelpText/ButtonPromptInterrogate	FRONTEND/HelpText		Interrogate	审问
+FRONTEND/HelpText/ButtonPromptTerrifiedInterrogate	FRONTEND/HelpText		Intimidation Takedown	威慑击倒
+FRONTEND/HelpText/ButtonPromptJump	FRONTEND/HelpText		Run & Jump	奔跑和跳跃
+FRONTEND/HelpText/ButtonPromptKick	FRONTEND/HelpText		Kick	踢
+FRONTEND/HelpText/ButtonPromptKnifeCounter	FRONTEND/HelpText		Counter Knife Attacks	反击刀具攻击
+FRONTEND/HelpText/ButtonPromptLand	FRONTEND/HelpText		Land	降落
+FRONTEND/HelpText/ButtonPromptLedgeDoubleGrab	FRONTEND/HelpText		Double Ledge Takedown	双重边缘击倒
+FRONTEND/HelpText/ButtonPromptLedgeGrab	FRONTEND/HelpText		Ledge Takedown	边缘击倒
+FRONTEND/HelpText/ButtonPromptLift	FRONTEND/HelpText		Lift	抬起
+FRONTEND/HelpText/ButtonPromptNoisyDblTkd	FRONTEND/HelpText		Double Takedown	双重击倒
+FRONTEND/HelpText/ButtonPromptNoisyDblTkd2	FRONTEND/HelpText		Double Takedown (when directly behind targets)	双重击倒（在目标正后方时）
+FRONTEND/HelpText/ButtonPromptNoisyTkd	FRONTEND/HelpText		Takedown	击倒
+FRONTEND/HelpText/ButtonPromptNoisyTkd2	FRONTEND/HelpText		Takedown (when by wood paneling)	击倒（靠近木墙板时）
+FRONTEND/HelpText/ButtonPromptPickPocket	FRONTEND/HelpText		Take Item	拿取物品
+FRONTEND/HelpText/ButtonPromptPlantTracker	FRONTEND/HelpText		Counter to plant Tracking Device	反击并安装追踪装置
+FRONTEND/HelpText/ButtonPromptPounceDown	FRONTEND/HelpText		Pounce	猛扑
+FRONTEND/HelpText/ButtonPromptPounceOnThug	FRONTEND/HelpText		Pounce Attack	猛扑攻击
+FRONTEND/HelpText/ButtonPromptPounceToCeiling	FRONTEND/HelpText		Pounce to Ceiling	猛扑上天花板
+FRONTEND/HelpText/ButtonPromptReleaseGrapple	FRONTEND/HelpText		Release Grapple	松开抓钩
+FRONTEND/HelpText/ButtonPromptRemoveArmour	FRONTEND/HelpText		Remove Armor	卸下护甲
+FRONTEND/HelpText/ButtonPromptRun	FRONTEND/HelpText		(Hold) Run	（按住）奔跑
+FRONTEND/HelpText/ButtonPromptSearch	FRONTEND/HelpText		Search	搜索
+FRONTEND/HelpText/ButtonPromptSlide	FRONTEND/HelpText		Crouch while running	奔跑时蹲下
+FRONTEND/HelpText/ButtonPromptStruggle	FRONTEND/HelpText		Struggle	挣脱
+FRONTEND/HelpText/ButtonPromptStunStick	FRONTEND/HelpText		Evade and Strike Backwards	闪避后从背后打击
+FRONTEND/HelpText/ButtonPromptConcussion	FRONTEND/HelpText		Use Concussion Detonator	使用震荡雷管
+FRONTEND/HelpText/ButtonPromptStunnedTakedown	FRONTEND/HelpText		Stunned Takedown	眩晕击倒
+FRONTEND/HelpText/ButtonPromptSurrender	FRONTEND/HelpText		Surrender	投降
+FRONTEND/HelpText/ButtonPromptSwing	FRONTEND/HelpText		Swing Between Vantage Points	在制高点之间摆荡
+FRONTEND/HelpText/ButtonPromptSwingDown	FRONTEND/HelpText		Swing Down	荡下去
+FRONTEND/HelpText/ButtonPromptSwingKick	FRONTEND/HelpText		Swing Kick	摆荡踢
+FRONTEND/HelpText/ButtonPromptVentFirstPerson	FRONTEND/HelpText		First Person	第一人称
+FRONTEND/HelpText/ButtonPromptWallClimb	FRONTEND/HelpText		Climb Up	爬上去
+FRONTEND/HelpText/ButtonPromptEjectWing	FRONTEND/HelpText		Eject from the Batwing	从蝙蝠战机弹射
+FRONTEND/HelpText/ButtonPromptStartle	FRONTEND/HelpText		Startle	惊吓
+FRONTEND/HelpText/ButtonPromptUseFastTravel	FRONTEND/HelpText		Fast Travel	快速移动
+FRONTEND/HelpText/CallBatwing	FRONTEND/HelpText		Call the Batwing	呼叫蝙蝠战机
+FRONTEND/HelpText/Batwing_Eject	FRONTEND/HelpText		Eject	弹射
+FRONTEND/HelpText/CallBatwingMenu	FRONTEND/HelpText		Press the Back button to call the Batwing to fast travel to the Docks.	按返回键呼叫蝙蝠战机，快速移动到码头。
+FRONTEND/HelpText/Cancel	FRONTEND/HelpText		Cancel	取消
+FRONTEND/HelpText/CeilingSpottedTutorial	FRONTEND/HelpText		Enemies will check the ceiling if they find a nearby unconscious body.	敌人如果发现附近有昏迷的人，就会查看天花板。
+FRONTEND/HelpText/CharacterSwitchUnlocked	FRONTEND/HelpText		CHARACTER SWITCH POINTS UNLOCKED	角色切换点已解锁
+FRONTEND/HelpText/CheckGordon	FRONTEND/HelpText		Examine	检查
+FRONTEND/HelpText/CIPHelpText	FRONTEND/HelpText		A tracker appears on screen when a Crime in Progress occurs. Follow it to find the crime.	有罪案正在发生时，画面上会出现追踪器。跟着它就能找到罪案。
+FRONTEND/HelpText/CIPHelpText2	FRONTEND/HelpText		Enemies within a Crime in Progress are highlighted in red.	正在犯案的敌人会以红色标出。
+FRONTEND/HelpText/ClearTheAreaLunatics	FRONTEND/HelpText		Secure area to continue	肃清区域后才能继续
+FRONTEND/HelpText/ClearTheAreaThugs	FRONTEND/HelpText		Secure area to continue	肃清区域后才能继续
+FRONTEND/HelpText/ClimbOutOfWater	FRONTEND/HelpText		Climb Up	爬上去
+FRONTEND/HelpText/CombatKO	FRONTEND/HelpText		Free Flow Takedown	自由流击倒
+FRONTEND/HelpText/ComboBlade	FRONTEND/HelpText		Blade Dodge	刀刃闪避
+FRONTEND/HelpText/ComboBladeDesc	FRONTEND/HelpText		Pull away from the attacker and hold Counter to perform a Blade Dodge.	远离攻击者，同时按住反击键，即可施展刀刃闪避。
+FRONTEND/HelpText/ContentNotInstalled	FRONTEND/HelpText		CONTENT NOT INSTALLED	内容未安装
+FRONTEND/HelpText/CornerCover	FRONTEND/HelpText		Use Corner Cover to assess the threat ahead	利用转角掩体评估前方的威胁
+FRONTEND/HelpText/CornerCoverNear	FRONTEND/HelpText		Corner Cover (near corner)	转角掩体（靠近转角时）
+FRONTEND/HelpText/Counter	FRONTEND/HelpText		Counter	反击
+FRONTEND/HelpText/CriticalStrike	FRONTEND/HelpText		Critical Strike	精准打击
+FRONTEND/HelpText/CriticalStrikeTooSoon	FRONTEND/HelpText		Pressed too soon…	按得太早……
+FRONTEND/HelpText/CriticalStrikeTutorial	FRONTEND/HelpText		Perform your next strike immediately AFTER the moment of impact to perform a Critical Strike.	在命中之“后”立即发动下一次打击，即可施展精准打击。
+FRONTEND/HelpText/Crouch	FRONTEND/HelpText		Use crouch to move silently and quickly.	蹲下可以安静而快速地移动。
+FRONTEND/HelpText/CrouchTutorial	FRONTEND/HelpText		Use crouch to move silently and quickly.	蹲下可以安静而快速地移动。
+FRONTEND/HelpText/Destroy	FRONTEND/HelpText		Destroy	摧毁
+FRONTEND/HelpText/DetectiveModeOff	FRONTEND/HelpText		Turn Off Detective Vision	关闭侦探模式
+FRONTEND/HelpText/DisableLiftSwitch	FRONTEND/HelpText		Disable Brake	解除制动
+FRONTEND/HelpText/DisarmAndDestroy	FRONTEND/HelpText		Special Combo Disarm And Destroy Weapon	特殊技：缴械并摧毁武器
+FRONTEND/HelpText/DiveWindow	FRONTEND/HelpText		Dive Through Window	俯冲破窗
+FRONTEND/HelpText/Dodge	FRONTEND/HelpText		Dodge	闪避
+FRONTEND/HelpText/DoorBlocked	FRONTEND/HelpText		Door Blocked	门被堵住
+FRONTEND/HelpText/DoorLocked	FRONTEND/HelpText		Door Locked	门已锁定
+FRONTEND/HelpText/DoorOpening	FRONTEND/HelpText		Door Opening…	正在开门……
+FRONTEND/HelpText/DoorUse	FRONTEND/HelpText		Open Door	开门
+FRONTEND/HelpText/Drink	FRONTEND/HelpText		Drink	喝下
+FRONTEND/HelpText/DroneSwitch	FRONTEND/HelpText		Switch Sides	令其倒戈
+FRONTEND/HelpText/EMachine	FRONTEND/HelpText		Enigma Machine	谜语机
+FRONTEND/HelpText/EnterApp	FRONTEND/HelpText		Enter Apartment	进入公寓
+FRONTEND/HelpText/Escape	FRONTEND/HelpText		Escape	脱身
+FRONTEND/HelpText/Evade	FRONTEND/HelpText		Evade	闪避
+FRONTEND/HelpText/ExitCover	FRONTEND/HelpText		Exit	离开
+FRONTEND/HelpText/ExitCaseFile	FRONTEND/HelpText		Exit Evidence Scanner	退出证据扫描仪
+FRONTEND/HelpText/ExplodedCeilingTakedown	FRONTEND/HelpText		Exploding Ceiling Takedown	爆破天花板击倒
+FRONTEND/HelpText/ExplodedWallTakedown	FRONTEND/HelpText		Exploding Wall Takedown	爆破墙壁击倒
+FRONTEND/HelpText/FindCornerCover	FRONTEND/HelpText		Find Corner Cover	寻找转角掩体
+FRONTEND/HelpText/Flowers	FRONTEND/HelpText		Pay Your Respects	致以敬意
+FRONTEND/HelpText/ForensicsMode	FRONTEND/HelpText		Evidence Scanner	证据扫描仪
+FRONTEND/HelpText/ForensicsScan	FRONTEND/HelpText		Scan In Evidence	扫描录入证据
+FRONTEND/HelpText/ForensicsXRay	FRONTEND/HelpText		Detective Vision	侦探模式
+FRONTEND/HelpText/ForensicsZoom	FRONTEND/HelpText		Evidence Scanner	证据扫描仪
+FRONTEND/HelpText/GadgetOverLedgeTakedown	FRONTEND/HelpText		Gadget Over Ledge Takedown	隔着边缘使用装备击倒
+FRONTEND/HelpText/GlassTakedown	FRONTEND/HelpText		Glass Takedown	破窗击倒
+FRONTEND/HelpText/Glide	FRONTEND/HelpText		Glide	滑翔
+FRONTEND/HelpText/GlideDive	FRONTEND/HelpText		Dive	俯冲
+FRONTEND/HelpText/GlideoffGargoyle	FRONTEND/HelpText		Press and hold to glide off Vantage Point	按住，从制高点滑翔
+FRONTEND/HelpText/GlideOffWall	FRONTEND/HelpText		Glide Off Wall	蹬墙滑翔
+FRONTEND/HelpText/GlueRaftFail	FRONTEND/HelpText		A new glue raft will not be created while you are riding on one.	你站在粘胶筏上时，不会生成新的粘胶筏。
+FRONTEND/HelpText/GrabSword	FRONTEND/HelpText		Grab Sword	拿起剑
+FRONTEND/HelpText/GrappleEscape	FRONTEND/HelpText		Escape	脱身
+FRONTEND/HelpText/GrappleJump	FRONTEND/HelpText		Hold during Grapple	抓钩飞行时按住
+FRONTEND/HelpText/GrateOpenFaster	FRONTEND/HelpText		Open Faster	快速打开
+FRONTEND/HelpText/GrateOpenQuietly	FRONTEND/HelpText		Open	打开
+FRONTEND/HelpText/GratePullDown	FRONTEND/HelpText		Pull Down	拉下
+FRONTEND/HelpText/GrateSpottedTutorial	FRONTEND/HelpText		Enemies will check in nearby grates if they find an unconscious body.	敌人如果发现有昏迷的人，就会查看附近的格栅。
+FRONTEND/HelpText/GroupAttack	FRONTEND/HelpText		Special Combo Whiplash	特殊技：鞭笞
+FRONTEND/HelpText/GroupGroundKO	FRONTEND/HelpText		Special Combo Multi Ground Takedown	特殊技：群体地面击倒
+FRONTEND/HelpText/GroupStun	FRONTEND/HelpText		Special Combo Bat Swarm	特殊技：蝠群
+FRONTEND/HelpText/Hang	FRONTEND/HelpText		Hang	悬挂
+FRONTEND/HelpText/Hang2Shimmy	FRONTEND/HelpText		Hang From Edge	悬挂在边缘
+FRONTEND/HelpText/HostageTaken	FRONTEND/HelpText		Use Detective Vision to locate hostage.	用侦探模式找出人质的位置。
+FRONTEND/HelpText/HostageTakenDK	FRONTEND/HelpText		Use Tactical Vision to locate hostage.	用战术视野找出人质的位置。
+FRONTEND/HelpText/HostageTakenNB	FRONTEND/HelpText		Use Concentration to locate hostage	用专注找出人质的位置
+FRONTEND/HelpText/HostageTakenTitle	FRONTEND/HelpText		HOSTAGE TAKEN!	人质被劫持！
+FRONTEND/HelpText/HushTape	FRONTEND/HelpText		Listen To Journal	收听日志
+FRONTEND/HelpText/InspectAmbulance	FRONTEND/HelpText		Inspect Joker's Ambulance	检查小丑的救护车
+FRONTEND/HelpText/InspectGurney	FRONTEND/HelpText		Inspect Gurney	检查轮床
+FRONTEND/HelpText/InspectTape	FRONTEND/HelpText		Inspect Tape	检查录音带
+FRONTEND/HelpText/InspectTV	FRONTEND/HelpText		Inspect Screen	检查屏幕
+FRONTEND/HelpText/GlueSmashTakedown	FRONTEND/HelpText		Glue Smash Takedown	粘胶重砸击倒
+FRONTEND/HelpText/Interrogate	FRONTEND/HelpText		Interrogate Surrendering Enemy (when near)	审问投降的敌人（靠近时）
+FRONTEND/HelpText/Interrogate_Generic	FRONTEND/HelpText		Interrogate Enemy (when near)	审问敌人（靠近时）
+FRONTEND/HelpText/Intimidate	FRONTEND/HelpText		Intimidate	威吓
+FRONTEND/HelpText/InvestigationMode	FRONTEND/HelpText		Detective Vision	侦探模式
+FRONTEND/HelpText/IvyVineEscape	FRONTEND/HelpText		Escape	脱身
+FRONTEND/HelpText/Jammer_Help	FRONTEND/HelpText		Neutralize the Signal Jammer to unscramble Detective Vision.	解决背着信号干扰背包的敌人，恢复侦探模式。
+FRONTEND/HelpText/Jump	FRONTEND/HelpText		Jump	跳跃
+FRONTEND/HelpText/JumpToShimmy	FRONTEND/HelpText		Jump the gap towards the ledge to grab it.	朝对面的边缘跳过缺口，抓住边缘。
+FRONTEND/HelpText/Jump_Railing	FRONTEND/HelpText		Jump To Railing	跳到栏杆上
+FRONTEND/HelpText/KillerCroc	FRONTEND/HelpText		Use the Beatdown to inflict damage.	用猛击造成伤害。
+FRONTEND/HelpText/LadderClimb	FRONTEND/HelpText		Climb	攀爬
+FRONTEND/HelpText/LedgeHangDown	FRONTEND/HelpText		Drop Down	落下
+FRONTEND/HelpText/LedgeHangShimmy	FRONTEND/HelpText		Shimmy	横移
+FRONTEND/HelpText/LedgeHangUp	FRONTEND/HelpText		Climb Up	爬上去
+FRONTEND/HelpText/LevelUp	FRONTEND/HelpText		Upgrade	升级
+FRONTEND/HelpText/LieutenantQuickGadgetHelpDesc	FRONTEND/HelpText		Use Quickfire gadgets against Enforcers.	用速射装备对付壮汉。
+FRONTEND/HelpText/Loading	FRONTEND/HelpText		Loading…	载入中……
+FRONTEND/HelpText/Locked	FRONTEND/HelpText		Locked	未解锁
+FRONTEND/HelpText/LtRt2ReviewCrimeScene	FRONTEND/HelpText		Rewind or Advance the crime scene reconstruction.	倒退或快进犯罪现场重建。
+FRONTEND/HelpText/Map	FRONTEND/HelpText		Map / Objectives	地图与目标
+FRONTEND/HelpText/MartialArtistDoubleAttack	FRONTEND/HelpText		Double Counter	双重反击
+FRONTEND/HelpText/MartialArtistDoubleAttackDesc	FRONTEND/HelpText		Counter twice quickly	迅速反击两次
+FRONTEND/HelpText/MineExplosionTakedown	FRONTEND/HelpText		Controlled Explosion	可控爆炸
+FRONTEND/HelpText/NormalTakedown	FRONTEND/HelpText		Takedown	击倒
+FRONTEND/HelpText/Open	FRONTEND/HelpText		Open	打开
+FRONTEND/HelpText/OpenGate	FRONTEND/HelpText		Open Parking Gate	打开停车场闸门
+FRONTEND/HelpText/OpenCase	FRONTEND/HelpText		Open Briefcase	打开公文包
+FRONTEND/HelpText/OpenSafe	FRONTEND/HelpText		Open Safe	打开保险箱
+FRONTEND/HelpText/OverLedgeTakedown	FRONTEND/HelpText		Falling Down Knockout	落下击昏
+FRONTEND/HelpText/Paused	FRONTEND/HelpText		Paused	已暂停
+FRONTEND/HelpText/PenRadio	FRONTEND/HelpText		Collect SIM card	取得SIM卡
+FRONTEND/HelpText/Perch	FRONTEND/HelpText		Walk into Railing to Perch.	走向栏杆，即可停在上面。
+FRONTEND/HelpText/Phone	FRONTEND/HelpText		Answer Phone	接电话
+FRONTEND/HelpText/PickUpCWPickup	FRONTEND/HelpText		Pick Up Enigma Datapack	拿起英格玛数据包
+FRONTEND/HelpText/PickUpFirstTrophy	FRONTEND/HelpText		Pick Up Riddler Trophy	拿起谜语人奖杯
+FRONTEND/HelpText/PickUpPickup	FRONTEND/HelpText		Pick Up Enigma Datapack	拿起英格玛数据包
+FRONTEND/HelpText/PickUpSecretsMap	FRONTEND/HelpText		Pick Up Secrets Map	拿起秘密地图
+FRONTEND/HelpText/PickUpTape	FRONTEND/HelpText		Play Tape	播放录音带
+FRONTEND/HelpText/PickupCase	FRONTEND/HelpText		Pickup Briefcase	拿起公文包
+FRONTEND/HelpText/PredArmour	FRONTEND/HelpText		Armored enemies cannot be taken down silently. Use combat attacks or gadgets to take them out.	有护甲的敌人无法无声击倒。用格斗攻击或装备解决他们。
+FRONTEND/HelpText/PredHostageTaken	FRONTEND/HelpText		Take down the hostage taker without being spotted.	在不被发现的情况下击倒劫持者。
+FRONTEND/HelpText/PredatorGoalScreen	FRONTEND/HelpText		Medal Challenges	奖牌挑战
+FRONTEND/HelpText/CombatTrainingGoalScreen	FRONTEND/HelpText		Training Requirements	训练要求
+FRONTEND/HelpText/ProgramRemoteBatarang	FRONTEND/HelpText		Use the Reverse Batarang to defeat Mad Hatter.	用回旋蝙蝠镖击败疯帽匠。
+FRONTEND/HelpText/Pull	FRONTEND/HelpText		Pull	拉
+FRONTEND/HelpText/PullFromCatwalkTakedown	FRONTEND/HelpText		Pull From Catwalk Takedown	从走道拉下击倒
+FRONTEND/HelpText/QuickGadget	FRONTEND/HelpText		Quickfire Current Gadget	速射当前装备
+FRONTEND/HelpText/QuickTakedownPrompt	FRONTEND/HelpText		Knockout Smash	重拳击昏
+FRONTEND/HelpText/SilentKnockoutSmash	FRONTEND/HelpText		Silent Knockout Smash	无声重拳击昏
+FRONTEND/HelpText/QuickWhip	FRONTEND/HelpText		Whip	长鞭
+FRONTEND/HelpText/Quick_Batarang	FRONTEND/HelpText		Quickfire Batarang	速射蝙蝠镖
+FRONTEND/HelpText/RLineLauncherTakedown	FRONTEND/HelpText		Line Launcher Takedown	绳索发射器击倒
+FRONTEND/HelpText/RailingLookCamera	FRONTEND/HelpText		Look Down	向下看
+FRONTEND/HelpText/RailingWalk	FRONTEND/HelpText		Walk On Railing	在栏杆上行走
+FRONTEND/HelpText/RedThug	FRONTEND/HelpText		Enemies carrying firearms are displayed in orange.	持枪的敌人以橙色显示。
+FRONTEND/HelpText/Redirect	FRONTEND/HelpText		Redirect	变向
+FRONTEND/HelpText/RemoteBatarang	FRONTEND/HelpText		Use the Remote Controlled Batarang to activate switches which are out of reach.	用遥控蝙蝠镖启动够不到的开关。
+FRONTEND/HelpText/ElectricRemoteBatarang	FRONTEND/HelpText		Control the Remote Controlled Batarang through the electric field to activate the fuse box.	操控遥控蝙蝠镖穿过电场，启动保险丝盒。
+FRONTEND/HelpText/RemoveCover	FRONTEND/HelpText		Remove Cover	移开盖板
+FRONTEND/HelpText/Rescue	FRONTEND/HelpText		Rescue %s	营救%s
+FRONTEND/HelpText/Rescue2	FRONTEND/HelpText		Rescue	营救
+FRONTEND/HelpText/ResonatorDecrypt	FRONTEND/HelpText		Decrypt Carrier	解密载波
+FRONTEND/HelpText/ResonatorTune	FRONTEND/HelpText		Tune	调谐
+FRONTEND/HelpText/Riddler	FRONTEND/HelpText		Enigma's Challenge	英格玛的挑战
+FRONTEND/HelpText/Riddler4_Code	FRONTEND/HelpText		"""""How the hell did you do that? The numbers are 1-1-5, 7-8-0."""""	“你到底是怎么做到的？数字是1-1-5，7-8-0。”
+FRONTEND/HelpText/RiddlerInform	FRONTEND/HelpText		Scan for Data Handlers	扫描寻找数据保管人
+FRONTEND/HelpText/RiddlerInform2	FRONTEND/HelpText		Leave the Data Handler last to interrogate him	把数据保管人留到最后，再审问他
+FRONTEND/HelpText/SPEscapeTutorial	FRONTEND/HelpText		Use the Grapnel Gun to escape to a vantage point!	用抓钩枪逃到制高点上！
+FRONTEND/HelpText/SPSwingTutorial	FRONTEND/HelpText		Move quickly between vantage points to confuse enemies.	在制高点之间快速移动，迷惑敌人。
+FRONTEND/HelpText/SaveBatman	FRONTEND/HelpText		Help Batman	帮助蝙蝠侠
+FRONTEND/HelpText/Scan	FRONTEND/HelpText		Environment Analysis	环境分析
+FRONTEND/HelpText/ScanDronePaths	FRONTEND/HelpText		Hold - Scan for flight paths	按住 - 扫描飞行路线
+FRONTEND/HelpText/ScanGlyph	FRONTEND/HelpText		Scan Symbol	扫描符号
+FRONTEND/HelpText/ScanHelicopters	FRONTEND/HelpText		Scan GCPD Helicopter	扫描GCPD直升机
+FRONTEND/HelpText/ScanRiddle	FRONTEND/HelpText		Use Environment Analysis to scan and store Enigma Datapack locations.	使用环境分析扫描并保存英格玛数据包的位置。
+FRONTEND/HelpText/ScanTygerFrequency	FRONTEND/HelpText		Use the Cryptographic Sequencer to intercept GCPD communications.	用密码序列器截取GCPD的通讯。
+FRONTEND/HelpText/Scan_Trophy	FRONTEND/HelpText		Scan in currently unobtainable Enigma Datapacks to add them to the map for collection later.	扫描目前拿不到的英格玛数据包，将其添加到地图上，方便以后收集。
+FRONTEND/HelpText/Scan_Trophy_Button	FRONTEND/HelpText		Scan In Datapack Location	扫描数据包位置
+FRONTEND/HelpText/Search	FRONTEND/HelpText		Search	搜索
+FRONTEND/HelpText/ShieldAerialAttack	FRONTEND/HelpText		Use the Aerial Attack to take out enemies with shields.	用空中攻击解决持盾的敌人。
+FRONTEND/HelpText/ShockAlfred	FRONTEND/HelpText		Shock Alfred	电击阿尔弗雷德
+FRONTEND/HelpText/ShockBane	FRONTEND/HelpText		Shock Bane	电击贝恩
+FRONTEND/HelpText/ShockwaveAttack	FRONTEND/HelpText		Detonate Shock Wave	引发冲击波
+FRONTEND/HelpText/ShockGlovesTutorial	FRONTEND/HelpText		Once the shock gloves are charged, press on both analog sticks to activate them in combat.	电击手套充满能后，在战斗中同时按下两个摇杆即可启动。
+FRONTEND/HelpText/ShockGlovesTutorialPS3	FRONTEND/HelpText		Once the shock gloves are charged, press L3 + R3 to activate them in combat.	电击手套充满能后，在战斗中按 L3 + R3 即可启动。
+FRONTEND/HelpText/ShockGlovesTutorialPC	FRONTEND/HelpText		Once the shock gloves are charged, you can activate them in combat.	电击手套充满能后，可以在战斗中启动。
+FRONTEND/HelpText/SixaxisSteer	FRONTEND/HelpText		Steer by tilting the wireless controller	倾斜无线手柄来操控方向
+FRONTEND/HelpText/Skip	FRONTEND/HelpText		Skip	跳过
+FRONTEND/HelpText/Slide	FRONTEND/HelpText		Slide (while running)	滑铲（奔跑时）
+FRONTEND/HelpText/Smoke	FRONTEND/HelpText		Use a Smoke Pellet to escape when discovered by armed enemies	被持枪敌人发现时，用烟雾弹脱身
+FRONTEND/HelpText/SmokeBombCounter	FRONTEND/HelpText		Drop Smoke Pellet	丢下烟雾弹
+FRONTEND/HelpText/SmokeBombCounterDK	FRONTEND/HelpText		Drop Stun Grenade	丢下眩晕手榴弹
+FRONTEND/HelpText/SmokeBombCounterNB	FRONTEND/HelpText		Smoke Pellet	烟雾弹
+FRONTEND/HelpText/ShadowStrike	FRONTEND/HelpText		Shuriken Group Takedown	手里剑群体击倒
+FRONTEND/HelpText/SonicBatarangTakedown	FRONTEND/HelpText		Sonic Batarang Takedown	音波蝙蝠镖击倒
+FRONTEND/HelpText/StatArmouredThugsDefeated	FRONTEND/HelpText		Armored enemies Defeated	击败有护甲的敌人
+FRONTEND/HelpText/StatBankedPoints	FRONTEND/HelpText		Banked Points	已存入分数
+FRONTEND/HelpText/StatBankedTime	FRONTEND/HelpText		Banked Time	已存入时间
+FRONTEND/HelpText/StatEnemiesDefeated	FRONTEND/HelpText		Enemies Defeated	击败敌人
+FRONTEND/HelpText/StatJokerDefeated	FRONTEND/HelpText		???? Defeated?	击败？？？？？
+FRONTEND/HelpText/StatLieutenantsDefeated	FRONTEND/HelpText		Enforcers Defeated	击败壮汉
+FRONTEND/HelpText/StatMaxCombo	FRONTEND/HelpText		Max Combo	最高连击
+FRONTEND/HelpText/StatMaxGaugeBonus	FRONTEND/HelpText		Max Gauge Bonus	满格奖励
+FRONTEND/HelpText/StatMaxLevelBank	FRONTEND/HelpText		Max Level Banked	已存入的最高等级
+FRONTEND/HelpText/StatMaxLevelReached	FRONTEND/HelpText		Max Level Reached	最高到达等级
+FRONTEND/HelpText/StatNinjasDefeated	FRONTEND/HelpText		Ninjas Defeated	击败忍者
+FRONTEND/HelpText/StatThugsDefeated	FRONTEND/HelpText		Enemies Defeated	击败敌人
+FRONTEND/HelpText/StatTitansDefeated	FRONTEND/HelpText		Titans Defeated	击败泰坦
+FRONTEND/HelpText/Strike	FRONTEND/HelpText		Strike	打击
+FRONTEND/HelpText/StunStickThugs	FRONTEND/HelpText		Evade over Stun Stick enemies and strike them from behind to avoid being shocked.	闪避越过手持电击棒的敌人，再从背后打击，以免触电。
+FRONTEND/HelpText/SuperComboBladeDesc	FRONTEND/HelpText		Perform the blade dodge takedown by holding the counter button only during the attacker's swipes.	只在攻击者挥砍时按住反击键，即可施展刀刃闪避击倒。
+FRONTEND/HelpText/SuperStun	FRONTEND/HelpText		Ultra Stun	强力击晕
+FRONTEND/HelpText/SuperStunDesc	FRONTEND/HelpText		Use the Ultra Stun to start a Beatdown on a Titan infected thug.	对感染泰坦的混混使用强力击晕，即可开始猛击。
+FRONTEND/HelpText/TakeCure	FRONTEND/HelpText		Take Compound	拿取化合物
+FRONTEND/HelpText/CheckElectrocutioner	FRONTEND/HelpText		Examine Electrocutioner	检查电刑人
+FRONTEND/HelpText/CheckDeathstroke	FRONTEND/HelpText		Examine Deathstroke	检查丧钟
+FRONTEND/HelpText/TakeRemoteclaw	FRONTEND/HelpText		Take Remote Claw	拿取遥控爪
+FRONTEND/HelpText/TakeConcussion	FRONTEND/HelpText		Take Concussion Detonator	拿取震荡雷管
+FRONTEND/HelpText/TakeGlue	FRONTEND/HelpText		Take Glue Grenade	拿取粘胶弹
+FRONTEND/HelpText/TakeDisruptor	FRONTEND/HelpText		Take Disruptor	拿取干扰器
+FRONTEND/HelpText/Takedown	FRONTEND/HelpText		Takedown	击倒
+FRONTEND/HelpText/TakedownProjectileTakedown	FRONTEND/HelpText		Projectile Takedown	投射物击倒
+FRONTEND/HelpText/TakedownVariety	FRONTEND/HelpText		When facing a group of armed enemies, use a range of takedowns for an XP Variation Bonus.	面对一群持枪敌人时，使用多种不同的击倒，可以获得经验值多样性奖励。
+FRONTEND/HelpText/TalkBaker	FRONTEND/HelpText		Talk To Dr. Stacey Baker	与斯泰西·贝克医生交谈
+FRONTEND/HelpText/TalkCalander	FRONTEND/HelpText		Talk To Calendar Man	与日历人交谈
+FRONTEND/HelpText/TalkHatter	FRONTEND/HelpText		Talk To Mad Hatter	与疯帽匠交谈
+FRONTEND/HelpText/TalkBranden	FRONTEND/HelpText		Talk to Branden	与布兰登交谈
+FRONTEND/HelpText/TalkTo	FRONTEND/HelpText		Talk To %s	与%s交谈
+FRONTEND/HelpText/Threats	FRONTEND/HelpText		Use Detective Vision to identify potential threats	用侦探模式找出潜在威胁
+FRONTEND/HelpText/ThrowLunatic	FRONTEND/HelpText		Throw Enemy	扔出敌人
+FRONTEND/HelpText/TrainingComputer	FRONTEND/HelpText		Access Training Console	使用训练控制台
+FRONTEND/HelpText/TrackWires	FRONTEND/HelpText		Use Detective Vision to track the wires back to the Security Gate Control.	用侦探模式沿着电线追踪到安保闸门控制器。
+FRONTEND/HelpText/Triple_Baterang_Help	FRONTEND/HelpText		Use the Quickfire Batarang to throw 3 Batarangs in quick succession.	用速射蝙蝠镖快速连续掷出3枚蝙蝠镖。
+FRONTEND/HelpText/Use	FRONTEND/HelpText		Use	使用
+FRONTEND/HelpText/UseTheForce	FRONTEND/HelpText		Restart Main Generator	重启主发电机
+FRONTEND/HelpText/UseBulletShield	FRONTEND/HelpText		Use the Ballistic Shield to block gunfire and environmental hazards.	用防弹盾挡住枪火和环境危险。
+FRONTEND/HelpText/UseComputer	FRONTEND/HelpText		Use Computer	使用电脑
+FRONTEND/HelpText/UseGadgets	FRONTEND/HelpText		Use gadgets during combat to take out enemies more effectively.	战斗中使用装备，可以更有效地解决敌人。
+FRONTEND/HelpText/UseSnapFlashEnv	FRONTEND/HelpText		Place a Snap-Flash on an environmental object to take down enemies.	把闪光贴片安放在环境物体上，击倒敌人。
+FRONTEND/HelpText/UseSnapFlashThug	FRONTEND/HelpText		Place a Snap-Flash onto an enemy and detonate it to stun them.	把闪光贴片贴在敌人身上，再引爆，将其震晕。
+FRONTEND/HelpText/UseZipKickEnv	FRONTEND/HelpText		Use the Zip Kick on environmental objects to traverse over distances.	对环境物体使用飞索踢，越过一段距离。
+FRONTEND/HelpText/UseZipKickThugs	FRONTEND/HelpText		Use the Zip Kick on enemies for a high velocity attack.	对敌人使用飞索踢，发动高速攻击。
+FRONTEND/HelpText/VRRaceLost	FRONTEND/HelpText		AR Glide Drill failed	AR滑翔训练失败
+FRONTEND/HelpText/VRRaceStarted	FRONTEND/HelpText		AR Glide Drill initiated	AR滑翔训练开始
+FRONTEND/HelpText/VRRaceTitle	FRONTEND/HelpText		BATCOMPUTER UPDATE	蝙蝠电脑更新
+FRONTEND/HelpText/VRRaceWon	FRONTEND/HelpText		AR Glide Drill complete	AR滑翔训练完成
+FRONTEND/HelpText/Vault	FRONTEND/HelpText		Run And Climb	奔跑并攀爬
+FRONTEND/HelpText/VenomGetOn	FRONTEND/HelpText		Get On	骑上去
+FRONTEND/HelpText/VenomHangOn	FRONTEND/HelpText		Hang On	抓紧
+FRONTEND/HelpText/WireWalk	FRONTEND/HelpText		Walk On Wire	在缆绳上行走
+FRONTEND/HelpText/Wire_On	FRONTEND/HelpText		Climb onto wires in the environment.	爬上环境中的缆绳。
+FRONTEND/HelpText/Wire_TD	FRONTEND/HelpText		Take down enemies from wire vantage points.	从缆绳制高点击倒敌人。
+FRONTEND/HelpText/Zoom	FRONTEND/HelpText		Zoom In/Out	放大/缩小
+FRONTEND/HelpText/FT_BatwingEnter	FRONTEND/HelpText		Press the Map Button to call the Batwing.	按地图键呼叫蝙蝠战机。
+FRONTEND/HelpText/EscapeGrab	FRONTEND/HelpText		Escape From Grab	挣脱擒抱
+FRONTEND/HelpText/Punch	FRONTEND/HelpText		Punch	挥拳
+FRONTEND/HelpText/ThrowCopperhead	FRONTEND/HelpText		Throw Copperhead	扔出铜头蛇
+FRONTEND/HelpText/StruggleWithJoker	FRONTEND/HelpText		Grab Batclaw	抓住蝙蝠爪
+FRONTEND/HelpText/EscapeBite	FRONTEND/HelpText		Escape	脱身
+FRONTEND/HelpText/Deadshot_Radio_Freq_00	FRONTEND/HelpText		"""""4-5-1, 3-2-6…. I wonder if…"""""	“4-5-1，3-2-6……我在想，会不会……”
+FRONTEND/HelpText/Walk	FRONTEND/HelpText		Walk	行走
+FRONTEND/HelpText/Look	FRONTEND/HelpText		Look	观察
+FRONTEND/HelpText/DualClawInfo	FRONTEND/HelpText		Use Remote Claw to create an overhead route.	用遥控爪在上方架出一条路。
+FRONTEND/HelpText/DualClawInfo2	FRONTEND/HelpText		Drop silently	无声落下
+FRONTEND/HelpText/DualClawInfo3	FRONTEND/HelpText		Use the Remote Claw to launch the fire extinguisher towards the SWAT officers.	用遥控爪把灭火器射向那些特警。
+FRONTEND/HelpText/MWShivaCheckStroller	FRONTEND/HelpText		Investigate	调查
+FRONTEND/HelpText/ShivaStruggle	FRONTEND/HelpText		Push	推
+FRONTEND/HelpText/CrocBatarangsTip	FRONTEND/HelpText		Quickfire Batarangs to destroy the fuel tank.	速射蝙蝠镖，摧毁燃料罐。
+FRONTEND/HelpText/CrocTankThrowTip	FRONTEND/HelpText		Dodge the fuel tank.	躲开燃料罐。
+FRONTEND/HelpText/CaseFileScrubTutorial	FRONTEND/HelpText		Follow the red trail as you scrub through the Crime Scene reconstruction to find hidden evidence.	来回播放犯罪现场重建时，跟着红色轨迹，找出隐藏的证据。
+FRONTEND/HelpText/RemoveRubbles	FRONTEND/HelpText		Remove Rubble	移开瓦砾
+FRONTEND/HelpText/Batsuit	FRONTEND/HelpText		Batsuit Chamber	蝙蝠战衣室
+FRONTEND/HelpText/SionisCodeAcquired	FRONTEND/HelpText		Janus Security codes acquired.	已取得雅努斯安全密码。
+FRONTEND/Tutorial/Batarang_1	FRONTEND/Tutorial		Use aim mode to throw Batarangs at specific targets such as enemies or scenery.	用瞄准模式把蝙蝠镖掷向特定目标，例如敌人或环境物体。
+FRONTEND/Tutorial/Batarang_Quick_1	FRONTEND/Tutorial		Throw a Batarang instantly at any time using the Quickfire throw.	随时可以用速射操作立即掷出蝙蝠镖。
+FRONTEND/Tutorial/Batarang_Quick_2	FRONTEND/Tutorial		Tap - Quickfire Batarang	按一下 - 速射蝙蝠镖
+FRONTEND/Tutorial/Batarang_Quick_3	FRONTEND/Tutorial		Throw Batarangs in quick succession using the Quickfire throw.	用速射操作快速连续掷出蝙蝠镖。
+FRONTEND/Tutorial/Batarang_Switch	FRONTEND/Tutorial		Use Batarangs to activate switches that are out of reach.	用蝙蝠镖启动够不到的开关。
+FRONTEND/Tutorial/Batclaw_1	FRONTEND/Tutorial		The Batclaw can pull security grates off walls.	蝙蝠爪可以把安全格栅从墙上拉下来。
+FRONTEND/Tutorial/Camera_1	FRONTEND/Tutorial		Look around the environment to spot important objects, characters and information.	观察环境，找出重要的物体、人物和信息。
+FRONTEND/Tutorial/Climb	FRONTEND/Tutorial		Run towards low walls or fences to climb them.	跑向矮墙或围栏，即可翻越。
+FRONTEND/Tutorial/CombatTakedown	FRONTEND/Tutorial		Combat Takedown	战斗击倒
+FRONTEND/Tutorial/Counter_1	FRONTEND/Tutorial		Counter	反击
+FRONTEND/Tutorial/Crouch_1	FRONTEND/Tutorial		Crouch to move silently and enter small areas such as vents.	蹲下可以安静移动，并进入通风管等狭小空间。
+FRONTEND/Tutorial/Detective_1	FRONTEND/Tutorial		Use Detective Vision to highlight important objects in the environment.	用侦探模式标示环境中的重要物体。
+FRONTEND/Tutorial/Detective_Crimescene_1	FRONTEND/Tutorial		In a crime scene, use Detective Vision to search for evidence.	在犯罪现场，用侦探模式搜寻证据。
+FRONTEND/Tutorial/Detective_Trail	FRONTEND/Tutorial		Use Detective Vision to follow evidence trails.	用侦探模式追踪证据踪迹。
+FRONTEND/Tutorial/Dive	FRONTEND/Tutorial		Alternate between Dive Bomb and a steady climb to cover large distances quickly.	交替俯冲和平稳爬升，可以迅速飞越很远的距离。
+FRONTEND/Tutorial/DiveBomb	FRONTEND/Tutorial		Dive Bomb (while gliding)	俯冲（滑翔时）
+FRONTEND/Tutorial/DropDown	FRONTEND/Tutorial		Drop down behind armed enemies to take them out silently.	落到持枪敌人身后，将其无声解决。
+FRONTEND/Tutorial/Explosive_Gel_1	FRONTEND/Tutorial		The Explosive Gel can be used to blast through weaknesses in floors and walls.	可以用爆炸凝胶炸开地板和墙壁的脆弱处。
+FRONTEND/Tutorial/Explosive_Gel_2	FRONTEND/Tutorial		Detonate the Explosive Gel to destroy the floor.	引爆爆炸凝胶，炸毁地板。
+FRONTEND/Tutorial/GooSprayHostageFail	FRONTEND/Tutorial		Cannot detonate Explosive Gel, as it could endanger the hostage.	无法引爆爆炸凝胶，会危及人质。
+FRONTEND/Tutorial/GooSprayHostageFailDK	FRONTEND/Tutorial		Cannot detonate Proximity Bomb, as it could endanger the hostage.	无法引爆感应炸弹，会危及人质。
+FRONTEND/Tutorial/GlideSteerLR	FRONTEND/Tutorial		Steer Left/Right	向左/向右转
+FRONTEND/Tutorial/GlideSteerUD	FRONTEND/Tutorial		Pitch Up/Down	抬升/下降
+FRONTEND/Tutorial/GlideWhileFalling	FRONTEND/Tutorial		Glide	滑翔
+FRONTEND/Tutorial/Glide_1	FRONTEND/Tutorial		Glide after leaping from an edge.	从边缘跃出后滑翔。
+FRONTEND/Tutorial/GlueTutorial	FRONTEND/Tutorial		Use your glue grenade to create a raft.	用你的粘胶弹做出一个筏子。
+FRONTEND/Tutorial/Grapple	FRONTEND/Tutorial		Grapple	抓钩
+FRONTEND/Tutorial/GrappleBoostInstructions	FRONTEND/Tutorial		When grappling over longer distances, use the Grapnel Accelerator to launch Batman into the air.	抓钩距离较远时，用抓钩加速器把蝙蝠侠弹射到空中。
+FRONTEND/Tutorial/GrappleBoostPrompt	FRONTEND/Tutorial		Grapnel Accelerator (while grappling)	抓钩加速器（抓钩移动中）
+FRONTEND/Tutorial/GrappleChopper	FRONTEND/Tutorial		Lose line of sight with the pursuing TYGER helicopter to grapple up to it without being detected.	甩开追击的TYGER直升机的视线，就能用抓钩登上去而不被发现。
+FRONTEND/Tutorial/Grapple_1	FRONTEND/Tutorial		Look up to grapple wherever the Grapple Icon appears.	抬头看，哪里出现抓钩图标，就能抓钩到哪里。
+FRONTEND/Tutorial/Grapple__Vantage_1	FRONTEND/Tutorial		Grapple up to a vantage point to gain a better tactical view of the surrounding area and plan your attack.	用抓钩前往制高点，更清楚地观察周围区域，规划你的进攻。
+FRONTEND/Tutorial/Grapple__Vantage_2	FRONTEND/Tutorial		Use Vantage Points to get behind enemies without being detected.	利用制高点绕到敌人背后，不被发现。
+FRONTEND/Tutorial/Ice_1	FRONTEND/Tutorial		Move slowly across the frozen water surface	在冻结的水面上慢慢移动
+FRONTEND/Tutorial/Ice_2	FRONTEND/Tutorial		Avoid patches of weak ice	避开脆弱的冰面
+FRONTEND/Tutorial/Jump_1	FRONTEND/Tutorial		Run to automatically jump across gaps	奔跑时会自动跳过缺口
+FRONTEND/Tutorial/Jump_2	FRONTEND/Tutorial		Run and Jump	奔跑并跳跃
+FRONTEND/Tutorial/Jump_glide	FRONTEND/Tutorial		Glide	滑翔
+FRONTEND/Tutorial/KnockOutSmashInstructions	FRONTEND/Tutorial		Using the Knockout Smash instant finishing move will alert nearby enemies.	使用重拳击昏瞬间终结敌人，会惊动附近的敌人。
+FRONTEND/Tutorial/Magnet_1	FRONTEND/Tutorial		Use the Remote Electrical Charge to create a new exit route.	用遥控电荷枪开出新的出路。
+FRONTEND/Tutorial/PredatorGroundTakedownInstructions	FRONTEND/Tutorial		Floored enemies can be finished off with a Ground Takedown.	倒地的敌人可以用地面击倒解决。
+FRONTEND/Tutorial/PredatorGroundTakedownPrompt	FRONTEND/Tutorial		Ground Takedown (when next to target)	地面击倒（在目标旁边时）
+FRONTEND/Tutorial/PullUpFromDive	FRONTEND/Tutorial		Pull Up	拉起
+FRONTEND/Tutorial/Rail_Walk	FRONTEND/Tutorial		Climb onto and walk along railings.	爬上栏杆并沿着行走。
+FRONTEND/Tutorial/ResonatorNoCodeFail	FRONTEND/Tutorial		Need a security code to hack the console.	需要安全密码才能破解控制台。
+FRONTEND/Tutorial/RopeSpottedTutorial	FRONTEND/Tutorial		Enemies will check the nearby area if they find an unconscious body hanging from an edge.	敌人如果发现有昏迷的人吊在边缘，就会查看附近区域。
+FRONTEND/Tutorial/RunAndGlide	FRONTEND/Tutorial		Run Off An Edge To Glide	跑出边缘即可滑翔
+FRONTEND/Tutorial/RunningGrapple	FRONTEND/Tutorial		Grapple	抓钩
+FRONTEND/Tutorial/Scan_1	FRONTEND/Tutorial		Scan in evidence to analyze and track the source.	扫描录入证据，分析并追踪来源。
+FRONTEND/Tutorial/Shimmy_1	FRONTEND/Tutorial		Jump the gap towards the ledge to catch hold of it.	朝对面的边缘跳过缺口，抓住边缘。
+FRONTEND/Tutorial/Shimmy_2	FRONTEND/Tutorial		Shimmy along until there is space to climb up.	横移，直到有空间可以爬上去。
+FRONTEND/Tutorial/Shimmy_3	FRONTEND/Tutorial		Climb up towards the ledge and then shimmy along.	爬向边缘，然后横移。
+FRONTEND/Tutorial/Shimmy_4	FRONTEND/Tutorial		Shimmy along until there is space to grapple.	横移，直到有空间可以使用抓钩。
+FRONTEND/Tutorial/Silent_1	FRONTEND/Tutorial		Silent Takedown	无声击倒
+FRONTEND/Tutorial/Slide_1	FRONTEND/Tutorial		Slide under low areas.	从低矮处滑铲穿过。
+FRONTEND/Tutorial/SonicBrangFail	FRONTEND/Tutorial		Sonic Batarang unable to locate target	音波蝙蝠镖无法找到目标
+FRONTEND/Tutorial/StealthMove	FRONTEND/Tutorial		Crouch	蹲下
+FRONTEND/Tutorial/Strike_1	FRONTEND/Tutorial		Strike	打击
+FRONTEND/Tutorial/Vantage_1	FRONTEND/Tutorial		From a Vantage Point, you can target and move to other Vantage Points to gain a tactical advantage.	从一个制高点可以瞄准并移动到其他制高点，取得战术优势。
+FRONTEND/Tutorial/Vantage_Point_Drop	FRONTEND/Tutorial		Drop onto Vantage Points when they are below you.	制高点在下方时，可以落到上面。
+FRONTEND/Tutorial/Look	FRONTEND/Tutorial		Use [AnalogR] to look around the environment.	用 [AnalogR] 观察周围。
+FRONTEND/Tutorial/Walk	FRONTEND/Tutorial		Use [AnalogL] to walk in any direction.	用 [AnalogL] 朝任意方向行走。
+FRONTEND/Tutorial/GrappleToZipline	FRONTEND/Tutorial		Hold To Zipline	按住使用滑索
+FRONTEND/Tutorial/BackScreenFastTravelTutorialHint	FRONTEND/Tutorial		On the Gotham City Map select a Batwing Drop Point to fast travel to that location in the city.	在哥谭市地图上选择一个蝙蝠战机空降点，快速移动到城里的那个地点。
+FRONTEND/Tutorial/BackScreenWayneTechMainTutorialHint	FRONTEND/Tutorial		Every time you level up you earn an upgrade point. These points can be spent to unlock upgrades and improve Batman's skills and equipment. The upgrades are divided into three categories. Select an upgrade category.	每次升级都会获得一个升级点。可以用这些点数解锁升级，提升蝙蝠侠的技能和装备。升级分为三类。请选择一个升级类别。
+FRONTEND/Tutorial/BackScreenWayneTechUpgradeTutorialHint	FRONTEND/Tutorial		Each upgrade category has its own upgrade tree. You must purchase early upgrades to gain access to later ones in the tree. The deeper you get in a tree the more powerful the upgrades become. Select an upgrade to purchase.	每个升级类别都有自己的升级树。必须先购买前面的升级，才能取得后面的升级。升级树越往后，升级就越强大。请选择要购买的升级。
+FRONTEND/Tutorial/ButtonPromptGlideKick	FRONTEND/Tutorial		Batwing Drop Attack	蝙蝠战机坠落攻击

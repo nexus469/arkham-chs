@@ -1,0 +1,391 @@
+id	scene	speaker	en	zh
+N1_MAX_ShippingDockToCave_BoltonFalconePA_BOLTN_010	第一夜结束，返回蝙蝠洞/N1_MAX_ShippingDockToCave_BoltonFalconePA	莱尔·博尔顿	I knew you were worth keeping alive.	我就知道留你一命值得。
+N1_MAX_ShippingDockToCave_BoltonFalconePA_BOLTN_020	第一夜结束，返回蝙蝠洞/N1_MAX_ShippingDockToCave_BoltonFalconePA	莱尔·博尔顿	Get a stretcher to Max Security. It's for the Roman.	送副担架去最高戒备区。是给罗马人用的。
+N1_MAX_ShippingDockToCave_BoltonFalconePA_BOLTN_030	第一夜结束，返回蝙蝠洞/N1_MAX_ShippingDockToCave_BoltonFalconePA	莱尔·博尔顿	Make it silk.	要丝绸的。
+N1_MAX_ShippingDockToCave_BoltonFalconePA_ALFRD_040	第一夜结束，返回蝙蝠洞/N1_MAX_ShippingDockToCave_BoltonFalconePA	阿尔弗雷德	Seems you've tipped the scales of power in Blackgate.	看来您已经打破了黑门监狱的权力天平。
+N1_MAX_ShippingDockToCave_BoltonFalconePA_BATMN_050	第一夜结束，返回蝙蝠洞/N1_MAX_ShippingDockToCave_BoltonFalconePA	蝙蝠侠	The only scales I care about are the scales of justice. Bolton and Falcone don't measure up.	我在乎的天平只有正义的天平。博尔顿和法尔科内都不够分量。
+N1_MAX_ShippingDockToCave_BoltonFalconePA_ALFRD_060	第一夜结束，返回蝙蝠洞/N1_MAX_ShippingDockToCave_BoltonFalconePA	阿尔弗雷德	Too true, sir.	说得太对了，先生。
+N1_BAT_NightOneEnds_ReturnRoute_ALFRD_010	第一夜结束，返回蝙蝠洞/N1_BAT_NightOneEnds_ReturnRoute	阿尔弗雷德	You'll find a return route to the Batcave nearby.	您可以在附近找到返回蝙蝠洞的路。
+N1_BAT_NightOneEnds_ReturnRoute_ALFRD_020	第一夜结束，返回蝙蝠洞/N1_BAT_NightOneEnds_ReturnRoute	阿尔弗雷德	Check your map.	请查看您的地图。
+N1_BAT_NightOneEnds_ReturnRoute_BATMN_030	第一夜结束，返回蝙蝠洞/N1_BAT_NightOneEnds_ReturnRoute	蝙蝠侠	Thanks, Alfred.	谢谢，阿尔弗雷德。
+N1_BAT_NightOneEnds_ReturnRoute_ALFRD_040	第一夜结束，返回蝙蝠洞/N1_BAT_NightOneEnds_ReturnRoute	阿尔弗雷德	Wouldn't it be better to work with Commissioner Gordon on this?	这件事和戈登局长合作，不是更好吗？
+N1_BAT_NightOneEnds_ReturnRoute_BATMN_050	第一夜结束，返回蝙蝠洞/N1_BAT_NightOneEnds_ReturnRoute	蝙蝠侠	Gordon isn't a problem. It's everyone who reports to him. Too many leaks in the GCPD.	戈登没有问题。有问题的是他手下所有人。GCPD漏风的地方太多了。
+N1_BAT_NightOneEnds_ReturnRoute_ALFRD_060	第一夜结束，返回蝙蝠洞/N1_BAT_NightOneEnds_ReturnRoute	阿尔弗雷德	And perhaps a few rats as well.	或许还有几只老鼠。
+N1_BAT_NightOneEnds_ReturnRoute_BATMN_070	第一夜结束，返回蝙蝠洞/N1_BAT_NightOneEnds_ReturnRoute	蝙蝠侠	I need more information.	我需要更多信息。
+N1_BAT_NightOneEnds_TruckChatter_JOHAN_010	第一夜结束，返回蝙蝠洞/N1_BAT_NightOneEnds_TruckChatter	约翰	Hey! Anyone home? We're behind schedule.	嘿！有人吗？咱们误点了。
+N1_BAT_NightOneEnds_TruckChatter_JOHAN_030	第一夜结束，返回蝙蝠洞/N1_BAT_NightOneEnds_TruckChatter	约翰	Get the truck back here once you guys're done with the Bat.	等你们收拾完那只蝙蝠，就把卡车开回来。
+N1_BAT_NightOneEnds_TruckChatter_JOHAN_040	第一夜结束，返回蝙蝠洞/N1_BAT_NightOneEnds_TruckChatter	约翰	If I don't get a response soon, Imma guess the Bat's done with you.	要是再没人回话，我就当是那只蝙蝠收拾完你们了。
+N1_BAT_NightOneEnds_Eavesdrop_WILCO_010	第一夜结束，返回蝙蝠洞/N1_BAT_NightOneEnds_Eavesdrop	狱警威尔科克斯	Tell Branden that Falcone’s stock is all accounted for. His latest shipment's gonna be a bit lighter than usual but nothing he'll notice.	告诉布兰登，法尔科内的货全都对得上。他最新那批货会比平时轻一点，不过他不会发现的。
+N1_BAT_WelcomeBack_ALFRD_010	第一夜结束，返回蝙蝠洞/N1_BAT_WelcomeBack	阿尔弗雷德	I've received a file, sir.	我收到一份档案，先生。
+N1_BAT_WelcomeBack_BATMN_020	第一夜结束，返回蝙蝠洞/N1_BAT_WelcomeBack	蝙蝠侠	From Barbara.	是芭芭拉发来的。
+N1_BAT_WelcomeBack_ALFRD_030	第一夜结束，返回蝙蝠洞/N1_BAT_WelcomeBack	阿尔弗雷德	"It's ""Oracle,"" these days, sir. Like an eye in the sky. A codename of sorts."	现在要叫“神谕”了，先生。就像天上的眼睛。算是个代号吧。
+N1_BAT_WelcomeBack_BATMN_040	第一夜结束，返回蝙蝠洞/N1_BAT_WelcomeBack	蝙蝠侠	Why?	为什么？
+N1_BAT_WelcomeBack_ALFRD_050	第一夜结束，返回蝙蝠洞/N1_BAT_WelcomeBack	阿尔弗雷德	Apparently some prefer to work under an assumed identity—here it is.	看来有些人就是喜欢用假身份工作——来了。
+N1_BAT_BarbaraCall_ALFRD_020	第一夜结束，返回蝙蝠洞/N1_BAT_BarbaraCall	阿尔弗雷德	Any leads in the investigation, sir?	调查有线索了吗，先生？
+N1_BAT_BarbaraCall_BATMN_030	第一夜结束，返回蝙蝠洞/N1_BAT_BarbaraCall	蝙蝠侠	Falcone claims he was attacked by Otis Flannegan in the prison chapel.	法尔科内声称，他在监狱礼拜堂里遭到奥蒂斯·弗兰尼根的袭击。
+N1_BAT_BarbaraCall_ALFRD_040	第一夜结束，返回蝙蝠洞/N1_BAT_BarbaraCall	阿尔弗雷德	Gotham's ill-fortuned Ratcatcher? Could he be the Rat King?	哥谭那位命途多舛的捕鼠人？他会不会就是鼠王？
+N1_BAT_BarbaraCall_BATMN_050	第一夜结束，返回蝙蝠洞/N1_BAT_BarbaraCall	蝙蝠侠	Otis is a zealot, not a leader.	奥蒂斯是狂热信徒，不是领袖。
+N1_BAT_BarbaraCall_ALFRD_060	第一夜结束，返回蝙蝠洞/N1_BAT_BarbaraCall	阿尔弗雷德	Perhaps a job for the young Ms. Gordon, sir. She is eager to assist.	或许这件差事可以交给戈登小姐，先生。她很乐意帮忙。
+N1_BAT_BarbaraCall_BATMN_070	第一夜结束，返回蝙蝠洞/N1_BAT_BarbaraCall	蝙蝠侠	*sigh* Fine. Get her on the computer.	（叹气）好吧。用电脑联系她。
+N1_BAT_BarbaraCall_BARBA_070	第一夜结束，返回蝙蝠洞/N1_BAT_BarbaraCall	芭芭拉·戈登	Batman! I'm glad you called. I heard the craziest rumor that you were in prison—	蝙蝠侠！我真高兴你打来。我听到一个特别离谱的传言，说你在监狱里——
+N1_BAT_BarbaraCall_ALFRD_080	第一夜结束，返回蝙蝠洞/N1_BAT_BarbaraCall	阿尔弗雷德	Right away, sir.	马上就办，先生。
+N1_BAT_BarbaraCall_BATMN_080	第一夜结束，返回蝙蝠洞/N1_BAT_BarbaraCall	蝙蝠侠	Otis Flannegan, what do you know about him?	奥蒂斯·弗兰尼根，你知道他多少？
+N1_BAT_BarbaraCall_BARBA_090	第一夜结束，返回蝙蝠洞/N1_BAT_BarbaraCall	芭芭拉·戈登	You need my help? I thought you'd never ask.	你需要我帮忙？我还以为你永远不会开口呢。
+N1_BAT_BarbaraCall_BATMN_100	第一夜结束，返回蝙蝠洞/N1_BAT_BarbaraCall	蝙蝠侠	I'm asking now, Barbara.	我现在开口了，芭芭拉。
+N1_BAT_BarbaraCall_BARBA_110	第一夜结束，返回蝙蝠洞/N1_BAT_BarbaraCall	芭芭拉·戈登	The file's already sent. And, call me Oracle.	档案已经发过去了。还有，请叫我神谕。
+N1_BAT_SlideShow_BARBA_010	第一夜结束，返回蝙蝠洞/N1_BAT_SlideShow	芭芭拉·戈登	This is bit thrown together but you sounded like you were in a hurry, so...	这是临时拼凑的，不过你听起来很急，所以……
+N1_BAT_SlideShow_BARBA_015	第一夜结束，返回蝙蝠洞/N1_BAT_SlideShow	芭芭拉·戈登	I checked the National Criminal Database.	我查了全国罪犯数据库。
+N1_BAT_SlideShow_BARBA_020	第一夜结束，返回蝙蝠洞/N1_BAT_SlideShow	芭芭拉·戈登	"Otis Flannegan. AKA ""Ratcatcher."" He was working pest control for Gotham, until he, uh, ""switched sides."""	奥蒂斯·弗兰尼根。人称“捕鼠人”。他本来在哥谭做害虫防治，直到他，呃，“倒戈”了。
+N1_BAT_SlideShow_BARBA_030	第一夜结束，返回蝙蝠洞/N1_BAT_SlideShow	芭芭拉·戈登	Imprisoned for attempted murder. Tried to kill the guy that Sanitation sent in to poison the rats.	因谋杀未遂入狱。环卫局派了个人来毒死老鼠，他想杀了那个人。
+N1_BAT_SlideShow_BARBA_040	第一夜结束，返回蝙蝠洞/N1_BAT_SlideShow	芭芭拉·戈登	He got out, of course, and immediately doubled down on his new Ratcatcher persona, experimenting with electronic methods of controlling his flock. A bit Pied Piper.	他当然又出来了，而且马上变本加厉，把捕鼠人这个新身份做到底，试验用电子手段控制他的鼠群。有点像花衣魔笛手。
+N1_BAT_SlideShow_BARBA_050	第一夜结束，返回蝙蝠洞/N1_BAT_SlideShow	芭芭拉·戈登	...Then he started working for the criminal Black Mask and quickly got in over his head. Theft, assault, infestation, the usual.	……后来他开始替罪犯黑面具做事，很快就陷得太深。盗窃，伤人，放老鼠，都是老一套。
+N1_BAT_SlideShow_BARBA_060	第一夜结束，返回蝙蝠洞/N1_BAT_SlideShow	芭芭拉·戈登	This got him sent back to prison, where he is now. But, you already knew that.	于是他又被送回监狱，现在人就在里面。不过，这你已经知道了。
+N1_BAT_SlideShow_BARBA_070	第一夜结束，返回蝙蝠洞/N1_BAT_SlideShow	芭芭拉·戈登	It's almost like... his time inside is what made him a criminal y'know?	就好像……是坐牢的日子把他变成罪犯的，你懂吧？
+N1_BAT_NightOneEnds_ReturnRoute_BARBA_710	第一夜结束，返回蝙蝠洞/N1_BAT_SlideShow	芭芭拉·戈登	Plenty of reason for him to turn to the Rat King.	他有很多理由投靠鼠王。
+N1_BAT_SlideShow_BARBA_080	第一夜结束，返回蝙蝠洞/N1_BAT_SlideShow	芭芭拉·戈登	Oracle out.	神谕，下线。
+N1_BAT_NeedToGo_BATMN_010	第一夜结束，返回蝙蝠洞/N1_BAT_NeedToGo	蝙蝠侠	I need to get into Death Row so I can investigate where Falcone was attacked.	我得进入死囚区，调查法尔科内遇袭的地点。
+N1_BAT_NeedToGo_ALFRD_020	第一夜结束，返回蝙蝠洞/N1_BAT_NeedToGo	阿尔弗雷德	Death Row operates on a separate security system, sir. I'm afraid it might take some time to crack the codes, even on the Batcomputer.	死囚区使用独立的安保系统，先生。就算有蝙蝠电脑，破解密码恐怕也需要一些时间。
+N1_BAT_NeedToGo_BATMN_030	第一夜结束，返回蝙蝠洞/N1_BAT_NeedToGo	蝙蝠侠	Otis Flannegan got in. If I find him, I'll find a way.	奥蒂斯·弗兰尼根进得去。找到他，我就能找到办法。
+N1_BAT_NeedToGo_ALFRD_040	第一夜结束，返回蝙蝠洞/N1_BAT_NeedToGo	阿尔弗雷德	Good luck.	祝您好运。
+N1_BAT_BatcaveToCell_ElevatorInstructions_ALFRD_010	第一夜结束，返回蝙蝠洞/N1_BAT_BatcaveToCell_ElevatorInstructions	阿尔弗雷德	Just beyond the cave, you'll find a gibbet.	过了山洞，您会看到一个绞刑笼。
+N1_BAT_BatcaveToCell_ElevatorRidden_BATMN_010	第一夜结束，返回蝙蝠洞/N1_BAT_BatcaveToCell_ElevatorRidden	蝙蝠侠	I saw it on my way down.	下来的时候我看见了。
+N1_BAT_BatcaveToCell_ElevatorNotRidden_ALFRD_010	第一夜结束，返回蝙蝠洞/N1_BAT_BatcaveToCell_ElevatorNotRidden	阿尔弗雷德	An ancient design, renovated within the past century as a kind of elevator.	很古老的设计，上个世纪改造过，当电梯用。
+N1_BAT_BatcaveToCell_ElevatorNotRidden_BATMN_020	第一夜结束，返回蝙蝠洞/N1_BAT_BatcaveToCell_ElevatorNotRidden	蝙蝠侠	I'll use the elevator to get back to my cell.	我用那部电梯回牢房。
+N1_BAT_BatcaveToCell_ElevatorIdle_MATCH_010	第一夜结束，返回蝙蝠洞/N1_BAT_BatcaveToCell_ElevatorIdle	马龙	Gotta get back to my cell so I don't miss roll.	我得赶回牢房，别错过点名。
+N1_BAT_BatcaveToCell_ElevatorEntered_MATCH_010	第一夜结束，返回蝙蝠洞/N1_BAT_BatcaveToCell_ElevatorEntered	马龙	No gadgets...guess I'm takin' the elevator.	没有装备……看来我只能坐电梯了。
+N1_GEN_BatcaveToCell_WoodyAndWesker_WOODY_010	第一夜结束，返回蝙蝠洞/N1_GEN_BatcaveToCell_WoodyAndWesker	伍迪（韦斯克的木偶）	Gotta escape....cell's too small..	要逃出去……牢房太小了……
+N1_GEN_BatcaveToCell_WoodyAndWesker_WESKR_020	第一夜结束，返回蝙蝠洞/N1_GEN_BatcaveToCell_WoodyAndWesker	阿诺德·韦斯克	Donnegan? Are you making Woody talk?	唐尼根？是你在让伍迪说话吗？
+N1_GEN_BatcaveToCell_WoodyAndWesker_WOODY_030	第一夜结束，返回蝙蝠洞/N1_GEN_BatcaveToCell_WoodyAndWesker	伍迪（韦斯克的木偶）	Gotta escape....cell's too small...	要逃出去……牢房太小了……
+N1_GEN_BatcaveToCell_WoodyAndWesker_WOODY_040	第一夜结束，返回蝙蝠洞/N1_GEN_BatcaveToCell_WoodyAndWesker	伍迪（韦斯克的木偶）	Need help...need a friend...need a friend...	需要帮手……需要朋友……需要朋友……
+N1_GEN_BatcaveToCell_WoodyAndWesker_WESKR_050	第一夜结束，返回蝙蝠洞/N1_GEN_BatcaveToCell_WoodyAndWesker	阿诺德·韦斯克	Can...can I be your friend, Woody? Dr. Quinzel says I could use a friend.	我……我可以做你的朋友吗，伍迪？奎泽尔医生说，我该有个朋友。
+N1_GEN_BatcaveToCell_CellArrival_MATCH_010	第一夜结束，返回蝙蝠洞/N1_GEN_BatcaveToCell_CellArrival	马龙	Sleep is gonna be scarce. I'll get it while I can.	以后怕是没多少觉可睡了。我能睡就睡吧。
+D2_GEN_WakeInCell_OpenDoors_BOLES_010	醒来，公共休息室/D2_GEN_WakeInCell_OpenDoors	弗兰克·波尔斯	Open all cells on block B!	打开B区所有牢房！
+D2_GEN_MatchesCell_MATCH_010	醒来，公共休息室/D2_GEN_MatchesCell	马龙	Falcone said Otis Flannegan is the Rat King.	法尔科内说奥蒂斯·弗兰尼根就是鼠王。
+D2_GEN_WakeInCell_MATCH_040	醒来，公共休息室/D2_GEN_WakeInCell	马龙	A stretch. But worth investigating.	有点牵强。但值得查一查。
+D2_GEN_WakeInCell_MATCH_050	醒来，公共休息室/D2_GEN_WakeInCell	马龙	I'll search his cell.	我去搜他的牢房。
+D2_GEN_WakeInCell_MATCH_060	醒来，公共休息室/D2_GEN_WakeInCell	马龙	Then tonight, Death Row, where Falcone was attacked.	今晚再去死囚区，法尔科内就是在那里遇袭的。
+D2_GEN_WakeInCell_Nudges_MATCH_010	醒来，公共休息室/D2_GEN_WakeInCell_Nudges	马龙	Otis Flannegan's cell is around here.	奥蒂斯·弗兰尼根的牢房就在附近。
+D2_GEN_WakeInCell_Nudges_MATCH_020	醒来，公共休息室/D2_GEN_WakeInCell_Nudges	马龙	I'll snoop on Flannegan's cell.	我去翻翻弗兰尼根的牢房。
+D2_GEN_WakeInCell_Nudges_MATCH_030	醒来，公共休息室/D2_GEN_WakeInCell_Nudges	马龙	Falcone thinks Otis Flannegan is the Rat King. I'll check out Otis's cell.	法尔科内认为奥蒂斯·弗兰尼根就是鼠王。我去看看奥蒂斯的牢房。
+D2_GEN_CommonRoomTVD2_VICKI_010	醒来，公共休息室/D2_GEN_CommonRoomTVD2	维琪·维尔	While the courthouse remains an active crime scene after the tragic events of July 4th, the office of District Attorney Harvey Dent has not halted preparation for the trial of alleged crime boss Carmine Falcone.	七月四日的惨剧之后，法院仍是犯罪现场，但哈维·丹特检察官的办公室并未停止准备对涉嫌黑帮老大卡迈恩·法尔科内的审判。
+D2_GEN_CommonRoomTVD2_VICKI_020	醒来，公共休息室/D2_GEN_CommonRoomTVD2	维琪·维尔	Falcone is thus far the highest profile arrest in the joint anti-crime and corruption efforts of Dent, Commissioner Gordon and, unofficially, the Batman.	丹特，戈登局长，以及非官方的蝙蝠侠，三方联手打击犯罪与腐败，法尔科内是迄今为止他们逮捕的最受瞩目的人物。
+D2_GEN_CommonRoomTVD2_YMALE_030	醒来，公共休息室/D2_GEN_CommonRoomTVD2	年轻男子	Come on! Everyone knows that was all Batman!	得了吧！谁都知道那全是蝙蝠侠干的！
+D2_GEN_CommonRoomTVD2_VICKI_040	醒来，公共休息室/D2_GEN_CommonRoomTVD2	维琪·维尔	Speaking of Batman–	说到蝙蝠侠——
+D2_GEN_CommonRoomTVD2_VICKI_050	醒来，公共休息室/D2_GEN_CommonRoomTVD2	维琪·维尔	–multiple unconfirmed reports have him being spotted at Blackgate Prison last night.	——多条未经证实的消息称，昨晚有人在黑门监狱看见了他。
+D2_GEN_CommonRoomTVD2_VICKI_060	醒来，公共休息室/D2_GEN_CommonRoomTVD2	维琪·维尔	Could he have unfinished business with Falcone…or the Rats? I asked Commissioner Gordon this morning.	他会不会和法尔科内还有未了的恩怨……还是和鼠帮？今天早上，我问了戈登局长。
+D2_GEN_CommonRoomTVD2_GORDN_070	醒来，公共休息室/D2_GEN_CommonRoomTVD2	詹姆斯·戈登	Any rumors are exactly that—rumors. I thought you reported facts, Ms. Vale.	传言就只是传言。我还以为你报道的是事实，维尔女士。
+D2_GEN_CommonRoomTVD2_VICKI_080	醒来，公共休息室/D2_GEN_CommonRoomTVD2	维琪·维尔	We address the public’s concerns, Commissioner. And they’re very concerned about this “Day of Wrath” mentioned in the Rat King’s broadcasts.	我们关注公众的担忧，局长。而鼠王广播中提到的这个“愤怒之日”，让他们非常担忧。
+D2_GEN_CommonRoomTVD2_GORDN_090	醒来，公共休息室/D2_GEN_CommonRoomTVD2	詹姆斯·戈登	Look as far as we can tell, the so-called “Day of Wrath” is pure fiction. Just something this “Rat King” uses to stir people up so they’ll commit crimes for him.	听着，据我们所知，所谓的“愤怒之日”纯属虚构。只是这个“鼠王”用来煽动人们替他犯罪的东西。
+D2_GEN_CommonRoomTVD2_VICKI_100	醒来，公共休息室/D2_GEN_CommonRoomTVD2	维琪·维尔	Those who’ve heard the recordings tell us the Rat King is very specific. He says it takes place in four days.	听过录音的人告诉我们，鼠王说得非常具体。他说那一天就在四天之后。
+D2_GEN_CommonRoomTVD2_GORDN_110	醒来，公共休息室/D2_GEN_CommonRoomTVD2	詹姆斯·戈登	Apparently I wasn’t direct enough last time, so let me be absolutely clear: the Day of Wrath is bull[BLEEP].	看来我上次说得还不够直接，那我就把话说得清清楚楚：愤怒之日就是放[哔]。
+D2_GEN_CommonRoomTVD2_VICKI_120	醒来，公共休息室/D2_GEN_CommonRoomTVD2	维琪·维尔	But actions speak louder than words.	但行动胜于言语。
+D2_GEN_CommonRoomTVD2_VICKI_130	醒来，公共休息室/D2_GEN_CommonRoomTVD2	维琪·维尔	And while it’s a peaceful morning here in Gotham, the GCPD is quietly preparing for the possibility of more violence after nightfall.	虽然今天早晨的哥谭一片平静，GCPD却在悄悄准备，以防入夜后再次发生暴力。
+D2_GEN_CommonRoomTVD2_VICKI_140	醒来，公共休息室/D2_GEN_CommonRoomTVD2	维琪·维尔	We’ll be right back after this message from Ace Chemicals — creating surprises since 1940.	听一段ACE化工的广告，我们马上回来——自1940年起，不断创造惊喜。
+D2_GEN_InvestigateOtisCell_EnterIntuitionPrompt_MATCH_010	搜查奥蒂斯的牢房/D2_GEN_InvestigateOtisCell_EnterIntuitionPrompt	马龙	Flannegan's cell. I'll search it for evidence as to how he snuck into Death Row.	弗兰尼根的牢房。我来找找证据，看他是怎么溜进死囚区的。
+D2_GEN_InvestigateOtisCell_Shoeprints_MATCH_010	搜查奥蒂斯的牢房/D2_GEN_InvestigateOtisCell_Shoeprints	马龙	Distinctive shoeprints. Almost like claws. Otis musta cut up his shoes to make these marks.	很特别的鞋印。简直像爪子。奥蒂斯一定是割开了鞋子，才留下这种痕迹。
+D2_GEN_InvestigateOtisCell_Calendar_MATCH_010	搜查奥蒂斯的牢房/D2_GEN_InvestigateOtisCell_Calendar	马龙	Otis doesn't sound like the social type but he carved out time for Group Therapy with Dr. Quinzel.	奥蒂斯听起来不像爱交际的人，却专门留出时间参加奎泽尔医生的团体治疗。
+D2_GEN_InvestigateOtisCell_Calendar_MATCH_020	搜查奥蒂斯的牢房/D2_GEN_InvestigateOtisCell_Calendar	马龙	I remember her from the Christmas riots. Looks like Group Therapy is going on right now.	我记得她，圣诞暴动的时候见过。看来团体治疗现在正在进行。
+D2_GEN_InvestigateOtisCell_StickyNote_MATCH_010	搜查奥蒂斯的牢房/D2_GEN_InvestigateOtisCell_StickyNote	马龙	"Hm, ""To Otis, thanks for the book. I'll give it back to you at next week's session. Joe."""	嗯，“致奥蒂斯，谢谢你的书。下周治疗的时候我还你。乔。”
+D2_GEN_InvestigateOtisCell_StickyNote_MATCH_020	搜查奥蒂斯的牢房/D2_GEN_InvestigateOtisCell_StickyNote	马龙	"Must be from Joe from the Commissary. What'd he mean by ""session?"""	一定是小卖部的乔写的。他说的“治疗”是什么意思？
+D2_GEN_InvestigateOtisCell_StackOfBooks_MATCH_010	搜查奥蒂斯的牢房/D2_GEN_InvestigateOtisCell_StackOfBooks	马龙	Electronic engineering, rat biology, and...psychotherapy? Looks like these came from the prison library.	电子工程，老鼠生物学，还有……心理治疗？看来都是从监狱图书室借的。
+D2_GEN_InvestigateOtisCell_RatKingGraffiti_MATCH_010	搜查奥蒂斯的牢房/D2_GEN_InvestigateOtisCell_RatKingGraffiti	马龙	"""Cops, courts, clink."" Same message I saw in Shrike's apartment."	“警察，法庭，大牢。”和我在伯劳鸟公寓里看到的一样。
+D2_GEN_InvestigateOtisCell_RatKingGraffiti_MATCH_020	搜查奥蒂斯的牢房/D2_GEN_InvestigateOtisCell_RatKingGraffiti	马龙	Otis isn't just friendly with rats. He's a follower of the Rat King. Or, the Rat King himself.	奥蒂斯不只是跟老鼠要好。他是鼠王的追随者。或者，就是鼠王本人。
+D2_GEN_InvestigateOtisCell_EvidenceScanned_MATCH_010	搜查奥蒂斯的牢房/D2_GEN_InvestigateOtisCell_EvidenceScanned	马龙	That's all the evidence. Without my analysis tech, I can't perform a more detailed search. I'll trust my instincts.	证据就这些了。没有分析设备，我没法做更细致的搜查。我只能相信自己的直觉了。
+D2_GEN_InvestigateOtisCell_EvidenceScannedPopQuiz_MATCH_010	搜查奥蒂斯的牢房/D2_GEN_InvestigateOtisCell_EvidenceScannedPopQuiz	马龙	Since Otis ain't here, I gotta go somewhere he hung out a lot. But where?	既然奥蒂斯不在，我就得去他常待的地方。可那是哪呢？
+D2_GEN_InvestigateOtisCell_CommissaryPopQuiz_MATCH_010	搜查奥蒂斯的牢房/D2_GEN_InvestigateOtisCell_CommissaryPopQuiz	马龙	Otis definitely knows Joe but there's no evidence he spent much time at the Commissary.	奥蒂斯肯定认识乔，但没有证据显示他常待在小卖部。
+D2_GEN_InvestigateOtisCell_LibraryPopQuiz_MATCH_010	搜查奥蒂斯的牢房/D2_GEN_InvestigateOtisCell_LibraryPopQuiz	马龙	Quiet place like the Library would be perfect for Group Therapy. It'd explain all of Otis' books too.	图书室那种安静的地方，最适合团体治疗了。这也能解释奥蒂斯那一大堆书。
+D2_GEN_InvestigateOtisCell_ShowersPopQuiz_MATCH_010	搜查奥蒂斯的牢房/D2_GEN_InvestigateOtisCell_ShowersPopQuiz	马龙	Otis spent most of his time on the outside crawling through the sewers. Considering the smell in here, I doubt he spent much time in the showers.	奥蒂斯在外面大半时间都在下水道里爬。闻闻这里的味道，我看他不怎么去淋浴间。
+D2_GEN_InvestigateOtisCell_CalendarHint_MATCH_010	搜查奥蒂斯的牢房/D2_GEN_InvestigateOtisCell_CalendarHint	马龙	"Otis' calendar mentions ""Group Therapy"" with Dr. Quinzel. Looks like it's happening right now."	奥蒂斯的日历上写着奎泽尔医生的“团体治疗”。看来现在正在进行。
+D2_GEN_InvestigateOtisCell_StickNoteHint_MATCH_010	搜查奥蒂斯的牢房/D2_GEN_InvestigateOtisCell_StickNoteHint	马龙	"This note from Joe mentions a ""session."" That might be Group Therapy."	乔的这张便条提到了“治疗”。可能就是指团体治疗。
+D2_GEN_InvestigateOtisCell_StackOfBooksHint_MATCH_010	搜查奥蒂斯的牢房/D2_GEN_InvestigateOtisCell_StackOfBooksHint	马龙	There's only one place in the prison Otis could find these books...	监狱里只有一个地方能让奥蒂斯找到这些书……
+D2_GEN_InvestigateOtisCell_ForceIntuitionExit_MATCH_010	搜查奥蒂斯的牢房/D2_GEN_InvestigateOtisCell_ForceIntuitionExit	马龙	I'll head to the Library and see what Group Therapy's all about. Might learn something about Otis and his access to Death Row.	我去图书室，看看团体治疗到底是怎么回事。也许能打听到奥蒂斯的事，还有他是怎么进死囚区的。
+D2_GEN_InvestigateOtisCell_ForceIntuitionExit_MATCH_020	搜查奥蒂斯的牢房/D2_GEN_InvestigateOtisCell_ForceIntuitionExit	马龙	Joe's pretty big on therapy. Thanks for the invitation, old timer.	乔可真看重治疗。谢谢你的邀请，老头子。
+D2_GEN_InvestigateOtisCell_QuizNudge_MATCH_010	搜查奥蒂斯的牢房/D2_GEN_InvestigateOtisCell_QuizNudge	马龙	I need to locate the best place in Blackgate to continue my search for Otis Flannegan.	我得找出黑门监狱里最适合继续追查奥蒂斯·弗兰尼根的地方。
+D2_GEN_ProceedToLibrary_Nudges_MATCH_010	团体治疗/D2_GEN_ProceedToLibrary_Nudges	马龙	Otis goes to Group Therapy in the Library.	奥蒂斯会去图书室参加团体治疗。
+D2_GEN_ProceedToLibrary_Nudges_MATCH_020	团体治疗/D2_GEN_ProceedToLibrary_Nudges	马龙	Group Therapy's in the Library.	团体治疗在图书室。
+D2_GEN_ProceedToLibrary_Nudges_MATCH_030	团体治疗/D2_GEN_ProceedToLibrary_Nudges	马龙	Group Therapy's happening now in the Library. Better find out what Otis is up to there.	图书室里正在进行团体治疗。最好去弄清奥蒂斯在那里搞什么。
+D2_GEN_ProceedToLibrary_Nudges_MATCH_040	团体治疗/D2_GEN_ProceedToLibrary_Nudges	马龙	Otis isn't in his cell. Maybe he's already in Group Therapy. Time to hit the Library.	奥蒂斯不在牢房里。也许他已经去团体治疗了。该去图书室了。
+D2_GEN_LibraryAccessConvo_CHILL_010	团体治疗/D2_GEN_LibraryAccessConvo	乔	I know what you're thinking.	我知道你在想什么。
+D2_GEN_LibraryAccessConvo_CHILL_015	团体治疗/D2_GEN_LibraryAccessConvo	乔	Dead end... Right?	死路……对吧？
+D2_GEN_LibraryAccessConvo_CHILL_020	团体治疗/D2_GEN_LibraryAccessConvo	乔	Not exactly.	不完全是。
+D2_GEN_LibraryAccessConvo_MATCH_030	团体治疗/D2_GEN_LibraryAccessConvo	马龙	This place is full of secrets.	这地方到处都是秘密。
+D2_GEN_LibraryAccessConvo_CHILL_040	团体治疗/D2_GEN_LibraryAccessConvo	乔	If you only knew the half of it.	你知道的还不到一半呢。
+D2_GEN_LibraryAccessConvo_CHILL_050	团体治疗/D2_GEN_LibraryAccessConvo	乔	C'mon. Watch your step through here.	来吧。过这里的时候小心脚下。
+D2_GEN_QuinzelCraneArgument_QUNZL_010	团体治疗/D2_GEN_QuinzelCraneArgument	奎泽尔医生	Dr. Crane!	克莱恩医生！
+D2_GEN_QuinzelCraneArgument_QUNZL_013	团体治疗/D2_GEN_QuinzelCraneArgument	奎泽尔医生	These aren't your patients!	这些不是你的病人！
+D2_GEN_QuinzelCraneArgument_QUNZL_015	团体治疗/D2_GEN_QuinzelCraneArgument	奎泽尔医生	They are our patients, and I won't have you bullying them.	他们是“我们的”病人，我不会让你欺负他们。
+D2_GEN_QuinzelCraneArgument_CRANE_020	团体治疗/D2_GEN_QuinzelCraneArgument	克莱恩医生	These men are hardened criminals, Dr. Quinzel.	这些人都是冷酷的罪犯，奎泽尔医生。
+D2_GEN_QuinzelCraneArgument_CRANE_030	团体治疗/D2_GEN_QuinzelCraneArgument	克莱恩医生	You can't heal their fractured minds with cuddly vibes and finger-painting.	你靠温情脉脉和手指画，是治不好他们破碎的心灵的。
+D2_GEN_QuinzelCraneArgument_QUNZL_040	团体治疗/D2_GEN_QuinzelCraneArgument	奎泽尔医生	It's called Art Therapy, you ghoul!	那叫艺术疗法，你这个怪物！
+D2_GEN_QuinzelCraneArgument_QUNZL_060	团体治疗/D2_GEN_QuinzelCraneArgument	奎泽尔医生	Oh, hi.	哦，你好。
+D2_GEN_QuinzelCraneArgument_CRANE_070	团体治疗/D2_GEN_QuinzelCraneArgument	克莱恩医生	I'm afraid we have a straggler.	看来我们有个掉队的。
+D2_GEN_QuinzelCraneArgument_QUNZL_080	团体治疗/D2_GEN_QuinzelCraneArgument	奎泽尔医生	I'll check him in.	我来给他登记。
+D2_GEN_QuinzelCraneArgument_CRANE_090	团体治疗/D2_GEN_QuinzelCraneArgument	克莱恩医生	See you back in Group.	小组里见。
+D2_GEN_QuinzelCraneArgument_CRANE_100	团体治疗/D2_GEN_QuinzelCraneArgument	克莱恩医生	Pray you aren't late again.	祈祷你别再迟到了。
+D2_GEN_QuinzelGreetsMatches_QUNZL_010	团体治疗/D2_GEN_QuinzelGreetsMatches	奎泽尔医生	Hello!	你好！
+D2_GEN_QuinzelGreetsMatches_QUNZL_013	团体治疗/D2_GEN_QuinzelGreetsMatches	奎泽尔医生	I'm Dr. Quinzel.	我是奎泽尔医生。
+D2_GEN_QuinzelGreetsMatches_QUNZL_015	团体治疗/D2_GEN_QuinzelGreetsMatches	奎泽尔医生	And you are?	你是？
+D2_GEN_QuinzelGreetsMatches_MATCH_020	团体治疗/D2_GEN_QuinzelGreetsMatches	马龙	Malone.	马龙。
+D2_GEN_QuinzelGreetsMatches_QUNZL_030	团体治疗/D2_GEN_QuinzelGreetsMatches	奎泽尔医生	Welcome, Mr. Malone.	欢迎，马龙先生。
+D2_GEN_QuinzelGreetsMatches_QUNZL_035	团体治疗/D2_GEN_QuinzelGreetsMatches	奎泽尔医生	First time in Group?	第一次参加小组吗？
+D2_GEN_QuinzelGreetsMatches_QUNZL_040	团体治疗/D2_GEN_QuinzelGreetsMatches	奎泽尔医生	Ooh, and you're in luck!	哦，那你运气真好！
+D2_GEN_QuinzelGreetsMatches_QUNZL_043	团体治疗/D2_GEN_QuinzelGreetsMatches	奎泽尔医生	Mr. Yamashiro's... absent today.	山城先生今天……缺席。
+D2_GEN_QuinzelGreetsMatches_QUNZL_045	团体治疗/D2_GEN_QuinzelGreetsMatches	奎泽尔医生	His chair's all yours.	他的椅子归你了。
+D2_GEN_QuinzelGreetsMatches_QUNZL_050	团体治疗/D2_GEN_QuinzelGreetsMatches	奎泽尔医生	Hold on. I'll buzz you in.	等一下。我给你开门。
+D2_GEN_QuinzelGreetsMatches_QUNZL_060	团体治疗/D2_GEN_QuinzelGreetsMatches	奎泽尔医生	Please, follow me.	请跟我来。
+D2_GEN_QuinzelGreetsMatchesLightResponse_MATCH_010	团体治疗/D2_GEN_QuinzelGreetsMatchesLightResponse	马龙	First of many, I hope.	我希望以后还有很多次。
+D2_GEN_QuinzelGreetsMatchesLightResponse_MATCH_020	团体治疗/D2_GEN_QuinzelGreetsMatchesLightResponse	马龙	Joe from the Commissary suggested I join.	小卖部的乔建议我来的。
+D2_GEN_QuinzelGreetsMatchesLightResponse_MATCH_025	团体治疗/D2_GEN_QuinzelGreetsMatchesLightResponse	马龙	Says it's worked wonders for him.	他说这对他特别管用。
+D2_GEN_QuinzelGreetsMatchesLightResponse_QUNZL_030	团体治疗/D2_GEN_QuinzelGreetsMatchesLightResponse	奎泽尔医生	Therapy can be very healing, and Joe...	治疗可以让人慢慢愈合，而乔……
+D2_GEN_QuinzelGreetsMatchesLightResponse_QUNZL_035	团体治疗/D2_GEN_QuinzelGreetsMatchesLightResponse	奎泽尔医生	...his progress has been tremendous.	……他的进步非常大。
+D2_GEN_QuinzelGreetsMatchesShadowResponse_MATCH_010	团体治疗/D2_GEN_QuinzelGreetsMatchesShadowResponse	马龙	First and last, Doc.	第一次，也是最后一次，医生。
+D2_GEN_QuinzelGreetsMatchesShadowResponse_MATCH_020	团体治疗/D2_GEN_QuinzelGreetsMatchesShadowResponse	马龙	I'm only here to talk to Joe from the Commissary once you're done with all your psychobabble.	我只想等你们把那套心理学鬼话讲完，跟小卖部的乔谈谈。
+D2_GEN_QuinzelGreetsMatchesShadowResponse_QUNZL_030	团体治疗/D2_GEN_QuinzelGreetsMatchesShadowResponse	奎泽尔医生	You should really give therapy a chance.	你真该给治疗一个机会。
+D2_GEN_QuinzelGreetsMatchesShadowResponse_QUNZL_040	团体治疗/D2_GEN_QuinzelGreetsMatchesShadowResponse	奎泽尔医生	Joe's living proof that it works.	乔就是活生生的证明，证明它有用。
+D2_GEN_FollowQuinzelNudge_MATCH_010	团体治疗/D2_GEN_FollowQuinzelNudge	马龙	Better follow Dr. Quinzel.	最好跟上奎泽尔医生。
+D2_GEN_FollowQuinzelNudge_MATCH_020	团体治疗/D2_GEN_FollowQuinzelNudge	马龙	Quinzel can take me to Group Therapy.	奎泽尔可以带我去参加团体治疗。
+D2_GEN_QuinzelWalkAndTalk_QUNZL_010	团体治疗/D2_GEN_QuinzelWalkAndTalk	奎泽尔医生	You'll have to excuse Dr. Crane.	你得多包涵克莱恩医生。
+D2_GEN_QuinzelWalkAndTalk_QUNZL_020	团体治疗/D2_GEN_QuinzelWalkAndTalk	奎泽尔医生	He was brought in to replace the outgoing Supervisor, Professor Strange.	他是来接替即将离任的主管斯特兰奇教授的。
+D2_GEN_QuinzelWalkAndTalk_QUNZL_023	团体治疗/D2_GEN_QuinzelWalkAndTalk	奎泽尔医生	And, well, he has a very...	而且，嗯，他对治疗的看法非常……
+D2_GEN_QuinzelWalkAndTalk_QUNZL_025	团体治疗/D2_GEN_QuinzelWalkAndTalk	奎泽尔医生	...narrow view of therapy.	……狭隘。
+D2_GEN_QuinzelWalkAndTalk_QUNZL_030	团体治疗/D2_GEN_QuinzelWalkAndTalk	奎泽尔医生	But, while Crane and I don't always see eye-to-eye...	不过，虽然我和克莱恩的意见并不总是一致……
+D2_GEN_QuinzelWalkAndTalk_QUNZL_035	团体治疗/D2_GEN_QuinzelWalkAndTalk	奎泽尔医生	...we do share a common field of study.	……我们的研究领域却是相同的。
+D2_GEN_QuinzelWalkAndTalk_MATCH_040	团体治疗/D2_GEN_QuinzelWalkAndTalk	马龙	Yeah, and what's that?	是吗，什么领域？
+D2_GEN_QuinzelWalkAndTalk_QUNZL_050	团体治疗/D2_GEN_QuinzelWalkAndTalk	奎泽尔医生	The Shadow.	“暗影”。
+D2_GEN_QuinzelWalkAndTalk_QUNZL_090	团体治疗/D2_GEN_QuinzelWalkAndTalk	奎泽尔医生	Come on, new friend.	来吧，新朋友。
+D2_GEN_QuinzelWalkAndTalk_QUNZL_091	团体治疗/D2_GEN_QuinzelWalkAndTalk	奎泽尔医生	Come on, Mr. Malone.	来吧，马龙先生。
+D2_GEN_QuinzelWalkAndTalk_QUNZL_092	团体治疗/D2_GEN_QuinzelWalkAndTalk	奎泽尔医生	Let's join the group.	我们去参加小组吧。
+D2_GEN_QuinzelWalkAndTalk_QUNZL_095	团体治疗/D2_GEN_QuinzelWalkAndTalk	奎泽尔医生	Let's join the others.	我们去找其他人吧。
+D2_GEN_TherapyAreaConvo_CHILL_010	团体治疗/D2_GEN_TherapyAreaConvo	乔	Kid, grab that book for me, will ya?	孩子，帮我拿一下那本书，好吗？
+D2_GEN_TherapyAreaConvo_CHILL_015	团体治疗/D2_GEN_TherapyAreaConvo	乔	And then we’ll take a walk.	然后咱们去走走。
+D2_GEN_TherapyAreaConvo_MATCH_020	团体治疗/D2_GEN_TherapyAreaConvo	马龙	Heh. You brushing up on how to escape?	嘿。你在研究怎么越狱？
+D2_GEN_TherapyAreaConvo_CHILL_033	团体治疗/D2_GEN_TherapyAreaConvo	乔	Nah.	不是。
+D2_GEN_TherapyAreaConvo_CHILL_037	团体治疗/D2_GEN_TherapyAreaConvo	乔	I just like to re-read it every few years.	我就是喜欢每隔几年重读一遍。
+D2_GEN_TherapyAreaConvo_CHILL_040	团体治疗/D2_GEN_TherapyAreaConvo	乔	Thanks, kid.	谢谢，孩子。
+D2_GEN_TherapyAreaConvo_CHILL_043	团体治疗/D2_GEN_TherapyAreaConvo	乔	I don’t move so quick anymore.	我现在动作没那么快了。
+D2_GEN_TherapyAreaConvo_MATCH_050	团体治疗/D2_GEN_TherapyAreaConvo	马龙	You all right?	你没事吧？
+D2_GEN_TherapyAreaConvo_CHILL_060	团体治疗/D2_GEN_TherapyAreaConvo	乔	Bum leg.	腿不好。
+D2_GEN_TherapyAreaConvo_CHILL_065	团体治疗/D2_GEN_TherapyAreaConvo	乔	Comes and goes.	时好时坏。
+D2_GEN_TherapyAreaConvo_MATCH_070	团体治疗/D2_GEN_TherapyAreaConvo	马龙	How'd it happen?	怎么弄的？
+D2_GEN_TherapyAreaConvo_CHILL_080	团体治疗/D2_GEN_TherapyAreaConvo	乔	Running away from something.	逃跑的时候弄的。
+D2_GEN_TherapyAreaConvo_CHILL_085	团体治疗/D2_GEN_TherapyAreaConvo	乔	Stress causes it to flare up.	一有压力就会发作。
+D2_GEN_TherapyAreaConvo_MATCH_090	团体治疗/D2_GEN_TherapyAreaConvo	马龙	What's got you so stressed, Joe?	什么事让你压力这么大，乔？
+D2_GEN_TherapyAreaConvo_CHILL_100	团体治疗/D2_GEN_TherapyAreaConvo	乔	Right now?	现在吗？
+D2_GEN_TherapyAreaConvo_CHILL_110	团体治疗/D2_GEN_TherapyAreaConvo	乔	All your questions.	你这一堆问题。
+D2_GEN_TherapyAreaConvo_BookNudge_MATCH_010	团体治疗/D2_GEN_TherapyAreaConvo_BookNudge	马龙	I'll get your book old man. Hang on.	我去拿你的书，老头子。等着。
+D2_GEN_TherapyAreaConvo_BookNudge_MATCH_020	团体治疗/D2_GEN_TherapyAreaConvo_BookNudge	马龙	Grabbin' your book, Joe.	这就给你拿书，乔。
+D2_GEN_TherapyAreaConvo_BookNudge_MATCH_030	团体治疗/D2_GEN_TherapyAreaConvo_BookNudge	马龙	Joe needs his book.	乔要他的书。
+D2_GEN_TherapySessionSitNudge_MATCH_010	团体治疗/D2_GEN_TherapySessionSitNudge	马龙	Don't mind if I take a load off.	那我就不客气，坐下歇歇了。
+D2_GEN_TherapySessionSitNudge_MATCH_020	团体治疗/D2_GEN_TherapySessionSitNudge	马龙	Well. Guess I should sit.	好吧。看来我该坐下。
+D2_GEN_TherapySessionSitNudge_MATCH_030	团体治疗/D2_GEN_TherapySessionSitNudge	马龙	Everyone's waitin' on me. I better sit.	大家都在等我。我最好坐下。
+D2_GEN_TherapySessionPartOne_WESKR_003	团体治疗/D2_GEN_TherapySessionPartOne	阿诺德·韦斯克	I've asked you not to do it.	我叫过你别这么做。
+D2_GEN_TherapySessionPartOne_ANDCA_005	团体治疗/D2_GEN_TherapySessionPartOne	安德鲁·卡特	What are you gonna do?	你能怎么样？
+D2_GEN_TherapySessionPartOne_WESKR_007	团体治疗/D2_GEN_TherapySessionPartOne	阿诺德·韦斯克	I have asked you politely—	我已经礼貌地请你——
+D2_GEN_TherapySessionPartOne_QUNZL_010	团体治疗/D2_GEN_TherapySessionPartOne	奎泽尔医生	Everyone!	各位！
+D2_GEN_TherapySessionPartOne_QUNZL_013	团体治疗/D2_GEN_TherapySessionPartOne	奎泽尔医生	I'd like to introduce you to our new friend.	我想向你们介绍一位新朋友。
+D2_GEN_TherapySessionPartOne_QUNZL_015	团体治疗/D2_GEN_TherapySessionPartOne	奎泽尔医生	This is Mr. Malone.	这位是马龙先生。
+D2_GEN_TherapySessionPartOne_QUNZL_020	团体治疗/D2_GEN_TherapySessionPartOne	奎泽尔医生	Mr. Malone, please.	马龙先生，请进。
+D2_GEN_TherapySessionPartOne_QUNZL_025	团体治疗/D2_GEN_TherapySessionPartOne	奎泽尔医生	Take a seat.	坐下吧。
+D2_GEN_TherapySessionPartOne_QUNZL_030	团体治疗/D2_GEN_TherapySessionPartOne	奎泽尔医生	What we do here is rehabilitation through better understanding of the Shadow.	我们在这里做的，是通过更好地理解“暗影”来康复。
+D2_GEN_TherapySessionPartOne_QUNZL_040	团体治疗/D2_GEN_TherapySessionPartOne	奎泽尔医生	Our Shadow is...	我们的暗影是……
+D2_GEN_TherapySessionPartOne_QUNZL_045	团体治疗/D2_GEN_TherapySessionPartOne	奎泽尔医生	...a blind spot in our psyche.	……我们心灵中的盲点。
+D2_GEN_TherapySessionPartOne_CRANE_050	团体治疗/D2_GEN_TherapySessionPartOne	克莱恩医生	Not exactly.	不完全对。
+D2_GEN_TherapySessionPartOne_CRANE_053	团体治疗/D2_GEN_TherapySessionPartOne	克莱恩医生	Our Shadow consists of our unconscious fears, shame, and desires...	我们的暗影由潜意识中的恐惧，羞耻和欲望组成……
+D2_GEN_TherapySessionPartOne_CRANE_055	团体治疗/D2_GEN_TherapySessionPartOne	克莱恩医生	...that we project onto others.	……我们把它投射到别人身上。
+D2_GEN_TherapySessionPartOne_QUNZL_060	团体治疗/D2_GEN_TherapySessionPartOne	奎泽尔医生	I was getting to that part.	我正要讲到这里。
+D2_GEN_TherapySessionPartOne_QUNZL_070	团体治疗/D2_GEN_TherapySessionPartOne	奎泽尔医生	The Shadow is often rooted in our early development.	暗影往往植根于我们的早期成长。
+D2_GEN_TherapySessionPartOne_QUNZL_075	团体治疗/D2_GEN_TherapySessionPartOne	奎泽尔医生	Mr. Malone, tell us about your childhood.	马龙先生，跟我们讲讲你的童年吧。
+D2_GEN_TherapySessionPartOne_MATCH_080	团体治疗/D2_GEN_TherapySessionPartOne	马龙	My childhood...	我的童年……
+D2_GEN_TherapySessionPartOne_MATCH_081	团体治疗/D2_GEN_TherapySessionPartOne	马龙	All right.	好吧。
+D2_GEN_TherapySessionPartOne_MATCH_082	团体治疗/D2_GEN_TherapySessionPartOne	马龙	My parents were both murdered in front of me when I was a kid.	我还是孩子的时候，父母都在我面前被人杀了。
+D2_GEN_TherapySessionPartOne_MATCH_084	团体治疗/D2_GEN_TherapySessionPartOne	马龙	I saw it.	我亲眼看见的。
+D2_GEN_TherapySessionPartOne_MATCH_085	团体治疗/D2_GEN_TherapySessionPartOne	马龙	I couldn't stop it.	我阻止不了。
+D2_GEN_TherapySessionPartOne_MATCH_086	团体治疗/D2_GEN_TherapySessionPartOne	马龙	I froze.	我僵住了。
+D2_GEN_TherapySessionPartOne_MATCH_087	团体治疗/D2_GEN_TherapySessionPartOne	马龙	And they never caught the guy who did it.	他们一直没有抓到凶手。
+D2_GEN_TherapySessionPartOne_QUNZL_120	团体治疗/D2_GEN_TherapySessionPartOne	奎泽尔医生	Oh, my dear.	哦，亲爱的。
+D2_GEN_TherapySessionPartOne_QUNZL_123	团体治疗/D2_GEN_TherapySessionPartOne	奎泽尔医生	I'm so sorry, I...	我真的很难过，我……
+D2_GEN_TherapySessionPartOne_QUNZL_125	团体治疗/D2_GEN_TherapySessionPartOne	奎泽尔医生	I feel sick in my soul for you.	我打心底里为你心痛。
+D2_GEN_TherapySessionPartOne_CRANE_130	团体治疗/D2_GEN_TherapySessionPartOne	克莱恩医生	That's it?	就这样？
+D2_GEN_TherapySessionPartOne_CRANE_140	团体治疗/D2_GEN_TherapySessionPartOne	克莱恩医生	The subject has no use for your feelings, doctor.	受试者不需要你的感受，医生。
+D2_GEN_TherapySessionPartOne_CRANE_145	团体治疗/D2_GEN_TherapySessionPartOne	克莱恩医生	He needs a clinical diagnosis, not a bleeding heart!	他需要的是临床诊断，不是滥发善心！
+D2_GEN_TherapySessionPartOne_QUNZL_150	团体治疗/D2_GEN_TherapySessionPartOne	奎泽尔医生	Aren't you supposed to be quietly observing?	你不是应该安安静静地观察吗？
+D2_GEN_TherapySessionPartOne_QUNZL_155	团体治疗/D2_GEN_TherapySessionPartOne	奎泽尔医生	Keep your comments to yourself, Craniac!	把你的评论咽回去吧，克莱“癫”！
+D2_GEN_TherapySessionPartOne_CRANE_190	团体治疗/D2_GEN_TherapySessionPartOne	克莱恩医生	I am here to supervise this clown car—	我是来监督这个马戏班子的——
+D2_GEN_TherapySessionPartOne_BetweenMATCHESlines80and81_QUNZL_081	团体治疗/D2_GEN_TherapySessionPartOne_BetweenMATCHESlines80and81	奎泽尔医生	...Mmm.	……嗯。
+D2_GEN_TherapySessionPartTwo_CHILL_010	团体治疗/D2_GEN_TherapySessionPartTwo	乔	My parents would fight all the time!	我父母整天吵架！
+D2_GEN_TherapySessionPartTwo_CHILL_020	团体治疗/D2_GEN_TherapySessionPartTwo	乔	They'd rage at each other.	他们互相大吼大叫。
+D2_GEN_TherapySessionPartTwo_CHILL_023	团体治疗/D2_GEN_TherapySessionPartTwo	乔	Then at me.	然后就冲我来。
+D2_GEN_TherapySessionPartTwo_CHILL_025	团体治疗/D2_GEN_TherapySessionPartTwo	乔	"I called it ""prize fighting"" 'cause... I always got the belt."	我管那叫“拳王赛”，因为……腰带总是归我。
+D2_GEN_TherapySessionPartTwo_CHILL_030	团体治疗/D2_GEN_TherapySessionPartTwo	乔	Seven years old.	那时我七岁。
+D2_GEN_TherapySessionPartTwo_CHILL_035	团体治疗/D2_GEN_TherapySessionPartTwo	乔	Couldn't defend myself.	我没法保护自己。
+D2_GEN_TherapySessionPartTwo_CHILL_040	团体治疗/D2_GEN_TherapySessionPartTwo	乔	I did some awful things over the years...	这些年来，我做过一些可怕的事……
+D2_GEN_TherapySessionPartTwo_CHILL_045	团体治疗/D2_GEN_TherapySessionPartTwo	乔	...to get back at them.	……就为了报复他们。
+D2_GEN_TherapySessionPartTwo_CHILL_050	团体治疗/D2_GEN_TherapySessionPartTwo	乔	Your Shadow never leaves you.	你的暗影永远不会离开你。
+D2_GEN_TherapySessionPartTwo_CHILL_053	团体治疗/D2_GEN_TherapySessionPartTwo	乔	You wrestle with it all the time.	你一直在和它搏斗。
+D2_GEN_TherapySessionPartTwo_CHILL_055	团体治疗/D2_GEN_TherapySessionPartTwo	乔	But you can learn to co-exist.	但你可以学会与它共存。
+D2_GEN_TherapySessionPartTwo_QUNZL_060	团体治疗/D2_GEN_TherapySessionPartTwo	奎泽尔医生	Thank you, Joe.	谢谢你，乔。
+D2_GEN_TherapySessionPartTwo_QUNZL_065	团体治疗/D2_GEN_TherapySessionPartTwo	奎泽尔医生	That was beautiful.	说得太好了。
+D2_GEN_TherapySessionPartTwo_QUNZL_070	团体治疗/D2_GEN_TherapySessionPartTwo	奎泽尔医生	Arnold.	阿诺德。
+D2_GEN_TherapySessionPartTwo_QUNZL_073	团体治疗/D2_GEN_TherapySessionPartTwo	奎泽尔医生	Let's talk about the dummy.	我们来谈谈那个木偶吧。
+D2_GEN_TherapySessionPartTwo_QUNZL_075	团体治疗/D2_GEN_TherapySessionPartTwo	奎泽尔医生	Wasn't that Mr. Donnegan's?	那不是唐尼根先生的吗？
+D2_GEN_TherapySessionPartTwo_WESKR_080	团体治疗/D2_GEN_TherapySessionPartTwo	阿诺德·韦斯克	This is Woody.	这是伍迪。
+D2_GEN_TherapySessionPartTwo_WESKR_085	团体治疗/D2_GEN_TherapySessionPartTwo	阿诺德·韦斯克	We're best friends.	我们是最好的朋友。
+D2_GEN_TherapySessionPartTwo_WOODY_090	团体治疗/D2_GEN_TherapySessionPartTwo	伍迪（韦斯克的木偶）	"""Friends?!"""	“朋友？！”
+D2_GEN_TherapySessionPartTwo_WOODY_093	团体治疗/D2_GEN_TherapySessionPartTwo	伍迪（韦斯克的木偶）	We just met, Four Eyes!	咱们才刚认识，四眼仔！
+D2_GEN_TherapySessionPartTwo_WOODY_095	团体治疗/D2_GEN_TherapySessionPartTwo	伍迪（韦斯克的木偶）	And you're far too clingy for me!	而且你太黏人了，我可受不了！
+D2_GEN_TherapySessionPartTwo_QUNZL_100	团体治疗/D2_GEN_TherapySessionPartTwo	奎泽尔医生	Woody? Woody, let Arnold speak first.	伍迪？伍迪，让阿诺德先说。
+D2_GEN_TherapySessionPartTwo_CRANE_110	团体治疗/D2_GEN_TherapySessionPartTwo	克莱恩医生	You're addressing the doll now?	你现在都跟玩偶说话了？
+D2_GEN_TherapySessionPartTwo_CRANE_115	团体治疗/D2_GEN_TherapySessionPartTwo	克莱恩医生	I'm putting an end to this!	我要终止这场闹剧！
+D2_GEN_TherapySessionPartTwo_WOODY_120	团体治疗/D2_GEN_TherapySessionPartTwo	伍迪（韦斯克的木偶）	Keep your mitts off me!	把你的脏手从我身上拿开！
+D2_GEN_TherapySessionPartTwo_CRANE_130	团体治疗/D2_GEN_TherapySessionPartTwo	克莱恩医生	Hand over the doll, you feeble-minded worm!	把玩偶交出来，你这低能的蠕虫！
+D2_GEN_TherapySessionPartTwo_WOODY_135	团体治疗/D2_GEN_TherapySessionPartTwo	伍迪（韦斯克的木偶）	Pencil-neck!	豆芽脖子！
+D2_GEN_TherapySessionPartTwo_QUNZL_140	团体治疗/D2_GEN_TherapySessionPartTwo	奎泽尔医生	Where are you taking him?!	你要把他带到哪去？！
+D2_GEN_TherapySessionPartTwo_CRANE_150	团体治疗/D2_GEN_TherapySessionPartTwo	克莱恩医生	To a more structured clinical environment!	带到更有章法的临床环境去！
+D2_GEN_TherapySessionPartTwo_QUNZL_170	团体治疗/D2_GEN_TherapySessionPartTwo	奎泽尔医生	Is that where you took Mr. Yamashiro?!	你也是把山城先生带到那里去了吗？！
+D2_GEN_TherapySessionPartTwo_QUNZL_180	团体治疗/D2_GEN_TherapySessionPartTwo	奎泽尔医生	Is that where you took the other inmates?!	你也是把其他囚犯带到那里去了吗？！
+D2_GEN_TherapySessionPartTwo_QUNZL_190	团体治疗/D2_GEN_TherapySessionPartTwo	奎泽尔医生	Ugh!	呃！
+D2_GEN_TherapySessionPartTwo_ANDCA_200	团体治疗/D2_GEN_TherapySessionPartTwo	安德鲁·卡特	Nice kumbaya, Doc.	真是温馨和睦啊，医生。
+D2_GEN_TherapySessionOver_QUNZL_010	团体治疗/D2_GEN_TherapySessionOver	奎泽尔医生	Today's session was a total failure!	今天的治疗彻底失败了！
+D2_GEN_TherapySessionOver_CHILL_020	团体治疗/D2_GEN_TherapySessionOver	乔	I got a long list of regrets Doc, but coming here ain't one of them.	我后悔的事能列一长串，医生，但来这里可不在里面。
+D2_GEN_TherapySessionOver_QUNZL_030	团体治疗/D2_GEN_TherapySessionOver	奎泽尔医生	Thanks, Joe.	谢谢你，乔。
+D2_GEN_TherapySessionOver_QUNZL_040	团体治疗/D2_GEN_TherapySessionOver	奎泽尔医生	You know, Mr. Malone here joined today because of you.	你知道吗，这位马龙先生今天就是因为你才来的。
+D2_GEN_TherapySessionOver_CHILL_043	团体治疗/D2_GEN_TherapySessionOver	乔	Hm?	嗯？
+D2_GEN_TherapySessionOver_QUNZL_045	团体治疗/D2_GEN_TherapySessionOver	奎泽尔医生	I think there's a lot you could teach him.	我想，你有很多东西可以教他。
+D2_GEN_TherapySessionOver_QUNZL_050	团体治疗/D2_GEN_TherapySessionOver	奎泽尔医生	I'll leave you two alone.	我让你们俩单独聊吧。
+D2_GEN_PassageConvo_CHILL_010	乔的委托/D2_GEN_PassageConvo	乔	This is a shortcut I use when moving around items of a legally questionable nature.	我搬运一些法律上说不太清楚的东西时，就抄这条近路。
+D2_GEN_PassageConvo_MATCH_020	乔的委托/D2_GEN_PassageConvo	马龙	So is this all contraband?	那这些全是违禁品？
+D2_GEN_PassageConvo_CHILL_030	乔的委托/D2_GEN_PassageConvo	乔	Nah. Most of it is aboveboard.	不是。大部分都是合法的。
+D2_GEN_PassageConvo_MATCH_040	乔的委托/D2_GEN_PassageConvo	马龙	What, you don't throw anything away?	怎么，你什么都舍不得扔？
+D2_GEN_PassageConvo_CHILL_050	乔的委托/D2_GEN_PassageConvo	乔	I threw my life away, kid.	我扔掉的是自己的人生，孩子。
+D2_GEN_PassageConvo_CHILL_053	乔的委托/D2_GEN_PassageConvo	乔	But yeah.	不过也对。
+D2_GEN_PassageConvo_CHILL_057	乔的委托/D2_GEN_PassageConvo	乔	Nowadays, I’m a bit of pack rat.	现在啊，我有点像只囤东西的老鼠。
+D2_GEN_PassageConvo_CHILL_060	乔的委托/D2_GEN_PassageConvo	乔	So what's on your mind?	那么，你有什么事？
+D2_GEN_PassageConvo_MATCH_070	乔的委托/D2_GEN_PassageConvo	马龙	I need to get to Death Row.	我得去死囚区。
+D2_GEN_PassageConvo_CHILL_080	乔的委托/D2_GEN_PassageConvo	乔	I see...	我明白了……
+D2_GEN_PassageConvo_CHILL_090	乔的委托/D2_GEN_PassageConvo	乔	You should get yourself fitted for a pine overcoat first.	那你该先给自己量一口松木棺材。
+D2_GEN_PassageConvo_MATCH_100	乔的委托/D2_GEN_PassageConvo	马龙	I'm not looking to die there, just visit.	我不是去送死，只是去看看。
+D2_GEN_PassageConvo_CHILL_110	乔的委托/D2_GEN_PassageConvo	乔	I don't think you understand the function of Death Row.	我看你没弄懂死囚区是干什么用的。
+D2_GEN_PassageConvo_CHILL_113	乔的委托/D2_GEN_PassageConvo	乔	In any case...	总之……
+D2_GEN_PassageConvo_CHILL_117	乔的委托/D2_GEN_PassageConvo	乔	...you'll need an access code just to get through the front door.	……光是要进正门，你就得有门禁密码。
+D2_GEN_PassageConvo_MATCH_120	乔的委托/D2_GEN_PassageConvo	马龙	Great, an access code.	好极了，还要门禁密码。
+D2_GEN_PassageConvo_MATCH_125	乔的委托/D2_GEN_PassageConvo	马龙	You got one?	你有吗？
+D2_GEN_PassageConvo_CHILL_130	乔的委托/D2_GEN_PassageConvo	乔	Nah.	没有。
+D2_GEN_PassageConvo_CHILL_133	乔的委托/D2_GEN_PassageConvo	乔	This ain't small potatoes.	这可不是小事。
+D2_GEN_PassageConvo_CHILL_137	乔的委托/D2_GEN_PassageConvo	乔	If you want an access code, you'll have to do something for me.	想要门禁密码，你就得替我办件事。
+D2_GEN_PassageConvo_MATCH_140	乔的委托/D2_GEN_PassageConvo	马龙	Name it.	你说。
+D2_GEN_PassageConvo_CHILL_150	乔的委托/D2_GEN_PassageConvo	乔	Head through this door.	从这扇门出去。
+D2_GEN_PassageConvo_CHILL_160	乔的委托/D2_GEN_PassageConvo	乔	We'll talk around front.	咱们到前面谈。
+D2_GEN_CommisaryConvo_CHILL_010	乔的委托/D2_GEN_CommisaryConvo	乔	I run a side hustle, as you're well aware.	我做点副业，这你也很清楚。
+D2_GEN_CommisaryConvo_CHILL_013	乔的委托/D2_GEN_CommisaryConvo	乔	It just so happens that I have a package for someone.	正好我手头有个包裹要给人。
+D2_GEN_CommisaryConvo_CHILL_017	乔的委托/D2_GEN_CommisaryConvo	乔	Needs to be delivered.	得有人送去。
+D2_GEN_CommisaryConvo_MATCH_020	乔的委托/D2_GEN_CommisaryConvo	马龙	Sounds easy enough.	听起来挺简单。
+D2_GEN_CommisaryConvo_CHILL_030	乔的委托/D2_GEN_CommisaryConvo	乔	Look... I'll help you.	听着……我会帮你。
+D2_GEN_CommisaryConvo_CHILL_040	乔的委托/D2_GEN_CommisaryConvo	乔	But I gotta know...	但我得知道……
+D2_GEN_CommisaryConvo_CHILL_050	乔的委托/D2_GEN_CommisaryConvo	乔	...what the hell are you hoping to find in Death Row?	……你到底想在死囚区找什么？
+D2_GEN_CommisaryLightChoice_MATCH_010	乔的委托/D2_GEN_CommisaryLightChoice	马龙	The Chapel.	礼拜堂。
+D2_GEN_CommisaryLightChoice_MATCH_013	乔的委托/D2_GEN_CommisaryLightChoice	马龙	I'm looking to repent.	我想忏悔。
+D2_GEN_CommisaryLightChoice_MATCH_017	乔的委托/D2_GEN_CommisaryLightChoice	马龙	I hear they got a good confession booth there.	我听说那里的告解室不错。
+D2_GEN_CommisaryLightChoice_CHILL_020	乔的委托/D2_GEN_CommisaryLightChoice	乔	You really want to confess your sins, kid?	你真想忏悔自己的罪过，孩子？
+D2_GEN_CommisaryLightChoice_CHILL_030	乔的委托/D2_GEN_CommisaryLightChoice	乔	Stick with therapy.	还是去治疗吧。
+D2_GEN_CommisaryShadowChoice_MATCH_010	乔的委托/D2_GEN_CommisaryShadowChoice	马龙	The Rat King's army.	鼠王的军队。
+D2_GEN_CommisaryShadowChoice_MATCH_013	乔的委托/D2_GEN_CommisaryShadowChoice	马龙	I want to join.	我想加入。
+D2_GEN_CommisaryShadowChoice_MATCH_017	乔的委托/D2_GEN_CommisaryShadowChoice	马龙	I hear they sign up new recruits there.	我听说他们在那里招新人。
+D2_GEN_CommisaryShadowChoice_CHILL_020	乔的委托/D2_GEN_CommisaryShadowChoice	乔	You really want to fall in with that evil bastard?	你真想跟那个邪恶的混蛋搅在一起？
+D2_GEN_CommisaryShadowChoice_CHILL_030	乔的委托/D2_GEN_CommisaryShadowChoice	乔	I pegged you for better.	我还以为你不是那种人。
+D2_GEN_CommissaryConvoContd_CHILL_010	乔的委托/D2_GEN_CommissaryConvoContd	乔	Well...	好吧……
+D2_GEN_CommissaryConvoContd_CHILL_015	乔的委托/D2_GEN_CommissaryConvoContd	乔	Assuming you're serious about this...	如果你是认真的……
+D2_GEN_CommissaryConvoContd_CHILL_020	乔的委托/D2_GEN_CommissaryConvoContd	乔	...go find an inmate named Bird.	……就去找一个叫伯德的囚犯。
+D2_GEN_CommissaryConvoContd_CHILL_022	乔的委托/D2_GEN_CommissaryConvoContd	乔	He'll be in the Yard.	他应该在放风场。
+D2_GEN_CommissaryConvoContd_CHILL_023	乔的委托/D2_GEN_CommissaryConvoContd	乔	Give Bird this package in exchange for a bundle of cash.	把这个包裹给伯德，换一捆现金回来。
+D2_GEN_CommissaryConvoContd_CHILL_025	乔的委托/D2_GEN_CommissaryConvoContd	乔	But don't be a hero!	但别逞英雄！
+D2_GEN_CommissaryConvoContd_CHILL_030	乔的委托/D2_GEN_CommissaryConvoContd	乔	And don't resort to violence.	也别动用暴力。
+D2_GEN_CommissaryConvoContd_CHILL_040	乔的委托/D2_GEN_CommissaryConvoContd	乔	Trust me.	相信我。
+D2_GEN_CommissaryConvoContd_CHILL_045	乔的委托/D2_GEN_CommissaryConvoContd	乔	That's an alley you don't wanna go down.	那是一条你不会想走进去的巷子。
+D2_GEN_CommissaryConvoContd_MATCH_050	乔的委托/D2_GEN_CommissaryConvoContd	马龙	I’ll do my best, Joe.	我尽力，乔。
+D2_GEN_CommissaryConvoContd_CHILL_060	乔的委托/D2_GEN_CommissaryConvoContd	乔	Once you get the cash, meet me back here.	你拿到钱之后，回这里来找我。
+D2_GEN_CommissaryConvoContd_CHILL_070	乔的委托/D2_GEN_CommissaryConvoContd	乔	You hold up your end...	你那边办妥了……
+D2_GEN_CommissaryConvoContd_CHILL_080	乔的委托/D2_GEN_CommissaryConvoContd	乔	...and I'll get you that Death Row access code.	……我就给你弄到死囚区的门禁密码。
+D2_GEN_CommissaryConvoContd_CHILL_090	乔的委托/D2_GEN_CommissaryConvoContd	乔	Get outta here.	快走吧。
+D2_GEN_CommissaryConvoContd_CHILL_100	乔的委托/D2_GEN_CommissaryConvoContd	乔	Go.	去吧。
+D2_GEN_CommissaryConvoConcludes_MATCH_010	乔的委托/D2_GEN_CommissaryConvoConcludes	马龙	Well that's...progress.	嗯，这也算……有进展。
+D2_GEN_CommissaryConvoConcludes_MATCH_020	乔的委托/D2_GEN_CommissaryConvoConcludes	马龙	Deliver this package for Joe, and I'll have my way into Death Row.	替乔送完这个包裹，我就有办法进死囚区了。
+D2_GEN_CommissaryConvoConcludes_MATCH_030	乔的委托/D2_GEN_CommissaryConvoConcludes	马龙	With a little luck Otis Flannegan left something there.	运气好的话，奥蒂斯·弗兰尼根应该在那里留下了点什么。
+D2_GEN_CommissaryConvoSftLck_CHILL_010	乔的委托/D2_GEN_CommissaryConvoSftLck	乔	Measure for measure, kid. You help me, I help you.	有来有往，孩子。你帮我，我帮你。
+D2_GEN_CommissaryConvoSftLck_CHILL_020	乔的委托/D2_GEN_CommissaryConvoSftLck	乔	Got a job for you, Malone!	有个活给你，马龙！
+D2_GEN_CommissaryConvoSftLck_MATCH_030	乔的委托/D2_GEN_CommissaryConvoSftLck	马龙	I gotta play ball. Better hear him out.	我得配合他。最好听他说完。
+D2_YRD_ExchangeContraband_GymReminder_MATCH_010	为伯德送包裹/D2_YRD_ExchangeContraband_GymReminder	马龙	Joe said I could find Bird at the gym.	乔说我能在健身房找到伯德。
+D2_YRD_ExchangeContraband_GymReminder_MATCH_020	为伯德送包裹/D2_YRD_ExchangeContraband_GymReminder	马龙	The gym's in the Yard. Bird's there.	健身房在放风场。伯德在那里。
+D2_YRD_ExchangeContraband_BBallCourtReminder_MATCH_010	为伯德送包裹/D2_YRD_ExchangeContraband_BBallCourtReminder	马龙	Time to find Bird.	该去找伯德了。
+D2_YRD_ExchangeContraband_BBallCourtReminder_MATCH_020	为伯德送包裹/D2_YRD_ExchangeContraband_BBallCourtReminder	马龙	I'll check the gym.	我去健身房看看。
+D2_YRD_ExchangeContraband_BBallCourtReminder2_MATCH_010	为伯德送包裹/D2_YRD_ExchangeContraband_BBallCourtReminder2	马龙	I need to get this package to Bird.	我得把这个包裹交给伯德。
+D2_YRD_ExchangeContraband_BBallCourtReminder2_MATCH_020	为伯德送包裹/D2_YRD_ExchangeContraband_BBallCourtReminder2	马龙	Joe said he's in the gym.	乔说他在健身房。
+D2_YRD_PackageDelivery_FindBirdNudges_MATCH_010	为伯德送包裹/D2_YRD_PackageDelivery_FindBirdNudges	马龙	Gotta get this package to Bird.	得把这个包裹交给伯德。
+D2_YRD_PackageDelivery_FindBirdNudges_MATCH_020	为伯德送包裹/D2_YRD_PackageDelivery_FindBirdNudges	马龙	Bird better have the money.	伯德最好备好了钱。
+D2_YRD_PackageDelivery_FindBirdNudges_MATCH_030	为伯德送包裹/D2_YRD_PackageDelivery_FindBirdNudges	马龙	Once I make the drop off with Bird, I can get the Death Row code from Joe.	把东西交给伯德，我就能从乔那里拿到死囚区的密码。
+D2_YRD_ExchangeContraband_BirdProx_BIRDV_010	为伯德送包裹/D2_YRD_ExchangeContraband_BirdProx	伯德	Who the hell are you?	你是什么人？
+D2_YRD_ExchangeContraband_BirdInsideShortButtonPressA_ELLIO_010	为伯德送包裹/D2_YRD_ExchangeContraband_BirdInsideShortButtonPressA	埃利奥特	Got something for Bird? He's inside.	有东西给伯德？他在里面。
+D2_YRD_ExchangeContraband_BirdInsideShortButtonPressB_ELLIO_010	为伯德送包裹/D2_YRD_ExchangeContraband_BirdInsideShortButtonPressB	埃利奥特	Don't keep Bird waiting, fish.	别让伯德等着，菜鸟。
+D2_YRD_ExchangeContraband_BirdBeforeHandoff_MATCH_010	为伯德送包裹/D2_YRD_ExchangeContraband_BirdBeforeHandoff	马龙	Malone. I got a package for you from Joe.	马龙。乔有个包裹要我交给你。
+D2_YRD_ExchangeContraband_BirdBeforeHandoff_BIRDV_020	为伯德送包裹/D2_YRD_ExchangeContraband_BirdBeforeHandoff	伯德	Give it here.	拿过来。
+D2_YRD_ExchangeContraband_BirdAfterHandoff_BIRDV_010	为伯德送包裹/D2_YRD_ExchangeContraband_BirdAfterHandoff	伯德	Feels light. You playing games with me?	掂着有点轻。你跟我耍花样？
+D2_YRD_ExchangeContraband_BirdAfterHandoff_MATCH_020	为伯德送包裹/D2_YRD_ExchangeContraband_BirdAfterHandoff	马龙	No, no games. I'll just take your money and be on my way.	没有，没耍花样。我拿了你的钱就走。
+D2_YRD_ExchangeContraband_BirdAfterHandoff_BIRDV_030	为伯德送包裹/D2_YRD_ExchangeContraband_BirdAfterHandoff	伯德	I expected more. If Joe can't deliver, then I keep my money.	我要的不止这些。乔要是交不出货，那我的钱我就留着。
+D2_YRD_ExchangeContraband_BirdAfterHandoff_MATCH_040	为伯德送包裹/D2_YRD_ExchangeContraband_BirdAfterHandoff	马龙	Don't sound fair, Birdie.	这可不公平，小鸟。
+D2_YRD_ExchangeContraband_BirdAfterHandoff_BIRDV_050	为伯德送包裹/D2_YRD_ExchangeContraband_BirdAfterHandoff	伯德	Life isn't fair. You know, I was born in Peña Duro Prison.	人生就是不公平。你知道吗，我是在佩尼亚杜罗监狱出生的。
+D2_YRD_ExchangeContraband_BirdAfterHandoff_BIRDV_060	为伯德送包裹/D2_YRD_ExchangeContraband_BirdAfterHandoff	伯德	And you're gonna die in Blackgate.	而你会死在黑门监狱。
+D2_YRD_ExchangeContraband_BirdAfterHandoff_BIRDV_070	为伯德送包裹/D2_YRD_ExchangeContraband_BirdAfterHandoff	伯德	Break him.	废了他。
+D2_YRD_PackageDelivery_PocketSandNudgeA_MATCH_010	为伯德送包裹/D2_YRD_PackageDelivery_PocketSandNudgeA	马龙	Time to play dirty. Sand in the eyes.	该玩阴的了。往眼睛里撒沙子。
+D2_YRD_PackageDelivery_PocketSandNudgeB_MATCH_010	为伯德送包裹/D2_YRD_PackageDelivery_PocketSandNudgeB	马龙	I'll blind him with sand.	我用沙子迷他的眼。
+D2_YRD_PackageDelivery_PocketSandNudgeC_MATCH_010	为伯德送包裹/D2_YRD_PackageDelivery_PocketSandNudgeC	马龙	I can stun this guy...sand in the eyes.	我能让这家伙晕一下……往眼睛里撒沙子。
+D2_YRD_ExchangeContraband_BirdBrutalInt_MATCH_010	为伯德送包裹/D2_YRD_ExchangeContraband_BirdBrutalInt	马龙	Where's the money?	钱在哪？
+D2_YRD_ExchangeContraband_BirdBrutalInt_BIRDV_020	为伯德送包裹/D2_YRD_ExchangeContraband_BirdBrutalInt	伯德	To hell with you.	你见鬼去吧。
+D2_YRD_ExchangeContraband_BirdBrutalInt_MATCH_030	为伯德送包裹/D2_YRD_ExchangeContraband_BirdBrutalInt	马龙	Money. Now!	钱呢？快说！
+D2_YRD_ExchangeContraband_BirdBrutalInt_BIRDV_040	为伯德送包裹/D2_YRD_ExchangeContraband_BirdBrutalInt	伯德	It's behind a loose brick in the wall.	在墙上一块松动的砖后面。
+D2_YRD_ExchangeContraband_BirdBrutalInt_MATCH_050	为伯德送包裹/D2_YRD_ExchangeContraband_BirdBrutalInt	马龙	Heh. Nice birdie.	嘿。乖小鸟。
+D2_YRD_ExchangeContraband_BirdBrutalInt_MATCH_060	为伯德送包裹/D2_YRD_ExchangeContraband_BirdBrutalInt	马龙	I feel sorry for his cellmate.	我真同情他的室友。
+D2_YRD_ExchangeContraband_BirdBeatenShortButtonPressA_ELLIO_010	为伯德送包裹/D2_YRD_ExchangeContraband_BirdBeatenShortButtonPressA	埃利奥特	What happened to Bird?	伯德怎么了？
+D2_YRD_ExchangeContraband_BirdBeatenShortButtonPressB_ELLIO_010	为伯德送包裹/D2_YRD_ExchangeContraband_BirdBeatenShortButtonPressB	埃利奥特	What the hell did you do?	你到底干了什么？
+D2_YRD_PackageDelivery_CashPickup_MATCH_010	为伯德送包裹/D2_YRD_PackageDelivery_CashPickup	马龙	Job's done.	活干完了。
+D2_YRD_PackageDelivery_CashPickup_MATCH_020	为伯德送包裹/D2_YRD_PackageDelivery_CashPickup	马龙	I'll bring this back to Joe.	我把这个带回去给乔。
+D2_YRD_PackageDelivery_CashPickupNudges_MATCH_010	为伯德送包裹/D2_YRD_PackageDelivery_CashPickupNudges	马龙	Better get Joe his money and finish the job.	最好把钱给乔送去，把这活了结了。
+D2_YRD_PackageDelivery_CashPickupNudges_MATCH_020	为伯德送包裹/D2_YRD_PackageDelivery_CashPickupNudges	马龙	I need that Death Row access code from Joe.	我得从乔那里拿到死囚区的门禁密码。
+D2_YRD_PackageDelivery_CashPickupNudges_MATCH_030	为伯德送包裹/D2_YRD_PackageDelivery_CashPickupNudges	马龙	Once I pay Joe, I'll have the code to Death Row.	把钱交给乔，我就能拿到死囚区的密码。
+D2_YRD_PackageDelivery_CashPickupNudges_MATCH_040	为伯德送包裹/D2_YRD_PackageDelivery_CashPickupNudges	马龙	I need the code to Death Row. I'll get Joe his money now and investigate the crime scene tonight.	我需要死囚区的密码。我现在就把乔的钱给他，今晚去调查犯罪现场。
+D2_YRD_ExchangeContraband_CashReminder_MATCH_010	为伯德送包裹/D2_YRD_ExchangeContraband_CashReminder	马龙	I need to grab that cash.	我得去拿那笔钱。
+D2_YRD_ExchangeContraband_CashReminder_MATCH_020	为伯德送包裹/D2_YRD_ExchangeContraband_CashReminder	马龙	Bird said the money's behind a loose brick in the wall.	伯德说钱在墙上一块松动的砖后面。
+D2_GEN_CommisaryReturnWithoutMoney_CHILL_010	为伯德送包裹/D2_GEN_CommisaryReturnWithoutMoney	乔	Malone.	马龙。
+D2_GEN_CommisaryReturnWithoutMoney_CHILL_013	为伯德送包裹/D2_GEN_CommisaryReturnWithoutMoney	乔	Back again.	又回来了。
+D2_GEN_CommisaryReturnWithoutMoney_CHILL_017	为伯德送包裹/D2_GEN_CommisaryReturnWithoutMoney	乔	Got what we talked about?	咱们说好的东西拿到了？
+D2_GEN_CommisaryReturnWithoutMoney_MATCH_020	为伯德送包裹/D2_GEN_CommisaryReturnWithoutMoney	马龙	Not yet.	还没有。
+D2_GEN_CommisaryReturnWithoutMoney_CHILL_030	为伯德送包裹/D2_GEN_CommisaryReturnWithoutMoney	乔	What's this, a social visit?	那这是什么，来串门的？
+D2_GEN_CommisaryReturnWithoutMoney_CHILL_040	为伯德送包裹/D2_GEN_CommisaryReturnWithoutMoney	乔	Come back when you get the money from Bird.	你从伯德那里拿到钱再来。
+D2_GEN_CommisaryReturnWithMoney_MATCH_010	为伯德送包裹/D2_GEN_CommisaryReturnWithMoney	马龙	I got your money.	你的钱我拿到了。
+D2_GEN_CommisaryReturnWithMoney_CHILL_020	为伯德送包裹/D2_GEN_CommisaryReturnWithMoney	乔	Is that your blood or someone else's?	那是你的血，还是别人的？
+D2_GEN_CommisaryReturnWithMoney_MATCH_030	为伯德送包裹/D2_GEN_CommisaryReturnWithMoney	马龙	It was a group effort.	大家都出了一份力。
+D2_GEN_CommisaryReturnWithMoney_CHILL_040	为伯德送包裹/D2_GEN_CommisaryReturnWithMoney	乔	I told you not to get rough with him.	我告诉过你，别对他动粗。
+D2_GEN_CommisaryReturnWithMoney_MATCH_050	为伯德送包裹/D2_GEN_CommisaryReturnWithMoney	马龙	Yeah, well, I had no choice.	是啊，可我没得选。
+D2_GEN_CommisaryReturnWithMoney_CHILL_060	为伯德送包裹/D2_GEN_CommisaryReturnWithMoney	乔	We always have a choice, kid.	我们总是有得选的，孩子。
+D2_GEN_CommisaryReturnWithMoney_CHILL_065	为伯德送包裹/D2_GEN_CommisaryReturnWithMoney	乔	Here.	给。
+D2_GEN_CommisaryReturnWithMoney_CHILL_070	为伯德送包裹/D2_GEN_CommisaryReturnWithMoney	乔	Your cut of the profits from the delivery.	这次送货，你应得的那份。
+D2_GEN_CommisaryReturnWithMoney_MATCH_080	为伯德送包裹/D2_GEN_CommisaryReturnWithMoney	马龙	And the access code?	门禁密码呢？
+D2_GEN_CommisaryReturnWithMoney_CHILL_095	为伯德送包裹/D2_GEN_CommisaryReturnWithMoney	乔	It changes in the morning, so do what you have to do before then.	早上就会换，所以你要做什么就趁早。
+D2_GEN_CommisaryReturnWithMoney_MATCH_100	为伯德送包裹/D2_GEN_CommisaryReturnWithMoney	马龙	Thanks.	谢谢。
+D2_GEN_CommisaryReturnWithMoney_CHILL_110	为伯德送包裹/D2_GEN_CommisaryReturnWithMoney	乔	Don't thank me.	别谢我。
+D2_GEN_CommisaryReturnWithMoney_CHILL_120	为伯德送包裹/D2_GEN_CommisaryReturnWithMoney	乔	You did good work...	你干得不错……
+D2_GEN_CommisaryReturnWithMoney_CHILL_130	为伯德送包裹/D2_GEN_CommisaryReturnWithMoney	乔	...apart from the violence.	……除了动手那部分。
+D2_GEN_CommisaryReturnWithMoney_CHILL_140	为伯德送包裹/D2_GEN_CommisaryReturnWithMoney	乔	Stop by any time if you want another job.	你还想接活的话，随时过来。
+N2_ANY_VicSageRadioBroadcast_AnarkyInterview_VSAGE_010	维克·塞奇的电台/N2_ANY_VicSageRadioBroadcast_AnarkyInterview	维克·塞奇	And we’re back on “Ask the Question.” I’m Vic Sage, continuing a stimulating discussion with our regular caller Lonnie, who, as usual, is bogged down with his crusade against the one percent.	欢迎回到“提出疑问”。我是维克·塞奇，正和我们的常客朗尼继续一场发人深省的讨论，他一如既往，深陷在讨伐那百分之一富人的征战里。
+N2_ANY_VicSageRadioBroadcast_AnarkyInterview_ANRKY_020	维克·塞奇的电台/N2_ANY_VicSageRadioBroadcast_AnarkyInterview	安纳奇	You said it yourself, Vic. The Rat attacks are false flag operations.	你自己也说过，维克。鼠帮的袭击是假旗行动。
+N2_ANY_VicSageRadioBroadcast_AnarkyInterview_ANRKY_030	维克·塞奇的电台/N2_ANY_VicSageRadioBroadcast_AnarkyInterview	安纳奇	Who benefits from these fools thinking that going to prison is a revolutionary act? Bruce Wayne, Kate Kane, the Elliots, the Cobblepots…the rich.	那帮傻瓜以为坐牢就是革命行动，得利的是谁？布鲁斯·韦恩，凯特·凯恩，埃利奥特家族，科波特家族……有钱人。
+N2_ANY_VicSageRadioBroadcast_AnarkyInterview_ANRKY_040	维克·塞奇的电台/N2_ANY_VicSageRadioBroadcast_AnarkyInterview	安纳奇	Obviously, one of them’s your Rat King.	显然，他们当中有一个就是你要找的鼠王。
+N2_ANY_VicSageRadioBroadcast_AnarkyInterview_VSAGE_050	维克·塞奇的电台/N2_ANY_VicSageRadioBroadcast_AnarkyInterview	维克·塞奇	I’m not saying Gotham’s first families are angels. I think my reporting on the secret cabal running Gotham makes that clear.	我可没说哥谭的豪门望族是天使。我想，我对幕后操纵哥谭的秘密集团所做的报道，已经说得很清楚了。
+N2_ANY_VicSageRadioBroadcast_AnarkyInterview_VSAGE_060	维克·塞奇的电台/N2_ANY_VicSageRadioBroadcast_AnarkyInterview	维克·塞奇	The beach on Founder’s Island has fewer shells than Wayne Enterprises. Any number of Gotham’s power mongers and control freaks could be your Rat King.	创始人岛海滩上的贝壳，还没韦恩企业的空壳公司多。哥谭有的是玩弄权力的人和控制狂，哪一个都可能是你说的鼠王。
+N2_ANY_VicSageRadioBroadcast_AnarkyInterview_ANRKY_070	维克·塞奇的电台/N2_ANY_VicSageRadioBroadcast_AnarkyInterview	安纳奇	Like that new Commissioner? Gordon?	比如那个新局长？戈登？
+N2_ANY_VicSageRadioBroadcast_AnarkyInterview_VSAGE_080	维克·塞奇的电台/N2_ANY_VicSageRadioBroadcast_AnarkyInterview	维克·塞奇	Gordon’s too much of a masochist. The new guy running Blackgate, though? Pure sadist.	戈登太爱受虐了。不过，管理黑门监狱的那个新人？彻头彻尾的虐待狂。
+N2_ANY_VicSageRadioBroadcast_AnarkyInterview_VSAGE_090	维克·塞奇的电台/N2_ANY_VicSageRadioBroadcast_AnarkyInterview	维克·塞奇	And his head shrink, Crane, same deal. Don’t forget, greed’s a powerful motivator.	还有他的首席心理医生克莱恩，也一样。别忘了，贪婪是很强的动机。
+N2_ANY_VicSageRadioBroadcast_AnarkyInterview_VSAGE_100	维克·塞奇的电台/N2_ANY_VicSageRadioBroadcast_AnarkyInterview	维克·塞奇	Harvey Dent’s crusading for a second term. And with Falcone locked up, Tony Zucco’s primed to snuff out any small-time leftovers.	哈维·丹特正为连任四处征战。法尔科内进了监狱，托尼·祖科正准备把剩下的小鱼小虾一网打尽。
+N2_ANY_VicSageRadioBroadcast_AnarkyInterview_ANRKY_110	维克·塞奇的电台/N2_ANY_VicSageRadioBroadcast_AnarkyInterview	安纳奇	Vic, why not list the Gotham phone book while you’re at it?	维克，你干脆把哥谭的电话簿念一遍得了。
+N2_ANY_VicSageRadioBroadcast_AnarkyInterview_ANRKY_120	维克·塞奇的电台/N2_ANY_VicSageRadioBroadcast_AnarkyInterview	安纳奇	This might sound funny coming from me, but not everything is a conspiracy.	这话从我嘴里说出来也许好笑，但不是什么事都是阴谋。
+N2_ANY_VicSageRadioBroadcast_AnarkyInterview_ANRKY_130	维克·塞奇的电台/N2_ANY_VicSageRadioBroadcast_AnarkyInterview	安纳奇	I mean, you start from solid foundations, but then you take things too far. Like your Gotham illuminati and their zombie assassins—	我是说，你一开始还有理有据，后来就扯得太远了。就像你说的那个哥谭光明会，还有他们的僵尸刺客——
+N2_ANY_VicSageRadioBroadcast_AnarkyInterview_VSAGE_140	维克·塞奇的电台/N2_ANY_VicSageRadioBroadcast_AnarkyInterview	维克·塞奇	I never said they were zombies. They were pumped so full of drugs they kept coming after you shot them.	我从没说过他们是僵尸。他们体内灌满了药物，中了枪还会继续追你。
+N2_ANY_VicSageRadioBroadcast_AnarkyInterview_VSAGE_150	维克·塞奇的电台/N2_ANY_VicSageRadioBroadcast_AnarkyInterview	维克·塞奇	The GCPD’s redacted files spell it out, Lonnie. Now, I’m done being insulted by some...coward with a voice changer. No more questions from you, we're done.	GCPD那些涂黑的档案里写得明明白白，朗尼。好了，我不想再被一个……用变声器的懦夫侮辱了。你别再提问了，到此为止。

@@ -1,0 +1,451 @@
+id	scene	speaker	en	zh
+N4_BAT_DismantleBatcave_AlfredIntro_ALFRD_010	拆除蝙蝠洞/N4_BAT_DismantleBatcave_AlfredIntro	阿尔弗雷德	Said your goodbyes to Mr. Malone, sir?	您和马龙先生道过别了，先生？
+N4_BAT_DismantleBatcave_AlfredIntro_BATMN_020	拆除蝙蝠洞/N4_BAT_DismantleBatcave_AlfredIntro	蝙蝠侠	It was time.	是时候了。
+N4_BAT_DismantleBatcave_AlfredIntro_ALFRD_021	拆除蝙蝠洞/N4_BAT_DismantleBatcave_AlfredIntro	阿尔弗雷德	Harvey Dent left a message for Bruce Wayne, sir. Sounded urgent.	哈维·丹特给布鲁斯·韦恩留了言，先生。听起来很急。
+N4_BAT_DismantleBatcave_AlfredIntro_BATMN_022	拆除蝙蝠洞/N4_BAT_DismantleBatcave_AlfredIntro	蝙蝠侠	Play it.	放出来。
+N4_BAT_DismantleBatcave_HarveyVM_HARVY_010	拆除蝙蝠洞/N4_BAT_DismantleBatcave_AlfredIntro	哈维·丹特	Bruce, I know you're probably on a boat somewhere sunny right now, but you really need to call me.	布鲁斯，我知道你现在多半在某个阳光明媚的地方坐船，但你真的得给我回个电话。
+N4_BAT_DismantleBatcave_HarveyVM_HARVY_020	拆除蝙蝠洞/N4_BAT_DismantleBatcave_AlfredIntro	哈维·丹特	I’m about to head into a pre-trial hearing for this Blackgate...	我正要去参加一场审前听证，对象是黑门监狱的这个……
+N4_BAT_DismantleBatcave_HarveyVM_HARVY_030	拆除蝙蝠洞/N4_BAT_DismantleBatcave_AlfredIntro	哈维·丹特	...scumbag, and I was looking into his associates earlier and I, uh. I—	……人渣，我刚才在查他的同伙，然后我，呃。我——
+N4_BAT_DismantleBatcave_HarveyVM_HARVY_040	拆除蝙蝠洞/N4_BAT_DismantleBatcave_AlfredIntro	哈维·丹特	Brother, it's the craziest thing, and it's...I can't leave it in a message, so please...please, this time, call me back.	兄弟，这事太离奇了，而且……我不能在留言里说，所以拜托……拜托，这一次，给我回电话。
+N4_BAT_DismantleBatcave_AlfredIntro_BATMN_024	拆除蝙蝠洞/N4_BAT_DismantleBatcave_AlfredIntro	蝙蝠侠	Alfred, call him back.	阿尔弗雷德，给他回电话。
+N4_BAT_DismantleBatcave_AlfredIntro_ALFRD_025	拆除蝙蝠洞/N4_BAT_DismantleBatcave_AlfredIntro	阿尔弗雷德	I've tried, sir, but he seems to have left the hospital.	我试过了，先生，但他似乎已经离开医院。
+N4_BAT_DismantleBatcave_AlfredIntro_BATMN_026	拆除蝙蝠洞/N4_BAT_DismantleBatcave_AlfredIntro	蝙蝠侠	Transferred?	转院了？
+N4_BAT_DismantleBatcave_AlfredIntro_ALFRD_027	拆除蝙蝠洞/N4_BAT_DismantleBatcave_AlfredIntro	阿尔弗雷德	I'm afraid I'm not sure.	恐怕我不能确定。
+N4_BAT_DismantleBatcave_AlfredIntro_BATMN_030	拆除蝙蝠洞/N4_BAT_DismantleBatcave_AlfredIntro	蝙蝠侠	Look into it.	查一查。
+N4_BAT_DismantleBatcave_AlfredIntro_ALFRD_030	拆除蝙蝠洞/N4_BAT_DismantleBatcave_AlfredIntro	阿尔弗雷德	I received a call from Oracle while you were away. She discovered something on the tape sent to her via Dr. Thompkins. Perhaps you should call her back.	您不在的时候，我接到了神谕的电话。她在汤普金斯医生转交的那盘磁带里有所发现。或许您该给她回个电话。
+N4_BAT_DismantleBatcave_AlfredIntro_BATMN_040	拆除蝙蝠洞/N4_BAT_DismantleBatcave_AlfredIntro	蝙蝠侠	For now.	暂时吧。
+N4_BAT_DismantleBatcave_ButtonSoftlock_BATMN_010	拆除蝙蝠洞/N4_BAT_DismantleBatcave_ButtonSoftlock	蝙蝠侠	I should check in with Oracle.	我应该和神谕联系。
+N4_BAT_DismantleBatcave_ButtonSoftlockFifteenSecond_BATMN_010	拆除蝙蝠洞/N4_BAT_DismantleBatcave_ButtonSoftlockFifteenSecond	蝙蝠侠	Oracle has information about the tape. I should check in with her.	神谕有那盘磁带的消息。我应该和她联系。
+N4_BAT_DismantleBatcave_ButtonSoftlockThirtySecond_BATMN_010	拆除蝙蝠洞/N4_BAT_DismantleBatcave_ButtonSoftlockThirtySecond	蝙蝠侠	I should call Oracle about the tape I got from Otis.	我应该打给神谕，问问奥蒂斯给我的那盘磁带。
+N4_BAT_DismantleBatcave_CallOracale_BARBA_010	拆除蝙蝠洞/N4_BAT_DismantleBatcave_CallOracale	芭芭拉·戈登	Hey Batman, a tape showed up on my doorstep so I analyzed it.	嘿，蝙蝠侠，有盘磁带出现在我家门口，我就分析了一下。
+N4_BAT_DismantleBatcave_CallOracale_BARBA_020	拆除蝙蝠洞/N4_BAT_DismantleBatcave_CallOracale	芭芭拉·戈登	That voice, that's the Rat King right? Whoever he is, he was using some pretty old equipment, like 1950s, maybe even 40s stuff.	那个声音，就是鼠王对吧？不管他是谁，他用的设备相当老，像是五十年代，甚至可能是四十年代的东西。
+N4_BAT_DismantleBatcave_CallOracale_BARBA_030	拆除蝙蝠洞/N4_BAT_DismantleBatcave_CallOracale	芭芭拉·戈登	Oh, and get this...there was this metallic echo in there that I compared to some of the other recordings, and it perfectly matches the signature you get from the metal siding they used during World War II to make boats—	哦，你听听这个……里面有种金属回声，我拿它和别的录音比对，结果和二战时期造船用的金属壁板的特征完全吻合——
+N4_BAT_DismantleBatcave_CallOracale_BATMN_040	拆除蝙蝠洞/N4_BAT_DismantleBatcave_CallOracale	蝙蝠侠	Make boats. The ark Otis was talking about.	造船。奥蒂斯说的方舟。
+N4_BAT_DismantleBatcave_CallOracale_BARBA_050	拆除蝙蝠洞/N4_BAT_DismantleBatcave_CallOracale	芭芭拉·戈登	Right? I did some digging and found these old records referring to a dock beneath Blackgate. Decommissioned since the early 60s when the new landing was constructed.	对吧？我查了些资料，找到了这些旧记录，提到黑门监狱底下有个码头。六十年代初新码头建好之后，它就停用了。
+N4_BAT_DismantleBatcave_CallOracale_BARBA_060	拆除蝙蝠洞/N4_BAT_DismantleBatcave_CallOracale	芭芭拉·戈登	Oh, oh, and get this. The dock is directly beneath a cave below the cellblocks! I was trying to find out a way down there, but without more data—	哦，哦，还有呢。那个码头就在牢房区下方一个洞穴的正下面！我正想找一条下去的路，可是没有更多数据——
+N4_BAT_DismantleBatcave_CallOracale_BATMN_070	拆除蝙蝠洞/N4_BAT_DismantleBatcave_CallOracale	蝙蝠侠	I've got it. Thank you, Oracle.	我知道怎么走。谢谢你，神谕。
+N4_BAT_DismantleBatcave_CallOracale_BARBA_080	拆除蝙蝠洞/N4_BAT_DismantleBatcave_CallOracale	芭芭拉·戈登	You're...not hanging up on me?	你……不挂我电话？
+N4_BAT_DismantleBatcave_CallOracale_BATMN_090	拆除蝙蝠洞/N4_BAT_DismantleBatcave_CallOracale	蝙蝠侠	No, but I need to leave right—	不挂，但我得马上动身——
+N4_BAT_DismantleBatcave_CallOracale_BARBA_100	拆除蝙蝠洞/N4_BAT_DismantleBatcave_CallOracale	芭芭拉·戈登	Say no more. Good luck!	不用多说。祝你好运！
+N4_BAT_DismantleBatcave_NeedToDismantle_BATMN_010	拆除蝙蝠洞/N4_BAT_DismantleBatcave_NeedToDismantle	蝙蝠侠	Alfred, dismantle the Batcave. I have an idea.	阿尔弗雷德，拆除蝙蝠洞。我有个主意。
+N4_BAT_DismantleBatcave_NeedToDismantle_ALFRD_020	拆除蝙蝠洞/N4_BAT_DismantleBatcave_NeedToDismantle	阿尔弗雷德	If you're absolutely sure your work in Blackgate is done, sir, touch the panel in the center of the Batcomputer.	如果您完全确定在黑门监狱的工作已经结束，先生，请触碰蝙蝠电脑中央的面板。
+N4_BAT_DismantleBatcave_StatueSoftlock_BATMN_010	拆除蝙蝠洞/N4_BAT_DismantleBatcave_StatueSoftlock	蝙蝠侠	Have to get past that statue.	得越过那座雕像。
+N4_BAT_DismantleBatcave_StatueSoftlockFifteenSecond_BATMN_010	拆除蝙蝠洞/N4_BAT_DismantleBatcave_StatueSoftlockFifteenSecond	蝙蝠侠	I'll pull the statue down.	我把雕像拉倒。
+N4_BAT_DismantleBatcave_StatueSoftlockThirtySecond_BATMN_010	拆除蝙蝠洞/N4_BAT_DismantleBatcave_StatueSoftlockThirtySecond	蝙蝠侠	I can use the Batclaw to pull the statue down.	我可以用蝙蝠爪把雕像拉倒。
+N4_BAT_DismantleBatcave_Statue_BATMN_010	拆除蝙蝠洞/N4_BAT_DismantleBatcave_Statue	蝙蝠侠	There's a passageway behind the statue. I'll tear it down to access it.	雕像后面有条通道。我把它拉倒就能进去。
+N4_BAT_OptionalBacktrackEncounters_NoDismantleYet_BATMN_010	拆除蝙蝠洞/N4_BAT_OptionalBacktrackEncounters_NoDismantleYet	蝙蝠侠	Not yet. I'll tie up loose ends first. I don't plan on coming back.	还不行。我先把未了的事办完。我不打算再回来了。
+N4_BAT_RatKingPABroadcast_Salvation_RATKG_010	拆除蝙蝠洞/N4_BAT_RatKingPABroadcast_Salvation	鼠王	Gotham is a sinking ship. Rats will always abandon a sinking ship.	哥谭是一艘正在沉没的船。老鼠永远会抛弃沉船。
+N4_BAT_RatKingPABroadcast_Salvation_RATKG_020	拆除蝙蝠洞/N4_BAT_RatKingPABroadcast_Salvation	鼠王	But in the past, to flee the hold was to face a watery grave all the same.	但在过去，逃出船舱，等着我们的同样是葬身水底。
+N4_BAT_RatKingPABroadcast_Salvation_RATKG_030	拆除蝙蝠洞/N4_BAT_RatKingPABroadcast_Salvation	鼠王	But tonight, we have a lifeboat. An ARK that will carry us all to Salvation.	可今晚，我们有一艘救生艇。一艘“方舟”，载着我们所有人驶向救赎。
+N4_BAT_RatKingPABroadcast_Salvation_RATKG_040	拆除蝙蝠洞/N4_BAT_RatKingPABroadcast_Salvation	鼠王	Not two-by-two, but two by two million!	不是一公一母成对上船，而是成双的两百万！
+N4_YRD_OptionalBacktrackEncounters_RatPAannoucement_CRANE_005	暴动夜的监狱（可选）/N4_YRD_OptionalBacktrackEncounters_RatPAannoucement	克莱恩医生	TYGER! Report! A Rat has raided my office, and he's gotten into—	TYGER！报告！有只老鼠闯进了我的办公室，还弄到了——
+N4_YRD_OptionalBacktrackEncounters_RatPAannoucement_GRAVE_010	暴动夜的监狱（可选）/N4_YRD_OptionalBacktrackEncounters_RatPAannoucement	格雷夫斯	Hey TYGER, you know Bolton has your heartbeats on file?	嘿，TYGER，你们知道博尔顿存着你们的心跳记录吗？
+N4_YRD_OptionalBacktrackEncounters_RatPAannoucement_GRAVE_020	暴动夜的监狱（可选）/N4_YRD_OptionalBacktrackEncounters_RatPAannoucement	格雷夫斯	No wonder you guys're so uptight. Bolton knows when you're running, sweatin', and shittin'.	难怪你们一个个绷得这么紧。你们什么时候跑步，流汗，拉屎，博尔顿全知道。
+N4_YRD_OptionalBacktrackEncounters_RatPAannoucement_GRAVE_030	暴动夜的监狱（可选）/N4_YRD_OptionalBacktrackEncounters_RatPAannoucement	格雷夫斯	Like, hey TYGER dude. Yeah, you. Any of youse. I can see your heartrate spike on this monitor every time I talk.	比如，嘿，TYGER老兄。对，就是你。你们谁都行。我一说话，这监视器上就能看见你们的心率往上蹿。
+N4_YRD_OptionalBacktrackEncounters_RatPAannoucement_GRAVE_040	暴动夜的监狱（可选）/N4_YRD_OptionalBacktrackEncounters_RatPAannoucement	格雷夫斯	Bet this is how Bolton knows when Batman's got ya. This rules.	我敢说，博尔顿就是这么知道蝙蝠侠逮住你们的。太带劲了。
+N4_BAT_Optional_PredatorEntrance_CRANE_010	暴动夜的监狱（可选）/N4_BAT_Optional_PredatorEntrance	克莱恩医生	I come back to save my research and I find this!	我回来抢救我的研究，看见的却是这个！
+N4_BAT_Optional_PredatorEntrance_CRANE_020	暴动夜的监狱（可选）/N4_BAT_Optional_PredatorEntrance	克莱恩医生	My entire Shadow supply! Consumed or ruined!	我的全部暗影存货！不是被用掉，就是被毁了！
+N4_BAT_Optional_PredatorEntrance_CRANE_030	暴动夜的监狱（可选）/N4_BAT_Optional_PredatorEntrance	克莱恩医生	TYGER, before I leave I—	TYGER，我走之前，我——
+N4_BAT_OptionalBacktrackEncounters_TrevorReveal_GRAVE_010	暴动夜的监狱（可选）/N4_BAT_OptionalBacktrackEncounters_TrevorReveal	格雷夫斯	Says here Bolton's first name is Lyle. My name's Lyle too! No one in this booth but us Lyles.	这上面说，博尔顿的名字叫莱尔。我也叫莱尔！这间屋里全是我们莱尔。
+N4_BAT_OptionalBacktrackEncounters_TrevorReveal_GRAVE_020	暴动夜的监狱（可选）/N4_BAT_OptionalBacktrackEncounters_TrevorReveal	格雷夫斯	Just kiddin', my name's Trevor. Hey hey hey, you know they got a small armory in here?	开玩笑的，我叫特雷弗。嘿嘿嘿，你们知道这里有个小军械库吗？
+N4_BAT_OptionalBacktrackEncounters_TrevorReveal_GRAVE_030	暴动夜的监狱（可选）/N4_BAT_OptionalBacktrackEncounters_TrevorReveal	格雷夫斯	Best seat in the house, and I got yer guns.	最好的观众席归我，你们的枪也归我。
+N4_BAT_OptionalBacktrackEncounters_TrevorReveal_GRAVE_040	暴动夜的监狱（可选）/N4_BAT_OptionalBacktrackEncounters_TrevorReveal	格雷夫斯	This is the best night to be Trevor.	今晚当特雷弗真是再好不过了。
+N4_BAT_OptionalBacktrackEncounters_TauntA_GRAVE_010	暴动夜的监狱（可选）/N4_BAT_OptionalBacktrackEncounters_TauntA	格雷夫斯	These guys had helicopters?! That explains the landing pad. Stupid budget cuts.	这帮家伙以前有直升机？！难怪有停机坪。该死的预算削减。
+N4_BAT_OptionalBacktrackEncounters_TauntB_GRAVE_010	暴动夜的监狱（可选）/N4_BAT_OptionalBacktrackEncounters_TauntB	格雷夫斯	Hey it's that fat raccoon carrying a steel file in its mouth. You're real? Always figured you were my conscience.	嘿，是那只嘴里叼着钢锉的胖浣熊。你是真的？我一直以为你是我的良心呢。
+N4_BAT_OptionalBacktrackEncounters_TauntB_GRAVE_020	暴动夜的监狱（可选）/N4_BAT_OptionalBacktrackEncounters_TauntB	格雷夫斯	C'mon, c-c'mon! Gimme the file.	快点，快，快点！把锉刀给我。
+N4_BAT_OptionalBacktrackEncounters_TauntB_GRAVE_030	暴动夜的监狱（可选）/N4_BAT_OptionalBacktrackEncounters_TauntB	格雷夫斯	Yeah I'm gonna escape. Did the crime, not doin' the time.	没错，我就是要逃出去。罪我犯了，牢我不坐。
+N4_BAT_OptionalBacktrackEncounters_TauntB_GRAVE_040	暴动夜的监狱（可选）/N4_BAT_OptionalBacktrackEncounters_TauntB	格雷夫斯	"For the last time, I don't care about ""the social contract!"""	最后再说一遍，我才不在乎什么“社会契约”！
+N4_BAT_OptionalBacktrackEncounters_TauntC_GRAVE_010	暴动夜的监狱（可选）/N4_BAT_OptionalBacktrackEncounters_TauntC	格雷夫斯	Crane, Crane, go away. Shrink my brain another day. Yeah, but th-that Shadow therapy? Not bad.	克莱恩，克莱恩，快走开。改天再来治我的脑袋。不过，那，那个暗影疗法？还不赖。
+N4_BAT_OptionalBacktrackEncounters_TauntD_GRAVE_010	暴动夜的监狱（可选）/N4_BAT_OptionalBacktrackEncounters_TauntD	格雷夫斯	Hey, they got microwaveable creme brulee in here. Ah, that's gross.	嘿，他们这里有微波炉加热的焦糖布丁。啊，真恶心。
+N4_BAT_OptionalBacktrackEncounters_TauntE_GRAVE_010	暴动夜的监狱（可选）/N4_BAT_OptionalBacktrackEncounters_TauntE	格雷夫斯	I just realized, Batman is basically a ninja. Know what you TYGERs ain't?	我刚想明白，蝙蝠侠基本上就是个忍者。知道你们TYGER不是什么吗？
+N4_BAT_OptionalBacktrackEncounters_TauntE_GRAVE_020	暴动夜的监狱（可选）/N4_BAT_OptionalBacktrackEncounters_TauntE	格雷夫斯	Ninjas.	忍者。
+N4_BAT_OptionalBacktrackEncounters_TauntF_GRAVE_010	暴动夜的监狱（可选）/N4_BAT_OptionalBacktrackEncounters_TauntF	格雷夫斯	I don't regret my time in here. Continuin' education taught me French, just not below a certain volume. I can't keep a secret in French.	我不后悔在这里坐牢。继续教育教会了我法语，只是音量低不下来。我没法用法语保守秘密。
+N4_BAT_OptionalBacktrackEncounters_TauntF_GRAVE_020	暴动夜的监狱（可选）/N4_BAT_OptionalBacktrackEncounters_TauntF	格雷夫斯	Je m'appelle Trevor! See? I can't say it quietly.	Je suis Trevor！看见没？我小声说不了。
+N4_BAT_OptionalBacktrackEncounters_TauntH_GRAVE_010	暴动夜的监狱（可选）/N4_BAT_OptionalBacktrackEncounters_TauntH	格雷夫斯	The little man glorifies himself. The big man glorifies others. Batman kicks both of their asses.	小人物颂扬自己。大人物颂扬别人。蝙蝠侠把他们俩都揍一顿。
+N4_BAT_OptionalBacktrackEncounters_TauntI_GRAVE_010	暴动夜的监狱（可选）/N4_BAT_OptionalBacktrackEncounters_TauntI	格雷夫斯	Bet you guys are glad the riot ain't over here yet. All of our guys are jacked as hell. Th-that Blackgate slop has got some serious protein in it.	你们肯定很庆幸暴动还没闹到这边吧。我们的人个个壮得要命。黑，黑门监狱的泔水里，蛋白质可真不少。
+N4_BAT_OptionalBacktrackEncounters_TauntJ_GRAVE_010	暴动夜的监狱（可选）/N4_BAT_OptionalBacktrackEncounters_TauntJ	格雷夫斯	Been dreamin' of talkin' truth to TYGER from a pulpit, but now that I'm here I forget half a' what I rehearsed. Without my list of unreasonable demands, I'm feelin' pretty naked up here.	我一直梦想着站在讲坛上，对TYGER说真话，可真站上来了，排练过的词倒忘了一半。没了那张无理要求清单，我在这上面觉得自己光溜溜的。
+N4_BAT_OptionalBacktrackEncounters_TauntK_GRAVE_010	暴动夜的监狱（可选）/N4_BAT_OptionalBacktrackEncounters_TauntK	格雷夫斯	Straight talk, I'm in the crime cult for the crime, less so for the ideals. But bein' here for praxis counts for somethin', right?	说句实话，我加入这个犯罪教团是为了犯罪，不太是为了理想。不过，来这里付诸实践，总该算点功劳吧？
+N4_BAT_OptionalBacktrackEncounters_GuardTakeDownA_GRAVE_010	暴动夜的监狱（可选）/N4_BAT_OptionalBacktrackEncounters_GuardTakeDownA	格雷夫斯	One of yer boys is down! Better hoof it!	你们有个弟兄倒了！还是快溜吧！
+N4_BAT_OptionalBacktrackEncounters_GuardTakeDownB_GRAVE_010	暴动夜的监狱（可选）/N4_BAT_OptionalBacktrackEncounters_GuardTakeDownB	格雷夫斯	Nice one. All right, the Rats ain't your biggest fans, Batman, but the enemy of my enemy, right?	漂亮。好吧，老鼠们可不是你最忠实的粉丝，蝙蝠侠，但敌人的敌人嘛，对吧？
+N4_BAT_OptionalBacktrackEncounters_GuardTakeDownD_GRAVE_010	暴动夜的监狱（可选）/N4_BAT_OptionalBacktrackEncounters_GuardTakeDownD	格雷夫斯	Quit gettin' yer asses kicked, or I'm gonna dock your pay!	别再挨揍了，不然我就扣你们工资！
+N4_BAT_OptionalBacktrackEncounters_GuardTakeDownE_GRAVE_010	暴动夜的监狱（可选）/N4_BAT_OptionalBacktrackEncounters_GuardTakeDownE	格雷夫斯	That's the guard who tased me for gettin' cookies from home. My grandma made those!	就是那个守卫，因为我收了家里寄来的饼干就电我。那可是我奶奶做的！
+N4_BAT_OptionalBacktrackEncounters_GuardTakeDownG_GRAVE_010	暴动夜的监狱（可选）/N4_BAT_OptionalBacktrackEncounters_GuardTakeDownG	格雷夫斯	That's for my Cousin Petey!	这是替我表哥皮蒂还你的！
+N4_BAT_OptionalBacktrackEncounters_GuardTakeDownH_GRAVE_010	暴动夜的监狱（可选）/N4_BAT_OptionalBacktrackEncounters_GuardTakeDownH	格雷夫斯	That's for my Cousin Jimmy!	这是替我表哥吉米还你的！
+N4_BAT_OptionalBacktrackEncounters_GuardTakeDownI_GRAVE_010	暴动夜的监狱（可选）/N4_BAT_OptionalBacktrackEncounters_GuardTakeDownI	格雷夫斯	That one's for Otis!	这一下是为了奥蒂斯！
+N4_BAT_OptionalBacktrackEncounters_GuardTakeDownJ_GRAVE_010	暴动夜的监狱（可选）/N4_BAT_OptionalBacktrackEncounters_GuardTakeDownJ	格雷夫斯	That one's for good old Trevor Lyle.	这一下是为了老伙计特雷弗·莱尔。
+N4_BAT_OptionalBacktrackEncounters_GuardTakeDownK_GRAVE_010	暴动夜的监狱（可选）/N4_BAT_OptionalBacktrackEncounters_GuardTakeDownK	格雷夫斯	Imma pretend I knocked out that guard... with my mind.	我就当那个守卫是我打晕的……用我的意念。
+N4_BAT_OptionalBacktrackEncounters_GuardTakeDownL_GRAVE_010	暴动夜的监狱（可选）/N4_BAT_OptionalBacktrackEncounters_GuardTakeDownL	格雷夫斯	Rock'em sock'em, Batman.	狠狠揍他们，蝙蝠侠。
+N4_BAT_OptionalBacktrackEncounters_GuardTakeDownO_GRAVE_010	暴动夜的监狱（可选）/N4_BAT_OptionalBacktrackEncounters_GuardTakeDownO	格雷夫斯	Can't tell if you're bad at your job or Batman's good at his. The truth lies somewhere in between.	说不清是你们太不称职，还是蝙蝠侠太称职。真相大概在两者之间。
+N4_BAT_OptionalBacktrackEncounters_GuardTakeDownP_GRAVE_010	暴动夜的监狱（可选）/N4_BAT_OptionalBacktrackEncounters_GuardTakeDownP	格雷夫斯	H-Hey, guy Batman knocked out, Branden had a vintage Gray Ghost propped over your monitor. *flips page* Hey this was pretty forward-thinking.	嘿，嘿，被蝙蝠侠打晕的那位，布兰登在你的监视器上面摆了本老版“灰色幽灵”。（翻页）嘿，这在当年还挺超前的。
+N4_BAT_OptionalBacktrackEncounters_GuardTakeDownQ_GRAVE_010	暴动夜的监狱（可选）/N4_BAT_OptionalBacktrackEncounters_GuardTakeDownQ	格雷夫斯	Hell yeah, Batman!	太棒了，蝙蝠侠！
+N4_BAT_OptionalBacktrackEncounters_Discovered_GRAVE_010	暴动夜的监狱（可选）/N4_BAT_OptionalBacktrackEncounters_Discovered	格雷夫斯	Batman reveals his position! Bold move, and I'm gonna apologize to the people at home for what they're about to see. One of these guards is a week away from retirement, and these acts of violence are VERY extreme.	蝙蝠侠暴露了自己的位置！真大胆，对接下来要看见的场面，我先向家里的观众道个歉。这些守卫里有一位再过一星期就退休了，而接下来的暴力行为“非常”极端。
+N4_BAT_OptionalBacktrackEncounters_Discovered_GRAVE_020	暴动夜的监狱（可选）/N4_BAT_OptionalBacktrackEncounters_Discovered	格雷夫斯	And Batman takes the fight to TYGER, who can thank their lucky claws that Batman doesn't have a folding chair. Now, you don't want someone comin' at you with one of those things, I'm talkin' serious damage.	蝙蝠侠向TYGER发起进攻，算TYGER的爪子走运，蝙蝠侠手里没有折叠椅。你可不想有人抄着那玩意冲过来，那是真能把人打成重伤的。
+N4_BAT_OptionalBacktrackEncounters_Discovered_GRAVE_030	暴动夜的监狱（可选）/N4_BAT_OptionalBacktrackEncounters_Discovered	格雷夫斯	Hell yeah! This is the good part, where Batman stops bein' a ninja and flips out and beats people. Sure I was one of 'em but sometimes you're the windshield, am I right?	太棒了！精彩的来了，蝙蝠侠不当忍者了，他发飙了，见人就揍。没错，我也挨过，不过有时候你也能当揍人的那个，对吧？
+N4_BAT_OptionalBacktrackEncounters_Discovered_GRAVE_040	暴动夜的监狱（可选）/N4_BAT_OptionalBacktrackEncounters_Discovered	格雷夫斯	And Batman enters the squared circle. This is the rival match everyone's been waiting for, well, everyone except TYGER, who can't do a damn thing against Batman's kitten paws makin' biscuits on their faces.	蝙蝠侠登上了擂台。这是万众期待的宿敌对决，好吧，除了TYGER，蝙蝠侠那对小猫爪在他们脸上踩来踩去，他们一点办法都没有。
+N4_BAT_OptionalBacktrackEncounters_Discovered_GRAVE_050	暴动夜的监狱（可选）/N4_BAT_OptionalBacktrackEncounters_Discovered	格雷夫斯	Unbelievable, the brass on this Bat! Aw nah, you didn't catch him, TYGER, he's lettin' you fight him!	难以置信，这蝙蝠真有胆！啊不，你们没抓住他，TYGER，是他让着你们，才跟你们打！
+N4_BAT_OptionalBacktrackEncounters_Discovered_GRAVE_060	暴动夜的监狱（可选）/N4_BAT_OptionalBacktrackEncounters_Discovered	格雷夫斯	You're in for a bad time when the Bat takes the fight to you. I mean, I assume that's what's up. Otherwise, wow. Clumsy.	蝙蝠主动找上门来，你们可就惨了。我是说，我猜他是故意露面的。不然的话，哇。也太笨了。
+N4_BAT_OptionalBacktrackEncounters_Discovered_GRAVE_080	暴动夜的监狱（可选）/N4_BAT_OptionalBacktrackEncounters_Discovered	格雷夫斯	A pleasure watchin' you work these guys over.	看你收拾这帮家伙，真是享受。
+N4_BAT_OptionalBacktrackEncounters_Pursued_GRAVE_010	暴动夜的监狱（可选）/N4_BAT_OptionalBacktrackEncounters_Pursued	格雷夫斯	Straight talk, if anyone hopes these TYGER Guards make it home without head trauma, they should look away. I for one will not.	说句实话，要是有人盼着这些TYGER守卫能脑袋完好地回家，那最好把脸转过去。我本人可不会转。
+N4_BAT_OptionalBacktrackEncounters_Pursued_GRAVE_020	暴动夜的监狱（可选）/N4_BAT_OptionalBacktrackEncounters_Pursued	格雷夫斯	Listenin' to some big talk on the radio chatter TYGER, and Imma tell you, your mouths are writing a lotta checks your asses can't cash, while Batman's out here cashin' checks left and right like they're signed by Bruce Wayne. Every punch is payday, baby.	我听见无线电里TYGER在说大话，我告诉你们，你们嘴上开的支票，自己的屁股可兑不了，而蝙蝠侠在外面左一张右一张地兑，跟布鲁斯·韦恩签的似的。每一拳都是发薪日，宝贝。
+N4_BAT_OptionalBacktrackEncounters_Pursued_GRAVE_030	暴动夜的监狱（可选）/N4_BAT_OptionalBacktrackEncounters_Pursued	格雷夫斯	Malone'd love watchin' this. Was he the Rat King? Maybe, maybe not, but he beat Bolton which makes him Crime Jesus to me.	马龙肯定爱看这个。他是不是鼠王？也许是，也许不是，可他打败了博尔顿，在我这里，他就是犯罪界的耶稣。
+N4_BAT_OptionalBacktrackEncounters_Pursued_GRAVE_040	暴动夜的监狱（可选）/N4_BAT_OptionalBacktrackEncounters_Pursued	格雷夫斯	God almighty TYGER, your aim sucks. Or maybe you need to buy better bullets.	老天爷啊，TYGER，你们的枪法真烂。要不就是你们该买点好子弹了。
+N4_BAT_OptionalBacktrackEncounters_Pursued_GRAVE_050	暴动夜的监狱（可选）/N4_BAT_OptionalBacktrackEncounters_Pursued	格雷夫斯	If you let him get away, I'll bury you up to your neck and practice my golf swing! Bolton sucks.	你们要是让他跑了，我就把你们埋到脖子，练我的高尔夫挥杆！博尔顿真差劲。
+N4_BAT_OptionalBacktrackEncounters_Pursued_GRAVE_060	暴动夜的监狱（可选）/N4_BAT_OptionalBacktrackEncounters_Pursued	格雷夫斯	Keep at it, Batman! They say you don't got superpowers, but makin' that cape actually look cool counts as one in my book.	继续，蝙蝠侠！他们说你没有超能力，可你能让那件披风真的显得很酷，在我看来就算一个。
+N4_BAT_OptionalBacktrackEncounters_Pursued_GRAVE_080	暴动夜的监狱（可选）/N4_BAT_OptionalBacktrackEncounters_Pursued	格雷夫斯	Hoo hoo, they can't keep up with you!	嚯嚯，他们追不上你！
+N4_BAT_OptionalBacktrackEncounters_Escape_GRAVE_010	暴动夜的监狱（可选）/N4_BAT_OptionalBacktrackEncounters_Escape	格雷夫斯	And the champion of the prison retreats...undefeated!	监狱冠军退场了……保持不败！
+N4_BAT_OptionalBacktrackEncounters_Escape_GRAVE_020	暴动夜的监狱（可选）/N4_BAT_OptionalBacktrackEncounters_Escape	格雷夫斯	He got away?! No wonder Batman's still out there after a week in Blackgate. I'm comin' down to show you how it's done. Later. Or never.	他跑了？！难怪蝙蝠侠在黑门监狱待了一个星期，还在外面晃。我这就下来教教你们该怎么干。待会儿。或者永远不来。
+N4_BAT_OptionalBacktrackEncounters_Escape_GRAVE_030	暴动夜的监狱（可选）/N4_BAT_OptionalBacktrackEncounters_Escape	格雷夫斯	Too bad Dr. Quinzel already left. Now that Batman's givin' you a breather, she coulda helped you process your Batman-related trauma.	可惜奎泽尔医生已经走了。趁蝙蝠侠让你们喘口气，她本来可以帮你们处理处理蝙蝠侠造成的心理创伤。
+N4_BAT_OptionalBacktrackEncounters_Escape_GRAVE_040	暴动夜的监狱（可选）/N4_BAT_OptionalBacktrackEncounters_Escape	格雷夫斯	Take a breather, Batman, you've earned it. Times like this, I even feel like we're on the same team.	歇口气吧，蝙蝠侠，你应得的。这种时候，我甚至觉得咱们是一边的。
+N4_BAT_OptionalBacktrackEncounters_Escape_GRAVE_050	暴动夜的监狱（可选）/N4_BAT_OptionalBacktrackEncounters_Escape	格雷夫斯	Y'lost him, TYGER. I don't know which puts you in a worse position...being stalked by Batman, or catchin' him.	你们跟丢他了，TYGER。我也不知道哪个更惨……是被蝙蝠侠盯上，还是抓住他。
+N4_BAT_OptionalBacktrackEncounters_Escape_GRAVE_060	暴动夜的监狱（可选）/N4_BAT_OptionalBacktrackEncounters_Escape	格雷夫斯	Oof, bad move TYGER, lettin' him get away. He's healin' up! Or he's gettin' angrier! Or he's...talkin' to bats, whatever he's doin', it's somethin' you don't want.	哎哟，这步棋糟透了，TYGER，竟然让他跑了。他在养伤！要不就是越来越气！要不就是在……跟蝙蝠说话，不管他在干什么，都不会是你们想要的。
+N4_BAT_OptionalBacktrackEncounters_Escape_GRAVE_070	暴动夜的监狱（可选）/N4_BAT_OptionalBacktrackEncounters_Escape	格雷夫斯	Lucky TYGER, Batman got away. Probably comin' up here to give me a high five. The more I think about it, the less I want it.	TYGER真走运，蝙蝠侠跑了。大概是上来跟我击掌的。我越想越不想要。
+N4_BAT_OptionalBacktrackEncounters_GuardTakeDownR_GRAVE_010	暴动夜的监狱（可选）/N4_BAT_OptionalBacktrackEncounters_GuardTakeDownR	格雷夫斯	Go, Batman, go!	上啊，蝙蝠侠，上！
+N4_BAT_OptionalBacktrackEncounters_GuardTakeDownS_GRAVE_010	暴动夜的监狱（可选）/N4_BAT_OptionalBacktrackEncounters_GuardTakeDownS	格雷夫斯	Jeez Batman, I was dumb to fight you.	老天，蝙蝠侠，我以前跟你打真是太蠢了。
+N4_BAT_OptionalBacktrackEncounters_Pursued_BattleEnd_GRAVE_010	暴动夜的监狱（可选）/N4_BAT_OptionalBacktrackEncounters_Pursued_BattleEnd	格雷夫斯	Aww, it's over.	哎，结束了。
+N4_BAT_OptionalBacktrackEncounters_Pursued_BattleEnd_GRAVE_020	暴动夜的监狱（可选）/N4_BAT_OptionalBacktrackEncounters_Pursued_BattleEnd	格雷夫斯	Never been awake after a Batman fight before. Survivor's guilt up here.	跟蝙蝠侠打完架之后，我还是头一回醒着。站在上面，都有幸存者的愧疚了。
+N4_BAT_OptionalBacktrackEncounters_Pursued_BattleEnd_GRAVE_030	暴动夜的监狱（可选）/N4_BAT_OptionalBacktrackEncounters_Pursued_BattleEnd	格雷夫斯	And they are DONE. That ruled. Imma go riot now, I think my friends are burnin' down the Commissary.	他们“完蛋”了。真带劲。我要去暴动了，我的朋友们好像正在烧小卖部。
+N4_MAX_OptionalEncounters_HoldingPredator_SCOTT_010	暴动夜的监狱（可选）/N4_MAX_OptionalEncounters_HoldingPredator	狱警斯科特	Rats haven't made it this far yet.	老鼠还没打到这么远。
+N4_MAX_OptionalEncounters_HoldingPredator_MESSN_020	暴动夜的监狱（可选）/N4_MAX_OptionalEncounters_HoldingPredator	狱警梅辛杰	I got a full magazine that says they'll regret it if they do.	他们要是来了，我这一整个弹匣会让他们后悔的。
+N4_MAX_OptionalEncounters_HoldingPredator_SCOTT_030	暴动夜的监狱（可选）/N4_MAX_OptionalEncounters_HoldingPredator	狱警斯科特	Let's just watch each other's backs. Guns don't exactly solve the problems we create for ourselves.	咱们互相照应就好。枪可解决不了咱们自己造成的问题。
+N4_MAX_OptionalEncounters_HoldingPredator_MESSN_040	暴动夜的监狱（可选）/N4_MAX_OptionalEncounters_HoldingPredator	狱警梅辛杰	Uh...OK?	呃……好吧？
+N4_MAX_OptionalEncounters_TransferOpenCombat_HUYNH_010	暴动夜的监狱（可选）/N4_MAX_OptionalEncounters_TransferOpenCombat	狱警黄	God, that Rat's annoying. Reminds me of my kid brother.	天哪，那只老鼠真烦人。让我想起我弟弟。
+N4_MAX_OptionalEncounters_TransferOpenCombat_STNGE_020	暴动夜的监狱（可选）/N4_MAX_OptionalEncounters_TransferOpenCombat	狱警斯坦奇	'Cept your kid brother didn't revolt and take over your house.	可你弟弟没造反，也没占领你家。
+N4_MAX_OptionalEncounters_TransferOpenCombat_HUYNH_030	暴动夜的监狱（可选）/N4_MAX_OptionalEncounters_TransferOpenCombat	狱警黄	Actually he did. 12th birthday party. That was a dark day.	其实他干过。他十二岁的生日派对。那天真是黑暗。
+N4_MAX_OptionalEncounters_CliffsideOpenCombat_DEAMR_010	暴动夜的监狱（可选）/N4_MAX_OptionalEncounters_CliffsideOpenCombat	狱警迪默	If the riots make it this far, we could maybe swim for it.	暴动要是闹到这么远，咱们也许能游泳逃走。
+N4_MAX_OptionalEncounters_CliffsideOpenCombat_MRTNZ_020	暴动夜的监狱（可选）/N4_MAX_OptionalEncounters_CliffsideOpenCombat	狱警马丁内斯	Plenty have tried to get outta here that way. All of 'em drown.	想那么逃出去的人多了。他们全都淹死了。
+N4_MAX_OptionalEncounters_CliffsideOpenCombat_DEAMR_030	暴动夜的监狱（可选）/N4_MAX_OptionalEncounters_CliffsideOpenCombat	狱警迪默	Yeah but...I'm not escapin' prison.	是啊，可……我又不是越狱。
+N4_MAX_OptionalEncounters_CliffsideOpenCombat_MRTNZ_040	暴动夜的监狱（可选）/N4_MAX_OptionalEncounters_CliffsideOpenCombat	狱警马丁内斯	The water don't care why you're swimmin', Charlie.	海水才不管你为什么游泳，查理。
+N4_MAX_OptionalEncounters_CliffsideOpenCombat_DEAMR_050	暴动夜的监狱（可选）/N4_MAX_OptionalEncounters_CliffsideOpenCombat	狱警迪默	The ocean's an asshole.	大海真是个混蛋。
+N4_MAX_OptionalEncounters_WatchtowerOpenCombat_MITCH_010	暴动夜的监狱（可选）/N4_MAX_OptionalEncounters_WatchtowerOpenCombat	狱警米切尔	Doesn't the riot make our patrol duty kinda...futile?	都暴动了，咱们的巡逻是不是有点……白费力气？
+N4_MAX_OptionalEncounters_WatchtowerOpenCombat_DOMIN_020	暴动夜的监狱（可选）/N4_MAX_OptionalEncounters_WatchtowerOpenCombat	狱警多米尼克	We keep the riot contained until reinforcements arrive.	咱们控制住暴动，等增援赶到。
+N4_MAX_OptionalEncounters_WatchtowerOpenCombat_MITCH_030	暴动夜的监狱（可选）/N4_MAX_OptionalEncounters_WatchtowerOpenCombat	狱警米切尔	Uh, I think we're the backup here.	呃，我觉得咱们就是增援。
+N4_MAX_OptionalEncounters_WatchtowerOpenCombat_DOMIN_040	暴动夜的监狱（可选）/N4_MAX_OptionalEncounters_WatchtowerOpenCombat	狱警多米尼克	Oh, they're screwed.	哦，那他们完了。
+N4_ROW_OptionalEncounters_ProcessingPredator_DEAMR_010	暴动夜的监狱（可选）/N4_ROW_OptionalEncounters_ProcessingPredator	狱警迪默	Heard Bolton got beat pretty bad. Think the Rats killed 'im?	听说博尔顿被揍得不轻。你觉得老鼠把他杀了吗？
+N4_ROW_OptionalEncounters_ProcessingPredator_PEARS_020	暴动夜的监狱（可选）/N4_ROW_OptionalEncounters_ProcessingPredator	狱警皮尔逊	I wouldn't blame 'em if they did. He liked torturing them a little too much.	就算杀了他，我也不怪他们。他折磨他们，折磨得有点太开心了。
+N4_ROW_OptionalEncounters_HelipadOpenCombat_SCOTT_010	暴动夜的监狱（可选）/N4_ROW_OptionalEncounters_HelipadOpenCombat	狱警斯科特	If they get a helicopter out here, I'm gone.	他们要是能派架直升机来，我立马就走。
+N4_ROW_OptionalEncounters_HelipadOpenCombat_MESSN_020	暴动夜的监狱（可选）/N4_ROW_OptionalEncounters_HelipadOpenCombat	狱警梅辛杰	We finally get to bust heads in a riot, and you wanna leave?	咱们总算能在暴动里放手揍人了，你却想走？
+N4_ROW_OptionalEncounters_HelipadOpenCombat_SCOTT_030	暴动夜的监狱（可选）/N4_ROW_OptionalEncounters_HelipadOpenCombat	狱警斯科特	So you're askin' me, do I wanna pal around with a gang of militarized psychopaths facing off against a horde of true believers, with zero upside to winning other than maybe not dying?	所以你是在问我，想不想跟一帮军事化的疯子混在一起，去对付一大群狂热信徒，打赢了一点好处都没有，顶多就是可能不会死？
+N4_ROW_OptionalEncounters_HelipadOpenCombat_MESSN_040	暴动夜的监狱（可选）/N4_ROW_OptionalEncounters_HelipadOpenCombat	狱警梅辛杰	...yeah, basically.	……对，差不多。
+N4_ROW_OptionalEncounters_HelipadOpenCombat_SCOTT_050	暴动夜的监狱（可选）/N4_ROW_OptionalEncounters_HelipadOpenCombat	狱警斯科特	I just wanna play the oboe.	我只想吹双簧管。
+N4_ROW_OptionalEncounters_CellBlockOpenCombat_MIKUS_010	暴动夜的监狱（可选）/N4_ROW_OptionalEncounters_CellBlockOpenCombat	狱警米库谢夫斯基	Three riots in six months. That's gotta be a record.	六个月里三次暴动。这肯定是个纪录。
+N4_ROW_OptionalEncounters_CellBlockOpenCombat_HOBBS_020	暴动夜的监狱（可选）/N4_ROW_OptionalEncounters_CellBlockOpenCombat	狱警霍布斯	At this point, losin' control of Blackgate's just part of the job.	事到如今，黑门监狱失控也成了工作的一部分。
+N4_ROW_OptionalEncounters_BoilerOpenCombat_DOMIN_010	暴动夜的监狱（可选）/N4_ROW_OptionalEncounters_BoilerOpenCombat	狱警多米尼克	Can't say the riot wasn't expected. Half of TYGER are former Blackgate guards. Same guys who cost Joseph his job.	这场暴动也不能说出乎意料。TYGER有一半是以前黑门监狱的守卫。就是害约瑟夫丢了工作的那帮人。
+N4_ROW_OptionalEncounters_BoilerOpenCombat_RONIS_020	暴动夜的监狱（可选）/N4_ROW_OptionalEncounters_BoilerOpenCombat	狱警罗尼	"I blame HR. Probably shouldn't have made ""experience with Blackgate's layout and population"" a nice-to-have on the application."	要我说，都怪人事部。大概不该在招聘启事里写“熟悉黑门监狱布局和囚犯者优先”。
+N4_ROW_OptionalEncounters_GHPred_MESSN_010	暴动夜的监狱（可选）/N4_ROW_OptionalEncounters_GHPred	狱警梅辛杰	Not sure who I want to show up least — the rioters or Batman.	说不清我更不想看见谁来——暴动的人，还是蝙蝠侠。
+N4_ROW_OptionalEncounters_GHPred_MITCH_020	暴动夜的监狱（可选）/N4_ROW_OptionalEncounters_GHPred	狱警米切尔	What would Batman want with us? He puts down riots, and we ain't riotin'.	蝙蝠侠找咱们干什么？他是平息暴动的，咱们又没暴动。
+N4_ROW_OptionalEncounters_GHPred_MESSN_030	暴动夜的监狱（可选）/N4_ROW_OptionalEncounters_GHPred	狱警梅辛杰	We're not exactly part of the solution either.	咱们也不算是在解决问题。
+N4_ROW_OptionalEncounters_CraneStudyOpenCombat_WARIG_010	暴动夜的监狱（可选）/N4_ROW_OptionalEncounters_CraneStudyOpenCombat	狱警韦林	Area's secured. What about Crane?	这片区域安全了。克莱恩呢？
+N4_ROW_OptionalEncounters_CraneStudyOpenCombat_HOBBS_020	暴动夜的监狱（可选）/N4_ROW_OptionalEncounters_CraneStudyOpenCombat	狱警霍布斯	Long gone. Batman got 'im.	早没影了。蝙蝠侠把他收拾了。
+N4_ROW_OptionalEncounters_CraneStudyOpenCombat_WARIG_030	暴动夜的监狱（可选）/N4_ROW_OptionalEncounters_CraneStudyOpenCombat	狱警韦林	Batman? Likely story. Crane's high on his own supply.	蝙蝠侠？编得跟真的似的。克莱恩是自己嗑药嗑晕了。
+N4_ROW_OptionalEncounters_QuinzelStudyOpenCombat_MRTNZ_010	暴动夜的监狱（可选）/N4_ROW_OptionalEncounters_QuinzelStudyOpenCombat	狱警马丁内斯	It's finally quiet. Quinzel's off to the mainland.	总算安静了。奎泽尔去大陆了。
+N4_ROW_OptionalEncounters_QuinzelStudyOpenCombat_PEARS_020	暴动夜的监狱（可选）/N4_ROW_OptionalEncounters_QuinzelStudyOpenCombat	狱警皮尔逊	What's she even doin' here? Didn't she get fired?	她还在这里干什么？她不是被解雇了吗？
+N4_ROW_OptionalEncounters_QuinzelStudyOpenCombat_MRTNZ_030	暴动夜的监狱（可选）/N4_ROW_OptionalEncounters_QuinzelStudyOpenCombat	狱警马丁内斯	With the riots goin,' she came back to check on one of her patients in Solitary.	因为暴动，她回来看看禁闭区的一个病人。
+N4_ROW_OptionalEncounters_QuinzelStudyOpenCombat_PEARS_040	暴动夜的监狱（可选）/N4_ROW_OptionalEncounters_QuinzelStudyOpenCombat	狱警皮尔逊	Wish I had something I cared about that much.	真希望我也有这么在乎的东西。
+N4_ROW_OptionalEncounters_QuinzelStudyOpenCombat_MRTNZ_050	暴动夜的监狱（可选）/N4_ROW_OptionalEncounters_QuinzelStudyOpenCombat	狱警马丁内斯	There is such a thing as caring too much.	在乎过头了也不好。
+N4_ROW_OptionalEncounters_ClocktowerOpenCombat_HUYNH_010	暴动夜的监狱（可选）/N4_ROW_OptionalEncounters_ClocktowerOpenCombat	狱警黄	I saw it on my way outta Death Row. The Rats were pourin' from everywhere.	我从死囚区出来的路上看见了。老鼠从四面八方涌出来。
+N4_ROW_OptionalEncounters_ClocktowerOpenCombat_DOMIN_020	暴动夜的监狱（可选）/N4_ROW_OptionalEncounters_ClocktowerOpenCombat	狱警多米尼克	Guess we found where those missing prisoners went.	看来失踪的囚犯去了哪，咱们找到答案了。
+N4_ROW_OptionalEncounters_ClocktowerOpenCombat_HUYNH_030	暴动夜的监狱（可选）/N4_ROW_OptionalEncounters_ClocktowerOpenCombat	狱警黄	Not a chance. There's still a ton unaccounted for.	不可能。还有一大堆人下落不明。
+N4_ROW_OptionalEncounters_ClocktowerOpenCombat_DOMIN_040	暴动夜的监狱（可选）/N4_ROW_OptionalEncounters_ClocktowerOpenCombat	狱警多米尼克	That creeps me out. This is a riot. What are they holdin' back?	这叫我心里发毛。这可是暴动。他们还留着什么没拿出来？
+N4_AW_Backtrack_JokerStatue_BATMN_010	暴动夜的监狱（可选）/N4_AW_Backtrack_JokerStatue	蝙蝠侠	What is Quinzel thinking?	奎泽尔在想什么？
+N4_BAT_HiddenTunnel_StatueTakedown_BARBA_010	暗道与军火库/N4_BAT_HiddenTunnel_StatueTakedown	芭芭拉·戈登	Any idea who that was?	知道那是谁吗？
+N4_BAT_HiddenTunnel_StatueTakedown_BATMN_020	暗道与军火库/N4_BAT_HiddenTunnel_StatueTakedown	蝙蝠侠	Someone who was in my way.	一个挡我路的人。
+N4_BAT_HiddenTunnel_EnterTheCave_BATMN_010	暗道与军火库/N4_BAT_HiddenTunnel_EnterTheCave	蝙蝠侠	Oracle. I'm in the cave.	神谕。我在洞里了。
+N4_BAT_HiddenTunnel_EnterTheCave_BARBA_020	暗道与军火库/N4_BAT_HiddenTunnel_EnterTheCave	芭芭拉·戈登	That equipment's nearly a century old. If it's live, you're on the right track.	那些设备快一百年了。要是还通着电，那你就找对路了。
+N4_BAT_HiddenTunnel_EnterTheCave_BARBA_030	暗道与军火库/N4_BAT_HiddenTunnel_EnterTheCave	芭芭拉·戈登	That cave should connect to a World War II naval complex.	那个洞穴应该连着一座二战时期的海军设施。
+N4_BAT_HiddenTunnel_EnterTheCave_BATMN_040	暗道与军火库/N4_BAT_HiddenTunnel_EnterTheCave	蝙蝠侠	And the Rat King's Ark.	还有鼠王的方舟。
+N4_BAT_HiddenTunnel_Landing_BATMN_010	暗道与军火库/N4_BAT_HiddenTunnel_Landing	蝙蝠侠	The cables lead to that landing.	电缆通向那处平台。
+N4_BAT_HiddenTunnel_Landing_ALFRD_020	暗道与军火库/N4_BAT_HiddenTunnel_Landing	阿尔弗雷德	Astounding. No one investigated this when they built the prison.	真叫人吃惊。他们修建监狱的时候，居然没人调查过这里。
+N4_BAT_HiddenTunnel_Landing_BARBA_030	暗道与军火库/N4_BAT_HiddenTunnel_Landing	芭芭拉·戈登	After the war, the Army mothballed the whole site and never looked back.	战后军方封存了整个场地，就再也没回头看过。
+N4_BAT_HiddenTunnel_Landing_BATMN_040	暗道与军火库/N4_BAT_HiddenTunnel_Landing	蝙蝠侠	Blackgate is home to the abandoned. In more ways than one.	黑门监狱是被遗弃者的家。在很多意义上都是。
+N4_BAT_HiddenTunnel_Landing_BATMN_050	暗道与军火库/N4_BAT_HiddenTunnel_Landing	蝙蝠侠	We can't leave them to the Rat King.	我们不能把他们丢给鼠王。
+N4_BAT_HiddenTunnel_PinkneyGrave_BATMN_010	暗道与军火库/N4_BAT_HiddenTunnel_PinkneyGrave	蝙蝠侠	A second grave for Cyrus Pinkney — 'outlived his three-score and ten' ...Was his vault in Burnley fake?	赛勒斯·平克尼的第二座墓——“活过了古稀之年”……他在伯恩利的墓室是假的？
+N4_SHP_MunitionsRoom_NudgesFoward_BATMN_010	暗道与军火库/N4_SHP_MunitionsRoom_NudgesFoward	蝙蝠侠	The Rat King's just ahead.	鼠王就在前面。
+N4_SHP_MunitionsRoom_NudgesFoward_BARBA_020	暗道与军火库/N4_SHP_MunitionsRoom_NudgesFoward	芭芭拉·戈登	The docks are right behind those doors.	码头就在那几扇门后面。
+N4_SHP_MunitionsRoom_EnterMainChamber_BATMN_010	暗道与军火库/N4_SHP_MunitionsRoom_EnterMainChamber	蝙蝠侠	I see an enclosed room.	我看见一个封闭的房间。
+N4_SHP_MunitionsRoom_EnterMainChamber_BARBA_020	暗道与军火库/N4_SHP_MunitionsRoom_EnterMainChamber	芭芭拉·戈登	That's a storage annex for reserve munitions.	那是存放备用弹药的附属仓库。
+N4_SHP_MunitionsRoom_EnterMainChamber_BATMN_030	暗道与军火库/N4_SHP_MunitionsRoom_EnterMainChamber	蝙蝠侠	Made of steel and concrete, not rock. There's your World War II installation, Oracle. And my way forward.	钢筋混凝土，不是岩石。这就是你说的二战设施，神谕。也是我前进的路。
+N4_SHP_MunitionsRoom_PenguinDoor_BATMN_010	暗道与军火库/N4_SHP_MunitionsRoom_PenguinDoor	蝙蝠侠	This leads to the weapons depot that Penguin plundered, not the Rat King.	这通往企鹅人洗劫过的武器库，不是鼠王那里。
+N4_SHP_MunitionsRoom_BatclawNudgeA_BATMN_010	暗道与军火库/N4_SHP_MunitionsRoom_BatclawNudgeA	蝙蝠侠	The Batclaw will open this.	蝙蝠爪能打开它。
+N4_SHP_MunitionsRoom_BatclawDoor_BATMN_010	暗道与军火库/N4_SHP_MunitionsRoom_BatclawDoor	蝙蝠侠	The reserve munitions are gone.	备用弹药不见了。
+N4_SHP_MunitionsRoom_BatclawDoor_BARBA_020	暗道与军火库/N4_SHP_MunitionsRoom_BatclawDoor	芭芭拉·戈登	That's... bad.	那可……不妙。
+N4_SHP_MunitionsRoom_BatclawDoor_BATMN_030	暗道与军火库/N4_SHP_MunitionsRoom_BatclawDoor	蝙蝠侠	I've got to hurry.	我得赶快。
+N4_SHP_BoardingBoat_DockIntro_BATMN_010	登上方舟/N4_SHP_BoardingBoat_DockIntro	蝙蝠侠	Steel, brick, and ventilation.	钢铁，砖墙，还有通风。
+N4_SHP_BoardingBoat_DockIntro_BATMN_020	登上方舟/N4_SHP_BoardingBoat_DockIntro	蝙蝠侠	The Rat King's ark must be just ahead.	鼠王的方舟一定就在前面。
+N4_SHP_BoardingBoat_TheArkIntro_BATMN_010	登上方舟/N4_SHP_BoardingBoat_TheArkIntro	蝙蝠侠	There's his Ark. A World War II Liberty Ship.	那就是他的方舟。一艘二战时期的自由轮。
+N4_SHP_BoardingBoat_TheArkIntro_BARBA_020	登上方舟/N4_SHP_BoardingBoat_TheArkIntro	芭芭拉·戈登	That's huge!	真大！
+N4_SHP_BoardingBoat_TheArkIntro_BATMN_030	登上方舟/N4_SHP_BoardingBoat_TheArkIntro	蝙蝠侠	The Rats will invade Gotham. I'm getting on board.	老鼠们要入侵哥谭。我要上船。
+N4_SHP_RatKingSpeech_OverCombat_RATKG_010	登上方舟/N4_SHP_RatKingSpeech_OverCombat	鼠王	Everything you have done in your lives, everything that has been done to you, every slight, every need neglected, every hungry cry ignored, every callous persecution and wrongful prosecution, has lead you to this moment.	你们一生做过的一切，别人对你们做过的一切，每一次轻慢，每一个被忽视的需要，每一声无人理会的饥饿哭喊，每一次无情的迫害和不公的起诉，都把你们引向了这一刻。
+N4_SHP_RatKingSpeech_OverCombat_RATKG_020	登上方舟/N4_SHP_RatKingSpeech_OverCombat	鼠王	And tonight, you will have your sweet revenge. We do not strike at Gotham empty-handed or empty-pawed. We strike with a mighty arsenal.	今晚，你们将得到甜美的复仇。我们不会空着双手，空着爪子去攻打哥谭。我们带着强大的武器库出击。
+N4_SHP_RatKingSpeech_OverCombat_RATKG_030	登上方舟/N4_SHP_RatKingSpeech_OverCombat	鼠王	The bombs and mines and various munitions aboard this ship, merely our first line of attack.	这艘船上的炸弹，地雷和各种弹药，不过是我们的第一波攻势。
+N4_SHP_RatKingSpeech_OverCombat_RATKG_040	登上方舟/N4_SHP_RatKingSpeech_OverCombat	鼠王	This vessel itself, just the tip of a poisoned arrowhead. Dipped and dripping with vitriol, your righteous indignation...your wrath.	这艘船本身，只是一枚毒箭的箭尖。蘸满了毒液，往下滴落，那是你们正义的愤慨……你们的愤怒。
+N4_SHP_RatKingSpeech_OverCombat_RATKG_050	登上方舟/N4_SHP_RatKingSpeech_OverCombat	鼠王	With this ship, with this poisonous arrow, we will pierce the scarred heart of Gotham, starting with the GCPD tower.	凭着这艘船，凭着这支毒箭，我们将刺穿哥谭伤痕累累的心脏，从GCPD大楼开始。
+N4_SHP_RatKingSpeech_OverCombat_RATKG_060	登上方舟/N4_SHP_RatKingSpeech_OverCombat	鼠王	And beyond, we will use the ordinances at our ready to reduce this city to rubble.	不仅如此，我们还将用手头的弹药，把这座城市化为瓦砾。
+N4_SHP_RatKingSpeech_OverCombat_RATKG_070	登上方舟/N4_SHP_RatKingSpeech_OverCombat	鼠王	All of you will bear witness to the death of one world and the dawning of a new one.	你们所有人都将见证，一个世界死去，一个新的世界破晓。
+N4_SHP_RatKingSpeech_OverCombat_RATKG_080	登上方舟/N4_SHP_RatKingSpeech_OverCombat	鼠王	We will crater the earth beneath us. Tree-lined sidewalks. City streets. A path for a commerce that has eluded us all our lives. Public buildings, the very bedrock of corruption and bad-faith politics.	我们会把脚下的大地炸成弹坑。林荫人行道。城市街道。一条商业之路，我们终其一生都无缘踏上。公共建筑，正是腐败和虚伪政治的根基。
+N4_SHP_RatKingSpeech_OverCombat_RATKG_090	登上方舟/N4_SHP_RatKingSpeech_OverCombat	鼠王	Rats, this is your call to arms! And a wake up call for the rest of the world. At midnight, it all becomes a fiery and screaming hellscape for the good people of Gotham.	老鼠们，这是对你们的战斗号召！也是给世上其他人的警钟。午夜一到，对哥谭的好人来说，一切都将变成烈焰与尖叫的地狱。
+N4_SHP_RatKingSpeech_OverCombat_RATKG_100	登上方舟/N4_SHP_RatKingSpeech_OverCombat	鼠王	Rome wasn't built in a day, but was brought to ruin in a single night.	罗马不是一天建成的，却在一夜之间化为废墟。
+N4_SHP_RatKingSpeech_OverCombat_RATKG_110	登上方舟/N4_SHP_RatKingSpeech_OverCombat	鼠王	So too will the fires of your belief spread beyond Gotham's shores.	你们信念的烈火，也将同样烧到哥谭的海岸之外。
+N4_SHP_RatKingSpeech_OverCombat_RATKG_120	登上方舟/N4_SHP_RatKingSpeech_OverCombat	鼠王	Our justice will cross oceans, undiluted by distance, and teeming with our wrath.	我们的正义将跨越大洋，不因距离而冲淡，满载着我们的愤怒。
+N4_SHP_RatKingSpeech_OverCombat_RATKG_130	登上方舟/N4_SHP_RatKingSpeech_OverCombat	鼠王	As rats pour from the decks of a ship onto a new land, our word will infest the hearts and minds of our brethren around the globe.	正如老鼠从船的甲板涌上新的土地，我们的话语也将占据全世界同胞的心灵与头脑。
+N4_SHP_RatKingSpeech_OverCombat_RATKG_140	登上方舟/N4_SHP_RatKingSpeech_OverCombat	鼠王	Our message will be clear: Be a rat, or be the corpse we feed upon.	我们的讯息很明确：要么做老鼠，要么做供我们啃食的尸体。
+N4_SHP_BoardingBoat_HurryUpLineA_BATMN_010	登上方舟/N4_SHP_BoardingBoat_HurryUpLineA	蝙蝠侠	Once that ship leaves, it's gone for good. And so is Gotham.	那艘船一旦开走，就再也追不上了。哥谭也就完了。
+N4_SHP_BoardingBoat_HurryUpLineB_BATMN_010	登上方舟/N4_SHP_BoardingBoat_HurryUpLineB	蝙蝠侠	The Rat King won't get away.	鼠王跑不掉的。
+N4_SHP_BoardingBoat_HurryUpLineC_BATMN_010	登上方舟/N4_SHP_BoardingBoat_HurryUpLineC	蝙蝠侠	This is my last chance to stop the Day of Wrath.	这是我阻止愤怒之日的最后机会。
+N4_SHP_BoardingBoat_HurryUpLineD_BARBA_010	登上方舟/N4_SHP_BoardingBoat_HurryUpLineD	芭芭拉·戈登	Hurry, Batman!	快，蝙蝠侠！
+N4_SHP_BoardingBoat_HurryUpLineE_BARBA_010	登上方舟/N4_SHP_BoardingBoat_HurryUpLineE	芭芭拉·戈登	You can make it!	你能赶上的！
+N4_SHP_BoardingBoat_SpeechComplete_RATKG_010	登上方舟/N4_SHP_BoardingBoat_SpeechComplete	鼠王	Ah, Gotham's knight errant. Full speed ahead!	啊，哥谭的游侠骑士。全速前进！
+N4_SHP_BoardingBoat_BoatChaseA_BATMN_010	登上方舟/N4_SHP_BoardingBoat_BoatChaseA	蝙蝠侠	The ship will clear the dock soon.	船很快就要离开码头了。
+N4_SHP_BoardingBoat_BoatChaseA_BARBA_020	登上方舟/N4_SHP_BoardingBoat_BoatChaseA	芭芭拉·戈登	Don't let it get away!	别让它跑了！
+N4_SHP_BoardingBoat_BoatChaseB_BATMN_010	登上方舟/N4_SHP_BoardingBoat_BoatChaseB	蝙蝠侠	It's accelerating.	它在加速。
+N4_SHP_BoardingBoat_BoatChaseB_ALFRD_020	登上方舟/N4_SHP_BoardingBoat_BoatChaseB	阿尔弗雷德	Faster, Master Bruce!	再快点，布鲁斯少爷！
+N4_SHP_BoardingBoat_GrappleAboard_BATMN_010	登上方舟/N4_SHP_BoardingBoat_GrappleAboard	蝙蝠侠	The anchor port. I can grapple aboard.	锚孔。我可以抓钩上船。
+N4_SHP_BoardingBoat_GrappleAboard_BARBA_020	登上方舟/N4_SHP_BoardingBoat_GrappleAboard	芭芭拉·戈登	Go!	上！
+N4_SHP_BoardingBoat_MissedTheBoat_BATMN_010	登上方舟/N4_SHP_BoardingBoat_MissedTheBoat	蝙蝠侠	No!	不！
+N4_SHP_BoardingBoat_MissedTheBoat_BARBA_020	登上方舟/N4_SHP_BoardingBoat_MissedTheBoat	芭芭拉·戈登	Batman!?	蝙蝠侠？！
+N4_SHP_BoardingBoat_MissedTheBoat_BATMN_030	登上方舟/N4_SHP_BoardingBoat_MissedTheBoat	蝙蝠侠	It's over. Barbara...get somewhere safe.	结束了。芭芭拉……去安全的地方。
+N4_SHP_BellyOfTheBoat_BatmanBoards_BARBA_010	船舱：笼中的囚犯/N4_SHP_BellyOfTheBoat_BatmanBoards	芭芭拉·戈登	You did it!	你做到了！
+N4_SHP_BellyOfTheBoat_BatmanBoards_BARBA_020	船舱：笼中的囚犯/N4_SHP_BellyOfTheBoat_BatmanBoards	芭芭拉·戈登	Just ahead you'll...find the holds. No telling what's down there.	前面你会……找到货舱。说不准下面有什么。
+N4_SHP_BellyOfTheBoat_BatmanBoards_BATMN_030	船舱：笼中的囚犯/N4_SHP_BellyOfTheBoat_BatmanBoards	蝙蝠侠	Barbara! Alfred?	芭芭拉！阿尔弗雷德？
+N4_SHP_BellyOfTheBoat_BatmanBoards_BATMN_040	船舱：笼中的囚犯/N4_SHP_BellyOfTheBoat_BatmanBoards	蝙蝠侠	This ship is shielding the signal. No matter. I'll head to the Bridge. I have to stop the Rat King.	这艘船屏蔽了信号。没关系。我去舰桥。我必须阻止鼠王。
+N4_SHP_BellyOfTheBoat_PressureDoorNudge_BATMN_010	船舱：笼中的囚犯/N4_SHP_BellyOfTheBoat_PressureDoorNudge	蝙蝠侠	I can get to the Bridge through the Holds below.	穿过下面的货舱，我就能到舰桥。
+N4_SHP_BellyOfTheBoat_CagedRats_BATMN_010	船舱：笼中的囚犯/N4_SHP_BellyOfTheBoat_CagedRats	蝙蝠侠	Someone's caged Rats in the ship's hold.	有人把老鼠们关在了货舱的笼子里。
+N4_SHP_BellyOfTheBoat_CagedRatsHi_SCARL_010	船舱：笼中的囚犯/N4_SHP_BellyOfTheBoat_CagedRatsHi	斯卡拉蒂	Batman?!	蝙蝠侠？！
+N4_SHP_BellyOfTheBoat_CagedRatsHi_SCARL_011	船舱：笼中的囚犯/N4_SHP_BellyOfTheBoat_CagedRatsHi	斯卡拉蒂	No Bats, only Rats!	不要蝙蝠，只要老鼠！
+N4_SHP_BellyOfTheBoat_CagedRatsHi_DILON_020	船舱：笼中的囚犯/N4_SHP_BellyOfTheBoat_CagedRatsHi	狄龙	Why are we trapped like prisoners?	为什么把我们像囚犯一样关着？
+N4_SHP_BellyOfTheBoat_CagedRatsHi_DILON_021	船舱：笼中的囚犯/N4_SHP_BellyOfTheBoat_CagedRatsHi	狄龙	We're ready to serve you, Rat King!	我们准备好为您效劳了，鼠王！
+N4_SHP_BellyOfTheBoat_CagedRatsHi_BULRD_040	船舱：笼中的囚犯/N4_SHP_BellyOfTheBoat_CagedRatsHi	布拉德	The Bat's here to witness the Rat King's victory. He has been lured. And now he's trapped.	蝙蝠是来见证鼠王的胜利的。他被引来了。现在他也被困住了。
+N4_SHP_BellyOfTheBoat_CagedRatsHi_BULRD_041	船舱：笼中的囚犯/N4_SHP_BellyOfTheBoat_CagedRatsHi	布拉德	Come to beat us down again, Bat?	又来揍我们了，蝙蝠？
+N4_SHP_BellyOfTheBoat_CagedRatsHi_TELEM_050	船舱：笼中的囚犯/N4_SHP_BellyOfTheBoat_CagedRatsHi	泰勒曼	Keep gawkin', Batman. Once we're free, you're gettin' swarmed.	接着瞪眼看吧，蝙蝠侠。等我们一自由，就会蜂拥而上把你淹没。
+N4_SHP_BellyOfTheBoat_CagedRatsHi_TELEM_051	船舱：笼中的囚犯/N4_SHP_BellyOfTheBoat_CagedRatsHi	泰勒曼	Strength in numbers... You're weak!	人多力量大……你太弱了！
+N4_SHP_BellyOfTheBoat_CagedRatsHi_JOHNS_060	船舱：笼中的囚犯/N4_SHP_BellyOfTheBoat_CagedRatsHi	约翰森	Hey, you, Bat! Anyone! Get us out of here!	嘿，你，蝙蝠！谁都行！放我们出去！
+N4_SHP_BellyOfTheBoat_CagedRatsHi_JOHNS_061	船舱：笼中的囚犯/N4_SHP_BellyOfTheBoat_CagedRatsHi	约翰森	This isn't how it's supposed to go down.	事情不该是这样的。
+N4_SHP_BellyOfTheBoat_CagedRatsHi_VERNO_070	船舱：笼中的囚犯/N4_SHP_BellyOfTheBoat_CagedRatsHi	弗农	This is our moment of triumph, Bat!	这是我们胜利的时刻，蝙蝠！
+N4_SHP_BellyOfTheBoat_CagedRatsHi_VERNO_071	船舱：笼中的囚犯/N4_SHP_BellyOfTheBoat_CagedRatsHi	弗农	The Rats will rise!	老鼠将会崛起！
+N4_SHP_BellyOfTheBoat_CagedRatsHi_DARCY_080	船舱：笼中的囚犯/N4_SHP_BellyOfTheBoat_CagedRatsHi	达西	Gotham's gonna burn, and we're holdin' the match!	哥谭会烧起来，火柴就在我们手里！
+N4_SHP_BellyOfTheBoat_CagedRatsHi_DARCY_081	船舱：笼中的囚犯/N4_SHP_BellyOfTheBoat_CagedRatsHi	达西	We're gonna make July Fourth look like firecrackers!	跟我们比起来，七月四日不过是放鞭炮！
+N4_SHP_BellyOfTheBoat_CagedRatsHi_SHFTY_090	船舱：笼中的囚犯/N4_SHP_BellyOfTheBoat_CagedRatsHi	阿尔瓦罗	This is bullshit!	这太扯了！
+N4_SHP_BellyOfTheBoat_CagedRatsHi_SHFTY_091	船舱：笼中的囚犯/N4_SHP_BellyOfTheBoat_CagedRatsHi	阿尔瓦罗	Rat King! Release us!	鼠王！放开我们！
+N4_SHP_BellyOfTheBoat_CagedRatsButton_SCARL_010	船舱：笼中的囚犯/N4_SHP_BellyOfTheBoat_CagedRatsButton	斯卡拉蒂	We're instruments of destruction. Why keep us in a cage?	我们是毁灭的工具。为什么把我们关在笼子里？
+N4_SHP_BellyOfTheBoat_CagedRatsButton_SCARL_011	船舱：笼中的囚犯/N4_SHP_BellyOfTheBoat_CagedRatsButton	斯卡拉蒂	We had our run of the Ark until tonight. What changed?	今晚之前，方舟上哪里我们都能去。怎么就变了？
+N4_SHP_BellyOfTheBoat_CagedRatsButton_DILON_020	船舱：笼中的囚犯/N4_SHP_BellyOfTheBoat_CagedRatsButton	狄龙	The Rat King released us from bondage to join him on his Ark. Why are we chained?	鼠王把我们从枷锁中解救出来，让我们登上他的方舟。那为什么又把我们锁起来？
+N4_SHP_BellyOfTheBoat_CagedRatsButton_DILON_021	船舱：笼中的囚犯/N4_SHP_BellyOfTheBoat_CagedRatsButton	狄龙	Why are you here? This was supposed to be our moment!	你来这里干什么？这本该是我们的时刻！
+N4_SHP_BellyOfTheBoat_CagedRatsButton_BULRD_040	船舱：笼中的囚犯/N4_SHP_BellyOfTheBoat_CagedRatsButton	布拉德	I don't know why the Rat King has put us behind bars, but I know this: the next time we emerge, we will be home.	我不知道鼠王为什么把我们关在栏杆后面，但我知道一点：等我们再出去，就到家了。
+N4_SHP_BellyOfTheBoat_CagedRatsButton_BULRD_041	船舱：笼中的囚犯/N4_SHP_BellyOfTheBoat_CagedRatsButton	布拉德	I see now. The bars are here to protect us from the real criminal. You.	我现在明白了。这些栏杆是为了保护我们，免受真正的罪犯伤害。就是你。
+N4_SHP_BellyOfTheBoat_CagedRatsButton_TELEM_050	船舱：笼中的囚犯/N4_SHP_BellyOfTheBoat_CagedRatsButton	泰勒曼	Our king has led us to the Ark. He will lead us to the promised land!	吾王带我们登上了方舟。他会带我们去应许之地！
+N4_SHP_BellyOfTheBoat_CagedRatsButton_TELEM_051	船舱：笼中的囚犯/N4_SHP_BellyOfTheBoat_CagedRatsButton	泰勒曼	Why we can't be above deck? I wanna see it for myself!	我们为什么不能到甲板上去？我想亲眼看看！
+N4_SHP_BellyOfTheBoat_CagedRatsButton_JOHNS_060	船舱：笼中的囚犯/N4_SHP_BellyOfTheBoat_CagedRatsButton	约翰森	Riot, they said, and you'll be free. So tell me, this look like freedom to you?	他们说，暴动吧，然后你们就自由了。你告诉我，这在你看来像自由吗？
+N4_SHP_BellyOfTheBoat_CagedRatsButton_JOHNS_061	船舱：笼中的囚犯/N4_SHP_BellyOfTheBoat_CagedRatsButton	约翰森	I dunno man, kinda got a feeling someone dealt us a losing hand here.	我说不好，哥们，我总觉得有人发给咱们一手烂牌。
+N4_SHP_BellyOfTheBoat_CagedRatsButton_VERNO_070	船舱：笼中的囚犯/N4_SHP_BellyOfTheBoat_CagedRatsButton	弗农	We're Rats, man. We're the good guys.	我们是老鼠，哥们。我们是好人。
+N4_SHP_BellyOfTheBoat_CagedRatsButton_VERNO_071	船舱：笼中的囚犯/N4_SHP_BellyOfTheBoat_CagedRatsButton	弗农	The brotherhood of Rats will take back what's ours.	老鼠兄弟会将夺回属于我们的东西。
+N4_SHP_BellyOfTheBoat_CagedRatsButton_DARCY_080	船舱：笼中的囚犯/N4_SHP_BellyOfTheBoat_CagedRatsButton	达西	We were never missing. We were here.	我们从来没失踪过。我们就在这里。
+N4_SHP_BellyOfTheBoat_CagedRatsButton_DARCY_081	船舱：笼中的囚犯/N4_SHP_BellyOfTheBoat_CagedRatsButton	达西	The pillars have fallen. Next stop, Gotham.	支柱已经倒塌。下一站，哥谭。
+N4_SHP_BellyOfTheBoat_CagedRatsButton_SHFTY_090	船舱：笼中的囚犯/N4_SHP_BellyOfTheBoat_CagedRatsButton	阿尔瓦罗	We're going to build paradise...if we ever get out of prison.	我们要建造天堂……要是还能出狱的话。
+N4_SHP_BellyOfTheBoat_CagedRatsButton_SHFTY_091	船舱：笼中的囚犯/N4_SHP_BellyOfTheBoat_CagedRatsButton	阿尔瓦罗	The pigs are gonna be hurting when we're done today.	等我们今天完事，有那些猪受的。
+N4_SHP_BellyOfTheBoat_CagedRatsWalla_SCARL_010	船舱：笼中的囚犯/N4_SHP_BellyOfTheBoat_CagedRatsWalla	斯卡拉蒂	Let us out!	放我们出去！
+N4_SHP_BellyOfTheBoat_CagedRatsWalla_DILON_010	船舱：笼中的囚犯/N4_SHP_BellyOfTheBoat_CagedRatsWalla	狄龙	Let us out!	放我们出去！
+N4_SHP_BellyOfTheBoat_CagedRatsWalla_VERNO_010	船舱：笼中的囚犯/N4_SHP_BellyOfTheBoat_CagedRatsWalla	弗农	Let us out!	放我们出去！
+N4_SHP_BellyOfTheBoat_CagedRatsWalla_DARCY_010	船舱：笼中的囚犯/N4_SHP_BellyOfTheBoat_CagedRatsWalla	达西	Let us out!	放我们出去！
+N4_SHP_BellyOfTheBoat_CagedRatsWalla_SHFTY_010	船舱：笼中的囚犯/N4_SHP_BellyOfTheBoat_CagedRatsWalla	阿尔瓦罗	Let us out!	放我们出去！
+N4_SHP_BellyOfTheBoat_CagedRatsWalla_SCARL_020	船舱：笼中的囚犯/N4_SHP_BellyOfTheBoat_CagedRatsWalla	斯卡拉蒂	C'mon, this got old an hour ago!	得了，一个钟头前就不好玩了！
+N4_SHP_BellyOfTheBoat_CagedRatsWalla_DILON_020	船舱：笼中的囚犯/N4_SHP_BellyOfTheBoat_CagedRatsWalla	狄龙	Rats will rise!	老鼠将会崛起！
+N4_SHP_BellyOfTheBoat_CagedRatsWalla_VERNO_020	船舱：笼中的囚犯/N4_SHP_BellyOfTheBoat_CagedRatsWalla	弗农	We're Rats!	我们是老鼠！
+N4_SHP_BellyOfTheBoat_CagedRatsWalla_DARCY_020	船舱：笼中的囚犯/N4_SHP_BellyOfTheBoat_CagedRatsWalla	达西	You can't hold us down!	你们压不住我们！
+N4_SHP_BellyOfTheBoat_CagedRatsWalla_SHFTY_020	船舱：笼中的囚犯/N4_SHP_BellyOfTheBoat_CagedRatsWalla	阿尔瓦罗	Give us what's ours!	把属于我们的给我们！
+N4_SHP_BellyOfTheBoat_CagedRatsWalla_SCARL_030	船舱：笼中的囚犯/N4_SHP_BellyOfTheBoat_CagedRatsWalla	斯卡拉蒂	Rats weren't meant for cages.	老鼠不是用来关笼子的。
+N4_SHP_BellyOfTheBoat_CagedRatsWalla_DILON_030	船舱：笼中的囚犯/N4_SHP_BellyOfTheBoat_CagedRatsWalla	狄龙	C'mon what gives?	搞什么，怎么回事？
+N4_SHP_BellyOfTheBoat_CagedRatsWalla_VERNO_030	船舱：笼中的囚犯/N4_SHP_BellyOfTheBoat_CagedRatsWalla	弗农	Freedom!	自由！
+N4_SHP_BellyOfTheBoat_CagedRatsWalla_DARCY_030	船舱：笼中的囚犯/N4_SHP_BellyOfTheBoat_CagedRatsWalla	达西	We're with the cause, man!	我们是支持这事业的，哥们！
+N4_SHP_BellyOfTheBoat_CagedRatsWalla_SHFTY_030	船舱：笼中的囚犯/N4_SHP_BellyOfTheBoat_CagedRatsWalla	阿尔瓦罗	You won't intimidate us!	你们吓不倒我们！
+N4_SHP_BellyOfTheBoat_CagedRatsBye_BATMN_010	船舱：笼中的囚犯/N4_SHP_BellyOfTheBoat_CagedRatsBye	蝙蝠侠	I'll come back and free these Rats.	我会回来放了这些老鼠。
+N4_SHP_BellyOfTheBoat_CagedRatsBye_BULRD_010	船舱：笼中的囚犯/N4_SHP_BellyOfTheBoat_CagedRatsBye	布拉德	You're the one's gonna need saving when we take Gotham!	等我们拿下哥谭，需要人救的就是你了！
+N4_SHP_BellyOfTheBoat_CagedRatsBye_BULRD_020	船舱：笼中的囚犯/N4_SHP_BellyOfTheBoat_CagedRatsBye	布拉德	You hear me, Batman?!	你听见我的话了吗，蝙蝠侠？！
+N4_SHP_TheBrig_YamashiroIntro_TAKEO_010	发现山城/N4_SHP_TheBrig_YamashiroIntro	山城猛夫	Hey, Batman! I'm a cop!	嘿，蝙蝠侠！我是警察！
+N4_SHP_TheBrig_YamashiroIgnored_TAKEO_010	发现山城/N4_SHP_TheBrig_YamashiroIgnored	山城猛夫	Batman! Get me out of here!	蝙蝠侠！放我出去！
+N4_SHP_TheBrig_YamashiroIgnored_TAKEO_020	发现山城/N4_SHP_TheBrig_YamashiroIgnored	山城猛夫	Man, this assignment blows.	唉，这任务真烂。
+N4_SHP_TheBrig_YamashiroConvo_TAKEO_010	发现山城/N4_SHP_TheBrig_YamashiroConvo	山城猛夫	"Talk about ""nick of time."" I'm a cop. Gordon sent me in undercover."	你来得可真及时。我是警察。戈登派我来卧底的。
+N4_SHP_TheBrig_YamashiroConvo_BATMN_020	发现山城/N4_SHP_TheBrig_YamashiroConvo	蝙蝠侠	I know. How did you get here?	我知道。你怎么会在这里？
+N4_SHP_TheBrig_YamashiroConvo_TAKEO_030	发现山城/N4_SHP_TheBrig_YamashiroConvo	山城猛夫	TYGER...at least I thought they were TYGER, but they were working for the Rats. Caught me snooping the other night, bagged me and brought me here.	TYGER……至少我以为他们是TYGER，可他们在替老鼠办事。前几天晚上，他们发现我在四处打探，就把我绑了，带到这里。
+N4_SHP_TheBrig_YamashiroConvo_BATMN_040	发现山城/N4_SHP_TheBrig_YamashiroConvo	蝙蝠侠	Did you find the Rat King?	你找到鼠王了吗？
+N4_SHP_TheBrig_YamashiroConvo_TAKEO_050	发现山城/N4_SHP_TheBrig_YamashiroConvo	山城猛夫	No, but get this, they caught the DA too.	没有，不过你听听这个，他们把检察官也抓了。
+N4_SHP_TheBrig_YamashiroConvo_BATMN_060	发现山城/N4_SHP_TheBrig_YamashiroConvo	蝙蝠侠	You saw Harvey Dent?	你看见哈维·丹特了？
+N4_SHP_TheBrig_YamashiroConvo_TAKEO_070	发现山城/N4_SHP_TheBrig_YamashiroConvo	山城猛夫	Just heard his voice. He’s onboard.	只听见了他的声音。他就在船上。
+N4_SHP_TheBrig_YamashiroConvo_TAKEO_080	发现山城/N4_SHP_TheBrig_YamashiroConvo	山城猛夫	Look, we need to get Gordon on this now! Get me out. I can help!	听着，我们得马上通知戈登！放我出去。我能帮忙！
+N4_SHP_TheBrig_YamashiroConvo_BATMN_090	发现山城/N4_SHP_TheBrig_YamashiroConvo	蝙蝠侠	No. You're safer here.	不。你待在这里更安全。
+N4_SHP_TheBrig_YamashiroConvo_TAKEO_100	发现山城/N4_SHP_TheBrig_YamashiroConvo	山城猛夫	What?!	什么？！
+N4_SHP_TheBrig_YamashiroConvo_TAKEO_110	发现山城/N4_SHP_TheBrig_YamashiroConvo	山城猛夫	Then go. Stop the Rat King.	那就去吧。阻止鼠王。
+N4_SHP_TheBrig_YamashiroNudgeFifteenSeconds_TAKEO_010	发现山城/N4_SHP_TheBrig_YamashiroNudgeFifteenSeconds	山城猛夫	So what, you’re just going to stand there?	怎么，你就打算站在那里？
+N4_SHP_TheBrig_YamashiroNudgeThirtySeconds_TAKEO_010	发现山城/N4_SHP_TheBrig_YamashiroNudgeThirtySeconds	山城猛夫	Go, stop the Rat King!	去吧，阻止鼠王！
+N4_SHP_TheBrig_YamashiroNudgeOneMinute_TAKEO_010	发现山城/N4_SHP_TheBrig_YamashiroNudgeOneMinute	山城猛夫	Fine, if that's what you want.	行吧，随你的便。
+N4_SHP_TheBrig_BatmanWalksAway_TAKEO_010	发现山城/N4_SHP_TheBrig_BatmanWalksAway	山城猛夫	Man, last time I go undercover.	唉，我再也不干卧底了。
+N4_SHP_TheBrig_YamashiroSoftlock_BATMN_010	发现山城/N4_SHP_TheBrig_YamashiroSoftlock	蝙蝠侠	I need to check on Yamashiro.	我得去看看山城。
+N4_SHP_TheBrig_YamashiroSoftlock_BATMN_020	发现山城/N4_SHP_TheBrig_YamashiroSoftlock	蝙蝠侠	Yamashiro might have intel.	山城也许有情报。
+N4_SHP_TheBrig_NudgeToElevator_BATMN_010	发现山城/N4_SHP_TheBrig_NudgeToElevator	蝙蝠侠	I'll head to the deck.	我去甲板。
+N4_SHP_TheBrig_NudgeToElevator_BATMN_020	发现山城/N4_SHP_TheBrig_NudgeToElevator	蝙蝠侠	Nothing more down here.	下面没有别的了。
+N4_SHP_RearDeck_Intro_BATMN_010	甲板与无线电室：鼠王是谁/N4_SHP_RearDeck_Intro	蝙蝠侠	This has gone from bad to worse. The Rats and Nakano said TYGER's here.	情况越来越糟了。老鼠们和中野都说TYGER在这里。
+N4_SHP_RearDeck_Intro_BATMN_020	甲板与无线电室：鼠王是谁/N4_SHP_RearDeck_Intro	蝙蝠侠	They'll be on me as soon as I step on deck.	我一踏上甲板，他们就会扑上来。
+N4_SHP_RearDeck_GuardsSpeech_RONIS_010	甲板与无线电室：鼠王是谁/N4_SHP_RearDeck_GuardsSpeech	狱警罗尼	Come to kill some Rats with us, Batman?	来跟我们一起杀老鼠吗，蝙蝠侠？
+N4_SHP_RearDeck_GuardsSpeech_BATMN_020	甲板与无线电室：鼠王是谁/N4_SHP_RearDeck_GuardsSpeech	蝙蝠侠	For what you've done to them, you're lucky I don't kill.	就凭你们对他们做的事，该庆幸我不杀人。
+N4_SHP_RearDeck_GuardsSpeech_RONIS_030	甲板与无线电室：鼠王是谁/N4_SHP_RearDeck_GuardsSpeech	狱警罗尼	The Day of Wrath starts now...over your dead body.	愤怒之日现在开始……先踩过你的尸体。
+N4_SHP_RearDeck_CombatTauntA_DOMIN_010	甲板与无线电室：鼠王是谁/N4_SHP_RearDeck_CombatTauntA	狱警多米尼克	You're no better than the Rats!	你不比那些老鼠强！
+N4_SHP_RearDeck_CombatTauntB_SIJHN_010	甲板与无线电室：鼠王是谁/N4_SHP_RearDeck_CombatTauntB	狱警西	You might not be a Rat, but you can drown like one!	你也许不是老鼠，但能像老鼠一样淹死！
+N4_SHP_RearDeck_CombatTauntC_KASMN_010	甲板与无线电室：鼠王是谁/N4_SHP_RearDeck_CombatTauntC	狱警考斯曼	You and all them deserve to die!	你和他们全都该死！
+N4_SHP_RearDeck_CombatTauntD_WARIG_010	甲板与无线电室：鼠王是谁/N4_SHP_RearDeck_CombatTauntD	狱警韦林	We'll show you what real justice looks like!	我们让你看看，真正的正义是什么样！
+N4_SHP_RearDeck_GuardsDefated_BATMN_010	甲板与无线电室：鼠王是谁/N4_SHP_RearDeck_GuardsDefated	蝙蝠侠	TYGER...the Rat King's private army.	TYGER……鼠王的私人军队。
+N4_SHP_RearDeck_GuardsDefated_BARBA_020	甲板与无线电室：鼠王是谁/N4_SHP_RearDeck_GuardsDefated	芭芭拉·戈登	Batman! You disappeared. Are you... Are you...?	蝙蝠侠！你刚才断线了。你……你没……？
+N4_SHP_RearDeck_GuardsDefated_BATMN_030	甲板与无线电室：鼠王是谁/N4_SHP_RearDeck_GuardsDefated	蝙蝠侠	I'm safe, but the Rats aren't...and neither is Gotham.	我没事，但老鼠们有危险……哥谭也是。
+N4_SHP_RearDeck_GuardsDefated_BATMN_040	甲板与无线电室：鼠王是谁/N4_SHP_RearDeck_GuardsDefated	蝙蝠侠	Nakano said the Rat King has Harvey. They must be in the Radio Room.	中野说鼠王抓了哈维。他们一定在无线电室。
+N4_SHP_RearDeck_RadioRoomNudge_BATMN_010	甲板与无线电室：鼠王是谁/N4_SHP_RearDeck_RadioRoomNudge	蝙蝠侠	The Rat King's in the Radio Room.	鼠王在无线电室。
+N4_SHP_RearDeck_RadioRoomNudge_BATMN_020	甲板与无线电室：鼠王是谁/N4_SHP_RearDeck_RadioRoomNudge	蝙蝠侠	The Rat King's close...and he has Harvey.	鼠王就在附近……哈维在他手里。
+N4_SHP_RearDeck_RadioRoomNudge_BATMN_030	甲板与无线电室：鼠王是谁/N4_SHP_RearDeck_RadioRoomNudge	蝙蝠侠	Once I get to the Radio Room, I'll end this for good.	等我到了无线电室，就彻底了结这一切。
+N4_SHP_RadioRoom_Silhouette_BATMN_010	甲板与无线电室：鼠王是谁/N4_SHP_RadioRoom_Silhouette	蝙蝠侠	No. Oh, Harvey...	不。哦，哈维……
+N4_SHP_RadioRoom_RatKingRant_RATKG_010	甲板与无线电室：鼠王是谁/N4_SHP_RadioRoom_RatKingRant	鼠王	When the clock strikes midnight, we strike Gotham!	当时钟敲响午夜，我们就向哥谭出击！
+N4_SHP_RadioRoom_RatKingRant_RATKG_020	甲板与无线电室：鼠王是谁/N4_SHP_RadioRoom_RatKingRant	鼠王	Though you are caged now, soon you will be free. Free to take what is rightfully yours. Free to feast on the spoils hoarded by the corrupt elites of our city!	你们此刻虽身在笼中，但很快就会自由。自由地拿走本就属于你们的东西。自由地享用我们城中腐败精英囤积的财宝！
+N4_SHP_RadioRoom_RatKingRant_RATKG_030	甲板与无线电室：鼠王是谁/N4_SHP_RadioRoom_RatKingRant	鼠王	And when dawn breaks, so too will the spines of our oppressors, crushed beneath our huddled masses.	当黎明破晓，我们压迫者的脊梁也将断裂，被我们拥挤的人群碾得粉碎。
+N4_SHP_RadioRoom_RatKingRant_RATKG_040	甲板与无线电室：鼠王是谁/N4_SHP_RadioRoom_RatKingRant	鼠王	And our outrage will burn as hot as the sun, the sun that rises over this, our day of wrath!	我们的怒火将燃烧得像太阳一样炽热，那轮在我们的愤怒之日升起的太阳！
+N4_SHP_RadioRoom_RatKingRantB_BATMN_010	甲板与无线电室：鼠王是谁/N4_SHP_RadioRoom_RatKingRantB	蝙蝠侠	Dent!	丹特！
+N4_SHP_RadioRoom_HarveyConvo_HARVY_010	甲板与无线电室：鼠王是谁/N4_SHP_RadioRoom_HarveyConvo	哈维·丹特	Batman.	蝙蝠侠。
+N4_SHP_RadioRoom_HarveyConvo_HARVY_015	甲板与无线电室：鼠王是谁/N4_SHP_RadioRoom_HarveyConvo	哈维·丹特	When did you get here?	你什么时候来的？
+N4_SHP_RadioRoom_HarveyConvo_HARVY_020	甲板与无线电室：鼠王是谁/N4_SHP_RadioRoom_HarveyConvo	哈维·丹特	I can handle this.	这事我能处理。
+N4_SHP_RadioRoom_HarveyConvo_BATMN_030	甲板与无线电室：鼠王是谁/N4_SHP_RadioRoom_HarveyConvo	蝙蝠侠	Handle what?	处理什么？
+N4_SHP_RadioRoom_HarveyConvo_HARVY_040	甲板与无线电室：鼠王是谁/N4_SHP_RadioRoom_HarveyConvo	哈维·丹特	Saving Gotham! The hell do you think I'm doing here?!	拯救哥谭！你以为我他妈在这里干什么？！
+N4_SHP_RadioRoom_HarveyConvo_HARVY_050	甲板与无线电室：鼠王是谁/N4_SHP_RadioRoom_HarveyConvo	哈维·丹特	The Rat King is on the ship!	鼠王就在船上！
+N4_SHP_RadioRoom_HarveyConvo_HARVY_060	甲板与无线电室：鼠王是谁/N4_SHP_RadioRoom_HarveyConvo	哈维·丹特	That bastard, he sabotaged the controls in the bridge.	那个混蛋，他破坏了舰桥的操纵装置。
+N4_SHP_RadioRoom_HarveyConvo_HARVY_070	甲板与无线电室：鼠王是谁/N4_SHP_RadioRoom_HarveyConvo	哈维·丹特	And he sent us on a collision course for Gotham.	他还让我们朝着哥谭一头撞过去。
+N4_SHP_RadioRoom_HarveyConvo_HARVY_080	甲板与无线电室：鼠王是谁/N4_SHP_RadioRoom_HarveyConvo	哈维·丹特	But that's never gonna happen.	但那永远不会发生。
+N4_SHP_RadioRoom_HarveyConvo_HARVY_090	甲板与无线电室：鼠王是谁/N4_SHP_RadioRoom_HarveyConvo	哈维·丹特	Because I am gonna blow this ship out of the water.	因为我要把这艘船炸沉。
+N4_SHP_RadioRoom_HarveyConvo_HARVY_100	甲板与无线电室：鼠王是谁/N4_SHP_RadioRoom_HarveyConvo	哈维·丹特	No more Rats...	再也没有老鼠……
+N4_SHP_RadioRoom_HarveyConvo_HARVY_103	甲板与无线电室：鼠王是谁/N4_SHP_RadioRoom_HarveyConvo	哈维·丹特	No more Rat King.	再也没有鼠王。
+N4_SHP_RadioRoom_HarveyConvo_HARVY_105	甲板与无线电室：鼠王是谁/N4_SHP_RadioRoom_HarveyConvo	蝙蝠侠	You are the Rat King.	你就是鼠王。
+N4_SHP_RadioRoom_HarveyConvo_BATMN_110	甲板与无线电室：鼠王是谁/N4_SHP_RadioRoom_HarveyConvo	蝙蝠侠	Dent, you're not well.	丹特，你病了。
+N4_SHP_RadioRoom_HarveyConvo_HARVY_120	甲板与无线电室：鼠王是谁/N4_SHP_RadioRoom_HarveyConvo	哈维·丹特	I know what you're trying to do.	我知道你想干什么。
+N4_SHP_RadioRoom_HarveyConvo_HARVY_130	甲板与无线电室：鼠王是谁/N4_SHP_RadioRoom_HarveyConvo	哈维·丹特	But you don't get to be the hero tonight.	但今晚，英雄轮不到你来当。
+N4_SHP_Bridge_Wakeup_ALFRD_010	舰桥：船只撞向GCPD/N4_SHP_Bridge_Wakeup	阿尔弗雷德	Master Bruce! Is Harvey—	布鲁斯少爷！哈维他——
+N4_SHP_Bridge_Wakeup_BATMN_020	舰桥：船只撞向GCPD/N4_SHP_Bridge_Wakeup	蝙蝠侠	Harvey is the Rat King... I need to find him, Alfred.	哈维就是鼠王……我得找到他，阿尔弗雷德。
+N4_SHP_Bridge_FollowHarvey_BATMN_010	舰桥：船只撞向GCPD/N4_SHP_Bridge_FollowHarvey	蝙蝠侠	The ship's controls are sabotaged.	船的操纵装置被破坏了。
+N4_SHP_Bridge_FollowHarvey_BATMN_020	舰桥：船只撞向GCPD/N4_SHP_Bridge_FollowHarvey	蝙蝠侠	This ship is now a missile headed straight for Gotham.	这艘船现在就是一枚直奔哥谭的导弹。
+N4_SHP_Bridge_FollowHarvey_BATMN_030	舰桥：船只撞向GCPD/N4_SHP_Bridge_FollowHarvey	蝙蝠侠	And there's a bomb on the foredeck.	前甲板上还有一枚炸弹。
+N4_SHP_Bridge_WarningLights_BATMN_010	舰桥：船只撞向GCPD/N4_SHP_Bridge_WarningLights	蝙蝠侠	We're heading straight for Gotham.	我们正直奔哥谭。
+N4_SHP_Bridge_WarningLights_BATMN_020	舰桥：船只撞向GCPD/N4_SHP_Bridge_WarningLights	蝙蝠侠	But crashing would only damage the shoreline. Something else is going on.	但撞上去只会破坏海岸线。一定还有别的事。
+N4_SHP_Bridge_AlfredMessage_ALFRD_010	舰桥：船只撞向GCPD/N4_SHP_Bridge_AlfredMessage	阿尔弗雷德	Master Bruce! Another message from Harvey—	布鲁斯少爷！哈维又发来一条留言——
+N4_SHP_Bridge_AlfredMessage_BATMN_020	舰桥：船只撞向GCPD/N4_SHP_Bridge_AlfredMessage	蝙蝠侠	Harvey thinks he can save Gotham.	哈维以为他能拯救哥谭。
+N4_SHP_Bridge_AlfredMessage_ALFRD_030	舰桥：船只撞向GCPD/N4_SHP_Bridge_AlfredMessage	阿尔弗雷德	Be that as it may, he says that—	就算如此，他说——
+N4_SHP_Bridge_AlfredMessage_BATMN_040	舰桥：船只撞向GCPD/N4_SHP_Bridge_AlfredMessage	蝙蝠侠	I need to talk to Barbara. Now.	我得和芭芭拉谈谈。马上。
+N4_SHP_Bridge_AlfredMessage_ALFRD_050	舰桥：船只撞向GCPD/N4_SHP_Bridge_AlfredMessage	阿尔弗雷德	Certainly.	好的。
+N4_SHP_Bridge_AlfredMessage_BATMN_050	舰桥：船只撞向GCPD/N4_SHP_Bridge_AlfredMessage	蝙蝠侠	I know, Dent intends to blow us out of the water. Barbara, alert GCPD headquarters and scan the harbor for any other ships in the blast radius.	我知道，丹特打算把我们炸沉。芭芭拉，通知GCPD总部，再扫描港口，看爆炸范围内有没有别的船。
+N4_SHP_Bridge_AlfredMessage_BATMN_070	舰桥：船只撞向GCPD/N4_SHP_Bridge_AlfredMessage	蝙蝠侠	And I'll clear the decks while you do.	你去办的时候，我来肃清甲板。
+N4_SHP_Bridge_CrashCourse_BARBA_010	舰桥：船只撞向GCPD/N4_SHP_Bridge_CrashCourse	芭芭拉·戈登	Batman?	蝙蝠侠？
+N4_SHP_Bridge_CrashCourse_BATMN_020	舰桥：船只撞向GCPD/N4_SHP_Bridge_CrashCourse	蝙蝠侠	The Rat King will crash this ship into Gotham, but Dent said he’ll blow us out of the water before we get there. The left hand doesn’t know what the right hand's doing. Scan the ship for improvised explosives.	鼠王要让这艘船撞进哥谭，可丹特说，不等我们到那里，他就会把我们炸沉。左手不知道右手在做什么。扫描这艘船，看有没有自制爆炸物。
+N4_SHP_Bridge_CrashCourse_BARBA_030	舰桥：船只撞向GCPD/N4_SHP_Bridge_CrashCourse	芭芭拉·戈登	I'll check the satellite feed.	我去查卫星画面。
+N4_SHP_Bridge_CrashCourse_BATMN_040	舰桥：船只撞向GCPD/N4_SHP_Bridge_CrashCourse	蝙蝠侠	And I'll clear the decks while you do.	你去办的时候，我来肃清甲板。
+N4_SHP_ShipDeck_EavesDroppingCops_GCPD1_010	舰桥：船只撞向GCPD/N4_SHP_ShipDeck_EavesDroppingCops	GCPD警官	You get the sense that Dent's goin' over the edge?	你有没有觉得，丹特快要失控了？
+N4_SHP_ShipDeck_EavesDroppingCops_OFPET_020	舰桥：船只撞向GCPD/N4_SHP_ShipDeck_EavesDroppingCops	佩蒂特警官	Yeah. And we're goin' with him.	有啊。而且咱们跟他一起。
+N4_SHP_ShipDeck_EavesDroppingCops_GCPD1_030	舰桥：船只撞向GCPD/N4_SHP_ShipDeck_EavesDroppingCops	GCPD警官	How's this gonna square with Gordon?	戈登那边怎么交代？
+N4_SHP_ShipDeck_EavesDroppingCops_OFPET_040	舰桥：船只撞向GCPD/N4_SHP_ShipDeck_EavesDroppingCops	佩蒂特警官	Who cares. Dent's got the brass to take matters into his own hands.	管他呢。丹特有胆量自己动手。
+N4_SHP_ShipDeck_EavesDroppingCops_OFPET_050	舰桥：船只撞向GCPD/N4_SHP_ShipDeck_EavesDroppingCops	佩蒂特警官	You make your own justice in this world, and you can't serve two masters. Screw the law.	在这世上，正义得自己创造，而且一仆不能侍二主。去他的法律。
+N4_SHP_ShipDeck_EavesDroppingCops2_GCPD1_010	舰桥：船只撞向GCPD/N4_SHP_ShipDeck_EavesDroppingCops2	GCPD警官	Who's TYGER workin' with on this ship?	TYGER在这船上到底跟谁干？
+N4_SHP_ShipDeck_EavesDroppingCops2_OFPET_020	舰桥：船只撞向GCPD/N4_SHP_ShipDeck_EavesDroppingCops2	佩蒂特警官	Beats me. They won't say a thing. Employer confidentiality, but I'm pretty sure it ain't Dent.	我哪知道。他们一个字都不肯说。说是要替雇主保密，但我敢说不是丹特。
+N4_SHP_ShipDeck_EavesDroppingCops2_GCPD1_030	舰桥：船只撞向GCPD/N4_SHP_ShipDeck_EavesDroppingCops2	GCPD警官	Think Dent's workin' with someone?	你觉得丹特有没有跟别人联手？
+N4_SHP_ShipDeck_EavesDroppingCops2_OFPET_040	舰桥：船只撞向GCPD/N4_SHP_ShipDeck_EavesDroppingCops2	佩蒂特警官	Yeah, us. When we get where we're goin', TYGER better watch its back.	有啊，咱们。等咱们到了地方，TYGER最好小心背后。
+N4_SHP_ShipDeck_EavesDroppingCops3_GCPD1_010	舰桥：船只撞向GCPD/N4_SHP_ShipDeck_EavesDroppingCops3	GCPD警官	Dent's got the right idea. Any cop knows the prison system doesn’t work.	丹特的想法是对的。当警察的都知道，监狱制度根本没用。
+N4_SHP_ShipDeck_EavesDroppingCops3_GCPD1_020	舰桥：船只撞向GCPD/N4_SHP_ShipDeck_EavesDroppingCops3	GCPD警官	People we throw in prison come back on the streets worse than they were before. Time for a new angle.	咱们扔进监狱的人，回到街上只会比以前更坏。该换个法子了。
+N4_SHP_Bridge_GuardsDefeated_BARBA_010	舰桥：船只撞向GCPD/N4_SHP_Bridge_GuardsDefeated	芭芭拉·戈登	Batman, we have a big problem.	蝙蝠侠，我们有大麻烦了。
+N4_SHP_Bridge_GuardsDefeated_BATMN_020	舰桥：船只撞向GCPD/N4_SHP_Bridge_GuardsDefeated	蝙蝠侠	What?	什么？
+N4_SHP_Bridge_GuardsDefeated_BARBA_030	舰桥：船只撞向GCPD/N4_SHP_Bridge_GuardsDefeated	芭芭拉·戈登	Satellite imagery shows a bomb on the foredeck...right on top of those reserve munitions missing from Blackgate.	卫星图像显示，前甲板上有枚炸弹……就在黑门监狱丢失的那些备用弹药上面。
+N4_SHP_Bridge_GuardsDefeated_BARBA_040	舰桥：船只撞向GCPD/N4_SHP_Bridge_GuardsDefeated	芭芭拉·戈登	And it's headed toward GCPD. Batman, my Dad is there!	而且它正朝GCPD去。蝙蝠侠，我爸爸在那里！
+N4_SHP_Bridge_GuardsDefeated_BATMN_050	舰桥：船只撞向GCPD/N4_SHP_Bridge_GuardsDefeated	蝙蝠侠	I'm on it.	交给我。
+N4_SHP_Bridge_BombNudges_BATMN_010	舰桥：船只撞向GCPD/N4_SHP_Bridge_BombNudges	蝙蝠侠	That bomb will kill hundreds. I have to defuse it.	那枚炸弹会炸死几百人。我必须拆除它。
+N4_SHP_Bridge_BombNudges_BATMN_020	舰桥：船只撞向GCPD/N4_SHP_Bridge_BombNudges	蝙蝠侠	I'll take out the patrol and get to that bomb.	我先解决巡逻的人，再去拆那枚炸弹。
+N4_SHP_Bridge_BombNudges_BATMN_030	舰桥：船只撞向GCPD/N4_SHP_Bridge_BombNudges	蝙蝠侠	That bomb will kill Gordon, Harvey, and all the Rats on board.	那枚炸弹会炸死戈登，哈维，还有船上所有的老鼠。
+N4_SHP_Bridge_NudgeForward_BATMN_010	舰桥：船只撞向GCPD/N4_SHP_Bridge_NudgeForward	蝙蝠侠	I need to get to Harvey. Better clear the foredeck first.	我得找到哈维。最好先肃清前甲板。
+N4_SHP_Bridge_NudgeForward_BATMN_020	舰桥：船只撞向GCPD/N4_SHP_Bridge_NudgeForward	蝙蝠侠	Those GCPD are protecting Harvey. I need to take them out.	那些GCPD警察在保护哈维。我得解决他们。
+N4_SHP_StoptheBomb_BATMN_010	拆除炸弹/N4_SHP_StoptheBomb	蝙蝠侠	Looks like Harvey rigged this to blow if I try to defuse it in the wrong order.	看来哈维做了手脚，如果我拆除的顺序错了，它就会爆炸。
+N4_SHP_StoptheBomb_BATMN_020	拆除炸弹/N4_SHP_StoptheBomb	蝙蝠侠	These locks are holding the panel covering the fuses. But the locks themselves look like they could detonate if I don’t decode them first.	这些锁固定着遮住引信的面板。但我要是不先解码，这些锁本身似乎就会引爆。
+N4_SHP_StoptheBomb_BATMN_030	拆除炸弹/N4_SHP_StoptheBomb	蝙蝠侠	I'll get this panel off to defuse the bomb.	我把这块面板拆下来，再拆除炸弹。
+N4_SHP_StoptheBomb_BATMN_040	拆除炸弹/N4_SHP_StoptheBomb	蝙蝠侠	Now to deal with Dent.	现在去对付丹特。
+N4_SHP_StoptheBomb_Nudges_BATMN_010	拆除炸弹/N4_SHP_StoptheBomb_Nudges	蝙蝠侠	I need to disarm that bomb.	我得解除那枚炸弹。
+N4_SHP_StoptheBomb_Nudges_BATMN_020	拆除炸弹/N4_SHP_StoptheBomb_Nudges	蝙蝠侠	That bomb will take out a city block. I have to defuse it.	那枚炸弹能炸掉一整个街区。我必须拆除它。
+N4_SHP_StoptheBomb_Nudges_BATMN_030	拆除炸弹/N4_SHP_StoptheBomb_Nudges	蝙蝠侠	Lives are at stake. I have to stop that bomb.	人命关天。我必须阻止那枚炸弹。
+N4_SHP_StoptheBomb_Nudge_BATMN_010	拆除炸弹/N4_SHP_StoptheBomb_Nudge	蝙蝠侠	I need to use Explosive Gel.	我得使用爆炸凝胶。
+N4_SHP_StoptheBomb_Nudge_BATMN_020	拆除炸弹/N4_SHP_StoptheBomb_Nudge	蝙蝠侠	I should try the Batclaw.	我应该试试蝙蝠爪。
+N4_SHP_StoptheBomb_Nudge_BATMN_030	拆除炸弹/N4_SHP_StoptheBomb_Nudge	蝙蝠侠	I can use the Shock Gloves.	我可以用电击手套。
+N4_SHP_StoptheBomb_Nudge_BATMN_040	拆除炸弹/N4_SHP_StoptheBomb_Nudge	蝙蝠侠	I can use the Decoder.	我可以用解码器。
+N4_SHP_BombApproach_BATMN_010	拆除炸弹/N4_SHP_BombApproach	蝙蝠侠	Tight security.	守备严密。
+N4_SHP_BombApproach_BATMN_020	拆除炸弹/N4_SHP_BombApproach	蝙蝠侠	I need direct access to defuse the bomb.	我得直接接触到炸弹，才能拆除它。
+N4_SHP_BombDecoderPuzzle_BATMN_020	拆除炸弹/N4_SHP_BombDecoderPuzzle	蝙蝠侠	Harvey locked down his own bomb. Must have expected his GCPD friends to get cold feet.	哈维给自己的炸弹上了锁。一定是料到他那些GCPD的朋友会临阵退缩。
+N4_SHP_Bomb_DecoderNudge_BATMN_010	拆除炸弹/N4_SHP_Bomb_DecoderNudge	蝙蝠侠	The decoder will get me past the bomb's barrier.	解码器能帮我通过炸弹的屏障。
+N4_SHP_Bomb_DecoderNudge_BATMN_020	拆除炸弹/N4_SHP_Bomb_DecoderNudge	蝙蝠侠	I'll take down that barrier with the decoder.	我用解码器关掉那道屏障。
+N4_SHP_BombLimpetLocks_BATMN_010	拆除炸弹/N4_SHP_BombLimpetLocks	蝙蝠侠	Limpet locks.	吸附锁。
+N4_SHP_BombWires_BATMN_010	拆除炸弹/N4_SHP_BombWires	蝙蝠侠	Now, the wires.	接下来是电线。
+N4_SHP_Bomb_WiresNudge_BATMN_010	拆除炸弹/N4_SHP_Bomb_WiresNudge	蝙蝠侠	I have access to the bomb. Time to pull the plug.	我够得到炸弹了。该断电了。
+N4_SHP_Bomb_WiresNudge_BATMN_020	拆除炸弹/N4_SHP_Bomb_WiresNudge	蝙蝠侠	I need to rip out the wires.	我得把电线扯出来。
+N4_SHP_GCPDBombPredator_BombPuzzleLeadIn_BATMN_010	拆除炸弹/N4_SHP_GCPDBombPredator_BombPuzzleLeadIn	蝙蝠侠	The Rat King wanted to crash us into Gotham, but Harvey will sink us before we get there. I have to defuse this bomb.	鼠王想让我们撞进哥谭，但不等我们到那里，哈维就会把船炸沉。我必须拆除这枚炸弹。
+N4_SHP_GCPDBombPredator_BombPuzzleNudge_BATMN_010	拆除炸弹/N4_SHP_GCPDBombPredator_BombPuzzleNudge	蝙蝠侠	Detective vision will show me a way to disable those electrified barriers.	侦探模式能让我看出怎么关闭那些通电屏障。
+N4_SHP_GCPDBombPredator_BombPuzzleNudge_BATMN_020	拆除炸弹/N4_SHP_GCPDBombPredator_BombPuzzleNudge	蝙蝠侠	I have to get through these electrified barriers and weakened walls first.	我得先通过这些通电屏障和脆弱的墙壁。
+N4_SHP_GCPDBombPredator_BombPuzzleNudge_BATMN_030	拆除炸弹/N4_SHP_GCPDBombPredator_BombPuzzleNudge	蝙蝠侠	Time's running out. I need to hurry.	时间快到了。我得赶快。
+N4_SHP_GCPDBombPredator_BombPuzzleNudge_BATMN_040	拆除炸弹/N4_SHP_GCPDBombPredator_BombPuzzleNudge	蝙蝠侠	I'll figure out how to defuse the bomb in Detective Vision.	我用侦探模式弄清怎么拆除炸弹。
+N4_SHP_GCPDBombPredator_BombPuzzleNudge_BATMN_050	拆除炸弹/N4_SHP_GCPDBombPredator_BombPuzzleNudge	蝙蝠侠	I could re-route the circuits to link up with the barriers, then overload them with the generator.	我可以改接电路，把它们连到屏障上，再用发电机让屏障过载。
+N4_SHP_GCPDBombPredator_BombPuzzleNudge_BATMN_060	拆除炸弹/N4_SHP_GCPDBombPredator_BombPuzzleNudge	蝙蝠侠	I'll get up higher to cover the wall with explosive gel.	我到更高的地方去，给那面墙涂上爆炸凝胶。
+N4_SHP_GCPDBombPredator_BombPuzzleNudge_BATMN_070	拆除炸弹/N4_SHP_GCPDBombPredator_BombPuzzleNudge	蝙蝠侠	There's gotta be a way to reach that wall.	一定有办法够到那面墙。
+N4_SHP_GCPDBombPredator_BombPuzzleNudge_BATMN_080	拆除炸弹/N4_SHP_GCPDBombPredator_BombPuzzleNudge	蝙蝠侠	If I toggle the switches I can disable the electrified floor.	我扳动开关，就能关掉通电的地板。
+N4_SHP_GCPDBombPredator_BombPuzzleNudge_BATMN_090	拆除炸弹/N4_SHP_GCPDBombPredator_BombPuzzleNudge	蝙蝠侠	Now to just cut the power supply.	现在只要切断电源。
+N4_SHP_GCPDBombPredator_BombPuzzleNudge_BATMN_100	拆除炸弹/N4_SHP_GCPDBombPredator_BombPuzzleNudge	蝙蝠侠	Now to rip out the wires.	现在把电线扯出来。
+N4_SHP_GCPDBombPredator_DuringCombatBlock_BATMN_010	拆除炸弹/N4_SHP_GCPDBombPredator_DuringCombatBlock	蝙蝠侠	I need to clear the deck of corrupt GCPD first.	我得先清掉甲板上腐败的GCPD警察。
+N4_SHP_GCPDBombPredator_DuringCombatBlock_BATMN_020	拆除炸弹/N4_SHP_GCPDBombPredator_DuringCombatBlock	蝙蝠侠	I can't defuse the bomb with armed cops around.	周围有持枪的警察，我没法拆除炸弹。
+N4_SHP_GCPDBombPredator_DuringCombatBlock_BATMN_030	拆除炸弹/N4_SHP_GCPDBombPredator_DuringCombatBlock	蝙蝠侠	I need to take down the GCPD first.	我得先解决那些GCPD警察。
+N4_SHP_GCPDBombPredator_LeaveEarlyBlock_BATMN_010	拆除炸弹/N4_SHP_GCPDBombPredator_LeaveEarlyBlock	蝙蝠侠	Clock's ticking. I'm not leaving here.	时间不多了。我不能离开这里。
+N4_SHP_BombDefused_BATMN_010	拆除炸弹/N4_SHP_BombDefused	蝙蝠侠	The Rats are safe now. Harvey's in the forecastle. I need to handle this gently.	老鼠们现在安全了。哈维在船首楼。我得小心应对。
+N4_SHP_GCPDBombPredator_BombDefused_BATMN_010	拆除炸弹/N4_SHP_GCPDBombPredator_BombDefused	蝙蝠侠	Dent's in the forecastle. I need to handle this gently.	丹特在船首楼。我得小心应对。
+N4_SHP_GCPDBombPredator_HarveyTauntD_HARVY_010	哈维的广播（随机）/N4_SHP_GCPDBombPredator_HarveyTauntD	哈维·丹特	I can stop the Rat King!	我能阻止鼠王！
+N4_SHP_GCPDBombPredator_HarveyTauntE_HARVY_010	哈维的广播（随机）/N4_SHP_GCPDBombPredator_HarveyTauntE	哈维·丹特	You said we would save Gotham!	你说过我们会拯救哥谭的！
+N4_SHP_GCPDBombPredator_HarveyTauntF_HARVY_010	哈维的广播（随机）/N4_SHP_GCPDBombPredator_HarveyTauntF	哈维·丹特	I don’t need your help!	我不需要你帮忙！
+N4_SHP_GCPDBombPredator_HarveyTauntF_HARVY_015	哈维的广播（随机）/N4_SHP_GCPDBombPredator_HarveyTauntF	哈维·丹特	Leave or my cops will take you down!	走开，不然我的警察会把你拿下！
+N4_SHP_GCPDBombPredator_HarveyTauntG_HARVY_010	哈维的广播（随机）/N4_SHP_GCPDBombPredator_HarveyTauntG	哈维·丹特	I’m trying to protect my city!	我是在保护我的城市！
+N4_SHP_GCPDBombPredator_HarveyTauntH_HARVY_010	哈维的广播（随机）/N4_SHP_GCPDBombPredator_HarveyTauntH	哈维·丹特	Stand against me, you stand with the Rats!	你和我作对，就是和老鼠站在一起！
+N4_SHP_GCPDBombPredator_HarveyTauntI_HARVY_010	哈维的广播（随机）/N4_SHP_GCPDBombPredator_HarveyTauntI	哈维·丹特	Final warning Batman! Stand down or we gun you down!	最后警告，蝙蝠侠！退下，否则我们就朝你开枪！
+N4_SHP_GCPDBombPredator_HarveyTauntJ_HARVY_010	哈维的广播（随机）/N4_SHP_GCPDBombPredator_HarveyTauntJ	哈维·丹特	Kill the Batman! Do not let this turncoat destroy our city!	杀了蝙蝠侠！别让这个叛徒毁了我们的城市！
+N4_SHP_GCPDBombPredator_HarveyTauntK_HARVY_010	哈维的广播（随机）/N4_SHP_GCPDBombPredator_HarveyTauntK	哈维·丹特	He’s a Rat with a cape!	他就是只披着披风的老鼠！
+N4_SHP_GCPDBombPredator_HarveyTauntL_HARVY_010	哈维的广播（随机）/N4_SHP_GCPDBombPredator_HarveyTauntL	哈维·丹特	Gotham belongs to us, not the scum that live in the shadows!	哥谭属于我们，不属于活在暗影里的败类！
+N4_SHP_GCPDBombPredator_HarveyTauntM_HARVY_010	哈维的广播（随机）/N4_SHP_GCPDBombPredator_HarveyTauntM	哈维·丹特	The good people of Gotham will die if you don’t stop him!	你们不阻止他，哥谭的好人就会死！
+N4_SHP_GCPDBombPredator_HarveyTauntN_HARVY_010	哈维的广播（随机）/N4_SHP_GCPDBombPredator_HarveyTauntN	哈维·丹特	Why are you fighting for the Rats, Batman?!	你为什么要为老鼠而战，蝙蝠侠？！
+N4_SHP_GCPDBombPredator_HarveyTauntO_HARVY_010	哈维的广播（随机）/N4_SHP_GCPDBombPredator_HarveyTauntO	哈维·丹特	Kill the Bat or the Rats take Gotham!	杀了蝙蝠，否则老鼠就会占领哥谭！
+N4_SHP_GCPDBombPredator_HarveyTauntP_HARVY_010	哈维的广播（随机）/N4_SHP_GCPDBombPredator_HarveyTauntP	哈维·丹特	Your future! The lives of your children! These are the stakes!	你们的未来！你们孩子的性命！赌的就是这些！
+N4_SHP_GCPDBombPredator_HarveyTauntQ_HARVY_010	哈维的广播（随机）/N4_SHP_GCPDBombPredator_HarveyTauntQ	哈维·丹特	Batman is a traitor! Run him down!	蝙蝠侠是叛徒！抓住他！
+N4_SHP_GCPDBombPredator_HarveyTauntR_HARVY_010	哈维的广播（随机）/N4_SHP_GCPDBombPredator_HarveyTauntR	哈维·丹特	I told you, I can handle this!	我告诉过你，这事我能处理！
+N4_SHP_GCPDBombPredator_HarveyTauntS_HARVY_010	哈维的广播（随机）/N4_SHP_GCPDBombPredator_HarveyTauntS	哈维·丹特	The Rats will not replace us!	老鼠休想取代我们！
+N4_SHP_GCPDBombPredator_HarveyTauntT_HARVY_010	哈维的广播（随机）/N4_SHP_GCPDBombPredator_HarveyTauntT	哈维·丹特	Execute this terrorist!	处决这个恐怖分子！
+N4_SHP_GCPDBombPredator_HarveyTauntU_HARVY_010	哈维的广播（随机）/N4_SHP_GCPDBombPredator_HarveyTauntU	哈维·丹特	Rats have poisoned the mind of Batman!	老鼠毒害了蝙蝠侠的头脑！
+N4_SHP_GCPDBombPredator_HarveyTauntV_HARVY_010	哈维的广播（随机）/N4_SHP_GCPDBombPredator_HarveyTauntV	哈维·丹特	You no longer take orders from Gordon! Shoot to kill!	你们不再听戈登的命令了！格杀勿论！
+N4_SHP_GCPDBombPredator_HarveyTauntW_HARVY_010	哈维的广播（随机）/N4_SHP_GCPDBombPredator_HarveyTauntW	哈维·丹特	Do what the courts won’t! Justice with a bullet!	做法庭不肯做的事！用子弹伸张正义！
+N4_SHP_GCPDBombPredator_HarveyTauntX_HARVY_010	哈维的广播（随机）/N4_SHP_GCPDBombPredator_HarveyTauntX	哈维·丹特	Protect your city!	保护你们的城市！
+N4_SHP_GCPDBombPredator_HarveyTauntY_HARVY_010	哈维的广播（随机）/N4_SHP_GCPDBombPredator_HarveyTauntY	哈维·丹特	We could have made a difference!	我们本可以有所作为！
+N4_SHP_GCPDBombPredator_HarveyTauntZ_HARVY_010	哈维的广播（随机）/N4_SHP_GCPDBombPredator_HarveyTauntZ	哈维·丹特	I told Gordon we should've arrested you. I have principles!	我告诉过戈登，我们早该逮捕你。我是有原则的！
+N4_SHP_GCPDBombPredator_HarveyTauntZA_HARVY_010	哈维的广播（随机）/N4_SHP_GCPDBombPredator_HarveyTauntZA	哈维·丹特	I told Gordon we shouldn't work with vigilantes.	我告诉过戈登，我们不该和义警合作。
+N4_SHP_GCPDBombPredator_HarveyTauntZB_HARVY_010	哈维的广播（随机）/N4_SHP_GCPDBombPredator_HarveyTauntZB	哈维·丹特	We wanted the same thing, Batman. Protect the innocent and punish the guilty.	我们想要的是同一件事，蝙蝠侠。保护无辜，惩罚罪人。
+N4_SHP_RKRadioTheArk_RATKG_010	鼠王的广播、电台与回声/N4_SHP_RKRadioTheArk	鼠王	"Give me your poor, your huddled masses, they said, and we will build them a cage called ""freedom."""	他们说，把你们的穷苦人，把你们拥挤的人群交给我，我们会给他们造一座笼子，叫做“自由”。
+N4_SHP_RKRadioTheArk_RATKG_020	鼠王的广播、电台与回声/N4_SHP_RKRadioTheArk	鼠王	Freedom to be forgotten. Freedom to work for a dying wage till our dying day.	被遗忘的自由。为糊口都不够的工钱干到死的自由。
+N4_SHP_RKRadioTheArk_RATKG_030	鼠王的广播、电台与回声/N4_SHP_RKRadioTheArk	鼠王	Freedom to be anything but what we are. But we know what we are.	除了做自己，做什么都行的自由。但我们知道自己是什么。
+N4_SHP_RKRadioTheArk_RATKG_040	鼠王的广播、电台与回声/N4_SHP_RKRadioTheArk	鼠王	We are not the butterfly. We are the metamorphosis that comes when the truth is known:	我们不是蝴蝶。我们是真相大白之时，随之而来的蜕变：
+N4_SHP_RKRadioTheArk_RATKG_050	鼠王的广播、电台与回声/N4_SHP_RKRadioTheArk	鼠王	The only way to build what should be is to tear down what is.	要建造应有的世界，唯一的办法就是拆毁现有的世界。
+N4_SHP_RKRadioTheArk_RATKG_060	鼠王的广播、电台与回声/N4_SHP_RKRadioTheArk	鼠王	We will rip off their masks and fill their lungs with the lies they fed us until their tongues flop like so many suffocating fish.	我们会撕下他们的面具，用他们喂给我们的谎言灌满他们的肺，直到他们的舌头像一条条窒息的鱼那样扑腾。
+N4_SHP_RKRadioTheArk_RATKG_070	鼠王的广播、电台与回声/N4_SHP_RKRadioTheArk	鼠王	Then the Rats shall rise, and a new Gotham with them.	到那时，老鼠将会崛起，新的哥谭也将随之崛起。
+N4_SHP_RKRadioTheArk_RATKG_080	鼠王的广播、电台与回声/N4_SHP_RKRadioTheArk	鼠王	Gotham, our salvation. Gotham. our heaven. Gotham, our home.	哥谭，我们的救赎。哥谭，我们的天堂。哥谭，我们的家园。
+N4_DecoderRadio_JackRyderRadio_RYDER_010	鼠王的广播、电台与回声/N4_DecoderRadio_JackRyderRadio	杰克·莱德	Thanks for tuning in. This is Jack Ryder After Hours, I'm Jack Ryder.	感谢收听。这里是“杰克·莱德下班后”，我是杰克·莱德。
+N4_DecoderRadio_JackRyderRadio_RYDER_020	鼠王的广播、电台与回声/N4_DecoderRadio_JackRyderRadio	杰克·莱德	Once again broadcasting from my new secret headquarters, made possible by a generous donation from the good folks at Dr. Yatz, makers of Dr. Yatz's Wonder Tonic.	今天依然在我的新秘密总部为你播出，这要归功于亚茨医生公司的好心人慷慨捐助，他们就是亚茨医生神奇滋补水的制造商。
+N4_DecoderRadio_JackRyderRadio_RYDER_030	鼠王的广播、电台与回声/N4_DecoderRadio_JackRyderRadio	杰克·莱德	I have a small fortress of empties here, and let me tell you, it's helped me keep things going in more ways than one. See, I've been doing a little digging. Following up on leads.	我这里的空瓶子堆得像座小堡垒，我告诉你，我能撑到现在全靠它，还不止一个方面。你看，我最近挖了点料。顺着线索往下查。
+N4_DecoderRadio_JackRyderRadio_RYDER_040	鼠王的广播、电台与回声/N4_DecoderRadio_JackRyderRadio	杰克·莱德	It's not that I'm out there looking for trouble, but, uh, trouble always seems to find me...and Gotham. I'm talking invasion, folks. The signs—and graffiti—are everywhere. The barbarians are at the gates.	不是我到处找麻烦，可是，呃，麻烦好像总会找上我……还有哥谭。我说的是入侵，朋友们。那些迹象——还有涂鸦——到处都是。野蛮人已经兵临大门。
+N4_DecoderRadio_JackRyderRadio_RYDER_050	鼠王的广播、电台与回声/N4_DecoderRadio_JackRyderRadio	杰克·莱德	The Blackgates, to be specific. But Jack, I hear you say, a prison's a terrible place to launch an invasion from!	准确地说，是黑门。我听见你说，可是杰克，从监狱发动入侵，这地点也太糟了吧！
+N4_DecoderRadio_JackRyderRadio_RYDER_060	鼠王的广播、电台与回声/N4_DecoderRadio_JackRyderRadio	杰克·莱德	Is it? Where were you last Christmas? Have you seen their record-breaking prison break records?	是吗？去年圣诞节你在哪？你看过他们破纪录的越狱记录吗？
+N4_DecoderRadio_JackRyderRadio_RYDER_070	鼠王的广播、电台与回声/N4_DecoderRadio_JackRyderRadio	杰克·莱德	All I'm saying is, you're not being paranoid if they're all out to get you. Ryder out.	我想说的是，如果他们真的全都要害你，那你就不算疑神疑鬼。莱德，下线。
+N4_DecoderRadio_GCRFinancialRadio_TOUCH_010	鼠王的广播、电台与回声/N4_DecoderRadio_GCRFinancialRadio	罗布·塔奇斯通	From GCR, I’m Rob Touchstone with today’s financial headlines.	这里是GCR，我是罗布·塔奇斯通，为你播报今天的财经要闻。
+N4_DecoderRadio_GCRFinancialRadio_TOUCH_020	鼠王的广播、电台与回声/N4_DecoderRadio_GCRFinancialRadio	罗布·塔奇斯通	After a delay that nearly caused a panic for shareholders, Wayne Enterprises has finally completed its acquisition of Kord Industries.	经历了一次险些让股东恐慌的延误之后，韦恩企业终于完成了对科德工业的收购。
+N4_DecoderRadio_GCRFinancialRadio_TOUCH_030	鼠王的广播、电台与回声/N4_DecoderRadio_GCRFinancialRadio	罗布·塔奇斯通	CFO Lucius Fox and Ted Kord have — I’m on the air right now………I’m sorry, ladies and gentlemen, I’ve just been handed some breaking news.	首席财务官卢修斯·福克斯和泰德·科德已经——我正在直播呢……对不起，女士们先生们，我刚刚收到突发新闻。
+N4_DecoderRadio_GCRFinancialRadio_TOUCH_040	鼠王的广播、电台与回声/N4_DecoderRadio_GCRFinancialRadio	罗布·塔奇斯通	District Attorney Harvey Dent — District Attorney Harvey Dent has been rushed to Elliot Memorial Hospital following a horrific attack at the Solomon Wayne Courthouse.	地方检察官哈维·丹特——地方检察官哈维·丹特在所罗门·韦恩法院遭到骇人袭击，已被紧急送往埃利奥特纪念医院。
+N4_DecoderRadio_GCRFinancialRadio_TOUCH_050	鼠王的广播、电台与回声/N4_DecoderRadio_GCRFinancialRadio	罗布·塔奇斯通	Witnesses are saying that while Dent was questioning a suspect and known associate of Carmine Falcone on the witness stand, Dent was attacked with…my god. Dent was attacked with some kind of acid thrown in his face.	目击者称，丹特在证人席前质询一名嫌疑人，此人是卡迈恩·法尔科内的已知同伙，就在这时，丹特遭到袭击，凶器是……我的天。有人把某种强酸泼到了丹特脸上。
+N4_DecoderRadio_GCRFinancialRadio_TOUCH_060	鼠王的广播、电台与回声/N4_DecoderRadio_GCRFinancialRadio	罗布·塔奇斯通	What kind of maniac…? I'm sorry. Ladies and gentlemen, stay tuned to GCR where we will share updates on this breaking story as we get them.	什么样的疯子才会……？对不起。女士们先生们，请继续收听GCR，一有这起突发事件的最新消息，我们会立即播报。
+N4_SHP_MunitionsRoom_PenguinEcho_BATMN_010	鼠王的广播、电台与回声/N4_SHP_MunitionsRoom_PenguinEcho	蝙蝠侠	The old munitions depot. The Penguin thought he could take over Blackgate and restart his arms dealing business.	旧弹药库。企鹅人以为他能占领黑门监狱，重操军火生意。
+N4_SHP_MunitionsRoom_PenguinEcho_PENGU_020	鼠王的广播、电台与回声/N4_SHP_MunitionsRoom_PenguinEcho	企鹅人	This is MY turf. And you're trespassing. With what’s beyond this wall, I have everything I came to Blackgate to find!	这是“我的”地盘。你擅闯了。有了这堵墙后面的东西，我来黑门监狱要找的就全到手了！
+N4_SHP_MunitionsRoom_PenguinEcho_PENGU_030	鼠王的广播、电台与回声/N4_SHP_MunitionsRoom_PenguinEcho	企鹅人	Then I’ll show everyone who thought I was finished! Only the strong survive, and I intend to survive.	然后我要让所有以为我完蛋了的人看看！只有强者才能生存，而我打算活下去。
+N4_SHP_MunitionsRoom_PenguinEcho_ALFRD_040	鼠王的广播、电台与回声/N4_SHP_MunitionsRoom_PenguinEcho	阿尔弗雷德	One almost admires his perseverance.	他的毅力几乎让人钦佩。
+N4_SHP_MunitionsRoom_PenguinEcho_BATMN_050	鼠王的广播、电台与回声/N4_SHP_MunitionsRoom_PenguinEcho	蝙蝠侠	Almost. When gunrunning didn't pan out, he cut a deal with Harvey and turned state’s evidence. Handed over all he had on Falcone in exchange for his freedom.	几乎。军火生意没做成，他就和哈维做了交易，转做污点证人。他把手里法尔科内的一切全交了出来，换来自由。
+N4_SHP_MunitionsRoom_PenguinEcho_ALFRD_060	鼠王的广播、电台与回声/N4_SHP_MunitionsRoom_PenguinEcho	阿尔弗雷德	Hoping to capitalize on the Roman’s downfall, no doubt.	无疑是想趁罗马人倒台捞一笔。
+N4_SHP_MunitionsRoom_PenguinEcho_BATMN_070	鼠王的广播、电台与回声/N4_SHP_MunitionsRoom_PenguinEcho	蝙蝠侠	He says he's going straight but it's only a matter of time before he slips up again. And I'll be waiting.	他说自己要改邪归正，但再次露出马脚只是迟早的事。到时候我会等着他。

@@ -1,0 +1,176 @@
+id	scene	speaker	en	zh
+N2_ROW_ChapelToYard_Intro_BATMN_010	离开礼拜堂/N2_ROW_ChapelToYard_Intro	蝙蝠侠	Alfred. I'm heading to Bolton's Office to get some answers.	阿尔弗雷德。我要去博尔顿的办公室找答案。
+N2_ROW_ChapelToYard_Intro_ALFRD_020	离开礼拜堂/N2_ROW_ChapelToYard_Intro	阿尔弗雷德	That's in the Administration wing off the Yard. I've marked its location on your map.	在放风场旁边的行政区。我已经在您的地图上标出了位置。
+N2_ROW_ChapelToYard_Intro_ALFRD_030	离开礼拜堂/N2_ROW_ChapelToYard_Intro	阿尔弗雷德	Could Bolton be the Rat King?	博尔顿会不会就是鼠王？
+N2_ROW_ChapelToYard_Intro_BATMN_040	离开礼拜堂/N2_ROW_ChapelToYard_Intro	蝙蝠侠	Otis said Bolton tried to kill Falcone.	奥蒂斯说博尔顿想杀法尔科内。
+N2_ROW_ChapelToYard_Intro_BATMN_050	离开礼拜堂/N2_ROW_ChapelToYard_Intro	蝙蝠侠	"The Rat King wants control of ""the clink,"" but he can't get that from Falcone."	鼠王想控制“大牢”，但他没法从法尔科内手里得到。
+N2_ROW_ChapelToYard_Intro_BATMN_060	离开礼拜堂/N2_ROW_ChapelToYard_Intro	蝙蝠侠	It's Bolton who's in power, which makes him and the Rat King competitors.	掌权的是博尔顿，这就让他和鼠王成了对手。
+N2_ROW_ChapelToYard_Intro_BATMN_070	离开礼拜堂/N2_ROW_ChapelToYard_Intro	蝙蝠侠	It may even be Bolton who's disappearing Rats...I'll find the answer in his office.	让老鼠们失踪的，甚至可能就是博尔顿……我去他的办公室找答案。
+N2_ROW_ChapelToYard_RatCourierEncounter_BATMN_010	离开礼拜堂/N2_ROW_ChapelToYard_RatCourierEncounter	蝙蝠侠	More mechanical Rats.	又是机械老鼠。
+N2_ROW_ChapelToYard_RatCourierEncounter_ALFRD_020	离开礼拜堂/N2_ROW_ChapelToYard_RatCourierEncounter	阿尔弗雷德	Their human counterparts have a nest here.	它们的人类同胞在这里有个窝。
+N2_ROW_ChapelToYard_RatCourierEncounter_BATMN_030	离开礼拜堂/N2_ROW_ChapelToYard_RatCourierEncounter	蝙蝠侠	Protecting their turf.	守着自己的地盘。
+N2_ROW_ChapelToYard_AddFight_BOLTN_010	离开礼拜堂/N2_ROW_ChapelToYard_AddFight	莱尔·博尔顿	OK! Extra bonus for anyone who can even touch Batman.	好！谁哪怕能碰到蝙蝠侠一下，额外发奖金。
+N2_ROW_ChapelToYard_AddFight_BOLTN_020	离开礼拜堂/N2_ROW_ChapelToYard_AddFight	莱尔·博尔顿	Got that? Touch him. That's how low the bar is.	听懂了吗？碰他一下。标准就这么低。
+N2_ROW_ChapelToYard_AddFight_PEARS_030	离开礼拜堂/N2_ROW_ChapelToYard_AddFight	狱警皮尔逊	Gotcha now, you bastard!	抓到你了，混蛋！
+N2_ROW_ChapelToYard_AddFight_STNGE_040	离开礼拜堂/N2_ROW_ChapelToYard_AddFight	狱警斯坦奇	Lock the doors!	把门锁上！
+N2_ROW_ChapelToYard_AlfredConversation_ALFRD_010	离开礼拜堂/N2_ROW_ChapelToYard_AlfredConversation	阿尔弗雷德	Are you concerned about the fate you've left Mister Flannegan to?	您把弗兰尼根先生留在那里，不担心他的下场吗？
+N2_ROW_ChapelToYard_AlfredConversation_BATMN_020	离开礼拜堂/N2_ROW_ChapelToYard_AlfredConversation	蝙蝠侠	Otis was scared. He would have said anything to get out.	奥蒂斯吓坏了。为了脱身，他什么都肯说。
+N2_ROW_ChapelToYard_AlfredConversation_ALFRD_030	离开礼拜堂/N2_ROW_ChapelToYard_AlfredConversation	阿尔弗雷德	Indeed. Perhaps fear does not always lead to truth.	的确。或许恐惧并不总能逼出真相。
+N2_ROW_ChapelToYard_AlfredConversation_BATMN_040	离开礼拜堂/N2_ROW_ChapelToYard_AlfredConversation	蝙蝠侠	I know, Alfred.	我知道，阿尔弗雷德。
+N2_ROW_ChapelToYard_AlfredConversation_BATMN_050	离开礼拜堂/N2_ROW_ChapelToYard_AlfredConversation	蝙蝠侠	Bolton may find him, but if I help Otis, I compromise my investigation.	博尔顿也许会找到他，但如果我帮了奥蒂斯，调查就会受影响。
+N2_ROW_ChapelToYard_AlfredConversation_BATMN_060	离开礼拜堂/N2_ROW_ChapelToYard_AlfredConversation	蝙蝠侠	I have to get to Bolton's office.	我得去博尔顿的办公室。
+N2_ROW_ChapelToYard_AlfredConversationContA_BOLTN_010	离开礼拜堂/N2_ROW_ChapelToYard_AlfredConversationContA	莱尔·博尔顿	To the Rats still in hiding: I will torture your brothers.	还躲着的老鼠们听好：我会折磨你们的弟兄。
+N2_ROW_ChapelToYard_AlfredConversationContA_BOLTN_020	离开礼拜堂/N2_ROW_ChapelToYard_AlfredConversationContA	莱尔·博尔顿	Make it easy on them. Give up.	让他们少受点罪吧。投降。
+N2_ROW_ChapelToYard_AlfredConversationContA_BATMN_030	离开礼拜堂/N2_ROW_ChapelToYard_AlfredConversationContA	蝙蝠侠	Bolton only wants the upper hand so he can bring it down on the weak.	博尔顿想占上风，只是为了欺压弱者。
+N2_ROW_ChapelToYard_AlfredConversationContA_ALFRD_040	离开礼拜堂/N2_ROW_ChapelToYard_AlfredConversationContA	阿尔弗雷德	Seems his takeover of Blackgate is complete.	看来他已经完全接管了黑门监狱。
+N2_ROW_ChapelToYard_AlfredConversationContA_BATMN_050	离开礼拜堂/N2_ROW_ChapelToYard_AlfredConversationContA	蝙蝠侠	He's telling the Rats to give up. That means he can't beat them, not yet.	他在叫老鼠们投降。说明他打不败他们，至少现在还不行。
+N2_ROW_ChapelToYard_ProcessingReturn_TRACE_010	离开礼拜堂/N2_ROW_ChapelToYard_ProcessingReturn	TYGER守卫	It's the freakin' Bat!	是那只该死的蝙蝠！
+N2_ROW_ChapelToYard_BoltonTrailingPA_BOLTN_010	离开礼拜堂/N2_ROW_ChapelToYard_BoltonTrailingPA	莱尔·博尔顿	You Rats think a riot is justice for your grievances.	你们这些老鼠觉得，发动暴乱就是为自己的不满讨回正义。
+N2_ROW_ChapelToYard_BoltonTrailingPA_BOLTN_020	离开礼拜堂/N2_ROW_ChapelToYard_BoltonTrailingPA	莱尔·博尔顿	Justice is not letting you off on an insanity plea. Justice is seeing you in prison for life.	正义不是让你们靠装疯脱罪。正义是看着你们在牢里关一辈子。
+N2_ROW_ChapelToYard_BoltonTrailingPA_BOLTN_030	离开礼拜堂/N2_ROW_ChapelToYard_BoltonTrailingPA	莱尔·博尔顿	No deals. No privileges. No parole.	没有交易。没有特权。没有假释。
+N2_ROW_ChapelToYard_ShockGloveNudges_BATMN_010	离开礼拜堂/N2_ROW_ChapelToYard_ShockGloveNudges	蝙蝠侠	I have the Shock Gloves. I can cut back to the Yard through the Death Row Cellblock.	我有电击手套了。我可以穿过死囚区牢房抄近路回放风场。
+N2_ROW_ChapelToYard_GoToYardNudges_BATMN_010	离开礼拜堂/N2_ROW_ChapelToYard_GoToYardNudges	蝙蝠侠	Bolton's office is in the Administration wing. I can access that through the Yard.	博尔顿的办公室在行政区。我可以从放风场过去。
+N2_ROW_ChapelToYard_GoToYardNudges_BATMN_020	离开礼拜堂/N2_ROW_ChapelToYard_GoToYardNudges	蝙蝠侠	I'll head to the Yard, then to Bolton's office.	我先去放风场，再去博尔顿的办公室。
+N2_ROW_ChapelToYard_GoToYardNudges_ALFRD_030	离开礼拜堂/N2_ROW_ChapelToYard_GoToYardNudges	阿尔弗雷德	If you return to the Yard, you can get to Bolton's office. Check your map for details.	回到放风场，您就能前往博尔顿的办公室。详情请查看您的地图。
+N2_ROW_ChapelToYard_BatCaveWrongWay_ALFRD_010	离开礼拜堂/N2_ROW_ChapelToYard_BatCaveWrongWay	阿尔弗雷德	Bolton's office is in Administration, sir. You can reach it from the Yard, not the Batcave.	博尔顿的办公室在行政区，先生。您要从放风场过去，不是从蝙蝠洞。
+N2_ROW_ChapelToYard_BatCaveWrongWay_BATMN_020	离开礼拜堂/N2_ROW_ChapelToYard_BatCaveWrongWay	蝙蝠侠	I need evidence from Bolton's office in Administration. I can get there through the Yard.	我需要行政区博尔顿办公室里的证据。我可以从放风场过去。
+N2_ROW_ChapelToYard_BatCaveWrongWay_BATMN_030	离开礼拜堂/N2_ROW_ChapelToYard_BatCaveWrongWay	阿尔弗雷德	I've marked the location to Bolton's office on your map, sir. Refer to it when you're done in the Batcave.	我已经在您的地图上标出了博尔顿的办公室，先生。您在蝙蝠洞办完事之后，请参照地图。
+N2_YRD_YardToBoltonOffice_BoltonPAintroduction_BOLTN_010	前往行政区/N2_YRD_YardToBoltonOffice_BoltonPAintroduction	莱尔·博尔顿	We caught some Rats, so tonight isn't a complete bust.	我们抓到了几只老鼠，所以今晚也不算彻底白忙。
+N2_YRD_YardToBoltonOffice_BoltonPAintroduction_BOLTN_020	前往行政区/N2_YRD_YardToBoltonOffice_BoltonPAintroduction	莱尔·博尔顿	Secure the Yard in case any of their brothers wise up and surrender.	守好放风场，说不定他们的弟兄会想通，出来投降。
+N2_YRD_YardToBoltonOffice_BoltonPAintroduction_BOLTN_030	前往行政区/N2_YRD_YardToBoltonOffice_BoltonPAintroduction	莱尔·博尔顿	As for Batman...given how many of you are former cops, you should already know how to fight him.	至于蝙蝠侠……你们当中有那么多人以前是警察，应该早就知道怎么对付他。
+N2_YRD_YardToBoltonOffice_BoltonPAintroduction_BOLTN_040	前往行政区/N2_YRD_YardToBoltonOffice_BoltonPAintroduction	莱尔·博尔顿	But all I've seen is you getting your asses kicked in a different uniform.	可我看到的，只是你们换了身制服，照样被人痛揍。
+N2_YRD_YardToBoltonOffice_BoltonPAintroduction_BOLTN_050	前往行政区/N2_YRD_YardToBoltonOffice_BoltonPAintroduction	莱尔·博尔顿	Pathetic.	可悲。
+N2_YRD_YardToBoltonOffice_AdminBuildingNudgeA_BATMN_010	前往行政区/N2_YRD_YardToBoltonOffice_AdminBuildingNudgeA	蝙蝠侠	Bolton's office is in the Administration wing.	博尔顿的办公室在行政区。
+N2_YRD_YardToBoltonOffice_AdminBuildingNudgeB_BATMN_010	前往行政区/N2_YRD_YardToBoltonOffice_AdminBuildingNudgeB	蝙蝠侠	I can find out what Bolton knows in his office in Administration.	我去行政区博尔顿的办公室，就能查出他知道什么。
+N2_YRD_YardToBoltonOffice_AdminBuildingNudgeC_ALFRD_010	前往行政区/N2_YRD_YardToBoltonOffice_AdminBuildingNudgeC	阿尔弗雷德	Bolton won't hunt Rats all night. I suggest you hurry to his office.	博尔顿不会整晚都在抓老鼠。我建议您赶快去他的办公室。
+N2_YRD_YardToBoltonOffice_AdminBuildingNudgeC_ALFRD_020	前往行政区/N2_YRD_YardToBoltonOffice_AdminBuildingNudgeC	阿尔弗雷德	I've marked the entrance to Administration on your map.	我已经在您的地图上标出了行政区的入口。
+N2_YRD_YardToBoltonOffice_NoCard_BATMN_010	前往行政区/N2_YRD_YardToBoltonOffice_NoCard	蝙蝠侠	No card. I'll find another way.	没有卡。我另找一条路。
+N2_YRD_YardToBoltonOffice_NoCardNudge_BATMN_010	前往行政区/N2_YRD_YardToBoltonOffice_NoCardNudge	蝙蝠侠	I don't have a card for the elevator. I'll find another way around.	我没有电梯卡。我另找一条路绕过去。
+N2_YRD_YardToBoltonOffice_NoCardNudge_BATMN_020	前往行政区/N2_YRD_YardToBoltonOffice_NoCardNudge	蝙蝠侠	The elevator won't work. I need another way up.	电梯用不了。我得另找一条路上去。
+N2_YRD_YardToBoltonOffice_AdminEntry_RONIS_010	前往行政区/N2_YRD_YardToBoltonOffice_AdminEntry	狱警罗尼	When Bolton took a dig at former cops...think he was talkin' about us?	博尔顿刚才挖苦以前当过警察的……你觉得他是在说咱们吗？
+N2_YRD_YardToBoltonOffice_AdminEntry_SIJHN_020	前往行政区/N2_YRD_YardToBoltonOffice_AdminEntry	狱警西	We ain't had our asses kicked by Batman, so no. I got a shortlist of guys in mind who probably did though.	咱们没被蝙蝠侠揍过，所以不是。不过我心里有份名单，名单上的人多半被揍过。
+N2_YRD_YardToBoltonOffice_AdminEntry_SIJHN_030	前往行政区/N2_YRD_YardToBoltonOffice_AdminEntry	狱警西	Pansies.	一帮窝囊废。
+N2_YRD_YardToBoltonOffice_AdminEntry_RONIS_040	前往行政区/N2_YRD_YardToBoltonOffice_AdminEntry	狱警罗尼	*laugh* Some of those guys, bein' crooked was all they had goin' for them.	（笑）那帮家伙里有几个，除了贪，什么本事都没有。
+N2_YRD_YardToBoltonOffice_CageEntry_BATMN_010	前往行政区/N2_YRD_YardToBoltonOffice_CageEntry	蝙蝠侠	I see Bolton's office.	我看见博尔顿的办公室了。
+N2_YRD_YardToBoltonOffice_CageEntry_ALFRD_020	前往行政区/N2_YRD_YardToBoltonOffice_CageEntry	阿尔弗雷德	Are you sure he's not there?	您确定他不在吗？
+N2_YRD_YardToBoltonOffice_CageEntry_BATMN_030	前往行政区/N2_YRD_YardToBoltonOffice_CageEntry	蝙蝠侠	For now. But I won't have long.	暂时不在。但我的时间不多。
+N2_YRD_YardToBoltonOffice_CageEntry_BOLTN_040	前往行政区/N2_YRD_YardToBoltonOffice_CageEntry	莱尔·博尔顿	Extra guns to the Chapel. Batman left us a present.	多派些枪手去礼拜堂。蝙蝠侠给咱们留了份礼物。
+N2_YRD_YardToBoltonOffice_CageEntry_BOLTN_050	前往行政区/N2_YRD_YardToBoltonOffice_CageEntry	莱尔·博尔顿	Drag Flannegan's sorry ass to Solitary.	把弗兰尼根那个可怜虫拖进禁闭区。
+N2_ROW_BoltonsOfficeIntro_BATMN_010	博尔顿的办公室/N2_ROW_BoltonsOfficeIntro	蝙蝠侠	Prisoner transfer records should be on Bolton's computer.	囚犯转移记录应该在博尔顿的电脑里。
+N2_ROW_BoltonsOfficeIntro_ALFRD_020	博尔顿的办公室/N2_ROW_BoltonsOfficeIntro	阿尔弗雷德	Do be careful, sir.	请千万小心，先生。
+N2_ROW_BoltonsOfficeIntro_ALFRD_030	博尔顿的办公室/N2_ROW_BoltonsOfficeIntro	阿尔弗雷德	He strikes me as the sort to have an unsavory browser history.	我看他那种人，浏览记录想必不堪入目。
+N2_ROW_BoltonsOfficeIntro_BATMN_060	博尔顿的办公室/N2_ROW_BoltonsOfficeIntro	蝙蝠侠	The blades are chipped. Bolton’s been using these.	刀刃有缺口。博尔顿一直在用这些。
+N2_ROW_BoltonsOfficeIntro_ALFRD_070	博尔顿的办公室/N2_ROW_BoltonsOfficeIntro	阿尔弗雷德	Target practice, I hope, sir.	但愿只是打靶练习，先生。
+N2_ROW_BoltonsOfficeIntro_BATMN_090	博尔顿的办公室/N2_ROW_BoltonsOfficeIntro	蝙蝠侠	This will take time.	这得花点时间。
+N2_ROW_BoltonsOfficeIntro_ALFRD_100	博尔顿的办公室/N2_ROW_BoltonsOfficeIntro	阿尔弗雷德	Perhaps a tour of Mr. Bolton’s brooding office interior, sir.	那不如参观一下博尔顿先生这间阴郁的办公室，先生。
+N2_ROW_BoltonsOfficePOIs_Newspaper_ALFRD_020	博尔顿的办公室/N2_ROW_BoltonsOfficePOIs_Newspaper	阿尔弗雷德	That publication was never known for its accuracy.	那份报纸向来不以准确著称。
+N2_ROW_BoltonsOfficePOIs_Newspaper_BATMN_030	博尔顿的办公室/N2_ROW_BoltonsOfficePOIs_Newspaper	蝙蝠侠	Bolton believes it.	博尔顿相信了。
+N2_ROW_BoltonsOfficePOIs_Newspaper_ALFRD_040	博尔顿的办公室/N2_ROW_BoltonsOfficePOIs_Newspaper	阿尔弗雷德	People see what they want to see in their heroes.	人们总是在英雄身上看见自己想看见的东西。
+N2_ROW_BoltonsOfficePOIs_Newspaper_BATMN_090	博尔顿的办公室/N2_ROW_BoltonsOfficePOIs_Newspaper	蝙蝠侠	"""Batman...killer."""	“蝙蝠侠……杀人凶手。”
+N2_ROW_BoltonsOfficePOIs_Collection_ALFRD_010	博尔顿的办公室/N2_ROW_BoltonsOfficePOIs_Collection	阿尔弗雷德	What a gruesome museum. Replicas, I take it.	多么可怕的博物馆。想必都是复制品吧。
+N2_ROW_BoltonsOfficePOIs_Collection_BATMN_020	博尔顿的办公室/N2_ROW_BoltonsOfficePOIs_Collection	蝙蝠侠	A few are actually real.	有几件其实是真的。
+N2_ROW_BoltonsOfficePOIs_Collection_ALFRD_030	博尔顿的办公室/N2_ROW_BoltonsOfficePOIs_Collection	阿尔弗雷德	Just like Bolton...mostly talk, but just dangerous enough to need attention.	就像博尔顿本人……大多是虚张声势，但那点危险，恰好让人不得不防。
+N2_ROW_BoltonsOfficeIntro_RejectionLetter_BATMN_010	博尔顿的办公室/N2_ROW_BoltonsOfficeIntro_RejectionLetter	蝙蝠侠	Warden Joseph rejected Bolton's application to Blackgate.	约瑟夫典狱长拒绝过博尔顿到黑门监狱任职的申请。
+N2_ROW_BoltonsOfficeIntro_RejectionLetter_ALFRD_020	博尔顿的办公室/N2_ROW_BoltonsOfficeIntro_RejectionLetter	阿尔弗雷德	Ironic that Bolton should replace him.	结果取代他的偏偏是博尔顿，真是讽刺。
+N2_ROW_BoltonsOfficeIntro_RejectionLetter_BATMN_030	博尔顿的办公室/N2_ROW_BoltonsOfficeIntro_RejectionLetter	蝙蝠侠	TYGER replaced him. Bolton just positioned himself to take advantage.	取代他的是TYGER。博尔顿只是占好了位置，趁机得利。
+N2_ROW_BoltonOffice_AtComputer_BATMN_010	博尔顿的办公室/N2_ROW_BoltonOffice_AtComputer	蝙蝠侠	The Decoder can unlock the terminal.	解码器能解锁这台终端。
+N2_ROW_BoltonOffice_AtComputerNudges_BATMN_010	博尔顿的办公室/N2_ROW_BoltonOffice_AtComputerNudges	蝙蝠侠	The Decoder will bypass Bolton's login.	解码器能绕过博尔顿的登录。
+N2_ROW_BoltonOffice_AtComputerNudges_BATMN_020	博尔顿的办公室/N2_ROW_BoltonOffice_AtComputerNudges	蝙蝠侠	Bolton's system has basic security. The Decoder will override it.	博尔顿的系统只有基本防护。解码器能破解。
+N2_ROW_BoltonOffice_AtComputerNudges_BATMN_030	博尔顿的办公室/N2_ROW_BoltonOffice_AtComputerNudges	蝙蝠侠	Prisoner transfer records on Bolton's computer can tell me what he knows about the disappearing Rats. The Decoder will get me in.	博尔顿电脑里的囚犯转移记录，能告诉我他对老鼠失踪知道多少。我用解码器就能进去。
+N2_ROW_BoltonOffice_SDCard_BATMN_010	博尔顿的办公室/N2_ROW_BoltonOffice_SDCard	蝙蝠侠	Now for the SD card.	现在，SD卡。
+N2_ROW_BoltonOffice_SDCardNudges_BATMN_010	博尔顿的办公室/N2_ROW_BoltonOffice_SDCardNudges	蝙蝠侠	The computer's unlocked. I'll backup his files and get out.	电脑解锁了。我备份好他的文件就走。
+N2_ROW_BoltonOffice_SDCardNudges_BATMN_020	博尔顿的办公室/N2_ROW_BoltonOffice_SDCardNudges	蝙蝠侠	The gauntlet's SD card will copy his drive.	臂铠里的SD卡可以复制他的硬盘。
+N2_ROW_BoltonOffice_SDCardNudges_BATMN_030	博尔顿的办公室/N2_ROW_BoltonOffice_SDCardNudges	蝙蝠侠	I'll insert the SD card to back up his files, then send them to Oracle for analysis.	我插入SD卡备份他的文件，再发给神谕分析。
+N2_ROW_BoltonOffice_CopyingSoftlock_BATMN_010	博尔顿的办公室/N2_ROW_BoltonOffice_CopyingSoftlock	蝙蝠侠	I won't leave until I get the data off Bolton's computer.	拿到博尔顿电脑里的数据之前，我不会离开。
+N2_ROW_BoltonOffice_CopyingSoftlock_BATMN_020	博尔顿的办公室/N2_ROW_BoltonOffice_CopyingSoftlock	蝙蝠侠	I'm still copying Bolton's data to my SD card.	博尔顿的数据还在往我的SD卡里复制。
+N2_ROW_BoltonOffice_CopyingSoftlock_BATMN_030	博尔顿的办公室/N2_ROW_BoltonOffice_CopyingSoftlock	蝙蝠侠	That data on Bolton's computer is still copying.	博尔顿电脑里的数据还在复制。
+N2_ROW_BoltonsOfficeIntro_CPUDone_BATMN_010	博尔顿的办公室/N2_ROW_BoltonsOfficeIntro_CPUDone	蝙蝠侠	It's done.	好了。
+N2_ROW_BoltonsOfficeIntro_CPUDoneNudges_BATMN_010	博尔顿的办公室/N2_ROW_BoltonsOfficeIntro_CPUDoneNudges	蝙蝠侠	Backup's complete. I'll take the SD card.	备份完成。我拿走SD卡。
+N2_ROW_BoltonsOfficeIntro_CPUDoneNudges_BATMN_020	博尔顿的办公室/N2_ROW_BoltonsOfficeIntro_CPUDoneNudges	蝙蝠侠	The SD card is ready. I need to get out before Bolton returns.	SD卡好了。我得在博尔顿回来之前离开。
+N2_ROW_BoltonsOfficeIntro_CPUDoneNudges_BATMN_030	博尔顿的办公室/N2_ROW_BoltonsOfficeIntro_CPUDoneNudges	蝙蝠侠	Bolton's been silent for a while. I'll get the SD card and head to the Batcave.	博尔顿好一会没出声了。我拿上SD卡，回蝙蝠洞。
+N2_ROW_BoltonsOfficeIntro_CPUDoneNudges_BATMN_040	博尔顿的办公室/N2_ROW_BoltonsOfficeIntro_CPUDoneNudges	蝙蝠侠	Bolton will be back soon. I'll take the SD card to the Batcave.	博尔顿很快就会回来。我把SD卡带回蝙蝠洞。
+N2_ROW_BoltonsOfficeIntro_CPUDoneNudges_BATMN_050	博尔顿的办公室/N2_ROW_BoltonsOfficeIntro_CPUDoneNudges	蝙蝠侠	Time to get out of here. I need the SD card from Bolton's computer.	该离开这里了。我得拿上博尔顿电脑里的SD卡。
+N2_ROW_BoltonOffice_BoltonSpeech_BOLTN_010	博尔顿的办公室/N2_ROW_BoltonOffice_BoltonSpeech	莱尔·博尔顿	The Batman in Blackgate!	蝙蝠侠来到了黑门监狱！
+N2_ROW_BoltonOffice_BoltonSpeech_BOLTN_020	博尔顿的办公室/N2_ROW_BoltonOffice_BoltonSpeech	莱尔·博尔顿	When I heard you were in my prison...	听说你在我的监狱里……
+N2_ROW_BoltonOffice_BoltonSpeech_BOLTN_023	博尔顿的办公室/N2_ROW_BoltonOffice_BoltonSpeech	莱尔·博尔顿	...roughing up my men...	……痛揍我的手下……
+N2_ROW_BoltonOffice_BoltonSpeech_BOLTN_027	博尔顿的办公室/N2_ROW_BoltonOffice_BoltonSpeech	莱尔·博尔顿	...I was honored.	……我深感荣幸。
+N2_ROW_BoltonOffice_BoltonSpeech_BOLTN_030	博尔顿的办公室/N2_ROW_BoltonOffice_BoltonSpeech	莱尔·博尔顿	Big fan.	我是你的铁杆粉丝。
+N2_ROW_BoltonOffice_BoltonSpeech_BOLTN_040	博尔顿的办公室/N2_ROW_BoltonOffice_BoltonSpeech	莱尔·博尔顿	But help me understand.	但有件事我想不明白。
+N2_ROW_BoltonOffice_BoltonSpeech_BOLTN_045	博尔顿的办公室/N2_ROW_BoltonOffice_BoltonSpeech	莱尔·博尔顿	You threw a man to his death off the Courthouse roof.	你把一个人从法院屋顶扔下去摔死了。
+N2_ROW_BoltonOffice_BoltonSpeech_BOLTN_050	博尔顿的办公室/N2_ROW_BoltonOffice_BoltonSpeech	莱尔·博尔顿	But now—	可现在——
+N2_ROW_BoltonOffice_BoltonSpeech_BATMN_060	博尔顿的办公室/N2_ROW_BoltonOffice_BoltonSpeech	蝙蝠侠	I don't kill.	我不杀人。
+N2_ROW_BoltonOffice_BoltonSpeech_BOLTN_070	博尔顿的办公室/N2_ROW_BoltonOffice_BoltonSpeech	莱尔·博尔顿	Punishment is the only way to keep criminals in line!	只有惩罚才能让罪犯守规矩！
+N2_ROW_BoltonOffice_BoltonSpeech_BATMN_080	博尔顿的办公室/N2_ROW_BoltonOffice_BoltonSpeech	蝙蝠侠	Is that why you attacked Falcone?	所以你才袭击法尔科内？
+N2_ROW_BoltonOffice_BoltonSpeech_BOLTN_081	博尔顿的办公室/N2_ROW_BoltonOffice_BoltonSpeech	莱尔·博尔顿	Yes!	没错！
+N2_ROW_BoltonOffice_BoltonSpeech_BATMN_082	博尔顿的办公室/N2_ROW_BoltonOffice_BoltonSpeech	蝙蝠侠	To punish him?	为了惩罚他？
+N2_ROW_BoltonOffice_BoltonSpeech_BOLTN_090	博尔顿的办公室/N2_ROW_BoltonOffice_BoltonSpeech	莱尔·博尔顿	Yes, your methodology!	没错，用的就是你的方法！
+N2_ROW_BoltonOffice_BoltonSpeech_BATMN_100	博尔顿的办公室/N2_ROW_BoltonOffice_BoltonSpeech	蝙蝠侠	You took it too far—	你做得太过火了——
+N2_ROW_BoltonOffice_BoltonSpeech_BOLTN_110	博尔顿的办公室/N2_ROW_BoltonOffice_BoltonSpeech	莱尔·博尔顿	I didn’t go far enough!	我做得还不够！
+N2_ROW_BoltonOffice_BoltonSpeech_BOLTN_120	博尔顿的办公室/N2_ROW_BoltonOffice_BoltonSpeech	莱尔·博尔顿	These scumbags think they rule behind the walls of my prison.	这些人渣以为，在我监狱的高墙里面，他们说了算。
+N2_ROW_BoltonOffice_BoltonSpeech_BOLTN_130	博尔顿的办公室/N2_ROW_BoltonOffice_BoltonSpeech	莱尔·博尔顿	You could have been more than a symbol.	你本可以不只是一个象征。
+N2_ROW_BoltonOffice_BoltonSpeech_BOLTN_140	博尔顿的办公室/N2_ROW_BoltonOffice_BoltonSpeech	莱尔·博尔顿	You could have been a god!	你本可以成为神！
+N2_ROW_BoltonOffice_BoltonSpeech_BOLTN_150	博尔顿的办公室/N2_ROW_BoltonOffice_BoltonSpeech	莱尔·博尔顿	You disappoint me.	你让我失望了。
+N2_ROW_BoltonOffice_BoltonSpeech_BOLTN_160	博尔顿的办公室/N2_ROW_BoltonOffice_BoltonSpeech	莱尔·博尔顿	I'm sorry you won't be around to watch as I end Falcone's empire for good.	真可惜，你没机会亲眼看我彻底终结法尔科内的帝国了。
+N2_ROW_BoltonOffice_BoltonSpeech_BOLTN_170	博尔顿的办公室/N2_ROW_BoltonOffice_BoltonSpeech	莱尔·博尔顿	What's the expression?	那句话怎么说来着？
+N2_ROW_BoltonOffice_BoltonSpeech_BOLTN_180	博尔顿的办公室/N2_ROW_BoltonOffice_BoltonSpeech	莱尔·博尔顿	"""Never meet your heroes."""	“永远别见你的偶像。”
+N2_ROW_BoltonOffice_BoltonSpeech_BOLTN_182	博尔顿的办公室/N2_ROW_BoltonOffice_BoltonSpeech	莱尔·博尔顿	Kill him.	杀了他。
+N2_ROW_BoltonOffice_BoltonSpeech_BOLTN_190	博尔顿的办公室/N2_ROW_BoltonOffice_BoltonSpeech	莱尔·博尔顿	Shoot his ass!	开枪打死他！
+N2_ROW_BoltonOffice_EscapeTheOffice_ALFRD_010	博尔顿的办公室/N2_ROW_BoltonOffice_EscapeTheOffice	阿尔弗雷德	Master Bruce!	布鲁斯少爷！
+N2_ROW_BoltonOffice_EscapeTheOffice_BATMN_020	博尔顿的办公室/N2_ROW_BoltonOffice_EscapeTheOffice	蝙蝠侠	I'm getting out of here.	我这就离开。
+N2_ROW_BoltonOffice_EscapeTheOffice_ALFRD_030	博尔顿的办公室/N2_ROW_BoltonOffice_EscapeTheOffice	阿尔弗雷德	There should be a window behind the desk!	办公桌后面应该有扇窗户！
+N2_ROW_BoltonOffice_EscapeTheOfficeNudges_BATMN_010	博尔顿的办公室/N2_ROW_BoltonOffice_EscapeTheOfficeNudges	蝙蝠侠	I need to get out of here.	我得离开这里。
+N2_ROW_BoltonOffice_SmokeReaction_TRACE_010	博尔顿的办公室/N2_ROW_BoltonOffice_SmokeReaction	TYGER守卫	Smoke!	有烟！
+N2_ROW_BoltonOffice_WindowNudges_BATMN_010	博尔顿的办公室/N2_ROW_BoltonOffice_WindowNudges	蝙蝠侠	The bullets have weakened the window.	子弹把窗户打松了。
+N2_ROW_BoltonOffice_WindowNudges_BATMN_020	博尔顿的办公室/N2_ROW_BoltonOffice_WindowNudges	蝙蝠侠	The window's cracked. I can punch through.	窗户裂了。我可以一拳打穿。
+N2_ROW_BoltonOffice_WindowNudges_BATMN_030	博尔顿的办公室/N2_ROW_BoltonOffice_WindowNudges	蝙蝠侠	One punch will shatter the window. I can escape.	一拳就能打碎窗户。我可以从那里逃走。
+N2_ROW_BoltonOffice_WindowShout_BOLTN_010	博尔顿的办公室/N2_ROW_BoltonOffice_WindowShout	莱尔·博尔顿	You're as bad as the scum you threw off the roof! Guilty as he was!	你跟你从屋顶扔下去的那个人渣一样坏！跟他一样有罪！
+N2_ROW_BoltonOffice_Escaped_BOLTN_010	博尔顿的办公室/N2_ROW_BoltonOffice_Escaped	莱尔·博尔顿	Batman!	蝙蝠侠！
+N2_ROW_OfficeToCave_GlideToIsland_ALFRD_010	返回蝙蝠洞解密文件/N2_ROW_OfficeToCave_GlideToIsland	阿尔弗雷德	Are you all right?	您没事吧？
+N2_ROW_OfficeToCave_GlideToIsland_BATMN_020	返回蝙蝠洞解密文件/N2_ROW_OfficeToCave_GlideToIsland	蝙蝠侠	Yes.	没事。
+N2_ROW_OfficeToCave_GlideToIsland_ALFRD_030	返回蝙蝠洞解密文件/N2_ROW_OfficeToCave_GlideToIsland	阿尔弗雷德	Thank heavens.	谢天谢地。
+N2_ROW_OfficeToCave_GlideToIsland_BATMN_040	返回蝙蝠洞解密文件/N2_ROW_OfficeToCave_GlideToIsland	蝙蝠侠	Bolton's lost it.	博尔顿疯了。
+N2_ROW_OfficeToCave_GlideToIsland_ALFRD_050	返回蝙蝠洞解密文件/N2_ROW_OfficeToCave_GlideToIsland	阿尔弗雷德	At least you disabused him of the notion that you are allies.	至少他再也不会把您当成自己人了。
+N2_ROW_OfficeToCave_GlideToIsland_BATMN_060	返回蝙蝠洞解密文件/N2_ROW_OfficeToCave_GlideToIsland	蝙蝠侠	His methods are extreme. And misguided. Leslie's right. Beating the Rats won't turn up the Rat King.	他的手段很极端。而且走错了路。莱丝莉说得对。痛打老鼠，是打不出鼠王的。
+N2_ROW_OfficeToCave_GlideToIsland_ALFRD_070	返回蝙蝠洞解密文件/N2_ROW_OfficeToCave_GlideToIsland	阿尔弗雷德	Do I detect a change of heart?	您这是改变心意了吗？
+N2_ROW_OfficeToCave_GlideToIsland_BATMN_080	返回蝙蝠洞解密文件/N2_ROW_OfficeToCave_GlideToIsland	蝙蝠侠	A change of strategy.	是改变策略。
+N2_ROW_OfficeToCave_WarehouseReceiving_BATMN_010	返回蝙蝠洞解密文件/N2_ROW_OfficeToCave_WarehouseReceiving	蝙蝠侠	Warehouse Receiving.	仓库收货处。
+N2_ROW_OfficeToCave_WarehouseReceiving_BATMN_020	返回蝙蝠洞解密文件/N2_ROW_OfficeToCave_WarehouseReceiving	蝙蝠侠	Nothing for me here. I'll analyze the SD card in the Batcave.	这里没有我要的东西。我回蝙蝠洞分析SD卡。
+N2_BAT_NightTwoEnds_WaybackConvo_ALFRD_010	返回蝙蝠洞解密文件/N2_BAT_NightTwoEnds_WaybackConvo	阿尔弗雷德	Sorry your meeting with Bolton ended in violence, sir. Sometimes our biggest fans can be our harshest critics.	很遗憾您和博尔顿的会面以暴力收场，先生。有时候，我们最狂热的粉丝也会是我们最苛刻的批评者。
+N2_BAT_NightTwoEnds_WaybackConvo_BATMN_020	返回蝙蝠洞解密文件/N2_BAT_NightTwoEnds_WaybackConvo	蝙蝠侠	I'll need Oracle to decrypt the card.	我需要神谕来解密这张卡。
+N2_BAT_NightTwoEnds_WaybackConvo_ALFRD_030	返回蝙蝠洞解密文件/N2_BAT_NightTwoEnds_WaybackConvo	阿尔弗雷德	She's on call; just place the drive in the reader on the Forensics Station.	她随时待命；请把存储卡放进取证台的读卡器。
+N2_BAT_NightTwoEnds_DecodeIt_BARBA_010	返回蝙蝠洞解密文件/N2_BAT_NightTwoEnds_DecodeIt	芭芭拉·戈登	Wow, OK. This drive is a hot mess.	哇，好吧。这张卡里真是一团糟。
+N2_BAT_NightTwoEnds_DecodeIt_BATMN_020	返回蝙蝠洞解密文件/N2_BAT_NightTwoEnds_DecodeIt	蝙蝠侠	Can you decode it?	你能解码吗？
+N2_BAT_NightTwoEnds_DecodeIt_BARBA_030	返回蝙蝠洞解密文件/N2_BAT_NightTwoEnds_DecodeIt	芭芭拉·戈登	Thankfully, someone doesn't know about updating their OS. Have it for you in two shakes.	幸好有人不知道系统要更新。马上就给你弄好。
+N2_BAT_NightTwoEnds_DecodeIt_BARBA_040	返回蝙蝠洞解密文件/N2_BAT_NightTwoEnds_DecodeIt	芭芭拉·戈登	Who do they have working IT at that place, anyway?	那地方的IT，他们到底让谁在管啊？
+N2_BAT_NightTwoEnds_DecryptFifteenSecNudge_BATMN_010	返回蝙蝠洞解密文件/N2_BAT_NightTwoEnds_DecryptFifteenSecNudge	蝙蝠侠	I need to decrypt that drive.	我得解密那张存储卡。
+N2_BAT_NightTwoEnds_DecryptThirtySecNudge_BATMN_010	返回蝙蝠洞解密文件/N2_BAT_NightTwoEnds_DecryptThirtySecNudge	蝙蝠侠	I need Oracle to decrypt the drive. I'll use the Forensics Station.	我需要神谕来解密存储卡。我用取证台。
+N2_BAT_NightTwoEnds_AlfredEncourages_ALFRD_010	返回蝙蝠洞解密文件/N2_BAT_NightTwoEnds_AlfredEncourages	阿尔弗雷德	Sir, this is not the way back to Mister Malone's cell.	先生，这不是回马龙先生牢房的路。
+N2_BAT_NightTwoEnds_AlfredEncourages_BATMN_020	返回蝙蝠洞解密文件/N2_BAT_NightTwoEnds_AlfredEncourages	蝙蝠侠	I know. I have some loose ends to tie up.	我知道。我还有些收尾的事要办。
+N2_BAT_NightTwoEnds_AlfredEncourages_ALFRD_030	返回蝙蝠洞解密文件/N2_BAT_NightTwoEnds_AlfredEncourages	阿尔弗雷德	Very well. Just be sure to rest before any further adventures. Even a bat needs his sleep.	好吧。只是在下一次冒险之前，请务必休息。就算是蝙蝠也需要睡眠。
+N2_BAT_NightTwoEnds_ButtonOne_BOLTN_010	返回蝙蝠洞解密文件/N2_BAT_NightTwoEnds_ButtonOne	莱尔·博尔顿	This on? Testing. OK.	开着吗？测试。好了。
+N2_BAT_NightTwoEnds_ButtonOne_BOLTN_020	返回蝙蝠洞解密文件/N2_BAT_NightTwoEnds_ButtonOne	莱尔·博尔顿	Look, I'm no fool. I know how it works on the outside. You get a little side action, and Falcone or someone just like him greases your palm.	听着，我不傻。我知道外面是怎么一回事。你做点小买卖，法尔科内或者跟他差不多的人就给你塞钱。
+N2_BAT_NightTwoEnds_ButtonOne_BOLTN_030	返回蝙蝠洞解密文件/N2_BAT_NightTwoEnds_ButtonOne	莱尔·博尔顿	But here, on the inside, it's MY rules. And if you think I'm going to let that Roman relic worm his way into power...	但在这里，在里面，得守“我的”规矩。你要是以为，我会让那个罗马老古董钻回权力圈子……
+N2_BAT_NightTwoEnds_ButtonOne_BOLTN_040	返回蝙蝠洞解密文件/N2_BAT_NightTwoEnds_ButtonOne	莱尔·博尔顿	Get this straight: this isn't about The Cage books or any money I owe him so don't even start with—ah this is ridiculous, I'll just tell you in person.	你给我搞清楚：这跟铁笼的账，跟我欠他的钱都没关系，所以你别跟我提——啊，这太蠢了，我还是当面告诉你。
+N2_BAT_NightTwoEnds_ButtonTwo_BOLTN_010	返回蝙蝠洞解密文件/N2_BAT_NightTwoEnds_ButtonTwo	莱尔·博尔顿	Branden, you do good work for me, but what the hell.	布兰登，你替我办事一直不错，可这到底怎么回事。
+N2_BAT_NightTwoEnds_ButtonTwo_BOLTN_020	返回蝙蝠洞解密文件/N2_BAT_NightTwoEnds_ButtonTwo	莱尔·博尔顿	I've got more reports of prisoners dropping out of the ranks, just disappearing!	我又接到报告说，囚犯一个接一个不见了，就这么凭空消失！
+N2_BAT_NightTwoEnds_ButtonTwo_BOLTN_030	返回蝙蝠洞解密文件/N2_BAT_NightTwoEnds_ButtonTwo	莱尔·博尔顿	I shouldn't have to remind you of this AGAIN...but this is a prison. Keeping inmates IN is job number one.	这话我不该“再”提醒你……但这里是监狱。把囚犯关“在里面”，是头等大事。
+N2_BAT_NightTwoEnds_ButtonTwo_BOLTN_040	返回蝙蝠洞解密文件/N2_BAT_NightTwoEnds_ButtonTwo	莱尔·博尔顿	Consider this a warning. You were smart to trade the GCPD for TYGER. You're moving up. Don't throw it away now.	就当这是一次警告。你离开GCPD来TYGER，这步棋走得聪明。你正在往上走。别在这时候全毁了。
+N2_BAT_NightTwoEnds_ButtonThree_BATMN_010	返回蝙蝠洞解密文件/N2_BAT_NightTwoEnds_ButtonThree	蝙蝠侠	A Cage match schedule. Bolton's running an illegal boxing club, and Falcone's running the books.	铁笼赛的赛程。博尔顿在经营非法拳击俱乐部，法尔科内负责做庄。
+N2_BAT_NightTwoEnds_ButtonThree_ALFRD_020	返回蝙蝠洞解密文件/N2_BAT_NightTwoEnds_ButtonThree	阿尔弗雷德	The business partners had a falling out?	生意伙伴闹翻了？
+N2_BAT_NightTwoEnds_ButtonThree_BATMN_030	返回蝙蝠洞解密文件/N2_BAT_NightTwoEnds_ButtonThree	蝙蝠侠	Or someone turned them against each other.	或者有人挑拨他们反目。
+N2_BAT_NightTwoEnds_ButtonThree_ALFRD_040	返回蝙蝠洞解密文件/N2_BAT_NightTwoEnds_ButtonThree	阿尔弗雷德	Hmm. Looks like there's a special match scheduled for this morning.	嗯。看来今天早上安排了一场特别赛。
+N2_BAT_NightTwoEnds_ButtonThree_BATMN_050	返回蝙蝠洞解密文件/N2_BAT_NightTwoEnds_ButtonThree	蝙蝠侠	Bolton said he was going to end Falcone's empire. That's where he plans to do it.	博尔顿说过，他要终结法尔科内的帝国。他打算在那里动手。
+N2_BAT_NightTwoEnds_ButtonThree_ALFRD_060	返回蝙蝠洞解密文件/N2_BAT_NightTwoEnds_ButtonThree	阿尔弗雷德	Another job for Batman, sir?	又是蝙蝠侠出场的时候吗，先生？
+N2_BAT_NightTwoEnds_ButtonThree_BATMN_070	返回蝙蝠洞解密文件/N2_BAT_NightTwoEnds_ButtonThree	蝙蝠侠	No. Too many TYGERs in The Cage.	不。铁笼里TYGER的人太多了。
+N2_BAT_NightTwoEnds_ButtonThree_ALFRD_080	返回蝙蝠洞解密文件/N2_BAT_NightTwoEnds_ButtonThree	阿尔弗雷德	You'd face Captain Bolton without your equipment?	您要不带装备去面对博尔顿队长？
+N2_BAT_NightTwoEnds_ButtonThree_BATMN_090	返回蝙蝠洞解密文件/N2_BAT_NightTwoEnds_ButtonThree	蝙蝠侠	The element of surprise has always been my best weapon.	出其不意，一直是我最好的武器。
+N2_BAT_NightTwoEnds_SoftBlock_BATMN_010	返回蝙蝠洞解密文件/N2_BAT_NightTwoEnds_SoftBlock	蝙蝠侠	I'll check the Forensics Station.	我去看看取证台。
+N2_BAT_NightTwoEnds_BatmanSumsUp_BATMN_010	返回蝙蝠洞解密文件/N2_BAT_NightTwoEnds_BatmanSumsUp	蝙蝠侠	Bolton said he would end Falcone's empire. He'll make his move in The Cage this morning.	博尔顿说他要终结法尔科内的帝国。今天早上，他会在铁笼里动手。
+N2_ROW_Cellblock_CalendarManEchoA_BATMN_010	回声/N2_ROW_Cellblock_CalendarManEchoA	蝙蝠侠	Martin Joseph arranged for Calendar Man's execution on Christmas Eve. He pressured Dr. Quinzel into going along with it.	马丁·约瑟夫把日历人的死刑安排在平安夜。他向奎泽尔医生施压，逼她配合。
+N2_ROW_Cellblock_CalendarManEchoA_WARDN_020	回声/N2_ROW_Cellblock_CalendarManEchoA	马丁·约瑟夫	Miss Quinzel, I'm giving you a chance here. Do you know what happens if the prosecution can try Julian Day as a sane man?	奎泽尔小姐，我现在给你一个机会。你知道，如果检方能把朱利安·戴当成正常人来审判，会怎么样吗？
+N2_ROW_Cellblock_CalendarManEchoA_QUNZL_030	回声/N2_ROW_Cellblock_CalendarManEchoA	奎泽尔医生	He'll get the death penalty.	他会被判死刑。
+N2_ROW_Cellblock_CalendarManEchoA_WARDN_040	回声/N2_ROW_Cellblock_CalendarManEchoA	马丁·约瑟夫	And this city will thank you for helping to remove a cold-blooded killer from the streets.	而这座城市会感谢你，感谢你帮忙把一个冷血杀手从街上清除掉。
+N2_ROW_Cellblock_CalendarManEchoA_ALFRD_050	回声/N2_ROW_Cellblock_CalendarManEchoA	阿尔弗雷德	Rather surprising. Dr. Quinzel seems exceedingly sympathetic to inmates.	真叫人意外。奎泽尔医生对囚犯似乎格外同情。
+N2_ROW_Cellblock_CalendarManEchoA_BATMN_060	回声/N2_ROW_Cellblock_CalendarManEchoA	蝙蝠侠	And easily manipulated by them. One of the reasons Warden Joseph took the fall.	也很容易被他们操纵。约瑟夫典狱长会下台，这也是原因之一。
+N2_ROW_Cellblock_CalendarManEchoA_ALFRD_070	回声/N2_ROW_Cellblock_CalendarManEchoA	阿尔弗雷德	And the Calendar Man?	那日历人呢？
+N2_ROW_Cellblock_CalendarManEchoA_BATMN_080	回声/N2_ROW_Cellblock_CalendarManEchoA	蝙蝠侠	Transferred, per Dr. Quinzel's evaluation. But I doubt they can hold him for long.	根据奎泽尔医生的评估，转走了。但我怀疑他们关不了他多久。

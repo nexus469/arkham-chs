@@ -1,0 +1,217 @@
+id	scene	speaker	en	zh
+Cells_B1_CH4_BM_PI_Cell_conv_01	Cells_B1/BM_PI_Cell_conv	毒藤女	Stop! Stop! Batman. Please! You've got to help my babies.	住手！住手！蝙蝠侠。求求你！你得帮帮我的宝贝们。
+Cells_B1_CH4_BM_PI_Cell_conv_02	Cells_B1/BM_PI_Cell_conv	蝙蝠侠	I'm really not interested in a bunch of flowers, Ivy.	我对一堆花没兴趣，毒藤女。
+Cells_B1_CH4_BM_PI_Cell_conv_03	Cells_B1/BM_PI_Cell_conv	毒藤女	They're in pain! Crying for help!	它们很疼！在哭着求救！
+Cells_B1_CH4_BM_PI_Cell_conv_04	Cells_B1/BM_PI_Cell_conv	蝙蝠侠	Just stay where you are! Last thing I need is you running free!	你就待在那儿别动！我最不需要的，就是你到处乱跑！
+Cells_B1_CH4_BM_PI_Cell_conv_05	Cells_B1/BM_PI_Cell_conv	毒藤女	Poor children. I'll save you!	可怜的孩子们。我会救你们的！
+Cells_B2_CH4_WS_Help_01	Cells_B2/WS_Help	昆西·夏普	Help!	救命！
+Cells_B2_CH4_WS_Help_01-2	Cells_B2/WS_Help	昆西·夏普	I'm up here!	我在上面！
+Cells_B2_CH4_WS_Help_01-3	Cells_B2/WS_Help	昆西·夏普	Please! Someone! Help me!	求求你！谁来帮帮忙！救救我！
+Cells_B2_CH4_WS_Help_01-4	Cells_B2/WS_Help	昆西·夏普	Help me!	救救我！
+Cells_B2_CH4_Joker_trap_01	Cells_B2/Joker_trap	哈莉·奎茵	Caught like a bat in a trap, Mr. J!	他像蝙蝠一样掉进陷阱啦，J先生！
+Cutscene/CH4_406/01	过场 406_Joker_and_Harley_start_a_riot	毒藤女	Harley!	哈莉！
+Cutscene/CH4_406/03	过场 406_Joker_and_Harley_start_a_riot	毒藤女	You have to help me!	你得帮帮我！
+Cutscene/CH4_406/04	过场 406_Joker_and_Harley_start_a_riot	哈莉·奎茵	Ivy? Gee, you look like crap! Maybe I can sneak ya some shampoo.	毒藤女？哎哟，你的样子可真惨！也许我能偷偷给你带点洗发水。
+Cutscene/CH4_406/05	过场 406_Joker_and_Harley_start_a_riot	毒藤女	The plants! Can't you hear them? They're crying out to me in agony!	那些植物！你听不见它们吗？它们疼得在向我哭喊！
+Cutscene/CH4_406/06	过场 406_Joker_and_Harley_start_a_riot	哈莉·奎茵	Yeah? Well, I really don't have time for this.	是吗？可惜我真没空管这个。
+Cutscene/CH4_406/07	过场 406_Joker_and_Harley_start_a_riot	毒藤女	Please let me out! They'll die without me!	求求你，放我出去！没有我，它们会死的！
+Cutscene/CH4_406/08	过场 406_Joker_and_Harley_start_a_riot	哈莉·奎茵	I dunno, Red. You're not on Mr. J.'s party list. Oh well...	这可不好说，小红。你不在J先生的派对名单上。没办法喽……
+Cutscene/CH4_406/09	过场 406_Joker_and_Harley_start_a_riot	毒藤女	Please!	求求你！
+Cutscene/CH4_406/10	过场 406_Joker_and_Harley_start_a_riot	哈莉·奎茵	Ah, what the heck. I'll cut you a break!	嗨，管他呢。我就放你一马！
+Cutscene/CH4_406/11	过场 406_Joker_and_Harley_start_a_riot	毒藤女	That feels so much better.	这下舒服多了。
+Cutscene/CH4_406/12	过场 406_Joker_and_Harley_start_a_riot	哈莉·奎茵	She's a good kid.	她是个好孩子。
+Cutscene/CH4_406/13	过场 406_Joker_and_Harley_start_a_riot	小丑	I could watch those two all day! What a riot! And speaking of riots...	这两个人，我看一整天都不会腻！太有意思了，笑得我想暴动！说到暴动……
+Cutscene/CH4_406/14	过场 406_Joker_and_Harley_start_a_riot	小丑	Here's a bit of civil unrest I cooked up just for you!	这儿有一点小小的骚乱，我专门为你准备的！
+Cells_B2_CH4_BM_WS_Codes_01	Cells_B2/BM_WS_Codes	昆西·夏普	He's taken control of the security overrides. I have the sequence generator, but without the terminal in my office, it's useless.	他夺走了安保系统的覆写权限。密码序列器在我手里，可没有我办公室的终端，它就是废物。
+Cells_B2_CH4_BM_WS_Codes_02	Cells_B2/BM_WS_Codes	蝙蝠侠	Your terminal has been destroyed. Give me the sequencer!	你的终端已经毁了。把序列器给我！
+Cells_B2_CH4_BM_WS_Codes_03	Cells_B2/BM_WS_Codes	昆西·夏普	What? Oh... yes, of course.	什么？哦……对，当然。
+Cells_B2_CH4_BM_WS_Codes_04	Cells_B2/BM_WS_Codes	昆西·夏普	It's useless. Half the code won't get you anywhere. We're trapped in here.	没有用。只有一半密码，你哪儿也去不了。我们被困在这儿了。
+Cells_B2_CH4_BM_WS_Codes_05	Cells_B2/BM_WS_Codes	蝙蝠侠	There's always a way out. Always.	总会有路的。一定有。
+Cells_B2_CH4_BM_WS_Stays_01	Cells_B2/BM_WS_Stays	蝙蝠侠	You stay here. Lock this gate when I leave.	你待在这儿。我走了以后，把这道闸门锁上。
+Cells_B2_CH4_BM_WS_Stays_02	Cells_B2/BM_WS_Stays	昆西·夏普	Good idea. Can't have someone of my stature falling back into their hands, now can we?	好主意。像我这样身份的人，总不能再落到他们手里，对吧？
+Cells_B2_CH4_CF_AC_intro_01	Cells_B2/CF_AC_intro	泥面人	You need to get me out of this cell.	你得把我从这间牢房里放出去。
+Cells_B2_CH4_CF_AC_intro_02	Cells_B2/CF_AC_intro	泥面人	It's me, Cash. I'm needed out there. I can help you.	是我，凯什。外头需要我。我可以帮你。
+Cells_B2_CH4_CF_W_intro_01	Cells_B2/CF_W_intro	泥面人	Get me out of here!	放我出去！
+Cells_B2_CH4_CF_W_intro_02	Cells_B2/CF_W_intro	泥面人	You rescued the wrong Warden. He's an impostor. You know how many freaks are in this place.	你救错院长了。他是冒牌货。你也知道，这地方有多少怪胎。
+Cells_B2_CH4_CF_AC_photo_01	Cells_B2/CF_AC_photo	泥面人	So you figured it out, huh? Good job. Please, keep it to yourself. I've got a reputation to keep up.	你看出来了，是吧？干得好。拜托，别说出去。我还要面子呢。
+Cells_B2_CH4_CF_W_photo_01	Cells_B2/CF_W_photo	泥面人	So you've discovered my true face detective. Please keep it a secret.	这么说，你发现了我的真面目，侦探。请替我保密。
+Cells_A1_CH4_HQ_Fight1_intro_01	Cells_A1/HQ_Fight1_intro	哈莉·奎茵	Surprise!	惊喜吧！
+Cells_A1_CH4_HQ_Fight1_intro_02	Cells_A1/HQ_Fight1_intro	哈莉·奎茵	Y'know, Bats, I always thought there was a spark between us!	你知道吗，蝙蝠仔，我一直觉得，咱们俩之间会来电！
+Cells_A1_CH4_HQ_Fight1_intro_05	Cells_A1/HQ_Fight1_intro	哈莉·奎茵	Well, now there is!	瞧，现在真来电了！
+Cells_A1_CH4_HQ_Fight1_intro_07	Cells_A1/HQ_Fight1_intro	哈莉·奎茵	I know, I know. You're shocked! Come and get me, Bats. I double dare ya!	我知道，我知道。你很“震”惊！来抓我啊，蝙蝠仔。你敢不敢！
+Cells_A1_CH4_VoA_Floor_Deactivated_01	Cells_A1/VoA_Floor_Deactivated	疯人院广播	Patient pacification system deactivated.	病人压制系统已关闭。
+Cells_A1_CH4_HQ_Fight1_Exit_01	Cells_A1/HQ_Fight1_Exit	哈莉·奎茵	Was that as easy as it looked? Hmmm. Well, it won't be so easy trying to catch me!	真有看上去那么容易吗？嗯。不过，想抓到我，可就没这么容易了！
+Cells_B3_CH4_HQ_Intro_01	Cells_B3/HQ_Intro	哈莉·奎茵	Look who's finally turned up! The Dork Knight himself! How's it hanging, Bats?	看看是谁终于来了！黑暗呆子本人！过得怎么样啊，蝙蝠仔？
+Cells_B3_CH4_HQ_Intro_02	Cells_B3/HQ_Intro	哈莉·奎茵	Got a little problemo for ya! See those 2 guards over there? I know. Shocking! How ya going to save them?	给你出个小难题！看见那边的2个警卫了吗？我知道。真叫人“触”目惊心！你要怎么救他们呢？
+Cells_B3_CH4_HQ_Jbox2_Done_01	Cells_B3/HQ_Jbox2_Done	哈莉·奎茵	Great job, Bats. Power's off below old Louie Green! Question is, can you get him down before it comes back on?	干得漂亮，蝙蝠仔。老路易·格林脚底下的电断了！问题是，电来之前，你能把他放下来吗？
+Cells_B3_CH4_HQ_Exit_01	Cells_B3/HQ_Exit	哈莉·奎茵	Time for me to go, Bats. I'll miss you. Not!	我该走了，蝙蝠仔。我会想你的。才怪！
+Cells_B3_CH4_HQ_Exit_02	Cells_B3/HQ_Exit	哈莉·奎茵	Oh, and now you have only 30 seconds to get out. Bye bye.	哦，对了，你只剩30秒可以出去了。拜拜。
+Cells_B3_CH4_GM3_Bomb_01	Cells_B3/GM3_Bomb	路易·格林	We're trapped, she's locked us in with a bomb!	我们被困住了，她把我们跟一颗炸弹锁在一起！
+Cells_B3_CH4_GM3_Bomb_01-2	Cells_B3/GM3_Bomb	警卫	You need to get this security gate down, hurry!	你得把这道安保闸门打开，快！
+Cells_B3_CH4_LG_Harley_01	Cells_B3/LG_Harley	路易·格林	I thought we were both gonna die in there.	我还以为我们俩都要死在里头了。
+Cells_B3_CH4_LG_Harley_02	Cells_B3/LG_Harley	蝙蝠侠	You're safe now.	你现在安全了。
+Cells_B3_CH4_LG_Harley_03	Cells_B3/LG_Harley	路易·格林	You going after that crazy witch? I saw her heading out of the door as we got out of the room.	你要去追那个疯巫婆吗？我们从屋里出来的时候，我看见她正往门外跑。
+Cells_B3_CH4_LG_Harley_04	Cells_B3/LG_Harley	蝙蝠侠	She won't get away. I'll stop her and then her boyfriend.	她跑不了。我先拦住她，再去收拾她男朋友。
+Cells_B3_CH4_LG_Harley_05	Cells_B3/LG_Harley	路易·格林	Good! Listen, I'll go try and get the ventilation system working. If you find her, don't go easy on her. For me.	太好了！听着，我去试试能不能让通风系统恢复运转。你要是找到她，别手下留情。就当是为了我。
+Cells_B3_CH4_post_01	Cells_B3/post	警卫3	Did you see him back there? What was that thing he used?	你看见他刚才的样子了吗？他用的那是什么东西？
+Cells_B3_CH4_post_02	Cells_B3/post	路易·格林	No idea. He saved our lives, that's all I need to know.	不知道。他救了我们的命，我知道这个就够了。
+Cells_B4_Ch4_HQ_all_dead_01	Cells_B4/HQ_all_dead	哈莉·奎茵	You expecting congratulations? C'mon. Try and catch me.	你还等着我恭喜你啊？来啊。有本事来抓我。
+Cells_C3_CH4_HQ_Cold_01	Cells_C3/HQ_Cold	哈莉·奎茵	Looking for little old me, B-man?	在找小女子我吗，蝙蝠佬？
+Cells_B1_CH4_Fight_intro_01	Cells_B1/Fight_intro	哈莉·奎茵	Here he comes, Mr. J!	他来了，J先生！
+Cells_B1_CH4_Fight_intro_02	Cells_B1/Fight_intro	小丑	Excellent! I'll leave it to you, then, my dear!	好极了！那我就交给你了，亲爱的！
+Cells_B1_CH4_Fight_intro_03	Cells_B1/Fight_intro	哈莉·奎茵	Get him!	抓住他！
+Cells_B1_CH4_HQ_Floor_on_01	Cells_B1/HQ_Floor_on	哈莉·奎茵	Let's turn up the heat! Anyone for fried bat-wings?	咱们来加点温！谁要吃炸蝙蝠翅膀？
+Cells_B1_CH4_HQ_J_Outro_01	Cells_B1/HQ_J_Outro	哈莉·奎茵	He's done it again. I don't believe it. I'm on my way now.	又让他得逞了。我真不敢相信。我这就过去。
+Cells_B1_CH4_HQ_J_Outro_02	Cells_B1/HQ_J_Outro	小丑	Oops. Change of plans, kiddo.	哎呀。计划变了，丫头。
+Cells_B1_CH4_HQ_J_Outro_03	Cells_B1/HQ_J_Outro	哈莉·奎茵	But I tried my best!	可我尽力了！
+Cells_B1_CH4_HQ_J_Outro_04	Cells_B1/HQ_J_Outro	小丑	Sorry, but there is no prize for second place. I'm afraid you're off the party list. Better luck next time.	抱歉，第二名没有奖品。恐怕派对名单上没有你了。下次走运点吧。
+Cells_B1_CH4_HQ_J_Outro_05	Cells_B1/HQ_J_Outro	哈莉·奎茵	No.	不。
+Cutscene/CH4_410/01	过场 410_Locking_Harley_up	哈莉·奎茵	Die, you big, ugly bat!	去死吧，你这又大又丑的蝙蝠！
+Cutscene/CH4_410/02	过场 410_Locking_Harley_up	哈莉·奎茵	Hey! Hands off the merchandise!	嘿！别乱摸！
+Cutscene/CH4_410/03	过场 410_Locking_Harley_up	哈莉·奎茵	That's my party list!	那是我的派对名单！
+Cutscene/CH4_410/04	过场 410_Locking_Harley_up	蝙蝠侠	Quiet!	安静！
+Cutscene/CH4_410/05	过场 410_Locking_Harley_up	蝙蝠侠	Why the smiles next to certain names?	有些名字旁边为什么画着笑脸？
+Cutscene/CH4_410/06	过场 410_Locking_Harley_up	哈莉·奎茵	You're the detective. You tell me.	你不是侦探吗？你来告诉我啊。
+Cutscene/CH4_410/12	过场 410_Locking_Harley_up	哈莉·奎茵	Huh?	啊？
+Cutscene/CH4_410/14	过场 410_Locking_Harley_up	蝙蝠侠	Get in!	进去！
+Cutscene/CH4_410/08	过场 410_Locking_Harley_up	哈莉·奎茵	You won't find Mr. J, he's in the secret lab in the Gardens and... Oh, crap!	你找不到J先生的，他在植物园的秘密实验室里，而且……哦，糟了！
+Cutscene/CH4_410/09	过场 410_Locking_Harley_up	蝙蝠侠	Yup, I know.	对，我知道。
+Cutscene/CH4_410/10	过场 410_Locking_Harley_up	哈莉·奎茵	Damn! Well, he'll get me out! You'll see.	该死！哼，他会救我出去的！你等着瞧。
+Cutscene/CH4_410/11	过场 410_Locking_Harley_up	哈莉·奎茵	Yeah...	对……
+Cutscene/CH4_410/13	过场 410_Locking_Harley_up	哈莉·奎茵	You'll see...	你等着瞧……
+Cells_B1_CH4_BM_ORACLE_01	Cells_B1/BM_ORACLE	蝙蝠侠	Oracle. I'm done. Harley is... subdued, and I have her prints scanned.	神谕。我办好了。哈莉……已经制服，我扫描了她的指纹。
+Cells_B1_CH4_BM_ORACLE_02	Cells_B1/BM_ORACLE	神谕	So you can find the secret lab in the Gardens.	这样你就能找到植物园里的秘密实验室了。
+Cells_B1_CH4_BM_ORACLE_03	Cells_B1/BM_ORACLE	蝙蝠侠	Yes. Harley's been everywhere on the island, so I'm calibrating the scanner to only show prints that have traces of chlorophyll.	对。整座岛哈莉都跑遍了，所以我把扫描仪校准到只显示带有叶绿素的指纹。
+Cells_B1_CH4_BM_ORACLE_04	Cells_B1/BM_ORACLE	神谕	OK, listen. Be careful. I re-routed a WayneTech satellite to show thermal scans of the island. The Gardens are showing up hot. Something bad is happening there.	好，听着。小心点。我调了一颗韦恩科技的卫星，来看全岛的热成像。植物园那边温度很高。那里正在发生什么不好的事。
+Cells_C2_CH4_Joker_Refocus_Objective_01	Cells_C2/Joker_Refocus_Objective	小丑	Oh, Harley was just the warm up, Bats. And to be fair to the little scamp, she did an OK job. Let's call it a B plus.	哦，哈莉只是热身，蝙蝠仔。说句公道话，这小淘气干得还行。就给她个B+吧。
+Cells_C2_CH4_Joker_Refocus_Objective_02	Cells_C2/Joker_Refocus_Objective	小丑	But, between you and me, I'm aiming for the A grade. Just got to mix a couple more of these chemicals and I'll be creating my own personal army.	不过，咱们私下说，我的目标是A。再调几种化学药剂，我就能造出我自己的私人军队了。
+Overworld_A1_CH4_Joker_Announces_Loons_01	Overworld_A1/Joker_Announces_Loons	小丑	Good evening, residents of Joker Asylum. Some of our... crazier guests have crashed the party early. And when I say crazy, I mean real psycho.	晚上好，小丑疯人院的各位住户。我们有几位……比较疯的客人，提前闯进了派对。我说疯，那可是真疯。
+Overworld_A1_CH4_Joker_Announces_Loons_02	Overworld_A1/Joker_Announces_Loons	小丑	Word of warning. If anyone sees a dribbling fool barking at the moon or maybe just purring like a kitten, do your civic duty. Walk up to them. Put your arm around them. Show them that you care before you wring their necks.	提醒各位。要是看见哪个流口水的傻子冲着月亮乱叫，或者只是像小猫一样咕噜咕噜，请履行你的公民义务。走到他们面前。搂住他们。让他们知道你很关心，然后再拧断他们的脖子。
+Overworld_A1_CH4_Joker_Announces_Loons_03	Overworld_A1/Joker_Announces_Loons	小丑	And then, get your lazy asses to the Gardens. I'm cooking up a little surprise and don't want to be disturbed. Understand?	完事以后，你们这些懒骨头赶紧到植物园来。我正在准备一个小小的惊喜，不想有人打扰。明白吗？
+Overworld_A2_CH4_Thugs_Killed_By_Lunatics_01	Overworld_A2/Thugs_Killed_By_Lunatics	手下	I'm running out of ammo! Where are these things coming from?	我快没子弹了！这些东西是从哪儿冒出来的？
+Overworld_A2_CH4_Thugs_Killed_By_Lunatics_02	Overworld_A2/Thugs_Killed_By_Lunatics	手下	They're all over me...	它们扑到我身上来了……
+Overworld_CH4_J_signup_01	Overworld/J_signup	小丑	Are you satisfied with your body?	你对自己的身体满意吗？
+Overworld_CH4_J_signup_04	Overworld/J_signup	小丑	Do you crave the kind of powerful body only I can give you?	你渴望拥有一副只有我能给你的强壮身体吗？
+Overworld_CH4_J_signup_05	Overworld/J_signup	小丑	A body literally throbbing with the power of a god?	一副真正涌动着神力的身体？
+Overworld_CH4_J_signup_06	Overworld/J_signup	小丑	You do? Well, today's your lucky day.	你想要？那好，今天算你走运。
+Overworld_CH4_J_signup_08	Overworld/J_signup	小丑	Just sign up for my Titan program and I, Joker, lord of Arkham Asylum, will deliver.	只要报名参加我的泰坦计划，我，小丑，阿卡姆疯人院之主，就满足你的愿望。
+Overworld_CH4_J_signup_09	Overworld/J_signup	小丑	Never again be embarrassed to fight an idiot vigilante. No longer have trouble opening cans.	跟白痴义警打架，再也不会丢脸。开罐头，再也不费劲。
+Overworld_CH4_J_signup_11	Overworld/J_signup	小丑	And you know what's best? Each trial pack of Titan comes with a personal guarantee that will enter you into a drawing to be the first to march on Gotham.	最棒的是什么，你们知道吗？每份泰坦试用装都附带本人担保，还能参加抽奖，中奖者将第一个进军哥谭。
+Overworld_CH4_J_signup_15	Overworld/J_signup	小丑	C'mon boys! First one's free.	来吧，弟兄们！第一份免费。
+Overworld_Ch4_J_signup2_01	Overworld/J_signup2	小丑	Sign-up for the Titan program has so far exceeded all expectations.	到目前为止，泰坦计划的报名情况，远远超出了预期。
+Overworld_Ch4_J_signup2_02	Overworld/J_signup2	小丑	Due to this unprecedented demand I have declared it mandatory for all members of my staff to be infect... upgraded with the Titan formula.	鉴于需求空前，我宣布，本人手下全体员工，必须一律接受泰坦药剂的感染……升级。
+Overworld_Ch4_J_signup2_03	Overworld/J_signup2	小丑	Don't be afraid. I know you've heard stories of mutations and monstrous side effects, but don't worry. Those really don't happen too often.	别害怕。我知道，你们听说过变异啦，可怕的副作用啦，不过别担心。那种事其实不常发生。
+Cutscene/CH4_406/02	过场 CH4_406 没有画面引用		Yii!	呀！
+Cells_B3_CH4_HQ_Guard_Killed_01	Cells_B3/HQ_Guard_Killed	哈莉·奎茵	One contestant eliminated. I smell bacon!	淘汰一名选手。我闻到培根的香味了！
+Cells_B3_CH4_HQ_Guard_Killed_01-2	Cells_B3/HQ_Guard_Killed	哈莉·奎茵	Aww! He ain't havin' any fun! Too bad!	噢！他一点都不开心！真可惜！
+Cells_B3_CH4_HQ_Timer_01	Cells_B3/HQ_Timer	哈莉·奎茵	No fair, that's cheating, Bats. Time to turn up the pressure. 2 minutes and counting.	不公平，你作弊，蝙蝠仔。该给你加点压力了。还有2分钟，开始倒计时。
+Cells_B3_CH4_HQ_Bomb_01	Cells_B3/HQ_Bomb	哈莉·奎茵	Mr. J is going to be so happy with me. I killed the big bad Bat.	J先生一定会对我满意极了。我杀了那只又大又坏的蝙蝠。
+Cells_B3_CH4_HQ_Bomb_01-2	Cells_B3/HQ_Bomb	哈莉·奎茵	Look at the bright side, Bats! You're going out on a laugh!	往好处想，蝙蝠仔！至少你是笑着走的！
+Cells_B2_CH4_WS_Help_inroom_01	Cells_B2/WS_Help_inroom	昆西·夏普	What are you waiting for? Cut me free!	你还等什么？给我松绑！
+Cells_B2_CH4_WS_Help_inroom_01-2	Cells_B2/WS_Help_inroom	昆西·夏普	Cut me free!	给我松绑！
+Cells_B2_CH4_CF_AC_Idles_01	Cells_B2/CF_AC_Idles	泥面人	C'mon, man. Get me outta here.	快点，伙计。放我出去。
+Cells_B2_CH4_CF_AC_Idles_01-3	Cells_B2/CF_AC_Idles	泥面人	I'm the only person here you can rely on, Batman.	这儿只有我一个人你能信得过，蝙蝠侠。
+Cells_B2_CH4_CF_W_idles_01	Cells_B2/CF_W_idles	泥面人	You can't leave me locked up in here.	你不能把我锁在这儿不管。
+Cells_B2_CH4_CF_W_idles_01-2	Cells_B2/CF_W_idles	泥面人	Batman! It's me, the Warden. You know me.	蝙蝠侠！是我，院长。你认识我的。
+Cells_B2_CH4_Warden_idle_01	Cells_B2/Warden_idle	昆西·夏普	Thank you for your help, Batman.	谢谢你的帮助，蝙蝠侠。
+Cells_B2_CH4_Warden_idle_01-2	Cells_B2/Warden_idle	昆西·夏普	Some of the other doctors warned me about trusting you, but I've always been your champion.	有些医生劝我别信你，可我一直是支持你的。
+Cells_B2_CH4_Warden_idle_01-3	Cells_B2/Warden_idle	昆西·夏普	Bring Joker back into custody. I guarantee you we'll find a cure.	把小丑抓回来关好。我向你保证，我们一定能找到治疗的办法。
+Cells_B2_CH4_Warden_idle_01-4	Cells_B2/Warden_idle	昆西·夏普	I'll shut the gate when you've left. I think I'll be safe.	你走了以后，我会把闸门关上。我想我会很安全的。
+Cells_A1_CH4_HQ_BM_HIT_01	Cells_A1/HQ_BM_HIT	哈莉·奎茵	Whoopsie! Batsy has a boo-boo!	哎哟！小蝙蝠磕着啦！
+Cells_A1_CH4_HQ_BM_HIT_01-2	Cells_A1/HQ_BM_HIT	哈莉·奎茵	He's still movin'! Hit him again!	他还在动！再打他！
+Cells_A1_CH4_HQ_BM_HIT_01-3	Cells_A1/HQ_BM_HIT	哈莉·奎茵	Did that hurt, B-man? Hope so!	疼不疼啊，蝙蝠佬？但愿很疼！
+Cells_A1_CH4_HQ_BM_HIT_01-5	Cells_A1/HQ_BM_HIT	哈莉·奎茵	Do you need a hand, Bats?	你要不要我搭把手啊，蝙蝠仔？
+Cells_A1_Ch4_HQ_Guns_01	Cells_A1/HQ_Guns	哈莉·奎茵	You guys are idiots. The guns are everywhere.	你们这帮白痴。到处都是枪。
+Cells_A1_Ch4_HQ_Guns_01-2	Cells_A1/HQ_Guns	哈莉·奎茵	Why don't you just go get a gun and shoot the stupid bat?	你们干吗不去拿把枪，把那只蠢蝙蝠毙了？
+Cells_A1_CH4_HQ_THUGS_HIT_01	Cells_A1/HQ_THUGS_HIT	哈莉·奎茵	You OK down there?	你们在下面没事吧？
+Cells_A1_CH4_HQ_THUGS_HIT_01-2	Cells_A1/HQ_THUGS_HIT	哈莉·奎茵	That looks like it hurt.	看着好疼啊。
+Cells_A1_CH4_HQ_THUGS_HIT_01-3	Cells_A1/HQ_THUGS_HIT	哈莉·奎茵	That's not fair, Bat-brain.	这不公平，蝙蝠脑袋。
+Cells_A1_CH4_HQ_THUGS_HIT_01-4	Cells_A1/HQ_THUGS_HIT	哈莉·奎茵	Hey, B-man. Go easy on my boys.	嘿，蝙蝠佬。对我的弟兄手下留情。
+Cells_A1_CH4_HQ_THUGS_HIT_01-5	Cells_A1/HQ_THUGS_HIT	哈莉·奎茵	Little hint, boys. Keep away from the fists.	给你们个小提示，弟兄们。离他的拳头远点。
+Cells_C6_CH4_HQ_Exit_01	Cells_C6/HQ_Exit	哈莉·奎茵	No no no, Bats. I haven't finished playin' with ya.	别别别，蝙蝠仔。我还没跟你玩够呢。
+Cells_C6_CH4_HQ_Exit_02	Cells_C6/HQ_Exit	哈莉·奎茵	Play time's not over yet. Get back in here!	游戏还没结束呢。给我回来！
+Cells_B3_CH4_HQ_G1_Saved_01	Cells_B3/HQ_G1_Saved	哈莉·奎茵	One down, one to go.	搞定一个，还剩一个。
+Cells_B3_CH4_HQ_G2_Saved_01	Cells_B3/HQ_G2_Saved	哈莉·奎茵	You saved old Louie first, how sweet. You'll make a lovely couple.	你先救了老路易，真贴心。你们俩会是很般配的一对。
+Cells_B3_CH4_HQ_Glass_01	Cells_B3/HQ_Glass	哈莉·奎茵	You're wasting time, Bats...	你在浪费时间，蝙蝠仔……
+Cells_B3_CH4_HQ_Glass_01-2	Cells_B3/HQ_Glass	哈莉·奎茵	You may get through eventually, Bats, but do you really think those poor guards can wait?	你也许迟早能打破它，蝙蝠仔，可你真觉得那两个可怜的警卫等得起吗？
+Cells_B3_CH4_HQ_Glass_01-3	Cells_B3/HQ_Glass	哈莉·奎茵	You're not gonna get to me like that.	你想那样抓到我，没门。
+Cells_B3_CH4_HQ_Jbox1_Res_01	Cells_B3/HQ_Jbox1_Res	哈莉·奎茵	Wow, that's a nice toy you've got there, Bats. Can I have one?	哇，你这个玩具真不错，蝙蝠仔。能给我一个吗？
+Cells_B3_CH4_HQ_Jbox1_Res_01-2	Cells_B3/HQ_Jbox1_Res	哈莉·奎茵	Wanna give that thing to me, Bats?	那玩意儿送给我好不好，蝙蝠仔？
+Cells_B3_CH4_HQ_Jbox2_Res_01	Cells_B3/HQ_Jbox2_Res	哈莉·奎茵	Where can I get me one of those?	那东西我上哪儿能买到啊？
+Cells_B3_CH4_HQ_Jbox2_Res_01-2	Cells_B3/HQ_Jbox2_Res	哈莉·奎茵	A girl could have hours of fun with a toy like that.	有这么个玩具，女孩子能玩上好几个小时。
+Cells_B3_CH4_HQ_NoExit_01	Cells_B3/HQ_NoExit	哈莉·奎茵	Oh, you're not going anywhere, B-man. Tick tock, tick tock, time is running out.	哦，你哪儿也别想去，蝙蝠佬。滴答，滴答，时间不多了。
+Cells_B3_CH4_HQ_Pickup_01	Cells_B3/HQ_Pickup	哈莉·奎茵	You find anything interesting in there, B-man? Oh! Show me, show me!	你在里头找到什么好玩的了吗，蝙蝠佬？哦！给我看看，给我看看！
+Cells_B3_CH4_HQ_PowerBack_01	Cells_B3/HQ_PowerBack	哈莉·奎茵	Any second now! Power comes back on and you fry!	随时会来电！电一来，你就焦了！
+Cells_B3_CH4_HQ_PowerBack_01-2	Cells_B3/HQ_PowerBack	哈莉·奎茵	Better hurry! Things are heating up!	快点吧！越来越烫了！
+Cells_B3_CH4_HQ_PowerBack_01-3	Cells_B3/HQ_PowerBack	哈莉·奎茵	You're cutting it thin, Bats, the power's coming back on.	你时间掐得真紧啊，蝙蝠仔，电马上就来了。
+Cells_B3_CH4_HQ_PowerBack_02	Cells_B3/HQ_PowerBack	哈莉·奎茵	3...2...1!	3……2……1！
+Cells_B3_CH4_HQ_PowerOff_1	Cells_B3/HQ_PowerOff	哈莉·奎茵	Ohhhh. That was close, B-man.	哦。真悬啊，蝙蝠佬。
+Cells_B3_CH4_HQ_PowerOff_1-2	Cells_B3/HQ_PowerOff	哈莉·奎茵	Wow, you did that just in time. Pity.	哇，你刚好赶上。真可惜。
+Cells_B3_CH4_HQ_PowerOff_1-3	Cells_B3/HQ_PowerOff	哈莉·奎茵	Just in time, Bat's! Just in time.	刚好赶上，蝙蝠仔！刚好赶上。
+Cells_B3_CH4_HQ_Prompt_01	Cells_B3/HQ_Prompt	哈莉·奎茵	You gonna leave those two guys hanging around all day?	你打算让那两个家伙吊上一整天吗？
+Cells_B3_CH4_HQ_Prompt_02	Cells_B3/HQ_Prompt	哈莉·奎茵	I'm getting bored, Bats. C'mon. Do something!	我快无聊死了，蝙蝠仔。快点。做点什么！
+Cells_B3_CH4_HQ_Quips_01	Cells_B3/HQ_Quips	哈莉·奎茵	Is that Mr. J's toxin I smell? You know, I think it is!	我闻到的是J先生的毒素吗？嘿，我看就是！
+Cells_B3_CH4_HQ_Quips_01-2	Cells_B3/HQ_Quips	哈莉·奎茵	I could sit here and watch you all night, Bats.	我可以坐在这儿看你一整晚，蝙蝠仔。
+Cells_B3_CH4_HQ_Quips_01-3	Cells_B3/HQ_Quips	哈莉·奎茵	Listen, between you and me, Mr. J is going to win. You should just give up now.	听着，咱们私下说，J先生会赢的。你现在就该认输。
+Cells_B3_CH4_HQ_Quips_01-4	Cells_B3/HQ_Quips	哈莉·奎茵	Don't you think Mr. J is like the cutest guy in the world? He's dreamy!	你不觉得J先生是全世界最可爱的男人吗？他太迷人了！
+Cells_B3_CH4_HQ_Quips_01-5	Cells_B3/HQ_Quips	哈莉·奎茵	Hey, Bats. What do you say we ditch the funny costumes and run away together? Ha! You wish!	嘿，蝙蝠仔。要不咱们扔掉这身滑稽的衣服，一起私奔吧？哈！你想得美！
+Cells_B3_CH4_HQ_Time_01	Cells_B3/HQ_Time	哈莉·奎茵	60 seconds left.	还剩60秒。
+Cells_B3_CH4_HQ_Time_02	Cells_B3/HQ_Time	哈莉·奎茵	30 seconds, you're running out of time.	30秒，你快没时间了。
+Cells_B3_CH4_HQ_Time_03	Cells_B3/HQ_Time	哈莉·奎茵	10, 9, 8, are you ready to die?	10，9，8，你准备好去死了吗？
+Cells_B3_CH4_HQ_Wall_01	Cells_B3/HQ_Wall	哈莉·奎茵	Ooh, what does this one do, Bats? Can it bring guards back to life?	哦，这个是干什么用的，蝙蝠仔？能让警卫起死回生吗？
+Cells_B3_CH4_HQ_Wall_01-2	Cells_B3/HQ_Wall	哈莉·奎茵	How many different toys do you have in that belt of yours?	你那条腰带里，到底装了多少种玩具啊？
+Cells_B3_CH4_HQ_Wall_01-3	Cells_B3/HQ_Wall	哈莉·奎茵	Another gadget! What does it do? What does it do?	又一件装备！它是干什么的？它是干什么的？
+Cells_B3_CH4_HQ_Wall_02	Cells_B3/HQ_Wall	哈莉·奎茵	Ah ah ahh. Old Sharpie won't like you blowing holes around his beautiful asylum, Bats.	哎哎哎。老夏普可不喜欢你在他漂亮的疯人院里到处炸洞，蝙蝠仔。
+Cells_B3_CH4_HQ_Wall_02-2	Cells_B3/HQ_Wall	哈莉·奎茵	Not fair! What's behind there? I can't see!	不公平！那后面是什么？我看不见！
+Cells_B3_CH4_HQ_WaterShock_01	Cells_B3/HQ_WaterShock	哈莉·奎茵	Ohhh! That looked like it kinda hurt.	哎哟！那一下看着有点疼。
+Cells_B3_CH4_HQ_WaterShock_01-2	Cells_B3/HQ_WaterShock	哈莉·奎茵	Ouch, that gotta hurt. Need me to come out there and kiss your boo-boo?	哎呀，那一下准疼。要不要我出来给你亲亲，就不疼了？
+Cells_B3_CH4_HQ_WaterShock_01-3	Cells_B3/HQ_WaterShock	哈莉·奎茵	Can you smell burning?	你闻到什么东西烧焦了吗？
+Cells_B3_CH4_HQ_WaterShock_01-4	Cells_B3/HQ_WaterShock	哈莉·奎茵	OWWWWW. You've got to stop doing that to yourself, B-man.	噢噢噢。你别再这样伤害自己了，蝙蝠佬。
+Cells_B3_CH4_HQ_WaterShock_01-5	Cells_B3/HQ_WaterShock	哈莉·奎茵	That'll hurt in the morning.	明天早上可有你疼的。
+Cells_B3_CH4_HQ_WaterShock_02	Cells_B3/HQ_WaterShock	哈莉·奎茵	Hey! You're not as smart as Mr. J said.	嘿！你没有J先生说的那么聪明嘛。
+Cells_B3_CH4_HQ_WaterShock_02-2	Cells_B3/HQ_WaterShock	哈莉·奎茵	Shocking.	真叫人“触”目惊心。
+Cells_B3_CH4_LG_Bomb_01	Cells_B3/LG_Bomb	路易·格林	We're running out of time.	我们快没时间了。
+Cells_B3_CH4_LG_Bomb_01-2	Cells_B3/LG_Bomb	路易·格林	You can do it, Batman, get the security gate down.	你能行的，蝙蝠侠，把安保闸门打开。
+Cells_B3_CH4_LG_Down_01	Cells_B3/LG_Down	路易·格林	Cut me down!	放我下来！
+Cells_B3_CH4_LG_Down_01-2	Cells_B3/LG_Down	路易·格林	The power won't stay off forever. Cut me down!	电不会一直断着。放我下来！
+Cells_B3_CH4_LG_Exit_01	Cells_B3/LG_Exit	路易·格林	Move it! Get out of here. Now!	快走！离开这儿。快！
+Cells_B3_CH4_LG_Guard_01	Cells_B3/LG_Guard	路易·格林	Keep it together. Batman will get you down.	撑住。蝙蝠侠会放你下来的。
+Cells_B3_CH4_LG_Guard_02	Cells_B3/LG_Guard	路易·格林	We're running out of time, Batman!	我们快没时间了，蝙蝠侠！
+Cells_B3_CH4_LG_Guard_02-2	Cells_B3/LG_Guard	路易·格林	You've gotta save him, Batman!	你一定要救救他，蝙蝠侠！
+Cells_B3_CH4_LG_Guard_02-3	Cells_B3/LG_Guard	路易·格林	Please, do something.	求求你，想想办法。
+Cells_B3_CH4_GM3_Exit_01	Cells_B3/GM3_Exit	路易·格林	Quick, get out.	快，快出去。
+Cells_B3_CH4_GM3_Down_01	Cells_B3/GM3_Down	警卫	Quick, cut me down before the power comes back on.	快，趁电还没来，放我下来。
+Cells_B3_CH4_GM3_Down_01-2	Cells_B3/GM3_Down	警卫	Hurry, get me down.	快点，放我下来。
+Cells_B3_CH4_GM3_Green_01	Cells_B3/GM3_Green	警卫	Hold on, Louie, Batman'll get you down.	坚持住，路易，蝙蝠侠会放你下来的。
+Cells_B3_CH4_GM3_Green_02	Cells_B3/GM3_Green	警卫	Hurry, please, get him down.	求求你，快点，放他下来。
+Cells_B3_CH4_GM3_Green_02-2	Cells_B3/GM3_Green	警卫	You've gotta save him, Batman.	你一定要救救他，蝙蝠侠。
+Cells_B3_CH4_GM3_Green_02-3	Cells_B3/GM3_Green	警卫	Please, hurry, we're running outta time.	求求你，快点，我们快没时间了。
+Cells_B3_CH4_GM3_Thanks_01	Cells_B3/GM3_Thanks	警卫	Thanks, Batman.	谢谢你，蝙蝠侠。
+Cells_B3_CH4_GM3_Thanks_01-2	Cells_B3/GM3_Thanks	警卫	Do me a favor. Stop that crazy bitch.	帮我个忙。拦住那个疯婆子。
+Cells_B3_CH4_LG_Smilex_01	Cells_B3/LG_Smilex	路易·格林	This may take a while, the system's locked me out.	这可能得花点时间，我被锁在系统外面了。
+Cells_B3_CH4_LG_Smilex_01-2	Cells_B3/LG_Smilex	路易·格林	The whole system is going nuts, what's happening to this place?	整个系统都乱套了，这地方到底是怎么了？
+Cells_B3_CH4_LG_Thank_01	Cells_B3/LG_Thank	路易·格林	Thanks again, Batman.	再次谢谢你，蝙蝠侠。
+Cells_B3_CH4_LG_Thank_01-2	Cells_B3/LG_Thank	路易·格林	I thought that was it back there.	刚才在里头，我还以为这回完了。
+Cells_B1_Ch4_HQ_BM_Hit_01	Cells_B1/HQ_BM_Hit	哈莉·奎茵	Oooh, that's gotta hurt!	哎哟，那一下准疼！
+Cells_B1_CH4_HQ_cell_01	Cells_B1/HQ_cell	哈莉·奎茵	No fair! No fair! No fair!	不公平！不公平！不公平！
+Cells_B1_CH4_HQ_cell_01-2	Cells_B1/HQ_cell	哈莉·奎茵	What are you looking at? Joker's won! You just don't know it yet!	你看什么看？小丑赢了！你只是还不知道！
+Cells_B1_CH4_HQ_cell_01-3	Cells_B1/HQ_cell	哈莉·奎茵	Mr. J will be back for me later. He's only messin' around.	J先生晚点会回来接我的。他只是在开玩笑。
+Cells_B1_CH4_HQ_Resonate_01	Cells_B1/HQ_Resonate	哈莉·奎茵	The stupid bat is caught in my trap!	那只蠢蝙蝠掉进我的陷阱啦！
+Cells_B1_CH4_HQ_Resonate_02	Cells_B1/HQ_Resonate	哈莉·奎茵	What? How did you get out of there?	什么？你是怎么从那儿出来的？
+Cells_B1_CH4_Ivy_idle_01	Cells_B1/Ivy_idle	毒藤女	My poor babies.	我可怜的宝贝们。
+Cells_B1_CH4_Ivy_idle_01-2	Cells_B1/Ivy_idle	毒藤女	I won't let them hurt you.	我不会让他们伤害你们。
+Cells_B1_CH4_Ivy_idle_01-3	Cells_B1/Ivy_idle	毒藤女	Everyone will pay.	所有人都要付出代价。
+Harley_Calls_01	Harley/Calls	哈莉·奎茵	That's right, B-man. You're getting closer.	没错，蝙蝠佬。你越来越近了。
+Harley_Calls_01-2	Harley/Calls	哈莉·奎茵	Oooh, you're getting warmer.	哦，你快找到啦。
+Harley_Calls_01-3	Harley/Calls	哈莉·奎茵	You're right on target, Bat-brain.	你方向完全正确，蝙蝠脑袋。
+Harley_Calls_02	Harley/Calls	哈莉·奎茵	Ah ah ahh. Wrong way!	哎哎哎。走错啦！
+Harley_Calls_02-2	Harley/Calls	哈莉·奎茵	Do you need a new map, B-man?	你要不要换张新地图啊，蝙蝠佬？
+Harley_Calls_02-3	Harley/Calls	哈莉·奎茵	You're doin' it all wrong, Bats!	你全搞错啦，蝙蝠仔！
+Harley_Calls_02-4	Harley/Calls	哈莉·奎茵	Hey, where you going? I'm over here.	嘿，你去哪儿？我在这儿呢。
+Harley_Calls_02-5	Harley/Calls	哈莉·奎茵	What kind of dumb ass are you? I'm over here!	你这蠢货怎么回事？我在这儿呢！
+Harley_Calls_02-6	Harley/Calls	哈莉·奎茵	Mr. J was right. You're a stupid misguided fool with delusions of grandeur. You're also going in the wrong direction.	J先生说得没错。你是个执迷不悟的蠢货，还带自大妄想。你方向也走错了。
+Harley_Calls_02-7	Harley/Calls	哈莉·奎茵	Are you stooopid? I'm over here!	你傻——呀？我在这儿呢！
+Harley_Calls_03	Harley/Calls	哈莉·奎茵	C'mon, keep up! You getting tired? Let me give you a little help!	快点，跟上！你累了吗？让我帮你一把！
+Cells_B3_CH4_BM_NoExit_01	Cells_B3/BM_NoExit	蝙蝠侠	I can't leave yet, I need to save the guards.	我还不能走，得去救那些警卫。
+Cells_B3_CH4_BM_NoExit_01-2	Cells_B3/BM_NoExit	蝙蝠侠	If I leave, Harley will kill the guards.	我要是走了，哈莉会杀了那些警卫。
+Cells_B3_CH4_BM_NoExit_01-3	Cells_B3/BM_NoExit	蝙蝠侠	I need to save the guards before I leave.	走之前，我得先救出那些警卫。

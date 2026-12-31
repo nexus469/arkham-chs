@@ -1,0 +1,142 @@
+id	scene	speaker	en	zh
+D2_GEN_BackToCell_SitchSummary_MATCH_010	溜出牢房/D2_GEN_BackToCell_SitchSummary	马龙	Still not sure Otis Flannegan's the Rat King.	还是不能确定奥蒂斯·弗兰尼根就是鼠王。
+D2_GEN_BackToCell_SitchSummary_MATCH_020	溜出牢房/D2_GEN_BackToCell_SitchSummary	马龙	But I believe he attacked Falcone in the Chapel.	但我相信是他在礼拜堂袭击了法尔科内。
+D2_GEN_BackToCell_SitchSummary_MATCH_030	溜出牢房/D2_GEN_BackToCell_SitchSummary	马龙	After lights out, I'll hit Death Row before TYGER cleans the crime scene.	熄灯之后，趁TYGER还没清理犯罪现场，我就去死囚区。
+D2_GEN_BackToCell_BedTimeNudges_MATCH_010	溜出牢房/D2_GEN_BackToCell_BedTimeNudges	马龙	Time for some shut eye, then a trip to Death Row.	先睡一会，然后去死囚区。
+D2_GEN_BackToCell_BedTimeNudges_MATCH_020	溜出牢房/D2_GEN_BackToCell_BedTimeNudges	马龙	Too early to leave. I'll rest first.	现在走还太早。我先休息吧。
+D2_GEN_BackToCell_BedTimeNudges_MATCH_030	溜出牢房/D2_GEN_BackToCell_BedTimeNudges	马龙	I'll lay down an' kill time 'til lights out.	我躺下打发时间，等熄灯。
+D2_GEN_BackToCell_DoorsClose_TRACE_010	溜出牢房/D2_GEN_BackToCell_DoorsClose	TYGER守卫	Close and lock all cell doors on Block B!	关闭并锁上B区所有牢门！
+N2_GEN_AwakeInCell_NightBegins_MATCH_010	溜出牢房/N2_GEN_AwakeInCell_NightBegins	马龙	Batcave awaits...then the crime scene in Death Row.	蝙蝠洞在等着……然后是死囚区的犯罪现场。
+N2_GEN_AwakeInCell_Nudges_MATCH_010	溜出牢房/N2_GEN_AwakeInCell_Nudges	马龙	Window's still loose. I'll leave through there.	窗户还是松的。我从那里出去。
+N2_GEN_AwakeInCell_Nudges_MATCH_020	溜出牢房/N2_GEN_AwakeInCell_Nudges	马龙	I'll suit up at the Batcave.	我去蝙蝠洞换上战衣。
+N2_GEN_AwakeInCell_Nudges_MATCH_030	溜出牢房/N2_GEN_AwakeInCell_Nudges	马龙	TYGER could scrub the crime scene any minute. I need to suit up in the Batcave and head 'em off.	TYGER随时可能把犯罪现场清理干净。我得去蝙蝠洞换上战衣，抢在他们前面。
+N2_GEN_CellBlockEavesdropping_WeskerAndDonnegan_DONGN_010	溜出牢房/N2_GEN_CellBlockEavesdropping_WeskerAndDonnegan	唐尼根	You can't just take Woody from me and get away with it, Wesker. This cell ain't big enough for the two of us.	你把伍迪从我这抢走，还想没事一样，韦斯克？这间牢房可容不下咱们两个。
+N2_GEN_CellBlockEavesdropping_WeskerAndDonnegan_WOODY_020	溜出牢房/N2_GEN_CellBlockEavesdropping_WeskerAndDonnegan	伍迪（韦斯克的木偶）	Three of us.	咱们三个。
+N2_GEN_CellBlockEavesdropping_WeskerAndDonnegan_DONGN_030	溜出牢房/N2_GEN_CellBlockEavesdropping_WeskerAndDonnegan	唐尼根	Right, the three of us. Hey, wait a minute—	对，咱们三个。嘿，等等——
+N2_GEN_CellBlockEavesdropping_WeskerAndDonnegan_WOODY_040	溜出牢房/N2_GEN_CellBlockEavesdropping_WeskerAndDonnegan	伍迪（韦斯克的木偶）	Shut up, Donnegan. I'm tired of you putting words in my mouth.	闭嘴，唐尼根。我受够了你替我说话。
+N2_GEN_CellBlockEavesdropping_WeskerAndDonnegan_WOODY_050	溜出牢房/N2_GEN_CellBlockEavesdropping_WeskerAndDonnegan	伍迪（韦斯克的木偶）	Arnie boy here may not look like much, but he's pliable. Dependable. And he can give me what I want.	这位阿尼小子也许看着不怎么样，但他听话。靠得住。而且他能给我想要的。
+N2_GEN_CellBlockEavesdropping_WeskerAndDonnegan_WESKR_060	溜出牢房/N2_GEN_CellBlockEavesdropping_WeskerAndDonnegan	阿诺德·韦斯克	What do you want?	你想要什么？
+N2_GEN_CellBlockEavesdropping_WeskerAndDonnegan_WOODY_070	溜出牢房/N2_GEN_CellBlockEavesdropping_WeskerAndDonnegan	伍迪（韦斯克的木偶）	Freedom!	自由！
+N2_GEN_CellBlockEavesdropping_WeskerAndDonnegan_WOODY_080	溜出牢房/N2_GEN_CellBlockEavesdropping_WeskerAndDonnegan	伍迪（韦斯克的木偶）	And I want a partner in crime who's willing to fight for it.	我还想要一个肯为它拼命的犯罪搭档。
+N2_GEN_CellBlockEavesdropping_WeskerAndDonnegan_WOODY_090	溜出牢房/N2_GEN_CellBlockEavesdropping_WeskerAndDonnegan	伍迪（韦斯克的木偶）	So, if either one of you wants to prove they've got what it takes....then now's the time.	所以，你们俩谁要是想证明自己有这个本事……现在就是时候。
+N2_GEN_CellBlockEavesdropping_Richard_RCHRD_010	溜出牢房/N2_GEN_CellBlockEavesdropping_Richard	理查德	Bird got what was comin' to him.	伯德是自作自受。
+N2_GEN_CellBlockEavesdropping_James_JAMES_010	溜出牢房/N2_GEN_CellBlockEavesdropping_James	詹姆斯	Hear Malone's workin' with Old Joe? Guy's a climber.	听说马龙在替老乔做事？那家伙挺会往上爬。
+N2_BAT_GetToTheBatcave_Waterslide_MATCH_010	溜出牢房/N2_BAT_GetToTheBatcave_Waterslide	马龙	Here we go.	走吧。
+N2_BAT_GoodEveningNew_ALFRD_010	蝙蝠洞/N2_BAT_GoodEveningNew	阿尔弗雷德	Good evening, sir. I trust you had a productive day?	晚上好，先生。我想您今天收获颇丰吧？
+N2_BAT_GoodEveningNew_BATMN_020	蝙蝠洞/N2_BAT_GoodEveningNew	蝙蝠侠	I have the code for the manual keypad protecting Death Row.	我拿到了死囚区手动密码键盘的密码。
+N2_BAT_GoodEveningNew_BATMN_050	蝙蝠洞/N2_BAT_GoodEveningNew	蝙蝠侠	I'm synchronizing it with my Decoder.	我正在把它同步到解码器。
+N2_BAT_GoodEvening_ALFRD_030	蝙蝠洞/N2_BAT_GoodEvening	阿尔弗雷德	How appropriate. Perhaps we can enlist the aid of Ms. Gor—er, Oracle again.	真是合适。或许我们可以再请戈登——呃，再请神谕帮忙。
+N2_BAT_DecoderNudgeNew_BATMN_010	蝙蝠洞/N2_BAT_DecoderNudgeNew	蝙蝠侠	I'll put the Decoder in the dock to log the code.	我把解码器放到底座上，录入密码。
+N2_BAT_DecoderNudgeNew_BATMN_020	蝙蝠洞/N2_BAT_DecoderNudgeNew	蝙蝠侠	If I put the Decoder in the dock I can synchronize the Death Row code.	我把解码器放到底座上，就能同步死囚区的密码。
+N2_BAT_DecoderNew_Part1_ALFRD_010	蝙蝠洞/N2_BAT_DecoderNew_Part1	阿尔弗雷德	Speak the code when you're ready, sir.	您准备好了就请念出密码，先生。
+N2_BAT_DecoderNew_Part1_BATMN_020	蝙蝠洞/N2_BAT_DecoderNew_Part1	蝙蝠侠	Zero. Five. Two. Nine.	零。五。二。九。
+N2_BAT_DecoderNew_Part2_BATMN_010	蝙蝠洞/N2_BAT_DecoderNew_Part2	蝙蝠侠	Synchronization complete.	同步完成。
+N2_BAT_DecoderNew_Part2_BATMN_020	蝙蝠洞/N2_BAT_DecoderNew_Part2	阿尔弗雷德	Shall I share this code with Ms. Gord—Oracle, sir? Cracking is one of her areas of (expertise)—	要我把密码告诉戈登——神谕吗，先生？破解可是她的专长——
+N2_BAT_DecoderNew_Part2_BATMN_030	蝙蝠洞/N2_BAT_DecoderNew_Part2	蝙蝠侠	I know what she's capable of. I have what I need to access the Death Row Chapel where Falcone was attacked.	我知道她有什么本事。要进入法尔科内遇袭的死囚区礼拜堂，我需要的都有了。
+N2_BAT_Decoder_ALFRD_090	蝙蝠洞/N2_BAT_Decoder	阿尔弗雷德	Ah yes, Blackgate Chapel. A good place to find religion, or in this case, a cult.	啊，是的，黑门礼拜堂。寻找信仰的好地方，或者就眼下来说，寻找教团。
+N2_BAT_Decoder_BATMN_100	蝙蝠洞/N2_BAT_Decoder	蝙蝠侠	I might not find the Rat King there, but I'll find something.	我在那里也许找不到鼠王，但总能找到些什么。
+N2_BAT_Decoder_ALFRD_110	蝙蝠洞/N2_BAT_Decoder	阿尔弗雷德	Happy hunting, sir.	祝您狩猎愉快，先生。
+N2_BAT_SoftBlock_BATMN_010	蝙蝠洞/N2_BAT_SoftBlock	蝙蝠侠	I should check in with Alfred.	我该和阿尔弗雷德联系一下。
+N2_BAT_SoftBlock_BATMN_020	蝙蝠洞/N2_BAT_SoftBlock	蝙蝠侠	I need to add the Death Row access code to my Decoder.	我得把死囚区的门禁密码加进解码器。
+N2_BAT_SoftBlock_BATMN_030	蝙蝠洞/N2_BAT_SoftBlock	蝙蝠侠	I can reach Alfred at the Batcomputer and update my Decoder.	我可以用蝙蝠电脑联系阿尔弗雷德，并更新解码器。
+N2_BAT_RatKingPABroadcast_Experiment_RATKG_010	蝙蝠洞/N2_BAT_RatKingPABroadcast_Experiment	鼠王	Gotham is a laboratory. And we its test subjects.	哥谭是一座实验室。而我们是它的实验品。
+N2_BAT_RatKingPABroadcast_Experiment_RATKG_020	蝙蝠洞/N2_BAT_RatKingPABroadcast_Experiment	鼠王	We will not be free until we end this failed experiment once and for all.	只有彻底终结这场失败的实验，我们才能自由。
+N2_BAT_RatKingPABroadcast_Experiment_RATKG_030	蝙蝠洞/N2_BAT_RatKingPABroadcast_Experiment	鼠王	Sprung from our cages, unplugged from the wires that shock us and tubes that pump us full of poison, we will rise.	冲出囚笼，拔掉电击我们的电线，扯掉往我们身体里灌毒药的管子，我们将会崛起。
+N2_BAT_RatKingPABroadcast_Experiment_RATKG_040	蝙蝠洞/N2_BAT_RatKingPABroadcast_Experiment	鼠王	As lab rats, we will burn this laboratory to the ground!	身为实验室的老鼠，我们要把这座实验室烧成平地！
+N2_BAT_LuciusFoxVoicemail_LUFOX_010	蝙蝠洞/N2_BAT_LuciusFoxVoicemail	卢修斯·福克斯	Mister Wayne, it's Lucius Fox.	韦恩先生，我是卢修斯·福克斯。
+N2_BAT_LuciusFoxVoicemail_LUFOX_020	蝙蝠洞/N2_BAT_LuciusFoxVoicemail	卢修斯·福克斯	I've been looking over the financials, and I found some irregularities in the Applied Sciences budget.	我一直在看财务报表，发现应用科学部的预算里有些不对劲的地方。
+N2_BAT_LuciusFoxVoicemail_LUFOX_030	蝙蝠洞/N2_BAT_LuciusFoxVoicemail	卢修斯·福克斯	Nothing I wasn't expecting, of course, but something that might stick out to anyone else who was interested in examining the records.	当然，都在我意料之中，但要是有别人想查账，可能会觉得很显眼。
+N2_BAT_LuciusFoxVoicemail_LUFOX_040	蝙蝠洞/N2_BAT_LuciusFoxVoicemail	卢修斯·福克斯	We'll need to make a few adjustments to make sure it all adds up.	我们得做几处调整，保证账目对得上。
+N2_BAT_LuciusFoxVoicemail_LUFOX_050	蝙蝠洞/N2_BAT_LuciusFoxVoicemail	卢修斯·福克斯	*laugh* Unless, of course, you want one of the shareholders to do the math and ask why we spent enough money to build a stealth jet last year.	（笑）除非，您想让哪位股东算算账，然后问问，我们去年花掉的钱，为什么够造一架隐形喷气机。
+N2_BAT_LuciusFoxVoicemail_LUFOX_060	蝙蝠洞/N2_BAT_LuciusFoxVoicemail	卢修斯·福克斯	Just let me know, and I'll handle this end.	跟我说一声就行，这边我来处理。
+N2_BAT_DentVoiceMail_HARVY_010	蝙蝠洞/N2_BAT_DentVoiceMail	哈维·丹特	Bruce, it's Harvey. Alfred told me you're out of town, and...	布鲁斯，我是哈维。阿尔弗雷德告诉我你不在城里，那个……
+N2_BAT_DentVoiceMail_HARVY_020	蝙蝠洞/N2_BAT_DentVoiceMail	哈维·丹特	Look... You should've been at the courthouse to help set up the fundraiser.	听着……你本该来法院帮忙筹备募捐会的。
+N2_BAT_DentVoiceMail_HARVY_030	蝙蝠洞/N2_BAT_DentVoiceMail	哈维·丹特	You weren’t, and when the Rats showed up… Leslie raised us, but when she needed our help, I was the only one there.	你没来，老鼠出现的时候……莱丝莉把我们抚养长大，可她需要我们的时候，在场的只有我一个。
+N2_BAT_DentVoiceMail_HARVY_040	蝙蝠洞/N2_BAT_DentVoiceMail	哈维·丹特	I'm running on fumes with this whole Rat King business, and I still managed to be there while you were... I don't even know.	鼠王这摊子事已经把我累得快散架了，我还是想办法赶到了，而你却在……我都不知道你在干什么。
+N2_BAT_DentVoiceMail_HARVY_050	蝙蝠洞/N2_BAT_DentVoiceMail	哈维·丹特	I love you like a brother, Bruce, but you need to get your priorities straight.	我把你当亲兄弟，布鲁斯，但你得分清轻重缓急。
+N2_BAT_DentVoiceMail_HARVY_060	蝙蝠洞/N2_BAT_DentVoiceMail	哈维·丹特	So call me back, or at least call Leslie—tell her you're sorry.	所以给我回个电话，要不至少给莱丝莉打一个——跟她道个歉。
+N2_BAT_AndrewBeaumont_VoiceMail_BEAUM_010	蝙蝠洞/N2_BAT_AndrewBeaumont_VoiceMail	安德莉亚·博蒙特	Hi, Bruce. It's Andrea.	嗨，布鲁斯。我是安德莉亚。
+N2_BAT_AndrewBeaumont_VoiceMail_BEAUM_020	蝙蝠洞/N2_BAT_AndrewBeaumont_VoiceMail	安德莉亚·博蒙特	I was going to send you another postcard, but would you believe that the museum here ran out? Besides, I'm pretty sure Alfred's the only one who reads them.	我本来想再寄张明信片给你，可你信吗，这里的博物馆卖光了？再说，我敢肯定，会看它们的只有阿尔弗雷德。
+N2_BAT_AndrewBeaumont_VoiceMail_BEAUM_030	蝙蝠洞/N2_BAT_AndrewBeaumont_VoiceMail	安德莉亚·博蒙特	I saw a painting today, La Char de la Mort, by Schuler. It's a bunch of people being carried off by the angel of death.	我今天看了一幅画，舒勒的“死神之车”。画的是一群人被死亡天使带走。
+N2_BAT_AndrewBeaumont_VoiceMail_BEAUM_040	蝙蝠洞/N2_BAT_AndrewBeaumont_VoiceMail	安德莉亚·博蒙特	They're all looking around, but she's staring straight at the viewer, looking at you like she can see every sin you've ever committed...	他们都在四处张望，她却直直盯着看画的人，盯着你，好像能看见你犯过的每一桩罪……
+N2_BAT_AndrewBeaumont_VoiceMail_BEAUM_050	蝙蝠洞/N2_BAT_AndrewBeaumont_VoiceMail	安德莉亚·博蒙特	[Laughs] I don't know, for some reason it reminded me of you. Stay safe, Bruce. I hear Gotham's more dangerous than ever these days. You know how to find me.	[笑] 我也不知道，不知为什么，它让我想起了你。多保重，布鲁斯。我听说现在的哥谭比以往都危险。你知道怎么找到我。
+N2_BAT_AscendToYard_AlfredCheckup_ALFRD_010	蝙蝠洞/N2_BAT_AscendToYard_AlfredCheckup	阿尔弗雷德	I hope you're resting between your daily prison brawls and your nighttime derring-do.	您白天在监狱里打架，晚上又出去冒险，我希望您中间还有休息。
+N2_BAT_AscendToYard_AlfredCheckup_BATMN_020	蝙蝠洞/N2_BAT_AscendToYard_AlfredCheckup	蝙蝠侠	I can handle it, Alfred. And there was only one fight today.	我应付得来，阿尔弗雷德。而且今天只打了一架。
+N2_BAT_AscendToYard_AlfredCheckup_ALFRD_030	蝙蝠洞/N2_BAT_AscendToYard_AlfredCheckup	阿尔弗雷德	Glad to hear Mister Malone is making friends, or at least fewer enemies.	很高兴听到马龙先生交到了朋友，或者至少少树了几个敌人。
+N2_BAT_AscendToYard_AlfredCheckup_BATMN_040	蝙蝠洞/N2_BAT_AscendToYard_AlfredCheckup	蝙蝠侠	Otis attended Group Therapy in recent weeks, but he's moved from his cell into the walls, just like Falcone said.	奥蒂斯最近几周参加了团体治疗，但他已经从牢房搬进了墙里，和法尔科内说的一样。
+N2_BAT_AscendToYard_AlfredCheckup_ALFRD_050	蝙蝠洞/N2_BAT_AscendToYard_AlfredCheckup	阿尔弗雷德	Perhaps the best way to find Otis Flannegan is to walk a mile in his shoes.	想找到奥蒂斯·弗兰尼根，或许最好的办法是设身处地，把他走过的路走一遍。
+N2_BAT_AscendToYard_AlfredCheckup_BATMN_060	蝙蝠洞/N2_BAT_AscendToYard_AlfredCheckup	蝙蝠侠	Following his footprints will be enough.	跟着他的脚印走就够了。
+N2_BAT_AscendToYard_AlfredCheckup_BATMN_070	蝙蝠洞/N2_BAT_AscendToYard_AlfredCheckup	蝙蝠侠	The crime scene in Death Row's chapel is our best lead.	死囚区礼拜堂的犯罪现场，是我们最好的线索。
+N2_BAT_AscendToYard_Nudges_BATMN_010	蝙蝠洞/N2_BAT_AscendToYard_Nudges	蝙蝠侠	I'll be able to investigate Falcone's stabbing in the Chapel and get closer to finding the Rat King.	我可以在礼拜堂调查法尔科内遇刺的事，离找到鼠王更近一步。
+N2_BAT_AscendToYard_Nudges_BATMN_020	蝙蝠洞/N2_BAT_AscendToYard_Nudges	蝙蝠侠	I can get into Death Row through the Yard.	我可以从放风场进入死囚区。
+N2_BAT_AscendToYard_Nudges_BATMN_030	蝙蝠洞/N2_BAT_AscendToYard_Nudges	蝙蝠侠	The Yard is at the top of the catacomb stairs.	放风场就在地下墓穴楼梯的顶端。
+N2_YRD_PredatorYard_BoltonPAintroduction_BOLTN_010	放风场/N2_YRD_PredatorYard_BoltonPAintroduction	莱尔·博尔顿	TYGER, inmates...and our esteemed guest. Whatever faith you had in the old order died last night.	TYGER，囚犯们……还有我们尊贵的客人。你们对旧秩序的一切信念，都在昨晚死去了。
+N2_YRD_PredatorYard_BoltonPAintroduction_BOLTN_020	放风场/N2_YRD_PredatorYard_BoltonPAintroduction	莱尔·博尔顿	Falcone's fall proves one thing. Blackgate needs TYGER. Blackgate needs me.	法尔科内的倒台证明了一件事。黑门监狱需要TYGER。黑门监狱需要我。
+N2_YRD_PredatorYard_BoltonPAintroduction_BOLTN_030	放风场/N2_YRD_PredatorYard_BoltonPAintroduction	莱尔·博尔顿	The state of the prison is strong. We are vigilant. Security is increased.	监狱的局面很稳固。我们时刻警惕。安保已经加强。
+N2_YRD_PredatorYard_BoltonPAintroduction_BOLTN_040	放风场/N2_YRD_PredatorYard_BoltonPAintroduction	莱尔·博尔顿	TYGER, if you run into Rats, safeties off.	TYGER，你们碰到老鼠，就打开保险。
+N2_YRD_PredatorYard_BoltonPAintroduction_BOLTN_050	放风场/N2_YRD_PredatorYard_BoltonPAintroduction	莱尔·博尔顿	If you run into Batman...good luck.	要是碰到蝙蝠侠……祝你们好运。
+N2_YRD_IncreasedSecurity_BATMN_010	放风场/N2_YRD_IncreasedSecurity	蝙蝠侠	They've increased security.	他们加强了安保。
+N2_YRD_PredatorYard_BoltonPAsabotage_BOLTN_010	放风场/N2_YRD_PredatorYard_BoltonPAsabotage	莱尔·博尔顿	TYGER! We're reading increased Rat activity in Death Row.	TYGER！我们监测到，死囚区的老鼠活动增多。
+N2_YRD_PredatorYard_BoltonPAsabotage_BOLTN_020	放风场/N2_YRD_PredatorYard_BoltonPAsabotage	莱尔·博尔顿	They're sabotaging our systems. If you see a Rat out of his cell, send him back by way of the Infirmary.	他们在破坏我们的系统。你们要是看见有老鼠不在牢房里，就让他先去医务室，再回牢房。
+N2_YRD_PredatorYard_BoltonPAwarning_BOLTN_010	放风场/N2_YRD_PredatorYard_BoltonPAwarning	莱尔·博尔顿	Listen up. Some prisoners are missing from their cells.	听好了。有些囚犯不在自己的牢房里。
+N2_YRD_PredatorYard_BoltonPAwarning_BOLTN_020	放风场/N2_YRD_PredatorYard_BoltonPAwarning	莱尔·博尔顿	Be assured, inmates, that escape attempts will only ensure a much longer stay.	囚犯们，我向你们保证，企图越狱只会让你们在这里待得更久。
+N2_YRD_PredatorYard_BoltonPAwarning_BOLTN_030	放风场/N2_YRD_PredatorYard_BoltonPAwarning	莱尔·博尔顿	Get back to your cell or be marked for special treatment.	回到你的牢房去，否则就会被列入特殊待遇名单。
+N2_YRD_PredatorYard_BoltonPAwarning_BOLTN_040	放风场/N2_YRD_PredatorYard_BoltonPAwarning	莱尔·博尔顿	And make no mistake...special treatment is not a good thing.	别搞错了……特殊待遇可不是什么好事。
+N2_YRD_PredatorYard_BoltonPAwarning2_BOLTN_010	放风场/N2_YRD_PredatorYard_BoltonPAwarning2	莱尔·博尔顿	Remember, TYGER...these Rats must pay for what they've done to society.	记住，TYGER……这些老鼠必须为他们对社会犯下的罪付出代价。
+N2_YRD_PredatorYard_BoltonPAwarning2_BOLTN_020	放风场/N2_YRD_PredatorYard_BoltonPAwarning2	莱尔·博尔顿	And if the wimpy courts and slimy lawyers won't do it... we will!	如果软弱的法庭和油滑的律师不肯做……那就我们来做！
+N2_YRD_PredatorYard_Nudge_BATMN_010	放风场/N2_YRD_PredatorYard_Nudge	蝙蝠侠	Falcone was attacked in the Death Row Chapel.	法尔科内是在死囚区礼拜堂遇袭的。
+N2_YRD_PredatorYard_Nudge_BATMN_020	放风场/N2_YRD_PredatorYard_Nudge	蝙蝠侠	The Chapel is in Death Row. I need to investigate.	礼拜堂在死囚区。我得去调查。
+N2_YRD_PredatorYard_Nudge_ALFRD_030	放风场/N2_YRD_PredatorYard_Nudge	阿尔弗雷德	The Roman was attacked in the Chapel. I've marked the entrance to Death Row on your map.	罗马人是在礼拜堂遇袭的。我已经在您的地图上标出了死囚区的入口。
+N2_YRD_PredatorYard_GenPopEntrance_BATMN_010	放风场/N2_YRD_PredatorYard_GenPopEntrance	蝙蝠侠	These are the Cell Blocks, not Death Row.	这里是牢房区，不是死囚区。
+N2_YRD_PredatorYard_GenPopEntrance_ALFRD_020	放风场/N2_YRD_PredatorYard_GenPopEntrance	阿尔弗雷德	One of the few blessings worth counting in Blackgate.	这是黑门监狱里为数不多值得庆幸的事之一。
+N2_YRD_PredatorYard_AdminEntrance_BATMN_010	放风场/N2_YRD_PredatorYard_AdminEntrance	蝙蝠侠	Administration. Where I trailed Bolton and Falcone as Malone.	行政区。我扮成马龙时，就是在这里跟踪博尔顿和法尔科内的。
+N2_YRD_PredatorYard_AdminEntrance_ALFRD_020	放风场/N2_YRD_PredatorYard_AdminEntrance	阿尔弗雷德	Beyond that door lie an off-the-books combat arena and Bolton's office.	那扇门后面，有一座不在账上的格斗场，还有博尔顿的办公室。
+N2_YRD_PredatorYard_AdminEntrance_BATMN_030	放风场/N2_YRD_PredatorYard_AdminEntrance	蝙蝠侠	Not my targets. I need to find Death Row.	不是我的目标。我得找到死囚区。
+N2_YRD_PredatorYard_MaxSecBacktrack_BATMN_010	放风场/N2_YRD_PredatorYard_MaxSecBacktrack	蝙蝠侠	Max Security. Falcone's not here tonight.	最高戒备区。法尔科内今晚不在这里。
+N2_YRD_PredatorYard_MaxSecBacktrack_BATMN_020	放风场/N2_YRD_PredatorYard_MaxSecBacktrack	蝙蝠侠	More to explore, but nothing to investigate.	还有地方可以探索，但没什么可调查的。
+N2_YRD_PredatorYard_KeypadArrive_BATMN_010	放风场/N2_YRD_PredatorYard_KeypadArrive	蝙蝠侠	Death Row. The access code is zero five two nine.	死囚区。门禁密码是零五二九。
+N2_YRD_PredatorYard_KeypadArrive_BATMN_020	放风场/N2_YRD_PredatorYard_KeypadArrive	蝙蝠侠	The keypad is manual entry. Zero five two nine.	密码键盘要手动输入。零五二九。
+N2_YRD_PredatorYard_DeathRowEntrance_BATMN_010	放风场/N2_YRD_PredatorYard_DeathRowEntrance	蝙蝠侠	I'm in.	我进来了。
+N2_YRD_PredatorYard_DeathRowEntrance_ALFRD_020	放风场/N2_YRD_PredatorYard_DeathRowEntrance	阿尔弗雷德	Indeed she has. Sending now.	她确实做到了。现在就传过去。
+N2_YRD_PredatorYard_DeathRowCodeEntered_BATMN_010	放风场/N2_YRD_PredatorYard_DeathRowCodeEntered	蝙蝠侠	Perfect.	很好。
+N2_YRD_PredatorYard_DeathRowCodeEntered_ALFRD_020	放风场/N2_YRD_PredatorYard_DeathRowCodeEntered	阿尔弗雷德	Shall I pass your gratitude onto—	要我替您转达谢意，告诉——
+N2_YRD_PredatorYard_DeathRowCodeEntered_BATMN_030	放风场/N2_YRD_PredatorYard_DeathRowCodeEntered	蝙蝠侠	Just tell her it worked.	告诉她密码管用就行。
+N2_YRD_PredatorYard_DeathRowCodeEntered_ALFRD_040	放风场/N2_YRD_PredatorYard_DeathRowCodeEntered	阿尔弗雷德	Well, that's a start.	嗯，好歹是个开始。
+N2_MAX_OptionalDungeonEncounter_CellBlockPredator_HOBBS_010	重返最高戒备区（可选）/N2_MAX_OptionalDungeonEncounter_CellBlockPredator	狱警霍布斯	Batman cleared this whole place of guards last night.	昨晚蝙蝠侠把这里的守卫全清空了。
+N2_MAX_OptionalDungeonEncounter_CellBlockPredator_DEAMR_020	重返最高戒备区（可选）/N2_MAX_OptionalDungeonEncounter_CellBlockPredator	狱警迪默	Hope he don't come back.	希望他别再回来。
+N2_MAX_OptionalDungeonEncounter_CellBlockPredator_HOBBS_030	重返最高戒备区（可选）/N2_MAX_OptionalDungeonEncounter_CellBlockPredator	狱警霍布斯	Don't worry about it. Falcone got his lumps, and Batman got...whatever the hell he wanted.	别担心。法尔科内挨了顿揍，蝙蝠侠也得到了……管他想要的是什么。
+N2_MAX_OptionalDungeonEncounter_PrisonerBooking_RONIS_010	重返最高戒备区（可选）/N2_MAX_OptionalDungeonEncounter_PrisonerBooking	狱警罗尼	One night we move everyone outta Max Security and into Gen Pop, the next we clear everyone outta Death Row.	前一晚咱们把所有人从最高戒备区搬到普通囚区，后一晚又把所有人从死囚区清出来。
+N2_MAX_OptionalDungeonEncounter_PrisonerBooking_RONIS_020	重返最高戒备区（可选）/N2_MAX_OptionalDungeonEncounter_PrisonerBooking	狱警罗尼	They're on Death Row! Like, just kill 'em. Don't have to worry about 'em escaping, then.	他们可是死囚！不如，直接杀了他们算了。这样就不用担心他们越狱了。
+N2_MAX_OptionalDungeonEncounter_PrisonerBooking_DOMIN_030	重返最高戒备区（可选）/N2_MAX_OptionalDungeonEncounter_PrisonerBooking	狱警多米尼克	I'm not entirely sure that's legal, Roni.	我不太确定那合不合法，罗尼。
+N2_MAX_OptionalDungeonEncounter_PrisonerBooking_RONIS_040	重返最高戒备区（可选）/N2_MAX_OptionalDungeonEncounter_PrisonerBooking	狱警罗尼	Look I'm a numbers guy, not a people person.	听着，我是搞数字的，不会跟人打交道。
+N2_MAX_OptionalDungeon_Barracks_SCOTT_010	重返最高戒备区（可选）/N2_MAX_OptionalDungeon_Barracks	狱警斯科特	Heard last night's the third time Batman beat up Branden.	听说昨晚是蝙蝠侠第三次揍布兰登了。
+N2_MAX_OptionalDungeon_Barracks_MESSN_020	重返最高戒备区（可选）/N2_MAX_OptionalDungeon_Barracks	狱警梅辛杰	Three times?! What, they like, sworn enemies now?	三次？！怎么，他们成死敌了？
+N2_MAX_OptionalDungeon_Barracks_SCOTT_030	重返最高戒备区（可选）/N2_MAX_OptionalDungeon_Barracks	狱警斯科特	Batman's probably bigger on Branden's radar than the other way around.	我看是布兰登整天惦记着蝙蝠侠，蝙蝠侠可未必惦记他。
+N2_MAX_OptionalDungeonEncounter_WatchTower_WARIG_010	重返最高戒备区（可选）/N2_MAX_OptionalDungeonEncounter_WatchTower	狱警韦林	AA Gun's toast. Batman really did a number on it.	防空炮报废了。蝙蝠侠真是把它整得够惨。
+N2_MAX_OptionalDungeonEncounter_WatchTower_MIKUS_020	重返最高戒备区（可选）/N2_MAX_OptionalDungeonEncounter_WatchTower	狱警米库谢夫斯基	Yeah, they're bad news if you're a plane, but on the ground, they're like a sniper without a lookout.	是啊，对飞机来说，那东西是大麻烦，可在地面上，它就像没有观察手的狙击手。
+N2_MAX_OptionalDungeonEncounter_WatchTower_WARIG_030	重返最高戒备区（可选）/N2_MAX_OptionalDungeonEncounter_WatchTower	狱警韦林	So what, he flipped the off switch?	所以怎么着，他按了关闭开关？
+N2_MAX_OptionalDungeonEncounter_WatchTower_MIKUS_040	重返最高戒备区（可选）/N2_MAX_OptionalDungeonEncounter_WatchTower	狱警米库谢夫斯基	Might as well have. Anyone who can build all that tech can break a fuse box.	也差不多了。能造出那些高科技的人，弄坏个保险丝盒有什么难的。
+N2_ROW_RKRadioDeathRow_RATKG_010	鼠王的广播与电台/N2_ROW_RKRadioDeathRow	鼠王	In the beginning was the Rat, and it was good.	太初有鼠，那是好的。
+N2_ROW_RKRadioDeathRow_RATKG_020	鼠王的广播与电台/N2_ROW_RKRadioDeathRow	鼠王	But Man looked upon Rat, and saw reflected in it his own animal baseness laid bare. And for that, he feared Rat.	但人看着老鼠，从它身上看见了自己赤裸裸的兽性。于是，他惧怕老鼠。
+N2_ROW_RKRadioDeathRow_RATKG_030	鼠王的广播与电台/N2_ROW_RKRadioDeathRow	鼠王	"Upon the coast, Man built a great laboratory called ""Gotham,"" where he sliced into our skin, probing, prodding, policing."	人在海岸上建起一座巨大的实验室，名叫“哥谭”，在那里割开我们的皮肤，探查，戳刺，管制。
+N2_ROW_RKRadioDeathRow_RATKG_040	鼠王的广播与电台/N2_ROW_RKRadioDeathRow	鼠王	"Hoping to find in those organs so like his own, an answer to the question: ""Where did we go wrong?"""	他们希望在那些和自己如此相像的脏器里，找到一个问题的答案：“我们究竟错在哪里？”
+N2_ROW_RKRadioDeathRow_RATKG_050	鼠王的广播与电台/N2_ROW_RKRadioDeathRow	鼠王	But they always blame the Rat. Never the hand that holds the scalpel.	但他们总是怪罪老鼠。从不怪罪握着手术刀的手。
+N2_ROW_RKRadioDeathRow_RATKG_060	鼠王的广播与电台/N2_ROW_RKRadioDeathRow	鼠王	Brothers: let us be proud subjects. Proud to be shocked, shaved, starved of sustenance.	兄弟们：让我们做骄傲的实验品。为遭受电击，剃毛，断粮而骄傲。
+N2_ROW_RKRadioDeathRow_RATKG_070	鼠王的广播与电台/N2_ROW_RKRadioDeathRow	鼠王	For when the jailers and judges come to exterminate us once and for all, they will find our cages empty.	因为当狱卒和法官前来将我们赶尽杀绝，他们会发现，我们的笼子空空如也。
+N2_ROW_RKRadioDeathRow_RATKG_080	鼠王的广播与电台/N2_ROW_RKRadioDeathRow	鼠王	And the air will hang thick with the smoke of Gotham as their precious laboratory burns.	而空气中会弥漫着哥谭的浓烟，因为他们心爱的实验室正在燃烧。
+N2_DecoderRadio_JackRyderRadio_RYDER_010	鼠王的广播与电台/N2_DecoderRadio_JackRyderRadio	杰克·莱德	"""What does the Rat King want""? It's a question that's on all of our minds."	“鼠王想要什么？”这是我们所有人心里的问题。
+N2_DecoderRadio_JackRyderRadio_RYDER_020	鼠王的广播与电台/N2_DecoderRadio_JackRyderRadio	杰克·莱德	"Well, they say ""know your enemy,"" so let's listen to what the Rat King is saying, in his own words."	好，人家说“了解你的敌人”，那我们就来听听鼠王是怎么说的，用他自己的话。
+N2_DecoderRadio_JackRyderRadio_RYDER_030	鼠王的广播与电台/N2_DecoderRadio_JackRyderRadio	杰克·莱德	"""Gotham is a sinking ship,"" right? ""And the Rats will rise."" But get this, in the next breath, story changes entirely."	“哥谭是一艘正在沉没的船”，对吧？“老鼠将会崛起。”可你听好了，一转眼，说法就全变了。
+N2_DecoderRadio_JackRyderRadio_RYDER_040	鼠王的广播与电台/N2_DecoderRadio_JackRyderRadio	杰克·莱德	"""Gotham is a laboratory""—the Rat King's words, not mine—""where they slice into our skin, probing and prodding."""	“哥谭是一座实验室”——这是鼠王的话，不是我的——“他们割开我们的皮肤，探查戳刺。”
+N2_DecoderRadio_JackRyderRadio_RYDER_050	鼠王的广播与电台/N2_DecoderRadio_JackRyderRadio	杰克·莱德	What's he even talking about? Alien abduction? *chuckle* 'Cause that's what it sounds like.	他到底在说什么？外星人绑架吗？（轻笑）听起来就是那么回事嘛。
+N2_DecoderRadio_JackRyderRadio_RYDER_060	鼠王的广播与电台/N2_DecoderRadio_JackRyderRadio	杰克·莱德	It sounds like a joke. But we in Gotham know better than anyone how serious a joke can be.	听起来像个笑话。但我们哥谭人比谁都清楚，一个笑话可以有多严重。
+N2_DecoderRadio_JackRyderRadio_RYDER_070	鼠王的广播与电台/N2_DecoderRadio_JackRyderRadio	杰克·莱德	...You know what's no joke? Dr. Yatz's Wonder Tonic. I am not lying when I tell you: it's made me a better person.	……你知道什么不是笑话吗？亚茨医生神奇滋补水。我告诉你，我没撒谎：它让我成了更好的人。
+N2_DecoderRadio_JackRyderRadio_RYDER_080	鼠王的广播与电台/N2_DecoderRadio_JackRyderRadio	杰克·莱德	Special thanks to the people at Dr. Yatz who helped me set up my new headquarters here in an undisclosed location after the Rats vandalized my old studio. You're making a difference.	鼠帮毁了我的旧录音室之后，亚茨医生公司的朋友们帮我在一个不便透露的地点建起了新总部，在此特别致谢。你们帮了大忙。
+N2_DecoderRadio_JackRyderRadio_RYDER_090	鼠王的广播与电台/N2_DecoderRadio_JackRyderRadio	杰克·莱德	Ryder out.	莱德，下线。
+N2_DecoderRadio_GCRFinancialRadio_TOUCH_010	鼠王的广播与电台/N2_DecoderRadio_GCRFinancialRadio	罗布·塔奇斯通	From GCR, I’m Rob Touchstone with today’s financial headlines.	这里是GCR，我是罗布·塔奇斯通，为你播报今天的财经要闻。
+N2_DecoderRadio_GCRFinancialRadio_TOUCH_020	鼠王的广播与电台/N2_DecoderRadio_GCRFinancialRadio	罗布·塔奇斯通	Shares of Falcone Shipping continue to rise even after CEO and alleged mobster Carmine Falcone was allegedly assaulted in Blackgate Prison.	尽管首席执行官，据称是黑帮分子的卡迈恩·法尔科内传出在黑门监狱遇袭，法尔科内航运的股价仍持续上涨。
+N2_DecoderRadio_GCRFinancialRadio_TOUCH_030	鼠王的广播与电台/N2_DecoderRadio_GCRFinancialRadio	罗布·塔奇斯通	Acting CEO, Alberto Falcone, told reporters that, quote, “investors know that, like my father, our company is strong enough to bounce back from anything.”	代理首席执行官阿尔贝托·法尔科内告诉记者，原话是，“投资者知道，我们公司就像我父亲一样，足够坚强，不管什么打击都能挺过来。”
+N2_DecoderRadio_GCRFinancialRadio_TOUCH_040	鼠王的广播与电台/N2_DecoderRadio_GCRFinancialRadio	罗布·塔奇斯通	Despite the elder Falcone’s arrest in May, the company is still planning to expand worldwide operations in the next fiscal year.	虽然老法尔科内在五月被捕，公司仍计划在下个财年扩大全球业务。
+N2_DecoderRadio_GCRFinancialRadio_TOUCH_050	鼠王的广播与电台/N2_DecoderRadio_GCRFinancialRadio	罗布·塔奇斯通	Ace Chemicals is also back in the news, and as expected, it’s not good. Investors lost their taste for the stock after the parent company of Soder Cola canceled a major product launch.	ACE化工也再次登上新闻，不出所料，不是好事。索德可乐的母公司取消一款重要新品的上市之后，投资者对该股倒了胃口。
+N2_DecoderRadio_GCRFinancialRadio_TOUCH_060	鼠王的广播与电台/N2_DecoderRadio_GCRFinancialRadio	罗布·塔奇斯通	Ace reportedly invested over a billion dollars to harvest a rare South American plant to flavor their new Sprinkle Fizz Gold, but test markets have reported what the company will only refer to as, quote, “adverse side effects.”	据报道，ACE投资超过十亿美元，采收一种罕见的南美植物，为新品“金彩气泡”调味，但试销市场反馈了一些情况，公司只肯称之为，原话是，“不良副作用”。
+N2_DecoderRadio_GCRFinancialRadio_TOUCH_070	鼠王的广播与电台/N2_DecoderRadio_GCRFinancialRadio	罗布·塔奇斯通	All things considered, a bad quarter is still better than poisoning your customers, but Ace Chemical’s rivals at Zesti Cola might just be the refreshing change that thirsty investors are craving.	总的来说，业绩糟糕的一季，还是好过毒害自己的顾客，不过对于口渴的投资者来说，ACE化工的对手泽斯蒂可乐，也许正是他们渴望的清爽变化。

@@ -1,0 +1,471 @@
+id	scene	speaker	en	zh
+FRONTEND/Sequencer_Cameo/01	FRONTEND/Sequencer_Cameo		CTYOFASASNS	刺客之城
+FRONTEND/Sequencer_Cameo/02	FRONTEND/Sequencer_Cameo		ENGMABYNTRE	天生成谜
+FRONTEND/Sequencer_Cameo/03	FRONTEND/Sequencer_Cameo		LEAGUEISHERE	联盟已至
+FRONTEND/Sequencer_Cameo/04	FRONTEND/Sequencer_Cameo		NOWITBEGINS	现在开始
+FRONTEND/Sequencer_Cameo/05	FRONTEND/Sequencer_Cameo		THEFINALXMAS	最后圣诞
+FRONTEND/Sequencer_Cameo/06	FRONTEND/Sequencer_Cameo		CITYINFLAMES	全城火海
+FRONTEND/Sequencer_Cameo/07	FRONTEND/Sequencer_Cameo		DARKESTFEARS	至深恐惧
+FRONTEND/Sequencer_Cameo/08	FRONTEND/Sequencer_Cameo		DREAMOFPEACE	和平之梦
+FRONTEND/Sequencer_Cameo/09	FRONTEND/Sequencer_Cameo		LNLYGUARDIAN	孤独守护
+FRONTEND/Sequencer_Cameo/10	FRONTEND/Sequencer_Cameo		SOLEMNVISION	肃穆幻象
+FRONTEND/Sequencer_Cameo/11	FRONTEND/Sequencer_Cameo		FEAROFWRAITH	惧怕怨灵
+FRONTEND/Sequencer_Cameo/12	FRONTEND/Sequencer_Cameo		-RESTRICTED-	-限制访问-
+FRONTEND/Sequencer_DeadshotFake/01	FRONTEND/Sequencer_DeadshotFake		HEADYING	爆命
+FRONTEND/Sequencer_DeadshotFake/02	FRONTEND/Sequencer_DeadshotFake		ENTESHOT	中头
+FRONTEND/Sequencer_DeadshotReal/01	FRONTEND/Sequencer_DeadshotReal		HEADSHOT	爆头
+FRONTEND/Sequencer_FastTravel/01	FRONTEND/Sequencer_FastTravel		Winter	冬天
+FRONTEND/Sequencer_OWReal/01	FRONTEND/Sequencer_OWReal		CARRIAGE	车厢
+FRONTEND/Sequencer_OWReal/02	FRONTEND/Sequencer_OWReal		COMPARTMENT	隔间
+FRONTEND/Sequencer_OWReal/03	FRONTEND/Sequencer_OWReal		LOCOMOTIVE	机车
+FRONTEND/Sequencer_PuzzleFake/RR4_1	FRONTEND/Sequencer_PuzzleFake		CEREBLATE	脑祝
+FRONTEND/Sequencer_PuzzleFake/RR5_1	FRONTEND/Sequencer_PuzzleFake		EFFORTGENCE	努智
+FRONTEND/Sequencer_PuzzleFake/RR5_2	FRONTEND/Sequencer_PuzzleFake		LOGICATICAL	逻析
+FRONTEND/Sequencer_PuzzleReal/01	FRONTEND/Sequencer_PuzzleReal		CONTEMPLATE	深思
+FRONTEND/Sequencer_PuzzleReal/02	FRONTEND/Sequencer_PuzzleReal		DELIBERATE	慎思
+FRONTEND/Sequencer_PuzzleReal/03	FRONTEND/Sequencer_PuzzleReal		INTELLIGENCE	智力
+FRONTEND/Sequencer_PuzzleReal/04	FRONTEND/Sequencer_PuzzleReal		PERCEPTIVENESS	敏锐
+FRONTEND/Sequencer_PuzzleReal/05	FRONTEND/Sequencer_PuzzleReal		INSIGHTFULNESS	洞见
+FRONTEND/Sequencer_PuzzleReal/06	FRONTEND/Sequencer_PuzzleReal		COMPREHENSION	理解
+FRONTEND/Sequencer_PuzzleReal/07	FRONTEND/Sequencer_PuzzleReal		EFFORTLESSNESS	轻松
+FRONTEND/Sequencer_PuzzleReal/08	FRONTEND/Sequencer_PuzzleReal		INGENUOUSNESS	率直
+FRONTEND/Sequencer_PuzzleReal/09	FRONTEND/Sequencer_PuzzleReal		INTELLECTUAL	才智
+FRONTEND/Sequencer_PuzzleReal/10	FRONTEND/Sequencer_PuzzleReal		CEREBRAL	理智
+FRONTEND/Sequencer_PuzzleReal/11	FRONTEND/Sequencer_PuzzleReal		DEADEND	死路
+FRONTEND/Sequencer_PuzzleReal/12	FRONTEND/Sequencer_PuzzleReal		LOGICAL	逻辑
+FRONTEND/Sequencer_PuzzleReal/13	FRONTEND/Sequencer_PuzzleReal		ANALYTICAL	分析
+FRONTEND/Sequencer_PuzzleReal/14	FRONTEND/Sequencer_PuzzleReal		BRAINPOWER	脑力
+FRONTEND/Sequencer_PuzzleTyReal/01	FRONTEND/Sequencer_PuzzleTyReal		ADMITTANCE	准入
+FRONTEND/Sequencer_PuzzleTyReal/02	FRONTEND/Sequencer_PuzzleTyReal		SURVEILLANCE	监视
+FRONTEND/Sequencer_PuzzleTyReal/03	FRONTEND/Sequencer_PuzzleTyReal		RECONNAISSANCE	侦察
+FRONTEND/Sequencer_PuzzleTyReal/04	FRONTEND/Sequencer_PuzzleTyReal		ACKNOWLEDGEMENT	确认
+FRONTEND/Sequencer_PuzzleTyReal/05	FRONTEND/Sequencer_PuzzleTyReal		OBSERVATION	观察
+FRONTEND/Sequencer_PuzzleTyReal/06	FRONTEND/Sequencer_PuzzleTyReal		NAKAMURA	中村
+FRONTEND/Sequencer_PuzzleTyReal/07	FRONTEND/Sequencer_PuzzleTyReal		INTERROGATION	审问
+FRONTEND/Sequencer_PuzzleTyReal/08	FRONTEND/Sequencer_PuzzleTyReal		SCRUTINIZE	细查
+FRONTEND/Sequencer_PuzzleTyReal/09	FRONTEND/Sequencer_PuzzleTyReal		PROMOTE	晋升
+FRONTEND/Sequencer_PuzzleTyReal/10	FRONTEND/Sequencer_PuzzleTyReal		CHRONICLE	编年史
+FRONTEND/Sequencer_PuzzleTyReal/11	FRONTEND/Sequencer_PuzzleTyReal		ARMAMENT	军备
+FRONTEND/Sequencer_PuzzleTyReal/12	FRONTEND/Sequencer_PuzzleTyReal		AUTHORITATIVE	权威
+FRONTEND/Sequencer_SecretMunReal/01	FRONTEND/Sequencer_SecretMunReal		PARKING	停车
+FRONTEND/Sequencer_SecretMunReal/02	FRONTEND/Sequencer_SecretMunReal		CUSTODY	拘押
+FRONTEND/Sequencer_SecretMunReal/03	FRONTEND/Sequencer_SecretMunReal		TICKETS	罚单
+FRONTEND/Sequencer_SecretMunReal/04	FRONTEND/Sequencer_SecretMunReal		REFUSE	垃圾
+FRONTEND/Sequencer_SecretMunReal/05	FRONTEND/Sequencer_SecretMunReal		METROPOLIS	大都会
+FRONTEND/Sequencer_SecretMunReal/06	FRONTEND/Sequencer_SecretMunReal		TOUGHEN	强化
+FRONTEND/Sequencer_SecretMunReal/07	FRONTEND/Sequencer_SecretMunReal		ORNITHOLOGY	鸟类学
+FRONTEND/Sequencer_SecretMunReal/08	FRONTEND/Sequencer_SecretMunReal		ARTIFACT	文物
+FRONTEND/Sequencer_SideReal/GCPD	FRONTEND/Sequencer_SideReal		DISSECT	解剖
+FRONTEND/Sequencer_SideReal/Hush	FRONTEND/Sequencer_SideReal		MOCKINGBIRD	反舌鸟
+FRONTEND/Sequencer_SideReal/Nora	FRONTEND/Sequencer_SideReal		FROZENBAIT	冰冻诱饵
+FRONTEND/Sequencer_SideReal/Riddle1	FRONTEND/Sequencer_SideReal		CONUNDRUM	难题
+FRONTEND/Sequencer_SideReal/Riddle2	FRONTEND/Sequencer_SideReal		BAMBOOZLING	蒙骗
+FRONTEND/Sequencer_SideReal/Riddle3	FRONTEND/Sequencer_SideReal		INCONCEIVABLE	不可思议
+FRONTEND/Sequencer_SteelReal/01	FRONTEND/Sequencer_SteelReal		ROMANSIONIS	罗曼西昂尼斯
+FRONTEND/Sequencer_SteelReal/C3	FRONTEND/Sequencer_SteelReal		FURNACE	熔炉
+FRONTEND/Sequencer_UnderFake/A3_2_1	FRONTEND/Sequencer_UnderFake		OBSESRMIND	痴谋
+FRONTEND/Sequencer_UnderFake/A3_2_2	FRONTEND/Sequencer_UnderFake		OBSESENIUS	痴才
+FRONTEND/Sequencer_UnderFake/A3_2_3	FRONTEND/Sequencer_UnderFake		OBSESASSIC	痴罗
+FRONTEND/Sequencer_UnderFake/B4_1_1	FRONTEND/Sequencer_UnderFake		SAFEGUHIATrY	防神
+FRONTEND/Sequencer_UnderFake/B4_1_2	FRONTEND/Sequencer_UnderFake		SAFEGUSSIOrS	防迷
+FRONTEND/Sequencer_UnderFake/B4_2_1	FRONTEND/Sequencer_UnderFake		MaSTEENANCE	主护
+FRONTEND/Sequencer_UnderFake/B4_2_2	FRONTEND/Sequencer_UnderFake		PeRFEENANCE	完护
+FRONTEND/Sequencer_UnderFake/B4_2_3	FRONTEND/Sequencer_UnderFake		SeCREENANCE	密护
+FRONTEND/Sequencer_UnderFake/B6_1	FRONTEND/Sequencer_UnderFake		DEVdLENIUS	发才
+FRONTEND/Sequencer_UnderFake/B6_2	FRONTEND/Sequencer_UnderFake		PROdUENIUS	产才
+FRONTEND/Sequencer_UnderFake/B6_3	FRONTEND/Sequencer_UnderFake		BALdGCTION	平产
+FRONTEND/Sequencer_UnderFake/B6_4	FRONTEND/Sequencer_UnderFake		BALdGMENTS	平展
+FRONTEND/Sequencer_UnderFake/E8_1	FRONTEND/Sequencer_UnderFake		MEDICCTION	药美
+FRONTEND/Sequencer_UnderFake/E8_2	FRONTEND/Sequencer_UnderFake		JAMMECTION	堵美
+FRONTEND/Sequencer_UnderReal/A3_1	FRONTEND/Sequencer_UnderReal		MEDICATION	药物
+FRONTEND/Sequencer_UnderReal/A3_2	FRONTEND/Sequencer_UnderReal		OBSESSIONS	痴迷
+FRONTEND/Sequencer_UnderReal/B4_1	FRONTEND/Sequencer_UnderReal		SAFEGUARDInG	防护
+FRONTEND/Sequencer_UnderReal/B4_2	FRONTEND/Sequencer_UnderReal		MaINTENANCE	维护
+FRONTEND/Sequencer_UnderReal/B6	FRONTEND/Sequencer_UnderReal		GOTHAMSAVIOR	哥谭救星
+FRONTEND/Sequencer_UnderReal/C1	FRONTEND/Sequencer_UnderReal		FORTIFICATION	防御工事
+FRONTEND/Sequencer_UnderReal/E4	FRONTEND/Sequencer_UnderReal		MASTERMIND	主谋
+FRONTEND/Sequencer_UnderReal/E8	FRONTEND/Sequencer_UnderReal		PERFECTION	完美
+FRONTEND/Sequencer_GothamBridge/C1_1	FRONTEND/Sequencer_GothamBridge		COASTGUARD	海岸警卫队
+FRONTEND/Sequencer_GothamBridge/C1_2	FRONTEND/Sequencer_GothamBridge		LOCOMOTIVE	机车
+FRONTEND/Sequencer_GothamBridge/A1_1	FRONTEND/Sequencer_GothamBridge		PYROMANIAC	纵火狂
+FRONTEND/Sequencer_GothamBridge/A1_2	FRONTEND/Sequencer_GothamBridge		EXPLOSIVES	炸药
+FRONTEND/Sequencer_GothamBridge/A1_3	FRONTEND/Sequencer_GothamBridge		FLAMMABLE	易燃物品
+FRONTEND/Sequencer_GothamBridge/A1_4	FRONTEND/Sequencer_GothamBridge		GALVANIZED	通电镀锌
+FRONTEND/Sequencer_GothamBridge/A1_5	FRONTEND/Sequencer_GothamBridge		STIMULATED	大受刺激
+FRONTEND/Sequencer_GothamBridge/A1_6	FRONTEND/Sequencer_GothamBridge		SHOCKINGLY	触目惊心
+FRONTEND/Sequencer_GothamBridge/B1_1	FRONTEND/Sequencer_GothamBridge		UPINFLAMES	烈焰冲天
+FRONTEND/Sequencer_GothamBridge/B1_2	FRONTEND/Sequencer_GothamBridge		ACCELERANT	助燃剂
+FRONTEND/Sequencer_GothamBridge/B1_3	FRONTEND/Sequencer_GothamBridge		NITROGLYCERINE	硝化甘油
+FRONTEND/Sequencer_GothamBridge/A3_1	FRONTEND/Sequencer_GothamBridge		COMBUSTION	燃烧
+FRONTEND/Sequencer_GothamBridge/A3_2	FRONTEND/Sequencer_GothamBridge		SMOLDERING	阴燃
+FRONTEND/Sequencer_GothamBridge/A3_3	FRONTEND/Sequencer_GothamBridge		INCENDIARY	燃烧弹
+FRONTEND/Sequencer_SteelMill/A1_1	FRONTEND/Sequencer_SteelMill		CHEMICAL	化学品
+FRONTEND/Sequencer_SteelMill/B1_1	FRONTEND/Sequencer_SteelMill		COMPOUND	化合物
+FRONTEND/Sequencer_SteelMill/B1_2	FRONTEND/Sequencer_SteelMill		COOKING?	在做饭
+FRONTEND/Sequencer_SteelMill/B1_3	FRONTEND/Sequencer_SteelMill		CONFOUND	混淆物
+FRONTEND/Sequencer_SteelMill/B1_4	FRONTEND/Sequencer_SteelMill		CULTURED	文化人
+FRONTEND/Sequencer_SteelMill/C1_1	FRONTEND/Sequencer_SteelMill		NARCOTIC	麻醉品
+FRONTEND/Sequencer_SteelMill/C1_2	FRONTEND/Sequencer_SteelMill		COMPLICATE	化简为繁
+FRONTEND/Sequencer_SteelMill/C1_3	FRONTEND/Sequencer_SteelMill		PERPLEXITY	困惑不解
+FRONTEND/Sequencer_SteelMill/C1_4	FRONTEND/Sequencer_SteelMill		PUZZLEMENT	百思不解
+FRONTEND/Sequencer_Church/B1_1	FRONTEND/Sequencer_Church		DEADPARENTS	双亲亡故
+FRONTEND/Sequencer_Church/B1_2	FRONTEND/Sequencer_Church		GOTHAMMAFIA	哥谭黑帮
+FRONTEND/Sequencer_Church/B1_3	FRONTEND/Sequencer_Church		FALSEFACERS	假面之徒
+FRONTEND/Sequencer_Church/B1_4	FRONTEND/Sequencer_Church		THESOCIETY	假面社
+FRONTEND/Sequencer_MadHatter/C1_1	FRONTEND/Sequencer_MadHatter		HATSHOP	帽子店
+FRONTEND/Sequencer_MadHatter/C1_2	FRONTEND/Sequencer_MadHatter		MADCATS	疯猫
+FRONTEND/Sequencer_MadHatter/C1_3	FRONTEND/Sequencer_MadHatter		HATTERS	制帽匠
+FRONTEND/Sequencer_Tower/C1_1	FRONTEND/Sequencer_Tower		UNFORTUNATE	真不走运
+FRONTEND/Sequencer_FinalOffer/B2_1	FRONTEND/Sequencer_FinalOffer		MAKEADEAL	做笔交易
+FRONTEND/Sequencer_FinalOffer/B2_2	FRONTEND/Sequencer_FinalOffer		CLANDESTINE	暗中进行
+FRONTEND/Sequencer_FinalOffer/C3_1	FRONTEND/Sequencer_FinalOffer		TONNAGE	载重吨位
+FRONTEND/Sequencer_BANK/A1_1	FRONTEND/Sequencer_BANK		OPENSESAME	芝麻开门
+FRONTEND/Sequencer_MORGUE/A1_1	FRONTEND/Sequencer_MORGUE		DEADHOUSE	停尸房
+FRONTEND/Sequencer_MORGUE/A1_2	FRONTEND/Sequencer_MORGUE		MORTIFIED	羞死人了
+FRONTEND/Sequencer_MORGUE/A1_3	FRONTEND/Sequencer_MORGUE		MORTALITY	终有一死
+FRONTEND/Sequencer_PoliceStation/C2_1	FRONTEND/Sequencer_PoliceStation		SERVEPROTECT	保护与服务
+FRONTEND/Sequencer_PoliceStation/C6_1	FRONTEND/Sequencer_PoliceStation		CONVICTION	罪名成立
+FRONTEND/Sequencer_PoliceStation/A1_1	FRONTEND/Sequencer_PoliceStation		PEACEOFFICER	治安警官
+FRONTEND/Sequencer_PoliceStation/A1_2	FRONTEND/Sequencer_PoliceStation		PROUDTOSERVE	服务为荣
+FRONTEND/Sequencer_PoliceStation/B2_1	FRONTEND/Sequencer_PoliceStation		LOCKDOWN	全面封锁
+FRONTEND/Sequencer_PoliceStation/B1_1	FRONTEND/Sequencer_PoliceStation		AUTHORIZEDONLY	闲人免进
+FRONTEND/Sequencer_PoliceStation/B2_2	FRONTEND/Sequencer_PoliceStation		LOCKANDLOAD	子弹上膛
+FRONTEND/Sequencer_PoliceStation/B2_3	FRONTEND/Sequencer_PoliceStation		GOTHAMDEFENDERS	哥谭卫士
+FRONTEND/Sequencer_PoliceStation/C5_1	FRONTEND/Sequencer_PoliceStation		PUMPACCESS	泵房入口
+FRONTEND/Sequencer_PoliceStation/C7_1	FRONTEND/Sequencer_PoliceStation		PROFITEERING	牟取暴利
+FRONTEND/Sequencer_PoliceStation/C7_1A	FRONTEND/Sequencer_PoliceStation		RACKETEERING	敲诈勒索
+FRONTEND/Sequencer_PoliceStation/C7_1B	FRONTEND/Sequencer_PoliceStation		MONEYLAUNDRY	洗钱生意
+FRONTEND/Sequencer_PoliceStation/C7_1C	FRONTEND/Sequencer_PoliceStation		RETIRMNTFUND	养老基金
+FRONTEND/Sequencer_RegentHotel/01	FRONTEND/Sequencer_RegentHotel		ROYALHOTEL	皇家酒店
+FRONTEND/Sequencer_RegentHotel/02	FRONTEND/Sequencer_RegentHotel		EYESPY	间谍之眼
+FRONTEND/Sequencer_RegentHotel/03A	FRONTEND/Sequencer_RegentHotel		KNOCKKNOCK	咚咚咚
+FRONTEND/Sequencer_RegentHotel/03B	FRONTEND/Sequencer_RegentHotel		DRIESTDOCK	干船坞
+FRONTEND/Sequencer_RegentHotel/03C	FRONTEND/Sequencer_RegentHotel		KNOWALLBAT	万事通
+FRONTEND/Sequencer_RegentHotel/04A	FRONTEND/Sequencer_RegentHotel		SURPRISE	大吃一惊
+FRONTEND/Sequencer_RegentHotel/04B	FRONTEND/Sequencer_RegentHotel		SUPERSPY	超级间谍
+FRONTEND/Sequencer_RegentHotel/04C	FRONTEND/Sequencer_RegentHotel		SUNVISOR	遮阳帽檐
+FRONTEND/Sequencer_RegentHotel/04D	FRONTEND/Sequencer_RegentHotel		ANUPRISE	揭竿而起
+FRONTEND/Sequencer_RegentHotel/05A	FRONTEND/Sequencer_RegentHotel		WHYTHELONGFACE	干吗拉长脸
+FRONTEND/Sequencer_RegentHotel/05B	FRONTEND/Sequencer_RegentHotel		WHATSUPBUDDY	怎么了伙计
+FRONTEND/Sequencer_RegentHotel/05C	FRONTEND/Sequencer_RegentHotel		WHYAREYOUHERE?	你来干什么
+FRONTEND/Sequencer_RegentHotel/05D	FRONTEND/Sequencer_RegentHotel		ALOOK?ONURFACE	瞧你那张脸
+FRONTEND/Sequencer_RegentHotel/06A	FRONTEND/Sequencer_RegentHotel		HAPPYNEWYEAR	新年快乐
+FRONTEND/Sequencer_RegentHotel/06B	FRONTEND/Sequencer_RegentHotel		CLOCKTHEYEAR	新年钟声
+FRONTEND/Sequencer_RegentHotel/06C	FRONTEND/Sequencer_RegentHotel		AROUNDTHESUN	绕日一周
+FRONTEND/Sequencer_RegentHotel/07A	FRONTEND/Sequencer_RegentHotel		SPLASHDOWN	溅落水中
+FRONTEND/Sequencer_RegentHotel/07B	FRONTEND/Sequencer_RegentHotel		SPARETHERD	免于赤字
+FRONTEND/Sequencer_RegentHotel/07C	FRONTEND/Sequencer_RegentHotel		ITSSUNDOWN	日落时分
+FRONTEND/Sequencer_RegentHotel/07D	FRONTEND/Sequencer_RegentHotel		PLZNOFROWN	别皱眉头
+FRONTEND/Sequencer_RegentHotel/08	FRONTEND/Sequencer_RegentHotel		CARCRASH	车祸
+GFxUI/CinematicOverlay/Batmanisfighting	GFxUI/CinematicOverlay		"THE ""BATMAN"" SPOTTED ON THE ROOFTOP OF THE ROYAL HOTEL!"	“蝙蝠侠”现身皇家酒店屋顶！
+GFxUI/CinematicOverlay/Theworststorm	GFxUI/CinematicOverlay		"""""STORM OF THE CENTURY"" CAUSING MILLIONS IN DAMAGE"""	“世纪风暴”造成数百万美元损失
+GFxUI/Download/Boost	GFxUI/Download		Requesting Grapnel Boost delivery…	正在请求投送抓钩加速器……
+GFxUI/Download/Codes	GFxUI/Download		Downloading Gotham Municipal Codes…	正在下载哥谭市政密码……
+GFxUI/Download/Cops	GFxUI/Download		Downloading GCPD personnel database…	正在下载GCPD人员数据库……
+GFxUI/Download/Jammers	GFxUI/Download		Acquiring jamming signal location…	正在获取干扰信号的位置……
+GFxUI/Download/FireflyBombs	GFxUI/Download		Updating bomb location…	正在更新炸弹位置……
+GFxUI/Download/Prints	GFxUI/Download		Uploading fingerprints to Batcomputer…	正在将指纹上传至蝙蝠电脑……
+GFxUI/Download/Rinformants	GFxUI/Download		Downloading known associations and analytics…	正在下载已知关系人和分析数据……
+GFxUI/Download/Tracker	GFxUI/Download		Activating Tracking Device…	正在启动追踪装置……
+GFxUI/Download/Electric	GFxUI/Download		Searching for abnormal EMF deviations…	正在搜索异常的电磁场偏差……
+GFxUI/Download/Batwing	GFxUI/Download		Programming Batwing flight pattern…	正在设定蝙蝠战机的飞行路线……
+GFxUI/HUD/ComboEarly	GFxUI/HUD		Early	太早
+GFxUI/HUD/ComboLate	GFxUI/HUD		Late	太晚
+GFxUI/HUD/ComboPerfect	GFxUI/HUD		Perfect	完美
+GFxUI/HUD/Critical	GFxUI/HUD		Critical Strike	精准打击
+GFxUI/HUD/DatabaseMatch	GFxUI/HUD		Database Match	数据库匹配
+GFxUI/HUD/East	GFxUI/HUD		E	东
+GFxUI/HUD/HealthAnarky	GFxUI/HUD		ANARKY	安纳奇
+GFxUI/HUD/HealthBatman	GFxUI/HUD		BATMAN	蝙蝠侠
+GFxUI/HUD/HealthBruceWayne	GFxUI/HUD		BRUCE WAYNE	布鲁斯·韦恩
+GFxUI/HUD/HealthDeadShot	GFxUI/HUD		DEADSHOT	死亡射手
+GFxUI/HUD/HealthFirefly	GFxUI/HUD		FIREFLY	萤火虫
+GFxUI/HUD/HealthBane	GFxUI/HUD		BANE	贝恩
+GFxUI/HUD/HealthDeathstroke	GFxUI/HUD		DEATHSTROKE	丧钟
+GFxUI/HUD/HealthKillerCroc	GFxUI/HUD		KILLER CROC	杀手鳄
+GFxUI/HUD/HealthCopperHead	GFxUI/HUD		COPPERHEAD	铜头蛇
+GFxUI/HUD/HealthShiva	GFxUI/HUD		SHIVA	西瓦
+GFxUI/HUD/HealthBird	GFxUI/HUD		BIRD	伯德
+GFxUI/HUD/HealthBlackMask	GFxUI/HUD		BLACKMASK	黑面具
+GFxUI/HUD/HealthElectrocutioner	GFxUI/HUD		ELECTROCUTIONER	电刑人
+GFxUI/HUD/InformantFoundOne	GFxUI/HUD		Data Handler Identified	已识别数据保管人
+GFxUI/HUD/InformantFoundCrimeSceneSuspect	GFxUI/HUD		Suspect Identified	已识别嫌犯
+GFxUI/HUD/InformantFoundEscapedPrisoner	GFxUI/HUD		Prisoner Identified	已识别囚犯
+GFxUI/HUD/InformantFoundCrimeInProgressCriminal	GFxUI/HUD		Criminal Identified	已识别罪犯
+GFxUI/HUD/InformantFoundAnarkyMessenger	GFxUI/HUD		Messenger Identified	已识别信使
+GFxUI/HUD/InformantNotFound	GFxUI/HUD		Scan Aborted	扫描中止
+GFxUI/HUD/InformantScanning	GFxUI/HUD		Facial Recognition Scan	面部识别扫描
+GFxUI/HUD/Level	GFxUI/HUD		Level	等级
+GFxUI/HUD/LevelUp	GFxUI/HUD		UPGRADE	升级
+GFxUI/HUD/Loot	GFxUI/HUD		LOOT	战利品
+GFxUI/HUD/MaxGaugeBonus	GFxUI/HUD		MAX GAUGE BONUS	满格奖励
+GFxUI/HUD/North	GFxUI/HUD		N	北
+GFxUI/HUD/PickupScanNew	GFxUI/HUD		Enigma Datapack added to Map	英格玛数据包已添加到地图
+GFxUI/HUD/PickupScanOld	GFxUI/HUD		Enigma Datapack already tagged	英格玛数据包已标记过
+GFxUI/HUD/CyrusScanNew	GFxUI/HUD		Journal Page (%d) Recorded	日记页（%d）已记录
+GFxUI/HUD/CyrusScanOld	GFxUI/HUD		Journal Page already Scanned	日记页已扫描过
+GFxUI/HUD/CyrusLetterScanning	GFxUI/HUD		Scanning Journal Page	正在扫描日记页
+GFxUI/HUD/PickupScanning	GFxUI/HUD		Tagging Enigma Datapack	正在标记英格玛数据包
+GFxUI/HUD/ProxContacts	GFxUI/HUD		Hostiles:	敌人：
+GFxUI/HUD/Proximity	GFxUI/HUD		Explosive Gel\nProximity Detection	爆炸凝胶\n感应探测
+GFxUI/HUD/Pull	GFxUI/HUD		Pull	拉
+GFxUI/HUD/Push	GFxUI/HUD		Push	推
+GFxUI/HUD/RiddlerInformant	GFxUI/HUD		Enigma Data Handler	英格玛的数据保管人
+GFxUI/HUD/Seconds	GFxUI/HUD		s	秒
+GFxUI/HUD/South	GFxUI/HUD		S	南
+GFxUI/HUD/West	GFxUI/HUD		W	西
+GFxUI/HUD/XP	GFxUI/HUD		XP	经验值
+GFxUI/HUD/XP_Combo_Bonus	GFxUI/HUD		MAX COMBO BONUS	最高连击奖励
+GFxUI/HUD/XP_GadgetVariation_Bonus	GFxUI/HUD		GADGET VARIATION BONUS	装备多样性奖励
+GFxUI/HUD/XP_Intimidation_Bonus	GFxUI/HUD		INTIMIDATION BONUS	威慑奖励
+GFxUI/HUD/XP_Takedown_Variation	GFxUI/HUD		TAKEDOWN VARIATION BONUS	击倒多样性奖励
+GFxUI/HUD/XP_Variation_Bonus	GFxUI/HUD		VARIATION BONUS	多样性奖励
+GFxUI/HUD/XP_PRED_ENEMY_TITLE	GFxUI/HUD		ENEMY VARIATION BONUS = %d XP	敌人多样性奖励 = %d经验值
+GFxUI/HUD/XP_PRED_ENEMY_GUN	GFxUI/HUD		%d x Armed Enemy	%d x 持枪敌人
+GFxUI/HUD/XP_PRED_ENEMIES_GUN	GFxUI/HUD		%d x Armed Enemies	%d x 持枪敌人
+GFxUI/HUD/XP_PRED_ENEMY_THERMAL	GFxUI/HUD		%d x Thermal Goggle Enemy	%d x 热成像护目镜敌人
+GFxUI/HUD/XP_PRED_ENEMIES_THERMAL	GFxUI/HUD		%d x Thermal Goggle Enemies	%d x 热成像护目镜敌人
+GFxUI/HUD/XP_PRED_ENEMY_JAMMER	GFxUI/HUD		%d x Radio Jammer Enemy	%d x 信号干扰敌人
+GFxUI/HUD/XP_PRED_ENEMIES_JAMMER	GFxUI/HUD		%d x Radio Jammer Enemies	%d x 信号干扰敌人
+GFxUI/HUD/XP_PRED_ENEMY_MINE	GFxUI/HUD		%d x Mine-planting Enemy	%d x 布雷敌人
+GFxUI/HUD/XP_PRED_ENEMIES_MINE	GFxUI/HUD		%d x Mine-planting Enemies	%d x 布雷敌人
+GFxUI/HUD/XP_PRED_ENEMY_DRONE	GFxUI/HUD		%d x Drone	%d x 无人机
+GFxUI/HUD/XP_PRED_ENEMIES_DRONE	GFxUI/HUD		%d x Drones	%d x 无人机
+GFxUI/HUD/XP_PRED_TAKEDOWN_SILENT	GFxUI/HUD		Silent Takedown:	无声击倒：
+GFxUI/HUD/XP_PRED_TAKEDOWN_DOUBLE	GFxUI/HUD		Double Takedown:	双重击倒：
+GFxUI/HUD/XP_PRED_TAKEDOWN_QUICK	GFxUI/HUD		Quick Takedown:	快速击倒：
+GFxUI/HUD/XP_PRED_TAKEDOWN_INVERTED	GFxUI/HUD		Inverted Takedown:	倒挂击倒：
+GFxUI/HUD/XP_PRED_TAKEDOWN_LEDGE	GFxUI/HUD		Ledge Takedown:	边缘击倒：
+GFxUI/HUD/XP_PRED_TAKEDOWN_DOUBLELEDGE	GFxUI/HUD		Double Ledge Takedown:	双重边缘击倒：
+GFxUI/HUD/XP_PRED_TAKEDOWN_REVERSELEDGE	GFxUI/HUD		Reverse Ledge Takedown:	反向边缘击倒：
+GFxUI/HUD/XP_PRED_TAKEDOWN_FLOORGRATE	GFxUI/HUD		Floor Grate Takedown:	地板格栅击倒：
+GFxUI/HUD/XP_PRED_TAKEDOWN_VENT	GFxUI/HUD		Vent Takedown:	通风管击倒：
+GFxUI/HUD/XP_PRED_TAKEDOWN_GRAPPLEBOOST	GFxUI/HUD		Grapple Accelerator Takedown:	抓钩加速器击倒：
+GFxUI/HUD/XP_PRED_TAKEDOWN_WALL	GFxUI/HUD		Wall Takedown:	墙壁击倒：
+GFxUI/HUD/XP_PRED_TAKEDOWN_ZIPKICK	GFxUI/HUD		Zip Kick Takedown:	飞索踢击倒：
+GFxUI/HUD/XP_PRED_TAKEDOWN_FLOOR	GFxUI/HUD		Ground Takedown:	地面击倒：
+GFxUI/HUD/XP_PRED_TAKEDOWN_DUALCLAW	GFxUI/HUD		Remote Claw Takedown:	遥控爪击倒：
+GFxUI/HUD/XP_PRED_TAKEDOWN_REMOTEROPE	GFxUI/HUD		Remote Inverted Takedown:	遥控倒挂击倒：
+GFxUI/HUD/XP_PRED_TAKEDOWN_ZIPLINE	GFxUI/HUD		Zip Line Takedown:	滑索击倒：
+GFxUI/HUD/XP_PRED_TAKEDOWN_ROPE	GFxUI/HUD		Tight Rope Takedown:	钢索击倒：
+GFxUI/HUD/XP_PRED_TAKEDOWN_SONICSHOCK	GFxUI/HUD		Sonic Shock Takedown:	音波电击击倒：
+GFxUI/HUD/XP_PRED_TAKEDOWN_GLUESMASH	GFxUI/HUD		Glue Smash Takedown:	粘胶重砸击倒：
+GFxUI/HUD/XP_PRED_TAKEDOWN_CORNER	GFxUI/HUD		Corner Takedown:	转角击倒：
+GFxUI/HUD/XP_PRED_TAKEDOWN_EXPLOSIVEGEL	GFxUI/HUD		Explosive Gel Takedown:	爆炸凝胶击倒：
+GFxUI/HUD/XP_PRED_GADGET_TITLE	GFxUI/HUD		GADGET VARIATION BONUS = %d XP	装备多样性奖励 = %d经验值
+GFxUI/HUD/XP_PRED_GADGET_SONICSHOCK	GFxUI/HUD		%d x Sonic Shock Batarang Takedown	%d x 音波电击蝙蝠镖击倒
+GFxUI/HUD/XP_PRED_GADGET_EXPLOSIVEGEL	GFxUI/HUD		%d x Explosive Gel Takedown	%d x 爆炸凝胶击倒
+GFxUI/HUD/XP_PRED_GADGET_DUALCLAW	GFxUI/HUD		%d x Remote Claw Takedown	%d x 遥控爪击倒
+GFxUI/HUD/XP_PRED_GADGET_WALLSTRIKE	GFxUI/HUD		%d x Wall Takedown	%d x 墙壁击倒
+GFxUI/HUD/XP_PRED_SPECIAL_TITLE	GFxUI/HUD		SPECIAL BONUS = %d XP	特别奖励 = %d经验值
+GFxUI/HUD/XP_PRED_SPECIAL_NODAMAGE	GFxUI/HUD		No Damage Bonus = %d XP	无伤奖励 = %d经验值
+GFxUI/HUD/XP_PRED_SPECIAL_UNDETECTED	GFxUI/HUD		Undetected Bonus = %d XP	未被发现奖励 = %d经验值
+GFxUI/HUD/XP_ACTION_BONUS	GFxUI/HUD		SPECIAL BONUS	特别奖励
+GFxUI/HUD/XP_ALFRED_WISDOM_BONUS	GFxUI/HUD		Learn from Alfred's Wisdom = %d XP	聆听阿尔弗雷德的智慧之言 = %d经验值
+GFxUI/HUD/THREAT_LEVEL_VERYLOW	GFxUI/HUD		VERY LOW	非常低
+GFxUI/HUD/THREAT_LEVEL_LOW	GFxUI/HUD		LOW	低
+GFxUI/HUD/THREAT_LEVEL_MEDIUM	GFxUI/HUD		MEDIUM	中
+GFxUI/HUD/THREAT_LEVEL_HIGH	GFxUI/HUD		HIGH	高
+GFxUI/HUD/THREAT_LEVEL_EXTREME	GFxUI/HUD		EXTREME	极高
+GFxUI/HUD/THREAT_THUG	GFxUI/HUD		ENEMIES	敌人
+GFxUI/HUD/THREAT_ARMOREDTHUG	GFxUI/HUD		ARMORED ENEMIES	护甲敌人
+GFxUI/HUD/THREAT_SNIPER	GFxUI/HUD		ARMORED SNIPER	护甲狙击手
+GFxUI/HUD/THREAT_NINJA	GFxUI/HUD		NINJA	忍者
+GFxUI/HUD/THREAT_MARTIALARTIST	GFxUI/HUD		MARTIAL ARTIST	武术家
+GFxUI/HUD/THREAT_VENOMTHUG	GFxUI/HUD		VENOM USER	毒液打手
+GFxUI/HUD/THREAT_LIEUTENANT	GFxUI/HUD		ENFORCER	壮汉
+GFxUI/HUD/THREAT_ARMOREDLIEUTENANT	GFxUI/HUD		ARMORED ENFORCER	重甲壮汉
+GFxUI/HUD/THREAT_THUGPREDRIFLE	GFxUI/HUD		ENEMIES	敌人
+GFxUI/HUD/THREAT_THUGPREDTHERMAL	GFxUI/HUD		THERMAL GOGGLE ENEMIES	热成像护目镜敌人
+GFxUI/HUD/THREAT_THUGPREDMINE	GFxUI/HUD		MINELAYERS	布雷敌人
+GFxUI/HUD/THREAT_PREDJAMMER	GFxUI/HUD		JAMMER ENEMY	信号干扰敌人
+GFxUI/HUD/THREAT_PREDSNIPER	GFxUI/HUD		SNIPER	狙击手
+GFxUI/HUD/THREAT_THUGPREDARMORED	GFxUI/HUD		ARMORED ENEMIES	护甲敌人
+GFxUI/HUD/THREAT_MODIFIER_MELEE	GFxUI/HUD		MELEE WEAPON	近战武器
+GFxUI/HUD/THREAT_MODIFIER_THROW	GFxUI/HUD		PROJECTILE	投射物
+GFxUI/HUD/THREAT_MODIFIER_GUN	GFxUI/HUD		FIREARM	枪械
+GFxUI/HUD/THREAT_MODIFIER_KNIFE	GFxUI/HUD		KNIFE	刀具
+GFxUI/HUD/THREAT_MODIFIER_SHIELD	GFxUI/HUD		SHIELD	盾牌
+GFxUI/HUD/THREAT_MODIFIER_STUNSTICK	GFxUI/HUD		STUN BATON	电击棒
+GFxUI/HUD/THREAT_MODIFIER_TANNOY	GFxUI/HUD		HEARTBEAT MONITOR	心率监测器
+GFxUI/HUD/GRADE_APEX_VIGILANTE	GFxUI/HUD		APEX VIGILANTE	顶级义警
+GFxUI/HUD/GRADE_LEGENDARY_FIGHTER	GFxUI/HUD		LEGENDARY VIGILANTE	传奇义警
+GFxUI/HUD/GRADE_MARTIAL_ARTIST	GFxUI/HUD		MASTER VIGILANTE	大师级义警
+GFxUI/HUD/GRADE_VIGILANTE	GFxUI/HUD		SUPERIOR VIGILANTE	高超义警
+GFxUI/HUD/GRADE_BRAWLER	GFxUI/HUD		CAPABLE VIGILANTE	合格义警
+GFxUI/HUD/GRADE_APEX_PREDATOR	GFxUI/HUD		APEX PREDATOR	顶级猎手
+GFxUI/HUD/GRADE_LIVING_NIGHTMARE	GFxUI/HUD		LEGENDARY PREDATOR	传奇猎手
+GFxUI/HUD/GRADE_FRIGHTENERS	GFxUI/HUD		MASTER PREDATOR	大师级猎手
+GFxUI/HUD/GRADE_SPOOK	GFxUI/HUD		SUPERIOR PREDATOR	高超猎手
+GFxUI/HUD/GRADE_BOGEYMAN	GFxUI/HUD		CAPABLE PREDATOR	合格猎手
+GFxUI/HUD/GRADE_COMBO	GFxUI/HUD		MAX COMBO:	最高连击：
+GFxUI/HUD/GRADE_FURTIVE	GFxUI/HUD		TIME SPOTTED:	被发现时间：
+GFxUI/HUD/GRADE_HITS	GFxUI/HUD		TOTAL HITS:	总命中数：
+GFxUI/HUD/GRADE_VARIATION	GFxUI/HUD		TOTAL VARIATION:	总多样性：
+GFxUI/HUD/GRADE_PERFECTFREEFLOW	GFxUI/HUD		PERFECT FREE FLOW	完美自由流
+GFxUI/HUD/GRADE_HITRECEIVED	GFxUI/HUD		HITS RECEIVED:	被击中次数：
+GFxUI/HUD/PREDATOR_UNSEEN	GFxUI/HUD		UNSEEN	未被发现
+GFxUI/HUD/ThreatCategory	GFxUI/HUD		Threat:	威胁：
+GFxUI/HUD/GradeCategory	GFxUI/HUD		Grade:	评级：
+GFxUI/HUD/BankedCategory	GFxUI/HUD		Challenge Mode Bonus:	挑战模式奖励：
+GFxUI/HUD/MiscCategory	GFxUI/HUD		Reward:	奖励：
+GFxUI/HUD/ChallengeCategory	GFxUI/HUD		Challenge:	挑战：
+GFxUI/HUD/Total	GFxUI/HUD		Total:	总计：
+GFxUI/HUD/XPBonus	GFxUI/HUD		XP Bonus:	经验值奖励：
+GFxUI/HUD/Destroyed	GFxUI/HUD		Destroyed	已摧毁
+GFxUI/PasswordCracker/CommsConnect	GFxUI/PasswordCracker		CONNECTING…	正在连接……
+GFxUI/PasswordCracker/CommsDisrupted	GFxUI/PasswordCracker		Communication with Batcomputer jammed	与蝙蝠电脑的通讯受到干扰
+GFxUI/PasswordCracker/CommsInit	GFxUI/PasswordCracker		INITIALIZING…	正在初始化……
+GFxUI/PasswordCracker/CompromiseSourceData	GFxUI/PasswordCracker		Compromise Source Data?	破坏源数据？
+GFxUI/PasswordCracker/DONT_GothamMunicipalNetwork	GFxUI/PasswordCracker		Gotham Optics Network	哥谭光学网络
+GFxUI/PasswordCracker/DONT_MobileElectronicDevice	GFxUI/PasswordCracker		Mobile Electronic Device	移动电子设备
+GFxUI/PasswordCracker/DONT_RiddlerMatrix	GFxUI/PasswordCracker		Enigma Matrix	英格玛矩阵
+GFxUI/PasswordCracker/DONT_TygerMcpMainframe	GFxUI/PasswordCracker		Security Mainframe	安保主机
+GFxUI/PasswordCracker/DONT_PenguinSecurityNetwork	GFxUI/PasswordCracker		Bonaparte Security Network	波拿巴安保网络
+GFxUI/PasswordCracker/DONT_SionisCodes	GFxUI/PasswordCracker		Janus Security Network	雅努斯安保网络
+GFxUI/PasswordCracker/DOTT_AccessBridge	GFxUI/PasswordCracker		Access Bridge	通行桥
+GFxUI/PasswordCracker/DOTT_AccessDoor	GFxUI/PasswordCracker		Access Door	通行门
+GFxUI/PasswordCracker/DOTT_ControlBox	GFxUI/PasswordCracker		Security Console	安保控制台
+GFxUI/PasswordCracker/DOTT_DeadshotPda	GFxUI/PasswordCracker		Deadshot PDA	死亡射手的PDA
+GFxUI/PasswordCracker/DOTT_DisplayCabinet	GFxUI/PasswordCracker		Display Cabinet	展示柜
+GFxUI/PasswordCracker/DOTT_ElectrifiedFenceActivate	GFxUI/PasswordCracker		Electrified Fence Activation	启动电网
+GFxUI/PasswordCracker/DOTT_ElectrifiedFenceDeactivate	GFxUI/PasswordCracker		Electrified Fence Control	电网控制器
+GFxUI/PasswordCracker/DOTT_ElevatorControlCall	GFxUI/PasswordCracker		Elevator Control	电梯控制器
+GFxUI/PasswordCracker/DOTT_ElevatorControlLower	GFxUI/PasswordCracker		Elevator Control - Lower	电梯控制器 - 下降
+GFxUI/PasswordCracker/DOTT_ElevatorControlRaise	GFxUI/PasswordCracker		Elevator Control - Raise	电梯控制器 - 上升
+GFxUI/PasswordCracker/DOTT_MaintenanceAccess	GFxUI/PasswordCracker		Maintenance Access	检修入口
+GFxUI/PasswordCracker/DOTT_RiddlerBarrier	GFxUI/PasswordCracker		Electrified Barrier	通电屏障
+GFxUI/PasswordCracker/DOTT_RiddlerElectricFloor	GFxUI/PasswordCracker		Electrified Floor	通电地板
+GFxUI/PasswordCracker/DOTT_SecurityDoor	GFxUI/PasswordCracker		Security Door	安全门
+GFxUI/PasswordCracker/DOTT_TowerMaintenanceHatch	GFxUI/PasswordCracker		Tower Maintenance Hatch	塔楼检修舱口
+GFxUI/PasswordCracker/DOTT_TunnelAccess	GFxUI/PasswordCracker		Tunnel Access	隧道入口
+GFxUI/PasswordCracker/DOTT_DefuseBomb	GFxUI/PasswordCracker		Bomb Detonator	炸弹引爆器
+GFxUI/PasswordCracker/DownloadComplete	GFxUI/PasswordCracker		Download Complete	下载完成
+GFxUI/PasswordCracker/Exchanged	GFxUI/PasswordCracker		Exchanged	已交换
+GFxUI/PasswordCracker/ExchangingKey	GFxUI/PasswordCracker		Exchanging key…	正在交换密钥……
+GFxUI/PasswordCracker/Instructions	GFxUI/PasswordCracker		Rotate left stick and right stick slowly to find the point at which the letters spell the right word to crack the code.	慢慢旋转左摇杆和右摇杆，找到文字拼成正确词语的位置，即可破解密码。
+GFxUI/PasswordCracker/InstructionsKeyboard	GFxUI/PasswordCracker		Rotate slowly to find the point at which the letters spell the right word to crack the code.	慢慢旋转，找到文字拼成正确词语的位置，即可破解密码。
+GFxUI/PasswordCracker/InstructionsXbox	GFxUI/PasswordCracker		Rotate left and right sticks slowly to find the point at which the letters spell the right word to crack the code.	慢慢旋转左右摇杆，找到文字拼成正确词语的位置，即可破解密码。
+GFxUI/PasswordCracker/InstructionsGusto	GFxUI/PasswordCracker		Rotate the Left and Right Sticks slowly to find the point at which the letters stop tumbling to crack the code.	慢慢旋转左摇杆和右摇杆，找到文字停止滚动的位置，即可破解密码。
+GFxUI/PasswordCracker/OverloadControl	GFxUI/PasswordCracker		Overload control systems?	让控制系统过载？
+GFxUI/PasswordCracker/PasswordAccepted	GFxUI/PasswordCracker		Password Accepted	密码正确
+GFxUI/PasswordCracker/PasswordRejected	GFxUI/PasswordCracker		Password Rejected	密码错误
+GFxUI/PasswordCracker/RandomCharacters	GFxUI/PasswordCracker		BEIDOTUQPWLMSJXKYN	雷火风水山泽天地日月星辰金木土石云电
+GFxUI/PasswordCracker/RiddlerElectrifiedFloor	GFxUI/PasswordCracker		Electrified Floor Panels	通电地板
+GFxUI/PasswordCracker/SecurityLevel	GFxUI/PasswordCracker		Security Level	安保等级
+GFxUI/PasswordCracker/CurrentStage	GFxUI/PasswordCracker		Gates	关卡
+GFxUI/PasswordCracker/SyncComplete	GFxUI/PasswordCracker		Synchronizing Complete	同步完成
+GFxUI/PasswordCracker/TargetKilled	GFxUI/PasswordCracker		Target Eliminated	目标已消灭
+GFxUI/PasswordCracker/TargetNew	GFxUI/PasswordCracker		New Target	新目标
+GFxUI/PasswordCracker/TargetNext	GFxUI/PasswordCracker		NEXT TARGET	下一个目标
+GFxUI/PasswordCracker/TitleHacking	GFxUI/PasswordCracker		Hacking:	正在入侵：
+GFxUI/PasswordCracker/TitleTarget	GFxUI/PasswordCracker		Target:	目标：
+GFxUI/PasswordCracker/Timer	GFxUI/PasswordCracker		Timer:	计时器：
+GFxUI/RadioScanner/Aborted	GFxUI/RadioScanner		Cancelled	已取消
+GFxUI/RadioScanner/AlreadyDecrypted	GFxUI/RadioScanner		Signal already resolved	信号已解析
+GFxUI/RadioScanner/CarrierFound	GFxUI/RadioScanner		Carrier Signal Found	已找到载波信号
+GFxUI/RadioScanner/DecryptedSignal	GFxUI/RadioScanner		Decrypted signal	已解密的信号
+GFxUI/RadioScanner/Decrypting	GFxUI/RadioScanner		Encrypted - Decrypting…	已加密 - 正在解密……
+GFxUI/RadioScanner/EncStrengthHigh	GFxUI/RadioScanner		2048 bit	2048位
+GFxUI/RadioScanner/EncStrengthLow	GFxUI/RadioScanner		512 bit	512位
+GFxUI/RadioScanner/EncStrengthMedium	GFxUI/RadioScanner		1024 bit	1024位
+GFxUI/RadioScanner/EncStrengthMilitary	GFxUI/RadioScanner		4096 bit	4096位
+GFxUI/RadioScanner/EncTypeMorse	GFxUI/RadioScanner		Morse code	摩尔斯电码
+GFxUI/RadioScanner/EncTypeNone	GFxUI/RadioScanner		None	无
+GFxUI/RadioScanner/EncTypePGP	GFxUI/RadioScanner		PGP	PGP
+GFxUI/RadioScanner/EncTypeRSA	GFxUI/RadioScanner		RSA	RSA
+GFxUI/RadioScanner/EncryptedDataAccess	GFxUI/RadioScanner		Accessing Broadcast Keys	正在访问广播密钥
+GFxUI/RadioScanner/EncryptedDataCard	GFxUI/RadioScanner		Encrypted Data Chip	加密数据芯片
+GFxUI/RadioScanner/Incomplete	GFxUI/RadioScanner		Incomplete	未完成
+GFxUI/RadioScanner/InterceptActive	GFxUI/RadioScanner		Active Intercept Engaged	已启用主动截取
+GFxUI/RadioScanner/InterceptActiveDescription	GFxUI/RadioScanner		Key broadcasts on this frequency will be automatically intercepted.	将自动截取此频率上的重要广播。
+GFxUI/RadioScanner/NoCarrier	GFxUI/RadioScanner		No Carrier Signal	没有载波信号
+GFxUI/RadioScanner/NoSignal	GFxUI/RadioScanner		NO SIGNAL	无信号
+GFxUI/RadioScanner/NoStation	GFxUI/RadioScanner		No signal detected	未检测到信号
+GFxUI/RadioScanner/None	GFxUI/RadioScanner		None	无
+GFxUI/RadioScanner/Radio1	GFxUI/RadioScanner		Station Feed 1	电台信号源1
+GFxUI/RadioScanner/Radio2	GFxUI/RadioScanner		Station Feed 2	电台信号源2
+GFxUI/RadioScanner/Radio3	GFxUI/RadioScanner		Station Feed 3	电台信号源3
+GFxUI/RadioScanner/ResolvedSignal	GFxUI/RadioScanner		Resolved signal	已解析的信号
+GFxUI/RadioScanner/Scanning	GFxUI/RadioScanner		Scanning frequency…	正在扫描频率……
+GFxUI/RadioScanner/SignalDetected	GFxUI/RadioScanner		NEW SIGNAL DETECTED	检测到新信号
+GFxUI/RadioScanner/SignalStrength	GFxUI/RadioScanner		Signal Strength	信号强度
+GFxUI/RadioScanner/StationName_Coordinates	GFxUI/RadioScanner		UNIDENTIFIED BROADCAST	来源不明的广播
+GFxUI/RadioScanner/StationName_Countdown	GFxUI/RadioScanner		UNIDENTIFIED COUNTDOWN	来源不明的倒计时
+GFxUI/RadioScanner/StationName_ForeignSOS	GFxUI/RadioScanner		UNIDENTIFIED BROADCAST	来源不明的广播
+GFxUI/RadioScanner/StationName_GothamFM	GFxUI/RadioScanner		GOTHAM FM	哥谭调频
+GFxUI/RadioScanner/StationName_HugoStrange	GFxUI/RadioScanner		UNIDENTIFIED BROADCAST	来源不明的广播
+GFxUI/RadioScanner/StationName_IncomingComms	GFxUI/RadioScanner		Incoming Comms	收到通讯
+GFxUI/RadioScanner/StationName_JokerPhone	GFxUI/RadioScanner		INCOMING CALL	来电
+GFxUI/RadioScanner/StationName_JokerSniperFrequency	GFxUI/RadioScanner		JOKER BROADCAST	小丑广播
+GFxUI/RadioScanner/StationName_MorseCode	GFxUI/RadioScanner		UNIDENTIFIED BROADCAST	来源不明的广播
+GFxUI/RadioScanner/StationName_Police	GFxUI/RadioScanner		GCPD DISPATCH	GCPD调度中心
+GFxUI/RadioScanner/StationName_Puffin-Zero	GFxUI/RadioScanner		PUFFIN ZERO	海雀零号
+GFxUI/RadioScanner/StationName_Riddler_Station_00	GFxUI/RadioScanner		RIDDLER BROADCAST	谜语人广播
+GFxUI/RadioScanner/StationName_Riddler_Station_01	GFxUI/RadioScanner		RIDDLER BROADCAST	谜语人广播
+GFxUI/RadioScanner/StationName_Riddler_Station_02	GFxUI/RadioScanner		RIDDLER BROADCAST	谜语人广播
+GFxUI/RadioScanner/StationName_Riddler_Station_03	GFxUI/RadioScanner		RIDDLER BROADCAST	谜语人广播
+GFxUI/RadioScanner/StationName_Riddler_Station_04	GFxUI/RadioScanner		RIDDLER BROADCAST	谜语人广播
+GFxUI/RadioScanner/StationName_Scarecrow01	GFxUI/RadioScanner		UNKNOWN SOURCE	未知来源
+GFxUI/RadioScanner/StationName_Scarecrow02	GFxUI/RadioScanner		UNKNOWN SOURCE	未知来源
+GFxUI/RadioScanner/StationName_Scarecrow03	GFxUI/RadioScanner		UNKNOWN SOURCE	未知来源
+GFxUI/RadioScanner/StationName_TygerEncryptedFrequency	GFxUI/RadioScanner		PRIVATE COMMUNICATIONS	私人通讯
+GFxUI/RadioScanner/StationName_VerticalSliceRiddler	GFxUI/RadioScanner		ENCRYPTED BROADCAST	加密广播
+GFxUI/RadioScanner/StationName_HydrogenBombFrequencyNorth	GFxUI/RadioScanner		Bomb Wireless Signal	炸弹无线信号
+GFxUI/RadioScanner/StationName_HydrogenBombFrequencySouth	GFxUI/RadioScanner		Bomb Wireless Signal	炸弹无线信号
+GFxUI/RadioScanner/StationName_DeadshotFrequency	GFxUI/RadioScanner		DEADSHOT COMM	死亡射手的通讯
+GFxUI/RadioScanner/StationName_SWATRadioFrequency	GFxUI/RadioScanner		GCPD SWAT DIVISION	GCPD特警分队
+GFxUI/RadioScanner/StationName_FireFlyRadioFrequency	GFxUI/RadioScanner		FIREFLY COMM	萤火虫的通讯
+GFxUI/RadioScanner/StationName_GothamRadio1	GFxUI/RadioScanner		GOTHAM RADIO	哥谭电台
+GFxUI/RadioScanner/StationName_GothamRadio2	GFxUI/RadioScanner		GC RADIO NEWS	GC电台新闻
+GFxUI/RadioScanner/StationName_AnarkyRadio	GFxUI/RadioScanner		LIBERATION RADIO	解放电台
+GFxUI/RadioScanner/StationName_GCPDScanner	GFxUI/RadioScanner		GCPD DISPATCH	GCPD调度中心
+GFxUI/RadioScanner/StationName_PoliceChatter	GFxUI/RadioScanner		POLICE RADIO	警用无线电
+GFxUI/RadioScanner/StationName_PenguinJammerNode2	GFxUI/RadioScanner		BONAPARTE SECURITY	波拿巴安保
+GFxUI/RadioScanner/StationName_PenguinJammerNode3	GFxUI/RadioScanner		BONAPARTE SECURITY	波拿巴安保
+GFxUI/RadioScanner/StationName_PenguinJammerNode4	GFxUI/RadioScanner		BONAPARTE SECURITY	波拿巴安保
+GFxUI/RadioScanner/TitleEncStrength	GFxUI/RadioScanner		Encryption Rate:	加密强度：
+GFxUI/RadioScanner/TitleEncType	GFxUI/RadioScanner		Encryption Type:	加密类型：
+GFxUI/RadioScanner/TitleTransType	GFxUI/RadioScanner		Transmitter:	发射源：
+GFxUI/RadioScanner/TransTypeFM	GFxUI/RadioScanner		FM radio	调频广播
+GFxUI/RadioScanner/TransTypeLowOrbit	GFxUI/RadioScanner		Low Earth orbit	近地轨道
+GFxUI/RadioScanner/TransTypeMicrowave	GFxUI/RadioScanner		Microwave	微波
+GFxUI/RadioScanner/TransTypeSatellite	GFxUI/RadioScanner		Satellite	卫星
+GFxUI/RadioScanner/TransTypeShortwave	GFxUI/RadioScanner		Shortwave	短波
+GFxUI/RadioScanner/TransTypeTerrestrial	GFxUI/RadioScanner		Terrestrial	地面
+GFxUI/RadioScanner/Unknown	GFxUI/RadioScanner		Unknown	未知
+GFxUI/RadioScanner/VoiceRecognition	GFxUI/RadioScanner		Voice Recognition:	声音识别：
+GFxUI/Tracking/AirwavesSaturated1	GFxUI/Tracking		AIRWAVES	电波
+GFxUI/Tracking/AirwavesSaturated2	GFxUI/Tracking		SATURATED	已饱和
+GFxUI/Tracking/BroadcastIntercept	GFxUI/Tracking		Broadcast Intercepted	已截获广播
+GFxUI/Tracking/CannotLocalise	GFxUI/Tracking		CANNOT LOCALISE	无法定位
+GFxUI/Tracking/ClimateAnalyser	GFxUI/Tracking		Climate Analyzer	气候分析仪
+GFxUI/Tracking/LocalSurveillance	GFxUI/Tracking		Local Surveillance	本地监听
+GFxUI/Tracking/LostBugSignal	GFxUI/Tracking		CONNECTION INTERRUPTED	连接中断
+GFxUI/Tracking/Max	GFxUI/Tracking		MAX	最大
+GFxUI/Tracking/Min	GFxUI/Tracking		MIN	最小
+GFxUI/Tracking/NoSignal	GFxUI/Tracking		NO SIGNAL	无信号
+GFxUI/Tracking/Range	GFxUI/Tracking		Range:	范围：
+GFxUI/Tracking/SurveillanceAlert	GFxUI/Tracking		Surveillance Alert	监视警报
+GFxUI/Tracking/TrackingBombsBridge	GFxUI/Tracking		Bomb Wireless Strength	炸弹无线信号强度
+GFxUI/Tracking/TrackingJokerRadio	GFxUI/Tracking		Electromagnetic Tracker	电磁追踪器
+GFxUI/Tracking/TrackingCrimeInProgress	GFxUI/Tracking		Crime in Progress	正在发生的罪案
+GFxUI/Tracking/CrimeInProgressComplete	GFxUI/Tracking		Crime in Progress Complete	正在发生的罪案已完成
+GFxUI/UI_MiscMovies/BroadcastJammerOff	GFxUI/UI_MiscMovies		Radio Broadcasts Resume	无线电广播已恢复
+GFxUI/UI_MiscMovies/BroadcastJammerOn	GFxUI/UI_MiscMovies		Jamming Radio Broadcasts	正在干扰无线电广播
+GFxUI/UI_MiscMovies/HQFiltermain	GFxUI/UI_MiscMovies		Modifying fingerprint filter	正在调整指纹筛选条件
+GFxUI/UI_MiscMovies/IceDensityMeter	GFxUI/UI_MiscMovies		Ice Density Meter	冰密度仪
+GFxUI/UI_MiscMovies/JammerSignalError	GFxUI/UI_MiscMovies		Lost Connection	连接丢失
+GFxUI/UI_MiscMovies/JammerSignalError2	GFxUI/UI_MiscMovies		No data available	无可用数据
+GFxUI/UI_MiscMovies/JammerSignalStrength	GFxUI/UI_MiscMovies		Jammer Signal Strength	干扰信号强度
+GFxUI/UI_MiscMovies/PenguinCode	GFxUI/UI_MiscMovies		Decrypting Penguin's Security Code	正在解密企鹅人的安全密码
+GFxUI/UI_MiscMovies/YoungFilterbody	GFxUI/UI_MiscMovies		Exclude matches older than 60 minutes based on degradation	根据降解程度，排除超过60分钟的匹配结果
+GFxUI/UI_MiscMovies/YoungFiltermain	GFxUI/UI_MiscMovies		Modifying fingerprint filter	正在调整指纹筛选条件
+GFxUI/UI_MiscMovies/ShockGlovesEnergyLevel0	GFxUI/UI_MiscMovies		Shock Gloves Energy - Cooldown	电击手套能量 - 冷却中
+GFxUI/UI_MiscMovies/ShockGlovesEnergyLevel1	GFxUI/UI_MiscMovies		Shock Gloves Energy - Low	电击手套能量 - 低
+GFxUI/UI_MiscMovies/ShockGlovesEnergyLevel2	GFxUI/UI_MiscMovies		Shock Gloves Energy - Medium	电击手套能量 - 中
+GFxUI/UI_MiscMovies/ShockGlovesEnergyLevel3	GFxUI/UI_MiscMovies		Shock Gloves Energy - High	电击手套能量 - 高
+GFxUI/UI_MiscMovies/ShockGlovesEnergyOvercharged	GFxUI/UI_MiscMovies		Shock Gloves Energy - Overcharged	电击手套能量 - 过度充能
+GFxUI/UI_MiscMovies/ShockGlovesEnergyOvercharge	GFxUI/UI_MiscMovies		Overcharge Energy - %d%	过度充能能量 - %d%
+GFxUI/UI_MiscMovies/DownloadingtoBatComputer	GFxUI/UI_MiscMovies		Downloading to Batcomputer…	正在下载到蝙蝠电脑……
+GFxUI/UI_MiscMovies/UploadingtoBatComputer	GFxUI/UI_MiscMovies		Uploading to Batcomputer…	正在上传到蝙蝠电脑……

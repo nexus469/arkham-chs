@@ -1,0 +1,282 @@
+id	scene	speaker	en	zh
+online/FRONTEND/GadgetHelp/BA_Back	FRONTEND/GadgetHelp		Back	返回
+online/FRONTEND/GadgetHelp/BA_Proceed	FRONTEND/GadgetHelp		Proceed	继续
+online/FRONTEND/GadgetHelp/BA_ProceedJammed	FRONTEND/GadgetHelp		Exit	退出
+online/FRONTEND/GadgetHelp/BA_Unzoom	FRONTEND/GadgetHelp		Return	返回
+online/FRONTEND/GadgetHelp/BroadcastAnalyserInUse	FRONTEND/GadgetHelp		Tune	调谐
+online/FRONTEND/GadgetHelp/EnterGrate	FRONTEND/GadgetHelp		Enter Grate	进入格栅
+online/FRONTEND/GadgetHelp/ExitGrate	FRONTEND/GadgetHelp		Exit Grate	离开格栅
+online/FRONTEND/GadgetHelp/GDRocketLauncherGadgetUse	FRONTEND/GadgetHelp		Fire	开火
+online/FRONTEND/GadgetHelp/GDScramblerDetonate	FRONTEND/GadgetHelp		Use Scrambler Attack	使用扰频器攻击
+online/FRONTEND/GadgetHelp/GDScramblerUse	FRONTEND/GadgetHelp		Place Scrambler	安放扰频器
+online/FRONTEND/GadgetHelp/GDThugHelicopterDetonate	FRONTEND/GadgetHelp		Detonate	引爆
+online/FRONTEND/GadgetHelp/GDThugUAVFire	FRONTEND/GadgetHelp		Fire	开火
+online/FRONTEND/GadgetHelp/Rbatarang	FRONTEND/GadgetHelp		Batarang	蝙蝠镖
+online/FRONTEND/GadgetHelp/RBatarang_ControllableBmClusterFire	FRONTEND/GadgetHelp		Throw Cluster Batarang	投掷集束蝙蝠镖
+online/FRONTEND/GadgetHelp/RBatarang_ControllableBmReverse	FRONTEND/GadgetHelp		Lock On Reverse Batarang Target	锁定回旋蝙蝠镖目标
+online/FRONTEND/GadgetHelp/RBatarang_ControllableBmReverseFire	FRONTEND/GadgetHelp		Throw Reverse Batarang	投掷回旋蝙蝠镖
+online/FRONTEND/GadgetHelp/RBatarang_ControllableRbReverseFire	FRONTEND/GadgetHelp		Throw Reverse Shuriken	投掷回旋手里剑
+online/FRONTEND/GadgetHelp/RBatarangAim	FRONTEND/GadgetHelp		Aim Batarang	瞄准蝙蝠镖
+online/FRONTEND/GadgetHelp/RbatarangC	FRONTEND/GadgetHelp		Cluster Batarang	集束蝙蝠镖
+online/FRONTEND/GadgetHelp/RBatarangCAim	FRONTEND/GadgetHelp		Aim Batarang	瞄准蝙蝠镖
+online/FRONTEND/GadgetHelp/RbatarangCAutolevel	FRONTEND/GadgetHelp		Auto Level	自动水平
+online/FRONTEND/GadgetHelp/RbatarangCBoost	FRONTEND/GadgetHelp		Boost	加速
+online/FRONTEND/GadgetHelp/RbatarangCBrake	FRONTEND/GadgetHelp		Brake	减速
+online/FRONTEND/GadgetHelp/RBatarangCSelect	FRONTEND/GadgetHelp		Select Cluster Batarang	选择集束蝙蝠镖
+online/FRONTEND/GadgetHelp/RBatarangCUse	FRONTEND/GadgetHelp		Throw Batarang	投掷蝙蝠镖
+online/FRONTEND/GadgetHelp/RbatarangCUTurn	FRONTEND/GadgetHelp		U-Turn	掉头
+online/FRONTEND/GadgetHelp/RBatarangNoTarget	FRONTEND/GadgetHelp		Find Batarang Target	寻找蝙蝠镖目标
+online/FRONTEND/GadgetHelp/RBatarangNwUse	FRONTEND/GadgetHelp		Throw Wing-Ding	投掷夜翼镖
+online/FRONTEND/GadgetHelp/RBatarangQuick	FRONTEND/GadgetHelp		Quickfire Batarang	速射蝙蝠镖
+online/FRONTEND/GadgetHelp/RBatarangRbCUse	FRONTEND/GadgetHelp		Throw Remote Control Shuriken	投掷遥控手里剑
+online/FRONTEND/GadgetHelp/RBatarangRbUse	FRONTEND/GadgetHelp		Throw Shuriken	投掷手里剑
+online/FRONTEND/GadgetHelp/Rbatarangs	FRONTEND/GadgetHelp		Batarangs	蝙蝠镖
+online/FRONTEND/GadgetHelp/RBatarangsAim	FRONTEND/GadgetHelp		Aim Batarangs	瞄准蝙蝠镖
+online/FRONTEND/GadgetHelp/RBatarangSelect	FRONTEND/GadgetHelp		Select Batarang	选择蝙蝠镖
+online/FRONTEND/GadgetHelp/RbatarangSonic	FRONTEND/GadgetHelp		Explosive Batarang	爆炸蝙蝠镖
+online/FRONTEND/GadgetHelp/RBatarangSonicAim	FRONTEND/GadgetHelp		Aim Explosive Batarang	瞄准爆炸蝙蝠镖
+online/FRONTEND/GadgetHelp/RBatarangSonicSelect	FRONTEND/GadgetHelp		Select Explosive Batarang	选择爆炸蝙蝠镖
+online/FRONTEND/GadgetHelp/RBatarangSonicUse	FRONTEND/GadgetHelp		Throw Explosive Batarang	投掷爆炸蝙蝠镖
+online/FRONTEND/GadgetHelp/RBatarangsSelect	FRONTEND/GadgetHelp		Select Batarangs	选择蝙蝠镖
+online/FRONTEND/GadgetHelp/RBatarangsUse	FRONTEND/GadgetHelp		Throw Batarangs	投掷蝙蝠镖
+online/FRONTEND/GadgetHelp/RBatarangUse	FRONTEND/GadgetHelp		Throw Batarang	投掷蝙蝠镖
+online/FRONTEND/GadgetHelp/RBatDistract	FRONTEND/GadgetHelp		Explosive Batarang	爆炸蝙蝠镖
+online/FRONTEND/GadgetHelp/RChatterTeethGadget	FRONTEND/GadgetHelp		Chattering Teeth	咔嗒假牙
+online/FRONTEND/GadgetHelp/RChatterTeethGadgetUse	FRONTEND/GadgetHelp		Throw Chattering Teeth	投掷咔嗒假牙
+online/FRONTEND/GadgetHelp/RCUavBoost	FRONTEND/GadgetHelp		Up	向上
+online/FRONTEND/GadgetHelp/RCUavBrake	FRONTEND/GadgetHelp		Down	向下
+online/FRONTEND/GadgetHelp/RGooSprayBm	FRONTEND/GadgetHelp		Explosive Gel	爆炸凝胶
+online/FRONTEND/GadgetHelp/RGooSprayBmAim	FRONTEND/GadgetHelp		Prepare Explosive Gel	准备爆炸凝胶
+online/FRONTEND/GadgetHelp/RGooSprayBmDetonate	FRONTEND/GadgetHelp		Detonate	引爆
+online/FRONTEND/GadgetHelp/RGooSprayBMQDetonate	FRONTEND/GadgetHelp		Quickfire Detonate	快速引爆
+online/FRONTEND/GadgetHelp/RGooSprayBmQuick	FRONTEND/GadgetHelp		Quickfire Explosive Gel	速射爆炸凝胶
+online/FRONTEND/GadgetHelp/RGooSprayBmSelect	FRONTEND/GadgetHelp		Select Explosive Gel	选择爆炸凝胶
+online/FRONTEND/GadgetHelp/RGooSprayBmUse	FRONTEND/GadgetHelp		Spray Explosive Gel	喷涂爆炸凝胶
+online/FRONTEND/GadgetHelp/RHarpoonGunBm	FRONTEND/GadgetHelp		Batclaw	蝙蝠爪
+online/FRONTEND/GadgetHelp/RHarpoonGunBmAim	FRONTEND/GadgetHelp		Aim Batclaw	瞄准蝙蝠爪
+online/FRONTEND/GadgetHelp/RHarpoonGunBmSelect	FRONTEND/GadgetHelp		Select Batclaw	选择蝙蝠爪
+online/FRONTEND/GadgetHelp/RHarpoonGunBmUse	FRONTEND/GadgetHelp		Fire Batclaw	发射蝙蝠爪
+online/FRONTEND/GadgetHelp/RHarpoonGunLv2	FRONTEND/GadgetHelp		Ultra Batclaw	强力蝙蝠爪
+online/FRONTEND/GadgetHelp/RHarpoonGunNw	FRONTEND/GadgetHelp		Batclaw	蝙蝠爪
+online/FRONTEND/GadgetHelp/RHarpoonGunNwAim	FRONTEND/GadgetHelp		Aim Batclaw	瞄准蝙蝠爪
+online/FRONTEND/GadgetHelp/RHarpoonGunNwUse	FRONTEND/GadgetHelp		Fire Batclaw	发射蝙蝠爪
+online/FRONTEND/GadgetHelp/RHarpoonGunQuick	FRONTEND/GadgetHelp		Quickfire Batclaw	速射蝙蝠爪
+online/FRONTEND/GadgetHelp/Rinvestigate	FRONTEND/GadgetHelp		(Tap) Detective Vision	（按一下）侦探模式
+online/FRONTEND/GadgetHelp/RJammerGadgetBm	FRONTEND/GadgetHelp		Jammer Gadget	干扰装置
+online/FRONTEND/GadgetHelp/RJammerGadgetBmDetonateMine	FRONTEND/GadgetHelp		Detonate Mine	引爆地雷
+online/FRONTEND/GadgetHelp/RJammerGadgetBmDisableWeapon	FRONTEND/GadgetHelp		Disable Weapon	使武器失效
+online/FRONTEND/GadgetHelp/RJammerGadgetBmDisarmMine	FRONTEND/GadgetHelp		Disarm Mine	拆除地雷
+online/FRONTEND/GadgetHelp/RJokerGlasses	FRONTEND/GadgetHelp		Joker Glasses	小丑眼镜
+online/FRONTEND/GadgetHelp/RJokerGlassesUse	FRONTEND/GadgetHelp		Use Joker glasses	使用小丑眼镜
+online/FRONTEND/GadgetHelp/RJokerGun	FRONTEND/GadgetHelp		Gun	手枪
+online/FRONTEND/GadgetHelp/RJokerGunUse	FRONTEND/GadgetHelp		Fire Gun	手枪射击
+online/FRONTEND/GadgetHelp/RLineLauncherBm	FRONTEND/GadgetHelp		Line Launcher	绳索发射器
+online/FRONTEND/GadgetHelp/RLineLauncherBmAim	FRONTEND/GadgetHelp		Aim Line Launcher	瞄准绳索发射器
+online/FRONTEND/GadgetHelp/RLineLauncherBmSelect	FRONTEND/GadgetHelp		Select Line Launcher	选择绳索发射器
+online/FRONTEND/GadgetHelp/RLineLauncherBmUse	FRONTEND/GadgetHelp		Fire Line Launcher	发射绳索发射器
+online/FRONTEND/GadgetHelp/RLineLauncherGrab	FRONTEND/GadgetHelp		Grab & Takedown	抓住并击倒
+online/FRONTEND/GadgetHelp/RLineLauncherNw	FRONTEND/GadgetHelp		Line Launcher	绳索发射器
+online/FRONTEND/GadgetHelp/RLineLauncherNwAim	FRONTEND/GadgetHelp		Aim Line Launcher	瞄准绳索发射器
+online/FRONTEND/GadgetHelp/RLineLauncherNwUse	FRONTEND/GadgetHelp		Fire Line Launcher	发射绳索发射器
+online/FRONTEND/GadgetHelp/RLineLauncherTightRope	FRONTEND/GadgetHelp		Wire Walk	走钢索
+online/FRONTEND/GadgetHelp/RMagneticBlastBeginAdjustValues	FRONTEND/GadgetHelp		Activate the Electrical Field	启动电场
+online/FRONTEND/GadgetHelp/RMagneticBlastBm	FRONTEND/GadgetHelp		Remote Electrical Charge	遥控电荷枪
+online/FRONTEND/GadgetHelp/RMagneticBlastBmAim	FRONTEND/GadgetHelp		Aim Remote Electrical Charge	瞄准遥控电荷枪
+online/FRONTEND/GadgetHelp/RMagneticBlastBmCloseDoor	FRONTEND/GadgetHelp		Lower Shutter	放下卷帘门
+online/FRONTEND/GadgetHelp/RMagneticBlastBmConfirm	FRONTEND/GadgetHelp		Confirm	确认
+online/FRONTEND/GadgetHelp/RMagneticBlastBmFuseBox	FRONTEND/GadgetHelp		Overload Fuse Box	使保险丝盒过载
+online/FRONTEND/GadgetHelp/RMagneticBlastBmLowerLift	FRONTEND/GadgetHelp		Lower Elevator	降下电梯
+online/FRONTEND/GadgetHelp/RMagneticBlastBmOpenDoor	FRONTEND/GadgetHelp		Raise Shutter	升起卷帘门
+online/FRONTEND/GadgetHelp/RMagneticBlastBmQuick	FRONTEND/GadgetHelp		Quickfire Electrical Charge	速射遥控电荷
+online/FRONTEND/GadgetHelp/RMagneticBlastBmRaiseLift	FRONTEND/GadgetHelp		Raise Elevator	升起电梯
+online/FRONTEND/GadgetHelp/RMagneticBlastBmRepulse	FRONTEND/GadgetHelp		Fire Remote Electrical Charge	发射遥控电荷
+online/FRONTEND/GadgetHelp/RMagneticBlastBmSelect	FRONTEND/GadgetHelp		Select Remote Electrical Charge	选择遥控电荷枪
+online/FRONTEND/GadgetHelp/RMagneticBlastBmShockEnemy	FRONTEND/GadgetHelp		Shock Enemy	电击敌人
+online/FRONTEND/GadgetHelp/RMagneticBlastBmUse	FRONTEND/GadgetHelp		Fire Remote Electrical Charge	发射遥控电荷
+online/FRONTEND/GadgetHelp/RNightwingSticks	FRONTEND/GadgetHelp		Electrical Blast	电流冲击
+online/FRONTEND/GadgetHelp/RNightwingSticksAim	FRONTEND/GadgetHelp		Ready EM Blast	准备电流冲击
+online/FRONTEND/GadgetHelp/RNightwingSticksBounceThrow	FRONTEND/GadgetHelp		Escrima Stick	短棍
+online/FRONTEND/GadgetHelp/RNightwingSticksBounceThrowAim	FRONTEND/GadgetHelp		Aim Escrima Stick	瞄准短棍
+online/FRONTEND/GadgetHelp/RNightwingSticksBounceThrowUse	FRONTEND/GadgetHelp		Ricochet Throw	弹射投掷
+online/FRONTEND/GadgetHelp/RNightwingSticksUse	FRONTEND/GadgetHelp		Trigger EM Blast	触发电流冲击
+online/FRONTEND/GadgetHelp/RNightwingWristDartAim	FRONTEND/GadgetHelp		Aim Wrist Dart	瞄准腕镖
+online/FRONTEND/GadgetHelp/RNightwingWristDartUse	FRONTEND/GadgetHelp		Fire Wrist Dart	发射腕镖
+online/FRONTEND/GadgetHelp/RResonatorTunerBm	FRONTEND/GadgetHelp		Cryptographic Sequencer	密码序列器
+online/FRONTEND/GadgetHelp/RResonatorTunerBmAim	FRONTEND/GadgetHelp		Prepare Cryptographic Sequencer	准备密码序列器
+online/FRONTEND/GadgetHelp/RResonatorTunerBmHack	FRONTEND/GadgetHelp		Hack Device	入侵装置
+online/FRONTEND/GadgetHelp/RResonatorTunerBmNoTarget	FRONTEND/GadgetHelp		Target electronic Security Consoles with Cryptographic Sequencer to hack the device	把密码序列器对准电子安保控制台，即可入侵该装置
+online/FRONTEND/GadgetHelp/RResonatorTunerBmSelect	FRONTEND/GadgetHelp		Select Cryptographic Sequencer	选择密码序列器
+online/FRONTEND/GadgetHelp/RResonatorTunerBmUse	FRONTEND/GadgetHelp		Use Cryptographic Sequencer	使用密码序列器
+online/FRONTEND/GadgetHelp/RResonatorTunerNoTarget	FRONTEND/GadgetHelp		Locate Cryptographic Sequencer Target	寻找密码序列器目标
+online/FRONTEND/GadgetHelp/RRobinBatClawUse	FRONTEND/GadgetHelp		Zip Kick	飞索踢
+online/FRONTEND/GadgetHelp/RRobinBlowDart	FRONTEND/GadgetHelp		Wrist Dart	腕镖
+online/FRONTEND/GadgetHelp/RRobinBlowDartAim	FRONTEND/GadgetHelp		Aim Wrist Dart	瞄准腕镖
+online/FRONTEND/GadgetHelp/RRobinBlowDartUse	FRONTEND/GadgetHelp		Fire Dart	发射腕镖
+online/FRONTEND/GadgetHelp/RRobinStaffShieldBash	FRONTEND/GadgetHelp		Shield Bash	盾牌猛击
+online/FRONTEND/GadgetHelp/RRobinStickyBombDetonate	FRONTEND/GadgetHelp		Detonate Snap-Flash	引爆闪光贴片
+online/FRONTEND/GadgetHelp/RRobinStickyBombUse	FRONTEND/GadgetHelp		Place Snap-Flash	安放闪光贴片
+online/FRONTEND/GadgetHelp/RSmokeBombBm	FRONTEND/GadgetHelp		Smoke Pellet	烟雾弹
+online/FRONTEND/GadgetHelp/RSmokeBombBmAim	FRONTEND/GadgetHelp		Ready Smoke Pellet	准备烟雾弹
+online/FRONTEND/GadgetHelp/RSmokeBombBmDrop	FRONTEND/GadgetHelp		Drop Smoke Pellet	丢下烟雾弹
+online/FRONTEND/GadgetHelp/RSmokeBombBmSelect	FRONTEND/GadgetHelp		Select Smoke Pellet	选择烟雾弹
+online/FRONTEND/GadgetHelp/RSmokeBombBmUse	FRONTEND/GadgetHelp		Throw Smoke Pellet	投掷烟雾弹
+online/FRONTEND/GadgetHelp/RSmokeBombEscape	FRONTEND/GadgetHelp		(x2) Smoke Pellet Escape	(x2) 烟雾弹脱身
+online/FRONTEND/GadgetHelp/RSwordRasUse	FRONTEND/GadgetHelp		Throw Sword	投掷剑
+online/GFxUI/Gadgets/Bolas_Desc_1	GFxUI/Gadgets		A projectile weapon used to knock down enemies. In combat use the Quickfire controls to unleash 3 rapid fire Bolas at a time without losing your combo.	用来打倒敌人的投掷武器。战斗中使用速射操作，可以一次快速掷出3副流星索，而且不会中断连击。
+online/GFxUI/Gadgets/Bolas_Title_1	GFxUI/Gadgets		Bolas	流星索
+online/GFxUI/Gadgets/Caltrops_Desc_1	GFxUI/Gadgets		An anti-personnel device used to leave traps for unsuspecting enemies. Anyone walking over the Caltrops will be tripped up and fall to the ground.	反人员装置，用来给毫无防备的敌人布下陷阱。走过地刺的人都会被绊倒在地。
+online/GFxUI/Gadgets/Caltrops_Title_1	GFxUI/Gadgets		Caltrops	地刺
+online/GFxUI/Gadgets/ContinuePrompt	GFxUI/Gadgets		Continue	继续
+online/GFxUI/Gadgets/ControlBatarang_Desc_1	GFxUI/Gadgets		Batarang that can be steered in flight	飞行途中可以操控方向的蝙蝠镖
+online/GFxUI/Gadgets/ControlBatarang_Title_1	GFxUI/Gadgets		Cluster Batarang	集束蝙蝠镖
+online/GFxUI/Gadgets/DoubleLineLauncher_Desc_1	GFxUI/Gadgets		Allows rapid movement between two horizontal points. Can be redeployed while riding to change direction without touching the ground.	可以在两个水平点之间快速移动。滑行途中可以再次发射，不落地就改变方向。
+online/GFxUI/Gadgets/DoubleLineLauncher_Title_1	GFxUI/Gadgets		Line Launcher	绳索发射器
+online/GFxUI/Gadgets/Freeze_Gun_Jammer	GFxUI/Gadgets		Disruptor: Freeze Override	干扰器：急冻枪覆写
+online/GFxUI/Gadgets/Freeze_Gun_Jammer1	GFxUI/Gadgets		Used to remotely disable custom designed Freeze Gun weaponry. Must be activated in close proximity of target.	用来远程使特制的急冻枪失效。必须在目标近处启动。
+online/GFxUI/Gadgets/FreezeBlast_Desc_1	GFxUI/Gadgets		High-powered sub-zero temperature projectile which detonates on impact. Used to solidify water or temporarily incapacitate assailants.	强力的超低温投射物，撞击时引爆。可以冻结水面，或使袭击者暂时失去行动能力。
+online/GFxUI/Gadgets/FreezeBlast_Title_1	GFxUI/Gadgets		Freeze Blast	冰冻弹
+online/GFxUI/Gadgets/FreezeClusterGrenade	GFxUI/Gadgets		Freeze Cluster Grenade	冰冻集束弹
+online/GFxUI/Gadgets/FreezeClusterGrenade1	GFxUI/Gadgets		Creates a large freeze blast explosion capable of freezing multiple enemies to the ground at once. Trapped enemies are free to move their torsos and can still attack.	制造大范围的冰冻爆炸，能一次把多名敌人冻在地上。被困住的敌人上身仍能活动，也仍能攻击。
+online/GFxUI/Gadgets/GrappleBoost_Desc_1	GFxUI/Gadgets		Boosts the speed of the grapple, launching you high into the air above the target point, allowing movement across the entire city without touching the ground.	提升抓钩的速度，把你高高弹射到目标点上空，不用落地就能穿越整座城市。
+online/GFxUI/Gadgets/GrappleBoost_Title_1	GFxUI/Gadgets		Prototype Grapnel Boost	抓钩加速原型
+online/GFxUI/Gadgets/JammerMineDetonation	GFxUI/Gadgets		Disruptor: Mine Detonator	干扰器：地雷引爆器
+online/GFxUI/Gadgets/JammerMineDetonation1	GFxUI/Gadgets		Remotely detonates mines to knock down nearby enemies or to access areas and locate Riddler trophies. The Disruptor device can only be used 2 times before a recharge period is required.	远程引爆地雷，打倒附近的敌人，或进入新区域、寻找谜语人奖杯。干扰器只能使用2次，之后需要充能。
+online/GFxUI/Gadgets/JokerGun_Title_1	GFxUI/Gadgets		Gun	手枪
+online/GFxUI/Gadgets/JokerSpecs_Title_1	GFxUI/Gadgets		Specs	眼镜
+online/GFxUI/Gadgets/JokerTeeth_Title_1	GFxUI/Gadgets		Teeth	假牙
+online/GFxUI/Gadgets/LineLaunch_Title	GFxUI/Gadgets		Line Launch	绳索发射
+online/GFxUI/Gadgets/Magnetic_Field_Amplifier1	GFxUI/Gadgets		Deploys a high current charge to power generators and electromagnets. Can be fired at enemies to administer a localized non-lethal electric shock.	发射高强度电流的电荷，为发电机和电磁铁供电。也可以射向敌人，施加局部的非致命电击。
+online/GFxUI/Gadgets/Magnetic_Field_Amplifier1_Title	GFxUI/Gadgets		Remote Electrical Charge	遥控电荷枪
+online/GFxUI/Gadgets/Resonator_Stats_1	GFxUI/Gadgets		Hacks into computer terminals to override municipal security protocols.	入侵电脑终端，绕过市政安保协议。
+online/GFxUI/Gadgets/Resonator_Title_1	GFxUI/Gadgets		Cryptographic Sequencer	密码序列器
+online/GFxUI/Gadgets/ResonatorUp_Desc_1	GFxUI/Gadgets		Tyger protocols added allowing access into secure Tyger facility areas.	已加入TYGER协议，可以进入TYGER安保设施区域。
+online/GFxUI/Gadgets/ResonatorUp_Title_1	GFxUI/Gadgets		Cryptographic Sequencer Upgrade	密码序列器升级
+online/GFxUI/Gadgets/ReverseBatarang	GFxUI/Gadgets		Reverse Batarang	回旋蝙蝠镖
+online/GFxUI/Gadgets/ReverseBatarang1	GFxUI/Gadgets		Pre-programmed Remote Batarang that loops back on itself to hit an enemy from behind, leaving them dazed and confused.	预设程序的遥控蝙蝠镖，会绕回来从背后击中敌人，让他们晕头转向。
+online/GFxUI/Gadgets/Statistics	GFxUI/Gadgets		STATISTICS:	统计数据：
+online/GFxUI/GadgetSelect/DashUpgrade_0	GFxUI/GadgetSelect		Dash Upgrade 1	冲刺升级1
+online/GFxUI/GadgetSelect/DashUpgrade_1	GFxUI/GadgetSelect		Dash Upgrade 2	冲刺升级2
+online/GFxUI/GadgetSelect/DashUpgrade_2	GFxUI/GadgetSelect		Dash Upgrade 3	冲刺升级3
+online/GFxUI/GadgetSelect/GDScramblerGadget	GFxUI/GadgetSelect		Scrambler	扰频器
+online/GFxUI/GadgetSelect/GDThugRCHelicopter1	GFxUI/GadgetSelect		RC Airship Bomb v1: Standard	遥控飞艇炸弹v1：标准
+online/GFxUI/GadgetSelect/GDThugRCHelicopter2	GFxUI/GadgetSelect		RC Airship Bomb v2: Focused	遥控飞艇炸弹v2：集中
+online/GFxUI/GadgetSelect/GDThugRCHelicopter3	GFxUI/GadgetSelect		RC Airship Bomb v3: Bigger Bang	遥控飞艇炸弹v3：更大爆炸
+online/GFxUI/GadgetSelect/GDThugRCHelicopter4	GFxUI/GadgetSelect		RC Airship Bomb v4: Endurance	遥控飞艇炸弹v4：续航
+online/GFxUI/GadgetSelect/GDThugRCHelicopter5	GFxUI/GadgetSelect		RC Airship Bomb v5: Stun	遥控飞艇炸弹v5：击晕
+online/GFxUI/GadgetSelect/GDThugSurpriseYoureDead1	GFxUI/GadgetSelect		Surprise, You're Dead! v1: Standard	惊喜！你死了！v1：标准
+online/GFxUI/GadgetSelect/GDThugSurpriseYoureDead2	GFxUI/GadgetSelect		Surprise, You're Dead! v2: Focused	惊喜！你死了！v2：集中
+online/GFxUI/GadgetSelect/GDThugSurpriseYoureDead3	GFxUI/GadgetSelect		Surprise, You're Dead! v3: Flash	惊喜！你死了！v3：闪光
+online/GFxUI/GadgetSelect/GDThugSurpriseYoureDead4	GFxUI/GadgetSelect		Surprise, You're Dead! v4: Stun	惊喜！你死了！v4：击晕
+online/GFxUI/GadgetSelect/GDThugSurpriseYoureDead5	GFxUI/GadgetSelect		Surprise, You're Dead! v5: Bigger Bang	惊喜！你死了！v5：更大爆炸
+online/GFxUI/GadgetSelect/GDThugUAV1	GFxUI/GadgetSelect		UAV v1: Standard	无人机v1：标准
+online/GFxUI/GadgetSelect/GDThugUAV2	GFxUI/GadgetSelect		UAV v2: Fire Faster	无人机v2：更快开火
+online/GFxUI/GadgetSelect/GDThugUAV3	GFxUI/GadgetSelect		UAV v3: Range-Find Faster	无人机v3：更快测距
+online/GFxUI/GadgetSelect/GDThugUAV4	GFxUI/GadgetSelect		UAV v4: Bigger Bang	无人机v4：更大爆炸
+online/GFxUI/GadgetSelect/GDThugUAV5	GFxUI/GadgetSelect		UAV v5: Faster Rockets	无人机v5：更快火箭弹
+online/GFxUI/GadgetSelect/GDThugUltrasonicPulse1	GFxUI/GadgetSelect		Ultrasonic Pulse - Balanced	超声波脉冲 - 均衡
+online/GFxUI/GadgetSelect/GDThugUltrasonicPulse2	GFxUI/GadgetSelect		Ultrasonic Pulse - Speed	超声波脉冲 - 速度
+online/GFxUI/GadgetSelect/GDThugUltrasonicPulse3	GFxUI/GadgetSelect		Ultrasonic Pulse - Increased Radius	超声波脉冲 - 扩大范围
+online/GFxUI/GadgetSelect/GDThugUltrasonicPulse4	GFxUI/GadgetSelect		Ultrasonic Pulse - Heavy Stun	超声波脉冲 - 强力击晕
+online/GFxUI/GadgetSelect/GDThugUltrasonicPulse5	GFxUI/GadgetSelect		Ultrasonic Pulse - Massive Damage	超声波脉冲 - 巨大伤害
+online/GFxUI/GadgetSelect/GDThugUltrasonicPulse6	GFxUI/GadgetSelect		Ultrasonic Pulse - Quick-Draw	超声波脉冲 - 快速拔出
+online/GFxUI/GadgetSelect/LoadoutSlot	GFxUI/GadgetSelect		Extra Loadout Slot	额外配装栏位
+online/GFxUI/GadgetSelect/RAssaultRifle01Tg	GFxUI/GadgetSelect		Assault Rifle	突击步枪
+online/GFxUI/GadgetSelect/RAssaultRifle01Tg_Upgrade1	GFxUI/GadgetSelect		Stock Upgrade	枪托升级
+online/GFxUI/GadgetSelect/RAssaultRifle01Tg_Upgrade2	GFxUI/GadgetSelect		Grip Upgrade	握把升级
+online/GFxUI/GadgetSelect/RAssaultRifle01Tg_Upgrade3	GFxUI/GadgetSelect		Magazine Upgrade	弹匣升级
+online/GFxUI/GadgetSelect/RAssaultRifle02Tg	GFxUI/GadgetSelect		Battle Rifle	战斗步枪
+online/GFxUI/GadgetSelect/RAssaultRifle02Tg_Upgrade1	GFxUI/GadgetSelect		Stock Upgrade	枪托升级
+online/GFxUI/GadgetSelect/RAssaultRifle02Tg_Upgrade2	GFxUI/GadgetSelect		Grip Upgrade	握把升级
+online/GFxUI/GadgetSelect/RAssaultRifle02Tg_Upgrade3	GFxUI/GadgetSelect		Magazine Upgrade	弹匣升级
+online/GFxUI/GadgetSelect/RAssaultRifle03Tg	GFxUI/GadgetSelect		Light Machine Gun	轻机枪
+online/GFxUI/GadgetSelect/RAssaultRifle03Tg_Upgrade1	GFxUI/GadgetSelect		Stock Upgrade	枪托升级
+online/GFxUI/GadgetSelect/RAssaultRifle03Tg_Upgrade2	GFxUI/GadgetSelect		Grip Upgrade	握把升级
+online/GFxUI/GadgetSelect/RAssaultRifle03Tg_Upgrade3	GFxUI/GadgetSelect		Magazine Upgrade	弹匣升级
+online/GFxUI/GadgetSelect/RAssaultRifleTg	GFxUI/GadgetSelect		Assault Rifle	突击步枪
+online/GFxUI/GadgetSelect/Rbatarang_Controllable	GFxUI/GadgetSelect		Cluster Batarang	集束蝙蝠镖
+online/GFxUI/GadgetSelect/Rbatarang_ControllableTut	GFxUI/GadgetSelect		Cluster Batarang	集束蝙蝠镖
+online/GFxUI/GadgetSelect/RbatarangBm	GFxUI/GadgetSelect		Batarang	蝙蝠镖
+online/GFxUI/GadgetSelect/RBatarangNw	GFxUI/GadgetSelect		Wing-Ding	夜翼镖
+online/GFxUI/GadgetSelect/RBatarangRb	GFxUI/GadgetSelect		Shuriken	手里剑
+online/GFxUI/GadgetSelect/RBatarangRb_Controllable	GFxUI/GadgetSelect		Remote Controlled Shuriken	遥控手里剑
+online/GFxUI/GadgetSelect/RBatDistract	GFxUI/GadgetSelect		Explosive Batarang	爆炸蝙蝠镖
+online/GFxUI/GadgetSelect/RCwBolas	GFxUI/GadgetSelect		Bolas	流星索
+online/GFxUI/GadgetSelect/RCwBullWhip	GFxUI/GadgetSelect		Whip	长鞭
+online/GFxUI/GadgetSelect/RCwCaltrops	GFxUI/GadgetSelect		Caltrops	地刺
+online/GFxUI/GadgetSelect/RDeathBlossomTG	GFxUI/GadgetSelect		Death Blossom	死亡之花
+online/GFxUI/GadgetSelect/RDualWield01Tg	GFxUI/GadgetSelect		Dual Wield Nailguns v1	双持钉枪v1
+online/GFxUI/GadgetSelect/RDualWield02Tg	GFxUI/GadgetSelect		Dual Wield Nailguns v2	双持钉枪v2
+online/GFxUI/GadgetSelect/RDualWield03Tg	GFxUI/GadgetSelect		Dual Wield Nailguns v3	双持钉枪v3
+online/GFxUI/GadgetSelect/RDualWield04Tg	GFxUI/GadgetSelect		Dual Wield Nailguns v4	双持钉枪v4
+online/GFxUI/GadgetSelect/RDualWield05Tg	GFxUI/GadgetSelect		Dual Wield Nailguns v5	双持钉枪v5
+online/GFxUI/GadgetSelect/RDualWield06Tg	GFxUI/GadgetSelect		Dual Wield - Quick-Draw	双持 - 快速拔出
+online/GFxUI/GadgetSelect/RFreezeClusterGrenadeBm	GFxUI/GadgetSelect		Freeze Cluster Grenade	冰冻集束弹
+online/GFxUI/GadgetSelect/RFreezeGunJammerBm	GFxUI/GadgetSelect		Disruptor: Freeze Override	干扰器：急冻枪覆写
+online/GFxUI/GadgetSelect/RFreezeSprayBm	GFxUI/GadgetSelect		Freeze Blast	冰冻弹
+online/GFxUI/GadgetSelect/RGooSprayBm	GFxUI/GadgetSelect		Explosive Gel	爆炸凝胶
+online/GFxUI/GadgetSelect/RGooSprayRb	GFxUI/GadgetSelect		Explosive Gel	爆炸凝胶
+online/GFxUI/GadgetSelect/RGrenadeTg	GFxUI/GadgetSelect		Grenade	手榴弹
+online/GFxUI/GadgetSelect/RHarpoonGunBm	GFxUI/GadgetSelect		Batclaw	蝙蝠爪
+online/GFxUI/GadgetSelect/RHarpoonGunLv2	GFxUI/GadgetSelect		Ultra Batclaw	强力蝙蝠爪
+online/GFxUI/GadgetSelect/RJammerGadgetBm	GFxUI/GadgetSelect		Disruptor	干扰器
+online/GFxUI/GadgetSelect/RJammerTg	GFxUI/GadgetSelect		Jammer	信号干扰器
+online/GFxUI/GadgetSelect/RJokerGunTg	GFxUI/GadgetSelect		Joker's Revolver	小丑的左轮手枪
+online/GFxUI/GadgetSelect/RLineLauncherBm	GFxUI/GadgetSelect		Line Launcher	绳索发射器
+online/GFxUI/GadgetSelect/RMagneticBlastBm	GFxUI/GadgetSelect		Remote Electrical Charge	遥控电荷枪
+online/GFxUI/GadgetSelect/RMagneticBlastLv2	GFxUI/GadgetSelect		Remote Electrical Charge	遥控电荷枪
+online/GFxUI/GadgetSelect/RMineTg	GFxUI/GadgetSelect		Mine	地雷
+online/GFxUI/GadgetSelect/RNightwingSticks	GFxUI/GadgetSelect		Electrical Blast	电流冲击
+online/GFxUI/GadgetSelect/RNightwingSticksBounceThrow	GFxUI/GadgetSelect		Escrima Stick	短棍
+online/GFxUI/GadgetSelect/RNightwingWristDart	GFxUI/GadgetSelect		Wrist Dart	腕镖
+online/GFxUI/GadgetSelect/RResonatorTunerBm	GFxUI/GadgetSelect		Cryptographic Sequencer	密码序列器
+online/GFxUI/GadgetSelect/RRobinBatClaw	GFxUI/GadgetSelect		Zip Kick	飞索踢
+online/GFxUI/GadgetSelect/RRobinBlowDart	GFxUI/GadgetSelect		Wrist Dart	腕镖
+online/GFxUI/GadgetSelect/RRobinStaffShield	GFxUI/GadgetSelect		Bullet Shield	防弹盾
+online/GFxUI/GadgetSelect/RRobinStickyBomb	GFxUI/GadgetSelect		Snap-Flash	闪光贴片
+online/GFxUI/GadgetSelect/RRocketLauncher01Tg	GFxUI/GadgetSelect		Rocket Launcher	火箭发射器
+online/GFxUI/GadgetSelect/RShotgun01Tg	GFxUI/GadgetSelect		Automatic Shotgun	自动霰弹枪
+online/GFxUI/GadgetSelect/RShotgun01Tg_Upgrade1	GFxUI/GadgetSelect		Stock Upgrade	枪托升级
+online/GFxUI/GadgetSelect/RShotgun01Tg_Upgrade2	GFxUI/GadgetSelect		Grip Upgrade	握把升级
+online/GFxUI/GadgetSelect/RShotgun01Tg_Upgrade3	GFxUI/GadgetSelect		Magazine Upgrade	弹匣升级
+online/GFxUI/GadgetSelect/RShotgun02Tg	GFxUI/GadgetSelect		Pump-Action Shotgun	泵动式霰弹枪
+online/GFxUI/GadgetSelect/RShotgun02Tg_Upgrade1	GFxUI/GadgetSelect		Stock Upgrade	枪托升级
+online/GFxUI/GadgetSelect/RShotgun02Tg_Upgrade2	GFxUI/GadgetSelect		Grip Upgrade	握把升级
+online/GFxUI/GadgetSelect/RShotgun02Tg_Upgrade3	GFxUI/GadgetSelect		Magazine Upgrade	弹匣升级
+online/GFxUI/GadgetSelect/RShotgun03Tg	GFxUI/GadgetSelect		Sawn-Off Shotgun	短管霰弹枪
+online/GFxUI/GadgetSelect/RShotgun03Tg_Upgrade1	GFxUI/GadgetSelect		Stock Upgrade	枪托升级
+online/GFxUI/GadgetSelect/RShotgun03Tg_Upgrade2	GFxUI/GadgetSelect		Grip Upgrade	握把升级
+online/GFxUI/GadgetSelect/RShotgun03Tg_Upgrade3	GFxUI/GadgetSelect		Magazine Upgrade	弹匣升级
+online/GFxUI/GadgetSelect/RShotgunTg	GFxUI/GadgetSelect		Shotgun	霰弹枪
+online/GFxUI/GadgetSelect/RSideArm01TG	GFxUI/GadgetSelect		Backup Sidearm	备用随身手枪
+online/GFxUI/GadgetSelect/RSMG01Tg	GFxUI/GadgetSelect		SMG 01	冲锋枪01
+online/GFxUI/GadgetSelect/RSMG01Tg_Upgrade1	GFxUI/GadgetSelect		Grip Upgrade	握把升级
+online/GFxUI/GadgetSelect/RSMG01Tg_Upgrade2	GFxUI/GadgetSelect		Magazine Upgrade	弹匣升级
+online/GFxUI/GadgetSelect/RSMG01Tg_Upgrade3	GFxUI/GadgetSelect		Stock Upgrade	枪托升级
+online/GFxUI/GadgetSelect/RSMG02Tg	GFxUI/GadgetSelect		SMG 02	冲锋枪02
+online/GFxUI/GadgetSelect/RSMG02Tg_Upgrade1	GFxUI/GadgetSelect		Grip Upgrade	握把升级
+online/GFxUI/GadgetSelect/RSMG02Tg_Upgrade2	GFxUI/GadgetSelect		Magazine Upgrade	弹匣升级
+online/GFxUI/GadgetSelect/RSMG02Tg_Upgrade3	GFxUI/GadgetSelect		Stock Upgrade	枪托升级
+online/GFxUI/GadgetSelect/RSmokeBombBm	GFxUI/GadgetSelect		Smoke Pellet	烟雾弹
+online/GFxUI/GadgetSelect/RSniper01Tg	GFxUI/GadgetSelect		Sniper 01	狙击步枪01
+online/GFxUI/GadgetSelect/RSniper01Tg_Upgrade1	GFxUI/GadgetSelect		Magazine Upgrade	弹匣升级
+online/GFxUI/GadgetSelect/RSniper01Tg_Upgrade2	GFxUI/GadgetSelect		Stock Upgrade	枪托升级
+online/GFxUI/GadgetSelect/RSniper01Tg_Upgrade3	GFxUI/GadgetSelect		Grip Upgrade	握把升级
+online/GFxUI/GadgetSelect/RSniper02Tg	GFxUI/GadgetSelect		Sniper 02	狙击步枪02
+online/GFxUI/GadgetSelect/RSniper02Tg_Upgrade1	GFxUI/GadgetSelect		Magazine Upgrade	弹匣升级
+online/GFxUI/GadgetSelect/RSniper02Tg_Upgrade2	GFxUI/GadgetSelect		Stock Upgrade	枪托升级
+online/GFxUI/GadgetSelect/RSniper02Tg_Upgrade3	GFxUI/GadgetSelect		Grip Upgrade	握把升级
+online/GFxUI/GadgetSelect/RSyringeLauncher01Tg	GFxUI/GadgetSelect		Syringe Launcher	注射器发射器
+online/GFxUI/GadgetSelect/RTacticalDart01Tg	GFxUI/GadgetSelect		Tactical Dart v1	战术飞镖v1
+online/GFxUI/GadgetSelect/RTacticalDart02Tg	GFxUI/GadgetSelect		Tactical Dart v2	战术飞镖v2
+online/GFxUI/GadgetSelect/RTacticalDart03Tg	GFxUI/GadgetSelect		Tactical Dart v3	战术飞镖v3
+online/GFxUI/GadgetSelect/RTacticalDart04Tg	GFxUI/GadgetSelect		Tactical Dart v4	战术飞镖v4
+online/GFxUI/GadgetSelect/RTacticalDart05Tg	GFxUI/GadgetSelect		Tactical Dart v5	战术飞镖v5
+online/GFxUI/GadgetSelect/RTacticalDart06Tg	GFxUI/GadgetSelect		Tactical Dart - Quick-Draw	战术飞镖 - 快速拔出
+online/GFxUI/GadgetSelect/RThermalGogglesHe	GFxUI/GadgetSelect		Hero Mode	英雄模式
+online/GFxUI/GadgetSelect/RThermalGogglesTg	GFxUI/GadgetSelect		Enhanced Vision	增强视野
+online/GFxUI/GadgetSelect/RThermalGogglesTg_0	GFxUI/GadgetSelect		Enhanced Vision	增强视野
+online/GFxUI/GadgetSelect/RThermalGogglesTg_1	GFxUI/GadgetSelect		Enhanced Vision	增强视野
+online/GFxUI/GadgetSelect/RThermalGogglesTg_2	GFxUI/GadgetSelect		Enhanced Vision Level 2	增强视野2级
+online/GFxUI/GadgetSelect/RThermalGogglesTg_3	GFxUI/GadgetSelect		Enhanced Vision Level 3	增强视野3级
+online/GFxUI/GadgetSelect/RThermalGogglesTg_4	GFxUI/GadgetSelect		Enhanced Vision Level 4	增强视野4级
+online/GFxUI/GadgetSelect/RThermalGogglesTg_5	GFxUI/GadgetSelect		Enhanced Vision Level 5	增强视野5级

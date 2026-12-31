@@ -1,0 +1,267 @@
+# 各作的地点层级。build.py 的 ptree() 读它。每行两格一层：
+#   L:编号 = 地图文件里 LevelDesc 的关卡名；M:编号 = 地图界面上的名字；O:编号 = MapLoc；K:编号 = 其他。中文英文都从那一行取
+#   =中文 = 译名表里的地名（这一作去过的）；“……” = 本站写的归类，游戏里没有这个名字；*前缀 = 这个前缀的房间全部展开（通风管、凹室、和上一层或别处已单列的同名的不要）；级别写“又称”= 上一层那处的另一个叫法
+#   后面 | 级别。哪栋楼在哪一区：编号里写着的照编号，其余查过攻略和界面原文；查不到的放最后“没写明在哪一片”，没列到的专名也自动放那里
+## asylum
+M:Overworld | 岛
+  =阿卡姆疯人院 | 建筑
+  L:Overworld_A1 | 区域
+    M:Medical | 建筑
+      L:Overworld_A1_Medical | 又称
+      *Medical_
+    M:Cell | 建筑
+      *Cell_
+  L:Overworld_A2 | 区域
+    M:Max | 建筑
+      *Max_
+    M:DeadmansPoint | 区域
+    M:Cave | 区域
+      L:Overworld_A2_Cave | 又称
+      *Cave_
+  L:Overworld_A3 | 区域
+    M:Admin | 建筑
+      *Admin_
+    M:Garden | 建筑
+      *Garden_
+  M:Visitor | 建筑
+    *Visitor_
+“幻觉和挑战地图” | 归类
+  L:Admin_C9 | 建筑
+  =犯罪巷 | 街区
+## city
+=阿卡姆之城 | 街区
+  L:OWA | 街区
+    L:Court | 建筑
+      =法院 | 又称
+    L:Church | 建筑
+      *Church_
+    =君主剧院 | 建筑
+    =犯罪巷 | 街区
+    L:Hush_C1 | 房间
+  L:OWB | 街区
+    L:GCPD | 建筑
+      L:GCPD_Global | 又称
+    L:BaneSS_B1 | 建筑
+  L:OWC | 街区
+    M:Steel | 建筑
+      =钢铁厂 | 又称
+      *Steel_
+    L:Nora_B1 | 建筑
+    =法尔科内货运场 | 建筑
+    L:PDLCIN | 建筑
+      *PDLCIN_
+  L:OWE | 街区
+    =赛勒斯·平克尼自然历史博物馆 | 建筑
+      L:Museum | 又称
+      *Museum_
+  L:ProcessingCenter | 建筑
+    =收押中心 | 又称
+  L:AceBuilding | 建筑
+  L:CW | 建筑
+    *CW_A1
+  L:CW_C1 | 建筑
+  L:OWD | 区域
+    *OW_D
+  L:IvyLair_B1 | 区域
+  L:Riddler_01 | 房间
+  L:Riddler_08 | 区域
+    =谜语人的藏身处 | 又称
+  L:MadHatter_02 | 区域
+  L:MadHatter_03 | 区域
+  L:Under | 街区
+    =拉撒路之池 | 区域
+    *Under_
+=韦恩庄园 | 建筑
+  =蝙蝠洞 | 区域
+    =蝙蝠储藏库 | 房间
+## knight
+L:CityZ | 岛
+  L:GCPD_Precinct | 建筑
+  L:CityZ_W | 街区
+    L:Bank_Small | 建筑
+    M:ManBat | 建筑
+      *ManBat_
+    =哥谭滤水厂 | 建筑
+  L:CityZ_SE | 街区
+    L:Ace_A1 | 建筑
+    =法尔科内货运场 | 建筑
+      L:CityZ_Building_Shipping_Broadcast_Mast | 区域
+    L:Film | 建筑
+      *Film_
+      =主厅 | 房间
+      =大厅 | 房间
+      =摄影棚 | 房间
+      L:CityZ_Building_GBC_Broadcast_Mast | 区域
+    =坩埚区调车场 | 建筑
+  L:Clocktower | 建筑
+  L:Lockup | 建筑
+    =最高戒备区 | 区域
+    *Lockup_
+    =GCPD囚犯羁押处 | 区域
+    =讨论室 | 房间
+    =禁闭室 | 房间
+  O:PenguinCache_C2 | 建筑
+  L:Lazarus_Pit | 区域
+    L:LazarusPit_A1 | 房间
+    =拉撒路之源 | 区域
+  L:CityZ_CityBridgeMainland | 桥
+L:CityX | 岛
+  L:CityX_M | 街区
+    =格兰德大道站 | 建筑
+  L:CityX_W | 街区
+  L:CityX_NE | 街区
+    L:Bank_Large | 建筑
+    O:PenguinCache_C1 | 建筑
+  L:CityX_WT | 建筑
+  =植物园 | 建筑
+  L:Elliot_Memorial | 建筑
+  L:Orphan | 建筑
+    =谜语人的藏身处 | 又称
+    *Orphan_
+    *orphan_
+    O:Orphan_C2 | 区域
+    O:Orphan_C3 | 区域
+    O:Orphan_C4 | 区域
+    O:Orphan_C6 | 区域
+    O:Orphan_C7 | 区域
+    O:Orphan_C8 | 区域
+  =拉内拉赫渡轮码头 | 建筑
+  L:CityX_CityBridgeMainland | 桥
+L:CityY | 岛
+  L:CityY_Bottom | 街区
+    L:Bank_Med | 建筑
+    O:PenguinCache_C3 | 建筑
+  L:CityY_S | 街区
+  L:CityY_PA | 街区
+    =集装箱堆场 | 区域
+  L:CityY_Top | 街区
+    =基林格百货商场 | 建筑
+      L:Hideout | 区域
+        O:Hideout | 区域
+        O:HideoutRooftop | 区域
+        *Hideout_
+        =指挥中心 | 房间
+        =指挥室 | 房间
+    L:Pyg | 建筑
+      *Pyg_
+  =圣灵教堂 | 建筑
+    L:Ivy | 区域
+      O:Ivy | 又称
+  =韦恩国际广场 | 区域
+  =韦恩广场 | 区域
+“三座岛之间的桥” | 归类
+  L:CityX_CityBridgeZX | 桥
+  L:CityY_CityBridgeXYTop | 桥
+  L:CityX_CityBridgeXYMid | 桥
+  L:CityX_CityBridgeXYTBot | 桥
+L:Stagg | 建筑
+  O:Stagg | 建筑
+  O:StaggAirship2 | 建筑
+  *STAGG_
+=铁之峰监狱 | 建筑
+  *VPKillerCroc_
+L:VPFreeze_01 | 建筑
+=海门游乐园 | 建筑
+  *DLCOilrig_
+“布鲁德海文警局” | 归类
+  *DLCHarleyPolice_
+L:GSGCPD_02 | 建筑
+M:JokerBoss | 建筑
+=韦恩庄园 | 建筑
+  =蝙蝠洞 | 区域
+    =蝙蝠储藏库 | 房间
+“没写明在哪一片” | 归类
+  O:PenguinCache_C5 | 建筑
+  O:Sacrifice | 建筑
+  L:NRiddler | 区域
+  L:GSTwoFace_01 | 建筑
+  L:GSTwoFace_02 | 建筑
+  =机器人工厂 | 建筑
+    L:GSCatwomanDLC_02 | 又称
+## origins
+M:OldG | 城区
+  =老哥谭 | 又称
+  L:OldGotham_A | 街区
+    L:OldGotham_D0 | 区域
+    L:OldGotham_D2 | 区域
+    L:Anarky_S1 | 建筑
+      =法院 | 又称
+    L:Church_B1 | 建筑
+    =犯罪巷 | 街区
+    L:BaneHQ | 区域
+      *BaneHQ_
+  L:OldGotham_B | 街区
+    =哥谭赌场 | 建筑
+    L:CargoShip | 建筑
+      *CargoShip_
+  L:OldGotham_C | 街区
+    L:SteelMill | 建筑
+      =西昂尼斯钢铁厂 | 又称
+      *SteelMill_
+      *Steel_
+  L:OldGotham_E | 街区
+  L:OldGotham_H | 街区
+    =奇迹塔 | 建筑
+      *Shiva_
+L:GothamBridge | 桥
+  *GothamBridge_
+M:NewG | 城区
+  L:NewGotham_A | 街区
+    L:Tower | 建筑
+      =GCR塔 | 建筑
+      *Tower_
+  L:NewGotham_B | 街区
+    L:RegentHotel | 建筑
+      *RegentHotel_
+  L:NewGotham_C | 街区
+    L:PoliceStation | 建筑
+      *PoliceStation_
+    L:Enigma_S1 | 建筑
+L:Prison | 建筑
+  =牢房区 | 区域
+  =收押区 | 区域
+  =礼拜堂 | 房间
+  *Prison_
+  *PrisonA1Access
+  *Prion_
+“哥谭集团大楼” | 归类
+  =推进剂研究区 | 区域
+  =有机实验室 | 区域
+  *GothCorp_
+=韦恩庄园 | 建筑
+  *WayneManor_
+“小丑的回忆” | 归类
+  *JokerDream_
+“没写明在哪一片” | 归类
+  L:Appartment_S0 | 建筑
+    L:Appartment_S1 | 房间
+  L:SleazyClub | 建筑
+    =我的不在场证明 | 又称
+    *SleazyClub_
+  L:Mall | 建筑
+    =耶洗别商场 | 建筑
+    =耶洗别剧院 | 建筑
+  L:Bank | 建筑
+  L:MadHatter_A1 | 建筑
+    L:MadHatter_02 | 区域
+    L:MadHatter_03 | 区域
+  L:Pinkney_A1 | 区域
+## blackgate
+=黑门监狱 | 建筑
+  K:UI_HUB_LOAD_CELLBLOCKS | 区域
+  K:UI_HUB_LOAD_ADMIN | 区域
+  K:UI_HUB_LOAD_IND | 区域
+    =发电厂 | 建筑
+    =发电机房 | 房间
+  K:UI_HUB_LOAD_ARKHAM | 区域
+  K:UI_HUB_LOAD_LIGHTHOUSE | 建筑
+  =放风场 | 区域
+  =医务室 | 房间
+  =码头 | 区域
+  =下水道 | 区域
+## shadow补
+# 《阿卡姆之影》照译名表的层级；译名表没收的几处补在这里：上一层 | 编号 | 级别
+死囚区 | ui_Map_Sector_ROW_C7_RatPipes | 区域
+死囚区 | ui_Map_Sector_ROW_C10_RatSewers | 区域
+阿卡姆病区 | ui_Map_Sector_AW_GuardTowers | 建筑
+ | ui_Map_Realm_Caves | 区域

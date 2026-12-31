@@ -1,0 +1,28 @@
+id	scene	speaker	en	zh
+FRONTEND/LevelDesc/PDLCIN	FRONTEND/LevelDesc		Shipyard	船厂
+FRONTEND/LevelDesc/PDLCIN_A1	FRONTEND/LevelDesc		Dry Dock	干船坞
+FRONTEND/LevelDesc/PDLCIN_B1	FRONTEND/LevelDesc		Warehouse	仓库
+FRONTEND/LevelDesc/PDLCIN_B2	FRONTEND/LevelDesc		Pump Room	泵房
+FRONTEND/LevelDesc/PDLCIN_B3	FRONTEND/LevelDesc		Joker Shrine Room	小丑灵堂
+FRONTEND/LevelDesc/PDLCIN_C1	FRONTEND/LevelDesc		Access Corridor A	连接走廊A
+FRONTEND/LevelDesc/PDLCIN_C2	FRONTEND/LevelDesc		Access Corridor B	连接走廊B
+FRONTEND/LevelDesc/PDLCOW	FRONTEND/LevelDesc		Industrial District	工业区
+FRONTEND/LevelDesc/PDLCOW_B1	FRONTEND/LevelDesc		Amusement Mile	游乐区
+FRONTEND/LevelDesc/PDLCOW_B2	FRONTEND/LevelDesc		Amusement Mile	游乐区
+FRONTEND/LevelDesc/PDLCOW_B3	FRONTEND/LevelDesc		Amusement Mile	游乐区
+FRONTEND/LevelDesc/PDLCOW_B4	FRONTEND/LevelDesc		Amusement Mile	游乐区
+FRONTEND/LevelDesc/PDLCOW_B5	FRONTEND/LevelDesc		Amusement Mile	游乐区
+FRONTEND/LevelDesc/PDLCOW_B6	FRONTEND/LevelDesc		Amusement Mile	游乐区
+FRONTEND/LevelDesc/PDLCOW_B7	FRONTEND/LevelDesc		Amusement Mile	游乐区
+FRONTEND/LevelDesc/PDLCOW_C1	FRONTEND/LevelDesc		Industrial District	工业区
+FRONTEND/LevelDesc/PDLCOW_C2	FRONTEND/LevelDesc		Industrial District	工业区
+FRONTEND/LevelDesc/PDLCOW_C3	FRONTEND/LevelDesc		Industrial District	工业区
+FRONTEND/LevelDesc/PDLCOW_C4	FRONTEND/LevelDesc		Industrial District	工业区
+FRONTEND/LevelDesc/PDLCOW_C5	FRONTEND/LevelDesc		Industrial District	工业区
+FRONTEND/LevelDesc/PDLCOW_C6	FRONTEND/LevelDesc		Industrial District	工业区
+FRONTEND/LevelDesc/PDLCOW_C7	FRONTEND/LevelDesc		Industrial District	工业区
+FRONTEND/LevelDesc/PDLCSM	FRONTEND/LevelDesc		Steel Mill	钢铁厂
+FRONTEND/LevelDesc/PDLCSM_B1	FRONTEND/LevelDesc		Loading Bay	装卸区
+GFxUI/MapIcon/PDLC_Thug1	GFxUI/MapIcon		Interrogation target 1	审问目标1
+GFxUI/MapIcon/PDLC_Thug2	GFxUI/MapIcon		Interrogation target 2	审问目标2
+GFxUI/MapIcon/PDLC_Thug3	GFxUI/MapIcon		Interrogation target 3	审问目标3

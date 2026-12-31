@@ -1,0 +1,126 @@
+id	scene	speaker	en	zh
+BATCAVE_Intruder_01	DLC/BATCAVE_Intruder	蝙蝠电脑	Multiple intruders detected.	检测到多名入侵者。
+BATCAVE_Intruder_03	DLC/BATCAVE_Intruder	蝙蝠电脑	Batcave perimeter compromised. New intruders detected.	蝙蝠洞外围已被突破。检测到新的入侵者。
+BATCAVE_Intruder_10	DLC/BATCAVE_Intruder	蝙蝠电脑	Five intruders remaining.	剩余五名入侵者。
+BATCAVE_Intruder_11	DLC/BATCAVE_Intruder	蝙蝠电脑	Four intruders remaining.	剩余四名入侵者。
+BATCAVE_Intruder_12	DLC/BATCAVE_Intruder	蝙蝠电脑	Three intruders remaining.	剩余三名入侵者。
+BATCAVE_Intruder_13	DLC/BATCAVE_Intruder	蝙蝠电脑	Two intruders remaining.	剩余两名入侵者。
+BATCAVE_Intruder_14	DLC/BATCAVE_Intruder	蝙蝠电脑	One intruder remaining.	剩余一名入侵者。
+BATCAVE_Simulation_02	DLC/BATCAVE_Simulation	蝙蝠电脑	Running simulation: Batcave security compromised.	正在运行模拟：蝙蝠洞安全遭到突破。
+BATCAVE_Simulation_03	DLC/BATCAVE_Simulation	蝙蝠电脑	Simulation initialized.	模拟已启动。
+BATCAVE_Simulation_04	DLC/BATCAVE_Simulation	蝙蝠电脑	Simulation complete.	模拟完成。
+BATCAVE_Simulation_05	DLC/BATCAVE_Simulation	蝙蝠电脑	Perimeter security reactivated.	外围安保已重新启动。
+BATCAVE_Simulation_06	DLC/BATCAVE_Simulation	蝙蝠电脑	Have a nice day.	祝您愉快。
+DLCComb_1_Add_guns_01	DLC/DLCComb_1	小丑	Oh no! Someone's left some dangerous weapons in there!	哎呀！谁把危险的武器丢在里面了！
+DLCComb_1_Add_guns_02	DLC/DLCComb_1	小丑	Weapons! In there? But this is supposed to be a fair fight	武器？在里面？可这应该是场公平的比试啊。
+DLCComb_1_Add_guns_03	DLC/DLCComb_1	小丑	Now who's left all those dangerous-looking weapons there!	哎呀，是谁把那么多看着就危险的武器丢在那儿的！
+DLCComb_1_Add_lieut_01	DLC/DLCComb_1	小丑	I think it's time for the big guys!	我看，该让大块头们上场了！
+DLCComb_1_Add_lieut_02	DLC/DLCComb_1	小丑	Get ready for the heavy weight champions!	准备迎接重量级冠军吧！
+DLCComb_1_Add_lieut_03	DLC/DLCComb_1	小丑	Look at the size of this guy! You don't stand a chance!	瞧瞧这家伙的块头！你一点机会都没有！
+DLCComb_1_Add_lieut_04	DLC/DLCComb_1	小丑	Look at him! He's gonna tear you apart!	瞧瞧他！他会把你撕碎的！
+DLCComb_1_Add_Ninja_01	DLC/DLCComb_1	小丑	Did I hear someone ask for mystical ninja assassins?	我好像听见有人点了神秘的忍者刺客？
+DLCComb_1_Add_Ninja_02	DLC/DLCComb_1	小丑	It's slice and dice time.	切片切丁的时间到了。
+DLCComb_1_Add_Ninja_03	DLC/DLCComb_1	小丑	But can you deal with Ninjas?	可是，忍者你对付得了吗？
+DLCComb_1_Add_Ninja_04	DLC/DLCComb_1	小丑	You know what this fight needs is more ninjas!	你知道这场架还缺什么吗？再来点忍者！
+DLCComb_1_Add_Titan_01	DLC/DLCComb_1	小丑	You're making me do this, you know? It's TITAN time!	是你逼我这么干的，你知道吗？泰坦时间到！
+DLCComb_1_Add_Titan_02	DLC/DLCComb_1	小丑	It's time for a little TITAN!	该来点泰坦了！
+DLCComb_1_Add_Titan_03	DLC/DLCComb_1	小丑	Let's finish this. Get ready for the TITAN!	该做个了断了。准备迎接泰坦吧！
+DLCComb_1_Hero_hurt_01	DLC/DLCComb_1	小丑	Ka-boom!	轰——隆！
+DLCComb_1_Hero_hurt_03	DLC/DLCComb_1	小丑	There's more where that came from!	这种东西还多的是呢！
+DLCComb_1_Hero_hurt_06	DLC/DLCComb_1	小丑	Can you feel that?	你感觉到了吗？
+DLCComb_1_Hero_hurt_07	DLC/DLCComb_1	小丑	Just give up!	认输算了！
+DLCComb_1_Hero_hurt_08	DLC/DLCComb_1	小丑	This will go so much quicker if you just stop fighting!	你要是别再反抗，很快就能完事的！
+DLCComb_1_Hero_hurt_09	DLC/DLCComb_1	小丑	Now that one had to hurt!	哎哟，这一下肯定疼！
+DLCComb_1_Hero_hurt_10	DLC/DLCComb_1	小丑	Are you getting too much blood in your eyes?	你眼睛里的血是不是太多了？
+DLCComb_1_INTRO_01	DLC/DLCComb_1	小丑	Welcome to Joker's House of Fun!	欢迎光临小丑的欢乐屋！
+DLCComb_1_INTRO_02	DLC/DLCComb_1	小丑	Let's see what's happening tonight in Joker's Fun House!	让我们看看，今晚小丑的欢乐屋有什么好戏！
+DLCComb_1_INTRO_FIGHT_01	DLC/DLCComb_1	小丑	Let's see how they get on!	让我们看看他们打得怎么样！
+DLCComb_1_INTRO_FIGHT_02	DLC/DLCComb_1	小丑	Are we ready to fight?	准备开打了吗？
+DLCComb_1_INTRO_FIGHT_03	DLC/DLCComb_1	小丑	Get ready!	准备好！
+DLCComb_1_INTRO_pre_cast_01	DLC/DLCComb_1	小丑	Shall we see who's come here to fight tonight?	要不要看看，今晚是谁来这儿打架？
+DLCComb_1_INTRO_pre_cast_02	DLC/DLCComb_1	小丑	Who's brave enough to come here and pick a fight?	谁有这个胆子，敢来这儿打架啊？
+DLCComb_1_INTRO_pre_cast_03	DLC/DLCComb_1	小丑	Now, who's in the soon-to-be-dead corner tonight?	好，今晚站在“必死”角的，是谁啊？
+DLCComb_1_Joker_01	DLC/DLCComb_1	小丑	I think it's time that I got my hands dirty!	我看，该我亲自动手了！
+DLCComb_1_Joker_02	DLC/DLCComb_1	小丑	Do you want me to come in there? Well OK then.	你想让我进来吗？那好吧。
+DLCComb_1_Joker_03	DLC/DLCComb_1	小丑	You asked for this. Just remember that when I kick your do-gooder behind!	这可是你自找的。等我踢烂你这个大善人的屁股，你可要记住这一点！
+DLCComb_1_Joker_04	DLC/DLCComb_1	小丑	It's time for...me!	该轮到……我了！
+DLCComb_1_Joker_thugs_get_hurt_01	DLC/DLCComb_1	小丑	Go easy on them!	对他们手下留情啊！
+DLCComb_1_Joker_thugs_get_hurt_02	DLC/DLCComb_1	小丑	Ooh, that looked like it hurt!	哦，看着就疼！
+DLCComb_1_Joker_thugs_get_hurt_03	DLC/DLCComb_1	小丑	Try and keep away from the fists!	尽量离拳头远点啊！
+DLCComb_1_Joker_thugs_get_hurt_04	DLC/DLCComb_1	小丑	Keep away from the fists, boys!	离拳头远点，弟兄们！
+DLCComb_1_Joker_thugs_get_hurt_05	DLC/DLCComb_1	小丑	You're supposed to be the ones doing the hitting!	该动手打人的是你们啊！
+DLCComb_1_Joker_thugs_get_hurt_06	DLC/DLCComb_1	小丑	Ouch!	哎哟！
+DLCComb_1_Joker_thugs_get_hurt_07	DLC/DLCComb_1	小丑	Ooooh!	哦——！
+DLCComb_1_Joker_thugs_get_hurt_08	DLC/DLCComb_1	小丑	Does someone need a doctor down there?	下面有没有人要看医生啊？
+DLCComb_1_Joker_thugs_get_hurt_09	DLC/DLCComb_1	小丑	Hey! Take it easy on 'em!	嘿！对他们轻点！
+DLCComb_1_Joker_thugs_get_hurt_10	DLC/DLCComb_1	小丑	Oooh!	哦——！
+DLCComb_1_Joker_thugs_get_hurt_11	DLC/DLCComb_1	小丑	Someone call the hospital.	谁给医院打个电话。
+DLCComb_1_Joker_thugs_get_hurt_13	DLC/DLCComb_1	小丑	What are you trying to do down there? Put them in hospital?	你在下面想干什么？把他们全送进医院？
+DLCComb_1_Level3_01	DLC/DLCComb_1	小丑	Someone's on a roll here!	有人势头正旺啊！
+DLCComb_1_Level3_02	DLC/DLCComb_1	小丑	This is not going my way!	这可不是我想要的！
+DLCComb_1_Level3_03	DLC/DLCComb_1	小丑	Level three! Let's stop this here!	第三级！到此为止吧！
+DLCComb_1_Level4_01	DLC/DLCComb_1	小丑	Level four?	第四级？
+DLCComb_1_Level4_02	DLC/DLCComb_1	小丑	Level four!	第四级！
+DLCComb_1_Level5_01	DLC/DLCComb_1	小丑	It looks like someone's at level five!	看来有人打到第五级了！
+DLCComb_1_Level5_02	DLC/DLCComb_1	小丑	And we're at level five!	第五级了！
+DLCComb_1_Level6_01	DLC/DLCComb_1	小丑	Someone's on fire here!	有人势不可挡啊！
+DLCComb_1_Level6_02	DLC/DLCComb_1	小丑	Level six!	第六级！
+DLCComb_1_Level6_03	DLC/DLCComb_1	小丑	Are you all seeing this?	你们都看见了吗？
+DLCComb_1_Level7_01	DLC/DLCComb_1	小丑	You know, I may actually be hoping they win here!	你知道吗，这回我没准真的希望他们赢！
+DLCComb_1_Level7_02	DLC/DLCComb_1	小丑	We're close, folks. Can they go all the way?	就快了，各位。他们能一路打到底吗？
+DLCComb_1_Level7_03	DLC/DLCComb_1	小丑	I'm on the edge of my seat here!	我紧张得都坐不住了！
+DLCComb_1_Level8_01	DLC/DLCComb_1	小丑	They did it!	他们成功了！
+DLCComb_1_Level8_02	DLC/DLCComb_1	小丑	They made it!	他们做到了！
+DLCComb_1_Level8_03	DLC/DLCComb_1	小丑	How the? What happened back there? It looks like they did it? But that's impossible!	怎么会？刚才怎么回事？看来他们成功了？可这不可能啊！
+DLCComb_1_Level8_04	DLC/DLCComb_1	小丑	What? You mean they actually made it?	什么？你是说，他们真的做到了？
+DLCComb_1_Round1_end_01	DLC/DLCComb_1	小丑	Did that surprise anyone? We're at level one!	有谁觉得意外吗？第一级了！
+DLCComb_1_Round1_end_02	DLC/DLCComb_1	小丑	Big deal! Anyone could do that!	有什么了不起！谁都做得到！
+DLCComb_1_Round1_end_03	DLC/DLCComb_1	小丑	Boooo! Ready for more?	嘘——！还想再来点吗？
+DLCComb_1_Round2_end_01	DLC/DLCComb_1	小丑	Booooo! Level two!	嘘——！第二级！
+DLCComb_1_Round2_end_02	DLC/DLCComb_1	小丑	Oohh, level two! This is getting exciting.	哦——，第二级！越来越刺激了。
+DLCComb_1_Round2_end_03	DLC/DLCComb_1	小丑	Level two! Are you guys getting as bored of this as I am?	第二级！你们是不是也跟我一样，越看越无聊了？
+DLCComb_1_Winner_bat_01	DLC/DLCComb_1	小丑	How did he win?! Did you idiots not even try to beat him?	他是怎么赢的？！你们这帮白痴，是不是根本就没想打赢他？
+DLCComb_1_Winner_bat_02	DLC/DLCComb_1	小丑	Not happy, boys. It's like you didn't even try to hurt him!	我不高兴了，弟兄们。你们好像根本就没想伤着他！
+DLCComb_1_Winner_bat_03	DLC/DLCComb_1	小丑	He won!? Him!? I am very disappointed, boys.	他赢了？！他？！我非常失望，弟兄们。
+DLCComb_1_Winner_cat_01	DLC/DLCComb_1	小丑	You let her win?! Booo!	你们居然让她赢了？！嘘——！
+DLCComb_1_Winner_cat_02	DLC/DLCComb_1	小丑	And the winner is Catwoman. Oh, someone pass me a gun!	获胜的是，猫女。哦，谁给我递把枪！
+DLCComb_1_Winner_cat_03	DLC/DLCComb_1	小丑	She won? Her! How did she beat all you ugly idiots!?	她赢了？她！她是怎么把你们这帮丑白痴全打败的？！
+DLCComb_1_INTRO_cast_BAT_01	DLC/DLCComb_1_INTRO_cast	小丑	Well, what do you know? It's the caped crusader himself!	哟，你猜怎么着？是披风斗士本人！
+DLCComb_1_INTRO_cast_BAT_02	DLC/DLCComb_1_INTRO_cast	小丑	It's the dark knight defective himself! Batman!	是黑暗骑士“残”探本人！蝙蝠侠！
+DLCComb_1_INTRO_cast_BAT_03	DLC/DLCComb_1_INTRO_cast	小丑	It's Batman!	是蝙蝠侠！
+DLCComb_1_INTRO_cast_BAT_05	DLC/DLCComb_1_INTRO_cast	小丑	It's the Bat himself! Give him a big hand!	是那只蝙蝠本人！给他来点热烈的掌声！
+DLCComb_1_INTRO_cast_CAT_01	DLC/DLCComb_1_INTRO_cast	小丑	It looks like the kitty cat has come to see just how many lives she has left.	看来，小猫咪是来看看，自己还剩几条命的。
+DLCComb_1_INTRO_cast_CAT_02	DLC/DLCComb_1_INTRO_cast	小丑	As I live and breathe, it's Catwoman!	我没看错吧，是猫女！
+DLCComb_1_INTRO_cast_CAT_03	DLC/DLCComb_1_INTRO_cast	小丑	It's Catwoman!	是猫女！
+DLCComb_1_INTRO_cast_CAT_04	DLC/DLCComb_1_INTRO_cast	小丑	Catwoman!	猫女！
+DLCComb_1_INTRO_cast_NW_01	DLC/DLCComb_1_INTRO_cast	小丑	Who the hell are you? Just kidding! It's Nightwing!	你到底是谁啊？开个玩笑！是夜翼！
+DLCComb_1_INTRO_cast_NW_02	DLC/DLCComb_1_INTRO_cast	小丑	Nightwing? I was hoping for the big guy, but, I guess you'll do.	夜翼？我本来盼着大块头来的，不过，你也凑合吧。
+DLCComb_1_INTRO_cast_NW_03	DLC/DLCComb_1_INTRO_cast	小丑	It's Nightwing!	是夜翼！
+DLCComb_1_INTRO_cast_Rob_01	DLC/DLCComb_1_INTRO_cast	小丑	Didn't I kill you already? No? Well there's always time, right? Ladies and gentlemen, put your hands together for... Robin!	我不是已经把你杀了吗？没有？没关系，反正总有机会的，对吧？女士们，先生们，请鼓掌欢迎……罗宾！
+DLCComb_1_INTRO_cast_Rob_02	DLC/DLCComb_1_INTRO_cast	小丑	Shouldn't this kid be in school? No? Alright then. It's Robin!	这孩子不是该在学校里吗？不是？那好吧。是罗宾！
+DLCComb_1_INTRO_cast_Robin_03	DLC/DLCComb_1_INTRO_cast	小丑	It's the boy wonder! Robin!	是神奇小子！罗宾！
+DLCComb_2_INTRO_01	DLC/DLCComb_2	企鹅人	Welcome to the Iceberg Lounge's VIP room.	欢迎来到冰山俱乐部的贵宾室。
+DLCComb_2_INTRO_02	DLC/DLCComb_2	企鹅人	Do you want to see what happens in the VIP room?	你们想不想看看，贵宾室里都有些什么？
+DLCComb_2_INTRO_FIGHT_01	DLC/DLCComb_2	企鹅人	Let's see how they get on!	让我们看看他们打得怎么样！
+DLCComb_2_INTRO_FIGHT_02	DLC/DLCComb_2	企鹅人	Are we ready to fight?	准备开打了吗？
+DLCComb_2_INTRO_FIGHT_03	DLC/DLCComb_2	企鹅人	Get ready!	准备好！
+DLCComb_2_INTRO_pre_cast_01	DLC/DLCComb_2	企鹅人	Let's take a look at who's going to provide tonight's entertainment.	咱们来看看，今晚的节目由谁来演。
+DLCComb_2_INTRO_pre_cast_02	DLC/DLCComb_2	企鹅人	Who's going to fight tonight?	今晚谁来打？
+DLCComb_2_INTRO_pre_cast_03	DLC/DLCComb_2	企鹅人	Shall we see who's going home in a wheelchair tonight?	要不要看看，今晚谁会坐着轮椅回家？
+DLCComb_2_INTRO_cast_BAT_01	DLC/DLCComb_2_INTRO_cast	企鹅人	Well, look at this! It's the Caped Crusader himself!	哟，瞧瞧这个！是披风斗士本人！
+DLCComb_2_INTRO_cast_BAT_02	DLC/DLCComb_2_INTRO_cast	企鹅人	Put your hands together for the the Dark Knight. It's Batman!	请鼓掌欢迎黑暗骑士。是蝙蝠侠！
+DLCComb_2_INTRO_cast_BAT_03	DLC/DLCComb_2_INTRO_cast	企鹅人	Well, well, well. It's Batman!	哎哟，哎哟，哎哟。是蝙蝠侠！
+DLCComb_2_INTRO_cast_BAT_05	DLC/DLCComb_2_INTRO_cast	企鹅人	Looks like we're in for a treat tonight! It's Batman!	看来今晚有好戏看了！是蝙蝠侠！
+DLCComb_2_INTRO_cast_CAT_01	DLC/DLCComb_2_INTRO_cast	企鹅人	Don't let the looks fool you! This cat's got claws!	别让她的长相骗了！这只猫可是有爪子的！
+DLCComb_2_INTRO_cast_CAT_02	DLC/DLCComb_2_INTRO_cast	企鹅人	It's Catwoman!	是猫女！
+DLCComb_2_INTRO_cast_CAT_03	DLC/DLCComb_2_INTRO_cast	企鹅人	Well, meow, it's the cat-bitch herself. Ladies and gentlemen; Catwoman.	哟，喵，是那只猫婊子本人。女士们，先生们；猫女。
+DLCComb_2_INTRO_cast_CAT_04	DLC/DLCComb_2_INTRO_cast	企鹅人	Let's hope she doesn't claw the furniture. It's Catwoman.	但愿她别抓家具。是猫女。
+DLCComb_2_INTRO_cast_NW_01	DLC/DLCComb_2_INTRO_cast	企鹅人	What's this guy's name? Nightwing? Never heard of him.	这家伙叫什么来着？夜翼？我没听说过他。
+DLCComb_2_INTRO_cast_NW_02	DLC/DLCComb_2_INTRO_cast	企鹅人	Don't let the pretty boy looks fool you. Nightwing here is tougher than he looks.	别让他那副小白脸骗了。这位夜翼，可比看上去能打。
+DLCComb_2_INTRO_cast_NW_03	DLC/DLCComb_2_INTRO_cast	企鹅人	It's Nightwing!	是夜翼！
+DLCComb_2_INTRO_cast_Rob_01	DLC/DLCComb_2_INTRO_cast	企鹅人	Put your 'ands together for the Robin!	请鼓掌欢迎罗宾！
+DLCComb_2_INTRO_cast_Rob_02	DLC/DLCComb_2_INTRO_cast	企鹅人	It's the Dark Knight's favorite little helper. Robin!	是黑暗骑士最心爱的小帮手。罗宾！
+DLCComb_2_INTRO_cast_Robin_03	DLC/DLCComb_2_INTRO_cast	企鹅人	Robin? Does Batman know you're out doing this?	罗宾？蝙蝠侠知道你跑出来干这个吗？
+Challenge_Complete_01	AUGMENTED/Challenge_Complete	蝙蝠电脑	Augmented Reality Training complete.	增强现实训练完成。
+Challenge_Fail_01	AUGMENTED/Challenge_Fail	蝙蝠电脑	Augmented Reality Training failed.	增强现实训练失败。
+Challenge_start_01	AUGMENTED/Challenge_start	蝙蝠电脑	Augmented Reality Training activated.	增强现实训练已启动。
