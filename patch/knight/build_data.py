@@ -5,12 +5,19 @@ from pathlib import Path
 H = Path(__file__).resolve().parent; sys.path.insert(0, str(H.parent / "common"))
 import fontlib, wrap
 from env import GAME, enc, int_files, rows
+from packages import Pkg
 from ue3 import DATA, dump, name_width, patch_int, rights, same, sections
 wrap.BOX = (512 - 4) / (18 * .96); TAPE = (466 - 4) / (18 * .96)   # 骑士的字体有 0.96 的缩放；音频文件在人物档案里放，字幕框只有 466 宽
+ICON = {0x20AD, *range(0xF000, 0xF100)}   # 20AD 是韦恩科技升级点的图标
 INTS = {"": ("BmGame/Localization/INT", "INT"), "DLC/": ("DLC/350172/Content/BmGame/Localization/INT", "DLC350172")}
 def plain(s): return "".join(unicodedata.normalize("NFD", x)[0] if "À" <= x <= "ž" else x for x in s).replace("Ł", "L").replace("ł", "l")   # 制作名单里的外文字母去符号，字体里没有
 # 路人进游戏后可能换成更长的叫法，断行时按最长的留
 LONG = [("混混", "企鹅人混混"), ("手下", "企鹅人混混"), ("民兵", "民兵广播频道"), ("警", "菲茨杰拉德警官"), ("消防", "消防员理查德森"), ("市民", "杰西卡·休斯顿")]
+def icons(orig, f):
+    """手柄按键等图标是字体里的特殊字符（PC.int 的 [ControllerTags_*]：&#xf000; = A 键），开源字体里没有，从游戏自己的英文字体里取"""
+    u = Pkg(orig.read_bytes(), ()); g = fontlib.F.names(fontlib.F.movie(u.obj(max(range(len(u.exp)), key=lambda i: u.exp[i][9])))[2])["DIN Next LT Pro Condensed"]; W = {c: (c, x, a) for c, x, a in zip(f.code, f.gl, f.adv)}
+    I = {c: (c, x, a) for c, x, a in zip(g.code, g.gl, g.adv) if c in ICON}; W.update(I); f.code, f.gl, f.adv = map(list, zip(*(W[c] for c in sorted(W)))); lack = {int(x, 16) for r in rows(H / "text/ui.tsv") for x in re.findall(r"&#x([0-9a-fA-F]+);", r["zh"])} - set(f.code) - {0xF015, 0xF016}; assert not lack, ("缺图标", lack)   # F015、F016 英文原版也没有
+    print("  按键等图标", len(I))
 def main():
     S = fontlib.specs(H / "fonts/fonts_en.json"); F = fontlib.widths(S["tmpBatman-M-GBK"]); wrap.setup(H, mix=True); NW = name_width(F); used = set(); U = defaultdict(dict); RA = rights(H, F); N = {}
     for r in rows(H / "text/ui.tsv"):
@@ -42,5 +49,5 @@ def main():
     dump("台词.json", {"文件": (H / "text/packages.txt").read_text("utf8").split("\n")[:-1], "台词": T}); M = defaultdict(list)
     for r in rows(H / "text/movies.tsv"): used.update(r["zh"]); M[r["file"]].append([int(r["start"]), br(r["zh"])])
     dump("视频.json", M); print("台词", len(T), "视频", len(M))
-    fontlib.make(H / "fonts/fonts_en.shell", GAME / "BmGame/CookedPCConsole/fonts_en.upk", fontlib.fill("阿卡姆骑士", S, used), DATA / "fonts_en.upk")
+    O = GAME / "BmGame/CookedPCConsole/fonts_en.upk"; new = fontlib.fill("阿卡姆骑士", S, used); icons(O, new["tmpBatman-M-GBK"]); fontlib.make(H / "fonts/fonts_en.shell", O, new, DATA / "fonts_en.upk")
 if __name__ == "__main__": main()

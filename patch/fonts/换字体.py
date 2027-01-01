@@ -169,6 +169,7 @@ def remake(f, path, wght, need=(), clean=False):
         return kx, ky, mean([(a[1] + a[3]) / 2 + (b[1] + b[3]) / 2 * ky for a, b in B]), mean([(a[0] + a[2]) / 2 - (b[0] + b[2]) / 2 * kx for a, b in B])
     ka = fit(A); C = sorted(set(f.code) | set(need)); lack = [c for c in C if c not in A.cm]
     lack += [c for c in C if c in A.cm and not A.box(c) and c in old and box(old[c][0])]   # 新字体里有编码但是空的，也算没有
+    icon = {c for c in old if 0xF000 <= c < 0xF100 or c == 0x20AD} - set(need); lack = sorted({*lack, *icon}); A.cm = {c: g for c, g in A.cm.items() if c not in icon}   # 手柄按键、升级点图标（骑士），留着游戏原来的
     S = Face.get(BACKUP, wght or 500, lack + R) if lack and BACKUP.exists() and Path(path).resolve() != BACKUP else None; kb = fit(S) if S else None
     gl, adv, code, sub, keep = [], [], [], [], []; wide = old[ord("国")][1]; lk = set(lack)
     abc = [c for c in list(range(48, 58)) + list(range(65, 91)) + list(range(97, 123)) if c in old and c in A.cm]; en = sum(old[c][1] for c in abc) / sum(A.gs[A.cm[c]].width * ka[0] for c in abc) if abc else 1
