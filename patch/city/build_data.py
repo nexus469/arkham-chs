@@ -15,6 +15,9 @@ def main():
     RA.end(); shutil.rmtree(DATA / "INT", ignore_errors=True); n = 0
     for p in int_files("BmGame/Localization/INT"):
         if p.name in U: n += patch_int(p, U.pop(p.name), DATA / "INT" / p.name)
+    if "GFxWBID.int" in U:   # Steam 英文版没有这个文件（WBID 账号界面），照译文新写一份
+        L = defaultdict(list); [L[s].append(f"{k}={v}") for s, k, v in U.pop("GFxWBID.int").values()]; (DATA / "INT").mkdir(parents=True, exist_ok=True)
+        (DATA / "INT/GFxWBID.int").write_bytes(enc("\r\n".join(x for s, l in L.items() for x in (f"[{s}]", *l, "")))); print("  新写 GFxWBID.int")
     assert not U, ("游戏里没有这些界面文件", list(U)); (DATA / "INT/GFxFonts.int").write_bytes(enc((H / "fonts/GFxFonts.txt").read_text("utf8").replace("\n", "\r\n"))); print("界面改行", n)
     def br(z, name=""):
         if "\\n" in z: return z   # 档案故事，不是字幕，游戏自己折
